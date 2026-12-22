@@ -841,6 +841,16 @@ entries:
     vi: tế bào chất
     home: S9
     source: GDPT 2018
+  - en: cytosol
+    vi: bào tương
+    home: C1
+    source: university textbooks
+    note: tế bào chất is the whole inside of the cell; bào tương is its fluid part, water with the dissolved small molecules and ions
+  - en: molecular crowding
+    vi: sự chen chúc phân tử
+    home: C1
+    source: university textbooks
+    note: the crowded state of the cytosol, where the macromolecules fill a fifth to a third of the volume
   - en: nucleus
     vi: nhân
     home: S9
