@@ -19,6 +19,30 @@
   home: C1/01-see-a-cell
   prerequisites: [cell-theory]
   first_met: S9
+- id: light-microscope
+  term:
+    en: light microscope
+    vi: kính hiển vi quang học
+  home: C1/01-see-a-cell
+  prerequisites: [cell]
+- id: magnification
+  term:
+    en: magnification
+    vi: độ phóng đại
+  home: C1/01-see-a-cell
+  prerequisites: [light-microscope]
+- id: resolution
+  term:
+    en: resolution
+    vi: độ phân giải
+  home: C1/01-see-a-cell
+  prerequisites: [light-microscope]
+- id: electron-microscope
+  term:
+    en: electron microscope
+    vi: kính hiển vi điện tử
+  home: C1/01-see-a-cell
+  prerequisites: [resolution]
 - id: cell-size
   term:
     en: cell size

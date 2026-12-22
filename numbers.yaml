@@ -155,6 +155,19 @@
   source: mitra2004
   grade: measured
   note: The mean thickness of the lipid bilayer.
+- id: ribosome-diameter
+  value: 25
+  low: 20
+  high: 30
+  unit: nm
+  organism: none
+  condition: a ribosome, the machine that builds proteins
+  method: review of structures, order of magnitude
+  year: 2015
+  source: milo2015
+  bnid: 102320
+  grade: rule of thumb
+  note: The range covers bacterial and larger eukaryotic ribosomes. Used in C1 to show a part too small for the light microscope but shown by the electron microscope.
 
 # Movement in the cell
 
