@@ -1,0 +1,34 @@
+# source: UniProtKB, from rest.uniprot.org/uniprotkb
+# release: 2026_04
+# date: 2026-12-22
+accession	entry	reviewed	gene	organism	length
+P00533	EGFR_HUMAN	yes	EGFR | ERBB | ERBB1 | HER1	Homo sapiens	1210
+P00582	DPO1_ECOLI	yes	polA | resA	Escherichia coli (strain K12)	928
+P00722	BGAL_ECOLI	yes	lacZ	Escherichia coli (strain K12)	1024
+P01308	INS_HUMAN	yes	INS	Homo sapiens	110
+P02452	CO1A1_HUMAN	yes	COL1A1	Homo sapiens	1464
+P02768	ALBU_HUMAN	yes	ALB	Homo sapiens	609
+P03023	LACI_ECOLI	yes	lacI	Escherichia coli (strain K12)	360
+P04637	P53_HUMAN	yes	TP53 | P53	Homo sapiens	393
+P05023	AT1A1_HUMAN	yes	ATP1A1	Homo sapiens	1023
+P06493	CDK1_HUMAN	yes	CDK1 | CDC2 | CDC28A | CDKN1 | P34CDC2	Homo sapiens	297
+P07437	TBB5_HUMAN	yes	TUBB | TUBB5	Homo sapiens	444
+P09848	LPH_HUMAN	yes	LCT | LPH	Homo sapiens	1927
+P0A9A6	FTSZ_ECOLI	yes	ftsZ | sfiB | sulB	Escherichia coli (strain K12)	383
+P0C510	RBL_ORYSA	yes	rbcL	Oryza sativa	477
+P0DUB6	AMY1A_HUMAN	yes	AMY1A | AMY1	Homo sapiens	511
+P11166	GTR1_HUMAN	yes	SLC2A1 | GLUT1	Homo sapiens	492
+P12883	MYH7_HUMAN	yes	MYH7 | MYHCB	Homo sapiens	1935
+P13569	CFTR_HUMAN	yes	CFTR | ABCC7	Homo sapiens	1480
+P14635	CCNB1_HUMAN	yes	CCNB1 | CCNB	Homo sapiens	433
+P19821	DPO1_THEAQ	yes	polA | pol1	Thermus aquaticus	832
+P24928	RPB1_HUMAN	yes	POLR2A | POLR2	Homo sapiens	1970
+P28340	DPOD1_HUMAN	yes	POLD1 | POLD	Homo sapiens	1107
+P29972	AQP1_HUMAN	yes	AQP1 | CHIP28	Homo sapiens	269
+P33176	KINH_HUMAN	yes	KIF5B | KNS | KNS1	Homo sapiens	963
+P60709	ACTB_HUMAN	yes	ACTB	Homo sapiens	375
+P68363	TBA1B_HUMAN	yes	TUBA1B	Homo sapiens	451
+P68431	H31_HUMAN	yes	H3C1 | H3FA | HIST1H3A | H3C2 | H3FL | HIST1H3B | H3C3 | H3FC HIST1H3C | H3C4 | H3FB | HIST1H3D | H3C6 | H3FD | HIST1H3E | H3C7 | H3FI | HIST1H3F | H3C8 | H3FH | HIST1H3G | H3C10 | H3FK | HIST1H3H | H3C11 | H3FF | HIST1H3I | H3C12 | H3FJ | HIST1H3J	Homo sapiens	136
+P68871	HBB_HUMAN	yes	HBB	Homo sapiens	147
+P69905	HBA_HUMAN	yes	HBA1 | HBA2	Homo sapiens	142
+Q07864	DPOE1_HUMAN	yes	POLE | POLE1	Homo sapiens	2286
