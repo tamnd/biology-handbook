@@ -828,6 +828,19 @@ entries:
     vi: sinh vật đa bào
     home: S9
     source: GDPT 2018
+  - en: prokaryote
+    vi: sinh vật nhân sơ
+    home: C1
+    source: GDPT 2018
+  - en: eukaryote
+    vi: sinh vật nhân thực
+    home: C1
+    source: GDPT 2018
+  - en: three domains of life
+    vi: ba lãnh giới của sự sống
+    home: C1
+    source: university textbooks
+    note: lãnh giới is the term for a domain; Vi khuẩn cổ is the Archaea
   - en: cell membrane
     vi: màng sinh chất
     home: S17
