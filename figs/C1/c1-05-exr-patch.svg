@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="236.03pt" height="184.99pt" viewBox="0 0 236.03 184.99">
-<!-- figure c1-05-exr-patch from figs/C1/c1-05-exr-patch.py, function exr_patch; fig:exr-patch -->
-<metadata id="m3-figure">{"name": "c1-05-exr-patch", "source": "figs/C1/c1-05-exr-patch.py", "function": "exr_patch", "labels": ["fig:exr-patch"], "sha256": "f419a3098d219822b5cc70a742dce99d6938a3e5647687bfffba26a75d44a917", "alt": "A plot of the share of fully mixed cells from 0 to 1 against time from 0 to 60 minutes. The curve is near zero and flat to about 10 minutes, climbs steeply between 15 and 35 minutes, and flattens near 0.95 by 50 minutes. A dashed line at 0.5 meets the curve at about 25 minutes. There is room below the curve for a second, slower curve that is not drawn."}</metadata>
+<!-- figure c1-05-exr-patch from figs/C1/c1-05-exr-patch.py, function exr_patch; fig:c1-05-exr-patch -->
+<metadata id="m3-figure">{"name": "c1-05-exr-patch", "source": "figs/C1/c1-05-exr-patch.py", "function": "exr_patch", "labels": ["fig:c1-05-exr-patch"], "sha256": "f419a3098d219822b5cc70a742dce99d6938a3e5647687bfffba26a75d44a917", "alt": "A plot of the share of fully mixed cells from 0 to 1 against time from 0 to 60 minutes. The curve is near zero and flat to about 10 minutes, climbs steeply between 15 and 35 minutes, and flattens near 0.95 by 50 minutes. A dashed line at 0.5 meets the curve at about 25 minutes. There is room below the curve for a second, slower curve that is not drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

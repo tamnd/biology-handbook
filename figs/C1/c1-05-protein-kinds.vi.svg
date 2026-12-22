@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="344.41pt" height="122.37pt" viewBox="0 0 344.41 122.37">
-<!-- figure c1-05-protein-kinds from figs/C1/c1-05-protein-kinds.py, function protein_kinds; fig:protein-kinds -->
-<metadata id="m3-figure">{"name": "c1-05-protein-kinds", "source": "figs/C1/c1-05-protein-kinds.py", "function": "protein_kinds", "labels": ["fig:protein-kinds"], "sha256": "c2eb2c9e6bd1a3ad3f61d6e4d6eec5831edff6994d185ca4b6f3f731c5ffd917", "sidecar": "1d88d5333ce13ed31caeedff7a695035ca54ce746fb38113b153965691a72fc2", "alt": "A strip of bilayer with three proteins. On the left a blob passes right through both layers and sticks out on each side, labelled transmembrane. In the middle a protein rests on the top surface, tied to a single lipid tail that dips into the layer, labelled lipid-anchored. On the right a protein sits lightly on the surface, touching the heads only, labelled peripheral."}</metadata>
+<!-- figure c1-05-protein-kinds from figs/C1/c1-05-protein-kinds.py, function protein_kinds; fig:c1-05-protein-kinds -->
+<metadata id="m3-figure">{"name": "c1-05-protein-kinds", "source": "figs/C1/c1-05-protein-kinds.py", "function": "protein_kinds", "labels": ["fig:c1-05-protein-kinds"], "sha256": "c2eb2c9e6bd1a3ad3f61d6e4d6eec5831edff6994d185ca4b6f3f731c5ffd917", "sidecar": "1d88d5333ce13ed31caeedff7a695035ca54ce746fb38113b153965691a72fc2", "alt": "A strip of bilayer with three proteins. On the left a blob passes right through both layers and sticks out on each side, labelled transmembrane. In the middle a protein rests on the top surface, tied to a single lipid tail that dips into the layer, labelled lipid-anchored. On the right a protein sits lightly on the surface, touching the heads only, labelled peripheral."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

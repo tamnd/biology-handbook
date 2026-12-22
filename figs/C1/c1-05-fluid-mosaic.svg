@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.42pt" height="143.65pt" viewBox="0 0 377.42 143.65">
-<!-- figure c1-05-fluid-mosaic from figs/C1/c1-05-fluid-mosaic.py, function fluid_mosaic; fig:fluid-mosaic -->
-<metadata id="m3-figure">{"name": "c1-05-fluid-mosaic", "source": "figs/C1/c1-05-fluid-mosaic.py", "function": "fluid_mosaic", "labels": ["fig:fluid-mosaic"], "sha256": "09abbe7a39c28dab88b9e7945867f75f6823daafccecea502ea985ab050c1753", "alt": "A broad sweep of bilayer drawn in three dimensions, slightly curved. Many lipids make the double sheet. Proteins of different shapes are set into it: some crossing the whole sheet, some on the surface, some tied by a tail. A few proteins carry branching sugar chains on the outer face. Thin crooked arrows show lipids and proteins drifting sideways within the sheet."}</metadata>
+<!-- figure c1-05-fluid-mosaic from figs/C1/c1-05-fluid-mosaic.py, function fluid_mosaic; fig:c1-05-fluid-mosaic -->
+<metadata id="m3-figure">{"name": "c1-05-fluid-mosaic", "source": "figs/C1/c1-05-fluid-mosaic.py", "function": "fluid_mosaic", "labels": ["fig:c1-05-fluid-mosaic"], "sha256": "09abbe7a39c28dab88b9e7945867f75f6823daafccecea502ea985ab050c1753", "alt": "A broad sweep of bilayer drawn in three dimensions, slightly curved. Many lipids make the double sheet. Proteins of different shapes are set into it: some crossing the whole sheet, some on the surface, some tied by a tail. A few proteins carry branching sugar chains on the outer face. Thin crooked arrows show lipids and proteins drifting sideways within the sheet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

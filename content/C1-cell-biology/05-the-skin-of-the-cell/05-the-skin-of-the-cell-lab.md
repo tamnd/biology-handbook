@@ -2,11 +2,11 @@
 title: Measure it yourself
 ---
 
-You cannot see a membrane with a kitchen microscope. But you can see when one breaks. A beetroot cell holds a deep red pigment, betacyanin, in a store inside the cell. While the membranes are whole, the colour stays in. Break the membranes and the colour leaks out into the water around. So the colour in the water is a measure of how much membrane has broken. This lab breaks beetroot membranes with heat and reads the leak, as @fig:lab-setup lays out.
+You cannot see a membrane with a kitchen microscope. But you can see when one breaks. A beetroot cell holds a deep red pigment, betacyanin, in a store inside the cell. While the membranes are whole, the colour stays in. Break the membranes and the colour leaks out into the water around. So the colour in the water is a measure of how much membrane has broken. This lab breaks beetroot membranes with heat and reads the leak, as @fig:c1-05-lab-setup lays out.
 
 ## Heat and the red leak
 
-::: figure fig:lab-setup {fig=c1-05-lab-setup width=0.95 alt="Left: a beetroot with a cork borer and a cut pile of equal cylinders, then a ruler cutting them to the same length. Middle: six numbered tubes in a rack, each in a water bath at a marked temperature from 20 to 70 degrees. Right: a tube of pink water held in front of a phone, with a white card behind it and a lamp."}
+::: figure fig:c1-05-lab-setup {fig=c1-05-lab-setup width=0.95 alt="Left: a beetroot with a cork borer and a cut pile of equal cylinders, then a ruler cutting them to the same length. Middle: six numbered tubes in a rack, each in a water bath at a marked temperature from 20 to 70 degrees. Right: a tube of pink water held in front of a phone, with a white card behind it and a lamp."}
 Left: cut equal cores of beetroot and wash them. Middle: one core in each tube, each tube in a bath at its own temperature. Right: read the pink of the water against white card. Not to scale.
 :::
 
@@ -39,7 +39,7 @@ An adult heats the water and handles the hot baths. Hot water scalds: use a clot
 *Next.* Repeat the cold end with baths at \qty{0}{°C} and below, or add tubes with water and ethanol in place of heat. Does alcohol break the membrane too?
 :::
 
-The membrane does not break a little more for each degree. It holds, then gives way over a narrow band of temperature, because above a point the lipids and proteins can no longer keep their ordered sheet. @fig:lab-plot shows a simulated result with that shape.
+The membrane does not break a little more for each degree. It holds, then gives way over a narrow band of temperature, because above a point the lipids and proteins can no longer keep their ordered sheet. @fig:c1-05-lab-plot shows a simulated result with that shape.
 
 | Simulated colour score, 0 to 10 | 20 | 30 | 40 | 50 | 60 | 70 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -48,16 +48,16 @@ The membrane does not break a little more for each degree. It holds, then gives 
 | Core 2 | 0.3 | 0.7 | 0.9 | 4.3 | 8.1 | 9.7 |
 | Mean of five | 0.4 | 0.6 | 1.0 | 4.1 | 8.4 | 9.5 |
 
-::: figure fig:lab-plot {fig=c1-05-lab-plot width=0.8 alt="A plot of colour score from 0 to 10 against temperature from 20 to 70 degrees. The points stay near zero up to 40 degrees, then climb steeply between 40 and 60, and flatten near 9 by 70. A smooth S-shaped curve runs through them. The point at 20 degrees is marked as the control."}
+::: figure fig:c1-05-lab-plot {fig=c1-05-lab-plot width=0.8 alt="A plot of colour score from 0 to 10 against temperature from 20 to 70 degrees. The points stay near zero up to 40 degrees, then climb steeply between 40 and 60, and flatten near 9 by 70. A smooth S-shaped curve runs through them. The point at 20 degrees is marked as the control."}
 Simulated result of @lab:beet-leak. The leak is small and flat up to \qty{40}{°C}, then climbs steeply and levels off. The membrane gives way over a narrow band, not a little at a time. The program used an S-shaped curve with scatter.
 :::
 
 Notice the shape, not the exact numbers. A sudden climb over a narrow band is the mark of a sheet that holds together until a point and then fails all at once, the same all-or-none giving-way you would see in any ordered sheet pushed too far.
 
-::: check chk:why-wash
+::: check chk:c1-05-why-wash
 Step 2 washes the cut cores until the water runs clear. What would the graph look like if you skipped the wash, and why?
 :::
 
-::: check chk:control-beet
+::: check chk:c1-05-control-beet
 The core at \qty{20}{°C} is the control. What does it tell you, and what would it mean if that tube came out deep red?
 :::

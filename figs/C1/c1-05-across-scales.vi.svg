@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.57pt" height="167.51pt" viewBox="0 0 376.57 167.51">
-<!-- figure c1-05-across-scales from figs/C1/c1-05-across-scales.py, function across_scales; fig:across-scales -->
-<metadata id="m3-figure">{"name": "c1-05-across-scales", "source": "figs/C1/c1-05-across-scales.py", "function": "across_scales", "labels": ["fig:across-scales"], "sha256": "d97aaab2bde21014f5b31ff8b8e5ef94a703b485d04aa17ec8f74296bb1429b8", "sidecar": "83226f20b00fa2cf74e6af20ebf98e62e495a37b61261671d1d483e783364fec", "alt": "Three panels. A bacterium: a bilayer with a stiff hatched wall outside it, labelled wall takes the strain. An animal cell: a bare bilayer with no wall, holding a nucleus and two other sacs, each drawn with the same double-line bilayer. An archaeon in hot water: its membrane drawn as a single layer of lipids whose two tails join across the middle, one span not two."}</metadata>
+<!-- figure c1-05-across-scales from figs/C1/c1-05-across-scales.py, function across_scales; fig:c1-05-across-scales -->
+<metadata id="m3-figure">{"name": "c1-05-across-scales", "source": "figs/C1/c1-05-across-scales.py", "function": "across_scales", "labels": ["fig:c1-05-across-scales"], "sha256": "d97aaab2bde21014f5b31ff8b8e5ef94a703b485d04aa17ec8f74296bb1429b8", "sidecar": "83226f20b00fa2cf74e6af20ebf98e62e495a37b61261671d1d483e783364fec", "alt": "Three panels. A bacterium: a bilayer with a stiff hatched wall outside it, labelled wall takes the strain. An animal cell: a bare bilayer with no wall, holding a nucleus and two other sacs, each drawn with the same double-line bilayer. An archaeon in hot water: its membrane drawn as a single layer of lipids whose two tails join across the middle, one span not two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

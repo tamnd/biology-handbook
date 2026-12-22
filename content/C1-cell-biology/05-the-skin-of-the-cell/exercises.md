@@ -25,14 +25,14 @@ A membrane protein drifts with $D = \qty{0.01}{\micro m^2/s}$. Use the two-dimen
 :::
 
 ::: exercise exr:read-the-strip {level=1 kind=data}
-@fig:exr-patch shows the share of fused cells with fully mixed colours against time, like the result of Frye and Edidin. The numbers are made up for this problem.
+@fig:c1-05-exr-patch shows the share of fused cells with fully mixed colours against time, like the result of Frye and Edidin. The numbers are made up for this problem.
 
 1. At what time has half of the cells fully mixed?
 2. The curve is flat at the start, then climbs, then flattens near 0.95. Why does it not start to climb at once?
 3. A second curve, measured in the cold, rises far more slowly. Mark where you would draw it, and say why the cold slows the mixing.
 :::
 
-::: figure fig:exr-patch {fig=c1-05-exr-patch width=0.65 alt="A graph with time from 0 to 60 minutes across and the share of fully mixed cells from 0 to 1 up. An S-shaped curve starts near 0, stays low to about 10 minutes, climbs steeply between 15 and 35 minutes, and flattens near 0.95 by 50 minutes."}
+::: figure fig:c1-05-exr-patch {fig=c1-05-exr-patch width=0.65 alt="A graph with time from 0 to 60 minutes across and the share of fully mixed cells from 0 to 1 up. An S-shaped curve starts near 0, stays low to about 10 minutes, climbs steeply between 15 and 35 minutes, and flattens near 0.95 by 50 minutes."}
 The share of fused cells with fully mixed colours against time, in @exr:read-the-strip.
 :::
 
@@ -76,6 +76,6 @@ A lipid makes a sideways step about ten million times a second but flips to the 
 A drug company wants to carry a water-loving medicine through the blood inside a tiny bag of bilayer, a liposome, and release it at a tumour.
 
 1. Draw where the water-loving medicine sits in the bag, and why it stays there.
-2. The bag must not leak or fall apart in the blood, which is warm. Using @sec:across-scales, name one way to make the bilayer hold together at body heat.
+2. The bag must not leak or fall apart in the blood, which is warm. Using @sec:the-skin-of-the-cell-across-scales, name one way to make the bilayer hold together at body heat.
 3. The membrane of a tumour is often more fluid than normal. Suggest, in two sentences, how the company might use heat at the tumour to make the bag release its medicine. Which experiment of this chapter is this idea built on?
 :::

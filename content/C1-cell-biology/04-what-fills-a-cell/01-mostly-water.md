@@ -18,7 +18,7 @@ Start with the part that the first guess gets right. Weigh a batch of living cel
 *Open.* It does not say how much of the water moves freely and how much clings to the big molecules. Drying cannot tell the two apart.
 :::
 
-You measure this yourself in @sec:lab, on a potato. The lab is a real version of the evidence above, with a kitchen scale in place of the oven balance.
+You measure this yourself in @sec:what-fills-a-cell-lab, on a potato. The lab is a real version of the evidence above, with a kitchen scale in place of the oven balance.
 
 ## What the water is for
 

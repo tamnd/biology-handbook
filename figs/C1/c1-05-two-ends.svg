@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="232.57pt" height="204.03pt" viewBox="0 0 232.57 204.03">
-<!-- figure c1-05-two-ends from figs/C1/c1-05-two-ends.py, function two_ends; fig:two-ends -->
-<metadata id="m3-figure">{"name": "c1-05-two-ends", "source": "figs/C1/c1-05-two-ends.py", "function": "two_ends", "labels": ["fig:two-ends"], "sha256": "8408603309e63d983fa829ed61982457e1db780bed256cce8f7f4fc6f39374fd", "alt": "One membrane lipid. A round head on top, marked with a plus and a minus for its charge and labelled water-loving, carries two wavy tails below, labelled water-fearing. A bracket marks the whole as about two nanometres long."}</metadata>
+<!-- figure c1-05-two-ends from figs/C1/c1-05-two-ends.py, function two_ends; fig:c1-05-two-ends -->
+<metadata id="m3-figure">{"name": "c1-05-two-ends", "source": "figs/C1/c1-05-two-ends.py", "function": "two_ends", "labels": ["fig:c1-05-two-ends"], "sha256": "8408603309e63d983fa829ed61982457e1db780bed256cce8f7f4fc6f39374fd", "alt": "One membrane lipid. A round head on top, marked with a plus and a minus for its charge and labelled water-loving, carries two wavy tails below, labelled water-fearing. A bracket marks the whole as about two nanometres long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.49pt" height="248.44pt" viewBox="0 0 292.49 248.44">
-<!-- figure c1-05-chapter-map from figs/C1/c1-05-chapter-map.py, function chapter_map; fig:chapter-map -->
-<metadata id="m3-figure">{"name": "c1-05-chapter-map", "source": "figs/C1/c1-05-chapter-map.py", "function": "chapter_map", "labels": ["fig:chapter-map"], "sha256": "7b4820d68342cee69c492d74a7c4b013c6db07356d047b0c05c8e15e245b5d8d", "sidecar": "fdc0fcc5ee6b1cecd52cf6b23af594ed01699347b6e21e223294ff062c890b27", "alt": "A path of boxes. A molecule with two ends leads to the sheet that builds itself. From the sheet the path splits to a mosaic of proteins and to the membrane is a fluid, which join again at the living membrane. The lab hangs below the last box."}</metadata>
+<!-- figure c1-05-chapter-map from figs/C1/c1-05-chapter-map.py, function chapter_map; fig:c1-05-chapter-map -->
+<metadata id="m3-figure">{"name": "c1-05-chapter-map", "source": "figs/C1/c1-05-chapter-map.py", "function": "chapter_map", "labels": ["fig:c1-05-chapter-map"], "sha256": "7b4820d68342cee69c492d74a7c4b013c6db07356d047b0c05c8e15e245b5d8d", "sidecar": "fdc0fcc5ee6b1cecd52cf6b23af594ed01699347b6e21e223294ff062c890b27", "alt": "A path of boxes. A molecule with two ends leads to the sheet that builds itself. From the sheet the path splits to a mosaic of proteins and to the membrane is a fluid, which join again at the living membrane. The lab hangs below the last box."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

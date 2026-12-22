@@ -2,9 +2,9 @@
 title: Across scales
 ---
 
-Every living thing, from the smallest bacterium to the whale, wraps itself in the same kind of skin: a fluid lipid bilayer with proteins set in it. The plan is one of the oldest and most shared in all of life. @fig:across-scales walks it from one cell to the tree of life.
+Every living thing, from the smallest bacterium to the whale, wraps itself in the same kind of skin: a fluid lipid bilayer with proteins set in it. The plan is one of the oldest and most shared in all of life. @fig:c1-05-across-scales walks it from one cell to the tree of life.
 
-::: figure fig:across-scales {fig=c1-05-across-scales width=1 alt="Three panels. Left: a bacterium with a bilayer and a stiff wall outside it. Middle: an animal cell with a bare bilayer and no wall, and inside it a nucleus and other sacs, each wrapped in the same kind of bilayer. Right: an archaeon living in hot water, its membrane drawn as a single layer with lipids whose tails join across the middle."}
+::: figure fig:c1-05-across-scales {fig=c1-05-across-scales width=1 alt="Three panels. Left: a bacterium with a bilayer and a stiff wall outside it. Middle: an animal cell with a bare bilayer and no wall, and inside it a nucleus and other sacs, each wrapped in the same kind of bilayer. Right: an archaeon living in hot water, its membrane drawn as a single layer with lipids whose tails join across the middle."}
 The same bilayer, three ways. A bacterium backs it with a wall. An animal cell leaves it bare and wraps its inner parts in it too. An archaeon in hot water ties its lipids tail to tail into one strong layer. Not to scale.
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="254.04pt" height="183.61pt" viewBox="0 0 254.04 183.61">
-<!-- figure c1-05-bilayer-cross from figs/C1/c1-05-bilayer-cross.py, function bilayer_cross; fig:bilayer-cross -->
-<metadata id="m3-figure">{"name": "c1-05-bilayer-cross", "source": "figs/C1/c1-05-bilayer-cross.py", "function": "bilayer_cross", "labels": ["fig:bilayer-cross"], "sha256": "d509fcbeb5cdc9d37764eaabe8cb8db4cd41bc0250cfb9f461ac702aff923556", "sidecar": "10bc9eef0cce1f636a6f6c684e9ed8c60ed371f00149acb7f32a52b4522815a7", "alt": "A lipid bilayer cut through and seen edge on. Two rows of lipids face each other tail to tail. The heads make a line on the top and the bottom with water marks beyond them. The tails fill a dry middle layer. A bracket marks the whole sheet as 3.91 nanometres, and a second bracket marks the oily core at about three nanometres."}</metadata>
+<!-- figure c1-05-bilayer-cross from figs/C1/c1-05-bilayer-cross.py, function bilayer_cross; fig:c1-05-bilayer-cross -->
+<metadata id="m3-figure">{"name": "c1-05-bilayer-cross", "source": "figs/C1/c1-05-bilayer-cross.py", "function": "bilayer_cross", "labels": ["fig:c1-05-bilayer-cross"], "sha256": "d509fcbeb5cdc9d37764eaabe8cb8db4cd41bc0250cfb9f461ac702aff923556", "sidecar": "10bc9eef0cce1f636a6f6c684e9ed8c60ed371f00149acb7f32a52b4522815a7", "alt": "A lipid bilayer cut through and seen edge on. Two rows of lipids face each other tail to tail. The heads make a line on the top and the bottom with water marks beyond them. The tails fill a dry middle layer. A bracket marks the whole sheet as 3.91 nanometres, and a second bracket marks the oily core at about three nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.47pt" height="192.22pt" viewBox="0 0 290.47 192.22">
-<!-- figure c1-05-lab-plot from figs/C1/c1-05-lab-plot.py, function lab_plot; fig:lab-plot -->
-<metadata id="m3-figure">{"name": "c1-05-lab-plot", "source": "figs/C1/c1-05-lab-plot.py", "function": "lab_plot", "labels": ["fig:lab-plot"], "sha256": "5296c90c6495aa56934df4bd0eeb5dcf2b5aeaf2ec8a0aa4acb17e0dc99a9935", "alt": "A plot of colour score from 0 to 10 against bath temperature from 20 to 70 degrees. The points stay near zero to 40 degrees, climb steeply between 40 and 60, and level near 9 by 70. A smooth S-shaped curve runs through the points, which carry error bars from five cores. The point at 20 degrees is marked control."}</metadata>
+<!-- figure c1-05-lab-plot from figs/C1/c1-05-lab-plot.py, function lab_plot; fig:c1-05-lab-plot -->
+<metadata id="m3-figure">{"name": "c1-05-lab-plot", "source": "figs/C1/c1-05-lab-plot.py", "function": "lab_plot", "labels": ["fig:c1-05-lab-plot"], "sha256": "5296c90c6495aa56934df4bd0eeb5dcf2b5aeaf2ec8a0aa4acb17e0dc99a9935", "alt": "A plot of colour score from 0 to 10 against bath temperature from 20 to 70 degrees. The points stay near zero to 40 degrees, climb steeply between 40 and 60, and level near 9 by 70. A smooth S-shaped curve runs through the points, which carry error bars from five cores. The point at 20 degrees is marked control."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

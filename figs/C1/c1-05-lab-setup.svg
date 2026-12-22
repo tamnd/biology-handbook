@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.41pt" height="140.95pt" viewBox="0 0 356.41 140.95">
-<!-- figure c1-05-lab-setup from figs/C1/c1-05-lab-setup.py, function lab_setup; fig:lab-setup -->
-<metadata id="m3-figure">{"name": "c1-05-lab-setup", "source": "figs/C1/c1-05-lab-setup.py", "function": "lab_setup", "labels": ["fig:lab-setup"], "sha256": "91cf8756be02be1157108afa80e53a9ac29d81f55d108f8a3bee3860109561d6", "alt": "Three parts. On the left a beetroot with a cork borer and a pile of equal cut cylinders, with a ruler setting them to one length of about 2 cm. In the middle six numbered tubes in a rack, each standing in a water bath at a marked temperature from 20 to 70 degrees. On the right a tube of pink water held in front of a phone, with white card behind and a lamp."}</metadata>
+<!-- figure c1-05-lab-setup from figs/C1/c1-05-lab-setup.py, function lab_setup; fig:c1-05-lab-setup -->
+<metadata id="m3-figure">{"name": "c1-05-lab-setup", "source": "figs/C1/c1-05-lab-setup.py", "function": "lab_setup", "labels": ["fig:c1-05-lab-setup"], "sha256": "91cf8756be02be1157108afa80e53a9ac29d81f55d108f8a3bee3860109561d6", "alt": "Three parts. On the left a beetroot with a cork borer and a pile of equal cut cylinders, with a ruler setting them to one length of about 2 cm. In the middle six numbered tubes in a rack, each standing in a water bath at a marked temperature from 20 to 70 degrees. On the right a tube of pink water held in front of a phone, with white card behind and a lamp."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

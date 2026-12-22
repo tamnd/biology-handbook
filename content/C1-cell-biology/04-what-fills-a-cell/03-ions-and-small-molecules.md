@@ -40,7 +40,7 @@ Two more ions matter, in opposite ways. Calcium is kept low inside, far lower th
 
 The rest of the soluble pool is the small molecules of the cell at work: the amino acids waiting to be joined into proteins, the nucleotides waiting to be joined into RNA and DNA, the sugars that carry energy, and the many go-betweens of the reactions. Each is at a low concentration on its own. Together they add up to the few percent of @fig:c1-04-dry-mass-shares.
 
-All these dissolved things pull water into the cell, and that pull is the subject of osmosis [[forward>osmosis]], in @sec:lab and in Chapter 6. For now, note only that the amount of dissolved stuff sets how much water the cell holds, which is why potassium rose with the strength of the surroundings in @ev:cell-ions.
+All these dissolved things pull water into the cell, and that pull is the subject of osmosis [[forward>osmosis]], in @sec:what-fills-a-cell-lab and in Chapter 6. For now, note only that the amount of dissolved stuff sets how much water the cell holds, which is why potassium rose with the strength of the surroundings in @ev:cell-ions.
 
 ::: check chk:c1-04-why-potassium
 Give two reasons why a cell keeps potassium high and sodium low, even though this costs energy.

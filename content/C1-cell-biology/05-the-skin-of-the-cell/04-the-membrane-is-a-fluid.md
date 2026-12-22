@@ -2,7 +2,7 @@
 title: The membrane is a fluid
 ---
 
-To call the membrane a fluid is to say its parts move. This property, how freely the lipids and proteins of a membrane drift sideways within the sheet, is its **membrane fluidity**. A fluid lets its pieces slide past one another; a solid holds them in place. How could anyone tell which the membrane is, when the parts are far too small to watch one by one? In 1970 Larry Frye and Michael Edidin found a way. They took two cells with different proteins in their skins, joined them into one, and watched to see whether the two sets of proteins would mix. @fig:fusion-strip follows the joined cell over time.
+To call the membrane a fluid is to say its parts move. This property, how freely the lipids and proteins of a membrane drift sideways within the sheet, is its **membrane fluidity**. A fluid lets its pieces slide past one another; a solid holds them in place. How could anyone tell which the membrane is, when the parts are far too small to watch one by one? In 1970 Larry Frye and Michael Edidin found a way. They took two cells with different proteins in their skins, joined them into one, and watched to see whether the two sets of proteins would mix. @fig:c1-05-fusion-strip follows the joined cell over time.
 
 ::: evidence ev:membrane-is-fluid (Is the membrane a fluid or a solid?)
 *Question.* Do the proteins in a cell membrane sit still, or do they drift sideways through the sheet?
@@ -18,7 +18,7 @@ To call the membrane a fluid is to say its parts move. This property, how freely
 *Open.* The experiment showed the proteins move but did not measure how fast, and it did not show whether every protein is free to drift or some are held. Later work found that many proteins are indeed penned into small regions by the cell's inner scaffold, so the membrane is a fluid, but not everywhere an open one.
 :::
 
-::: figure fig:fusion-strip {fig=c1-05-fusion-strip width=1 alt="A strip of four round cells left to right, marking time after fusion. First at 0 minutes: one cell, left half covered in green dots, right half in red dots, a sharp line between. Second at a few minutes: the line is blurred, some dots have crossed. Third around 20 minutes: green and red are spread more evenly. Fourth at 40 minutes: green and red dots are mixed evenly all over the cell. Below, a small plot shows the fraction of fully mixed cells rising with time toward over 0.9 by 40 minutes."}
+::: figure fig:c1-05-fusion-strip {fig=c1-05-fusion-strip width=1 alt="A strip of four round cells left to right, marking time after fusion. First at 0 minutes: one cell, left half covered in green dots, right half in red dots, a sharp line between. Second at a few minutes: the line is blurred, some dots have crossed. Third around 20 minutes: green and red are spread more evenly. Fourth at 40 minutes: green and red dots are mixed evenly all over the cell. Below, a small plot shows the fraction of fully mixed cells rising with time toward over 0.9 by 40 minutes."}
 The Frye and Edidin experiment. A fused mouse and human cell, mouse proteins green and human proteins red. The two sets start in separate halves and mix fully within about 40 minutes at \qty{37}{°C}. The strip must show the sharp line at 0 minutes and the even mix at 40 minutes. Over nine in ten cells are mixed by 40 minutes.
 :::
 
@@ -40,9 +40,9 @@ $$ \tau \approx \frac{(\qty{0.8}{nm})^2}{4 \times \qty{1e6}{nm^2/s}} \approx \qt
 So a lipid changes places with a neighbour about ten million times a second. The sheet is not merely soft; at the scale of one molecule it churns.
 :::
 
-There is one move the lipids almost never make. Drifting sideways is cheap, but for a lipid to flip from one face of the bilayer to the other, its water-loving head must pass through the dry oily middle. That is the thing the head avoids, so flip-flop is rare: a given lipid may take hours or days to cross, where it makes its ten million sideways steps each second. @fig:crawl-map sets the easy move against the hard one.
+There is one move the lipids almost never make. Drifting sideways is cheap, but for a lipid to flip from one face of the bilayer to the other, its water-loving head must pass through the dry oily middle. That is the thing the head avoids, so flip-flop is rare: a given lipid may take hours or days to cross, where it makes its ten million sideways steps each second. @fig:c1-05-crawl-map sets the easy move against the hard one.
 
-::: figure fig:crawl-map {fig=c1-05-crawl-map width=0.85 alt="A patch of bilayer. A thin crooked arrow runs sideways along one face, labelled easy, sideways drift, ten million steps a second. A thick blocked arrow points from the top face down through the oily middle to the bottom face, with a cross on it, labelled rare, flip-flop, hours. The crooked sideways arrow and the blocked crossing arrow sit side by side."}
+::: figure fig:c1-05-crawl-map {fig=c1-05-crawl-map width=0.85 alt="A patch of bilayer. A thin crooked arrow runs sideways along one face, labelled easy, sideways drift, ten million steps a second. A thick blocked arrow points from the top face down through the oily middle to the bottom face, with a cross on it, labelled rare, flip-flop, hours. The crooked sideways arrow and the blocked crossing arrow sit side by side."}
 Two moves a lipid can make. Sideways drift within a face is fast and constant. A flip across to the other face is rare, because the water-loving head will not cross the oily middle. Not to scale.
 :::
 
@@ -50,10 +50,10 @@ Two moves a lipid can make. Sideways drift within a face is fast and constant. A
 A fluid membrane sounds flimsy, as though the cell might spill at a touch. It does not. The membrane is fluid in the plane of the sheet, so the parts slide sideways, but it is strongly held across the sheet, because no part will leave the water-fearing core for the water. A fluid in two directions and a firm wall in the third. @lab:beet-leak shows a whole membrane holds its red pigment in, and only heat that breaks the sheet lets it out.
 :::
 
-::: check chk:cold-membrane
+::: check chk:c1-05-cold-membrane
 In the Frye and Edidin experiment, cooling the cells slowed the mixing. Explain why a lower temperature should slow a fluid membrane, using the random walk.
 :::
 
-::: check chk:flip-vs-slide
+::: check chk:c1-05-flip-vs-slide
 A lipid makes its sideways step ten million times a second but flips to the other face only once in hours. Why is one move so much easier than the other?
 :::

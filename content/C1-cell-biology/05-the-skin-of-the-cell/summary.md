@@ -12,11 +12,11 @@ title: Summary
 - Frye and Edidin fused a mouse and a human cell, marked each cell's proteins a different colour, and watched the colours mix fully within 40 minutes at \qty{37}{°C}. Blocking new protein did not stop the mixing; cooling did. So the membrane is a fluid (@ev:membrane-is-fluid) [@frye1970].
 - A membrane protein drifts with a diffusion coefficient near \qty{0.01}{\micro m^2/s} (@est:protein-speed); a lipid is about a hundred times faster, near \qty{1}{\micro m^2/s} [@lagerholm2017], and swaps places with a neighbour about ten million times a second (@est:lipid-jumps). Flip-flop to the other face is rare (@sec:the-membrane-is-a-fluid).
 - A home lab reads a broken membrane by the pigment it leaks: the beetroot leak climbs steeply over a narrow band of temperature (@lab:beet-leak).
-- The same fluid bilayer wraps every cell and its inner parts, from a bacterium to an archaeon in hot water, each tuned to be more or less fluid (@sec:across-scales).
+- The same fluid bilayer wraps every cell and its inner parts, from a bacterium to an archaeon in hot water, each tuned to be more or less fluid (@sec:the-skin-of-the-cell-across-scales).
 
-@fig:summary-skin puts the chapter on one picture.
+@fig:c1-05-summary-skin puts the chapter on one picture.
 
-::: figure fig:summary-skin {fig=c1-05-summary-skin width=0.95 alt="A single picture built in four labelled steps from left to right: one lipid with two ends, then a closed bilayer bag, then the bag with proteins set in it, then thin crooked arrows on the lipids and proteins marking the fluid. Below, a small inset of the Frye and Edidin strip, half green and half red going to fully mixed."}
+::: figure fig:c1-05-summary-skin {fig=c1-05-summary-skin width=0.95 alt="A single picture built in four labelled steps from left to right: one lipid with two ends, then a closed bilayer bag, then the bag with proteins set in it, then thin crooked arrows on the lipids and proteins marking the fluid. Below, a small inset of the Frye and Edidin strip, half green and half red going to fully mixed."}
 The chapter in one picture: one lipid, a closed sheet, proteins in the sheet, and the sheet in motion. Cover the labels and name each step.
 :::
 
@@ -49,7 +49,7 @@ The chapter in one picture: one lipid, a closed sheet, proteins in the sheet, an
 
 Close the book and answer on paper. The last three questions go back to earlier chapters.
 
-::: check chk:recall
+::: check chk:c1-05-recall
 1. What makes a lipid amphipathic? Draw its two ends.
 2. Why does a water-fearing tail hide from water? Name the thing that water pays.
 3. A flat sheet of bilayer closes into a bag. Why, in terms of the rim?

@@ -2,9 +2,9 @@
 title: The sheet that builds itself
 ---
 
-Put pure phospholipids into water and shake. Nobody has to fold them. Within seconds they form closed bags with a wall two molecules thick, and biologists use these bags, called liposomes, every day [@alberts2023]. The wall is a **lipid bilayer**: two sheets of lipid laid tail to tail, with the heads of one sheet facing the water inside and the heads of the other facing the water outside. @fig:bilayer-cross shows it cut through.
+Put pure phospholipids into water and shake. Nobody has to fold them. Within seconds they form closed bags with a wall two molecules thick, and biologists use these bags, called liposomes, every day [@alberts2023]. The wall is a **lipid bilayer**: two sheets of lipid laid tail to tail, with the heads of one sheet facing the water inside and the heads of the other facing the water outside. @fig:c1-05-bilayer-cross shows it cut through.
 
-::: figure fig:bilayer-cross {fig=c1-05-bilayer-cross width=0.85 alt="A bilayer cut through and seen edge on. Two rows of lollipop shapes face each other tail to tail. The heads make a line on the top and a line on the bottom, with water drawn as small marks above and below. The tails fill a dry middle layer. A scale bar marks the whole as about 4 nanometres across, with the middle oily layer about 3 nanometres."}
+::: figure fig:c1-05-bilayer-cross {fig=c1-05-bilayer-cross width=0.85 alt="A bilayer cut through and seen edge on. Two rows of lollipop shapes face each other tail to tail. The heads make a line on the top and a line on the bottom, with water drawn as small marks above and below. The tails fill a dry middle layer. A scale bar marks the whole as about 4 nanometres across, with the middle oily layer about 3 nanometres."}
 The lipid bilayer in cross section. Heads face the water on both sides; the tails make a dry oily layer in the middle. The whole sheet is about \qty{4}{nm} thick. Drawn about ten million times its true size.
 :::
 
@@ -18,7 +18,7 @@ The sheet is thin. X-ray measurements give the bilayer of a model phospholipid a
 
 In Chapter 2 you saw that a large body has little skin for its bulk, because surface grows with the square of a length and volume with the cube. The same way of thinking tells you the shape of the membrane, but now the cost to count is not food but the water-fearing tails left in the open.
 
-Think of a flat round patch of bilayer floating in water. Its two broad faces are all heads, which is just what the water wants. But around the rim the tails are cut off and exposed to the water, and that edge costs energy. The rim is a line, so its length grows with the radius $R$ of the patch. The area of the patch grows with $R^2$. So a wider patch has less rim for its area, and a patch wants to grow. Yet growing never removes the rim. There is one shape with no rim at all: a closed bag. When the patch curls up and its edges meet, the last tails are tucked away and the edge is gone. @fig:closing-sheet follows the steps, and @mech:bilayer-closes names them.
+Think of a flat round patch of bilayer floating in water. Its two broad faces are all heads, which is just what the water wants. But around the rim the tails are cut off and exposed to the water, and that edge costs energy. The rim is a line, so its length grows with the radius $R$ of the patch. The area of the patch grows with $R^2$. So a wider patch has less rim for its area, and a patch wants to grow. Yet growing never removes the rim. There is one shape with no rim at all: a closed bag. When the patch curls up and its edges meet, the last tails are tucked away and the edge is gone. @fig:c1-05-closing-sheet follows the steps, and @mech:bilayer-closes names them.
 
 ::: mechanism mech:bilayer-closes (How a flat sheet closes into a bag)
 1. Phospholipids spread in water. Their heads turn to the water and their tails turn to each other. The water-fearing effect drives them.
@@ -26,7 +26,7 @@ Think of a flat round patch of bilayer floating in water. Its two broad faces ar
 3. The rim costs energy, because its tails still touch water. To shrink the rim, the sheet bends.
 4. The sheet seals into a closed bag, with no edge at all. Every tail is now hidden, so this is the cheapest shape.
 
-::: figure fig:closing-sheet {fig=c1-05-closing-sheet width=1 alt="Four panels. First, loose lipids float in water. Second, they lie in a flat double sheet with a bare rim of tails all round. Third, the sheet bows into a bowl and the rim is smaller. Fourth, the sheet has closed into a round bag with no edge."}
+::: figure fig:c1-05-closing-sheet {fig=c1-05-closing-sheet width=1 alt="Four panels. First, loose lipids float in water. Second, they lie in a flat double sheet with a bare rim of tails all round. Third, the sheet bows into a bowl and the rim is smaller. Fourth, the sheet has closed into a round bag with no edge."}
 A flat bilayer has a costly rim of exposed tails. It closes into a bag to be rid of the rim. Not to scale.
 :::
 :::
@@ -39,7 +39,7 @@ Phospholipids in water arrange themselves into a double sheet, heads out and tai
 
 ## How do we know it is two molecules thick?
 
-The bilayer is far too thin to see with a light microscope, which cannot tell apart two points closer than about \qty{0.2}{\micro m}. Yet the two-layer plan was worked out in 1925, long before anyone could see a membrane, with a dish of water and a ruler, as @fig:gorter-grendel shows.
+The bilayer is far too thin to see with a light microscope, which cannot tell apart two points closer than about \qty{0.2}{\micro m}. Yet the two-layer plan was worked out in 1925, long before anyone could see a membrane, with a dish of water and a ruler, as @fig:c1-05-gorter-grendel shows.
 
 ::: evidence ev:two-layers-thick (Is the membrane one molecule thick or two?)
 *Question.* The red blood cell is wrapped in a skin of lipid. Is that skin one molecule thick, or two, or more?
@@ -55,7 +55,7 @@ The bilayer is far too thin to see with a light microscope, which cannot tell ap
 *Open.* Later work found that the benzene did not wash out all the lipid, and that the true surface of a red cell is larger than Gorter and Grendel thought. The two mistakes happened to pull the answer in opposite ways and nearly cancelled, so the clean result near two was partly luck. The conclusion of a bilayer held, and better methods have since confirmed it.
 :::
 
-::: figure fig:gorter-grendel {fig=c1-05-gorter-grendel width=0.85 alt="On the left, a small heap of red blood cells with an arrow to a trough of water that holds a thin film of lipid, pushed together by a bar. On the right, two squares: the film is drawn twice the area of the total cell surface, so the skin must be two layers."}
+::: figure fig:c1-05-gorter-grendel {fig=c1-05-gorter-grendel width=0.85 alt="On the left, a small heap of red blood cells with an arrow to a trough of water that holds a thin film of lipid, pushed together by a bar. On the right, two squares: the film is drawn twice the area of the total cell surface, so the skin must be two layers."}
 The 1925 experiment. The lipid from the cells, spread one molecule thick, covers about twice the area of the cells. So the skin is two layers. Not to scale.
 :::
 
@@ -69,10 +69,10 @@ $$ N = 2 \times \frac{\qty{1e6}{nm^2}}{\qty{0.643}{nm^2}} = \qty{3.1e6}{} $$
 lipids. A small bacterium has a surface near \qty{6}{\micro m^2}, so its skin is built from close to twenty million lipid molecules.
 :::
 
-::: check chk:heal
+::: check chk:c1-05-heal
 A clean cut from a fine needle through a cell membrane heals in a moment, with no repair machine. Which idea of this section explains the healing?
 :::
 
-::: check chk:thickness-units
+::: check chk:c1-05-thickness-units
 The membrane is about \qty{4}{nm} thick. Write this in micrometres, and say how it compares with the \qty{0.2}{\micro m} that a light microscope can just tell apart.
 :::

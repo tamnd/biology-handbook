@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.18pt" height="56.49pt" viewBox="0 0 362.18 56.49">
-<!-- figure c1-05-closing-sheet from figs/C1/c1-05-closing-sheet.py, function closing_sheet; fig:closing-sheet -->
-<metadata id="m3-figure">{"name": "c1-05-closing-sheet", "source": "figs/C1/c1-05-closing-sheet.py", "function": "closing_sheet", "labels": ["fig:closing-sheet"], "sha256": "d700eb7eaa9d498dfde283a6b58ed816e677b1196e80fc7051f569710f249531", "alt": "Four panels. Loose lipids float in water. They lie in a flat double sheet with a bare rim of tails all round. The sheet bows into a bowl and the rim is smaller. The sheet closes into a round bag with no edge."}</metadata>
+<!-- figure c1-05-closing-sheet from figs/C1/c1-05-closing-sheet.py, function closing_sheet; fig:c1-05-closing-sheet -->
+<metadata id="m3-figure">{"name": "c1-05-closing-sheet", "source": "figs/C1/c1-05-closing-sheet.py", "function": "closing_sheet", "labels": ["fig:c1-05-closing-sheet"], "sha256": "d700eb7eaa9d498dfde283a6b58ed816e677b1196e80fc7051f569710f249531", "alt": "Four panels. Loose lipids float in water. They lie in a flat double sheet with a bare rim of tails all round. The sheet bows into a bowl and the rim is smaller. The sheet closes into a round bag with no edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

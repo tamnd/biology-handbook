@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.19pt" height="173.97pt" viewBox="0 0 354.19 173.97">
-<!-- figure c1-05-summary-skin from figs/C1/c1-05-summary-skin.py, function summary_skin; fig:summary-skin -->
-<metadata id="m3-figure">{"name": "c1-05-summary-skin", "source": "figs/C1/c1-05-summary-skin.py", "function": "summary_skin", "labels": ["fig:summary-skin"], "sha256": "51d9ac6cff2b7d156f74b41e096516deacaadfd18c85822be996c428aa9d7033", "alt": "One picture built in four labelled steps, left to right: a single lipid with two ends; a closed bilayer bag; the bag with proteins set in it; and thin crooked arrows on the lipids and proteins to mark that the sheet moves. Below, a small inset of the fusion strip: a cell half one colour and half the other going to a fully mixed cell."}</metadata>
+<!-- figure c1-05-summary-skin from figs/C1/c1-05-summary-skin.py, function summary_skin; fig:c1-05-summary-skin -->
+<metadata id="m3-figure">{"name": "c1-05-summary-skin", "source": "figs/C1/c1-05-summary-skin.py", "function": "summary_skin", "labels": ["fig:c1-05-summary-skin"], "sha256": "51d9ac6cff2b7d156f74b41e096516deacaadfd18c85822be996c428aa9d7033", "alt": "One picture built in four labelled steps, left to right: a single lipid with two ends; a closed bilayer bag; the bag with proteins set in it; and thin crooked arrows on the lipids and proteins to mark that the sheet moves. Below, a small inset of the fusion strip: a cell half one colour and half the other going to a fully mixed cell."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

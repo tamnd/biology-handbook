@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.5pt" height="131.76pt" viewBox="0 0 350.5 131.76">
-<!-- figure c1-05-hide-from-water from figs/C1/c1-05-hide-from-water.py, function hide_from_water; fig:hide-from-water -->
-<metadata id="m3-figure">{"name": "c1-05-hide-from-water", "source": "figs/C1/c1-05-hide-from-water.py", "function": "hide_from_water", "labels": ["fig:hide-from-water"], "sha256": "b68b19b620dd23889be3bf0b88ea95e66cbba76d1dfde11f7c717dc3ffee382a", "sidecar": "54db531c1952efcaad474163de88e93bf3110c185da52d28b2abb9b40d4cce5e", "alt": "Three panels. A lone lipid tail in water with the water in a tidy ring around it. Many lipids gathered into a ball with heads out and tails to a dry centre, a micelle. Two rows of lipids back to back as a flat sheet, heads to the water and tails hidden in the middle."}</metadata>
+<!-- figure c1-05-hide-from-water from figs/C1/c1-05-hide-from-water.py, function hide_from_water; fig:c1-05-hide-from-water -->
+<metadata id="m3-figure">{"name": "c1-05-hide-from-water", "source": "figs/C1/c1-05-hide-from-water.py", "function": "hide_from_water", "labels": ["fig:c1-05-hide-from-water"], "sha256": "b68b19b620dd23889be3bf0b88ea95e66cbba76d1dfde11f7c717dc3ffee382a", "sidecar": "54db531c1952efcaad474163de88e93bf3110c185da52d28b2abb9b40d4cce5e", "alt": "Three panels. A lone lipid tail in water with the water in a tidy ring around it. Many lipids gathered into a ball with heads out and tails to a dry centre, a micelle. Two rows of lipids back to back as a flat sheet, heads to the water and tails hidden in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

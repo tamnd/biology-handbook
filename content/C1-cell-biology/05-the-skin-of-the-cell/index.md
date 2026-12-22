@@ -2,7 +2,7 @@
 title: The skin of the cell
 ---
 
-::: figure fig:opening-skin {fig=c1-05-opening-skin width=1 alt="A zoom in three steps. The first frame shows a whole round cell. The second frame shows a small square of its edge, a thin double line. The third frame shows that double line up close: two rows of lollipop shapes, tails to tails, with a few large blobs of protein set in the rows and one resting on top."}
+::: figure fig:c1-05-opening-skin {fig=c1-05-opening-skin width=1 alt="A zoom in three steps. The first frame shows a whole round cell. The second frame shows a small square of its edge, a thin double line. The third frame shows that double line up close: two rows of lollipop shapes, tails to tails, with a few large blobs of protein set in the rows and one resting on top."}
 Zoom in on the edge of a cell. The skin is a double sheet of lipids, only about four millionths of a millimetre thick, with proteins set in it. This chapter asks how so thin a sheet holds a cell together, and how it stays whole while its parts keep moving.
 :::
 
@@ -28,7 +28,7 @@ After this chapter you can:
 
 Answer these four questions first. If an answer does not come, read the place named after the question again. The answers are at the start of the solutions.
 
-::: check chk:ready
+::: check chk:c1-05-ready
 1. What is a cell, and what lies on the two sides of its membrane? (Volume S17, Chapter 4.)
 2. A water molecule has a positive end and a negative end. Oil has neither. Which of the two mixes with water, and why? (School chemistry.)
 3. A molecule wanders at random across a cell \qty{10}{\micro m} wide and takes about 5 seconds. How long does it need across a cell \qty{100}{\micro m} wide? (@sec:diffusion-takes-time, in Chapter 2 of this volume.)
@@ -37,9 +37,9 @@ Answer these four questions first. If an answer does not come, read the place na
 
 ## The map of the chapter
 
-The way through the chapter is in @fig:chapter-map. The lab stands after @sec:the-membrane-is-a-fluid, but you can start it today: it needs only a beetroot, hot water and a little time.
+The way through the chapter is in @fig:c1-05-chapter-map. The lab stands after @sec:the-membrane-is-a-fluid, but you can start it today: it needs only a beetroot, hot water and a little time.
 
-::: figure fig:chapter-map {fig=c1-05-chapter-map width=0.9 alt="A path with four stops. A molecule with two ends leads to the sheet that builds itself. From the sheet the path splits to a mosaic of proteins and to the membrane as a fluid, which join again at the living membrane. The lab hangs below the last stop."}
+::: figure fig:c1-05-chapter-map {fig=c1-05-chapter-map width=0.9 alt="A path with four stops. A molecule with two ends leads to the sheet that builds itself. From the sheet the path splits to a mosaic of proteins and to the membrane as a fluid, which join again at the living membrane. The lab hangs below the last stop."}
 The chapter builds the membrane in four steps: one lipid, a sheet of lipids, proteins in the sheet, and the sheet in motion.
 :::
 

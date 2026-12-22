@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.51pt" height="90.94pt" viewBox="0 0 320.51 90.94">
-<!-- figure c1-05-gorter-grendel from figs/C1/c1-05-gorter-grendel.py, function gorter_grendel; fig:gorter-grendel -->
-<metadata id="m3-figure">{"name": "c1-05-gorter-grendel", "source": "figs/C1/c1-05-gorter-grendel.py", "function": "gorter_grendel", "labels": ["fig:gorter-grendel"], "sha256": "dd7fa38c243be90a68a7c44154a82fac95a3da37ce6f55d9fc52e4c0c3b581f1", "sidecar": "84775dda47420a1cc1a6e756007208ce3b3e9c646475418d8656d9347a6b5ce1", "alt": "On the left a small heap of red blood cells with an arrow to a trough of water holding a thin film of lipid, pushed by a bar. On the right two squares: the lipid film is drawn twice the area of the cells, with a times two between them."}</metadata>
+<!-- figure c1-05-gorter-grendel from figs/C1/c1-05-gorter-grendel.py, function gorter_grendel; fig:c1-05-gorter-grendel -->
+<metadata id="m3-figure">{"name": "c1-05-gorter-grendel", "source": "figs/C1/c1-05-gorter-grendel.py", "function": "gorter_grendel", "labels": ["fig:c1-05-gorter-grendel"], "sha256": "dd7fa38c243be90a68a7c44154a82fac95a3da37ce6f55d9fc52e4c0c3b581f1", "sidecar": "84775dda47420a1cc1a6e756007208ce3b3e9c646475418d8656d9347a6b5ce1", "alt": "On the left a small heap of red blood cells with an arrow to a trough of water holding a thin film of lipid, pushed by a bar. On the right two squares: the lipid film is drawn twice the area of the cells, with a times two between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

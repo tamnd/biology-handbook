@@ -4,7 +4,7 @@ title: Solutions
 
 ## Are you ready?
 
-::: answer chk:ready
+::: answer chk:c1-05-ready
 1. A cell is the smallest unit that lives by itself or as a part of a body. On the inner side of its membrane is the cytoplasm. On the outer side is the water around the cell.
 2. Water mixes with water. Each water molecule has a positive end and a negative end, so it pulls on other water molecules and on anything with charge. Oil has no charge, so it will not mix.
 3. The cell is ten times as wide, so the time is $10^2 = 100$ times as long: about 500 seconds, or over 8 minutes.
@@ -13,53 +13,53 @@ title: Solutions
 
 ## Check yourself
 
-::: answer chk:salt-or-oil
+::: answer chk:c1-05-salt-or-oil
 Salt dissolves and oil does not. The oil is water-fearing: a chain of carbon and hydrogen has no charge, so water holds on to itself rather than make room for the oil.
 :::
 
-::: answer chk:soap-cleans
+::: answer chk:c1-05-soap-cleans
 Soap is amphipathic. Its water-fearing tails bury themselves in the grease while its water-loving heads face the wash water. So it wraps a drop of grease in a coat of heads that the water can carry away.
 :::
 
-::: answer chk:why-two-tails
+::: answer chk:c1-05-why-two-tails
 Two fat tails make the bottom of the molecule too wide to pack into a tight ball, so the lipids lie in flat double rows (a sheet) instead; one thin tail packs into a ball (a micelle).
 :::
 
-::: answer chk:heal
+::: answer chk:c1-05-heal
 The self-sealing of @prin:membranes-self-assemble. An open edge leaves tails exposed to water, which is a costly state, so the lipids close the hole on their own to hide the tails again.
 :::
 
-::: answer chk:thickness-units
+::: answer chk:c1-05-thickness-units
 \qty{4}{nm} is \qty{0.004}{\micro m}. That is about fifty times smaller than the \qty{0.2}{\micro m} a light microscope can just tell apart, so the bilayer cannot be seen as two layers with such a microscope.
 :::
 
-::: answer chk:why-not-sandwich
+::: answer chk:c1-05-why-not-sandwich
 A flat sheet of protein spread on each face would cover the lipid heads and keep them from the water. That breaks the rule that built the bilayer, which is that the water-loving heads must face the water.
 :::
 
-::: answer chk:which-kind
+::: answer chk:c1-05-which-kind
 It is an integral, transmembrane protein. Its water-fearing middle sits among the tails, and its water-loving parts stick out into the water on both faces of the sheet.
 :::
 
-::: answer chk:cold-membrane
+::: answer chk:c1-05-cold-membrane
 Drift in the sheet is a random walk driven by heat. A lower temperature means less heat energy, so the parts jostle less and take smaller, rarer steps. The mean square distance per unit time falls, so the colours take longer to mix.
 :::
 
-::: answer chk:flip-vs-slide
+::: answer chk:c1-05-flip-vs-slide
 A sideways step keeps the head in the water and the tail in the oil, so it costs almost nothing. A flip forces the water-loving head through the dry oily middle, the place the head avoids, which is costly. So one move is constant and the other is rare.
 :::
 
-::: answer chk:why-wash
+::: answer chk:c1-05-why-wash
 If you skip the wash, the colour from the cells cut at the surface sits in every tube, including the cold ones. The whole graph is lifted, and the control at \qty{20}{°C} is no longer near zero, so you cannot tell the real leak from the cutting damage.
 :::
 
-::: answer chk:control-beet
+::: answer chk:c1-05-control-beet
 The control shows how much colour leaks with no heat at all, from handling and from any cells still damaged by cutting. If that tube came out deep red, the leak you see in the hot tubes might be from cutting or poor washing, not from heat, and the test would be spoiled.
 :::
 
 ## Recall
 
-::: answer chk:recall
+::: answer chk:c1-05-recall
 1. A lipid is amphipathic when one part is water-loving and another is water-fearing. The head seeks water; the two tails avoid it.
 2. Water must build a tidy cage around the tail. Order is costly, so the water pays in order. Joining tails shrinks the cage and frees the water.
 3. The rim is where tails are exposed to water, which costs energy. Closing into a bag removes the rim, so the bag is the cheapest shape.
@@ -129,7 +129,7 @@ Part 1 is the ratio of the two rates. For part 2, ask what the water-loving head
 :::
 
 ::: hint exr:design-a-liposome
-Part 1: a water-loving medicine sits where the water is, not in the oily middle of the sheet. For part 2, look back at @sec:across-scales for the ways a cell stiffens its bilayer at high heat. For part 3, use that a membrane grows more fluid as it warms, so gentle heat at the tumour can make the bag leak where you want it.
+Part 1: a water-loving medicine sits where the water is, not in the oily middle of the sheet. For part 2, look back at @sec:the-skin-of-the-cell-across-scales for the ways a cell stiffens its bilayer at high heat. For part 3, use that a membrane grows more fluid as it warms, so gentle heat at the tumour can make the bag leak where you want it.
 :::
 
 ::: solution exr:design-a-liposome

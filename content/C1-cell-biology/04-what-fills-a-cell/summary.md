@@ -9,8 +9,8 @@ title: Summary
 - By count the cell is mostly water and ions; by mass it is mostly protein. Both are true, because one protein is thousands of times heavier than one water molecule.
 - Macromolecules fill a fifth to a third of the cytosol, at \qty{300}{} to \qty{400}{mg/mL}. This crowding slows large molecules about tenfold and pushes molecules together, so folding and binding happen more readily than in a dilute tube (@prin:crowding).
 - A home lab finds the water in a potato by drying it to a constant mass: about 79 percent (@lab:potato-water). A data lab builds the whole census from one table (@lab:ecoli-census).
-- From a single protein to a whole body, the mixture is the same: water as the medium, a crowd of big molecules in it (@sec:across-scales).
-- A cell is not a dilute bag of water, and its water is not mere filler (@sec:wrong-ideas).
+- From a single protein to a whole body, the mixture is the same: water as the medium, a crowd of big molecules in it (@sec:what-fills-a-cell-across-scales).
+- A cell is not a dilute bag of water, and its water is not mere filler (@sec:what-fills-a-cell-wrong-ideas).
 
 @fig:c1-04-summary puts the chapter on one picture.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="112.79pt" viewBox="0 0 377.57 112.79">
-<!-- figure c1-05-opening-skin from figs/C1/c1-05-opening-skin.py, function opening_skin; fig:opening-skin -->
-<metadata id="m3-figure">{"name": "c1-05-opening-skin", "source": "figs/C1/c1-05-opening-skin.py", "function": "opening_skin", "labels": ["fig:opening-skin"], "sha256": "568a1466521a384fb6104ec61b3d5d529bf4c55f80bda99c1207521f2d43fb05", "alt": "A zoom in three steps. A whole round cell, then a small square of its edge as a thin double line, then that line up close: two rows of lipids tail to tail with a few protein blobs set in them and one resting on top."}</metadata>
+<!-- figure c1-05-opening-skin from figs/C1/c1-05-opening-skin.py, function opening_skin; fig:c1-05-opening-skin -->
+<metadata id="m3-figure">{"name": "c1-05-opening-skin", "source": "figs/C1/c1-05-opening-skin.py", "function": "opening_skin", "labels": ["fig:c1-05-opening-skin"], "sha256": "568a1466521a384fb6104ec61b3d5d529bf4c55f80bda99c1207521f2d43fb05", "alt": "A zoom in three steps. A whole round cell, then a small square of its edge as a thin double line, then that line up close: two rows of lipids tail to tail with a few protein blobs set in them and one resting on top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
