@@ -60,9 +60,6 @@ Let all lengths of a body grow by the factor $k > 0$, with no change of shape. T
 The surface grows by $k^2$ and the volume by $k^3$. So their ratio grows by $k^2/k^3 = 1/k$.
 :::
 
-::: lean thm:surface-volume-scaling
-:::
-
 Read the words "with no change of shape" again. They are the way out. A cell that grows and also becomes flat, or long, or folded, is not in this theorem at all. Many of the giants of @sec:cells-that-escape go through that gap.
 
 ## An egg that cuts itself
