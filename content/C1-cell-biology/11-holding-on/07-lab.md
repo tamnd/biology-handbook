@@ -49,7 +49,7 @@ What to look for. Left, the cold control: cells still joined in sheets. Right, t
 Simulated result of @lab:cells-come-apart: the mean share of single cells for each treatment, with its standard error over five onions. Baking soda, which attacks the pectin glue most, frees the most cells. Lemon, which is acid, frees fewer than plain hot water. The program gave each onion the same true response.
 :::
 
-How do you write such a result? "In the cold control, 1 cell in 10 was single, so our press alone frees few cells. Hot water freed about half. Baking soda freed about four in five, far more than the others, with the errors well apart. Lemon freed fewer than plain hot water. This fits the idea that the cells are held by a pectin glue, which heat and alkali loosen and acid does not." Note what you counted: five onions in each group, not 50 cells. The 50 cells of one onion share that onion's history, so they count as one test, not fifty, exactly as in the onion lab of Chapter 2.
+How do you write such a result? "In the cold control, 1 cell in 10 was single, so our press by itself frees few cells. Hot water freed about half. Baking soda freed about four in five, far more than the others, with the errors well apart. Lemon freed fewer than plain hot water. This fits the idea that the cells are held by a pectin glue, which heat and alkali loosen and acid does not." Note what you counted: five onions in each group, not 50 cells. The 50 cells of one onion share that onion's history, so they count as one test, not fifty, exactly as in the onion lab of Chapter 2.
 
 ::: check chk:press-control
 Why is the cold cup, teased apart with the same press as the others, a better control than simply not pressing the cold block at all?

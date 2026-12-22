@@ -14,7 +14,7 @@ For each failure below, name the junction that has gone wrong.
 :::
 
 ::: exercise exr:tight-is-tight {level=1 kind=context}
-A friend says: "The tight junction must be the strongest join, or it would not be called tight." Answer in three sentences. Say what "tight" means here, name the joins that really bear the pull, and name the experiment that shows what the tight junction does.
+A friend says: "The tight junction must be the strongest join, or it would not be called tight." Answer in three sentences. Say what "tight" means here, name the joins that bear the pull, and name the experiment that shows what the tight junction does.
 :::
 
 ::: exercise exr:weigh-a-cell {level=1 kind=computation}
@@ -22,7 +22,7 @@ A skin cell is about a \qty{15}{\micro m} cube, with a density of \qty{1100}{kg/
 
 1. Find the mass and the weight of the cell. Use $g = \qty{9.8}{m/s^2}$.
 2. About how many cadherin bonds would it take to hold the weight of the cell?
-3. A cell has thousands of such bonds. What does this tell you about the forces a sheet of skin really meets each day, compared with the weight of its cells?
+3. A cell has thousands of such bonds. What does this tell you about the forces a sheet of skin meets each day, compared with the weight of its cells?
 :::
 
 ::: exercise exr:what-passes {level=1 kind=data}
@@ -47,7 +47,7 @@ The tunnel of a gap junction narrows to about \qty{1.4}{nm}. A glucose molecule 
 A desmosome holds a sheet against a pull $F$. Suppose the pull is shared equally among $n$ bonds, each of which can hold up to $f = \qty{40}{pN}$.
 
 1. Write the largest pull the desmosome can hold, in terms of $n$ and $f$.
-2. A skin cell meets a shear force of about \qty{10}{nN} in hard use. How many bonds must share it? 
+2. A skin cell meets a shear force of about \qty{10}{nN} in hard use. How many bonds must share it?
 3. Because each bond is weak and lets go on its own, the bonds take turns. Why does this let the sheet stretch a little without any bond being torn? Answer in words.
 :::
 
@@ -81,7 +81,7 @@ A class runs the lab of @lab:cells-come-apart. Here are invented means of the sh
 | Hot water, baking soda | 79 | 5 |
 | Hot water, lemon | 31 | 5 |
 
-1. Which treatment frees the most cells? Is the difference from hot water alone larger than the errors?
+1. Which treatment frees the most cells? Is the difference from plain hot water larger than the errors?
 2. The class writes: "Acid dissolves the glue." Does the lemon result support this? What does it suggest instead?
 3. The control is not zero. What does that tell you, and how would you lower it?
 :::

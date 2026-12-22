@@ -8,7 +8,7 @@ The belt is the **adherens junction**. Its rivet is a protein called a cadherin,
 
 The buttons are **desmosomes**. Here the rivet is a cadherin of another kind, desmoglein, which grips its partner desmocollin on the cell opposite. On the inside, a desmosome is not tied to actin but to a thick protein plaque, and from the plaque a cable of keratin, the tough fibre that also makes your hair and nails, runs deep into the cell. The desmosomes of a cell tie its keratin cables to those of all its neighbours. @fig:cadherins shows the two joins side by side.
 
-::: figure fig:cadherins width=0.9 {fig=c1-11-cadherins alt="Two panels. Left, an adherens junction: rod-shaped cadherins from two cells meet in the gap, and inside each cell a round catenin links the cadherin to a bundle of actin that runs along the top. Right, a desmosome: desmoglein and desmocollin meet in the gap, which has a dense line in the middle, and inside each cell a dense plaque anchors a thick keratin cable that loops away into the cell."}
+::: figure fig:cadherins {fig=c1-11-cadherins width=0.9 alt="Two panels. Left, an adherens junction: rod-shaped cadherins from two cells meet in the gap, and inside each cell a round catenin links the cadherin to a bundle of actin that runs along the top. Right, a desmosome: desmoglein and desmocollin meet in the gap, which has a dense line in the middle, and inside each cell a dense plaque anchors a thick keratin cable that loops away into the cell."}
 Left: the adherens junction, with cadherins tied through catenins to the actin belt. Right: the desmosome, with desmoglein and desmocollin tied through a plaque to keratin cables. The gap in the desmosome has a dense line down its middle, where the cadherins of the two cells meet. Not to scale.
 :::
 
@@ -53,7 +53,7 @@ Adherens junctions and desmosomes, not the tight junction, bear the force that p
 The cadherin grip needs calcium, and it can be attacked. In the disease pemphigus the body makes antibodies against its own desmoglein. This is not an outside poison but a mistake of the body's defences.
 
 ::: case case:pemphigus (When the body unpicks its own desmosomes)
-In pemphigus the immune system makes antibodies that bind desmoglein, the rivet of the desmosome, and stop it gripping its partner. The desmosomes of the skin come undone, the skin cells lose their hold on each other, and fluid collects between them. The skin and the lining of the mouth form blisters that break at a light touch and are slow to heal. Desmoglein-1 is the very protein that Waschke and his co-workers measured, and it was first found as the target of these antibodies [@waschke2007]. This story explains a disease. It is not medical advice.
+In pemphigus the immune system makes antibodies that bind desmoglein, the rivet of the desmosome, and stop it gripping its partner. The desmosomes of the skin come undone, the skin cells lose their hold on each other, and fluid collects between them. The skin and the lining of the mouth form blisters that break at a light touch and are slow to heal. Desmoglein-1 is the same protein that Waschke and his co-workers measured, and it was first found as the target of these antibodies [@waschke2007]. This story explains a disease. It is not medical advice.
 :::
 
 Pemphigus shows the chapter's lesson from the other side. We learn what the desmosomes are for by watching what happens when they are taken away one by one: the sheet that held together all your life comes apart.

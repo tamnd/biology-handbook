@@ -83,6 +83,10 @@ Năm củ hành tây là năm phép thử riêng biệt. 50 tế bào của mộ
 1. *Tight junction*. 2. Các *desmosome*. 3. Các *gap junction*. 4. Các *integrin* ở *basement membrane*.
 :::
 
+::: solution exr:name-the-join
+1. Một chỗ rỉ giữa các tế bào là một hỏng hóc của chỗ bịt kín, là *tight junction* (@prin:seal). 2. Các tế bào mất chỗ giữ nhau đã mất các mối nối chịu lực kéo, là các *desmosome* (@prin:rivets). 3. Các tế bào tim không còn kích cùng nhịp đã mất các *gap junction* chở tín hiệu (@prin:gap). 4. Một tấm trượt khỏi tấm đệm của nó đã mất các neo *integrin* vào *basement membrane* (@prin:anchor).
+:::
+
 ::: answer exr:tight-is-tight
 "Tight" nghĩa là kín trước chỗ rỉ, không phải mạnh trước một lực kéo. Các *adherens junction* và *desmosome* chịu lực kéo. Thí nghiệm chất đánh dấu của Farquhar và Palade cho thấy *tight junction* chặn một protein đi qua giữa các tế bào.
 :::
@@ -103,6 +107,10 @@ $V = (\qty{15e-6}{m})^3 = \qty{3.375e-15}{m^3}$. $m = \rho V = \qty{1100}{kg/m^3
 Ion potassium, cyclic AMP và glucose đều đi qua, vì mỗi cái nhỏ hơn hẳn \qty{1}{kDa}. Protein \qty{20}{kDa} không đi qua, vì nó lớn hơn hẳn giới hạn.
 :::
 
+::: solution exr:what-passes
+Một *gap junction* cho các phân tử tới khoảng \qty{1}{kDa} đi qua, bằng \qty{1000}{Da}. Ion potassium (\qty{39}{Da}), cyclic AMP (\qty{329}{Da}) và glucose (\qty{180}{Da}) đều thấp hơn hẳn giới hạn, nên cả ba đều đi qua. Protein nhỏ ở \qty{20}{kDa} gấp hai mươi lần giới hạn, nên nó ở lại trong tế bào (@prin:gap).
+:::
+
 ::: answer exr:pore-and-molecule
 1. Glucose, ở \qty{0.7}{nm}, lọt qua điểm \qty{1.4}{nm}; protein \qty{5}{nm} thì không. 2. Một bức ảnh tĩnh là một hình dạng đóng băng duy nhất và bỏ sót các nguyên tử chuyển động, và nó được đo trên một tinh thể, không phải trong một màng sống, nên khe thật có thể khác.
 :::
@@ -120,15 +128,19 @@ Ion potassium, cyclic AMP và glucose đều đi qua, vì mỗi cái nhỏ hơn 
 :::
 
 ::: answer exr:count-the-rivets
-1. Khoảng $200 \times 300 = \num{60000}$ liên kết. 2. $\qty{60000}{} \times \qty{40}{pN} = \qty{2.4e6}{pN} = \qty{2.4}{\micro N}$. 3. Các liên kết không cùng giữ một lúc, và mỗi cái có thể dưới lực tối đa của nó vào bất kì lúc nào.
+1. Khoảng $200 \times 300 = 60000$ liên kết. 2. $\qty{60000}{} \times \qty{40}{pN} = \qty{2.4e6}{pN} = \qty{2.4}{\micro N}$. 3. Các liên kết không cùng giữ một lúc, và mỗi cái có thể dưới lực tối đa của nó vào bất kì lúc nào.
 :::
 
 ::: solution exr:count-the-rivets
-$200 \times 300 = \num{60000}$. Tổng lực nếu tất cả cùng giữ ở \qty{40}{pN}: $\qty{60000}{} \times \qty{40e-12}{N} = \qty{2.4e-6}{N} = \qty{2.4}{\micro N}$. Độ bền thật nhỏ hơn vì các liên kết hình thành và đứt lần lượt, nên chỉ một phần giữ vào bất kì khoảnh khắc nào, và một liên kết gần đứt giữ ít hơn đỉnh của nó.
+$200 \times 300 = 60000$. Tổng lực nếu tất cả cùng giữ ở \qty{40}{pN}: $\qty{60000}{} \times \qty{40e-12}{N} = \qty{2.4e-6}{N} = \qty{2.4}{\micro N}$. Độ bền thật nhỏ hơn vì các liên kết hình thành và đứt lần lượt, nên chỉ một phần giữ vào bất kì khoảnh khắc nào, và một liên kết gần đứt giữ ít hơn đỉnh của nó.
 :::
 
 ::: answer exr:plane-of-split
 1. Chỗ tách phía trên: các *desmosome*, protein desmoglein. Chỗ tách phía dưới: các neo *integrin*, protein laminin hoặc chính integrin. 2. @sec:rivets-and-cables và @sec:anchored-to-the-ground. 3. Mặt phẳng là nơi mối nối yếu nhất nằm, và mỗi bệnh làm yếu một mối nối riêng, nên mặt phẳng chỉ về nguyên nhân.
+:::
+
+::: solution exr:plane-of-split
+1. Một chỗ tách giữa các tế bào của tấm trên là một hỏng hóc của các *desmosome*, mà đinh tán là desmoglein, như trong pemphigus (@case:pemphigus). Một chỗ tách giữa tấm và tấm đệm bên dưới là một hỏng hóc của các neo *integrin*, nơi laminin của *basement membrane* hoặc chính integrin bị khuyết tật (@case:blistering). 2. Chỗ tách phía trên được bàn ở @sec:rivets-and-cables, chỗ tách phía dưới ở @sec:anchored-to-the-ground. 3. Mỗi bệnh làm yếu một mối nối có tên, và mối nối đó định ra mặt phẳng nơi da tách ra, nên mặt phẳng chỉ thẳng về mối nối đã hỏng và gọi tên bệnh.
 :::
 
 ::: answer exr:calcium-test
@@ -149,6 +161,10 @@ Trung bình của bột nở hơn nước nóng 35, và các sai số ($\sqrt{5^
 
 ::: answer exr:gap-or-plasmodesma
 1. Một *gap junction* làm từ các protein connexin và băng qua khe giữa hai màng; một *plasmodesma* là chính màng và tế bào chất chạy xuyên qua vách dùng chung, với một ống lưới nội chất chạy dọc giữa. 2. Sự hội tụ, hay sự tương tự. 3. Một cây có thể mở rộng một *plasmodesma* để cho qua một phân tử lớn hơn nhiều so với giới hạn thường, thậm chí một protein.
+:::
+
+::: solution exr:gap-or-plasmodesma
+1. Một *gap junction* được dựng từ các protein connexin băng qua khe hẹp giữa hai màng tế bào; một *plasmodesma* là chính màng và tế bào chất của tế bào chạy xuyên qua vách dùng chung, với một ống lưới nội chất chạy dọc giữa (@cmp:channels). 2. Một sự giống nhau đến từ việc làm cùng một công việc, chứ không từ một tổ tiên chung, là sự hội tụ, hay sự tương tự. 3. Một cây có thể mở rộng một *plasmodesma* để cho qua một phân tử lớn hơn nhiều so với giới hạn \qty{1}{kDa} thường, thậm chí một protein; một *gap junction* thì không.
 :::
 
 ::: answer exr:leaky-kidney

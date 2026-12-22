@@ -18,7 +18,7 @@ Với mỗi hỏng hóc dưới đây, hãy gọi tên mối nối đã trục t
 :::
 
 ::: exercise exr:tight-is-tight {level=1 kind=context}
-Một người bạn nói: "Tight junction hẳn là mối nối mạnh nhất, nếu không nó đã không được gọi là tight (chặt)." Hãy trả lời trong ba câu. Nói "tight" ở đây nghĩa là gì, gọi tên các mối nối thật sự chịu lực kéo, và gọi tên thí nghiệm cho thấy *tight junction* làm gì.
+Một người bạn nói: "Tight junction hẳn là mối nối mạnh nhất, nếu không nó đã không được gọi là tight (chặt)." Hãy trả lời trong ba câu. Nói "tight" ở đây nghĩa là gì, gọi tên các mối nối chịu lực kéo, và gọi tên thí nghiệm cho thấy *tight junction* làm gì.
 :::
 
 ::: exercise exr:weigh-a-cell {level=1 kind=computation}
@@ -26,7 +26,7 @@ Một tế bào da là một khối lập phương cạnh khoảng \qty{15}{\mic
 
 1. Tìm khối lượng và trọng lượng của tế bào. Dùng $g = \qty{9.8}{m/s^2}$.
 2. Cần khoảng bao nhiêu liên kết cadherin để giữ trọng lượng của tế bào?
-3. Một tế bào có hàng nghìn liên kết như vậy. Điều này cho bạn biết gì về các lực mà một tấm da thật sự gặp mỗi ngày, so với trọng lượng của các tế bào của nó?
+3. Một tế bào có hàng nghìn liên kết như vậy. Điều này cho bạn biết gì về các lực mà một tấm da gặp mỗi ngày, so với trọng lượng của các tế bào của nó?
 :::
 
 ::: exercise exr:what-passes {level=1 kind=data}
@@ -85,7 +85,7 @@ Một lớp học chạy @lab:cells-come-apart. Dưới đây là các trung bì
 | Nước nóng, bột nở | 79 | 5 |
 | Nước nóng, chanh | 31 | 5 |
 
-1. Cách xử lí nào giải phóng nhiều tế bào nhất? Hiệu số so với riêng nước nóng có lớn hơn các sai số không?
+1. Cách xử lí nào giải phóng nhiều tế bào nhất? Hiệu số so với nước nóng thường có lớn hơn các sai số không?
 2. Lớp học viết: "Acid hoà tan chất keo." Kết quả của chanh có ủng hộ điều này không? Thay vào đó nó gợi ý điều gì?
 3. Đối chứng không bằng không. Điều đó cho bạn biết gì, và bạn sẽ hạ nó xuống bằng cách nào?
 :::

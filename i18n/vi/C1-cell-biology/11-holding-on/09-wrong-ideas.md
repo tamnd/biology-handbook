@@ -17,7 +17,7 @@ Chúng đều nối các tế bào, nhưng mỗi mối nối làm một việc k
 :::
 
 ::: misconception mis:membranes-touch (Các tế bào cạnh nhau chạm nhau, màng với màng)
-Ở chỗ bịt kín các màng có gặp nhau. Mọi nơi khác thì không. Ở một *adherens junction* một khe khoảng \qty{20}{nm} vẫn còn, và ở một *desmosome* khoảng \qty{24}{nm} [@farquhar1963]. Các tế bào được giữ chắc qua các khe này bởi các protein với tay băng qua. Chúng là những láng giềng gần bắt tay nhau trong tầm với của cánh tay, không phải những láng giềng ép sát vào nhau.
+Ở chỗ bịt kín các màng có gặp nhau. Mọi nơi khác thì không. Ở một *adherens junction* một khe khoảng \qty{20}{nm} vẫn còn, và ở một *desmosome* khoảng \qty{24}{nm} [@farquhar1963]. Các tế bào được giữ chắc qua các khe này bởi các protein với tay băng qua. Chúng là những láng giềng gần bắt tay nhau trong tầm với của cánh tay, không phải những láng giềng ép sát vào nhau. @sec:rivets-and-cables đo các khe này.
 :::
 
 ::: misconception mis:strong-bond (Một chất keo tốt cần các liên kết mạnh)

@@ -26,7 +26,7 @@ Bacteria, toxins or large food molecules from the gut could now cross between th
 :::
 
 ::: answer chk:seal-not-hold
-The seal is at the very top of the cell, a thin line. A pull on the whole sheet would act over the whole height of the cells, not just at that line. It seems unlikely that one thin line bears all the force. The next section shows that it does not.
+The seal is at the top of the cell, a thin line. A pull on the whole sheet would act over the whole height of the cells, not just at that line. It seems unlikely that one thin line bears all the force. The next section shows that it does not.
 :::
 
 ::: answer chk:cut-actin
@@ -62,7 +62,7 @@ The pectin glue between its cells has most likely been loosened, so the cells ho
 :::
 
 ::: answer chk:press-control
-The press itself frees some cells by force. A cold block with no press would not show this, so you could mistake force-freed cells for glue-freed ones. A cold block given the same press shows how many cells the press alone frees, which you then allow for in the warm cups.
+The press itself frees some cells by force. A cold block with no press would not show this, so you could mistake force-freed cells for glue-freed ones. A cold block given the same press shows how many cells the press by itself frees, which you then allow for in the warm cups.
 :::
 
 ::: answer chk:why-five
@@ -77,6 +77,10 @@ The five onions are the five separate tests. The 50 cells of one onion all share
 
 ::: answer exr:name-the-join
 1. The tight junction. 2. The desmosomes. 3. The gap junctions. 4. The integrins at the basement membrane.
+:::
+
+::: solution exr:name-the-join
+1. A leak between the cells is a failure of the seal, the tight junction (@prin:seal). 2. Cells that lose their hold on each other have lost the joins that bear the pull, the desmosomes (@prin:rivets). 3. Heart cells that no longer fire in step have lost the gap junctions that carry the signal (@prin:gap). 4. A sheet that slides off its mat has lost the integrin anchors to the basement membrane (@prin:anchor).
 :::
 
 ::: answer exr:tight-is-tight
@@ -99,6 +103,10 @@ $V = (\qty{15e-6}{m})^3 = \qty{3.375e-15}{m^3}$. $m = \rho V = \qty{1100}{kg/m^3
 Potassium ion, cyclic AMP and glucose all pass, because each is well under \qty{1}{kDa}. The \qty{20}{kDa} protein does not pass, because it is far above the limit.
 :::
 
+::: solution exr:what-passes
+The gap junction passes molecules up to about \qty{1}{kDa}, which is \qty{1000}{Da}. The potassium ion (\qty{39}{Da}), cyclic AMP (\qty{329}{Da}) and glucose (\qty{180}{Da}) are each well below the limit, so all three pass. The small protein at \qty{20}{kDa} is twenty times the limit, so it stays in the cell (@prin:gap).
+:::
+
 ::: answer exr:pore-and-molecule
 1. The glucose, at \qty{0.7}{nm}, fits through the \qty{1.4}{nm} point; the \qty{5}{nm} protein does not. 2. A static picture is a single frozen shape and leaves out the atoms that move, and it is measured on a crystal, not in a living membrane, so the true opening may differ.
 :::
@@ -116,15 +124,19 @@ The narrow point is \qty{1.4}{nm}. Glucose (\qty{0.7}{nm}) is half of that and p
 :::
 
 ::: answer exr:count-the-rivets
-1. About $200 \times 300 = \num{60000}$ bonds. 2. $\qty{60000}{} \times \qty{40}{pN} = \qty{2.4e6}{pN} = \qty{2.4}{\micro N}$. 3. The bonds do not all hold at once, and each may be below its top force at any moment.
+1. About $200 \times 300 = 60000$ bonds. 2. $\qty{60000}{} \times \qty{40}{pN} = \qty{2.4e6}{pN} = \qty{2.4}{\micro N}$. 3. The bonds do not all hold at once, and each may be below its top force at any moment.
 :::
 
 ::: solution exr:count-the-rivets
-$200 \times 300 = \num{60000}$. Total force if all held at \qty{40}{pN}: $\qty{60000}{} \times \qty{40e-12}{N} = \qty{2.4e-6}{N} = \qty{2.4}{\micro N}$. The real strength is less because the bonds form and break in turn, so only a share hold at any instant, and a bond near breaking holds less than its peak.
+$200 \times 300 = 60000$. Total force if all held at \qty{40}{pN}: $\qty{60000}{} \times \qty{40e-12}{N} = \qty{2.4e-6}{N} = \qty{2.4}{\micro N}$. The real strength is less because the bonds form and break in turn, so only a share hold at any instant, and a bond near breaking holds less than its peak.
 :::
 
 ::: answer exr:plane-of-split
 1. Upper split: desmosomes, protein desmoglein. Lower split: integrin anchors, protein laminin or the integrin itself. 2. @sec:rivets-and-cables and @sec:anchored-to-the-ground. 3. The plane is where the weakest join lies, and each disease weakens a particular join, so the plane points to the cause.
+:::
+
+::: solution exr:plane-of-split
+1. A split between the cells of the upper sheet is a failure of the desmosomes, whose rivet is desmoglein, as in pemphigus (@case:pemphigus). A split between the sheet and the mat below is a failure of the integrin anchors, where the laminin of the basement membrane or the integrin itself is at fault (@case:blistering). 2. The upper split is treated in @sec:rivets-and-cables, the lower in @sec:anchored-to-the-ground. 3. Each disease weakens one named join, and that join sets the plane where the skin splits, so the plane points straight to the failed join and names the disease.
 :::
 
 ::: answer exr:calcium-test
@@ -136,7 +148,7 @@ Cadherins need calcium to grip (@ev:one-bond-force). Wash it out of the test dis
 :::
 
 ::: answer exr:two-onions-apart
-1. Baking soda frees the most, 79 percent; it is 35 points above hot water (44), far more than the errors of 5 and 6. 2. The lemon result does not support "acid dissolves the glue": lemon (31) freed fewer than plain hot water (44). It suggests acid firms the glue, or at least does not loosen it. 3. The control at 12 percent means the press alone frees some cells; a gentler, equal press would lower it.
+1. Baking soda frees the most, 79 percent; it is 35 points above hot water (44), far more than the errors of 5 and 6. 2. The lemon result does not support "acid dissolves the glue": lemon (31) freed fewer than plain hot water (44). It suggests acid firms the glue, or at least does not loosen it. 3. The control at 12 percent means the press by itself frees some cells; a gentler, equal press would lower it.
 :::
 
 ::: solution exr:two-onions-apart
@@ -145,6 +157,10 @@ The baking soda mean beats hot water by 35, and the errors ($\sqrt{5^2+6^2} \app
 
 ::: answer exr:gap-or-plasmodesma
 1. A gap junction is made of connexin proteins and crosses the gap between two membranes; a plasmodesma is the membrane and cytoplasm themselves running through the shared wall, with a tube of endoplasmic reticulum down the middle. 2. Convergence, or analogy. 3. A plant can widen a plasmodesma to pass a molecule far larger than the usual limit, even a protein.
+:::
+
+::: solution exr:gap-or-plasmodesma
+1. A gap junction is built from connexin proteins that cross the narrow gap between two cell membranes; a plasmodesma is the cell's own membrane and cytoplasm running through the shared wall, with a tube of endoplasmic reticulum down its middle (@cmp:channels). 2. A likeness that comes from doing the same work, not from a shared ancestor, is convergence, or analogy. 3. A plant can widen a plasmodesma to pass a molecule far larger than the usual \qty{1}{kDa} limit, even a protein; a gap junction cannot.
 :::
 
 ::: answer exr:leaky-kidney

@@ -10,7 +10,7 @@ Một cây giải cùng bốn bài toán, nhưng nó xuất phát từ một ch�
 
 Chất keo là một lớp mỏng giữa các vách của hai tế bào cạnh nhau, là phiến giữa (*middle lamella*). Nó làm phần lớn từ pectin, một loại đường-acid dính, chất này đông thành gel khi các ion calcium bắc cầu nối các chuỗi của nó. Pectin là chính thứ làm đông mứt. Nơi phiến giữa mạnh, các tế bào giữ chặt. Nơi nó bị làm yếu, các tế bào rời ra, và mô trở nên mềm và bở. Đây là lí do một quả chín hay một quả nấu chín thì mềm: chất keo pectin của nó đã bị làm lỏng. Bạn tự thử điều này trong bài thực hành.
 
-::: figure fig:plant-wall width=0.85 {fig=c1-11-plant-wall alt="Hai tế bào thực vật cạnh nhau, mỗi tế bào có một vách dày. Giữa hai vách là một lớp mỏng dùng chung, là phiến giữa, được đánh dấu là chất keo. Xuyên qua hai vách chạy vài kênh hẹp nối phần bên trong của các tế bào. Một kênh được vẽ to: nó được lót bằng màng sinh chất của cả hai tế bào, liền một mạch xuyên qua vách, với một ống mỏng lưới nội chất chạy dọc tâm của nó."}
+::: figure fig:plant-wall {fig=c1-11-plant-wall width=0.85 alt="Hai tế bào thực vật cạnh nhau, mỗi tế bào có một vách dày. Giữa hai vách là một lớp mỏng dùng chung, là phiến giữa, được đánh dấu là chất keo. Xuyên qua hai vách chạy vài kênh hẹp nối phần bên trong của các tế bào. Một kênh được vẽ to: nó được lót bằng màng sinh chất của cả hai tế bào, liền một mạch xuyên qua vách, với một ống mỏng lưới nội chất chạy dọc tâm của nó."}
 Hai tế bào thực vật được nối bằng phiến giữa, là chất keo pectin giữa các vách của chúng. Các kênh hẹp, là các *plasmodesma*, băng qua các vách và nối phần bên trong còn sống. Một kênh được vẽ to: màng chạy xuyên qua nó liền một mạch, và một ống mỏng lưới nội chất luồn qua tâm của nó. Không theo tỉ lệ.
 :::
 

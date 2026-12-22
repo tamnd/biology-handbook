@@ -10,7 +10,7 @@ Các mối nối từ nãy đến giờ giữ tấm lại với nhau và bịt k
 
 Cái lỗ được dựng từ một protein gọi là connexin. Sáu connexin đứng thành một vòng trong màng và tạo thành một lỗ gọi là connexon. Một connexon ở tế bào này ghép vào một connexon ở tế bào đối diện, và hai cái tạo thành một đường hầm bắc cầu nối khe giữa các tế bào. Connexin của tim là connexin-43. @fig:gap-junction cho thấy một connexon và đường hầm.
 
-::: figure fig:gap-junction width=0.85 {fig=c1-11-gap-junction alt="Bên trái: sáu protein connexin nhìn từ trên xuống, xếp thành một vòng quanh một lỗ ở giữa. Bên phải: cùng cái đó nhìn từ cạnh bên, hai vòng đối mặt nhau qua một khe nhỏ, các lỗ của chúng thẳng hàng thành một đường hầm chạy từ bên trong tế bào trên xuống bên trong tế bào dưới. Một phân tử nhỏ đi qua; một protein lớn đã gập lại thì quá rộng và ở lại. Một thước đo đánh dấu chỗ hẹp nhất của đường hầm là 1,4 nanômét."}
+::: figure fig:gap-junction {fig=c1-11-gap-junction width=0.85 alt="Bên trái: sáu protein connexin nhìn từ trên xuống, xếp thành một vòng quanh một lỗ ở giữa. Bên phải: cùng cái đó nhìn từ cạnh bên, hai vòng đối mặt nhau qua một khe nhỏ, các lỗ của chúng thẳng hàng thành một đường hầm chạy từ bên trong tế bào trên xuống bên trong tế bào dưới. Một phân tử nhỏ đi qua; một protein lớn đã gập lại thì quá rộng và ở lại. Một thước đo đánh dấu chỗ hẹp nhất của đường hầm là 1,4 nanômét."}
 Bên trái: sáu connexin tạo thành một vòng, là connexon, với một lỗ chạy dọc ở giữa. Bên phải: hai connexon ghép qua khe tạo thành một đường hầm giữa các tế bào. Đường hầm thu hẹp còn khoảng \qty{1.4}{nm} [@maeda2009], đủ rộng cho các ion và các phân tử nhỏ nhưng không đủ cho một protein. Không theo tỉ lệ, trừ cái thước đo.
 :::
 
@@ -21,7 +21,7 @@ Bên trái: sáu connexin tạo thành một vòng, là connexon, với một l�
 Làm sao điều này được biết lâu trước khi có ai nhìn thấy cái lỗ? Werner Loewenstein và những người khác tiêm các loại thuốc nhuộm kích thước khác nhau vào một tế bào và xem loại nào trải sang các tế bào bên cạnh.
 
 ::: evidence ev:dye-coupling (Một phân tử lớn đến đâu còn đi qua được giữa các tế bào nối đôi?)
-*Câu hỏi.* Rõ ràng các phân tử đi từ tế bào này sang tế bào kế qua các *gap junction*. Có một kích thước mà trên đó chúng dừng không?
+*Câu hỏi.* Các phân tử đi từ tế bào này sang tế bào kế qua các *gap junction*. Có một kích thước mà trên đó chúng dừng không?
 
 *Phương pháp.* Các nhà nghiên cứu tiêm vào một tế bào trong một tấm một loại thuốc nhuộm phát huỳnh quang và xem, dưới kính hiển vi, liệu ánh sáng có trải sang các tế bào bên cạnh không. Họ lặp lại điều này với các thuốc nhuộm kích thước tăng dần.
 

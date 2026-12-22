@@ -13,7 +13,7 @@ They all join cells, but each does a different job, and a cell needs all of them
 :::
 
 ::: misconception mis:membranes-touch (Neighbouring cells touch, membrane to membrane)
-At the seal the membranes do meet. Everywhere else they do not. At an adherens junction a gap of about \qty{20}{nm} stays, and at a desmosome about \qty{24}{nm} [@farquhar1963]. The cells are held firmly across these gaps by proteins that reach over. They are near neighbours who shake hands at arm's length, not neighbours who press together.
+At the seal the membranes do meet. Everywhere else they do not. At an adherens junction a gap of about \qty{20}{nm} stays, and at a desmosome about \qty{24}{nm} [@farquhar1963]. The cells are held firmly across these gaps by proteins that reach over. They are near neighbours who shake hands at arm's length, not neighbours who press together. @sec:rivets-and-cables measures these gaps.
 :::
 
 ::: misconception mis:strong-bond (A good glue needs strong bonds)

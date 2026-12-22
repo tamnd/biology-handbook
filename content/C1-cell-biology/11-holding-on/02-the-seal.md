@@ -2,12 +2,12 @@
 title: The seal
 ---
 
-Take the leak first. The cells of your gut are not packed so tightly that nothing can slip between them. Left alone, there is a gap of some nanometres between one cell and the next, wide enough for water, salts and small molecules to pass. If the soup of the gut could take this road, it would reach the blood without ever passing through a cell, and the cell's careful choice of what to let in would count for nothing. The sheet closes this road near the top with a **tight junction**, a line where the membranes of the two cells are pressed together so hard that the gap between them vanishes.
+Take the leak first. The cells of your gut are not packed so tightly that nothing can slip between them. Left to themselves, there is a gap of some nanometres between one cell and the next, wide enough for water, salts and small molecules to pass. If the soup of the gut could take this road, it would reach the blood without ever passing through a cell, and the cell's careful choice of what to let in would count for nothing. The sheet closes this road near the top with a **tight junction**, a line where the membranes of the two cells are pressed together so hard that the gap between them vanishes.
 
 Farquhar and Palade saw the closure in the electron microscope. At the top band, the seal, the outer faces of the two membranes meet and join into a single dark line, and the space between the cells is wiped out over a short stretch [@farquhar1963]. But a picture of touching membranes does not prove that nothing gets through. For that they ran a tracer.
 
 ::: evidence ev:tracer (Does the seal stop a molecule going between the cells?)
-*Question.* The membranes look fused at the top band. Does this band actually block a molecule that tries to pass between the two cells?
+*Question.* The membranes look fused at the top band. Does this band block a molecule that tries to pass between the two cells?
 
 *Method.* Farquhar and Palade let the lumen of a gland or a kidney tubule fill with a strong solution of haemoglobin, a protein that shows up dark in the electron microscope. They waited, then fixed the tissue and looked at where the dark tracer had reached in the gaps between the cells.
 
@@ -22,7 +22,7 @@ Farquhar and Palade saw the closure in the electron microscope. At the top band,
 
 ## What makes the seal
 
-The seal is built from rows of proteins that run along the line where the two cells meet, like the two halves of a zip. The main one is **claudin**, a small protein that crosses the membrane four times. Claudins of one cell grip claudins of the cell opposite, and they line up into long strands. Where the strands of the two cells meet and interlock, the gap is closed. A second protein, occludin, sits in the strands with the claudins. On the inside of the cell, a large protein called ZO-1 ties the strands to the actin of the [[cell-cortex>|cell cortex]], so that the seal is held firm and can be built and taken apart where the cell needs it.
+The seal is built from rows of proteins that run along the line where the two cells meet, like the two halves of a zip. The main one is claudin, a small protein that crosses the membrane four times. Claudins of one cell grip claudins of the cell opposite, and they line up into long strands. Where the strands of the two cells meet and interlock, the gap is closed. A second protein, occludin, sits in the strands with the claudins. On the inside of the cell, a large protein called ZO-1 ties the strands to the actin of the [[cell-cortex>|cell cortex]], so that the seal is held firm and can be built and taken apart where the cell needs it.
 
 ::: mechanism mech:seal (How a tight junction shuts the gap)
 1. Claudin proteins sit in the membrane of each cell, near the top. Each crosses the membrane four times and shows two small loops on the outside.

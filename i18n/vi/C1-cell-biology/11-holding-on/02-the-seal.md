@@ -11,7 +11,7 @@ Hãy xét chỗ rỉ trước. Các tế bào ruột của bạn không xếp ch
 Farquhar và Palade thấy chỗ đóng này trong kính hiển vi điện tử. Ở dải trên cùng, chỗ bịt kín, mặt ngoài của hai màng gặp nhau và hợp lại thành một đường tối duy nhất, và khoảng không giữa các tế bào bị xoá đi trên một đoạn ngắn [@farquhar1963]. Nhưng một bức ảnh các màng chạm nhau không chứng minh được rằng không gì đi qua. Để chứng minh điều đó, họ chạy một chất đánh dấu.
 
 ::: evidence ev:tracer (Chỗ bịt kín có chặn một phân tử đi lách giữa các tế bào không?)
-*Câu hỏi.* Các màng trông như hợp lại ở dải trên cùng. Dải này có thật sự chặn một phân tử cố đi lách giữa hai tế bào không?
+*Câu hỏi.* Các màng trông như hợp lại ở dải trên cùng. Dải này có chặn một phân tử cố đi lách giữa hai tế bào không?
 
 *Phương pháp.* Farquhar và Palade cho lòng của một tuyến hay một ống thận chứa đầy một dung dịch đậm đặc haemoglobin, một protein hiện lên tối trong kính hiển vi điện tử. Họ chờ, rồi cố định mô và nhìn xem chất đánh dấu tối đã tới đâu trong các khe giữa các tế bào.
 
@@ -26,7 +26,7 @@ Farquhar và Palade thấy chỗ đóng này trong kính hiển vi điện tử.
 
 ## Cái gì tạo nên chỗ bịt kín
 
-Chỗ bịt kín được dựng từ các hàng protein chạy dọc theo đường nơi hai tế bào gặp nhau, như hai nửa của một khoá kéo. Protein chính là **claudin**, một protein nhỏ băng qua màng bốn lần. Các claudin của tế bào này nắm lấy các claudin của tế bào đối diện, và chúng xếp hàng thành những sợi dài. Nơi các sợi của hai tế bào gặp nhau và cài vào nhau, khe bị đóng lại. Một protein thứ hai, occludin, nằm trong các sợi cùng với claudin. Ở phía trong tế bào, một protein lớn gọi là ZO-1 buộc các sợi vào actin của [[cell-cortex>|*cell cortex*]] (lớp actin ngay dưới màng tế bào), để chỗ bịt kín được giữ chắc và có thể được dựng lên hoặc tháo ra ở nơi tế bào cần.
+Chỗ bịt kín được dựng từ các hàng protein chạy dọc theo đường nơi hai tế bào gặp nhau, như hai nửa của một khoá kéo. Protein chính là claudin, một protein nhỏ băng qua màng bốn lần. Các claudin của tế bào này nắm lấy các claudin của tế bào đối diện, và chúng xếp hàng thành những sợi dài. Nơi các sợi của hai tế bào gặp nhau và cài vào nhau, khe bị đóng lại. Một protein thứ hai, occludin, nằm trong các sợi cùng với claudin. Ở phía trong tế bào, một protein lớn gọi là ZO-1 buộc các sợi vào actin của [[cell-cortex>|*cell cortex*]] (lớp actin ngay dưới màng tế bào), để chỗ bịt kín được giữ chắc và có thể được dựng lên hoặc tháo ra ở nơi tế bào cần.
 
 ::: mechanism mech:seal (Một tight junction đóng khe như thế nào)
 1. Các protein claudin nằm trong màng của mỗi tế bào, gần phần trên. Mỗi protein băng qua màng bốn lần và lộ hai quai nhỏ ở phía ngoài.

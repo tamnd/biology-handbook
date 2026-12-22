@@ -6,7 +6,7 @@ The joins so far hold the sheet together and seal it. None of them lets one cell
 
 The pore is built from a protein called connexin. Six connexins stand in a ring in the membrane and make a pore called a connexon. A connexon in one cell docks onto a connexon in the cell opposite, and the two make one tunnel that bridges the gap between the cells. The connexin of the heart is connexin-43. @fig:gap-junction shows a connexon and the tunnel.
 
-::: figure fig:gap-junction width=0.85 {fig=c1-11-gap-junction alt="Left: six connexin proteins seen from above, arranged in a ring around a central pore. Right: the same seen from the side, two rings facing each other across a small gap, their pores lined up into one tunnel that runs from the inside of the upper cell to the inside of the lower cell. A small molecule passes through; a large folded protein is too wide and stays. A ruler marks the narrowest part of the tunnel as 1.4 nanometres."}
+::: figure fig:gap-junction {fig=c1-11-gap-junction width=0.85 alt="Left: six connexin proteins seen from above, arranged in a ring around a central pore. Right: the same seen from the side, two rings facing each other across a small gap, their pores lined up into one tunnel that runs from the inside of the upper cell to the inside of the lower cell. A small molecule passes through; a large folded protein is too wide and stays. A ruler marks the narrowest part of the tunnel as 1.4 nanometres."}
 Left: six connexins make a ring, the connexon, with a pore down the middle. Right: two connexons dock across the gap to make one tunnel between the cells. The tunnel narrows to about \qty{1.4}{nm} [@maeda2009], wide enough for ions and small molecules but not for a protein. Not to scale apart from the ruler.
 :::
 
@@ -17,7 +17,7 @@ The tunnel is narrow. The clearest measure comes from the first connexon whose s
 How was this known long before anyone saw the pore? Werner Loewenstein and others injected dyes of different sizes into one cell and watched which spread to its neighbours.
 
 ::: evidence ev:dye-coupling (How large a molecule can pass between coupled cells?)
-*Question.* Molecules clearly pass from one cell to the next through gap junctions. Is there a size above which they stop?
+*Question.* Molecules pass from one cell to the next through gap junctions. Is there a size above which they stop?
 
 *Method.* Researchers injected a single cell in a sheet with a fluorescent dye and watched, under the microscope, whether the glow spread into the neighbouring cells. They repeated this with dyes of increasing size.
 
@@ -27,7 +27,7 @@ How was this known long before anyone saw the pore? Werner Loewenstein and other
 
 *Rules out.* It rules out a door with no size limit. The gap junction passes small molecules and holds back large ones.
 
-*Open.* The exact limit depends on the kind of connexin and on the shape and charge of the molecule, not on its mass alone. The simple figure of \qty{1}{kDa} is an average.
+*Open.* The exact limit depends on the kind of connexin and on the shape and charge of the molecule, not on its mass by itself. The simple figure of \qty{1}{kDa} is an average.
 :::
 
 This answers the second question you predicted at the start of the chapter. A small dye injected into one cell spreads to the ring of cells that touch it, and then to their neighbours, through the gap junctions, within a minute. It does not reach the whole sheet at once, and it does not stay in the one cell. A large dye, or a protein, stays where you put it.

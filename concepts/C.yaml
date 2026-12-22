@@ -71,51 +71,51 @@
     en: epithelium
   forms:
     en: [epithelia]
-  home: C1/11-holding-on
+  home: C1/11-holding-on/01-a-sheet-that-does-not-leak
   prerequisites: [cell]
 - id: tight-junction
   term:
     en: tight junction
-  home: C1/11-holding-on
+  home: C1/11-holding-on/02-the-seal
   prerequisites: [epithelium]
 - id: adherens-junction
   term:
     en: adherens junction
-  home: C1/11-holding-on
+  home: C1/11-holding-on/03-rivets-and-cables
   prerequisites: [epithelium]
 - id: desmosome
   term:
     en: desmosome
-  home: C1/11-holding-on
+  home: C1/11-holding-on/03-rivets-and-cables
   prerequisites: [adherens-junction]
 - id: gap-junction
   term:
     en: gap junction
-  home: C1/11-holding-on
+  home: C1/11-holding-on/04-doors-between-cells
   prerequisites: [epithelium]
 - id: extracellular-matrix
   term:
     en: extracellular matrix
   forms:
     en: [extracellular matrices]
-  home: C1/11-holding-on
+  home: C1/11-holding-on/05-anchored-to-the-ground
   prerequisites: [cell]
 - id: integrin
   term:
     en: integrin
-  home: C1/11-holding-on
+  home: C1/11-holding-on/05-anchored-to-the-ground
   prerequisites: [extracellular-matrix]
 - id: basement-membrane
   term:
     en: basement membrane
-  home: C1/11-holding-on
+  home: C1/11-holding-on/05-anchored-to-the-ground
   prerequisites: [extracellular-matrix, epithelium]
 - id: plasmodesma
   term:
     en: plasmodesma
   forms:
     en: [plasmodesmata]
-  home: C1/11-holding-on
+  home: C1/11-holding-on/06-the-plant-wall
   prerequisites: [cell]
 - id: prokaryote
   term:
