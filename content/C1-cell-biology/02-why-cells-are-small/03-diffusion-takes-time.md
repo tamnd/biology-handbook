@@ -4,7 +4,7 @@ title: Diffusion takes time
 
 Put a drop of food colour on a cup of clear jelly. After an hour the colour is a thin blue layer. Come back after four hours, and you would expect a layer four times as thick. It is only about twice as thick. The colour did not run out of force, because it never had any. Each dye molecule is knocked about by the water, and it has no idea where "down" is.
 
-That is [[diffusion>]]: a spread that comes from random motion and from nothing else. Inside a cell, most small things move in this way. To see how far random motion goes, we follow one molecule.
+That is **diffusion**: a spread that comes from random motion and from nothing else. Inside a cell, most small things move in this way. To see how far random motion goes, we follow one molecule.
 
 ## The walk of one molecule
 

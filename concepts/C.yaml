@@ -77,7 +77,7 @@
   term:
     en: diffusion
     vi: khuếch tán
-  home: C1/02-why-cells-are-small
+  home: C1/02-why-cells-are-small/03-diffusion-takes-time
   prerequisites: [cell]
   first_met: S9
 - id: selective-permeability
