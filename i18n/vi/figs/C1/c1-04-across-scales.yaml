@@ -1,0 +1,9 @@
+# C1, Chapter 4, fig:across-scales. Vietnamese labels.
+'\text{one protein}': '\text{một protein}'
+'\text{a bacterium}': '\text{một vi khuẩn}'
+'\text{a human cell}': '\text{một tế bào người}'
+'\text{a human body}': '\text{một cơ thể người}'
+'\text{about } 60\%\ \text{water}': '\text{khoảng } 60\%\ \text{nước}'
+'\text{living things}': '\text{sinh vật}'
+'\text{mostly water}': '\text{phần lớn là nước}'
+'not to scale': 'không theo tỉ lệ'

@@ -41,13 +41,67 @@
     en: random walk
   home: C1/02-why-cells-are-small
   prerequisites: [diffusion-time]
+- id: cytosol
+  term:
+    en: cytosol
+  home: C1/04-what-fills-a-cell/01-mostly-water
+  prerequisites: [cell]
+- id: molecular-crowding
+  term:
+    en: molecular crowding
+  home: C1/04-what-fills-a-cell/05-the-crowded-cell
+  prerequisites: [macromolecule, diffusion-time]
+- id: diffusion
+  term:
+    en: diffusion
+    vi: khuếch tán
+  home: C1/02-why-cells-are-small
+  prerequisites: [cell]
+  first_met: S9
+- id: selective-permeability
+  term:
+    en: selective permeability
+  home: C1/06-in-and-out/02-across-the-membrane
+  prerequisites: [diffusion]
 - id: osmosis
   term:
     en: osmosis
     vi: thẩm thấu
-  home: C1/06-in-and-out
+  home: C1/06-in-and-out/03-osmosis
   prerequisites: [diffusion]
   first_met: S9
+- id: tonicity
+  term:
+    en: tonicity
+  home: C1/06-in-and-out/04-tonicity
+  prerequisites: [osmosis]
+- id: facilitated-diffusion
+  term:
+    en: facilitated diffusion
+  home: C1/06-in-and-out/05-channels-carriers-and-pumps
+  prerequisites: [diffusion, selective-permeability]
+- id: ion-channel
+  term:
+    en: ion channel
+  home: C1/06-in-and-out/05-channels-carriers-and-pumps
+  prerequisites: [facilitated-diffusion]
+- id: carrier-protein
+  term:
+    en: carrier protein
+  home: C1/06-in-and-out/05-channels-carriers-and-pumps
+  prerequisites: [facilitated-diffusion]
+- id: active-transport
+  term:
+    en: active transport
+    vi: vận chuyển chủ động
+  home: C1/06-in-and-out/05-channels-carriers-and-pumps
+  prerequisites: [carrier-protein]
+  first_met: S9
+- id: sodium-potassium-pump
+  term:
+    en: sodium-potassium pump
+  home: C1/06-in-and-out/06-the-sodium-pump
+  prerequisites: [active-transport]
 - id: mitosis
   term:
     en: mitosis
@@ -96,6 +150,28 @@
     vi: xuất bào
   home: C1/08-the-export-route/04-packing-and-release
   prerequisites: [secretory-granule]
+- id: prokaryote
+  term:
+    en: prokaryote
+  home: C1/03-two-plans-of-cells/02-two-floor-plans
+  prerequisites: [cell]
+  first_met: S17
+- id: eukaryote
+  term:
+    en: eukaryote
+  home: C1/03-two-plans-of-cells/02-two-floor-plans
+  prerequisites: [prokaryote]
+  first_met: S17
+- id: ribosome
+  term:
+    en: ribosome
+  home: C1/03-two-plans-of-cells/01-what-every-cell-has
+  prerequisites: [cell]
+- id: three-domains
+  term:
+    en: three domains of life
+  home: C1/03-two-plans-of-cells/03-the-three-domains
+  prerequisites: [prokaryote, eukaryote]
 
 # C2 Molecular Biology of the Cell
 - id: nuclear-import
