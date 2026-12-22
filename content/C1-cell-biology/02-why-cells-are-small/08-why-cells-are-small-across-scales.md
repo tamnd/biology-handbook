@@ -2,9 +2,9 @@
 title: Across scales
 ---
 
-Take one rule, "ten times as far takes a hundred times as long", and walk with it from a molecule to a sea. @fig:across-scales shows the stops.
+Take one rule, "ten times as far takes a hundred times as long", and walk with it from a molecule to a sea. @fig:c1-02-across-scales shows the stops.
 
-::: figure fig:across-scales {fig=c1-02-across-scales width=1 alt="Six stops on a line of lengths, from left to right: a protein in a bacterium, a body cell beside a capillary, a small flat animal, a mammal with lungs and heart, a leaf, and a sea with a current. At each stop a short crooked arrow marks diffusion and a long smooth arrow marks a flow."}
+::: figure fig:c1-02-across-scales {fig=c1-02-across-scales width=1 alt="Six stops on a line of lengths, from left to right: a protein in a bacterium, a body cell beside a capillary, a small flat animal, a mammal with lungs and heart, a leaf, and a sea with a current. At each stop a short crooked arrow marks diffusion and a long smooth arrow marks a flow."}
 At each size the last step is a random walk. From about a millimetre up, a flow brings the goods to it. Not to scale.
 :::
 

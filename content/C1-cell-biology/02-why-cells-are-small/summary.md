@@ -9,8 +9,8 @@ title: Summary
 - Cells go past the limit when they are not round, full and still. They are flat, long, stirred, folded or mostly empty (@cmp:ways-out), and the last step of diffusion stays short.
 - The rule gives an upper limit and not the size itself. Most body cells stay far below it. In yeast, a cell that grew too large worked badly because its DNA could not keep up with its volume (@ev:large-yeast).
 - A home lab can answer a real question about cell size when you compare like with like, count onions and not cells, and give the uncertainty (@lab:onion-cheek). In jelly the rim of colour has the same depth in cubes of all sizes (@lab:dye-in-gel).
-- From a bacterium to a sea the last step is a random walk, and a flow brings the goods to it (@sec:across-scales).
-- Molecules do not know where they are needed, and diffusion has no fixed speed (@sec:wrong-ideas).
+- From a bacterium to a sea the last step is a random walk, and a flow brings the goods to it (@sec:why-cells-are-small-across-scales).
+- Molecules do not know where they are needed, and diffusion has no fixed speed (@sec:why-cells-are-small-wrong-ideas).
 
 @fig:summary-two-rules puts the chapter on one line.
 
@@ -52,7 +52,7 @@ The chapter in one picture. Cover the right half, and say from memory how each g
 
 Close the book and answer on paper. The last three questions go back to earlier chapters.
 
-::: check chk:recall
+::: check chk:c1-02-recall
 1. What stays the same from mouse to elephant, and what changes?
 2. A round cell becomes three times as wide. What happens to its surface, to its volume and to their ratio?
 3. Why is the mean place of many random walkers a bad measure of how far they went?

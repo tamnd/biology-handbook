@@ -4,7 +4,7 @@ title: Solutions
 
 ## Are you ready?
 
-::: answer chk:ready
+::: answer chk:c1-02-ready
 1. A cell is the smallest unit that lives by itself or as a part of a body. On the inner side of its membrane is the cytoplasm. On the outer side is the water around the cell.
 2. The random motion of the ink and the water moved it. This is diffusion, with some help from small currents.
 3. There are 1,000 micrometres in a millimetre, so \qty{0.05}{mm} is \qty{50}{\micro m}.
@@ -85,7 +85,7 @@ The question is about onions, and there are five of them in each group. Three ce
 The time is 16 times as long, so the depth is $\sqrt{16} = 4$ times as large: about \qty{5.2}{mm}.
 :::
 
-::: answer chk:recall
+::: answer chk:c1-02-recall
 1. The size of most kinds of cells stays the same. The number of cells changes.
 2. The surface becomes 9 times as large and the volume 27 times. The ratio becomes one third.
 3. Walkers to the right and to the left cancel, so the mean place is zero although each walker is far away.
