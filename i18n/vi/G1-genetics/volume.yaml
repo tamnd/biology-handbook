@@ -1,0 +1,19 @@
+code: G1
+title: Di truyền học
+slug: genetics
+source: content/G1-genetics/volume.yaml
+source_hash: 84376b34
+translator: agent:g1-c1-01
+reviewed_by: ""
+description: >-
+  Con cái giống cha mẹ nhưng không bao giờ là bản sao của cha mẹ. Từ những phép đếm đậu, ruồi và người, và từ rất lâu trước khi ai biết gene được làm nên từ gì, các nhà di truyền học đã phát hiện rằng di truyền đến theo từng đơn vị, rằng các đơn vị nằm thành một hàng trên nhiễm sắc thể, và chúng cách nhau bao xa. Sau tập này bạn có thể dự đoán đời con của một phép lai, kiểm tra dự đoán bằng một phép đếm, lập bản đồ ba gene từ các thể tái tổ hợp của chúng, và đọc ra kiểu hình có khả năng cùng một nguy cơ từ một phả hệ. Bạn cũng có thể phân biệt khoa học với những cách nó từng bị dùng để chống lại con người.
+level: undergraduate
+year: 1
+budget: 460
+prerequisites: [C1, S18]
+math3: [S21]
+physics3: []
+lean_lib: G1
+status: draft
+chapters:
+  - 01-like-and-unlike

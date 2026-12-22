@@ -1,0 +1,19 @@
+---
+title: Across scales
+---
+
+One idea runs through the whole chapter: heredity is carried by discrete units, and the same units show themselves at every scale, from a single cross to a whole population. What changes from scale to scale is the method you use to read them. @fig:g1-01-across-scales sets the scales out together.
+
+::: figure fig:g1-01-across-scales {fig=g1-01-across-scales width=1 alt="A ladder of four levels, drawn from bottom to top. The lowest level, the unit, shows a single small tag and is labelled the gene, studied in the cell and molecule volumes. The next level, the organism, shows one plant carrying a set of tags, labelled its genotype. The next level, the cross, shows two parents and a tray of offspring in a roughly three to one pattern, labelled read by counting a cross. The top level, the population, shows many plants of different kinds with an arrow for selection, labelled read by selection and by pedigrees. A note on the right says the same unit is seen at every level."}
+The scales of heredity. A unit sits inside one organism as part of its genotype; a cross between two organisms shows the units sorting into ratios; a population shows selection moving the mix of units. The unit is the same thing throughout; only the way you see it changes.
+:::
+
+At the smallest scale is the single unit of heredity. In this chapter it is an abstract thing, known only by what it does: carried whole, hidden or shown, handed on unchanged. Later volumes give it a body. The unit sits on a chromosome, which Volume C1 showed you inside the nucleus, and it is written in DNA. The chapter has deliberately not opened the unit up. It has shown only that there must be one, from the way traits behave.
+
+One step up is the single organism and its genotype, the full set of units it carries. You never see the genotype directly. You see the phenotype, the organism as conditions have made it, and from the phenotype you reason back to the genotype. Darwin's common-looking first-generation snapdragons had a genotype that held the peloric unit unseen; only the next generation revealed it. Reading a genotype from a phenotype is a large part of the work of genetics, and the rest of the volume is full of it.
+
+One step up again is the cross: two organisms bred together, and their offspring counted. This is the scale at which single units are easiest to read, because the ratios in the offspring, close to three to one in Darwin's snapdragons, come straight from how the units pair and separate. Chapter 2 works at this scale with Mendel's peas, and most of the volume after it reads crosses of two, then three, units at a time. A cross is the microscope of genetics: it resolves the single unit.
+
+At the largest scale is the population: many organisms, many genotypes, mixed and breeding over many generations. Here you no longer follow single units but the whole mixture of them, and you read it by selection, as Johannsen read his bag of beans, or by tracing families through a pedigree, which comes later in the volume. This is the scale of plant and animal breeding and of evolution itself, where the swamping that defeated blending does not happen, because units keep their identity and are not diluted away. The same unit that a cross resolves one at a time is what selection shifts a population-full at a time.
+
+So heredity, like the cell in Volume C1, is best understood by choosing the right scale for the question. To see a single unit, count a cross. To see heredity change over time, watch a population. To see what the unit is made of, go down to the chromosome and the molecule in the cell volumes. No one scale shows everything, and the craft of the geneticist is to move between them, knowing that the discrete unit of heredity is the thread that ties them together.

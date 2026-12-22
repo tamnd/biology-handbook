@@ -1,5 +1,37 @@
 # The concept registry of shelf G, Genes and genomes (concepts/README.md, docs/content-format.md).
-# The plans of the volumes of this shelf are not written yet, so the shelf has no concepts.
-# A volume adds its concepts in a pull request when its plan is written and before its chapters start.
+# G1 Genetics, Chapter 1 "Like and unlike" adds the first concepts of the shelf.
 
-[]
+- id: heredity
+  term:
+    en: heredity
+    vi: di truyền
+  home: G1/01-like-and-unlike/01-the-puzzle-of-resemblance
+  prerequisites: [inherited-trait]
+- id: variation
+  term:
+    en: variation
+    vi: biến dị
+  home: G1/01-like-and-unlike/01-the-puzzle-of-resemblance
+  prerequisites: [trait]
+- id: blending-inheritance
+  term:
+    en: blending inheritance
+    vi: di truyền hoà hợp
+  home: G1/01-like-and-unlike/02-why-blending-fails
+  prerequisites: [heredity, variation]
+- id: pure-line
+  term:
+    en: pure line
+    vi: dòng thuần chủng
+  forms:
+    en: [pure lines]
+  home: G1/01-like-and-unlike/04-johannsens-beans
+  prerequisites: [heredity]
+- id: unit-of-heredity
+  term:
+    en: unit of heredity
+    vi: đơn vị di truyền
+  forms:
+    en: [units of heredity]
+  home: G1/01-like-and-unlike/05-genotype-and-phenotype
+  prerequisites: [heredity]

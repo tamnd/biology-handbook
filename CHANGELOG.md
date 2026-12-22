@@ -4,6 +4,12 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.6.1 (2026-12-23)
+
+### Added
+
+- Volume G1 Genetics starts. Chapter 1, "Like and unlike", in English and Vietnamese, with its figures. It sets the central puzzle of heredity: offspring resemble their parents yet never copy them, a trait can hide for a generation and return whole, and blending inheritance cannot explain that return. It covers Darwin's snapdragons, Johannsen's pure lines of beans of 1903, and the difference between the genotype and the phenotype. The volume ships with the first five concepts of shelf G.
+
 ## v0.5.2 (2026-12-23)
 
 ### Added

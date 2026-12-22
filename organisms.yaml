@@ -42,6 +42,12 @@
   common:
     en: green anole
   taxid: 28377
+- id: antirrhinum-majus
+  name: Antirrhinum majus
+  common:
+    en: snapdragon
+  taxid: 4151
+  note: The garden snapdragon. Darwin crossed its common flower with the rare radially symmetric peloric form; G1 types his counts.
 - id: apis-cerana
   name: Apis cerana
   common:
@@ -365,6 +371,13 @@
   name: Penicillium rubens
   taxid: 1108849
   note: The mould of Fleming. Older books write Penicillium notatum or Penicillium chrysogenum.
+- id: phaseolus-vulgaris
+  name: Phaseolus vulgaris
+  common:
+    en: common bean
+    vi: đậu cô ve
+  taxid: 3885
+  note: The bean of the pure-line work of Johannsen; his Princess bean is a dwarf variety of this species. Also called French bean or green bean.
 - id: pisum-sativum
   name: Pisum sativum
   common:

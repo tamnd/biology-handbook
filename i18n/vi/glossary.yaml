@@ -1227,6 +1227,22 @@ entries:
     home: S18
     source: university textbooks
     note: dòng thuần is also in use
+  - en: heredity
+    vi: di truyền
+    home: G1
+    source: GDPT 2018
+  - en: variation
+    vi: biến dị
+    home: G1
+    source: GDPT 2018
+  - en: blending inheritance
+    vi: di truyền hoà hợp
+    home: G1
+    source: university textbooks
+  - en: unit of heredity
+    vi: đơn vị di truyền
+    home: G1
+    source: university textbooks
   - en: independent assortment
     vi: phân li độc lập
     home: S18
