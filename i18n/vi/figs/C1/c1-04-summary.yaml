@@ -1,0 +1,10 @@
+# C1, Chapter 4, fig:summary. Vietnamese labels.
+'$\text{dry } 30\%$': '$\text{khô } 30\%$'
+'\text{water } 70\%': '\text{nước } 70\%'
+'\text{protein}': '\text{protein}'
+'\text{other dry}': '\text{chất khô khác}'
+'\text{by mass}': '\text{theo khối lượng}'
+'\text{water}': '\text{nước}'
+'\text{ions}': '\text{ion}'
+'\text{by count}': '\text{theo số lượng}'
+'\text{to scale}': '\text{theo tỉ lệ}'

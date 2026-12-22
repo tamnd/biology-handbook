@@ -1,0 +1,7 @@
+title: In and out
+budget: 32
+concepts: [selective-permeability, osmosis, tonicity, facilitated-diffusion, ion-channel, carrier-protein, active-transport, sodium-potassium-pump]
+figures: [c1-06-opening-plate, c1-06-chapter-map, c1-06-what-crosses, c1-06-osmosis-why, c1-06-osmosis-u-tube, c1-06-aquaporin, c1-06-tonicity-animal, c1-06-tonicity-plant, c1-06-three-ways, c1-06-carrier, c1-06-sodium-pump, c1-06-potato-setup, c1-06-potato-plot, c1-06-onion-plasmolysis, c1-06-across-scales, c1-06-summary, c1-06-exr-potato-line]
+sims: []
+data: [ion-gradients]
+sources: [alberts2023, phillips2012, milo2015, kontopidis2025, brading1974, clausen2017, bland1985, statpearls2024, preston1992]

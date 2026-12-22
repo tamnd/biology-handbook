@@ -1,0 +1,6 @@
+# C1, Chapter 4, fig:crowd-diffusion. Vietnamese labels.
+'\text{water}': '\text{nước}'
+'\text{a large protein}': '\text{một protein lớn}'
+'\text{cytoplasm}': '\text{tế bào chất}'
+'\text{hemmed in}': '\text{bị vây quanh}'
+'\text{a small molecule}': '\text{một phân tử nhỏ}'

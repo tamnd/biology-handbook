@@ -695,7 +695,7 @@
     vi: màng sinh chất
   home: S17/04-membranes-choose
   prerequisites: [lipid, protein]
-- id: diffusion
+- id: diffusion-s17
   term:
     en: diffusion
     vi: khuếch tán
@@ -706,14 +706,14 @@
     en: osmosis
     vi: thẩm thấu
   home: S17/05-water-moves
-  prerequisites: [diffusion]
+  prerequisites: [diffusion-s17]
 - id: water-potential-s17
   term:
     en: water potential
     vi: thế nước
   home: S17/05-water-moves
   prerequisites: [osmosis-s17]
-- id: active-transport
+- id: active-transport-s17
   term:
     en: active transport
     vi: vận chuyển chủ động
@@ -1024,7 +1024,7 @@
     en: gas exchange
     vi: trao đổi khí
   home: S21/04-breathing
-  prerequisites: [diffusion]
+  prerequisites: [diffusion-s17]
 - id: blood-circulation
   term:
     en: blood circulation
@@ -1048,7 +1048,7 @@
     en: nerve impulse
     vi: xung thần kinh
   home: S21/08-nerves
-  prerequisites: [active-transport]
+  prerequisites: [active-transport-s17]
 - id: synapse
   term:
     en: synapse
