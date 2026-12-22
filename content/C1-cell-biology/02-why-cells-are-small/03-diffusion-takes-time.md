@@ -99,7 +99,7 @@ With $D = \qty{10}{\micro m^2/s}$, the time $r^2/(6D)$ is between 0.41 and 0.42 
 
 Did you choose 50 seconds? It is the natural guess: a hundred times the distance, a hundred times the time. That is how walking works, and driving, but not wandering. @fig:crossing-times lets you read the time for any size.
 
-::: figure fig:crossing-times {fig=c1-02-crossing-times width=0.9 alt="A chart with powers of ten on both axes: distance from 1 micrometre to 1 metre, and time from a thousandth of a second to ten thousand years. Two parallel lines rise two steps for each step across, one for oxygen and one, higher, for a protein. Marks on the time axis read one second, one hour, one day and one year. Marks on the distance axis read a bacterium, a body cell, a frog egg and a nerve cell."}
+::: figure fig:crossing-times {fig=c1-02-crossing-times width=0.9 alt="A chart with powers of ten on both axes: distance from 1 micrometre to 1 metre, and time from a ten-thousandth of a second to ten thousand years. Two parallel lines rise two steps for each step across, one for oxygen and one, higher, for a protein. Marks on the time axis read one second, one hour, one day and one year. Marks on the distance axis read a bacterium, a body cell, a frog egg and a nerve cell."}
 Time to diffuse a distance $L$ along one direction, $L^2/(2D)$, for oxygen in water and for a protein in a cell. Each step to the right costs two steps up. Read off the time for the protein at \qty{10}{\micro m} and at \qty{1}{mm}.
 :::
 

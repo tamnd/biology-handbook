@@ -15,10 +15,10 @@ The volume of the elephant's cell is 2.4 times that of the mouse's cell. The bod
 There are two ways to make a large body, and @fig:two-ways-to-build shows them. You can take the plan of a small body and make each cell larger. Or you can keep the cells as they are and use more of them. Let us see what the first way would give.
 
 ::: example ex:giant-cells (A mouse blown up to an elephant)
-The mass of an elephant is $M_1 = \qty{4800}{kg}$, and that of a mouse is $M_2 = \qty{0.0205}{kg}$ [@tacutu2018]. Their ratio is
-$$ \frac{M_1}{M_2} = \qty{2.3e5}{}. $$
+The mass of an elephant is \qty{4800}{kg}, and that of a mouse is \qty{0.0205}{kg} [@tacutu2018]. Their ratio is
+$$ \frac{\qty{4800}{kg}}{\qty{0.0205}{kg}} = \qty{2.3e5}{}. $$
 Suppose that the number of cells stays the same. Then the volume of each cell must grow by this factor. A body that is $k$ times as long, as wide and as high has $k^3$ times the volume. So the length of each cell grows by the cube root:
-$$ k = \sqrt[3]{\frac{M_1}{M_2}} = \qty{62}{}. $$
+$$ k = \sqrt[3]{\frac{\qty{4800}{kg}}{\qty{0.0205}{kg}}} = \qty{62}{}. $$
 A mouse cell that is $a = \qty{10}{\micro m}$ wide would become $k a = \qty{0.62}{mm}$ wide. You could see each cell of the elephant's skin with your eyes, like grains of sugar.
 :::
 
@@ -31,7 +31,7 @@ No elephant looks like that under a lens. **Cell size** is the length, or the vo
 ::: evidence ev:cell-size-mammals (Do larger mammals have larger cells?)
 *Question.* When we go from small mammals to large ones, does the volume of a cell grow, or only the number of cells?
 
-*Method.* Van Savage and his co-workers collected published sizes of 18 kinds of cells from mammals between the mouse and the elephant. For each kind they drew the volume of the cell against the mass of the body, both on scales where each step is a factor of ten, and took the slope of the best line. @fig:savage-slopes shows some of these slopes.
+*Method.* Van Savage and his co-workers collected published sizes of 18 kinds of cells from mammals between the mouse and the elephant. For each kind they drew the volume of the cell against the mass of the body. On both scales each step is a factor of ten. Then they took the slope of the best line. @fig:savage-slopes shows some of these slopes.
 
 *Observation.* Nobody can make an elephant from a mouse and leave all else the same, so there is no control group. The comparison of many species takes its place. A slope of 0 means one size in all mammals. A slope of 1 means that the cell grows as much as the body.
 

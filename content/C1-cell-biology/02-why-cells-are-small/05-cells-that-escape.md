@@ -4,7 +4,7 @@ title: Cells that escape
 
 In 2022 biologists described a bacterium that you can pick up with tweezers. It is a white thread about one centimetre long, and it is one cell [@volland2022]. By the rules of this chapter it should starve. Yet it lives on dead leaves in the warm sea of Guadeloupe, and it does well.
 
-Look at how the rules were made. The rule of shape said "with no change of shape". The rule of time said "with no current and no pull". The limit of Section 4 took a ball that eats in every part of its volume. Each of these words is a door, and @fig:escape-ways shows five kinds of cells that go through one.
+Look at how the rules were made. The rule of shape said "with no change of shape". The rule of time said "with no current and no pull". The limit of @sec:what-diffusion-can-feed took a ball that eats in every part of its volume. Each of these words is a door, and @fig:escape-ways shows five kinds of cells that go through one.
 
 ::: figure fig:escape-ways {fig=c1-02-escape-ways width=1 alt="A row of five drawings. Flat: a red blood cell from the side. Long: a nerve cell with motors on a track. Stirred: a tube with a stream that goes up one side and down the other. Folded: a cell with a brush of thin fingers on top. Mostly empty: a large cell with a thin living layer around a pale store. Under each, arrows show the short way that diffusion still has to go."}
 Five ways out. In each drawing the arrows mark the part of the way that is left to diffusion. In all five it is short. Not to scale.

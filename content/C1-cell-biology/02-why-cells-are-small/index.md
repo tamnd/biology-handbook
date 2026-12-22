@@ -37,10 +37,10 @@ Answer these four questions first. If an answer does not come, read the place na
 
 ## The map of the chapter
 
-The way through the chapter is in @fig:chapter-map. The lab stands after Section 6, but you can start it today: the gelatine needs a night to set.
+The way through the chapter is in @fig:chapter-map. The lab stands after @sec:the-limits-of-the-rule, but you can start it today: the gelatine needs a night to set.
 
 ::: figure fig:chapter-map {fig=c1-02-chapter-map width=0.9 alt="A path with six stops. Elephant and mouse leads to two parallel stops, surface and volume, and diffusion time. The two meet at the largest fed cell. From there the path goes to cells that escape, and then to the limits of the rule. The lab hangs below the two parallel stops."}
-Two rules, one about shape and one about time, meet in the question of Section 4: how large can a cell be and still be fed?
+Two rules, one about shape and one about time, meet in the question of @sec:what-diffusion-can-feed: how large can a cell be and still be fed?
 :::
 
 ## Predict

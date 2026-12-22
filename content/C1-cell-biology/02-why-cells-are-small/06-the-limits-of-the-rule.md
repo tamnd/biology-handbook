@@ -2,7 +2,7 @@
 title: The limits of the rule
 ---
 
-A rule is useful only when you know where it stops. In Section 4 a human cell could be 27 times as wide before it ran short of oxygen. So the limit is real, but most of your cells live far below it. The rule says how large a cell can be. It does not say how large a cell is.
+A rule is useful only when you know where it stops. In @sec:what-diffusion-can-feed a human cell could be 27 times as wide before it ran short of oxygen. So the limit is real, but most of your cells live far below it. The rule says how large a cell can be. It does not say how large a cell is.
 
 What else holds a cell at its size? We ask two questions, one about elephants and one about yeast.
 
@@ -29,7 +29,7 @@ The best test is to take one kind of cell and make it too large. Yeast allows it
 
 *Control.* Other cells of the same strain were stopped for the same time, but kept small. They got little sugar, or a low dose of a drug that slows the making of proteins.
 
-*Result.* The large cells were slow to start dividing again. The small ones, stopped for as long, were almost normal. In the large cells the volume had grown 8 times, but the dissolved protein and the RNA only 3.6 times, so their cytoplasm was thinner. Cells with two sets of chromosomes stayed healthy to about twice the size [@neurohr2019].
+*Result.* The large cells were slow to start dividing again. The small ones, stopped for as long, were almost normal. From hour 1 to hour 6 the volume of the cell, without its vacuole, grew 8 times. The dissolved protein and the RNA grew only 3.6 times, so the cytoplasm became thinner. Cells with two sets of chromosomes stayed healthy to about twice the size [@neurohr2019].
 
 *Rules out.* The time without division is not the main cause of the harm, because the small cells spent the same time.
 
@@ -38,7 +38,7 @@ The best test is to take one kind of cell and make it too large. Yeast allows it
 
 @fig:neurohr shows the design and the result side by side.
 
-::: figure fig:neurohr {fig=c1-02-neurohr width=1 alt="On the left, two rows of yeast cells over six hours at 37 degrees. In the upper row the cells swell to nine times the volume, in the lower row they stay small. On the right, a bar chart of growth: volume 7.9 times, all protein 5.5 times, dissolved protein and RNA 3.6 times."}
+::: figure fig:neurohr {fig=c1-02-neurohr width=1 alt="On the left, two rows of yeast cells over six hours at 37 degrees. In the upper row the cells swell to nine times the volume, in the lower row they stay small. On the right, a bar chart of growth from hour 1 to hour 6: volume without the vacuole 7.9 times, all protein 5.5 times, dissolved protein and RNA 3.6 times."}
 Left: both rows are stopped for the same time, and only the upper one grows. Right: how much each thing grew in the large cells. The bars should have one height if the cell only became larger. They do not, so the cell became more dilute.
 :::
 

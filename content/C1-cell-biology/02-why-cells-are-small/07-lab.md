@@ -38,7 +38,7 @@ An adult cuts the onions. Cover glasses and slides can break: pick up pieces wit
 
 *Analysis.* Take the mean of the three cells of each onion. This gives five numbers for the small onions and five for the large ones. Take the mean of each five, and its standard error: the standard deviation of the five, divided by $\sqrt{5}$. Compare the difference of the two means with the two errors.
 
-*What could be wrong.* Your control says how much two pieces of one onion differ. If the large and the small onions differ by less than that, you have not found a difference. The end of a cell is hard to place, and an error of 5 pixels at each end is about 2 percent of an onion cell, but 10 percent of a cheek cell. A stretched skin gives long cells.
+*What could be wrong.* Your control says how much two pieces of one onion differ. If the large and the small onions differ by less than that, you have not found a difference. The end of a cell is hard to place. An error of 5 pixels at each end is about 2 percent of an onion cell, but 10 percent of a cheek cell. A stretched skin gives long cells.
 
 *Cleaning.* The onions are food only if the board and the knife were clean and no slide touched them. The onion slides can be washed with soap. The cheek slide goes into the bin, in its closed bag.
 
@@ -109,7 +109,7 @@ $$ 1 - \left(\frac{a-2x}{a}\right)^3. $$
 @fig:gel-cubes shows what to expect in the cut cubes, and @fig:gel-depth shows the graph.
 
 ::: figure fig:gel-cubes {fig=c1-02-gel-cubes width=0.9 alt="Three cut cubes with edges of 1, 2 and 3 centimetres, side by side at one scale. Each has a blue rim of the same depth, 2.8 millimetres. The small one is almost all blue, with a tiny clear core. The large one is mostly clear."}
-Cubes after 4 hours, drawn from simulated data. The rim is equally thick in all three. The blue share is 91, 63 and 48 percent.
+Cubes after 4 hours, drawn from simulated data. The rim is equally thick in all three. The blue share is 91, 63 and 46 percent.
 :::
 
 ::: figure fig:gel-depth {fig=c1-02-gel-depth width=0.8 alt="Two panels with simulated points and error bars. Left: depth against time, 1.3 millimetres at 1 hour, 2.8 at 4 hours and 4.2 at 9 hours, on a curve that bends over. Right: depth squared against time, with the points near a straight line through zero."}

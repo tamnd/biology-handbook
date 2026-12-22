@@ -23,8 +23,8 @@ Surface against volume returns in this volume with the membrane (Chapter 5) and 
 ## Other books
 
 - *Cell Biology by the Numbers* asks one question for each chapter, such as "How big is a human cell?", and shows how the answer is found [@milo2015]. It is free to read on the web.
-- *Physical Biology of the Cell* has the calculations of Sections 3 and 4 in full, for readers who know calculus [@phillips2012].
-- *Molecular Biology of the Cell* is the large reference book on all that a cell does [@alberts2023].
+- *Physical Biology of the Cell* has the calculations of @sec:diffusion-takes-time and @sec:what-diffusion-can-feed in full, for readers who know calculus [@phillips2012].
+- *Essential Cell Biology* is the textbook that is closest to this volume, with fine drawings of all the parts of a cell [@alberts2023].
 
 ## The main papers
 

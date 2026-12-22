@@ -14,7 +14,7 @@ title: Summary
 
 @fig:summary-two-rules puts the chapter on one line.
 
-::: figure fig:summary-two-rules {fig=c1-02-summary-two-rules width=0.95 alt="A line of lengths from 1 micrometre to 1 metre. A shaded band from 1 to 100 micrometres holds round cells and is marked: diffusion is enough. Beyond it stand the five kinds of cells that escape, each with a small picture: flat, long, stirred, folded, mostly empty. Above the line, the time for a protein grows from a tenth of a second to an hour and to a thousand years."}
+::: figure fig:summary-two-rules {fig=c1-02-summary-two-rules width=0.95 alt="A line of lengths from 1 micrometre to 1 metre. A shaded band from 1 to 100 micrometres holds round cells and is marked: diffusion is enough. Beyond it stand the five kinds of cells that escape, each with a small picture: flat, long, stirred, folded, mostly empty. Above the line, the time for a protein grows from a twentieth of a second to 14 hours and to 1,600 years."}
 The chapter in one picture. Cover the right half, and say from memory how each giant escapes.
 :::
 

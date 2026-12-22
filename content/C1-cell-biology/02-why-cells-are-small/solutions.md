@@ -105,7 +105,7 @@ More cells, not larger ones; the slope of 0 over many species; Purkinje cells or
 :::
 
 ::: solution exr:friend-and-elephant
-"An elephant has cells of about the same size as a mouse, and far more of them. We know this because the volume of red blood cells, liver cells and skin fibroblasts does not grow with the mass of the body when you compare many mammals. You are a little bit right for fat cells and for some large nerve cells: these are larger in an elephant, but far less than the elephant is larger than a mouse."
+"An elephant has cells of about the same size as a mouse, and far more of them. We know this from a comparison of many mammals. The volume of their red blood cells, liver cells and skin fibroblasts does not grow with the mass of the body. You are a little bit right for fat cells and for some large nerve cells: these are larger in an elephant, but far less than the elephant is larger than a mouse."
 :::
 
 ::: answer exr:two-balls
@@ -223,7 +223,7 @@ About \qty{27}{mm}.
 :::
 
 ::: solution exr:half-blue
-Half is blue when half is clear, so $\left(\frac{a-2x}{a}\right)^3 = \frac{1}{2}$. Take the cube root: $1 - 2x/a = 0.794$. So $2x/a = 0.206$, and $a = 2x/0.206 = 5.6/0.206 = 27$ millimetres. The check: the share is 63 percent at \qty{20}{mm} and 48 percent at \qty{30}{mm}. Half lies between the two, nearer to 30, and so does 27.
+Half is blue when half is clear, so $\left(\frac{a-2x}{a}\right)^3 = \frac{1}{2}$. Take the cube root: $1 - 2x/a = 0.794$. So $2x/a = 0.206$, and $a = 2x/0.206 = 5.6/0.206 = 27$ millimetres. The check: the share is 63 percent at \qty{20}{mm} and 46 percent at \qty{30}{mm}. Half lies between the two, nearer to 30, and so does 27.
 :::
 
 ::: hint exr:the-late-ones

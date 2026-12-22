@@ -41,7 +41,7 @@ A ball with the radius $r > 0$ has the surface $4\pi r^2$ and the volume $\frac{
 A ball that is \qty{10}{\micro m} wide, as a small cell of your body is, has $r = \qty{5}{\micro m}$. Its ratio is $3/5 = 0.6$ square micrometres of skin for each cubic micrometre. A ball that is \qty{1}{mm} wide has 0.006, a hundred times less. @fig:surface-volume-curve shows the whole range, with four real cells on the curve.
 
 ::: figure fig:surface-volume-curve {fig=c1-02-surface-volume-curve width=0.85 alt="A chart with powers of ten on both axes. Across: the width of a ball from 1 to 1,000 micrometres. Up: surface over volume. A straight line falls from 6 to 0.006 per micrometre. Points on it mark a yeast cell, a cancer cell, a human egg and a frog egg. A human red blood cell is drawn as a point above the line."}
-Surface over volume for balls of all widths. Each step along an axis is a factor of ten. One point is not on the line: the human red blood cell. It has more skin than a ball of its volume, because it is flat. Section 5 comes back to it.
+Surface over volume for balls of all widths. Each step along an axis is a factor of ten. One point is not on the line: the human red blood cell. It has more skin than a ball of its volume, because it is flat. @sec:cells-that-escape comes back to it.
 :::
 
 ## Any shape will do
@@ -63,7 +63,7 @@ The surface grows by $k^2$ and the volume by $k^3$. So their ratio grows by $k^2
 ::: lean thm:surface-volume-scaling
 :::
 
-Read the words "with no change of shape" again. They are the way out. A cell that grows and also becomes flat, or long, or folded, is not in this theorem at all. Many of the giants of Section 5 go through that gap.
+Read the words "with no change of shape" again. They are the way out. A cell that grows and also becomes flat, or long, or folded, is not in this theorem at all. Many of the giants of @sec:cells-that-escape go through that gap.
 
 ## An egg that cuts itself
 

@@ -41,7 +41,7 @@ $$ r = \sqrt{\frac{3Dc}{m}} = \qty{1.9e-4}{m}. $$
 That is \qty{0.19}{mm}, about 27 times the radius of the real cell.
 :::
 
-Did you expect that? The cell could be 27 times as wide before the oxygen in the water around it became too little. So a lack of oxygen is not what keeps this cell at \qty{14}{\micro m}. Keep that in mind: Section 6 comes back to it.
+Did you expect that? The cell could be 27 times as wide before the oxygen in the water around it became too little. So a lack of oxygen is not what keeps this cell at \qty{14}{\micro m}. Keep that in mind: @sec:the-limits-of-the-rule comes back to it.
 
 A lump of such cells does meet the limit. The same researchers grew the cells as balls of tissue and looked where oxygen reached, as in @fig:spheroid. A ball with a radius of up to \qty{233}{\micro m} had oxygen to its centre, with an uncertainty of 22. Larger balls had a dead core [@grimes2014]. Our model gives 190. The two numbers do not answer the same question: we asked how much reaches a skin, and they asked how far oxygen goes into tissue. But both come from the same contest, and both say about \qty{0.2}{mm}.
 
