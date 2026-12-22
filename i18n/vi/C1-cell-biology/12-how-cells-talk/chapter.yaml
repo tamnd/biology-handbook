@@ -1,0 +1,11 @@
+title: Tế bào trò chuyện thế nào
+source: content/C1-cell-biology/12-how-cells-talk/chapter.yaml
+source_hash: f45dfbb4
+translator: agent:vi-2027-01
+reviewed_by: ""
+budget: 30
+concepts: [signal-transduction, signal-molecule, ligand, receptor, second-messenger, signal-amplification]
+figures: [c1-12-opening-plate, c1-12-chapter-map, c1-12-fight-or-flight, c1-12-four-parts, c1-12-heart-rate-response, c1-12-beta2-structure, c1-12-three-receptors, c1-12-camp-relay, c1-12-gpcr-cycle, c1-12-camp-molecule, c1-12-calcium-spike, c1-12-amplification-cascade, c1-12-switching-off, c1-12-across-signals, c1-12-summary, c1-12-exr-timing]
+sims: []
+data: []
+sources: [pubchem, muntz1988, mokrane1998, rasmussen2011, sutherland1958, alberts2023, milo2015, phillips2012]
