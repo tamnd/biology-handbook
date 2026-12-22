@@ -20,6 +20,7 @@ cid	title	formula	molar_mass	names
 1176	Urea	CH4N2O	60.056	urea
 2519	Caffeine	C8H10N4O2	194.19	caffeine
 5793	D-Glucose	C6H12O6	180.16	D-glucose
+5816	Epinephrine	C9H13NO3	183.20	adrenaline | epinephrine
 5862	L-(+)-Cysteine	C3H7NO2S	121.16	L-cysteine
 5904	Penicillin G	C16H18N2O4S	334.4	benzylpenicillin | penicillin G
 5950	L-Alanine	C3H7NO2	89.09	L-alanine
@@ -29,6 +30,7 @@ cid	title	formula	molar_mass	names
 5988	Sucrose	C12H22O11	342.30	sucrose
 5997	Cholesterol	C27H46O	386.7	cholesterol
 6022	5'-Adp	C10H15N5O10P2	427.20	ADP | adenosine diphosphate
+6076	Camp	C10H12N5O6P	329.21	cyclic AMP | cyclic adenosine monophosphate
 6140	L-Phenylalanine	C9H11NO2	165.19	L-phenylalanine
 6287	L-Valine	C5H11NO2	117.15	L-valine
 6305	L-Tryptophan	C11H12N2O2	204.22	L-tryptophan
