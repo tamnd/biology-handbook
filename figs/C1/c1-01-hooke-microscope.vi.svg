@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="190.32pt" height="231.35pt" viewBox="0 0 190.32 231.35">
-<!-- figure c1-01-hooke-microscope from figs/C1/c1-01-hooke-microscope.py, function hooke_microscope; fig:hooke-microscope -->
-<metadata id="m3-figure">{"name": "c1-01-hooke-microscope", "source": "figs/C1/c1-01-hooke-microscope.py", "function": "hooke_microscope", "labels": ["fig:hooke-microscope"], "sha256": "73a5a436e2eb66464d582977f8d8db5b3a4a632dcef9ea27768c110911b9648a", "sidecar": "e658f7cc46655a2463ed242583b4509522016b2debd14cd8a625ef0a1ba6d56e", "alt": "A tall tube stands upright on a stand, with a lens at each end, both in the accent colour. The lower lens is near the object on a pin; the upper lens is near the eye. To the side a lamp shines through a round glass ball of water, which throws its light onto the object. Two lenses in a line make a compound microscope."}</metadata>
+<!-- figure c1-01-hooke-microscope from figs/C1/c1-01-hooke-microscope.py, function hooke_microscope; fig:c1-01-hooke-microscope -->
+<metadata id="m3-figure">{"name": "c1-01-hooke-microscope", "source": "figs/C1/c1-01-hooke-microscope.py", "function": "hooke_microscope", "labels": ["fig:c1-01-hooke-microscope"], "sha256": "73a5a436e2eb66464d582977f8d8db5b3a4a632dcef9ea27768c110911b9648a", "sidecar": "e658f7cc46655a2463ed242583b4509522016b2debd14cd8a625ef0a1ba6d56e", "alt": "A tall tube stands upright on a stand, with a lens at each end, both in the accent colour. The lower lens is near the object on a pin; the upper lens is near the eye. To the side a lamp shines through a round glass ball of water, which throws its light onto the object. Two lenses in a line make a compound microscope."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

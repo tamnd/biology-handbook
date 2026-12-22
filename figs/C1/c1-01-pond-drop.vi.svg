@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="188.78pt" height="210.39pt" viewBox="0 0 188.78 210.39">
-<!-- figure c1-01-pond-drop from figs/C1/c1-01-pond-drop.py, function pond_drop; fig:pond-drop -->
-<metadata id="m3-figure">{"name": "c1-01-pond-drop", "source": "figs/C1/c1-01-pond-drop.py", "function": "pond_drop", "labels": ["fig:pond-drop"], "sha256": "00cf2c50da51a36ede09c617865a2339f2ee5e20eb13ee7469806df921b87a61", "sidecar": "806c41c5c3c40938609399c1ed0a00cec9cd6840491810b542bd9de119ab2569", "alt": "A round field of view as through a small microscope, with five living or non-living things numbered one to five: a slipper-shaped ciliate with hairs, a round green alga with inner grains, a thread of several cells, an angular grain of grit, and a tiny rod bacterium at the edge of what can be seen, which is ringed in the accent colour. A scale bar of 50 micrometres."}</metadata>
+<!-- figure c1-01-pond-drop from figs/C1/c1-01-pond-drop.py, function pond_drop; fig:c1-01-pond-drop -->
+<metadata id="m3-figure">{"name": "c1-01-pond-drop", "source": "figs/C1/c1-01-pond-drop.py", "function": "pond_drop", "labels": ["fig:c1-01-pond-drop"], "sha256": "00cf2c50da51a36ede09c617865a2339f2ee5e20eb13ee7469806df921b87a61", "sidecar": "806c41c5c3c40938609399c1ed0a00cec9cd6840491810b542bd9de119ab2569", "alt": "A round field of view as through a small microscope, with five living or non-living things numbered one to five: a slipper-shaped ciliate with hairs, a round green alga with inner grains, a thread of several cells, an angular grain of grit, and a tiny rod bacterium at the edge of what can be seen, which is ringed in the accent colour. A scale bar of 50 micrometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

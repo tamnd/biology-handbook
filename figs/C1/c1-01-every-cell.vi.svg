@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="261.69pt" height="82pt" viewBox="0 0 261.69 82">
-<!-- figure c1-01-every-cell from figs/C1/c1-01-every-cell.py, function every_cell; fig:every-cell -->
-<metadata id="m3-figure">{"name": "c1-01-every-cell", "source": "figs/C1/c1-01-every-cell.py", "function": "every_cell", "labels": ["fig:every-cell"], "sha256": "9c1958343e4c79b20b09f3e28ccba8394e4a69b79712b45b966038545181a5c0", "sidecar": "8ed2137fc6a348cf8217ef85a529c48edce9bd879e35e053346f632cee740da3", "alt": "One cell becomes two in three steps. First one round cell with a nucleus. Then the same cell pinched in the middle, with the forming furrow in the accent colour. Then two cells, with the new wall between them in the accent colour. Arrows join the steps. Not to scale."}</metadata>
+<!-- figure c1-01-every-cell from figs/C1/c1-01-every-cell.py, function every_cell; fig:c1-01-every-cell -->
+<metadata id="m3-figure">{"name": "c1-01-every-cell", "source": "figs/C1/c1-01-every-cell.py", "function": "every_cell", "labels": ["fig:c1-01-every-cell"], "sha256": "9c1958343e4c79b20b09f3e28ccba8394e4a69b79712b45b966038545181a5c0", "sidecar": "8ed2137fc6a348cf8217ef85a529c48edce9bd879e35e053346f632cee740da3", "alt": "One cell becomes two in three steps. First one round cell with a nucleus. Then the same cell pinched in the middle, with the forming furrow in the accent colour. Then two cells, with the new wall between them in the accent colour. Arrows join the steps. Not to scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

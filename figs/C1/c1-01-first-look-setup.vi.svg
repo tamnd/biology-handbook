@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.47pt" height="120.82pt" viewBox="0 0 351.47 120.82">
-<!-- figure c1-01-first-look-setup from figs/C1/c1-01-first-look-setup.py, function first_look_setup; fig:first-look-setup -->
-<metadata id="m3-figure">{"name": "c1-01-first-look-setup", "source": "figs/C1/c1-01-first-look-setup.py", "function": "first_look_setup", "labels": ["fig:first-look-setup"], "sha256": "a9686b7a89f0d8529345e0d2d415f41f29e1f61efdaaa017157217501e3de339", "sidecar": "3380eae256241867beb2814e3b984e70ff556fa834978d9e7584d6b654138356", "alt": "Three steps of making a slide. Left: a jar of water, with a dropper taking water from the green film on the glass, not the clear middle; the dropper tip is ringed in the accent colour. Middle: one drop on a slide, with a cover slip being lowered from one edge so that no bubble is trapped. Right: the slide on a phone with a clip lens, lit from below through white paper. Not to scale."}</metadata>
+<!-- figure c1-01-first-look-setup from figs/C1/c1-01-first-look-setup.py, function first_look_setup; fig:c1-01-first-look-setup -->
+<metadata id="m3-figure">{"name": "c1-01-first-look-setup", "source": "figs/C1/c1-01-first-look-setup.py", "function": "first_look_setup", "labels": ["fig:c1-01-first-look-setup"], "sha256": "a9686b7a89f0d8529345e0d2d415f41f29e1f61efdaaa017157217501e3de339", "sidecar": "3380eae256241867beb2814e3b984e70ff556fa834978d9e7584d6b654138356", "alt": "Three steps of making a slide. Left: a jar of water, with a dropper taking water from the green film on the glass, not the clear middle; the dropper tip is ringed in the accent colour. Middle: one drop on a slide, with a cover slip being lowered from one edge so that no bubble is trapped. Right: the slide on a phone with a clip lens, lit from below through white paper. Not to scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

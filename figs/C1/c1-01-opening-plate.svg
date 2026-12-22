@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.14pt" height="173.98pt" viewBox="0 0 343.14 173.98">
-<!-- figure c1-01-opening-plate from figs/C1/c1-01-opening-plate.py, function opening_plate; fig:opening-plate -->
-<metadata id="m3-figure">{"name": "c1-01-opening-plate", "source": "figs/C1/c1-01-opening-plate.py", "function": "opening_plate", "labels": ["fig:opening-plate"], "sha256": "9f038caf61acb678c4e62a174cbb10b5505b3f2365d7ab0b6cb0c7109b255f6b", "alt": "Two honeycomb fields of empty cork boxes side by side, joined by a bracket marked 350 years. The left field is drawn with heavy walls, as Hooke's engraving of 1665. The right field is a clean drawing of cork under a light microscope today. One box in each field is in the accent colour, to show it is the same box. A scale bar of 100 micrometres stands under the right field."}</metadata>
+<!-- figure c1-01-opening-plate from figs/C1/c1-01-opening-plate.py, function opening_plate; fig:c1-01-opening-plate -->
+<metadata id="m3-figure">{"name": "c1-01-opening-plate", "source": "figs/C1/c1-01-opening-plate.py", "function": "opening_plate", "labels": ["fig:c1-01-opening-plate"], "sha256": "9f038caf61acb678c4e62a174cbb10b5505b3f2365d7ab0b6cb0c7109b255f6b", "alt": "Two honeycomb fields of empty cork boxes side by side, joined by a bracket marked 350 years. The left field is drawn with heavy walls, as Hooke's engraving of 1665. The right field is a clean drawing of cork under a light microscope today. One box in each field is in the accent colour, to show it is the same box. A scale bar of 100 micrometres stands under the right field."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

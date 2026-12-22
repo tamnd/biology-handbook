@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.15pt" height="178.44pt" viewBox="0 0 347.15 178.44">
-<!-- figure c1-01-light-vs-electron from figs/C1/c1-01-light-vs-electron.py, function light_vs_electron; fig:light-vs-electron -->
-<metadata id="m3-figure">{"name": "c1-01-light-vs-electron", "source": "figs/C1/c1-01-light-vs-electron.py", "function": "light_vs_electron", "labels": ["fig:light-vs-electron"], "sha256": "7143a727f2ff85e7b629617c2f573a1a020926d3842d2e55f73197573b24e8c6", "alt": "Two panels of the same corner of a cell. On the left, as a light microscope shows it: a soft outline, a round nucleus and a few large blurs, with a scale bar of 1 micrometre; nothing is sharp below about 0.2 micrometres. On the right, as an electron microscope shows it: the membrane as a sharp double line in the accent colour, separate ribosome dots and a mitochondrion with inner folds, with a scale bar of 200 nanometres."}</metadata>
+<!-- figure c1-01-light-vs-electron from figs/C1/c1-01-light-vs-electron.py, function light_vs_electron; fig:c1-01-light-vs-electron -->
+<metadata id="m3-figure">{"name": "c1-01-light-vs-electron", "source": "figs/C1/c1-01-light-vs-electron.py", "function": "light_vs_electron", "labels": ["fig:c1-01-light-vs-electron"], "sha256": "7143a727f2ff85e7b629617c2f573a1a020926d3842d2e55f73197573b24e8c6", "alt": "Two panels of the same corner of a cell. On the left, as a light microscope shows it: a soft outline, a round nucleus and a few large blurs, with a scale bar of 1 micrometre; nothing is sharp below about 0.2 micrometres. On the right, as an electron microscope shows it: the membrane as a sharp double line in the accent colour, separate ribosome dots and a mitochondrion with inner folds, with a scale bar of 200 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

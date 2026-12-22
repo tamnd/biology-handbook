@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="274.34pt" height="221.81pt" viewBox="0 0 274.34 221.81">
-<!-- figure c1-01-leeuwenhoek-microscope from figs/C1/c1-01-leeuwenhoek-microscope.py, function leeuwenhoek_microscope; fig:leeuwenhoek-microscope -->
-<metadata id="m3-figure">{"name": "c1-01-leeuwenhoek-microscope", "source": "figs/C1/c1-01-leeuwenhoek-microscope.py", "function": "leeuwenhoek_microscope", "labels": ["fig:leeuwenhoek-microscope"], "sha256": "07f9950a67af21630b0f3851c89853d7c9d544c07e3f246634b5603d20611145", "sidecar": "b4f5ca632ed0ed78483042bdb2a4ce506f3d8552c043100eda2ad2ba749a6baf", "alt": "A brass plate about five centimetres tall, held between finger and thumb. A tiny bead lens, in the accent colour, sits in a hole near the top. Behind it the specimen is on the point of a screw, turned up close to the lens. A call-out rings the lens and marks it about one millimetre across. A scale bar of one centimetre."}</metadata>
+<!-- figure c1-01-leeuwenhoek-microscope from figs/C1/c1-01-leeuwenhoek-microscope.py, function leeuwenhoek_microscope; fig:c1-01-leeuwenhoek-microscope -->
+<metadata id="m3-figure">{"name": "c1-01-leeuwenhoek-microscope", "source": "figs/C1/c1-01-leeuwenhoek-microscope.py", "function": "leeuwenhoek_microscope", "labels": ["fig:c1-01-leeuwenhoek-microscope"], "sha256": "07f9950a67af21630b0f3851c89853d7c9d544c07e3f246634b5603d20611145", "sidecar": "b4f5ca632ed0ed78483042bdb2a4ce506f3d8552c043100eda2ad2ba749a6baf", "alt": "A brass plate about five centimetres tall, held between finger and thumb. A tiny bead lens, in the accent colour, sits in a hole near the top. Behind it the specimen is on the point of a screw, turned up close to the lens. A call-out rings the lens and marks it about one millimetre across. A scale bar of one centimetre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

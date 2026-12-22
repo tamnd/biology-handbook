@@ -422,7 +422,7 @@
   prerequisites: []
 
 # F13 Microscopy and Imaging
-- id: resolution
+- id: resolution-f13
   term:
     en: resolution
     vi: độ phân giải
@@ -432,7 +432,7 @@
   term:
     en: image contrast
   home: F13/02-contrast
-  prerequisites: [resolution]
+  prerequisites: [resolution-f13]
 - id: fluorescence-microscopy
   term:
     en: fluorescence microscopy
@@ -443,7 +443,7 @@
   term:
     en: image segmentation
   home: F13/10-finding-cells
-  prerequisites: [resolution]
+  prerequisites: [resolution-f13]
 
 # F14 Statistical Modelling for Biology
 - id: overdispersion

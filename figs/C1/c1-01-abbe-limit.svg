@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="309.98pt" height="207.53pt" viewBox="0 0 309.98 207.53">
-<!-- figure c1-01-abbe-limit from figs/C1/c1-01-abbe-limit.py, function abbe_limit; fig:abbe-limit -->
-<metadata id="m3-figure">{"name": "c1-01-abbe-limit", "source": "figs/C1/c1-01-abbe-limit.py", "function": "abbe_limit", "labels": ["fig:abbe-limit"], "sha256": "1f552f5b1ea5672543e27110ba6e2df3f957dbfd56db23b9bb1670a8305efbab", "alt": "A chart of the smallest resolved distance d against the wavelength of light, for three numerical apertures 0.25, 0.65 and 1.4, as three straight lines through the origin. A vertical band marks visible light from 400 to 700 nanometres. A dot in the accent colour on the best line, at 550 nanometres, sits at about 196 nanometres, close to 0.2 micrometres."}</metadata>
+<!-- figure c1-01-abbe-limit from figs/C1/c1-01-abbe-limit.py, function abbe_limit; fig:c1-01-abbe-limit -->
+<metadata id="m3-figure">{"name": "c1-01-abbe-limit", "source": "figs/C1/c1-01-abbe-limit.py", "function": "abbe_limit", "labels": ["fig:c1-01-abbe-limit"], "sha256": "1f552f5b1ea5672543e27110ba6e2df3f957dbfd56db23b9bb1670a8305efbab", "alt": "A chart of the smallest resolved distance d against the wavelength of light, for three numerical apertures 0.25, 0.65 and 1.4, as three straight lines through the origin. A vertical band marks visible light from 400 to 700 nanometres. A dot in the accent colour on the best line, at 550 nanometres, sits at about 196 nanometres, close to 0.2 micrometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330.99pt" height="158.64pt" viewBox="0 0 330.99 158.64">
-<!-- figure c1-01-chapter-map from figs/C1/c1-01-chapter-map.py, function chapter_map; fig:chapter-map -->
-<metadata id="m3-figure">{"name": "c1-01-chapter-map", "source": "figs/C1/c1-01-chapter-map.py", "function": "chapter_map", "labels": ["fig:chapter-map"], "sha256": "83ecbdfa1d96db298db7c894f5feb29dea6adb1976bc889c66cf761edf8a9cac", "sidecar": "7438a9dbe69652d2a91dcf314619343474c7c564509c779ab042ea076e97c534", "alt": "A path with six stops, left to right, each with a year and a small icon. The cork and the word, 1665, a box pattern. The little animals, 1677, a single-lens microscope. Every cell from a cell, 1838 to 1858, two cells. Why the light stops, 1873, two blurred dots. Seeing the very small, 1931, an electron beam. A first look, today, a drop of water, hung a little below the line."}</metadata>
+<!-- figure c1-01-chapter-map from figs/C1/c1-01-chapter-map.py, function chapter_map; fig:c1-01-chapter-map -->
+<metadata id="m3-figure">{"name": "c1-01-chapter-map", "source": "figs/C1/c1-01-chapter-map.py", "function": "chapter_map", "labels": ["fig:c1-01-chapter-map"], "sha256": "83ecbdfa1d96db298db7c894f5feb29dea6adb1976bc889c66cf761edf8a9cac", "sidecar": "7438a9dbe69652d2a91dcf314619343474c7c564509c779ab042ea076e97c534", "alt": "A path with six stops, left to right, each with a year and a small icon. The cork and the word, 1665, a box pattern. The little animals, 1677, a single-lens microscope. Every cell from a cell, 1838 to 1858, two cells. Why the light stops, 1873, two blurred dots. Seeing the very small, 1931, an electron beam. A first look, today, a drop of water, hung a little below the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

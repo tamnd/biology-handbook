@@ -4,7 +4,7 @@ title: Solutions
 
 ## Are you ready?
 
-::: answer chk:ready
+::: answer chk:c1-01-ready
 1. The membrane, a thin skin around the cell. It holds the contents in and decides what crosses.
 2. There are 1,000 micrometres in a millimetre, and 1,000 nanometres in a micrometre. So a millimetre is a million nanometres.
 3. Red light has the longer wave. Blue light has the shorter wave.
@@ -13,67 +13,67 @@ title: Solutions
 
 ## Check yourself
 
-::: answer chk:why-cork
+::: answer chk:c1-01-why-cork
 Cork is dead bark, so its cells had already emptied and left only their firm walls, with air in the spaces. The walls stand out against the air. A fresh leaf is full of water and soft living stuff with little contrast, so its cells are much harder to make out.
 :::
 
-::: answer chk:hooke-number
+::: answer chk:c1-01-hooke-number
 Each cell is only tens of micrometres across, so an ordinary space holds an enormous number of them: a thousand along each edge of an inch gives a thousand times a thousand times a thousand, which is a thousand million.
 :::
 
-::: answer chk:simple-microscope
+::: answer chk:c1-01-simple-microscope
 A single small lens of good, clear glass bends light sharply and adds little blur. Two poor lenses in a row, with the glass of the time, each added blur. So Leeuwenhoek's one excellent lens resolved finer detail than Hooke's pair.
 :::
 
-::: answer chk:alive
+::: answer chk:c1-01-alive
 They moved on their own: they swam this way and that, turned, darted and stopped, and some had beating hairs or legs. A grain of dirt only drifts with the water; it does not swim against it.
 :::
 
-::: answer chk:three-parts
+::: answer chk:c1-01-three-parts
 Every living thing is made of one or more cells; the cell is the smallest living unit; and every cell comes from another cell. The last part took longest, and Virchow got it right in the 1850s, after Schleiden and Schwann had the first two.
 :::
 
-::: answer chk:crystal-error
+::: answer chk:c1-01-crystal-error
 It breaks the third part, that every cell comes from a cell: a cell forming from fluid would come from no cell. Against it stands the everyday observation that cells are always seen to divide into two, and that a clean, sealed broth does not grow living things on its own.
 :::
 
-::: answer chk:magnify-resolve
+::: answer chk:c1-01-magnify-resolve
 Magnification only says how large the image looks. A bacterium is about a micrometre across, near the limit of what light can resolve, so whether you can resolve it depends on the resolution, which the number 1200 does not give. A high magnification with poor resolution shows only a large blur.
 :::
 
-::: answer chk:shorter-wave
+::: answer chk:c1-01-shorter-wave
 Half the wavelength gives half the smallest distance, because $d = \lambda/(2\,\mathrm{NA})$ and $d$ falls in step with $\lambda$. So the microscope could resolve points twice as close.
 :::
 
-::: answer chk:see-membrane
+::: answer chk:c1-01-see-membrane
 No. The membrane, about \qty{4}{nm} thick, is about fifty times finer than the \qty{200}{nm} limit. The light microscope shows it only as a faint single edge, never as the two separate lines that an electron microscope reveals.
 :::
 
-::: answer chk:why-vacuum
+::: answer chk:c1-01-why-vacuum
 An electron microscope works only in a vacuum, because air stops the electrons. A living thing cannot survive in a vacuum, and it must also be sliced thin and often stained with metals. So the little animals would be dead before any image formed.
 :::
 
-::: answer chk:wave-not-limit
+::: answer chk:c1-01-wave-not-limit
 The magnetic lenses set the limit. They bend the outer electrons a little too much and cannot be made perfect, so the real resolution is near \qty{0.1}{nm}, far above the tiny wavelength. The wave is no longer the thing that holds the microscope back.
 :::
 
-::: answer chk:which-tool
+::: answer chk:c1-01-which-tool
 The one watching a living cell divide needs the light microscope, because only it can look at a cell that is alive and moving. The one counting the layers inside a mitochondrion needs the electron microscope, because those layers are far finer than \qty{0.2}{\micro m}.
 :::
 
-::: answer chk:take-green
+::: answer chk:c1-01-take-green
 The green and the film are where the living things have grown thickest. The clear middle of the water holds few, so a drop from there may show nothing. You go to where the life is.
 :::
 
-::: answer chk:control-water
+::: answer chk:c1-01-control-water
 The tap water is the control: fresh, clean water that should hold almost nothing alive. If it too were full of swimming things, then your source of water, or your dropper or slide, was not clean, and you could not trust that the living things came from the pond or the vase.
 :::
 
-::: answer chk:dividing
+::: answer chk:c1-01-dividing
 The third part: every cell comes from another cell. You have watched one cell make two, which is how the theory says all new cells arise.
 :::
 
-::: answer chk:recall
+::: answer chk:c1-01-recall
 1. Every living thing is made of cells; the cell is the smallest living unit; every cell comes from another cell. Virchow added the last part.
 2. He saw the empty boxes of dead cork. They were empty because cork is dead bark, and its living contents had dried away long before.
 3. Magnification is how much larger the image looks. Resolution is the smallest distance that still shows as two separate points. More of the first does not give more of the second.

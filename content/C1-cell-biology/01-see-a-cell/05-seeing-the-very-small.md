@@ -18,30 +18,30 @@ $$ \lambda = \frac{\const{h}}{\sqrt{2\,\const{m_e}\,\const{e}\,V}} = \frac{\cons
 That is about \qty{0.004}{nm}, some 130,000 times shorter than green light. A full treatment, which allows for the electron moving near the speed of light, gives a slightly shorter \qty{3.7}{pm}, but the point stands: the wave is in picometres.
 :::
 
-A wave of \qty{4}{pm} is far shorter even than the space between atoms, which is about \qty{0.2}{nm}, or \qty{200}{pm}. So for an electron microscope the wavelength is no longer what holds it back. The limit now comes from the magnetic lenses, which bend the outer electrons a little too much and cannot be made perfect. In practice the best electron microscopes resolve points less than a nanometre apart, close to the spacing of single atoms, and the finest of them show the atoms themselves [@ruska1987]. @fig:wavelength-ladder sets all these lengths on one ladder.
+A wave of \qty{4}{pm} is far shorter even than the space between atoms, which is about \qty{0.2}{nm}, or \qty{200}{pm}. So for an electron microscope the wavelength is no longer what holds it back. The limit now comes from the magnetic lenses, which bend the outer electrons a little too much and cannot be made perfect. In practice the best electron microscopes resolve points less than a nanometre apart, close to the spacing of single atoms, and the finest of them show the atoms themselves [@ruska1987]. @fig:c1-01-wavelength-ladder sets all these lengths on one ladder.
 
-::: figure fig:wavelength-ladder {fig=c1-01-wavelength-ladder width=0.9 alt="A ladder of lengths with powers of ten, from one millimetre down to one picometre. Marked on it: the wavelength of green light about 550 nanometres, the resolution of the light microscope about 200 nanometres, a ribosome 20 to 30 nanometres, a membrane about 4 nanometres, the spacing of atoms about 0.2 nanometres, and the wave of a 100 kilovolt electron about 4 picometres. The accent colour joins the electron wave to the atom spacing."}
+::: figure fig:c1-01-wavelength-ladder {fig=c1-01-wavelength-ladder width=0.9 alt="A ladder of lengths with powers of ten, from one millimetre down to one picometre. Marked on it: the wavelength of green light about 550 nanometres, the resolution of the light microscope about 200 nanometres, a ribosome 20 to 30 nanometres, a membrane about 4 nanometres, the spacing of atoms about 0.2 nanometres, and the wave of a 100 kilovolt electron about 4 picometres. The accent colour joins the electron wave to the atom spacing."}
 The lengths of this chapter on one ladder. The wave of a fast electron (bottom) is far shorter than the wave of light (near the top) and shorter than the gap between atoms. That is why the electron microscope can reach the finest parts of a cell.
 :::
 
-The reward is detail that light can never give. A membrane, too thin for the light microscope to split, shows in an electron microscope as a sharp double line. The machines that build proteins show as separate grains. The folded layers inside a mitochondrion, the coat around a virus, the fine threads of the skeleton of a cell, all come into view. @fig:light-vs-electron puts the two microscopes side by side on the same cell.
+The reward is detail that light can never give. A membrane, too thin for the light microscope to split, shows in an electron microscope as a sharp double line. The machines that build proteins show as separate grains. The folded layers inside a mitochondrion, the coat around a virus, the fine threads of the skeleton of a cell, all come into view. @fig:c1-01-light-vs-electron puts the two microscopes side by side on the same cell.
 
-::: figure fig:light-vs-electron {fig=c1-01-light-vs-electron width=0.95 alt="Two pictures of the same corner of a cell, side by side. On the left, as a light microscope shows it: the outline, the nucleus, and a few soft blurs, nothing sharp below a fifth of a micrometre. A scale bar of one micrometre. On the right, as an electron microscope shows it: the membrane as a sharp double line, separate grains that are the protein-building machines, and the layered inside of a mitochondrion. A scale bar of 200 nanometres."}
+::: figure fig:c1-01-light-vs-electron {fig=c1-01-light-vs-electron width=0.95 alt="Two pictures of the same corner of a cell, side by side. On the left, as a light microscope shows it: the outline, the nucleus, and a few soft blurs, nothing sharp below a fifth of a micrometre. A scale bar of one micrometre. On the right, as an electron microscope shows it: the membrane as a sharp double line, separate grains that are the protein-building machines, and the layered inside of a mitochondrion. A scale bar of 200 nanometres."}
 The same piece of a cell by light (left) and by electrons (right). The light microscope gives the whole cell and its nucleus; the electron microscope gives the membrane as a double line and the parts that light can only blur. The right-hand picture is a real electron micrograph, used under an open licence recorded in the image library.
 :::
 
 There is a price, and it is steep. An electron microscope works only in a vacuum, so no living thing can go in it. The specimen must be dried or frozen, cut into slices far thinner than a cell, and often stained with heavy metals so that the electrons scatter. Everything you see in it is dead and still. This is the great trade. The light microscope shows a living cell swimming, dividing, streaming, but blurs anything below \qty{0.2}{\micro m}. The electron microscope shows the finest parts in sharp detail, but only of a cell that has been killed and prepared. Neither by itself tells the whole story, and a biologist uses both.
 
-So the chain of tools matches the chain of sizes. Your eye reaches down to about \qty{0.1}{mm}, the width of a thin hair, enough to see a frog egg as a dot. The light microscope reaches to \qty{0.2}{\micro m}, enough for cells and their larger parts. The electron microscope reaches to the size of atoms, enough for every part of a cell. @sec:across-scales lays the chain out in full.
+So the chain of tools matches the chain of sizes. Your eye reaches down to about \qty{0.1}{mm}, the width of a thin hair, enough to see a frog egg as a dot. The light microscope reaches to \qty{0.2}{\micro m}, enough for cells and their larger parts. The electron microscope reaches to the size of atoms, enough for every part of a cell. @sec:see-a-cell-across-scales lays the chain out in full.
 
-::: check chk:why-vacuum
+::: check chk:c1-01-why-vacuum
 Why can you not put a drop of living pond water into an electron microscope and watch the little animals swim?
 :::
 
-::: check chk:wave-not-limit
+::: check chk:c1-01-wave-not-limit
 The wave of a 100 kV electron is about \qty{4}{pm}, far smaller than the \qty{0.1}{nm} that the best electron microscopes resolve. So what, and not the wavelength, sets the real limit?
 :::
 
-::: check chk:which-tool
+::: check chk:c1-01-which-tool
 You want to watch a living cell divide, and a classmate wants to count the layers inside one mitochondrion. Which of you needs the light microscope, and which the electron microscope? Give your reason.
 :::

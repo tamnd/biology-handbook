@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="153.08pt" height="229.99pt" viewBox="0 0 153.08 229.99">
-<!-- figure c1-01-two-lenses from figs/C1/c1-01-two-lenses.py, function two_lenses; fig:two-lenses -->
-<metadata id="m3-figure">{"name": "c1-01-two-lenses", "source": "figs/C1/c1-01-two-lenses.py", "function": "two_lenses", "labels": ["fig:two-lenses"], "sha256": "95b98f3cd81d864a24cdc2ecd9a787a9086a3f46d1f40d44fcfbbb3843d54417", "alt": "A ray diagram of a light microscope, drawn up the page. A small object arrow sits below the objective lens, which forms a larger, inverted image higher in the tube, in the accent colour. Above it the eyepiece lens sends the rays to the eye. The total magnification is forty times ten, which is four hundred. Not to scale."}</metadata>
+<!-- figure c1-01-two-lenses from figs/C1/c1-01-two-lenses.py, function two_lenses; fig:c1-01-two-lenses -->
+<metadata id="m3-figure">{"name": "c1-01-two-lenses", "source": "figs/C1/c1-01-two-lenses.py", "function": "two_lenses", "labels": ["fig:c1-01-two-lenses"], "sha256": "95b98f3cd81d864a24cdc2ecd9a787a9086a3f46d1f40d44fcfbbb3843d54417", "alt": "A ray diagram of a light microscope, drawn up the page. A small object arrow sits below the objective lens, which forms a larger, inverted image higher in the tube, in the accent colour. Above it the eyepiece lens sends the rays to the eye. The total magnification is forty times ten, which is four hundred. Not to scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

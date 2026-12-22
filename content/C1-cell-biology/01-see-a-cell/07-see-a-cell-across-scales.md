@@ -2,9 +2,9 @@
 title: Across scales
 ---
 
-One idea runs through the whole chapter: each tool opens the next step down, and each step down is about ten times finer than the last. @fig:scale-ladder lays the steps out together.
+One idea runs through the whole chapter: each tool opens the next step down, and each step down is about ten times finer than the last. @fig:c1-01-scale-ladder lays the steps out together.
 
-::: figure fig:scale-ladder {fig=c1-01-scale-ladder width=1 alt="A tall ladder of sizes with powers of ten, from a metre at the top to a tenth of a nanometre at the bottom. Three bands run down it. The top band, the naked eye, reaches down to about a tenth of a millimetre, with a frog egg and a grain of sand in it. The middle band, the light microscope, reaches to about 0.2 micrometres, with a cheek cell, a bacterium and a nucleus in it. The bottom band, the electron microscope, reaches to the size of atoms, with a ribosome, a membrane and a virus in it."}
+::: figure fig:c1-01-scale-ladder {fig=c1-01-scale-ladder width=1 alt="A tall ladder of sizes with powers of ten, from a metre at the top to a tenth of a nanometre at the bottom. Three bands run down it. The top band, the naked eye, reaches down to about a tenth of a millimetre, with a frog egg and a grain of sand in it. The middle band, the light microscope, reaches to about 0.2 micrometres, with a cheek cell, a bacterium and a nucleus in it. The bottom band, the electron microscope, reaches to the size of atoms, with a ribosome, a membrane and a virus in it."}
 The three tools and the sizes each one reaches. The eye hands over to the light microscope at about a tenth of a millimetre, and the light microscope hands over to the electron microscope at about \qty{0.2}{\micro m}. Each tool opens roughly a thousand-fold deeper than the one before.
 :::
 

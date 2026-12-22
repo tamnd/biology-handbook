@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256.8pt" height="231.99pt" viewBox="0 0 256.8 231.99">
-<!-- figure c1-01-little-animals from figs/C1/c1-01-little-animals.py, function little_animals; fig:little-animals -->
-<metadata id="m3-figure">{"name": "c1-01-little-animals", "source": "figs/C1/c1-01-little-animals.py", "function": "little_animals", "labels": ["fig:little-animals"], "sha256": "4e5f7617ec5c5528582d3da510a5c025252248e3d74a3a343ec0c551edc53094", "alt": "A round field of view, as through a single lens. In it a slipper-shaped ciliate with fine hairs, a round green single-celled alga, a short thread of a few cells, and many small rods and dots near the edge. The smallest dots are ringed in the accent colour and marked near the limit of this lens, about 1.35 micrometres. A scale bar of fifty micrometres."}</metadata>
+<!-- figure c1-01-little-animals from figs/C1/c1-01-little-animals.py, function little_animals; fig:c1-01-little-animals -->
+<metadata id="m3-figure">{"name": "c1-01-little-animals", "source": "figs/C1/c1-01-little-animals.py", "function": "little_animals", "labels": ["fig:c1-01-little-animals"], "sha256": "4e5f7617ec5c5528582d3da510a5c025252248e3d74a3a343ec0c551edc53094", "alt": "A round field of view, as through a single lens. In it a slipper-shaped ciliate with fine hairs, a round green single-celled alga, a short thread of a few cells, and many small rods and dots near the edge. The smallest dots are ringed in the accent colour and marked near the limit of this lens, about 1.35 micrometres. A scale bar of fifty micrometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

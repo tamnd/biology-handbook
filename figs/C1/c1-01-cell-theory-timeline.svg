@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.51pt" height="178.84pt" viewBox="0 0 356.51 178.84">
-<!-- figure c1-01-cell-theory-timeline from figs/C1/c1-01-cell-theory-timeline.py, function cell_theory_timeline; fig:cell-theory-timeline -->
-<metadata id="m3-figure">{"name": "c1-01-cell-theory-timeline", "source": "figs/C1/c1-01-cell-theory-timeline.py", "function": "cell_theory_timeline", "labels": ["fig:cell-theory-timeline"], "sha256": "e12ffa39a0d60c66fb6a04b8df8c224a434df164a8e30daf7eeeb4deb2a16aaa", "alt": "A line of years from 1660 to 1860 with six marks, each joined by a thin line to a label. 1665 Hooke names the cell. 1677 Leeuwenhoek's little animals. 1831 Brown sees the nucleus. 1838 Schleiden, plants. 1839 Schwann, animals. 1855 to 1858 Virchow, every cell from a cell, the last mark, in the accent colour."}</metadata>
+<!-- figure c1-01-cell-theory-timeline from figs/C1/c1-01-cell-theory-timeline.py, function cell_theory_timeline; fig:c1-01-cell-theory-timeline -->
+<metadata id="m3-figure">{"name": "c1-01-cell-theory-timeline", "source": "figs/C1/c1-01-cell-theory-timeline.py", "function": "cell_theory_timeline", "labels": ["fig:c1-01-cell-theory-timeline"], "sha256": "e12ffa39a0d60c66fb6a04b8df8c224a434df164a8e30daf7eeeb4deb2a16aaa", "alt": "A line of years from 1660 to 1860 with six marks, each joined by a thin line to a label. 1665 Hooke names the cell. 1677 Leeuwenhoek's little animals. 1831 Brown sees the nucleus. 1838 Schleiden, plants. 1839 Schwann, animals. 1855 to 1858 Virchow, every cell from a cell, the last mark, in the accent colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

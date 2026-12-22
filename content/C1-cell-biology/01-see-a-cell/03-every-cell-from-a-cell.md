@@ -14,9 +14,9 @@ A **cell** is the smallest unit that counts as alive. It is a parcel of watery s
 
 Schleiden and Schwann had the unit right, but they had its origin wrong. They thought a new cell formed much as a crystal does, by stuff gathering out of a fluid around a seed. If that were true, a cell could appear where no cell had been. For about fifteen years this error stood beside the good idea.
 
-The man who removed it was Rudolf Virchow. In the 1850s he argued, from what pathologists saw in diseased tissue, that a cell never forms from formless fluid. A cell comes only by the splitting of a cell that is already there. He put it in a short Latin phrase, *omnis cellula e cellula*: every cell from a cell [@mazzarello1999]. With that, the picture closed. @fig:every-cell draws the step he insisted on, and @fig:cell-theory-timeline sets the whole story on a line.
+The man who removed it was Rudolf Virchow. In the 1850s he argued, from what pathologists saw in diseased tissue, that a cell never forms from formless fluid. A cell comes only by the splitting of a cell that is already there. He put it in a short Latin phrase, *omnis cellula e cellula*: every cell from a cell [@mazzarello1999]. With that, the picture closed. @fig:c1-01-every-cell draws the step he insisted on, and @fig:c1-01-cell-theory-timeline sets the whole story on a line.
 
-::: figure fig:every-cell {fig=c1-01-every-cell width=0.7 alt="One cell becoming two in three steps: one cell, the same cell pinched in the middle, two cells. The new wall down the middle, which was not there before, is drawn in the accent colour."}
+::: figure fig:c1-01-every-cell {fig=c1-01-every-cell width=0.7 alt="One cell becoming two in three steps: one cell, the same cell pinched in the middle, two cells. The new wall down the middle, which was not there before, is drawn in the accent colour."}
 Virchow's point in three steps. A new cell has a parent cell. It is not assembled from loose parts, and it does not appear from nothing. Follow the chain back and every cell alive today descends from cells that lived before it.
 :::
 
@@ -32,16 +32,16 @@ The **cell theory** has three parts:
 The first two parts are from the work of Schleiden and Schwann in 1838 and 1839; the third is from Virchow in the 1850s [@mazzarello1999].
 :::
 
-::: figure fig:cell-theory-timeline {fig=c1-01-cell-theory-timeline width=0.95 alt="A line of years from 1660 to 1860 with six marks, each with a small icon. 1665 Hooke names the cell. 1677 Leeuwenhoek's little animals. 1831 Brown describes the nucleus. 1838 Schleiden, plants are made of cells. 1839 Schwann, animals too. 1855 to 1858 Virchow, every cell from a cell."}
+::: figure fig:c1-01-cell-theory-timeline {fig=c1-01-cell-theory-timeline width=0.95 alt="A line of years from 1660 to 1860 with six marks, each with a small icon. 1665 Hooke names the cell. 1677 Leeuwenhoek's little animals. 1831 Brown describes the nucleus. 1838 Schleiden, plants are made of cells. 1839 Schwann, animals too. 1855 to 1858 Virchow, every cell from a cell."}
 The cell theory took almost two hundred years. The parts came in an order: first the name and the first sight, then the nucleus inside, then the unity of plants and animals, and last, hardest, the rule that cells come only from cells.
 :::
 
 The third part is the one that changed most. It says that life does not start fresh in a jar of broth or a heap of mud, however much the old books claimed it did. Every cell in you was made by the division of an earlier cell, which was made by an earlier one, in an unbroken chain that runs back through your mother, and back past the first animals, to the earliest life on Earth. You are a late link in a chain of cells that has never once been broken. That is a strong claim, and @sec:a-first-look lets you test a small part of it with your own eyes: see whether the living things in a drop of water divide, as the theory says they must, rather than forming from the water.
 
-::: check chk:three-parts
+::: check chk:c1-01-three-parts
 State the three parts of the cell theory in your own words. Which part took longest to get right, and who corrected it?
 :::
 
-::: check chk:crystal-error
+::: check chk:c1-01-crystal-error
 Schleiden and Schwann thought new cells form like crystals, out of a fluid. Which part of the cell theory does that break, and what everyday observation argues against it?
 :::

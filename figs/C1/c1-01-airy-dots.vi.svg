@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.8pt" height="125.73pt" viewBox="0 0 329.8 125.73">
-<!-- figure c1-01-airy-dots from figs/C1/c1-01-airy-dots.py, function airy_dots; fig:airy-dots -->
-<metadata id="m3-figure">{"name": "c1-01-airy-dots", "source": "figs/C1/c1-01-airy-dots.py", "function": "airy_dots", "labels": ["fig:airy-dots"], "sha256": "296db286fb033ce57dd0e25e22f34cc937b75da3a71d8151f43130f516e5b918", "sidecar": "31ad437cc3cf6c9c0f2f75d1cff4120ddb9e56b3c3a065799f3d81f22cc0edac", "alt": "Three panels, each with two points of light seen through a lens, each spread into a small blurred disc. In the first the discs are 0.5 micrometres apart and clearly two. In the second they are 0.25 micrometres apart and just separate, ringed in the accent colour. In the third they are 0.1 micrometres apart and merge into one. A scale bar in each panel."}</metadata>
+<!-- figure c1-01-airy-dots from figs/C1/c1-01-airy-dots.py, function airy_dots; fig:c1-01-airy-dots -->
+<metadata id="m3-figure">{"name": "c1-01-airy-dots", "source": "figs/C1/c1-01-airy-dots.py", "function": "airy_dots", "labels": ["fig:c1-01-airy-dots"], "sha256": "296db286fb033ce57dd0e25e22f34cc937b75da3a71d8151f43130f516e5b918", "sidecar": "31ad437cc3cf6c9c0f2f75d1cff4120ddb9e56b3c3a065799f3d81f22cc0edac", "alt": "Three panels, each with two points of light seen through a lens, each spread into a small blurred disc. In the first the discs are 0.5 micrometres apart and clearly two. In the second they are 0.25 micrometres apart and just separate, ringed in the accent colour. In the third they are 0.1 micrometres apart and merge into one. A scale bar in each panel."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -2,7 +2,7 @@
 title: See a cell
 ---
 
-::: figure fig:opening-plate {fig=c1-01-opening-plate width=1 alt="Two pictures side by side, joined by a bracket marked 350 years. On the left, Robert Hooke's engraving of cork from 1665: rows of empty boxes, like a honeycomb seen from the side and from the end. On the right, a drawing of cork under a light microscope today, at the same magnification: the same rows of empty boxes. A scale bar of 100 micrometres stands under the right picture."}
+::: figure fig:c1-01-opening-plate {fig=c1-01-opening-plate width=1 alt="Two pictures side by side, joined by a bracket marked 350 years. On the left, Robert Hooke's engraving of cork from 1665: rows of empty boxes, like a honeycomb seen from the side and from the end. On the right, a drawing of cork under a light microscope today, at the same magnification: the same rows of empty boxes. A scale bar of 100 micrometres stands under the right picture."}
 Left: cork as Robert Hooke drew it in 1665 [@hooke1665]. Right: cork under a light microscope today. He saw rows of little empty boxes and called them cells. We see the same boxes, and we have kept the word.
 :::
 
@@ -28,7 +28,7 @@ After this chapter you can:
 
 Answer these four questions first. If an answer does not come, read the place named after the question again. The answers are at the start of the solutions.
 
-::: check chk:ready
+::: check chk:c1-01-ready
 1. What keeps a cell together and holds its contents in? (Volume S17, Chapter 4.)
 2. How many micrometres are there in one millimetre, and how many nanometres in one micrometre? (School mathematics.)
 3. Light is a wave. Of red light and blue light, which has the longer wave? (School physics.)
@@ -37,9 +37,9 @@ Answer these four questions first. If an answer does not come, read the place na
 
 ## The map of the chapter
 
-The way through the chapter is in @fig:chapter-map. It runs forward in time, from the first cell ever seen to the tools of today. You can start the first look of @sec:a-first-look on the first day, because the vase needs a week of standing and the pond water keeps best fresh.
+The way through the chapter is in @fig:c1-01-chapter-map. It runs forward in time, from the first cell ever seen to the tools of today. You can start the first look of @sec:a-first-look on the first day, because the vase needs a week of standing and the pond water keeps best fresh.
 
-::: figure fig:chapter-map {fig=c1-01-chapter-map width=0.9 alt="A path with six stops, left to right, each with a year and a small icon. The cork and the word, 1665, a box pattern. The little animals, 1677, a single-lens microscope. Every cell from a cell, 1838 to 1858, two cells dividing. Why the light stops, 1873, two blurred dots. Seeing the very small, 1931, an electron beam. A first look, today, a drop of water. The last stop hangs a little below the line."}
+::: figure fig:c1-01-chapter-map {fig=c1-01-chapter-map width=0.9 alt="A path with six stops, left to right, each with a year and a small icon. The cork and the word, 1665, a box pattern. The little animals, 1677, a single-lens microscope. Every cell from a cell, 1838 to 1858, two cells dividing. Why the light stops, 1873, two blurred dots. Seeing the very small, 1931, an electron beam. A first look, today, a drop of water. The last stop hangs a little below the line."}
 Six stops, in the order that they happened. The first four are about seeing cells and learning what they are. The last two are about the tools, old and new, and your own first slide.
 :::
 
