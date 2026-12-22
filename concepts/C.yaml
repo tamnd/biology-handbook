@@ -48,6 +48,31 @@
   home: C1/06-in-and-out
   prerequisites: [diffusion]
   first_met: S9
+- id: nuclear-envelope
+  term:
+    en: nuclear envelope
+  home: C1/07-the-nucleus
+  prerequisites: [nucleus]
+- id: histone
+  term:
+    en: histone
+  home: C1/07-the-nucleus
+  prerequisites: [dna]
+- id: nucleosome
+  term:
+    en: nucleosome
+  home: C1/07-the-nucleus
+  prerequisites: [histone]
+- id: chromatin
+  term:
+    en: chromatin
+  home: C1/07-the-nucleus
+  prerequisites: [nucleosome, chromosome]
+- id: heterochromatin
+  term:
+    en: heterochromatin
+  home: C1/07-the-nucleus
+  prerequisites: [chromatin]
 - id: mitosis
   term:
     en: mitosis
