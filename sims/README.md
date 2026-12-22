@@ -20,18 +20,28 @@ go test ./...
 
 `scripts/ci.sh` runs the same steps. A chapter names a simulation in a `simulation` block with `sim=<name>` (docs/content-format.md), and `bhb check` (K003) checks that `sims/<code>/<name>/` has `main.go`, a test and a `README.md`. A figure program reads the output with `ph.read_table(path)` of the figure kit of bhb (docs/figures.md). Commit the output that a figure reads, and run the command again when the program changes, because the cache of the figures does not follow the data files.
 
-There is no simulation yet. The first pull request of each one adds a row here.
+The first pull request of each one adds a row here.
 
 | Simulation | Chapter | Method | Tests |
 | --- | --- | --- | --- |
+| [`C1/crossing`](C1/crossing/README.md) | C1, 2 | random walk from wall to wall and from the centre of a ball to its surface | the time L²/(2nD) in 1, 2 and 3 dimensions |
 
 ## Shared packages
 
-A model that several volumes use is a package in `sims/lib/`, with its own tests. A simulation imports it and does not copy it. The packages of the plan are:
+A model that several volumes use is a package in `sims/lib/`, with its own tests. A simulation imports it and does not copy it. These packages are here:
+
+| Package | What it holds | Tests |
+| --- | --- | --- |
+| `lib/ode` | rate equations: Runge-Kutta with a fixed step and with a step that adapts | the logistic curve, the order 4, the constant of Lotka and Volterra |
+| `lib/walk` | random walks and diffusion | the mean square displacement 2nDt, the time to reach a distance |
+| `lib/ssa` | reactions one event at a time, by the exact method of Gillespie | the Poisson and the binomial distribution, the master equation |
+| `lib/wf` | the Wright-Fisher model: drift and selection of one allele | the chance of fixation, the loss of variety |
+| `lib/grid` | diffusion and reaction on a grid, with a stable step | an exact solution on a line and on a square, the total, 2nDt |
+
+The other packages of the plan are:
 
 | Package | What it holds | First volumes |
 | --- | --- | --- |
-| `lib/walk` | random walks and diffusion | C1 |
 | `lib/kinetics` | rates of reactions and of enzymes | F5, M1 |
 | `lib/popgen` | alleles in a population: drift, selection, mutation, migration | E2 |
 | `lib/pop` | growth of populations, and predators with prey | L2 |

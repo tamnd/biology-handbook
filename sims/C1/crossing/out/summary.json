@@ -1,0 +1,16 @@
+{
+  "centre_to_surface_radius_500_um_D_10_s": 4167,
+  "centre_to_surface_radius_5_um_D_10_s": 0.4167,
+  "r_steps": 40,
+  "ratio_centre_to_surface": 1.001,
+  "ratio_centre_to_surface_se": 0.01005,
+  "ratio_wall_to_wall": 1.02,
+  "ratio_wall_to_wall_se": 0.01276,
+  "seed": 20270101,
+  "slope_of_log_steps": {
+    "1d": 2.004,
+    "2d": 2,
+    "3d": 1.995
+  },
+  "walkers": 4000
+}
