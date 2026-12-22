@@ -1,0 +1,400 @@
+# The concept registry of shelf N, Nervous systems and behaviour (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# The folder is made from the title of the chapter in the plan. A volume that picks a shorter folder name changes the home too.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# N14 to N20 have no concepts yet, because their chapters are not planned.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# N1 Neuroscience
+- id: neuron
+  term:
+    en: neuron
+    vi: neuron
+  home: N1/02-neurons-and-glia
+  prerequisites: []
+- id: glial-cell
+  term:
+    en: glial cell
+    vi: tế bào thần kinh đệm
+  forms:
+    en: [glia]
+  home: N1/02-neurons-and-glia
+  prerequisites: [neuron]
+- id: resting-potential
+  term:
+    en: resting potential
+    vi: điện thế nghỉ
+  home: N1/03-the-resting-cell
+  prerequisites: [neuron]
+- id: action-potential
+  term:
+    en: action potential
+    vi: điện thế hoạt động
+  home: N1/04-the-nerve-impulse
+  prerequisites: [resting-potential]
+- id: chemical-synapse
+  term:
+    en: chemical synapse
+  home: N1/05-the-synapse
+  prerequisites: [action-potential]
+- id: electrical-synapse
+  term:
+    en: electrical synapse
+  home: N1/05-the-synapse
+  prerequisites: [action-potential]
+- id: brain-region
+  term:
+    en: brain region
+  home: N1/07-a-map-of-the-nervous
+  prerequisites: []
+
+# N2 Animal Behaviour
+- id: tinbergens-four-questions
+  term:
+    en: 'Tinbergen''s four questions'
+  home: N2/01-watching-with-a-question
+  prerequisites: []
+- id: ethogram
+  term:
+    en: ethogram
+  home: N2/02-how-to-measure-behaviour
+  prerequisites: []
+  first_met: S27
+- id: behavioural-sampling
+  term:
+    en: behavioural sampling
+  home: N2/02-how-to-measure-behaviour
+  prerequisites: [ethogram]
+- id: imprinting
+  term:
+    en: imprinting
+    vi: in vết
+  home: N2/05-growing-up
+  prerequisites: []
+- id: song-learning
+  term:
+    en: song learning
+  home: N2/05-growing-up
+  prerequisites: []
+- id: conditioning
+  term:
+    en: conditioning
+  home: N2/06-learning
+  prerequisites: []
+- id: path-integration
+  term:
+    en: path integration
+  home: N2/08-finding-the-way
+  prerequisites: []
+- id: animal-compass
+  term:
+    en: animal compass
+  forms:
+    en: [animal compasses]
+  home: N2/08-finding-the-way
+  prerequisites: []
+
+# N3 Sensory Biology
+- id: sensory-transduction
+  term:
+    en: sensory transduction
+  home: N3/02-from-stimulus-to-spike
+  prerequisites: [action-potential]
+- id: sensory-adaptation
+  term:
+    en: sensory adaptation
+  home: N3/02-from-stimulus-to-spike
+  prerequisites: [sensory-transduction]
+- id: signal-detection-theory
+  term:
+    en: signal detection theory
+  home: N3/03-measuring-perception
+  prerequisites: []
+- id: sensory-threshold
+  term:
+    en: sensory threshold
+  home: N3/03-measuring-perception
+  prerequisites: [signal-detection-theory]
+- id: retina
+  term:
+    en: retina
+    vi: võng mạc
+  forms:
+    en: [retinae]
+  home: N3/05-the-retina
+  prerequisites: [sensory-transduction]
+- id: hair-cell
+  term:
+    en: hair cell
+  home: N3/08-hearing
+  prerequisites: [sensory-transduction]
+- id: vestibular-system
+  term:
+    en: vestibular system
+  home: N3/09-balance-and-body-position
+  prerequisites: [hair-cell]
+
+# N4 Cellular and Molecular Neuroscience
+- id: ion-channel
+  term:
+    en: ion channel
+  home: N4/01-channels-at-atomic-detail
+  prerequisites: []
+- id: ion-selectivity
+  term:
+    en: ion selectivity
+  forms:
+    en: [ion selectivities]
+  home: N4/01-channels-at-atomic-detail
+  prerequisites: [ion-channel]
+- id: channel-gating
+  term:
+    en: channel gating
+  home: N4/01-channels-at-atomic-detail
+  prerequisites: [ion-channel]
+- id: transmitter-release
+  term:
+    en: transmitter release
+  home: N4/04-release
+  prerequisites: [channel-gating, chemical-synapse]
+- id: synaptic-vesicle-cycle
+  term:
+    en: synaptic vesicle cycle
+  home: N4/04-release
+  prerequisites: [transmitter-release]
+- id: synaptic-plasticity
+  term:
+    en: synaptic plasticity
+  forms:
+    en: [synaptic plasticities]
+  home: N4/07-changing-strength
+  prerequisites: [transmitter-release]
+- id: myelin
+  term:
+    en: myelin
+    vi: myelin
+  home: N4/10-myelin-and-nodes
+  prerequisites: [glial-cell]
+- id: node-of-ranvier
+  term:
+    en: node of Ranvier
+  forms:
+    en: [nodes of Ranvier]
+  home: N4/10-myelin-and-nodes
+  prerequisites: [myelin]
+- id: neuronal-cell-type
+  term:
+    en: neuronal cell type
+  home: N4/12-cell-types
+  prerequisites: []
+
+# N5 Neural Circuits and Systems
+- id: circuit-motif
+  term:
+    en: circuit motif
+  home: N5/02-motifs
+  prerequisites: []
+- id: central-pattern-generator
+  term:
+    en: central pattern generator
+  home: N5/07-rhythm-makers
+  prerequisites: [circuit-motif]
+- id: place-cell
+  term:
+    en: place cell
+  home: N5/10-hippocampus-and-maps
+  prerequisites: []
+- id: grid-cell
+  term:
+    en: grid cell
+  home: N5/10-hippocampus-and-maps
+  prerequisites: [place-cell]
+- id: head-direction-cell
+  term:
+    en: head-direction cell
+  home: N5/10-hippocampus-and-maps
+  prerequisites: []
+- id: neuromodulation
+  term:
+    en: neuromodulation
+  home: N5/12-modulators-and-rhythms
+  prerequisites: []
+
+# N6 Cognitive Neuroscience
+- id: functional-magnetic-resonance-imaging
+  term:
+    en: functional magnetic resonance imaging
+  forms:
+    en: [fMRI]
+  home: N6/03-scans-of-blood
+  prerequisites: []
+- id: electroencephalography
+  term:
+    en: electroencephalography
+  forms:
+    en: [EEG]
+  home: N6/04-electric-and-magnetic-signals
+  prerequisites: []
+- id: magnetoencephalography
+  term:
+    en: magnetoencephalography
+  forms:
+    en: [MEG]
+  home: N6/04-electric-and-magnetic-signals
+  prerequisites: []
+- id: attention
+  term:
+    en: attention
+  home: N6/07-attention
+  prerequisites: []
+- id: working-memory
+  term:
+    en: working memory
+  forms:
+    en: [working memories]
+  home: N6/08-holding-things-in-mind
+  prerequisites: [attention]
+- id: language-network
+  term:
+    en: language network
+  home: N6/10-language
+  prerequisites: []
+
+# N7 Computational Neuroscience
+- id: integrate-and-fire-model
+  term:
+    en: integrate-and-fire model
+  forms:
+    en: [leaky neuron]
+  home: N7/02-neurons-as-equations
+  prerequisites: [action-potential]
+- id: spiking-model
+  term:
+    en: spiking model
+  home: N7/02-neurons-as-equations
+  prerequisites: [integrate-and-fire-model]
+- id: neural-encoding
+  term:
+    en: neural encoding
+  home: N7/03-encoding
+  prerequisites: []
+- id: neural-decoding
+  term:
+    en: neural decoding
+  home: N7/04-decoding
+  prerequisites: [neural-encoding]
+- id: reward-prediction-error
+  term:
+    en: reward prediction error
+  home: N7/10-learning-from-reward
+  prerequisites: []
+
+# N8 Neural Development
+- id: neural-tube
+  term:
+    en: neural tube
+  home: N8/02-from-plate-to-tube
+  prerequisites: []
+- id: neuronal-migration
+  term:
+    en: neuronal migration
+  home: N8/05-the-great-walk
+  prerequisites: []
+- id: axon-guidance
+  term:
+    en: axon guidance
+  home: N8/07-finding-the-way
+  prerequisites: []
+- id: critical-period
+  term:
+    en: critical period
+  home: N8/10-use-shapes-wiring
+  prerequisites: []
+
+# N9 Behavioural Ecology
+- id: hawk-dove-game
+  term:
+    en: hawk-dove game
+  home: N9/05-games
+  prerequisites: []
+- id: stable-strategy
+  term:
+    en: stable strategy
+  forms:
+    en: [stable strategies]
+  home: N9/05-games
+  prerequisites: [hawk-dove-game]
+- id: mate-choice
+  term:
+    en: mate choice
+  home: N9/07-choosing-mates
+  prerequisites: []
+- id: kin-selection
+  term:
+    en: kin selection
+  home: N9/11-kin-and-altruism
+  prerequisites: []
+  first_met: S27
+
+# N10 Connectomics
+- id: connectome
+  term:
+    en: connectome
+  home: N10/01-what-a-connectome-is
+  prerequisites: []
+- id: null-model-of-a-network
+  term:
+    en: null model of a network
+  forms:
+    en: [null models of networks]
+  home: N10/09-network-statistics
+  prerequisites: [connectome]
+
+# N11 Learning and Memory
+- id: engram
+  term:
+    en: engram
+  home: N11/02-the-search-for-the-trace
+  prerequisites: []
+- id: memory-consolidation
+  term:
+    en: memory consolidation
+  forms:
+    en: [consolidation]
+  home: N11/07-from-hippocampus-to-cortex
+  prerequisites: [engram]
+- id: forgetting
+  term:
+    en: forgetting
+  home: N11/09-forgetting
+  prerequisites: [engram]
+
+# N12 Sleep
+- id: sleep
+  term:
+    en: sleep
+  home: N12/01-what-counts-as-sleep
+  prerequisites: []
+- id: two-process-model
+  term:
+    en: two-process model
+  home: N12/03-clock-and-need
+  prerequisites: [sleep]
+- id: orexin
+  term:
+    en: orexin
+  home: N12/04-switches
+  prerequisites: [sleep]
+
+# N13 Movement and Decisions
+- id: motor-control
+  term:
+    en: motor control
+  home: N13/01-the-problem-of-control
+  prerequisites: []
+- id: drift-diffusion-model
+  term:
+    en: drift-diffusion model
+  home: N13/07-collecting-evidence
+  prerequisites: []

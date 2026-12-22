@@ -1,0 +1,492 @@
+# The organisms of Biology 3.0 (docs/plan/44-numbers-and-data.md and docs/plan/47-languages.md).
+# bhb reads this file from version 0.2.0: a species in the text must have an entry here.
+#
+# Fields of an entry:
+#   id           the scientific name in small letters with hyphens, as escherichia-coli; the text and numbers.yaml use it
+#   name         the scientific name; the text prints it in italics, in full at the first use in a chapter
+#   common       one common name for each language (en, vi); a language with no sure common name is left out
+#   taxid        the number of the species in the NCBI Taxonomy; one entry has no number yet, and its note says why
+#   other_names  optional: scientific names that the reader meets in older books and in other lists
+#   marks        optional: pathogen, protected (threatened, and the law protects it) or invasive (in Viet Nam)
+#   silhouette   optional: the outline in the library of silhouettes, with its licence; no entry has one yet
+#   note         optional: a fact for the writer, or other common names
+#
+# Checks on 2026-12-22: each taxid was compared with its name in the copy of the NCBI Taxonomy that UniProt serves
+# (rest.uniprot.org/taxonomy), and each name of an animal, a plant, a fungus and a bacterium was looked up in the Catalogue of Life,
+# release of 2026-12-04. The Catalogue has no entry under the names of Amoeba proteus, Chlamydomonas reinhardtii,
+# Plasmodium falciparum, Thiomargarita magnifica, phage lambda and SARS-CoV-2. The marks and the Vietnamese names wait for the check of a reader.
+#
+# The entries are in the order of their ids. To add one, keep the order and check the number.
+
+- id: aedes-aegypti
+  name: Aedes aegypti
+  common:
+    en: yellow fever mosquito
+    vi: muỗi vằn
+  taxid: 7159
+  note: It carries dengue. The Vietnamese name also covers Aedes albopictus.
+- id: allium-cepa
+  name: Allium cepa
+  common:
+    en: onion
+    vi: hành tây
+  taxid: 4679
+- id: amoeba-proteus
+  name: Amoeba proteus
+  common:
+    en: amoeba
+    vi: trùng biến hình
+  taxid: 5775
+- id: anolis-carolinensis
+  name: Anolis carolinensis
+  common:
+    en: green anole
+  taxid: 28377
+- id: apis-cerana
+  name: Apis cerana
+  common:
+    en: Asian honey bee
+    vi: ong mật châu Á
+  taxid: 7461
+  note: ong nội is the word of bee keepers
+- id: apis-mellifera
+  name: Apis mellifera
+  common:
+    en: western honey bee
+    vi: ong mật châu Âu
+  taxid: 7460
+- id: arabidopsis-thaliana
+  name: Arabidopsis thaliana
+  common:
+    en: thale cress
+  taxid: 3702
+- id: avicennia-marina
+  name: Avicennia marina
+  common:
+    en: grey mangrove
+    vi: mắm biển
+  taxid: 82927
+- id: bacillus-subtilis
+  name: Bacillus subtilis
+  common:
+    en: hay bacillus
+    vi: trực khuẩn cỏ khô
+  taxid: 1423
+- id: balaenoptera-musculus
+  name: Balaenoptera musculus
+  common:
+    en: blue whale
+    vi: cá voi xanh
+  taxid: 9771
+  marks: [protected]
+  note: A whale is a mammal, although its Vietnamese name begins with cá, fish.
+- id: biston-betularia
+  name: Biston betularia
+  common:
+    en: peppered moth
+    vi: bướm sâu đo bạch dương
+  taxid: 82595
+- id: bombyx-mori
+  name: Bombyx mori
+  common:
+    en: silkworm
+    vi: tằm
+  taxid: 7091
+- id: bos-taurus
+  name: Bos taurus
+  common:
+    en: cattle
+    vi: bò
+  taxid: 9913
+- id: bubalus-bubalis
+  name: Bubalus bubalis
+  common:
+    en: water buffalo
+    vi: trâu
+  taxid: 89462
+- id: caenorhabditis-elegans
+  name: Caenorhabditis elegans
+  taxid: 6239
+  other_names: [The text writes roundworm, giun tròn, beside the scientific name, because that word covers a whole phylum.]
+- id: canis-familiaris
+  name: Canis familiaris
+  common:
+    en: dog
+    vi: chó
+  taxid: 9615
+  other_names: [Canis lupus familiaris]
+  note: The Catalogue of Life has the dog as a species. The NCBI Taxonomy has it as a subspecies of the wolf.
+- id: chlamydomonas-reinhardtii
+  name: Chlamydomonas reinhardtii
+  taxid: 3055
+  other_names: [A green alga of one cell with two flagella.]
+- id: coffea-canephora
+  name: Coffea canephora
+  common:
+    en: robusta coffee
+    vi: cà phê vối
+  taxid: 49390
+- id: cyprinus-carpio
+  name: Cyprinus carpio
+  common:
+    en: common carp
+    vi: cá chép
+  taxid: 7962
+- id: danio-rerio
+  name: Danio rerio
+  common:
+    en: zebrafish
+    vi: cá ngựa vằn
+  taxid: 7955
+- id: drosophila-melanogaster
+  name: Drosophila melanogaster
+  common:
+    en: fruit fly
+    vi: ruồi giấm
+  taxid: 7227
+- id: elephas-maximus
+  name: Elephas maximus
+  common:
+    en: Asian elephant
+    vi: voi châu Á
+  taxid: 9783
+  marks: [protected]
+- id: escherichia-coli
+  name: Escherichia coli
+  taxid: 562
+  note: Most strains live in the gut without harm. Some strains cause disease, and the text names the strain.
+- id: escherichia-phage-lambda
+  name: Escherichia phage lambda
+  common:
+    en: phage lambda
+    vi: phage lambda
+  taxid: 2681611
+  other_names: [Bacteriophage lambda]
+  note: A virus of Escherichia coli.
+- id: felis-catus
+  name: Felis catus
+  common:
+    en: cat
+    vi: mèo
+  taxid: 9685
+- id: gallus-gallus
+  name: Gallus gallus
+  common:
+    en: chicken
+    vi: gà
+  taxid: 9031
+- id: gasterosteus-aculeatus
+  name: Gasterosteus aculeatus
+  common:
+    en: three-spined stickleback
+  taxid: 69293
+- id: geospiza-fortis
+  name: Geospiza fortis
+  common:
+    en: medium ground finch
+  taxid: 48883
+  note: The finch of the long study on Daphne Major.
+- id: glycine-max
+  name: Glycine max
+  common:
+    en: soybean
+    vi: đậu tương
+  taxid: 3847
+  note: đậu nành in the south of Viet Nam
+- id: haloferax-volcanii
+  name: Haloferax volcanii
+  taxid: 2246
+  note: An archaeon of salt lakes.
+- id: homo-sapiens
+  name: Homo sapiens
+  common:
+    en: human
+    vi: người
+  taxid: 9606
+- id: influenza-a-virus
+  name: Influenza A virus
+  common:
+    en: influenza A virus
+    vi: virus cúm A
+  taxid: 11320
+  marks: [pathogen]
+  note: The species of the ICTV is Alphainfluenzavirus influenzae.
+- id: ipomoea-aquatica
+  name: Ipomoea aquatica
+  common:
+    en: water spinach
+    vi: rau muống
+  taxid: 89636
+- id: lactiplantibacillus-plantarum
+  name: Lactiplantibacillus plantarum
+  taxid: 1590
+  other_names: [Lactobacillus plantarum]
+  note: A bacterium of pickled vegetables. The name changed in 2020.
+- id: lumbricus-terrestris
+  name: Lumbricus terrestris
+  common:
+    en: common earthworm
+    vi: giun đất
+  taxid: 6398
+  note: The Vietnamese name covers many species.
+- id: macaca-mulatta
+  name: Macaca mulatta
+  common:
+    en: rhesus macaque
+    vi: khỉ vàng
+  taxid: 9544
+- id: mus-musculus
+  name: Mus musculus
+  common:
+    en: house mouse
+    vi: chuột nhắt
+  taxid: 10090
+  note: The laboratory mouse is this species.
+- id: musa-acuminata
+  name: Musa acuminata
+  common:
+    en: banana
+    vi: chuối
+  taxid: 4641
+  note: Most bananas that people eat are this species or its hybrids with Musa balbisiana.
+- id: mycoplasmoides-genitalium
+  name: Mycoplasmoides genitalium
+  taxid: 2097
+  other_names: [Mycoplasma genitalium]
+  marks: [pathogen]
+  note: One of the smallest known genomes of a cell that grows alone in a medium.
+- id: nelumbo-nucifera
+  name: Nelumbo nucifera
+  common:
+    en: sacred lotus
+    vi: sen
+  taxid: 4432
+- id: nematostella-vectensis
+  name: Nematostella vectensis
+  common:
+    en: starlet sea anemone
+  taxid: 45351
+- id: octopus-vulgaris
+  name: Octopus vulgaris
+  common:
+    en: common octopus
+    vi: bạch tuộc
+  taxid: 6645
+  note: The Vietnamese name covers many species.
+- id: oreochromis-niloticus
+  name: Oreochromis niloticus
+  common:
+    en: Nile tilapia
+    vi: cá rô phi vằn
+  taxid: 8128
+- id: oryza-sativa
+  name: Oryza sativa
+  common:
+    en: rice
+    vi: lúa
+  taxid: 4530
+- id: pan-troglodytes
+  name: Pan troglodytes
+  common:
+    en: chimpanzee
+    vi: tinh tinh
+  taxid: 9598
+  marks: [protected]
+- id: paramecium-caudatum
+  name: Paramecium caudatum
+  common:
+    en: slipper animalcule
+    vi: trùng giày
+  taxid: 5885
+- id: parus-major
+  name: Parus major
+  common:
+    en: great tit
+  taxid: 9157
+- id: passer-montanus
+  name: Passer montanus
+  common:
+    en: Eurasian tree sparrow
+    vi: chim sẻ
+  taxid: 9160
+  note: sẻ nhà is also in use
+- id: penaeus-monodon
+  name: Penaeus monodon
+  common:
+    en: giant tiger prawn
+    vi: tôm sú
+  taxid: 6687
+- id: penicillium-rubens
+  name: Penicillium rubens
+  taxid: 1108849
+  note: The mould of Fleming. Older books write Penicillium notatum or Penicillium chrysogenum.
+- id: pisum-sativum
+  name: Pisum sativum
+  common:
+    en: pea
+    vi: đậu Hà Lan
+  taxid: 3888
+  other_names: [Lathyrus oleraceus]
+  note: The plant of the crosses of Mendel. The Catalogue of Life now has it as Lathyrus oleraceus; the handbook keeps the name of the school books and of the NCBI Taxonomy.
+- id: plasmodium-falciparum
+  name: Plasmodium falciparum
+  taxid: 5833
+  marks: [pathogen]
+  note: A parasite that causes malaria, sốt rét.
+- id: pomacea-canaliculata
+  name: Pomacea canaliculata
+  common:
+    en: golden apple snail
+    vi: ốc bươu vàng
+  taxid: 400727
+  marks: [invasive]
+- id: pontederia-crassipes
+  name: Pontederia crassipes
+  common:
+    en: water hyacinth
+    vi: bèo tây
+  taxid: 44947
+  other_names: [Eichhornia crassipes]
+  marks: [invasive]
+  note: lục bình and bèo Nhật Bản are also in use. The NCBI Taxonomy keeps the older name.
+- id: pseudoryx-nghetinhensis
+  name: Pseudoryx nghetinhensis
+  common:
+    en: saola
+    vi: sao la
+  taxid: 97363
+  marks: [protected]
+  note: Known only from the Annamite mountains of Viet Nam and Laos. Science described it in 1993.
+- id: pygathrix-nemaeus
+  name: Pygathrix nemaeus
+  common:
+    en: red-shanked douc
+    vi: voọc chà vá chân nâu
+  taxid: 54133
+  marks: [protected]
+- id: rafetus-swinhoei
+  name: Rafetus swinhoei
+  common:
+    en: Yangtze giant softshell turtle
+    vi: giải Sin-hoe
+  taxid: 904230
+  marks: [protected]
+  note: rùa Hồ Gươm is the name in the news
+- id: rattus-norvegicus
+  name: Rattus norvegicus
+  common:
+    en: brown rat
+    vi: chuột cống
+  taxid: 10116
+  note: The laboratory rat is this species.
+- id: rhizophora-apiculata
+  name: Rhizophora apiculata
+  common:
+    en: tall-stilt mangrove
+    vi: đước
+  taxid: 106626
+- id: saccharomyces-cerevisiae
+  name: Saccharomyces cerevisiae
+  common:
+    en: baker's yeast
+    vi: nấm men bánh mì
+  taxid: 4932
+  note: Brewers use it too.
+- id: sars-cov-2
+  name: Severe acute respiratory syndrome coronavirus 2
+  common:
+    en: SARS-CoV-2
+    vi: SARS-CoV-2
+  taxid: 2697049
+  marks: [pathogen]
+  note: The virus of COVID-19.
+- id: schizosaccharomyces-pombe
+  name: Schizosaccharomyces pombe
+  common:
+    en: fission yeast
+  taxid: 4896
+- id: solanum-lycopersicum
+  name: Solanum lycopersicum
+  common:
+    en: tomato
+    vi: cà chua
+  taxid: 4081
+- id: staphylococcus-aureus
+  name: Staphylococcus aureus
+  common:
+    en: golden staph
+    vi: tụ cầu vàng
+  taxid: 1280
+  marks: [pathogen]
+- id: strongylocentrotus-purpuratus
+  name: Strongylocentrotus purpuratus
+  common:
+    en: purple sea urchin
+  taxid: 7668
+- id: suncus-etruscus
+  name: Suncus etruscus
+  common:
+    en: Etruscan shrew
+  taxid: 109475
+  note: One of the smallest mammals.
+- id: sus-scrofa
+  name: Sus scrofa
+  common:
+    en: pig
+    vi: lợn
+  taxid: 9823
+  note: heo in the south of Viet Nam
+- id: thermus-aquaticus
+  name: Thermus aquaticus
+  taxid: 271
+  note: A bacterium of hot springs, the source of Taq polymerase.
+- id: thiomargarita-magnifica
+  name: Thiomargarita magnifica
+  other_names: [Candidatus Thiomargarita magnifica]
+  note: A bacterium about one centimetre long. The copy of the NCBI Taxonomy that was checked has no number for it.
+- id: thiomargarita-namibiensis
+  name: Thiomargarita namibiensis
+  taxid: 90373
+  note: A bacterium that the naked eye can see.
+- id: tmesipteris-oblanceolata
+  name: Tmesipteris oblanceolata
+  common:
+    en: fork fern
+  taxid: 39587
+  note: A fern of New Caledonia with the largest known genome. The Catalogue of Life has the name as a synonym of Tmesipteris truncata.
+- id: triticum-aestivum
+  name: Triticum aestivum
+  common:
+    en: bread wheat
+    vi: lúa mì
+  taxid: 4565
+- id: vibrio-natriegens
+  name: Vibrio natriegens
+  taxid: 691
+  other_names: [Pseudomonas natriegens]
+  note: A bacterium of the sea with a very short doubling time.
+- id: vigna-radiata
+  name: Vigna radiata
+  common:
+    en: mung bean
+    vi: đậu xanh
+  taxid: 157791
+- id: volvariella-volvacea
+  name: Volvariella volvacea
+  common:
+    en: straw mushroom
+    vi: nấm rơm
+  taxid: 36659
+- id: xenopus-laevis
+  name: Xenopus laevis
+  common:
+    en: African clawed frog
+    vi: ếch có vuốt châu Phi
+  taxid: 8355
+- id: zea-mays
+  name: Zea mays
+  common:
+    en: maize
+    vi: ngô
+  taxid: 4577
+  note: bắp in the south of Viet Nam

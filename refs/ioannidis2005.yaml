@@ -1,0 +1,12 @@
+key: ioannidis2005
+type: article
+authors: [John P. A. Ioannidis]
+title: Why Most Published Research Findings Are False
+journal: PLOS Medicine
+volume: 2
+number: 8
+year: 2005
+pages: 'e124'
+doi: 10.1371/journal.pmed.0020124
+open: true
+note: A model of how many published findings are false, for given power, bias and prior odds.

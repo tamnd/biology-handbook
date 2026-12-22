@@ -1,0 +1,453 @@
+# The concept registry of shelf H, Health, immunity and disease (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# The folder is made from the title of the chapter in the plan. A volume that picks a shorter folder name changes the home too.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# H9, H11 and H16 to H18 have no concepts yet, because their chapters are not planned.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# H1 Immunology
+- id: innate-immunity
+  term:
+    en: innate immunity
+    vi: miễn dịch không đặc hiệu
+  home: H1/02-the-alarm
+  prerequisites: []
+  first_met: S22
+- id: inflammation
+  term:
+    en: inflammation
+    vi: viêm
+  home: H1/03-inflammation
+  prerequisites: [innate-immunity]
+- id: antibody
+  term:
+    en: antibody
+    vi: kháng thể
+  forms:
+    en: [antibodies]
+  home: H1/05-antibodies
+  prerequisites: []
+  first_met: S22
+- id: affinity
+  term:
+    en: affinity
+  forms:
+    en: [affinities]
+  home: H1/05-antibodies
+  prerequisites: [antibody]
+- id: avidity
+  term:
+    en: avidity
+  forms:
+    en: [avidities]
+  home: H1/05-antibodies
+  prerequisites: [affinity]
+- id: major-histocompatibility-complex
+  term:
+    en: major histocompatibility complex
+    vi: phức hợp hoà hợp mô chủ yếu
+  forms:
+    en: [MHC]
+  home: H1/07-showing-the-inside
+  prerequisites: []
+- id: antigen-presentation
+  term:
+    en: antigen presentation
+  home: H1/07-showing-the-inside
+  prerequisites: [major-histocompatibility-complex]
+- id: clonal-selection
+  term:
+    en: clonal selection
+  home: H1/08-growing-up
+  prerequisites: [antibody]
+- id: adaptive-immunity
+  term:
+    en: adaptive immunity
+    vi: miễn dịch đặc hiệu
+  home: H1/09-the-meeting
+  prerequisites: [innate-immunity, antigen-presentation, clonal-selection]
+  first_met: S22
+- id: immunological-memory
+  term:
+    en: immunological memory
+    vi: trí nhớ miễn dịch
+  forms:
+    en: [immunological memories]
+  home: H1/12-memory-and-vaccination
+  prerequisites: [adaptive-immunity]
+
+# H2 Pharmacology
+- id: receptor-binding
+  term:
+    en: receptor binding
+  home: H2/03-binding-and-effect
+  prerequisites: []
+- id: dose-response-curve
+  term:
+    en: dose-response curve
+  home: H2/03-binding-and-effect
+  prerequisites: [receptor-binding]
+- id: potency-of-a-drug
+  term:
+    en: potency of a drug
+  forms:
+    en: [drug potency]
+  home: H2/03-binding-and-effect
+  prerequisites: [dose-response-curve]
+- id: efficacy-of-a-drug
+  term:
+    en: efficacy of a drug
+  forms:
+    en: [drug efficacy]
+  home: H2/03-binding-and-effect
+  prerequisites: [dose-response-curve]
+- id: volume-of-distribution
+  term:
+    en: volume of distribution
+    vi: thể tích phân bố
+  forms:
+    en: [volumes of distribution]
+  home: H2/06-spreading-out
+  prerequisites: []
+- id: drug-clearance
+  term:
+    en: drug clearance
+    vi: độ thanh thải
+  home: H2/07-getting-out
+  prerequisites: []
+- id: drug-half-life
+  term:
+    en: drug half-life
+    vi: thời gian bán thải
+  home: H2/07-getting-out
+  prerequisites: [drug-clearance, volume-of-distribution]
+- id: pharmacogenetics
+  term:
+    en: pharmacogenetics
+  home: H2/09-why-people-differ
+  prerequisites: [drug-clearance]
+
+# H3 The Mechanisms of Disease
+- id: cell-injury
+  term:
+    en: cell injury
+  forms:
+    en: [cell injuries]
+  home: H3/03-injury-and-death
+  prerequisites: []
+- id: tissue-inflammation
+  term:
+    en: tissue inflammation
+  home: H3/04-inflammation-short-and-long
+  prerequisites: [cell-injury]
+- id: tissue-repair
+  term:
+    en: tissue repair
+  home: H3/05-repair-and-scars
+  prerequisites: [tissue-inflammation]
+- id: fibrosis
+  term:
+    en: fibrosis
+    vi: xơ hoá
+  forms:
+    en: [fibroses]
+  home: H3/05-repair-and-scars
+  prerequisites: [tissue-repair]
+- id: thrombosis
+  term:
+    en: thrombosis
+    vi: huyết khối
+  forms:
+    en: [thromboses]
+  home: H3/07-clots
+  prerequisites: []
+- id: atherosclerosis
+  term:
+    en: atherosclerosis
+    vi: xơ vữa động mạch
+  forms:
+    en: [atheroscleroses]
+  home: H3/10-vessels-and-heart
+  prerequisites: [thrombosis]
+
+# H4 Epidemiology and Public Health
+- id: prevalence
+  term:
+    en: prevalence
+    vi: tỉ lệ hiện mắc
+  home: H4/02-counting-disease
+  prerequisites: []
+- id: incidence
+  term:
+    en: incidence
+    vi: tỉ lệ mới mắc
+  home: H4/02-counting-disease
+  prerequisites: [prevalence]
+- id: person-time
+  term:
+    en: person-time
+  home: H4/02-counting-disease
+  prerequisites: [incidence]
+- id: risk-difference
+  term:
+    en: risk difference
+  home: H4/05-risk
+  prerequisites: [incidence]
+- id: risk-ratio
+  term:
+    en: risk ratio
+    vi: tỉ số nguy cơ
+  home: H4/05-risk
+  prerequisites: [incidence]
+- id: odds-ratio
+  term:
+    en: odds ratio
+    vi: tỉ số chênh
+  home: H4/05-risk
+  prerequisites: [incidence]
+- id: confounding
+  term:
+    en: confounding
+  home: H4/07-bias-and-confounding
+  prerequisites: [risk-ratio]
+- id: collider-bias
+  term:
+    en: collider bias
+  forms:
+    en: [collider biases]
+  home: H4/07-bias-and-confounding
+  prerequisites: [confounding]
+- id: predictive-value
+  term:
+    en: predictive value
+  home: H4/10-tests-and-screening
+  prerequisites: [prevalence]
+- id: lead-time-bias
+  term:
+    en: lead time bias
+  forms:
+    en: [lead time biases, lead time]
+  home: H4/10-tests-and-screening
+  prerequisites: []
+- id: overdiagnosis
+  term:
+    en: overdiagnosis
+  forms:
+    en: [overdiagnoses]
+  home: H4/10-tests-and-screening
+  prerequisites: []
+
+# H5 Nutrition
+- id: essential-nutrient
+  term:
+    en: essential nutrient
+  home: H5/01-linds-sailors
+  prerequisites: []
+- id: deficiency-disease
+  term:
+    en: deficiency disease
+  home: H5/01-linds-sailors
+  prerequisites: [essential-nutrient]
+
+# H6 Molecular Pathology
+- id: loss-of-function-variant
+  term:
+    en: loss-of-function variant
+  home: H6/02-kinds-of-variant
+  prerequisites: []
+- id: gain-of-function-variant
+  term:
+    en: gain-of-function variant
+  home: H6/02-kinds-of-variant
+  prerequisites: []
+- id: dominant-negative-effect
+  term:
+    en: dominant negative effect
+  home: H6/02-kinds-of-variant
+  prerequisites: [loss-of-function-variant]
+- id: variant-classification
+  term:
+    en: variant classification
+  forms:
+    en: [grading a variant]
+  home: H6/13-grading-a-variant
+  prerequisites: [loss-of-function-variant]
+
+# H7 Molecular Immunology
+- id: vdj-recombination
+  term:
+    en: V(D)J recombination
+  home: H7/05-cut-and-join
+  prerequisites: [antibody]
+- id: kinetic-proofreading
+  term:
+    en: kinetic proofreading
+  home: H7/08-the-t-cell-trigger
+  prerequisites: []
+- id: immune-checkpoint
+  term:
+    en: immune checkpoint
+  home: H7/09-costimulation-and-brakes
+  prerequisites: []
+- id: regulatory-t-cell
+  term:
+    en: regulatory T cell
+  home: H7/11-tolerance
+  prerequisites: []
+- id: foxp3
+  term:
+    en: FOXP3
+  home: H7/11-tolerance
+  prerequisites: [regulatory-t-cell]
+
+# H8 Cancer Biology
+- id: oncogene
+  term:
+    en: oncogene
+    vi: gene sinh ung
+  home: H8/03-oncogenes
+  prerequisites: []
+- id: tumour-suppressor-gene
+  term:
+    en: tumour suppressor gene
+    vi: gene ức chế khối u
+  forms:
+    en: [tumour suppressor]
+  home: H8/04-tumour-suppressors
+  prerequisites: [oncogene]
+- id: two-hit-hypothesis
+  term:
+    en: two-hit hypothesis
+  forms:
+    en: [two hits]
+  home: H8/04-tumour-suppressors
+  prerequisites: [tumour-suppressor-gene]
+
+# H10 Drug Discovery
+- id: drug-target-validation
+  term:
+    en: drug target validation
+  home: H10/02-choosing-a-target
+  prerequisites: []
+- id: hit-compound
+  term:
+    en: hit compound
+  home: H10/04-finding-a-start
+  prerequisites: []
+- id: lead-compound
+  term:
+    en: lead compound
+  home: H10/06-making-it-better
+  prerequisites: [hit-compound]
+
+# H12 Clinical Trials and Evidence
+- id: estimand
+  term:
+    en: estimand
+  home: H12/03-the-question
+  prerequisites: []
+- id: randomisation
+  term:
+    en: randomisation
+  home: H12/04-chance-on-our-side
+  prerequisites: []
+- id: trial-blinding
+  term:
+    en: trial blinding
+  home: H12/05-blinding-and-placebo
+  prerequisites: [randomisation]
+- id: power-of-a-trial
+  term:
+    en: power of a trial
+  home: H12/06-size
+  prerequisites: [estimand]
+- id: survival-curve
+  term:
+    en: survival curve
+  home: H12/09-time-to-event
+  prerequisites: []
+- id: hazard-ratio
+  term:
+    en: hazard ratio
+  home: H12/09-time-to-event
+  prerequisites: [survival-curve]
+- id: meta-analysis
+  term:
+    en: meta-analysis
+    vi: phân tích gộp
+  forms:
+    en: [meta-analyses]
+  home: H12/14-adding-up
+  prerequisites: []
+- id: publication-bias
+  term:
+    en: publication bias
+  forms:
+    en: [publication biases]
+  home: H12/14-adding-up
+  prerequisites: [meta-analysis]
+
+# H13 Cancer Genomics and Evolution
+- id: mutational-signature
+  term:
+    en: mutational signature
+  home: H13/02-signatures
+  prerequisites: []
+- id: clonal-evolution-of-a-tumour
+  term:
+    en: clonal evolution of a tumour
+  forms:
+    en: [clonal evolution]
+  home: H13/07-trees-of-tumours
+  prerequisites: []
+
+# H14 Cancer Immunotherapy
+- id: car-t-cell
+  term:
+    en: CAR T cell
+  home: H14/08-car-t-cells
+  prerequisites: []
+
+# H15 Autoimmunity, Allergy and Inflammation
+- id: hla-association
+  term:
+    en: HLA association
+  home: H15/02-hla-and-other-genes
+  prerequisites: []
+- id: autoimmune-trigger
+  term:
+    en: autoimmune trigger
+  home: H15/03-triggers
+  prerequisites: [hla-association]
+
+# H20 New Kinds of Medicine
+- id: induced-proximity
+  term:
+    en: induced proximity
+  home: H20/02-bringing-two-proteins-together
+  prerequisites: []
+- id: degrader
+  term:
+    en: degrader
+  home: H20/03-degraders
+  prerequisites: [induced-proximity]
+
+# H21 Precision Medicine and Evidence
+- id: predictive-marker
+  term:
+    en: predictive marker
+  home: H21/03-predict-or-prognose
+  prerequisites: []
+- id: prognostic-marker
+  term:
+    en: prognostic marker
+  home: H21/03-predict-or-prognose
+  prerequisites: [predictive-marker]
+
+# H22 Digital Pathology and Disease Atlases
+- id: whole-slide-image
+  term:
+    en: whole-slide image
+  home: H22/03-pixels-and-colour
+  prerequisites: []

@@ -1,0 +1,621 @@
+# The numbers of Biology 3.0 (docs/plan/44-numbers-and-data.md): each measured number of the text, with the living thing, the
+# condition and the source. The first numbers are for C1, F1 and F12. bhb reads this file from version 0.2.0.
+#
+# Fields of an entry:
+#   id         the name that the text uses, as ecoli-length
+#   value      the number; an entry with only a range has no value
+#   low, high  the range; the note says what the range is when it is not the spread between living things
+#   unit       the unit; bp is one base pair, and 1 is a count
+#   organism   the entry of organisms.yaml; an entry on many species, or on a protein in a dish, has none
+#   tissue     optional: the organ, the tissue or the part of the cell
+#   condition  the strain, the medium, the temperature, the age, the number of living things
+#   method     how it was measured, in one phrase
+#   year       the year of the source
+#   source     the key of a file in refs/
+#   bnid       optional: the number of the entry in BioNumbers
+#   grade      measured, estimated or rule of thumb
+#   note       optional: a caution for the writer
+#
+# bhb writes the field `use` (where the number is printed) from the text, so nobody writes it by hand.
+# An entry has a value only with a source that a person or a tool opened. On 2026-12-22 each value here was read in the
+# abstract or in the text of its paper. BioNumbers is a pointer: we read one entry at a time, cite the paper behind it, and never
+# copy the collection.
+
+# Sizes of cells and their parts
+
+- id: ecoli-length
+  value: 3.9
+  low: 3.0
+  high: 4.8
+  unit: µm
+  organism: escherichia-coli
+  condition: strain BW25113, growing fast in LB medium
+  method: fluorescence microscopy
+  year: 2011
+  source: volkmer2011
+  grade: measured
+  note: The range is one standard deviation between cells.
+- id: ecoli-length-glucose
+  value: 3.0
+  low: 2.3
+  high: 3.7
+  unit: µm
+  organism: escherichia-coli
+  condition: strain BW25113, growing on glucose in minimal medium
+  method: fluorescence microscopy
+  year: 2011
+  source: volkmer2011
+  grade: measured
+  note: The range is one standard deviation between cells.
+- id: ecoli-length-starved
+  value: 1.6
+  low: 1.2
+  high: 2.0
+  unit: µm
+  organism: escherichia-coli
+  condition: strain BW25113, after one day without food
+  method: fluorescence microscopy
+  year: 2011
+  source: volkmer2011
+  grade: measured
+  note: The range is one standard deviation between cells.
+- id: ecoli-width
+  value: 1.3
+  low: 1.1
+  high: 1.5
+  unit: µm
+  organism: escherichia-coli
+  condition: strain BW25113, growing fast in LB medium
+  method: fluorescence microscopy
+  year: 2011
+  source: volkmer2011
+  grade: measured
+  note: The range is one standard deviation between cells.
+- id: ecoli-volume
+  value: 4.4
+  low: 3.3
+  high: 5.5
+  unit: µm^3
+  organism: escherichia-coli
+  condition: strain BW25113, growing fast in LB medium
+  method: from the length and the width of each cell, as a rod with round ends
+  year: 2011
+  source: volkmer2011
+  grade: measured
+  note: The range is one standard deviation between cells.
+- id: ecoli-volume-glucose
+  value: 3.2
+  low: 2.0
+  high: 4.4
+  unit: µm^3
+  organism: escherichia-coli
+  condition: strain BW25113, growing on glucose in minimal medium
+  method: from the length and the width of each cell, as a rod with round ends
+  year: 2011
+  source: volkmer2011
+  grade: measured
+  note: The range is one standard deviation between cells. Many books give 1 µm^3 for a cell of this species.
+- id: thiomargarita-magnifica-length
+  value: 9000
+  unit: µm
+  organism: thiomargarita-magnifica
+  condition: cells on dead leaves of a mangrove
+  method: microscopy with light, X-rays and electrons
+  year: 2022
+  source: volland2022
+  grade: measured
+  note: The paper says that the mean length is greater than this value.
+- id: human-red-cell-volume
+  value: 100
+  unit: µm^3
+  organism: homo-sapiens
+  tissue: blood
+  condition: healthy adult
+  method: review of the literature
+  year: 2016
+  source: sender2016
+  grade: rule of thumb
+  note: The paper gives about 100 µm^3.
+- id: human-alveolus-volume
+  value: 4.2e+6
+  low: 3.3e+6
+  high: 4.8e+6
+  unit: µm^3
+  organism: homo-sapiens
+  tissue: lung
+  condition: lungs of six adults
+  method: stereology with the light microscope
+  year: 2004
+  source: ochs2004
+  grade: measured
+  note: The range is from the smallest to the largest mean of a lung.
+- id: rat-er-membrane-thickness
+  value: 3.75
+  low: 3.71
+  high: 3.79
+  unit: nm
+  organism: rattus-norvegicus
+  tissue: liver
+  condition: membranes of the endoplasmic reticulum, purified
+  method: X-ray scattering in solution
+  year: 2004
+  source: mitra2004
+  grade: measured
+  note: The mean thickness of the lipid bilayer.
+- id: rat-apical-membrane-thickness
+  value: 4.25
+  low: 4.22
+  high: 4.28
+  unit: nm
+  organism: rattus-norvegicus
+  tissue: liver
+  condition: apical part of the plasma membrane, purified
+  method: X-ray scattering in solution
+  year: 2004
+  source: mitra2004
+  grade: measured
+  note: The mean thickness of the lipid bilayer.
+
+# Movement in the cell
+
+- id: ecoli-gfp-diffusion
+  value: 7.7
+  low: 5.2
+  high: 10.2
+  unit: µm^2/s
+  organism: escherichia-coli
+  tissue: cytoplasm
+  condition: strain DH5α, green fluorescent protein (27 kDa)
+  method: recovery after photobleaching, and photoactivation
+  year: 1999
+  source: elowitz1999
+  bnid: 100193
+  grade: measured
+  note: The range is one standard deviation between cells.
+- id: ecoli-gfp-fusion-diffusion
+  value: 2.5
+  low: 1.9
+  high: 3.1
+  unit: µm^2/s
+  organism: escherichia-coli
+  tissue: cytoplasm
+  condition: strain DH5α, a fusion protein of 72 kDa
+  method: recovery after photobleaching, and photoactivation
+  year: 1999
+  source: elowitz1999
+  grade: measured
+- id: kinesin-step
+  value: 8
+  unit: nm
+  condition: single motors on a microtubule outside the cell
+  method: laser trap with an interferometer
+  year: 1993
+  source: svoboda1993
+  grade: measured
+  note: A measurement on purified protein, so the entry names no organism.
+
+# Growth, mutation and turnover
+
+- id: vibrio-natriegens-doubling
+  value: 9.8
+  unit: min
+  organism: vibrio-natriegens
+  condition: 37 °C, brain heart infusion broth with 1.5% sea salt
+  method: growth of a culture
+  year: 1962
+  source: eagon1962
+  grade: measured
+  note: The paper calls the species Pseudomonas natriegens.
+- id: ecoli-mutation-rate-genome
+  value: 1.0e-3
+  unit: 1/generation
+  organism: escherichia-coli
+  condition: wild type, for the whole genome
+  method: lines kept for thousands of generations, then sequenced
+  year: 2012
+  source: lee2012
+  grade: measured
+  note: The value is approximate.
+- id: human-mutation-rate
+  value: 1.2e-8
+  unit: 1/(nucleotide generation)
+  organism: homo-sapiens
+  tissue: germ line
+  condition: 78 families of Iceland, mean age of the father 29.7 years
+  method: whole genomes of the parents and the child
+  year: 2012
+  source: kong2012
+  grade: measured
+  note: The number grows by about two mutations for each year of the age of the father.
+- id: human-cell-turnover
+  value: 3.3e+11
+  low: 3.1e+11
+  high: 3.5e+11
+  unit: 1/day
+  organism: homo-sapiens
+  tissue: whole body
+  condition: a reference adult
+  method: from the number and the life span of each cell type
+  year: 2021
+  source: sender2021
+  grade: estimated
+  note: Close to 90% of these cells are blood cells.
+- id: human-cell-mass-turnover
+  value: 80
+  low: 60
+  high: 100
+  unit: g/day
+  organism: homo-sapiens
+  tissue: whole body
+  condition: a reference adult
+  method: from the number, the mass and the life span of each cell type
+  year: 2021
+  source: sender2021
+  grade: estimated
+- id: human-red-cell-mean-age
+  low: 38
+  high: 60
+  unit: day
+  organism: homo-sapiens
+  tissue: blood
+  condition: six people with no diabetes and no blood disease
+  method: label with biotin
+  year: 2008
+  source: cohen2008
+  grade: measured
+  note: The mean age of the cells in the blood, which is not their life span.
+- id: aedes-aegypti-development-35c
+  value: 7.2
+  low: 7.0
+  high: 7.4
+  unit: day
+  organism: aedes-aegypti
+  condition: from hatching to the adult, in the laboratory at 35 °C
+  method: young reared until the adults appear
+  year: 2000
+  source: tunlin2000
+  grade: measured
+- id: aedes-aegypti-development-15c
+  value: 39.7
+  low: 37.4
+  high: 42.0
+  unit: day
+  organism: aedes-aegypti
+  condition: from hatching to the adult, in the laboratory at 15 °C
+  method: young reared until the adults appear
+  year: 2000
+  source: tunlin2000
+  grade: measured
+
+# Genomes and genes
+
+- id: ecoli-genome
+  value: 4639221
+  unit: bp
+  organism: escherichia-coli
+  condition: strain K-12 MG1655
+  method: sequencing
+  year: 1997
+  source: blattner1997
+  bnid: 100269
+  grade: measured
+- id: ecoli-genes
+  value: 4288
+  unit: gene
+  organism: escherichia-coli
+  condition: strain K-12 MG1655, genes that code for a protein
+  method: annotation of the genome
+  year: 1997
+  source: blattner1997
+  grade: estimated
+  note: A count of the first annotation; later counts differ.
+- id: mycoplasma-genome
+  value: 580070
+  unit: bp
+  organism: mycoplasmoides-genitalium
+  method: sequencing
+  year: 1995
+  source: fraser1995
+  grade: measured
+  note: The paper calls the species Mycoplasma genitalium.
+- id: mycoplasma-genes
+  value: 470
+  unit: gene
+  organism: mycoplasmoides-genitalium
+  condition: regions that code for a protein
+  method: annotation of the genome
+  year: 1995
+  source: fraser1995
+  grade: estimated
+  note: A count of the first annotation; later counts differ.
+- id: yeast-genome
+  value: 1.2068e+7
+  unit: bp
+  organism: saccharomyces-cerevisiae
+  condition: the sequence of 16 chromosomes
+  method: sequencing
+  year: 1996
+  source: goffeau1996
+  grade: measured
+- id: worm-genome
+  value: 9.7e+7
+  unit: bp
+  organism: caenorhabditis-elegans
+  condition: the sequence of 1998
+  method: sequencing
+  year: 1998
+  source: celegans1998
+  grade: measured
+  note: The sequence still had gaps.
+- id: fly-euchromatin
+  value: 1.2e+8
+  unit: bp
+  organism: drosophila-melanogaster
+  condition: only the open part of the genome (euchromatin)
+  method: sequencing
+  year: 2000
+  source: adams2000
+  grade: measured
+  note: The whole genome is larger.
+- id: arabidopsis-genome
+  value: 1.25e+8
+  unit: bp
+  organism: arabidopsis-thaliana
+  condition: the whole genome, of which 115.4 million base pairs were read
+  method: sequencing, with an estimate of the gaps
+  year: 2000
+  source: arabidopsis2000
+  grade: estimated
+- id: rice-genome
+  value: 3.89e+8
+  unit: bp
+  organism: oryza-sativa
+  condition: the whole genome, of which 95% was read
+  method: sequencing, with an estimate of the gaps
+  year: 2005
+  source: irgsp2005
+  grade: estimated
+- id: human-genome
+  value: 3.055e+9
+  unit: bp
+  organism: homo-sapiens
+  condition: one set of 23 chromosomes with an X, cell line CHM13
+  method: sequencing with long reads
+  year: 2022
+  source: nurk2022
+  grade: measured
+- id: human-genes
+  value: 19969
+  unit: gene
+  organism: homo-sapiens
+  condition: genes that code for a protein, cell line CHM13
+  method: annotation of the genome
+  year: 2022
+  source: nurk2022
+  grade: estimated
+  note: A prediction; each annotation gives its own count.
+- id: largest-known-genome
+  value: 1.6045e+11
+  unit: bp
+  organism: tmesipteris-oblanceolata
+  condition: one set of chromosomes
+  method: amount of DNA in each nucleus
+  year: 2024
+  source: fernandez2024
+  grade: measured
+  note: The largest genome of a eukaryote known in 2024.
+- id: sars-cov-2-genome
+  value: 29903
+  unit: nucleotide
+  organism: sars-cov-2
+  condition: from one patient in Wuhan, 2019
+  method: sequencing of RNA
+  year: 2020
+  source: wu2020
+  grade: measured
+  note: The genome is one strand of RNA.
+
+# Counts
+
+- id: proteins-per-volume
+  low: 2.0e+6
+  high: 4.0e+6
+  unit: 1/µm^3
+  condition: bacteria, yeast and mammalian cells
+  method: from the mass of protein in a cell and the mean length of a protein
+  year: 2013
+  source: milo2013
+  grade: estimated
+  note: The estimate holds for many species, so the entry names no organism.
+- id: human-cells
+  value: 3.0e+13
+  unit: cell
+  organism: homo-sapiens
+  tissue: whole body
+  condition: a man of 70 kg
+  method: sum over the cell types
+  year: 2016
+  source: sender2016
+  grade: estimated
+  note: About 84% are red blood cells.
+- id: human-cells-man
+  value: 3.6e+13
+  unit: cell
+  organism: homo-sapiens
+  tissue: whole body
+  condition: a man of 70 kg
+  method: sum over the cell types
+  year: 2023
+  source: hatton2023
+  grade: estimated
+  note: A later count than human-cells, from more sources.
+- id: human-cells-woman
+  value: 2.8e+13
+  unit: cell
+  organism: homo-sapiens
+  tissue: whole body
+  condition: a woman of 60 kg
+  method: sum over the cell types
+  year: 2023
+  source: hatton2023
+  grade: estimated
+- id: human-cells-child
+  value: 1.7e+13
+  unit: cell
+  organism: homo-sapiens
+  tissue: whole body
+  condition: a child of 10 years and 32 kg
+  method: sum over the cell types
+  year: 2023
+  source: hatton2023
+  grade: estimated
+- id: human-bacteria
+  value: 3.8e+13
+  unit: cell
+  organism: homo-sapiens
+  tissue: whole body
+  condition: a man of 70 kg; nearly all are in the colon
+  method: bacteria in a gram of stool times the volume of the colon
+  year: 2016
+  source: sender2016
+  grade: estimated
+  note: The standard error is 25%, and people differ by 52% (standard deviation).
+- id: human-neurons
+  value: 8.61e+10
+  low: 7.8e+10
+  high: 9.42e+10
+  unit: cell
+  organism: homo-sapiens
+  tissue: brain
+  condition: adult men
+  method: count of nuclei after the tissue is made into a soup
+  year: 2009
+  source: azevedo2009
+  grade: measured
+- id: human-alveoli
+  value: 4.8e+8
+  low: 2.74e+8
+  high: 7.9e+8
+  unit: '1'
+  organism: homo-sapiens
+  tissue: lung
+  condition: lungs of six adults
+  method: stereology with the light microscope
+  year: 2004
+  source: ochs2004
+  grade: measured
+  note: The range is from the lowest to the highest person.
+
+# The body
+
+- id: human-heart-rate
+  value: 79.1
+  low: 64.6
+  high: 93.6
+  unit: 1/min
+  organism: homo-sapiens
+  tissue: heart
+  condition: 66,788 people in daily life, not only at rest
+  method: the light of a telephone camera through the finger
+  year: 2019
+  source: avram2019
+  grade: measured
+  note: The range is one standard deviation.
+- id: blue-whale-heart-rate-dive
+  low: 4
+  high: 8
+  unit: 1/min
+  organism: balaenoptera-musculus
+  tissue: heart
+  condition: one whale in dives for food
+  method: electrocardiogram from a tag on the skin
+  year: 2019
+  source: goldbogen2019
+  grade: measured
+  note: The lowest value was 2 beats in a minute.
+- id: blue-whale-heart-rate-surface
+  low: 25
+  high: 37
+  unit: 1/min
+  organism: balaenoptera-musculus
+  tissue: heart
+  condition: one whale at the surface after a dive
+  method: electrocardiogram from a tag on the skin
+  year: 2019
+  source: goldbogen2019
+  grade: measured
+- id: human-body-temperature
+  value: 36.6
+  low: 35.7
+  high: 37.3
+  unit: '°C'
+  organism: homo-sapiens
+  tissue: whole body
+  condition: 35,488 patients with no infection
+  method: records of outpatient clinics
+  year: 2017
+  source: obermeyer2017
+  grade: measured
+  note: The range holds 95% of the people.
+- id: human-gut-area
+  value: 32
+  unit: m^2
+  organism: homo-sapiens
+  tissue: gut
+  condition: healthy adults
+  method: light and electron microscopy of small samples, with the length and the width of the gut
+  year: 2014
+  source: helander2014
+  grade: estimated
+  note: About 2 m^2 belong to the large intestine.
+- id: influenza-a-incubation
+  value: 1.4
+  low: 1.3
+  high: 1.5
+  unit: day
+  organism: homo-sapiens
+  condition: people with influenza A, median time from infection to the first symptoms
+  method: pooled data of many studies
+  year: 2009
+  source: lessler2009
+  grade: measured
+  note: The range is the 95% confidence interval of the median, not the spread between people.
+- id: measles-incubation
+  value: 12.5
+  low: 11.8
+  high: 13.3
+  unit: day
+  organism: homo-sapiens
+  condition: people with measles, median time from infection to the first symptoms
+  method: pooled data of many studies
+  year: 2009
+  source: lessler2009
+  grade: measured
+  note: The range is the 95% confidence interval of the median, not the spread between people.
+
+# The planet
+
+- id: earth-biomass
+  value: 550
+  unit: Gt
+  condition: all living things together, as the mass of carbon
+  method: sum over the groups
+  year: 2018
+  source: baron2018
+  grade: estimated
+- id: plant-biomass
+  value: 450
+  unit: Gt
+  condition: all plants together, as the mass of carbon
+  method: sum over the groups
+  year: 2018
+  source: baron2018
+  grade: estimated
+- id: bacteria-biomass
+  value: 70
+  unit: Gt
+  condition: all bacteria together, as the mass of carbon
+  method: sum over the groups
+  year: 2018
+  source: baron2018
+  grade: estimated

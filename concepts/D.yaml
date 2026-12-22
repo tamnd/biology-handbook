@@ -1,0 +1,350 @@
+# The concept registry of shelf D, Development, reproduction and ageing (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# The folder is made from the title of the chapter in the plan. A volume that picks a shorter folder name changes the home too.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# D1 Developmental Biology
+- id: morphogen
+  term:
+    en: morphogen
+  home: D1/03-which-end-is-the-head
+  prerequisites: []
+- id: positional-information
+  term:
+    en: positional information
+  home: D1/03-which-end-is-the-head
+  prerequisites: [morphogen]
+- id: body-axis
+  term:
+    en: body axis
+  forms:
+    en: [body axes]
+  home: D1/03-which-end-is-the-head
+  prerequisites: []
+- id: hox-gene
+  term:
+    en: Hox gene
+  home: D1/05-who-am-i
+  prerequisites: [body-axis]
+- id: gastrulation
+  term:
+    en: gastrulation
+    vi: sự phôi vị hoá
+  home: D1/06-folding-the-sheet
+  prerequisites: [body-axis]
+- id: germ-layer
+  term:
+    en: germ layer
+  home: D1/06-folding-the-sheet
+  prerequisites: [gastrulation]
+- id: organizer
+  term:
+    en: organizer
+  home: D1/07-the-organizer
+  prerequisites: [gastrulation]
+- id: somite
+  term:
+    en: somite
+  home: D1/08-a-backbone-in-time
+  prerequisites: []
+- id: segmentation-clock
+  term:
+    en: segmentation clock
+  home: D1/08-a-backbone-in-time
+  prerequisites: [somite]
+- id: neural-crest
+  term:
+    en: neural crest
+  home: D1/09-brain-spinal-cord-and-crest
+  prerequisites: [germ-layer]
+- id: lateral-inhibition
+  term:
+    en: lateral inhibition
+  home: D1/12-how-cells-choose-and-remember
+  prerequisites: []
+
+# D2 Stem Cells
+- id: stem-cell
+  term:
+    en: stem cell
+    vi: tế bào gốc
+  home: D2/01-what-is-a-stem-cell
+  prerequisites: []
+  first_met: S17
+- id: self-renewal
+  term:
+    en: self-renewal
+  home: D2/01-what-is-a-stem-cell
+  prerequisites: [stem-cell]
+- id: potency
+  term:
+    en: potency
+  forms:
+    en: [potencies]
+  home: D2/01-what-is-a-stem-cell
+  prerequisites: [stem-cell]
+- id: stem-cell-niche
+  term:
+    en: stem cell niche
+  home: D2/03-the-niche
+  prerequisites: [self-renewal]
+- id: neutral-clonal-competition
+  term:
+    en: neutral clonal competition
+  home: D2/05-a-lottery
+  prerequisites: [stem-cell-niche]
+- id: pluripotency
+  term:
+    en: pluripotency
+  home: D2/08-every-fate-at-once
+  prerequisites: [potency]
+- id: cell-reprogramming
+  term:
+    en: cell reprogramming
+  forms:
+    en: [reprogramming]
+  home: D2/09-turning-back
+  prerequisites: [pluripotency]
+- id: clonal-haematopoiesis
+  term:
+    en: clonal haematopoiesis
+  home: D2/11-old-stem-cells
+  prerequisites: [neutral-clonal-competition]
+
+# D3 Evolution of Development
+- id: developmental-toolkit-gene
+  term:
+    en: developmental toolkit gene
+  home: D3/02-one-toolkit
+  prerequisites: [hox-gene]
+- id: deep-homology
+  term:
+    en: deep homology
+  forms:
+    en: [deep homologies]
+  home: D3/02-one-toolkit
+  prerequisites: [developmental-toolkit-gene]
+- id: enhancer
+  term:
+    en: enhancer
+  home: D3/04-switches-not-parts
+  prerequisites: []
+- id: cis-regulatory-change
+  term:
+    en: cis-regulatory change
+  home: D3/04-switches-not-parts
+  prerequisites: [enhancer]
+- id: heterochrony
+  term:
+    en: heterochrony
+  forms:
+    en: [heterochronies]
+  home: D3/08-timing
+  prerequisites: []
+- id: developmental-hourglass
+  term:
+    en: developmental hourglass
+  home: D3/09-the-middle-of-the-egg
+  prerequisites: []
+- id: developmental-bias
+  term:
+    en: developmental bias
+  forms:
+    en: [developmental biases]
+  home: D3/10-shapes-never-seen
+  prerequisites: []
+
+# D4 Reproductive Biology
+- id: sex-determination
+  term:
+    en: sex determination
+  home: D4/02-how-a-body-takes
+  prerequisites: []
+- id: ovarian-cycle
+  term:
+    en: ovarian cycle
+  home: D4/05-the-conductor
+  prerequisites: []
+- id: placenta
+  term:
+    en: placenta
+    vi: nhau thai
+  home: D4/09-the-placenta
+  prerequisites: []
+- id: parent-offspring-conflict
+  term:
+    en: parent-offspring conflict
+  home: D4/09-the-placenta
+  prerequisites: [placenta]
+
+# D5 The Biology of Ageing
+- id: ageing
+  term:
+    en: ageing
+    vi: lão hoá
+  home: D5/01-how-do-you-measure-ageing
+  prerequisites: []
+- id: gompertz-law
+  term:
+    en: Gompertz law
+  home: D5/01-how-do-you-measure-ageing
+  prerequisites: [ageing]
+- id: dietary-restriction
+  term:
+    en: dietary restriction
+  home: D5/04-eat-less-live-longer
+  prerequisites: [ageing]
+- id: methylation-clock
+  term:
+    en: methylation clock
+  forms:
+    en: [epigenetic clock]
+  home: D5/07-the-epigenome
+  prerequisites: [ageing]
+- id: hallmarks-of-ageing
+  term:
+    en: hallmarks of ageing
+  home: D5/14-turning-the-clock-back
+  prerequisites: [ageing]
+
+# D6 Morphogenesis and Pattern Formation
+- id: pattern-scaling
+  term:
+    en: pattern scaling
+  home: D6/04-the-same-in-small
+  prerequisites: [morphogen]
+- id: turing-pattern
+  term:
+    en: Turing pattern
+  home: D6/05-patterns-from-nothing
+  prerequisites: []
+- id: tissue-buckling
+  term:
+    en: tissue buckling
+  home: D6/10-buckling
+  prerequisites: []
+- id: branching-morphogenesis
+  term:
+    en: branching morphogenesis
+  home: D6/11-trees-inside
+  prerequisites: []
+
+# D7 Organoids and Embryo Models
+- id: organoid
+  term:
+    en: organoid
+  home: D7/02-a-gut-in-a-drop
+  prerequisites: [stem-cell]
+- id: assembloid
+  term:
+    en: assembloid
+  home: D7/05-joined-and-planted
+  prerequisites: [organoid]
+- id: embryo-model
+  term:
+    en: embryo model
+  home: D7/09-models-of-the-early-embryo
+  prerequisites: [pluripotency]
+- id: '14-day-rule'
+  term:
+    en: '14-day rule'
+  forms:
+    en: [fourteen-day rule]
+  home: D7/11-rules
+  prerequisites: [embryo-model]
+
+# D8 Regeneration
+- id: regeneration
+  term:
+    en: regeneration
+    vi: tái sinh
+  home: D8/01-a-new-head
+  prerequisites: []
+- id: neoblast
+  term:
+    en: neoblast
+  home: D8/03-planarians
+  prerequisites: [regeneration]
+- id: blastema
+  term:
+    en: blastema
+  home: D8/04-the-limb
+  prerequisites: [regeneration]
+- id: positional-memory
+  term:
+    en: positional memory
+  forms:
+    en: [positional memories]
+  home: D8/05-knowing-the-place
+  prerequisites: [blastema]
+- id: scar
+  term:
+    en: scar
+  home: D8/09-scars
+  prerequisites: [regeneration]
+
+# D9 Why We Age
+- id: declining-force-of-selection
+  term:
+    en: declining force of selection
+  home: D9/02-the-shrinking-shadow
+  prerequisites: [ageing]
+- id: post-reproductive-life
+  term:
+    en: post-reproductive life
+  home: D9/09-after-the-last-child
+  prerequisites: [declining-force-of-selection]
+
+# D10 Meiosis, Gametes and Fertility
+- id: prdm9
+  term:
+    en: PRDM9
+  home: D10/03-hot-places
+  prerequisites: []
+- id: crossover
+  term:
+    en: crossover
+    vi: trao đổi chéo
+  home: D10/05-at-least-one-not-too
+  prerequisites: [meiosis]
+- id: crossover-interference
+  term:
+    en: crossover interference
+  home: D10/05-at-least-one-not-too
+  prerequisites: [crossover]
+- id: trisomy
+  term:
+    en: trisomy
+  forms:
+    en: [trisomies]
+  home: D10/06-eggs-that-wait
+  prerequisites: [meiosis]
+- id: gamete-fusion
+  term:
+    en: gamete fusion
+  home: D10/09-contact
+  prerequisites: []
+
+# D11 Cell Fate and Lineage
+- id: lineage-tracing
+  term:
+    en: lineage tracing
+  home: D11/03-marking-cells
+  prerequisites: []
+- id: lineage-barcode
+  term:
+    en: lineage barcode
+  home: D11/04-barcodes-by-editing
+  prerequisites: [lineage-tracing]
+- id: snapshot-data
+  term:
+    en: snapshot data
+  home: D11/06-snapshots-into-paths
+  prerequisites: []
+- id: cell-type
+  term:
+    en: cell type
+  home: D11/12-families-of-cell-types
+  prerequisites: []

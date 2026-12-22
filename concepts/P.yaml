@@ -1,0 +1,226 @@
+# The concept registry of shelf P, Plants, algae and fungi (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# The folder is made from the title of the chapter in the plan. A volume that picks a shorter folder name changes the home too.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# P8 to P14 have no concepts yet, because their chapters are not planned.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# P1 Plant Biology
+- id: carbon-assimilation
+  term:
+    en: carbon assimilation
+  home: P1/01-a-plant-is-made
+  prerequisites: []
+- id: meristem
+  term:
+    en: meristem
+    vi: mô phân sinh
+  home: P1/04-growing-tips-never-finish
+  prerequisites: []
+- id: indeterminate-growth
+  term:
+    en: indeterminate growth
+  home: P1/04-growing-tips-never-finish
+  prerequisites: [meristem]
+- id: double-fertilisation
+  term:
+    en: double fertilisation
+    vi: thụ tinh kép
+  home: P1/10-flowers-bring-pollen-to-egg
+  prerequisites: []
+- id: alternation-of-generations
+  term:
+    en: alternation of generations
+    vi: xen kẽ thế hệ
+  home: P1/12-two-bodies-take-turns
+  prerequisites: [meiosis]
+
+# P2 Plant Physiology
+- id: water-potential
+  term:
+    en: water potential
+    vi: thế nước
+  home: P2/01-water-runs-downhill-but
+  prerequisites: [osmosis]
+  first_met: S17
+- id: cohesion-tension-theory
+  term:
+    en: cohesion-tension theory
+  home: P2/02-the-rope-of-water
+  prerequisites: [water-potential]
+- id: stomatal-control
+  term:
+    en: stomatal control
+  home: P2/03-stomata-gates-with-two-jobs
+  prerequisites: [water-potential]
+- id: pressure-flow
+  term:
+    en: pressure flow
+  home: P2/04-sugar-moves-by-pressure
+  prerequisites: [water-potential]
+- id: farquhar-model
+  term:
+    en: Farquhar model
+  home: P2/06-light-into-sugar
+  prerequisites: [carbon-assimilation]
+- id: photorespiration
+  term:
+    en: photorespiration
+    vi: hô hấp sáng
+  home: P2/07-rubisco-also-takes-oxygen
+  prerequisites: [farquhar-model]
+- id: c4-photosynthesis
+  term:
+    en: C4 photosynthesis
+    vi: quang hợp ở thực vật C4
+  home: P2/08-two-ways-round-the-problem
+  prerequisites: [photorespiration]
+- id: crassulacean-acid-metabolism
+  term:
+    en: crassulacean acid metabolism
+  forms:
+    en: [CAM]
+  home: P2/08-two-ways-round-the-problem
+  prerequisites: [photorespiration, stomatal-control]
+- id: plant-hormone
+  term:
+    en: plant hormone
+    vi: hormone thực vật
+  home: P2/11-hormones-as-messages
+  prerequisites: []
+  first_met: S20
+- id: phytochrome
+  term:
+    en: phytochrome
+    vi: phytochrome
+  home: P2/12-light-as-information
+  prerequisites: []
+- id: photoperiodism
+  term:
+    en: photoperiodism
+    vi: quang chu kì
+  home: P2/13-day-length-and-season
+  prerequisites: [phytochrome]
+  first_met: S20
+
+# P3 Plant and Algal Diversity
+- id: plant-family
+  term:
+    en: plant family
+  forms:
+    en: [plant families]
+  home: P3/01-how-do-you-name
+  prerequisites: []
+- id: primary-endosymbiosis
+  term:
+    en: primary endosymbiosis
+  home: P3/03-how-did-algae-get-their
+  prerequisites: []
+
+# P4 Fungi
+- id: hypha
+  term:
+    en: hypha
+    vi: sợi nấm
+  forms:
+    en: [hyphae]
+  home: P4/01-what-is-a-fungus
+  prerequisites: []
+- id: hyphal-tip-growth
+  term:
+    en: hyphal tip growth
+  home: P4/02-how-does-a-thread-grow
+  prerequisites: [hypha]
+- id: fungal-mating-type
+  term:
+    en: fungal mating type
+  home: P4/05-sex-with-many-types
+  prerequisites: []
+- id: fungal-food-fermentation
+  term:
+    en: fungal food fermentation
+  home: P4/09-fungi-that-ferment
+  prerequisites: []
+- id: lichen
+  term:
+    en: lichen
+    vi: địa y
+  home: P4/11-lichens
+  prerequisites: [hypha]
+
+# P5 Plant Development and Genetics
+- id: shoot-apical-meristem
+  term:
+    en: shoot apical meristem
+  home: P5/03-how-does-a-shoot-tip
+  prerequisites: [meristem]
+- id: wuschel-clavata-loop
+  term:
+    en: WUSCHEL-CLAVATA loop
+  home: P5/03-how-does-a-shoot-tip
+  prerequisites: [shoot-apical-meristem]
+- id: phyllotaxis
+  term:
+    en: phyllotaxis
+  forms:
+    en: [phyllotaxes]
+  home: P5/05-why-do-sunflower-spirals-show
+  prerequisites: [shoot-apical-meristem, plant-hormone]
+- id: vernalisation
+  term:
+    en: vernalisation
+    vi: xuân hoá
+  home: P5/09-how-does-wheat-remember-winter
+  prerequisites: []
+- id: abc-model-of-the-flower
+  term:
+    en: ABC model of the flower
+  home: P5/10-what-makes-a-petal
+  prerequisites: []
+
+# P6 Plant Immunity and Symbiosis
+- id: pattern-recognition-receptor
+  term:
+    en: pattern recognition receptor
+  home: P6/02-how-does-a-cell-feel
+  prerequisites: []
+- id: gene-for-gene-resistance
+  term:
+    en: gene-for-gene resistance
+  home: P6/04-how-does-the-plant-see
+  prerequisites: [pattern-recognition-receptor]
+- id: nlr-receptor
+  term:
+    en: NLR receptor
+  home: P6/05-what-does-an-nlr-receptor
+  prerequisites: [gene-for-gene-resistance]
+- id: common-symbiosis-pathway
+  term:
+    en: common symbiosis pathway
+  home: P6/12-one-path-for-two-guests
+  prerequisites: []
+
+# P7 Crop Science and Breeding
+- id: yield-component
+  term:
+    en: yield component
+  home: P7/01-what-is-a-yield
+  prerequisites: []
+- id: hybrid-vigour
+  term:
+    en: hybrid vigour
+    vi: ưu thế lai
+  home: P7/09-hybrids
+  prerequisites: []
+- id: cytoplasmic-male-sterility
+  term:
+    en: cytoplasmic male sterility
+    vi: bất dục đực tế bào chất
+  home: P7/09-hybrids
+  prerequisites: [hybrid-vigour]
+- id: genomic-selection
+  term:
+    en: genomic selection
+  home: P7/12-markers-and-genomes
+  prerequisites: []

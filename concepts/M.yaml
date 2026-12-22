@@ -1,0 +1,322 @@
+# The concept registry of shelf M, Molecules of life (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# The folder is made from the title of the chapter in the plan. A volume that picks a shorter folder name changes the home too.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# M10 to M16 have no concepts yet, because their chapters are not planned.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# M1 Proteins and Enzymes
+- id: amino-acid
+  term:
+    en: amino acid
+    vi: amino acid
+  home: M1/02-twenty-side-chains
+  prerequisites: []
+- id: primary-structure
+  term:
+    en: primary structure
+    vi: cấu trúc bậc một
+  home: M1/03-reading-a-sequence
+  prerequisites: [amino-acid]
+- id: peptide-bond
+  term:
+    en: peptide bond
+    vi: liên kết peptide
+  home: M1/04-helices-sheets-and-turns
+  prerequisites: [amino-acid]
+- id: secondary-structure
+  term:
+    en: secondary structure
+    vi: cấu trúc bậc hai
+  home: M1/04-helices-sheets-and-turns
+  prerequisites: [peptide-bond]
+- id: tertiary-structure
+  term:
+    en: tertiary structure
+    vi: cấu trúc bậc ba
+  home: M1/05-folds-and-partners
+  prerequisites: [secondary-structure]
+- id: quaternary-structure
+  term:
+    en: quaternary structure
+    vi: cấu trúc bậc bốn
+  home: M1/05-folds-and-partners
+  prerequisites: [tertiary-structure]
+- id: binding-curve
+  term:
+    en: binding curve
+  home: M1/08-holding-on
+  prerequisites: []
+- id: dissociation-constant
+  term:
+    en: dissociation constant
+    vi: hằng số phân li
+  home: M1/08-holding-on
+  prerequisites: [binding-curve, chemical-equilibrium]
+- id: haemoglobin
+  term:
+    en: haemoglobin
+    vi: haemoglobin
+  home: M1/09-haemoglobin-takes-turns
+  prerequisites: [quaternary-structure]
+- id: cooperative-binding
+  term:
+    en: cooperative binding
+    vi: liên kết hợp tác
+  home: M1/09-haemoglobin-takes-turns
+  prerequisites: [haemoglobin, binding-curve]
+- id: enzyme
+  term:
+    en: enzyme
+    vi: enzyme
+  home: M1/10-how-enzymes-speed-up-reactions
+  prerequisites: [tertiary-structure]
+  first_met: S16
+- id: michaelis-menten-equation
+  term:
+    en: Michaelis-Menten equation
+    vi: phương trình Michaelis-Menten
+  home: M1/11-measuring-speed
+  prerequisites: [enzyme]
+- id: michaelis-constant
+  term:
+    en: Michaelis constant
+    vi: hằng số Michaelis
+  home: M1/11-measuring-speed
+  prerequisites: [michaelis-menten-equation]
+- id: competitive-inhibitor
+  term:
+    en: competitive inhibitor
+    vi: chất ức chế cạnh tranh
+  home: M1/14-blocking-an-enzyme
+  prerequisites: [michaelis-constant]
+- id: uncompetitive-inhibitor
+  term:
+    en: uncompetitive inhibitor
+  home: M1/14-blocking-an-enzyme
+  prerequisites: [michaelis-constant]
+- id: non-competitive-inhibitor
+  term:
+    en: non-competitive inhibitor
+    vi: chất ức chế không cạnh tranh
+  home: M1/14-blocking-an-enzyme
+  prerequisites: [michaelis-constant]
+
+# M2 Metabolism
+- id: adenosine-triphosphate
+  term:
+    en: adenosine triphosphate
+    vi: ATP
+  forms:
+    en: [ATP]
+  home: M2/02-atp-pays-for-work
+  prerequisites: []
+  first_met: S17
+- id: glycolysis
+  term:
+    en: glycolysis
+    vi: đường phân
+  forms:
+    en: [glycolyses]
+  home: M2/04-splitting-sugar
+  prerequisites: [adenosine-triphosphate]
+- id: fermentation
+  term:
+    en: fermentation
+    vi: lên men
+  home: M2/05-when-oxygen-is-short
+  prerequisites: [glycolysis]
+  first_met: S17
+- id: citric-acid-cycle
+  term:
+    en: citric acid cycle
+    vi: chu trình Krebs
+  home: M2/06-the-citric-acid-cycle
+  prerequisites: [glycolysis]
+- id: beta-oxidation
+  term:
+    en: beta oxidation
+    vi: beta oxi hoá
+  home: M2/11-burning-fat
+  prerequisites: [citric-acid-cycle]
+- id: ketone-body
+  term:
+    en: ketone body
+  forms:
+    en: [ketone bodies]
+  home: M2/11-burning-fat
+  prerequisites: [beta-oxidation]
+- id: fed-state
+  term:
+    en: fed state
+  home: M2/15-one-body-many-organs
+  prerequisites: [glycolysis]
+- id: fasting-state
+  term:
+    en: fasting state
+  forms:
+    en: [fasting]
+  home: M2/15-one-body-many-organs
+  prerequisites: [fed-state, ketone-body]
+
+# M3 Structural Biology
+- id: structure-file
+  term:
+    en: structure file
+  home: M3/01-reading-a-structure
+  prerequisites: [tertiary-structure]
+- id: structure-resolution
+  term:
+    en: structure resolution
+  home: M3/05-is-this-structure-good
+  prerequisites: [structure-file]
+- id: predicted-structure
+  term:
+    en: predicted structure
+  home: M3/06-predicted-structures
+  prerequisites: [structure-file]
+- id: plddt
+  term:
+    en: pLDDT
+  home: M3/06-predicted-structures
+  prerequisites: [predicted-structure]
+- id: assembly-symmetry
+  term:
+    en: assembly symmetry
+  forms:
+    en: [assembly symmetries]
+  home: M3/11-large-assemblies
+  prerequisites: [quaternary-structure]
+
+# M4 Chemical Biology
+- id: chemical-probe
+  term:
+    en: chemical probe
+  home: M4/01-a-molecule-as-a-question
+  prerequisites: []
+- id: bioorthogonal-reaction
+  term:
+    en: bioorthogonal reaction
+  home: M4/04-chemistry-inside-a-cell
+  prerequisites: [functional-group]
+- id: click-chemistry
+  term:
+    en: click chemistry
+  home: M4/04-chemistry-inside-a-cell
+  prerequisites: [bioorthogonal-reaction]
+- id: molecular-glue
+  term:
+    en: molecular glue
+  home: M4/11-glue
+  prerequisites: [dissociation-constant]
+- id: targeted-protein-degradation
+  term:
+    en: targeted protein degradation
+  home: M4/12-remove-do-not-block
+  prerequisites: [molecular-glue]
+
+# M5 Enzymology
+- id: rate-law
+  term:
+    en: rate law
+  home: M5/02-from-scheme-to-equation
+  prerequisites: [michaelis-menten-equation]
+- id: kinetic-isotope-effect
+  term:
+    en: kinetic isotope effect
+  home: M5/07-heavy-atoms
+  prerequisites: [rate-law]
+- id: transition-state
+  term:
+    en: transition state
+    vi: trạng thái chuyển tiếp
+  home: M5/08-where-the-speed-comes-from
+  prerequisites: [rate-law]
+
+# M6 Protein Folding and Dynamics
+- id: folding-stability
+  term:
+    en: folding stability
+  forms:
+    en: [folding stabilities]
+  home: M6/01-how-stable-is-a-protein
+  prerequisites: [tertiary-structure]
+- id: chevron-plot
+  term:
+    en: chevron plot
+  home: M6/04-two-states
+  prerequisites: [folding-stability]
+- id: amyloid
+  term:
+    en: amyloid
+  home: M6/12-the-wrong-stable-shape
+  prerequisites: [secondary-structure]
+
+# M7 Methods of Structure Determination
+- id: phase-problem
+  term:
+    en: phase problem
+  home: M7/05-the-lost-phases
+  prerequisites: []
+- id: structure-refinement
+  term:
+    en: structure refinement
+  home: M7/06-building-and-refining
+  prerequisites: [phase-problem]
+- id: cryo-electron-microscopy
+  term:
+    en: cryo-electron microscopy
+  home: M7/08-frozen-in-thin-ice
+  prerequisites: []
+- id: cryo-electron-tomography
+  term:
+    en: cryo-electron tomography
+  home: M7/11-inside-the-cell
+  prerequisites: [cryo-electron-microscopy]
+
+# M8 Bioenergetics
+- id: proton-motive-force
+  term:
+    en: proton motive force
+    vi: lực đẩy proton
+  home: M8/02-the-idea-of-mitchell
+  prerequisites: []
+- id: electron-transfer
+  term:
+    en: electron transfer
+  home: M8/03-electrons-that-hop
+  prerequisites: [redox-reaction]
+- id: atp-synthase
+  term:
+    en: ATP synthase
+  home: M8/07-the-turbine
+  prerequisites: [proton-motive-force, adenosine-triphosphate]
+
+# M9 Lipids and Glycans
+- id: phospholipid
+  term:
+    en: phospholipid
+    vi: phospholipid
+  home: M9/02-the-families-of-lipids
+  prerequisites: []
+- id: lipid-shape
+  term:
+    en: lipid shape
+  home: M9/03-lipids-that-build-themselves
+  prerequisites: [phospholipid]
+- id: n-glycan
+  term:
+    en: N-glycan
+  home: M9/09-n-glycans
+  prerequisites: []
+- id: o-glycan
+  term:
+    en: O-glycan
+  home: M9/10-o-glycans-and-mucus
+  prerequisites: []
+- id: lectin
+  term:
+    en: lectin
+  home: M9/12-reading-sugars
+  prerequisites: [n-glycan, o-glycan]

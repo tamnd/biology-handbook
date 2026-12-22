@@ -1,0 +1,489 @@
+# The concept registry of shelf E, Evolution and the history of life (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# The folder is made from the title of the chapter in the plan. A volume that picks a shorter folder name changes the home too.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# E1 Evolution
+- id: evolution
+  term:
+    en: evolution
+    vi: tiến hoá
+  home: E1/01-what-changes-and-what
+  prerequisites: []
+  first_met: S8
+- id: natural-selection
+  term:
+    en: natural selection
+    vi: chọn lọc tự nhiên
+  home: E1/02-the-idea-of-darwin
+  prerequisites: [evolution]
+  first_met: S15
+- id: common-descent
+  term:
+    en: common descent
+    vi: nguồn gốc chung
+  home: E1/03-evidence-for-common-descent
+  prerequisites: [evolution]
+- id: adaptation
+  term:
+    en: adaptation
+    vi: thích nghi
+  home: E1/08-adaptation-and-how-to-test
+  prerequisites: [natural-selection]
+  first_met: S4
+- id: sexual-selection
+  term:
+    en: sexual selection
+    vi: chọn lọc giới tính
+  home: E1/09-sexual-selection
+  prerequisites: [natural-selection]
+
+# E2 Population Genetics
+- id: hardy-weinberg-principle
+  term:
+    en: Hardy-Weinberg principle
+    vi: định luật Hardy-Weinberg
+  home: E2/01-why-a-dominant-allele
+  prerequisites: []
+  first_met: S23
+- id: genetic-drift
+  term:
+    en: genetic drift
+    vi: phiêu bạt di truyền
+  home: E2/03-chance-in-finite-populations
+  prerequisites: [hardy-weinberg-principle]
+  first_met: S23
+- id: effective-population-size
+  term:
+    en: effective population size
+  home: E2/04-the-size-that-matters
+  prerequisites: [genetic-drift]
+- id: population-structure
+  term:
+    en: population structure
+  home: E2/09-migration-and-structure
+  prerequisites: [genetic-drift]
+- id: fixation-index
+  term:
+    en: fixation index
+  forms:
+    en: [fixation indices]
+  home: E2/09-migration-and-structure
+  prerequisites: [population-structure]
+- id: linkage-disequilibrium
+  term:
+    en: linkage disequilibrium
+    vi: mất cân bằng liên kết
+  forms:
+    en: [linkage disequilibria]
+  home: E2/11-genes-that-travel-together
+  prerequisites: [hardy-weinberg-principle]
+- id: coalescent
+  term:
+    en: coalescent
+  home: E2/12-the-coalescent
+  prerequisites: [effective-population-size]
+
+# E3 Phylogenetics
+- id: phylogenetic-tree
+  term:
+    en: phylogenetic tree
+    vi: cây phát sinh chủng loại
+  home: E3/01-reading-a-tree
+  prerequisites: []
+  first_met: S23
+- id: homology
+  term:
+    en: homology
+  forms:
+    en: [homologies]
+  home: E3/02-characters-and-homology
+  prerequisites: [phylogenetic-tree]
+- id: monophyletic-group
+  term:
+    en: monophyletic group
+  home: E3/03-groups-and-names
+  prerequisites: [phylogenetic-tree]
+- id: maximum-likelihood-tree
+  term:
+    en: maximum likelihood tree
+  home: E3/07-likelihood
+  prerequisites: [phylogenetic-tree]
+- id: bayesian-phylogeny
+  term:
+    en: Bayesian phylogeny
+  forms:
+    en: [Bayesian phylogenies]
+  home: E3/08-bayesian-trees
+  prerequisites: [maximum-likelihood-tree]
+- id: branch-support
+  term:
+    en: branch support
+  home: E3/10-how-sure-is-a-branch
+  prerequisites: [maximum-likelihood-tree]
+- id: gene-tree
+  term:
+    en: gene tree
+  home: E3/11-gene-trees-and-species-trees
+  prerequisites: []
+- id: species-tree
+  term:
+    en: species tree
+  home: E3/11-gene-trees-and-species-trees
+  prerequisites: [gene-tree]
+- id: molecular-clock
+  term:
+    en: molecular clock
+    vi: đồng hồ phân tử
+  home: E3/13-dating-a-tree
+  prerequisites: [phylogenetic-tree]
+
+# E4 The History of Life
+- id: geological-time-scale
+  term:
+    en: geological time scale
+    vi: thang thời gian địa chất
+  home: E4/01-clocks-in-rocks
+  prerequisites: []
+  first_met: S8
+- id: radiometric-dating
+  term:
+    en: radiometric dating
+  home: E4/01-clocks-in-rocks
+  prerequisites: [geological-time-scale]
+- id: fossil
+  term:
+    en: fossil
+    vi: hoá thạch
+  home: E4/02-how-a-body-becomes
+  prerequisites: [geological-time-scale]
+  first_met: S8
+
+# E5 Human Evolution
+- id: hominin
+  term:
+    en: hominin
+    vi: tông Người
+  home: E5/03-the-first-walkers
+  prerequisites: []
+- id: human-genetic-variation
+  term:
+    en: human genetic variation
+  home: E5/13-how-human-variation-is-spread
+  prerequisites: []
+
+# E6 Molecular Evolution
+- id: neutral-theory-of-molecular-evolution
+  term:
+    en: neutral theory of molecular evolution
+    vi: thuyết tiến hoá trung tính
+  home: E6/02-neutral-change-and-the-clock
+  prerequisites: [genetic-drift]
+- id: nearly-neutral-theory
+  term:
+    en: nearly neutral theory
+  home: E6/03-nearly-neutral-change
+  prerequisites: [neutral-theory-of-molecular-evolution, effective-population-size]
+- id: dn-ds-ratio
+  term:
+    en: dN/dS ratio
+  home: E6/05-selection-in-proteins
+  prerequisites: [neutral-theory-of-molecular-evolution]
+- id: mcdonald-kreitman-test
+  term:
+    en: McDonald-Kreitman test
+  home: E6/06-within-and-between-species
+  prerequisites: [neutral-theory-of-molecular-evolution]
+- id: gene-duplication
+  term:
+    en: gene duplication
+    vi: lặp gene
+  home: E6/09-copies
+  prerequisites: []
+- id: de-novo-gene
+  term:
+    en: de novo gene
+  home: E6/10-genes-from-nothing
+  prerequisites: []
+- id: ancestral-protein-reconstruction
+  term:
+    en: ancestral protein reconstruction
+  home: E6/11-old-proteins-rebuilt
+  prerequisites: [maximum-likelihood-tree]
+
+# E7 Speciation
+- id: reproductive-barrier
+  term:
+    en: reproductive barrier
+    vi: cơ chế cách li sinh sản
+  home: E7/02-barriers
+  prerequisites: []
+- id: gene-flow
+  term:
+    en: gene flow
+    vi: dòng gene
+  home: E7/02-barriers
+  prerequisites: [population-structure]
+- id: dobzhansky-muller-incompatibility
+  term:
+    en: Dobzhansky-Muller incompatibility
+  forms:
+    en: [Dobzhansky-Muller incompatibilities]
+  home: E7/06-genes-that-do-not-fit
+  prerequisites: [reproductive-barrier]
+- id: reinforcement
+  term:
+    en: reinforcement
+  home: E7/08-reinforcement
+  prerequisites: [reproductive-barrier]
+- id: hybrid-zone
+  term:
+    en: hybrid zone
+  home: E7/09-meeting-again
+  prerequisites: [gene-flow]
+
+# E8 Evolutionary Theory
+- id: price-equation
+  term:
+    en: Price equation
+  home: E8/01-one-equation-for-all-selection
+  prerequisites: [natural-selection]
+- id: evolutionary-game
+  term:
+    en: evolutionary game
+  home: E8/07-games
+  prerequisites: []
+- id: replicator-equation
+  term:
+    en: replicator equation
+  home: E8/08-dynamics-of-games
+  prerequisites: [evolutionary-game]
+- id: adaptive-dynamics
+  term:
+    en: adaptive dynamics
+  home: E8/09-slow-change-of-continuous-traits
+  prerequisites: [evolutionary-game]
+- id: hamiltons-rule
+  term:
+    en: 'Hamilton''s rule'
+  home: E8/10-kin-selection
+  prerequisites: [price-equation]
+
+# E9 Palaeobiology and Macroevolution
+- id: punctuated-change
+  term:
+    en: punctuated change
+  forms:
+    en: [punctuated equilibrium]
+  home: E9/04-how-fast-forms-change
+  prerequisites: []
+- id: diversification-rate
+  term:
+    en: diversification rate
+  home: E9/06-birth-and-death-of-lineages
+  prerequisites: [phylogenetic-tree]
+- id: species-selection
+  term:
+    en: species selection
+  home: E9/08-selection-among-species
+  prerequisites: [diversification-rate]
+
+# E10 The Origin of Life
+- id: rna-world
+  term:
+    en: RNA world
+  home: E10/05-rna-first
+  prerequisites: []
+- id: error-threshold
+  term:
+    en: error threshold
+  home: E10/07-the-error-threshold
+  prerequisites: [rna-world]
+- id: last-universal-common-ancestor
+  term:
+    en: last universal common ancestor
+  forms:
+    en: [LUCA]
+  home: E10/11-from-first-cells-to-luca
+  prerequisites: [common-descent]
+
+# E11 The Origin of Eukaryotes
+- id: eukaryogenesis
+  term:
+    en: eukaryogenesis
+  home: E11/01-the-gap
+  prerequisites: []
+- id: asgard-archaea
+  term:
+    en: Asgard archaea
+  home: E11/03-asgard-cells
+  prerequisites: [eukaryogenesis]
+- id: mitochondrial-endosymbiosis
+  term:
+    en: mitochondrial endosymbiosis
+  home: E11/04-the-partner
+  prerequisites: [eukaryogenesis]
+
+# E12 Experimental Evolution
+- id: long-term-evolution-experiment
+  term:
+    en: long-term evolution experiment
+  home: E12/02-the-long-term-experiment
+  prerequisites: [natural-selection]
+- id: clonal-interference
+  term:
+    en: clonal interference
+  home: E12/07-a-crowd-of-clones
+  prerequisites: [long-term-evolution-experiment]
+
+# E13 Ancient DNA
+- id: ancient-dna-damage-pattern
+  term:
+    en: ancient DNA damage pattern
+  home: E13/02-damage-as-proof-of-age
+  prerequisites: []
+- id: sedimentary-ancient-dna
+  term:
+    en: sedimentary ancient DNA
+  home: E13/10-animals-plants-and-soil
+  prerequisites: [ancient-dna-damage-pattern]
+- id: ancient-protein
+  term:
+    en: ancient protein
+  home: E13/11-beyond-dna
+  prerequisites: []
+
+# E14 Human Origins
+- id: model-of-african-origins
+  term:
+    en: model of African origins
+  forms:
+    en: [models of African origins]
+  home: E14/01-the-models
+  prerequisites: [hominin]
+- id: archaic-admixture
+  term:
+    en: archaic admixture
+  forms:
+    en: [archaic mixing]
+  home: E14/07-meetings
+  prerequisites: [human-genetic-variation]
+
+# E15 The Tree of Life
+- id: root-of-the-tree-of-life
+  term:
+    en: root of the tree of life
+  home: E15/01-what-a-root-is
+  prerequisites: []
+- id: eukaryotic-supergroup
+  term:
+    en: eukaryotic supergroup
+  home: E15/05-the-great-groups-of-eukaryotes
+  prerequisites: [root-of-the-tree-of-life]
+- id: gene-transfer
+  term:
+    en: gene transfer
+  forms:
+    en: [horizontal gene transfer]
+  home: E15/10-the-web
+  prerequisites: [gene-tree]
+
+# E16 The Genomics of Adaptation
+- id: selective-sweep
+  term:
+    en: selective sweep
+  home: E16/02-sweeps
+  prerequisites: [linkage-disequilibrium]
+- id: standing-variation
+  term:
+    en: standing variation
+  home: E16/04-old-variants-used-again
+  prerequisites: [selective-sweep]
+- id: supergene
+  term:
+    en: supergene
+  home: E16/06-sets-that-travel-together
+  prerequisites: [linkage-disequilibrium]
+
+# E17 The Origin of Animals
+- id: ediacaran-biota
+  term:
+    en: Ediacaran biota
+  home: E17/08-the-ediacaran-sea
+  prerequisites: []
+- id: cambrian-explosion
+  term:
+    en: Cambrian explosion
+  home: E17/10-the-cambrian-rise
+  prerequisites: [ediacaran-biota]
+
+# E18 Mass Extinctions
+- id: mass-extinction
+  term:
+    en: mass extinction
+    vi: tuyệt chủng hàng loạt
+  home: E18/01-what-makes-an-extinction-mass
+  prerequisites: [fossil]
+- id: extinction-selectivity
+  term:
+    en: extinction selectivity
+  home: E18/10-who-lives-through
+  prerequisites: [mass-extinction]
+
+# E19 Major Transitions and Multicellularity
+- id: major-evolutionary-transition
+  term:
+    en: major evolutionary transition
+  home: E19/01-what-a-transition-is
+  prerequisites: []
+- id: level-of-individuality
+  term:
+    en: level of individuality
+  forms:
+    en: [levels of individuality]
+  home: E19/01-what-a-transition-is
+  prerequisites: [major-evolutionary-transition]
+- id: multicellularity
+  term:
+    en: multicellularity
+  home: E19/07-many-roads-to-many-cells
+  prerequisites: [major-evolutionary-transition]
+
+# E20 Hybrids and the Genomics of Speciation
+- id: introgression
+  term:
+    en: introgression
+  home: E20/07-useful-loans
+  prerequisites: [gene-flow]
+- id: hybrid-speciation
+  term:
+    en: hybrid speciation
+  home: E20/08-species-from-a-cross-without
+  prerequisites: [introgression]
+- id: polyploid-origin
+  term:
+    en: polyploid origin
+  forms:
+    en: [polyploidy]
+  home: E20/09-whole-sets-added
+  prerequisites: []
+
+# E21 Dinosaurs and the Origin of Birds
+- id: dinosaur
+  term:
+    en: dinosaur
+    vi: khủng long
+  home: E21/01-what-a-dinosaur-is
+  prerequisites: []
+- id: origin-of-feathers
+  term:
+    en: origin of feathers
+  home: E21/08-feathers-before-flight
+  prerequisites: [dinosaur]
+- id: origin-of-birds
+  term:
+    en: origin of birds
+  home: E21/10-the-first-birds
+  prerequisites: [origin-of-feathers]

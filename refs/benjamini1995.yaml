@@ -1,0 +1,12 @@
+key: benjamini1995
+type: article
+authors: [Yoav Benjamini, Yosef Hochberg]
+title: 'Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing'
+journal: 'Journal of the Royal Statistical Society Series B: Statistical Methodology'
+volume: 57
+number: 1
+year: 1995
+pages: '289-300'
+doi: 10.1111/j.2517-6161.1995.tb02031.x
+open: false
+note: A method to control the share of false discoveries when a study makes many tests.

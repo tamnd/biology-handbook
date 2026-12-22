@@ -1,0 +1,2755 @@
+# The Vietnamese glossary of Biology 3.0 (docs/languages.md, section 4).
+# One Vietnamese term for each term of biology, so that a term has the same name in every volume.
+# The term.vi of a concept in concepts/<shelf>.yaml is its term here.
+# A term that is not sure stays out until a source fixes it. Mathematical terms are in the registry of Math 3.0,
+# and terms of physics are in the registry of Physics 3.0.
+#
+# The rule for two forms in use: the form of the 2018 school programme is the term (glucose, oxygen, amino acid, enzyme,
+# gene, allele), and the note gives the older form (glucôzơ, ôxi, axit amin, enzim, gen, alen).
+# Cell parts and processes have their Vietnamese names (ti thể, nguyên phân). Symbols of genes and proteins are never translated.
+# The tone mark stands on the main vowel, as in hoá, khoá and tuỷ. The spelling hóa, khóa and tủy is also correct Vietnamese.
+#
+# Fields of an entry:
+#   en      the English term
+#   vi      the Vietnamese term
+#   home    the volume that defines the term
+#   source  the source of the Vietnamese term, in this order: GDPT 2018 (the 2018 school programmes of natural
+#           science and biology and their textbooks), university textbooks (the standard Vietnamese university
+#           textbooks of biology and medicine), Ministry of Health (names of diseases and medicines),
+#           TCVN (the Vietnamese standards)
+#   note    optional: the sense of the term, or other terms in use and why this one was chosen
+#   kept    optional: true when the English word is kept
+#
+# On 2026-12-22 each term with the source GDPT 2018 was found in the text of the programmes.
+# A person who teaches biology in Vietnamese has not read the list yet.
+
+entries:
+  # The first school terms, S1 to S6
+  - en: living thing
+    vi: sinh vật
+    home: S1
+    source: GDPT 2018
+    note: vật sống is also in use in the school books
+  - en: non-living thing
+    vi: vật không sống
+    home: S1
+    source: GDPT 2018
+  - en: heart
+    vi: tim
+    home: S2
+    source: GDPT 2018
+  - en: lung
+    vi: phổi
+    home: S2
+    source: GDPT 2018
+  - en: brain
+    vi: não
+    home: S2
+    source: GDPT 2018
+  - en: stomach
+    vi: dạ dày
+    home: S2
+    source: GDPT 2018
+  - en: bone
+    vi: xương
+    home: S2
+    source: GDPT 2018
+  - en: muscle
+    vi: cơ
+    home: S2
+    source: GDPT 2018
+  - en: skin
+    vi: da
+    home: S2
+    source: GDPT 2018
+  - en: blood
+    vi: máu
+    home: S2
+    source: GDPT 2018
+  - en: sense
+    vi: giác quan
+    home: S2
+    source: GDPT 2018
+  - en: organ
+    vi: cơ quan
+    home: S2
+    source: GDPT 2018
+  - en: seed
+    vi: hạt
+    home: S3
+    source: GDPT 2018
+  - en: germination
+    vi: sự nảy mầm
+    home: S3
+    source: GDPT 2018
+  - en: root
+    vi: rễ
+    home: S3
+    source: GDPT 2018
+  - en: stem
+    vi: thân
+    home: S3
+    source: GDPT 2018
+    note: the main axis of a plant; in full, thân cây
+  - en: leaf
+    vi: lá
+    home: S3
+    source: GDPT 2018
+  - en: flower
+    vi: hoa
+    home: S3
+    source: GDPT 2018
+  - en: pollination
+    vi: thụ phấn
+    home: S3
+    source: GDPT 2018
+  - en: fruit
+    vi: quả
+    home: S3
+    source: GDPT 2018
+    note: the part of a flowering plant that holds the seeds; trái cây is the food
+  - en: seed dispersal
+    vi: phát tán hạt
+    home: S3
+    source: university textbooks
+  - en: pollen
+    vi: hạt phấn
+    home: S3
+    source: GDPT 2018
+  - en: stamen
+    vi: nhị
+    home: S3
+    source: GDPT 2018
+    note: nhị hoa in full
+  - en: pistil
+    vi: nhuỵ
+    home: S3
+    source: GDPT 2018
+    note: nhuỵ hoa in full; also written nhụy
+  - en: backbone
+    vi: xương sống
+    home: S4
+    source: GDPT 2018
+    note: cột sống is the spine as a structure
+  - en: adaptation
+    vi: thích nghi
+    home: E1
+    source: GDPT 2018
+    note: đặc điểm thích nghi is the feature; sự thích nghi is the process
+  - en: camouflage
+    vi: nguỵ trang
+    home: S4
+    source: university textbooks
+    note: also written ngụy trang
+  - en: habitat
+    vi: môi trường sống
+    home: S5
+    source: GDPT 2018
+    note: The school books use môi trường sống for the surroundings of a living thing; nơi ở is the place where it lives, and research texts write sinh cảnh.
+  - en: environment
+    vi: môi trường
+    home: S5
+    source: GDPT 2018
+  - en: predator
+    vi: vật ăn thịt
+    home: S5
+    source: GDPT 2018
+    note: động vật ăn thịt for an animal
+  - en: prey
+    vi: con mồi
+    home: S5
+    source: GDPT 2018
+  - en: food chain
+    vi: chuỗi thức ăn
+    home: S5
+    source: GDPT 2018
+  - en: food web
+    vi: lưới thức ăn
+    home: S24
+    source: GDPT 2018
+  - en: producer
+    vi: sinh vật sản xuất
+    home: S5
+    source: GDPT 2018
+  - en: consumer
+    vi: sinh vật tiêu thụ
+    home: S5
+    source: GDPT 2018
+  - en: decomposer
+    vi: sinh vật phân giải
+    home: S5
+    source: GDPT 2018
+  - en: life cycle
+    vi: vòng đời
+    home: S6
+    source: GDPT 2018
+    note: chu kì sống is also in use, above all in the study of life histories
+  - en: metamorphosis
+    vi: biến thái
+    home: A5
+    source: GDPT 2018
+  - en: complete metamorphosis
+    vi: biến thái hoàn toàn
+    home: S6
+    source: GDPT 2018
+  - en: incomplete metamorphosis
+    vi: biến thái không hoàn toàn
+    home: S6
+    source: university textbooks
+  - en: larva
+    vi: ấu trùng
+    home: S6
+    source: GDPT 2018
+    note: sâu for the larva of a butterfly
+  - en: pupa
+    vi: nhộng
+    home: S6
+    source: university textbooks
+  - en: trait
+    vi: tính trạng
+    home: S6
+    source: GDPT 2018
+    note: in ecology a trait is a đặc điểm
+  - en: growth
+    vi: sinh trưởng
+    home: S6
+    source: GDPT 2018
+    note: the increase in size; phát triển is development
+  - en: development
+    vi: phát triển
+    home: S6
+    source: GDPT 2018
+  # S7 to S15, health, history of life and the first ideas of the science
+  - en: microbe
+    vi: vi sinh vật
+    home: S7
+    source: GDPT 2018
+    note: microorganism has the same term
+  - en: infection
+    vi: nhiễm trùng
+    home: S7
+    source: university textbooks
+    note: sự lây nhiễm for the passage of a germ to a person; nhiễm khuẩn is an infection with bacteria
+  - en: infectious disease
+    vi: bệnh truyền nhiễm
+    home: S7
+    source: university textbooks
+  - en: pathogen
+    vi: mầm bệnh
+    home: S7
+    source: university textbooks
+    note: tác nhân gây bệnh is also in use
+  - en: vaccine
+    vi: vaccine
+    home: S22
+    source: GDPT 2018
+    note: Older books write vắc xin or vacxin.
+  - en: virus
+    vi: virus
+    home: S22
+    source: GDPT 2018
+    note: Older books write vi rút.
+  - en: bacterium
+    vi: vi khuẩn
+    home: S22
+    source: GDPT 2018
+  - en: fungus
+    vi: nấm
+    home: S10
+    source: GDPT 2018
+  - en: antibiotic
+    vi: kháng sinh
+    home: S7
+    source: GDPT 2018
+    note: thuốc kháng sinh for the medicine
+  - en: fossil
+    vi: hoá thạch
+    home: E4
+    source: GDPT 2018
+    note: also written hóa thạch
+  - en: extinction
+    vi: tuyệt chủng
+    home: S8
+    source: GDPT 2018
+  - en: evolution
+    vi: tiến hoá
+    home: E1
+    source: GDPT 2018
+    note: also written tiến hóa
+  - en: species
+    vi: loài
+    home: S23
+    source: GDPT 2018
+  - en: genus
+    vi: chi
+    home: S10
+    source: GDPT 2018
+    note: giống is also in use for a genus of animals
+  - en: family (in classification)
+    vi: họ
+    home: S10
+    source: GDPT 2018
+  - en: order (in classification)
+    vi: bộ
+    home: S10
+    source: GDPT 2018
+  - en: class (in classification)
+    vi: lớp
+    home: S10
+    source: GDPT 2018
+  - en: phylum
+    vi: ngành
+    home: S10
+    source: GDPT 2018
+  - en: kingdom
+    vi: giới
+    home: S10
+    source: GDPT 2018
+  - en: domain (in classification)
+    vi: lãnh giới
+    home: S10
+    source: university textbooks
+    note: vực and liên giới are also in use
+  - en: binomial nomenclature
+    vi: danh pháp hai phần
+    home: S10
+    source: university textbooks
+    note: tên kép is also in use
+  - en: scientific name
+    vi: tên khoa học
+    home: S10
+    source: GDPT 2018
+  - en: dichotomous key
+    vi: khoá lưỡng phân
+    home: S27
+    source: GDPT 2018
+    note: also written khóa lưỡng phân
+  - en: tree of life
+    vi: cây sự sống
+    home: S10
+    source: GDPT 2018
+    note: cây phát sinh sự sống is also in use
+  - en: biodiversity
+    vi: đa dạng sinh học
+    home: S10
+    source: GDPT 2018
+  - en: organ system
+    vi: hệ cơ quan
+    home: A2
+    source: GDPT 2018
+  - en: digestive system
+    vi: hệ tiêu hoá
+    home: S11
+    source: GDPT 2018
+  - en: circulatory system
+    vi: hệ tuần hoàn
+    home: S11
+    source: GDPT 2018
+  - en: respiratory system
+    vi: hệ hô hấp
+    home: S11
+    source: GDPT 2018
+  - en: nervous system
+    vi: hệ thần kinh
+    home: S11
+    source: GDPT 2018
+  - en: excretory system
+    vi: hệ bài tiết
+    home: S11
+    source: GDPT 2018
+  - en: endocrine system
+    vi: hệ nội tiết
+    home: S11
+    source: GDPT 2018
+  - en: immune system
+    vi: hệ miễn dịch
+    home: S22
+    source: GDPT 2018
+  - en: musculoskeletal system
+    vi: hệ vận động
+    home: S11
+    source: GDPT 2018
+    note: the skeleton and the muscles
+  - en: asexual reproduction
+    vi: sinh sản vô tính
+    home: S13
+    source: GDPT 2018
+  - en: sexual reproduction
+    vi: sinh sản hữu tính
+    home: S13
+    source: GDPT 2018
+  - en: vegetative reproduction
+    vi: sinh sản sinh dưỡng
+    home: S13
+    source: GDPT 2018
+  - en: puberty
+    vi: dậy thì
+    home: S13
+    source: GDPT 2018
+  - en: menstrual cycle
+    vi: chu kì kinh nguyệt
+    home: S13
+    source: university textbooks
+    note: also written chu kỳ kinh nguyệt
+  - en: pregnancy
+    vi: mang thai
+    home: S13
+    source: university textbooks
+  - en: contraception
+    vi: tránh thai
+    home: S13
+    source: GDPT 2018
+    note: biện pháp tránh thai is a method of contraception
+  - en: dominant trait
+    vi: tính trạng trội
+    home: S13
+    source: GDPT 2018
+  - en: recessive trait
+    vi: tính trạng lặn
+    home: S13
+    source: GDPT 2018
+  - en: continuous variation
+    vi: biến dị liên tục
+    home: S13
+    source: university textbooks
+  - en: discontinuous variation
+    vi: biến dị gián đoạn
+    home: S13
+    source: university textbooks
+  - en: artificial selection
+    vi: chọn lọc nhân tạo
+    home: S15
+    source: GDPT 2018
+  - en: natural selection
+    vi: chọn lọc tự nhiên
+    home: E1
+    source: GDPT 2018
+  - en: common ancestor
+    vi: tổ tiên chung
+    home: S23
+    source: university textbooks
+  - en: individual
+    vi: cá thể
+    home: S14
+    source: GDPT 2018
+  - en: population
+    vi: quần thể
+    home: S14
+    source: GDPT 2018
+  - en: community
+    vi: quần xã
+    home: S14
+    source: GDPT 2018
+    note: quần xã sinh vật in full
+  - en: ecosystem
+    vi: hệ sinh thái
+    home: S14
+    source: GDPT 2018
+  - en: biosphere
+    vi: sinh quyển
+    home: S14
+    source: GDPT 2018
+  - en: ecological factor
+    vi: nhân tố sinh thái
+    home: S14
+    source: GDPT 2018
+  - en: abiotic factor
+    vi: nhân tố sinh thái vô sinh
+    home: S14
+    source: GDPT 2018
+    note: nhân tố vô sinh for short
+  - en: biotic factor
+    vi: nhân tố sinh thái hữu sinh
+    home: S14
+    source: GDPT 2018
+    note: nhân tố hữu sinh for short
+  - en: limiting factor
+    vi: nhân tố giới hạn
+    home: S24
+    source: university textbooks
+  - en: tolerance range
+    vi: giới hạn sinh thái
+    home: S14
+    source: GDPT 2018
+    note: the range of a factor in which a species can live
+  # Molecules of life, S16, F2, F3 and M1 to M9
+  - en: atom
+    vi: nguyên tử
+    home: F2
+    source: GDPT 2018
+  - en: molecule
+    vi: phân tử
+    home: S16
+    source: GDPT 2018
+  - en: chemical element
+    vi: nguyên tố hoá học
+    home: S16
+    source: GDPT 2018
+  - en: trace element
+    vi: nguyên tố vi lượng
+    home: S16
+    source: GDPT 2018
+  - en: macroelement
+    vi: nguyên tố đại lượng
+    home: S16
+    source: university textbooks
+    note: also nguyên tố đa lượng
+  - en: covalent bond
+    vi: liên kết cộng hoá trị
+    home: F2
+    source: GDPT 2018
+  - en: ionic bond
+    vi: liên kết ion
+    home: F2
+    source: GDPT 2018
+  - en: hydrogen bond
+    vi: liên kết hydrogen
+    home: F2
+    source: university textbooks
+    note: Older books write liên kết hiđrô.
+  - en: polar molecule
+    vi: phân tử phân cực
+    home: F2
+    source: university textbooks
+  - en: macromolecule
+    vi: đại phân tử
+    home: S16
+    source: university textbooks
+    note: phân tử sinh học is a biomolecule of any size
+  - en: polymer
+    vi: polymer
+    home: S16
+    source: GDPT 2018
+    note: Older books write polime.
+  - en: monomer
+    vi: đơn phân
+    home: S16
+    source: GDPT 2018
+  - en: carbohydrate
+    vi: carbohydrate
+    home: S16
+    source: GDPT 2018
+    note: Older books write cacbohiđrat; saccarit and đường bột also occur.
+  - en: monosaccharide
+    vi: đường đơn
+    home: S16
+    source: university textbooks
+    note: monosaccharide is also in use
+  - en: disaccharide
+    vi: đường đôi
+    home: S16
+    source: university textbooks
+    note: disaccharide is also in use
+  - en: polysaccharide
+    vi: đường đa
+    home: S16
+    source: university textbooks
+    note: polysaccharide is also in use
+  - en: glucose
+    vi: glucose
+    home: S16
+    source: GDPT 2018
+    note: Older books write glucôzơ.
+  - en: starch
+    vi: tinh bột
+    home: S16
+    source: GDPT 2018
+  - en: glycogen
+    vi: glycogen
+    home: S16
+    source: university textbooks
+    note: Older books write glicôgen.
+  - en: cellulose
+    vi: cellulose
+    home: S16
+    source: GDPT 2018
+    note: Older books write xenlulôzơ.
+  - en: lipid
+    vi: lipid
+    home: S16
+    source: GDPT 2018
+    note: Older books write lipit.
+  - en: fatty acid
+    vi: acid béo
+    home: S16
+    source: university textbooks
+    note: Older books write axit béo.
+  - en: phospholipid
+    vi: phospholipid
+    home: M9
+    source: university textbooks
+    note: Older books write phôtpholipit.
+  - en: cholesterol
+    vi: cholesterol
+    home: S16
+    source: university textbooks
+    note: Older books write côlestêrôn.
+  - en: protein
+    vi: protein
+    home: S16
+    source: GDPT 2018
+    note: Older books write prôtêin.
+  - en: amino acid
+    vi: amino acid
+    home: M1
+    source: GDPT 2018
+    note: Older books write axit amin.
+  - en: peptide bond
+    vi: liên kết peptide
+    home: M1
+    source: university textbooks
+  - en: polypeptide
+    vi: chuỗi polypeptide
+    home: S16
+    source: university textbooks
+  - en: primary structure
+    vi: cấu trúc bậc một
+    home: M1
+    source: university textbooks
+    note: also written cấu trúc bậc 1
+  - en: secondary structure
+    vi: cấu trúc bậc hai
+    home: M1
+    source: university textbooks
+    note: also written cấu trúc bậc 2
+  - en: tertiary structure
+    vi: cấu trúc bậc ba
+    home: M1
+    source: university textbooks
+    note: also written cấu trúc bậc 3
+  - en: quaternary structure
+    vi: cấu trúc bậc bốn
+    home: M1
+    source: university textbooks
+    note: also written cấu trúc bậc 4
+  - en: denaturation
+    vi: biến tính
+    home: S16
+    source: university textbooks
+  - en: enzyme
+    vi: enzyme
+    home: M1
+    source: GDPT 2018
+    note: Older books write enzim.
+  - en: substrate
+    vi: cơ chất
+    home: S16
+    source: university textbooks
+    note: the molecule on which an enzyme acts
+  - en: active site
+    vi: trung tâm hoạt động
+    home: S16
+    source: university textbooks
+  - en: enzyme inhibitor
+    vi: chất ức chế enzyme
+    home: S16
+    source: university textbooks
+  - en: competitive inhibitor
+    vi: chất ức chế cạnh tranh
+    home: M1
+    source: university textbooks
+  - en: non-competitive inhibitor
+    vi: chất ức chế không cạnh tranh
+    home: M1
+    source: university textbooks
+  - en: nucleic acid
+    vi: nucleic acid
+    home: S16
+    source: GDPT 2018
+    note: Older books write axit nuclêic.
+  - en: nucleotide
+    vi: nucleotide
+    home: S16
+    source: GDPT 2018
+    note: Older books write nuclêôtit.
+  - en: DNA
+    vi: DNA
+    home: S19
+    source: GDPT 2018
+    note: Older books write ADN.
+  - en: RNA
+    vi: RNA
+    home: S19
+    source: GDPT 2018
+    note: Older books write ARN.
+  - en: double helix
+    vi: chuỗi xoắn kép
+    home: S19
+    source: university textbooks
+  - en: base pairing
+    vi: bắt cặp bổ sung
+    home: S19
+    source: university textbooks
+    note: nguyên tắc bổ sung is the rule of base pairing
+  - en: acid
+    vi: acid
+    home: F2
+    source: GDPT 2018
+    note: Older books write axit.
+  - en: base
+    vi: base
+    home: F2
+    source: GDPT 2018
+    note: Older books write bazơ.
+  - en: buffer solution
+    vi: dung dịch đệm
+    home: F2
+    source: university textbooks
+  - en: redox reaction
+    vi: phản ứng oxi hoá - khử
+    home: F2
+    source: university textbooks
+  - en: mole
+    vi: mol
+    home: F2
+    source: GDPT 2018
+  - en: Gibbs free energy
+    vi: năng lượng tự do Gibbs
+    home: F2
+    source: university textbooks
+  - en: chemical equilibrium
+    vi: cân bằng hoá học
+    home: F2
+    source: university textbooks
+  - en: functional group
+    vi: nhóm chức
+    home: F3
+    source: GDPT 2018
+  - en: enantiomer
+    vi: đồng phân đối quang
+    home: F3
+    source: university textbooks
+    note: enantiomer is also in use
+  - en: haemoglobin
+    vi: haemoglobin
+    home: M1
+    source: university textbooks
+    note: hemoglobin is also in use; older books write hêmôglôbin.
+  - en: dissociation constant
+    vi: hằng số phân li
+    home: M1
+    source: university textbooks
+    note: also written hằng số phân ly
+  - en: Michaelis constant
+    vi: hằng số Michaelis
+    home: M1
+    source: university textbooks
+  - en: Michaelis-Menten equation
+    vi: phương trình Michaelis-Menten
+    home: M1
+    source: university textbooks
+  - en: cooperative binding
+    vi: liên kết hợp tác
+    home: M1
+    source: university textbooks
+    note: tính hợp tác is cooperativity
+  - en: transition state
+    vi: trạng thái chuyển tiếp
+    home: M5
+    source: university textbooks
+  - en: adenosine triphosphate
+    vi: ATP
+    home: M2
+    source: GDPT 2018
+    note: The abbreviation is the name in use in the school books.
+    kept: true
+  - en: metabolism
+    vi: chuyển hoá vật chất và năng lượng
+    home: S17
+    source: university textbooks
+    note: trao đổi chất is also in use
+  - en: catabolism
+    vi: dị hoá
+    home: S17
+    source: university textbooks
+  - en: anabolism
+    vi: đồng hoá
+    home: S17
+    source: GDPT 2018
+  - en: glycolysis
+    vi: đường phân
+    home: M2
+    source: university textbooks
+  - en: citric acid cycle
+    vi: chu trình Krebs
+    home: M2
+    source: university textbooks
+    note: chu trình citric acid is also in use
+  - en: electron transport chain
+    vi: chuỗi truyền electron
+    home: S17
+    source: university textbooks
+    note: chuỗi chuyền electron and chuỗi hô hấp are also in use
+  - en: beta oxidation
+    vi: beta oxi hoá
+    home: M2
+    source: university textbooks
+    note: also written β-oxy hoá
+  - en: fermentation
+    vi: lên men
+    home: M2
+    source: GDPT 2018
+  - en: aerobic respiration
+    vi: hô hấp hiếu khí
+    home: S17
+    source: university textbooks
+  - en: anaerobic respiration
+    vi: hô hấp kị khí
+    home: S17
+    source: university textbooks
+    note: also written hô hấp kỵ khí
+  - en: proton motive force
+    vi: lực đẩy proton
+    home: M8
+    source: university textbooks
+  # The cell, S17 and C1 to C13
+  - en: cell
+    vi: tế bào
+    home: C1
+    source: GDPT 2018
+  - en: cell theory
+    vi: học thuyết tế bào
+    home: C1
+    source: GDPT 2018
+  - en: prokaryotic cell
+    vi: tế bào nhân sơ
+    home: S9
+    source: GDPT 2018
+  - en: eukaryotic cell
+    vi: tế bào nhân thực
+    home: S9
+    source: GDPT 2018
+  - en: unicellular organism
+    vi: sinh vật đơn bào
+    home: S9
+    source: university textbooks
+    note: cơ thể đơn bào is the body of such an organism
+  - en: multicellular organism
+    vi: sinh vật đa bào
+    home: S9
+    source: GDPT 2018
+  - en: cell membrane
+    vi: màng sinh chất
+    home: S17
+    source: GDPT 2018
+    note: màng tế bào is also in use
+  - en: cell wall
+    vi: thành tế bào
+    home: S9
+    source: GDPT 2018
+  - en: cytoplasm
+    vi: tế bào chất
+    home: S9
+    source: GDPT 2018
+  - en: nucleus
+    vi: nhân
+    home: S9
+    source: GDPT 2018
+    note: nhân tế bào in full
+  - en: organelle
+    vi: bào quan
+    home: S17
+    source: GDPT 2018
+  - en: mitochondrion
+    vi: ti thể
+    home: S9
+    source: GDPT 2018
+    note: also written ty thể
+  - en: chloroplast
+    vi: lục lạp
+    home: S9
+    source: GDPT 2018
+  - en: ribosome
+    vi: ribosome
+    home: S17
+    source: university textbooks
+    note: Older books write ribôxôm.
+  - en: endoplasmic reticulum
+    vi: lưới nội chất
+    home: S17
+    source: university textbooks
+  - en: Golgi apparatus
+    vi: bộ máy Golgi
+    home: S17
+    source: university textbooks
+    note: Older books write bộ máy Gôngi; phức hệ Golgi is also in use.
+  - en: lysosome
+    vi: lysosome
+    home: C6
+    source: university textbooks
+    note: Older books write lizôxôm.
+  - en: vacuole
+    vi: không bào
+    home: S17
+    source: university textbooks
+  - en: peroxisome
+    vi: peroxisome
+    home: S17
+    source: university textbooks
+  - en: centriole
+    vi: trung tử
+    home: S17
+    source: university textbooks
+    note: Trung thể is the centrosome, which holds two centrioles. The school books show the two together.
+  - en: cytoskeleton
+    vi: bộ khung tế bào
+    home: C3
+    source: university textbooks
+    note: khung xương tế bào and bộ xương tế bào are also in use
+  - en: microtubule
+    vi: vi ống
+    home: C3
+    source: university textbooks
+  - en: actin filament
+    vi: vi sợi
+    home: C3
+    source: university textbooks
+    note: sợi actin is also in use
+  - en: flagellum
+    vi: roi
+    home: S17
+    source: GDPT 2018
+    note: tiên mao is also in use for bacteria
+  - en: cilium
+    vi: lông mao
+    home: C13
+    source: university textbooks
+    note: lông chuyển is also in use
+  - en: extracellular matrix
+    vi: chất nền ngoại bào
+    home: C9
+    source: university textbooks
+  - en: tissue
+    vi: mô
+    home: S9
+    source: GDPT 2018
+  - en: diffusion
+    vi: khuếch tán
+    home: S17
+    source: GDPT 2018
+  - en: osmosis
+    vi: thẩm thấu
+    home: C1
+    source: GDPT 2018
+  - en: water potential
+    vi: thế nước
+    home: P2
+    source: university textbooks
+  - en: active transport
+    vi: vận chuyển chủ động
+    home: S17
+    source: GDPT 2018
+  - en: passive transport
+    vi: vận chuyển thụ động
+    home: S17
+    source: GDPT 2018
+  - en: endocytosis
+    vi: nhập bào
+    home: S17
+    source: GDPT 2018
+    note: thực bào is phagocytosis and ẩm bào is pinocytosis
+  - en: exocytosis
+    vi: xuất bào
+    home: S17
+    source: GDPT 2018
+  - en: isotonic
+    vi: đẳng trương
+    home: S17
+    source: university textbooks
+  - en: hypertonic
+    vi: ưu trương
+    home: S17
+    source: university textbooks
+  - en: hypotonic
+    vi: nhược trương
+    home: S17
+    source: university textbooks
+  - en: cellular respiration
+    vi: hô hấp tế bào
+    home: S17
+    source: GDPT 2018
+  - en: photosynthesis
+    vi: quang hợp
+    home: S17
+    source: GDPT 2018
+  - en: chlorophyll
+    vi: chlorophyll
+    home: S12
+    source: GDPT 2018
+    note: Older books write diệp lục, which is still in use.
+  - en: light reactions
+    vi: pha sáng
+    home: S17
+    source: university textbooks
+  - en: dark reactions
+    vi: pha tối
+    home: S17
+    source: university textbooks
+    note: pha đồng hoá CO₂ is also in use
+  - en: Calvin cycle
+    vi: chu trình Calvin
+    home: S17
+    source: university textbooks
+  - en: cell signalling
+    vi: truyền tin tế bào
+    home: S17
+    source: university textbooks
+    note: thông tin giữa các tế bào is the wider term of the 2018 programme
+  - en: receptor
+    vi: thụ thể
+    home: S17
+    source: GDPT 2018
+  - en: signal transduction
+    vi: truyền tin nội bào
+    home: C4
+    source: university textbooks
+    note: truyền tín hiệu is also in use
+  - en: cell cycle
+    vi: chu kì tế bào
+    home: S17
+    source: GDPT 2018
+    note: also written chu kỳ tế bào
+  - en: mitosis
+    vi: nguyên phân
+    home: C1
+    source: GDPT 2018
+  - en: meiosis
+    vi: giảm phân
+    home: C1
+    source: GDPT 2018
+  - en: interphase
+    vi: kì trung gian
+    home: S17
+    source: university textbooks
+  - en: prophase
+    vi: kì đầu
+    home: S17
+    source: university textbooks
+  - en: metaphase
+    vi: kì giữa
+    home: S17
+    source: GDPT 2018
+  - en: anaphase
+    vi: kì sau
+    home: S17
+    source: university textbooks
+  - en: telophase
+    vi: kì cuối
+    home: S17
+    source: university textbooks
+  - en: stem cell
+    vi: tế bào gốc
+    home: D2
+    source: GDPT 2018
+  - en: cell differentiation
+    vi: biệt hoá tế bào
+    home: S17
+    source: university textbooks
+    note: phân hoá tế bào is also in use
+  - en: apoptosis
+    vi: apoptosis
+    home: C5
+    source: university textbooks
+    note: chết theo chương trình is the wider term, for programmed cell death
+    kept: true
+  - en: autophagy
+    vi: tự thực bào
+    home: C7
+    source: university textbooks
+  - en: endosymbiosis
+    vi: nội cộng sinh
+    home: S17
+    source: university textbooks
+  - en: motor protein
+    vi: protein động cơ
+    home: C3
+    source: university textbooks
+  - en: centromere
+    vi: tâm động
+    home: C10
+    source: GDPT 2018
+  - en: kinetochore
+    vi: thể động
+    home: C10
+    source: GDPT 2018
+  - en: aneuploidy
+    vi: lệch bội
+    home: C10
+    source: university textbooks
+    note: the change in the number; thể lệch bội is the cell or the organism
+  - en: surface-to-volume ratio
+    vi: tỉ lệ diện tích bề mặt trên thể tích
+    home: C1
+    source: university textbooks
+    note: also written tỷ lệ
+  # Genes and inheritance, S18 and S19
+  - en: gene
+    vi: gene
+    home: S13
+    source: GDPT 2018
+    note: Older books write gen.
+  - en: allele
+    vi: allele
+    home: S18
+    source: GDPT 2018
+    note: Older books write alen.
+  - en: genotype
+    vi: kiểu gene
+    home: S18
+    source: GDPT 2018
+    note: Older books write kiểu gen.
+  - en: phenotype
+    vi: kiểu hình
+    home: S18
+    source: GDPT 2018
+  - en: homozygous
+    vi: đồng hợp
+    home: S18
+    source: university textbooks
+    note: đồng hợp tử is also in use
+  - en: heterozygous
+    vi: dị hợp
+    home: S18
+    source: university textbooks
+    note: dị hợp tử is also in use
+  - en: genetic cross
+    vi: phép lai
+    home: S18
+    source: GDPT 2018
+  - en: hybrid
+    vi: con lai
+    home: S18
+    source: university textbooks
+  - en: pure line
+    vi: dòng thuần chủng
+    home: S18
+    source: university textbooks
+    note: dòng thuần is also in use
+  - en: independent assortment
+    vi: phân li độc lập
+    home: S18
+    source: GDPT 2018
+    note: quy luật phân li độc lập is the law
+  - en: segregation
+    vi: phân li
+    home: S18
+    source: GDPT 2018
+    note: quy luật phân li is the law
+  - en: complete dominance
+    vi: trội hoàn toàn
+    home: S18
+    source: university textbooks
+  - en: incomplete dominance
+    vi: trội không hoàn toàn
+    home: S18
+    source: university textbooks
+  - en: codominance
+    vi: đồng trội
+    home: S18
+    source: university textbooks
+  - en: gene interaction
+    vi: tương tác gene
+    home: S18
+    source: university textbooks
+  - en: pleiotropy
+    vi: gene đa hiệu
+    home: S18
+    source: university textbooks
+    note: tác động đa hiệu của gene is the effect
+  - en: polygenic trait
+    vi: tính trạng đa gene
+    home: S18
+    source: university textbooks
+  - en: genetic linkage
+    vi: liên kết gene
+    home: S18
+    source: GDPT 2018
+  - en: genetic recombination
+    vi: tái tổ hợp di truyền
+    home: S18
+    source: university textbooks
+  - en: crossover
+    vi: trao đổi chéo
+    home: D10
+    source: GDPT 2018
+  - en: genetic map
+    vi: bản đồ di truyền
+    home: S18
+    source: GDPT 2018
+  - en: sex chromosome
+    vi: nhiễm sắc thể giới tính
+    home: S18
+    source: GDPT 2018
+  - en: autosome
+    vi: nhiễm sắc thể thường
+    home: S18
+    source: GDPT 2018
+  - en: sex-linked inheritance
+    vi: di truyền liên kết giới tính
+    home: S18
+    source: university textbooks
+  - en: cytoplasmic inheritance
+    vi: di truyền ngoài nhân
+    home: S18
+    source: university textbooks
+    note: di truyền tế bào chất is also in use
+  - en: pedigree
+    vi: phả hệ
+    home: S18
+    source: GDPT 2018
+  - en: heritability
+    vi: hệ số di truyền
+    home: S18
+    source: university textbooks
+  - en: norm of reaction
+    vi: mức phản ứng
+    home: S18
+    source: GDPT 2018
+  - en: phenotypic plasticity
+    vi: thường biến
+    home: S18
+    source: GDPT 2018
+    note: the word of the school books; tính mềm dẻo kiểu hình is also in use
+  - en: genome
+    vi: hệ gene
+    home: S19
+    source: GDPT 2018
+    note: Older books write hệ gen.
+  - en: chromosome
+    vi: nhiễm sắc thể
+    home: S13
+    source: GDPT 2018
+  - en: chromatin
+    vi: chất nhiễm sắc
+    home: S19
+    source: university textbooks
+  - en: chromatid
+    vi: chromatid
+    home: S18
+    source: university textbooks
+    note: Older books write crômatit.
+  - en: homologous chromosomes
+    vi: cặp nhiễm sắc thể tương đồng
+    home: S18
+    source: university textbooks
+  - en: haploid
+    vi: đơn bội
+    home: S18
+    source: GDPT 2018
+  - en: diploid
+    vi: lưỡng bội
+    home: S18
+    source: GDPT 2018
+  - en: polyploid
+    vi: đa bội
+    home: S19
+    source: university textbooks
+    note: thể đa bội is the organism
+  - en: gene expression
+    vi: biểu hiện gene
+    home: S19
+    source: GDPT 2018
+  - en: DNA replication
+    vi: tái bản DNA
+    home: S19
+    source: GDPT 2018
+    note: nhân đôi DNA is also in use
+  - en: semiconservative
+    vi: bán bảo toàn
+    home: S19
+    source: university textbooks
+  - en: transcription
+    vi: phiên mã
+    home: S19
+    source: GDPT 2018
+  - en: reverse transcription
+    vi: phiên mã ngược
+    home: S19
+    source: GDPT 2018
+  - en: translation
+    vi: dịch mã
+    home: S19
+    source: GDPT 2018
+  - en: genetic code
+    vi: mã di truyền
+    home: S19
+    source: GDPT 2018
+  - en: codon
+    vi: codon
+    home: S19
+    source: university textbooks
+    note: bộ ba mã hoá and mã bộ ba are also in use
+  - en: anticodon
+    vi: anticodon
+    home: S19
+    source: university textbooks
+    note: bộ ba đối mã is also in use
+  - en: messenger RNA
+    vi: RNA thông tin
+    home: S19
+    source: university textbooks
+    note: written mRNA
+  - en: transfer RNA
+    vi: RNA vận chuyển
+    home: S19
+    source: university textbooks
+    note: written tRNA
+  - en: ribosomal RNA
+    vi: RNA ribosome
+    home: S19
+    source: university textbooks
+    note: written rRNA
+  - en: promoter
+    vi: promoter
+    home: S19
+    source: university textbooks
+    note: vùng khởi động is also in use
+  - en: operator
+    vi: operator
+    home: S19
+    source: university textbooks
+    note: vùng vận hành is also in use
+  - en: operon
+    vi: operon
+    home: S19
+    source: GDPT 2018
+    note: Older books write opêron.
+  - en: gene regulation
+    vi: điều hoà biểu hiện gene
+    home: S19
+    source: GDPT 2018
+    note: điều hoà hoạt động gene is also in use
+  - en: mutation
+    vi: đột biến
+    home: S19
+    source: GDPT 2018
+  - en: gene mutation
+    vi: đột biến gene
+    home: S19
+    source: GDPT 2018
+  - en: point mutation
+    vi: đột biến điểm
+    home: S19
+    source: university textbooks
+  - en: chromosome mutation
+    vi: đột biến nhiễm sắc thể
+    home: S19
+    source: GDPT 2018
+  - en: deletion
+    vi: mất đoạn
+    home: S19
+    source: university textbooks
+    note: of a part of a chromosome; mất nucleotide for a change in a gene
+  - en: duplication
+    vi: lặp đoạn
+    home: S19
+    source: university textbooks
+  - en: inversion
+    vi: đảo đoạn
+    home: S19
+    source: university textbooks
+  - en: translocation
+    vi: chuyển đoạn
+    home: S19
+    source: university textbooks
+  - en: mutagen
+    vi: tác nhân đột biến
+    home: S19
+    source: university textbooks
+    note: tác nhân gây đột biến is also in use
+  - en: genetic engineering
+    vi: kĩ thuật di truyền
+    home: S19
+    source: GDPT 2018
+    note: công nghệ gene is also in use
+  - en: recombinant DNA
+    vi: DNA tái tổ hợp
+    home: S19
+    source: GDPT 2018
+  - en: restriction enzyme
+    vi: enzyme cắt giới hạn
+    home: S19
+    source: university textbooks
+    note: enzyme giới hạn is also in use
+  - en: transgenic organism
+    vi: sinh vật chuyển gene
+    home: S19
+    source: university textbooks
+    note: sinh vật biến đổi gene is a genetically modified organism
+  - en: gene therapy
+    vi: liệu pháp gene
+    home: S19
+    source: GDPT 2018
+  - en: gene editing
+    vi: chỉnh sửa gene
+    home: S19
+    source: university textbooks
+  - en: polymerase chain reaction
+    vi: PCR
+    home: F7
+    source: university textbooks
+    note: phản ứng chuỗi polymerase is the full name; the abbreviation is the name in use
+    kept: true
+  - en: gel electrophoresis
+    vi: điện di trên gel
+    home: F7
+    source: university textbooks
+    note: điện di gel is also in use
+  - en: DNA sequencing
+    vi: giải trình tự DNA
+    home: S19
+    source: university textbooks
+  - en: cancer
+    vi: ung thư
+    home: S19
+    source: GDPT 2018
+  # Microbes and immunity, S22, B1 to B9, H1 and H7
+  - en: bacteriophage
+    vi: thực khuẩn thể
+    home: S22
+    source: university textbooks
+    note: phage is also in use
+  - en: capsid
+    vi: vỏ capsid
+    home: B2
+    source: university textbooks
+  - en: viral envelope
+    vi: vỏ ngoài
+    home: S22
+    source: university textbooks
+    note: of a virus
+  - en: host cell
+    vi: tế bào chủ
+    home: S22
+    source: GDPT 2018
+  - en: lytic cycle
+    vi: chu trình sinh tan
+    home: S22
+    source: university textbooks
+  - en: lysogenic cycle
+    vi: chu trình tiềm tan
+    home: S22
+    source: university textbooks
+  - en: pure culture
+    vi: chủng thuần khiết
+    home: B1
+    source: university textbooks
+    note: nuôi cấy thuần khiết is the act of growing one strain alone
+  - en: batch culture
+    vi: nuôi cấy không liên tục
+    home: S22
+    source: university textbooks
+  - en: continuous culture
+    vi: nuôi cấy liên tục
+    home: S22
+    source: university textbooks
+  - en: lag phase
+    vi: pha tiềm phát
+    home: S22
+    source: university textbooks
+  - en: exponential phase
+    vi: pha luỹ thừa
+    home: S22
+    source: university textbooks
+    note: also written pha lũy thừa; pha log is also in use
+  - en: stationary phase
+    vi: pha cân bằng
+    home: S22
+    source: university textbooks
+  - en: death phase
+    vi: pha suy vong
+    home: S22
+    source: university textbooks
+  - en: binary fission
+    vi: phân đôi
+    home: S22
+    source: university textbooks
+  - en: Gram stain
+    vi: nhuộm Gram
+    home: B1
+    source: university textbooks
+  - en: bacterial growth curve
+    vi: đường cong sinh trưởng
+    home: B1
+    source: university textbooks
+  - en: bacterial conjugation
+    vi: tiếp hợp
+    home: B3
+    source: university textbooks
+    note: of bacteria
+  - en: bacterial transformation
+    vi: biến nạp
+    home: B3
+    source: university textbooks
+  - en: bacterial transduction
+    vi: tải nạp
+    home: B3
+    source: university textbooks
+  - en: antibiotic resistance
+    vi: kháng kháng sinh
+    home: B7
+    source: university textbooks
+  - en: symbiosis
+    vi: cộng sinh
+    home: S24
+    source: GDPT 2018
+  - en: innate immunity
+    vi: miễn dịch không đặc hiệu
+    home: H1
+    source: GDPT 2018
+    note: miễn dịch bẩm sinh is also in use
+  - en: adaptive immunity
+    vi: miễn dịch đặc hiệu
+    home: H1
+    source: GDPT 2018
+    note: miễn dịch thu được and miễn dịch thích ứng are also in use
+  - en: humoral immunity
+    vi: miễn dịch dịch thể
+    home: S22
+    source: university textbooks
+  - en: cell-mediated immunity
+    vi: miễn dịch qua trung gian tế bào
+    home: S22
+    source: university textbooks
+    note: miễn dịch tế bào is also in use
+  - en: antigen
+    vi: kháng nguyên
+    home: S22
+    source: GDPT 2018
+  - en: antibody
+    vi: kháng thể
+    home: H1
+    source: GDPT 2018
+  - en: primary immune response
+    vi: đáp ứng miễn dịch nguyên phát
+    home: S22
+    source: university textbooks
+    note: đáp ứng miễn dịch tiên phát is also in use
+  - en: secondary immune response
+    vi: đáp ứng miễn dịch thứ phát
+    home: S22
+    source: university textbooks
+  - en: memory cell
+    vi: tế bào nhớ
+    home: S22
+    source: university textbooks
+  - en: inflammation
+    vi: viêm
+    home: H1
+    source: GDPT 2018
+  - en: fever
+    vi: sốt
+    home: S22
+    source: GDPT 2018
+  - en: allergy
+    vi: dị ứng
+    home: S22
+    source: GDPT 2018
+  - en: autoimmune disease
+    vi: bệnh tự miễn
+    home: S22
+    source: university textbooks
+  - en: herd immunity
+    vi: miễn dịch cộng đồng
+    home: S22
+    source: university textbooks
+  - en: epidemic
+    vi: dịch bệnh
+    home: S22
+    source: GDPT 2018
+    note: đại dịch is a pandemic
+  - en: immunological memory
+    vi: trí nhớ miễn dịch
+    home: H1
+    source: university textbooks
+  - en: major histocompatibility complex
+    vi: phức hợp hoà hợp mô chủ yếu
+    home: H1
+    source: university textbooks
+    note: written MHC
+  # Plants and fungi, S20, P1 to P7
+  - en: transpiration
+    vi: thoát hơi nước
+    home: S20
+    source: GDPT 2018
+  - en: stoma
+    vi: khí khổng
+    home: S20
+    source: GDPT 2018
+  - en: xylem
+    vi: mạch gỗ
+    home: S20
+    source: GDPT 2018
+    note: xylem is also in use
+  - en: phloem
+    vi: mạch rây
+    home: S20
+    source: GDPT 2018
+    note: phloem is also in use
+  - en: guard cell
+    vi: tế bào khí khổng
+    home: S20
+    source: university textbooks
+    note: tế bào hạt đậu is also in use
+  - en: root hair
+    vi: lông hút
+    home: S20
+    source: GDPT 2018
+  - en: root pressure
+    vi: áp suất rễ
+    home: S20
+    source: GDPT 2018
+  - en: mineral nutrient
+    vi: nguyên tố dinh dưỡng khoáng
+    home: S20
+    source: university textbooks
+  - en: nitrogen fixation
+    vi: cố định nitrogen
+    home: S20
+    source: university textbooks
+    note: cố định đạm is also in use
+  - en: plant hormone
+    vi: hormone thực vật
+    home: P2
+    source: GDPT 2018
+    note: phytohormone is also in use
+  - en: auxin
+    vi: auxin
+    home: S20
+    source: university textbooks
+  - en: gibberellin
+    vi: gibberellin
+    home: S20
+    source: university textbooks
+  - en: cytokinin
+    vi: cytokinin
+    home: S20
+    source: university textbooks
+  - en: abscisic acid
+    vi: abscisic acid
+    home: S20
+    source: university textbooks
+    note: Older books write axit abxixic.
+  - en: ethylene
+    vi: ethylene
+    home: S20
+    source: GDPT 2018
+    note: Older books write êtilen.
+  - en: tropism
+    vi: hướng động
+    home: S20
+    source: GDPT 2018
+  - en: phototropism
+    vi: hướng sáng
+    home: S20
+    source: GDPT 2018
+  - en: gravitropism
+    vi: hướng trọng lực
+    home: S20
+    source: university textbooks
+    note: hướng đất is also in use
+  - en: nastic movement
+    vi: ứng động
+    home: S20
+    source: university textbooks
+  - en: meristem
+    vi: mô phân sinh
+    home: P1
+    source: GDPT 2018
+  - en: primary growth
+    vi: sinh trưởng sơ cấp
+    home: S20
+    source: GDPT 2018
+  - en: secondary growth
+    vi: sinh trưởng thứ cấp
+    home: S20
+    source: GDPT 2018
+  - en: photoperiodism
+    vi: quang chu kì
+    home: P2
+    source: university textbooks
+    note: also written quang chu kỳ
+  - en: vernalisation
+    vi: xuân hoá
+    home: P5
+    source: university textbooks
+  - en: double fertilisation
+    vi: thụ tinh kép
+    home: P1
+    source: university textbooks
+  - en: endosperm
+    vi: nội nhũ
+    home: S20
+    source: university textbooks
+  - en: photorespiration
+    vi: hô hấp sáng
+    home: P2
+    source: university textbooks
+    note: quang hô hấp is also in use
+  - en: C4 photosynthesis
+    vi: quang hợp ở thực vật C4
+    home: P2
+    source: university textbooks
+  - en: phytochrome
+    vi: phytochrome
+    home: P2
+    source: university textbooks
+    note: Older books write phitôcrôm.
+    kept: true
+  - en: alternation of generations
+    vi: xen kẽ thế hệ
+    home: P1
+    source: university textbooks
+    note: luân phiên thế hệ is also in use
+  - en: hypha
+    vi: sợi nấm
+    home: P4
+    source: university textbooks
+  - en: lichen
+    vi: địa y
+    home: P4
+    source: university textbooks
+  - en: hybrid vigour
+    vi: ưu thế lai
+    home: P7
+    source: university textbooks
+  - en: cytoplasmic male sterility
+    vi: bất dục đực tế bào chất
+    home: P7
+    source: university textbooks
+  - en: spore
+    vi: bào tử
+    home: S13
+    source: GDPT 2018
+  - en: gymnosperm
+    vi: thực vật hạt trần
+    home: S10
+    source: university textbooks
+    note: ngành Hạt trần as a group
+  - en: flowering plant
+    vi: thực vật hạt kín
+    home: S10
+    source: university textbooks
+    note: ngành Hạt kín as a group; thực vật có hoa is also in use
+  - en: fern
+    vi: dương xỉ
+    home: S10
+    source: GDPT 2018
+  - en: moss
+    vi: rêu
+    home: S10
+    source: GDPT 2018
+  - en: alga
+    vi: tảo
+    home: S10
+    source: GDPT 2018
+  # Animals, S21, A1 to A18 and N1 to N13
+  - en: homeostasis
+    vi: cân bằng nội môi
+    home: A2
+    source: GDPT 2018
+  - en: internal environment
+    vi: môi trường trong cơ thể
+    home: S21
+    source: university textbooks
+    note: nội môi is also in use
+  - en: negative feedback
+    vi: điều hoà ngược âm tính
+    home: A2
+    source: university textbooks
+    note: liên hệ ngược âm tính and phản hồi âm tính are also in use
+  - en: hormone
+    vi: hormone
+    home: A7
+    source: GDPT 2018
+    note: Older books write hoocmôn.
+  - en: endocrine gland
+    vi: tuyến nội tiết
+    home: S11
+    source: GDPT 2018
+  - en: insulin
+    vi: insulin
+    home: S21
+    source: university textbooks
+  - en: glucagon
+    vi: glucagon
+    home: S21
+    source: university textbooks
+  - en: thyroid gland
+    vi: tuyến giáp
+    home: S21
+    source: university textbooks
+  - en: adrenal gland
+    vi: tuyến trên thận
+    home: S21
+    source: university textbooks
+    note: tuyến thượng thận is also in use
+  - en: pituitary gland
+    vi: tuyến yên
+    home: S21
+    source: university textbooks
+  - en: hypothalamus
+    vi: vùng dưới đồi
+    home: S21
+    source: university textbooks
+  - en: gas exchange
+    vi: trao đổi khí
+    home: S21
+    source: GDPT 2018
+  - en: gill
+    vi: mang
+    home: S21
+    source: GDPT 2018
+  - en: alveolus
+    vi: phế nang
+    home: S21
+    source: university textbooks
+  - en: blood circulation
+    vi: tuần hoàn máu
+    home: S21
+    source: university textbooks
+  - en: closed circulatory system
+    vi: hệ tuần hoàn kín
+    home: S21
+    source: university textbooks
+  - en: open circulatory system
+    vi: hệ tuần hoàn hở
+    home: S21
+    source: university textbooks
+  - en: artery
+    vi: động mạch
+    home: S21
+    source: university textbooks
+  - en: vein
+    vi: tĩnh mạch
+    home: S21
+    source: university textbooks
+  - en: capillary
+    vi: mao mạch
+    home: S21
+    source: university textbooks
+  - en: blood pressure
+    vi: huyết áp
+    home: S21
+    source: GDPT 2018
+  - en: heart rate
+    vi: nhịp tim
+    home: S21
+    source: GDPT 2018
+    note: tần số tim is the term of physiology texts
+  - en: red blood cell
+    vi: hồng cầu
+    home: S21
+    source: GDPT 2018
+  - en: white blood cell
+    vi: bạch cầu
+    home: S21
+    source: GDPT 2018
+  - en: platelet
+    vi: tiểu cầu
+    home: S21
+    source: GDPT 2018
+  - en: plasma
+    vi: huyết tương
+    home: S21
+    source: GDPT 2018
+  - en: kidney
+    vi: thận
+    home: S21
+    source: GDPT 2018
+  - en: nephron
+    vi: nephron
+    home: A8
+    source: university textbooks
+    note: đơn vị thận is also in use; older books write nêphron.
+  - en: liver
+    vi: gan
+    home: S21
+    source: university textbooks
+  - en: pancreas
+    vi: tuyến tuỵ
+    home: S21
+    source: university textbooks
+    note: also written tuyến tụy
+  - en: small intestine
+    vi: ruột non
+    home: S21
+    source: university textbooks
+  - en: large intestine
+    vi: ruột già
+    home: S21
+    source: university textbooks
+  - en: nerve impulse
+    vi: xung thần kinh
+    home: S21
+    source: university textbooks
+  - en: neuron
+    vi: neuron
+    home: N1
+    source: university textbooks
+    note: tế bào thần kinh is also in use; older books write nơron.
+  - en: glial cell
+    vi: tế bào thần kinh đệm
+    home: N1
+    source: university textbooks
+  - en: synapse
+    vi: synapse
+    home: S21
+    source: GDPT 2018
+    note: Older books write xinap.
+  - en: neurotransmitter
+    vi: chất trung gian hoá học
+    home: S21
+    source: university textbooks
+    note: chất dẫn truyền thần kinh is also in use
+  - en: resting potential
+    vi: điện thế nghỉ
+    home: N1
+    source: university textbooks
+  - en: action potential
+    vi: điện thế hoạt động
+    home: N1
+    source: university textbooks
+  - en: myelin
+    vi: myelin
+    home: N4
+    source: university textbooks
+    note: bao myelin is the sheath; older books write miêlin.
+  - en: reflex
+    vi: phản xạ
+    home: S21
+    source: GDPT 2018
+  - en: unconditioned reflex
+    vi: phản xạ không điều kiện
+    home: S21
+    source: GDPT 2018
+  - en: conditioned reflex
+    vi: phản xạ có điều kiện
+    home: S21
+    source: GDPT 2018
+  - en: reflex arc
+    vi: cung phản xạ
+    home: S21
+    source: GDPT 2018
+  - en: spinal cord
+    vi: tuỷ sống
+    home: S21
+    source: GDPT 2018
+    note: also written tủy sống
+  - en: sensory receptor
+    vi: thụ thể cảm giác
+    home: S21
+    source: GDPT 2018
+  - en: retina
+    vi: võng mạc
+    home: N3
+    source: university textbooks
+  - en: muscle contraction
+    vi: sự co cơ
+    home: S21
+    source: GDPT 2018
+  - en: sarcomere
+    vi: sarcomere
+    home: A14
+    source: university textbooks
+    note: đơn vị co cơ is the plain description; older books write xarcôme.
+    kept: true
+  - en: gamete
+    vi: giao tử
+    home: S21
+    source: GDPT 2018
+  - en: fertilisation
+    vi: thụ tinh
+    home: S21
+    source: GDPT 2018
+  - en: zygote
+    vi: hợp tử
+    home: S21
+    source: GDPT 2018
+  - en: sperm
+    vi: tinh trùng
+    home: S21
+    source: GDPT 2018
+  - en: egg cell
+    vi: trứng
+    home: S21
+    source: GDPT 2018
+    note: noãn is also in use for the human egg cell
+  - en: ovary
+    vi: buồng trứng
+    home: S21
+    source: university textbooks
+  - en: testis
+    vi: tinh hoàn
+    home: S21
+    source: university textbooks
+  - en: spermatogenesis
+    vi: sinh tinh
+    home: S21
+    source: university textbooks
+  - en: oogenesis
+    vi: sinh trứng
+    home: S21
+    source: university textbooks
+  - en: embryo
+    vi: phôi
+    home: S21
+    source: GDPT 2018
+  - en: fetus
+    vi: thai nhi
+    home: S21
+    source: university textbooks
+  - en: placenta
+    vi: nhau thai
+    home: D4
+    source: university textbooks
+  - en: gastrulation
+    vi: sự phôi vị hoá
+    home: D1
+    source: university textbooks
+  - en: ageing
+    vi: lão hoá
+    home: D5
+    source: university textbooks
+    note: già hoá is also in use, and già is the stage of life
+  - en: regeneration
+    vi: tái sinh
+    home: D8
+    source: university textbooks
+  - en: innate behaviour
+    vi: tập tính bẩm sinh
+    home: S21
+    source: GDPT 2018
+  - en: learned behaviour
+    vi: tập tính học được
+    home: S21
+    source: GDPT 2018
+  - en: animal behaviour
+    vi: tập tính
+    home: N2
+    source: GDPT 2018
+  - en: imprinting
+    vi: in vết
+    home: N2
+    source: university textbooks
+  - en: habituation
+    vi: quen nhờn
+    home: S21
+    source: university textbooks
+  - en: classical conditioning
+    vi: điều kiện hoá đáp ứng
+    home: S21
+    source: university textbooks
+  - en: operant conditioning
+    vi: điều kiện hoá hành động
+    home: S21
+    source: university textbooks
+  - en: insight learning
+    vi: học khôn
+    home: S21
+    source: university textbooks
+  - en: social learning
+    vi: học xã hội
+    home: S21
+    source: university textbooks
+  - en: pheromone
+    vi: pheromone
+    home: S21
+    source: GDPT 2018
+    note: Older books write pheromon.
+  - en: vertebrate
+    vi: động vật có xương sống
+    home: A4
+    source: GDPT 2018
+  - en: invertebrate
+    vi: động vật không xương sống
+    home: S10
+    source: GDPT 2018
+  - en: exoskeleton
+    vi: bộ xương ngoài
+    home: A5
+    source: university textbooks
+  - en: moulting
+    vi: lột xác
+    home: A5
+    source: university textbooks
+  - en: epithelial tissue
+    vi: biểu mô
+    home: A6
+    source: university textbooks
+    note: mô biểu bì is the word of older school books
+  - en: connective tissue
+    vi: mô liên kết
+    home: A6
+    source: university textbooks
+  - en: muscle tissue
+    vi: mô cơ
+    home: A6
+    source: university textbooks
+  - en: nervous tissue
+    vi: mô thần kinh
+    home: A6
+    source: university textbooks
+  - en: basal metabolic rate
+    vi: tốc độ chuyển hoá cơ bản
+    home: A3
+    source: university textbooks
+    note: chuyển hoá cơ bản is also in use
+  - en: electrocardiogram
+    vi: điện tâm đồ
+    home: A8
+    source: university textbooks
+  - en: circadian rhythm
+    vi: nhịp sinh học ngày đêm
+    home: A13
+    source: university textbooks
+  - en: diapause
+    vi: đình dục
+    home: A11
+    source: university textbooks
+  - en: type specimen
+    vi: mẫu chuẩn
+    home: A18
+    source: university textbooks
+    note: mẫu type is also in use
+  - en: mammal
+    vi: động vật có vú
+    home: S10
+    source: university textbooks
+    note: lớp Thú as a group; thú alone is also in use
+  - en: bird
+    vi: chim
+    home: S10
+    source: GDPT 2018
+    note: lớp Chim as a group
+  - en: reptile
+    vi: bò sát
+    home: S10
+    source: GDPT 2018
+    note: lớp Bò sát as a group
+  - en: amphibian
+    vi: lưỡng cư
+    home: S10
+    source: GDPT 2018
+    note: lớp Lưỡng cư as a group
+  - en: fish
+    vi: cá
+    home: S10
+    source: GDPT 2018
+  - en: insect
+    vi: côn trùng
+    home: S10
+    source: GDPT 2018
+    note: lớp Côn trùng as a group; sâu bọ is the word of older school books
+  - en: arthropod
+    vi: chân khớp
+    home: S10
+    source: GDPT 2018
+    note: ngành Chân khớp as a phylum
+  - en: mollusc
+    vi: thân mềm
+    home: S10
+    source: GDPT 2018
+    note: ngành Thân mềm as a phylum
+  - en: annelid
+    vi: giun đốt
+    home: S10
+    source: university textbooks
+    note: ngành Giun đốt as a phylum
+  - en: nematode
+    vi: giun tròn
+    home: S10
+    source: university textbooks
+    note: ngành Giun tròn as a phylum
+  - en: flatworm
+    vi: giun dẹp
+    home: S10
+    source: university textbooks
+    note: ngành Giun dẹp as a phylum
+  - en: cnidarian
+    vi: ruột khoang
+    home: S10
+    source: GDPT 2018
+    note: ngành Ruột khoang as a phylum; thích ti bào is also in use in newer texts
+  # Evolution, S23 and E1 to E21
+  - en: common descent
+    vi: nguồn gốc chung
+    home: E1
+    source: GDPT 2018
+  - en: genetic drift
+    vi: phiêu bạt di truyền
+    home: E2
+    source: university textbooks
+    note: biến động di truyền is also in use
+  - en: gene flow
+    vi: dòng gene
+    home: E7
+    source: university textbooks
+    note: di nhập gene is also in use
+  - en: gene pool
+    vi: vốn gene
+    home: S23
+    source: university textbooks
+  - en: allele frequency
+    vi: tần số allele
+    home: S23
+    source: university textbooks
+  - en: genotype frequency
+    vi: tần số kiểu gene
+    home: S23
+    source: university textbooks
+  - en: Hardy-Weinberg principle
+    vi: định luật Hardy-Weinberg
+    home: E2
+    source: university textbooks
+  - en: random mating
+    vi: ngẫu phối
+    home: S23
+    source: GDPT 2018
+    note: giao phối ngẫu nhiên is also in use
+  - en: inbreeding
+    vi: giao phối gần
+    home: S23
+    source: GDPT 2018
+    note: giao phối cận huyết is also in use
+  - en: microevolution
+    vi: tiến hoá nhỏ
+    home: S23
+    source: GDPT 2018
+  - en: macroevolution
+    vi: tiến hoá lớn
+    home: S23
+    source: GDPT 2018
+  - en: speciation
+    vi: hình thành loài
+    home: S23
+    source: GDPT 2018
+    note: sự hình thành loài mới in full
+  - en: biological species
+    vi: loài sinh học
+    home: S23
+    source: GDPT 2018
+  - en: reproductive barrier
+    vi: cơ chế cách li sinh sản
+    home: E7
+    source: university textbooks
+    note: cách li sinh sản is the state; also written cách ly
+  - en: homologous organ
+    vi: cơ quan tương đồng
+    home: A6
+    source: university textbooks
+  - en: analogous organ
+    vi: cơ quan tương tự
+    home: S23
+    source: university textbooks
+  - en: vestigial organ
+    vi: cơ quan thoái hoá
+    home: S23
+    source: university textbooks
+  - en: phylogenetic tree
+    vi: cây phát sinh chủng loại
+    home: E3
+    source: university textbooks
+  - en: sexual selection
+    vi: chọn lọc giới tính
+    home: E1
+    source: university textbooks
+  - en: neutral theory of molecular evolution
+    vi: thuyết tiến hoá trung tính
+    home: E6
+    source: university textbooks
+  - en: linkage disequilibrium
+    vi: mất cân bằng liên kết
+    home: E2
+    source: university textbooks
+  - en: molecular clock
+    vi: đồng hồ phân tử
+    home: E3
+    source: university textbooks
+  - en: gene duplication
+    vi: lặp gene
+    home: E6
+    source: university textbooks
+  - en: mass extinction
+    vi: tuyệt chủng hàng loạt
+    home: E18
+    source: university textbooks
+  - en: geological time scale
+    vi: thang thời gian địa chất
+    home: E4
+    source: university textbooks
+    note: niên đại địa chất is also in use
+  - en: dinosaur
+    vi: khủng long
+    home: E21
+    source: university textbooks
+  - en: hominin
+    vi: tông Người
+    home: E5
+    source: university textbooks
+    note: hominin is also in use
+  - en: primate
+    vi: linh trưởng
+    home: E5
+    source: GDPT 2018
+    note: bộ Linh trưởng as an order
+  - en: coevolution
+    vi: đồng tiến hoá
+    home: L20
+    source: university textbooks
+  # Ecology, S24 and L1 to L20
+  - en: ecological niche
+    vi: ổ sinh thái
+    home: L1
+    source: GDPT 2018
+  - en: population size
+    vi: kích thước quần thể
+    home: S24
+    source: GDPT 2018
+  - en: population density
+    vi: mật độ cá thể
+    home: S24
+    source: GDPT 2018
+    note: mật độ quần thể is also in use
+  - en: age structure
+    vi: nhóm tuổi
+    home: S24
+    source: GDPT 2018
+    note: cấu trúc tuổi is also in use
+  - en: sex ratio
+    vi: tỉ lệ giới tính
+    home: S24
+    source: GDPT 2018
+    note: also written tỷ lệ giới tính
+  - en: birth rate
+    vi: mức sinh sản
+    home: S24
+    source: university textbooks
+  - en: death rate
+    vi: mức tử vong
+    home: S24
+    source: university textbooks
+  - en: carrying capacity
+    vi: sức chứa của môi trường
+    home: S14
+    source: university textbooks
+  - en: exponential growth
+    vi: tăng trưởng theo tiềm năng sinh học
+    home: L2
+    source: GDPT 2018
+    note: the J curve; tăng trưởng theo hàm mũ is also in use
+  - en: logistic growth
+    vi: tăng trưởng trong môi trường có giới hạn
+    home: L2
+    source: university textbooks
+    note: the S curve; tăng trưởng logistic is also in use
+  - en: competition
+    vi: cạnh tranh
+    home: S24
+    source: GDPT 2018
+  - en: mutualism
+    vi: cộng sinh
+    home: L20
+    source: GDPT 2018
+    note: hợp tác is a relation that is not needed by the two species
+  - en: commensalism
+    vi: hội sinh
+    home: S24
+    source: GDPT 2018
+  - en: parasitism
+    vi: kí sinh
+    home: S24
+    source: GDPT 2018
+    note: also written ký sinh
+  - en: predation
+    vi: vật ăn thịt - con mồi
+    home: S24
+    source: university textbooks
+    note: the relation as the 2018 programme names it
+  - en: amensalism
+    vi: ức chế - cảm nhiễm
+    home: S24
+    source: university textbooks
+    note: the programme writes ức chế alone
+  - en: dominant species
+    vi: loài ưu thế
+    home: S24
+    source: GDPT 2018
+  - en: keystone species
+    vi: loài chủ chốt
+    home: L1
+    source: GDPT 2018
+  - en: invasive alien species
+    vi: loài ngoại lai xâm hại
+    home: S24
+    source: university textbooks
+  - en: trophic level
+    vi: bậc dinh dưỡng
+    home: L1
+    source: GDPT 2018
+  - en: energy flow
+    vi: dòng năng lượng
+    home: L1
+    source: GDPT 2018
+  - en: ecological efficiency
+    vi: hiệu suất sinh thái
+    home: S24
+    source: GDPT 2018
+  - en: ecological pyramid
+    vi: tháp sinh thái
+    home: S24
+    source: GDPT 2018
+  - en: biomass
+    vi: sinh khối
+    home: S24
+    source: university textbooks
+  - en: biogeochemical cycle
+    vi: chu trình sinh - địa - hoá
+    home: S24
+    source: GDPT 2018
+  - en: carbon cycle
+    vi: chu trình carbon
+    home: S24
+    source: GDPT 2018
+  - en: nitrogen cycle
+    vi: chu trình nitrogen
+    home: L6
+    source: university textbooks
+  - en: water cycle
+    vi: chu trình nước
+    home: S24
+    source: GDPT 2018
+  - en: succession
+    vi: diễn thế sinh thái
+    home: L1
+    source: GDPT 2018
+  - en: primary succession
+    vi: diễn thế nguyên sinh
+    home: S24
+    source: university textbooks
+  - en: secondary succession
+    vi: diễn thế thứ sinh
+    home: S24
+    source: university textbooks
+  - en: disturbance
+    vi: sự xáo trộn
+    home: L1
+    source: university textbooks
+  - en: biome
+    vi: khu sinh học
+    home: L1
+    source: GDPT 2018
+    note: biome is also in use
+  - en: global warming
+    vi: sự ấm lên toàn cầu
+    home: S24
+    source: GDPT 2018
+    note: nóng lên toàn cầu is also in use
+  - en: greenhouse effect
+    vi: hiệu ứng nhà kính
+    home: S24
+    source: GDPT 2018
+  - en: climate change
+    vi: biến đổi khí hậu
+    home: S24
+    source: GDPT 2018
+  - en: eutrophication
+    vi: phú dưỡng
+    home: S24
+    source: university textbooks
+    note: phì dưỡng is also in use
+  - en: desertification
+    vi: sa mạc hoá
+    home: S24
+    source: GDPT 2018
+  - en: sustainable development
+    vi: phát triển bền vững
+    home: S24
+    source: GDPT 2018
+  - en: conservation biology
+    vi: sinh học bảo tồn
+    home: L3
+    source: university textbooks
+  - en: ecological restoration
+    vi: phục hồi sinh thái
+    home: L19
+    source: university textbooks
+    note: sinh thái học phục hồi is restoration ecology
+  - en: protected area
+    vi: khu bảo tồn
+    home: L3
+    source: university textbooks
+    note: khu bảo tồn thiên nhiên is a nature reserve
+  - en: habitat fragmentation
+    vi: phân mảnh sinh cảnh
+    home: L3
+    source: university textbooks
+    note: phân mảnh nơi ở is also in use
+  - en: phytoplankton
+    vi: thực vật phù du
+    home: L4
+    source: university textbooks
+    note: thực vật nổi is also in use
+  - en: zooplankton
+    vi: động vật phù du
+    home: L4
+    source: university textbooks
+    note: động vật nổi is also in use
+  - en: coral bleaching
+    vi: tẩy trắng san hô
+    home: L17
+    source: university textbooks
+  - en: mangrove
+    vi: rừng ngập mặn
+    home: L4
+    source: university textbooks
+    note: the forest; cây ngập mặn is the tree
+  - en: decomposition
+    vi: phân huỷ
+    home: L6
+    source: GDPT 2018
+    note: also written phân hủy
+  - en: quadrat
+    vi: ô vuông
+    home: S14
+    source: university textbooks
+    note: ô tiêu chuẩn and ô mẫu are also in use
+  - en: mark and recapture
+    vi: đánh dấu và bắt lại
+    home: L5
+    source: university textbooks
+    note: bắt - đánh dấu - thả - bắt lại is also in use
+  - en: diversity index
+    vi: chỉ số đa dạng
+    home: L2
+    source: GDPT 2018
+  # Methods and health, S25, F1 to F20 and H1 to H22
+  - en: hypothesis
+    vi: giả thuyết
+    home: S25
+    source: GDPT 2018
+  - en: experiment
+    vi: thí nghiệm
+    home: S25
+    source: GDPT 2018
+    note: thực nghiệm for the method
+  - en: control group
+    vi: nhóm đối chứng
+    home: F4
+    source: university textbooks
+  - en: sample size
+    vi: cỡ mẫu
+    home: S25
+    source: university textbooks
+    note: kích thước mẫu is also in use
+  - en: random assignment
+    vi: phân bổ ngẫu nhiên
+    home: F4
+    source: university textbooks
+  - en: blinding
+    vi: làm mù
+    home: F4
+    source: university textbooks
+    note: in a trial; thử nghiệm mù đôi is a double-blind trial
+  - en: confidence interval
+    vi: khoảng tin cậy
+    home: F4
+    source: university textbooks
+  - en: standard error
+    vi: sai số chuẩn
+    home: F4
+    source: university textbooks
+  - en: p-value
+    vi: giá trị p
+    home: F4
+    source: university textbooks
+    note: trị số p is also in use
+  - en: statistical power
+    vi: lực thống kê
+    home: F4
+    source: university textbooks
+    note: lực mẫu and công suất thống kê are also in use
+  - en: false discovery rate
+    vi: tỉ lệ phát hiện sai
+    home: F14
+    source: university textbooks
+    note: also written tỷ lệ
+  - en: chi-squared test
+    vi: phép kiểm định khi bình phương
+    home: S25
+    source: university textbooks
+    note: also written χ²
+  - en: t-test
+    vi: phép kiểm định t
+    home: S25
+    source: university textbooks
+  - en: order of magnitude
+    vi: bậc độ lớn
+    home: F1
+    source: university textbooks
+  - en: centrifugation
+    vi: li tâm
+    home: F7
+    source: university textbooks
+    note: also written ly tâm
+  - en: chromatography
+    vi: sắc kí
+    home: F7
+    source: university textbooks
+    note: also written sắc ký
+  - en: molecular cloning
+    vi: tách dòng phân tử
+    home: F7
+    source: university textbooks
+    note: nhân dòng phân tử is also in use
+  - en: light microscope
+    vi: kính hiển vi quang học
+    home: S9
+    source: GDPT 2018
+  - en: electron microscope
+    vi: kính hiển vi điện tử
+    home: S17
+    source: university textbooks
+  - en: fluorescence microscopy
+    vi: hiển vi huỳnh quang
+    home: F13
+    source: university textbooks
+  - en: resolution
+    vi: độ phân giải
+    home: F13
+    source: university textbooks
+  - en: bioinformatics
+    vi: tin sinh học
+    home: F6
+    source: GDPT 2018
+  - en: bioethics
+    vi: đạo đức sinh học
+    home: F11
+    source: GDPT 2018
+  - en: biosafety
+    vi: an toàn sinh học
+    home: F11
+    source: GDPT 2018
+  - en: informed consent
+    vi: chấp thuận tham gia nghiên cứu
+    home: F11
+    source: university textbooks
+  - en: prevalence
+    vi: tỉ lệ hiện mắc
+    home: H4
+    source: university textbooks
+    note: also written tỷ lệ hiện mắc
+  - en: incidence
+    vi: tỉ lệ mới mắc
+    home: H4
+    source: university textbooks
+    note: also written tỷ lệ mới mắc
+  - en: odds ratio
+    vi: tỉ số chênh
+    home: H4
+    source: university textbooks
+    note: also written tỷ số chênh; written OR
+  - en: risk ratio
+    vi: tỉ số nguy cơ
+    home: H4
+    source: university textbooks
+    note: also written tỷ số nguy cơ; nguy cơ tương đối is the relative risk
+  - en: confounder
+    vi: yếu tố gây nhiễu
+    home: F20
+    source: university textbooks
+    note: yếu tố nhiễu is also in use
+  - en: meta-analysis
+    vi: phân tích gộp
+    home: H12
+    source: university textbooks
+  - en: atherosclerosis
+    vi: xơ vữa động mạch
+    home: H3
+    source: university textbooks
+  - en: thrombosis
+    vi: huyết khối
+    home: H3
+    source: university textbooks
+  - en: fibrosis
+    vi: xơ hoá
+    home: H3
+    source: university textbooks
+  - en: drug half-life
+    vi: thời gian bán thải
+    home: H2
+    source: university textbooks
+  - en: volume of distribution
+    vi: thể tích phân bố
+    home: H2
+    source: university textbooks
+  - en: drug clearance
+    vi: độ thanh thải
+    home: H2
+    source: university textbooks
+  - en: vitamin
+    vi: vitamin
+    home: S16
+    source: university textbooks
+  - en: diabetes
+    vi: đái tháo đường
+    home: H22
+    source: Ministry of Health
+    note: tiểu đường is the everyday word
+  - en: high blood pressure
+    vi: tăng huyết áp
+    home: H4
+    source: Ministry of Health
+    note: cao huyết áp is the everyday word
+  - en: stroke
+    vi: đột quỵ
+    home: H4
+    source: GDPT 2018
+    note: tai biến mạch máu não is also in use
+  - en: tuberculosis
+    vi: bệnh lao
+    home: B6
+    source: GDPT 2018
+  - en: malaria
+    vi: bệnh sốt rét
+    home: A16
+    source: Ministry of Health
+  - en: dengue
+    vi: sốt xuất huyết Dengue
+    home: A16
+    source: Ministry of Health
+    note: written as in the documents of the Ministry of Health
+  - en: measles
+    vi: bệnh sởi
+    home: S22
+    source: GDPT 2018
+  - en: influenza
+    vi: bệnh cúm
+    home: S22
+    source: GDPT 2018
+  - en: rabies
+    vi: bệnh dại
+    home: S22
+    source: Ministry of Health
+  - en: oncogene
+    vi: gene sinh ung
+    home: H8
+    source: university textbooks
+    note: gene gây ung thư is also in use
+  - en: tumour suppressor gene
+    vi: gene ức chế khối u
+    home: H8
+    source: university textbooks
+    note: gene áp chế khối u is also in use
+  - en: benign tumour
+    vi: khối u lành tính
+    home: S19
+    source: university textbooks
+  - en: malignant tumour
+    vi: khối u ác tính
+    home: S19
+    source: university textbooks
+  - en: metastasis
+    vi: di căn
+    home: S19
+    source: university textbooks

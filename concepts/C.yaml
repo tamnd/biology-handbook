@@ -1,0 +1,465 @@
+# The concept registry of shelf C, Cells (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# The folder is made from the title of the chapter in the plan. A volume that picks a shorter folder name changes the home too.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# C1 Cell Biology
+- id: cell-theory
+  term:
+    en: cell theory
+    vi: học thuyết tế bào
+  home: C1/01-see-a-cell
+  prerequisites: []
+- id: cell
+  term:
+    en: cell
+    vi: tế bào
+  home: C1/01-see-a-cell
+  prerequisites: [cell-theory]
+  first_met: S9
+- id: cell-size
+  term:
+    en: cell size
+  home: C1/02-why-cells-are-small
+  prerequisites: [cell]
+- id: surface-to-volume-ratio
+  term:
+    en: surface-to-volume ratio
+    vi: tỉ lệ diện tích bề mặt trên thể tích
+  home: C1/02-why-cells-are-small
+  prerequisites: [cell-size]
+  first_met: S9
+- id: diffusion-time
+  term:
+    en: diffusion time
+  home: C1/02-why-cells-are-small
+  prerequisites: [cell-size]
+- id: random-walk
+  term:
+    en: random walk
+  home: C1/02-why-cells-are-small
+  prerequisites: [diffusion-time]
+- id: osmosis
+  term:
+    en: osmosis
+    vi: thẩm thấu
+  home: C1/06-in-and-out
+  prerequisites: [diffusion]
+  first_met: S9
+- id: mitosis
+  term:
+    en: mitosis
+    vi: nguyên phân
+  forms:
+    en: [mitoses]
+  home: C1/13-one-cell-becomes-two
+  prerequisites: [cell]
+  first_met: S17
+- id: meiosis
+  term:
+    en: meiosis
+    vi: giảm phân
+  forms:
+    en: [meioses]
+  home: C1/14-halving-the-set
+  prerequisites: [mitosis]
+  first_met: S18
+
+# C2 Molecular Biology of the Cell
+- id: nuclear-import
+  term:
+    en: nuclear import
+  home: C2/04-the-gate-of-the-nucleus
+  prerequisites: []
+- id: ran-gradient
+  term:
+    en: Ran gradient
+  home: C2/04-the-gate-of-the-nucleus
+  prerequisites: [nuclear-import]
+- id: signal-sequence
+  term:
+    en: signal sequence
+  home: C2/05-an-address-in-every-protein
+  prerequisites: []
+- id: protein-sorting
+  term:
+    en: protein sorting
+  home: C2/05-an-address-in-every-protein
+  prerequisites: [signal-sequence]
+
+# C3 Cytoskeleton and Cell Mechanics
+- id: treadmilling
+  term:
+    en: treadmilling
+  home: C3/02-growing-actin
+  prerequisites: []
+- id: dynamic-instability
+  term:
+    en: dynamic instability
+  forms:
+    en: [dynamic instabilities]
+  home: C3/04-microtubules-on-the-edge
+  prerequisites: []
+- id: motor-protein
+  term:
+    en: motor protein
+    vi: protein động cơ
+  home: C3/06-myosins
+  prerequisites: []
+- id: kinesin
+  term:
+    en: kinesin
+  home: C3/07-kinesin-and-dynein
+  prerequisites: [motor-protein]
+- id: dynein
+  term:
+    en: dynein
+  home: C3/07-kinesin-and-dynein
+  prerequisites: [motor-protein]
+- id: cell-cortex
+  term:
+    en: cell cortex
+  forms:
+    en: [cell cortices]
+  home: C3/10-cortex-and-tension
+  prerequisites: []
+- id: bleb
+  term:
+    en: bleb
+  home: C3/10-cortex-and-tension
+  prerequisites: [cell-cortex]
+- id: cell-crawling
+  term:
+    en: cell crawling
+  home: C3/11-the-crawling-machine
+  prerequisites: [treadmilling, cell-cortex]
+
+# C4 Cell Signalling
+- id: g-protein-coupled-receptor
+  term:
+    en: G protein-coupled receptor
+  forms:
+    en: [GPCR]
+  home: C4/02-seven-helices
+  prerequisites: []
+- id: receptor-tyrosine-kinase
+  term:
+    en: receptor tyrosine kinase
+  home: C4/04-receptor-kinases
+  prerequisites: []
+- id: map-kinase-cascade
+  term:
+    en: MAP kinase cascade
+  home: C4/04-receptor-kinases
+  prerequisites: [receptor-tyrosine-kinase]
+- id: mtorc1
+  term:
+    en: mTORC1
+  home: C4/05-sensing-food
+  prerequisites: []
+- id: wnt-signalling
+  term:
+    en: Wnt signalling
+  home: C4/07-messages-of-neighbours
+  prerequisites: []
+- id: notch-signalling
+  term:
+    en: Notch signalling
+  home: C4/07-messages-of-neighbours
+  prerequisites: []
+- id: hedgehog-signalling
+  term:
+    en: Hedgehog signalling
+  home: C4/07-messages-of-neighbours
+  prerequisites: []
+- id: hippo-signalling
+  term:
+    en: Hippo signalling
+  home: C4/07-messages-of-neighbours
+  prerequisites: []
+- id: hypoxia-inducible-factor
+  term:
+    en: hypoxia-inducible factor
+  forms:
+    en: [HIF]
+  home: C4/08-breathing-cells
+  prerequisites: []
+
+# C5 Cell Cycle, Division and Death
+- id: cyclin
+  term:
+    en: cyclin
+  home: C5/02-the-engine
+  prerequisites: []
+- id: cyclin-dependent-kinase
+  term:
+    en: cyclin-dependent kinase
+  forms:
+    en: [CDK]
+  home: C5/02-the-engine
+  prerequisites: [cyclin]
+- id: cell-size-control
+  term:
+    en: cell size control
+  home: C5/04-the-right-size
+  prerequisites: [cyclin-dependent-kinase, cell-size]
+- id: mitotic-switch
+  term:
+    en: mitotic switch
+  home: C5/06-a-switch-and-a-wave
+  prerequisites: [cyclin-dependent-kinase]
+- id: spindle-checkpoint
+  term:
+    en: spindle checkpoint
+  home: C5/08-the-checkpoint
+  prerequisites: [mitotic-switch]
+- id: apoptosis
+  term:
+    en: apoptosis
+    vi: apoptosis
+  forms:
+    en: [apoptoses]
+  home: C5/11-quiet-self-destruction
+  prerequisites: []
+
+# C6 Organelles and Membrane Traffic
+- id: vesicle-coat
+  term:
+    en: vesicle coat
+  home: C6/06-bending-a-membrane
+  prerequisites: []
+- id: rab-gtpase
+  term:
+    en: Rab GTPase
+  home: C6/07-the-right-door
+  prerequisites: [vesicle-coat]
+- id: snare-protein
+  term:
+    en: SNARE protein
+  forms:
+    en: [SNARE]
+  home: C6/07-the-right-door
+  prerequisites: [vesicle-coat]
+- id: lysosome
+  term:
+    en: lysosome
+    vi: lysosome
+  home: C6/10-the-lysosome
+  prerequisites: []
+- id: lysosomal-storage-disease
+  term:
+    en: lysosomal storage disease
+  home: C6/10-the-lysosome
+  prerequisites: [lysosome]
+- id: nuclear-pore-complex
+  term:
+    en: nuclear pore complex
+  forms:
+    en: [nuclear pore complexes]
+  home: C6/12-the-nuclear-pore
+  prerequisites: [nuclear-import]
+
+# C7 Protein Quality Control and Autophagy
+- id: unfolded-protein-response
+  term:
+    en: unfolded protein response
+  home: C7/03-alarm
+  prerequisites: []
+- id: integrated-stress-response
+  term:
+    en: integrated stress response
+  home: C7/03-alarm
+  prerequisites: [unfolded-protein-response]
+- id: ubiquitin
+  term:
+    en: ubiquitin
+  home: C7/05-the-ubiquitin-code
+  prerequisites: []
+- id: proteasome
+  term:
+    en: proteasome
+  home: C7/06-the-proteasome
+  prerequisites: [ubiquitin]
+- id: autophagy
+  term:
+    en: autophagy
+    vi: tự thực bào
+  home: C7/07-autophagy
+  prerequisites: [lysosome]
+- id: mitophagy
+  term:
+    en: mitophagy
+  home: C7/08-choosing-what-to-eat
+  prerequisites: [autophagy]
+
+# C8 Mitochondria and Organelle Contacts
+- id: mitochondrial-fission
+  term:
+    en: mitochondrial fission
+  home: C8/01-a-moving-network
+  prerequisites: []
+- id: mitochondrial-fusion
+  term:
+    en: mitochondrial fusion
+  home: C8/01-a-moving-network
+  prerequisites: []
+- id: heteroplasmy
+  term:
+    en: heteroplasmy
+  forms:
+    en: [heteroplasmies]
+  home: C8/04-many-genomes-in-one-cell
+  prerequisites: []
+- id: membrane-contact-site
+  term:
+    en: membrane contact site
+  home: C8/08-touch-points
+  prerequisites: []
+- id: lipid-transfer-bridge
+  term:
+    en: lipid transfer bridge
+  home: C8/09-bridges-for-fat
+  prerequisites: [membrane-contact-site]
+
+# C9 Mechanobiology and Cell Migration
+- id: substrate-stiffness
+  term:
+    en: substrate stiffness
+  home: C9/03-does-stiffness-decide-fate
+  prerequisites: []
+- id: mechanosensing
+  term:
+    en: mechanosensing
+  home: C9/04-channels-that-feel
+  prerequisites: []
+- id: yap
+  term:
+    en: YAP
+  home: C9/05-from-surface-to-gene
+  prerequisites: [mechanosensing]
+- id: chemotaxis
+  term:
+    en: chemotaxis
+  forms:
+    en: [chemotaxes]
+  home: C9/07-finding-the-way
+  prerequisites: [cell-crawling]
+- id: durotaxis
+  term:
+    en: durotaxis
+  forms:
+    en: [durotaxes]
+  home: C9/08-following-the-ground
+  prerequisites: [substrate-stiffness, cell-crawling]
+
+# C10 Chromosome Segregation and Genome Stability
+- id: centromere
+  term:
+    en: centromere
+    vi: tâm động
+  home: C10/02-the-place-that-holds
+  prerequisites: []
+- id: kinetochore
+  term:
+    en: kinetochore
+    vi: thể động
+  home: C10/03-the-machine-at-the-grip
+  prerequisites: [centromere]
+- id: chromothripsis
+  term:
+    en: chromothripsis
+  forms:
+    en: [chromothripses]
+  home: C10/08-one-disaster
+  prerequisites: []
+- id: extrachromosomal-dna
+  term:
+    en: extrachromosomal DNA
+  home: C10/09-dna-outside-the-chromosomes
+  prerequisites: []
+- id: aneuploidy
+  term:
+    en: aneuploidy
+    vi: lệch bội
+  forms:
+    en: [aneuploidies]
+  home: C10/10-living-with-a-wrong-number
+  prerequisites: [kinetochore]
+
+# C11 Senescence and the Ways Cells Die
+- id: cell-senescence
+  term:
+    en: cell senescence
+  home: C11/02-one-name-many-states
+  prerequisites: []
+- id: senolytic-drug
+  term:
+    en: senolytic drug
+  home: C11/05-clearing-cells
+  prerequisites: [cell-senescence]
+- id: necroptosis
+  term:
+    en: necroptosis
+  forms:
+    en: [necroptoses]
+  home: C11/07-built-to-burst
+  prerequisites: [apoptosis]
+- id: pyroptosis
+  term:
+    en: pyroptosis
+  forms:
+    en: [pyroptoses]
+  home: C11/07-built-to-burst
+  prerequisites: [apoptosis]
+- id: ferroptosis
+  term:
+    en: ferroptosis
+  forms:
+    en: [ferroptoses]
+  home: C11/08-rust
+  prerequisites: [apoptosis]
+
+# C12 Signalling Dynamics and Cell Decisions
+- id: channel-capacity
+  term:
+    en: channel capacity
+  forms:
+    en: [channel capacities]
+  home: C12/05-how-many-bits
+  prerequisites: []
+
+# C13 Cell Shape, Polarity and Cilia
+- id: cell-polarity
+  term:
+    en: cell polarity
+  forms:
+    en: [cell polarities]
+  home: C13/01-two-ends
+  prerequisites: []
+- id: par-protein
+  term:
+    en: PAR protein
+  home: C13/02-the-worms-first-cut
+  prerequisites: [cell-polarity]
+- id: cilium
+  term:
+    en: cilium
+    vi: lông mao
+  forms:
+    en: [cilia]
+  home: C13/05-inside-a-cilium
+  prerequisites: []
+- id: intraflagellar-transport
+  term:
+    en: intraflagellar transport
+  home: C13/06-freight-on-rails
+  prerequisites: [cilium, motor-protein]
+- id: ciliopathy
+  term:
+    en: ciliopathy
+  forms:
+    en: [ciliopathies]
+  home: C13/10-when-cilia-fail
+  prerequisites: [cilium]

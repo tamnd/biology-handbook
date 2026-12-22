@@ -1,0 +1,417 @@
+# The concept registry of shelf A, Animals and physiology (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# The folder is made from the title of the chapter in the plan. A volume that picks a shorter folder name changes the home too.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# A1 Animal Diversity
+- id: body-plan
+  term:
+    en: body plan
+  home: A1/02-how-to-read-a-body
+  prerequisites: []
+- id: body-symmetry
+  term:
+    en: body symmetry
+  forms:
+    en: [body symmetries]
+  home: A1/02-how-to-read-a-body
+  prerequisites: [body-plan]
+- id: body-cavity
+  term:
+    en: body cavity
+  forms:
+    en: [body cavities, coelom]
+  home: A1/02-how-to-read-a-body
+  prerequisites: [body-plan]
+
+# A2 Human Anatomy and Physiology
+- id: organ-system
+  term:
+    en: organ system
+    vi: hệ cơ quan
+  home: A2/01-a-map-of-the-body
+  prerequisites: []
+  first_met: S11
+- id: homeostasis
+  term:
+    en: homeostasis
+    vi: cân bằng nội môi
+  forms:
+    en: [homeostases]
+  home: A2/02-staying-within-limits
+  prerequisites: [organ-system]
+  first_met: S21
+- id: negative-feedback
+  term:
+    en: negative feedback
+    vi: điều hoà ngược âm tính
+  home: A2/02-staying-within-limits
+  prerequisites: [homeostasis]
+  first_met: S11
+
+# A3 Animal Physiology
+- id: kroghs-principle
+  term:
+    en: 'Krogh''s principle'
+  home: A3/01-the-right-animal
+  prerequisites: []
+- id: metabolic-rate
+  term:
+    en: metabolic rate
+  home: A3/02-the-price-of-staying-alive
+  prerequisites: []
+- id: metabolic-scaling
+  term:
+    en: metabolic scaling
+  home: A3/02-the-price-of-staying-alive
+  prerequisites: [metabolic-rate]
+- id: countercurrent-exchange
+  term:
+    en: countercurrent exchange
+  home: A3/06-breath-in-water
+  prerequisites: []
+
+# A4 Vertebrates
+- id: vertebrate
+  term:
+    en: vertebrate
+    vi: động vật có xương sống
+  home: A4/02-the-vertebrate-kit
+  prerequisites: [body-plan]
+- id: amniotic-egg
+  term:
+    en: amniotic egg
+  home: A4/08-the-egg-that-left
+  prerequisites: [vertebrate]
+
+# A5 Insects and Other Invertebrates
+- id: exoskeleton
+  term:
+    en: exoskeleton
+    vi: bộ xương ngoài
+  home: A5/01-life-in-armour
+  prerequisites: []
+- id: moulting
+  term:
+    en: moulting
+    vi: lột xác
+  home: A5/01-life-in-armour
+  prerequisites: [exoskeleton]
+- id: metamorphosis
+  term:
+    en: metamorphosis
+    vi: biến thái
+  forms:
+    en: [metamorphoses]
+  home: A5/08-changing-form
+  prerequisites: [moulting]
+  first_met: S6
+
+# A6 Tissues and Comparative Anatomy
+- id: histological-section
+  term:
+    en: histological section
+  home: A6/01-from-organ-to-slide
+  prerequisites: []
+- id: epithelial-tissue
+  term:
+    en: epithelial tissue
+    vi: biểu mô
+  home: A6/03-sheets-of-cells
+  prerequisites: [histological-section]
+- id: connective-tissue
+  term:
+    en: connective tissue
+    vi: mô liên kết
+  home: A6/04-stuff-between-cells
+  prerequisites: [histological-section]
+- id: muscle-tissue
+  term:
+    en: muscle tissue
+    vi: mô cơ
+  home: A6/06-three-muscles
+  prerequisites: [histological-section]
+- id: nervous-tissue
+  term:
+    en: nervous tissue
+    vi: mô thần kinh
+  home: A6/07-nerve-tissue
+  prerequisites: [histological-section]
+- id: homologous-organ
+  term:
+    en: homologous organ
+    vi: cơ quan tương đồng
+  home: A6/15-what-homology-means
+  prerequisites: []
+
+# A7 Endocrinology
+- id: hormone
+  term:
+    en: hormone
+    vi: hormone
+  home: A7/01-what-is-a-hormone
+  prerequisites: [homeostasis]
+  first_met: S11
+- id: hypothalamic-pituitary-axis
+  term:
+    en: hypothalamic-pituitary axis
+  forms:
+    en: [hypothalamic-pituitary axes]
+  home: A7/04-the-hypothalamus-and-pituitary
+  prerequisites: [hormone, negative-feedback]
+- id: pulsatile-secretion
+  term:
+    en: pulsatile secretion
+  home: A7/12-pulses-and-loops-as-mathematics
+  prerequisites: [hypothalamic-pituitary-axis]
+
+# A8 Heart, Lungs and Kidneys
+- id: pressure-volume-loop
+  term:
+    en: pressure-volume loop
+  home: A8/01-one-beat
+  prerequisites: []
+- id: electrocardiogram
+  term:
+    en: electrocardiogram
+    vi: điện tâm đồ
+  forms:
+    en: [ECG]
+  home: A8/02-the-electrical-beat
+  prerequisites: []
+- id: murrays-law
+  term:
+    en: 'Murray''s law'
+  home: A8/05-pipes-that-branch
+  prerequisites: []
+- id: ventilation-perfusion-ratio
+  term:
+    en: ventilation-perfusion ratio
+  home: A8/09-air-meets-blood
+  prerequisites: []
+- id: renal-clearance
+  term:
+    en: renal clearance
+  home: A8/12-the-filter
+  prerequisites: []
+- id: nephron
+  term:
+    en: nephron
+    vi: nephron
+  home: A8/13-the-tubule
+  prerequisites: [renal-clearance]
+  first_met: S21
+- id: acid-base-balance
+  term:
+    en: acid-base balance
+  home: A8/14-acid-and-base
+  prerequisites: [nephron, buffer-solution]
+
+# A9 Biomechanics
+- id: safety-factor
+  term:
+    en: safety factor
+  home: A9/02-bone
+  prerequisites: []
+- id: elastic-energy-storage
+  term:
+    en: elastic energy storage
+  home: A9/03-tendon-ligament-and-silk
+  prerequisites: []
+- id: gait
+  term:
+    en: gait
+  home: A9/07-walk-run-and-gallop
+  prerequisites: []
+- id: froude-number
+  term:
+    en: Froude number
+  home: A9/07-walk-run-and-gallop
+  prerequisites: [gait]
+
+# A10 Environmental and Exercise Physiology
+- id: acclimatisation
+  term:
+    en: acclimatisation
+  home: A10/01-stress-in-three-time-scales
+  prerequisites: [homeostasis]
+- id: maximal-oxygen-uptake
+  term:
+    en: maximal oxygen uptake
+  home: A10/09-the-ceiling
+  prerequisites: []
+- id: critical-power
+  term:
+    en: critical power
+  home: A10/10-fatigue
+  prerequisites: [maximal-oxygen-uptake]
+
+# A11 Entomology
+- id: tracheal-system
+  term:
+    en: tracheal system
+  home: A11/04-air-by-pipe
+  prerequisites: []
+- id: insect-hormone
+  term:
+    en: insect hormone
+  home: A11/07-hormones-and-form
+  prerequisites: [moulting]
+- id: diapause
+  term:
+    en: diapause
+    vi: đình dục
+  home: A11/08-seasons
+  prerequisites: [insect-hormone]
+
+# A12 Metabolic Physiology, Obesity and Diabetes
+- id: minimal-model-of-glucose
+  term:
+    en: minimal model of glucose
+  home: A12/03-insulin-at-work
+  prerequisites: []
+- id: energy-balance
+  term:
+    en: energy balance
+  home: A12/07-the-mathematics-of-weight
+  prerequisites: []
+- id: defended-body-weight
+  term:
+    en: defended body weight
+  home: A12/12-open-questions
+  prerequisites: [energy-balance]
+
+# A13 Circadian Clocks
+- id: circadian-rhythm
+  term:
+    en: circadian rhythm
+    vi: nhịp sinh học ngày đêm
+  home: A13/01-a-clock-inside
+  prerequisites: []
+- id: entrainment
+  term:
+    en: entrainment
+  home: A13/02-setting-the-clock
+  prerequisites: [circadian-rhythm]
+- id: phase-response-curve
+  term:
+    en: phase response curve
+  home: A13/02-setting-the-clock
+  prerequisites: [entrainment]
+- id: transcription-translation-feedback-loop
+  term:
+    en: transcription-translation feedback loop
+  home: A13/03-the-gene-loop
+  prerequisites: [circadian-rhythm]
+
+# A14 Muscle, Locomotion and Flight
+- id: sarcomere
+  term:
+    en: sarcomere
+    vi: sarcomere
+  home: A14/01-the-sarcomere
+  prerequisites: []
+- id: sliding-filament-theory
+  term:
+    en: sliding filament theory
+  forms:
+    en: [sliding filament theories]
+  home: A14/01-the-sarcomere
+  prerequisites: [sarcomere]
+- id: cross-bridge-cycle
+  term:
+    en: cross-bridge cycle
+  home: A14/02-the-cross-bridge
+  prerequisites: [sliding-filament-theory]
+- id: force-velocity-curve
+  term:
+    en: force-velocity curve
+  forms:
+    en: [Hill curve]
+  home: A14/06-hills-curve
+  prerequisites: [cross-bridge-cycle]
+- id: leading-edge-vortex
+  term:
+    en: leading edge vortex
+  forms:
+    en: [leading edge vortices]
+  home: A14/10-air-at-small-scale
+  prerequisites: []
+
+# A15 Animals at the Limits
+- id: anhydrobiosis
+  term:
+    en: anhydrobiosis
+  home: A15/02-life-without-water
+  prerequisites: []
+- id: torpor
+  term:
+    en: torpor
+  home: A15/05-winter-sleep
+  prerequisites: [metabolic-rate]
+
+# A16 Insect Societies, Vectors and Decline
+- id: insect-caste
+  term:
+    en: insect caste
+  home: A16/03-queen-or-worker
+  prerequisites: []
+- id: response-threshold
+  term:
+    en: response threshold
+  home: A16/04-work-without-a-boss
+  prerequisites: [insect-caste]
+- id: vectorial-capacity
+  term:
+    en: vectorial capacity
+  forms:
+    en: [vectorial capacities]
+  home: A16/09-vector-capacity
+  prerequisites: []
+- id: insect-decline
+  term:
+    en: insect decline
+  home: A16/11-are-insects-declining
+  prerequisites: []
+
+# A17 Heart and Vessels in Health and Disease
+- id: atherosclerotic-plaque
+  term:
+    en: atherosclerotic plaque
+  home: A17/02-how-a-plaque-grows
+  prerequisites: []
+- id: lifelong-ldl-exposure
+  term:
+    en: lifelong LDL exposure
+  home: A17/03-ldl-as-a-cause
+  prerequisites: [atherosclerotic-plaque]
+- id: re-entry
+  term:
+    en: re-entry
+  home: A17/08-rhythm-faults
+  prerequisites: [electrocardiogram]
+
+# A18 Animal Systematics and Species Discovery
+- id: type-specimen
+  term:
+    en: type specimen
+    vi: mẫu chuẩn
+  home: A18/01-what-a-name-does
+  prerequisites: []
+- id: principle-of-priority
+  term:
+    en: principle of priority
+  home: A18/01-what-a-name-does
+  prerequisites: [type-specimen]
+- id: dna-barcode
+  term:
+    en: DNA barcode
+  home: A18/05-barcodes
+  prerequisites: []
+- id: estimate-of-species-number
+  term:
+    en: estimate of species number
+  home: A18/09-how-many
+  prerequisites: []

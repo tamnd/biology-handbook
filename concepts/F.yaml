@@ -1,0 +1,579 @@
+# The concept registry of shelf F, Foundations and methods (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# The folder is made from the title of the chapter in the plan. A volume that picks a shorter folder name changes the home too.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# F1 Biology by the Numbers
+- id: ladder-of-sizes
+  term:
+    en: ladder of sizes
+  home: F1/01-the-ladder-of-sizes
+  prerequisites: []
+- id: order-of-magnitude
+  term:
+    en: order of magnitude
+    vi: bậc độ lớn
+  forms:
+    en: [orders of magnitude]
+  home: F1/02-honest-digits
+  prerequisites: []
+- id: fermi-estimate
+  term:
+    en: Fermi estimate
+  home: F1/03-the-envelope
+  prerequisites: [order-of-magnitude]
+
+# F2 Chemistry for Biology
+- id: atom
+  term:
+    en: atom
+    vi: nguyên tử
+  home: F2/01-the-elements-of-life
+  prerequisites: []
+- id: covalent-bond
+  term:
+    en: covalent bond
+    vi: liên kết cộng hoá trị
+  home: F2/03-bonds
+  prerequisites: [atom]
+- id: polar-molecule
+  term:
+    en: polar molecule
+    vi: phân tử phân cực
+  home: F2/04-shape
+  prerequisites: [covalent-bond]
+  first_met: S16
+- id: hydrogen-bond
+  term:
+    en: hydrogen bond
+    vi: liên kết hydrogen
+  home: F2/05-weak-forces
+  prerequisites: [polar-molecule]
+  first_met: S16
+- id: hydrophobic-effect
+  term:
+    en: hydrophobic effect
+  home: F2/05-weak-forces
+  prerequisites: [hydrogen-bond]
+- id: mole
+  term:
+    en: mole
+    vi: mol
+  home: F2/07-the-mole
+  prerequisites: [atom]
+- id: gibbs-free-energy
+  term:
+    en: Gibbs free energy
+    vi: năng lượng tự do Gibbs
+  forms:
+    en: [Gibbs energy]
+  home: F2/11-direction
+  prerequisites: [mole]
+- id: chemical-equilibrium
+  term:
+    en: chemical equilibrium
+    vi: cân bằng hoá học
+  forms:
+    en: [chemical equilibria]
+  home: F2/13-equilibrium
+  prerequisites: [gibbs-free-energy]
+- id: acid
+  term:
+    en: acid
+    vi: acid
+  home: F2/14-acids-and-bases
+  prerequisites: [chemical-equilibrium]
+- id: base
+  term:
+    en: base
+    vi: base
+  home: F2/14-acids-and-bases
+  prerequisites: [acid]
+- id: ph
+  term:
+    en: pH
+  home: F2/14-acids-and-bases
+  prerequisites: [acid]
+  first_met: S16
+- id: buffer-solution
+  term:
+    en: buffer solution
+    vi: dung dịch đệm
+  forms:
+    en: [buffer]
+  home: F2/15-buffers
+  prerequisites: [ph, base]
+  first_met: S16
+- id: redox-reaction
+  term:
+    en: redox reaction
+    vi: phản ứng oxi hoá - khử
+  home: F2/16-redox-and-metals
+  prerequisites: [chemical-equilibrium]
+
+# F3 Organic Chemistry for Biology
+- id: functional-group
+  term:
+    en: functional group
+    vi: nhóm chức
+  home: F3/03-functional-groups
+  prerequisites: [covalent-bond]
+- id: chirality
+  term:
+    en: chirality
+  home: F3/05-left-and-right
+  prerequisites: []
+- id: enantiomer
+  term:
+    en: enantiomer
+    vi: đồng phân đối quang
+  home: F3/05-left-and-right
+  prerequisites: [chirality]
+- id: curved-arrow
+  term:
+    en: curved arrow
+  home: F3/07-the-curved-arrow
+  prerequisites: [functional-group]
+- id: nucleophile
+  term:
+    en: nucleophile
+  home: F3/07-the-curved-arrow
+  prerequisites: [curved-arrow]
+- id: electrophile
+  term:
+    en: electrophile
+  home: F3/07-the-curved-arrow
+  prerequisites: [curved-arrow]
+
+# F4 Experiments and Statistics
+- id: control-group
+  term:
+    en: control group
+    vi: nhóm đối chứng
+  forms:
+    en: [control]
+  home: F4/02-compare
+  prerequisites: []
+  first_met: S25
+- id: random-assignment
+  term:
+    en: random assignment
+    vi: phân bổ ngẫu nhiên
+  home: F4/03-chance-as-a-tool
+  prerequisites: [control-group]
+- id: blinding
+  term:
+    en: blinding
+    vi: làm mù
+  home: F4/03-chance-as-a-tool
+  prerequisites: [control-group]
+- id: experimental-unit
+  term:
+    en: experimental unit
+  home: F4/04-the-unit
+  prerequisites: []
+- id: replication
+  term:
+    en: replication
+  home: F4/04-the-unit
+  prerequisites: [experimental-unit]
+  first_met: S25
+- id: pseudoreplication
+  term:
+    en: pseudoreplication
+  home: F4/04-the-unit
+  prerequisites: [replication, experimental-unit]
+- id: standard-error
+  term:
+    en: standard error
+    vi: sai số chuẩn
+  home: F4/08-how-sure-are-you
+  prerequisites: [replication]
+- id: confidence-interval
+  term:
+    en: confidence interval
+    vi: khoảng tin cậy
+  home: F4/08-how-sure-are-you
+  prerequisites: [standard-error]
+- id: p-value
+  term:
+    en: p-value
+    vi: giá trị p
+  home: F4/10-the-p-value
+  prerequisites: [random-assignment]
+- id: statistical-power
+  term:
+    en: statistical power
+    vi: lực thống kê
+  home: F4/15-how-many
+  prerequisites: [p-value, standard-error]
+
+# F5 Mathematical Models in Biology
+- id: mathematical-model
+  term:
+    en: mathematical model
+  home: F5/01-what-a-model-is-for
+  prerequisites: []
+- id: exponential-decay
+  term:
+    en: exponential decay
+  home: F5/03-rates
+  prerequisites: [mathematical-model]
+- id: feedback-loop
+  term:
+    en: feedback loop
+  home: F5/07-switches
+  prerequisites: [mathematical-model]
+- id: model-fitting
+  term:
+    en: model fitting
+  home: F5/14-fitting
+  prerequisites: [mathematical-model]
+- id: model-criticism
+  term:
+    en: model criticism
+  home: F5/15-criticism
+  prerequisites: [model-fitting]
+
+# F6 Programming for Biologists
+- id: unit-test
+  term:
+    en: unit test
+  home: F6/06-tests
+  prerequisites: []
+- id: sequence-as-text
+  term:
+    en: sequence as text
+  home: F6/08-sequences
+  prerequisites: []
+- id: reading-frame
+  term:
+    en: reading frame
+  home: F6/08-sequences
+  prerequisites: [sequence-as-text]
+- id: version-control
+  term:
+    en: version control
+  home: F6/16-leaving-a-trail
+  prerequisites: []
+
+# F7 Laboratory Methods
+- id: centrifugation
+  term:
+    en: centrifugation
+    vi: li tâm
+  home: F7/05-spinning
+  prerequisites: []
+- id: chromatography
+  term:
+    en: chromatography
+    vi: sắc kí
+  home: F7/06-columns
+  prerequisites: []
+- id: gel-electrophoresis
+  term:
+    en: gel electrophoresis
+    vi: điện di trên gel
+  home: F7/07-gels
+  prerequisites: []
+  first_met: S19
+- id: polymerase-chain-reaction
+  term:
+    en: polymerase chain reaction
+    vi: PCR
+  forms:
+    en: [PCR]
+  home: F7/09-copying
+  prerequisites: []
+  first_met: S19
+- id: molecular-cloning
+  term:
+    en: molecular cloning
+    vi: tách dòng phân tử
+  home: F7/10-joining
+  prerequisites: [polymerase-chain-reaction]
+- id: western-blot
+  term:
+    en: western blot
+  home: F7/13-antibodies
+  prerequisites: [gel-electrophoresis]
+
+# F8 Physical Chemistry for Biology
+- id: boltzmann-factor
+  term:
+    en: Boltzmann factor
+  home: F8/01-counting-states
+  prerequisites: []
+- id: partition-function
+  term:
+    en: partition function
+  home: F8/01-counting-states
+  prerequisites: [boltzmann-factor]
+- id: chemical-potential
+  term:
+    en: chemical potential
+  home: F8/03-chemical-potential
+  prerequisites: [gibbs-free-energy]
+- id: competitive-binding
+  term:
+    en: competitive binding
+  home: F8/05-binding
+  prerequisites: [partition-function]
+- id: two-state-transition
+  term:
+    en: two-state transition
+  home: F8/07-melting
+  prerequisites: [partition-function]
+- id: debye-screening
+  term:
+    en: Debye screening
+  forms:
+    en: [screening]
+  home: F8/08-charge-in-salt-water
+  prerequisites: []
+- id: nernst-potential
+  term:
+    en: Nernst potential
+  home: F8/09-membranes
+  prerequisites: [chemical-potential]
+- id: donnan-potential
+  term:
+    en: Donnan potential
+  home: F8/09-membranes
+  prerequisites: [nernst-potential]
+
+# F9 History of Biology
+- id: germ-theory
+  term:
+    en: germ theory
+  forms:
+    en: [germ theories]
+  home: F9/06-cells-and-germs
+  prerequisites: []
+- id: eugenics
+  term:
+    en: eugenics
+  home: F9/09-eugenics
+  prerequisites: []
+
+# F10 Philosophy of Biology
+- id: biological-function
+  term:
+    en: biological function
+  home: F10/05-function
+  prerequisites: []
+- id: species-concept
+  term:
+    en: species concept
+  home: F10/09-species
+  prerequisites: []
+- id: biological-individual
+  term:
+    en: biological individual
+  home: F10/10-individuals
+  prerequisites: []
+- id: gene-concept
+  term:
+    en: gene concept
+  home: F10/11-genes
+  prerequisites: []
+
+# F11 Bioethics and Biosafety
+- id: informed-consent
+  term:
+    en: informed consent
+    vi: chấp thuận tham gia nghiên cứu
+  home: F11/04-yes-no-and-not-now
+  prerequisites: []
+- id: genetic-privacy
+  term:
+    en: genetic privacy
+  home: F11/05-genes-and-privacy
+  prerequisites: [informed-consent]
+- id: three-rs
+  term:
+    en: three Rs
+  home: F11/08-animals
+  prerequisites: []
+- id: access-and-benefit-sharing
+  term:
+    en: access and benefit-sharing
+  home: F11/10-whose-biodiversity
+  prerequisites: []
+- id: biosafety
+  term:
+    en: biosafety
+    vi: an toàn sinh học
+  home: F11/11-working-safely
+  prerequisites: []
+- id: dual-use-research
+  term:
+    en: dual-use research
+  home: F11/13-research-that-could-be-misused
+  prerequisites: [biosafety]
+
+# F12 Everyday Biology
+- id: health-claim
+  term:
+    en: health claim
+  home: F12/16-is-it-true
+  prerequisites: []
+
+# F13 Microscopy and Imaging
+- id: resolution
+  term:
+    en: resolution
+    vi: độ phân giải
+  home: F13/01-making-an-image
+  prerequisites: []
+- id: image-contrast
+  term:
+    en: image contrast
+  home: F13/02-contrast
+  prerequisites: [resolution]
+- id: fluorescence-microscopy
+  term:
+    en: fluorescence microscopy
+    vi: hiển vi huỳnh quang
+  home: F13/03-colour-that-glows
+  prerequisites: [image-contrast]
+- id: image-segmentation
+  term:
+    en: image segmentation
+  home: F13/10-finding-cells
+  prerequisites: [resolution]
+
+# F14 Statistical Modelling for Biology
+- id: overdispersion
+  term:
+    en: overdispersion
+  home: F14/04-too-much-spread
+  prerequisites: []
+- id: multilevel-model
+  term:
+    en: multilevel model
+  home: F14/05-many-small-groups
+  prerequisites: []
+- id: shrinkage
+  term:
+    en: shrinkage
+  home: F14/05-many-small-groups
+  prerequisites: [multilevel-model]
+- id: false-discovery-rate
+  term:
+    en: false discovery rate
+    vi: tỉ lệ phát hiện sai
+  home: F14/13-thousands-of-questions
+  prerequisites: [p-value]
+
+# F15 Machine Learning for Biology
+- id: baseline-model
+  term:
+    en: baseline model
+  home: F15/02-the-simplest-rival
+  prerequisites: []
+- id: data-leakage
+  term:
+    en: data leakage
+  home: F15/04-the-split
+  prerequisites: []
+- id: shortcut-learning
+  term:
+    en: shortcut learning
+  home: F15/12-shortcuts
+  prerequisites: [data-leakage]
+
+# F16 Research Practice in the Life Sciences
+- id: preregistration
+  term:
+    en: preregistration
+  home: F16/04-writing-it-down-first
+  prerequisites: []
+- id: data-management-plan
+  term:
+    en: data management plan
+  home: F16/07-data
+  prerequisites: []
+- id: research-misconduct
+  term:
+    en: research misconduct
+  home: F16/12-mistakes
+  prerequisites: []
+
+# F17 How People Learn Biology
+- id: teleological-thinking
+  term:
+    en: teleological thinking
+  home: F17/02-three-habits
+  prerequisites: []
+- id: essentialist-thinking
+  term:
+    en: essentialist thinking
+  home: F17/02-three-habits
+  prerequisites: []
+- id: anthropocentric-thinking
+  term:
+    en: anthropocentric thinking
+  home: F17/02-three-habits
+  prerequisites: []
+- id: active-learning
+  term:
+    en: active learning
+  home: F17/10-doing-something
+  prerequisites: []
+
+# F18 Research in Biology Education
+- id: test-validity
+  term:
+    en: test validity
+  home: F18/02-building-a-test
+  prerequisites: []
+- id: cluster-randomisation
+  term:
+    en: cluster randomisation
+  home: F18/05-classes-within-schools
+  prerequisites: [random-assignment]
+
+# F19 Frontiers of Bioimaging
+- id: image-restoration
+  term:
+    en: image restoration
+  home: F19/08-cleaning-up
+  prerequisites: []
+- id: hallucinated-detail
+  term:
+    en: hallucinated detail
+  home: F19/08-cleaning-up
+  prerequisites: [image-restoration]
+
+# F20 Reproducibility and Causal Inference in the Life Sciences
+- id: replication-study
+  term:
+    en: replication study
+  forms:
+    en: [replication studies]
+  home: F20/01-what-does-it-replicated-mean
+  prerequisites: []
+- id: confounder
+  term:
+    en: confounder
+    vi: yếu tố gây nhiễu
+  home: F20/06-three-pictures
+  prerequisites: []
+- id: collider
+  term:
+    en: collider
+  home: F20/06-three-pictures
+  prerequisites: [confounder]
+- id: target-trial
+  term:
+    en: target trial
+  home: F20/07-the-trial-that-you-would
+  prerequisites: [confounder]
+- id: triangulation-of-evidence
+  term:
+    en: triangulation of evidence
+  home: F20/11-many-weak-lines
+  prerequisites: [confounder]
