@@ -4,10 +4,126 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.1.12 (2026-12-23)
+
 ### Added
 
+- Chapter 7 of Volume C1 Cell Biology, "The nucleus", with its figures. It covers the two cells and the one book of DNA they share, the nuclear envelope and its pores, how two metres of DNA fits in a tiny box, the beads and fibres that pack it into chromosomes, and how the same book is read to different pages in different cells.
+
+### Changed
+
+- The labels of chapter 7 take the prefix c1-07, and its lab, across-scales and wrong-ideas section files take the chapter slug so they no longer clash with the base chapter.
+
+## v0.1.11 (2026-12-23)
+
+### Added
+
+- Chapter 16 of Volume C1 Cell Biology, "Many kinds of cells", with its figures. It covers how one fertilised egg gives rise to many cell types, what a stem cell is, the ladder of potency from the egg down to a settled cell, and how a cell commits to a type and keeps it.
+
+### Changed
+
+- The labels of chapter 16 take the prefix c1-16, and its lab, across-scales and wrong-ideas section files take the chapter slug so they no longer clash with the base chapter.
+- The concepts stem cell, self renewal and cell type are homed in Volume C1 Cell Biology, where the chapter defines them. Their copies in shelf D take the suffix `-d` (`stem-cell-d`, `self-renewal-d`, `cell-type-d`) and the shelf D prerequisites point to the suffixed ids. This clears the double home.
+
+### Added
+
+- Chapter 12 of Volume C1 Cell Biology, "How cells talk", with its figures. It follows a fright to the heart: the signal molecule, the receptor, the cyclic AMP relay, and how one signal makes a big response.
+
+### Changed
+
+- The labels of chapter 12 take the prefix c1-12, and its wrong-ideas section file takes the chapter slug so it no longer clashes with the base chapter.
+- The beta-2 receptor figure is called a schematic in its alt text, not a ribbon drawing, since the figure library draws generic protein shapes and not a ribbon traced from the structure.
+
+## v0.1.9 (2026-12-23)
+
+### Added
+
+- Chapter 11 of Volume C1 Cell Biology, "Holding on", with its figures. It covers how a sheet of cells is sealed by tight junctions, held by adherens junctions and desmosomes, joined by gap junctions, anchored to the basement membrane by integrins, and walled in plants.
+
+### Changed
+
+- The labels of chapter 11 take the prefix c1-11, and its lab, across-scales and wrong-ideas section files take the chapter slug. The in-text references move with them.
+- The tight-junction figure block is reconciled with the figure. The figure draws the four numbered steps of the seal mechanism, so the alt text and caption now describe the four panels rather than a side and front view.
+
+## v0.1.8 (2026-12-23)
+
+### Added
+
+- Chapter 8 of Volume C1 Cell Biology, "The export route", with its figures. It follows a protein from the endoplasmic reticulum through the folding and quality check, along the journey to the Golgi apparatus, into packing and release by exocytosis, and the mannose-6-phosphate tag that turns a lysosome enzyme aside.
+
+### Changed
+
+- The labels of chapter 8 take the prefix c1-08, and its lab, across-scales and wrong-ideas section files take the chapter slug. The in-text references move with them.
+- The grid figure of the protein-places lab is redrawn with matching alt text and caption. It shows one row for each of nine genes and one column for each place a protein can sit, split into the six proteins on the route and the three of the cytosol and the skeleton.
+
+## v0.1.7 (2026-12-23)
+
+### Added
+
+- Chapter 10 of Volume C1 Cell Biology, "Skeleton and motors", with its figures. It covers the three kinds of thread, the motors that walk along them, how a cell moves things inside and how a cell crawls.
+
+### Changed
+
+- The labels of chapter 10 take the prefix c1-10, its example ex:axon becomes ex:c1-10-axon so it no longer clashes with chapter 2, and its lab, across-scales and wrong-ideas section files take the chapter slug. The in-text references move with them.
+
+## v0.1.6 (2026-12-23)
+
+### Added
+
+- Chapter 2 of Volume C1 Cell Biology, "Why cells are small", with its figures. It covers the surface to volume ratio, how diffusion takes time, the race between supply and need, the ways cells beat the limit, and the giant cells that break the rule.
+
+### Changed
+
+- The labels of chapter 2 take the prefix c1-02, and its lab, across-scales and wrong-ideas section files take the chapter slug, so they no longer clash with the released chapter 3. The in-text references move with them.
+
+## v0.1.5 (2026-12-23)
+
+### Added
+
+- Chapter 1 of Volume C1 Cell Biology, "See a cell", with its figures and the resolve simulation. It covers the cork and the word, the little animals, every cell from a cell, why the light stops, seeing the very small, a first look, and the sweep across scales.
+- The resolve simulation in sims/C1/resolve. It spreads two points of light into their Airy discs, adds them, and finds the separation at which the two peaks just merge. The merge sits near the Abbe distance d = lambda / (2 NA), and more magnification does not pull the points apart.
+
+### Changed
+
+- The labels of chapter 1 take the prefix c1-01, and its across-scales and wrong-ideas section files take the chapter slug, so they no longer clash with the released chapter 3. The in-text references move with them.
+- The concept `resolution` of the F shelf becomes `resolution-f13`, so the bare id stays with Cell Biology, where chapter 1 defines it.
+
+## v0.1.4 (2026-12-22)
+
+### Added
+
+- Chapter 5 of Volume C1 Cell Biology, "The skin of the cell", with its figures. It covers the two-ended molecule, the sheet that builds itself, the mosaic of proteins and the fluid membrane.
+
+### Fixed
+
+- The in-text references @sec:lab, @sec:across-scales and @sec:wrong-ideas in chapters 4 and 6 pointed at chapter 3's sections by mistake. They now point at their own chapter's sections.
+
+## v0.1.3 (2026-12-22)
+
+### Added
+
+- Chapter 4 of Volume C1 Cell Biology, "What fills a cell", with its figures. It covers the water, the dry mass, the ions and small molecules, the count of the molecules and the crowded cell.
+- Chapter 6 of Volume C1 Cell Biology, "In and out", with its figures. It covers selective permeability, osmosis, tonicity, channels, carriers and pumps, and the sodium-potassium pump, with a potato lab.
+
+### Changed
+
+- The concept `diffusion` of the School shelf becomes `diffusion-s17` and `active-transport` becomes `active-transport-s17`, so the bare ids stay with Cell Biology, where chapter 6 now defines them.
+- The concept `ion-channel` of the Neuroscience shelf becomes `ion-channel-n4`, so the bare id stays with Cell Biology, where chapter 6 now defines it.
+
+## v0.1.2 (2026-12-22)
+
+### Added
+
+- The volume C1, Cell Biology, with the English text of its second chapter, "Why cells are small": six sections, a lab with two parts and a data lab, 18 problems with answers. The figures are not drawn yet (#6).
+- The data set `C1/cell-sizes`: 16 cells from the papers, with the organism, the condition and the source.
+- Concepts with a home in this chapter: mean square displacement, diffusion coefficient, cytoplasmic streaming and microvillus.
 - The shared packages of the simulations in `sims/lib`: `ode`, `walk`, `ssa`, `wf` and `grid`, each with a fixed seed where chance is in the model, and a test against a known result.
 - The simulation `sims/C1/crossing`: how long a molecule needs to cross a cell of each size, against t = L²/(2nD), with diffusion coefficients that have a source.
+- Chapter 3 of Volume C1 Cell Biology, "Two plans of cells", the first written chapter of the handbook. It covers the two cell plans, the three domains and the sizes and genomes of cells, with its own figures. The draft C1 volume now builds to PDF and EPUB in the English edition.
+
+### Changed
+
+- The homes of cell size, surface-to-volume ratio, random walk and diffusion time are now sections of C1, Chapter 2. A random walk now comes before the diffusion time, as in the text.
 
 ## v0.1.1 (2026-12-22)
 

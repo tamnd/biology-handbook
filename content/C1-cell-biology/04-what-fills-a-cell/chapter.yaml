@@ -1,0 +1,7 @@
+title: What fills a cell
+budget: 30
+concepts: [cytosol, molecular-crowding]
+figures: [c1-04-opening, c1-04-chapter-map, c1-04-water-shell, c1-04-dry-mass-shares, c1-04-charge-balance, c1-04-census, c1-04-crowd-diffusion, c1-04-across-scales, c1-04-summary, c1-04-lab-setup, c1-04-lab-plot, c1-04-data-plot, c1-04-exr-drying]
+sims: []
+data: [ecoli-contents]
+sources: [milo2015, milo2013, neidhardt1990, bremer1996, cayley1991, zimmerman1991, ellis2001, goodsell1991, elowitz1999, usda-fdc-potato, alberts2023, phillips2012]

@@ -116,6 +116,173 @@
   source: sender2016
   grade: rule of thumb
   note: The paper gives about 100 µm^3.
+- id: elephant-red-cell-volume
+  value: 121
+  low: 115
+  high: 127
+  unit: µm^3
+  organism: loxodonta-africana
+  tissue: blood
+  condition: 23 free elephants in Kruger National Park, South Africa
+  method: blood count
+  year: 2021
+  source: steyrer2021
+  grade: measured
+  note: The range is one standard deviation.
+- id: mouse-red-cell-volume
+  value: 50.7
+  low: 47.6
+  high: 53.9
+  unit: µm^3
+  organism: mus-musculus
+  tissue: blood
+  condition: 20 males of the strain C57BL/6
+  method: blood count
+  year: 2020
+  source: silvasantana2020
+  grade: measured
+  note: The range is one standard deviation.
+- id: human-red-cell-volume-single
+  value: 99
+  low: 87
+  high: 111
+  unit: µm^3
+  organism: homo-sapiens
+  tissue: blood
+  condition: 2,562 single cells from healthy donors
+  method: microscopy of cells held in wedge-shaped channels
+  year: 2021
+  source: namvar2021
+  grade: measured
+  note: The range is one standard deviation.
+- id: human-red-cell-surface
+  value: 149
+  low: 135
+  high: 163
+  unit: µm^2
+  organism: homo-sapiens
+  tissue: blood
+  condition: 2,562 single cells from healthy donors
+  method: microscopy of cells held in wedge-shaped channels
+  year: 2021
+  source: namvar2021
+  grade: measured
+  note: The range is one standard deviation.
+- id: human-red-cell-narrowest-tube
+  value: 3.03
+  low: 2.82
+  high: 3.24
+  unit: µm
+  organism: homo-sapiens
+  tissue: blood
+  condition: 2,562 single cells from healthy donors
+  method: calculated from the surface and the volume of each cell
+  year: 2021
+  source: namvar2021
+  grade: estimated
+  note: The width of the narrowest tube that the cell can pass. The range is one standard deviation.
+- id: human-cheek-cell-width
+  value: 71.4
+  low: 61.8
+  high: 81.0
+  unit: µm
+  organism: homo-sapiens
+  tissue: lining of the cheek
+  condition: 25 healthy adults who do not smoke
+  method: stained smear under a light microscope
+  year: 2024
+  source: choudhary2024
+  grade: measured
+  note: The range is one standard deviation. The paper does not print the unit in its table.
+- id: human-egg-width
+  value: 120
+  unit: µm
+  organism: homo-sapiens
+  tissue: ovary
+  condition: full-grown egg cell
+  method: review of the literature
+  year: 2015
+  source: milo2015
+  grade: rule of thumb
+- id: frog-egg-width
+  low: 1200
+  high: 1300
+  unit: µm
+  organism: xenopus-laevis
+  tissue: ovary
+  condition: full-grown oocyte
+  method: review of the literature
+  year: 2015
+  source: milo2015
+  grade: rule of thumb
+- id: onion-skin-cell-area-outer
+  low: 17500
+  high: 26800
+  unit: µm^2
+  organism: allium-cepa
+  tissue: skin of a bulb scale
+  condition: the three outer scales of bulbs from markets in Belgium and Spain
+  method: light microscopy of the skin on the inner side of the scale
+  year: 2025
+  source: khoulali2025
+  grade: measured
+  note: The range is that of the means of the three scales. The innermost scale has 1,540 µm^2.
+- id: thiomargarita-magnifica-cytoplasm
+  value: 3.34
+  low: 1.86
+  high: 4.82
+  unit: µm
+  organism: thiomargarita-magnifica
+  tissue: layer of cytoplasm at the edge
+  condition: cells from sunken mangrove leaves, Guadeloupe
+  method: electron microscopy
+  year: 2022
+  source: volland2022
+  grade: measured
+  note: The range is one standard deviation.
+- id: thiomargarita-magnifica-vacuole
+  value: 73.2
+  low: 65.7
+  high: 80.7
+  unit: '%'
+  organism: thiomargarita-magnifica
+  tissue: vacuole
+  condition: 4 cells from sunken mangrove leaves, Guadeloupe
+  method: electron microscopy and X-ray tomography
+  year: 2022
+  source: volland2022
+  grade: measured
+  note: The share of the volume of the cell. The range is one standard deviation.
+- id: thiomargarita-namibiensis-width
+  value: 750
+  unit: µm
+  organism: thiomargarita-namibiensis
+  condition: sediment off the coast of Namibia
+  method: review of the literature
+  year: 2001
+  source: schulz2001
+  grade: measured
+  note: This is the largest cell found and not the mean.
+- id: chara-cell-length
+  value: 10
+  unit: cm
+  organism: chara-corallina
+  tissue: stem
+  condition: cell between two nodes of the stem
+  method: review of the literature
+  year: 2015
+  source: goldstein2015
+  grade: rule of thumb
+- id: motor-neuron-axon-length
+  value: 1
+  unit: m
+  organism: homo-sapiens
+  tissue: nerve to the foot
+  condition: the longest motor neurons of an adult
+  method: review of the literature
+  year: 2014
+  source: maday2014
+  grade: rule of thumb
 - id: human-alveolus-volume
   value: 4.2e+6
   low: 3.3e+6
@@ -155,6 +322,40 @@
   source: mitra2004
   grade: measured
   note: The mean thickness of the lipid bilayer.
+- id: popc-area-per-lipid
+  value: 0.643
+  low: 0.630
+  high: 0.656
+  unit: nm^2
+  condition: POPC bilayer in the fluid phase at 30 °C, made in a dish
+  method: X-ray and neutron scattering in solution
+  year: 2011
+  source: kucerka2011
+  grade: measured
+  note: The area that one lipid takes on a face. A synthetic lipid in a dish, so the entry names no organism. The paper gives 64.3 square angstrom.
+- id: popc-bilayer-thickness
+  value: 3.91
+  low: 3.83
+  high: 3.99
+  unit: nm
+  condition: POPC bilayer in the fluid phase at 30 °C, made in a dish
+  method: X-ray and neutron scattering in solution
+  year: 2011
+  source: kucerka2011
+  grade: measured
+  note: A synthetic lipid in a dish, so the entry names no organism. The paper gives 39.1 angstrom.
+- id: ribosome-diameter
+  value: 25
+  low: 20
+  high: 30
+  unit: nm
+  condition: a ribosome, the machine that builds proteins
+  method: review of structures, order of magnitude
+  year: 2015
+  source: milo2015
+  bnid: 102320
+  grade: rule of thumb
+  note: The range covers bacterial and larger eukaryotic ribosomes. Used in C1 to show a part too small for the light microscope but shown by the electron microscope.
 
 # Movement in the cell
 
@@ -184,6 +385,53 @@
   year: 1999
   source: elowitz1999
   grade: measured
+- id: gfp-diffusion-water
+  value: 87
+  unit: µm^2/s
+  condition: GFP S65T in salt water
+  method: fluorescence recovery after bleaching
+  year: 1997
+  source: swaminathan1997
+  grade: measured
+- id: hamster-gfp-diffusion
+  value: 27
+  unit: µm^2/s
+  tissue: cytoplasm
+  condition: cultured CHO cells of the Chinese hamster
+  method: fluorescence recovery after bleaching
+  year: 1997
+  source: swaminathan1997
+  grade: measured
+  note: 'Calculated from the paper: 3.2 times slower than in salt water.'
+- id: oxygen-diffusion-water
+  value: 2.0e-9
+  unit: m^2/s
+  condition: water at room temperature
+  method: review of the literature
+  year: 2014
+  source: kihara2014
+  grade: rule of thumb
+- id: chara-streaming-speed
+  value: 100
+  unit: µm/s
+  organism: chara-corallina
+  tissue: cytoplasm
+  condition: the fastest streams in cells of the stem
+  method: review of the literature
+  year: 2015
+  source: goldstein2015
+  grade: measured
+  note: This is the upper end of the speeds.
+- id: kinesin-1-transport-speed
+  low: 0.5
+  high: 1
+  unit: µm/s
+  tissue: axon
+  condition: cargo carried along axons
+  method: review of the literature
+  year: 2014
+  source: maday2014
+  grade: rule of thumb
 - id: kinesin-step
   value: 8
   unit: nm
@@ -193,9 +441,191 @@
   source: svoboda1993
   grade: measured
   note: A measurement on purified protein, so the entry names no organism.
+- id: membrane-lipid-diffusion
+  value: 1.0
+  low: 0.7
+  high: 1.0
+  unit: µm^2/s
+  tissue: plasma membrane
+  condition: lipids in the plasma membrane of living cells, at body temperature
+  method: single-particle tracking and STED-FCS, reviewed over many cell types
+  year: 2017
+  source: lagerholm2017
+  grade: measured
+  note: A review that gathers values from several cell types, so the entry names no organism. A protein is about a hundred times slower.
+
+# Across the membrane: ions, osmosis and transport
+
+- id: sodium-inside
+  value: 12
+  low: 10
+  high: 15
+  unit: mM
+  tissue: cytoplasm
+  condition: a typical mammalian cell; the range is the spread between cell types in the review
+  method: review of measured ion amounts
+  year: 2025
+  source: kontopidis2025
+  grade: rule of thumb
+  note: Amount concentration of the sodium ion inside the cell. The review names no single species; these are the values that physiology uses for a mammalian cell.
+- id: sodium-outside
+  value: 140
+  low: 135
+  high: 145
+  unit: mM
+  tissue: fluid outside the cell
+  condition: a typical mammalian cell
+  method: review of measured ion amounts
+  year: 2025
+  source: kontopidis2025
+  grade: rule of thumb
+  note: Amount concentration of the sodium ion outside the cell.
+- id: potassium-inside
+  value: 140
+  low: 140
+  high: 150
+  unit: mM
+  tissue: cytoplasm
+  condition: a typical mammalian cell
+  method: review of measured ion amounts
+  year: 2025
+  source: kontopidis2025
+  grade: rule of thumb
+  note: Amount concentration of the potassium ion inside the cell.
+- id: potassium-outside
+  value: 4.5
+  low: 3.5
+  high: 5.0
+  unit: mM
+  tissue: fluid outside the cell
+  condition: a typical mammalian cell
+  method: review of measured ion amounts
+  year: 2025
+  source: kontopidis2025
+  grade: rule of thumb
+  note: Amount concentration of the potassium ion outside the cell.
+- id: chloride-inside
+  value: 10
+  low: 5
+  high: 60
+  unit: mM
+  tissue: cytoplasm
+  condition: a typical mammalian cell; the amount differs much between cell types
+  method: review of measured ion amounts
+  year: 2025
+  source: kontopidis2025
+  grade: rule of thumb
+  note: Amount concentration of the chloride ion inside the cell.
+- id: chloride-outside
+  value: 110
+  low: 95
+  high: 120
+  unit: mM
+  tissue: fluid outside the cell
+  condition: a typical mammalian cell
+  method: review of measured ion amounts
+  year: 2025
+  source: kontopidis2025
+  grade: rule of thumb
+  note: Amount concentration of the chloride ion outside the cell.
+- id: calcium-inside
+  value: 1.0e-4
+  low: 1.0e-4
+  high: 1.0e-1
+  unit: mM
+  tissue: cytoplasm
+  condition: free calcium ion in a resting mammalian cell; the high value is during a signal
+  method: review of measured ion amounts
+  year: 2025
+  source: kontopidis2025
+  grade: rule of thumb
+  note: The free calcium ion in the cytoplasm is about 0.0001 mM, far less than outside. Most calcium in the cell is bound or stored.
+- id: calcium-outside
+  value: 1.2
+  low: 1.0
+  high: 2.0
+  unit: mM
+  tissue: fluid outside the cell
+  condition: a typical mammalian cell
+  method: review of measured ion amounts
+  year: 2025
+  source: kontopidis2025
+  grade: rule of thumb
+  note: Amount concentration of the calcium ion outside the cell.
+- id: plasma-osmolality
+  value: 285
+  low: 275
+  high: 295
+  unit: mmol/kg
+  organism: homo-sapiens
+  tissue: blood plasma
+  condition: healthy adult; the range is the normal clinical range
+  method: freezing-point depression
+  year: 2024
+  source: statpearls2024
+  grade: measured
+  note: The dissolved matter of blood plasma, counted as particles for each kilogram of water. One milliosmole is one millimole of dissolved particles, so 285 milliosmoles is 285 mmol of particles.
+- id: sodium-pump-turnover
+  value: 22
+  unit: 1/s
+  organism: cavia-porcellus
+  tissue: smooth muscle of the taenia coli
+  condition: normal Krebs solution, taking the ratio as three sodium to two potassium
+  method: binding of [3H]ouabain and the efflux of sodium
+  year: 1974
+  source: brading1974
+  bnid: 103034
+  grade: measured
+  note: One pump turns over about 1320 times each minute, which is 22 times each second. Each cycle moves three sodium out and two potassium in.
+- id: channel-flux
+  value: 1.0e+7
+  low: 1.0e+6
+  high: 1.0e+8
+  unit: 1/s
+  condition: one open ion channel
+  method: review of single-channel recordings
+  year: 2015
+  source: milo2015
+  grade: rule of thumb
+  note: The number of ions that one open channel passes each second, about a million to a hundred million. This is roughly one picoampere of current.
+- id: potato-osmotic-pressure
+  value: 0.7
+  unit: MPa
+  organism: solanum-tuberosum
+  tissue: tuber
+  condition: stored tubers
+  method: pressure chamber compared with a hygrometer
+  year: 1985
+  source: bland1985
+  grade: measured
+  note: The osmotic pressure that balanced the pressure chamber. By the law of van't Hoff it is about 0.28 mol per litre of dissolved matter.
 
 # Growth, mutation and turnover
 
+- id: mammal-red-cell-size-slope
+  value: 0
+  low: -0.02
+  high: 0.03
+  unit: 1
+  tissue: blood
+  condition: 74 species of mammals
+  method: slope of log cell volume against log body mass
+  year: 2007
+  source: savage2007
+  grade: measured
+  note: The range is the 95 percent confidence interval.
+- id: mammal-purkinje-cell-size-slope
+  value: 0.18
+  low: 0.14
+  high: 0.23
+  unit: 1
+  tissue: cerebellum
+  condition: 19 species of mammals
+  method: slope of log cell volume against log body mass
+  year: 2007
+  source: savage2007
+  grade: measured
+  note: The range is the 95 percent confidence interval.
 - id: vibrio-natriegens-doubling
   value: 9.8
   unit: min
@@ -328,6 +758,16 @@
   source: fraser1995
   grade: estimated
   note: A count of the first annotation; later counts differ.
+- id: haloferax-genome
+  value: 4013450
+  unit: bp
+  organism: haloferax-volcanii
+  condition: strain DS2, the sum of five pieces
+  method: sequencing
+  year: 2010
+  source: hartman2010
+  grade: measured
+  note: One large chromosome of about 2.85 million base pairs and four smaller pieces.
 - id: yeast-genome
   value: 1.2068e+7
   unit: bp
@@ -414,6 +854,85 @@
   source: wu2020
   grade: measured
   note: The genome is one strand of RNA.
+
+# The nucleus and the packing of DNA
+
+- id: dna-base-rise
+  value: 0.34
+  unit: nm
+  condition: B-form DNA, the common form in a cell
+  method: X-ray diffraction of DNA fibres
+  year: 1953
+  source: watson1953
+  grade: measured
+  note: The rise along the helix for each base pair. The 1953 model gives 3.4 ångström for each turn of ten base pairs.
+- id: dna-length-human
+  value: 2.0
+  unit: m
+  organism: homo-sapiens
+  tissue: one body cell with two sets of chromosomes
+  condition: both sets stretched end to end
+  method: calculated from the genome length times two, times the rise for each base pair
+  year: 2022
+  source: nurk2022
+  grade: estimated
+  note: 2 x 3.055e9 bp x 0.34 nm = 2.08 m. A round value of 2 m is used in the text.
+- id: npc-per-nucleus
+  value: 3376
+  low: 2072
+  high: 4680
+  unit: 1
+  organism: homo-sapiens
+  tissue: cell nucleus
+  condition: mean over several cultured human cell types
+  method: nuclear pore density by electron microscopy, times the surface of the nucleus
+  year: 2013
+  source: ori2013
+  grade: measured
+  note: The spread 1304 is the standard deviation between cell types, not a measurement error.
+- id: npc-density
+  value: 11
+  unit: 1/µm^2
+  organism: homo-sapiens
+  tissue: nuclear envelope
+  condition: a typical animal cell
+  method: counting pores on the envelope
+  year: 2025
+  source: mmegias
+  grade: rule of thumb
+- id: npc-passive-limit
+  value: 40
+  low: 40
+  high: 60
+  unit: kDa
+  condition: free passage without a signal; the limit is soft, not sharp
+  method: review of transport studies
+  year: 2025
+  source: mmegias
+  grade: rule of thumb
+  note: Molecules below about this mass cross the pore freely. Larger cargo needs an address and a carrier.
+- id: nucleosome-dna
+  value: 147
+  unit: bp
+  condition: the core particle, wrapped about 1.65 turns around eight histone proteins
+  method: X-ray crystallography
+  year: 1997
+  source: luger1997
+  grade: measured
+  note: The first structure (1997) resolved 146 base pairs; 147 is the accepted count.
+- id: chromosome-packing-density
+  value: 66
+  low: 60.3
+  high: 71.7
+  unit: Mb/µm
+  organism: homo-sapiens
+  tissue: metaphase chromosome, cell line RPE1-hTERT
+  condition: the most condensed state, during cell division
+  method: serial block-face scanning electron microscopy
+  year: 2024
+  source: konishi2024
+  grade: measured
+  note: Base pairs for each micrometre of chromosome length. The spread 5.7 is one standard deviation. At 0.34 nm for each base pair this is a linear packing of about 22,000 to 1.
 
 # Counts
 
@@ -605,6 +1124,56 @@
   source: obermeyer2017
   grade: measured
   note: The range holds 95% of the people.
+- id: elephant-mass
+  value: 4800
+  unit: kg
+  organism: loxodonta-africana
+  condition: adult
+  method: data base of the literature
+  year: 2018
+  source: tacutu2018
+  grade: rule of thumb
+- id: mouse-mass
+  value: 20.5
+  unit: g
+  organism: mus-musculus
+  condition: adult
+  method: data base of the literature
+  year: 2018
+  source: tacutu2018
+  grade: rule of thumb
+- id: mouse-resting-power
+  value: 0.0151
+  unit: W/g
+  organism: mus-musculus
+  condition: adult at rest
+  method: data base of the literature
+  year: 2018
+  source: tacutu2018
+  grade: measured
+  note: Power for each gram of the body.
+- id: asian-elephant-resting-power
+  value: 0.00064
+  unit: W/g
+  organism: elephas-maximus
+  condition: adult at rest
+  method: data base of the literature
+  year: 2018
+  source: tacutu2018
+  grade: measured
+  note: Power for each gram of the body.
+- id: tumour-ball-oxygen-radius
+  value: 233
+  low: 211
+  high: 255
+  unit: µm
+  organism: homo-sapiens
+  condition: balls of DLD1 cells from a human bowel cancer, in culture
+  method: model of oxygen fitted to stained sections
+  year: 2014
+  source: grimes2014
+  grade: measured
+  note: The radius up to which oxygen reaches the centre. The range is one standard deviation.
 - id: human-gut-area
   value: 32
   unit: m^2
@@ -641,6 +1210,206 @@
   grade: measured
   note: The range is the 95% confidence interval of the median, not the spread between people.
 
+# Signals in the cell
+
+- id: beta-receptors-per-cell
+  value: 18575
+  unit: 1
+  organism: rattus-norvegicus
+  tissue: heart
+  condition: cultured neonatal rat cardiac myocytes
+  method: alprenolol tied to ferritin, counted in the electron microscope
+  year: 1988
+  source: muntz1988
+  grade: measured
+  note: Calculated from 203 specific ferritin dots per 100 µm of membrane and a cell surface of 732 µm².
+- id: heart-rate-response-delay
+  value: 0.7
+  low: 0.4
+  high: 0.7
+  unit: s
+  organism: canis-familiaris
+  tissue: heart
+  condition: right cardiac sympathetic nerve stimulated under anaesthesia
+  method: step stimulation, fit of a first-order process with a delay
+  year: 1998
+  source: mokrane1998
+  grade: measured
+  note: 0.4 s for weak stimulation, 0.7 s for moderate to strong. One species under anaesthesia.
+- id: heart-rate-response-time-constant
+  value: 2.1
+  low: 1.1
+  high: 2.1
+  unit: s
+  organism: canis-familiaris
+  tissue: heart
+  condition: right cardiac sympathetic nerve stimulated under anaesthesia
+  method: step stimulation, fit of a first-order process with a delay
+  year: 1998
+  source: mokrane1998
+  grade: measured
+  note: 1.1 s for weak stimulation, 2.1 s for moderate to strong.
+- id: noradrenaline-dissipation-time-constant
+  value: 9
+  unit: s
+  organism: canis-familiaris
+  tissue: heart
+  condition: at the sinus node after sympathetic nerve stimulation
+  method: estimated from the heart-rate response to patterns of stimulation
+  year: 1998
+  source: mokrane1998
+  grade: estimated
+- id: signal-amplification-factor
+  value: 1.0e8
+  unit: 1
+  condition: hormone to released glucose, the glycogen cascade
+  method: product of the per-step factors of the cascade
+  year: 2023
+  source: alberts2023
+  grade: rule of thumb
+  note: The classic textbook order of magnitude. The per-step factors vary with the cell and the conditions.
+# What a cell is made of
+
+- id: ecoli-water-fraction
+  value: 70
+  unit: '%'
+  organism: escherichia-coli
+  condition: growing cells; water as a share of the wet mass
+  method: dry mass over wet mass
+  year: 2015
+  source: milo2015
+  bnid: '100044'
+  grade: rule of thumb
+  note: About 70 percent holds for most cells, from bacteria to human cells. The primary table is @neidhardt1990.
+- id: ecoli-protein-drymass
+  value: 55
+  unit: '%'
+  organism: escherichia-coli
+  condition: strain B/r, exponential growth, 37 °C, doubling time 40 min; share of the dry mass
+  method: separation of the macromolecules
+  year: 2015
+  source: milo2015
+  bnid: '104954'
+  grade: measured
+  note: The values are from the table of @neidhardt1990, read in @milo2015 and in BioNumbers.
+- id: ecoli-rna-drymass
+  value: 20
+  unit: '%'
+  organism: escherichia-coli
+  condition: strain B/r, exponential growth, 37 °C, doubling time 40 min; share of the dry mass
+  method: separation of the macromolecules
+  year: 2015
+  source: milo2015
+  bnid: '104954'
+  grade: measured
+- id: ecoli-dna-drymass
+  value: 3
+  unit: '%'
+  organism: escherichia-coli
+  condition: strain B/r, exponential growth, 37 °C, doubling time 40 min; share of the dry mass
+  method: separation of the macromolecules
+  year: 2015
+  source: milo2015
+  bnid: '104954'
+  grade: measured
+- id: ecoli-lipid-drymass
+  value: 9
+  unit: '%'
+  organism: escherichia-coli
+  condition: strain B/r, exponential growth, 37 °C, doubling time 40 min; share of the dry mass
+  method: separation of the macromolecules
+  year: 2015
+  source: milo2015
+  bnid: '104954'
+  grade: measured
+- id: ecoli-protein-count
+  value: 3.0e+6
+  low: 2.0e+6
+  high: 4.0e+6
+  unit: '1'
+  organism: escherichia-coli
+  condition: a cell of about 1 µm^3; the count grows with the cell volume
+  method: from the protein mass of the cell and the mean mass of a protein
+  year: 2013
+  source: milo2013
+  bnid: '115702'
+  grade: estimated
+- id: ecoli-ribosomes
+  low: 8.0e+3
+  high: 7.2e+4
+  unit: '1'
+  organism: escherichia-coli
+  condition: from slow growth (doubling time 100 min) to fast growth (24 min)
+  method: RNA per cell and RNA per ribosome
+  year: 2008
+  source: bremer1996
+  bnid: '101441'
+  grade: measured
+  note: The low value is a cell of about 0.4 µm^3, the high value a cell of about 1.6 µm^3.
+- id: ecoli-potassium
+  value: 230
+  low: 230
+  high: 930
+  unit: mM
+  organism: escherichia-coli
+  condition: strain K-12, glucose minimal medium; external osmolarity from 0.1 to 1.1 osmol/kg
+  method: measured ions and cell water
+  year: 1991
+  source: cayley1991
+  grade: measured
+  note: The total cytoplasmic potassium is about 0.23 molal at low osmolarity and rises to 0.93 molal at high osmolarity. For water, 1 molal is close to 1 mol/L. Potassium is the main positive ion of the cell.
+- id: ecoli-glutamate
+  value: 100
+  unit: mM
+  organism: escherichia-coli
+  condition: strain K-12, glucose minimal medium, low osmolarity; glutamate rises with osmolarity
+  method: measured metabolites and cell water
+  year: 1991
+  source: cayley1991
+  grade: rule of thumb
+  note: Glutamate is the main free negative ion of the cell. At high osmolarity it is at least 70 percent of the free potassium.
+- id: ecoli-macromolecule-concentration
+  low: 300
+  high: 400
+  unit: mg/mL
+  organism: escherichia-coli
+  condition: exponential or stationary growth; protein and RNA together, for each volume of cytoplasm
+  method: cell water and dry mass
+  year: 1991
+  source: zimmerman1991
+  bnid: '106974'
+  grade: estimated
+- id: ecoli-macromolecule-volume-fraction
+  low: 20
+  high: 30
+  unit: '%'
+  organism: escherichia-coli
+  condition: share of the cytoplasm volume that macromolecules fill
+  method: from the concentration and the specific volume of the macromolecules
+  year: 1991
+  source: zimmerman1991
+  bnid: '105814'
+  grade: estimated
+- id: ecoli-water-molecules
+  value: 2.0e+10
+  unit: '1'
+  organism: escherichia-coli
+  condition: a cell of about 1 µm^3, 70 percent water
+  method: from the water mass and the molar mass of water
+  year: 2015
+  source: milo2015
+  grade: estimated
+- id: potato-water
+  value: 79
+  unit: '%'
+  organism: solanum-tuberosum
+  tissue: tuber, flesh and skin
+  condition: raw potato; water as a share of the mass
+  method: drying to a constant mass
+  year: 2019
+  source: usda-fdc-potato
+  grade: measured
+
 # The planet
 
 - id: earth-biomass
@@ -667,3 +1436,284 @@
   year: 2018
   source: baron2018
   grade: estimated
+
+# The cytoskeleton and its motors
+
+- id: actin-filament-diameter
+  value: 7
+  unit: nm
+  condition: the solid filament of two twisted strands of actin
+  method: electron microscopy and X-ray fibre diffraction
+  year: 2023
+  source: alberts2023
+  grade: rule of thumb
+  note: A standard structural value from a textbook, not a single measurement. Values of 6 to 8 nm are quoted.
+- id: intermediate-filament-diameter
+  value: 10
+  unit: nm
+  condition: the rope-like filament of many coiled chains
+  method: electron microscopy
+  year: 2023
+  source: alberts2023
+  grade: rule of thumb
+  note: A standard structural value from a textbook; the name "intermediate" is for a width between actin and microtubules.
+- id: microtubule-diameter
+  value: 25
+  unit: nm
+  condition: the outer width of the hollow tube of 13 protofilaments
+  method: electron microscopy
+  year: 2023
+  source: alberts2023
+  grade: rule of thumb
+  note: A standard structural value from a textbook. The inner channel is about 15 nm wide.
+- id: microtubule-persistence-length
+  value: 5000
+  unit: µm
+  condition: a microtubule in a dish; the length over which it stays straight against thermal motion
+  method: compiled from measurements in a review
+  year: 2010
+  source: fletchermullins2010
+  grade: measured
+  note: From Figure 1 of the review. A microtubule is the stiffest of the three; its persistence length is about 5 mm.
+- id: actin-filament-persistence-length
+  value: 13.5
+  unit: µm
+  condition: an actin filament in a dish; the length over which it stays straight against thermal motion
+  method: compiled from measurements in a review
+  year: 2010
+  source: fletchermullins2010
+  grade: measured
+  note: From Figure 1 of the review.
+- id: intermediate-filament-persistence-length
+  value: 0.5
+  unit: µm
+  condition: an intermediate filament in a dish; the length over which it stays straight against thermal motion
+  method: compiled from measurements in a review
+  year: 2010
+  source: fletchermullins2010
+  grade: measured
+  note: From Figure 1 of the review. An intermediate filament is the most bendable of the three.
+- id: kinesin-stall-force
+  value: 5.5
+  low: 5
+  high: 6
+  unit: pN
+  condition: single kinesin, carrying a bead, on a microtubule in a dish
+  method: optical trap
+  year: 1994
+  source: svoboda1994
+  grade: measured
+  note: The force at which the load stops the motor. The speed falls as the load grows.
+- id: kinesin-transport-speed
+  value: 1
+  low: 0.5
+  high: 1
+  unit: µm/s
+  condition: fast transport of cargo along the axon of a neuron
+  method: live imaging of cargo in neurons, compiled in a review
+  year: 2014
+  source: maday2014
+  grade: measured
+  note: A typical value from a review. Fast axonal transport is often quoted as up to 400 mm per day.
+- id: myosin-v-step
+  value: 36
+  unit: nm
+  organism: gallus-gallus
+  tissue: brain
+  condition: single myosin V, labelled on one head, on an actin filament in a dish
+  method: single-molecule fluorescence localisation (FIONA)
+  year: 2003
+  source: yildiz2003
+  grade: measured
+  note: The motor walks hand over hand; the centre of mass moves about 37 nm in each step.
+- id: neutrophil-speed
+  value: 18
+  unit: µm/min
+  organism: homo-sapiens
+  tissue: HL60 cell line, made neutrophil-like
+  condition: climbing a gradient of 10 nM of the bacterial peptide fMLP
+  method: live-cell tracking in a microfluidic gradient
+  year: 2016
+  source: skoge2016
+  grade: measured
+  note: A cell line that behaves like a neutrophil, not a primary blood neutrophil.
+# The secretory pathway
+
+- id: insulin-to-golgi-time
+  value: 30
+  unit: min
+  organism: mus-musculus
+  tissue: pancreatic beta cell
+  condition: islets of a mouse, and a rat beta-cell line, followed after a pulse of label
+  method: pulse-chase label followed by microscopy
+  year: 2023
+  source: boyer2023
+  grade: measured
+  note: The time for newly made proinsulin to reach the Golgi apparatus.
+- id: insulin-to-granule-time
+  value: 2
+  unit: h
+  organism: mus-musculus
+  tissue: pancreatic beta cell
+  condition: islets of a mouse, and a rat beta-cell line, followed after a pulse of label
+  method: pulse-chase label followed by microscopy
+  year: 2023
+  source: boyer2023
+  grade: measured
+  note: The time for labelled proinsulin to appear in young secretory granules.
+- id: proinsulin-conversion-time
+  value: 3
+  unit: h
+  organism: mus-musculus
+  tissue: pancreatic beta cell
+  condition: islets of a mouse, and a rat beta-cell line, followed after a pulse of label
+  method: pulse-chase label followed by microscopy
+  year: 2023
+  source: boyer2023
+  grade: measured
+  note: The time for most proinsulin to be cut into insulin inside the granule.
+- id: copii-vesicle-diameter
+  low: 60
+  high: 80
+  unit: nm
+  condition: COPII vesicles that leave the endoplasmic reticulum
+  method: electron microscopy, summarised in a review
+  year: 2013
+  source: verissimo2013
+  grade: measured
+  note: The range is the usual spread of COPII vesicle diameters, not a standard deviation.
+- id: insulin-granule-diameter
+  value: 250
+  unit: nm
+  organism: mus-musculus
+  tissue: MIN6 beta-cell line
+  condition: whole mature insulin granule
+  method: cryo-electron tomography
+  year: 2022
+  source: asai2022
+  grade: measured
+  note: The spread between granules is about 29 nm as one standard deviation.
+- id: insulin-granule-core-diameter
+  value: 198
+  unit: nm
+  organism: mus-musculus
+  tissue: MIN6 beta-cell line
+  condition: dense crystalline core of a mature insulin granule
+  method: cryo-electron tomography
+  year: 2022
+  source: asai2022
+  grade: measured
+  note: The spread between cores is about 41 nm as one standard deviation.
+- id: insulin-per-granule
+  value: 60000
+  unit: 1
+  organism: mus-musculus
+  tissue: MIN6 beta-cell line
+  condition: molecules of insulin in the dense core of one mature granule
+  method: estimate from the core volume and the crystal packing
+  year: 2022
+  source: asai2022
+  grade: estimated
+  note: A classic rule of thumb gives about 200,000 molecules per granule; the newer tomography gives a lower count.
+# Cell junctions and the extracellular matrix
+
+- id: adherens-junction-gap
+  value: 20
+  unit: nm
+  tissue: epithelia of several organs
+  condition: rat and guinea pig, fixed for electron microscopy
+  method: electron microscopy, measured as about 200 angstrom
+  year: 1963
+  source: farquhar1963
+  grade: measured
+  note: The zonula adhaerens. The gap between the two membranes at the adherens junction.
+- id: desmosome-gap
+  value: 24
+  unit: nm
+  tissue: epithelia of several organs
+  condition: rat and guinea pig, fixed for electron microscopy
+  method: electron microscopy, measured as about 240 angstrom
+  year: 1963
+  source: farquhar1963
+  grade: measured
+  note: The macula adhaerens. The gap between the two membranes at the desmosome, with a dense line down its middle.
+- id: desmoglein-bond-force
+  value: 40
+  unit: pN
+  organism: homo-sapiens
+  tissue: recombinant desmoglein-1 on a surface
+  condition: single molecules, atomic force microscopy, pulled at 300 nm/s
+  method: single-molecule force spectroscopy
+  year: 2007
+  source: waschke2007
+  grade: measured
+  note: The force to break one desmoglein-1 bond. The single-bond lifetime was about 0.17 s.
+- id: gap-junction-pore
+  value: 1.4
+  unit: nm
+  organism: homo-sapiens
+  tissue: connexin-26 channel
+  condition: crystal structure at 3.5 angstrom resolution
+  method: X-ray crystallography
+  year: 2009
+  source: maeda2009
+  bnid: 117151
+  grade: measured
+  note: The narrowest point of the gap-junction tunnel. The mouth is about 4 nm wide.
+- id: gap-junction-cutoff
+  value: 1
+  unit: kDa
+  condition: animal gap junctions; depends on the connexin and on the shape and charge of the molecule
+  method: dye coupling, molecules of rising size
+  year: 2023
+  source: alberts2023
+  grade: rule of thumb
+  note: The largest molecule that passes a gap junction, as a round figure. The same figure holds for plasmodesmata.
+- id: basement-membrane-thickness
+  value: 75
+  low: 50
+  high: 100
+  unit: nm
+  condition: typical thin basement membranes of many tissues
+  method: electron microscopy, review
+  year: 2011
+  source: yurchenco2011
+  grade: rule of thumb
+  note: The range is the usual spread between tissues, not a measurement error. Some basement membranes, as in the kidney glomerulus, are much thicker.
+# Cell types and blood stem cells
+
+- id: human-cell-types
+  value: 411
+  unit: 1
+  organism: homo-sapiens
+  tissue: whole body
+  condition: adult; kinds told apart by shape and job, 145 of them nerve cells
+  method: a count from the literature
+  year: 2006
+  source: vickaryous2006
+  grade: estimated
+  note: The count rests on form and function, not on molecules. Older textbooks say about 200, and single-cell methods now give larger numbers. There is no agreed way to count.
+- id: hsc-division-human
+  value: 280
+  low: 175
+  high: 350
+  unit: day
+  organism: homo-sapiens
+  tissue: blood
+  condition: adults; the mean time between two divisions of one blood stem cell
+  method: from the slow drift of two cell families in women, with a model
+  year: 2011
+  source: catlin2011
+  grade: estimated
+  note: The range is the spread that the model allows.
+- id: hsc-division-mouse
+  value: 17.5
+  unit: day
+  organism: mus-musculus
+  tissue: blood
+  condition: the mean time between two divisions of one blood stem cell
+  method: comparison across species with one model
+  year: 2011
+  source: catlin2011
+  grade: estimated
+  note: Measured in the same study as hsc-division-human, for scale. Cat and monkey cells fall between the two.

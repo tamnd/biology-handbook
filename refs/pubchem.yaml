@@ -1,0 +1,9 @@
+key: pubchem
+type: database
+authors: [National Center for Biotechnology Information]
+title: 'PubChem Compound Database'
+publisher: National Library of Medicine, United States
+year: 2026
+url: https://pubchem.ncbi.nlm.nih.gov
+open: true
+note: The formula and the molar mass of each small molecule were read from its PubChem compound record. Epinephrine is CID 5816, cyclic AMP is CID 6076.
