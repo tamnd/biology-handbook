@@ -305,6 +305,12 @@
   common:
     en: starlet sea anemone
   taxid: 45351
+- id: nicotiana-tabacum
+  name: Nicotiana tabacum
+  common:
+    en: cultivated tobacco
+    vi: cây thuốc lá
+  taxid: 4097
 - id: octopus-vulgaris
   name: Octopus vulgaris
   common:
