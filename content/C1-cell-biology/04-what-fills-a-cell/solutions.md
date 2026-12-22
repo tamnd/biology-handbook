@@ -103,7 +103,7 @@ Protein; about 78 percent; DNA is about 3 percent, so importance is not mass.
 ::: solution exr:read-chart
 1. Protein, at 55 percent.
 2. $55 + 20 + 3.1 = 78.1$, so about 78 percent of the dry mass is protein, RNA and DNA together.
-3. DNA is only about 3 percent of the dry mass, though it holds the whole plan. A thing can be vital and still weigh little: the plan is small, the machines built from it are large.
+3. DNA is only about 3 percent of the dry mass, though it holds the whole plan. A thing can matter and still weigh little: the plan is small, the machines built from it are large.
 :::
 
 ::: answer exr:dry-a-fruit
@@ -125,7 +125,7 @@ About \qty{1.2e8}{}; about \qty{3e8}{} sodium ions, which the cell pumps out; th
 :::
 
 ::: answer exr:count-protein
-\qty{1.65e-13}{g}; about \qty{3.3e6}{}; about 800 copies each on average, with a very wide spread.
+\qty{1.65e-13}{g}; about \qty{3.3e6}{}; about 800 copies each on average, with a wide spread.
 :::
 
 ::: solution exr:count-protein
@@ -135,7 +135,7 @@ About \qty{1.2e8}{}; about \qty{3e8}{} sodium ions, which the cell pumps out; th
 :::
 
 ::: answer exr:spacing
-About \qty{3.3e-7}{\micro m^3} each; a spacing of about \qty{7}{nm}; about the size of a protein, so very crowded.
+About \qty{3.3e-7}{\micro m^3} each; a spacing of about \qty{7}{nm}; about the size of a protein, so crowded.
 :::
 
 ::: solution exr:spacing
@@ -179,38 +179,30 @@ Potato 79 percent water, apple 85 percent; apple has more, by 6 points; apple dr
 $\frac{N_w \cdot 18}{N_p \cdot 30000}$; $N_w/N_p \approx 6900$; water is light, so many are needed to make up most of the mass.
 :::
 
-::: solution exr:by-mass-by-count
-1. The water mass is $N_w \cdot 18$ and the protein mass is $N_p \cdot 30000$, in grams per mole times a count, so the ratio is $\frac{N_w \cdot 18}{N_p \cdot 30000}$.
-2. Set the ratio equal to $70/17$: $\frac{N_w \cdot 18}{N_p \cdot 30000} = \frac{70}{17}$, so $\frac{N_w}{N_p} = \frac{70}{17} \cdot \frac{30000}{18} \approx 4.1 \times 1670 \approx 6900$.
-3. Each water molecule is light, about one sixteen-hundredth of a protein. So it takes thousands of them to match the mass of one protein, and the cell holds thousands more of them than of proteins.
+::: hint exr:by-mass-by-count
+Write each mass as a count times its molar mass, so the mass ratio is $\frac{N_w \cdot 18}{N_p \cdot 30000}$. Set that ratio equal to $70/17$ and rearrange for $N_w / N_p$. For the last part, think how light one water molecule is next to one protein.
 :::
 
 ::: answer exr:census-from-data
 The counts match; by count water, potassium and glutamate lead; by mass protein, RNA and lipid lead; they differ because mass is count times molar mass.
 :::
 
-::: solution exr:census-from-data
-1. Potassium at \qty{0.2}{mol/L} gives about \qty{1.2e8}{}, and glutamate at \qty{0.1}{mol/L} about \qty{6e7}{}. These match the counts of @sec:counting-the-molecules.
-2. By count the leaders are water, then potassium, then glutamate: the small things.
-3. By mass the leaders are protein, then RNA, then lipid: the big things. The two lists differ because the mass of a kind is its count times the mass of one molecule, and the big molecules are thousands of times heavier.
+::: hint exr:census-from-data
+Turn each concentration into a count with $N = c\,V\,N_A$ and $V = \qty{1e-15}{L}$, and check your potassium and glutamate counts against @sec:counting-the-molecules. Then sort the kinds once by count and once by mass. The two orders differ because the mass of a kind is its count times the mass of one molecule, and the big molecules are far heavier.
 :::
 
 ::: answer exr:excluded-room
 About a third more, a factor of 1.33; the extra effect is that the crowd pushes molecules together more strongly than the simple share suggests; an inert crowder fills space without joining in.
 :::
 
-::: solution exr:excluded-room
-1. The free space is three quarters of the volume, so the same molecules are now in $3/4$ of the room. That raises their concentration by the factor $1 / 0.75 \approx 1.33$, about a third more.
-2. The simple picture leaves out the excluded-volume effect: large molecules shoulder the others together far more strongly than the plain share of volume suggests, especially for reactions that free up room. This is why real rates rise by much more than a third.
-3. A large, inert molecule takes up room and so crowds the others, but it takes no part in the reaction, so it mimics the crowd of the cell without changing the chemistry under test.
+::: hint exr:excluded-room
+If a quarter of the room is blocked, the free space is three quarters, so the concentration in that space rises by the factor $1 / 0.75$. For part 2, the simple picture leaves out the excluded-volume effect of @prin:crowding, which pushes molecules together harder than the plain share of volume suggests. For part 3, ask what an inert filler changes and what it leaves untouched.
 :::
 
 ::: answer exr:ribosome-range
 About \qty{1.4e6}{} amino acids each second; about \qty{9e8}{} amino acids in all; about 10 minutes, a large part of a division time, so many ribosomes are needed.
 :::
 
-::: solution exr:ribosome-range
-1. $72000 \times 20 = \qty{1.44e6}{}$ amino acids each second.
-2. $\qty{3e6}{} \times 300 = \qty{9e8}{}$ amino acids in a full set of proteins.
-3. $\qty{9e8}{} / \qty{1.44e6}{} \approx 625$ seconds, about 10 minutes. A fast cell divides in perhaps 20 to 60 minutes, so building its proteins takes a large part of its life. With fewer ribosomes it could not keep up, which is why a fast cell is packed with them.
+::: hint exr:ribosome-range
+For the rate, multiply the fast cell's ribosome count by 20 amino acids each second. For the total, multiply 3 million proteins by 300 amino acids each. Divide the total by the rate to get the time, then compare it with a division time of 20 to 60 minutes to see why so many ribosomes are needed.
 :::

@@ -2,11 +2,11 @@
 title: Ions and small molecules
 ---
 
-The soluble pool is only a few percent of the dry mass, but it is where the first guess put the whole cell, so it is worth a careful look. Dissolve a salt in water and it comes apart into ions, charged atoms or groups. The sea is full of sodium and chloride, the two ions of table salt. You might expect the inside of a cell, which came from the sea long ago, to be the same. It is not. A cell sorts its ions with care, and the set inside is quite unlike the sea or the blood.
+The soluble pool is only a few percent of the dry mass, but it is where the first guess put the whole cell, so it is worth a careful look. Dissolve a salt in water and it comes apart into ions, charged atoms or groups. The sea is full of sodium and chloride, the two ions of table salt. You might expect the inside of a cell, which came from the sea long ago, to be the same. It is not. A cell sorts its ions with care, and the set inside is unlike the sea or the blood.
 
 ## Potassium in, sodium out
 
-The main positive ion inside a cell is not sodium but potassium. In *Escherichia coli* the potassium inside is about \qty{0.2}{mol/L} when the cell grows in weak surroundings, and it rises above \qty{0.9}{mol/L} when the surroundings are strong [@cayley1991]. Sodium, so common outside, is kept low inside. The cell spends energy to push sodium out and let potassium in, against the way that diffusion alone would carry them.
+The main positive ion inside a cell is not sodium but potassium. In *Escherichia coli* the potassium inside is about \qty{0.2}{mol/L} when the cell grows in weak surroundings, and it rises above \qty{0.9}{mol/L} when the surroundings are strong [@cayley1991]. Sodium, so common outside, is kept low inside. The cell spends energy to push sodium out and let potassium in, against the way that diffusion by itself would carry them.
 
 ::: evidence ev:cell-ions (Which ions fill a bacterium?)
 *Question.* What are the main ions inside a cell, and how do their amounts change when the surroundings change?
@@ -15,7 +15,7 @@ The main positive ion inside a cell is not sodium but potassium. In *Escherichia
 
 *Control.* They measured the water volume in the same cells, so the concentration is inside water and not an average over the cell and the medium around it.
 
-*Result.* Potassium was the main positive ion at every strength, from about \qty{0.2}{mol/L} up to about \qty{0.9}{mol/L} as the surroundings grew stronger. Glutamate, a small negative molecule, was the main free negative ion and rose with the potassium. Sodium and chloride stayed low.
+*Result.* Potassium was the main positive ion at every strength, from about \qty{0.2}{mol/L} up to about \qty{0.9}{mol/L} as the surroundings grew stronger [@cayley1991]. Glutamate, a small negative molecule, was the main free negative ion and rose with the potassium. Sodium and chloride stayed low.
 
 *Rules out.* It rules out the idea that the inside of a cell has the same ions as the sea or the blood around it.
 
@@ -36,7 +36,7 @@ So the cell does not float in salt water. It floats in potassium glutamate, with
 
 ## Calcium and magnesium
 
-Two more ions matter, in opposite ways. Calcium is kept very low inside, far lower than outside. The cell holds it down so that a small rise can act as a signal, the way a quiet room lets you hear a whisper. Magnesium is present in fair amount, but most of it is not free: it clings to the ribosomes and to other molecules that carry negative charge, and holds their shape. So the free magnesium is much less than the total.
+Two more ions matter, in opposite ways. Calcium is kept low inside, far lower than outside. The cell holds it down so that a small rise can act as a signal, the way a quiet room lets you hear a whisper. Magnesium is present in fair amount, but most of it is not free: it clings to the ribosomes and to other molecules that carry negative charge, and holds their shape. So the free magnesium is much less than the total.
 
 The rest of the soluble pool is the small molecules of the cell at work: the amino acids waiting to be joined into proteins, the nucleotides waiting to be joined into RNA and DNA, the sugars that carry energy, and the many go-betweens of the reactions. Each is at a low concentration on its own. Together they add up to the few percent of @fig:dry-mass-shares.
 

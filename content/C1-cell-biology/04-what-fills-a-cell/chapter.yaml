@@ -1,6 +1,6 @@
 title: What fills a cell
 budget: 30
-concepts: [cytosol, macromolecule, molecular-crowding]
+concepts: [cytosol, molecular-crowding]
 figures: [c1-04-opening, c1-04-chapter-map, c1-04-water-shell, c1-04-dry-mass-shares, c1-04-charge-balance, c1-04-census, c1-04-crowd-diffusion, c1-04-across-scales, c1-04-summary, c1-04-lab-setup, c1-04-lab-plot, c1-04-data-plot, c1-04-exr-drying]
 sims: []
 data: [ecoli-contents]

@@ -44,17 +44,12 @@
 - id: cytosol
   term:
     en: cytosol
-  home: C1/04-what-fills-a-cell
-  prerequisites: [cell]
-- id: macromolecule
-  term:
-    en: macromolecule
-  home: C1/04-what-fills-a-cell
+  home: C1/04-what-fills-a-cell/01-mostly-water
   prerequisites: [cell]
 - id: molecular-crowding
   term:
     en: molecular crowding
-  home: C1/04-what-fills-a-cell
+  home: C1/04-what-fills-a-cell/05-the-crowded-cell
   prerequisites: [macromolecule, diffusion-time]
 - id: osmosis
   term:

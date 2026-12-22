@@ -11,7 +11,7 @@ Start with the part that the first guess gets right. Weigh a batch of living cel
 
 *Control.* Dry a sample that you have already dried. Its mass must not fall again, or the oven is still driving off something else.
 
-*Result.* For cells grown in the laboratory the water is close to 70 percent of the wet mass, so the dry mass is close to 30 percent. The same method on a potato gives about 79 percent water, and on a slice of apple about 85 percent.
+*Result.* For cells grown in the laboratory the water is close to 70 percent of the wet mass, so the dry mass is close to 30 percent [@milo2015]. The same method on a potato gives about 79 percent water [@usda-fdc-potato], and on a slice of apple about 85 percent.
 
 *Rules out.* It rules out the idea that a cell is almost all solid, like a grain of sand. Most of the mass is water.
 

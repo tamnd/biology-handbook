@@ -79,7 +79,7 @@ The data set `ecoli-contents` holds the numbers of this chapter in one table: th
 :::
 
 ::: figure fig:data-plot {fig=c1-04-data-plot width=0.9 alt="Two small panels side by side. Left: the dry-mass bar, protein the largest part, built from the data set. Right: the census on a scale that climbs by factors of ten, water at the top and the single DNA loop at the bottom. Both are marked as built from ecoli-contents."}
-The two pictures of the chapter, both built from the one data set. Left: where the dry mass is. Right: how many of each molecule there are. The same cell looks very different by mass and by count.
+The two pictures of the chapter, both built from the one data set. Left: where the dry mass is. Right: how many of each molecule there are. The same cell looks different by mass and by count.
 :::
 
 ::: check chk:potato-count

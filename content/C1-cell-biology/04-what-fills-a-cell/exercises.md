@@ -41,7 +41,7 @@ The dry mass of the cell is \qty{0.3}{pg}, and protein is 55 percent of it. Take
 
 1. What is the mass of protein in the cell?
 2. How many protein molecules is this?
-3. The cell makes about 4,000 different kinds of protein. On average, how many copies of each kind are there? Name one reason the true spread is very wide.
+3. The cell makes about 4,000 different kinds of protein. On average, how many copies of each kind are there? Name one reason the true spread is wide.
 :::
 
 ::: exercise exr:spacing {level=2 kind=estimation}

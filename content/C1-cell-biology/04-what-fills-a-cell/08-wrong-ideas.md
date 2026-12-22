@@ -13,7 +13,7 @@ Life began in the sea, so it seems fair. But a cell keeps sodium and chloride lo
 :::
 
 ::: misconception mis:water-is-filler (The water is just filler and does nothing)
-Water fills the space, but it is also the solvent in which every reaction runs and through which every molecule moves. Take it away and the cell does nothing, like a dry seed. A part of the water is held around the big molecules and is not free (@prin:mostly-water).
+Water fills the space, but it is also the solvent in which every reaction runs and through which every molecule moves. Take it away and the cell does nothing, like a dry seed. A part of the water is held around the big molecules and is not free. @sec:mostly-water has the detail.
 :::
 
 ::: misconception mis:protein-most-common (Protein is the most common molecule in a cell)
@@ -25,5 +25,5 @@ Being the most important does not make it the heaviest. DNA is only about 3 perc
 :::
 
 ::: misconception mis:crowding-is-bad (Crowding is clutter that gets in the cell's way)
-Crowding does slow the big molecules down. But it also pushes molecules together, so that folding, binding and assembly happen more readily than in a clean tube. The cell works in the crowd, not in spite of it (@prin:crowding).
+Crowding does slow the big molecules down. But it also pushes molecules together, so that folding, binding and assembly happen more readily than in a clean tube. The cell works in the crowd, not in spite of it. @sec:the-crowded-cell has the detail.
 :::
