@@ -1,0 +1,14 @@
+component,class,dry_mass_pct,count_per_cell,conc_mM,condition,grade,source,doi,note
+water,small molecule,,2.0e10,,"cell of about 1 um3, 70 percent water",estimated,milo2015,10.1201/9780429258770,Water is 70 percent of the wet mass. It is removed before the dry mass is weighed.
+protein,macromolecule,55,3.0e6,,"dry-mass share: strain B/r, 40 min doubling, 37 C; count: cell of about 1 um3",measured,milo2015,10.1201/9780429258770,The count is 2 to 4 million. The primary dry-mass table is Neidhardt 1990.
+RNA,macromolecule,20,,,"strain B/r, 40 min doubling, 37 C",measured,milo2015,10.1201/9780429258770,Most of the RNA is in ribosomes.
+ribosome,macromolecule,,1.8e4,,"cell of about 1 um3, moderate growth",measured,bremer1996,10.1128/ecosal.5.2.3,"The count is 8,000 at slow growth and 72,000 at fast growth."
+messenger RNA,macromolecule,,3.0e3,,growing cell,estimated,milo2015,10.1201/9780429258770,A few thousand messenger RNA molecules at any moment.
+DNA,macromolecule,3.1,1,,one chromosome of 4.64 million base pairs,measured,milo2015,10.1201/9780429258770,One or two copies of the chromosome in a growing cell.
+lipid,macromolecule,9.1,,,"strain B/r, 40 min doubling, 37 C",measured,milo2015,10.1201/9780429258770,Most of the lipid is in the two membranes.
+lipopolysaccharide,macromolecule,3.4,,,"strain B/r, 40 min doubling, 37 C",measured,milo2015,10.1201/9780429258770,On the outer face of the outer membrane.
+cell wall (murein),macromolecule,2.5,,,"strain B/r, 40 min doubling, 37 C",measured,milo2015,10.1201/9780429258770,The mesh that lies between the two membranes.
+glycogen,macromolecule,2.5,,,"strain B/r, 40 min doubling, 37 C",measured,milo2015,10.1201/9780429258770,A store of sugar.
+potassium ion,ion,,1.4e8,230,"strain K-12, glucose minimal medium, low osmolarity",measured,cayley1991,10.1016/0022-2836(91)90212-O,"The main positive ion. 0.23 molal at low osmolarity, rising to 0.93 molal at high osmolarity."
+glutamate,metabolite,,1.0e8,100,"strain K-12, glucose minimal medium, low osmolarity",rule of thumb,cayley1991,10.1016/0022-2836(91)90212-O,The main free negative ion of the cell.
+other small molecules and ions,small molecule,4.0,,,dry-mass share of the soluble pool,measured,milo2015,10.1201/9780429258770,"Free amino acids, nucleotides, sugars, and the ions magnesium, sodium and chloride."
