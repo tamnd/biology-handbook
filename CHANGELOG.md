@@ -4,6 +4,17 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.1.8 (2026-12-23)
+
+### Added
+
+- Chapter 8 of Volume C1 Cell Biology, "The export route", with its figures. It follows a protein from the endoplasmic reticulum through the folding and quality check, along the journey to the Golgi apparatus, into packing and release by exocytosis, and the mannose-6-phosphate tag that turns a lysosome enzyme aside.
+
+### Changed
+
+- The labels of chapter 8 take the prefix c1-08, and its lab, across-scales and wrong-ideas section files take the chapter slug. The in-text references move with them.
+- The grid figure of the protein-places lab is redrawn with matching alt text and caption. It shows one row for each of nine genes and one column for each place a protein can sit, split into the six proteins on the route and the three of the cytosol and the skeleton.
+
 ## v0.1.7 (2026-12-23)
 
 ### Added
