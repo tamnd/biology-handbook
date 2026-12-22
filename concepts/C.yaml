@@ -63,6 +63,31 @@
     en: selective permeability
   home: C1/06-in-and-out/02-across-the-membrane
   prerequisites: [diffusion]
+- id: amphipathic
+  term:
+    en: amphipathic
+  home: C1/05-the-skin-of-the-cell/01-a-molecule-with-two-ends
+  prerequisites: [cell-membrane]
+- id: lipid-bilayer
+  term:
+    en: lipid bilayer
+  home: C1/05-the-skin-of-the-cell/02-the-sheet-that-builds-itself
+  prerequisites: [phospholipid]
+- id: membrane-protein
+  term:
+    en: membrane protein
+  home: C1/05-the-skin-of-the-cell/03-a-mosaic-of-proteins
+  prerequisites: [lipid-bilayer]
+- id: fluid-mosaic-model
+  term:
+    en: fluid mosaic model
+  home: C1/05-the-skin-of-the-cell/03-a-mosaic-of-proteins
+  prerequisites: [lipid-bilayer, membrane-protein]
+- id: membrane-fluidity
+  term:
+    en: membrane fluidity
+  home: C1/05-the-skin-of-the-cell/04-the-membrane-is-a-fluid
+  prerequisites: [fluid-mosaic-model, random-walk]
 - id: osmosis
   term:
     en: osmosis
