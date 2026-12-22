@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.41pt" height="79.5pt" viewBox="0 0 322.41 79.5">
-<!-- figure c1-07-lab-setup from figs/C1/c1-07-lab-setup.py, function lab_setup; fig:lab-setup -->
-<metadata id="m3-figure">{"name": "c1-07-lab-setup", "source": "figs/C1/c1-07-lab-setup.py", "function": "lab_setup", "labels": ["fig:lab-setup"], "sha256": "dbc27feae95daff5110c27e23c7a3adfce2e1c579f7d63f110f995114fc9d3e9", "alt": "Four steps of a home DNA extraction. A chopped onion in salty soapy water in a warm bath. The mush poured through a strainer into a second glass. Cold spirit layered gently on top. A wooden stick lifting a white stringy clump from the boundary between the layers."}</metadata>
+<!-- figure c1-07-lab-setup from figs/C1/c1-07-lab-setup.py, function lab_setup; fig:c1-07-lab-setup -->
+<metadata id="m3-figure">{"name": "c1-07-lab-setup", "source": "figs/C1/c1-07-lab-setup.py", "function": "lab_setup", "labels": ["fig:c1-07-lab-setup"], "sha256": "dbc27feae95daff5110c27e23c7a3adfce2e1c579f7d63f110f995114fc9d3e9", "alt": "Four steps of a home DNA extraction. A chopped onion in salty soapy water in a warm bath. The mush poured through a strainer into a second glass. Cold spirit layered gently on top. A wooden stick lifting a white stringy clump from the boundary between the layers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

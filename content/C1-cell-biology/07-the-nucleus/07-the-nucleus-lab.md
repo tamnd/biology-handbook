@@ -6,9 +6,9 @@ There are two pieces of work here. In the first you pull real DNA out of an onio
 
 ## See the thread
 
-You cannot see one DNA molecule: it is two nanometres thick, far below what any light microscope shows (Chapter 1 of this volume). But a cell holds two metres of it, and a chunk of onion holds millions of cells. Break open all those cells at once, and the threads clump together into a mass large enough to see and to lift. @fig:lab-setup shows the steps.
+You cannot see one DNA molecule: it is two nanometres thick, far below what any light microscope shows (Chapter 1 of this volume). But a cell holds two metres of it, and a chunk of onion holds millions of cells. Break open all those cells at once, and the threads clump together into a mass large enough to see and to lift. @fig:c1-07-lab-setup shows the steps.
 
-::: figure fig:lab-setup {fig=c1-07-lab-setup width=0.95 alt="Four steps left to right. 1: a chopped onion in a glass with salty soapy water, standing in a warm water bath. 2: the mush being poured through a strainer into a second glass. 3: cold clear spirit being poured gently down the tilted side of the glass, forming a layer on top of the onion liquid. 4: a wooden stick lifting a white stringy clump from the boundary between the two layers."}
+::: figure fig:c1-07-lab-setup {fig=c1-07-lab-setup width=0.95 alt="Four steps left to right. 1: a chopped onion in a glass with salty soapy water, standing in a warm water bath. 2: the mush being poured through a strainer into a second glass. 3: cold clear spirit being poured gently down the tilted side of the glass, forming a layer on top of the onion liquid. 4: a wooden stick lifting a white stringy clump from the boundary between the two layers."}
 Pulling DNA from an onion. Salt and washing-up liquid break the cells open and free the DNA. Cold spirit, poured on top, makes the DNA clump into white threads at the boundary, where you can lift them out. Not to scale.
 :::
 
@@ -42,7 +42,7 @@ An adult chops the onion and handles the spirit. Surgical spirit and other stron
 *Next.* Try the same steps with a strawberry or a kiwi fruit, mashed. Soft fruit often gives a larger clump than onion. Ask why that might be.
 :::
 
-::: figure fig:lab-strands {fig=c1-07-lab-strands width=0.7 alt="A close view of the boundary in the glass. Below, the pale onion liquid. Above, the clear spirit. At the line between them, white cloudy strings rise and tangle, some caught on a wooden skewer being pulled up."}
+::: figure fig:c1-07-lab-strands {fig=c1-07-lab-strands width=0.7 alt="A close view of the boundary in the glass. Below, the pale onion liquid. Above, the clear spirit. At the line between them, white cloudy strings rise and tangle, some caught on a wooden skewer being pulled up."}
 What you should see: a white, cloudy tangle of threads at the boundary, rising into the spirit. It is the clumped DNA of a great many cells, not one molecule. The photograph is of a typical result, not from our kit.
 :::
 
@@ -62,19 +62,19 @@ A human cell holds about two metres of DNA (@sec:two-metres-in-a-tiny-box). Does
 3. Draw the length on a line with powers of ten, from \qty{1}{mm} to \qty{100}{m}. Put each living thing on it.
 4. Mark your ranking from the prediction beside the true one. Where were you wrong?
 
-*What could be wrong.* These are the lengths for one set of chromosomes. A body cell holds two sets, so double the number if you want the amount in a human body cell. The genomes were read in different years and by different methods, and some still have small gaps. A length on its own says nothing about the number of genes: @sec:across-scales takes that up.
+*What could be wrong.* These are the lengths for one set of chromosomes. A body cell holds two sets, so double the number if you want the amount in a human body cell. The genomes were read in different years and by different methods, and some still have small gaps. A length on its own says nothing about the number of genes: @sec:the-nucleus-across-scales takes that up.
 
 *Next.* Add the onion to your line. An onion holds far more DNA than a human, about sixteen thousand million base pairs for each set. Find a source for that number, and say how sure you are of it.
 :::
 
-::: figure fig:data-lengths {fig=c1-07-data-lengths width=0.95 alt="A line with powers of ten from 1 millimetre to 100 metres. Points on it: E. coli near 1.6 millimetres, yeast near 4 millimetres, the worm near 33 millimetres, rice near 132 millimetres, a human near 1 metre for one set, and the fork fern far to the right near 54 metres. A faint human figure marks the human point for scale."}
+::: figure fig:c1-07-data-lengths {fig=c1-07-data-lengths width=0.95 alt="A line with powers of ten from 1 millimetre to 100 metres. Points on it: E. coli near 1.6 millimetres, yeast near 4 millimetres, the worm near 33 millimetres, rice near 132 millimetres, a human near 1 metre for one set, and the fork fern far to the right near 54 metres. A faint human figure marks the human point for scale."}
 The length of the DNA thread in one set of chromosomes, across living things. The fork fern holds about fifty times the length that a human does. More DNA does not mean a more complex living thing.
 :::
 
-::: check chk:worm-length
+::: check chk:c1-07-worm-length
 Baker's yeast holds about 12 million base pairs in one set. Show that its DNA thread is about \qty{4}{mm} long.
 :::
 
-::: check chk:double-the-set
+::: check chk:c1-07-double-the-set
 The lab works with one set of chromosomes. The opening of @sec:two-metres-in-a-tiny-box used two metres for a human cell. Which number did it use for the human, one set or two, and why?
 :::

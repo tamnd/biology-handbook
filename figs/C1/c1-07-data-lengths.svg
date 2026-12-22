@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.53pt" height="67.6pt" viewBox="0 0 336.53 67.6">
-<!-- figure c1-07-data-lengths from figs/C1/c1-07-data-lengths.py, function data_lengths; fig:data-lengths -->
-<metadata id="m3-figure">{"name": "c1-07-data-lengths", "source": "figs/C1/c1-07-data-lengths.py", "function": "data_lengths", "labels": ["fig:data-lengths"], "sha256": "1197b8217ab38f1877d90cbc1355fa563e37593ce54a35bbf87af1461003207c", "alt": "A line of powers of ten from one millimetre to one hundred metres. Six points: E. coli near 1.6 mm, yeast near 4 mm, the worm C. elegans near 33 mm, rice near 132 mm, human near 1.0 m marked with a faint human figure, and the fork fern near 55 m. The fern is about fifty times the human length."}</metadata>
+<!-- figure c1-07-data-lengths from figs/C1/c1-07-data-lengths.py, function data_lengths; fig:c1-07-data-lengths -->
+<metadata id="m3-figure">{"name": "c1-07-data-lengths", "source": "figs/C1/c1-07-data-lengths.py", "function": "data_lengths", "labels": ["fig:c1-07-data-lengths"], "sha256": "1197b8217ab38f1877d90cbc1355fa563e37593ce54a35bbf87af1461003207c", "alt": "A line of powers of ten from one millimetre to one hundred metres. Six points: E. coli near 1.6 mm, yeast near 4 mm, the worm C. elegans near 33 mm, rice near 132 mm, human near 1.0 m marked with a faint human figure, and the fork fern near 55 m. The fern is about fifty times the human length."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

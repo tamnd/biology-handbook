@@ -8,9 +8,9 @@ Does a cell throw away the genes it does not use, or does it keep the whole book
 
 ## A nucleus put back to the start
 
-In the 1950s and 1960s a way was found to ask exactly that. Take an egg, which can grow into a whole animal. Destroy its own nucleus. Then put in the nucleus of a specialised cell, taken from a tadpole. If that nucleus still holds every gene, the egg should grow into a normal animal. If the nucleus has lost the genes it was not using, the egg should fail. John Gurdon did this with the frog *Xenopus laevis*. @fig:gurdon shows the steps.
+In the 1950s and 1960s a way was found to ask exactly that. Take an egg, which can grow into a whole animal. Destroy its own nucleus. Then put in the nucleus of a specialised cell, taken from a tadpole. If that nucleus still holds every gene, the egg should grow into a normal animal. If the nucleus has lost the genes it was not using, the egg should fail. John Gurdon did this with the frog *Xenopus laevis*. @fig:c1-07-gurdon shows the steps.
 
-::: figure fig:gurdon {fig=c1-07-gurdon width=1 alt="Four steps drawn in a row. First, ultraviolet light is aimed at a frog egg to destroy its nucleus. Second, a fine pipette lifts a nucleus from a gut cell of a swimming tadpole. Third, that nucleus is pushed into the egg. Fourth, the egg divides, and in a few cases grows into a new swimming tadpole and then an adult frog."}
+::: figure fig:c1-07-gurdon {fig=c1-07-gurdon width=1 alt="Four steps drawn in a row. First, ultraviolet light is aimed at a frog egg to destroy its nucleus. Second, a fine pipette lifts a nucleus from a gut cell of a swimming tadpole. Third, that nucleus is pushed into the egg. Fourth, the egg divides, and in a few cases grows into a new swimming tadpole and then an adult frog."}
 The nuclear transfer of @ev:gurdon-transfer. The egg keeps all its own machinery; only its nucleus is replaced, by one from a cell that was already a gut cell. A few such eggs grew into normal frogs.
 :::
 
@@ -40,10 +40,10 @@ The specialised cells of a body hold the same DNA, copied whole at each division
 
 Hold on to the picture of a book. Every cell owns the same thick book. A liver cell reads the liver chapters and leaves the rest closed. A nerve cell reads the nerve chapters. The words on the closed pages are still there, in order, ready. To understand how this works you must open the nucleus and see three things: the skin that wraps the book and the gates in it, the sheer length of the thread, and the way the thread is folded so that the right page can still be found.
 
-::: check chk:clone
+::: check chk:c1-07-clone
 A gardener cuts a shoot from a plant and grows a whole new plant from it. How is this like the experiment of @ev:gurdon-transfer? What does it tell you about the cells of the shoot?
 :::
 
-::: check chk:lost-genes
+::: check chk:c1-07-lost-genes
 Suppose a liver cell did throw away its nerve genes as it became a liver cell. Name one result of @ev:gurdon-transfer or of the work after it that this idea cannot explain.
 :::

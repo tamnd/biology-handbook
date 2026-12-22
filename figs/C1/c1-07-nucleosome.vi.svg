@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="234.79pt" height="186.02pt" viewBox="0 0 234.79 186.02">
-<!-- figure c1-07-nucleosome from figs/C1/c1-07-nucleosome.py, function nucleosome; fig:nucleosome -->
-<metadata id="m3-figure">{"name": "c1-07-nucleosome", "source": "figs/C1/c1-07-nucleosome.py", "function": "nucleosome", "labels": ["fig:nucleosome"], "sha256": "84cdc95fa6af18f1b3022555b7f38803d1e3247f4ba3652ffdbece8c0a661eaf", "sidecar": "f975ff08a49a540a714ef96912ef99aa88e006ee8dc3d51b8b2a212433a7c92c", "alt": "One nucleosome. A squat cylinder of eight histone chains, with a ribbon of double-stranded DNA wound a little under two turns around its rim. A short free linker of DNA leads on to a faint next spool."}</metadata>
+<!-- figure c1-07-nucleosome from figs/C1/c1-07-nucleosome.py, function nucleosome; fig:c1-07-nucleosome -->
+<metadata id="m3-figure">{"name": "c1-07-nucleosome", "source": "figs/C1/c1-07-nucleosome.py", "function": "nucleosome", "labels": ["fig:c1-07-nucleosome"], "sha256": "84cdc95fa6af18f1b3022555b7f38803d1e3247f4ba3652ffdbece8c0a661eaf", "sidecar": "f975ff08a49a540a714ef96912ef99aa88e006ee8dc3d51b8b2a212433a7c92c", "alt": "One nucleosome. A squat cylinder of eight histone chains, with a ribbon of double-stranded DNA wound a little under two turns around its rim. A short free linker of DNA leads on to a faint next spool."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

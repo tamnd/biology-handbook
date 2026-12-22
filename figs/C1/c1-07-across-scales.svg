@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.21pt" height="93.04pt" viewBox="0 0 346.21 93.04">
-<!-- figure c1-07-across-scales from figs/C1/c1-07-across-scales.py, function across_scales; fig:across-scales -->
-<metadata id="m3-figure">{"name": "c1-07-across-scales", "source": "figs/C1/c1-07-across-scales.py", "function": "across_scales", "labels": ["fig:across-scales"], "sha256": "bc9c12082ad732a99889fa5bbc134e457682861db2b5444124e81f5435e917d5", "alt": "Five stops on a line. A virus, a tiny ring of genes with no cell. A bacterium with its DNA looped free, no nucleus. A yeast cell with a small walled nucleus. A human cell with a large nucleus of folded chromosomes. A fern cell with a huge nucleus. Under each, the DNA length: a few genes, about one millimetre, about four millimetres, about two metres, about one hundred metres."}</metadata>
+<!-- figure c1-07-across-scales from figs/C1/c1-07-across-scales.py, function across_scales; fig:c1-07-across-scales -->
+<metadata id="m3-figure">{"name": "c1-07-across-scales", "source": "figs/C1/c1-07-across-scales.py", "function": "across_scales", "labels": ["fig:c1-07-across-scales"], "sha256": "bc9c12082ad732a99889fa5bbc134e457682861db2b5444124e81f5435e917d5", "alt": "Five stops on a line. A virus, a tiny ring of genes with no cell. A bacterium with its DNA looped free, no nucleus. A yeast cell with a small walled nucleus. A human cell with a large nucleus of folded chromosomes. A fern cell with a huge nucleus. Under each, the DNA length: a few genes, about one millimetre, about four millimetres, about two metres, about one hundred metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

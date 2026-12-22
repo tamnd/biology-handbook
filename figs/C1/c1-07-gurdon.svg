@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.79pt" height="70.29pt" viewBox="0 0 364.79 70.29">
-<!-- figure c1-07-gurdon from figs/C1/c1-07-gurdon.py, function gurdon; fig:gurdon -->
-<metadata id="m3-figure">{"name": "c1-07-gurdon", "source": "figs/C1/c1-07-gurdon.py", "function": "gurdon", "labels": ["fig:gurdon"], "sha256": "2472265996c9c3a5a037206267176db9c77296a2c11b05870c47e305bb125673", "alt": "Four steps. A frog egg has its own nucleus destroyed by ultraviolet light. A fine pipette lifts a nucleus from a gut cell of a feeding tadpole. The nucleus is pushed into the egg. The egg divides and grows into a swimming tadpole and then an adult frog."}</metadata>
+<!-- figure c1-07-gurdon from figs/C1/c1-07-gurdon.py, function gurdon; fig:c1-07-gurdon -->
+<metadata id="m3-figure">{"name": "c1-07-gurdon", "source": "figs/C1/c1-07-gurdon.py", "function": "gurdon", "labels": ["fig:c1-07-gurdon"], "sha256": "2472265996c9c3a5a037206267176db9c77296a2c11b05870c47e305bb125673", "alt": "Four steps. A frog egg has its own nucleus destroyed by ultraviolet light. A fine pipette lifts a nucleus from a gut cell of a feeding tadpole. The nucleus is pushed into the egg. The egg divides and grows into a swimming tadpole and then an adult frog."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

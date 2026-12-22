@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340.05pt" height="201.27pt" viewBox="0 0 340.05 201.27">
-<!-- figure c1-07-chapter-map from figs/C1/c1-07-chapter-map.py, function chapter_map; fig:chapter-map -->
-<metadata id="m3-figure">{"name": "c1-07-chapter-map", "source": "figs/C1/c1-07-chapter-map.py", "function": "chapter_map", "labels": ["fig:chapter-map"], "sha256": "6b291a7f579620325478730ad809fd20224dcaa49c7044a7781f81d7647f59cb", "sidecar": "2bf5ab2209b3c1c4eb19ff08779f0e7692edb969f20ce065261f039c9919b6b1", "alt": "A path with six stops. Two cells with one book stands alone on the left and splits into three middle stops, the envelope and its gates, two metres in a box, and beads, fibres and chromosomes. The three join at the same book read in different ways, and the last stop asks where the picture stops. The lab hangs below the middle stops."}</metadata>
+<!-- figure c1-07-chapter-map from figs/C1/c1-07-chapter-map.py, function chapter_map; fig:c1-07-chapter-map -->
+<metadata id="m3-figure">{"name": "c1-07-chapter-map", "source": "figs/C1/c1-07-chapter-map.py", "function": "chapter_map", "labels": ["fig:c1-07-chapter-map"], "sha256": "6b291a7f579620325478730ad809fd20224dcaa49c7044a7781f81d7647f59cb", "sidecar": "2bf5ab2209b3c1c4eb19ff08779f0e7692edb969f20ce065261f039c9919b6b1", "alt": "A path with six stops. Two cells with one book stands alone on the left and splits into three middle stops, the envelope and its gates, two metres in a box, and beads, fibres and chromosomes. The three join at the same book read in different ways, and the last stop asks where the picture stops. The lab hangs below the middle stops."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

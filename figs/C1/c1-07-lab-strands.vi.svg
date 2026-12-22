@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="157.15pt" height="197.12pt" viewBox="0 0 157.15 197.12">
-<!-- figure c1-07-lab-strands from figs/C1/c1-07-lab-strands.py, function lab_strands; fig:lab-strands -->
-<metadata id="m3-figure">{"name": "c1-07-lab-strands", "source": "figs/C1/c1-07-lab-strands.py", "function": "lab_strands", "labels": ["fig:lab-strands"], "sha256": "72bf80f87e4f0159a99e4d4fee456be943c443759cdf86ebcaeaa574110e670a", "sidecar": "e9b7302ea0c523308e006605f43b0ba66dfad7019b7932579fd4967e9bf1552d", "alt": "A close view of the boundary in the glass. Below, the pale onion liquid. Above, the clear spirit. At the line between them, white cloudy strings rise and tangle, some caught on a wooden skewer being pulled up."}</metadata>
+<!-- figure c1-07-lab-strands from figs/C1/c1-07-lab-strands.py, function lab_strands; fig:c1-07-lab-strands -->
+<metadata id="m3-figure">{"name": "c1-07-lab-strands", "source": "figs/C1/c1-07-lab-strands.py", "function": "lab_strands", "labels": ["fig:c1-07-lab-strands"], "sha256": "72bf80f87e4f0159a99e4d4fee456be943c443759cdf86ebcaeaa574110e670a", "sidecar": "e9b7302ea0c523308e006605f43b0ba66dfad7019b7932579fd4967e9bf1552d", "alt": "A close view of the boundary in the glass. Below, the pale onion liquid. Above, the clear spirit. At the line between them, white cloudy strings rise and tangle, some caught on a wooden skewer being pulled up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

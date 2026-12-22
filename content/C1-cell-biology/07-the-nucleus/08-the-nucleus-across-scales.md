@@ -2,9 +2,9 @@
 title: Across scales
 ---
 
-Take two ideas of this chapter, "the whole book in every cell" and "read only part of it", and walk with them across life. @fig:across-scales shows the stops.
+Take two ideas of this chapter, "the whole book in every cell" and "read only part of it", and walk with them across life. @fig:c1-07-across-scales shows the stops.
 
-::: figure fig:across-scales {fig=c1-07-across-scales width=1 alt="Five stops on a line. A virus with a tiny ring of genes and no cell. A bacterium with its DNA looped free in the cytoplasm, no nucleus. A yeast cell with a small walled nucleus. A human cell with a large nucleus full of folded chromosomes. A fern cell with a huge nucleus holding fifty times the human length of DNA. Under each, the length of the DNA thread."}
+::: figure fig:c1-07-across-scales {fig=c1-07-across-scales width=1 alt="Five stops on a line. A virus with a tiny ring of genes and no cell. A bacterium with its DNA looped free in the cytoplasm, no nucleus. A yeast cell with a small walled nucleus. A human cell with a large nucleus full of folded chromosomes. A fern cell with a huge nucleus holding fifty times the human length of DNA. Under each, the length of the DNA thread."}
 From a virus to a fern. A bacterium keeps its DNA loose in the cell; from yeast upward the DNA is walled off in a nucleus. The length of the thread grows and shrinks across life without tracking how complex the living thing looks. Not to scale.
 :::
 

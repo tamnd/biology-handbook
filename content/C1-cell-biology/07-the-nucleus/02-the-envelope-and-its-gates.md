@@ -2,9 +2,9 @@
 title: The envelope and its gates
 ---
 
-The book is kept in a room with a wall around it. The wall is the **nuclear envelope**, and it is not one skin but two, one laid close inside the other, as in @fig:nuclear-envelope. Both are the same kind of lipid sheet as the skin of the cell, which you met in @sec:the-skin-of-the-cell. The outer sheet does not end at the nucleus: it runs straight on into the rough endoplasmic reticulum, the folded factory where many proteins are made. So the nucleus is not a free ball in the cell. Its wall is part of the same system of membranes.
+The book is kept in a room with a wall around it. The wall is the **nuclear envelope**, and it is not one skin but two, one laid close inside the other, as in @fig:c1-07-nuclear-envelope. Both are the same kind of lipid sheet as the skin of the cell, which you met in @sec:the-skin-of-the-cell. The outer sheet does not end at the nucleus: it runs straight on into the rough endoplasmic reticulum, the folded factory where many proteins are made. So the nucleus is not a free ball in the cell. Its wall is part of the same system of membranes.
 
-::: figure fig:nuclear-envelope {fig=c1-07-nuclear-envelope width=0.9 alt="A cut through the edge of a nucleus. Two parallel membranes, an inner and an outer, with a thin gap between them. The outer membrane flows away to the right into a folded sheet marked rough endoplasmic reticulum with small dots of ribosomes. Under the inner membrane is a fine criss-cross mesh marked the lamina. At intervals the two membranes join around a channel marked a pore. The DNA thread lies inside, some of it pressed against the lamina."}
+::: figure fig:c1-07-nuclear-envelope {fig=c1-07-nuclear-envelope width=0.9 alt="A cut through the edge of a nucleus. Two parallel membranes, an inner and an outer, with a thin gap between them. The outer membrane flows away to the right into a folded sheet marked rough endoplasmic reticulum with small dots of ribosomes. Under the inner membrane is a fine criss-cross mesh marked the lamina. At intervals the two membranes join around a channel marked a pore. The DNA thread lies inside, some of it pressed against the lamina."}
 The nuclear envelope, cut through. Two membranes, with the outer one running on into the endoplasmic reticulum. A fine mesh, the lamina, lines the inside and gives the nucleus its shape. Where the two membranes meet they leave a channel: a pore. Not to scale.
 :::
 
@@ -16,15 +16,15 @@ A wall with no doors would be useless, because the DNA must be read, and the thi
 
 Each pore is built from about thirty kinds of protein, called nucleoporins, present in many copies, so that one pore holds several hundred protein chains in all [@ori2013]. They are set in a ring with an eightfold pattern: the same block of parts repeats eight times around the channel, like the spokes of a wheel [@mmegias]. The middle of the ring is not an open hole. It is filled with a loose tangle of protein ends that acts as a sieve.
 
-::: figure fig:pore-cutaway {fig=c1-07-pore-cutaway width=0.85 alt="A nuclear pore seen from two sides. On the left, the view from the cytoplasm: a ring with eight repeated blocks around a central opening. On the right, a cut through the ring showing it spanning both membranes, with fibrils reaching up on the cytoplasm side and a basket hanging on the nucleus side. The central channel is filled with a hatched tangle marked the sieve."}
+::: figure fig:c1-07-pore-cutaway {fig=c1-07-pore-cutaway width=0.85 alt="A nuclear pore seen from two sides. On the left, the view from the cytoplasm: a ring with eight repeated blocks around a central opening. On the right, a cut through the ring showing it spanning both membranes, with fibrils reaching up on the cytoplasm side and a basket hanging on the nucleus side. The central channel is filled with a hatched tangle marked the sieve."}
 A nuclear pore. Left: seen face on, with its eightfold pattern. Right: cut through, spanning both membranes, with fibrils above and a basket below. The channel is filled with a tangle of flexible protein ends that work as a sieve. Not to scale.
 :::
 
 ## What may pass
 
-The sieve sorts by size and by address. @fig:pore-sorting shows the rule.
+The sieve sorts by size and by address. @fig:c1-07-pore-sorting shows the rule.
 
-::: figure fig:pore-sorting {fig=c1-07-pore-sorting width=0.8 alt="A single pore with three things approaching from the cytoplasm. A small ball, water or an ion, slips straight through. A medium ball marked 40 kilodaltons also passes, more slowly. A large ball with no tag is turned back. The same large ball, now carrying a small tag marked address, is let through by a carrier."}
+::: figure fig:c1-07-pore-sorting {fig=c1-07-pore-sorting width=0.8 alt="A single pore with three things approaching from the cytoplasm. A small ball, water or an ion, slips straight through. A medium ball marked 40 kilodaltons also passes, more slowly. A large ball with no tag is turned back. The same large ball, now carrying a small tag marked address, is let through by a carrier."}
 Three cases at one pore. Small molecules pass freely. A large molecule with no address is held back. The same molecule, carrying an address and a carrier, is let through.
 :::
 
@@ -40,10 +40,10 @@ A careful count in several kinds of human cell gave a mean of about 3,400 pores 
 
 A nucleus is not a sealed safe. It is a busy room with thousands of doors, each one open to small traffic and guarded against the large. Through these doors go the signals that tell the cell which genes to read, and out come the copies that carry the message to the rest of the cell.
 
-::: check chk:pore-ribosome
+::: check chk:c1-07-pore-ribosome
 A ribosome is a machine of about 4,000 kilodaltons, far heavier than the free passage limit of a pore. Ribosomes are built inside the nucleus but work outside it. What must be true for a finished ribosome to leave?
 :::
 
-::: check chk:double-skin
+::: check chk:c1-07-double-skin
 The outer membrane of the envelope runs on into the endoplasmic reticulum. Why does it make sense that the nucleus, where proteins are chosen, sits next to the factory where they are made?
 :::

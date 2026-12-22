@@ -22,10 +22,10 @@ The picture of pages that are either open or shut is a first idea, not the full 
 
 This chapter has treated the nucleus as a library: a room that holds the book and lets the right pages be read. It does more. One part of it, the nucleolus, is a busy workshop where the parts of ribosomes are built before they leave through the pores. The chromosomes are not flung in at random but keep to rough territories, and where a gene sits in the nucleus can change how easily it is read. These are real and active areas of research, and later volumes take them up. For a first tour of the nucleus, the library is the right picture, as long as you remember that the librarian is also running a factory in the back room.
 
-::: check chk:red-cell-no-dna
+::: check chk:c1-07-red-cell-no-dna
 A mature red blood cell has no nucleus and no DNA. Give one thing it therefore cannot do that almost every other cell of your body can.
 :::
 
-::: check chk:antibody-exception
+::: check chk:c1-07-antibody-exception
 The cells that make antibodies change their own DNA. Does this break the result of @ev:gurdon-transfer, that a gut cell holds a whole genome? Say why or why not.
 :::

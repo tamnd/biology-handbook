@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.62pt" height="135.49pt" viewBox="0 0 289.62 135.49">
-<!-- figure c1-07-eu-hetero from figs/C1/c1-07-eu-hetero.py, function eu_hetero; fig:eu-hetero -->
-<metadata id="m3-figure">{"name": "c1-07-eu-hetero", "source": "figs/C1/c1-07-eu-hetero.py", "function": "eu_hetero", "labels": ["fig:eu-hetero"], "sha256": "28231d592c4ecebc91dc25df116933e7be57c200a0a6e8e24441e664244186e3", "alt": "Two states of the same DNA. Left, open chromatin: beads spaced loosely on the thread, a copying machine on a bare stretch with an RNA strand coming off, marked on. Right, packed chromatin: the beads pressed into a tight block with no machine, marked off."}</metadata>
+<!-- figure c1-07-eu-hetero from figs/C1/c1-07-eu-hetero.py, function eu_hetero; fig:c1-07-eu-hetero -->
+<metadata id="m3-figure">{"name": "c1-07-eu-hetero", "source": "figs/C1/c1-07-eu-hetero.py", "function": "eu_hetero", "labels": ["fig:c1-07-eu-hetero"], "sha256": "28231d592c4ecebc91dc25df116933e7be57c200a0a6e8e24441e664244186e3", "alt": "Two states of the same DNA. Left, open chromatin: beads spaced loosely on the thread, a copying machine on a bare stretch with an RNA strand coming off, marked on. Right, packed chromatin: the beads pressed into a tight block with no machine, marked off."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

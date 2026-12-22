@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.43pt" height="241.78pt" viewBox="0 0 295.43 241.78">
-<!-- figure c1-07-summary-nucleus from figs/C1/c1-07-summary-nucleus.py, function summary_nucleus; fig:summary-nucleus -->
-<metadata id="m3-figure">{"name": "c1-07-summary-nucleus", "source": "figs/C1/c1-07-summary-nucleus.py", "function": "summary_nucleus", "labels": ["fig:summary-nucleus"], "sha256": "bbafc66ae6900e5f7c6b68d6f0021549575037dd0dacc12f621a9ead9eab4812", "sidecar": "243ed48e651576a49fc0e98b968f46f72e8172f1cde2623b8906f309e222dddd", "alt": "A cutaway nucleus walled by the double envelope with pores. One pore is enlarged to show it letting a small ball through and a large ball only with a carrier. Inside, a strip runs from a bare helix through beads on a string to a folded chromosome. One region is open and marked read, another packed dark and marked shut, with a small Barr body at the edge. A banner reads same book, read in part."}</metadata>
+<!-- figure c1-07-summary-nucleus from figs/C1/c1-07-summary-nucleus.py, function summary_nucleus; fig:c1-07-summary-nucleus -->
+<metadata id="m3-figure">{"name": "c1-07-summary-nucleus", "source": "figs/C1/c1-07-summary-nucleus.py", "function": "summary_nucleus", "labels": ["fig:c1-07-summary-nucleus"], "sha256": "bbafc66ae6900e5f7c6b68d6f0021549575037dd0dacc12f621a9ead9eab4812", "sidecar": "243ed48e651576a49fc0e98b968f46f72e8172f1cde2623b8906f309e222dddd", "alt": "A cutaway nucleus walled by the double envelope with pores. One pore is enlarged to show it letting a small ball through and a large ball only with a carrier. Inside, a strip runs from a bare helix through beads on a string to a folded chromosome. One region is open and marked read, another packed dark and marked shut, with a small Barr body at the edge. A banner reads same book, read in part."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

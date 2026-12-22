@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="315.16pt" height="183.85pt" viewBox="0 0 315.16 183.85">
-<!-- figure c1-07-two-metres from figs/C1/c1-07-two-metres.py, function two_metres; fig:two-metres -->
-<metadata id="m3-figure">{"name": "c1-07-two-metres", "source": "figs/C1/c1-07-two-metres.py", "function": "two_metres", "labels": ["fig:two-metres"], "sha256": "3cda6a4b91bcad4b921812aab03fefac0c511b82dd524263bae53512a4d5ba94", "alt": "Two panels at the same ratio. Left, a person beside a two metre measure, with a tiny dot marked the nucleus, six micrometres. Right, the ratio blown up a hundred thousand times: a beach ball about sixty centimetres across beside a fine thread two hundred kilometres long, coiled over a faint map scale."}</metadata>
+<!-- figure c1-07-two-metres from figs/C1/c1-07-two-metres.py, function two_metres; fig:c1-07-two-metres -->
+<metadata id="m3-figure">{"name": "c1-07-two-metres", "source": "figs/C1/c1-07-two-metres.py", "function": "two_metres", "labels": ["fig:c1-07-two-metres"], "sha256": "3cda6a4b91bcad4b921812aab03fefac0c511b82dd524263bae53512a4d5ba94", "alt": "Two panels at the same ratio. Left, a person beside a two metre measure, with a tiny dot marked the nucleus, six micrometres. Right, the ratio blown up a hundred thousand times: a beach ball about sixty centimetres across beside a fine thread two hundred kilometres long, coiled over a faint map scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

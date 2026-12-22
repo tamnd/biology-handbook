@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.95pt" height="65.15pt" viewBox="0 0 276.95 65.15">
-<!-- figure c1-07-pore-sorting from figs/C1/c1-07-pore-sorting.py, function pore_sorting; fig:pore-sorting -->
-<metadata id="m3-figure">{"name": "c1-07-pore-sorting", "source": "figs/C1/c1-07-pore-sorting.py", "function": "pore_sorting", "labels": ["fig:pore-sorting"], "sha256": "d585f8209ee2e1a47d8421e0d1183a01e4a6363c888cad292e0cb85fdbc8ad2d", "sidecar": "a14c1624d9184a31e00e1aa0a175e0a3b4ad47f9d34050c27de4f6639fa929f3", "alt": "Four travellers at a nuclear pore. A small ball slips straight through. A medium ball of about 40 kilodaltons passes more slowly. A large ball with no tag is turned back by the filled channel. The same large ball carrying a small address tag is walked through by a carrier protein."}</metadata>
+<!-- figure c1-07-pore-sorting from figs/C1/c1-07-pore-sorting.py, function pore_sorting; fig:c1-07-pore-sorting -->
+<metadata id="m3-figure">{"name": "c1-07-pore-sorting", "source": "figs/C1/c1-07-pore-sorting.py", "function": "pore_sorting", "labels": ["fig:c1-07-pore-sorting"], "sha256": "d585f8209ee2e1a47d8421e0d1183a01e4a6363c888cad292e0cb85fdbc8ad2d", "sidecar": "a14c1624d9184a31e00e1aa0a175e0a3b4ad47f9d34050c27de4f6639fa929f3", "alt": "Four travellers at a nuclear pore. A small ball slips straight through. A medium ball of about 40 kilodaltons passes more slowly. A large ball with no tag is turned back by the filled channel. The same large ball carrying a small address tag is walked through by a carrier protein."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

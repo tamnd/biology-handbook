@@ -4,6 +4,16 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.1.12 (2026-12-23)
+
+### Added
+
+- Chapter 7 of Volume C1 Cell Biology, "The nucleus", with its figures. It covers the two cells and the one book of DNA they share, the nuclear envelope and its pores, how two metres of DNA fits in a tiny box, the beads and fibres that pack it into chromosomes, and how the same book is read to different pages in different cells.
+
+### Changed
+
+- The labels of chapter 7 take the prefix c1-07, and its lab, across-scales and wrong-ideas section files take the chapter slug so they no longer clash with the base chapter.
+
 ## v0.1.11 (2026-12-23)
 
 ### Added

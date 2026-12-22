@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="266.78pt" height="149pt" viewBox="0 0 266.78 149">
-<!-- figure c1-07-pore-cutaway from figs/C1/c1-07-pore-cutaway.py, function pore_cutaway; fig:pore-cutaway -->
-<metadata id="m3-figure">{"name": "c1-07-pore-cutaway", "source": "figs/C1/c1-07-pore-cutaway.py", "function": "pore_cutaway", "labels": ["fig:pore-cutaway"], "sha256": "1400f70a9eac86fcff7877b26b112f91b83420d6459b37735fc240cd1185cfca", "alt": "Two views of a nuclear pore. Face on, eight blocks sit in a ring around a central opening. Cut through, the pore spans the two membranes of the envelope, with fibrils reaching into the cytoplasm above and a basket hanging into the nucleus below, and the central channel filled with a tangle, the sieve."}</metadata>
+<!-- figure c1-07-pore-cutaway from figs/C1/c1-07-pore-cutaway.py, function pore_cutaway; fig:c1-07-pore-cutaway -->
+<metadata id="m3-figure">{"name": "c1-07-pore-cutaway", "source": "figs/C1/c1-07-pore-cutaway.py", "function": "pore_cutaway", "labels": ["fig:c1-07-pore-cutaway"], "sha256": "1400f70a9eac86fcff7877b26b112f91b83420d6459b37735fc240cd1185cfca", "alt": "Two views of a nuclear pore. Face on, eight blocks sit in a ring around a central opening. Cut through, the pore spans the two membranes of the envelope, with fibrils reaching into the cytoplasm above and a basket hanging into the nucleus below, and the central channel filled with a tangle, the sieve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

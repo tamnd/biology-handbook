@@ -21,7 +21,7 @@ If it were sealed, the cell could not read its genes, because the readers come f
 :::
 
 ::: misconception mis:big-genome-complex (A more complex living thing has more DNA)
-More complex animals and plants sometimes do have more DNA, so the idea is not silly. But a fern can hold fifty times your DNA, and an onion several times. The amount of DNA does not track complexity, because much of a large genome is not genes. @sec:across-scales shows the spread.
+More complex animals and plants sometimes do have more DNA, so the idea is not silly. But a fern can hold fifty times your DNA, and an onion several times. The amount of DNA does not track complexity, because much of a large genome is not genes. @sec:the-nucleus-across-scales shows the spread.
 :::
 
 ::: misconception mis:gene-switch (A gene is a simple switch, on or off)

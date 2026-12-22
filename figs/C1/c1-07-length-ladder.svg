@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.01pt" height="98.35pt" viewBox="0 0 346.01 98.35">
-<!-- figure c1-07-length-ladder from figs/C1/c1-07-length-ladder.py, function length_ladder; fig:length-ladder -->
-<metadata id="m3-figure">{"name": "c1-07-length-ladder", "source": "figs/C1/c1-07-length-ladder.py", "function": "length_ladder", "labels": ["fig:length-ladder"], "sha256": "3988196db85b5fbbdb3ddd6a36e4753f85c6198317801336ac70398edd83bb47", "alt": "Five rungs left to right, thin to thick, all in the one DNA-thread colour. The bare helix two nanometres wide, the helix wound on histone beads at eleven nanometres (beads on a string), the beads coiled into a thirty nanometre fibre, the fibre looped on a scaffold, and a short fat chromosome. Not to scale between rungs."}</metadata>
+<!-- figure c1-07-length-ladder from figs/C1/c1-07-length-ladder.py, function length_ladder; fig:c1-07-length-ladder -->
+<metadata id="m3-figure">{"name": "c1-07-length-ladder", "source": "figs/C1/c1-07-length-ladder.py", "function": "length_ladder", "labels": ["fig:c1-07-length-ladder"], "sha256": "3988196db85b5fbbdb3ddd6a36e4753f85c6198317801336ac70398edd83bb47", "alt": "Five rungs left to right, thin to thick, all in the one DNA-thread colour. The bare helix two nanometres wide, the helix wound on histone beads at eleven nanometres (beads on a string), the beads coiled into a thirty nanometre fibre, the fibre looped on a scaffold, and a short fat chromosome. Not to scale between rungs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

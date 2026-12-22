@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226.82pt" height="186pt" viewBox="0 0 226.82 186">
-<!-- figure c1-07-barr-body from figs/C1/c1-07-barr-body.py, function barr_body; fig:barr-body -->
-<metadata id="m3-figure">{"name": "c1-07-barr-body", "source": "figs/C1/c1-07-barr-body.py", "function": "barr_body", "labels": ["fig:barr-body"], "sha256": "c669f12b9f8f6ce9e41676daff18b7ed4d64f2f99657be83861398359a2d622d", "alt": "Two cell nuclei. The male nucleus on the left is evenly speckled with chromatin. The female nucleus on the right has the same even speckle plus one small dense dark lump against its inner edge, the Barr body, the switched-off X chromosome."}</metadata>
+<!-- figure c1-07-barr-body from figs/C1/c1-07-barr-body.py, function barr_body; fig:c1-07-barr-body -->
+<metadata id="m3-figure">{"name": "c1-07-barr-body", "source": "figs/C1/c1-07-barr-body.py", "function": "barr_body", "labels": ["fig:c1-07-barr-body"], "sha256": "c669f12b9f8f6ce9e41676daff18b7ed4d64f2f99657be83861398359a2d622d", "alt": "Two cell nuclei. The male nucleus on the left is evenly speckled with chromatin. The female nucleus on the right has the same even speckle plus one small dense dark lump against its inner edge, the Barr body, the switched-off X chromosome."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

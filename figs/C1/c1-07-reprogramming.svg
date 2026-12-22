@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.36pt" height="110.2pt" viewBox="0 0 302.36 110.2">
-<!-- figure c1-07-reprogramming from figs/C1/c1-07-reprogramming.py, function reprogramming; fig:reprogramming -->
-<metadata id="m3-figure">{"name": "c1-07-reprogramming", "source": "figs/C1/c1-07-reprogramming.py", "function": "reprogramming", "labels": ["fig:reprogramming"], "sha256": "9d9bd07c37a22502afc4f8fdfbc40de117a86e650a21d3905f446a3111e3d4ed", "alt": "Three copies of one thick book. The first lies open wide with bookmarks everywhere, an embryo cell. An arrow marked becoming a skin cell leads to the second, mostly shut, open at a few pages marked skin. An arrow marked four proteins leads to the third, open wide again like the first."}</metadata>
+<!-- figure c1-07-reprogramming from figs/C1/c1-07-reprogramming.py, function reprogramming; fig:c1-07-reprogramming -->
+<metadata id="m3-figure">{"name": "c1-07-reprogramming", "source": "figs/C1/c1-07-reprogramming.py", "function": "reprogramming", "labels": ["fig:c1-07-reprogramming"], "sha256": "9d9bd07c37a22502afc4f8fdfbc40de117a86e650a21d3905f446a3111e3d4ed", "alt": "Three copies of one thick book. The first lies open wide with bookmarks everywhere, an embryo cell. An arrow marked becoming a skin cell leads to the second, mostly shut, open at a few pages marked skin. An arrow marked four proteins leads to the third, open wide again like the first."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

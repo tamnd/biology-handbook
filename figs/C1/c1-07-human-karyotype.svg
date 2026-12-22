@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256.75pt" height="208.28pt" viewBox="0 0 256.75 208.28">
-<!-- figure c1-07-human-karyotype from figs/C1/c1-07-human-karyotype.py, function human_karyotype; fig:human-karyotype -->
-<metadata id="m3-figure">{"name": "c1-07-human-karyotype", "source": "figs/C1/c1-07-human-karyotype.py", "function": "human_karyotype", "labels": ["fig:human-karyotype"], "sha256": "ca7355b9bd921f2a182c6a97bd741fb961198a8f1582cfde856c1b8ac2944766", "alt": "Forty-six chromosomes in twenty-three numbered pairs from largest to smallest, in four rows, with the two sex chromosomes last. Each is a short rod with light and dark bands, pinched at one point, the centromere."}</metadata>
+<!-- figure c1-07-human-karyotype from figs/C1/c1-07-human-karyotype.py, function human_karyotype; fig:c1-07-human-karyotype -->
+<metadata id="m3-figure">{"name": "c1-07-human-karyotype", "source": "figs/C1/c1-07-human-karyotype.py", "function": "human_karyotype", "labels": ["fig:c1-07-human-karyotype"], "sha256": "ca7355b9bd921f2a182c6a97bd741fb961198a8f1582cfde856c1b8ac2944766", "alt": "Forty-six chromosomes in twenty-three numbered pairs from largest to smallest, in four rows, with the two sex chromosomes last. Each is a short rod with light and dark bands, pinched at one point, the centromere."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

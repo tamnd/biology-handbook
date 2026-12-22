@@ -8,9 +8,9 @@ First, a one-paragraph reminder from school, because the full story is the subje
 
 ## Open pages and shut pages
 
-The folding of the last section is the main way the cell marks which pages are open. Loosely folded chromatin, euchromatin, is open enough for the machinery to reach the DNA and copy it. Tightly packed chromatin, heterochromatin, is shut: the machinery cannot reach in. So a cell can switch a stretch of the book off by folding it tight, and on by letting it loosen. @fig:eu-hetero draws the two states.
+The folding of the last section is the main way the cell marks which pages are open. Loosely folded chromatin, euchromatin, is open enough for the machinery to reach the DNA and copy it. Tightly packed chromatin, heterochromatin, is shut: the machinery cannot reach in. So a cell can switch a stretch of the book off by folding it tight, and on by letting it loosen. @fig:c1-07-eu-hetero draws the two states.
 
-::: figure fig:eu-hetero {fig=c1-07-eu-hetero width=0.85 alt="Two regions of chromatin side by side. On the left, open euchromatin: nucleosome beads spaced loosely, with a copying machine sitting on the bare DNA and a strand of RNA coming off. A label reads on. On the right, dense heterochromatin: beads packed into a tight block with no room for a machine. A label reads off."}
+::: figure fig:c1-07-eu-hetero {fig=c1-07-eu-hetero width=0.85 alt="Two regions of chromatin side by side. On the left, open euchromatin: nucleosome beads spaced loosely, with a copying machine sitting on the bare DNA and a strand of RNA coming off. A label reads on. On the right, dense heterochromatin: beads packed into a tight block with no room for a machine. A label reads off."}
 Two states of chromatin. Open chromatin, on the left, lets the copying machinery reach the DNA, so its genes can be read. Packed chromatin, on the right, shuts the machinery out, so its genes stay silent.
 :::
 
@@ -20,7 +20,7 @@ This is the picture at the level of the idea. It is not the whole story. A cell 
 
 Is there a case where you can see a page being shut? There is, and it was one of the first clear signs that a cell silences its own DNA on purpose. A female mammal has two X chromosomes in each cell, a male only one. If both of the female's X chromosomes were read, her cells would make twice as much of their products as a male's. They do not. In each cell of the female, one of the two X chromosomes is packed into heterochromatin and switched off, early in life and at random. The silenced X can be seen down a microscope as a small dense spot at the edge of the nucleus, called a Barr body.
 
-::: figure fig:barr-body {fig=c1-07-barr-body width=0.75 alt="Two cell nuclei drawn side by side. The nucleus of a male cell is evenly speckled. The nucleus of a female cell has the same speckle plus one extra small dense lump pressed against the inner edge, marked the Barr body, the switched-off X chromosome."}
+::: figure fig:c1-07-barr-body {fig=c1-07-barr-body width=0.75 alt="Two cell nuclei drawn side by side. The nucleus of a male cell is evenly speckled. The nucleus of a female cell has the same speckle plus one extra small dense lump pressed against the inner edge, marked the Barr body, the switched-off X chromosome."}
 The nucleus of a female mammal cell, on the right, carries one small dense lump at its edge: an X chromosome packed tight and switched off. The male nucleus, on the left, has none. The lump is the same DNA as the active X, folded shut.
 :::
 
@@ -42,9 +42,9 @@ X-inactivation is the idea of the chapter made visible. The two X chromosomes ar
 
 ## The book can be reopened
 
-If a cell shuts pages to become a liver cell or a nerve cell, can the pages be opened again? Yes. This is the meaning of the reprogramming you met in @sec:two-cells-one-book. When four added proteins turn a skin cell back into an embryo-like cell [@takahashi2006], they are not rewriting the DNA. They are rubbing out the marks that kept the embryo pages shut, and letting them open again. @fig:reprogramming draws it as the closing and reopening of a book.
+If a cell shuts pages to become a liver cell or a nerve cell, can the pages be opened again? Yes. This is the meaning of the reprogramming you met in @sec:two-cells-one-book. When four added proteins turn a skin cell back into an embryo-like cell [@takahashi2006], they are not rewriting the DNA. They are rubbing out the marks that kept the embryo pages shut, and letting them open again. @fig:c1-07-reprogramming draws it as the closing and reopening of a book.
 
-::: figure fig:reprogramming {fig=c1-07-reprogramming width=0.85 alt="Three books in a row, all the same thick book. The first, an embryo cell, lies open at many pages with bookmarks everywhere. An arrow marked becoming a skin cell leads to the second book, mostly shut, open only at a few pages marked skin. An arrow marked four proteins leads back to the third book, open wide again like the first."}
+::: figure fig:c1-07-reprogramming {fig=c1-07-reprogramming width=0.85 alt="Three books in a row, all the same thick book. The first, an embryo cell, lies open at many pages with bookmarks everywhere. An arrow marked becoming a skin cell leads to the second book, mostly shut, open only at a few pages marked skin. An arrow marked four proteins leads back to the third book, open wide again like the first."}
 Becoming a cell type shuts most of the book and leaves a few pages open. The DNA is not changed. Adding the right proteins can make the shut pages reopen, which turns the cell back towards the start.
 :::
 
@@ -58,10 +58,10 @@ Becoming a cell type shuts most of the book and leaves a few pages open. The DNA
 | Can it be reset? | yes, by reopening the shut pages | yes, by reopening the shut pages |
 :::
 
-::: check chk:tortoiseshell
+::: check chk:c1-07-tortoiseshell
 Almost every tortoiseshell cat is female. Using @ev:x-inactivation, explain why a cat needs two X chromosomes to show patches of two colours.
 :::
 
-::: check chk:same-marks
+::: check chk:c1-07-same-marks
 When a liver cell divides, both daughters are liver cells. What must be copied along with the DNA for this to be true?
 :::

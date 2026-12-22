@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.17pt" height="131.77pt" viewBox="0 0 328.17 131.77">
-<!-- figure c1-07-nuclear-envelope from figs/C1/c1-07-nuclear-envelope.py, function nuclear_envelope; fig:nuclear-envelope -->
-<metadata id="m3-figure">{"name": "c1-07-nuclear-envelope", "source": "figs/C1/c1-07-nuclear-envelope.py", "function": "nuclear_envelope", "labels": ["fig:nuclear-envelope"], "sha256": "973979ac246b5c2864b86e49a55dcbb5d5fe6fdefacd6afa9f16315a2e01562d", "sidecar": "757c967cc08ade15ad554b724f54849fc94bee43b98598c0a7c672d9c67de5d1", "alt": "A cut through the edge of a nucleus. Two thick parallel membranes with a thin gap. The outer membrane flows right into a folded rough endoplasmic reticulum dotted with ribosomes. A criss-cross lamina mesh lines the inner membrane. At two places the membranes join around a pore. The DNA thread lies inside, some of it against the lamina."}</metadata>
+<!-- figure c1-07-nuclear-envelope from figs/C1/c1-07-nuclear-envelope.py, function nuclear_envelope; fig:c1-07-nuclear-envelope -->
+<metadata id="m3-figure">{"name": "c1-07-nuclear-envelope", "source": "figs/C1/c1-07-nuclear-envelope.py", "function": "nuclear_envelope", "labels": ["fig:c1-07-nuclear-envelope"], "sha256": "973979ac246b5c2864b86e49a55dcbb5d5fe6fdefacd6afa9f16315a2e01562d", "sidecar": "757c967cc08ade15ad554b724f54849fc94bee43b98598c0a7c672d9c67de5d1", "alt": "A cut through the edge of a nucleus. Two thick parallel membranes with a thin gap. The outer membrane flows right into a folded rough endoplasmic reticulum dotted with ribosomes. A criss-cross lamina mesh lines the inner membrane. At two places the membranes join around a pore. The DNA thread lies inside, some of it against the lamina."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

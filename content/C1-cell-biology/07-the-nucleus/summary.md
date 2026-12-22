@@ -9,11 +9,11 @@ title: Summary
 - DNA is never bare. It is wound on histones into nucleosomes, 147 base pairs to a spool, coiled into a fibre, and folded into loops and, for division, into chromosomes. In a chromosome the thread is packed about 22,000 times shorter (@prin:packing-in-steps, @ex:packing-ratio).
 - A cell marks which pages to read mostly by folding: open chromatin (euchromatin) can be read, packed chromatin (heterochromatin) is shut. One X chromosome in each female cell is folded shut and seen as a Barr body (@ev:x-inactivation).
 - The simple picture bends at the edges: some cells hold no DNA or extra sets, antibody cells change their own DNA, copying is not perfect, and on-or-off is too plain a switch (@sec:where-the-simple-picture-stops).
-- The amount of DNA a living thing carries does not track how complex it looks (@sec:across-scales).
+- The amount of DNA a living thing carries does not track how complex it looks (@sec:the-nucleus-across-scales).
 
-@fig:summary-nucleus puts the chapter on one picture.
+@fig:c1-07-summary-nucleus puts the chapter on one picture.
 
-::: figure fig:summary-nucleus {fig=c1-07-summary-nucleus width=0.95 alt="One cutaway nucleus in the middle. Its wall is the double envelope with pores, one pore enlarged to show it sorting small from large. Inside, a strip runs from a bare DNA helix, through beads on a string, to a folded chromosome, showing the packing steps. One region is drawn open and labelled read, another packed dark and labelled shut, with a small Barr body at the edge. A banner reads: same book, read in part."}
+::: figure fig:c1-07-summary-nucleus {fig=c1-07-summary-nucleus width=0.95 alt="One cutaway nucleus in the middle. Its wall is the double envelope with pores, one pore enlarged to show it sorting small from large. Inside, a strip runs from a bare DNA helix, through beads on a string, to a folded chromosome, showing the packing steps. One region is drawn open and labelled read, another packed dark and labelled shut, with a small Barr body at the edge. A banner reads: same book, read in part."}
 The chapter in one picture: the wall and its sorting gates, the packing of the thread from helix to chromosome, and the open and shut pages that decide which genes are read. Cover the labels and name each part.
 :::
 
@@ -40,7 +40,7 @@ The chapter in one picture: the wall and its sorting gates, the packing of the t
 
 Close the book and answer on paper. The last three questions go back to earlier chapters.
 
-::: check chk:recall
+::: check chk:c1-07-recall
 1. A nerve cell and a liver cell hold the same DNA. What makes them different?
 2. Name one experiment that shows a specialised cell still holds a whole genome.
 3. What are the two membranes of the nuclear envelope, and what is the outer one joined to?

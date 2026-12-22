@@ -4,7 +4,7 @@ title: Solutions
 
 ## Are you ready?
 
-::: answer chk:ready
+::: answer chk:c1-07-ready
 1. The DNA is kept in the nucleus. Around it is the nuclear envelope, and beyond that the cytoplasm.
 2. The four bases are adenine, thymine, cytosine and guanine. Adenine pairs with thymine, and cytosine pairs with guanine.
 3. A gene is expressed when the cell is copying it into RNA so that its product, most often a protein, is being made.
@@ -13,63 +13,63 @@ title: Solutions
 
 ## Check yourself
 
-::: answer chk:clone
+::: answer chk:c1-07-clone
 Both take a specialised cell and grow a whole new body from it. The shoot is made of specialised cells, so the fact that it grows a whole plant shows those cells still hold a complete genome, with every gene needed for roots, flowers and leaves.
 :::
 
-::: answer chk:lost-genes
+::: answer chk:c1-07-lost-genes
 The result of @ev:gurdon-transfer: a nucleus from a gut cell built a whole frog. If the gut cell had thrown away the genes for eyes, nerves and blood, its nucleus could not have built them. The later reprogramming of skin cells cannot be explained either.
 :::
 
-::: answer chk:pore-ribosome
+::: answer chk:c1-07-pore-ribosome
 A ribosome at 4,000 kilodaltons is far over the free passage limit. So it cannot simply diffuse out. It leaves only if it carries an address that a carrier protein reads and uses to walk it through the pore.
 :::
 
-::: answer chk:double-skin
+::: answer chk:c1-07-double-skin
 The nucleus chooses which genes to copy, and the copies are read into protein at the endoplasmic reticulum. The outer membrane of the envelope runs straight into the reticulum, so the room where genes are chosen sits right next to the factory where their proteins are built.
 :::
 
-::: answer chk:fly-length
+::: answer chk:c1-07-fly-length
 Two sets of 120 million base pairs is 240 million. Times \qty{0.34}{nm} gives $2.4\times10^{8} \times \qty{0.34}{nm} = \qty{8.2e7}{nm} = \qty{82}{mm}$, about 8 centimetres. A human cell's two metres is about 25 times longer.
 :::
 
-::: answer chk:volume-not-length
+::: answer chk:c1-07-volume-not-length
 The thread is only two nanometres thick, so two metres of it fill only a few parts in a hundred of the nucleus by bulk. The thread fits with room to spare. The real problem is to fold two metres without a tangle, and to keep every page reachable.
 :::
 
-::: answer chk:count-nucleosomes
+::: answer chk:c1-07-count-nucleosomes
 About $6\times10^{9}$ base pairs divided by 200 base pairs for each nucleosome gives about $3\times10^{7}$, some 30 million nucleosomes in one cell.
 :::
 
-::: answer chk:why-not-tangle
+::: answer chk:c1-07-why-not-tangle
 Winding the thread onto evenly spaced spools keeps it ordered, so loops do not fall over each other at random. A hose wound on a reel comes off cleanly; a hose dropped in a heap knots. Nucleosomes are the cell's reel.
 :::
 
-::: answer chk:tortoiseshell
+::: answer chk:c1-07-tortoiseshell
 The orange and the black coat-colour genes sit on the X chromosome. A cat needs two X chromosomes, one carrying orange and one carrying black, so that switching one X off at random in each cell gives patches of orange where one X is active and patches of black where the other is. A male has one X, so one colour.
 :::
 
-::: answer chk:same-marks
+::: answer chk:c1-07-same-marks
 The marks that say which pages are open and which are shut must be copied along with the DNA. Then both daughters keep the liver pages open and the rest shut, so both stay liver cells.
 :::
 
-::: answer chk:red-cell-no-dna
+::: answer chk:c1-07-red-cell-no-dna
 With no DNA it cannot make any new protein, and it cannot divide or repair itself. (It lives for a few months on the proteins it already has, then is broken down.)
 :::
 
-::: answer chk:antibody-exception
+::: answer chk:c1-07-antibody-exception
 No. @ev:gurdon-transfer used nuclei from gut cells, and those hold a whole genome. The antibody cells are a special exception that change their own DNA on purpose. The result holds for the ordinary cells it was done on.
 :::
 
-::: answer chk:worm-length
+::: answer chk:c1-07-worm-length
 $12\times10^{6} \times \qty{0.34}{nm} = \qty{4.08e6}{nm} = \qty{4.08}{mm}$, about \qty{4}{mm}.
 :::
 
-::: answer chk:double-the-set
+::: answer chk:c1-07-double-the-set
 Two sets. A human body cell holds two sets of chromosomes, one from each parent, so about 6.1 billion base pairs and about two metres of thread. The lab works with one set, about 3 billion base pairs and about one metre, so its human figure is half the opening one.
 :::
 
-::: answer chk:recall
+::: answer chk:c1-07-recall
 1. Which genes they read. A nerve cell reads nerve genes, a liver cell liver genes; both hold the same DNA.
 2. The nuclear transfer of @ev:gurdon-transfer, where a gut nucleus built a whole frog; or the reprogramming of skin cells with four proteins.
 3. Two lipid membranes, an inner and an outer. The outer one is joined to the endoplasmic reticulum.

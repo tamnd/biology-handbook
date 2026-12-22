@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.36pt" height="185.54pt" viewBox="0 0 378.36 185.54">
-<!-- figure c1-07-opening-plate from figs/C1/c1-07-opening-plate.py, function opening_plate; fig:opening-plate -->
-<metadata id="m3-figure">{"name": "c1-07-opening-plate", "source": "figs/C1/c1-07-opening-plate.py", "function": "opening_plate", "labels": ["fig:opening-plate"], "sha256": "2183946508db549b43d124c5b4621be8d658548720e434f495fecb8e143e3465", "alt": "A nerve cell with a round body and one long thin arm, beside a plump block liver cell, at one scale. Each cell holds a large round nucleus with the same coil of DNA thread. Different short loops glow red in the two cells."}</metadata>
+<!-- figure c1-07-opening-plate from figs/C1/c1-07-opening-plate.py, function opening_plate; fig:c1-07-opening-plate -->
+<metadata id="m3-figure">{"name": "c1-07-opening-plate", "source": "figs/C1/c1-07-opening-plate.py", "function": "opening_plate", "labels": ["fig:c1-07-opening-plate"], "sha256": "2183946508db549b43d124c5b4621be8d658548720e434f495fecb8e143e3465", "alt": "A nerve cell with a round body and one long thin arm, beside a plump block liver cell, at one scale. Each cell holds a large round nucleus with the same coil of DNA thread. Different short loops glow red in the two cells."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
