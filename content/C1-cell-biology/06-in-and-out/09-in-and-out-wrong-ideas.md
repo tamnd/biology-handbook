@@ -13,7 +13,7 @@ Water feels no pull and knows no salt. There is simply more water on the side wi
 :::
 
 ::: misconception mis:pump-water (A cell pumps water in and out to control its volume)
-There is no water pump. A cell controls its water by controlling its salt. It pumps sodium out, and water follows by osmosis. The kidney, the pond cell and the plant all do the same: move a salt, and let the water go where the salt leads. @sec:the-sodium-pump and @sec:across-scales show it.
+There is no water pump. A cell controls its water by controlling its salt. It pumps sodium out, and water follows by osmosis. The kidney, the pond cell and the plant all do the same: move a salt, and let the water go where the salt leads. @sec:the-sodium-pump and @sec:in-and-out-across-scales show it.
 :::
 
 ::: misconception mis:facilitated-costs (Facilitated diffusion needs energy because it uses a protein)

@@ -4,6 +4,16 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.1.4 (2026-12-22)
+
+### Added
+
+- Chapter 5 of Volume C1 Cell Biology, "The skin of the cell", with its figures. It covers the two-ended molecule, the sheet that builds itself, the mosaic of proteins and the fluid membrane.
+
+### Fixed
+
+- The in-text references @sec:lab, @sec:across-scales and @sec:wrong-ideas in chapters 4 and 6 pointed at chapter 3's sections by mistake. They now point at their own chapter's sections.
+
 ## v0.1.3 (2026-12-22)
 
 ### Added
