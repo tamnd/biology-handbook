@@ -82,6 +82,17 @@
   molar_mass: 194.19
   pubchem: 2519
   hint: the stimulant of coffee and tea
+- id: calcium-ion
+  kind: small molecule
+  name:
+    en: calcium ion
+    vi: ion calcium
+  symbol: Ca2+
+  formula: Ca+2
+  molar_mass: 40.08
+  pubchem: 271
+  hint: a positive ion that a cell keeps very rare inside, and uses as a signal
+  note: 'A single ion, not a neutral molecule. PubChem CID 271 is the calcium cation.'
 - id: carbon-dioxide
   kind: small molecule
   name:
@@ -91,6 +102,17 @@
   molar_mass: 44.009
   pubchem: 280
   hint: the gas that plants take in and that respiration gives out
+- id: chloride-ion
+  kind: small molecule
+  name:
+    en: chloride ion
+    vi: ion chloride
+  symbol: Cl-
+  formula: Cl-
+  molar_mass: 35.45
+  pubchem: 312
+  hint: the main negative ion of the fluid outside the cell
+  note: 'A single ion, not a neutral molecule. PubChem CID 312 is the chloride ion.'
 - id: chlorophyll-a
   kind: small molecule
   name:
@@ -272,6 +294,17 @@
   molar_mass: 760.1
   pubchem: 5497103
   hint: a common lipid of membranes, much used in models of a membrane
+- id: potassium-ion
+  kind: small molecule
+  name:
+    en: potassium ion
+    vi: ion potassium
+  symbol: K+
+  formula: K+
+  molar_mass: 39.10
+  pubchem: 813
+  hint: the main positive ion inside the cell
+  note: 'A single ion, not a neutral molecule. PubChem CID 813 is the potassium cation.'
 - id: pyruvic-acid
   kind: small molecule
   name:
@@ -299,6 +332,17 @@
   molar_mass: 105.09
   pubchem: 5951
   hint: an amino acid with a hydroxyl group, where kinases often put a phosphate
+- id: sodium-ion
+  kind: small molecule
+  name:
+    en: sodium ion
+    vi: ion sodium
+  symbol: Na+
+  formula: Na+
+  molar_mass: 22.99
+  pubchem: 923
+  hint: the main positive ion of the fluid outside the cell
+  note: 'A single ion, not a neutral molecule. PubChem CID 923 is the sodium ion.'
 - id: sucrose
   kind: small molecule
   name:
