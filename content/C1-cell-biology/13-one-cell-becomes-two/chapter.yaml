@@ -1,0 +1,7 @@
+title: One cell becomes two
+budget: 34
+concepts: [cell-cycle, mitosis, sister-chromatid, mitotic-spindle, cell-cycle-checkpoint, cytokinesis]
+figures: [c1-13-opening-division, c1-13-chapter-map, c1-13-copy-and-split, c1-13-human-karyotype, c1-13-cell-cycle-clock, c1-13-dna-amount, c1-13-mitosis-strip, c1-13-mitosis-photo, c1-13-spindle-anatomy, c1-13-attach-pull, c1-13-checkpoints-map, c1-13-cytokinesis-compare, c1-13-root-tip-photo, c1-13-lab-mitotic-index, c1-13-division-across-life, c1-13-summary-cycle, c1-13-exr-two-roots, c1-13-exr-labelled-mitosis]
+sims: [mitosis-count]
+data: []
+sources: [tjio1956, nurk2022, milo2015, howard1953, vanthof1965, rieder1994, rieder1995, sender2021, morgan2007, alberts2023]
