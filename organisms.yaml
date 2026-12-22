@@ -80,6 +80,12 @@
   taxid: 9771
   marks: [protected]
   note: A whale is a mammal, although its Vietnamese name begins with cá, fish.
+- id: beta-vulgaris
+  name: Beta vulgaris
+  common:
+    en: beetroot
+    vi: củ dền
+  taxid: 161934
 - id: biston-betularia
   name: Biston betularia
   common:

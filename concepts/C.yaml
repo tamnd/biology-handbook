@@ -41,6 +41,42 @@
     en: random walk
   home: C1/02-why-cells-are-small
   prerequisites: [diffusion-time]
+- id: cell-membrane
+  term:
+    en: cell membrane
+  home: C1/05-the-skin-of-the-cell
+  prerequisites: [cell]
+  first_met: S9
+- id: amphipathic
+  term:
+    en: amphipathic
+  home: C1/05-the-skin-of-the-cell
+  prerequisites: [cell-membrane]
+- id: phospholipid
+  term:
+    en: phospholipid
+  home: C1/05-the-skin-of-the-cell
+  prerequisites: [amphipathic]
+- id: lipid-bilayer
+  term:
+    en: lipid bilayer
+  home: C1/05-the-skin-of-the-cell
+  prerequisites: [phospholipid]
+- id: membrane-protein
+  term:
+    en: membrane protein
+  home: C1/05-the-skin-of-the-cell
+  prerequisites: [lipid-bilayer]
+- id: fluid-mosaic-model
+  term:
+    en: fluid mosaic model
+  home: C1/05-the-skin-of-the-cell
+  prerequisites: [lipid-bilayer, membrane-protein]
+- id: membrane-fluidity
+  term:
+    en: membrane fluidity
+  home: C1/05-the-skin-of-the-cell
+  prerequisites: [fluid-mosaic-model, random-walk]
 - id: osmosis
   term:
     en: osmosis
