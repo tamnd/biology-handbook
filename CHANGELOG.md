@@ -4,6 +4,17 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.1.1 (2026-12-22)
+
+### Added
+
+- The detailed plans of 72 volumes that v0.1.0 held as catalogue entries. The shelves G, T and X are complete, and the plans of H9, H11, H16 to H18, N15 to N20, B10 to B16, M12 to M16 and P8 to P14 join their shelves (#26).
+
+### Changed
+
+- The home of the Hardy-Weinberg theorem moves from G1 to E2 in the Lean plan, two home labs are added for shelf G, and a link in the B3 plan points to G6 and not G5 (#26).
+- `tools/held.txt` now holds only M10, M11 and N14. These three wait for a decision of the author (#26).
+
 ## v0.1.0 (2026-12-22)
 
 The first release of the handbook: the plan, the registries and the checks. No volume has text yet.
