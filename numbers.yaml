@@ -341,6 +341,16 @@
   source: fraser1995
   grade: estimated
   note: A count of the first annotation; later counts differ.
+- id: haloferax-genome
+  value: 4013450
+  unit: bp
+  organism: haloferax-volcanii
+  condition: strain DS2, the sum of five pieces
+  method: sequencing
+  year: 2010
+  source: hartman2010
+  grade: measured
+  note: One large chromosome of about 2.85 million base pairs and four smaller pieces.
 - id: yeast-genome
   value: 1.2068e+7
   unit: bp
