@@ -1,0 +1,9 @@
+organism,common,domain,plan,has_nucleus,genome_bp,protein_genes,condition,grade,source,doi,note
+mycoplasmoides-genitalium,,bacteria,prokaryote,no,580070,470,strain G-37,measured,fraser1995,10.1126/science.270.5235.397,The paper calls the species Mycoplasma genitalium. One of the smallest genomes of a free-living cell.
+haloferax-volcanii,,archaea,prokaryote,no,4013450,,"strain DS2, the sum of five pieces",measured,hartman2010,10.1371/journal.pone.0009605,One large chromosome of about 2.85 million base pairs and four smaller pieces.
+escherichia-coli,,bacteria,prokaryote,no,4639221,4288,strain K-12 MG1655,measured,blattner1997,10.1126/science.277.5331.1453,
+saccharomyces-cerevisiae,baker's yeast,eukaryota,eukaryote,yes,12068000,,the sequence of 16 chromosomes,measured,goffeau1996,10.1126/science.274.5287.546,
+caenorhabditis-elegans,roundworm,eukaryota,eukaryote,yes,97000000,,the sequence of 1998,measured,celegans1998,10.1126/science.282.5396.2012,The sequence still had gaps.
+arabidopsis-thaliana,thale cress,eukaryota,eukaryote,yes,125000000,,"the whole genome, with an estimate of the gaps",estimated,arabidopsis2000,10.1038/35048692,
+homo-sapiens,human,eukaryota,eukaryote,yes,3055000000,19969,"one set of 23 chromosomes, cell line CHM13",measured,nurk2022,10.1126/science.abj6987,
+tmesipteris-oblanceolata,fork fern,eukaryota,eukaryote,yes,160450000000,,amount of DNA in each nucleus,measured,fernandez2024,10.1016/j.isci.2024.109889,The largest genome of a eukaryote known in 2024.
