@@ -4,6 +4,12 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.1.16 (2026-12-23)
+
+### Added
+
+- Chapter 15 of Volume C1 Cell Biology, "Cells that die, and cells that do not stop", with its figures. It covers why a cell dies on purpose, how the body keeps its cell count by matching death to division, how a cell takes itself apart in order, what goes wrong when cells do not stop dividing, and the same limit seen across scales.
+
 ## v0.1.15 (2026-12-23)
 
 ### Added
