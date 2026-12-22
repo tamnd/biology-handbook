@@ -107,7 +107,7 @@
 - id: caenorhabditis-elegans
   name: Caenorhabditis elegans
   taxid: 6239
-  other_names: [The text writes roundworm, giun tròn, beside the scientific name, because that word covers a whole phylum.]
+  note: The text writes roundworm, giun tròn, beside the scientific name, because that word covers a whole phylum.
 - id: canis-familiaris
   name: Canis familiaris
   common:
@@ -119,7 +119,7 @@
 - id: chlamydomonas-reinhardtii
   name: Chlamydomonas reinhardtii
   taxid: 3055
-  other_names: [A green alga of one cell with two flagella.]
+  note: A green alga of one cell with two flagella.
 - id: coffea-canephora
   name: Coffea canephora
   common:
