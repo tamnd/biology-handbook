@@ -46,6 +46,7 @@
 - id: cell-size
   term:
     en: cell size
+    vi: kích thước tế bào
   home: C1/02-why-cells-are-small/01-the-elephant-and-the-mouse
   prerequisites: [cell]
 - id: surface-to-volume-ratio
@@ -58,31 +59,37 @@
 - id: random-walk
   term:
     en: random walk
+    vi: bước đi ngẫu nhiên
   home: C1/02-why-cells-are-small/03-diffusion-takes-time
   prerequisites: [diffusion]
 - id: mean-square-displacement
   term:
     en: mean square displacement
+    vi: độ dịch chuyển bình phương trung bình
   home: C1/02-why-cells-are-small/03-diffusion-takes-time
   prerequisites: [random-walk]
 - id: diffusion-coefficient
   term:
     en: diffusion coefficient
+    vi: hệ số khuếch tán
   home: C1/02-why-cells-are-small/03-diffusion-takes-time
   prerequisites: [mean-square-displacement]
 - id: diffusion-time
   term:
     en: diffusion time
+    vi: thời gian khuếch tán
   home: C1/02-why-cells-are-small/03-diffusion-takes-time
   prerequisites: [diffusion-coefficient, cell-size]
 - id: cytoplasmic-streaming
   term:
     en: cytoplasmic streaming
+    vi: dòng tế bào chất
   home: C1/02-why-cells-are-small/05-cells-that-escape
   prerequisites: [diffusion-time, cytoplasm]
 - id: microvillus
   term:
     en: microvillus
+    vi: vi nhung mao
   forms:
     en: [microvilli]
   home: C1/02-why-cells-are-small/05-cells-that-escape

@@ -1082,6 +1082,36 @@ entries:
     home: C1
     source: university textbooks
     note: also written tỷ lệ
+  - en: cell size
+    vi: kích thước tế bào
+    home: C1
+    source: GDPT 2018
+  - en: random walk
+    vi: bước đi ngẫu nhiên
+    home: C1
+    source: university textbooks
+    note: a term of mathematics and physics, used here for diffusion
+  - en: mean square displacement
+    vi: độ dịch chuyển bình phương trung bình
+    home: C1
+    source: university textbooks
+  - en: diffusion coefficient
+    vi: hệ số khuếch tán
+    home: C1
+    source: GDPT 2018
+  - en: diffusion time
+    vi: thời gian khuếch tán
+    home: C1
+    source: university textbooks
+  - en: cytoplasmic streaming
+    vi: dòng tế bào chất
+    home: C1
+    source: university textbooks
+    note: also written dòng chất tế bào
+  - en: microvillus
+    vi: vi nhung mao
+    home: C1
+    source: university textbooks
   # Genes and inheritance, S18 and S19
   - en: gene
     vi: gene
