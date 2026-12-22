@@ -4,6 +4,17 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.1.10 (2026-12-23)
+
+### Added
+
+- Chapter 12 of Volume C1 Cell Biology, "How cells talk", with its figures. It follows a fright to the heart: the signal molecule, the receptor, the cyclic AMP relay, and how one signal makes a big response.
+
+### Changed
+
+- The labels of chapter 12 take the prefix c1-12, and its wrong-ideas section file takes the chapter slug so it no longer clashes with the base chapter.
+- The beta-2 receptor figure is called a schematic in its alt text, not a ribbon drawing, since the figure library draws generic protein shapes and not a ribbon traced from the structure.
+
 ## v0.1.9 (2026-12-23)
 
 ### Added
