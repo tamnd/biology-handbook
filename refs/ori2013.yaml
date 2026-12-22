@@ -1,0 +1,11 @@
+key: ori2013
+type: article
+authors: [Alessandro Ori, Niccolò Banterle, Murat Iskar, Amparo Andrés-Pons, Claudia Escher, Huy Khanh Bui, Lenore Sparks, Victor Solis-Mezarino, Oliver Rinner, Peer Bork, Edward A. Lemke, Martin Beck]
+title: 'Cell type-specific nuclear pores: a case in point for context-dependent stoichiometry of molecular machines'
+journal: Molecular Systems Biology
+volume: 9
+year: 2013
+pages: '648'
+doi: 10.1038/msb.2013.4
+open: true
+note: Counts the nuclear pores and their protein parts in several human cell types. The mean was 3,376 pores in a nucleus, with a wide spread between cell types.
