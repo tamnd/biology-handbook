@@ -593,6 +593,65 @@
   grade: measured
   note: The range is the 95% confidence interval of the median, not the spread between people.
 
+# Signals in the cell
+
+- id: beta-receptors-per-cell
+  value: 18575
+  unit: 1
+  organism: rattus-norvegicus
+  tissue: heart
+  condition: cultured neonatal rat cardiac myocytes
+  method: alprenolol tied to ferritin, counted in the electron microscope
+  year: 1988
+  source: muntz1988
+  grade: measured
+  note: Calculated from 203 specific ferritin dots per 100 µm of membrane and a cell surface of 732 µm².
+- id: heart-rate-response-delay
+  value: 0.7
+  low: 0.4
+  high: 0.7
+  unit: s
+  organism: canis-familiaris
+  tissue: heart
+  condition: right cardiac sympathetic nerve stimulated under anaesthesia
+  method: step stimulation, fit of a first-order process with a delay
+  year: 1998
+  source: mokrane1998
+  grade: measured
+  note: 0.4 s for weak stimulation, 0.7 s for moderate to strong. One species under anaesthesia.
+- id: heart-rate-response-time-constant
+  value: 2.1
+  low: 1.1
+  high: 2.1
+  unit: s
+  organism: canis-familiaris
+  tissue: heart
+  condition: right cardiac sympathetic nerve stimulated under anaesthesia
+  method: step stimulation, fit of a first-order process with a delay
+  year: 1998
+  source: mokrane1998
+  grade: measured
+  note: 1.1 s for weak stimulation, 2.1 s for moderate to strong.
+- id: noradrenaline-dissipation-time-constant
+  value: 9
+  unit: s
+  organism: canis-familiaris
+  tissue: heart
+  condition: at the sinus node after sympathetic nerve stimulation
+  method: estimated from the heart-rate response to patterns of stimulation
+  year: 1998
+  source: mokrane1998
+  grade: estimated
+- id: signal-amplification-factor
+  value: 1.0e8
+  unit: 1
+  condition: hormone to released glucose, the glycogen cascade
+  method: product of the per-step factors of the cascade
+  year: 2023
+  source: alberts2023
+  grade: rule of thumb
+  note: The classic textbook order of magnitude. The per-step factors vary with the cell and the conditions.
+
 # The planet
 
 - id: earth-biomass
