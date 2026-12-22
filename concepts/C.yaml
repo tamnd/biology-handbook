@@ -57,6 +57,40 @@
   home: C1/13-one-cell-becomes-two
   prerequisites: [cell]
   first_met: S17
+- id: cell-cycle
+  term:
+    en: cell cycle
+    vi: chu kỳ tế bào
+  home: C1/13-one-cell-becomes-two
+  prerequisites: [cell, mitosis]
+- id: sister-chromatid
+  term:
+    en: sister chromatid
+    vi: nhiễm sắc tử chị em
+  forms:
+    en: [sister chromatids]
+  home: C1/13-one-cell-becomes-two
+  prerequisites: [mitosis]
+- id: mitotic-spindle
+  term:
+    en: mitotic spindle
+    vi: thoi phân bào
+  home: C1/13-one-cell-becomes-two
+  prerequisites: [mitosis]
+- id: cell-cycle-checkpoint
+  term:
+    en: cell cycle checkpoint
+    vi: điểm kiểm soát chu kỳ tế bào
+  forms:
+    en: [cell cycle checkpoints]
+  home: C1/13-one-cell-becomes-two
+  prerequisites: [cell-cycle]
+- id: cytokinesis
+  term:
+    en: cytokinesis
+    vi: phân chia tế bào chất
+  home: C1/13-one-cell-becomes-two
+  prerequisites: [mitosis]
 - id: meiosis
   term:
     en: meiosis
