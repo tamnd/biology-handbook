@@ -1,0 +1,7 @@
+title: Halving the set
+budget: 32
+concepts: [meiosis, homologous-chromosomes, crossing-over, independent-assortment]
+figures: [c1-14-opening-plate, c1-14-chapter-map, c1-14-karyotype, c1-14-life-cycle, c1-14-meiosis-overview, c1-14-mitosis-meiosis, c1-14-pairing, c1-14-crossing-over, c1-14-crossover-counts, c1-14-independent-assortment, c1-14-combinations, c1-14-nondisjunction, c1-14-karyotype-21, c1-14-bead-model, c1-14-variation-line, c1-14-summary]
+sims: [assort]
+data: []
+sources: [tjio1956, gruhn2013, hassold2001, mai2019, alberts2023, milo2015]
