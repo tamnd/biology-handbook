@@ -2618,6 +2618,10 @@ entries:
     vi: độ phân giải
     home: F13
     source: university textbooks
+  - en: magnification
+    vi: độ phóng đại
+    home: C1
+    source: university textbooks
   - en: bioinformatics
     vi: tin sinh học
     home: F6
