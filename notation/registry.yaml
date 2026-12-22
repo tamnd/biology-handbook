@@ -14,39 +14,40 @@
 #   - An amino acid has three letters or one: Glu6Val and E6V name the same change.
 #   - A sign of charge follows the ion: $\mathrm{Na^+}$, $\mathrm{Ca^{2+}}$.
 #
-# The 39 symbols below are comments for now. bhb 0.1.0 accepts a symbol only when the folder of its `volume` is in content/,
-# and content/ has no volume folder yet. The pull request that adds the folder of a volume puts the entries of that volume
+# The 34 symbols in comments below wait for their volume. bhb 0.1.0 accepts a symbol only when the folder of its `volume` is in
+# content/. The pull request that adds the folder of a volume puts the entries of that volume
 # under `symbols:` and takes the "# " away.
-symbols: []
+symbols:
+  # Cells and molecules (C1)
+  - latex: 'D'
+    meaning: diffusion coefficient
+    volume: C1
+  - latex: 'r'
+    meaning: radius of a cell
+    volume: C1
+    local:
+      - scope: E2
+        meaning: rate of recombination between two genes
+      - scope: L2
+        meaning: per-capita growth rate
+      - scope: F4
+        meaning: correlation coefficient
+  - latex: 'J'
+    meaning: flux of molecules through an area
+    volume: C1
+  - latex: '\Pi'
+    macro: '\Pi'
+    meaning: osmotic pressure
+    volume: C1
+  - latex: 'V_\mathrm{m}'
+    macro: 'V_\mathrm{m}'
+    meaning: membrane potential
+    volume: C1
 
 #   # Cells and molecules (C1, F2, F5, M1)
-#   - latex: 'D'
-#     meaning: diffusion coefficient
-#     volume: C1
-#   - latex: 'r'
-#     meaning: radius of a cell
-#     volume: C1
-#     local:
-#       - scope: E2
-#         meaning: rate of recombination between two genes
-#       - scope: L2
-#         meaning: per-capita growth rate
-#       - scope: F4
-#         meaning: correlation coefficient
 #   - latex: 'c'
 #     meaning: amount concentration
 #     volume: F1
-#   - latex: 'J'
-#     meaning: flux of molecules through an area
-#     volume: C1
-#   - latex: '\Pi'
-#     macro: '\Pi'
-#     meaning: osmotic pressure
-#     volume: C1
-#   - latex: 'V_\mathrm{m}'
-#     macro: 'V_\mathrm{m}'
-#     meaning: membrane potential
-#     volume: C1
 #   - latex: 'K'
 #     meaning: equilibrium constant
 #     volume: F2
