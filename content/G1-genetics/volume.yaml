@@ -1,0 +1,15 @@
+code: G1
+title: Genetics
+slug: genetics
+description: >-
+  Offspring resemble their parents but never copy them. From counts of peas, flies and people, and long before anyone knew what a gene is made of, geneticists found that heredity comes in units, that the units lie in a line on chromosomes, and how far apart they lie. After this volume you can predict the offspring of a cross, test the prediction with a count, map three genes from their recombinants, and read the likely pattern and a risk from a pedigree. You can also tell the science from the ways it was once used against people.
+level: undergraduate
+year: 1
+budget: 460
+prerequisites: [C1, S18]
+math3: [S21]
+physics3: []
+lean_lib: G1
+status: draft
+chapters:
+  - 01-like-and-unlike
