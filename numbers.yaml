@@ -244,7 +244,7 @@
   value: 73.2
   low: 65.7
   high: 80.7
-  unit: percent
+  unit: '%'
   organism: thiomargarita-magnifica
   tissue: vacuole
   condition: 4 cells from sunken mangrove leaves, Guadeloupe
@@ -390,7 +390,7 @@
   year: 1997
   source: swaminathan1997
   grade: measured
-  note: Calculated from the paper: 3.2 times slower than in salt water.
+  note: 'Calculated from the paper: 3.2 times slower than in salt water.'
 - id: oxygen-diffusion-water
   value: 2.0e-9
   unit: m^2/s
