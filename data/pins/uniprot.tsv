@@ -7,12 +7,15 @@ P00582	DPO1_ECOLI	yes	polA | resA	Escherichia coli (strain K12)	928
 P00722	BGAL_ECOLI	yes	lacZ	Escherichia coli (strain K12)	1024
 P01308	INS_HUMAN	yes	INS	Homo sapiens	110
 P02452	CO1A1_HUMAN	yes	COL1A1	Homo sapiens	1464
+P02533	K1C14_HUMAN	yes	KRT14	Homo sapiens	472
+P02545	LMNA_HUMAN	yes	LMNA | LMN1	Homo sapiens	664
 P02768	ALBU_HUMAN	yes	ALB	Homo sapiens	609
 P03023	LACI_ECOLI	yes	lacI	Escherichia coli (strain K12)	360
 P04637	P53_HUMAN	yes	TP53 | P53	Homo sapiens	393
 P05023	AT1A1_HUMAN	yes	ATP1A1	Homo sapiens	1023
 P06493	CDK1_HUMAN	yes	CDK1 | CDC2 | CDC28A | CDKN1 | P34CDC2	Homo sapiens	297
 P07437	TBB5_HUMAN	yes	TUBB | TUBB5	Homo sapiens	444
+P08670	VIME_HUMAN	yes	VIM	Homo sapiens	466
 P09848	LPH_HUMAN	yes	LCT | LPH	Homo sapiens	1927
 P0A9A6	FTSZ_ECOLI	yes	ftsZ | sfiB | sulB	Escherichia coli (strain K12)	383
 P0C510	RBL_ORYSA	yes	rbcL	Oryza sativa	477
@@ -32,3 +35,5 @@ P68431	H31_HUMAN	yes	H3C1 | H3FA | HIST1H3A | H3C2 | H3FL | HIST1H3B | H3C3 | H3
 P68871	HBB_HUMAN	yes	HBB	Homo sapiens	147
 P69905	HBA_HUMAN	yes	HBA1 | HBA2	Homo sapiens	142
 Q07864	DPOE1_HUMAN	yes	POLE | POLE1	Homo sapiens	2286
+Q14204	DYHC1_HUMAN	yes	DYNC1H1 | DHC1 | DNCH1 | DNCL | DNECL | DYHC | KIAA0325	Homo sapiens	4646
+Q9Y4I1	MYO5A_HUMAN	yes	MYO5A | MYH12	Homo sapiens	1855

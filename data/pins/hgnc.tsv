@@ -11,18 +11,23 @@ HGNC:1579	CCNB1	cyclin B1	P14635
 HGNC:1722	CDK1	cyclin dependent kinase 1	P06493
 HGNC:1884	CFTR	CF transmembrane conductance regulator	P13569
 HGNC:2197	COL1A1	collagen type I alpha 1 chain	P02452
+HGNC:2961	DYNC1H1	dynein cytoplasmic 1 heavy chain 1	Q14204
 HGNC:3236	EGFR	epidermal growth factor receptor	P00533
 HGNC:4766	H3C1	H3 clustered histone 1	P68431
 HGNC:4823	HBA1	hemoglobin subunit alpha 1	P69905
 HGNC:4827	HBB	hemoglobin subunit beta	P68871
 HGNC:6081	INS	insulin	P01308
 HGNC:6324	KIF5B	kinesin family member 5B	P33176
+HGNC:6416	KRT14	keratin 14	P02533
 HGNC:6530	LCT	lactase	P09848
+HGNC:6636	LMNA	lamin A/C	P02545
 HGNC:7577	MYH7	myosin heavy chain 7	P12883
+HGNC:7602	MYO5A	myosin VA	Q9Y4I1
 HGNC:9175	POLD1	DNA polymerase delta 1, catalytic subunit	P28340
 HGNC:9177	POLE	DNA polymerase epsilon, catalytic subunit	Q07864
 HGNC:9187	POLR2A	RNA polymerase II subunit A	P24928
 HGNC:11005	SLC2A1	solute carrier family 2 member 1	P11166
 HGNC:11998	TP53	tumor protein p53	P04637
+HGNC:12692	VIM	vimentin	P08670
 HGNC:18809	TUBA1B	tubulin alpha 1b	P68363
 HGNC:20778	TUBB	tubulin beta class I	P07437
