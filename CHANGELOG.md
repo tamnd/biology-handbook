@@ -4,6 +4,16 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.1.7 (2026-12-23)
+
+### Added
+
+- Chapter 10 of Volume C1 Cell Biology, "Skeleton and motors", with its figures. It covers the three kinds of thread, the motors that walk along them, how a cell moves things inside and how a cell crawls.
+
+### Changed
+
+- The labels of chapter 10 take the prefix c1-10, its example ex:axon becomes ex:c1-10-axon so it no longer clashes with chapter 2, and its lab, across-scales and wrong-ideas section files take the chapter slug. The in-text references move with them.
+
 ## v0.1.6 (2026-12-23)
 
 ### Added

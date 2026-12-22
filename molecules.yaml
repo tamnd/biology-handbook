@@ -539,6 +539,17 @@
   length: 928
   uniprot: P00582
   hint: the first DNA polymerase that was found; it repairs DNA and fills short gaps
+- id: dynein-1
+  kind: protein
+  name:
+    en: cytoplasmic dynein 1 heavy chain 1
+    vi: dynein tế bào chất 1
+  gene: DYNC1H1
+  organism: homo-sapiens
+  length: 4646
+  uniprot: Q14204
+  hgnc: HGNC:2961
+  hint: a motor that walks along microtubules towards the cell centre with a load
 - id: egfr
   kind: protein
   name:
@@ -617,6 +628,17 @@
   uniprot: P01308
   hgnc: HGNC:6081
   hint: the hormone that tells cells to take in glucose
+- id: keratin-14
+  kind: protein
+  name:
+    en: keratin, type I cytoskeletal 14
+    vi: keratin 14
+  gene: KRT14
+  organism: homo-sapiens
+  length: 472
+  uniprot: P02533
+  hgnc: HGNC:6416
+  hint: a protein of the intermediate filaments that give a skin cell its strength
 - id: kinesin-1
   kind: protein
   name:
@@ -649,6 +671,28 @@
   uniprot: P09848
   hgnc: HGNC:6530
   hint: the enzyme of the small intestine that cuts lactose
+- id: lamin-a
+  kind: protein
+  name:
+    en: prelamin-A/C
+    vi: lamin A/C
+  gene: LMNA
+  organism: homo-sapiens
+  length: 664
+  uniprot: P02545
+  hgnc: HGNC:6636
+  hint: a protein of the intermediate filaments that line the inside of the nuclear envelope
+- id: myosin-5a
+  kind: protein
+  name:
+    en: unconventional myosin-Va
+    vi: myosin-5a
+  gene: MYO5A
+  organism: homo-sapiens
+  length: 1855
+  uniprot: Q9Y4I1
+  hgnc: HGNC:7602
+  hint: a motor that walks along actin filaments with a small sac of cargo
 - id: myosin-7
   kind: protein
   name:
@@ -736,3 +780,14 @@
   uniprot: P07437
   hgnc: HGNC:20778
   hint: the other half of the building block of microtubules
+- id: vimentin
+  kind: protein
+  name:
+    en: vimentin
+    vi: vimentin
+  gene: VIM
+  organism: homo-sapiens
+  length: 466
+  uniprot: P08670
+  hgnc: HGNC:12692
+  hint: a protein of the intermediate filaments of many cells that are not skin

@@ -168,6 +168,13 @@
     en: fruit fly
     vi: ruồi giấm
   taxid: 7227
+- id: egeria-densa
+  name: Egeria densa
+  common:
+    en: Brazilian waterweed
+  taxid: 55453
+  other_names: [Elodea densa]
+  note: A cheap aquarium plant, called waterweed. Its leaf is one or two cells thick, and its cells show streaming well. It is an invader in many countries.
 - id: elephas-maximus
   name: Elephas maximus
   common:

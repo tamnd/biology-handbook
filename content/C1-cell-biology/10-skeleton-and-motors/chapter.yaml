@@ -1,0 +1,7 @@
+title: Skeleton and motors
+budget: 30
+concepts: [cytoskeleton, actin-filament, intermediate-filament, microtubule]
+figures: [c1-10-chase, c1-10-chapter-map, c1-10-chase-track, c1-10-three-threads, c1-10-step-trace, c1-10-kinesin-walk, c1-10-motor-or-diffusion, c1-10-cargo-walk, c1-10-crawl-strip, c1-10-keratocyte, c1-10-lab-setup, c1-10-lab-streaming, c1-10-across-scales, c1-10-summary, c1-10-exr-step-trace]
+sims: []
+data: []
+sources: [skoge2016, milo2015, alberts2023, fletchermullins2010, svoboda1993, svoboda1994, yildiz2003, maday2014, theriot1991]
