@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.64pt" height="181.85pt" viewBox="0 0 332.64 181.85">
-<!-- figure c1-04-data-plot from figs/C1/c1-04-data-plot.py, function data_plot; fig:data-plot -->
-<metadata id="m3-figure">{"name": "c1-04-data-plot", "source": "figs/C1/c1-04-data-plot.py", "function": "data_plot", "labels": ["fig:data-plot"], "sha256": "e013d39bd0f331087b9833989c9cfcb2c24181b8103303b77979c50081ca611a", "alt": "Two small charts from one data table. Left, by mass: a horizontal bar of the dry mass with protein the largest part and the rest in smaller bands. Right, by count: bars on a scale that climbs by factors of ten, water and the ions the longest, protein shorter, DNA a single mark. Both are headed built from ecoli-contents."}</metadata>
+<!-- figure c1-04-data-plot from figs/C1/c1-04-data-plot.py, function data_plot; fig:c1-04-data-plot -->
+<metadata id="m3-figure">{"name": "c1-04-data-plot", "source": "figs/C1/c1-04-data-plot.py", "function": "data_plot", "labels": ["fig:c1-04-data-plot"], "sha256": "e013d39bd0f331087b9833989c9cfcb2c24181b8103303b77979c50081ca611a", "alt": "Two small charts from one data table. Left, by mass: a horizontal bar of the dry mass with protein the largest part and the rest in smaller bands. Right, by count: bars on a scale that climbs by factors of ten, water and the ions the longest, protein shorter, DNA a single mark. Both are headed built from ecoli-contents."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.3pt" height="179.79pt" viewBox="0 0 333.3 179.79">
-<!-- figure c1-06-chapter-map from figs/C1/c1-06-chapter-map.py, function chapter_map; fig:chapter-map -->
-<metadata id="m3-figure">{"name": "c1-06-chapter-map", "source": "figs/C1/c1-06-chapter-map.py", "function": "chapter_map", "labels": ["fig:chapter-map"], "sha256": "8bd626ad1e95bf7c26e1e835f1554ee59d9e69066e89f0819132777a96284076", "alt": "A path with stops. The wet salad leads to across the membrane, which splits into osmosis then tonicity on the upper branch and channels, carriers and pumps below. Both branches meet at the sodium-potassium pump on the right, with the lab below it. Two dashed arrows run from the pump back to osmosis and tonicity."}</metadata>
+<!-- figure c1-06-chapter-map from figs/C1/c1-06-chapter-map.py, function chapter_map; fig:c1-06-chapter-map -->
+<metadata id="m3-figure">{"name": "c1-06-chapter-map", "source": "figs/C1/c1-06-chapter-map.py", "function": "chapter_map", "labels": ["fig:c1-06-chapter-map"], "sha256": "8bd626ad1e95bf7c26e1e835f1554ee59d9e69066e89f0819132777a96284076", "alt": "A path with stops. The wet salad leads to across the membrane, which splits into osmosis then tonicity on the upper branch and channels, carriers and pumps below. Both branches meet at the sodium-potassium pump on the right, with the lab below it. Two dashed arrows run from the pump back to osmosis and tonicity."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.04pt" height="240.84pt" viewBox="0 0 302.04 240.84">
-<!-- figure c1-04-chapter-map from figs/C1/c1-04-chapter-map.py, function chapter_map; fig:chapter-map -->
-<metadata id="m3-figure">{"name": "c1-04-chapter-map", "source": "figs/C1/c1-04-chapter-map.py", "function": "chapter_map", "labels": ["fig:chapter-map"], "sha256": "dffbe4099be431455bbd177b42bf3506071803b4797a1184c082114eabdcb852", "alt": "A map of the chapter as boxes joined by arrows. From the top: Mostly water, section one. Then The dry mass, which splits into two boxes, The big molecules, section two, and The small ions, section three. The two join at Counting the molecules, section four. Then The crowded cell, section five. A box for the lab, section six, hangs below. Each box carries a small icon."}</metadata>
+<!-- figure c1-04-chapter-map from figs/C1/c1-04-chapter-map.py, function chapter_map; fig:c1-04-chapter-map -->
+<metadata id="m3-figure">{"name": "c1-04-chapter-map", "source": "figs/C1/c1-04-chapter-map.py", "function": "chapter_map", "labels": ["fig:c1-04-chapter-map"], "sha256": "dffbe4099be431455bbd177b42bf3506071803b4797a1184c082114eabdcb852", "alt": "A map of the chapter as boxes joined by arrows. From the top: Mostly water, section one. Then The dry mass, which splits into two boxes, The big molecules, section two, and The small ions, section three. The two join at Counting the molecules, section four. Then The crowded cell, section five. A box for the lab, section six, hangs below. Each box carries a small icon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

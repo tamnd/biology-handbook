@@ -6,9 +6,9 @@ Follow the water out of the cucumber. The water crosses the membrane, which it c
 
 ## Why water moves to the salt
 
-Picture a tank split by a membrane that passes water but not salt, as in @fig:osmosis-why. On the left is pure water. On the right is salt water. The water molecules on both sides wander at random and knock against the membrane. Some that hit a gap go through. The question is which way more of them go.
+Picture a tank split by a membrane that passes water but not salt, as in @fig:c1-06-osmosis-why. On the left is pure water. On the right is salt water. The water molecules on both sides wander at random and knock against the membrane. Some that hit a gap go through. The question is which way more of them go.
 
-::: figure fig:osmosis-why {fig=c1-06-osmosis-why width=0.85 alt="A tank split by a vertical membrane drawn as a row of narrow gaps. On the left, pure water, drawn as many small water molecules. On the right, salt water, with fewer water molecules because large salt ions take up room. Thin crooked arrows show water crossing both ways, more from left to right. The salt ions on the right bounce off the membrane."}
+::: figure fig:c1-06-osmosis-why {fig=c1-06-osmosis-why width=0.85 alt="A tank split by a vertical membrane drawn as a row of narrow gaps. On the left, pure water, drawn as many small water molecules. On the right, salt water, with fewer water molecules because large salt ions take up room. Thin crooked arrows show water crossing both ways, more from left to right. The salt ions on the right bounce off the membrane."}
 Pure water on the left, salt water on the right. The salt ions take up room, so a spoonful on the right holds slightly fewer water molecules. More water crosses from left to right than back, until something stops it.
 :::
 
@@ -18,9 +18,9 @@ This flow of water across a selectively permeable membrane, from the side with m
 
 ## How hard does the water push?
 
-Water keeps crossing to the salty side, so that side gains volume and its level rises, as in @fig:osmosis-u-tube. The rising column is heavier and presses back. Water stops crossing, on balance, when the push of the extra height just matches the osmotic flow. The pressure that must be put on the salty side to stop the net flow of water is the osmotic pressure, written $\Pi$.
+Water keeps crossing to the salty side, so that side gains volume and its level rises, as in @fig:c1-06-osmosis-u-tube. The rising column is heavier and presses back. Water stops crossing, on balance, when the push of the extra height just matches the osmotic flow. The pressure that must be put on the salty side to stop the net flow of water is the osmotic pressure, written $\Pi$.
 
-::: figure fig:osmosis-u-tube {fig=c1-06-osmosis-u-tube width=0.8 alt="A U-shaped tube with a membrane across the bottom bend. The right arm holds salt water and its level has risen; the left arm holds pure water and its level has fallen. A bracket marks the height difference as the osmotic pressure. A thin crooked arrow shows water still crossing to the right at the membrane."}
+::: figure fig:c1-06-osmosis-u-tube {fig=c1-06-osmosis-u-tube width=0.8 alt="A U-shaped tube with a membrane across the bottom bend. The right arm holds salt water and its level has risen; the left arm holds pure water and its level has fallen. A bracket marks the height difference as the osmotic pressure. A thin crooked arrow shows water still crossing to the right at the membrane."}
 An osmometer. Water crosses to the salty right arm, and its column rises until the weight of the extra height stops the net flow. The height measures the osmotic pressure of the salt water.
 :::
 
@@ -42,7 +42,7 @@ Plant scientists fold the osmotic pull and the pressure of the cell wall into on
 
 ## The membrane has water gates
 
-Water crosses the oil of the membrane on its own, but slowly. Many cells that must move a lot of water fast, such as those of the kidney and the red blood cell, carry a protein that is a dedicated hole for water, the water channel aquaporin-1. The hole is so narrow that water molecules go through in single file, as in @fig:aquaporin, and nothing with charge fits. How do we know such a protein exists, and that it carries water and not ions?
+Water crosses the oil of the membrane on its own, but slowly. Many cells that must move a lot of water fast, such as those of the kidney and the red blood cell, carry a protein that is a dedicated hole for water, the water channel aquaporin-1. The hole is so narrow that water molecules go through in single file, as in @fig:c1-06-aquaporin, and nothing with charge fits. How do we know such a protein exists, and that it carries water and not ions?
 
 ::: evidence ev:aquaporin (Is there a protein that is a water channel?)
 *Question.* A protein of unknown job, called CHIP28, sits in the membrane of the red blood cell in great numbers. Is it a channel for water?
@@ -58,20 +58,20 @@ Water crosses the oil of the membrane on its own, but slowly. Many cells that mu
 *Open.* The experiment did not show the single-file path through the pore. That came later, from the shape of the protein.
 :::
 
-::: figure fig:aquaporin {fig=c1-06-aquaporin width=0.75 alt="A cut through the aquaporin protein in the membrane, drawn as a narrow hourglass channel. A single row of water molecules passes through the narrowest part, each turned a little from the next. A sodium ion with its shell of water sits at the mouth, too wide to enter. Labels mark the narrow neck and the single file of water."}
+::: figure fig:c1-06-aquaporin {fig=c1-06-aquaporin width=0.75 alt="A cut through the aquaporin protein in the membrane, drawn as a narrow hourglass channel. A single row of water molecules passes through the narrowest part, each turned a little from the next. A sodium ion with its shell of water sits at the mouth, too wide to enter. Labels mark the narrow neck and the single file of water."}
 The water channel aquaporin-1, cut open. Water goes through the narrow neck one molecule at a time. An ion with its coat of water is too wide for the neck, so the channel passes water and stops salt. Drawn after the known shape; not to scale.
 :::
 
 So the membrane can be made more open to water where a cell needs it, without ever opening to salt. The amount of water that crosses still obeys osmosis: it goes to the saltier side. The channel only sets how fast.
 
-::: check chk:which-way-water
+::: check chk:c1-06-which-way-water
 A cell with salty inside sits in pure water. Which way does water cross the membrane, and what happens to the volume of the cell?
 :::
 
-::: check chk:two-sugars
+::: check chk:c1-06-two-sugars
 One litre of water holds \qty{0.1}{mol} of glucose. A second litre holds \qty{0.1}{mol} of common salt, which splits into two ions. Which has the higher osmotic pressure, and by what factor?
 :::
 
-::: check chk:aquaporin-ions
+::: check chk:c1-06-aquaporin-ions
 Why does it matter that aquaporin passes water but not ions? What would go wrong for the cell if the water channel also let sodium through?
 :::

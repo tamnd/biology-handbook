@@ -12,7 +12,7 @@ One pump holds the first two rows of the ion table, and it runs in almost every 
 5. The phosphate comes off. The pump changes back towards its first shape.
 6. The pump opens to the inside again and lets the two potassium ions go, into the cytoplasm where potassium is already crowded. The pump is empty and ready to start over.
 
-::: figure fig:sodium-pump {fig=c1-06-sodium-pump width=1 alt="Six panels of the sodium-potassium pump in the membrane, numbered. 1: open to the inside, three sodium ions binding. 2: an ATP gives a phosphate, marked P, and the shape changes. 3: open to the outside, three sodium ions leaving. 4: two potassium ions binding from outside. 5: the phosphate leaves. 6: open to the inside, two potassium ions leaving into the cell. A curved arrow joins panel 6 back to panel 1."}
+::: figure fig:c1-06-sodium-pump {fig=c1-06-sodium-pump width=1 alt="Six panels of the sodium-potassium pump in the membrane, numbered. 1: open to the inside, three sodium ions binding. 2: an ATP gives a phosphate, marked P, and the shape changes. 3: open to the outside, three sodium ions leaving. 4: two potassium ions binding from outside. 5: the phosphate leaves. 6: open to the inside, two potassium ions leaving into the cell. A curved arrow joins panel 6 back to panel 1."}
 The number of each panel is the number of the step. Sodium out in panels 1 to 3, potassium in through panels 4 to 6, and one ATP spent each turn. Not to scale.
 :::
 :::
@@ -39,14 +39,14 @@ The sodium-potassium pump stores energy in two gradients, and the cell spends th
 
 So the pump is not a luxury. The third gradient use in @prin:pump-gradients closes the chapter's circle. The proteins inside a cell are themselves dissolved particles, and they make the inside pull water in, as in osmosis. Left to itself, an animal cell with no wall would take up water and burst, the fate of the red blood cell in pure water. The pump, by throwing sodium out, lowers the dissolved matter inside just enough to balance the proteins. An animal cell does not have a wall like a plant. Its pump is its wall.
 
-::: check chk:net-charge
+::: check chk:c1-06-net-charge
 Why does one turn of the pump move one net positive charge out of the cell, and which way does that push the voltage inside?
 :::
 
-::: check chk:pump-stops
+::: check chk:c1-06-pump-stops
 A poison stops the sodium-potassium pump. Name three things that go wrong for the cell, using @prin:pump-gradients.
 :::
 
-::: check chk:count-atp
+::: check chk:c1-06-count-atp
 A pump turns 22 times each second. How many ATP does one pump split in an hour? How many sodium ions does it move out in that hour?
 :::

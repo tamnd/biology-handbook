@@ -60,7 +60,7 @@ The permeability of a membrane to a small molecule can be written $P_\mathrm{m} 
 
 1. Two membranes differ only in thickness: one is twice as thick. Which passes the molecule faster, and by what factor?
 2. Why does an ion have a tiny $K$, and what does that do to its $P_\mathrm{m}$?
-3. Link this to @chk:thicker-membrane and to the fence of @mod:membrane-fence.
+3. Link this to @chk:c1-06-thicker-membrane and to the fence of @mod:membrane-fence.
 :::
 
 ::: exercise exr:plan-the-potato {level=2 kind=context}
@@ -68,14 +68,14 @@ The permeability of a membrane to a small molecule can be written $P_\mathrm{m} 
 :::
 
 ::: exercise exr:read-the-plot {level=2 kind=data}
-@fig:exr-potato-line shows the change in mass of potato strips against the sugar concentration of the cup they sat in. The numbers are invented for this problem.
+@fig:c1-06-exr-potato-line shows the change in mass of potato strips against the sugar concentration of the cup they sat in. The numbers are invented for this problem.
 
 1. At which concentration does the line cross zero? What does a strip at that concentration do?
 2. Turn that concentration into an osmotic pressure with @law:vant-hoff at \qty{293}{K}. Compare it with the \qty{0.7}{MPa} of a real potato [@bland1985].
 3. A strip in pure water gains 18 percent and one in \qty{0.5}{mol/L} loses 22 percent. Why is the gain smaller than the loss, even though pure water is further from the crossing point than \qty{0.5}{mol/L}? Think about the wall.
 :::
 
-::: figure fig:exr-potato-line {fig=c1-06-exr-potato-line width=0.65 alt="A graph with the sugar concentration of the cup from 0 to 0.5 mol per litre across, and the percent change in mass from minus 25 to plus 20 up. Points fall along a line that starts near plus 18 at zero and reaches about minus 22 at 0.5, crossing zero near 0.29 mol per litre."}
+::: figure fig:c1-06-exr-potato-line {fig=c1-06-exr-potato-line width=0.65 alt="A graph with the sugar concentration of the cup from 0 to 0.5 mol per litre across, and the percent change in mass from minus 25 to plus 20 up. Points fall along a line that starts near plus 18 at zero and reaches about minus 22 at 0.5, crossing zero near 0.29 mol per litre."}
 The change in mass of potato strips against the sugar of their cup, for @exr:read-the-plot.
 :::
 

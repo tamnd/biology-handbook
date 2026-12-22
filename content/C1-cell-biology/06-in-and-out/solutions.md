@@ -4,7 +4,7 @@ title: Solutions
 
 ## Are you ready?
 
-::: answer chk:ready
+::: answer chk:c1-06-ready
 1. The random motion of the molecules moved it, helped by small currents. This is diffusion. The ink went from where it was crowded to where it was not, until the glass was even.
 2. A double sheet of lipid, with its oily tails turned inward. The middle is oil, and water will not mix into oil, so a water molecule or an ion is held back unless a protein lets it through.
 3. A mole is about $6.02 \times 10^{23}$ particles. A solution of \qty{0.1}{mol/L} holds a tenth of a mole of the dissolved thing in each litre.
@@ -13,79 +13,79 @@ title: Solutions
 
 ## Check yourself
 
-::: answer chk:why-not-salt
+::: answer chk:c1-06-why-not-salt
 The salt water could only run off if there were water on the slices to begin with, and there was not: the salt went on dry. The weighing in @ev:salted-cucumber shows the slices lose mass while the pool grows, so the water came out of the cells, drawn by the salt.
 :::
 
-::: answer chk:taste-test
+::: answer chk:c1-06-taste-test
 The membrane let the water out but held the salt out of the cells. So it passes water freely and holds salt back. This is what "selectively permeable" means.
 :::
 
-::: answer chk:thicker-membrane
+::: answer chk:c1-06-thicker-membrane
 The thinner one, by about a factor of two. The permeability falls as the thickness grows, because a molecule has a longer way through the oil.
 :::
 
-::: answer chk:why-ions-stuck
+::: answer chk:c1-06-why-ions-stuck
 Glucose is large and it carries many groups that like water and will not enter oil. A sodium ion carries a charge, and to enter the oil it would have to shed the shell of water that it holds, which costs far too much energy.
 :::
 
-::: answer chk:equal-sides
+::: answer chk:c1-06-equal-sides
 The flow is zero, because $\Delta c = 0$. Molecules still cross all the time, but as many go one way as the other, so there is no net flow. This is the balance of diffusion, not a stop.
 :::
 
-::: answer chk:which-way-water
+::: answer chk:c1-06-which-way-water
 Water crosses into the cell, toward the saltier inside. The cell swells, and without a wall it can burst.
 :::
 
-::: answer chk:two-sugars
+::: answer chk:c1-06-two-sugars
 The salt, by a factor of two. The osmotic pressure counts particles, and the salt gives two ions for each unit while the glucose gives one.
 :::
 
-::: answer chk:aquaporin-ions
+::: answer chk:c1-06-aquaporin-ions
 The cell holds a sodium gradient at great cost and uses it for work. A water channel that also passed sodium would be a leak that undoes the pump, drains the gradient, and changes the voltage. The use of the gradient would be lost.
 :::
 
-::: answer chk:wilted-lettuce
+::: answer chk:c1-06-wilted-lettuce
 Water moves into the cells, toward their dissolved contents. It fills them until they press on their walls and go turgid, which makes the leaf crisp. The wall stops the swelling before the cell can burst.
 :::
 
-::: answer chk:sea-water
+::: answer chk:c1-06-sea-water
 Sea water is hypertonic to the body. It would draw water out of the cells of the gut and the rest of the body, shrinking them, so the sailor grows more thirsty and loses water, not gains it.
 :::
 
-::: answer chk:isotonic-count
+::: answer chk:c1-06-isotonic-count
 The osmotic pressure counts particles. Salt splits into two ions, so each unit of salt gives two particles, while glucose stays as one. To reach the same particle count the glucose must be nearly twice as concentrated.
 :::
 
-::: answer chk:channel-or-carrier
+::: answer chk:c1-06-channel-or-carrier
 A carrier. A channel is an open pore and its flow keeps rising with the outside concentration. A carrier must bind, turn and let go, and when every carrier is busy the flow cannot rise further: it levels off. That ceiling is the sign of a carrier.
 :::
 
-::: answer chk:downhill-only
+::: answer chk:c1-06-downhill-only
 Both only let the ion go the way it would go on its own, which is downhill. They open a path but add no energy. To make the inside higher than the outside is to push uphill, and that needs a pump that spends fuel.
 :::
 
-::: answer chk:leak-back
+::: answer chk:c1-06-leak-back
 Through channels, which are open paths down the gradient. The leak needs no energy: it runs downhill. It is the pump that must spend ATP to undo the leak and hold the gradient.
 :::
 
-::: answer chk:net-charge
+::: answer chk:c1-06-net-charge
 It carries three positive charges out and two in, so one net positive charge leaves each turn. Taking positive charge out leaves the inside more negative, so it pushes the inside voltage down.
 :::
 
-::: answer chk:pump-stops
+::: answer chk:c1-06-pump-stops
 From @prin:pump-gradients: the carriers that run on the sodium gradient stop, so the cell can no longer bring in sugars and other cargo; the membrane voltage drifts toward zero; and the cell loses the balance that holds its volume, so it swells and an animal cell can burst.
 :::
 
-::: answer chk:count-atp
+::: answer chk:c1-06-count-atp
 One turn splits one ATP, so in an hour it splits $22 \times 3600 = 79{,}200$ ATP. It moves out three sodium each turn, so $3 \times 79{,}200 = 237{,}600$ sodium ions in the hour.
 :::
 
-::: answer chk:potato-salt
+::: answer chk:c1-06-potato-salt
 The osmotic pressure counts particles, not their kind. Salt splits into two ions, so it gives twice the particles of the same amount of sugar. To match the same pressure you need only about half as much salt.
 :::
 
-::: answer chk:plasmolysis-reverse
+::: answer chk:c1-06-plasmolysis-reverse
 In salt water, water left the cells, so the contents shrank away from the wall. In plain water, water came back in and the contents pressed out to the wall again. The wall stops the swelling, so the cell goes turgid instead of bursting.
 :::
 
@@ -170,7 +170,7 @@ A channel is an open pore that passes a thing fast down its gradient, so it fits
 
 ::: solution exr:flux-thickness
 1. $P_\mathrm{m} = KD/L$, so halving nothing but doubling $L$ halves $P_\mathrm{m}$. The thinner membrane passes the molecule twice as fast.
-2. $K$ is the share that enters the oil. An ion holds a shell of water and will barely enter oil, so $K$ is almost zero, and $P_\mathrm{m} = KD/L$ is almost zero with it. This is the same point as @chk:thicker-membrane and the fence of @mod:membrane-fence: the oil keeps charge out, and a thicker oil keeps it out a little more.
+2. $K$ is the share that enters the oil. An ion holds a shell of water and will barely enter oil, so $K$ is almost zero, and $P_\mathrm{m} = KD/L$ is almost zero with it. This is the same point as @chk:c1-06-thicker-membrane and the fence of @mod:membrane-fence: the oil keeps charge out, and a thicker oil keeps it out a little more.
 :::
 
 ::: answer exr:plan-the-potato
@@ -227,7 +227,7 @@ Look up how a proton moves through water: it does not swim across, it hops from 
 
 ## Recall
 
-::: answer chk:recall
+::: answer chk:c1-06-recall
 1. The salt makes the outside saltier, so water leaves the cell toward the salt. The salt stays outside.
 2. Through the oil: oxygen (or carbon dioxide). Cannot: a sodium ion (or glucose).
 3. $\Pi = c\,\const{R}\,T$: $\Pi$ is the osmotic pressure, $c$ the amount of dissolved particles for each volume, $\const{R}$ the gas constant, $T$ the temperature.

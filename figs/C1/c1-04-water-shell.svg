@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="166.48pt" height="168.44pt" viewBox="0 0 166.48 168.44">
-<!-- figure c1-04-water-shell from figs/C1/c1-04-water-shell.py, function water_shell; fig:water-shell -->
-<metadata id="m3-figure">{"name": "c1-04-water-shell", "source": "figs/C1/c1-04-water-shell.py", "function": "water_shell", "labels": ["fig:water-shell"], "sha256": "6e33c5a6331a89680d74d0ef59a9d8eb321c834fe87fc081cc7449278cb69720", "alt": "A folded protein in the middle, drawn as a lumpy ball. A ring of small water molecules clings to its surface, drawn ordered and close. Beyond the ring the water is drawn loose and in every direction. A few ions sit among the loose water. A bracket marks the ordered ring as the hydration shell."}</metadata>
+<!-- figure c1-04-water-shell from figs/C1/c1-04-water-shell.py, function water_shell; fig:c1-04-water-shell -->
+<metadata id="m3-figure">{"name": "c1-04-water-shell", "source": "figs/C1/c1-04-water-shell.py", "function": "water_shell", "labels": ["fig:c1-04-water-shell"], "sha256": "6e33c5a6331a89680d74d0ef59a9d8eb321c834fe87fc081cc7449278cb69720", "alt": "A folded protein in the middle, drawn as a lumpy ball. A ring of small water molecules clings to its surface, drawn ordered and close. Beyond the ring the water is drawn loose and in every direction. A few ions sit among the loose water. A bracket marks the ordered ring as the hydration shell."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

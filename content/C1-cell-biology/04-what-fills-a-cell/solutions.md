@@ -4,7 +4,7 @@ title: Solutions
 
 ## Are you ready?
 
-::: answer chk:ready
+::: answer chk:c1-04-ready
 1. A cell is the smallest unit that lives by itself or as part of a body. The cytoplasm is everything inside the membrane, the water and all that it holds.
 2. About half a second. The time grows with the square of the width, so a cell ten times as wide needs about a hundred times as long.
 3. It says there is \qty{0.15}{mol} of the salt in each litre. One mole is about \qty{6e23}{} units, so one litre holds about \qty{9e22}{} of each ion, and twice that in ions in all.
@@ -13,57 +13,57 @@ title: Solutions
 
 ## Check yourself
 
-::: answer chk:dry-mass-share
+::: answer chk:c1-04-dry-mass-share
 \qty{0.3}{pg}. The potato would leave about \qty{42}{g} of dry matter.
 :::
 
-::: answer chk:why-seed-dry
+::: answer chk:c1-04-why-seed-dry
 Without water nothing moves and no reaction runs, so the seed does not age or use itself up. It waits until water returns.
 :::
 
-::: answer chk:protein-vs-salt
+::: answer chk:c1-04-protein-vs-salt
 The small molecules and ions are only about 4 percent of the dry mass, while protein is 55 percent. So the cell is not mostly salt water with a little protein: the big molecules are most of the dry mass.
 :::
 
-::: answer chk:fast-cell-rna
+::: answer chk:c1-04-fast-cell-rna
 RNA. To build proteins faster the cell needs more ribosomes, and most of the RNA is in the ribosomes.
 :::
 
-::: answer chk:why-potassium
+::: answer chk:c1-04-why-potassium
 Proteins and DNA work well in potassium and badly in strong sodium. And the cell uses the step in sodium across the membrane, high outside and low inside, to drive other work.
 :::
 
-::: answer chk:charge-books
+::: answer chk:c1-04-charge-books
 Glutamate, a small negative molecule, and the many negative groups of the big molecules, above all the proteins and the nucleic acids.
 :::
 
-::: answer chk:count-glucose
+::: answer chk:c1-04-count-glucose
 About 6 million. That is a little more than the number of proteins, which is about 3 million.
 :::
 
-::: answer chk:why-rough
+::: answer chk:c1-04-why-rough
 The cell volume and the water share: both are rough. If each protein were larger, its molar mass would be larger, so the same protein mass would be fewer molecules. The count would fall.
 :::
 
-::: answer chk:small-vs-large
+::: answer chk:c1-04-small-vs-large
 A small molecule is like a motorcycle: it slips through the gaps between the big molecules, so the crowd barely slows it. A large molecule is like a lorry: it is blocked by the same crowd.
 :::
 
-::: answer chk:crowding-folding
+::: answer chk:c1-04-crowding-folding
 It helps. Folding makes the protein take up less room, and crowding favours any change that frees up room, so the crowd pushes the chain to fold.
 :::
 
-::: answer chk:potato-count
+::: answer chk:c1-04-potato-count
 The water is \qty{39}{g} of \qty{50}{g}, a share of 78 percent. So this potato is a little less watery than the 79 percent above.
 :::
 
-::: answer chk:census-check
+::: answer chk:c1-04-census-check
 The cell volume. Every count comes from a concentration times the volume, or from the total mass, which both depend on how big the cell is.
 :::
 
 ## Recall
 
-::: answer chk:recall
+::: answer chk:c1-04-recall
 1. About 70 percent is water. The rest is the dry mass.
 2. Protein, then RNA, then lipid.
 3. Potassium is the main positive ion, and glutamate with the negative big molecules balances it. The sea is full of sodium and chloride instead.

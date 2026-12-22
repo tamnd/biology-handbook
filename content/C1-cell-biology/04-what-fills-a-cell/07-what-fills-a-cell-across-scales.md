@@ -2,9 +2,9 @@
 title: Across scales
 ---
 
-Take one fact, "a cell is mostly water with a crowd of big molecules in it", and walk with it from a molecule to a whole body. @fig:across-scales shows the stops.
+Take one fact, "a cell is mostly water with a crowd of big molecules in it", and walk with it from a molecule to a whole body. @fig:c1-04-across-scales shows the stops.
 
-::: figure fig:across-scales {fig=c1-04-across-scales width=1 alt="Five stops on a line of sizes, from left to right: a single folded protein with its coat of water, the crowded cytoplasm of a bacterium, a human cell with the same crowd inside, a whole human body marked about 60 percent water, and a landscape of living things marked mostly water. At each stop water is drawn as a pale fill and the big molecules as darker shapes."}
+::: figure fig:c1-04-across-scales {fig=c1-04-across-scales width=1 alt="Five stops on a line of sizes, from left to right: a single folded protein with its coat of water, the crowded cytoplasm of a bacterium, a human cell with the same crowd inside, a whole human body marked about 60 percent water, and a landscape of living things marked mostly water. At each stop water is drawn as a pale fill and the big molecules as darker shapes."}
 From a single protein to a whole body, the same mixture: water as the medium, big molecules as the crowd. Not to scale.
 :::
 

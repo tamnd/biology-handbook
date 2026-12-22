@@ -32,9 +32,9 @@ $$ N = \frac{\qty{1.7e-13}{g}}{\qty{30000}{g/mol}} \times \qty{6.0e23}{1/mol} \a
 A few million protein molecules, of a few thousand different kinds. A direct count in single cells gives 2 to 4 million, which agrees [@milo2013].
 :::
 
-The same sum, run on each part of the cell, gives the census in @fig:census. Read it from the top: water, in its tens of thousands of millions, then the ions in their hundreds of millions, then the proteins in their millions, then the ribosomes.
+The same sum, run on each part of the cell, gives the census in @fig:c1-04-census. Read it from the top: water, in its tens of thousands of millions, then the ions in their hundreds of millions, then the proteins in their millions, then the ribosomes.
 
-::: figure fig:census {fig=c1-04-census width=0.85 alt="A chart with a scale of counts that climbs by factors of ten, from one up to one hundred thousand million. Bars for one E. coli cell: water near twenty thousand million, potassium about a hundred million, glutamate a few tens of millions, protein about three million, ribosomes about eighteen thousand, messenger RNA a few thousand, and DNA a single loop marked as one. Each bar is coloured by its kind: small molecule, ion, protein, nucleic acid."}
+::: figure fig:c1-04-census {fig=c1-04-census width=0.85 alt="A chart with a scale of counts that climbs by factors of ten, from one up to one hundred thousand million. Bars for one E. coli cell: water near twenty thousand million, potassium about a hundred million, glutamate a few tens of millions, protein about three million, ribosomes about eighteen thousand, messenger RNA a few thousand, and DNA a single loop marked as one. Each bar is coloured by its kind: small molecule, ion, protein, nucleic acid."}
 A census of one *E. coli* cell. The scale climbs by factors of ten, so each step up is ten times as many. Water and ions outnumber the proteins by thousands to one, yet the proteins, being huge, hold most of the dry mass. Counts from the data set `ecoli-contents`.
 :::
 
@@ -42,10 +42,10 @@ The ribosomes deserve a word. A cell must have enough of them to build all its p
 
 Now put the two kinds of number side by side. By count, the cell is mostly water and ions: the small things win by thousands to one. By mass, the cell is mostly protein and other macromolecules: the big things win, because each is thousands of times heavier. Both statements are true, and neither is the whole picture. The picture comes when you ask not how many or how heavy, but how much room the big molecules take. That is @sec:the-crowded-cell.
 
-::: check chk:count-glucose
+::: check chk:c1-04-count-glucose
 Glucose inside a cell is at about \qty{0.01}{mol/L}. Using @der:count-from-conc and a cell of \qty{1e-15}{L}, about how many glucose molecules are there? Is this more or fewer than the number of proteins?
 :::
 
-::: check chk:why-rough
+::: check chk:c1-04-why-rough
 @est:protein-count used a mean protein mass of \qty{30000}{g/mol}. Name two things about the cell that would change the answer, and say whether the count would rise or fall if each protein were larger.
 :::

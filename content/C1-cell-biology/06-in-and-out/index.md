@@ -2,7 +2,7 @@
 title: In and out
 ---
 
-::: figure fig:opening-plate {fig=c1-06-opening-plate width=1 alt="Two bowls of cut cucumber side by side. The left bowl, just cut, is dry and the slices are firm. The right bowl, one hour after a spoon of salt was added, sits in a pool of water, and the slices are limp and thinner. An arrow from a slice to the pool is marked: water out."}
+::: figure fig:c1-06-opening-plate {fig=c1-06-opening-plate width=1 alt="Two bowls of cut cucumber side by side. The left bowl, just cut, is dry and the slices are firm. The right bowl, one hour after a spoon of salt was added, sits in a pool of water, and the slices are limp and thinner. An arrow from a slice to the pool is marked: water out."}
 Two bowls of the same cucumber. The left one was just cut. Into the right one someone stirred a spoon of salt an hour ago. The salt never went into the slices, yet the bowl is now wet. The water came out of the cells.
 :::
 
@@ -28,7 +28,7 @@ After this chapter you can:
 
 Answer these four questions first. If an answer does not come, read the place named after the question again. The answers are at the start of the solutions.
 
-::: check chk:ready
+::: check chk:c1-06-ready
 1. A drop of ink falls into still water, and after an hour the whole glass is coloured. What moved the ink, and from where to where? (Chapter 2 of this volume, and Volume S17.)
 2. What is the membrane of a cell made of, and why does its inside repel water? (Chapter 5 of this volume.)
 3. What is a mole, and what does it mean to say that a solution is \qty{0.1}{mol/L}? (School chemistry.)
@@ -37,9 +37,9 @@ Answer these four questions first. If an answer does not come, read the place na
 
 ## The map of the chapter
 
-The way through the chapter is in @fig:chapter-map. It starts with the wet salad, splits the question into "what crosses on its own" and "what needs help", and ends with the one pump that pays for the cell's ion gradients. Start the potato lab early: it needs a few hours while the strips sit in their cups.
+The way through the chapter is in @fig:c1-06-chapter-map. It starts with the wet salad, splits the question into "what crosses on its own" and "what needs help", and ends with the one pump that pays for the cell's ion gradients. Start the potato lab early: it needs a few hours while the strips sit in their cups.
 
-::: figure fig:chapter-map {fig=c1-06-chapter-map width=0.9 alt="A path with stops. The wet salad leads to across the membrane, which splits into osmosis and tonicity on one branch and channels, carriers and pumps on the other. Both branches meet at the sodium-potassium pump. The lab hangs below. Arrows run from the pump back to osmosis and tonicity."}
+::: figure fig:c1-06-chapter-map {fig=c1-06-chapter-map width=0.9 alt="A path with stops. The wet salad leads to across the membrane, which splits into osmosis and tonicity on one branch and channels, carriers and pumps on the other. Both branches meet at the sodium-potassium pump. The lab hangs below. Arrows run from the pump back to osmosis and tonicity."}
 Two questions come out of the wet salad: which way does water move, and how does anything else cross? The sodium-potassium pump answers why the cell is not at rest with its surroundings in the first place.
 :::
 

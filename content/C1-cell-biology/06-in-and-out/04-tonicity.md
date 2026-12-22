@@ -4,7 +4,7 @@ title: "Tonicity: what salt water does to a cell"
 
 Osmosis says which way water goes. Now put a whole cell in water and ask what happens to it. The answer turns on one comparison: is there more dissolved matter outside the cell, or inside? The effect of the outside solution on the cell, whether it makes the cell gain water, lose water, or neither, is its **tonicity**.
 
-There are three cases, drawn for a red blood cell in @fig:tonicity-animal.
+There are three cases, drawn for a red blood cell in @fig:c1-06-tonicity-animal.
 
 - The outside is more dilute than the cell, with less dissolved matter. Water crosses in. The cell swells. Such a solution is hypotonic to the cell.
 - The outside is saltier than the cell, with more dissolved matter. Water crosses out. The cell shrinks. Such a solution is hypertonic.
@@ -14,7 +14,7 @@ The words compare two solutions, so they always need a partner: a solution is hy
 
 ## An animal cell has no defence
 
-::: figure fig:tonicity-animal {fig=c1-06-tonicity-animal width=0.9 alt="Three red blood cells in a row. Left, in hypotonic water, a cell swollen into a ball, one drawn burst with its contents leaking. Middle, in isotonic water, a normal dented disc. Right, in hypertonic water, a shrunken cell with a spiky crinkled edge. Thin crooked arrows show water in on the left and out on the right."}
+::: figure fig:c1-06-tonicity-animal {fig=c1-06-tonicity-animal width=0.9 alt="Three red blood cells in a row. Left, in hypotonic water, a cell swollen into a ball, one drawn burst with its contents leaking. Middle, in isotonic water, a normal dented disc. Right, in hypertonic water, a shrunken cell with a spiky crinkled edge. Thin crooked arrows show water in on the left and out on the right."}
 A red blood cell in three solutions. Left, water enters and the cell swells to a ball and can burst. Middle, the matched solution keeps its dented disc. Right, water leaves and the cell shrinks and crinkles.
 :::
 
@@ -28,9 +28,9 @@ A patient who has lost fluid needs water put straight into a vein. It is never p
 
 ## A plant cell has a wall
 
-A plant cell meets the same water, but it ends differently, as @fig:tonicity-plant shows. Around its membrane is a stiff wall of fibres, met in Chapter 5. The wall cannot stop water crossing the membrane, but it can push back on the swelling cell.
+A plant cell meets the same water, but it ends differently, as @fig:c1-06-tonicity-plant shows. Around its membrane is a stiff wall of fibres, met in Chapter 5. The wall cannot stop water crossing the membrane, but it can push back on the swelling cell.
 
-::: figure fig:tonicity-plant {fig=c1-06-tonicity-plant width=0.9 alt="Three plant cells in a row, each a box with a thick wall. Left, in hypotonic water, the cell is full and the membrane presses hard against the wall, marked turgid. Middle, in isotonic water, the membrane just touches the wall. Right, in hypertonic water, the membrane and its contents have shrunk away from the wall into a ball in the middle, marked plasmolysed, with water in the gap."}
+::: figure fig:c1-06-tonicity-plant {fig=c1-06-tonicity-plant width=0.9 alt="Three plant cells in a row, each a box with a thick wall. Left, in hypotonic water, the cell is full and the membrane presses hard against the wall, marked turgid. Middle, in isotonic water, the membrane just touches the wall. Right, in hypertonic water, the membrane and its contents have shrunk away from the wall into a ball in the middle, marked plasmolysed, with water in the gap."}
 A plant cell in three solutions. Left, water enters, the cell swells against its wall and goes firm: this is turgor. Right, water leaves and the living part shrinks away from the wall: this is plasmolysis. The wall keeps its shape in both.
 :::
 
@@ -49,14 +49,14 @@ In hypertonic water, such as the brine on the cucumber, water leaves the plant c
 
 So the wall turns a danger into a use. The swelling that kills a red blood cell is what a plant lives on. A land plant is held up by water pressed against millions of walls. Take the water away and it folds.
 
-::: check chk:wilted-lettuce
+::: check chk:c1-06-wilted-lettuce
 Limp lettuce goes crisp again in cold water. Which way does water move, what is the water doing to the cells, and why does the leaf grow firm and not burst?
 :::
 
-::: check chk:sea-water
+::: check chk:c1-06-sea-water
 A sailor adrift is told never to drink sea water, which is saltier than the blood. In terms of tonicity, what would sea water do to the cells of the gut and the body?
 :::
 
-::: check chk:isotonic-count
+::: check chk:c1-06-isotonic-count
 A drip of glucose uses about \qty{0.28}{mol/L} of glucose to match the blood, but salt water uses only \qty{0.154}{mol/L} of salt. Why does the glucose drip need nearly twice the concentration?
 :::

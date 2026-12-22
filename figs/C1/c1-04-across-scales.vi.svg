@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.83pt" height="181.59pt" viewBox="0 0 378.83 181.59">
-<!-- figure c1-04-across-scales from figs/C1/c1-04-across-scales.py, function across_scales; fig:across-scales -->
-<metadata id="m3-figure">{"name": "c1-04-across-scales", "source": "figs/C1/c1-04-across-scales.py", "function": "across_scales", "labels": ["fig:across-scales"], "sha256": "c15401ca9f15cea97bc07bea864d3027726e0a48fce2a2872d3579065bd48060", "sidecar": "e23fff89ad10002aae323898760b46b6b1558a8838ea686c4edddd5b176b6103", "alt": "Five stops on a line of sizes, left to right, not to scale. A single folded protein with its water coat. The crowded cytoplasm of a bacterium. A human cell with the same crowd inside one of its rooms. A whole human body marked about sixty percent water. A landscape of living things marked mostly water. Water is a pale fill at every stop and the big molecules are darker shapes."}</metadata>
+<!-- figure c1-04-across-scales from figs/C1/c1-04-across-scales.py, function across_scales; fig:c1-04-across-scales -->
+<metadata id="m3-figure">{"name": "c1-04-across-scales", "source": "figs/C1/c1-04-across-scales.py", "function": "across_scales", "labels": ["fig:c1-04-across-scales"], "sha256": "c15401ca9f15cea97bc07bea864d3027726e0a48fce2a2872d3579065bd48060", "sidecar": "e23fff89ad10002aae323898760b46b6b1558a8838ea686c4edddd5b176b6103", "alt": "Five stops on a line of sizes, left to right, not to scale. A single folded protein with its water coat. The crowded cytoplasm of a bacterium. A human cell with the same crowd inside one of its rooms. A whole human body marked about sixty percent water. A landscape of living things marked mostly water. Water is a pale fill at every stop and the big molecules are darker shapes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

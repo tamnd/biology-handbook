@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.26pt" height="92.32pt" viewBox="0 0 378.26 92.32">
-<!-- figure c1-06-opening-plate from figs/C1/c1-06-opening-plate.py, function opening_plate; fig:opening-plate -->
-<metadata id="m3-figure">{"name": "c1-06-opening-plate", "source": "figs/C1/c1-06-opening-plate.py", "function": "opening_plate", "labels": ["fig:opening-plate"], "sha256": "9121eec874d0dfb2731c7b974b5871ca4380775d7c1b8caf63645ccbbe080393", "alt": "Two bowls of cut cucumber side by side. The left bowl, just cut, is dry with firm round slices. The right bowl, an hour after salt, holds limp thin slices in a pool of water, with salt grains on the slices and a crooked arrow marked water out."}</metadata>
+<!-- figure c1-06-opening-plate from figs/C1/c1-06-opening-plate.py, function opening_plate; fig:c1-06-opening-plate -->
+<metadata id="m3-figure">{"name": "c1-06-opening-plate", "source": "figs/C1/c1-06-opening-plate.py", "function": "opening_plate", "labels": ["fig:c1-06-opening-plate"], "sha256": "9121eec874d0dfb2731c7b974b5871ca4380775d7c1b8caf63645ccbbe080393", "alt": "Two bowls of cut cucumber side by side. The left bowl, just cut, is dry with firm round slices. The right bowl, an hour after salt, holds limp thin slices in a pool of water, with salt grains on the slices and a crooked arrow marked water out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

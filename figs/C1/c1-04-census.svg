@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.34pt" height="202.82pt" viewBox="0 0 303.34 202.82">
-<!-- figure c1-04-census from figs/C1/c1-04-census.py, function census; fig:census -->
-<metadata id="m3-figure">{"name": "c1-04-census", "source": "figs/C1/c1-04-census.py", "function": "census", "labels": ["fig:census"], "sha256": "8db997879bcda68ac578d58b7bcd6aa6b3ae25f7803f183ed0521125a003877a", "alt": "A chart with a scale of counts that climbs by factors of ten, from one up to one hundred thousand million. Bars for one E. coli cell: water near twenty thousand million, potassium about a hundred million, glutamate a few tens of millions, protein about three million, ribosomes about eighteen thousand, messenger RNA a few thousand, and DNA a single loop marked as one. Each bar is coloured by its kind: small molecule, ion, protein, nucleic acid."}</metadata>
+<!-- figure c1-04-census from figs/C1/c1-04-census.py, function census; fig:c1-04-census -->
+<metadata id="m3-figure">{"name": "c1-04-census", "source": "figs/C1/c1-04-census.py", "function": "census", "labels": ["fig:c1-04-census"], "sha256": "8db997879bcda68ac578d58b7bcd6aa6b3ae25f7803f183ed0521125a003877a", "alt": "A chart with a scale of counts that climbs by factors of ten, from one up to one hundred thousand million. Bars for one E. coli cell: water near twenty thousand million, potassium about a hundred million, glutamate a few tens of millions, protein about three million, ribosomes about eighteen thousand, messenger RNA a few thousand, and DNA a single loop marked as one. Each bar is coloured by its kind: small molecule, ion, protein, nucleic acid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

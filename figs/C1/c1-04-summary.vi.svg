@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.21pt" height="202.55pt" viewBox="0 0 358.21 202.55">
-<!-- figure c1-04-summary from figs/C1/c1-04-summary.py, function summary; fig:summary -->
-<metadata id="m3-figure">{"name": "c1-04-summary", "source": "figs/C1/c1-04-summary.py", "function": "summary", "labels": ["fig:summary"], "sha256": "b620a22b70afb7f4f6b18903fd392b89d8960b06318e209a17fe2e783971f4b9", "sidecar": "56430e3a61a47ff1cb9c4eff333c59de85aba5cc41a8edf1ab6d1bbaa84ef974", "alt": "One cell shown three ways. Left, by mass: a column seventy percent water and thirty percent dry, the dry part mostly protein. Middle, by count: bars on a scale of factors of ten, water and ions towering over a short protein bar. Right, to scale: a crowded patch of cytoplasm with big molecules nearly touching in a pale water fill."}</metadata>
+<!-- figure c1-04-summary from figs/C1/c1-04-summary.py, function summary; fig:c1-04-summary -->
+<metadata id="m3-figure">{"name": "c1-04-summary", "source": "figs/C1/c1-04-summary.py", "function": "summary", "labels": ["fig:c1-04-summary"], "sha256": "b620a22b70afb7f4f6b18903fd392b89d8960b06318e209a17fe2e783971f4b9", "sidecar": "56430e3a61a47ff1cb9c4eff333c59de85aba5cc41a8edf1ab6d1bbaa84ef974", "alt": "One cell shown three ways. Left, by mass: a column seventy percent water and thirty percent dry, the dry part mostly protein. Middle, by count: bars on a scale of factors of ten, water and ions towering over a short protein bar. Right, to scale: a crowded patch of cytoplasm with big molecules nearly touching in a pale water fill."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

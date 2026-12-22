@@ -6,9 +6,9 @@ There are two pieces of work here. In the first you measure the water in a potat
 
 ## How much of a potato is water?
 
-A potato is made of cells, and those cells are mostly water, like your own. You cannot weigh the water directly. But you can weigh the potato, drive the water off, and weigh what is left. The difference is the water. @fig:lab-setup shows the setup.
+A potato is made of cells, and those cells are mostly water, like your own. You cannot weigh the water directly. But you can weigh the potato, drive the water off, and weigh what is left. The difference is the water. @fig:c1-04-lab-setup shows the setup.
 
-::: figure fig:lab-setup {fig=c1-04-lab-setup width=0.9 alt="Left: a potato cut into thin slices on a board, with a knife. Middle: the slices spread out on a rack over a tray, in a warm place marked airing cupboard or oven on its lowest setting. Right: a kitchen scale with a slice on it and a notebook beside it with a column of masses falling over days."}
+::: figure fig:c1-04-lab-setup {fig=c1-04-lab-setup width=0.9 alt="Left: a potato cut into thin slices on a board, with a knife. Middle: the slices spread out on a rack over a tray, in a warm place marked airing cupboard or oven on its lowest setting. Right: a kitchen scale with a slice on it and a notebook beside it with a column of masses falling over days."}
 Left: cut thin, even slices so the water can leave quickly. Middle: dry them warm and airy, not hot enough to brown them. Right: weigh the same pieces each day until the mass stops falling.
 :::
 
@@ -43,7 +43,7 @@ An adult does the cutting and handles the oven. If you use an oven, keep it on i
 
 A raw potato is about 79 percent water [@usda-fdc-potato]. So of every \qty{100}{g} of potato, about \qty{79}{g} is water and about \qty{21}{g} is dry matter, mostly starch. If your result is near this, your method worked. If it is far above, look for lost crumbs or a browned slice. If it is far below, your pieces were probably not yet dry.
 
-The table shows one simulated result, and @fig:lab-plot draws how the mass fell.
+The table shows one simulated result, and @fig:c1-04-lab-plot draws how the mass fell.
 
 | Simulated, one potato | Pile 1 | Pile 2 | Pile 3 | Pile 4 | Pile 5 | Mean | Standard error |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -51,7 +51,7 @@ The table shows one simulated result, and @fig:lab-plot draws how the mass fell.
 | Dry mass in g | 5.3 | 6.3 | 5.9 | 4.4 | 6.4 | | |
 | Water share in percent | 78 | 80 | 78 | 80 | 78 | 79 | 0.5 |
 
-::: figure fig:lab-plot {fig=c1-04-lab-plot width=0.75 alt="A graph of mass against time in days for one pile of potato slices. The mass starts near 27 grams, falls steeply over the first day, more slowly over the second, and flattens on the third at about 6 grams. A dashed line marks the flat dry mass. A bracket from the start down to the dashed line is marked water, about four fifths."}
+::: figure fig:c1-04-lab-plot {fig=c1-04-lab-plot width=0.75 alt="A graph of mass against time in days for one pile of potato slices. The mass starts near 27 grams, falls steeply over the first day, more slowly over the second, and flattens on the third at about 6 grams. A dashed line marks the flat dry mass. A bracket from the start down to the dashed line is marked water, about four fifths."}
 Simulated drying of one pile. The mass falls fast at first, then flattens when the water is gone. The flat part is the dry mass. The drop from the start to the flat part is the water, about four fifths of the fresh mass.
 :::
 
@@ -70,22 +70,22 @@ The data set `ecoli-contents` holds the numbers of this chapter in one table: th
 
 1. Open the file `extract/ecoli-contents.csv`. Read the columns: some rows give a share of the dry mass, some give a count, some give a concentration.
 2. For the rows with a concentration, use $N = c\,V\,N_A$ with $V = \qty{1e-15}{L}$ to work out the count. Check that your potassium count agrees with @est:ion-count.
-3. Draw the dry-mass shares as a bar, as in @fig:dry-mass-shares. Do the shares add up to about 100?
-4. Draw the counts on a scale that climbs by factors of ten, as in @fig:census. Which molecules are at the top, and which at the bottom?
+3. Draw the dry-mass shares as a bar, as in @fig:c1-04-dry-mass-shares. Do the shares add up to about 100?
+4. Draw the counts on a scale that climbs by factors of ten, as in @fig:c1-04-census. Which molecules are at the top, and which at the bottom?
 
 *What could be wrong.* The counts depend on the cell volume, which the table takes as about \qty{1}{\micro m^3}. A larger cell holds more of everything. The dry-mass shares are for one growth condition, named in the column `condition`. Do not mix a share from one condition with a count from another without saying so.
 
 *Next.* The data set gives the ribosome count as about eighteen thousand, with a range from eight thousand to seventy-two thousand across growth rates. Add a note to your census that shows this range as a bar, not a single point.
 :::
 
-::: figure fig:data-plot {fig=c1-04-data-plot width=0.9 alt="Two small panels side by side. Left: the dry-mass bar, protein the largest part, built from the data set. Right: the census on a scale that climbs by factors of ten, water at the top and the single DNA loop at the bottom. Both are marked as built from ecoli-contents."}
+::: figure fig:c1-04-data-plot {fig=c1-04-data-plot width=0.9 alt="Two small panels side by side. Left: the dry-mass bar, protein the largest part, built from the data set. Right: the census on a scale that climbs by factors of ten, water at the top and the single DNA loop at the bottom. Both are marked as built from ecoli-contents."}
 The two pictures of the chapter, both built from the one data set. Left: where the dry mass is. Right: how many of each molecule there are. The same cell looks different by mass and by count.
 :::
 
-::: check chk:potato-count
+::: check chk:c1-04-potato-count
 You dry \qty{50}{g} of potato and \qty{11}{g} of dry matter is left. What is the water share? Is this potato more or less watery than the 79 percent above?
 :::
 
-::: check chk:census-check
+::: check chk:c1-04-census-check
 In @lab:ecoli-census you work out the potassium count from its concentration. Which single number about the cell, if it were wrong, would throw off every count in the census at once?
 :::

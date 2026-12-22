@@ -2,7 +2,7 @@
 title: The crowded cell
 ---
 
-Go back to @fig:opening at the start of the chapter. It is drawn to scale, and the first thing you notice is that there is almost no empty space. This is the half of the first guess that is most wrong. A test tube in a laboratory holds its proteins at perhaps 1 to \qty{10}{mg/mL}, a clear and watery broth. The inside of a cell holds its macromolecules at \qty{300}{} to \qty{400}{mg/mL} [@zimmerman1991]. That is as thick as a strong jelly, or a hundred times the broth in the tube.
+Go back to @fig:c1-04-opening at the start of the chapter. It is drawn to scale, and the first thing you notice is that there is almost no empty space. This is the half of the first guess that is most wrong. A test tube in a laboratory holds its proteins at perhaps 1 to \qty{10}{mg/mL}, a clear and watery broth. The inside of a cell holds its macromolecules at \qty{300}{} to \qty{400}{mg/mL} [@zimmerman1991]. That is as thick as a strong jelly, or a hundred times the broth in the tube.
 
 At that concentration the big molecules fill 20 to 30 percent of the whole volume [@zimmerman1991]. **Molecular crowding** is this state of the cell: so many large molecules in so little space that a fifth to a third of the room is taken, and no molecule is ever far from a neighbour. The free water is the rest, threaded between the crowd.
 
@@ -36,7 +36,7 @@ In Chapter 2 a protein crossed a small cell in a fraction of a second, moving by
 
 So the crowd acts like thick traffic. A small molecule, like a motorcycle, still gets through quickly. A large one, like a lorry, is held up. This is why the cell can let small signals and fuels move freely while its big machines stay more or less in place.
 
-::: figure fig:crowd-diffusion {fig=c1-04-crowd-diffusion width=0.9 alt="Two panels at the same scale, each with a crooked random-walk path from a start dot. Left, marked water: the path is open and reaches far. Right, marked cytoplasm: the same number of steps, but the path is hemmed in by many grey shapes of big molecules and stays near the start. A small molecule path on the right still threads through the gaps and reaches almost as far as in water."}
+::: figure fig:c1-04-crowd-diffusion {fig=c1-04-crowd-diffusion width=0.9 alt="Two panels at the same scale, each with a crooked random-walk path from a start dot. Left, marked water: the path is open and reaches far. Right, marked cytoplasm: the same number of steps, but the path is hemmed in by many grey shapes of big molecules and stays near the start. A small molecule path on the right still threads through the gaps and reaches almost as far as in water."}
 A large molecule wanders about ten times more slowly in the crowded cytoplasm than in water, because the crowd blocks its way (@ev:crowding-diffusion). A small molecule, threading the gaps, is slowed far less. Both paths have the same number of steps.
 :::
 
@@ -52,10 +52,10 @@ Macromolecules fill a fifth to a third of the volume of the cytosol. This crowdi
 
 Now the first guess is fully answered. A cell is mostly water, yes, but it is not a dilute bag. It is a dense working crowd, and the crowding is not a nuisance to be ignored. It is part of how the cell works.
 
-::: check chk:small-vs-large
+::: check chk:c1-04-small-vs-large
 In @ev:crowding-diffusion a large protein was slowed about ten times by the crowd, but a small molecule far less. Using the traffic picture, say why.
 :::
 
-::: check chk:crowding-folding
+::: check chk:c1-04-crowding-folding
 A protein folds from a loose chain into a tight ball. Folding makes it take up less room. Would you expect crowding to help folding or to hinder it? Give your reason from @prin:crowding.
 :::

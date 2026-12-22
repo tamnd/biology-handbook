@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.69pt" height="175.9pt" viewBox="0 0 297.69 175.9">
-<!-- figure c1-06-potato-plot from figs/C1/c1-06-potato-plot.py, function potato_plot; fig:potato-plot -->
-<metadata id="m3-figure">{"name": "c1-06-potato-plot", "source": "figs/C1/c1-06-potato-plot.py", "function": "potato_plot", "labels": ["fig:potato-plot"], "sha256": "20a7d3b25afc46975089a06868456d9ffcd7c7303c6792b6c0fe4196cbc45897", "alt": "A graph of percent change in mass against sugar concentration from 0 to 0.5 moles per litre. Five pale points at each concentration with a mean and an error bar, falling from about plus 12 percent to minus 13 percent. A straight line through the means crosses zero near 0.27 moles per litre, marked by a dashed vertical line reading matches the potato."}</metadata>
+<!-- figure c1-06-potato-plot from figs/C1/c1-06-potato-plot.py, function potato_plot; fig:c1-06-potato-plot -->
+<metadata id="m3-figure">{"name": "c1-06-potato-plot", "source": "figs/C1/c1-06-potato-plot.py", "function": "potato_plot", "labels": ["fig:c1-06-potato-plot"], "sha256": "20a7d3b25afc46975089a06868456d9ffcd7c7303c6792b6c0fe4196cbc45897", "alt": "A graph of percent change in mass against sugar concentration from 0 to 0.5 moles per litre. Five pale points at each concentration with a mean and an error bar, falling from about plus 12 percent to minus 13 percent. A straight line through the means crosses zero near 0.27 moles per litre, marked by a dashed vertical line reading matches the potato."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="275.75pt" height="170.68pt" viewBox="0 0 275.75 170.68">
-<!-- figure c1-06-aquaporin from figs/C1/c1-06-aquaporin.py, function aquaporin; fig:aquaporin -->
-<metadata id="m3-figure">{"name": "c1-06-aquaporin", "source": "figs/C1/c1-06-aquaporin.py", "function": "aquaporin", "labels": ["fig:aquaporin"], "sha256": "f4448f0271f9a9258f78dbbc057e069f584490fd316cf148490ec115ff962e57", "alt": "A cut through the aquaporin protein across the membrane, drawn as a plum hourglass with a narrow neck. A single file of seven water molecules passes through; the middle one is turned sideways. At the top mouth a sodium ion with its shell of water and a proton are turned away, each marked with a cross."}</metadata>
+<!-- figure c1-06-aquaporin from figs/C1/c1-06-aquaporin.py, function aquaporin; fig:c1-06-aquaporin -->
+<metadata id="m3-figure">{"name": "c1-06-aquaporin", "source": "figs/C1/c1-06-aquaporin.py", "function": "aquaporin", "labels": ["fig:c1-06-aquaporin"], "sha256": "f4448f0271f9a9258f78dbbc057e069f584490fd316cf148490ec115ff962e57", "alt": "A cut through the aquaporin protein across the membrane, drawn as a plum hourglass with a narrow neck. A single file of seven water molecules passes through; the middle one is turned sideways. At the top mouth a sodium ion with its shell of water and a proton are turned away, each marked with a cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

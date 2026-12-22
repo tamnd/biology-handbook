@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.03pt" height="200.18pt" viewBox="0 0 375.03 200.18">
-<!-- figure c1-06-sodium-pump from figs/C1/c1-06-sodium-pump.py, function sodium_pump; fig:sodium-pump -->
-<metadata id="m3-figure">{"name": "c1-06-sodium-pump", "source": "figs/C1/c1-06-sodium-pump.py", "function": "sodium_pump", "labels": ["fig:sodium-pump"], "sha256": "ed8b699b546280c1de5630c5594f78f5db4972031259cb5866f0d7900a68da09", "alt": "Six panels of the sodium-potassium pump in a lipid bilayer, numbered. 1: open to the inside, three sodium ions binding. 2: an ATP gives a phosphate marked P and the shape changes. 3: open to the outside, three sodium ions leaving uphill. 4: two potassium ions binding from outside. 5: the phosphate leaves. 6: open to the inside, two potassium ions leaving into the cell. The count three sodium out, two potassium in, one ATP is printed."}</metadata>
+<!-- figure c1-06-sodium-pump from figs/C1/c1-06-sodium-pump.py, function sodium_pump; fig:c1-06-sodium-pump -->
+<metadata id="m3-figure">{"name": "c1-06-sodium-pump", "source": "figs/C1/c1-06-sodium-pump.py", "function": "sodium_pump", "labels": ["fig:c1-06-sodium-pump"], "sha256": "ed8b699b546280c1de5630c5594f78f5db4972031259cb5866f0d7900a68da09", "alt": "Six panels of the sodium-potassium pump in a lipid bilayer, numbered. 1: open to the inside, three sodium ions binding. 2: an ATP gives a phosphate marked P and the shape changes. 3: open to the outside, three sodium ions leaving uphill. 4: two potassium ions binding from outside. 5: the phosphate leaves. 6: open to the inside, two potassium ions leaving into the cell. The count three sodium out, two potassium in, one ATP is printed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

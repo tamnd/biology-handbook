@@ -4,9 +4,9 @@ title: Channels, carriers and pumps
 
 Water has its channel. What about everything the oil shuts out: the ions, the sugars, the amino acids that a cell must still move in and out? Each crosses through a protein that spans the membrane. There are three kinds of these proteins, and they differ in how they work and in how fast they go.
 
-Two of the three move a substance only the way it would go anyway, down its own difference in concentration, from crowded to sparse. They spend no energy. They only open a path through the oil that was not there before. This crossing through a protein, down the gradient and for free, is **facilitated diffusion**. The third kind goes against the gradient and must be paid for. @fig:three-ways puts the three side by side.
+Two of the three move a substance only the way it would go anyway, down its own difference in concentration, from crowded to sparse. They spend no energy. They only open a path through the oil that was not there before. This crossing through a protein, down the gradient and for free, is **facilitated diffusion**. The third kind goes against the gradient and must be paid for. @fig:c1-06-three-ways puts the three side by side.
 
-::: figure fig:three-ways {fig=c1-06-three-ways width=1 alt="Three membrane proteins in a row. Left, a channel: an open pore with ions streaming through in a long smooth line, down an arrow from the crowded side to the sparse side. Middle, a carrier: a protein cupping one molecule, drawn twice, open to one side then to the other, moving the molecule down the gradient. Right, a pump: a protein moving an ion from the sparse side to the crowded side, with an ATP splitting into ADP beside it, against the gradient."}
+::: figure fig:c1-06-three-ways {fig=c1-06-three-ways width=1 alt="Three membrane proteins in a row. Left, a channel: an open pore with ions streaming through in a long smooth line, down an arrow from the crowded side to the sparse side. Middle, a carrier: a protein cupping one molecule, drawn twice, open to one side then to the other, moving the molecule down the gradient. Right, a pump: a protein moving an ion from the sparse side to the crowded side, with an ATP splitting into ADP beside it, against the gradient."}
 Three ways across. A channel is an open pipe for one kind of ion. A carrier cups a molecule and turns it to the other side. A pump pushes against the gradient and pays with ATP. The channel and the carrier run downhill; only the pump runs uphill.
 :::
 
@@ -26,7 +26,7 @@ A **carrier protein** does not leave a pipe open. It binds its substance on one 
 3. The protein opens to the inside. Glucose is less crowded there, so it drifts off into the cytoplasm.
 4. Empty, the protein changes back to face the outside, ready again. Nothing was spent: glucose went from crowded to sparse, which it wanted to do.
 
-::: figure fig:carrier {fig=c1-06-carrier width=1 alt="Four panels of one carrier protein in the membrane, numbered. Panel 1: open to the outside, a glucose molecule entering and binding. Panel 2: closed, glucose held inside the protein. Panel 3: open to the inside, glucose leaving into the cytoplasm. Panel 4: empty, open to the outside again. A curved arrow joins panel 4 back to panel 1."}
+::: figure fig:c1-06-carrier {fig=c1-06-carrier width=1 alt="Four panels of one carrier protein in the membrane, numbered. Panel 1: open to the outside, a glucose molecule entering and binding. Panel 2: closed, glucose held inside the protein. Panel 3: open to the inside, glucose leaving into the cytoplasm. Panel 4: empty, open to the outside again. A curved arrow joins panel 4 back to panel 1."}
 The number of each panel is the number of the step. The carrier faces out, then in, then out again. Glucose always moves from the crowded side to the sparse side. Not to scale.
 :::
 :::
@@ -61,14 +61,14 @@ Each number is the amount for a typical mammalian cell, gathered in a review [@k
 | What it is for | Fast signals, fast flow | Steady feeding, as glucose | Building and holding a gradient |
 :::
 
-::: check chk:channel-or-carrier
+::: check chk:c1-06-channel-or-carrier
 You measure the flow of a sugar into cells as you raise the sugar outside. The flow climbs, then levels off and climbs no more. Is a channel or a carrier at work? Why?
 :::
 
-::: check chk:downhill-only
+::: check chk:c1-06-downhill-only
 Why can neither a channel nor a carrier, on its own, make the potassium inside a cell higher than the potassium outside?
 :::
 
-::: check chk:leak-back
+::: check chk:c1-06-leak-back
 If the pumps of a cell stopped, the table above would slowly even out. Through what kind of protein would the sodium and potassium leak back, and would that leak need energy?
 :::

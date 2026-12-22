@@ -26,9 +26,9 @@ Why potassium and not sodium? Part of the answer is that proteins and DNA work w
 
 ## The missing negative ions
 
-Add up the positive ions inside a cell and you get a large number. Something must balance them, because the cell as a whole is not charged. In the sea the balance is chloride. Inside a cell, chloride is low. The balance is carried instead by the big molecules, which are mostly negative, and by small negative molecules, above all glutamate. @fig:charge-balance shows the books.
+Add up the positive ions inside a cell and you get a large number. Something must balance them, because the cell as a whole is not charged. In the sea the balance is chloride. Inside a cell, chloride is low. The balance is carried instead by the big molecules, which are mostly negative, and by small negative molecules, above all glutamate. @fig:c1-04-charge-balance shows the books.
 
-::: figure fig:charge-balance {fig=c1-04-charge-balance width=0.75 alt="Two columns of equal height, one for positive charge and one for negative charge. The positive column is almost all potassium, with a thin band of magnesium and other ions. The negative column is split between glutamate, other small negative molecules, and a large band marked proteins, nucleic acids and other big molecules. A note says the two columns must match."}
+::: figure fig:c1-04-charge-balance {fig=c1-04-charge-balance width=0.75 alt="Two columns of equal height, one for positive charge and one for negative charge. The positive column is almost all potassium, with a thin band of magnesium and other ions. The negative column is split between glutamate, other small negative molecules, and a large band marked proteins, nucleic acids and other big molecules. A note says the two columns must match."}
 The charge inside a bacterium must balance. Potassium carries most of the positive charge. On the other side, glutamate and the many negative groups of the big molecules carry most of the negative charge. Chloride, the main negative ion of the sea, is only a thin band here.
 :::
 
@@ -38,14 +38,14 @@ So the cell does not float in salt water. It floats in potassium glutamate, with
 
 Two more ions matter, in opposite ways. Calcium is kept low inside, far lower than outside. The cell holds it down so that a small rise can act as a signal, the way a quiet room lets you hear a whisper. Magnesium is present in fair amount, but most of it is not free: it clings to the ribosomes and to other molecules that carry negative charge, and holds their shape. So the free magnesium is much less than the total.
 
-The rest of the soluble pool is the small molecules of the cell at work: the amino acids waiting to be joined into proteins, the nucleotides waiting to be joined into RNA and DNA, the sugars that carry energy, and the many go-betweens of the reactions. Each is at a low concentration on its own. Together they add up to the few percent of @fig:dry-mass-shares.
+The rest of the soluble pool is the small molecules of the cell at work: the amino acids waiting to be joined into proteins, the nucleotides waiting to be joined into RNA and DNA, the sugars that carry energy, and the many go-betweens of the reactions. Each is at a low concentration on its own. Together they add up to the few percent of @fig:c1-04-dry-mass-shares.
 
 All these dissolved things pull water into the cell, and that pull is the subject of osmosis [[forward>osmosis]], in @sec:lab and in Chapter 6. For now, note only that the amount of dissolved stuff sets how much water the cell holds, which is why potassium rose with the strength of the surroundings in @ev:cell-ions.
 
-::: check chk:why-potassium
+::: check chk:c1-04-why-potassium
 Give two reasons why a cell keeps potassium high and sodium low, even though this costs energy.
 :::
 
-::: check chk:charge-books
+::: check chk:c1-04-charge-books
 Potassium is the main positive ion inside a cell, and chloride is low. What carries most of the negative charge to balance the potassium?
 :::

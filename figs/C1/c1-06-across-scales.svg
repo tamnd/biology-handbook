@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.52pt" height="76.42pt" viewBox="0 0 369.52 76.42">
-<!-- figure c1-06-across-scales from figs/C1/c1-06-across-scales.py, function across_scales; fig:across-scales -->
-<metadata id="m3-figure">{"name": "c1-06-across-scales", "source": "figs/C1/c1-06-across-scales.py", "function": "across_scales", "labels": ["fig:across-scales"], "sha256": "8372344b266c27337f9670e475ea48044411985b9dc0c03af90a535e03d36dc1", "alt": "Five stops left to right, each with a crooked water arrow for osmosis. A paramecium with a star-shaped contractile vacuole bailing water out, marked fresh water leaks in. A plant root hair drawing water from soil. A kidney tubule with salt pumped out and water following, marked the body saves water. A mangrove leaf with a salt gland pushing out crystals, marked salt pumped out. A sea fish losing water to the salty sea. Each stop names its own size."}</metadata>
+<!-- figure c1-06-across-scales from figs/C1/c1-06-across-scales.py, function across_scales; fig:c1-06-across-scales -->
+<metadata id="m3-figure">{"name": "c1-06-across-scales", "source": "figs/C1/c1-06-across-scales.py", "function": "across_scales", "labels": ["fig:c1-06-across-scales"], "sha256": "8372344b266c27337f9670e475ea48044411985b9dc0c03af90a535e03d36dc1", "alt": "Five stops left to right, each with a crooked water arrow for osmosis. A paramecium with a star-shaped contractile vacuole bailing water out, marked fresh water leaks in. A plant root hair drawing water from soil. A kidney tubule with salt pumped out and water following, marked the body saves water. A mangrove leaf with a salt gland pushing out crystals, marked salt pumped out. A sea fish losing water to the salty sea. Each stop names its own size."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

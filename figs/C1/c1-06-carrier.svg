@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.97pt" height="69.37pt" viewBox="0 0 378.97 69.37">
-<!-- figure c1-06-carrier from figs/C1/c1-06-carrier.py, function carrier; fig:carrier -->
-<metadata id="m3-figure">{"name": "c1-06-carrier", "source": "figs/C1/c1-06-carrier.py", "function": "carrier", "labels": ["fig:carrier"], "sha256": "33c45cf4da12995ae42a156adcda7a41fa16cab217fafbd9b946996d2c44edea", "alt": "Four panels of one carrier protein in a lipid bilayer, numbered. Panel 1: open to the outside, a glucose hexagon entering and binding. Panel 2: closed around the glucose. Panel 3: open to the inside, glucose leaving into the cell. Panel 4: empty and open to the outside again. A downhill arrow runs across the panels and a curved arrow returns from panel 4 to panel 1."}</metadata>
+<!-- figure c1-06-carrier from figs/C1/c1-06-carrier.py, function carrier; fig:c1-06-carrier -->
+<metadata id="m3-figure">{"name": "c1-06-carrier", "source": "figs/C1/c1-06-carrier.py", "function": "carrier", "labels": ["fig:c1-06-carrier"], "sha256": "33c45cf4da12995ae42a156adcda7a41fa16cab217fafbd9b946996d2c44edea", "alt": "Four panels of one carrier protein in a lipid bilayer, numbered. Panel 1: open to the outside, a glucose hexagon entering and binding. Panel 2: closed around the glucose. Panel 3: open to the inside, glucose leaving into the cell. Panel 4: empty and open to the outside again. A downhill arrow runs across the panels and a curved arrow returns from panel 4 to panel 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240.8pt" height="163.43pt" viewBox="0 0 240.8 163.43">
-<!-- figure c1-06-exr-potato-line from figs/C1/c1-06-exr-potato-line.py, function exr_potato_line; fig:exr-potato-line -->
-<metadata id="m3-figure">{"name": "c1-06-exr-potato-line", "source": "figs/C1/c1-06-exr-potato-line.py", "function": "exr_potato_line", "labels": ["fig:exr-potato-line"], "sha256": "5cc5d2016ac0b5665db8673a33f81ef5df7e9aff60bebc3ce1ec67fa4de08dc1", "alt": "A graph of percent change in mass against sugar concentration from 0 to 0.5 moles per litre, the axis from minus 25 to plus 20 percent. Points fall along a gentle curve from about plus 18 percent at zero to about minus 22 percent at 0.5, crossing zero near 0.29 moles per litre, marked by a dashed vertical line."}</metadata>
+<!-- figure c1-06-exr-potato-line from figs/C1/c1-06-exr-potato-line.py, function exr_potato_line; fig:c1-06-exr-potato-line -->
+<metadata id="m3-figure">{"name": "c1-06-exr-potato-line", "source": "figs/C1/c1-06-exr-potato-line.py", "function": "exr_potato_line", "labels": ["fig:c1-06-exr-potato-line"], "sha256": "5cc5d2016ac0b5665db8673a33f81ef5df7e9aff60bebc3ce1ec67fa4de08dc1", "alt": "A graph of percent change in mass against sugar concentration from 0 to 0.5 moles per litre, the axis from minus 25 to plus 20 percent. Points fall along a gentle curve from about plus 18 percent at zero to about minus 22 percent at 0.5, crossing zero near 0.29 moles per litre, marked by a dashed vertical line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

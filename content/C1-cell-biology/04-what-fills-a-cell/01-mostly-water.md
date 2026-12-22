@@ -28,9 +28,9 @@ So the water earns its 70 percent. Take it away and the reactions stop, the shap
 
 ## Not all of the water is free
 
-Here the first guess starts to go wrong. In a glass of salt water, almost every water molecule is free to wander. In a cell, a part of the water is held in a thin coat around the big molecules, as @fig:water-shell shows. A protein pulls on the water next to it, and that water is slower and more ordered than the rest. This coat is only a molecule or two thick, but the big molecules are so many that the coat is a real share of all the water.
+Here the first guess starts to go wrong. In a glass of salt water, almost every water molecule is free to wander. In a cell, a part of the water is held in a thin coat around the big molecules, as @fig:c1-04-water-shell shows. A protein pulls on the water next to it, and that water is slower and more ordered than the rest. This coat is only a molecule or two thick, but the big molecules are so many that the coat is a real share of all the water.
 
-::: figure fig:water-shell {fig=c1-04-water-shell width=0.7 alt="A folded protein in the middle, drawn as a lumpy ball. A ring of small water molecules clings to its surface, drawn ordered and close. Beyond the ring the water is drawn loose and in every direction. A few ions sit among the loose water. A bracket marks the ordered ring as the hydration shell."}
+::: figure fig:c1-04-water-shell {fig=c1-04-water-shell width=0.7 alt="A folded protein in the middle, drawn as a lumpy ball. A ring of small water molecules clings to its surface, drawn ordered and close. Beyond the ring the water is drawn loose and in every direction. A few ions sit among the loose water. A bracket marks the ordered ring as the hydration shell."}
 A big molecule and its coat of water, the hydration shell. The water in the coat is held and slow. The water beyond it is free. Not to scale.
 :::
 
@@ -40,10 +40,10 @@ Why does this matter? Because a measurement that treats all the cell water as fr
 About 70 percent of the mass of a living cell is water. The water is the solvent in which the cell works. A part of it is held in thin coats around the big molecules and does not behave like free water.
 :::
 
-::: check chk:dry-mass-share
+::: check chk:c1-04-dry-mass-share
 A cell has a wet mass of \qty{1}{pg} and is 70 percent water. What is its dry mass in picograms? If you dried a potato of \qty{200}{g} that is 79 percent water, about what mass of dry matter would be left?
 :::
 
-::: check chk:why-seed-dry
+::: check chk:c1-04-why-seed-dry
 A dry seed can wait for years and then grow when it is watered. Give one reason, in terms of this section, why a seed is kept dry and not wet while it waits.
 :::

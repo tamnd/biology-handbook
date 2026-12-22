@@ -12,9 +12,9 @@ title: Summary
 - From a single protein to a whole body, the mixture is the same: water as the medium, a crowd of big molecules in it (@sec:across-scales).
 - A cell is not a dilute bag of water, and its water is not mere filler (@sec:wrong-ideas).
 
-@fig:summary puts the chapter on one picture.
+@fig:c1-04-summary puts the chapter on one picture.
 
-::: figure fig:summary {fig=c1-04-summary width=0.95 alt="One cell shown three ways, side by side. Left, by mass: a bar that is 70 percent water and 30 percent dry, the dry part mostly protein. Middle, by count: a tall stack where water and ions tower over a short band of proteins. Right, to scale: the crowded cytoplasm, big molecules nearly touching in a pale water fill."}
+::: figure fig:c1-04-summary {fig=c1-04-summary width=0.95 alt="One cell shown three ways, side by side. Left, by mass: a bar that is 70 percent water and 30 percent dry, the dry part mostly protein. Middle, by count: a tall stack where water and ions tower over a short band of proteins. Right, to scale: the crowded cytoplasm, big molecules nearly touching in a pale water fill."}
 The chapter in one picture: the same cell by mass, by count, and to scale. Cover two of the three and say from memory what the third shows.
 :::
 
@@ -41,7 +41,7 @@ The chapter in one picture: the same cell by mass, by count, and to scale. Cover
 
 Close the book and answer on paper. The last three questions go back to earlier chapters.
 
-::: check chk:recall
+::: check chk:c1-04-recall
 1. About what share of a cell is water, and what is the rest, in one word?
 2. Name the three largest parts of the dry mass of a bacterium, in order.
 3. Which positive ion fills a cell, and which negative one balances it? How does this differ from the sea?

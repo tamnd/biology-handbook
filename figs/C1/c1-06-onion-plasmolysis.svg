@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.02pt" height="130.68pt" viewBox="0 0 303.02 130.68">
-<!-- figure c1-06-onion-plasmolysis from figs/C1/c1-06-onion-plasmolysis.py, function onion_plasmolysis; fig:onion-plasmolysis -->
-<metadata id="m3-figure">{"name": "c1-06-onion-plasmolysis", "source": "figs/C1/c1-06-onion-plasmolysis.py", "function": "onion_plasmolysis", "labels": ["fig:onion-plasmolysis"], "sha256": "5780c7834a1647ad07926c52a3946985a0690965b4efcd2aa49f9d03cb5bd645", "alt": "Two panels of red onion skin cells. Left, in plain water: each box-shaped cell is filled to its olive wall with even red contents. Right, in salt water: in each cell the red contents have shrunk into a rounded ball near the middle, with a clear gap to the wall, marked in the accent."}</metadata>
+<!-- figure c1-06-onion-plasmolysis from figs/C1/c1-06-onion-plasmolysis.py, function onion_plasmolysis; fig:c1-06-onion-plasmolysis -->
+<metadata id="m3-figure">{"name": "c1-06-onion-plasmolysis", "source": "figs/C1/c1-06-onion-plasmolysis.py", "function": "onion_plasmolysis", "labels": ["fig:c1-06-onion-plasmolysis"], "sha256": "5780c7834a1647ad07926c52a3946985a0690965b4efcd2aa49f9d03cb5bd645", "alt": "Two panels of red onion skin cells. Left, in plain water: each box-shaped cell is filled to its olive wall with even red contents. Right, in salt water: in each cell the red contents have shrunk into a rounded ball near the middle, with a clear gap to the wall, marked in the accent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

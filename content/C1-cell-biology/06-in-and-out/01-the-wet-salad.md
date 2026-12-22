@@ -40,10 +40,10 @@ A fence with these three jobs can hold the inside of the cell different from the
 
 The rest of the chapter asks, for each kind of substance, which of the three doors it takes. @sec:across-the-membrane does the free slip through the oil. @sec:osmosis and @sec:tonicity follow the water. @sec:channels-carriers-and-pumps and @sec:the-sodium-pump do the proteins.
 
-::: check chk:why-not-salt
+::: check chk:c1-06-why-not-salt
 A friend says the bowl is wet because the salt dissolved and the salt water ran off the slices. Use the result of @ev:salted-cucumber to answer in two sentences.
 :::
 
-::: check chk:taste-test
+::: check chk:c1-06-taste-test
 After an hour the pool in the dish is salty and the inside of a slice is not. What does this tell you about what the membrane let through: the water, the salt, or both?
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.29pt" height="115.08pt" viewBox="0 0 304.29 115.08">
-<!-- figure c1-06-what-crosses from figs/C1/c1-06-what-crosses.py, function what_crosses; fig:what-crosses -->
-<metadata id="m3-figure">{"name": "c1-06-what-crosses", "source": "figs/C1/c1-06-what-crosses.py", "function": "what_crosses", "labels": ["fig:what-crosses"], "sha256": "581ce519d414d5eb69e071a3b70439d1f2975239843cc24df419e5edfe2a19ab", "alt": "A horizontal lipid bilayer with an oily middle. On the left, oxygen and carbon dioxide cross straight down through the oil and water crosses by a thin dashed crooked arrow. On the right, a glucose ring and a sodium ion with a shell of water bounce back off the membrane, held out."}</metadata>
+<!-- figure c1-06-what-crosses from figs/C1/c1-06-what-crosses.py, function what_crosses; fig:c1-06-what-crosses -->
+<metadata id="m3-figure">{"name": "c1-06-what-crosses", "source": "figs/C1/c1-06-what-crosses.py", "function": "what_crosses", "labels": ["fig:c1-06-what-crosses"], "sha256": "581ce519d414d5eb69e071a3b70439d1f2975239843cc24df419e5edfe2a19ab", "alt": "A horizontal lipid bilayer with an oily middle. On the left, oxygen and carbon dioxide cross straight down through the oil and water crosses by a thin dashed crooked arrow. On the right, a glucose ring and a sodium ion with a shell of water bounce back off the membrane, held out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

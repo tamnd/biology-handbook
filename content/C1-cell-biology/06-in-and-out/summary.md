@@ -13,9 +13,9 @@ title: Summary
 - The sodium-potassium pump moves three sodium out and two potassium in for each ATP (@mech:sodium-pump), about 22 times a second in a real tissue (@est:pump-rate). Its gradients feed other carriers, set the membrane voltage, and hold the cell's volume (@prin:pump-gradients).
 - You can weigh osmosis with potato strips and find the strength of a potato, near \qty{0.3}{mol/L} (@lab:potato), and watch a plant cell plasmolyse under a microscope (@lab:onion-plasmolysis).
 
-@fig:summary puts the chapter on one picture.
+@fig:c1-06-summary puts the chapter on one picture.
 
-::: figure fig:summary {fig=c1-06-summary width=0.95 alt="A single membrane across the middle. Above it, water and osmosis: a crooked arrow of water crossing to a salty side, with the words water goes to the salt. Below it, four proteins in the membrane in a row: the oil passing oxygen, a channel passing ions fast downhill, a carrier turning a sugar downhill, and the sodium-potassium pump moving three sodium up and two potassium up with an ATP. A side bar lists downhill: free, and uphill: ATP."}
+::: figure fig:c1-06-summary {fig=c1-06-summary width=0.95 alt="A single membrane across the middle. Above it, water and osmosis: a crooked arrow of water crossing to a salty side, with the words water goes to the salt. Below it, four proteins in the membrane in a row: the oil passing oxygen, a channel passing ions fast downhill, a carrier turning a sugar downhill, and the sodium-potassium pump moving three sodium up and two potassium up with an ATP. A side bar lists downhill: free, and uphill: ATP."}
 The chapter in one picture. Cover the labels and say, for each arrow, which way it runs and whether it costs the cell anything.
 :::
 
@@ -48,7 +48,7 @@ The chapter in one picture. Cover the labels and say, for each arrow, which way 
 
 Close the book and answer on paper. The last two questions go back to earlier chapters.
 
-::: check chk:recall
+::: check chk:c1-06-recall
 1. Why does salt draw water out of a cell, and where does the salt stay?
 2. Name one substance that crosses the membrane through its oil, and one that cannot.
 3. Write the law of van't Hoff, and say what each symbol means.

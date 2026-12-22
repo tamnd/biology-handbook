@@ -38,13 +38,13 @@ An adult cuts the potato. Do not eat the strips after the lab: they have sat in 
 *Next.* Try common salt instead of sugar at the same concentrations. The matching concentration of salt is lower. Why? Think of @law:vant-hoff and the splitting of salt.
 :::
 
-What does a real potato give? Its own contents balance a pressure of about \qty{0.7}{MPa}, measured on stored tubers [@bland1985]. By @law:vant-hoff that is a concentration of about \qty{0.29}{mol/L} of dissolved matter. So expect the line to cross zero near \qty{0.3}{mol/L} of sucrose. @fig:potato-setup shows the cups, and @fig:potato-plot the graph.
+What does a real potato give? Its own contents balance a pressure of about \qty{0.7}{MPa}, measured on stored tubers [@bland1985]. By @law:vant-hoff that is a concentration of about \qty{0.29}{mol/L} of dissolved matter. So expect the line to cross zero near \qty{0.3}{mol/L} of sucrose. @fig:c1-06-potato-setup shows the cups, and @fig:c1-06-potato-plot the graph.
 
-::: figure fig:potato-setup {fig=c1-06-potato-setup width=0.9 alt="Six cups in a row, labelled 0 to 0.5 moles per litre, each holding five potato strips. Above each cup a small drawing shows a strip: firm and a little swollen over the left cups, limp and thinner over the right cups. A scale and a ruler stand beside the cups."}
+::: figure fig:c1-06-potato-setup {fig=c1-06-potato-setup width=0.9 alt="Six cups in a row, labelled 0 to 0.5 moles per litre, each holding five potato strips. Above each cup a small drawing shows a strip: firm and a little swollen over the left cups, limp and thinner over the right cups. A scale and a ruler stand beside the cups."}
 The six cups. The strips in the weak sugar waters on the left swell and go firm; those in the strong sugar waters on the right go limp and thin. Not to scale.
 :::
 
-::: figure fig:potato-plot {fig=c1-06-potato-plot width=0.8 alt="A graph with sucrose concentration from 0 to 0.5 moles per litre across, and change in weight from minus 15 to plus 15 percent up. Five pale points at each concentration with a mean and an error bar: about plus 12, plus 7, plus 2, minus 4, minus 9 and minus 13 percent. A straight line through the means crosses zero near 0.27 moles per litre."}
+::: figure fig:c1-06-potato-plot {fig=c1-06-potato-plot width=0.8 alt="A graph with sucrose concentration from 0 to 0.5 moles per litre across, and change in weight from minus 15 to plus 15 percent up. Five pale points at each concentration with a mean and an error bar: about plus 12, plus 7, plus 2, minus 4, minus 9 and minus 13 percent. A straight line through the means crosses zero near 0.27 moles per litre."}
 Simulated result of @lab:potato. The line crosses zero near \qty{0.27}{mol/L}, close to the \qty{0.29}{mol/L} expected from the measured osmotic pressure of a potato [@bland1985]. Your potato may differ: a stored one is stronger than a fresh one.
 :::
 
@@ -73,7 +73,7 @@ An adult cuts the onion. Cover glasses and slides can break: pick up pieces with
 4. Put a drop of salt water at one edge of the cover. Draw it under by touching kitchen paper to the other edge. Watch as the salt water reaches the cells.
 5. When the cells have changed, flood the slide with plain water the same way. Watch again.
 
-*What to see.* In salt water the red living part shrinks and pulls away from the wall, into a ball or a bag inside the cell. This is plasmolysis. The wall stays put, so you see a clear gap between the red part and the wall. In plain water again the red part swells back out towards the wall. @fig:onion-plasmolysis shows both.
+*What to see.* In salt water the red living part shrinks and pulls away from the wall, into a ball or a bag inside the cell. This is plasmolysis. The wall stays put, so you see a clear gap between the red part and the wall. In plain water again the red part swells back out towards the wall. @fig:c1-06-onion-plasmolysis shows both.
 
 *What could be wrong.* Too little salt and nothing moves; make the salt water strong. A thick piece of skin has cells in layers and is hard to read; take the thinnest you can. Some cells may be dead already and will not move: look at several.
 
@@ -82,7 +82,7 @@ An adult cuts the onion. Cover glasses and slides can break: pick up pieces with
 *Next.* Time how long the pulling-away takes in strong and in weak salt water. Which is faster, and does that fit osmosis?
 :::
 
-::: figure fig:onion-plasmolysis {fig=c1-06-onion-plasmolysis width=0.8 alt="Two photographs of red onion skin cells side by side. Left, in plain water: each box-shaped cell is filled to its wall with even red colour. Right, in salt water: in each cell the red part has shrunk into a rounded blob near the middle, with a clear colourless gap between it and the wall."}
+::: figure fig:c1-06-onion-plasmolysis {fig=c1-06-onion-plasmolysis width=0.8 alt="Two photographs of red onion skin cells side by side. Left, in plain water: each box-shaped cell is filled to its wall with even red colour. Right, in salt water: in each cell the red part has shrunk into a rounded blob near the middle, with a clear colourless gap between it and the wall."}
 Red onion cells before and after salt water, from an open library. Left, the red living part fills each cell to the wall. Right, it has pulled away from the wall: the cell is plasmolysed. The photographs come from an open library, not from our kit.
 :::
 
@@ -107,10 +107,10 @@ The data set `ion-gradients` holds the four main ions of @sec:channels-carriers-
 *Next.* Add a fifth row of your own: look up the amount of a hydrogen ion inside and outside a cell, as the pH, and say which way it is held.
 :::
 
-::: check chk:potato-salt
+::: check chk:c1-06-potato-salt
 In the "next" step of @lab:potato you use salt instead of sugar. The matching concentration of salt is about half that of sugar. Why does @law:vant-hoff lead you to expect this?
 :::
 
-::: check chk:plasmolysis-reverse
+::: check chk:c1-06-plasmolysis-reverse
 In @lab:onion-plasmolysis the red part comes back to the wall in plain water. Which way did water move in each step, and why does the cell not burst when it swells back?
 :::

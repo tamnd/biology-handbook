@@ -17,7 +17,7 @@ A cell has a volume of \qty{1}{\micro m^3} and is 70 percent water by mass, with
 :::
 
 ::: exercise exr:read-chart {level=1 kind=data}
-Use the dry-mass chart of @fig:dry-mass-shares.
+Use the dry-mass chart of @fig:c1-04-dry-mass-shares.
 
 1. Which single part is more than half of the dry mass?
 2. Add the shares of protein, RNA and DNA. What fraction of the dry mass is these three?
@@ -69,7 +69,7 @@ A reaction joins two proteins into a pair. In a clean test tube it is slow. You 
 :::
 
 ::: exercise exr:drying-curves {level=2 kind=data}
-@fig:exr-drying shows the mass of a potato slice and an apple slice as they dry, each as a share of its own fresh mass. The numbers are made up for this problem.
+@fig:c1-04-exr-drying shows the mass of a potato slice and an apple slice as they dry, each as a share of its own fresh mass. The numbers are made up for this problem.
 
 1. Read the flat value that each curve reaches. What is the water share of each food?
 2. Which food has more water? By how many points of a percent?
@@ -77,7 +77,7 @@ A reaction joins two proteins into a pair. In a clean test tube it is slow. You 
 4. A third curve falls below its flat value on day 5 and keeps going. What has gone wrong, and how would the control of @lab:potato-water catch it?
 :::
 
-::: figure fig:exr-drying {fig=c1-04-exr-drying width=0.65 alt="A graph with time in days across and mass as a share of fresh mass, from 0 to 100 percent, up. Two curves fall from 100 percent and flatten. The potato curve flattens at about 21 percent on day 3. The apple curve flattens lower, at about 15 percent, on day 4."}
+::: figure fig:c1-04-exr-drying {fig=c1-04-exr-drying width=0.65 alt="A graph with time in days across and mass as a share of fresh mass, from 0 to 100 percent, up. Two curves fall from 100 percent and flatten. The potato curve flattens at about 21 percent on day 3. The apple curve flattens lower, at about 15 percent, on day 4."}
 Mass against time for a drying potato slice and apple slice, each as a share of its own fresh mass, in @exr:drying-curves.
 :::
 

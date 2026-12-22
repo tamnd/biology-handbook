@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.51pt" height="177.27pt" viewBox="0 0 371.51 177.27">
-<!-- figure c1-06-three-ways from figs/C1/c1-06-three-ways.py, function three_ways; fig:three-ways -->
-<metadata id="m3-figure">{"name": "c1-06-three-ways", "source": "figs/C1/c1-06-three-ways.py", "function": "three_ways", "labels": ["fig:three-ways"], "sha256": "29eec3ca6af6e222b1142a91f1ca6ddb3d22b31d55b7e623a6a257b3a734ee31", "alt": "Three proteins in one lipid bilayer. Left, a channel: an open pore with potassium ions streaming down through it to an open head, marked downhill, free. Middle, a carrier: a protein cupping a sugar, drawn open to each side, marked downhill, free. Right, a pump: a protein with an ATP mark pushing a sodium ion uphill on a filled head, marked uphill, costs ATP. A table below gives the speed of each."}</metadata>
+<!-- figure c1-06-three-ways from figs/C1/c1-06-three-ways.py, function three_ways; fig:c1-06-three-ways -->
+<metadata id="m3-figure">{"name": "c1-06-three-ways", "source": "figs/C1/c1-06-three-ways.py", "function": "three_ways", "labels": ["fig:c1-06-three-ways"], "sha256": "29eec3ca6af6e222b1142a91f1ca6ddb3d22b31d55b7e623a6a257b3a734ee31", "alt": "Three proteins in one lipid bilayer. Left, a channel: an open pore with potassium ions streaming down through it to an open head, marked downhill, free. Middle, a carrier: a protein cupping a sugar, drawn open to each side, marked downhill, free. Right, a pump: a protein with an ATP mark pushing a sodium ion uphill on a filled head, marked uphill, costs ATP. A table below gives the speed of each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -6,7 +6,7 @@ Not everything needs a gate. Some molecules cross the oily middle of the membran
 
 The rule is simple and has two parts. A molecule crosses the oil easily when it is small and when it mixes with oil. Oxygen and carbon dioxide are both: small, and with no charge to hold them in water. They cross so fast that the membrane is almost no barrier to them. A charged particle, such as the sodium ion or the chloride ion, is the opposite. Water clings to its charge, and the oily middle has nothing to offer it, so it almost never crosses on its own. Large molecules that mix with water, such as glucose, are shut out for the same reason and because they are large.
 
-::: figure fig:what-crosses {fig=c1-06-what-crosses width=0.85 alt="A membrane drawn as two rows of lipid heads with an oily middle. On the left, arrows of oxygen, carbon dioxide and water pass straight through, water with a thinner arrow. On the right, sodium, potassium, chloride, calcium and glucose bounce off the oily middle. A charged ion is drawn with a shell of water molecules around it."}
+::: figure fig:c1-06-what-crosses {fig=c1-06-what-crosses width=0.85 alt="A membrane drawn as two rows of lipid heads with an oily middle. On the left, arrows of oxygen, carbon dioxide and water pass straight through, water with a thinner arrow. On the right, sodium, potassium, chloride, calcium and glucose bounce off the oily middle. A charged ion is drawn with a shell of water molecules around it."}
 What slips through the oil on its own, and what does not. The gases cross fast. Water crosses slowly. Ions and sugars are held out, because the oily middle repels anything with charge or with a coat of water.
 :::
 
@@ -32,14 +32,14 @@ Oxygen crosses the membrane so freely that the membrane is not what slows it. Fo
 
 For ions and sugars the story is the reverse. Their permeability through the oil is so near zero that a cell cannot move them in or out through the oil at any useful rate. If the cell wants sodium out and potassium in, the bare membrane will not do it. It needs proteins, and @sec:channels-carriers-and-pumps meets them. First, follow the water.
 
-::: check chk:thicker-membrane
+::: check chk:c1-06-thicker-membrane
 Two membranes are the same in every way but their thickness: one is twice as thick as the other. Which has the larger permeability, and by about what factor?
 :::
 
-::: check chk:why-ions-stuck
+::: check chk:c1-06-why-ions-stuck
 In one sentence each, give the two reasons a glucose molecule does not cross the oil, and the one reason a sodium ion does not.
 :::
 
-::: check chk:equal-sides
+::: check chk:c1-06-equal-sides
 Equation @eq:flow has $\Delta c$, not the two concentrations on their own. What is the flow when the concentration is the same on both sides, and does that mean no molecules cross?
 :::

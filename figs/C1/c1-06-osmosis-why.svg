@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.79pt" height="143.87pt" viewBox="0 0 311.79 143.87">
-<!-- figure c1-06-osmosis-why from figs/C1/c1-06-osmosis-why.py, function osmosis_why; fig:osmosis-why -->
-<metadata id="m3-figure">{"name": "c1-06-osmosis-why", "source": "figs/C1/c1-06-osmosis-why.py", "function": "osmosis_why", "labels": ["fig:osmosis-why"], "sha256": "3c464fea7cf85c186b998101ecceda49664756705ebeb960ea19fb7fd80698e1", "alt": "Two panels of a tank split by a vertical membrane. At the start the levels are equal: pure water on the left with many water molecules, salt water on the right with fewer water molecules among the salt. Crooked arrows cross both ways, more to the right. Later the right level has risen above the left by a height h."}</metadata>
+<!-- figure c1-06-osmosis-why from figs/C1/c1-06-osmosis-why.py, function osmosis_why; fig:c1-06-osmosis-why -->
+<metadata id="m3-figure">{"name": "c1-06-osmosis-why", "source": "figs/C1/c1-06-osmosis-why.py", "function": "osmosis_why", "labels": ["fig:c1-06-osmosis-why"], "sha256": "3c464fea7cf85c186b998101ecceda49664756705ebeb960ea19fb7fd80698e1", "alt": "Two panels of a tank split by a vertical membrane. At the start the levels are equal: pure water on the left with many water molecules, salt water on the right with fewer water molecules among the salt. Crooked arrows cross both ways, more to the right. Later the right level has risen above the left by a height h."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

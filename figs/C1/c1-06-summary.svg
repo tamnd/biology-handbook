@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.19pt" height="81.6pt" viewBox="0 0 347.19 81.6">
-<!-- figure c1-06-summary from figs/C1/c1-06-summary.py, function summary; fig:summary -->
-<metadata id="m3-figure">{"name": "c1-06-summary", "source": "figs/C1/c1-06-summary.py", "function": "summary", "labels": ["fig:summary"], "sha256": "4ae3698f6391596b6917626071957916c28f32f34a05bef91789211adcc0207a", "alt": "One lipid bilayer across the middle. Above it a crooked water arrow crosses to a salty side marked with solute dots, labelled water goes to the salt. Below, four crossings in a row: oxygen straight through the oil, an ion through an open channel on a downhill open-head arrow, a sugar turned by a carrier downhill, and the sodium-potassium pump driving three sodium and two potassium uphill with an ATP. A side bar reads downhill free, uphill ATP."}</metadata>
+<!-- figure c1-06-summary from figs/C1/c1-06-summary.py, function summary; fig:c1-06-summary -->
+<metadata id="m3-figure">{"name": "c1-06-summary", "source": "figs/C1/c1-06-summary.py", "function": "summary", "labels": ["fig:c1-06-summary"], "sha256": "4ae3698f6391596b6917626071957916c28f32f34a05bef91789211adcc0207a", "alt": "One lipid bilayer across the middle. Above it a crooked water arrow crosses to a salty side marked with solute dots, labelled water goes to the salt. Below, four crossings in a row: oxygen straight through the oil, an ion through an open channel on a downhill open-head arrow, a sugar turned by a carrier downhill, and the sodium-potassium pump driving three sodium and two potassium uphill with an ATP. A side bar reads downhill free, uphill ATP."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

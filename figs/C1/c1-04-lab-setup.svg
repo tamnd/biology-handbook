@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.88pt" height="92.58pt" viewBox="0 0 326.88 92.58">
-<!-- figure c1-04-lab-setup from figs/C1/c1-04-lab-setup.py, function lab_setup; fig:lab-setup -->
-<metadata id="m3-figure">{"name": "c1-04-lab-setup", "source": "figs/C1/c1-04-lab-setup.py", "function": "lab_setup", "labels": ["fig:lab-setup"], "sha256": "bac22c1e521b44b23b98e88476f14eccec080f9e947cba647c88ff29ddf83bab", "alt": "Three scenes, not to scale. Left, a potato cut into thin even slices on a board, with a knife. Middle, the slices on a rack over a tray in a warm airy place, labelled airing cupboard or oven on its lowest setting. Right, a kitchen scale with a slice on it, and a notebook with a column of masses that fall over the days."}</metadata>
+<!-- figure c1-04-lab-setup from figs/C1/c1-04-lab-setup.py, function lab_setup; fig:c1-04-lab-setup -->
+<metadata id="m3-figure">{"name": "c1-04-lab-setup", "source": "figs/C1/c1-04-lab-setup.py", "function": "lab_setup", "labels": ["fig:c1-04-lab-setup"], "sha256": "bac22c1e521b44b23b98e88476f14eccec080f9e947cba647c88ff29ddf83bab", "alt": "Three scenes, not to scale. Left, a potato cut into thin even slices on a board, with a knife. Middle, the slices on a rack over a tray in a warm airy place, labelled airing cupboard or oven on its lowest setting. Right, a kitchen scale with a slice on it, and a notebook with a column of masses that fall over the days."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

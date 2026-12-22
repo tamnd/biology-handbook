@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.78pt" height="131.86pt" viewBox="0 0 339.78 131.86">
-<!-- figure c1-06-potato-setup from figs/C1/c1-06-potato-setup.py, function potato_setup; fig:potato-setup -->
-<metadata id="m3-figure">{"name": "c1-06-potato-setup", "source": "figs/C1/c1-06-potato-setup.py", "function": "potato_setup", "labels": ["fig:potato-setup"], "sha256": "6ec5a94841736c4e36c261cd0532c3c8d65e072dbabf32ac2a8bcb89d627f27e", "alt": "Six beakers in a row labelled 0, 0.1, 0.2, 0.3, 0.4 and 0.5 moles per litre of sugar water. Above each beaker a potato strip is drawn, plump over the weak cups on the left and thin over the strong cups on the right. A balance and a ruler stand to the right. A note gives 6.8 grams of sugar in 200 millilitres for the 0.1 mol/L cup."}</metadata>
+<!-- figure c1-06-potato-setup from figs/C1/c1-06-potato-setup.py, function potato_setup; fig:c1-06-potato-setup -->
+<metadata id="m3-figure">{"name": "c1-06-potato-setup", "source": "figs/C1/c1-06-potato-setup.py", "function": "potato_setup", "labels": ["fig:c1-06-potato-setup"], "sha256": "6ec5a94841736c4e36c261cd0532c3c8d65e072dbabf32ac2a8bcb89d627f27e", "alt": "Six beakers in a row labelled 0, 0.1, 0.2, 0.3, 0.4 and 0.5 moles per litre of sugar water. Above each beaker a potato strip is drawn, plump over the weak cups on the left and thin over the strong cups on the right. A balance and a ruler stand to the right. A note gives 6.8 grams of sugar in 200 millilitres for the 0.1 mol/L cup."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
