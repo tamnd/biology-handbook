@@ -603,6 +603,148 @@
   grade: measured
   note: The range is the 95% confidence interval of the median, not the spread between people.
 
+# What a cell is made of
+
+- id: ecoli-water-fraction
+  value: 70
+  unit: '%'
+  organism: escherichia-coli
+  condition: growing cells; water as a share of the wet mass
+  method: dry mass over wet mass
+  year: 2015
+  source: milo2015
+  bnid: '100044'
+  grade: rule of thumb
+  note: About 70 percent holds for most cells, from bacteria to human cells. The primary table is @neidhardt1990.
+- id: ecoli-protein-drymass
+  value: 55
+  unit: '%'
+  organism: escherichia-coli
+  condition: strain B/r, exponential growth, 37 °C, doubling time 40 min; share of the dry mass
+  method: separation of the macromolecules
+  year: 2015
+  source: milo2015
+  bnid: '104954'
+  grade: measured
+  note: The values are from the table of @neidhardt1990, read in @milo2015 and in BioNumbers.
+- id: ecoli-rna-drymass
+  value: 20
+  unit: '%'
+  organism: escherichia-coli
+  condition: strain B/r, exponential growth, 37 °C, doubling time 40 min; share of the dry mass
+  method: separation of the macromolecules
+  year: 2015
+  source: milo2015
+  bnid: '104954'
+  grade: measured
+- id: ecoli-dna-drymass
+  value: 3
+  unit: '%'
+  organism: escherichia-coli
+  condition: strain B/r, exponential growth, 37 °C, doubling time 40 min; share of the dry mass
+  method: separation of the macromolecules
+  year: 2015
+  source: milo2015
+  bnid: '104954'
+  grade: measured
+- id: ecoli-lipid-drymass
+  value: 9
+  unit: '%'
+  organism: escherichia-coli
+  condition: strain B/r, exponential growth, 37 °C, doubling time 40 min; share of the dry mass
+  method: separation of the macromolecules
+  year: 2015
+  source: milo2015
+  bnid: '104954'
+  grade: measured
+- id: ecoli-protein-count
+  value: 3.0e+6
+  low: 2.0e+6
+  high: 4.0e+6
+  unit: '1'
+  organism: escherichia-coli
+  condition: a cell of about 1 µm^3; the count grows with the cell volume
+  method: from the protein mass of the cell and the mean mass of a protein
+  year: 2013
+  source: milo2013
+  bnid: '115702'
+  grade: estimated
+- id: ecoli-ribosomes
+  low: 8.0e+3
+  high: 7.2e+4
+  unit: '1'
+  organism: escherichia-coli
+  condition: from slow growth (doubling time 100 min) to fast growth (24 min)
+  method: RNA per cell and RNA per ribosome
+  year: 2008
+  source: bremer1996
+  bnid: '101441'
+  grade: measured
+  note: The low value is a cell of about 0.4 µm^3, the high value a cell of about 1.6 µm^3.
+- id: ecoli-potassium
+  value: 230
+  low: 230
+  high: 930
+  unit: mM
+  organism: escherichia-coli
+  condition: strain K-12, glucose minimal medium; external osmolarity from 0.1 to 1.1 osmol/kg
+  method: measured ions and cell water
+  year: 1991
+  source: cayley1991
+  grade: measured
+  note: The total cytoplasmic potassium is about 0.23 molal at low osmolarity and rises to 0.93 molal at high osmolarity. For water, 1 molal is close to 1 mol/L. Potassium is the main positive ion of the cell.
+- id: ecoli-glutamate
+  value: 100
+  unit: mM
+  organism: escherichia-coli
+  condition: strain K-12, glucose minimal medium, low osmolarity; glutamate rises with osmolarity
+  method: measured metabolites and cell water
+  year: 1991
+  source: cayley1991
+  grade: rule of thumb
+  note: Glutamate is the main free negative ion of the cell. At high osmolarity it is at least 70 percent of the free potassium.
+- id: ecoli-macromolecule-concentration
+  low: 300
+  high: 400
+  unit: mg/mL
+  organism: escherichia-coli
+  condition: exponential or stationary growth; protein and RNA together, for each volume of cytoplasm
+  method: cell water and dry mass
+  year: 1991
+  source: zimmerman1991
+  bnid: '106974'
+  grade: estimated
+- id: ecoli-macromolecule-volume-fraction
+  low: 20
+  high: 30
+  unit: '%'
+  organism: escherichia-coli
+  condition: share of the cytoplasm volume that macromolecules fill
+  method: from the concentration and the specific volume of the macromolecules
+  year: 1991
+  source: zimmerman1991
+  bnid: '105814'
+  grade: estimated
+- id: ecoli-water-molecules
+  value: 2.0e+10
+  unit: '1'
+  organism: escherichia-coli
+  condition: a cell of about 1 µm^3, 70 percent water
+  method: from the water mass and the molar mass of water
+  year: 2015
+  source: milo2015
+  grade: estimated
+- id: potato-water
+  value: 79
+  unit: '%'
+  organism: solanum-tuberosum
+  tissue: tuber, flesh and skin
+  condition: raw potato; water as a share of the mass
+  method: drying to a constant mass
+  year: 2019
+  source: usda-fdc-potato
+  grade: measured
+
 # The planet
 
 - id: earth-biomass

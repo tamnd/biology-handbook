@@ -411,6 +411,12 @@
     en: tomato
     vi: cà chua
   taxid: 4081
+- id: solanum-tuberosum
+  name: Solanum tuberosum
+  common:
+    en: potato
+    vi: khoai tây
+  taxid: 4113
 - id: staphylococcus-aureus
   name: Staphylococcus aureus
   common:
