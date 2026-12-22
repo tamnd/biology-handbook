@@ -1,0 +1,34 @@
+code: C1
+title: Sinh học tế bào
+slug: cell-biology
+source: content/C1-cell-biology/volume.yaml
+source_hash: 077e7c4f
+translator: agent:vi-c1-01
+reviewed_by: ""
+description: >-
+  Bạn là khoảng 30 nghìn tỉ tế bào sống. Sau tập này bạn có thể nhìn bất kì tế bào nào, trong một bức ảnh hay trong kính hiển vi của chính mình, gọi tên các phần của nó và nói mỗi phần làm việc ra sao. Bạn cũng có thể dùng một con số để nói vì sao tế bào có kích thước và hình dạng như vậy.
+level: undergraduate
+year: 1
+budget: 460
+prerequisites: [S17]
+math3: []
+physics3: []
+lean_lib: C1
+status: draft
+chapters:
+  - 01-see-a-cell
+  - 02-why-cells-are-small
+  - 03-two-plans-of-cells
+  - 04-what-fills-a-cell
+  - 05-the-skin-of-the-cell
+  - 06-in-and-out
+  - 07-the-nucleus
+  - 08-the-export-route
+  - 09-power-stations
+  - 10-skeleton-and-motors
+  - 11-holding-on
+  - 12-how-cells-talk
+  - 13-one-cell-becomes-two
+  - 14-halving-the-set
+  - 15-cells-that-die-and-cells-that-do-not-stop
+  - 16-many-kinds-of-cells
