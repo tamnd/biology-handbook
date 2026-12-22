@@ -44,7 +44,7 @@ Use @law:abbe with an objective of $\mathrm{NA} = 1.4$.
 Two small bacteria lie \qty{0.15}{\micro m} apart, centre to centre.
 
 1. Can the best light microscope show them as two, or as one? Use the limit of @ex:green-limit.
-2. What would you need to see them clearly as two?
+2. What would you need to see them as two?
 3. The same two bacteria are each \qty{1}{\micro m} long. Can the light microscope show that each one is a rod and not a dot?
 :::
 
@@ -72,7 +72,7 @@ You photograph the printed scale and a cell at the same zoom. In one millimetre 
 A grown person is about 30 trillion cells, give or take. A single *Paramecium* is one cell.
 
 1. About how many *Paramecium* cells, laid end to end, would reach across your thumbnail (\qty{10}{mm})? Take one cell as \qty{0.2}{mm} long.
-2. Why does it make sense to call both the person and the *Paramecium* "made of cells", even though one is a crowd and the other is alone?
+2. Why does it make sense to call both the person and the *Paramecium* "made of cells", even though one is a crowd and the other is by itself?
 :::
 
 ::: exercise exr:merge-point {level=3 kind=computation sim=resolve}

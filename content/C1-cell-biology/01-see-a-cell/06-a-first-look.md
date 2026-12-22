@@ -28,19 +28,19 @@ Pond and vase water can carry germs. Do not drink it, do not get it in your eyes
 3. Put the drop on a slide and lower a cover gently from one edge, so no bubble is trapped.
 4. Look first at the lowest magnification, to find where the living things are, then turn up the magnification on one of them. Many will be moving; follow one at a time.
 5. Draw three different kinds that you find. Beside each drawing, note whether it moved and how, and whether it was still or swam.
-6. Make a slide of the fresh tap water in the same way. This is the control. It should hold very few living things, or none.
+6. Make a slide of the fresh tap water in the same way. This is the control. It should hold few living things, or none.
 7. Look for one that is pinched in the middle or splitting into two. If you find one, draw it: you are watching a cell make a cell.
 
 *From picture to micrometres.* Open the photograph of the scale on a screen and count the pixels in one millimetre. Suppose you find 1,500. Then one pixel is $1000/1500 = 0.67$ micrometres. Measure a living thing in pixels in its photograph and multiply, so a thing 90 pixels long is about \qty{60}{\micro m}.
 
-*What could be wrong.* The smallest dots that jiggle may be bacteria at the very limit of the lens, or they may be dead specks pushed about by the water; you cannot always tell the two apart, and that is honest to write down. A thick drop drifts and carries everything sideways; a thinner drop is calmer. If you see nothing, your water was too clean or too young: give it another week, or find greener water.
+*What could be wrong.* The smallest dots that jiggle may be bacteria at the limit of the lens, or they may be dead specks pushed about by the water; you cannot always tell the two apart, and that is honest to write down. A thick drop drifts and carries everything sideways; a thinner drop is calmer. If you see nothing, your water was too clean or too young: give it another week, or find greener water.
 
 *Cleaning.* Pour the water away as the safety note says, bag or wash the slides, and wash your hands.
 
 *Next.* Keep the same jar on the windowsill and make a slide each week for a month. Do the kinds change? A jar of water goes through a whole sequence of living things as one kind eats another.
 :::
 
-What should you expect to see? In rich water, a great deal. @fig:pond-drop draws some of the common kinds, at the sizes you can really measure. The largest and easiest is often a slipper-shaped ciliate such as *Paramecium caudatum*, a single cell about \qty{0.2}{mm} long that swims by beating rows of fine hairs. There are round green single cells, which are algae living on light. There are threads of a few cells joined end to end, the simplest many-celled plants. And at the edge of what the lens can show are the smallest rods and dots, the bacteria, near the \qty{0.2}{\micro m} limit of @sec:why-the-light-stops.
+What should you expect to see? In rich water, a great deal. @fig:pond-drop draws some of the common kinds, at the sizes you can measure. The largest and easiest is often a slipper-shaped ciliate such as *Paramecium caudatum*, a single cell about \qty{0.2}{mm} long that swims by beating rows of fine hairs. There are round green single cells, which are algae living on light. There are threads of a few cells joined end to end, the simplest many-celled plants. And at the edge of what the lens can show are the smallest rods and dots, the bacteria, near the \qty{0.2}{\micro m} limit of @sec:why-the-light-stops.
 
 ::: figure fig:pond-drop {fig=c1-01-pond-drop width=0.8 alt="A round field of view with a slipper-shaped ciliate covered in fine hairs, a round green single-celled alga, a short thread of a few cells joined end to end, a small rod bacterium at the edge of what can be seen, and a grain of grit. A scale bar of 50 micrometres. Each living thing carries a number keyed in the caption."}
 Some of what a drop of rich water may show. 1, a slipper ciliate like *Paramecium*, about \qty{200}{\micro m} long; 2, a round green alga, one cell; 3, a thread of a few cells; 4, a rod bacterium near the limit of the lens; 5, a grain of grit, for size. Your drop will differ: no two are the same.

@@ -54,14 +54,14 @@ Here is the answer to your first prediction. Your friend said: grind a stronger 
 The resolution $d = \lambda/(2\,\mathrm{NA})$ against wavelength, for three objectives. Even on the best line and at the short, blue end of visible light, $d$ stays near \qty{0.2}{\micro m}. To go much lower you must leave visible light behind.
 :::
 
-This limit decides what a light microscope can show you of a cell. A whole cell, \qty{10}{\micro m} to \qty{100}{\micro m} across, is easy. Its nucleus, a few micrometres wide, is easy. A bacterium, about \qty{1}{\micro m} to \qty{4}{\micro m} long, shows as a dim rod. But the thin membrane around the cell, about \qty{4}{nm} thick [@mitra2004], is fifty times finer than the limit, so it shows only as a faint edge, never as the double line it really is. The machines that build proteins, about \qty{20}{nm} to \qty{30}{nm} across [@milo2015], are ten times too fine to see at all. For those you need a different kind of light, with a far shorter wave. That is @sec:seeing-the-very-small.
+This limit decides what a light microscope can show you of a cell. A whole cell, \qty{10}{\micro m} to \qty{100}{\micro m} across, is easy. Its nucleus, a few micrometres wide, is easy. A bacterium, about \qty{1}{\micro m} to \qty{4}{\micro m} long, shows as a dim rod. But the thin membrane around the cell, about \qty{4}{nm} thick [@mitra2004], is fifty times finer than the limit, so it shows only as a faint edge, never as the double line it is. The machines that build proteins, about \qty{20}{nm} to \qty{30}{nm} across [@milo2015], are ten times too fine to see at all. For those you need a different kind of light, with a far shorter wave. That is @sec:seeing-the-very-small.
 
 ::: simulation sim:resolve (Two dots at the limit) {sim=resolve}
 Two points of light sit a chosen distance apart. The program spreads each into its diffraction disc for a chosen wavelength and numerical aperture, adds them, and shows what the eye would see. Turn the magnification up as high as you like: the merged blob only grows. Then bring the wavelength down from red to blue, or widen the aperture, and watch the two dots come apart. It checks that they just separate near $d = \lambda/(2\,\mathrm{NA})$. It leaves out the faint outer rings and treats the lens as perfect, so the real limit of a cheap lens is a little worse.
 :::
 
 ::: check chk:magnify-resolve
-A seller offers a toy microscope at "1200 times magnification". Why does this number alone not tell you whether it can show a bacterium clearly?
+A seller offers a toy microscope at "1200 times magnification". Why does this number by itself not tell you whether it can resolve a bacterium?
 :::
 
 ::: check chk:shorter-wave

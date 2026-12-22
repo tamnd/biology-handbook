@@ -17,7 +17,7 @@ No part of it came in a flash, and no one person holds it. The name is from Hook
 :::
 
 ::: misconception mis:em-living (An electron microscope shows living cells in close-up)
-It shows dead ones. An electron microscope works only in a vacuum, and the specimen must be dried or frozen and cut into very thin slices. Nothing in it is alive. For a living cell at work you must go back to the light microscope, blur and all. @sec:seeing-the-very-small explains the trade.
+It shows dead ones. An electron microscope works only in a vacuum, and the specimen must be dried or frozen and cut into thin slices. Nothing in it is alive. For a living cell at work you must go back to the light microscope, blur and all. @sec:seeing-the-very-small explains the trade.
 :::
 
 ::: misconception mis:cells-invented (Cells are something scientists made up, or that exist only under the microscope)

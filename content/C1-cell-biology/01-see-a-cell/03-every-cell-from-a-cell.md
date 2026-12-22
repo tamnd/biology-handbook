@@ -9,7 +9,7 @@ The reading got better first. In 1831 the botanist Robert Brown looked at the ce
 Then came the bold step, and it came twice. In 1838 Matthias Schleiden, working on plants, argued that every part of a plant is built of cells and of what cells make. In 1839 Theodor Schwann carried the claim to animals: that animals too, for all their softness and variety, are built of cells, and that the cell is the common unit of both kingdoms [@mazzarello1999]. This was the great unification. A reed and a rabbit, a mushroom and a man, are one kind of thing at the small scale. We can now say what a cell is.
 
 ::: definition def:cell (The cell)
-A **cell** is the smallest unit that counts as alive. It is a parcel of watery stuff wrapped in a thin membrane, able to take in what it needs, to use it, to grow, and to make a copy of itself. A living thing is one cell living alone, as a bacterium or Leeuwenhoek's little animals, or many cells living together, as in a plant or an animal.
+A **cell** is the smallest unit that counts as alive. It is a parcel of watery stuff wrapped in a thin membrane, able to take in what it needs, to use it, to grow, and to make a copy of itself. A living thing is one cell living by itself, as a bacterium or Leeuwenhoek's little animals, or many cells living together, as in a plant or an animal.
 :::
 
 Schleiden and Schwann had the unit right, but they had its origin wrong. They thought a new cell formed much as a crystal does, by stuff gathering out of a fluid around a seed. If that were true, a cell could appear where no cell had been. For about fifteen years this error stood beside the good idea.

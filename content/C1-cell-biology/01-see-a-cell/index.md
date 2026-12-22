@@ -47,7 +47,7 @@ Six stops, in the order that they happened. The first four are about seeing cell
 
 Write your answers to these two questions on paper before you read on, and keep the paper. A wrong guess is useful: you will know the moment when you change your mind.
 
-1. Two tiny dots lie very close together under a light microscope, so close that they look like one dot. A friend says: "Grind a stronger lens and you will split them." Do you agree? Answer yes or no, and say why.
+1. Two tiny dots lie close together under a light microscope, so close that they look like one dot. A friend says: "Grind a stronger lens and you will split them." Do you agree? Answer yes or no, and say why.
 2. You let a glass of clear water from a flower vase stand for a week, then put one drop under a microscope. How many living things do you expect to see in that drop: none, a few, or hundreds? Write your guess.
 
 @sec:why-the-light-stops answers the first question, and @sec:a-first-look answers the second.

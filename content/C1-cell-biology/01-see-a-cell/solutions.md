@@ -14,7 +14,7 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:why-cork
-Cork is dead bark, so its cells had already emptied and left only their firm walls, with air in the spaces. The walls stand out clearly against the air. A fresh leaf is full of water and soft living stuff with little contrast, so its cells are much harder to make out.
+Cork is dead bark, so its cells had already emptied and left only their firm walls, with air in the spaces. The walls stand out against the air. A fresh leaf is full of water and soft living stuff with little contrast, so its cells are much harder to make out.
 :::
 
 ::: answer chk:hooke-number
@@ -38,7 +38,7 @@ It breaks the third part, that every cell comes from a cell: a cell forming from
 :::
 
 ::: answer chk:magnify-resolve
-Magnification only says how large the image looks. A bacterium is about a micrometre across, near the limit of what light can resolve, so whether you see it clearly depends on the resolution, which the number 1200 does not give. A high magnification with poor resolution shows only a large blur.
+Magnification only says how large the image looks. A bacterium is about a micrometre across, near the limit of what light can resolve, so whether you can resolve it depends on the resolution, which the number 1200 does not give. A high magnification with poor resolution shows only a large blur.
 :::
 
 ::: answer chk:shorter-wave
@@ -50,7 +50,7 @@ No. The membrane, about \qty{4}{nm} thick, is about fifty times finer than the \
 :::
 
 ::: answer chk:why-vacuum
-An electron microscope works only in a vacuum, because air stops the electrons. A living thing cannot survive in a vacuum, and it must also be sliced very thin and often stained with metals. So the little animals would be dead before any image formed.
+An electron microscope works only in a vacuum, because air stops the electrons. A living thing cannot survive in a vacuum, and it must also be sliced thin and often stained with metals. So the little animals would be dead before any image formed.
 :::
 
 ::: answer chk:wave-not-limit
@@ -62,7 +62,7 @@ The one watching a living cell divide needs the light microscope, because only i
 :::
 
 ::: answer chk:take-green
-The green and the film are where the living things have grown thickest. The clear middle of the water holds very few, so a drop from there may show nothing. You go to where the life is.
+The green and the film are where the living things have grown thickest. The clear middle of the water holds few, so a drop from there may show nothing. You go to where the life is.
 :::
 
 ::: answer chk:control-water
@@ -118,7 +118,7 @@ Leeuwenhoek's was a simple microscope, Hooke's a compound one. The simple one wo
 :::
 
 ::: solution exr:simple-or-compound
-A simple microscope has a single magnifying lens; a compound microscope has two or more lenses in a line, so that each magnifies the image of the one before. The compound kind reaches higher magnification and wins in the end, but in the 1670s the glass was poor and every lens added coloured blur. Leeuwenhoek's single small lens, very clear and strongly curved, resolved finer detail than Hooke's pair, so the simpler instrument saw the smaller things.
+A simple microscope has a single magnifying lens; a compound microscope has two or more lenses in a line, so that each magnifies the image of the one before. The compound kind reaches higher magnification and wins in the end, but in the 1670s the glass was poor and every lens added coloured blur. Leeuwenhoek's single small lens, clear and strongly curved, resolved finer detail than Hooke's pair, so the simpler instrument saw the smaller things.
 :::
 
 ::: answer exr:which-tool-each
@@ -164,7 +164,7 @@ The vacuum and the drying or freezing kill the cell, and it must be sliced thin 
 :::
 
 ::: solution exr:dead-and-dried
-First, an electron microscope works only in a vacuum, and no living cell survives a vacuum. Second, the electrons pass only through a very thin slice, so the cell must be cut far thinner than it is and often stained with heavy metals. Both steps kill the cell and change it. To watch a living cheek cell, the friend should use a light microscope, which works in air and at ordinary pressure, accepting that it cannot show the finest parts.
+First, an electron microscope works only in a vacuum, and no living cell survives a vacuum. Second, the electrons pass only through a thin slice, so the cell must be cut far thinner than it is and often stained with heavy metals. Both steps kill the cell and change it. To watch a living cheek cell, the friend should use a light microscope, which works in air and at ordinary pressure, accepting that it cannot show the finest parts.
 :::
 
 ::: answer exr:scale-from-photo
@@ -183,11 +183,11 @@ About 50; because both are built of the same unit, the cell.
 
 ::: solution exr:count-your-cells
 1. A thumbnail is \qty{10}{mm} and one cell is \qty{0.2}{mm}, so $10/0.2 = 50$ cells reach across.
-2. A cell is the smallest unit that lives. A *Paramecium* is one such unit living alone; you are a crowd of tens of trillions of them living together. Both are "made of cells" because the cell is the building unit in each; the difference is only how many.
+2. A cell is the smallest unit that lives. A *Paramecium* is one such unit living by itself; you are a crowd of tens of trillions of them living together. Both are "made of cells" because the cell is the building unit in each; the difference is only how many.
 :::
 
 ::: hint exr:merge-point
-The merge should happen near $d = \lambda/(2\,\mathrm{NA})$. For green light and $\mathrm{NA} = 1.4$ that is about \qty{0.2}{\micro m}. Watch what the magnification alone does to the merged blob, and then change only the wavelength.
+The merge should happen near $d = \lambda/(2\,\mathrm{NA})$. For green light and $\mathrm{NA} = 1.4$ that is about \qty{0.2}{\micro m}. Watch what the magnification by itself does to the merged blob, and then change only the wavelength.
 :::
 
 ::: answer exr:merge-point
@@ -207,5 +207,5 @@ Boiling kills what is in the water. If the living things come from the water its
 :::
 
 ::: answer exr:from-the-water
-Boil water in two covered jars so both start lifeless. Leave one sealed; add a drop of pond water to the other (or leave it open to the air). If life comes from the water itself, both grow it. If life comes only from cells, the sealed boiled jar stays clear and the seeded or open one grows living things. The control is the sealed boiled jar. A clear sealed jar makes you give up the idea that life forms from the water; a seeded jar that grows life, next to a clear sealed one, makes you give up the idea that the water alone is enough.
+Boil water in two covered jars so both start lifeless. Leave one sealed; add a drop of pond water to the other (or leave it open to the air). If life comes from the water itself, both grow it. If life comes only from cells, the sealed boiled jar stays clear and the seeded or open one grows living things. The control is the sealed boiled jar. A clear sealed jar makes you give up the idea that life forms from the water; a seeded jar that grows life, next to a clear sealed one, makes you give up the idea that the water by itself is enough.
 :::

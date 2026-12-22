@@ -2,7 +2,7 @@
 title: The cork and the word
 ---
 
-In 1665 Robert Hooke published a large and beautiful book called *Micrographia*, full of pictures of small things seen through a microscope: the eye of a fly, the point of a needle, the sting of a bee, the edge of a razor. One picture was of cork, the light bark of the cork oak (*Quercus suber*), which people used then, as now, to stop bottles. Hooke cut a very thin slice with a sharp knife, held it to his microscope, and drew what he saw [@hooke1665]. @fig:hooke-microscope shows the kind of instrument he used.
+In 1665 Robert Hooke published a large book called *Micrographia*, full of pictures of small things seen through a microscope: the eye of a fly, the point of a needle, the sting of a bee, the edge of a razor. One picture was of cork, the light bark of the cork oak (*Quercus suber*), which people used then, as now, to stop bottles. Hooke cut a thin slice with a sharp knife, held it to his microscope, and drew what he saw [@hooke1665]. @fig:hooke-microscope shows the kind of instrument he used.
 
 ::: figure fig:hooke-microscope {fig=c1-01-hooke-microscope width=0.7 alt="A drawing of Hooke's microscope: a tube held upright on a stand, with a lens at each end. To the side, a lamp shines through a round glass ball full of water, which throws its light on a specimen held on a pin. The lens near the object and the lens near the eye are marked."}
 Hooke's microscope, redrawn. Light from a lamp passes through a glass ball of water, which gathers it onto the specimen. Two lenses, one near the object and one near the eye, magnify in turn. An instrument with two lenses in a line is a compound microscope.
@@ -29,7 +29,7 @@ But notice what Hooke did not see. Cork comes from the dead outer bark of a tree
 To see the living part, someone had to look not at dry cork but at water, where small living things are whole and busy. That is the next section.
 
 ::: check chk:why-cork
-Hooke saw empty boxes with walls, and called them cells. Why did a slice of cork show him the walls so clearly, when a slice of fresh leaf would have been harder to read?
+Hooke saw empty boxes with walls, and called them cells. Why did a slice of cork show him the walls so well, when a slice of fresh leaf would have been harder to read?
 :::
 
 ::: check chk:hooke-number
