@@ -25,7 +25,7 @@ An adult heats the water and handles the hot baths. Hot water scalds: use a clot
 
 1. Cut six equal cores of beetroot, each the same width. Cut each to the same length, about \qty{2}{cm}.
 2. Wash the cut cores under the tap for two minutes. Cutting breaks the cells at the surface, and that colour would spoil the test. Wash until the water runs clear.
-3. Put the same volume of water in each of six tubes. Set up water baths at \qty{20}{\celsius} (room temperature, the control), \qty{30}{\celsius}, \qty{40}{\celsius}, \qty{50}{\celsius}, \qty{60}{\celsius} and \qty{70}{\celsius}.
+3. Put the same volume of water in each of six tubes. Set up water baths at \qty{20}{°C} (room temperature, the control), \qty{30}{°C}, \qty{40}{°C}, \qty{50}{°C}, \qty{60}{°C} and \qty{70}{°C}.
 4. Put one washed core in each tube, and stand each tube in its bath for 15 minutes.
 5. Take the cores out. Shake each tube. Photograph the six tubes in one picture, against white card with the light behind.
 6. On the screen, read the depth of red of each tube. A photo app that gives a number for colour is best; by eye, rank the six and give each a score from 0 to 10.
@@ -36,7 +36,7 @@ An adult heats the water and handles the hot baths. Hot water scalds: use a clot
 
 *Cleaning.* The cores and the coloured water go down the sink with plenty of water. Wash the tubes before the stain sets.
 
-*Next.* Repeat the cold end with baths at \qty{0}{\celsius} and below, or add tubes with water and ethanol in place of heat. Does alcohol break the membrane too?
+*Next.* Repeat the cold end with baths at \qty{0}{°C} and below, or add tubes with water and ethanol in place of heat. Does alcohol break the membrane too?
 :::
 
 The membrane does not break a little more for each degree. It holds, then gives way over a narrow band of temperature, because above a point the lipids and proteins can no longer keep their ordered sheet. @fig:lab-plot shows a simulated result with that shape.
@@ -49,7 +49,7 @@ The membrane does not break a little more for each degree. It holds, then gives 
 | Mean of five | 0.4 | 0.6 | 1.0 | 4.1 | 8.4 | 9.5 |
 
 ::: figure fig:lab-plot {fig=c1-05-lab-plot width=0.8 alt="A plot of colour score from 0 to 10 against temperature from 20 to 70 degrees. The points stay near zero up to 40 degrees, then climb steeply between 40 and 60, and flatten near 9 by 70. A smooth S-shaped curve runs through them. The point at 20 degrees is marked as the control."}
-Simulated result of @lab:beet-leak. The leak is small and flat up to \qty{40}{\celsius}, then climbs steeply and levels off. The membrane gives way over a narrow band, not a little at a time. The program used an S-shaped curve with scatter.
+Simulated result of @lab:beet-leak. The leak is small and flat up to \qty{40}{°C}, then climbs steeply and levels off. The membrane gives way over a narrow band, not a little at a time. The program used an S-shaped curve with scatter.
 :::
 
 Notice the shape, not the exact numbers. A sudden climb over a narrow band is the mark of a sheet that holds together until a point and then fails all at once, the same all-or-none giving-way you would see in any ordered sheet pushed too far.
@@ -59,5 +59,5 @@ Step 2 washes the cut cores until the water runs clear. What would the graph loo
 :::
 
 ::: check chk:control-beet
-The core at \qty{20}{\celsius} is the control. What does it tell you, and what would it mean if that tube came out deep red?
+The core at \qty{20}{°C} is the control. What does it tell you, and what would it mean if that tube came out deep red?
 :::

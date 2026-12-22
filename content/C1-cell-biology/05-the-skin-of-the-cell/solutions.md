@@ -46,11 +46,11 @@ Drift in the sheet is a random walk driven by heat. A lower temperature means le
 :::
 
 ::: answer chk:flip-vs-slide
-A sideways step keeps the head in the water and the tail in the oil, so it costs almost nothing. A flip forces the water-loving head through the dry oily middle, the very place the head avoids, which is very costly. So one move is constant and the other is rare.
+A sideways step keeps the head in the water and the tail in the oil, so it costs almost nothing. A flip forces the water-loving head through the dry oily middle, the place the head avoids, which is costly. So one move is constant and the other is rare.
 :::
 
 ::: answer chk:why-wash
-If you skip the wash, the colour from the cells cut at the surface sits in every tube, including the cold ones. The whole graph is lifted, and the control at \qty{20}{\celsius} is no longer near zero, so you cannot tell the real leak from the cutting damage.
+If you skip the wash, the colour from the cells cut at the surface sits in every tube, including the cold ones. The whole graph is lifted, and the control at \qty{20}{°C} is no longer near zero, so you cannot tell the real leak from the cutting damage.
 :::
 
 ::: answer chk:control-beet
@@ -81,7 +81,7 @@ Oil is water-fearing, so its molecules gather into drops to keep away from the w
 ::: solution exr:count-a-patch
 1. One face is $\qty{0.5}{\micro m} \times \qty{0.5}{\micro m} = \qty{0.25}{\micro m^2} = \qty{2.5e5}{nm^2}$. Divide by \qty{0.643}{nm^2}: about \qty{3.9e5}{} lipids.
 2. Two faces: about \qty{7.8e5}{} lipids.
-3. A surface of \qty{1000}{\micro m^2} is \qty{e9}{nm^2} on each face. Both faces give $2 \times \qty{e9}{nm^2} / \qty{0.643}{nm^2} \approx \qty{3e9}{}$, about three billion lipids.
+3. A surface of \qty{1000}{\micro m^2} is \qty{1e9}{nm^2} on each face. Both faces give $2 \times \qty{1e9}{nm^2} / \qty{0.643}{nm^2} \approx \qty{3e9}{}$, about three billion lipids.
 :::
 
 ::: solution exr:protein-crosses
@@ -118,10 +118,18 @@ Oil is water-fearing, so its molecules gather into drops to keep away from the w
 Keep the same: equal washed cores, equal volume of liquid, same 15 minutes, same way of reading the colour, room temperature throughout. Change: the amount of alcohol, for example tubes with 0, 10, 20, 40, 60 and 80 percent ethanol in water. You need six tubes plus the control of plain water (0 percent). If alcohol breaks the membrane, the colour climbs as the alcohol rises; if it does not, every tube stays as pale as the control.
 :::
 
+::: hint exr:flip-cost
+Part 1 is the ratio of the two rates. For part 2, ask what the water-loving head must pass through when a lipid flips, and why that move costs so much. For part 3, think what the cell gains by choosing which lipid sits on which face, rather than waiting for the slow flip-flop.
+:::
+
 ::: solution exr:flip-cost
-1. A flip at once an hour is about $1/3600$ per second. The ratio is $\qty{e7}{} \times 3600 \approx \qty{4e10}{}$, about forty billion sideways steps for each flip.
+1. A flip at once an hour is about $1/3600$ per second. The ratio is $\qty{1e7}{} \times 3600 \approx \qty{4e10}{}$, about forty billion sideways steps for each flip.
 2. The flip must drag the water-loving head through the dry oily middle of the bilayer. The head strongly avoids the oil, so pulling it through costs a large amount of energy, and a rare move with a large cost happens far less often.
 3. Flip-flop on its own is so rare that a cell cannot wait for it to move a lipid to the right face. A flippase lets the cell choose which lipids go on which face, and keep the two faces different, which is worth the energy.
+:::
+
+::: hint exr:design-a-liposome
+Part 1: a water-loving medicine sits where the water is, not in the oily middle of the sheet. For part 2, look back at @sec:across-scales for the ways a cell stiffens its bilayer at high heat. For part 3, use that a membrane grows more fluid as it warms, so gentle heat at the tumour can make the bag leak where you want it.
 :::
 
 ::: solution exr:design-a-liposome
