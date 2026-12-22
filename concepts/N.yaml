@@ -136,7 +136,7 @@
   prerequisites: [hair-cell]
 
 # N4 Cellular and Molecular Neuroscience
-- id: ion-channel
+- id: ion-channel-n4
   term:
     en: ion channel
   home: N4/01-channels-at-atomic-detail
@@ -147,12 +147,12 @@
   forms:
     en: [ion selectivities]
   home: N4/01-channels-at-atomic-detail
-  prerequisites: [ion-channel]
+  prerequisites: [ion-channel-n4]
 - id: channel-gating
   term:
     en: channel gating
   home: N4/01-channels-at-atomic-detail
-  prerequisites: [ion-channel]
+  prerequisites: [ion-channel-n4]
 - id: transmitter-release
   term:
     en: transmitter release

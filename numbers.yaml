@@ -322,6 +322,28 @@
   source: mitra2004
   grade: measured
   note: The mean thickness of the lipid bilayer.
+- id: popc-area-per-lipid
+  value: 0.643
+  low: 0.630
+  high: 0.656
+  unit: nm^2
+  condition: POPC bilayer in the fluid phase at 30 °C, made in a dish
+  method: X-ray and neutron scattering in solution
+  year: 2011
+  source: kucerka2011
+  grade: measured
+  note: The area that one lipid takes on a face. A synthetic lipid in a dish, so the entry names no organism. The paper gives 64.3 square angstrom.
+- id: popc-bilayer-thickness
+  value: 3.91
+  low: 3.83
+  high: 3.99
+  unit: nm
+  condition: POPC bilayer in the fluid phase at 30 °C, made in a dish
+  method: X-ray and neutron scattering in solution
+  year: 2011
+  source: kucerka2011
+  grade: measured
+  note: A synthetic lipid in a dish, so the entry names no organism. The paper gives 39.1 angstrom.
 
 # Movement in the cell
 
@@ -407,6 +429,164 @@
   source: svoboda1993
   grade: measured
   note: A measurement on purified protein, so the entry names no organism.
+- id: membrane-lipid-diffusion
+  value: 1.0
+  low: 0.7
+  high: 1.0
+  unit: µm^2/s
+  tissue: plasma membrane
+  condition: lipids in the plasma membrane of living cells, at body temperature
+  method: single-particle tracking and STED-FCS, reviewed over many cell types
+  year: 2017
+  source: lagerholm2017
+  grade: measured
+  note: A review that gathers values from several cell types, so the entry names no organism. A protein is about a hundred times slower.
+
+# Across the membrane: ions, osmosis and transport
+
+- id: sodium-inside
+  value: 12
+  low: 10
+  high: 15
+  unit: mM
+  tissue: cytoplasm
+  condition: a typical mammalian cell; the range is the spread between cell types in the review
+  method: review of measured ion amounts
+  year: 2025
+  source: kontopidis2025
+  grade: rule of thumb
+  note: Amount concentration of the sodium ion inside the cell. The review names no single species; these are the values that physiology uses for a mammalian cell.
+- id: sodium-outside
+  value: 140
+  low: 135
+  high: 145
+  unit: mM
+  tissue: fluid outside the cell
+  condition: a typical mammalian cell
+  method: review of measured ion amounts
+  year: 2025
+  source: kontopidis2025
+  grade: rule of thumb
+  note: Amount concentration of the sodium ion outside the cell.
+- id: potassium-inside
+  value: 140
+  low: 140
+  high: 150
+  unit: mM
+  tissue: cytoplasm
+  condition: a typical mammalian cell
+  method: review of measured ion amounts
+  year: 2025
+  source: kontopidis2025
+  grade: rule of thumb
+  note: Amount concentration of the potassium ion inside the cell.
+- id: potassium-outside
+  value: 4.5
+  low: 3.5
+  high: 5.0
+  unit: mM
+  tissue: fluid outside the cell
+  condition: a typical mammalian cell
+  method: review of measured ion amounts
+  year: 2025
+  source: kontopidis2025
+  grade: rule of thumb
+  note: Amount concentration of the potassium ion outside the cell.
+- id: chloride-inside
+  value: 10
+  low: 5
+  high: 60
+  unit: mM
+  tissue: cytoplasm
+  condition: a typical mammalian cell; the amount differs much between cell types
+  method: review of measured ion amounts
+  year: 2025
+  source: kontopidis2025
+  grade: rule of thumb
+  note: Amount concentration of the chloride ion inside the cell.
+- id: chloride-outside
+  value: 110
+  low: 95
+  high: 120
+  unit: mM
+  tissue: fluid outside the cell
+  condition: a typical mammalian cell
+  method: review of measured ion amounts
+  year: 2025
+  source: kontopidis2025
+  grade: rule of thumb
+  note: Amount concentration of the chloride ion outside the cell.
+- id: calcium-inside
+  value: 1.0e-4
+  low: 1.0e-4
+  high: 1.0e-1
+  unit: mM
+  tissue: cytoplasm
+  condition: free calcium ion in a resting mammalian cell; the high value is during a signal
+  method: review of measured ion amounts
+  year: 2025
+  source: kontopidis2025
+  grade: rule of thumb
+  note: The free calcium ion in the cytoplasm is about 0.0001 mM, far less than outside. Most calcium in the cell is bound or stored.
+- id: calcium-outside
+  value: 1.2
+  low: 1.0
+  high: 2.0
+  unit: mM
+  tissue: fluid outside the cell
+  condition: a typical mammalian cell
+  method: review of measured ion amounts
+  year: 2025
+  source: kontopidis2025
+  grade: rule of thumb
+  note: Amount concentration of the calcium ion outside the cell.
+- id: plasma-osmolality
+  value: 285
+  low: 275
+  high: 295
+  unit: mmol/kg
+  organism: homo-sapiens
+  tissue: blood plasma
+  condition: healthy adult; the range is the normal clinical range
+  method: freezing-point depression
+  year: 2024
+  source: statpearls2024
+  grade: measured
+  note: The dissolved matter of blood plasma, counted as particles for each kilogram of water. One milliosmole is one millimole of dissolved particles, so 285 milliosmoles is 285 mmol of particles.
+- id: sodium-pump-turnover
+  value: 22
+  unit: 1/s
+  organism: cavia-porcellus
+  tissue: smooth muscle of the taenia coli
+  condition: normal Krebs solution, taking the ratio as three sodium to two potassium
+  method: binding of [3H]ouabain and the efflux of sodium
+  year: 1974
+  source: brading1974
+  bnid: 103034
+  grade: measured
+  note: One pump turns over about 1320 times each minute, which is 22 times each second. Each cycle moves three sodium out and two potassium in.
+- id: channel-flux
+  value: 1.0e+7
+  low: 1.0e+6
+  high: 1.0e+8
+  unit: 1/s
+  condition: one open ion channel
+  method: review of single-channel recordings
+  year: 2015
+  source: milo2015
+  grade: rule of thumb
+  note: The number of ions that one open channel passes each second, about a million to a hundred million. This is roughly one picoampere of current.
+- id: potato-osmotic-pressure
+  value: 0.7
+  unit: MPa
+  organism: solanum-tuberosum
+  tissue: tuber
+  condition: stored tubers
+  method: pressure chamber compared with a hygrometer
+  year: 1985
+  source: bland1985
+  grade: measured
+  note: The osmotic pressure that balanced the pressure chamber. By the law of van't Hoff it is about 0.28 mol per litre of dissolved matter.
 
 # Growth, mutation and turnover
 
@@ -566,6 +746,16 @@
   source: fraser1995
   grade: estimated
   note: A count of the first annotation; later counts differ.
+- id: haloferax-genome
+  value: 4013450
+  unit: bp
+  organism: haloferax-volcanii
+  condition: strain DS2, the sum of five pieces
+  method: sequencing
+  year: 2010
+  source: hartman2010
+  grade: measured
+  note: One large chromosome of about 2.85 million base pairs and four smaller pieces.
 - id: yeast-genome
   value: 1.2068e+7
   unit: bp
@@ -880,6 +1070,148 @@
   source: lessler2009
   grade: measured
   note: The range is the 95% confidence interval of the median, not the spread between people.
+
+# What a cell is made of
+
+- id: ecoli-water-fraction
+  value: 70
+  unit: '%'
+  organism: escherichia-coli
+  condition: growing cells; water as a share of the wet mass
+  method: dry mass over wet mass
+  year: 2015
+  source: milo2015
+  bnid: '100044'
+  grade: rule of thumb
+  note: About 70 percent holds for most cells, from bacteria to human cells. The primary table is @neidhardt1990.
+- id: ecoli-protein-drymass
+  value: 55
+  unit: '%'
+  organism: escherichia-coli
+  condition: strain B/r, exponential growth, 37 °C, doubling time 40 min; share of the dry mass
+  method: separation of the macromolecules
+  year: 2015
+  source: milo2015
+  bnid: '104954'
+  grade: measured
+  note: The values are from the table of @neidhardt1990, read in @milo2015 and in BioNumbers.
+- id: ecoli-rna-drymass
+  value: 20
+  unit: '%'
+  organism: escherichia-coli
+  condition: strain B/r, exponential growth, 37 °C, doubling time 40 min; share of the dry mass
+  method: separation of the macromolecules
+  year: 2015
+  source: milo2015
+  bnid: '104954'
+  grade: measured
+- id: ecoli-dna-drymass
+  value: 3
+  unit: '%'
+  organism: escherichia-coli
+  condition: strain B/r, exponential growth, 37 °C, doubling time 40 min; share of the dry mass
+  method: separation of the macromolecules
+  year: 2015
+  source: milo2015
+  bnid: '104954'
+  grade: measured
+- id: ecoli-lipid-drymass
+  value: 9
+  unit: '%'
+  organism: escherichia-coli
+  condition: strain B/r, exponential growth, 37 °C, doubling time 40 min; share of the dry mass
+  method: separation of the macromolecules
+  year: 2015
+  source: milo2015
+  bnid: '104954'
+  grade: measured
+- id: ecoli-protein-count
+  value: 3.0e+6
+  low: 2.0e+6
+  high: 4.0e+6
+  unit: '1'
+  organism: escherichia-coli
+  condition: a cell of about 1 µm^3; the count grows with the cell volume
+  method: from the protein mass of the cell and the mean mass of a protein
+  year: 2013
+  source: milo2013
+  bnid: '115702'
+  grade: estimated
+- id: ecoli-ribosomes
+  low: 8.0e+3
+  high: 7.2e+4
+  unit: '1'
+  organism: escherichia-coli
+  condition: from slow growth (doubling time 100 min) to fast growth (24 min)
+  method: RNA per cell and RNA per ribosome
+  year: 2008
+  source: bremer1996
+  bnid: '101441'
+  grade: measured
+  note: The low value is a cell of about 0.4 µm^3, the high value a cell of about 1.6 µm^3.
+- id: ecoli-potassium
+  value: 230
+  low: 230
+  high: 930
+  unit: mM
+  organism: escherichia-coli
+  condition: strain K-12, glucose minimal medium; external osmolarity from 0.1 to 1.1 osmol/kg
+  method: measured ions and cell water
+  year: 1991
+  source: cayley1991
+  grade: measured
+  note: The total cytoplasmic potassium is about 0.23 molal at low osmolarity and rises to 0.93 molal at high osmolarity. For water, 1 molal is close to 1 mol/L. Potassium is the main positive ion of the cell.
+- id: ecoli-glutamate
+  value: 100
+  unit: mM
+  organism: escherichia-coli
+  condition: strain K-12, glucose minimal medium, low osmolarity; glutamate rises with osmolarity
+  method: measured metabolites and cell water
+  year: 1991
+  source: cayley1991
+  grade: rule of thumb
+  note: Glutamate is the main free negative ion of the cell. At high osmolarity it is at least 70 percent of the free potassium.
+- id: ecoli-macromolecule-concentration
+  low: 300
+  high: 400
+  unit: mg/mL
+  organism: escherichia-coli
+  condition: exponential or stationary growth; protein and RNA together, for each volume of cytoplasm
+  method: cell water and dry mass
+  year: 1991
+  source: zimmerman1991
+  bnid: '106974'
+  grade: estimated
+- id: ecoli-macromolecule-volume-fraction
+  low: 20
+  high: 30
+  unit: '%'
+  organism: escherichia-coli
+  condition: share of the cytoplasm volume that macromolecules fill
+  method: from the concentration and the specific volume of the macromolecules
+  year: 1991
+  source: zimmerman1991
+  bnid: '105814'
+  grade: estimated
+- id: ecoli-water-molecules
+  value: 2.0e+10
+  unit: '1'
+  organism: escherichia-coli
+  condition: a cell of about 1 µm^3, 70 percent water
+  method: from the water mass and the molar mass of water
+  year: 2015
+  source: milo2015
+  grade: estimated
+- id: potato-water
+  value: 79
+  unit: '%'
+  organism: solanum-tuberosum
+  tissue: tuber, flesh and skin
+  condition: raw potato; water as a share of the mass
+  method: drying to a constant mass
+  year: 2019
+  source: usda-fdc-potato
+  grade: measured
 
 # The planet
 

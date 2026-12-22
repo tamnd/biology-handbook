@@ -4,6 +4,30 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.1.4 (2026-12-22)
+
+### Added
+
+- Chapter 5 of Volume C1 Cell Biology, "The skin of the cell", with its figures. It covers the two-ended molecule, the sheet that builds itself, the mosaic of proteins and the fluid membrane.
+
+### Fixed
+
+- The in-text references @sec:lab, @sec:across-scales and @sec:wrong-ideas in chapters 4 and 6 pointed at chapter 3's sections by mistake. They now point at their own chapter's sections.
+
+## v0.1.3 (2026-12-22)
+
+### Added
+
+- Chapter 4 of Volume C1 Cell Biology, "What fills a cell", with its figures. It covers the water, the dry mass, the ions and small molecules, the count of the molecules and the crowded cell.
+- Chapter 6 of Volume C1 Cell Biology, "In and out", with its figures. It covers selective permeability, osmosis, tonicity, channels, carriers and pumps, and the sodium-potassium pump, with a potato lab.
+
+### Changed
+
+- The concept `diffusion` of the School shelf becomes `diffusion-s17` and `active-transport` becomes `active-transport-s17`, so the bare ids stay with Cell Biology, where chapter 6 now defines them.
+- The concept `ion-channel` of the Neuroscience shelf becomes `ion-channel-n4`, so the bare id stays with Cell Biology, where chapter 6 now defines it.
+
+## v0.1.2 (2026-12-22)
+
 ### Added
 
 - The volume C1, Cell Biology, with the English text of its second chapter, "Why cells are small": six sections, a lab with two parts and a data lab, 18 problems with answers. The figures are not drawn yet (#6).
@@ -11,6 +35,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - Concepts with a home in this chapter: mean square displacement, diffusion coefficient, cytoplasmic streaming and microvillus.
 - The shared packages of the simulations in `sims/lib`: `ode`, `walk`, `ssa`, `wf` and `grid`, each with a fixed seed where chance is in the model, and a test against a known result.
 - The simulation `sims/C1/crossing`: how long a molecule needs to cross a cell of each size, against t = L²/(2nD), with diffusion coefficients that have a source.
+- Chapter 3 of Volume C1 Cell Biology, "Two plans of cells", the first written chapter of the handbook. It covers the two cell plans, the three domains and the sizes and genomes of cells, with its own figures. The draft C1 volume now builds to PDF and EPUB in the English edition.
 
 ### Changed
 
@@ -26,7 +51,6 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 - The home of the Hardy-Weinberg theorem moves from G1 to E2 in the Lean plan, two home labs are added for shelf G, and a link in the B3 plan points to G6 and not G5 (#26).
 - `tools/held.txt` now holds only M10, M11 and N14. These three wait for a decision of the author (#26).
->>>>>>> origin/main
 
 ## v0.1.0 (2026-12-22)
 
