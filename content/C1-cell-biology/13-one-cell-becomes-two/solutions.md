@@ -4,7 +4,7 @@ title: Solutions
 
 ## Are you ready?
 
-::: answer chk:ready
+::: answer chk:c1-13-ready
 1. A chromosome is one long molecule of DNA wound around proteins. The DNA carries genes. So a chromosome is made of DNA and protein.
 2. The two strands come apart. Each old strand is the pattern for a new one, so each new helix keeps one old strand and one new.
 3. 92.
@@ -65,7 +65,7 @@ An animal cell has no wall, so a ring of fibres under the membrane can draw it i
 $T = 2/0.05 = \qty{40}{h}$. This root divides more slowly: a lower mitotic index means mitosis is a smaller share of a longer cycle.
 :::
 
-::: answer chk:recall
+::: answer chk:c1-13-recall
 1. Each chromosome carries different genes. Share them out without copying, and each new cell lacks half. So the cell copies the whole set first, then gives one full set to each.
 2. G1, S, G2, M. The DNA is copied in S.
 3. 46 chromosomes and 92 chromatids.

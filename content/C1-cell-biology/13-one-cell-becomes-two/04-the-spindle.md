@@ -12,7 +12,7 @@ The metaphase spindle. Fibres from each pole grip the chromosomes at the centrom
 
 ## Catching the chromosomes
 
-A fibre from a pole cannot aim for a chromosome, any more than a molecule can aim for where it is needed (@sec:wrong-ideas). Instead, each microtubule grows out from its pole in some direction and shrinks back if it meets nothing. It grows, shrinks, and grows again in a new direction, probing the space. When a growing fibre happens to touch the right spot on a chromosome, it is captured and held, and stops shrinking. This search and capture, repeated by thousands of fibres, finds and grips every chromosome within minutes.
+A fibre from a pole cannot aim for a chromosome, any more than a molecule can aim for where it is needed (@sec:one-cell-becomes-two-wrong-ideas). Instead, each microtubule grows out from its pole in some direction and shrinks back if it meets nothing. It grows, shrinks, and grows again in a new direction, probing the space. When a growing fibre happens to touch the right spot on a chromosome, it is captured and held, and stops shrinking. This search and capture, repeated by thousands of fibres, finds and grips every chromosome within minutes.
 
 The right spot is the [[kinetochore>]], a disc of proteins that builds on each centromere. There is one kinetochore on each sister chromatid, facing opposite ways, so that one sister is gripped by fibres from one pole and the other sister by fibres from the other pole. This is the key to sharing the set evenly: because the two sisters are pulled toward opposite poles, when they come apart in anaphase one goes to each end. @fig:attach-pull follows one chromosome from the probing to the pull.
 

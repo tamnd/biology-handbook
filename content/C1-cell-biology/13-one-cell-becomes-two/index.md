@@ -28,7 +28,7 @@ After this chapter you can:
 
 Answer these four questions first. If an answer does not come, read the place named after the question again. The answers are at the start of the solutions.
 
-::: check chk:ready
+::: check chk:c1-13-ready
 1. What is a chromosome, and what is it made of? (Volume S17, Chapter 2.)
 2. DNA is a double helix. When a cell copies it, what happens to the two strands? (Chapter 7 of this volume.)
 3. A human body cell has 46 chromosomes. How many are in two such cells together? (Arithmetic.)
@@ -37,9 +37,9 @@ Answer these four questions first. If an answer does not come, read the place na
 
 ## The map of the chapter
 
-The way through the chapter is in @fig:chapter-map. The lab stands after @sec:two-cells-from-one, but you can start it at any time: onion roots take a few days to grow.
+The way through the chapter is in @fig:c1-13-chapter-map. The lab stands after @sec:two-cells-from-one, but you can start it at any time: onion roots take a few days to grow.
 
-::: figure fig:chapter-map {fig=c1-13-chapter-map width=0.9 alt="A loop with five stops around a circle. The first stop, a full set for each, leads into the loop. On the loop are the cell cycle, the stages of mitosis, the spindle and the checkpoints. The loop closes at two cells from one, which returns to the start. The lab hangs below the loop."}
+::: figure fig:c1-13-chapter-map {fig=c1-13-chapter-map width=0.9 alt="A loop with five stops around a circle. The first stop, a full set for each, leads into the loop. On the loop are the cell cycle, the stages of mitosis, the spindle and the checkpoints. The loop closes at two cells from one, which returns to the start. The lab hangs below the loop."}
 The cell cycle is a loop, and the chapter follows it once around. First comes the reason a full set must go to each cell (@sec:a-full-set-for-each). Then the loop itself (@sec:the-cell-cycle), the splitting of the nucleus (@sec:the-stages-of-mitosis and @sec:the-spindle), the checks that hold it (@sec:the-checkpoints), and the splitting of the cell (@sec:two-cells-from-one).
 :::
 

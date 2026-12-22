@@ -10,8 +10,8 @@ title: Summary
 - A checkpoint is a place where the cell waits until a condition is met. The spindle checkpoint holds the cell in metaphase until every chromosome is gripped from both sides: a single unattached kinetochore delays the whole cell (@ev:one-kinetochore).
 - Cytokinesis splits the cytoplasm across the plane the spindle marked. An animal cell pinches inward with a ring of fibres; a plant cell builds a new wall outward with a plate (@cmp:two-ways-to-split).
 - In a steadily dividing population, the fraction of cells in a phase equals that phase's share of the cycle (@prop:mitotic-index). So a count of cells in mitosis, the mitotic index, gives the length of the cycle. For a plant root it is about \qty{17}{} to \qty{20}{h} [@vanthof1965] (@sec:measure-it-in-a-root-tip).
-- The same two steps, copy and part, run from a bacterium to a whole body, which replaces about \qty{3.3e11}{} cells a day [@sender2021] (@sec:across-scales).
-- Mitosis is not the whole cycle, the chromosomes are copied before it not during it, and the cell waits for a condition and not for a timer (@sec:wrong-ideas).
+- The same two steps, copy and part, run from a bacterium to a whole body, which replaces about \qty{3.3e11}{} cells a day [@sender2021] (@sec:one-cell-becomes-two-across-scales).
+- Mitosis is not the whole cycle, the chromosomes are copied before it not during it, and the cell waits for a condition and not for a timer (@sec:one-cell-becomes-two-wrong-ideas).
 
 @fig:summary-cycle puts the chapter on one loop.
 
@@ -43,7 +43,7 @@ The chapter in one loop. Cover the labels and name each stage, then name what th
 
 Close the book and answer on paper. The last three questions go back to earlier chapters.
 
-::: check chk:recall
+::: check chk:c1-13-recall
 1. Why must a cell copy its chromosomes before it divides, and not simply share them out?
 2. Name the four phases of the cell cycle in order. In which one is the DNA copied?
 3. A human cell has just finished S phase. How many chromosomes and how many chromatids does it hold?
