@@ -10,12 +10,12 @@ title: Summary
 - Integrins anchor a cell to the basement membrane, a mat of collagen IV and laminin only \qty{50}{nm} to \qty{100}{nm} thick [@yurchenco2011]. An integrin grips the matrix outside and ties to the skeleton inside, and the grip also tells the cell that it is in its place (@prin:anchor).
 - A skin that splits between its cells and one that lifts off its mat name two different failed joins: desmosomes in pemphigus (@case:pemphigus), the basement-membrane anchors in a blistering disease (@case:blistering). The plane of the split names the join.
 - A plant holds its cells with a shared wall and a pectin glue, the middle lamella, and it shares small molecules through channels in the wall, the plasmodesmata, up to about \qty{1}{kDa} [@alberts2023]. A gap junction and a plasmodesma do the same job from different parts (@cmp:channels).
-- From one weak bond to a whole body, the plan is the same: many weak holds, a shared load, and anchors to the ground (@sec:across-scales).
-- "Tight" means tight against leaks, not against a pull, and a good glue is made of many weak bonds, not a few strong ones (@sec:wrong-ideas).
+- From one weak bond to a whole body, the plan is the same: many weak holds, a shared load, and anchors to the ground (@sec:holding-on-across-scales).
+- "Tight" means tight against leaks, not against a pull, and a good glue is made of many weak bonds, not a few strong ones (@sec:holding-on-wrong-ideas).
 
-@fig:summary-four-joins puts the chapter on one picture.
+@fig:c1-11-summary-four-joins puts the chapter on one picture.
 
-::: figure fig:summary-four-joins {fig=c1-11-summary-four-joins width=0.95 alt="Two cells of a sheet, drawn large, with all the joins of the chapter in place from top to bottom: the tight junction seal, the adherens belt, the desmosome buttons with keratin, a gap junction pore, and at the base the integrins and hemidesmosome on the basement membrane. Each is labelled with its one job: seal, hold, hold, share, anchor."}
+::: figure fig:c1-11-summary-four-joins {fig=c1-11-summary-four-joins width=0.95 alt="Two cells of a sheet, drawn large, with all the joins of the chapter in place from top to bottom: the tight junction seal, the adherens belt, the desmosome buttons with keratin, a gap junction pore, and at the base the integrins and hemidesmosome on the basement membrane. Each is labelled with its one job: seal, hold, hold, share, anchor."}
 The chapter in one picture. Cover the labels and say, for each join, its name and its one job.
 :::
 
@@ -43,7 +43,7 @@ The chapter in one picture. Cover the labels and say, for each join, its name an
 
 Close the book and answer on paper. The last three questions go back to earlier chapters.
 
-::: check chk:recall
+::: check chk:c1-11-recall
 1. Name the four jobs of an epithelial sheet, and the junction that does each.
 2. Why is the tight junction not what holds the sheet together when it is pulled?
 3. One cadherin bond breaks at about \qty{40}{pN}. Why is it useful that it is so weak?

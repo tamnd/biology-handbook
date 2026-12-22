@@ -6,9 +6,9 @@ Now the holding. When you drag the skin on the back of your hand, the force does
 
 The belt is the **adherens junction**. Its rivet is a protein called a cadherin, here E-cadherin. The outside end of the cadherin of one cell grips the cadherin of the cell opposite. The inside end is tied, through a protein called beta-catenin, to the ring of actin that runs round the top of the cell. So the adherens junctions of all the cells in a sheet join their actin rings into one net. When the sheet must change shape, as it does when it folds into a tube in the growing body, the cells pull on this shared net together.
 
-The buttons are **desmosomes**. Here the rivet is a cadherin of another kind, desmoglein, which grips its partner desmocollin on the cell opposite. On the inside, a desmosome is not tied to actin but to a thick protein plaque, and from the plaque a cable of keratin, the tough fibre that also makes your hair and nails, runs deep into the cell. The desmosomes of a cell tie its keratin cables to those of all its neighbours. @fig:cadherins shows the two joins side by side.
+The buttons are **desmosomes**. Here the rivet is a cadherin of another kind, desmoglein, which grips its partner desmocollin on the cell opposite. On the inside, a desmosome is not tied to actin but to a thick protein plaque, and from the plaque a cable of keratin, the tough fibre that also makes your hair and nails, runs deep into the cell. The desmosomes of a cell tie its keratin cables to those of all its neighbours. @fig:c1-11-cadherins shows the two joins side by side.
 
-::: figure fig:cadherins {fig=c1-11-cadherins width=0.9 alt="Two panels. Left, an adherens junction: rod-shaped cadherins from two cells meet in the gap, and inside each cell a round catenin links the cadherin to a bundle of actin that runs along the top. Right, a desmosome: desmoglein and desmocollin meet in the gap, which has a dense line in the middle, and inside each cell a dense plaque anchors a thick keratin cable that loops away into the cell."}
+::: figure fig:c1-11-cadherins {fig=c1-11-cadherins width=0.9 alt="Two panels. Left, an adherens junction: rod-shaped cadherins from two cells meet in the gap, and inside each cell a round catenin links the cadherin to a bundle of actin that runs along the top. Right, a desmosome: desmoglein and desmocollin meet in the gap, which has a dense line in the middle, and inside each cell a dense plaque anchors a thick keratin cable that loops away into the cell."}
 Left: the adherens junction, with cadherins tied through catenins to the actin belt. Right: the desmosome, with desmoglein and desmocollin tied through a plaque to keratin cables. The gap in the desmosome has a dense line down its middle, where the cadherins of the two cells meet. Not to scale.
 :::
 
@@ -58,10 +58,10 @@ In pemphigus the immune system makes antibodies that bind desmoglein, the rivet 
 
 Pemphigus shows the chapter's lesson from the other side. We learn what the desmosomes are for by watching what happens when they are taken away one by one: the sheet that held together all your life comes apart.
 
-::: check chk:cut-actin
+::: check chk:c1-11-cut-actin
 A drug quietly breaks down the actin ring inside each cell of a sheet, but leaves the keratin cables whole. Which join is weakened, the adherens junction or the desmosome? What might the sheet still manage to do, and what not?
 :::
 
-::: check chk:calcium-bath
+::: check chk:c1-11-calcium-bath
 You put a sheet of skin cells in a dish and wash out the calcium. The cells round up and come apart. Which of the joins in this chapter depend on calcium, and which does your result point to?
 :::

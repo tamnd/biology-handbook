@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.26pt" height="98.38pt" viewBox="0 0 374.26 98.38">
-<!-- figure c1-11-across-scales from figs/C1/c1-11-across-scales.py, function across_scales; fig:across-scales -->
-<metadata id="m3-figure">{"name": "c1-11-across-scales", "source": "figs/C1/c1-11-across-scales.py", "function": "across_scales", "labels": ["fig:across-scales"], "sha256": "493fbc878fee931e8f26692118de2b66b2cb595912d026a0c16d98abf52ac889", "alt": "Five stops on a line of lengths, left to right: two proteins gripping across a gap of about 2 nanometres; a single cell with many such grips round it; a sheet of cells held, sealed and anchored; an organ, the skin, folded over a body; and a whole animal. A short label at each stop names what holds it."}</metadata>
+<!-- figure c1-11-across-scales from figs/C1/c1-11-across-scales.py, function across_scales; fig:c1-11-across-scales -->
+<metadata id="m3-figure">{"name": "c1-11-across-scales", "source": "figs/C1/c1-11-across-scales.py", "function": "across_scales", "labels": ["fig:c1-11-across-scales"], "sha256": "493fbc878fee931e8f26692118de2b66b2cb595912d026a0c16d98abf52ac889", "alt": "Five stops on a line of lengths, left to right: two proteins gripping across a gap of about 2 nanometres; a single cell with many such grips round it; a sheet of cells held, sealed and anchored; an organ, the skin, folded over a body; and a whole animal. A short label at each stop names what holds it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

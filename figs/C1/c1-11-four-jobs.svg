@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.18pt" height="80.38pt" viewBox="0 0 350.18 80.38">
-<!-- figure c1-11-four-jobs from figs/C1/c1-11-four-jobs.py, function four_jobs; fig:four-jobs -->
-<metadata id="m3-figure">{"name": "c1-11-four-jobs", "source": "figs/C1/c1-11-four-jobs.py", "function": "four_jobs", "labels": ["fig:four-jobs"], "sha256": "e4b9bb26f5b26078aab2633641c5ca7901935d66603956e2dcaa63e0ed205d07", "alt": "Four small panels. Hold: two cells pulled apart by arrows, held by a row of rivets between them. Seal: two cells with the top of the gap closed by a zip, and a drop stopped above it. Share: two cells with a short tube joining their insides and a small molecule passing through. Anchor: one cell with a foot on a thin mat. Each panel names its junction."}</metadata>
+<!-- figure c1-11-four-jobs from figs/C1/c1-11-four-jobs.py, function four_jobs; fig:c1-11-four-jobs -->
+<metadata id="m3-figure">{"name": "c1-11-four-jobs", "source": "figs/C1/c1-11-four-jobs.py", "function": "four_jobs", "labels": ["fig:c1-11-four-jobs"], "sha256": "e4b9bb26f5b26078aab2633641c5ca7901935d66603956e2dcaa63e0ed205d07", "alt": "Four small panels. Hold: two cells pulled apart by arrows, held by a row of rivets between them. Seal: two cells with the top of the gap closed by a zip, and a drop stopped above it. Share: two cells with a short tube joining their insides and a small molecule passing through. Anchor: one cell with a foot on a thin mat. Each panel names its junction."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

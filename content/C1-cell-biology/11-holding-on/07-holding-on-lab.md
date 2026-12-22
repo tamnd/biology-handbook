@@ -6,7 +6,7 @@ This chapter is about what holds cells together. The cleanest way to study a glu
 
 Plant cells are glued to each other by the middle lamella, a layer rich in pectin (@sec:the-plant-wall). If the glue is the thing that holds the cells together, then loosening the glue should set the cells free as singles, and firming it should keep them in sheets. Heat loosens pectin. An alkali, such as baking soda, loosens it faster. Calcium bridges the pectin and firms it. So you have three handles on one glue, and a clear thing to measure: the share of cells that float free as singles.
 
-::: figure fig:lab-setup {fig=c1-11-lab-setup width=0.95 alt="Left: an onion with a wedge cut out, and a small block of the soft inner flesh marked. Middle: four cups on a stove-safe tray, labelled water, water with baking soda, water with lemon, and cold, each with a block of flesh. Right: a phone with a clip lens over a slide that holds a smear of loosened cells in a drop of water."}
+::: figure fig:c1-11-lab-setup {fig=c1-11-lab-setup width=0.95 alt="Left: an onion with a wedge cut out, and a small block of the soft inner flesh marked. Middle: four cups on a stove-safe tray, labelled water, water with baking soda, water with lemon, and cold, each with a block of flesh. Right: a phone with a clip lens over a slide that holds a smear of loosened cells in a drop of water."}
 Left: take a block of soft flesh from the same place in each onion. Middle: the four cups, three warmed and one cold control. Right: after warming, a little of the softened flesh is teased into a drop of water and viewed with the clip lens. Not to scale.
 :::
 
@@ -39,22 +39,22 @@ An adult heats the water and handles the hot cups. Do not let the water boil har
 *Next.* Add a fifth cup: hot water with a crushed calcium tablet dissolved in it. Calcium should bridge the pectin and keep the cells in clumps, even in the heat. Does it?
 :::
 
-@fig:lab-cells shows what a single cell and a clump look like, and @fig:lab-result draws a simulated result.
+@fig:c1-11-lab-cells shows what a single cell and a clump look like, and @fig:c1-11-lab-result draws a simulated result.
 
-::: figure fig:lab-cells {fig=c1-11-lab-cells width=0.8 alt="Two fields under the microscope. Left, from the cold cup: cells joined edge to edge in sheets and clumps, few single. Right, from the baking soda cup: mostly single rounded cells floating apart, with a few pairs."}
+::: figure fig:c1-11-lab-cells {fig=c1-11-lab-cells width=0.8 alt="Two fields under the microscope. Left, from the cold cup: cells joined edge to edge in sheets and clumps, few single. Right, from the baking soda cup: mostly single rounded cells floating apart, with a few pairs."}
 What to look for. Left, the cold control: cells still joined in sheets. Right, the baking soda cup: the glue is loosened and most cells float free as singles. The photographs would come from your own slides.
 :::
 
-::: figure fig:lab-result {fig=c1-11-lab-result width=0.75 alt="A bar chart with four bars, share of single cells from 0 to 100 percent, with error bars. Cold about 10 percent, hot water about 45, hot water with lemon about 30, hot water with baking soda about 80."}
+::: figure fig:c1-11-lab-result {fig=c1-11-lab-result width=0.75 alt="A bar chart with four bars, share of single cells from 0 to 100 percent, with error bars. Cold about 10 percent, hot water about 45, hot water with lemon about 30, hot water with baking soda about 80."}
 Simulated result of @lab:cells-come-apart: the mean share of single cells for each treatment, with its standard error over five onions. Baking soda, which attacks the pectin glue most, frees the most cells. Lemon, which is acid, frees fewer than plain hot water. The program gave each onion the same true response.
 :::
 
 How do you write such a result? "In the cold control, 1 cell in 10 was single, so our press by itself frees few cells. Hot water freed about half. Baking soda freed about four in five, far more than the others, with the errors well apart. Lemon freed fewer than plain hot water. This fits the idea that the cells are held by a pectin glue, which heat and alkali loosen and acid does not." Note what you counted: five onions in each group, not 50 cells. The 50 cells of one onion share that onion's history, so they count as one test, not fifty, exactly as in the onion lab of Chapter 2.
 
-::: check chk:press-control
+::: check chk:c1-11-press-control
 Why is the cold cup, teased apart with the same press as the others, a better control than simply not pressing the cold block at all?
 :::
 
-::: check chk:why-five
+::: check chk:c1-11-why-five
 You count 50 cells in each of five onions, 250 in all for one treatment. Why do you divide the standard deviation by $\sqrt{5}$ and not by $\sqrt{250}$?
 :::

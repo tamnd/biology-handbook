@@ -4,6 +4,17 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.1.9 (2026-12-23)
+
+### Added
+
+- Chapter 11 of Volume C1 Cell Biology, "Holding on", with its figures. It covers how a sheet of cells is sealed by tight junctions, held by adherens junctions and desmosomes, joined by gap junctions, anchored to the basement membrane by integrins, and walled in plants.
+
+### Changed
+
+- The labels of chapter 11 take the prefix c1-11, and its lab, across-scales and wrong-ideas section files take the chapter slug. The in-text references move with them.
+- The tight-junction figure block is reconciled with the figure. The figure draws the four numbered steps of the seal mechanism, so the alt text and caption now describe the four panels rather than a side and front view.
+
 ## v0.1.8 (2026-12-23)
 
 ### Added

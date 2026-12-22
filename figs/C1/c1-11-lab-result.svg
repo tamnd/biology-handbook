@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="275.3pt" height="167.36pt" viewBox="0 0 275.3 167.36">
-<!-- figure c1-11-lab-result from figs/C1/c1-11-lab-result.py, function lab_result; fig:lab-result -->
-<metadata id="m3-figure">{"name": "c1-11-lab-result", "source": "figs/C1/c1-11-lab-result.py", "function": "lab_result", "labels": ["fig:lab-result"], "sha256": "6fdab8fa30716dc52176856a717877504be637c894cedc7578242d9bc20eb444", "alt": "A bar chart with four bars, the share of single cells from 0 to 100 percent, each with an error bar. Cold is about 10 percent, hot water about 45, hot water with lemon about 30, and hot water with baking soda about 80, the tallest, marked in the accent."}</metadata>
+<!-- figure c1-11-lab-result from figs/C1/c1-11-lab-result.py, function lab_result; fig:c1-11-lab-result -->
+<metadata id="m3-figure">{"name": "c1-11-lab-result", "source": "figs/C1/c1-11-lab-result.py", "function": "lab_result", "labels": ["fig:c1-11-lab-result"], "sha256": "6fdab8fa30716dc52176856a717877504be637c894cedc7578242d9bc20eb444", "alt": "A bar chart with four bars, the share of single cells from 0 to 100 percent, each with an error bar. Cold is about 10 percent, hot water about 45, hot water with lemon about 30, and hot water with baking soda about 80, the tallest, marked in the accent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

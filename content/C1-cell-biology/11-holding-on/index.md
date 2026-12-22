@@ -2,7 +2,7 @@
 title: Holding on
 ---
 
-::: figure fig:opening-plate {fig=c1-11-opening-plate width=1 alt="A block of skin on the left, drawn from the surface down: flat dead scales on top, then living cells that grow smaller towards the base, then a thin line, then loose tissue with fibres. On the right, one pair of neighbouring cells is drawn large. Four marks join them, one below the other: a zip at the top, then two rows of rivets, then a round pore that bridges the two insides, and at the base a foot that stands on the thin line."}
+::: figure fig:c1-11-opening-plate {fig=c1-11-opening-plate width=1 alt="A block of skin on the left, drawn from the surface down: flat dead scales on top, then living cells that grow smaller towards the base, then a thin line, then loose tissue with fibres. On the right, one pair of neighbouring cells is drawn large. Four marks join them, one below the other: a zip at the top, then two rows of rivets, then a round pore that bridges the two insides, and at the base a foot that stands on the thin line."}
 Your skin is a wall of living cells. On the right, two of them are drawn large. Four kinds of join hold the wall together and keep it working: a zip that seals the top, rivets that stop the cells pulling apart, a pore that lets small molecules pass from one cell to the next, and a foot that anchors the lowest cell to the sheet below. This chapter is about these four joins.
 :::
 
@@ -28,7 +28,7 @@ After this chapter you can:
 
 Answer these four questions first. If an answer does not come, read the place named after the question again. The answers are at the start of the solutions.
 
-::: check chk:ready
+::: check chk:c1-11-ready
 1. What is the membrane of a cell made of, and why does water not run freely through it? (Chapter 5 of this volume.)
 2. A sheet of cells lines your gut. Why must most of its cells be close to a surface or a blood vessel? (Chapter 2 of this volume.)
 3. A protein chain can cross the membrane and show a part on each side. What holds such a protein in the membrane? (Chapter 5 of this volume.)
@@ -37,9 +37,9 @@ Answer these four questions first. If an answer does not come, read the place na
 
 ## The map of the chapter
 
-The way through the chapter is in @fig:chapter-map. The four joins come in the order that they stand in a real cell, from the top of the sheet down to its base. The lab stands at the end, but you can start it today.
+The way through the chapter is in @fig:c1-11-chapter-map. The four joins come in the order that they stand in a real cell, from the top of the sheet down to its base. The lab stands at the end, but you can start it today.
 
-::: figure fig:chapter-map {fig=c1-11-chapter-map width=0.9 alt="A tall epithelial cell on the left with four joins marked down its side. Arrows lead from each join to a box. From the top: the seal leads to Section 2, the rivets and cables to Section 3, the pore between cells to Section 4, and the anchor at the base to Section 5. A separate box at the bottom, the plant wall, is Section 6, and the lab hangs below."}
+::: figure fig:c1-11-chapter-map {fig=c1-11-chapter-map width=0.9 alt="A tall epithelial cell on the left with four joins marked down its side. Arrows lead from each join to a box. From the top: the seal leads to Section 2, the rivets and cables to Section 3, the pore between cells to Section 4, and the anchor at the base to Section 5. A separate box at the bottom, the plant wall, is Section 6, and the lab hangs below."}
 The four joins of an epithelial sheet, each in its place, and the section that treats it. A plant does the same work in another way (@sec:the-plant-wall), and the lab asks what holds a tissue together.
 :::
 

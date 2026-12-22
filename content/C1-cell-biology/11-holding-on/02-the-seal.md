@@ -30,8 +30,8 @@ The seal is built from rows of proteins that run along the line where the two ce
 3. Several strands run side by side, and the strands of the two cells interlock. Between the interlocked strands there is no room left, so the gap is shut.
 4. Inside each cell, ZO-1 and its partners tie the strands to the actin of the cortex. This holds the seal in place and lets the cell open or close it.
 
-::: figure fig:tight-junction {fig=c1-11-tight-junction width=0.85 alt="Top: two cell membranes seen from the side, pressed together at several points where paired proteins interlock, with a drop of tracer stopped above the top point. Bottom: the same join seen from the front, showing long strands that run along the membrane and interlock like the teeth of two zips. Threads inside the cell tie the strands to a line of actin."}
-The number of each panel is the step. Top: the join from the side, with the tracer of @ev:tracer stopped above it. Bottom: the strands seen from the front, interlocking like two zips. Not to scale.
+::: figure fig:c1-11-tight-junction {fig=c1-11-tight-junction width=0.85 alt="Four numbered panels. One: claudin proteins sit in the membrane of each cell, each showing two small loops on the outside. Two: the loops of a claudin in one cell grip the loops of a claudin opposite, and the grips line up into a strand. Three: several strands interlock and the gap is shut, so a drop of tracer is stopped above. Four: inside each cell, ZO-1 ties the strands to the actin of the cortex."}
+The number of each panel is the step. One: claudins sit in each membrane. Two: their loops grip and line up into a strand. Three: the strands interlock and shut the gap, so the tracer of @ev:tracer is stopped above. Four: ZO-1 ties the strands to the actin inside. Not to scale.
 :::
 :::
 
@@ -41,10 +41,10 @@ A tight junction near the top of an epithelial sheet closes the gap between neig
 
 The last sentence matters. Not every tight junction is equally tight. The lining of the bladder, which must hold urine for hours, has a seal that stops almost everything. A part of the kidney that must pass a flood of salt back to the blood has a seal built from claudins that leave a narrow, chosen path for certain ions. So the tight junction is not a plain wall. It is a wall with doors that the cell picks by the claudins it makes.
 
-::: check chk:leak-path
+::: check chk:c1-11-leak-path
 A drug makes the tight junctions of the gut leaky for an hour, so that medicines can be taken by mouth more easily. Name one thing that could now cross the gut wall that should not. Why is this a risk?
 :::
 
-::: check chk:seal-not-hold
+::: check chk:c1-11-seal-not-hold
 The seal wipes out the gap between two cells. A student says: "So the seal must also be what holds the cells together, since it binds them most tightly." Give one reason to doubt this, which you can check in the next section.
 :::

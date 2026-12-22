@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.83pt" height="136.62pt" viewBox="0 0 363.83 136.62">
-<!-- figure c1-11-lab-setup from figs/C1/c1-11-lab-setup.py, function lab_setup; fig:lab-setup -->
-<metadata id="m3-figure">{"name": "c1-11-lab-setup", "source": "figs/C1/c1-11-lab-setup.py", "function": "lab_setup", "labels": ["fig:lab-setup"], "sha256": "0185ab96f5e292775522538d80f227bf3dff1dfbd14e2cc3ae7ffb4b87d294f5", "sidecar": "ca88684546ddd1cd4fd2d53fccf7ff95ceff77be203c1a9c692db873577cc012", "alt": "Three scenes, not to scale. Left, an onion with a wedge cut out and a small block of the soft inner flesh marked. Middle, four cups on a tray, labelled water, water with baking soda, water with lemon, and cold, each holding a block of flesh. Right, a phone with a clip lens over a slide that holds a smear of cells in a drop of water."}</metadata>
+<!-- figure c1-11-lab-setup from figs/C1/c1-11-lab-setup.py, function lab_setup; fig:c1-11-lab-setup -->
+<metadata id="m3-figure">{"name": "c1-11-lab-setup", "source": "figs/C1/c1-11-lab-setup.py", "function": "lab_setup", "labels": ["fig:c1-11-lab-setup"], "sha256": "0185ab96f5e292775522538d80f227bf3dff1dfbd14e2cc3ae7ffb4b87d294f5", "sidecar": "ca88684546ddd1cd4fd2d53fccf7ff95ceff77be203c1a9c692db873577cc012", "alt": "Three scenes, not to scale. Left, an onion with a wedge cut out and a small block of the soft inner flesh marked. Middle, four cups on a tray, labelled water, water with baking soda, water with lemon, and cold, each holding a block of flesh. Right, a phone with a clip lens over a slide that holds a smear of cells in a drop of water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

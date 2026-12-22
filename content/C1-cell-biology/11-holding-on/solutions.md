@@ -4,7 +4,7 @@ title: Solutions
 
 ## Are you ready?
 
-::: answer chk:ready
+::: answer chk:c1-11-ready
 1. The membrane is a double layer of fat-like molecules, the phospholipids, with proteins in it. The oily middle of the layer blocks water and anything that dissolves in water, so these cannot run freely through.
 2. Each cell must live by diffusion for its last short step, and most cells cannot be far from fresh supply. A sheet with a surface on one side and a vessel on the other keeps every cell close to one of them.
 3. The parts of the chain that cross the oily middle are themselves oily, so they sit happily in it. This holds the protein in the membrane.
@@ -13,63 +13,63 @@ title: Solutions
 
 ## Check yourself
 
-::: answer chk:why-order
+::: answer chk:c1-11-why-order
 The seal keeps the gut soup, which is on top, from leaking down between the cells. If the seal sat below the holding joins, the soup could already reach them and the gap below before being stopped. The seal must be the first thing the soup meets, so it stands at the top.
 :::
 
-::: answer chk:not-glue
+::: answer chk:c1-11-not-glue
 They are more like something else. Glue is stiff and cracks when it is bent. A join that lets the skin bend and stretch all day without tearing must give a little and reform, which is what many weak, short bonds do.
 :::
 
-::: answer chk:leak-path
+::: answer chk:c1-11-leak-path
 Bacteria, toxins or large food molecules from the gut could now cross between the cells into the blood, without the cells choosing them. This is a risk because the cell's careful choice of what to let in is bypassed, and harmful things get a free road.
 :::
 
-::: answer chk:seal-not-hold
+::: answer chk:c1-11-seal-not-hold
 The seal is at the top of the cell, a thin line. A pull on the whole sheet would act over the whole height of the cells, not just at that line. It seems unlikely that one thin line bears all the force. The next section shows that it does not.
 :::
 
-::: answer chk:cut-actin
+::: answer chk:c1-11-cut-actin
 The adherens junction is weakened, because it is tied to the actin ring. The desmosome, tied to keratin, still holds. The sheet might still resist a steady pull through its desmosomes, but it could no longer change its shape in a coordinated way, which needs the shared actin belt.
 :::
 
-::: answer chk:calcium-bath
+::: answer chk:c1-11-calcium-bath
 The cadherin joins, the adherens junctions and the desmosomes, need calcium. The result points to one of these, and not to the tight junction or the gap junction, which do not depend on calcium in this way.
 :::
 
-::: answer chk:why-not-protein
+::: answer chk:c1-11-why-not-protein
 No. A gap junction passes molecules only up to about \qty{1}{kDa}, and a useful protein is far larger, tens of kilodaltons. The protein cannot fit through the narrow tunnel.
 :::
 
-::: answer chk:close-the-door
+::: answer chk:c1-11-close-the-door
 An injured cell leaks its calcium and acid, and these can harm a healthy neighbour or spread the damage. By shutting the gap junction under just these conditions, the healthy cell seals itself off and stops the injury passing into it.
 :::
 
-::: answer chk:which-plane
+::: answer chk:c1-11-which-plane
 In the first, the desmosomes have failed (@sec:rivets-and-cables). In the second, the integrin anchors to the basement membrane have failed (@sec:anchored-to-the-ground). The plane of the split names the failed join.
 :::
 
-::: answer chk:matrix-maker
+::: answer chk:c1-11-matrix-maker
 At first the new cells would have the old mat to anchor to, so they could hold on. This tells us that the mat can outlast the cells that made it, and that a sheet is built on a floor it lays down and then stands on.
 :::
 
-::: answer chk:same-job
+::: answer chk:c1-11-same-job
 It is convergence, or analogy: two things come to resemble each other because they do the same work, not because they share an ancestor.
 :::
 
-::: answer chk:soft-fruit
+::: answer chk:c1-11-soft-fruit
 The pectin glue between its cells has most likely been loosened, so the cells hold together less and the fruit turns soft. The lab of this chapter, warming blocks of tissue and counting single cells, could test whether loosening the glue frees the cells.
 :::
 
-::: answer chk:press-control
+::: answer chk:c1-11-press-control
 The press itself frees some cells by force. A cold block with no press would not show this, so you could mistake force-freed cells for glue-freed ones. A cold block given the same press shows how many cells the press by itself frees, which you then allow for in the warm cups.
 :::
 
-::: answer chk:why-five
+::: answer chk:c1-11-why-five
 The five onions are the five separate tests. The 50 cells of one onion all share that onion's history, its age, its layer and its handling, so they are not 50 independent results. The spread that matters is the spread from onion to onion, so you divide by $\sqrt{5}$.
 :::
 
-::: answer chk:recall
+::: answer chk:c1-11-recall
 1. Hold, seal, share, anchor: adherens junctions and desmosomes hold; the tight junction seals; gap junctions share; integrins anchor. 2. Because the holding is done by the adherens junctions and desmosomes; "tight" means tight against leaks. 3. Weak bonds share a load and let go one at a time, so the sheet bends and does not tear. 4. The \qty{300}{Da} dye spreads; the \qty{50}{kDa} protein does not, because the limit is about \qty{1}{kDa}. 5. Outside, a matrix protein such as laminin; inside, the skeleton, actin or keratin. 6. The integrin anchors to the basement membrane. 7. Through plasmodesmata, channels in the shared wall. 8. Convergence, or analogy. 9. So each cell is close to supply for its last diffusion step. 10. The oily parts of the chain sit in the oily middle of the membrane.
 :::
 

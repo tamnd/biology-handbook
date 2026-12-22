@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="125.37pt" height="252.53pt" viewBox="0 0 125.37 252.53">
-<!-- figure c1-11-junctional-complex from figs/C1/c1-11-junctional-complex.py, function junctional_complex; fig:junctional-complex -->
-<metadata id="m3-figure">{"name": "c1-11-junctional-complex", "source": "figs/C1/c1-11-junctional-complex.py", "function": "junctional_complex", "labels": ["fig:junctional-complex"], "sha256": "5f8add2966c768aa70092a26d744dbb9683089c9b689f3381be42fe18e734077", "alt": "Two neighbouring cells touching along a vertical line, drawn so that one unit is one nanometre. From the top down: a seal where the membranes meet with no gap; a belt of cadherins across a gap of 20 nanometres; button-like desmosomes across a gap of 24 nanometres, with cables running into each cell; lower down a gap-junction pore; and at the base, feet on a thin mat. Short double arrows mark the gaps as 0, 20 and 24 nanometres."}</metadata>
+<!-- figure c1-11-junctional-complex from figs/C1/c1-11-junctional-complex.py, function junctional_complex; fig:c1-11-junctional-complex -->
+<metadata id="m3-figure">{"name": "c1-11-junctional-complex", "source": "figs/C1/c1-11-junctional-complex.py", "function": "junctional_complex", "labels": ["fig:c1-11-junctional-complex"], "sha256": "5f8add2966c768aa70092a26d744dbb9683089c9b689f3381be42fe18e734077", "alt": "Two neighbouring cells touching along a vertical line, drawn so that one unit is one nanometre. From the top down: a seal where the membranes meet with no gap; a belt of cadherins across a gap of 20 nanometres; button-like desmosomes across a gap of 24 nanometres, with cables running into each cell; lower down a gap-junction pore; and at the base, feet on a thin mat. Short double arrows mark the gaps as 0, 20 and 24 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

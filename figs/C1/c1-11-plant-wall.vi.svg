@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.81pt" height="209.85pt" viewBox="0 0 303.81 209.85">
-<!-- figure c1-11-plant-wall from figs/C1/c1-11-plant-wall.py, function plant_wall; fig:plant-wall -->
-<metadata id="m3-figure">{"name": "c1-11-plant-wall", "source": "figs/C1/c1-11-plant-wall.py", "function": "plant_wall", "labels": ["fig:plant-wall"], "sha256": "a708763fad4b87fcbdec17aa057eb364399754a67c58acb4edb9d9299b2c1070", "sidecar": "2e346183444ad7eec44a0b1cf05cc660448ba5347b8ae3d48b3f683a9993ad6d", "alt": "Two plant cells side by side, each with a thick wall. Between the two walls is a thin shared layer, the middle lamella, marked as the glue. Several narrow channels cross both walls and join the insides. One channel is drawn large below: the plasma membrane runs through it unbroken, with a thin tube of endoplasmic reticulum down its centre and a narrow sleeve around it."}</metadata>
+<!-- figure c1-11-plant-wall from figs/C1/c1-11-plant-wall.py, function plant_wall; fig:c1-11-plant-wall -->
+<metadata id="m3-figure">{"name": "c1-11-plant-wall", "source": "figs/C1/c1-11-plant-wall.py", "function": "plant_wall", "labels": ["fig:c1-11-plant-wall"], "sha256": "a708763fad4b87fcbdec17aa057eb364399754a67c58acb4edb9d9299b2c1070", "sidecar": "2e346183444ad7eec44a0b1cf05cc660448ba5347b8ae3d48b3f683a9993ad6d", "alt": "Two plant cells side by side, each with a thick wall. Between the two walls is a thin shared layer, the middle lamella, marked as the glue. Several narrow channels cross both walls and join the insides. One channel is drawn large below: the plasma membrane runs through it unbroken, with a thin tube of endoplasmic reticulum down its centre and a narrow sleeve around it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

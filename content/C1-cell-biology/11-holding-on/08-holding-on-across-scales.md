@@ -2,9 +2,9 @@
 title: Across scales
 ---
 
-Take one idea, "hold with many weak bonds and share the load", and walk with it from a single protein to a whole animal. @fig:across-scales shows the stops.
+Take one idea, "hold with many weak bonds and share the load", and walk with it from a single protein to a whole animal. @fig:c1-11-across-scales shows the stops.
 
-::: figure fig:across-scales {fig=c1-11-across-scales width=1 alt="Five stops on a line of lengths, from left to right: two proteins gripping across a nanometre gap, a single cell with many such grips round it, a sheet of cells held and sealed and anchored, an organ such as skin folded over a body, and a whole animal. At each stop a short label names what holds it together."}
+::: figure fig:c1-11-across-scales {fig=c1-11-across-scales width=1 alt="Five stops on a line of lengths, from left to right: two proteins gripping across a nanometre gap, a single cell with many such grips round it, a sheet of cells held and sealed and anchored, an organ such as skin folded over a body, and a whole animal. At each stop a short label names what holds it together."}
 From one bond to one body. The grip of two proteins is weak and brief. A cell makes thousands of them. A sheet links all its cells and anchors them to a mat. An organ is many sheets, and the body is held in its shape by the same few tricks. Not to scale.
 :::
 

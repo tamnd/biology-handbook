@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.88pt" height="136.51pt" viewBox="0 0 310.88 136.51">
-<!-- figure c1-11-tight-junction from figs/C1/c1-11-tight-junction.py, function tight_junction; fig:tight-junction -->
-<metadata id="m3-figure">{"name": "c1-11-tight-junction", "source": "figs/C1/c1-11-tight-junction.py", "function": "tight_junction", "labels": ["fig:tight-junction"], "sha256": "ce8a91cf07bf2fb762063f43108cb78acc4f2af4420e65982b354207c73e5ac2", "alt": "Four numbered panels. One: claudin proteins sit in the membrane of each cell, each showing two small loops on the outside. Two: the loops of a claudin in one cell grip the loops of a claudin opposite, and the grips line up into a strand. Three: several strands interlock and the gap is shut, so a drop of tracer is stopped above. Four: inside each cell, ZO-1 ties the strands to the actin of the cortex."}</metadata>
+<!-- figure c1-11-tight-junction from figs/C1/c1-11-tight-junction.py, function tight_junction; fig:c1-11-tight-junction -->
+<metadata id="m3-figure">{"name": "c1-11-tight-junction", "source": "figs/C1/c1-11-tight-junction.py", "function": "tight_junction", "labels": ["fig:c1-11-tight-junction"], "sha256": "ce8a91cf07bf2fb762063f43108cb78acc4f2af4420e65982b354207c73e5ac2", "alt": "Four numbered panels. One: claudin proteins sit in the membrane of each cell, each showing two small loops on the outside. Two: the loops of a claudin in one cell grip the loops of a claudin opposite, and the grips line up into a strand. Three: several strands interlock and the gap is shut, so a drop of tracer is stopped above. Four: inside each cell, ZO-1 ties the strands to the actin of the cortex."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

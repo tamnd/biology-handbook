@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.38pt" height="166.21pt" viewBox="0 0 331.38 166.21">
-<!-- figure c1-11-cadherins from figs/C1/c1-11-cadherins.py, function cadherins; fig:cadherins -->
-<metadata id="m3-figure">{"name": "c1-11-cadherins", "source": "figs/C1/c1-11-cadherins.py", "function": "cadherins", "labels": ["fig:cadherins"], "sha256": "87e44a8cc24ca50ee5c2b5ca44655f130d0d542b989d095a135862389987125f", "alt": "Two panels. Left, an adherens junction: rod-shaped cadherins from two cells meet in a 20 nanometre gap, and inside each cell a round catenin links the cadherin to a bundle of actin along the top. Right, a desmosome: desmoglein and desmocollin meet in a 24 nanometre gap with a dense line down its middle, and inside each cell a dense plaque anchors a thick keratin cable that loops into the cell."}</metadata>
+<!-- figure c1-11-cadherins from figs/C1/c1-11-cadherins.py, function cadherins; fig:c1-11-cadherins -->
+<metadata id="m3-figure">{"name": "c1-11-cadherins", "source": "figs/C1/c1-11-cadherins.py", "function": "cadherins", "labels": ["fig:c1-11-cadherins"], "sha256": "87e44a8cc24ca50ee5c2b5ca44655f130d0d542b989d095a135862389987125f", "alt": "Two panels. Left, an adherens junction: rod-shaped cadherins from two cells meet in a 20 nanometre gap, and inside each cell a round catenin links the cadherin to a bundle of actin along the top. Right, a desmosome: desmoglein and desmocollin meet in a 24 nanometre gap with a dense line down its middle, and inside each cell a dense plaque anchors a thick keratin cable that loops into the cell."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

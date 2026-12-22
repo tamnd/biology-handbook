@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="223.05pt" height="201.81pt" viewBox="0 0 223.05 201.81">
-<!-- figure c1-11-gut-sheet from figs/C1/c1-11-gut-sheet.py, function gut_sheet; fig:gut-sheet -->
-<metadata id="m3-figure">{"name": "c1-11-gut-sheet", "source": "figs/C1/c1-11-gut-sheet.py", "function": "gut_sheet", "labels": ["fig:gut-sheet"], "sha256": "4607bc46481f071a841855675e47b8a15d7695bc645bbc9474c28714bbe92c9c", "sidecar": "5adc9c710e942496a1904699c4013cc3be78ae2d70df0c968241c6174cbe3a11", "alt": "A single row of tall cells standing on a thin line. Above them a space marked food, with small dots for bacteria. Below the line, loose tissue with a blood vessel. One arrow crosses straight through a cell from top to bottom and is ticked. A second arrow tries to pass between two cells and is stopped by a bar near the top. A third arrow runs from the tissue up to the base of a cell."}</metadata>
+<!-- figure c1-11-gut-sheet from figs/C1/c1-11-gut-sheet.py, function gut_sheet; fig:c1-11-gut-sheet -->
+<metadata id="m3-figure">{"name": "c1-11-gut-sheet", "source": "figs/C1/c1-11-gut-sheet.py", "function": "gut_sheet", "labels": ["fig:c1-11-gut-sheet"], "sha256": "4607bc46481f071a841855675e47b8a15d7695bc645bbc9474c28714bbe92c9c", "sidecar": "5adc9c710e942496a1904699c4013cc3be78ae2d70df0c968241c6174cbe3a11", "alt": "A single row of tall cells standing on a thin line. Above them a space marked food, with small dots for bacteria. Below the line, loose tissue with a blood vessel. One arrow crosses straight through a cell from top to bottom and is ticked. A second arrow tries to pass between two cells and is stopped by a bar near the top. A third arrow runs from the tissue up to the base of a cell."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

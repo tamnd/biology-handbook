@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="195.63pt" height="244.86pt" viewBox="0 0 195.63 244.86">
-<!-- figure c1-11-summary-four-joins from figs/C1/c1-11-summary-four-joins.py, function summary_four_joins; fig:summary-four-joins -->
-<metadata id="m3-figure">{"name": "c1-11-summary-four-joins", "source": "figs/C1/c1-11-summary-four-joins.py", "function": "summary_four_joins", "labels": ["fig:summary-four-joins"], "sha256": "3a6d85748df004904897c00c4b0d6995694caadd226f91a7271d19bac4564d9f", "alt": "Two cells of a sheet drawn large, with all the joins of the chapter in their places from the top down: a tight-junction seal, an adherens belt, desmosome buttons with keratin, a gap-junction pore, and at the base the integrins and a hemidesmosome on the basement membrane. Each is marked with its one job: seal, hold, hold, share, anchor."}</metadata>
+<!-- figure c1-11-summary-four-joins from figs/C1/c1-11-summary-four-joins.py, function summary_four_joins; fig:c1-11-summary-four-joins -->
+<metadata id="m3-figure">{"name": "c1-11-summary-four-joins", "source": "figs/C1/c1-11-summary-four-joins.py", "function": "summary_four_joins", "labels": ["fig:c1-11-summary-four-joins"], "sha256": "3a6d85748df004904897c00c4b0d6995694caadd226f91a7271d19bac4564d9f", "alt": "Two cells of a sheet drawn large, with all the joins of the chapter in their places from the top down: a tight-junction seal, an adherens belt, desmosome buttons with keratin, a gap-junction pore, and at the base the integrins and a hemidesmosome on the basement membrane. Each is marked with its one job: seal, hold, hold, share, anchor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

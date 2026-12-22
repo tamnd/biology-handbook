@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.6pt" height="69.9pt" viewBox="0 0 292.6 69.9">
-<!-- figure c1-11-anchor from figs/C1/c1-11-anchor.py, function anchor; fig:anchor -->
-<metadata id="m3-figure">{"name": "c1-11-anchor", "source": "figs/C1/c1-11-anchor.py", "function": "anchor", "labels": ["fig:anchor"], "sha256": "8ad828db15f391ebe61833adce8f16713310286406b4fec08a53ba7ed20985a6", "alt": "Four numbered panels. One: a single integrin in the membrane reaches down and grips a strand of the laminin and collagen net of the basement membrane. Two: many integrins gather at one spot and grip the mat together, so the pull is shared. Three: inside the cell, the integrins tie through a plaque to the skeleton, to actin at a focal adhesion and to keratin at a hemidesmosome. Four: the whole chain runs unbroken from the skeleton, through the membrane, into the mat, so the cell is held down."}</metadata>
+<!-- figure c1-11-anchor from figs/C1/c1-11-anchor.py, function anchor; fig:c1-11-anchor -->
+<metadata id="m3-figure">{"name": "c1-11-anchor", "source": "figs/C1/c1-11-anchor.py", "function": "anchor", "labels": ["fig:c1-11-anchor"], "sha256": "8ad828db15f391ebe61833adce8f16713310286406b4fec08a53ba7ed20985a6", "alt": "Four numbered panels. One: a single integrin in the membrane reaches down and grips a strand of the laminin and collagen net of the basement membrane. Two: many integrins gather at one spot and grip the mat together, so the pull is shared. Three: inside the cell, the integrins tie through a plaque to the skeleton, to actin at a focal adhesion and to keratin at a hemidesmosome. Four: the whole chain runs unbroken from the skeleton, through the membrane, into the mat, so the cell is held down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

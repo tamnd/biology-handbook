@@ -4,9 +4,9 @@ title: Doors between cells
 
 The joins so far hold the sheet together and seal it. None of them lets one cell speak to the next. Yet a sheet of cells often needs to act as one. The muscle cells of the heart must contract in step, or the heart only quivers. The cells of a growing tissue must agree on when to divide. For fast, simple sharing like this, a cell can open a direct door to its neighbour, a **gap junction**: a pair of pores, one in each cell, that line up to make a tunnel from the inside of one cell straight into the inside of the next.
 
-The pore is built from a protein called connexin. Six connexins stand in a ring in the membrane and make a pore called a connexon. A connexon in one cell docks onto a connexon in the cell opposite, and the two make one tunnel that bridges the gap between the cells. The connexin of the heart is connexin-43. @fig:gap-junction shows a connexon and the tunnel.
+The pore is built from a protein called connexin. Six connexins stand in a ring in the membrane and make a pore called a connexon. A connexon in one cell docks onto a connexon in the cell opposite, and the two make one tunnel that bridges the gap between the cells. The connexin of the heart is connexin-43. @fig:c1-11-gap-junction shows a connexon and the tunnel.
 
-::: figure fig:gap-junction {fig=c1-11-gap-junction width=0.85 alt="Left: six connexin proteins seen from above, arranged in a ring around a central pore. Right: the same seen from the side, two rings facing each other across a small gap, their pores lined up into one tunnel that runs from the inside of the upper cell to the inside of the lower cell. A small molecule passes through; a large folded protein is too wide and stays. A ruler marks the narrowest part of the tunnel as 1.4 nanometres."}
+::: figure fig:c1-11-gap-junction {fig=c1-11-gap-junction width=0.85 alt="Left: six connexin proteins seen from above, arranged in a ring around a central pore. Right: the same seen from the side, two rings facing each other across a small gap, their pores lined up into one tunnel that runs from the inside of the upper cell to the inside of the lower cell. A small molecule passes through; a large folded protein is too wide and stays. A ruler marks the narrowest part of the tunnel as 1.4 nanometres."}
 Left: six connexins make a ring, the connexon, with a pore down the middle. Right: two connexons dock across the gap to make one tunnel between the cells. The tunnel narrows to about \qty{1.4}{nm} [@maeda2009], wide enough for ions and small molecules but not for a protein. Not to scale apart from the ruler.
 :::
 
@@ -40,10 +40,10 @@ A gap junction is a tunnel that joins the inside of one cell to the inside of th
 A single heart muscle cell, told to contract, would twitch on its own. The heart works only because the cells fire together. Gap junctions made of connexin-43 join the heart cells end to end. The electric signal to contract is a flow of ions, and ions are small, so the signal runs straight from cell to cell through the gap junctions, faster than any outside messenger could carry it. The whole wall of the heart contracts almost at once. When these junctions are damaged, as they can be after a heart attack, the signal takes crooked paths, and the beat can break into a dangerous flutter.
 :::
 
-::: check chk:why-not-protein
+::: check chk:c1-11-why-not-protein
 A cell makes a useful protein and its neighbour lacks it. Can the first cell share the protein through a gap junction? Say why or why not, using a number from this section.
 :::
 
-::: check chk:close-the-door
+::: check chk:c1-11-close-the-door
 A cell is injured and its inside fills with calcium and turns acid. Gap junctions close under these conditions. Why is it useful for a healthy cell to shut the door to an injured neighbour?
 :::
