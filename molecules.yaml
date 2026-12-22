@@ -1,0 +1,694 @@
+# The molecules of Biology 3.0 (docs/plan/44-numbers-and-data.md): genes, proteins and small molecules.
+# bhb reads this file from version 0.2.0: a gene or a protein in the text must have an entry here.
+#
+# Fields of an entry:
+#   id          the name of the entry, in small letters with hyphens
+#   kind        small molecule or protein
+#   name        the name in each language (en, vi); a symbol is the same in both languages
+#   symbol      optional: the short name that the text may use after the first use, as ATP
+#   gene        of a protein: the symbol of its gene, in the style of the species: INS in people, Ins2 in mice, lacI in bacteria.
+#               The text prints a gene symbol in italics and the name of the protein upright.
+#   organism    of a protein: the entry of organisms.yaml whose protein this is
+#   length      of a protein: the number of amino acids of the UniProt entry, before the cell cuts the chain
+#   formula     of a small molecule: the formula of the neutral molecule in PubChem
+#   molar_mass  of a small molecule: in g/mol, from PubChem
+#   pubchem     the number of the compound (CID) in PubChem
+#   uniprot     the accession of the reviewed entry in UniProt
+#   hgnc        of a human gene: its number at the HGNC
+#   hint        a plain phrase for the first use in a chapter
+#   note        optional: a fact for the writer
+#
+# Checks on 2026-12-22: each pubchem number was compared with its title and formula in PubChem, each uniprot accession with
+# its protein, gene and organism in UniProt, and each hgnc number with its symbol at the HGNC (and with the link of UniProt).
+# A formula is of the neutral molecule. In a cell many of these molecules are ions, as pyruvate and ATP with four negative charges.
+#
+# The entries of each kind are in the order of their ids. To add one, keep the order and check the numbers.
+
+# Small molecules
+
+- id: adenine
+  kind: small molecule
+  name:
+    en: adenine
+    vi: adenine
+  formula: C5H5N5
+  molar_mass: 135.13
+  pubchem: 190
+  hint: the base A of DNA and RNA, which pairs with T or U
+- id: adp
+  kind: small molecule
+  name:
+    en: adenosine diphosphate
+    vi: ADP
+  symbol: ADP
+  formula: C10H15N5O10P2
+  molar_mass: 427.20
+  pubchem: 6022
+  hint: ATP after it has given one phosphate
+- id: alanine
+  kind: small molecule
+  name:
+    en: L-alanine
+    vi: alanine
+  formula: C3H7NO2
+  molar_mass: 89.09
+  pubchem: 5950
+  hint: an amino acid with a small side chain, one methyl group
+- id: ascorbic-acid
+  kind: small molecule
+  name:
+    en: ascorbic acid, vitamin C
+    vi: ascorbic acid, vitamin C
+  formula: C6H8O6
+  molar_mass: 176.12
+  pubchem: 54670067
+  hint: a vitamin that people must eat; without it they get scurvy
+- id: atp
+  kind: small molecule
+  name:
+    en: adenosine triphosphate
+    vi: ATP
+  symbol: ATP
+  formula: C10H16N5O13P3
+  molar_mass: 507.18
+  pubchem: 5957
+  hint: the molecule that carries energy from one reaction to another in all cells
+- id: caffeine
+  kind: small molecule
+  name:
+    en: caffeine
+    vi: caffeine
+  formula: C8H10N4O2
+  molar_mass: 194.19
+  pubchem: 2519
+  hint: the stimulant of coffee and tea
+- id: carbon-dioxide
+  kind: small molecule
+  name:
+    en: carbon dioxide
+    vi: carbon dioxide
+  formula: CO2
+  molar_mass: 44.009
+  pubchem: 280
+  hint: the gas that plants take in and that respiration gives out
+- id: chlorophyll-a
+  kind: small molecule
+  name:
+    en: chlorophyll a
+    vi: chlorophyll a
+  formula: C55H72MgN4O5
+  molar_mass: 893.5
+  pubchem: 12085802
+  hint: the green pigment that takes in light in photosynthesis
+- id: cholesterol
+  kind: small molecule
+  name:
+    en: cholesterol
+    vi: cholesterol
+  formula: C27H46O
+  molar_mass: 386.7
+  pubchem: 5997
+  hint: a stiff lipid of the membranes of animal cells
+- id: cysteine
+  kind: small molecule
+  name:
+    en: L-cysteine
+    vi: cysteine
+  formula: C3H7NO2S
+  molar_mass: 121.16
+  pubchem: 5862
+  hint: an amino acid with sulphur; two of them can join two parts of a protein
+- id: cytosine
+  kind: small molecule
+  name:
+    en: cytosine
+    vi: cytosine
+  formula: C4H5N3O
+  molar_mass: 111.10
+  pubchem: 597
+  hint: the base C of DNA and RNA, which pairs with G
+- id: ethanol
+  kind: small molecule
+  name:
+    en: ethanol
+    vi: ethanol
+  formula: C2H6O
+  molar_mass: 46.07
+  pubchem: 702
+  hint: the alcohol of beer and wine, made by yeast from sugar
+- id: fructose
+  kind: small molecule
+  name:
+    en: D-fructose
+    vi: fructose
+  formula: C6H12O6
+  molar_mass: 180.16
+  pubchem: 2723872
+  hint: the sugar of fruit and of honey
+- id: glucose
+  kind: small molecule
+  name:
+    en: D-glucose
+    vi: glucose
+  formula: C6H12O6
+  molar_mass: 180.16
+  pubchem: 5793
+  hint: a sugar of six carbons, the first fuel of most cells
+- id: glutamic-acid
+  kind: small molecule
+  name:
+    en: L-glutamic acid
+    vi: glutamic acid
+  formula: C5H9NO4
+  molar_mass: 147.13
+  pubchem: 33032
+  hint: an amino acid with a negative charge in the cell
+- id: glycine
+  kind: small molecule
+  name:
+    en: glycine
+    vi: glycine
+  formula: C2H5NO2
+  molar_mass: 75.07
+  pubchem: 750
+  hint: the smallest amino acid; its side chain is one hydrogen
+- id: guanine
+  kind: small molecule
+  name:
+    en: guanine
+    vi: guanine
+  formula: C5H5N5O
+  molar_mass: 151.13
+  pubchem: 135398634
+  hint: the base G of DNA and RNA, which pairs with C
+- id: lactic-acid
+  kind: small molecule
+  name:
+    en: L-lactic acid
+    vi: lactic acid
+  formula: C3H6O3
+  molar_mass: 90.08
+  pubchem: 107689
+  hint: the acid that makes pickles and yoghurt sour; muscle makes it too
+- id: lactose
+  kind: small molecule
+  name:
+    en: lactose
+    vi: lactose
+  formula: C12H22O11
+  molar_mass: 342.30
+  pubchem: 440995
+  hint: 'the sugar of milk: one galactose joined to one glucose'
+- id: lysine
+  kind: small molecule
+  name:
+    en: L-lysine
+    vi: lysine
+  formula: C6H14N2O2
+  molar_mass: 146.19
+  pubchem: 5962
+  hint: an amino acid with a positive charge in the cell; people must eat it
+- id: nadh
+  kind: small molecule
+  name:
+    en: NADH
+    vi: NADH
+  symbol: NADH
+  formula: C21H29N7O14P2
+  molar_mass: 665.4
+  pubchem: 439153
+  hint: a carrier of electrons from food to the respiratory chain
+- id: oleic-acid
+  kind: small molecule
+  name:
+    en: oleic acid
+    vi: oleic acid
+  formula: C18H34O2
+  molar_mass: 282.5
+  pubchem: 445639
+  hint: a fatty acid of 18 carbons with one double bond, the main one of olive oil
+- id: oxygen
+  kind: small molecule
+  name:
+    en: oxygen
+    vi: oxygen
+  formula: O2
+  molar_mass: 31.999
+  pubchem: 977
+  hint: the gas that takes the electrons at the end of respiration
+- id: palmitic-acid
+  kind: small molecule
+  name:
+    en: palmitic acid
+    vi: palmitic acid
+  formula: C16H32O2
+  molar_mass: 256.42
+  pubchem: 985
+  hint: a fatty acid of 16 carbons with no double bond
+- id: penicillin-g
+  kind: small molecule
+  name:
+    en: benzylpenicillin, penicillin G
+    vi: benzylpenicillin, penicillin G
+  formula: C16H18N2O4S
+  molar_mass: 334.4
+  pubchem: 5904
+  hint: the first penicillin in medicine; it stops the making of the bacterial cell wall
+- id: phenylalanine
+  kind: small molecule
+  name:
+    en: L-phenylalanine
+    vi: phenylalanine
+  formula: C9H11NO2
+  molar_mass: 165.19
+  pubchem: 6140
+  hint: an amino acid with a ring; people with phenylketonuria must eat little of it
+- id: popc
+  kind: small molecule
+  name:
+    en: POPC, a phosphatidylcholine
+    vi: POPC, một phosphatidylcholine
+  formula: C42H82NO8P
+  molar_mass: 760.1
+  pubchem: 5497103
+  hint: a common lipid of membranes, much used in models of a membrane
+- id: pyruvic-acid
+  kind: small molecule
+  name:
+    en: pyruvic acid
+    vi: pyruvic acid
+  formula: C3H4O3
+  molar_mass: 88.06
+  pubchem: 1060
+  hint: the molecule of three carbons at the end of glycolysis; in a cell it is the ion pyruvate
+- id: retinol
+  kind: small molecule
+  name:
+    en: retinol, vitamin A
+    vi: retinol, vitamin A
+  formula: C20H30O
+  molar_mass: 286.5
+  pubchem: 445354
+  hint: a vitamin that the eye needs to see in dim light
+- id: serine
+  kind: small molecule
+  name:
+    en: L-serine
+    vi: serine
+  formula: C3H7NO3
+  molar_mass: 105.09
+  pubchem: 5951
+  hint: an amino acid with a hydroxyl group, where kinases often put a phosphate
+- id: sucrose
+  kind: small molecule
+  name:
+    en: sucrose
+    vi: sucrose
+  formula: C12H22O11
+  molar_mass: 342.30
+  pubchem: 5988
+  hint: 'table sugar: one glucose joined to one fructose'
+- id: thymine
+  kind: small molecule
+  name:
+    en: thymine
+    vi: thymine
+  formula: C5H6N2O2
+  molar_mass: 126.11
+  pubchem: 1135
+  hint: the base T of DNA, which pairs with A
+- id: tryptophan
+  kind: small molecule
+  name:
+    en: L-tryptophan
+    vi: tryptophan
+  formula: C11H12N2O2
+  molar_mass: 204.22
+  pubchem: 6305
+  hint: an amino acid with a double ring; people must eat it
+- id: uracil
+  kind: small molecule
+  name:
+    en: uracil
+    vi: uracil
+  formula: C4H4N2O2
+  molar_mass: 112.09
+  pubchem: 1174
+  hint: the base U of RNA, which pairs with A
+- id: urea
+  kind: small molecule
+  name:
+    en: urea
+    vi: urea
+  formula: CH4N2O
+  molar_mass: 60.056
+  pubchem: 1176
+  hint: the small molecule in which the body puts away spare nitrogen
+- id: valine
+  kind: small molecule
+  name:
+    en: L-valine
+    vi: valine
+  formula: C5H11NO2
+  molar_mass: 117.15
+  pubchem: 6287
+  hint: an amino acid with an oily side chain; people must eat it
+- id: water
+  kind: small molecule
+  name:
+    en: water
+    vi: nước
+  formula: H2O
+  molar_mass: 18.015
+  pubchem: 962
+  hint: the liquid of every cell; one side of the molecule is slightly positive and one is slightly negative
+
+# Proteins and their genes
+
+- id: actin-beta
+  kind: protein
+  name:
+    en: actin, cytoplasmic 1
+    vi: actin beta
+  gene: ACTB
+  organism: homo-sapiens
+  length: 375
+  uniprot: P60709
+  hgnc: HGNC:132
+  hint: the protein of the thin filaments that give a cell its shape and its movement
+- id: albumin
+  kind: protein
+  name:
+    en: serum albumin
+    vi: albumin huyết thanh
+  gene: ALB
+  organism: homo-sapiens
+  length: 609
+  uniprot: P02768
+  hgnc: HGNC:399
+  hint: the most common protein of blood plasma
+- id: amylase
+  kind: protein
+  name:
+    en: alpha-amylase 1A of saliva
+    vi: amylase nước bọt
+  gene: AMY1A
+  organism: homo-sapiens
+  length: 511
+  uniprot: P0DUB6
+  hgnc: HGNC:474
+  hint: the enzyme of saliva that cuts starch
+- id: aquaporin-1
+  kind: protein
+  name:
+    en: aquaporin-1
+    vi: aquaporin-1
+  gene: AQP1
+  organism: homo-sapiens
+  length: 269
+  uniprot: P29972
+  hgnc: HGNC:633
+  hint: a channel that lets water through a membrane
+- id: beta-galactosidase
+  kind: protein
+  name:
+    en: beta-galactosidase
+    vi: beta-galactosidase
+  gene: lacZ
+  organism: escherichia-coli
+  length: 1024
+  uniprot: P00722
+  hint: the enzyme of bacteria that cuts lactose
+- id: cdk1
+  kind: protein
+  name:
+    en: cyclin-dependent kinase 1
+    vi: CDK1
+  gene: CDK1
+  organism: homo-sapiens
+  length: 297
+  uniprot: P06493
+  hgnc: HGNC:1722
+  hint: the kinase that drives a cell into mitosis when a cyclin is bound to it
+- id: cftr
+  kind: protein
+  name:
+    en: cystic fibrosis transmembrane conductance regulator
+    vi: CFTR
+  gene: CFTR
+  organism: homo-sapiens
+  length: 1480
+  uniprot: P13569
+  hgnc: HGNC:1884
+  hint: a channel for chloride; a fault in it causes cystic fibrosis
+- id: collagen-alpha-1
+  kind: protein
+  name:
+    en: collagen alpha-1(I) chain
+    vi: chuỗi alpha-1 của collagen loại I
+  gene: COL1A1
+  organism: homo-sapiens
+  length: 1464
+  uniprot: P02452
+  hgnc: HGNC:2197
+  hint: a chain of the rope that makes skin, bone and tendon strong
+- id: cyclin-b1
+  kind: protein
+  name:
+    en: cyclin-B1
+    vi: cyclin B1
+  gene: CCNB1
+  organism: homo-sapiens
+  length: 433
+  uniprot: P14635
+  hgnc: HGNC:1579
+  hint: a protein that rises before mitosis and is destroyed in it
+- id: dna-polymerase-delta
+  kind: protein
+  name:
+    en: DNA polymerase delta catalytic subunit
+    vi: tiểu đơn vị xúc tác của DNA polymerase delta
+  gene: POLD1
+  organism: homo-sapiens
+  length: 1107
+  uniprot: P28340
+  hgnc: HGNC:9175
+  hint: the part of the enzyme that copies the other strand of DNA, the lagging strand
+- id: dna-polymerase-epsilon
+  kind: protein
+  name:
+    en: DNA polymerase epsilon catalytic subunit
+    vi: tiểu đơn vị xúc tác của DNA polymerase epsilon
+  gene: POLE
+  organism: homo-sapiens
+  length: 2286
+  uniprot: Q07864
+  hgnc: HGNC:9177
+  hint: the part of the enzyme that copies one of the two strands of DNA, most often the leading strand
+- id: dna-polymerase-i
+  kind: protein
+  name:
+    en: DNA polymerase I
+    vi: DNA polymerase I
+  gene: polA
+  organism: escherichia-coli
+  length: 928
+  uniprot: P00582
+  hint: the first DNA polymerase that was found; it repairs DNA and fills short gaps
+- id: egfr
+  kind: protein
+  name:
+    en: epidermal growth factor receptor
+    vi: EGFR
+  gene: EGFR
+  organism: homo-sapiens
+  length: 1210
+  uniprot: P00533
+  hgnc: HGNC:3236
+  hint: a receptor that tells a cell to grow when it binds a growth factor
+- id: ftsz
+  kind: protein
+  name:
+    en: cell division protein FtsZ
+    vi: FtsZ
+  gene: ftsZ
+  organism: escherichia-coli
+  length: 383
+  uniprot: P0A9A6
+  hint: a relative of tubulin that forms a ring where a bacterium divides
+- id: glut1
+  kind: protein
+  name:
+    en: glucose transporter GLUT1
+    vi: protein vận chuyển glucose GLUT1
+  gene: SLC2A1
+  organism: homo-sapiens
+  length: 492
+  uniprot: P11166
+  hgnc: HGNC:11005
+  hint: a carrier that lets glucose through the membrane of red blood cells and of many other cells
+- id: haemoglobin-alpha
+  kind: protein
+  name:
+    en: haemoglobin subunit alpha
+    vi: chuỗi alpha của haemoglobin
+  gene: HBA1
+  organism: homo-sapiens
+  length: 142
+  uniprot: P69905
+  hgnc: HGNC:4823
+  hint: one of the two kinds of chain of haemoglobin, the carrier of oxygen in red blood cells
+  note: People have two genes for this chain, HBA1 and HBA2, and the two proteins are the same.
+- id: haemoglobin-beta
+  kind: protein
+  name:
+    en: haemoglobin subunit beta
+    vi: chuỗi beta của haemoglobin
+  gene: HBB
+  organism: homo-sapiens
+  length: 147
+  uniprot: P68871
+  hgnc: HGNC:4827
+  hint: one of the two kinds of chain of haemoglobin; one change in it causes sickle cell disease
+- id: histone-h3
+  kind: protein
+  name:
+    en: histone H3.1
+    vi: histone H3.1
+  gene: H3C1
+  organism: homo-sapiens
+  length: 136
+  uniprot: P68431
+  hgnc: HGNC:4766
+  hint: one of the proteins on which DNA is wound
+  note: Ten genes of the human genome give this same protein; H3C1 is one of them.
+- id: insulin
+  kind: protein
+  name:
+    en: insulin
+    vi: insulin
+  gene: INS
+  organism: homo-sapiens
+  length: 110
+  uniprot: P01308
+  hgnc: HGNC:6081
+  hint: the hormone that tells cells to take in glucose
+- id: kinesin-1
+  kind: protein
+  name:
+    en: kinesin-1 heavy chain
+    vi: kinesin-1
+  gene: KIF5B
+  organism: homo-sapiens
+  length: 963
+  uniprot: P33176
+  hgnc: HGNC:6324
+  hint: a motor that walks along microtubules with a load
+- id: lac-repressor
+  kind: protein
+  name:
+    en: lactose operon repressor
+    vi: protein ức chế của operon lac
+  gene: lacI
+  organism: escherichia-coli
+  length: 360
+  uniprot: P03023
+  hint: the protein that keeps the genes for lactose closed when there is no lactose
+- id: lactase
+  kind: protein
+  name:
+    en: lactase-phlorizin hydrolase, lactase
+    vi: lactase
+  gene: LCT
+  organism: homo-sapiens
+  length: 1927
+  uniprot: P09848
+  hgnc: HGNC:6530
+  hint: the enzyme of the small intestine that cuts lactose
+- id: myosin-7
+  kind: protein
+  name:
+    en: myosin-7, the heavy chain of slow and heart muscle
+    vi: myosin-7
+  gene: MYH7
+  organism: homo-sapiens
+  length: 1935
+  uniprot: P12883
+  hgnc: HGNC:7577
+  hint: a motor that pulls on actin in heart muscle and in slow muscle
+- id: p53
+  kind: protein
+  name:
+    en: cellular tumour antigen p53
+    vi: p53
+  gene: TP53
+  organism: homo-sapiens
+  length: 393
+  uniprot: P04637
+  hgnc: HGNC:11998
+  hint: a protein that stops the cell cycle or starts cell death when DNA is damaged
+  note: In mice the gene is Trp53 and the protein is p53.
+- id: rna-polymerase-ii
+  kind: protein
+  name:
+    en: RNA polymerase II subunit RPB1
+    vi: tiểu đơn vị RPB1 của RNA polymerase II
+  gene: POLR2A
+  organism: homo-sapiens
+  length: 1970
+  uniprot: P24928
+  hgnc: HGNC:9187
+  hint: the largest part of the enzyme that copies genes into messenger RNA
+- id: rubisco-large
+  kind: protein
+  name:
+    en: rubisco large chain of rice
+    vi: chuỗi lớn của rubisco ở lúa
+  gene: rbcL
+  organism: oryza-sativa
+  length: 477
+  uniprot: P0C510
+  hint: the large part of the enzyme that fixes carbon dioxide in photosynthesis
+- id: sodium-pump
+  kind: protein
+  name:
+    en: sodium pump subunit alpha-1
+    vi: tiểu đơn vị alpha-1 của bơm natri
+  gene: ATP1A1
+  organism: homo-sapiens
+  length: 1023
+  uniprot: P05023
+  hgnc: HGNC:799
+  hint: the part of the pump that moves sodium out of the cell and potassium in, with the energy of ATP
+- id: taq-polymerase
+  kind: protein
+  name:
+    en: DNA polymerase I of Thermus aquaticus, Taq polymerase
+    vi: Taq polymerase
+  gene: polA
+  organism: thermus-aquaticus
+  length: 832
+  uniprot: P19821
+  hint: the DNA polymerase that stands the heat of PCR
+- id: tubulin-alpha
+  kind: protein
+  name:
+    en: tubulin alpha-1B chain
+    vi: tubulin alpha
+  gene: TUBA1B
+  organism: homo-sapiens
+  length: 451
+  uniprot: P68363
+  hgnc: HGNC:18809
+  hint: one half of the building block of microtubules
+- id: tubulin-beta
+  kind: protein
+  name:
+    en: tubulin beta chain
+    vi: tubulin beta
+  gene: TUBB
+  organism: homo-sapiens
+  length: 444
+  uniprot: P07437
+  hgnc: HGNC:20778
+  hint: the other half of the building block of microtubules

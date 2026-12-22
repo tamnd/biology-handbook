@@ -1,0 +1,1312 @@
+# The concept registry of shelf S, School (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# The folder is made from the title of the chapter in the plan. A volume that picks a shorter folder name changes the home too.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# A concept that a school reader meets twice has two entries: the first idea (S1 to S15) and the full concept (S16 to S27).
+# An id with a volume at its end, as osmosis-s9, is a school entry. The entry with the plain id is the last full home.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# S1 Living Things Around Us
+- id: living-thing
+  term:
+    en: living thing
+    vi: sinh vật
+  home: S1/01-is-it-alive
+  prerequisites: []
+- id: non-living-thing
+  term:
+    en: non-living thing
+    vi: vật không sống
+  home: S1/02-once-alive
+  prerequisites: [living-thing]
+- id: once-living-thing
+  term:
+    en: once-living thing
+  home: S1/02-once-alive
+  prerequisites: [living-thing]
+- id: needs-of-living-things
+  term:
+    en: needs of living things
+  forms:
+    en: [needs of plants, needs of animals]
+  home: S1/03-what-living-things-need
+  prerequisites: [living-thing]
+
+# S2 My Body
+- id: sense
+  term:
+    en: sense
+    vi: giác quan
+  forms:
+    en: [five senses]
+  home: S2/02-five-ways-to-know
+  prerequisites: []
+- id: heart
+  term:
+    en: heart
+    vi: tim
+  home: S2/05-the-heart-is-a-pump
+  prerequisites: []
+- id: lung
+  term:
+    en: lung
+    vi: phổi
+  home: S2/06-breathing
+  prerequisites: []
+- id: brain
+  term:
+    en: brain
+    vi: não
+  home: S2/09-your-brain
+  prerequisites: []
+- id: private-body-parts
+  term:
+    en: private body parts
+  home: S2/12-my-body-belongs-to-me
+  prerequisites: []
+- id: trusted-adult
+  term:
+    en: trusted adult
+  home: S2/12-my-body-belongs-to-me
+  prerequisites: [private-body-parts]
+
+# S3 Plants and Seeds
+- id: seed
+  term:
+    en: seed
+    vi: hạt
+  home: S3/01-inside-a-bean
+  prerequisites: []
+- id: germination
+  term:
+    en: germination
+    vi: sự nảy mầm
+  home: S3/02-wake-up-seed
+  prerequisites: [seed]
+- id: root
+  term:
+    en: root
+    vi: rễ
+  home: S3/03-roots-go-down
+  prerequisites: []
+- id: stem
+  term:
+    en: stem
+    vi: thân
+  home: S3/04-stems-carry
+  prerequisites: []
+- id: leaf
+  term:
+    en: leaf
+    vi: lá
+  forms:
+    en: [leaves]
+  home: S3/05-leaves-and-light
+  prerequisites: []
+- id: flower
+  term:
+    en: flower
+    vi: hoa
+  home: S3/06-look-into-a-flower
+  prerequisites: []
+- id: pollination
+  term:
+    en: pollination
+    vi: thụ phấn
+  home: S3/07-the-helpers
+  prerequisites: [flower]
+- id: fruit
+  term:
+    en: fruit
+    vi: quả
+  home: S3/08-fruit
+  prerequisites: [flower]
+- id: seed-dispersal
+  term:
+    en: seed dispersal
+    vi: phát tán hạt
+  home: S3/09-seeds-travel
+  prerequisites: [seed, fruit]
+
+# S4 Animals and Their Homes
+- id: body-covering
+  term:
+    en: body covering
+  home: S4/01-fur-feathers-scales
+  prerequisites: []
+- id: backbone
+  term:
+    en: backbone
+    vi: xương sống
+  home: S4/01-fur-feathers-scales
+  prerequisites: []
+- id: adaptation-s4
+  term:
+    en: adaptation
+    vi: thích nghi
+  home: S4/03-teeth-beaks-and-tongues
+  prerequisites: []
+- id: camouflage
+  term:
+    en: camouflage
+    vi: nguỵ trang
+  home: S4/07-hide-or-show
+  prerequisites: [adaptation-s4]
+
+# S5 Habitats and Food Webs
+- id: habitat
+  term:
+    en: habitat
+    vi: môi trường sống
+  home: S5/01-a-place-to-live
+  prerequisites: []
+- id: predator
+  term:
+    en: predator
+    vi: vật ăn thịt
+  home: S5/07-who-eats-whom
+  prerequisites: []
+- id: prey
+  term:
+    en: prey
+    vi: con mồi
+  home: S5/07-who-eats-whom
+  prerequisites: []
+- id: food-chain
+  term:
+    en: food chain
+    vi: chuỗi thức ăn
+  home: S5/07-who-eats-whom
+  prerequisites: [predator, prey]
+- id: food-web-s5
+  term:
+    en: food web
+    vi: lưới thức ăn
+  home: S5/08-from-chain-to-web
+  prerequisites: [food-chain]
+- id: decomposer
+  term:
+    en: decomposer
+    vi: sinh vật phân giải
+  home: S5/09-the-clean-up-crew
+  prerequisites: [food-web-s5]
+
+# S6 Life Cycles and Families
+- id: life-cycle
+  term:
+    en: life cycle
+    vi: vòng đời
+  home: S6/01-round-and-round
+  prerequisites: []
+- id: metamorphosis-s6
+  term:
+    en: metamorphosis
+    vi: biến thái
+  forms:
+    en: [metamorphoses]
+  home: S6/04-two-ways-to-be
+  prerequisites: [life-cycle]
+- id: trait
+  term:
+    en: trait
+    vi: tính trạng
+  home: S6/10-like-my-family
+  prerequisites: []
+- id: inherited-trait
+  term:
+    en: inherited trait
+  home: S6/10-like-my-family
+  prerequisites: [trait]
+- id: acquired-trait
+  term:
+    en: acquired trait
+  home: S6/11-food-light-and-practice
+  prerequisites: [trait]
+- id: death
+  term:
+    en: death
+  home: S6/12-the-end-of-a-life
+  prerequisites: [life-cycle]
+
+# S7 Staying Healthy
+- id: microbe
+  term:
+    en: microbe
+    vi: vi sinh vật
+  home: S7/04-a-world-too-small
+  prerequisites: []
+- id: infection
+  term:
+    en: infection
+    vi: nhiễm trùng
+  home: S7/05-how-illness-travels
+  prerequisites: [microbe]
+- id: vaccine-s7
+  term:
+    en: vaccine
+    vi: vaccine
+  home: S7/08-vaccines
+  prerequisites: [infection]
+- id: virus-s7
+  term:
+    en: virus
+    vi: virus
+  forms:
+    en: [viruses]
+  home: S7/09-viruses-bacteria-and-antibiotics
+  prerequisites: [microbe]
+- id: bacterium-s7
+  term:
+    en: bacterium
+    vi: vi khuẩn
+  forms:
+    en: [bacteria]
+  home: S7/09-viruses-bacteria-and-antibiotics
+  prerequisites: [microbe]
+- id: antibiotic
+  term:
+    en: antibiotic
+    vi: kháng sinh
+  home: S7/09-viruses-bacteria-and-antibiotics
+  prerequisites: [bacterium-s7, virus-s7]
+
+# S8 Life Long Ago
+- id: fossil-s8
+  term:
+    en: fossil
+    vi: hoá thạch
+  home: S8/02-how-a-fossil-forms
+  prerequisites: []
+- id: geological-time-scale-s8
+  term:
+    en: geological time scale
+    vi: thang thời gian địa chất
+  home: S8/04-a-rope-of-time
+  prerequisites: [fossil-s8]
+- id: extinction
+  term:
+    en: extinction
+    vi: tuyệt chủng
+  home: S8/08-gone-for-ever
+  prerequisites: [fossil-s8]
+- id: evolution-s8
+  term:
+    en: evolution
+    vi: tiến hoá
+  home: S8/10-how-a-group-changes
+  prerequisites: [trait]
+
+# S9 Cells
+- id: cell-s9
+  term:
+    en: cell
+    vi: tế bào
+  home: S9/02-everything-alive-is-made
+  prerequisites: []
+- id: cell-wall
+  term:
+    en: cell wall
+    vi: thành tế bào
+  home: S9/04-plant-cell-and-animal-cell
+  prerequisites: [cell-s9]
+- id: cell-membrane-s9
+  term:
+    en: cell membrane
+    vi: màng sinh chất
+  home: S9/05-the-parts-at-work
+  prerequisites: [cell-s9]
+- id: cytoplasm
+  term:
+    en: cytoplasm
+    vi: tế bào chất
+  home: S9/05-the-parts-at-work
+  prerequisites: [cell-s9]
+- id: nucleus
+  term:
+    en: nucleus
+    vi: nhân
+  forms:
+    en: [nuclei]
+  home: S9/05-the-parts-at-work
+  prerequisites: [cell-s9]
+- id: chloroplast
+  term:
+    en: chloroplast
+    vi: lục lạp
+  home: S9/05-the-parts-at-work
+  prerequisites: [cell-s9]
+- id: mitochondrion
+  term:
+    en: mitochondrion
+    vi: ti thể
+  forms:
+    en: [mitochondria]
+  home: S9/05-the-parts-at-work
+  prerequisites: [cell-s9]
+- id: surface-to-volume-ratio-s9
+  term:
+    en: surface-to-volume ratio
+    vi: tỉ lệ diện tích bề mặt trên thể tích
+  home: S9/07-why-cells-are-small
+  prerequisites: [cell-s9]
+- id: diffusion-s9
+  term:
+    en: diffusion
+    vi: khuếch tán
+  home: S9/08-in-and-out
+  prerequisites: [cell-membrane-s9]
+- id: osmosis-s9
+  term:
+    en: osmosis
+    vi: thẩm thấu
+  home: S9/08-in-and-out
+  prerequisites: [diffusion-s9]
+- id: cellular-respiration-s9
+  term:
+    en: cellular respiration
+    vi: hô hấp tế bào
+  home: S9/09-fuel
+  prerequisites: [mitochondrion]
+- id: tissue
+  term:
+    en: tissue
+    vi: mô
+  home: S9/12-from-cell-to-organism
+  prerequisites: [cell-s9]
+
+# S10 The Variety of Life
+- id: scientific-name
+  term:
+    en: scientific name
+    vi: tên khoa học
+  home: S10/02-names-for-everyone
+  prerequisites: []
+- id: dichotomous-key-s10
+  term:
+    en: dichotomous key
+    vi: khoá lưỡng phân
+  home: S10/03-keys
+  prerequisites: []
+- id: tree-of-life
+  term:
+    en: tree of life
+    vi: cây sự sống
+  home: S10/04-the-tree-of-life
+  prerequisites: [evolution-s8]
+
+# S11 The Human Body
+- id: organ-system-s11
+  term:
+    en: organ system
+    vi: hệ cơ quan
+  home: S11/01-a-body-is-a-team
+  prerequisites: [tissue]
+- id: negative-feedback-s11
+  term:
+    en: negative feedback
+    vi: điều hoà ngược âm tính
+  home: S11/08-keeping-steady
+  prerequisites: [organ-system-s11]
+- id: nerve-impulse-s11
+  term:
+    en: nerve impulse
+    vi: xung thần kinh
+  home: S11/09-nerves-and-the-brain
+  prerequisites: []
+- id: hormone-s11
+  term:
+    en: hormone
+    vi: hormone
+  home: S11/11-hormones
+  prerequisites: []
+
+# S12 Plants at Work
+- id: photosynthesis-s12
+  term:
+    en: photosynthesis
+    vi: quang hợp
+  forms:
+    en: [photosyntheses]
+  home: S12/03-the-leaf-as-a-kitchen
+  prerequisites: [chloroplast]
+- id: stoma-s12
+  term:
+    en: stoma
+    vi: khí khổng
+  forms:
+    en: [stomata]
+  home: S12/04-gates-in-the-leaf
+  prerequisites: [photosynthesis-s12]
+- id: transpiration-s12
+  term:
+    en: transpiration
+    vi: thoát hơi nước
+  home: S12/06-water-to-the-top
+  prerequisites: [stoma-s12]
+- id: xylem-s12
+  term:
+    en: xylem
+    vi: mạch gỗ
+  home: S12/06-water-to-the-top
+  prerequisites: []
+- id: phloem-s12
+  term:
+    en: phloem
+    vi: mạch rây
+  home: S12/07-food-on-the-move
+  prerequisites: [photosynthesis-s12]
+
+# S13 Reproduction and Heredity
+- id: asexual-reproduction
+  term:
+    en: asexual reproduction
+    vi: sinh sản vô tính
+  home: S13/01-one-parent-or-two
+  prerequisites: [cell-s9]
+- id: sexual-reproduction
+  term:
+    en: sexual reproduction
+    vi: sinh sản hữu tính
+  home: S13/01-one-parent-or-two
+  prerequisites: [cell-s9]
+- id: puberty
+  term:
+    en: puberty
+    vi: dậy thì
+  home: S13/03-the-human-body-and-puberty
+  prerequisites: []
+- id: menstrual-cycle
+  term:
+    en: menstrual cycle
+    vi: chu kì kinh nguyệt
+  home: S13/04-the-monthly-cycle
+  prerequisites: [puberty]
+- id: pregnancy
+  term:
+    en: pregnancy
+    vi: mang thai
+  forms:
+    en: [pregnancies]
+  home: S13/05-a-new-life
+  prerequisites: [menstrual-cycle]
+- id: contraception
+  term:
+    en: contraception
+    vi: tránh thai
+  home: S13/06-choice-care-and-safety
+  prerequisites: [pregnancy]
+- id: continuous-variation
+  term:
+    en: continuous variation
+    vi: biến dị liên tục
+  home: S13/07-alike-and-not-alike
+  prerequisites: [trait]
+- id: discontinuous-variation
+  term:
+    en: discontinuous variation
+    vi: biến dị gián đoạn
+  home: S13/07-alike-and-not-alike
+  prerequisites: [trait]
+- id: dominant-trait
+  term:
+    en: dominant trait
+    vi: tính trạng trội
+  home: S13/08-mendels-peas
+  prerequisites: [trait]
+- id: recessive-trait
+  term:
+    en: recessive trait
+    vi: tính trạng lặn
+  home: S13/08-mendels-peas
+  prerequisites: [dominant-trait]
+- id: chromosome
+  term:
+    en: chromosome
+    vi: nhiễm sắc thể
+  home: S13/09-chromosomes-genes-dna
+  prerequisites: [nucleus]
+- id: gene
+  term:
+    en: gene
+    vi: gene
+  home: S13/09-chromosomes-genes-dna
+  prerequisites: [chromosome]
+
+# S14 Ecosystems
+- id: quadrat
+  term:
+    en: quadrat
+    vi: ô vuông
+  home: S14/02-counting-life
+  prerequisites: []
+- id: population
+  term:
+    en: population
+    vi: quần thể
+  home: S14/02-counting-life
+  prerequisites: []
+- id: carrying-capacity
+  term:
+    en: carrying capacity
+    vi: sức chứa của môi trường
+  forms:
+    en: [carrying capacities]
+  home: S14/03-growth-and-limits
+  prerequisites: [population]
+- id: energy-flow-s14
+  term:
+    en: energy flow
+    vi: dòng năng lượng
+  home: S14/06-energy-runs-through
+  prerequisites: [food-web-s5]
+- id: cycle-of-matter
+  term:
+    en: cycle of matter
+  forms:
+    en: [cycles of matter]
+  home: S14/07-matter-goes-round
+  prerequisites: [decomposer]
+
+# S15 Evolution at School
+- id: artificial-selection
+  term:
+    en: artificial selection
+    vi: chọn lọc nhân tạo
+  home: S15/03-by-our-own-hand
+  prerequisites: [inherited-trait]
+- id: natural-selection-s15
+  term:
+    en: natural selection
+    vi: chọn lọc tự nhiên
+  home: S15/04-no-hand-at-all
+  prerequisites: [inherited-trait]
+- id: common-ancestor-s15
+  term:
+    en: common ancestor
+    vi: tổ tiên chung
+  home: S15/08-bones-and-embryos
+  prerequisites: [evolution-s8]
+- id: evidence-for-evolution
+  term:
+    en: evidence for evolution
+  home: S15/08-bones-and-embryos
+  prerequisites: [common-ancestor-s15, fossil-s8]
+
+# S16 The Chemistry of Life
+- id: polar-molecule-s16
+  term:
+    en: polar molecule
+    vi: phân tử phân cực
+  home: S16/03-water-sticks-to-itself
+  prerequisites: []
+- id: hydrogen-bond-s16
+  term:
+    en: hydrogen bond
+    vi: liên kết hydrogen
+  home: S16/03-water-sticks-to-itself
+  prerequisites: [polar-molecule-s16]
+- id: ph-s16
+  term:
+    en: pH
+  home: S16/04-acids-and-buffers
+  prerequisites: []
+- id: buffer-solution-s16
+  term:
+    en: buffer solution
+    vi: dung dịch đệm
+  forms:
+    en: [buffer]
+  home: S16/04-acids-and-buffers
+  prerequisites: [ph-s16]
+- id: macromolecule
+  term:
+    en: macromolecule
+    vi: đại phân tử
+  forms:
+    en: [large molecule]
+  home: S16/05-carbon-builds-large-molecules
+  prerequisites: []
+- id: carbohydrate
+  term:
+    en: carbohydrate
+    vi: carbohydrate
+  home: S16/06-sugars-and-starches
+  prerequisites: [macromolecule]
+- id: lipid
+  term:
+    en: lipid
+    vi: lipid
+  home: S16/07-fats-and-membranes
+  prerequisites: [macromolecule]
+- id: protein
+  term:
+    en: protein
+    vi: protein
+  home: S16/08-proteins-fold
+  prerequisites: [macromolecule]
+- id: enzyme-s16
+  term:
+    en: enzyme
+    vi: enzyme
+  home: S16/09-enzymes-speed-reactions
+  prerequisites: [protein]
+- id: active-site
+  term:
+    en: active site
+    vi: trung tâm hoạt động
+  home: S16/09-enzymes-speed-reactions
+  prerequisites: [enzyme-s16]
+- id: enzyme-inhibitor
+  term:
+    en: enzyme inhibitor
+    vi: chất ức chế enzyme
+  home: S16/09-enzymes-speed-reactions
+  prerequisites: [active-site]
+- id: nucleic-acid
+  term:
+    en: nucleic acid
+    vi: nucleic acid
+  home: S16/11-dna-rna-and-atp
+  prerequisites: [macromolecule]
+
+# S17 Cells and Energy
+- id: cell-s17
+  term:
+    en: cell
+    vi: tế bào
+  home: S17/01-how-small-is-a-cell
+  prerequisites: []
+- id: organelle
+  term:
+    en: organelle
+    vi: bào quan
+  home: S17/02-inside-the-cell
+  prerequisites: [cell-s17]
+- id: endosymbiosis
+  term:
+    en: endosymbiosis
+    vi: nội cộng sinh
+  home: S17/03-cells-within-cells
+  prerequisites: [organelle]
+- id: cell-membrane
+  term:
+    en: cell membrane
+    vi: màng sinh chất
+  home: S17/04-membranes-choose
+  prerequisites: [lipid, protein]
+- id: diffusion
+  term:
+    en: diffusion
+    vi: khuếch tán
+  home: S17/05-water-moves
+  prerequisites: [cell-membrane]
+- id: osmosis-s17
+  term:
+    en: osmosis
+    vi: thẩm thấu
+  home: S17/05-water-moves
+  prerequisites: [diffusion]
+- id: water-potential-s17
+  term:
+    en: water potential
+    vi: thế nước
+  home: S17/05-water-moves
+  prerequisites: [osmosis-s17]
+- id: active-transport
+  term:
+    en: active transport
+    vi: vận chuyển chủ động
+  home: S17/06-pumps-and-packets
+  prerequisites: [cell-membrane]
+- id: adenosine-triphosphate-s17
+  term:
+    en: adenosine triphosphate
+    vi: ATP
+  forms:
+    en: [ATP]
+  home: S17/07-atp-links-reactions
+  prerequisites: []
+- id: coupled-reaction
+  term:
+    en: coupled reaction
+  home: S17/07-atp-links-reactions
+  prerequisites: [adenosine-triphosphate-s17]
+- id: cellular-respiration
+  term:
+    en: cellular respiration
+    vi: hô hấp tế bào
+  home: S17/08-respiration
+  prerequisites: [adenosine-triphosphate-s17]
+- id: fermentation-s17
+  term:
+    en: fermentation
+    vi: lên men
+  home: S17/09-life-without-oxygen
+  prerequisites: [cellular-respiration]
+- id: photosynthesis
+  term:
+    en: photosynthesis
+    vi: quang hợp
+  home: S17/10-catching-light
+  prerequisites: [adenosine-triphosphate-s17]
+- id: calvin-cycle
+  term:
+    en: Calvin cycle
+    vi: chu trình Calvin
+  home: S17/11-building-sugar
+  prerequisites: [photosynthesis]
+- id: cell-signalling
+  term:
+    en: cell signalling
+    vi: truyền tin tế bào
+  home: S17/12-cells-talk
+  prerequisites: [cell-membrane]
+- id: cell-cycle
+  term:
+    en: cell cycle
+    vi: chu kì tế bào
+  home: S17/13-dividing-and-stopping
+  prerequisites: [cell-s17]
+- id: mitosis-s17
+  term:
+    en: mitosis
+    vi: nguyên phân
+  forms:
+    en: [mitoses]
+  home: S17/13-dividing-and-stopping
+  prerequisites: [cell-cycle]
+- id: stem-cell-s17
+  term:
+    en: stem cell
+    vi: tế bào gốc
+  home: S17/14-becoming-a-kind-of-cell
+  prerequisites: [mitosis-s17]
+- id: cell-differentiation
+  term:
+    en: cell differentiation
+    vi: biệt hoá tế bào
+  home: S17/14-becoming-a-kind-of-cell
+  prerequisites: [stem-cell-s17]
+
+# S18 Genes and Inheritance
+- id: polygenic-trait
+  term:
+    en: polygenic trait
+    vi: tính trạng đa gene
+  home: S18/01-most-traits-have-no-classes
+  prerequisites: [gene]
+- id: meiosis-s18
+  term:
+    en: meiosis
+    vi: giảm phân
+  forms:
+    en: [meioses]
+  home: S18/02-half-from-each-parent
+  prerequisites: [mitosis-s17]
+- id: allele
+  term:
+    en: allele
+    vi: allele
+  home: S18/03-what-mendel-counted
+  prerequisites: [gene]
+- id: genotype
+  term:
+    en: genotype
+    vi: kiểu gene
+  home: S18/03-what-mendel-counted
+  prerequisites: [allele]
+- id: phenotype
+  term:
+    en: phenotype
+    vi: kiểu hình
+  home: S18/03-what-mendel-counted
+  prerequisites: [genotype]
+- id: genetic-cross
+  term:
+    en: genetic cross
+    vi: phép lai
+  forms:
+    en: [genetic crosses, cross]
+  home: S18/03-what-mendel-counted
+  prerequisites: [allele]
+- id: dominance
+  term:
+    en: dominance
+  home: S18/06-dominant-does-not-mean-strong
+  prerequisites: [allele, phenotype]
+- id: genetic-linkage
+  term:
+    en: genetic linkage
+    vi: liên kết gene
+  forms:
+    en: [linkage]
+  home: S18/08-genes-sit-on-chromosomes
+  prerequisites: [meiosis-s18, allele]
+- id: genetic-recombination
+  term:
+    en: genetic recombination
+    vi: tái tổ hợp di truyền
+  forms:
+    en: [recombination]
+  home: S18/09-a-map-from-crosses
+  prerequisites: [meiosis-s18]
+- id: genetic-map-distance
+  term:
+    en: genetic map distance
+  forms:
+    en: [map distance]
+  home: S18/09-a-map-from-crosses
+  prerequisites: [genetic-linkage, genetic-recombination]
+- id: pedigree
+  term:
+    en: pedigree
+    vi: phả hệ
+  home: S18/12-reading-a-family
+  prerequisites: [dominance]
+- id: heritability
+  term:
+    en: heritability
+    vi: hệ số di truyền
+  home: S18/13-genes-and-surroundings
+  prerequisites: [polygenic-trait]
+
+# S19 DNA, Proteins and Biotechnology
+- id: dna
+  term:
+    en: DNA
+    vi: DNA
+  home: S19/02-the-double-helix
+  prerequisites: [nucleic-acid]
+- id: dna-replication
+  term:
+    en: DNA replication
+    vi: tái bản DNA
+  home: S19/03-copying
+  prerequisites: [dna]
+- id: transcription
+  term:
+    en: transcription
+    vi: phiên mã
+  home: S19/04-from-dna-to-rna
+  prerequisites: [dna]
+- id: gene-expression
+  term:
+    en: gene expression
+    vi: biểu hiện gene
+  home: S19/04-from-dna-to-rna
+  prerequisites: [dna]
+- id: translation
+  term:
+    en: translation
+    vi: dịch mã
+  home: S19/05-from-rna-to-protein
+  prerequisites: [transcription]
+- id: genetic-code
+  term:
+    en: genetic code
+    vi: mã di truyền
+  home: S19/05-from-rna-to-protein
+  prerequisites: [translation]
+- id: gene-regulation
+  term:
+    en: gene regulation
+    vi: điều hoà biểu hiện gene
+  home: S19/06-switching-genes-on-and-off
+  prerequisites: [gene-expression]
+- id: epigenetic-mark
+  term:
+    en: epigenetic mark
+  home: S19/07-same-dna-different-cells
+  prerequisites: [gene-regulation]
+- id: mutation
+  term:
+    en: mutation
+    vi: đột biến
+  home: S19/08-changes-in-dna
+  prerequisites: [dna-replication]
+- id: cancer
+  term:
+    en: cancer
+    vi: ung thư
+  home: S19/09-cancer-is-a-disease
+  prerequisites: [mutation, cell-cycle]
+- id: polymerase-chain-reaction-s19
+  term:
+    en: polymerase chain reaction
+    vi: PCR
+  forms:
+    en: [PCR]
+  home: S19/11-reading-and-copying-dna
+  prerequisites: [dna-replication]
+- id: gel-electrophoresis-s19
+  term:
+    en: gel electrophoresis
+    vi: điện di trên gel
+  home: S19/11-reading-and-copying-dna
+  prerequisites: [dna]
+- id: dna-sequencing
+  term:
+    en: DNA sequencing
+    vi: giải trình tự DNA
+  home: S19/11-reading-and-copying-dna
+  prerequisites: [dna]
+- id: gene-editing
+  term:
+    en: gene editing
+    vi: chỉnh sửa gene
+  home: S19/13-editing
+  prerequisites: [mutation]
+
+# S20 How Plants Live
+- id: transpiration
+  term:
+    en: transpiration
+    vi: thoát hơi nước
+  home: S20/03-water-pulled-up-a-tree
+  prerequisites: [water-potential-s17]
+- id: xylem
+  term:
+    en: xylem
+    vi: mạch gỗ
+  home: S20/03-water-pulled-up-a-tree
+  prerequisites: [water-potential-s17]
+- id: stoma
+  term:
+    en: stoma
+    vi: khí khổng
+  forms:
+    en: [stomata]
+  home: S20/04-doors-in-the-leaf
+  prerequisites: [transpiration]
+- id: phloem
+  term:
+    en: phloem
+    vi: mạch rây
+  home: S20/05-sugar-on-the-move
+  prerequisites: [photosynthesis]
+- id: mineral-nutrient
+  term:
+    en: mineral nutrient
+    vi: nguyên tố dinh dưỡng khoáng
+  home: S20/07-food-for-roots
+  prerequisites: []
+- id: plant-hormone-s20
+  term:
+    en: plant hormone
+    vi: hormone thực vật
+  home: S20/08-chemical-signals
+  prerequisites: [cell-signalling]
+- id: photoperiodism-s20
+  term:
+    en: photoperiodism
+    vi: quang chu kì
+  home: S20/10-telling-the-season
+  prerequisites: [plant-hormone-s20]
+
+# S21 How Bodies Work
+- id: homeostasis-s21
+  term:
+    en: homeostasis
+    vi: cân bằng nội môi
+  forms:
+    en: [homeostases]
+  home: S21/02-keeping-steady
+  prerequisites: []
+- id: negative-feedback-s21
+  term:
+    en: negative feedback
+    vi: điều hoà ngược âm tính
+  home: S21/02-keeping-steady
+  prerequisites: [homeostasis-s21]
+- id: gas-exchange
+  term:
+    en: gas exchange
+    vi: trao đổi khí
+  home: S21/04-breathing
+  prerequisites: [diffusion]
+- id: blood-circulation
+  term:
+    en: blood circulation
+    vi: tuần hoàn máu
+  home: S21/05-heart-and-blood
+  prerequisites: [gas-exchange]
+- id: nephron-s21
+  term:
+    en: nephron
+    vi: nephron
+  home: S21/06-kidneys
+  prerequisites: [osmosis-s17]
+- id: hormone-s21
+  term:
+    en: hormone
+    vi: hormone
+  home: S21/07-hormones
+  prerequisites: [cell-signalling, negative-feedback-s21]
+- id: nerve-impulse
+  term:
+    en: nerve impulse
+    vi: xung thần kinh
+  home: S21/08-nerves
+  prerequisites: [active-transport]
+- id: synapse
+  term:
+    en: synapse
+    vi: synapse
+  home: S21/08-nerves
+  prerequisites: [nerve-impulse]
+- id: sensory-receptor
+  term:
+    en: sensory receptor
+    vi: thụ thể cảm giác
+  home: S21/09-senses
+  prerequisites: [nerve-impulse]
+- id: muscle-contraction
+  term:
+    en: muscle contraction
+    vi: sự co cơ
+  home: S21/11-muscles-and-bones
+  prerequisites: [nerve-impulse]
+- id: fertilisation
+  term:
+    en: fertilisation
+    vi: thụ tinh
+  home: S21/12-making-the-next-generation
+  prerequisites: []
+- id: embryonic-development
+  term:
+    en: embryonic development
+  home: S21/13-from-one-cell
+  prerequisites: [cell-differentiation, fertilisation]
+
+# S22 Microbes, Immunity and Disease
+- id: bacterium
+  term:
+    en: bacterium
+    vi: vi khuẩn
+  forms:
+    en: [bacteria]
+  home: S22/01-a-world-too-small
+  prerequisites: []
+- id: virus
+  term:
+    en: virus
+    vi: virus
+  forms:
+    en: [viruses]
+  home: S22/04-viruses
+  prerequisites: [nucleic-acid]
+- id: innate-immunity-s22
+  term:
+    en: innate immunity
+    vi: miễn dịch không đặc hiệu
+  home: S22/06-the-first-defence
+  prerequisites: []
+- id: adaptive-immunity-s22
+  term:
+    en: adaptive immunity
+    vi: miễn dịch đặc hiệu
+  home: S22/07-the-defence-that-learns
+  prerequisites: [innate-immunity-s22]
+- id: antibody-s22
+  term:
+    en: antibody
+    vi: kháng thể
+  forms:
+    en: [antibodies]
+  home: S22/07-the-defence-that-learns
+  prerequisites: [adaptive-immunity-s22]
+- id: vaccine
+  term:
+    en: vaccine
+    vi: vaccine
+  home: S22/08-vaccines
+  prerequisites: [adaptive-immunity-s22]
+- id: herd-immunity
+  term:
+    en: herd immunity
+    vi: miễn dịch cộng đồng
+  forms:
+    en: [shared protection]
+  home: S22/08-vaccines
+  prerequisites: [vaccine]
+- id: allergy
+  term:
+    en: allergy
+    vi: dị ứng
+  forms:
+    en: [allergies]
+  home: S22/09-when-defence-goes-wrong
+  prerequisites: [antibody-s22]
+- id: antibiotic-resistance-s22
+  term:
+    en: antibiotic resistance
+    vi: kháng kháng sinh
+  home: S22/10-antibiotics
+  prerequisites: [bacterium, mutation]
+- id: basic-reproduction-number
+  term:
+    en: basic reproduction number
+  home: S22/11-the-mathematics-of-an-epidemic
+  prerequisites: []
+- id: false-positive
+  term:
+    en: false positive
+  home: S22/14-disease-that-does-not-spread
+  prerequisites: []
+
+# S23 Evolution and the Tree of Life
+- id: natural-selection-s23
+  term:
+    en: natural selection
+    vi: chọn lọc tự nhiên
+  home: S23/02-selection-watched
+  prerequisites: []
+- id: hardy-weinberg-principle-s23
+  term:
+    en: Hardy-Weinberg principle
+    vi: định luật Hardy-Weinberg
+  home: S23/03-genes-in-a-population
+  prerequisites: [allele]
+- id: genetic-drift-s23
+  term:
+    en: genetic drift
+    vi: phiêu bạt di truyền
+  home: S23/05-luck
+  prerequisites: [allele]
+- id: species
+  term:
+    en: species
+    vi: loài
+  forms:
+    en: [species]
+  home: S23/07-new-species
+  prerequisites: []
+- id: common-ancestor
+  term:
+    en: common ancestor
+    vi: tổ tiên chung
+  home: S23/08-the-evidence
+  prerequisites: []
+- id: phylogenetic-tree-s23
+  term:
+    en: phylogenetic tree
+    vi: cây phát sinh chủng loại
+  home: S23/09-reading-a-tree
+  prerequisites: [common-ancestor, species]
+
+# S24 Ecology and Conservation
+- id: ecological-niche-s24
+  term:
+    en: ecological niche
+    vi: ổ sinh thái
+  forms:
+    en: [niche]
+  home: S24/01-where-can-a-species-live
+  prerequisites: []
+- id: population-growth
+  term:
+    en: population growth
+  home: S24/04-how-populations-grow
+  prerequisites: []
+- id: food-web
+  term:
+    en: food web
+    vi: lưới thức ăn
+  home: S24/06-webs-and-key-species
+  prerequisites: []
+- id: keystone-species-s24
+  term:
+    en: keystone species
+    vi: loài chủ chốt
+  forms:
+    en: [keystone species]
+  home: S24/06-webs-and-key-species
+  prerequisites: [food-web]
+- id: energy-flow-s24
+  term:
+    en: energy flow
+    vi: dòng năng lượng
+  home: S24/07-energy-runs-one-way
+  prerequisites: [food-web]
+- id: trophic-level-s24
+  term:
+    en: trophic level
+    vi: bậc dinh dưỡng
+  home: S24/07-energy-runs-one-way
+  prerequisites: [energy-flow-s24]
+- id: biogeochemical-cycle
+  term:
+    en: biogeochemical cycle
+    vi: chu trình sinh - địa - hoá
+  home: S24/08-matter-goes-round
+  prerequisites: []
+- id: diversity-index-s24
+  term:
+    en: diversity index
+    vi: chỉ số đa dạng
+  forms:
+    en: [diversity indices]
+  home: S24/10-measuring-diversity
+  prerequisites: []
+
+# S25 Biology Experiments and Data
+- id: control-group-s25
+  term:
+    en: control group
+    vi: nhóm đối chứng
+  forms:
+    en: [control]
+  home: S25/01-a-question-that-can-fail
+  prerequisites: []
+- id: replication-s25
+  term:
+    en: replication
+  home: S25/03-how-many-is-enough
+  prerequisites: [control-group-s25]
+- id: sample-size
+  term:
+    en: sample size
+    vi: cỡ mẫu
+  home: S25/03-how-many-is-enough
+  prerequisites: [replication-s25]
+- id: error-bar
+  term:
+    en: error bar
+  home: S25/09-error-bars
+  prerequisites: [sample-size]
+- id: chi-squared-test
+  term:
+    en: chi-squared test
+    vi: phép kiểm định khi bình phương
+  home: S25/10-counts-and-chance
+  prerequisites: [sample-size]
+- id: t-test
+  term:
+    en: t-test
+    vi: phép kiểm định t
+  home: S25/11-two-groups
+  prerequisites: [error-bar]
+
+# S27 Olympiad Biology: Organisms, Evolution and Ecology
+- id: dichotomous-key
+  term:
+    en: dichotomous key
+    vi: khoá lưỡng phân
+  home: S27/03-insects-and-keys
+  prerequisites: [species]
+- id: life-table-s27
+  term:
+    en: life table
+  home: S27/08-life-tables
+  prerequisites: [population-growth]
+- id: ethogram-s27
+  term:
+    en: ethogram
+  home: S27/11-how-to-study-behaviour
+  prerequisites: []
+- id: kin-selection-s27
+  term:
+    en: kin selection
+  home: S27/12-why-help-why-fight
+  prerequisites: [natural-selection-s23]

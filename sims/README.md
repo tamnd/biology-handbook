@@ -1,0 +1,51 @@
+# Simulations
+
+The simulations of Biology 3.0 are Go programs in this module, `github.com/tamnd/biology-handbook/sims` (docs/plan/42-figures-and-code.md and 45-architecture.md). Each one is in `sims/<code>/<name>/` and has:
+
+- `main.go`, a command that writes the data for the figures of the PDF (CSV and JSON) into an output folder;
+- the model, in the same package, or in `sims/<code>/<name>/model/` when a moving figure of the site runs it (below);
+- a test file that checks the program against a known result: an exact solution, a limit, a conserved total or a published number;
+- a short `README.md`: what the program models, how to run it, what it writes and what the tests check.
+
+The code uses the standard library and, when a program needs it, gonum. A random model takes one source of random numbers with a seed that the caller gives, so that each run with one seed gives the same result. A test of a random model says how many runs it makes and how far from the known result it may be.
+
+Run the checks from the root of the handbook:
+
+```sh
+cd sims
+gofmt -l .
+go vet ./...
+go test ./...
+```
+
+`scripts/ci.sh` runs the same steps. A chapter names a simulation in a `simulation` block with `sim=<name>` (docs/content-format.md), and `bhb check` (K003) checks that `sims/<code>/<name>/` has `main.go`, a test and a `README.md`. A figure program reads the output with `ph.read_table(path)` of the figure kit of bhb (docs/figures.md). Commit the output that a figure reads, and run the command again when the program changes, because the cache of the figures does not follow the data files.
+
+There is no simulation yet. The first pull request of each one adds a row here.
+
+| Simulation | Chapter | Method | Tests |
+| --- | --- | --- | --- |
+
+## Shared packages
+
+A model that several volumes use is a package in `sims/lib/`, with its own tests. A simulation imports it and does not copy it. The packages of the plan are:
+
+| Package | What it holds | First volumes |
+| --- | --- | --- |
+| `lib/walk` | random walks and diffusion | C1 |
+| `lib/kinetics` | rates of reactions and of enzymes | F5, M1 |
+| `lib/popgen` | alleles in a population: drift, selection, mutation, migration | E2 |
+| `lib/pop` | growth of populations, and predators with prey | L2 |
+| `lib/epi` | the spread of an infection | H4, H9 |
+| `lib/neuro` | the membrane of a nerve cell and its spikes | N1, N7 |
+| `lib/seq` | alignment of sequences and trees | F6, G5, E3 |
+| `lib/agents` | many agents with simple rules, on a grid or in space | D6, N20 |
+| `lib/net` | networks of genes and of reactions | T1 |
+
+## WebAssembly
+
+A moving figure of the site can run a simulation in the page (docs/plan/42-figures-and-code.md). The model of that simulation is a package of its own, `sims/<code>/<name>/model/`, with the tests of the model, and `main.go` is a thin command over it. `sims/web/<code>/` is the bundle of a volume: a command for GOOS=js GOARCH=wasm that puts one object for each simulation on `globalThis.bhbSim`, with no fmt and no encoding/json. Its test builds the bundle as the site builds it, runs it in Node and checks each function against the model run natively, to 1e-12; the test is skipped with no `node` on PATH. The bundles are build output: bhb builds them for the site, and git does not keep `*.wasm`.
+
+| Bundle | Simulations | Functions | Moving figures |
+| --- | --- | --- | --- |
+
+A moving figure names its bundle with `sim: <code>` in its `figure.yaml`, and `bhb check` runs the checks of the figure on the bundle in Node (docs/figures.md).

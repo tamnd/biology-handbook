@@ -1,0 +1,215 @@
+# The notation registry that bhb reads (notation/registry.yaml): each symbol of the tables of symbols of the
+# chapters, once. The fields are latex, macro, args, meaning, concept, volume and local. A macro equal to the symbol
+# as the text writes it only names the symbol. A name in quantities.yaml and a meaning here are the same words.
+# `local` gives the meaning in another volume or chapter, for a letter that biology uses twice.
+#
+# Names are not symbols, so the text writes them outside math (docs/content-format.md, section 8):
+#   - A species is in italics, *Oryza sativa*, in full at the first use in a chapter and *O. sativa* after that. A genus is
+#     in italics too. A family, an order and a kingdom are upright. "sp." and "subsp." are upright.
+#   - A gene is in italics and its protein is upright: *TP53* and p53 in people, *Trp53* and p53 in mice, *lacZ* and LacZ in
+#     *Escherichia coli*. Capital letters follow the custom of the species.
+#   - An allele of a gene with a name is a superscript, as in w^+ for the normal allele and w for white eyes.
+#   - A sequence reads from the 5' end to the 3' end from left to right, and the letters are upright: 5'-ATG-3'.
+#   - A chromosome is a number or a letter, upright: chromosome 7, Xp22. A virus and a strain are upright: SARS-CoV-2, K-12.
+#   - An amino acid has three letters or one: Glu6Val and E6V name the same change.
+#   - A sign of charge follows the ion: $\mathrm{Na^+}$, $\mathrm{Ca^{2+}}$.
+#
+# The 39 symbols below are comments for now. bhb 0.1.0 accepts a symbol only when the folder of its `volume` is in content/,
+# and content/ has no volume folder yet. The pull request that adds the folder of a volume puts the entries of that volume
+# under `symbols:` and takes the "# " away.
+symbols: []
+
+#   # Cells and molecules (C1, F2, F5, M1)
+#   - latex: 'D'
+#     meaning: diffusion coefficient
+#     volume: C1
+#   - latex: 'r'
+#     meaning: radius of a cell
+#     volume: C1
+#     local:
+#       - scope: E2
+#         meaning: rate of recombination between two genes
+#       - scope: L2
+#         meaning: per-capita growth rate
+#       - scope: F4
+#         meaning: correlation coefficient
+#   - latex: 'c'
+#     meaning: amount concentration
+#     volume: F1
+#   - latex: 'J'
+#     meaning: flux of molecules through an area
+#     volume: C1
+#   - latex: '\Pi'
+#     macro: '\Pi'
+#     meaning: osmotic pressure
+#     volume: C1
+#   - latex: 'V_\mathrm{m}'
+#     macro: 'V_\mathrm{m}'
+#     meaning: membrane potential
+#     volume: C1
+#   - latex: 'K'
+#     meaning: equilibrium constant
+#     volume: F2
+#     local:
+#       - scope: L2
+#         meaning: carrying capacity
+#   - latex: '\mathrm{pH}'
+#     macro: '\mathrm{pH}'
+#     meaning: pH
+#     volume: F2
+#   - latex: 'k'
+#     meaning: first-order rate constant
+#     volume: F5
+#     local:
+#       - scope: F4
+#         meaning: number of groups in a comparison
+#   - latex: '\tau'
+#     macro: '\tau'
+#     meaning: time constant
+#     volume: F5
+#   - latex: 'K_\mathrm{M}'
+#     macro: 'K_\mathrm{M}'
+#     meaning: Michaelis constant
+#     concept: michaelis-constant
+#     volume: M1
+#   - latex: 'V_\mathrm{max}'
+#     macro: 'V_\mathrm{max}'
+#     meaning: maximal rate of an enzyme reaction
+#     volume: M1
+#   - latex: 'K_\mathrm{d}'
+#     macro: 'K_\mathrm{d}'
+#     meaning: dissociation constant
+#     volume: M1
+#   # Genetics (G1): alleles, crosses and strands
+#   - latex: 'A'
+#     meaning: the dominant allele of a gene; the small letter is the recessive allele
+#     volume: G1
+#     local:
+#       - scope: F1
+#         meaning: area
+#   - latex: 'a'
+#     meaning: the recessive allele of a gene; the capital letter is the dominant allele
+#     volume: G1
+#   - latex: '\times'
+#     macro: '\times'
+#     meaning: a cross between two parents, the mother first
+#     volume: G1
+#     local:
+#       - scope: F1
+#         meaning: multiplied by
+#       - scope: S1
+#         meaning: multiplied by
+#   - latex: 'F_1'
+#     macro: 'F_1'
+#     meaning: the first generation of the children of a cross
+#     volume: G1
+#   - latex: 'F_2'
+#     macro: 'F_2'
+#     meaning: the generation from a cross of the first generation with itself
+#     volume: G1
+#   - latex: 'X'
+#     meaning: the X chromosome
+#     volume: G1
+#   - latex: 'Y'
+#     meaning: the Y chromosome
+#     volume: G1
+#     local:
+#       - scope: M1
+#         meaning: fraction of sites with a ligand
+#   - latex: 'n'
+#     meaning: the number of chromosomes in an egg or a sperm; a body cell has 2n
+#     volume: G1
+#     local:
+#       - scope: F1
+#         meaning: amount of substance
+#       - scope: F4
+#         meaning: the number of independent units in a sample
+#   - latex: '5'''
+#     macro: '5'''
+#     meaning: the end of a strand of DNA or RNA with a free fifth carbon; a sequence is written from this end
+#     volume: G1
+#   - latex: '3'''
+#     macro: '3'''
+#     meaning: the end of a strand of DNA or RNA with a free third carbon; new letters join this end
+#     volume: G1
+#   # Statistics (F4)
+#   - latex: '\bar x'
+#     macro: '\bar x'
+#     meaning: the mean of a sample
+#     volume: F4
+#   - latex: 'p'
+#     meaning: the probability, with no real effect, of data at least as far from no effect as the data seen
+#     volume: F4
+#     local:
+#       - scope: E2
+#         meaning: allele frequency
+#       - scope: F2
+#         meaning: pressure
+#   - latex: 's'
+#     meaning: standard deviation of a sample
+#     volume: F4
+#     local:
+#       - scope: E2
+#         meaning: selection coefficient
+#   - latex: '\chi^2'
+#     macro: '\chi^2'
+#     meaning: the chi-squared statistic, the distance between counts and what a hypothesis expects
+#     volume: F4
+#   # Populations and evolution (E2, L2)
+#   - latex: 'N'
+#     meaning: number of individuals in a population
+#     volume: L2
+#   - latex: 'q'
+#     meaning: frequency of the other allele
+#     volume: E2
+#   - latex: 'N_\mathrm{e}'
+#     macro: 'N_\mathrm{e}'
+#     meaning: effective population size
+#     concept: effective-population-size
+#     volume: E2
+#   - latex: 'F_\mathrm{ST}'
+#     macro: 'F_\mathrm{ST}'
+#     meaning: fixation index
+#     concept: fixation-index
+#     volume: E2
+#   - latex: '\lambda'
+#     macro: '\lambda'
+#     meaning: finite growth rate for each time step
+#     volume: L2
+#   - latex: 'R_0'
+#     macro: 'R_0'
+#     meaning: net reproductive rate
+#     volume: L2
+#     local:
+#       - scope: H4
+#         meaning: number of new cases from one case, when nobody is immune
+#   # Bodies (A3, A8, B1, H2, P2)
+#   - latex: '\mu'
+#     macro: '\mu'
+#     meaning: specific growth rate
+#     volume: B1
+#     local:
+#       - scope: E2
+#         meaning: mutation rate
+#   - latex: 'T_\mathrm{d}'
+#     macro: 'T_\mathrm{d}'
+#     meaning: doubling time
+#     volume: B1
+#   - latex: '\Psi'
+#     macro: '\Psi'
+#     meaning: water potential
+#     concept: water-potential
+#     volume: P2
+#   - latex: 'Q_{10}'
+#     macro: 'Q_{10}'
+#     meaning: temperature coefficient of a rate
+#     volume: A3
+#   - latex: 'f_\mathrm{H}'
+#     macro: 'f_\mathrm{H}'
+#     meaning: heart rate
+#     volume: A8
+#   - latex: 't_{1/2}'
+#     macro: 't_{1/2}'
+#     meaning: drug half-life
+#     concept: drug-half-life
+#     volume: H2

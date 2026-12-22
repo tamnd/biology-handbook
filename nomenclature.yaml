@@ -1,0 +1,82 @@
+# The lists of names of Biology 3.0 (docs/plan/44-numbers-and-data.md, section "Names"): one pinned version of each list for this
+# edition of the handbook. The colophon of each book prints them. A change of a version is its own pull request.
+#
+# Fields of an entry:
+#   id         the name of the entry
+#   names_of   what the list names
+#   authority  the code or the list
+#   version    the version that this edition uses; a list with no version yet has a note
+#   date       optional: the date of the release, or the date on which we read the list
+#   url        the home page of the list; left out when the page did not answer on the day of the check
+#   licence    optional: what the licence allows us
+#   note       optional: how the text uses the list
+#
+# Rules for the text (docs/writing.md):
+#   - The common name comes first, then the scientific name once in each chapter. organisms.yaml gives both.
+#   - A gene symbol has the style of its species: *TP53* in people, *Trp53* in mice. molecules.yaml gives the form.
+#   - When a name has changed, the entry of organisms.yaml or molecules.yaml keeps the old name.
+
+- id: animals
+  names_of: animals
+  authority: International Code of Zoological Nomenclature (ICZN)
+  version: 4th edition, with its amendments
+  url: https://code.iczn.org/
+- id: plants-fungi-algae
+  names_of: algae, fungi and plants
+  authority: International Code of Nomenclature for algae, fungi, and plants
+  version: Madrid Code, the 18th code, 2025
+  url: https://www.iapt-taxon.org/
+- id: prokaryotes
+  names_of: bacteria and archaea
+  authority: International Code of Nomenclature of Prokaryotes (ICNP)
+  version: 2025 Revision
+  url: https://www.the-icsp.org/
+  note: Many pages still cite the revision of 2022.
+- id: uncultured-prokaryotes
+  names_of: bacteria and archaea known only from their DNA
+  authority: SeqCode
+  version: the code in force on the date
+  date: 2026-12-22
+  url: https://seqco.de/
+  note: The text says that nobody has grown the species, when that is so.
+- id: viruses
+  names_of: viruses
+  authority: International Committee on Taxonomy of Viruses (ICTV)
+  version: MSL41
+  url: https://ictv.global/msl
+  note: The text uses the common name of a virus. organisms.yaml can give the name of the species in a note.
+- id: species
+  names_of: species, as a check of the accepted name
+  authority: Catalogue of Life
+  version: release of 2026-12-04
+  date: 2026-12-04
+  url: https://www.catalogueoflife.org/
+- id: species-numbers
+  names_of: species, for the number in organisms.yaml
+  authority: NCBI Taxonomy
+  version: the date `taxonomy` in EDITION
+  url: https://www.ncbi.nlm.nih.gov/taxonomy
+- id: human-genes
+  names_of: human genes
+  authority: HUGO Gene Nomenclature Committee (HGNC)
+  version: the list as changed on 2026-12-18
+  date: 2026-12-22
+  url: https://www.genenames.org/
+- id: enzymes
+  names_of: enzymes, for the EC number
+  authority: Nomenclature Committee of the IUBMB, from the ENZYME file of Expasy
+  url: https://enzyme.expasy.org/
+  licence: CC BY 4.0
+  note: The version is the date of the file. The server did not answer on 2026-12-22, so the first pull request that uses an EC number adds the date.
+- id: gene-function
+  names_of: the function, the process and the place of a gene product
+  authority: Gene Ontology
+  version: release of 2026-07-26
+  date: 2026-07-26
+  url: https://geneontology.org/
+  licence: CC BY 4.0
+- id: human-anatomy
+  names_of: the parts of the human body
+  authority: Terminologia Anatomica, from the Federative International Programme for Anatomical Terminology
+  version: 2nd edition, 2019
+  licence: It seems to allow no changed version. The text may use its Latin terms one by one, and the Vietnamese terms are our own work.

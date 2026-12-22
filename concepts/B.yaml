@@ -1,0 +1,250 @@
+# The concept registry of shelf B, Microbes and viruses (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# The folder is made from the title of the chapter in the plan. A volume that picks a shorter folder name changes the home too.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# B10 to B16 have no concepts yet, because their chapters are not planned.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# B1 Microbiology
+- id: pure-culture
+  term:
+    en: pure culture
+    vi: chủng thuần khiết
+  home: B1/02-microbes-come-from-microbes
+  prerequisites: []
+- id: kochs-postulates
+  term:
+    en: 'Koch''s postulates'
+  home: B1/02-microbes-come-from-microbes
+  prerequisites: [pure-culture]
+- id: gram-stain
+  term:
+    en: Gram stain
+    vi: nhuộm Gram
+  home: B1/03-the-parts-of-a-bacterium
+  prerequisites: []
+- id: bacterial-cell-envelope
+  term:
+    en: bacterial cell envelope
+  home: B1/03-the-parts-of-a-bacterium
+  prerequisites: [gram-stain]
+- id: bacterial-growth-curve
+  term:
+    en: bacterial growth curve
+    vi: đường cong sinh trưởng
+  forms:
+    en: [growth curve]
+  home: B1/06-growth
+  prerequisites: [pure-culture]
+- id: viable-count
+  term:
+    en: viable count
+  home: B1/07-counting
+  prerequisites: [pure-culture]
+
+# B2 Virology
+- id: capsid
+  term:
+    en: capsid
+    vi: vỏ capsid
+  home: B2/02-shapes-from-few-parts
+  prerequisites: []
+- id: triangulation-number
+  term:
+    en: triangulation number
+  home: B2/02-shapes-from-few-parts
+  prerequisites: [capsid]
+- id: baltimore-class
+  term:
+    en: Baltimore class
+  forms:
+    en: [Baltimore classes]
+  home: B2/04-seven-ways-to-carry-genes
+  prerequisites: []
+- id: viral-tropism
+  term:
+    en: viral tropism
+  home: B2/05-getting-in
+  prerequisites: []
+- id: virus-receptor
+  term:
+    en: virus receptor
+  home: B2/05-getting-in
+  prerequisites: [viral-tropism]
+- id: viroid
+  term:
+    en: viroid
+  home: B2/15-viroids-satellites-and-prions
+  prerequisites: []
+- id: satellite-virus
+  term:
+    en: satellite virus
+  forms:
+    en: [satellite viruses]
+  home: B2/15-viroids-satellites-and-prions
+  prerequisites: []
+
+# B3 Microbial Physiology and Genetics
+- id: bacterial-growth-law
+  term:
+    en: bacterial growth law
+  home: B3/02-growth-laws
+  prerequisites: [bacterial-growth-curve]
+- id: proteome-allocation
+  term:
+    en: proteome allocation
+  home: B3/02-growth-laws
+  prerequisites: [bacterial-growth-law]
+- id: fluctuation-test
+  term:
+    en: fluctuation test
+  home: B3/08-find-genes-with-mutants
+  prerequisites: []
+- id: bacterial-conjugation
+  term:
+    en: bacterial conjugation
+    vi: tiếp hợp
+  home: B3/09-genes-on-the-move
+  prerequisites: []
+- id: bacterial-transformation
+  term:
+    en: bacterial transformation
+    vi: biến nạp
+  home: B3/09-genes-on-the-move
+  prerequisites: []
+- id: bacterial-transduction
+  term:
+    en: bacterial transduction
+    vi: tải nạp
+  home: B3/09-genes-on-the-move
+  prerequisites: []
+- id: bacterial-chemotaxis
+  term:
+    en: bacterial chemotaxis
+  home: B3/12-swim-toward-food
+  prerequisites: []
+- id: stringent-response
+  term:
+    en: stringent response
+  home: B3/13-hunger-and-stress
+  prerequisites: [bacterial-growth-law]
+- id: sporulation
+  term:
+    en: sporulation
+  home: B3/14-spores-and-other-new-shapes
+  prerequisites: []
+
+# B4 Protists and Parasites
+- id: protist
+  term:
+    en: protist
+  home: B4/01-a-drop-of-pond-water
+  prerequisites: []
+- id: parasite
+  term:
+    en: parasite
+  home: B4/10-what-a-parasite-is
+  prerequisites: []
+- id: parasite-life-cycle
+  term:
+    en: parasite life cycle
+  home: B4/12-malaria-and-its-relatives
+  prerequisites: [parasite]
+
+# B5 Microbial Ecology and Microbiomes
+- id: amplicon-sequencing
+  term:
+    en: amplicon sequencing
+  home: B5/02-read-a-community-from-its
+  prerequisites: []
+- id: reagent-contamination
+  term:
+    en: reagent contamination
+  home: B5/04-dirt-in-the-kit
+  prerequisites: [amplicon-sequencing]
+- id: compositional-data
+  term:
+    en: compositional data
+  home: B5/05-percent-is-not-amount
+  prerequisites: [amplicon-sequencing]
+- id: cross-feeding
+  term:
+    en: cross-feeding
+  home: B5/08-eat-share-poison
+  prerequisites: []
+- id: community-assembly
+  term:
+    en: community assembly
+  home: B5/09-rules-of-assembly
+  prerequisites: [cross-feeding]
+
+# B6 Bacterial Pathogenesis
+- id: nutritional-immunity
+  term:
+    en: nutritional immunity
+  home: B6/04-fight-for-iron
+  prerequisites: []
+- id: bacterial-toxin
+  term:
+    en: bacterial toxin
+  home: B6/05-toxins
+  prerequisites: []
+- id: bacterial-secretion-system
+  term:
+    en: bacterial secretion system
+  home: B6/06-needles-and-gates
+  prerequisites: [bacterial-cell-envelope]
+
+# B7 Antibiotics and Resistance
+- id: antibiotic-target
+  term:
+    en: antibiotic target
+  home: B7/01-a-drug-that-hits-them
+  prerequisites: []
+- id: antibiotic-resistance
+  term:
+    en: antibiotic resistance
+    vi: kháng kháng sinh
+  home: B7/08-how-bacteria-resist
+  prerequisites: [antibiotic-target]
+  first_met: S22
+- id: antibiotic-tolerance
+  term:
+    en: antibiotic tolerance
+  home: B7/10-survive-without-resistance
+  prerequisites: [antibiotic-resistance]
+- id: persister-cell
+  term:
+    en: persister cell
+  home: B7/10-survive-without-resistance
+  prerequisites: [antibiotic-tolerance]
+
+# B8 Archaea and Life at the Extremes
+- id: archaeal-lipid
+  term:
+    en: archaeal lipid
+  home: B8/02-built-from-other-lipids
+  prerequisites: []
+- id: methanogenesis
+  term:
+    en: methanogenesis
+  home: B8/05-methane
+  prerequisites: []
+- id: extremophile
+  term:
+    en: extremophile
+  home: B8/08-hot
+  prerequisites: []
+
+# B9 Molecular Virology
+- id: viral-fusion-protein
+  term:
+    en: viral fusion protein
+  home: B9/03-glycoproteins-and-fusion
+  prerequisites: [virus-receptor]
+- id: viral-replication-organelle
+  term:
+    en: viral replication organelle
+  home: B9/05-plus-strand-rna-viruses
+  prerequisites: [baltimore-class]

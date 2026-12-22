@@ -1,0 +1,538 @@
+# The concept registry of shelf L, Ecology and the living Earth (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# The folder is made from the title of the chapter in the plan. A volume that picks a shorter folder name changes the home too.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# The Living Planet Index has two entries: the idea in L3 and its mathematics in L13.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# L1 Ecology
+- id: biome
+  term:
+    en: biome
+    vi: khu sinh học
+  home: L1/02-climate-makes-biomes
+  prerequisites: []
+- id: limiting-resource
+  term:
+    en: limiting resource
+  home: L1/03-limits
+  prerequisites: []
+- id: ecological-niche
+  term:
+    en: ecological niche
+    vi: ổ sinh thái
+  forms:
+    en: [niche]
+  home: L1/04-the-niche
+  prerequisites: [limiting-resource]
+  first_met: S24
+- id: keystone-species
+  term:
+    en: keystone species
+    vi: loài chủ chốt
+  forms:
+    en: [keystone species]
+  home: L1/11-food-webs
+  prerequisites: []
+  first_met: S24
+- id: trophic-cascade
+  term:
+    en: trophic cascade
+  home: L1/11-food-webs
+  prerequisites: [keystone-species]
+- id: succession
+  term:
+    en: succession
+    vi: diễn thế sinh thái
+  home: L1/12-after-the-fire
+  prerequisites: [disturbance]
+- id: disturbance
+  term:
+    en: disturbance
+    vi: sự xáo trộn
+  home: L1/12-after-the-fire
+  prerequisites: []
+- id: trophic-level
+  term:
+    en: trophic level
+    vi: bậc dinh dưỡng
+  home: L1/15-energy
+  prerequisites: []
+  first_met: S24
+- id: energy-flow
+  term:
+    en: energy flow
+    vi: dòng năng lượng
+  home: L1/15-energy
+  prerequisites: [trophic-level]
+  first_met: S14
+
+# L2 Populations and Communities
+- id: exponential-growth
+  term:
+    en: exponential growth
+    vi: tăng trưởng theo tiềm năng sinh học
+  home: L2/01-counting-births-and-deaths
+  prerequisites: []
+- id: life-table
+  term:
+    en: life table
+  home: L2/02-life-tables
+  prerequisites: []
+  first_met: S27
+- id: euler-lotka-equation
+  term:
+    en: Euler-Lotka equation
+  home: L2/02-life-tables
+  prerequisites: [life-table]
+- id: net-reproductive-rate
+  term:
+    en: net reproductive rate
+  home: L2/02-life-tables
+  prerequisites: [life-table]
+- id: population-projection-matrix
+  term:
+    en: population projection matrix
+  forms:
+    en: [population projection matrices]
+  home: L2/03-matrices
+  prerequisites: [life-table]
+- id: logistic-growth
+  term:
+    en: logistic growth
+    vi: tăng trưởng trong môi trường có giới hạn
+  home: L2/04-crowding
+  prerequisites: [exponential-growth]
+- id: metapopulation
+  term:
+    en: metapopulation
+  home: L2/07-many-patches
+  prerequisites: []
+- id: lotka-volterra-competition
+  term:
+    en: Lotka-Volterra competition
+  home: L2/08-competition
+  prerequisites: [logistic-growth]
+- id: lotka-volterra-predation
+  term:
+    en: Lotka-Volterra predation
+  home: L2/09-predators-and-prey
+  prerequisites: [exponential-growth]
+- id: diversity-index
+  term:
+    en: diversity index
+    vi: chỉ số đa dạng
+  forms:
+    en: [diversity indices]
+  home: L2/12-measuring-diversity
+  prerequisites: []
+  first_met: S24
+- id: rarefaction
+  term:
+    en: rarefaction
+  home: L2/12-measuring-diversity
+  prerequisites: [diversity-index]
+- id: neutral-theory-of-biodiversity
+  term:
+    en: neutral theory of biodiversity
+  home: L2/14-chance
+  prerequisites: [diversity-index]
+
+# L3 Conservation Biology
+- id: red-list-category
+  term:
+    en: Red List category
+  forms:
+    en: [Red List categories]
+  home: L3/02-counting-loss
+  prerequisites: []
+- id: living-planet-index
+  term:
+    en: Living Planet Index
+  home: L3/03-the-mathematics-of-a-headline
+  prerequisites: []
+- id: population-viability-analysis
+  term:
+    en: population viability analysis
+  forms:
+    en: [population viability analyses]
+  home: L3/10-bad-luck
+  prerequisites: [red-list-category]
+- id: protected-area
+  term:
+    en: protected area
+    vi: khu bảo tồn
+  home: L3/12-protected-places
+  prerequisites: []
+- id: conservation-evidence
+  term:
+    en: conservation evidence
+  home: L3/16-evidence
+  prerequisites: []
+
+# L4 Marine and Freshwater Biology
+- id: photic-zone
+  term:
+    en: photic zone
+  home: L4/01-a-world-that-is-thick
+  prerequisites: []
+- id: phytoplankton
+  term:
+    en: phytoplankton
+    vi: thực vật phù du
+  home: L4/04-drifting-plants
+  prerequisites: [photic-zone]
+- id: zooplankton
+  term:
+    en: zooplankton
+    vi: động vật phù du
+  home: L4/05-drifting-animals
+  prerequisites: [phytoplankton]
+- id: fish-stock
+  term:
+    en: fish stock
+  home: L4/15-fishing
+  prerequisites: []
+- id: maximum-sustainable-yield
+  term:
+    en: maximum sustainable yield
+  home: L4/15-fishing
+  prerequisites: [fish-stock]
+
+# L5 Field Biology
+- id: field-notebook
+  term:
+    en: field notebook
+  home: L5/02-the-notebook
+  prerequisites: []
+- id: identification-key
+  term:
+    en: identification key
+  home: L5/05-how-to-name-a-thing
+  prerequisites: []
+- id: mark-and-recapture
+  term:
+    en: mark and recapture
+    vi: đánh dấu và bắt lại
+  home: L5/13-counting-what-hides
+  prerequisites: []
+- id: biological-record
+  term:
+    en: biological record
+  home: L5/15-records-that-last
+  prerequisites: [field-notebook]
+
+# L6 Ecosystems and Biogeochemistry
+- id: net-primary-production
+  term:
+    en: net primary production
+  home: L6/03-carbon-in
+  prerequisites: []
+- id: decomposition
+  term:
+    en: decomposition
+    vi: phân huỷ
+  home: L6/04-carbon-out
+  prerequisites: []
+- id: soil-organic-carbon
+  term:
+    en: soil organic carbon
+  home: L6/05-soil-carbon
+  prerequisites: [decomposition]
+- id: carbon-budget
+  term:
+    en: carbon budget
+  home: L6/06-net-exchange
+  prerequisites: [net-primary-production, decomposition]
+- id: nitrogen-cycle
+  term:
+    en: nitrogen cycle
+    vi: chu trình nitrogen
+  home: L6/07-nitrogen
+  prerequisites: []
+- id: phosphorus-cycle
+  term:
+    en: phosphorus cycle
+  home: L6/08-phosphorus-sulphur-and-the-rock
+  prerequisites: []
+- id: ecological-stoichiometry
+  term:
+    en: ecological stoichiometry
+  home: L6/09-ratios
+  prerequisites: [nitrogen-cycle, phosphorus-cycle]
+
+# L7 Theoretical Ecology
+- id: consumer-resource-model
+  term:
+    en: consumer-resource model
+  home: L7/05-consumers-and-resources
+  prerequisites: []
+- id: modern-coexistence-theory
+  term:
+    en: modern coexistence theory
+  home: L7/07-modern-coexistence
+  prerequisites: [consumer-resource-model]
+- id: invasion-wave
+  term:
+    en: invasion wave
+  home: L7/08-space
+  prerequisites: []
+- id: critical-patch-size
+  term:
+    en: critical patch size
+  home: L7/08-space
+  prerequisites: []
+
+# L8 Biogeography and Macroecology
+- id: island-biogeography
+  term:
+    en: island biogeography
+  home: L8/06-islands
+  prerequisites: []
+- id: species-area-relationship
+  term:
+    en: species-area relationship
+  home: L8/07-species-and-area
+  prerequisites: []
+- id: latitudinal-diversity-gradient
+  term:
+    en: latitudinal diversity gradient
+  home: L8/08-the-slope-to-the-equator
+  prerequisites: []
+- id: species-distribution-model
+  term:
+    en: species distribution model
+  home: L8/12-mapping-the-future
+  prerequisites: [ecological-niche]
+
+# L9 Quantitative Field Ecology
+- id: occupancy
+  term:
+    en: occupancy
+  forms:
+    en: [occupancies]
+  home: L9/05-occupancy
+  prerequisites: []
+- id: detection-probability
+  term:
+    en: detection probability
+  forms:
+    en: [detection probabilities]
+  home: L9/05-occupancy
+  prerequisites: [occupancy]
+- id: distance-sampling
+  term:
+    en: distance sampling
+  home: L9/07-distance-sampling
+  prerequisites: [detection-probability]
+- id: environmental-dna
+  term:
+    en: environmental DNA
+  home: L9/12-dna-from-water-soil
+  prerequisites: []
+
+# L10 Disease Ecology
+- id: macroparasite
+  term:
+    en: macroparasite
+  home: L10/02-from-one-animal
+  prerequisites: []
+- id: parasite-aggregation
+  term:
+    en: parasite aggregation
+  home: L10/02-from-one-animal
+  prerequisites: [macroparasite]
+- id: reservoir-host
+  term:
+    en: reservoir host
+  home: L10/05-many-hosts
+  prerequisites: []
+- id: dilution-effect
+  term:
+    en: dilution effect
+  home: L10/06-diversity-and-disease
+  prerequisites: [reservoir-host]
+- id: spillover
+  term:
+    en: spillover
+  home: L10/09-spillover
+  prerequisites: [reservoir-host]
+
+# L11 Soils, Forests and Farms
+- id: soil-structure
+  term:
+    en: soil structure
+  home: L11/01-what-soil-is
+  prerequisites: []
+- id: soil-fertility
+  term:
+    en: soil fertility
+  home: L11/05-fertility
+  prerequisites: [soil-structure]
+- id: agroecology
+  term:
+    en: agroecology
+  home: L11/14-the-whole-farm
+  prerequisites: [soil-fertility]
+
+# L12 Global Change Biology
+- id: detection-and-attribution
+  term:
+    en: detection and attribution
+  home: L12/02-detection-and-attribution
+  prerequisites: []
+- id: phenology
+  term:
+    en: phenology
+  forms:
+    en: [phenologies]
+  home: L12/03-timing
+  prerequisites: []
+- id: range-shift
+  term:
+    en: range shift
+  home: L12/04-moving
+  prerequisites: []
+
+# L13 The Biodiversity Crisis
+- id: background-extinction-rate
+  term:
+    en: background extinction rate
+  home: L13/02-the-background
+  prerequisites: []
+- id: living-planet-index-l13
+  term:
+    en: Living Planet Index
+  home: L13/06-the-living-planet-index
+  prerequisites: [living-planet-index]
+- id: biodiversity-trend
+  term:
+    en: biodiversity trend
+  home: L13/07-the-local-paradox
+  prerequisites: []
+
+# L14 The Ocean Biosphere
+- id: biological-carbon-pump
+  term:
+    en: biological carbon pump
+  home: L14/04-the-sinking-rain
+  prerequisites: [phytoplankton]
+- id: low-oxygen-zone
+  term:
+    en: low oxygen zone
+  forms:
+    en: [low oxygen zones]
+  home: L14/07-losing-breath
+  prerequisites: [biological-carbon-pump]
+
+# L15 Stability, Food Webs and Tipping Points
+- id: mays-bound
+  term:
+    en: 'May''s bound'
+  home: L15/02-mays-question
+  prerequisites: []
+- id: food-web-structure
+  term:
+    en: food web structure
+  home: L15/03-the-shape-of-real-webs
+  prerequisites: [mays-bound]
+- id: tipping-point
+  term:
+    en: tipping point
+  home: L15/08-two-states
+  prerequisites: []
+- id: early-warning-signal
+  term:
+    en: early warning signal
+  home: L15/10-early-warnings
+  prerequisites: [tipping-point]
+
+# L16 Movement Ecology
+- id: home-range
+  term:
+    en: home range
+  home: L16/07-home-ranges
+  prerequisites: []
+- id: step-selection
+  term:
+    en: step selection
+  home: L16/08-choice
+  prerequisites: [home-range]
+- id: migration-track
+  term:
+    en: migration track
+  home: L16/09-migration
+  prerequisites: []
+
+# L17 Rainforests and Coral Reefs
+- id: forest-gap
+  term:
+    en: forest gap
+  home: L17/03-gaps-and-giants
+  prerequisites: []
+- id: coral-bleaching
+  term:
+    en: coral bleaching
+    vi: tẩy trắng san hô
+  home: L17/08-bleaching
+  prerequisites: []
+- id: degree-heating-week
+  term:
+    en: degree heating week
+  home: L17/08-bleaching
+  prerequisites: [coral-bleaching]
+
+# L18 Metabolic Theory and Scaling
+- id: allometric-scaling
+  term:
+    en: allometric scaling
+  home: L18/02-the-language-of-power-laws
+  prerequisites: []
+- id: temperature-dependence-of-metabolism
+  term:
+    en: temperature dependence of metabolism
+  home: L18/07-heat
+  prerequisites: []
+
+# L19 Restoration, Rewilding and De-Extinction
+- id: ecological-restoration
+  term:
+    en: ecological restoration
+    vi: phục hồi sinh thái
+  home: L19/01-what-is-repaired
+  prerequisites: []
+- id: rewilding
+  term:
+    en: rewilding
+  home: L19/08-rewilding
+  prerequisites: [ecological-restoration]
+- id: de-extinction
+  term:
+    en: de-extinction
+  home: L19/11-de-extinction
+  prerequisites: []
+
+# L20 Coevolution and Species Interactions
+- id: coevolution
+  term:
+    en: coevolution
+    vi: đồng tiến hoá
+  home: L20/01-what-counts-as-coevolution
+  prerequisites: []
+- id: arms-race
+  term:
+    en: arms race
+  home: L20/02-arms-races
+  prerequisites: [coevolution]
+- id: mutualism
+  term:
+    en: mutualism
+    vi: cộng sinh
+  home: L20/07-partners
+  prerequisites: [coevolution]
+- id: geographic-mosaic-of-coevolution
+  term:
+    en: geographic mosaic of coevolution
+  home: L20/10-the-mosaic
+  prerequisites: [coevolution]

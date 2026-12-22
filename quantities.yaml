@@ -1,0 +1,386 @@
+# The quantities of Biology 3.0 (docs/content-format.md, section 6, and docs/plan/44-numbers-and-data.md).
+#
+# The units check of `bhb check` reads this file. It finds the dimension of each symbol of a labelled display, and of each display of a law, a model, a definition, a derivation, an example and an estimate. Then it checks that both sides of each equation have the same dimension.
+#
+# Each entry has these fields:
+#
+#   symbol: the symbol as the text writes it in math, as c, K_\mathrm{M} or \Psi
+#   name:   the name of the quantity, in plain words with no formula; i18n/vi/quantities.yaml gives it in Vietnamese
+#   dim:    the dimension in the seven base dimensions of ISO 80000, as M L^2 T^-2; 1 for a pure number
+#           L length, M mass, T time, I electric current, Θ temperature, N amount of substance, J luminous intensity
+#   unit:   the SI unit in the form of \qty{}{}, as m/s or mol/(L s); 1 for a pure number
+#   home:   the volume that defines the quantity, as C1, or a chapter folder of it, as C1/02-why-cells-are-small
+#
+# And these fields when they are needed:
+#
+#   chapters: the other chapter folders where an entry of a chapter holds, as [C1/05-the-skin-of-the-cell, C1/06-in-and-out]
+#   global:   true when an entry of a chapter holds everywhere, as an entry of a volume
+#
+# How bhb finds a symbol:
+#
+# - A symbol with a mark (a dot, a bar, a hat, a tilde or a prime) takes its own entry first, as \dot Q for the blood that the heart pumps in L/min. Give it an entry with the mark: \dot Q, \bar v, \hat x, \tilde x or v'. With no entry of its own, it takes the entry of its letter, and a dot is a time derivative: \dot{N} is a number of individuals in each second.
+# - Bold and an arrow do not change the dimension: \mathbf{F} and \vec{F} are F.
+# - A subscript that is not in this file takes the entry of its letter: N_0 and N_\mathrm{max} are numbers of individuals. Give a subscript its own entry when its dimension differs, as V_\mathrm{m} for the membrane potential and V for a volume.
+# - A constant of constants.yaml needs no entry here: \varepsilon_0 and k_\mathrm{B} come from there.
+# - One symbol can have more than one entry with different homes, as K for an equilibrium constant (F2) and for a carrying capacity (L2). A file takes the entry of its own chapter first, then of its volume, then of a prerequisite volume. An entry of a chapter holds only in that chapter and in the chapters of its field `chapters`.
+#
+# A number of individuals, a number of cells and a number of molecules are pure numbers, so a growth rate has the dimension T^-1. An amount in mol has the dimension N.
+#
+# Add the quantities of a chapter in the pull request of the chapter. Keep the order of the volumes and, in a volume, the order of the chapters.
+
+# S24 Ecology and Conservation
+
+- symbol: 'N'
+  name: number of individuals in a population
+  dim: 1
+  unit: 1
+  home: S24
+
+# F1 Biology by the Numbers
+
+- symbol: L
+  name: length of a cell or a body
+  dim: L
+  unit: m
+  home: F1
+- symbol: A
+  name: area
+  dim: L^2
+  unit: m^2
+  home: F1
+- symbol: V
+  name: volume
+  dim: L^3
+  unit: m^3
+  home: F1
+- symbol: t
+  name: time
+  dim: T
+  unit: s
+  home: F1
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: F1
+- symbol: '\rho'
+  name: density
+  dim: M L^-3
+  unit: kg/m^3
+  home: F1
+- symbol: 'n'
+  name: amount of substance
+  dim: N
+  unit: mol
+  home: F1
+- symbol: c
+  name: amount concentration
+  dim: N L^-3
+  unit: mol/L
+  home: F1
+- symbol: P
+  name: power
+  dim: M L^2 T^-3
+  unit: W
+  home: F1
+
+# F2 Chemistry for Biology
+
+- symbol: T
+  name: temperature
+  dim: Θ
+  unit: K
+  home: F2
+- symbol: p
+  name: pressure
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: F2
+- symbol: M
+  name: molar mass
+  dim: M N^-1
+  unit: g/mol
+  home: F2
+- symbol: '\Delta G'
+  name: molar Gibbs free energy change
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: F2
+- symbol: '\Delta H'
+  name: molar enthalpy change
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: F2
+- symbol: '\Delta S'
+  name: molar entropy change
+  dim: M L^2 T^-2 Θ^-1 N^-1
+  unit: J/(mol K)
+  home: F2
+- symbol: K
+  name: equilibrium constant
+  dim: 1
+  unit: 1
+  home: F2
+- symbol: '\mathrm{pH}'
+  name: pH
+  dim: 1
+  unit: 1
+  home: F2
+- symbol: E
+  name: electrode potential
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: F2
+
+# F5 Mathematical Models in Biology
+
+- symbol: '\tau'
+  name: time constant
+  dim: T
+  unit: s
+  home: F5
+- symbol: k
+  name: first-order rate constant
+  dim: T^-1
+  unit: 1/s
+  home: F5
+
+# M1 Proteins and Enzymes
+
+- symbol: v
+  name: rate of an enzyme reaction
+  dim: N L^-3 T^-1
+  unit: mol/(L s)
+  home: M1
+- symbol: 'V_\mathrm{max}'
+  name: maximal rate of an enzyme reaction
+  dim: N L^-3 T^-1
+  unit: mol/(L s)
+  home: M1
+- symbol: 'K_\mathrm{M}'
+  name: Michaelis constant
+  dim: N L^-3
+  unit: mol/L
+  home: M1
+- symbol: 'K_\mathrm{d}'
+  name: dissociation constant
+  dim: N L^-3
+  unit: mol/L
+  home: M1
+- symbol: 'k_\mathrm{cat}'
+  name: turnover number
+  dim: T^-1
+  unit: 1/s
+  home: M1
+- symbol: 'n_\mathrm{H}'
+  name: Hill coefficient
+  dim: 1
+  unit: 1
+  home: M1
+- symbol: 'Y'
+  name: fraction of sites with a ligand
+  dim: 1
+  unit: 1
+  home: M1
+
+# C1 Cell Biology
+
+- symbol: D
+  name: diffusion coefficient
+  dim: L^2 T^-1
+  unit: m^2/s
+  home: C1
+- symbol: r
+  name: radius of a cell
+  dim: L
+  unit: m
+  home: C1
+- symbol: J
+  name: flux of molecules through an area
+  dim: N L^-2 T^-1
+  unit: mol/(m^2 s)
+  home: C1
+- symbol: '\eta'
+  name: dynamic viscosity
+  dim: M L^-1 T^-1
+  unit: Pa s
+  home: C1
+- symbol: 'P_\mathrm{m}'
+  name: permeability of a membrane
+  dim: L T^-1
+  unit: m/s
+  home: C1
+- symbol: 'V_\mathrm{m}'
+  name: membrane potential
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: C1
+- symbol: '\Pi'
+  name: osmotic pressure
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: C1
+
+# B1 Microbiology
+
+- symbol: '\mu'
+  name: specific growth rate
+  dim: T^-1
+  unit: 1/s
+  home: B1
+- symbol: 'T_\mathrm{d}'
+  name: doubling time
+  dim: T
+  unit: s
+  home: B1
+
+# P2 Plant Physiology
+
+- symbol: '\Psi'
+  name: water potential
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: P2
+- symbol: 'g_\mathrm{s}'
+  name: stomatal conductance
+  dim: N L^-2 T^-1
+  unit: mol/(m^2 s)
+  home: P2
+- symbol: 'A_\mathrm{n}'
+  name: net carbon dioxide assimilation rate
+  dim: N L^-2 T^-1
+  unit: mol/(m^2 s)
+  home: P2
+- symbol: 'E_\mathrm{l}'
+  name: transpiration rate of a leaf
+  dim: N L^-2 T^-1
+  unit: mol/(m^2 s)
+  home: P2
+
+# A3 Animal Physiology
+
+- symbol: B
+  name: metabolic rate of an animal
+  dim: M L^2 T^-3
+  unit: W
+  home: A3
+- symbol: 'Q_{10}'
+  name: temperature coefficient of a rate
+  dim: 1
+  unit: 1
+  home: A3
+
+# A8 Heart, Lungs and Kidneys
+
+- symbol: 'f_\mathrm{H}'
+  name: heart rate
+  dim: T^-1
+  unit: 1/min
+  home: A8
+- symbol: 'V_\mathrm{s}'
+  name: stroke volume
+  dim: L^3
+  unit: mL
+  home: A8
+- symbol: '\dot Q'
+  name: cardiac output
+  dim: L^3 T^-1
+  unit: L/min
+  home: A8
+- symbol: '\dot V_{\mathrm{O}_2}'
+  name: oxygen uptake
+  dim: L^3 T^-1
+  unit: L/min
+  home: A8
+- symbol: 'R_\mathrm{f}'
+  name: resistance to blood flow
+  dim: M L^-4 T^-1
+  unit: Pa s/m^3
+  home: A8
+
+# N1 Neuroscience
+
+- symbol: 'E_\mathrm{ion}'
+  name: equilibrium potential of an ion
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: N1
+- symbol: 'g_\mathrm{ion}'
+  name: conductance of a membrane for an ion
+  dim: M^-1 L^-2 T^3 I^2
+  unit: S
+  home: N1
+- symbol: 'C_\mathrm{m}'
+  name: capacitance of a membrane
+  dim: M^-1 L^-2 T^4 I^2
+  unit: F
+  home: N1
+
+# H2 Pharmacology
+
+- symbol: 'V_\mathrm{D}'
+  name: volume of distribution
+  dim: L^3
+  unit: L
+  home: H2
+- symbol: '\mathrm{CL}'
+  name: drug clearance
+  dim: L^3 T^-1
+  unit: L/h
+  home: H2
+- symbol: 't_{1/2}'
+  name: drug half-life
+  dim: T
+  unit: h
+  home: H2
+
+# E2 Population Genetics
+
+- symbol: p
+  name: allele frequency
+  dim: 1
+  unit: 1
+  home: E2
+- symbol: q
+  name: frequency of the other allele
+  dim: 1
+  unit: 1
+  home: E2
+- symbol: s
+  name: selection coefficient
+  dim: 1
+  unit: 1
+  home: E2
+- symbol: 'N_\mathrm{e}'
+  name: effective population size
+  dim: 1
+  unit: 1
+  home: E2
+- symbol: 'F_\mathrm{ST}'
+  name: fixation index
+  dim: 1
+  unit: 1
+  home: E2
+
+# L2 Populations and Communities
+
+- symbol: r
+  name: per-capita growth rate
+  dim: T^-1
+  unit: 1/a
+  home: L2
+- symbol: K
+  name: carrying capacity
+  dim: 1
+  unit: 1
+  home: L2
+- symbol: R_0
+  name: net reproductive rate
+  dim: 1
+  unit: 1
+  home: L2
+- symbol: '\lambda'
+  name: finite growth rate for each time step
+  dim: 1
+  unit: 1
+  home: L2

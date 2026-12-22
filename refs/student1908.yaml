@@ -1,0 +1,12 @@
+key: student1908
+type: article
+authors: [Student]
+title: The Probable Error of a Mean
+journal: Biometrika
+volume: 6
+number: 1
+year: 1908
+pages: '1-25'
+doi: 10.2307/2331554
+open: false
+note: The t distribution, from a brewer who had small samples. The author is William Sealy Gosset.
