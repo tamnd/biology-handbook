@@ -6,7 +6,7 @@ You cannot see a mitochondrion at work with a kitchen lens. But you can see what
 
 Baker's yeast (*Saccharomyces cerevisiae*) is a single cell with a nucleus and its own mitochondria. Give it warm water and sugar and it wakes, feeds and gives off gas within minutes. The gas blows up a balloon on the neck of a bottle, and the width of the balloon tells you how much gas has come off. Nobody has done this lab with our kit yet, so the result shown here is simulated, and its caption says so.
 
-::: figure fig:lab-setup {fig=c1-09-lab-setup width=0.95 alt="Four small bottles in a row, each standing in a bowl of water. Each bottle holds a cloudy liquid of yeast and sugar, with a balloon stretched over its neck. The four bowls are labelled cold, cool, warm and hot, with thermometers reading about 10, 20, 35 and 55 degrees. The warm bottle has the largest balloon; the hot one has a small balloon; the cold one is nearly flat."}
+::: figure fig:c1-09-lab-setup {fig=c1-09-lab-setup width=0.95 alt="Four small bottles in a row, each standing in a bowl of water. Each bottle holds a cloudy liquid of yeast and sugar, with a balloon stretched over its neck. The four bowls are labelled cold, cool, warm and hot, with thermometers reading about 10, 20, 35 and 55 degrees. The warm bottle has the largest balloon; the hot one has a small balloon; the cold one is nearly flat."}
 Four bottles of yeast and sugar, each in a water bath at a different temperature, each with a balloon to catch the gas. Measure the balloon across its widest part.
 :::
 
@@ -37,12 +37,12 @@ An adult heats the water. The hot bath must be no hotter than the hand can bear,
 *Next.* The warm bottle beats the hot one. Suggest why the yeast makes less gas when it is too hot, using what you know about proteins. Then plan a run with baths every five degrees between warm and hot, to find the best temperature.
 :::
 
-@fig:lab-gas shows a simulated result. The warm bath gives the most gas. The cold bath gives little, because every step inside the cell runs slower in the cold, as you saw with diffusion in Chapter 2 of this volume. The hot bath also gives little, and for a different reason: too much heat spoils the shape of the proteins that do the work, and spoiled proteins cannot work at all. So the gas rises with warmth up to a point and then falls, and the best temperature lies in between.
+@fig:c1-09-lab-gas shows a simulated result. The warm bath gives the most gas. The cold bath gives little, because every step inside the cell runs slower in the cold, as you saw with diffusion in Chapter 2 of this volume. The hot bath also gives little, and for a different reason: too much heat spoils the shape of the proteins that do the work, and spoiled proteins cannot work at all. So the gas rises with warmth up to a point and then falls, and the best temperature lies in between.
 
-::: figure fig:lab-gas {fig=c1-09-lab-gas width=0.7 alt="A chart with time in minutes across, from 0 to 60, and balloon width in centimetres up, from 0 to 12. Four curves rise from zero. The warm curve rises fastest and reaches about 11. The cool curve reaches about 6. The hot curve rises a little then flattens at about 3. The cold curve barely leaves the bottom, at about 1. The numbers are simulated."}
+::: figure fig:c1-09-lab-gas {fig=c1-09-lab-gas width=0.7 alt="A chart with time in minutes across, from 0 to 60, and balloon width in centimetres up, from 0 to 12. Four curves rise from zero. The warm curve rises fastest and reaches about 11. The cool curve reaches about 6. The hot curve rises a little then flattens at about 3. The cold curve barely leaves the bottom, at about 1. The numbers are simulated."}
 A simulated result of @lab:yeast-balloon. The warm bottle gives the most gas; the hot bottle starts and then stalls; the cold bottle barely moves. The numbers are made up for this book.
 :::
 
-::: check chk:why-control
+::: check chk:c1-09-why-control
 The control bottle holds sugar and warm water but no yeast. Its balloon stays flat. What would you have to worry about if its balloon had grown?
 :::

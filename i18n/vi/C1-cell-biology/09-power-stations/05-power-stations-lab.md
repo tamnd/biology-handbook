@@ -1,6 +1,6 @@
 ---
 title: Bắt lấy hơi thở của nấm men
-source: content/C1-cell-biology/09-power-stations/05-lab.md
+source: content/C1-cell-biology/09-power-stations/05-power-stations-lab.md
 source_hash:
 translator: agent:vi-2027-01
 reviewed_by: ""
@@ -10,7 +10,7 @@ Bạn không thể nhìn thấy một ty thể đang làm việc bằng một ch
 
 Nấm men bánh mì (*Saccharomyces cerevisiae*) là một tế bào đơn có nhân và có ty thể riêng của nó. Cho nó nước ấm và đường thì nó thức dậy, ăn và thải khí trong vài phút. Khí thổi phồng một quả bóng bay trên cổ chai, và bề rộng của quả bóng cho bạn biết đã có bao nhiêu khí thoát ra. Chưa ai làm bài thực hành này với bộ dụng cụ của chúng ta, nên kết quả nêu ở đây là mô phỏng, và chú thích của nó nói rõ như vậy.
 
-::: figure fig:lab-setup {fig=c1-09-lab-setup width=0.95 alt="Bốn chai nhỏ xếp thành hàng, mỗi chai đứng trong một chậu nước. Mỗi chai chứa một chất lỏng đục gồm nấm men và đường, với một quả bóng bay căng trên cổ chai. Bốn chậu được ghi nhãn lạnh, mát, ấm và nóng, với các nhiệt kế chỉ khoảng 10, 20, 35 và 55 độ. Chai ấm có quả bóng lớn nhất; chai nóng có quả bóng nhỏ; chai lạnh gần như xẹp."}
+::: figure fig:c1-09-lab-setup {fig=c1-09-lab-setup width=0.95 alt="Bốn chai nhỏ xếp thành hàng, mỗi chai đứng trong một chậu nước. Mỗi chai chứa một chất lỏng đục gồm nấm men và đường, với một quả bóng bay căng trên cổ chai. Bốn chậu được ghi nhãn lạnh, mát, ấm và nóng, với các nhiệt kế chỉ khoảng 10, 20, 35 và 55 độ. Chai ấm có quả bóng lớn nhất; chai nóng có quả bóng nhỏ; chai lạnh gần như xẹp."}
 Bốn chai nấm men và đường, mỗi chai trong một bể nước ở một nhiệt độ khác nhau, mỗi chai có một quả bóng bay để bắt khí. Đo quả bóng ở chỗ rộng nhất của nó.
 :::
 
@@ -41,12 +41,12 @@ Một người lớn đun nước. Bể nóng không được nóng hơn mức m
 *Tiếp theo.* Chai ấm thắng chai nóng. Hãy nêu vì sao nấm men sinh ít khí hơn khi quá nóng, dùng điều bạn biết về protein. Rồi hãy lên kế hoạch một lần chạy với các bể cách nhau năm độ giữa ấm và nóng, để tìm nhiệt độ tốt nhất.
 :::
 
-@fig:lab-gas cho thấy một kết quả mô phỏng. Bể ấm cho nhiều khí nhất. Bể lạnh cho ít khí, vì mọi bước bên trong tế bào chạy chậm hơn khi lạnh, như bạn đã thấy với khuếch tán ở Chương 2 của tập này. Bể nóng cũng cho ít khí, và vì một lý do khác: quá nhiều nhiệt làm hỏng hình dạng của những protein làm việc, và protein bị hỏng thì không thể làm việc được. Vậy khí tăng theo độ ấm cho đến một điểm rồi giảm, và nhiệt độ tốt nhất nằm ở khoảng giữa.
+@fig:c1-09-lab-gas cho thấy một kết quả mô phỏng. Bể ấm cho nhiều khí nhất. Bể lạnh cho ít khí, vì mọi bước bên trong tế bào chạy chậm hơn khi lạnh, như bạn đã thấy với khuếch tán ở Chương 2 của tập này. Bể nóng cũng cho ít khí, và vì một lý do khác: quá nhiều nhiệt làm hỏng hình dạng của những protein làm việc, và protein bị hỏng thì không thể làm việc được. Vậy khí tăng theo độ ấm cho đến một điểm rồi giảm, và nhiệt độ tốt nhất nằm ở khoảng giữa.
 
-::: figure fig:lab-gas {fig=c1-09-lab-gas width=0.7 alt="Một biểu đồ với thời gian theo phút ở trục ngang, từ 0 đến 60, và bề rộng quả bóng theo centimet ở trục dọc, từ 0 đến 12. Bốn đường cong đi lên từ không. Đường ấm đi lên nhanh nhất và đạt khoảng 11. Đường mát đạt khoảng 6. Đường nóng đi lên một chút rồi dừng lại ở khoảng 3. Đường lạnh gần như không rời khỏi đáy, ở khoảng 1. Các con số là mô phỏng."}
+::: figure fig:c1-09-lab-gas {fig=c1-09-lab-gas width=0.7 alt="Một biểu đồ với thời gian theo phút ở trục ngang, từ 0 đến 60, và bề rộng quả bóng theo centimet ở trục dọc, từ 0 đến 12. Bốn đường cong đi lên từ không. Đường ấm đi lên nhanh nhất và đạt khoảng 11. Đường mát đạt khoảng 6. Đường nóng đi lên một chút rồi dừng lại ở khoảng 3. Đường lạnh gần như không rời khỏi đáy, ở khoảng 1. Các con số là mô phỏng."}
 Một kết quả mô phỏng của @lab:yeast-balloon. Chai ấm cho nhiều khí nhất; chai nóng khởi đầu rồi khựng lại; chai lạnh gần như không nhúc nhích. Các con số được dựng ra cho sách này.
 :::
 
-::: check chk:why-control
+::: check chk:c1-09-why-control
 Chai đối chứng chứa đường và nước ấm nhưng không có nấm men. Quả bóng của nó vẫn xẹp. Bạn sẽ phải lo điều gì nếu quả bóng của nó đã phồng lên?
 :::

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Bạn đã sẵn sàng chưa?
 
-::: answer chk:ready
+::: answer chk:c1-09-ready
 1. Một tế bào là đơn vị nhỏ nhất sống tự mình hoặc sống như một phần của một cơ thể. Một bản thiết kế có một nhân giữ DNA; bản kia, bản thiết kế vi khuẩn, không có nhân.
 2. ATP. Động cơ phá nó để đi mỗi bước.
 3. Khuếch tán là sự lan của các phân tử do chuyển động ngẫu nhiên. Một chất khí qua một vách mỏng nhanh hơn vì nó có ít quãng đường để qua hơn, và thời gian khuếch tán tăng theo bình phương quãng đường.
@@ -49,11 +49,11 @@ Không. Một tế bào không thể dựng một lục lạp từ không có g�
 DNA của nó là một vòng, không phải một sợi, và nó nằm trong *matrix* chứ không trong nhân. Cả hai đều giống một vi khuẩn và khác DNA của nhân.
 :::
 
-::: answer chk:why-control
+::: answer chk:c1-09-why-control
 Nếu quả bóng đối chứng đã phồng lên, một phần khí sẽ đến từ đường và nước một mình, hoặc từ một chỗ rò, chứ không phải từ nấm men. Khi đó tôi không thể tin rằng khí trong các chai khác là hơi thở của nấm men.
 :::
 
-::: answer chk:recall
+::: answer chk:c1-09-recall
 1. Vì cơ thể chỉ giữ \qty{50}{g} ATP nhưng tiêu \qty{65}{kg} một ngày, nên nó chảy nhanh, không được trữ.
 2. Màng ngoài trơn nhẵn và màng trong gấp nếp; các cỗ máy ngồi trên màng trong, gấp nếp để cho một bề mặt lớn.
 3. Nó tháo rời thức ăn và chuyển các electron được giải phóng cho oxygen; nó thải ra carbon dioxide (và nước).

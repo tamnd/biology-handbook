@@ -13,8 +13,8 @@ reviewed_by: ""
 - Một ty thể và một lục lạp mỗi cái đều từng là một vi khuẩn sống tự do (@prin:endosymbiosis). Bốn dấu hiệu ủng hộ điều này: mỗi cái giữ vòng DNA riêng của nó, mỗi cái có một lớp màng đôi, mỗi cái đọc gene của nó bằng cỗ máy kiểu vi khuẩn, và mỗi cái chỉ sinh ra bằng cách tách.
 - Vòng ty thể người là \qty{16569}{bp} với 37 gene; vòng lục lạp cây thuốc lá là \qty{155844}{bp}. Vậy mà một ty thể cần khoảng 1,136 protein, chỉ 13 trong số đó từ vòng của riêng nó. Phần còn lại đã chuyển sang nhân qua một thời gian dài (@ev:genes-moved).
 - Nấm men thải ra carbon dioxide khi nó ăn, nhanh nhất ở một nhiệt độ ấm, chậm hơn khi lạnh và chậm lại lần nữa khi quá nóng (@lab:yeast-balloon).
-- Từ một phân tử ATP tới cả hành tinh, cùng một vòng quay: ánh sáng dựng đường và đường bị đốt lấy ATP (@sec:across-scales).
-- Năng lượng không được tạo ra mà được chuyển; ATP là một đồng tiền, không phải một bồn; và lục lạp thuộc về thực vật, không phải động vật (@sec:wrong-ideas).
+- Từ một phân tử ATP tới cả hành tinh, cùng một vòng quay: ánh sáng dựng đường và đường bị đốt lấy ATP (@sec:power-stations-across-scales).
+- Năng lượng không được tạo ra mà được chuyển; ATP là một đồng tiền, không phải một bồn; và lục lạp thuộc về thực vật, không phải động vật (@sec:power-stations-wrong-ideas).
 
 @fig:summary-energy đặt cả chương trên một hàng.
 
@@ -46,7 +46,7 @@ Cả chương trong một bức tranh. Che các nhãn lại và gọi tên mỗi
 
 Gấp sách lại và trả lời ra giấy. Hai câu hỏi cuối quay về các chương trước.
 
-::: check chk:recall
+::: check chk:c1-09-recall
 1. Vì sao ATP được gọi là một đồng tiền chứ không phải một kho? Dùng một con số.
 2. Gọi tên hai màng của một ty thể. Các cỗ máy ATP ngồi trên màng nào, và vì sao nó gấp nếp?
 3. Bằng lời giản dị, một ty thể làm gì với thức ăn, và nó thải ra chất khí nào?

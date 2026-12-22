@@ -4,7 +4,7 @@ title: Solutions
 
 ## Are you ready?
 
-::: answer chk:ready
+::: answer chk:c1-09-ready
 1. A cell is the smallest unit that lives by itself or as a part of a body. One plan has a nucleus that holds the DNA; the other, the bacterial plan, has no nucleus.
 2. ATP. The motor breaks it to take each step.
 3. Diffusion is the spread of molecules by random motion. A gas crosses a thin wall faster because it has less distance to cross, and diffusion time grows with the square of the distance.
@@ -45,11 +45,11 @@ No. A cell cannot build a chloroplast from nothing, even with the plans in its n
 Its DNA is a ring, not a thread, and it sits in the matrix and not in the nucleus. Both are like a bacterium and unlike the DNA of the nucleus.
 :::
 
-::: answer chk:why-control
+::: answer chk:c1-09-why-control
 If the control balloon had grown, some gas would be coming from the sugar and water by itself, or from a leak, and not from the yeast. Then I could not trust that the gas in the other bottles was the breath of the yeast.
 :::
 
-::: answer chk:recall
+::: answer chk:c1-09-recall
 1. Because the body holds only \qty{50}{g} of it but spends \qty{65}{kg} a day, so it is in fast flow, not stored.
 2. The smooth outer skin and the folded inner skin; the machines sit on the inner one, folded to give a large surface.
 3. It takes food apart and passes the freed electrons to oxygen; it gives off carbon dioxide (and water).

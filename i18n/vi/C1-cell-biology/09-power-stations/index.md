@@ -6,7 +6,7 @@ translator: agent:vi-2027-01
 reviewed_by: ""
 ---
 
-::: figure fig:opening-power {fig=c1-09-opening-power width=1 alt="Một ty thể cắt mở, vẽ từ một ảnh chụp cắt lớp điện tử. Một màng ngoài trơn nhẵn bọc cả thân. Một màng trong nằm ngay bên dưới nó và gấp sâu vào bên trong thành nhiều ngăn mỏng. Khoảng không giữa các nếp gấp chứa đầy một chất xám mịn, trong đó có một vòng DNA nhỏ và nhiều hạt sẫm màu li ti."}
+::: figure fig:c1-09-opening-power {fig=c1-09-opening-power width=1 alt="Một ty thể cắt mở, vẽ từ một ảnh chụp cắt lớp điện tử. Một màng ngoài trơn nhẵn bọc cả thân. Một màng trong nằm ngay bên dưới nó và gấp sâu vào bên trong thành nhiều ngăn mỏng. Khoảng không giữa các nếp gấp chứa đầy một chất xám mịn, trong đó có một vòng DNA nhỏ và nhiều hạt sẫm màu li ti."}
 Một ty thể, cắt mở. Lớp màng ngoài trơn nhẵn. Lớp màng trong gấp lại thành những ngăn sâu, và gần như toàn bộ ATP của tế bào được tạo ra trên chúng. Bên trong có một vòng DNA và những hạt đọc vòng đó. Cả hai đều là dấu vết của một quá khứ vi khuẩn.
 :::
 
@@ -32,7 +32,7 @@ Sau chương này bạn có thể:
 
 Hãy trả lời bốn câu hỏi này trước. Nếu một câu trả lời không đến, hãy đọc lại chỗ được nêu tên sau câu hỏi. Các câu trả lời ở đầu phần lời giải.
 
-::: check chk:ready
+::: check chk:c1-09-ready
 1. Tế bào là gì, và bạn đã gặp hai bản thiết kế tế bào nào: loại có nhân và loại không có nhân? (Chương 3 của tập này, và Tập S17.)
 2. Một protein động cơ bước dọc một đường ray bên trong tế bào và mang một tải. Nó tiêu gì để đi mỗi bước? (Chương 7 của tập này gọi tên nó.)
 3. Khuếch tán là gì, và vì sao một chất khí qua một vách mỏng nhanh hơn qua một vách dày? (Chương 6 của tập này.)
@@ -41,9 +41,9 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu trả lời kh
 
 ## Bản đồ của chương
 
-Lối đi qua chương ở @fig:chapter-map. Ba chặng đầu gặp hai trạm và nhiên liệu của chúng. Chặng thứ tư gom bằng chứng về một quá khứ vi khuẩn. Bài thực hành đứng sau nó, nhưng bạn có thể bắt đầu ngay hôm nay, vì nấm men cần khoảng một giờ để làm đầy một quả bóng bay.
+Lối đi qua chương ở @fig:c1-09-chapter-map. Ba chặng đầu gặp hai trạm và nhiên liệu của chúng. Chặng thứ tư gom bằng chứng về một quá khứ vi khuẩn. Bài thực hành đứng sau nó, nhưng bạn có thể bắt đầu ngay hôm nay, vì nấm men cần khoảng một giờ để làm đầy một quả bóng bay.
 
-::: figure fig:chapter-map {fig=c1-09-chapter-map width=0.9 alt="Một lối đi với sáu chặng. Đồng tiền chung dẫn tới hai chặng song song, ty thể và lục lạp. Cả hai đến cùng một chặng vi khuẩn từng tự do, chặng này chứa một vòng DNA. Từ đó lối đi tới xuyên các thang bậc. Bài thực hành treo bên dưới chặng vi khuẩn từng tự do. Số mục 1 đến 6 và 5 cho bài thực hành."}
+::: figure fig:c1-09-chapter-map {fig=c1-09-chapter-map width=0.9 alt="Một lối đi với sáu chặng. Đồng tiền chung dẫn tới hai chặng song song, ty thể và lục lạp. Cả hai đến cùng một chặng vi khuẩn từng tự do, chặng này chứa một vòng DNA. Từ đó lối đi tới xuyên các thang bậc. Bài thực hành treo bên dưới chặng vi khuẩn từng tự do. Số mục 1 đến 6 và 5 cho bài thực hành."}
 ATP là đồng tiền. Hai trạm tạo ra nó: ty thể từ thức ăn, lục lạp từ ánh sáng. Cả hai đều mang dấu vết của một quá khứ sống tự do, chủ đề của @sec:once-free-bacteria.
 :::
 

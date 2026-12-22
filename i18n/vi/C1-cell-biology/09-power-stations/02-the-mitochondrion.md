@@ -10,7 +10,7 @@ Mở một tế bào động vật ra và bạn thấy những thân nhỏ rải
 
 Một ty thể có hai lớp màng, không phải một, và điều này sẽ quan trọng ở @sec:once-free-bacteria. Lớp màng ngoài trơn nhẵn và bọc cả thân. Lớp màng trong nằm ngay bên trong nó và gấp sâu vào giữa thành những ngăn mỏng gọi là *cristae*, các mào của màng. Các nếp gấp này cho một bề mặt lớn trong một khoảng nhỏ, và các cỗ máy tạo ATP ngồi trên chúng. Khoảng mà các nếp gấp vây lấy là *matrix*, một dịch đặc chứa các bước đầu của công việc.
 
-::: figure fig:mitochondrion {fig=c1-09-mitochondrion width=0.85 alt="Một ty thể cắt dọc. Một màng ngoài trơn nhẵn bọc thân. Ngay bên trong nó một màng thứ hai gấp thành nhiều ngăn mỏng vươn qua phần lớn bên trong. Các ngăn được ghi nhãn cristae. Khoảng quanh các ngăn được ghi nhãn matrix, và chứa một vòng DNA nhỏ cùng vài hạt li ti ghi nhãn ribosome. Khe hẹp giữa hai màng được ghi nhãn."}
+::: figure fig:mitochondrion {fig=c1-09-mitochondrion width=0.9 alt="Một ty thể cắt dọc. Một màng ngoài trơn nhẵn bọc thân. Ngay bên trong nó một màng thứ hai gấp thành nhiều ngăn mỏng vươn qua phần lớn bên trong. Các ngăn được ghi nhãn cristae. Khoảng quanh các ngăn được ghi nhãn matrix, và chứa một vòng DNA nhỏ cùng vài hạt li ti ghi nhãn ribosome. Khe hẹp giữa hai màng được ghi nhãn."}
 Hai lớp màng của một ty thể. Màng trong gấp thành các *cristae*, nơi ATP được tạo ra. *Matrix* chứa các bước đầu, một vòng DNA và những hạt đọc nó.
 :::
 

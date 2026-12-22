@@ -2,9 +2,9 @@
 title: Across scales
 ---
 
-Take one idea, "the cell runs on a currency that is spent and earned again", and walk with it from a single molecule to the whole planet. @fig:across-scales shows the stops.
+Take one idea, "the cell runs on a currency that is spent and earned again", and walk with it from a single molecule to the whole planet. @fig:c1-09-across-scales shows the stops.
 
-::: figure fig:across-scales {fig=c1-09-across-scales width=1 alt="Four stops on a line of sizes, from left to right. One ATP molecule with its three phosphates. One mitochondrion with its folded inner skin. A whole human body with an arrow marked 65 kilograms a day. The Earth with a green leaf and sunlight, marked 450 gigatonnes of plant carbon. A thin arrow of sunlight enters at the right and a loop of carbon runs back through all the stops."}
+::: figure fig:c1-09-across-scales {fig=c1-09-across-scales width=1 alt="Four stops on a line of sizes, from left to right. One ATP molecule with its three phosphates. One mitochondrion with its folded inner skin. A whole human body with an arrow marked 65 kilograms a day. The Earth with a green leaf and sunlight, marked 450 gigatonnes of plant carbon. A thin arrow of sunlight enters at the right and a loop of carbon runs back through all the stops."}
 From one molecule to the planet. At every scale the same loop turns: light builds sugar, sugar is burned for ATP, and ATP pays for the work of living. Not to scale.
 :::
 

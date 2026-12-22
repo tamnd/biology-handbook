@@ -9,8 +9,8 @@ title: Summary
 - A mitochondrion and a chloroplast were each once a free-living bacterium (@prin:endosymbiosis). Four signs support this: each keeps its own ring of DNA, each has a double skin, each reads its genes with bacterial-type machines, and each arises only by splitting.
 - The human mitochondrial ring is \qty{16569}{bp} with 37 genes; the tobacco chloroplast ring is \qty{155844}{bp}. Yet a mitochondrion needs about 1,136 proteins, only 13 of them from its own ring. The rest moved to the nucleus over a long time (@ev:genes-moved).
 - Yeast gives off carbon dioxide when it feeds, fastest at a warm temperature, slower in the cold and slower again when too hot (@lab:yeast-balloon).
-- From one ATP molecule to the whole planet, the same loop turns: light builds sugar and sugar is burned for ATP (@sec:across-scales).
-- Energy is not made but moved; ATP is a currency, not a tank; and chloroplasts belong to plants, not animals (@sec:wrong-ideas).
+- From one ATP molecule to the whole planet, the same loop turns: light builds sugar and sugar is burned for ATP (@sec:power-stations-across-scales).
+- Energy is not made but moved; ATP is a currency, not a tank; and chloroplasts belong to plants, not animals (@sec:power-stations-wrong-ideas).
 
 @fig:summary-energy puts the chapter on one line.
 
@@ -42,7 +42,7 @@ The chapter in one picture. Cover the labels and name each arrow: what goes in, 
 
 Close the book and answer on paper. The last two questions go back to earlier chapters.
 
-::: check chk:recall
+::: check chk:c1-09-recall
 1. Why is ATP called a currency and not a store? Use a number.
 2. Name the two membranes of a mitochondrion. Which one do the ATP machines sit on, and why is it folded?
 3. In plain words, what does a mitochondrion do to food, and what gas does it give off?

@@ -1,6 +1,6 @@
 ---
 title: Những ý tưởng sai cần đề phòng
-source: content/C1-cell-biology/09-power-stations/07-wrong-ideas.md
+source: content/C1-cell-biology/09-power-stations/07-power-stations-wrong-ideas.md
 source_hash:
 translator: agent:vi-2027-01
 reviewed_by: ""

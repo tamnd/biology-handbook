@@ -6,7 +6,7 @@ Open an animal cell and you find small bodies scattered through it, each about t
 
 A mitochondrion has two skins, not one, and this will matter in @sec:once-free-bacteria. The outer skin is smooth and wraps the whole body. The inner skin lies just inside it and folds deep into the middle in thin shelves called cristae. These folds give a large surface in a small space, and the machines that make ATP sit on them. The space the folds enclose is the matrix, a thick fluid that holds the first steps of the work.
 
-::: figure fig:mitochondrion {fig=c1-09-mitochondrion width=0.85 alt="A mitochondrion cut lengthwise. A smooth outer membrane wraps the body. Just inside it a second membrane folds into many thin shelves that reach across most of the inside. The shelves are labelled cristae. The space around the shelves is labelled matrix, and holds a small ring of DNA and several tiny grains labelled ribosomes. The narrow gap between the two membranes is labelled."}
+::: figure fig:mitochondrion {fig=c1-09-mitochondrion width=0.9 alt="A mitochondrion cut lengthwise. A smooth outer membrane wraps the body. Just inside it a second membrane folds into many thin shelves that reach across most of the inside. The shelves are labelled cristae. The space around the shelves is labelled matrix, and holds a small ring of DNA and several tiny grains labelled ribosomes. The narrow gap between the two membranes is labelled."}
 The two skins of a mitochondrion. The inner one folds into cristae, where ATP is made. The matrix holds the first steps, a ring of DNA and the grains that read it.
 :::
 
