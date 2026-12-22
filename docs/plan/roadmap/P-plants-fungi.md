@@ -2,8 +2,6 @@
 
 This shelf holds the organisms that make almost all the food on land, and the fungi that feed on them, feed them and break them down. Fungi are closer relatives of animals than of plants. They share this shelf because their lives are tied to plants, and P4 says so on its first page. P1 opens the shelf with the whole plant. Three undergraduate volumes follow: P2 for how a plant works, P3 for the many kinds of plants and algae, and P4 for fungi. Three graduate volumes build on them: P5 (how genes make the plant body), P6 (enemies and partners) and P7 (crops). Seven research volumes end the shelf. The borders are these. The school volumes S3, S12 and S20 come first. Photosynthesis as energy conversion in membranes belongs to M8, and the leaf and the evidence belong to P2 and P8. The methods of genome editing belong to G11 and those of quantitative genetics to G10; P7 and P11 use them on crops. Ecosystems, soils and farms as systems belong to L6 and L11, and global change across all life to L12. Protists that are not algae belong to B4. The tree of all life belongs to E15. The physics of flow and of light is in Physics 3.0 (physics3:M5, physics3:E3), and the mathematics of patterns is in physics3:M12 and math3:C23. In the text, "C3" and "C4" next to the word "photosynthesis" or "plants" name types of photosynthesis, not volumes.
 
-**State of this file.** The blocks of P1 to P7 are written. The blocks of P8 to P14 are not written yet. Question Q13 in [51-open-questions.md](../51-open-questions.md) covers them, and the author decides who writes them.
-
 | Code | Title | Level | Year or grades | Pages | Milestone in a few words |
 |---|---|---|---|---|---|
 | P1 | Plant Biology | undergraduate | 2 | 450 | A bean from seed to seed, with a mass balance |
@@ -274,6 +272,265 @@ state: 2026-12
 
 **Links.** Needs P2 and G10. Opens P11. L11 has farms and soils as systems, G19 pangenomes, F11 the ethics of food, and P10 the climate.
 
+### P8 Photosynthesis
+
+```yaml
+code: P8
+title: Photosynthesis
+slug: photosynthesis
+shelf: P
+level: research
+prereqs: [P2, M8]
+math3: []
+physics3: []
+pages: 390
+fields: ["Plant Biology", "Biophysics", "Biochemistry"]
+status: planned
+state: 2026-12
+```
+
+**Why read it.** Almost all the food we eat and the oxygen we breathe come from one set of reactions in the membranes of chloroplasts and cyanobacteria. This volume follows a photon from its capture to a sugar, step by step, with the experiment that showed each step, and ends with the attempts to make crops photosynthesise better.
+
+**Milestone.** The reader draws the light reactions from photon to NADPH and ATP and gives, for each step, the key experiment or structure that supports it, its time scale and its energy, and marks the steps where the evidence is still weak.
+
+**Chapters.** 1 The size of the task: how much sunlight ends up in sugar? Theoretical limits near 4.6% and 6% for the two main types of plant. 2 Catching light: how do antennas pass energy to a reaction centre? Förster transfer, and weak evidence for a role of quantum coherence. 3 Reaction centres: how does a charge separate in picoseconds? The bacterial reaction centre and its special pair. 4 Splitting water: how does photosystem II make oxygen? The cycle of four flashes of Joliot and Kok, and the manganese and calcium cluster. 5 The chain between: how do electrons go from photosystem II to photosystem I? M8 has the Q cycle. 6 Photosystem I: how is NADPH made, and why do electrons also flow in a cycle? 7 The Z scheme: how did two light reactions become one picture? Emerson, and Hill and Bendall (1960). 8 Too much light: how does a leaf get rid of energy it cannot use? Non-photochemical quenching and the repair of D1. 9 Fluorescence: what can chlorophyll fluorescence tell us, and what can it not? 10 Rubisco: why is the key enzyme slow and confused by oxygen? P2 has photorespiration. 11 Concentrating carbon: how do cyanobacteria, algae and hornworts raise CO2 around Rubisco? Carboxysomes and the pyrenoid. 12 Other ways to use light: how do bacteria work without making oxygen, and how far into the red can plants go? Chlorophylls d and f. 13 Engineering and open problems: can faster recovery from bright light or a bypass raise yield, and what limits a canopy? P11 reviews the yield claims.
+
+**Pictures.** Photosystem II (PDB 3WU2) with its manganese cluster enlarged. The bacterial reaction centre (1PRC) with its cofactors in two branches. The Z scheme drawn to scale on a redox axis. Oxygen yield on a series of flashes, with peaks on flash 3 and every fourth flash after. A trace of chlorophyll fluorescence from a dark-adapted leaf with saturating pulses. Three curves of quenching: wild type and two engineered lines as light falls. The pyrenoid of *Chlamydomonas* in an electron micrograph. The spectra of chlorophylls a, b, d and f.
+
+**Labs.** Home: leaf discs in baking soda water sink and float again under a lamp, at three distances; separate leaf pigments on a coffee filter with rubbing alcohol, away from any flame. Data labs: fit the period of four to published flash yields; compute Fv/Fm and quenching from an open fluorescence data set; measure distances between cofactors in structures from the Protein Data Bank (CC0).
+
+**Simulations.** `kok`: the cycle of four S states; check: with no misses and a dark start in S1, oxygen appears on flash 3 and on every fourth flash after it. `photon`: energy of light; check: a photon of 680 nm carries about 1.82 eV, or about 176 kJ for each mole. `quanta`: the least number of photons; check: four electrons through two photosystems need at least 8 photons for each O2. `fvfm`: fluorescence; check: F0 = 0.2 and Fm = 1 give Fv/Fm = 0.8. `npq`: quenching; check: when Fm' is half of Fm, NPQ = 1.
+
+**Recent research.** Kromdijk and coauthors (2016) made tobacco recover faster from bright light and reported about 15% more dry mass in the field. South and coauthors (2019) reported more than 40% more biomass in tobacco with a bypass of photorespiration. De Souza and coauthors (2022) reported more yield in soybean with the faster recovery, and Sinclair and coauthors (2023) disputed the claim. Robison and coauthors (2026) studied bodies that concentrate carbon from algae and hornworts. No commercial crop uses engineered photosynthesis. Open: how much of these gains repeat across sites and years.
+
+**Sources.** Blankenship, *Molecular Mechanisms of Photosynthesis* (3rd edition, 2021); Falkowski and Raven, *Aquatic Photosynthesis* (2nd edition, 2007); Zhu, Long and Ort, "What is the maximum efficiency with which photosynthesis can convert solar energy into biomass?", Current Opinion in Biotechnology (2008).
+
+**Lean.** The S states as a cycle of length 4, so the flashes that give oxygen are those equal to 3 modulo 4 from a start in S1. The bound of 8 photons for each O2 as integer arithmetic. The quantities Fv/Fm and NPQ as simple ratios. Which step limits a canopy has little support: that is a question for the field.
+
+**Links.** Uses P2 and M8. Recalls P3 for the origin of chloroplasts. M8 owns the proton motive force, ATP synthase and electron transfer, P2 the leaf model and photorespiration, P11 the trials of engineered crops, M16 metal clusters, and L6 the carbon cycle.
+
+### P9 Plant Signalling
+
+```yaml
+code: P9
+title: Plant Signalling
+slug: plant-signalling
+shelf: P
+level: research
+prereqs: [P5, C4]
+math3: []
+physics3: []
+pages: 370
+fields: ["Plant Biology", "Cell Biology", "Molecular Biology"]
+status: planned
+state: 2026-12
+```
+
+**Why read it.** A plant cannot walk away, so it changes its shape. A handful of small molecules decide when a seed wakes, which way a root grows and when a leaf falls. Since 2005 the receptors of most of these hormones have been found, and several work in a way that animals do not use. This volume follows each signal from its receptor to growth.
+
+**Milestone.** For one hormone, the reader traces the path from synthesis and transport through the receptor and the change in genes to a measured growth response, and gives the genetic and structural evidence for each link and the links that are still argued.
+
+**Chapters.** 1 Plant signals: what counts as a plant hormone? Small molecules and peptides. 2 A molecular glue: how does auxin join its receptor to a repressor? TIR1 and the Aux/IAA proteins; C7 has the proteasome. 3 Moving auxin: how does a plant send auxin in one direction? PIN carriers; P5 has the patterns at the shoot tip. 4 Fast auxin: does auxin also act in seconds? A fast route through phosphorylation, and a dispute about surface binding proteins. 5 Gibberellin: how does a hormone remove a brake? DELLA proteins and the dwarf genes of the Green Revolution. 6 Jasmonate: how does the hormone of wounds work? COI1, JAZ and defence against insects. 7 Abscisic acid: how does a plant close its stomata in drought? The PYR/PYL receptors and SnRK2 kinases. 8 Brassinosteroids and peptides: how do signals act through receptor kinases at the surface? BRI1 and its partner BAK1. 9 Ethylene: how does a gas give a signal through the endoplasmic reticulum? The ripening of fruit. 10 Strigolactones and karrikins: how do signals from roots and smoke share one family of receptors? Receptors that cut their signal, and parasitic plants. 11 Signals over distance: how does a wounded leaf warn the plant in minutes? Calcium waves and glutamate. 12 Growth or defence: how does a plant decide between them? Shared nodes, and what changes in the field. 13 Open problems: which surface proteins bind auxin, and how does one cell combine many signals?
+
+**Pictures.** TIR1 with auxin between it and an Aux/IAA peptide, as a glue. A root tip with an auxin reporter before and after it is turned on its side. Tall wheat beside a semi-dwarf line. Strip of four frames: a wave of calcium spreads from a cut leaf to other leaves. A pea plant with many branches from a strigolactone mutant beside the wild type. The PYR/PYL receptor with its lid closed over abscisic acid. A map of the hormone paths with their shared nodes.
+
+**Labs.** Home: seedlings in a box with one slit bend to the light; a seedling turned on its side bends its root down within a day; green bananas ripen faster in a bag with an apple. Data labs: compare hormone responses in public expression data from Expression Atlas, after its terms are read; measure root angles from published images.
+
+**Simulations.** `halflife`: repressor loss after the glue acts; check: with first-order loss at rate k, the half-life is ln 2 / k. `wave`: a front that excites its neighbours; check: the speed 2√(rD) gives 20 µm/s for r = 1 per second and D = 10⁻¹⁰ m²/s. `feedback`: positive feedback with a Hill exponent n; check: with n = 1 there is exactly one steady state. `bend`: growth on two sides of a root; check: when both sides grow at the same rate the root stays straight.
+
+**Recent research.** Tan and coauthors (2007) showed auxin acting as a glue in TIR1. Park and coauthors and Ma and coauthors (2009) found the PYR/PYL receptors of abscisic acid. Toyota and coauthors (2018) showed that glutamate starts waves of calcium that carry a wound signal. Li and coauthors (2021) reported surface and inner auxin signals that act together on proton fluxes in roots, and a review in 2026 sets out the evidence for both routes and the dispute about surface binding proteins. Yang and coauthors (February 2026) reported that a base edit in the strigolactone receptor gene of rice gave resistance to a virus. Open: how many surface signals are real, and the cost of changed signals in the field.
+
+**Sources.** Taiz, Zeiger, Møller and Murphy, *Plant Physiology and Development* (6th edition, 2015); Davies (editor), *Plant Hormones: Biosynthesis, Signal Transduction, Action!* (3rd edition, 2010); Blázquez, Nelson and Weijers, "Evolution of plant hormone response pathways", Annual Review of Plant Biology (2020).
+
+**Lean.** The wave speed 2√(rD) of the Fisher equation (Th97). With n = 1, positive feedback gives exactly one steady state, and with large n it can give two (Th63). The half-life ln 2 / k. How a cell combines many hormones has little support.
+
+**Links.** Uses P5 and C4. Recalls P2 for the first map of hormones and for phytochrome. C7 owns ubiquitin and the proteasome, P5 auxin spacing and the stem cells of the shoot, P6 immune receptors, A13 the clock, P10 drought in crops, and P11 edited crops.
+
+### P10 Plants in a Changing Climate
+
+```yaml
+code: P10
+title: Plants in a Changing Climate
+slug: plants-in-a-changing-climate
+shelf: P
+level: research
+prereqs: [P2, L6]
+math3: []
+physics3: []
+pages: 370
+fields: ["Plant Biology", "Ecology", "Physiology"]
+status: planned
+state: 2026-12
+```
+
+**Why read it.** Every crop and forest now grows in air with more CO2 than at any time in human history, and with more hot days. Some changes help a plant and many harm it. This volume teaches the physiology of heat, drought and CO2, the models that turn weather into yield, and how to tell an honest forecast from a confident one.
+
+**Milestone.** With open yield and weather data and one published crop model or statistical model, the reader forecasts the yield of rice in one region under two warming levels, shows the error bars and their sources, and writes what the forecast leaves out.
+
+**Chapters.** 1 What changes for a plant: which parts of climate change matter most? Temperature, extremes, water, CO2, ozone and the season. 2 Heat in the cell: how does heat harm a plant? Membranes, proteins and heat shock proteins. 3 Heat at flowering: why can a few hot days at flowering do more harm than a warm month? Pollen and grain set in rice and wheat. 4 Death by thirst: how does drought kill a plant? Air in the xylem, P50 and the small safety margin of most trees. 5 Dry air: what does a high vapour pressure deficit do at the stomata? 6 More CO2: do crops grow better with more CO2? Field experiments give smaller gains than chambers, and grain has less protein and zinc. 7 Ozone and timing: what do ozone and warm springs take away? Lost yield and the risk of frost; L12 has phenology. 8 Roots: how do roots find water in drought, and at what cost? 9 Crop models: how do models turn weather into yield, and how are they tested? 10 Error bars: where does the uncertainty of a forecast come from, and why does an ensemble help? 11 Forests in drought: are more trees dying, and what can we say about tipping? Risk estimates and four retracted papers as cases. 12 Adaptation: what can farmers and breeders change? Sowing dates, varieties and irrigation. 13 Open problems: combined stresses, the CO2 effect in the field, and forecasts for the tropics.
+
+**Pictures.** Rice spikelets, fertile and sterile, after a hot spell at flowering. A curve of lost xylem flow against water potential, with P50 and the safety margin marked. A field ring that releases CO2 over a crop. A map of the change in rice yield per degree of warming, with the spread among models in a second panel. A forest with dead trees after a drought, with a plot of mortality over years. Protein and zinc in grain at today's CO2 and at 550 ppm, as bars.
+
+**Labs.** Home: grow cress at two temperatures, or with and without water, and weigh it after ten days. Data labs: plot rice yields by country from FAOSTAT (CC BY 4.0) against growing season temperature from an open climate record, after its terms are read; fit a vulnerability curve to P50 data deposited in Dryad (CC0); compare an ensemble of published crop model outputs.
+
+**Simulations.** `vpd`: dry air from the Tetens formula; check: at 25 °C the saturation vapour pressure is about 3.17 kPa, so air at 50% humidity has a deficit of about 1.58 kPa. `yield`: loss with warming; check: a loss of 3.2% for each 1 °C gives about 90.4% of the yield after 3 °C if losses add and about 90.7% if they compound. `vulnerability`: a sigmoid curve of lost flow; check: at the water potential P50 the loss is 50%. `ensemble`: the mean of n models; check: n independent models with equal variance σ² give a mean with variance σ²/n.
+
+**Recent research.** Zhao and coauthors (2017) combined four methods and found that each 1 °C of global warming lowers mean rice yield by about 3.2%, and P7 has the estimate of Hultgren and coauthors (2025) for food in calories. The Global Carbon Budget 2026 gives about 428 ppm of CO2 and finds the land sink weaker because of climate change. Flores and coauthors (2024) and Wunderling and coauthors (2026) give risk estimates for the Amazon, not dates. Four retracted papers are cases for chapter 11: on drought severity (retracted 2026), the economic cost of warming (2025), tree growth in step worldwide (2021), and drought in trees of wet places (2024). Weakened claim: "crops grow better with more CO2."
+
+**Sources.** Lobell and Burke (editors), *Climate Change and Food Security: Adapting Agriculture to a Warmer World* (2010); Lambers and Oliveira, *Plant Physiological Ecology* (3rd edition, 2019); IPCC, *Climate Change 2022: Impacts, Adaptation and Vulnerability*, Working Group II, chapter 5, Food, Fibre and Other Ecosystem Products (2022).
+
+**Lean.** Compounded losses are never larger than added losses: (1 − p)^n ≥ 1 − np for p between 0 and 1. The mean of n independent models with equal variance σ² has variance σ²/n. The sigmoid vulnerability curve gives a loss of exactly 50% at P50. Any forecast of yield has little support from Lean: that is a question for data.
+
+**Links.** Uses P2 and L6. Recalls P7 for the parts of a yield. L12 owns detection, attribution and phenology, L15 tipping points, E16 the genomics of adaptation, A10 heat in animals, P11 engineered crops, and physics3:B11 climate models.
+
+### P11 Crop Engineering
+
+```yaml
+code: P11
+title: Crop Engineering
+slug: crop-engineering
+shelf: P
+level: research
+prereqs: [P7, G11]
+math3: []
+physics3: []
+pages: 370
+fields: ["Plant Biology", "Genetics", "Bioengineering"]
+status: planned
+state: 2026-12
+```
+
+**Why read it.** Engineered crops have been grown on large areas since 1996, and edited crops are now sold in several countries. Many papers report a gene that raises yield, but few of these gains hold up in fields over several years. This volume teaches what engineering can and cannot do for crops, how to judge a yield claim, and how the rules differ around the world.
+
+**Milestone.** The reader takes one published claim that a gene change raises yield and follows it from the greenhouse to field trials: the design, the controls, the number of sites and years, the size of the effect and its error, and a verdict on what the evidence supports.
+
+**Chapters.** 1 What engineering adds: what can it do that crossing cannot? Speed, new alleles and genes from other species; P7 has breeding. 2 Getting DNA into a plant: how did *Agrobacterium* become a tool? The first transgenic plants (1983) and regeneration as the slow step, in general words. 3 The first traits: what did insect-resistant and herbicide-tolerant crops change? Refuges, and resistance in pests and weeds. 4 Golden Rice: why did a crop with provitamin A take more than 20 years? 5 Edited traits: what kinds of change does editing make in a crop? G11 has the methods. 6 Resistance by design: how can editing protect a crop from disease? P6 has plant immunity. 7 Yield genes: why do so few work in the field? Background, environment and the gap. 8 Testing a yield claim: how should a field trial be built? Sites, years, null segregants and the statistics of F4. 9 The large projects: can photosynthesis or nitrogen use be engineered in a crop? 10 Quality: what can engineering change in oil, starch and allergens? 11 Detection: can an edit be told apart from a natural mutation? 12 Rules: how do countries regulate engineered and edited crops? Process and product approaches, the European court ruling of 2018, and the EU regulation of 2026. 13 Fairness and open problems: who owns the traits, who gains, and which gains repeat across sites? F11 has the ethics.
+
+**Pictures.** *Agrobacterium* passing its DNA into a plant cell, as a diagram. A field of Bt cotton with refuge strips. Golden Rice beside white rice. Wheat leaves with powdery mildew beside edited leaves without it. The layout of a field trial with random blocks over three sites. A funnel: a yield claim in the greenhouse, in one field, and in many fields over years. A world map of the rules for edited crops in 2026.
+
+**Labs.** Data labs: re-analyse a multi-site field trial deposited in Dryad (CC0) with a mixed model; follow the national yields of a crop before and after the adoption of an engineered trait in FAOSTAT (CC BY 4.0), and list the other causes; read the text of one national rule and classify three edited traits under it. No lab makes or grows an engineered plant: these are data labs and reading labs.
+
+**Simulations.** `power`: plots for a field trial; check: to detect a 5% gain with a coefficient of variation of 10%, at a two-sided α of 0.05 and a power of 0.8, about 63 plots are needed in each arm. `segregation`: one insert after self-pollination; check: a plant with one copy gives 1/4 offspring with none, the null segregants. `refuge`: recessive resistance in a pest; check: with a resistance allele at frequency 0.001, about one insect in a million survives on the crop. `gap`: a gain that shrinks; check: if the true gain is zero, about 5% of single trials still show a significant gain at α = 0.05.
+
+**Recent research.** Li and coauthors (2022) edited wheat to resist powdery mildew without the usual loss of growth. The EU adopted Regulation 2026/1388 on plants from new genomic techniques in June 2026. P7 shows that the TGW1a variant of grain weight is natural, not an edit. No commercial crop yet carries engineered photosynthesis, and no cereal fixes its own nitrogen. Open: gains that repeat across sites and years, rice with the leaf anatomy of the second main type of photosynthesis, and a Rubisco activase that tolerates heat.
+
+**Sources.** Chrispeels and Gepts (editors), *Plants, Genes, and Agriculture: Biology, Biotechnology and Society* (2017); National Academies of Sciences, Engineering, and Medicine, *Genetically Engineered Crops: Experiences and Prospects* (2016); Gao, "Genome engineering for crop improvement and future agriculture", Cell (2021).
+
+**Lean.** Under random mating, a recessive allele at frequency q gives a fraction q² of homozygotes. The ratio 1/4 of null segregants by counting the four outcomes. The number of plots in the power formula falls as the square of the effect size grows. Whether a trait works in a field has little support from Lean: that is a question for trials.
+
+**Links.** Uses P7 and G11. G10 owns quantitative genetics, G21 the frontiers of genome engineering, P6 plant immunity, P8 photosynthesis, P12 nitrogen fixation, F4 the design of experiments, F11 ethics, X8 gene drives, and L11 farms.
+
+### P12 Nitrogen Fixation
+
+```yaml
+code: P12
+title: Nitrogen Fixation
+slug: nitrogen-fixation
+shelf: P
+level: research
+prereqs: [P6]
+math3: []
+physics3: []
+pages: 360
+fields: ["Plant Biology", "Microbiology", "Evolutionary Biology"]
+status: planned
+state: 2026-12
+```
+
+**Why read it.** Air is almost four fifths nitrogen, but plants starve for it, because only some bacteria and archaea can break the triple bond of N2. Legumes house such bacteria in root nodules and pay them in sugar, and about half the nitrogen in our food now comes from factories instead. This volume teaches how the partnership works, what it costs, how it evolved and whether cereals could have it.
+
+**Milestone.** For one nitrogen atom in a bean seed, the reader works out where it most probably came from, from the air through a nodule or from fertiliser, what the plant paid for it in ATP and carbon, and how a measurement with 15N or natural isotope ratios would test the answer.
+
+**Chapters.** 1 The paradox: why is nitrogen scarce in a world full of N2? Only some bacteria and archaea can break the triple bond. 2 The price: what does one ammonia cost? Electrons, ATP and side hydrogen; M16 has the metal cluster. 3 Oxygen: how does a nodule protect an enzyme that oxygen destroys? Leghaemoglobin, a diffusion barrier, and heterocysts. 4 Recognition: how do legume and rhizobium find each other? Flavonoids and Nod factors; P6 has the shared signal path. 5 Entry: how do bacteria get into a root? The curled root hair and the infection thread. 6 A new organ: how does a root build a nodule? Cortical division and cytokinin. 7 Inside the nodule: how do the bacteria live? Carbon for ammonia, and plant peptides that change the bacteria. 8 Limits: how does a plant control its number of nodules? A loop through the shoot, and nitrate. 9 Cheats: why do rhizobia not take sugar and give nothing? Sanctions. 10 Other partners: who else fixes nitrogen for plants? *Frankia*, cyanobacteria in cycads and *Azolla*, and the nitroplast. 11 Origins: did nodules evolve once or several times? A live debate. 12 Factories and fields: how much does biology fix compared with industry? Haber and Bosch, and global budgets; L6 has the cycle. 13 Cereals that fix: can a crop fix its own nitrogen? The routes tried and the open problems.
+
+**Pictures.** A pea root with pink nodules and one nodule cut open. An infection thread in a root hair, from microscopy. A Nod factor: a short chitin chain with a fatty acid tail. Two nodule types side by side, with zones marked. The alga *Braarudosphaera bigelowii* with its nitroplast. Bars of global nitrogen fixation: natural on land, in farming, and from industry. A tree of flowering plants with the lineages that make nodules marked.
+
+**Labs.** Home: dig up clover or pea roots, cut a nodule, and check for the pink colour of leghaemoglobin; grow peas in poor soil with and without fertiliser and count nodules. Data labs: compare genes of the nodule pathway across legumes and non-legumes in Ensembl Plants; plot fertiliser use by country from FAOSTAT (CC BY 4.0). Bacteria are not grown at home.
+
+**Simulations.** `cost`: the account of nitrogenase; check: 16 ATP for two NH3 is 8 ATP for each nitrogen atom before other costs. `budget`: global fixation; check: about 65 Tg in natural land systems and 56 Tg in farming give 121 Tg each year. `barrier`: oxygen through a layer by Fick's law; check: twice the thickness gives half the flux. `sanction`: fixers and cheats; check: with a benefit b, a cost c of fixing and a sanction s on cheats, fixers win whenever s is larger than c.
+
+**Recent research.** Coale and coauthors (2024) showed that a nitrogen-fixing bacterium in the alga *Braarudosphaera bigelowii* has become an organelle, the nitroplast; a preprint of October 2026 gives a genome of 472.1 Mb for the alga and 1.49 Mb for the nitroplast. Reis Ely and coauthors (2025) estimated natural fixation on land at about 65 Tg each year (52 to 77) and fixation in farming at about 56 Tg (54 to 58). Finegan and coauthors (2025) argued for several origins of nodules, and Doyle (2026) argued that the data fit one origin or several. P6 has the receptor switch of Tsitsikli and coauthors (2025). No cereal fixes its own nitrogen yet.
+
+**Sources.** Postgate, *Nitrogen Fixation* (3rd edition, 1998); Sprent, *Legume Nodulation: A Global Perspective* (2009); Oldroyd, "Speak, friend, and enter: signalling systems that promote beneficial symbiotic associations in plants", Nature Reviews Microbiology (2013).
+
+**Lean.** The balance of electrons, protons and ATP in the reaction of nitrogenase as integers. In the game of fixers and cheats, fixing is an evolutionarily stable strategy when s is larger than c, and an evolutionarily stable strategy is a symmetric Nash equilibrium (Th107). Fick flux falls in inverse proportion to thickness. The origin of nodules has little support from Lean: that is a question for phylogenetics.
+
+**Links.** Uses P6. Recalls M16 for the chemistry of nitrogenase. L6 owns the nitrogen cycle, L20 coevolution, B3 microbial physiology, E11 organelles from bacteria, P11 engineered crops, and P13 mycorrhizas.
+
+### P13 Fungal Networks and Fungal Disease
+
+```yaml
+code: P13
+title: Fungal Networks and Fungal Disease
+slug: fungal-networks-and-fungal-disease
+shelf: P
+level: research
+prereqs: [P4, P6]
+math3: []
+physics3: []
+pages: 370
+fields: ["Microbiology", "Ecology", "Plant Biology"]
+status: planned
+state: 2026-12
+```
+
+**Why read it.** Most land plants live with fungi in their roots, and fungi also cause some of the worst diseases of crops, frogs, bats and people. Popular books say that trees talk and share food through a "wood-wide web", but the evidence is weaker than the story. This volume teaches what fungal networks do, how fungi cause disease, and how to test a claim against data.
+
+**Milestone.** The reader takes one published claim about a network of fungi between trees, sets out what was measured, the controls for other paths through the soil, the size of the effect and its error, and decides whether the data support transfer through the network.
+
+**Chapters.** 1 A body of threads: how does a mycelium grow and move things inside itself? Tip growth (P4), fusion and flow; aphelids as near relatives. 2 Mycorrhizas: which partnerships do plants form with fungi? Four main types; P6 has the signal path. 3 Trade: what does each partner give? Phosphate and nitrogen for sugars and lipids. 4 One fungus, two plants: can a fungus join two plants, and how do we know? 5 The wood-wide web: what was claimed and what was shown? From Simard and coauthors (1997) to the review of Karst and coauthors (2023). 6 A fair test: how should a claim of transfer be tested? Controls for paths through soil, mesh barriers and isotopes. 7 Fungi and soil carbon: how much carbon passes through fungi? L6 has decay. 8 Attack: how does a fungus get into a leaf? Rice blast, rusts and effectors; P6 has resistance. 9 Genomes that change fast: why do pathogens adapt so quickly? Transposons, transfer between species and Starships. 10 Crop pandemics: how do fungal diseases cross continents? Wheat blast, ash dieback and Dutch elm disease, as history. 11 Wild animals: why did a chytrid harm hundreds of amphibian species and a fungus kill bats? 12 People and heat: why are some fungal infections of people more common, and does warming help? *Candida auris*, azole resistance and the WHO list (2022); not medical advice. 13 Open problems: how many fungi exist, and how much carbon plants give them.
+
+**Pictures.** An arbuscule inside a root cell. Ectomycorrhizal root tips with their sheath of fungus. Two diagrams: what the wood-wide web story says, and what was measured. A world map of mycorrhizal types in forests. The pressure cell of rice blast on a leaf surface. A map of amphibian declines linked to the chytrid. The spread of wheat blast from South America to Bangladesh. A genome map with a Starship element marked.
+
+**Labs.** Home: make a spore print from a mushroom bought in a shop and look at its gills with a magnifier; wild mushrooms are never eaten. Data labs: re-analyse labelled carbon data from a published network study deposited in Dryad (CC0); map records of a mycorrhizal fungus from GBIF, record by record under their licences; compare the genomes of two strains of a plant pathogen from the INSDC databases. Pathogens are never grown: these are data labs.
+
+**Simulations.** `mixing`: a two-source isotope model; check: a sample halfway between the two sources gives a fraction of 0.5 from each. `tips`: a mycelium whose tips branch at rate b; check: the number of tips doubles every ln 2 / b. `sir`: an epidemic in a host population; check: when R0 is less than 1 the outbreak dies out. `power`: how many trees for a transfer test; check: a smaller effect needs more replicates, in proportion to 1 over the square of the effect.
+
+**Recent research.** Karst and coauthors (2023) found that the evidence for resource transfer through networks in forests is weak and that citations have overstated it. Stewart and coauthors (2026) estimated the mass of arbuscular mycorrhizal hyphae in topsoil worldwide at about 300 Mt, with an error of about 60 Mt. Galindo and coauthors (2023) placed the aphelids as close relatives of fungi. Urquhart and coauthors (December 2026) showed that Starships carry genes between fungi. Islam and coauthors (2016) traced wheat blast in Bangladesh to South America. Open: the number of fungal species, the carbon that plants give to fungi, and fungal disease under warming.
+
+**Sources.** Smith and Read, *Mycorrhizal Symbiosis* (3rd edition, 2008); Agrios, *Plant Pathology* (5th edition, 2005); Fisher and coauthors, "Emerging fungal threats to animal, plant and ecosystem health", Nature (2012); Karst and coauthors, "Positive citation bias and overinterpreted results lead to misinformation on common mycorrhizal networks in forests", Nature Ecology and Evolution (2023).
+
+**Lean.** In the SIR model the total is constant and the number infected rises exactly when S is larger than γ/β (Th73). The mixing model is linear, so a fraction between 0 and 1 gives a value between the two sources. Branching tips double every ln 2 / b. Whether trees share carbon through a network has little support from Lean: that is a question for field data.
+
+**Links.** Uses P4 and P6. L6 owns decay and soil carbon, L10 disease ecology, L20 coevolution, H9 the spread of infections, B14 the evolution of drug resistance, G17 mobile DNA, E15 the tree of all life, and P12 nodules.
+
+### P14 The Evolution of Plants
+
+```yaml
+code: P14
+title: The Evolution of Plants
+slug: the-evolution-of-plants
+shelf: P
+level: research
+prereqs: [P3, P5, E3]
+math3: []
+physics3: []
+pages: 360
+fields: ["Plant Biology", "Evolutionary Biology", "Paleontology"]
+status: planned
+state: 2026-12
+```
+
+**Why read it.** About 470 million years ago, small plants from fresh water began to cover the land, and they later built forests, seeds and flowers and changed the air of the planet. Genomes from thousands of species now give a detailed tree, but the dates and some deep branches are still argued. This volume teaches how that tree is built, dated and doubted.
+
+**Milestone.** From an open data set, the reader builds a tree of about 50 land plants, dates it with fossil calibrations, and marks the branches where genes disagree and the dates that change most with the choice of calibration.
+
+**Chapters.** 1 The nearest algae: which green algae are closest to land plants? The Zygnematophyceae. 2 Onto land: what problems did the first land plants solve? Drying, ultraviolet light and tough spores from the Ordovician. 3 The first plants: are mosses, liverworts and hornworts one group, and why does it matter? 4 Vessels and roots: how did plants grow tall? The Rhynie chert of about 407 million years ago, lignin, and roots that evolved more than once. 5 Leaves and seeds: why did leaves arise twice, and what made the seed a step forward? 6 Forests and the planet: did the first forests change the air and the sea? Devonian forests and Carboniferous coal. 7 Gymnosperms: how are conifers, cycads, ginkgo and gnetophytes related? 8 Flowers: when did flowering plants arise, and why did they spread? The "abominable mystery" of Darwin and *Amborella*. 9 The tree of flowering plants: how was it built? The APG system and the tree from 353 genes. 10 Genes that disagree: why do genes tell different stories? Lineage sorting, hybrids and errors, with a retracted animal paper as a lesson; E3 has the methods. 11 Doubled genomes: how often have plant genomes doubled, and did it help? 12 Dating: how do we put dates on branches, and why do estimates for flowers differ by tens of millions of years? 13 Open problems: the first land plant, the origin of the flower, and deep branches in doubt.
+
+**Pictures.** A dated tree of land plants with error bars on each node. A thin section of the Rhynie chert with a plant stem and its tissues. Cryptospores in groups of four. The flower of *Amborella trichopoda*. A frond of a seed fern as a fossil. A tree with pie charts on its nodes for the share of gene trees that agree. A plot of the estimated age of flowering plants from several studies against the age of the first fossil pollen. A filament of *Zygnema*.
+
+**Labs.** Home: compare a moss, a fern and a flowering plant from a garden with a magnifier, and find the spores, sori and seeds. Data labs: build a tree from a subset of the transcriptomes of the One Thousand Plant Transcriptomes project in the INSDC databases with IQ-TREE; compare it with the synthesis of the Open Tree of Life (CC0); date it with calibrations quoted from the original fossil papers. TimeTree data are not used.
+
+**Simulations.** `trees`: count rooted binary trees; check: 4 taxa give 15 trees, and n taxa give (2n − 3)!!. `jc`: the Jukes-Cantor distance; check: a fraction of 0.3 of sites that differ gives d = −(3/4) ln(1 − 0.4), about 0.383. `clock`: a strict clock; check: a distance of 0.2 substitutions per site at a rate of 0.001 per site in each million years gives a split 100 million years ago. `ils`: three taxa under the coalescent; check: a gene tree agrees with the species tree with probability 1 − (2/3)e^(−T), which is 1/3 when T is 0.
+
+**Recent research.** The One Thousand Plant Transcriptomes Initiative (2019) built a tree of green plants from more than a thousand transcriptomes. Zuntini and coauthors (2024) used 353 genes from almost 8,000 genera, about 60% of the genera of flowering plants. Steenwyk and coauthors (2023) reviewed why gene trees disagree. Tools such as ASTRAL-Pro 2 (2022) and IQ-TREE 3 (2026) are used for such trees. Open: the first land plant, the deep branches of flowering plants, and the gap between molecular dates and fossils.
+
+**Sources.** Kenrick and Crane, *The Origin and Early Diversification of Land Plants* (1997); Taylor, Taylor and Krings, *Paleobotany: The Biology and Evolution of Fossil Plants* (2nd edition, 2009); Judd and coauthors, *Plant Systematics: A Phylogenetic Approach* (4th edition, 2016); The Angiosperm Phylogeny Group, "An update of the Angiosperm Phylogeny Group classification for the orders and families of flowering plants: APG IV", Botanical Journal of the Linnean Society (2016).
+
+**Lean.** The number of rooted binary trees on n taxa is (2n − 3)!! (Th38). The Jukes-Cantor transition probabilities are 1/4 + (3/4)e^(−4at), and the distance follows from them (Th33). The pruning recursion gives the likelihood of a tree (Th36). The coalescent probability 1 − (2/3)e^(−T) lies between 1/3 and 1. The dates themselves have little support from Lean: they depend on fossils and models.
+
+**Links.** Uses P3, P5 and E3. P1 owns the alternation of generations, P3 the capture of the chloroplast and the families, P5 the ABC genes, E4 fossils and their dating, E9 macroevolution, E15 the tree of all life, D3 the evolution of development, and L8 biogeography.
+
 ## Concept homes
 
 This table covers P1 to P7. The concepts of P8 to P14 must be added when those blocks are written.
@@ -308,7 +565,28 @@ This table covers P1 to P7. The concepts of P8 to P14 must be added when those b
 | Parts of a yield | P7 | L11 |
 | Hybrids and male sterile lines | P7 | G10 |
 | Genomic selection in crops | P7 | G10 |
+| Light harvesting, the photosystems and the Z scheme | P8 | M8, M16 |
+| Water splitting and the cycle of four S states | P8 | M16, E10 |
+| Non-photochemical quenching and chlorophyll fluorescence | P8 | P10, P11 |
+| Carbon-concentrating mechanisms: carboxysome and pyrenoid | P8 | P11, L14 |
+| Receptors of plant hormones and their signal paths | P9 | P10, P11 |
+| Polar transport of auxin by PIN carriers | P9 | P5 |
+| Long-distance calcium and wound signals in plants | P9 | P6, X9 |
+| Heat and drought physiology, hydraulic failure and P50 | P10 | L12, L15 |
+| The CO2 effect on crops and crop models with error bars | P10 | L12, P11 |
+| Plant transformation and engineered traits | P11 | G21, F11 |
+| Field trials of yield claims | P11 | P7, F4 |
+| Rules for engineered and edited crops | P11 | F11, X6 |
+| Nodule symbiosis: recognition, infection and the new organ | P12 | P6, L20 |
+| The cost of fixation and the global budgets of fixation | P12 | L6, M16 |
+| Mycorrhizal trade and common mycorrhizal networks | P13 | L6, L11 |
+| Fungal pathogens of plants, wild animals and people | P13 | L10, H9 |
+| The colonisation of land and the origins of vessels, leaves, seeds and flowers | P14 | E4, E9 |
+| The dated tree of plants and gene conflict in plant trees | P14 | E3, E15 |
+| Whole-genome doubling in plants | P14 | E6, G19 |
 
 ## Notes for the writers
 
 The names "C3" and "C4" for types of photosynthesis look like the volume codes C3 and C4. The script that makes links skips them when the word "photosynthesis" or "plants" follows.
+
+All the labs of P11, and the labs with pathogens in P13, are data labs or reading labs. Check before print: what Robison and coauthors (2026) showed in P8, the base edit of Yang and coauthors (2026) and the authors of the 2026 review on the two auxin routes in P9, the text of EU Regulation 2026/1388 in P11, and the preprint on the genome of the nitroplast in P12.

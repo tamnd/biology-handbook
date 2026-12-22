@@ -9,10 +9,24 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - The volume C1, Cell Biology, with the English text of its second chapter, "Why cells are small": six sections, a lab with two parts and a data lab, 18 problems with answers. The figures are not drawn yet (#6).
 - The data set `C1/cell-sizes`: 16 cells from the papers, with the organism, the condition and the source.
 - Concepts with a home in this chapter: mean square displacement, diffusion coefficient, cytoplasmic streaming and microvillus.
+- The shared packages of the simulations in `sims/lib`: `ode`, `walk`, `ssa`, `wf` and `grid`, each with a fixed seed where chance is in the model, and a test against a known result.
+- The simulation `sims/C1/crossing`: how long a molecule needs to cross a cell of each size, against t = L²/(2nD), with diffusion coefficients that have a source.
 
 ### Changed
 
 - The homes of cell size, surface-to-volume ratio, random walk and diffusion time are now sections of C1, Chapter 2. A random walk now comes before the diffusion time, as in the text.
+
+## v0.1.1 (2026-12-22)
+
+### Added
+
+- The detailed plans of 72 volumes that v0.1.0 held as catalogue entries. The shelves G, T and X are complete, and the plans of H9, H11, H16 to H18, N15 to N20, B10 to B16, M12 to M16 and P8 to P14 join their shelves (#26).
+
+### Changed
+
+- The home of the Hardy-Weinberg theorem moves from G1 to E2 in the Lean plan, two home labs are added for shelf G, and a link in the B3 plan points to G6 and not G5 (#26).
+- `tools/held.txt` now holds only M10, M11 and N14. These three wait for a decision of the author (#26).
+>>>>>>> origin/main
 
 ## v0.1.0 (2026-12-22)
 

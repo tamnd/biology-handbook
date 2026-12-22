@@ -143,8 +143,11 @@ The numbers are fixed, so that a volume can name a lab by its number. A star mar
 | 78 | Undergraduate | A brown apple, with and without lemon * | 0 | Colour from photos against time | 1. An adult cuts; a card of colours in each photo |
 | 79 | Undergraduate | Read again or recall? * | 0 | Words remembered after two days | 0. Consent |
 | 80 | Undergraduate | A phone photo in dim light * | 0 | Spread of the grey values against light | 0 |
+| 81 | Undergraduate | A coin in gelatine * | 0 | Depth of a coin in gelatine of three strengths, as a measure of stiffness | 1. An adult pours the hot water |
+| 82 | Undergraduate | Kernels on an ear of maize | 0, and a teaching ear | Counts of kernel colours and shapes against 3:1 or 9:3:3:1 | 0. The ear is for teaching and is not food |
+| 83 | Undergraduate | A text from paper strips * | 0 | Share of a printed text put together again, with and without a repeated phrase | 0 |
 
-Labs 51 to 64 came with the plans of the school shelf and labs 65 to 80 with those of shelf F, so the levels are not in order after lab 50. A volume may add labs that keep all the rules of this file. A new lab gets the next number here in the same pull request.
+Labs 51 to 64 came with the plans of the school shelf, labs 65 to 80 with those of shelf F, lab 81 with those of shelf T, and labs 82 and 83 with those of shelf G, so the levels are not in order after lab 50. A volume may add labs that keep all the rules of this file. A new lab gets the next number here in the same pull request.
 
 One lab with the reader's own body cells is allowed at home: cells from the inside of the reader's own cheek, taken with a clean cotton bud, for C1. The bud and the slide go into a closed bag and into the bin, nothing is cultured, and nobody uses the cells of another person.
 
@@ -160,7 +163,7 @@ A data lab says what was measured, by whom, on which organisms, what the reader 
 | E1 | Mitochondrial genes of mammals | A tree, and how sure each branch is |
 | H4 | Case counts of an old influenza outbreak in a school | A fit of the SIR model, and what it leaves out |
 | N1 | Recorded spikes of a neuron | The Hodgkin-Huxley model, and where it fails |
-| M2 | A small core network of *Escherichia coli* | Growth by flux balance, and which reactions it needs |
+| M2, T1 | A small core network of *Escherichia coli* | Growth by flux balance, and which reactions it needs |
 | M10 | Predicted and measured protein structures | Where a prediction is good, and what its confidence means |
 
 The home volume of each example is set in the shelf file. If a shelf file and this table differ, the shelf file is right.
