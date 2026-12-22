@@ -1,0 +1,19 @@
+---
+title: Across scales
+---
+
+One idea runs through the whole chapter: an allele makes a product, and everything else, dominance, the in-between heterozygote, the blood group, the lethal, the many effects, the uneven showing, follows from what the products do. The same allele can be read at every scale, from the molecule it makes up to the mix of alleles in a population. What changes from scale to scale is the question you ask. @fig:g1-05-what-alleles-do-across-scales sets the scales out together.
+
+::: figure fig:g1-05-what-alleles-do-across-scales {fig=g1-05-what-alleles-do-across-scales width=1 alt="A ladder of four levels, drawn from bottom to top. The lowest level, the molecule, shows a small tag and a small protein shape, labelled a protein the allele makes. The next level, the cell, shows a red blood cell carrying an antigen, labelled the mark on the cell. The next level, the organism, shows a pink snapdragon, labelled the phenotype you see. The top level, the population, shows a row of blood cells of several groups, labelled the mix of alleles. A brace on the right says the allele is the same at every level."}
+What an allele does, at four scales. At the molecule it makes a product; in the cell that product sets a mark; in the organism the marks add up to a phenotype; in the population the alleles mix into groups. The allele is one thing throughout; only the question changes.
+:::
+
+At the smallest scale is the molecule the allele makes. This is where dominance is decided. The $C^{R}$ allele makes a pigment and the $C^{W}$ allele makes none; the $I^{A}$ allele makes one enzyme and the $I^{B}$ allele makes another. Whether a heterozygote is in between, or shows both alleles, or looks like one homozygote, comes down to how much product each allele makes and what those products do. The words dominant and recessive are a summary, at the level of the whole organism, of events at the level of the molecule.
+
+One step up is the cell. The product of an allele does its work in or on a cell: the A and B antigens sit on the surface of the red blood cell, the pigment fills the cells of a petal. At this scale codominance is plain to see. The AB cell carries both the A antigen and the B antigen, each made by its own allele, neither hiding the other. What looks like a single blood group from outside is two separate marks on one cell.
+
+One step up again is the organism, where you read the phenotype. This is the scale of the whole chapter's crosses: pink or red or white, group A or AB or O, yellow or dark, the trait shown or hidden. It is also the scale where the link to the genotype can loosen. Pleiotropy spreads one allele across many traits of the one body; penetrance and expressivity decide whether and how far an allele shows in that body. The phenotype is the genotype read through the whole organism and its conditions, never the genotype by itself.
+
+At the largest scale is the population: many organisms, many genotypes, and the mix of alleles across them all. Here dominance stops mattering for counting alleles, because a recessive allele is still there, carried in heterozygotes, whether it shows or not. Group O is the most common group in many countries, built from a recessive allele that is common. The share of each allele in a population is a question for Volume E2, but the chapter has already shown why the answer cannot be read from dominance: a recessive allele can be everywhere, and a dominant allele rare.
+
+So an allele, like the cell of Volume C1 and the unit of heredity of Chapter 1, is best understood by choosing the right scale for the question. To see why a heterozygote looks as it does, go down to the products the alleles make. To see a blood group, look at the cell. To predict a cross, work at the organism. To follow an allele through a population, count alleles and forget dominance. The allele is the same thing at every level, and the craft is to move between them.

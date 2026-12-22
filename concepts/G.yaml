@@ -35,3 +35,82 @@
     en: [units of heredity]
   home: G1/01-like-and-unlike/05-genotype-and-phenotype
   prerequisites: [heredity]
+
+# G1 Genetics, Chapter 2 "Mendel's factors": promise records, added by the writer of Chapter 5 so that Chapter 5
+# can reference these terms. The home is the chapter folder alone; the writer of Chapter 2 moves each home to the
+# exact section that defines the term in bold. The concept allele already lives in concepts/S.yaml (home S18), so
+# Chapter 5 references that one and does not promise it here.
+- id: dominant
+  term:
+    en: dominant
+    vi: trội
+  forms:
+    en: [dominant allele]
+  home: G1/02-mendels-factors
+  prerequisites: [allele]
+- id: recessive
+  term:
+    en: recessive
+    vi: lặn
+  forms:
+    en: [recessive allele]
+  home: G1/02-mendels-factors
+  prerequisites: [allele]
+- id: homozygous
+  term:
+    en: homozygous
+    vi: đồng hợp
+  home: G1/02-mendels-factors
+  prerequisites: [allele]
+- id: heterozygous
+  term:
+    en: heterozygous
+    vi: dị hợp
+  home: G1/02-mendels-factors
+  prerequisites: [allele]
+
+# G1 Genetics, Chapter 5 "What alleles do".
+- id: incomplete-dominance
+  term:
+    en: incomplete dominance
+    vi: trội không hoàn toàn
+  home: G1/05-what-alleles-do/02-the-in-between-heterozygote
+  prerequisites: [dominant, recessive, heterozygous, phenotype]
+- id: codominance
+  term:
+    en: codominance
+    vi: đồng trội
+  home: G1/05-what-alleles-do/03-blood-groups-and-codominance
+  prerequisites: [heterozygous, phenotype]
+- id: multiple-alleles
+  term:
+    en: multiple alleles
+    vi: đa allele
+  home: G1/05-what-alleles-do/03-blood-groups-and-codominance
+  prerequisites: [allele]
+- id: lethal-allele
+  term:
+    en: lethal allele
+    vi: allele gây chết
+  forms:
+    en: [lethal alleles]
+  home: G1/05-what-alleles-do/04-the-mouse-that-gives-two-to-one
+  prerequisites: [allele, homozygous, recessive]
+- id: pleiotropy
+  term:
+    en: pleiotropy
+    vi: gene đa hiệu
+  home: G1/05-what-alleles-do/05-one-gene-many-effects
+  prerequisites: [gene]
+- id: penetrance
+  term:
+    en: penetrance
+    vi: độ thấm
+  home: G1/05-what-alleles-do/06-when-a-genotype-does-not-show
+  prerequisites: [genotype, phenotype]
+- id: expressivity
+  term:
+    en: expressivity
+    vi: độ biểu hiện
+  home: G1/05-what-alleles-do/06-when-a-genotype-does-not-show
+  prerequisites: [genotype, phenotype]

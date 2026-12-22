@@ -833,6 +833,7 @@
 - id: dominance
   term:
     en: dominance
+    vi: tính trội
   home: S18/06-dominant-does-not-mean-strong
   prerequisites: [allele, phenotype]
 - id: genetic-linkage
