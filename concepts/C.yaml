@@ -10,44 +10,194 @@
   term:
     en: cell theory
     vi: học thuyết tế bào
-  home: C1/01-see-a-cell
+  home: C1/01-see-a-cell/03-every-cell-from-a-cell
   prerequisites: []
 - id: cell
   term:
     en: cell
     vi: tế bào
-  home: C1/01-see-a-cell
+  home: C1/01-see-a-cell/03-every-cell-from-a-cell
   prerequisites: [cell-theory]
   first_met: S9
+- id: light-microscope
+  term:
+    en: light microscope
+    vi: kính hiển vi quang học
+  home: C1/01-see-a-cell/04-why-the-light-stops
+  prerequisites: [cell]
+- id: magnification
+  term:
+    en: magnification
+    vi: độ phóng đại
+  home: C1/01-see-a-cell/04-why-the-light-stops
+  prerequisites: [light-microscope]
+- id: resolution
+  term:
+    en: resolution
+    vi: độ phân giải
+  home: C1/01-see-a-cell/04-why-the-light-stops
+  prerequisites: [light-microscope]
+- id: electron-microscope
+  term:
+    en: electron microscope
+    vi: kính hiển vi điện tử
+  home: C1/01-see-a-cell/05-seeing-the-very-small
+  prerequisites: [resolution]
 - id: cell-size
   term:
     en: cell size
-  home: C1/02-why-cells-are-small
+  home: C1/02-why-cells-are-small/01-the-elephant-and-the-mouse
   prerequisites: [cell]
 - id: surface-to-volume-ratio
   term:
     en: surface-to-volume ratio
     vi: tỉ lệ diện tích bề mặt trên thể tích
-  home: C1/02-why-cells-are-small
+  home: C1/02-why-cells-are-small/02-surface-and-volume
   prerequisites: [cell-size]
   first_met: S9
-- id: diffusion-time
-  term:
-    en: diffusion time
-  home: C1/02-why-cells-are-small
-  prerequisites: [cell-size]
 - id: random-walk
   term:
     en: random walk
-  home: C1/02-why-cells-are-small
-  prerequisites: [diffusion-time]
+  home: C1/02-why-cells-are-small/03-diffusion-takes-time
+  prerequisites: [diffusion]
+- id: mean-square-displacement
+  term:
+    en: mean square displacement
+  home: C1/02-why-cells-are-small/03-diffusion-takes-time
+  prerequisites: [random-walk]
+- id: diffusion-coefficient
+  term:
+    en: diffusion coefficient
+  home: C1/02-why-cells-are-small/03-diffusion-takes-time
+  prerequisites: [mean-square-displacement]
+- id: diffusion-time
+  term:
+    en: diffusion time
+  home: C1/02-why-cells-are-small/03-diffusion-takes-time
+  prerequisites: [diffusion-coefficient, cell-size]
+- id: cytoplasmic-streaming
+  term:
+    en: cytoplasmic streaming
+  home: C1/02-why-cells-are-small/05-cells-that-escape
+  prerequisites: [diffusion-time, cytoplasm]
+- id: microvillus
+  term:
+    en: microvillus
+  forms:
+    en: [microvilli]
+  home: C1/02-why-cells-are-small/05-cells-that-escape
+  prerequisites: [surface-to-volume-ratio, cell-membrane]
+- id: cytosol
+  term:
+    en: cytosol
+  home: C1/04-what-fills-a-cell/01-mostly-water
+  prerequisites: [cell]
+- id: molecular-crowding
+  term:
+    en: molecular crowding
+  home: C1/04-what-fills-a-cell/05-the-crowded-cell
+  prerequisites: [macromolecule, diffusion-time]
+- id: diffusion
+  term:
+    en: diffusion
+    vi: khuếch tán
+  home: C1/02-why-cells-are-small/03-diffusion-takes-time
+  prerequisites: [cell]
+  first_met: S9
+- id: selective-permeability
+  term:
+    en: selective permeability
+  home: C1/06-in-and-out/02-across-the-membrane
+  prerequisites: [diffusion]
+- id: amphipathic
+  term:
+    en: amphipathic
+  home: C1/05-the-skin-of-the-cell/01-a-molecule-with-two-ends
+  prerequisites: [cell-membrane]
+- id: lipid-bilayer
+  term:
+    en: lipid bilayer
+  home: C1/05-the-skin-of-the-cell/02-the-sheet-that-builds-itself
+  prerequisites: [phospholipid]
+- id: membrane-protein
+  term:
+    en: membrane protein
+  home: C1/05-the-skin-of-the-cell/03-a-mosaic-of-proteins
+  prerequisites: [lipid-bilayer]
+- id: fluid-mosaic-model
+  term:
+    en: fluid mosaic model
+  home: C1/05-the-skin-of-the-cell/03-a-mosaic-of-proteins
+  prerequisites: [lipid-bilayer, membrane-protein]
+- id: membrane-fluidity
+  term:
+    en: membrane fluidity
+  home: C1/05-the-skin-of-the-cell/04-the-membrane-is-a-fluid
+  prerequisites: [fluid-mosaic-model, random-walk]
 - id: osmosis
   term:
     en: osmosis
     vi: thẩm thấu
-  home: C1/06-in-and-out
+  home: C1/06-in-and-out/03-osmosis
   prerequisites: [diffusion]
   first_met: S9
+- id: tonicity
+  term:
+    en: tonicity
+  home: C1/06-in-and-out/04-tonicity
+  prerequisites: [osmosis]
+- id: facilitated-diffusion
+  term:
+    en: facilitated diffusion
+  home: C1/06-in-and-out/05-channels-carriers-and-pumps
+  prerequisites: [diffusion, selective-permeability]
+- id: ion-channel
+  term:
+    en: ion channel
+  home: C1/06-in-and-out/05-channels-carriers-and-pumps
+  prerequisites: [facilitated-diffusion]
+- id: carrier-protein
+  term:
+    en: carrier protein
+  home: C1/06-in-and-out/05-channels-carriers-and-pumps
+  prerequisites: [facilitated-diffusion]
+- id: active-transport
+  term:
+    en: active transport
+    vi: vận chuyển chủ động
+  home: C1/06-in-and-out/05-channels-carriers-and-pumps
+  prerequisites: [carrier-protein]
+  first_met: S9
+- id: sodium-potassium-pump
+  term:
+    en: sodium-potassium pump
+  home: C1/06-in-and-out/06-the-sodium-pump
+  prerequisites: [active-transport]
+- id: nuclear-envelope
+  term:
+    en: nuclear envelope
+  home: C1/07-the-nucleus/02-the-envelope-and-its-gates
+  prerequisites: [nucleus]
+- id: histone
+  term:
+    en: histone
+  home: C1/07-the-nucleus/04-beads-fibres-and-chromosomes
+  prerequisites: [dna]
+- id: nucleosome
+  term:
+    en: nucleosome
+  home: C1/07-the-nucleus/04-beads-fibres-and-chromosomes
+  prerequisites: [histone]
+- id: chromatin
+  term:
+    en: chromatin
+  home: C1/07-the-nucleus/04-beads-fibres-and-chromosomes
+  prerequisites: [nucleosome, chromosome]
+- id: heterochromatin
+  term:
+    en: heterochromatin
+  home: C1/07-the-nucleus/04-beads-fibres-and-chromosomes
+  prerequisites: [chromatin]
 - id: mitosis
   term:
     en: mitosis
@@ -85,6 +235,205 @@
     en: cell turnover
   home: C1/15-cells-that-die-and-cells-that-do-not-stop/02-the-body-keeps-the-count
   prerequisites: [programmed-cell-death, mitosis]
+- id: cytoskeleton
+  term:
+    en: cytoskeleton
+    vi: khung xương tế bào
+  home: C1/10-skeleton-and-motors/02-three-kinds-of-thread
+  prerequisites: [cell]
+- id: actin-filament
+  term:
+    en: actin filament
+  forms:
+    en: [actin filaments]
+  home: C1/10-skeleton-and-motors/02-three-kinds-of-thread
+  prerequisites: [cytoskeleton]
+- id: intermediate-filament
+  term:
+    en: intermediate filament
+  forms:
+    en: [intermediate filaments]
+  home: C1/10-skeleton-and-motors/02-three-kinds-of-thread
+  prerequisites: [cytoskeleton]
+- id: microtubule
+  term:
+    en: microtubule
+    vi: vi ống
+  forms:
+    en: [microtubules]
+  home: C1/10-skeleton-and-motors/02-three-kinds-of-thread
+  prerequisites: [cytoskeleton]
+- id: endoplasmic-reticulum
+  term:
+    en: endoplasmic reticulum
+    vi: lưới nội chất
+  forms:
+    en: [endoplasmic reticula]
+  home: C1/08-the-export-route/01-a-protein-made-for-export
+  prerequisites: [cell]
+- id: golgi-apparatus
+  term:
+    en: Golgi apparatus
+    vi: bộ máy Golgi
+  home: C1/08-the-export-route/03-the-journey-and-the-clock
+  prerequisites: [endoplasmic-reticulum]
+- id: secretory-pathway
+  term:
+    en: secretory pathway
+  home: C1/08-the-export-route/03-the-journey-and-the-clock
+  prerequisites: [endoplasmic-reticulum, golgi-apparatus]
+- id: secretory-granule
+  term:
+    en: secretory granule
+  home: C1/08-the-export-route/04-packing-and-release
+  prerequisites: [secretory-pathway]
+- id: exocytosis
+  term:
+    en: exocytosis
+    vi: xuất bào
+  home: C1/08-the-export-route/04-packing-and-release
+  prerequisites: [secretory-granule]
+- id: epithelium
+  term:
+    en: epithelium
+  forms:
+    en: [epithelia]
+  home: C1/11-holding-on/01-a-sheet-that-does-not-leak
+  prerequisites: [cell]
+- id: tight-junction
+  term:
+    en: tight junction
+  home: C1/11-holding-on/02-the-seal
+  prerequisites: [epithelium]
+- id: adherens-junction
+  term:
+    en: adherens junction
+  home: C1/11-holding-on/03-rivets-and-cables
+  prerequisites: [epithelium]
+- id: desmosome
+  term:
+    en: desmosome
+  home: C1/11-holding-on/03-rivets-and-cables
+  prerequisites: [adherens-junction]
+- id: gap-junction
+  term:
+    en: gap junction
+  home: C1/11-holding-on/04-doors-between-cells
+  prerequisites: [epithelium]
+- id: extracellular-matrix
+  term:
+    en: extracellular matrix
+  forms:
+    en: [extracellular matrices]
+  home: C1/11-holding-on/05-anchored-to-the-ground
+  prerequisites: [cell]
+- id: integrin
+  term:
+    en: integrin
+  home: C1/11-holding-on/05-anchored-to-the-ground
+  prerequisites: [extracellular-matrix]
+- id: basement-membrane
+  term:
+    en: basement membrane
+  home: C1/11-holding-on/05-anchored-to-the-ground
+  prerequisites: [extracellular-matrix, epithelium]
+- id: plasmodesma
+  term:
+    en: plasmodesma
+  forms:
+    en: [plasmodesmata]
+  home: C1/11-holding-on/06-the-plant-wall
+  prerequisites: [cell]
+- id: signal-transduction
+  term:
+    en: signal transduction
+  home: C1/12-how-cells-talk/01-a-fright-reaches-the-heart
+  prerequisites: [cell, receptor]
+- id: signal-molecule
+  term:
+    en: signal molecule
+  home: C1/12-how-cells-talk/01-a-fright-reaches-the-heart
+  prerequisites: [cell]
+- id: ligand
+  term:
+    en: ligand
+  home: C1/12-how-cells-talk/01-a-fright-reaches-the-heart
+  prerequisites: [signal-molecule]
+- id: receptor
+  term:
+    en: receptor
+  home: C1/12-how-cells-talk/02-the-receptor
+  prerequisites: [cell, signal-molecule]
+- id: second-messenger
+  term:
+    en: second messenger
+  home: C1/12-how-cells-talk/03-the-relay
+  prerequisites: [signal-transduction]
+- id: signal-amplification
+  term:
+    en: signal amplification
+  home: C1/12-how-cells-talk/04-one-signal-a-big-response
+  prerequisites: [signal-transduction]
+- id: cell-type
+  term:
+    en: cell type
+  home: C1/16-many-kinds-of-cells/01-one-egg-many-cells
+  prerequisites: [cell]
+- id: differentiation
+  term:
+    en: differentiation
+    vi: sự biệt hóa
+  home: C1/16-many-kinds-of-cells/01-one-egg-many-cells
+  prerequisites: [cell-type]
+  first_met: S17
+- id: stem-cell
+  term:
+    en: stem cell
+    vi: tế bào gốc
+  home: C1/16-many-kinds-of-cells/03-stem-cells
+  prerequisites: [differentiation]
+- id: self-renewal
+  term:
+    en: self-renewal
+  home: C1/16-many-kinds-of-cells/03-stem-cells
+  prerequisites: [stem-cell, mitosis]
+- id: cell-potency
+  term:
+    en: potency
+  home: C1/16-many-kinds-of-cells/04-potency
+  prerequisites: [stem-cell]
+- id: cell-lineage
+  term:
+    en: cell lineage
+  home: C1/16-many-kinds-of-cells/05-the-blood-family-tree
+  prerequisites: [stem-cell]
+- id: reprogramming
+  term:
+    en: reprogramming
+  home: C1/16-many-kinds-of-cells/06-making-a-stem-cell
+  prerequisites: [differentiation, stem-cell]
+- id: prokaryote
+  term:
+    en: prokaryote
+  home: C1/03-two-plans-of-cells/02-two-floor-plans
+  prerequisites: [cell]
+  first_met: S17
+- id: eukaryote
+  term:
+    en: eukaryote
+  home: C1/03-two-plans-of-cells/02-two-floor-plans
+  prerequisites: [prokaryote]
+  first_met: S17
+- id: ribosome
+  term:
+    en: ribosome
+  home: C1/03-two-plans-of-cells/01-what-every-cell-has
+  prerequisites: [cell]
+- id: three-domains
+  term:
+    en: three domains of life
+  home: C1/03-two-plans-of-cells/03-the-three-domains
+  prerequisites: [prokaryote, eukaryote]
 
 # C2 Molecular Biology of the Cell
 - id: nuclear-import

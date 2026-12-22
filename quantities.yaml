@@ -220,6 +220,69 @@
   dim: M L^-1 T^-2
   unit: Pa
   home: C1
+- symbol: F
+  name: force
+  dim: M L T^-2
+  unit: N
+  home: C1/11-holding-on
+
+# C1, Chapter 2, Why cells are small
+
+- symbol: 'S'
+  name: surface of a cell or a body
+  dim: L^2
+  unit: m^2
+  home: C1/02-why-cells-are-small
+- symbol: 'a'
+  name: edge of a cube
+  dim: L
+  unit: m
+  home: C1/02-why-cells-are-small
+- symbol: 'k'
+  name: factor between two lengths
+  dim: 1
+  unit: 1
+  home: C1/02-why-cells-are-small
+- symbol: '\ell'
+  name: length of one step of a random walk
+  dim: L
+  unit: m
+  home: C1/02-why-cells-are-small
+- symbol: 'n'
+  name: number of steps
+  dim: 1
+  unit: 1
+  home: C1/02-why-cells-are-small
+- symbol: 'd'
+  name: number of dimensions
+  dim: 1
+  unit: 1
+  home: C1/02-why-cells-are-small
+- symbol: '\tau'
+  name: time of one step of a random walk
+  dim: T
+  unit: s
+  home: C1/02-why-cells-are-small
+- symbol: 'x'
+  name: distance from the start, or depth
+  dim: L
+  unit: m
+  home: C1/02-why-cells-are-small
+- symbol: 'h'
+  name: thickness of a flat cell
+  dim: L
+  unit: m
+  home: C1/02-why-cells-are-small
+- symbol: 'v'
+  name: speed of a flow or of a motor protein
+  dim: L T^-1
+  unit: m/s
+  home: C1/02-why-cells-are-small
+- symbol: 'm'
+  name: use of a food for each volume and time
+  dim: N L^-3 T^-1
+  unit: mol/(m^3 s)
+  home: C1/02-why-cells-are-small
 
 # B1 Microbiology
 
