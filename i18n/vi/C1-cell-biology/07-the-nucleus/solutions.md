@@ -112,7 +112,7 @@ Khoảng \qty{201}{\micro m^2}; khoảng 2200 lỗ; nhiều lỗ hơn.
 
 ::: solution exr:pore-count
 1. Bán kính là \qty{4}{\micro m}, cho nên $S = 4\pi r^2 = 4\pi (\qty{4}{\micro m})^2 = \qty{201}{\micro m^2}$.
-2. $\qty{201}{\micro m^2} \times 11\,\text{mỗi}\,\micro m^2 \approx 2200$ lỗ.
+2. $\qty{201}{\micro m^2} \times 11\,\text{mỗi}\,\mu\mathrm{m}^2 \approx 2200$ lỗ.
 3. Nhiều lỗ hơn. Nhiều bản sao và tín hiệu hơn phải qua màng bao, cho nên tế bào dựng nhiều cổng hơn, như @ex:count-pores ghi chú.
 :::
 
@@ -146,7 +146,7 @@ Khoảng 22000 trên 1; dài khoảng \qty{3.8}{\micro m}, cái mà kính hiển
 
 ::: solution exr:packing-ratio
 1. $66\times10^{6} \times \qty{0.34}{nm} = \qty{2.24e7}{nm} = \qty{22.4}{mm}$ DNA trần gói vào \qty{1}{\micro m}, một thừa số $\qty{22.4}{mm}/\qty{1}{\micro m} \approx 22000$.
-2. $249\times10^{6} / 66\times10^{6}\,\text{mỗi}\,\micro m = \qty{3.8}{\micro m}$. Vài micrômét nằm rõ trong mức mà một kính hiển vi quang học cho thấy, đó là vì sao các nhiễm sắc thể có thể được nhìn thấy và đếm khi phân chia.
+2. $249\times10^{6} / 66\times10^{6}\,\text{mỗi}\,\mu\mathrm{m} = \qty{3.8}{\micro m}$. Vài micrômét nằm rõ trong mức mà một kính hiển vi quang học cho thấy, đó là vì sao các nhiễm sắc thể có thể được nhìn thấy và đếm khi phân chia.
 3. Trong khi phân chia, hai bản sao của mỗi sợi phải được kéo ra khỏi nhau mà không đứt hay rối, và một thanh gọn ngắn di chuyển sạch sẽ. Vào thời gian còn lại, DNA phải đủ lỏng để đọc được, cho nên nó ít gói hơn nhiều.
 :::
 
@@ -181,13 +181,13 @@ B; so B và C; A lớn lên từ nhân của chính trứng, cho nên nó không
 :::
 
 ::: answer exr:reprogramming
-Không, nó thay đổi các dấu trên chất nhiễm sắc, không phải DNA; vì các gene đã bị xoá không thể được đưa trở lại; một số trang bị đóng rất chặt.
+Không, nó thay đổi các dấu trên chất nhiễm sắc, không phải DNA; vì các gene đã bị xoá không thể được đưa trở lại; một số trang bị đóng chặt.
 :::
 
 ::: solution exr:reprogramming
 1. Nó không thay đổi DNA. Nó tẩy đi và viết lại các dấu đã giữ các trang phôi đóng, cho nên các trang ấy mở lại.
 2. Nếu một tế bào da đã xoá các gene phôi của nó, không protein nào thêm vào có thể đưa chúng trở lại. Việc tế bào có thể quay về cho thấy các gene chỉ bị đóng, không mất.
-3. Rằng một số trang bị đóng rất chặt, cho nên chỉ vài tế bào xoay xở mở lại được chúng, và chỉ sau một nỗ lực dài.
+3. Rằng một số trang bị đóng chặt, cho nên chỉ vài tế bào xoay xở mở lại được chúng, và chỉ sau một nỗ lực dài.
 :::
 
 ::: hint exr:scale-model
@@ -214,6 +214,6 @@ Hãy hỏi có DNA gì ngoài các gene, và một tế bào tốn gì để man
 
 ::: answer exr:why-so-much-dna
 1. Phần lớn nó có thể là các đoạn lặp và các bản sao cũ, hỏng hay kí sinh không được đọc. Một phép kiểm: xem số lượng gene có giữ xấp xỉ không đổi trong khi kích thước hệ gene dao động giữa các loài họ hàng hay không.
-2. Sao chép hai mét DNA tốn năng lượng và thời gian ở mỗi lần phân chia, cho nên một hệ gene rất lớn mà phần lớn không được đọc là một câu đố: vì sao nó không mất đi theo thời gian?
-3. Ví dụ, so các họ hàng gần có kích thước hệ gene rất khác nhau, tìm hiểu DNA thừa được làm từ gì, và đo xem phần thừa tốn của tế bào bao nhiêu.
+2. Sao chép hai mét DNA tốn năng lượng và thời gian ở mỗi lần phân chia, cho nên một hệ gene lớn mà phần lớn không được đọc là một câu đố: vì sao nó không mất đi theo thời gian?
+3. Ví dụ, so các họ hàng gần có kích thước hệ gene khác nhau, tìm hiểu DNA thừa được làm từ gì, và đo xem phần thừa tốn của tế bào bao nhiêu.
 :::

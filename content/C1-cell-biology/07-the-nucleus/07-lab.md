@@ -12,7 +12,7 @@ You cannot see one DNA molecule: it is two nanometres thick, far below what any 
 Pulling DNA from an onion. Salt and washing-up liquid break the cells open and free the DNA. Cold spirit, poured on top, makes the DNA clump into white threads at the boundary, where you can lift them out. Not to scale.
 :::
 
-::: lab lab:onion-dna (White threads from an onion) {kind=home kit=kitchen number=13 hazard=2 minutes=40 days=0 replicates=1 people=none adult=true organisms="allium-cepa" control="the same steps with no onion, so you see what the spirit alone makes"}
+::: lab lab:onion-dna (White threads from an onion) {kind=home kit=kitchen number=13 hazard=2 minutes=40 days=1 replicates=1 people=none adult=true organisms="allium-cepa" control="the same steps with no onion, so you see what the spirit alone makes"}
 *Question.* Can you pull the DNA out of onion cells and see it with your eyes?
 
 *Your prediction.* Write down whether you expect to see anything, and if so, what it will look like.
@@ -29,7 +29,7 @@ An adult chops the onion and handles the spirit. Surgical spirit and other stron
 2. An adult chops the onion small. Add it to the liquid until the onion is well covered.
 3. Stand the glass in a warm water bath, not hot, for about 12 minutes. Press and stir the onion now and then. The salt and the soap are breaking the cells open and freeing the DNA.
 4. Pour the mush through the strainer into the second glass. Keep only the clear liquid. Let it cool.
-5. Tilt the glass. Pour cold spirit very gently down the side, about as much spirit as liquid, so that it forms a layer on top and does not mix.
+5. Tilt the glass. Pour cold spirit gently down the side, about as much spirit as liquid, so that it forms a layer on top and does not mix.
 6. Wait a minute. At the boundary between the two layers, white stringy clumps rise into the spirit. These are the clumped DNA and some protein. Lift a clump out on the skewer.
 7. As a control, do steps 1, 3, 4 and 5 again with no onion. If you see threads even then, they do not come from the onion.
 
@@ -48,9 +48,9 @@ What you should see: a white, cloudy tangle of threads at the boundary, rising i
 
 ## How long is the thread, across life?
 
-A human cell holds about two metres of DNA (@sec:two-metres-in-a-tiny-box). Does every living thing hold the same? No. The number of base pairs, and so the length of the thread, is very different from one living thing to the next, and it does not track how large or how clever the living thing is. This is a surprise worth meeting with your own pencil.
+A human cell holds about two metres of DNA (@sec:two-metres-in-a-tiny-box). Does every living thing hold the same? No. The number of base pairs, and so the length of the thread, is different from one living thing to the next, and it does not track how large or how clever the living thing is. This is a surprise worth meeting with your own pencil.
 
-::: lab lab:dna-lengths (The length of the thread, from bacterium to fern) {kind=data minutes=45 control="compare living things of very different kinds, so that no single group fixes the result"}
+::: lab lab:dna-lengths (The length of the thread, from bacterium to fern) {kind=data data=genome-sizes minutes=45 control="compare living things of very different kinds, so that no single group fixes the result"}
 *Question.* How long is the DNA thread in one cell, for living things across life? Does a more complex living thing always hold more DNA?
 
 *Your prediction.* Before you start, rank these by the length of their DNA, longest first: a human, a bacterium, a fern, baker's yeast, a rice plant. Write your ranking down.

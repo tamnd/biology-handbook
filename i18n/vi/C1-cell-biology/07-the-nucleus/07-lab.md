@@ -16,7 +16,7 @@ Bạn không thể nhìn thấy một phân tử DNA đơn lẻ: nó dày hai na
 Lấy DNA ra khỏi một củ hành tây. Muối và nước rửa bát phá vỡ các tế bào và giải phóng DNA. Cồn lạnh, rót lên trên, làm DNA kết thành sợi trắng ở ranh giới, nơi bạn có thể nhấc chúng ra. Không theo tỉ lệ.
 :::
 
-::: lab lab:onion-dna (Những sợi trắng từ một củ hành tây) {kind=home kit=kitchen number=13 hazard=2 minutes=40 days=0 replicates=1 people=none adult=true organisms="allium-cepa" control="làm lại đúng các bước mà không có hành tây, để bạn thấy một mình cồn tạo ra gì"}
+::: lab lab:onion-dna (Những sợi trắng từ một củ hành tây) {kind=home kit=kitchen number=13 hazard=2 minutes=40 days=1 replicates=1 people=none adult=true organisms="allium-cepa" control="làm lại đúng các bước mà không có hành tây, để bạn thấy một mình cồn tạo ra gì"}
 *Câu hỏi.* Bạn có thể lấy DNA ra khỏi các tế bào hành tây và nhìn thấy nó bằng mắt không?
 
 *Dự đoán của bạn.* Hãy ghi lại xem bạn có mong thấy gì không, và nếu có thì nó sẽ trông ra sao.
@@ -33,7 +33,7 @@ Người lớn băm hành và cầm cồn. Cồn y tế và các loại cồn m�
 2. Người lớn băm nhỏ hành tây. Cho vào dịch cho tới khi hành ngập hẳn.
 3. Đặt cốc vào một chậu nước ấm, không nóng, trong khoảng 12 phút. Thỉnh thoảng ép và khuấy hành. Muối và xà phòng đang phá vỡ các tế bào và giải phóng DNA.
 4. Rót phần nhuyễn qua rây sang cốc thứ hai. Chỉ giữ lại phần dịch trong. Để nó nguội.
-5. Nghiêng cốc. Rót cồn lạnh thật nhẹ xuống thành cốc, lượng cồn xấp xỉ lượng dịch, để nó tạo thành một lớp nổi trên và không trộn vào nhau.
+5. Nghiêng cốc. Rót cồn lạnh nhẹ xuống thành cốc, lượng cồn xấp xỉ lượng dịch, để nó tạo thành một lớp nổi trên và không trộn vào nhau.
 6. Chờ một phút. Ở ranh giới giữa hai lớp, những cục trắng thành sợi dâng lên vào lớp cồn. Đó là DNA đã kết lại cùng ít protein. Nhấc một cục ra trên que xiên.
 7. Để làm đối chứng, làm lại các bước 1, 3, 4 và 5 mà không có hành tây. Nếu bạn vẫn thấy có sợi, thì chúng không đến từ hành tây.
 
@@ -52,9 +52,9 @@ Người lớn băm hành và cầm cồn. Cồn y tế và các loại cồn m�
 
 ## Sợi chỉ dài bao nhiêu, qua các dạng sống?
 
-Một tế bào người giữ khoảng hai mét DNA (@sec:two-metres-in-a-tiny-box). Có phải mọi sinh vật đều giữ cùng một lượng không? Không. Số cặp base, và do đó chiều dài của sợi, rất khác nhau từ sinh vật này sang sinh vật kế tiếp, và nó không đi theo độ lớn hay độ thông minh của sinh vật. Đây là một bất ngờ đáng gặp bằng chính cây bút chì của bạn.
+Một tế bào người giữ khoảng hai mét DNA (@sec:two-metres-in-a-tiny-box). Có phải mọi sinh vật đều giữ cùng một lượng không? Không. Số cặp base, và do đó chiều dài của sợi, khác nhau từ sinh vật này sang sinh vật kế tiếp, và nó không đi theo độ lớn hay độ thông minh của sinh vật. Đây là một bất ngờ đáng gặp bằng chính cây bút chì của bạn.
 
-::: lab lab:dna-lengths (Chiều dài của sợi, từ vi khuẩn tới dương xỉ) {kind=data minutes=45 control="so sánh những sinh vật thuộc các nhóm rất khác nhau, để không một nhóm riêng nào định đoạt kết quả"}
+::: lab lab:dna-lengths (Chiều dài của sợi, từ vi khuẩn tới dương xỉ) {kind=data data=genome-sizes minutes=45 control="so sánh những sinh vật thuộc các nhóm rất khác nhau, để không một nhóm riêng nào định đoạt kết quả"}
 *Câu hỏi.* Sợi DNA trong một tế bào dài bao nhiêu, đối với các sinh vật khắp các dạng sống? Một sinh vật phức tạp hơn có luôn giữ nhiều DNA hơn không?
 
 *Dự đoán của bạn.* Trước khi bắt đầu, hãy xếp các sinh vật sau theo chiều dài DNA của chúng, dài nhất trước: một người, một vi khuẩn, một cây dương xỉ, nấm men bánh mì, một cây lúa. Ghi lại thứ tự của bạn.

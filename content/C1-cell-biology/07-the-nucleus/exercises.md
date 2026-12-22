@@ -110,6 +110,6 @@ A nuclear pore passes small molecules freely and holds back large ones that carr
 An onion holds several times, and a fork fern about fifty times, the length of DNA that a human does, though neither is a more complex living thing.
 
 1. If most of the extra DNA is not genes, what might it be? Give one guess you could test.
-2. Carrying and copying two metres of DNA costs a cell energy and time at every division. Why does this make a very large genome a puzzle worth explaining?
+2. Carrying and copying two metres of DNA costs a cell energy and time at every division. Why does this make a large genome a puzzle worth explaining?
 3. This is an open question. Name one kind of evidence that might help decide why some living things carry so much DNA.
 :::

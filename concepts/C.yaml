@@ -51,27 +51,27 @@
 - id: nuclear-envelope
   term:
     en: nuclear envelope
-  home: C1/07-the-nucleus
+  home: C1/07-the-nucleus/02-the-envelope-and-its-gates
   prerequisites: [nucleus]
 - id: histone
   term:
     en: histone
-  home: C1/07-the-nucleus
+  home: C1/07-the-nucleus/04-beads-fibres-and-chromosomes
   prerequisites: [dna]
 - id: nucleosome
   term:
     en: nucleosome
-  home: C1/07-the-nucleus
+  home: C1/07-the-nucleus/04-beads-fibres-and-chromosomes
   prerequisites: [histone]
 - id: chromatin
   term:
     en: chromatin
-  home: C1/07-the-nucleus
+  home: C1/07-the-nucleus/04-beads-fibres-and-chromosomes
   prerequisites: [nucleosome, chromosome]
 - id: heterochromatin
   term:
     en: heterochromatin
-  home: C1/07-the-nucleus
+  home: C1/07-the-nucleus/04-beads-fibres-and-chromosomes
   prerequisites: [chromatin]
 - id: mitosis
   term:

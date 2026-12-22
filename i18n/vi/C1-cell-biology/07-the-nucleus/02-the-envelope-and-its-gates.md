@@ -38,7 +38,7 @@ Các phân tử nhỏ, như nước, muối và các protein nhỏ, tự lọt q
 Trên màng bao, các lỗ cách nhau khoảng 11 trên mỗi micrômét vuông [@mmegias]. Lấy một nhân rộng khoảng \qty{10}{\micro m}, cho nên bán kính của nó là \qty{5}{\micro m}. Diện tích mặt của một quả cầu là $4\pi r^2$:
 $$ S = 4\pi (\qty{5}{\micro m})^2 = \qty{314}{\micro m^2}. $$
 Với 11 lỗ cho mỗi micrômét vuông, điều này cho
-$$ \qty{314}{\micro m^2} \times 11\,\text{mỗi}\,\micro m^2 \approx 3500\ \text{lỗ}. $$
+$$ \qty{314}{\micro m^2} \times 11\,\text{mỗi}\,\mu\mathrm{m}^2 \approx 3500\ \text{lỗ}. $$
 Một phép đếm cẩn thận trong vài loại tế bào người cho một giá trị trung bình khoảng 3400 lỗ trong một nhân, dù con số chạy từ gần 2000 tới gần 4700 giữa các loại tế bào [@ori2013]. Một tế bào đọc nhiều gene cùng lúc thì dựng nhiều cổng hơn.
 :::
 

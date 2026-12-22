@@ -108,7 +108,7 @@ About \qty{201}{\micro m^2}; about 2,200 pores; more pores.
 
 ::: solution exr:pore-count
 1. The radius is \qty{4}{\micro m}, so $S = 4\pi r^2 = 4\pi (\qty{4}{\micro m})^2 = \qty{201}{\micro m^2}$.
-2. $\qty{201}{\micro m^2} \times 11\,\text{per}\,\micro m^2 \approx 2200$ pores.
+2. $\qty{201}{\micro m^2} \times 11\,\text{per}\,\mu\mathrm{m}^2 \approx 2200$ pores.
 3. More pores. More traffic of copies and signals must cross the envelope, so the cell builds more gates, as @ex:count-pores notes.
 :::
 
@@ -142,7 +142,7 @@ About 22,000 to 1; about \qty{3.8}{\micro m} long, which a microscope can show; 
 
 ::: solution exr:packing-ratio
 1. $66\times10^{6} \times \qty{0.34}{nm} = \qty{2.24e7}{nm} = \qty{22.4}{mm}$ of bare DNA packed into \qty{1}{\micro m}, a factor of $\qty{22.4}{mm}/\qty{1}{\micro m} \approx 22000$.
-2. $249\times10^{6} / 66\times10^{6}\,\text{per}\,\micro m = \qty{3.8}{\micro m}$. A few micrometres is well within what a light microscope shows, which is why chromosomes can be seen and counted at division.
+2. $249\times10^{6} / 66\times10^{6}\,\text{per}\,\mu\mathrm{m} = \qty{3.8}{\micro m}$. A few micrometres is well within what a light microscope shows, which is why chromosomes can be seen and counted at division.
 3. During division the two copies of each thread must be pulled apart without breaking or tangling, and a short compact rod moves cleanly. The rest of the time the DNA must be loose enough to be read, so it is far less packed.
 :::
 
@@ -177,13 +177,13 @@ B; compare B and C; A grew from the egg's own nucleus, so it says nothing about 
 :::
 
 ::: answer exr:reprogramming
-No, it changes the chromatin marks, not the DNA; because deleted genes could not be brought back; some pages are shut very firmly.
+No, it changes the chromatin marks, not the DNA; because deleted genes could not be brought back; some pages are shut firmly.
 :::
 
 ::: solution exr:reprogramming
 1. It does not change the DNA. It rubs out and rewrites the marks that kept the embryo pages shut, so those pages open again.
 2. If a skin cell had deleted its embryo genes, no added protein could bring them back. That the cell can go back shows the genes were only shut, not gone.
-3. That some pages are shut very firmly, so only a few cells manage to reopen them, and only after a long effort.
+3. That some pages are shut firmly, so only a few cells manage to reopen them, and only after a long effort.
 :::
 
 ::: hint exr:scale-model
@@ -210,6 +210,6 @@ Ask what DNA there is besides genes, and what it costs a cell to carry and copy 
 
 ::: answer exr:why-so-much-dna
 1. Much of it may be repeated stretches and old, broken or parasitic copies that are not read. A test: see whether the number of genes stays about the same while the genome size swings between related species.
-2. Copying two metres of DNA costs energy and time at every division, so a very large genome that is mostly not read is a puzzle: why is it not lost over time?
-3. For example, compare close relatives with very different genome sizes, find out what the extra DNA is made of, and measure how much the extra costs the cell.
+2. Copying two metres of DNA costs energy and time at every division, so a large genome that is mostly not read is a puzzle: why is it not lost over time?
+3. For example, compare close relatives with different genome sizes, find out what the extra DNA is made of, and measure how much the extra costs the cell.
 :::

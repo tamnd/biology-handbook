@@ -34,7 +34,7 @@ Small molecules, such as water, salts and small proteins, slip through the sieve
 On the envelope the pores are spaced about 11 to a square micrometre [@mmegias]. Take a nucleus that is about \qty{10}{\micro m} across, so its radius is \qty{5}{\micro m}. The surface of a ball is $4\pi r^2$:
 $$ S = 4\pi (\qty{5}{\micro m})^2 = \qty{314}{\micro m^2}. $$
 At 11 pores for each square micrometre this gives
-$$ \qty{314}{\micro m^2} \times 11\,\text{per}\,\micro m^2 \approx 3500\ \text{pores}. $$
+$$ \qty{314}{\micro m^2} \times 11\,\text{per}\,\mu\mathrm{m}^2 \approx 3500\ \text{pores}. $$
 A careful count in several kinds of human cell gave a mean of about 3,400 pores in a nucleus, though the number ran from near 2,000 to near 4,700 between cell types [@ori2013]. A cell that reads many genes at once builds more gates.
 :::
 

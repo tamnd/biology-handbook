@@ -114,6 +114,6 @@ Một lỗ nhân cho các phân tử nhỏ qua tự do và giữ lại các phâ
 Một củ hành tây giữ gấp vài lần, và một cây dương xỉ gấp khoảng năm mươi lần, chiều dài DNA của một người, dù không cái nào là một sinh vật phức tạp hơn.
 
 1. Nếu phần lớn DNA thừa không phải gene, nó có thể là gì? Hãy cho một phỏng đoán bạn có thể kiểm.
-2. Việc mang và sao chép hai mét DNA tốn của một tế bào năng lượng và thời gian ở mỗi lần phân chia. Vì sao điều này khiến một hệ gene rất lớn thành một câu đố đáng giải thích?
+2. Việc mang và sao chép hai mét DNA tốn của một tế bào năng lượng và thời gian ở mỗi lần phân chia. Vì sao điều này khiến một hệ gene lớn thành một câu đố đáng giải thích?
 3. Đây là một câu hỏi để ngỏ. Hãy nêu tên một loại bằng chứng có thể giúp quyết định vì sao một số sinh vật mang nhiều DNA đến thế.
 :::

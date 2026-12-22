@@ -20,7 +20,7 @@ The idea of this chapter, that the book is whole in every cell, was won against 
 
 ## Where the idea is used
 
-The packing of DNA returns in this volume with cell division (@sec:one-cell-becomes-two) and in Volume C10 with the folding of a chromosome for its journey (@sec:packing-for-the-journey). The sorting at the pore is taken up in full in Volume C2 (@sec:the-gate-of-the-nucleus) and Volume C6 (@sec:the-nuclear-pore). How a gene is switched on and off, which this chapter leaves at the level of the idea, is the whole subject of Volume G2. The reading of a gene into a protein is Volume S19, Chapter 4. The puzzle of why genomes differ so much in size belongs to the volumes on genomes and on evolution.
+The packing of DNA returns in this volume with cell division (@sec:one-cell-becomes-two) and in Volume C10 with the folding of a chromosome so it can be moved (@sec:packing-for-the-journey). The sorting at the pore is taken up in full in Volume C2 (@sec:the-gate-of-the-nucleus) and Volume C6 (@sec:the-nuclear-pore). How a gene is switched on and off, which this chapter leaves at the level of the idea, is the whole subject of Volume G2. The reading of a gene into a protein is Volume S19, Chapter 4. The puzzle of why genomes differ so much in size belongs to the volumes on genomes and on evolution.
 
 ## Other books
 

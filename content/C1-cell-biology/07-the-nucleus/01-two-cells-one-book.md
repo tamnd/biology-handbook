@@ -45,5 +45,5 @@ A gardener cuts a shoot from a plant and grows a whole new plant from it. How is
 :::
 
 ::: check chk:lost-genes
-Suppose a liver cell really did throw away its nerve genes as it became a liver cell. Name one result of @ev:gurdon-transfer or of the work after it that this idea cannot explain.
+Suppose a liver cell did throw away its nerve genes as it became a liver cell. Name one result of @ev:gurdon-transfer or of the work after it that this idea cannot explain.
 :::

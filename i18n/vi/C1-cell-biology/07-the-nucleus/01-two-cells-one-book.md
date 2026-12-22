@@ -49,5 +49,5 @@ Một người làm vườn cắt một chồi từ một cây và nuôi một c
 :::
 
 ::: check chk:lost-genes
-Giả sử một tế bào gan thật sự vứt bỏ các gene thần kinh của nó khi trở thành tế bào gan. Hãy nêu một kết quả của @ev:gurdon-transfer hoặc của công việc sau đó mà ý nghĩ này không thể giải thích.
+Giả sử một tế bào gan vứt bỏ các gene thần kinh của nó khi trở thành tế bào gan. Hãy nêu một kết quả của @ev:gurdon-transfer hoặc của công việc sau đó mà ý nghĩ này không thể giải thích.
 :::
