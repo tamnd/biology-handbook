@@ -112,26 +112,31 @@
 - id: amphipathic
   term:
     en: amphipathic
+    vi: lưỡng cực
   home: C1/05-the-skin-of-the-cell/01-a-molecule-with-two-ends
   prerequisites: [cell-membrane]
 - id: lipid-bilayer
   term:
     en: lipid bilayer
+    vi: lớp kép lipid
   home: C1/05-the-skin-of-the-cell/02-the-sheet-that-builds-itself
   prerequisites: [phospholipid]
 - id: membrane-protein
   term:
     en: membrane protein
+    vi: protein màng
   home: C1/05-the-skin-of-the-cell/03-a-mosaic-of-proteins
   prerequisites: [lipid-bilayer]
 - id: fluid-mosaic-model
   term:
     en: fluid mosaic model
+    vi: mô hình khảm động
   home: C1/05-the-skin-of-the-cell/03-a-mosaic-of-proteins
   prerequisites: [lipid-bilayer, membrane-protein]
 - id: membrane-fluidity
   term:
     en: membrane fluidity
+    vi: tính linh động của màng
   home: C1/05-the-skin-of-the-cell/04-the-membrane-is-a-fluid
   prerequisites: [fluid-mosaic-model, random-walk]
 - id: osmosis
