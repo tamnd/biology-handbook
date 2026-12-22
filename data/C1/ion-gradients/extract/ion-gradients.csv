@@ -1,0 +1,5 @@
+ion,molecule,charge,inside_mM,outside_mM,ratio,side_high,source,doi,note
+sodium,sodium-ion,+1,12,140,12,outside,kontopidis2025,10.3390/molecules30173630,The main positive ion outside the cell. The cell keeps it out.
+potassium,potassium-ion,+1,140,4.5,31,inside,kontopidis2025,10.3390/molecules30173630,The main positive ion inside the cell. The cell keeps it in.
+chloride,chloride-ion,-1,10,110,11,outside,kontopidis2025,10.3390/molecules30173630,"A negative ion, kept out. Inside, the amount differs much between cell types (5 to 60)."
+calcium,calcium-ion,+2,0.0001,1.2,12000,outside,kontopidis2025,10.3390/molecules30173630,"The free ion in the resting cytoplasm. Most calcium in the cell is bound or in a store, so this is not all the calcium."

@@ -3,10 +3,14 @@
 # date: 2026-12-22
 cid	title	formula	molar_mass	names
 190	Adenine	C5H5N5	135.13	adenine
+271	Calcium Cation	Ca+2	40.08	Ca2+ | calcium ion
 280	Carbon Dioxide	CO2	44.009	carbon dioxide
+312	Chloride	Cl-	35.45	Cl- | chloride ion
 597	Cytosine	C4H5N3O	111.10	cytosine
 702	Ethanol	C2H6O	46.07	ethanol
 750	Glycine	C2H5NO2	75.07	glycine
+813	Potassium Cation	K+	39.0983	K+ | potassium ion
+923	Sodium Ion	Na+	22.9897693	Na+ | sodium ion
 962	Water	H2O	18.015	water
 977	Oxygen	O2	31.999	oxygen
 985	Palmitic Acid	C16H32O2	256.42	palmitic acid
