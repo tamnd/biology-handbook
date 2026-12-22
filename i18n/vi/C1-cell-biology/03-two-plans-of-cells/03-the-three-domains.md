@@ -48,7 +48,7 @@ Lãnh giới: Vi khuẩn. Kích thước: một que dài khoảng \qty{2}{\micro
 Lãnh giới: Vi khuẩn cổ. Kích thước: một tế bào dẹt rộng vài micrômét. Hệ gene: khoảng 4,01 triệu cặp base trong năm mảnh, một mảnh lớn và bốn mảnh nhỏ [@hartman2010]. Nơi ở: các hồ muối và nước Biển Chết, nơi ít tế bào nào khác sống được. Vì sao các nhà sinh học nghiên cứu nó: nó dễ nuôi với một vi khuẩn cổ, nên nó là mẫu cho cả lãnh giới. Kiểu cấu tạo của nó là sinh vật nhân sơ, nhưng cách đọc DNA của nó phần nào giống của ta.
 :::
 
-::: figure fig:haloferax {fig=c1-03-haloferax width=0.5 alt="Một tế bào dẹt, méo mó, có một thành thuộc loại riêng của nó, DNA nằm tự do thành vài mảnh, và các hạt ribosome. Các tinh thể muối được vẽ quanh nó."}
+::: figure fig:haloferax {fig=c1-03-haloferax width=0.55 alt="Một tế bào dẹt, méo mó, có một thành thuộc loại riêng của nó, DNA nằm tự do thành vài mảnh, và các hạt ribosome. Các tinh thể muối được vẽ quanh nó."}
 *Haloferax volcanii*, một vi khuẩn cổ của nước mặn. Một kiểu cấu tạo sinh vật nhân sơ, nhưng là một lãnh giới riêng. Không theo tỉ lệ với các sinh vật nhân thực.
 :::
 

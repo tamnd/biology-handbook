@@ -44,7 +44,7 @@ Domain: Bacteria. Size: a rod about \qty{2}{\micro m} long, up to \qty{3.9}{\mic
 Domain: Archaea. Size: a flat cell a few micrometres wide. Genome: about 4.01 million base pairs in five pieces, one large and four small [@hartman2010]. Home: salt lakes and the water of the Dead Sea, where few other cells can live. Why biologists study it: it is easy to grow for an archaeon, so it is a model for the whole domain. Its plan is prokaryote, but its way of reading DNA is in part like ours.
 :::
 
-::: figure fig:haloferax {fig=c1-03-haloferax width=0.5 alt="A flat, irregular cell with a wall of its own kind, DNA in several pieces lying free, and grains of ribosomes. Salt crystals are drawn around it."}
+::: figure fig:haloferax {fig=c1-03-haloferax width=0.55 alt="A flat, irregular cell with a wall of its own kind, DNA in several pieces lying free, and grains of ribosomes. Salt crystals are drawn around it."}
 *Haloferax volcanii*, an archaeon of salt water. A prokaryote plan, but a domain of its own. Not to scale with the eukaryotes.
 :::
 

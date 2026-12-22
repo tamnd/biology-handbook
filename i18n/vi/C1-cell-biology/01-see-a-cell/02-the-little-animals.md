@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Cách đó vài trăm kilômét, tại thị trấn Delft của Hà Lan, một người buôn vải tên Antonie van Leeuwenhoek đang mài thấu kính. Người bán vải dùng một thấu kính để đếm sợi trong vải, và Leeuwenhoek dần trở nên khéo tay trong việc làm ra chúng. Kính hiển vi của ông không giống của Hooke. Mỗi chiếc chỉ có một thấu kính nhỏ xíu, một hạt thuỷ tinh không lớn hơn đầu một cây ghim, gắn trong một cái lỗ trên một tấm đồng thau nhỏ. Bạn áp tấm đồng sát ngay vào mắt và vặn một cái vít để đưa mẫu vật lại gần thấu kính ở phía bên kia. @fig:c1-01-leeuwenhoek-microscope cho thấy một chiếc như vậy.
 
-::: figure fig:c1-01-leeuwenhoek-microscope {fig=c1-01-leeuwenhoek-microscope width=0.7 alt="Một tấm đồng thau cao chừng năm xentimét, kẹp giữa ngón tay và ngón cái. Một thấu kính hạt nhỏ nằm trong một cái lỗ gần đỉnh. Mẫu vật nằm trên mũi một cái vít phía sau thấu kính, được vặn lên sát thấu kính. Một ô chú thích khoanh tròn thấu kính và ghi nó rộng khoảng một milimét. Một thanh tỉ lệ một xentimét."}
+::: figure fig:c1-01-leeuwenhoek-microscope {fig=c1-01-leeuwenhoek-microscope width=0.72 alt="Một tấm đồng thau cao chừng năm xentimét, kẹp giữa ngón tay và ngón cái. Một thấu kính hạt nhỏ nằm trong một cái lỗ gần đỉnh. Mẫu vật nằm trên mũi một cái vít phía sau thấu kính, được vặn lên sát thấu kính. Một ô chú thích khoanh tròn thấu kính và ghi nó rộng khoảng một milimét. Một thanh tỉ lệ một xentimét."}
 Một kính hiển vi của Van Leeuwenhoek, vẽ đúng kích thước thật. Một thấu kính nhỏ, đặt sát mắt, với mẫu vật trên một cái vít ngay phía sau. Nó trông quá đơn giản để thắng được dụng cụ tinh xảo của Hooke, vậy mà nó đã thắng.
 :::
 

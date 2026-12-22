@@ -10,7 +10,7 @@ Bạn đã đọc người khác thấy tế bào ra sao. Giờ hãy tự mình 
 
 Nước tốt nhất là nước xanh. Một cái ao, một con mương, một thùng hứng nước mưa hay đáy một bồn tắm chim đều chứa các sinh vật sống, dày nhất ở nơi nước có màu lục hoặc nơi một lớp màng mềm mọc trên một hòn đá hay một chiếc lá. Nếu không có ao, hãy tự làm lấy: để một cốc nước máy với vài cọng cỏ hay một chiếc lá khô trên bệ cửa sổ một đến hai tuần. Một bình hoa đã đứng yên đến khi nước đục cũng dùng được như vậy. Màu lục và chỗ đục chính là các sinh vật sống, mọc đủ dày để múc lên. @fig:c1-01-first-look-setup cho thấy cách làm tiêu bản.
 
-::: figure fig:c1-01-first-look-setup {fig=c1-01-first-look-setup width=0.9 alt="Ba bước làm một tiêu bản. Trái: một lọ nước hơi xanh, với một ống nhỏ giọt lấy nước gần lớp màng lục trên thành lọ, không lấy từ chỗ trong ở giữa. Giữa: một giọt trên một lam kính, với một lá kính đậy được hạ xuống từ một mép sao cho không kẹt bọt khí. Phải: lam kính đặt trên một điện thoại có ống kính kẹp, chiếu sáng từ dưới qua giấy trắng."}
+::: figure fig:c1-01-first-look-setup {fig=c1-01-first-look-setup width=0.92 alt="Ba bước làm một tiêu bản. Trái: một lọ nước hơi xanh, với một ống nhỏ giọt lấy nước gần lớp màng lục trên thành lọ, không lấy từ chỗ trong ở giữa. Giữa: một giọt trên một lam kính, với một lá kính đậy được hạ xuống từ một mép sao cho không kẹt bọt khí. Phải: lam kính đặt trên một điện thoại có ống kính kẹp, chiếu sáng từ dưới qua giấy trắng."}
 Làm tiêu bản. Lấy nước từ chỗ có màu lục, đặt một giọt nhỏ lên lam kính, và hạ lá kính đậy từ từ từ một mép sao cho không kẹt bọt khí. Chiếu sáng lam kính từ dưới qua giấy trắng.
 :::
 

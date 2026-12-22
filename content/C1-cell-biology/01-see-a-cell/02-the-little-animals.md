@@ -4,7 +4,7 @@ title: The little animals
 
 A few hundred kilometres away, in the Dutch town of Delft, a cloth merchant named Antonie van Leeuwenhoek was grinding lenses. A draper uses a lens to count the threads in cloth, and Leeuwenhoek grew skilled at making them. His microscopes were not like Hooke's. Each one had a single tiny lens, a bead of glass no larger than a pin head, held in a hole in a small brass plate. You held the plate right up to your eye and turned a screw to bring the specimen close to the lens on the other side. @fig:c1-01-leeuwenhoek-microscope shows one.
 
-::: figure fig:c1-01-leeuwenhoek-microscope {fig=c1-01-leeuwenhoek-microscope width=0.7 alt="A brass plate about five centimetres tall, held between finger and thumb. A tiny bead lens sits in a hole near the top. The specimen is on the point of a screw behind the lens, turned up close to it. A call-out rings the lens and marks it about one millimetre across. A scale bar of one centimetre."}
+::: figure fig:c1-01-leeuwenhoek-microscope {fig=c1-01-leeuwenhoek-microscope width=0.72 alt="A brass plate about five centimetres tall, held between finger and thumb. A tiny bead lens sits in a hole near the top. The specimen is on the point of a screw behind the lens, turned up close to it. A call-out rings the lens and marks it about one millimetre across. A scale bar of one centimetre."}
 A Van Leeuwenhoek microscope, drawn life-size. One small lens, held close to the eye, with the specimen on a screw just behind it. It looks far too simple to beat Hooke's fine instrument, yet it did.
 :::
 
