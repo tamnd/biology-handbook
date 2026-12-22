@@ -4,6 +4,16 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.1.13 (2026-12-23)
+
+### Added
+
+- Chapter 13 of Volume C1 Cell Biology, "One cell becomes two", with its figures. It covers the full set of chromosomes each daughter must get, the ordered round of the cell cycle, how the copied chromosomes pair and condense, the spindle that pulls the sisters apart, the checkpoints that hold the cycle until each step is done, and how the cell splits in two.
+
+### Changed
+
+- The concept cell cycle is homed in Volume C1 Cell Biology, where chapter 13 defines it. Its copy in shelf S takes the suffix `-s17` (`cell-cycle-s17`), and the shelf S prerequisites point to the suffixed id. This clears the double home.
+
 ## v0.1.12 (2026-12-23)
 
 ### Added
