@@ -177,6 +177,18 @@
   source: kucerka2011
   grade: measured
   note: A synthetic lipid in a dish, so the entry names no organism. The paper gives 39.1 angstrom.
+- id: ribosome-diameter
+  value: 25
+  low: 20
+  high: 30
+  unit: nm
+  condition: a ribosome, the machine that builds proteins
+  method: review of structures, order of magnitude
+  year: 2015
+  source: milo2015
+  bnid: 102320
+  grade: rule of thumb
+  note: The range covers bacterial and larger eukaryotic ribosomes. Used in C1 to show a part too small for the light microscope but shown by the electron microscope.
 
 # Movement in the cell
 

@@ -376,6 +376,12 @@
     vi: voọc chà vá chân nâu
   taxid: 54133
   marks: [protected]
+- id: quercus-suber
+  name: Quercus suber
+  common:
+    en: cork oak
+  taxid: 58331
+  note: The tree whose bark is cork. Hooke cut cork to see its cells in 1665.
 - id: rafetus-swinhoei
   name: Rafetus swinhoei
   common:

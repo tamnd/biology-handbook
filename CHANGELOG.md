@@ -4,6 +4,18 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.1.5 (2026-12-23)
+
+### Added
+
+- Chapter 1 of Volume C1 Cell Biology, "See a cell", with its figures and the resolve simulation. It covers the cork and the word, the little animals, every cell from a cell, why the light stops, seeing the very small, a first look, and the sweep across scales.
+- The resolve simulation in sims/C1/resolve. It spreads two points of light into their Airy discs, adds them, and finds the separation at which the two peaks just merge. The merge sits near the Abbe distance d = lambda / (2 NA), and more magnification does not pull the points apart.
+
+### Changed
+
+- The labels of chapter 1 take the prefix c1-01, and its across-scales and wrong-ideas section files take the chapter slug, so they no longer clash with the released chapter 3. The in-text references move with them.
+- The concept `resolution` of the F shelf becomes `resolution-f13`, so the bare id stays with Cell Biology, where chapter 1 defines it.
+
 ## v0.1.4 (2026-12-22)
 
 ### Added

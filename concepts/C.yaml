@@ -10,15 +10,39 @@
   term:
     en: cell theory
     vi: học thuyết tế bào
-  home: C1/01-see-a-cell
+  home: C1/01-see-a-cell/03-every-cell-from-a-cell
   prerequisites: []
 - id: cell
   term:
     en: cell
     vi: tế bào
-  home: C1/01-see-a-cell
+  home: C1/01-see-a-cell/03-every-cell-from-a-cell
   prerequisites: [cell-theory]
   first_met: S9
+- id: light-microscope
+  term:
+    en: light microscope
+    vi: kính hiển vi quang học
+  home: C1/01-see-a-cell/04-why-the-light-stops
+  prerequisites: [cell]
+- id: magnification
+  term:
+    en: magnification
+    vi: độ phóng đại
+  home: C1/01-see-a-cell/04-why-the-light-stops
+  prerequisites: [light-microscope]
+- id: resolution
+  term:
+    en: resolution
+    vi: độ phân giải
+  home: C1/01-see-a-cell/04-why-the-light-stops
+  prerequisites: [light-microscope]
+- id: electron-microscope
+  term:
+    en: electron microscope
+    vi: kính hiển vi điện tử
+  home: C1/01-see-a-cell/05-seeing-the-very-small
+  prerequisites: [resolution]
 - id: cell-size
   term:
     en: cell size
