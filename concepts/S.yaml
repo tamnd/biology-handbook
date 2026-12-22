@@ -330,13 +330,13 @@
     en: [nuclei]
   home: S9/05-the-parts-at-work
   prerequisites: [cell-s9]
-- id: chloroplast
+- id: chloroplast-s9
   term:
     en: chloroplast
     vi: lục lạp
   home: S9/05-the-parts-at-work
   prerequisites: [cell-s9]
-- id: mitochondrion
+- id: mitochondrion-s9
   term:
     en: mitochondrion
     vi: ti thể
@@ -367,7 +367,7 @@
     en: cellular respiration
     vi: hô hấp tế bào
   home: S9/09-fuel
-  prerequisites: [mitochondrion]
+  prerequisites: [mitochondrion-s9]
 - id: tissue
   term:
     en: tissue
@@ -429,7 +429,7 @@
   forms:
     en: [photosyntheses]
   home: S12/03-the-leaf-as-a-kitchen
-  prerequisites: [chloroplast]
+  prerequisites: [chloroplast-s9]
 - id: stoma-s12
   term:
     en: stoma
@@ -683,7 +683,7 @@
     vi: bào quan
   home: S17/02-inside-the-cell
   prerequisites: [cell-s17]
-- id: endosymbiosis
+- id: endosymbiosis-s17
   term:
     en: endosymbiosis
     vi: nội cộng sinh

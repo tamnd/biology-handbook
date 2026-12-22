@@ -4,6 +4,16 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.1.15 (2026-12-23)
+
+### Added
+
+- Chapter 9 of Volume C1 Cell Biology, "Power stations", with its figures. It covers the two organelles that run the cell's energy budget, how the mitochondrion burns sugar with oxygen for ATP, how the chloroplast builds sugar from light and carbon dioxide, the inner membranes that hold the work, and the loop that links the two stations.
+
+### Changed
+
+- The concepts chloroplast, mitochondrion and endosymbiosis are homed in Volume C1 Cell Biology, where chapter 9 defines them. Their copies in shelf S take a suffix that names the shelf home volume (`chloroplast-s9`, `mitochondrion-s9`, `endosymbiosis-s17`), and the shelf S prerequisites point to the suffixed ids. This clears the double home.
+
 ## v0.1.14 (2026-12-23)
 
 ### Added

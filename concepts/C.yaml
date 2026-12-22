@@ -141,6 +141,34 @@
   home: C1/06-in-and-out/03-osmosis
   prerequisites: [diffusion]
   first_met: S9
+- id: atp
+  term:
+    en: ATP
+    vi: ATP
+  home: C1/09-power-stations/01-the-common-currency
+  prerequisites: [cell]
+  first_met: S17
+- id: mitochondrion
+  term:
+    en: mitochondrion
+    vi: ty thể
+  forms:
+    en: [mitochondria]
+  home: C1/09-power-stations/02-the-mitochondrion
+  prerequisites: [cell]
+  first_met: S17
+- id: chloroplast
+  term:
+    en: chloroplast
+    vi: lục lạp
+  home: C1/09-power-stations/03-the-chloroplast
+  prerequisites: [cell]
+  first_met: S17
+- id: endosymbiosis
+  term:
+    en: endosymbiosis
+  home: C1/09-power-stations/04-once-free-bacteria
+  prerequisites: [mitochondrion, chloroplast]
 - id: tonicity
   term:
     en: tonicity

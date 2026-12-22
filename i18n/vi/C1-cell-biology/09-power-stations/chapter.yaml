@@ -1,0 +1,11 @@
+title: Các trạm năng lượng
+source: content/C1-cell-biology/09-power-stations/chapter.yaml
+source_hash:
+translator: agent:vi-2027-01
+reviewed_by: ""
+budget: 30
+concepts: [atp, mitochondrion, chloroplast, endosymbiosis]
+figures: [c1-09-opening-power, c1-09-chapter-map, c1-09-atp-molecule, c1-09-atp-cycle, c1-09-mitochondrion, c1-09-mito-in-cell, c1-09-chloroplast, c1-09-two-stations, c1-09-mtdna-ring, c1-09-endosymbiont-story, c1-09-evidence-strip, c1-09-lab-setup, c1-09-lab-gas, c1-09-across-scales, c1-09-summary-energy, c1-09-exr-yeast-sugar]
+sims: []
+data: []
+sources: [rich2003, parlakgul2024, anderson1981, shinozaki1986, rath2021, sagan1967, baron2018, alberts2023, milo2015]
