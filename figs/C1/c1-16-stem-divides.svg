@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.74pt" height="163.76pt" viewBox="0 0 308.74 163.76">
-<!-- figure c1-16-stem-divides from figs/C1/c1-16-stem-divides.py, function stem_divides; fig:stem-divides -->
-<metadata id="m3-figure">{"name": "c1-16-stem-divides", "source": "figs/C1/c1-16-stem-divides.py", "function": "stem_divides", "labels": ["fig:stem-divides"], "sha256": "3d325ff83ea0a295a02f802c3f98d86ca11f2d8d4ac149b1724a731b9aa784db", "alt": "A stem cell in the middle divides into two. One daughter is drawn the same as the parent, labelled stays a stem cell, with a loop arrow for self-renewal. The other daughter starts to change, with a differentiation arrow to a short chain of cells that grow more specialised and end as one mature working cell."}</metadata>
+<!-- figure c1-16-stem-divides from figs/C1/c1-16-stem-divides.py, function stem_divides; fig:c1-16-stem-divides -->
+<metadata id="m3-figure">{"name": "c1-16-stem-divides", "source": "figs/C1/c1-16-stem-divides.py", "function": "stem_divides", "labels": ["fig:c1-16-stem-divides"], "sha256": "3d325ff83ea0a295a02f802c3f98d86ca11f2d8d4ac149b1724a731b9aa784db", "alt": "A stem cell in the middle divides into two. One daughter is drawn the same as the parent, labelled stays a stem cell, with a loop arrow for self-renewal. The other daughter starts to change, with a differentiation arrow to a short chain of cells that grow more specialised and end as one mature working cell."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

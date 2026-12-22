@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.12pt" height="203.57pt" viewBox="0 0 334.12 203.57">
-<!-- figure c1-16-fate-tree from figs/C1/c1-16-fate-tree.py, function fate_tree; fig:fate-tree -->
-<metadata id="m3-figure">{"name": "c1-16-fate-tree", "source": "figs/C1/c1-16-fate-tree.py", "function": "fate_tree", "labels": ["fig:fate-tree"], "sha256": "35f0700beb7f3321aeec5dcadb35a629e293a6ff7583a66aecf047896ded788b", "alt": "A tree from one egg on the left. The first splits make a ball of identical plain cells. Three branches lead to the germ layers ectoderm, mesoderm and endoderm. Each branches to drawn cells on the right: a nerve cell and a skin cell from ectoderm, a muscle cell and a red blood cell from mesoderm, and a gut cell from endoderm. Branches thin and cells grow more different from left to right."}</metadata>
+<!-- figure c1-16-fate-tree from figs/C1/c1-16-fate-tree.py, function fate_tree; fig:c1-16-fate-tree -->
+<metadata id="m3-figure">{"name": "c1-16-fate-tree", "source": "figs/C1/c1-16-fate-tree.py", "function": "fate_tree", "labels": ["fig:c1-16-fate-tree"], "sha256": "35f0700beb7f3321aeec5dcadb35a629e293a6ff7583a66aecf047896ded788b", "alt": "A tree from one egg on the left. The first splits make a ball of identical plain cells. Three branches lead to the germ layers ectoderm, mesoderm and endoderm. Each branches to drawn cells on the right: a nerve cell and a skin cell from ectoderm, a muscle cell and a red blood cell from mesoderm, and a gut cell from endoderm. Branches thin and cells grow more different from left to right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

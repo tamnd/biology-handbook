@@ -4,7 +4,16 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
-## v0.1.10 (2026-12-23)
+## v0.1.11 (2026-12-23)
+
+### Added
+
+- Chapter 16 of Volume C1 Cell Biology, "Many kinds of cells", with its figures. It covers how one fertilised egg gives rise to many cell types, what a stem cell is, the ladder of potency from the egg down to a settled cell, and how a cell commits to a type and keeps it.
+
+### Changed
+
+- The labels of chapter 16 take the prefix c1-16, and its lab, across-scales and wrong-ideas section files take the chapter slug so they no longer clash with the base chapter.
+- The concepts stem cell, self renewal and cell type are homed in Volume C1 Cell Biology, where the chapter defines them. Their copies in shelf D take the suffix `-d` (`stem-cell-d`, `self-renewal-d`, `cell-type-d`) and the shelf D prerequisites point to the suffixed ids. This clears the double home.
 
 ### Added
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.02pt" height="255.05pt" viewBox="0 0 346.02 255.05">
-<!-- figure c1-16-blood-tree from figs/C1/c1-16-blood-tree.py, function blood_tree; fig:blood-tree -->
-<metadata id="m3-figure">{"name": "c1-16-blood-tree", "source": "figs/C1/c1-16-blood-tree.py", "function": "blood_tree", "labels": ["fig:blood-tree"], "sha256": "dc7bf462128f3b573590a921b853fa7ebce07b415a6aa6e20f927b4597b8d556", "sidecar": "361d8803cbb685a92de187c2d22ab52470c4a4c6961afb72c3a124fc3b11729d", "alt": "A tree. At the root, one blood stem cell with a loop arrow for self-renewal. It splits into a myeloid branch and a lymphoid branch. The myeloid branch leads to red blood cells, platelets, a neutrophil, an eosinophil, a basophil and a macrophage. The lymphoid branch leads to a B cell, a T cell and a natural killer cell. Cells grow more specialised from root to tip."}</metadata>
+<!-- figure c1-16-blood-tree from figs/C1/c1-16-blood-tree.py, function blood_tree; fig:c1-16-blood-tree -->
+<metadata id="m3-figure">{"name": "c1-16-blood-tree", "source": "figs/C1/c1-16-blood-tree.py", "function": "blood_tree", "labels": ["fig:c1-16-blood-tree"], "sha256": "dc7bf462128f3b573590a921b853fa7ebce07b415a6aa6e20f927b4597b8d556", "sidecar": "361d8803cbb685a92de187c2d22ab52470c4a4c6961afb72c3a124fc3b11729d", "alt": "A tree. At the root, one blood stem cell with a loop arrow for self-renewal. It splits into a myeloid branch and a lymphoid branch. The myeloid branch leads to red blood cells, platelets, a neutrophil, an eosinophil, a basophil and a macrophage. The lymphoid branch leads to a B cell, a T cell and a natural killer cell. Cells grow more specialised from root to tip."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

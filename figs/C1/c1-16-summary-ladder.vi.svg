@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.42pt" height="240.12pt" viewBox="0 0 321.42 240.12">
-<!-- figure c1-16-summary-ladder from figs/C1/c1-16-summary-ladder.py, function summary_ladder; fig:summary-ladder -->
-<metadata id="m3-figure">{"name": "c1-16-summary-ladder", "source": "figs/C1/c1-16-summary-ladder.py", "function": "summary_ladder", "labels": ["fig:summary-ladder"], "sha256": "6938e0ac5ea1f4e966fe2c6f63501ba6d2b54d79e4f0a21920eb9dacc4014589", "sidecar": "e812163bb6937886c0c3a9c320eedf9ada63bec5332e2a92c85a0cbcee6ebc77", "alt": "Two halves. On the left, a ladder of four rungs from totipotent at the top down to specialised at the bottom; a solid down arrow is labelled differentiation and a dashed up arrow is labelled reprogramming. On the right, one slow stem cell with a self-renewal loop fans out through arrows to many fast mature cells. A line between the halves reads: same DNA, different genes switched on."}</metadata>
+<!-- figure c1-16-summary-ladder from figs/C1/c1-16-summary-ladder.py, function summary_ladder; fig:c1-16-summary-ladder -->
+<metadata id="m3-figure">{"name": "c1-16-summary-ladder", "source": "figs/C1/c1-16-summary-ladder.py", "function": "summary_ladder", "labels": ["fig:c1-16-summary-ladder"], "sha256": "6938e0ac5ea1f4e966fe2c6f63501ba6d2b54d79e4f0a21920eb9dacc4014589", "sidecar": "e812163bb6937886c0c3a9c320eedf9ada63bec5332e2a92c85a0cbcee6ebc77", "alt": "Two halves. On the left, a ladder of four rungs from totipotent at the top down to specialised at the bottom; a solid down arrow is labelled differentiation and a dashed up arrow is labelled reprogramming. On the right, one slow stem cell with a self-renewal loop fans out through arrows to many fast mature cells. A line between the halves reads: same DNA, different genes switched on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

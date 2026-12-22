@@ -25,7 +25,7 @@ A committed blood cell divides once a day and doubles each time.
 :::
 
 ::: exercise exr:per-year {level=1 kind=data}
-Open the data set `blood-lineage`, or use @fig:division-rate.
+Open the data set `blood-lineage`, or use @fig:c1-16-division-rate.
 
 1. Turn each time between divisions into divisions per year, by dividing 52 by the number of weeks.
 2. Write the four animals in order, most divisions per year first.
@@ -61,14 +61,14 @@ You think a tissue stem cell stays a stem cell only because of signals from its 
 :::
 
 ::: exercise exr:pool-drift {level=2 kind=data}
-@fig:exr-pool shows the size of a stem cell reserve over 20 rounds of division, for three made-up values of $p$.
+@fig:c1-16-exr-pool shows the size of a stem cell reserve over 20 rounds of division, for three made-up values of $p$.
 
 1. Which line has $p$ above one half, which below, and which at one half? Say how you can tell.
 2. One line wanders up and down but does not race away or die. Why can a reserve at $p = 0.5$ still wander, even though its mean stays the same?
 3. From the figure, which value of $p$ would empty the marrow of stem cells first?
 :::
 
-::: figure fig:exr-pool {fig=c1-16-exr-pool width=0.65 alt="A graph with rounds of division from 0 to 20 across, and the number of stem cells from 0 to 300 up. Three lines start together at 100. One rises steadily to about 280. One falls to near 0 by round 18. One wanders around 100 without a clear trend."}
+::: figure fig:c1-16-exr-pool {fig=c1-16-exr-pool width=0.65 alt="A graph with rounds of division from 0 to 20 across, and the number of stem cells from 0 to 300 up. Three lines start together at 100. One rises steadily to about 280. One falls to near 0 by round 18. One wanders around 100 without a clear trend."}
 The size of a stem cell reserve over 20 rounds, for three values of $p$, from made-up numbers for @exr:pool-drift.
 :::
 

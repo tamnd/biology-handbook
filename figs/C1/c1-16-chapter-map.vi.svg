@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="205.14pt" viewBox="0 0 302.16 205.14">
-<!-- figure c1-16-chapter-map from figs/C1/c1-16-chapter-map.py, function chapter_map; fig:chapter-map -->
-<metadata id="m3-figure">{"name": "c1-16-chapter-map", "source": "figs/C1/c1-16-chapter-map.py", "function": "chapter_map", "labels": ["fig:chapter-map"], "sha256": "73e65307c9d117e7453881e9d637805129d804e10502257f4ef880eb1122824d", "sidecar": "e0628993bcc18c4da7fc67ebf47ecbb383747132cf978d2b49557224307c3550", "alt": "A path with six stops in two rows and a lab below. One egg, many cells leads to the same DNA read differently, drawn in the accent, then to stem cells. The path drops to potency, then the blood family tree, then making a stem cell. The lab hangs below the blood family tree."}</metadata>
+<!-- figure c1-16-chapter-map from figs/C1/c1-16-chapter-map.py, function chapter_map; fig:c1-16-chapter-map -->
+<metadata id="m3-figure">{"name": "c1-16-chapter-map", "source": "figs/C1/c1-16-chapter-map.py", "function": "chapter_map", "labels": ["fig:c1-16-chapter-map"], "sha256": "73e65307c9d117e7453881e9d637805129d804e10502257f4ef880eb1122824d", "sidecar": "e0628993bcc18c4da7fc67ebf47ecbb383747132cf978d2b49557224307c3550", "alt": "A path with six stops in two rows and a lab below. One egg, many cells leads to the same DNA read differently, drawn in the accent, then to stem cells. The path drops to potency, then the blood family tree, then making a stem cell. The lab hangs below the blood family tree."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -32,10 +32,10 @@ This is a young and fast-moving part of biology, and this book keeps to the idea
 It does not change which genes the cell holds, only which are on. The four master genes do not rewrite the cell's own DNA letters; they switch the cell's existing genes to the pattern of a stem cell. The DNA stays, as @ev:gurdon first showed in @sec:the-same-dna-read-differently. What changes is the reading.
 :::
 
-::: check chk:why-four-genes
-Why might just four genes be enough to turn an ordinary cell into a stem cell, when a stem cell differs from a skin cell in hundreds of active genes? Use step 5 of @mech:gene-switch.
+::: check chk:c1-16-why-four-genes
+Why might four genes be enough to turn an ordinary cell into a stem cell, when a stem cell differs from a skin cell in hundreds of active genes? Use step 5 of @mech:gene-switch.
 :::
 
-::: check chk:ips-vs-gurdon
+::: check chk:c1-16-ips-vs-gurdon
 Gurdon used an egg to reset a nucleus; Yamanaka used four genes. What do the two methods have in common about where a cell's kind is stored?
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.36pt" height="163.95pt" viewBox="0 0 313.36 163.95">
-<!-- figure c1-16-cutting-setup from figs/C1/c1-16-cutting-setup.py, function cutting_setup; fig:cutting-setup -->
-<metadata id="m3-figure">{"name": "c1-16-cutting-setup", "source": "figs/C1/c1-16-cutting-setup.py", "function": "cutting_setup", "labels": ["fig:cutting-setup"], "sha256": "16bae0c02365e7ad34c9342a6ec1c073afa950805a2894a997060c3d499ce0e5", "alt": "Two glasses of water on a windowsill. In the left glass a stem cutting stands with a node below the water line; its lower leaves have been removed and a pair of leaves is kept at the top. In the right glass, the control, a plain length of stem with no node sits in the water. A note says this is not to scale."}</metadata>
+<!-- figure c1-16-cutting-setup from figs/C1/c1-16-cutting-setup.py, function cutting_setup; fig:c1-16-cutting-setup -->
+<metadata id="m3-figure">{"name": "c1-16-cutting-setup", "source": "figs/C1/c1-16-cutting-setup.py", "function": "cutting_setup", "labels": ["fig:c1-16-cutting-setup"], "sha256": "16bae0c02365e7ad34c9342a6ec1c073afa950805a2894a997060c3d499ce0e5", "alt": "Two glasses of water on a windowsill. In the left glass a stem cutting stands with a node below the water line; its lower leaves have been removed and a pair of leaves is kept at the top. In the right glass, the control, a plain length of stem with no node sits in the water. A note says this is not to scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

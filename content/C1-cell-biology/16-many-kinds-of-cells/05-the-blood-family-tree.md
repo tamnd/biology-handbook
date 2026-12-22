@@ -2,9 +2,9 @@
 title: The blood family tree
 ---
 
-Blood is the tissue where the ideas of this chapter are best understood, because its family tree has been drawn with care. Every cell in your blood, red or white, comes from one kind of multipotent stem cell in the marrow of your bones: the blood stem cell, or haematopoietic stem cell. From this one root grows a tree whose tips are all the kinds of blood cell. @fig:blood-tree draws it.
+Blood is the tissue where the ideas of this chapter are best understood, because its family tree has been drawn with care. Every cell in your blood, red or white, comes from one kind of multipotent stem cell in the marrow of your bones: the blood stem cell, or haematopoietic stem cell. From this one root grows a tree whose tips are all the kinds of blood cell. @fig:c1-16-blood-tree draws it.
 
-::: figure fig:blood-tree {fig=c1-16-blood-tree width=0.95 alt="A tree. At the root, one blood stem cell with a loop arrow for self-renewal. It splits into two main branches, myeloid and lymphoid. The myeloid branch leads to red blood cells, platelets, and several white cells: a neutrophil, an eosinophil, a basophil and a macrophage. The lymphoid branch leads to a B cell, a T cell and a natural killer cell. Cells get more specialised from root to tip. A note marks that the stem cell divides about once a year while the cells near the tips divide in hours."}
+::: figure fig:c1-16-blood-tree {fig=c1-16-blood-tree width=0.95 alt="A tree. At the root, one blood stem cell with a loop arrow for self-renewal. It splits into two main branches, myeloid and lymphoid. The myeloid branch leads to red blood cells, platelets, and several white cells: a neutrophil, an eosinophil, a basophil and a macrophage. The lymphoid branch leads to a B cell, a T cell and a natural killer cell. Cells get more specialised from root to tip. A note marks that the stem cell divides about once a year while the cells near the tips divide in hours."}
 The blood family tree. One stem cell at the root renews itself and feeds two main branches. The myeloid branch makes red cells, platelets and most white cells. The lymphoid branch makes the cells that fight infection by recognising it. The deeper a cell sits, the narrower its potency and the faster it divides.
 :::
 
@@ -22,9 +22,9 @@ $$ \frac{\qty{3e11}{}}{\qty{86400}{s}} \approx \qty{3.5e6}{} \text{ per second}.
 About three million new blood cells each second, of which some two to three million are red cells. The marrow runs the largest cell factory in your body, all day, for life.
 :::
 
-Here is the puzzle you met in the Predict box. A blood stem cell divides only about once every 40 weeks [@catlin2011], not far from once a year. How can a reserve that divides so slowly supply three million cells a second? @fig:amplify holds the answer.
+Here is the puzzle you met in the Predict box. A blood stem cell divides only about once every 40 weeks [@catlin2011], not far from once a year. How can a reserve that divides so slowly supply three million cells a second? @fig:c1-16-amplify holds the answer.
 
-::: figure fig:amplify {fig=c1-16-amplify width=0.9 alt="A diagram in two parts. At the top, a single stem cell divides slowly, shown by one division over a long time bar. Below it, each daughter that commits enters a cascade: it divides again and again over short time bars, doubling at each step, so that one committed cell becomes thousands of mature cells. A bracket labels the lower part amplification."}
+::: figure fig:c1-16-amplify {fig=c1-16-amplify width=0.9 alt="A diagram in two parts. At the top, a single stem cell divides slowly, shown by one division over a long time bar. Below it, each daughter that commits enters a cascade: it divides again and again over short time bars, doubling at each step, so that one committed cell becomes thousands of mature cells. A bracket labels the lower part amplification."}
 Why a slow root feeds a fast factory. The stem cell divides rarely, just often enough to keep its reserve full and send off a daughter now and then. Each committed daughter then divides many times on its way down the tree, doubling at each step. A few slow divisions at the root become millions of cells at the tips.
 :::
 
@@ -44,12 +44,12 @@ If $p > \tfrac{1}{2}$ the reserve grows; if $p < \tfrac{1}{2}$ it shrinks and in
 Count the stem cells. Start with $N$ of them, and let each divide once. Each division gives two daughters, and each daughter stays a stem cell with probability $p$, on its own. The mean number of stem-cell daughters from one division is therefore $p + p = 2p$. Across all $N$ divisions the mean number of stem cells in the next round is $2pN$. The reserve holds steady when the next round equals this one, $2pN = N$, which needs $2p = 1$. Divide by two: $p = \tfrac12$. If $p$ is larger, each round leaves more stem cells than the last and the pool grows without limit; if smaller, each round leaves fewer and the pool dies out. Only $p = \tfrac12$ holds the line. The body reaches this balance not by luck but through the niche of @sec:stem-cells, which has room for only so many stem cells and returns the extra to the differentiating path.
 :::
 
-This is the chapter in one tissue. One stem cell, multipotent and slow, sits in its niche and renews itself at the balance of @prop:renewal-balance. Its committed daughters differentiate down the branches of @fig:blood-tree, dividing fast, each reading the genes of its chosen path by the switches of @sec:the-same-dna-read-differently, until the tips are the mature cells that carry your oxygen and guard your body. The data set `blood-lineage` holds the numbers behind the tree, and the lab at the end of this chapter asks you to work them.
+This is the chapter in one tissue. One stem cell, multipotent and slow, sits in its niche and renews itself at the balance of @prop:renewal-balance. Its committed daughters differentiate down the branches of @fig:c1-16-blood-tree, dividing fast, each reading the genes of its chosen path by the switches of @sec:the-same-dna-read-differently, until the tips are the mature cells that carry your oxygen and guard your body. The data set `blood-lineage` holds the numbers behind the tree, and the lab at the end of this chapter asks you to work them.
 
-::: check chk:slow-root
+::: check chk:c1-16-slow-root
 In one sentence, say how a stem cell that divides only once a year can help make three million cells a second. Name the step that does the multiplying.
 :::
 
-::: check chk:renewal-grow
+::: check chk:c1-16-renewal-grow
 In @prop:renewal-balance, suppose $p = 0.6$ for a long time. What happens to the number of blood stem cells? What might such an unchecked growth lead to? (Recall Chapter 15.)
 :::

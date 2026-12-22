@@ -2,9 +2,9 @@
 title: Across scales
 ---
 
-Take one idea, the division of labour, and walk with it from a single gene to a whole body. @fig:across-scales shows the stops.
+Take one idea, the division of labour, and walk with it from a single gene to a whole body. @fig:c1-16-across-scales shows the stops.
 
-::: figure fig:across-scales {fig=c1-16-across-scales width=1 alt="Six stops on a line from small to large. A single gene switched on. A cell that has read a set of genes and built one tool. A tissue made of many cells of one kind, fed by one stem cell. An organ built of several tissues. A whole body that keeps all its cell lineages in balance. At the far right, two animals, a mouse and a human, with a note that both run the same plan at different speeds."}
+::: figure fig:c1-16-across-scales {fig=c1-16-across-scales width=1 alt="Six stops on a line from small to large. A single gene switched on. A cell that has read a set of genes and built one tool. A tissue made of many cells of one kind, fed by one stem cell. An organ built of several tissues. A whole body that keeps all its cell lineages in balance. At the far right, two animals, a mouse and a human, with a note that both run the same plan at different speeds."}
 From one switched-on gene to a whole body, the chapter's idea is the division of labour. Each level leaves a job to the level below and keeps the balance at its own. Not to scale.
 :::
 

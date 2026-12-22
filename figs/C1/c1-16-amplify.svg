@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="307.81pt" height="186.03pt" viewBox="0 0 307.81 186.03">
-<!-- figure c1-16-amplify from figs/C1/c1-16-amplify.py, function amplify; fig:amplify -->
-<metadata id="m3-figure">{"name": "c1-16-amplify", "source": "figs/C1/c1-16-amplify.py", "function": "amplify", "labels": ["fig:amplify"], "sha256": "95ceb84372b1e2229174a7c852b0109771bb13a334d81fb52856ed29eae35976", "alt": "Two rows. The top row shows one stem cell that divides slowly, about once a year, into two cells. The bottom row shows a committed cell doubling again and again: one, two, four, eight, sixteen, and so on, reaching about four thousand cells after twelve rounds. A bracket over the bottom row is labelled amplification."}</metadata>
+<!-- figure c1-16-amplify from figs/C1/c1-16-amplify.py, function amplify; fig:c1-16-amplify -->
+<metadata id="m3-figure">{"name": "c1-16-amplify", "source": "figs/C1/c1-16-amplify.py", "function": "amplify", "labels": ["fig:c1-16-amplify"], "sha256": "95ceb84372b1e2229174a7c852b0109771bb13a334d81fb52856ed29eae35976", "alt": "Two rows. The top row shows one stem cell that divides slowly, about once a year, into two cells. The bottom row shows a committed cell doubling again and again: one, two, four, eight, sixteen, and so on, reaching about four thousand cells after twelve rounds. A bracket over the bottom row is labelled amplification."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

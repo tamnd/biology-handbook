@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.34pt" height="103.27pt" viewBox="0 0 370.34 103.27">
-<!-- figure c1-16-across-scales from figs/C1/c1-16-across-scales.py, function across_scales; fig:across-scales -->
-<metadata id="m3-figure">{"name": "c1-16-across-scales", "source": "figs/C1/c1-16-across-scales.py", "function": "across_scales", "labels": ["fig:across-scales"], "sha256": "866758249320f3f9947d5af69fb798bd41b565b67e50db1151052898577b865d", "alt": "Six stops in a row, joined by arrows. First, a single gene switched on along a strand of DNA. Second, one cell that has built one tool. Third, a tissue of one kind of cell fed by a stem cell in its niche. Fourth, an organ made of several tissues. Fifth, a whole body that keeps its cell families in balance. Sixth, a mouse and a human, the same plan run at different speeds. Not to scale."}</metadata>
+<!-- figure c1-16-across-scales from figs/C1/c1-16-across-scales.py, function across_scales; fig:c1-16-across-scales -->
+<metadata id="m3-figure">{"name": "c1-16-across-scales", "source": "figs/C1/c1-16-across-scales.py", "function": "across_scales", "labels": ["fig:c1-16-across-scales"], "sha256": "866758249320f3f9947d5af69fb798bd41b565b67e50db1151052898577b865d", "alt": "Six stops in a row, joined by arrows. First, a single gene switched on along a strand of DNA. Second, one cell that has built one tool. Third, a tissue of one kind of cell fed by a stem cell in its niche. Fourth, an organ made of several tissues. Fifth, a whole body that keeps its cell families in balance. Sixth, a mouse and a human, the same plan run at different speeds. Not to scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

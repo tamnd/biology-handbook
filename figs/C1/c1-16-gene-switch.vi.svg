@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.6pt" height="43.75pt" viewBox="0 0 311.6 43.75">
-<!-- figure c1-16-gene-switch from figs/C1/c1-16-gene-switch.py, function gene_switch; fig:gene-switch -->
-<metadata id="m3-figure">{"name": "c1-16-gene-switch", "source": "figs/C1/c1-16-gene-switch.py", "function": "gene_switch", "labels": ["fig:gene-switch"], "sha256": "be4f6e5c1816ac6e619358adbb0354134267ad0538d8d511fc2ffb19b0514653", "sidecar": "4b9df68f8a2ee7c999eed098179793d3ffc0cd9d55c5e897382a03486d1e5689", "alt": "Five panels. One: a stretch of DNA with a gene and a short switch beside it. Two: two proteins bind the switch, one gold for on and one grey for off, and the gene lights up. Three: a cell holds a set of these proteins, its on genes lit, which fix its kind. Four: the cell divides and both daughters keep the same settings. Five: a master protein flips many switches at once and the cell takes a new path."}</metadata>
+<!-- figure c1-16-gene-switch from figs/C1/c1-16-gene-switch.py, function gene_switch; fig:c1-16-gene-switch -->
+<metadata id="m3-figure">{"name": "c1-16-gene-switch", "source": "figs/C1/c1-16-gene-switch.py", "function": "gene_switch", "labels": ["fig:c1-16-gene-switch"], "sha256": "be4f6e5c1816ac6e619358adbb0354134267ad0538d8d511fc2ffb19b0514653", "sidecar": "4b9df68f8a2ee7c999eed098179793d3ffc0cd9d55c5e897382a03486d1e5689", "alt": "Five panels. One: a stretch of DNA with a gene and a short switch beside it. Two: two proteins bind the switch, one gold for on and one grey for off, and the gene lights up. Three: a cell holds a set of these proteins, its on genes lit, which fix its kind. Four: the cell divides and both daughters keep the same settings. Five: a master protein flips many switches at once and the cell takes a new path."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

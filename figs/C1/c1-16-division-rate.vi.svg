@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.93pt" height="224.87pt" viewBox="0 0 282.93 224.87">
-<!-- figure c1-16-division-rate from figs/C1/c1-16-division-rate.py, function division_rate; fig:division-rate -->
-<metadata id="m3-figure">{"name": "c1-16-division-rate", "source": "figs/C1/c1-16-division-rate.py", "function": "division_rate", "labels": ["fig:division-rate"], "sha256": "83677df09b5fabb027d90e7e1119f51eca84e2da38aef7532c822ed15cddb1ff", "sidecar": "210962cacf622157bff2b7de122016613bf9420c6e773ef66bd3feea2e38c2cf", "alt": "A bar chart. The weeks between divisions of a blood stem cell rise from the mouse (about two and a half weeks) to the cat (about eight weeks) to the rhesus macaque (about twenty five weeks) to the human (about forty weeks). The human bar carries an error bar from twenty five to fifty weeks. The bigger the mammal, the longer the gap."}</metadata>
+<!-- figure c1-16-division-rate from figs/C1/c1-16-division-rate.py, function division_rate; fig:c1-16-division-rate -->
+<metadata id="m3-figure">{"name": "c1-16-division-rate", "source": "figs/C1/c1-16-division-rate.py", "function": "division_rate", "labels": ["fig:c1-16-division-rate"], "sha256": "83677df09b5fabb027d90e7e1119f51eca84e2da38aef7532c822ed15cddb1ff", "sidecar": "210962cacf622157bff2b7de122016613bf9420c6e773ef66bd3feea2e38c2cf", "alt": "A bar chart. The weeks between divisions of a blood stem cell rise from the mouse (about two and a half weeks) to the cat (about eight weeks) to the rhesus macaque (about twenty five weeks) to the human (about forty weeks). The human bar carries an error bar from twenty five to fifty weeks. The bigger the mammal, the longer the gap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

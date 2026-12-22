@@ -6,7 +6,7 @@ A fertilised human egg is one cell, about \qty{120}{\micro m} wide: large, as ce
 
 How many kinds are there? A careful count of the adult human body, by shape and by job, found 411 [@vickaryous2006]. Of these, 145 were kinds of nerve cell, told apart by where they sit and how they wire. The count is not firm: older books say about 200, and newer methods that read which genes a cell uses give larger numbers, because they split one kind into several. There is no one right way to count, just as there is no one right way to count the kinds of tool in a workshop. What is firm is the order of the answer. It is hundreds, not three and not a million.
 
-::: figure fig:fate-tree {fig=c1-16-fate-tree width=0.95 alt="A tree that starts at a single egg cell on the left. The first splits make a ball of plain cells. Then branches lead to three broad groups labelled as the three germ layers. Each group branches again into tissues, and the tips are drawn cells: a nerve cell, a muscle cell, a gut cell, a red blood cell, a skin cell. The branches get thinner and the cells more specialised from left to right."}
+::: figure fig:c1-16-fate-tree {fig=c1-16-fate-tree width=0.95 alt="A tree that starts at a single egg cell on the left. The first splits make a ball of plain cells. Then branches lead to three broad groups labelled as the three germ layers. Each group branches again into tissues, and the tips are drawn cells: a nerve cell, a muscle cell, a gut cell, a red blood cell, a skin cell. The branches get thinner and the cells more specialised from left to right."}
 From one egg to many kinds of cell. Early cells keep their choices open. As the branches divide, each cell commits to a narrower path, until the tip is one kind of cell with one job. The tree is a sketch: the real one has hundreds of tips.
 :::
 
@@ -28,10 +28,10 @@ The puzzle is now sharp. Division copies the DNA whole (Chapter 13), so the skin
 All the cells of a body come from one fertilised egg by division, and so carry the same DNA. They differ because they differentiate: each kind builds and uses a different part of the one set of genes. The number of kinds in a human body is in the hundreds.
 :::
 
-::: check chk:same-or-different
+::: check chk:c1-16-same-or-different
 A skin cell and a white blood cell sit side by side in a cut finger. Do they hold the same genes, or different ones? Give the reason from this section, in one sentence.
 :::
 
-::: check chk:count-types
+::: check chk:c1-16-count-types
 Someone reads that the body has "37 trillion cells and 200 types" and says the two numbers are close, so most types are rare. What has the person confused? Say what each number counts.
 :::

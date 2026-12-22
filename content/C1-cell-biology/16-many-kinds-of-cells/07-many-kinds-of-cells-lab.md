@@ -8,7 +8,7 @@ There are two pieces of work here. In the first you watch ordinary plant cells t
 
 A piece cut from the stem of many plants will grow new roots if you stand it in water. Think about what that means. The cut end had no root cells. Within days, cells there divide and some of them differentiate into root cells, building a whole new organ. Plant cells keep a wide potency (@sec:potency) all their lives: a cell that was part of a stem can set off down a new path. This is the home version of the chapter's whole idea.
 
-::: figure fig:cutting-setup {fig=c1-16-cutting-setup width=0.9 alt="Left: a stem of a houseplant with leaves, and a cut made just below a node where a leaf joins. The lower leaves are removed. Right: the cutting standing in a clear glass of water on a windowsill, with the node under the water and the leaves above it. A second glass holds a cutting with no node for comparison."}
+::: figure fig:c1-16-cutting-setup {fig=c1-16-cutting-setup width=0.9 alt="Left: a stem of a houseplant with leaves, and a cut made just below a node where a leaf joins. The lower leaves are removed. Right: the cutting standing in a clear glass of water on a windowsill, with the node under the water and the leaves above it. A second glass holds a cutting with no node for comparison."}
 Left: cut just below a node, the small bump where a leaf joins the stem, and take off the lower leaves. Right: stand the node under water, out of direct sun. The second glass is the control, a piece with no node.
 :::
 
@@ -44,7 +44,7 @@ As a rough guide, an easy cutting such as mint or pothos often shows its first r
 
 ## How often does a blood stem cell divide?
 
-The data set `blood-lineage` holds the mean time between two divisions of one blood stem cell, for four mammals, all estimated by one group with comparable methods [@catlin2011]. @fig:division-rate draws them. Do the work before you look.
+The data set `blood-lineage` holds the mean time between two divisions of one blood stem cell, for four mammals, all estimated by one group with comparable methods [@catlin2011]. @fig:c1-16-division-rate draws them. Do the work before you look.
 
 ::: lab lab:division-rate (Slow roots, fast factories) {kind=data data=blood-lineage minutes=45}
 *Question.* How many times does a blood stem cell divide in a year in each animal? Does a larger, longer-lived animal divide its blood stem cells faster or slower?
@@ -55,7 +55,7 @@ The data set `blood-lineage` holds the mean time between two divisions of one bl
 
 1. Open the table. For each animal, turn the time between divisions, in weeks, into divisions per year: divide 52 by the number of weeks.
 2. Write the four animals in order, from the most divisions per year to the fewest. Beside each, write what you know of its body size and how long it lives.
-3. The human blood stem cell divides about once in 40 weeks, yet the body makes about three million blood cells a second (@ex:red-cells-per-second). Suppose a committed daughter divides every day and doubles each time. After how many days does one such daughter become more than a thousand cells? This is the amplification of @fig:amplify.
+3. The human blood stem cell divides about once in 40 weeks, yet the body makes about three million blood cells a second (@ex:red-cells-per-second). Suppose a committed daughter divides every day and doubles each time. After how many days does one such daughter become more than a thousand cells? This is the amplification of @fig:c1-16-amplify.
 4. Mice live a few years and humans about eighty. Multiply the divisions per year by a rough lifespan for the mouse and for the human. Is the number of blood stem cell divisions in a whole life closer between the two than the yearly rate is?
 
 *What could be wrong.* Every value in the table comes from a model, not from watching one cell, so each carries an uncertainty that the table shows for the human only. The four animals are too few to prove a law; they can only show a trend. The lifespans in step 4 are rough.
@@ -63,14 +63,14 @@ The data set `blood-lineage` holds the mean time between two divisions of one bl
 *Next.* The paper suggests that the number of blood stem cell divisions in a lifetime is about the same across mammals. Does your step 4 support that? What would you need to measure to test it properly?
 :::
 
-::: figure fig:division-rate {fig=c1-16-division-rate width=0.8 alt="A bar chart. Across: four animals, mouse, cat, rhesus macaque, human. Up: weeks between two divisions of a blood stem cell, from 0 to 50. The bars rise from mouse at 2.5, cat at 8.3, macaque at 25, to human at 40, with an error bar on the human bar from 25 to 50."}
+::: figure fig:c1-16-division-rate {fig=c1-16-division-rate width=0.8 alt="A bar chart. Across: four animals, mouse, cat, rhesus macaque, human. Up: weeks between two divisions of a blood stem cell, from 0 to 50. The bars rise from mouse at 2.5, cat at 8.3, macaque at 25, to human at 40, with an error bar on the human bar from 25 to 50."}
 The time between two divisions of a blood stem cell in four mammals, from the data set `blood-lineage` [@catlin2011]. The larger, longer-lived animals divide their blood stem cells far less often. Only the human value carries a published range.
 :::
 
-::: check chk:per-year
+::: check chk:c1-16-per-year
 A mouse blood stem cell divides about once in 2.5 weeks. About how many times is that in a year? Do the same for the human at 40 weeks.
 :::
 
-::: check chk:lifetime-divisions
+::: check chk:c1-16-lifetime-divisions
 Why might the number of blood stem cell divisions in a whole life be closer between a mouse and a human than their rates per year? Think about how long each animal lives.
 :::

@@ -4,9 +4,9 @@ title: Stem cells
 
 Many specialised cells cannot divide. A mature red blood cell has no nucleus, so it can make no more of itself. Most nerve cells, once wired, divide rarely or never. Yet your skin flakes off, your gut lining wears away, and your blood cells die in days or weeks. Where do the new cells come from? Not from the specialised cells, which are at the end of the road. They come from a reserve of unspecialised cells kept back for the purpose. These are **stem cells**.
 
-A stem cell has two powers at once. It can make more stem cells, so the reserve is not used up. And it can make daughters that differentiate into the working cells of a tissue. @fig:stem-divides shows how one division can do both.
+A stem cell has two powers at once. It can make more stem cells, so the reserve is not used up. And it can make daughters that differentiate into the working cells of a tissue. @fig:c1-16-stem-divides shows how one division can do both.
 
-::: figure fig:stem-divides {fig=c1-16-stem-divides width=0.85 alt="A stem cell divides. One daughter is drawn the same as the parent, labelled stays a stem cell. The other daughter is drawn starting to change, with an arrow to a chain of cells that get more specialised and end as a mature working cell. A loop arrow on the stem daughter is labelled self-renewal."}
+::: figure fig:c1-16-stem-divides {fig=c1-16-stem-divides width=0.85 alt="A stem cell divides. One daughter is drawn the same as the parent, labelled stays a stem cell. The other daughter is drawn starting to change, with an arrow to a chain of cells that get more specialised and end as a mature working cell. A loop arrow on the stem daughter is labelled self-renewal."}
 One stem cell, two fates. One daughter stays a stem cell and keeps the reserve full. The other sets off down a path of differentiation to a working cell. A stem cell can also divide into two stem cells, or into two that both differentiate; what matters is that the reserve is kept over time.
 :::
 
@@ -34,7 +34,7 @@ The first kind lives in the early embryo. A few days after fertilisation the emb
 *Open.* The study does not say how the cells keep their wide power, nor how far a cell grown for a long time in a dish still matches a cell in a real embryo.
 :::
 
-The second kind lives in the grown body. These are tissue stem cells, also called adult stem cells. Each sits in its own tissue and renews only that tissue. The stem cells of the skin make skin. The stem cells deep in the gut lining make gut. The blood stem cells, the subject of @sec:the-blood-family-tree, make blood. A tissue stem cell cannot make every kind of cell, only the kinds of its own tissue. In return it is on hand for life, where it is needed.
+The second kind lives in the grown body. These are tissue stem cells, also called adult stem cells. Each sits in its own tissue and renews only that tissue. The stem cells of the skin make skin. The stem cells at the base of the gut lining make gut. The blood stem cells, the subject of @sec:the-blood-family-tree, make blood. A tissue stem cell cannot make every kind of cell, only the kinds of its own tissue. In return it is on hand for life, where it is needed.
 
 A tissue stem cell does not float free. It sits in a special spot, called its niche, among cells that send it signals. The niche holds the stem cell in its unspecialised state. A daughter that leaves the niche loses those signals and begins to differentiate. In this way the body keeps the size of the reserve in check: there is room in the niche for only so many.
 
@@ -47,10 +47,10 @@ A tissue stem cell does not float free. It sits in a special spot, called its ni
 | In a dish | grows on and on [@thomson1998] | harder to grow and keep |
 :::
 
-::: check chk:not-a-stem-cell
+::: check chk:c1-16-not-a-stem-cell
 A cell in the gut lining divides four times and then all its daughters become gut cells that cannot divide. Is it a stem cell? Which of the two powers does it lack?
 :::
 
-::: check chk:niche-leaves
+::: check chk:c1-16-niche-leaves
 A tissue stem cell leaves its niche by mistake. What do you expect to happen to it, and why? Use the idea of signals from the niche.
 :::

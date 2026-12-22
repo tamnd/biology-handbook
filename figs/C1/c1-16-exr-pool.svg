@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="232.1pt" height="222.77pt" viewBox="0 0 232.1 222.77">
-<!-- figure c1-16-exr-pool from figs/C1/c1-16-exr-pool.py, function exr_pool; fig:exr-pool -->
-<metadata id="m3-figure">{"name": "c1-16-exr-pool", "source": "figs/C1/c1-16-exr-pool.py", "function": "exr_pool", "labels": ["fig:exr-pool"], "sha256": "d845a4925428f9408552d386d6d42ecedee5ff85d52a8bbf5486fc53eebd26ae", "alt": "A line chart. The x axis is the round, from zero to twenty; the y axis is the number of stem cells, from zero to three hundred. Three lines all start at one hundred. Line A, with chance above one half, climbs to about two hundred and eighty. Line B, with chance below one half, falls to zero by round eighteen. Line C, with chance one half, wanders near one hundred."}</metadata>
+<!-- figure c1-16-exr-pool from figs/C1/c1-16-exr-pool.py, function exr_pool; fig:c1-16-exr-pool -->
+<metadata id="m3-figure">{"name": "c1-16-exr-pool", "source": "figs/C1/c1-16-exr-pool.py", "function": "exr_pool", "labels": ["fig:c1-16-exr-pool"], "sha256": "d845a4925428f9408552d386d6d42ecedee5ff85d52a8bbf5486fc53eebd26ae", "alt": "A line chart. The x axis is the round, from zero to twenty; the y axis is the number of stem cells, from zero to three hundred. Three lines all start at one hundred. Line A, with chance above one half, climbs to about two hundred and eighty. Line B, with chance below one half, falls to zero by round eighteen. Line C, with chance one half, wanders near one hundred."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -4,7 +4,7 @@ title: Solutions
 
 ## Are you ready?
 
-::: answer chk:ready
+::: answer chk:c1-16-ready
 1. In the nucleus. To use a gene, the cell copies it into a short message, and the message crosses the nuclear envelope through a pore to reach the ribosomes.
 2. A full copy. Division gives each daughter the whole of the DNA, every chromosome.
 3. The export route: the rough endoplasmic reticulum, then the Golgi, then into a vesicle that carries it to the surface and out.
@@ -13,63 +13,63 @@ title: Solutions
 
 ## Check yourself
 
-::: answer chk:same-or-different
+::: answer chk:c1-16-same-or-different
 They hold the same genes, because both came from the one fertilised egg by division, and division copies the DNA whole.
 :::
 
-::: answer chk:count-types
+::: answer chk:c1-16-count-types
 The person has mixed up two different counts. 37 trillion is the number of cells. About 200 is the number of kinds. Most of the 37 trillion cells are copies of a few common kinds, above all red blood cells, so a kind is not rare just because there are few kinds.
 :::
 
-::: answer chk:gurdon-control
+::: answer chk:c1-16-gurdon-control
 So that nothing the egg could build would come from the egg's own nucleus. If he had left it in place, a tadpole might have grown from the egg's nucleus, and he could not say that the gut cell nucleus had done the work.
 :::
 
-::: answer chk:why-stable
+::: answer chk:c1-16-why-stable
 Both daughters inherit the same switch settings, step 4 of @mech:gene-switch. They have the same genes on, so they are the same kind of cell.
 :::
 
-::: answer chk:not-a-stem-cell
+::: answer chk:c1-16-not-a-stem-cell
 No. It can differentiate, but it cannot renew itself: after four divisions the line runs out. It lacks self-renewal, one of the two powers a stem cell needs.
 :::
 
-::: answer chk:niche-leaves
+::: answer chk:c1-16-niche-leaves
 It begins to differentiate. The niche sent it signals that held it in the unspecialised state. Away from the niche those signals stop, so the cell sets off down a path to a specialised cell.
 :::
 
-::: answer chk:toti-vs-pluri
+::: answer chk:c1-16-toti-vs-pluri
 Because it can make every cell of the body itself, but not the tissues that support the embryo in the womb. It cannot make the placenta.
 :::
 
-::: answer chk:uni-still-stem
+::: answer chk:c1-16-uni-still-stem
 Because both still have self-renewal: each can make more of its own kind for a lifetime. Potency is about range, not about being a stem cell. A unipotent stem cell has a narrow range but renews itself, so it is a stem cell.
 :::
 
-::: answer chk:slow-root
+::: answer chk:c1-16-slow-root
 The stem cell divides slowly, but each committed daughter it sends off divides fast and doubles many times, so a slow root feeds a factory of millions. The doubling of the daughters does the multiplying.
 :::
 
-::: answer chk:renewal-grow
+::: answer chk:c1-16-renewal-grow
 The number of blood stem cells grows without a stop, because each round leaves more than the last. A lineage that grows and does not stop is the kind of thing that leads to cancer (Chapter 15).
 :::
 
-::: answer chk:why-four-genes
+::: answer chk:c1-16-why-four-genes
 Because a few master proteins can set many switches at once, step 5 of @mech:gene-switch. The four genes turn on the master proteins of the stem cell state, and those in turn set the hundreds of other switches.
 :::
 
-::: answer chk:ips-vs-gurdon
+::: answer chk:c1-16-ips-vs-gurdon
 In both, a cell's kind is not fixed in its DNA but in which genes are switched on. The egg or the four genes reset those switches; the DNA itself is unchanged in each case.
 :::
 
-::: answer chk:per-year
+::: answer chk:c1-16-per-year
 A mouse: $52/2.5 \approx 21$ times a year. A human: $52/40 \approx 1.3$ times a year, close to once a year.
 :::
 
-::: answer chk:lifetime-divisions
+::: answer chk:c1-16-lifetime-divisions
 Because a human lives far longer than a mouse. The human divides its blood stem cells about sixteen times less often each year, but lives about twenty times as long, so the two numbers of divisions over a whole life come out closer than the yearly rates.
 :::
 
-::: answer chk:recall
+::: answer chk:c1-16-recall
 1. By differentiation: each cell reads a different part of the one set of genes and takes a different job.
 2. That a specialised gut cell still holds all the genes of the body, because its nucleus could grow a whole frog. It ruled out the idea that cells throw away the genes they do not use.
 3. Self-renewal and differentiation. A cell part-way down a path lacks self-renewal.

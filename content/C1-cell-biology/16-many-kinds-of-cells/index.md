@@ -2,7 +2,7 @@
 title: Many kinds of cells
 ---
 
-::: figure fig:opening-fan {fig=c1-16-opening-fan width=1 alt="At the top, one round fertilised egg cell. A fan of arrows leads down from it to eight very different cells drawn at one scale: a long nerve cell, a red blood cell, a white blood cell, a long thin muscle cell, a cube-shaped gut cell with a brush on top, a flat skin cell, a fat cell that is mostly one drop, and a bone cell with fine arms. A label reads: every cell below holds the same DNA as the egg."}
+::: figure fig:c1-16-opening-fan {fig=c1-16-opening-fan width=1 alt="At the top, one round fertilised egg cell. A fan of arrows leads down from it to eight very different cells drawn at one scale: a long nerve cell, a red blood cell, a white blood cell, a long thin muscle cell, a cube-shaped gut cell with a brush on top, a flat skin cell, a fat cell that is mostly one drop, and a bone cell with fine arms. A label reads: every cell below holds the same DNA as the egg."}
 One egg, and a few of the cell kinds it builds. The cells are drawn to scale. Each one carries the same DNA as the egg above it, yet each does a different job.
 :::
 
@@ -26,7 +26,7 @@ After this chapter you can:
 
 Answer these four questions first. If an answer does not come, read the place named after the question again. The answers are at the start of the solutions.
 
-::: check chk:ready
+::: check chk:c1-16-ready
 1. Where in a human cell is the DNA kept, and what must cross the envelope for a gene to be used? (Chapter 7.)
 2. When one cell divides into two, how much of the DNA does each daughter get? (Chapter 13.)
 3. A cell makes a protein that it will send out, such as a hormone. Which route inside the cell does the protein take? (Chapter 8.)
@@ -35,9 +35,9 @@ Answer these four questions first. If an answer does not come, read the place na
 
 ## The map of the chapter
 
-@fig:chapter-map shows the way through. The first two sections ask how one kind of cell becomes many. The next three are about the cells that make the rest. The last looks at turning a specialised cell back into an unspecialised one.
+@fig:c1-16-chapter-map shows the way through. The first two sections ask how one kind of cell becomes many. The next three are about the cells that make the rest. The last looks at turning a specialised cell back into an unspecialised one.
 
-::: figure fig:chapter-map {fig=c1-16-chapter-map width=0.9 alt="A path with six stops. One egg, many cells leads to the same DNA read differently. That leads to stem cells, then to potency, then to the blood family tree. From there the path reaches making a stem cell. The lab hangs below the blood family tree."}
+::: figure fig:c1-16-chapter-map {fig=c1-16-chapter-map width=0.9 alt="A path with six stops. One egg, many cells leads to the same DNA read differently. That leads to stem cells, then to potency, then to the blood family tree. From there the path reaches making a stem cell. The lab hangs below the blood family tree."}
 Two questions run through the chapter: how do cells with the same DNA take different jobs, and where do new cells come from? The blood family tree in @sec:the-blood-family-tree answers both at once.
 :::
 

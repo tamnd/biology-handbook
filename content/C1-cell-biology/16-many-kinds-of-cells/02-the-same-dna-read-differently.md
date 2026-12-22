@@ -2,9 +2,9 @@
 title: The same DNA, read differently
 ---
 
-There are two ways that cells of one body could come to differ, and @fig:two-ways-to-differ draws them. In the first, each cell throws away the genes it does not need, and keeps only its own. A skin cell would then hold skin genes and no others. In the second, every cell keeps the whole set, and differs only in which genes it reads. The two look alike from outside. To tell them apart we must ask a cell to prove how many genes it still holds.
+There are two ways that cells of one body could come to differ, and @fig:c1-16-two-ways-to-differ draws them. In the first, each cell throws away the genes it does not need, and keeps only its own. A skin cell would then hold skin genes and no others. In the second, every cell keeps the whole set, and differs only in which genes it reads. The two look alike from outside. To tell them apart we must ask a cell to prove how many genes it still holds.
 
-::: figure fig:two-ways-to-differ {fig=c1-16-two-ways-to-differ width=0.9 alt="Two columns. Left column, labelled throw away: an egg with a full set of coloured genes, then a skin cell holding only the skin gene and a muscle cell holding only the muscle gene. Right column, labelled switch on and off: the same egg, then a skin cell with the full set but only the skin gene lit, and a muscle cell with the full set but only the muscle gene lit."}
+::: figure fig:c1-16-two-ways-to-differ {fig=c1-16-two-ways-to-differ width=0.9 alt="Two columns. Left column, labelled throw away: an egg with a full set of coloured genes, then a skin cell holding only the skin gene and a muscle cell holding only the muscle gene. Right column, labelled switch on and off: the same egg, then a skin cell with the full set but only the skin gene lit, and a muscle cell with the full set but only the muscle gene lit."}
 Two ways a cell could differ from its neighbour. Left: it keeps only the genes it uses. Right: it keeps them all and lights only some. The experiment of @ev:gurdon shows that the body uses the way on the right.
 :::
 
@@ -19,7 +19,7 @@ The cleanest test is to take the nucleus of a specialised cell and ask it to bui
 
 *Result.* Some of these eggs grew into normal, feeding tadpoles, and a few became adult frogs. A gut cell's nucleus, placed in an egg, could run the whole of development again [@gurdon1962].
 
-*Rules out.* It rules out the first way of @fig:two-ways-to-differ: a specialised gut cell has not thrown its other genes away. It still holds the genes for every kind of cell in the frog.
+*Rules out.* It rules out the first way of @fig:c1-16-two-ways-to-differ: a specialised gut cell has not thrown its other genes away. It still holds the genes for every kind of cell in the frog.
 
 *Open.* The experiment worked for only a small share of the eggs, and it does not say how a cell keeps the genes it does not use silent. It also does not prove that no single letter of the DNA ever changes during differentiation.
 :::
@@ -35,7 +35,7 @@ So the difference between a skin cell and a muscle cell is not in the genes they
 4. When the cell divides, it passes on its set of switch settings, so both daughters stay the same kind. The cell has a memory of what it is.
 5. A few master proteins can set many switches at once. Turn on the master, and the cell takes a whole new path. @sec:making-a-stem-cell uses this to run differentiation backwards.
 
-::: figure fig:gene-switch {fig=c1-16-gene-switch width=0.95 alt="Five panels in a row, one for each step. Panel 1: a stretch of DNA with a short switch region drawn beside a gene. Panel 2: two proteins bind the switch, one labelled on and one labelled off, so the gene's copying is turned on or held off. Panel 3: a cell holding a set of these proteins, with its on genes marked and a tag naming the cell's kind. Panel 4: the cell divides and both daughters carry the same switch settings and stay the same kind. Panel 5: a master protein sets many switches at once and the cell takes a new path."}
+::: figure fig:c1-16-gene-switch {fig=c1-16-gene-switch width=0.95 alt="Five panels in a row, one for each step. Panel 1: a stretch of DNA with a short switch region drawn beside a gene. Panel 2: two proteins bind the switch, one labelled on and one labelled off, so the gene's copying is turned on or held off. Panel 3: a cell holding a set of these proteins, with its on genes marked and a tag naming the cell's kind. Panel 4: the cell divides and both daughters carry the same switch settings and stay the same kind. Panel 5: a master protein sets many switches at once and the cell takes a new path."}
 How a cell reads some genes and not others, step by step. Each panel matches a numbered step: a switch beside a gene, the proteins that bind it, the set of on genes that fixes the cell's kind, the settings passed to both daughters, and a master protein that resets many switches at once.
 :::
 :::
@@ -46,10 +46,10 @@ This is why a cell, once it has taken a job, keeps it and passes it to its daugh
 It seems tidy: why carry genes you never read? But a cell keeps the whole set, as @ev:gurdon shows. It silences the genes it does not use rather than losing them, which is why @sec:making-a-stem-cell can switch a cell back to the stem-cell pattern. One kind of cell is a true exception: a mature mammalian red blood cell throws out its whole nucleus, and so does lose its DNA. It can no longer divide or change.
 :::
 
-::: check chk:gurdon-control
+::: check chk:c1-16-gurdon-control
 In @ev:gurdon, why did Gurdon destroy the egg's own nucleus before he put in the gut cell nucleus? What could you not conclude if he had left it in place?
 :::
 
-::: check chk:why-stable
+::: check chk:c1-16-why-stable
 A liver cell divides. Why are both daughters liver cells and not, say, one liver cell and one skin cell? Point to the step of @mech:gene-switch that gives the answer.
 :::

@@ -66,30 +66,30 @@
   prerequisites: []
 
 # D2 Stem Cells
-- id: stem-cell
+- id: stem-cell-d
   term:
     en: stem cell
     vi: tế bào gốc
   home: D2/01-what-is-a-stem-cell
   prerequisites: []
   first_met: S17
-- id: self-renewal
+- id: self-renewal-d
   term:
     en: self-renewal
   home: D2/01-what-is-a-stem-cell
-  prerequisites: [stem-cell]
+  prerequisites: [stem-cell-d]
 - id: potency
   term:
     en: potency
   forms:
     en: [potencies]
   home: D2/01-what-is-a-stem-cell
-  prerequisites: [stem-cell]
+  prerequisites: [stem-cell-d]
 - id: stem-cell-niche
   term:
     en: stem cell niche
   home: D2/03-the-niche
-  prerequisites: [self-renewal]
+  prerequisites: [self-renewal-d]
 - id: neutral-clonal-competition
   term:
     en: neutral clonal competition
@@ -236,7 +236,7 @@
   term:
     en: organoid
   home: D7/02-a-gut-in-a-drop
-  prerequisites: [stem-cell]
+  prerequisites: [stem-cell-d]
 - id: assembloid
   term:
     en: assembloid
@@ -343,7 +343,7 @@
     en: snapshot data
   home: D11/06-snapshots-into-paths
   prerequisites: []
-- id: cell-type
+- id: cell-type-d
   term:
     en: cell type
   home: D11/12-families-of-cell-types
