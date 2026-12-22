@@ -1,0 +1,5 @@
+organism,common_name,division_weeks,low_weeks,high_weeks,grade,source,doi,note
+mus-musculus,mouse,2.5,,,estimated,catlin2011,10.1182/blood-2010-08-303537,From labelling and competitive transplant studies that the paper collects.
+felis-catus,cat,8.3,,,estimated,catlin2011,10.1182/blood-2010-08-303537,From competitive transplant studies that the paper collects.
+macaca-mulatta,rhesus macaque,25,,,estimated,catlin2011,10.1182/blood-2010-08-303537,A nonhuman primate; between the cat and the human.
+homo-sapiens,human,40,25,50,estimated,catlin2011,10.1182/blood-2010-08-303537,From the drift with age of maternal and paternal X-chromosome types in the blood of women; agrees with two other methods.
