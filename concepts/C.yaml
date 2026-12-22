@@ -51,13 +51,57 @@
     en: molecular crowding
   home: C1/04-what-fills-a-cell/05-the-crowded-cell
   prerequisites: [macromolecule, diffusion-time]
+- id: diffusion
+  term:
+    en: diffusion
+    vi: khuếch tán
+  home: C1/02-why-cells-are-small
+  prerequisites: [cell]
+  first_met: S9
+- id: selective-permeability
+  term:
+    en: selective permeability
+  home: C1/06-in-and-out/02-across-the-membrane
+  prerequisites: [diffusion]
 - id: osmosis
   term:
     en: osmosis
     vi: thẩm thấu
-  home: C1/06-in-and-out
+  home: C1/06-in-and-out/03-osmosis
   prerequisites: [diffusion]
   first_met: S9
+- id: tonicity
+  term:
+    en: tonicity
+  home: C1/06-in-and-out/04-tonicity
+  prerequisites: [osmosis]
+- id: facilitated-diffusion
+  term:
+    en: facilitated diffusion
+  home: C1/06-in-and-out/05-channels-carriers-and-pumps
+  prerequisites: [diffusion, selective-permeability]
+- id: ion-channel
+  term:
+    en: ion channel
+  home: C1/06-in-and-out/05-channels-carriers-and-pumps
+  prerequisites: [facilitated-diffusion]
+- id: carrier-protein
+  term:
+    en: carrier protein
+  home: C1/06-in-and-out/05-channels-carriers-and-pumps
+  prerequisites: [facilitated-diffusion]
+- id: active-transport
+  term:
+    en: active transport
+    vi: vận chuyển chủ động
+  home: C1/06-in-and-out/05-channels-carriers-and-pumps
+  prerequisites: [carrier-protein]
+  first_met: S9
+- id: sodium-potassium-pump
+  term:
+    en: sodium-potassium pump
+  home: C1/06-in-and-out/06-the-sodium-pump
+  prerequisites: [active-transport]
 - id: mitosis
   term:
     en: mitosis

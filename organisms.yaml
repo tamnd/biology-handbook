@@ -116,6 +116,12 @@
   taxid: 9615
   other_names: [Canis lupus familiaris]
   note: The Catalogue of Life has the dog as a species. The NCBI Taxonomy has it as a subspecies of the wolf.
+- id: cavia-porcellus
+  name: Cavia porcellus
+  common:
+    en: guinea pig
+    vi: chuột lang
+  taxid: 10141
 - id: chlamydomonas-reinhardtii
   name: Chlamydomonas reinhardtii
   taxid: 3055
