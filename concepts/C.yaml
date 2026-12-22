@@ -66,6 +66,36 @@
   home: C1/14-halving-the-set
   prerequisites: [mitosis]
   first_met: S18
+- id: signal-transduction
+  term:
+    en: signal transduction
+  home: C1/12-how-cells-talk
+  prerequisites: [cell, receptor]
+- id: signal-molecule
+  term:
+    en: signal molecule
+  home: C1/12-how-cells-talk
+  prerequisites: [cell]
+- id: ligand
+  term:
+    en: ligand
+  home: C1/12-how-cells-talk
+  prerequisites: [signal-molecule]
+- id: receptor
+  term:
+    en: receptor
+  home: C1/12-how-cells-talk
+  prerequisites: [cell, signal-molecule]
+- id: second-messenger
+  term:
+    en: second messenger
+  home: C1/12-how-cells-talk
+  prerequisites: [signal-transduction]
+- id: signal-amplification
+  term:
+    en: signal amplification
+  home: C1/12-how-cells-talk
+  prerequisites: [signal-transduction]
 
 # C2 Molecular Biology of the Cell
 - id: nuclear-import
