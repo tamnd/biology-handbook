@@ -1575,6 +1575,50 @@
   grade: estimated
   note: About 330 billion new cells a day, most of them blood cells.
 
+# Programmed cell death and cancer
+
+- id: celegans-cells-generated
+  value: 1090
+  unit: 1
+  organism: caenorhabditis-elegans
+  tissue: whole animal
+  condition: the hermaphrodite, over development
+  method: the cell lineage traced under the microscope
+  year: 1998
+  source: metzstein1998
+  grade: measured
+  note: The number of body cells generated during development, of which 131 die.
+- id: celegans-programmed-deaths
+  value: 131
+  unit: 1
+  organism: caenorhabditis-elegans
+  tissue: whole animal
+  condition: the hermaphrodite, over development
+  method: the cell lineage traced under the microscope
+  year: 1998
+  source: metzstein1998
+  grade: measured
+  note: The same 131 cells die, at the same times, in every normal worm.
+- id: cancer-attributable-fraction-uk
+  value: 0.377
+  unit: 1
+  organism: homo-sapiens
+  condition: the United Kingdom in 2015, all cancers but non-melanoma skin cancer
+  method: population attributable fraction over known risk factors
+  year: 2018
+  source: brown2018
+  grade: estimated
+  note: The share of cancer cases linked to known risk factors; the rest were not tied to a known cause.
+- id: cancer-tobacco-fraction-uk
+  value: 0.151
+  unit: 1
+  organism: homo-sapiens
+  condition: the United Kingdom in 2015
+  method: population attributable fraction for tobacco smoking
+  year: 2018
+  source: brown2018
+  grade: estimated
+  note: Tobacco smoking was the largest single known factor.
 # The cytoskeleton and its motors
 
 - id: actin-filament-diameter

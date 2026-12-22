@@ -3,6 +3,7 @@
 # date: 2026-12-22
 accession	entry	reviewed	gene	organism	length
 O43306	ADCY6_HUMAN	yes	ADCY6 | KIAA0422	Homo sapiens	1168
+O61667	EGL1_CAEEL	yes	egl-1	Caenorhabditis elegans	106
 O95832	CLD1_HUMAN	yes	CLDN1 | CLD1 | SEMP1	Homo sapiens	211
 P00533	EGFR_HUMAN	yes	EGFR | ERBB | ERBB1 | HER1	Homo sapiens	1210
 P00582	DPO1_ECOLI	yes	polA | resA	Escherichia coli (strain K12)	928
@@ -41,8 +42,11 @@ P19821	DPO1_THEAQ	yes	polA | pol1	Thermus aquaticus	832
 P24928	RPB1_HUMAN	yes	POLR2A | POLR2	Homo sapiens	1970
 P28340	DPOD1_HUMAN	yes	POLD1 | POLD	Homo sapiens	1107
 P29972	AQP1_HUMAN	yes	AQP1 | CHIP28	Homo sapiens	269
+P30429	CED4_CAEEL	yes	ced-4	Caenorhabditis elegans	549
 P33176	KINH_HUMAN	yes	KIF5B | KNS | KNS1	Homo sapiens	963
 P35222	CTNB1_HUMAN	yes	CTNNB1 | CTNNB	Homo sapiens	781
+P41958	CED9_CAEEL	yes	ced-9	Caenorhabditis elegans	280
+P42573	CED3_CAEEL	yes	ced-3	Caenorhabditis elegans	503
 P60709	ACTB_HUMAN	yes	ACTB	Homo sapiens	375
 P63092	GNAS2_HUMAN	yes	GNAS | GNAS1 | GSP	Homo sapiens	394
 P68363	TBA1B_HUMAN	yes	TUBA1B	Homo sapiens	451
