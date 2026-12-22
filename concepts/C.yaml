@@ -41,6 +41,18 @@
     en: random walk
   home: C1/02-why-cells-are-small
   prerequisites: [diffusion-time]
+- id: diffusion
+  term:
+    en: diffusion
+    vi: khuếch tán
+  home: C1/02-why-cells-are-small
+  prerequisites: [cell]
+  first_met: S9
+- id: selective-permeability
+  term:
+    en: selective permeability
+  home: C1/06-in-and-out
+  prerequisites: [diffusion]
 - id: osmosis
   term:
     en: osmosis
@@ -48,6 +60,38 @@
   home: C1/06-in-and-out
   prerequisites: [diffusion]
   first_met: S9
+- id: tonicity
+  term:
+    en: tonicity
+  home: C1/06-in-and-out
+  prerequisites: [osmosis]
+- id: facilitated-diffusion
+  term:
+    en: facilitated diffusion
+  home: C1/06-in-and-out
+  prerequisites: [diffusion, selective-permeability]
+- id: ion-channel
+  term:
+    en: ion channel
+  home: C1/06-in-and-out
+  prerequisites: [facilitated-diffusion]
+- id: carrier-protein
+  term:
+    en: carrier protein
+  home: C1/06-in-and-out
+  prerequisites: [facilitated-diffusion]
+- id: active-transport
+  term:
+    en: active transport
+    vi: vận chuyển chủ động
+  home: C1/06-in-and-out
+  prerequisites: [carrier-protein]
+  first_met: S9
+- id: sodium-potassium-pump
+  term:
+    en: sodium-potassium pump
+  home: C1/06-in-and-out
+  prerequisites: [active-transport]
 - id: mitosis
   term:
     en: mitosis
