@@ -1,0 +1,8 @@
+{"toolchain": "4.36.0",
+ "schema": 1,
+ "repository": "tamnd/biology-lean",
+ "mathlib":
+ {"rev": "v4.36.0", "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"},
+ "dirty": false,
+ "decls": [],
+ "commit": "cea2c06f47c184cc17d52b3318dc95e7ada3a30e"}

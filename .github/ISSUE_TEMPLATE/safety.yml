@@ -1,0 +1,59 @@
+name: Safety
+description: Report a lab or an activity that can hurt someone, or a safety box that is wrong or missing.
+title: "Safety: <label or place>"
+labels: ["safety"]
+body:
+  - type: markdown
+    attributes:
+      value: If someone is hurt, get help first. This issue is for the text of the handbook. Do not use it for a passage about a pathogen, a toxin or another danger to many people. Report that in private, as SECURITY.md says. A lab with an open safety issue stays out of the next release until it is safe.
+  - type: input
+    id: place
+    attributes:
+      label: Place
+      description: The volume, the release or commit, and the lab, as "C1 v0.5.0, lab:onion-skin".
+    validations:
+      required: true
+  - type: textarea
+    id: hazard
+    attributes:
+      label: Hazard
+      description: What can go wrong, and how. Quote the steps of the lab and the safety box.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of hazard
+      options:
+        - Microbes, mould or growth in a closed vessel
+        - Allergy, asthma or a health condition
+        - Poisonous or irritant plants, fungi or animals
+        - Fieldwork, such as water, roads, heat, ticks or stings
+        - Harm to an animal or to a protected species
+        - Chemicals
+        - Heat, fire or hot liquids
+        - Sharp tools or small parts
+        - Electricity or batteries
+        - Food
+        - Consent or private data of a person
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Level of the volume
+      options:
+        - elementary
+        - middle
+        - high
+        - undergraduate
+        - graduate
+        - research
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: A safer method, the mark "with an adult", or the removal of the lab.
