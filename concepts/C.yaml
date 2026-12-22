@@ -70,21 +70,21 @@
   term:
     en: cytoskeleton
     vi: khung xương tế bào
-  home: C1/10-skeleton-and-motors
+  home: C1/10-skeleton-and-motors/02-three-kinds-of-thread
   prerequisites: [cell]
 - id: actin-filament
   term:
     en: actin filament
   forms:
     en: [actin filaments]
-  home: C1/10-skeleton-and-motors
+  home: C1/10-skeleton-and-motors/02-three-kinds-of-thread
   prerequisites: [cytoskeleton]
 - id: intermediate-filament
   term:
     en: intermediate filament
   forms:
     en: [intermediate filaments]
-  home: C1/10-skeleton-and-motors
+  home: C1/10-skeleton-and-motors/02-three-kinds-of-thread
   prerequisites: [cytoskeleton]
 - id: microtubule
   term:
@@ -92,7 +92,7 @@
     vi: vi ống
   forms:
     en: [microtubules]
-  home: C1/10-skeleton-and-motors
+  home: C1/10-skeleton-and-motors/02-three-kinds-of-thread
   prerequisites: [cytoskeleton]
 
 # C2 Molecular Biology of the Cell

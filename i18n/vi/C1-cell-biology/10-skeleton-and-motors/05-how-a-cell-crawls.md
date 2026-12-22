@@ -32,6 +32,8 @@ Bức tranh trên đưa ra một khẳng định sắc bén. Actin ở phía tr�
 
 *Phương pháp.* Các *keratocyte* của cá được cho actin mang một dấu mà một tia sáng loé có thể bật lên. Một vạch hẹp của actin được bật lên cắt ngang qua tế bào đang chuyển động, và một máy quay theo dõi cả vạch sáng và mép của tế bào trong vài giây sau đó.
 
+*Quan sát.* Không thể có một tế bào đối chứng riêng, vì phép kiểm tra là quan sát trực tiếp một tế bào sống khi nó bò. Vạch được bật lên là mốc tham chiếu của chính nó: nó đánh dấu một chỗ cố định, nên độ trôi của nó được đọc so với mặt đất và so với mép đang chuyển động của cùng tế bào đó.
+
 *Kết quả.* Vạch sáng của actin được đánh dấu gần như đứng yên so với mặt đất, trong khi mép trước của tế bào đều đặn rời xa nó [@theriot1991]. Tốc độ mà phần trước tiến tới khớp với tốc độ mà actin mới được thêm vào ở phía trước.
 
 *Loại trừ.* Nó loại trừ khả năng tế bào kéo lê một mạng actin cố định theo mình như một chiếc bè. Mạng được dựng ở phía trước và bị bỏ lại; tế bào chảy qua nó.

@@ -10,7 +10,7 @@ Nobody has done this lab with our kit yet, so the result shown here is simulated
 Left: leave the waterweed in the light for a few hours first. Middle: one small leaf, whole, in a drop of its own water. Right: the light comes from below, through white paper. Not to scale.
 :::
 
-::: lab lab:streaming (Watch motors move a cell) {kind=home kit=extras number=12 hazard=1 minutes=45 days=0 replicates=5 people=none organisms="egeria-densa" control="a leaf from the same sprig that was kept in the dark overnight, or a leaf dropped for a moment in hot water"}
+::: lab lab:streaming (Watch motors move a cell) {kind=home kit=extras number=12 hazard=1 minutes=45 days=1 replicates=5 people=none organisms="egeria-densa" control="a leaf from the same sprig that was kept in the dark overnight, or a leaf dropped for a moment in hot water"}
 *Question.* Do the green discs inside a waterweed cell move? If they do, how fast, in micrometres each second? Does the stream stop when the cell is cold or dead?
 
 *Your prediction.* Write down whether you expect the discs to move, and if so, a speed in micrometres each second. Write also what you expect for a leaf that was kept in the dark.

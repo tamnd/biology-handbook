@@ -18,7 +18,7 @@ First, the molecules give no net push. They knock the cell from every side at on
 :::
 
 ::: answer chk:which-thread
-(a) The intermediate filament, for example of keratin. It is a rope that bends but is very hard to tear, so it holds the cell together under strain. (b) The microtubule. It is a stiff hollow tube that stays straight over millimetres, so it makes a good straight rail. (c) The actin filament. It is a thin cord that the cell builds in seconds, and the growing tips push the membrane out.
+(a) The intermediate filament, for example of keratin. It is a rope that bends but is hard to tear, so it holds the cell together under strain. (b) The microtubule. It is a stiff hollow tube that stays straight over millimetres, so it makes a good straight rail. (c) The actin filament. It is a thin cord that the cell builds in seconds, and the growing tips push the membrane out.
 :::
 
 ::: answer chk:no-motor-on-rope
@@ -38,7 +38,7 @@ By $L = 2D/v$, the loose protein has a crossover of \qty{20}{\micro m}, larger t
 :::
 
 ::: answer chk:front-and-back
-At the front, actin filaments grow against the membrane and push it out; no motor is needed for the push, only the building of the thread. In the body, myosin motors pull on the actin net and draw the cell forward. At the very back, the old actin is taken apart into free beads, which travel to the front and are used to build new filaments.
+At the front, actin filaments grow against the membrane and push it out; no motor is needed for the push, only the building of the thread. In the body, myosin motors pull on the actin net and draw the cell forward. At the back, the old actin is taken apart into free beads, which travel to the front and are used to build new filaments.
 :::
 
 ::: answer chk:treadmill-line

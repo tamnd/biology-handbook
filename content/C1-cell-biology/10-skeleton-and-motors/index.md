@@ -19,7 +19,7 @@ After this chapter you can:
 - name the three kinds of thread inside a cell, give the width of each, and say what each is for;
 - explain why one thread is stiff enough to hold a shape and another bends like a rope;
 - say what a motor protein is, name the three kinds, and say which thread each one walks on;
-- give the step size and the speed of a motor, and compare its journey with a random walk over the same distance;
+- give the step size and the speed of a motor, and compare its trip with a random walk over the same distance;
 - work out the distance beyond which a motor beats diffusion, and use it on a nerve cell a metre long;
 - describe, step by step, how a cell crawls, and name the part that each thread and motor plays;
 - watch threads and motors at work in a plant cell with a home microscope, and measure a speed.

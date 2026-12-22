@@ -14,7 +14,7 @@ Chưa ai làm bài thực hành này với bộ dụng cụ của chúng ta, nê
 Bên trái: hãy để cây rong trong ánh sáng vài giờ trước đã. Ở giữa: một chiếc lá nhỏ, còn nguyên, trong một giọt nước của chính nó. Bên phải: ánh sáng đến từ bên dưới, qua tờ giấy trắng. Không theo tỉ lệ.
 :::
 
-::: lab lab:streaming (Quan sát động cơ làm tế bào chuyển động) {kind=home kit=extras number=12 hazard=1 minutes=45 days=0 replicates=5 people=none organisms="egeria-densa" control="một lá từ cùng nhánh cây được giữ trong bóng tối qua đêm, hoặc một lá nhúng vào nước nóng trong chốc lát"}
+::: lab lab:streaming (Quan sát động cơ làm tế bào chuyển động) {kind=home kit=extras number=12 hazard=1 minutes=45 days=1 replicates=5 people=none organisms="egeria-densa" control="một lá từ cùng nhánh cây được giữ trong bóng tối qua đêm, hoặc một lá nhúng vào nước nóng trong chốc lát"}
 *Câu hỏi.* Các đĩa xanh bên trong một tế bào cây rong có chuyển động không? Nếu có, nhanh bao nhiêu, tính bằng micrômét mỗi giây? Dòng chảy có dừng lại khi tế bào lạnh hay chết không?
 
 *Dự đoán của bạn.* Hãy ghi lại liệu bạn có mong các đĩa chuyển động hay không, và nếu có, một tốc độ tính bằng micrômét mỗi giây. Hãy ghi lại cả điều bạn mong đợi ở một chiếc lá được giữ trong bóng tối.

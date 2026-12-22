@@ -48,7 +48,7 @@ tức là khoảng 12 ngày. Động cơ biến một hành trình bất khả t
 
 Dọc theo *axon* hai động cơ chia việc theo chiều. *Kinesin* chở hàng mới ra từ thân về phía chóp, dọc theo các vi ống hướng đầu cộng của chúng theo chiều đó. *Dynein* chở các bộ phận đã mòn và các thông điệp về lại từ chóp tới thân [@maday2014]. *axon* là một con đường hai chiều, với *kinesin* ở làn đi ra và *dynein* ở làn trở về. Một loại thuốc tháo rời các vi ống cắt cả hai làn cùng lúc, và cái chóp, xa thân nhất, chết đói trước tiên.
 
-::: principle prin:motors-for-distance (Động cơ dùng cho quãng đường, không phải cho tốc độ)
+::: principle prin:motors-for-distance (Động cơ dùng cho quãng đường, không phải cho tốc độ) {scope="tế bào nhân thực"}
 Một protein động cơ chậm hơn khuếch tán trên một quãng đường ngắn, và nó tốn nhiên liệu. Giá trị của nó là thời gian nó cần chỉ tăng cùng nhịp với quãng đường, trong khi thời gian của khuếch tán tăng theo bình phương của quãng đường. Vậy một tế bào dùng động cơ ở nơi con đường dài, hoặc nơi kiện hàng lớn tới mức nó hầu như không khuếch tán được chút nào. Trên một con đường ngắn, với một phân tử nhỏ, tế bào để khuếch tán làm việc miễn phí.
 :::
 

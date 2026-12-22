@@ -39,12 +39,12 @@ A protein has $D = \qty{10}{\micro m^2/s}$, which is \qty{1.0e-11}{m^2/s}, and t
 $$ t = \frac{L^2}{2D} = \qty{5.0e10}{s}, $$
 which is about 1,600 years. By motor, at $v = \qty{1.0e-6}{m/s}$,
 $$ t = \frac{L}{v} = \qty{1.0e6}{s}, $$
-which is about 12 days. The motor turns an impossible journey into one the cell can wait out. The crossover of @eq:crossover for this protein is \qty{20}{\micro m}, so over a whole metre the motor wins by an enormous margin.
+which is about 12 days. The motor turns an impossible crossing into one the cell can wait out. The crossover of @eq:crossover for this protein is \qty{20}{\micro m}, so over a whole metre the motor wins by an enormous margin.
 :::
 
 Along the axon the two motors share the work by direction. Kinesin carries fresh cargo out from the body towards the tip, along microtubules that point their plus ends that way. Dynein carries worn parts and messages back from the tip to the body [@maday2014]. The axon is a two-way road, with kinesin on the outward lane and dynein on the return. A drug that takes apart the microtubules cuts both lanes at once, and the tip, farthest from the body, starves first.
 
-::: principle prin:motors-for-distance (Motors are for distance, not for speed)
+::: principle prin:motors-for-distance (Motors are for distance, not for speed) {scope="eukaryotic cells"}
 A motor protein is slower than diffusion over a short way, and it costs fuel. Its worth is that its time grows only in step with distance, while the time of diffusion grows with the square of distance. So a cell uses motors where the way is long, or where the cargo is so large that it hardly diffuses at all. Over a short way, for a small molecule, the cell lets diffusion do the work for free.
 :::
 

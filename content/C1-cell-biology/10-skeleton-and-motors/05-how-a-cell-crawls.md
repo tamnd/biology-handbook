@@ -28,6 +28,8 @@ The picture above makes a sharp claim. The actin at the front is not carried for
 
 *Method.* Fish keratocytes were given actin that carried a mark which a flash of light could switch on. A narrow line of the actin was switched on across the moving cell, and a camera watched both the bright line and the edge of the cell over the next seconds.
 
+*Observation.* No separate control cell was possible, because the test is a direct watch of one living cell as it crawls. The switched-on line is its own reference: it marks a fixed place, so its drift is read against the ground and against the moving edge of the same cell.
+
 *Result.* The bright line of marked actin stayed almost still over the ground, while the front edge of the cell moved steadily away from it [@theriot1991]. The rate at which the front advanced matched the rate at which new actin was added at the front.
 
 *Rules out.* It rules out that the cell drags a fixed net of actin along with it like a raft. The net is built at the front and left behind; the cell flows over it.
@@ -44,7 +46,7 @@ So the crawl and the stir of a plant cell are the same two parts, actin and myos
 This answers the chase. The neutrophil does not wait for the bacterium, and it is not pushed by the bacterium's trail. It reads the trail, grows actin hardest on the side that faces it, and hauls itself up the gradient, step by step, until it reaches its target.
 
 ::: check chk:front-and-back
-In a crawling cell, name the thread and the motor that do the work at the front, and the motor that does the work in the body. What happens to the actin at the very back?
+In a crawling cell, name the thread and the motor that do the work at the front, and the motor that does the work in the body. What happens to the actin at the back?
 :::
 
 ::: check chk:treadmill-line

@@ -676,15 +676,6 @@
   source: fletchermullins2010
   grade: measured
   note: From Figure 1 of the review. An intermediate filament is the most bendable of the three.
-- id: kinesin-step
-  value: 8
-  unit: nm
-  condition: single kinesin from squid, carrying a bead, on a microtubule in a dish
-  method: optical trap interferometry
-  year: 1993
-  source: svoboda1993
-  grade: measured
-  note: The step is the spacing of the tubulin building blocks along the microtubule.
 - id: kinesin-stall-force
   value: 5.5
   low: 5
