@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: The tools (bhb, figures, templates)
+    url: https://github.com/tamnd/biology-agent/issues
+    about: Report a problem in the builder or the templates in tamnd/biology-agent.
+  - name: The Lean source
+    url: https://github.com/tamnd/biology-lean/issues
+    about: Report a problem in a Lean declaration in tamnd/biology-lean.
+  - name: The website
+    url: https://github.com/tamnd/biology/issues
+    about: Report a problem in the website at https://biology.tamnd.com.

@@ -1,0 +1,24 @@
+# The pins of this edition of the handbook (docs/plan/45-architecture.md, docs/lean.md).
+# A change of a pin is its own pull request, with the result of `bhb check` against the new pin.
+
+# The formal source: the commit of biology-lean that lean/book.json comes from.
+# lean/book.json is the asset book.json of the release lean_tag of biology-lean.
+lean_repo: tamnd/biology-lean
+lean_commit: cea2c06f47c184cc17d52b3318dc95e7ada3a30e   # main of biology-lean at the tag below
+lean_tag: v0.1.0                 # the tag of biology-lean at that commit
+mathlib_tag: v4.36.0             # commit fc4f59e577feb1a4956671bc04ac18aaaf8cd842 in the lake-manifest of biology-lean
+lean_toolchain: leanprover/lean4:v4.36.0
+
+# The mathematics and the physics: the commits whose roadmap.yaml has the codes that the roadmap names.
+math3_repo: tamnd/math3-handbook
+math3_commit: 4c14935a3c55e735ce6a2b4de5b8cafc10e2df67
+physics3_repo: tamnd/physics3-handbook
+physics3_commit: c1d1db3b8270071285e56486434f243fe26bcc8b
+
+# The tooling. bhb warns when its version differs from agent_version.
+agent_repo: tamnd/biology-agent
+agent_version: v0.1.0            # a release tag of biology-agent
+python: "3.14"                   # the Python of the figure environment, from biology-agent
+
+# The date of the release of the Catalogue of Life and of the NCBI Taxonomy that organisms.yaml was checked against.
+taxonomy: 2026-12-04

@@ -1,0 +1,45 @@
+name: Fix
+description: Report an error in the text, a number, a name of an organism or a molecule, a figure, a photograph, a simulation, a lab, a problem or a solution.
+title: "Fix: <label or place>"
+labels: ["kind/fix"]
+body:
+  - type: input
+    id: place
+    attributes:
+      label: Place
+      description: The volume, the release or commit, and the place, as "C1 v0.5.0, Example 2.3" or a label.
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Error
+      description: What is wrong. Quote the text.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Fix
+      description: The correct text, if you know it.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of error
+      options:
+        - Biology
+        - Evidence or study
+        - Name of an organism, a gene or a molecule
+        - Mathematics
+        - Number, unit or constant
+        - Typing or language
+        - Translation
+        - Figure
+        - Photograph, its caption or its licence
+        - Simulation
+        - Lab or data
+        - Problem or solution
+        - Reference or citation
+        - Build or layout
+    validations:
+      required: true

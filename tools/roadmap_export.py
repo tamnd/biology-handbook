@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Export the roadmap of Biology 3.0 to roadmap.yaml, and check it.
 
-The master catalogue is the DATA block of docs/plan/roadmap/tools/catalogue.py: one line for each volume. Each
+The master catalogue is docs/plan/roadmap/tools/catalogue.txt: one line for each volume. Each
 planned volume has a block in its shelf file (S-school.md, F-foundations.md, ...): a level-3 heading
 "### <code> <title>" followed by one fenced YAML block. This script reads the blocks, checks that they agree with
 the catalogue, and writes the catalogue roadmap.yaml at the root of the handbook. A volume that has no block yet
