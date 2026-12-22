@@ -619,3 +619,41 @@
   year: 2018
   source: baron2018
   grade: estimated
+
+# Cell types and blood stem cells
+
+- id: human-cell-types
+  value: 411
+  unit: 1
+  organism: homo-sapiens
+  tissue: whole body
+  condition: adult; kinds told apart by shape and job, 145 of them nerve cells
+  method: a count from the literature
+  year: 2006
+  source: vickaryous2006
+  grade: estimated
+  note: The count rests on form and function, not on molecules. Older textbooks say about 200, and single-cell methods now give larger numbers. There is no agreed way to count.
+- id: hsc-division-human
+  value: 40
+  low: 25
+  high: 50
+  unit: week
+  organism: homo-sapiens
+  tissue: blood
+  condition: adults; the mean time between two divisions of one blood stem cell
+  method: from the slow drift of two cell families in women, with a model
+  year: 2011
+  source: catlin2011
+  grade: estimated
+  note: The range is the spread that the model allows.
+- id: hsc-division-mouse
+  value: 2.5
+  unit: week
+  organism: mus-musculus
+  tissue: blood
+  condition: the mean time between two divisions of one blood stem cell
+  method: comparison across species with one model
+  year: 2011
+  source: catlin2011
+  grade: estimated
+  note: Measured in the same study as hsc-division-human, for scale. Cat and monkey cells fall between the two.

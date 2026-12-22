@@ -66,6 +66,44 @@
   home: C1/14-halving-the-set
   prerequisites: [mitosis]
   first_met: S18
+- id: cell-type
+  term:
+    en: cell type
+  home: C1/16-many-kinds-of-cells
+  prerequisites: [cell]
+- id: differentiation
+  term:
+    en: differentiation
+    vi: sự biệt hóa
+  home: C1/16-many-kinds-of-cells
+  prerequisites: [cell-type]
+  first_met: S17
+- id: stem-cell
+  term:
+    en: stem cell
+    vi: tế bào gốc
+  home: C1/16-many-kinds-of-cells
+  prerequisites: [differentiation]
+- id: self-renewal
+  term:
+    en: self-renewal
+  home: C1/16-many-kinds-of-cells
+  prerequisites: [stem-cell, mitosis]
+- id: cell-potency
+  term:
+    en: potency
+  home: C1/16-many-kinds-of-cells
+  prerequisites: [stem-cell]
+- id: cell-lineage
+  term:
+    en: cell lineage
+  home: C1/16-many-kinds-of-cells
+  prerequisites: [stem-cell]
+- id: reprogramming
+  term:
+    en: reprogramming
+  home: C1/16-many-kinds-of-cells
+  prerequisites: [differentiation, stem-cell]
 
 # C2 Molecular Biology of the Cell
 - id: nuclear-import
