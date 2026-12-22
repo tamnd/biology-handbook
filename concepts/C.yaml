@@ -41,6 +41,21 @@
     en: random walk
   home: C1/02-why-cells-are-small
   prerequisites: [diffusion-time]
+- id: cytosol
+  term:
+    en: cytosol
+  home: C1/04-what-fills-a-cell
+  prerequisites: [cell]
+- id: macromolecule
+  term:
+    en: macromolecule
+  home: C1/04-what-fills-a-cell
+  prerequisites: [cell]
+- id: molecular-crowding
+  term:
+    en: molecular crowding
+  home: C1/04-what-fills-a-cell
+  prerequisites: [macromolecule, diffusion-time]
 - id: osmosis
   term:
     en: osmosis
