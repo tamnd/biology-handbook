@@ -846,6 +846,28 @@ entries:
     home: S17
     source: GDPT 2018
     note: màng tế bào is also in use
+  - en: amphipathic
+    vi: lưỡng cực
+    home: C1
+    source: university textbooks
+    note: a molecule with a water-loving part and a water-fearing part; lưỡng phần is also seen
+  - en: lipid bilayer
+    vi: lớp kép lipid
+    home: C1
+    source: university textbooks
+    note: GDPT 2018 writes lớp kép phospholipid for the phospholipid bilayer
+  - en: membrane protein
+    vi: protein màng
+    home: C1
+    source: university textbooks
+  - en: fluid mosaic model
+    vi: mô hình khảm động
+    home: C1
+    source: GDPT 2018
+  - en: membrane fluidity
+    vi: tính linh động của màng
+    home: C1
+    source: university textbooks
   - en: cell wall
     vi: thành tế bào
     home: S9
