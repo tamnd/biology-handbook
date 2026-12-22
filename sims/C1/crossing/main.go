@@ -101,7 +101,7 @@ func run(args []string, w io.Writer) error {
 		"slope_of_log_steps": slopes,
 		// The two cells of the text: a protein with D = 10 µm²/s from the
 		// centre to the surface, by the law.
-		"centre_to_surface_radius_5_um_D_10_s":   walk.CrossTime(3, 5, 10),
+		"centre_to_surface_radius_5_um_D_10_s":   short(walk.CrossTime(3, 5, 10)),
 		"centre_to_surface_radius_500_um_D_10_s": short(walk.CrossTime(3, 500, 10)),
 	}, "", "  ")
 	if err != nil {
