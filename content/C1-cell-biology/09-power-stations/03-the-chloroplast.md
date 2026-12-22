@@ -18,7 +18,7 @@ In the second half, the stroma uses that ATP, along with the high-energy electro
 The thylakoid membranes of the chloroplast catch light with chlorophyll, use its energy to make ATP, and split water, which gives off oxygen. The stroma then uses the ATP to build sugar from carbon dioxide. The sugar feeds the plant, and through the plant, almost everything else.
 :::
 
-::: figure fig:two-stations {fig=c1-09-two-stations width=0.9 alt="Two boxes joined into a loop by two arrows. The left box is a chloroplast, marked: light plus water plus carbon dioxide give sugar plus oxygen. The right box is a mitochondrion, marked: sugar plus oxygen give carbon dioxide plus water plus ATP. An arrow of sugar and oxygen runs from the chloroplast to the mitochondrion; an arrow of carbon dioxide and water runs back. Sunlight enters only the chloroplast."}
+::: figure fig:two-stations {fig=c1-09-two-stations width=0.95 alt="Two boxes joined into a loop by two arrows. The left box is a chloroplast, marked: light plus water plus carbon dioxide give sugar plus oxygen. The right box is a mitochondrion, marked: sugar plus oxygen give carbon dioxide plus water plus ATP. An arrow of sugar and oxygen runs from the chloroplast to the mitochondrion; an arrow of carbon dioxide and water runs back. Sunlight enters only the chloroplast."}
 The two stations run one loop in opposite directions. The chloroplast builds sugar with light; the mitochondrion burns it for ATP. The only thing added from outside is sunlight.
 :::
 

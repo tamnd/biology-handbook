@@ -22,7 +22,7 @@ Việc của một lục lạp đến làm hai nửa, và đây là ý tưởng 
 Các màng *thylakoid* của lục lạp bắt ánh sáng bằng chlorophyll, dùng năng lượng của nó để tạo ATP, và tách nước, việc này thải ra oxygen. Rồi *stroma* dùng ATP để dựng đường từ carbon dioxide. Đường nuôi cây, và qua cây, nuôi gần như mọi thứ khác.
 :::
 
-::: figure fig:two-stations {fig=c1-09-two-stations width=0.9 alt="Hai cái hộp nối thành một vòng bởi hai mũi tên. Hộp bên trái là một lục lạp, ghi: ánh sáng cộng nước cộng carbon dioxide cho đường cộng oxygen. Hộp bên phải là một ty thể, ghi: đường cộng oxygen cho carbon dioxide cộng nước cộng ATP. Một mũi tên đường và oxygen chạy từ lục lạp sang ty thể; một mũi tên carbon dioxide và nước chạy ngược lại. Ánh nắng chỉ vào lục lạp."}
+::: figure fig:two-stations {fig=c1-09-two-stations width=0.95 alt="Hai cái hộp nối thành một vòng bởi hai mũi tên. Hộp bên trái là một lục lạp, ghi: ánh sáng cộng nước cộng carbon dioxide cho đường cộng oxygen. Hộp bên phải là một ty thể, ghi: đường cộng oxygen cho carbon dioxide cộng nước cộng ATP. Một mũi tên đường và oxygen chạy từ lục lạp sang ty thể; một mũi tên carbon dioxide và nước chạy ngược lại. Ánh nắng chỉ vào lục lạp."}
 Hai trạm chạy một vòng theo hai chiều ngược nhau. Lục lạp dựng đường bằng ánh sáng; ty thể đốt nó lấy ATP. Thứ duy nhất được thêm vào từ bên ngoài là ánh nắng.
 :::
 
