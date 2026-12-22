@@ -21,17 +21,29 @@ Why chromosome 21? An extra copy of any chromosome upsets the balance of the cel
 
 *Method.* Hassold and Hunt gathered studies that used DNA markers to trace each extra chromosome back to the egg or the sperm, and to meiosis I or meiosis II [@hassold2001].
 
+*Observation.* These are family studies, not an experiment with a treated group, so no control was possible. They compare the markers of the child with those of the mother and the father. A marker that the child shares with only one parent shows where the extra chromosome came from.
+
 *Result.* Most cases of trisomy 21 trace to the egg, and most of those to an error in meiosis I, the division that separates the pairs. The chance rises steeply with the age of the mother. A woman's egg cells begin meiosis before she is born and pause for years, so the oldest eggs have waited decades in mid meiosis, and the machine that holds the pairs together weakens over that time.
 
 *Rules out.* The data rule out the common idea that the fault lies mainly with the father. The sperm is the source in only a small share of cases.
 
-*Open.* Why the pairs come apart less reliably in older eggs is not fully known. Age raises the risk but does not act alone.
+*Open.* Why the pairs come apart less reliably in older eggs is not fully known. Age raises the risk but does not act on its own.
 :::
 
 How common is trisomy 21? It can be counted from birth records.
 
 ::: evidence ev:down-prevalence (How common is trisomy 21 at birth)
-Mai and colleagues pooled birth records across many regions of the United States for the years 2010 to 2014 [@mai2019]. They found Down syndrome in about \num{down-syndrome-prevalence} of live births, which is about one birth in 707. The rate is higher at conception, because many affected pregnancies do not reach birth, and it rises with the age of the mother. The exact figure depends on the population and on how many pregnancies are screened.
+*Question.* How common is trisomy 21, seen as Down syndrome, among live births?
+
+*Method.* Mai and colleagues pooled birth records from many regions of the United States for the years 2010 to 2014, and counted the births with Down syndrome [@mai2019].
+
+*Observation.* This is a count from birth records, not an experiment with a treated group, so no control was possible. The records cover live births only.
+
+*Result.* They found Down syndrome in about \num{down-syndrome-prevalence} of live births, which is about one birth in 707.
+
+*Rules out.* The figure holds for live births, so it does not stand for the rate at conception. That rate is higher, because many affected pregnancies do not reach birth.
+
+*Open.* The exact figure depends on the population and on how many pregnancies are screened, and it rises with the age of the mother.
 :::
 
 So the same step that halves the set, done millions of times without fault, can now and then send a pair the wrong way. The result is not a disease caught from outside but a change in chromosome number, set at the first moment of the new cell. This is one of several outcomes that Volume D covers in full; here it shows what rides on the single step of pulling each pair apart.

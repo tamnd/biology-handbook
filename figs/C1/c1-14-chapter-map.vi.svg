@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.23pt" height="205.33pt" viewBox="0 0 321.23 205.33">
-<!-- figure c1-14-chapter-map from figs/C1/c1-14-chapter-map.py, function chapter_map; fig:chapter-map -->
-<metadata id="m3-figure">{"name": "c1-14-chapter-map", "source": "figs/C1/c1-14-chapter-map.py", "function": "chapter_map", "labels": ["fig:chapter-map"], "sha256": "95eb136b7081181979b2f7b6ebff83d34ecf2fcbed41fdec83f6ec6ce00780e1", "sidecar": "1632221cea221f730e839d6df340870cb3d8f294f6d0583b8375e0eb084f9404", "alt": "A path. Two of each leads to two divisions after one copy, which is set beside mitosis. From there two parallel stops, the pairing with crossing over and the independent lining-up, join at why every egg and sperm differs. The path ends at when halving goes wrong. The lab hangs below the two parallel stops."}</metadata>
+<!-- figure c1-14-chapter-map from figs/C1/c1-14-chapter-map.py, function chapter_map; fig:c1-14-chapter-map -->
+<metadata id="m3-figure">{"name": "c1-14-chapter-map", "source": "figs/C1/c1-14-chapter-map.py", "function": "chapter_map", "labels": ["fig:c1-14-chapter-map"], "sha256": "95eb136b7081181979b2f7b6ebff83d34ecf2fcbed41fdec83f6ec6ce00780e1", "sidecar": "1632221cea221f730e839d6df340870cb3d8f294f6d0583b8375e0eb084f9404", "alt": "A path. Two of each leads to two divisions after one copy, which is set beside mitosis. From there two parallel stops, the pairing with crossing over and the independent lining-up, join at why every egg and sperm differs. The path ends at when halving goes wrong. The lab hangs below the two parallel stops."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

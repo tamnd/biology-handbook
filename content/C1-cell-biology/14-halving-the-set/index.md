@@ -2,7 +2,7 @@
 title: Halving the set
 ---
 
-::: figure fig:opening-plate {fig=c1-14-opening-plate width=1 alt="On the left, a child between two parents. An arrow from the mother carries an egg with 23 single chromosomes, and an arrow from the father carries a sperm with 23. The two meet in a cell that now holds 46, drawn as 23 pairs. On the right, a wrong path: an egg and a sperm that each kept 46 give a child with 92, and the next child 184."}
+::: figure fig:c1-14-opening-plate {fig=c1-14-opening-plate width=1 alt="On the left, a child between two parents. An arrow from the mother carries an egg with 23 single chromosomes, and an arrow from the father carries a sperm with 23. The two meet in a cell that now holds 46, drawn as 23 pairs. On the right, a wrong path: an egg and a sperm that each kept 46 give a child with 92, and the next child 184."}
 Each of your body cells holds 46 chromosomes, in 23 pairs. One of each pair came from your mother, in her egg, and one from your father, in his sperm. So the egg and the sperm each carried 23. This chapter is about the division that makes them.
 :::
 
@@ -28,7 +28,7 @@ After this chapter you can:
 
 Answer these four questions first. If an answer does not come, read the place named after the question again. The answers are at the start of the solutions.
 
-::: check chk:ready
+::: check chk:c1-14-ready
 1. In mitosis, how many cells come from one cell, and how many chromosomes does each get compared with the parent? (Chapter 13 of this volume.)
 2. A cell copies its DNA before it divides. After the copy, each chromosome is two copies held together at one point. What is that point called, and what are the two copies called? (Chapter 13 of this volume.)
 3. What is a chromosome, and where in a body cell do you find it? (Volume S17, Chapter 2.)
@@ -37,9 +37,9 @@ Answer these four questions first. If an answer does not come, read the place na
 
 ## The map of the chapter
 
-@fig:chapter-map shows the way through. The lab stands after @sec:when-halving-goes-wrong, but it needs only coins and paper, so you can do it at any point.
+@fig:c1-14-chapter-map shows the way through. The lab stands after @sec:when-halving-goes-wrong, but it needs only coins and paper, so you can do it at any point.
 
-::: figure fig:chapter-map {fig=c1-14-chapter-map width=0.9 alt="A path. Two of each leads to two divisions after one copy, which is set beside mitosis. From there two parallel stops, the pairing with crossing over and the independent lining-up, join at why every egg and sperm differs. The path ends at when halving goes wrong. The lab hangs below the two parallel stops."}
+::: figure fig:c1-14-chapter-map {fig=c1-14-chapter-map width=0.9 alt="A path. Two of each leads to two divisions after one copy, which is set beside mitosis. From there two parallel stops, the pairing with crossing over and the independent lining-up, join at why every egg and sperm differs. The path ends at when halving goes wrong. The lab hangs below the two parallel stops."}
 The pairing of the two sets and their independent lining-up are the two sources of mixing. They meet in the question of @sec:every-pair-on-its-own: how many kinds of egg or sperm can one person make?
 :::
 

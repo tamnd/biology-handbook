@@ -9,7 +9,7 @@ title: Summary
 - Crossing over swaps matching pieces between the paired homologues (@sec:crossing-over). Every pair makes at least one, and the pair needs it to separate. In humans there are about \num{crossovers-male} crossovers per meiosis in sperm cells and about \num{crossovers-female} in egg cells (@ev:crossover-counts).
 - Each pair lines up on its own, so either member can go to a gamete. This independent assortment gives $2^{23}$, over eight million, mixes of whole chromosomes from one cell (@ex:count-combinations). With crossing over on top, almost every gamete is new (@prin:every-gamete-differs).
 - If a pair fails to separate, a gamete gets two copies of a chromosome or none (@sec:when-halving-goes-wrong). Three copies of chromosome 21 cause Down syndrome, seen in about one birth in 707 (@ev:down-prevalence). Most cases come from the egg and from an error in meiosis I, and the chance rises with the mother's age (@ev:where-extra).
-- From a cut DNA strand to a whole population, meiosis is the engine of variation that selection acts on (@sec:across-scales).
+- From a cut DNA strand to a whole population, meiosis is the engine of variation that selection acts on (@sec:halving-the-set-across-scales).
 
 @fig:summary puts the chapter on one line.
 
@@ -44,7 +44,7 @@ The chapter in one picture. Cover the right half and say from memory what meiosi
 
 Close the book and answer on paper. The last three questions go back to earlier chapters.
 
-::: check chk:recall
+::: check chk:c1-14-recall
 1. How many chromosomes are in a human body cell, and how many in a gamete? Why these numbers?
 2. Why must the gamete have half the set and not the full set?
 3. Which division of meiosis halves the number of chromosomes, and what does it separate?

@@ -10,10 +10,10 @@ Two pairs can line up in two ways. Each way sends a different mix of mother's an
 
 With two pairs there are only a few ways to line up, but the human cell has 23 pairs. Each pair is a yes or no, a coin thrown on its own: mother's member to the top, or father's. The number of different mixes is two multiplied by itself 23 times.
 
-::: example ex:count-combinations (How many kinds of gamete from the line-up alone)
+::: example ex:count-combinations (How many kinds of gamete from the line-up on its own)
 A human cell has 23 pairs of chromosomes [@tjio1956]. Each pair lines up in one of two ways, on its own. So the number of different mixes of whole chromosomes a cell can send to a gamete is
 $$ 2^{23} = \qty{8388608}{}. $$
-That is more than eight million kinds of gamete from the line-up alone, before any crossing over. Two parents together give
+That is more than eight million kinds of gamete from the line-up on its own, before any crossing over. Two parents together give
 $$ 2^{23} \times 2^{23} = 2^{46} \approx \qty{7.0e13}{} $$
 different mixes of whole chromosomes in a child, about 70 trillion. And this still leaves out crossing over, which cuts and joins within each chromosome and makes the true number far larger again.
 :::
@@ -29,7 +29,7 @@ Two steps of meiosis mix the parents' chromosomes. Independent assortment sends 
 :::
 
 ::: check chk:count-two-pairs
-A made-up animal has only 2 pairs of chromosomes. From independent assortment alone, how many kinds of gamete can it make? Draw the line-ups to check your count.
+A made-up animal has only 2 pairs of chromosomes. From independent assortment on its own, how many kinds of gamete can it make? Draw the line-ups to check your count.
 :::
 
 ::: check chk:why-siblings-differ

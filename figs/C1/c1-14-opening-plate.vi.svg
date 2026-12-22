@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.98pt" height="211.1pt" viewBox="0 0 369.98 211.1">
-<!-- figure c1-14-opening-plate from figs/C1/c1-14-opening-plate.py, function opening_plate; fig:opening-plate -->
-<metadata id="m3-figure">{"name": "c1-14-opening-plate", "source": "figs/C1/c1-14-opening-plate.py", "function": "opening_plate", "labels": ["fig:opening-plate"], "sha256": "ca07deb0fff2008b9a804b38a8e087421e99743c45af3e5b488ad6fae6410a30", "sidecar": "b6ceb7c3f2b661225477b5bb026afb5f04dd785b8d489ddc0c34d595fee20f39", "alt": "On the left, a child between two parents. An arrow from the mother carries an egg with 23 single chromosomes, and an arrow from the father carries a sperm with 23. The two meet in a cell that now holds 46, drawn as 23 pairs. On the right, a wrong path: an egg and a sperm that each kept 46 give a child with 92, and the next child 184."}</metadata>
+<!-- figure c1-14-opening-plate from figs/C1/c1-14-opening-plate.py, function opening_plate; fig:c1-14-opening-plate -->
+<metadata id="m3-figure">{"name": "c1-14-opening-plate", "source": "figs/C1/c1-14-opening-plate.py", "function": "opening_plate", "labels": ["fig:c1-14-opening-plate"], "sha256": "ca07deb0fff2008b9a804b38a8e087421e99743c45af3e5b488ad6fae6410a30", "sidecar": "b6ceb7c3f2b661225477b5bb026afb5f04dd785b8d489ddc0c34d595fee20f39", "alt": "On the left, a child between two parents. An arrow from the mother carries an egg with 23 single chromosomes, and an arrow from the father carries a sperm with 23. The two meet in a cell that now holds 46, drawn as 23 pairs. On the right, a wrong path: an egg and a sperm that each kept 46 give a child with 92, and the next child 184."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

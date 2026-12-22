@@ -24,13 +24,13 @@ For each step below, say whether it happens in meiosis I, in meiosis II, in both
 ::: exercise exr:count-gametes-four {level=1 kind=computation}
 A made-up fish has 4 pairs of chromosomes.
 
-1. From independent assortment alone, how many different gametes can it make?
+1. From independent assortment on its own, how many different gametes can it make?
 2. A made-up frog has 13 pairs. How many for the frog?
 3. Each extra pair multiplies the number by what?
 :::
 
 ::: exercise exr:friend-says-half {level=1 kind=context}
-A friend says: "Meiosis cuts every chromosome in half, so each gamete gets half of each chromosome." Answer in three sentences. Say what is really halved, what stays whole, and what a gamete really gets from each pair.
+A friend says: "Meiosis cuts every chromosome in half, so each gamete gets half of each chromosome." Answer in three sentences. Say what is halved, what stays whole, and what a gamete gets from each pair.
 :::
 
 ::: exercise exr:twins {level=1 kind=context}
@@ -92,7 +92,7 @@ Without looking back at @cmp:mitosis-meiosis, fill in a table of your own with t
 ::: exercise exr:combinations-grandparents {level=2 kind=computation}
 Ignore crossing over for this problem.
 
-1. A human cell makes $2^{23}$ kinds of gamete from the line-up alone. Write this number out.
+1. A human cell makes $2^{23}$ kinds of gamete from the line-up on its own. Write this number out.
 2. Two parents together give $2^{46}$ mixes in a child. Write this as a power of ten, to one figure.
 3. There are about 8 billion people alive. Is $2^{46}$ larger or smaller than this, and by about what factor?
 :::

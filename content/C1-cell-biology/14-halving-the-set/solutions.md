@@ -4,7 +4,7 @@ title: Solutions
 
 ## Are you ready?
 
-::: answer chk:ready
+::: answer chk:c1-14-ready
 1. Two cells from one, and each gets the full set of 46, the same as the parent.
 2. The point is the centromere. The two copies are the sister chromatids.
 3. A chromosome is one long molecule of DNA wound with protein, carrying many genes. In a body cell you find it in the nucleus.
@@ -63,7 +63,7 @@ It is unlikely. Ten throws of eight possible gametes will usually repeat some an
 
 ## Recall
 
-::: answer chk:recall
+::: answer chk:c1-14-recall
 1. A body cell has 46, a gamete has 23. A body cell carries two of each chromosome, one from each parent; a gamete carries one of each pair.
 2. If a gamete had the full set, fertilisation would join two full sets and double the number every generation. Half the set in each gamete keeps the number steady.
 3. Meiosis I halves the number. It separates the two homologues of each pair.
@@ -161,7 +161,7 @@ Many genes go off dose at once for a large chromosome; 21 is small, so a third c
 ::: solution exr:why-21
 1. A third copy raises the dose of every gene on the chromosome by half. A large chromosome carries many genes, so many doses are thrown off together, which the embryo cannot survive. A small chromosome carries few, so the upset is smaller.
 2. Any chromosome can fail to separate, but for most the embryo does not reach birth. Chromosome 21 is the smallest, so its trisomy is one of the few survived to birth, and so it is the most common one seen there.
-3. More often survived. The Y chromosome carries very few genes, and a cell balances extra X chromosomes by quieting them, so a third sex chromosome upsets fewer doses than a third copy of the large chromosome 1.
+3. More often survived. The Y chromosome carries few genes, and a cell balances extra X chromosomes by quieting them, so a third sex chromosome upsets fewer doses than a third copy of the large chromosome 1.
 :::
 
 ::: answer exr:mother-age
@@ -198,7 +198,7 @@ Check it against @cmp:mitosis-meiosis.
 ::: solution exr:combinations-grandparents
 1. $2^{23} = 8388608$, over eight million.
 2. $2^{46} = (2^{23})^2 \approx (8.4 \times 10^6)^2 \approx 7 \times 10^{13}$, about 70 trillion.
-3. $7 \times 10^{13}$ is far larger than $8 \times 10^9$ people, by a factor of about $7 \times 10^{13} / 8 \times 10^9 \approx 9000$. So the mixes of whole chromosomes alone outnumber all living people thousands of times over, before crossing over.
+3. $7 \times 10^{13}$ is far larger than $8 \times 10^9$ people, by a factor of about $7 \times 10^{13} / 8 \times 10^9 \approx 9000$. So the mixes of whole chromosomes on their own outnumber all living people thousands of times over, before crossing over.
 :::
 
 ::: hint exr:bivalent-count
@@ -210,11 +210,11 @@ Count carefully. After the DNA copy, each chromosome is two chromatids. A bivale
 :::
 
 ::: hint exr:model-run
-With $2^{23}$ possible gametes, 1,000 draws fill only a tiny part of the space, so repeats are very rare. Lower the number of pairs $n$ until $2^n$ is near or below 1,000. Crossing over adds variation within each chromosome, so even the same line-up gives different gametes.
+With $2^{23}$ possible gametes, 1,000 draws fill only a tiny part of the space, so repeats are rare. Lower the number of pairs $n$ until $2^n$ is near or below 1,000. Crossing over adds variation within each chromosome, so even the same line-up gives different gametes.
 :::
 
 ::: answer exr:model-run
-Repeats are very rare because 1,000 is tiny next to $2^{23}$; repeats become common at about 9 or 10 pairs, where $2^n$ is near 1,000; with crossing over on, the patchwork chromosomes differ even when the line-up repeats, so near-exact repeats almost never occur.
+Repeats are rare because 1,000 is tiny next to $2^{23}$; repeats become common at about 9 or 10 pairs, where $2^n$ is near 1,000; with crossing over on, the patchwork chromosomes differ even when the line-up repeats, so near-exact repeats almost never occur.
 :::
 
 ::: hint exr:design-karyotype

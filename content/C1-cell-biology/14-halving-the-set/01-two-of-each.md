@@ -18,13 +18,13 @@ A cell with two full sets, like most of your cells, is *diploid*. A cell with on
 
 ## The count is kept across the generations
 
-Now follow the chromosomes around one turn of life, drawn in @fig:life-cycle. Two haploid cells meet: an egg with 23 chromosomes and a sperm with 23. They join into one cell with 46, the first cell of a new person. The joining of an egg and a sperm is [[fertilisation]], and the cell they make is a *zygote*. That cell divides by mitosis, again and again, into the 30 trillion cells of a body, each with the same 46. Some of those cells, in the ovaries or the testes, divide by meiosis and make new haploid eggs or sperm. The wheel turns again.
+Now follow the chromosomes around one turn of life, drawn in @fig:life-cycle. Two haploid cells meet: an egg with 23 chromosomes and a sperm with 23. They join into one cell with 46, the first cell of a new person. The joining of an egg and a sperm is fertilisation, and the cell they make is a *zygote*. That cell divides by mitosis, again and again, into the 30 trillion cells of a body, each with the same 46. Some of those cells, in the ovaries or the testes, divide by meiosis and make new haploid eggs or sperm. The wheel turns again.
 
 ::: figure fig:life-cycle {fig=c1-14-life-cycle width=0.8 alt="A ring. A diploid body cell with 46 chromosomes undergoes meiosis to give haploid gametes with 23. An egg and a sperm, each 23, join at fertilisation to give a diploid zygote with 46. The zygote grows by mitosis into a body, which makes new gametes. Meiosis halves the number and fertilisation doubles it."}
 One turn of a human life. Meiosis halves the number of chromosomes, and fertilisation doubles it again. The two steps balance, so the count returns to 46 in every generation.
 :::
 
-The balance is the whole point. Meiosis divides the set in two, and fertilisation puts two sets together. If meiosis did not halve the set, fertilisation would double it in each generation, as the wrong path of @fig:opening-plate shows.
+The balance is the whole point. Meiosis divides the set in two, and fertilisation puts two sets together. If meiosis did not halve the set, fertilisation would double it in each generation, as the wrong path of @fig:c1-14-opening-plate shows.
 
 ::: principle prin:halve-and-double (Meiosis halves the set and fertilisation doubles it) {scope="animals, plants and other organisms that reproduce by eggs and sperm or other gametes" evidence=ev:where-extra}
 A body cell has two sets of chromosomes. Meiosis makes gametes with one set. Fertilisation joins two gametes, so the new body cell has two sets again. The number of chromosomes of a species is therefore the same from parent to child. A failure of the halving, or of the doubling, changes the number.
