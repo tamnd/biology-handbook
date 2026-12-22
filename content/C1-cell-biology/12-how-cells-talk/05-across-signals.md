@@ -2,9 +2,9 @@
 title: The same four parts, everywhere
 ---
 
-Take the four parts of @sec:a-fright-reaches-the-heart, the signal molecule, the receptor, the relay and the response, and walk with them across life. @fig:across-signals shows the stops.
+Take the four parts of @sec:a-fright-reaches-the-heart, the signal molecule, the receptor, the relay and the response, and walk with them across life. @fig:c1-12-across-signals shows the stops.
 
-::: figure fig:across-signals {fig=c1-12-across-signals width=1 alt="Five panels in a row, each a cell with the same four-part pattern marked: signal molecule, receptor in the skin, relay inside, response. Panel 1, a bacterium swimming toward food, with a receptor that feels the food and a relay to its tail. Panel 2, a taste cell in the tongue meeting a bitter molecule. Panel 3, a rod cell in the eye, with light as the signal and a G protein relay. Panel 4, a liver cell meeting insulin at an enzyme-linked receptor. Panel 5, a muscle cell meeting the nerve's molecule at an ion channel receptor. Under each, the response is named."}
+::: figure fig:c1-12-across-signals {fig=c1-12-across-signals width=1 alt="Five panels in a row, each a cell with the same four-part pattern marked: signal molecule, receptor in the skin, relay inside, response. Panel 1, a bacterium swimming toward food, with a receptor that feels the food and a relay to its tail. Panel 2, a taste cell in the tongue meeting a bitter molecule. Panel 3, a rod cell in the eye, with light as the signal and a G protein relay. Panel 4, a liver cell meeting insulin at an enzyme-linked receptor. Panel 5, a muscle cell meeting the nerve's molecule at an ion channel receptor. Under each, the response is named."}
 One plan, many messengers. In every case a receptor in the skin catches a signal and starts a relay to a response. The messengers and the speeds differ; the four parts do not. Not to scale.
 :::
 

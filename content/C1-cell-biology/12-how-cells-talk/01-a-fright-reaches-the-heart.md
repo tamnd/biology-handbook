@@ -2,11 +2,11 @@
 title: A fright reaches the heart
 ---
 
-Follow the fright of the first page, step by step, and name each part as it comes. @fig:fight-or-flight shows the body, and @fig:four-parts shows the four parts at one cell.
+Follow the fright of the first page, step by step, and name each part as it comes. @fig:c1-12-fight-or-flight shows the body, and @fig:c1-12-four-parts shows the four parts at one cell.
 
 A bang reaches your brain. In well under a second the brain sends a nerve signal down to the adrenal glands, two small caps on the kidneys. The gland answers by releasing adrenaline into the blood. Adrenaline is a small molecule, lighter than a sugar, with the formula C9H13NO3 and a mass of \qty{183}{g/mol} [@pubchem]. The blood takes it everywhere within one or two heartbeats. It reaches the heart, the liver, the lungs, the gut and the muscles at almost the same time. This is why a fright changes the whole body at once, and not one organ after another.
 
-::: figure fig:fight-or-flight {fig=c1-12-fight-or-flight width=0.9 alt="An outline of a person. An arrow from the brain goes down to a small gland on top of the kidney. From the gland, dots spread through the blood vessels to five places: the heart beats faster, the liver releases sugar into the blood, the small airways of the lungs widen, the gut slows and loses blood, the leg muscles gain blood. A clock beside the figure reads about one second."}
+::: figure fig:c1-12-fight-or-flight {fig=c1-12-fight-or-flight width=0.9 alt="An outline of a person. An arrow from the brain goes down to a small gland on top of the kidney. From the gland, dots spread through the blood vessels to five places: the heart beats faster, the liver releases sugar into the blood, the small airways of the lungs widen, the gut slows and loses blood, the leg muscles gain blood. A clock beside the figure reads about one second."}
 One molecule, adrenaline, carries one order to many organs: get ready to run or fight. The same molecule means "beat faster" to the heart and "open" to the airways. Each organ answers in its own way, because each has its own machinery inside.
 :::
 
@@ -20,9 +20,9 @@ Why does the gland use a molecule in the blood at all, and not a nerve straight 
 
 ## The four parts of a signal
 
-Every message between cells, from this fright to the smell of coffee, has the same four parts. @fig:four-parts draws them at one heart cell.
+Every message between cells, from this fright to the smell of coffee, has the same four parts. @fig:c1-12-four-parts draws them at one heart cell.
 
-::: figure fig:four-parts {fig=c1-12-four-parts width=1 alt="Four panels left to right at one cell. Panel 1, the signal molecule: a dot approaches the cell from outside. Panel 2, the receptor: the dot sits in a protein that spans the skin, and the part of the protein inside the cell has changed shape. Panel 3, the relay: a chain of three arrows passes the change from the receptor through the cytoplasm. Panel 4, the response: the chain reaches a channel that opens, and the heart cell contracts sooner. The signal molecule stays outside in every panel."}
+::: figure fig:c1-12-four-parts {fig=c1-12-four-parts width=1 alt="Four panels left to right at one cell. Panel 1, the signal molecule: a dot approaches the cell from outside. Panel 2, the receptor: the dot sits in a protein that spans the skin, and the part of the protein inside the cell has changed shape. Panel 3, the relay: a chain of three arrows passes the change from the receptor through the cytoplasm. Panel 4, the response: the chain reaches a channel that opens, and the heart cell contracts sooner. The signal molecule stays outside in every panel."}
 The four parts of every cell signal. The signal molecule stays outside. The receptor spans the skin and turns an event outside into an event inside. The relay carries and shapes that event. The response is the change in what the cell does.
 :::
 
@@ -55,9 +55,9 @@ A signal molecule only binds. What happens next is set by the receptor that catc
 
 A heartbeat comes about once a second. For adrenaline to change the next beat, the whole chain, from the molecule touching the skin to the response, must run in well under a second. Could the molecule instead drift into the cell and find its target by random motion? Chapter 2 gives the answer: a small molecule needs about half a second to cross a cell \qty{10}{\micro m} wide, and a protein target deep in the cell would be far slower and far less sure. A receptor in the skin is both faster and surer. The event happens at the surface, where the molecule first arrives, and the relay is built to carry it inward quickly, as @sec:one-signal-a-big-response shows.
 
-How fast is the real answer? The nerve-and-adrenaline control of the heart has been measured directly, and @fig:heart-rate-response shows the shape of it.
+How fast is the real answer? The nerve-and-adrenaline control of the heart has been measured directly, and @fig:c1-12-heart-rate-response shows the shape of it.
 
-::: figure fig:heart-rate-response {fig=c1-12-heart-rate-response width=0.8 alt="A graph with time in seconds across, from 0 to 20, and heart rate up. At time zero a step arrow marks the start of nerve stimulation. The heart rate stays flat for a short delay of under one second, then rises along a smooth curve and levels off after several seconds. Two curves are drawn, a faster-rising one marked strong stimulation and a slower one marked weak stimulation."}
+::: figure fig:c1-12-heart-rate-response {fig=c1-12-heart-rate-response width=0.8 alt="A graph with time in seconds across, from 0 to 20, and heart rate up. At time zero a step arrow marks the start of nerve stimulation. The heart rate stays flat for a short delay of under one second, then rises along a smooth curve and levels off after several seconds. Two curves are drawn, a faster-rising one marked strong stimulation and a slower one marked weak stimulation."}
 The heart rate after a step increase in the sympathetic signal, after @ev:heart-rate-timing. The rate waits for a short delay, then rises like a first-order process to a new level. Strong signals give a shorter delay and a faster rise.
 :::
 
@@ -77,10 +77,10 @@ The heart rate after a step increase in the sympathetic signal, after @ev:heart-
 
 So the fright does reach the heart in about a second, as the first page claimed. The direct nerve signal and the adrenaline in the blood act on the same beta-receptors and the same relay. The rest of the chapter opens that relay. Keep the four parts in mind, because every section is about one of them.
 
-::: check chk:name-the-parts
+::: check chk:c1-12-name-the-parts
 A bitter taste on your tongue makes you pull a face. Name the four parts of this signal as far as you can guess them: what is the signal molecule, where is the receptor, what might the response be? You are not expected to know the relay yet.
 :::
 
-::: check chk:why-not-inside
+::: check chk:c1-12-why-not-inside
 A friend says: "It would be simpler if adrenaline just went into the heart cell and switched things on directly." Give two reasons, one from Chapter 2 and one from Chapter 5, why a receptor in the skin is better.
 :::

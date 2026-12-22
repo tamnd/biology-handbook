@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="266.31pt" height="237.52pt" viewBox="0 0 266.31 237.52">
-<!-- figure c1-12-gpcr-cycle from figs/C1/c1-12-gpcr-cycle.py, function gpcr_cycle; fig:gpcr-cycle -->
-<metadata id="m3-figure">{"name": "c1-12-gpcr-cycle", "source": "figs/C1/c1-12-gpcr-cycle.py", "function": "gpcr_cycle", "labels": ["fig:gpcr-cycle"], "sha256": "734f350041119bd7c6eb147b6654bead39fd9f1c5f15ec2e26c16d329db9287a", "alt": "Four states of the G protein around a circle, linked by curved arrows that run clockwise. Top, the whole G protein holding GDP, switched off. Right, the lit receptor pushes it and the GDP leaves. Bottom, it takes GTP and splits, and the active part leaves to switch on adenylyl cyclase. Left, the active part cuts its GTP back to GDP and rejoins the other parts. An accent arrow at the top marks that the receptor can light the next G protein."}</metadata>
+<!-- figure c1-12-gpcr-cycle from figs/C1/c1-12-gpcr-cycle.py, function gpcr_cycle; fig:c1-12-gpcr-cycle -->
+<metadata id="m3-figure">{"name": "c1-12-gpcr-cycle", "source": "figs/C1/c1-12-gpcr-cycle.py", "function": "gpcr_cycle", "labels": ["fig:c1-12-gpcr-cycle"], "sha256": "734f350041119bd7c6eb147b6654bead39fd9f1c5f15ec2e26c16d329db9287a", "alt": "Four states of the G protein around a circle, linked by curved arrows that run clockwise. Top, the whole G protein holding GDP, switched off. Right, the lit receptor pushes it and the GDP leaves. Bottom, it takes GTP and splits, and the active part leaves to switch on adenylyl cyclase. Left, the active part cuts its GTP back to GDP and rejoins the other parts. An accent arrow at the top marks that the receptor can light the next G protein."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

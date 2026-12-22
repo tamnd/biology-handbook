@@ -12,9 +12,9 @@ title: Summary
 - The heart answers the signal within a second or two, measured directly (@ev:heart-rate-timing). The cell picks a kind of receptor to match the speed the job needs.
 - The same four parts appear across life, from a swimming bacterium to taste, sight, insulin and the nerve-to-muscle signal (@sec:across-signals).
 
-@fig:summary puts the chapter on one picture.
+@fig:c1-12-summary puts the chapter on one picture.
 
-::: figure fig:summary {fig=c1-12-summary width=0.95 alt="One wide figure of a cell. Across the top, the four parts named in order: signal molecule, receptor, relay, response. In the middle, the cyclic AMP relay drawn as a widening funnel from one receptor to a hundred million sugar molecules. Below, a loop of off-switches returns to rest. Along the bottom, five small icons for the other signals: bacterium, taste, eye, insulin, nerve-to-muscle."}
+::: figure fig:c1-12-summary {fig=c1-12-summary width=0.95 alt="One wide figure of a cell. Across the top, the four parts named in order: signal molecule, receptor, relay, response. In the middle, the cyclic AMP relay drawn as a widening funnel from one receptor to a hundred million sugar molecules. Below, a loop of off-switches returns to rest. Along the bottom, five small icons for the other signals: bacterium, taste, eye, insulin, nerve-to-muscle."}
 The chapter in one picture. Cover the labels and say, from memory, the four parts, the second messenger, where the signal grows, and how it stops.
 :::
 
@@ -40,7 +40,7 @@ The chapter in one picture. Cover the labels and say, from memory, the four part
 
 Close the book and answer on paper. The last three questions go back to earlier chapters.
 
-::: check chk:recall
+::: check chk:c1-12-recall
 1. Name the four parts of a signal, in order, and give an example of each from the story of adrenaline.
 2. Why does the signal molecule stay outside the cell, and what carries the news inward?
 3. Name the three main kinds of receptor and one job of each.

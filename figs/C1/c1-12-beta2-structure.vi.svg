@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="266.4pt" height="186.56pt" viewBox="0 0 266.4 186.56">
-<!-- figure c1-12-beta2-structure from figs/C1/c1-12-beta2-structure.py, function beta2_structure; fig:beta2-structure -->
-<metadata id="m3-figure">{"name": "c1-12-beta2-structure", "source": "figs/C1/c1-12-beta2-structure.py", "function": "beta2_structure", "labels": ["fig:beta2-structure"], "sha256": "fd2e86b351725ed44818daa62355f203a1469124a83722da424b41b902866956", "sidecar": "b639e95481c111dcfd12e34df4d2dda4db902dca3089424c101c51102ea2bc8e", "alt": "A side view of the beta-2 adrenergic receptor as a schematic. Seven plum helices stand in a bundle crossing a membrane marked by two dashed lines. A rust-red signal molecule sits in a pocket near the outer, upper end. Against the inner, lower end the three-part green G protein is docked, and one helix is swung outward to make room for it."}</metadata>
+<!-- figure c1-12-beta2-structure from figs/C1/c1-12-beta2-structure.py, function beta2_structure; fig:c1-12-beta2-structure -->
+<metadata id="m3-figure">{"name": "c1-12-beta2-structure", "source": "figs/C1/c1-12-beta2-structure.py", "function": "beta2_structure", "labels": ["fig:c1-12-beta2-structure"], "sha256": "fd2e86b351725ed44818daa62355f203a1469124a83722da424b41b902866956", "sidecar": "b639e95481c111dcfd12e34df4d2dda4db902dca3089424c101c51102ea2bc8e", "alt": "A side view of the beta-2 adrenergic receptor as a schematic. Seven plum helices stand in a bundle crossing a membrane marked by two dashed lines. A rust-red signal molecule sits in a pocket near the outer, upper end. Against the inner, lower end the three-part green G protein is docked, and one helix is swung outward to make room for it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

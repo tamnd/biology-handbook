@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.42pt" height="178.56pt" viewBox="0 0 333.42 178.56">
-<!-- figure c1-12-switching-off from figs/C1/c1-12-switching-off.py, function switching_off; fig:switching-off -->
-<metadata id="m3-figure">{"name": "c1-12-switching-off", "source": "figs/C1/c1-12-switching-off.py", "function": "switching_off", "labels": ["fig:switching-off"], "sha256": "31aca82f0e4509358ea3158aeb4898068cbefa0328147e819af78cab27a5e3b5", "alt": "Four off-switches of the cyclic AMP relay, numbered 1 to 4, each marked by small scissors. One, at a receptor in a short patch of skin on the left, the rust-red signal molecule leaves, drawn with an upward arrow. Two, just inside, the green G protein has cut its GTP back to GDP and rejoined. Three, in the middle, a phosphodiesterase cuts a teal ring of cyclic AMP into a straight, dead form. Four, on the right, a phosphatase pulls a phosphate tag off a target protein."}</metadata>
+<!-- figure c1-12-switching-off from figs/C1/c1-12-switching-off.py, function switching_off; fig:c1-12-switching-off -->
+<metadata id="m3-figure">{"name": "c1-12-switching-off", "source": "figs/C1/c1-12-switching-off.py", "function": "switching_off", "labels": ["fig:c1-12-switching-off"], "sha256": "31aca82f0e4509358ea3158aeb4898068cbefa0328147e819af78cab27a5e3b5", "alt": "Four off-switches of the cyclic AMP relay, numbered 1 to 4, each marked by small scissors. One, at a receptor in a short patch of skin on the left, the rust-red signal molecule leaves, drawn with an upward arrow. Two, just inside, the green G protein has cut its GTP back to GDP and rejoined. Three, in the middle, a phosphodiesterase cuts a teal ring of cyclic AMP into a straight, dead form. Four, on the right, a phosphatase pulls a phosphate tag off a target protein."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

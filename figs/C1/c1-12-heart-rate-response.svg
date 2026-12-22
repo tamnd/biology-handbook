@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.69pt" height="184.98pt" viewBox="0 0 296.69 184.98">
-<!-- figure c1-12-heart-rate-response from figs/C1/c1-12-heart-rate-response.py, function heart_rate_response; fig:heart-rate-response -->
-<metadata id="m3-figure">{"name": "c1-12-heart-rate-response", "source": "figs/C1/c1-12-heart-rate-response.py", "function": "heart_rate_response", "labels": ["fig:heart-rate-response"], "sha256": "82cabcf4b452e99f7f24fd972672404288c0e043e0a1720d3f05186c2197da4b", "alt": "A graph of heart rate in arbitrary units against time from 0 to 20 seconds. A step arrow at time zero marks the start of stimulation. Two curves each stay flat for a short delay, then rise like one minus an exponential to a plateau. The strong curve has a delay of 0.7 seconds and a time constant of 2.1 seconds, marked on the graph; the weak curve rises more slowly."}</metadata>
+<!-- figure c1-12-heart-rate-response from figs/C1/c1-12-heart-rate-response.py, function heart_rate_response; fig:c1-12-heart-rate-response -->
+<metadata id="m3-figure">{"name": "c1-12-heart-rate-response", "source": "figs/C1/c1-12-heart-rate-response.py", "function": "heart_rate_response", "labels": ["fig:c1-12-heart-rate-response"], "sha256": "82cabcf4b452e99f7f24fd972672404288c0e043e0a1720d3f05186c2197da4b", "alt": "A graph of heart rate in arbitrary units against time from 0 to 20 seconds. A step arrow at time zero marks the start of stimulation. Two curves each stay flat for a short delay, then rise like one minus an exponential to a plateau. The strong curve has a delay of 0.7 seconds and a time constant of 2.1 seconds, marked on the graph; the weak curve rises more slowly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

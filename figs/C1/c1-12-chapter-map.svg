@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="275.89pt" height="205.61pt" viewBox="0 0 275.89 205.61">
-<!-- figure c1-12-chapter-map from figs/C1/c1-12-chapter-map.py, function chapter_map; fig:chapter-map -->
-<metadata id="m3-figure">{"name": "c1-12-chapter-map", "source": "figs/C1/c1-12-chapter-map.py", "function": "chapter_map", "labels": ["fig:chapter-map"], "sha256": "eed75c16b34a17e24c9af3d44411708e82f244cafd4205ab2587b6b70442a4f0", "alt": "A path of four stops drawn at one cell: signal molecule outside, receptor in the skin, relay inside with two branches labelled cyclic AMP and calcium, and response. A dashed loop below, marked switch off, returns from the response to the signal molecule. Section numbers 1 to 4 stand at the stops. Below, section 5 marks a row of three other cells and section 6 marks a crossed-out wrong idea."}</metadata>
+<!-- figure c1-12-chapter-map from figs/C1/c1-12-chapter-map.py, function chapter_map; fig:c1-12-chapter-map -->
+<metadata id="m3-figure">{"name": "c1-12-chapter-map", "source": "figs/C1/c1-12-chapter-map.py", "function": "chapter_map", "labels": ["fig:c1-12-chapter-map"], "sha256": "eed75c16b34a17e24c9af3d44411708e82f244cafd4205ab2587b6b70442a4f0", "alt": "A path of four stops drawn at one cell: signal molecule outside, receptor in the skin, relay inside with two branches labelled cyclic AMP and calcium, and response. A dashed loop below, marked switch off, returns from the response to the signal molecule. Section numbers 1 to 4 stand at the stops. Below, section 5 marks a row of three other cells and section 6 marks a crossed-out wrong idea."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

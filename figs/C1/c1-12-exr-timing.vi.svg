@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.54pt" height="184.98pt" viewBox="0 0 258.54 184.98">
-<!-- figure c1-12-exr-timing from figs/C1/c1-12-exr-timing.py, function exr_timing; fig:exr-timing -->
-<metadata id="m3-figure">{"name": "c1-12-exr-timing", "source": "figs/C1/c1-12-exr-timing.py", "function": "exr_timing", "labels": ["fig:exr-timing"], "sha256": "d68b9ccc4deb66328ff61f42951e2cd2393d69eae4a6eede28102127fb602860", "sidecar": "055a18aade7fb2c94fd94055a9bb81a3de5f29821faf11f61d6e308ed3afbd50", "alt": "A graph of heart rate against time from 0 to 12 seconds, with made-up readings for an exercise. A step arrow at time zero marks the start of the signal. Curve A, marked strong, stays flat for about 0.7 seconds then rises steeply and levels off by about 6 seconds at a high rate. Curve B, marked weak, stays flat for about 1.5 seconds then rises more slowly and levels off later at a lower rate."}</metadata>
+<!-- figure c1-12-exr-timing from figs/C1/c1-12-exr-timing.py, function exr_timing; fig:c1-12-exr-timing -->
+<metadata id="m3-figure">{"name": "c1-12-exr-timing", "source": "figs/C1/c1-12-exr-timing.py", "function": "exr_timing", "labels": ["fig:c1-12-exr-timing"], "sha256": "d68b9ccc4deb66328ff61f42951e2cd2393d69eae4a6eede28102127fb602860", "sidecar": "055a18aade7fb2c94fd94055a9bb81a3de5f29821faf11f61d6e308ed3afbd50", "alt": "A graph of heart rate against time from 0 to 12 seconds, with made-up readings for an exercise. A step arrow at time zero marks the start of the signal. Curve A, marked strong, stays flat for about 0.7 seconds then rises steeply and levels off by about 6 seconds at a high rate. Curve B, marked weak, stays flat for about 1.5 seconds then rises more slowly and levels off later at a lower rate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

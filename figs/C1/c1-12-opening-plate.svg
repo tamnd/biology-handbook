@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.27pt" height="246.86pt" viewBox="0 0 345.27 246.86">
-<!-- figure c1-12-opening-plate from figs/C1/c1-12-opening-plate.py, function opening_plate; fig:opening-plate -->
-<metadata id="m3-figure">{"name": "c1-12-opening-plate", "source": "figs/C1/c1-12-opening-plate.py", "function": "opening_plate", "labels": ["fig:opening-plate"], "sha256": "9ad56b42a1bcc6fc3cc264b62017866a4d1eded44c57241ae0818ca817902dcf", "alt": "On the left, a schematic person. An adrenal gland on a kidney releases a cloud of rust-red signal molecules into the blood, which reach the heart, the liver and the lungs. A clock reads about one second. On the right, one heart cell is drawn much larger: a single signal molecule sits in a receptor in its skin, outside the cell, and a chain of three arrows runs down from the receptor to a small machine that makes the cell contract. No signal molecule is inside the cell."}</metadata>
+<!-- figure c1-12-opening-plate from figs/C1/c1-12-opening-plate.py, function opening_plate; fig:c1-12-opening-plate -->
+<metadata id="m3-figure">{"name": "c1-12-opening-plate", "source": "figs/C1/c1-12-opening-plate.py", "function": "opening_plate", "labels": ["fig:c1-12-opening-plate"], "sha256": "9ad56b42a1bcc6fc3cc264b62017866a4d1eded44c57241ae0818ca817902dcf", "alt": "On the left, a schematic person. An adrenal gland on a kidney releases a cloud of rust-red signal molecules into the blood, which reach the heart, the liver and the lungs. A clock reads about one second. On the right, one heart cell is drawn much larger: a single signal molecule sits in a receptor in its skin, outside the cell, and a chain of three arrows runs down from the receptor to a small machine that makes the cell contract. No signal molecule is inside the cell."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

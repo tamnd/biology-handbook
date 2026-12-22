@@ -21,7 +21,7 @@ Cyclic AMP and calcium carry no address and no plan. They spread by the same ran
 :::
 
 ::: misconception mis:signal-stays-on (Once a signal starts, the job is to keep it going)
-A signal that could not stop would be useless: the cell could not answer the next call, or return to rest. Every on-switch has an off-switch, as @sec:one-signal-a-big-response shows (@fig:switching-off). The G protein times itself out, an enzyme breaks the second messenger, and phosphatases pull off the tags. A working signal is as much about stopping as about starting.
+A signal that could not stop would be useless: the cell could not answer the next call, or return to rest. Every on-switch has an off-switch, as @sec:one-signal-a-big-response shows (@fig:c1-12-switching-off). The G protein times itself out, an enzyme breaks the second messenger, and phosphatases pull off the tags. A working signal is as much about stopping as about starting.
 :::
 
 ::: misconception mis:signalling-is-slow (Chemical signals are too slow to matter in a hurry)

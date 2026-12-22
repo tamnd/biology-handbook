@@ -4,7 +4,7 @@ title: Solutions
 
 ## Are you ready?
 
-::: answer chk:ready
+::: answer chk:c1-12-ready
 1. Oxygen gas passes through on its own, because it is small and does not mind the fatty middle. A charged molecule that likes water does not: it needs a channel or a carrier.
 2. No. Half a second is about one heartbeat, and a message that had to cross the whole cell by random motion, and then find its target, would be too slow and too unsure. A receptor in the skin is faster.
 3. It happens all over the cell. For example, haemoglobin changes shape when oxygen binds, a carrier changes shape to move a molecule across the membrane, and an enzyme changes shape when its substrate binds.
@@ -13,39 +13,39 @@ title: Solutions
 
 ## Check yourself
 
-::: answer chk:name-the-parts
+::: answer chk:c1-12-name-the-parts
 The signal molecule is the bitter molecule in the food. The receptor is in the skin of a taste cell on the tongue. The response is that you pull a face, make more spit, and perhaps spit the food out. The relay inside the taste cell is the part you are not expected to know yet; it ends with the cell sending a nerve signal to the brain.
 :::
 
-::: answer chk:why-not-inside
+::: answer chk:c1-12-why-not-inside
 First, from Chapter 5, adrenaline likes water and cannot cross the fatty membrane on its own, so it could not get in. Second, from Chapter 2, even a molecule that got in would take time to find its target by random motion, and the answer would be slow and unsure. A receptor in the skin catches the molecule where it arrives and acts at once.
 :::
 
-::: answer chk:match-the-kind
+::: answer chk:c1-12-match-the-kind
 The muscle twitch suits an ion channel receptor, because it opens a gate within a thousandth of a second. The growth factor suits an enzyme linked receptor, because it acts over hours and ends at the genes. The heart suits a G protein coupled receptor, because it acts within a second or two and gives a large, shaped response.
 :::
 
-::: answer chk:faint-call
+::: answer chk:c1-12-faint-call
 When the hormone is dilute, a molecule may touch any part of the cell. With thousands of receptors spread over the whole skin, the cell is sure to catch a molecule wherever it arrives, and to catch a brief call before it passes. A cell with only a few receptors would often miss a faint or short signal.
 :::
 
-::: answer chk:why-second
+::: answer chk:c1-12-why-second
 The first messenger is the signal molecule outside, adrenaline. It never enters the cell. Cyclic AMP is the *second* messenger because it is a different molecule, made inside the cell, that takes the news on after the receptor has done its work. The order marks the hand-off from outside to inside.
 :::
 
-::: answer chk:low-calcium
+::: answer chk:c1-12-low-calcium
 Because the resting level is so low, even a small flow of calcium gives a large, sharp rise, which is easy for a waiting protein to read as a clear "now". The cell can also end the message fast by pumping the calcium back out or into a store. A high resting level would blur both the start and the stop.
 :::
 
-::: answer chk:where-amplify
+::: answer chk:c1-12-where-amplify
 The two steps that multiply the most are the enzyme steps: adenylyl cyclase, which makes many cyclic AMP molecules, and the enzymes at the bottom that each change many sugar molecules. An enzyme step multiplies because one switched-on enzyme acts on molecule after molecule. A simple binding step passes the news to one partner only, so it does not multiply.
 :::
 
-::: answer chk:no-off-switch
+::: answer chk:c1-12-no-off-switch
 The G protein would stay on after the adrenaline had gone, so adenylyl cyclase would keep making cyclic AMP, and the cascade would keep running. One brief puff of adrenaline would give a response that did not stop. The cell could not return to rest or answer a new call. This is close to what the cholera toxin does.
 :::
 
-::: answer chk:recall
+::: answer chk:c1-12-recall
 1. Signal molecule (adrenaline), receptor (the beta-receptor in the heart cell's skin), relay (the G protein, adenylyl cyclase and cyclic AMP), response (the heart beats faster and harder).
 2. It stays outside because it cannot cross the fatty membrane and need not. The receptor, by changing shape, carries the news inward.
 3. Ion channel receptor, a gate for ions, used at a nerve-muscle junction; G protein coupled receptor, which switches on a G protein, used by the heart; enzyme linked receptor, a kinase, used by insulin.

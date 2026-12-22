@@ -27,7 +27,7 @@ In one or two sentences each, say: what is the first messenger in the adrenaline
 :::
 
 ::: exercise exr:caffeine {level=1 kind=context}
-Caffeine slows the enzyme that breaks cyclic AMP. Using @fig:switching-off, say what this does to the level of cyclic AMP in a cell that is getting a signal, and why this could leave you feeling alert.
+Caffeine slows the enzyme that breaks cyclic AMP. Using @fig:c1-12-switching-off, say what this does to the level of cyclic AMP in a cell that is getting a signal, and why this could leave you feeling alert.
 :::
 
 ::: exercise exr:count-cascade {level=2 kind=computation}
@@ -63,7 +63,7 @@ Read @case:cholera again. The toxin locks the G protein on.
 :::
 
 ::: exercise exr:read-timing {level=2 kind=data}
-@fig:exr-timing shows made-up heart-rate curves after a step signal, drawn in the shape found by @ev:heart-rate-timing. Curve A is a strong signal, curve B a weak one.
+@fig:c1-12-exr-timing shows made-up heart-rate curves after a step signal, drawn in the shape found by @ev:heart-rate-timing. Curve A is a strong signal, curve B a weak one.
 
 1. Read the delay before each curve begins to rise.
 2. Read the time at which each curve reaches most of its new level.
@@ -71,7 +71,7 @@ Read @case:cholera again. The toxin locks the G protein on.
 4. Why can the heart follow a changing signal only because the response both starts and stops within seconds?
 :::
 
-::: figure fig:exr-timing {fig=c1-12-exr-timing width=0.7 alt="A graph of heart rate against time in seconds from 0 to 12. A step arrow at time zero marks the start of the signal. Curve A stays flat for about 0.7 seconds, then rises steeply and levels off by about 6 seconds. Curve B stays flat for about 1.5 seconds, then rises more slowly and levels off later and lower."}
+::: figure fig:c1-12-exr-timing {fig=c1-12-exr-timing width=0.7 alt="A graph of heart rate against time in seconds from 0 to 12. A step arrow at time zero marks the start of the signal. Curve A stays flat for about 0.7 seconds, then rises steeply and levels off by about 6 seconds. Curve B stays flat for about 1.5 seconds, then rises more slowly and levels off later and lower."}
 Two made-up heart-rate responses in the shape of @ev:heart-rate-timing, for @exr:read-timing.
 :::
 
@@ -84,7 +84,7 @@ Adrenaline speeds the heart and widens the airways of the lung, two different an
 :::
 
 ::: exercise exr:design-off-switch {level=3 kind=context}
-You are told that a cell line answers a hormone far too strongly and for far too long. Three faults could cause this: the G protein cannot switch off, the phosphodiesterase is missing, or the receptor is never let go of. Design a set of simple tests, using the ideas of @fig:switching-off, that would tell the three faults apart. For each test, say what you measure and what each fault predicts.
+You are told that a cell line answers a hormone far too strongly and for far too long. Three faults could cause this: the G protein cannot switch off, the phosphodiesterase is missing, or the receptor is never let go of. Design a set of simple tests, using the ideas of @fig:c1-12-switching-off, that would tell the three faults apart. For each test, say what you measure and what each fault predicts.
 :::
 
 ::: exercise exr:bacterium-plan {level=3 kind=context}

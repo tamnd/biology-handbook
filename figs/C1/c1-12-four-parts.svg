@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.71pt" height="61.4pt" viewBox="0 0 380.71 61.4">
-<!-- figure c1-12-four-parts from figs/C1/c1-12-four-parts.py, function four_parts; fig:four-parts -->
-<metadata id="m3-figure">{"name": "c1-12-four-parts", "source": "figs/C1/c1-12-four-parts.py", "function": "four_parts", "labels": ["fig:four-parts"], "sha256": "35e2d6520d71fea8979fab03a4c9db8b3ef376df08466792cd4018012c30f84d", "alt": "Four panels at one cell, left to right. Panel 1, a rust-red signal molecule approaches the skin from outside. Panel 2, it sits in a receptor that spans the skin, and the inner foot of the receptor has swung out, marked by a small arrow. Panel 3, a chain of three arrows carries the change down through the cytoplasm. Panel 4, the chain reaches a channel that opens and the heart cell contracts. The signal molecule stays outside in every panel."}</metadata>
+<!-- figure c1-12-four-parts from figs/C1/c1-12-four-parts.py, function four_parts; fig:c1-12-four-parts -->
+<metadata id="m3-figure">{"name": "c1-12-four-parts", "source": "figs/C1/c1-12-four-parts.py", "function": "four_parts", "labels": ["fig:c1-12-four-parts"], "sha256": "35e2d6520d71fea8979fab03a4c9db8b3ef376df08466792cd4018012c30f84d", "alt": "Four panels at one cell, left to right. Panel 1, a rust-red signal molecule approaches the skin from outside. Panel 2, it sits in a receptor that spans the skin, and the inner foot of the receptor has swung out, marked by a small arrow. Panel 3, a chain of three arrows carries the change down through the cytoplasm. Panel 4, the chain reaches a channel that opens and the heart cell contracts. The signal molecule stays outside in every panel."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

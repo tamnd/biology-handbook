@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="287.32pt" height="240.77pt" viewBox="0 0 287.32 240.77">
-<!-- figure c1-12-fight-or-flight from figs/C1/c1-12-fight-or-flight.py, function fight_or_flight; fig:fight-or-flight -->
-<metadata id="m3-figure">{"name": "c1-12-fight-or-flight", "source": "figs/C1/c1-12-fight-or-flight.py", "function": "fight_or_flight", "labels": ["fig:fight-or-flight"], "sha256": "fd638a09cd96c1a83962fb8f1dfa0a836307c4dde9dc86375e8b884296948a22", "alt": "A schematic person seen from the front. An arrow runs from the brain down to a small adrenal gland on top of a kidney. From the gland, rust-red signal molecules spread through the blood to five labelled organs: lungs whose airways widen, a heart that beats faster, a liver that releases sugar, a gut that slows and loses blood, and leg muscles that gain blood. A clock beside the body reads about one second."}</metadata>
+<!-- figure c1-12-fight-or-flight from figs/C1/c1-12-fight-or-flight.py, function fight_or_flight; fig:c1-12-fight-or-flight -->
+<metadata id="m3-figure">{"name": "c1-12-fight-or-flight", "source": "figs/C1/c1-12-fight-or-flight.py", "function": "fight_or_flight", "labels": ["fig:c1-12-fight-or-flight"], "sha256": "fd638a09cd96c1a83962fb8f1dfa0a836307c4dde9dc86375e8b884296948a22", "alt": "A schematic person seen from the front. An arrow runs from the brain down to a small adrenal gland on top of a kidney. From the gland, rust-red signal molecules spread through the blood to five labelled organs: lungs whose airways widen, a heart that beats faster, a liver that releases sugar, a gut that slows and loses blood, and leg muscles that gain blood. A clock beside the body reads about one second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

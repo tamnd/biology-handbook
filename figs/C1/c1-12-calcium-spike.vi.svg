@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.59pt" height="201.55pt" viewBox="0 0 280.59 201.55">
-<!-- figure c1-12-calcium-spike from figs/C1/c1-12-calcium-spike.py, function calcium_spike; fig:calcium-spike -->
-<metadata id="m3-figure">{"name": "c1-12-calcium-spike", "source": "figs/C1/c1-12-calcium-spike.py", "function": "calcium_spike", "labels": ["fig:calcium-spike"], "sha256": "a985914ea6a5d81faa34241154db6141d8a445319a41d1004e2255b946cfeb97", "sidecar": "d8790bfd70050e614b6190d822b03d80d4c8024c1cff85c8bf5a6e4f7b110540", "alt": "A graph of the calcium level in the cytoplasm against time. The level rests very low, then rises in three tall, sharp, evenly spaced spikes, each falling back to the low rest level with a pause between. Below the graph the same cell is drawn three times: dark at rest, bright teal at a spike, and dark again at rest."}</metadata>
+<!-- figure c1-12-calcium-spike from figs/C1/c1-12-calcium-spike.py, function calcium_spike; fig:c1-12-calcium-spike -->
+<metadata id="m3-figure">{"name": "c1-12-calcium-spike", "source": "figs/C1/c1-12-calcium-spike.py", "function": "calcium_spike", "labels": ["fig:c1-12-calcium-spike"], "sha256": "a985914ea6a5d81faa34241154db6141d8a445319a41d1004e2255b946cfeb97", "sidecar": "d8790bfd70050e614b6190d822b03d80d4c8024c1cff85c8bf5a6e4f7b110540", "alt": "A graph of the calcium level in the cytoplasm against time. The level rests very low, then rises in three tall, sharp, evenly spaced spikes, each falling back to the low rest level with a pause between. Below the graph the same cell is drawn three times: dark at rest, bright teal at a spike, and dark again at rest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
