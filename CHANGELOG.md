@@ -4,6 +4,16 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.1.6 (2026-12-23)
+
+### Added
+
+- Chapter 2 of Volume C1 Cell Biology, "Why cells are small", with its figures. It covers the surface to volume ratio, how diffusion takes time, the race between supply and need, the ways cells beat the limit, and the giant cells that break the rule.
+
+### Changed
+
+- The labels of chapter 2 take the prefix c1-02, and its lab, across-scales and wrong-ideas section files take the chapter slug, so they no longer clash with the released chapter 3. The in-text references move with them.
+
 ## v0.1.5 (2026-12-23)
 
 ### Added
@@ -42,9 +52,16 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ### Added
 
+- The volume C1, Cell Biology, with the English text of its second chapter, "Why cells are small": six sections, a lab with two parts and a data lab, 18 problems with answers. The figures are not drawn yet (#6).
+- The data set `C1/cell-sizes`: 16 cells from the papers, with the organism, the condition and the source.
+- Concepts with a home in this chapter: mean square displacement, diffusion coefficient, cytoplasmic streaming and microvillus.
 - The shared packages of the simulations in `sims/lib`: `ode`, `walk`, `ssa`, `wf` and `grid`, each with a fixed seed where chance is in the model, and a test against a known result.
 - The simulation `sims/C1/crossing`: how long a molecule needs to cross a cell of each size, against t = L²/(2nD), with diffusion coefficients that have a source.
 - Chapter 3 of Volume C1 Cell Biology, "Two plans of cells", the first written chapter of the handbook. It covers the two cell plans, the three domains and the sizes and genomes of cells, with its own figures. The draft C1 volume now builds to PDF and EPUB in the English edition.
+
+### Changed
+
+- The homes of cell size, surface-to-volume ratio, random walk and diffusion time are now sections of C1, Chapter 2. A random walk now comes before the diffusion time, as in the text.
 
 ## v0.1.1 (2026-12-22)
 

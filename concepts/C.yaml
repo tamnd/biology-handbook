@@ -46,25 +46,47 @@
 - id: cell-size
   term:
     en: cell size
-  home: C1/02-why-cells-are-small
+  home: C1/02-why-cells-are-small/01-the-elephant-and-the-mouse
   prerequisites: [cell]
 - id: surface-to-volume-ratio
   term:
     en: surface-to-volume ratio
     vi: tỉ lệ diện tích bề mặt trên thể tích
-  home: C1/02-why-cells-are-small
+  home: C1/02-why-cells-are-small/02-surface-and-volume
   prerequisites: [cell-size]
   first_met: S9
-- id: diffusion-time
-  term:
-    en: diffusion time
-  home: C1/02-why-cells-are-small
-  prerequisites: [cell-size]
 - id: random-walk
   term:
     en: random walk
-  home: C1/02-why-cells-are-small
-  prerequisites: [diffusion-time]
+  home: C1/02-why-cells-are-small/03-diffusion-takes-time
+  prerequisites: [diffusion]
+- id: mean-square-displacement
+  term:
+    en: mean square displacement
+  home: C1/02-why-cells-are-small/03-diffusion-takes-time
+  prerequisites: [random-walk]
+- id: diffusion-coefficient
+  term:
+    en: diffusion coefficient
+  home: C1/02-why-cells-are-small/03-diffusion-takes-time
+  prerequisites: [mean-square-displacement]
+- id: diffusion-time
+  term:
+    en: diffusion time
+  home: C1/02-why-cells-are-small/03-diffusion-takes-time
+  prerequisites: [diffusion-coefficient, cell-size]
+- id: cytoplasmic-streaming
+  term:
+    en: cytoplasmic streaming
+  home: C1/02-why-cells-are-small/05-cells-that-escape
+  prerequisites: [diffusion-time, cytoplasm]
+- id: microvillus
+  term:
+    en: microvillus
+  forms:
+    en: [microvilli]
+  home: C1/02-why-cells-are-small/05-cells-that-escape
+  prerequisites: [surface-to-volume-ratio, cell-membrane]
 - id: cytosol
   term:
     en: cytosol
@@ -79,7 +101,7 @@
   term:
     en: diffusion
     vi: khuếch tán
-  home: C1/02-why-cells-are-small
+  home: C1/02-why-cells-are-small/03-diffusion-takes-time
   prerequisites: [cell]
   first_met: S9
 - id: selective-permeability

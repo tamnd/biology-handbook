@@ -1,0 +1,7 @@
+title: Why cells are small
+budget: 44
+concepts: [cell-size, surface-to-volume-ratio, diffusion, random-walk, mean-square-displacement, diffusion-coefficient, diffusion-time, cytoplasmic-streaming, microvillus]
+figures: [c1-02-opening-plate, c1-02-chapter-map, c1-02-two-bloods, c1-02-two-ways-to-build, c1-02-savage-slopes, c1-02-cube-strip, c1-02-surface-volume-curve, c1-02-same-shape, c1-02-frog-egg-strip, c1-02-walkers, c1-02-step-sum, c1-02-msd-line, c1-02-crossing-times, c1-02-elowitz-strip, c1-02-supply-need, c1-02-spheroid, c1-02-escape-ways, c1-02-red-cell-photo, c1-02-spherocyte-photo, c1-02-motor-or-diffusion, c1-02-chara-streaming, c1-02-caulerpa-photo, c1-02-microvilli-photo, c1-02-onion-section, c1-02-thiomargarita, c1-02-neurohr, c1-02-lab-setup, c1-02-onion-photo, c1-02-cheek-photo, c1-02-lab-scale, c1-02-lab-bulbs, c1-02-gel-cubes, c1-02-gel-depth, c1-02-data-lab-plot, c1-02-across-scales, c1-02-summary-two-rules, c1-02-exr-two-jellies]
+sims: [crossing]
+data: [cell-sizes]
+sources: [tacutu2018, steyrer2021, silvasantana2020, savage2007, hatton2023, milo2015, newport1982, swaminathan1997, elowitz1999, kihara2014, grimes2014, volland2022, namvar2021, mbarki2026, maday2014, goldstein2015, ranjan2015, helander2014, neurohr2019, liu2022, khoulali2025, choudhary2024, samprovalaki2012, hooke1665, schulz2001, phillips2012, alberts2023, hurlbert1984]

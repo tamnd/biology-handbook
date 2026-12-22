@@ -122,12 +122,24 @@
   taxid: 9615
   other_names: [Canis lupus familiaris]
   note: The Catalogue of Life has the dog as a species. The NCBI Taxonomy has it as a subspecies of the wolf.
+- id: caulerpa-taxifolia
+  name: Caulerpa taxifolia
+  common:
+    en: killer alga
+  taxid: 76313
+  note: A green alga whose whole body is one cell with many nuclei. It is an invader in the Mediterranean Sea; the English name is that of the newspapers. The number was checked in the taxonomy of UniProt on 2026-12-22, and not in the Catalogue of Life.
 - id: cavia-porcellus
   name: Cavia porcellus
   common:
     en: guinea pig
     vi: chuột lang
   taxid: 10141
+- id: chara-corallina
+  name: Chara corallina
+  common:
+    en: stonewort
+  taxid: 43696
+  note: The name stonewort covers all species of Chara. The number was checked in the taxonomy of UniProt on 2026-12-22, and not in the Catalogue of Life.
 - id: chlamydomonas-reinhardtii
   name: Chlamydomonas reinhardtii
   taxid: 3055
@@ -234,6 +246,14 @@
   taxid: 1590
   other_names: [Lactobacillus plantarum]
   note: A bacterium of pickled vegetables. The name changed in 2020.
+- id: loxodonta-africana
+  name: Loxodonta africana
+  common:
+    en: African savanna elephant
+    vi: voi đồng cỏ châu Phi
+  taxid: 9785
+  marks: [protected]
+  note: The number was checked in the taxonomy of UniProt on 2026-12-22, and not in the Catalogue of Life. The Vietnamese name waits for the check of a reader.
 - id: lumbricus-terrestris
   name: Lumbricus terrestris
   common:
