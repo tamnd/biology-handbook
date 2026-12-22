@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284.32pt" height="224.68pt" viewBox="0 0 284.32 224.68">
-<!-- figure c1-08-hpa-classes from figs/C1/c1-08-hpa-classes.py, function hpa_classes; fig:hpa-classes -->
-<metadata id="m3-figure">{"name": "c1-08-hpa-classes", "source": "figs/C1/c1-08-hpa-classes.py", "function": "hpa_classes", "labels": ["fig:hpa-classes"], "sha256": "a48a114fdc8b0a69846da7776bca0911514566898f427ba52c3831a6c2f0adae", "alt": "Nine small cell drawings in two groups. On the left, five cells each with the stain in a different place along the route: a network by the nucleus, a stack of sacs, small vesicles, a lysosome, and a halo outside the cell. On the right, four cells with the stain spread through the whole cell body or along thin fibres."}</metadata>
+<!-- figure c1-08-hpa-classes from figs/C1/c1-08-hpa-classes.py, function hpa_classes; fig:c1-08-hpa-classes -->
+<metadata id="m3-figure">{"name": "c1-08-hpa-classes", "source": "figs/C1/c1-08-hpa-classes.py", "function": "hpa_classes", "labels": ["fig:c1-08-hpa-classes"], "sha256": "8ebfac363ff1914575d5cc07e092a8fe277c7230d498013012e0716ad6bcadf0", "alt": "A grid with one row for each of nine genes and one column for each place a protein can sit: the endoplasmic reticulum, the Golgi apparatus, the lysosome, the membrane, outside the cell, and the cytosol. Each column carries a small icon of its place. A filled dot marks where the atlas puts each protein, and a last column ticks the proteins that carry a signal sequence. A dashed line parts the proteins on the route, which carry the signal, from the cytosol and skeleton proteins below, which do not."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

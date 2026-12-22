@@ -10,9 +10,9 @@ At certain places on the endoplasmic reticulum a coat of proteins gathers on the
 
 ## The Golgi apparatus, the central station
 
-The bags fuse together just past the endoplasmic reticulum and deliver their load to the **Golgi apparatus**, a stack of flat sacs near the nucleus, drawn in @fig:golgi-stack. The Golgi apparatus is the central station of the route. A protein enters on the side that faces the endoplasmic reticulum, the cis side, and leaves from the far side, the trans side. As it passes through the stack, enzymes trim and add sugar chains on it, step by step, so that the protein that leaves the trans side is marked and finished. The trans side is also where the roads part, as @sec:a-tag-for-the-lysosome will show.
+The bags fuse together just past the endoplasmic reticulum and deliver their load to the **Golgi apparatus**, a stack of flat sacs near the nucleus, drawn in @fig:c1-08-golgi-stack. The Golgi apparatus is the central station of the route. A protein enters on the side that faces the endoplasmic reticulum, the cis side, and leaves from the far side, the trans side. As it passes through the stack, enzymes trim and add sugar chains on it, step by step, so that the protein that leaves the trans side is marked and finished. The trans side is also where the roads part, as @sec:a-tag-for-the-lysosome will show.
 
-::: figure fig:golgi-stack {fig=c1-08-golgi-stack width=0.8 alt="A stack of five flat curved sacs. On the lower cis side, small bags arrive from the endoplasmic reticulum and fuse. A cargo dot moves up through the stack. On the upper trans side, larger bags bud off, one heading out and one turning aside. Sugar chains on the cargo grow longer from cis to trans."}
+::: figure fig:c1-08-golgi-stack {fig=c1-08-golgi-stack width=0.8 alt="A stack of five flat curved sacs. On the lower cis side, small bags arrive from the endoplasmic reticulum and fuse. A cargo dot moves up through the stack. On the upper trans side, larger bags bud off, one heading out and one turning aside. Sugar chains on the cargo grow longer from cis to trans."}
 The Golgi apparatus. Cargo enters at the cis side from the endoplasmic reticulum, passes through the stack while its sugar chains are trimmed and added to, and leaves at the trans side. Not to scale.
 :::
 
@@ -42,14 +42,14 @@ Even carried in a slow vesicle at, say, \qty{0.1}{\micro m/s}, the trip of \qty{
 
 So the clock of the secretory pathway runs on the work, not on the distance. This is a good place to recall Chapter 2: a cell this small never waits on diffusion to carry a protein across it. When a cell takes two hours over a trip of ten micrometres, it is doing something to the cargo, not merely moving it.
 
-::: check chk:why-vesicle
+::: check chk:c1-08-why-vesicle
 Proinsulin is carried from station to station inside small bags of membrane, not released into the cytosol and recaptured. Give one reason why the cell keeps it inside a membrane the whole way.
 :::
 
-::: check chk:thirty-minutes
+::: check chk:c1-08-thirty-minutes
 The batch of proinsulin reaches the Golgi region in about \qty{30}{min} but the grains only after about \qty{2}{h}. What does the long gap between these two times suggest about where most of the delay is?
 :::
 
-::: check chk:recall-diffusion
+::: check chk:c1-08-recall-diffusion
 A friend says the insulin trip is slow because the cell is too big for diffusion. Use the number from @ex:travel-vs-wait to say what is wrong with this, in one sentence.
 :::

@@ -41,16 +41,16 @@ This chapter says that a protein with an address is found along the export route
 *Next.* Add a protein of your own choice and predict its address before you look. Try a membrane receptor, such as INSR, the receptor that insulin binds. Does a protein that sits in the cell membrane take the export route too?
 :::
 
-The pattern you should find is in @fig:hpa-classes: the proteins with a job inside the endoplasmic reticulum, the Golgi apparatus, the lysosome or the blood are stained in those places, and they carry a signal sequence; the enzymes and skeleton proteins of the cytosol are stained through the cell body and carry none. One protein is worth a pause. A lysosome enzyme such as HEXA is a soluble protein that took the whole route of this chapter, and it was turned aside at the trans Golgi apparatus by the mannose-6-phosphate tag of @sec:a-tag-for-the-lysosome. So it lives on the route, yet it ends inside the cell, not outside.
+The pattern you should find is in @fig:c1-08-hpa-classes: the proteins with a job inside the endoplasmic reticulum, the Golgi apparatus, the lysosome or the blood are stained in those places, and they carry a signal sequence; the enzymes and skeleton proteins of the cytosol are stained through the cell body and carry none. One protein is worth a pause. A lysosome enzyme such as HEXA is a soluble protein that took the whole route of this chapter, and it was turned aside at the trans Golgi apparatus by the mannose-6-phosphate tag of @sec:a-tag-for-the-lysosome. So it lives on the route, yet it ends inside the cell, not outside.
 
-::: figure fig:hpa-classes {fig=c1-08-hpa-classes width=0.95 alt="Nine small cell drawings in two groups. On the left, five cells each with the stain in a different place along the route: a network by the nucleus, a stack of sacs, small vesicles, a lysosome, and a halo outside the cell. On the right, four cells with the stain spread through the whole cell body or along thin fibres."}
-Where the nine proteins of @lab:protein-places are stained, drawn from the kind of image the atlas shows. Left: five proteins along the export route. Right: four proteins of the cytosol and the skeleton. The real images are photographs of stained cells in the atlas.
+::: figure fig:c1-08-hpa-classes {fig=c1-08-hpa-classes width=0.95 alt="A grid with one row for each of nine genes and one column for each place a protein can sit: the endoplasmic reticulum, the Golgi apparatus, the lysosome, the membrane, outside the cell, and the cytosol. Each column carries a small icon of its place. A filled dot marks where the atlas puts each protein, and a last column ticks the proteins that carry a signal sequence. A dashed line parts the proteins on the route, which carry the signal, from the cytosol and skeleton proteins below, which do not."}
+Where the nine proteins of @lab:protein-places are stained, drawn as a grid of the kind the atlas shows. Top: six proteins on the export route, which all carry a signal sequence. Bottom: three proteins of the cytosol and the skeleton, which carry none. The real images are photographs of stained cells in the atlas.
 :::
 
-::: check chk:predict-route
+::: check chk:c1-08-predict-route
 Before looking it up, where do you expect albumin, the main protein of blood, to be stained inside a liver cell: in the cytosol, or along the export route? Say why.
 :::
 
-::: check chk:skeleton-protein
+::: check chk:c1-08-skeleton-protein
 Actin is stained through the cell body and has no signal sequence. Which group does it fall in, and does this agree with the chapter?
 :::

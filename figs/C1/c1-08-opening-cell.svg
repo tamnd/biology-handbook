@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.12pt" height="118.86pt" viewBox="0 0 361.12 118.86">
-<!-- figure c1-08-opening-cell from figs/C1/c1-08-opening-cell.py, function opening_cell; fig:opening-cell -->
-<metadata id="m3-figure">{"name": "c1-08-opening-cell", "source": "figs/C1/c1-08-opening-cell.py", "function": "opening_cell", "labels": ["fig:opening-cell"], "sha256": "79ae55fea6c02b98b78afd6dfd0c03e3a223613cea0b53408ab50c58e95d6394", "alt": "A single rounded cell with its nucleus and a pale network beside it. The network leads to a stack of flat sacs, and from the stack small round grains bud off and gather near the lower edge. There one grain touches the cell membrane and spills its dark core into a blood vessel that runs below. An arrow follows one dot of cargo from the network to the vessel."}</metadata>
+<!-- figure c1-08-opening-cell from figs/C1/c1-08-opening-cell.py, function opening_cell; fig:c1-08-opening-cell -->
+<metadata id="m3-figure">{"name": "c1-08-opening-cell", "source": "figs/C1/c1-08-opening-cell.py", "function": "opening_cell", "labels": ["fig:c1-08-opening-cell"], "sha256": "79ae55fea6c02b98b78afd6dfd0c03e3a223613cea0b53408ab50c58e95d6394", "alt": "A single rounded cell with its nucleus and a pale network beside it. The network leads to a stack of flat sacs, and from the stack small round grains bud off and gather near the lower edge. There one grain touches the cell membrane and spills its dark core into a blood vessel that runs below. An arrow follows one dot of cargo from the network to the vessel."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -2,9 +2,9 @@
 title: Across scales
 ---
 
-Take one idea, "a cargo with an address rides in a carrier to its place", and follow it from a single molecule to the whole body. @fig:across-scales shows the stops.
+Take one idea, "a cargo with an address rides in a carrier to its place", and follow it from a single molecule to the whole body. @fig:c1-08-across-scales shows the stops.
 
-::: figure fig:across-scales {fig=c1-08-across-scales width=1 alt="Four stops from left to right, each larger than the last. A single protein with a short tag. A cell with vesicles carrying tagged cargo from an inner network to the membrane. An organ, the pancreas, with hormone passing from islet cells into a blood vessel. A whole body with a hormone travelling in the blood from the pancreas to a muscle. At each stop a tag and a carrier are marked."}
+::: figure fig:c1-08-across-scales {fig=c1-08-across-scales width=1 alt="Four stops from left to right, each larger than the last. A single protein with a short tag. A cell with vesicles carrying tagged cargo from an inner network to the membrane. An organ, the pancreas, with hormone passing from islet cells into a blood vessel. A whole body with a hormone travelling in the blood from the pancreas to a muscle. At each stop a tag and a carrier are marked."}
 The same idea at four sizes. A tag names the cargo, and a carrier takes it there. Not to scale.
 :::
 

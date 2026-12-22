@@ -31,10 +31,12 @@ def rowy(j):
 
 
 @figure("c1-08-hpa-classes", size=(WIDE, 3.2), aspect="auto",
-        alt="Nine small cell drawings in two groups. On the left, five cells each with the stain in a different place "
-            "along the route: a network by the nucleus, a stack of sacs, small vesicles, a lysosome, and a halo "
-            "outside the cell. On the right, four cells with the stain spread through the whole cell body or along "
-            "thin fibres.")
+        alt="A grid with one row for each of nine genes and one column for each place a protein can sit: the "
+            "endoplasmic reticulum, the Golgi apparatus, the lysosome, the membrane, outside the cell, and the "
+            "cytosol. Each column carries a small icon of its place. A filled dot marks where the atlas puts each "
+            "protein, and a last column ticks the proteins that carry a signal sequence. A dashed line parts the "
+            "proteins on the route, which carry the signal, from the cytosol and skeleton proteins below, which do "
+            "not.")
 def hpa_classes(c):
     nloc = len(COLS)
     sigx = colx(nloc) + 0.4

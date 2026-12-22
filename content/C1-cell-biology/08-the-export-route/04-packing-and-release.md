@@ -44,7 +44,7 @@ The last step of fusion is run by proteins that pull the two membranes together,
 5. Inside the granule, enzymes cut proinsulin into insulin and C-peptide, and the insulin packs into a dense crystal with zinc.
 6. When blood sugar rises, the granule fuses with the cell membrane, and insulin and C-peptide spill into the blood.
 
-::: figure fig:insulin-journey {fig=c1-08-insulin-journey width=1 alt="A strip of six panels along a cell, from the nucleus to a blood vessel. One: a ribosome feeds a chain into the endoplasmic reticulum. Two: the chain folds with three cross-links. Three: a small bag carries it to a stack of sacs. Four: it leaves the stack packed in a larger grain. Five: inside the grain the chain is cut and the pieces pack into a dark core. Six: the grain fuses with the cell membrane and empties into the vessel."}
+::: figure fig:c1-08-insulin-journey {fig=c1-08-insulin-journey width=1 alt="A strip of six panels along a cell, from the nucleus to a blood vessel. One: a ribosome feeds a chain into the endoplasmic reticulum. Two: the chain folds with three cross-links. Three: a small bag carries it to a stack of sacs. Four: it leaves the stack packed in a larger grain. Five: inside the grain the chain is cut and the pieces pack into a dark core. Six: the grain fuses with the cell membrane and empties into the vessel."}
 The whole route in six steps. The number of each panel is the number of the step. Follow one cargo dot from the first panel to the last. Not to scale.
 :::
 :::
@@ -60,14 +60,14 @@ Insulin leaves by a store that waits for a signal. This is regulated secretion: 
 | Constitutive secretion | All the time, as fast as it is made | No, a steady stream from the Golgi apparatus | Proteins of the mesh around cells |
 :::
 
-::: check chk:store-use
+::: check chk:c1-08-store-use
 A beta cell keeps a large store of insulin grains near its membrane. What can the cell do with such a store that a cell making insulin fresh for each meal could not?
 :::
 
-::: check chk:dense-core
+::: check chk:c1-08-dense-core
 Why does packing insulin as a dense crystal, rather than keeping it loose in the grain, help a cell that must store a lot of the hormone and release it fast?
 :::
 
-::: check chk:which-secretion
+::: check chk:c1-08-which-secretion
 A protein is made and sent out at a steady rate, with no store and no wait for a signal. Is this regulated or constitutive secretion? Name one kind of protein that leaves a cell in this way.
 :::

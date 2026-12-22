@@ -13,9 +13,9 @@ title: Summary
 - In I-cell disease the tag is never written, so lysosome enzymes are sent out of the cell and the lysosomes are starved of them. A fault in the address, not in the worker, causes the illness (@case:i-cell, @cmp:three-fates).
 - A public atlas lets you look up where a real protein lives, and the proteins found along the export route are the ones that carry a signal sequence (@lab:protein-places).
 
-@fig:summary-route puts the chapter on one line.
+@fig:c1-08-summary-route puts the chapter on one line.
 
-::: figure fig:summary-route {fig=c1-08-summary-route width=0.95 alt="One road across a cell with five marks: the endoplasmic reticulum, the Golgi apparatus, a storage grain, and the cell membrane where a grain empties into the blood. A side branch leaves the Golgi apparatus towards a lysosome, marked with a tag. Above the road, the times: fold and check, 30 minutes to the Golgi, 2 hours to a grain, 3 hours to cut."}
+::: figure fig:c1-08-summary-route {fig=c1-08-summary-route width=0.95 alt="One road across a cell with five marks: the endoplasmic reticulum, the Golgi apparatus, a storage grain, and the cell membrane where a grain empties into the blood. A side branch leaves the Golgi apparatus towards a lysosome, marked with a tag. Above the road, the times: fold and check, 30 minutes to the Golgi, 2 hours to a grain, 3 hours to cut."}
 The chapter in one picture. Cover the labels and name each station, the tag at the fork, and the time to each stop.
 :::
 
@@ -42,7 +42,7 @@ The chapter in one picture. Cover the labels and name each station, the tag at t
 
 Close the book and answer on paper. The last three questions go back to earlier chapters.
 
-::: check chk:recall
+::: check chk:c1-08-recall
 1. Name the four stations of the export route in order, from where insulin is made to where it leaves the cell.
 2. Why is a protein for export made into the endoplasmic reticulum and not in the open cytosol?
 3. The trip takes about two hours in a cell ten micrometres across. Where does the time go, if not in travel?

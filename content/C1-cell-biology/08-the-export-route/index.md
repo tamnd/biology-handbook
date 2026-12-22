@@ -2,7 +2,7 @@
 title: The export route
 ---
 
-::: figure fig:opening-cell {fig=c1-08-opening-cell width=1 alt="A single rounded cell with its nucleus and a pale network beside it. The network leads to a stack of flat sacs, and from the stack small round grains bud off and gather near the lower edge. There one grain touches the cell membrane and spills its dark core into a blood vessel that runs below. An arrow follows one dot of cargo from the network to the vessel."}
+::: figure fig:c1-08-opening-cell {fig=c1-08-opening-cell width=1 alt="A single rounded cell with its nucleus and a pale network beside it. The network leads to a stack of flat sacs, and from the stack small round grains bud off and gather near the lower edge. There one grain touches the cell membrane and spills its dark core into a blood vessel that runs below. An arrow follows one dot of cargo from the network to the vessel."}
 A hormone cell of the pancreas, with the road that insulin takes. The protein is made at the pale network on the left, passes through the stack of sacs, waits in a grain, and leaves into the blood vessel below. Follow the arrow once before you read on.
 :::
 
@@ -28,7 +28,7 @@ After this chapter you can:
 
 Answer these four questions first. If an answer does not come, read the place named after the question again. The answers are at the start of the solutions.
 
-::: check chk:ready
+::: check chk:c1-08-ready
 1. What is a membrane made of, and why does it keep most proteins on one side? (Volume S17, Chapter 4, and Chapter 5 of this volume.)
 2. A ribosome reads a messenger and joins amino acids into a chain. Where does the order of the amino acids come from? (Volume S17, Chapter 6.)
 3. How many nanometres are there in one micrometre? Write \qty{250}{nm} in micrometres. (Chapter 1 of this volume.)
@@ -37,9 +37,9 @@ Answer these four questions first. If an answer does not come, read the place na
 
 ## The map of the chapter
 
-The way through the chapter is in @fig:chapter-map. The road is one line with a fork near the end. The lab stands after @sec:a-tag-for-the-lysosome, and you can do it on any computer with the web.
+The way through the chapter is in @fig:c1-08-chapter-map. The road is one line with a fork near the end. The lab stands after @sec:a-tag-for-the-lysosome, and you can do it on any computer with the web.
 
-::: figure fig:chapter-map {fig=c1-08-chapter-map width=0.9 alt="A path with five stops along a cell. First a protein made for export, then folding and a quality check, then the journey to the Golgi with a clock, then packing into a grain and release, and last a fork where a tagged enzyme turns off towards the lysosome. The lab hangs below the last stop."}
+::: figure fig:c1-08-chapter-map {fig=c1-08-chapter-map width=0.9 alt="A path with five stops along a cell. First a protein made for export, then folding and a quality check, then the journey to the Golgi with a clock, then packing into a grain and release, and last a fork where a tagged enzyme turns off towards the lysosome. The lab hangs below the last stop."}
 The export route as one road. Four stops lead the insulin to the blood. At the last stop a tag turns some proteins off the road, towards the lysosome.
 :::
 

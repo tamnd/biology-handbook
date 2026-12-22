@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="182.21pt" height="157.32pt" viewBox="0 0 182.21 157.32">
-<!-- figure c1-08-rough-er from figs/C1/c1-08-rough-er.py, function rough_er; fig:rough-er -->
-<metadata id="m3-figure">{"name": "c1-08-rough-er", "source": "figs/C1/c1-08-rough-er.py", "function": "rough_er", "labels": ["fig:rough-er"], "sha256": "f5cc00871d6dccbd84830b440da03fd5cf85553d565e999b31b53be47fe63863", "alt": "A stack of flat parallel membrane sheets, each studded on its outer face with small dark dots. The dots are ribosomes. Between the sheets is a narrow space marked as the inside."}</metadata>
+<!-- figure c1-08-rough-er from figs/C1/c1-08-rough-er.py, function rough_er; fig:c1-08-rough-er -->
+<metadata id="m3-figure">{"name": "c1-08-rough-er", "source": "figs/C1/c1-08-rough-er.py", "function": "rough_er", "labels": ["fig:c1-08-rough-er"], "sha256": "f5cc00871d6dccbd84830b440da03fd5cf85553d565e999b31b53be47fe63863", "alt": "A stack of flat parallel membrane sheets, each studded on its outer face with small dark dots. The dots are ribosomes. Between the sheets is a narrow space marked as the inside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

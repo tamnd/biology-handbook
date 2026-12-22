@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.85pt" height="178.9pt" viewBox="0 0 295.85 178.9">
-<!-- figure c1-08-summary-route from figs/C1/c1-08-summary-route.py, function summary_route; fig:summary-route -->
-<metadata id="m3-figure">{"name": "c1-08-summary-route", "source": "figs/C1/c1-08-summary-route.py", "function": "summary_route", "labels": ["fig:summary-route"], "sha256": "0a820a9216a6dfb96a8a5ec0899346a39f1efcec4d0807740c7a2edde17d643d", "alt": "One road across a cell with five marks: the endoplasmic reticulum, the Golgi apparatus, a storage grain, and the cell membrane where a grain empties into the blood. A side branch leaves the Golgi apparatus towards a lysosome, marked with a tag. Above the road, the times: fold and check, 30 minutes to the Golgi, 2 hours to a grain, 3 hours to cut."}</metadata>
+<!-- figure c1-08-summary-route from figs/C1/c1-08-summary-route.py, function summary_route; fig:c1-08-summary-route -->
+<metadata id="m3-figure">{"name": "c1-08-summary-route", "source": "figs/C1/c1-08-summary-route.py", "function": "summary_route", "labels": ["fig:c1-08-summary-route"], "sha256": "0a820a9216a6dfb96a8a5ec0899346a39f1efcec4d0807740c7a2edde17d643d", "alt": "One road across a cell with five marks: the endoplasmic reticulum, the Golgi apparatus, a storage grain, and the cell membrane where a grain empties into the blood. A side branch leaves the Golgi apparatus towards a lysosome, marked with a tag. Above the road, the times: fold and check, 30 minutes to the Golgi, 2 hours to a grain, 3 hours to cut."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

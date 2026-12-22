@@ -4,7 +4,7 @@ title: Solutions
 
 ## Are you ready?
 
-::: answer chk:ready
+::: answer chk:c1-08-ready
 1. A membrane is a double layer of lipid molecules, with proteins set in it. The oily middle of the layer blocks large and charged molecules, so a protein cannot cross it freely and stays on one side.
 2. The order of the amino acids comes from the messenger RNA, which is copied from the gene in the DNA.
 3. There are 1,000 nanometres in a micrometre, so \qty{250}{nm} is \qty{0.25}{\micro m}.
@@ -13,75 +13,75 @@ title: Solutions
 
 ## Check yourself
 
-::: answer chk:why-inside
+::: answer chk:c1-08-why-inside
 Kept inside a membrane, the protein is never loose in the crowded cytosol, where it could be caught or changed. It can be folded, checked and sorted in a space built for the job, and it never has to cross a membrane as a finished, folded protein, which is hard. The bag of membrane also delivers it to exactly one place.
 :::
 
-::: answer chk:no-signal
+::: answer chk:c1-08-no-signal
 It is made by a ribosome in the open cytosol, and it stays there. It cannot reach the blood by this route, because without a signal sequence it never enters the endoplasmic reticulum, which is the start of the road.
 :::
 
-::: answer chk:rough-smooth
+::: answer chk:c1-08-rough-smooth
 The ribosomes on its outer face make it look rough. A cell that makes a lot of protein for export, such as a beta cell or a gland cell, has plenty of rough endoplasmic reticulum.
 :::
 
-::: answer chk:oxidising
+::: answer chk:c1-08-oxidising
 Disulfide bonds are joins between sulfur atoms, and they form in an oxidising place. The inside of the endoplasmic reticulum is oxidising, so the bonds form there. The cytosol is reducing, so the same bonds would not form well, and insulin made in the cytosol would not hold its shape.
 :::
 
-::: answer chk:why-c-part
+::: answer chk:c1-08-why-c-part
 The C part is a loop that holds the A and B parts close together while the disulfide bonds form, so the bonds join the right places. Made on their own, the A and B parts would be more likely to fold or join wrongly.
 :::
 
-::: answer chk:held-back
+::: answer chk:c1-08-held-back
 By @prin:quality-check it is held in the endoplasmic reticulum by chaperones, and if it still cannot fold it is sent out and broken up. The beta cell can suffer because unfolded proinsulin builds up and puts the endoplasmic reticulum under stress, so the cell makes less good insulin.
 :::
 
-::: answer chk:why-vesicle
+::: answer chk:c1-08-why-vesicle
 Inside a bag of membrane the cargo stays sealed off and protected, and the cell can steer the bag to the right station and sort it on the way. The protein also stays on the inside face of the membranes the whole time, so it never has to cross one.
 :::
 
-::: answer chk:thirty-minutes
+::: answer chk:c1-08-thirty-minutes
 It suggests that most of the delay comes after the Golgi apparatus. The cargo reaches the Golgi region quickly, in about half an hour, but then spends more than an hour more being packed into a grain and cut. The slow steps are packing and converting, not reaching the Golgi apparatus.
 :::
 
-::: answer chk:recall-diffusion
+::: answer chk:c1-08-recall-diffusion
 Diffusion would carry a protein across the cell in about five seconds, so the cell is not too big for it, and the two hours must be the work done on the cargo, not travel.
 :::
 
-::: answer chk:store-use
+::: answer chk:c1-08-store-use
 With a store the cell can release a large burst of insulin within a minute of the blood sugar rising. A cell making the hormone fresh could not, because the trip from the endoplasmic reticulum to a grain takes about two hours.
 :::
 
-::: answer chk:dense-core
+::: answer chk:c1-08-dense-core
 A dense crystal packs a great deal of insulin into a small grain and keeps it stable until it is needed, and it can still spill out fast when the grain fuses with the membrane. Loose hormone would take more room and would be less stable in store.
 :::
 
-::: answer chk:which-secretion
+::: answer chk:c1-08-which-secretion
 It is constitutive secretion. A protein of the mesh around cells, such as a matrix protein, leaves a cell in this steady way.
 :::
 
-::: answer chk:default
+::: answer chk:c1-08-default
 It is sent out of the cell. With no address tag, a soluble protein stays on the default road through the trans Golgi apparatus to the membrane and out.
 :::
 
-::: answer chk:blood-enzymes
+::: answer chk:c1-08-blood-enzymes
 The enzymes are made well but carry no tag, so they take the default road out of the cell and appear in the blood. The lysosome never receives them, so inside the cell the lysosomes lack them. The same fault explains both facts.
 :::
 
-::: answer chk:fix-worker
+::: answer chk:c1-08-fix-worker
 It is wrong. By @case:i-cell the lysosome enzymes themselves work. What is broken is the enzyme that writes the mannose-6-phosphate tag, so the enzymes have no address and are sent out of the cell instead of to the lysosome.
 :::
 
-::: answer chk:predict-route
+::: answer chk:c1-08-predict-route
 Along the export route. Albumin is sent out into the blood, so it must carry a signal sequence and travel from the endoplasmic reticulum through the Golgi apparatus to the outside.
 :::
 
-::: answer chk:skeleton-protein
+::: answer chk:c1-08-skeleton-protein
 Actin falls in the cytosol and skeleton group. This agrees with the chapter: it has no signal sequence, so it is not made into the endoplasmic reticulum and stays in the cell body.
 :::
 
-::: answer chk:recall
+::: answer chk:c1-08-recall
 1. The rough endoplasmic reticulum, the Golgi apparatus, a secretory granule, and the cell membrane, where the hormone leaves.
 2. So it is sealed inside a membrane the whole time, where it can be folded, checked and sorted, and kept apart from the cytosol.
 3. In folding, in the passage through the Golgi apparatus, in packing into a grain, and in the cut from proinsulin to insulin.

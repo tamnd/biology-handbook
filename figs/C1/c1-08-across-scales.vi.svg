@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.56pt" height="189.53pt" viewBox="0 0 378.56 189.53">
-<!-- figure c1-08-across-scales from figs/C1/c1-08-across-scales.py, function across_scales; fig:across-scales -->
-<metadata id="m3-figure">{"name": "c1-08-across-scales", "source": "figs/C1/c1-08-across-scales.py", "function": "across_scales", "labels": ["fig:across-scales"], "sha256": "8b530f8d81f0359ddd988466040216e5503364c73d983fb40cfe7c8f209a30d8", "sidecar": "f50b29ea75d8b39b9c54008d1ae4208df429ca8418cc61ee1f86a82e7f73d076", "alt": "Four stops from left to right, each larger than the last. A single protein with a short tag. A cell with vesicles carrying tagged cargo from an inner network to the membrane. An organ, the pancreas, with hormone passing from islet cells into a blood vessel. A whole body with a hormone travelling in the blood from the pancreas to a muscle. At each stop a tag and a carrier are marked."}</metadata>
+<!-- figure c1-08-across-scales from figs/C1/c1-08-across-scales.py, function across_scales; fig:c1-08-across-scales -->
+<metadata id="m3-figure">{"name": "c1-08-across-scales", "source": "figs/C1/c1-08-across-scales.py", "function": "across_scales", "labels": ["fig:c1-08-across-scales"], "sha256": "8b530f8d81f0359ddd988466040216e5503364c73d983fb40cfe7c8f209a30d8", "sidecar": "f50b29ea75d8b39b9c54008d1ae4208df429ca8418cc61ee1f86a82e7f73d076", "alt": "Four stops from left to right, each larger than the last. A single protein with a short tag. A cell with vesicles carrying tagged cargo from an inner network to the membrane. An organ, the pancreas, with hormone passing from islet cells into a blood vessel. A whole body with a hormone travelling in the blood from the pancreas to a muscle. At each stop a tag and a carrier are marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

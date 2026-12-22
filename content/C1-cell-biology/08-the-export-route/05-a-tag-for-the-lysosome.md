@@ -10,9 +10,9 @@ Start with a plain fact. If a soluble protein in the Golgi apparatus carries no 
 
 ## Mannose-6-phosphate, the lysosome tag
 
-The tag for the lysosome is a sugar marker: [mannose-6-phosphate]{.idx}, a mannose sugar with a phosphate group added at one position. An enzyme in the cis Golgi apparatus adds this marker to the sugar chains of proteins bound for the lysosome, and to those proteins only. At the trans side, a receptor in the membrane binds any protein that carries mannose-6-phosphate and gathers it into a vesicle that goes to the lysosome, not to the outside. The acid inside that vesicle then lets the receptor drop its cargo and return for more. @fig:sorting-fork shows the fork.
+The tag for the lysosome is a sugar marker: [mannose-6-phosphate]{.idx}, a mannose sugar with a phosphate group added at one position. An enzyme in the cis Golgi apparatus adds this marker to the sugar chains of proteins bound for the lysosome, and to those proteins only. At the trans side, a receptor in the membrane binds any protein that carries mannose-6-phosphate and gathers it into a vesicle that goes to the lysosome, not to the outside. The acid inside that vesicle then lets the receptor drop its cargo and return for more. @fig:c1-08-sorting-fork shows the fork.
 
-::: figure fig:sorting-fork {fig=c1-08-sorting-fork width=0.9 alt="The trans side of the Golgi apparatus with two roads leaving. On the main road a cargo with no tag goes straight out to the cell membrane. On the side road a cargo carrying a small flag, marked mannose-6-phosphate, is caught by a receptor in the membrane and packed into a vesicle heading towards a lysosome."}
+::: figure fig:c1-08-sorting-fork {fig=c1-08-sorting-fork width=0.9 alt="The trans side of the Golgi apparatus with two roads leaving. On the main road a cargo with no tag goes straight out to the cell membrane. On the side road a cargo carrying a small flag, marked mannose-6-phosphate, is caught by a receptor in the membrane and packed into a vesicle heading towards a lysosome."}
 The fork at the trans Golgi apparatus. Cargo with no address goes out by default. Cargo that carries mannose-6-phosphate is caught by a receptor and turned aside to the lysosome. Not to scale.
 :::
 
@@ -52,14 +52,14 @@ This disease is one of a family, the [[lysosomal-storage-disease>]] conditions o
 | A lysosome enzyme | Mannose-6-phosphate tag | Turned aside to the lysosome | A digestive enzyme |
 :::
 
-::: check chk:default
+::: check chk:c1-08-default
 A soluble protein reaches the trans Golgi apparatus with no address tag of any kind. Where does it end up, and why?
 :::
 
-::: check chk:blood-enzymes
+::: check chk:c1-08-blood-enzymes
 In I-cell disease the lysosome enzymes are found at high level in the blood, yet the lysosomes lack them. Explain how both can be true at once.
 :::
 
-::: check chk:fix-worker
+::: check chk:c1-08-fix-worker
 A friend says I-cell disease must be caused by broken lysosome enzymes. Using @case:i-cell, say why this is wrong and what is broken.
 :::
