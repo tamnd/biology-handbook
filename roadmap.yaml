@@ -1,0 +1,3085 @@
+# The catalogue of the volumes of Biology 3.0.
+# Generated from docs/plan/roadmap/tools/catalogue.py and the YAML blocks of docs/plan/roadmap/<shelf>.md
+# by tools/roadmap_export.py. Do not edit by hand: change the catalogue and the shelf file, then run
+#   uv run --with pyyaml python tools/roadmap_export.py export
+# docs/roadmap.md explains the fields.
+
+shelves:
+  S: School biology
+  F: Foundations and methods
+  M: Molecules of life
+  C: Cells
+  G: Genes and genomes
+  D: Development, reproduction and ageing
+  B: Microbes and viruses
+  P: Plants, algae and fungi
+  A: Animals and physiology
+  N: Nervous systems and behaviour
+  H: Health, immunity and disease
+  E: Evolution and the history of life
+  L: Ecology and the living Earth
+  T: Systems and synthetic biology
+  X: Frontiers
+
+levels: [elementary, middle, high, undergraduate, graduate, research]
+
+volumes:
+  - code: S1
+    title: Living Things Around Us
+    slug: living-things-around-us
+    shelf: S
+    level: elementary
+    grades: [1, 2]
+    budget: 130
+    prerequisites: []
+    math3: []
+    physics3: []
+    fields: [Zoology, Plant Biology, Ecology]
+    status: planned
+  - code: S2
+    title: My Body
+    slug: my-body
+    shelf: S
+    level: elementary
+    grades: [1, 2]
+    budget: 130
+    prerequisites: []
+    math3: []
+    physics3: []
+    fields: [Physiology]
+    status: planned
+  - code: S3
+    title: Plants and Seeds
+    slug: plants-and-seeds
+    shelf: S
+    level: elementary
+    grades: [2, 3]
+    budget: 140
+    prerequisites: [S1]
+    math3: []
+    physics3: []
+    fields: [Plant Biology]
+    status: planned
+  - code: S4
+    title: Animals and Their Homes
+    slug: animals-and-their-homes
+    shelf: S
+    level: elementary
+    grades: [2, 3]
+    budget: 140
+    prerequisites: [S1]
+    math3: []
+    physics3: []
+    fields: [Zoology, Animal Behavior and Cognition]
+    status: planned
+  - code: S5
+    title: Habitats and Food Webs
+    slug: habitats-and-food-webs
+    shelf: S
+    level: elementary
+    grades: [3, 4]
+    budget: 150
+    prerequisites: [S3, S4]
+    math3: []
+    physics3: []
+    fields: [Ecology]
+    status: planned
+  - code: S6
+    title: Life Cycles and Families
+    slug: life-cycles-and-families
+    shelf: S
+    level: elementary
+    grades: [3, 4]
+    budget: 150
+    prerequisites: [S3, S4]
+    math3: []
+    physics3: []
+    fields: [Developmental Biology, Zoology, Plant Biology]
+    status: planned
+  - code: S7
+    title: Staying Healthy
+    slug: staying-healthy
+    shelf: S
+    level: elementary
+    grades: [4, 5]
+    budget: 160
+    prerequisites: [S2]
+    math3: []
+    physics3: []
+    fields: [Physiology, Microbiology, Immunology]
+    status: planned
+  - code: S8
+    title: Life Long Ago
+    slug: life-long-ago
+    shelf: S
+    level: elementary
+    grades: [4, 5]
+    budget: 160
+    prerequisites: [S5, S6]
+    math3: []
+    physics3: []
+    fields: [Paleontology, Evolutionary Biology]
+    status: planned
+  - code: S9
+    title: Cells
+    slug: cells
+    shelf: S
+    level: middle
+    grades: [6]
+    budget: 230
+    prerequisites: [S6, S7]
+    math3: []
+    physics3: []
+    fields: [Cell Biology]
+    status: planned
+  - code: S10
+    title: The Variety of Life
+    slug: the-variety-of-life
+    shelf: S
+    level: middle
+    grades: [6, 7]
+    budget: 240
+    prerequisites: [S8, S9]
+    math3: []
+    physics3: []
+    fields: [Zoology, Plant Biology, Microbiology]
+    status: planned
+  - code: S11
+    title: The Human Body
+    slug: the-human-body
+    shelf: S
+    level: middle
+    grades: [7, 8]
+    budget: 260
+    prerequisites: [S9]
+    math3: []
+    physics3: []
+    fields: [Physiology, Immunology, Neuroscience]
+    status: planned
+  - code: S12
+    title: Plants at Work
+    slug: plants-at-work
+    shelf: S
+    level: middle
+    grades: [7]
+    budget: 220
+    prerequisites: [S9]
+    math3: []
+    physics3: []
+    fields: [Plant Biology]
+    status: planned
+  - code: S13
+    title: Reproduction and Heredity
+    slug: reproduction-and-heredity
+    shelf: S
+    level: middle
+    grades: [7, 8]
+    budget: 230
+    prerequisites: [S9]
+    math3: [S13]
+    physics3: []
+    fields: [Genetics, Developmental Biology]
+    status: planned
+  - code: S14
+    title: Ecosystems
+    slug: ecosystems
+    shelf: S
+    level: middle
+    grades: [7, 8]
+    budget: 240
+    prerequisites: [S10, S12]
+    math3: [S13]
+    physics3: []
+    fields: [Ecology]
+    status: planned
+  - code: S15
+    title: Evolution at School
+    slug: evolution-at-school
+    shelf: S
+    level: middle
+    grades: [8]
+    budget: 220
+    prerequisites: [S10, S13]
+    math3: []
+    physics3: []
+    fields: [Evolutionary Biology, Paleontology]
+    status: planned
+  - code: S16
+    title: The Chemistry of Life
+    slug: the-chemistry-of-life
+    shelf: S
+    level: high
+    grades: [9, 10]
+    budget: 300
+    prerequisites: [S12]
+    math3: [S15]
+    physics3: [S9]
+    fields: [Biochemistry, Scientific Communication and Education]
+    status: planned
+  - code: S17
+    title: Cells and Energy
+    slug: cells-and-energy
+    shelf: S
+    level: high
+    grades: [10]
+    budget: 320
+    prerequisites: [S16]
+    math3: []
+    physics3: []
+    fields: [Cell Biology, Biochemistry]
+    status: planned
+  - code: S18
+    title: Genes and Inheritance
+    slug: genes-and-inheritance
+    shelf: S
+    level: high
+    grades: [10, 11]
+    budget: 320
+    prerequisites: [S13, S17, S25]
+    math3: [S13]
+    physics3: []
+    fields: [Genetics, Scientific Communication and Education]
+    status: planned
+  - code: S19
+    title: DNA, Proteins and Biotechnology
+    slug: dna-proteins-and-biotechnology
+    shelf: S
+    level: high
+    grades: [11, 12]
+    budget: 320
+    prerequisites: [S18]
+    math3: []
+    physics3: []
+    fields: [Molecular Biology, Genomics, Bioengineering]
+    status: planned
+  - code: S20
+    title: How Plants Live
+    slug: how-plants-live
+    shelf: S
+    level: high
+    grades: [11]
+    budget: 280
+    prerequisites: [S17]
+    math3: []
+    physics3: []
+    fields: [Plant Biology, Physiology]
+    status: planned
+  - code: S21
+    title: How Bodies Work
+    slug: how-bodies-work
+    shelf: S
+    level: high
+    grades: [11]
+    budget: 360
+    prerequisites: [S11, S17]
+    math3: []
+    physics3: []
+    fields: [Physiology, Zoology, Developmental Biology]
+    status: planned
+  - code: S22
+    title: Microbes, Immunity and Disease
+    slug: microbes-immunity-and-disease
+    shelf: S
+    level: high
+    grades: [11]
+    budget: 280
+    prerequisites: [S19, S21]
+    math3: []
+    physics3: []
+    fields: [Microbiology, Immunology, Epidemiology]
+    status: planned
+  - code: S23
+    title: Evolution and the Tree of Life
+    slug: evolution-and-the-tree-of-life
+    shelf: S
+    level: high
+    grades: [12]
+    budget: 300
+    prerequisites: [S15, S19]
+    math3: []
+    physics3: []
+    fields: [Evolutionary Biology, Paleontology, Zoology]
+    status: planned
+  - code: S24
+    title: Ecology and Conservation
+    slug: ecology-and-conservation
+    shelf: S
+    level: high
+    grades: [12]
+    budget: 300
+    prerequisites: [S14, S17]
+    math3: [S18]
+    physics3: []
+    fields: [Ecology, Animal Behavior and Cognition]
+    status: planned
+  - code: S25
+    title: Biology Experiments and Data
+    slug: biology-experiments-and-data
+    shelf: S
+    level: high
+    grades: [10, 11, 12]
+    budget: 280
+    prerequisites: [S16]
+    math3: [S22]
+    physics3: []
+    fields: [Scientific Communication and Education, Bioinformatics]
+    status: planned
+  - code: S26
+    title: "Olympiad Biology: Cells, Genes and Physiology"
+    slug: olympiad-biology-cells-genes-and-physiology
+    shelf: S
+    level: high
+    grades: [11, 12]
+    budget: 420
+    prerequisites: [S20, S22]
+    math3: []
+    physics3: []
+    fields: [Physiology, Molecular Biology, Plant Biology]
+    status: planned
+  - code: S27
+    title: "Olympiad Biology: Organisms, Evolution and Ecology"
+    slug: olympiad-biology-organisms-evolution-and-ecology
+    shelf: S
+    level: high
+    grades: [11, 12]
+    budget: 400
+    prerequisites: [S23, S24, S26]
+    math3: []
+    physics3: []
+    fields: [Evolutionary Biology, Ecology, Animal Behavior and Cognition]
+    status: planned
+  - code: F1
+    title: Biology by the Numbers
+    slug: biology-by-the-numbers
+    shelf: F
+    level: undergraduate
+    year: 1
+    budget: 300
+    prerequisites: [C1]
+    math3: []
+    physics3: [F1]
+    fields: [Biophysics, Systems Biology]
+    status: planned
+  - code: F2
+    title: Chemistry for Biology
+    slug: chemistry-for-biology
+    shelf: F
+    level: undergraduate
+    year: 1
+    budget: 460
+    prerequisites: [S16]
+    math3: [S18]
+    physics3: []
+    fields: [Biochemistry]
+    status: planned
+  - code: F3
+    title: Organic Chemistry for Biology
+    slug: organic-chemistry-for-biology
+    shelf: F
+    level: undergraduate
+    year: 1
+    budget: 400
+    prerequisites: [F2]
+    math3: []
+    physics3: []
+    fields: [Biochemistry]
+    status: planned
+  - code: F4
+    title: Experiments and Statistics
+    slug: experiments-and-statistics
+    shelf: F
+    level: undergraduate
+    year: 1
+    budget: 420
+    prerequisites: [S25]
+    math3: [S22]
+    physics3: []
+    fields: [Systems Biology, Scientific Communication and Education]
+    status: planned
+  - code: F5
+    title: Mathematical Models in Biology
+    slug: mathematical-models-in-biology
+    shelf: F
+    level: undergraduate
+    year: 2
+    budget: 420
+    prerequisites: [F1]
+    math3: [N1]
+    physics3: []
+    fields: [Systems Biology, Ecology]
+    status: planned
+  - code: F6
+    title: Programming for Biologists
+    slug: programming-for-biologists
+    shelf: F
+    level: undergraduate
+    year: 2
+    budget: 360
+    prerequisites: [F4]
+    math3: []
+    physics3: []
+    fields: [Bioinformatics, Systems Biology]
+    status: planned
+  - code: F7
+    title: Laboratory Methods
+    slug: laboratory-methods
+    shelf: F
+    level: undergraduate
+    year: 2
+    budget: 420
+    prerequisites: [M1, F4]
+    math3: []
+    physics3: []
+    fields: [Molecular Biology, Biochemistry, Cell Biology]
+    status: planned
+  - code: F8
+    title: Physical Chemistry for Biology
+    slug: physical-chemistry-for-biology
+    shelf: F
+    level: undergraduate
+    year: 3
+    budget: 400
+    prerequisites: [M1, F5]
+    math3: []
+    physics3: [T1]
+    fields: [Biophysics, Biochemistry]
+    status: planned
+  - code: F9
+    title: History of Biology
+    slug: history-of-biology
+    shelf: F
+    level: undergraduate
+    year: 2
+    budget: 340
+    prerequisites: [E1]
+    math3: []
+    physics3: []
+    fields: [Scientific Communication and Education, Evolutionary Biology, Genetics]
+    status: planned
+  - code: F10
+    title: Philosophy of Biology
+    slug: philosophy-of-biology
+    shelf: F
+    level: undergraduate
+    year: 3
+    budget: 320
+    prerequisites: [F9]
+    math3: []
+    physics3: []
+    fields: [Evolutionary Biology, Scientific Communication and Education]
+    status: planned
+  - code: F11
+    title: Bioethics and Biosafety
+    slug: bioethics-and-biosafety
+    shelf: F
+    level: undergraduate
+    year: 2
+    budget: 320
+    prerequisites: [G1]
+    math3: []
+    physics3: []
+    fields: [Scientific Communication and Education, Genetics, Microbiology]
+    status: planned
+  - code: F12
+    title: Everyday Biology
+    slug: everyday-biology
+    shelf: F
+    level: undergraduate
+    year: 1
+    budget: 320
+    prerequisites: []
+    math3: []
+    physics3: []
+    fields: [Scientific Communication and Education, Physiology, Microbiology]
+    status: planned
+  - code: F13
+    title: Microscopy and Imaging
+    slug: microscopy-and-imaging
+    shelf: F
+    level: graduate
+    budget: 420
+    prerequisites: [F7, F8]
+    math3: []
+    physics3: [E3]
+    fields: [Cell Biology, Biophysics, Bioengineering]
+    status: planned
+    state: "2026-12"
+  - code: F14
+    title: Statistical Modelling for Biology
+    slug: statistical-modelling-for-biology
+    shelf: F
+    level: graduate
+    budget: 450
+    prerequisites: [F5, F6]
+    math3: [P2]
+    physics3: []
+    fields: [Bioinformatics, Ecology, Epidemiology, Systems Biology]
+    status: planned
+    state: "2026-12"
+  - code: F15
+    title: Machine Learning for Biology
+    slug: machine-learning-for-biology
+    shelf: F
+    level: graduate
+    budget: 430
+    prerequisites: [F14]
+    math3: [C12]
+    physics3: []
+    fields: [Bioinformatics, Systems Biology, Genomics]
+    status: planned
+    state: "2026-12"
+  - code: F16
+    title: Research Practice in the Life Sciences
+    slug: research-practice-in-the-life-sciences
+    shelf: F
+    level: graduate
+    budget: 320
+    prerequisites: [F7, F11]
+    math3: []
+    physics3: []
+    fields: [Scientific Communication and Education, Cell Biology]
+    status: planned
+    state: "2026-12"
+  - code: F17
+    title: How People Learn Biology
+    slug: how-people-learn-biology
+    shelf: F
+    level: graduate
+    budget: 340
+    prerequisites: [F4, F10]
+    math3: []
+    physics3: []
+    fields: [Scientific Communication and Education, Animal Behavior and Cognition]
+    status: planned
+    state: "2026-12"
+  - code: F18
+    title: Research in Biology Education
+    slug: research-in-biology-education
+    shelf: F
+    level: research
+    budget: 320
+    prerequisites: [F17]
+    math3: []
+    physics3: []
+    fields: [Scientific Communication and Education]
+    status: planned
+    state: "2026-12"
+  - code: F19
+    title: Frontiers of Bioimaging
+    slug: frontiers-of-bioimaging
+    shelf: F
+    level: research
+    budget: 380
+    prerequisites: [F13, F15]
+    math3: []
+    physics3: []
+    fields: [Biophysics, Cell Biology, Bioinformatics]
+    status: planned
+    state: "2026-12"
+  - code: F20
+    title: Reproducibility and Causal Inference in the Life Sciences
+    slug: reproducibility-and-causal-inference-in-the-life-sciences
+    shelf: F
+    level: research
+    budget: 350
+    prerequisites: [F14, F16]
+    math3: [P16]
+    physics3: []
+    fields: [Epidemiology, Clinical Trials, Scientific Communication and Education]
+    status: planned
+    state: "2026-12"
+  - code: M1
+    title: Proteins and Enzymes
+    slug: proteins-and-enzymes
+    shelf: M
+    level: undergraduate
+    year: 2
+    budget: 460
+    prerequisites: [C1, F3]
+    math3: []
+    physics3: []
+    fields: [Biochemistry, Molecular Biology]
+    status: planned
+  - code: M2
+    title: Metabolism
+    slug: metabolism
+    shelf: M
+    level: undergraduate
+    year: 2
+    budget: 440
+    prerequisites: [M1]
+    math3: []
+    physics3: []
+    fields: [Biochemistry, Physiology]
+    status: planned
+  - code: M3
+    title: Structural Biology
+    slug: structural-biology
+    shelf: M
+    level: undergraduate
+    year: 4
+    budget: 420
+    prerequisites: [F8]
+    math3: []
+    physics3: []
+    fields: [Biochemistry, Biophysics, Molecular Biology]
+    status: planned
+  - code: M4
+    title: Chemical Biology
+    slug: chemical-biology
+    shelf: M
+    level: graduate
+    budget: 400
+    prerequisites: [F7, F8]
+    math3: []
+    physics3: []
+    fields: [Biochemistry, Pharmacology and Toxicology]
+    status: planned
+    state: "2026-12"
+  - code: M5
+    title: Enzymology
+    slug: enzymology
+    shelf: M
+    level: graduate
+    budget: 400
+    prerequisites: [M2, F8]
+    math3: []
+    physics3: []
+    fields: [Biochemistry, Biophysics]
+    status: planned
+    state: "2026-12"
+  - code: M6
+    title: Protein Folding and Dynamics
+    slug: protein-folding-and-dynamics
+    shelf: M
+    level: graduate
+    budget: 430
+    prerequisites: [M3]
+    math3: []
+    physics3: [T2]
+    fields: [Biophysics, Biochemistry]
+    status: planned
+    state: "2026-12"
+  - code: M7
+    title: Methods of Structure Determination
+    slug: methods-of-structure-determination
+    shelf: M
+    level: graduate
+    budget: 440
+    prerequisites: [M3]
+    math3: [N8]
+    physics3: []
+    fields: [Biophysics, Biochemistry, Bioinformatics]
+    status: planned
+    state: "2026-12"
+  - code: M8
+    title: Bioenergetics
+    slug: bioenergetics
+    shelf: M
+    level: graduate
+    budget: 400
+    prerequisites: [M2, M3]
+    math3: []
+    physics3: []
+    fields: [Biochemistry, Biophysics, Physiology]
+    status: planned
+    state: "2026-12"
+  - code: M9
+    title: Lipids and Glycans
+    slug: lipids-and-glycans
+    shelf: M
+    level: graduate
+    budget: 400
+    prerequisites: [M2, C2]
+    math3: []
+    physics3: []
+    fields: [Biochemistry, Cell Biology]
+    status: planned
+    state: "2026-12"
+  - code: M10
+    title: Structure Prediction and Molecular Simulation
+    slug: structure-prediction-and-molecular-simulation
+    shelf: M
+    level: research
+    budget: 400
+    prerequisites: [M6, F15]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: M11
+    title: Protein Design
+    slug: protein-design
+    shelf: M
+    level: research
+    budget: 380
+    prerequisites: [M10]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: M12
+    title: Molecular Machines
+    slug: molecular-machines
+    shelf: M
+    level: research
+    budget: 380
+    prerequisites: [M6, M7]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: M13
+    title: Disordered Proteins and Condensates
+    slug: disordered-proteins-and-condensates
+    shelf: M
+    level: research
+    budget: 360
+    prerequisites: [M6, C2]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: M14
+    title: Metabolic Regulation and Metabolomics
+    slug: metabolic-regulation-and-metabolomics
+    shelf: M
+    level: research
+    budget: 380
+    prerequisites: [M5, C4]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: M15
+    title: Natural Products and Biosynthesis
+    slug: natural-products-and-biosynthesis
+    shelf: M
+    level: research
+    budget: 360
+    prerequisites: [M4, M5]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: M16
+    title: Metals and Redox Biology
+    slug: metals-and-redox-biology
+    shelf: M
+    level: research
+    budget: 350
+    prerequisites: [M8]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: C1
+    title: Cell Biology
+    slug: cell-biology
+    shelf: C
+    level: undergraduate
+    year: 1
+    budget: 460
+    prerequisites: [S17]
+    math3: []
+    physics3: []
+    fields: [Cell Biology]
+    status: planned
+  - code: C2
+    title: Molecular Biology of the Cell
+    slug: molecular-biology-of-the-cell
+    shelf: C
+    level: undergraduate
+    year: 3
+    budget: 460
+    prerequisites: [G2]
+    math3: []
+    physics3: []
+    fields: [Cell Biology, Molecular Biology]
+    status: planned
+  - code: C3
+    title: Cytoskeleton and Cell Mechanics
+    slug: cytoskeleton-and-cell-mechanics
+    shelf: C
+    level: graduate
+    budget: 400
+    prerequisites: [C2, F8]
+    math3: []
+    physics3: []
+    fields: [Cell Biology, Biophysics]
+    status: planned
+    state: "2026-12"
+  - code: C4
+    title: Cell Signalling
+    slug: cell-signalling
+    shelf: C
+    level: graduate
+    budget: 420
+    prerequisites: [C2, F5]
+    math3: []
+    physics3: []
+    fields: [Cell Biology, Biochemistry]
+    status: planned
+    state: "2026-12"
+  - code: C5
+    title: Cell Cycle, Division and Death
+    slug: cell-cycle-division-and-death
+    shelf: C
+    level: graduate
+    budget: 410
+    prerequisites: [C2]
+    math3: []
+    physics3: []
+    fields: [Cell Biology, Cancer Biology]
+    status: planned
+    state: "2026-12"
+  - code: C6
+    title: Organelles and Membrane Traffic
+    slug: organelles-and-membrane-traffic
+    shelf: C
+    level: graduate
+    budget: 400
+    prerequisites: [C2]
+    math3: []
+    physics3: []
+    fields: [Cell Biology, Biochemistry]
+    status: planned
+    state: "2026-12"
+  - code: C7
+    title: Protein Quality Control and Autophagy
+    slug: protein-quality-control-and-autophagy
+    shelf: C
+    level: research
+    budget: 370
+    prerequisites: [C6]
+    math3: []
+    physics3: []
+    fields: [Cell Biology, Biochemistry, Molecular Biology]
+    status: planned
+    state: "2026-12"
+  - code: C8
+    title: Mitochondria and Organelle Contacts
+    slug: mitochondria-and-organelle-contacts
+    shelf: C
+    level: research
+    budget: 370
+    prerequisites: [C6, M8]
+    math3: []
+    physics3: []
+    fields: [Cell Biology, Biochemistry, Genetics]
+    status: planned
+    state: "2026-12"
+  - code: C9
+    title: Mechanobiology and Cell Migration
+    slug: mechanobiology-and-cell-migration
+    shelf: C
+    level: research
+    budget: 370
+    prerequisites: [C3]
+    math3: []
+    physics3: []
+    fields: [Cell Biology, Biophysics, Bioengineering]
+    status: planned
+    state: "2026-12"
+  - code: C10
+    title: Chromosome Segregation and Genome Stability
+    slug: chromosome-segregation-and-genome-stability
+    shelf: C
+    level: research
+    budget: 370
+    prerequisites: [C5, G9]
+    math3: []
+    physics3: []
+    fields: [Cell Biology, Genetics, Cancer Biology]
+    status: planned
+    state: "2026-12"
+  - code: C11
+    title: Senescence and the Ways Cells Die
+    slug: senescence-and-the-ways-cells-die
+    shelf: C
+    level: research
+    budget: 360
+    prerequisites: [C5]
+    math3: []
+    physics3: []
+    fields: [Cell Biology, Cancer Biology]
+    status: planned
+    state: "2026-12"
+  - code: C12
+    title: Signalling Dynamics and Cell Decisions
+    slug: signalling-dynamics-and-cell-decisions
+    shelf: C
+    level: research
+    budget: 360
+    prerequisites: [C4, T4]
+    math3: []
+    physics3: []
+    fields: [Cell Biology, Systems Biology, Biophysics]
+    status: planned
+    state: "2026-12"
+  - code: C13
+    title: Cell Shape, Polarity and Cilia
+    slug: cell-shape-polarity-and-cilia
+    shelf: C
+    level: research
+    budget: 350
+    prerequisites: [C3, C6]
+    math3: []
+    physics3: []
+    fields: [Cell Biology, Developmental Biology, Biophysics]
+    status: planned
+    state: "2026-12"
+  - code: G1
+    title: Genetics
+    slug: genetics
+    shelf: G
+    level: undergraduate
+    year: 1
+    budget: 460
+    prerequisites: [C1, S18]
+    math3: [S21]
+    physics3: []
+    fields: []
+    status: planned
+  - code: G2
+    title: Molecular Biology
+    slug: molecular-biology
+    shelf: G
+    level: undergraduate
+    year: 2
+    budget: 460
+    prerequisites: [G1, M1]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: G3
+    title: Genomics
+    slug: genomics
+    shelf: G
+    level: undergraduate
+    year: 3
+    budget: 420
+    prerequisites: [G2, F6]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: G4
+    title: Human Genetics
+    slug: human-genetics
+    shelf: G
+    level: undergraduate
+    year: 3
+    budget: 400
+    prerequisites: [G2, F4]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: G5
+    title: Bioinformatics Algorithms
+    slug: bioinformatics-algorithms
+    shelf: G
+    level: undergraduate
+    year: 4
+    budget: 430
+    prerequisites: [G3]
+    math3: [D12]
+    physics3: []
+    fields: []
+    status: planned
+  - code: G6
+    title: Transcription and Gene Regulation
+    slug: transcription-and-gene-regulation
+    shelf: G
+    level: graduate
+    budget: 430
+    prerequisites: [C2]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: G7
+    title: Chromatin and Epigenetics
+    slug: chromatin-and-epigenetics
+    shelf: G
+    level: graduate
+    budget: 420
+    prerequisites: [C2, G3]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: G8
+    title: RNA Biology
+    slug: rna-biology
+    shelf: G
+    level: graduate
+    budget: 400
+    prerequisites: [C2]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: G9
+    title: DNA Replication, Repair and Recombination
+    slug: dna-replication-repair-and-recombination
+    shelf: G
+    level: graduate
+    budget: 400
+    prerequisites: [C2]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: G10
+    title: Quantitative and Statistical Genetics
+    slug: quantitative-and-statistical-genetics
+    shelf: G
+    level: graduate
+    budget: 450
+    prerequisites: [G4, E2, F14]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: G11
+    title: Genome Editing
+    slug: genome-editing
+    shelf: G
+    level: graduate
+    budget: 380
+    prerequisites: [F7, F11, G3]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: G12
+    title: Single-Cell and Spatial Genomics
+    slug: single-cell-and-spatial-genomics
+    shelf: G
+    level: research
+    budget: 390
+    prerequisites: [G7, F15]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: G13
+    title: The Genome in Three Dimensions
+    slug: the-genome-in-three-dimensions
+    shelf: G
+    level: research
+    budget: 360
+    prerequisites: [G6, G7]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: G14
+    title: Genome Language Models
+    slug: genome-language-models
+    shelf: G
+    level: research
+    budget: 380
+    prerequisites: [G5, G6, F15]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: G15
+    title: The Genetics of Complex Traits
+    slug: the-genetics-of-complex-traits
+    shelf: G
+    level: research
+    budget: 390
+    prerequisites: [G10]
+    math3: [P15]
+    physics3: []
+    fields: []
+    status: planned
+  - code: G16
+    title: Rare Variants and Genomic Medicine
+    slug: rare-variants-and-genomic-medicine
+    shelf: G
+    level: research
+    budget: 370
+    prerequisites: [G10]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: G17
+    title: Mobile DNA and Genome Conflict
+    slug: mobile-dna-and-genome-conflict
+    shelf: G
+    level: research
+    budget: 360
+    prerequisites: [G7, E6]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: G18
+    title: Non-Coding RNA and RNA Modification
+    slug: non-coding-rna-and-rna-modification
+    shelf: G
+    level: research
+    budget: 370
+    prerequisites: [G8]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: G19
+    title: Pangenomes and Genome Assembly
+    slug: pangenomes-and-genome-assembly
+    shelf: G
+    level: research
+    budget: 370
+    prerequisites: [G5]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: G20
+    title: Translation and Proteomics
+    slug: translation-and-proteomics
+    shelf: G
+    level: research
+    budget: 380
+    prerequisites: [G8, M7]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: G21
+    title: Frontiers of Genome Engineering
+    slug: frontiers-of-genome-engineering
+    shelf: G
+    level: research
+    budget: 370
+    prerequisites: [G9, G11]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: D1
+    title: Developmental Biology
+    slug: developmental-biology
+    shelf: D
+    level: undergraduate
+    year: 3
+    budget: 450
+    prerequisites: [G2]
+    math3: []
+    physics3: []
+    fields: [Developmental Biology]
+    status: planned
+  - code: D2
+    title: Stem Cells
+    slug: stem-cells
+    shelf: D
+    level: graduate
+    budget: 400
+    prerequisites: [D1, C2]
+    math3: []
+    physics3: []
+    fields: [Developmental Biology, Cell Biology]
+    status: planned
+    state: "2026-12"
+  - code: D3
+    title: Evolution of Development
+    slug: evolution-of-development
+    shelf: D
+    level: graduate
+    budget: 400
+    prerequisites: [D1, E3]
+    math3: []
+    physics3: []
+    fields: [Developmental Biology, Evolutionary Biology]
+    status: planned
+    state: "2026-12"
+  - code: D4
+    title: Reproductive Biology
+    slug: reproductive-biology
+    shelf: D
+    level: graduate
+    budget: 390
+    prerequisites: [D1, A2]
+    math3: []
+    physics3: []
+    fields: [Physiology, Developmental Biology, Zoology]
+    status: planned
+    state: "2026-12"
+  - code: D5
+    title: The Biology of Ageing
+    slug: the-biology-of-ageing
+    shelf: D
+    level: graduate
+    budget: 390
+    prerequisites: [A2, C5]
+    math3: []
+    physics3: []
+    fields: [Physiology, Cell Biology, Genetics]
+    status: planned
+    state: "2026-12"
+  - code: D6
+    title: Morphogenesis and Pattern Formation
+    slug: morphogenesis-and-pattern-formation
+    shelf: D
+    level: research
+    budget: 380
+    prerequisites: [D1, C3]
+    math3: [C23]
+    physics3: []
+    fields: [Developmental Biology, Biophysics, Systems Biology]
+    status: planned
+    state: "2026-12"
+  - code: D7
+    title: Organoids and Embryo Models
+    slug: organoids-and-embryo-models
+    shelf: D
+    level: research
+    budget: 370
+    prerequisites: [D2, F11]
+    math3: []
+    physics3: []
+    fields: [Developmental Biology, Bioengineering, Neuroscience]
+    status: planned
+    state: "2026-12"
+  - code: D8
+    title: Regeneration
+    slug: regeneration
+    shelf: D
+    level: research
+    budget: 360
+    prerequisites: [D2]
+    math3: []
+    physics3: []
+    fields: [Developmental Biology, Cell Biology, Zoology]
+    status: planned
+    state: "2026-12"
+  - code: D9
+    title: Why We Age
+    slug: why-we-age
+    shelf: D
+    level: research
+    budget: 370
+    prerequisites: [D5, E8]
+    math3: []
+    physics3: []
+    fields: [Evolutionary Biology, Genetics, Physiology]
+    status: planned
+    state: "2026-12"
+  - code: D10
+    title: Meiosis, Gametes and Fertility
+    slug: meiosis-gametes-and-fertility
+    shelf: D
+    level: research
+    budget: 360
+    prerequisites: [D4, G9]
+    math3: []
+    physics3: []
+    fields: [Genetics, Cell Biology, Developmental Biology]
+    status: planned
+    state: "2026-12"
+  - code: D11
+    title: Cell Fate and Lineage
+    slug: cell-fate-and-lineage
+    shelf: D
+    level: research
+    budget: 370
+    prerequisites: [D2, G12]
+    math3: []
+    physics3: []
+    fields: [Developmental Biology, Genomics, Systems Biology]
+    status: planned
+    state: "2026-12"
+  - code: B1
+    title: Microbiology
+    slug: microbiology
+    shelf: B
+    level: undergraduate
+    year: 2
+    budget: 450
+    prerequisites: [G1]
+    math3: []
+    physics3: []
+    fields: [Microbiology]
+    status: planned
+  - code: B2
+    title: Virology
+    slug: virology
+    shelf: B
+    level: undergraduate
+    year: 3
+    budget: 400
+    prerequisites: [B1, G2]
+    math3: []
+    physics3: []
+    fields: [Microbiology, Molecular Biology]
+    status: planned
+  - code: B3
+    title: Microbial Physiology and Genetics
+    slug: microbial-physiology-and-genetics
+    shelf: B
+    level: undergraduate
+    year: 3
+    budget: 410
+    prerequisites: [B1, G2, M2]
+    math3: []
+    physics3: []
+    fields: [Microbiology, Genetics, Physiology]
+    status: planned
+  - code: B4
+    title: Protists and Parasites
+    slug: protists-and-parasites
+    shelf: B
+    level: undergraduate
+    year: 3
+    budget: 390
+    prerequisites: [B1, A1]
+    math3: []
+    physics3: []
+    fields: [Microbiology, Zoology, Evolutionary Biology]
+    status: planned
+  - code: B5
+    title: Microbial Ecology and Microbiomes
+    slug: microbial-ecology-and-microbiomes
+    shelf: B
+    level: graduate
+    budget: 420
+    prerequisites: [B3, G3, L1]
+    math3: []
+    physics3: []
+    fields: [Microbiology, Ecology, Genomics]
+    status: planned
+    state: "2026-12"
+  - code: B6
+    title: Bacterial Pathogenesis
+    slug: bacterial-pathogenesis
+    shelf: B
+    level: graduate
+    budget: 400
+    prerequisites: [B3, H1]
+    math3: []
+    physics3: []
+    fields: [Microbiology, Immunology, Pathology]
+    status: planned
+    state: "2026-12"
+  - code: B7
+    title: Antibiotics and Resistance
+    slug: antibiotics-and-resistance
+    shelf: B
+    level: graduate
+    budget: 380
+    prerequisites: [B3]
+    math3: []
+    physics3: []
+    fields: [Microbiology, Pharmacology and Toxicology, Genetics]
+    status: planned
+    state: "2026-12"
+  - code: B8
+    title: Archaea and Life at the Extremes
+    slug: archaea-and-life-at-the-extremes
+    shelf: B
+    level: graduate
+    budget: 370
+    prerequisites: [B3, E3]
+    math3: []
+    physics3: []
+    fields: [Microbiology, Evolutionary Biology, Biochemistry]
+    status: planned
+    state: "2026-12"
+  - code: B9
+    title: Molecular Virology
+    slug: molecular-virology
+    shelf: B
+    level: graduate
+    budget: 400
+    prerequisites: [B2, C2]
+    math3: []
+    physics3: []
+    fields: [Microbiology, Molecular Biology, Biochemistry]
+    status: planned
+    state: "2026-12"
+  - code: B10
+    title: Phages and Bacterial Immunity
+    slug: phages-and-bacterial-immunity
+    shelf: B
+    level: research
+    budget: 370
+    prerequisites: [B2, B3]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: B11
+    title: The Human Microbiome
+    slug: the-human-microbiome
+    shelf: B
+    level: research
+    budget: 380
+    prerequisites: [B5, H1, F14]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: B12
+    title: Virus Evolution and Emergence
+    slug: virus-evolution-and-emergence
+    shelf: B
+    level: research
+    budget: 370
+    prerequisites: [B9, E6]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: B13
+    title: Biofilms and Microbial Societies
+    slug: biofilms-and-microbial-societies
+    shelf: B
+    level: research
+    budget: 360
+    prerequisites: [B5, E8]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: B14
+    title: The Evolution of Drug Resistance
+    slug: the-evolution-of-drug-resistance
+    shelf: B
+    level: research
+    budget: 360
+    prerequisites: [B7, E8]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: B15
+    title: The Uncultured Majority
+    slug: the-uncultured-majority
+    shelf: B
+    level: research
+    budget: 360
+    prerequisites: [B5, B8]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: B16
+    title: Malaria and Other Parasitic Diseases
+    slug: malaria-and-other-parasitic-diseases
+    shelf: B
+    level: research
+    budget: 370
+    prerequisites: [B4, H7]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: P1
+    title: Plant Biology
+    slug: plant-biology
+    shelf: P
+    level: undergraduate
+    year: 2
+    budget: 450
+    prerequisites: [C1]
+    math3: []
+    physics3: []
+    fields: [Plant Biology]
+    status: planned
+  - code: P2
+    title: Plant Physiology
+    slug: plant-physiology
+    shelf: P
+    level: undergraduate
+    year: 3
+    budget: 420
+    prerequisites: [P1, M2]
+    math3: []
+    physics3: []
+    fields: [Plant Biology, Physiology]
+    status: planned
+  - code: P3
+    title: Plant and Algal Diversity
+    slug: plant-and-algal-diversity
+    shelf: P
+    level: undergraduate
+    year: 3
+    budget: 420
+    prerequisites: [P1, E1]
+    math3: []
+    physics3: []
+    fields: [Plant Biology, Evolutionary Biology, Ecology]
+    status: planned
+  - code: P4
+    title: Fungi
+    slug: fungi
+    shelf: P
+    level: undergraduate
+    year: 3
+    budget: 390
+    prerequisites: [B1]
+    math3: []
+    physics3: []
+    fields: [Microbiology, Ecology]
+    status: planned
+  - code: P5
+    title: Plant Development and Genetics
+    slug: plant-development-and-genetics
+    shelf: P
+    level: graduate
+    budget: 410
+    prerequisites: [P2, D1]
+    math3: []
+    physics3: []
+    fields: [Plant Biology, Developmental Biology, Genetics]
+    status: planned
+    state: "2026-12"
+  - code: P6
+    title: Plant Immunity and Symbiosis
+    slug: plant-immunity-and-symbiosis
+    shelf: P
+    level: graduate
+    budget: 400
+    prerequisites: [P2, B3]
+    math3: []
+    physics3: []
+    fields: [Plant Biology, Microbiology, Immunology]
+    status: planned
+    state: "2026-12"
+  - code: P7
+    title: Crop Science and Breeding
+    slug: crop-science-and-breeding
+    shelf: P
+    level: graduate
+    budget: 420
+    prerequisites: [P2, G10]
+    math3: []
+    physics3: []
+    fields: [Plant Biology, Genetics, Ecology]
+    status: planned
+    state: "2026-12"
+  - code: P8
+    title: Photosynthesis
+    slug: photosynthesis
+    shelf: P
+    level: research
+    budget: 390
+    prerequisites: [P2, M8]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: P9
+    title: Plant Signalling
+    slug: plant-signalling
+    shelf: P
+    level: research
+    budget: 370
+    prerequisites: [P5, C4]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: P10
+    title: Plants in a Changing Climate
+    slug: plants-in-a-changing-climate
+    shelf: P
+    level: research
+    budget: 370
+    prerequisites: [P2, L6]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: P11
+    title: Crop Engineering
+    slug: crop-engineering
+    shelf: P
+    level: research
+    budget: 370
+    prerequisites: [P7, G11]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: P12
+    title: Nitrogen Fixation
+    slug: nitrogen-fixation
+    shelf: P
+    level: research
+    budget: 360
+    prerequisites: [P6]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: P13
+    title: Fungal Networks and Fungal Disease
+    slug: fungal-networks-and-fungal-disease
+    shelf: P
+    level: research
+    budget: 370
+    prerequisites: [P4, P6]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: P14
+    title: The Evolution of Plants
+    slug: the-evolution-of-plants
+    shelf: P
+    level: research
+    budget: 360
+    prerequisites: [P3, P5, E3]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: A1
+    title: Animal Diversity
+    slug: animal-diversity
+    shelf: A
+    level: undergraduate
+    year: 1
+    budget: 460
+    prerequisites: [S23]
+    math3: []
+    physics3: []
+    fields: [Zoology, Evolutionary Biology]
+    status: planned
+  - code: A2
+    title: Human Anatomy and Physiology
+    slug: human-anatomy-and-physiology
+    shelf: A
+    level: undergraduate
+    year: 2
+    budget: 540
+    prerequisites: [C1, S21]
+    math3: []
+    physics3: []
+    fields: [Physiology]
+    status: planned
+  - code: A3
+    title: Animal Physiology
+    slug: animal-physiology
+    shelf: A
+    level: undergraduate
+    year: 3
+    budget: 450
+    prerequisites: [A1, A2, M2]
+    math3: []
+    physics3: []
+    fields: [Physiology, Zoology]
+    status: planned
+  - code: A4
+    title: Vertebrates
+    slug: vertebrates
+    shelf: A
+    level: undergraduate
+    year: 3
+    budget: 440
+    prerequisites: [A1, E1]
+    math3: []
+    physics3: []
+    fields: [Zoology, Evolutionary Biology]
+    status: planned
+  - code: A5
+    title: Insects and Other Invertebrates
+    slug: insects-and-other-invertebrates
+    shelf: A
+    level: undergraduate
+    year: 3
+    budget: 430
+    prerequisites: [A1, E1]
+    math3: []
+    physics3: []
+    fields: [Zoology, Evolutionary Biology]
+    status: planned
+  - code: A6
+    title: Tissues and Comparative Anatomy
+    slug: tissues-and-comparative-anatomy
+    shelf: A
+    level: undergraduate
+    year: 4
+    budget: 420
+    prerequisites: [A2, A4]
+    math3: []
+    physics3: []
+    fields: [Physiology, Cell Biology, Zoology]
+    status: planned
+  - code: A7
+    title: Endocrinology
+    slug: endocrinology
+    shelf: A
+    level: graduate
+    budget: 420
+    prerequisites: [A2, C4]
+    math3: []
+    physics3: []
+    fields: [Physiology, Molecular Biology]
+    status: planned
+    state: "2026-12"
+  - code: A8
+    title: Heart, Lungs and Kidneys
+    slug: heart-lungs-and-kidneys
+    shelf: A
+    level: graduate
+    budget: 450
+    prerequisites: [A3]
+    math3: []
+    physics3: []
+    fields: [Physiology, Biophysics]
+    status: planned
+    state: "2026-12"
+  - code: A9
+    title: Biomechanics
+    slug: biomechanics
+    shelf: A
+    level: graduate
+    budget: 400
+    prerequisites: [A3]
+    math3: []
+    physics3: [M1]
+    fields: [Zoology, Physiology, Biophysics]
+    status: planned
+    state: "2026-12"
+  - code: A10
+    title: Environmental and Exercise Physiology
+    slug: environmental-and-exercise-physiology
+    shelf: A
+    level: graduate
+    budget: 390
+    prerequisites: [A3]
+    math3: []
+    physics3: []
+    fields: [Physiology]
+    status: planned
+    state: "2026-12"
+  - code: A11
+    title: Entomology
+    slug: entomology
+    shelf: A
+    level: graduate
+    budget: 400
+    prerequisites: [A5, A3, E3]
+    math3: []
+    physics3: []
+    fields: [Zoology, Physiology, Ecology]
+    status: planned
+    state: "2026-12"
+  - code: A12
+    title: Metabolic Physiology, Obesity and Diabetes
+    slug: metabolic-physiology-obesity-and-diabetes
+    shelf: A
+    level: research
+    budget: 380
+    prerequisites: [A7]
+    math3: []
+    physics3: []
+    fields: [Physiology, Clinical Trials, Molecular Biology]
+    status: planned
+    state: "2026-12"
+  - code: A13
+    title: Circadian Clocks
+    slug: circadian-clocks
+    shelf: A
+    level: research
+    budget: 360
+    prerequisites: [C4, A3]
+    math3: []
+    physics3: []
+    fields: [Physiology, Molecular Biology, Systems Biology]
+    status: planned
+    state: "2026-12"
+  - code: A14
+    title: Muscle, Locomotion and Flight
+    slug: muscle-locomotion-and-flight
+    shelf: A
+    level: research
+    budget: 360
+    prerequisites: [A9, C3]
+    math3: []
+    physics3: []
+    fields: [Biophysics, Physiology, Zoology]
+    status: planned
+    state: "2026-12"
+  - code: A15
+    title: Animals at the Limits
+    slug: animals-at-the-limits
+    shelf: A
+    level: research
+    budget: 360
+    prerequisites: [A10, E6]
+    math3: []
+    physics3: []
+    fields: [Physiology, Zoology, Evolutionary Biology]
+    status: planned
+    state: "2026-12"
+  - code: A16
+    title: Insect Societies, Vectors and Decline
+    slug: insect-societies-vectors-and-decline
+    shelf: A
+    level: research
+    budget: 370
+    prerequisites: [A11, N9]
+    math3: []
+    physics3: []
+    fields: [Zoology, Ecology, Epidemiology]
+    status: planned
+    state: "2026-12"
+  - code: A17
+    title: Heart and Vessels in Health and Disease
+    slug: heart-and-vessels-in-health-and-disease
+    shelf: A
+    level: research
+    budget: 370
+    prerequisites: [A8, H6]
+    math3: []
+    physics3: []
+    fields: [Physiology, Pathology, Clinical Trials]
+    status: planned
+    state: "2026-12"
+  - code: A18
+    title: Animal Systematics and Species Discovery
+    slug: animal-systematics-and-species-discovery
+    shelf: A
+    level: research
+    budget: 360
+    prerequisites: [A4, A11]
+    math3: []
+    physics3: []
+    fields: [Zoology, Evolutionary Biology, Genomics]
+    status: planned
+    state: "2026-12"
+  - code: N1
+    title: Neuroscience
+    slug: neuroscience
+    shelf: N
+    level: undergraduate
+    year: 3
+    budget: 470
+    prerequisites: [A2, G2]
+    math3: []
+    physics3: []
+    fields: [Neuroscience, Physiology]
+    status: planned
+  - code: N2
+    title: Animal Behaviour
+    slug: animal-behaviour
+    shelf: N
+    level: undergraduate
+    year: 3
+    budget: 410
+    prerequisites: [A1, E1, F4]
+    math3: []
+    physics3: []
+    fields: [Animal Behavior and Cognition, Zoology]
+    status: planned
+  - code: N3
+    title: Sensory Biology
+    slug: sensory-biology
+    shelf: N
+    level: undergraduate
+    year: 4
+    budget: 410
+    prerequisites: [N1]
+    math3: []
+    physics3: []
+    fields: [Neuroscience, Physiology]
+    status: planned
+  - code: N4
+    title: Cellular and Molecular Neuroscience
+    slug: cellular-and-molecular-neuroscience
+    shelf: N
+    level: graduate
+    budget: 440
+    prerequisites: [N1, C2]
+    math3: []
+    physics3: []
+    fields: [Neuroscience, Molecular Biology, Biophysics]
+    status: planned
+    state: "2026-12"
+  - code: N5
+    title: Neural Circuits and Systems
+    slug: neural-circuits-and-systems
+    shelf: N
+    level: graduate
+    budget: 440
+    prerequisites: [N3]
+    math3: []
+    physics3: []
+    fields: [Neuroscience]
+    status: planned
+    state: "2026-12"
+  - code: N6
+    title: Cognitive Neuroscience
+    slug: cognitive-neuroscience
+    shelf: N
+    level: graduate
+    budget: 430
+    prerequisites: [N3, F14]
+    math3: []
+    physics3: []
+    fields: [Neuroscience]
+    status: planned
+    state: "2026-12"
+  - code: N7
+    title: Computational Neuroscience
+    slug: computational-neuroscience
+    shelf: N
+    level: graduate
+    budget: 440
+    prerequisites: [N1, F5, F6]
+    math3: [N4]
+    physics3: [E1]
+    fields: [Neuroscience, Biophysics]
+    status: planned
+    state: "2026-12"
+  - code: N8
+    title: Neural Development
+    slug: neural-development
+    shelf: N
+    level: graduate
+    budget: 390
+    prerequisites: [N4, D1]
+    math3: []
+    physics3: []
+    fields: [Neuroscience, Developmental Biology]
+    status: planned
+    state: "2026-12"
+  - code: N9
+    title: Behavioural Ecology
+    slug: behavioural-ecology
+    shelf: N
+    level: graduate
+    budget: 400
+    prerequisites: [N2, E2, L1]
+    math3: []
+    physics3: []
+    fields: [Animal Behavior and Cognition, Evolutionary Biology, Ecology]
+    status: planned
+    state: "2026-12"
+  - code: N10
+    title: Connectomics
+    slug: connectomics
+    shelf: N
+    level: research
+    budget: 370
+    prerequisites: [N5, N7]
+    math3: []
+    physics3: []
+    fields: [Neuroscience]
+    status: planned
+    state: "2026-12"
+  - code: N11
+    title: Learning and Memory
+    slug: learning-and-memory
+    shelf: N
+    level: research
+    budget: 380
+    prerequisites: [N4, N7]
+    math3: []
+    physics3: []
+    fields: [Neuroscience]
+    status: planned
+    state: "2026-12"
+  - code: N12
+    title: Sleep
+    slug: sleep
+    shelf: N
+    level: research
+    budget: 350
+    prerequisites: [N5, A13]
+    math3: []
+    physics3: []
+    fields: [Neuroscience, Physiology]
+    status: planned
+    state: "2026-12"
+  - code: N13
+    title: Movement and Decisions
+    slug: movement-and-decisions
+    shelf: N
+    level: research
+    budget: 370
+    prerequisites: [N5, N7]
+    math3: []
+    physics3: []
+    fields: [Neuroscience, Animal Behavior and Cognition]
+    status: planned
+    state: "2026-12"
+  - code: N14
+    title: Neurodegeneration
+    slug: neurodegeneration
+    shelf: N
+    level: research
+    budget: 380
+    prerequisites: [N4, C7]
+    math3: []
+    physics3: []
+    fields: [Neuroscience, Pathology]
+    status: planned
+    state: "2026-12"
+  - code: N15
+    title: The Biology of Mental Illness
+    slug: the-biology-of-mental-illness
+    shelf: N
+    level: research
+    budget: 380
+    prerequisites: [N4, N6, G15]
+    math3: []
+    physics3: []
+    fields: [Neuroscience, Genetics]
+    status: planned
+    state: "2026-12"
+  - code: N16
+    title: Pain, Touch and the Inner Senses
+    slug: pain-touch-and-the-inner-senses
+    shelf: N
+    level: research
+    budget: 360
+    prerequisites: [N4, N5]
+    math3: []
+    physics3: []
+    fields: [Neuroscience, Physiology]
+    status: planned
+    state: "2026-12"
+  - code: N17
+    title: Consciousness
+    slug: consciousness
+    shelf: N
+    level: research
+    budget: 360
+    prerequisites: [N5, N6]
+    math3: []
+    physics3: []
+    fields: [Neuroscience]
+    status: planned
+    state: "2026-12"
+  - code: N18
+    title: Neurotechnology
+    slug: neurotechnology
+    shelf: N
+    level: research
+    budget: 360
+    prerequisites: [N5, N7]
+    math3: []
+    physics3: []
+    fields: [Neuroscience, Bioengineering]
+    status: planned
+    state: "2026-12"
+  - code: N19
+    title: Animal Minds and Communication
+    slug: animal-minds-and-communication
+    shelf: N
+    level: research
+    budget: 370
+    prerequisites: [N9, N5]
+    math3: []
+    physics3: []
+    fields: [Animal Behavior and Cognition]
+    status: planned
+    state: "2026-12"
+  - code: N20
+    title: Collective Behaviour
+    slug: collective-behaviour
+    shelf: N
+    level: research
+    budget: 360
+    prerequisites: [N9, N7]
+    math3: []
+    physics3: []
+    fields: [Animal Behavior and Cognition, Systems Biology]
+    status: planned
+    state: "2026-12"
+  - code: H1
+    title: Immunology
+    slug: immunology
+    shelf: H
+    level: undergraduate
+    year: 3
+    budget: 450
+    prerequisites: [A2, G2]
+    math3: []
+    physics3: []
+    fields: [Immunology]
+    status: planned
+  - code: H2
+    title: Pharmacology
+    slug: pharmacology
+    shelf: H
+    level: undergraduate
+    year: 4
+    budget: 420
+    prerequisites: [A2, C2]
+    math3: []
+    physics3: []
+    fields: [Pharmacology and Toxicology]
+    status: planned
+  - code: H3
+    title: The Mechanisms of Disease
+    slug: the-mechanisms-of-disease
+    shelf: H
+    level: undergraduate
+    year: 4
+    budget: 450
+    prerequisites: [H1, C2]
+    math3: []
+    physics3: []
+    fields: [Pathology]
+    status: planned
+  - code: H4
+    title: Epidemiology and Public Health
+    slug: epidemiology-and-public-health
+    shelf: H
+    level: undergraduate
+    year: 3
+    budget: 400
+    prerequisites: [F4, B1]
+    math3: []
+    physics3: []
+    fields: [Epidemiology]
+    status: planned
+  - code: H5
+    title: Nutrition
+    slug: nutrition
+    shelf: H
+    level: undergraduate
+    year: 3
+    budget: 360
+    prerequisites: [A2, M2]
+    math3: []
+    physics3: []
+    fields: [Physiology, Biochemistry]
+    status: planned
+  - code: H6
+    title: Molecular Pathology
+    slug: molecular-pathology
+    shelf: H
+    level: graduate
+    budget: 420
+    prerequisites: [H3, G4]
+    math3: []
+    physics3: []
+    fields: [Pathology, Genetics]
+    status: planned
+    state: "2026-12"
+  - code: H7
+    title: Molecular Immunology
+    slug: molecular-immunology
+    shelf: H
+    level: graduate
+    budget: 440
+    prerequisites: [H1, C4]
+    math3: []
+    physics3: []
+    fields: [Immunology, Molecular Biology]
+    status: planned
+    state: "2026-12"
+  - code: H8
+    title: Cancer Biology
+    slug: cancer-biology
+    shelf: H
+    level: graduate
+    budget: 450
+    prerequisites: [H3, C5]
+    math3: []
+    physics3: []
+    fields: [Cancer Biology]
+    status: planned
+    state: "2026-12"
+  - code: H9
+    title: Infectious Disease Dynamics
+    slug: infectious-disease-dynamics
+    shelf: H
+    level: graduate
+    budget: 420
+    prerequisites: [H4, F5]
+    math3: [N4]
+    physics3: []
+    fields: []
+    status: planned
+  - code: H10
+    title: Drug Discovery
+    slug: drug-discovery
+    shelf: H
+    level: graduate
+    budget: 420
+    prerequisites: [H2, M4]
+    math3: []
+    physics3: []
+    fields: [Pharmacology and Toxicology, Biochemistry]
+    status: planned
+    state: "2026-12"
+  - code: H11
+    title: Toxicology
+    slug: toxicology
+    shelf: H
+    level: graduate
+    budget: 370
+    prerequisites: [H2, H4]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: H12
+    title: Clinical Trials and Evidence
+    slug: clinical-trials-and-evidence
+    shelf: H
+    level: graduate
+    budget: 380
+    prerequisites: [H2, H4, F14]
+    math3: []
+    physics3: []
+    fields: [Clinical Trials, Epidemiology]
+    status: planned
+    state: "2026-12"
+  - code: H13
+    title: Cancer Genomics and Evolution
+    slug: cancer-genomics-and-evolution
+    shelf: H
+    level: research
+    budget: 380
+    prerequisites: [H8, E6]
+    math3: []
+    physics3: []
+    fields: [Cancer Biology, Genomics, Evolutionary Biology]
+    status: planned
+    state: "2026-12"
+  - code: H14
+    title: Cancer Immunotherapy
+    slug: cancer-immunotherapy
+    shelf: H
+    level: research
+    budget: 380
+    prerequisites: [H7, H8]
+    math3: []
+    physics3: []
+    fields: [Cancer Biology, Immunology]
+    status: planned
+    state: "2026-12"
+  - code: H15
+    title: Autoimmunity, Allergy and Inflammation
+    slug: autoimmunity-allergy-and-inflammation
+    shelf: H
+    level: research
+    budget: 370
+    prerequisites: [H7, H6]
+    math3: []
+    physics3: []
+    fields: [Immunology, Pathology]
+    status: planned
+    state: "2026-12"
+  - code: H16
+    title: Vaccines
+    slug: vaccines
+    shelf: H
+    level: research
+    budget: 380
+    prerequisites: [H7, B9]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: H17
+    title: HIV, Tuberculosis and Viral Hepatitis
+    slug: hiv-tuberculosis-and-viral-hepatitis
+    shelf: H
+    level: research
+    budget: 370
+    prerequisites: [H7, B6, B9]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: H18
+    title: Emerging Infections and Pandemics
+    slug: emerging-infections-and-pandemics
+    shelf: H
+    level: research
+    budget: 380
+    prerequisites: [H9, B12]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: H19
+    title: Gene and Cell Therapy
+    slug: gene-and-cell-therapy
+    shelf: H
+    level: research
+    budget: 370
+    prerequisites: [H7, G11]
+    math3: []
+    physics3: []
+    fields: [Clinical Trials, Bioengineering, Genetics]
+    status: planned
+    state: "2026-12"
+  - code: H20
+    title: New Kinds of Medicine
+    slug: new-kinds-of-medicine
+    shelf: H
+    level: research
+    budget: 360
+    prerequisites: [H10]
+    math3: []
+    physics3: []
+    fields: [Pharmacology and Toxicology, Molecular Biology]
+    status: planned
+    state: "2026-12"
+  - code: H21
+    title: Precision Medicine and Evidence
+    slug: precision-medicine-and-evidence
+    shelf: H
+    level: research
+    budget: 360
+    prerequisites: [H12, G16]
+    math3: []
+    physics3: []
+    fields: [Clinical Trials, Genomics, Epidemiology]
+    status: planned
+    state: "2026-12"
+  - code: H22
+    title: Digital Pathology and Disease Atlases
+    slug: digital-pathology-and-disease-atlases
+    shelf: H
+    level: research
+    budget: 350
+    prerequisites: [H6, G12]
+    math3: []
+    physics3: []
+    fields: [Pathology, Bioinformatics]
+    status: planned
+    state: "2026-12"
+  - code: E1
+    title: Evolution
+    slug: evolution
+    shelf: E
+    level: undergraduate
+    year: 1
+    budget: 460
+    prerequisites: [G1, S23]
+    math3: []
+    physics3: []
+    fields: [Evolutionary Biology, Genetics, Paleontology]
+    status: planned
+  - code: E2
+    title: Population Genetics
+    slug: population-genetics
+    shelf: E
+    level: undergraduate
+    year: 3
+    budget: 430
+    prerequisites: [E1, F5]
+    math3: [P1]
+    physics3: []
+    fields: [Evolutionary Biology, Genetics, Genomics]
+    status: planned
+  - code: E3
+    title: Phylogenetics
+    slug: phylogenetics
+    shelf: E
+    level: undergraduate
+    year: 3
+    budget: 410
+    prerequisites: [E1, F6]
+    math3: [P1]
+    physics3: []
+    fields: [Evolutionary Biology, Bioinformatics, Zoology]
+    status: planned
+  - code: E4
+    title: The History of Life
+    slug: the-history-of-life
+    shelf: E
+    level: undergraduate
+    year: 2
+    budget: 440
+    prerequisites: [E1, A1]
+    math3: []
+    physics3: []
+    fields: [Paleontology, Evolutionary Biology, Zoology]
+    status: planned
+  - code: E5
+    title: Human Evolution
+    slug: human-evolution
+    shelf: E
+    level: undergraduate
+    year: 3
+    budget: 400
+    prerequisites: [E4]
+    math3: []
+    physics3: []
+    fields: [Evolutionary Biology, Paleontology, Genetics]
+    status: planned
+  - code: E6
+    title: Molecular Evolution
+    slug: molecular-evolution
+    shelf: E
+    level: graduate
+    budget: 420
+    prerequisites: [E2, E3, G3]
+    math3: [P4]
+    physics3: []
+    fields: [Evolutionary Biology, Genomics, Molecular Biology]
+    status: planned
+    state: "2026-12"
+  - code: E7
+    title: Speciation
+    slug: speciation
+    shelf: E
+    level: graduate
+    budget: 390
+    prerequisites: [E2, E3]
+    math3: []
+    physics3: []
+    fields: [Evolutionary Biology, Genetics, Ecology]
+    status: planned
+    state: "2026-12"
+  - code: E8
+    title: Evolutionary Theory
+    slug: evolutionary-theory
+    shelf: E
+    level: graduate
+    budget: 430
+    prerequisites: [E2]
+    math3: [P4]
+    physics3: []
+    fields: [Evolutionary Biology, Genetics, Ecology]
+    status: planned
+    state: "2026-12"
+  - code: E9
+    title: Palaeobiology and Macroevolution
+    slug: palaeobiology-and-macroevolution
+    shelf: E
+    level: graduate
+    budget: 430
+    prerequisites: [E3, E4, F14]
+    math3: []
+    physics3: []
+    fields: [Paleontology, Evolutionary Biology, Ecology]
+    status: planned
+    state: "2026-12"
+  - code: E10
+    title: The Origin of Life
+    slug: the-origin-of-life
+    shelf: E
+    level: research
+    budget: 380
+    prerequisites: [M8, B8]
+    math3: []
+    physics3: []
+    fields: [Evolutionary Biology, Biochemistry, Biophysics]
+    status: planned
+    state: "2026-12"
+  - code: E11
+    title: The Origin of Eukaryotes
+    slug: the-origin-of-eukaryotes
+    shelf: E
+    level: research
+    budget: 360
+    prerequisites: [B8, C6, E6]
+    math3: []
+    physics3: []
+    fields: [Evolutionary Biology, Cell Biology, Microbiology]
+    status: planned
+    state: "2026-12"
+  - code: E12
+    title: Experimental Evolution
+    slug: experimental-evolution
+    shelf: E
+    level: research
+    budget: 360
+    prerequisites: [B3, E6, E8]
+    math3: []
+    physics3: []
+    fields: [Evolutionary Biology, Microbiology, Genomics]
+    status: planned
+    state: "2026-12"
+  - code: E13
+    title: Ancient DNA
+    slug: ancient-dna
+    shelf: E
+    level: research
+    budget: 360
+    prerequisites: [E5, E6]
+    math3: []
+    physics3: []
+    fields: [Genomics, Evolutionary Biology, Paleontology]
+    status: planned
+    state: "2026-12"
+  - code: E14
+    title: Human Origins
+    slug: human-origins
+    shelf: E
+    level: research
+    budget: 370
+    prerequisites: [E5, E7, E9]
+    math3: []
+    physics3: []
+    fields: [Evolutionary Biology, Paleontology, Genomics]
+    status: planned
+    state: "2026-12"
+  - code: E15
+    title: The Tree of Life
+    slug: the-tree-of-life
+    shelf: E
+    level: research
+    budget: 380
+    prerequisites: [E6, B8]
+    math3: []
+    physics3: []
+    fields: [Evolutionary Biology, Bioinformatics, Microbiology]
+    status: planned
+    state: "2026-12"
+  - code: E16
+    title: The Genomics of Adaptation
+    slug: the-genomics-of-adaptation
+    shelf: E
+    level: research
+    budget: 370
+    prerequisites: [E6, G10]
+    math3: []
+    physics3: []
+    fields: [Genomics, Evolutionary Biology, Genetics]
+    status: planned
+    state: "2026-12"
+  - code: E17
+    title: The Origin of Animals
+    slug: the-origin-of-animals
+    shelf: E
+    level: research
+    budget: 360
+    prerequisites: [E9, D3]
+    math3: []
+    physics3: []
+    fields: [Evolutionary Biology, Developmental Biology, Paleontology]
+    status: planned
+    state: "2026-12"
+  - code: E18
+    title: Mass Extinctions
+    slug: mass-extinctions
+    shelf: E
+    level: research
+    budget: 360
+    prerequisites: [E9, L6]
+    math3: []
+    physics3: []
+    fields: [Paleontology, Ecology, Evolutionary Biology]
+    status: planned
+    state: "2026-12"
+  - code: E19
+    title: Major Transitions and Multicellularity
+    slug: major-transitions-and-multicellularity
+    shelf: E
+    level: research
+    budget: 360
+    prerequisites: [E8, N9]
+    math3: []
+    physics3: []
+    fields: [Evolutionary Biology, Cell Biology, Animal Behavior and Cognition]
+    status: planned
+    state: "2026-12"
+  - code: E20
+    title: Hybrids and the Genomics of Speciation
+    slug: hybrids-and-the-genomics-of-speciation
+    shelf: E
+    level: research
+    budget: 360
+    prerequisites: [E6, E7]
+    math3: []
+    physics3: []
+    fields: [Genomics, Evolutionary Biology, Genetics]
+    status: planned
+    state: "2026-12"
+  - code: E21
+    title: Dinosaurs and the Origin of Birds
+    slug: dinosaurs-and-the-origin-of-birds
+    shelf: E
+    level: research
+    budget: 360
+    prerequisites: [E9, A9]
+    math3: []
+    physics3: []
+    fields: [Paleontology, Zoology, Evolutionary Biology]
+    status: planned
+    state: "2026-12"
+  - code: L1
+    title: Ecology
+    slug: ecology
+    shelf: L
+    level: undergraduate
+    year: 2
+    budget: 450
+    prerequisites: [E1, F4]
+    math3: []
+    physics3: []
+    fields: [Ecology, Evolutionary Biology]
+    status: planned
+  - code: L2
+    title: Populations and Communities
+    slug: populations-and-communities
+    shelf: L
+    level: undergraduate
+    year: 3
+    budget: 430
+    prerequisites: [L1, F5]
+    math3: []
+    physics3: []
+    fields: [Ecology, Zoology, Plant Biology]
+    status: planned
+  - code: L3
+    title: Conservation Biology
+    slug: conservation-biology
+    shelf: L
+    level: undergraduate
+    year: 3
+    budget: 400
+    prerequisites: [L1]
+    math3: []
+    physics3: []
+    fields: [Ecology, Zoology, Genetics]
+    status: planned
+  - code: L4
+    title: Marine and Freshwater Biology
+    slug: marine-and-freshwater-biology
+    shelf: L
+    level: undergraduate
+    year: 3
+    budget: 430
+    prerequisites: [L1, A1]
+    math3: []
+    physics3: []
+    fields: [Ecology, Zoology, Microbiology]
+    status: planned
+  - code: L5
+    title: Field Biology
+    slug: field-biology
+    shelf: L
+    level: undergraduate
+    year: 1
+    budget: 340
+    prerequisites: [A1]
+    math3: []
+    physics3: []
+    fields: [Ecology, Zoology, Plant Biology]
+    status: planned
+  - code: L6
+    title: Ecosystems and Biogeochemistry
+    slug: ecosystems-and-biogeochemistry
+    shelf: L
+    level: graduate
+    budget: 430
+    prerequisites: [L2, F2, P1]
+    math3: []
+    physics3: []
+    fields: [Ecology, Microbiology, Plant Biology]
+    status: planned
+    state: "2026-12"
+  - code: L7
+    title: Theoretical Ecology
+    slug: theoretical-ecology
+    shelf: L
+    level: graduate
+    budget: 430
+    prerequisites: [L2]
+    math3: [N10]
+    physics3: []
+    fields: [Ecology, Systems Biology]
+    status: planned
+    state: "2026-12"
+  - code: L8
+    title: Biogeography and Macroecology
+    slug: biogeography-and-macroecology
+    shelf: L
+    level: graduate
+    budget: 400
+    prerequisites: [L2, E3]
+    math3: []
+    physics3: []
+    fields: [Ecology, Evolutionary Biology, Zoology]
+    status: planned
+    state: "2026-12"
+  - code: L9
+    title: Quantitative Field Ecology
+    slug: quantitative-field-ecology
+    shelf: L
+    level: graduate
+    budget: 410
+    prerequisites: [L2, L5, F14]
+    math3: []
+    physics3: []
+    fields: [Ecology, Bioinformatics, Zoology]
+    status: planned
+    state: "2026-12"
+  - code: L10
+    title: Disease Ecology
+    slug: disease-ecology
+    shelf: L
+    level: graduate
+    budget: 380
+    prerequisites: [L2, H9]
+    math3: []
+    physics3: []
+    fields: [Ecology, Epidemiology, Microbiology]
+    status: planned
+    state: "2026-12"
+  - code: L11
+    title: Soils, Forests and Farms
+    slug: soils-forests-and-farms
+    shelf: L
+    level: graduate
+    budget: 400
+    prerequisites: [L6]
+    math3: []
+    physics3: []
+    fields: [Ecology, Plant Biology, Microbiology]
+    status: planned
+    state: "2026-12"
+  - code: L12
+    title: Global Change Biology
+    slug: global-change-biology
+    shelf: L
+    level: research
+    budget: 390
+    prerequisites: [L6, L9]
+    math3: []
+    physics3: [B6]
+    fields: [Ecology, Evolutionary Biology, Plant Biology]
+    status: planned
+    state: "2026-12"
+  - code: L13
+    title: The Biodiversity Crisis
+    slug: the-biodiversity-crisis
+    shelf: L
+    level: research
+    budget: 380
+    prerequisites: [L3, L8, L9]
+    math3: []
+    physics3: []
+    fields: [Ecology, Zoology, Scientific Communication and Education]
+    status: planned
+    state: "2026-12"
+  - code: L14
+    title: The Ocean Biosphere
+    slug: the-ocean-biosphere
+    shelf: L
+    level: research
+    budget: 380
+    prerequisites: [L4, L6, B5]
+    math3: []
+    physics3: [B6]
+    fields: [Ecology, Microbiology, Zoology]
+    status: planned
+    state: "2026-12"
+  - code: L15
+    title: Stability, Food Webs and Tipping Points
+    slug: stability-food-webs-and-tipping-points
+    shelf: L
+    level: research
+    budget: 370
+    prerequisites: [L7]
+    math3: []
+    physics3: []
+    fields: [Ecology, Systems Biology]
+    status: planned
+    state: "2026-12"
+  - code: L16
+    title: Movement Ecology
+    slug: movement-ecology
+    shelf: L
+    level: research
+    budget: 350
+    prerequisites: [L9, N9]
+    math3: []
+    physics3: []
+    fields: [Ecology, Animal Behavior and Cognition, Zoology]
+    status: planned
+    state: "2026-12"
+  - code: L17
+    title: Rainforests and Coral Reefs
+    slug: rainforests-and-coral-reefs
+    shelf: L
+    level: research
+    budget: 380
+    prerequisites: [L4, L6, L8]
+    math3: []
+    physics3: []
+    fields: [Ecology, Plant Biology, Zoology]
+    status: planned
+    state: "2026-12"
+  - code: L18
+    title: Metabolic Theory and Scaling
+    slug: metabolic-theory-and-scaling
+    shelf: L
+    level: research
+    budget: 350
+    prerequisites: [L7, A3]
+    math3: []
+    physics3: []
+    fields: [Ecology, Physiology, Biophysics]
+    status: planned
+    state: "2026-12"
+  - code: L19
+    title: Restoration, Rewilding and De-Extinction
+    slug: restoration-rewilding-and-de-extinction
+    shelf: L
+    level: research
+    budget: 360
+    prerequisites: [L3, L9]
+    math3: []
+    physics3: []
+    fields: [Ecology, Genetics, Scientific Communication and Education]
+    status: planned
+    state: "2026-12"
+  - code: L20
+    title: Coevolution and Species Interactions
+    slug: coevolution-and-species-interactions
+    shelf: L
+    level: research
+    budget: 370
+    prerequisites: [E8, L7]
+    math3: []
+    physics3: []
+    fields: [Evolutionary Biology, Ecology, Genetics]
+    status: planned
+    state: "2026-12"
+  - code: T1
+    title: Systems Biology
+    slug: systems-biology
+    shelf: T
+    level: undergraduate
+    year: 4
+    budget: 430
+    prerequisites: [G2, F5]
+    math3: [N4]
+    physics3: []
+    fields: []
+    status: planned
+  - code: T2
+    title: Synthetic Biology
+    slug: synthetic-biology
+    shelf: T
+    level: undergraduate
+    year: 3
+    budget: 410
+    prerequisites: [G2, F7, F11]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: T3
+    title: Bioengineering
+    slug: bioengineering
+    shelf: T
+    level: graduate
+    budget: 420
+    prerequisites: [T1, T2]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: T4
+    title: Gene Circuits and Networks
+    slug: gene-circuits-and-networks
+    shelf: T
+    level: graduate
+    budget: 420
+    prerequisites: [T1, G6]
+    math3: [N10]
+    physics3: []
+    fields: []
+    status: planned
+  - code: T5
+    title: Stochastic Living Systems
+    slug: stochastic-living-systems
+    shelf: T
+    level: graduate
+    budget: 420
+    prerequisites: [T1, F8]
+    math3: [P4]
+    physics3: []
+    fields: []
+    status: planned
+  - code: T6
+    title: Metabolic Modelling
+    slug: metabolic-modelling
+    shelf: T
+    level: research
+    budget: 360
+    prerequisites: [T1, M5]
+    math3: [C4]
+    physics3: []
+    fields: []
+    status: planned
+  - code: T7
+    title: Information and Noise in Cells
+    slug: information-and-noise-in-cells
+    shelf: T
+    level: research
+    budget: 360
+    prerequisites: [T4, T5]
+    math3: [P5]
+    physics3: []
+    fields: []
+    status: planned
+  - code: T8
+    title: Minimal Cells and Synthetic Genomes
+    slug: minimal-cells-and-synthetic-genomes
+    shelf: T
+    level: research
+    budget: 370
+    prerequisites: [T2, G9]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: T9
+    title: Engineered Living Systems
+    slug: engineered-living-systems
+    shelf: T
+    level: research
+    budget: 370
+    prerequisites: [T3, T4]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: T10
+    title: Tissue Engineering and Biomaterials
+    slug: tissue-engineering-and-biomaterials
+    shelf: T
+    level: research
+    budget: 370
+    prerequisites: [T3, D2]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: X1
+    title: Astrobiology
+    slug: astrobiology
+    shelf: X
+    level: research
+    budget: 380
+    prerequisites: [E10]
+    math3: []
+    physics3: [A9]
+    fields: []
+    status: planned
+  - code: X2
+    title: The Virtual Cell
+    slug: the-virtual-cell
+    shelf: X
+    level: research
+    budget: 380
+    prerequisites: [G12, G14, T7]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: X3
+    title: "What Is Life?"
+    slug: what-is-life
+    shelf: X
+    level: research
+    budget: 340
+    prerequisites: [E10, T8, F10]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: X4
+    title: One Health
+    slug: one-health
+    shelf: X
+    level: research
+    budget: 360
+    prerequisites: [H18, L10]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: X5
+    title: The Living Planet
+    slug: the-living-planet
+    shelf: X
+    level: research
+    budget: 380
+    prerequisites: [L12, L14, L15]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: X6
+    title: Biosecurity and the Governance of Biology
+    slug: biosecurity-and-the-governance-of-biology
+    shelf: X
+    level: research
+    budget: 340
+    prerequisites: [H18, T8]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: X7
+    title: Brain, Body and Immunity
+    slug: brain-body-and-immunity
+    shelf: X
+    level: research
+    budget: 370
+    prerequisites: [N4, H7, B11]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: X8
+    title: Gene Drives and Engineered Wild Populations
+    slug: gene-drives-and-engineered-wild-populations
+    shelf: X
+    level: research
+    budget: 350
+    prerequisites: [E8, G21, L10]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: X9
+    title: Bioelectricity
+    slug: bioelectricity
+    shelf: X
+    level: research
+    budget: 340
+    prerequisites: [D6, D8, N4]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: X10
+    title: AI and the Practice of Biology
+    slug: ai-and-the-practice-of-biology
+    shelf: X
+    level: research
+    budget: 370
+    prerequisites: [G14, M11, F20]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
+  - code: X11
+    title: Open Problems in Biology
+    slug: open-problems-in-biology
+    shelf: X
+    level: research
+    budget: 340
+    prerequisites: [X2, X3, X5]
+    math3: []
+    physics3: []
+    fields: []
+    status: planned
