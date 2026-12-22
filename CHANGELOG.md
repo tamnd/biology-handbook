@@ -4,6 +4,14 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.5.0 (2026-12-23)
+
+This is the milestone release for Volume C1 Cell Biology. All 16 chapters are written, with their figures in English and Vietnamese, and the volume passes every check with no fault.
+
+### Added
+
+- Volume C1 Cell Biology is complete at 16 chapters. It runs from the first look at cells and the two rules of size, through the membrane and what crosses it, the nucleus and the book of DNA, the organelles that fold and ship and power the cell, the skeleton and its motors, how the cell reads its genes and divides, meiosis and the halving of the set, and how cells die on purpose or fail to stop. The volume ships with the simulations crossing, resolve and assort.
+
 ## v0.1.16 (2026-12-23)
 
 ### Added
