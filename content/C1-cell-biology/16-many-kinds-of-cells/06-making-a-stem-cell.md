@@ -13,7 +13,7 @@ In 2006 Shinya Yamanaka and Kazutoshi Takahashi answered it. They reasoned from 
 
 *Observation.* A reset cell is known by what it can now do: grow on and on, and make cells of all three germ layers, as a pluripotent cell does (@ev:es-cells). So the test is the same range test as for embryonic stem cells.
 
-*Result.* The four genes turned ordinary cells, mouse and then human, back into pluripotent stem cells. These are called induced pluripotent stem cells, or iPS cells [@takahashi2006; @takahashi2007]. Only a small share of the treated cells made the full journey, but those that did matched embryonic stem cells closely.
+*Result.* The four genes turned ordinary cells, mouse and then human, back into pluripotent stem cells. These are called induced pluripotent stem cells, or iPS cells [@takahashi2006; @takahashi2007]. Only a small share of the treated cells made the full change, but those that did matched embryonic stem cells closely.
 
 *Rules out.* It rules out the idea that differentiation is a one-way street that only an egg can reverse. A handful of master proteins is enough to rewrite a cell's state.
 
@@ -29,7 +29,7 @@ Step back and see what this confirms about the whole chapter. A cell's kind is n
 This is a young and fast-moving part of biology, and this book keeps to the idea. Induced stem cells let laboratories grow a person's own cell types in a dish to study a disease or test a drug, and much work asks whether they might one day repair tissue. Those uses raise real questions of safety and ethics that are beyond this volume. What belongs here is the plain lesson: the many kinds of cell in a body are one set of genes read in many ways, and the reading can be rewritten.
 
 ::: misconception mis:reprogram-changes-dna (Reprogramming changes a cell's DNA)
-It does not change which genes the cell holds, only which are on. The four master genes do not rewrite the cell's own DNA letters; they switch the cell's existing genes to the pattern of a stem cell. The DNA stays, as @ev:gurdon first showed. What changes is the reading.
+It does not change which genes the cell holds, only which are on. The four master genes do not rewrite the cell's own DNA letters; they switch the cell's existing genes to the pattern of a stem cell. The DNA stays, as @ev:gurdon first showed in @sec:the-same-dna-read-differently. What changes is the reading.
 :::
 
 ::: check chk:why-four-genes

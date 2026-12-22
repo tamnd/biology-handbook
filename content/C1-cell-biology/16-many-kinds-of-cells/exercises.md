@@ -45,7 +45,7 @@ Use @prop:renewal-balance. A reserve starts with $N_0$ stem cells. Each round, e
 
 1. Write the mean number of stem cells after one round, after two rounds and after $k$ rounds.
 2. For $p = 0.5$, $p = 0.6$ and $p = 0.4$, say what happens to the reserve over many rounds.
-3. The body holds $p$ very close to $0.5$. Which part of @sec:stem-cells explains how it does so, without a cell counting anything?
+3. The body holds $p$ close to $0.5$. Which part of @sec:stem-cells explains how it does so, without a cell counting anything?
 :::
 
 ::: exercise exr:amplify-steps {level=2 kind=computation}

@@ -135,7 +135,7 @@ About 3.4 million blood cells a second; about \qty{2.5e13}{} red cells, lasting 
 ::: solution exr:red-cells
 1. $\qty{3.3e11}{} \times 0.9 = \qty{3.0e11}{}$ blood cells a day. Divide by $86\,400$ seconds: about \qty{3.4e6}{} a second.
 2. Red cells held: $0.84 \times \qty{3.0e13}{} = \qty{2.5e13}{}$. If this number is steady, the number made each day equals the number lost, about \qty{3.0e11}{} a day. So a red cell lasts about $\qty{2.5e13}{}/\qty{3.0e11}{} \approx 84$ days.
-3. The turnover includes white cells and platelets, not red cells alone, and both the turnover and the cell counts are estimates with a wide uncertainty. The true mean lifetime of a red cell is nearer 100 to 120 days, so our rough sum is in the right range but low.
+3. The turnover includes white cells and platelets, not only red cells, and both the turnover and the cell counts are estimates with a wide uncertainty. The true mean lifetime of a red cell is nearer 100 to 120 days, so our rough sum is in the right range but low.
 :::
 
 ::: answer exr:renewal-pool
@@ -219,5 +219,5 @@ Gurdon's nucleus and the cutting both ran development or made a new organ from s
 :::
 
 ::: solution exr:one-way-street
-Gurdon put a specialised gut cell's nucleus into an egg and grew a whole frog, which a one-way street would forbid, since the gut cell was supposed to be fixed. A cutting grows new roots: cells that were part of a stem differentiate into root cells and build a new organ, again a move a one-way street rules out. These findings were striking but used an egg or a whole plant, so one could still argue special cases. The induced stem cells of @sec:making-a-stem-cell settled it, because four defined genes reset an ordinary cell with no egg at all. All three show that a cell's kind is held in which genes are switched on, a pattern that is stable but can be rewritten, and not in the DNA sequence, which does not change.
+Gurdon put a specialised gut cell's nucleus into an egg and grew a whole frog, which a one-way street would forbid, since the gut cell was supposed to be fixed. A cutting grows new roots: cells that were part of a stem differentiate into root cells and build a new organ, again a move a one-way street rules out. These findings were strong but used an egg or a whole plant, so one could still argue special cases. The induced stem cells of @sec:making-a-stem-cell settled it, because four defined genes reset an ordinary cell with no egg at all. All three show that a cell's kind is held in which genes are switched on, a pattern that is stable but can be rewritten, and not in the DNA sequence, which does not change.
 :::

@@ -18,7 +18,7 @@ Self-renewal is what sets a stem cell apart from a cell that is merely on its wa
 
 Stem cells come in two broad kinds, by where they are found.
 
-The first kind lives in the very early embryo. A few days after fertilisation the embryo is a hollow ball, and a small group of cells inside it will go on to build the whole body. These cells have been taken out and grown in a dish, first from the mouse and later from the human.
+The first kind lives in the early embryo. A few days after fertilisation the embryo is a hollow ball, and a small group of cells inside it will go on to build the whole body. These cells have been taken out and grown in a dish, first from the mouse and later from the human.
 
 ::: evidence ev:es-cells (Can a cell from the early embryo make every kind of cell?)
 *Question.* Do the cells of the early embryo keep the power to become any kind of cell in the body, even after they are grown in a dish?

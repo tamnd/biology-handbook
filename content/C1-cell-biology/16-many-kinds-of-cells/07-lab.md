@@ -37,7 +37,7 @@ An adult makes the cuts with a sharp knife. Some houseplants are harmful if eate
 
 *Cleaning.* Pour the water away, not onto other plants. A rooted cutting can be potted in soil and kept.
 
-*Next.* Try a leaf alone, with no stem, for a plant such as an African violet. Does a whole plant grow from one leaf? What does that say about the potency of its cells?
+*Next.* Try a leaf by itself, with no stem, for a plant such as an African violet. Does a whole plant grow from one leaf? What does that say about the potency of its cells?
 :::
 
 As a rough guide, an easy cutting such as mint or pothos often shows its first root within one to two weeks, but your plant and your room decide, so treat this only as a hint and trust what you see. The point is not the day. It is that cells which were part of a stem became root cells, building an organ that was not there before. Plant cells do openly and often what the chapter says a cell can do: read a new set of genes and take a new job.

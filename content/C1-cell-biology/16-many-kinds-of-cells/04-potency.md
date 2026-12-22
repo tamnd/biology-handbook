@@ -22,7 +22,7 @@ The **potency** of a cell is the range of kinds of cell it can still become.
 The difference between totipotent and pluripotent is small but real. A totipotent cell can build everything an embryo needs, including the placenta that feeds it. A pluripotent cell can build every part of the body itself, but not the placenta. This is why the embryonic stem cells of @sec:stem-cells, which come from inside the early ball, are called pluripotent and not totipotent: by the time they are taken, the cells that will make the placenta have already set off on their own path.
 
 ::: compare cmp:potency-grades (The grades of potency)
-| Grade | Can become | Example |
+| | Can become | Example |
 | --- | --- | --- |
 | Totipotent | the whole body and its support tissues | the fertilised egg |
 | Pluripotent | every cell of the body | an embryonic stem cell |

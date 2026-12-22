@@ -21,9 +21,9 @@ It seems right, since they supply so many cells. But a blood stem cell divides o
 :::
 
 ::: misconception mis:all-cells-replace (Every cell can divide to replace itself)
-Many of your most specialised cells cannot. A mature red blood cell has no nucleus, and most nerve cells, once wired, divide rarely or never. That is the very reason the body keeps stem cells: the working cells are often at the end of the road, and the new ones must come from the reserve. @sec:stem-cells makes the case.
+Many of your most specialised cells cannot. A mature red blood cell has no nucleus, and most nerve cells, once wired, divide rarely or never. That is the reason the body keeps stem cells: the working cells are often at the end of the road, and the new ones must come from the reserve. @sec:stem-cells makes the case.
 :::
 
 ::: misconception mis:differentiation-shrinks-genome (A specialised cell has fewer genes than the egg)
-It has the same genes. Differentiation does not throw genes away; it silences the ones a cell does not use. A gut cell holds the genes for every kind of cell in the body, as @ev:gurdon proved by growing a whole frog from a gut cell's nucleus. The one true exception is the mammalian red blood cell, which loses its nucleus and with it its DNA.
+It has the same genes. Differentiation does not throw genes away; it silences the ones a cell does not use. A gut cell holds the genes for every kind of cell in the body, as @ev:gurdon proved in @sec:the-same-dna-read-differently by growing a whole frog from a gut cell's nucleus. The one true exception is the mammalian red blood cell, which loses its nucleus and with it its DNA.
 :::

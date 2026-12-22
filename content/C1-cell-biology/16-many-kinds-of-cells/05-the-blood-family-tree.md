@@ -17,7 +17,7 @@ A **cell lineage** is the line of descent from one cell to the cells that come f
 Now the number that makes the tree worth drawing. Your body makes blood cells at a great rate, most of them red cells.
 
 ::: example ex:red-cells-per-second (How many red cells a second?)
-The body replaces about \qty{3.3e11}{} cells each day, and about nine in ten of them are blood cells, most of these red cells [@sender2021]. Take the blood cells alone: about \qty{3e11}{} a day. There are $24 \times 3600 = \qty{86400}{s}$ in a day, so the rate is
+The body replaces about \qty{3.3e11}{} cells each day, and about nine in ten of them are blood cells, most of these red cells [@sender2021]. Take the blood cells by themselves: about \qty{3e11}{} a day. There are $24 \times 3600 = \qty{86400}{s}$ in a day, so the rate is
 $$ \frac{\qty{3e11}{}}{\qty{86400}{s}} \approx \qty{3.5e6}{} \text{ per second}. $$
 About three million new blood cells each second, of which some two to three million are red cells. The marrow runs the largest cell factory in your body, all day, for life.
 :::

@@ -69,40 +69,40 @@
 - id: cell-type
   term:
     en: cell type
-  home: C1/16-many-kinds-of-cells
+  home: C1/16-many-kinds-of-cells/01-one-egg-many-cells
   prerequisites: [cell]
 - id: differentiation
   term:
     en: differentiation
     vi: sự biệt hóa
-  home: C1/16-many-kinds-of-cells
+  home: C1/16-many-kinds-of-cells/01-one-egg-many-cells
   prerequisites: [cell-type]
   first_met: S17
 - id: stem-cell
   term:
     en: stem cell
     vi: tế bào gốc
-  home: C1/16-many-kinds-of-cells
+  home: C1/16-many-kinds-of-cells/03-stem-cells
   prerequisites: [differentiation]
 - id: self-renewal
   term:
     en: self-renewal
-  home: C1/16-many-kinds-of-cells
+  home: C1/16-many-kinds-of-cells/03-stem-cells
   prerequisites: [stem-cell, mitosis]
 - id: cell-potency
   term:
     en: potency
-  home: C1/16-many-kinds-of-cells
+  home: C1/16-many-kinds-of-cells/04-potency
   prerequisites: [stem-cell]
 - id: cell-lineage
   term:
     en: cell lineage
-  home: C1/16-many-kinds-of-cells
+  home: C1/16-many-kinds-of-cells/05-the-blood-family-tree
   prerequisites: [stem-cell]
 - id: reprogramming
   term:
     en: reprogramming
-  home: C1/16-many-kinds-of-cells
+  home: C1/16-many-kinds-of-cells/06-making-a-stem-cell
   prerequisites: [differentiation, stem-cell]
 
 # C2 Molecular Biology of the Cell
