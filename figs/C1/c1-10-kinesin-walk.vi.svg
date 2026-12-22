@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.59pt" height="64.18pt" viewBox="0 0 297.59 64.18">
-<!-- figure c1-10-kinesin-walk from figs/C1/c1-10-kinesin-walk.py, function kinesin_walk; fig:kinesin-walk -->
-<metadata id="m3-figure">{"name": "c1-10-kinesin-walk", "source": "figs/C1/c1-10-kinesin-walk.py", "function": "kinesin_walk", "labels": ["fig:kinesin-walk"], "sha256": "2c59fb872aeb442ee1e82028d22d94a3be7f6c45792d6b3b867d616cbbdd820f", "sidecar": "008fb644df5611cee0ac7799affdbd52580cf8a147dfc764acee79b308b58940", "alt": "Four panels of a two-headed motor on a thread of binding sites, a load on the stalk above. Panel 1: both heads down. Panel 2: the rear head lifts and swings forward over the front head. Panel 3: the swung head binds the next site ahead. Panel 4: the new rear head lifts, ready. The load has advanced by one step from panel 1 to panel 4."}</metadata>
+<!-- figure c1-10-kinesin-walk from figs/C1/c1-10-kinesin-walk.py, function kinesin_walk; fig:c1-10-kinesin-walk -->
+<metadata id="m3-figure">{"name": "c1-10-kinesin-walk", "source": "figs/C1/c1-10-kinesin-walk.py", "function": "kinesin_walk", "labels": ["fig:c1-10-kinesin-walk"], "sha256": "2c59fb872aeb442ee1e82028d22d94a3be7f6c45792d6b3b867d616cbbdd820f", "sidecar": "008fb644df5611cee0ac7799affdbd52580cf8a147dfc764acee79b308b58940", "alt": "Four panels of a two-headed motor on a thread of binding sites, a load on the stalk above. Panel 1: both heads down. Panel 2: the rear head lifts and swings forward over the front head. Panel 3: the swung head binds the next site ahead. Panel 4: the new rear head lifts, ready. The load has advanced by one step from panel 1 to panel 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

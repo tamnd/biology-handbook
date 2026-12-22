@@ -4,9 +4,9 @@ title: The chase
 
 A neutrophil is the most common white blood cell. It is about \qty{12}{\micro m} wide, a little larger than a red blood cell, and it spends most of its short life in your blood. When tissue is hurt or when bacteria get in, the neutrophil leaves the blood, crosses the vessel wall, and goes to the trouble. It is one of the first cells of your defence.
 
-How does it find the bacterium? A bacterium, and the hurt tissue around it, leak small molecules into the fluid. These molecules spread by diffusion, so there are more of them near the bacterium and fewer far away. This slope of concentration is a gradient. The neutrophil reads the gradient and crawls up it, towards the place where there are most of these molecules. Movement up a gradient of a chemical is called chemotaxis. @fig:chase-track follows the cell up the gradient.
+How does it find the bacterium? A bacterium, and the hurt tissue around it, leak small molecules into the fluid. These molecules spread by diffusion, so there are more of them near the bacterium and fewer far away. This slope of concentration is a gradient. The neutrophil reads the gradient and crawls up it, towards the place where there are most of these molecules. Movement up a gradient of a chemical is called chemotaxis. @fig:c1-10-chase-track follows the cell up the gradient.
 
-::: figure fig:chase-track {fig=c1-10-chase-track width=0.8 alt="A rod-shaped bacterium at the right gives off faint rings that fade with distance, drawn as a shaded gradient. A white blood cell at the left has left a crooked track of its past positions. The track drifts steadily to the right, towards the bacterium, with small wrong turns along the way. A thin crooked arrow in a corner marks how far a free molecule would wander in the same time, a much shorter way."}
+::: figure fig:c1-10-chase-track {fig=c1-10-chase-track width=0.8 alt="A rod-shaped bacterium at the right gives off faint rings that fade with distance, drawn as a shaded gradient. A white blood cell at the left has left a crooked track of its past positions. The track drifts steadily to the right, towards the bacterium, with small wrong turns along the way. A thin crooked arrow in a corner marks how far a free molecule would wander in the same time, a much shorter way."}
 The path of a crawling white blood cell up a gradient. The cell makes wrong turns, but it gains ground towards the bacterium with every minute. In the same time a free molecule would wander only the short crooked way shown in the corner.
 :::
 
@@ -18,6 +18,6 @@ and it ends up as often behind as ahead. The protein goes nowhere on average. Th
 
 To do it, the cell needs two things that a drop of water does not have. It needs a frame, so that a push at the front is not just lost in the fluid. And it needs a way to turn the energy of its fuel into a pull in one direction. The frame is the skeleton of threads. The pull comes from motor proteins that walk along the threads. The rest of the chapter takes the cell apart to find both.
 
-::: check chk:why-not-diffuse
+::: check chk:c1-10-why-not-diffuse
 A friend says: "The bacterium leaks molecules towards the white blood cell, so why does the cell not just let those molecules push it there?" Give two reasons from this section why that cannot work.
 :::

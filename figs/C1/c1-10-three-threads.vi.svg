@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="249.45pt" height="178.28pt" viewBox="0 0 249.45 178.28">
-<!-- figure c1-10-three-threads from figs/C1/c1-10-three-threads.py, function three_threads; fig:three-threads -->
-<metadata id="m3-figure">{"name": "c1-10-three-threads", "source": "figs/C1/c1-10-three-threads.py", "function": "three_threads", "labels": ["fig:three-threads"], "sha256": "b943774ea3dcc49d35ae594472c7b249c1a81dce9a6ca00155c5fa712a98f340", "sidecar": "6f57f40719f71b173a50dd7140117ff01ce9b80b5e4a9713bfe95dc83a2f25be", "alt": "Three threads side by side at one scale, with a 20 nanometre scale bar. Left: an actin filament, a thin twisted cord of two bead strands, 7 nanometres wide. Middle: an intermediate filament, a thicker rope with a gentle bend, 10 nanometres wide. Right: a microtubule, a hollow tube 25 nanometres wide with a 15 nanometre channel, with a cut-away ring of 13 rows seen end on."}</metadata>
+<!-- figure c1-10-three-threads from figs/C1/c1-10-three-threads.py, function three_threads; fig:c1-10-three-threads -->
+<metadata id="m3-figure">{"name": "c1-10-three-threads", "source": "figs/C1/c1-10-three-threads.py", "function": "three_threads", "labels": ["fig:c1-10-three-threads"], "sha256": "b943774ea3dcc49d35ae594472c7b249c1a81dce9a6ca00155c5fa712a98f340", "sidecar": "6f57f40719f71b173a50dd7140117ff01ce9b80b5e4a9713bfe95dc83a2f25be", "alt": "Three threads side by side at one scale, with a 20 nanometre scale bar. Left: an actin filament, a thin twisted cord of two bead strands, 7 nanometres wide. Middle: an intermediate filament, a thicker rope with a gentle bend, 10 nanometres wide. Right: a microtubule, a hollow tube 25 nanometres wide with a 15 nanometre channel, with a cut-away ring of 13 rows seen end on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

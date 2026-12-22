@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.31pt" height="179.68pt" viewBox="0 0 279.31 179.68">
-<!-- figure c1-10-step-trace from figs/C1/c1-10-step-trace.py, function step_trace; fig:step-trace -->
-<metadata id="m3-figure">{"name": "c1-10-step-trace", "source": "figs/C1/c1-10-step-trace.py", "function": "step_trace", "labels": ["fig:step-trace"], "sha256": "fee8a7b8f405a369ee0e87d88491c0ef6d866a605a7c44cfd1c2184b6cb9ac87", "sidecar": "2f03dce73fb9d32a48dea0127ad0c42c7a49e1cd2b38966aa7d3549df8c3b7f1", "alt": "A graph of the position of a bead pulled by one kinesin against time. The line climbs as a staircase of flat treads joined by sharp equal rises. A bracket marks one rise as 8 nanometres. The treads vary in length, so the pauses between steps vary."}</metadata>
+<!-- figure c1-10-step-trace from figs/C1/c1-10-step-trace.py, function step_trace; fig:c1-10-step-trace -->
+<metadata id="m3-figure">{"name": "c1-10-step-trace", "source": "figs/C1/c1-10-step-trace.py", "function": "step_trace", "labels": ["fig:c1-10-step-trace"], "sha256": "fee8a7b8f405a369ee0e87d88491c0ef6d866a605a7c44cfd1c2184b6cb9ac87", "sidecar": "2f03dce73fb9d32a48dea0127ad0c42c7a49e1cd2b38966aa7d3549df8c3b7f1", "alt": "A graph of the position of a bead pulled by one kinesin against time. The line climbs as a staircase of flat treads joined by sharp equal rises. A bracket marks one rise as 8 nanometres. The treads vary in length, so the pauses between steps vary."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

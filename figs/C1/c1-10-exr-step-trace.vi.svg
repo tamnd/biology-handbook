@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="239.71pt" height="178.7pt" viewBox="0 0 239.71 178.7">
-<!-- figure c1-10-exr-step-trace from figs/C1/c1-10-exr-step-trace.py, function exr_step_trace; fig:exr-step-trace -->
-<metadata id="m3-figure">{"name": "c1-10-exr-step-trace", "source": "figs/C1/c1-10-exr-step-trace.py", "function": "exr_step_trace", "labels": ["fig:exr-step-trace"], "sha256": "bb3b60b9827f900a76004bb3956590248ca83239188319483ada7f54a27f430d", "sidecar": "15b77b8c1f275d8bea20a6c5253685e2d6306dbe2fbe63fa3ed39419a28fdfe5", "alt": "A graph of position in nanometres against time in seconds. The line climbs as a staircase of equal rises joined by flat treads of different lengths. In the first 2 seconds there are six rises."}</metadata>
+<!-- figure c1-10-exr-step-trace from figs/C1/c1-10-exr-step-trace.py, function exr_step_trace; fig:c1-10-exr-step-trace -->
+<metadata id="m3-figure">{"name": "c1-10-exr-step-trace", "source": "figs/C1/c1-10-exr-step-trace.py", "function": "exr_step_trace", "labels": ["fig:c1-10-exr-step-trace"], "sha256": "bb3b60b9827f900a76004bb3956590248ca83239188319483ada7f54a27f430d", "sidecar": "15b77b8c1f275d8bea20a6c5253685e2d6306dbe2fbe63fa3ed39419a28fdfe5", "alt": "A graph of position in nanometres against time in seconds. The line climbs as a staircase of equal rises joined by flat treads of different lengths. In the first 2 seconds there are six rises."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

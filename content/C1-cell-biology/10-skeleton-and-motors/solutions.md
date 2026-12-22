@@ -4,7 +4,7 @@ title: Solutions
 
 ## Are you ready?
 
-::: answer chk:ready
+::: answer chk:c1-10-ready
 1. $t = L^2/(2D) = 20^2/(2 \cdot 10) = 20$ seconds.
 2. ATP, adenosine triphosphate. When it gives up one phosphate, what is left is ADP and a free phosphate.
 3. The cytoplasm is everything inside the cell's membrane and outside the nucleus: a watery fluid with salts, sugars and proteins, and the organelles that float in it.
@@ -13,47 +13,47 @@ title: Solutions
 
 ## Check yourself
 
-::: answer chk:why-not-diffuse
+::: answer chk:c1-10-why-not-diffuse
 First, the molecules give no net push. They knock the cell from every side at once. A few more come from the side of the bacterium, but the force of a handful of molecules is far too small to move a whole cell. Second, the gradient carries news, not force. It tells the cell which way the bacterium lies. To use that news the cell must move its own body, and for that it needs a frame and a motor.
 :::
 
-::: answer chk:which-thread
+::: answer chk:c1-10-which-thread
 (a) The intermediate filament, for example of keratin. It is a rope that bends but is hard to tear, so it holds the cell together under strain. (b) The microtubule. It is a stiff hollow tube that stays straight over millimetres, so it makes a good straight rail. (c) The actin filament. It is a thin cord that the cell builds in seconds, and the growing tips push the membrane out.
 :::
 
-::: answer chk:no-motor-on-rope
+::: answer chk:c1-10-no-motor-on-rope
 An intermediate filament is a rope of chains wound together, with no bead and no socket and no fixed direction. A motor needs a track with a front and a back and regular places to grip, so that each step takes it one way. The rope offers none of these, so nothing can walk along it.
 :::
 
-::: answer chk:step-count
+::: answer chk:c1-10-step-count
 At \qty{1}{\micro m/s} the motor covers \qty{1000}{nm} each second, and each step is \qty{8}{nm}, so it takes about $1000/8 \approx 125$ steps a second.
 :::
 
-::: answer chk:wrong-way
+::: answer chk:c1-10-wrong-way
 Dynein, which walks towards the minus end of the microtubule, and in most cells the minus end points in towards the centre. Kinesin would be wrong, because it walks the other way, towards the plus end at the edge.
 :::
 
-::: answer chk:big-cargo
+::: answer chk:c1-10-big-cargo
 By $L = 2D/v$, the loose protein has a crossover of \qty{20}{\micro m}, larger than the \qty{15}{\micro m} cell, so diffusion crosses the cell faster than a motor and no motor is needed. The large sac has a far smaller $D$, so its crossover is a fraction of a micrometre, far below the cell's width, and only a motor gets it across in good time. The sac is heavy and large, so the water slows it far more than a small protein, and its $D$ is tiny.
 :::
 
-::: answer chk:front-and-back
+::: answer chk:c1-10-front-and-back
 At the front, actin filaments grow against the membrane and push it out; no motor is needed for the push, only the building of the thread. In the body, myosin motors pull on the actin net and draw the cell forward. At the back, the old actin is taken apart into free beads, which travel to the front and are used to build new filaments.
 :::
 
-::: answer chk:treadmill-line
+::: answer chk:c1-10-treadmill-line
 It would move forward with the cell, keeping the same place inside the cell, and so it would travel over the ground as fast as the cell edge. Instead it stays nearly still over the ground, which shows the net is left behind and new thread is built ahead.
 :::
 
-::: answer chk:straight-line
+::: answer chk:c1-10-straight-line
 A steady speed in one direction gives a distance that grows in step with time, a straight line. That is the mark of being carried. A random walk has no steady speed: its typical distance grows with the square root of time, so a plot of distance against time bends over, and the path doubles back on itself again and again.
 :::
 
-::: answer chk:dead-leaf
+::: answer chk:c1-10-dead-leaf
 Streaming is driven by myosin motors that burn ATP. Hot water kills the cell: it spoils the motor proteins and stops the cell making ATP. With no working motors and no fuel, nothing drags the fluid, and the stream stops. So a dead leaf shows what a still cell looks like, and you do not mistake stillness for a slow stream.
 :::
 
-::: answer chk:recall
+::: answer chk:c1-10-recall
 1. The actin filament, about \qty{7}{nm}, for shape and movement at the edge. The intermediate filament, about \qty{10}{nm}, for strength against tearing. The microtubule, about \qty{25}{nm}, as a straight rail and as the spindle.
 2. The microtubule is the stiffest, straight over about \qty{5}{mm}. The intermediate filament bends most easily, straight over about \qty{0.5}{\micro m}. The actin filament is in between, about \qty{13.5}{\micro m}.
 3. Myosin on actin, kinesin and dynein on microtubules. Kinesin walks towards the plus end (the edge), dynein towards the minus end (the centre).

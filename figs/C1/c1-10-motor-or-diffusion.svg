@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="309.09pt" height="222.38pt" viewBox="0 0 309.09 222.38">
-<!-- figure c1-10-motor-or-diffusion from figs/C1/c1-10-motor-or-diffusion.py, function motor_or_diffusion; fig:motor-or-diffusion -->
-<metadata id="m3-figure">{"name": "c1-10-motor-or-diffusion", "source": "figs/C1/c1-10-motor-or-diffusion.py", "function": "motor_or_diffusion", "labels": ["fig:motor-or-diffusion"], "sha256": "5b4f9822125d5591f05434fba6d69fda7141cfc334abe70946ad9d846502611e", "alt": "A log-log chart. Distance runs from 1 micrometre to 1 metre across; time runs up. The diffusion line rises two steps for each step across; the motor line rises one step for each step across. They cross at 20 micrometres. At 1 metre diffusion reads about 1,600 years and the motor about 12 days. A thin crooked arrow marks diffusion and a long smooth arrow marks the motor."}</metadata>
+<!-- figure c1-10-motor-or-diffusion from figs/C1/c1-10-motor-or-diffusion.py, function motor_or_diffusion; fig:c1-10-motor-or-diffusion -->
+<metadata id="m3-figure">{"name": "c1-10-motor-or-diffusion", "source": "figs/C1/c1-10-motor-or-diffusion.py", "function": "motor_or_diffusion", "labels": ["fig:c1-10-motor-or-diffusion"], "sha256": "5b4f9822125d5591f05434fba6d69fda7141cfc334abe70946ad9d846502611e", "alt": "A log-log chart. Distance runs from 1 micrometre to 1 metre across; time runs up. The diffusion line rises two steps for each step across; the motor line rises one step for each step across. They cross at 20 micrometres. At 1 metre diffusion reads about 1,600 years and the motor about 12 days. A thin crooked arrow marks diffusion and a long smooth arrow marks the motor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

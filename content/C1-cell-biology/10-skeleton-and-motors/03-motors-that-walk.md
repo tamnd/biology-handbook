@@ -32,13 +32,13 @@ A step is tiny, and the first task is to measure it. The thread sets a natural r
 *Open.* The trap holds the motor back, so the test is of a motor under load. It was done with one kind of kinesin on a microtubule in a dish, not in a living cell.
 :::
 
-@fig:step-trace shows the staircase. Each flat tread is a pause, and each rise is one \qty{8}{nm} step.
+@fig:c1-10-step-trace shows the staircase. Each flat tread is a pause, and each rise is one \qty{8}{nm} step.
 
-::: figure fig:step-trace {fig=c1-10-step-trace width=0.75 alt="A graph of the position of a bead pulled by one kinesin, against time. The line climbs in a staircase: flat treads joined by sharp rises, each rise about 8 nanometres tall. A bracket marks one rise as 8 nanometres. The treads have no fixed length, so the pauses between steps vary."}
+::: figure fig:c1-10-step-trace {fig=c1-10-step-trace width=0.75 alt="A graph of the position of a bead pulled by one kinesin, against time. The line climbs in a staircase: flat treads joined by sharp rises, each rise about 8 nanometres tall. A bracket marks one rise as 8 nanometres. The treads have no fixed length, so the pauses between steps vary."}
 The staircase of a single kinesin, after the kind of record in @ev:kinesin-step. Each rise is one step of about \qty{8}{nm}. The pauses vary in length, because the motor waits for its fuel.
 :::
 
-Myosin V, a myosin that carries cargo along actin, takes a much larger step: about \qty{36}{nm} [@yildiz2003]. It has two heads, and it walks hand over hand, as you would climb a rope. @fig:kinesin-walk shows the walk for a two-headed motor.
+Myosin V, a myosin that carries cargo along actin, takes a much larger step: about \qty{36}{nm} [@yildiz2003]. It has two heads, and it walks hand over hand, as you would climb a rope. @fig:c1-10-kinesin-walk shows the walk for a two-headed motor.
 
 ::: mechanism mech:motor-walk (How a two-headed motor walks hand over hand)
 1. The motor has two heads on one stalk. The back head holds the thread. The front head is free, and the stalk carries the load.
@@ -46,7 +46,7 @@ Myosin V, a myosin that carries cargo along actin, takes a much larger step: abo
 3. The new back head lets go of the thread. The load has moved forward by one step.
 4. The motor repeats the cycle. Because the two heads take turns and one always holds on, the motor does not fall off. It can take many steps without letting go.
 
-::: figure fig:kinesin-walk {fig=c1-10-kinesin-walk width=0.85 alt="A four-panel strip of a two-headed motor on a thread drawn as a row of binding sites. Panel 1: both heads down, a load on the stalk above. Panel 2: the rear head lifts and swings forward over the front head. Panel 3: the swung head binds the next site ahead. Panel 4: the new rear head lifts, ready to swing. An arrow shows the load has advanced by one step from panel 1 to panel 4."}
+::: figure fig:c1-10-kinesin-walk {fig=c1-10-kinesin-walk width=0.85 alt="A four-panel strip of a two-headed motor on a thread drawn as a row of binding sites. Panel 1: both heads down, a load on the stalk above. Panel 2: the rear head lifts and swings forward over the front head. Panel 3: the swung head binds the next site ahead. Panel 4: the new rear head lifts, ready to swing. An arrow shows the load has advanced by one step from panel 1 to panel 4."}
 A motor with two heads walks hand over hand. One head always holds the thread, so the motor stays on. The number of each panel is the number of the step.
 :::
 :::
@@ -57,10 +57,10 @@ A single motor is strong for its size. The same laser trap that measured the ste
 
 Under a light load a motor is quick. Kinesin carries cargo along a nerve cell at about \qty{0.5}{} to \qty{1}{\micro m/s} [@maday2014]. That does not sound fast, but at \qty{8}{nm} a step it means the motor takes of the order of a hundred steps every second, all day, without falling off. What such a speed is good for, over the length of a whole cell, is the question of the next section.
 
-::: check chk:step-count
+::: check chk:c1-10-step-count
 Kinesin steps \qty{8}{nm} and moves at about \qty{1}{\micro m/s}. About how many steps does it take in one second?
 :::
 
-::: check chk:wrong-way
+::: check chk:c1-10-wrong-way
 A sac must travel from the edge of a cell back in towards the nucleus. Which motor does the cell put on it, kinesin or dynein, and why not the other one?
 :::

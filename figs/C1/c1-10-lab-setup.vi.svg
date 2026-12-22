@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.63pt" height="148.5pt" viewBox="0 0 373.63 148.5">
-<!-- figure c1-10-lab-setup from figs/C1/c1-10-lab-setup.py, function lab_setup; fig:lab-setup -->
-<metadata id="m3-figure">{"name": "c1-10-lab-setup", "source": "figs/C1/c1-10-lab-setup.py", "function": "lab_setup", "labels": ["fig:lab-setup"], "sha256": "075716308fcfd4d44ec94174a9f6ada6efb9919caf93fab4d1b9e8354b415168", "sidecar": "283da95b5d93624e49c7325963da12404c1c7b7d9d81970260b905ed6bbf168c", "alt": "Three scenes of a home kit, not to scale. Left: a sprig of waterweed in a jar of water on a windowsill, bright but out of direct sun, labelled give it light first. Middle: one young leaf lying whole in a drop of water on a glass slide under a cover. Right: a phone with a clip lens held above the slide, a lamp shining up through white paper from below, with rust-red arrows marking that the light comes from below."}</metadata>
+<!-- figure c1-10-lab-setup from figs/C1/c1-10-lab-setup.py, function lab_setup; fig:c1-10-lab-setup -->
+<metadata id="m3-figure">{"name": "c1-10-lab-setup", "source": "figs/C1/c1-10-lab-setup.py", "function": "lab_setup", "labels": ["fig:c1-10-lab-setup"], "sha256": "075716308fcfd4d44ec94174a9f6ada6efb9919caf93fab4d1b9e8354b415168", "sidecar": "283da95b5d93624e49c7325963da12404c1c7b7d9d81970260b905ed6bbf168c", "alt": "Three scenes of a home kit, not to scale. Left: a sprig of waterweed in a jar of water on a windowsill, bright but out of direct sun, labelled give it light first. Middle: one young leaf lying whole in a drop of water on a glass slide under a cover. Right: a phone with a clip lens held above the slide, a lamp shining up through white paper from below, with rust-red arrows marking that the light comes from below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

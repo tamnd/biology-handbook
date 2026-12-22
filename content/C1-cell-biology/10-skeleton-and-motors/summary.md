@@ -7,15 +7,15 @@ title: Summary
 - The three threads differ most in stiffness. A microtubule stays straight over about \qty{5}{mm}, an actin filament over about \qty{13.5}{\micro m}, an intermediate filament over only about \qty{0.5}{\micro m} (@cmp:three-threads).
 - Motor proteins walk along two of the threads and carry a load. Each step burns ATP. Myosin walks on actin. Kinesin walks on microtubules towards the edge, and dynein walks the other way, towards the centre (@sec:motors-that-walk).
 - A step is tiny and fixed by the thread. Kinesin steps \qty{8}{nm} (@ev:kinesin-step), and myosin V steps \qty{36}{nm} (@mech:motor-walk). A two-headed motor walks hand over hand, so it never lets go.
-- A motor is slow and costs fuel, but the time it needs grows only in step with distance, while the time of diffusion grows with the square of distance. So a motor wins beyond a distance $L = 2D/v$ (@der:motor-or-diffusion), about \qty{20}{\micro m} for a loose protein. Over the metre of a nerve cell a motor takes about 12 days, where diffusion would take 1,600 years (@ex:axon).
+- A motor is slow and costs fuel, but the time it needs grows only in step with distance, while the time of diffusion grows with the square of distance. So a motor wins beyond a distance $L = 2D/v$ (@der:motor-or-diffusion), about \qty{20}{\micro m} for a loose protein. Over the metre of a nerve cell a motor takes about 12 days, where diffusion would take 1,600 years (@ex:c1-10-axon).
 - A cell crawls by building actin at the front to push the membrane out, gripping the surface, pulling its body up with myosin, and letting go at the rear (@mech:crawl). The front actin stays fixed to the ground while the cell moves over it (@ev:keratocyte-treadmill).
 - A white blood cell chases a bacterium by this crawl. The gradient of the bacterium's signal does not pull the cell; it only tells the cell which side to push on (@sec:how-a-cell-crawls).
 - In a home microscope the work of motors shows as cytoplasmic streaming: the chloroplasts of a waterweed cell ride a steady loop at a few micrometres each second (@lab:streaming).
-- The same actin and myosin, copied into ordered rows, build muscle (@sec:across-scales).
+- The same actin and myosin, copied into ordered rows, build muscle (@sec:skeleton-and-motors-across-scales).
 
-@fig:summary puts the chapter on one picture.
+@fig:c1-10-summary puts the chapter on one picture.
 
-::: figure fig:summary {fig=c1-10-summary width=0.95 alt="One picture in two halves. The left half shows the three threads at one scale with their widths and a note on each job: actin for movement, intermediate for strength, microtubule as a rail. The right half shows a cell with a microtubule rail carrying a sac by motor, and a crawling front pushing out with actin, with a smooth arrow for the motor set against a crooked arrow for diffusion."}
+::: figure fig:c1-10-summary {fig=c1-10-summary width=0.95 alt="One picture in two halves. The left half shows the three threads at one scale with their widths and a note on each job: actin for movement, intermediate for strength, microtubule as a rail. The right half shows a cell with a microtubule rail carrying a sac by motor, and a crawling front pushing out with actin, with a smooth arrow for the motor set against a crooked arrow for diffusion."}
 The chapter in one picture. Cover the right half and name each thread and its job. Cover the left half and say how the cell carries a load and how it crawls.
 :::
 
@@ -41,7 +41,7 @@ The chapter in one picture. Cover the right half and name each thread and its jo
 
 Close the book and answer on paper. The last three questions go back to earlier chapters.
 
-::: check chk:recall
+::: check chk:c1-10-recall
 1. Name the three kinds of thread, give the width of each, and say what each is for.
 2. Which thread is the stiffest, and which bends most easily? Give the rough persistence length of each.
 3. On which thread does each motor walk: myosin, kinesin, dynein? Which way along a microtubule does each of the two microtubule motors go?

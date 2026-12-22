@@ -2,9 +2,9 @@
 title: Across scales
 ---
 
-Take one idea, "a motor turns fuel into a step in one direction", and climb with it from a single protein to a whole muscle. @fig:across-scales shows the stops.
+Take one idea, "a motor turns fuel into a step in one direction", and climb with it from a single protein to a whole muscle. @fig:c1-10-across-scales shows the stops.
 
-::: figure fig:across-scales {fig=c1-10-across-scales width=1 alt="Five stops on a line of sizes, from left to right. A single motor taking an 8 nanometre step. A chloroplast carried round a cell at a few micrometres per second. A white blood cell crawling at 18 micrometres a minute. A muscle fibre a few centimetres long shortening. A whole arm lifting. At each stop a long smooth arrow marks the ordered motion, set against a short crooked arrow for a random walk."}
+::: figure fig:c1-10-across-scales {fig=c1-10-across-scales width=1 alt="Five stops on a line of sizes, from left to right. A single motor taking an 8 nanometre step. A chloroplast carried round a cell at a few micrometres per second. A white blood cell crawling at 18 micrometres a minute. A muscle fibre a few centimetres long shortening. A whole arm lifting. At each stop a long smooth arrow marks the ordered motion, set against a short crooked arrow for a random walk."}
 At every size the motion has a direction, built from countless tiny steps, each one in the same chosen way. Not to scale.
 :::
 

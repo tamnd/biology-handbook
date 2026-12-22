@@ -21,7 +21,7 @@ The step is set by the thread, not by the cell. Kinesin steps \qty{8}{nm}, the s
 :::
 
 ::: misconception mis:muscle-is-other (The motors in muscle are a different thing from the motors that carry cargo)
-They are close cousins in one family. A muscle is built of rows of myosin pulling on actin, the same thread and the same kind of motor that drag a sac or stir a plant cell. Muscle is not a new machine. It is the cargo motor, copied many times and set in ordered rows, so that all the little pulls add up. @sec:across-scales lines up the scales.
+They are close cousins in one family. A muscle is built of rows of myosin pulling on actin, the same thread and the same kind of motor that drag a sac or stir a plant cell. Muscle is not a new machine. It is the cargo motor, copied many times and set in ordered rows, so that all the little pulls add up. @sec:skeleton-and-motors-across-scales lines up the scales.
 :::
 
 ::: misconception mis:gradient-pulls (The chemical gradient pulls the white blood cell to the bacterium)

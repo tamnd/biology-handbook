@@ -29,14 +29,14 @@ Kinesin steps \qty{8}{nm} and moves at about \qty{1}{\micro m/s}.
 :::
 
 ::: exercise exr:read-steps {level=1 kind=data}
-@fig:exr-step-trace shows the position of a bead pulled by a single motor, against time. The numbers are made up for this problem.
+@fig:c1-10-exr-step-trace shows the position of a bead pulled by a single motor, against time. The numbers are made up for this problem.
 
 1. Read the height of one rise. How large is the step?
 2. Count the steps in the first 2 seconds. What is the mean speed over that time?
 3. The treads between the rises are not all the same length. What is the motor waiting for?
 :::
 
-::: figure fig:exr-step-trace {fig=c1-10-exr-step-trace width=0.65 alt="A graph of position in nanometres against time in seconds. The line climbs in a staircase of equal rises of 8 nanometres, joined by flat treads of different lengths. In the first 2 seconds there are 6 rises."}
+::: figure fig:c1-10-exr-step-trace {fig=c1-10-exr-step-trace width=0.65 alt="A graph of position in nanometres against time in seconds. The line climbs in a staircase of equal rises of 8 nanometres, joined by flat treads of different lengths. In the first 2 seconds there are 6 rises."}
 The staircase of a single motor, for @exr:read-steps. Each rise is one step.
 :::
 

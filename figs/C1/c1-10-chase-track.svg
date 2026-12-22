@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.16pt" height="150.67pt" viewBox="0 0 296.16 150.67">
-<!-- figure c1-10-chase-track from figs/C1/c1-10-chase-track.py, function chase_track; fig:chase-track -->
-<metadata id="m3-figure">{"name": "c1-10-chase-track", "source": "figs/C1/c1-10-chase-track.py", "function": "chase_track", "labels": ["fig:chase-track"], "sha256": "075c303522665d1a49ff919b6805704898791cb450d29b58a384e5aa0de0a5ae", "alt": "A rod bacterium at the right gives off faint fading rings. A white blood cell at the left leaves a crooked track of dots that drifts steadily right towards the bacterium. A thin crooked arrow in a corner marks the much shorter wander of a free molecule in the same time."}</metadata>
+<!-- figure c1-10-chase-track from figs/C1/c1-10-chase-track.py, function chase_track; fig:c1-10-chase-track -->
+<metadata id="m3-figure">{"name": "c1-10-chase-track", "source": "figs/C1/c1-10-chase-track.py", "function": "chase_track", "labels": ["fig:c1-10-chase-track"], "sha256": "075c303522665d1a49ff919b6805704898791cb450d29b58a384e5aa0de0a5ae", "alt": "A rod bacterium at the right gives off faint fading rings. A white blood cell at the left leaves a crooked track of dots that drifts steadily right towards the bacterium. A thin crooked arrow in a corner marks the much shorter wander of a free molecule in the same time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

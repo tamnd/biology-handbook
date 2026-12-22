@@ -8,9 +8,9 @@ Cut a cell open and look inside with the strongest microscopes. The cytoplasm is
 The cytoskeleton is the set of protein threads inside a cell. It gives the cell its shape and its strength, it moves the cell, and it carries parts from place to place. Its threads are not fixed: the cell builds them and takes them apart as it needs them.
 :::
 
-There are three kinds of thread, and a cell keeps all three. They differ in what they are made of, in how wide they are, and in how stiff they are. @fig:three-threads shows all three side by side at one scale.
+There are three kinds of thread, and a cell keeps all three. They differ in what they are made of, in how wide they are, and in how stiff they are. @fig:c1-10-three-threads shows all three side by side at one scale.
 
-::: figure fig:three-threads {fig=c1-10-three-threads width=0.95 alt="Three threads drawn side by side at the same scale, with a scale bar of 20 nanometres. Left: an actin filament, a thin solid cord of two strands of round beads twisted around each other, about 7 nanometres wide. Middle: an intermediate filament, a thicker rope of many long chains wound together, about 10 nanometres wide, drawn with a gentle bend to show it is floppy. Right: a microtubule, a hollow straight tube built of 13 lengthwise rows of paired beads, about 25 nanometres wide, drawn straight and stiff."}
+::: figure fig:c1-10-three-threads {fig=c1-10-three-threads width=0.95 alt="Three threads drawn side by side at the same scale, with a scale bar of 20 nanometres. Left: an actin filament, a thin solid cord of two strands of round beads twisted around each other, about 7 nanometres wide. Middle: an intermediate filament, a thicker rope of many long chains wound together, about 10 nanometres wide, drawn with a gentle bend to show it is floppy. Right: a microtubule, a hollow straight tube built of 13 lengthwise rows of paired beads, about 25 nanometres wide, drawn straight and stiff."}
 The three kinds of thread at one scale. The actin filament is a thin twisted cord, the intermediate filament a bendable rope, the microtubule a wide hollow tube. The widths are within a factor of three of each other [@fletchermullins2010], but the jobs are far apart.
 :::
 
@@ -49,10 +49,10 @@ A microtubule has a front and a back. The two halves of tubulin always point the
 
 The widths sit within a factor of three of each other [@fletchermullins2010], yet the jobs could hardly be further apart. A thin solid cord that is built and torn down in seconds drives movement. A bendable rope that is almost impossible to break takes the strain. A stiff hollow tube serves as a straight rail. The cell does not choose one thread and make it do everything. It keeps all three and uses each for what its build suits.
 
-::: check chk:which-thread
+::: check chk:c1-10-which-thread
 For each job, name the thread the cell uses and say why its build suits it: (a) to stop a skin cell tearing when you are pinched; (b) to carry a sac of cargo in a straight line across a wide cell; (c) to push the front membrane of a crawling cell forward.
 :::
 
-::: check chk:no-motor-on-rope
+::: check chk:c1-10-no-motor-on-rope
 Nothing walks along an intermediate filament, but motors walk along the other two threads. Look at how an intermediate filament is built, and give the reason.
 :::

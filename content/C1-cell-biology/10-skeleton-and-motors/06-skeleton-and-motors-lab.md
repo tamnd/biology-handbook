@@ -4,9 +4,9 @@ title: Watch it yourself
 
 You cannot see a single motor at home. It is far too small, and it takes its \qty{8}{nm} steps a hundred times a second. But you can see the work of a crowd of motors with your own eyes, in a leaf from an aquarium shop. In the cells of a waterweed, myosin motors walk along actin threads near the wall and drag the fluid of the cell around in a slow loop. This is the cytoplasmic streaming of [[Chapter 2>]]. The green discs in the cell, the chloroplasts, are caught in the loop and carried round, and they are large enough to see. Watch them, time them, and you have measured the work of motors.
 
-Nobody has done this lab with our kit yet, so the result shown here is simulated, and its caption says so. @fig:lab-setup shows how to set it up.
+Nobody has done this lab with our kit yet, so the result shown here is simulated, and its caption says so. @fig:c1-10-lab-setup shows how to set it up.
 
-::: figure fig:lab-setup {fig=c1-10-lab-setup width=0.95 alt="Left: a sprig of waterweed in a jar on a sunny windowsill. Middle: a single small leaf lying flat in a drop of water on a slide, under a cover. Right: a phone with a clip lens held above the slide, with a lamp shining through white paper from below."}
+::: figure fig:c1-10-lab-setup {fig=c1-10-lab-setup width=0.95 alt="Left: a sprig of waterweed in a jar on a sunny windowsill. Middle: a single small leaf lying flat in a drop of water on a slide, under a cover. Right: a phone with a clip lens held above the slide, with a lamp shining through white paper from below."}
 Left: leave the waterweed in the light for a few hours first. Middle: one small leaf, whole, in a drop of its own water. Right: the light comes from below, through white paper. Not to scale.
 :::
 
@@ -41,9 +41,9 @@ An adult handles any hot water. Cover glasses and slides can break: pick up piec
 *Next.* Warm one slide gently with the lamp and keep one cool. Is the stream faster when the cell is warm?
 :::
 
-@fig:lab-streaming shows what to expect, and the table holds one simulated result.
+@fig:c1-10-lab-streaming shows what to expect, and the table holds one simulated result.
 
-::: figure fig:lab-streaming {fig=c1-10-lab-streaming width=0.8 alt="A waterweed cell seen from above: a green wall of chloroplasts around the inside, with arrows showing the discs drifting in a loop, up one side and down the other. Beside it, a graph plots the distance one disc has travelled against time as a straight line, so the speed is steady. The slope is marked as about 4 micrometres per second."}
+::: figure fig:c1-10-lab-streaming {fig=c1-10-lab-streaming width=0.8 alt="A waterweed cell seen from above: a green wall of chloroplasts around the inside, with arrows showing the discs drifting in a loop, up one side and down the other. Beside it, a graph plots the distance one disc has travelled against time as a straight line, so the speed is steady. The slope is marked as about 4 micrometres per second."}
 Simulated streaming in a waterweed cell. The discs go round in a loop. The distance one disc covers grows in a straight line with time, so the stream has a steady speed, here about \qty{4}{\micro m/s}. A random walk would not give a straight line.
 :::
 
@@ -54,10 +54,10 @@ Simulated streaming in a waterweed cell. The discs go round in a loop. The dista
 
 Now read your number against the chapter. The disc moves in a straight line at a steady speed, not in the crooked path of a random walk. It is carried, not wandering. And the speed, a few micrometres each second, is close to the speed of a single kinesin along its rail, about \qty{1}{\micro m/s} [@maday2014]. That is no accident: the same kind of motor, myosin walking on actin, drives the stream you are watching. You are seeing, through a phone, the sum of millions of \qty{8}{nm} steps.
 
-::: check chk:straight-line
-In the graph of @fig:lab-streaming the distance grows in a straight line with time. Why does this show that the disc is carried by a stream and not wandering at random? What would the graph look like for a random walk?
+::: check chk:c1-10-straight-line
+In the graph of @fig:c1-10-lab-streaming the distance grows in a straight line with time. Why does this show that the disc is carried by a stream and not wandering at random? What would the graph look like for a random walk?
 :::
 
-::: check chk:dead-leaf
+::: check chk:c1-10-dead-leaf
 Why is a leaf dropped in hot water a good control for this lab? Name the part of the cell that the hot water stops, and say why that makes the stream stop.
 :::

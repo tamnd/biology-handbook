@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="384.15pt" height="69.37pt" viewBox="0 0 384.15 69.37">
-<!-- figure c1-10-crawl-strip from figs/C1/c1-10-crawl-strip.py, function crawl_strip; fig:crawl-strip -->
-<metadata id="m3-figure">{"name": "c1-10-crawl-strip", "source": "figs/C1/c1-10-crawl-strip.py", "function": "crawl_strip", "labels": ["fig:crawl-strip"], "sha256": "43cc540580364465b31ac45472729ae9f604bcc873be0259270afdcebd9b752a", "alt": "Four panels of a crawling cell seen from the side, moving right. Panel 1: short actin filaments grow against the front membrane and push it out into a thin sheet. Panel 2: grips form under the new front and anchor to the ground. Panel 3: myosin motors pull the body forward towards the grips. Panel 4: at the rear the grips release and the actin is taken apart into beads that move forward. The whole cell has advanced one step."}</metadata>
+<!-- figure c1-10-crawl-strip from figs/C1/c1-10-crawl-strip.py, function crawl_strip; fig:c1-10-crawl-strip -->
+<metadata id="m3-figure">{"name": "c1-10-crawl-strip", "source": "figs/C1/c1-10-crawl-strip.py", "function": "crawl_strip", "labels": ["fig:c1-10-crawl-strip"], "sha256": "43cc540580364465b31ac45472729ae9f604bcc873be0259270afdcebd9b752a", "alt": "Four panels of a crawling cell seen from the side, moving right. Panel 1: short actin filaments grow against the front membrane and push it out into a thin sheet. Panel 2: grips form under the new front and anchor to the ground. Panel 3: myosin motors pull the body forward towards the grips. Panel 4: at the rear the grips release and the actin is taken apart into beads that move forward. The whole cell has advanced one step."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

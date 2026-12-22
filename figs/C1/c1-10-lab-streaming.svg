@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.31pt" height="157.61pt" viewBox="0 0 294.31 157.61">
-<!-- figure c1-10-lab-streaming from figs/C1/c1-10-lab-streaming.py, function lab_streaming; fig:lab-streaming -->
-<metadata id="m3-figure">{"name": "c1-10-lab-streaming", "source": "figs/C1/c1-10-lab-streaming.py", "function": "lab_streaming", "labels": ["fig:lab-streaming"], "sha256": "d4bde4bd0447f8727e4e3185f1135a9ec84255ea8aa26acd8d21d150ce44c946", "alt": "Left: a waterweed cell seen from above, a ring of green chloroplast discs carried round a steady loop, up one side and down the other, with one disc marked in rust-red. Right: a chart of distance travelled against time. The marked disc gives a straight line through the origin with a slope of about 4 micrometres a second, labelled simulated. A faint dashed curve shows that a random walk would bend over."}</metadata>
+<!-- figure c1-10-lab-streaming from figs/C1/c1-10-lab-streaming.py, function lab_streaming; fig:c1-10-lab-streaming -->
+<metadata id="m3-figure">{"name": "c1-10-lab-streaming", "source": "figs/C1/c1-10-lab-streaming.py", "function": "lab_streaming", "labels": ["fig:c1-10-lab-streaming"], "sha256": "d4bde4bd0447f8727e4e3185f1135a9ec84255ea8aa26acd8d21d150ce44c946", "alt": "Left: a waterweed cell seen from above, a ring of green chloroplast discs carried round a steady loop, up one side and down the other, with one disc marked in rust-red. Right: a chart of distance travelled against time. The marked disc gives a straight line through the origin with a slope of about 4 micrometres a second, labelled simulated. A faint dashed curve shows that a random walk would bend over."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

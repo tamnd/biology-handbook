@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.23pt" height="181.52pt" viewBox="0 0 258.23 181.52">
-<!-- figure c1-10-cargo-walk from figs/C1/c1-10-cargo-walk.py, function cargo_walk; fig:cargo-walk -->
-<metadata id="m3-figure">{"name": "c1-10-cargo-walk", "source": "figs/C1/c1-10-cargo-walk.py", "function": "cargo_walk", "labels": ["fig:cargo-walk"], "sha256": "65dc7281840023bfb572a168815fc129118b726d1885d9b10c012a8729bb8375", "alt": "A wide cell with microtubule rails running from near the central nucleus out to the edge. On one rail a motor drags a round sac in a straight smooth line towards the edge. Beside it a free small molecule has a short crooked path that doubles back and makes little progress. A 5 micrometre scale bar."}</metadata>
+<!-- figure c1-10-cargo-walk from figs/C1/c1-10-cargo-walk.py, function cargo_walk; fig:c1-10-cargo-walk -->
+<metadata id="m3-figure">{"name": "c1-10-cargo-walk", "source": "figs/C1/c1-10-cargo-walk.py", "function": "cargo_walk", "labels": ["fig:c1-10-cargo-walk"], "sha256": "65dc7281840023bfb572a168815fc129118b726d1885d9b10c012a8729bb8375", "alt": "A wide cell with microtubule rails running from near the central nucleus out to the edge. On one rail a motor drags a round sac in a straight smooth line towards the edge. Beside it a free small molecule has a short crooked path that doubles back and makes little progress. A 5 micrometre scale bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
