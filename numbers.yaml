@@ -619,3 +619,82 @@
   year: 2018
   source: baron2018
   grade: estimated
+
+# The secretory pathway
+
+- id: insulin-to-golgi-time
+  value: 30
+  unit: min
+  organism: mus-musculus
+  tissue: pancreatic beta cell
+  condition: islets of a mouse, and a rat beta-cell line, followed after a pulse of label
+  method: pulse-chase label followed by microscopy
+  year: 2023
+  source: boyer2023
+  grade: measured
+  note: The time for newly made proinsulin to reach the Golgi apparatus.
+- id: insulin-to-granule-time
+  value: 2
+  unit: h
+  organism: mus-musculus
+  tissue: pancreatic beta cell
+  condition: islets of a mouse, and a rat beta-cell line, followed after a pulse of label
+  method: pulse-chase label followed by microscopy
+  year: 2023
+  source: boyer2023
+  grade: measured
+  note: The time for labelled proinsulin to appear in young secretory granules.
+- id: proinsulin-conversion-time
+  value: 3
+  unit: h
+  organism: mus-musculus
+  tissue: pancreatic beta cell
+  condition: islets of a mouse, and a rat beta-cell line, followed after a pulse of label
+  method: pulse-chase label followed by microscopy
+  year: 2023
+  source: boyer2023
+  grade: measured
+  note: The time for most proinsulin to be cut into insulin inside the granule.
+- id: copii-vesicle-diameter
+  low: 60
+  high: 80
+  unit: nm
+  condition: COPII vesicles that leave the endoplasmic reticulum
+  method: electron microscopy, summarised in a review
+  year: 2013
+  source: verissimo2013
+  grade: measured
+  note: The range is the usual spread of COPII vesicle diameters, not a standard deviation.
+- id: insulin-granule-diameter
+  value: 250
+  unit: nm
+  organism: mus-musculus
+  tissue: MIN6 beta-cell line
+  condition: whole mature insulin granule
+  method: cryo-electron tomography
+  year: 2022
+  source: asai2022
+  grade: measured
+  note: The spread between granules is about 29 nm as one standard deviation.
+- id: insulin-granule-core-diameter
+  value: 198
+  unit: nm
+  organism: mus-musculus
+  tissue: MIN6 beta-cell line
+  condition: dense crystalline core of a mature insulin granule
+  method: cryo-electron tomography
+  year: 2022
+  source: asai2022
+  grade: measured
+  note: The spread between cores is about 41 nm as one standard deviation.
+- id: insulin-per-granule
+  value: 60000
+  unit: 1
+  organism: mus-musculus
+  tissue: MIN6 beta-cell line
+  condition: molecules of insulin in the dense core of one mature granule
+  method: estimate from the core volume and the crystal packing
+  year: 2022
+  source: asai2022
+  grade: estimated
+  note: A classic rule of thumb gives about 200,000 molecules per granule; the newer tomography gives a lower count.

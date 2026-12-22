@@ -66,6 +66,36 @@
   home: C1/14-halving-the-set
   prerequisites: [mitosis]
   first_met: S18
+- id: endoplasmic-reticulum
+  term:
+    en: endoplasmic reticulum
+    vi: lưới nội chất
+  forms:
+    en: [endoplasmic reticula]
+  home: C1/08-the-export-route
+  prerequisites: [cell]
+- id: golgi-apparatus
+  term:
+    en: Golgi apparatus
+    vi: bộ máy Golgi
+  home: C1/08-the-export-route
+  prerequisites: [endoplasmic-reticulum]
+- id: secretory-pathway
+  term:
+    en: secretory pathway
+  home: C1/08-the-export-route
+  prerequisites: [endoplasmic-reticulum, golgi-apparatus]
+- id: secretory-granule
+  term:
+    en: secretory granule
+  home: C1/08-the-export-route
+  prerequisites: [secretory-pathway]
+- id: exocytosis
+  term:
+    en: exocytosis
+    vi: xuất bào
+  home: C1/08-the-export-route
+  prerequisites: [secretory-granule]
 
 # C2 Molecular Biology of the Cell
 - id: nuclear-import
