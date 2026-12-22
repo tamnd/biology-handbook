@@ -619,3 +619,75 @@
   year: 2018
   source: baron2018
   grade: estimated
+- id: human-chromosome-number
+  value: 46
+  unit: chromosomes
+  organism: homo-sapiens
+  tissue: cultured embryonic lung and spleen cells
+  condition: somatic cells, counted at metaphase
+  method: squash of colchicine-arrested cells, chromosome count
+  year: 1956
+  source: tjio1956
+  grade: measured
+  note: 23 pairs. The modern count that replaced the earlier figure of 48.
+- id: human-genome-size
+  value: 3.055e9
+  unit: bp
+  organism: homo-sapiens
+  tissue: CHM13 hydatidiform mole cell line
+  condition: one haploid set, gapless assembly
+  method: long-read sequencing, telomere-to-telomere assembly
+  year: 2022
+  source: nurk2022
+  grade: measured
+  note: Spread over 23 chromosomes. Copied in full before each division.
+- id: hela-cell-cycle
+  value: 24
+  low: 20
+  high: 24
+  unit: h
+  organism: homo-sapiens
+  tissue: HeLa cervical cancer cell line
+  condition: standard culture
+  method: time-lapse and labelled-nucleotide tracking
+  year: 2015
+  source: milo2015
+  grade: measured
+  note: A fast human cell line. Most body cells divide far less often.
+- id: hela-mitosis-duration
+  value: 1
+  unit: h
+  organism: homo-sapiens
+  tissue: HeLa cervical cancer cell line
+  condition: standard culture
+  method: time-lapse microscopy
+  year: 2015
+  source: milo2015
+  grade: measured
+  note: M phase is the shortest phase. Interphase takes the rest.
+- id: pea-root-cell-cycle
+  value: 17
+  low: 17
+  high: 20
+  unit: h
+  organism: pisum-sativum
+  tissue: root tip meristem
+  condition: 23 degrees C
+  method: tritiated thymidine labelling and colchicine arrest
+  year: 1965
+  source: vanthof1965
+  grade: measured
+  note: A plant worked example. Temperature changes the length.
+- id: body-cell-turnover
+  value: 3.3e11
+  low: 3.1e11
+  high: 3.5e11
+  unit: cells per day
+  organism: homo-sapiens
+  tissue: whole body
+  condition: healthy adult, reference man
+  method: sum of turnover rates over cell types
+  year: 2021
+  source: sender2021
+  grade: estimated
+  note: About 330 billion new cells a day, most of them blood cells.
