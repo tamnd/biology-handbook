@@ -220,6 +220,11 @@
   dim: M L^-1 T^-2
   unit: Pa
   home: C1
+- symbol: 'n'
+  name: number of chromosome pairs
+  dim: 1
+  unit: 1
+  home: C1/14-halving-the-set
 
 # B1 Microbiology
 

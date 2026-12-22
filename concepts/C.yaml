@@ -66,6 +66,24 @@
   home: C1/14-halving-the-set
   prerequisites: [mitosis]
   first_met: S18
+- id: homologous-chromosomes
+  term:
+    en: homologous chromosomes
+  home: C1/14-halving-the-set
+  prerequisites: [chromosome]
+  first_met: S18
+- id: crossing-over
+  term:
+    en: crossing over
+  home: C1/14-halving-the-set
+  prerequisites: [homologous-chromosomes, meiosis]
+  first_met: S18
+- id: independent-assortment
+  term:
+    en: independent assortment
+  home: C1/14-halving-the-set
+  prerequisites: [homologous-chromosomes, meiosis]
+  first_met: S18
 
 # C2 Molecular Biology of the Cell
 - id: nuclear-import
