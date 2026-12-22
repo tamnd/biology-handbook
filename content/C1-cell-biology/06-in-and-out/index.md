@@ -47,7 +47,7 @@ Two questions come out of the wet salad: which way does water move, and how does
 
 Write your answers to these two questions on paper before you read on, and keep the paper. A wrong guess is useful: you will know the moment when you change your mind.
 
-1. You drop one red blood cell into pure water and one into very salty water. Draw each cell after a few minutes. Which one swells, which one shrinks, and does either one burst?
+1. You drop one red blood cell into pure water and one into salty water. Draw each cell after a few minutes. Which one swells, which one shrinks, and does either one burst?
 2. A plant cell and an animal cell, both the same size, go into the same pure water. The animal cell bursts. Does the plant cell burst too? If not, what stops it?
 
 @sec:tonicity answers both, and the lab lets you watch the plant cell yourself.

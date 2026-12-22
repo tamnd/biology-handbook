@@ -25,5 +25,5 @@ It swells, but it does not burst. The wall around it takes the pressure and push
 :::
 
 ::: misconception mis:until-equal (Water always crosses until the two sides are equal)
-Not when something can push back. In a plant cell the wall builds a pressure as the cell swells, and water stops crossing while the inside is still saltier than the outside. The flow stops when the pressure balances the osmosis, not when the concentrations match. @law:vant-hoff gives the balance.
+Not when something can push back. In a plant cell the wall builds a pressure as the cell swells, and water stops crossing while the inside is still saltier than the outside. The flow stops when the pressure balances the osmosis, not when the concentrations match. @sec:osmosis gives the balance, which @law:vant-hoff sets.
 :::

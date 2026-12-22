@@ -37,7 +37,7 @@ The sodium-potassium pump stores energy in two gradients, and the cell spends th
 - The pump holds the cell's volume. By keeping sodium out, it offsets the pull of the cell's own proteins, which would otherwise draw water in until the cell burst. A cell whose pump stops swells.
 :::
 
-So the pump is not a luxury. The third gradient use in @prin:pump-gradients closes the chapter's circle. The proteins inside a cell are themselves dissolved particles, and they make the inside pull water in, as in osmosis. Left alone, an animal cell with no wall would take up water and burst, the fate of the red blood cell in pure water. The pump, by throwing sodium out, lowers the dissolved matter inside just enough to balance the proteins. An animal cell does not have a wall like a plant. Its pump is its wall.
+So the pump is not a luxury. The third gradient use in @prin:pump-gradients closes the chapter's circle. The proteins inside a cell are themselves dissolved particles, and they make the inside pull water in, as in osmosis. Left to itself, an animal cell with no wall would take up water and burst, the fate of the red blood cell in pure water. The pump, by throwing sodium out, lowers the dissolved matter inside just enough to balance the proteins. An animal cell does not have a wall like a plant. Its pump is its wall.
 
 ::: check chk:net-charge
 Why does one turn of the pump move one net positive charge out of the cell, and which way does that push the voltage inside?

@@ -84,7 +84,7 @@ Open the data set `ion-gradients`.
 
 1. For each ion in the table, find the ratio of the outside concentration to the inside. For which ion is the ratio largest?
 2. Sodium is high outside and potassium is high inside. Which one protein builds both of these gradients at once? Name the chapter section.
-3. Calcium is about \qty{e-4}{mol/L} inside and \qty{1.2}{mol/L} outside. The table calls these rule-of-thumb numbers. Give one reason a single measured cell could differ by a lot, and say why that does not spoil the lesson.
+3. Calcium is about \qty{1e-4}{mol/L} inside and \qty{1.2}{mol/L} outside. The table calls these rule-of-thumb numbers. Give one reason a single measured cell could differ by a lot, and say why that does not spoil the lesson.
 :::
 
 ::: exercise exr:why-not-at-rest {level=3 kind=context}

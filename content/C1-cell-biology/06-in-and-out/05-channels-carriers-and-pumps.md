@@ -12,7 +12,7 @@ Three ways across. A channel is an open pipe for one kind of ion. A carrier cups
 
 ## A channel is an open pipe
 
-An **ion channel** is a protein with a narrow pore through the middle. When the channel is open, ions of one chosen kind stream through, down their gradient, as fast as they can line up. Nothing binds and nothing turns. Because there is no slow step, a channel is very fast: an open channel passes about \qty{1e7}{} ions each second, which is roughly one millionth of a millionth of an ampere of current [@milo2015]. Most channels are not open all the time. A gate opens and shuts them, in answer to a voltage, a pull, or a molecule that binds, and that gating is how a nerve or a muscle works. Volume N builds on it.
+An **ion channel** is a protein with a narrow pore through the middle. When the channel is open, ions of one chosen kind stream through, down their gradient, as fast as they can line up. Nothing binds and nothing turns. Because there is no slow step, a channel is fast: an open channel passes about \qty{1e7}{} ions each second, which is roughly one millionth of a millionth of an ampere of current [@milo2015]. Most channels are not open all the time. A gate opens and shuts them, in answer to a voltage, a pull, or a molecule that binds, and that gating is how a nerve or a muscle works. Volume N builds on it.
 
 The pore is choosy. A potassium channel passes potassium ions about a thousand times better than the smaller sodium ion, by holding each potassium ion for an instant in a cage of the right size that a sodium ion fits too loosely. So a channel can be both fast and selective.
 
@@ -37,7 +37,7 @@ Both the channel and the carrier run downhill. Neither can make the inside of a 
 
 ## A pump builds a difference
 
-A **pump** moves a substance across the membrane against its gradient, from the sparse side to the crowded side, uphill. Water does not run uphill on its own, and nor does an ion. So a pump must spend energy, usually by splitting the cell's fuel molecule ATP. The moving of a substance against its gradient, paid for with energy, is **active transport**.
+A pump moves a substance across the membrane against its gradient, from the sparse side to the crowded side, uphill. Water does not run uphill on its own, and nor does an ion. So a pump must spend energy, usually by splitting the cell's fuel molecule ATP. The moving of a substance against its gradient, paid for with energy, is **active transport**.
 
 A pump is what makes the inside of a cell unlike the sea. Open the data set `ion-gradients` and look at the four main ions.
 
@@ -48,7 +48,7 @@ A pump is what makes the inside of a cell unlike the sea. Open the data set `ion
 | Chloride | 10 | 110 | out | about 11 |
 | Calcium (free) | 0.0001 | 1.2 | out | about 12,000 |
 
-Each number is the amount for a typical mammalian cell, gathered in a review [@kontopidis2025]. None of these gradients would last a day on its own. Left alone, sodium would leak in through channels and potassium would leak out, until the two sides matched. The gradients last because pumps run all the time to rebuild them. The next section follows the pump that holds the first two rows of the table, the sodium-potassium pump, and puts a real rate and a real cost on it.
+Each number is the amount for a typical mammalian cell, gathered in a review [@kontopidis2025]. None of these gradients would last a day on its own. Left to themselves, sodium would leak in through channels and potassium would leak out, until the two sides matched. The gradients last because pumps run all the time to rebuild them. The next section follows the pump that holds the first two rows of the table, the sodium-potassium pump, and puts a real rate and a real cost on it.
 
 ::: compare cmp:three-ways (Channel against carrier against pump)
 | | Channel | Carrier | Pump |

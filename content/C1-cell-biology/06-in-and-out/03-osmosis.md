@@ -18,7 +18,7 @@ This flow of water across a selectively permeable membrane, from the side with m
 
 ## How hard does the water push?
 
-Water keeps crossing to the salty side, so that side gains volume and its level rises, as in @fig:osmosis-u-tube. The rising column is heavier and presses back. Water stops crossing, on balance, when the push of the extra height just matches the osmotic flow. The pressure that must be put on the salty side to stop the net flow of water is the **osmotic pressure**, written $\Pi$.
+Water keeps crossing to the salty side, so that side gains volume and its level rises, as in @fig:osmosis-u-tube. The rising column is heavier and presses back. Water stops crossing, on balance, when the push of the extra height just matches the osmotic flow. The pressure that must be put on the salty side to stop the net flow of water is the osmotic pressure, written $\Pi$.
 
 ::: figure fig:osmosis-u-tube {fig=c1-06-osmosis-u-tube width=0.8 alt="A U-shaped tube with a membrane across the bottom bend. The right arm holds salt water and its level has risen; the left arm holds pure water and its level has fallen. A bracket marks the height difference as the osmotic pressure. A thin crooked arrow shows water still crossing to the right at the membrane."}
 An osmometer. Water crosses to the salty right arm, and its column rises until the weight of the extra height stops the net flow. The height measures the osmotic pressure of the salt water.
@@ -42,7 +42,7 @@ Plant scientists fold the osmotic pull and the pressure of the cell wall into on
 
 ## The membrane has water gates
 
-Water crosses the oil of the membrane on its own, but slowly. Many cells that must move a lot of water fast, such as those of the kidney and the red blood cell, carry a protein that is a dedicated hole for water, the water channel **aquaporin-1**. The hole is so narrow that water molecules go through in single file, as in @fig:aquaporin, and nothing with charge fits. How do we know such a protein exists, and that it carries water and not ions?
+Water crosses the oil of the membrane on its own, but slowly. Many cells that must move a lot of water fast, such as those of the kidney and the red blood cell, carry a protein that is a dedicated hole for water, the water channel aquaporin-1. The hole is so narrow that water molecules go through in single file, as in @fig:aquaporin, and nothing with charge fits. How do we know such a protein exists, and that it carries water and not ions?
 
 ::: evidence ev:aquaporin (Is there a protein that is a water channel?)
 *Question.* A protein of unknown job, called CHIP28, sits in the membrane of the red blood cell in great numbers. Is it a channel for water?

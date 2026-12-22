@@ -14,7 +14,7 @@ This sorting, by which a membrane passes some substances freely and holds others
 
 ## How fast does it cross?
 
-To turn "fast" and "slow" into numbers, measure the flow. Put a higher concentration of a substance on one side of a membrane than on the other, and it diffuses across to even them out. The **flow** $J$ is the amount that crosses one square metre in one second.
+To turn "fast" and "slow" into numbers, measure the flow. Put a higher concentration of a substance on one side of a membrane than on the other, and it diffuses across to even them out. The flow $J$ is the amount that crosses one square metre in one second.
 
 ::: model mod:permeation (The flow across a membrane) {scope="a substance that crosses the oil by diffusion, with the same concentration kept on each side"}
 The flow is set by two things: how far apart the two concentrations are, and how well the substance crosses this membrane. Call the difference in concentration $\Delta c$, and put all the rest into one number for the substance and the membrane, the permeability $P_\mathrm{m}$. Then

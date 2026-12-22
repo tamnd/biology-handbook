@@ -214,7 +214,7 @@ Rest with the surroundings is the state of a cell that is no longer holding anyt
 :::
 
 ::: hint exr:pump-energy
-Take a fifth and a third of \qty{100}{W} for the range, then divide a power in J/s by the energy per mole in J/mol to get moles per second. For the doubts, think about which two numbers you took from a book as a single figure when each is really a range.
+Take a fifth and a third of \qty{100}{W} for the range, then divide a power in J/s by the energy per mole in J/mol to get moles per second. For the doubts, think about which two numbers you took from a book as a single figure when each is a range.
 :::
 
 ::: answer exr:single-file

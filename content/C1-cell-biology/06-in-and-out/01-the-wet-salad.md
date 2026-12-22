@@ -22,7 +22,7 @@ So the water comes out of the cells. The salt stays outside: taste a slice and t
 
 ## A quick look back at diffusion
 
-In Chapter 2 you met [[diffusion]]: molecules in water never stop moving, and their random knocking spreads them from where they are crowded to where they are not. Drop ink in water and it spreads, with no pump and no plan, because there are more ink molecules in the dark patch to wander out of it than there are elsewhere to wander in.
+In Chapter 2 you met [[diffusion>]]: molecules in water never stop moving, and their random knocking spreads them from where they are crowded to where they are not. Drop ink in water and it spreads, with no pump and no plan, because there are more ink molecules in the dark patch to wander out of it than there are elsewhere to wander in.
 
 Water does the same. In a glass of salt water the water molecules wander just as freely as in pure water. There are only slightly fewer of them in each spoonful, because the salt takes up some of the room. Keep that picture: @sec:osmosis builds osmosis straight out of it.
 

@@ -1,5 +1,5 @@
 ---
-title: Tonicity: what salt water does to a cell
+title: "Tonicity: what salt water does to a cell"
 ---
 
 Osmosis says which way water goes. Now put a whole cell in water and ask what happens to it. The answer turns on one comparison: is there more dissolved matter outside the cell, or inside? The effect of the outside solution on the cell, whether it makes the cell gain water, lose water, or neither, is its **tonicity**.
@@ -23,7 +23,7 @@ A red blood cell has only its membrane to hold it. In hypotonic water it swells,
 This is not a point only for the laboratory.
 
 ::: case case:drip (Why a drip is salty, not pure water)
-A patient who has lost fluid needs water put straight into a vein. It is never pure water. Pure water is strongly hypotonic to the blood cells: poured among them, it would make them swell and burst, and the freed contents can harm the kidneys. The common fluid instead holds \qty{9}{g} of common salt in each litre, which is \qty{0.154}{mol/L} of salt, or about \qty{308}{mol/m^3} of particles once the salt splits in two. That is a close match to the \qty{285}{mol/m^3} of blood, so the cells keep their shape. The figure 0.9 percent of salt by mass is chosen for this match. This explains a clinical rule. It is not medical advice.
+A patient who has lost fluid needs water put straight into a vein. It is never pure water. Pure water is strongly hypotonic to the blood cells: poured among them, it would make them swell and burst, and the freed contents can harm the kidneys. The common fluid instead holds \qty{9}{g} of common salt in each litre, which is \qty{0.154}{mol/L} of salt, or about \qty{308}{mol/m^3} of particles once the salt splits in two [@patel2025]. That is a close match to the \qty{285}{mol/m^3} of blood, so the cells keep their shape. The figure 0.9 percent of salt by mass is chosen for this match. This explains a clinical rule. It is not medical advice.
 :::
 
 ## A plant cell has a wall
@@ -47,7 +47,7 @@ In hypertonic water, such as the brine on the cucumber, water leaves the plant c
 | What holds the cell | The membrane alone | The wall takes the pressure |
 :::
 
-So the wall turns a danger into a use. The very swelling that kills a red blood cell is what a plant lives on. A land plant is held up by water pressed against millions of walls. Take the water away and it folds.
+So the wall turns a danger into a use. The swelling that kills a red blood cell is what a plant lives on. A land plant is held up by water pressed against millions of walls. Take the water away and it folds.
 
 ::: check chk:wilted-lettuce
 Limp lettuce goes crisp again in cold water. Which way does water move, what is the water doing to the cells, and why does the leaf grow firm and not burst?
