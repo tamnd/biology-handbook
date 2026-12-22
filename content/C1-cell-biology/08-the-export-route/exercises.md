@@ -5,7 +5,7 @@ title: Exercises
 One star means a short problem, and three stars mean a small project. Write the numbers with their units, and ask of each result: can this be true of a living cell?
 
 ::: exercise exr:floats-out {level=1 kind=context}
-A friend says: "Insulin is small, so it just slips out through the skin of the cell." Answer in three sentences. Say what is wrong, say how insulin really leaves, and name the step at which it finally crosses the cell membrane.
+A friend says: "Insulin is small, so it just slips out through the skin of the cell." Answer in three sentences. Say what is wrong, say how insulin leaves, and name the step at which it finally crosses the cell membrane.
 :::
 
 ::: exercise exr:name-stations {level=1 kind=context}
@@ -24,7 +24,7 @@ The ribosome makes preproinsulin, 110 amino acids. The signal piece is 24 amino 
 A beta cell is a ball \qty{10}{\micro m} across. A protein in the cytosol has $D = \qty{10}{\micro m^2/s}$. Use $t = L^2/(2D)$.
 
 1. How long would the protein take to diffuse across the cell?
-2. The real journey from the endoplasmic reticulum to a grain takes about \qty{2}{h}. By what factor is the real journey longer than the diffusion time?
+2. The real trip from the endoplasmic reticulum to a grain takes about \qty{2}{h}. By what factor is the real trip longer than the diffusion time?
 3. In one sentence, say what the extra time is spent on.
 :::
 
@@ -111,7 +111,7 @@ A change in the insulin gene makes a proinsulin that cannot fold. Trace the chai
 ::: exercise exr:insulin-per-day {level=3 kind=estimation}
 A healthy adult secretes roughly 30 units of insulin a day, where one clinical unit is about \qty{35}{\micro g}. The molar mass of insulin is about \qty{5800}{g/mol}.
 
-1. Estimate the number of insulin molecules secreted in a day. Use that one mole is \num{6.0e23} molecules.
+1. Estimate the number of insulin molecules secreted in a day. Use that one mole is $6.0 \times 10^{23}$ molecules.
 2. If one grain holds about 60,000 molecules, how many grains is that in a day?
 3. The pancreas has on the order of a million islets, each with a few thousand beta cells. Is the number of grains per cell per day reasonable next to a store of about 10,000 grains? Say what you assume.
 :::

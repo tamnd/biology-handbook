@@ -8,7 +8,7 @@ title: Solutions
 1. A membrane is a double layer of lipid molecules, with proteins set in it. The oily middle of the layer blocks large and charged molecules, so a protein cannot cross it freely and stays on one side.
 2. The order of the amino acids comes from the messenger RNA, which is copied from the gene in the DNA.
 3. There are 1,000 nanometres in a micrometre, so \qty{250}{nm} is \qty{0.25}{\micro m}.
-4. Slow by comparison. Five seconds is tiny next to two hours, which is \qty{7200}{s}. So the journey takes far longer than diffusion would need, which means the time is not spent travelling.
+4. Slow by comparison. Five seconds is tiny next to two hours, which is \qty{7200}{s}. So the trip takes far longer than diffusion would need, which means the time is not spent travelling.
 :::
 
 ## Check yourself
@@ -50,7 +50,7 @@ Diffusion would carry a protein across the cell in about five seconds, so the ce
 :::
 
 ::: answer chk:store-use
-With a store the cell can release a large burst of insulin within a minute of the blood sugar rising. A cell making the hormone fresh could not, because the journey from the endoplasmic reticulum to a grain takes about two hours.
+With a store the cell can release a large burst of insulin within a minute of the blood sugar rising. A cell making the hormone fresh could not, because the trip from the endoplasmic reticulum to a grain takes about two hours.
 :::
 
 ::: answer chk:dense-core
@@ -143,13 +143,13 @@ About \qty{8.2e6}{nm^3} and \qty{4.2e6}{nm^3}; about 51 percent; no, by these nu
 :::
 
 ::: answer exr:grains-per-cell
-About \qty{6e8}{} molecules; about 1.7 percent; a store lets the cell answer within a minute, far faster than the two-hour journey to make fresh insulin.
+About \qty{6e8}{} molecules; about 1.7 percent; a store lets the cell answer within a minute, far faster than the two-hour trip to make fresh insulin.
 :::
 
 ::: solution exr:grains-per-cell
 1. $10000 \times 60000 = \qty{6e8}{}$ insulin molecules in store.
 2. The share released is $\qty{1e7}{}/\qty{6e8}{} = 0.017$, about 1.7 percent of the store.
-3. The body needs insulin within a minute of a meal, but the journey from the endoplasmic reticulum to a grain takes about two hours. A ready store lets the cell release a burst at once and refill it slowly, which a cell making fresh hormone could not do.
+3. The body needs insulin within a minute of a meal, but the trip from the endoplasmic reticulum to a grain takes about two hours. A ready store lets the cell release a burst at once and refill it slowly, which a cell making fresh hormone could not do.
 :::
 
 ::: answer exr:copii-vs-granule

@@ -2,11 +2,11 @@
 title: Summary
 ---
 
-- A protein for export is made straight into the endoplasmic reticulum, led by a signal sequence, and it stays inside a membrane for its whole journey. Proteins for the membrane, the Golgi apparatus and the lysosome enter the same way (@prin:er-gateway).
+- A protein for export is made straight into the endoplasmic reticulum, led by a signal sequence, and it stays inside a membrane for its whole trip. Proteins for the membrane, the Golgi apparatus and the lysosome enter the same way (@prin:er-gateway).
 - Inside the endoplasmic reticulum insulin folds and forms three disulfide bonds, two between its A and B parts and one inside the A part. Only a folded protein is passed on; a protein that cannot fold is held back and broken up (@prin:quality-check).
 - The ribosome makes preproinsulin, 110 amino acids. The signal piece is cut in the endoplasmic reticulum to give proinsulin, and the C part is cut in the grain. The finished hormone is the A part, 21 amino acids, and the B part, 30, held by the disulfide bonds (@ex:insulin-pieces).
 - Small COPII vesicles, \qty{60}{nm} to \qty{80}{nm} across, carry proinsulin from the endoplasmic reticulum to the Golgi apparatus, the central station where sugar chains are trimmed and the roads later part (@sec:the-journey-and-the-clock).
-- The journey from the endoplasmic reticulum to a finished grain takes about \qty{2}{h}, and the cut from proinsulin to insulin about \qty{3}{h}. The cell is only about \qty{10}{\micro m} across, so almost none of this time is travel: it is folding, processing, packing and cutting (@ev:the-journey, @ex:travel-vs-wait).
+- The trip from the endoplasmic reticulum to a finished grain takes about \qty{2}{h}, and the cut from proinsulin to insulin about \qty{3}{h}. The cell is only about \qty{10}{\micro m} across, so almost none of this time is travel: it is folding, processing, packing and cutting (@ev:the-journey, @ex:travel-vs-wait).
 - At the trans Golgi apparatus insulin is packed into a secretory granule about \qty{250}{nm} across, where enzymes cut proinsulin into insulin and C-peptide and the insulin packs into a dense crystal with zinc. One grain holds on the order of 60,000 insulin molecules (@ev:granule).
 - A grain waits near the membrane and empties into the blood by exocytosis only when blood sugar rises. This is regulated secretion. A steady stream with no store and no signal is constitutive secretion (@cmp:two-secretions, @mech:insulin-journey).
 - Going out is the default. A lysosome enzyme is turned off the road by a mannose-6-phosphate tag, read by a receptor at the trans Golgi apparatus. Mouse cells with no reader send 85 percent or more of these enzymes out instead (@ev:sorting).
@@ -33,7 +33,7 @@ The chapter in one picture. Cover the labels and name each station, the tag at t
 
 | Symbol | Meaning | Unit | Section |
 | --- | --- | --- | --- |
-| $t$ | time of a journey or a step | s | @sec:the-journey-and-the-clock |
+| $t$ | time of a trip or a step | s | @sec:the-journey-and-the-clock |
 | $L$ | distance a cargo must cross | m | @sec:the-journey-and-the-clock |
 | $D$ | diffusion coefficient | m²/s | @sec:the-journey-and-the-clock |
 | $N$ | number of molecules or of grains | 1 | @sec:packing-and-release |
@@ -45,7 +45,7 @@ Close the book and answer on paper. The last three questions go back to earlier 
 ::: check chk:recall
 1. Name the four stations of the export route in order, from where insulin is made to where it leaves the cell.
 2. Why is a protein for export made into the endoplasmic reticulum and not in the open cytosol?
-3. The journey takes about two hours in a cell ten micrometres across. Where does the time go, if not in travel?
+3. The trip takes about two hours in a cell ten micrometres across. Where does the time go, if not in travel?
 4. How wide is an insulin storage grain, and roughly how many insulin molecules does one hold?
 5. What marks a soluble protein for the lysosome, and what happens to such a protein if the mark is never added?
 6. What is the difference between regulated and constitutive secretion?

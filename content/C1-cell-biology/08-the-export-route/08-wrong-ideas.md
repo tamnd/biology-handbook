@@ -12,8 +12,8 @@ A small hormone, it seems, could just slip through the skin of the cell. But the
 The ribosome does not make the finished hormone. It makes a longer chain, preproinsulin, with a signal piece at the front and a middle C part. The signal piece is cut in the endoplasmic reticulum and the C part in the grain. What reaches the blood is about half of the chain that was made. @sec:folding-and-the-quality-check counts the pieces.
 :::
 
-::: misconception mis:slow-because-big (The journey is slow because the cell is too big for diffusion)
-The cell is small, and a protein would diffuse across it in a few seconds. The journey takes about two hours all the same. The time is spent folding, passing through the Golgi apparatus, packing and cutting, not travelling. @sec:the-journey-and-the-clock has the numbers.
+::: misconception mis:slow-because-big (The trip is slow because the cell is too big for diffusion)
+The cell is small, and a protein would diffuse across it in a few seconds. The trip takes about two hours all the same. The time is spent folding, passing through the Golgi apparatus, packing and cutting, not travelling. @sec:the-journey-and-the-clock has the numbers.
 :::
 
 ::: misconception mis:protein-knows (A protein knows where it must go)

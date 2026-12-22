@@ -8,7 +8,7 @@ A hormone cell of the pancreas has one main job: to make insulin and to send it 
 A beta cell of a pancreatic islet. The folded network near the nucleus is the rough endoplasmic reticulum, dotted with ribosomes. The dark grains are stores of insulin. Not to scale.
 :::
 
-The answer is that a protein for export is never let loose in the open cytosol. It is built straight into a closed space inside the cell, and it stays inside a membrane for the whole journey. That space is the inside of the **endoplasmic reticulum**, a single folded sheet of membrane that spreads through the cell and joins the envelope of the nucleus. Part of it is covered with ribosomes and looks rough in the electron microscope, as in @fig:rough-er. This is the [rough endoplasmic reticulum]{.idx}, and it is where proteins for export are made.
+The answer is that a protein for export is never let loose in the open cytosol. It is built straight into a closed space inside the cell, and it stays inside a membrane for the whole trip. That space is the inside of the **endoplasmic reticulum**, a single folded sheet of membrane that spreads through the cell and joins the envelope of the nucleus. Part of it is covered with ribosomes and looks rough in the electron microscope, as in @fig:rough-er. This is the [rough endoplasmic reticulum]{.idx}, and it is where proteins for export are made.
 
 ::: figure fig:rough-er {fig=c1-08-rough-er width=0.7 alt="A stack of flat parallel membrane sheets, each studded on its outer face with small dark dots. The dots are ribosomes. Between the sheets is a narrow space marked as the inside."}
 The rough endoplasmic reticulum. The dots on the outer face are ribosomes making protein. The chain goes into the narrow space between the sheets, not into the cytosol around them. Drawing of an electron micrograph; not to scale.
@@ -33,7 +33,7 @@ The signal piece has done its work, and it is cut away. What matters now is that
 
 ## One door for many roads
 
-Not only proteins for export go in this way. A protein that will sit in a membrane, a protein for the Golgi apparatus, a protein for the lysosome, and a protein for the outside all begin at the same door. They share the first part of the road and part only later. This is why the endoplasmic reticulum is the gateway of a whole system, not a station for insulin alone.
+Not only proteins for export go in this way. A protein that will sit in a membrane, a protein for the Golgi apparatus, a protein for the lysosome, and a protein for the outside all begin at the same door. They share the first part of the road and part only later. This is why the endoplasmic reticulum is the gateway of a whole system, not a station for insulin only.
 
 ::: principle prin:er-gateway (The endoplasmic reticulum is the gateway of the export route) {scope="proteins with a signal sequence in eukaryotic cells" evidence=ev:the-journey}
 A protein that carries a signal sequence is made straight into the endoplasmic reticulum, sealed inside a membrane from the first. Proteins for export, for the cell membrane, for the Golgi apparatus and for the lysosome all enter here and share the early road. A protein with no such address stays in the cytosol.

@@ -215,7 +215,7 @@
     vi: mannose 6-phosphate
   formula: C6H13O9P
   molar_mass: 260.14
-  pubchem: 439280
+  pubchem: 65127
   hint: the sugar tag that marks a soluble protein for the lysosome
 - id: nadh
   kind: small molecule
@@ -435,7 +435,6 @@
     vi: C-peptide insulin
   gene: INS
   organism: homo-sapiens
-  length: 31
   uniprot: P01308
   hgnc: HGNC:6081
   hint: the middle part cut from proinsulin and released with insulin
@@ -655,7 +654,6 @@
     vi: proinsulin
   gene: INS
   organism: homo-sapiens
-  length: 86
   uniprot: P01308
   hgnc: HGNC:6081
   hint: the single chain that folds and is then cut into insulin and C-peptide

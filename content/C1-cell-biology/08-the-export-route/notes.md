@@ -31,6 +31,6 @@ The machinery that buds and steers the vesicles of this chapter, the coats, the 
 
 - Palade mapped the secretory pathway in gland cells and named its stations [@palade1975].
 - Steiner found that insulin is made as a longer chain, proinsulin [@steiner1967].
-- Boyer and co-workers timed the journey of proinsulin from the endoplasmic reticulum to a grain in living beta cells [@boyer2023].
+- Boyer and co-workers timed the trip of proinsulin from the endoplasmic reticulum to a grain in living beta cells [@boyer2023].
 - Asai and co-workers measured the size of an insulin grain and the crystal in its core, and counted the molecules [@asai2022].
 - Kasper and co-workers showed that cells with no reader for the mannose-6-phosphate tag send their lysosome enzymes out [@kasper1996].

@@ -115,7 +115,7 @@ Một thay đổi trong gene insulin tạo ra một proinsulin không gấp đư
 ::: exercise exr:insulin-per-day {level=3 kind=estimation}
 Một người lớn khoẻ mạnh tiết khoảng 30 đơn vị insulin mỗi ngày, trong đó một đơn vị lâm sàng là khoảng \qty{35}{\micro g}. Khối lượng mol của insulin là khoảng \qty{5800}{g/mol}.
 
-1. Hãy ước lượng số phân tử insulin tiết ra trong một ngày. Hãy dùng rằng một mol là \num{6.0e23} phân tử.
+1. Hãy ước lượng số phân tử insulin tiết ra trong một ngày. Hãy dùng rằng một mol là $6.0 \times 10^{23}$ phân tử.
 2. Nếu một hạt chứa khoảng 60,000 phân tử, thì đó là bao nhiêu hạt trong một ngày?
 3. Tuyến tuỵ có bậc một triệu tiểu đảo, mỗi tiểu đảo có vài ngàn tế bào beta. Số hạt mỗi tế bào mỗi ngày có hợp lí so với một kho khoảng 10,000 hạt không? Hãy nói bạn giả định gì.
 :::

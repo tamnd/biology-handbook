@@ -6,7 +6,7 @@ This chapter says that a protein with an address is found along the export route
 
 ## Which proteins live on the route?
 
-::: lab lab:protein-places (Where does each protein live?) {kind=data minutes=60}
+::: lab lab:protein-places (Where does each protein live?) {kind=data data=human-protein-atlas minutes=60}
 *Question.* For a list of proteins, which ones are found along the export route, and which stay in the cytosol? Do the proteins on the route carry a signal sequence, as the chapter predicts?
 
 *Your prediction.* Before you open the atlas, read the nine proteins in the table below and their one-line jobs. For each, write down where you expect it to live: "on the route" (endoplasmic reticulum, Golgi apparatus, vesicles or secreted) or "cytosol". Write your reason in three words.

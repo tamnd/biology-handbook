@@ -6,7 +6,7 @@ At the trans side of the Golgi apparatus insulin is nearly home, but it is not y
 
 ## Into a grain
 
-At the trans side the proinsulin is packed into a **secretory granule**, a bag of membrane larger and denser than the little transport vesicles of the journey. Inside the grain two enzymes cut the proinsulin: they remove the C part and leave the finished insulin, the A and B parts held by their disulfide bonds. The free C part, called C-peptide, stays in the grain and is released with the insulin, so a doctor can measure it to tell how much insulin a person's own cells have made.
+At the trans side the proinsulin is packed into a **secretory granule**, a bag of membrane larger and denser than the little transport vesicles of the route. Inside the grain two enzymes cut the proinsulin: they remove the C part and leave the finished insulin, the A and B parts held by their disulfide bonds. The free C part, called C-peptide, stays in the grain and is released with the insulin, so a doctor can measure it to tell how much insulin a person's own cells have made.
 
 Inside the grain the insulin does not stay loose. With the help of zinc and calcium, insulin molecules pack together into tight, regular crystals. This is why a grain has a dark, dense core in the electron microscope. Packing the hormone as a solid lets the cell store a great deal of it in a small space, ready for a fast release.
 
@@ -15,7 +15,7 @@ Inside the grain the insulin does not stay loose. With the help of zinc and calc
 
 *Method.* Researchers froze beta cells of a mouse cell line and looked at single grains with two kinds of electron microscope. One kind gave the width of the whole grain. The other gave a sharp view of the crystal in the core, so that the spacing of the insulin molecules in the crystal could be read and the number in the core worked out.
 
-*Control.* The spacing in the core matched the known crystal of zinc-insulin, so the dense core really is a crystal of the hormone and not some other dense matter.
+*Control.* The spacing in the core matched the known crystal of zinc-insulin, so the dense core is a crystal of the hormone and not some other dense matter.
 
 *Result.* A whole grain was about \qty{250}{nm} across, and the dense core about \qty{200}{nm} [@asai2022]. From the size of the core and the spacing of the crystal, one grain held about 60,000 insulin molecules. An older estimate, from the 1980s, gave about 200,000 for a human grain, so the exact count is still open; but the order of magnitude, tens to hundreds of thousands, is clear.
 

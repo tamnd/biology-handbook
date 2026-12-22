@@ -16,7 +16,7 @@ The bags fuse together just past the endoplasmic reticulum and deliver their loa
 The Golgi apparatus. Cargo enters at the cis side from the endoplasmic reticulum, passes through the stack while its sugar chains are trimmed and added to, and leaves at the trans side. Not to scale.
 :::
 
-## How long does the journey take?
+## How long does the trip take?
 
 Here is the surprise. The whole trip, from the endoplasmic reticulum to a finished grain of insulin, takes about two hours. The cell is only about \qty{10}{\micro m} across, and a protein diffuses that far in a few seconds. So almost none of the two hours is spent travelling. The time goes into folding, into the slow passage through the Golgi apparatus, into packing, and into the cut that turns proinsulin into insulin. We can now measure these times in a living cell.
 
@@ -29,7 +29,7 @@ Here is the surprise. The whole trip, from the endoplasmic reticulum to a finish
 
 *Result.* The batch reached the Golgi region within about \qty{30}{min} of release, and it reached the storage grains within about \qty{2}{h}. The cut from proinsulin to insulin was complete after about \qty{3}{h} [@boyer2023]. The work was done in beta cells of mouse islets and in a rat beta-cell line.
 
-*Rules out.* It rules out the idea that the journey is slow because the cargo travels slowly across the cell. The travel is quick; the time is spent being folded, carried through the Golgi apparatus, packed and cut.
+*Rules out.* It rules out the idea that the trip is slow because the cargo travels slowly across the cell. The travel is quick; the time is spent being folded, carried through the Golgi apparatus, packed and cut.
 
 *Open.* The times are from beta cells of rodents, and a hooked, tagged proinsulin is not exactly the cell's own. A human beta cell may differ in detail.
 :::
@@ -37,10 +37,10 @@ Here is the surprise. The whole trip, from the endoplasmic reticulum to a finish
 ::: example ex:travel-vs-wait (Where do the two hours go?)
 Take the beta cell to be a ball \qty{10}{\micro m} across, so a cargo must move at most about \qty{10}{\micro m}. A protein in the cytosol has a diffusion coefficient near \qty{10}{\micro m^2/s} (Chapter 2). By the law of diffusion the time to cross is about
 $$ t = \frac{L^2}{2D} = \frac{(\qty{10}{\micro m})^2}{2 \cdot \qty{10}{\micro m^2/s}} = \qty{5}{s}. $$
-Even carried in a slow vesicle at, say, \qty{0.1}{\micro m/s}, the trip of \qty{10}{\micro m} would take \qty{100}{s}, under two minutes. The measured journey is about \qty{2}{h}, which is \qty{7200}{s}. So travel is at most a few percent of the time. The rest is the work done at each station. The road is not long; it is careful.
+Even carried in a slow vesicle at, say, \qty{0.1}{\micro m/s}, the trip of \qty{10}{\micro m} would take \qty{100}{s}, under two minutes. The measured trip is about \qty{2}{h}, which is \qty{7200}{s}. So travel is at most a few percent of the time. The rest is the work done at each station. The road is not long; it is careful.
 :::
 
-So the clock of the secretory pathway runs on the work, not on the distance. This is a good place to recall Chapter 2: a cell this small never waits on diffusion to carry a protein across it. When a cell takes two hours over a journey of ten micrometres, it is doing something to the cargo, not merely moving it.
+So the clock of the secretory pathway runs on the work, not on the distance. This is a good place to recall Chapter 2: a cell this small never waits on diffusion to carry a protein across it. When a cell takes two hours over a trip of ten micrometres, it is doing something to the cargo, not merely moving it.
 
 ::: check chk:why-vesicle
 Proinsulin is carried from station to station inside small bags of membrane, not released into the cytosol and recaptured. Give one reason why the cell keeps it inside a membrane the whole way.
@@ -51,5 +51,5 @@ The batch of proinsulin reaches the Golgi region in about \qty{30}{min} but the 
 :::
 
 ::: check chk:recall-diffusion
-A friend says the insulin journey is slow because the cell is too big for diffusion. Use the number from @ex:travel-vs-wait to say what is wrong with this, in one sentence.
+A friend says the insulin trip is slow because the cell is too big for diffusion. Use the number from @ex:travel-vs-wait to say what is wrong with this, in one sentence.
 :::

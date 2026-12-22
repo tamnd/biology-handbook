@@ -72,29 +72,29 @@
     vi: lưới nội chất
   forms:
     en: [endoplasmic reticula]
-  home: C1/08-the-export-route
+  home: C1/08-the-export-route/01-a-protein-made-for-export
   prerequisites: [cell]
 - id: golgi-apparatus
   term:
     en: Golgi apparatus
     vi: bộ máy Golgi
-  home: C1/08-the-export-route
+  home: C1/08-the-export-route/03-the-journey-and-the-clock
   prerequisites: [endoplasmic-reticulum]
 - id: secretory-pathway
   term:
     en: secretory pathway
-  home: C1/08-the-export-route
+  home: C1/08-the-export-route/03-the-journey-and-the-clock
   prerequisites: [endoplasmic-reticulum, golgi-apparatus]
 - id: secretory-granule
   term:
     en: secretory granule
-  home: C1/08-the-export-route
+  home: C1/08-the-export-route/04-packing-and-release
   prerequisites: [secretory-pathway]
 - id: exocytosis
   term:
     en: exocytosis
     vi: xuất bào
-  home: C1/08-the-export-route
+  home: C1/08-the-export-route/04-packing-and-release
   prerequisites: [secretory-granule]
 
 # C2 Molecular Biology of the Cell

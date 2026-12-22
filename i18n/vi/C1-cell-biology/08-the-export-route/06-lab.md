@@ -10,7 +10,7 @@ Chương này nói rằng một protein có địa chỉ thì được tìm th�
 
 ## Protein nào cư trú trên con đường?
 
-::: lab lab:protein-places (Mỗi protein cư trú ở đâu?) {kind=data minutes=60}
+::: lab lab:protein-places (Mỗi protein cư trú ở đâu?) {kind=data data=human-protein-atlas minutes=60}
 *Câu hỏi.* Với một danh sách protein, protein nào được tìm thấy dọc con đường xuất khẩu, và protein nào ở lại trong bào tương? Các protein trên con đường có mang một trình tự tín hiệu, như chương này dự đoán, không?
 
 *Dự đoán của bạn.* Trước khi bạn mở tập bản đồ, hãy đọc chín protein trong bảng dưới đây và công việc một dòng của chúng. Với mỗi protein, hãy viết ra nơi bạn mong nó cư trú: "trên con đường" (lưới nội chất, bộ máy Golgi, các túi hoặc được tiết ra) hoặc "bào tương". Hãy viết lí do của bạn trong ba từ.

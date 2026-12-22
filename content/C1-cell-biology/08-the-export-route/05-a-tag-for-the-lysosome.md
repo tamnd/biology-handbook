@@ -61,5 +61,5 @@ In I-cell disease the lysosome enzymes are found at high level in the blood, yet
 :::
 
 ::: check chk:fix-worker
-A friend says I-cell disease must be caused by broken lysosome enzymes. Using @case:i-cell, say why this is wrong and what is really broken.
+A friend says I-cell disease must be caused by broken lysosome enzymes. Using @case:i-cell, say why this is wrong and what is broken.
 :::
