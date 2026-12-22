@@ -107,6 +107,7 @@
 - id: selective-permeability
   term:
     en: selective permeability
+    vi: tính thấm chọn lọc
   home: C1/06-in-and-out/02-across-the-membrane
   prerequisites: [diffusion]
 - id: amphipathic
@@ -144,21 +145,25 @@
 - id: tonicity
   term:
     en: tonicity
+    vi: tính trương
   home: C1/06-in-and-out/04-tonicity
   prerequisites: [osmosis]
 - id: facilitated-diffusion
   term:
     en: facilitated diffusion
+    vi: khuếch tán tăng cường
   home: C1/06-in-and-out/05-channels-carriers-and-pumps
   prerequisites: [diffusion, selective-permeability]
 - id: ion-channel
   term:
     en: ion channel
+    vi: kênh ion
   home: C1/06-in-and-out/05-channels-carriers-and-pumps
   prerequisites: [facilitated-diffusion]
 - id: carrier-protein
   term:
     en: carrier protein
+    vi: protein mang
   home: C1/06-in-and-out/05-channels-carriers-and-pumps
   prerequisites: [facilitated-diffusion]
 - id: active-transport
@@ -171,6 +176,7 @@
 - id: sodium-potassium-pump
   term:
     en: sodium-potassium pump
+    vi: bơm sodium-potassium
   home: C1/06-in-and-out/06-the-sodium-pump
   prerequisites: [active-transport]
 - id: mitosis

@@ -931,6 +931,33 @@ entries:
     vi: thẩm thấu
     home: C1
     source: GDPT 2018
+  - en: selective permeability
+    vi: tính thấm chọn lọc
+    home: C1
+    source: GDPT 2018
+  - en: tonicity
+    vi: tính trương
+    home: C1
+    source: university textbooks
+    note: the family đẳng trương, ưu trương, nhược trương for isotonic, hypertonic, hypotonic is GDPT 2018
+  - en: facilitated diffusion
+    vi: khuếch tán tăng cường
+    home: C1
+    source: GDPT 2018
+  - en: ion channel
+    vi: kênh ion
+    home: C1
+    source: GDPT 2018
+  - en: carrier protein
+    vi: protein mang
+    home: C1
+    source: GDPT 2018
+    note: protein vận chuyển is also in use
+  - en: sodium-potassium pump
+    vi: bơm sodium-potassium
+    home: C1
+    source: GDPT 2018
+    note: bơm natri-kali is also in use with the older element names
   - en: water potential
     vi: thế nước
     home: P2
