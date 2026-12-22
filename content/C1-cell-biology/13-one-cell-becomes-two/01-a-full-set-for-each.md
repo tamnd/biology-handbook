@@ -16,6 +16,7 @@ When a cell copies a chromosome, the two copies do not drift apart. They stay st
 
 ::: example ex:count-after-copying (Counting chromosomes before and after copying)
 A human cell in its resting state has 46 chromosomes, each a single DNA helix. It then copies all its DNA. Now each chromosome is two sister chromatids joined at one centromere. How many chromosomes are there, and how much DNA?
+
 There are still 46 chromosomes, because there are still 46 centromeres. But there are 92 chromatids, and the amount of DNA has doubled, from \qty{3.055e9}{} to about \qty{6.1e9}{} base pairs per cell. When the cell divides, the sisters are pulled apart, and each new cell gets 46 chromatids, which become its 46 chromosomes. The answer to the first prediction is therefore 46 chromosomes and twice the DNA.
 :::
 

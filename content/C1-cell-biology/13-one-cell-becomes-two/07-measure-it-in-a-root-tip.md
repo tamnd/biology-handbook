@@ -2,7 +2,7 @@
 title: Measure it in a root tip
 ---
 
-You cannot watch a human cell divide at home, but you can catch plant cells in the act. A root grows at its very tip, where a block of cells divides again and again. Stain a tip, squash it flat, and you see cells frozen at every stage of mitosis at once, because each cell is caught wherever it happened to be. @fig:root-tip-photo shows what to expect. The onion, *Allium cepa*, is the classic choice: its chromosomes are large and few, and a bulb grows roots in a few days on a jar of water.
+You cannot watch a human cell divide at home, but you can catch plant cells in the act. A root grows at its tip, where a block of cells divides again and again. Stain a tip, squash it flat, and you see cells frozen at every stage of mitosis at once, because each cell is caught wherever it happened to be. @fig:root-tip-photo shows what to expect. The onion, *Allium cepa*, is the classic choice: its chromosomes are large and few, and a bulb grows roots in a few days on a jar of water.
 
 ::: figure fig:root-tip-photo {fig=c1-13-root-tip-photo width=0.75 alt="A squashed onion root tip under a light microscope, stained so chromosomes are dark. Most cells are small boxes with a dark round nucleus, in interphase. Scattered among them are cells caught in mitosis: one with a tight row of chromosomes across the middle, one with two separating groups, one with loose paired rods."}
 A squashed onion root tip. Most cells show only a round nucleus: they are in interphase. A few, marked, are caught in mitosis. Count them, and you can measure the cell cycle. The image comes from an open library and not from our own kit.

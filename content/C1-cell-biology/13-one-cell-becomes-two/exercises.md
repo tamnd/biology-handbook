@@ -34,7 +34,7 @@ A HeLa cell goes round in \qty{24}{h}: \qty{11}{h} in G1, \qty{8}{h} in S, \qty{
 
 1. Read the mean mitotic index of each root.
 2. Taking mitosis as \qty{2}{h} in both, estimate the length of the cell cycle in each.
-3. Which root is dividing faster? Say how you can tell from the index alone, before you work out the cycle.
+3. Which root is dividing faster? Say how you can tell from the index by itself, before you work out the cycle.
 :::
 
 ::: figure fig:exr-two-roots {fig=c1-13-exr-two-roots width=0.65 alt="A chart with two groups of five points each. Group A scatters around a mitotic index of 0.10, group B around 0.04. A bar marks the mean of each group with its error. The means do not overlap."}
@@ -91,11 +91,11 @@ A class counts cells in onion root tips and records, for each tip, the cells in 
 3. Taking mitosis as \qty{2}{h}, estimate the cycle from the mean of the two tips.
 :::
 
-::: exercise exr:growing-correction {level=3 kind=derivation sim=mitosis-count}
-In a growing population there are more young cells than old ones, because every cell that divides is replaced by two. A phase at the very end of the cycle is therefore under-counted by the simple rule $f = t/T$.
+::: exercise exr:growing-correction {level=3 kind=derivation}
+In a growing population there are more young cells than old ones, because every cell that divides is replaced by two. A phase at the end of the cycle is therefore under-counted by the simple rule $f = t/T$.
 
-1. Run the simulation `mitosis-count` with a cycle $T$ and a mitosis of length $t$ at the end of the cycle. Read off the true fraction in mitosis for several ratios $t/T$.
-2. The theory for a steadily growing population gives the fraction as $2^{t/T} - 1$ for a phase at the end. Check the simulation against this for $t/T = 0.1$ and $0.05$. How far is it from the simple $t/T$?
+1. For a steadily growing population the true fraction in a phase at the end of the cycle is $2^{t/T} - 1$, not the simple $t/T$. Work out the true fraction for several ratios $t/T$, from 0.5 down to 0.05.
+2. Compare the true fraction with the simple $t/T$ for $t/T = 0.1$ and $0.05$. How far is each from the simple $t/T$?
 3. For an onion root with mitosis a tenth of the cycle, by how much does the simple rule mis-state the cycle? Does it make the cycle look too long or too short?
 :::
 

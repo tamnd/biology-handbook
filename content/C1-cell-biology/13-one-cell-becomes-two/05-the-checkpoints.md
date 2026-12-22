@@ -14,18 +14,18 @@ There are three main checkpoints, shown in @fig:checkpoints-map.
 The three main checkpoints on the loop. Each is a gate that stays shut until its condition is met. The spindle checkpoint sits between metaphase and anaphase: it holds the cut of the sister glue until the last chromosome is attached.
 :::
 
-The spindle checkpoint is the one you can see most clearly, so we look at how we know it is real. The question is sharp: does a single chromosome that is not yet gripped hold the whole cell back, or does the cell split on a timer and risk leaving a chromosome behind?
+The spindle checkpoint is the one you can see most directly, so we look at how we know it is real. The question is sharp: does a single chromosome that is not yet gripped hold the whole cell back, or does the cell split on a timer and risk leaving a chromosome behind?
 
 ::: evidence ev:one-kinetochore (Can one unattached chromosome hold the whole cell back?)
 *Question.* A cell in mitosis has lined up all its chromosomes but one, which is still gripped by only one pole. Does the cell wait for that one chromosome, and if so, what is it waiting for?
 
 *Method.* Conly Rieder and his co-workers filmed dividing cells of a rat-kangaroo kidney line, PtK1, which have few and large chromosomes that are easy to follow. They measured the time from the moment the last chromosome became fully gripped to the start of anaphase. Then, in cells with a single chromosome still attached to only one pole, they used a fine laser to destroy that chromosome's unattached kinetochore, the one grip that was still missing.
 
-*Control.* Cells in which the lone chromosome was left alone, and attached on its own, served as the comparison. Cells in which the laser was aimed near but not at the kinetochore showed that the laser itself did not force the split.
+*Control.* Cells in which the lone chromosome was left untouched, and attached on its own, served as the comparison. Cells in which the laser was aimed near but not at the kinetochore showed that the laser itself did not force the split.
 
 *Result.* A cell with even one chromosome gripped from only one side did not begin anaphase; it waited. Once the last chromosome was fully gripped, anaphase began about \qty{20}{min} later, a fixed delay. When the laser destroyed the lone unattached kinetochore, so that no unattached kinetochore was left, the cell began anaphase about \qty{20}{min} after, as though attachment were complete [@rieder1995]. In the companion study the time from the last attachment to anaphase was steady, and the wait grew with how long any kinetochore stayed unattached [@rieder1994].
 
-*Rules out.* It rules out a cell that splits on a fixed timer regardless of the chromosomes. It rules out each chromosome triggering its own split alone. A single unattached kinetochore sends a wait signal that holds the whole cell.
+*Rules out.* It rules out a cell that splits on a fixed timer regardless of the chromosomes. It rules out each chromosome triggering its own split by itself. A single unattached kinetochore sends a wait signal that holds the whole cell.
 
 *Open.* The experiment does not show the molecules that carry the wait signal, nor how the last attachment switches it off. Those are the subject of Volume C5.
 :::

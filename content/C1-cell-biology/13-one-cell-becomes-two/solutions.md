@@ -176,7 +176,7 @@ The letters mark the pole, the fibre running from a pole to a chromosome, the ki
 :::
 
 ::: hint exr:growing-correction
-The simulation gives the true fraction in mitosis for each ratio. Compare three numbers for each ratio: the true fraction from the simulation, the value $2^{t/T}-1$, and the simple $t/T$. For the last part, work out the cycle both ways and take the ratio.
+The true fraction at the end of the cycle is $2^{t/T}-1$. Compare it with the simple $t/T$ for each ratio. For the last part, work out the cycle both ways and take the ratio.
 :::
 
 ::: answer exr:growing-correction
@@ -184,8 +184,8 @@ The simulation gives the true fraction in mitosis for each ratio. Compare three 
 :::
 
 ::: solution exr:growing-correction
-1. The simulation shows a fraction a little below $t/T$, because the young cells crowd out the ones in late mitosis.
-2. $2^{0.1}-1 = 0.072$ against the simple $0.1$, and $2^{0.05}-1 = 0.035$ against $0.05$. The simulation should land near these.
+1. The true fraction is a little below $t/T$, because the young cells crowd out the ones in late mitosis.
+2. $2^{0.1}-1 = 0.072$ against the simple $0.1$, and $2^{0.05}-1 = 0.035$ against $0.05$, so the gap grows with the ratio.
 3. With mitosis a tenth of the cycle the true fraction is 0.072, so the simple rule gives $T = t/0.072 = 13.9\,t$, while the true cycle is $t/0.1 = 10\,t$. The estimate is about 40 percent too long. The simple rule always makes a cycle look too long, because it reads the end-of-cycle phase as rarer than it should.
 :::
 

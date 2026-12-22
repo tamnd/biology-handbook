@@ -16,7 +16,7 @@ Cytokinesis must cut the cell between the two sets of chromosomes, so that each 
 | End result | Two cells, each with its own membrane | Two cells sharing a new wall between them |
 :::
 
-In an animal cell a ring of protein fibres gathers under the membrane, around the middle, in the plane the spindle marked. The ring tightens, the way a drawstring closes a bag, and pulls the membrane inward. The pinch, called the furrow, deepens until the two halves meet and seal, leaving two separate cells. You can see this clearly in the last frames of @fig:opening-division, where the cell narrows in the middle and parts.
+In an animal cell a ring of protein fibres gathers under the membrane, around the middle, in the plane the spindle marked. The ring tightens, the way a drawstring closes a bag, and pulls the membrane inward. The pinch, called the furrow, deepens until the two halves meet and seal, leaving two separate cells. You can see this in the last frames of @fig:opening-division, where the cell narrows in the middle and parts.
 
 A plant cell cannot pinch, because its wall is stiff and on the outside. Instead it builds a new wall across the middle from the inside out. Small sacs carrying wall material gather on the old spindle's midline and fuse into a flat plate. The plate grows outward until its edges reach the old wall all round, and the one cell is now two, each boxed in its share of the old wall plus the new wall between them. @fig:cytokinesis-compare draws both.
 

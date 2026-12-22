@@ -26,6 +26,7 @@ Dividing cells of a newt lung, each caught at a different stage. Name the stage 
 
 ::: example ex:name-the-stage (Name the stage)
 You look down a microscope at a cell. Its nuclear membrane is gone, and its chromosomes are tight rods scattered through the cell, some caught by fibres and some not yet. Which stage is this?
+
 It is prometaphase. The membrane is already gone, which rules out prophase. The chromosomes are not yet in a single row, which rules out metaphase. The stage between these two, with the membrane gone and the chromosomes being caught and pulled into line, is prometaphase. If you watched a few minutes more and saw them fall into one row, the cell would have reached metaphase.
 :::
 

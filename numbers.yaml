@@ -621,7 +621,7 @@
   grade: estimated
 - id: human-chromosome-number
   value: 46
-  unit: chromosomes
+  unit: '1'
   organism: homo-sapiens
   tissue: cultured embryonic lung and spleen cells
   condition: somatic cells, counted at metaphase
@@ -682,7 +682,7 @@
   value: 3.3e11
   low: 3.1e11
   high: 3.5e11
-  unit: cells per day
+  unit: cell/day
   organism: homo-sapiens
   tissue: whole body
   condition: healthy adult, reference man

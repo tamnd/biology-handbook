@@ -25,5 +25,5 @@ It is natural to think the cell runs on a clock and splits when its time is up. 
 :::
 
 ::: misconception mis:daughters-differ (The two new cells are different, like a parent and a child)
-The two cells from a mitosis are not a parent and a child; they are a matched pair. Each gets one copy of every chromosome, so the two carry the same instructions, the same as the cell they came from. The division that makes different cells, with half the set, is meiosis, the subject of the next chapter.
+The two cells from a mitosis are not a parent and a child; they are a matched pair. Each gets one copy of every chromosome, so the two carry the same instructions, the same as the cell they came from. @sec:the-stages-of-mitosis shows the sisters shared out equally, one copy of each chromosome to each new cell. The division that makes different cells, with half the set, is meiosis, the subject of the next chapter.
 :::
