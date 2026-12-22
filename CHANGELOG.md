@@ -4,6 +4,16 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.5.1 (2026-12-23)
+
+### Added
+
+- The Vietnamese prose of chapters 1 to 6 of Volume C1 Cell Biology. These chapters now read in Vietnamese as well as English.
+
+### Changed
+
+- The figures c1-01-leeuwenhoek-microscope, c1-01-first-look-setup and c1-03-haloferax are widened a little (to 0.72, 0.92 and 0.55) so the Vietnamese labels print at full size and clear the smallest label floor. The English editions use the same widths.
+
 ## v0.5.0 (2026-12-23)
 
 This is the milestone release for Volume C1 Cell Biology. All 16 chapters are written, with their figures in English and Vietnamese, and the volume passes every check with no fault.

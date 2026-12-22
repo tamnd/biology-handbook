@@ -6,7 +6,7 @@ You have read how others saw cells. Now see them yourself, as Leeuwenhoek did, i
 
 The best water is green water. A pond, a ditch, a water butt or the bottom of a bird bath all hold living things, most thickly where the water is green or where a soft film grows on a stone or a leaf. If you have no pond, make your own: leave a glass of tap water with a few blades of grass or a dead leaf on a windowsill for a week or two. A flower vase that has stood until the water turns cloudy works just as well. The green and the cloud are the living things, grown thick enough to scoop. @fig:c1-01-first-look-setup shows how to make the slide.
 
-::: figure fig:c1-01-first-look-setup {fig=c1-01-first-look-setup width=0.9 alt="Three steps of making a slide. Left: a jar of greenish water, with a dropper taking water from near the green film on the glass, not from the clear middle. Middle: one drop on a slide, with a cover being lowered from one edge so that no bubble is trapped. Right: the slide on a phone with a clip lens, lit from below through white paper."}
+::: figure fig:c1-01-first-look-setup {fig=c1-01-first-look-setup width=0.92 alt="Three steps of making a slide. Left: a jar of greenish water, with a dropper taking water from near the green film on the glass, not from the clear middle. Middle: one drop on a slide, with a cover being lowered from one edge so that no bubble is trapped. Right: the slide on a phone with a clip lens, lit from below through white paper."}
 Making the slide. Take the water from where the green is, put one small drop on the slide, and lower the cover slowly from one edge so no bubble is caught. Light the slide from below through white paper.
 :::
 

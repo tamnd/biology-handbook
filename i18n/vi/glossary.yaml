@@ -828,11 +828,46 @@ entries:
     vi: sinh vật đa bào
     home: S9
     source: GDPT 2018
+  - en: prokaryote
+    vi: sinh vật nhân sơ
+    home: C1
+    source: GDPT 2018
+  - en: eukaryote
+    vi: sinh vật nhân thực
+    home: C1
+    source: GDPT 2018
+  - en: three domains of life
+    vi: ba lãnh giới của sự sống
+    home: C1
+    source: university textbooks
+    note: lãnh giới is the term for a domain; Vi khuẩn cổ is the Archaea
   - en: cell membrane
     vi: màng sinh chất
     home: S17
     source: GDPT 2018
     note: màng tế bào is also in use
+  - en: amphipathic
+    vi: lưỡng cực
+    home: C1
+    source: university textbooks
+    note: a molecule with a water-loving part and a water-fearing part; lưỡng phần is also seen
+  - en: lipid bilayer
+    vi: lớp kép lipid
+    home: C1
+    source: university textbooks
+    note: GDPT 2018 writes lớp kép phospholipid for the phospholipid bilayer
+  - en: membrane protein
+    vi: protein màng
+    home: C1
+    source: university textbooks
+  - en: fluid mosaic model
+    vi: mô hình khảm động
+    home: C1
+    source: GDPT 2018
+  - en: membrane fluidity
+    vi: tính linh động của màng
+    home: C1
+    source: university textbooks
   - en: cell wall
     vi: thành tế bào
     home: S9
@@ -841,6 +876,16 @@ entries:
     vi: tế bào chất
     home: S9
     source: GDPT 2018
+  - en: cytosol
+    vi: bào tương
+    home: C1
+    source: university textbooks
+    note: tế bào chất is the whole inside of the cell; bào tương is its fluid part, water with the dissolved small molecules and ions
+  - en: molecular crowding
+    vi: sự chen chúc phân tử
+    home: C1
+    source: university textbooks
+    note: the crowded state of the cytosol, where the macromolecules fill a fifth to a third of the volume
   - en: nucleus
     vi: nhân
     home: S9
@@ -931,6 +976,33 @@ entries:
     vi: thẩm thấu
     home: C1
     source: GDPT 2018
+  - en: selective permeability
+    vi: tính thấm chọn lọc
+    home: C1
+    source: GDPT 2018
+  - en: tonicity
+    vi: tính trương
+    home: C1
+    source: university textbooks
+    note: the family đẳng trương, ưu trương, nhược trương for isotonic, hypertonic, hypotonic is GDPT 2018
+  - en: facilitated diffusion
+    vi: khuếch tán tăng cường
+    home: C1
+    source: GDPT 2018
+  - en: ion channel
+    vi: kênh ion
+    home: C1
+    source: GDPT 2018
+  - en: carrier protein
+    vi: protein mang
+    home: C1
+    source: GDPT 2018
+    note: protein vận chuyển is also in use
+  - en: sodium-potassium pump
+    vi: bơm sodium-potassium
+    home: C1
+    source: GDPT 2018
+    note: bơm natri-kali is also in use with the older element names
   - en: water potential
     vi: thế nước
     home: P2
@@ -1082,6 +1154,36 @@ entries:
     home: C1
     source: university textbooks
     note: also written tỷ lệ
+  - en: cell size
+    vi: kích thước tế bào
+    home: C1
+    source: GDPT 2018
+  - en: random walk
+    vi: bước đi ngẫu nhiên
+    home: C1
+    source: university textbooks
+    note: a term of mathematics and physics, used here for diffusion
+  - en: mean square displacement
+    vi: độ dịch chuyển bình phương trung bình
+    home: C1
+    source: university textbooks
+  - en: diffusion coefficient
+    vi: hệ số khuếch tán
+    home: C1
+    source: GDPT 2018
+  - en: diffusion time
+    vi: thời gian khuếch tán
+    home: C1
+    source: university textbooks
+  - en: cytoplasmic streaming
+    vi: dòng tế bào chất
+    home: C1
+    source: university textbooks
+    note: also written dòng chất tế bào
+  - en: microvillus
+    vi: vi nhung mao
+    home: C1
+    source: university textbooks
   # Genes and inheritance, S18 and S19
   - en: gene
     vi: gene
@@ -2617,6 +2719,10 @@ entries:
   - en: resolution
     vi: độ phân giải
     home: F13
+    source: university textbooks
+  - en: magnification
+    vi: độ phóng đại
+    home: C1
     source: university textbooks
   - en: bioinformatics
     vi: tin sinh học

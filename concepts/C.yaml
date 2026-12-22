@@ -46,6 +46,7 @@
 - id: cell-size
   term:
     en: cell size
+    vi: kích thước tế bào
   home: C1/02-why-cells-are-small/01-the-elephant-and-the-mouse
   prerequisites: [cell]
 - id: surface-to-volume-ratio
@@ -58,31 +59,37 @@
 - id: random-walk
   term:
     en: random walk
+    vi: bước đi ngẫu nhiên
   home: C1/02-why-cells-are-small/03-diffusion-takes-time
   prerequisites: [diffusion]
 - id: mean-square-displacement
   term:
     en: mean square displacement
+    vi: độ dịch chuyển bình phương trung bình
   home: C1/02-why-cells-are-small/03-diffusion-takes-time
   prerequisites: [random-walk]
 - id: diffusion-coefficient
   term:
     en: diffusion coefficient
+    vi: hệ số khuếch tán
   home: C1/02-why-cells-are-small/03-diffusion-takes-time
   prerequisites: [mean-square-displacement]
 - id: diffusion-time
   term:
     en: diffusion time
+    vi: thời gian khuếch tán
   home: C1/02-why-cells-are-small/03-diffusion-takes-time
   prerequisites: [diffusion-coefficient, cell-size]
 - id: cytoplasmic-streaming
   term:
     en: cytoplasmic streaming
+    vi: dòng tế bào chất
   home: C1/02-why-cells-are-small/05-cells-that-escape
   prerequisites: [diffusion-time, cytoplasm]
 - id: microvillus
   term:
     en: microvillus
+    vi: vi nhung mao
   forms:
     en: [microvilli]
   home: C1/02-why-cells-are-small/05-cells-that-escape
@@ -90,11 +97,13 @@
 - id: cytosol
   term:
     en: cytosol
+    vi: bào tương
   home: C1/04-what-fills-a-cell/01-mostly-water
   prerequisites: [cell]
 - id: molecular-crowding
   term:
     en: molecular crowding
+    vi: sự chen chúc phân tử
   home: C1/04-what-fills-a-cell/05-the-crowded-cell
   prerequisites: [macromolecule, diffusion-time]
 - id: diffusion
@@ -107,31 +116,37 @@
 - id: selective-permeability
   term:
     en: selective permeability
+    vi: tính thấm chọn lọc
   home: C1/06-in-and-out/02-across-the-membrane
   prerequisites: [diffusion]
 - id: amphipathic
   term:
     en: amphipathic
+    vi: lưỡng cực
   home: C1/05-the-skin-of-the-cell/01-a-molecule-with-two-ends
   prerequisites: [cell-membrane]
 - id: lipid-bilayer
   term:
     en: lipid bilayer
+    vi: lớp kép lipid
   home: C1/05-the-skin-of-the-cell/02-the-sheet-that-builds-itself
   prerequisites: [phospholipid]
 - id: membrane-protein
   term:
     en: membrane protein
+    vi: protein màng
   home: C1/05-the-skin-of-the-cell/03-a-mosaic-of-proteins
   prerequisites: [lipid-bilayer]
 - id: fluid-mosaic-model
   term:
     en: fluid mosaic model
+    vi: mô hình khảm động
   home: C1/05-the-skin-of-the-cell/03-a-mosaic-of-proteins
   prerequisites: [lipid-bilayer, membrane-protein]
 - id: membrane-fluidity
   term:
     en: membrane fluidity
+    vi: tính linh động của màng
   home: C1/05-the-skin-of-the-cell/04-the-membrane-is-a-fluid
   prerequisites: [fluid-mosaic-model, random-walk]
 - id: osmosis
@@ -172,21 +187,25 @@
 - id: tonicity
   term:
     en: tonicity
+    vi: tính trương
   home: C1/06-in-and-out/04-tonicity
   prerequisites: [osmosis]
 - id: facilitated-diffusion
   term:
     en: facilitated diffusion
+    vi: khuếch tán tăng cường
   home: C1/06-in-and-out/05-channels-carriers-and-pumps
   prerequisites: [diffusion, selective-permeability]
 - id: ion-channel
   term:
     en: ion channel
+    vi: kênh ion
   home: C1/06-in-and-out/05-channels-carriers-and-pumps
   prerequisites: [facilitated-diffusion]
 - id: carrier-protein
   term:
     en: carrier protein
+    vi: protein mang
   home: C1/06-in-and-out/05-channels-carriers-and-pumps
   prerequisites: [facilitated-diffusion]
 - id: active-transport
@@ -199,6 +218,7 @@
 - id: sodium-potassium-pump
   term:
     en: sodium-potassium pump
+    vi: bơm sodium-potassium
   home: C1/06-in-and-out/06-the-sodium-pump
   prerequisites: [active-transport]
 - id: nuclear-envelope
@@ -495,23 +515,27 @@
 - id: prokaryote
   term:
     en: prokaryote
+    vi: sinh vật nhân sơ
   home: C1/03-two-plans-of-cells/02-two-floor-plans
   prerequisites: [cell]
   first_met: S17
 - id: eukaryote
   term:
     en: eukaryote
+    vi: sinh vật nhân thực
   home: C1/03-two-plans-of-cells/02-two-floor-plans
   prerequisites: [prokaryote]
   first_met: S17
 - id: ribosome
   term:
     en: ribosome
+    vi: ribosome
   home: C1/03-two-plans-of-cells/01-what-every-cell-has
   prerequisites: [cell]
 - id: three-domains
   term:
     en: three domains of life
+    vi: ba lãnh giới của sự sống
   home: C1/03-two-plans-of-cells/03-the-three-domains
   prerequisites: [prokaryote, eukaryote]
 

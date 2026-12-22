@@ -1,0 +1,11 @@
+title: Hai kiểu cấu tạo tế bào
+source: content/C1-cell-biology/03-two-plans-of-cells/chapter.yaml
+source_hash: ee51044d
+translator: agent:vi-2026-12
+reviewed_by: ""
+budget: 34
+concepts: [ribosome, prokaryote, eukaryote, three-domains]
+figures: [c1-03-opening-plate, c1-03-chapter-map, c1-03-shared-four, c1-03-two-plans, c1-03-domains-tree, c1-03-ecoli, c1-03-haloferax, c1-03-genome-ruler, c1-03-yeast-photo, c1-03-across-scales, c1-03-summary-two-plans]
+sims: []
+data: [cell-plans]
+sources: [woese1990, sagan1967, eme2017, hartman2010, fraser1995, blattner1997, goffeau1996, nurk2022, fernandez2024, celegans1998, arabidopsis2000, volkmer2011, choudhary2024, milo2015, alberts2023, phillips2012]
