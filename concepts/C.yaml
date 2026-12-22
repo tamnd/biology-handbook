@@ -204,9 +204,43 @@
     vi: nguyên phân
   forms:
     en: [mitoses]
-  home: C1/13-one-cell-becomes-two
+  home: C1/13-one-cell-becomes-two/03-the-stages-of-mitosis
   prerequisites: [cell]
   first_met: S17
+- id: cell-cycle
+  term:
+    en: cell cycle
+    vi: chu kỳ tế bào
+  home: C1/13-one-cell-becomes-two/02-the-cell-cycle
+  prerequisites: [cell, mitosis]
+- id: sister-chromatid
+  term:
+    en: sister chromatid
+    vi: nhiễm sắc tử chị em
+  forms:
+    en: [sister chromatids]
+  home: C1/13-one-cell-becomes-two/01-a-full-set-for-each
+  prerequisites: [mitosis]
+- id: mitotic-spindle
+  term:
+    en: mitotic spindle
+    vi: thoi phân bào
+  home: C1/13-one-cell-becomes-two/04-the-spindle
+  prerequisites: [mitosis]
+- id: cell-cycle-checkpoint
+  term:
+    en: cell cycle checkpoint
+    vi: điểm kiểm soát chu kỳ tế bào
+  forms:
+    en: [cell cycle checkpoints]
+  home: C1/13-one-cell-becomes-two/05-the-checkpoints
+  prerequisites: [cell-cycle]
+- id: cytokinesis
+  term:
+    en: cytokinesis
+    vi: phân chia tế bào chất
+  home: C1/13-one-cell-becomes-two/06-two-cells-from-one
+  prerequisites: [mitosis]
 - id: meiosis
   term:
     en: meiosis

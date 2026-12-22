@@ -762,7 +762,7 @@
     vi: truyền tin tế bào
   home: S17/12-cells-talk
   prerequisites: [cell-membrane]
-- id: cell-cycle
+- id: cell-cycle-s17
   term:
     en: cell cycle
     vi: chu kì tế bào
@@ -775,7 +775,7 @@
   forms:
     en: [mitoses]
   home: S17/13-dividing-and-stopping
-  prerequisites: [cell-cycle]
+  prerequisites: [cell-cycle-s17]
 - id: stem-cell-s17
   term:
     en: stem cell
@@ -930,7 +930,7 @@
     en: cancer
     vi: ung thư
   home: S19/09-cancer-is-a-disease
-  prerequisites: [mutation, cell-cycle]
+  prerequisites: [mutation, cell-cycle-s17]
 - id: polymerase-chain-reaction-s19
   term:
     en: polymerase chain reaction
