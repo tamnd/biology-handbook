@@ -1436,17 +1436,6 @@
   year: 2018
   source: baron2018
   grade: estimated
-- id: human-chromosome-number
-  value: 46
-  unit: '1'
-  organism: homo-sapiens
-  tissue: cultured embryonic lung and spleen cells
-  condition: somatic cells, counted at metaphase
-  method: squash of colchicine-arrested cells, chromosome count
-  year: 1956
-  source: tjio1956
-  grade: measured
-  note: 23 pairs. The modern count that replaced the earlier figure of 48.
 - id: human-genome-size
   value: 3.055e9
   unit: bp
