@@ -109,6 +109,16 @@
   molar_mass: 386.7
   pubchem: 5997
   hint: a stiff lipid of the membranes of animal cells
+- id: cyclic-amp
+  kind: small molecule
+  name:
+    en: cyclic adenosine monophosphate
+    vi: AMP vòng
+  symbol: cyclic AMP
+  formula: C10H12N5O6P
+  molar_mass: 329.21
+  pubchem: 6076
+  hint: the second messenger that an enzyme makes from ATP by closing a ring
 - id: cysteine
   kind: small molecule
   name:
@@ -127,6 +137,16 @@
   molar_mass: 111.10
   pubchem: 597
   hint: the base C of DNA and RNA, which pairs with G
+- id: epinephrine
+  kind: small molecule
+  name:
+    en: epinephrine, adrenaline
+    vi: adrenaline
+  symbol: adrenaline
+  formula: C9H13NO3
+  molar_mass: 183.20
+  pubchem: 5816
+  hint: the hormone of fright, which speeds the heart and readies the body to run or fight
 - id: ethanol
   kind: small molecule
   name:
@@ -376,6 +396,40 @@
   uniprot: P60709
   hgnc: HGNC:132
   hint: the protein of the thin filaments that give a cell its shape and its movement
+- id: adenylyl-cyclase
+  kind: protein
+  name:
+    en: adenylate cyclase type 6
+    vi: adenylyl cyclase
+  gene: ADCY6
+  organism: homo-sapiens
+  length: 1168
+  uniprot: O43306
+  hgnc: HGNC:237
+  hint: the enzyme in the membrane that makes cyclic AMP from ATP when a G protein switches it on
+  note: One of nine related genes in people for this enzyme; the heart uses mainly types 5 and 6.
+- id: adrenergic-receptor-beta1
+  kind: protein
+  name:
+    en: beta-1 adrenergic receptor
+    vi: thụ thể beta-1 adrenergic
+  gene: ADRB1
+  organism: homo-sapiens
+  length: 477
+  uniprot: P08588
+  hgnc: HGNC:285
+  hint: the main adrenaline receptor of the heart, a G protein coupled receptor
+- id: adrenergic-receptor-beta2
+  kind: protein
+  name:
+    en: beta-2 adrenergic receptor
+    vi: thụ thể beta-2 adrenergic
+  gene: ADRB2
+  organism: homo-sapiens
+  length: 413
+  uniprot: P07550
+  hgnc: HGNC:286
+  hint: the adrenaline receptor of airway and other smooth muscle; the structure solved with its G protein
 - id: albumin
   kind: protein
   name:
@@ -527,6 +581,18 @@
   uniprot: P11166
   hgnc: HGNC:11005
   hint: a carrier that lets glucose through the membrane of red blood cells and of many other cells
+- id: gs-alpha
+  kind: protein
+  name:
+    en: guanine nucleotide-binding protein G(s) subunit alpha
+    vi: tiểu đơn vị alpha của protein G(s)
+  gene: GNAS
+  organism: homo-sapiens
+  length: 394
+  uniprot: P63092
+  hgnc: HGNC:4392
+  hint: the part of the G protein that switches on adenylyl cyclase, on while it holds GTP
+  note: The GNAS gene makes several proteins; this is the short form of the Gs alpha subunit.
 - id: haemoglobin-alpha
   kind: protein
   name:
@@ -628,6 +694,18 @@
   hgnc: HGNC:11998
   hint: a protein that stops the cell cycle or starts cell death when DNA is damaged
   note: In mice the gene is Trp53 and the protein is p53.
+- id: protein-kinase-a
+  kind: protein
+  name:
+    en: cAMP-dependent protein kinase catalytic subunit alpha
+    vi: protein kinase A
+  symbol: PKA
+  gene: PRKACA
+  organism: homo-sapiens
+  length: 351
+  uniprot: P17612
+  hgnc: HGNC:9380
+  hint: the kinase that cyclic AMP switches on, which adds phosphate tags to target proteins
 - id: rna-polymerase-ii
   kind: protein
   name:
