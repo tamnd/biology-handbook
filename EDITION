@@ -17,7 +17,7 @@ physics3_commit: c1d1db3b8270071285e56486434f243fe26bcc8b
 
 # The tooling. bhb warns when its version differs from agent_version.
 agent_repo: tamnd/biology-agent
-agent_version: v0.1.0            # a release tag of biology-agent
+agent_version: v0.2.1            # a release tag of biology-agent
 python: "3.14"                   # the Python of the figure environment, from biology-agent
 
 # The date of the release of the Catalogue of Life and of the NCBI Taxonomy that organisms.yaml was checked against.
