@@ -1,0 +1,11 @@
+title: Nhiều loại tế bào
+source: content/C1-cell-biology/16-many-kinds-of-cells/chapter.yaml
+source_hash: 44435afe
+translator: agent:vi-c1-16
+reviewed_by: ""
+budget: 32
+concepts: [cell-type, differentiation, stem-cell, self-renewal, cell-potency, cell-lineage, reprogramming]
+figures: [c1-16-opening-fan, c1-16-chapter-map, c1-16-fate-tree, c1-16-two-ways-to-differ, c1-16-stem-divides, c1-16-potency-ladder, c1-16-blood-tree, c1-16-amplify, c1-16-cutting-setup, c1-16-division-rate, c1-16-across-scales, c1-16-summary-ladder, c1-16-exr-pool]
+sims: []
+data: [blood-lineage]
+sources: [hatton2023, vickaryous2006, gurdon1962, evans1981, thomson1998, takahashi2006, takahashi2007, sender2021, sender2016, catlin2011, alberts2023, milo2015]
