@@ -220,6 +220,11 @@
   dim: M L^-1 T^-2
   unit: Pa
   home: C1
+- symbol: F
+  name: force
+  dim: M L T^-2
+  unit: N
+  home: C1/11-holding-on
 
 # B1 Microbiology
 

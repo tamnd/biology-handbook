@@ -619,3 +619,69 @@
   year: 2018
   source: baron2018
   grade: estimated
+
+# Cell junctions and the extracellular matrix
+
+- id: adherens-junction-gap
+  value: 20
+  unit: nm
+  tissue: epithelia of several organs
+  condition: rat and guinea pig, fixed for electron microscopy
+  method: electron microscopy, measured as about 200 angstrom
+  year: 1963
+  source: farquhar1963
+  grade: measured
+  note: The zonula adhaerens. The gap between the two membranes at the adherens junction.
+- id: desmosome-gap
+  value: 24
+  unit: nm
+  tissue: epithelia of several organs
+  condition: rat and guinea pig, fixed for electron microscopy
+  method: electron microscopy, measured as about 240 angstrom
+  year: 1963
+  source: farquhar1963
+  grade: measured
+  note: The macula adhaerens. The gap between the two membranes at the desmosome, with a dense line down its middle.
+- id: desmoglein-bond-force
+  value: 40
+  unit: pN
+  organism: homo-sapiens
+  tissue: recombinant desmoglein-1 on a surface
+  condition: single molecules, atomic force microscopy, pulled at 300 nm/s
+  method: single-molecule force spectroscopy
+  year: 2007
+  source: waschke2007
+  grade: measured
+  note: The force to break one desmoglein-1 bond. The single-bond lifetime was about 0.17 s.
+- id: gap-junction-pore
+  value: 1.4
+  unit: nm
+  organism: homo-sapiens
+  tissue: connexin-26 channel
+  condition: crystal structure at 3.5 angstrom resolution
+  method: X-ray crystallography
+  year: 2009
+  source: maeda2009
+  bnid: 117151
+  grade: measured
+  note: The narrowest point of the gap-junction tunnel. The mouth is about 4 nm wide.
+- id: gap-junction-cutoff
+  value: 1
+  unit: kDa
+  condition: animal gap junctions; depends on the connexin and on the shape and charge of the molecule
+  method: dye coupling, molecules of rising size
+  year: 2023
+  source: alberts2023
+  grade: rule of thumb
+  note: The largest molecule that passes a gap junction, as a round figure. The same figure holds for plasmodesmata.
+- id: basement-membrane-thickness
+  value: 75
+  low: 50
+  high: 100
+  unit: nm
+  condition: typical thin basement membranes of many tissues
+  method: electron microscopy, review
+  year: 2011
+  source: yurchenco2011
+  grade: rule of thumb
+  note: The range is the usual spread between tissues, not a measurement error. Some basement membranes, as in the kidney glomerulus, are much thicker.

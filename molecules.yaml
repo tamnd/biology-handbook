@@ -409,6 +409,17 @@
   uniprot: P29972
   hgnc: HGNC:633
   hint: a channel that lets water through a membrane
+- id: beta-catenin
+  kind: protein
+  name:
+    en: catenin beta-1
+    vi: beta-catenin
+  gene: CTNNB1
+  organism: homo-sapiens
+  length: 781
+  uniprot: P35222
+  hgnc: HGNC:2514
+  hint: the protein that ties the cadherin of an adherens junction to the actin inside the cell
 - id: beta-galactosidase
   kind: protein
   name:
@@ -441,6 +452,17 @@
   uniprot: P13569
   hgnc: HGNC:1884
   hint: a channel for chloride; a fault in it causes cystic fibrosis
+- id: claudin-1
+  kind: protein
+  name:
+    en: claudin-1
+    vi: claudin-1
+  gene: CLDN1
+  organism: homo-sapiens
+  length: 211
+  uniprot: O95832
+  hgnc: HGNC:2032
+  hint: a protein whose interlocking strands seal the gap at a tight junction
 - id: collagen-alpha-1
   kind: protein
   name:
@@ -452,6 +474,29 @@
   uniprot: P02452
   hgnc: HGNC:2197
   hint: a chain of the rope that makes skin, bone and tendon strong
+- id: collagen-iv-alpha-1
+  kind: protein
+  name:
+    en: collagen alpha-1(IV) chain
+    vi: chuỗi alpha-1 của collagen loại IV
+  gene: COL4A1
+  organism: homo-sapiens
+  length: 1669
+  uniprot: P02462
+  hgnc: HGNC:2202
+  hint: a chain of the net of collagen IV that forms the basement membrane
+- id: connexin-43
+  kind: protein
+  name:
+    en: gap junction alpha-1 protein
+    vi: connexin-43
+  symbol: Cx43
+  gene: GJA1
+  organism: homo-sapiens
+  length: 382
+  uniprot: P17302
+  hgnc: HGNC:4274
+  hint: the connexin of the heart; six of them make one pore of a gap junction
 - id: cyclin-b1
   kind: protein
   name:
@@ -463,6 +508,39 @@
   uniprot: P14635
   hgnc: HGNC:1579
   hint: a protein that rises before mitosis and is destroyed in it
+- id: desmocollin-1
+  kind: protein
+  name:
+    en: desmocollin-1
+    vi: desmocollin-1
+  gene: DSC1
+  organism: homo-sapiens
+  length: 894
+  uniprot: Q08554
+  hgnc: HGNC:3035
+  hint: a cadherin of the desmosome that grips desmoglein on the neighbouring cell
+- id: desmoglein-1
+  kind: protein
+  name:
+    en: desmoglein-1
+    vi: desmoglein-1
+  gene: DSG1
+  organism: homo-sapiens
+  length: 1049
+  uniprot: Q02413
+  hgnc: HGNC:3048
+  hint: a cadherin of the desmosome; the target of the antibodies in pemphigus
+- id: desmoplakin
+  kind: protein
+  name:
+    en: desmoplakin
+    vi: desmoplakin
+  gene: DSP
+  organism: homo-sapiens
+  length: 2871
+  uniprot: P15924
+  hgnc: HGNC:3052
+  hint: the plaque protein that ties a desmosome to the keratin cables inside the cell
 - id: dna-polymerase-delta
   kind: protein
   name:
@@ -495,6 +573,18 @@
   length: 928
   uniprot: P00582
   hint: the first DNA polymerase that was found; it repairs DNA and fills short gaps
+- id: e-cadherin
+  kind: protein
+  name:
+    en: cadherin-1
+    vi: E-cadherin
+  symbol: E-cadherin
+  gene: CDH1
+  organism: homo-sapiens
+  length: 882
+  uniprot: P12830
+  hgnc: HGNC:1748
+  hint: the cadherin of the adherens junction, which grips its partner on the neighbouring cell
 - id: egfr
   kind: protein
   name:
@@ -506,6 +596,17 @@
   uniprot: P00533
   hgnc: HGNC:3236
   hint: a receptor that tells a cell to grow when it binds a growth factor
+- id: fibronectin
+  kind: protein
+  name:
+    en: fibronectin
+    vi: fibronectin
+  gene: FN1
+  organism: homo-sapiens
+  length: 2477
+  uniprot: P02751
+  hgnc: HGNC:3778
+  hint: a matrix protein that helps a cell grip the matrix through its integrins
 - id: ftsz
   kind: protein
   name:
@@ -573,6 +674,28 @@
   uniprot: P01308
   hgnc: HGNC:6081
   hint: the hormone that tells cells to take in glucose
+- id: integrin-beta-1
+  kind: protein
+  name:
+    en: integrin beta-1
+    vi: integrin beta-1
+  gene: ITGB1
+  organism: homo-sapiens
+  length: 798
+  uniprot: P05556
+  hgnc: HGNC:6153
+  hint: a common integrin that anchors a cell to the matrix and ties to actin inside
+- id: integrin-beta-4
+  kind: protein
+  name:
+    en: integrin beta-4
+    vi: integrin beta-4
+  gene: ITGB4
+  organism: homo-sapiens
+  length: 1822
+  uniprot: P16144
+  hgnc: HGNC:6158
+  hint: the integrin of a hemidesmosome, which ties the cell to keratin and to the basement membrane
 - id: kinesin-1
   kind: protein
   name:
@@ -605,6 +728,17 @@
   uniprot: P09848
   hgnc: HGNC:6530
   hint: the enzyme of the small intestine that cuts lactose
+- id: laminin-beta-1
+  kind: protein
+  name:
+    en: laminin subunit beta-1
+    vi: tiểu đơn vị beta-1 của laminin
+  gene: LAMB1
+  organism: homo-sapiens
+  length: 1786
+  uniprot: P07942
+  hgnc: HGNC:6486
+  hint: one chain of laminin, a main protein of the net of the basement membrane
 - id: myosin-7
   kind: protein
   name:
@@ -616,6 +750,17 @@
   uniprot: P12883
   hgnc: HGNC:7577
   hint: a motor that pulls on actin in heart muscle and in slow muscle
+- id: occludin
+  kind: protein
+  name:
+    en: occludin
+    vi: occludin
+  gene: OCLN
+  organism: homo-sapiens
+  length: 522
+  uniprot: Q16625
+  hgnc: HGNC:8104
+  hint: a protein that sits with claudin in the strands of a tight junction
 - id: p53
   kind: protein
   name:
@@ -692,3 +837,15 @@
   uniprot: P07437
   hgnc: HGNC:20778
   hint: the other half of the building block of microtubules
+- id: zo-1
+  kind: protein
+  name:
+    en: tight junction protein ZO-1
+    vi: protein ZO-1
+  symbol: ZO-1
+  gene: TJP1
+  organism: homo-sapiens
+  length: 1748
+  uniprot: Q07157
+  hgnc: HGNC:11827
+  hint: a protein that ties the strands of a tight junction to the actin of the cell cortex

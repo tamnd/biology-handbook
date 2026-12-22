@@ -66,6 +66,57 @@
   home: C1/14-halving-the-set
   prerequisites: [mitosis]
   first_met: S18
+- id: epithelium
+  term:
+    en: epithelium
+  forms:
+    en: [epithelia]
+  home: C1/11-holding-on
+  prerequisites: [cell]
+- id: tight-junction
+  term:
+    en: tight junction
+  home: C1/11-holding-on
+  prerequisites: [epithelium]
+- id: adherens-junction
+  term:
+    en: adherens junction
+  home: C1/11-holding-on
+  prerequisites: [epithelium]
+- id: desmosome
+  term:
+    en: desmosome
+  home: C1/11-holding-on
+  prerequisites: [adherens-junction]
+- id: gap-junction
+  term:
+    en: gap junction
+  home: C1/11-holding-on
+  prerequisites: [epithelium]
+- id: extracellular-matrix
+  term:
+    en: extracellular matrix
+  forms:
+    en: [extracellular matrices]
+  home: C1/11-holding-on
+  prerequisites: [cell]
+- id: integrin
+  term:
+    en: integrin
+  home: C1/11-holding-on
+  prerequisites: [extracellular-matrix]
+- id: basement-membrane
+  term:
+    en: basement membrane
+  home: C1/11-holding-on
+  prerequisites: [extracellular-matrix, epithelium]
+- id: plasmodesma
+  term:
+    en: plasmodesma
+  forms:
+    en: [plasmodesmata]
+  home: C1/11-holding-on
+  prerequisites: [cell]
 
 # C2 Molecular Biology of the Cell
 - id: nuclear-import
