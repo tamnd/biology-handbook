@@ -1,0 +1,9 @@
+{
+  "most_pairs_where_half_repeat": 9,
+  "pairs_23_repeats_cross": 0,
+  "pairs_23_repeats_no_cross": 0,
+  "rate": 1.5,
+  "runs": 1000,
+  "seed": 20270101,
+  "two_pow_23": 8388608
+}

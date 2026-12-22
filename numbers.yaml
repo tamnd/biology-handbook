@@ -1025,6 +1025,54 @@
   grade: measured
   note: The range is from the lowest to the highest person.
 
+# Chromosomes and meiosis
+
+- id: human-chromosome-number
+  value: 46
+  unit: '1'
+  organism: homo-sapiens
+  tissue: body cells
+  condition: cells grown from lung and other tissue
+  method: count of chromosomes in stained cells at metaphase
+  year: 1956
+  source: tjio1956
+  grade: measured
+  note: Twenty-three pairs. The sperm and the egg each have 23. The paper ended 30 years of counting 48.
+- id: crossovers-male
+  value: 49.09
+  unit: '1'
+  organism: homo-sapiens
+  tissue: testis
+  condition: 4,660 spermatocytes at pachytene, 56 biopsies
+  method: count of MLH1 foci, a marker of crossovers
+  year: 2013
+  source: gruhn2013
+  grade: measured
+  note: The source gives a standard error of 0.07.
+- id: crossovers-female
+  value: 69.25
+  unit: '1'
+  organism: homo-sapiens
+  tissue: fetal ovary
+  condition: 2,038 oocytes at pachytene, 63 ovaries
+  method: count of MLH1 foci, a marker of crossovers
+  year: 2013
+  source: gruhn2013
+  grade: measured
+  note: The source gives a standard error of 0.29. Female meiosis has about 1.4 times as many crossovers as male meiosis.
+- id: down-syndrome-prevalence
+  value: 1.414e-3
+  low: 1.381e-3
+  high: 1.448e-3
+  unit: '1'
+  organism: homo-sapiens
+  condition: live births in the United States, 2010 to 2014
+  method: pooled surveillance, adjusted for the mother's group
+  year: 2019
+  source: mai2019
+  grade: measured
+  note: The source reports 14.14 per 10,000 live births, about 1 in 707. The range is the 95 percent interval.
+
 # The body
 
 - id: human-heart-rate
@@ -1388,17 +1436,6 @@
   year: 2018
   source: baron2018
   grade: estimated
-- id: human-chromosome-number
-  value: 46
-  unit: '1'
-  organism: homo-sapiens
-  tissue: cultured embryonic lung and spleen cells
-  condition: somatic cells, counted at metaphase
-  method: squash of colchicine-arrested cells, chromosome count
-  year: 1956
-  source: tjio1956
-  grade: measured
-  note: 23 pairs. The modern count that replaced the earlier figure of 48.
 - id: human-genome-size
   value: 3.055e9
   unit: bp

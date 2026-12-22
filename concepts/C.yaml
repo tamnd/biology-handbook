@@ -247,8 +247,26 @@
     vi: giảm phân
   forms:
     en: [meioses]
-  home: C1/14-halving-the-set
+  home: C1/14-halving-the-set/02-two-divisions-after-one-copy
   prerequisites: [mitosis]
+  first_met: S18
+- id: homologous-chromosomes
+  term:
+    en: homologous chromosomes
+  home: C1/14-halving-the-set/01-two-of-each
+  prerequisites: [chromosome]
+  first_met: S18
+- id: crossing-over
+  term:
+    en: crossing over
+  home: C1/14-halving-the-set/04-crossing-over
+  prerequisites: [homologous-chromosomes, meiosis]
+  first_met: S18
+- id: independent-assortment
+  term:
+    en: independent assortment
+  home: C1/14-halving-the-set/05-every-pair-on-its-own
+  prerequisites: [homologous-chromosomes, meiosis]
   first_met: S18
 - id: cytoskeleton
   term:

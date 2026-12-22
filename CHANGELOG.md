@@ -4,6 +4,13 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.1.14 (2026-12-23)
+
+### Added
+
+- Chapter 14 of Volume C1 Cell Biology, "Halving the set", with its figures. It covers why gametes carry one set, the two divisions of meiosis after a single copy, how the homologues pair, crossing over within a pair, independent assortment between the pairs, and what happens when a pair fails to separate.
+- The simulation `assort` in `sims/C1/assort`. It deals the chromosome pairs into gametes many times over and counts the repeats, with crossing over off and on, to show why two gametes are almost never the same.
+
 ## v0.1.13 (2026-12-23)
 
 ### Added
