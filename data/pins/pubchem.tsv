@@ -1,0 +1,41 @@
+# source: PubChem, from pubchem.ncbi.nlm.nih.gov/rest/pug
+# release: none; see the date
+# date: 2026-12-22
+cid	title	formula	molar_mass	names
+190	Adenine	C5H5N5	135.13	adenine
+280	Carbon Dioxide	CO2	44.009	carbon dioxide
+597	Cytosine	C4H5N3O	111.10	cytosine
+702	Ethanol	C2H6O	46.07	ethanol
+750	Glycine	C2H5NO2	75.07	glycine
+962	Water	H2O	18.015	water
+977	Oxygen	O2	31.999	oxygen
+985	Palmitic Acid	C16H32O2	256.42	palmitic acid
+1060	Pyruvic Acid	C3H4O3	88.06	pyruvic acid
+1135	Thymine	C5H6N2O2	126.11	thymine
+1174	Uracil	C4H4N2O2	112.09	uracil
+1176	Urea	CH4N2O	60.056	urea
+2519	Caffeine	C8H10N4O2	194.19	caffeine
+5793	D-Glucose	C6H12O6	180.16	D-glucose
+5862	L-(+)-Cysteine	C3H7NO2S	121.16	L-cysteine
+5904	Penicillin G	C16H18N2O4S	334.4	benzylpenicillin | penicillin G
+5950	L-Alanine	C3H7NO2	89.09	L-alanine
+5951	L-Serine	C3H7NO3	105.09	L-serine
+5957	5'-Atp	C10H16N5O13P3	507.18	ATP | adenosine triphosphate
+5962	L-Lysine	C6H14N2O2	146.19	L-lysine
+5988	Sucrose	C12H22O11	342.30	sucrose
+5997	Cholesterol	C27H46O	386.7	cholesterol
+6022	5'-Adp	C10H15N5O10P2	427.20	ADP | adenosine diphosphate
+6140	L-Phenylalanine	C9H11NO2	165.19	L-phenylalanine
+6287	L-Valine	C5H11NO2	117.15	L-valine
+6305	L-Tryptophan	C11H12N2O2	204.22	L-tryptophan
+33032	L-Glutamic Acid	C5H9NO4	147.13	L-glutamic acid
+107689	L-Lactic Acid	C3H6O3	90.08	L-lactic acid
+439153	Nadh	C21H29N7O14P2	665.4	NADH
+440995	(+)-Lactose	C12H22O11	342.30	lactose
+445354	Retinol	C20H30O	286.5	retinol | vitamin A
+445639	Oleic Acid	C18H34O2	282.5	oleic acid
+2723872	D-Fructose	C6H12O6	180.16	D-fructose
+5497103	1-Palmitoyl-2-oleoyl-sn-glycero-3-phosphocholine	C42H82NO8P	760.1	POPC
+12085802	Chlorophyll A	C55H72MgN4O5	893.5	chlorophyll a
+54670067	L-Ascorbic Acid	C6H8O6	176.12	ascorbic acid | vitamin C
+135398634	Guanine	C5H5N5O	151.13	guanine
