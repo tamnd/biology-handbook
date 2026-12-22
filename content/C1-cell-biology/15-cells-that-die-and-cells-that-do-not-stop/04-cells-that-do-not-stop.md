@@ -17,12 +17,12 @@ Cancer as a stack of faults in one line of cells. Each step switches off one mor
 :::
 
 ::: misconception mis:one-cause
-It is a common idea that cancer has a single cause, or that it always comes from outside. Both parts are wrong. Cancer comes from several faults stacking up in one line of cells, and the faults can come from copying errors inside the cell as well as from agents outside it. This is also why not every case can be traced to a cause we know.
+It is a common idea that cancer has a single cause, or that it always comes from outside. Both parts are wrong. Cancer comes from several faults stacking up in one line of cells, as @sec:cells-that-do-not-stop shows, and the faults can come from copying errors inside the cell as well as from agents outside it. This is also why not every case can be traced to a cause we know.
 :::
 
 How many cancers can we link to causes we already know? A large study of the United Kingdom found that about 38 percent of cancer cases in 2015 could be attributed to known risk factors, which means the rest could not be tied to a known cause [@brown2018]. The single largest known factor was tobacco smoking, linked to about 15 percent of cases on its own [@brown2018]. These are population figures, not statements about any one person. They tell us that a large part of the burden is linked to causes we can name, and that much of it still is not.
 
-::: note
+::: note {for=parents}
 These numbers describe a whole population over a year, not any single case. A figure like "38 percent attributable to known factors" is a count across millions of people. It cannot be read backward to say why one person's cancer began. The chapter stops at the idea of lost control. It gives no advice on avoiding, spotting or treating any disease.
 :::
 
@@ -36,7 +36,7 @@ Those cells went on to be used in laboratories all over the world, in work on vi
 The science and the wrong sit side by side. HeLa cells show the loss of the limit on division, the same idea as this section, in its sharpest form: a line of human cells still dividing decades after the person died. The story also set much of the modern rule that a person must be asked before their tissue is used, and must be told what it is for.
 :::
 
-So cancer is not a strange outside invader. It is your own cells, running the same cycle and the same death programme as every other cell, but with the controls broken so that division wins and death loses. The checkpoints of Chapter 13 and the death switch of @sec:how-a-cell-takes-itself-apart are the very systems that fail. The last section steps back and looks at death and the limit on division across the whole living world.
+So cancer is not a strange outside invader. It is your own cells, running the same cycle and the same death programme as every other cell, but with the controls broken so that division wins and death loses. The checkpoints of Chapter 13 and the death switch of @sec:how-a-cell-takes-itself-apart are the same systems that fail. The last section steps back and looks at death and the limit on division across the whole living world.
 
 ::: check chk:both-brakes
 A cancer cell has lost two kinds of control at once. Name both, using the ideas of this chapter, and say what each one normally does.

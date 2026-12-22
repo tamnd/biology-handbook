@@ -2,7 +2,7 @@
 title: Death on purpose
 ---
 
-A cell can die in two very different ways, and the body treats them as opposites. One way is death by accident. A cell is burned, poisoned, starved of blood or torn, and it fails. It swells, its membrane breaks, and its contents spill into the tissue around it. The neighbours and the body's defences read the spill as an alarm, and the place becomes red and sore. This death is called **necrosis**. It is messy, and it is not planned.
+A cell can die in two different ways, and the body treats them as opposites. One way is death by accident. A cell is burned, poisoned, starved of blood or torn, and it fails. It swells, its membrane breaks, and its contents spill into the tissue around it. The neighbours and the body's defences read the spill as an alarm, and the place becomes red and sore. This death is called **necrosis**. It is messy, and it is not planned.
 
 The other way is death by plan. The cell is not damaged. It receives a signal, or it loses one, and in answer it takes itself apart in good order. It shrinks, its surface forms neat blebs, and it breaks into small sealed packets. A neighbour then eats the packets whole, before anything leaks. Nothing spills, and no alarm is raised. This ordered self-removal is programmed cell death. Its main and tidiest form in animals is called [[apoptosis>]], a word built in 1972 from the Greek for the falling of leaves in autumn [@kerr1972].
 

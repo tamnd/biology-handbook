@@ -95,7 +95,7 @@ Read @case:hela again. It is history and ethics, not medical advice, and you sho
 ::: exercise exr:turnover-time {level=3 kind=estimation}
 A reference adult holds about 30 trillion cells and turns over about 330 billion each day [@sender2021].
 
-1. If every cell turned over at the same rate, how long would it take to replace them all? 
+1. If every cell turned over at the same rate, how long would it take to replace them all?
 2. In fact some cells turn over in days and some never. Explain how both of these can be true at the same time as your answer to part 1.
 3. A friend concludes: "So I am a completely new person every few months." Say in what sense this is right and in what sense it is wrong.
 :::

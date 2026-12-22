@@ -46,7 +46,7 @@ If the deaths were accidents, changing a single gene should not fix which cells 
 :::
 
 ::: answer chk:already-loaded
-The cutting proteins of step 3 are present in the cell but kept switched off until the switch of step 2 turns them on. The cell does not have to build them when the signal comes; it only has to unlock them. That is why the death can happen fast and in order.
+The cutting proteins of step 3 are present in the cell but kept switched off until the switch of step 2 turns them on. The cell does not have to build them when the signal comes; it only has to switch them on. That is why the death can happen fast and in order.
 :::
 
 ::: answer chk:both-brakes
@@ -78,7 +78,7 @@ The two controls are the checkpoints with the death switch, and the limit on the
 ::: answer chk:recall
 1. To shape the body and to guard it: shaping, as in the free fingers of your hand, where the tissue between them died; and guarding, by clearing cells that are old, worn, infected or carrying broken DNA.
 2. For example: in injury death the cell swells and bursts and spills, raising an alarm; in ordered death the cell shrinks, packs itself into sealed parcels, and is cleared quietly. Also, ordered death is active and costs the cell fuel.
-3. About 330 billion cells each day. Most of it, about 86 percent, is blood cells, and red blood cells alone are about two thirds.
+3. About 330 billion cells each day. Most of it, about 86 percent, is blood cells, and red blood cells by themselves are about two thirds.
 4. Because changing a single gene changes the outcome: break one gene and all 131 doomed cells live. A chance accident would not be fixed by one gene.
 5. Control of division and control of death. Division control stops a cell dividing at the wrong time or with damage; death control removes a cell that is damaged or no longer needed.
 6. Because it needs several faults to stack up in one line of cells, and the longer a person lives, the more chances there are for the faults to gather.
@@ -195,7 +195,7 @@ Keep the two questions apart: what good came of the cells, and whether taking th
 :::
 
 ::: hint exr:turnover-time
-For part 1, divide the total count by the daily rate. For parts 2 and 3, remember that the single number is an average over cells with very different lifespans.
+For part 1, divide the total count by the daily rate. For parts 2 and 3, remember that the single number is an average over cells with different lifespans.
 :::
 
 ::: answer exr:turnover-time

@@ -13,7 +13,7 @@ A body that could not remove its own cells would be in grave trouble. Fingers wo
 :::
 
 ::: misconception mis:apoptosis-messy (A dying cell bursts and spills its contents)
-That is death by injury, which does spill and raise an alarm. Ordered death is neat: the cell packs itself into sealed parcels that a neighbour clears, and nothing leaks (@mech:death-switch). The two deaths look different under the microscope.
+That is death by injury, which does spill and raise an alarm. Ordered death is neat: the cell packs itself into sealed parcels that a neighbour clears, and nothing leaks (@sec:death-on-purpose, @mech:death-switch). The two deaths look different under the microscope.
 :::
 
 ::: misconception mis:cancer-one-cause (Cancer has a single cause)

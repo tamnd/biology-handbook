@@ -70,7 +70,7 @@
   term:
     en: programmed cell death
     vi: chết tế bào theo chương trình
-  home: C1/15-cells-that-die-and-cells-that-do-not-stop
+  home: C1/15-cells-that-die-and-cells-that-do-not-stop/01-death-on-purpose
   prerequisites: [cell]
 - id: necrosis
   term:
@@ -78,12 +78,12 @@
     vi: hoại tử
   forms:
     en: [necroses]
-  home: C1/15-cells-that-die-and-cells-that-do-not-stop
+  home: C1/15-cells-that-die-and-cells-that-do-not-stop/01-death-on-purpose
   prerequisites: [cell]
 - id: cell-turnover
   term:
     en: cell turnover
-  home: C1/15-cells-that-die-and-cells-that-do-not-stop
+  home: C1/15-cells-that-die-and-cells-that-do-not-stop/02-the-body-keeps-the-count
   prerequisites: [programmed-cell-death, mitosis]
 
 # C2 Molecular Biology of the Cell

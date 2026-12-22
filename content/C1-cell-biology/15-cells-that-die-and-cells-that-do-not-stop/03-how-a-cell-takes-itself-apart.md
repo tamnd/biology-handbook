@@ -12,10 +12,10 @@ A cell that dies on purpose goes through the steps below. Each step matches a pa
 3. The cutters wake. The cell holds a set of cutting proteins, kept switched off until now. The switch turns them on. They cut other proteins at set places, including the proteins that keep the cell in shape.
 4. The cell packs itself up. The cell shrinks, the DNA is cut into even pieces, and the cell wraps its contents in small sealed parcels. Nothing spills.
 5. A neighbour clears it. The parcels carry a mark on the outside that says "eat me". A neighbouring cell or a clearing cell swallows them, and the material is used again. No alarm is raised.
-:::
 
 ::: figure fig:death-switch {fig=c1-15-death-switch width=1 alt="A strip of five panels showing one cell going through ordered death. Panel 1: a signal arrow reaches a round healthy cell. Panel 2: a balance beam inside the cell tips from a life weight to a death weight. Panel 3: small scissor shapes switch from grey to active and begin cutting. Panel 4: the cell shrinks and breaks into several small sealed parcels, with its DNA cut into even bands shown alongside. Panel 5: a larger neighbour cell swallows the parcels, leaving nothing behind."}
 Ordered death as a five-step programme, matching the steps of @mech:death-switch. The cell packs itself into sealed parcels that a neighbour clears, so nothing leaks and no alarm is raised. Contrast the burst and spill of injury death in @fig:two-deaths.
+:::
 :::
 
 The cutting proteins of step 3 are called caspases. The balance of step 2 is held by a family of proteins named after Bcl-2, with some members for life and some for death. You do not need their names to follow the idea. The point is that the cell already holds everything it needs to die, kept ready and switched off. Death is not built on the spot. It is unlocked.

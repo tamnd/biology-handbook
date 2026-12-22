@@ -30,7 +30,7 @@ Answer these four questions first. If an answer does not come, read the place na
 1. What happens in one turn of the cell cycle, and what are the checkpoints that can stop it? (Chapter 13 of this volume.)
 2. What holds the cells of a tissue together, and what is the matrix around them? (Chapter 11 of this volume.)
 3. A gene is read into a protein. Name the two steps, and say which one makes the protein. (Chapter 7 of this volume, and Volume S17.)
-4. A number of cells stays steady when births equal deaths. Write that condition as an equation with a birth rate and a death rate. (School mathematics.)
+4. The number of cells stays steady when births equal deaths. Write that condition as an equation with a birth rate and a death rate. (School mathematics.)
 :::
 
 ## The map of the chapter

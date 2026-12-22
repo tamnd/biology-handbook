@@ -2,6 +2,7 @@
 # release: 2026_04
 # date: 2026-12-22
 accession	entry	reviewed	gene	organism	length
+O61667	EGL1_CAEEL	yes	egl-1	Caenorhabditis elegans	106
 P00533	EGFR_HUMAN	yes	EGFR | ERBB | ERBB1 | HER1	Homo sapiens	1210
 P00582	DPO1_ECOLI	yes	polA | resA	Escherichia coli (strain K12)	928
 P00722	BGAL_ECOLI	yes	lacZ	Escherichia coli (strain K12)	1024
@@ -25,7 +26,10 @@ P19821	DPO1_THEAQ	yes	polA | pol1	Thermus aquaticus	832
 P24928	RPB1_HUMAN	yes	POLR2A | POLR2	Homo sapiens	1970
 P28340	DPOD1_HUMAN	yes	POLD1 | POLD	Homo sapiens	1107
 P29972	AQP1_HUMAN	yes	AQP1 | CHIP28	Homo sapiens	269
+P30429	CED4_CAEEL	yes	ced-4	Caenorhabditis elegans	549
 P33176	KINH_HUMAN	yes	KIF5B | KNS | KNS1	Homo sapiens	963
+P41958	CED9_CAEEL	yes	ced-9	Caenorhabditis elegans	280
+P42573	CED3_CAEEL	yes	ced-3	Caenorhabditis elegans	503
 P60709	ACTB_HUMAN	yes	ACTB	Homo sapiens	375
 P68363	TBA1B_HUMAN	yes	TUBA1B	Homo sapiens	451
 P68431	H31_HUMAN	yes	H3C1 | H3FA | HIST1H3A | H3C2 | H3FL | HIST1H3B | H3C3 | H3FC HIST1H3C | H3C4 | H3FB | HIST1H3D | H3C6 | H3FD | HIST1H3E | H3C7 | H3FI | HIST1H3F | H3C8 | H3FH | HIST1H3G | H3C10 | H3FK | HIST1H3H | H3C11 | H3FF | HIST1H3I | H3C12 | H3FJ | HIST1H3J	Homo sapiens	136

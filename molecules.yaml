@@ -430,6 +430,33 @@
   uniprot: P06493
   hgnc: HGNC:1722
   hint: the kinase that drives a cell into mitosis when a cyclin is bound to it
+- id: ced-3
+  kind: protein
+  name:
+    en: cell death protein 3
+  gene: ced-3
+  organism: caenorhabditis-elegans
+  length: 503
+  uniprot: P42573
+  hint: the worm caspase that cuts the cell apart in ordered death
+- id: ced-4
+  kind: protein
+  name:
+    en: cell death protein 4
+  gene: ced-4
+  organism: caenorhabditis-elegans
+  length: 549
+  uniprot: P30429
+  hint: the worm protein that switches on the caspase ced-3
+- id: ced-9
+  kind: protein
+  name:
+    en: apoptosis regulator ced-9
+  gene: ced-9
+  organism: caenorhabditis-elegans
+  length: 280
+  uniprot: P41958
+  hint: the worm protein that holds death off, like human Bcl-2
 - id: cftr
   kind: protein
   name:
@@ -506,6 +533,15 @@
   uniprot: P00533
   hgnc: HGNC:3236
   hint: a receptor that tells a cell to grow when it binds a growth factor
+- id: egl-1
+  kind: protein
+  name:
+    en: programmed cell death activator egl-1
+  gene: egl-1
+  organism: caenorhabditis-elegans
+  length: 106
+  uniprot: O61667
+  hint: the worm protein that starts ordered death by blocking ced-9
 - id: ftsz
   kind: protein
   name:
