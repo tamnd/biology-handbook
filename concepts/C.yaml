@@ -48,6 +48,34 @@
   home: C1/06-in-and-out
   prerequisites: [diffusion]
   first_met: S9
+- id: atp
+  term:
+    en: ATP
+    vi: ATP
+  home: C1/09-power-stations
+  prerequisites: [cell]
+  first_met: S17
+- id: mitochondrion
+  term:
+    en: mitochondrion
+    vi: ty thể
+  forms:
+    en: [mitochondria]
+  home: C1/09-power-stations
+  prerequisites: [cell]
+  first_met: S17
+- id: chloroplast
+  term:
+    en: chloroplast
+    vi: lục lạp
+  home: C1/09-power-stations
+  prerequisites: [cell]
+  first_met: S17
+- id: endosymbiosis
+  term:
+    en: endosymbiosis
+  home: C1/09-power-stations
+  prerequisites: [mitochondrion, chloroplast]
 - id: mitosis
   term:
     en: mitosis

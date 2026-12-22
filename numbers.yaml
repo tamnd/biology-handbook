@@ -289,6 +289,39 @@
 
 # Genomes and genes
 
+- id: human-mtdna-length
+  value: 16569
+  unit: bp
+  organism: homo-sapiens
+  tissue: mitochondrion
+  condition: the reference sequence from one placenta
+  method: sequencing
+  year: 1981
+  source: anderson1981
+  grade: measured
+  note: The Cambridge Reference Sequence. A ring, not a thread.
+- id: human-mtdna-genes
+  value: 37
+  unit: gene
+  organism: homo-sapiens
+  tissue: mitochondrion
+  condition: the reference sequence
+  method: annotation of the genome
+  year: 1981
+  source: anderson1981
+  grade: measured
+  note: 13 genes for a protein, 22 for a transfer RNA and 2 for a ribosomal RNA.
+- id: tobacco-chloroplast-genome
+  value: 155844
+  unit: bp
+  organism: nicotiana-tabacum
+  tissue: chloroplast
+  condition: one cultivar, Bright Yellow 4
+  method: sequencing
+  year: 1986
+  source: shinozaki1986
+  grade: measured
+  note: The first chloroplast genome read in full. A ring.
 - id: ecoli-genome
   value: 4639221
   unit: bp
@@ -417,6 +450,39 @@
 
 # Counts
 
+- id: mitochondrial-proteins-human
+  value: 1136
+  unit: 1
+  organism: homo-sapiens
+  tissue: mitochondrion
+  condition: the kinds of protein found in the mitochondrion, MitoCarta3.0
+  method: mass spectrometry across 14 tissues, with other evidence
+  year: 2021
+  source: rath2021
+  grade: estimated
+  note: Only 13 of these are coded by mitochondrial DNA; the rest are coded in the nucleus.
+- id: hepatocyte-mitochondria-fed
+  low: 2500
+  high: 3000
+  unit: 1
+  organism: mus-musculus
+  tissue: liver cell
+  condition: lean mice fed freely, strain C57BL/6J, 5 cells
+  method: 3D reconstruction by focused ion beam scanning electron microscopy
+  year: 2024
+  source: parlakgul2024
+  grade: measured
+- id: hepatocyte-mitochondria-fasted
+  value: 1000
+  unit: 1
+  organism: mus-musculus
+  tissue: liver cell
+  condition: lean mice fasted about 20 hours, strain C57BL/6J, 6 cells
+  method: 3D reconstruction by focused ion beam scanning electron microscopy
+  year: 2024
+  source: parlakgul2024
+  grade: measured
+  note: The mitochondria are fewer but larger than in the fed cell.
 - id: proteins-per-volume
   low: 2.0e+6
   high: 4.0e+6
@@ -508,6 +574,17 @@
 
 # The body
 
+- id: atp-turnover-human
+  value: 65
+  unit: kg
+  organism: homo-sapiens
+  tissue: whole body
+  condition: a resting adult, in one day
+  method: from the rate of oxygen use and the ATP made for each oxygen
+  year: 2003
+  source: rich2003
+  grade: rule of thumb
+  note: The body holds only about 50 g of ATP at a time, so each molecule is remade many times a day.
 - id: human-heart-rate
   value: 79.1
   low: 64.6
