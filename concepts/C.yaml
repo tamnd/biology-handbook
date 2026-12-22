@@ -66,6 +66,25 @@
   home: C1/14-halving-the-set
   prerequisites: [mitosis]
   first_met: S18
+- id: programmed-cell-death
+  term:
+    en: programmed cell death
+    vi: chết tế bào theo chương trình
+  home: C1/15-cells-that-die-and-cells-that-do-not-stop
+  prerequisites: [cell]
+- id: necrosis
+  term:
+    en: necrosis
+    vi: hoại tử
+  forms:
+    en: [necroses]
+  home: C1/15-cells-that-die-and-cells-that-do-not-stop
+  prerequisites: [cell]
+- id: cell-turnover
+  term:
+    en: cell turnover
+  home: C1/15-cells-that-die-and-cells-that-do-not-stop
+  prerequisites: [programmed-cell-death, mitosis]
 
 # C2 Molecular Biology of the Cell
 - id: nuclear-import
@@ -222,7 +241,7 @@
   forms:
     en: [apoptoses]
   home: C5/11-quiet-self-destruction
-  prerequisites: []
+  prerequisites: [programmed-cell-death]
 
 # C6 Organelles and Membrane Traffic
 - id: vesicle-coat
