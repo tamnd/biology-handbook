@@ -116,6 +116,173 @@
   source: sender2016
   grade: rule of thumb
   note: The paper gives about 100 µm^3.
+- id: elephant-red-cell-volume
+  value: 121
+  low: 115
+  high: 127
+  unit: µm^3
+  organism: loxodonta-africana
+  tissue: blood
+  condition: 23 free elephants in Kruger National Park, South Africa
+  method: blood count
+  year: 2021
+  source: steyrer2021
+  grade: measured
+  note: The range is one standard deviation.
+- id: mouse-red-cell-volume
+  value: 50.7
+  low: 47.6
+  high: 53.9
+  unit: µm^3
+  organism: mus-musculus
+  tissue: blood
+  condition: 20 males of the strain C57BL/6
+  method: blood count
+  year: 2020
+  source: silvasantana2020
+  grade: measured
+  note: The range is one standard deviation.
+- id: human-red-cell-volume-single
+  value: 99
+  low: 87
+  high: 111
+  unit: µm^3
+  organism: homo-sapiens
+  tissue: blood
+  condition: 2,562 single cells from healthy donors
+  method: microscopy of cells held in wedge-shaped channels
+  year: 2021
+  source: namvar2021
+  grade: measured
+  note: The range is one standard deviation.
+- id: human-red-cell-surface
+  value: 149
+  low: 135
+  high: 163
+  unit: µm^2
+  organism: homo-sapiens
+  tissue: blood
+  condition: 2,562 single cells from healthy donors
+  method: microscopy of cells held in wedge-shaped channels
+  year: 2021
+  source: namvar2021
+  grade: measured
+  note: The range is one standard deviation.
+- id: human-red-cell-narrowest-tube
+  value: 3.03
+  low: 2.82
+  high: 3.24
+  unit: µm
+  organism: homo-sapiens
+  tissue: blood
+  condition: 2,562 single cells from healthy donors
+  method: calculated from the surface and the volume of each cell
+  year: 2021
+  source: namvar2021
+  grade: estimated
+  note: The width of the narrowest tube that the cell can pass. The range is one standard deviation.
+- id: human-cheek-cell-width
+  value: 71.4
+  low: 61.8
+  high: 81.0
+  unit: µm
+  organism: homo-sapiens
+  tissue: lining of the cheek
+  condition: 25 healthy adults who do not smoke
+  method: stained smear under a light microscope
+  year: 2024
+  source: choudhary2024
+  grade: measured
+  note: The range is one standard deviation. The paper does not print the unit in its table.
+- id: human-egg-width
+  value: 120
+  unit: µm
+  organism: homo-sapiens
+  tissue: ovary
+  condition: full-grown egg cell
+  method: review of the literature
+  year: 2015
+  source: milo2015
+  grade: rule of thumb
+- id: frog-egg-width
+  low: 1200
+  high: 1300
+  unit: µm
+  organism: xenopus-laevis
+  tissue: ovary
+  condition: full-grown oocyte
+  method: review of the literature
+  year: 2015
+  source: milo2015
+  grade: rule of thumb
+- id: onion-skin-cell-area-outer
+  low: 17500
+  high: 26800
+  unit: µm^2
+  organism: allium-cepa
+  tissue: skin of a bulb scale
+  condition: the three outer scales of bulbs from markets in Belgium and Spain
+  method: light microscopy of the skin on the inner side of the scale
+  year: 2025
+  source: khoulali2025
+  grade: measured
+  note: The range is that of the means of the three scales. The innermost scale has 1,540 µm^2.
+- id: thiomargarita-magnifica-cytoplasm
+  value: 3.34
+  low: 1.86
+  high: 4.82
+  unit: µm
+  organism: thiomargarita-magnifica
+  tissue: layer of cytoplasm at the edge
+  condition: cells from sunken mangrove leaves, Guadeloupe
+  method: electron microscopy
+  year: 2022
+  source: volland2022
+  grade: measured
+  note: The range is one standard deviation.
+- id: thiomargarita-magnifica-vacuole
+  value: 73.2
+  low: 65.7
+  high: 80.7
+  unit: percent
+  organism: thiomargarita-magnifica
+  tissue: vacuole
+  condition: 4 cells from sunken mangrove leaves, Guadeloupe
+  method: electron microscopy and X-ray tomography
+  year: 2022
+  source: volland2022
+  grade: measured
+  note: The share of the volume of the cell. The range is one standard deviation.
+- id: thiomargarita-namibiensis-width
+  value: 750
+  unit: µm
+  organism: thiomargarita-namibiensis
+  condition: sediment off the coast of Namibia
+  method: review of the literature
+  year: 2001
+  source: schulz2001
+  grade: measured
+  note: This is the largest cell found and not the mean.
+- id: chara-cell-length
+  value: 10
+  unit: cm
+  organism: chara-corallina
+  tissue: stem
+  condition: cell between two nodes of the stem
+  method: review of the literature
+  year: 2015
+  source: goldstein2015
+  grade: rule of thumb
+- id: motor-neuron-axon-length
+  value: 1
+  unit: m
+  organism: homo-sapiens
+  tissue: nerve to the foot
+  condition: the longest motor neurons of an adult
+  method: review of the literature
+  year: 2014
+  source: maday2014
+  grade: rule of thumb
 - id: human-alveolus-volume
   value: 4.2e+6
   low: 3.3e+6
@@ -184,6 +351,53 @@
   year: 1999
   source: elowitz1999
   grade: measured
+- id: gfp-diffusion-water
+  value: 87
+  unit: µm^2/s
+  condition: GFP S65T in salt water
+  method: fluorescence recovery after bleaching
+  year: 1997
+  source: swaminathan1997
+  grade: measured
+- id: hamster-gfp-diffusion
+  value: 27
+  unit: µm^2/s
+  tissue: cytoplasm
+  condition: cultured CHO cells of the Chinese hamster
+  method: fluorescence recovery after bleaching
+  year: 1997
+  source: swaminathan1997
+  grade: measured
+  note: Calculated from the paper: 3.2 times slower than in salt water.
+- id: oxygen-diffusion-water
+  value: 2.0e-9
+  unit: m^2/s
+  condition: water at room temperature
+  method: review of the literature
+  year: 2014
+  source: kihara2014
+  grade: rule of thumb
+- id: chara-streaming-speed
+  value: 100
+  unit: µm/s
+  organism: chara-corallina
+  tissue: cytoplasm
+  condition: the fastest streams in cells of the stem
+  method: review of the literature
+  year: 2015
+  source: goldstein2015
+  grade: measured
+  note: This is the upper end of the speeds.
+- id: kinesin-1-transport-speed
+  low: 0.5
+  high: 1
+  unit: µm/s
+  tissue: axon
+  condition: cargo carried along axons
+  method: review of the literature
+  year: 2014
+  source: maday2014
+  grade: rule of thumb
 - id: kinesin-step
   value: 8
   unit: nm
@@ -196,6 +410,30 @@
 
 # Growth, mutation and turnover
 
+- id: mammal-red-cell-size-slope
+  value: 0
+  low: -0.02
+  high: 0.03
+  unit: 1
+  tissue: blood
+  condition: 74 species of mammals
+  method: slope of log cell volume against log body mass
+  year: 2007
+  source: savage2007
+  grade: measured
+  note: The range is the 95 percent confidence interval.
+- id: mammal-purkinje-cell-size-slope
+  value: 0.18
+  low: 0.14
+  high: 0.23
+  unit: 1
+  tissue: cerebellum
+  condition: 19 species of mammals
+  method: slope of log cell volume against log body mass
+  year: 2007
+  source: savage2007
+  grade: measured
+  note: The range is the 95 percent confidence interval.
 - id: vibrio-natriegens-doubling
   value: 9.8
   unit: min
@@ -557,6 +795,56 @@
   source: obermeyer2017
   grade: measured
   note: The range holds 95% of the people.
+- id: elephant-mass
+  value: 4800
+  unit: kg
+  organism: loxodonta-africana
+  condition: adult
+  method: data base of the literature
+  year: 2018
+  source: tacutu2018
+  grade: rule of thumb
+- id: mouse-mass
+  value: 20.5
+  unit: g
+  organism: mus-musculus
+  condition: adult
+  method: data base of the literature
+  year: 2018
+  source: tacutu2018
+  grade: rule of thumb
+- id: mouse-resting-power
+  value: 0.0151
+  unit: W/g
+  organism: mus-musculus
+  condition: adult at rest
+  method: data base of the literature
+  year: 2018
+  source: tacutu2018
+  grade: measured
+  note: Power for each gram of the body.
+- id: asian-elephant-resting-power
+  value: 0.00064
+  unit: W/g
+  organism: elephas-maximus
+  condition: adult at rest
+  method: data base of the literature
+  year: 2018
+  source: tacutu2018
+  grade: measured
+  note: Power for each gram of the body.
+- id: tumour-ball-oxygen-radius
+  value: 233
+  low: 211
+  high: 255
+  unit: µm
+  organism: homo-sapiens
+  condition: balls of DLD1 cells from a human bowel cancer, in culture
+  method: model of oxygen fitted to stained sections
+  year: 2014
+  source: grimes2014
+  grade: measured
+  note: The radius up to which oxygen reaches the centre. The range is one standard deviation.
 - id: human-gut-area
   value: 32
   unit: m^2
