@@ -39,7 +39,7 @@ Bốn dấu hiệu của @sec:once-free-bacteria trên một hàng. Mỗi dấu 
 
 *Kết quả.* Ty thể người cần khoảng 1,136 protein khác nhau để làm việc. Trong số đó, chỉ 13 được mã bởi vòng trong ty thể. 1,123 cái còn lại được mã trong nhân, dựng trong tế bào chính, và chở vào.
 
-*Loại trừ.* Nó loại bỏ ý rằng vòng nhỏ là tất cả những gì ty thể từng có. Lượng gene đủ cho một vi khuẩn tự do vẫn cần; phần lớn chúng chỉ đơn giản đã chuyển sang nhân qua một thời gian rất dài.
+*Loại trừ.* Nó loại bỏ ý rằng vòng nhỏ là tất cả những gì ty thể từng có. Lượng gene đủ cho một vi khuẩn tự do vẫn cần; phần lớn chúng chỉ đơn giản đã chuyển sang nhân qua một thời gian dài.
 
 *Còn bỏ ngỏ.* Vì sao đúng 13 gene đó ở lại trên vòng, và không chuyển đi cùng phần còn lại, vẫn còn được tranh luận.
 :::

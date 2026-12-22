@@ -97,7 +97,7 @@ Theo một nguyên tử carbon. Nó khởi đầu trong một phân tử carbon 
 :::
 
 ::: exercise exr:why-thirteen-stayed {level=3 kind=context}
-Qua một thời gian rất dài, gần như toàn bộ gene của ty thể đã chuyển sang nhân, nhưng 13 gene ở lại trên vòng. Điều này vẫn còn được tranh cãi.
+Qua một thời gian dài, gần như toàn bộ gene của ty thể đã chuyển sang nhân, nhưng 13 gene ở lại trên vòng. Điều này vẫn còn được tranh cãi.
 
 1. Hãy nêu một phỏng đoán vì sao việc giữ vài gene bên trong ty thể, gần các cỗ máy chúng dựng, có thể có ích.
 2. Loại bằng chứng nào sẽ làm phỏng đoán của bạn mạnh hơn? Điều gì sẽ làm nó yếu đi?

@@ -118,7 +118,7 @@ Việc tạo ATP giảm gần như xuống không vì thiếu oxygen; não cạn
 
 ::: solution exr:hold-your-breath
 1. Oxygen nhận các electron ở cuối màng trong. Không có nó thì cả chuỗi bị ùn lại, bơm proton dừng, và gần như không ATP nào được tạo ra.
-2. Một tế bào não làm việc vất vả không nghỉ và tiêu ATP rất nhanh, trong khi chỉ giữ một kho tí hon. Trong một đồng tiền phải được nạp lại mỗi giây, kẻ tiêu nhanh nhất cạn trước.
+2. Một tế bào não làm việc vất vả không nghỉ và tiêu ATP nhanh, trong khi chỉ giữ một kho tí hon. Trong một đồng tiền phải được nạp lại mỗi giây, kẻ tiêu nhanh nhất cạn trước.
 :::
 
 ::: answer exr:thirteen-of-many
@@ -188,6 +188,6 @@ Hãy nghĩ về nơi 13 protein được dùng, và việc gửi một protein h
 
 ::: answer exr:why-thirteen-stayed
 1. 13 cái được dựng ngay nơi chúng được dùng, trên màng trong. Giữ gene của chúng bên trong có thể để ty thể dựng chúng tại chỗ và chỉnh chúng theo trạng thái của riêng nó, hoặc có thể là các protein này quá khó để gửi vào từ bên ngoài.
-2. Sẽ có ích nếu tìm thấy cùng vài gene đó được giữ bên trong ở nhiều loài rất khác nhau, điều đó sẽ gợi ý một lý do chung. Sẽ làm yếu phỏng đoán nếu các loài khác nhau giữ những gene khá khác nhau, hoặc không giữ gene nào.
+2. Sẽ có ích nếu tìm thấy cùng vài gene đó được giữ bên trong ở nhiều loài khác nhau, điều đó sẽ gợi ý một lý do chung. Sẽ làm yếu phỏng đoán nếu các loài khác nhau giữ những gene khác nhau, hoặc không giữ gene nào.
 3. Thật thà, vì bằng chứng chưa chọn một câu trả lời. Một sách giáo khoa đánh dấu một câu hỏi là còn mở thì nói cho người đọc biết chỗ nào cái đã biết dừng lại và công việc còn tiếp tục.
 :::

@@ -7,7 +7,7 @@ title: Summary
 - The chloroplast, in plants and algae, catches light with chlorophyll in its thylakoids, makes ATP, and splits water, which gives off oxygen. Its stroma then builds sugar from carbon dioxide (@prin:chloro-makes-sugar). The two stations run one loop in opposite directions.
 - The number of mitochondria in a cell is not fixed. A fed mouse liver cell held about 2,500 to 3,000; a day without food left about 1,000 larger ones (@ev:count-mitochondria).
 - A mitochondrion and a chloroplast were each once a free-living bacterium (@prin:endosymbiosis). Four signs support this: each keeps its own ring of DNA, each has a double skin, each reads its genes with bacterial-type machines, and each arises only by splitting.
-- The human mitochondrial ring is \qty{16569}{bp} with 37 genes; the tobacco chloroplast ring is \qty{155844}{bp}. Yet a mitochondrion needs about 1,136 proteins, only 13 of them from its own ring. The rest moved to the nucleus over a very long time (@ev:genes-moved).
+- The human mitochondrial ring is \qty{16569}{bp} with 37 genes; the tobacco chloroplast ring is \qty{155844}{bp}. Yet a mitochondrion needs about 1,136 proteins, only 13 of them from its own ring. The rest moved to the nucleus over a long time (@ev:genes-moved).
 - Yeast gives off carbon dioxide when it feeds, fastest at a warm temperature, slower in the cold and slower again when too hot (@lab:yeast-balloon).
 - From one ATP molecule to the whole planet, the same loop turns: light builds sugar and sugar is burned for ATP (@sec:across-scales).
 - Energy is not made but moved; ATP is a currency, not a tank; and chloroplasts belong to plants, not animals (@sec:wrong-ideas).

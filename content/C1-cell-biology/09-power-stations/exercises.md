@@ -93,7 +93,7 @@ Follow one carbon atom. It starts in a molecule of carbon dioxide in the air.
 :::
 
 ::: exercise exr:why-thirteen-stayed {level=3 kind=context}
-Over a very long time, almost all of the mitochondrion's genes moved to the nucleus, but 13 stayed on the ring. This is still argued over.
+Over a long time, almost all of the mitochondrion's genes moved to the nucleus, but 13 stayed on the ring. This is still argued over.
 
 1. Give one guess for why it might help to keep a few genes inside the mitochondrion, near the machines they build.
 2. What kind of evidence would make your guess stronger? What would weaken it?

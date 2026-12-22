@@ -11,7 +11,7 @@ reviewed_by: ""
 - Lục lạp, ở thực vật và tảo, bắt ánh sáng bằng chlorophyll trong các *thylakoid* của nó, tạo ATP, và tách nước, việc này thải ra oxygen. Rồi *stroma* của nó dựng đường từ carbon dioxide (@prin:chloro-makes-sugar). Hai trạm chạy một vòng theo hai chiều ngược nhau.
 - Số ty thể trong một tế bào không cố định. Một tế bào gan chuột nhắt được cho ăn chứa khoảng 2,500 đến 3,000; một ngày không ăn để lại khoảng 1,000 cái lớn hơn (@ev:count-mitochondria).
 - Một ty thể và một lục lạp mỗi cái đều từng là một vi khuẩn sống tự do (@prin:endosymbiosis). Bốn dấu hiệu ủng hộ điều này: mỗi cái giữ vòng DNA riêng của nó, mỗi cái có một lớp màng đôi, mỗi cái đọc gene của nó bằng cỗ máy kiểu vi khuẩn, và mỗi cái chỉ sinh ra bằng cách tách.
-- Vòng ty thể người là \qty{16569}{bp} với 37 gene; vòng lục lạp cây thuốc lá là \qty{155844}{bp}. Vậy mà một ty thể cần khoảng 1,136 protein, chỉ 13 trong số đó từ vòng của riêng nó. Phần còn lại đã chuyển sang nhân qua một thời gian rất dài (@ev:genes-moved).
+- Vòng ty thể người là \qty{16569}{bp} với 37 gene; vòng lục lạp cây thuốc lá là \qty{155844}{bp}. Vậy mà một ty thể cần khoảng 1,136 protein, chỉ 13 trong số đó từ vòng của riêng nó. Phần còn lại đã chuyển sang nhân qua một thời gian dài (@ev:genes-moved).
 - Nấm men thải ra carbon dioxide khi nó ăn, nhanh nhất ở một nhiệt độ ấm, chậm hơn khi lạnh và chậm lại lần nữa khi quá nóng (@lab:yeast-balloon).
 - Từ một phân tử ATP tới cả hành tinh, cùng một vòng quay: ánh sáng dựng đường và đường bị đốt lấy ATP (@sec:across-scales).
 - Năng lượng không được tạo ra mà được chuyển; ATP là một đồng tiền, không phải một bồn; và lục lạp thuộc về thực vật, không phải động vật (@sec:wrong-ideas).

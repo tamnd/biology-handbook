@@ -24,7 +24,7 @@ How the two skins arise. A host cell wraps a bacterium in its own membrane, so t
 The four signs of @sec:once-free-bacteria on one line. Each on its own could have another cause; together they point one way.
 :::
 
-Put the four signs together and the case is strong. No one of them alone would settle the matter, but a part of a cell that keeps its own ring of DNA, wraps itself in a double skin, reads its genes with bacterial machines, and can only divide from an existing one is best explained as a tamed bacterium.
+Put the four signs together and the case is strong. No one of them by itself would settle the matter, but a part of a cell that keeps its own ring of DNA, wraps itself in a double skin, reads its genes with bacterial machines, and can only divide from an existing one is best explained as a tamed bacterium.
 
 ::: evidence ev:genes-moved (If it was once a free bacterium, why only 37 genes?)
 *Question.* A free bacterium needs thousands of genes to live. If a mitochondrion was once such a bacterium, why does its ring hold only 37?
@@ -35,12 +35,12 @@ Put the four signs together and the case is strong. No one of them alone would s
 
 *Result.* The human mitochondrion needs about 1,136 different proteins to work. Of these, only 13 are coded by the ring in the mitochondrion. The other 1,123 are coded in the nucleus, built in the main cell, and carried in.
 
-*Rules out.* It rules out the idea that the small ring is all the mitochondrion ever had. A free bacterium's worth of genes is still needed; most of them have simply moved to the nucleus over a very long time.
+*Rules out.* It rules out the idea that the small ring is all the mitochondrion ever had. A free bacterium's worth of genes is still needed; most of them have simply moved to the nucleus over a long time.
 
 *Open.* Why those particular 13 genes stayed on the ring, and did not move with the rest, is still debated.
 :::
 
-So the small ring is not a sign that the mitochondrion was always small. It is a leftover. Over hundreds of millions of years, most of the lodger's genes moved to the host's nucleus, and the cell now builds almost all of the mitochondrion's proteins and ships them in. The lodger kept only a handful of its own. The same has happened in the chloroplast. This is exactly what the endosymbiosis idea predicts: a bacterium that no longer has to live alone can let its host keep most of its genes.
+So the small ring is not a sign that the mitochondrion was always small. It is a leftover. Over hundreds of millions of years, most of the lodger's genes moved to the host's nucleus, and the cell now builds almost all of the mitochondrion's proteins and ships them in. The lodger kept only a handful of its own. The same has happened in the chloroplast. This is exactly what the endosymbiosis idea predicts: a bacterium that no longer has to live by itself can let its host keep most of its genes.
 
 ::: principle prin:endosymbiosis (Mitochondria and chloroplasts were once free bacteria) {scope="all cells with a nucleus" evidence=ev:genes-moved}
 The mitochondrion and the chloroplast each descend from a free-living bacterium that came to live inside a larger cell. Four signs support this: each keeps its own ring of DNA, each has a double skin, each reads its genes with bacterial-type machines, and each arises only by the splitting of an existing one. Most of the genes have since moved to the nucleus.

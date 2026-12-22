@@ -23,7 +23,7 @@ How many mitochondria does a cell hold? The honest answer is that it changes wit
 ::: evidence ev:count-mitochondria (How many mitochondria in a liver cell, and does feeding change it?)
 *Question.* How many mitochondria does one liver cell hold, and does a day without food change the number?
 
-*Method.* Gunes Parlakgul and co-workers cut liver cells of the mouse into very thin slices with a focused ion beam, took an electron picture of each slice, and stacked the pictures to rebuild each cell in three dimensions. They did this for cells of lean mice that fed freely, and for cells of lean mice that had not eaten for about 20 hours [@parlakgul2024].
+*Method.* Gunes Parlakgul and co-workers cut liver cells of the mouse into thin slices with a focused ion beam, took an electron picture of each slice, and stacked the pictures to rebuild each cell in three dimensions. They did this for cells of lean mice that fed freely, and for cells of lean mice that had not eaten for about 20 hours [@parlakgul2024].
 
 *Observation.* In a rebuilt cell every mitochondrion can be counted and its volume measured, with no guess from a single flat slice.
 

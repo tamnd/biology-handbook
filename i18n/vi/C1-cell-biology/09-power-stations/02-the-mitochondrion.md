@@ -27,7 +27,7 @@ Một tế bào chứa bao nhiêu ty thể? Câu trả lời thật là nó thay
 ::: evidence ev:count-mitochondria (Có bao nhiêu ty thể trong một tế bào gan, và việc cho ăn có thay đổi nó không?)
 *Câu hỏi.* Một tế bào gan chứa bao nhiêu ty thể, và một ngày không ăn có thay đổi con số không?
 
-*Phương pháp.* Gunes Parlakgul và các cộng sự cắt các tế bào gan của chuột nhắt thành các lát rất mỏng bằng một chùm ion hội tụ, chụp một ảnh điện tử của mỗi lát, và xếp chồng các ảnh để dựng lại mỗi tế bào trong ba chiều. Họ làm điều này với các tế bào của chuột gầy ăn tự do, và với các tế bào của chuột gầy đã không ăn khoảng 20 giờ [@parlakgul2024].
+*Phương pháp.* Gunes Parlakgul và các cộng sự cắt các tế bào gan của chuột nhắt thành các lát mỏng bằng một chùm ion hội tụ, chụp một ảnh điện tử của mỗi lát, và xếp chồng các ảnh để dựng lại mỗi tế bào trong ba chiều. Họ làm điều này với các tế bào của chuột gầy ăn tự do, và với các tế bào của chuột gầy đã không ăn khoảng 20 giờ [@parlakgul2024].
 
 *Quan sát.* Trong một tế bào đã dựng lại, mỗi ty thể có thể được đếm và đo thể tích của nó, không phải đoán từ một lát phẳng đơn.
 

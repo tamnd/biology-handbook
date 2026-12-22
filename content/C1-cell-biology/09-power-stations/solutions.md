@@ -46,7 +46,7 @@ Its DNA is a ring, not a thread, and it sits in the matrix and not in the nucleu
 :::
 
 ::: answer chk:why-control
-If the control balloon had grown, some gas would be coming from the sugar and water alone, or from a leak, and not from the yeast. Then I could not trust that the gas in the other bottles was the breath of the yeast.
+If the control balloon had grown, some gas would be coming from the sugar and water by itself, or from a leak, and not from the yeast. Then I could not trust that the gas in the other bottles was the breath of the yeast.
 :::
 
 ::: answer chk:recall
@@ -114,7 +114,7 @@ The making of ATP falls almost to nothing because oxygen is missing; the brain r
 
 ::: solution exr:hold-your-breath
 1. Oxygen takes the electrons at the end of the inner skin. Without it the whole chain backs up, the proton pump stops, and almost no ATP is made.
-2. A brain cell works hard without rest and spends ATP very fast, while holding only a tiny store. In a currency that must be refilled each second, the fastest spender runs short first.
+2. A brain cell works hard without rest and spends ATP fast, while holding only a tiny store. In a currency that must be refilled each second, the fastest spender runs short first.
 :::
 
 ::: answer exr:thirteen-of-many
@@ -184,6 +184,6 @@ Think about where the 13 proteins are used, and how hard it would be to send a f
 
 ::: answer exr:why-thirteen-stayed
 1. The 13 are built right where they are used, on the inner skin. Keeping their genes inside may let the mitochondrion build them on the spot and tune them to its own state, or it may be that these proteins are too hard to send in from outside.
-2. It would help to find the same few genes kept inside across many very different species, which would hint at a shared reason. It would weaken the guess if different species kept quite different genes, or none.
+2. It would help to find the same few genes kept inside across many different species, which would hint at a shared reason. It would weaken the guess if different species kept different genes, or none.
 3. Honest, because the evidence does not yet pick one answer. A textbook that marks a question as open tells the reader where the known stops and the work goes on.
 :::
