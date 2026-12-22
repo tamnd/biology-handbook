@@ -4,6 +4,16 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.5.2 (2026-12-23)
+
+### Added
+
+- The Vietnamese prose of chapters 7, 8, 10, 11, 12, 13, 14, 15 and 16 of Volume C1 Cell Biology. With the earlier chapters 1 to 6 and chapter 9, the whole volume now reads in Vietnamese as well as English.
+
+### Changed
+
+- Some Vietnamese figure labels in chapters 10, 13 and 14 are shortened so they print at full size and clear the smallest label floor. The English figures and the figure widths are unchanged.
+
 ## v0.5.1 (2026-12-23)
 
 ### Added

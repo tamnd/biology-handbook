@@ -22,7 +22,7 @@ def _trace():
     return xs, ys
 
 
-@figure("c1-13-dna-amount", size=(4.25, 2.4), aspect="auto",
+@figure("c1-13-dna-amount", size=(4.1, 2.4), aspect="auto",
         alt="A line showing the DNA in one cell over two cell cycles. Time runs along the bottom, DNA per cell up the "
             "side with marks at one set and two sets. The line is flat at one set through G1, rises as a slope through "
             "S to two sets, stays flat at two sets through G2 and M, then drops straight back to one set at division. "
