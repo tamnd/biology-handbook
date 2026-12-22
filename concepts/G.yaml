@@ -35,3 +35,53 @@
     en: [units of heredity]
   home: G1/01-like-and-unlike/05-genotype-and-phenotype
   prerequisites: [heredity]
+
+# G1 Genetics, Chapter 4 "Genes on chromosomes"
+- id: chromosome-theory-of-heredity
+  term:
+    en: chromosome theory of heredity
+    vi: thuyết di truyền nhiễm sắc thể
+  home: G1/04-genes-on-chromosomes/01-two-of-each-in-a-cell
+  prerequisites: [gene, chromosome, meiosis, homologous-chromosomes]
+- id: sex-chromosome
+  term:
+    en: sex chromosome
+    vi: nhiễm sắc thể giới tính
+  forms:
+    en: [sex chromosomes]
+  home: G1/04-genes-on-chromosomes/02-the-odd-pair
+  prerequisites: [chromosome, homologous-chromosomes]
+- id: autosome
+  term:
+    en: autosome
+    vi: nhiễm sắc thể thường
+  forms:
+    en: [autosomes]
+  home: G1/04-genes-on-chromosomes/02-the-odd-pair
+  prerequisites: [chromosome, sex-chromosome]
+- id: sex-linkage
+  term:
+    en: sex linkage
+    vi: di truyền liên kết giới tính
+  forms:
+    en: [sex-linked, sex linked]
+  home: G1/04-genes-on-chromosomes/03-morgans-white-eyed-fly
+  prerequisites: [sex-chromosome, gene, chromosome-theory-of-heredity]
+- id: x-linked
+  term:
+    en: X-linked
+    vi: liên kết X
+  home: G1/04-genes-on-chromosomes/03-morgans-white-eyed-fly
+  prerequisites: [sex-linkage]
+- id: hemizygous
+  term:
+    en: hemizygous
+    vi: bán hợp tử
+  home: G1/04-genes-on-chromosomes/03-morgans-white-eyed-fly
+  prerequisites: [sex-chromosome, allele]
+- id: nondisjunction
+  term:
+    en: nondisjunction
+    vi: không phân li
+  home: G1/04-genes-on-chromosomes/04-the-exceptional-flies
+  prerequisites: [meiosis, sex-chromosome, chromosome-theory-of-heredity]
