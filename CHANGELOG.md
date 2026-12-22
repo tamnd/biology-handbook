@@ -4,6 +4,16 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.1.6 (2026-12-23)
+
+### Added
+
+- Chapter 2 of Volume C1 Cell Biology, "Why cells are small", with its figures. It covers the surface to volume ratio, how diffusion takes time, the race between supply and need, the ways cells beat the limit, and the giant cells that break the rule.
+
+### Changed
+
+- The labels of chapter 2 take the prefix c1-02, and its lab, across-scales and wrong-ideas section files take the chapter slug, so they no longer clash with the released chapter 3. The in-text references move with them.
+
 ## v0.1.5 (2026-12-23)
 
 ### Added

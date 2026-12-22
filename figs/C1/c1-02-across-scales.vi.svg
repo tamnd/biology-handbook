@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.79pt" height="65.52pt" viewBox="0 0 367.79 65.52">
-<!-- figure c1-02-across-scales from figs/C1/c1-02-across-scales.py, function across_scales; fig:across-scales -->
-<metadata id="m3-figure">{"name": "c1-02-across-scales", "source": "figs/C1/c1-02-across-scales.py", "function": "across_scales", "labels": ["fig:across-scales"], "sha256": "720fae3ce752f2a8a2df7d37473358ca5a4c462471c4b0e785e5646932751d7b", "sidecar": "146e8a17319859a77e8c0360a2461e3a13bdd9ca8439d28cd11348feb20ef6cc", "alt": "Six stops on a line of lengths, from left to right: a protein in a bacterium, a body cell beside a capillary, a small flat animal, a mammal with lungs and heart, a leaf, and a sea with a current. At each stop a short crooked arrow marks diffusion and a long smooth arrow marks a flow."}</metadata>
+<!-- figure c1-02-across-scales from figs/C1/c1-02-across-scales.py, function across_scales; fig:c1-02-across-scales -->
+<metadata id="m3-figure">{"name": "c1-02-across-scales", "source": "figs/C1/c1-02-across-scales.py", "function": "across_scales", "labels": ["fig:c1-02-across-scales"], "sha256": "720fae3ce752f2a8a2df7d37473358ca5a4c462471c4b0e785e5646932751d7b", "sidecar": "146e8a17319859a77e8c0360a2461e3a13bdd9ca8439d28cd11348feb20ef6cc", "alt": "Six stops on a line of lengths, from left to right: a protein in a bacterium, a body cell beside a capillary, a small flat animal, a mammal with lungs and heart, a leaf, and a sea with a current. At each stop a short crooked arrow marks diffusion and a long smooth arrow marks a flow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

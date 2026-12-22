@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.96pt" height="236.6pt" viewBox="0 0 377.96 236.6">
-<!-- figure c1-02-opening-plate from figs/C1/c1-02-opening-plate.py, function opening_plate; fig:opening-plate -->
-<metadata id="m3-figure">{"name": "c1-02-opening-plate", "source": "figs/C1/c1-02-opening-plate.py", "function": "opening_plate", "labels": ["fig:opening-plate"], "sha256": "7161300b12a705aff9439483920cefa9bf56fbe0e8e18262507cf30f63cf59cf", "alt": "Three frames, one below the other, each at a scale ten times coarser than the last. The first frame holds a bacterium, a yeast cell, three red blood cells and a cancer cell. The second holds a cheek cell, a human egg and a long onion cell, with the cancer cell now a dot. The third holds a frog egg cell as large as a coin, with the human egg as a dot."}</metadata>
+<!-- figure c1-02-opening-plate from figs/C1/c1-02-opening-plate.py, function opening_plate; fig:c1-02-opening-plate -->
+<metadata id="m3-figure">{"name": "c1-02-opening-plate", "source": "figs/C1/c1-02-opening-plate.py", "function": "opening_plate", "labels": ["fig:c1-02-opening-plate"], "sha256": "7161300b12a705aff9439483920cefa9bf56fbe0e8e18262507cf30f63cf59cf", "alt": "Three frames, one below the other, each at a scale ten times coarser than the last. The first frame holds a bacterium, a yeast cell, three red blood cells and a cancer cell. The second holds a cheek cell, a human egg and a long onion cell, with the cancer cell now a dot. The third holds a frog egg cell as large as a coin, with the human egg as a dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
