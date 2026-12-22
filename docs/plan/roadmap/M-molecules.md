@@ -2,7 +2,7 @@
 
 This shelf shows how the molecules of living things are built, how they move, and how they do work. It starts with three undergraduate volumes: proteins and enzymes (M1), the reactions that feed and build a cell (M2), and the shapes of molecules in three dimensions (M3). Six graduate volumes then go deep into one question each: chemistry as a tool to study life (M4), the speed of enzymes (M5), how a chain folds and moves (M6), how a structure is measured (M7), how cells turn food and light into ATP (M8), and the two families of molecules that genes do not spell out, lipids and glycans (M9). Seven research volumes reach the open problems of 2026: prediction and simulation (M10), design (M11), machines (M12), proteins without a fixed shape (M13), the control of metabolism (M14), natural products (M15), and metals and redox chemistry (M16). The borders are these. F2, F3 and F8 teach the chemistry and the thermodynamics, and this shelf uses them. F7 and F13 teach laboratory work and light microscopy. Shelf C takes the molecules into the cell: membranes and transport (C2), the skeleton (C3), signals (C4), traffic (C6), chaperones and degradation (C7), and mitochondria as organelles (C8). Shelf G owns the path from gene to protein, RNA (G8) and proteomics (G20). Shelf T owns gene circuits and genome-scale models of metabolism (T6). Medicines have their homes in H2, H10 and H20. Physics 3.0 has the physics of folding, motors and membranes in physics3:B3 and physics3:B8, and Math 3.0 has the Fourier transform and the theory of random processes. This shelf links to them and does not teach them again.
 
-**State of this file.** The blocks of M1 to M9 are written. The blocks of M10 to M16 are not written yet. Question Q13 in [51-open-questions.md](../51-open-questions.md) covers them, and the author decides who writes them.
+**State of this file.** M10 and M11 have no plan yet. Question Q13 in [51-open-questions.md](../51-open-questions.md) asks who writes them.
 
 | Code | Title | Level | Year or grades | Pages | Milestone |
 | --- | --- | --- | --- | --- | --- |
@@ -352,6 +352,191 @@ state: 2026-12
 
 **Links.** Uses M2 and C2. C2 owns the bilayer and transport, C6 the Golgi, B2 and H1 the recognition of viruses and of blood groups, and A17 heart disease. Gives background to M13 and H16 Vaccines.
 
+### M12 Molecular Machines
+
+```yaml
+code: M12
+title: Molecular Machines
+slug: molecular-machines
+shelf: M
+level: research
+prereqs: [M6, M7]
+math3: []
+physics3: []
+pages: 380
+fields: ["Biophysics", "Biochemistry", "Cell Biology"]
+status: planned
+state: 2026-12
+```
+
+**Why read it.** A kinesin takes about 100 steps of 8 nm each second, in water where every molecule around it is hitting it at random. This volume shows how proteins turn chemical energy into steps, turns and pulls, and how structures, single-molecule traces and forces fit together into one account of a machine.
+
+**Milestone.** For one machine of the reader's choice, the reader joins its structures in different states, its step size and dwell times from single-molecule data, and its stall force into one cycle, and states which link in the cycle the data do not yet fix.
+
+**Chapters.** 1 What makes a machine: when is a protein a machine and not only an enzyme? A chemical cycle coupled to motion, paid for step by step in free energy. 2 Ratchets and power strokes: how can random motion give work in one direction? Both pictures are partly right. 3 Watching one molecule: how do we see a step of 8 nm? Optical traps, magnetic tweezers, single-molecule fluorescence and MINFLUX. 4 Kinesin: how does a walker with two feet stay on its track? Hand over hand, one ATP for each step, with a stall force near 6 pN. 5 Myosins: how does one family serve muscle, cargo and the ear? Lever arms and the duty ratio; A14 has muscle. 6 Dynein: how does a ring of AAA+ domains walk to the minus end? The linker, dynactin and adaptors, and the beat of cilia. 7 Rotors: how does a protein turn a shaft? F1 seen through an attached actin filament (Noji and coauthors, 1997) and the flagellar motor; M8 has the proton cost. 8 Motors on DNA and RNA: how do helicases and the motor that packs a phage head move along a strand? G9 has replication. 9 Unfoldases and gates: how does a ring pull a protein through a pore, and how does the nuclear pore sort traffic? C7 has quality control. 10 Force sensors: how does Piezo1 feel tension in the membrane? N4 has channels in general. 11 Machines in place: what does tomography of whole cells add? Machines counted and classified where they work. 12 Teams of motors: what happens when opposite motors share one cargo? Tug of war, an open problem. 13 Efficiency: how much of one ATP becomes work? The laws of heat for small systems, and artificial molecular machines (Nobel Prize in Chemistry 2016) as a contrast.
+
+**Pictures.** Strip of four panels: kinesin steps hand over hand, with the ATP state of each head. A trace from an optical trap with steps of 8 nm and the fitted staircase. F1 seen from above with an actin filament on its shaft. Dynein with dynactin and an adaptor on a microtubule, to scale. The bacterial flagellar motor in a section from tomography. Piezo1 with three blades that bend the membrane. A plot of force against speed for kinesin, with the stall force marked.
+
+**Labs.** Data labs: compare maps of one rotary machine in several states from the Electron Microscopy Data Bank (CC0) and measure the angle between states; fit a step-finding method first to simulated traces and then to a published single-molecule trace whose data and licence are open; count machines in a public tomogram from EMPIAR (CC0). Home: a toy ratchet made of a gear and a pawl, shaken by hand, to show that a ratchet without an energy source does no work.
+
+**Simulations.** `ratchet`: a flashing ratchet; check: when the potential is always on or always off, the mean drift is zero. `stall`: work against a load; check: 6 pN over 8 nm is 48 pN nm, about 11.7 kT at 298 K. `stepper`: n sequential steps with equal rates; check: the randomness parameter is 1 for one step and 1/n for n steps. `bell`: unbinding under force, k = k0 exp(F x / kT); check: a force of kT/x raises the rate by a factor of e.
+
+**Recent research.** Lai and coauthors (2023) solved human ATP synthase in three rotational states. Chaaban and Carter (2022) showed how dynactin and adaptors switch dynein on. Wirth and coauthors (2024) followed kinesin with MINFLUX at high resolution in space and time. Mosalaganti and coauthors (2022) built a model of the nuclear pore scaffold from AI models and cryo-electron tomography. Saotome and coauthors (2018) and Zhao and coauthors (2018) solved Piezo1. Zheng and coauthors (2024) saw respiratory supercomplexes in mitochondria, and Kelley and coauthors (2026) classified machines in 1,829 tomograms of *Chlamydomonas*. Baumeister received the Kavli Prize in 2026 for cryo-electron tomography. Open: how motors share a cargo, and what supercomplexes are for.
+
+**Sources.** Howard, *Mechanics of Motor Proteins and the Cytoskeleton* (2001); Phillips, Kondev, Theriot and Garcia, *Physical Biology of the Cell* (2nd edition, 2012); Vale and Milligan, "The way things move: looking under the hood of molecular motor proteins", Science (2000).
+
+**Lean.** For n sequential steps with equal exponential waits, the variance of the total wait over the square of its mean is 1/n. The Bell rate grows strictly with force when x is positive. Mass action keeps concentrations nonnegative (Th60). How chemistry is coupled to motion in a real machine has little support.
+
+**Links.** Uses M6 and M7. Recalls M8 for ATP synthase. C3 owns motors in the cell, A14 muscle, N4 ion channels, G9 the replication machines, C7 the unfoldases in quality control, and physics3:B8 the physics of motors.
+
+### M13 Disordered Proteins and Condensates
+
+```yaml
+code: M13
+title: Disordered Proteins and Condensates
+slug: disordered-proteins-and-condensates
+shelf: M
+level: research
+prereqs: [M6, C2]
+math3: []
+physics3: []
+pages: 360
+fields: ["Biophysics", "Cell Biology", "Biochemistry"]
+status: planned
+state: 2026-12
+```
+
+**Why read it.** Many proteins have long regions with no fixed shape, and some of them gather into droplets without a membrane. Since 2009 this idea has spread into almost every field of cell biology, and claims have spread faster than tests. This volume teaches the physics, the biology and a strict way to judge a claim.
+
+**Milestone.** For one published condensate, the reader lists the evidence that it forms by phase separation and the evidence that this matters for a function, scores each test against the criteria of the field, and decides what the data show and what they do not.
+
+**Chapters.** 1 Proteins without a fixed shape: how do we know that a region is disordered? Predictors, NMR and low confidence in predicted models. 2 Chains as polymers: what sets the size of a disordered chain? Scaling exponents and the pattern of charges. 3 Binding without folding: how does a disordered region bind? Folding on binding, fuzzy complexes and short linear motifs. 4 Phases: what is phase separation? Flory-Huggins theory, the coexistence curve, the critical point and the lever rule. 5 Stickers and spacers: which residues drive a protein into droplets? Aromatic and charged residues and their valence. 6 Bodies in cells: which bodies behave as liquids? P granules, the nucleolus, stress granules and HP1 on chromatin. 7 Genes and droplets: do condensates control transcription? The claims and the arguments against them; G6 has gene control. 8 Testing a claim: what shows that a body forms by phase separation, and that this matters? Fusion, recovery after bleaching, thresholds, the side effects of 1,6-hexanediol, and mutants that change only the physics. 9 Ageing droplets: why do liquids turn into gels and solids? M6 has amyloid growth. 10 Disease: what happens when condensates go wrong? FUS and TDP-43 as cases, with N14 for the diseases. 11 Chemistry in droplets: can a condensate speed a reaction or damp noise? The evidence so far is thin. 12 Prediction: can we predict condensation from sequence? Coarse-grained models and their tests. 13 Open problems: is a condensate a cause, a by-product, or both?
+
+**Pictures.** A disordered chain as 20 overlapping snapshots. A phase diagram with the coexistence curve, a tie line and the critical point. P granules in a *Caenorhabditis elegans* embryo. Strip of four frames: two droplets fuse and round up. Stickers and spacers marked on one real sequence. A curve of recovery after bleaching, with the half time. The nucleolus with its three layers. A table of tests for one claim, with ticks and gaps.
+
+**Labs.** Home: shake oil and vinegar and time how fast the droplets merge; make droplets from gelatin and gum arabic in vinegar and watch them under a magnifier. Data labs: compare regions of low confidence in the AlphaFold Protein Structure Database (CC BY 4.0) with disorder notes in UniProt (CC BY 4.0) for 100 proteins; score the amino acid content of proteins in a condensate list from a public database after its terms are read.
+
+**Simulations.** `floryhuggins`: free energy of mixing for chains of length N; check: for N = 1 the critical point is χ = 2 at volume fraction 0.5, and for long chains it approaches χ = 1/2. `coil`: an ideal random chain; check: the mean squared end-to-end distance of N bonds of length b is N b². `frap`: recovery after bleaching; check: for one exponential with rate k, half recovery is at ln 2 / k. `lever`: two coexisting phases; check: the two volume fractions from the lever rule add up to 1.
+
+**Recent research.** Brangwynne and coauthors (2009) showed that P granules behave as liquid droplets. Larson and coauthors and Strom and coauthors (2017) showed droplets of HP1, and Sabari and coauthors (2018) proposed condensates of coactivators at genes. McSwiggen and coauthors (2019) and Alberti, Gladfelter and Mittag (2019) set out how such claims can mislead. Görlich and McKnight received the Lasker Basic Award in 2025 for work on low-complexity domains. The Aβ*56 paper of Lesné and coauthors (2006) was retracted on 24 June 2024; this does not remove the wider evidence on amyloid. Weakened claim: "it is a condensate, so phase separation is its function." Open: function in living cells, and drugs that act on condensates.
+
+**Sources.** Rubinstein and Colby, *Polymer Physics* (2003); Banani, Lee, Hyman and Rosen, "Biomolecular condensates: organizers of cellular biochemistry", Nature Reviews Molecular Cell Biology (2017); Wright and Dyson, "Intrinsically disordered proteins in cellular signalling and regulation", Nature Reviews Molecular Cell Biology (2015); Alberti, Gladfelter and Mittag, "Considerations and challenges in studying liquid-liquid phase separation and biomolecular condensates", Cell (2019).
+
+**Lean.** The critical point of Flory-Huggins theory, χc = (1 + 1/√N)² / 2 at φc = 1/(1 + √N). The mean squared end-to-end distance of an ideal random chain is N b². The lever rule gives fractions that add up to 1. Whether a condensate has a function has little support: that is a question for experiment.
+
+**Links.** Uses M6 and C2. Recalls M9. M6 owns amyloid growth, G6 transcription, C7 the removal of stress granules, N14 neurodegeneration, T5 noise in cells, and physics3:C4 polymers and gels.
+
+### M14 Metabolic Regulation and Metabolomics
+
+```yaml
+code: M14
+title: Metabolic Regulation and Metabolomics
+slug: metabolic-regulation-and-metabolomics
+shelf: M
+level: research
+prereqs: [M5, C4]
+math3: []
+physics3: []
+pages: 380
+fields: ["Biochemistry", "Systems Biology", "Physiology"]
+status: planned
+state: 2026-12
+```
+
+**Why read it.** Textbooks name one "rate-limiting step" for each pathway, but measurements usually show that control is shared among many steps and changes with conditions. This volume teaches how cells control the flow through their pathways, and how labelled atoms and mass spectrometry let us measure that flow.
+
+**Milestone.** From a published kinetic model and a tracer data set, the reader computes the flux control coefficients of one pathway, finds the steps that carry most of the control, and says whether the labelling data agree.
+
+**Chapters.** 1 Flux and control: what does it mean to control a pathway? The old idea of one slow step, and why it often fails. 2 Metabolic control analysis: how is control shared among steps? Control coefficients, elasticities and the theorems of Kacser and Burns (1973) and of Heinrich and Rapoport (1974). 3 Feedback: how does an end product slow its own pathway? Allosteric enzymes such as phosphofructokinase. 4 Switches made by kinases: how does a phosphate change an enzyme? Glycogen phosphorylase, AMPK and the energy charge. 5 Sensing food and oxygen: how does a cell know that it is fed, or that oxygen is low? mTORC1 as seen from metabolism (C4 has the signalling), and HIF with VHL. 6 Measuring metabolites: how do we measure hundreds of small molecules at once? Mass spectrometry and NMR; naming a peak is the hard part. 7 Seconds matter: why can a measurement be wrong if the sample waits? Fast turnover, quenching and compartments. 8 Labelled atoms: how does a heavy carbon show which route a molecule took? Mass isotopomers and their correction. 9 Flux analysis: how do labels and mass balances give fluxes? 13C flux analysis and its link to T6. 10 Metabolites as signals: can a metabolite change genes? Acetyl-CoA, 2-oxoglutarate and lactylation. 11 Organs share fuel: how does a body move carbon between organs? The Cori cycle, tracers in whole animals, and GDF15. 12 Fermentation in oxygen: why do some cancer and immune cells ferment glucose? H8 has cancer. 13 Open problems: which control points can medicines use, and how can we measure flux in a person?
+
+**Pictures.** A linear pathway with the control coefficient of each step as a bar. A feedback loop drawn on the pathway from aspartate to threonine. Phosphofructokinase with its activator and inhibitor sites. The mass isotopomer pattern of citrate after 13C glucose, as a bar chart. A map of carbon between liver, muscle and tumour. mTORC1 with the Rag proteins on the lysosome. A mass spectrum with one peak named and three unknown.
+
+**Labs.** Home: yeast in warm sugar water under balloons at three temperatures, with the size of each balloon after one hour. Data labs: take a published kinetic model of yeast glycolysis from BioModels (CC0) and compute its control coefficients; fit a 13C tracer data set from MetaboLights, after its terms are read; check reactions in Rhea (CC BY 4.0) and Reactome (CC0). Single values from BioNumbers are quoted with their BNID.
+
+**Simulations.** `mca`: a linear chain of steps; check: the flux control coefficients add up to 1. `elasticity`: one Michaelis-Menten step; check: the elasticity to substrate is KM/(KM + S), which is 0.5 when S equals KM. `isotopomer`: natural 13C at 1.1%; check: a molecule with 3 carbons has a fraction 0.989³ ≈ 0.967 with no heavy carbon. `charge`: the energy charge; check: all ATP gives 1, all AMP gives 0, and equal amounts of the three give 0.5. `hill`: a cooperative enzyme; check: the ratio EC90/EC10 is 81^(1/n), so 81 for n = 1 and 3 for n = 4.
+
+**Recent research.** Cui and coauthors (2023) solved mTORC1 with TFEB, the Rag proteins and Ragulator, and showed how TFEB is chosen for phosphorylation. Several groups (2017) found GFRAL as the receptor of GDF15 in the brainstem. Hui and coauthors (2017) traced labelled lactate in mice and found that much of the carbon in the citric acid cycle comes from lactate in the blood. Zhang and coauthors (2019) described lactylation of histones; whether it is a cause or a consequence is open. Kaelin, Ratcliffe and Semenza received the Nobel Prize in 2019 for oxygen sensing. Open: control in tissues of a person, and the large number of peaks with no name.
+
+**Sources.** Fell, *Understanding the Control of Metabolism* (1997); Cornish-Bowden, *Fundamentals of Enzyme Kinetics* (4th edition, 2012); Jang, Chen and Rabinowitz, "Metabolomics and isotope tracing", Cell (2018).
+
+**Lean.** The summation theorem: when all rates scale with the amount of enzyme, the flux control coefficients add up to 1. The Hill ratio EC90/EC10 = 81^(1/n) (Th57) and the bound of the MWC model on the Hill slope (Th58). Left null vectors of the stoichiometric matrix give conserved totals, such as ATP + ADP + AMP (Th61). Which step controls a pathway in a living cell has little support: that is a question for measurement.
+
+**Links.** Uses M5 and C4. Recalls M1 and M2. T6 owns genome-scale models, C4 the signalling of mTORC1, C8 mitochondria, G20 proteomics by mass spectrometry, H5 nutrition and H8 cancer.
+
+### M15 Natural Products and Biosynthesis
+
+```yaml
+code: M15
+title: Natural Products and Biosynthesis
+slug: natural-products-and-biosynthesis
+shelf: M
+level: research
+prereqs: [M4, M5]
+math3: []
+physics3: []
+pages: 360
+fields: ["Biochemistry", "Microbiology", "Pharmacology and Toxicology"]
+status: planned
+state: 2026-12
+```
+
+**Why read it.** Many medicines, from penicillin to artemisinin, came from molecules that moulds, bacteria and plants make. Cells build these complex molecules on enzyme assembly lines, and the order of the genes often tells the order of the steps. This volume teaches the chemical logic of those lines and how to read a gene cluster as a recipe in outline.
+
+**Milestone.** From the sequence of one biosynthetic gene cluster in a public genome, the reader predicts the class and the core skeleton of its product with an open tool, compares the prediction with the known molecule in a curated database, and lists what the prediction cannot tell.
+
+**Chapters.** 1 Why make it: why do organisms make molecules that they do not need to grow? Defence, signals and competition. 2 Building blocks: which small units start most natural products? Acetate, isoprene units, amino acids and shikimate. 3 Polyketide synthases: how does an assembly line add two carbons at a time? Modules in the order of the steps, with erythromycin. 4 Peptides without a ribosome: how do nonribosomal peptide synthetases join amino acids? Domains for choice, carriage and bonding, with vancomycin. 5 Terpenes: how can one enzyme fold one chain into many ring systems? Cations in terpene synthases, with artemisinin and taxol. 6 RiPPs: how are ribosomal peptides changed after translation? Lanthipeptides such as nisin. 7 Plant pathways: how do plants build long routes across cell types? The anticancer alkaloids of the Madagascar periwinkle. 8 Gene clusters: why do the genes for one product sit together, and why are many silent? 9 Genome mining: how do we predict a molecule from a cluster? Tools such as antiSMASH, their rules and their limits. 10 Proof: how is a predicted molecule confirmed? Mass spectra, molecular networks and NMR, in general words. 11 Medicines from nature: how did avermectin, artemisinin and the statins reach people? The long step from a hit to a medicine (H10). 12 Antibiotics now: where do new classes come from? Mining, chemistry and machine learning; B7 has the targets. 13 Evolution and fair use: how do new pathways arise, and who shares the benefit? Duplication and transfer of clusters, and the Nagoya Protocol.
+
+**Pictures.** The polyketide synthase of erythromycin as a line of modules, with the growing chain on each. One module of a nonribosomal peptide synthetase with its three domains. Strip of five panels: a terpene chain folds and closes rings in one enzyme. Nisin with its rings drawn on the peptide. A gene cluster map with arrows coloured by function. A molecular network from mass spectra, with one known molecule as a seed. *Artemisia annua* in flower beside the structure of artemisinin.
+
+**Labs.** Home: extract the colour of red cabbage with hot water and watch it change with vinegar and baking soda. Data labs: run antiSMASH on a public *Streptomyces* genome from the INSDC databases, list the clusters, and compare one prediction with its entry in MIBiG after its terms are read; compute masses of known products and match them to a public spectrum. Microbes are never grown at home, and the volume treats toxins only by what they do in the body.
+
+**Simulations.** `pks`: a chain from an acetyl starter and malonyl extenders; check: n extension modules give a backbone of 2n + 2 carbons. `isoprene`: terpene sizes; check: n units of five carbons give 5n carbons, so 10, 15 and 20 for geranyl, farnesyl and geranylgeranyl diphosphate. `mass`: monoisotopic mass; check: C6H12O6 has 180.0634, and its ion [M+H]+ is at m/z 181.0707. `stereo`: count stereoisomers; check: n independent stereocentres give 2^n isomers, so 8 for three.
+
+**Recent research.** Ōmura and Campbell shared the Nobel Prize of 2015 for avermectin with Tu Youyou for artemisinin. Zampaloni and coauthors (2024) described zosurabalpin, a new class active against carbapenem-resistant *Acinetobacter baumannii*. Wong and coauthors (2024) found a structural class of antibiotics with explainable deep learning, and Krishnan and coauthors (2025) designed antibiotic candidates with generative models; no approved antibiotic began as an AI find. Urquhart and coauthors (December 2026) showed that large mobile elements called Starships move genes between fungi. Open: how to wake silent clusters, and how to predict structure exactly from sequence.
+
+**Sources.** Dewick, *Medicinal Natural Products: A Biosynthetic Approach* (3rd edition, 2009); Walsh and Tang, *Natural Product Biosynthesis: Chemical Logic and Enzymatic Machinery* (2017); Newman and Cragg, "Natural products as sources of new drugs over the nearly four decades from 01/1981 to 09/2019", Journal of Natural Products (2020).
+
+**Lean.** The carbon counts 2n + 2 and 5n as statements about natural numbers. n independent stereocentres give 2^n stereoisomers. Which molecule a cluster makes has little support: that is a question for chemistry.
+
+**Links.** Uses M4 and M5. M5 owns radical SAM chemistry and enzyme evolution, B7 the targets of antibiotics, H10 drug discovery, H11 toxicology, G17 mobile DNA, and P4 the biology of fungi.
+
+### M16 Metals and Redox Biology
+
+```yaml
+code: M16
+title: Metals and Redox Biology
+slug: metals-and-redox-biology
+shelf: M
+level: research
+prereqs: [M8]
+math3: []
+physics3: []
+pages: 350
+fields: ["Biochemistry", "Biophysics", "Microbiology"]
+status: planned
+state: 2026-12
+```
+
+**Why read it.** About a third of proteins are often said to need a metal, and a protein that binds the wrong one fails. Cells must take metals from soil or food, carry them, and give each protein the right one, while they keep oxidants under control. This volume teaches that chemistry and how to test claims about it.
+
+**Milestone.** The reader follows one metal, such as iron or zinc, from the soil or the food to one protein in one organism: the uptake, the carriers, the sensors, the storage and the site in the protein, with the evidence for each step and the gaps.
+
+**Chapters.** 1 Why metals: which jobs can only metals do? Catalysis with charge, electron transfer, binding of oxygen and holding a shape. 2 The right metal: how does a protein get the right one? The Irving-Williams order, and a set free level for each metal. 3 Uptake and storage: how does iron get from soil or food into a cell? Siderophores, transporters, transferrin and ferritin, with zinc for comparison. 4 Sensors: how does a cell know that it has too much or too little? Metal-sensing regulators, and hepcidin in people. 5 Hiding metals: how do hosts keep metals from microbes? The chemistry behind nutritional immunity (B6). 6 Iron-sulfur clusters: how are they built, and why does oxygen harm them? 7 Heme and copper: how do metal enzymes bind and split oxygen? P450, catalase and copper oxidases; M1 has haemoglobin. 8 Nitrogenase: how does a metal cluster break the triple bond of N2? The iron-molybdenum cofactor with its central carbon; P12 has the plants. 9 Hydrogen and methane: how do microbes use nickel and iron? Hydrogenases and methyl-coenzyme M reductase. 10 Oxidants as signals: is hydrogen peroxide damage, a signal, or both? Thiol switches, and why trials of antioxidant pills disappointed. 11 The redox state of a cell: what sets it, and how is it measured? Glutathione, NADPH and encoded sensors. 12 Too much or too little: what happens in people? Iron deficiency, haemochromatosis and Wilson disease; not medical advice. 13 New chemistry in life: how do we judge such a claim? Selenocysteine as a true case, arsenic life as a retracted one, and dark oxygen as an open one.
+
+**Pictures.** A periodic table with the elements of life coloured by use. The Irving-Williams order as a plot of binding strength for six metals. One iron atom from soil through a root, a leaf and into a heme, as a map. Ferritin as a cage with its iron core. The iron-molybdenum cofactor with its central carbon. Strip of four panels: a thiol switch from reduced to oxidised and back. A cell with a redox sensor that changes colour in two compartments.
+
+**Labs.** Home: pull iron from crushed breakfast cereal with a strong magnet; let steel wool rust in a closed jar and see the water rise as oxygen is used. Data labs: count metal sites by element in structures from the Protein Data Bank (CC0); list proteins with metal notes in UniProt (CC BY 4.0) for one bacterium and one plant; follow metal reactions in Rhea (CC BY 4.0).
+
+**Simulations.** `nernst`: the potential of a redox couple; check: at 25 °C a tenfold change in the ratio of oxidised to reduced shifts the potential by 59.2 mV for one electron. `glutathione`: two GSH for one GSSG; check: a tenfold rise in [GSH]²/[GSSG] lowers the potential by 29.6 mV at 25 °C. `occupancy`: a metal sensor; check: half full when the free metal equals Kd, and 10% full at Kd/9. `nitrogenase`: the account of one turnover; check: two NH3 and one H2 need 8 electrons and 16 ATP.
+
+**Recent research.** Coale and coauthors (2024) described a nitrogen-fixing organelle in the alga *Braarudosphaera bigelowii*; P12 has the details. Sweetman and coauthors (2024) reported oxygen made in the dark at the deep sea floor near metal nodules; the paper has carried an Editor's Note since April 2026, and the question is open. The arsenic life paper of Wolfe-Simon and coauthors (2011) was retracted on 24 July 2025. Open: the free level of each metal in each compartment of a living cell, and which oxidant signals are real in tissues.
+
+**Sources.** Lippard and Berg, *Principles of Bioinorganic Chemistry* (1994); Fraústo da Silva and Williams, *The Biological Chemistry of the Elements* (2nd edition, 2001); Halliwell and Gutteridge, *Free Radicals in Biology and Medicine* (5th edition, 2015); Sies and coauthors, "Defining roles of specific reactive oxygen species (ROS) in cell biology and physiology", Nature Reviews Molecular Cell Biology (2022).
+
+**Lean.** The Nernst potential and its 59.2 mV for each tenfold step at 25 °C (Th85). The balance of electrons and ATP in one turnover of nitrogenase as integers. The occupancy curve of a sensor. Which metal a protein holds in a living cell has little support: that is a question for measurement.
+
+**Links.** Uses M8. Recalls M1 for haemoglobin. B6 owns nutritional immunity, H5 diet, P8 the manganese cluster of photosystem II, P12 nitrogen fixation in plants, E10 the origin of life, and L6 the cycles of elements.
+
 ## Concept homes
 
 This table covers the volumes that have a block in this file, M1 to M9.
@@ -385,3 +570,21 @@ This table covers the volumes that have a block in this file, M1 to M9.
 | Electron transfer in proteins | M8 | P8 |
 | Lipid families and lipid shape | M9 | C2, C6 |
 | N-glycans, O-glycans and their reading | M9 | C6, B9, H7 |
+| The mechanochemical cycle of one motor: steps, dwells and stall force | M12 | C3, A14 |
+| Rotary machines and AAA+ rings as machines | M12 | M8, C7 |
+| Intrinsically disordered regions and short linear motifs | M13 | C4, G6 |
+| Phase separation, Flory-Huggins theory and the tests of a condensate claim | M13 | C7, G6, N14 |
+| Metabolic control analysis | M14 | T1, T6 |
+| Isotope tracing and metabolic flux analysis | M14 | T6, H8 |
+| Metabolomics by mass spectrometry and NMR | M14 | H5, H8 |
+| Oxygen sensing by HIF and VHL | M14 | A8, H8 |
+| Polyketide and nonribosomal peptide assembly lines, terpenes and RiPPs | M15 | B7, H10 |
+| Biosynthetic gene clusters and genome mining | M15 | B5, P4 |
+| Choice, uptake and storage of metals; the Irving-Williams order | M16 | B6, H5, P12 |
+| The metal cluster of nitrogenase and its chemistry | M16 | P12 |
+| Iron-sulfur clusters and their assembly | M16 | C8 |
+| Oxidants as signals and thiol switches | M16 | C8, D5 |
+
+## Notes for the writers
+
+The volumes of shelf M teach toxins only by what they do in the body (41.9 in [41-experiments.md](../41-experiments.md)), and M15 gives no route to any toxin. M16 has the chemistry of the metal cluster of nitrogenase, and P12 has the symbiosis, the cost and the global budget. M14 has the control of metabolism measured with tracers, and T6 has its theory. Check before print: Hui and coauthors (2017) in M14, and the Kavli Prize of Baumeister (2026) in M12.

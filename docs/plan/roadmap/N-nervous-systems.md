@@ -2,7 +2,7 @@
 
 This shelf asks how cells that carry signals let an animal sense, act, learn, sleep, feel and live with others. It has two roots that meet. N1 and N3 begin with the neuron and the senses, and lead to cells (N4), circuits (N5), the human mind (N6), models (N7) and the growth of the brain (N8). N2 begins with the whole animal in the field and leads to behavioural ecology (N9). The research volumes then take one open question each: wiring (N10), memory (N11), sleep (N12), action (N13), brain disease (N14), mental illness (N15), pain and touch (N16), consciousness (N17), devices (N18), animal minds (N19) and groups (N20). The borders are these. Shelf A holds the body, hormones (A7), body clocks (A13), muscle (A14) and insect societies (A16). Shelf C holds the general cell: signals (C4), membrane traffic (C6) and protein quality control (C7). Shelf H holds medicines, trials and the evidence for treatment. Shelf E holds the theory of social evolution (E8) and human origins. Brain, body and immunity meet in X7. Physics 3.0 owns the physics of the membrane and of neural networks (physics3:B3 and physics3:B12), and Math 3.0 owns the proofs about dynamical systems. Here the question is always how the living thing works, and how we know. On consciousness, mental illness and brain disease each volume says what is known, what is disputed and what nobody knows. Nothing here is medical advice.
 
-**State of this file.** The blocks of N1 to N13 are written. The blocks of N14 to N20 hold only catalogue data. Question Q13 in [51-open-questions.md](../51-open-questions.md) covers them, and the author decides who writes them.
+**State of this file.** N14 has no plan yet. Question Q13 in [51-open-questions.md](../51-open-questions.md) asks who writes it.
 
 | Code | Title | Level | Year or grades | Pages | Milestone in a few words |
 | --- | --- | --- | --- | --- | --- |
@@ -20,12 +20,12 @@ This shelf asks how cells that carry signals let an animal sense, act, learn, sl
 | N12 | Sleep | research | - | 350 | Score a night of sleep and weigh four theories |
 | N13 | Movement and Decisions | research | - | 370 | Explain one act from choice to muscle |
 | N14 | Neurodegeneration | research | - | 380 | Not written yet |
-| N15 | The Biology of Mental Illness | research | - | 380 | Not written yet |
-| N16 | Pain, Touch and the Inner Senses | research | - | 360 | Not written yet |
-| N17 | Consciousness | research | - | 360 | Not written yet |
-| N18 | Neurotechnology | research | - | 360 | Not written yet |
-| N19 | Animal Minds and Communication | research | - | 370 | Not written yet |
-| N20 | Collective Behaviour | research | - | 360 | Not written yet |
+| N15 | The Biology of Mental Illness | research | - | 380 | Weigh the evidence for one disorder |
+| N16 | Pain, Touch and the Inner Senses | research | - | 360 | Follow one signal of pain and touch |
+| N17 | Consciousness | research | - | 360 | Test two theories of consciousness |
+| N18 | Neurotechnology | research | - | 360 | Decode movement and judge a device |
+| N19 | Animal Minds and Communication | research | - | 370 | Place an animal claim on a ladder |
+| N20 | Collective Behaviour | research | - | 360 | Test flocking rules on real tracks |
 
 Totals: 20 volumes and 7,870 pages: 3 undergraduate (1,290 pages), 6 graduate (2,540 pages), 11 research (4,040 pages).
 
@@ -540,7 +540,25 @@ status: planned
 state: 2026-12
 ```
 
-**Not written yet.** This block holds only the catalogue data. The plan in prose is still to be written.
+**Why read it.** In 2019 about one person in eight in the world lived with a mental disorder (WHO, 2022), and each hears simple stories about chemicals, genes or scans. This volume shows what biology explains, what it does not, and how to tell the two apart. Nothing here is medical advice, and each chapter ends with where to get help.
+
+**Milestone.** The reader weighs the evidence on one disorder from genes, cells, circuits, trials and history, and explains why the story of one missing chemical fails.
+
+**Chapters.** 1 What is a mental disorder? Categories in DSM and ICD, dimensions in RDoC and HiTOP, and a border that people as well as data draw. 2 Genes: why are twin numbers high but each gene weak? Many small variants, a few rare large ones, and what a polygenic score cannot say about one person; method is in G15. 3 Serotonin: what happened to "a lack of serotonin"? The monoamine idea, the review of 2022 and its critics, and why a medicine can help when the cause is not a lack. 4 Depression in the body: what changes? Stress hormones, sleep, inflammation and plasticity. 5 Schizophrenia: what do hundreds of gene regions point to? Synapses, the gene *C4* and pruning, and dopamine in psychosis. 6 Bipolar disorder: how did a salt become a medicine? Lithium since 1949, and how it acts is still not known. 7 Anxiety and trauma: why does fear stay? Extinction, and why most people who live through trauma do not get PTSD. 8 Addiction: a disease, a choice, or both? The brain disease model and its critics; learning is in N11. 9 Autism and ADHD: what do genes and development say? Many paths, and difference as well as disability. 10 Medicines: how do we know they work? Large meta-analyses, placebo response, side effects; trial method is in H12. 11 History: what can the past teach? Asylums, lobotomy and its Nobel Prize of 1949, electroconvulsive therapy today, ketamine and psychedelic trials. 12 Scans and markers: why is there no blood test for depression? Small samples and small effects. 13 Ethics: who decides? Consent, treatment without consent, and stigma.
+
+**Pictures.** Opening plate: one person's year as a line of mood and sleep, with the question each field asks. Twin heritability beside the variance that polygenic scores explain, for five disorders. A genome plot of schizophrenia. The serotonin transporter with paroxetine (PDB 5I6X). The D2 dopamine receptor with risperidone (PDB 6CM4). How often a link between brain and behaviour repeats, against sample size.
+
+**Labs.** Data lab: plot schizophrenia hits from the GWAS Catalog along the genome and name the genes near the top ten; the writer checks the terms of use first. Data lab: count trials of medicines for depression on ClinicalTrials.gov with and without posted results. Reading lab: the serotonin review and one reply, claim by claim. No lab asks readers about their own mental health.
+
+**Simulations.** `liability`: normal liability, illness above a threshold; check: at a prevalence of 1% the threshold is 2.326 standard deviations above the mean. `smallsample`: correlations from samples of size n; check: the spread near zero is about 1/sqrt(n), so 0.2 for n = 25. `trialpower`: two arms of 100, true effect 0.3 standard deviations; check: power at the 5% level is about 0.56.
+
+**Recent research.** Trubetskoy and others (2022) found 287 gene regions linked to schizophrenia, and Singh and others (2022) found rare variants of large effect in ten genes. Border and others (2019) found no support for a serotonin gene variant that acts with stress. Moncrieff and others (2023) found no consistent evidence that depression comes from low serotonin; replies were strong, and the review does not say that antidepressants do not work. Marek and others (2022) showed that small scan studies do not repeat. In 2024 the FDA approved a muscarinic medicine for schizophrenia, xanomeline with trospium. Open: why genetic risk is shared across disorders, and which person a medicine will help.
+
+**Sources.** Harrington, *Mind Fixers* (2019); Kandel, *The Disordered Mind* (2018); Shorter, *A History of Psychiatry* (1997); Stahl, *Stahl's Essential Psychopharmacology* (5th edition, 2021).
+
+**Lean.** The chance that a positive test is right, from sensitivity, specificity and prevalence (Th115), rises with prevalence (Th116).
+
+**Links.** Needs N4, N6 and G15. Learning is in N11, sleep in N12, hormones in A7, brain and immunity in X7, medicines in H2, the value of a test in H4, health headlines in F12, consent in F11.
 
 ### N16 Pain, Touch and the Inner Senses
 
@@ -559,7 +577,25 @@ status: planned
 state: 2026-12
 ```
 
-**Not written yet.** This block holds only the catalogue data. The plan in prose is still to be written.
+**Why read it.** You know where your hand is in the dark, a kind touch feels kind, and a burn hurts before you think. These senses keep the body alive, and chronic pain is one of the most common causes of suffering.
+
+**Milestone.** The reader follows one signal from a channel in a nerve ending to the brain and back down, and explains with evidence why the same input can hurt a lot, a little, or not at all.
+
+**Chapters.** 1 Kinds of touch: how does skin tell a brush from a buzz? Endings, fast and slow adaptation, and cell types from single-cell studies. 2 Channels that feel force: how does a membrane sense a push? Piezo2, and people without it who cannot feel where their limbs are; mechanosensing in general is in C9. 3 Hot and cold: what do chili and menthol tell us? TRPV1, TRPM8 and the Nobel Prize of 2021. 4 Nociception is not pain: what is the difference? Nociceptors, the definition of pain of 2020, and people born without pain because of *SCN9A*. 5 The spinal gate: why does rubbing a knock help? The gate theory of 1965 and what still stands. 6 Pain in the brain: is there a pain centre? Many regions, and why a scan cannot prove pain in one person. 7 Control from above: how does the brain turn pain down? Descending paths, opioid receptors, placebo and nocebo. 8 Chronic pain: why does pain stay after a wound heals? Sensitisation and nerve injury; about one adult in five reports it in many surveys. 9 Medicines: why are new ones rare? Opioids and their harms, and the first blocker of NaV1.8 in 2025. 10 Itch: a small pain or its own sense? Itch neurons, and why scratching helps. 11 Body position: how do you know where your hand is? Spindles, tendon organs, and a man who learned to move by sight. 12 Interoception: how does the brain hear the heart and gut? The vagus nerve, the insula, and weak tests. 13 Kind touch: why does a slow stroke feel good? C-tactile fibres. 14 Pain in other animals: how could we know? Fish, crabs and insects; sentience is in N19.
+
+**Pictures.** Opening plate: a hand on a hot cup, each sense drawn as its own line to the brain. A section of skin with each ending and what it reports. TRPV1 (PDB 3J5P). Piezo2, curved like a propeller (PDB 6KG7). NaV1.7, the channel that people without pain lack (PDB 6J8J). The active mu-opioid receptor (PDB 5C1M). Gate theory as wires in the dorsal horn.
+
+**Labs.** Home: two-point touch on fingertip, palm and forearm with two toothpicks, on yourself or an adult who agrees. Home: one hand in cool and one in warm water, then both in lukewarm water; water is never hot. Data lab: cell types of a dorsal root ganglion in an open set on CELLxGENE, after the writer checks its CC BY 4.0 record. No lab causes pain.
+
+**Simulations.** `adapt`: a slow and a fast receptor answer a step press; check: the fast one falls to 1/e, about 37%, of its peak after one time constant. `gate`: output is pain input minus k times touch input, never below zero; check: with k = 1, equal inputs give no output. `heartbeat`: score 1 minus the error over the real count; check: 60 counted for 75 beats scores 0.8.
+
+**Recent research.** Julius and Patapoutian won the Nobel Prize of 2021 for receptors of heat and touch. Chesler and others (2016) described people without PIEZO2 who lose the sense of limb position. Suzetrigine, a NaV1.8 blocker, was approved in the USA in January 2025 for short-term pain. Ginty and Ernfors won the Brain Prize of 2026 for the cell types of touch and pain. Open: why pain becomes chronic in some people only, and whether a scan can measure pain.
+
+**Sources.** McMahon and others (editors), *Wall and Melzack's Textbook of Pain* (6th edition, 2013); Melzack and Wall, *The Challenge of Pain* (1982); Linden, *Touch* (2015); Craig, *How Do You Feel?* (2015).
+
+**Lean.** The Nernst potential of an ion that passes a heat channel (Th85), and the GHK voltage for two ions (Th86). Easy target without a candidate number: the heartbeat score lies between 0 and 1 when the count is at most twice the real one.
+
+**Links.** Needs N4 and N5. Transduction is in N3, channel selectivity in N4, mechanosensing in C9, pain medicines in H2, sentience in N19, nerves and immunity in X7.
 
 ### N17 Consciousness
 
@@ -578,7 +614,25 @@ status: planned
 state: 2026-12
 ```
 
-**Not written yet.** This block holds only the catalogue data. The plan in prose is still to be written.
+**Why read it.** Each night consciousness goes and each morning it comes back, and no one can yet say what changed. This volume shows which tests work, which theories compete, and why the answer matters for patients who cannot speak.
+
+**Milestone.** The reader states what two main theories predict for one experiment, measures a complexity number in waking and sleep EEG, and explains how doctors find awareness in a person who cannot move.
+
+**Chapters.** 1 What is the question? Level, as in awake or in coma, against content, as in what you see now, and the hard problem. 2 Report: what can a person tell us? Confidence, and designs that need no report. 3 Seen and not seen: what changes when a picture reaches awareness? Masking, binocular rivalry and inattentional blindness. 4 Lessons from patients: what do blindsight and the split brain show? Weiskrantz, and Sperry's Nobel Prize of 1981. 5 Sleep, anaesthesia and coma: what fades first? Sleep itself is in N12. 6 Hidden awareness: can a person who cannot move be aware? Imagined tennis in a scanner, seen in about one in four such patients. 7 A number for awareness: can we measure it? A magnetic pulse, the complexity of the answer, and the perturbational complexity index. 8 Global workspace: is consciousness a broadcast? Ignition and access. 9 Integrated information: is consciousness how much a system is one? Phi, its strange predictions, and the letter that called it pseudoscience. 10 Other theories: is awareness a model of your own mind? Higher-order, recurrent and predictive theories. 11 A fair test: what happens when rivals state predictions first? The adversarial collaboration of 2025. 12 Self and body: why can a rubber hand feel like yours? Body ownership and the self. 13 Other minds: babies, organoids and machines? What tests could say; animals are in N19. 14 Ethics: what follows for care at the end of life, organoids and AI?
+
+**Pictures.** Opening plate: one face shown for 30 milliseconds, once seen and once masked, with the brain activity of each. Binocular rivalry: a red face, a green house, and one person's reports in time. Complexity values for waking, sleep, anaesthesia and patients on one axis. Imagined tennis in a healthy person and a patient. The two main theories as a table of predictions. The split brain test, with a word shown to one half of the field.
+
+**Labs.** Home: binocular rivalry with red and blue glasses; count switches in one minute. Home: the rubber hand illusion with a glove, two soft brushes and a partner who agrees. Data lab: Lempel-Ziv complexity of EEG in waking and deep sleep from Sleep-EDF on PhysioNet (Open Data Commons Attribution). Reading lab: the Cogitate paper and one reply, prediction by prediction.
+
+**Simulations.** `lz`: Lempel-Ziv complexity of a binary string, normalised by n/log2(n); check: a long random string scores near 1, a constant string near 0. `rivalry`: two groups of neurons that inhibit each other and slowly tire; check: when input to one eye rises, mainly the dominance times of the other eye shorten. `ignition`: a unit that excites itself; check: input below a threshold fades, input above it jumps to a high state that stays.
+
+**Recent research.** The Cogitate Consortium (2025) tested integrated information and global workspace theories in 256 people with predictions stated first; results went against key claims of both, and supporters replied. Bodien and others (2024) found signs of awareness in 60 of 241 patients who could not follow commands. In 2023 more than 100 researchers signed a letter that called integrated information theory pseudoscience. Open: which theory, if any, is right, and whether consciousness needs a living body.
+
+**Sources.** Dehaene, *Consciousness and the Brain* (2014); Koch, *The Feeling of Life Itself* (2019); Seth, *Being You* (2021); Blackmore and Troscianko, *Consciousness: An Introduction* (3rd edition, 2018).
+
+**Lean.** The energy of a Hopfield network falls at each update (Th92), a model of states that stay. Easy target without a candidate number: the Lempel-Ziv parse of a string of length n has at most n phrases.
+
+**Links.** Needs N5 and N6. Attention and scans are in N6, sleep in N12, the test of Libet in N13, patients and devices in N18, animal minds in N19, organoids in D7, AI in X10.
 
 ### N18 Neurotechnology
 
@@ -597,7 +651,25 @@ status: planned
 state: 2026-12
 ```
 
-**Not written yet.** This block holds only the catalogue data. The plan in prose is still to be written.
+**Why read it.** A man who lost his voice to ALS speaks through electrodes in his cortex, and a deaf child hears through a strip of electrodes in the cochlea. This volume shows how devices read and write the nervous system, how well they work, and who should own the data they take.
+
+**Milestone.** The reader decodes imagined movement from open EEG, computes the bit rate and word error rate of a published interface, and judges one device on benefit, risk and mental privacy.
+
+**Chapters.** 1 Read and write: what can a device do with a brain? Record, stimulate, and close the loop. 2 Electrodes: how close must you go? From scalp to cortex to long thin probes, and the scar around them. 3 Decoding: how do spikes become a cursor? Population vectors, filters and networks; encoding is in N7. 4 Movement back: how did a person with paralysis move a robot arm? Arm, handwriting, and a bridge from brain to spinal cord for walking. 5 Speech back: how fast can a decoder speak? From letters to words to a voice. 6 Senses back: can devices give back hearing and sight? Cochlear implants, retinal chips, and a company that stopped support for its implants. 7 Deep brain stimulation: why does a current calm a tremor? From 1987 to devices that sense and adjust. 8 Stimulation from outside: what works? Magnetic stimulation in depression, and weak evidence for most devices sold to the public. 9 Optogenetics: how can light control chosen cells? Channelrhodopsin, and first tests in human eyes. 10 Many neurons at once: what do thousands of cells show in animals? 11 From lab to clinic: why is the road so long? Trials, money, and patients left when a company closes. 12 Mental privacy: can a device read thoughts? What decoders can do, and why the best need a willing person. 13 Law: who owns neural data? Chile in 2021, Colorado in 2024, UNESCO in 2025.
+
+**Pictures.** Opening plate: a speech interface as one chain, from electrode to spike to word to voice. Recording methods on one scale of size and time. Channelrhodopsin (PDB 3UG9). A chip under the retina with the glasses that power it. A cochlear implant in the spiral of the cochlea. Word error rate of speech interfaces by year.
+
+**Labs.** Data lab: tell imagined left from right fist movements by mu rhythm power in the EEG Motor Movement/Imagery Dataset on PhysioNet (109 people, Open Data Commons Attribution 1.0). Data lab: decode reach direction in DANDI 000128. Reading lab: the UNESCO recommendation against the privacy policy of one EEG headset. No lab puts current, magnets or light into anyone.
+
+**Simulations.** `popvec`: cosine-tuned neurons with evenly spread preferred directions; check: without noise the population vector points exactly at the true direction. `bitrate`: bits per choice from N targets and accuracy P; check: 4 targets and no errors give 2 bits. `wer`: wrong, missing and extra words over words said; check: one wrong and one missing in ten gives 0.2.
+
+**Recent research.** Willett and others (2023) decoded attempted speech at a word error rate of 23.8% on 125,000 words. Card and others (2024) reported 97.5% accuracy over 8.4 months in one man with ALS. Wairagkar and others (2025) made a voice from brain signals with almost no delay. Holz and others (2025) found that 26 of 32 people with a retinal chip read at least two more chart lines after a year, in a trial without a control group. Deisseroth, Hegemann and Nagel won the Nobel Prize of 2026 for optogenetics. UNESCO adopted a recommendation on neurotechnology in November 2025. No implant that reads intent is approved for sale in the USA. Open: how long electrodes last, and who keeps a device working.
+
+**Sources.** Wolpaw and Wolpaw (editors), *Brain-Computer Interfaces: Principles and Practice* (2012); Rao, *Brain-Computer Interfacing* (2013); Farahany, *The Battle for Your Brain* (2023).
+
+**Lean.** The firing time of a leaky neuron under a constant current (Th90). Easy targets without a candidate number: the bit rate per choice is at most log2 N, and reaches it when there are no errors; evenly spread cosine cells give a population vector on the true direction.
+
+**Links.** Needs N5 and N7. Encoding and the leaky neuron are in N7, motor cortex in N13, sense organs in N3, awareness in patients in N17, bioelectricity in X9, new medicine in H20, consent in F11.
 
 ### N19 Animal Minds and Communication
 
@@ -616,7 +688,25 @@ status: planned
 state: 2026-12
 ```
 
-**Not written yet.** This block holds only the catalogue data. The plan in prose is still to be written.
+**Why read it.** Crows bend wire into hooks, monkeys give different calls for an eagle and a leopard, and headlines say whales have alphabets. This volume shows how to test what an animal knows and means, and where the evidence stops.
+
+**Milestone.** The reader places one claim about an animal mind on the ladder of signal, combination, meaning and language, and designs a test that rules out a simpler cause.
+
+**Chapters.** 1 How to study a mind you cannot ask: what went wrong with Clever Hans? Morgan's canon and cues from the tester. 2 Signals: why believe a call? Cost, honesty and deception; the games are in N9. 3 Alarm calls: does a call name a predator? Vervet monkeys in 1980, chickens and meerkats. 4 Combining calls: is there grammar? Japanese tits and bonobos, and what order alone cannot show. 5 Vocal learning: why do only some animals learn sounds? Songbirds, parrots, bats, whales and people. 6 Whales and elephants: what do the big claims show? Patterns in clicks and songs, calls that may name a partner, and a correction. 7 Small brains: what can a bee learn? Learning from others, and play. 8 Tools and plans: does a crow think ahead? Crows, apes and octopuses. 9 Self: what does the mirror test test? Chimpanzees in 1970, magpies, cleaner fish, and critics. 10 Other minds: do apes know what others know? Eye tracking and studies shared across many labs. 11 Brains built another way: how do birds think with small brains? Packed neurons, and the separate path of cephalopods. 12 Culture: do animals have traditions? Songs that spread across an ocean, and tools in chimpanzees. 13 Feeling: which animals can suffer? Markers of sentience, the declaration of 2024, and laws that cover crabs and octopuses. 14 What we owe: how should we study animals? Rules are in F11.
+
+**Pictures.** Opening plate: vervet monkeys answer three alarm calls with three escapes. Spectrograms of the three calls. A sperm whale coda as click times. A magpie with a mark under its throat at a mirror. Forebrain neurons of a parrot, a crow and a monkey, against brain mass. The ladder of signal, combination, meaning and language, with species placed where the evidence stands.
+
+**Labs.** Home: watch garden birds for 20 minutes, record calls with a phone, and note what each call goes with; never play calls back. Data lab: spectrograms of alarm calls and songs of three species from xeno-canto, only files under CC BY or CC0. Reading lab: the New York Declaration and one critic, each claim sorted as measurement or judgement.
+
+**Simulations.** `cleverhans`: an animal picks among k answers and reads a cue from the tester; check: with a blind tester, success falls to 1/k. `mirror`: ten animals each touch a mark by chance with probability 0.1; check: three or more by luck has probability 0.070. `repertoire`: information in a set of calls; check: four calls used equally carry 2 bits per call.
+
+**Recent research.** Sharma and others (2024) found that sperm whale codas combine parts in a system. Arnon and others (2025) found that humpback song follows the frequency rule of words. Berthet and others (2025) showed that bonobos combine calls so the whole changes the meaning. A study of elephant calls that may name a partner has a published correction. Bridges and others (2024) showed that bumblebees learn from others a task too hard alone. Kohda and others (2023) found that cleaner fish recognise their own face; its meaning is argued. The New York Declaration on Animal Consciousness (2024) is an opinion, not a measurement. None of these results shows a language, and none is a translation. Open: what animals mean, and how to test feeling.
+
+**Sources.** Shettleworth, *Cognition, Evolution, and Behavior* (2nd edition, 2010); Bradbury and Vehrencamp, *Principles of Animal Communication* (2nd edition, 2011); de Waal, *Are We Smart Enough to Know How Smart Animals Are?* (2016); Birch, *The Edge of Sentience* (2024).
+
+**Lean.** Four kinds of signal carry at most 2 bits each (Th112), and passing a signal through noise cannot add information (Th113). Easy target without a candidate number: the binomial tail of the mirror test.
+
+**Links.** Needs N9 and N5. The ethogram and the bee dance are in N2, pain in N16, consciousness in N17, groups in N20, the voice in A4, cephalopods in A5, insect societies in A16, welfare law in F11.
 
 ### N20 Collective Behaviour
 
@@ -635,7 +725,25 @@ status: planned
 state: 2026-12
 ```
 
-**Not written yet.** This block holds only the catalogue data. The plan in prose is still to be written.
+**Why read it.** A flock of starlings turns as one, a swarm of bees picks the best of many homes, and locusts march in bands, all without a leader. This volume shows how simple rules among neighbours make the behaviour of a group, how tracks test the rules, and where the models fail.
+
+**Milestone.** The reader runs a flocking model, measures the order of real fish schools from open data, and says which rule the data support and which they reject.
+
+**Chapters.** 1 What is a collective? Local rules, a pattern for the whole group, and no plan. 2 Models: can three rules make a flock? Boids in 1987, the model of Vicsek in 1995, and a sudden change from disorder to order. 3 Real flocks: how do you track a thousand starlings? Stereo cameras, and six or seven nearest neighbours. 4 Fish schools: whom does a fish follow? Zones that repel, align and attract; swarm, school and mill. 5 Locusts: when does a crowd start to march? Density, the bite from behind, and a model of vision and choice. 6 Information: how does a group sense more than one member can? Waves of escape, and a few who know the way. 7 Leaders and votes: who decides where a troop goes? Baboons follow the majority; choice in one brain is in N13. 8 House hunting: how does a bee swarm choose? Scouts, a quorum and stop signals; the dance is in N2. 9 Building without a plan: how do termites build a mound? Stigmergy, scent trails, and rafts of ants; castes are in A16. 10 Synchrony: why do fireflies flash together? Coupled oscillators; body clocks are in A13. 11 No brain at all: how does a slime mould make a network? Tubes that grow with flow. 12 Wise and foolish crowds: when does a group beat its members? Averaging, majority vote and herding. 13 Why live in a group? Dilution, the selfish herd and crowding; theory is in E8.
+
+**Pictures.** Opening plate: a starling flock with velocity arrows from tracks in three dimensions. Order against noise in the model of Vicsek. The three zones around one fish. A locust band with density shown by colour. Firefly flashes before and after they synchronise. A slime mould network on a map of the cities around Tokyo.
+
+**Labs.** Home: count ants that cross a line on a trail each minute for 20 minutes, both ways. Home: film a flock for ten seconds from a distance and count whole-group turns. Data lab: order of golden shiner schools against water temperature and group size, from Dryad (doi:10.5061/dryad.h44j0zpmp, CC0). No lab disturbs an animal.
+
+**Simulations.** `vicsek`: points at constant speed align with neighbours inside a radius, plus noise; check: with no noise order goes to 1, with full noise it is about 0.89/sqrt(N). `kuramoto`: N oscillators, coupling K, natural frequencies in a Lorentzian law of half-width g; check: synchrony starts at K = 2g. `jury`: majority of three, each right with probability 0.6; check: the group is right with probability 0.648.
+
+**Recent research.** Ballerini and others (2008) showed that a starling follows six or seven nearest neighbours whatever the distance. Cavagna and others (2010) found that changes in direction are linked across the whole flock. Sayin and others (2025) tracked locust bands and found that common alignment models fail and that a model of vision and decision fits better. Open: which local rules animals use, how information moves through a group, and whether groups sit near a critical point.
+
+**Sources.** Sumpter, *Collective Animal Behavior* (2010); Camazine and others, *Self-Organization in Biological Systems* (2001); Seeley, *Honeybee Democracy* (2010); Strogatz, *Sync* (2003).
+
+**Lean.** The mean squared distance of a random walk grows in proportion to time (Th99), a model of one animal alone. Easy targets without a candidate number: the order parameter lies between 0 and 1; for 1/2 < p < 1, a majority of three is right more often than one member.
+
+**Links.** Needs N9 and N7. The bee dance is in N2, choice and drift to a bound in N13, signals in N19, castes and response thresholds in A16, tracks in L16, clocks in A13, quorum sensing in B13, social evolution in E8.
 
 ## Concept homes
 
@@ -676,3 +784,24 @@ The table covers the volumes that have a full block. The concepts of N14 to N20 
 | Engram, consolidation and forgetting | N11 | N12, F17 |
 | Sleep, two-process model, orexin | N12 | A13 |
 | Drift to a bound, motor control | N13 | N18, N20 |
+| Polygenic risk and liability threshold for mental disorders | N15 | G15 |
+| Monoamine idea of depression and its evidence | N15 | H2 |
+| Addiction as a disorder | N15 | N11 |
+| Nociception, pain and its control from the brain | N16 | N3, N19 |
+| Itch, proprioception and interoception | N16 | N3 |
+| Affective touch | N16 | N6 |
+| Theories and measures of consciousness | N17 | N12, N19 |
+| Awareness in patients who cannot respond | N17 | N18 |
+| Brain-computer interfaces and neural prostheses | N18 | N13, N17 |
+| Deep brain and external stimulation | N18 | N13, N15 |
+| Neural data and mental privacy | N18 | F11 |
+| Testing animal cognition and Morgan's canon | N19 | N2 |
+| Animal sentience and its evidence | N19 | N16, F11 |
+| Referential calls and combining calls | N19 | N2 |
+| Flocking models and order parameter | N20 | N19 |
+| Collective decisions and quorum | N20 | N13, A16 |
+| Coupled oscillators in groups | N20 | A13 |
+
+## Notes for the writers
+
+N15 keeps its note that nothing is medical advice, ends each chapter with where to get help, and gives no doses. In N16 no lab causes pain, and the water is never hot. In N18 no reader builds a stimulator. In N19 and N20 home labs only watch animals. Check before print: the terms of the GWAS Catalog, the CC BY 4.0 record of each CELLxGENE set, the licence of each xeno-canto file, and the dates and numbers of the sections on recent research in N15 to N20.

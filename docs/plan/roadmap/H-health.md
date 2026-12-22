@@ -2,8 +2,6 @@
 
 Shelf H asks how a body defends itself, how it falls ill, how medicines act, and how we know that a treatment works. H1 Immunology and H4 Epidemiology and Public Health come first, with H5 Nutrition beside them; H2 Pharmacology and H3 The Mechanisms of Disease follow. The graduate volumes go deeper along five roads: disease in molecules (H6), immunity (H7), cancer (H8), infection in populations and harmful substances (H9, H11), medicines and trials (H10, H12). The research volumes take each road to the open questions of 2026. The microbes themselves belong to shelf B, normal organs and hormones to shelf A, diseases of the brain to shelf N, gene methods to shelf G, and disease in wild animals to L10. A code such as Th55 in a Lean part means the theorem of that number in the candidate list of [43-lean.md](../43-lean.md). Math 3.0 has the proofs of the models, and physics3:B5 Medical Physics has scanners and radiation. The shelf explains biology and evidence. It is not medical advice, and it holds no amounts of medicine for a reader, no treatment plan and no unsafe self-experiment.
 
-**State of this file.** The blocks of H9, H11, H16, H17 and H18 are not written yet. They are listed in the table so that the shelf stays complete, and `catalogue.py blocks` reports them as missing. Question Q13 in [51-open-questions.md](../51-open-questions.md) covers them, and the author decides who writes them.
-
 | Code | Title | Level | Year or grades | Pages | Milestone |
 | --- | --- | --- | --- | --- | --- |
 | H1 | Immunology | undergraduate | 3 | 450 | Follow one cut and one vaccination to memory |
@@ -14,16 +12,16 @@ Shelf H asks how a body defends itself, how it falls ill, how medicines act, and
 | H6 | Molecular Pathology | graduate |  | 420 | From variant to structure, tissue and test |
 | H7 | Molecular Immunology | graduate |  | 440 | One immune response in molecules; proofreading model |
 | H8 | Cancer Biology | graduate |  | 450 | From first changed cell to spread and treatment |
-| H9 | Infectious Disease Dynamics | graduate |  | 420 | Block not written yet |
+| H9 | Infectious Disease Dynamics | graduate |  | 420 | Estimate Rt from counts, fit a model, give final size and its limits |
 | H10 | Drug Discovery | graduate |  | 420 | Build and attack the case for a target |
-| H11 | Toxicology | graduate |  | 370 | Block not written yet |
+| H11 | Toxicology | graduate |  | 370 | Trace a chemical from exposure to harm, and read a safe limit |
 | H12 | Clinical Trials and Evidence | graduate |  | 380 | Write a protocol; appraise and pool trials |
 | H13 | Cancer Genomics and Evolution | research |  | 380 | Signatures, trees and selection from open tumour data |
 | H14 | Cancer Immunotherapy | research |  | 380 | Compare five treatments and explain failure |
 | H15 | Autoimmunity, Allergy and Inflammation | research |  | 370 | Compare four diseases; judge a new treatment |
-| H16 | Vaccines | research |  | 380 | Block not written yet |
-| H17 | HIV, Tuberculosis and Viral Hepatitis | research |  | 370 | Block not written yet |
-| H18 | Emerging Infections and Pandemics | research |  | 380 | Block not written yet |
+| H16 | Vaccines | research |  | 380 | Explain each vaccine kind, read a trial, judge a safety signal |
+| H17 | HIV, Tuberculosis and Viral Hepatitis | research |  | 370 | Explain why HIV, tuberculosis and hepatitis persist, and read a prevention trial |
+| H18 | Emerging Infections and Pandemics | research |  | 380 | Place a new outbreak in context: route, dated numbers, measures, rules |
 | H19 | Gene and Cell Therapy | research |  | 370 | Match a strategy to an inherited disease |
 | H20 | New Kinds of Medicine | research |  | 360 | Choose among six kinds of medicine |
 | H21 | Precision Medicine and Evidence | research |  | 360 | Separate prediction from prognosis |
@@ -317,6 +315,43 @@ state: 2026-12
 
 **Links.** Uses H3 and C5. Opens H13 and H14. Radiation physics is in physics3:B5 Medical Physics. Not medical advice: the volume names the signs that need a doctor and gives no treatment plan.
 
+### H9 Infectious Disease Dynamics
+
+```yaml
+code: H9
+title: Infectious Disease Dynamics
+slug: infectious-disease-dynamics
+shelf: H
+level: graduate
+prereqs: [H4, F5]
+math3: [math3:N4]
+physics3: []
+pages: 420
+fields: ["Epidemiology", "Ecology", "Microbiology"]
+status: planned
+state: 2026-12
+```
+
+**Why read it.** In 1927 Kermack and McKendrick showed with a simple model that an epidemic stops before every person is infected. The same equations now guide vaccine targets. This volume teaches you to build these models, fit them to real counts, and say how far to trust them.
+
+**Milestone.** You estimate the reproduction number from weekly counts, with an honest interval. You predict the final size and the share that must be immune, and explain why forecasts become weak after a few weeks.
+
+**Chapters.** 1 People in boxes: how do we turn an outbreak into equations? Compartments and mass action. 2 The threshold: when does an outbreak grow? R0, and why cases rise only while the susceptible share is above γ/β. 3 The final size: how many people are infected in all? The equation r = 1 - e^(-R0 r). 4 Delays and ages: what do latent periods and contacts change? SEIR models and contact matrices. 5 Herd immunity: what share of immune people stops spread? 1 - 1/R0 as a threshold and not a target, and overshoot. 6 Chance at the start: why do most sparks die out? Branching processes and superspreading (Lloyd-Smith and others, 2005). 7 Networks: what does the shape of contacts do? Households and clustering. 8 Seasons: why did measles come in two-year waves? School terms, births and the time-series SIR model. 9 Vectors: how does a mosquito change the threshold? The Ross and Macdonald model. 10 Growth from counts: how do we estimate Rt? Generation intervals, reporting delays and nowcasting. 11 Interventions: what do vaccination, testing and distancing do? Critical coverage and ring vaccination. 12 Forecasting: how far ahead can we see? Ensembles and scoring rules. 13 Evolution inside an epidemic: why does a new variant take over? Selection on spread, in general words. 14 Models in a crisis: how should a decision use a model? Scenarios against forecasts, and how to report doubt.
+
+**Pictures.** SIR curves with the peak of infection where S = γ/β. The final size against R0, with the herd immunity line below it. A tree of cases where a few people cause most new cases. Weekly measles cases in England and Wales, 1944 to 1966. Forecasts from several models and their ensemble, with the true counts. A heat map of contacts by age.
+
+**Labs.** Data: fit the time-series SIR model to the open weekly measles counts of England and Wales; estimate Rt from the case series of Our World in Data (CC BY); score past forecasts from the archive of the COVID-19 Forecast Hub after a check of its licence. Home: a dice game makes a branching process, and you count the chains that die out. No lab uses a sample from a person or an animal.
+
+**Simulations.** `sir`: the SIR equations; check: S + I + R stays constant, and I is largest when S = γ/β. `finalsize`: solves the final size equation; check: for R0 = 2 the root is 0.797 to three places. `sparks`: a branching process; check: with Poisson offspring of mean 2, extinction has probability 0.203. `ross`: the Ross and Macdonald model; check: a positive steady state exists if and only if R0 > 1.
+
+**Recent research.** Cramer and others (PNAS, 2022) scored the US COVID-19 forecasts: the ensemble was the most reliable, and the error at 20 weeks was 3 to 5 times the error at one week. The USA had 2,289 measles cases in 2025 and 9,210 in 2026 to 17 December, and it lost its elimination status on 17 November 2026; the writer checks these dated counts again. Open: forecasts that stay good for more than a few weeks.
+
+**Sources.** Keeling and Rohani, *Modeling Infectious Diseases in Humans and Animals* (2008). Anderson and May, *Infectious Diseases of Humans: Dynamics and Control* (1991). Diekmann, Heesterbeek and Britton, *Mathematical Tools for Understanding Infectious Disease Dynamics* (2013).
+
+**Lean.** In the SIR model S + I + R is constant, and I rises if and only if S > γ/β (Th73). The final size equation has one root in (0, 1) if and only if R0 > 1 (Th75). The herd immunity threshold is 1 - 1/R0 (Th77), and the extinction probability of a branching process is the least fixed point of its generating function (Th80). Lean checks the mathematics, not that a disease follows the model.
+
+**Links.** Needs H4 and F5, with math3:N4. Opens H18 and L10. Vaccines are in H16 and malaria in B16. Not medical advice.
+
 ### H10 Drug Discovery
 
 ```yaml
@@ -353,6 +388,43 @@ state: 2026-12
 **Lean.** Partial support. Lean boxes check the relation of Cheng and Prusoff from the rate law with a competitive blocker, which builds on the Michaelis-Menten result (Th55), and the product rule for the chance to pass all stages under its independence assumption.
 
 **Links.** Uses H2 and M4. Opens H20. M11 designs proteins, M15 has the natural products and H12 the trials. Not medical advice.
+
+### H11 Toxicology
+
+```yaml
+code: H11
+title: Toxicology
+slug: toxicology
+shelf: H
+level: graduate
+prereqs: [H2, H4]
+math3: []
+physics3: []
+pages: 370
+fields: ["Pharmacology and Toxicology", "Epidemiology", "Ecology"]
+status: planned
+state: 2026-12
+```
+
+**Why read it.** In the 1950s cats and then people in Minamata, Japan, began to shake and fall. The cause was methylmercury from a factory, carried up through fish. Toxicology asks which dose of a substance harms which body, and how we know. This volume teaches the science behind safe limits.
+
+**Milestone.** You take a chemical, find its data in open sources, and explain how it enters the body, what it harms, and how sure the evidence is. You read a dose curve and a limit, and you explain the difference between a hazard and a risk.
+
+**Chapters.** 1 The dose makes the poison: where does the rule of Paracelsus fail? Thresholds, and lead, for which no safe level in children is known. 2 Dose and response: what do the LD50, the NOAEL and the benchmark dose measure? 3 Into and out of the body: how does a chemical reach its target? 4 Metabolism that harms: why can the liver make a chemical worse? Cytochrome P450, paracetamol and glutathione. 5 Damage in the cell: how does a molecule injure a cell? Covalent binding, oxidative stress and mitochondria. 6 Organs at risk: why are the liver, the kidney and the nerves often hit? 7 Signals stopped: how do organophosphate pesticides block acetylcholinesterase, and how is the poisoning treated? 8 Metals: why do mercury, lead and arsenic harm? Minamata, lead in petrol, and the wells of Bangladesh. 9 Chemicals and cancer: how do we find a carcinogen? Aflatoxin, and why the IARC groups name hazards and not risks. 10 Timing and hormones: why does the week of exposure matter? Thalidomide, diethylstilbestrol and endocrine disruptors. 11 Tests without animals: can cells and computers replace a rat? The 3Rs, ToxCast and organ chips. 12 Risk assessment: how does a regulator set a safe limit? Uncertainty factors and the reference dose, with glyphosate as a case where two agencies disagreed. 13 Ecotoxicology: what happens in a food web? Biomagnification, DDT and thin eggshells. 14 Who carries the dose? Biomonitoring, Flint, PFAS, and dioxin from Agent Orange in Viet Nam, told with care for the people who live with it.
+
+**Pictures.** A dose curve with the NOAEL, the benchmark dose and its lower bound. The two roads of paracetamol in the liver. A map of arsenic in the wells of Bangladesh. The fall of blood lead in US children after lead left petrol. A food chain from water to an eagle, with the concentration at each step. A timeline of thalidomide from 1957 to today.
+
+**Labs.** Data: look up a chemical in the CompTox Chemicals Dashboard of the US Environmental Protection Agency and compare its ToxCast results with its animal data; plot blood lead by survey year from NHANES after reading its terms; fit a benchmark dose to an open dose and response table. Home: grow cress seeds in a series of salt solutions and draw a dose curve of root length. No lab handles a toxic substance other than kitchen salt, and no lab tests a chemical on an animal.
+
+**Simulations.** `onecomp`: one-compartment kinetics with a dose at fixed intervals; check: the trough level tends to D e^(-kτ) / (V (1 - e^(-kτ))). `bmd`: fits a Hill curve to dose and response data; check: EC90/EC10 = 81^(1/n). `magnify`: a food chain where each level concentrates the chemical by a factor f; check: after n levels the concentration is f^n times the concentration in water.
+
+**Recent research.** Larsen and Sánchez-Triana (Lancet Planetary Health, 2023) estimated 5.5 million adult deaths from heart and vessel disease linked to lead in 2019, a model estimate with wide doubt. In 2024 the US Environmental Protection Agency set the first national limits for some PFAS in drinking water, and in 2025 it began to change part of that rule. Open: how to judge mixtures.
+
+**Sources.** Klaassen (editor), *Casarett and Doull's Toxicology: The Basic Science of Poisons* (9th edition, 2019). Newman, *Fundamentals of Ecotoxicology: The Science of Pollution* (5th edition, 2019). Carson, *Silent Spring* (1962).
+
+**Lean.** For a Hill dose curve, the effect rises strictly and EC90/EC10 = 81^(1/n) (Th57). For first-order loss and equal doses at fixed intervals, the trough is a geometric sum that rises to D e^(-kτ) / (V (1 - e^(-kτ))). Lean does not say that a chemical is safe.
+
+**Links.** Needs H2 and H4. Drug safety is in H10, cancer in H8, and bacterial toxins in B6. Not medical advice: after a poisoning, call a poison centre or an emergency service.
 
 ### H12 Clinical Trials and Evidence
 
@@ -501,6 +573,117 @@ state: 2026-12
 **Lean.** Little support. A Lean box checks the stationary share of a two-state Markov chain, and the switch model reuses the two-state result (Th63).
 
 **Links.** Uses H7 and H6. G15 has the genetics of complex traits, and X7 the ties of immunity with the brain. Opens no volume. Not medical advice: trouble with breathing or a swollen throat after food or a sting is an emergency.
+
+### H16 Vaccines
+
+```yaml
+code: H16
+title: Vaccines
+slug: vaccines
+shelf: H
+level: research
+prereqs: [H7, B9]
+math3: []
+physics3: []
+pages: 380
+fields: ["Immunology", "Clinical Trials", "Epidemiology"]
+status: planned
+state: 2026-12
+```
+
+**Why read it.** Smallpox killed people for thousands of years, and in 1980 the World Health Assembly declared it gone, after a vaccine and a search for every last case. In 2023 Karikó and Weissman won a Nobel Prize for the work behind mRNA vaccines. This volume shows how a vaccine teaches the immune system, how we test it, and why some targets still resist.
+
+**Milestone.** You explain how each kind of vaccine makes protection. You compute efficacy with its interval from a trial, judge a safety signal from data, and explain in kind words why a person may doubt a vaccine and what the evidence says.
+
+**Chapters.** 1 From variolation to eradication: how did vaccines begin? Jenner in 1796, Pasteur, and the end of smallpox. 2 What a vaccine teaches: which memory protects? Germinal centres, plasma cells and memory T cells, built on H1. 3 Kinds of vaccine: what does each kind give? Live, inactivated, toxoid, subunit, conjugate, viral vector and mRNA. 4 Adjuvants: why does a protein alone teach little? Alum, saponins and the innate sensors that they wake. 5 mRNA: how did a fragile molecule become a vaccine? Modified uridine (Karikó and Weissman, 2005) and lipid nanoparticles. 6 Design from structure: can we shape the antigen? Fusion proteins held in their first shape, and the RSV vaccines approved in 2023. 7 Correlates of protection: which number predicts protection from disease? 8 Trials: how do we show that a vaccine works? Phases, efficacy, and the ethics of human challenge studies. 9 Safety: how are rare harms found and weighed? Myocarditis after mRNA vaccines in young men, and rare clots after adenovirus vectors. 10 Herd effects: how does a vaccine protect people who did not get it? Indirect protection and serotype replacement. 11 Hard targets: why do HIV, tuberculosis and influenza resist? Variable coats and unclear correlates. 12 Trust: why do some people refuse, and what helps? The retracted Wakefield paper, the return of measles, and respectful talk.
+
+**Pictures.** Smallpox cases in the world until the last natural case in 1977. The kinds of vaccine on one page, each with what it shows to the immune system. The SARS-CoV-2 spike in its closed form (6VXX). A germinal centre over weeks after a dose. A curve of protection against antibody level. A forest plot of efficacy across trials.
+
+**Labs.** Data: compute efficacy and its interval from the result tables of ClinicalTrials.gov; plot coverage and measles cases by country from the immunization data of the World Health Organization, linked first because of its licence; use the public files of the US Vaccine Adverse Event Reporting System to learn why raw reports cannot show cause. Reading: the 1998 Wakefield paper and its 2010 retraction. No lab handles a pathogen, a vaccine or a sample.
+
+**Simulations.** `efficacy`: efficacy as 1 minus the risk ratio, with an interval; check: with equal arms, 8 cases against 162 give 1 - 8/162 = 0.951. `coverage`: the coverage needed when a vaccine is not perfect, (1 - 1/R0)/E; check: for R0 = 15 and E = 0.97 the coverage is 0.962. `signal`: observed cases against the expected number in a Poisson model; check: the mean of the simulated background counts equals the expected number.
+
+**Recent research.** The malaria vaccine R21 showed 75% efficacy (71 to 79) at sites with seasonal spread and 68% (61 to 74) at sites with spread all year (Datoo and others, Lancet, 2024). Eyting and others (Nature, 2025) used a date-of-birth rule in Wales and found fewer dementia diagnoses in people just old enough for the shingles vaccine; H12 teaches the method. Open: a vaccine against HIV, an influenza vaccine that covers many strains, and a correlate of protection for tuberculosis.
+
+**Sources.** Plotkin, Orenstein, Offit and Edwards (editors), *Plotkin's Vaccines* (8th edition, 2023). Pollard and Bijker, "A guide to vaccinology: from basic principles to new developments" (Nature Reviews Immunology, 2021). Fenner and others, *Smallpox and Its Eradication* (World Health Organization, 1988).
+
+**Lean.** The herd immunity threshold is 1 - 1/R0 (Th77). The coverage (1 - 1/R0)/E is at most 1 if and only if E ≥ 1 - 1/R0, so a weak vaccine alone cannot stop spread. Lean does not say that a vaccine is safe or that it works.
+
+**Links.** Needs H7 and B9. Uses H1, H9 and H12. Malaria vaccines are in B16, and HIV and tuberculosis in H17. Not medical advice: ask a doctor or a nurse about your own vaccines.
+
+### H17 HIV, Tuberculosis and Viral Hepatitis
+
+```yaml
+code: H17
+title: HIV, Tuberculosis and Viral Hepatitis
+slug: hiv-tuberculosis-and-viral-hepatitis
+shelf: H
+level: research
+prereqs: [H7, B6, B9]
+math3: []
+physics3: []
+pages: 370
+fields: ["Immunology", "Microbiology", "Clinical Trials"]
+status: planned
+state: 2026-12
+```
+
+**Why read it.** In 1985 a diagnosis of AIDS meant death within a few years. Today a person on treatment can expect a long life, and a person whose virus stays undetectable cannot pass it to a sexual partner. Hepatitis C became curable in a few weeks. Tuberculosis still kills more people than any other single infection. This volume asks why these three stay in the body for years and how medicine learned to fight them.
+
+**Milestone.** You explain how each agent persists and why treatment takes as long as it does. You read a prevention trial and give a correct interval when it has zero events, and you explain why cure is easy for hepatitis C and still hard for HIV and hepatitis B.
+
+**Chapters.** 1 Three long infections: why do some agents stay for years? 2 HIV in the body: how does the virus deplete CD4 T cells? 3 Treatment: how did HIV become a long-term condition? Combination therapy from 1996, and the trials HPTN 052 and PARTNER on undetectable virus. 4 Prevention: which tools work? Condoms, pills before exposure, and lenacapavir twice a year. 5 The reservoir: why does the virus come back when treatment stops? Latent provirus, and the few people cured after stem cell transplants for cancer. 6 The old killer: how does *Mycobacterium tuberculosis* live inside macrophages? The waxy wall and the granuloma. 7 Latent and active: what does latent tuberculosis mean? A spectrum, about a quarter of all people infected (Houben and Dodd, 2016). 8 Test and treat: why did a cure take six months, and how is it shorter now? 9 Hepatitis B: how does a small DNA virus stay in the liver for life? The nuclear minichromosome, and the first vaccine against a cancer. 10 Hepatitis C: how did a virus found in 1989 become curable? Direct-acting antivirals cure more than 95% of treated people. 11 Hepatitis D and the liver over decades: what follows chronic infection? Cirrhosis and liver cancer. 12 Care and access: why do cures not reach everyone? Price, testing and stigma.
+
+**Pictures.** CD4 count and viral load over ten years without treatment. HIV reverse transcriptase (1RTD) with the site of the nucleoside drugs. A granuloma in cross-section. The spectrum from cleared infection to active tuberculosis. The life cycle of hepatitis B with its nuclear minichromosome. A timeline of HIV medicine from 1987 to lenacapavir.
+
+**Labs.** Data: plot tuberculosis notifications by country from the files of the Global Tuberculosis Programme of the World Health Organization, linked first; compute infection rates per 100 person-years from the published lenacapavir trials at ClinicalTrials.gov; build a tree of hepatitis C genotypes from GenBank reference genomes. No lab uses a sample, and no lab studies changes that let a virus escape a drug.
+
+**Simulations.** `hivload`: the target-cell model of virus in the blood; check: at the infected steady state the number of target cells is cδ/(βp). `decay`: virus after the start of treatment as two exponentials; check: the long-time slope of log load equals the slower rate. `zero`: the interval for a trial with no infections; check: with 0 events in n person-years the upper 95% bound is close to 3/n.
+
+**Recent research.** Lenacapavir twice a year gave 0 infections in 2,134 women (Bekker and others, NEJM, 2024), and Kelley and others (NEJM, 2025) tested it in men and gender-diverse people. Four-month courses for tuberculosis worked in trials (Dorman and others, 2021; Paton and others, 2023). The vaccine M72/AS01E is in a phase 3 trial with about 20,000 people, with no result yet. Open: a cure for HIV without a transplant, and a functional cure for hepatitis B.
+
+**Sources.** Deeks and others, "HIV infection" (Nature Reviews Disease Primers, 2015). Pai and others, "Tuberculosis" (Nature Reviews Disease Primers, 2016). Jeng, Papatheodoridis and Lok, "Hepatitis B" (Lancet, 2023).
+
+**Lean.** The target-cell model has a positive infected steady state if and only if R0 = βλp/(dδc) > 1. For zero events in n independent trials, the exact 95% upper bound p solves (1 - p)^n = 0.05, and p < 3/n. Lean does not say how a drug acts in a person.
+
+**Links.** Needs H7, B6 and B9. Uses B7, H9, H12 and H16. Not medical advice: see a health worker for a cough that lasts more than two weeks, for yellow eyes, or soon after a possible exposure to HIV, because medicine started within 72 hours can prevent infection.
+
+### H18 Emerging Infections and Pandemics
+
+```yaml
+code: H18
+title: Emerging Infections and Pandemics
+slug: emerging-infections-and-pandemics
+shelf: H
+level: research
+prereqs: [H9, B12]
+math3: []
+physics3: []
+pages: 380
+fields: ["Epidemiology", "Microbiology", "Ecology"]
+status: planned
+state: 2026-12
+```
+
+**Why read it.** In 1918 an influenza killed tens of millions of people. In 2020 a new coronavirus closed much of the world, and in December 2026 the World Health Organization still leads the response to a large Bundibugyo ebolavirus outbreak. This volume asks where new infections come from, how we see them early, what stops them, and who makes the rules.
+
+**Milestone.** You place a new outbreak report in context: the likely route from animals, the early numbers with their dates and doubts, the measures that could work, and the rules that apply. You explain the public debate on dangerous research in plain words.
+
+**Chapters.** 1 What makes an infection emerge? New hosts, new places and new ways to spread. 2 Spillover: how does a virus cross from an animal to a person? Reservoirs and a chain of barriers. 3 History: what did 1918, HIV, SARS in 2003 and the influenza of 2009 teach? 4 Ebola: why are filovirus outbreaks hard to stop? Care and burial, ring vaccination for the Zaire species, and the 2026 Bundibugyo outbreak, for which that vaccine is not proven. 5 Influenza A(H5N1) in birds and cows: what does it mean for people, and why is the public risk rated low? 6 COVID-19: what did the pandemic teach? Excess deaths, fast vaccines, unequal access, and the open debate on its origin. 7 Surveillance: how do we see an outbreak early? Genomes, wastewater and their blind spots. 8 Measures and their costs: what can stop spread? Isolation, tracing, quarantine and travel limits, with evidence and harms. 9 Tests and vaccines in a hurry: how fast can they come? Platform vaccines, the 100 days goal of CEPI, and fair access. 10 The rules of the world: what is a public health emergency of international concern? The International Health Regulations, their 2024 amendments, and the Pandemic Agreement of 2025. 11 Dangerous research: who decides which experiments are allowed? The debate since 2011, the US pause of 2014 to 2017, the US order of May 2025, the US policy of July 2026, and the WHO framework of 2022, as ideas and history only. 12 One Health: can the next pandemic be made less likely?
+
+**Pictures.** The chain of barriers from an animal reservoir to spread among people. A timeline of every public health emergency of international concern since 2009. An epidemic curve of the 2026 Bundibugyo outbreak, with the date of each count. Human cases of influenza A(H5) in the USA by exposure, with the date of the data. Excess deaths by country in 2020 and 2021. A wastewater signal beside reported cases.
+
+**Labs.** Data: plot excess deaths from Our World in Data; read the Disease Outbreak News of the World Health Organization and write a dated summary. Reading: compare the WHO framework of 2022 with the US policy of 2026 and ask who decides in each. Every lab is a data or reading lab, and no lab looks at changes in a pathogen.
+
+**Simulations.** `spillover`: repeated introductions, each a branching process with R below 1; check: the mean size of a chain from one introduction is 1/(1 - R). `tracing`: SIR with a share of contacts found and isolated; check: with a share of zero the model equals plain SIR. `doubling`: early growth; check: the doubling time is ln 2 / r.
+
+**Recent research.** The Bundibugyo outbreak in the Democratic Republic of the Congo had 13,346 confirmed cases and 6,678 deaths by 14 December 2026; the writer checks these counts again. The USA had 76 human cases of influenza A(H5) and 3 deaths since 2024 (ECDC, 27 November 2026), with no sustained spread among people. Msemburi and others (2022) estimated 14.83 million excess deaths in 2020 and 2021, 2.74 times the reported number. Open: how to judge risky research without stopping useful work.
+
+**Sources.** Institute of Medicine, *Microbial Threats to Health: Emergence, Detection, and Response* (2003). Plowright and others, "Pathways to zoonotic spillover" (Nature Reviews Microbiology, 2017). World Health Organization, *Global Guidance Framework for the Responsible Use of the Life Sciences* (2022).
+
+**Lean.** For a branching process with mean offspring R < 1, the expected total size of a chain is 1/(1 - R). Lean does not say where a virus came from.
+
+**Links.** Needs H9 and B12. Opens X4 and X6. Uses L10, H12 and H16. Not medical advice: in an outbreak follow the local health service, and see a doctor about a fever after contact with sick animals or after travel to an outbreak area.
 
 ### H19 Gene and Cell Therapy
 
@@ -686,3 +869,32 @@ state: 2026-12
 | Meta-analysis and publication bias | H12 | F20 |
 | Predictive and prognostic markers | H21 | H14 |
 | Whole-slide images and shortcut learning | H22 | F15 |
+| Compartment models, R0 and the epidemic threshold | H9 | H4, H18, L10 |
+| Final size and the herd immunity threshold | H9 | H16, H18 |
+| Branching processes and superspreading | H9 | H18, B10 |
+| Estimating Rt, nowcasting and forecasting | H9 | H18, X4 |
+| Ross and Macdonald model | H9 | B16, L10 |
+| NOAEL, benchmark dose and the reference dose | H11 | H10, H12 |
+| Metabolic activation and detoxification | H11 | H2, H10 |
+| Hazard against risk, and risk assessment | H11 | H12, X4 |
+| Ecotoxicology and biomagnification | H11 | L3 |
+| Kinds of vaccine and adjuvants | H16 | H1, H17, B16 |
+| Correlates of protection | H16 | H17 |
+| Vaccine efficacy and safety monitoring | H16 | H12 |
+| Latency and reservoirs in chronic infection | H17 | B9, H7 |
+| Undetectable viral load and no sexual transmission | H17 | H4 |
+| Surveillance by clinics, genomes and wastewater | H18 | B12, X4 |
+| International Health Regulations and the emergency of international concern | H18 | X4, X6 |
+| The debate on dangerous research, as ideas and history | H18 (governance: X6) | B12 |
+
+## Notes for the writers
+
+H17 and H18 are in the group of volumes that end each chapter with when to see a health worker (K17). H9, H11 and H16 also say that they do not give medical advice.
+
+H18 has a named policy reader before release (K16). Its chapters on spillover, host jumps and dangerous research stay with ideas, history and rules. They have no list of changes, no ranking of agents and no method.
+
+Dated counts: the Bundibugyo outbreak (to 14 December 2026) and US measles (to 17 December 2026) come from short excerpts. The writer checks each at a primary source and prints the date beside it.
+
+Shared simulations: `ross` is one program for H9 and B16, and `tracing` in H18 extends `sir` in H9.
+
+Check before print: the deaths from lead in Larsen and Sánchez-Triana (2023), the rule of the US EPA on PFAS (2024) and its change (2025) in H11; the RSV vaccines of 2023 and the study of the shingles vaccine and dementia (Eyting, 2025) in H16; the share of people infected with tuberculosis (Houben and Dodd, 2016), the short tuberculosis courses (Dorman, 2021) and the seminar on hepatitis B (2023) in H17.

@@ -43,7 +43,7 @@ The numbers Th1 to Th119 are those of the candidate list in [part 4 of the resea
 
 | No. | Theorem | Home |
 | --- | --- | --- |
-| Th1 | Random mating gives p², 2pq, q² in one generation, and the allele frequency stays the same | G1 |
+| Th1 | Random mating gives p², 2pq, q² in one generation, and the allele frequency stays the same | E2 |
 | Th27 | A cross of two heterozygotes gives 3:1, and two independent genes give 9:3:3:1 | G1 |
 | Th29 | Linkage disequilibrium falls as (1 − r)ᵗ | E2 |
 | Th117 | The chi-square value of the Hardy-Weinberg test is nF² | E2 |
