@@ -619,3 +619,113 @@
   year: 2018
   source: baron2018
   grade: estimated
+
+# The cytoskeleton and its motors
+
+- id: actin-filament-diameter
+  value: 7
+  unit: nm
+  condition: the solid filament of two twisted strands of actin
+  method: electron microscopy and X-ray fibre diffraction
+  year: 2023
+  source: alberts2023
+  grade: rule of thumb
+  note: A standard structural value from a textbook, not a single measurement. Values of 6 to 8 nm are quoted.
+- id: intermediate-filament-diameter
+  value: 10
+  unit: nm
+  condition: the rope-like filament of many coiled chains
+  method: electron microscopy
+  year: 2023
+  source: alberts2023
+  grade: rule of thumb
+  note: A standard structural value from a textbook; the name "intermediate" is for a width between actin and microtubules.
+- id: microtubule-diameter
+  value: 25
+  unit: nm
+  condition: the outer width of the hollow tube of 13 protofilaments
+  method: electron microscopy
+  year: 2023
+  source: alberts2023
+  grade: rule of thumb
+  note: A standard structural value from a textbook. The inner channel is about 15 nm wide.
+- id: microtubule-persistence-length
+  value: 5000
+  unit: µm
+  condition: a microtubule in a dish; the length over which it stays straight against thermal motion
+  method: compiled from measurements in a review
+  year: 2010
+  source: fletchermullins2010
+  grade: measured
+  note: From Figure 1 of the review. A microtubule is the stiffest of the three; its persistence length is about 5 mm.
+- id: actin-filament-persistence-length
+  value: 13.5
+  unit: µm
+  condition: an actin filament in a dish; the length over which it stays straight against thermal motion
+  method: compiled from measurements in a review
+  year: 2010
+  source: fletchermullins2010
+  grade: measured
+  note: From Figure 1 of the review.
+- id: intermediate-filament-persistence-length
+  value: 0.5
+  unit: µm
+  condition: an intermediate filament in a dish; the length over which it stays straight against thermal motion
+  method: compiled from measurements in a review
+  year: 2010
+  source: fletchermullins2010
+  grade: measured
+  note: From Figure 1 of the review. An intermediate filament is the most bendable of the three.
+- id: kinesin-step
+  value: 8
+  unit: nm
+  condition: single kinesin from squid, carrying a bead, on a microtubule in a dish
+  method: optical trap interferometry
+  year: 1993
+  source: svoboda1993
+  grade: measured
+  note: The step is the spacing of the tubulin building blocks along the microtubule.
+- id: kinesin-stall-force
+  value: 5.5
+  low: 5
+  high: 6
+  unit: pN
+  condition: single kinesin, carrying a bead, on a microtubule in a dish
+  method: optical trap
+  year: 1994
+  source: svoboda1994
+  grade: measured
+  note: The force at which the load stops the motor. The speed falls as the load grows.
+- id: kinesin-transport-speed
+  value: 1
+  low: 0.5
+  high: 1
+  unit: µm/s
+  condition: fast transport of cargo along the axon of a neuron
+  method: live imaging of cargo in neurons, compiled in a review
+  year: 2014
+  source: maday2014
+  grade: measured
+  note: A typical value from a review. Fast axonal transport is often quoted as up to 400 mm per day.
+- id: myosin-v-step
+  value: 36
+  unit: nm
+  organism: gallus-gallus
+  tissue: brain
+  condition: single myosin V, labelled on one head, on an actin filament in a dish
+  method: single-molecule fluorescence localisation (FIONA)
+  year: 2003
+  source: yildiz2003
+  grade: measured
+  note: The motor walks hand over hand; the centre of mass moves about 37 nm in each step.
+- id: neutrophil-speed
+  value: 18
+  unit: µm/min
+  organism: homo-sapiens
+  tissue: HL60 cell line, made neutrophil-like
+  condition: climbing a gradient of 10 nM of the bacterial peptide fMLP
+  method: live-cell tracking in a microfluidic gradient
+  year: 2016
+  source: skoge2016
+  grade: measured
+  note: A cell line that behaves like a neutrophil, not a primary blood neutrophil.

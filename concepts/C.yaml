@@ -66,6 +66,34 @@
   home: C1/14-halving-the-set
   prerequisites: [mitosis]
   first_met: S18
+- id: cytoskeleton
+  term:
+    en: cytoskeleton
+    vi: khung xương tế bào
+  home: C1/10-skeleton-and-motors
+  prerequisites: [cell]
+- id: actin-filament
+  term:
+    en: actin filament
+  forms:
+    en: [actin filaments]
+  home: C1/10-skeleton-and-motors
+  prerequisites: [cytoskeleton]
+- id: intermediate-filament
+  term:
+    en: intermediate filament
+  forms:
+    en: [intermediate filaments]
+  home: C1/10-skeleton-and-motors
+  prerequisites: [cytoskeleton]
+- id: microtubule
+  term:
+    en: microtubule
+    vi: vi ống
+  forms:
+    en: [microtubules]
+  home: C1/10-skeleton-and-motors
+  prerequisites: [cytoskeleton]
 
 # C2 Molecular Biology of the Cell
 - id: nuclear-import
