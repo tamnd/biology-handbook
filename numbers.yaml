@@ -855,6 +855,85 @@
   grade: measured
   note: The genome is one strand of RNA.
 
+# The nucleus and the packing of DNA
+
+- id: dna-base-rise
+  value: 0.34
+  unit: nm
+  condition: B-form DNA, the common form in a cell
+  method: X-ray diffraction of DNA fibres
+  year: 1953
+  source: watson1953
+  grade: measured
+  note: The rise along the helix for each base pair. The 1953 model gives 3.4 ångström for each turn of ten base pairs.
+- id: dna-length-human
+  value: 2.0
+  unit: m
+  organism: homo-sapiens
+  tissue: one body cell with two sets of chromosomes
+  condition: both sets stretched end to end
+  method: calculated from the genome length times two, times the rise for each base pair
+  year: 2022
+  source: nurk2022
+  grade: estimated
+  note: 2 x 3.055e9 bp x 0.34 nm = 2.08 m. A round value of 2 m is used in the text.
+- id: npc-per-nucleus
+  value: 3376
+  low: 2072
+  high: 4680
+  unit: 1
+  organism: homo-sapiens
+  tissue: cell nucleus
+  condition: mean over several cultured human cell types
+  method: nuclear pore density by electron microscopy, times the surface of the nucleus
+  year: 2013
+  source: ori2013
+  grade: measured
+  note: The spread 1304 is the standard deviation between cell types, not a measurement error.
+- id: npc-density
+  value: 11
+  unit: 1/µm^2
+  organism: homo-sapiens
+  tissue: nuclear envelope
+  condition: a typical animal cell
+  method: counting pores on the envelope
+  year: 2025
+  source: mmegias
+  grade: rule of thumb
+- id: npc-passive-limit
+  value: 40
+  low: 40
+  high: 60
+  unit: kDa
+  condition: free passage without a signal; the limit is soft, not sharp
+  method: review of transport studies
+  year: 2025
+  source: mmegias
+  grade: rule of thumb
+  note: Molecules below about this mass cross the pore freely. Larger cargo needs an address and a carrier.
+- id: nucleosome-dna
+  value: 147
+  unit: bp
+  condition: the core particle, wrapped about 1.65 turns around eight histone proteins
+  method: X-ray crystallography
+  year: 1997
+  source: luger1997
+  grade: measured
+  note: The first structure (1997) resolved 146 base pairs; 147 is the accepted count.
+- id: chromosome-packing-density
+  value: 66
+  low: 60.3
+  high: 71.7
+  unit: Mb/µm
+  organism: homo-sapiens
+  tissue: metaphase chromosome, cell line RPE1-hTERT
+  condition: the most condensed state, during cell division
+  method: serial block-face scanning electron microscopy
+  year: 2024
+  source: konishi2024
+  grade: measured
+  note: Base pairs for each micrometre of chromosome length. The spread 5.7 is one standard deviation. At 0.34 nm for each base pair this is a linear packing of about 22,000 to 1.
+
 # Counts
 
 - id: proteins-per-volume
