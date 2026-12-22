@@ -220,7 +220,12 @@ if [ "$bhb" = 1 ]; then
 
   if [ "$build" = 1 ]; then
     step "bhb build --all --draft"
-    bhb build --all --draft
+    # bhb build --draft fails when no volume has a chapter, so the build waits for the first one.
+    if [ -n "$(find content -mindepth 2 -name '*.md' -print -quit)" ]; then
+      bhb build --all --draft
+    else
+      echo "no volume has a chapter yet"
+    fi
   fi
 else
   step "bhb check"
