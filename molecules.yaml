@@ -82,6 +82,17 @@
   molar_mass: 194.19
   pubchem: 2519
   hint: the stimulant of coffee and tea
+- id: calcium-ion
+  kind: small molecule
+  name:
+    en: calcium ion
+    vi: ion calcium
+  symbol: Ca2+
+  formula: Ca+2
+  molar_mass: 40.08
+  pubchem: 271
+  hint: a positive ion that a cell keeps very rare inside, and uses as a signal
+  note: 'A single ion, not a neutral molecule. PubChem CID 271 is the calcium cation.'
 - id: carbon-dioxide
   kind: small molecule
   name:
@@ -91,6 +102,17 @@
   molar_mass: 44.009
   pubchem: 280
   hint: the gas that plants take in and that respiration gives out
+- id: chloride-ion
+  kind: small molecule
+  name:
+    en: chloride ion
+    vi: ion chloride
+  symbol: Cl-
+  formula: Cl-
+  molar_mass: 35.45
+  pubchem: 312
+  hint: the main negative ion of the fluid outside the cell
+  note: 'A single ion, not a neutral molecule. PubChem CID 312 is the chloride ion.'
 - id: chlorophyll-a
   kind: small molecule
   name:
@@ -109,6 +131,16 @@
   molar_mass: 386.7
   pubchem: 5997
   hint: a stiff lipid of the membranes of animal cells
+- id: cyclic-amp
+  kind: small molecule
+  name:
+    en: cyclic adenosine monophosphate
+    vi: AMP vòng
+  symbol: cyclic AMP
+  formula: C10H12N5O6P
+  molar_mass: 329.21
+  pubchem: 6076
+  hint: the second messenger that an enzyme makes from ATP by closing a ring
 - id: cysteine
   kind: small molecule
   name:
@@ -127,6 +159,16 @@
   molar_mass: 111.10
   pubchem: 597
   hint: the base C of DNA and RNA, which pairs with G
+- id: epinephrine
+  kind: small molecule
+  name:
+    en: epinephrine, adrenaline
+    vi: adrenaline
+  symbol: adrenaline
+  formula: C9H13NO3
+  molar_mass: 183.20
+  pubchem: 5816
+  hint: the hormone of fright, which speeds the heart and readies the body to run or fight
 - id: ethanol
   kind: small molecule
   name:
@@ -208,6 +250,15 @@
   molar_mass: 146.19
   pubchem: 5962
   hint: an amino acid with a positive charge in the cell; people must eat it
+- id: mannose-6-phosphate
+  kind: small molecule
+  name:
+    en: D-mannose 6-phosphate
+    vi: mannose 6-phosphate
+  formula: C6H13O9P
+  molar_mass: 260.14
+  pubchem: 65127
+  hint: the sugar tag that marks a soluble protein for the lysosome
 - id: nadh
   kind: small molecule
   name:
@@ -272,6 +323,17 @@
   molar_mass: 760.1
   pubchem: 5497103
   hint: a common lipid of membranes, much used in models of a membrane
+- id: potassium-ion
+  kind: small molecule
+  name:
+    en: potassium ion
+    vi: ion potassium
+  symbol: K+
+  formula: K+
+  molar_mass: 39.10
+  pubchem: 813
+  hint: the main positive ion inside the cell
+  note: 'A single ion, not a neutral molecule. PubChem CID 813 is the potassium cation.'
 - id: pyruvic-acid
   kind: small molecule
   name:
@@ -299,6 +361,17 @@
   molar_mass: 105.09
   pubchem: 5951
   hint: an amino acid with a hydroxyl group, where kinases often put a phosphate
+- id: sodium-ion
+  kind: small molecule
+  name:
+    en: sodium ion
+    vi: ion sodium
+  symbol: Na+
+  formula: Na+
+  molar_mass: 22.99
+  pubchem: 923
+  hint: the main positive ion of the fluid outside the cell
+  note: 'A single ion, not a neutral molecule. PubChem CID 923 is the sodium ion.'
 - id: sucrose
   kind: small molecule
   name:
@@ -376,6 +449,40 @@
   uniprot: P60709
   hgnc: HGNC:132
   hint: the protein of the thin filaments that give a cell its shape and its movement
+- id: adenylyl-cyclase
+  kind: protein
+  name:
+    en: adenylate cyclase type 6
+    vi: adenylyl cyclase
+  gene: ADCY6
+  organism: homo-sapiens
+  length: 1168
+  uniprot: O43306
+  hgnc: HGNC:237
+  hint: the enzyme in the membrane that makes cyclic AMP from ATP when a G protein switches it on
+  note: One of nine related genes in people for this enzyme; the heart uses mainly types 5 and 6.
+- id: adrenergic-receptor-beta1
+  kind: protein
+  name:
+    en: beta-1 adrenergic receptor
+    vi: thụ thể beta-1 adrenergic
+  gene: ADRB1
+  organism: homo-sapiens
+  length: 477
+  uniprot: P08588
+  hgnc: HGNC:285
+  hint: the main adrenaline receptor of the heart, a G protein coupled receptor
+- id: adrenergic-receptor-beta2
+  kind: protein
+  name:
+    en: beta-2 adrenergic receptor
+    vi: thụ thể beta-2 adrenergic
+  gene: ADRB2
+  organism: homo-sapiens
+  length: 413
+  uniprot: P07550
+  hgnc: HGNC:286
+  hint: the adrenaline receptor of airway and other smooth muscle; the structure solved with its G protein
 - id: albumin
   kind: protein
   name:
@@ -409,6 +516,17 @@
   uniprot: P29972
   hgnc: HGNC:633
   hint: a channel that lets water through a membrane
+- id: beta-catenin
+  kind: protein
+  name:
+    en: catenin beta-1
+    vi: beta-catenin
+  gene: CTNNB1
+  organism: homo-sapiens
+  length: 781
+  uniprot: P35222
+  hgnc: HGNC:2514
+  hint: the protein that ties the cadherin of an adherens junction to the actin inside the cell
 - id: beta-galactosidase
   kind: protein
   name:
@@ -419,6 +537,16 @@
   length: 1024
   uniprot: P00722
   hint: the enzyme of bacteria that cuts lactose
+- id: c-peptide
+  kind: protein
+  name:
+    en: insulin C-peptide
+    vi: C-peptide insulin
+  gene: INS
+  organism: homo-sapiens
+  uniprot: P01308
+  hgnc: HGNC:6081
+  hint: the middle part cut from proinsulin and released with insulin
 - id: cdk1
   kind: protein
   name:
@@ -441,6 +569,17 @@
   uniprot: P13569
   hgnc: HGNC:1884
   hint: a channel for chloride; a fault in it causes cystic fibrosis
+- id: claudin-1
+  kind: protein
+  name:
+    en: claudin-1
+    vi: claudin-1
+  gene: CLDN1
+  organism: homo-sapiens
+  length: 211
+  uniprot: O95832
+  hgnc: HGNC:2032
+  hint: a protein whose interlocking strands seal the gap at a tight junction
 - id: collagen-alpha-1
   kind: protein
   name:
@@ -452,6 +591,29 @@
   uniprot: P02452
   hgnc: HGNC:2197
   hint: a chain of the rope that makes skin, bone and tendon strong
+- id: collagen-iv-alpha-1
+  kind: protein
+  name:
+    en: collagen alpha-1(IV) chain
+    vi: chuỗi alpha-1 của collagen loại IV
+  gene: COL4A1
+  organism: homo-sapiens
+  length: 1669
+  uniprot: P02462
+  hgnc: HGNC:2202
+  hint: a chain of the net of collagen IV that forms the basement membrane
+- id: connexin-43
+  kind: protein
+  name:
+    en: gap junction alpha-1 protein
+    vi: connexin-43
+  symbol: Cx43
+  gene: GJA1
+  organism: homo-sapiens
+  length: 382
+  uniprot: P17302
+  hgnc: HGNC:4274
+  hint: the connexin of the heart; six of them make one pore of a gap junction
 - id: cyclin-b1
   kind: protein
   name:
@@ -463,6 +625,39 @@
   uniprot: P14635
   hgnc: HGNC:1579
   hint: a protein that rises before mitosis and is destroyed in it
+- id: desmocollin-1
+  kind: protein
+  name:
+    en: desmocollin-1
+    vi: desmocollin-1
+  gene: DSC1
+  organism: homo-sapiens
+  length: 894
+  uniprot: Q08554
+  hgnc: HGNC:3035
+  hint: a cadherin of the desmosome that grips desmoglein on the neighbouring cell
+- id: desmoglein-1
+  kind: protein
+  name:
+    en: desmoglein-1
+    vi: desmoglein-1
+  gene: DSG1
+  organism: homo-sapiens
+  length: 1049
+  uniprot: Q02413
+  hgnc: HGNC:3048
+  hint: a cadherin of the desmosome; the target of the antibodies in pemphigus
+- id: desmoplakin
+  kind: protein
+  name:
+    en: desmoplakin
+    vi: desmoplakin
+  gene: DSP
+  organism: homo-sapiens
+  length: 2871
+  uniprot: P15924
+  hgnc: HGNC:3052
+  hint: the plaque protein that ties a desmosome to the keratin cables inside the cell
 - id: dna-polymerase-delta
   kind: protein
   name:
@@ -495,6 +690,29 @@
   length: 928
   uniprot: P00582
   hint: the first DNA polymerase that was found; it repairs DNA and fills short gaps
+- id: dynein-1
+  kind: protein
+  name:
+    en: cytoplasmic dynein 1 heavy chain 1
+    vi: dynein tế bào chất 1
+  gene: DYNC1H1
+  organism: homo-sapiens
+  length: 4646
+  uniprot: Q14204
+  hgnc: HGNC:2961
+  hint: a motor that walks along microtubules towards the cell centre with a load
+- id: e-cadherin
+  kind: protein
+  name:
+    en: cadherin-1
+    vi: E-cadherin
+  symbol: E-cadherin
+  gene: CDH1
+  organism: homo-sapiens
+  length: 882
+  uniprot: P12830
+  hgnc: HGNC:1748
+  hint: the cadherin of the adherens junction, which grips its partner on the neighbouring cell
 - id: egfr
   kind: protein
   name:
@@ -506,6 +724,17 @@
   uniprot: P00533
   hgnc: HGNC:3236
   hint: a receptor that tells a cell to grow when it binds a growth factor
+- id: fibronectin
+  kind: protein
+  name:
+    en: fibronectin
+    vi: fibronectin
+  gene: FN1
+  organism: homo-sapiens
+  length: 2477
+  uniprot: P02751
+  hgnc: HGNC:3778
+  hint: a matrix protein that helps a cell grip the matrix through its integrins
 - id: ftsz
   kind: protein
   name:
@@ -527,6 +756,18 @@
   uniprot: P11166
   hgnc: HGNC:11005
   hint: a carrier that lets glucose through the membrane of red blood cells and of many other cells
+- id: gs-alpha
+  kind: protein
+  name:
+    en: guanine nucleotide-binding protein G(s) subunit alpha
+    vi: tiểu đơn vị alpha của protein G(s)
+  gene: GNAS
+  organism: homo-sapiens
+  length: 394
+  uniprot: P63092
+  hgnc: HGNC:4392
+  hint: the part of the G protein that switches on adenylyl cyclase, on while it holds GTP
+  note: The GNAS gene makes several proteins; this is the short form of the Gs alpha subunit.
 - id: haemoglobin-alpha
   kind: protein
   name:
@@ -573,6 +814,39 @@
   uniprot: P01308
   hgnc: HGNC:6081
   hint: the hormone that tells cells to take in glucose
+- id: keratin-14
+  kind: protein
+  name:
+    en: keratin, type I cytoskeletal 14
+    vi: keratin 14
+  gene: KRT14
+  organism: homo-sapiens
+  length: 472
+  uniprot: P02533
+  hgnc: HGNC:6416
+  hint: a protein of the intermediate filaments that give a skin cell its strength
+- id: integrin-beta-1
+  kind: protein
+  name:
+    en: integrin beta-1
+    vi: integrin beta-1
+  gene: ITGB1
+  organism: homo-sapiens
+  length: 798
+  uniprot: P05556
+  hgnc: HGNC:6153
+  hint: a common integrin that anchors a cell to the matrix and ties to actin inside
+- id: integrin-beta-4
+  kind: protein
+  name:
+    en: integrin beta-4
+    vi: integrin beta-4
+  gene: ITGB4
+  organism: homo-sapiens
+  length: 1822
+  uniprot: P16144
+  hgnc: HGNC:6158
+  hint: the integrin of a hemidesmosome, which ties the cell to keratin and to the basement membrane
 - id: kinesin-1
   kind: protein
   name:
@@ -605,6 +879,39 @@
   uniprot: P09848
   hgnc: HGNC:6530
   hint: the enzyme of the small intestine that cuts lactose
+- id: lamin-a
+  kind: protein
+  name:
+    en: prelamin-A/C
+    vi: lamin A/C
+  gene: LMNA
+  organism: homo-sapiens
+  length: 664
+  uniprot: P02545
+  hgnc: HGNC:6636
+  hint: a protein of the intermediate filaments that line the inside of the nuclear envelope
+- id: myosin-5a
+  kind: protein
+  name:
+    en: unconventional myosin-Va
+    vi: myosin-5a
+  gene: MYO5A
+  organism: homo-sapiens
+  length: 1855
+  uniprot: Q9Y4I1
+  hgnc: HGNC:7602
+  hint: a motor that walks along actin filaments with a small sac of cargo
+- id: laminin-beta-1
+  kind: protein
+  name:
+    en: laminin subunit beta-1
+    vi: tiểu đơn vị beta-1 của laminin
+  gene: LAMB1
+  organism: homo-sapiens
+  length: 1786
+  uniprot: P07942
+  hgnc: HGNC:6486
+  hint: one chain of laminin, a main protein of the net of the basement membrane
 - id: myosin-7
   kind: protein
   name:
@@ -616,6 +923,17 @@
   uniprot: P12883
   hgnc: HGNC:7577
   hint: a motor that pulls on actin in heart muscle and in slow muscle
+- id: occludin
+  kind: protein
+  name:
+    en: occludin
+    vi: occludin
+  gene: OCLN
+  organism: homo-sapiens
+  length: 522
+  uniprot: Q16625
+  hgnc: HGNC:8104
+  hint: a protein that sits with claudin in the strands of a tight junction
 - id: p53
   kind: protein
   name:
@@ -628,6 +946,28 @@
   hgnc: HGNC:11998
   hint: a protein that stops the cell cycle or starts cell death when DNA is damaged
   note: In mice the gene is Trp53 and the protein is p53.
+- id: proinsulin
+  kind: protein
+  name:
+    en: proinsulin
+    vi: proinsulin
+  gene: INS
+  organism: homo-sapiens
+  uniprot: P01308
+  hgnc: HGNC:6081
+  hint: the single chain that folds and is then cut into insulin and C-peptide
+- id: protein-kinase-a
+  kind: protein
+  name:
+    en: cAMP-dependent protein kinase catalytic subunit alpha
+    vi: protein kinase A
+  symbol: PKA
+  gene: PRKACA
+  organism: homo-sapiens
+  length: 351
+  uniprot: P17612
+  hgnc: HGNC:9380
+  hint: the kinase that cyclic AMP switches on, which adds phosphate tags to target proteins
 - id: rna-polymerase-ii
   kind: protein
   name:
@@ -692,3 +1032,26 @@
   uniprot: P07437
   hgnc: HGNC:20778
   hint: the other half of the building block of microtubules
+- id: vimentin
+  kind: protein
+  name:
+    en: vimentin
+    vi: vimentin
+  gene: VIM
+  organism: homo-sapiens
+  length: 466
+  uniprot: P08670
+  hgnc: HGNC:12692
+  hint: a protein of the intermediate filaments of many cells that are not skin
+- id: zo-1
+  kind: protein
+  name:
+    en: tight junction protein ZO-1
+    vi: protein ZO-1
+  symbol: ZO-1
+  gene: TJP1
+  organism: homo-sapiens
+  length: 1748
+  uniprot: Q07157
+  hgnc: HGNC:11827
+  hint: a protein that ties the strands of a tight junction to the actin of the cell cortex

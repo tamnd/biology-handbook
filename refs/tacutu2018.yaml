@@ -1,0 +1,12 @@
+key: tacutu2018
+type: article
+authors: [Robi Tacutu, Daniel Thornton, Emily Johnson, Arie Budovsky, Diogo Barardo, Thomas Craig, Eugene Diana, others]
+title: 'Human Ageing Genomic Resources: new and updated databases'
+journal: Nucleic Acids Research
+volume: 46
+number: D1
+year: 2018
+pages: 'D1083-D1090'
+doi: 10.1093/nar/gkx1042
+open: true
+note: The paper of the AnAge database, which gives adult masses and rates at rest of many animals. The text and the data lab of C1 use its entries for the mouse and the elephants.

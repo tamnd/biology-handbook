@@ -1,0 +1,9 @@
+key: neidhardt1990
+type: book
+authors: [Frederick C. Neidhardt, John L. Ingraham, Moselio Schaechter]
+title: Physiology of the Bacterial Cell. A Molecular Approach
+publisher: Sinauer Associates
+year: 1990
+isbn: 978-0-87893-608-5
+open: false
+note: The classic table of the dry mass of an *E. coli* cell by component. The values are reproduced, with their source noted, in @milo2015 and in BioNumbers (BNID 104954), which is where C1 read them.

@@ -1,0 +1,12 @@
+key: cassel1978
+type: article
+authors: [Dan Cassel, Thomas Pfeuffer]
+title: 'Mechanism of cholera toxin action: covalent modification of the guanyl nucleotide-binding protein of the adenylate cyclase system'
+journal: Proceedings of the National Academy of Sciences
+volume: 75
+number: 6
+year: 1978
+pages: '2669-2673'
+doi: 10.1073/pnas.75.6.2669
+open: false
+note: Cholera toxin adds an ADP-ribose group to the Gs protein that switches on adenylyl cyclase, so the G protein can no longer switch itself off and the enzyme makes cyclic AMP without stop. C1 uses it for the cholera case.
