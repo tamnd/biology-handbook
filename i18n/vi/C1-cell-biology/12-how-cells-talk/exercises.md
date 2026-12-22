@@ -43,7 +43,7 @@ Hãy đi theo một thụ thể đã sáng qua một cascade. Nó bật lên 8 p
 :::
 
 ::: exercise exr:receptor-area {level=2 kind=computation}
-Một tế bào tim có khoảng \num{18575} thụ thể beta trên một bề mặt \qty{732}{\micro m^2} [@muntz1988].
+Một tế bào tim có khoảng \num{beta-receptors-per-cell} thụ thể beta trên một bề mặt \qty{732}{\micro m^2} [@muntz1988].
 
 1. Có bao nhiêu thụ thể cho mỗi micromet vuông da, tính trung bình?
 2. Một micromet vuông là một hình vuông cạnh \qty{1}{\micro m}. Các thụ thể lân cận cách nhau khoảng bao xa, nếu chúng trải đều? Hãy cho câu trả lời bằng nanomet.
@@ -51,7 +51,7 @@ Một tế bào tim có khoảng \num{18575} thụ thể beta trên một bề m
 :::
 
 ::: exercise exr:faint-signal {level=2 kind=estimation}
-Tại một thời điểm cho trước, giả sử chỉ 50 trong số \num{18575} thụ thể của một tế bào giữ một phân tử adrenaline, vì hormone loãng.
+Tại một thời điểm cho trước, giả sử chỉ 50 trong số \num{beta-receptors-per-cell} thụ thể của một tế bào giữ một phân tử adrenaline, vì hormone loãng.
 
 1. Nếu một thụ thể đã sáng dẫn tới khoảng $10^{8}$ phân tử bị thay đổi ở bên trong (@ex:amplify), thì 50 thụ thể đã sáng thay đổi khoảng bao nhiêu phân tử?
 2. Một tế bào giữ rất đại khái $10^{10}$ phân tử nhỏ tất cả. Tín hiệu từ 50 thụ thể thay đổi một phần nhỏ của tế bào, hay một phần lớn? Điều này nói với bạn gì về vì sao khuếch đại quan trọng?

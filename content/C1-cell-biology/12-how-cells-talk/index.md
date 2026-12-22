@@ -20,7 +20,7 @@ After this chapter you can:
 - say why a cell needs a receptor at all, and why most signal molecules stay outside;
 - tell apart the three main kinds of receptor, the ion channel, the one that works through a G protein, and the one that is an enzyme, and give one job of each;
 - follow a second messenger, cyclic AMP or calcium, from the receptor to the response, and say what "second" means;
-- explain with numbers how one signal molecule leads to a very large response, and estimate the factor;
+- explain with numbers how one signal molecule leads to a large response, and estimate the factor;
 - say how the signal is switched off, and why a signal that could not stop would be useless;
 - name the common mistakes about how cells talk, and say what is wrong with each.
 
@@ -47,7 +47,7 @@ The four parts of a signal are the backbone of the chapter. Section 2 opens the 
 
 Write your answers to these two questions on paper before you read on, and keep the paper. A wrong guess is useful: you will know the moment when you change your mind.
 
-1. The adrenaline in your blood is very dilute, and it never enters the heart cell. Yet the heart speeds up in about a second. Does each heart cell catch many adrenaline molecules at once, or only a few at a time? And if the molecule stays outside, what carries the news to the inside?
+1. The adrenaline in your blood is dilute, and it never enters the heart cell. Yet the heart speeds up in about a second. Does each heart cell catch many adrenaline molecules at once, or only a few at a time? And if the molecule stays outside, what carries the news to the inside?
 2. One adrenaline molecule binds to one receptor, holds for a moment, and leaves. Because of that one short touch, how much sugar can the liver cell release: about one sugar molecule, about a thousand, or about a hundred million? Choose, and keep your reason.
 
 @sec:the-receptor answers the first question, and @sec:one-signal-a-big-response answers the second.

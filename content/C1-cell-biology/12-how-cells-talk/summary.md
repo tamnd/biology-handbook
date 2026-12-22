@@ -4,7 +4,7 @@ title: Summary
 
 - Every message between cells has four parts: the signal molecule outside, the receptor in the skin, the relay inside, and the response (@sec:a-fright-reaches-the-heart). The whole chain is signal transduction.
 - The signal molecule, such as adrenaline, carries no plan. The meaning is set by the receptor and by what the cell has wired behind it, so one molecule can mean different things to different cells (@prin:receptor-makes-meaning).
-- A receptor is a protein that spans the skin. It catches a signal molecule outside and changes shape, so the news crosses the membrane although the molecule does not (@sec:the-receptor). A single heart cell carries about \num{18575} beta-receptors (@ev:receptor-count).
+- A receptor is a protein that spans the skin. It catches a signal molecule outside and changes shape, so the news crosses the membrane although the molecule does not (@sec:the-receptor). A single heart cell carries about \num{beta-receptors-per-cell} beta-receptors (@ev:receptor-count).
 - Receptors come in three main kinds: the ion channel receptor, fast and its own gate; the G protein coupled receptor, which switches on a G protein; and the enzyme linked receptor, a kinase (@cmp:receptor-kinds).
 - The relay often runs through a second messenger, a small molecule made or let in inside the cell. For the heart it is cyclic AMP, made from ATP after the G protein switches on adenylyl cyclase (@mech:camp-relay). Calcium is the other great second messenger (@sec:the-relay).
 - A cascade of enzyme steps multiplies the signal. One signal molecule can lead to about a hundred million molecules changed inside, within seconds (@prin:amplification).

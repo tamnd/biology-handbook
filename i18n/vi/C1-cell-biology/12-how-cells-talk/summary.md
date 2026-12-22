@@ -8,7 +8,7 @@ reviewed_by: ""
 
 - Mọi thông điệp giữa các tế bào có bốn phần: phân tử tín hiệu ở bên ngoài, thụ thể ở trong da, trạm tiếp sức ở bên trong, và đáp ứng (@sec:a-fright-reaches-the-heart). Toàn bộ chuỗi là truyền tin nội bào.
 - Phân tử tín hiệu, như adrenaline, không mang kế hoạch. Ý nghĩa do thụ thể và do cái mà tế bào đã đấu nối phía sau nó quyết định, nên một phân tử có thể có nghĩa khác nhau với những tế bào khác nhau (@prin:receptor-makes-meaning).
-- Một thụ thể là một protein bắc ngang qua da. Nó bắt một phân tử tín hiệu ở bên ngoài và đổi hình dạng, nên tin tức vượt qua màng dù phân tử thì không (@sec:the-receptor). Một tế bào tim mang khoảng \num{18575} thụ thể beta (@ev:receptor-count).
+- Một thụ thể là một protein bắc ngang qua da. Nó bắt một phân tử tín hiệu ở bên ngoài và đổi hình dạng, nên tin tức vượt qua màng dù phân tử thì không (@sec:the-receptor). Một tế bào tim mang khoảng \num{beta-receptors-per-cell} thụ thể beta (@ev:receptor-count).
 - Các thụ thể có ba loại chính: thụ thể kênh ion, nhanh và là cổng của chính nó; thụ thể bắt cặp protein G, bật lên một protein G; và thụ thể gắn enzyme, một *kinase* (@cmp:receptor-kinds).
 - Trạm tiếp sức thường chạy qua một chất truyền tin thứ hai, một phân tử nhỏ được tạo ra hoặc được cho vào bên trong tế bào. Với tim nó là cyclic AMP, được tạo ra từ ATP sau khi protein G bật lên adenylyl cyclase (@mech:camp-relay). Calcium là chất truyền tin thứ hai lớn còn lại (@sec:the-relay).
 - Một cascade các bước enzyme nhân tín hiệu lên. Một phân tử tín hiệu có thể dẫn tới khoảng một trăm triệu phân tử bị thay đổi ở bên trong, trong vòng vài giây (@prin:amplification).

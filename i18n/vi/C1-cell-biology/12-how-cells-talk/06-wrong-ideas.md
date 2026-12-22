@@ -13,11 +13,11 @@ Nghe có vẻ tự nhiên: phân tử tới, nên nó phải đi vào và hành 
 :::
 
 ::: misconception mis:message-in-molecule (Thông điệp được mang bởi phân tử tín hiệu)
-Một phân tử làm tim đập nhanh và làm đường dẫn khí mở rộng nghe như thể nó phải mang cả hai mệnh lệnh. Nó chẳng mang cái nào. Phân tử chỉ gắn vào. Việc xảy ra tiếp theo do thụ thể quyết định và do cái mà tế bào đã đấu nối phía sau nó (@prin:receptor-makes-meaning). Cùng một adrenaline có nghĩa là "nhanh hơn" với tim và "mở ra" với đường dẫn khí.
+Một phân tử làm tim đập nhanh và làm đường dẫn khí mở rộng nghe như thể nó phải mang cả hai mệnh lệnh. Nó chẳng mang cái nào. Phân tử chỉ gắn vào. Việc xảy ra tiếp theo do thụ thể quyết định và do cái mà tế bào đã đấu nối phía sau nó (@prin:receptor-makes-meaning, trình bày ở @sec:a-fright-reaches-the-heart). Cùng một adrenaline có nghĩa là "nhanh hơn" với tim và "mở ra" với đường dẫn khí.
 :::
 
 ::: misconception mis:one-receptor (Một phân tử tín hiệu, một thụ thể, một đáp ứng)
-Nếu một phân tử gắn vào một thụ thể và chỉ có vậy, thì một lời gọi yếu ớt gần như chẳng làm được gì. Thực ra một thụ thể đã sáng dẫn nhiều protein G, và một enzyme tạo ra nhiều người đưa tin, nên một phân tử có thể thay đổi một trăm triệu phân tử khác (@prin:amplification). Tế bào được dựng lên để biến một tín hiệu nhỏ thành một câu trả lời lớn.
+Nếu một phân tử gắn vào một thụ thể và chỉ có vậy, thì một lời gọi yếu ớt gần như chẳng làm được gì. Thực ra một thụ thể đã sáng dẫn nhiều protein G, và một enzyme tạo ra nhiều người đưa tin, nên một phân tử có thể thay đổi một trăm triệu phân tử khác (@prin:amplification, trình bày ở @sec:one-signal-a-big-response). Tế bào được dựng lên để biến một tín hiệu nhỏ thành một câu trả lời lớn.
 :::
 
 ::: misconception mis:second-messenger-smart (Chất truyền tin thứ hai biết đi đâu và làm gì)
@@ -25,9 +25,9 @@ Cyclic AMP và calcium không mang địa chỉ và không mang kế hoạch. Ch
 :::
 
 ::: misconception mis:signal-stays-on (Một khi một tín hiệu bắt đầu, việc cần làm là giữ cho nó tiếp tục)
-Một tín hiệu không thể dừng lại sẽ vô dụng: tế bào không thể đáp lại lời gọi kế tiếp, hay trở về trạng thái nghỉ. Mỗi công tắc bật đều có một công tắc tắt (@fig:switching-off). Protein G tự hết giờ, một enzyme phá chất truyền tin thứ hai, và các phosphatase kéo các dấu ra. Một tín hiệu hoạt động thì chuyện dừng lại cũng quan trọng ngang chuyện bắt đầu.
+Một tín hiệu không thể dừng lại sẽ vô dụng: tế bào không thể đáp lại lời gọi kế tiếp, hay trở về trạng thái nghỉ. Mỗi công tắc bật đều có một công tắc tắt, như @sec:one-signal-a-big-response cho thấy (@fig:switching-off). Protein G tự hết giờ, một enzyme phá chất truyền tin thứ hai, và các phosphatase kéo các dấu ra. Một tín hiệu hoạt động thì chuyện dừng lại cũng quan trọng ngang chuyện bắt đầu.
 :::
 
 ::: misconception mis:signalling-is-slow (Tín hiệu hoá học thì quá chậm để có ý nghĩa khi gấp)
-Vì hoá học nghe có vẻ chậm hơn điện, nên có vẻ như một hormone không thể hành động khi gấp. Nhưng tim đáp lại trạm tiếp sức adrenaline trong vòng một hoặc hai giây (@ev:heart-rate-timing), và một thụ thể kênh ion đáp lại trong vòng một phần nghìn giây. Tế bào chọn một loại thụ thể để hợp với tốc độ mà công việc cần.
+Vì hoá học nghe có vẻ chậm hơn điện, nên có vẻ như một hormone không thể hành động khi gấp. Nhưng tim đáp lại trạm tiếp sức adrenaline trong vòng một hoặc hai giây (@ev:heart-rate-timing, ở @sec:a-fright-reaches-the-heart), và một thụ thể kênh ion đáp lại trong vòng một phần nghìn giây. Tế bào chọn một loại thụ thể để hợp với tốc độ mà công việc cần.
 :::

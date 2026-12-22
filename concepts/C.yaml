@@ -69,32 +69,32 @@
 - id: signal-transduction
   term:
     en: signal transduction
-  home: C1/12-how-cells-talk
+  home: C1/12-how-cells-talk/01-a-fright-reaches-the-heart
   prerequisites: [cell, receptor]
 - id: signal-molecule
   term:
     en: signal molecule
-  home: C1/12-how-cells-talk
+  home: C1/12-how-cells-talk/01-a-fright-reaches-the-heart
   prerequisites: [cell]
 - id: ligand
   term:
     en: ligand
-  home: C1/12-how-cells-talk
+  home: C1/12-how-cells-talk/01-a-fright-reaches-the-heart
   prerequisites: [signal-molecule]
 - id: receptor
   term:
     en: receptor
-  home: C1/12-how-cells-talk
+  home: C1/12-how-cells-talk/02-the-receptor
   prerequisites: [cell, signal-molecule]
 - id: second-messenger
   term:
     en: second messenger
-  home: C1/12-how-cells-talk
+  home: C1/12-how-cells-talk/03-the-relay
   prerequisites: [signal-transduction]
 - id: signal-amplification
   term:
     en: signal amplification
-  home: C1/12-how-cells-talk
+  home: C1/12-how-cells-talk/04-one-signal-a-big-response
   prerequisites: [signal-transduction]
 
 # C2 Molecular Biology of the Cell

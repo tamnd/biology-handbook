@@ -39,7 +39,7 @@ Follow one lit receptor through a cascade. It switches on 8 G proteins. Each swi
 :::
 
 ::: exercise exr:receptor-area {level=2 kind=computation}
-A heart cell has about \num{18575} beta-receptors on a surface of \qty{732}{\micro m^2} [@muntz1988].
+A heart cell has about \num{beta-receptors-per-cell} beta-receptors on a surface of \qty{732}{\micro m^2} [@muntz1988].
 
 1. How many receptors are there for each square micrometre of skin, on average?
 2. A square micrometre is a square \qty{1}{\micro m} on a side. About how far apart are neighbouring receptors, if they are spread evenly? Give the answer in nanometres.
@@ -47,10 +47,10 @@ A heart cell has about \num{18575} beta-receptors on a surface of \qty{732}{\mic
 :::
 
 ::: exercise exr:faint-signal {level=2 kind=estimation}
-At a given moment, suppose only 50 of a cell's \num{18575} receptors hold an adrenaline molecule, because the hormone is dilute.
+At a given moment, suppose only 50 of a cell's \num{beta-receptors-per-cell} receptors hold an adrenaline molecule, because the hormone is dilute.
 
 1. If one lit receptor leads to about $10^{8}$ molecules changed inside (@ex:amplify), about how many molecules do 50 lit receptors change?
-2. A cell holds very roughly $10^{10}$ small molecules in total. Does the signal from 50 receptors change a small share of the cell, or a large one? What does this tell you about why amplification matters?
+2. A cell holds roughly $10^{10}$ small molecules in total. Does the signal from 50 receptors change a small share of the cell, or a large one? What does this tell you about why amplification matters?
 3. Why is it useful for the cell to have far more receptors than are ever lit at once?
 :::
 

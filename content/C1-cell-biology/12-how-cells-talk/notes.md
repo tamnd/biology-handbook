@@ -29,6 +29,6 @@ The four parts of a signal return in almost every volume of this handbook. The n
 ## The main papers
 
 - Sutherland and Rall found the second messenger, cyclic AMP, by taking liver cells apart [@sutherland1958].
-- Muntz and co-workers counted about \num{18575} beta-receptors on one heart cell with an iron-tagged probe [@muntz1988].
+- Muntz and co-workers counted about \num{beta-receptors-per-cell} beta-receptors on one heart cell with an iron-tagged probe [@muntz1988].
 - Mokrane and Nadeau measured how fast the heart answers the sympathetic signal, a delay under a second and a rise over a few seconds [@mokrane1998].
 - Rasmussen and co-workers solved the structure of the beta-2 receptor caught together with its G protein [@rasmussen2011].

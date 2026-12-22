@@ -101,11 +101,11 @@ Cyclic AMP is made by adenylyl cyclase and removed by the phosphodiesterase. If 
 :::
 
 ::: answer exr:count-cascade
-1. \num{12000000} molecules. 2. About $10^{7}$. 3. The cyclase step (600) multiplied most; the G protein step (8) least.
+1. 12,000,000 molecules. 2. About $10^{7}$. 3. The cyclase step (600) multiplied most; the G protein step (8) least.
 :::
 
 ::: solution exr:count-cascade
-1. Multiply the steps: $8 \times 600 \times 50 \times 50 = \num{12000000}$.
+1. Multiply the steps: $8 \times 600 \times 50 \times 50 = 12{,}000{,}000$.
 2. That is $1.2 \times 10^{7}$, so about $10^{7}$ to the nearest power of ten.
 3. The largest single factor is 600, at adenylyl cyclase. The smallest is 8, at the G protein step. Each enzyme step multiplies because one enzyme works on many molecules.
 :::
@@ -115,8 +115,8 @@ Cyclic AMP is made by adenylyl cyclase and removed by the phosphodiesterase. If 
 :::
 
 ::: solution exr:receptor-area
-1. $\num{18575}/732 = 25.4$ receptors for each square micrometre.
-2. The area for each receptor is $732/\num{18575} = 0.0394$ square micrometres, which is $\num{39400}$ square nanometres. The side of that square is $\sqrt{39400} \approx 198$ nanometres, so neighbours are about 200 nm apart.
+1. $\num{beta-receptors-per-cell}/732 = 25.4$ receptors for each square micrometre.
+2. The area for each receptor is $732/\num{beta-receptors-per-cell} = 0.0394$ square micrometres, which is $39{,}400$ square nanometres. The side of that square is $\sqrt{39400} \approx 198$ nanometres, so neighbours are about 200 nm apart.
 3. A receptor is a few nanometres wide, and the gaps are about 200 nm, so the skin is mostly bare between receptors. There is plenty of room, and the cell could hold many more.
 :::
 

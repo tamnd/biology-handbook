@@ -52,12 +52,12 @@ This is one of the founding results of the subject, and it won a Nobel prize. Ev
 
 ## Calcium, the other great messenger
 
-Cyclic AMP is not the only second messenger. The other that a beginner should know is the calcium ion. A cell holds the calcium in its cytoplasm very low, far below the level outside and in its stores. A signal can open gates, and calcium floods in from outside or from a store within the cell. The sudden rise is the message. Proteins that wait for calcium catch it and act.
+Cyclic AMP is not the only second messenger. The other that a beginner should know is the calcium ion. A cell holds the calcium in its cytoplasm low, far below the level outside and in its stores. A signal can open gates, and calcium floods in from outside or from a store within the cell. The sudden rise is the message. Proteins that wait for calcium catch it and act.
 
 Calcium is the messenger that makes a muscle contract, that fires the release of a nerve signal, and that starts an egg's development when a sperm arrives. Because the cell keeps the resting level so low, even a small flow gives a sharp, clear rise, and the cell can pump the calcium back out or back into its store to end the message. Often the rise is not steady but comes in spikes and waves, as in @fig:calcium-spike, and the rate of the spikes carries meaning, as a later volume on signalling dynamics explains.
 
 ::: figure fig:calcium-spike {fig=c1-12-calcium-spike width=0.75 alt="A graph of calcium level in the cytoplasm against time. A flat low line, then a sharp tall spike, a fall, a pause, another spike, and another, evenly spaced. Below the graph, a cell is drawn at three moments: dark (low calcium), bright at a spike, dark again, showing the whole cell lighting up and fading."}
-Calcium in the cytoplasm, drawn after many such recordings. The resting level is very low, so each opening of a gate gives a sharp spike. The cell then pumps the calcium away and the level falls. In many cells the spikes repeat, and their rate carries the message.
+Calcium in the cytoplasm, drawn after many such recordings. The resting level is so low that each opening of a gate gives a sharp spike. The cell then pumps the calcium away and the level falls. In many cells the spikes repeat, and their rate carries the message.
 :::
 
 Cyclic AMP and calcium answer the second part of the plan from @sec:a-fright-reaches-the-heart. The relay is not one long wire but a small molecule, made or let in at the skin, that spreads the news through the whole cell at once. Because it is made by an enzyme, a little signal can make a lot of messenger. That is how one adrenaline molecule becomes a large response, and it is the subject of the next section.
@@ -67,5 +67,5 @@ Why is cyclic AMP called a *second* messenger and not simply the messenger? Say 
 :::
 
 ::: check chk:low-calcium
-A cell spends energy all the time to keep the calcium in its cytoplasm very low. How does paying this price make calcium a better messenger?
+A cell spends energy all the time to keep the calcium in its cytoplasm low. How does paying this price make calcium a better messenger?
 :::

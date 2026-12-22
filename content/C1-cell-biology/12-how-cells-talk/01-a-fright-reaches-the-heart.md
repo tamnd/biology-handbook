@@ -26,10 +26,10 @@ Every message between cells, from this fright to the smell of coffee, has the sa
 The four parts of every cell signal. The signal molecule stays outside. The receptor spans the skin and turns an event outside into an event inside. The relay carries and shapes that event. The response is the change in what the cell does.
 :::
 
-1. The **signal molecule** arrives at the cell from outside. It is adrenaline here.
-2. The **receptor** catches it. A receptor is a protein that spans the skin of the cell. Its outer part holds the signal molecule, and its inner part changes shape in answer. The news has now crossed the membrane, although the molecule has not.
-3. The **relay** carries the news through the inside of the cell and shapes it. It is a chain of molecules that pass a change from one to the next. @sec:the-relay follows it.
-4. The **response** is the change in what the cell does: a channel opens, an enzyme wakes, a gene turns on. In the heart the response is a faster, stronger beat.
+1. The signal molecule arrives at the cell from outside. It is adrenaline here.
+2. The receptor catches it. A receptor is a protein that spans the skin of the cell. Its outer part holds the signal molecule, and its inner part changes shape in answer. The news has now crossed the membrane, although the molecule has not.
+3. The relay carries the news through the inside of the cell and shapes it. It is a chain of molecules that pass a change from one to the next. @sec:the-relay follows it.
+4. The response is the change in what the cell does: a channel opens, an enzyme wakes, a gene turns on. In the heart the response is a faster, stronger beat.
 
 The whole chain, from the signal molecule outside to the response inside, is **signal transduction**. To transduce is to turn one kind of event into another, as a microphone turns sound into electricity. A cell turns an event in its surroundings into an event in its chemistry.
 
@@ -40,7 +40,7 @@ A signal molecule only binds. What happens next is set by the receptor that catc
 ::: evidence ev:same-hormone-two-answers (Can one molecule give two opposite answers?)
 *Question.* Adrenaline speeds the heart and widens the airways of the lung. Is this one receptor with one answer, or more than one receptor?
 
-*Method.* Biologists compared the receptors for adrenaline in different organs. They found several, and gave them names: beta-1 mostly in the heart, beta-2 mostly in smooth muscle such as the airways, and alpha kinds in blood vessels. Later work read the genes and the structures and confirmed that these are different proteins for the same ligand.
+*Method.* Biologists compared the receptors for adrenaline in different organs. They found several, and gave them names: beta-1 mostly in the heart, beta-2 mostly in smooth muscle such as the airways, and alpha kinds in blood vessels [@lands1967]. Later work read the genes and the structures and confirmed that these are different proteins for the same ligand [@rasmussen2011].
 
 *Observation.* There is no control group here in the sense of @sec:a-fright-reaches-the-heart; the test is whether a drug that blocks one kind leaves the others working. A drug that blocks the beta-1 kind slows the heart but does little to the airways. A drug that opens the beta-2 kind widens the airways and is used against asthma.
 

@@ -27,7 +27,7 @@ A cell does not listen with one receptor but with many, spread over its whole sk
 
 *Control.* They showed that the probe competed with a known beta-blocker for the same site, and that a mirror-image drug, which does not fit the receptor, did not block the binding. This told them that the dots they counted sat on real receptors.
 
-*Result.* The specific binding was 203 dots for each \qty{100}{\micro m} of membrane. From the surface area of an average cell, \qty{732}{\micro m^2}, they calculated about \num{18575} beta-receptor sites on one heart cell [@muntz1988]. A rat red blood cell carried only a few hundred.
+*Result.* The specific binding was 203 dots for each \qty{100}{\micro m} of membrane. From the surface area of an average cell, \qty{732}{\micro m^2}, they calculated about \num{beta-receptors-per-cell} beta-receptor sites on one heart cell [@muntz1988]. A rat red blood cell carried only a few hundred.
 
 *Rules out.* It rules out the picture of a cell with one or a few receptors. There are thousands, spread over the skin.
 

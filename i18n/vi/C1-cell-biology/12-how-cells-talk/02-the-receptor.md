@@ -31,7 +31,7 @@ Một tế bào không lắng nghe bằng một thụ thể mà bằng nhiều t
 
 *Đối chứng.* Họ cho thấy đầu dò cạnh tranh với một chất chặn beta đã biết cho cùng một vị trí, và một thuốc là ảnh gương, vốn không khớp với thụ thể, thì không chặn sự gắn. Điều này nói với họ rằng các chấm họ đếm nằm trên những thụ thể thật.
 
-*Kết quả.* Sự gắn đặc hiệu là 203 chấm cho mỗi \qty{100}{\micro m} màng. Từ diện tích bề mặt của một tế bào trung bình, \qty{732}{\micro m^2}, họ tính ra khoảng \num{18575} vị trí thụ thể beta trên một tế bào tim [@muntz1988]. Một hồng cầu chuột chỉ mang vài trăm.
+*Kết quả.* Sự gắn đặc hiệu là 203 chấm cho mỗi \qty{100}{\micro m} màng. Từ diện tích bề mặt của một tế bào trung bình, \qty{732}{\micro m^2}, họ tính ra khoảng \num{beta-receptors-per-cell} vị trí thụ thể beta trên một tế bào tim [@muntz1988]. Một hồng cầu chuột chỉ mang vài trăm.
 
 *Loại trừ.* Nó loại trừ hình ảnh một tế bào có một hoặc vài thụ thể. Có hàng nghìn thụ thể, trải khắp da.
 

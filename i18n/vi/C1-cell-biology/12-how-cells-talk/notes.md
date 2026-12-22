@@ -33,6 +33,6 @@ Bốn phần của một tín hiệu quay lại ở gần như mọi tập của
 ## Các bài báo chính
 
 - Sutherland và Rall tìm ra chất truyền tin thứ hai, cyclic AMP, bằng cách tháo các tế bào gan ra [@sutherland1958].
-- Muntz và các cộng sự đếm được khoảng \num{18575} thụ thể beta trên một tế bào tim bằng một đầu dò gắn sắt [@muntz1988].
+- Muntz và các cộng sự đếm được khoảng \num{beta-receptors-per-cell} thụ thể beta trên một tế bào tim bằng một đầu dò gắn sắt [@muntz1988].
 - Mokrane và Nadeau đo tim đáp lại tín hiệu giao cảm nhanh thế nào, một độ trễ dưới một giây và một mức tăng trong vài giây [@mokrane1998].
 - Rasmussen và các cộng sự giải được cấu trúc của thụ thể beta-2 bị bắt gặp cùng với protein G của nó [@rasmussen2011].

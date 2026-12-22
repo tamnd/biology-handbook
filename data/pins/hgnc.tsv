@@ -3,6 +3,9 @@
 # date: 2026-12-22
 id	symbol	name	uniprot
 HGNC:132	ACTB	actin beta	P60709
+HGNC:237	ADCY6	adenylate cyclase 6	O43306
+HGNC:285	ADRB1	adrenoceptor beta 1	P08588
+HGNC:286	ADRB2	adrenoceptor beta 2	P07550
 HGNC:399	ALB	albumin	P02768
 HGNC:474	AMY1A	amylase alpha 1A	P0DUB6
 HGNC:633	AQP1	aquaporin 1 (Colton blood group)	P29972
@@ -12,6 +15,7 @@ HGNC:1722	CDK1	cyclin dependent kinase 1	P06493
 HGNC:1884	CFTR	CF transmembrane conductance regulator	P13569
 HGNC:2197	COL1A1	collagen type I alpha 1 chain	P02452
 HGNC:3236	EGFR	epidermal growth factor receptor	P00533
+HGNC:4392	GNAS	GNAS complex locus	O95467 | P63092 | P84996 | Q5JWF2
 HGNC:4766	H3C1	H3 clustered histone 1	P68431
 HGNC:4823	HBA1	hemoglobin subunit alpha 1	P69905
 HGNC:4827	HBB	hemoglobin subunit beta	P68871
@@ -22,6 +26,7 @@ HGNC:7577	MYH7	myosin heavy chain 7	P12883
 HGNC:9175	POLD1	DNA polymerase delta 1, catalytic subunit	P28340
 HGNC:9177	POLE	DNA polymerase epsilon, catalytic subunit	Q07864
 HGNC:9187	POLR2A	RNA polymerase II subunit A	P24928
+HGNC:9380	PRKACA	protein kinase cAMP-activated catalytic subunit alpha	P17612
 HGNC:11005	SLC2A1	solute carrier family 2 member 1	P11166
 HGNC:11998	TP53	tumor protein p53	P04637
 HGNC:18809	TUBA1B	tubulin alpha 1b	P68363

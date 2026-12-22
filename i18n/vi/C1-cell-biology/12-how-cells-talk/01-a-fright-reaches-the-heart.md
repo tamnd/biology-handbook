@@ -30,10 +30,10 @@ Mọi thông điệp giữa các tế bào, từ cơn sợ hãi này tới mùi 
 Bốn phần của mọi tín hiệu tế bào. Phân tử tín hiệu ở lại bên ngoài. Thụ thể bắc ngang qua da và biến một sự kiện bên ngoài thành một sự kiện bên trong. Trạm tiếp sức mang và định hình sự kiện đó. Đáp ứng là sự thay đổi trong việc mà tế bào làm.
 :::
 
-1. **Phân tử tín hiệu** tới tế bào từ bên ngoài. Ở đây nó là adrenaline.
-2. **Thụ thể** bắt lấy nó. Một thụ thể là một protein bắc ngang qua da của tế bào. Phần ngoài của nó giữ phân tử tín hiệu, và phần trong của nó đổi hình dạng để đáp lại. Tin tức bây giờ đã vượt qua màng, dù phân tử thì chưa.
-3. **Trạm tiếp sức** mang tin tức qua bên trong tế bào và định hình nó. Nó là một chuỗi phân tử truyền một thay đổi từ cái này sang cái kế tiếp. @sec:the-relay đi theo nó.
-4. **Đáp ứng** là sự thay đổi trong việc mà tế bào làm: một kênh mở ra, một enzyme thức dậy, một gene bật lên. Ở tim, đáp ứng là một nhịp đập nhanh hơn, mạnh hơn.
+1. Phân tử tín hiệu tới tế bào từ bên ngoài. Ở đây nó là adrenaline.
+2. Thụ thể bắt lấy nó. Một thụ thể là một protein bắc ngang qua da của tế bào. Phần ngoài của nó giữ phân tử tín hiệu, và phần trong của nó đổi hình dạng để đáp lại. Tin tức bây giờ đã vượt qua màng, dù phân tử thì chưa.
+3. Trạm tiếp sức mang tin tức qua bên trong tế bào và định hình nó. Nó là một chuỗi phân tử truyền một thay đổi từ cái này sang cái kế tiếp. @sec:the-relay đi theo nó.
+4. Đáp ứng là sự thay đổi trong việc mà tế bào làm: một kênh mở ra, một enzyme thức dậy, một gene bật lên. Ở tim, đáp ứng là một nhịp đập nhanh hơn, mạnh hơn.
 
 Toàn bộ chuỗi, từ phân tử tín hiệu ở bên ngoài tới đáp ứng ở bên trong, là **truyền tin nội bào**. Truyền tin là biến một loại sự kiện thành một loại khác, như một micro biến âm thanh thành điện. Một tế bào biến một sự kiện trong môi trường quanh nó thành một sự kiện trong hoá học của nó.
 
@@ -44,7 +44,7 @@ Một phân tử tín hiệu chỉ gắn vào. Việc xảy ra tiếp theo do th
 ::: evidence ev:same-hormone-two-answers (Một phân tử có thể cho hai câu trả lời ngược nhau không?)
 *Câu hỏi.* Adrenaline làm tim đập nhanh và làm các đường dẫn khí của phổi mở rộng. Đây là một thụ thể với một câu trả lời, hay nhiều hơn một thụ thể?
 
-*Phương pháp.* Các nhà sinh học so sánh các thụ thể của adrenaline ở những cơ quan khác nhau. Họ tìm thấy nhiều loại, và đặt tên cho chúng: beta-1 chủ yếu ở tim, beta-2 chủ yếu ở cơ trơn như các đường dẫn khí, và các loại alpha ở các mạch máu. Công trình sau này đọc các gene và các cấu trúc và xác nhận rằng đây là những protein khác nhau cho cùng một *ligand*.
+*Phương pháp.* Các nhà sinh học so sánh các thụ thể của adrenaline ở những cơ quan khác nhau. Họ tìm thấy nhiều loại, và đặt tên cho chúng: beta-1 chủ yếu ở tim, beta-2 chủ yếu ở cơ trơn như các đường dẫn khí, và các loại alpha ở các mạch máu [@lands1967]. Công trình sau này đọc các gene và các cấu trúc và xác nhận rằng đây là những protein khác nhau cho cùng một *ligand* [@rasmussen2011].
 
 *Quan sát.* Ở đây không có nhóm đối chứng theo nghĩa của @sec:a-fright-reaches-the-heart; phép thử là liệu một loại thuốc chặn một loại thụ thể có để cho các loại khác vẫn hoạt động hay không. Một thuốc chặn loại beta-1 làm tim chậm lại nhưng ít tác động tới các đường dẫn khí. Một thuốc mở loại beta-2 làm các đường dẫn khí mở rộng và được dùng để chống hen suyễn.
 

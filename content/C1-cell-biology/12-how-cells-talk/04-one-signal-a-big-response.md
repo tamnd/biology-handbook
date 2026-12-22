@@ -2,7 +2,7 @@
 title: One signal, a big response
 ---
 
-Here is the second part of your prediction. One adrenaline molecule binds one receptor for a moment and leaves. How large a response can that one touch cause? The answer is: very large. A single signal molecule can lead to a hundred million molecules changed inside the cell. This growth is **signal amplification**, and it is the reason a faint call in the blood can shake a whole cell.
+Here is the second part of your prediction. One adrenaline molecule binds one receptor for a moment and leaves. How large a response can that one touch cause? The answer is: large. A single signal molecule can lead to a hundred million molecules changed inside the cell. This growth is **signal amplification**, and it is the reason a faint call in the blood can shake a whole cell.
 
 ## Why the relay grows the signal
 
@@ -38,10 +38,10 @@ The G protein is its own timer: it cuts its GTP and switches off, as in @fig:gpc
 
 The same off-switches explain adaptation: a cell that is signalled to for a long time turns down its own receptors and relay, so that it stops shouting a message that no longer changes. The full story of how signals rise, fall and adapt in time belongs to a later volume. For this chapter the point is simple: on and off are both built in, and a working signal needs both.
 
-What happens when an off-switch is jammed? One disease shows it clearly.
+What happens when an off-switch is jammed? One disease shows it.
 
 ::: case case:cholera (A toxin that will not let the signal stop)
-The bacterium that causes cholera lives in the gut and makes a toxin. The toxin enters the gut cells and finds the same G protein that the adrenaline relay uses, the kind that switches on adenylyl cyclase. It locks that G protein in the on state, so it can no longer cut its GTP and switch off. Adenylyl cyclase then makes cyclic AMP without stop, the amplifying cascade of @prin:amplification runs flat out, and the gut cells pour salt and then water into the gut. The result is severe watery diarrhoea, and the danger is the loss of water. The treatment that saves most lives is simple: drink water with the right salts and some sugar, because the sugar-and-salt carriers of the gut, from Chapter 6, still work and pull water back in. This story explains a disease. It is not medical advice.
+The bacterium that causes cholera lives in the gut and makes a toxin. The toxin enters the gut cells and finds the same G protein that the adrenaline relay uses, the kind that switches on adenylyl cyclase. It locks that G protein in the on state, so it can no longer cut its GTP and switch off [@cassel1978]. Adenylyl cyclase then makes cyclic AMP without stop, the amplifying cascade of @prin:amplification runs flat out, and the gut cells pour salt and then water into the gut. The result is severe watery diarrhoea, and the danger is the loss of water. The treatment that saves most lives is simple: drink water with the right salts and some sugar, because the sugar-and-salt carriers of the gut, from Chapter 6, still work and pull water back in. This story explains a disease. It is not medical advice.
 :::
 
 ::: example ex:spare-off (Fast on, fast off)

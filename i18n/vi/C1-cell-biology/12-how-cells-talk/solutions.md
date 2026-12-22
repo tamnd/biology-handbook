@@ -105,11 +105,11 @@ Cyclic AMP được adenylyl cyclase tạo ra và được phosphodiesterase d�
 :::
 
 ::: answer exr:count-cascade
-1. \num{12000000} phân tử. 2. Khoảng $10^{7}$. 3. Bước cyclase (600) nhân lên nhiều nhất; bước protein G (8) ít nhất.
+1. 12.000.000 phân tử. 2. Khoảng $10^{7}$. 3. Bước cyclase (600) nhân lên nhiều nhất; bước protein G (8) ít nhất.
 :::
 
 ::: solution exr:count-cascade
-1. Hãy nhân các bước: $8 \times 600 \times 50 \times 50 = \num{12000000}$.
+1. Hãy nhân các bước: $8 \times 600 \times 50 \times 50 = 12{,}000{,}000$.
 2. Đó là $1.2 \times 10^{7}$, nên khoảng $10^{7}$ tới luỹ thừa của mười gần nhất.
 3. Hệ số đơn lẻ lớn nhất là 600, ở adenylyl cyclase. Nhỏ nhất là 8, ở bước protein G. Mỗi bước enzyme nhân lên vì một enzyme làm việc trên nhiều phân tử.
 :::
@@ -119,8 +119,8 @@ Cyclic AMP được adenylyl cyclase tạo ra và được phosphodiesterase d�
 :::
 
 ::: solution exr:receptor-area
-1. $\num{18575}/732 = 25.4$ thụ thể cho mỗi micromet vuông.
-2. Diện tích cho mỗi thụ thể là $732/\num{18575} = 0.0394$ micromet vuông, tức là $\num{39400}$ nanomet vuông. Cạnh của hình vuông đó là $\sqrt{39400} \approx 198$ nanomet, nên các thụ thể lân cận cách nhau khoảng 200 nm.
+1. $\num{beta-receptors-per-cell}/732 = 25.4$ thụ thể cho mỗi micromet vuông.
+2. Diện tích cho mỗi thụ thể là $732/\num{beta-receptors-per-cell} = 0.0394$ micromet vuông, tức là $39{,}400$ nanomet vuông. Cạnh của hình vuông đó là $\sqrt{39400} \approx 198$ nanomet, nên các thụ thể lân cận cách nhau khoảng 200 nm.
 3. Một thụ thể rộng vài nanomet, và các khoảng trống rộng khoảng 200 nm, nên da chủ yếu là trống giữa các thụ thể. Có nhiều chỗ, và tế bào có thể chứa nhiều thụ thể hơn nữa.
 :::
 
