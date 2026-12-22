@@ -4,6 +4,18 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.1.3 (2026-12-22)
+
+### Added
+
+- Chapter 4 of Volume C1 Cell Biology, "What fills a cell", with its figures. It covers the water, the dry mass, the ions and small molecules, the count of the molecules and the crowded cell.
+- Chapter 6 of Volume C1 Cell Biology, "In and out", with its figures. It covers selective permeability, osmosis, tonicity, channels, carriers and pumps, and the sodium-potassium pump, with a potato lab.
+
+### Changed
+
+- The concept `diffusion` of the School shelf becomes `diffusion-s17` and `active-transport` becomes `active-transport-s17`, so the bare ids stay with Cell Biology, where chapter 6 now defines them.
+- The concept `ion-channel` of the Neuroscience shelf becomes `ion-channel-n4`, so the bare id stays with Cell Biology, where chapter 6 now defines it.
+
 ## v0.1.2 (2026-12-22)
 
 ### Added
