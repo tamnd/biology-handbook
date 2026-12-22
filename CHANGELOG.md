@@ -4,6 +4,11 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- The shared packages of the simulations in `sims/lib`: `ode`, `walk`, `ssa`, `wf` and `grid`, each with a fixed seed where chance is in the model, and a test against a known result.
+- The simulation `sims/C1/crossing`: how long a molecule needs to cross a cell of each size, against t = L²/(2nD), with diffusion coefficients that have a source.
+
 ## v0.1.1 (2026-12-22)
 
 ### Added
