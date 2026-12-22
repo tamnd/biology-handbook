@@ -137,7 +137,7 @@ $160\times10^9 / 3.055\times10^9 \approx 52$. $160\times10^9 / 580070 \approx 2.
 :::
 
 ::: answer exr:name-the-domain
-No, not from the lack of a nucleus alone. Compare its ribosomal RNA with that of known bacteria and archaea. The friend is wrong because two domains lack a nucleus.
+No, not from the lack of a nucleus by itself. Compare its ribosomal RNA with that of known bacteria and archaea. The friend is wrong because two domains lack a nucleus.
 :::
 
 ::: solution exr:name-the-domain

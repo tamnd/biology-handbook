@@ -2,16 +2,18 @@
 title: The three domains
 ---
 
-The drawing of @sec:two-floor-plans put every prokaryote in one box. For a long time biologists did the same: life had two kinds of cell, and that was the deepest split. Then a way was found to measure how far apart two kinds of cell really are, and the box with the prokaryotes broke into two.
+The drawing of @sec:two-floor-plans put every prokaryote in one box. For a long time biologists did the same: life had two kinds of cell, and that was the deepest split. Then a way was found to measure how far apart two kinds of cell are, and the box with the prokaryotes broke into two.
 
 ## How to measure the distance between cells
 
-You cannot tell how two cells are related by looking at them. Two bacteria can look the same and live in quite different ways. What you can compare is their molecules, letter by letter. The molecule that Carl Woese chose was the RNA of the small part of the [ribosome]{.idx}. Every cell has a ribosome, so every cell has this RNA, and it changes so slowly that it still carries a record from the far past.
+You cannot tell how two cells are related by looking at them. Two bacteria can look the same and live in different ways. What you can compare is their molecules, letter by letter. The molecule that Carl Woese chose was the RNA of the small part of the [ribosome]{.idx}. Every cell has a ribosome, so every cell has this RNA, and it changes so slowly that it still carries a record from the far past.
 
 ::: evidence ev:three-groups (Are all prokaryotes one group?)
 *Question.* When we compare cells by the RNA of their ribosomes, do all the cells without a nucleus fall into one group, set apart from the cells with a nucleus?
 
-*Method.* Carl Woese and his co-workers read the sequence of the ribosomal RNA of many kinds of cell and counted the letters by which each pair differed. The count is a measure of distance: few differences means close, many means far. There is no control group, because no one can rerun the history of life. The comparison of many kinds of cell takes its place.
+*Method.* Carl Woese and his co-workers read the sequence of the ribosomal RNA of many kinds of cell and counted the letters by which each pair differed. The count is a measure of distance: few differences means close, many means far.
+
+*Observation.* No control group is possible, because no one can rerun the history of life. The comparison of many kinds of cell takes its place.
 
 *Result.* The cells without a nucleus did not fall into one group. They fell into two, and the two were as far from each other as either was from the cells with a nucleus. One group holds the ordinary bacteria. The other holds cells that often live in hard places, such as hot springs and salt lakes. Woese, Kandler and Wheelis named the three groups Bacteria, Archaea and Eucarya, the three domains [@woese1990].
 
@@ -46,11 +48,11 @@ Domain: Archaea. Size: a flat cell a few micrometres wide. Genome: about 4.01 mi
 *Haloferax volcanii*, an archaeon of salt water. A prokaryote plan, but a domain of its own. Not to scale with the eukaryotes.
 :::
 
-## Where the line really falls
+## Where the line falls
 
 So where is the deepest line in life? Not between the prokaryotes and the eukaryotes. The two prokaryote domains are as far apart as each is from us. The tree of @fig:domains-tree shows something stranger still. When biologists compared many molecules, the eukaryotes did not branch off beside the archaea. They branched off from *within* them, close to a group of archaea called the Asgard archaea [@eme2017]. By this reading, the cell that became the first eukaryote was an archaeon, or close to one.
 
-That cell did not become a eukaryote alone. At some point it took in a bacterium that became the [mitochondrion]{.idx}, by the [[endosymbiosis>]] of Volume S17. Lynn Sagan set this idea out in modern form in 1967, for both the mitochondrion and, in plants, the chloroplast [@sagan1967]. The nucleus and the other rooms came too, by steps that are still being worked out. The first eukaryote was, in a sense, a partnership: an archaeal host and a bacterial guest.
+That cell did not become a eukaryote by itself. At some point it took in a bacterium that became the [mitochondrion]{.idx}, by the [[endosymbiosis>]] of Volume S17. Lynn Sagan set this idea out in modern form in 1967, for both the mitochondrion and, in plants, the chloroplast [@sagan1967]. The nucleus and the other rooms came too, by steps that are still being worked out. The first eukaryote was, in a sense, a partnership: an archaeal host and a bacterial guest.
 
 How sure is this? The three domains are firm: the evidence for them has only grown since 1990. That the eukaryotes rise from within the archaea is the reading that most of the recent evidence supports, but the host cell left no fossil, and which archaea are the closest living relatives is still argued. Cultures of more living Asgard archaea may settle it. This is how a science looks while it is still moving: a firm frame, and an open question inside it.
 

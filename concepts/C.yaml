@@ -69,24 +69,24 @@
 - id: prokaryote
   term:
     en: prokaryote
-  home: C1/03-two-plans-of-cells
+  home: C1/03-two-plans-of-cells/02-two-floor-plans
   prerequisites: [cell]
   first_met: S17
 - id: eukaryote
   term:
     en: eukaryote
-  home: C1/03-two-plans-of-cells
+  home: C1/03-two-plans-of-cells/02-two-floor-plans
   prerequisites: [prokaryote]
   first_met: S17
 - id: ribosome
   term:
     en: ribosome
-  home: C1/03-two-plans-of-cells
+  home: C1/03-two-plans-of-cells/01-what-every-cell-has
   prerequisites: [cell]
 - id: three-domains
   term:
     en: three domains of life
-  home: C1/03-two-plans-of-cells
+  home: C1/03-two-plans-of-cells/03-the-three-domains
   prerequisites: [prokaryote, eukaryote]
 
 # C2 Molecular Biology of the Cell

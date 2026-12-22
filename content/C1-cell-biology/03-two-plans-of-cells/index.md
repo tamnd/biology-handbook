@@ -21,7 +21,7 @@ After this chapter you can:
 - draw a bacterium, an animal cell and a plant cell at one scale, and label the parts of each;
 - place a living thing in one of the three domains of life, and say what the evidence rests on;
 - read the size of a genome, and compare genome sizes and cell sizes across the domains;
-- say where the line between the two plans really falls, and name one question that is still open.
+- say where the line between the two plans falls, and name one question that is still open.
 
 ## Are you ready?
 

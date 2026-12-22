@@ -2,13 +2,13 @@
 title: See it and sort it
 ---
 
-There are two pieces of work here. In the first you look for a nucleus in cells that you can get at home, and you meet the size gap between the two plans with your own eyes. In the second you build the genome ruler of @sec:sizes-and-genomes from the data set, and you test one claim of the chapter. Nobody has done the first with our kit yet, so the photograph shown comes from an open library, and its caption says so.
+There are two pieces of work here. In the first you look for a nucleus in cells that you can get at home, and you meet the size gap between the two plans with your own eyes. In the second you build the genome ruler of @sec:sizes-and-genomes from the data set, and you test one claim of the chapter. Nobody has done the first with our kit yet, so the figure shown is our own drawing of how the cells look under a light microscope, and its caption says so.
 
 ## Find the nucleus
 
 A eukaryote has a nucleus, and a stain can make it show. A prokaryote has none, and in any case a bacterium is too small to see with a home lens. So one slide can show you a plan, and a second can show you the size gap.
 
-::: lab lab:find-the-nucleus (A nucleus in your cheek and in yeast) {kind=home kit=extras number=1 hazard=1 minutes=60 days=0 replicates=3 people=self organisms="homo-sapiens, saccharomyces-cerevisiae" control="a slide with no stain, to see that the nucleus shows only with the stain"}
+::: lab lab:find-the-nucleus (A nucleus in your cheek and in yeast) {kind=home kit=extras number=1 hazard=1 minutes=60 days=1 replicates=3 people=self organisms="homo-sapiens, saccharomyces-cerevisiae" control="a slide with no stain, to see that the nucleus shows only with the stain"}
 *Question.* Can you find the nucleus in a cheek cell and in a yeast cell? How wide is each, and how do they compare with the size of a bacterium?
 
 *Your prediction.* Write down whether you expect to see a nucleus in each, and a width in micrometres for each cell.
@@ -38,8 +38,8 @@ An adult helps with the hot water for the yeast. Use cells from your own cheek o
 *Next.* Keep the yeast slide warm and watch one budding cell for an hour. You are watching a eukaryote divide.
 :::
 
-::: figure fig:yeast-photo {fig=c1-03-yeast-photo width=0.7 alt="Baker's yeast under a light microscope: round and oval cells, several with a smaller bud attached, and a darker spot in many of them where the stain has gathered."}
-Baker's yeast, *Saccharomyces cerevisiae*, stained. Find a cell with a bud: it is dividing. The darker spot is where the stain gathers. The photograph comes from an open library and not from our kit.
+::: figure fig:yeast-photo {fig=c1-03-yeast-photo width=0.7 alt="A drawing of baker's yeast as it looks under a light microscope: round and oval cells, several with a smaller bud attached, and a darker spot in many of them where a stain has gathered."}
+Baker's yeast, *Saccharomyces cerevisiae*, drawn as it looks under a light microscope after staining. Find a cell with a bud: it is dividing. The darker spot is where the stain gathers. This is our own drawing, not a photograph from our kit.
 :::
 
 A normal cheek cell is about 60 to \qty{80}{\micro m} wide: in 25 healthy people who do not smoke the mean was \qty{71}{\micro m} [@choudhary2024]. A yeast cell is about \qty{5}{\micro m} wide. So your cheek cell is about as wide as fourteen yeast cells, and a yeast cell is about as wide as two or three bacteria. Lay those out in your mind: the step from a bacterium to a cheek cell is the step across this chapter.
@@ -58,7 +58,7 @@ The data set `cell-plans` holds the eight living things of @sec:sizes-and-genome
 1. Draw a ruler with powers of ten from one hundred thousand to one trillion base pairs. Put each of the eight on it by its `genome_bp`. Mark the prokaryotes with one sign and the eukaryotes with another.
 2. Find the smallest genome and the largest, and divide the one into the other. Over how many powers of ten does life spread here?
 3. For the rows that give a gene count, divide the genome size by the gene count. How many base pairs are there for each gene in *E. coli*, and how many in a human? Why are the two so different?
-4. Now test the claim of @prin:genome-not-complexity. Sort the eight by genome size. Does the order match any fair measure of how complex the living thing is? Name the row that breaks the match most clearly.
+4. Now test the claim of @prin:genome-not-complexity. Sort the eight by genome size. Does the order match any fair measure of how complex the living thing is? Name the row that breaks the match by the widest margin.
 
 *What could be wrong.* The eight are not a fair sample of life: they were chosen because their genomes were read early or are famous. A gene count depends on how the counting was done, so two annotations of one genome differ. The fork fern's size was found from the amount of DNA in a nucleus, not by reading every letter.
 

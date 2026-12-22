@@ -58,7 +58,7 @@ The fork fern *Tmesipteris oblanceolata* has about 160 billion base pairs. The h
 ::: exercise exr:name-the-domain {level=2 kind=context}
 You find a new microbe in a hot spring. It is a single cell, a few micrometres wide, with no nucleus.
 
-1. From this alone, can you say which of the three domains it belongs to? Why or why not?
+1. From this fact by itself, can you say which of the three domains it belongs to? Why or why not?
 2. Which one measurement would settle whether it is a bacterium or an archaeon? Name the molecule and say what you would compare.
 3. A friend says: "No nucleus, so it is a bacterium." Using @ev:three-groups, say what is wrong with this.
 :::
