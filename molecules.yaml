@@ -230,6 +230,15 @@
   molar_mass: 146.19
   pubchem: 5962
   hint: an amino acid with a positive charge in the cell; people must eat it
+- id: mannose-6-phosphate
+  kind: small molecule
+  name:
+    en: D-mannose 6-phosphate
+    vi: mannose 6-phosphate
+  formula: C6H13O9P
+  molar_mass: 260.14
+  pubchem: 65127
+  hint: the sugar tag that marks a soluble protein for the lysosome
 - id: nadh
   kind: small molecule
   name:
@@ -463,6 +472,16 @@
   length: 1024
   uniprot: P00722
   hint: the enzyme of bacteria that cuts lactose
+- id: c-peptide
+  kind: protein
+  name:
+    en: insulin C-peptide
+    vi: C-peptide insulin
+  gene: INS
+  organism: homo-sapiens
+  uniprot: P01308
+  hgnc: HGNC:6081
+  hint: the middle part cut from proinsulin and released with insulin
 - id: cdk1
   kind: protein
   name:
@@ -716,6 +735,16 @@
   hgnc: HGNC:11998
   hint: a protein that stops the cell cycle or starts cell death when DNA is damaged
   note: In mice the gene is Trp53 and the protein is p53.
+- id: proinsulin
+  kind: protein
+  name:
+    en: proinsulin
+    vi: proinsulin
+  gene: INS
+  organism: homo-sapiens
+  uniprot: P01308
+  hgnc: HGNC:6081
+  hint: the single chain that folds and is then cut into insulin and C-peptide
 - id: rna-polymerase-ii
   kind: protein
   name:
