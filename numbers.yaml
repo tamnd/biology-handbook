@@ -160,7 +160,6 @@
   low: 20
   high: 30
   unit: nm
-  organism: none
   condition: a ribosome, the machine that builds proteins
   method: review of structures, order of magnitude
   year: 2015
