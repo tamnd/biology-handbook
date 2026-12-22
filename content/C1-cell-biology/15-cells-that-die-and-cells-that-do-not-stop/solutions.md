@@ -4,7 +4,7 @@ title: Solutions
 
 ## Are you ready?
 
-::: answer chk:ready
+::: answer chk:c1-15-ready
 1. In one turn of the cell cycle a cell copies its DNA and then divides into two. The checkpoints are points where the cell checks its state, for example that the DNA is fully copied and undamaged, and stops the cycle if something is wrong.
 2. Cells are held together by junctions between their membranes and by sticking to the matrix, a mesh of fibres and other material that the cells make and lie in.
 3. The two steps are transcription, which copies the gene into a messenger, and translation, which reads the messenger into a protein. Translation makes the protein.
@@ -75,7 +75,7 @@ The two controls are the checkpoints with the death switch, and the limit on the
 
 ## Recall
 
-::: answer chk:recall
+::: answer chk:c1-15-recall
 1. To shape the body and to guard it: shaping, as in the free fingers of your hand, where the tissue between them died; and guarding, by clearing cells that are old, worn, infected or carrying broken DNA.
 2. For example: in injury death the cell swells and bursts and spills, raising an alarm; in ordered death the cell shrinks, packs itself into sealed parcels, and is cleared quietly. Also, ordered death is active and costs the cell fuel.
 3. About 330 billion cells each day. Most of it, about 86 percent, is blood cells, and red blood cells by themselves are about two thirds.

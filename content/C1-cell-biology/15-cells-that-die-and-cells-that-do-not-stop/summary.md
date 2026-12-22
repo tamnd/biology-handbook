@@ -31,7 +31,7 @@ The chapter in one picture. Health is the level beam. Cancer is the beam tipped 
 
 Close the book and answer on paper. The last three questions go back to earlier chapters.
 
-::: check chk:recall
+::: check chk:c1-15-recall
 1. Why does a healthy body kill its own cells? Give two reasons and an example you can point to on your hand.
 2. Name two ways that ordered death differs from death by injury.
 3. About how many cells does a reference adult lose each day, and what kind of cell is most of that?

@@ -26,7 +26,7 @@ After this chapter you can:
 
 Answer these four questions first. If an answer does not come, read the place named after the question again. The answers are at the start of the solutions.
 
-::: check chk:ready
+::: check chk:c1-15-ready
 1. What happens in one turn of the cell cycle, and what are the checkpoints that can stop it? (Chapter 13 of this volume.)
 2. What holds the cells of a tissue together, and what is the matrix around them? (Chapter 11 of this volume.)
 3. A gene is read into a protein. Name the two steps, and say which one makes the protein. (Chapter 7 of this volume, and Volume S17.)
@@ -35,9 +35,9 @@ Answer these four questions first. If an answer does not come, read the place na
 
 ## The map of the chapter
 
-The way through the chapter is in @fig:chapter-map. The first half is about cells that die when they should. The second half is about cells that do not.
+The way through the chapter is in @fig:c1-15-chapter-map. The first half is about cells that die when they should. The second half is about cells that do not.
 
-::: figure fig:chapter-map {fig=c1-15-chapter-map width=0.9 alt="A path with four stops. Death on purpose leads to the body keeps the count, which leads to how a cell takes itself apart. An arrow then crosses to cells that do not stop. A box for across the scales hangs below the path. Each stop has a small icon."}
+::: figure fig:c1-15-chapter-map {fig=c1-15-chapter-map width=0.9 alt="A path with four stops. Death on purpose leads to the body keeps the count, which leads to how a cell takes itself apart. An arrow then crosses to cells that do not stop. A box for across the scales hangs below the path. Each stop has a small icon."}
 The chapter turns at the middle. The first three stops are about ordered death, and the last is about its failure: cells that ignore the signal to stop.
 :::
 
