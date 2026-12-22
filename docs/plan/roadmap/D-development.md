@@ -392,7 +392,7 @@ state: 2026-12
 
 **Lean.** Haldane's map function is the chance that a Poisson count is odd (Th30), and intervals add by r = r1 + r2 - 2r1r2 (Th31). The coarsening of drops has a conserved total (Th61), but its final spacing has little support.
 
-**Links.** Needs D4 and G9. Uses math3:P1 and math3:P4. C10 has spindle and kinetochore, G17 selfish DNA, E20 hybrids, G11 and F11 the debate on heritable editing. This volume is not medical advice; a genetic counsellor can discuss a real case.
+**Links.** Needs D4 and G9. Uses math3:P1 and math3:P4. C10 has spindle and kinetochore, G17 selfish DNA, E20 hybrids, G11, G21 and F11 the debate on heritable editing. This volume is not medical advice; a genetic counsellor can discuss a real case.
 
 ### D11 Cell Fate and Lineage
 
