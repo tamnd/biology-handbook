@@ -1,0 +1,19 @@
+---
+title: Mutation across scales
+---
+
+One idea runs through the whole chapter: a mutation is a change in the DNA. Everything else, the new allele, the rate, the father's extra years, the screen, follows from where and how often that change happens. The same event can be read at every scale, from the single letter of DNA up to the store of variation in a whole population. What changes from scale to scale is the question you ask. @fig:g1-11-across-scales sets the scales out together.
+
+::: figure fig:g1-11-across-scales {fig=g1-11-across-scales width=1 alt="A ladder of four levels, drawn from bottom to top. The lowest level, the molecule, shows a short DNA ladder with one rung a different colour, labelled one letter changes. The next level, the gene, shows a bar for a gene with a mark on it and two arrows, a long one labelled forward and a short one labelled reverse, pointing to a new allele. The next level, the organism, shows a plant that differs from its neighbours, labelled a new phenotype. The top level, the population, shows a row of organisms with a few marked, labelled the store of variation. A brace on the right says the same change, read at four scales."}
+A mutation read at four scales. At the molecule a DNA letter changes. At the gene the change makes a new allele, forward more easily than reverse. At the organism it may show as a new phenotype. In the population the new alleles build the store of variation that selection later works on. The event is one thing throughout; only the question changes.
+:::
+
+At the smallest scale is the molecule. A point mutation is a single changed letter in the DNA, as @sec:where-new-alleles-come-from set out. This is where the chemistry lives: a mutagen like Muller's X-rays, or a copying error during cell division, alters one base. Everything larger starts here, with one letter that now reads differently.
+
+One step up is the gene and its alleles. A change in the DNA of a gene makes a new allele of that gene. Forward mutation, which breaks a working gene, happens more readily than reverse mutation, which must mend the exact letter, and this is why forward rates are the larger (@sec:measuring-the-rate). At this scale the mutation rate is defined: the chance per gene per generation that a new allele appears. The gene is where mutation feeds the variation that the rest of genetics counts and tracks.
+
+One step up again is the organism, where you read the phenotype. Most new mutations show nothing, because they land where the letter does not matter. A few change a trait: the short legs of the Ancon ram, the odd crawl of a worm mutant, a dominant condition in a child. This is the scale of the genetic screen, which keeps the rare organisms whose phenotype has changed. It is also the scale at which the father's age shows itself, as a count of new changes carried by one child.
+
+At the largest scale is the population: many organisms, and the new alleles spread across them all. Mutation is the only source of wholly new alleles, so at this scale it is the ultimate supply of the variation that heredity shuffles and that selection sorts. The fluctuation test already showed, at this scale, that the supply arrives without regard to need (@sec:mutation-does-not-aim). Volume E1 takes up what selection then does with that supply, and Volume E2 counts how the alleles' shares change. Mutation makes the variants; the evolution volumes follow their fate.
+
+So a mutation, like the cell of Volume C1 and the allele of Chapter 5, is best understood by choosing the right scale for the question. To see what a mutation is, go down to the letter of DNA. To see a new allele and its rate, work at the gene. To find a mutant, look at the organism. To see why mutation matters for life as a whole, step up to the population and hand the story to the evolution volumes. The change is the same event at every level, and the craft is to move between them.
