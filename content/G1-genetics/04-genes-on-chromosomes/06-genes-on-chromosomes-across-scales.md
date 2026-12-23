@@ -1,0 +1,19 @@
+---
+title: Across scales
+---
+
+One idea runs through the whole chapter: a gene rides on a chromosome. That single idea shows itself at every scale, from a place on one chromosome up to the ratio of the sexes in a whole population. What changes from scale to scale is the method you use to read it. @fig:g1-04-across-scales sets the scales out together.
+
+::: figure fig:g1-04-across-scales {fig=g1-04-across-scales width=1 alt="A ladder of four levels, drawn from bottom to top. The lowest level, the molecule and cell, shows one chromosome drawn as a rod with a small marked dot on it, labelled a gene sits at a place on a chromosome. The next level, the organism, shows one long pair of chromosomes and one odd pair, a long and a short, labelled the sex chromosomes among the set. The next level, the cross, shows a red-eyed female crossed with a white-eyed male and an arrow to offspring, labelled read by counting a cross. The top level, the population, shows a row of female and male glyphs in roughly equal numbers, labelled the sex ratio near one to one. A note on the right says the same idea is read at every level."}
+The scales of the chromosome theory. A gene is a place on a chromosome; an organism carries a full set of chromosomes with its odd pair; a cross shows a gene travelling with a chromosome; a population shows the near-equal sexes that the odd pair produces. The idea is one; the way you read it changes with the scale.
+:::
+
+At the smallest scale is the single gene on its chromosome. In this chapter the gene is still known mainly by what it does, as the white-eye gene is known by the flies it makes white. But it now has a place: a spot on the X chromosome, a body you can see and count. Volume C1 showed you that chromosome inside the nucleus, and later chapters will fix the gene to a point along its length and write it in DNA. The chapter has not opened the gene up. It has shown where the gene sits.
+
+One step up is the single organism and its set of chromosomes. Here the odd pair stands out, the [[sex-chromosome|sex chromosomes]] that differ between the sexes among the matched [[autosome|autosomes]]. The make-up of that one pair, two X chromosomes or an X and a Y, settles the sex of the whole body and decides how many copies of each X-linked gene it carries. To read an organism at this scale is to lay out its chromosomes and find the odd pair, as Stevens and Wilson did by eye.
+
+One step up again is the cross: two organisms bred together and their offspring counted by sex. This is the scale at which a gene is tied to a chromosome, because an X-linked gene gives counts that an autosomal gene cannot, as Morgan's white-eyed fly did. The lopsided three-to-one, the criss-cross of the reciprocal cross, the rare exceptional fly: all are read at the scale of the cross. A cross is the instrument that resolves a gene onto a chromosome.
+
+At the largest scale is the population: many bodies, many crosses, over many generations. Here you no longer follow one gene but a whole feature of the group, and the plainest is the ratio of the sexes. Because the father makes X-bearing and Y-bearing sperm in equal numbers, the two sexes are born in near-equal numbers, generation after generation. The one-to-one sex ratio of a large population is the chromosome theory read at the scale of the crowd, the same odd pair counted a population-full at a time.
+
+So the chromosome theory, like the cell in Volume C1, is best understood by choosing the right scale for the question. To see a gene tied to a chromosome, count a cross. To see the odd pair itself, lay out one organism's chromosomes. To see the theory at work on a whole group, count the sexes in a population. No one scale shows everything, and the skill is to move between them, holding on to the one idea that ties them together: the gene is on the chromosome.

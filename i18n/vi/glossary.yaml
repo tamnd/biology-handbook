@@ -1358,6 +1358,29 @@ entries:
     vi: di truyền liên kết giới tính
     home: S18
     source: university textbooks
+  - en: chromosome theory of heredity
+    vi: thuyết di truyền nhiễm sắc thể
+    home: G1
+    source: university textbooks
+  - en: sex linkage
+    vi: di truyền liên kết giới tính
+    home: G1
+    source: university textbooks
+    note: the state of a gene that sits on a sex chromosome; di truyền liên kết giới tính is the inheritance pattern
+  - en: X-linked
+    vi: liên kết X
+    home: G1
+    source: university textbooks
+  - en: hemizygous
+    vi: bán hợp tử
+    home: G1
+    source: university textbooks
+    note: a male has one X, so he carries one copy of an X gene and is neither đồng hợp nor dị hợp for it
+  - en: nondisjunction
+    vi: không phân li
+    home: G1
+    source: GDPT 2018
+    note: sự không phân li is the event; the school books use không phân li of chromosomes in meiosis
   - en: cytoplasmic inheritance
     vi: di truyền ngoài nhân
     home: S18
