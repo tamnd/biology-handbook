@@ -808,6 +808,19 @@ entries:
     vi: cân bằng hoá học
     home: F2
     source: university textbooks
+  - en: equilibrium constant
+    vi: hằng số cân bằng
+    home: F2
+    source: GDPT 2018
+  - en: reaction quotient
+    vi: thương số phản ứng
+    home: F2
+    source: university textbooks
+  - en: Le Chatelier's principle
+    vi: nguyên lí Le Chatelier
+    home: F2
+    source: GDPT 2018
+    note: Older books write nguyên lí chuyển dịch cân bằng.
   - en: enthalpy
     vi: enthalpy
     home: F2
@@ -827,6 +840,54 @@ entries:
     source: GDPT 2018
   - en: specific heat capacity
     vi: nhiệt dung riêng
+    home: F2
+    source: GDPT 2018
+  - en: spontaneous change
+    vi: sự tự diễn biến
+    home: F2
+    source: GDPT 2018
+    note: The 2018 school chemistry programme speaks of a reaction that tự diễn biến, runs by itself.
+  - en: entropy
+    vi: entropy
+    home: F2
+    source: university textbooks
+    note: Older books write entropi.
+  - en: second law of thermodynamics
+    vi: định luật hai của nhiệt động lực học
+    home: F2
+    source: university textbooks
+    note: Also nguyên lí thứ hai của nhiệt động lực học.
+  - en: energy coupling
+    vi: sự ghép cặp năng lượng
+    home: F2
+    source: university textbooks
+  - en: reaction rate
+    vi: tốc độ phản ứng
+    home: F2
+    source: GDPT 2018
+  - en: rate constant
+    vi: hằng số tốc độ
+    home: F2
+    source: GDPT 2018
+  - en: order of a reaction
+    vi: bậc phản ứng
+    home: F2
+    source: GDPT 2018
+  - en: half-life
+    vi: thời gian bán huỷ
+    home: F2
+    source: university textbooks
+    note: For radioactive decay the school books write chu kì bán rã.
+  - en: collision theory
+    vi: thuyết va chạm
+    home: F2
+    source: university textbooks
+  - en: activation energy
+    vi: năng lượng hoạt hoá
+    home: F2
+    source: GDPT 2018
+  - en: catalyst
+    vi: chất xúc tác
     home: F2
     source: GDPT 2018
   - en: functional group

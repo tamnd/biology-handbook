@@ -196,22 +196,71 @@
     vi: định luật Hess
   home: F2/10-heat/05-the-sum-of-steps
   prerequisites: [enthalpy-change]
+- id: spontaneity
+  term:
+    en: spontaneous change
+    vi: sự tự diễn biến
+  forms:
+    en: [spontaneous, spontaneity, spontaneous process]
+    vi: [tự diễn biến]
+  home: F2/11-direction/01-things-that-go-by-themselves
+  prerequisites: []
+- id: entropy
+  term:
+    en: entropy
+    vi: entropy
+  home: F2/11-direction/02-counting-arrangements
+  prerequisites: []
+- id: second-law
+  term:
+    en: second law of thermodynamics
+    vi: định luật hai của nhiệt động lực học
+  forms:
+    en: [second law]
+  home: F2/11-direction/03-the-second-law
+  prerequisites: [entropy]
 - id: gibbs-free-energy
   term:
     en: Gibbs free energy
     vi: năng lượng tự do Gibbs
   forms:
     en: [Gibbs energy]
-  home: F2/11-direction
-  prerequisites: [mole]
+  home: F2/11-direction/04-free-energy
+  prerequisites: [enthalpy, entropy, second-law]
+- id: energy-coupling
+  term:
+    en: energy coupling
+    vi: sự ghép cặp năng lượng
+  forms:
+    en: [coupled reaction, reaction coupling]
+  home: F2/11-direction/05-paying-for-the-unfavourable-step
+  prerequisites: [gibbs-free-energy]
 - id: chemical-equilibrium
   term:
     en: chemical equilibrium
     vi: cân bằng hoá học
   forms:
     en: [chemical equilibria]
-  home: F2/13-equilibrium
+  home: F2/13-equilibrium/01-nothing-seems-to-change
   prerequisites: [gibbs-free-energy]
+- id: equilibrium-constant
+  term:
+    en: equilibrium constant
+    vi: hằng số cân bằng
+  home: F2/13-equilibrium/02-the-equilibrium-constant
+  prerequisites: [chemical-equilibrium, chemical-equation]
+- id: reaction-quotient
+  term:
+    en: reaction quotient
+    vi: thương số phản ứng
+  home: F2/13-equilibrium/03-the-reaction-quotient
+  prerequisites: [equilibrium-constant]
+- id: le-chateliers-principle
+  term:
+    en: Le Chatelier's principle
+    vi: nguyên lí Le Chatelier
+  home: F2/13-equilibrium/04-the-reply-to-a-change
+  prerequisites: [chemical-equilibrium]
 - id: acid
   term:
     en: acid
@@ -303,6 +352,52 @@
     en: [periodic trends]
   home: F2/02-electrons-and-the-table/05-across-the-table
   prerequisites: [periodic-table, valence-electron]
+- id: reaction-rate
+  term:
+    en: reaction rate
+    vi: tốc độ phản ứng
+  forms:
+    en: [rate of reaction, reaction rates, rate of a reaction]
+  home: F2/12-rates/01-how-fast-a-reaction-goes
+  prerequisites: [concentration, mole]
+- id: rate-constant
+  term:
+    en: rate constant
+    vi: hằng số tốc độ
+  home: F2/12-rates/02-the-rate-law
+  prerequisites: [reaction-rate]
+- id: reaction-order
+  term:
+    en: order of a reaction
+    vi: bậc phản ứng
+  forms:
+    en: [reaction order, order of reaction, orders]
+  home: F2/12-rates/02-the-rate-law
+  prerequisites: [reaction-rate]
+- id: half-life
+  term:
+    en: half-life
+    vi: thời gian bán huỷ
+  home: F2/12-rates/03-the-half-life
+  prerequisites: [rate-constant]
+- id: collision-theory
+  term:
+    en: collision theory
+    vi: thuyết va chạm
+  home: F2/12-rates/04-the-energy-barrier
+  prerequisites: [reaction-rate, bond-energy]
+- id: activation-energy
+  term:
+    en: activation energy
+    vi: năng lượng hoạt hoá
+  home: F2/12-rates/04-the-energy-barrier
+  prerequisites: [collision-theory, enthalpy]
+- id: catalyst
+  term:
+    en: catalyst
+    vi: chất xúc tác
+  home: F2/12-rates/05-what-a-catalyst-does
+  prerequisites: [activation-energy]
 
 # F3 Organic Chemistry for Biology
 - id: functional-group

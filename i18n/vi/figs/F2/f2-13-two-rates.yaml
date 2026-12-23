@@ -1,0 +1,9 @@
+# F2, Chương 13, fig:two-rates. Tốc độ thuận và tốc độ nghịch gặp nhau ở cân bằng.
+# Nhãn trục tung để trống: hai đường cong đã được ghi là tốc độ thuận/nghịch, và
+# nhãn "tốc độ" đầy đủ sẽ làm hình rộng quá khổ in ở width=0.8 (F007). Không đổi width (I001).
+'$\text{time}$': '$\text{thời gian}$'
+'$\text{rate}$': '$\text{ }$'
+'$\text{forward rate}$': '$\text{tốc độ thuận}$'
+'$\text{reverse rate}$': '$\text{tốc độ nghịch}$'
+"equilibrium reached": "đạt cân bằng"
+"both rates equal, and constant": "hai tốc độ bằng nhau, không đổi"

@@ -4,6 +4,17 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.7.3 (2026-12-23)
+
+### Added
+
+- Chapters 11 to 13 of Volume F2 Chemistry for Biology, in English and Vietnamese, with their figures. Chapter 11, "Direction", shows why a reaction goes one way: entropy as a count of arrangements, the second law, Gibbs free energy, and the energy coupling that lets a cell pay for an unfavourable step with ATP. Chapter 12, "Rates", builds the reaction rate, the rate law and reaction order, the half-life, the activation energy and the energy barrier from collision theory, and the catalyst, with the enzyme as the biological catalyst. Chapter 13, "Equilibrium", builds dynamic chemical equilibrium, the equilibrium constant, the reaction quotient, and Le Chatelier's principle, and reads oxygen binding and the carbon dioxide and bicarbonate balance of blood.
+
+### Changed
+
+- The concept gibbs-free-energy now has its home in Volume F2 Chemistry for Biology, in Chapter 11, section "Free energy". It was a promise record homed at the chapter folder before.
+- The concept chemical-equilibrium now has its home in Volume F2 Chemistry for Biology, in Chapter 13, section "Nothing seems to change". It was a promise record homed at the chapter folder before.
+
 ## v0.7.2 (2026-12-23)
 
 ### Added
