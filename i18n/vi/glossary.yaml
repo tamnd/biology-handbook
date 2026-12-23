@@ -829,6 +829,35 @@ entries:
     vi: nhiệt dung riêng
     home: F2
     source: GDPT 2018
+  - en: reaction rate
+    vi: tốc độ phản ứng
+    home: F2
+    source: GDPT 2018
+  - en: rate constant
+    vi: hằng số tốc độ
+    home: F2
+    source: GDPT 2018
+  - en: order of a reaction
+    vi: bậc phản ứng
+    home: F2
+    source: GDPT 2018
+  - en: half-life
+    vi: thời gian bán huỷ
+    home: F2
+    source: university textbooks
+    note: For radioactive decay the school books write chu kì bán rã.
+  - en: collision theory
+    vi: thuyết va chạm
+    home: F2
+    source: university textbooks
+  - en: activation energy
+    vi: năng lượng hoạt hoá
+    home: F2
+    source: GDPT 2018
+  - en: catalyst
+    vi: chất xúc tác
+    home: F2
+    source: GDPT 2018
   - en: functional group
     vi: nhóm chức
     home: F3
