@@ -292,8 +292,64 @@
   term:
     en: redox reaction
     vi: phản ứng oxi hoá - khử
-  home: F2/16-redox-and-metals
-  prerequisites: [chemical-equilibrium]
+  forms:
+    en: [redox reactions, oxidation-reduction reaction, redox]
+  home: F2/16-redox-and-metals/01-two-half-stories
+  prerequisites: [ion, electronegativity]
+- id: oxidation-number
+  term:
+    en: oxidation number
+    vi: số oxi hoá
+  forms:
+    en: [oxidation numbers, oxidation state, oxidation states]
+  home: F2/16-redox-and-metals/02-counting-the-electrons
+  prerequisites: [redox-reaction, electronegativity]
+- id: oxidising-agent
+  term:
+    en: oxidising agent
+    vi: chất oxi hoá
+  forms:
+    en: [oxidising agents, oxidant, oxidants, oxidiser]
+  home: F2/16-redox-and-metals/03-who-gives-and-who-takes
+  prerequisites: [redox-reaction]
+- id: reducing-agent
+  term:
+    en: reducing agent
+    vi: chất khử
+  forms:
+    en: [reducing agents, reductant, reductants, reducer]
+  home: F2/16-redox-and-metals/03-who-gives-and-who-takes
+  prerequisites: [redox-reaction]
+- id: half-reaction
+  term:
+    en: half-reaction
+    vi: nửa phản ứng
+  forms:
+    en: [half-reactions, half reaction]
+  home: F2/16-redox-and-metals/04-splitting-the-reaction
+  prerequisites: [redox-reaction, oxidation-number]
+- id: electrochemical-series
+  term:
+    en: electrochemical series
+    vi: dãy điện hoá
+  home: F2/16-redox-and-metals/05-the-pull-on-electrons
+  prerequisites: [half-reaction]
+- id: cell-potential
+  term:
+    en: cell potential
+    vi: sức điện động
+  forms:
+    en: [cell potentials]
+  home: F2/16-redox-and-metals/05-the-pull-on-electrons
+  prerequisites: [electrochemical-series, gibbs-free-energy]
+- id: metal-cofactor
+  term:
+    en: metal cofactor
+    vi: cofactor kim loại
+  forms:
+    en: [metal cofactors, metal ion cofactor]
+  home: F2/16-redox-and-metals/06-the-metals-of-life
+  prerequisites: [ion, redox-reaction]
 - id: periodic-table
   term:
     en: periodic table

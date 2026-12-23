@@ -783,6 +783,39 @@ entries:
     vi: phản ứng oxi hoá - khử
     home: F2
     source: university textbooks
+  - en: oxidation number
+    vi: số oxi hoá
+    home: F2
+    source: GDPT 2018
+    note: mức oxi hoá and số oxi hoá - khử are also in use
+  - en: oxidising agent
+    vi: chất oxi hoá
+    home: F2
+    source: GDPT 2018
+  - en: reducing agent
+    vi: chất khử
+    home: F2
+    source: GDPT 2018
+  - en: half-reaction
+    vi: nửa phản ứng
+    home: F2
+    source: university textbooks
+    note: bán phản ứng is also in use; quá trình oxi hoá and quá trình khử name the two halves
+  - en: electrochemical series
+    vi: dãy điện hoá
+    home: F2
+    source: GDPT 2018
+    note: dãy hoạt động hoá học của kim loại names the metal part of it
+  - en: cell potential
+    vi: sức điện động
+    home: F2
+    source: university textbooks
+    note: the potential difference of a galvanic cell, written E_cell; thế của pin is also in use
+  - en: metal cofactor
+    vi: cofactor kim loại
+    home: F2
+    source: university textbooks
+    note: cofactor is kept, as in the school biology books; a metal ion that an enzyme needs to work
   - en: mole
     vi: mol
     home: F2
