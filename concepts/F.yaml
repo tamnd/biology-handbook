@@ -210,8 +210,26 @@
     vi: cân bằng hoá học
   forms:
     en: [chemical equilibria]
-  home: F2/13-equilibrium
+  home: F2/13-equilibrium/01-nothing-seems-to-change
   prerequisites: [gibbs-free-energy]
+- id: equilibrium-constant
+  term:
+    en: equilibrium constant
+    vi: hằng số cân bằng
+  home: F2/13-equilibrium/02-the-equilibrium-constant
+  prerequisites: [chemical-equilibrium, chemical-equation]
+- id: reaction-quotient
+  term:
+    en: reaction quotient
+    vi: thương số phản ứng
+  home: F2/13-equilibrium/03-the-reaction-quotient
+  prerequisites: [equilibrium-constant]
+- id: le-chateliers-principle
+  term:
+    en: Le Chatelier's principle
+    vi: nguyên lí Le Chatelier
+  home: F2/13-equilibrium/04-the-reply-to-a-change
+  prerequisites: [chemical-equilibrium]
 - id: acid
   term:
     en: acid

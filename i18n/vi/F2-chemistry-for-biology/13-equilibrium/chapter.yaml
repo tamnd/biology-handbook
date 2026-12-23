@@ -1,0 +1,11 @@
+title: Cân bằng
+source: content/F2-chemistry-for-biology/13-equilibrium/chapter.yaml
+source_hash: 1585d4a4
+translator: agent:f2-ch13
+reviewed_by: ""
+budget: 32
+concepts: [chemical-equilibrium, equilibrium-constant, reaction-quotient, le-chateliers-principle]
+figures: [f2-13-opening-plate, f2-13-chapter-map, f2-13-two-rates, f2-13-approach-to-equilibrium, f2-13-reaction-quotient, f2-13-le-chatelier, f2-13-temperature-shift, f2-13-oxygen-binding, f2-13-blood-buffer, f2-13-equilibrium-across-scales, f2-13-summary]
+sims: []
+data: []
+sources: [berthollet1803, flowers2019, atkins2016, bohr1904, milo2015]
