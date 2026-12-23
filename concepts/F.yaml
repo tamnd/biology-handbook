@@ -334,6 +334,52 @@
     en: [periodic trends]
   home: F2/02-electrons-and-the-table/05-across-the-table
   prerequisites: [periodic-table, valence-electron]
+- id: reaction-rate
+  term:
+    en: reaction rate
+    vi: tốc độ phản ứng
+  forms:
+    en: [rate of reaction, reaction rates, rate of a reaction]
+  home: F2/12-rates/01-how-fast-a-reaction-goes
+  prerequisites: [concentration, mole]
+- id: rate-constant
+  term:
+    en: rate constant
+    vi: hằng số tốc độ
+  home: F2/12-rates/02-the-rate-law
+  prerequisites: [reaction-rate]
+- id: reaction-order
+  term:
+    en: order of a reaction
+    vi: bậc phản ứng
+  forms:
+    en: [reaction order, order of reaction, orders]
+  home: F2/12-rates/02-the-rate-law
+  prerequisites: [reaction-rate]
+- id: half-life
+  term:
+    en: half-life
+    vi: thời gian bán huỷ
+  home: F2/12-rates/03-the-half-life
+  prerequisites: [rate-constant]
+- id: collision-theory
+  term:
+    en: collision theory
+    vi: thuyết va chạm
+  home: F2/12-rates/04-the-energy-barrier
+  prerequisites: [reaction-rate, bond-energy]
+- id: activation-energy
+  term:
+    en: activation energy
+    vi: năng lượng hoạt hoá
+  home: F2/12-rates/04-the-energy-barrier
+  prerequisites: [collision-theory, enthalpy]
+- id: catalyst
+  term:
+    en: catalyst
+    vi: chất xúc tác
+  home: F2/12-rates/05-what-a-catalyst-does
+  prerequisites: [activation-energy]
 
 # F3 Organic Chemistry for Biology
 - id: functional-group

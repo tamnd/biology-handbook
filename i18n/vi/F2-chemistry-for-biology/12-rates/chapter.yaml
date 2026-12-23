@@ -1,0 +1,11 @@
+title: Tốc độ
+source: content/F2-chemistry-for-biology/12-rates/chapter.yaml
+source_hash: e0ece5d0
+translator: agent:f2-ch12
+reviewed_by: ""
+budget: 30
+concepts: [reaction-rate, rate-constant, reaction-order, half-life, collision-theory, activation-energy, catalyst]
+figures: [f2-12-opening-plate, f2-12-chapter-map, f2-12-rate-curve, f2-12-rate-vs-conc, f2-12-half-life-curve, f2-12-energy-barrier, f2-12-energy-spread, f2-12-catalyst-path, f2-12-enzyme-fit, f2-12-rates-across-scales, f2-12-summary]
+sims: []
+data: []
+sources: [flowers2019, atkins2016, arrhenius1889, milo2015]
