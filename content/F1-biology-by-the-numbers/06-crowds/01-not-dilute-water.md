@@ -24,7 +24,7 @@ Where does the number come from? It is not one reading but a sum. You take the d
 *Open.* The exact figure shifts with the growth rate and the kind of cell, so the measurement gives a range for a condition, not one fixed number for all cells.
 :::
 
-The concentration by mass is only half the picture. By count, the small molecules win easily. One short estimate shows the gap, and it uses the same tool as [[molecules-per-cell>]] in Chapter 5: a concentration times the Avogadro constant gives a number in each litre.
+The concentration by mass is only half the picture. By count, the small molecules win easily. One short estimate shows the gap, and it uses the same tool as [[molecules-per-cell]] in Chapter 5: a concentration times the Avogadro constant gives a number in each litre.
 
 ::: estimate est:f1-06-water-per-protein (How many water molecules surround one protein?)
 A cell is about 70 percent water, so the water is about \qty{700}{g/L}. One mole of water is \qty{18}{g}, so the number of water molecules in a litre is

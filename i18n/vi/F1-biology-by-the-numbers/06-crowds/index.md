@@ -1,7 +1,7 @@
 ---
 title: Chen chúc
 source: content/F1-biology-by-the-numbers/06-crowds/index.md
-source_hash: 3ef8d96f
+source_hash: b5cab16f
 translator: agent:f1-ch06
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Năm 1991, hai nhà khoa học, Steven Zimmerman và Stefan Trach, bắt tay và
 
 Đây là chủ đề của chương, và nó sửa lại một bức tranh mà hầu hết mọi người mang theo mà không để ý. Ta vẽ một tế bào như một túi nước trong với vài phân tử trôi nổi bên trong. Sự thật thì ngược lại. Bên trong một tế bào là một đám đông dày đặc, chật đến mức một phần năm đến một phần ba toàn bộ thể tích bị các phân tử lớn chiếm chỗ, và không phân tử nào từng xa một láng giềng. Nước tự do là khoảng không mỏng len lỏi giữa đám đông. Một khi biết nồng độ, bạn có thể tính xem đám đông chen chúc đến đâu, bao nhiêu nước nằm quanh mỗi phân tử lớn, và một phân tử đi được bao xa trước khi gặp một phân tử khác. Mỗi điều là một ước lượng ngắn, và mỗi điều đều theo sau từ một con số đo được mà Zimmerman và Trach tìm ra.
 
-Vì sao đám đông lại quan trọng? Bởi vì những con số bạn đạt tới trong phần còn lại của tập này, [[molecules-per-cell>]] và tốc độ chúng di chuyển, đều được định ra trong đám đông này, chứ không phải trong một ống nghiệm trong. Sự chen chúc làm chậm một phân tử lớn khi nó lang thang, bởi nó phải len lỏi qua đám đông. Đồng thời nó đẩy các phân tử lại gần nhau, bởi khoảng trống tự do rất khan hiếm, nên sự gắn kết và sự gập lại xảy ra dễ dàng hơn trong ống nghiệm. Một phản ứng chậm chạp và nửa vời trong dung dịch trong có thể trở nên nhanh gọn bên trong một tế bào. Đám đông không phải là một điều phiền toái để bỏ qua. Nó là một phần của cách một tế bào vận hành.
+Vì sao đám đông lại quan trọng? Bởi vì những con số bạn đạt tới trong phần còn lại của tập này, [[molecules-per-cell]] và tốc độ chúng di chuyển, đều được định ra trong đám đông này, chứ không phải trong một ống nghiệm trong. Sự chen chúc làm chậm một phân tử lớn khi nó lang thang, bởi nó phải len lỏi qua đám đông. Đồng thời nó đẩy các phân tử lại gần nhau, bởi khoảng trống tự do rất khan hiếm, nên sự gắn kết và sự gập lại xảy ra dễ dàng hơn trong ống nghiệm. Một phản ứng chậm chạp và nửa vời trong dung dịch trong có thể trở nên nhanh gọn bên trong một tế bào. Đám đông không phải là một điều phiền toái để bỏ qua. Nó là một phần của cách một tế bào vận hành.
 
 ## Mục tiêu
 

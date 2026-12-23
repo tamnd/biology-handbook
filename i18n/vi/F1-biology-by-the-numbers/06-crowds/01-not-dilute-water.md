@@ -1,7 +1,7 @@
 ---
 title: Không phải nước loãng
 source: content/F1-biology-by-the-numbers/06-crowds/01-not-dilute-water.md
-source_hash: 88e11251
+source_hash: ffc6d3e5
 translator: agent:f1-ch06
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Con số ấy từ đâu ra? Nó không phải một lần đọc mà là một 
 *Còn bỏ ngỏ.* Con số chính xác thay đổi theo tốc độ sinh trưởng và loại tế bào, nên phép đo cho một khoảng ứng với một điều kiện, chứ không phải một con số cố định cho mọi tế bào.
 :::
 
-Nồng độ theo khối lượng chỉ là một nửa bức tranh. Theo phép đếm, các phân tử nhỏ thắng dễ dàng. Một ước lượng ngắn cho thấy khoảng cách ấy, và nó dùng cùng công cụ như [[molecules-per-cell>]] ở Chương 5: một nồng độ nhân với hằng số Avogadro cho một con số trong mỗi lít.
+Nồng độ theo khối lượng chỉ là một nửa bức tranh. Theo phép đếm, các phân tử nhỏ thắng dễ dàng. Một ước lượng ngắn cho thấy khoảng cách ấy, và nó dùng cùng công cụ như [[molecules-per-cell]] ở Chương 5: một nồng độ nhân với hằng số Avogadro cho một con số trong mỗi lít.
 
 ::: estimate est:f1-06-water-per-protein (Bao nhiêu phân tử nước bao quanh một protein?)
 Một tế bào khoảng 70 phần trăm là nước, nên nước khoảng \qty{700}{g/L}. Một mol nước là \qty{18}{g}, nên số phân tử nước trong một lít là
