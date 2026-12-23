@@ -1,0 +1,6 @@
+# F1, Chapter 4, fig:f1-04-across-scales. Vietnamese labels. Values stay in maths.
+'molecule': 'phân tử'
+'cell': 'tế bào'
+'body': 'cơ thể'
+'planet': 'hành tinh'
+'$2.5\ \mathrm{kJ/mol}$': '$2.5\ \mathrm{kJ/mol}$'
