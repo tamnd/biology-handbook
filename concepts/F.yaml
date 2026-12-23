@@ -841,20 +841,69 @@
 - id: acyl-transfer
   term:
     en: acyl transfer
+    vi: sự chuyển acyl
   home: F3/11-acyl-transfer
   prerequisites: [carbonyl-group]
+- id: thioester
+  term:
+    en: thioester
+    vi: thioester
+  home: F3/11-acyl-transfer
+  prerequisites: [acyl-transfer]
+- id: acetyl-coa
+  term:
+    en: acetyl-CoA
+    vi: acetyl-CoA
+  home: F3/11-acyl-transfer
+  prerequisites: [thioester]
+- id: alpha-carbon
+  term:
+    en: alpha carbon
+    vi: carbon alpha
+  home: F3/12-carbon-beside-a-carbonyl/01-the-alpha-carbon
+  prerequisites: [carbonyl-group]
+- id: alpha-hydrogen
+  term:
+    en: alpha hydrogen
+    vi: hydrogen alpha
+  home: F3/12-carbon-beside-a-carbonyl/01-the-alpha-carbon
+  prerequisites: [alpha-carbon]
 - id: enol
   term:
     en: enol
     vi: enol
-  home: F3/12-carbon-beside-a-carbonyl
-  prerequisites: [carbonyl-group]
+  home: F3/12-carbon-beside-a-carbonyl/02-the-enol-and-the-enolate
+  prerequisites: [carbonyl-group, alpha-hydrogen]
+- id: enolate
+  term:
+    en: enolate
+    vi: enolate
+  home: F3/12-carbon-beside-a-carbonyl/02-the-enol-and-the-enolate
+  prerequisites: [enol, resonance]
+- id: keto-enol-tautomerism
+  term:
+    en: keto-enol tautomerism
+    vi: hiện tượng hỗ biến keto-enol
+  home: F3/12-carbon-beside-a-carbonyl/02-the-enol-and-the-enolate
+  prerequisites: [enol]
 - id: aldol-reaction
   term:
     en: aldol reaction
     vi: phản ứng aldol
-  home: F3/12-carbon-beside-a-carbonyl
-  prerequisites: [enol]
+  home: F3/12-carbon-beside-a-carbonyl/03-a-new-carbon-to-carbon-bond
+  prerequisites: [enolate, nucleophilic-addition]
+- id: retro-aldol
+  term:
+    en: retro-aldol reaction
+    vi: phản ứng retro-aldol
+  home: F3/12-carbon-beside-a-carbonyl/04-cutting-a-sugar-in-two
+  prerequisites: [aldol-reaction]
+- id: claisen-condensation
+  term:
+    en: Claisen condensation
+    vi: phản ứng ngưng tụ Claisen
+  home: F3/12-carbon-beside-a-carbonyl/05-the-thioester-and-the-claisen
+  prerequisites: [aldol-reaction, acyl-transfer]
 - id: aromaticity
   term:
     en: aromaticity
