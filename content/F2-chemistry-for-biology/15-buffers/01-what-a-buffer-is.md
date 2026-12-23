@@ -13,7 +13,7 @@ A **buffer solution** is a solution that resists a change in [[ph>]]. When you a
 The two partners are not any acid and any base. They are an acid and the base it becomes when it loses one hydrogen ion. Such a matched pair has a name.
 
 ::: definition def:f2-15-conjugate-acid-base-pair (Conjugate acid-base pair) {lean="none: a term of chemistry, not a statement of mathematics"}
-A **conjugate acid-base pair** is a weak acid and the base that is left when the acid gives up one hydrogen ion. Write the acid $\mathrm{HA}$ and its conjugate base $\mathrm{A^-}$. The two are tied by one proton:
+A [[conjugate-acid-base-pair]] is a weak acid and the base that is left when the acid gives up one hydrogen ion. Write the acid $\mathrm{HA}$ and its conjugate base $\mathrm{A^-}$. The two are tied by one proton:
 $$ \mathrm{HA} \rightleftharpoons \mathrm{H^+} + \mathrm{A^-}. $$
 The acid $\mathrm{HA}$ can give a hydrogen ion away; the base $\mathrm{A^-}$ can take one back. A buffer holds both members of one such pair at the same time.
 :::

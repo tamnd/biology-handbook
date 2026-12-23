@@ -4,6 +4,17 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.7.4 (2026-12-23)
+
+### Added
+
+- The last three chapters of Volume F2 Chemistry for Biology, in English and Vietnamese, with their figures. This completes the volume at sixteen chapters. Chapter 14, "Acids and bases", builds the Bronsted-Lowry acid and base, conjugate pairs, the self-ionisation of water, the pH scale and the ten-times step, strong against weak, and the acid dissociation constant with pKa. Chapter 15, "Buffers", shows how a weak acid and its conjugate base hold a pH steady, the Henderson-Hasselbalch equation, buffer capacity and the useful range near pKa, and the bicarbonate buffer of blood. Chapter 16, "Redox and metals", builds the redox reaction as a transfer of electrons, the oxidation number, oxidising and reducing agents, half-reactions, the pull on electrons, and the metals of life such as the iron of haem.
+
+### Changed
+
+- The concept acid now has its home in Volume F2 Chemistry for Biology, in Chapter 14. The concepts base and pH join it there. The concept buffer-solution now has its home in Chapter 15, and redox-reaction in Chapter 16. All were promise records before.
+- The concept conjugate-acid-base-pair has one home, Chapter 14 of Volume F2. Chapter 15 now refers to it instead of defining it a second time.
+
 ## v0.7.3 (2026-12-23)
 
 ### Added

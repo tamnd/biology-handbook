@@ -1,7 +1,7 @@
 ---
 title: Dung dịch đệm là gì
 source: content/F2-chemistry-for-biology/15-buffers/01-what-a-buffer-is.md
-source_hash: 60cef59c
+source_hash: 270de06d
 translator: agent:f2-ch15
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Một **dung dịch đệm** là một dung dịch chống lại sự thay đổ
 Hai đối tác không phải là acid bất kì và base bất kì. Chúng là một acid và base mà nó trở thành khi mất đi một ion hydrogen. Một cặp tương ứng như vậy có một cái tên.
 
 ::: definition def:f2-15-conjugate-acid-base-pair (Cặp acid-base liên hợp) {lean="none: một thuật ngữ hoá học, không phải một phát biểu toán học"}
-Một **cặp acid-base liên hợp** là một acid yếu và base còn lại khi acid nhả đi một ion hydrogen. Viết acid là $\mathrm{HA}$ và base liên hợp của nó là $\mathrm{A^-}$. Hai cái được nối bằng một proton:
+Một [[conjugate-acid-base-pair]] là một acid yếu và base còn lại khi acid nhả đi một ion hydrogen. Viết acid là $\mathrm{HA}$ và base liên hợp của nó là $\mathrm{A^-}$. Hai cái được nối bằng một proton:
 $$ \mathrm{HA} \rightleftharpoons \mathrm{H^+} + \mathrm{A^-}. $$
 Acid $\mathrm{HA}$ có thể cho đi một ion hydrogen; base $\mathrm{A^-}$ có thể nhận một ion lại. Một dung dịch đệm giữ cả hai thành viên của một cặp như vậy cùng một lúc.
 :::

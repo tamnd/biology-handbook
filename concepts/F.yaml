@@ -337,14 +337,6 @@
   home: F2/15-buffers/01-what-a-buffer-is
   prerequisites: [acid, base, ph]
   first_met: S16
-- id: conjugate-acid-base-pair
-  term:
-    en: conjugate acid-base pair
-    vi: cặp acid-base liên hợp
-  forms:
-    en: [conjugate pair, conjugate base, conjugate acid]
-  home: F2/15-buffers/01-what-a-buffer-is
-  prerequisites: [acid, base]
 - id: henderson-hasselbalch-equation
   term:
     en: Henderson-Hasselbalch equation
