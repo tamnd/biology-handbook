@@ -1,0 +1,19 @@
+---
+title: Across scales
+---
+
+One idea runs through the whole chapter: hold all four products of one meiosis together, and they tell you what a crowd hides. That idea reaches from a single place on a chromosome up to the whole span of life that does or does not package its meioses in a sac. What changes from scale to scale is what the four products let you read. @fig:g1-10-across-scales sets the scales out together.
+
+::: figure fig:g1-10-across-scales {fig=g1-10-across-scales width=1 alt="A ladder of four levels, drawn from bottom to top. The lowest level, the chromosome, shows one rod with a centromere dot near one end and a gene marked further along, labelled a gene at a distance from its centromere. The next level, one meiosis, shows four spores grouped in a sac, labelled the four products held together. The next level, the cross, shows many sacs sorted into piles with a short line of arithmetic beside them, labelled counted into a distance. The top level, across life, shows on one side a fungal sac of ordered spores and on the other a scatter of loose single cells, labelled few lineages keep the tetrad. A note on the right says the same four products are read at every level."}
+The scales of tetrad analysis. A gene sits at a distance from its centromere; one meiosis yields four products that a sac can keep together; counting many such sacs turns the groupings into a distance; and across life only a few lineages package their meioses so the four can be read at all. The object is one set of four; what you read from it changes with the scale.
+:::
+
+At the smallest scale is a gene and its centromere on one chromosome. The chapter never opens the gene; it locates it. A crossover may or may not fall between the gene and its centromere, and that one fact, read off the order of spores, places the gene at a measured distance from the centromere. Here the four products are still only chromatids on a spindle. The reading begins only when they are kept.
+
+One step up is the single meiosis, the four products held together in one ascus. This is the scale the chapter adds to the volume. A crowd of sex cells gives a ratio; a tetrad gives the ratio and the grouping, which allele went with which in one event. At this scale an ordered ascus reads the timing of segregation, an unordered one sorts into parental ditype, non-parental ditype and tetratype, and a rare sac shows gene conversion. None of these can be read from a single cell; all need the four seen at once.
+
+One step up again is the cross: many meioses, many asci, counted and sorted. A single ascus shows what one meiosis did; a count of asci turns that into a number. The second-division frequency becomes a centromere distance; the three tetrad classes become a test for linkage and a [[recombination-frequency]]. The cross is the scale at which the groupings of single meioses add up to a map, exactly as the counts of a crowd add up to a Mendelian ratio.
+
+At the largest scale is the sweep of living things, and the question of which of them keep their meioses in a sac at all. Most do not: in animals and plants the four products scatter, mature and mix into the pool, and the geneticist is left with the crowd. Only certain fungi, the ascomycetes, hold the four together, and fewer still, like *Neurospora*, hold them in order. That is why tetrad analysis is a method of fungal genetics. The biology of a whole lineage decides whether this window onto a single meiosis is open.
+
+So tetrad analysis, like so much in this volume, is a matter of choosing the scale for the question. To place a gene against its centromere, read the order of one ascus. To get a distance, count many asci. To know whether you can use the method on your organism at all, ask where it sits in the tree of life. No one scale shows everything, and the skill is to move between them, holding to the one idea: the four products of a single meiosis, kept together, say what the crowd cannot.

@@ -1,0 +1,19 @@
+---
+title: Across scales
+---
+
+One idea runs through the chapter: a map distance counts crossovers. The order of three genes, the width of each interval, the interference, and the correction a map function makes are all ways of counting crossovers and reading what the count says about distance. The same crossover can be seen at every scale, from the two DNA strands that swap to the whole genome laid out as a set of maps. What changes from scale to scale is the question you ask. @fig:g1-09-across-scales sets the scales out together.
+
+::: figure fig:g1-09-across-scales {fig=g1-09-across-scales width=1 alt="Four panels in a row, each a scale of the same idea. The molecule panel shows two DNA strands with a coloured bar where they exchange. The chromosome panel shows two threads crossing once, a chiasma. The map panel shows a line with three gene dots on it. The genome panel shows three such lines stacked, each with its own dots. Labels name the four scales from molecule to genome. A brace reads a map distance counts crossovers."}
+A crossover at four scales. At the molecule two DNA strands exchange; in the cell the exchange shows as a chiasma between paired chromosomes; on the map the crossovers between many meioses add up to a distance; in the genome every chromosome carries its own map. The crossover is one event throughout; only the question changes.
+:::
+
+At the smallest scale is the molecule. A crossover is a physical swap between two DNA strands of paired chromosomes, breaking and rejoining them so that a length of one changes places with the matching length of the other. This is where interference is decided: a swap at one place changes the strain along the paired chromosomes and makes a second swap close by less likely. The cause is not counted in this volume; it belongs to the molecular account of Volume D10. But everything the three-point cross measures starts here, with one strand exchange.
+
+One step up is the chromosome, where the swap shows as a chiasma, the cross-shape where two paired threads meet and change partners. This is the scale of meiosis you met in Volume C1 and Chapter 8. You cannot see a recombination-frequency down a microscope, but you can see chiasmata, and their number along a pair of chromosomes is the physical count that a map distance stands in for. One chiasma on average over a length is one morgan of map distance.
+
+One step up again is the map. No single meiosis shows a distance; a distance is a frequency, read from the crossovers of many meioses counted together. This is the scale of the whole chapter's work: take 1000 offspring, sort them into eight classes, and read off the order, the two interval distances, and the interference. The map is a summary, at the level of a cross, of countless single crossovers at the level of the molecule. A recombination-frequency is how often a crossover fell, averaged over all those meioses.
+
+At the largest scale is the genome: every chromosome of the organism, each with its own linkage map, and the genes placed in order along each one. Sturtevant's first map, of six genes on the fly's X chromosome, was the start of this [@sturtevant1913]. Add gene after gene, cross after cross, and the maps fill in, until each chromosome is a line with its genes in order and its distances marked. The genome is the set of all the maps, and every distance on it was counted, in the end, from crossovers.
+
+So a crossover, like the cell of Volume C1 and the allele of Chapter 5, is best understood by choosing the right scale for the question. To ask why double crossovers are rare, go down to the strands and the strain between them. To see a crossover happen, look for the chiasma. To measure a distance, count the classes of a cross. To place a gene in the whole organism, read the genome's maps. The crossover is one event at every level, and the craft is to move between them.

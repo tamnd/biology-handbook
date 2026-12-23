@@ -452,3 +452,26 @@
   dim: 1
   unit: 1
   home: L2
+
+# G1, Chapter 9, Three genes at once
+
+- symbol: r
+  name: recombination fraction between two genes
+  dim: 1
+  unit: 1
+  home: G1/09-three-genes-at-once
+- symbol: 'd'
+  name: map distance between two genes in morgans
+  dim: 1
+  unit: 1
+  home: G1/09-three-genes-at-once
+- symbol: c
+  name: coefficient of coincidence
+  dim: 1
+  unit: 1
+  home: G1/09-three-genes-at-once
+- symbol: f
+  name: frequency of a class of offspring
+  dim: 1
+  unit: 1
+  home: G1/09-three-genes-at-once

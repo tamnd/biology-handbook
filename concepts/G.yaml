@@ -405,6 +405,74 @@
     en: [parental types, parental class, parental classes]
   home: G1/08-linkage/02-crossing-over-breaks-linkage
   prerequisites: [linkage, allele]
+
+# G1 Genetics, Chapter 10 "Tetrads".
+- id: tetrad
+  term:
+    en: tetrad
+    vi: bộ bốn
+  forms:
+    en: [tetrads]
+  home: G1/10-tetrads/01-the-four-products
+  prerequisites: [meiosis]
+- id: ascus
+  term:
+    en: ascus
+    vi: nang
+  forms:
+    en: [asci]
+  home: G1/10-tetrads/01-the-four-products
+  prerequisites: [tetrad]
+- id: ordered-tetrad
+  term:
+    en: ordered tetrad
+    vi: bộ bốn có trật tự
+  forms:
+    en: [ordered tetrads]
+  home: G1/10-tetrads/02-reading-an-ordered-ascus
+  prerequisites: [ascus, meiosis]
+- id: first-division-segregation
+  term:
+    en: first-division segregation
+    vi: phân li ở lần phân bào thứ nhất
+  home: G1/10-tetrads/02-reading-an-ordered-ascus
+  prerequisites: [ordered-tetrad, segregation, centromere]
+- id: second-division-segregation
+  term:
+    en: second-division segregation
+    vi: phân li ở lần phân bào thứ hai
+  home: G1/10-tetrads/02-reading-an-ordered-ascus
+  prerequisites: [first-division-segregation, crossing-over]
+- id: centromere-distance
+  term:
+    en: centromere distance
+    vi: khoảng cách đến tâm động
+  home: G1/10-tetrads/03-the-centromere-distance
+  prerequisites: [second-division-segregation, centromere, map-unit]
+- id: parental-ditype
+  term:
+    en: parental ditype
+    vi: lưỡng kiểu bố mẹ
+  home: G1/10-tetrads/04-unordered-tetrads-in-yeast
+  prerequisites: [tetrad, recombinant]
+- id: non-parental-ditype
+  term:
+    en: non-parental ditype
+    vi: lưỡng kiểu không bố mẹ
+  home: G1/10-tetrads/04-unordered-tetrads-in-yeast
+  prerequisites: [parental-ditype, recombinant]
+- id: tetratype
+  term:
+    en: tetratype
+    vi: tứ kiểu
+  home: G1/10-tetrads/04-unordered-tetrads-in-yeast
+  prerequisites: [parental-ditype, non-parental-ditype]
+- id: gene-conversion
+  term:
+    en: gene conversion
+    vi: chuyển gene
+  home: G1/10-tetrads/05-gene-conversion
+  prerequisites: [allele, segregation, meiosis]
 - id: recombinant
   term:
     en: recombinant
@@ -436,3 +504,204 @@
   home: G1/08-linkage/04-distance-on-a-chromosome
   prerequisites: [map-unit, linked-genes]
   first_met: S18
+# Chapter 9 concepts.
+- id: three-point-cross
+  term:
+    en: three-point cross
+    vi: phép lai ba điểm
+  forms:
+    en: [three-point crosses]
+  home: G1/09-three-genes-at-once/01-the-trouble-with-two-points
+  prerequisites: [test-cross, linkage, recombinant]
+- id: double-crossover
+  term:
+    en: double crossover
+    vi: trao đổi chéo kép
+  forms:
+    en: [double crossovers]
+  home: G1/09-three-genes-at-once/02-eight-classes-and-the-order
+  prerequisites: [crossing-over, three-point-cross]
+- id: interference
+  term:
+    en: interference
+    vi: nhiễu
+  home: G1/09-three-genes-at-once/04-interference-and-coincidence
+  prerequisites: [double-crossover, recombination-frequency]
+- id: coefficient-of-coincidence
+  term:
+    en: coefficient of coincidence
+    vi: hệ số trùng hợp
+  home: G1/09-three-genes-at-once/04-interference-and-coincidence
+  prerequisites: [interference, double-crossover]
+- id: map-function
+  term:
+    en: map function
+    vi: hàm bản đồ
+  forms:
+    en: [map functions]
+  home: G1/09-three-genes-at-once/05-map-functions
+  prerequisites: [recombination-frequency, map-unit]
+- id: haldane-function
+  term:
+    en: Haldane function
+    vi: hàm Haldane
+  home: G1/09-three-genes-at-once/05-map-functions
+  prerequisites: [map-function]
+- id: kosambi-function
+  term:
+    en: Kosambi function
+    vi: hàm Kosambi
+  home: G1/09-three-genes-at-once/05-map-functions
+  prerequisites: [map-function, interference]
+
+# G1 Genetics, Chapter 13 "Outside Mendel's rules". Patterns of inheritance that do not follow Mendel's rules.
+# The molecular story of imprinting is homed in Volume G7 and the fuller treatment of selfish elements in G17;
+# this chapter homes the G1-level sense of each and cites the later volume in prose.
+- id: reciprocal-cross
+  term:
+    en: reciprocal cross
+    vi: phép lai thuận nghịch
+  forms:
+    en: [reciprocal crosses]
+  home: G1/13-outside-mendels-rules/01-when-reciprocals-disagree
+  prerequisites: [phenotype]
+- id: extranuclear-inheritance
+  term:
+    en: extranuclear inheritance
+    vi: di truyền ngoài nhân
+  forms:
+    en: [cytoplasmic inheritance]
+  home: G1/13-outside-mendels-rules/02-genes-outside-the-nucleus
+  prerequisites: [gene]
+- id: maternal-inheritance
+  term:
+    en: maternal inheritance
+    vi: di truyền theo dòng mẹ
+  home: G1/13-outside-mendels-rules/03-inherited-through-the-mother
+  prerequisites: [extranuclear-inheritance]
+- id: maternal-effect
+  term:
+    en: maternal effect
+    vi: hiệu ứng mẹ
+  forms:
+    en: [maternal effects]
+  home: G1/13-outside-mendels-rules/04-the-mothers-genotype
+  prerequisites: [genotype, phenotype]
+- id: genomic-imprinting
+  term:
+    en: genomic imprinting
+    vi: in dấu bộ gene
+  home: G1/13-outside-mendels-rules/05-which-parent-the-gene-came-from
+  prerequisites: [allele, gene, phenotype]
+- id: selfish-genetic-element
+  term:
+    en: selfish genetic element
+    vi: yếu tố di truyền ích kỉ
+  forms:
+    en: [selfish genetic elements]
+  home: G1/13-outside-mendels-rules/06-genes-that-cheat-the-coin
+  prerequisites: [gene, segregation]
+
+# G1 Genetics, Chapter 14 "Pedigrees". The concept pedigree is first met at school (Volume S18), so it keeps
+# first_met: S18; this chapter is the first to define it in bold, so its home moves here from concepts/S.yaml.
+- id: pedigree
+  term:
+    en: pedigree
+    vi: phả hệ
+  forms:
+    en: [pedigrees]
+  home: G1/14-pedigrees/01-the-symbols-of-a-pedigree
+  prerequisites: [dominant, phenotype]
+  first_met: S18
+- id: proband
+  term:
+    en: proband
+    vi: cá thể khởi phát
+  forms:
+    en: [propositus]
+  home: G1/14-pedigrees/01-the-symbols-of-a-pedigree
+  prerequisites: [pedigree]
+- id: autosomal-dominant
+  term:
+    en: autosomal dominant
+    vi: trội trên nhiễm sắc thể thường
+  home: G1/14-pedigrees/02-a-trait-that-does-not-skip
+  prerequisites: [pedigree, dominant, autosome]
+- id: autosomal-recessive
+  term:
+    en: autosomal recessive
+    vi: lặn trên nhiễm sắc thể thường
+  home: G1/14-pedigrees/03-a-trait-from-two-carriers
+  prerequisites: [pedigree, recessive, autosome]
+- id: carrier
+  term:
+    en: carrier
+    vi: thể mang
+  forms:
+    en: [carriers]
+  home: G1/14-pedigrees/03-a-trait-from-two-carriers
+  prerequisites: [recessive, heterozygous]
+- id: consanguinity
+  term:
+    en: consanguinity
+    vi: hôn phối cận huyết
+  home: G1/14-pedigrees/03-a-trait-from-two-carriers
+  prerequisites: [autosomal-recessive]
+- id: x-linked-recessive
+  term:
+    en: X-linked recessive
+    vi: lặn liên kết X
+  home: G1/14-pedigrees/04-genes-on-the-x
+  prerequisites: [pedigree, x-linked, recessive]
+- id: x-linked-dominant
+  term:
+    en: X-linked dominant
+    vi: trội liên kết X
+  home: G1/14-pedigrees/04-genes-on-the-x
+  prerequisites: [pedigree, x-linked, dominant]
+
+# G1 Genetics, Chapter 15 "Many genes". How discrete Mendelian units add up to smooth, bell-shaped variation.
+- id: quantitative-trait
+  term:
+    en: quantitative trait
+    vi: tính trạng số lượng
+  forms:
+    en: [quantitative traits]
+  home: G1/15-many-genes/01-a-smooth-range
+  prerequisites: [variation, phenotype]
+- id: polygenic-inheritance
+  term:
+    en: polygenic inheritance
+    vi: di truyền đa gene
+  home: G1/15-many-genes/02-nilsson-ehles-wheat
+  prerequisites: [gene, allele, quantitative-trait]
+- id: additive-allele
+  term:
+    en: additive allele
+    vi: allele cộng gộp
+  forms:
+    en: [additive alleles]
+  home: G1/15-many-genes/02-nilsson-ehles-wheat
+  prerequisites: [allele, polygenic-inheritance]
+- id: environmental-variation
+  term:
+    en: environmental variation
+    vi: biến dị môi trường
+  home: G1/15-many-genes/04-adding-the-environment
+  prerequisites: [variation, phenotype]
+- id: norm-of-reaction
+  term:
+    en: norm of reaction
+    vi: mức phản ứng
+  forms:
+    en: [norms of reaction]
+  home: G1/15-many-genes/05-the-norm-of-reaction
+  prerequisites: [genotype, phenotype, environmental-variation]
+- id: threshold-trait
+  term:
+    en: threshold trait
+    vi: tính trạng ngưỡng
+  forms:
+    en: [threshold traits]
+  home: G1/15-many-genes/06-threshold-traits
+  prerequisites: [polygenic-inheritance, phenotype]

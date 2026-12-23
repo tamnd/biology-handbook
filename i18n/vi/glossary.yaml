@@ -1381,6 +1381,35 @@ entries:
     home: G1
     source: university textbooks
     note: each gene makes one enzyme that runs one step, from Beadle and Tatum
+  - en: quantitative trait
+    vi: tính trạng số lượng
+    home: G1
+    source: GDPT 2018
+    note: a trait measured on a scale, with continuous variation; tính trạng định lượng is also in use
+  - en: polygenic inheritance
+    vi: di truyền đa gene
+    home: G1
+    source: university textbooks
+    note: di truyền nhiều gene is also in use
+  - en: additive allele
+    vi: allele cộng gộp
+    home: G1
+    source: university textbooks
+    note: an allele that adds a like amount to a quantitative trait; allele cộng tính is also in use
+  - en: environmental variation
+    vi: biến dị môi trường
+    home: G1
+    source: university textbooks
+    note: variation that comes from conditions, not from the genotype; thường biến is the older school term
+  - en: norm of reaction
+    vi: mức phản ứng
+    home: G1
+    source: GDPT 2018
+    note: the set of phenotypes one genotype gives across a range of conditions
+  - en: threshold trait
+    vi: tính trạng ngưỡng
+    home: G1
+    source: university textbooks
   - en: polygenic trait
     vi: tính trạng đa gene
     home: S18
@@ -1401,6 +1430,59 @@ entries:
     vi: bản đồ di truyền
     home: S18
     source: GDPT 2018
+  - en: linkage
+    vi: liên kết gene
+    home: G1
+    source: university textbooks
+    note: the state of two genes on the same chromosome; liên kết gene is the pattern of inheritance
+  - en: recombinant
+    vi: thể tái tổ hợp
+    home: G1
+    source: university textbooks
+    note: kiểu tổ hợp lại is also in use for the recombinant combination
+  - en: recombination frequency
+    vi: tần số tái tổ hợp
+    home: G1
+    source: university textbooks
+    note: tần số hoán vị gene is the school-book form
+  - en: map unit
+    vi: đơn vị bản đồ
+    home: G1
+    source: university textbooks
+    note: centimorgan, cM; the unit of map distance
+  - en: three-point cross
+    vi: phép lai ba điểm
+    home: G1
+    source: university textbooks
+    note: phép lai ba tính trạng liên kết is also in use
+  - en: double crossover
+    vi: trao đổi chéo kép
+    home: G1
+    source: university textbooks
+    note: trao đổi chéo xảy ra ở cả hai khoảng
+  - en: interference
+    vi: nhiễu
+    home: G1
+    source: university textbooks
+    note: hiện tượng nhiễu; one crossover lowers the chance of another nearby
+  - en: coefficient of coincidence
+    vi: hệ số trùng hợp
+    home: G1
+    source: university textbooks
+    note: observed over expected double crossovers
+  - en: map function
+    vi: hàm bản đồ
+    home: G1
+    source: university textbooks
+    note: a formula from recombination frequency to map distance
+  - en: Haldane function
+    vi: hàm Haldane
+    home: G1
+    source: university textbooks
+  - en: Kosambi function
+    vi: hàm Kosambi
+    home: G1
+    source: university textbooks
   - en: sex chromosome
     vi: nhiễm sắc thể giới tính
     home: S18
@@ -1509,6 +1591,36 @@ entries:
     home: G1
     source: university textbooks
     note: one per cent recombination; the centimorgan, named for Morgan
+  - en: reciprocal cross
+    vi: phép lai thuận nghịch
+    home: G1
+    source: university textbooks
+    note: lai thuận nghịch is also in use
+  - en: extranuclear inheritance
+    vi: di truyền ngoài nhân
+    home: G1
+    source: university textbooks
+    note: di truyền tế bào chất is also in use
+  - en: maternal inheritance
+    vi: di truyền theo dòng mẹ
+    home: G1
+    source: university textbooks
+    note: di truyền theo mẹ is also in use
+  - en: maternal effect
+    vi: hiệu ứng mẹ
+    home: G1
+    source: university textbooks
+    note: hiệu ứng dòng mẹ is also in use
+  - en: genomic imprinting
+    vi: in dấu bộ gene
+    home: G1
+    source: university textbooks
+    note: dấu ấn bộ gene is also in use
+  - en: selfish genetic element
+    vi: yếu tố di truyền ích kỉ
+    home: G1
+    source: university textbooks
+    note: yếu tố di truyền vị kỉ is also in use
   - en: cytoplasmic inheritance
     vi: di truyền ngoài nhân
     home: S18
@@ -1516,8 +1628,39 @@ entries:
     note: di truyền tế bào chất is also in use
   - en: pedigree
     vi: phả hệ
-    home: S18
+    home: G1
     source: GDPT 2018
+  - en: proband
+    vi: cá thể khởi phát
+    home: G1
+    source: university textbooks
+    note: the person through whom a family is found; also called the propositus
+  - en: autosomal dominant
+    vi: trội trên nhiễm sắc thể thường
+    home: G1
+    source: university textbooks
+  - en: autosomal recessive
+    vi: lặn trên nhiễm sắc thể thường
+    home: G1
+    source: university textbooks
+  - en: carrier
+    vi: thể mang
+    home: G1
+    source: university textbooks
+    note: a healthy heterozygote for a recessive allele; thể mang gene lặn in full
+  - en: consanguinity
+    vi: hôn phối cận huyết
+    home: G1
+    source: university textbooks
+    note: a mating between relatives; kết hôn cận huyết is also in use
+  - en: X-linked recessive
+    vi: lặn liên kết X
+    home: G1
+    source: university textbooks
+  - en: X-linked dominant
+    vi: trội liên kết X
+    home: G1
+    source: university textbooks
   - en: heritability
     vi: hệ số di truyền
     home: S18
@@ -3078,3 +3221,50 @@ entries:
     vi: di căn
     home: S19
     source: university textbooks
+  # G1 Genetics, Chapter 10 "Tetrads"
+  - en: tetrad
+    vi: bộ bốn
+    home: G1
+    source: university textbooks
+    note: the four products of one meiosis, held together; bộ bốn tử is also in use
+  - en: ascus
+    vi: nang
+    home: G1
+    source: university textbooks
+    note: the sac of a fungus that holds the products of one meiosis; túi bào tử is also in use
+  - en: ordered tetrad
+    vi: bộ bốn có trật tự
+    home: G1
+    source: university textbooks
+  - en: first-division segregation
+    vi: phân li ở lần phân bào thứ nhất
+    home: G1
+    source: university textbooks
+  - en: second-division segregation
+    vi: phân li ở lần phân bào thứ hai
+    home: G1
+    source: university textbooks
+  - en: centromere distance
+    vi: khoảng cách đến tâm động
+    home: G1
+    source: university textbooks
+  - en: parental ditype
+    vi: lưỡng kiểu bố mẹ
+    home: G1
+    source: university textbooks
+    note: a tetrad of two parental types only (PD)
+  - en: non-parental ditype
+    vi: lưỡng kiểu không bố mẹ
+    home: G1
+    source: university textbooks
+    note: a tetrad of two recombinant types only (NPD)
+  - en: tetratype
+    vi: tứ kiểu
+    home: G1
+    source: university textbooks
+    note: a tetrad of all four genotypes (TT)
+  - en: gene conversion
+    vi: chuyển gene
+    home: G1
+    source: university textbooks
+    note: one allele copied over the other at meiosis; chuyển đổi gene is also in use

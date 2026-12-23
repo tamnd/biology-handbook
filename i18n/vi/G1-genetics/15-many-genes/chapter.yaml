@@ -1,0 +1,11 @@
+title: Nhiều gene
+source: content/G1-genetics/15-many-genes/chapter.yaml
+source_hash: 18fbb50d
+translator: agent:g1-c1-15
+reviewed_by: ""
+budget: 32
+concepts: [quantitative-trait, polygenic-inheritance, additive-allele, environmental-variation, norm-of-reaction, threshold-trait]
+figures: [g1-15-opening-plate, g1-15-chapter-map, g1-15-smooth-range, g1-15-wheat-cross, g1-15-colour-classes, g1-15-environment-blur, g1-15-norm-of-reaction, g1-15-threshold, g1-15-many-genes-across-scales, g1-15-summary]
+sims: []
+data: []
+sources: [nilssonehle1909, east1916, galton1889, fisher1918, clausen1948, johannsen1903, griffiths2020]

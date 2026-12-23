@@ -1,0 +1,12 @@
+key: haldane1919
+type: article
+authors: [J. B. S. Haldane]
+title: The combination of linkage values, and the calculation of distances between the loci of linked factors
+journal: Journal of Genetics
+volume: 8
+number: 29
+year: 1919
+pages: '299-309'
+doi: 10.1007/BF02983270
+open: false
+note: Haldane turned the recombination fraction into a map distance by treating crossovers as chance events along the chromosome with no interference. His map function is the first of its kind.
