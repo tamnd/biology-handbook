@@ -4,6 +4,16 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.8.3 (2026-12-23)
+
+### Added
+
+- Chapter 7 of Volume F3 Organic Chemistry for Biology, "The curved arrow", in English and Vietnamese, with its figures. The chapter teaches the curved arrow as the language of a reaction before the named reactions that follow. It shows the full-headed arrow for a pair of electrons and the fish-hook arrow for a single one, the nucleophile that brings a pair and the electrophile that takes it, a bond made and a bond broken drawn as arrows, the formal charge bookkeeping that keeps charge balanced, the three kinds of arrow and their three meanings, the rules that forbid a wrong arrow, and the reading of a one-step and a two-step mechanism with a reactive intermediate.
+
+### Changed
+
+- Seven F3 concepts now have their home in a section of Volume F3 instead of a promise record. In Chapter 7 these are curved-arrow and fish-hook-arrow, in section "The arrow that follows the electrons", nucleophile and electrophile in "The nucleophile and the electrophile", and reactive-intermediate, carbocation and carbanion in "Reading a mechanism".
+
 ## v0.8.2 (2026-12-23)
 
 ### Added
