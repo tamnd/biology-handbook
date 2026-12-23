@@ -6,7 +6,7 @@ translator: agent:g1-c1-05
 reviewed_by: ""
 ---
 
-Chương 2 đã cho bạn hai từ nằm ở trung tâm của chương này. Một [[allele]] là một trong các dạng mà một gene có thể mang. Khi một cây mang hai allele khác nhau của một gene, nó là một thể dị hợp, và thường chỉ một trong hai lộ ra trong kiểu hình của nó. Allele lộ ra là allele [[dominant]]; allele bị che là allele [[recessive]]. Một cây đậu cao mang một allele cao và một allele thấp thì cao, vì cao là trội và thấp là lặn. Đó là toàn bộ điều mà [[dominance]] có nghĩa: nó gọi tên allele nào lộ ra khi cả hai cùng ở trong một sinh vật.
+Chương 2 đã cho bạn hai từ nằm ở trung tâm của chương này. Một [[allele]] là một trong các dạng mà một gene có thể mang. Khi một cây mang hai allele khác nhau của một gene, nó là một thể dị hợp, và thường chỉ một trong hai lộ ra trong kiểu hình của nó. Allele lộ ra là allele [[dominant]]; allele bị che là allele [[recessive]]. Một cây đậu cao mang một allele cao và một allele thấp thì cao, vì cao là trội và thấp là lặn. Đó là toàn bộ điều mà [[dominance>]] có nghĩa: nó gọi tên allele nào lộ ra khi cả hai cùng ở trong một sinh vật.
 
 Dễ nghe thấy nhiều hơn thế trong từ ấy. "Trội" nghe như một kẻ thắng. Nên người ta hiểu nó là allele trội thì mạnh, hoặc phổ biến, hoặc tốt hơn cho con vật, và rằng allele lặn thì yếu, hiếm hay có hại. Mỗi cách đọc này đều sai, và mỗi cách đều có thể được chỉ ra là sai bằng một ví dụ rõ ràng [@griffiths2020].
 

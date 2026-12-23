@@ -2,7 +2,7 @@
 title: What dominance is
 ---
 
-Chapter 2 gave you the two words at the centre of this chapter. An [[allele]] is one of the forms a gene can take. When a plant carries two different alleles of one gene, it is a heterozygote, and often only one of the two shows in its phenotype. The allele that shows is the [[dominant]] one; the allele that is hidden is the [[recessive]] one. A tall pea plant with one tall allele and one short allele is tall, because tall is dominant and short is recessive. That is the whole of what [[dominance]] means: it names which allele shows when the two are together in one organism.
+Chapter 2 gave you the two words at the centre of this chapter. An [[allele]] is one of the forms a gene can take. When a plant carries two different alleles of one gene, it is a heterozygote, and often only one of the two shows in its phenotype. The allele that shows is the [[dominant]] one; the allele that is hidden is the [[recessive]] one. A tall pea plant with one tall allele and one short allele is tall, because tall is dominant and short is recessive. That is the whole of what [[dominance>]] means: it names which allele shows when the two are together in one organism.
 
 It is easy to hear more in the word than that. "Dominant" sounds like a winner. So people take it to mean that the dominant allele is the strong one, or the common one, or the one that is better for the animal, and that the recessive allele is weak, rare or harmful. Each of these readings is wrong, and each can be shown wrong with a plain example [@griffiths2020].
 

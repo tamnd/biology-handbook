@@ -4,6 +4,16 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.6.2 (2026-12-23)
+
+### Added
+
+- Four more chapters of Volume G1 Genetics, in English and Vietnamese, with their figures. Chapter 2, "Mendel's factors", derives the law of segregation and the law of independent assortment from counts of peas, and names the allele, the genotype and the phenotype. Chapter 3, "Chance and evidence", gives the product rule and the sum rule, the expected count of a cross, and the goodness of fit test that decides whether a count fits a prediction. Chapter 4, "Genes on chromosomes", places the factors on chromosomes through Morgan's white-eyed fly and the exceptional flies, and covers sex linkage and nondisjunction. Chapter 5, "What alleles do", covers incomplete dominance, codominance, multiple alleles, lethal alleles, pleiotropy, penetrance and expressivity.
+
+### Changed
+
+- The concepts allele, genotype and phenotype now home in Volume G1, Chapter 2, where the text defines each in bold, rather than in the school volume S18. Volume G1 still lists S18 as the place the reader first meets them.
+
 ## v0.6.1 (2026-12-23)
 
 ### Added
