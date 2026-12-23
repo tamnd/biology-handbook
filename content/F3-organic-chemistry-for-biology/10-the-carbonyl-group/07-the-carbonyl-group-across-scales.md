@@ -1,0 +1,15 @@
+---
+title: Across scales
+---
+
+One split runs through this chapter: the oxygen of a carbonyl group pulls the electrons, so the carbon is poor in them and the oxygen rich. A nucleophile adds to the carbon, and the oxygen takes the pair. That one move reads the same at every scale, from a single double bond to the chemistry of the whole living world. This section lines up the scales so the one move is plain.
+
+At the smallest scale is one carbonyl group. It is a carbon joined to an oxygen by a double bond, and the double bond is polar, split along its length. The carbon carries a part of a positive charge and the oxygen a part of a negative one. Everything in the chapter is a nucleophile adding to that carbon and the oxygen taking the pair, drawn as two curved arrows. The rules of Chapter 7 still hold: the tail on a pair of electrons, the head on an atom or a gap, four bonds to a carbon, and the charge in balance.
+
+Step up to one functional group and its products. A carbonyl group, an $\mathrm{-OH}$ and an $\mathrm{-OR}$ are the parts of a small family. Add one alcohol to the carbonyl and you get a hemiacetal, with an $\mathrm{-OH}$ and an $\mathrm{-OR}$ on one carbon. Add a second alcohol and lose water and you get an acetal, with two $\mathrm{-OR}$ groups. The carbonyl group, the hemiacetal and the acetal are three stages of the same carbon, and the chapter walks from one to the next.
+
+Step up to one reaction and its direction. A nucleophilic addition is reversible, so a carbonyl group, its hemiacetal and the free alcohol sit at a balance. A free alcohol and a separate carbonyl favour the open form, so little hemiacetal forms. Tie the alcohol and the carbonyl into one molecule, as glucose does, and the balance swings to the ring. Take the extra step to the acetal, with no $\mathrm{-OH}$ left, and the balance is locked: the acetal holds until an acid or an enzyme adds water to break it. The same arrows run throughout; only the balance and the lock differ.
+
+Step up to one pathway of a cell. The breakdown of glucose runs through a string of carbonyl compounds, from the ring of glucose through two three-carbon sugars to pyruvate [@nelson2021]. An enzyme does not change the arrows. It brings the nucleophile and the acid to the carbonyl carbon, holds them in place, and leads the parts off, so a step that is slow in water is fast in the cell [@mcmurry2016]. The milestone of this volume asks you to take one such step you have never seen, mark the carbonyl carbon $\delta^+$ and the nucleophile, and draw the arrows of the addition.
+
+Step up to the whole living world. Every cell builds its sugars, its fats and its proteins at carbonyl carbons, and burns its food through them [@nelson2021]. Life did not invent a new reactive centre for each task. It reused one polar double bond, a carbon poor in electrons beside an oxygen rich in them, and let a nucleophile add to it again and again. One carbonyl group, with its carbon marked $\delta^+$, is a unit from which much of the chemistry of life is built, which is why the plan calls it the busiest place in biochemistry.
