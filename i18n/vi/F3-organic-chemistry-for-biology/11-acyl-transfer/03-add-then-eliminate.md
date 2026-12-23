@@ -1,12 +1,12 @@
 ---
 title: Cộng rồi tách
 source: content/F3-organic-chemistry-for-biology/11-acyl-transfer/03-add-then-eliminate.md
-source_hash: dc8c9f1f
+source_hash: 68e97179
 translator: agent:f3-ch11
 reviewed_by: ""
 ---
 
-Mọi phản ứng của chương này là một bước đi vẽ bằng mũi tên cong: một nucleophile cộng vào carbon của carbonyl, rồi một nhóm rời đi. Nửa đầu là sự cộng vào một [[carbonyl-group>]] của Chương 10. Nửa sau là mới, và nó là lý do một dẫn xuất có thể biến thành một dẫn xuất khác thay vì dừng. Mục này vẽ hai nửa và gọi tên con đường chúng tạo ra.
+Mọi phản ứng của chương này là một bước đi vẽ bằng mũi tên cong: một nucleophile cộng vào carbon của carbonyl, rồi một nhóm rời đi. Nửa đầu là sự cộng vào một [[carbonyl-group]] của Chương 10. Nửa sau là mới, và nó là lý do một dẫn xuất có thể biến thành một dẫn xuất khác thay vì dừng. Mục này vẽ hai nửa và gọi tên con đường chúng tạo ra.
 
 ## Cộng vào carbonyl
 

@@ -8,7 +8,7 @@ In 1971 John Vane showed that aspirin stops a cell from making the small molecul
 
 The move at the centre of the opening plate is an acyl transfer. An acyl group is the carbon of a carbonyl with its chain, and an acyl transfer moves that group from one partner to another. The cell does this all day. It joins fatty acids to glycerol to store fat, it links amino acids into the chain of a protein, and it carries two-carbon pieces on a molecule called coenzyme A. Esters, amides, thioesters and anhydrides are all the acyl group wearing a different partner, and acyl transfer is how a cell makes one and cuts another.
 
-This chapter builds straight on the [[carbonyl-group>]] of Chapter 10. There a nucleophile added to the carbon of a carbonyl and stopped. Here the nucleophile adds in the same way, and then a group leaves, so the net result is a swap at the carbonyl carbon. You will draw this add-then-eliminate path with the curved arrows of Chapter 7. You will name the four families of the acyl group and rank them by how easily each gives the group up. Then you will read the transfer in a fat, a protein, aspirin and penicillin.
+This chapter builds straight on the [[carbonyl-group]] of Chapter 10. There a nucleophile added to the carbon of a carbonyl and stopped. Here the nucleophile adds in the same way, and then a group leaves, so the net result is a swap at the carbonyl carbon. You will draw this add-then-eliminate path with the curved arrows of Chapter 7. You will name the four families of the acyl group and rank them by how easily each gives the group up. Then you will read the transfer in a fat, a protein, aspirin and penicillin.
 
 ## Goals
 

@@ -1,0 +1,5 @@
+# F1, Chapter 2, fig:f1-02-ruler. Vietnamese labels. The numbers get a decimal comma on their own.
+'mm': 'mm'
+'$7.45$ mm': '$7.45$ mm'
+'7, 4: read': '7, 4: đọc được'
+'5: estimated': '5: ước lượng'

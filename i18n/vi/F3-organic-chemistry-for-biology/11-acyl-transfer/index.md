@@ -1,7 +1,7 @@
 ---
 title: Sự chuyển nhóm acyl
 source: content/F3-organic-chemistry-for-biology/11-acyl-transfer/index.md
-source_hash: 69b6188b
+source_hash: 18a6e8ef
 translator: agent:f3-ch11
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Năm 1971 John Vane cho thấy aspirin làm một tế bào ngừng tạo ra cá
 
 Bước đi ở tâm của tấm mở đầu là một sự chuyển nhóm acyl. Một nhóm acyl là carbon của một carbonyl cùng mạch của nó, và một sự chuyển nhóm acyl dời nhóm ấy từ một bạn này sang một bạn khác. Tế bào làm việc này suốt ngày. Nó nối các acid béo vào glycerol để trữ chất béo, nó nối các amino acid thành mạch của một protein, và nó chở các mảnh hai carbon trên một phân tử gọi là coenzyme A. Ester, amide, thioester và anhydride đều là nhóm acyl mang một bạn khác nhau, và sự chuyển nhóm acyl là cách một tế bào tạo ra cái này và cắt cái kia.
 
-Chương này dựng thẳng trên [[carbonyl-group>|nhóm carbonyl]] của Chương 10. Ở đó một nucleophile cộng vào carbon của một carbonyl rồi dừng. Ở đây nucleophile cộng vào theo cùng cách, rồi một nhóm rời đi, nên kết quả thực là một sự đổi chỗ tại carbon của carbonyl. Bạn sẽ vẽ con đường cộng-rồi-tách này bằng mũi tên cong của Chương 7. Bạn sẽ gọi tên bốn họ của nhóm acyl và xếp hạng chúng theo mức độ dễ cho đi nhóm ấy. Rồi bạn sẽ đọc sự chuyển nhóm trong một chất béo, một protein, aspirin và penicillin.
+Chương này dựng thẳng trên [[carbonyl-group|nhóm carbonyl]] của Chương 10. Ở đó một nucleophile cộng vào carbon của một carbonyl rồi dừng. Ở đây nucleophile cộng vào theo cùng cách, rồi một nhóm rời đi, nên kết quả thực là một sự đổi chỗ tại carbon của carbonyl. Bạn sẽ vẽ con đường cộng-rồi-tách này bằng mũi tên cong của Chương 7. Bạn sẽ gọi tên bốn họ của nhóm acyl và xếp hạng chúng theo mức độ dễ cho đi nhóm ấy. Rồi bạn sẽ đọc sự chuyển nhóm trong một chất béo, một protein, aspirin và penicillin.
 
 ## Mục tiêu
 

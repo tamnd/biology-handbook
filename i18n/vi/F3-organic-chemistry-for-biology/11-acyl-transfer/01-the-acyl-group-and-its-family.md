@@ -1,12 +1,12 @@
 ---
 title: Nhóm acyl và họ của nó
 source: content/F3-organic-chemistry-for-biology/11-acyl-transfer/01-the-acyl-group-and-its-family.md
-source_hash: 3bd7707e
+source_hash: b833015e
 translator: agent:f3-ch11
 reviewed_by: ""
 ---
 
-Một acid carboxylic là một mạch carbon kết thúc bằng một [[carbonyl-group>]] mang một nhóm hydroxyl, viết $\mathrm{R{-}CO{-}OH}$. Lấy nhóm hydroxyl ra và giữ phần còn lại, bạn còn mạch và carbon carbonyl của nó, $\mathrm{R{-}CO{-}}$. Mảnh này có một tên, và nó là mảnh dời đi trong mọi phản ứng của chương này.
+Một acid carboxylic là một mạch carbon kết thúc bằng một [[carbonyl-group]] mang một nhóm hydroxyl, viết $\mathrm{R{-}CO{-}OH}$. Lấy nhóm hydroxyl ra và giữ phần còn lại, bạn còn mạch và carbon carbonyl của nó, $\mathrm{R{-}CO{-}}$. Mảnh này có một tên, và nó là mảnh dời đi trong mọi phản ứng của chương này.
 
 ## Nhóm acyl
 

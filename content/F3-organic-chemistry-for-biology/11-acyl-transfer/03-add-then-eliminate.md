@@ -2,7 +2,7 @@
 title: Add then eliminate
 ---
 
-Every reaction of this chapter is one move drawn with the curved arrow: a nucleophile adds to the carbonyl carbon, and then a group leaves. The first half is the addition to a [[carbonyl-group>]] of Chapter 10. The second half is new, and it is the reason a derivative can turn into another derivative rather than stop. This section draws the two halves and names the path they make.
+Every reaction of this chapter is one move drawn with the curved arrow: a nucleophile adds to the carbonyl carbon, and then a group leaves. The first half is the addition to a [[carbonyl-group]] of Chapter 10. The second half is new, and it is the reason a derivative can turn into another derivative rather than stop. This section draws the two halves and names the path they make.
 
 ## Add to the carbonyl
 

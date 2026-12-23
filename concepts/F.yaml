@@ -9,7 +9,7 @@
 - id: ladder-of-sizes
   term:
     en: ladder of sizes
-  home: F1/01-the-ladder-of-sizes
+  home: F1/01-the-ladder-of-sizes/01-the-tour-of-sizes
   prerequisites: []
 - id: order-of-magnitude
   term:
@@ -17,8 +17,8 @@
     vi: bậc độ lớn
   forms:
     en: [orders of magnitude]
-  home: F1/02-honest-digits
-  prerequisites: []
+  home: F1/01-the-ladder-of-sizes/02-powers-of-ten
+  prerequisites: [ladder-of-sizes]
 - id: fermi-estimate
   term:
     en: Fermi estimate
@@ -28,13 +28,13 @@
   term:
     en: significant figures
     vi: chữ số có nghĩa
-  home: F1/02-honest-digits
+  home: F1/02-honest-digits/04-how-many-digits-are-real
   prerequisites: [order-of-magnitude]
 - id: honest-range
   term:
     en: honest range
     vi: khoảng trung thực
-  home: F1/02-honest-digits
+  home: F1/02-honest-digits/05-a-range-not-a-point
   prerequisites: [significant-figures]
 - id: geometric-mean
   term:
@@ -818,8 +818,26 @@
   term:
     en: carbonyl group
     vi: nhóm carbonyl
-  home: F3/10-the-carbonyl-group
+  home: F3/10-the-carbonyl-group/01-the-carbon-oxygen-double-bond
   prerequisites: [functional-group]
+- id: nucleophilic-addition
+  term:
+    en: nucleophilic addition
+    vi: phản ứng cộng ái nhân
+  home: F3/10-the-carbonyl-group/02-the-nucleophile-adds-to-the-carbon
+  prerequisites: [carbonyl-group, addition-reaction, nucleophile]
+- id: hemiacetal
+  term:
+    en: hemiacetal
+    vi: hemiacetal
+  home: F3/10-the-carbonyl-group/03-adding-water-and-an-alcohol
+  prerequisites: [nucleophilic-addition, hydroxyl-group]
+- id: acetal
+  term:
+    en: acetal
+    vi: acetal
+  home: F3/10-the-carbonyl-group/05-a-second-alcohol-and-the-glycosidic-bond
+  prerequisites: [hemiacetal]
 - id: acyl-group
   term:
     en: acyl group

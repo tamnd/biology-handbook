@@ -2,7 +2,7 @@
 title: The acyl group and its family
 ---
 
-A carboxylic acid is a carbon chain that ends in a [[carbonyl-group>]] carrying a hydroxyl group, written $\mathrm{R{-}CO{-}OH}$. Take the hydroxyl group off and keep the rest, and you are left with the chain and its carbonyl carbon, $\mathrm{R{-}CO{-}}$. This piece has a name, and it is the piece that moves in every reaction of this chapter.
+A carboxylic acid is a carbon chain that ends in a [[carbonyl-group]] carrying a hydroxyl group, written $\mathrm{R{-}CO{-}OH}$. Take the hydroxyl group off and keep the rest, and you are left with the chain and its carbonyl carbon, $\mathrm{R{-}CO{-}}$. This piece has a name, and it is the piece that moves in every reaction of this chapter.
 
 ## The acyl group
 

@@ -1174,6 +1174,21 @@ entries:
     home: F3
     source: university textbooks
     note: a carbon joined to an oxygen by a double bond, as in an aldehyde or a ketone
+  - en: nucleophilic addition
+    vi: phản ứng cộng ái nhân
+    home: F3
+    source: university textbooks
+    note: a nucleophile adds to the carbon of a carbonyl group and the oxygen takes the pair
+  - en: hemiacetal
+    vi: hemiacetal
+    home: F3
+    source: university textbooks
+    note: the product when one alcohol adds to a carbonyl; it carries an O H and an O R on one carbon, as in the ring of glucose
+  - en: acetal
+    vi: acetal
+    home: F3
+    source: university textbooks
+    note: the product when a second alcohol replaces the O H of a hemiacetal; the glycosidic bond that joins sugars is an acetal
   - en: enol
     vi: enol
     home: F3
