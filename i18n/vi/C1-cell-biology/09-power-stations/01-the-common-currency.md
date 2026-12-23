@@ -1,7 +1,7 @@
 ---
 title: Đồng tiền chung
 source: content/C1-cell-biology/09-power-stations/01-the-common-currency.md
-source_hash:
+source_hash: d57b8dc4
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---

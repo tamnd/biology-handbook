@@ -1,7 +1,7 @@
 ---
 title: Vi khuẩn từng tự do
 source: content/C1-cell-biology/09-power-stations/04-once-free-bacteria.md
-source_hash:
+source_hash: b50bb767
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---

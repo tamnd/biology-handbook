@@ -4,6 +4,12 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.6.5 (2026-12-23)
+
+### Changed
+
+- The Vietnamese files of Volume G1 Genetics and Volume C1 Cell Biology record the current source hash of their English files, so both volumes build and ship in Vietnamese again. The Vietnamese volume file of G1 lagged the English chapter list after the v0.6.4 merge. In C1 the Vietnamese files of Chapter 9 carried no source hash, and three more files in Chapter 1 and Chapter 3 carried a stale hash, since the Chapter 9 merge. The prose was already translated in every case; only the recorded hash was wrong.
+
 ## v0.6.4 (2026-12-23)
 
 ### Added

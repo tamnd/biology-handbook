@@ -1,7 +1,7 @@
 ---
 title: Xuyên các thang bậc
 source: content/C1-cell-biology/09-power-stations/06-power-stations-across-scales.md
-source_hash:
+source_hash: f8fcec87
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---

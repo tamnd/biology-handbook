@@ -1,7 +1,7 @@
 ---
 title: Lần nhìn đầu tiên
 source: content/C1-cell-biology/01-see-a-cell/06-a-first-look.md
-source_hash: 885ea68b
+source_hash: ca17d0ad
 translator: agent:vi-c1-01
 reviewed_by: ""
 ---

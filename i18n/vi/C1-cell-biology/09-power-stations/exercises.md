@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/C1-cell-biology/09-power-stations/exercises.md
-source_hash:
+source_hash: 2e757eb4
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---

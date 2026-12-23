@@ -1,7 +1,7 @@
 ---
 title: Những con vật nhỏ
 source: content/C1-cell-biology/01-see-a-cell/02-the-little-animals.md
-source_hash: 9aa4713d
+source_hash: cc481d22
 translator: agent:vi-c1-01
 reviewed_by: ""
 ---

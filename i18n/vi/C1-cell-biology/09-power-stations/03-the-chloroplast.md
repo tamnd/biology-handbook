@@ -1,7 +1,7 @@
 ---
 title: Lục lạp
 source: content/C1-cell-biology/09-power-stations/03-the-chloroplast.md
-source_hash:
+source_hash: 3a2d381a
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
