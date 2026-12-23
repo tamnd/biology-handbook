@@ -916,18 +916,66 @@
     vi: phản ứng aldol
   home: F3/12-carbon-beside-a-carbonyl
   prerequisites: [enol]
-- id: aromaticity
+- id: amine
   term:
-    en: aromaticity
-    vi: tính thơm
-  home: F3/13-nitrogen-and-aromatic-rings
-  prerequisites: [resonance]
+    en: amine
+    vi: amin
+  home: F3/13-nitrogen-and-aromatic-rings/01-nitrogen-joins-the-skeleton
+  prerequisites: [amino-group]
 - id: imine
   term:
     en: imine
     vi: imine
-  home: F3/13-nitrogen-and-aromatic-rings
-  prerequisites: [carbonyl-group]
+  home: F3/13-nitrogen-and-aromatic-rings/02-the-imine
+  prerequisites: [amine, carbonyl-group]
+- id: schiff-base
+  term:
+    en: Schiff base
+    vi: base Schiff
+  home: F3/13-nitrogen-and-aromatic-rings/02-the-imine
+  prerequisites: [imine]
+- id: pyridoxal-phosphate
+  term:
+    en: pyridoxal phosphate
+    vi: pyridoxal phosphat
+  home: F3/13-nitrogen-and-aromatic-rings/03-vitamin-b6-and-transamination
+  prerequisites: [imine]
+- id: transamination
+  term:
+    en: transamination
+    vi: sự chuyển amin
+  home: F3/13-nitrogen-and-aromatic-rings/03-vitamin-b6-and-transamination
+  prerequisites: [pyridoxal-phosphate]
+- id: aromaticity
+  term:
+    en: aromaticity
+    vi: tính thơm
+  home: F3/13-nitrogen-and-aromatic-rings/04-what-makes-a-flat-ring-stable
+  prerequisites: [resonance]
+- id: aromatic-ring
+  term:
+    en: aromatic ring
+    vi: vòng thơm
+  home: F3/13-nitrogen-and-aromatic-rings/04-what-makes-a-flat-ring-stable
+  prerequisites: [aromaticity]
+- id: heterocycle
+  term:
+    en: heterocycle
+    vi: dị vòng
+  home: F3/13-nitrogen-and-aromatic-rings/05-aromatic-rings-with-nitrogen
+  prerequisites: [aromatic-ring]
+- id: purine
+  term:
+    en: purine
+    vi: purin
+  home: F3/13-nitrogen-and-aromatic-rings/06-the-bases-of-dna-and-rna
+  prerequisites: [heterocycle]
+- id: pyrimidine
+  term:
+    en: pyrimidine
+    vi: pyrimidin
+  home: F3/13-nitrogen-and-aromatic-rings/06-the-bases-of-dna-and-rna
+  prerequisites: [heterocycle]
 - id: radical
   term:
     en: radical
