@@ -38,6 +38,14 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 - The first five chapters of Volume F2 Chemistry for Biology, in English and Vietnamese, with their figures. Volume F2 is a first course in general chemistry in which every idea starts from a living thing. Chapter 1, "The elements of life", counts protons, isotopes and mass, and shows why carbon, hydrogen, oxygen and nitrogen make about 96 percent of the mass of a body. Chapter 2, "Electrons and the table", builds electron shells and orbitals in pictures and reads the trends across the periodic table that decide which atoms give and which take. Chapter 3, "Bonds", covers the ionic and the covalent bond, sharing that is not equal, and bond energy, with the key correction that breaking a bond always costs energy. Chapter 4, "Shape", uses electron pairs that keep apart to explain why water is bent and what makes a molecule polar. Chapter 5, "Weak forces", covers the hydrogen bond, charge, van der Waals contacts and the hydrophobic effect, and reads the hydrogen bonds of DNA from Protein Data Bank entry 1BNA.
 
+## v0.7.0 (2026-12-23)
+
+This is the milestone release for Volume F2 Chemistry for Biology. All 16 chapters are written, with their figures in English and Vietnamese, and the volume passes every check with no fault.
+
+### Added
+
+- Volume F2 Chemistry for Biology is complete at 16 chapters. It runs from the elements of life, through electrons and the periodic table, bonds, shape, weak forces, water, the mole, balance, gases, heat, direction, rates and equilibrium, to acids and bases, buffers, and redox and metals. A reader who finishes can calculate the pH of blood from its carbon dioxide and hydrogencarbonate, predict what fast and slow breathing do to it, and make a safe kitchen buffer whose behaviour matches the calculation.
+
 ## v0.6.7 (2026-12-23)
 
 ### Added
