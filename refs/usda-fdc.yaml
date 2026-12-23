@@ -1,0 +1,8 @@
+key: usda-fdc
+type: misc
+authors: [U.S. Department of Agriculture, Agricultural Research Service]
+title: 'FoodData Central: Standard Reference and the food files of What We Eat in America, NHANES'
+year: 2019
+url: https://fdc.nal.usda.gov
+open: true
+note: The public food-composition files of the United States Department of Agriculture. They give the mass of each mineral element in 100 grams of a food, and feed the dietary files of the NHANES survey. Works of the United States government are in the public domain.

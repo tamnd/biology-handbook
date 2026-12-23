@@ -30,8 +30,14 @@
   term:
     en: atom
     vi: nguyên tử
-  home: F2/01-the-elements-of-life
+  home: F2/01-the-elements-of-life/02-inside-the-atom
   prerequisites: []
+- id: isotope
+  term:
+    en: isotope
+    vi: đồng vị
+  home: F2/01-the-elements-of-life/03-isotopes-and-mass
+  prerequisites: [atom]
 - id: covalent-bond
   term:
     en: covalent bond
