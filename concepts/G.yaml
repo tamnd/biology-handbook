@@ -35,3 +35,235 @@
     en: [units of heredity]
   home: G1/01-like-and-unlike/05-genotype-and-phenotype
   prerequisites: [heredity]
+
+# G1 Genetics, Chapter 2 "Mendel's factors".
+- id: dominant
+  term:
+    en: dominant
+    vi: trội
+  home: G1/02-mendels-factors/02-dominant-and-recessive
+  prerequisites: [trait]
+- id: recessive
+  term:
+    en: recessive
+    vi: lặn
+  home: G1/02-mendels-factors/02-dominant-and-recessive
+  prerequisites: [dominant]
+- id: allele
+  term:
+    en: allele
+    vi: allele
+  forms:
+    en: [alleles]
+  home: G1/02-mendels-factors/03-two-factors
+  prerequisites: [gene]
+  first_met: S18
+- id: homozygous
+  term:
+    en: homozygous
+    vi: đồng hợp
+  forms:
+    en: [homozygote, homozygotes]
+  home: G1/02-mendels-factors/03-two-factors
+  prerequisites: [allele]
+- id: heterozygous
+  term:
+    en: heterozygous
+    vi: dị hợp
+  forms:
+    en: [heterozygote, heterozygotes]
+  home: G1/02-mendels-factors/03-two-factors
+  prerequisites: [allele]
+- id: genotype
+  term:
+    en: genotype
+    vi: kiểu gene
+  forms:
+    en: [genotypes]
+  home: G1/02-mendels-factors/03-two-factors
+  prerequisites: [allele]
+  first_met: S18
+- id: phenotype
+  term:
+    en: phenotype
+    vi: kiểu hình
+  forms:
+    en: [phenotypes]
+  home: G1/02-mendels-factors/03-two-factors
+  prerequisites: [genotype]
+  first_met: S18
+- id: segregation
+  term:
+    en: segregation
+    vi: phân li
+  home: G1/02-mendels-factors/04-the-law-of-segregation
+  prerequisites: [allele]
+- id: monohybrid
+  term:
+    en: monohybrid
+    vi: lai một tính
+  forms:
+    en: [monohybrids]
+  home: G1/02-mendels-factors/04-the-law-of-segregation
+  prerequisites: [allele]
+- id: test-cross
+  term:
+    en: test cross
+    vi: lai phân tích
+  forms:
+    en: [test crosses]
+  home: G1/02-mendels-factors/05-the-test-cross
+  prerequisites: [heterozygous]
+- id: dihybrid
+  term:
+    en: dihybrid
+    vi: lai hai tính
+  forms:
+    en: [dihybrids]
+  home: G1/02-mendels-factors/06-two-traits-at-once
+  prerequisites: [monohybrid]
+
+# G1 Genetics, Chapter 3 "Chance and evidence" homes the probability a geneticist needs to test a cross.
+# The idea of a probability itself is a prerequisite from Math 3.0, Volume S21; the chi-squared test is homed
+# in Volume S25 (concepts/S.yaml, chi-squared-test) and the p-value in Volume F4, so this chapter references
+# them rather than redefining them.
+- id: product-rule
+  term:
+    en: product rule
+    vi: quy tắc nhân
+  home: G1/03-chance-and-evidence/01-two-rules-of-chance
+  prerequisites: []
+- id: sum-rule
+  term:
+    en: sum rule
+    vi: quy tắc cộng
+  home: G1/03-chance-and-evidence/01-two-rules-of-chance
+  prerequisites: []
+- id: expected-number
+  term:
+    en: expected number
+    vi: số lượng kì vọng
+  forms:
+    en: [expected numbers]
+  home: G1/03-chance-and-evidence/02-expected-numbers
+  prerequisites: [product-rule, sum-rule]
+- id: binomial-distribution
+  term:
+    en: binomial distribution
+    vi: phân phối nhị thức
+  home: G1/03-chance-and-evidence/03-counting-a-family
+  prerequisites: [product-rule, sum-rule]
+- id: null-hypothesis
+  term:
+    en: null hypothesis
+    vi: giả thuyết không
+  home: G1/03-chance-and-evidence/04-when-does-a-count-fit
+  prerequisites: [expected-number]
+- id: goodness-of-fit
+  term:
+    en: goodness of fit
+    vi: mức độ phù hợp
+  home: G1/03-chance-and-evidence/04-when-does-a-count-fit
+  prerequisites: [expected-number, null-hypothesis]
+- id: degrees-of-freedom
+  term:
+    en: degrees of freedom
+    vi: bậc tự do
+  home: G1/03-chance-and-evidence/05-degrees-of-freedom-and-a-critical-value
+  prerequisites: [goodness-of-fit]
+
+# G1 Genetics, Chapter 4 "Genes on chromosomes"
+- id: chromosome-theory-of-heredity
+  term:
+    en: chromosome theory of heredity
+    vi: thuyết di truyền nhiễm sắc thể
+  home: G1/04-genes-on-chromosomes/01-two-of-each-in-a-cell
+  prerequisites: [gene, chromosome, meiosis, homologous-chromosomes]
+- id: sex-chromosome
+  term:
+    en: sex chromosome
+    vi: nhiễm sắc thể giới tính
+  forms:
+    en: [sex chromosomes]
+  home: G1/04-genes-on-chromosomes/02-the-odd-pair
+  prerequisites: [chromosome, homologous-chromosomes]
+- id: autosome
+  term:
+    en: autosome
+    vi: nhiễm sắc thể thường
+  forms:
+    en: [autosomes]
+  home: G1/04-genes-on-chromosomes/02-the-odd-pair
+  prerequisites: [chromosome, sex-chromosome]
+- id: sex-linkage
+  term:
+    en: sex linkage
+    vi: di truyền liên kết giới tính
+  forms:
+    en: [sex-linked, sex linked]
+  home: G1/04-genes-on-chromosomes/03-morgans-white-eyed-fly
+  prerequisites: [sex-chromosome, gene, chromosome-theory-of-heredity]
+- id: x-linked
+  term:
+    en: X-linked
+    vi: liên kết X
+  home: G1/04-genes-on-chromosomes/03-morgans-white-eyed-fly
+  prerequisites: [sex-linkage]
+- id: hemizygous
+  term:
+    en: hemizygous
+    vi: bán hợp tử
+  home: G1/04-genes-on-chromosomes/03-morgans-white-eyed-fly
+  prerequisites: [sex-chromosome, allele]
+- id: nondisjunction
+  term:
+    en: nondisjunction
+    vi: không phân li
+  home: G1/04-genes-on-chromosomes/04-the-exceptional-flies
+  prerequisites: [meiosis, sex-chromosome, chromosome-theory-of-heredity]
+
+# G1 Genetics, Chapter 5 "What alleles do".
+- id: incomplete-dominance
+  term:
+    en: incomplete dominance
+    vi: trội không hoàn toàn
+  home: G1/05-what-alleles-do/02-the-in-between-heterozygote
+  prerequisites: [dominant, recessive, heterozygous, phenotype]
+- id: codominance
+  term:
+    en: codominance
+    vi: đồng trội
+  home: G1/05-what-alleles-do/03-blood-groups-and-codominance
+  prerequisites: [heterozygous, phenotype]
+- id: multiple-alleles
+  term:
+    en: multiple alleles
+    vi: đa allele
+  home: G1/05-what-alleles-do/03-blood-groups-and-codominance
+  prerequisites: [allele]
+- id: lethal-allele
+  term:
+    en: lethal allele
+    vi: allele gây chết
+  forms:
+    en: [lethal alleles]
+  home: G1/05-what-alleles-do/04-the-mouse-that-gives-two-to-one
+  prerequisites: [allele, homozygous, recessive]
+- id: pleiotropy
+  term:
+    en: pleiotropy
+    vi: gene đa hiệu
+  home: G1/05-what-alleles-do/05-one-gene-many-effects
+  prerequisites: [gene]
+- id: penetrance
+  term:
+    en: penetrance
+    vi: độ thấm
+  home: G1/05-what-alleles-do/06-when-a-genotype-does-not-show
+  prerequisites: [genotype, phenotype]
+- id: expressivity
+  term:
+    en: expressivity
+    vi: độ biểu hiện
+  home: G1/05-what-alleles-do/06-when-a-genotype-does-not-show
+  prerequisites: [genotype, phenotype]

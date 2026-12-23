@@ -804,24 +804,8 @@
     en: [meioses]
   home: S18/02-half-from-each-parent
   prerequisites: [mitosis-s17]
-- id: allele
-  term:
-    en: allele
-    vi: allele
-  home: S18/03-what-mendel-counted
-  prerequisites: [gene]
-- id: genotype
-  term:
-    en: genotype
-    vi: kiểu gene
-  home: S18/03-what-mendel-counted
-  prerequisites: [allele]
-- id: phenotype
-  term:
-    en: phenotype
-    vi: kiểu hình
-  home: S18/03-what-mendel-counted
-  prerequisites: [genotype]
+# allele, genotype and phenotype are homed in Volume G1, Chapter 2 (concepts/G.yaml), where they are first
+# defined in bold; the reader meets them first in this school volume (first_met: S18).
 - id: genetic-cross
   term:
     en: genetic cross
@@ -833,6 +817,7 @@
 - id: dominance
   term:
     en: dominance
+    vi: tính trội
   home: S18/06-dominant-does-not-mean-strong
   prerequisites: [allele, phenotype]
 - id: genetic-linkage

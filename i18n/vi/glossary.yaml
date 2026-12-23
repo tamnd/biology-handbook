@@ -1243,6 +1243,58 @@ entries:
     vi: đơn vị di truyền
     home: G1
     source: university textbooks
+  - en: dominant
+    vi: trội
+    home: G1
+    source: university textbooks
+  - en: recessive
+    vi: lặn
+    home: G1
+    source: university textbooks
+  - en: monohybrid
+    vi: lai một tính
+    home: G1
+    source: university textbooks
+    note: phép lai một tính trạng is the full form
+  - en: dihybrid
+    vi: lai hai tính
+    home: G1
+    source: university textbooks
+    note: phép lai hai tính trạng is the full form
+  - en: test cross
+    vi: lai phân tích
+    home: G1
+    source: university textbooks
+  - en: product rule
+    vi: quy tắc nhân
+    home: G1
+    source: university textbooks
+    note: the rule for the chance of independent events, from probability (Math 3.0, Volume S21)
+  - en: sum rule
+    vi: quy tắc cộng
+    home: G1
+    source: university textbooks
+    note: the rule for the chance of mutually exclusive events, from probability (Math 3.0, Volume S21)
+  - en: expected number
+    vi: số lượng kì vọng
+    home: G1
+    source: university textbooks
+  - en: binomial distribution
+    vi: phân phối nhị thức
+    home: G1
+    source: university textbooks
+  - en: null hypothesis
+    vi: giả thuyết không
+    home: G1
+    source: university textbooks
+  - en: goodness of fit
+    vi: mức độ phù hợp
+    home: G1
+    source: university textbooks
+  - en: degrees of freedom
+    vi: bậc tự do
+    home: G1
+    source: university textbooks
   - en: independent assortment
     vi: phân li độc lập
     home: S18
@@ -1265,6 +1317,16 @@ entries:
     vi: đồng trội
     home: S18
     source: university textbooks
+  - en: multiple alleles
+    vi: đa allele
+    home: G1
+    source: university textbooks
+    note: nhiều allele is also in use
+  - en: lethal allele
+    vi: allele gây chết
+    home: G1
+    source: university textbooks
+    note: gene gây chết is also in use
   - en: gene interaction
     vi: tương tác gene
     home: S18
@@ -1274,6 +1336,16 @@ entries:
     home: S18
     source: university textbooks
     note: tác động đa hiệu của gene is the effect
+  - en: penetrance
+    vi: độ thấm
+    home: G1
+    source: university textbooks
+    note: độ biểu hiện ra kiểu hình; the share of a genotype that shows the trait
+  - en: expressivity
+    vi: độ biểu hiện
+    home: G1
+    source: university textbooks
+    note: mức độ biểu hiện is also in use; how strongly the trait shows
   - en: polygenic trait
     vi: tính trạng đa gene
     home: S18
@@ -1306,6 +1378,29 @@ entries:
     vi: di truyền liên kết giới tính
     home: S18
     source: university textbooks
+  - en: chromosome theory of heredity
+    vi: thuyết di truyền nhiễm sắc thể
+    home: G1
+    source: university textbooks
+  - en: sex linkage
+    vi: di truyền liên kết giới tính
+    home: G1
+    source: university textbooks
+    note: the state of a gene that sits on a sex chromosome; di truyền liên kết giới tính is the inheritance pattern
+  - en: X-linked
+    vi: liên kết X
+    home: G1
+    source: university textbooks
+  - en: hemizygous
+    vi: bán hợp tử
+    home: G1
+    source: university textbooks
+    note: a male has one X, so he carries one copy of an X gene and is neither đồng hợp nor dị hợp for it
+  - en: nondisjunction
+    vi: không phân li
+    home: G1
+    source: GDPT 2018
+    note: sự không phân li is the event; the school books use không phân li of chromosomes in meiosis
   - en: cytoplasmic inheritance
     vi: di truyền ngoài nhân
     home: S18

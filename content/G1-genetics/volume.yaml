@@ -13,3 +13,7 @@ lean_lib: G1
 status: draft
 chapters:
   - 01-like-and-unlike
+  - 02-mendels-factors
+  - 03-chance-and-evidence
+  - 04-genes-on-chromosomes
+  - 05-what-alleles-do

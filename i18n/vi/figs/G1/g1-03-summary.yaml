@@ -1,0 +1,10 @@
+# G1, Chapter 3, fig:summary. A count is never exact; turn the gap into a number.
+"a count is never exact": "một số đếm không bao giờ đúng chóc"
+"expected": "kì vọng"
+"observed": "quan sát"
+"chance jitter": "nhiễu cơ hội"
+"turn the gap into a number": "biến khoảng cách thành một con số"
+"critical value": "giá trị tới hạn"
+"fit": "khớp"
+"reject": "bác bỏ"
+"a count fits a ratio when its chi-square stays below the critical value": "một số đếm khớp một tỉ lệ khi chi bình phương của nó nằm dưới giá trị tới hạn"
