@@ -554,6 +554,122 @@
     en: electrophile
   home: F3/07-the-curved-arrow
   prerequisites: [curved-arrow]
+- id: tetravalent-carbon
+  term:
+    en: tetravalent carbon
+  home: F3/01-carbon
+  prerequisites: [covalent-bond]
+- id: skeletal-formula
+  term:
+    en: skeletal formula
+  home: F3/02-reading-the-drawings
+  prerequisites: [tetravalent-carbon]
+- id: conformation
+  term:
+    en: conformation
+    vi: cấu dạng
+  home: F3/04-chains-that-turn
+  prerequisites: [tetravalent-carbon]
+- id: stereocentre
+  term:
+    en: stereocentre
+    vi: tâm lập thể
+  home: F3/05-left-and-right
+  prerequisites: [chirality]
+- id: resonance
+  term:
+    en: resonance
+    vi: cộng hưởng
+  home: F3/06-acids-and-bases-again
+  prerequisites: [covalent-bond]
+- id: zwitterion
+  term:
+    en: zwitterion
+    vi: ion lưỡng cực
+  home: F3/06-acids-and-bases-again
+  prerequisites: [acid, base]
+- id: substitution-reaction
+  term:
+    en: substitution reaction
+    vi: phản ứng thế
+  home: F3/08-substitution
+  prerequisites: [nucleophile, electrophile]
+- id: elimination-reaction
+  term:
+    en: elimination reaction
+    vi: phản ứng tách
+  home: F3/09-elimination-and-addition
+  prerequisites: [nucleophile, electrophile]
+- id: addition-reaction
+  term:
+    en: addition reaction
+    vi: phản ứng cộng
+  home: F3/09-elimination-and-addition
+  prerequisites: [nucleophile, electrophile]
+- id: carbonyl-group
+  term:
+    en: carbonyl group
+    vi: nhóm carbonyl
+  home: F3/10-the-carbonyl-group
+  prerequisites: [functional-group]
+- id: acyl-transfer
+  term:
+    en: acyl transfer
+  home: F3/11-acyl-transfer
+  prerequisites: [carbonyl-group]
+- id: enol
+  term:
+    en: enol
+    vi: enol
+  home: F3/12-carbon-beside-a-carbonyl
+  prerequisites: [carbonyl-group]
+- id: aldol-reaction
+  term:
+    en: aldol reaction
+    vi: phản ứng aldol
+  home: F3/12-carbon-beside-a-carbonyl
+  prerequisites: [enol]
+- id: aromaticity
+  term:
+    en: aromaticity
+    vi: tính thơm
+  home: F3/13-nitrogen-and-aromatic-rings
+  prerequisites: [resonance]
+- id: imine
+  term:
+    en: imine
+    vi: imine
+  home: F3/13-nitrogen-and-aromatic-rings
+  prerequisites: [carbonyl-group]
+- id: radical
+  term:
+    en: radical
+    vi: gốc tự do
+  home: F3/14-redox-and-radicals
+  prerequisites: [covalent-bond]
+- id: hydride-transfer
+  term:
+    en: hydride transfer
+  home: F3/14-redox-and-radicals
+  prerequisites: [redox-reaction]
+- id: condensation-reaction
+  term:
+    en: condensation reaction
+    vi: phản ứng ngưng tụ
+  home: F3/15-the-molecules-of-life
+  prerequisites: [acyl-transfer]
+- id: spectroscopy
+  term:
+    en: spectroscopy
+    vi: phổ học
+  home: F3/16-who-is-it
+  prerequisites: []
+- id: nuclear-magnetic-resonance
+  term:
+    en: nuclear magnetic resonance
+    vi: cộng hưởng từ hạt nhân
+  home: F3/16-who-is-it
+  prerequisites: [spectroscopy]
 
 # F4 Experiments and Statistics
 - id: control-group
