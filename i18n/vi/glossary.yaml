@@ -1471,6 +1471,11 @@ entries:
     home: C1
     source: university textbooks
     note: the crowded state of the cytosol, where the macromolecules fill a fifth to a third of the volume
+  - en: macromolecular crowding
+    vi: sự chen chúc đại phân tử
+    home: F1
+    source: university textbooks
+    note: the same crowded state seen through the numbers, where the big molecules sit only a few nanometres apart
   - en: nucleus
     vi: nhân
     home: S9
