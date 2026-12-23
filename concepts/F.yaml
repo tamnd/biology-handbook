@@ -561,14 +561,14 @@
 - id: chirality
   term:
     en: chirality
-  home: F3/05-left-and-right
-  prerequisites: []
+  home: F3/05-left-and-right/01-a-smell-in-the-mirror
+  prerequisites: [tetravalent-carbon]
 - id: enantiomer
   term:
     en: enantiomer
     vi: đồng phân đối quang
-  home: F3/05-left-and-right
-  prerequisites: [chirality]
+  home: F3/05-left-and-right/03-the-two-mirror-forms
+  prerequisites: [chirality, stereocentre]
 - id: curved-arrow
   term:
     en: curved arrow
@@ -643,19 +643,24 @@
   term:
     en: stereocentre
     vi: tâm lập thể
-  home: F3/05-left-and-right
-  prerequisites: [chirality]
+  home: F3/05-left-and-right/02-the-stereocentre
+  prerequisites: [chirality, tetravalent-carbon]
+- id: diastereomer
+  term:
+    en: diastereomer
+  home: F3/05-left-and-right/06-more-than-one-centre
+  prerequisites: [enantiomer, stereocentre]
 - id: resonance
   term:
     en: resonance
     vi: cộng hưởng
-  home: F3/06-acids-and-bases-again
+  home: F3/06-acids-and-bases-again/02-resonance-spreads-a-charge
   prerequisites: [covalent-bond]
 - id: zwitterion
   term:
     en: zwitterion
     vi: ion lưỡng cực
-  home: F3/06-acids-and-bases-again
+  home: F3/06-acids-and-bases-again/05-the-charge-of-an-amino-acid
   prerequisites: [acid, base]
 - id: substitution-reaction
   term:
