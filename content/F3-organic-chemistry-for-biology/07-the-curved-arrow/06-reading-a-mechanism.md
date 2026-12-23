@@ -61,7 +61,7 @@ The mechanism has two steps, one set of arrows for each. The positively charged 
 
 You cannot see electrons move. You can build a safe paper model that follows them, so that the rules of this chapter become something you do, not only something you read.
 
-::: lab lab:f3-07-paper-arrows (Push the electrons on paper) {kind=home kit=none number=1 hazard=0 minutes=30 days=1 replicates=1 people=self organisms="" control="check each drawing against the four rules of @sec:rules-that-forbid-a-wrong-arrow"}
+::: lab lab:f3-07-paper-arrows (Push the electrons on paper) {kind=home kit=extras number=1 hazard=0 minutes=30 days=1 replicates=1 people=self organisms="" control="check each drawing against the four rules of @sec:rules-that-forbid-a-wrong-arrow"}
 This observation uses only paper, a pencil and a handful of coins. Each coin stands for one pair of electrons. You will move the coins along the arrows you draw and check that the rules hold.
 
 Draw the step. On a sheet of paper draw a hydroxide ion, $\mathrm{OH^-}$, with three lone pairs on its oxygen, near a carbon joined to three hydrogens and to a leaving group. Write the formal charge beside each atom that carries one.
