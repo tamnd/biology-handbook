@@ -18,7 +18,7 @@ def size(ratio):               # the drawn size of a thing, in canvas units, fro
     return max(1.2, min(8.5, ratio * BAR))
 
 
-@figure("f1-01-opening-plate", size=(w(1), 3.6), panels=12, cols=4, aspect="equal",
+@figure("f1-01-opening-plate", size=(w(0.95), 3.6), panels=12, cols=4, aspect="equal",
         alt="Twelve small panels in a grid, a ladder of sizes with one panel for every factor of ten from a tenth of"
             " a nanometre to ten metres. Each panel holds one drawn thing and a scale bar of the same drawn length,"
             " labelled with that panel's unit, so the size of the thing against the bar shows how big it is. The"

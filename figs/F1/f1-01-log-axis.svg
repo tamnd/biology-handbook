@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.42pt" height="116.37pt" viewBox="0 0 356.42 116.37">
-<!-- figure f1-01-log-axis from figs/F1/f1-01-log-axis.py, function log_axis; no label -->
-<metadata id="m3-figure">{"name": "f1-01-log-axis", "source": "figs/F1/f1-01-log-axis.py", "function": "log_axis", "labels": [], "sha256": "d45a9e3f7240d8305a065786e7cb5a6d9653ec3c250a767fd994b874348a1589", "alt": "A horizontal ruler marked with powers of ten: 1, 10, 100 and 1000, each the same distance apart, with fainter ticks for the numbers between. Equal steps are equal factors of ten. Below the ruler, a low guess of 10 and a high guess of 100 are marked, and their midpoint on the ruler is labelled as the geometric mean, about 30. An arithmetic mean of 55 is shown off to the side as the wrong middle, well to the right of 30."}</metadata>
+<!-- figure f1-01-log-axis from figs/F1/f1-01-log-axis.py, function log_axis; fig:f1-01-log-axis -->
+<metadata id="m3-figure">{"name": "f1-01-log-axis", "source": "figs/F1/f1-01-log-axis.py", "function": "log_axis", "labels": ["fig:f1-01-log-axis"], "sha256": "d45a9e3f7240d8305a065786e7cb5a6d9653ec3c250a767fd994b874348a1589", "alt": "A horizontal ruler marked with powers of ten: 1, 10, 100 and 1000, each the same distance apart, with fainter ticks for the numbers between. Equal steps are equal factors of ten. Below the ruler, a low guess of 10 and a high guess of 100 are marked, and their midpoint on the ruler is labelled as the geometric mean, about 30. An arithmetic mean of 55 is shown off to the side as the wrong middle, well to the right of 30."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

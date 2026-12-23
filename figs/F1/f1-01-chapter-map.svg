@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.08pt" height="146.49pt" viewBox="0 0 334.08 146.49">
-<!-- figure f1-01-chapter-map from figs/F1/f1-01-chapter-map.py, function chapter_map; no label -->
-<metadata id="m3-figure">{"name": "f1-01-chapter-map", "source": "figs/F1/f1-01-chapter-map.py", "function": "chapter_map", "labels": [], "sha256": "e7db760f7fb73c0380cb909d6cb7ee49426f79e8b5b8191bf99a752d751bb695", "alt": "A path with six stops, left to right, each with a number and a small icon. One, the tour of sizes, a little ladder. Two, powers of ten, the mark times ten. Three, how big is a cell, a round cell with a nucleus. Four, read a size off a picture, a short ruler. Five, sizes across scales, a tall ladder. Six, wrong ideas to watch for, a warning triangle. The first four build the method; the last two put the whole ladder together and clear up the common mistakes."}</metadata>
+<!-- figure f1-01-chapter-map from figs/F1/f1-01-chapter-map.py, function chapter_map; fig:f1-01-chapter-map -->
+<metadata id="m3-figure">{"name": "f1-01-chapter-map", "source": "figs/F1/f1-01-chapter-map.py", "function": "chapter_map", "labels": ["fig:f1-01-chapter-map"], "sha256": "e7db760f7fb73c0380cb909d6cb7ee49426f79e8b5b8191bf99a752d751bb695", "alt": "A path with six stops, left to right, each with a number and a small icon. One, the tour of sizes, a little ladder. Two, powers of ten, the mark times ten. Three, how big is a cell, a round cell with a nucleus. Four, read a size off a picture, a short ruler. Five, sizes across scales, a tall ladder. Six, wrong ideas to watch for, a warning triangle. The first four build the method; the last two put the whole ladder together and clear up the common mistakes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

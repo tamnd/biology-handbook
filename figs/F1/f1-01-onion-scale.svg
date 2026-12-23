@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.65pt" height="158.35pt" viewBox="0 0 322.65 158.35">
-<!-- figure f1-01-onion-scale from figs/F1/f1-01-onion-scale.py, function onion_scale; no label -->
-<metadata id="m3-figure">{"name": "f1-01-onion-scale", "source": "figs/F1/f1-01-onion-scale.py", "function": "onion_scale", "labels": [], "sha256": "216705d302f8c6fc74d198fad1e9a3e3f6a0113f55db2aec099262cb05ba0b82", "alt": "Two strips, one above the other, lined up at the same width. The top strip is a row of long brick-shaped onion skin cells, each with a small dot for its nucleus. The bottom strip is a printed ruler marked 0, 1, 2, 3 and 4 millimetres. A bracket over one onion cell lines up with the ruler and shows the cell is about 0.3 millimetre long. A note reads: measured on the same picture as the scale, so the length is read straight off the ruler."}</metadata>
+<!-- figure f1-01-onion-scale from figs/F1/f1-01-onion-scale.py, function onion_scale; fig:f1-01-onion-scale -->
+<metadata id="m3-figure">{"name": "f1-01-onion-scale", "source": "figs/F1/f1-01-onion-scale.py", "function": "onion_scale", "labels": ["fig:f1-01-onion-scale"], "sha256": "216705d302f8c6fc74d198fad1e9a3e3f6a0113f55db2aec099262cb05ba0b82", "alt": "Two strips, one above the other, lined up at the same width. The top strip is a row of long brick-shaped onion skin cells, each with a small dot for its nucleus. The bottom strip is a printed ruler marked 0, 1, 2, 3 and 4 millimetres. A bracket over one onion cell lines up with the ruler and shows the cell is about 0.3 millimetre long. A note reads: measured on the same picture as the scale, so the length is read straight off the ruler."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
