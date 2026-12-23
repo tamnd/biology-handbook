@@ -267,3 +267,49 @@
     vi: độ biểu hiện
   home: G1/05-what-alleles-do/06-when-a-genotype-does-not-show
   prerequisites: [genotype, phenotype]
+
+# G1 Genetics, Chapter 15 "Many genes". How discrete Mendelian units add up to smooth, bell-shaped variation.
+- id: quantitative-trait
+  term:
+    en: quantitative trait
+    vi: tính trạng số lượng
+  forms:
+    en: [quantitative traits]
+  home: G1/15-many-genes/01-a-smooth-range
+  prerequisites: [variation, phenotype]
+- id: polygenic-inheritance
+  term:
+    en: polygenic inheritance
+    vi: di truyền đa gene
+  home: G1/15-many-genes/02-nilsson-ehles-wheat
+  prerequisites: [gene, allele, quantitative-trait]
+- id: additive-allele
+  term:
+    en: additive allele
+    vi: allele cộng gộp
+  forms:
+    en: [additive alleles]
+  home: G1/15-many-genes/02-nilsson-ehles-wheat
+  prerequisites: [allele, polygenic-inheritance]
+- id: environmental-variation
+  term:
+    en: environmental variation
+    vi: biến dị môi trường
+  home: G1/15-many-genes/04-adding-the-environment
+  prerequisites: [variation, phenotype]
+- id: norm-of-reaction
+  term:
+    en: norm of reaction
+    vi: mức phản ứng
+  forms:
+    en: [norms of reaction]
+  home: G1/15-many-genes/05-the-norm-of-reaction
+  prerequisites: [genotype, phenotype, environmental-variation]
+- id: threshold-trait
+  term:
+    en: threshold trait
+    vi: tính trạng ngưỡng
+  forms:
+    en: [threshold traits]
+  home: G1/15-many-genes/06-threshold-traits
+  prerequisites: [polygenic-inheritance, phenotype]
