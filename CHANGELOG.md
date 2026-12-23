@@ -17,6 +17,13 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 - Chapter 4 now links fermi-estimate and geometric-mean with a plain marker instead of a forward marker, since Chapter 3 defines both terms in an earlier chapter.
 
+## v0.8.9 (2026-12-24)
+
+### Added
+
+- Chapter 13 of Volume F3 Organic Chemistry for Biology, "Nitrogen and aromatic rings", in English and Vietnamese, with its figures. The chapter brings nitrogen into the carbon skeleton and then builds the flat rings of the bases. It shows the amine, the imine and its Schiff base that form when an amine meets a carbonyl, the way vitamin B6 as pyridoxal phosphate uses an imine to move an amino group in transamination, what makes a flat ring aromatic and stable, the heterocycle that puts nitrogen in such a ring, and the purine and pyrimidine bases of DNA and RNA with their base pairs and their stacking.
+- Ten F3 concepts now have their home in a section of Chapter 13: amine in section "Nitrogen joins the skeleton", imine and schiff-base in "The imine", pyridoxal-phosphate and transamination in "Vitamin B6 and transamination", aromaticity and aromatic-ring in "What makes a flat ring stable", heterocycle in "Aromatic rings with nitrogen", and purine and pyrimidine in "The bases of DNA and RNA".
+
 ## v0.8.8 (2026-12-24)
 
 ### Added
