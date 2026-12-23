@@ -17,6 +17,17 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 - Chapter 4 now links fermi-estimate and geometric-mean with a plain marker instead of a forward marker, since Chapter 3 defines both terms in an earlier chapter.
 
+## v0.8.8 (2026-12-24)
+
+### Added
+
+- Chapter 12 of Volume F3 Organic Chemistry for Biology, "Carbon beside a carbonyl", in English and Vietnamese, with its figures. The chapter teaches the chemistry of the carbon next to a carbonyl, the alpha carbon. It shows why an alpha hydrogen is weakly acidic, the enol and the enolate that form when it leaves, the change between the keto and the enol forms, the aldol reaction that joins two carbonyl molecules at the alpha carbon, the retro-aldol that cuts a sugar in two in the cell, and the Claisen condensation that builds a fatty acid two carbons at a time through the thioester acetyl-CoA.
+
+### Changed
+
+- Eight F3 concepts now have their home in a section of Chapter 12 instead of a promise record: alpha-carbon and alpha-hydrogen in section "The alpha carbon", enol, enolate and keto-enol-tautomerism in "The enol and the enolate", aldol-reaction in "A new carbon-to-carbon bond", retro-aldol in "Cutting a sugar in two", and claisen-condensation in "The thioester and the Claisen".
+- Chapter 12 now links acetyl-coa, thioester and acyl-transfer with a plain marker instead of a forward marker, since Chapter 11 defines those terms in an earlier chapter.
+
 ## v0.8.7 (2026-12-24)
 
 ### Added
