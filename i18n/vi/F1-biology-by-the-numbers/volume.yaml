@@ -1,0 +1,34 @@
+code: F1
+title: Sinh học qua những con số
+slug: biology-by-the-numbers
+source: content/F1-biology-by-the-numbers/volume.yaml
+source_hash: 1bb3245b
+translator: agent:f1-setup
+reviewed_by: ""
+description: >-
+  Có bao nhiêu vi khuẩn sống trên người bạn? Một protein cần bao lâu để đi hết một tế bào? Liệu một vi khuẩn có thể lấp đầy Trái Đất trong hai ngày không? Bạn có thể trả lời những câu hỏi như vậy bằng một phong bì, một cây bút chì và vài con số mà bạn thuộc lòng. Tập sách này dạy kĩ năng đó: nêu tên các thừa số, đoán mỗi thừa số với giới hạn trung thực, nhân lại, và nói câu trả lời có thể sai đến đâu. Rồi nó dạy nửa thứ hai, phần mà phần lớn sách bỏ qua: một con số đến từ đâu, người ta đo nó trên sinh vật nào và trong điều kiện nào, và vì sao hai bài báo tốt có thể chênh nhau mười lần.
+level: undergraduate
+year: 1
+budget: 300
+prerequisites: [C1]
+math3: []
+physics3: [physics3:F1]
+lean_lib: F1
+status: draft
+chapters:
+  - 01-the-ladder-of-sizes
+  - 02-honest-digits
+  - 03-the-envelope
+  - 04-rules-of-thumb
+  - 05-counting-molecules
+  - 06-crowds
+  - 07-surface-and-volume
+  - 08-the-slow-walk
+  - 09-the-speed-of-making
+  - 10-power
+  - 11-cells-and-passengers
+  - 12-growth
+  - 13-genomes
+  - 14-the-weight-of-life
+  - 15-size-and-pace
+  - 16-where-a-number-comes-from
