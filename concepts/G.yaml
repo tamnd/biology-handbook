@@ -601,3 +601,61 @@
     en: [selfish genetic elements]
   home: G1/13-outside-mendels-rules/06-genes-that-cheat-the-coin
   prerequisites: [gene, segregation]
+
+# G1 Genetics, Chapter 14 "Pedigrees". The concept pedigree is first met at school (Volume S18), so it keeps
+# first_met: S18; this chapter is the first to define it in bold, so its home moves here from concepts/S.yaml.
+- id: pedigree
+  term:
+    en: pedigree
+    vi: phả hệ
+  forms:
+    en: [pedigrees]
+  home: G1/14-pedigrees/01-the-symbols-of-a-pedigree
+  prerequisites: [dominant, phenotype]
+  first_met: S18
+- id: proband
+  term:
+    en: proband
+    vi: cá thể khởi phát
+  forms:
+    en: [propositus]
+  home: G1/14-pedigrees/01-the-symbols-of-a-pedigree
+  prerequisites: [pedigree]
+- id: autosomal-dominant
+  term:
+    en: autosomal dominant
+    vi: trội trên nhiễm sắc thể thường
+  home: G1/14-pedigrees/02-a-trait-that-does-not-skip
+  prerequisites: [pedigree, dominant, autosome]
+- id: autosomal-recessive
+  term:
+    en: autosomal recessive
+    vi: lặn trên nhiễm sắc thể thường
+  home: G1/14-pedigrees/03-a-trait-from-two-carriers
+  prerequisites: [pedigree, recessive, autosome]
+- id: carrier
+  term:
+    en: carrier
+    vi: thể mang
+  forms:
+    en: [carriers]
+  home: G1/14-pedigrees/03-a-trait-from-two-carriers
+  prerequisites: [recessive, heterozygous]
+- id: consanguinity
+  term:
+    en: consanguinity
+    vi: hôn phối cận huyết
+  home: G1/14-pedigrees/03-a-trait-from-two-carriers
+  prerequisites: [autosomal-recessive]
+- id: x-linked-recessive
+  term:
+    en: X-linked recessive
+    vi: lặn liên kết X
+  home: G1/14-pedigrees/04-genes-on-the-x
+  prerequisites: [pedigree, x-linked, recessive]
+- id: x-linked-dominant
+  term:
+    en: X-linked dominant
+    vi: trội liên kết X
+  home: G1/14-pedigrees/04-genes-on-the-x
+  prerequisites: [pedigree, x-linked, dominant]
