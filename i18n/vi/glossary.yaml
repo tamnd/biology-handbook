@@ -986,6 +986,16 @@ entries:
     home: F3
     source: university textbooks
     note: a shape a molecule takes by rotation about single bonds, with no bond broken
+  - en: chair conformation
+    vi: cấu dạng ghế
+    home: F3
+    source: university textbooks
+    note: the folded, strain-free shape of a six-membered ring, as in cyclohexane and glucose
+  - en: cis-trans isomerism
+    vi: đồng phân cis-trans
+    home: F3
+    source: university textbooks
+    note: two fixed arrangements of the groups on a double bond that does not turn
   - en: stereocentre
     vi: tâm lập thể
     home: F3

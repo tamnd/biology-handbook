@@ -568,8 +568,20 @@
   term:
     en: conformation
     vi: cấu dạng
-  home: F3/04-chains-that-turn
+  home: F3/04-chains-that-turn/01-the-turning-chain
   prerequisites: [tetravalent-carbon]
+- id: chair-conformation
+  term:
+    en: chair conformation
+    vi: cấu dạng ghế
+  home: F3/04-chains-that-turn/03-the-chair-of-glucose
+  prerequisites: [conformation]
+- id: cis-trans-isomerism
+  term:
+    en: cis-trans isomerism
+    vi: đồng phân cis-trans
+  home: F3/04-chains-that-turn/04-the-kink-of-a-cis-bond
+  prerequisites: [conformation]
 - id: stereocentre
   term:
     en: stereocentre
