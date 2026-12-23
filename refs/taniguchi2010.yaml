@@ -1,0 +1,12 @@
+key: taniguchi2010
+type: article
+authors: [Yuichi Taniguchi, Paul J. Choi, Gene-Wei Li, Huiyi Chen, Mohan Babu, Jeremy Hearn, Andrew Emili, X. Sunney Xie]
+title: 'Quantifying E. coli Proteome and Transcriptome with Single-Molecule Sensitivity in Single Cells'
+journal: Science
+volume: 329
+number: 5991
+year: 2010
+pages: '533-538'
+doi: 10.1126/science.1188308
+open: true
+note: Counts of protein and messenger RNA in single E. coli cells, down to a single molecule, showing that a mean count hides a wide spread from cell to cell.

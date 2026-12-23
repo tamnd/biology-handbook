@@ -1246,6 +1246,46 @@ entries:
     home: F3
     source: university textbooks
     note: Older books write imin.
+  - en: amine
+    vi: amin
+    home: F3
+    source: university textbooks
+    note: a nitrogen joined to carbon, with one lone pair
+  - en: Schiff base
+    vi: base Schiff
+    home: F3
+    source: university textbooks
+    note: another name for an imine from an amine and an aldehyde or a ketone
+  - en: pyridoxal phosphate
+    vi: pyridoxal phosphat
+    home: F3
+    source: university textbooks
+    note: the working form of vitamin B6; abbreviated PLP
+  - en: transamination
+    vi: sự chuyển amin
+    home: F3
+    source: university textbooks
+    note: the move of an amino group from an amino acid to a keto acid
+  - en: aromatic ring
+    vi: vòng thơm
+    home: F3
+    source: university textbooks
+    note: a flat ring that has aromaticity, such as benzene
+  - en: heterocycle
+    vi: dị vòng
+    home: F3
+    source: university textbooks
+    note: a ring in which at least one ring atom is not carbon
+  - en: purine
+    vi: purin
+    home: F3
+    source: university textbooks
+    note: the larger base, two fused rings; adenine and guanine
+  - en: pyrimidine
+    vi: pyrimidin
+    home: F3
+    source: university textbooks
+    note: the smaller base, one six-membered ring; cytosine, thymine and uracil
   - en: radical
     vi: gốc tự do
     home: F3
