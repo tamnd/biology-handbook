@@ -38,12 +38,18 @@
     vi: liên kết cộng hoá trị
   home: F2/03-bonds
   prerequisites: [atom]
+- id: molecular-shape
+  term:
+    en: molecular shape
+    vi: hình dạng phân tử
+  home: F2/04-shape/02-electron-pairs-that-keep-apart
+  prerequisites: [covalent-bond]
 - id: polar-molecule
   term:
     en: polar molecule
     vi: phân tử phân cực
-  home: F2/04-shape
-  prerequisites: [covalent-bond]
+  home: F2/04-shape/04-polar-molecules
+  prerequisites: [covalent-bond, molecular-shape]
   first_met: S16
 - id: hydrogen-bond
   term:
