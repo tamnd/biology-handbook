@@ -752,14 +752,26 @@
   term:
     en: elimination reaction
     vi: phản ứng tách
-  home: F3/09-elimination-and-addition
-  prerequisites: [nucleophile, electrophile]
+  home: F3/09-elimination-and-addition/01-making-a-double-bond
+  prerequisites: [curved-arrow, nucleophile, electrophile]
 - id: addition-reaction
   term:
     en: addition reaction
     vi: phản ứng cộng
-  home: F3/09-elimination-and-addition
-  prerequisites: [nucleophile, electrophile]
+  home: F3/09-elimination-and-addition/02-adding-across-a-double-bond
+  prerequisites: [curved-arrow, elimination-reaction]
+- id: dehydration
+  term:
+    en: dehydration
+    vi: phản ứng khử nước
+  home: F3/09-elimination-and-addition/04-water-that-leaves-and-returns
+  prerequisites: [elimination-reaction, hydroxyl-group]
+- id: hydration
+  term:
+    en: hydration
+    vi: phản ứng cộng nước
+  home: F3/09-elimination-and-addition/04-water-that-leaves-and-returns
+  prerequisites: [addition-reaction, hydroxyl-group]
 - id: carbonyl-group
   term:
     en: carbonyl group
