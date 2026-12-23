@@ -1816,6 +1816,26 @@ entries:
     vi: chuyển đoạn
     home: S19
     source: university textbooks
+  - en: pseudodominance
+    vi: giả trội
+    home: G1
+    source: university textbooks
+    note: a recessive allele shows because a deletion removed its dominant partner
+  - en: polyploidy
+    vi: đa bội
+    home: G1
+    source: university textbooks
+    note: the state of having more than two whole sets; thể đa bội is the organism
+  - en: autopolyploid
+    vi: tự đa bội
+    home: G1
+    source: university textbooks
+    note: extra sets from one species
+  - en: allopolyploid
+    vi: dị đa bội
+    home: G1
+    source: university textbooks
+    note: sets from two species joined by a hybrid
   - en: mutagen
     vi: tác nhân đột biến
     home: S19

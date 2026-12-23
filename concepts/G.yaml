@@ -773,3 +773,75 @@
     en: [genetic screens, screen, screens]
   home: G1/11-mutation/06-screens-for-mutants
   prerequisites: [mutation, phenotype]
+
+# G1 Genetics, Chapter 12 "Changed chromosomes" homes the changes to whole stretches of a chromosome and to
+# whole sets. The change in the number of single chromosomes, aneuploidy, homes in Volume C10, and nondisjunction
+# and the sex chromosomes home in Chapter 4, so this chapter names them and does not redefine them.
+- id: chromosome-mutation
+  term:
+    en: chromosome mutation
+    vi: đột biến nhiễm sắc thể
+  forms:
+    en: [chromosome mutations]
+  home: G1/12-changed-chromosomes/01-a-piece-goes-missing
+  prerequisites: [chromosome, gene]
+- id: deletion
+  term:
+    en: deletion
+    vi: mất đoạn
+  forms:
+    en: [deletions]
+  home: G1/12-changed-chromosomes/01-a-piece-goes-missing
+  prerequisites: [chromosome-mutation]
+- id: pseudodominance
+  term:
+    en: pseudodominance
+    vi: giả trội
+  home: G1/12-changed-chromosomes/01-a-piece-goes-missing
+  prerequisites: [deletion, recessive]
+- id: duplication
+  term:
+    en: duplication
+    vi: lặp đoạn
+  forms:
+    en: [duplications]
+  home: G1/12-changed-chromosomes/02-a-piece-doubled
+  prerequisites: [chromosome-mutation]
+- id: inversion
+  term:
+    en: inversion
+    vi: đảo đoạn
+  forms:
+    en: [inversions]
+  home: G1/12-changed-chromosomes/03-a-piece-turned-around
+  prerequisites: [chromosome-mutation, crossing-over]
+- id: translocation
+  term:
+    en: translocation
+    vi: chuyển đoạn
+  forms:
+    en: [translocations]
+  home: G1/12-changed-chromosomes/04-pieces-swapped
+  prerequisites: [chromosome-mutation]
+- id: polyploidy
+  term:
+    en: polyploidy
+    vi: đa bội
+  home: G1/12-changed-chromosomes/05-whole-sets
+  prerequisites: [chromosome-mutation]
+- id: autopolyploid
+  term:
+    en: autopolyploid
+    vi: tự đa bội
+  forms:
+    en: [autopolyploids, autopolyploidy]
+  home: G1/12-changed-chromosomes/05-whole-sets
+  prerequisites: [polyploidy]
+- id: allopolyploid
+  term:
+    en: allopolyploid
+    vi: dị đa bội
+  forms:
+    en: [allopolyploids, allopolyploidy]
+  home: G1/12-changed-chromosomes/05-whole-sets
+  prerequisites: [polyploidy]
