@@ -1,7 +1,7 @@
 ---
 title: Phần lớn bản sao bị giấu
 source: content/G1-genetics/16-genetics-misused/03-most-copies-are-hidden.md
-source_hash: 7ea3ae91
+source_hash: 6e70a7d7
 translator: agent:g1-c1-16
 reviewed_by: ""
 ---

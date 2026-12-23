@@ -4,6 +4,16 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.6.7 (2026-12-23)
+
+### Added
+
+- The last three chapters of Volume G1 Genetics, in English and Vietnamese, with their figures. Chapter 11, "Mutation", shows where new alleles come from, that mutation does not aim at need, how Muller measured induced mutation with X-rays, the mutation rate, and the genetic screen. Chapter 12, "Changed chromosomes", covers the deletion and pseudodominance, the duplication, the inversion, the translocation, and whole-set changes as autopolyploidy and allopolyploidy. Chapter 16, "Genetics misused", builds the carrier frequency and slow selection against a recessive allele, then reads the history of eugenics, positive and negative, and the harm done by genetic determinism.
+
+### Changed
+
+- The concept eugenics now has its home in Volume G1 Genetics, in Chapter 16. It was homed in Volume F9 before. Volume F9 is not yet written, so the home moves to the first volume that defines the term in bold.
+
 ## v0.6.6 (2026-12-23)
 
 ### Added
@@ -47,6 +57,14 @@ All notable changes to the handbook are recorded in this file. The versions foll
 ### Added
 
 - Volume G1 Genetics starts. Chapter 1, "Like and unlike", in English and Vietnamese, with its figures. It sets the central puzzle of heredity: offspring resemble their parents yet never copy them, a trait can hide for a generation and return whole, and blending inheritance cannot explain that return. It covers Darwin's snapdragons, Johannsen's pure lines of beans of 1903, and the difference between the genotype and the phenotype. The volume ships with the first five concepts of shelf G.
+
+## v0.6.0 (2026-12-23)
+
+This is the milestone release for Volume G1 Genetics. All 16 chapters are written, with their figures in English and Vietnamese, and the volume passes every check with no fault.
+
+### Added
+
+- Volume G1 Genetics is complete at 16 chapters. It runs from how offspring resemble their parents, through Mendel's factors and the laws of segregation and assortment, the chromosome theory and what alleles do, genes that act together, one gene or two, linkage and the genetic map, three genes at once, tetrads, mutation, changed chromosomes, inheritance outside Mendel's rules, pedigrees, and many genes adding up to smooth variation, to how genetics was misused. A reader who finishes can predict the offspring of a cross, test the prediction by a count, map three genes from their recombinants, and read risk from a pedigree.
 
 ## v0.5.2 (2026-12-23)
 
