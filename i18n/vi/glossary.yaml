@@ -972,10 +972,55 @@ entries:
     vi: chất xúc tác
     home: F2
     source: GDPT 2018
+  - en: skeletal formula
+    vi: công thức khung
+    home: F3
+    source: GDPT 2018
+    note: draws only the carbon frame; each line-end and corner is a carbon
+  - en: condensed formula
+    vi: công thức cấu tạo thu gọn
+    home: F3
+    source: GDPT 2018
+    note: writes the atoms in a line and gathers the hydrogens next to the atom that carries them
   - en: functional group
     vi: nhóm chức
     home: F3
     source: GDPT 2018
+  - en: constitutional isomer
+    vi: đồng phân cấu tạo
+    home: F3
+    source: university textbooks
+    note: molecules with the same formula but a different order of bonds; also called a structural isomer
+  - en: hybridisation
+    vi: sự lai hoá
+    home: F3
+    source: university textbooks
+    note: the mixing of atomic orbitals that sets the shape of the bonds around an atom
+  - en: hydroxyl group
+    vi: nhóm hydroxyl
+    home: F3
+    source: university textbooks
+    note: an oxygen joined to a hydrogen and to a carbon, the group of an alcohol
+  - en: carboxyl group
+    vi: nhóm carboxyl
+    home: F3
+    source: university textbooks
+    note: a carbon that carries both a carbonyl oxygen and a hydroxyl, the group of an organic acid
+  - en: amino group
+    vi: nhóm amino
+    home: F3
+    source: university textbooks
+    note: a nitrogen joined to a carbon and to hydrogens, a weak base
+  - en: thiol group
+    vi: nhóm thiol
+    home: F3
+    source: university textbooks
+    note: a sulfur joined to a hydrogen and to a carbon, the sulfur cousin of the hydroxyl group
+  - en: phosphate group
+    vi: nhóm phosphate
+    home: F3
+    source: university textbooks
+    note: a phosphorus joined to four oxygens, the group that carries the energy of a pathway
   - en: enantiomer
     vi: đồng phân đối quang
     home: F3
@@ -986,6 +1031,16 @@ entries:
     home: F3
     source: university textbooks
     note: a shape a molecule takes by rotation about single bonds, with no bond broken
+  - en: chair conformation
+    vi: cấu dạng ghế
+    home: F3
+    source: university textbooks
+    note: the folded, strain-free shape of a six-membered ring, as in cyclohexane and glucose
+  - en: cis-trans isomerism
+    vi: đồng phân cis-trans
+    home: F3
+    source: university textbooks
+    note: two fixed arrangements of the groups on a double bond that does not turn
   - en: stereocentre
     vi: tâm lập thể
     home: F3

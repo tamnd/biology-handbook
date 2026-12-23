@@ -526,8 +526,38 @@
   term:
     en: functional group
     vi: nhóm chức
-  home: F3/03-functional-groups
+  home: F3/03-functional-groups/01-what-a-functional-group-is
   prerequisites: [covalent-bond]
+- id: hydroxyl-group
+  term:
+    en: hydroxyl group
+    vi: nhóm hydroxyl
+  home: F3/03-functional-groups/02-the-hydroxyl-group
+  prerequisites: [functional-group, hydrogen-bond]
+- id: carboxyl-group
+  term:
+    en: carboxyl group
+    vi: nhóm carboxyl
+  home: F3/03-functional-groups/03-the-carboxyl-group
+  prerequisites: [functional-group, acid]
+- id: amino-group
+  term:
+    en: amino group
+    vi: nhóm amino
+  home: F3/03-functional-groups/04-the-amino-group
+  prerequisites: [functional-group, base]
+- id: thiol-group
+  term:
+    en: thiol group
+    vi: nhóm thiol
+  home: F3/03-functional-groups/05-the-thiol-group
+  prerequisites: [functional-group, redox-reaction]
+- id: phosphate-group
+  term:
+    en: phosphate group
+    vi: nhóm phosphate
+  home: F3/03-functional-groups/06-the-phosphate-group
+  prerequisites: [functional-group, acid]
 - id: chirality
   term:
     en: chirality
@@ -557,19 +587,58 @@
 - id: tetravalent-carbon
   term:
     en: tetravalent carbon
-  home: F3/01-carbon
+  home: F3/01-carbon/02-four-bonds
   prerequisites: [covalent-bond]
+- id: catenation
+  term:
+    en: catenation
+  home: F3/01-carbon/03-chains-rings-and-branches
+  prerequisites: [tetravalent-carbon]
+- id: constitutional-isomer
+  term:
+    en: constitutional isomer
+    vi: đồng phân cấu tạo
+  forms:
+    en: [constitutional isomers]
+    vi: [đồng phân cấu tạo]
+  home: F3/01-carbon/04-the-same-formula-many-forms
+  prerequisites: [tetravalent-carbon, catenation]
+- id: hybridisation
+  term:
+    en: hybridisation
+    vi: sự lai hoá
+  home: F3/01-carbon/05-double-and-triple-bonds
+  prerequisites: [atomic-orbital, covalent-bond]
 - id: skeletal-formula
   term:
     en: skeletal formula
-  home: F3/02-reading-the-drawings
+    vi: công thức khung
+  home: F3/02-reading-the-drawings/01-the-shorthand-of-chemists
   prerequisites: [tetravalent-carbon]
+- id: condensed-formula
+  term:
+    en: condensed formula
+    vi: công thức cấu tạo thu gọn
+  home: F3/02-reading-the-drawings/01-the-shorthand-of-chemists
+  prerequisites: [covalent-bond]
 - id: conformation
   term:
     en: conformation
     vi: cấu dạng
-  home: F3/04-chains-that-turn
+  home: F3/04-chains-that-turn/01-the-turning-chain
   prerequisites: [tetravalent-carbon]
+- id: chair-conformation
+  term:
+    en: chair conformation
+    vi: cấu dạng ghế
+  home: F3/04-chains-that-turn/03-the-chair-of-glucose
+  prerequisites: [conformation]
+- id: cis-trans-isomerism
+  term:
+    en: cis-trans isomerism
+    vi: đồng phân cis-trans
+  home: F3/04-chains-that-turn/04-the-kink-of-a-cis-bond
+  prerequisites: [conformation]
 - id: stereocentre
   term:
     en: stereocentre
