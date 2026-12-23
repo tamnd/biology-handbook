@@ -121,6 +121,11 @@
   dim: 1
   unit: 1
   home: F2
+- symbol: Q
+  name: reaction quotient
+  dim: 1
+  unit: 1
+  home: F2/13-equilibrium
 - symbol: '\mathrm{pH}'
   name: pH
   dim: 1

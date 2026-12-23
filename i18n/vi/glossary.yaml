@@ -808,6 +808,19 @@ entries:
     vi: cân bằng hoá học
     home: F2
     source: university textbooks
+  - en: equilibrium constant
+    vi: hằng số cân bằng
+    home: F2
+    source: GDPT 2018
+  - en: reaction quotient
+    vi: thương số phản ứng
+    home: F2
+    source: university textbooks
+  - en: Le Chatelier's principle
+    vi: nguyên lí Le Chatelier
+    home: F2
+    source: GDPT 2018
+    note: Older books write nguyên lí chuyển dịch cân bằng.
   - en: enthalpy
     vi: enthalpy
     home: F2
