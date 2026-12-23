@@ -1068,6 +1068,16 @@ entries:
     vi: phản ứng cộng
     home: F3
     source: university textbooks
+  - en: dehydration
+    vi: phản ứng khử nước
+    home: F3
+    source: university textbooks
+    note: the loss of water from one molecule, an elimination that makes a double bond
+  - en: hydration
+    vi: phản ứng cộng nước
+    home: F3
+    source: university textbooks
+    note: the addition of water across a double bond
   - en: carbonyl group
     vi: nhóm carbonyl
     home: F3
