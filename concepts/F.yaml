@@ -746,8 +746,50 @@
   term:
     en: substitution reaction
     vi: phản ứng thế
-  home: F3/08-substitution
-  prerequisites: [nucleophile, electrophile]
+  home: F3/08-substitution/01-one-group-for-another
+  prerequisites: [functional-group, nucleophile, electrophile]
+- id: nucleophilic-substitution
+  term:
+    en: nucleophilic substitution
+    vi: phản ứng thế ái nhân
+  home: F3/08-substitution/01-one-group-for-another
+  prerequisites: [substitution-reaction, nucleophile, electrophile]
+- id: leaving-group
+  term:
+    en: leaving group
+    vi: nhóm rời
+  home: F3/08-substitution/02-the-leaving-group
+  prerequisites: [nucleophilic-substitution, electronegativity]
+- id: one-step-substitution
+  term:
+    en: one-step substitution
+    vi: phản ứng thế một bước
+  home: F3/08-substitution/03-substitution-in-one-step
+  prerequisites: [nucleophilic-substitution, leaving-group]
+- id: inversion-of-configuration
+  term:
+    en: inversion of configuration
+    vi: sự nghịch đảo cấu hình
+  home: F3/08-substitution/04-inversion-of-the-carbon
+  prerequisites: [one-step-substitution, stereocentre]
+- id: two-step-substitution
+  term:
+    en: two-step substitution
+    vi: phản ứng thế hai bước
+  home: F3/08-substitution/05-substitution-in-two-steps
+  prerequisites: [nucleophilic-substitution, carbocation, leaving-group]
+- id: s-adenosylmethionine
+  term:
+    en: S-adenosylmethionine
+    vi: S-adenosylmethionine
+  home: F3/08-substitution/07-the-methyl-donor-of-the-cell
+  prerequisites: [nucleophilic-substitution, leaving-group]
+- id: methylation
+  term:
+    en: methylation
+    vi: sự methyl hoá
+  home: F3/08-substitution/07-the-methyl-donor-of-the-cell
+  prerequisites: [s-adenosylmethionine, nucleophilic-substitution]
 - id: elimination-reaction
   term:
     en: elimination reaction

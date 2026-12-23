@@ -1060,6 +1060,41 @@ entries:
     vi: phản ứng thế
     home: F3
     source: university textbooks
+  - en: nucleophilic substitution
+    vi: phản ứng thế ái nhân
+    home: F3
+    source: university textbooks
+    note: a nucleophile replaces a leaving group at a carbon
+  - en: leaving group
+    vi: nhóm rời
+    home: F3
+    source: university textbooks
+    note: the group that departs with the bonding pair in a substitution
+  - en: one-step substitution
+    vi: phản ứng thế một bước
+    home: F3
+    source: university textbooks
+    note: the concerted path, with backside attack and inversion
+  - en: inversion of configuration
+    vi: sự nghịch đảo cấu hình
+    home: F3
+    source: university textbooks
+    note: the turning of a stereocentre as a nucleophile enters from the back
+  - en: two-step substitution
+    vi: phản ứng thế hai bước
+    home: F3
+    source: university textbooks
+    note: the path through a carbocation
+  - en: S-adenosylmethionine
+    vi: S-adenosylmethionine
+    home: F3
+    source: university textbooks
+    note: SAM, the methyl donor of the cell
+  - en: methylation
+    vi: sự methyl hoá
+    home: F3
+    source: university textbooks
+    note: the addition of a methyl group
   - en: elimination reaction
     vi: phản ứng tách
     home: F3

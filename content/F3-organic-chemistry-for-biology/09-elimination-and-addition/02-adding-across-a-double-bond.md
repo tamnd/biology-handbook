@@ -20,7 +20,7 @@ An addition of water across a double bond. The loose pair of the double bond tak
 
 ## Addition is the reverse of substitution's cousin
 
-The [[substitution-reaction>|substitution]] of Chapter 8 swaps one group for another on a single carbon. An addition is a different shape: it works on two carbons at once, and it changes a double bond to a single bond rather than swapping a group. Keep the two apart. In a substitution one group leaves as one group arrives, and the count of double bonds does not change. In an addition no group leaves, a double bond is used up, and two new single bonds form. The addition you draw here is run by many enzymes, which hold the double bond and the incoming group in place so the step is fast.
+The [[substitution-reaction|substitution]] of Chapter 8 swaps one group for another on a single carbon. An addition is a different shape: it works on two carbons at once, and it changes a double bond to a single bond rather than swapping a group. Keep the two apart. In a substitution one group leaves as one group arrives, and the count of double bonds does not change. In an addition no group leaves, a double bond is used up, and two new single bonds form. The addition you draw here is run by many enzymes, which hold the double bond and the incoming group in place so the step is fast.
 
 ::: example ex:f3-09-count-addition (What changes in an addition?)
 Water adds across a carbon-to-carbon double bond. Say what happens to the double bond, how many new bonds form, and whether anything leaves.

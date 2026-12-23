@@ -1,7 +1,7 @@
 ---
 title: Cộng qua một liên kết đôi
 source: content/F3-organic-chemistry-for-biology/09-elimination-and-addition/02-adding-across-a-double-bond.md
-source_hash: 1178f43f
+source_hash: 806fdaf4
 translator: agent:f3-ch09
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Một phản ứng cộng của nước qua một liên kết đôi. Cặp lỏn
 
 ## Phản ứng cộng là nghịch đảo của người anh em họ của phản ứng thế
 
-[[substitution-reaction>|Phản ứng thế]] của Chương 8 đổi một nhóm lấy một nhóm khác trên một carbon duy nhất. Một phản ứng cộng có hình dạng khác: nó làm việc trên hai carbon cùng lúc, và nó đổi một liên kết đôi thành một liên kết đơn chứ không đổi một nhóm. Hãy giữ hai cái tách bạch. Trong một phản ứng thế một nhóm rời đi khi một nhóm tới, và số liên kết đôi không đổi. Trong một phản ứng cộng không nhóm nào rời đi, một liên kết đôi bị dùng hết, và hai liên kết đơn mới tạo thành. Phản ứng cộng bạn vẽ ở đây được nhiều enzyme chạy, vốn giữ liên kết đôi và nhóm tới vào đúng chỗ để bước nhanh.
+[[substitution-reaction|Phản ứng thế]] của Chương 8 đổi một nhóm lấy một nhóm khác trên một carbon duy nhất. Một phản ứng cộng có hình dạng khác: nó làm việc trên hai carbon cùng lúc, và nó đổi một liên kết đôi thành một liên kết đơn chứ không đổi một nhóm. Hãy giữ hai cái tách bạch. Trong một phản ứng thế một nhóm rời đi khi một nhóm tới, và số liên kết đôi không đổi. Trong một phản ứng cộng không nhóm nào rời đi, một liên kết đôi bị dùng hết, và hai liên kết đơn mới tạo thành. Phản ứng cộng bạn vẽ ở đây được nhiều enzyme chạy, vốn giữ liên kết đôi và nhóm tới vào đúng chỗ để bước nhanh.
 
 ::: example ex:f3-09-count-addition (Cái gì đổi trong một phản ứng cộng?)
 Nước cộng qua một liên kết đôi carbon-carbon. Hãy nói cái gì xảy ra với liên kết đôi, bao nhiêu liên kết mới tạo thành, và có gì rời đi hay không.

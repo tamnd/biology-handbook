@@ -4,6 +4,17 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.8.5 (2026-12-24)
+
+### Added
+
+- Chapter 8 of Volume F3 Organic Chemistry for Biology, "Substitution", in English and Vietnamese, with its figures. The chapter teaches how one group takes the place of another on a single carbon. It shows the nucleophile that arrives and the group that leaves, what makes a good leaving group, the one-step path that inverts the carbon like an umbrella in the wind, the two-step path that runs through a flat carbocation, what tips a reaction to one path or the other, and the cell's own methyl donor S-adenosylmethionine that moves a methyl group onto DNA and many other targets.
+
+### Changed
+
+- Eight F3 concepts now have their home in a section of Volume F3 instead of a promise record. In Chapter 8 these are substitution-reaction and nucleophilic-substitution, both in section "One group for another", leaving-group in "The leaving group", one-step-substitution in "Substitution in one step", inversion-of-configuration in "Inversion of the carbon", two-step-substitution in "Substitution in two steps", and s-adenosylmethionine and methylation, both in "The methyl donor of the cell".
+- Chapter 9 now links substitution-reaction with a plain marker instead of a forward marker, since Chapter 8 defines the term in an earlier chapter.
+
 ## v0.8.4 (2026-12-24)
 
 ### Added
