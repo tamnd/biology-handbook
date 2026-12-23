@@ -1436,6 +1436,42 @@ entries:
     home: G1
     source: GDPT 2018
     note: sự không phân li is the event; the school books use không phân li of chromosomes in meiosis
+  - en: complementation
+    vi: sự bổ trợ
+    home: G1
+    source: university textbooks
+    note: bổ trợ is the verb, to complement; bổ sung is also in use
+  - en: complementation test
+    vi: phép thử bổ trợ
+    home: G1
+    source: university textbooks
+    note: also called phép lai cis-trans, the cis-trans test
+  - en: complementation group
+    vi: nhóm bổ trợ
+    home: G1
+    source: university textbooks
+    note: the set of mutations that fail to complement one another
+  - en: cistron
+    vi: cistron
+    home: G1
+    source: university textbooks
+    kept: true
+    note: Benzer's name for the gene as the unit of function; older books write xistron
+  - en: intragenic recombination
+    vi: tái tổ hợp nội gene
+    home: G1
+    source: university textbooks
+    note: recombination between two mutant sites inside one gene; tái tổ hợp trong gene is also in use
+  - en: fine-structure map
+    vi: bản đồ cấu trúc tinh vi
+    home: G1
+    source: university textbooks
+    note: the map of mutant sites inside one gene
+  - en: deletion mapping
+    vi: lập bản đồ bằng mất đoạn
+    home: G1
+    source: university textbooks
+    note: deletion is đột biến mất đoạn; placing a site by the deletions that remove it
   - en: cytoplasmic inheritance
     vi: di truyền ngoài nhân
     home: S18

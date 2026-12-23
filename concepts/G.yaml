@@ -313,3 +313,57 @@
     en: [one-gene-one-enzyme]
   home: G1/06-genes-that-act-together/06-one-gene-one-enzyme
   prerequisites: [gene, enzyme, biochemical-pathway]
+
+# G1 Genetics, Chapter 7 "One gene or two?".
+- id: complementation
+  term:
+    en: complementation
+    vi: sự bổ trợ
+  home: G1/07-one-gene-or-two/01-two-mutants-one-question
+  prerequisites: [recessive, phenotype, gene]
+- id: complementation-test
+  term:
+    en: complementation test
+    vi: phép thử bổ trợ
+  forms:
+    en: [complementation tests]
+  home: G1/07-one-gene-or-two/02-the-complementation-test
+  prerequisites: [complementation, allele]
+- id: complementation-group
+  term:
+    en: complementation group
+    vi: nhóm bổ trợ
+  forms:
+    en: [complementation groups]
+  home: G1/07-one-gene-or-two/03-reading-a-complementation-table
+  prerequisites: [complementation-test, gene]
+- id: cistron
+  term:
+    en: cistron
+    vi: cistron
+  forms:
+    en: [cistrons]
+  home: G1/07-one-gene-or-two/04-benzer-and-the-rii-phage
+  prerequisites: [complementation-test, gene]
+- id: intragenic-recombination
+  term:
+    en: intragenic recombination
+    vi: tái tổ hợp nội gene
+  home: G1/07-one-gene-or-two/05-recombination-within-a-gene
+  prerequisites: [genetic-recombination, gene]
+- id: fine-structure-map
+  term:
+    en: fine-structure map
+    vi: bản đồ cấu trúc tinh vi
+  forms:
+    en: [fine-structure maps]
+  home: G1/07-one-gene-or-two/06-the-fine-structure-map
+  prerequisites: [intragenic-recombination]
+- id: deletion-mapping
+  term:
+    en: deletion mapping
+    vi: lập bản đồ bằng mất đoạn
+  forms:
+    en: [deletion map, deletion maps]
+  home: G1/07-one-gene-or-two/07-deletion-mapping
+  prerequisites: [fine-structure-map]
