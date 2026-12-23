@@ -1,0 +1,7 @@
+title: Chance and evidence
+budget: 30
+concepts: [product-rule, sum-rule, expected-number, binomial-distribution, null-hypothesis, goodness-of-fit, degrees-of-freedom]
+figures: [g1-03-opening-plate, g1-03-chapter-map, g1-03-product-sum, g1-03-binomial, g1-03-chisq-curves, g1-03-chisq-worked, g1-03-too-good, g1-03-across-scales, g1-03-summary]
+sims: []
+data: []
+sources: [mendel1866, fisher1936, franklin2008, griffiths2020]

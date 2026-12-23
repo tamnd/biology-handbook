@@ -122,3 +122,52 @@
     en: [dihybrids]
   home: G1/02-mendels-factors/06-two-traits-at-once
   prerequisites: [monohybrid]
+
+# G1 Genetics, Chapter 3 "Chance and evidence" homes the probability a geneticist needs to test a cross.
+# The idea of a probability itself is a prerequisite from Math 3.0, Volume S21; the chi-squared test is homed
+# in Volume S25 (concepts/S.yaml, chi-squared-test) and the p-value in Volume F4, so this chapter references
+# them rather than redefining them.
+- id: product-rule
+  term:
+    en: product rule
+    vi: quy tắc nhân
+  home: G1/03-chance-and-evidence/01-two-rules-of-chance
+  prerequisites: []
+- id: sum-rule
+  term:
+    en: sum rule
+    vi: quy tắc cộng
+  home: G1/03-chance-and-evidence/01-two-rules-of-chance
+  prerequisites: []
+- id: expected-number
+  term:
+    en: expected number
+    vi: số lượng kì vọng
+  forms:
+    en: [expected numbers]
+  home: G1/03-chance-and-evidence/02-expected-numbers
+  prerequisites: [product-rule, sum-rule]
+- id: binomial-distribution
+  term:
+    en: binomial distribution
+    vi: phân phối nhị thức
+  home: G1/03-chance-and-evidence/03-counting-a-family
+  prerequisites: [product-rule, sum-rule]
+- id: null-hypothesis
+  term:
+    en: null hypothesis
+    vi: giả thuyết không
+  home: G1/03-chance-and-evidence/04-when-does-a-count-fit
+  prerequisites: [expected-number]
+- id: goodness-of-fit
+  term:
+    en: goodness of fit
+    vi: mức độ phù hợp
+  home: G1/03-chance-and-evidence/04-when-does-a-count-fit
+  prerequisites: [expected-number, null-hypothesis]
+- id: degrees-of-freedom
+  term:
+    en: degrees of freedom
+    vi: bậc tự do
+  home: G1/03-chance-and-evidence/05-degrees-of-freedom-and-a-critical-value
+  prerequisites: [goodness-of-fit]
