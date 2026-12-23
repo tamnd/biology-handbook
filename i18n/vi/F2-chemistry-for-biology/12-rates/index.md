@@ -1,7 +1,7 @@
 ---
 title: Tốc độ
 source: content/F2-chemistry-for-biology/12-rates/index.md
-source_hash: b0f7809e
+source_hash: f052bd51
 translator: agent:f2-ch12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Hai cốc cùng một loại sữa tươi, để một ngày. Cốc ấm, gần 
 
 Ai cũng biết sữa giữ được lâu hơn trong tủ lạnh. Thịt, cá và trái cây đã cắt cũng giữ được lâu hơn, và một ổ bánh mì đông lạnh giữ được hàng tháng. Không có gì về món ăn thay đổi khi bạn cho nó vào chỗ lạnh. Vẫn là những vi khuẩn ấy, vẫn là những loại đường ấy, vẫn là phản ứng biến sữa tươi thành chua ấy. Thứ thay đổi là tốc độ. Làm lạnh một phản ứng thì nó chậm lại; làm ấm thì nó nhanh lên. Cái lạnh không chặn sự hỏng, nó chỉ hoãn lại, và đó là lý do ngay cả tủ lạnh cũng không thể giữ sữa tươi mãi.
 
-Chương này nói về tốc độ của một phản ứng: cái gì định ra nó, làm sao đo nó, và làm sao thay đổi nó. Chương trước, về chiều, cho bạn biết một phản ứng đi theo hướng nào và liệu nó có thể xảy ra hay không. Đó là một câu hỏi tách biệt với chuyện nhanh chậm. Một viên kim cương sẽ biến thành than chì, và một hỗn hợp xăng với không khí sẽ cháy thành carbon dioxide và nước, vì cả hai phản ứng đều giải phóng năng lượng tự do. Thế mà một viên kim cương tồn tại hàng thiên niên kỷ và một bình xăng nằm im cho tới khi một tia lửa châm vào nó. Một phản ứng có thể đi xuống rất mạnh về [[gibbs-free-energy>]] mà vẫn quá chậm để thấy được. Chiều và tốc độ là hai chuyện khác nhau, và một tế bào sống phải điều khiển cả hai.
+Chương này nói về tốc độ của một phản ứng: cái gì định ra nó, làm sao đo nó, và làm sao thay đổi nó. Chương trước, về chiều, cho bạn biết một phản ứng đi theo hướng nào và liệu nó có thể xảy ra hay không. Đó là một câu hỏi tách biệt với chuyện nhanh chậm. Một viên kim cương sẽ biến thành than chì, và một hỗn hợp xăng với không khí sẽ cháy thành carbon dioxide và nước, vì cả hai phản ứng đều giải phóng năng lượng tự do. Thế mà một viên kim cương tồn tại hàng thiên niên kỷ và một bình xăng nằm im cho tới khi một tia lửa châm vào nó. Một phản ứng có thể đi xuống rất mạnh về [[gibbs-free-energy]] mà vẫn quá chậm để thấy được. Chiều và tốc độ là hai chuyện khác nhau, và một tế bào sống phải điều khiển cả hai.
 
 Tốc độ là câu hỏi cho phép một tế bào sống được. Những phản ứng vận hành bạn, phân giải đường, sao chép DNA, kích một dây thần kinh, tự chúng đều quá chậm ở nhiệt độ của một cơ thể. Một tế bào tăng tốc chúng, lên hàng triệu lần và hơn nữa, bằng những [[catalyst>|chất xúc tác]] do chính nó làm ra gọi là [[enzyme>|enzyme]]. Môn học về tốc độ phản ứng gọi là động hoá học, và nó là nền tảng để xây toàn bộ hoá học của sự sống. Trong chương này bạn học cách đo một tốc độ, nói nó phụ thuộc thế nào vào lượng có mặt và vào nhiệt độ, và thấy một chất xúc tác làm gì. Bạn kết thúc với enzyme, chất xúc tác khiến sự sống đủ nhanh để xảy ra.
 

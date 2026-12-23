@@ -1,7 +1,7 @@
 ---
 title: Cân bằng
 source: content/F2-chemistry-for-biology/13-equilibrium/index.md
-source_hash: 561cda1f
+source_hash: 6bfcd633
 translator: agent:f2-ch13
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Sau chương này bạn có thể:
 - nói một phản ứng ở trạng thái cân bằng nghĩa là gì, và vì sao một hệ ở trạng thái nghỉ vẫn bận rộn bên dưới;
 - viết hằng số cân bằng cho một phản ứng đã cân bằng, và nói một giá trị lớn hay nhỏ cho bạn biết điều gì;
 - dùng thương số phản ứng để nói chiều một hỗn hợp sẽ đi trước khi nó đạt cân bằng;
-- nối hằng số cân bằng với [[gibbs-free-energy>|năng lượng tự do Gibbs]] của Chương 11, để điểm cân bằng là điểm thấp nhất của năng lượng tự do;
+- nối hằng số cân bằng với [[gibbs-free-energy|năng lượng tự do Gibbs]] của Chương 11, để điểm cân bằng là điểm thấp nhất của năng lượng tự do;
 - phát biểu nguyên lí Le Chatelier, và tìm ra sự chuyển dịch khi bạn thay đổi một nồng độ, một áp suất hay nhiệt độ;
 - giải thích vì sao chỉ một thay đổi nhiệt độ mới làm thay đổi chính hằng số cân bằng;
 - dùng những ý tưởng này cho oxygen mà haemoglobin gắn, và cho carbon dioxide và hydrogencarbonate của máu.

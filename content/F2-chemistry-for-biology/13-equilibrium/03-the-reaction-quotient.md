@@ -30,7 +30,7 @@ Now $Q = 1.0$, which is well below $K = 49$. So $Q < K$: there is too little hyd
 
 ## The balance point is the lowest free energy
 
-The reaction quotient is the bridge from this chapter back to Chapter 11 and the [[gibbs-free-energy>]]. Chapter 11 said that a reaction runs in the direction that lowers the free energy, and stops where the free energy is lowest. The quotient $Q$ tells you where on that slope the mixture stands. The free energy change of the reaction at any moment is
+The reaction quotient is the bridge from this chapter back to Chapter 11 and the [[gibbs-free-energy]]. Chapter 11 said that a reaction runs in the direction that lowers the free energy, and stops where the free energy is lowest. The quotient $Q$ tells you where on that slope the mixture stands. The free energy change of the reaction at any moment is
 $$ \Delta G = \Delta G^\circ + RT \ln Q, $$
 where $\Delta G^\circ$ is the free energy change under standard conditions, $R$ is the gas constant and $T$ is the temperature [@atkins2016]. When $Q$ is small, the logarithm is negative, $\Delta G$ is negative, and the reaction runs forwards. As the reaction proceeds, $Q$ rises and $\Delta G$ climbs towards zero.
 

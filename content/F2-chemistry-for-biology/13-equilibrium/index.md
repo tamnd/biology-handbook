@@ -19,7 +19,7 @@ After this chapter you can:
 - say what it means for a reaction to be at equilibrium, and why a system at rest is still busy underneath;
 - write the equilibrium constant for a balanced reaction, and say what a large or a small value tells you;
 - use the reaction quotient to say which way a mixture will move before it reaches equilibrium;
-- tie the equilibrium constant to the [[gibbs-free-energy>]] of Chapter 11, so that the balance point is the lowest point of the free energy;
+- tie the equilibrium constant to the [[gibbs-free-energy]] of Chapter 11, so that the balance point is the lowest point of the free energy;
 - state Le Chatelier's principle, and work out the shift when you change a concentration, a pressure or the temperature;
 - explain why only a change in temperature changes the equilibrium constant itself;
 - use these ideas on the oxygen that haemoglobin binds, and on the carbon dioxide and hydrogencarbonate of blood.

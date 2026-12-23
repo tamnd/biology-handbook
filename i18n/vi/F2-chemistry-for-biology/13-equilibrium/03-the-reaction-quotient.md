@@ -1,7 +1,7 @@
 ---
 title: Thương số phản ứng
 source: content/F2-chemistry-for-biology/13-equilibrium/03-the-reaction-quotient.md
-source_hash: e88ac965
+source_hash: 408e854b
 translator: agent:f2-ch13
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Giờ $Q = 1.0$, thấp hơn hẳn $K = 49$. Vậy $Q < K$: có quá ít hydroge
 
 ## Điểm cân bằng là năng lượng tự do thấp nhất
 
-Thương số phản ứng là cây cầu từ chương này trở lại Chương 11 và [[gibbs-free-energy>|năng lượng tự do Gibbs]]. Chương 11 nói rằng một phản ứng chạy theo chiều hạ năng lượng tự do, và dừng ở nơi năng lượng tự do thấp nhất. Thương số $Q$ cho bạn biết hỗn hợp đứng ở đâu trên cái dốc ấy. Biến thiên năng lượng tự do của phản ứng ở bất kì lúc nào là
+Thương số phản ứng là cây cầu từ chương này trở lại Chương 11 và [[gibbs-free-energy|năng lượng tự do Gibbs]]. Chương 11 nói rằng một phản ứng chạy theo chiều hạ năng lượng tự do, và dừng ở nơi năng lượng tự do thấp nhất. Thương số $Q$ cho bạn biết hỗn hợp đứng ở đâu trên cái dốc ấy. Biến thiên năng lượng tự do của phản ứng ở bất kì lúc nào là
 $$ \Delta G = \Delta G^\circ + RT \ln Q, $$
 trong đó $\Delta G^\circ$ là biến thiên năng lượng tự do dưới điều kiện chuẩn, $R$ là hằng số khí và $T$ là nhiệt độ [@atkins2016]. Khi $Q$ nhỏ, logarit âm, $\Delta G$ âm, và phản ứng chạy xuôi. Khi phản ứng tiến hành, $Q$ tăng và $\Delta G$ leo về phía không.
 
