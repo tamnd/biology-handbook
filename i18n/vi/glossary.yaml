@@ -515,6 +515,40 @@ entries:
     vi: phân tử phân cực
     home: F2
     source: university textbooks
+  - en: periodic table
+    vi: bảng tuần hoàn
+    home: F2
+    source: GDPT 2018
+  - en: electron shell
+    vi: lớp electron
+    home: F2
+    source: GDPT 2018
+  - en: atomic orbital
+    vi: orbital nguyên tử
+    home: F2
+    source: GDPT 2018
+    note: often shortened to orbital, or AO
+  - en: valence electron
+    vi: electron hoá trị
+    home: F2
+    source: GDPT 2018
+  - en: ion
+    vi: ion
+    home: F2
+    source: GDPT 2018
+  - en: ionisation energy
+    vi: năng lượng ion hoá
+    home: F2
+    source: GDPT 2018
+  - en: electronegativity
+    vi: độ âm điện
+    home: F2
+    source: GDPT 2018
+  - en: periodic trend
+    vi: xu hướng tuần hoàn
+    home: F2
+    source: university textbooks
+    note: the school books speak of quy luật biến đổi tuần hoàn, the periodic law of change
   - en: macromolecule
     vi: đại phân tử
     home: S16
