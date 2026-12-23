@@ -3492,6 +3492,41 @@ entries:
     vi: bậc độ lớn
     home: F1
     source: university textbooks
+  - en: significant figures
+    vi: chữ số có nghĩa
+    home: F1
+    source: university textbooks
+    note: the digits of a measurement that carry real information
+  - en: honest range
+    vi: khoảng trung thực
+    home: F1
+    source: university textbooks
+    note: a low and a high value given in place of a single false-precise number
+  - en: molecules per cell
+    vi: số phân tử mỗi tế bào
+    home: F1
+    source: university textbooks
+    note: the count found from a concentration and the volume of a cell
+  - en: doubling time
+    vi: thời gian nhân đôi
+    home: F1
+    source: university textbooks
+    note: the time in which a growing quantity becomes twice as large
+  - en: genome size
+    vi: kích thước hệ gene
+    home: F1
+    source: university textbooks
+    note: the total number of base pairs in one copy of the genome
+  - en: C-value
+    vi: giá trị C
+    home: F1
+    source: university textbooks
+    note: the amount of DNA in one haploid genome, by mass or by base-pair count
+  - en: provenance of a number
+    vi: xuất xứ của một con số
+    home: F1
+    source: university textbooks
+    note: the organism, the condition, the method and the source behind a measured value
   - en: centrifugation
     vi: li tâm
     home: F7

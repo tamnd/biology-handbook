@@ -24,6 +24,59 @@
     en: Fermi estimate
   home: F1/03-the-envelope
   prerequisites: [order-of-magnitude]
+- id: significant-figures
+  term:
+    en: significant figures
+    vi: chữ số có nghĩa
+  home: F1/02-honest-digits
+  prerequisites: [order-of-magnitude]
+- id: honest-range
+  term:
+    en: honest range
+    vi: khoảng trung thực
+  home: F1/02-honest-digits
+  prerequisites: [significant-figures]
+- id: geometric-mean
+  term:
+    en: geometric mean
+  home: F1/03-the-envelope
+  prerequisites: [honest-range]
+- id: molecules-per-cell
+  term:
+    en: molecules per cell
+    vi: số phân tử mỗi tế bào
+  home: F1/05-counting-molecules
+  prerequisites: [concentration, cell-size]
+- id: doubling-time
+  term:
+    en: doubling time
+    vi: thời gian nhân đôi
+  home: F1/12-growth
+  prerequisites: [exponential-growth]
+- id: genome-size
+  term:
+    en: genome size
+    vi: kích thước hệ gene
+  home: F1/13-genomes
+  prerequisites: []
+- id: c-value
+  term:
+    en: C-value
+    vi: giá trị C
+  home: F1/13-genomes
+  prerequisites: [genome-size]
+- id: biomass
+  term:
+    en: biomass
+    vi: sinh khối
+  home: F1/14-the-weight-of-life
+  prerequisites: []
+- id: provenance-of-a-number
+  term:
+    en: provenance of a number
+    vi: xuất xứ của một con số
+  home: F1/16-where-a-number-comes-from
+  prerequisites: []
 
 # F2 Chemistry for Biology
 - id: atom
