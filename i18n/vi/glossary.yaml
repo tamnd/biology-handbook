@@ -976,6 +976,16 @@ entries:
     vi: nhóm chức
     home: F3
     source: GDPT 2018
+  - en: constitutional isomer
+    vi: đồng phân cấu tạo
+    home: F3
+    source: university textbooks
+    note: molecules with the same formula but a different order of bonds; also called a structural isomer
+  - en: hybridisation
+    vi: sự lai hoá
+    home: F3
+    source: university textbooks
+    note: the mixing of atomic orbitals that sets the shape of the bonds around an atom
   - en: enantiomer
     vi: đồng phân đối quang
     home: F3
