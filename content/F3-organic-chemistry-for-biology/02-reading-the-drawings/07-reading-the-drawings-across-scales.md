@@ -1,0 +1,13 @@
+---
+title: Across scales
+---
+
+One idea runs through the whole chapter. A molecule can be drawn at many levels, from a bare list of atoms to a solid model. Each level keeps what the one before it had and adds one more fact of its own. The six drawings of glucose in @fig:f3-02-opening-plate are these levels, set side by side. Read them from left to right and top to bottom as a ladder of detail.
+
+The molecular formula, $\mathrm{C_6H_{12}O_6}$, is the top rung. It tells you which atoms are present and how many, and nothing more. It is the right drawing when all you need is the count, for example to balance a reaction or to work out a mass. But it hides everything about how the atoms join, so two different molecules, glucose and fructose, share the same molecular formula. The formula is true and small, and it is also the least that a drawing can say.
+
+The condensed formula and the skeletal formula are the next rungs. They add the order and the frame: which atom is joined to which, where the rings are, where the double bonds and the heteroatoms sit. This is the level of most of organic chemistry, because it is where reactions happen. A chemist looks at a skeletal formula and sees at once the $\mathrm{OH}$ groups that make glucose dissolve in water and the ring that it can open and close. Almost all of the working life of a molecule can be read at this level, which is why the skeletal formula is the one you have learned to read in full.
+
+The ball-and-stick model and the space-filling model are the bottom rungs, the most literal. The ball-and-stick model adds the angles: it shows that the bonds of each carbon point to the corners of a tetrahedron, and that the ring of glucose is puckered, not flat. The space-filling model adds the room each atom takes up, by drawing every atom as a solid ball at its true size. This is the level you need when the question is about shape and fit: whether a molecule slots into the pocket of an enzyme, or whether two molecules can lie close. You gain the full shape and you lose the clear view of the bonds, which are now buried inside the solid.
+
+So the ladder of drawings is a ladder of trades, as the ladder of microscopes was in Volume C1. As you go down, you see more of the real object in space, but the drawing grows slower to make and harder to read at a glance. A chemist chooses the rung to fit the question: the formula to count atoms, the skeletal formula to follow a reaction, the space-filling model to judge a fit. No single drawing is the molecule; each is a true map of it at one level of detail. Knowing which rung answers which question is a large part of reading the chemistry of life, and the skeletal formula, in the middle of the ladder, is the rung you will stand on most.

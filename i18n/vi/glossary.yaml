@@ -972,6 +972,16 @@ entries:
     vi: chất xúc tác
     home: F2
     source: GDPT 2018
+  - en: skeletal formula
+    vi: công thức khung
+    home: F3
+    source: GDPT 2018
+    note: draws only the carbon frame; each line-end and corner is a carbon
+  - en: condensed formula
+    vi: công thức cấu tạo thu gọn
+    home: F3
+    source: GDPT 2018
+    note: writes the atoms in a line and gathers the hydrogens next to the atom that carries them
   - en: functional group
     vi: nhóm chức
     home: F3
