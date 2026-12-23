@@ -1,0 +1,10 @@
+key: flowers2019
+type: book
+authors: [Paul Flowers, Klaus Theopold, Richard Langley, William R. Robinson]
+title: "Chemistry 2e"
+publisher: OpenStax, Rice University
+address: Houston, Texas
+year: 2019
+isbn: 978-1-947172-61-6
+open: true
+note: The free, openly licensed first-year chemistry textbook. F2 uses it as the backbone for electron configurations, ionisation energies, the periodic trends and the elemental composition of the human body.

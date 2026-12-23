@@ -112,6 +112,64 @@
     vi: phản ứng oxi hoá - khử
   home: F2/16-redox-and-metals
   prerequisites: [chemical-equilibrium]
+- id: periodic-table
+  term:
+    en: periodic table
+    vi: bảng tuần hoàn
+  home: F2/02-electrons-and-the-table/01-mendeleevs-gaps
+  prerequisites: [atom]
+- id: electron-shell
+  term:
+    en: electron shell
+    vi: lớp electron
+  forms:
+    en: [shell, shells, electron shells]
+  home: F2/02-electrons-and-the-table/02-shells
+  prerequisites: [atom]
+- id: atomic-orbital
+  term:
+    en: atomic orbital
+    vi: orbital nguyên tử
+  forms:
+    en: [orbital, orbitals]
+  home: F2/02-electrons-and-the-table/03-orbitals-in-pictures
+  prerequisites: [electron-shell]
+- id: valence-electron
+  term:
+    en: valence electron
+    vi: electron hoá trị
+  forms:
+    en: [valence electrons]
+  home: F2/02-electrons-and-the-table/04-the-outer-shell
+  prerequisites: [electron-shell]
+- id: ion
+  term:
+    en: ion
+    vi: ion
+  forms:
+    en: [ions]
+  home: F2/02-electrons-and-the-table/04-the-outer-shell
+  prerequisites: [atom, valence-electron]
+- id: ionisation-energy
+  term:
+    en: ionisation energy
+    vi: năng lượng ion hoá
+  home: F2/02-electrons-and-the-table/05-across-the-table
+  prerequisites: [valence-electron]
+- id: electronegativity
+  term:
+    en: electronegativity
+    vi: độ âm điện
+  home: F2/02-electrons-and-the-table/05-across-the-table
+  prerequisites: [valence-electron]
+- id: periodic-trend
+  term:
+    en: periodic trend
+    vi: xu hướng tuần hoàn
+  forms:
+    en: [periodic trends]
+  home: F2/02-electrons-and-the-table/05-across-the-table
+  prerequisites: [periodic-table, valence-electron]
 
 # F3 Organic Chemistry for Biology
 - id: functional-group
