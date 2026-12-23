@@ -35,3 +35,90 @@
     en: [units of heredity]
   home: G1/01-like-and-unlike/05-genotype-and-phenotype
   prerequisites: [heredity]
+
+# G1 Genetics, Chapter 2 "Mendel's factors".
+- id: dominant
+  term:
+    en: dominant
+    vi: trội
+  home: G1/02-mendels-factors/02-dominant-and-recessive
+  prerequisites: [trait]
+- id: recessive
+  term:
+    en: recessive
+    vi: lặn
+  home: G1/02-mendels-factors/02-dominant-and-recessive
+  prerequisites: [dominant]
+- id: allele
+  term:
+    en: allele
+    vi: allele
+  forms:
+    en: [alleles]
+  home: G1/02-mendels-factors/03-two-factors
+  prerequisites: [gene]
+  first_met: S18
+- id: homozygous
+  term:
+    en: homozygous
+    vi: đồng hợp
+  forms:
+    en: [homozygote, homozygotes]
+  home: G1/02-mendels-factors/03-two-factors
+  prerequisites: [allele]
+- id: heterozygous
+  term:
+    en: heterozygous
+    vi: dị hợp
+  forms:
+    en: [heterozygote, heterozygotes]
+  home: G1/02-mendels-factors/03-two-factors
+  prerequisites: [allele]
+- id: genotype
+  term:
+    en: genotype
+    vi: kiểu gene
+  forms:
+    en: [genotypes]
+  home: G1/02-mendels-factors/03-two-factors
+  prerequisites: [allele]
+  first_met: S18
+- id: phenotype
+  term:
+    en: phenotype
+    vi: kiểu hình
+  forms:
+    en: [phenotypes]
+  home: G1/02-mendels-factors/03-two-factors
+  prerequisites: [genotype]
+  first_met: S18
+- id: segregation
+  term:
+    en: segregation
+    vi: phân li
+  home: G1/02-mendels-factors/04-the-law-of-segregation
+  prerequisites: [allele]
+- id: monohybrid
+  term:
+    en: monohybrid
+    vi: lai một tính
+  forms:
+    en: [monohybrids]
+  home: G1/02-mendels-factors/04-the-law-of-segregation
+  prerequisites: [allele]
+- id: test-cross
+  term:
+    en: test cross
+    vi: lai phân tích
+  forms:
+    en: [test crosses]
+  home: G1/02-mendels-factors/05-the-test-cross
+  prerequisites: [heterozygous]
+- id: dihybrid
+  term:
+    en: dihybrid
+    vi: lai hai tính
+  forms:
+    en: [dihybrids]
+  home: G1/02-mendels-factors/06-two-traits-at-once
+  prerequisites: [monohybrid]

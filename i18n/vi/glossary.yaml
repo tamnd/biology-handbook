@@ -1243,6 +1243,28 @@ entries:
     vi: đơn vị di truyền
     home: G1
     source: university textbooks
+  - en: dominant
+    vi: trội
+    home: G1
+    source: university textbooks
+  - en: recessive
+    vi: lặn
+    home: G1
+    source: university textbooks
+  - en: monohybrid
+    vi: lai một tính
+    home: G1
+    source: university textbooks
+    note: phép lai một tính trạng is the full form
+  - en: dihybrid
+    vi: lai hai tính
+    home: G1
+    source: university textbooks
+    note: phép lai hai tính trạng is the full form
+  - en: test cross
+    vi: lai phân tích
+    home: G1
+    source: university textbooks
   - en: independent assortment
     vi: phân li độc lập
     home: S18
