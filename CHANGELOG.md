@@ -17,6 +17,24 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 - Chapter 4 now links fermi-estimate and geometric-mean with a plain marker instead of a forward marker, since Chapter 3 defines both terms in an earlier chapter.
 
+## v0.8.9 (2026-12-24)
+
+### Added
+
+- Chapter 13 of Volume F3 Organic Chemistry for Biology, "Nitrogen and aromatic rings", in English and Vietnamese, with its figures. The chapter brings nitrogen into the carbon skeleton and then builds the flat rings of the bases. It shows the amine, the imine and its Schiff base that form when an amine meets a carbonyl, the way vitamin B6 as pyridoxal phosphate uses an imine to move an amino group in transamination, what makes a flat ring aromatic and stable, the heterocycle that puts nitrogen in such a ring, and the purine and pyrimidine bases of DNA and RNA with their base pairs and their stacking.
+- Ten F3 concepts now have their home in a section of Chapter 13: amine in section "Nitrogen joins the skeleton", imine and schiff-base in "The imine", pyridoxal-phosphate and transamination in "Vitamin B6 and transamination", aromaticity and aromatic-ring in "What makes a flat ring stable", heterocycle in "Aromatic rings with nitrogen", and purine and pyrimidine in "The bases of DNA and RNA".
+
+## v0.8.8 (2026-12-24)
+
+### Added
+
+- Chapter 12 of Volume F3 Organic Chemistry for Biology, "Carbon beside a carbonyl", in English and Vietnamese, with its figures. The chapter teaches the chemistry of the carbon next to a carbonyl, the alpha carbon. It shows why an alpha hydrogen is weakly acidic, the enol and the enolate that form when it leaves, the change between the keto and the enol forms, the aldol reaction that joins two carbonyl molecules at the alpha carbon, the retro-aldol that cuts a sugar in two in the cell, and the Claisen condensation that builds a fatty acid two carbons at a time through the thioester acetyl-CoA.
+
+### Changed
+
+- Eight F3 concepts now have their home in a section of Chapter 12 instead of a promise record: alpha-carbon and alpha-hydrogen in section "The alpha carbon", enol, enolate and keto-enol-tautomerism in "The enol and the enolate", aldol-reaction in "A new carbon-to-carbon bond", retro-aldol in "Cutting a sugar in two", and claisen-condensation in "The thioester and the Claisen".
+- Chapter 12 now links acetyl-coa, thioester and acyl-transfer with a plain marker instead of a forward marker, since Chapter 11 defines those terms in an earlier chapter.
+
 ## v0.8.7 (2026-12-24)
 
 ### Added

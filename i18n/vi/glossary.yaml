@@ -1189,14 +1189,54 @@ entries:
     home: F3
     source: university textbooks
     note: the product when a second alcohol replaces the O H of a hemiacetal; the glycosidic bond that joins sugars is an acetal
+  - en: thioester
+    vi: thioester
+    home: F3
+    source: university textbooks
+    note: an acyl group joined to a sulfur, as in acetyl-CoA; the activated form the cell uses to join carbon to carbon
+  - en: acetyl-CoA
+    vi: acetyl-CoA
+    home: F3
+    source: university textbooks
+    note: an acetyl group carried on coenzyme A by a thioester bond; the cell's activated two-carbon unit
+  - en: alpha carbon
+    vi: carbon alpha
+    home: F3
+    source: university textbooks
+    note: the carbon next to a carbonyl carbon
+  - en: alpha hydrogen
+    vi: hydrogen alpha
+    home: F3
+    source: university textbooks
+    note: a hydrogen on the alpha carbon; it is weakly acidic
   - en: enol
     vi: enol
     home: F3
     source: university textbooks
+  - en: enolate
+    vi: enolate
+    home: F3
+    source: university textbooks
+    note: the anion left when the alpha hydrogen leaves; its negative charge is shared between the alpha carbon and the oxygen
+  - en: keto-enol tautomerism
+    vi: hiện tượng hỗ biến keto-enol
+    home: F3
+    source: university textbooks
+    note: the fast trade of a proton that turns the keto form into the enol form and back
   - en: aldol reaction
     vi: phản ứng aldol
     home: F3
     source: university textbooks
+  - en: retro-aldol reaction
+    vi: phản ứng retro-aldol
+    home: F3
+    source: university textbooks
+    note: the reverse of the aldol reaction; it cuts a carbon-to-carbon bond, as aldolase cuts a sugar in two
+  - en: Claisen condensation
+    vi: phản ứng ngưng tụ Claisen
+    home: F3
+    source: university textbooks
+    note: an enolate adds to the carbonyl of an ester or a thioester, then a group leaves; it joins carbon to carbon and builds fatty acids
   - en: aromaticity
     vi: tính thơm
     home: F3
@@ -1206,6 +1246,46 @@ entries:
     home: F3
     source: university textbooks
     note: Older books write imin.
+  - en: amine
+    vi: amin
+    home: F3
+    source: university textbooks
+    note: a nitrogen joined to carbon, with one lone pair
+  - en: Schiff base
+    vi: base Schiff
+    home: F3
+    source: university textbooks
+    note: another name for an imine from an amine and an aldehyde or a ketone
+  - en: pyridoxal phosphate
+    vi: pyridoxal phosphat
+    home: F3
+    source: university textbooks
+    note: the working form of vitamin B6; abbreviated PLP
+  - en: transamination
+    vi: sự chuyển amin
+    home: F3
+    source: university textbooks
+    note: the move of an amino group from an amino acid to a keto acid
+  - en: aromatic ring
+    vi: vòng thơm
+    home: F3
+    source: university textbooks
+    note: a flat ring that has aromaticity, such as benzene
+  - en: heterocycle
+    vi: dị vòng
+    home: F3
+    source: university textbooks
+    note: a ring in which at least one ring atom is not carbon
+  - en: purine
+    vi: purin
+    home: F3
+    source: university textbooks
+    note: the larger base, two fused rings; adenine and guanine
+  - en: pyrimidine
+    vi: pyrimidin
+    home: F3
+    source: university textbooks
+    note: the smaller base, one six-membered ring; cytosine, thymine and uracil
   - en: radical
     vi: gốc tự do
     home: F3
