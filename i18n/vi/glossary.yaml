@@ -1408,8 +1408,39 @@ entries:
     note: di truyền tế bào chất is also in use
   - en: pedigree
     vi: phả hệ
-    home: S18
+    home: G1
     source: GDPT 2018
+  - en: proband
+    vi: cá thể khởi phát
+    home: G1
+    source: university textbooks
+    note: the person through whom a family is found; also called the propositus
+  - en: autosomal dominant
+    vi: trội trên nhiễm sắc thể thường
+    home: G1
+    source: university textbooks
+  - en: autosomal recessive
+    vi: lặn trên nhiễm sắc thể thường
+    home: G1
+    source: university textbooks
+  - en: carrier
+    vi: thể mang
+    home: G1
+    source: university textbooks
+    note: a healthy heterozygote for a recessive allele; thể mang gene lặn in full
+  - en: consanguinity
+    vi: hôn phối cận huyết
+    home: G1
+    source: university textbooks
+    note: a mating between relatives; kết hôn cận huyết is also in use
+  - en: X-linked recessive
+    vi: lặn liên kết X
+    home: G1
+    source: university textbooks
+  - en: X-linked dominant
+    vi: trội liên kết X
+    home: G1
+    source: university textbooks
   - en: heritability
     vi: hệ số di truyền
     home: S18

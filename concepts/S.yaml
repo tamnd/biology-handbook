@@ -843,12 +843,9 @@
     en: [map distance]
   home: S18/09-a-map-from-crosses
   prerequisites: [genetic-linkage, genetic-recombination]
-- id: pedigree
-  term:
-    en: pedigree
-    vi: phả hệ
-  home: S18/12-reading-a-family
-  prerequisites: [dominance]
+# The concept pedigree is first met at school (S18/12-reading-a-family), but its first bold definition in the
+# handbook is in Volume G1, Chapter 14 "Pedigrees". Its record therefore lives in concepts/G.yaml, with
+# first_met: S18, so the bold term and its home sit in the same volume.
 - id: heritability
   term:
     en: heritability
