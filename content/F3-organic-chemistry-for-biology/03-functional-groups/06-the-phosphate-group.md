@@ -2,7 +2,7 @@
 title: The phosphate group
 ---
 
-The last of the groups built on a single core atom is the phosphate group, and it is the one the cell leans on hardest. It is a phosphorus atom joined to four oxygens, written in full as $-\mathrm{OPO_3^{2-}}$. It is a strong acid that has already given up its protons, so it comes carrying a double negative charge. It builds the handle by which the cell carries energy, and it makes the backbone that holds your genes. For a group of five atoms, it does a remarkable amount.
+The last of the groups built on a single core atom is the phosphate group, and it is the one the cell leans on hardest. It is a phosphorus atom joined to four oxygens, written in full as $-\mathrm{OPO_3^{2-}}$. It is a strong acid that has already given up its protons, so it comes carrying a double negative charge. It builds the handle by which the cell carries energy, and it makes the backbone that holds your genes. For a group of five atoms, it does a large share of the cell's work.
 
 ::: definition def:f3-03-phosphate (Phosphate group)
 A **phosphate group** is a phosphorus atom joined to four oxygens, written $-\mathrm{OPO_3^{2-}}$. Its oxygens hold protons so weakly that at the pH of the body the group has given them up and carries one or two negative charges. It is a strong [[acid]], and it joins two molecules by bridging through one of its oxygens.

@@ -179,7 +179,7 @@ The carboxyl group is an acid: at the pH of the body it has given its proton to 
 ::: solution exr:f3-03-read-serine
 1. At the pH of the body the carboxyl group is negative, the amino group is positive, and the hydroxyl group carries no charge.
 2. The one plus and the one minus cancel, so serine has no net charge; it is a zwitterion.
-3. The hydroxyl group is a neutral, water-gripping group, and it is the extra group that marks serine out among the simplest amino acids. The charged carboxyl and amino groups also pull serine strongly into water, so serine dissolves very well.
+3. The hydroxyl group is a neutral, water-gripping group, and it is the extra group that marks serine out among the simplest amino acids. The charged carboxyl and amino groups also pull serine strongly into water, so serine dissolves readily.
 :::
 
 ::: answer exr:f3-03-pka-ladder
@@ -197,7 +197,7 @@ The carboxyl group is an acid: at the pH of the body it has given its proton to 
 
 ::: solution exr:f3-03-disulfide
 1. When the bridge forms, each of the two thiol groups gives up its hydrogen, and the two sulfur atoms join directly, sulfur to sulfur.
-2. Because the bridge can be unmade, the cell can lock a protein into shape and later unlock it, and it can repair a bridge made in the wrong place. A fastener that only ever closed would be far less useful.
+2. Because the bridge can be unmade, the cell can lock a protein into shape and later open it, and it can repair a bridge made in the wrong place. A fastener that only ever closed would be far less useful.
 3. Hair and nails are full of disulfide bridges, and insulin is held in shape by three of them.
 :::
 

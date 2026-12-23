@@ -4,7 +4,7 @@ title: Notes
 
 ## Talk about it
 
-- The chapter says the carbon frame is "dull" and the groups do the work. Is this fair? Petrol and plastics are nearly all frame, and they do plenty. What does "dull" really mean here?
+- The chapter says the carbon frame is "dull" and the groups do the work. Is this fair? Petrol and plastics are nearly all frame, and they do plenty. What does "dull" mean here?
 - A carboxyl group and an amino group carry opposite charges at the pH of the body. If you put many of each along one long molecule, what might happen? (This is a first look at how a protein folds.)
 - We never mix cleaning products at home because an acid and bleach together can make a poison gas. Which functional groups do you think are changing hands when that happens?
 
