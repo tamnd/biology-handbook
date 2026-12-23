@@ -1,0 +1,39 @@
+"""F2, Chapter 1, fig:mass-bar. The mass of a body as one stacked bar, O C H N filling 96 percent.
+
+Mass shares from the open text (flowers2019): O 65, C 18, H 10, N 3 percent, and 4 percent for all other elements.
+"""
+
+from _f2_01 import CODE, w  # noqa: F401
+from bhb.figlib import figure, tint
+
+BAR = 12.0                              # the length of the bar in canvas units (percent to units: x 0.12)
+HT = 1.1
+PARTS = [
+    ("O", "oxygen", 65, "plastid"),
+    ("C", "carbon", 18, "energy"),
+    ("H", "hydrogen", 10, "water"),
+    ("N", "nitrogen", 3, "dna"),
+    ("", "other", 4, "muted"),
+]
+
+
+@figure("f2-01-mass-bar", size=(w(0.9), 1.9),
+        alt="A horizontal bar read left to right. The leftmost part, about two thirds, is oxygen; then carbon, a"
+            " shorter part for hydrogen, a short part for nitrogen, together filling 96 percent under a bracket"
+            " marked 96 percent of the mass; the last 4 percent is one small part for all other elements. The"
+            " share of each part is printed below it.")
+def mass_bar(c):
+    x = 0.0
+    four_end = 0.0
+    for sym, name, pct, col in PARTS:
+        wseg = pct / 100 * BAR
+        c.polygon([(x, 0), (x + wseg, 0), (x + wseg, HT), (x, HT)], fill=tint(col, 0.55), color="ink", width=0.9)
+        mid = x + wseg / 2
+        if sym:
+            c.text((mid, HT / 2), sym, pos="center", size="footnotesize")
+        c.text((mid, -0.35), f"{pct}\\%", pos="center", size="footnotesize")
+        if sym == "N":
+            four_end = x + wseg
+        x += wseg
+    # bracket over the first four
+    c.brace((0, HT + 0.25), (four_end, HT + 0.25), "96\\% of the mass", math=False)

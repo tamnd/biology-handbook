@@ -30,32 +30,57 @@
   term:
     en: atom
     vi: nguyên tử
-  home: F2/01-the-elements-of-life
+  home: F2/01-the-elements-of-life/02-inside-the-atom
   prerequisites: []
+- id: isotope
+  term:
+    en: isotope
+    vi: đồng vị
+  home: F2/01-the-elements-of-life/03-isotopes-and-mass
+  prerequisites: [atom]
+- id: ionic-bond
+  term:
+    en: ionic bond
+    vi: liên kết ion
+  home: F2/03-bonds/02-giving-and-taking
+  prerequisites: [atom]
 - id: covalent-bond
   term:
     en: covalent bond
     vi: liên kết cộng hoá trị
-  home: F2/03-bonds
+  home: F2/03-bonds/03-sharing
   prerequisites: [atom]
+- id: bond-energy
+  term:
+    en: bond energy
+    vi: năng lượng liên kết
+  home: F2/03-bonds/05-the-cost-of-breaking
+  prerequisites: [covalent-bond, ionic-bond]
+- id: molecular-shape
+  term:
+    en: molecular shape
+    vi: hình dạng phân tử
+  home: F2/04-shape/02-electron-pairs-that-keep-apart
+  prerequisites: [covalent-bond]
 - id: polar-molecule
   term:
     en: polar molecule
     vi: phân tử phân cực
-  home: F2/04-shape
-  prerequisites: [covalent-bond]
+  home: F2/04-shape/04-polar-molecules
+  prerequisites: [covalent-bond, molecular-shape]
   first_met: S16
 - id: hydrogen-bond
   term:
     en: hydrogen bond
     vi: liên kết hydrogen
-  home: F2/05-weak-forces
+  home: F2/05-weak-forces/02-the-hydrogen-bond
   prerequisites: [polar-molecule]
   first_met: S16
 - id: hydrophobic-effect
   term:
     en: hydrophobic effect
-  home: F2/05-weak-forces
+    vi: hiệu ứng kị nước
+  home: F2/05-weak-forces/06-the-push-of-water
   prerequisites: [hydrogen-bond]
 - id: mole
   term:
@@ -112,6 +137,64 @@
     vi: phản ứng oxi hoá - khử
   home: F2/16-redox-and-metals
   prerequisites: [chemical-equilibrium]
+- id: periodic-table
+  term:
+    en: periodic table
+    vi: bảng tuần hoàn
+  home: F2/02-electrons-and-the-table/01-mendeleevs-gaps
+  prerequisites: [atom]
+- id: electron-shell
+  term:
+    en: electron shell
+    vi: lớp electron
+  forms:
+    en: [shell, shells, electron shells]
+  home: F2/02-electrons-and-the-table/02-shells
+  prerequisites: [atom]
+- id: atomic-orbital
+  term:
+    en: atomic orbital
+    vi: orbital nguyên tử
+  forms:
+    en: [orbital, orbitals]
+  home: F2/02-electrons-and-the-table/03-orbitals-in-pictures
+  prerequisites: [electron-shell]
+- id: valence-electron
+  term:
+    en: valence electron
+    vi: electron hoá trị
+  forms:
+    en: [valence electrons]
+  home: F2/02-electrons-and-the-table/04-the-outer-shell
+  prerequisites: [electron-shell]
+- id: ion
+  term:
+    en: ion
+    vi: ion
+  forms:
+    en: [ions]
+  home: F2/02-electrons-and-the-table/04-the-outer-shell
+  prerequisites: [atom, valence-electron]
+- id: ionisation-energy
+  term:
+    en: ionisation energy
+    vi: năng lượng ion hoá
+  home: F2/02-electrons-and-the-table/05-across-the-table
+  prerequisites: [valence-electron]
+- id: electronegativity
+  term:
+    en: electronegativity
+    vi: độ âm điện
+  home: F2/02-electrons-and-the-table/05-across-the-table
+  prerequisites: [valence-electron]
+- id: periodic-trend
+  term:
+    en: periodic trend
+    vi: xu hướng tuần hoàn
+  forms:
+    en: [periodic trends]
+  home: F2/02-electrons-and-the-table/05-across-the-table
+  prerequisites: [periodic-table, valence-electron]
 
 # F3 Organic Chemistry for Biology
 - id: functional-group
