@@ -1,6 +1,6 @@
 ---
 title: Nhóm carbonyl
-source: content/F3-organic-chemistry-for-biology/03-functional-groups/07-the-carbonyl-group.md
+source: content/F3-organic-chemistry-for-biology/03-functional-groups/07-carbonyls.md
 source_hash: 5c3906dd
 translator: agent:f3-ch03
 reviewed_by: ""

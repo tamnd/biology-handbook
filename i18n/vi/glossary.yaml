@@ -1113,11 +1113,82 @@ entries:
     home: F3
     source: university textbooks
     note: the addition of water across a double bond
+  - en: acyl group
+    vi: nhóm acyl
+    home: F3
+    source: university textbooks
+    note: the R-C(=O)- unit, a carbonyl carbon with its attached chain
+  - en: carboxylic acid derivative
+    vi: dẫn xuất của acid carboxylic
+    home: F3
+    source: university textbooks
+    note: an ester, amide, thioester or anhydride, an acyl group joined to a group that can leave
+  - en: acyl transfer
+    vi: sự chuyển nhóm acyl
+    home: F3
+    source: university textbooks
+    note: the move of an acyl group from one group onto another
+  - en: ester
+    vi: ester
+    home: F3
+    source: university textbooks
+    note: an acyl group joined to the oxygen of an alcohol; the bond of a fat
+  - en: amide
+    vi: amide
+    home: F3
+    source: university textbooks
+    note: an acyl group joined to a nitrogen; the peptide bond is an amide. Older books write amit.
+  - en: thioester
+    vi: thioester
+    home: F3
+    source: university textbooks
+    note: an acyl group joined to the sulphur of a thiol; the bond of acetyl-CoA
+  - en: acid anhydride
+    vi: anhydride acid
+    home: F3
+    source: university textbooks
+    note: two acyl groups joined through one oxygen
+  - en: tetrahedral intermediate
+    vi: chất trung gian tứ diện
+    home: F3
+    source: university textbooks
+    note: the four-bonded carbon made when a nucleophile adds to a carbonyl
+  - en: nucleophilic acyl substitution
+    vi: phản ứng thế acyl ái nhân
+    home: F3
+    source: university textbooks
+    note: the add-then-eliminate path that transfers an acyl group
+  - en: hydrolysis
+    vi: phản ứng thuỷ phân
+    home: F3
+    source: university textbooks
+    note: the cutting of a bond with water
+  - en: acetyl-CoA
+    vi: acetyl-CoA
+    home: F3
+    source: university textbooks
+    kept: true
+    note: acetyl coenzyme A, the thioester that is the cell's acyl donor
   - en: carbonyl group
     vi: nhóm carbonyl
     home: F3
     source: university textbooks
     note: a carbon joined to an oxygen by a double bond, as in an aldehyde or a ketone
+  - en: nucleophilic addition
+    vi: phản ứng cộng ái nhân
+    home: F3
+    source: university textbooks
+    note: a nucleophile adds to the carbon of a carbonyl group and the oxygen takes the pair
+  - en: hemiacetal
+    vi: hemiacetal
+    home: F3
+    source: university textbooks
+    note: the product when one alcohol adds to a carbonyl; it carries an O H and an O R on one carbon, as in the ring of glucose
+  - en: acetal
+    vi: acetal
+    home: F3
+    source: university textbooks
+    note: the product when a second alcohol replaces the O H of a hemiacetal; the glycosidic bond that joins sugars is an acetal
   - en: enol
     vi: enol
     home: F3

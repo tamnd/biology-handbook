@@ -11,6 +11,32 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - Chapter 3 of Volume F1 Biology by the Numbers, in English and Vietnamese, with its figures. The volume stays a draft, so this chapter does not ship in a release yet; it ships with the Volume F1 milestone at v0.9.0. Chapter 3, "The envelope", teaches the back-of-the-envelope estimate: split a quantity nobody told you into factors you can guess, bracket each factor with a low and a high, take the geometric mean, multiply, and check the answer from a second direction.
 - Two F1 concepts now have their home in a section of Volume F1: fermi-estimate in Chapter 3 Section 1, and geometric-mean in Chapter 3 Section 4.
 
+## v0.8.7 (2026-12-24)
+
+### Added
+
+- Chapter 11 of Volume F3 Organic Chemistry for Biology, "Acyl transfer", in English and Vietnamese, with its figures. The chapter teaches how a cell makes and cuts an ester or an amide at an acyl group. It shows the family of carboxylic acid derivatives in order of reactivity, the add then eliminate path through a tetrahedral intermediate, the hydrolysis that cuts the bond with water, the peptide bond, the thioester acetyl-CoA, and two drugs that pass an acyl group to a protein: aspirin, which hands its acetyl group to a serine, and penicillin, which blocks a bacterial enzyme.
+
+### Changed
+
+- Several F3 concepts now have their home in a section of Chapter 11 instead of a promise record: acyl-group and carboxylic-acid-derivative in section "The acyl group and its family", acyl-transfer, ester, amide, thioester, acid-anhydride, tetrahedral-intermediate, nucleophilic-acyl-substitution, hydrolysis and acetyl-coa in their sections.
+- Chapter 11 now links carbonyl-group with a plain marker instead of a forward marker, since Chapter 10 defines the term in an earlier chapter.
+
+### Fixed
+
+- The page budget of Chapters 1 and 2 of Volume F1 was raised from 20 to 30 to match the real length of the chapters and the budget of the sibling volumes. The first build of Volume F1 counted 28 pages for Chapter 2, which was over the old budget.
+
+## v0.8.6 (2026-12-24)
+
+### Added
+
+- Chapter 10 of Volume F3 Organic Chemistry for Biology, "The carbonyl group", in English and Vietnamese, with its figures. The chapter teaches the carbon to oxygen double bond that sits at the heart of aldehydes and ketones. It shows why the carbon carries a positive edge, how a nucleophile adds across the double bond, the hemiacetal that forms when an alcohol adds once, and the acetal that forms when a second alcohol joins and water leaves. It builds toward the ring that a sugar closes on itself.
+
+### Changed
+
+- Four F3 concepts now have their home in a section of Volume F3 instead of a promise record. In Chapter 10 these are carbonyl-group, in section "The carbon to oxygen double bond", nucleophilic-addition in "Adding across the double bond", hemiacetal in "When one alcohol adds", and acetal in "When a second alcohol joins".
+- The preview section of Chapter 3 that introduced the carbonyl group was renamed from "the carbonyl group" to "carbonyls", so its section label no longer collides with the full section in Chapter 10. The one inbound reference in Chapter 3 now points to the Chapter 10 section.
+
 ## v0.8.5 (2026-12-24)
 
 ### Added
