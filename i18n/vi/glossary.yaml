@@ -1317,6 +1317,16 @@ entries:
     vi: đồng trội
     home: S18
     source: university textbooks
+  - en: multiple alleles
+    vi: đa allele
+    home: G1
+    source: university textbooks
+    note: nhiều allele is also in use
+  - en: lethal allele
+    vi: allele gây chết
+    home: G1
+    source: university textbooks
+    note: gene gây chết is also in use
   - en: gene interaction
     vi: tương tác gene
     home: S18
@@ -1326,6 +1336,16 @@ entries:
     home: S18
     source: university textbooks
     note: tác động đa hiệu của gene is the effect
+  - en: penetrance
+    vi: độ thấm
+    home: G1
+    source: university textbooks
+    note: độ biểu hiện ra kiểu hình; the share of a genotype that shows the trait
+  - en: expressivity
+    vi: độ biểu hiện
+    home: G1
+    source: university textbooks
+    note: mức độ biểu hiện is also in use; how strongly the trait shows
   - en: polygenic trait
     vi: tính trạng đa gene
     home: S18

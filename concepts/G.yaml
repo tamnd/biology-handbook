@@ -221,3 +221,49 @@
     vi: không phân li
   home: G1/04-genes-on-chromosomes/04-the-exceptional-flies
   prerequisites: [meiosis, sex-chromosome, chromosome-theory-of-heredity]
+
+# G1 Genetics, Chapter 5 "What alleles do".
+- id: incomplete-dominance
+  term:
+    en: incomplete dominance
+    vi: trội không hoàn toàn
+  home: G1/05-what-alleles-do/02-the-in-between-heterozygote
+  prerequisites: [dominant, recessive, heterozygous, phenotype]
+- id: codominance
+  term:
+    en: codominance
+    vi: đồng trội
+  home: G1/05-what-alleles-do/03-blood-groups-and-codominance
+  prerequisites: [heterozygous, phenotype]
+- id: multiple-alleles
+  term:
+    en: multiple alleles
+    vi: đa allele
+  home: G1/05-what-alleles-do/03-blood-groups-and-codominance
+  prerequisites: [allele]
+- id: lethal-allele
+  term:
+    en: lethal allele
+    vi: allele gây chết
+  forms:
+    en: [lethal alleles]
+  home: G1/05-what-alleles-do/04-the-mouse-that-gives-two-to-one
+  prerequisites: [allele, homozygous, recessive]
+- id: pleiotropy
+  term:
+    en: pleiotropy
+    vi: gene đa hiệu
+  home: G1/05-what-alleles-do/05-one-gene-many-effects
+  prerequisites: [gene]
+- id: penetrance
+  term:
+    en: penetrance
+    vi: độ thấm
+  home: G1/05-what-alleles-do/06-when-a-genotype-does-not-show
+  prerequisites: [genotype, phenotype]
+- id: expressivity
+  term:
+    en: expressivity
+    vi: độ biểu hiện
+  home: G1/05-what-alleles-do/06-when-a-genotype-does-not-show
+  prerequisites: [genotype, phenotype]

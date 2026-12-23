@@ -2,7 +2,7 @@
 title: Two of each in a cell
 ---
 
-Start with what the microscope shows. In the body cells of an animal or a plant the chromosomes come in matching pairs. Volume C1 named these [[homologous-chromosomes|homologous chromosomes]]: two chromosomes of the same length and shape, one that came from the mother and one from the father. A fruit fly has four such pairs, a pea plant seven, a person twenty-three. The two members of a pair carry the same kinds of gene in the same order, though the versions they carry, the [[allele>|alleles]], need not be the same.
+Start with what the microscope shows. In the body cells of an animal or a plant the chromosomes come in matching pairs. Volume C1 named these [[homologous-chromosomes|homologous chromosomes]]: two chromosomes of the same length and shape, one that came from the mother and one from the father. A fruit fly has four such pairs, a pea plant seven, a person twenty-three. The two members of a pair carry the same kinds of gene in the same order, though the versions they carry, the [[allele|alleles]], need not be the same.
 
 Now recall what these pairs do when sex cells are made. In [[meiosis]] the two members of each pair first come together, side by side, and then are pulled apart, so that each sex cell gets one member of each pair and not two. Which member goes to a given cell is a matter of chance, and each pair is pulled apart on its own, without regard to the others. A sex cell therefore ends up with one full set, a single chromosome from every pair, mixed from both parents. Fertilisation then puts two sets back together, and the offspring again has pairs.
 
