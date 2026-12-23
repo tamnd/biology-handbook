@@ -41,6 +41,13 @@
     en: geometric mean
   home: F1/03-the-envelope
   prerequisites: [honest-range]
+- id: benchmark-number
+  term:
+    en: benchmark number
+  forms:
+    en: [benchmark numbers]
+  home: F1/04-rules-of-thumb/01-a-handful-of-numbers
+  prerequisites: [order-of-magnitude, honest-range]
 - id: molecules-per-cell
   term:
     en: molecules per cell
