@@ -131,6 +131,26 @@
   dim: 1
   unit: 1
   home: F2
+- symbol: '\mathrm{pOH}'
+  name: pOH
+  dim: 1
+  unit: 1
+  home: F2/14-acids-and-bases
+- symbol: 'K_\mathrm{w}'
+  name: ion product of water
+  dim: 1
+  unit: 1
+  home: F2/14-acids-and-bases
+- symbol: 'K_\mathrm{a}'
+  name: acid dissociation constant
+  dim: 1
+  unit: 1
+  home: F2/14-acids-and-bases
+- symbol: '\mathrm{p}K_\mathrm{a}'
+  name: pKa
+  dim: 1
+  unit: 1
+  home: F2/14-acids-and-bases
 - symbol: E
   name: electrode potential
   dim: M L^2 T^-3 I^-1

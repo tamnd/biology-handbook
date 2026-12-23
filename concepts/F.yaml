@@ -265,35 +265,157 @@
   term:
     en: acid
     vi: acid
-  home: F2/14-acids-and-bases
-  prerequisites: [chemical-equilibrium]
+  home: F2/14-acids-and-bases/01-what-an-acid-does
+  prerequisites: [ion]
 - id: base
   term:
     en: base
     vi: base
-  home: F2/14-acids-and-bases
+  home: F2/14-acids-and-bases/01-what-an-acid-does
   prerequisites: [acid]
+- id: conjugate-acid-base-pair
+  term:
+    en: conjugate acid-base pair
+    vi: cặp acid-base liên hợp
+  forms:
+    en: [conjugate acid-base pairs, conjugate pair, conjugate pairs]
+  home: F2/14-acids-and-bases/02-conjugate-pairs
+  prerequisites: [acid, base]
+- id: self-ionisation-of-water
+  term:
+    en: self-ionisation of water
+    vi: sự tự ion hoá của nước
+  home: F2/14-acids-and-bases/03-water-splits-itself
+  prerequisites: [acid, base, chemical-equilibrium]
+- id: ion-product-of-water
+  term:
+    en: ion product of water
+    vi: tích số ion của nước
+  home: F2/14-acids-and-bases/03-water-splits-itself
+  prerequisites: [self-ionisation-of-water, equilibrium-constant]
 - id: ph
   term:
     en: pH
-  home: F2/14-acids-and-bases
-  prerequisites: [acid]
+    vi: pH
+  home: F2/14-acids-and-bases/04-the-ph-scale
+  prerequisites: [ion-product-of-water]
   first_met: S16
+- id: strong-acid
+  term:
+    en: strong acid
+    vi: acid mạnh
+  forms:
+    en: [strong acids]
+  home: F2/14-acids-and-bases/05-strong-and-weak
+  prerequisites: [acid, chemical-equilibrium]
+- id: weak-acid
+  term:
+    en: weak acid
+    vi: acid yếu
+  forms:
+    en: [weak acids]
+  home: F2/14-acids-and-bases/05-strong-and-weak
+  prerequisites: [acid, chemical-equilibrium]
+- id: acid-dissociation-constant
+  term:
+    en: acid dissociation constant
+    vi: hằng số phân li acid
+  home: F2/14-acids-and-bases/06-ka-and-pka
+  prerequisites: [weak-acid, equilibrium-constant]
+- id: pka
+  term:
+    en: pKa
+    vi: pKa
+  home: F2/14-acids-and-bases/06-ka-and-pka
+  prerequisites: [acid-dissociation-constant, ph]
 - id: buffer-solution
   term:
     en: buffer solution
     vi: dung dịch đệm
   forms:
     en: [buffer]
-  home: F2/15-buffers
-  prerequisites: [ph, base]
+  home: F2/15-buffers/01-what-a-buffer-is
+  prerequisites: [acid, base, ph]
   first_met: S16
+- id: henderson-hasselbalch-equation
+  term:
+    en: Henderson-Hasselbalch equation
+  home: F2/15-buffers/03-the-henderson-hasselbalch-equation
+  prerequisites: [buffer-solution, ph]
+- id: buffer-capacity
+  term:
+    en: buffer capacity
+    vi: dung lượng đệm
+  home: F2/15-buffers/04-buffer-capacity-and-the-useful-range
+  prerequisites: [buffer-solution]
+- id: bicarbonate-buffer
+  term:
+    en: bicarbonate buffer
+    vi: hệ đệm bicarbonate
+  home: F2/15-buffers/05-the-buffers-of-the-body
+  prerequisites: [buffer-solution, henderson-hasselbalch-equation]
 - id: redox-reaction
   term:
     en: redox reaction
     vi: phản ứng oxi hoá - khử
-  home: F2/16-redox-and-metals
-  prerequisites: [chemical-equilibrium]
+  forms:
+    en: [redox reactions, oxidation-reduction reaction, redox]
+  home: F2/16-redox-and-metals/01-two-half-stories
+  prerequisites: [ion, electronegativity]
+- id: oxidation-number
+  term:
+    en: oxidation number
+    vi: số oxi hoá
+  forms:
+    en: [oxidation numbers, oxidation state, oxidation states]
+  home: F2/16-redox-and-metals/02-counting-the-electrons
+  prerequisites: [redox-reaction, electronegativity]
+- id: oxidising-agent
+  term:
+    en: oxidising agent
+    vi: chất oxi hoá
+  forms:
+    en: [oxidising agents, oxidant, oxidants, oxidiser]
+  home: F2/16-redox-and-metals/03-who-gives-and-who-takes
+  prerequisites: [redox-reaction]
+- id: reducing-agent
+  term:
+    en: reducing agent
+    vi: chất khử
+  forms:
+    en: [reducing agents, reductant, reductants, reducer]
+  home: F2/16-redox-and-metals/03-who-gives-and-who-takes
+  prerequisites: [redox-reaction]
+- id: half-reaction
+  term:
+    en: half-reaction
+    vi: nửa phản ứng
+  forms:
+    en: [half-reactions, half reaction]
+  home: F2/16-redox-and-metals/04-splitting-the-reaction
+  prerequisites: [redox-reaction, oxidation-number]
+- id: electrochemical-series
+  term:
+    en: electrochemical series
+    vi: dãy điện hoá
+  home: F2/16-redox-and-metals/05-the-pull-on-electrons
+  prerequisites: [half-reaction]
+- id: cell-potential
+  term:
+    en: cell potential
+    vi: sức điện động
+  forms:
+    en: [cell potentials]
+  home: F2/16-redox-and-metals/05-the-pull-on-electrons
+  prerequisites: [electrochemical-series, gibbs-free-energy]
+- id: metal-cofactor
+  term:
+    en: metal cofactor
+    vi: cofactor kim loại
+  forms:
+    en: [metal cofactors, metal ion cofactor]
+  home: F2/16-redox-and-metals/06-the-metals-of-life
+  prerequisites: [ion, redox-reaction]
 - id: periodic-table
   term:
     en: periodic table
