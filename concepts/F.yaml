@@ -526,8 +526,38 @@
   term:
     en: functional group
     vi: nhóm chức
-  home: F3/03-functional-groups
+  home: F3/03-functional-groups/01-what-a-functional-group-is
   prerequisites: [covalent-bond]
+- id: hydroxyl-group
+  term:
+    en: hydroxyl group
+    vi: nhóm hydroxyl
+  home: F3/03-functional-groups/02-the-hydroxyl-group
+  prerequisites: [functional-group, hydrogen-bond]
+- id: carboxyl-group
+  term:
+    en: carboxyl group
+    vi: nhóm carboxyl
+  home: F3/03-functional-groups/03-the-carboxyl-group
+  prerequisites: [functional-group, acid]
+- id: amino-group
+  term:
+    en: amino group
+    vi: nhóm amino
+  home: F3/03-functional-groups/04-the-amino-group
+  prerequisites: [functional-group, base]
+- id: thiol-group
+  term:
+    en: thiol group
+    vi: nhóm thiol
+  home: F3/03-functional-groups/05-the-thiol-group
+  prerequisites: [functional-group, redox-reaction]
+- id: phosphate-group
+  term:
+    en: phosphate group
+    vi: nhóm phosphate
+  home: F3/03-functional-groups/06-the-phosphate-group
+  prerequisites: [functional-group, acid]
 - id: chirality
   term:
     en: chirality
