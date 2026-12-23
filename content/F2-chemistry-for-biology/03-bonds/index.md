@@ -31,7 +31,7 @@ After this chapter you can:
 Answer these four questions first. If an answer does not come, read the place named after the question again. The answers are at the start of the solutions.
 
 ::: check chk:f2-03-ready
-1. What is in the centre of an atom, and what moves around it? ([[atom>|Chapter 1]].)
+1. What is in the centre of an atom, and what moves around it? ([[atom|Chapter 1]].)
 2. Sodium is in Group 1 of the periodic table and chlorine is in Group 17. How many electrons does each have in its outer shell? (Chapter 2, and school chemistry, Volume S16.)
 3. An atom gains one electron. Does it become a positive ion or a negative ion, and why? (School chemistry, Volume S16.)
 4. Two magnets are held with north facing north, then north facing south. In which case do they pull together? (School physics.)

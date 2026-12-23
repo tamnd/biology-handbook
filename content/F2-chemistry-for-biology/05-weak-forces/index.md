@@ -10,7 +10,7 @@ Warm a tube of DNA in salt water, a little at a time, and watch the light it abs
 
 This is the puzzle of the chapter. The two strands of DNA hold together firmly enough to carry the pattern of a gene for the whole life of a cell. Yet a cell must pull them apart many times a day, to read a gene or to copy the whole thread, and it does so with no furnace and no acid, at body heat. A strong bond would hold too well to open. A weak bond would not hold at all. The answer is not one bond but many weak ones, each easy to break on its own, and strong only as a crowd.
 
-The bonds that do this work are not the strong [[covalent-bond>|covalent bonds]] inside a molecule, which you met in Chapter 3. They are the weaker attractions between molecules, or between distant parts of one large molecule. There are a few kinds, and this chapter takes them one at a time: the hydrogen bond, the pull between charges, the faint and universal van der Waals contact, and the push that water gives to oil. Each is weak. Together they decide the shape of every protein, the grip of every drug on its target, the skin of every cell, and the hold and the opening of DNA itself.
+The bonds that do this work are not the strong [[covalent-bond|covalent bonds]] inside a molecule, which you met in Chapter 3. They are the weaker attractions between molecules, or between distant parts of one large molecule. There are a few kinds, and this chapter takes them one at a time: the hydrogen bond, the pull between charges, the faint and universal van der Waals contact, and the push that water gives to oil. Each is weak. Together they decide the shape of every protein, the grip of every drug on its target, the skin of every cell, and the hold and the opening of DNA itself.
 
 ## Goals
 

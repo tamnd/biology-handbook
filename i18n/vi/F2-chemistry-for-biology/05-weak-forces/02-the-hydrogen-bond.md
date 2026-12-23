@@ -1,12 +1,12 @@
 ---
 title: Liên kết hydrogen
 source: content/F2-chemistry-for-biology/05-weak-forces/02-the-hydrogen-bond.md
-source_hash: ed1f9d4f
+source_hash: b5378b6a
 translator: agent:f2-ch05
 reviewed_by: ""
 ---
 
-Ở Chương 4 bạn đã gặp [[polar-molecule>|phân tử phân cực]]. Khi một nguyên tử hydrogen dùng chung một electron duy nhất của nó với một nguyên tử nhỏ kéo electron mạnh, chẳng hạn oxygen hay nitrogen, thì cặp electron dùng chung nằm gần nguyên tử lớn hơn. Hydrogen còn lại rất ít electron của riêng nó để che chắn hạt nhân. Nó trở thành một proton trần với một điện tích dương riêng phần mạnh, nằm trên một cánh tay ngắn. Đây là khởi đầu của lực yếu mạnh nhất trong sinh học.
+Ở Chương 4 bạn đã gặp [[polar-molecule|phân tử phân cực]]. Khi một nguyên tử hydrogen dùng chung một electron duy nhất của nó với một nguyên tử nhỏ kéo electron mạnh, chẳng hạn oxygen hay nitrogen, thì cặp electron dùng chung nằm gần nguyên tử lớn hơn. Hydrogen còn lại rất ít electron của riêng nó để che chắn hạt nhân. Nó trở thành một proton trần với một điện tích dương riêng phần mạnh, nằm trên một cánh tay ngắn. Đây là khởi đầu của lực yếu mạnh nhất trong sinh học.
 
 ::: definition def:f2-05-hydrogen-bond (Liên kết hydrogen)
 **Liên kết hydrogen** là lực hút giữa một nguyên tử hydrogen gắn với một nguyên tử nhỏ, kéo electron mạnh, và một nguyên tử thứ hai cùng loại ở gần mang một cặp electron đơn độc. Nguyên tử thứ nhất là bên cho và nguyên tử thứ hai là bên nhận. Trong vật sống, bên cho và bên nhận hầu như luôn là nitrogen hoặc oxygen.

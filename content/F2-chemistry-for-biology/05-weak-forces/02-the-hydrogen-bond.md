@@ -2,7 +2,7 @@
 title: The hydrogen bond
 ---
 
-In Chapter 4 you met the [[polar-molecule>|polar molecule]]. When a hydrogen atom shares its one electron with a small atom that pulls electrons hard, such as oxygen or nitrogen, the shared pair sits closer to the larger atom. The hydrogen is left with little of its own electron to shield its nucleus. It becomes a bare proton with a strong partial positive charge, held on a short arm. This is the start of the strongest weak force in biology.
+In Chapter 4 you met the [[polar-molecule|polar molecule]]. When a hydrogen atom shares its one electron with a small atom that pulls electrons hard, such as oxygen or nitrogen, the shared pair sits closer to the larger atom. The hydrogen is left with little of its own electron to shield its nucleus. It becomes a bare proton with a strong partial positive charge, held on a short arm. This is the start of the strongest weak force in biology.
 
 ::: definition def:f2-05-hydrogen-bond (Hydrogen bond)
 A **hydrogen bond** is the attraction between a hydrogen atom bonded to a small, strongly electron-pulling atom, and a second such atom nearby that carries a lone pair of electrons. The first atom is the donor and the second is the acceptor. In living things the donor and the acceptor are almost always nitrogen or oxygen.

@@ -1,7 +1,7 @@
 ---
 title: Liên kết
 source: content/F2-chemistry-for-biology/03-bonds/index.md
-source_hash: 7927907d
+source_hash: a82f110c
 translator: agent:f2-ch03
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Sau chương này bạn có thể:
 Hãy trả lời bốn câu hỏi này trước. Nếu một câu trả lời chưa đến, hãy đọc lại chỗ được nêu sau câu hỏi. Các đáp án nằm ở đầu phần lời giải.
 
 ::: check chk:f2-03-ready
-1. Ở trung tâm một nguyên tử có gì, và cái gì chuyển động quanh nó? ([[atom>|Chương 1]].)
+1. Ở trung tâm một nguyên tử có gì, và cái gì chuyển động quanh nó? ([[atom|Chương 1]].)
 2. Natri ở Nhóm 1 của bảng tuần hoàn và clo ở Nhóm 17. Mỗi nguyên tử có bao nhiêu electron ở lớp vỏ ngoài? (Chương 2, và hoá học phổ thông, Tập S16.)
 3. Một nguyên tử nhận thêm một electron. Nó trở thành một ion dương hay một ion âm, và vì sao? (Hoá học phổ thông, Tập S16.)
 4. Hai thanh nam châm được đặt sao cho cực bắc đối cực bắc, rồi cực bắc đối cực nam. Trong trường hợp nào chúng hút vào nhau? (Vật lí phổ thông.)

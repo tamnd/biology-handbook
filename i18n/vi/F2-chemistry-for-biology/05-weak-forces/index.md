@@ -1,7 +1,7 @@
 ---
 title: Các lực yếu
 source: content/F2-chemistry-for-biology/05-weak-forces/index.md
-source_hash: f9fb930a
+source_hash: 57634b89
 translator: agent:f2-ch05
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hãy nung một ống DNA trong nước muối, từng chút một, và theo dõ
 
 Đây là câu đố của chương này. Hai sợi của DNA giữ lấy nhau đủ chặt để mang khuôn mẫu của một gene suốt cả đời một tế bào. Thế mà một tế bào phải kéo chúng tách nhau nhiều lần mỗi ngày, để đọc một gene hoặc để sao cả sợi, và nó làm thế mà không cần lò nung, không cần acid, ở thân nhiệt. Một liên kết mạnh sẽ giữ quá chặt nên không mở ra được. Một liên kết yếu sẽ không giữ nổi. Lời giải không phải một liên kết mà là nhiều liên kết yếu, mỗi cái dễ bẻ gãy khi đứng riêng, và chỉ mạnh khi hợp thành đám đông.
 
-Các liên kết làm việc này không phải là các [[covalent-bond>|liên kết cộng hoá trị]] mạnh bên trong một phân tử, mà bạn đã gặp ở Chương 3. Chúng là các lực hút yếu hơn giữa các phân tử, hoặc giữa những phần xa nhau của một phân tử lớn. Có vài loại, và chương này lần lượt xét từng loại: liên kết hydrogen, lực hút giữa các điện tích, tiếp xúc van der Waals mờ nhạt và phổ quát, và cú đẩy mà nước dành cho dầu. Mỗi lực đều yếu. Hợp lại, chúng quyết định hình dạng của mọi protein, cái nắm của mọi loại thuốc lên đích của nó, lớp da của mọi tế bào, và sự giữ chặt lẫn sự mở ra của chính DNA.
+Các liên kết làm việc này không phải là các [[covalent-bond|liên kết cộng hoá trị]] mạnh bên trong một phân tử, mà bạn đã gặp ở Chương 3. Chúng là các lực hút yếu hơn giữa các phân tử, hoặc giữa những phần xa nhau của một phân tử lớn. Có vài loại, và chương này lần lượt xét từng loại: liên kết hydrogen, lực hút giữa các điện tích, tiếp xúc van der Waals mờ nhạt và phổ quát, và cú đẩy mà nước dành cho dầu. Mỗi lực đều yếu. Hợp lại, chúng quyết định hình dạng của mọi protein, cái nắm của mọi loại thuốc lên đích của nó, lớp da của mọi tế bào, và sự giữ chặt lẫn sự mở ra của chính DNA.
 
 ## Mục tiêu
 
