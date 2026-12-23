@@ -1,7 +1,7 @@
 ---
 title: Tính trội là gì
 source: content/G1-genetics/05-what-alleles-do/01-what-dominance-is.md
-source_hash: 8eb0b74d
+source_hash: a4d2c89a
 translator: agent:g1-c1-05
 reviewed_by: ""
 ---

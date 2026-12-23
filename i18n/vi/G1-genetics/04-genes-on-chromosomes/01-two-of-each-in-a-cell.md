@@ -1,7 +1,7 @@
 ---
 title: Hai bản mỗi loại trong một tế bào
 source: content/G1-genetics/04-genes-on-chromosomes/01-two-of-each-in-a-cell.md
-source_hash: a98d734c
+source_hash: 22006b45
 translator: agent:g1-c1-04
 reviewed_by: ""
 ---
