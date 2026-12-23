@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/C1-cell-biology/09-power-stations/notes.md
-source_hash:
+source_hash: 004757f8
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---

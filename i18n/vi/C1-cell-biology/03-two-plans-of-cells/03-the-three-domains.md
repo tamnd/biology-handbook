@@ -1,7 +1,7 @@
 ---
 title: Ba lãnh giới
 source: content/C1-cell-biology/03-two-plans-of-cells/03-the-three-domains.md
-source_hash: 956fb8c7
+source_hash: 0fefa890
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

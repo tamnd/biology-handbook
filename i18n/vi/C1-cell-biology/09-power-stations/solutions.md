@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/C1-cell-biology/09-power-stations/solutions.md
-source_hash:
+source_hash: 11459a92
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---

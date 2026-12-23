@@ -1,7 +1,7 @@
 ---
 title: Ty thể
 source: content/C1-cell-biology/09-power-stations/02-the-mitochondrion.md
-source_hash:
+source_hash: 117d9c57
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---

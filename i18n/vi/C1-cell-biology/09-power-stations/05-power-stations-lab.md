@@ -1,7 +1,7 @@
 ---
 title: Bắt lấy hơi thở của nấm men
 source: content/C1-cell-biology/09-power-stations/05-power-stations-lab.md
-source_hash:
+source_hash: 5e6ef6bf
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
