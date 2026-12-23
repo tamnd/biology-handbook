@@ -4,6 +4,12 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.6.3 (2026-12-23)
+
+### Changed
+
+- The Vietnamese files of Chapter 4 and Chapter 5 of Volume G1 record the current source hash of their English files, so the Vietnamese edition of the volume builds and ships again. The prose was already translated; only the recorded hash lagged after the concept home reconciliation of v0.6.2.
+
 ## v0.6.2 (2026-12-23)
 
 ### Added
