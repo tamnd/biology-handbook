@@ -2,7 +2,7 @@ code: G1
 title: Di truyền học
 slug: genetics
 source: content/G1-genetics/volume.yaml
-source_hash: 20002b0f
+source_hash: 4025b2f8
 translator: agent:g1-c1-01
 reviewed_by: ""
 description: >-
@@ -21,3 +21,4 @@ chapters:
   - 03-chance-and-evidence
   - 04-genes-on-chromosomes
   - 05-what-alleles-do
+  - 13-outside-mendels-rules

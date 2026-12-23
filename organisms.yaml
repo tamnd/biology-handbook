@@ -274,6 +274,13 @@
     vi: giun đất
   taxid: 6398
   note: The Vietnamese name covers many species.
+- id: lymnaea-peregra
+  name: Lymnaea peregra
+  common:
+    en: wandering pond snail
+    vi: ốc ao
+  other_names: [Limnaea peregra, Radix balthica]
+  note: The pond snail of the coiling crosses of Boycott and Diver. The older papers write Limnaea peregra, and the NCBI Taxonomy now lists the species under Radix balthica; the taxid is left out until it is pinned. ốc ao covers many species.
 - id: macaca-mulatta
   name: Macaca mulatta
   common:
