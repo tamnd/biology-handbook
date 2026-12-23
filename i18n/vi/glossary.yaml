@@ -2970,3 +2970,50 @@ entries:
     vi: di căn
     home: S19
     source: university textbooks
+  # G1 Genetics, Chapter 10 "Tetrads"
+  - en: tetrad
+    vi: bộ bốn
+    home: G1
+    source: university textbooks
+    note: the four products of one meiosis, held together; bộ bốn tử is also in use
+  - en: ascus
+    vi: nang
+    home: G1
+    source: university textbooks
+    note: the sac of a fungus that holds the products of one meiosis; túi bào tử is also in use
+  - en: ordered tetrad
+    vi: bộ bốn có trật tự
+    home: G1
+    source: university textbooks
+  - en: first-division segregation
+    vi: phân li ở lần phân bào thứ nhất
+    home: G1
+    source: university textbooks
+  - en: second-division segregation
+    vi: phân li ở lần phân bào thứ hai
+    home: G1
+    source: university textbooks
+  - en: centromere distance
+    vi: khoảng cách đến tâm động
+    home: G1
+    source: university textbooks
+  - en: parental ditype
+    vi: lưỡng kiểu bố mẹ
+    home: G1
+    source: university textbooks
+    note: a tetrad of two parental types only (PD)
+  - en: non-parental ditype
+    vi: lưỡng kiểu không bố mẹ
+    home: G1
+    source: university textbooks
+    note: a tetrad of two recombinant types only (NPD)
+  - en: tetratype
+    vi: tứ kiểu
+    home: G1
+    source: university textbooks
+    note: a tetrad of all four genotypes (TT)
+  - en: gene conversion
+    vi: chuyển gene
+    home: G1
+    source: university textbooks
+    note: one allele copied over the other at meiosis; chuyển đổi gene is also in use
