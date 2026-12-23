@@ -267,3 +267,71 @@
     vi: độ biểu hiện
   home: G1/05-what-alleles-do/06-when-a-genotype-does-not-show
   prerequisites: [genotype, phenotype]
+
+# G1 Genetics, Chapter 11 "Mutation". The new alleles of the whole volume start here.
+# The term "mutation" itself is homed at school (concepts/S.yaml, home S19/08-changes-in-dna),
+# so this chapter references [[mutation]] as a backward link and homes the undergraduate ideas that build on it.
+- id: point-mutation
+  term:
+    en: point mutation
+    vi: đột biến điểm
+  forms:
+    en: [point mutations]
+  home: G1/11-mutation/01-where-new-alleles-come-from
+  prerequisites: [mutation, dna, allele]
+- id: forward-mutation
+  term:
+    en: forward mutation
+    vi: đột biến thuận
+  forms:
+    en: [forward mutations]
+  home: G1/11-mutation/01-where-new-alleles-come-from
+  prerequisites: [mutation, allele]
+- id: reverse-mutation
+  term:
+    en: reverse mutation
+    vi: đột biến nghịch
+  forms:
+    en: [reverse mutations, back mutation, back mutations]
+  home: G1/11-mutation/01-where-new-alleles-come-from
+  prerequisites: [forward-mutation]
+- id: spontaneous-mutation
+  term:
+    en: spontaneous mutation
+    vi: đột biến tự phát
+  forms:
+    en: [spontaneous mutations]
+  home: G1/11-mutation/02-mutation-does-not-aim
+  prerequisites: [mutation]
+- id: induced-mutation
+  term:
+    en: induced mutation
+    vi: đột biến cảm ứng
+  forms:
+    en: [induced mutations]
+  home: G1/11-mutation/03-muller-and-the-x-rays
+  prerequisites: [mutation, spontaneous-mutation]
+- id: mutagen
+  term:
+    en: mutagen
+    vi: tác nhân gây đột biến
+  forms:
+    en: [mutagens]
+  home: G1/11-mutation/03-muller-and-the-x-rays
+  prerequisites: [induced-mutation]
+- id: mutation-rate
+  term:
+    en: mutation rate
+    vi: tần số đột biến
+  forms:
+    en: [mutation rates]
+  home: G1/11-mutation/04-measuring-the-rate
+  prerequisites: [mutation, gene]
+- id: genetic-screen
+  term:
+    en: genetic screen
+    vi: sàng lọc di truyền
+  forms:
+    en: [genetic screens, screen, screens]
+  home: G1/11-mutation/06-screens-for-mutants
+  prerequisites: [mutation, phenotype]
