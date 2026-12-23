@@ -267,3 +267,44 @@
     vi: độ biểu hiện
   home: G1/05-what-alleles-do/06-when-a-genotype-does-not-show
   prerequisites: [genotype, phenotype]
+
+# G1 Genetics, Chapter 16 Genetics misused
+- id: eugenics
+  term:
+    en: eugenics
+    vi: thuyết ưu sinh
+  home: G1/16-genetics-misused/01-what-eugenics-claimed
+  prerequisites: [heredity, inherited-trait]
+- id: positive-eugenics
+  term:
+    en: positive eugenics
+    vi: ưu sinh tích cực
+  home: G1/16-genetics-misused/01-what-eugenics-claimed
+  prerequisites: [eugenics]
+- id: negative-eugenics
+  term:
+    en: negative eugenics
+    vi: ưu sinh tiêu cực
+  home: G1/16-genetics-misused/01-what-eugenics-claimed
+  prerequisites: [eugenics]
+- id: genetic-determinism
+  term:
+    en: genetic determinism
+    vi: quyết định luận di truyền
+  home: G1/16-genetics-misused/02-traits-are-not-tokens
+  prerequisites: [genotype, phenotype]
+- id: carrier-frequency
+  term:
+    en: carrier frequency
+    vi: tần số thể mang
+  home: G1/16-genetics-misused/03-most-copies-are-hidden
+  prerequisites: [recessive, allele, heterozygous, carrier]
+# Promise record: carrier homes in Chapter 14 (written in parallel, not yet on main)
+- id: carrier
+  term:
+    en: carrier
+    vi: thể mang
+  forms:
+    en: [carriers]
+  home: G1/14-pedigrees
+  prerequisites: [allele, heterozygous, recessive]

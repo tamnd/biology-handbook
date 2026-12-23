@@ -1401,6 +1401,33 @@ entries:
     home: G1
     source: GDPT 2018
     note: sự không phân li is the event; the school books use không phân li of chromosomes in meiosis
+  - en: carrier
+    vi: thể mang
+    home: G1
+    source: university textbooks
+    note: a heterozygote who holds one copy of a recessive allele and does not show the trait; người mang gene is also in use
+  - en: carrier frequency
+    vi: tần số thể mang
+    home: G1
+    source: university textbooks
+  - en: eugenics
+    vi: thuyết ưu sinh
+    home: G1
+    source: university textbooks
+    note: ưu sinh học is also in use
+  - en: positive eugenics
+    vi: ưu sinh tích cực
+    home: G1
+    source: university textbooks
+  - en: negative eugenics
+    vi: ưu sinh tiêu cực
+    home: G1
+    source: university textbooks
+  - en: genetic determinism
+    vi: quyết định luận di truyền
+    home: G1
+    source: university textbooks
+    note: thuyết định mệnh di truyền is also in use
   - en: cytoplasmic inheritance
     vi: di truyền ngoài nhân
     home: S18
