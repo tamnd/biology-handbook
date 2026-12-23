@@ -779,6 +779,21 @@ entries:
     vi: dung dịch đệm
     home: F2
     source: university textbooks
+  - en: conjugate acid-base pair
+    vi: cặp acid-base liên hợp
+    home: F2
+    source: university textbooks
+    note: a weak acid and the base it turns into when it gives up a proton
+  - en: buffer capacity
+    vi: dung lượng đệm
+    home: F2
+    source: university textbooks
+    note: how much acid or base a buffer takes before its pH moves far; khả năng đệm is also in use
+  - en: bicarbonate buffer
+    vi: hệ đệm bicarbonate
+    home: F2
+    source: university textbooks
+    note: the carbonic acid and hydrogencarbonate buffer of blood; hệ đệm hydrogencarbonate is also in use
   - en: redox reaction
     vi: phản ứng oxi hoá - khử
     home: F2

@@ -285,9 +285,34 @@
     vi: dung dịch đệm
   forms:
     en: [buffer]
-  home: F2/15-buffers
-  prerequisites: [ph, base]
+  home: F2/15-buffers/01-what-a-buffer-is
+  prerequisites: [acid, base, ph]
   first_met: S16
+- id: conjugate-acid-base-pair
+  term:
+    en: conjugate acid-base pair
+    vi: cặp acid-base liên hợp
+  forms:
+    en: [conjugate pair, conjugate base, conjugate acid]
+  home: F2/15-buffers/01-what-a-buffer-is
+  prerequisites: [acid, base]
+- id: henderson-hasselbalch-equation
+  term:
+    en: Henderson-Hasselbalch equation
+  home: F2/15-buffers/03-the-henderson-hasselbalch-equation
+  prerequisites: [buffer-solution, ph]
+- id: buffer-capacity
+  term:
+    en: buffer capacity
+    vi: dung lượng đệm
+  home: F2/15-buffers/04-buffer-capacity-and-the-useful-range
+  prerequisites: [buffer-solution]
+- id: bicarbonate-buffer
+  term:
+    en: bicarbonate buffer
+    vi: hệ đệm bicarbonate
+  home: F2/15-buffers/05-the-buffers-of-the-body
+  prerequisites: [buffer-solution, henderson-hasselbalch-equation]
 - id: redox-reaction
   term:
     en: redox reaction
