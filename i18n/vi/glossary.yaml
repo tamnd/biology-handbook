@@ -808,6 +808,27 @@ entries:
     vi: cân bằng hoá học
     home: F2
     source: university textbooks
+  - en: enthalpy
+    vi: enthalpy
+    home: F2
+    source: university textbooks
+    note: Older books write entanpi.
+  - en: enthalpy change of a reaction
+    vi: biến thiên enthalpy của phản ứng
+    home: F2
+    source: GDPT 2018
+  - en: calorimetry
+    vi: phép đo nhiệt lượng
+    home: F2
+    source: university textbooks
+  - en: Hess's law
+    vi: định luật Hess
+    home: F2
+    source: GDPT 2018
+  - en: specific heat capacity
+    vi: nhiệt dung riêng
+    home: F2
+    source: GDPT 2018
   - en: functional group
     vi: nhóm chức
     home: F3
