@@ -1,0 +1,11 @@
+title: Đột biến
+source: content/G1-genetics/11-mutation/chapter.yaml
+source_hash: e37becdd
+translator: agent:g1-c1-11
+reviewed_by: ""
+budget: 32
+concepts: [point-mutation, forward-mutation, reverse-mutation, spontaneous-mutation, induced-mutation, mutagen, mutation-rate, genetic-screen]
+figures: [g1-11-opening-plate, g1-11-chapter-map, g1-11-point-mutation, g1-11-undirected, g1-11-muller-dose, g1-11-rate-bar, g1-11-fathers-age, g1-11-screen, g1-11-across-scales, g1-11-summary]
+sims: []
+data: []
+sources: [devries1901, muller1927, luria1943, haldane1935, drake1998, nachman2000, crow2000, kong2012, brenner1974, griffiths2020]

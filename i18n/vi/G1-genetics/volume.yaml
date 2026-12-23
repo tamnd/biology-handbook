@@ -2,7 +2,7 @@ code: G1
 title: Di truyền học
 slug: genetics
 source: content/G1-genetics/volume.yaml
-source_hash: b0cbef14
+source_hash: 74cd1a86
 translator: agent:g1-c1-01
 reviewed_by: ""
 description: >-
@@ -26,6 +26,9 @@ chapters:
   - 08-linkage
   - 09-three-genes-at-once
   - 10-tetrads
+  - 11-mutation
+  - 12-changed-chromosomes
   - 13-outside-mendels-rules
   - 14-pedigrees
   - 15-many-genes
+  - 16-genetics-misused

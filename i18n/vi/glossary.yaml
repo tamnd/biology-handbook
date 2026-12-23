@@ -1621,6 +1621,28 @@ entries:
     home: G1
     source: university textbooks
     note: yếu tố di truyền vị kỉ is also in use
+  - en: carrier frequency
+    vi: tần số thể mang
+    home: G1
+    source: university textbooks
+  - en: eugenics
+    vi: thuyết ưu sinh
+    home: G1
+    source: university textbooks
+    note: ưu sinh học is also in use
+  - en: positive eugenics
+    vi: ưu sinh tích cực
+    home: G1
+    source: university textbooks
+  - en: negative eugenics
+    vi: ưu sinh tiêu cực
+    home: G1
+    source: university textbooks
+  - en: genetic determinism
+    vi: quyết định luận di truyền
+    home: G1
+    source: university textbooks
+    note: thuyết định mệnh di truyền is also in use
   - en: cytoplasmic inheritance
     vi: di truyền ngoài nhân
     home: S18
@@ -1816,6 +1838,26 @@ entries:
     vi: chuyển đoạn
     home: S19
     source: university textbooks
+  - en: pseudodominance
+    vi: giả trội
+    home: G1
+    source: university textbooks
+    note: a recessive allele shows because a deletion removed its dominant partner
+  - en: polyploidy
+    vi: đa bội
+    home: G1
+    source: university textbooks
+    note: the state of having more than two whole sets; thể đa bội is the organism
+  - en: autopolyploid
+    vi: tự đa bội
+    home: G1
+    source: university textbooks
+    note: extra sets from one species
+  - en: allopolyploid
+    vi: dị đa bội
+    home: G1
+    source: university textbooks
+    note: sets from two species joined by a hybrid
   - en: mutagen
     vi: tác nhân đột biến
     home: S19
@@ -3268,3 +3310,42 @@ entries:
     home: G1
     source: university textbooks
     note: one allele copied over the other at meiosis; chuyển đổi gene is also in use
+
+  # G1 Genetics, Chapter 11 "Mutation"
+  - en: point mutation
+    vi: đột biến điểm
+    home: G1
+    source: GDPT 2018
+    note: a change in a single base of the DNA
+  - en: forward mutation
+    vi: đột biến thuận
+    home: G1
+    source: university textbooks
+  - en: reverse mutation
+    vi: đột biến nghịch
+    home: G1
+    source: university textbooks
+    note: đột biến ngược is also in use; also called back mutation in English
+  - en: spontaneous mutation
+    vi: đột biến tự phát
+    home: G1
+    source: university textbooks
+    note: đột biến tự nhiên is also in use
+  - en: induced mutation
+    vi: đột biến cảm ứng
+    home: G1
+    source: university textbooks
+    note: đột biến nhân tạo is used when a person causes it on purpose
+  - en: mutagen
+    vi: tác nhân gây đột biến
+    home: G1
+    source: GDPT 2018
+  - en: mutation rate
+    vi: tần số đột biến
+    home: G1
+    source: GDPT 2018
+    note: tốc độ đột biến is also in use
+  - en: genetic screen
+    vi: sàng lọc di truyền
+    home: G1
+    source: university textbooks

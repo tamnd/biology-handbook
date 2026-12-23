@@ -633,6 +633,38 @@
     vi: lặn trên nhiễm sắc thể thường
   home: G1/14-pedigrees/03-a-trait-from-two-carriers
   prerequisites: [pedigree, recessive, autosome]
+
+# G1 Genetics, Chapter 16 Genetics misused
+- id: eugenics
+  term:
+    en: eugenics
+    vi: thuyết ưu sinh
+  home: G1/16-genetics-misused/01-what-eugenics-claimed
+  prerequisites: [heredity, inherited-trait]
+- id: positive-eugenics
+  term:
+    en: positive eugenics
+    vi: ưu sinh tích cực
+  home: G1/16-genetics-misused/01-what-eugenics-claimed
+  prerequisites: [eugenics]
+- id: negative-eugenics
+  term:
+    en: negative eugenics
+    vi: ưu sinh tiêu cực
+  home: G1/16-genetics-misused/01-what-eugenics-claimed
+  prerequisites: [eugenics]
+- id: genetic-determinism
+  term:
+    en: genetic determinism
+    vi: quyết định luận di truyền
+  home: G1/16-genetics-misused/02-traits-are-not-tokens
+  prerequisites: [genotype, phenotype]
+- id: carrier-frequency
+  term:
+    en: carrier frequency
+    vi: tần số thể mang
+  home: G1/16-genetics-misused/03-most-copies-are-hidden
+  prerequisites: [recessive, allele, heterozygous, carrier]
 - id: carrier
   term:
     en: carrier
@@ -705,3 +737,143 @@
     en: [threshold traits]
   home: G1/15-many-genes/06-threshold-traits
   prerequisites: [polygenic-inheritance, phenotype]
+
+# G1 Genetics, Chapter 11 "Mutation". The new alleles of the whole volume start here.
+# The term "mutation" itself is homed at school (concepts/S.yaml, home S19/08-changes-in-dna),
+# so this chapter references [[mutation]] as a backward link and homes the undergraduate ideas that build on it.
+- id: point-mutation
+  term:
+    en: point mutation
+    vi: đột biến điểm
+  forms:
+    en: [point mutations]
+  home: G1/11-mutation/01-where-new-alleles-come-from
+  prerequisites: [mutation, dna, allele]
+- id: forward-mutation
+  term:
+    en: forward mutation
+    vi: đột biến thuận
+  forms:
+    en: [forward mutations]
+  home: G1/11-mutation/01-where-new-alleles-come-from
+  prerequisites: [mutation, allele]
+- id: reverse-mutation
+  term:
+    en: reverse mutation
+    vi: đột biến nghịch
+  forms:
+    en: [reverse mutations, back mutation, back mutations]
+  home: G1/11-mutation/01-where-new-alleles-come-from
+  prerequisites: [forward-mutation]
+- id: spontaneous-mutation
+  term:
+    en: spontaneous mutation
+    vi: đột biến tự phát
+  forms:
+    en: [spontaneous mutations]
+  home: G1/11-mutation/02-mutation-does-not-aim
+  prerequisites: [mutation]
+- id: induced-mutation
+  term:
+    en: induced mutation
+    vi: đột biến cảm ứng
+  forms:
+    en: [induced mutations]
+  home: G1/11-mutation/03-muller-and-the-x-rays
+  prerequisites: [mutation, spontaneous-mutation]
+- id: mutagen
+  term:
+    en: mutagen
+    vi: tác nhân gây đột biến
+  forms:
+    en: [mutagens]
+  home: G1/11-mutation/03-muller-and-the-x-rays
+  prerequisites: [induced-mutation]
+- id: mutation-rate
+  term:
+    en: mutation rate
+    vi: tần số đột biến
+  forms:
+    en: [mutation rates]
+  home: G1/11-mutation/04-measuring-the-rate
+  prerequisites: [mutation, gene]
+- id: genetic-screen
+  term:
+    en: genetic screen
+    vi: sàng lọc di truyền
+  forms:
+    en: [genetic screens, screen, screens]
+  home: G1/11-mutation/06-screens-for-mutants
+  prerequisites: [mutation, phenotype]
+
+# G1 Genetics, Chapter 12 "Changed chromosomes" homes the changes to whole stretches of a chromosome and to
+# whole sets. The change in the number of single chromosomes, aneuploidy, homes in Volume C10, and nondisjunction
+# and the sex chromosomes home in Chapter 4, so this chapter names them and does not redefine them.
+- id: chromosome-mutation
+  term:
+    en: chromosome mutation
+    vi: đột biến nhiễm sắc thể
+  forms:
+    en: [chromosome mutations]
+  home: G1/12-changed-chromosomes/01-a-piece-goes-missing
+  prerequisites: [chromosome, gene]
+- id: deletion
+  term:
+    en: deletion
+    vi: mất đoạn
+  forms:
+    en: [deletions]
+  home: G1/12-changed-chromosomes/01-a-piece-goes-missing
+  prerequisites: [chromosome-mutation]
+- id: pseudodominance
+  term:
+    en: pseudodominance
+    vi: giả trội
+  home: G1/12-changed-chromosomes/01-a-piece-goes-missing
+  prerequisites: [deletion, recessive]
+- id: duplication
+  term:
+    en: duplication
+    vi: lặp đoạn
+  forms:
+    en: [duplications]
+  home: G1/12-changed-chromosomes/02-a-piece-doubled
+  prerequisites: [chromosome-mutation]
+- id: inversion
+  term:
+    en: inversion
+    vi: đảo đoạn
+  forms:
+    en: [inversions]
+  home: G1/12-changed-chromosomes/03-a-piece-turned-around
+  prerequisites: [chromosome-mutation, crossing-over]
+- id: translocation
+  term:
+    en: translocation
+    vi: chuyển đoạn
+  forms:
+    en: [translocations]
+  home: G1/12-changed-chromosomes/04-pieces-swapped
+  prerequisites: [chromosome-mutation]
+- id: polyploidy
+  term:
+    en: polyploidy
+    vi: đa bội
+  home: G1/12-changed-chromosomes/05-whole-sets
+  prerequisites: [chromosome-mutation]
+- id: autopolyploid
+  term:
+    en: autopolyploid
+    vi: tự đa bội
+  forms:
+    en: [autopolyploids, autopolyploidy]
+  home: G1/12-changed-chromosomes/05-whole-sets
+  prerequisites: [polyploidy]
+- id: allopolyploid
+  term:
+    en: allopolyploid
+    vi: dị đa bội
+  forms:
+    en: [allopolyploids, allopolyploidy]
+  home: G1/12-changed-chromosomes/05-whole-sets
+  prerequisites: [polyploidy]

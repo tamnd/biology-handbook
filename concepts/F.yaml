@@ -352,11 +352,6 @@
     en: [germ theories]
   home: F9/06-cells-and-germs
   prerequisites: []
-- id: eugenics
-  term:
-    en: eugenics
-  home: F9/09-eugenics
-  prerequisites: []
 
 # F10 Philosophy of Biology
 - id: biological-function
