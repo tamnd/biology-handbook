@@ -1,0 +1,34 @@
+code: F2
+title: Hoá học cho Sinh học
+slug: chemistry-for-biology
+source: content/F2-chemistry-for-biology/volume.yaml
+source_hash: c8c199fa
+translator: agent:f2-setup
+reviewed_by: ""
+description: >-
+  Bạn phần lớn là nước, một nhúm nguyên tố và rất nhiều lực hút yếu. Đây là một khoá học đầy đủ về hoá học đại cương trong đó mọi ý tưởng đều bắt đầu từ một sinh vật sống: sắt trong máu, muối trong giọt nước mắt, bọt khí của một lát khoai tây cắt trong peroxide, acid trong dạ dày. Nguyên tử, mol, chất khí, năng lượng, tốc độ, cân bằng, acid và oxi hoá - khử xuất hiện khi một câu hỏi về sự sống cần đến chúng, và không bỏ qua bước nào. Sau tập này bạn có thể tính pH của máu từ carbon dioxide và hydrogencarbonate của nó, dự đoán hơi thở nhanh và chậm làm gì với nó, và pha một dung dịch đệm bếp an toàn có hành vi khớp với phép tính.
+level: undergraduate
+year: 1
+budget: 460
+prerequisites: [S16]
+math3: [S18]
+physics3: []
+lean_lib: F2
+status: draft
+chapters:
+  - 01-the-elements-of-life
+  - 02-electrons-and-the-table
+  - 03-bonds
+  - 04-shape
+  - 05-weak-forces
+  - 06-water
+  - 07-the-mole
+  - 08-balance
+  - 09-gases
+  - 10-heat
+  - 11-direction
+  - 12-rates
+  - 13-equilibrium
+  - 14-acids-and-bases
+  - 15-buffers
+  - 16-redox-and-metals
