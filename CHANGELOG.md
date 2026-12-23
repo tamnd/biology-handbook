@@ -4,6 +4,12 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.6.4 (2026-12-23)
+
+### Added
+
+- Three more chapters of Volume G1 Genetics, in English and Vietnamese, with their figures. Chapter 6, "Genes that act together", shows how two genes in one pathway give the modified dihybrid ratios, covering epistasis, recessive and dominant epistasis, duplicate genes, and Beadle and Tatum's one gene, one enzyme. Chapter 7, "One gene or two?", builds the complementation test and the complementation group, then follows Benzer's work on the rII region of the phage to the fine-structure map and deletion mapping. Chapter 8, "Linkage", measures how often linked genes stay together, defines the recombination frequency and the map unit, and draws a genetic map from a redrawing of Sturtevant's 1913 map.
+
 ## v0.6.3 (2026-12-23)
 
 ### Changed
