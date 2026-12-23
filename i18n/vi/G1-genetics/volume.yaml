@@ -2,7 +2,7 @@ code: G1
 title: Di truyền học
 slug: genetics
 source: content/G1-genetics/volume.yaml
-source_hash: 84376b34
+source_hash: 5cef7b7a
 translator: agent:g1-c1-01
 reviewed_by: ""
 description: >-
@@ -17,3 +17,4 @@ lean_lib: G1
 status: draft
 chapters:
   - 01-like-and-unlike
+  - 03-chance-and-evidence
