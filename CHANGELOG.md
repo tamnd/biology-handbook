@@ -10,6 +10,12 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - Four F1 concepts now have their home in a section of Volume F1: ladder-of-sizes and order-of-magnitude in Chapter 1, significant-figures and honest-range in Chapter 2.
 - Chapter 3 of Volume F1 Biology by the Numbers, in English and Vietnamese, with its figures. The volume stays a draft, so this chapter does not ship in a release yet; it ships with the Volume F1 milestone at v0.9.0. Chapter 3, "The envelope", teaches the back-of-the-envelope estimate: split a quantity nobody told you into factors you can guess, bracket each factor with a low and a high, take the geometric mean, multiply, and check the answer from a second direction.
 - Two F1 concepts now have their home in a section of Volume F1: fermi-estimate in Chapter 3 Section 1, and geometric-mean in Chapter 3 Section 4.
+- Chapter 4 of Volume F1 Biology by the Numbers, in English and Vietnamese, with its figures. The volume stays a draft, so this chapter does not ship in a release yet; it ships with the Volume F1 milestone at v0.9.0. Chapter 4, "Rules of thumb", gathers a small set of benchmark numbers worth learning by heart, each tied to its organism and its condition, so an estimate starts from a number the reader already holds.
+- One F1 concept now has its home in a section of Volume F1: benchmark-number in Chapter 4 Section 1. The term is English only for now; the Vietnamese edition renders it as "con số mốc".
+
+### Changed
+
+- Chapter 4 now links fermi-estimate and geometric-mean with a plain marker instead of a forward marker, since Chapter 3 defines both terms in an earlier chapter.
 
 ## v0.8.7 (2026-12-24)
 
