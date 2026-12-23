@@ -267,3 +267,172 @@
     vi: độ biểu hiện
   home: G1/05-what-alleles-do/06-when-a-genotype-does-not-show
   prerequisites: [genotype, phenotype]
+- id: biochemical-pathway
+  term:
+    en: biochemical pathway
+    vi: con đường sinh hoá
+  forms:
+    en: [biochemical pathways, pathway, pathways]
+  home: G1/06-genes-that-act-together/01-two-genes-one-pathway
+  prerequisites: [gene, enzyme, protein]
+- id: epistasis
+  term:
+    en: epistasis
+    vi: át chế
+  home: G1/06-genes-that-act-together/01-two-genes-one-pathway
+  prerequisites: [gene, phenotype, dominant, recessive]
+- id: complementary-gene-action
+  term:
+    en: complementary gene action
+    vi: tương tác bổ trợ
+  home: G1/06-genes-that-act-together/02-two-whites-one-purple
+  prerequisites: [biochemical-pathway, dominant, dihybrid]
+- id: recessive-epistasis
+  term:
+    en: recessive epistasis
+    vi: át chế lặn
+  home: G1/06-genes-that-act-together/03-a-colour-that-hides-a-colour
+  prerequisites: [epistasis, recessive, homozygous]
+- id: dominant-epistasis
+  term:
+    en: dominant epistasis
+    vi: át chế trội
+  home: G1/06-genes-that-act-together/04-a-gene-that-covers-the-rest
+  prerequisites: [epistasis, dominant]
+- id: duplicate-genes
+  term:
+    en: duplicate genes
+    vi: gene trùng lặp
+  home: G1/06-genes-that-act-together/05-two-genes-for-one-job
+  prerequisites: [biochemical-pathway, dominant, recessive]
+- id: one-gene-one-enzyme
+  term:
+    en: one gene, one enzyme
+    vi: một gene một enzyme
+  forms:
+    en: [one-gene-one-enzyme]
+  home: G1/06-genes-that-act-together/06-one-gene-one-enzyme
+  prerequisites: [gene, enzyme, biochemical-pathway]
+
+# G1 Genetics, Chapter 7 "One gene or two?".
+- id: complementation
+  term:
+    en: complementation
+    vi: sự bổ trợ
+  home: G1/07-one-gene-or-two/01-two-mutants-one-question
+  prerequisites: [recessive, phenotype, gene]
+- id: complementation-test
+  term:
+    en: complementation test
+    vi: phép thử bổ trợ
+  forms:
+    en: [complementation tests]
+  home: G1/07-one-gene-or-two/02-the-complementation-test
+  prerequisites: [complementation, allele]
+- id: complementation-group
+  term:
+    en: complementation group
+    vi: nhóm bổ trợ
+  forms:
+    en: [complementation groups]
+  home: G1/07-one-gene-or-two/03-reading-a-complementation-table
+  prerequisites: [complementation-test, gene]
+- id: cistron
+  term:
+    en: cistron
+    vi: cistron
+  forms:
+    en: [cistrons]
+  home: G1/07-one-gene-or-two/04-benzer-and-the-rii-phage
+  prerequisites: [complementation-test, gene]
+- id: intragenic-recombination
+  term:
+    en: intragenic recombination
+    vi: tái tổ hợp nội gene
+  home: G1/07-one-gene-or-two/05-recombination-within-a-gene
+  prerequisites: [genetic-recombination, gene]
+- id: fine-structure-map
+  term:
+    en: fine-structure map
+    vi: bản đồ cấu trúc tinh vi
+  forms:
+    en: [fine-structure maps]
+  home: G1/07-one-gene-or-two/06-the-fine-structure-map
+  prerequisites: [intragenic-recombination]
+- id: deletion-mapping
+  term:
+    en: deletion mapping
+    vi: lập bản đồ bằng mất đoạn
+  forms:
+    en: [deletion map, deletion maps]
+  home: G1/07-one-gene-or-two/07-deletion-mapping
+  prerequisites: [fine-structure-map]
+
+# G1 Genetics, Chapter 8 "Linkage". The meiotic event of crossing over is homed in Volume C1
+# (concepts/C.yaml, crossing-over) and treated cytologically in D10 (crossover), so this chapter
+# references it as a backward link and homes the genetic-mapping sense here, as recombination-frequency.
+- id: linkage
+  term:
+    en: linkage
+    vi: liên kết gene
+  home: G1/08-linkage/01-genes-that-travel-together
+  prerequisites: [gene, chromosome, independent-assortment]
+- id: linked-genes
+  term:
+    en: linked genes
+    vi: gene liên kết
+  forms:
+    en: [linked gene]
+  home: G1/08-linkage/01-genes-that-travel-together
+  prerequisites: [linkage]
+- id: coupling
+  term:
+    en: coupling
+    vi: pha đồng
+  home: G1/08-linkage/01-genes-that-travel-together
+  prerequisites: [linkage, allele]
+- id: repulsion
+  term:
+    en: repulsion
+    vi: pha đối
+  home: G1/08-linkage/01-genes-that-travel-together
+  prerequisites: [linkage, allele]
+- id: parental-type
+  term:
+    en: parental type
+    vi: kiểu bố mẹ
+  forms:
+    en: [parental types, parental class, parental classes]
+  home: G1/08-linkage/02-crossing-over-breaks-linkage
+  prerequisites: [linkage, allele]
+- id: recombinant
+  term:
+    en: recombinant
+    vi: thể tái tổ hợp
+  forms:
+    en: [recombinants]
+  home: G1/08-linkage/02-crossing-over-breaks-linkage
+  prerequisites: [crossing-over, parental-type]
+- id: recombination-frequency
+  term:
+    en: recombination frequency
+    vi: tần số tái tổ hợp
+  home: G1/08-linkage/03-measuring-recombination
+  prerequisites: [recombinant, test-cross]
+- id: map-unit
+  term:
+    en: map unit
+    vi: đơn vị bản đồ
+  forms:
+    en: [map units]
+  home: G1/08-linkage/04-distance-on-a-chromosome
+  prerequisites: [recombination-frequency]
+- id: genetic-map
+  term:
+    en: genetic map
+    vi: bản đồ di truyền
+  forms:
+    en: [genetic maps, linkage map, linkage maps]
+  home: G1/08-linkage/04-distance-on-a-chromosome
+  prerequisites: [map-unit, linked-genes]
+  first_met: S18

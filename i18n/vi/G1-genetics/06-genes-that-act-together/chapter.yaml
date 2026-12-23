@@ -1,0 +1,11 @@
+title: Các gene hoạt động cùng nhau
+source: content/G1-genetics/06-genes-that-act-together/chapter.yaml
+source_hash: 7458180f
+translator: agent:g1-c1-06
+reviewed_by: ""
+budget: 30
+concepts: [epistasis, biochemical-pathway, complementary-gene-action, recessive-epistasis, dominant-epistasis, duplicate-genes, one-gene-one-enzyme]
+figures: [g1-06-opening-plate, g1-06-chapter-map, g1-06-pathway, g1-06-sweet-pea, g1-06-recessive-epistasis, g1-06-dominant-epistasis, g1-06-duplicate-genes, g1-06-neurospora, g1-06-ratio-map, g1-06-genes-that-act-together-across-scales, g1-06-summary]
+sims: []
+data: []
+sources: [bateson1908, griffiths2020, shull1914, beadle1941, srb1944, garrod1902]

@@ -1346,6 +1346,41 @@ entries:
     home: G1
     source: university textbooks
     note: mức độ biểu hiện is also in use; how strongly the trait shows
+  - en: biochemical pathway
+    vi: con đường sinh hoá
+    home: G1
+    source: university textbooks
+    note: a chain of reactions, each run by an enzyme; con đường chuyển hoá is the related metabolic pathway
+  - en: epistasis
+    vi: át chế
+    home: G1
+    source: university textbooks
+    note: tương tác át chế is also in use; one gene masks another
+  - en: complementary gene action
+    vi: tương tác bổ trợ
+    home: G1
+    source: university textbooks
+    note: two genes each needed for the trait; the nine-to-seven case
+  - en: recessive epistasis
+    vi: át chế lặn
+    home: G1
+    source: university textbooks
+    note: a recessive genotype masks a second gene; the nine-to-three-to-four case
+  - en: dominant epistasis
+    vi: át chế trội
+    home: G1
+    source: university textbooks
+    note: a dominant allele masks a second gene; the twelve-to-three-to-one case
+  - en: duplicate genes
+    vi: gene trùng lặp
+    home: G1
+    source: university textbooks
+    note: two genes for one step; the fifteen-to-one case
+  - en: one gene, one enzyme
+    vi: một gene một enzyme
+    home: G1
+    source: university textbooks
+    note: each gene makes one enzyme that runs one step, from Beadle and Tatum
   - en: polygenic trait
     vi: tính trạng đa gene
     home: S18
@@ -1401,6 +1436,79 @@ entries:
     home: G1
     source: GDPT 2018
     note: sự không phân li is the event; the school books use không phân li of chromosomes in meiosis
+  - en: complementation
+    vi: sự bổ trợ
+    home: G1
+    source: university textbooks
+    note: bổ trợ is the verb, to complement; bổ sung is also in use
+  - en: complementation test
+    vi: phép thử bổ trợ
+    home: G1
+    source: university textbooks
+    note: also called phép lai cis-trans, the cis-trans test
+  - en: complementation group
+    vi: nhóm bổ trợ
+    home: G1
+    source: university textbooks
+    note: the set of mutations that fail to complement one another
+  - en: cistron
+    vi: cistron
+    home: G1
+    source: university textbooks
+    kept: true
+    note: Benzer's name for the gene as the unit of function; older books write xistron
+  - en: intragenic recombination
+    vi: tái tổ hợp nội gene
+    home: G1
+    source: university textbooks
+    note: recombination between two mutant sites inside one gene; tái tổ hợp trong gene is also in use
+  - en: fine-structure map
+    vi: bản đồ cấu trúc tinh vi
+    home: G1
+    source: university textbooks
+    note: the map of mutant sites inside one gene
+  - en: deletion mapping
+    vi: lập bản đồ bằng mất đoạn
+    home: G1
+    source: university textbooks
+    note: deletion is đột biến mất đoạn; placing a site by the deletions that remove it
+  - en: linkage
+    vi: liên kết gene
+    home: G1
+    source: GDPT 2018
+    note: the tendency of genes on one chromosome to pass together; liên kết gene is the school term for genetic linkage
+  - en: linked genes
+    vi: gene liên kết
+    home: G1
+    source: university textbooks
+  - en: coupling
+    vi: pha đồng
+    home: G1
+    source: university textbooks
+    note: the cis arrangement, the two dominant alleles on one chromosome; kiểu cis is also in use
+  - en: repulsion
+    vi: pha đối
+    home: G1
+    source: university textbooks
+    note: the trans arrangement, one dominant and one recessive on each chromosome; kiểu trans is also in use
+  - en: parental type
+    vi: kiểu bố mẹ
+    home: G1
+    source: university textbooks
+    note: an offspring class with the allele combination of a parent; tổ hợp bố mẹ is also in use
+  - en: recombinant
+    vi: thể tái tổ hợp
+    home: G1
+    source: university textbooks
+  - en: recombination frequency
+    vi: tần số tái tổ hợp
+    home: G1
+    source: university textbooks
+  - en: map unit
+    vi: đơn vị bản đồ
+    home: G1
+    source: university textbooks
+    note: one per cent recombination; the centimorgan, named for Morgan
   - en: cytoplasmic inheritance
     vi: di truyền ngoài nhân
     home: S18

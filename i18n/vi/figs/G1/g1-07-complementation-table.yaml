@@ -1,0 +1,5 @@
+# G1, Chapter 7, fig:complementation-table. Six mutants sort into two groups.
+"group A": "nhóm A"
+"group B": "nhóm B"
+"minus: fail to complement, same gene": "trừ: không bổ trợ, cùng gene"
+"plus: complement, different genes": "cộng: bổ trợ, gene khác nhau"

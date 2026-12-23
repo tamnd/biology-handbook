@@ -1,0 +1,10 @@
+# G1, Chapter 6, fig:pathway. The two-step pigment pathway of a flower.
+"colourless": "không màu"
+"start": "khởi đầu"
+"intermediate": "trung gian"
+"purple": "tím"
+"pigment": "sắc tố"
+"enzyme": "enzyme"
+"$if $cc$, fails$": "$\\text{nếu } cc, \\text{ hỏng}$"
+"$if $pp$, fails$": "$\\text{nếu } pp, \\text{ hỏng}$"
+"A block at either step leaves the flower white.": "Một chỗ nghẽn ở bước nào cũng làm hoa trắng."
