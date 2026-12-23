@@ -67,7 +67,7 @@ The three values share only their first figure, so write one figure and a range:
 :::
 
 ::: answer chk:f1-02-why-fewer-digits
-A protein's mass is got by weighing one kind of atom against a fixed standard, a sharp and repeatable measurement. The Earth's living mass is summed from patchy surveys of forests, soils and the deep underground, each known only roughly, so the total is good only to a factor of two. Size and reach, not care, set the digits.
+A protein's mass is got by weighing one kind of atom against a fixed standard, a sharp and repeatable measurement. The Earth's living mass is summed from patchy surveys of forests, soils and the ground far below, each known only roughly, so the total is good only to a factor of two. Size and reach, not care, set the digits.
 :::
 
 ::: answer chk:f1-02-which-case
@@ -169,7 +169,7 @@ About $2 \times 10^{13}$; about 3.5 times smaller; the order of magnitude does n
 ::: solution exr:f1-02-cells-from-mass
 1. $N \approx \qty{20}{kg} / \qty{1e-12}{kg} = 2 \times 10^{13}$.
 2. It is $70/20 = 3.5$ times smaller than the adult's $7 \times 10^{13}$, which is expected, since a lighter body holds fewer of the same cells.
-3. Both are $10^{13}$, the same order of magnitude. Body size moves the count up and down within a power of ten but does not change the rung of the ladder, so the order of magnitude of "tens of trillions" is robust across people.
+3. Both are $10^{13}$, the same order of magnitude. Body size moves the count up and down within a power of ten but does not change the rung of the ladder, so the order of magnitude of "tens of trillions" is stable across people.
 :::
 
 ::: answer exr:f1-02-units-lead
@@ -225,9 +225,9 @@ Wind, say, 40 touching turns of hair around the pencil, measure the length of th
 :::
 
 ::: hint exr:f1-02-rewrite-honestly
-Count how many cells were actually counted by hand: about 40. A count of 40 is good to a handful of per cent at best, so only one or two figures of anything scaled from it can be real. Round only once, at the very end.
+Count how many cells were counted by hand: about 40. A count of 40 is good to a handful of per cent at best, so only one or two figures of anything scaled from it can be real. Round only once, at the end.
 :::
 
 ::: answer exr:f1-02-rewrite-honestly
-The numbers 1253718 and 41790.6 are falsely precise: they were scaled from a hand count of about 40 cells, which earns one or two figures, not seven. Rewrite as: "We counted about 40 cells in the square and scaled up, giving about $1.3 \times 10^{6}$ cells in the drop, a density of about $4 \times 10^{4}$ cells per microlitre, good to perhaps a factor of two." The rule that would have saved the student: round only at the end, and never report more figures than the raw count can support.
+The numbers 1253718 and 41790.6 are falsely precise: they were scaled from a hand count of about 40 cells, which earns one or two figures, not seven. Rewrite as: "We counted about 40 cells in the square and scaled up. That gives about $1.3 \times 10^{6}$ cells in the drop, a density of about $4 \times 10^{4}$ cells per microlitre, good to perhaps a factor of two." The rule that would have saved the student: round only at the end, and never report more figures than the raw count can support.
 :::

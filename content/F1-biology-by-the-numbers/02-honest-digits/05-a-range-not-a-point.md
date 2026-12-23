@@ -42,7 +42,7 @@ This is within a factor of about two of the measured $3 \times 10^{13}$. The est
 
 Notice what the estimate does and does not do. It fixes the power of ten firmly and the leading digit loosely, and it says nothing at all about a second digit. That is exactly the shape of honest knowledge here, and it is why thirty trillion, or better the range $2$ to $4 \times 10^{13}$, is the right answer and 37.2 trillion is not. (The full craft of turning a rough estimate into a stated range, and of combining a low guess and a high guess, waits for Chapter 3.)
 
-This answers your first Predict question. Trust the 30 trillion over the 37.2 trillion, because the plainer number, and better still the range behind it, matches what the measurement can actually know.
+This answers your first Predict question. Trust the 30 trillion over the 37.2 trillion, because the plainer number, and better still the range behind it, matches what the measurement can know.
 
 ::: check chk:f1-02-read-a-range
 A paper reports a cell count as $3.0 \times 10^{13}$ with a range of $2 \times 10^{13}$ to $4 \times 10^{13}$. A reader says "so they do not know the answer at all". Say in one or two sentences why that reader is wrong.

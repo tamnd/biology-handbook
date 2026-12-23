@@ -25,7 +25,7 @@ The units also guard your arithmetic. Units multiply and cancel like numbers, an
 ::: example ex:f1-02-density-of-a-cell (The units lead the way)
 A cell has a mass of about \qty{1}{ng} and a volume of about \qty{1000}{\micro m^3}. Its density is mass over volume. Keep the units:
 $$ \frac{\qty{1e-12}{kg}}{\qty{1e-15}{m^3}} = \qty{1e3}{kg/m^3}. $$
-The answer comes out in $\mathrm{kg/m^3}$, the unit of a density, so the shape of the calculation is right. The number, $10^{3}$, is the density of water, which is just what a cell should be: a cell is mostly water, and it neither floats high nor sinks fast in it.
+The answer comes out in $\mathrm{kg/m^3}$, the unit of a density, so the shape of the calculation is right. The number, $10^{3}$, is the density of water, which is what a cell should be: a cell is mostly water, and it neither floats high nor sinks fast in it.
 :::
 
 With the unit in place, a number is a real statement, and we can ask the next question: how large is it, and how many of its digits do we believe? The size comes first, in @sec:the-powers-of-ten, and then the digits, in @sec:how-many-digits-are-real.

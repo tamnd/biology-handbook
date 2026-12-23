@@ -31,7 +31,7 @@ This lab has no hazard. Take care only not to give yourself a paper cut on the e
 
 *What could be wrong.* If the pages are loose the stack reads too thick, so press them firmly. If the paper is glossy or the book has thick plates, those sheets differ from the rest, so pick a book of plain paper. The biggest error is miscounting the sheets by forgetting that two page numbers share one sheet; check that step twice. The control, a second book measured the same way, should give a similar per-sheet thickness if your method is sound, though different paper may be genuinely thinner or thicker.
 
-*Next.* Use the same trick to measure something else too small for the ruler: the thickness of a single hair by winding it in a tight coil of many turns around a pencil and measuring the coil, or the thickness of a plastic bag by folding it many times. In each case, say how the range of your answer follows from the range of the stack you could read.
+*Next.* Use the same trick to measure something else too small for the ruler. Find the thickness of a single hair by winding it in a tight coil of many turns around a pencil and reading the coil, or the thickness of a plastic bag by folding it many times. In each case, say how the range of your answer follows from the range of the stack you could read.
 :::
 
 The point of the lab is not the number; it is the shape of an honest report. You made a reading your ruler could manage, divided it down to the quantity you wanted, and then let the spread of a few tries tell you how many digits to keep. The answer came out as a best value and a range, with no digit claimed that the measurement did not earn. That is how every number in the rest of your biology should be reported.

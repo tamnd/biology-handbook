@@ -67,7 +67,7 @@ Redo the estimate of @est:f1-02-cells-from-mass for a child of \qty{20}{kg}, tak
 You want a concentration, an amount of substance in a volume.
 
 1. You have an amount in moles and a volume in litres. Write the units of the concentration.
-2. A classmate divides the volume by the amount by mistake. What units come out, and how do the units alone tell them they made an error?
+2. A classmate divides the volume by the amount by mistake. What units come out, and how do the units by themselves tell them they made an error?
 :::
 
 ::: exercise exr:f1-02-density-check {level=2 kind=computation}
@@ -86,7 +86,7 @@ A study reports the mass of a certain protein in a cell as "about $4 \times 10^{
 :::
 
 ::: exercise exr:f1-02-which-case {level=2 kind=context}
-For each number, say whether you would expect many significant figures, about one, or only an order of magnitude, and why: the mass of one oxygen molecule; the diameter of a yeast cell averaged over a culture; the total number of bacteria living in the world's oceans.
+For each number, say whether you would expect many significant figures, about one, or only an order of magnitude, and why. Take the mass of one oxygen molecule; the diameter of a yeast cell averaged over a culture; the total number of bacteria living in the world's oceans.
 :::
 
 ::: exercise exr:f1-02-page-lab {level=3 kind=estimation}

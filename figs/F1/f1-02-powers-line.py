@@ -13,7 +13,7 @@ from bhb.figlib import figure
             " micrometres, an ant near a millimetre, a person near a metre, a whale near thirty metres, and a forest"
             " near a kilometre.")
 def powers_line(c):
-    c.segment((0, -9.6), (0, 9.6), color="ink", width=1.0, arrows="<->")
+    c.segment((0, -9.6), (0, 9.6), color="ink", width=1.0, arrow="<->")
     ticks = [(-9, "10^{-9}\\,\\text{m}", "nano"), (-6, "10^{-6}\\,\\text{m}", "micro"),
              (-3, "10^{-3}\\,\\text{m}", "milli"), (0, "10^{0}\\,\\text{m}", ""),
              (3, "10^{3}\\,\\text{m}", "kilo"), (6, "10^{6}\\,\\text{m}", "mega"),
