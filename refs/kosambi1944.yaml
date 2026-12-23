@@ -1,0 +1,12 @@
+key: kosambi1944
+type: article
+authors: [D. D. Kosambi]
+title: The estimation of map distances from recombination values
+journal: Annals of Eugenics
+volume: 12
+number: 1
+year: 1944
+pages: '172-175'
+doi: 10.1111/j.1469-1809.1943.tb02321.x
+open: false
+note: Kosambi built a map function that allows for interference, so that crossovers near one another are less likely. It fits real data better than Haldane's over short and middle distances.

@@ -436,3 +436,52 @@
   home: G1/08-linkage/04-distance-on-a-chromosome
   prerequisites: [map-unit, linked-genes]
   first_met: S18
+# Chapter 9 concepts.
+- id: three-point-cross
+  term:
+    en: three-point cross
+    vi: phép lai ba điểm
+  forms:
+    en: [three-point crosses]
+  home: G1/09-three-genes-at-once/01-the-trouble-with-two-points
+  prerequisites: [test-cross, linkage, recombinant]
+- id: double-crossover
+  term:
+    en: double crossover
+    vi: trao đổi chéo kép
+  forms:
+    en: [double crossovers]
+  home: G1/09-three-genes-at-once/02-eight-classes-and-the-order
+  prerequisites: [crossing-over, three-point-cross]
+- id: interference
+  term:
+    en: interference
+    vi: nhiễu
+  home: G1/09-three-genes-at-once/04-interference-and-coincidence
+  prerequisites: [double-crossover, recombination-frequency]
+- id: coefficient-of-coincidence
+  term:
+    en: coefficient of coincidence
+    vi: hệ số trùng hợp
+  home: G1/09-three-genes-at-once/04-interference-and-coincidence
+  prerequisites: [interference, double-crossover]
+- id: map-function
+  term:
+    en: map function
+    vi: hàm bản đồ
+  forms:
+    en: [map functions]
+  home: G1/09-three-genes-at-once/05-map-functions
+  prerequisites: [recombination-frequency, map-unit]
+- id: haldane-function
+  term:
+    en: Haldane function
+    vi: hàm Haldane
+  home: G1/09-three-genes-at-once/05-map-functions
+  prerequisites: [map-function]
+- id: kosambi-function
+  term:
+    en: Kosambi function
+    vi: hàm Kosambi
+  home: G1/09-three-genes-at-once/05-map-functions
+  prerequisites: [map-function, interference]

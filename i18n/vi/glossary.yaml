@@ -1401,6 +1401,59 @@ entries:
     vi: bản đồ di truyền
     home: S18
     source: GDPT 2018
+  - en: linkage
+    vi: liên kết gene
+    home: G1
+    source: university textbooks
+    note: the state of two genes on the same chromosome; liên kết gene is the pattern of inheritance
+  - en: recombinant
+    vi: thể tái tổ hợp
+    home: G1
+    source: university textbooks
+    note: kiểu tổ hợp lại is also in use for the recombinant combination
+  - en: recombination frequency
+    vi: tần số tái tổ hợp
+    home: G1
+    source: university textbooks
+    note: tần số hoán vị gene is the school-book form
+  - en: map unit
+    vi: đơn vị bản đồ
+    home: G1
+    source: university textbooks
+    note: centimorgan, cM; the unit of map distance
+  - en: three-point cross
+    vi: phép lai ba điểm
+    home: G1
+    source: university textbooks
+    note: phép lai ba tính trạng liên kết is also in use
+  - en: double crossover
+    vi: trao đổi chéo kép
+    home: G1
+    source: university textbooks
+    note: trao đổi chéo xảy ra ở cả hai khoảng
+  - en: interference
+    vi: nhiễu
+    home: G1
+    source: university textbooks
+    note: hiện tượng nhiễu; one crossover lowers the chance of another nearby
+  - en: coefficient of coincidence
+    vi: hệ số trùng hợp
+    home: G1
+    source: university textbooks
+    note: observed over expected double crossovers
+  - en: map function
+    vi: hàm bản đồ
+    home: G1
+    source: university textbooks
+    note: a formula from recombination frequency to map distance
+  - en: Haldane function
+    vi: hàm Haldane
+    home: G1
+    source: university textbooks
+  - en: Kosambi function
+    vi: hàm Kosambi
+    home: G1
+    source: university textbooks
   - en: sex chromosome
     vi: nhiễm sắc thể giới tính
     home: S18
