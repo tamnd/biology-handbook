@@ -4,6 +4,20 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.8.4 (2026-12-24)
+
+### Added
+
+- Chapter 9 of Volume F3 Organic Chemistry for Biology, "Elimination and addition", in English and Vietnamese, with its figures. The chapter teaches how a double bond is made and used. It shows elimination that takes two groups off next-door carbons to make a double bond, addition that puts two groups back across one, the way the two reactions reverse each other, the dehydration and hydration of water that leave and return, the rule that tells which end takes which group, and the double bond at work in the cell, where fat is broken down by a dehydration and a hydration in turn.
+
+### Changed
+
+- Four F3 concepts now have their home in a section of Volume F3 instead of a promise record. In Chapter 9 these are elimination-reaction, in section "Making a double bond", addition-reaction in "Adding across a double bond", and dehydration and hydration, both in "Water that leaves and returns".
+
+### Fixed
+
+- The three Vietnamese figures of Chapter 7, f3-07-arrow-anatomy, f3-07-intermediate-energy and f3-07-summary, no longer fault on a label point size below the floor. The labels were shortened and the arrow-anatomy panels moved inward, so the Vietnamese assets of Volume F3 ship again.
+
 ## v0.8.3 (2026-12-23)
 
 ### Added
