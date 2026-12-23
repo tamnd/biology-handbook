@@ -553,3 +553,51 @@
     vi: hàm Kosambi
   home: G1/09-three-genes-at-once/05-map-functions
   prerequisites: [map-function, interference]
+
+# G1 Genetics, Chapter 13 "Outside Mendel's rules". Patterns of inheritance that do not follow Mendel's rules.
+# The molecular story of imprinting is homed in Volume G7 and the fuller treatment of selfish elements in G17;
+# this chapter homes the G1-level sense of each and cites the later volume in prose.
+- id: reciprocal-cross
+  term:
+    en: reciprocal cross
+    vi: phép lai thuận nghịch
+  forms:
+    en: [reciprocal crosses]
+  home: G1/13-outside-mendels-rules/01-when-reciprocals-disagree
+  prerequisites: [phenotype]
+- id: extranuclear-inheritance
+  term:
+    en: extranuclear inheritance
+    vi: di truyền ngoài nhân
+  forms:
+    en: [cytoplasmic inheritance]
+  home: G1/13-outside-mendels-rules/02-genes-outside-the-nucleus
+  prerequisites: [gene]
+- id: maternal-inheritance
+  term:
+    en: maternal inheritance
+    vi: di truyền theo dòng mẹ
+  home: G1/13-outside-mendels-rules/03-inherited-through-the-mother
+  prerequisites: [extranuclear-inheritance]
+- id: maternal-effect
+  term:
+    en: maternal effect
+    vi: hiệu ứng mẹ
+  forms:
+    en: [maternal effects]
+  home: G1/13-outside-mendels-rules/04-the-mothers-genotype
+  prerequisites: [genotype, phenotype]
+- id: genomic-imprinting
+  term:
+    en: genomic imprinting
+    vi: in dấu bộ gene
+  home: G1/13-outside-mendels-rules/05-which-parent-the-gene-came-from
+  prerequisites: [allele, gene, phenotype]
+- id: selfish-genetic-element
+  term:
+    en: selfish genetic element
+    vi: yếu tố di truyền ích kỉ
+  forms:
+    en: [selfish genetic elements]
+  home: G1/13-outside-mendels-rules/06-genes-that-cheat-the-coin
+  prerequisites: [gene, segregation]

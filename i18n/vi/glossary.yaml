@@ -1562,6 +1562,36 @@ entries:
     home: G1
     source: university textbooks
     note: one per cent recombination; the centimorgan, named for Morgan
+  - en: reciprocal cross
+    vi: phép lai thuận nghịch
+    home: G1
+    source: university textbooks
+    note: lai thuận nghịch is also in use
+  - en: extranuclear inheritance
+    vi: di truyền ngoài nhân
+    home: G1
+    source: university textbooks
+    note: di truyền tế bào chất is also in use
+  - en: maternal inheritance
+    vi: di truyền theo dòng mẹ
+    home: G1
+    source: university textbooks
+    note: di truyền theo mẹ is also in use
+  - en: maternal effect
+    vi: hiệu ứng mẹ
+    home: G1
+    source: university textbooks
+    note: hiệu ứng dòng mẹ is also in use
+  - en: genomic imprinting
+    vi: in dấu bộ gene
+    home: G1
+    source: university textbooks
+    note: dấu ấn bộ gene is also in use
+  - en: selfish genetic element
+    vi: yếu tố di truyền ích kỉ
+    home: G1
+    source: university textbooks
+    note: yếu tố di truyền vị kỉ is also in use
   - en: cytoplasmic inheritance
     vi: di truyền ngoài nhân
     home: S18
