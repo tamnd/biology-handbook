@@ -4,6 +4,16 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.8.2 (2026-12-23)
+
+### Added
+
+- Chapters 5 and 6 of Volume F3 Organic Chemistry for Biology, in English and Vietnamese, with their figures. Chapter 5, "Left and right", builds the handedness of a molecule from the single carbon with four different groups: the stereocentre, the two mirror forms that no turn can match, the R and S names for them, and the reason a living cell tells one hand from the other, closing with the case of a molecule that carries more than one centre. Chapter 6, "Acids and bases again", returns to the acid and base of Volume F2 and reads them off the structure of a molecule: why one acid gives up its proton more readily than another, how resonance spreads the charge of the anion that is left, how an amine takes a proton, and how an amino acid carries a positive and a negative charge at once at the pH of the body.
+
+### Changed
+
+- Six F3 concepts now have their home in a section of Volume F3 instead of a promise record. In Chapter 5 these are chirality, in section "A smell in the mirror", stereocentre in "The stereocentre", enantiomer in "The two mirror forms", and diastereomer in "More than one centre". In Chapter 6, resonance in "Resonance spreads a charge" and zwitterion in "The charge of an amino acid".
+
 ## v0.8.1 (2026-12-23)
 
 ### Added
