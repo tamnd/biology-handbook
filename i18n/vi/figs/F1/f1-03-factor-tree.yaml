@@ -1,0 +1,9 @@
+# F1, Chapter 3, fig:f1-03-factor-tree. Vietnamese labels.
+'leaves on a tree': 'số lá trên một cây'
+'leaves per twig': 'số lá mỗi nhánh con'
+'twigs per branch': 'nhánh con mỗi nhánh'
+'branches per limb': 'nhánh mỗi cành'
+'limbs per tree': 'cành mỗi cây'
+'multiply the four factors': 'nhân bốn thừa số'
+'the same shape for the piano tuners:': 'cùng dáng cho những người lên dây đàn piano:'
+'people $\to$ homes $\to$ pianos $\to$ tuners': 'người $\to$ nhà $\to$ đàn piano $\to$ người lên dây'
