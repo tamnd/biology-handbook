@@ -1,7 +1,7 @@
 ---
 title: Cách dùng một con số mốc
 source: content/F1-biology-by-the-numbers/04-rules-of-thumb/03-how-to-use-a-benchmark.md
-source_hash: 66567a3e
+source_hash: 63b5e048
 translator: agent:f1-ch04
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Một con số mốc bạn giữ trong đầu, đặt cạnh tuyên bố, cho th
 Một tuyên bố sai bị bắt bằng hai con số mốc. Tốc độ thật, từ ba triệu protein dựng trong hai mươi phút, nằm gần \qty{2500}{1/s}. Tuyên bố \qty{1e6}{1/s} nằm cao hơn hai nấc. Khoảng cách là lỗi.
 :::
 
-Cách dùng thứ hai là dựng một ước lượng. Ở đây các con số mốc không phải một phép thử mà là một kho khởi đầu. Bạn gọi tên các hệ số bạn cần, với tới bộ số lấy mỗi hệ số, rồi nhân. Đây là lối tính nhẩm mặt sau phong bì của [[fermi-estimate>|ước lượng Fermi]], và khi một hệ số chưa chắc bạn phỏng đoán nó với một giới hạn thấp và một giới hạn cao rồi lấy [[geometric-mean>|trung bình nhân]] của chúng, như chương sau trình bày. Ước lượng dưới đây dùng bốn con số mốc cùng một lúc để tính một thứ khó đo trực tiếp: một vi khuẩn lớn nhanh cần bao nhiêu ribosome.
+Cách dùng thứ hai là dựng một ước lượng. Ở đây các con số mốc không phải một phép thử mà là một kho khởi đầu. Bạn gọi tên các hệ số bạn cần, với tới bộ số lấy mỗi hệ số, rồi nhân. Đây là lối tính nhẩm mặt sau phong bì của [[fermi-estimate|ước lượng Fermi]], và khi một hệ số chưa chắc bạn phỏng đoán nó với một giới hạn thấp và một giới hạn cao rồi lấy [[geometric-mean|trung bình nhân]] của chúng, như chương sau trình bày. Ước lượng dưới đây dùng bốn con số mốc cùng một lúc để tính một thứ khó đo trực tiếp: một vi khuẩn lớn nhanh cần bao nhiêu ribosome.
 
 ::: estimate est:f1-04-ribosome-count (Một *E. coli* đang lớn cần bao nhiêu ribosome?)
 Một *E. coli* lớn nhanh phải dựng mọi protein của nó trong một thời gian nhân đôi. Hãy gọi tên các hệ số, và lấy mỗi hệ số từ bộ con số mốc. Tế bào chứa khoảng $N_\mathrm{p} = \qty{3e6}{}$ protein [@milo2013]. Một protein trung bình dài khoảng $N_\mathrm{aa} = \qty{300}{aa}$ [@milo2015]. Một ribosome dựng ở khoảng $k_\mathrm{r} = \qty{20}{aa/s}$ [@milo2015]. Thời gian nhân đôi là khoảng $t = \qty{1200}{s}$ [@schaechter1958]. Trong một lần nhân đôi các ribosome phải dựng $N_\mathrm{p}$ protein, mỗi protein cần $N_\mathrm{aa} / k_\mathrm{r}$ giây thời gian ribosome, nên số ribosome là khoảng

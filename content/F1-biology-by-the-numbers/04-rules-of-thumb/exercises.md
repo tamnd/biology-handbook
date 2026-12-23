@@ -87,5 +87,5 @@ Build your own card of five benchmarks for a part of biology you care about, for
 :::
 
 ::: exercise exr:f1-04-fermi-ribosomes {level=3 kind=estimation}
-Estimate the total number of ribosomes in your whole body. You will need the ribosomes in one cell and the cells in a body, both from @sec:the-twenty-to-know or from an estimate of your own. Where a factor is unsure, guess it with a low and a high limit and take their geometric mean. Give your working as a chain of powers of ten, and give the answer as an order of magnitude, not an exact number. This is a [[fermi-estimate>]], the back-of-the-envelope reckoning you meet in the next chapter.
+Estimate the total number of ribosomes in your whole body. You will need the ribosomes in one cell and the cells in a body, both from @sec:the-twenty-to-know or from an estimate of your own. Where a factor is unsure, guess it with a low and a high limit and take their geometric mean. Give your working as a chain of powers of ten, and give the answer as an order of magnitude, not an exact number. This is a [[fermi-estimate]], the back-of-the-envelope reckoning you meet in the next chapter.
 :::

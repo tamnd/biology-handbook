@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F1-biology-by-the-numbers/04-rules-of-thumb/exercises.md
-source_hash: ce4457c6
+source_hash: 530d8f7d
 translator: agent:f1-ch04
 reviewed_by: ""
 ---
@@ -91,5 +91,5 @@ Hãy dựng tấm thẻ riêng của bạn với năm con số mốc cho một p
 :::
 
 ::: exercise exr:f1-04-fermi-ribosomes {level=3 kind=estimation}
-Ước lượng tổng số ribosome trong cả cơ thể bạn. Bạn sẽ cần số ribosome trong một tế bào và số tế bào trong một cơ thể, cả hai từ @sec:the-twenty-to-know hoặc từ một ước lượng của riêng bạn. Nơi một hệ số chưa chắc, hãy phỏng đoán nó với một giới hạn thấp và một giới hạn cao rồi lấy trung bình nhân của chúng. Cho cách làm của bạn thành một chuỗi các luỹ thừa của mười, và cho đáp số thành một bậc độ lớn, không phải một con số chính xác. Đây là một [[fermi-estimate>|ước lượng Fermi]], lối tính nhẩm mặt sau phong bì bạn gặp ở chương sau.
+Ước lượng tổng số ribosome trong cả cơ thể bạn. Bạn sẽ cần số ribosome trong một tế bào và số tế bào trong một cơ thể, cả hai từ @sec:the-twenty-to-know hoặc từ một ước lượng của riêng bạn. Nơi một hệ số chưa chắc, hãy phỏng đoán nó với một giới hạn thấp và một giới hạn cao rồi lấy trung bình nhân của chúng. Cho cách làm của bạn thành một chuỗi các luỹ thừa của mười, và cho đáp số thành một bậc độ lớn, không phải một con số chính xác. Đây là một [[fermi-estimate|ước lượng Fermi]], lối tính nhẩm mặt sau phong bì bạn gặp ở chương sau.
 :::
