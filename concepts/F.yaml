@@ -128,6 +128,32 @@
     vi: pha loãng
   home: F2/07-the-mole/04-dilution
   prerequisites: [concentration]
+- id: conservation-of-mass
+  term:
+    en: conservation of mass
+    vi: bảo toàn khối lượng
+  home: F2/08-balance/01-the-riddle-of-the-willow
+  prerequisites: [atom]
+- id: chemical-equation
+  term:
+    en: balanced chemical equation
+    vi: phương trình hoá học cân bằng
+  forms:
+    en: [chemical equation, balanced equation]
+  home: F2/08-balance/02-balancing-the-equation
+  prerequisites: [atom, conservation-of-mass]
+- id: stoichiometry
+  term:
+    en: stoichiometry
+    vi: tỉ lượng
+  home: F2/08-balance/03-counting-with-moles
+  prerequisites: [chemical-equation, mole]
+- id: limiting-reactant
+  term:
+    en: limiting reactant
+    vi: chất phản ứng giới hạn
+  home: F2/08-balance/04-when-one-runs-out
+  prerequisites: [stoichiometry]
 - id: gibbs-free-energy
   term:
     en: Gibbs free energy
