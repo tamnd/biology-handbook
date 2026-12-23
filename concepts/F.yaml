@@ -582,8 +582,15 @@
 - id: skeletal-formula
   term:
     en: skeletal formula
-  home: F3/02-reading-the-drawings
+    vi: công thức khung
+  home: F3/02-reading-the-drawings/01-the-shorthand-of-chemists
   prerequisites: [tetravalent-carbon]
+- id: condensed-formula
+  term:
+    en: condensed formula
+    vi: công thức cấu tạo thu gọn
+  home: F3/02-reading-the-drawings/01-the-shorthand-of-chemists
+  prerequisites: [covalent-bond]
 - id: conformation
   term:
     en: conformation
