@@ -1381,6 +1381,35 @@ entries:
     home: G1
     source: university textbooks
     note: each gene makes one enzyme that runs one step, from Beadle and Tatum
+  - en: quantitative trait
+    vi: tính trạng số lượng
+    home: G1
+    source: GDPT 2018
+    note: a trait measured on a scale, with continuous variation; tính trạng định lượng is also in use
+  - en: polygenic inheritance
+    vi: di truyền đa gene
+    home: G1
+    source: university textbooks
+    note: di truyền nhiều gene is also in use
+  - en: additive allele
+    vi: allele cộng gộp
+    home: G1
+    source: university textbooks
+    note: an allele that adds a like amount to a quantitative trait; allele cộng tính is also in use
+  - en: environmental variation
+    vi: biến dị môi trường
+    home: G1
+    source: university textbooks
+    note: variation that comes from conditions, not from the genotype; thường biến is the older school term
+  - en: norm of reaction
+    vi: mức phản ứng
+    home: G1
+    source: GDPT 2018
+    note: the set of phenotypes one genotype gives across a range of conditions
+  - en: threshold trait
+    vi: tính trạng ngưỡng
+    home: G1
+    source: university textbooks
   - en: polygenic trait
     vi: tính trạng đa gene
     home: S18
