@@ -4,6 +4,12 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.7.2 (2026-12-23)
+
+### Added
+
+- Chapters 6 to 10 of Volume F2 Chemistry for Biology, in English and Vietnamese, with their figures. Chapter 6, "Water", shows why the bent, hydrogen-bonded molecule gives water its high specific heat capacity, its surface tension, and the solvation shell that lets it carry salts and sugars through a body. Chapter 7, "The mole", builds counting by weighing, the molar mass, concentration, and dilution, so a reader can weigh out the salt and the sugar for a litre of a drink. Chapter 8, "Balance", covers conservation of mass, the balanced chemical equation, stoichiometry, and the limiting reactant. Chapter 9, "Gases", builds the ideal gas law, partial pressure, and Henry's law, and reads the oxygen a litre of blood can carry from saturation data. Chapter 10, "Heat", covers enthalpy, the enthalpy change of a reaction, calorimetry measured with a burning peanut, and Hess's law, the rule that the heat of a reaction is the same by any route.
+
 ## v0.7.1 (2026-12-23)
 
 ### Added

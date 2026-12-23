@@ -1,0 +1,12 @@
+key: severinghaus1979
+type: article
+authors: [John W. Severinghaus]
+title: Simple, accurate equations for human blood O2 dissociation computations
+journal: Journal of Applied Physiology
+volume: 46
+number: 3
+year: 1979
+pages: '599-602'
+doi: 10.1152/jappl.1979.46.3.599
+open: false
+note: A simple equation that reproduces the oxygen dissociation curve of human haemoglobin. The data lab computes the saturation table from this equation.

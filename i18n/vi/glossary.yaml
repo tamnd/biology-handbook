@@ -524,6 +524,39 @@ entries:
     home: F2
     source: university textbooks
     note: kị nước means water-avoiding; ưa nước is the opposite, water-liking.
+  - en: specific heat capacity
+    vi: nhiệt dung riêng
+    home: F2
+    source: GDPT 2018
+  - en: surface tension
+    vi: sức căng bề mặt
+    home: F2
+    source: university textbooks
+  - en: solvation shell
+    vi: vỏ solvat hoá
+    home: F2
+    source: university textbooks
+    note: vỏ hydrat hoá when the solvent is water, the shell of water around an ion
+  - en: conservation of mass
+    vi: bảo toàn khối lượng
+    home: F2
+    source: GDPT 2018
+    note: The full name is định luật bảo toàn khối lượng, the law of conservation of mass.
+  - en: balanced chemical equation
+    vi: phương trình hoá học cân bằng
+    home: F2
+    source: GDPT 2018
+    note: phương trình hoá học is a chemical equation; cân bằng phương trình is to balance one.
+  - en: stoichiometry
+    vi: tỉ lượng
+    home: F2
+    source: university textbooks
+    note: The sense is the numerical relations of amounts in a reaction.
+  - en: limiting reactant
+    vi: chất phản ứng giới hạn
+    home: F2
+    source: university textbooks
+    note: Also chất phản ứng hết, the reactant that is used up.
   - en: polar molecule
     vi: phân tử phân cực
     home: F2
@@ -754,6 +787,19 @@ entries:
     vi: mol
     home: F2
     source: GDPT 2018
+  - en: molar mass
+    vi: khối lượng mol
+    home: F2
+    source: GDPT 2018
+  - en: concentration
+    vi: nồng độ
+    home: F2
+    source: GDPT 2018
+    note: molar concentration or molarity, nồng độ mol, is the amount in moles in each litre of solution
+  - en: dilution
+    vi: pha loãng
+    home: F2
+    source: GDPT 2018
   - en: Gibbs free energy
     vi: năng lượng tự do Gibbs
     home: F2
@@ -762,6 +808,27 @@ entries:
     vi: cân bằng hoá học
     home: F2
     source: university textbooks
+  - en: enthalpy
+    vi: enthalpy
+    home: F2
+    source: university textbooks
+    note: Older books write entanpi.
+  - en: enthalpy change of a reaction
+    vi: biến thiên enthalpy của phản ứng
+    home: F2
+    source: GDPT 2018
+  - en: calorimetry
+    vi: phép đo nhiệt lượng
+    home: F2
+    source: university textbooks
+  - en: Hess's law
+    vi: định luật Hess
+    home: F2
+    source: GDPT 2018
+  - en: specific heat capacity
+    vi: nhiệt dung riêng
+    home: F2
+    source: GDPT 2018
   - en: functional group
     vi: nhóm chức
     home: F3

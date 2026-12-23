@@ -82,12 +82,120 @@
     vi: hiệu ứng kị nước
   home: F2/05-weak-forces/06-the-push-of-water
   prerequisites: [hydrogen-bond]
+- id: specific-heat-capacity
+  term:
+    en: specific heat capacity
+    vi: nhiệt dung riêng
+  home: F2/06-water/02-water-holds-heat
+  prerequisites: [hydrogen-bond]
+- id: surface-tension
+  term:
+    en: surface tension
+    vi: sức căng bề mặt
+  home: F2/06-water/03-the-skin-of-water
+  prerequisites: [hydrogen-bond]
+- id: solvation-shell
+  term:
+    en: solvation shell
+    vi: vỏ solvat hoá
+  home: F2/06-water/05-the-shell-around-an-ion
+  prerequisites: [polar-molecule, ion]
 - id: mole
   term:
     en: mole
     vi: mol
-  home: F2/07-the-mole
+  home: F2/07-the-mole/01-counting-by-weighing
   prerequisites: [atom]
+- id: molar-mass
+  term:
+    en: molar mass
+    vi: khối lượng mol
+  home: F2/07-the-mole/02-molar-mass
+  prerequisites: [mole]
+- id: concentration
+  term:
+    en: concentration
+    vi: nồng độ
+  forms:
+    en: [molar concentration, molarity]
+    vi: [nồng độ mol]
+  home: F2/07-the-mole/03-concentration
+  prerequisites: [mole]
+  first_met: S16
+- id: dilution
+  term:
+    en: dilution
+    vi: pha loãng
+  home: F2/07-the-mole/04-dilution
+  prerequisites: [concentration]
+- id: conservation-of-mass
+  term:
+    en: conservation of mass
+    vi: bảo toàn khối lượng
+  home: F2/08-balance/01-the-riddle-of-the-willow
+  prerequisites: [atom]
+- id: chemical-equation
+  term:
+    en: balanced chemical equation
+    vi: phương trình hoá học cân bằng
+  forms:
+    en: [chemical equation, balanced equation]
+  home: F2/08-balance/02-balancing-the-equation
+  prerequisites: [atom, conservation-of-mass]
+- id: stoichiometry
+  term:
+    en: stoichiometry
+    vi: tỉ lượng
+  home: F2/08-balance/03-counting-with-moles
+  prerequisites: [chemical-equation, mole]
+- id: limiting-reactant
+  term:
+    en: limiting reactant
+    vi: chất phản ứng giới hạn
+  home: F2/08-balance/04-when-one-runs-out
+  prerequisites: [stoichiometry]
+- id: ideal-gas-law
+  term:
+    en: ideal gas law
+    vi: định luật khí lý tưởng
+  home: F2/09-gases/02-the-gas-laws
+  prerequisites: [mole]
+- id: partial-pressure
+  term:
+    en: partial pressure
+    vi: áp suất riêng phần
+  home: F2/09-gases/04-partial-pressure
+  prerequisites: [ideal-gas-law]
+- id: henrys-law
+  term:
+    en: Henry's law
+    vi: định luật Henry
+  home: F2/09-gases/05-gases-that-dissolve
+  prerequisites: [partial-pressure]
+- id: enthalpy
+  term:
+    en: enthalpy
+    vi: enthalpy
+  home: F2/10-heat/02-enthalpy
+  prerequisites: [bond-energy, mole]
+- id: enthalpy-change
+  term:
+    en: enthalpy change of a reaction
+    vi: biến thiên enthalpy của phản ứng
+  home: F2/10-heat/02-enthalpy
+  prerequisites: [enthalpy]
+- id: calorimetry
+  term:
+    en: calorimetry
+    vi: phép đo nhiệt lượng
+  home: F2/10-heat/03-measuring-heat
+  prerequisites: [enthalpy-change]
+- id: hess-law
+  term:
+    en: Hess's law
+    vi: định luật Hess
+  home: F2/10-heat/05-the-sum-of-steps
+  prerequisites: [enthalpy-change]
 - id: gibbs-free-energy
   term:
     en: Gibbs free energy

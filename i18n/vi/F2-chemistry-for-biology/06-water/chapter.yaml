@@ -1,0 +1,11 @@
+title: Nước
+source: content/F2-chemistry-for-biology/06-water/chapter.yaml
+source_hash: e2b75cdc
+translator: agent:f2-ch06
+reviewed_by: ""
+budget: 30
+concepts: [specific-heat-capacity, surface-tension, solvation-shell]
+figures: [f2-06-opening-plate, f2-06-chapter-map, f2-06-hbond-net, f2-06-heat-compare, f2-06-sweat-cooling, f2-06-surface-net, f2-06-strider, f2-06-ice-lattice, f2-06-density-curve, f2-06-solvation-strip, f2-06-ion-shell, f2-06-across-scales, f2-06-summary]
+sims: []
+data: []
+sources: [flowers2019, atkins2016]

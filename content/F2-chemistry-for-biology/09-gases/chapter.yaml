@@ -1,0 +1,7 @@
+title: Gases
+budget: 30
+concepts: [ideal-gas-law, partial-pressure, henrys-law]
+figures: [f2-09-opening-plate, f2-09-chapter-map, f2-09-gas-in-a-box, f2-09-gas-laws, f2-09-air-column, f2-09-partial-pressure, f2-09-henry, f2-09-saturation-curve, f2-09-across-scales, f2-09-summary]
+sims: []
+data: [o2-saturation]
+sources: [flowers2019, atkins2016, west1983, sander2015, severinghaus1979]
