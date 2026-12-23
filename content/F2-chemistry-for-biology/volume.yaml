@@ -1,0 +1,30 @@
+code: F2
+title: Chemistry for Biology
+slug: chemistry-for-biology
+description: >-
+  You are mostly water, a handful of elements and a great many weak attractions. This is a complete first course in general chemistry in which every idea starts from a living thing: the iron in blood, the salt in a tear, the fizz of a cut potato in peroxide, the acid in a stomach. Atoms, moles, gases, energy, rates, equilibrium, acids and redox appear when a question about life needs them, and no step is skipped. After this volume you can calculate the pH of blood from its carbon dioxide and hydrogencarbonate, predict what fast and slow breathing do to it, and make a safe kitchen buffer whose behaviour matches the calculation.
+level: undergraduate
+year: 1
+budget: 460
+prerequisites: [S16]
+math3: [S18]
+physics3: []
+lean_lib: F2
+status: draft
+chapters:
+  - 01-the-elements-of-life
+  - 02-electrons-and-the-table
+  - 03-bonds
+  - 04-shape
+  - 05-weak-forces
+  - 06-water
+  - 07-the-mole
+  - 08-balance
+  - 09-gases
+  - 10-heat
+  - 11-direction
+  - 12-rates
+  - 13-equilibrium
+  - 14-acids-and-bases
+  - 15-buffers
+  - 16-redox-and-metals
