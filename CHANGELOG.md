@@ -22,7 +22,15 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - Chapter 4 now links fermi-estimate and geometric-mean with a plain marker instead of a forward marker, since Chapter 3 defines both terms in an earlier chapter.
 - Chapter 6 now links molecules-per-cell with a plain marker instead of a forward marker, since Chapter 5 defines the term in an earlier chapter.
 
-## v0.8.9 (2026-12-24)
+## v0.8.10 (2026-12-24)
+
+### Added
+
+- Chapter 14 of Volume F3 Organic Chemistry for Biology, "Redox and radicals", in English and Vietnamese, with its figures. The chapter teaches oxidation and reduction in organic and biological chemistry, and the radical as a second way a bond breaks. It shows how to count the oxidation level of a carbon, oxidation as loss and reduction as gain of that level, the redox reactions of life, the hydride as the two-electron currency carried by NAD and flavin, then the radical with its unpaired electron, homolysis and the radical chain, why oxygen makes reactive species, and the antioxidant that stops a chain.
+
+### Changed
+
+- Nine F3 concepts now have their home in a section of Chapter 14: oxidation-level in section "Counting the oxidation level", hydride-transfer, nad and flavin in "The hydride currency", radical and homolysis in "The unpaired electron", radical-chain in "The radical chain", reactive-oxygen-species in "Oxygen and its reactive species", and antioxidant in "The antioxidant". The concepts radical and hydride-transfer moved from a promise record to their section home.
 
 ### Added
 
