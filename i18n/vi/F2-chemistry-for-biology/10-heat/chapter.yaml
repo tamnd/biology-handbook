@@ -1,0 +1,11 @@
+title: Nhiệt
+source: content/F2-chemistry-for-biology/10-heat/chapter.yaml
+source_hash: f97a6c49
+translator: agent:f2-ch10
+reviewed_by: ""
+budget: 30
+concepts: [enthalpy, enthalpy-change, calorimetry, hess-law]
+figures: [f2-10-opening-plate, f2-10-chapter-map, f2-10-heat-flow, f2-10-enthalpy-diagram, f2-10-bond-to-enthalpy, f2-10-calorimeter, f2-10-peanut-burn, f2-10-peanut-bar, f2-10-hess-cycle, f2-10-glucose-paths, f2-10-heat-across-scales, f2-10-summary]
+sims: []
+data: []
+sources: [lavoisier1789, atwater1900, flowers2019, atkins2016, milo2015]

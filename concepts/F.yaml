@@ -88,6 +88,30 @@
     vi: mol
   home: F2/07-the-mole
   prerequisites: [atom]
+- id: enthalpy
+  term:
+    en: enthalpy
+    vi: enthalpy
+  home: F2/10-heat/02-enthalpy
+  prerequisites: [bond-energy, mole]
+- id: enthalpy-change
+  term:
+    en: enthalpy change of a reaction
+    vi: biến thiên enthalpy của phản ứng
+  home: F2/10-heat/02-enthalpy
+  prerequisites: [enthalpy]
+- id: calorimetry
+  term:
+    en: calorimetry
+    vi: phép đo nhiệt lượng
+  home: F2/10-heat/03-measuring-heat
+  prerequisites: [enthalpy-change]
+- id: hess-law
+  term:
+    en: Hess's law
+    vi: định luật Hess
+  home: F2/10-heat/05-the-sum-of-steps
+  prerequisites: [enthalpy-change]
 - id: gibbs-free-energy
   term:
     en: Gibbs free energy
