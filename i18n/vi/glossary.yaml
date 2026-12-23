@@ -519,6 +519,11 @@ entries:
     vi: hình dạng phân tử
     home: F2
     source: university textbooks
+  - en: hydrophobic effect
+    vi: hiệu ứng kị nước
+    home: F2
+    source: university textbooks
+    note: kị nước means water-avoiding; ưa nước is the opposite, water-liking.
   - en: polar molecule
     vi: phân tử phân cực
     home: F2
