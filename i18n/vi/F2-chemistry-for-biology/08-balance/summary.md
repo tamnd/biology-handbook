@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F2-chemistry-for-biology/08-balance/summary.md
-source_hash: 7c3731a1
+source_hash: b2bec55e
 translator: agent:f2-ch08
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Gấp sách lại và trả lời ra giấy. Ba câu hỏi cuối quay về các
 5. Chất phản ứng giới hạn là gì, và bạn tìm nó thế nào?
 6. Phần lớn khối lượng khô của một cái cây đến từ đâu, và đến trong chất khí nào?
 7. Một khúc gỗ cháy thành một đống tro nhỏ. Khối lượng có bị huỷ đi không? Nói phần còn lại đã đi đâu.
-8. Một [[mole>]] đếm cái gì, và đó là khoảng bao nhiêu? (Chương 7.)
+8. Một [[mole]] đếm cái gì, và đó là khoảng bao nhiêu? (Chương 7.)
 9. Trong hạt nhân của một [[atom]] có gì, và một phản ứng tự do đổi gì và không tự do đổi gì về nó? (Chương 1.)
 10. Công thức của glucose là $\mathrm{C_6H_{12}O_6}$. Mỗi phân tử có bao nhiêu nguyên tử mỗi loại? (Tập S16.)
 :::

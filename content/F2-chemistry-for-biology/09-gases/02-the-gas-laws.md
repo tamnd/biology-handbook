@@ -13,7 +13,7 @@ In 1662 Robert Boyle trapped a pocket of air in the short, closed arm of a J-sha
 These three ties join into one law. It holds exactly for an imagined gas whose molecules take no space and do not pull on each other, and closely for real air away from extreme pressure or low temperature.
 
 ::: law law:f2-09-ideal-gas (The ideal gas law) {evidence=xp:f2-09-boyle lean="none: an empirical law of chemistry; the evidence is Boyle's measurement"}
-The **ideal gas law** ties the pressure $p$, the volume $V$, the amount $n$ in [[mole>|moles]] and the temperature $T$ of a gas in one equation:
+The **ideal gas law** ties the pressure $p$, the volume $V$, the amount $n$ in [[mole|moles]] and the temperature $T$ of a gas in one equation:
 $$ pV = nRT, $$ {#eq:f2-09-ideal-gas}
 where $R$ is the molar gas constant, the same for every gas. The temperature is in kelvin. The law fails at extreme pressure, where the molecules are no longer far apart, and near the temperature where the gas turns to liquid.
 :::

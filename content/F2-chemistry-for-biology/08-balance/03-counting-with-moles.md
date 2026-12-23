@@ -2,7 +2,7 @@
 title: Counting with moles
 ---
 
-A balanced equation tells you more than that the atoms match. The coefficients give the ratio in which the substances react, counted in whole units. In the burning of glucose, $\mathrm{C_6H_{12}O_6} + 6\,\mathrm{O_2} \rightarrow 6\,\mathrm{CO_2} + 6\,\mathrm{H_2O}$, one unit of glucose meets six units of oxygen and makes six units of carbon dioxide. The same ratio holds for any number of units, as long as you scale them together. One glucose to six oxygen is the same as a dozen glucose to six dozen oxygen, or one [[mole>]] of glucose to six moles of oxygen.
+A balanced equation tells you more than that the atoms match. The coefficients give the ratio in which the substances react, counted in whole units. In the burning of glucose, $\mathrm{C_6H_{12}O_6} + 6\,\mathrm{O_2} \rightarrow 6\,\mathrm{CO_2} + 6\,\mathrm{H_2O}$, one unit of glucose meets six units of oxygen and makes six units of carbon dioxide. The same ratio holds for any number of units, as long as you scale them together. One glucose to six oxygen is the same as a dozen glucose to six dozen oxygen, or one [[mole]] of glucose to six moles of oxygen.
 
 That last step is the useful one. You cannot count single molecules on a balance, but you can weigh a mole. The mole, from Chapter 7, is a fixed count of things, and the molar mass is the mass of one mole in grams. So the coefficients of a balanced equation are a recipe in moles, and the molar mass turns moles into the grams you can measure. Working out the amount of one substance from the amount of another, through the balanced equation, is called stoichiometry.
 

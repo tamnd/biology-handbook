@@ -1,12 +1,12 @@
 ---
 title: Đếm bằng mol
 source: content/F2-chemistry-for-biology/08-balance/03-counting-with-moles.md
-source_hash: 0c882440
+source_hash: 36bc6648
 translator: agent:f2-ch08
 reviewed_by: ""
 ---
 
-Một phương trình cân bằng cho bạn biết nhiều hơn là các nguyên tử khớp nhau. Các hệ số cho tỉ lệ mà các chất phản ứng, đếm theo đơn vị trọn vẹn. Trong sự cháy của glucose, $\mathrm{C_6H_{12}O_6} + 6\,\mathrm{O_2} \rightarrow 6\,\mathrm{CO_2} + 6\,\mathrm{H_2O}$, một đơn vị glucose gặp sáu đơn vị oxygen và tạo ra sáu đơn vị carbon dioxide. Cùng tỉ lệ đó giữ với bất kỳ số đơn vị nào, miễn là bạn phóng chúng cùng nhau. Một glucose với sáu oxygen cũng như một tá glucose với sáu tá oxygen, hay một [[mole>]] glucose với sáu mol oxygen.
+Một phương trình cân bằng cho bạn biết nhiều hơn là các nguyên tử khớp nhau. Các hệ số cho tỉ lệ mà các chất phản ứng, đếm theo đơn vị trọn vẹn. Trong sự cháy của glucose, $\mathrm{C_6H_{12}O_6} + 6\,\mathrm{O_2} \rightarrow 6\,\mathrm{CO_2} + 6\,\mathrm{H_2O}$, một đơn vị glucose gặp sáu đơn vị oxygen và tạo ra sáu đơn vị carbon dioxide. Cùng tỉ lệ đó giữ với bất kỳ số đơn vị nào, miễn là bạn phóng chúng cùng nhau. Một glucose với sáu oxygen cũng như một tá glucose với sáu tá oxygen, hay một [[mole]] glucose với sáu mol oxygen.
 
 Bước cuối đó là bước hữu dụng. Bạn không thể đếm từng phân tử trên một cái cân, nhưng bạn có thể cân một mol. Mol, từ Chương 7, là một số đếm cố định các thứ, và khối lượng mol là khối lượng của một mol tính bằng gam. Vậy các hệ số của một phương trình cân bằng là một công thức nấu ăn tính bằng mol, và khối lượng mol đổi mol thành gam mà bạn đo được. Việc tính lượng của một chất từ lượng của một chất khác, qua phương trình cân bằng, được gọi là tỉ lượng.
 

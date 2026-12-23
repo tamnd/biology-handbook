@@ -46,7 +46,7 @@ Close the book and answer on paper. The last three questions go back to earlier 
 5. What is the limiting reactant, and how do you find it?
 6. Where does most of the dry mass of a tree come from, and in what gas did it arrive?
 7. A log of wood burns to a small heap of ash. Has mass been destroyed? Say where the rest went.
-8. What does one [[mole>]] count, and about how many is that? (Chapter 7.)
+8. What does one [[mole]] count, and about how many is that? (Chapter 7.)
 9. What is in the nucleus of an [[atom]], and what is a reaction free to change and not free to change about it? (Chapter 1.)
 10. The formula of glucose is $\mathrm{C_6H_{12}O_6}$. How many atoms of each kind are in one molecule? (Volume S16.)
 :::

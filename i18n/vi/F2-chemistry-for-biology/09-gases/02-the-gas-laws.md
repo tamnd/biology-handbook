@@ -1,7 +1,7 @@
 ---
 title: Các định luật khí
 source: content/F2-chemistry-for-biology/09-gases/02-the-gas-laws.md
-source_hash: 29a4796c
+source_hash: 964462e2
 translator: agent:f2-ch09
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Năm 1662 Robert Boyle nhốt một túi không khí trong cánh ngắn, kín c�
 Ba mối ràng buộc này nhập thành một định luật. Nó đúng chính xác cho một chất khí tưởng tượng mà các phân tử không chiếm chỗ và không hút nhau, và gần đúng cho không khí thật khi tránh xa áp suất cực lớn hay nhiệt độ thấp.
 
 ::: law law:f2-09-ideal-gas (Định luật khí lý tưởng) {evidence=xp:f2-09-boyle lean="none: an empirical law of chemistry; the evidence is Boyle's measurement"}
-**Định luật khí lý tưởng** nối áp suất $p$, thể tích $V$, lượng chất $n$ tính bằng [[mole>|mol]] và nhiệt độ $T$ của một chất khí trong một phương trình:
+**Định luật khí lý tưởng** nối áp suất $p$, thể tích $V$, lượng chất $n$ tính bằng [[mole|mol]] và nhiệt độ $T$ của một chất khí trong một phương trình:
 $$ pV = nRT, $$ {#eq:f2-09-ideal-gas}
 trong đó $R$ là hằng số khí mol, như nhau cho mọi chất khí. Nhiệt độ tính bằng kelvin. Định luật này sai ở áp suất cực lớn, nơi các phân tử không còn cách xa nhau, và gần nhiệt độ mà chất khí hoá lỏng.
 :::

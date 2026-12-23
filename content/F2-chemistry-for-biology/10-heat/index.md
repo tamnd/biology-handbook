@@ -32,7 +32,7 @@ Answer these four questions first. If an answer does not come, read the place na
 
 ::: check chk:f2-10-ready
 1. Breaking a chemical bond: does it cost energy or give energy out? ([[bond-energy|Chapter 3]].)
-2. What is a [[mole>]], and about how many particles is it? (Chapter 7.)
+2. What is a [[mole]], and about how many particles is it? (Chapter 7.)
 3. A cup of water is heated from 20 to 50 degrees Celsius. By how many degrees did its temperature rise? (School mathematics.)
 4. You hold a cold spoon in a warm hand. Which way does heat flow, and what happens to the hand? (Everyday experience, and school physics.)
 :::

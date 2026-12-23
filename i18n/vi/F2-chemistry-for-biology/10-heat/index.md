@@ -1,7 +1,7 @@
 ---
 title: Nhiệt
 source: content/F2-chemistry-for-biology/10-heat/index.md
-source_hash: 043afa29
+source_hash: 7715f166
 translator: agent:f2-ch10
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu trả lời ch
 
 ::: check chk:f2-10-ready
 1. Phá vỡ một liên kết hoá học: nó tốn năng lượng hay toả năng lượng ra? ([[bond-energy|Chương 3]].)
-2. Một [[mole>]] là gì, và khoảng bao nhiêu hạt? (Chương 7.)
+2. Một [[mole]] là gì, và khoảng bao nhiêu hạt? (Chương 7.)
 3. Một cốc nước được đun từ 20 lên 50 độ Celsius. Nhiệt độ của nó đã tăng bao nhiêu độ? (Toán học ở trường.)
 4. Bạn cầm một cái thìa lạnh trong một bàn tay ấm. Nhiệt chảy về phía nào, và bàn tay ra sao? (Kinh nghiệm hằng ngày, và vật lí ở trường.)
 :::

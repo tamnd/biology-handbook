@@ -1,7 +1,7 @@
 ---
 title: Cân bằng
 source: content/F2-chemistry-for-biology/08-balance/index.md
-source_hash: 8f72439c
+source_hash: 138b5211
 translator: agent:f2-ch08
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Sau chương này bạn có thể:
 
 - phát biểu định luật bảo toàn khối lượng, và nói cái gì được bảo toàn trong một phản ứng và vì sao;
 - cân bằng một phương trình hoá học bằng cách điều chỉnh các con số đặt trước các công thức, và nói vì sao bạn không bao giờ đổi một công thức;
-- dùng các con số trong một phương trình cân bằng và [[mole>]] để tính khối lượng của một chất từ khối lượng của một chất khác;
+- dùng các con số trong một phương trình cân bằng và [[mole]] để tính khối lượng của một chất từ khối lượng của một chất khác;
 - tìm chất phản ứng giới hạn của một phản ứng, và tính nó cho phép tạo ra bao nhiêu sản phẩm;
 - giải thích khối lượng của một cái cây đến từ đâu, bằng phương trình cân bằng của quang hợp;
 - làm một thí nghiệm tại nhà an toàn với bột nở và giấm để tìm chất phản ứng nào cạn trước.
@@ -33,7 +33,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu không trả l
 
 ::: check chk:f2-08-ready
 1. Một [[atom]] là gì, và hạt nhân được làm từ gì? (Chương 1.)
-2. Một [[mole>]] đếm cái gì, và một mol là khoảng bao nhiêu thứ? (Chương 7.)
+2. Một [[mole]] đếm cái gì, và một mol là khoảng bao nhiêu thứ? (Chương 7.)
 3. Công thức của nước là $\mathrm{H_2O}$. Một phân tử có bao nhiêu nguyên tử hydrogen và bao nhiêu nguyên tử oxygen? (Tập S16.)
 4. Một lọ nước có ga đậy kín được cân, lắc, rồi cân lại khi vẫn đậy nắp. Số đo có đổi không? (Khoa học phổ thông.)
 :::

@@ -29,7 +29,7 @@ The two routes from carbon to carbon dioxide. The direct route gives \qty{-394}{
 
 ## Why this matters for life
 
-Hess's law is the reason behind Lavoisier's guinea pig. A cell does not burn its food in one hot step. It takes a molecule of sugar apart in a long chain of small, gentle reactions, each giving up a little energy that the cell can catch and store. A flame takes the same sugar apart in one violent step. The two routes could hardly look more different. Yet by Hess's law the total enthalpy change is the same. The start is one [[mole>]] of glucose and six of oxygen; the end is six moles of carbon dioxide and six of water. Both routes share that start and that end.
+Hess's law is the reason behind Lavoisier's guinea pig. A cell does not burn its food in one hot step. It takes a molecule of sugar apart in a long chain of small, gentle reactions, each giving up a little energy that the cell can catch and store. A flame takes the same sugar apart in one violent step. The two routes could hardly look more different. Yet by Hess's law the total enthalpy change is the same. The start is one [[mole]] of glucose and six of oxygen; the end is six moles of carbon dioxide and six of water. Both routes share that start and that end.
 
 That total is about \qty{-2803}{kJ/mol} of glucose, whether the glucose burns in air or is used in the body [@atkins2016]. @fig:f2-10-glucose-paths draws the two routes to the same end. This is why Atwater could measure the fuel value of a food by burning it, and trust that the body gets the same energy: the heat does not depend on the path. It is the quiet justification for every Calorie on every food label.
 

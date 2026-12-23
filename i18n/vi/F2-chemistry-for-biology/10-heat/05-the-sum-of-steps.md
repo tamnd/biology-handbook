@@ -1,7 +1,7 @@
 ---
 title: Tổng của các bước
 source: content/F2-chemistry-for-biology/10-heat/05-the-sum-of-steps.md
-source_hash: e830dc83
+source_hash: e8fcc843
 translator: agent:f2-ch10
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Hai đường từ carbon tới carbon dioxide. Đường trực tiếp cho \qty
 
 ## Vì sao điều này quan trọng với sự sống
 
-Định luật Hess là lí do đằng sau con chuột lang của Lavoisier. Một tế bào không đốt thức ăn của nó trong một bước nóng. Nó tháo một phân tử đường ra trong một chuỗi dài các phản ứng nhỏ, nhẹ nhàng, mỗi phản ứng toả ra một chút năng lượng mà tế bào có thể bắt lấy và tích trữ. Một ngọn lửa tháo cùng phân tử đường ấy ra trong một bước dữ dội. Hai đường đi khó mà trông khác nhau hơn. Vậy mà theo định luật Hess tổng biến thiên enthalpy là như nhau. Điểm xuất phát là một [[mole>]] glucose và sáu mol oxygen; điểm kết thúc là sáu mol carbon dioxide và sáu mol nước. Cả hai đường đều chung điểm xuất phát và điểm kết thúc ấy.
+Định luật Hess là lí do đằng sau con chuột lang của Lavoisier. Một tế bào không đốt thức ăn của nó trong một bước nóng. Nó tháo một phân tử đường ra trong một chuỗi dài các phản ứng nhỏ, nhẹ nhàng, mỗi phản ứng toả ra một chút năng lượng mà tế bào có thể bắt lấy và tích trữ. Một ngọn lửa tháo cùng phân tử đường ấy ra trong một bước dữ dội. Hai đường đi khó mà trông khác nhau hơn. Vậy mà theo định luật Hess tổng biến thiên enthalpy là như nhau. Điểm xuất phát là một [[mole]] glucose và sáu mol oxygen; điểm kết thúc là sáu mol carbon dioxide và sáu mol nước. Cả hai đường đều chung điểm xuất phát và điểm kết thúc ấy.
 
 Tổng đó vào khoảng \qty{-2803}{kJ/mol} glucose, dù glucose cháy trong không khí hay được dùng trong cơ thể [@atkins2016]. @fig:f2-10-glucose-paths vẽ hai đường tới cùng một đích. Đây là lí do Atwater có thể đo giá trị nhiên liệu của một thức ăn bằng cách đốt nó, và tin rằng cơ thể nhận cùng năng lượng: nhiệt không phụ thuộc vào đường đi. Đó là lời biện minh lặng lẽ cho mỗi Calorie trên mỗi nhãn thực phẩm.
 

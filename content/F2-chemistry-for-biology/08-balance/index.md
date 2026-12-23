@@ -18,7 +18,7 @@ After this chapter you can:
 
 - state the law of conservation of mass, and say what is conserved in a reaction and why;
 - balance a chemical equation by adjusting the numbers in front of the formulae, and say why you never change a formula;
-- use the numbers in a balanced equation and the [[mole>]] to work out the mass of one substance from the mass of another;
+- use the numbers in a balanced equation and the [[mole]] to work out the mass of one substance from the mass of another;
 - find the limiting reactant of a reaction, and work out how much product it allows;
 - explain where the mass of a tree comes from, with the balanced equation of photosynthesis;
 - run a safe home test with baking soda and vinegar to find which reactant runs out first.
@@ -29,7 +29,7 @@ Answer these four questions first. If an answer does not come, read the place na
 
 ::: check chk:f2-08-ready
 1. What is an [[atom]], and what is the nucleus made of? (Chapter 1.)
-2. What does a [[mole>]] count, and about how many things is one mole? (Chapter 7.)
+2. What does a [[mole]] count, and about how many things is one mole? (Chapter 7.)
 3. The formula of water is $\mathrm{H_2O}$. How many atoms of hydrogen and how many of oxygen are in one molecule? (Volume S16.)
 4. A sealed jar of fizzy water is weighed, shaken, and weighed again with the lid on. Does the reading change? (School science.)
 :::
