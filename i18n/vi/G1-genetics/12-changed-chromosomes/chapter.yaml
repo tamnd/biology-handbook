@@ -1,0 +1,11 @@
+title: Nhiễm sắc thể biến đổi
+source: content/G1-genetics/12-changed-chromosomes/chapter.yaml
+source_hash: b9dd55ee
+translator: agent:g1-c1-12
+reviewed_by: ""
+budget: 32
+concepts: [chromosome-mutation, deletion, pseudodominance, duplication, inversion, translocation, polyploidy, autopolyploid, allopolyploid]
+figures: [g1-12-opening-plate, g1-12-chapter-map, g1-12-deletion-pseudodominance, g1-12-pseudodominance-strip, g1-12-duplication-bar, g1-12-inversion-recombinants, g1-12-inversion-loop-strip, g1-12-translocation-segregation, g1-12-half-sterile-strip, g1-12-rearrangement-meiosis, g1-12-polyploidy, g1-12-across-scales, g1-12-summary]
+sims: []
+data: []
+sources: [painter1933, bridges1936, sturtevant1925, sturtevant1936, mcfadden1946, simmonds1955, blakeslee1937, wood2009, stebbins1950, griffiths2020]
