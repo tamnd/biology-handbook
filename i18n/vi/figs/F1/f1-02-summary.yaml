@@ -1,0 +1,10 @@
+# F1, Chapter 2, fig:f1-02-summary. Vietnamese labels. The numbers get a decimal comma on their own.
+'cells': 'tế bào'
+'range $2$ to $4 \times 10^{13}$': 'khoảng $2$ đến $4 \times 10^{13}$'
+'coefficient:': 'hệ số:'
+'one figure': 'một chữ số'
+'power of ten: the size': 'luỹ thừa của mười: độ lớn'
+'unit': 'đơn vị'
+'honest range': 'khoảng trung thực'
+'$37.2$ trillion': '$37.2$ nghìn tỉ'
+'false precision': 'độ chính xác giả'

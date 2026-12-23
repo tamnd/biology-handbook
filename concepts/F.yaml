@@ -9,7 +9,7 @@
 - id: ladder-of-sizes
   term:
     en: ladder of sizes
-  home: F1/01-the-ladder-of-sizes
+  home: F1/01-the-ladder-of-sizes/01-the-tour-of-sizes
   prerequisites: []
 - id: order-of-magnitude
   term:
@@ -17,8 +17,8 @@
     vi: bậc độ lớn
   forms:
     en: [orders of magnitude]
-  home: F1/02-honest-digits
-  prerequisites: []
+  home: F1/01-the-ladder-of-sizes/02-powers-of-ten
+  prerequisites: [ladder-of-sizes]
 - id: fermi-estimate
   term:
     en: Fermi estimate
@@ -28,13 +28,13 @@
   term:
     en: significant figures
     vi: chữ số có nghĩa
-  home: F1/02-honest-digits
+  home: F1/02-honest-digits/04-how-many-digits-are-real
   prerequisites: [order-of-magnitude]
 - id: honest-range
   term:
     en: honest range
     vi: khoảng trung thực
-  home: F1/02-honest-digits
+  home: F1/02-honest-digits/05-a-range-not-a-point
   prerequisites: [significant-figures]
 - id: geometric-mean
   term:
