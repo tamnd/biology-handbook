@@ -9,6 +9,17 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - Chapters 1 and 2 of Volume F1 Biology by the Numbers, in English and Vietnamese, with their figures. The volume stays a draft, so these chapters do not ship in a release yet; they ship with the Volume F1 milestone at v0.9.0. Chapter 1, "The ladder of sizes", climbs from a water molecule and a ribosome to a bacterium, a human hair, a cat and a blue whale, each step ten times the last, and teaches how to read a size off a picture with a scale bar. Chapter 2, "Honest digits", teaches units, powers of ten, significant figures, and a range in place of a false point, so a number tells the truth about how much it knows.
 - Four F1 concepts now have their home in a section of Volume F1: ladder-of-sizes and order-of-magnitude in Chapter 1, significant-figures and honest-range in Chapter 2.
 
+## v0.8.6 (2026-12-24)
+
+### Added
+
+- Chapter 10 of Volume F3 Organic Chemistry for Biology, "The carbonyl group", in English and Vietnamese, with its figures. The chapter teaches the carbon to oxygen double bond that sits at the heart of aldehydes and ketones. It shows why the carbon carries a positive edge, how a nucleophile adds across the double bond, the hemiacetal that forms when an alcohol adds once, and the acetal that forms when a second alcohol joins and water leaves. It builds toward the ring that a sugar closes on itself.
+
+### Changed
+
+- Four F3 concepts now have their home in a section of Volume F3 instead of a promise record. In Chapter 10 these are carbonyl-group, in section "The carbon to oxygen double bond", nucleophilic-addition in "Adding across the double bond", hemiacetal in "When one alcohol adds", and acetal in "When a second alcohol joins".
+- The preview section of Chapter 3 that introduced the carbonyl group was renamed from "the carbonyl group" to "carbonyls", so its section label no longer collides with the full section in Chapter 10. The one inbound reference in Chapter 3 now points to the Chapter 10 section.
+
 ## v0.8.5 (2026-12-24)
 
 ### Added

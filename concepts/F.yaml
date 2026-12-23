@@ -818,8 +818,26 @@
   term:
     en: carbonyl group
     vi: nhóm carbonyl
-  home: F3/10-the-carbonyl-group
+  home: F3/10-the-carbonyl-group/01-the-carbon-oxygen-double-bond
   prerequisites: [functional-group]
+- id: nucleophilic-addition
+  term:
+    en: nucleophilic addition
+    vi: phản ứng cộng ái nhân
+  home: F3/10-the-carbonyl-group/02-the-nucleophile-adds-to-the-carbon
+  prerequisites: [carbonyl-group, addition-reaction, nucleophile]
+- id: hemiacetal
+  term:
+    en: hemiacetal
+    vi: hemiacetal
+  home: F3/10-the-carbonyl-group/03-adding-water-and-an-alcohol
+  prerequisites: [nucleophilic-addition, hydroxyl-group]
+- id: acetal
+  term:
+    en: acetal
+    vi: acetal
+  home: F3/10-the-carbonyl-group/05-a-second-alcohol-and-the-glycosidic-bond
+  prerequisites: [hemiacetal]
 - id: acyl-transfer
   term:
     en: acyl transfer
