@@ -4,6 +4,16 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.8.1 (2026-12-23)
+
+### Added
+
+- The first four chapters of Volume F3 Organic Chemistry for Biology, in English and Vietnamese, with their figures. Volume F3 is a first course in organic chemistry in which every molecule is one a cell makes or uses. Chapter 1, "Carbon", counts the four bonds of carbon, the tetrahedron they point to, and the chains, rings and branches that follow, and shows how one formula can give more than one molecule. Chapter 2, "Reading the drawings", teaches the molecular, condensed and skeletal formula, how to read the hidden hydrogens off a line, and the wedge and dash that put a molecule into three dimensions. Chapter 3, "Functional groups", introduces the hydroxyl, carboxyl, amino, thiol and phosphate group, the small clusters of atoms that do the chemistry while the carbon frame holds them in place. Chapter 4, "Chains that turn", shows the conformation a single bond allows, the chair of glucose, and the fixed cis kink of a double bond that makes one fat an oil and another a solid.
+
+### Changed
+
+- Fifteen F3 concepts now have their home in a section of Volume F3 instead of a promise record. In Chapter 1 these are tetravalent-carbon, in section "Four bonds", catenation in "Chains, rings and branches", constitutional-isomer in "The same formula, many forms", and hybridisation in "Double and triple bonds". In Chapter 2, skeletal-formula and condensed-formula, both in "The shorthand of chemists". In Chapter 3, functional-group, hydroxyl-group, carboxyl-group, amino-group, thiol-group and phosphate-group, one to each section. In Chapter 4, conformation in "The turning chain", chair-conformation in "The chair of glucose", and cis-trans-isomerism in "The kink of a cis bond".
+
 ## v0.7.4 (2026-12-23)
 
 ### Added

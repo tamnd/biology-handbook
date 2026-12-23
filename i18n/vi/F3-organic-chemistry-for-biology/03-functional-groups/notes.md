@@ -1,14 +1,14 @@
 ---
 title: Ghi chú
 source: content/F3-organic-chemistry-for-biology/03-functional-groups/notes.md
-source_hash: 87a2a0f5
+source_hash: 79bd80b9
 translator: agent:f3-ch03
 reviewed_by: ""
 ---
 
 ## Bàn về nó
 
-- Chương nói bộ khung carbon thì "nhạt nhẽo" và các nhóm mới làm việc. Điều đó có công bằng không? Xăng và nhựa gần như toàn là bộ khung, mà chúng làm được khối thứ. Ở đây "nhạt nhẽo" thật ra nghĩa là gì?
+- Chương nói bộ khung carbon thì "nhạt nhẽo" và các nhóm mới làm việc. Điều đó có công bằng không? Xăng và nhựa gần như toàn là bộ khung, mà chúng làm được khối thứ. Ở đây "nhạt nhẽo" nghĩa là gì?
 - Một nhóm carboxyl và một nhóm amino mang điện tích ngược nhau ở pH của cơ thể. Nếu bạn đặt nhiều nhóm mỗi loại dọc một phân tử dài, điều gì có thể xảy ra? (Đây là một cái nhìn đầu tiên về cách một protein gấp lại.)
 - Ta không bao giờ trộn các sản phẩm tẩy rửa ở nhà vì một acid và thuốc tẩy cùng nhau có thể tạo một khí độc. Bạn nghĩ những nhóm chức nào đang đổi tay khi điều đó xảy ra?
 

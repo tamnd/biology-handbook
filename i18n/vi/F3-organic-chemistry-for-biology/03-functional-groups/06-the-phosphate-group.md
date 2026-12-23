@@ -1,12 +1,12 @@
 ---
 title: Nhóm phosphate
 source: content/F3-organic-chemistry-for-biology/03-functional-groups/06-the-phosphate-group.md
-source_hash: 50ff7659
+source_hash: 4befd55c
 translator: agent:f3-ch03
 reviewed_by: ""
 ---
 
-Nhóm cuối trong các nhóm dựng quanh một nguyên tử lõi đơn là nhóm phosphate, và nó là nhóm mà tế bào dựa vào nhiều nhất. Nó là một nguyên tử phosphorus nối với bốn oxygen, viết đầy đủ là $-\mathrm{OPO_3^{2-}}$. Nó là một acid mạnh đã nhường các proton của nó rồi, nên nó đến với một điện tích âm đôi. Nó dựng cái cán mà tế bào dùng để chở năng lượng, và nó tạo nên bộ khung giữ các gene của bạn. Với một nhóm năm nguyên tử, nó làm được một lượng việc đáng kinh ngạc.
+Nhóm cuối trong các nhóm dựng quanh một nguyên tử lõi đơn là nhóm phosphate, và nó là nhóm mà tế bào dựa vào nhiều nhất. Nó là một nguyên tử phosphorus nối với bốn oxygen, viết đầy đủ là $-\mathrm{OPO_3^{2-}}$. Nó là một acid mạnh đã nhường các proton của nó rồi, nên nó đến với một điện tích âm đôi. Nó dựng cái cán mà tế bào dùng để chở năng lượng, và nó tạo nên bộ khung giữ các gene của bạn. Với một nhóm năm nguyên tử, nó làm một phần lớn công việc của tế bào.
 
 ::: definition def:f3-03-phosphate (Nhóm phosphate)
 Một **nhóm phosphate** là một nguyên tử phosphorus nối với bốn oxygen, viết là $-\mathrm{OPO_3^{2-}}$. Các oxygen của nó giữ proton yếu đến mức ở pH của cơ thể nhóm đã nhường chúng đi và mang một hoặc hai điện tích âm. Nó là một [[acid]] mạnh, và nó nối hai phân tử bằng cách bắc cầu qua một trong các oxygen của nó.

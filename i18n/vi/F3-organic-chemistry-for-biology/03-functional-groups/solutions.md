@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-organic-chemistry-for-biology/03-functional-groups/solutions.md
-source_hash: c6c11ce2
+source_hash: 2e48289f
 translator: agent:f3-ch03
 reviewed_by: ""
 ---
@@ -183,7 +183,7 @@ Nhóm carboxyl là một acid: ở pH của cơ thể nó đã cho proton của 
 ::: solution exr:f3-03-read-serine
 1. Ở pH của cơ thể, nhóm carboxyl âm, nhóm amino dương, và nhóm hydroxyl không mang điện tích.
 2. Một dấu cộng và một dấu trừ triệt tiêu nhau, nên serine không có điện tích tổng; nó là một zwitterion.
-3. Nhóm hydroxyl là một nhóm trung hoà, bám nước, và nó là nhóm phụ thêm làm serine nổi bật giữa các amino acid đơn giản nhất. Các nhóm carboxyl và amino mang điện tích cũng kéo serine mạnh vào nước, nên serine tan rất tốt.
+3. Nhóm hydroxyl là một nhóm trung hoà, bám nước, và nó là nhóm phụ thêm làm serine nổi bật giữa các amino acid đơn giản nhất. Các nhóm carboxyl và amino mang điện tích cũng kéo serine mạnh vào nước, nên serine tan dễ dàng.
 :::
 
 ::: answer exr:f3-03-pka-ladder
@@ -201,7 +201,7 @@ Nhóm carboxyl là một acid: ở pH của cơ thể nó đã cho proton của 
 
 ::: solution exr:f3-03-disulfide
 1. Khi cầu hình thành, mỗi nhóm trong hai nhóm thiol nhường hydrogen của nó, và hai nguyên tử sulfur nối thẳng với nhau, sulfur với sulfur.
-2. Vì cầu có thể bị phá, tế bào có thể khoá một protein vào đúng hình dạng rồi mở khoá sau, và nó có thể sửa một cầu đã tạo nhầm chỗ. Một móc cài mà chỉ đóng mãi thì kém hữu ích hơn nhiều.
+2. Vì cầu có thể bị phá, tế bào có thể khoá một protein vào đúng hình dạng rồi mở nó ra sau, và nó có thể sửa một cầu đã tạo nhầm chỗ. Một móc cài mà chỉ đóng mãi thì kém hữu ích hơn nhiều.
 3. Tóc và móng đầy các cầu disulfide, và insulin được giữ ở đúng hình dạng bằng ba cầu trong số đó.
 :::
 
