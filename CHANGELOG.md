@@ -4,6 +4,31 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.8.5 (2026-12-24)
+
+### Added
+
+- Chapter 8 of Volume F3 Organic Chemistry for Biology, "Substitution", in English and Vietnamese, with its figures. The chapter teaches how one group takes the place of another on a single carbon. It shows the nucleophile that arrives and the group that leaves, what makes a good leaving group, the one-step path that inverts the carbon like an umbrella in the wind, the two-step path that runs through a flat carbocation, what tips a reaction to one path or the other, and the cell's own methyl donor S-adenosylmethionine that moves a methyl group onto DNA and many other targets.
+
+### Changed
+
+- Eight F3 concepts now have their home in a section of Volume F3 instead of a promise record. In Chapter 8 these are substitution-reaction and nucleophilic-substitution, both in section "One group for another", leaving-group in "The leaving group", one-step-substitution in "Substitution in one step", inversion-of-configuration in "Inversion of the carbon", two-step-substitution in "Substitution in two steps", and s-adenosylmethionine and methylation, both in "The methyl donor of the cell".
+- Chapter 9 now links substitution-reaction with a plain marker instead of a forward marker, since Chapter 8 defines the term in an earlier chapter.
+
+## v0.8.4 (2026-12-24)
+
+### Added
+
+- Chapter 9 of Volume F3 Organic Chemistry for Biology, "Elimination and addition", in English and Vietnamese, with its figures. The chapter teaches how a double bond is made and used. It shows elimination that takes two groups off next-door carbons to make a double bond, addition that puts two groups back across one, the way the two reactions reverse each other, the dehydration and hydration of water that leave and return, the rule that tells which end takes which group, and the double bond at work in the cell, where fat is broken down by a dehydration and a hydration in turn.
+
+### Changed
+
+- Four F3 concepts now have their home in a section of Volume F3 instead of a promise record. In Chapter 9 these are elimination-reaction, in section "Making a double bond", addition-reaction in "Adding across a double bond", and dehydration and hydration, both in "Water that leaves and returns".
+
+### Fixed
+
+- The three Vietnamese figures of Chapter 7, f3-07-arrow-anatomy, f3-07-intermediate-energy and f3-07-summary, no longer fault on a label point size below the floor. The labels were shortened and the arrow-anatomy panels moved inward, so the Vietnamese assets of Volume F3 ship again.
+
 ## v0.8.3 (2026-12-23)
 
 ### Added
