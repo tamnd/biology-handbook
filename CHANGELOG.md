@@ -8,6 +8,8 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 - Chapters 1 and 2 of Volume F1 Biology by the Numbers, in English and Vietnamese, with their figures. The volume stays a draft, so these chapters do not ship in a release yet; they ship with the Volume F1 milestone at v0.9.0. Chapter 1, "The ladder of sizes", climbs from a water molecule and a ribosome to a bacterium, a human hair, a cat and a blue whale, each step ten times the last, and teaches how to read a size off a picture with a scale bar. Chapter 2, "Honest digits", teaches units, powers of ten, significant figures, and a range in place of a false point, so a number tells the truth about how much it knows.
 - Four F1 concepts now have their home in a section of Volume F1: ladder-of-sizes and order-of-magnitude in Chapter 1, significant-figures and honest-range in Chapter 2.
+- Chapter 3 of Volume F1 Biology by the Numbers, in English and Vietnamese, with its figures. The volume stays a draft, so this chapter does not ship in a release yet; it ships with the Volume F1 milestone at v0.9.0. Chapter 3, "The envelope", teaches the back-of-the-envelope estimate: split a quantity nobody told you into factors you can guess, bracket each factor with a low and a high, take the geometric mean, multiply, and check the answer from a second direction.
+- Two F1 concepts now have their home in a section of Volume F1: fermi-estimate in Chapter 3 Section 1, and geometric-mean in Chapter 3 Section 4.
 
 ## v0.8.7 (2026-12-24)
 

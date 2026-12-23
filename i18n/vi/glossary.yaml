@@ -3889,3 +3889,14 @@ entries:
     vi: sàng lọc di truyền
     home: G1
     source: university textbooks
+  # Volume F1, biology by the numbers
+  - en: Fermi estimate
+    vi: ước lượng Fermi
+    home: F1
+    source: university textbooks
+    note: named after the physicist Enrico Fermi; also called a Fermi problem
+  - en: geometric mean
+    vi: trung bình nhân
+    home: F1
+    source: university textbooks
+    note: the geometric mean of a low and a high; trung bình hình học is also in use

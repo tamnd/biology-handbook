@@ -22,7 +22,10 @@
 - id: fermi-estimate
   term:
     en: Fermi estimate
-  home: F1/03-the-envelope
+    vi: ước lượng Fermi
+  forms:
+    en: [Fermi estimates, Fermi problem, Fermi problems]
+  home: F1/03-the-envelope/01-the-piano-tuners-of-chicago
   prerequisites: [order-of-magnitude]
 - id: significant-figures
   term:
@@ -39,7 +42,8 @@
 - id: geometric-mean
   term:
     en: geometric mean
-  home: F1/03-the-envelope
+    vi: trung bình nhân
+  home: F1/03-the-envelope/04-the-geometric-mean
   prerequisites: [honest-range]
 - id: molecules-per-cell
   term:

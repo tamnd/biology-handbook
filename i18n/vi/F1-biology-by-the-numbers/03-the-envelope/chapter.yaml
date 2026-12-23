@@ -1,0 +1,11 @@
+title: Mặt sau phong bì
+source: content/F1-biology-by-the-numbers/03-the-envelope/chapter.yaml
+source_hash: 1de82423
+translator: agent:f1-ch03
+reviewed_by: ""
+budget: 30
+concepts: [fermi-estimate, geometric-mean]
+figures: [f1-03-opening-plate, f1-03-chapter-map, f1-03-factor-tree, f1-03-low-and-high, f1-03-geometric-mean, f1-03-leaves-strip, f1-03-estimate-range, f1-03-two-directions, f1-03-across-scales, f1-03-summary]
+sims: []
+data: []
+sources: [weinstein2008, milo2015, phillips2012, schmidtnielsen1984, baron2018]
