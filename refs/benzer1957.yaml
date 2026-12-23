@@ -1,0 +1,14 @@
+key: benzer1957
+type: chapter
+authors: [Seymour Benzer]
+title: The elementary units of heredity
+booktitle: The Chemical Basis of Heredity (edited by William D. McElroy and Bentley Glass)
+publisher: Johns Hopkins Press
+address: Baltimore
+year: 1957
+pages: '70-93'
+open: false
+note: >-
+  Benzer separated the three meanings of the gene and gave each a name. The cistron is the unit of function defined by
+  the cis-trans (complementation) test; the recon is the smallest unit of recombination; the muton is the smallest unit
+  of mutation. G1 uses the cistron.
