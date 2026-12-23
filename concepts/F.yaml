@@ -28,13 +28,13 @@
   term:
     en: significant figures
     vi: chữ số có nghĩa
-  home: F1/02-honest-digits
+  home: F1/02-honest-digits/04-how-many-digits-are-real
   prerequisites: [order-of-magnitude]
 - id: honest-range
   term:
     en: honest range
     vi: khoảng trung thực
-  home: F1/02-honest-digits
+  home: F1/02-honest-digits/05-a-range-not-a-point
   prerequisites: [significant-figures]
 - id: geometric-mean
   term:
