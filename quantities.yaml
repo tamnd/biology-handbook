@@ -161,6 +161,26 @@
   dim: M L^2 T^-2 N^-1
   unit: kJ/mol
   home: F2/03-bonds
+- symbol: x
+  name: mole fraction of a gas in a mixture
+  dim: 1
+  unit: 1
+  home: F2/09-gases
+- symbol: h
+  name: height above the sea
+  dim: L
+  unit: m
+  home: F2/09-gases
+- symbol: H
+  name: scale height of the atmosphere
+  dim: L
+  unit: m
+  home: F2/09-gases
+- symbol: 'k_\mathrm{H}'
+  name: Henry's law solubility constant
+  dim: M^-1 L^-2 T^2 N
+  unit: mol/(L atm)
+  home: F2/09-gases
 
 # F5 Mathematical Models in Biology
 
