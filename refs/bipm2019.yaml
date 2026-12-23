@@ -1,0 +1,11 @@
+key: bipm2019
+type: report
+authors: [Bureau International des Poids et Mesures]
+title: The International System of Units (SI)
+edition: 9
+publisher: Bureau International des Poids et Mesures
+address: Sèvres
+year: 2019
+url: https://www.bipm.org/en/publications/si-brochure
+open: true
+note: The ninth edition of the SI Brochure. Since the 2019 revision, the mole is defined so that the Avogadro constant is exactly 6.02214076e23 per mole, a fixed number rather than a measured one.

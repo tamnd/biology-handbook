@@ -754,6 +754,19 @@ entries:
     vi: mol
     home: F2
     source: GDPT 2018
+  - en: molar mass
+    vi: khối lượng mol
+    home: F2
+    source: GDPT 2018
+  - en: concentration
+    vi: nồng độ
+    home: F2
+    source: GDPT 2018
+    note: molar concentration or molarity, nồng độ mol, is the amount in moles in each litre of solution
+  - en: dilution
+    vi: pha loãng
+    home: F2
+    source: GDPT 2018
   - en: Gibbs free energy
     vi: năng lượng tự do Gibbs
     home: F2
