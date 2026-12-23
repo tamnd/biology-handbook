@@ -82,6 +82,24 @@
     vi: hiệu ứng kị nước
   home: F2/05-weak-forces/06-the-push-of-water
   prerequisites: [hydrogen-bond]
+- id: specific-heat-capacity
+  term:
+    en: specific heat capacity
+    vi: nhiệt dung riêng
+  home: F2/06-water/02-water-holds-heat
+  prerequisites: [hydrogen-bond]
+- id: surface-tension
+  term:
+    en: surface tension
+    vi: sức căng bề mặt
+  home: F2/06-water/03-the-skin-of-water
+  prerequisites: [hydrogen-bond]
+- id: solvation-shell
+  term:
+    en: solvation shell
+    vi: vỏ solvat hoá
+  home: F2/06-water/05-the-shell-around-an-ion
+  prerequisites: [polar-molecule, ion]
 - id: mole
   term:
     en: mole

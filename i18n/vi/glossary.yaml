@@ -524,6 +524,19 @@ entries:
     home: F2
     source: university textbooks
     note: kị nước means water-avoiding; ưa nước is the opposite, water-liking.
+  - en: specific heat capacity
+    vi: nhiệt dung riêng
+    home: F2
+    source: GDPT 2018
+  - en: surface tension
+    vi: sức căng bề mặt
+    home: F2
+    source: university textbooks
+  - en: solvation shell
+    vi: vỏ solvat hoá
+    home: F2
+    source: university textbooks
+    note: vỏ hydrat hoá when the solvent is water, the shell of water around an ion
   - en: polar molecule
     vi: phân tử phân cực
     home: F2
