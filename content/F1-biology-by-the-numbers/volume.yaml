@@ -1,0 +1,30 @@
+code: F1
+title: Biology by the Numbers
+slug: biology-by-the-numbers
+description: >-
+  How many bacteria live on you? How long does a protein need to cross a cell? Could one bacterium fill the Earth in two days? You can answer such questions with an envelope, a pencil and a few numbers that you know by heart. This volume teaches that skill: name the factors, guess each one with honest limits, multiply, and say how wrong the answer can be. Then it teaches the second half, which most books leave out: where a number comes from, in which organism and under which condition someone measured it, and why two good papers can differ by ten times.
+level: undergraduate
+year: 1
+budget: 300
+prerequisites: [C1]
+math3: []
+physics3: [physics3:F1]
+lean_lib: F1
+status: draft
+chapters:
+  - 01-the-ladder-of-sizes
+  - 02-honest-digits
+  - 03-the-envelope
+  - 04-rules-of-thumb
+  - 05-counting-molecules
+  - 06-crowds
+  - 07-surface-and-volume
+  - 08-the-slow-walk
+  - 09-the-speed-of-making
+  - 10-power
+  - 11-cells-and-passengers
+  - 12-growth
+  - 13-genomes
+  - 14-the-weight-of-life
+  - 15-size-and-pace
+  - 16-where-a-number-comes-from
