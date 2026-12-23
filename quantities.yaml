@@ -131,6 +131,26 @@
   dim: M L^2 T^-3 I^-1
   unit: V
   home: F2
+- symbol: 'E_\mathrm{b}'
+  name: bond energy
+  dim: M L^2 T^-2 N^-1
+  unit: kJ/mol
+  home: F2/03-bonds
+- symbol: 'E_\mathrm{break}'
+  name: energy to break the bonds of the reactants
+  dim: M L^2 T^-2 N^-1
+  unit: kJ/mol
+  home: F2/03-bonds
+- symbol: 'E_\mathrm{make}'
+  name: energy released making the bonds of the products
+  dim: M L^2 T^-2 N^-1
+  unit: kJ/mol
+  home: F2/03-bonds
+- symbol: 'E_\mathrm{net}'
+  name: net energy change of a reaction
+  dim: M L^2 T^-2 N^-1
+  unit: kJ/mol
+  home: F2/03-bonds
 
 # F5 Mathematical Models in Biology
 

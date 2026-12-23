@@ -32,12 +32,24 @@
     vi: nguyên tử
   home: F2/01-the-elements-of-life
   prerequisites: []
+- id: ionic-bond
+  term:
+    en: ionic bond
+    vi: liên kết ion
+  home: F2/03-bonds/02-giving-and-taking
+  prerequisites: [atom]
 - id: covalent-bond
   term:
     en: covalent bond
     vi: liên kết cộng hoá trị
-  home: F2/03-bonds
+  home: F2/03-bonds/03-sharing
   prerequisites: [atom]
+- id: bond-energy
+  term:
+    en: bond energy
+    vi: năng lượng liên kết
+  home: F2/03-bonds/05-the-cost-of-breaking
+  prerequisites: [covalent-bond, ionic-bond]
 - id: polar-molecule
   term:
     en: polar molecule
