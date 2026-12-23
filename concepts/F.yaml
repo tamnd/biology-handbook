@@ -56,7 +56,7 @@
   term:
     en: molecules per cell
     vi: số phân tử mỗi tế bào
-  home: F1/05-counting-molecules
+  home: F1/05-counting-molecules/04-from-molar-to-copies
   prerequisites: [concentration, cell-size]
 - id: doubling-time
   term:
