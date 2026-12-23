@@ -267,3 +267,72 @@
     vi: độ biểu hiện
   home: G1/05-what-alleles-do/06-when-a-genotype-does-not-show
   prerequisites: [genotype, phenotype]
+
+# G1 Genetics, Chapter 8 "Linkage". The meiotic event of crossing over is homed in Volume C1
+# (concepts/C.yaml, crossing-over) and treated cytologically in D10 (crossover), so this chapter
+# references it as a backward link and homes the genetic-mapping sense here, as recombination-frequency.
+- id: linkage
+  term:
+    en: linkage
+    vi: liên kết gene
+  home: G1/08-linkage/01-genes-that-travel-together
+  prerequisites: [gene, chromosome, independent-assortment]
+- id: linked-genes
+  term:
+    en: linked genes
+    vi: gene liên kết
+  forms:
+    en: [linked gene]
+  home: G1/08-linkage/01-genes-that-travel-together
+  prerequisites: [linkage]
+- id: coupling
+  term:
+    en: coupling
+    vi: pha đồng
+  home: G1/08-linkage/01-genes-that-travel-together
+  prerequisites: [linkage, allele]
+- id: repulsion
+  term:
+    en: repulsion
+    vi: pha đối
+  home: G1/08-linkage/01-genes-that-travel-together
+  prerequisites: [linkage, allele]
+- id: parental-type
+  term:
+    en: parental type
+    vi: kiểu bố mẹ
+  forms:
+    en: [parental types, parental class, parental classes]
+  home: G1/08-linkage/02-crossing-over-breaks-linkage
+  prerequisites: [linkage, allele]
+- id: recombinant
+  term:
+    en: recombinant
+    vi: thể tái tổ hợp
+  forms:
+    en: [recombinants]
+  home: G1/08-linkage/02-crossing-over-breaks-linkage
+  prerequisites: [crossing-over, parental-type]
+- id: recombination-frequency
+  term:
+    en: recombination frequency
+    vi: tần số tái tổ hợp
+  home: G1/08-linkage/03-measuring-recombination
+  prerequisites: [recombinant, test-cross]
+- id: map-unit
+  term:
+    en: map unit
+    vi: đơn vị bản đồ
+  forms:
+    en: [map units]
+  home: G1/08-linkage/04-distance-on-a-chromosome
+  prerequisites: [recombination-frequency]
+- id: genetic-map
+  term:
+    en: genetic map
+    vi: bản đồ di truyền
+  forms:
+    en: [genetic maps, linkage map, linkage maps]
+  home: G1/08-linkage/04-distance-on-a-chromosome
+  prerequisites: [map-unit, linked-genes]
+  first_met: S18
