@@ -775,6 +775,40 @@ entries:
     home: F2
     source: GDPT 2018
     note: Older books write bazơ.
+  - en: conjugate acid-base pair
+    vi: cặp acid-base liên hợp
+    home: F2
+    source: university textbooks
+  - en: self-ionisation of water
+    vi: sự tự ion hoá của nước
+    home: F2
+    source: university textbooks
+  - en: ion product of water
+    vi: tích số ion của nước
+    home: F2
+    source: university textbooks
+    note: Kw, the equilibrium constant of the self-ionisation of water.
+  - en: pH
+    vi: pH
+    home: F2
+    source: GDPT 2018
+  - en: strong acid
+    vi: acid mạnh
+    home: F2
+    source: GDPT 2018
+  - en: weak acid
+    vi: acid yếu
+    home: F2
+    source: GDPT 2018
+  - en: acid dissociation constant
+    vi: hằng số phân li acid
+    home: F2
+    source: university textbooks
+    note: Ka. Older books write hằng số điện li of the acid.
+  - en: pKa
+    vi: pKa
+    home: F2
+    source: university textbooks
   - en: buffer solution
     vi: dung dịch đệm
     home: F2
