@@ -572,18 +572,45 @@
 - id: curved-arrow
   term:
     en: curved arrow
-  home: F3/07-the-curved-arrow
-  prerequisites: [functional-group]
+    vi: mũi tên cong
+  home: F3/07-the-curved-arrow/01-the-arrow-that-follows-the-electrons
+  prerequisites: [functional-group, covalent-bond]
+- id: fish-hook-arrow
+  term:
+    en: fish-hook arrow
+    vi: mũi tên móc câu
+  home: F3/07-the-curved-arrow/01-the-arrow-that-follows-the-electrons
+  prerequisites: [curved-arrow]
 - id: nucleophile
   term:
     en: nucleophile
-  home: F3/07-the-curved-arrow
+    vi: tác nhân ái nhân
+  home: F3/07-the-curved-arrow/02-the-nucleophile-and-the-electrophile
   prerequisites: [curved-arrow]
 - id: electrophile
   term:
     en: electrophile
-  home: F3/07-the-curved-arrow
+    vi: tác nhân ái điện tử
+  home: F3/07-the-curved-arrow/02-the-nucleophile-and-the-electrophile
   prerequisites: [curved-arrow]
+- id: reactive-intermediate
+  term:
+    en: reactive intermediate
+    vi: chất trung gian phản ứng
+  home: F3/07-the-curved-arrow/06-reading-a-mechanism
+  prerequisites: [curved-arrow, activation-energy]
+- id: carbocation
+  term:
+    en: carbocation
+    vi: carbocation
+  home: F3/07-the-curved-arrow/06-reading-a-mechanism
+  prerequisites: [reactive-intermediate, electrophile]
+- id: carbanion
+  term:
+    en: carbanion
+    vi: carbanion
+  home: F3/07-the-curved-arrow/06-reading-a-mechanism
+  prerequisites: [reactive-intermediate, nucleophile]
 - id: tetravalent-carbon
   term:
     en: tetravalent carbon
