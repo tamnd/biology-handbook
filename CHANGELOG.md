@@ -12,6 +12,8 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - Two F1 concepts now have their home in a section of Volume F1: fermi-estimate in Chapter 3 Section 1, and geometric-mean in Chapter 3 Section 4.
 - Chapter 4 of Volume F1 Biology by the Numbers, in English and Vietnamese, with its figures. The volume stays a draft, so this chapter does not ship in a release yet; it ships with the Volume F1 milestone at v0.9.0. Chapter 4, "Rules of thumb", gathers a small set of benchmark numbers worth learning by heart, each tied to its organism and its condition, so an estimate starts from a number the reader already holds.
 - One F1 concept now has its home in a section of Volume F1: benchmark-number in Chapter 4 Section 1. The term is English only for now; the Vietnamese edition renders it as "con số mốc".
+- Chapter 5 of Volume F1 Biology by the Numbers, in English and Vietnamese, with its figures. The volume stays a draft, so this chapter does not ship in a release yet; it ships with the Volume F1 milestone at v0.9.0. Chapter 5, "Counting molecules", turns a concentration into a count of molecules in a cell and back. It shows that at one nanomolar a bacterium the size of E. coli holds about one copy of the molecule, so chance, not a smooth concentration, rules whether a reaction happens at all.
+- One F1 concept now has its home in a section of Volume F1: molecules-per-cell in Chapter 5 Section 4.
 
 ### Changed
 
