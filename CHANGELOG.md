@@ -9,6 +9,21 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - Chapters 1 and 2 of Volume F1 Biology by the Numbers, in English and Vietnamese, with their figures. The volume stays a draft, so these chapters do not ship in a release yet; they ship with the Volume F1 milestone at v0.9.0. Chapter 1, "The ladder of sizes", climbs from a water molecule and a ribosome to a bacterium, a human hair, a cat and a blue whale, each step ten times the last, and teaches how to read a size off a picture with a scale bar. Chapter 2, "Honest digits", teaches units, powers of ten, significant figures, and a range in place of a false point, so a number tells the truth about how much it knows.
 - Four F1 concepts now have their home in a section of Volume F1: ladder-of-sizes and order-of-magnitude in Chapter 1, significant-figures and honest-range in Chapter 2.
 
+## v0.8.7 (2026-12-24)
+
+### Added
+
+- Chapter 11 of Volume F3 Organic Chemistry for Biology, "Acyl transfer", in English and Vietnamese, with its figures. The chapter teaches how a cell makes and cuts an ester or an amide at an acyl group. It shows the family of carboxylic acid derivatives in order of reactivity, the add then eliminate path through a tetrahedral intermediate, the hydrolysis that cuts the bond with water, the peptide bond, the thioester acetyl-CoA, and two drugs that pass an acyl group to a protein: aspirin, which hands its acetyl group to a serine, and penicillin, which blocks a bacterial enzyme.
+
+### Changed
+
+- Several F3 concepts now have their home in a section of Chapter 11 instead of a promise record: acyl-group and carboxylic-acid-derivative in section "The acyl group and its family", acyl-transfer, ester, amide, thioester, acid-anhydride, tetrahedral-intermediate, nucleophilic-acyl-substitution, hydrolysis and acetyl-coa in their sections.
+- Chapter 11 now links carbonyl-group with a plain marker instead of a forward marker, since Chapter 10 defines the term in an earlier chapter.
+
+### Fixed
+
+- The page budget of Chapters 1 and 2 of Volume F1 was raised from 20 to 30 to match the real length of the chapters and the budget of the sibling volumes. The first build of Volume F1 counted 28 pages for Chapter 2, which was over the old budget.
+
 ## v0.8.6 (2026-12-24)
 
 ### Added
