@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.83pt" height="189.69pt" viewBox="0 0 347.83 189.69">
-<!-- figure f2-16-summary from figs/F2/f2-16-summary.py, function summary; no label -->
-<metadata id="m3-figure">{"name": "f2-16-summary", "source": "figs/F2/f2-16-summary.py", "function": "summary", "labels": [], "sha256": "77b424c981a28ab59b19924bc94ce5bcd961685b386e95fe6201e423fef139ef", "alt": "Three columns that sum up the chapter. The first column shows an atom losing an electron, labelled oxidation, lose electrons, and the reducing agent does this. The second column shows an atom gaining an electron, labelled reduction, gain electrons, and the oxidising agent does this. The third column shows a small haem ring with iron at its centre, labelled iron in life cycles between iron two and iron three. A line below reads a redox reaction moves electrons, the series says which way they go, and life runs on the flow."}</metadata>
+<!-- figure f2-16-summary from figs/F2/f2-16-summary.py, function summary; fig:f2-16-summary -->
+<metadata id="m3-figure">{"name": "f2-16-summary", "source": "figs/F2/f2-16-summary.py", "function": "summary", "labels": ["fig:f2-16-summary"], "sha256": "77b424c981a28ab59b19924bc94ce5bcd961685b386e95fe6201e423fef139ef", "alt": "Three columns that sum up the chapter. The first column shows an atom losing an electron, labelled oxidation, lose electrons, and the reducing agent does this. The second column shows an atom gaining an electron, labelled reduction, gain electrons, and the oxidising agent does this. The third column shows a small haem ring with iron at its centre, labelled iron in life cycles between iron two and iron three. A line below reads a redox reaction moves electrons, the series says which way they go, and life runs on the flow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

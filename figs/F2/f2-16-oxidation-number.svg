@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.21pt" height="234.04pt" viewBox="0 0 294.21 234.04">
-<!-- figure f2-16-oxidation-number from figs/F2/f2-16-oxidation-number.py, function oxidation_number; no label -->
-<metadata id="m3-figure">{"name": "f2-16-oxidation-number", "source": "figs/F2/f2-16-oxidation-number.py", "function": "oxidation_number", "labels": [], "sha256": "31aec7cacb36a27dd6e3223913877b15ccf1ed691feb9cdedfc1667ab1cc3865", "alt": "A vertical scale of the oxidation number of carbon, marked from minus four at the bottom to plus four at the top. Five carbon compounds sit at their oxidation numbers, from the bottom up: methane at minus four, methanol at minus two, methanal at zero, methanoic acid at plus two and carbon dioxide at plus four. An arrow pointing up the scale is labelled oxidation, the number rises, electrons lost. An arrow pointing down is labelled reduction, the number falls, electrons gained."}</metadata>
+<!-- figure f2-16-oxidation-number from figs/F2/f2-16-oxidation-number.py, function oxidation_number; fig:f2-16-oxidation-number -->
+<metadata id="m3-figure">{"name": "f2-16-oxidation-number", "source": "figs/F2/f2-16-oxidation-number.py", "function": "oxidation_number", "labels": ["fig:f2-16-oxidation-number"], "sha256": "31aec7cacb36a27dd6e3223913877b15ccf1ed691feb9cdedfc1667ab1cc3865", "alt": "A vertical scale of the oxidation number of carbon, marked from minus four at the bottom to plus four at the top. Five carbon compounds sit at their oxidation numbers, from the bottom up: methane at minus four, methanol at minus two, methanal at zero, methanoic acid at plus two and carbon dioxide at plus four. An arrow pointing up the scale is labelled oxidation, the number rises, electrons lost. An arrow pointing down is labelled reduction, the number falls, electrons gained."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

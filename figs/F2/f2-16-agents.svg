@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.33pt" height="182.57pt" viewBox="0 0 377.33 182.57">
-<!-- figure f2-16-agents from figs/F2/f2-16-agents.py, function agents; no label -->
-<metadata id="m3-figure">{"name": "f2-16-agents", "source": "figs/F2/f2-16-agents.py", "function": "agents", "labels": [], "sha256": "a1726fb06614fa7f59986c291cf3d218424f51926130804c82d6a3a2f416c09c", "alt": "Two boxes joined by an arrow of electrons running left to right. The left box holds zinc metal, labelled the reducing agent: it gives electrons, so it is itself oxidised to a zinc ion. The right box holds a copper ion, labelled the oxidising agent: it takes electrons, so it is itself reduced to copper metal. The electron arrow carries two electrons from the zinc to the copper ion. A line below reads an agent is named for what it does to its partner, not for what happens to itself."}</metadata>
+<!-- figure f2-16-agents from figs/F2/f2-16-agents.py, function agents; fig:f2-16-agents -->
+<metadata id="m3-figure">{"name": "f2-16-agents", "source": "figs/F2/f2-16-agents.py", "function": "agents", "labels": ["fig:f2-16-agents"], "sha256": "a1726fb06614fa7f59986c291cf3d218424f51926130804c82d6a3a2f416c09c", "alt": "Two boxes joined by an arrow of electrons running left to right. The left box holds zinc metal, labelled the reducing agent: it gives electrons, so it is itself oxidised to a zinc ion. The right box holds a copper ion, labelled the oxidising agent: it takes electrons, so it is itself reduced to copper metal. The electron arrow carries two electrons from the zinc to the copper ion. A line below reads an agent is named for what it does to its partner, not for what happens to itself."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

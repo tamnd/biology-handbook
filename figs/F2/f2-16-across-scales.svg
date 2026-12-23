@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.52pt" height="224.1pt" viewBox="0 0 353.52 224.1">
-<!-- figure f2-16-across-scales from figs/F2/f2-16-across-scales.py, function across_scales; no label -->
-<metadata id="m3-figure">{"name": "f2-16-across-scales", "source": "figs/F2/f2-16-across-scales.py", "function": "across_scales", "labels": [], "sha256": "4a280f74499a98679f47597f696700c605654f23083fb1955fef078acc2e5e27", "alt": "A tall loop between two levels. At the bottom, a box of low-energy matter, carbon dioxide and water. At the top, a box of high-energy matter, sugar and oxygen. On the left an upward arrow is labelled photosynthesis, and a sun above it feeds the arrow; the label reads sunlight lifts electrons uphill. On the right a downward arrow is labelled respiration; the label reads the electrons fall back to oxygen and the energy powers life. The two arrows and two boxes make one closed loop."}</metadata>
+<!-- figure f2-16-across-scales from figs/F2/f2-16-across-scales.py, function across_scales; fig:f2-16-across-scales -->
+<metadata id="m3-figure">{"name": "f2-16-across-scales", "source": "figs/F2/f2-16-across-scales.py", "function": "across_scales", "labels": ["fig:f2-16-across-scales"], "sha256": "4a280f74499a98679f47597f696700c605654f23083fb1955fef078acc2e5e27", "alt": "A tall loop between two levels. At the bottom, a box of low-energy matter, carbon dioxide and water. At the top, a box of high-energy matter, sugar and oxygen. On the left an upward arrow is labelled photosynthesis, and a sun above it feeds the arrow; the label reads sunlight lifts electrons uphill. On the right a downward arrow is labelled respiration; the label reads the electrons fall back to oxygen and the energy powers life. The two arrows and two boxes make one closed loop."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
