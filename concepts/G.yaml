@@ -405,6 +405,74 @@
     en: [parental types, parental class, parental classes]
   home: G1/08-linkage/02-crossing-over-breaks-linkage
   prerequisites: [linkage, allele]
+
+# G1 Genetics, Chapter 10 "Tetrads".
+- id: tetrad
+  term:
+    en: tetrad
+    vi: bộ bốn
+  forms:
+    en: [tetrads]
+  home: G1/10-tetrads/01-the-four-products
+  prerequisites: [meiosis]
+- id: ascus
+  term:
+    en: ascus
+    vi: nang
+  forms:
+    en: [asci]
+  home: G1/10-tetrads/01-the-four-products
+  prerequisites: [tetrad]
+- id: ordered-tetrad
+  term:
+    en: ordered tetrad
+    vi: bộ bốn có trật tự
+  forms:
+    en: [ordered tetrads]
+  home: G1/10-tetrads/02-reading-an-ordered-ascus
+  prerequisites: [ascus, meiosis]
+- id: first-division-segregation
+  term:
+    en: first-division segregation
+    vi: phân li ở lần phân bào thứ nhất
+  home: G1/10-tetrads/02-reading-an-ordered-ascus
+  prerequisites: [ordered-tetrad, segregation, centromere]
+- id: second-division-segregation
+  term:
+    en: second-division segregation
+    vi: phân li ở lần phân bào thứ hai
+  home: G1/10-tetrads/02-reading-an-ordered-ascus
+  prerequisites: [first-division-segregation, crossing-over]
+- id: centromere-distance
+  term:
+    en: centromere distance
+    vi: khoảng cách đến tâm động
+  home: G1/10-tetrads/03-the-centromere-distance
+  prerequisites: [second-division-segregation, centromere, map-unit]
+- id: parental-ditype
+  term:
+    en: parental ditype
+    vi: lưỡng kiểu bố mẹ
+  home: G1/10-tetrads/04-unordered-tetrads-in-yeast
+  prerequisites: [tetrad, recombinant]
+- id: non-parental-ditype
+  term:
+    en: non-parental ditype
+    vi: lưỡng kiểu không bố mẹ
+  home: G1/10-tetrads/04-unordered-tetrads-in-yeast
+  prerequisites: [parental-ditype, recombinant]
+- id: tetratype
+  term:
+    en: tetratype
+    vi: tứ kiểu
+  home: G1/10-tetrads/04-unordered-tetrads-in-yeast
+  prerequisites: [parental-ditype, non-parental-ditype]
+- id: gene-conversion
+  term:
+    en: gene conversion
+    vi: chuyển gene
+  home: G1/10-tetrads/05-gene-conversion
+  prerequisites: [allele, segregation, meiosis]
 - id: recombinant
   term:
     en: recombinant
