@@ -8,6 +8,40 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 - Chapters 1 and 2 of Volume F1 Biology by the Numbers, in English and Vietnamese, with their figures. The volume stays a draft, so these chapters do not ship in a release yet; they ship with the Volume F1 milestone at v0.9.0. Chapter 1, "The ladder of sizes", climbs from a water molecule and a ribosome to a bacterium, a human hair, a cat and a blue whale, each step ten times the last, and teaches how to read a size off a picture with a scale bar. Chapter 2, "Honest digits", teaches units, powers of ten, significant figures, and a range in place of a false point, so a number tells the truth about how much it knows.
 - Four F1 concepts now have their home in a section of Volume F1: ladder-of-sizes and order-of-magnitude in Chapter 1, significant-figures and honest-range in Chapter 2.
+- Chapter 3 of Volume F1 Biology by the Numbers, in English and Vietnamese, with its figures. The volume stays a draft, so this chapter does not ship in a release yet; it ships with the Volume F1 milestone at v0.9.0. Chapter 3, "The envelope", teaches the back-of-the-envelope estimate: split a quantity nobody told you into factors you can guess, bracket each factor with a low and a high, take the geometric mean, multiply, and check the answer from a second direction.
+- Two F1 concepts now have their home in a section of Volume F1: fermi-estimate in Chapter 3 Section 1, and geometric-mean in Chapter 3 Section 4.
+- Chapter 4 of Volume F1 Biology by the Numbers, in English and Vietnamese, with its figures. The volume stays a draft, so this chapter does not ship in a release yet; it ships with the Volume F1 milestone at v0.9.0. Chapter 4, "Rules of thumb", gathers a small set of benchmark numbers worth learning by heart, each tied to its organism and its condition, so an estimate starts from a number the reader already holds.
+- One F1 concept now has its home in a section of Volume F1: benchmark-number in Chapter 4 Section 1. The term is English only for now; the Vietnamese edition renders it as "con số mốc".
+
+### Changed
+
+- Chapter 4 now links fermi-estimate and geometric-mean with a plain marker instead of a forward marker, since Chapter 3 defines both terms in an earlier chapter.
+
+## v0.8.8 (2026-12-24)
+
+### Added
+
+- Chapter 12 of Volume F3 Organic Chemistry for Biology, "Carbon beside a carbonyl", in English and Vietnamese, with its figures. The chapter teaches the chemistry of the carbon next to a carbonyl, the alpha carbon. It shows why an alpha hydrogen is weakly acidic, the enol and the enolate that form when it leaves, the change between the keto and the enol forms, the aldol reaction that joins two carbonyl molecules at the alpha carbon, the retro-aldol that cuts a sugar in two in the cell, and the Claisen condensation that builds a fatty acid two carbons at a time through the thioester acetyl-CoA.
+
+### Changed
+
+- Eight F3 concepts now have their home in a section of Chapter 12 instead of a promise record: alpha-carbon and alpha-hydrogen in section "The alpha carbon", enol, enolate and keto-enol-tautomerism in "The enol and the enolate", aldol-reaction in "A new carbon-to-carbon bond", retro-aldol in "Cutting a sugar in two", and claisen-condensation in "The thioester and the Claisen".
+- Chapter 12 now links acetyl-coa, thioester and acyl-transfer with a plain marker instead of a forward marker, since Chapter 11 defines those terms in an earlier chapter.
+
+## v0.8.7 (2026-12-24)
+
+### Added
+
+- Chapter 11 of Volume F3 Organic Chemistry for Biology, "Acyl transfer", in English and Vietnamese, with its figures. The chapter teaches how a cell makes and cuts an ester or an amide at an acyl group. It shows the family of carboxylic acid derivatives in order of reactivity, the add then eliminate path through a tetrahedral intermediate, the hydrolysis that cuts the bond with water, the peptide bond, the thioester acetyl-CoA, and two drugs that pass an acyl group to a protein: aspirin, which hands its acetyl group to a serine, and penicillin, which blocks a bacterial enzyme.
+
+### Changed
+
+- Several F3 concepts now have their home in a section of Chapter 11 instead of a promise record: acyl-group and carboxylic-acid-derivative in section "The acyl group and its family", acyl-transfer, ester, amide, thioester, acid-anhydride, tetrahedral-intermediate, nucleophilic-acyl-substitution, hydrolysis and acetyl-coa in their sections.
+- Chapter 11 now links carbonyl-group with a plain marker instead of a forward marker, since Chapter 10 defines the term in an earlier chapter.
+
+### Fixed
+
+- The page budget of Chapters 1 and 2 of Volume F1 was raised from 20 to 30 to match the real length of the chapters and the budget of the sibling volumes. The first build of Volume F1 counted 28 pages for Chapter 2, which was over the old budget.
 
 ## v0.8.6 (2026-12-24)
 

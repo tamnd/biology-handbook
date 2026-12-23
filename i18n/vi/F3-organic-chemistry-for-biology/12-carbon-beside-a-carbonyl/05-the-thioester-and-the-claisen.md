@@ -1,19 +1,19 @@
 ---
 title: Thioester và phản ứng ngưng tụ Claisen
 source: content/F3-organic-chemistry-for-biology/12-carbon-beside-a-carbonyl/05-the-thioester-and-the-claisen.md
-source_hash: c1a2f119
+source_hash: e532be81
 translator: agent:f3-ch12
 reviewed_by: ""
 ---
 
-Một tế bào dựng một chất béo theo cách một người thợ xây dựng một bức tường, mỗi lần hai carbon. Acid béo palmitate có mười sáu carbon xếp hàng, và tế bào tạo nó từ tám đơn vị hai carbon nhỏ, nối hết cái này đến cái khác [@nelson2021]. Chu trình acid citric, vốn đốt carbon của thức ăn, bắt đầu cùng cách: nó nối một đơn vị hai carbon vào một acid bốn carbon để tạo một acid sáu carbon [@mcmurry2016]. Đơn vị hai carbon trong cả hai là cùng một phân tử, [[acetyl-coa>|acetyl-CoA]]. Mục này cho thấy tế bào nối các đơn vị này bằng một liên kết carbon-carbon như thế nào, và vì sao nó mang đơn vị dưới dạng một thioester.
+Một tế bào dựng một chất béo theo cách một người thợ xây dựng một bức tường, mỗi lần hai carbon. Acid béo palmitate có mười sáu carbon xếp hàng, và tế bào tạo nó từ tám đơn vị hai carbon nhỏ, nối hết cái này đến cái khác [@nelson2021]. Chu trình acid citric, vốn đốt carbon của thức ăn, bắt đầu cùng cách: nó nối một đơn vị hai carbon vào một acid bốn carbon để tạo một acid sáu carbon [@mcmurry2016]. Đơn vị hai carbon trong cả hai là cùng một phân tử, [[acetyl-coa|acetyl-CoA]]. Mục này cho thấy tế bào nối các đơn vị này bằng một liên kết carbon-carbon như thế nào, và vì sao nó mang đơn vị dưới dạng một thioester.
 
 ## Phản ứng aldol với một nhóm rời đi
 
 Phản ứng aldol nối một enolate vào một carbonyl và dừng ở đó, để lại một nhóm $\mathrm{-OH}$. Mối nối mà tế bào dùng để dựng một chất béo đi thêm một bước nữa, vì carbonyl mà nó cộng vào mang một nhóm có thể rời đi.
 
 ::: definition def:f3-12-claisen (Phản ứng ngưng tụ Claisen) {lean="none: a term of chemistry, not a statement of mathematics"}
-**Phản ứng ngưng tụ Claisen** nối carbon alpha của một phân tử vào carbon carbonyl của một ester hoặc một thioester, và rồi một nhóm rời đi. Enolate cộng vào carbonyl, như trong phản ứng aldol. Carbonyl rồi tái tạo và đẩy nhóm rời đi ra, nhóm $\mathrm{-OR}$ của ester hoặc nhóm $\mathrm{-S{-}CoA}$ của thioester, đó là [[acyl-transfer>|sự chuyển acyl]] của Chương 11. Sản phẩm là một hợp chất beta-keto: một carbonyl thứ hai đứng ở nơi cái thứ nhất từng đứng, cách carbonyl được giữ lại hai carbon. Nó nối hai đơn vị carbon và giữ cả hai carbonyl.
+**Phản ứng ngưng tụ Claisen** nối carbon alpha của một phân tử vào carbon carbonyl của một ester hoặc một thioester, và rồi một nhóm rời đi. Enolate cộng vào carbonyl, như trong phản ứng aldol. Carbonyl rồi tái tạo và đẩy nhóm rời đi ra, nhóm $\mathrm{-OR}$ của ester hoặc nhóm $\mathrm{-S{-}CoA}$ của thioester, đó là [[acyl-transfer|sự chuyển acyl]] của Chương 11. Sản phẩm là một hợp chất beta-keto: một carbonyl thứ hai đứng ở nơi cái thứ nhất từng đứng, cách carbonyl được giữ lại hai carbon. Nó nối hai đơn vị carbon và giữ cả hai carbonyl.
 :::
 
 Vậy phản ứng ngưng tụ Claisen là một phản ứng cộng aldol theo sau bởi một nhóm rời đi. @mech:f3-12-claisen chạy nó cho hai phân tử acetyl-CoA, chúng nối lại để tạo một thioester beta-keto bốn carbon, và @fig:f3-12-claisen-strip vẽ từng khung. Nửa đầu là phản ứng aldol của Mục 03; nửa sau là sự chuyển acyl của Chương 11. Hai phản ứng của những chương đó gặp nhau ở đây trong một bước.
@@ -33,7 +33,7 @@ Phản ứng ngưng tụ Claisen của hai đơn vị acetyl. Enolate của mộ
 
 Tế bào có thể mang đơn vị hai carbon của nó dưới dạng một acid thuần hoặc một ester thuần. Thay vào đó nó mang nó dưới dạng một thioester, nhóm acetyl nối với sulfur của coenzyme A. @fig:f3-12-acetyl-coa vẽ phân tử. Thioester là lựa chọn đúng cho phản ứng Claisen vì hai lý do, và cả hai đều đến từ chương này.
 
-Thứ nhất, thioester làm enolate dễ hình thành hơn. Hydrogen alpha của nó có tính acid hơn của một ester thuần, vì sulfur làm vững carbonyl kém hơn oxygen. Carbonyl khi đó hành xử giống một ketone hơn, và enolate được làm vững tốt hơn [@mcmurry2016]. Chất cho cần một enolate, và thioester cho ra một cái dễ dàng. Thứ hai, nhóm $\mathrm{-S{-}CoA}$ là một nhóm rời đi tốt, tốt hơn nhóm $\mathrm{-OR}$ của một ester, nên chất nhận buông nó ra gọn gàng khi carbonyl tái tạo [@mcmurry2016]. Một nhóm, hai việc: thioester vừa là một chất cho enolate tốt vừa là một chất nhận acyl tốt. Đó là vì sao [[acetyl-coa>|acetyl-CoA]], một [[thioester>|thioester]], là đơn vị hai carbon đã được hoạt hóa của tế bào để nối carbon với carbon.
+Thứ nhất, thioester làm enolate dễ hình thành hơn. Hydrogen alpha của nó có tính acid hơn của một ester thuần, vì sulfur làm vững carbonyl kém hơn oxygen. Carbonyl khi đó hành xử giống một ketone hơn, và enolate được làm vững tốt hơn [@mcmurry2016]. Chất cho cần một enolate, và thioester cho ra một cái dễ dàng. Thứ hai, nhóm $\mathrm{-S{-}CoA}$ là một nhóm rời đi tốt, tốt hơn nhóm $\mathrm{-OR}$ của một ester, nên chất nhận buông nó ra gọn gàng khi carbonyl tái tạo [@mcmurry2016]. Một nhóm, hai việc: thioester vừa là một chất cho enolate tốt vừa là một chất nhận acyl tốt. Đó là vì sao [[acetyl-coa|acetyl-CoA]], một [[thioester|thioester]], là đơn vị hai carbon đã được hoạt hóa của tế bào để nối carbon với carbon.
 
 ::: figure fig:f3-12-acetyl-coa {fig=f3-12-acetyl-coa width=0.85 alt="Acetyl-CoA vẽ trong hai phần. Bên trái, nhóm acetyl: một carbon methyl nối với một carbon carbonyl, với ba hydrogen alpha trên methyl đánh dấu màu nhấn. Carbon carbonyl nối với một nguyên tử sulfur, vẽ lớn và ghi nhãn S. Bên phải, một khối bo tròn ghi nhãn coenzyme A đại diện cho phần còn lại của phân tử. Liên kết giữa carbonyl và sulfur được khoanh tròn và ghi nhãn là liên kết thioester. Hai chú thích chỉ vào nhóm acetyl: một cái đọc là các hydrogen alpha có tính acid, một enolate sẵn sàng, và cái kia đọc là S-CoA, một nhóm rời đi tốt. Một ghi chú đọc rằng một thioester, hai việc: một nucleophile carbon và một chất cho acyl."}
 Acetyl-CoA, đơn vị hai carbon đã được hoạt hóa của tế bào. Nhóm acetyl, hai carbon, nối với coenzyme A bằng một liên kết thioester. Các hydrogen alpha của nó rời đi dễ dàng để cho một nucleophile carbon, và nhóm $\mathrm{-S{-}CoA}$ của nó là một nhóm rời đi tốt. Cả hai tính chất đều phục vụ phản ứng ngưng tụ Claisen.

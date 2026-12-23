@@ -1,9 +1,9 @@
 title: Thang kích thước
 source: content/F1-biology-by-the-numbers/01-the-ladder-of-sizes/chapter.yaml
-source_hash: 43089daa
+source_hash: 6bf635ec
 translator: agent:f1-ch01
 reviewed_by: ""
-budget: 20
+budget: 30
 concepts: [ladder-of-sizes, order-of-magnitude]
 figures: [f1-01-opening-plate, f1-01-chapter-map, f1-01-size-ladder, f1-01-log-axis, f1-01-cell-sizes, f1-01-onion-scale, f1-01-summary]
 sims: []

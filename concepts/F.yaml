@@ -22,7 +22,10 @@
 - id: fermi-estimate
   term:
     en: Fermi estimate
-  home: F1/03-the-envelope
+    vi: ước lượng Fermi
+  forms:
+    en: [Fermi estimates, Fermi problem, Fermi problems]
+  home: F1/03-the-envelope/01-the-piano-tuners-of-chicago
   prerequisites: [order-of-magnitude]
 - id: significant-figures
   term:
@@ -39,8 +42,16 @@
 - id: geometric-mean
   term:
     en: geometric mean
-  home: F1/03-the-envelope
+    vi: trung bình nhân
+  home: F1/03-the-envelope/04-the-geometric-mean
   prerequisites: [honest-range]
+- id: benchmark-number
+  term:
+    en: benchmark number
+  forms:
+    en: [benchmark numbers]
+  home: F1/04-rules-of-thumb/01-a-handful-of-numbers
+  prerequisites: [order-of-magnitude, honest-range]
 - id: molecules-per-cell
   term:
     en: molecules per cell
@@ -838,24 +849,72 @@
     vi: acetal
   home: F3/10-the-carbonyl-group/05-a-second-alcohol-and-the-glycosidic-bond
   prerequisites: [hemiacetal]
+- id: acyl-group
+  term:
+    en: acyl group
+    vi: nhóm acyl
+  home: F3/11-acyl-transfer/01-the-acyl-group-and-its-family
+  prerequisites: [carbonyl-group]
+- id: carboxylic-acid-derivative
+  term:
+    en: carboxylic acid derivative
+    vi: dẫn xuất của acid carboxylic
+  home: F3/11-acyl-transfer/01-the-acyl-group-and-its-family
+  prerequisites: [acyl-group, carboxyl-group]
 - id: acyl-transfer
   term:
     en: acyl transfer
-    vi: sự chuyển acyl
-  home: F3/11-acyl-transfer
-  prerequisites: [carbonyl-group]
+    vi: sự chuyển nhóm acyl
+  home: F3/11-acyl-transfer/01-the-acyl-group-and-its-family
+  prerequisites: [carboxylic-acid-derivative, nucleophile]
+- id: ester
+  term:
+    en: ester
+    vi: ester
+  home: F3/11-acyl-transfer/02-four-carboxylic-acid-derivatives
+  prerequisites: [carboxylic-acid-derivative, hydroxyl-group]
+- id: amide
+  term:
+    en: amide
+    vi: amide
+  home: F3/11-acyl-transfer/02-four-carboxylic-acid-derivatives
+  prerequisites: [carboxylic-acid-derivative, amino-group]
 - id: thioester
   term:
     en: thioester
     vi: thioester
-  home: F3/11-acyl-transfer
-  prerequisites: [acyl-transfer]
+  home: F3/11-acyl-transfer/02-four-carboxylic-acid-derivatives
+  prerequisites: [carboxylic-acid-derivative, thiol-group]
+- id: acid-anhydride
+  term:
+    en: acid anhydride
+    vi: anhydride acid
+  home: F3/11-acyl-transfer/02-four-carboxylic-acid-derivatives
+  prerequisites: [carboxylic-acid-derivative]
+- id: tetrahedral-intermediate
+  term:
+    en: tetrahedral intermediate
+    vi: chất trung gian tứ diện
+  home: F3/11-acyl-transfer/03-add-then-eliminate
+  prerequisites: [carbonyl-group, nucleophile]
+- id: nucleophilic-acyl-substitution
+  term:
+    en: nucleophilic acyl substitution
+    vi: phản ứng thế acyl ái nhân
+  home: F3/11-acyl-transfer/03-add-then-eliminate
+  prerequisites: [acyl-transfer, tetrahedral-intermediate, leaving-group]
+- id: hydrolysis
+  term:
+    en: hydrolysis
+    vi: phản ứng thuỷ phân
+  home: F3/11-acyl-transfer/05-cutting-with-water
+  prerequisites: [nucleophilic-acyl-substitution]
 - id: acetyl-coa
   term:
     en: acetyl-CoA
     vi: acetyl-CoA
-  home: F3/11-acyl-transfer
-  prerequisites: [thioester]
+  home: F3/11-acyl-transfer/06-acyl-transfer-in-the-cell
+  prerequisites: [thioester, acyl-transfer]
 - id: alpha-carbon
   term:
     en: alpha carbon
