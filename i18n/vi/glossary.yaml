@@ -829,6 +829,25 @@ entries:
     vi: nhiệt dung riêng
     home: F2
     source: GDPT 2018
+  - en: spontaneous change
+    vi: sự tự diễn biến
+    home: F2
+    source: GDPT 2018
+    note: The 2018 school chemistry programme speaks of a reaction that tự diễn biến, runs by itself.
+  - en: entropy
+    vi: entropy
+    home: F2
+    source: university textbooks
+    note: Older books write entropi.
+  - en: second law of thermodynamics
+    vi: định luật hai của nhiệt động lực học
+    home: F2
+    source: university textbooks
+    note: Also nguyên lí thứ hai của nhiệt động lực học.
+  - en: energy coupling
+    vi: sự ghép cặp năng lượng
+    home: F2
+    source: university textbooks
   - en: functional group
     vi: nhóm chức
     home: F3
