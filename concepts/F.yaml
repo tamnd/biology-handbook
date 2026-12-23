@@ -654,13 +654,13 @@
   term:
     en: resonance
     vi: cộng hưởng
-  home: F3/06-acids-and-bases-again
+  home: F3/06-acids-and-bases-again/02-resonance-spreads-a-charge
   prerequisites: [covalent-bond]
 - id: zwitterion
   term:
     en: zwitterion
     vi: ion lưỡng cực
-  home: F3/06-acids-and-bases-again
+  home: F3/06-acids-and-bases-again/05-the-charge-of-an-amino-acid
   prerequisites: [acid, base]
 - id: substitution-reaction
   term:
