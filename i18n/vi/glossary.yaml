@@ -1472,6 +1472,43 @@ entries:
     home: G1
     source: university textbooks
     note: deletion is đột biến mất đoạn; placing a site by the deletions that remove it
+  - en: linkage
+    vi: liên kết gene
+    home: G1
+    source: GDPT 2018
+    note: the tendency of genes on one chromosome to pass together; liên kết gene is the school term for genetic linkage
+  - en: linked genes
+    vi: gene liên kết
+    home: G1
+    source: university textbooks
+  - en: coupling
+    vi: pha đồng
+    home: G1
+    source: university textbooks
+    note: the cis arrangement, the two dominant alleles on one chromosome; kiểu cis is also in use
+  - en: repulsion
+    vi: pha đối
+    home: G1
+    source: university textbooks
+    note: the trans arrangement, one dominant and one recessive on each chromosome; kiểu trans is also in use
+  - en: parental type
+    vi: kiểu bố mẹ
+    home: G1
+    source: university textbooks
+    note: an offspring class with the allele combination of a parent; tổ hợp bố mẹ is also in use
+  - en: recombinant
+    vi: thể tái tổ hợp
+    home: G1
+    source: university textbooks
+  - en: recombination frequency
+    vi: tần số tái tổ hợp
+    home: G1
+    source: university textbooks
+  - en: map unit
+    vi: đơn vị bản đồ
+    home: G1
+    source: university textbooks
+    note: one per cent recombination; the centimorgan, named for Morgan
   - en: cytoplasmic inheritance
     vi: di truyền ngoài nhân
     home: S18

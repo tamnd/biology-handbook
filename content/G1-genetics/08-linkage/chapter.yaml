@@ -1,0 +1,7 @@
+title: Linkage
+budget: 32
+concepts: [linkage, linked-genes, coupling, repulsion, parental-type, recombinant, recombination-frequency, map-unit, genetic-map]
+figures: [g1-08-opening-plate, g1-08-chapter-map, g1-08-coupling-repulsion, g1-08-crossing-over, g1-08-testcross-classes, g1-08-rf-vs-distance, g1-08-sturtevant-map, g1-08-creighton-mcclintock, g1-08-across-scales, g1-08-summary]
+sims: []
+data: []
+sources: [bateson1905, morgan1911, sturtevant1913, creighton1931, stern1931, griffiths2020]
