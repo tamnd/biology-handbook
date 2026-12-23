@@ -12,10 +12,15 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - Two F1 concepts now have their home in a section of Volume F1: fermi-estimate in Chapter 3 Section 1, and geometric-mean in Chapter 3 Section 4.
 - Chapter 4 of Volume F1 Biology by the Numbers, in English and Vietnamese, with its figures. The volume stays a draft, so this chapter does not ship in a release yet; it ships with the Volume F1 milestone at v0.9.0. Chapter 4, "Rules of thumb", gathers a small set of benchmark numbers worth learning by heart, each tied to its organism and its condition, so an estimate starts from a number the reader already holds.
 - One F1 concept now has its home in a section of Volume F1: benchmark-number in Chapter 4 Section 1. The term is English only for now; the Vietnamese edition renders it as "con số mốc".
+- Chapter 5 of Volume F1 Biology by the Numbers, in English and Vietnamese, with its figures. The volume stays a draft, so this chapter does not ship in a release yet; it ships with the Volume F1 milestone at v0.9.0. Chapter 5, "Counting molecules", turns a concentration into a count of molecules in a cell and back. It shows that at one nanomolar a bacterium the size of E. coli holds about one copy of the molecule, so chance, not a smooth concentration, rules whether a reaction happens at all.
+- One F1 concept now has its home in a section of Volume F1: molecules-per-cell in Chapter 5 Section 4.
+- Chapter 6 of Volume F1 Biology by the Numbers, in English and Vietnamese, with its figures. The volume stays a draft, so this chapter does not ship in a release yet; it ships with the Volume F1 milestone at v0.9.0. Chapter 6, "Crowds", shows that the inside of a cell is not dilute water but a crowd of macromolecules at about 100 to 300 grams per litre, works out the few-nanometre spacing between them, and reads what that crowding does to the speed a molecule moves and to the push toward binding and folding.
+- One F1 concept now has its home in a section of Volume F1: macromolecular-crowding in Chapter 6 Section 2.
 
 ### Changed
 
 - Chapter 4 now links fermi-estimate and geometric-mean with a plain marker instead of a forward marker, since Chapter 3 defines both terms in an earlier chapter.
+- Chapter 6 now links molecules-per-cell with a plain marker instead of a forward marker, since Chapter 5 defines the term in an earlier chapter.
 
 ## v0.8.9 (2026-12-24)
 

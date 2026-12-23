@@ -56,8 +56,14 @@
   term:
     en: molecules per cell
     vi: số phân tử mỗi tế bào
-  home: F1/05-counting-molecules
+  home: F1/05-counting-molecules/04-from-molar-to-copies
   prerequisites: [concentration, cell-size]
+- id: macromolecular-crowding
+  term:
+    en: macromolecular crowding
+    vi: sự chen chúc đại phân tử
+  home: F1/06-crowds/02-how-much-room-is-left
+  prerequisites: [molecules-per-cell]
 - id: doubling-time
   term:
     en: doubling time
