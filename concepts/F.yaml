@@ -88,6 +88,24 @@
     vi: mol
   home: F2/07-the-mole
   prerequisites: [atom]
+- id: ideal-gas-law
+  term:
+    en: ideal gas law
+    vi: định luật khí lý tưởng
+  home: F2/09-gases/02-the-gas-laws
+  prerequisites: [mole]
+- id: partial-pressure
+  term:
+    en: partial pressure
+    vi: áp suất riêng phần
+  home: F2/09-gases/04-partial-pressure
+  prerequisites: [ideal-gas-law]
+- id: henrys-law
+  term:
+    en: Henry's law
+    vi: định luật Henry
+  home: F2/09-gases/05-gases-that-dissolve
+  prerequisites: [partial-pressure]
 - id: gibbs-free-energy
   term:
     en: Gibbs free energy
