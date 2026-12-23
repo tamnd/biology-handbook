@@ -1,7 +1,7 @@
 ---
 title: Xuyên qua các cấp độ
 source: content/G1-genetics/10-tetrads/06-tetrads-across-scales.md
-source_hash: fb70c595
+source_hash: 90f9ac52
 translator: agent:g1-c1-10
 reviewed_by: ""
 ---

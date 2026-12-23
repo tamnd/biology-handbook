@@ -1,7 +1,7 @@
 ---
 title: Khoảng cách đến tâm động
 source: content/G1-genetics/10-tetrads/03-the-centromere-distance.md
-source_hash: d11854c9
+source_hash: 2cd0ab03
 translator: agent:g1-c1-10
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Bộ bốn không trật tự ở nấm men
 source: content/G1-genetics/10-tetrads/04-unordered-tetrads-in-yeast.md
-source_hash: 193239a3
+source_hash: 6e803101
 translator: agent:g1-c1-10
 reviewed_by: ""
 ---

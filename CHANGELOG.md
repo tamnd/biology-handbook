@@ -4,6 +4,16 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.6.6 (2026-12-23)
+
+### Added
+
+- Five more chapters of Volume G1 Genetics, in English and Vietnamese, with their figures. Chapter 9, "Three genes at once", builds the three-point cross, reads gene order and the double crossover from eight phenotype classes, measures interference and the coefficient of coincidence, and fits the Haldane and Kosambi map functions. Chapter 10, "Tetrads", reads the four products of a single meiosis from an ordered ascus, separates first-division from second-division segregation, finds the centromere distance, and sorts unordered yeast tetrads into parental ditype, non-parental ditype, and tetratype, then follows gene conversion. Chapter 13, "Outside Mendel's rules", covers reciprocal crosses that disagree, extranuclear and maternal inheritance, the maternal effect, genomic imprinting, and selfish genetic elements. Chapter 14, "Pedigrees", reads autosomal dominant, autosomal recessive, X-linked recessive, and X-linked dominant patterns from family charts, with the proband, carriers, and consanguinity. Chapter 15, "Many genes", shows how additive alleles at many loci give a quantitative trait with smooth variation, through Nilsson-Ehle's wheat, the norm of reaction, and threshold traits.
+
+### Changed
+
+- The concept pedigree now has its home in Volume G1 Genetics, in Chapter 14, where it is first defined in bold. It was homed in Volume S18 before. It keeps the note that a reader first meets it at school.
+
 ## v0.6.5 (2026-12-23)
 
 ### Changed
