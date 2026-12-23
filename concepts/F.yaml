@@ -104,8 +104,30 @@
   term:
     en: mole
     vi: mol
-  home: F2/07-the-mole
+  home: F2/07-the-mole/01-counting-by-weighing
   prerequisites: [atom]
+- id: molar-mass
+  term:
+    en: molar mass
+    vi: khối lượng mol
+  home: F2/07-the-mole/02-molar-mass
+  prerequisites: [mole]
+- id: concentration
+  term:
+    en: concentration
+    vi: nồng độ
+  forms:
+    en: [molar concentration, molarity]
+    vi: [nồng độ mol]
+  home: F2/07-the-mole/03-concentration
+  prerequisites: [mole]
+  first_met: S16
+- id: dilution
+  term:
+    en: dilution
+    vi: pha loãng
+  home: F2/07-the-mole/04-dilution
+  prerequisites: [concentration]
 - id: gibbs-free-energy
   term:
     en: Gibbs free energy
