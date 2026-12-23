@@ -1,0 +1,12 @@
+key: drew1981
+type: article
+authors: [Horace R. Drew, Richard M. Wing, Tsunehiro Takano, Christopher Broka, Shoji Tanaka, Keiichi Itakura, Richard E. Dickerson]
+title: 'Structure of a B-DNA dodecamer: conformation and dynamics'
+journal: Proceedings of the National Academy of Sciences of the USA
+volume: 78
+number: 4
+year: 1981
+pages: '2179-2183'
+doi: 10.1073/pnas.78.4.2179
+open: true
+note: The crystal structure of the DNA dodecamer CGCGAATTCGCG, Protein Data Bank entry 1BNA. The coordinates give the hydrogen-bond distances of the data lab.

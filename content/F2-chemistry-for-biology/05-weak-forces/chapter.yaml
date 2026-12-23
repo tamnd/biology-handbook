@@ -1,0 +1,7 @@
+title: Weak forces
+budget: 30
+concepts: [hydrogen-bond, hydrophobic-effect]
+figures: [f2-05-opening-plate, f2-05-chapter-map, f2-05-strength-ladder, f2-05-water-hbond, f2-05-base-pairs, f2-05-dna-1bna, f2-05-melting-curve, f2-05-hbond-distances, f2-05-charge-screening, f2-05-van-der-waals, f2-05-hydrophobic-cage, f2-05-membrane-and-fold, f2-05-lab-setup, f2-05-across-scales, f2-05-summary]
+sims: []
+data: [dna-h-bonds]
+sources: [flowers2019, watson1953, drew1981, doty1960, marmur1962, pauling1960, autumn2000, kauzmann1959, tanford1978]

@@ -49,13 +49,14 @@
   term:
     en: hydrogen bond
     vi: liên kết hydrogen
-  home: F2/05-weak-forces
+  home: F2/05-weak-forces/02-the-hydrogen-bond
   prerequisites: [polar-molecule]
   first_met: S16
 - id: hydrophobic-effect
   term:
     en: hydrophobic effect
-  home: F2/05-weak-forces
+    vi: hiệu ứng kị nước
+  home: F2/05-weak-forces/06-the-push-of-water
   prerequisites: [hydrogen-bond]
 - id: mole
   term:
