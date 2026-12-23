@@ -11,7 +11,7 @@ ALT = ("Four small drawings of a curved arrow in a row. First, an arrow whose ta
        " whose tail is on a bond and whose head points to a neighbouring gap, labelled bond to a gap, makes a new"
        " bond. A note reads the tail is always on electrons, the head always on their new home.")
 
-CENTRES = [1.5, 4.5, 7.5, 10.5]
+CENTRES = [2.0, 4.67, 7.33, 10.0]
 LABELS = ["lone pair to atom", "lone pair to a gap", "bond to atom", "bond to a gap"]
 
 
