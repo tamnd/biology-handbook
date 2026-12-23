@@ -1,0 +1,30 @@
+code: F3
+title: Organic Chemistry for Biology
+slug: organic-chemistry-for-biology
+description: >-
+  The smell of spearmint and the smell of caraway come from the same atoms, joined in the same order. One molecule is the mirror image of the other, and your nose can tell. Organic chemistry is the study of such shapes and of the ways in which they change. Many students fear it as a list of reactions. This complete first course shows that a cell uses a short list of moves again and again: a pair of electrons goes to a place that is poor in electrons. The reader learns to follow the electrons with curved arrows, first in small molecules and then in fats, sugars, proteins and DNA.
+level: undergraduate
+year: 1
+budget: 400
+prerequisites: [F2]
+math3: []
+physics3: []
+lean_lib: F3
+status: draft
+chapters:
+  - 01-carbon
+  - 02-reading-the-drawings
+  - 03-functional-groups
+  - 04-chains-that-turn
+  - 05-left-and-right
+  - 06-acids-and-bases-again
+  - 07-the-curved-arrow
+  - 08-substitution
+  - 09-elimination-and-addition
+  - 10-the-carbonyl-group
+  - 11-acyl-transfer
+  - 12-carbon-beside-a-carbonyl
+  - 13-nitrogen-and-aromatic-rings
+  - 14-redox-and-radicals
+  - 15-the-molecules-of-life
+  - 16-who-is-it

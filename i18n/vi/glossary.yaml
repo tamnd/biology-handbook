@@ -981,6 +981,79 @@ entries:
     home: F3
     source: university textbooks
     note: enantiomer is also in use
+  - en: conformation
+    vi: cấu dạng
+    home: F3
+    source: university textbooks
+    note: a shape a molecule takes by rotation about single bonds, with no bond broken
+  - en: stereocentre
+    vi: tâm lập thể
+    home: F3
+    source: university textbooks
+    note: also written trung tâm lập thể; an atom whose exchange of two groups gives a different stereoisomer
+  - en: resonance
+    vi: cộng hưởng
+    home: F3
+    source: university textbooks
+    note: the spread of electrons over more than one structure of bonds
+  - en: zwitterion
+    vi: ion lưỡng cực
+    home: F3
+    source: university textbooks
+    note: a molecule with a positive and a negative charge and no net charge, as an amino acid at pH 7
+  - en: substitution reaction
+    vi: phản ứng thế
+    home: F3
+    source: university textbooks
+  - en: elimination reaction
+    vi: phản ứng tách
+    home: F3
+    source: university textbooks
+  - en: addition reaction
+    vi: phản ứng cộng
+    home: F3
+    source: university textbooks
+  - en: carbonyl group
+    vi: nhóm carbonyl
+    home: F3
+    source: university textbooks
+    note: a carbon joined to an oxygen by a double bond, as in an aldehyde or a ketone
+  - en: enol
+    vi: enol
+    home: F3
+    source: university textbooks
+  - en: aldol reaction
+    vi: phản ứng aldol
+    home: F3
+    source: university textbooks
+  - en: aromaticity
+    vi: tính thơm
+    home: F3
+    source: university textbooks
+  - en: imine
+    vi: imine
+    home: F3
+    source: university textbooks
+    note: Older books write imin.
+  - en: radical
+    vi: gốc tự do
+    home: F3
+    source: university textbooks
+    note: an atom or a molecule with one unpaired electron
+  - en: condensation reaction
+    vi: phản ứng ngưng tụ
+    home: F3
+    source: university textbooks
+    note: two molecules join and a small molecule, often water, leaves
+  - en: spectroscopy
+    vi: phổ học
+    home: F3
+    source: university textbooks
+  - en: nuclear magnetic resonance
+    vi: cộng hưởng từ hạt nhân
+    home: F3
+    source: university textbooks
+    note: NMR; the spins of nuclei in a magnetic field report on the atoms near them
   - en: haemoglobin
     vi: haemoglobin
     home: M1
