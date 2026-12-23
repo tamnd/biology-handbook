@@ -996,6 +996,31 @@ entries:
     home: F3
     source: university textbooks
     note: the mixing of atomic orbitals that sets the shape of the bonds around an atom
+  - en: hydroxyl group
+    vi: nhóm hydroxyl
+    home: F3
+    source: university textbooks
+    note: an oxygen joined to a hydrogen and to a carbon, the group of an alcohol
+  - en: carboxyl group
+    vi: nhóm carboxyl
+    home: F3
+    source: university textbooks
+    note: a carbon that carries both a carbonyl oxygen and a hydroxyl, the group of an organic acid
+  - en: amino group
+    vi: nhóm amino
+    home: F3
+    source: university textbooks
+    note: a nitrogen joined to a carbon and to hydrogens, a weak base
+  - en: thiol group
+    vi: nhóm thiol
+    home: F3
+    source: university textbooks
+    note: a sulfur joined to a hydrogen and to a carbon, the sulfur cousin of the hydroxyl group
+  - en: phosphate group
+    vi: nhóm phosphate
+    home: F3
+    source: university textbooks
+    note: a phosphorus joined to four oxygens, the group that carries the energy of a pathway
   - en: enantiomer
     vi: đồng phân đối quang
     home: F3
