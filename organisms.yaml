@@ -311,6 +311,13 @@
   common:
     en: starlet sea anemone
   taxid: 45351
+- id: neurospora-crassa
+  name: Neurospora crassa
+  common:
+    en: red bread mould
+    vi: mốc bánh mì đỏ
+  taxid: 5141
+  note: The fungus of the one-gene-one-enzyme work of Beadle and Tatum, and of the arginine pathway of Srb and Horowitz.
 - id: nicotiana-tabacum
   name: Nicotiana tabacum
   common:

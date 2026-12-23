@@ -267,3 +267,49 @@
     vi: độ biểu hiện
   home: G1/05-what-alleles-do/06-when-a-genotype-does-not-show
   prerequisites: [genotype, phenotype]
+- id: biochemical-pathway
+  term:
+    en: biochemical pathway
+    vi: con đường sinh hoá
+  forms:
+    en: [biochemical pathways, pathway, pathways]
+  home: G1/06-genes-that-act-together/01-two-genes-one-pathway
+  prerequisites: [gene, enzyme, protein]
+- id: epistasis
+  term:
+    en: epistasis
+    vi: át chế
+  home: G1/06-genes-that-act-together/01-two-genes-one-pathway
+  prerequisites: [gene, phenotype, dominant, recessive]
+- id: complementary-gene-action
+  term:
+    en: complementary gene action
+    vi: tương tác bổ trợ
+  home: G1/06-genes-that-act-together/02-two-whites-one-purple
+  prerequisites: [biochemical-pathway, dominant, dihybrid]
+- id: recessive-epistasis
+  term:
+    en: recessive epistasis
+    vi: át chế lặn
+  home: G1/06-genes-that-act-together/03-a-colour-that-hides-a-colour
+  prerequisites: [epistasis, recessive, homozygous]
+- id: dominant-epistasis
+  term:
+    en: dominant epistasis
+    vi: át chế trội
+  home: G1/06-genes-that-act-together/04-a-gene-that-covers-the-rest
+  prerequisites: [epistasis, dominant]
+- id: duplicate-genes
+  term:
+    en: duplicate genes
+    vi: gene trùng lặp
+  home: G1/06-genes-that-act-together/05-two-genes-for-one-job
+  prerequisites: [biochemical-pathway, dominant, recessive]
+- id: one-gene-one-enzyme
+  term:
+    en: one gene, one enzyme
+    vi: một gene một enzyme
+  forms:
+    en: [one-gene-one-enzyme]
+  home: G1/06-genes-that-act-together/06-one-gene-one-enzyme
+  prerequisites: [gene, enzyme, biochemical-pathway]

@@ -1346,6 +1346,41 @@ entries:
     home: G1
     source: university textbooks
     note: mức độ biểu hiện is also in use; how strongly the trait shows
+  - en: biochemical pathway
+    vi: con đường sinh hoá
+    home: G1
+    source: university textbooks
+    note: a chain of reactions, each run by an enzyme; con đường chuyển hoá is the related metabolic pathway
+  - en: epistasis
+    vi: át chế
+    home: G1
+    source: university textbooks
+    note: tương tác át chế is also in use; one gene masks another
+  - en: complementary gene action
+    vi: tương tác bổ trợ
+    home: G1
+    source: university textbooks
+    note: two genes each needed for the trait; the nine-to-seven case
+  - en: recessive epistasis
+    vi: át chế lặn
+    home: G1
+    source: university textbooks
+    note: a recessive genotype masks a second gene; the nine-to-three-to-four case
+  - en: dominant epistasis
+    vi: át chế trội
+    home: G1
+    source: university textbooks
+    note: a dominant allele masks a second gene; the twelve-to-three-to-one case
+  - en: duplicate genes
+    vi: gene trùng lặp
+    home: G1
+    source: university textbooks
+    note: two genes for one step; the fifteen-to-one case
+  - en: one gene, one enzyme
+    vi: một gene một enzyme
+    home: G1
+    source: university textbooks
+    note: each gene makes one enzyme that runs one step, from Beadle and Tatum
   - en: polygenic trait
     vi: tính trạng đa gene
     home: S18
