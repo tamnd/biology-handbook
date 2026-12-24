@@ -2,14 +2,14 @@ code: F3
 title: Hoá học hữu cơ cho Sinh học
 slug: organic-chemistry-for-biology
 source: content/F3-organic-chemistry-for-biology/volume.yaml
-source_hash: d1b54ad5
+source_hash: f054731c
 translator: agent:f3-setup
 reviewed_by: ""
 description: >-
   Mùi của bạc hà lục và mùi của caraway đến từ cùng những nguyên tử, nối với nhau theo cùng một thứ tự. Một phân tử là ảnh trong gương của phân tử kia, và mũi của bạn phân biệt được. Hoá học hữu cơ là môn học về các hình dạng như vậy và về những cách chúng thay đổi. Nhiều học viên sợ nó như một danh sách phản ứng. Khoá học đầu tiên đầy đủ này cho thấy một tế bào dùng đi dùng lại một danh sách ngắn các nước đi: một cặp electron đi tới một nơi nghèo electron. Người đọc học cách theo dấu electron bằng mũi tên cong, trước là trong các phân tử nhỏ rồi trong chất béo, đường, protein và DNA.
 level: undergraduate
 year: 1
-budget: 400
+budget: 460
 prerequisites: [F2]
 math3: []
 physics3: []
