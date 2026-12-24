@@ -1,0 +1,9 @@
+key: berg1993
+type: book
+authors: [Howard C. Berg]
+title: Random Walks in Biology
+publisher: Princeton University Press
+year: 1993
+isbn: 978-0-691-00064-0
+open: false
+note: The expanded edition of a short, clear book that builds diffusion from the random walk and puts numbers on it for the cell. The source this chapter leans on for the walk, the mean square displacement and the time to diffuse a distance.
