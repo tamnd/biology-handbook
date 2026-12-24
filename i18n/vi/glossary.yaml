@@ -1553,6 +1553,11 @@ entries:
     home: F1
     source: university textbooks
     note: the same crowded state seen through the numbers, where the big molecules sit only a few nanometres apart
+  - en: synthesis rate
+    vi: tốc độ tổng hợp
+    home: F1
+    source: university textbooks
+    note: the number of monomers a cell adds to a growing polymer each second, such as amino acids on a ribosome or nucleotides on a polymerase
   - en: nucleus
     vi: nhân
     home: S9

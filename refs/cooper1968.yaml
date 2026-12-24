@@ -1,0 +1,12 @@
+key: cooper1968
+type: article
+authors: [Stephen Cooper, Charles E. Helmstetter]
+title: Chromosome replication and the division cycle of *Escherichia coli* B/r
+journal: Journal of Molecular Biology
+volume: 31
+number: 3
+year: 1968
+pages: '519-540'
+doi: 10.1016/0022-2836(68)90425-7
+open: false
+note: One round of DNA replication takes about 40 minutes (the C period) and is nearly fixed across growth rates, so a cell that divides faster than 40 minutes must start a new round before the last one ends. The source of the overlapping-rounds picture of fast bacterial growth.
