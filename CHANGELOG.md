@@ -22,6 +22,17 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - Chapter 4 now links fermi-estimate and geometric-mean with a plain marker instead of a forward marker, since Chapter 3 defines both terms in an earlier chapter.
 - Chapter 6 now links molecules-per-cell with a plain marker instead of a forward marker, since Chapter 5 defines the term in an earlier chapter.
 
+## v0.8.12 (2026-12-24)
+
+### Added
+
+- Chapter 16 of Volume F3 Organic Chemistry for Biology, "Who is it", in English and Vietnamese, with its figures. The chapter closes the volume with the question of how a chemist learns what an unknown molecule is. It shows mass spectrometry and the molecular ion that gives the mass, infrared light that reports the bonds, nuclear magnetic resonance and the chemical shift that map the carbon and hydrogen skeleton, chromatography that separates a mixture first, a worked case that puts the methods together, and the same tools at work in biology.
+
+### Changed
+
+- Seven F3 concepts now have their home in a section of Chapter 16: spectroscopy in section "Four questions for an unknown", mass-spectrometry and molecular-ion in "Mass spectrometry", infrared-spectroscopy in "Infrared light", nuclear-magnetic-resonance and chemical-shift in "Nuclear magnetic resonance", and chromatography in "Chromatography".
+- Chapter 16 links condensation-reaction with a plain marker instead of a forward marker, since Chapter 15 defines the term in an earlier chapter.
+
 ## v0.8.11 (2026-12-24)
 
 ### Added
