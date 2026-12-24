@@ -27,6 +27,14 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - Chapter 4 now links fermi-estimate and geometric-mean with a plain marker instead of a forward marker, since Chapter 3 defines both terms in an earlier chapter.
 - Chapter 6 now links molecules-per-cell with a plain marker instead of a forward marker, since Chapter 5 defines the term in an earlier chapter.
 
+## v0.9.2 (2026-12-24)
+
+### Fixed
+
+- The Vietnamese edition of Volume F1 Chapter 8, "The slow walk", is now complete. Eight sections had no Vietnamese file, so the Vietnamese edition of Volume F1 was left out of the v0.9.1 release. The sections now translated are the diffusion coefficient, the diffusion time, diffusion across scales, the wrong ideas to watch for, the exercises, the notes, the solutions and the summary.
+- The Vietnamese metadata of Volume F3 Organic Chemistry for Biology matches the English again. The page budget change of v0.9.1 moved the English volume file, which left the Vietnamese file one step behind and dropped the Vietnamese PDF and EPUB of Volume F3 from that release. This patch restamps the Vietnamese file so both editions ship again.
+- This patch rebuilds the handbook PDF and EPUB files for every volume so the Vietnamese editions of Volume F1 and Volume F3 return to the release.
+
 ## v0.9.1 (2026-12-24)
 
 ### Changed
