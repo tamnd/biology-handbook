@@ -1,7 +1,7 @@
 ---
 title: Lipid, acid béo và lớp kép
 source: content/F3-organic-chemistry-for-biology/15-the-molecules-of-life/04-lipids-fatty-acids-and-the-bilayer.md
-source_hash: 0e6679a0
+source_hash: da974c12
 translator: agent:f3-ch15
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Hai đầu của một acid béo làm những việc khác nhau, và sự tách 
 
 Để trữ năng lượng của các acid béo, một tế bào nối ba acid béo với một phân tử glycerol, một alcohol nhỏ có ba hydroxyl. Mỗi lần nối là một [[acyl-transfer|sự chuyển nhóm acyl]] của Chương 11: nhóm carboxyl của một acid béo và một hydroxyl của glycerol tạo một [[ester|ester]], và nước rời đi. Ba ester cho một chất béo, một triglyceride. Lần nối là một sự ngưng tụ, ba lần, và mỗi ester mất một nước. @fig:f3-15-fatty-acid-ester vẽ một acid béo và chất béo mà nó dựng.
 
-Để lấy lại năng lượng, một tế bào cắt các ester bằng sự thuỷ phân, cộng nước ngang qua mỗi ester để giải phóng các acid béo và glycerol. Các acid béo tự do sau đó bị phá thành các mảnh nhỏ bằng các phản ứng [[redox-reaction>|oxi hoá]] của Chương 14, đó là nơi phần lớn năng lượng của một chất béo được rút ra. Vậy ester được dựng và cắt bằng sự chuyển nhóm acyl và sự thuỷ phân của Chương 11, và chính mạch thì bị tháo rời bằng hoá học oxi hoá - khử của chương kế tiếp.
+Để lấy lại năng lượng, một tế bào cắt các ester bằng sự thuỷ phân, cộng nước ngang qua mỗi ester để giải phóng các acid béo và glycerol. Các acid béo tự do sau đó bị phá thành các mảnh nhỏ bằng các phản ứng [[redox-reaction|oxi hoá]] của Chương 14, đó là nơi phần lớn năng lượng của một chất béo được rút ra. Vậy ester được dựng và cắt bằng sự chuyển nhóm acyl và sự thuỷ phân của Chương 11, và chính mạch thì bị tháo rời bằng hoá học oxi hoá - khử của chương kế tiếp.
 
 ::: figure fig:f3-15-fatty-acid-ester {fig=f3-15-fatty-acid-ester width=1 alt="Hai hình. Bên trái, một acid béo: một mạch hydrocarbon zigzag dài với một nhóm carboxyl vẽ ở đầu phải, ghi là mạch nhờn mà nước đẩy ra và đầu mang điện tích trộn với nước. Một acid béo thứ hai ở dưới nó có một chỗ gập trong mạch ghi là một liên kết đôi cis. Bên phải, một phản ứng: ba acid béo và một glycerol, một alcohol ba carbon với ba nhóm O H, nối qua ba liên kết ester với ba phân tử nước rời đi, tạo một chất béo, một triglyceride; mũi tên ghi là ba lần chuyển nhóm acyl, mất ba nước, và mũi tên ngược ghi là thuỷ phân. Một lời chú thích ghi một acid béo có hai đầu; ba acid béo trên một glycerol tạo một chất béo, nối bằng các ester."}
 Acid béo và chất béo. Một acid béo là một mạch nhờn với một đầu carboxyl. Một mạch thẳng thì bão hoà; một mạch gập mang một liên kết đôi *cis*. Ba acid béo nối một glycerol qua ba ester, mỗi ester hình thành bằng một sự chuyển nhóm acyl mất nước, cho một chất béo. Sự thuỷ phân cắt các ester và giải phóng các phần.

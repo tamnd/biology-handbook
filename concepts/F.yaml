@@ -56,8 +56,14 @@
   term:
     en: molecules per cell
     vi: số phân tử mỗi tế bào
-  home: F1/05-counting-molecules
+  home: F1/05-counting-molecules/04-from-molar-to-copies
   prerequisites: [concentration, cell-size]
+- id: macromolecular-crowding
+  term:
+    en: macromolecular crowding
+    vi: sự chen chúc đại phân tử
+  home: F1/06-crowds/02-how-much-room-is-left
+  prerequisites: [molecules-per-cell]
 - id: doubling-time
   term:
     en: doubling time
@@ -1023,17 +1029,78 @@
     vi: pyrimidin
   home: F3/13-nitrogen-and-aromatic-rings/06-the-bases-of-dna-and-rna
   prerequisites: [heterocycle]
+- id: oxidation-level
+  term:
+    en: oxidation level
+    vi: mức oxi hoá
+  forms:
+    en: [oxidation levels]
+  home: F3/14-redox-and-radicals/01-counting-the-oxidation-level
+  prerequisites: [redox-reaction, oxidation-number, electronegativity]
+- id: hydride-transfer
+  term:
+    en: hydride transfer
+    vi: chuyển hydride
+  forms:
+    en: [hydride transfers, hydride]
+  home: F3/14-redox-and-radicals/04-the-hydride-currency
+  prerequisites: [redox-reaction, oxidation-level]
+- id: nad
+  term:
+    en: nicotinamide adenine dinucleotide
+    vi: nicotinamide adenine dinucleotide
+  forms:
+    en: [NAD, NADH, 'NAD+', NADP, NADPH]
+  home: F3/14-redox-and-radicals/04-the-hydride-currency
+  prerequisites: [hydride-transfer]
+- id: flavin
+  term:
+    en: flavin
+    vi: flavin
+  forms:
+    en: [flavins, FAD, FADH2, FMN]
+  home: F3/14-redox-and-radicals/04-the-hydride-currency
+  prerequisites: [hydride-transfer]
 - id: radical
   term:
     en: radical
     vi: gốc tự do
-  home: F3/14-redox-and-radicals
+  forms:
+    en: [radicals, free radical, free radicals]
+  home: F3/14-redox-and-radicals/05-the-unpaired-electron
   prerequisites: [covalent-bond]
-- id: hydride-transfer
+- id: homolysis
   term:
-    en: hydride transfer
-  home: F3/14-redox-and-radicals
-  prerequisites: [redox-reaction]
+    en: homolysis
+    vi: sự phân cắt đồng li
+  forms:
+    en: [homolytic, heterolysis]
+  home: F3/14-redox-and-radicals/05-the-unpaired-electron
+  prerequisites: [radical, covalent-bond]
+- id: radical-chain
+  term:
+    en: radical chain
+    vi: chuỗi gốc tự do
+  forms:
+    en: [radical chains, chain reaction]
+  home: F3/14-redox-and-radicals/06-the-radical-chain
+  prerequisites: [radical, homolysis]
+- id: reactive-oxygen-species
+  term:
+    en: reactive oxygen species
+    vi: dạng oxy phản ứng
+  forms:
+    en: [ROS, reactive oxygen]
+  home: F3/14-redox-and-radicals/07-oxygen-and-reactive-species
+  prerequisites: [radical, radical-chain]
+- id: antioxidant
+  term:
+    en: antioxidant
+    vi: chất chống oxi hoá
+  forms:
+    en: [antioxidants]
+  home: F3/14-redox-and-radicals/08-the-antioxidant
+  prerequisites: [radical-chain, reactive-oxygen-species]
 - id: monomer
   term:
     en: monomer

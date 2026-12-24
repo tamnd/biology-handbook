@@ -12,10 +12,36 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - Two F1 concepts now have their home in a section of Volume F1: fermi-estimate in Chapter 3 Section 1, and geometric-mean in Chapter 3 Section 4.
 - Chapter 4 of Volume F1 Biology by the Numbers, in English and Vietnamese, with its figures. The volume stays a draft, so this chapter does not ship in a release yet; it ships with the Volume F1 milestone at v0.9.0. Chapter 4, "Rules of thumb", gathers a small set of benchmark numbers worth learning by heart, each tied to its organism and its condition, so an estimate starts from a number the reader already holds.
 - One F1 concept now has its home in a section of Volume F1: benchmark-number in Chapter 4 Section 1. The term is English only for now; the Vietnamese edition renders it as "con số mốc".
+- Chapter 5 of Volume F1 Biology by the Numbers, in English and Vietnamese, with its figures. The volume stays a draft, so this chapter does not ship in a release yet; it ships with the Volume F1 milestone at v0.9.0. Chapter 5, "Counting molecules", turns a concentration into a count of molecules in a cell and back. It shows that at one nanomolar a bacterium the size of E. coli holds about one copy of the molecule, so chance, not a smooth concentration, rules whether a reaction happens at all.
+- One F1 concept now has its home in a section of Volume F1: molecules-per-cell in Chapter 5 Section 4.
+- Chapter 6 of Volume F1 Biology by the Numbers, in English and Vietnamese, with its figures. The volume stays a draft, so this chapter does not ship in a release yet; it ships with the Volume F1 milestone at v0.9.0. Chapter 6, "Crowds", shows that the inside of a cell is not dilute water but a crowd of macromolecules at about 100 to 300 grams per litre, works out the few-nanometre spacing between them, and reads what that crowding does to the speed a molecule moves and to the push toward binding and folding.
+- One F1 concept now has its home in a section of Volume F1: macromolecular-crowding in Chapter 6 Section 2.
 
 ### Changed
 
 - Chapter 4 now links fermi-estimate and geometric-mean with a plain marker instead of a forward marker, since Chapter 3 defines both terms in an earlier chapter.
+- Chapter 6 now links molecules-per-cell with a plain marker instead of a forward marker, since Chapter 5 defines the term in an earlier chapter.
+
+## v0.8.11 (2026-12-24)
+
+### Added
+
+- Chapter 15 of Volume F3 Organic Chemistry for Biology, "The molecules of life", in English and Vietnamese, with its figures. The chapter gathers the whole volume into the four families of large molecules the cell builds. It shows the monomer and the polymer, the condensation reaction that joins units with the loss of water and the hydrolysis that cuts them, then the glycosidic bond of carbohydrates, the ester of a fatty acid and the bilayer it builds, the peptide bond of proteins, and the phosphodiester bond of nucleic acids.
+
+### Changed
+
+- Six F3 concepts now have their home in a section of Chapter 15: monomer and polymer in section "The unit and the chain", condensation-reaction in "Join with water, cut with water", glycosidic-bond in "Carbohydrates, chains of sugars", fatty-acid in "Lipids, fatty acids and the bilayer", and phosphodiester-bond in "Nucleotides and the phosphodiester bond".
+- Chapter 15 links redox-reaction with a plain marker instead of a forward marker, since Volume F2 defines the term in an earlier volume.
+
+## v0.8.10 (2026-12-24)
+
+### Added
+
+- Chapter 14 of Volume F3 Organic Chemistry for Biology, "Redox and radicals", in English and Vietnamese, with its figures. The chapter teaches oxidation and reduction in organic and biological chemistry, and the radical as a second way a bond breaks. It shows how to count the oxidation level of a carbon, oxidation as loss and reduction as gain of that level, the redox reactions of life, the hydride as the two-electron currency carried by NAD and flavin, then the radical with its unpaired electron, homolysis and the radical chain, why oxygen makes reactive species, and the antioxidant that stops a chain.
+
+### Changed
+
+- Nine F3 concepts now have their home in a section of Chapter 14: oxidation-level in section "Counting the oxidation level", hydride-transfer, nad and flavin in "The hydride currency", radical and homolysis in "The unpaired electron", radical-chain in "The radical chain", reactive-oxygen-species in "Oxygen and its reactive species", and antioxidant in "The antioxidant". The concepts radical and hydride-transfer moved from a promise record to their section home.
 
 ## v0.8.9 (2026-12-24)
 
