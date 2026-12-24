@@ -1739,6 +1739,11 @@ entries:
     home: C1
     source: university textbooks
     note: also written tỷ lệ
+  - en: surface-to-volume scaling
+    vi: sự thay đổi tỉ lệ bề mặt trên thể tích theo kích thước
+    home: F1
+    source: Schmidt-Nielsen, Scaling (1984)
+    note: the way the surface-to-volume ratio falls as a body grows
   - en: cell size
     vi: kích thước tế bào
     home: C1

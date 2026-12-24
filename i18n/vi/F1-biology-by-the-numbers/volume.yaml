@@ -2,7 +2,7 @@ code: F1
 title: Sinh học qua những con số
 slug: biology-by-the-numbers
 source: content/F1-biology-by-the-numbers/volume.yaml
-source_hash: 1bb3245b
+source_hash: 5a0b2edc
 translator: agent:f1-setup
 reviewed_by: ""
 description: >-
@@ -22,7 +22,7 @@ chapters:
   - 04-rules-of-thumb
   - 05-counting-molecules
   - 06-crowds
-  - 07-surface-and-volume
+  - 07-surface-to-volume
   - 08-the-slow-walk
   - 09-the-speed-of-making
   - 10-power
