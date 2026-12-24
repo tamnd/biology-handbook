@@ -26,7 +26,12 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 - Chapter 4 now links fermi-estimate and geometric-mean with a plain marker instead of a forward marker, since Chapter 3 defines both terms in an earlier chapter.
 - Chapter 6 now links molecules-per-cell with a plain marker instead of a forward marker, since Chapter 5 defines the term in an earlier chapter.
-- The page budget of Volume F3 Organic Chemistry for Biology rises from 400 to 460 pages. The first build of the finished volume measured 546 pages, in line with the other full volumes C1 at 552 and G1 at 536, which carry a budget of 460. The old budget of 400 was a scaffold estimate set before any chapter was written and was too low for a full sixteen-chapter volume.
+
+## v0.9.1 (2026-12-24)
+
+### Changed
+
+- The page budget of Volume F3 Organic Chemistry for Biology rises from 400 to 460 pages. The first build of the finished volume measured 546 pages, in line with the other full volumes C1 at 552 and G1 at 536, which carry a budget of 460. The old budget of 400 was a scaffold estimate set before any chapter was written and was too low for a full sixteen-chapter volume. This patch also rebuilds the handbook PDF and EPUB files for every volume.
 
 ## v0.8.12 (2026-12-24)
 
