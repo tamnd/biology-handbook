@@ -66,7 +66,7 @@ A bacterium grows with a rate of \qty{1.4}{h^{-1}} in one food and \qty{0.35}{h^
 
 1. Find the doubling time in each food.
 2. By what factor is the first food faster?
-3. In one line, say what the condition tells you that the rate alone does not.
+3. In one line, say what the condition tells you that the rate by itself does not.
 :::
 
 ::: exercise exr:f1-12-pond {level=2 kind=context}

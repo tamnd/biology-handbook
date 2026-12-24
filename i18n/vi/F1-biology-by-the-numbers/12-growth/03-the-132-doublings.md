@@ -1,7 +1,7 @@
 ---
 title: 132 lần nhân đôi
 source: content/F1-biology-by-the-numbers/12-growth/03-the-132-doublings.md
-source_hash: 83c869ba
+source_hash: 8ca78eb2
 translator: agent:f1-ch12
 reviewed_by: ""
 ---

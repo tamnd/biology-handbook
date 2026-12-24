@@ -8,7 +8,7 @@ The number of doublings follows from the rule $N = N_0 \, 2^n$, read for mass in
 
 $$ 2^n = \frac{M}{m_0} = \frac{6 \times 10^{24}}{10^{-15}} = 6 \times 10^{39}. $$
 
-The gap to cross is a factor of $6 \times 10^{39}$. To turn that into a number of doublings, count in blocks of ten. Ten doublings give a factor of about a thousand, so each block of ten covers three powers of ten. The gap is about 39.8 powers of ten, which is about 13 blocks of ten doublings, so around 130 doublings. The exact figure uses the logarithm.
+The gap to cross is a factor of $6 \times 10^{39}$. To turn that into doublings, count in blocks of ten. Ten doublings give a factor of about a thousand, so each block of ten covers three powers of ten. The gap is about 39.8 powers of ten, which is about 13 blocks of ten doublings, so around 130 doublings. The exact figure uses the logarithm.
 
 ::: estimate est:f1-12-earth-doublings (How many doublings to the mass of the Earth?)
 The mass after $n$ doublings reaches the mass of the Earth when $2^n = M / m_0 = 6 \times 10^{39}$. Take the logarithm to base two:
@@ -36,10 +36,10 @@ So a single bacterium, doubling every 20 minutes with no check, would make a mas
 
 The size of the result is worth one more comparison, because 44 hours is so short. A human takes about nine months to grow one baby from one cell, and that baby is a few kilograms. The same 44 hours that would, on paper, grow a bacterium to the mass of the Earth would not take a human embryo past a small cluster of cells. The difference is the doubling time and nothing else: 20 minutes against about a day. Shorten the doubling time and the runaway comes sooner; that one number sets the whole pace, as @sec:doubling-time-and-rate makes exact.
 
-So the arithmetic is settled and the answer stands: yes, in under two days, on paper. The words on paper carry the weight, because of course no bacterium has ever done this, and none ever will. @sec:why-it-never-happens is about the gap between the paper and the world, and it is as instructive as the sum itself.
+So the arithmetic is settled and the answer stands: yes, in under two days, on paper. The words on paper carry the weight, because no bacterium has ever done this, and none ever will. @sec:why-it-never-happens is about the gap between the paper and the world, and it is as instructive as the sum itself.
 
 ::: check chk:f1-12-132
-Show that reaching the mass of the Earth from one bacterium takes about 132 doublings. What two numbers do you divide to get the mass gap, and how do you turn that gap into a number of doublings?
+Show that reaching the mass of the Earth from one bacterium takes about 132 doublings. What two numbers do you divide to get the mass gap, and how do you turn that gap into a count of doublings?
 :::
 
 ::: check chk:f1-12-44-hours

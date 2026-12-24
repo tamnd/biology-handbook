@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-biology-by-the-numbers/12-growth/solutions.md
-source_hash: 1881bf2e
+source_hash: d722f7a9
 translator: agent:f1-ch12
 reviewed_by: ""
 ---

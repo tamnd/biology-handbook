@@ -1,7 +1,7 @@
 ---
 title: Thời gian nhân đôi và tốc độ
 source: content/F1-biology-by-the-numbers/12-growth/05-doubling-time-and-rate.md
-source_hash: 74c46cb0
+source_hash: 96840b68
 translator: agent:f1-ch12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ t_d = \frac{\ln 2}{r}, \qquad r = \frac{\ln 2}{t_d}. $$
 
 Con số $\ln 2 \approx 0.69$ đáng giữ bằng tim, cùng cách bạn giữ $2^{10} \approx 1000$. Nó là cây cầu giữa một thời gian nhân đôi, thứ dễ đo với một cái đồng hồ, và một tốc độ tăng trưởng, thước đo thật thà của tốc độ cho tăng trưởng trơn.
 
-::: estimate est:f1-12-rate (Tốc độ tăng trưởng của E. coli là bao nhiêu?)
+::: estimate est:f1-12-rate (Tốc độ tăng trưởng của *E. coli* là bao nhiêu?)
 *E. coli* trong thức ăn dồi dào có thời gian nhân đôi khoảng $t_d = \qty{20}{min} = \qty{0.33}{h}$. Tốc độ tăng trưởng của nó là
 
 $$ r = \frac{\ln 2}{t_d} = \frac{0.69}{\qty{0.33}{h}} \approx \qty{2.1}{h^{-1}}. $$
@@ -34,6 +34,10 @@ Một thời gian nhân đôi là một trong những con số dễ đo nhất, 
 *Câu hỏi.* Một dân số đang lớn mất bao lâu để nhân đôi, và thời gian nhân đôi đều đến đâu khi thức ăn và chỗ còn dồi dào?
 
 *Dự đoán của bạn.* Trước khi bắt đầu, hãy đoán thời gian nhân đôi của dân số bạn chọn tính bằng ngày, và đoán bao nhiêu ngày cho đến khi nó lấp đầy bình chứa của nó. Viết cả hai ra.
+
+::: safety
+Bài này có ít mối nguy vật lý. Hãy để cái lọ xa tầm với của trẻ nhỏ, rửa tay sau khi bạn chạm nước ao hay men, và đổ nước đã dùng xuống cống, không phải vào một ao hay suối, để bạn không đưa một cây hay một vi sinh vật giữa các vùng nước.
+:::
 
 *Bạn cần.* Một cái lọ hay bát trong, nước, và một dân số sống nhỏ mà bạn có thể đếm hay theo dõi mỗi ngày. Bèo tấm, loài cây nổi bé của ao, chạy tốt: khởi với vài lá bèo trong một bát nước trên một bệ cửa sổ sáng và đếm số lá bèo mỗi ngày. Một gói men nở trong nước đường, với độ sâu của bọt đánh dấu mỗi giờ, chạy nhanh hơn.
 

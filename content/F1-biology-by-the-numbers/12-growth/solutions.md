@@ -19,7 +19,7 @@ The two-day question asks how long one *E. coli* cell, doubling freely, would ta
 :::
 
 ::: answer chk:f1-12-adding-vs-doubling
-Crossing a huge gap feels slow because the mind counts by adding, and equal added steps really do take a long time to cross a wide gap. For doubling the feeling is wrong, because each step is a multiplication that covers as much ground as everything before it, so the gap falls away in a rush rather than step by step.
+Crossing a huge gap feels slow because the mind counts by adding, and equal added steps do take a long time to cross a wide gap. For doubling the feeling is wrong, because each step is a multiplication that covers as much ground as everything before it, so the gap falls away in a rush rather than step by step.
 :::
 
 ::: answer chk:f1-12-two-to-the-n
@@ -31,7 +31,7 @@ A doubling time is the time a growing quantity needs to double. For *E. coli* in
 :::
 
 ::: answer chk:f1-12-132
-You divide the mass of the Earth, about $\qty{6e24}{kg}$, by the mass of one bacterium, about $\qty{1e-15}{kg}$, to get a gap of $6 \times 10^{39}$. You turn that gap into a number of doublings with the base-two logarithm: $n = \log_2(6 \times 10^{39}) = 39.8 / 0.301 \approx 132$.
+You divide the mass of the Earth, about $\qty{6e24}{kg}$, by the mass of one bacterium, about $\qty{1e-15}{kg}$, to get a gap of $6 \times 10^{39}$. You turn that gap into a count of doublings with the base-two logarithm: $n = \log_2(6 \times 10^{39}) = 39.8 / 0.301 \approx 132$.
 :::
 
 ::: answer chk:f1-12-44-hours
@@ -157,7 +157,7 @@ A thousand cells is about $2^{10}$, so starting from a thousand instead of one i
 ::: solution exr:f1-12-r-to-td
 1. $t_d = 0.69 / \qty{1.4}{h^{-1}} \approx \qty{0.49}{h} \approx \qty{30}{min}$, and $t_d = 0.69 / \qty{0.35}{h^{-1}} \approx \qty{2.0}{h}$.
 2. $\qty{1.4}{h^{-1}} / \qty{0.35}{h^{-1}} = 4$.
-3. The rate alone is a bare number; the condition tells you in which food and at what warmth it was measured, without which it cannot be compared or used.
+3. The rate by itself is a bare number; the condition tells you in which food and at what warmth it was measured, without which it cannot be compared or used.
 :::
 
 ::: answer exr:f1-12-pond
@@ -197,7 +197,7 @@ A thousand cells is about $2^{10}$, so starting from a thousand instead of one i
 ::: solution exr:f1-12-coin
 1. On day 10 the penny has doubled 9 times: $2^9 = 512$ pence, about £5.
 2. On day 30 it has doubled 29 times: $2^{29} \approx 5.4 \times 10^8$ pence, about £5 million.
-3. Each doubling adds as much as the whole value built so far, so the last day alone adds about half the final total, and the last few days add more than the whole month before them.
+3. Each doubling adds as much as the whole value built so far, so the last day by itself adds about half the final total, and the last few days add more than the whole month before them.
 :::
 
 ::: hint exr:f1-12-radius
@@ -223,7 +223,7 @@ A sample result: duckweed counted as 4, 7, 12, 22, 40, 70 fronds on six days giv
 :::
 
 ::: hint exr:f1-12-world
-Find the growth factor first, turn it into a number of doublings with base two, then divide the span of years by that number of doublings to get an average doubling time.
+Find the growth factor first, turn it into a count of doublings with base two, then divide the span of years by that number of doublings to get an average doubling time.
 :::
 
 ::: answer exr:f1-12-world

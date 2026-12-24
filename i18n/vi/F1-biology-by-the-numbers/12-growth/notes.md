@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F1-biology-by-the-numbers/12-growth/notes.md
-source_hash: 1314567d
+source_hash: cafd271b
 translator: agent:f1-ch12
 reviewed_by: ""
 ---

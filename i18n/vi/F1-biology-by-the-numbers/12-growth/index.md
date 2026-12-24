@@ -1,7 +1,7 @@
 ---
 title: Tăng trưởng
 source: content/F1-biology-by-the-numbers/12-growth/index.md
-source_hash: e4ab5403
+source_hash: c9db1d25
 translator: agent:f1-ch12
 reviewed_by: ""
 ---

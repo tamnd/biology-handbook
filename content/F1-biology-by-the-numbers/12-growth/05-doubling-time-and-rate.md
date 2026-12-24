@@ -2,7 +2,7 @@
 title: Doubling time and rate
 ---
 
-The chapter has counted growth in whole doublings, which suits a cell that splits cleanly in two. But growth is really smooth, not stepped: in a flask of billions of cells, some are splitting at every instant, so the number climbs as a smooth curve, not a staircase. To describe that smooth climb, and to measure it, you need the growth rate, and you need to know how it ties to the doubling time.
+The chapter has counted growth in whole doublings, which suits a cell that splits cleanly in two. But growth is smooth, not stepped: in a flask of billions of cells, some are splitting at every instant, so the number climbs as a smooth curve, not a staircase. To describe that smooth climb, and to measure it, you need the growth rate, and you need to know how it ties to the doubling time.
 
 The smooth form of exponential growth is written with the natural logarithm's base, $e$. A quantity that grows smoothly by the same factor in equal times is
 
@@ -16,7 +16,7 @@ $$ t_d = \frac{\ln 2}{r}, \qquad r = \frac{\ln 2}{t_d}. $$
 
 The number $\ln 2 \approx 0.69$ is worth holding by heart, the same way you hold $2^{10} \approx 1000$. It is the bridge between a doubling time, which is easy to measure with a clock, and a growth rate, which is the honest measure of speed for smooth growth.
 
-::: estimate est:f1-12-rate (What is the growth rate of E. coli?)
+::: estimate est:f1-12-rate (What is the growth rate of *E. coli*?)
 *E. coli* in rich food has a doubling time of about $t_d = \qty{20}{min} = \qty{0.33}{h}$. Its growth rate is
 
 $$ r = \frac{\ln 2}{t_d} = \frac{0.69}{\qty{0.33}{h}} \approx \qty{2.1}{h^{-1}}. $$
@@ -30,6 +30,10 @@ A doubling time is one of the easiest numbers to measure, and you can measure on
 *Question.* How long does a growing population take to double, and how steady is the doubling time while food and room are plentiful?
 
 *Your prediction.* Before you start, guess the doubling time of your chosen population in days, and guess how many days until it fills its container. Write both down.
+
+::: safety
+There is little physical hazard in this lab. Keep the jar out of reach of small children, wash your hands after you handle pond water or yeast, and pour the spent water down the drain, not into a pond or stream, so you do not move a plant or a microbe between waters.
+:::
 
 *You need.* A clear jar or bowl, water, and a small living population you can count or trace each day. Duckweed, the tiny floating plant of ponds, works well: start with a few fronds in a bowl of water on a light windowsill and count the fronds each day. A packet of baker's yeast in sugar water, with the depth of froth marked each hour, works faster.
 

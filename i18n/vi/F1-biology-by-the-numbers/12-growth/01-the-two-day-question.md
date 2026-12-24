@@ -1,7 +1,7 @@
 ---
 title: Câu hỏi hai ngày
 source: content/F1-biology-by-the-numbers/12-growth/01-the-two-day-question.md
-source_hash: bc2e64c5
+source_hash: 067cb2e6
 translator: agent:f1-ch12
 reviewed_by: ""
 ---

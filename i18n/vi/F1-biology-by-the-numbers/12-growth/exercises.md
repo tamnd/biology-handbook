@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F1-biology-by-the-numbers/12-growth/exercises.md
-source_hash: 4fa8ab12
+source_hash: 7525f290
 translator: agent:f1-ch12
 reviewed_by: ""
 ---
