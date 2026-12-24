@@ -1,0 +1,12 @@
+key: einstein1905
+type: article
+authors: [Albert Einstein]
+title: Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen
+journal: Annalen der Physik
+volume: 322
+number: 8
+year: 1905
+pages: '549-560'
+doi: 10.1002/andp.19053220806
+open: true
+note: Einstein showed that the jiggling of a suspended particle is a random walk driven by the molecules of the liquid, and that the mean square displacement grows in proportion to time, giving the diffusion coefficient a molecular meaning. Out of copyright.
