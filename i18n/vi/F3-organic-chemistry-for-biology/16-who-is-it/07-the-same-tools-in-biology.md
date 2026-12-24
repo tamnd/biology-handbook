@@ -1,7 +1,7 @@
 ---
 title: Chính các công cụ ấy trong sinh học
 source: content/F3-organic-chemistry-for-biology/16-who-is-it/07-the-same-tools-in-biology.md
-source_hash: 138e047f
+source_hash: 5d943237
 translator: agent:f3-ch16
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bốn câu hỏi không dừng ở các phân tử nhỏ. Một protein, một s
 
 ## Cân một protein
 
-Một protein là một chuỗi amino acid nối với nhau bằng các liên kết amide, mỗi liên kết tạo ra bởi một [[condensation-reaction>|phản ứng ngưng tụ]] làm mất nước, hoá học của Chương 11 và Chương 15. Một protein nguyên vẹn quá nặng và quá mong manh để xử lý theo cách một phân tử nhỏ được xử lý. Hai bước làm nó trả lời. Trước hết protein được cắt ở những điểm cố định thành những mảnh ngắn, các peptide, bởi một enzyme như trypsin. Rồi mỗi peptide được cân trong một máy khối phổ. Tập các khối lượng peptide là một vân tay của protein, vì các điểm cắt và do đó các mảnh phụ thuộc vào trình tự. Một máy tính đối chiếu vân tay với các khối lượng tính ra từ mọi protein đã biết và gọi tên cái nào khớp [@nelson2021]. Đây là cách một vết trên một gel trở thành một protein có tên.
+Một protein là một chuỗi amino acid nối với nhau bằng các liên kết amide, mỗi liên kết tạo ra bởi một [[condensation-reaction|phản ứng ngưng tụ]] làm mất nước, hoá học của Chương 11 và Chương 15. Một protein nguyên vẹn quá nặng và quá mong manh để xử lý theo cách một phân tử nhỏ được xử lý. Hai bước làm nó trả lời. Trước hết protein được cắt ở những điểm cố định thành những mảnh ngắn, các peptide, bởi một enzyme như trypsin. Rồi mỗi peptide được cân trong một máy khối phổ. Tập các khối lượng peptide là một vân tay của protein, vì các điểm cắt và do đó các mảnh phụ thuộc vào trình tự. Một máy tính đối chiếu vân tay với các khối lượng tính ra từ mọi protein đã biết và gọi tên cái nào khớp [@nelson2021]. Đây là cách một vết trên một gel trở thành một protein có tên.
 
 Bước làm điều này thành khả thi là một cách nhẹ nhàng để biến một protein nguyên vẹn thành một ion mà không phá vỡ nó. Năm 1989 John Fenn cho thấy một màn phun mịn gồm những giọt mang điện có thể mang một protein nguyên vẹn vào thể khí dưới dạng một ion, một phương pháp gọi là phun điện [@fenn1989]. Trước nó, một protein vỡ vụn trên đường vào. Sau nó, một protein có thể được cân nguyên vẹn hoặc theo mảnh, và một lĩnh vực mới, nghiên cứu toàn bộ protein của một tế bào, mọc lên từ đó. @fig:f3-16-biology-tools vẽ vân tay peptide cạnh ca phân tử nhỏ.
 
