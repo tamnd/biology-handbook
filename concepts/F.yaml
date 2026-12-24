@@ -1044,14 +1044,44 @@
   term:
     en: spectroscopy
     vi: phổ học
-  home: F3/16-who-is-it
+  home: F3/16-who-is-it/01-four-questions-for-an-unknown
   prerequisites: []
+- id: mass-spectrometry
+  term:
+    en: mass spectrometry
+    vi: khối phổ
+  home: F3/16-who-is-it/02-mass-spectrometry
+  prerequisites: [covalent-bond]
+- id: molecular-ion
+  term:
+    en: molecular ion
+    vi: ion phân tử
+  home: F3/16-who-is-it/02-mass-spectrometry
+  prerequisites: [mass-spectrometry]
+- id: infrared-spectroscopy
+  term:
+    en: infrared spectroscopy
+    vi: phổ hồng ngoại
+  home: F3/16-who-is-it/03-infrared-light
+  prerequisites: [spectroscopy, functional-group]
 - id: nuclear-magnetic-resonance
   term:
     en: nuclear magnetic resonance
     vi: cộng hưởng từ hạt nhân
-  home: F3/16-who-is-it
+  home: F3/16-who-is-it/04-nuclear-magnetic-resonance
   prerequisites: [spectroscopy]
+- id: chemical-shift
+  term:
+    en: chemical shift
+    vi: độ dịch chuyển hoá học
+  home: F3/16-who-is-it/04-nuclear-magnetic-resonance
+  prerequisites: [nuclear-magnetic-resonance]
+- id: chromatography
+  term:
+    en: chromatography
+    vi: sắc ký
+  home: F3/16-who-is-it/05-chromatography
+  prerequisites: [functional-group]
 
 # F4 Experiments and Statistics
 - id: control-group
@@ -1171,12 +1201,6 @@
     en: centrifugation
     vi: li tâm
   home: F7/05-spinning
-  prerequisites: []
-- id: chromatography
-  term:
-    en: chromatography
-    vi: sắc kí
-  home: F7/06-columns
   prerequisites: []
 - id: gel-electrophoresis
   term:

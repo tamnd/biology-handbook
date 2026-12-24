@@ -1305,6 +1305,31 @@ entries:
     home: F3
     source: university textbooks
     note: NMR; the spins of nuclei in a magnetic field report on the atoms near them
+  - en: mass spectrometry
+    vi: khối phổ
+    home: F3
+    source: university textbooks
+    note: weighs a molecule and its fragments as charged pieces sorted by mass
+  - en: molecular ion
+    vi: ion phân tử
+    home: F3
+    source: university textbooks
+    note: the whole molecule with one electron removed; its mass gives the molecular mass
+  - en: infrared spectroscopy
+    vi: phổ hồng ngoại
+    home: F3
+    source: university textbooks
+    note: infrared light sets bonds stretching and bending; the absorbed wavenumbers name the groups
+  - en: chemical shift
+    vi: độ dịch chuyển hoá học
+    home: F3
+    source: university textbooks
+    note: how far a nucleus signal sits from the reference, in parts per million; it reports the neighbourhood
+  - en: chromatography
+    vi: sắc ký
+    home: F3
+    source: university textbooks
+    note: a mixture split by how its parts share between a moving phase and a still one
   - en: haemoglobin
     vi: haemoglobin
     home: M1
@@ -3718,11 +3743,6 @@ entries:
     home: F7
     source: university textbooks
     note: also written ly tâm
-  - en: chromatography
-    vi: sắc kí
-    home: F7
-    source: university textbooks
-    note: also written sắc ký
   - en: molecular cloning
     vi: tách dòng phân tử
     home: F7
