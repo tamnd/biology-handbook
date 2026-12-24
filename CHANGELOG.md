@@ -153,6 +153,14 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 - Fifteen F3 concepts now have their home in a section of Volume F3 instead of a promise record. In Chapter 1 these are tetravalent-carbon, in section "Four bonds", catenation in "Chains, rings and branches", constitutional-isomer in "The same formula, many forms", and hybridisation in "Double and triple bonds". In Chapter 2, skeletal-formula and condensed-formula, both in "The shorthand of chemists". In Chapter 3, functional-group, hydroxyl-group, carboxyl-group, amino-group, thiol-group and phosphate-group, one to each section. In Chapter 4, conformation in "The turning chain", chair-conformation in "The chair of glucose", and cis-trans-isomerism in "The kink of a cis bond".
 
+## v0.8.0 (2026-12-24)
+
+This is the milestone release for Volume F3 Organic Chemistry for Biology. All 16 chapters are written, with their figures in English and Vietnamese, and the volume passes every check with no fault.
+
+### Added
+
+- Volume F3 Organic Chemistry for Biology is complete at 16 chapters. It runs from carbon and its four bonds, through reading the drawings, functional groups, chains that turn, left and right, acids and bases again, the curved arrow, substitution, elimination and addition, the carbonyl group, acyl transfer, carbon beside a carbonyl, nitrogen and aromatic rings, redox and radicals, the four families of large molecules, to the methods that tell what an unknown molecule is. A reader who finishes can read any skeletal formula a biochemistry text draws, name the functional groups on it, push a curved arrow to show where the electrons go, and say what reaction each group does.
+
 ## v0.7.4 (2026-12-23)
 
 ### Added
