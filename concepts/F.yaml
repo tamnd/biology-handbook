@@ -64,6 +64,12 @@
     vi: sự chen chúc đại phân tử
   home: F1/06-crowds/02-how-much-room-is-left
   prerequisites: [molecules-per-cell]
+- id: synthesis-rate
+  term:
+    en: synthesis rate
+    vi: tốc độ tổng hợp
+  home: F1/09-the-speed-of-making/01-the-assembly-line
+  prerequisites: [order-of-magnitude, molecules-per-cell]
 - id: doubling-time
   term:
     en: doubling time

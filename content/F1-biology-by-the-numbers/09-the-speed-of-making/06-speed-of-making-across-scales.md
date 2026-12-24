@@ -1,0 +1,19 @@
+---
+title: Across scales
+---
+
+Step away from *E. coli* and the same arithmetic holds, with the numbers changed. One of your own cells builds protein with a ribosome too, but a slower one, near 2 to 6 amino acids a second rather than 20, so a typical human protein takes closer to a minute than 15 seconds [@milo2015]. Your genome is far larger, about 3.2 thousand million base pairs, nearly 700 times the *E. coli* loop. A single fork at a thousand nucleotides a second would need over a month to copy it. Yet a human cell copies its whole genome in hours, not a month, because it does not use one origin or two. It starts copying at tens of thousands of origins at once, and the forks run towards each other all over the genome at the same time. The lesson of the nested forks returns in a larger form: when one machine is too slow for the job, run a crowd of them in parallel.
+
+So one habit of thought carries across every scale, and it is the real lesson of the chapter. A rate and a length give a time, by @eq:f1-09-build-time, and a rate sets a floor under that time that no effort removes. You cannot copy a strand faster than the fork, nor build a protein faster than the ribosome. But a floor under one machine is not a floor under the whole job, because a cell can run many machines at once: many ribosomes on one message, two forks on one loop, tens of thousands of origins on one human genome. To go faster, a cell does not speed its machines. It builds more of them and runs them side by side. This is why a fast cell is crammed with ribosomes, and why the share of a cell given to its own making-machinery is one of the sharpest signs of how fast it grows.
+
+The honest-number habits carry across too. Every rate in this chapter is good to about one figure, an [[order-of-magnitude]] guide and no more, so each time you work out is a rough size with a factor of two or three either way, not a sharp figure. The ribosome rate is "about 20 a second", the fork "about 1000", the protein "about 15 seconds". Each is an [[honest-range]], a band and not a point. When a rate is given with its two ends, such as the fork at 500 to 1000 nucleotides a second, its honest middle is the [[geometric-mean]] of the two, about 700, not the plain average of 750. And the strongest check on any of these estimates is the one @sec:building-a-cell used: reason a number out from factors, then set it beside a measured value. The 40,000 ribosomes you built from the protein job matched the tens of thousands a microscope counts. A [[fermi-estimate]] that lands on the measured number is the volume's whole method in one move.
+
+The speeds of this chapter also feed the chapters to come. When a later chapter asks how fast a population of bacteria grows, the [[doubling-time>]] it uses rests on the floor found here: a cell cannot double faster than its ribosomes can build the next cell. When Volume C1 draws a cell at work, the pace of that work, a protein in seconds and a genome in tens of minutes, is set by the rates measured here. And the time to build a protein sits beside the time for that protein to find its place by diffusion, the [[diffusion-time>]] of a later chapter, to tell you which step in a cell's response to the world is the slow one. A number about how fast life is made is only useful once you know its range and where it was measured. That is the number you now carry.
+
+::: check chk:f1-09-parallel
+A human genome is about 700 times the *E. coli* loop, yet a human cell copies it in hours, not a month. What does the cell do that a single fork cannot, and where in this chapter did you first meet the same trick?
+:::
+
+::: check chk:f1-09-floor-vs-job
+A rate sets a floor under the time for one machine, but not under the time for the whole job. Explain the difference in one or two sentences, with an example from the chapter.
+:::
