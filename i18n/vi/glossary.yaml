@@ -629,6 +629,16 @@ entries:
     home: S16
     source: university textbooks
     note: polysaccharide is also in use
+  - en: glycosidic bond
+    vi: liên kết glycoside
+    home: F3
+    source: university textbooks
+    note: the bond that joins one sugar to the next; it is an acetal
+  - en: phosphodiester bond
+    vi: liên kết phosphodiester
+    home: F3
+    source: university textbooks
+    note: the bond that joins one nucleotide to the next in DNA and RNA; it is a double ester of phosphate
   - en: glucose
     vi: glucose
     home: S16

@@ -22,6 +22,17 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - Chapter 4 now links fermi-estimate and geometric-mean with a plain marker instead of a forward marker, since Chapter 3 defines both terms in an earlier chapter.
 - Chapter 6 now links molecules-per-cell with a plain marker instead of a forward marker, since Chapter 5 defines the term in an earlier chapter.
 
+## v0.8.11 (2026-12-24)
+
+### Added
+
+- Chapter 15 of Volume F3 Organic Chemistry for Biology, "The molecules of life", in English and Vietnamese, with its figures. The chapter gathers the whole volume into the four families of large molecules the cell builds. It shows the monomer and the polymer, the condensation reaction that joins units with the loss of water and the hydrolysis that cuts them, then the glycosidic bond of carbohydrates, the ester of a fatty acid and the bilayer it builds, the peptide bond of proteins, and the phosphodiester bond of nucleic acids.
+
+### Changed
+
+- Six F3 concepts now have their home in a section of Chapter 15: monomer and polymer in section "The unit and the chain", condensation-reaction in "Join with water, cut with water", glycosidic-bond in "Carbohydrates, chains of sugars", fatty-acid in "Lipids, fatty acids and the bilayer", and phosphodiester-bond in "Nucleotides and the phosphodiester bond".
+- Chapter 15 links redox-reaction with a plain marker instead of a forward marker, since Volume F2 defines the term in an earlier volume.
+
 ## v0.8.10 (2026-12-24)
 
 ### Added
@@ -31,6 +42,8 @@ All notable changes to the handbook are recorded in this file. The versions foll
 ### Changed
 
 - Nine F3 concepts now have their home in a section of Chapter 14: oxidation-level in section "Counting the oxidation level", hydride-transfer, nad and flavin in "The hydride currency", radical and homolysis in "The unpaired electron", radical-chain in "The radical chain", reactive-oxygen-species in "Oxygen and its reactive species", and antioxidant in "The antioxidant". The concepts radical and hydride-transfer moved from a promise record to their section home.
+
+## v0.8.9 (2026-12-24)
 
 ### Added
 
