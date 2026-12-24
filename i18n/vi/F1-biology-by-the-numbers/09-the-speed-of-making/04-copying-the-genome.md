@@ -1,7 +1,7 @@
 ---
 title: Sao chép hệ gene
 source: content/F1-biology-by-the-numbers/09-the-speed-of-making/04-copying-the-genome.md
-source_hash: 0d7ba350
+source_hash: 288687af
 translator: agent:f1-ch09
 reviewed_by: ""
 ---

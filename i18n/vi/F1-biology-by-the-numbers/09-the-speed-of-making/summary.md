@@ -1,12 +1,12 @@
 ---
 title: Tóm tắt
 source: content/F1-biology-by-the-numbers/09-the-speed-of-making/summary.md
-source_hash: 790ed49f
+source_hash: b85e3af7
 translator: agent:f1-ch09
 reviewed_by: ""
 ---
 
-- Một tế bào dựng các phân tử lớn của nó trên các dây chuyền lắp ráp. **Tốc độ tổng hợp** là số đơn phân mà một cỗ máy thêm vào một chuỗi đang lớn mỗi giây, và thời gian để dựng một chuỗi $N$ đơn phân là chiều dài chia cho tốc độ, $t = N/k$ (@sec:the-assembly-line, @eq:f1-09-build-time).
+- Một tế bào dựng các phân tử lớn của nó trên các dây chuyền lắp ráp. [[synthesis-rate]] là số đơn phân mà một cỗ máy thêm vào một chuỗi đang lớn mỗi giây, và thời gian để dựng một chuỗi $N$ đơn phân là chiều dài chia cho tốc độ, $t = N/k$ (@sec:the-assembly-line, @eq:f1-09-build-time).
 - Một ribosome của một *E. coli* sinh trưởng nhanh thêm khoảng 20 amino acid mỗi giây (@ev:f1-09-ribosome-rate). Vậy một protein điển hình 300 amino acid được dựng trong khoảng 15 giây, và ngay cả một protein dài trong một hai phút (@est:f1-09-translate).
 - Hai dây chép chạy nhanh hơn. Một RNA polymerase thêm khoảng 40 tới 80 nucleotide mỗi giây, và một DNA polymerase khoảng 500 tới 1000 nucleotide mỗi giây ở chạc trong một vi khuẩn nhanh (@prin:f1-09-rates). Ba cỗ máy trải hơn một hệ số năm mươi.
 - Một chạc sao chép sẽ cần khoảng 77 phút để chép vòng *E. coli* gồm 4,6 triệu cặp base, nên tế bào dùng hai chạc từ một điểm khởi đầu và chép nó trong khoảng 40 phút, gần với vòng đo được (@est:f1-09-one-fork, @est:f1-09-two-forks).

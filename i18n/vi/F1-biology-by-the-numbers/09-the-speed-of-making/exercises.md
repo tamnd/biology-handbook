@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F1-biology-by-the-numbers/09-the-speed-of-making/exercises.md
-source_hash: fc59e78e
+source_hash: 7207113e
 translator: agent:f1-ch09
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F1-biology-by-the-numbers/09-the-speed-of-making/notes.md
-source_hash: ef26eb16
+source_hash: 3ec60671
 translator: agent:f1-ch09
 reviewed_by: ""
 ---

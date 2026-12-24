@@ -1,7 +1,7 @@
 ---
 title: Hai polymerase
 source: content/F1-biology-by-the-numbers/09-the-speed-of-making/03-the-polymerases.md
-source_hash: 40b40bb6
+source_hash: d991ea31
 translator: agent:f1-ch09
 reviewed_by: ""
 ---

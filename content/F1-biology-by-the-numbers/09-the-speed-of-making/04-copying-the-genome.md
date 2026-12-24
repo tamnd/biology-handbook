@@ -6,10 +6,10 @@ The genome of *E. coli* is a single loop of double-stranded DNA, 4,639,221 base 
 
 Start with one copying machine, one fork, running from one point on the loop and copying its way around. At the fork, the new strand grows at about 1000 nucleotides a second in a fast cell.
 
-::: estimate est:f1-09-one-fork (How long for one fork to copy the E. coli genome?)
+::: estimate est:f1-09-one-fork (How long for one fork to copy the *E. coli* genome?)
 The loop is $N_\mathrm{g} = \qty{4.6e6}{nt}$ long along one strand [@blattner1997]. One fork copies it at about $v = \qty{1000}{nt/s}$ [@cooper1968]. The time for one fork to go the whole way round is the length divided by the rate:
 $$ t_1 = \frac{N_\mathrm{g}}{v} = \frac{\qty{4.6e6}{nt}}{\qty{1000}{nt/s}} = \qty{4600}{s}. $$
-That is about 77 minutes. Even at the slow end of growth, where the cell divides every few hours, this is longer than you might guess, and in a fast cell that divides every 20 minutes it is far too long. One fork alone cannot keep up.
+That is about 77 minutes. Even at the slow end of growth, where the cell divides every few hours, this is longer than you might guess, and in a fast cell that divides every 20 minutes it is far too long. One fork by itself cannot keep up.
 :::
 
 So the cell does not use one fork. When a cell starts to copy its loop, it opens the DNA at a single fixed point, the origin, and sends out two forks in opposite directions. The two forks copy the two halves of the loop at the same time and meet on the far side. Each fork has only half the loop to cover, so the time is halved.

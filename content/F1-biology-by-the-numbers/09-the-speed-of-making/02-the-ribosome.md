@@ -15,7 +15,7 @@ The speed has been measured many times in *E. coli*, and the answer is near 20 a
 
 *Result.* One ribosome adds about 12 to 21 amino acids a second, rising with the growth rate. In a fast-growing cell the rate is close to 20 amino acids a second, at \qty{37}{°C}.
 
-*Rules out.* It rules out the idea that a ribosome runs at one fixed speed for all cells. The speed is set by the state of the cell, not by the ribosome alone.
+*Rules out.* It rules out the idea that a ribosome runs at one fixed speed for all cells. The speed is set by the state of the cell, not by the ribosome by itself.
 
 *Open.* The figure is an average over all the proteins a cell makes. A single ribosome on a single message can pause at a hard spot, so the instant rate varies around the average.
 :::

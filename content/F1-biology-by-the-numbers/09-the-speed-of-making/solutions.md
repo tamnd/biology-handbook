@@ -27,7 +27,7 @@ At 20 amino acids a second, $t = \qty{300}{aa} / \qty{20}{aa/s} = \qty{15}{s}$. 
 :::
 
 ::: answer chk:f1-09-rate-varies
-The ribosome's speed is set by the state of the cell, not by the ribosome alone. A fast-growing cell holds more of the parts and energy a ribosome needs for each step, so each step is quicker, up to about 20 amino acids a second; a slow cell runs them nearer 12. Write the number with its condition: "about 20 a second in a fast-growing *E. coli* at body temperature".
+The ribosome's speed is set by the state of the cell, not by the ribosome by itself. A fast-growing cell holds more of the parts and energy a ribosome needs for each step, so each step is quicker, up to about 20 amino acids a second; a slow cell runs them nearer 12. Write the number with its condition: "about 20 a second in a fast-growing *E. coli* at body temperature".
 :::
 
 ::: answer chk:f1-09-order
@@ -136,7 +136,7 @@ A rate sets a floor under the time for one machine: one fork cannot copy the loo
 
 ::: solution exr:f1-09-one-fork
 1. $t = \qty{4.6e6}{nt} / \qty{1000}{nt/s} = \qty{4600}{s}$, which is $4600/60 \approx \qty{77}{min}$.
-2. No. One fork needs about 77 minutes, far longer than the 20-minute division time, so one fork alone cannot keep up.
+2. No. One fork needs about 77 minutes, far longer than the 20-minute division time, so one fork by itself cannot keep up.
 :::
 
 ::: answer exr:f1-09-two-forks

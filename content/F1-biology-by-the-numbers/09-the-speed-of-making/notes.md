@@ -8,7 +8,7 @@ title: Notes
 2. The *E. coli* cell divides in 20 minutes but takes 40 to copy its DNA, and it escapes the clash by starting the next copy before the last is done. Can you think of another task in daily life where a new round begins before the old one ends, so the work never stops? What does that overlap cost?
 3. Every rate in this chapter comes with an organism and a condition, and changes with how fast the cell grows. Why is a speed with no condition attached almost useless? When you read "a ribosome adds 20 amino acids a second", what three things should you ask before you trust it?
 
-One thing to try with a friend: each of you threads beads onto a string for one minute and counts your beads, then you join in a line and pass one string along, each adding a bead in turn. Does the line of two beat one person working alone? A cell runs many ribosomes on one message for exactly this reason, and the home lab of @sec:the-assembly-line takes the measurement further.
+One thing to try with a friend: each of you threads beads onto a string for one minute and counts your beads, then you join in a line and pass one string along, each adding a bead in turn. Does the line of two beat one person working on their own? A cell runs many ribosomes on one message for exactly this reason, and the home lab of @sec:the-assembly-line takes the measurement further.
 
 ## History
 

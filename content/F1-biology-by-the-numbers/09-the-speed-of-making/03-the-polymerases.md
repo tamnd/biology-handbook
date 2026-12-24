@@ -14,7 +14,7 @@ Why do the two copying lines run faster than the protein line? Part of the answe
 
 The rates let you time any copying job. A gene of average length is copied into a messenger RNA of about 1000 nucleotides, so the RNA polymerase takes about 17 seconds over it, close to the 15 seconds the ribosome then needs to translate the 300-amino-acid protein the message encodes. Transcription and translation of one gene take a few tens of seconds together. The genome is a far larger job, and the next section times it.
 
-::: principle prin:f1-09-rates (The making-machines of a cell run at measured, fixed rates) {scope="the ribosome and polymerases of bacteria such as E. coli at body temperature; the rates rise with growth rate and fall in the cold" evidence=ev:f1-09-ribosome-rate}
+::: principle prin:f1-09-rates (The making-machines of a cell run at measured, fixed rates) {scope="the ribosome and polymerases of bacteria such as *E. coli* at body temperature; the rates rise with growth rate and fall in the cold" evidence=ev:f1-09-ribosome-rate}
 Each assembly line of a cell adds monomers to a growing chain at a roughly fixed rate: a ribosome at about 20 amino acids a second, an RNA polymerase at about 40 to 80 nucleotides a second, and a DNA polymerase at about 500 to 1000 nucleotides a second in a fast-growing bacterium. The time to build a chain is its length divided by this rate. A cell cannot run one machine faster than its rate, so to build faster it runs more machines at once.
 :::
 

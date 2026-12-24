@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-biology-by-the-numbers/09-the-speed-of-making/solutions.md
-source_hash: 9cda5357
+source_hash: b0b9ac04
 translator: agent:f1-ch09
 reviewed_by: ""
 ---

@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- A cell builds its large molecules on assembly lines. The **synthesis rate** is the number of monomers a machine adds to a growing chain each second, and the time to build a chain of $N$ monomers is the length divided by the rate, $t = N/k$ (@sec:the-assembly-line, @eq:f1-09-build-time).
+- A cell builds its large molecules on assembly lines. The [[synthesis-rate]] is the number of monomers a machine adds to a growing chain each second, and the time to build a chain of $N$ monomers is the length divided by the rate, $t = N/k$ (@sec:the-assembly-line, @eq:f1-09-build-time).
 - A ribosome of a fast-growing *E. coli* adds about 20 amino acids a second (@ev:f1-09-ribosome-rate). So a typical protein of 300 amino acids is built in about 15 seconds, and even a long one in a minute or two (@est:f1-09-translate).
 - The two copying lines run faster. An RNA polymerase adds about 40 to 80 nucleotides a second, and a DNA polymerase about 500 to 1000 nucleotides a second at the fork in a fast bacterium (@prin:f1-09-rates). The three machines span more than a factor of fifty.
 - One replication fork would need about 77 minutes to copy the *E. coli* loop of 4.6 million base pairs, so the cell uses two forks from one origin and copies it in about 40 minutes, close to the measured round (@est:f1-09-one-fork, @est:f1-09-two-forks).

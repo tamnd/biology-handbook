@@ -127,6 +127,6 @@ A human genome is about \qty{3.2e9}{} base pairs. One fork copies at about \qty{
 A fast *E. coli* divides in about \qty{1200}{s}. In that time it must build a full second copy of itself.
 
 1. One typical protein takes about \qty{15}{s} to build on one ribosome. How many proteins could a single ribosome build, one after another, in one division time?
-2. The cell needs about \qty{3e6}{} proteins. How many ribosomes, each working alone one protein at a time, would it take to build them all in one division? Compare with your answer to @exr:f1-09-ribosome-count.
+2. The cell needs about \qty{3e6}{} proteins. How many ribosomes, each building one protein at a time, would it take to build them all in one division? Compare with your answer to @exr:f1-09-ribosome-count.
 3. In one or two sentences, say why counting whole proteins in series gives the same number as counting amino-acid bonds, and what this tells you about the floor under the division time.
 :::

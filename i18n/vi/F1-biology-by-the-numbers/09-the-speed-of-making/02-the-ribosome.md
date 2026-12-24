@@ -1,7 +1,7 @@
 ---
 title: Ribosome
 source: content/F1-biology-by-the-numbers/09-the-speed-of-making/02-the-ribosome.md
-source_hash: 23cce0f2
+source_hash: af5fe6d0
 translator: agent:f1-ch09
 reviewed_by: ""
 ---
