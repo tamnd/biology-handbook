@@ -1,0 +1,11 @@
+title: Chen chúc
+source: content/F1-biology-by-the-numbers/06-crowds/chapter.yaml
+source_hash: 95064e51
+translator: agent:f1-ch06
+reviewed_by: ""
+budget: 30
+concepts: [macromolecular-crowding]
+figures: [f1-06-opening-plate, f1-06-chapter-map, f1-06-concentration, f1-06-room-left, f1-06-spacing, f1-06-crowd-path, f1-06-summary]
+sims: []
+data: []
+sources: [zimmerman1991, ellis2001, milo2015, phillips2012, bremer1996, milo2013, elowitz1999, goodsell1991]

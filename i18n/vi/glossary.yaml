@@ -629,6 +629,16 @@ entries:
     home: S16
     source: university textbooks
     note: polysaccharide is also in use
+  - en: glycosidic bond
+    vi: liên kết glycoside
+    home: F3
+    source: university textbooks
+    note: the bond that joins one sugar to the next; it is an acetal
+  - en: phosphodiester bond
+    vi: liên kết phosphodiester
+    home: F3
+    source: university textbooks
+    note: the bond that joins one nucleotide to the next in DNA and RNA; it is a double ester of phosphate
   - en: glucose
     vi: glucose
     home: S16
@@ -1291,6 +1301,48 @@ entries:
     home: F3
     source: university textbooks
     note: an atom or a molecule with one unpaired electron
+  - en: oxidation level
+    vi: mức oxi hoá
+    home: F3
+    source: university textbooks
+    note: the count of a carbon's bonds to more electronegative atoms minus its bonds to hydrogen; the organic form of the oxidation number
+  - en: hydride transfer
+    vi: chuyển hydride
+    home: F3
+    source: university textbooks
+    note: a redox step in which a hydride, a hydrogen with its pair of electrons, moves from a donor carbon to an acceptor
+  - en: nicotinamide adenine dinucleotide
+    vi: nicotinamide adenine dinucleotide
+    home: F3
+    source: university textbooks
+    kept: true
+    note: NAD, the main carrier of the hydride in the cell; the name and the abbreviations NAD, NADH and NADPH are kept
+  - en: flavin
+    vi: flavin
+    home: F3
+    source: university textbooks
+    kept: true
+    note: a redox carrier made from riboflavin, as FAD and FMN, that can move its electrons one at a time
+  - en: homolysis
+    vi: sự phân cắt đồng li
+    home: F3
+    source: university textbooks
+    note: the even breaking of a bond, one electron to each atom, which makes two radicals
+  - en: radical chain
+    vi: chuỗi gốc tự do
+    home: F3
+    source: university textbooks
+    note: a run of reactions in which each step makes a new radical that drives the next; initiation, propagation and termination
+  - en: reactive oxygen species
+    vi: dạng oxy phản ứng
+    home: F3
+    source: university textbooks
+    note: a reactive molecule made by reducing oxygen part of the way, such as superoxide, hydrogen peroxide and the hydroxyl radical
+  - en: antioxidant
+    vi: chất chống oxi hoá
+    home: F3
+    source: university textbooks
+    note: a molecule that ends a radical chain by giving a hydrogen atom to a chain-carrying radical and becoming a settled radical itself
   - en: condensation reaction
     vi: phản ứng ngưng tụ
     home: F3
@@ -1496,6 +1548,11 @@ entries:
     home: C1
     source: university textbooks
     note: the crowded state of the cytosol, where the macromolecules fill a fifth to a third of the volume
+  - en: macromolecular crowding
+    vi: sự chen chúc đại phân tử
+    home: F1
+    source: university textbooks
+    note: the same crowded state seen through the numbers, where the big molecules sit only a few nanometres apart
   - en: nucleus
     vi: nhân
     home: S9
