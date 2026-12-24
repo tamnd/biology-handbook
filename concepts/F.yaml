@@ -80,7 +80,7 @@
   term:
     en: doubling time
     vi: thời gian nhân đôi
-  home: F1/12-growth
+  home: F1/12-growth/02-what-doubling-means
   prerequisites: [exponential-growth]
 - id: genome-size
   term:
