@@ -1,0 +1,17 @@
+---
+title: Across scales
+---
+
+Two threads run through this chapter. The first is the counted, two-electron redox that a cell runs on: the oxidation level of a carbon, its rise and fall, and the hydride that NAD and the flavins carry. The second is the one-electron chemistry of the radical: the even break of a bond, the chain, and oxygen. The two meet in the flavin, which can split the two-electron coin, and in oxygen, which the cell both lives on and must guard against. This section lines up the scales so both threads are plain.
+
+At the smallest scale is one bond and its electrons. A carbon-to-hydrogen bond can break two ways. If both electrons leave together, as a hydride, the carbon is oxidised by two and a carrier takes the pair: this is the whole of the first half of the chapter. If the bond breaks evenly, one electron to each side, two radicals form: this is the whole of the second half. One bond, two ways to break, the two threads of the chapter.
+
+Step up to one group and one carbon. Read the oxidation level off the drawing: count the bonds to oxygen and nitrogen, take away the bonds to hydrogen. A carbon low on the ladder is rich in hydrogen, a carbon high on the ladder is rich in bonds to oxygen. The same carbon that is oxidised by losing a hydride in the counted world can, in the one-electron world, lose a single hydrogen atom to a radical and become a radical itself. The level and the dot are two readings of the same carbon.
+
+Step up to one carrier molecule. NAD carries the hydride whole, two electrons on one ring carbon, and does only the two-electron move. A flavin carries two hydrogens too, but can split them into single electrons and rest as a radical. So the flavin is the hinge: it takes a hydride from NADH on one side and gives single electrons to the chain on the other. Where the two-electron world meets the one-electron world, a flavin stands between them.
+
+Step up to one reaction run many times. A hydride transfer is one clean step, repeated across the thousands of redox steps of metabolism, each counted and each carried. A radical chain is also a repeat, but of a different kind: one initiation drives many propagation steps, and the count of molecules changed is large while the count of radicals stays at one. The cell wants the first repeat and fears the second, and spends antioxidants to cut the second short.
+
+Step up to one large structure, the membrane. A membrane is a sheet of fatty acids, many with double bonds, and it is the place a radical chain does its clearest harm. A single radical pulls a hydrogen from one chain and the chain runs down a row of fats, stiffening and leaking the membrane. Vitamin E sits in the sheet with its ring near the water, ends each chain by giving a hydrogen, and is restored by vitamin C at the surface. The guard is built into the structure it guards.
+
+Step up to the whole living world. Every cell that uses oxygen runs the same two threads. It walks the carbons of food up the oxidation ladder, carries the electrons off as hydrides on NAD and the flavins, and hands them at last to oxygen to make water and ATP [@nelson2021]. In doing so it leaks a steady trickle of reactive oxygen species, and so it carries superoxide dismutase, vitamin E, vitamin C and more to clear them [@mccord1969]. Life in air is a bargain: oxygen is the best electron acceptor on offer, and the price is a radical chemistry that every aerobic cell must hold in check [@mcmurry2016].

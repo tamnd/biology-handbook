@@ -16,11 +16,45 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - One F1 concept now has its home in a section of Volume F1: molecules-per-cell in Chapter 5 Section 4.
 - Chapter 6 of Volume F1 Biology by the Numbers, in English and Vietnamese, with its figures. The volume stays a draft, so this chapter does not ship in a release yet; it ships with the Volume F1 milestone at v0.9.0. Chapter 6, "Crowds", shows that the inside of a cell is not dilute water but a crowd of macromolecules at about 100 to 300 grams per litre, works out the few-nanometre spacing between them, and reads what that crowding does to the speed a molecule moves and to the push toward binding and folding.
 - One F1 concept now has its home in a section of Volume F1: macromolecular-crowding in Chapter 6 Section 2.
+- Chapter 7 of Volume F1 Biology by the Numbers, in English and Vietnamese, with its figures. The volume stays a draft, so this chapter does not ship in a release yet; it ships with the Volume F1 milestone at v0.9.0. Chapter 7, "Surface and volume", shows why a small cell has a large surface for its volume and a large body a small one. It works out the square-cube rule, reads the surface-to-volume ratio as it falls with size, and explains why a cell stays small, why a lung and a gut fold, and why heat loss sets a floor under the size of a warm animal.
+- One F1 concept now has its home in a section of Volume F1: surface-to-volume-scaling in Chapter 7 Section 2. The chapter links surface-to-volume-ratio and diffusion-time with forward markers to their homes in Volume C1, which comes later in reading order.
 
 ### Changed
 
 - Chapter 4 now links fermi-estimate and geometric-mean with a plain marker instead of a forward marker, since Chapter 3 defines both terms in an earlier chapter.
 - Chapter 6 now links molecules-per-cell with a plain marker instead of a forward marker, since Chapter 5 defines the term in an earlier chapter.
+
+## v0.8.12 (2026-12-24)
+
+### Added
+
+- Chapter 16 of Volume F3 Organic Chemistry for Biology, "Who is it", in English and Vietnamese, with its figures. The chapter closes the volume with the question of how a chemist learns what an unknown molecule is. It shows mass spectrometry and the molecular ion that gives the mass, infrared light that reports the bonds, nuclear magnetic resonance and the chemical shift that map the carbon and hydrogen skeleton, chromatography that separates a mixture first, a worked case that puts the methods together, and the same tools at work in biology.
+
+### Changed
+
+- Seven F3 concepts now have their home in a section of Chapter 16: spectroscopy in section "Four questions for an unknown", mass-spectrometry and molecular-ion in "Mass spectrometry", infrared-spectroscopy in "Infrared light", nuclear-magnetic-resonance and chemical-shift in "Nuclear magnetic resonance", and chromatography in "Chromatography".
+- Chapter 16 links condensation-reaction with a plain marker instead of a forward marker, since Chapter 15 defines the term in an earlier chapter.
+
+## v0.8.11 (2026-12-24)
+
+### Added
+
+- Chapter 15 of Volume F3 Organic Chemistry for Biology, "The molecules of life", in English and Vietnamese, with its figures. The chapter gathers the whole volume into the four families of large molecules the cell builds. It shows the monomer and the polymer, the condensation reaction that joins units with the loss of water and the hydrolysis that cuts them, then the glycosidic bond of carbohydrates, the ester of a fatty acid and the bilayer it builds, the peptide bond of proteins, and the phosphodiester bond of nucleic acids.
+
+### Changed
+
+- Six F3 concepts now have their home in a section of Chapter 15: monomer and polymer in section "The unit and the chain", condensation-reaction in "Join with water, cut with water", glycosidic-bond in "Carbohydrates, chains of sugars", fatty-acid in "Lipids, fatty acids and the bilayer", and phosphodiester-bond in "Nucleotides and the phosphodiester bond".
+- Chapter 15 links redox-reaction with a plain marker instead of a forward marker, since Volume F2 defines the term in an earlier volume.
+
+## v0.8.10 (2026-12-24)
+
+### Added
+
+- Chapter 14 of Volume F3 Organic Chemistry for Biology, "Redox and radicals", in English and Vietnamese, with its figures. The chapter teaches oxidation and reduction in organic and biological chemistry, and the radical as a second way a bond breaks. It shows how to count the oxidation level of a carbon, oxidation as loss and reduction as gain of that level, the redox reactions of life, the hydride as the two-electron currency carried by NAD and flavin, then the radical with its unpaired electron, homolysis and the radical chain, why oxygen makes reactive species, and the antioxidant that stops a chain.
+
+### Changed
+
+- Nine F3 concepts now have their home in a section of Chapter 14: oxidation-level in section "Counting the oxidation level", hydride-transfer, nad and flavin in "The hydride currency", radical and homolysis in "The unpaired electron", radical-chain in "The radical chain", reactive-oxygen-species in "Oxygen and its reactive species", and antioxidant in "The antioxidant". The concepts radical and hydride-transfer moved from a promise record to their section home.
 
 ## v0.8.9 (2026-12-24)
 
@@ -120,6 +154,14 @@ All notable changes to the handbook are recorded in this file. The versions foll
 ### Changed
 
 - Fifteen F3 concepts now have their home in a section of Volume F3 instead of a promise record. In Chapter 1 these are tetravalent-carbon, in section "Four bonds", catenation in "Chains, rings and branches", constitutional-isomer in "The same formula, many forms", and hybridisation in "Double and triple bonds". In Chapter 2, skeletal-formula and condensed-formula, both in "The shorthand of chemists". In Chapter 3, functional-group, hydroxyl-group, carboxyl-group, amino-group, thiol-group and phosphate-group, one to each section. In Chapter 4, conformation in "The turning chain", chair-conformation in "The chair of glucose", and cis-trans-isomerism in "The kink of a cis bond".
+
+## v0.8.0 (2026-12-24)
+
+This is the milestone release for Volume F3 Organic Chemistry for Biology. All 16 chapters are written, with their figures in English and Vietnamese, and the volume passes every check with no fault.
+
+### Added
+
+- Volume F3 Organic Chemistry for Biology is complete at 16 chapters. It runs from carbon and its four bonds, through reading the drawings, functional groups, chains that turn, left and right, acids and bases again, the curved arrow, substitution, elimination and addition, the carbonyl group, acyl transfer, carbon beside a carbonyl, nitrogen and aromatic rings, redox and radicals, the four families of large molecules, to the methods that tell what an unknown molecule is. A reader who finishes can read any skeletal formula a biochemistry text draws, name the functional groups on it, push a curved arrow to show where the electrons go, and say what reaction each group does.
 
 ## v0.7.4 (2026-12-23)
 

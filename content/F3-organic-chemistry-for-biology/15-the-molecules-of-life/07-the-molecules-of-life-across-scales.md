@@ -1,0 +1,19 @@
+---
+title: Across scales
+---
+
+One plan runs through this chapter. A small unit joins the chain by a condensation that loses water, and water cuts it back by hydrolysis. The four families differ in the unit and the bond, but not in the plan. This section lines up the scales, from one bond to the whole living world, so the one plan is plain. @fig:f3-15-four-families sets the four families side by side.
+
+At the smallest scale is one bond. The glycosidic bond, the ester, the peptide bond and the phosphodiester bond are each made by forming a bond and losing a water, and each is cut by adding water back. At this scale the chapter is one condensation and one hydrolysis, the same arrows the reader drew in Chapters 10 and 11, run forward to build and backward to break.
+
+Step up to one unit. A sugar, a fatty acid, an amino acid and a nucleotide are each a small molecule of the earlier chapters, carrying groups the reader can name. A sugar is a carbonyl and many hydroxyls. A fatty acid is a carboxyl on a greasy chain. An amino acid is an amino group and a carboxyl on one carbon, with a side chain of the functional groups of Chapter 3. A nucleotide is a flat aromatic ring and a phosphate on a sugar. No unit needs a group the reader has not met.
+
+Step up to one chain. Join the units and the chain takes a shape that the single unit does not have. A chain of sugar coils or packs into a grain or a fibre. A protein folds, led by its side chains, into one set shape that does one job. A strand of DNA pairs with a second strand into the double helix. At this scale the macromolecule is more than its units: its size and its shape decide what it does, which is why Staudinger's giant molecule was a new idea and not a small one [@staudinger1920].
+
+Step up to one assembly of the cell. The lipids need no chain at all. Each lipid has a charged head and greasy tails, and the push of water lines them up, tails to tails, into the bilayer of a membrane [@gorter1925]. Here the plan bends: a lipid assembly is held not by a condensation bond between the units but by the shape of the molecule and the water around it. The membrane shows that a cell builds some of its parts by bonds and some by the plain forces of F2.
+
+Step up to the whole cell and the living world. Every cell stores energy in the glycosidic bonds of a sugar chain and the esters of a fat, holds its working parts as proteins strung on peptide bonds, wraps itself in a lipid bilayer, and keeps its code in the phosphodiester backbone of DNA. The same two reactions build and break all of them, with an enzyme to set the speed. Life did not invent a new chemistry for each family. It took a short list of moves, the moves of this volume, and used them again and again on larger and larger molecules [@mcmurry2016]. That is the reading this chapter set out to give.
+
+::: figure fig:f3-15-four-families {fig=f3-15-four-families width=1 alt="A table with four rows, one per family, and four columns. The columns are headed family, unit, bond, and the chapter of the bond. Row one: carbohydrates, a sugar, the glycosidic bond, the acetal of Chapter 10. Row two: lipids, a fatty acid, the ester, the acyl transfer of Chapter 11. Row three: proteins, an amino acid, the peptide bond, the amide of Chapter 11. Row four: nucleic acids, a nucleotide, the phosphodiester bond, a double ester of Chapter 11. A note across the foot reads every bond is formed by condensation, losing water, and cut by hydrolysis, adding water. A caption reads four families, four units, four bonds, one plan."}
+The four families side by side. Each has its own unit and its own bond, but every bond is a group from an earlier chapter: the glycosidic bond is an acetal, the ester and the peptide bond are acyl transfers, and the phosphodiester bond is a double ester. Every bond is formed by condensation and cut by hydrolysis. One plan builds and breaks all four.
+:::

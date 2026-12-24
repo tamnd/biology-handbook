@@ -1,0 +1,11 @@
+title: Bề mặt và thể tích
+source: content/F1-biology-by-the-numbers/07-surface-to-volume/chapter.yaml
+source_hash: b3020212
+translator: agent:f1-ch07
+reviewed_by: ""
+budget: 30
+concepts: [surface-to-volume-scaling]
+figures: [f1-07-opening-plate, f1-07-chapter-map, f1-07-square-and-cube, f1-07-cube-split, f1-07-ratio-falls, f1-07-fold-and-branch, f1-07-summary]
+sims: []
+data: []
+sources: [galilei1638, schmidtnielsen1984, milo2015, phillips2012, helander2014, gehr1978]

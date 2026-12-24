@@ -58,6 +58,12 @@
     vi: số phân tử mỗi tế bào
   home: F1/05-counting-molecules/04-from-molar-to-copies
   prerequisites: [concentration, cell-size]
+- id: surface-to-volume-scaling
+  term:
+    en: surface-to-volume scaling
+    vi: sự thay đổi tỉ lệ bề mặt trên thể tích theo kích thước
+  home: F1/07-surface-to-volume/02-surface-over-volume
+  prerequisites: [surface-to-volume-ratio, order-of-magnitude, ladder-of-sizes]
 - id: macromolecular-crowding
   term:
     en: macromolecular crowding
@@ -1029,35 +1035,158 @@
     vi: pyrimidin
   home: F3/13-nitrogen-and-aromatic-rings/06-the-bases-of-dna-and-rna
   prerequisites: [heterocycle]
+- id: oxidation-level
+  term:
+    en: oxidation level
+    vi: mức oxi hoá
+  forms:
+    en: [oxidation levels]
+  home: F3/14-redox-and-radicals/01-counting-the-oxidation-level
+  prerequisites: [redox-reaction, oxidation-number, electronegativity]
+- id: hydride-transfer
+  term:
+    en: hydride transfer
+    vi: chuyển hydride
+  forms:
+    en: [hydride transfers, hydride]
+  home: F3/14-redox-and-radicals/04-the-hydride-currency
+  prerequisites: [redox-reaction, oxidation-level]
+- id: nad
+  term:
+    en: nicotinamide adenine dinucleotide
+    vi: nicotinamide adenine dinucleotide
+  forms:
+    en: [NAD, NADH, 'NAD+', NADP, NADPH]
+  home: F3/14-redox-and-radicals/04-the-hydride-currency
+  prerequisites: [hydride-transfer]
+- id: flavin
+  term:
+    en: flavin
+    vi: flavin
+  forms:
+    en: [flavins, FAD, FADH2, FMN]
+  home: F3/14-redox-and-radicals/04-the-hydride-currency
+  prerequisites: [hydride-transfer]
 - id: radical
   term:
     en: radical
     vi: gốc tự do
-  home: F3/14-redox-and-radicals
+  forms:
+    en: [radicals, free radical, free radicals]
+  home: F3/14-redox-and-radicals/05-the-unpaired-electron
   prerequisites: [covalent-bond]
-- id: hydride-transfer
+- id: homolysis
   term:
-    en: hydride transfer
-  home: F3/14-redox-and-radicals
-  prerequisites: [redox-reaction]
+    en: homolysis
+    vi: sự phân cắt đồng li
+  forms:
+    en: [homolytic, heterolysis]
+  home: F3/14-redox-and-radicals/05-the-unpaired-electron
+  prerequisites: [radical, covalent-bond]
+- id: radical-chain
+  term:
+    en: radical chain
+    vi: chuỗi gốc tự do
+  forms:
+    en: [radical chains, chain reaction]
+  home: F3/14-redox-and-radicals/06-the-radical-chain
+  prerequisites: [radical, homolysis]
+- id: reactive-oxygen-species
+  term:
+    en: reactive oxygen species
+    vi: dạng oxy phản ứng
+  forms:
+    en: [ROS, reactive oxygen]
+  home: F3/14-redox-and-radicals/07-oxygen-and-reactive-species
+  prerequisites: [radical, radical-chain]
+- id: antioxidant
+  term:
+    en: antioxidant
+    vi: chất chống oxi hoá
+  forms:
+    en: [antioxidants]
+  home: F3/14-redox-and-radicals/08-the-antioxidant
+  prerequisites: [radical-chain, reactive-oxygen-species]
+- id: monomer
+  term:
+    en: monomer
+    vi: đơn phân
+  home: F3/15-the-molecules-of-life/01-the-unit-and-the-chain
+  prerequisites: [covalent-bond]
+  first_met: S16
+- id: polymer
+  term:
+    en: polymer
+    vi: polymer
+  home: F3/15-the-molecules-of-life/01-the-unit-and-the-chain
+  prerequisites: [monomer]
+  first_met: S16
 - id: condensation-reaction
   term:
     en: condensation reaction
     vi: phản ứng ngưng tụ
-  home: F3/15-the-molecules-of-life
-  prerequisites: [acyl-transfer]
+  home: F3/15-the-molecules-of-life/02-join-with-water-cut-with-water
+  prerequisites: [dehydration, acyl-transfer]
+- id: glycosidic-bond
+  term:
+    en: glycosidic bond
+    vi: liên kết glycoside
+  home: F3/15-the-molecules-of-life/03-carbohydrates-chains-of-sugars
+  prerequisites: [acetal, condensation-reaction]
+- id: fatty-acid
+  term:
+    en: fatty acid
+    vi: acid béo
+  home: F3/15-the-molecules-of-life/04-lipids-fatty-acids-and-the-bilayer
+  prerequisites: [carboxyl-group]
+- id: phosphodiester-bond
+  term:
+    en: phosphodiester bond
+    vi: liên kết phosphodiester
+  home: F3/15-the-molecules-of-life/06-nucleotides-and-the-phosphodiester-bond
+  prerequisites: [ester, phosphate-group, condensation-reaction]
 - id: spectroscopy
   term:
     en: spectroscopy
     vi: phổ học
-  home: F3/16-who-is-it
+  home: F3/16-who-is-it/01-four-questions-for-an-unknown
   prerequisites: []
+- id: mass-spectrometry
+  term:
+    en: mass spectrometry
+    vi: khối phổ
+  home: F3/16-who-is-it/02-mass-spectrometry
+  prerequisites: [covalent-bond]
+- id: molecular-ion
+  term:
+    en: molecular ion
+    vi: ion phân tử
+  home: F3/16-who-is-it/02-mass-spectrometry
+  prerequisites: [mass-spectrometry]
+- id: infrared-spectroscopy
+  term:
+    en: infrared spectroscopy
+    vi: phổ hồng ngoại
+  home: F3/16-who-is-it/03-infrared-light
+  prerequisites: [spectroscopy, functional-group]
 - id: nuclear-magnetic-resonance
   term:
     en: nuclear magnetic resonance
     vi: cộng hưởng từ hạt nhân
-  home: F3/16-who-is-it
+  home: F3/16-who-is-it/04-nuclear-magnetic-resonance
   prerequisites: [spectroscopy]
+- id: chemical-shift
+  term:
+    en: chemical shift
+    vi: độ dịch chuyển hoá học
+  home: F3/16-who-is-it/04-nuclear-magnetic-resonance
+  prerequisites: [nuclear-magnetic-resonance]
+- id: chromatography
+  term:
+    en: chromatography
+    vi: sắc ký
+  home: F3/16-who-is-it/05-chromatography
+  prerequisites: [functional-group]
 
 # F4 Experiments and Statistics
 - id: control-group
@@ -1177,12 +1306,6 @@
     en: centrifugation
     vi: li tâm
   home: F7/05-spinning
-  prerequisites: []
-- id: chromatography
-  term:
-    en: chromatography
-    vi: sắc kí
-  home: F7/06-columns
   prerequisites: []
 - id: gel-electrophoresis
   term:
