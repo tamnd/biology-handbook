@@ -58,6 +58,12 @@
     vi: số phân tử mỗi tế bào
   home: F1/05-counting-molecules/04-from-molar-to-copies
   prerequisites: [concentration, cell-size]
+- id: surface-to-volume-scaling
+  term:
+    en: surface-to-volume scaling
+    vi: sự thay đổi tỉ lệ bề mặt trên thể tích theo kích thước
+  home: F1/07-surface-to-volume/02-surface-over-volume
+  prerequisites: [surface-to-volume-ratio, order-of-magnitude, ladder-of-sizes]
 - id: macromolecular-crowding
   term:
     en: macromolecular crowding

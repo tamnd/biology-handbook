@@ -16,6 +16,8 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - One F1 concept now has its home in a section of Volume F1: molecules-per-cell in Chapter 5 Section 4.
 - Chapter 6 of Volume F1 Biology by the Numbers, in English and Vietnamese, with its figures. The volume stays a draft, so this chapter does not ship in a release yet; it ships with the Volume F1 milestone at v0.9.0. Chapter 6, "Crowds", shows that the inside of a cell is not dilute water but a crowd of macromolecules at about 100 to 300 grams per litre, works out the few-nanometre spacing between them, and reads what that crowding does to the speed a molecule moves and to the push toward binding and folding.
 - One F1 concept now has its home in a section of Volume F1: macromolecular-crowding in Chapter 6 Section 2.
+- Chapter 7 of Volume F1 Biology by the Numbers, in English and Vietnamese, with its figures. The volume stays a draft, so this chapter does not ship in a release yet; it ships with the Volume F1 milestone at v0.9.0. Chapter 7, "Surface and volume", shows why a small cell has a large surface for its volume and a large body a small one. It works out the square-cube rule, reads the surface-to-volume ratio as it falls with size, and explains why a cell stays small, why a lung and a gut fold, and why heat loss sets a floor under the size of a warm animal.
+- One F1 concept now has its home in a section of Volume F1: surface-to-volume-scaling in Chapter 7 Section 2. The chapter links surface-to-volume-ratio and diffusion-time with forward markers to their homes in Volume C1, which comes later in reading order.
 
 ### Changed
 
