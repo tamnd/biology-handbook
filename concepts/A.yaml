@@ -60,6 +60,7 @@
 - id: metabolic-rate
   term:
     en: metabolic rate
+    vi: tốc độ trao đổi chất
   home: A3/02-the-price-of-staying-alive
   prerequisites: []
 - id: metabolic-scaling
