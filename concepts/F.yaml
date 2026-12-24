@@ -58,6 +58,12 @@
     vi: số phân tử mỗi tế bào
   home: F1/05-counting-molecules/04-from-molar-to-copies
   prerequisites: [concentration, cell-size]
+- id: surface-to-volume-scaling
+  term:
+    en: surface-to-volume scaling
+    vi: sự thay đổi tỉ lệ bề mặt trên thể tích theo kích thước
+  home: F1/07-surface-to-volume/02-surface-over-volume
+  prerequisites: [surface-to-volume-ratio, order-of-magnitude, ladder-of-sizes]
 - id: macromolecular-crowding
   term:
     en: macromolecular crowding
@@ -1107,24 +1113,86 @@
     en: [antioxidants]
   home: F3/14-redox-and-radicals/08-the-antioxidant
   prerequisites: [radical-chain, reactive-oxygen-species]
+- id: monomer
+  term:
+    en: monomer
+    vi: đơn phân
+  home: F3/15-the-molecules-of-life/01-the-unit-and-the-chain
+  prerequisites: [covalent-bond]
+  first_met: S16
+- id: polymer
+  term:
+    en: polymer
+    vi: polymer
+  home: F3/15-the-molecules-of-life/01-the-unit-and-the-chain
+  prerequisites: [monomer]
+  first_met: S16
 - id: condensation-reaction
   term:
     en: condensation reaction
     vi: phản ứng ngưng tụ
-  home: F3/15-the-molecules-of-life
-  prerequisites: [acyl-transfer]
+  home: F3/15-the-molecules-of-life/02-join-with-water-cut-with-water
+  prerequisites: [dehydration, acyl-transfer]
+- id: glycosidic-bond
+  term:
+    en: glycosidic bond
+    vi: liên kết glycoside
+  home: F3/15-the-molecules-of-life/03-carbohydrates-chains-of-sugars
+  prerequisites: [acetal, condensation-reaction]
+- id: fatty-acid
+  term:
+    en: fatty acid
+    vi: acid béo
+  home: F3/15-the-molecules-of-life/04-lipids-fatty-acids-and-the-bilayer
+  prerequisites: [carboxyl-group]
+- id: phosphodiester-bond
+  term:
+    en: phosphodiester bond
+    vi: liên kết phosphodiester
+  home: F3/15-the-molecules-of-life/06-nucleotides-and-the-phosphodiester-bond
+  prerequisites: [ester, phosphate-group, condensation-reaction]
 - id: spectroscopy
   term:
     en: spectroscopy
     vi: phổ học
-  home: F3/16-who-is-it
+  home: F3/16-who-is-it/01-four-questions-for-an-unknown
   prerequisites: []
+- id: mass-spectrometry
+  term:
+    en: mass spectrometry
+    vi: khối phổ
+  home: F3/16-who-is-it/02-mass-spectrometry
+  prerequisites: [covalent-bond]
+- id: molecular-ion
+  term:
+    en: molecular ion
+    vi: ion phân tử
+  home: F3/16-who-is-it/02-mass-spectrometry
+  prerequisites: [mass-spectrometry]
+- id: infrared-spectroscopy
+  term:
+    en: infrared spectroscopy
+    vi: phổ hồng ngoại
+  home: F3/16-who-is-it/03-infrared-light
+  prerequisites: [spectroscopy, functional-group]
 - id: nuclear-magnetic-resonance
   term:
     en: nuclear magnetic resonance
     vi: cộng hưởng từ hạt nhân
-  home: F3/16-who-is-it
+  home: F3/16-who-is-it/04-nuclear-magnetic-resonance
   prerequisites: [spectroscopy]
+- id: chemical-shift
+  term:
+    en: chemical shift
+    vi: độ dịch chuyển hoá học
+  home: F3/16-who-is-it/04-nuclear-magnetic-resonance
+  prerequisites: [nuclear-magnetic-resonance]
+- id: chromatography
+  term:
+    en: chromatography
+    vi: sắc ký
+  home: F3/16-who-is-it/05-chromatography
+  prerequisites: [functional-group]
 
 # F4 Experiments and Statistics
 - id: control-group
@@ -1244,12 +1312,6 @@
     en: centrifugation
     vi: li tâm
   home: F7/05-spinning
-  prerequisites: []
-- id: chromatography
-  term:
-    en: chromatography
-    vi: sắc kí
-  home: F7/06-columns
   prerequisites: []
 - id: gel-electrophoresis
   term:
