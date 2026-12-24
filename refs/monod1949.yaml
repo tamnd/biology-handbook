@@ -1,0 +1,9 @@
+key: monod1949
+type: article
+authors: [Jacques Monod]
+title: 'The growth of bacterial cultures'
+journal: Annual Review of Microbiology
+year: 1949
+doi: 10.1146/annurev.mi.03.100149.002103
+open: false
+note: The founding account of how a bacterial culture grows, with the lag, the exponential phase and the dependence of the rate on the food supply. Source for the definition of a growth rate and the way to read it from the straight part of a growth curve on a logarithmic axis.
