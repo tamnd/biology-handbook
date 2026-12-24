@@ -1034,12 +1034,44 @@
     en: hydride transfer
   home: F3/14-redox-and-radicals
   prerequisites: [redox-reaction]
+- id: monomer
+  term:
+    en: monomer
+    vi: đơn phân
+  home: F3/15-the-molecules-of-life/01-the-unit-and-the-chain
+  prerequisites: [covalent-bond]
+  first_met: S16
+- id: polymer
+  term:
+    en: polymer
+    vi: polymer
+  home: F3/15-the-molecules-of-life/01-the-unit-and-the-chain
+  prerequisites: [monomer]
+  first_met: S16
 - id: condensation-reaction
   term:
     en: condensation reaction
     vi: phản ứng ngưng tụ
-  home: F3/15-the-molecules-of-life
-  prerequisites: [acyl-transfer]
+  home: F3/15-the-molecules-of-life/02-join-with-water-cut-with-water
+  prerequisites: [dehydration, acyl-transfer]
+- id: glycosidic-bond
+  term:
+    en: glycosidic bond
+    vi: liên kết glycoside
+  home: F3/15-the-molecules-of-life/03-carbohydrates-chains-of-sugars
+  prerequisites: [acetal, condensation-reaction]
+- id: fatty-acid
+  term:
+    en: fatty acid
+    vi: acid béo
+  home: F3/15-the-molecules-of-life/04-lipids-fatty-acids-and-the-bilayer
+  prerequisites: [carboxyl-group]
+- id: phosphodiester-bond
+  term:
+    en: phosphodiester bond
+    vi: liên kết phosphodiester
+  home: F3/15-the-molecules-of-life/06-nucleotides-and-the-phosphodiester-bond
+  prerequisites: [ester, phosphate-group, condensation-reaction]
 - id: spectroscopy
   term:
     en: spectroscopy
