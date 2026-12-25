@@ -1,0 +1,11 @@
+title: Biến thiên là tin tức
+source: content/F4-experiments-and-statistics/07-variation-is-the-news/chapter.yaml
+source_hash: 85e8fd5c
+translator: agent:f4-ch07
+reviewed_by: ""
+budget: 26
+concepts: [variance, standard-deviation, coefficient-of-variation]
+figures: [f4-07-opening-plate, f4-07-chapter-map, f4-07-same-mean-different-spread, f4-07-histogram-sd, f4-07-spread-stays, f4-07-summary]
+sims: []
+data: []
+sources: [fisher1935, ruxton2016, whitlock2020]
