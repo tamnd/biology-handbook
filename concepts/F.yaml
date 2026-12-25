@@ -1232,13 +1232,19 @@
   term:
     en: random assignment
     vi: phân bổ ngẫu nhiên
-  home: F4/03-chance-as-a-tool
+  home: F4/03-chance-as-a-tool/02-let-chance-decide
   prerequisites: [control-group]
+- id: blocking
+  term:
+    en: blocking
+    vi: chia khối
+  home: F4/03-chance-as-a-tool/04-grouping-into-blocks
+  prerequisites: [random-assignment]
 - id: blinding
   term:
     en: blinding
     vi: làm mù
-  home: F4/03-chance-as-a-tool
+  home: F4/03-chance-as-a-tool/05-blind-measurement
   prerequisites: [control-group]
 - id: experimental-unit
   term:
