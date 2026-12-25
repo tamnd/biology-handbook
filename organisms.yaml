@@ -363,6 +363,13 @@
     en: slipper animalcule
     vi: trùng giày
   taxid: 5885
+- id: paris-japonica
+  name: Paris japonica
+  common:
+    en: Japanese canopy plant
+    vi: cây tán Nhật Bản
+  taxid: 49668
+  note: A woodland herb of Japan with the largest genome yet measured in any living thing, about 149 gigabase pairs.
 - id: parus-major
   name: Parus major
   common:
@@ -421,6 +428,13 @@
   other_names: [Eichhornia crassipes]
   marks: [invasive]
   note: lục bình and bèo Nhật Bản are also in use. The NCBI Taxonomy keeps the older name.
+- id: protopterus-aethiopicus
+  name: Protopterus aethiopicus
+  common:
+    en: marbled lungfish
+    vi: cá phổi cẩm thạch
+  taxid: 7886
+  note: An African lungfish with one of the largest animal genomes, about 130 gigabase pairs.
 - id: pseudoryx-nghetinhensis
   name: Pseudoryx nghetinhensis
   common:

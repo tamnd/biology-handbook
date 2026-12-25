@@ -1,0 +1,9 @@
+key: ensembl2024
+type: article
+authors: [Peter W. Harrison, M. Ridwan Amode, Olanrewaju Austine-Orimoloye, Andrey G. Azov, Matthieu Barba, If Barnes, Andrew Berry, Arne Bhai, Simarpreet Kaur Bhurji, Sanjay Boddu, et al.]
+title: 'Ensembl 2024'
+journal: Nucleic Acids Research
+year: 2024
+doi: 10.1093/nar/gkad1049
+open: true
+note: The 2024 release of the Ensembl genome database. Source for the protein-coding gene counts of the species in the onion-test lab, all free to read at ensembl.org.

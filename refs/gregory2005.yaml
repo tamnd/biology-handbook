@@ -1,0 +1,8 @@
+key: gregory2005
+type: database
+authors: [T. Ryan Gregory]
+title: 'Animal Genome Size Database'
+year: 2005
+url: https://www.genomesize.com
+open: true
+note: A curated collection of the C-values and genome sizes of thousands of animals, measured and gathered over many years. Source for the genome sizes of the human, the onion, the lungfish and other species, with each value traced to its measurement. First released in 2005 and updated since.
