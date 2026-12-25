@@ -1,0 +1,12 @@
+key: west1997
+type: article
+authors: [Geoffrey B. West, James H. Brown, Brian J. Enquist]
+title: A general model for the origin of allometric scaling laws in biology
+journal: Science
+volume: 276
+number: 5309
+pages: 122-126
+year: 1997
+doi: 10.1126/science.276.5309.122
+open: false
+note: Derives the three-quarter metabolic slope from the branching supply network of the body, the vessels and airways that feed every cell. Used in the two-thirds debate as the leading theory for why the exponent is near three quarters.
