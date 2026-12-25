@@ -102,7 +102,7 @@ Gene counts across plants and animals sit in a narrow band, from about 14000 to 
 :::
 
 ::: exercise exr:f1-13-amoeba {level=2 kind=context}
-An old table lists an amoeba, *Polychaos dubium*, at over two hundred times the human genome.
+An old table lists an amoeba at over two hundred times the human genome.
 
 1. Should you trust this figure as it stands? Say why or why not in one line.
 2. What would you want before you used it in an argument?

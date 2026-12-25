@@ -412,11 +412,6 @@
   taxid: 5833
   marks: [pathogen]
   note: A parasite that causes malaria, sốt rét.
-- id: polychaos-dubium
-  name: Polychaos dubium
-  taxid: 3139426
-  other_names: [Amoeba dubia]
-  note: An amoeba, once named Amoeba dubia, with an early and unchecked genome measurement of about 670 gigabase pairs.
 - id: pomacea-canaliculata
   name: Pomacea canaliculata
   common:

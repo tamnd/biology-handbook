@@ -1,7 +1,7 @@
 ---
 title: Phép thử hành tây
 source: content/F1-biology-by-the-numbers/13-genomes/04-the-onion-test.md
-source_hash: d98fef8d
+source_hash: a1c8e49c
 translator: agent:f1-ch13
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Kích thước hệ gene trên khắp sự sống, trên một trục lôgarit. 
 Một con người và một hành tây trên hai thước đo. Về DNA, bên trái, hành tây mang khoảng năm lần nhiều hơn. Về số gene, bên phải, hai bên gần nhau. DNA thừa trong hành tây không phải gene thừa, đó là toàn bộ phép thử hành tây. Kích thước hệ gene từ [@gregory2005]; số gene từ [@ensembl2024].
 :::
 
-Hành tây chỉ là khởi đầu. Con cá phổi đốm mang khoảng bốn mươi lần nhiều DNA hơn một con người, con sa giông khoảng sáu lần, và cây rừng *Paris japonica* khoảng năm mươi lần, hệ gene lớn nhất đo được cho tới nay ở bất kì sinh vật sống nào [@gregory2005]. Các bảng cũ hơn liệt một con amip, *Polychaos dubium*, ở hơn hai trăm lần lượng của con người, dù con số đó đo bằng một phương pháp thô từ lâu và chưa bao giờ được kiểm lại bằng một phương pháp hiện đại, nên tốt nhất gạt sang bên như chưa chứng minh. Ngay cả không có nó khoảng trải vẫn rõ: các hệ gene lớn nhất đáng tin thuộc về một con cá và một cây, không phải các loài vật ta xếp là phức tạp nhất.
+Hành tây chỉ là khởi đầu. Con cá phổi đốm mang khoảng bốn mươi lần nhiều DNA hơn một con người, con sa giông khoảng sáu lần, và cây rừng *Paris japonica* khoảng năm mươi lần, hệ gene lớn nhất đo được cho tới nay ở bất kì sinh vật sống nào [@gregory2005]. Các bảng cũ hơn liệt một con amip ở hơn hai trăm lần lượng của con người, dù con số đó đo bằng một phương pháp thô từ lâu và chưa bao giờ được kiểm lại bằng một phương pháp hiện đại, nên tốt nhất gạt sang bên như chưa chứng minh. Ngay cả không có nó khoảng trải vẫn rõ: các hệ gene lớn nhất đáng tin thuộc về một con cá và một cây, không phải các loài vật ta xếp là phức tạp nhất.
 
 Đầu kia của khoảng trải nêu cùng điểm theo chiều ngược. Con cá nóc Nhật, *Takifugu rubripes*, là một động vật có xương sống với một cái não, hai mắt, một xương sống và một gan, tất cả các cơ quan rắc rối của một con cá, và nó chạy toàn bộ cái đó trên một hệ gene khoảng 400 triệu cặp base, khoảng một phần tám lượng của con người, với một số gene gần của một con người [@aparicio2002]. Một con cá nóc không phải phức tạp bằng một phần tám một con người. Nó làm cùng loại việc với ít DNA hơn nhiều, vì nó mang ít hơn nhiều chất độn chèn hệ gene người. Câu đố, được Thomas đặt tên là nghịch lí giá trị C năm 1971, giờ được nêu rõ ràng: kích thước hệ gene không theo sự phức tạp, chẳng ở đầu lớn với hành tây và cá phổi, chẳng ở đầu nhỏ với cá nóc.
 

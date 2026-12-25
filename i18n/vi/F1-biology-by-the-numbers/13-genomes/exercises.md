@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F1-biology-by-the-numbers/13-genomes/exercises.md
-source_hash: 73d6603c
+source_hash: 37c205ba
 translator: agent:f1-ch13
 reviewed_by: ""
 ---
@@ -106,7 +106,7 @@ Số gene trên khắp cây và động vật ngồi trong một dải hẹp, t�
 :::
 
 ::: exercise exr:f1-13-amoeba {level=2 kind=context}
-Một bảng cũ liệt một con amip, *Polychaos dubium*, ở hơn hai trăm lần hệ gene người.
+Một bảng cũ liệt một con amip ở hơn hai trăm lần hệ gene người.
 
 1. Bạn có nên tin con số này như nó đứng không? Nói vì sao có hay không trong một dòng.
 2. Bạn sẽ muốn gì trước khi dùng nó trong một lập luận?
