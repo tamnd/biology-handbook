@@ -86,13 +86,13 @@
   term:
     en: genome size
     vi: kích thước hệ gene
-  home: F1/13-genomes
+  home: F1/13-genomes/01-counting-base-pairs
   prerequisites: []
 - id: c-value
   term:
     en: C-value
     vi: giá trị C
-  home: F1/13-genomes
+  home: F1/13-genomes/03-the-c-value
   prerequisites: [genome-size]
 - id: biomass
   term:

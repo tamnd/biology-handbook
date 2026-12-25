@@ -1,0 +1,11 @@
+title: Hệ gene
+source: content/F1-biology-by-the-numbers/13-genomes/chapter.yaml
+source_hash: adff2f3d
+translator: agent:f1-ch13
+reviewed_by: ""
+budget: 30
+concepts: [genome-size, c-value]
+figures: [f1-13-opening-plate, f1-13-chapter-map, f1-13-genome-sizes, f1-13-onion-vs-human, f1-13-summary]
+sims: []
+data: []
+sources: [gregory2005, ihgsc2001, ensembl2024, aparicio2002, gregory2001, thomas1971, milo2015]
