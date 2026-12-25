@@ -43,6 +43,14 @@ symbols:
     macro: 'V_\mathrm{m}'
     meaning: membrane potential
     volume: C1
+  # Statistics (F4)
+  - latex: 'm'
+    meaning: the number of looks taken at one unit
+    volume: F4
+  - latex: '\sigma^2'
+    macro: '\sigma^2'
+    meaning: the variance of a single measurement
+    volume: F4
 
 #   # Cells and molecules (C1, F2, F5, M1)
 #   - latex: 'c'
