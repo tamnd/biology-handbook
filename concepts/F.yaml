@@ -1249,18 +1249,18 @@
 - id: experimental-unit
   term:
     en: experimental unit
-  home: F4/04-the-unit
+  home: F4/04-the-unit/01-what-gets-the-treatment
   prerequisites: []
 - id: replication
   term:
     en: replication
-  home: F4/04-the-unit
+  home: F4/04-the-unit/02-biological-and-technical
   prerequisites: [experimental-unit]
   first_met: S25
 - id: pseudoreplication
   term:
     en: pseudoreplication
-  home: F4/04-the-unit
+  home: F4/04-the-unit/03-the-common-fault
   prerequisites: [replication, experimental-unit]
 - id: standard-error
   term:
