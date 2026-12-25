@@ -51,6 +51,19 @@ symbols:
     macro: '\sigma^2'
     meaning: the variance of a single measurement
     volume: F4
+  - latex: '\bar{x}'
+    macro: '\bar{x}'
+    meaning: the mean of a sample
+    volume: F4
+  - latex: 's'
+    meaning: standard deviation of a sample
+    volume: F4
+    local:
+      - scope: E2
+        meaning: selection coefficient
+  - latex: 's^2'
+    meaning: the variance of a sample, the mean squared deviation
+    volume: F4
 
 #   # Cells and molecules (C1, F2, F5, M1)
 #   - latex: 'c'
@@ -125,14 +138,14 @@ symbols:
 #     local:
 #       - scope: M1
 #         meaning: fraction of sites with a ligand
-#   - latex: 'n'
-#     meaning: the number of chromosomes in an egg or a sperm; a body cell has 2n
-#     volume: G1
-#     local:
-#       - scope: F1
-#         meaning: amount of substance
-#       - scope: F4
-#         meaning: the number of independent units in a sample
+  - latex: 'n'
+    meaning: the number of chromosomes in an egg or a sperm; a body cell has 2n
+    volume: G1
+    local:
+      - scope: F1
+        meaning: amount of substance
+      - scope: F4
+        meaning: the number of independent units in a sample
 #   - latex: '5'''
 #     macro: '5'''
 #     meaning: the end of a strand of DNA or RNA with a free fifth carbon; a sequence is written from this end

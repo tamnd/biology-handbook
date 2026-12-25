@@ -1,0 +1,11 @@
+# F4, Chapter 7, fig:summary. The chapter on one picture.
+"mean": "trung bình"
+'deviation $x - \bar{x}$': 'độ lệch $x - \bar{x}$'
+"square units": "đơn vị vuông"
+"variance": "phương sai"
+'one $s$': 'một $s$'
+'standard deviation $s$': 'độ lệch chuẩn $s$'
+"original units": "đơn vị gốc"
+"the spread does not shrink as the sample grows": "độ trải không co lại khi mẫu lớn lên"
+"divide by the mean to compare across scales,": "chia cho trung bình để so sánh giữa các thang,"
+"the coefficient of variation": "hệ số biến thiên"

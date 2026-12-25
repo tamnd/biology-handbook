@@ -1276,12 +1276,30 @@
     vi: thiên lệch lấy mẫu
   home: F4/05-taking-a-sample/03-how-a-sample-goes-wrong
   prerequisites: [random-sample]
+- id: variance
+  term:
+    en: variance
+    vi: phương sai
+  home: F4/07-variation-is-the-news/02-the-deviation-and-the-variance
+  prerequisites: [replication]
+- id: standard-deviation
+  term:
+    en: standard deviation
+    vi: độ lệch chuẩn
+  home: F4/07-variation-is-the-news/03-the-standard-deviation
+  prerequisites: [variance]
+- id: coefficient-of-variation
+  term:
+    en: coefficient of variation
+    vi: hệ số biến thiên
+  home: F4/07-variation-is-the-news/05-comparing-spreads
+  prerequisites: [standard-deviation]
 - id: standard-error
   term:
     en: standard error
     vi: sai số chuẩn
   home: F4/08-how-sure-are-you
-  prerequisites: [replication]
+  prerequisites: [replication, standard-deviation]
 - id: confidence-interval
   term:
     en: confidence interval
