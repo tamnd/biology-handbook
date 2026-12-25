@@ -131,8 +131,8 @@ Nó tăng khi đại tràng đầy vi khuẩn giữa các lần đi vệ sinh, v
 :::
 
 ::: solution exr:f1-11-bacteria-estimate
-1. $\qty{0.4}{L} = \qty{400}{g}$, nên $\qty{400}{g} \times \qty{1e11}{per gram} = 4 \times 10^{13}$.
-2. $\qty{1}{kg} = \qty{1000}{g}$, nên $\qty{1000}{g} \times \qty{1e11}{per gram} = 1 \times 10^{14}$.
+1. $\qty{0.4}{L} = \qty{400}{g}$, nên $\qty{400}{g} \times \qty{1e11}{1/g} = 4 \times 10^{13}$.
+2. $\qty{1}{kg} = \qty{1000}{g}$, nên $\qty{1000}{g} \times \qty{1e11}{1/g} = 1 \times 10^{14}$.
 3. Thể tích lớn hơn một hệ số $1000 / 400 \approx 2.5$, nên số đếm ra cao khoảng hai đến ba lần.
 :::
 
