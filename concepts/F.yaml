@@ -1209,9 +1209,25 @@
     vi: nhóm đối chứng
   forms:
     en: [control]
-  home: F4/02-compare
+  home: F4/02-compare/01-what-would-have-happened-anyway
   prerequisites: []
   first_met: S25
+- id: blank
+  term:
+    en: blank
+    vi: mẫu trắng
+  forms:
+    en: [blanks]
+  home: F4/02-compare/03-the-blank-and-the-sham
+  prerequisites: [control-group]
+- id: positive-control
+  term:
+    en: positive control
+    vi: đối chứng dương
+  forms:
+    en: [positive controls]
+  home: F4/02-compare/04-the-known-positive
+  prerequisites: [control-group]
 - id: random-assignment
   term:
     en: random assignment
