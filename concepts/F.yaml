@@ -1262,6 +1262,20 @@
     en: pseudoreplication
   home: F4/04-the-unit/03-the-common-fault
   prerequisites: [replication, experimental-unit]
+- id: random-sample
+  term:
+    en: random sample
+    vi: mẫu ngẫu nhiên
+  forms:
+    en: [random samples, simple random sample]
+  home: F4/05-taking-a-sample/02-every-member-a-known-chance
+  prerequisites: []
+- id: sampling-bias
+  term:
+    en: sampling bias
+    vi: thiên lệch lấy mẫu
+  home: F4/05-taking-a-sample/03-how-a-sample-goes-wrong
+  prerequisites: [random-sample]
 - id: standard-error
   term:
     en: standard error

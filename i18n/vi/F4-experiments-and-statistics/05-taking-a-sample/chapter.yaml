@@ -1,0 +1,11 @@
+title: Lấy mẫu
+source: content/F4-experiments-and-statistics/05-taking-a-sample/chapter.yaml
+source_hash: bbb42902
+translator: agent:f4-ch05
+reviewed_by: ""
+budget: 26
+concepts: [random-sample, sampling-bias]
+figures: [f4-05-opening-plate, f4-05-chapter-map, f4-05-frame-and-draw, f4-05-near-the-path, f4-05-bias-stays, f4-05-summary]
+sims: []
+data: []
+sources: [whitlock2020, ruxton2016, cetinkayarundel2024, lazic2018]
