@@ -1,0 +1,30 @@
+code: F4
+title: Experiments and Statistics
+slug: experiments-and-statistics
+description: >-
+  Did the treatment work, or did chance fool you? Biology answers such questions by comparison, and this volume teaches how to make the comparison fair and how to read the result. It starts with the question and the design: name what you compare, change one thing at a time, use chance on purpose, and count the right unit. Then it teaches you to see the data in a plot before any test, to measure how far a result could sit from the truth, and to decide with a permutation test, a p value, a t test and the rest, each built from the same idea. The last chapter is the honest report, where you say what you planned before you looked.
+level: undergraduate
+year: 1
+budget: 420
+prerequisites: [S25]
+math3: [math3:S22]
+physics3: []
+lean_lib: F4
+status: draft
+chapters:
+  - 01-a-fair-question
+  - 02-compare
+  - 03-chance-as-a-tool
+  - 04-the-unit
+  - 05-taking-a-sample
+  - 06-look-first
+  - 07-variation-is-the-news
+  - 08-how-sure-are-you
+  - 09-the-shuffle
+  - 10-the-p-value
+  - 11-two-groups
+  - 12-counts
+  - 13-many-groups
+  - 14-lines
+  - 15-how-many
+  - 16-the-honest-report

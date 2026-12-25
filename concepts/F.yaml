@@ -1195,6 +1195,14 @@
   prerequisites: [functional-group]
 
 # F4 Experiments and Statistics
+- id: fair-test
+  term:
+    en: fair test
+  forms:
+    en: [fair tests]
+  home: F4/01-a-fair-question/02-change-one-thing
+  prerequisites: []
+  first_met: S25
 - id: control-group
   term:
     en: control group
