@@ -17,6 +17,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - Three more F4 concepts now have their home in sections of Chapter 4: experimental-unit in Section 1, replication in Section 2, and pseudoreplication in Section 3. The terms are English only for now.
 - Chapter 5 of Volume F4 Experiments and Statistics, in English and Vietnamese, with its figures. Chapter 5, "Taking a sample", teaches that a sample stands in for a population only when every member has a known chance to be chosen, how a simple random sample gives that, how sampling bias lets the way you collect quietly favour some members and miss others, and why a bigger biased sample gives a confident wrong answer rather than a right one. It ends with drawing places at random so a field survey does not lean on the plots near the path.
 - Two F4 concepts now have their home in a section of Volume F4 Chapter 5: random-sample in Section 2 and sampling-bias in Section 3. The terms carry Vietnamese forms: "mẫu ngẫu nhiên" and "thiên lệch lấy mẫu".
+- Chapter 6 of Volume F4 Experiments and Statistics, in English and Vietnamese, with its figures. Chapter 6, "Look first", teaches that you draw and read the data before any test, that a small sample is best shown as every point, that the median and the quartiles give a middle and a spread that a far value cannot drag, that a box plot draws the five-number summary as one small picture, and that a bar with an error bar can hide the shape so well that four different data sets give the same bar.
 
 ## v0.9.2 (2026-12-24)
 

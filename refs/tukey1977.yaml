@@ -1,0 +1,9 @@
+key: tukey1977
+type: book
+authors: [John W. Tukey]
+title: Exploratory Data Analysis
+publisher: Addison-Wesley
+year: 1977
+isbn: 978-0-201-07616-5
+open: false
+note: The book that set out the box plot and the habit of looking at data before any test.
