@@ -4,6 +4,12 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- Volume F4 Experiments and Statistics now has its skeleton: the volume file, the chapter list of 16 chapters, and the concept promises for the shelf. The volume sits at undergraduate level, year 1, and follows school Volume S25.
+- Chapter 1 of Volume F4 Experiments and Statistics, in English and Vietnamese, with its figures. Chapter 1, "A fair question", teaches that every claim of cause hides a comparison, that a comparison teaches only when the groups differ in one thing and nothing else, that a second cause riding along tangles the result, that a sharp measure must be named before the test, and that an experiment sets the one thing that differs while an observation watches found groups.
+- One F4 concept now has its home in a section of Volume F4: fair-test in Chapter 1 Section 2. The term is English only for now; the Vietnamese edition renders it as "phép thử công bằng".
+
 ## v0.9.2 (2026-12-24)
 
 ### Fixed

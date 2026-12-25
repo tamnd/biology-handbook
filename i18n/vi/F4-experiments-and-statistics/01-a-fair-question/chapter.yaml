@@ -1,0 +1,11 @@
+title: Một câu hỏi công bằng
+source: content/F4-experiments-and-statistics/01-a-fair-question/chapter.yaml
+source_hash: 39c2b88f
+translator: agent:f4-ch01
+reviewed_by: ""
+budget: 26
+concepts: [fair-test]
+figures: [f4-01-opening-plate, f4-01-chapter-map, f4-01-two-groups, f4-01-tangled-cause, f4-01-from-question-to-test, f4-01-summary]
+sims: []
+data: []
+sources: [fisher1935, platt1964, ruxton2016, whitlock2020]
