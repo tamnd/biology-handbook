@@ -68,6 +68,13 @@ symbols:
     macro: '\mathrm{SE}'
     meaning: the standard error of a mean
     volume: F4
+  - latex: 'p'
+    meaning: the probability, with no real effect, of data at least as far from no effect as the data seen
+    volume: F4
+  - latex: '\alpha'
+    macro: '\alpha'
+    meaning: the significance level, the largest p value treated as surprising
+    volume: F4
 
 #   # Cells and molecules (C1, F2, F5, M1)
 #   - latex: 'c'

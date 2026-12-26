@@ -1,0 +1,12 @@
+key: colquhoun2014
+type: article
+authors: [David Colquhoun]
+title: An investigation of the false discovery rate and the misinterpretation of p-values
+journal: Royal Society Open Science
+volume: 1
+number: 3
+year: 2014
+pages: '140216'
+doi: 10.1098/rsos.140216
+open: true
+note: Works the false-discovery arithmetic for biologists and presses the case for replication.

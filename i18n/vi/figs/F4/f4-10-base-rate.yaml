@@ -1,0 +1,12 @@
+# F4, Chapter 10, fig:base-rate. A thousand tests with a low base rate.
+"1,000 tests": "1.000 phép thử"
+"900 do nothing": "900 không có tác dụng"
+"100 work": "100 có tác dụng"
+"45 significant": "45 có ý nghĩa"
+"false alarm": "báo động giả"
+"855 quiet": "855 im lặng"
+"80 significant": "80 có ý nghĩa"
+"true hit": "trúng thật"
+"20 missed": "20 bị bỏ sót"
+"125 significant: 80 hits + 45 false alarms": "125 có ý nghĩa: 80 trúng + 45 báo động giả"
+"45 in every 125 are false, more than a third": "45 trên mỗi 125 là sai, hơn một phần ba"
