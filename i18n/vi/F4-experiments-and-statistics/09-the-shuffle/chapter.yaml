@@ -1,0 +1,11 @@
+title: Phép xáo
+source: content/F4-experiments-and-statistics/09-the-shuffle/chapter.yaml
+source_hash: d1865433
+translator: agent:f4-ch09
+reviewed_by: ""
+budget: 26
+concepts: [permutation-test, null-distribution]
+figures: [f4-09-opening-plate, f4-09-chapter-map, f4-09-the-statistic, f4-09-null-distribution, f4-09-p-value-tail, f4-09-more-shuffles, f4-09-summary]
+sims: []
+data: []
+sources: [fisher1935, ernst2004, whitlock2020]

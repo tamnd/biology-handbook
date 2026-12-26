@@ -1,0 +1,21 @@
+---
+title: How many shuffles
+---
+
+Six seedlings gave twenty deals, few enough to list. Real experiments are larger, and the count of deals grows fast. Ten units split five against five give two hundred and fifty-two deals, still listable. Twenty units split ten against ten give over a hundred and eighty thousand. Forty units give more deals than there are seconds in the age of the universe. You cannot list them, and you do not need to. You take a large random sample of them instead, and the share of that sample as extreme as your result estimates the p value you would have got from the full list.
+
+The recipe changes in one place. Where the small example worked out the statistic for every deal, you now draw a deal at random, many times over: shuffle the labels, score the statistic, and keep count of how often the shuffled statistic reaches as far as the real one. Do this ten thousand times, and the share of the ten thousand that reach your result is your estimate of the p value. Each shuffle is a fresh random split, so the estimate is built the same way as the full count, from a sample of the deals rather than all of them. This is the permutation test as a computer runs it, and it is the form you will use for any sample too large to enumerate.
+
+Because the estimate comes from a sample of deals, it carries a little wobble: run the ten thousand shuffles again with a different start and the share shifts a touch. The wobble is set by how many shuffles you draw, and nothing else. @fig:f4-09-more-shuffles shows the estimate settling as the shuffle count climbs: with a hundred shuffles the estimate bounces about the true value, with ten thousand it sits close, and with a hundred thousand it barely moves. The true value here is the one the full list would give; the shuffles only estimate it, and more shuffles estimate it more sharply.
+
+::: figure fig:f4-09-more-shuffles {fig=f4-09-more-shuffles width=0.85 alt="A plot of the estimated p value up the side against the number of shuffles along the bottom, the bottom axis marked one hundred, one thousand, ten thousand and one hundred thousand on a stretched scale. A flat dashed line runs across at the true p value. Several light dots at one hundred shuffles scatter widely above and below the line; at one thousand the dots sit closer; at ten thousand closer still; at one hundred thousand they sit almost on the line. A shaded band around the line narrows from left to right, showing the spread of the estimate shrinking as the shuffle count grows."}
+The estimate of the p value against the number of shuffles. Each dot is one run of the test. With few shuffles the estimate scatters widely about the true value; as the shuffle count grows the scatter shrinks and the estimate settles onto the line. The band is the spread of the estimate, and it narrows as the square root of the shuffle count.
+:::
+
+The rule behind the narrowing band is the one you met for the spread of a mean in Chapter 8. The wobble of the estimate shrinks as the square root of the number of shuffles, so to halve the wobble you draw four times as many shuffles, and to shrink it tenfold you draw a hundred times as many. This is cheap for a computer, so people draw ten thousand or a hundred thousand shuffles and the wobble falls below anything that would change a decision. The shuffle count is yours to set, and it buys sharpness at a known rate.
+
+::: check chk:f4-09-how-many
+You run a permutation test with one thousand shuffles and the estimate of the p value wobbles by about three in a thousand from run to run. You want to cut that wobble to about three in ten thousand. Roughly how many shuffles should you draw, and why?
+:::
+
+Keep the two cases apart in your mind. When the sample is small enough to list every deal, as with the six seedlings, you get the exact p value with no wobble at all, because you have counted the whole null distribution. When the sample is too large to list, you sample the deals and get an estimate whose sharpness you set by the shuffle count. Either way the logic is the one from the start of the chapter: hold the labels to be arbitrary, score every deal you can, and read your result against them. The shuffle count is a matter of how finely you draw the picture, not of what the picture means.

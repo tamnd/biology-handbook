@@ -1,0 +1,10 @@
+key: ernst2004
+type: article
+authors: [Michael D. Ernst]
+title: 'Permutation Methods: A Basis for Exact Inference'
+journal: Statistical Science
+volume: 19
+year: 2004
+pages: '676-685'
+open: true
+note: A review of the permutation test as a way to get an exact p value with few assumptions, from the shuffling of the labels, and of the computing that made it a practical tool.
