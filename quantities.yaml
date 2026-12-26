@@ -242,6 +242,29 @@
   unit: 1
   home: F2/11-direction
 
+# F4 Experiments and Statistics
+
+- symbol: '\hat{p}'
+  name: sample proportion
+  dim: 1
+  unit: 1
+  home: F4/12-counts
+- symbol: O
+  name: observed count
+  dim: 1
+  unit: 1
+  home: F4/12-counts
+- symbol: E
+  name: expected count
+  dim: 1
+  unit: 1
+  home: F4/12-counts
+- symbol: '\chi^2'
+  name: chi-square statistic
+  dim: 1
+  unit: 1
+  home: F4/12-counts
+
 # F5 Mathematical Models in Biology
 
 - symbol: '\tau'
