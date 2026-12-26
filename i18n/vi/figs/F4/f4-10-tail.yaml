@@ -1,0 +1,6 @@
+# F4, Chapter 10, fig:tail. The p value as the tail of the null distribution.
+"gap between the groups (beats a minute)": "khoảng cách giữa hai nhóm (nhịp mỗi phút)"
+"the gap you saw": "khoảng cách bạn thấy"
+"the p value:": "giá trị p:"
+"share out here": "tỉ lệ nằm ngoài này"
+'320 of 10,000 shuffles reached this far, so $p \approx 0.03$': '320 trong 10.000 lần xáo đạt xa như vậy, nên $p \approx 0.03$'

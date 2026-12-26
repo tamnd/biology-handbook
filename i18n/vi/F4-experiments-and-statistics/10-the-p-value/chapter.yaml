@@ -1,0 +1,11 @@
+title: Giá trị p
+source: content/F4-experiments-and-statistics/10-the-p-value/chapter.yaml
+source_hash: 1f9259d3
+translator: agent:f4-ch10
+reviewed_by: ""
+budget: 26
+concepts: [p-value, significance-level, type-i-error, type-ii-error]
+figures: [f4-10-opening-plate, f4-10-chapter-map, f4-10-tail, f4-10-truth-decision, f4-10-base-rate, f4-10-summary]
+sims: []
+data: []
+sources: [fisher1925, fisher1935, wasserstein2016, ioannidis2005, colquhoun2014, cohen1994, whitlock2020]

@@ -1310,8 +1310,28 @@
   term:
     en: p-value
     vi: giá trị p
-  home: F4/10-the-p-value
+  forms:
+    en: [p value, p values]
+  home: F4/10-the-p-value/01-what-the-p-value-is
   prerequisites: [random-assignment]
+- id: significance-level
+  term:
+    en: significance level
+    vi: mức ý nghĩa
+  home: F4/10-the-p-value/03-the-line-you-draw
+  prerequisites: [p-value]
+- id: type-i-error
+  term:
+    en: type I error
+    vi: sai lầm loại I
+  home: F4/10-the-p-value/04-two-kinds-of-mistake
+  prerequisites: [significance-level]
+- id: type-ii-error
+  term:
+    en: type II error
+    vi: sai lầm loại II
+  home: F4/10-the-p-value/04-two-kinds-of-mistake
+  prerequisites: [significance-level]
 - id: statistical-power
   term:
     en: statistical power

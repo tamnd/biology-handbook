@@ -3747,6 +3747,20 @@ entries:
     home: F4
     source: university textbooks
     note: trị số p is also in use
+  - en: significance level
+    vi: mức ý nghĩa
+    home: F4
+    source: university textbooks
+  - en: type I error
+    vi: sai lầm loại I
+    home: F4
+    source: university textbooks
+    note: sai lầm loại một is also in use
+  - en: type II error
+    vi: sai lầm loại II
+    home: F4
+    source: university textbooks
+    note: sai lầm loại hai is also in use
   - en: statistical power
     vi: lực thống kê
     home: F4
