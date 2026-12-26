@@ -1,0 +1,11 @@
+title: Hai nhóm
+source: content/F4-experiments-and-statistics/11-two-groups/chapter.yaml
+source_hash: bc5add14
+translator: agent:f4-ch11
+reviewed_by: ""
+budget: 26
+concepts: [t-statistic, paired-t-test]
+figures: [f4-11-opening-plate, f4-11-chapter-map, f4-11-signal-over-noise, f4-11-t-vs-normal, f4-11-paired-differences, f4-11-summary]
+sims: []
+data: []
+sources: [student1908, welch1947, whitlock2020]

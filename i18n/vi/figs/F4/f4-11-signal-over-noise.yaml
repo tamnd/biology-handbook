@@ -1,0 +1,7 @@
+# F4, Chapter 11, fig:signal-over-noise. The gap between the means over the scatter within the groups.
+"$\\text{measurement}$": "$\\text{số đo}$"
+"$\\text{gap}$": "$\\text{khoảng cách}$"
+"control": "đối chứng"
+"treated": "điều trị"
+"(a)~strong, $t$ is large": "(a)~mạnh, $t$ lớn"
+"(b)~weak, $t$ is small": "(b)~yếu, $t$ nhỏ"

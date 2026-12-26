@@ -1376,6 +1376,18 @@
     en: [F statistics, F ratio]
   home: F4/13-many-groups/03-the-f-statistic
   prerequisites: [analysis-of-variance, p-value]
+- id: t-statistic
+  term:
+    en: t statistic
+    vi: thống kê t
+  home: F4/11-two-groups/02-building-the-t
+  prerequisites: [standard-error, t-test]
+- id: paired-t-test
+  term:
+    en: paired t test
+    vi: phép kiểm định t ghép cặp
+  home: F4/11-two-groups/05-pairing
+  prerequisites: [t-statistic, blocking]
 
 # F5 Mathematical Models in Biology
 - id: mathematical-model

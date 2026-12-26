@@ -81,6 +81,16 @@ symbols:
   - latex: 'k'
     meaning: the number of groups in a comparison
     volume: F4
+  - latex: 't'
+    meaning: the t statistic, the gap between two means over the standard error of the gap
+    volume: F4
+  - latex: 'd'
+    meaning: the difference within a matched pair
+    volume: F4
+  - latex: '\bar{d}'
+    macro: '\bar{d}'
+    meaning: the mean of the paired differences
+    volume: F4
 
 #   # Cells and molecules (C1, F2, F5, M1)
 #   - latex: 'c'
