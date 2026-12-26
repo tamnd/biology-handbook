@@ -91,6 +91,20 @@ symbols:
     macro: '\bar{d}'
     meaning: the mean of the paired differences
     volume: F4
+  - latex: '\hat{p}'
+    macro: '\hat{p}'
+    meaning: a sample proportion, a count divided by the total it came from
+    volume: F4
+  - latex: 'O'
+    meaning: an observed count in a group or a table cell
+    volume: F4
+  - latex: 'E'
+    meaning: the count expected in a group or a cell under the rule being tested
+    volume: F4
+  - latex: '\chi^2'
+    macro: '\chi^2'
+    meaning: the chi-square statistic, the summed scaled squared gaps between observed and expected counts
+    volume: F4
 
 #   # Cells and molecules (C1, F2, F5, M1)
 #   - latex: 'c'

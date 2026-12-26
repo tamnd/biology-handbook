@@ -1388,6 +1388,18 @@
     vi: phép kiểm định t ghép cặp
   home: F4/11-two-groups/05-pairing
   prerequisites: [t-statistic, blocking]
+- id: proportion
+  term:
+    en: proportion
+    vi: tỉ lệ
+  home: F4/12-counts/01-a-count-is-not-a-measurement
+  prerequisites: [standard-error]
+- id: contingency-table
+  term:
+    en: contingency table
+    vi: bảng liên hợp
+  home: F4/12-counts/03-the-contingency-table
+  prerequisites: [proportion]
 
 # F5 Mathematical Models in Biology
 - id: mathematical-model
