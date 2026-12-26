@@ -1298,13 +1298,13 @@
   term:
     en: standard error
     vi: sai số chuẩn
-  home: F4/08-how-sure-are-you
+  home: F4/08-how-sure-are-you/02-the-standard-error
   prerequisites: [replication, standard-deviation]
 - id: confidence-interval
   term:
     en: confidence interval
     vi: khoảng tin cậy
-  home: F4/08-how-sure-are-you
+  home: F4/08-how-sure-are-you/03-the-confidence-interval
   prerequisites: [standard-error]
 - id: p-value
   term:

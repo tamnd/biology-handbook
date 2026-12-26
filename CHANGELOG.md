@@ -21,6 +21,9 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - Chapter 7 of Volume F4 Experiments and Statistics, in English and Vietnamese, with its figures. Chapter 7, "Variation is the news", teaches that the spread of a group is a fact worth reporting, builds the variance as the mean squared deviation and the standard deviation as its root, shows that the spread of the individuals does not shrink as the sample grows while the uncertainty of the mean does, and uses the coefficient of variation to compare spreads across scales.
 - Three F4 concepts now have their home in a section of Volume F4: variance in Chapter 7 Section 2, standard-deviation in Chapter 7 Section 3, and coefficient-of-variation in Chapter 7 Section 5. The Vietnamese edition renders them as "phương sai", "độ lệch chuẩn" and "hệ số biến thiên". The prerequisite of standard-error now includes standard-deviation.
 - Four symbols enter the registry for Volume F4: the sample mean, the sample variance, the sample standard deviation, and the count of measurements in a sample.
+- Chapter 8 of Volume F4 Experiments and Statistics, in English and Vietnamese, with its figures. Chapter 8, "How sure are you", teaches the difference between the spread of the data and the spread of the mean, builds the standard error as the standard deviation over the root of the sample size, builds the confidence interval and reads its 95 percent as the coverage of the method and not a chance for one interval, and lays down the rule that every error bar must say in its caption what it is.
+- Two F4 concepts now have their homes in sections of Volume F4: standard-error in Chapter 8 Section 2, and confidence-interval in Chapter 8 Section 3.
+- The notation registry gains one F4 statistics symbol used from Chapter 8: the standard error of a mean.
 
 ## v0.9.2 (2026-12-24)
 
