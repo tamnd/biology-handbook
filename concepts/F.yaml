@@ -1352,6 +1352,30 @@
     vi: lực thống kê
   home: F4/15-how-many
   prerequisites: [p-value, standard-error]
+- id: multiple-comparisons
+  term:
+    en: multiple comparisons
+    vi: so sánh bội
+  forms:
+    en: [multiple comparison, multiple testing, multiple comparison problem]
+  home: F4/13-many-groups/01-why-not-many-t-tests
+  prerequisites: [p-value]
+- id: analysis-of-variance
+  term:
+    en: analysis of variance
+    vi: phân tích phương sai
+  forms:
+    en: [ANOVA]
+  home: F4/13-many-groups/02-between-and-within
+  prerequisites: [variance, multiple-comparisons]
+- id: f-statistic
+  term:
+    en: F statistic
+    vi: thống kê F
+  forms:
+    en: [F statistics, F ratio]
+  home: F4/13-many-groups/03-the-f-statistic
+  prerequisites: [analysis-of-variance, p-value]
 
 # F5 Mathematical Models in Biology
 - id: mathematical-model

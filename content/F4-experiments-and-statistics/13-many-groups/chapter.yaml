@@ -1,0 +1,7 @@
+title: Many groups
+budget: 26
+concepts: [multiple-comparisons, analysis-of-variance, f-statistic]
+figures: [f4-13-opening-plate, f4-13-chapter-map, f4-13-false-alarm, f4-13-between-within, f4-13-f-distribution, f4-13-summary]
+sims: []
+data: []
+sources: [fisher1925, fisher1935, snedecor1934, dunn1961, whitlock2020]

@@ -1,0 +1,6 @@
+# F4, Chapter 13, fig:false-alarm. The false-alarm chance climbs with the number of tests.
+"$\\text{number of tests}$": "$\\text{số phép thử}$"
+"$\\text{chance of a false alarm}$": "$\\text{cơ hội báo động giả}$"
+"$\\text{1 test}$": "$\\text{1 phép thử}$"
+"$\\text{6 tests}$": "$\\text{6 phép thử}$"
+"$\\text{14 tests}$": "$\\text{14 phép thử}$"

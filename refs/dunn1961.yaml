@@ -1,0 +1,12 @@
+key: dunn1961
+type: article
+authors: [Olive Jean Dunn]
+title: Multiple Comparisons Among Means
+journal: Journal of the American Statistical Association
+volume: 56
+number: 293
+year: 1961
+pages: 52-64
+doi: 10.1080/01621459.1961.10482090
+open: false
+note: The paper that set out the Bonferroni correction for splitting a significance level across many comparisons, so that a set of tests keeps its overall false-alarm rate.
