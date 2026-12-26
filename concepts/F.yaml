@@ -1306,6 +1306,20 @@
     vi: khoảng tin cậy
   home: F4/08-how-sure-are-you/03-the-confidence-interval
   prerequisites: [standard-error]
+- id: permutation-test
+  term:
+    en: permutation test
+  forms:
+    en: [permutation tests, randomisation test, randomisation tests]
+  home: F4/09-the-shuffle/03-build-the-null-by-shuffling
+  prerequisites: [random-assignment, control-group]
+- id: null-distribution
+  term:
+    en: null distribution
+  forms:
+    en: [null distributions]
+  home: F4/09-the-shuffle/03-build-the-null-by-shuffling
+  prerequisites: [permutation-test]
 - id: p-value
   term:
     en: p-value
