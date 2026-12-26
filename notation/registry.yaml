@@ -64,6 +64,10 @@ symbols:
   - latex: 's^2'
     meaning: the variance of a sample, the mean squared deviation
     volume: F4
+  - latex: '\mathrm{SE}'
+    macro: '\mathrm{SE}'
+    meaning: the standard error of a mean
+    volume: F4
 
 #   # Cells and molecules (C1, F2, F5, M1)
 #   - latex: 'c'

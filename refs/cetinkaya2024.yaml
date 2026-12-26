@@ -1,0 +1,10 @@
+key: cetinkaya2024
+type: book
+authors: [Mine Çetinkaya-Rundel, Johanna Hardin]
+title: Introduction to Modern Statistics
+edition: 2
+publisher: OpenIntro
+year: 2024
+url: https://openintro-ims.netlify.app/
+open: true
+note: An open text that builds the sampling distribution and the confidence interval from simulation first. F4 borrows that order in the chapter on how sure you are.
