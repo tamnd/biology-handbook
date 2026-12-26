@@ -75,6 +75,12 @@ symbols:
     macro: '\alpha'
     meaning: the significance level, the largest p value treated as surprising
     volume: F4
+  - latex: 'F'
+    meaning: the F statistic, the ratio of the between-group to the within-group mean square
+    volume: F4
+  - latex: 'k'
+    meaning: the number of groups in a comparison
+    volume: F4
 
 #   # Cells and molecules (C1, F2, F5, M1)
 #   - latex: 'c'
