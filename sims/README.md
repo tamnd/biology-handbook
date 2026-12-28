@@ -25,6 +25,10 @@ The first pull request of each one adds a row here.
 | Simulation | Chapter | Method | Tests |
 | --- | --- | --- | --- |
 | [`C1/crossing`](C1/crossing/README.md) | C1, 2 | random walk from wall to wall and from the centre of a ball to its surface | the time L²/(2nD) in 1, 2 and 3 dimensions |
+| [`E1/drift-beads`](E1/drift-beads/README.md) | E1, 7 | Wright-Fisher draws of a neutral variant (`lib/wf`) | fixed in 20 percent of the runs from a share of 0.2; the variety falls by 1 - 1/n in each generation |
+| [`E1/selection-ratio`](E1/selection-ratio/README.md) | E1, 5 | two clones with the relative fitness w, with no chance | the ratio is multiplied by exactly w in each generation, in fractions with no rounding |
+| [`E1/luria-delbruck`](E1/luria-delbruck/README.md) | E1, 4 | mutations at random during growth, against mutations that the phage causes | the share with no mutant is e^(-m); the variance over the mean is far above 1, and 1 for the rival |
+| [`E1/breeder`](E1/breeder/README.md) | E1, 6 | additive inheritance with truncation selection | the mean response is h2 times the selection differential |
 
 ## Shared packages
 

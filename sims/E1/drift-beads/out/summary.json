@@ -1,0 +1,15 @@
+{
+  "large_copies": 1000,
+  "paths_at_last_generation": {
+    "large_both_left": 20,
+    "small_fixed": 2,
+    "small_lost": 18
+  },
+  "runs": 10000,
+  "seed": 20270101,
+  "simulated": true,
+  "small_copies": 20,
+  "small_fixed_expected": 0.2,
+  "small_fixed_share": 0.2068,
+  "start": 0.2
+}

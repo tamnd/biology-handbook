@@ -1,0 +1,12 @@
+{
+  "first_generation_above_one_half": {
+    "w_0.95": null,
+    "w_1": null,
+    "w_1.02": 233,
+    "w_1.05": 95,
+    "w_1.2": 26
+  },
+  "generations": 300,
+  "simulated": true,
+  "start": 0.01
+}

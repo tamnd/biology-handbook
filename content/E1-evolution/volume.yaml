@@ -1,0 +1,30 @@
+code: E1
+title: Evolution
+slug: evolution
+description: >-
+  In one dry year the finches of a small island changed the average depth of their beaks, and two people measured almost every bird. This volume explains how such a change works, how changes add up to new species, and how we know that all the living things that we have studied share ancestors. It starts with what changes and what does not, and with the evidence for common descent. Then it takes the causes one at a time: mutation, selection, chance, the choice of mates, sex and help between relatives. It ends with new species, trees, new genes, and evolution that you can watch today in a hospital, a field and a sea. The reader learns to take the claim that a trait is an adaptation, to name its rivals, and to test it with real data.
+level: undergraduate
+year: 1
+budget: 460
+prerequisites: [G1, S23]
+math3: [math3:S21, math3:S22]
+physics3: []
+lean_lib: E1
+status: draft
+chapters:
+  - 01-what-changes
+  - 02-the-idea-of-darwin-and-wallace
+  - 03-evidence-for-common-descent
+  - 04-where-variation-comes-from
+  - 05-selection-in-the-wild
+  - 06-how-selection-moves-a-trait
+  - 07-chance
+  - 08-testing-adaptation
+  - 09-sexual-selection
+  - 10-why-sex
+  - 11-cooperation-and-conflict
+  - 12-one-species-becomes-two
+  - 13-trees-of-relationship
+  - 14-new-genes-and-new-forms
+  - 15-species-that-shape-each-other
+  - 16-evolution-today

@@ -22,16 +22,47 @@ symbols:
   - latex: 'D'
     meaning: diffusion coefficient
     volume: C1
+  - latex: 'w'
+    meaning: relative fitness of one type compared with another
+    volume: E1
+  - latex: '\bar{w}'
+    macro: '\bar{w}'
+    meaning: mean fitness of a population
+    concept: mean-fitness
+    volume: E1
+  - latex: 'z'
+    meaning: value of a trait
+    volume: E1
+  - latex: '\bar{z}'
+    macro: '\bar{z}'
+    meaning: mean value of a trait
+    volume: E1
+  - latex: 'S'
+    meaning: selection differential
+    concept: selection-differential
+    volume: E1
+  - latex: 'R'
+    meaning: response to selection
+    concept: response-to-selection
+    volume: E1
+  - latex: 'h^2'
+    meaning: heritability
+    concept: heritability
+    volume: E1
   - latex: 'r'
     meaning: radius of a cell
     volume: C1
     local:
+      - scope: E1/11-cooperation-and-conflict
+        meaning: relatedness of two individuals
       - scope: E2
         meaning: rate of recombination between two genes
       - scope: L2
         meaning: per-capita growth rate
       - scope: F4
         meaning: the correlation coefficient
+      - scope: E1
+        meaning: ratio of the first clone to the second
   - latex: 'J'
     meaning: flux of molecules through an area
     volume: C1
@@ -47,6 +78,13 @@ symbols:
   - latex: 'm'
     meaning: the number of looks taken at one unit
     volume: F4
+    local:
+      - scope: E1/04-where-variation-comes-from
+        meaning: mean number of mutations in a culture
+      - scope: E1/11-cooperation-and-conflict
+        meaning: number of males with which a queen mates
+      - scope: E1/12-one-species-becomes-two
+        meaning: number of matings between partners of the same kind
   - latex: '\sigma^2'
     macro: '\sigma^2'
     meaning: the variance of a single measurement
@@ -59,6 +97,8 @@ symbols:
     meaning: standard deviation of a sample
     volume: F4
     local:
+      - scope: E1
+        meaning: advantage of a variant in one generation
       - scope: E2
         meaning: selection coefficient
   - latex: 's^2'
@@ -71,6 +111,9 @@ symbols:
   - latex: 'p'
     meaning: the probability, with no real effect, of data at least as far from no effect as the data seen
     volume: F4
+    local:
+      - scope: E1
+        meaning: share of the allele A in the population
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the significance level, the largest p value treated as surprising
@@ -92,9 +135,17 @@ symbols:
   - latex: 't'
     meaning: the t statistic, the gap between two means over the standard error of the gap
     volume: F4
+    local:
+      - scope: E1
+        meaning: number of generations
+      - scope: E1/12-one-species-becomes-two
+        meaning: number of steps of a walk by chance
   - latex: 'd'
     meaning: the difference within a matched pair
     volume: F4
+    local:
+      - scope: E1
+        meaning: change of a trait from a parent to its young
   - latex: '\bar{d}'
     macro: '\bar{d}'
     meaning: the mean of the paired differences
@@ -122,6 +173,9 @@ symbols:
   - latex: 'b'
     meaning: the slope of the least-squares line
     volume: F4
+    local:
+      - scope: E1
+        meaning: benefit of an act for the one who gets help
   - latex: 'a'
     meaning: the intercept of the least-squares line
     volume: F4
@@ -129,6 +183,31 @@ symbols:
     macro: '\hat{y}'
     meaning: the fitted value of y on the least-squares line
     volume: F4
+
+  # Evolution (E1)
+  - latex: 'q'
+    meaning: share of the allele a in the population
+    volume: E1
+
+  # Evolution (E1), Chapter 11
+  - latex: 'c'
+    meaning: cost of an act for the one who helps
+    volume: E1
+
+  - latex: 'b_1'
+    macro: 'b_1'
+    meaning: share of the chances that the first barrier stops, with b_2 and b_3 for the next two
+    volume: E1
+  - latex: 'L'
+    meaning: share of the mixing that is left after all barriers
+    volume: E1
+  - latex: 'u'
+    meaning: number of matings between partners of different kinds
+    volume: E1
+  - latex: 'I'
+    meaning: isolation index of a mating test
+    concept: isolation-index
+    volume: E1
 
 #   # Cells and molecules (C1, F2, F5, M1)
 #   - latex: 'c'
@@ -211,6 +290,15 @@ symbols:
         meaning: amount of substance
       - scope: F4
         meaning: the number of independent units in a sample
+      - scope: E1/12-one-species-becomes-two
+        meaning: number of new alleles in one population
+  # Evolution (E1), Chapter 7
+  - latex: 'N'
+    meaning: number of gene copies in a population
+    volume: E1
+  - latex: 'H'
+    meaning: chance that two random copies differ
+    volume: E1
 #   - latex: '5'''
 #     macro: '5'''
 #     meaning: the end of a strand of DNA or RNA with a free fifth carbon; a sequence is written from this end

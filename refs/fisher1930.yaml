@@ -1,0 +1,10 @@
+key: fisher1930
+type: book
+authors: [Ronald Aylmer Fisher]
+title: The Genetical Theory of Natural Selection
+publisher: Clarendon Press
+address: Oxford
+year: 1930
+url: http://coleoguy.github.io/reading.group/fisher_GeneticalTheory_chap1_2.pdf
+open: false
+note: Chapter 1 shows that blending halves the heritable variance in every generation, and that units which do not blend keep it.

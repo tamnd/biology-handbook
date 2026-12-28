@@ -1,0 +1,11 @@
+key: price1970
+type: article
+authors: [George R. Price]
+title: 'Selection and Covariance'
+journal: Nature
+volume: 227
+year: 1970
+pages: '520-521'
+doi: 10.1038/227520a0
+open: false
+note: 'Two pages with one equation for the change of any mean under selection.'

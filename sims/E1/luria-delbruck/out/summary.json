@@ -1,0 +1,38 @@
+{
+  "cells": 134217728,
+  "contact": {
+    "mean": 10.689250000001074,
+    "most": 26,
+    "share_with_none": 0,
+    "variance": 10.524710673033349,
+    "variance_over_mean": 0.984607027904885
+  },
+  "contact_100_cultures": {
+    "mean": 3.819999999999998,
+    "most": 9,
+    "share_with_none": 0,
+    "variance": 3.1995959595959595,
+    "variance_over_mean": 0.8375905653392568
+  },
+  "cultures": 20000,
+  "exp_minus_m": 0.36787944117144233,
+  "growth": {
+    "mean": 10.697749999999207,
+    "most": 65536,
+    "share_with_none": 0.3678,
+    "variance": 228385.31176054713,
+    "variance_over_mean": 21348.910916834295
+  },
+  "growth_100_cultures": {
+    "mean": 3.59,
+    "most": 35,
+    "share_with_none": 0.3,
+    "variance": 30.38575757575757,
+    "variance_over_mean": 8.463999324723558
+  },
+  "growth_exact_mean": 13.499999446794401,
+  "m": 1,
+  "mutation_chance_per_division": 7.45058065243498e-9,
+  "seed": 20270101,
+  "simulated": true
+}

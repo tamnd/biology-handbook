@@ -618,3 +618,219 @@
   dim: 1
   unit: 1
   home: G1/09-three-genes-at-once
+- symbol: R
+  name: factor of growth in one step
+  dim: 1
+  unit: 1
+  home: E1/02-the-idea-of-darwin-and-wallace
+
+# E1, Chapter 4, Where variation comes from
+
+- symbol: m
+  name: mean number of mutations in a culture
+  dim: 1
+  unit: 1
+  home: E1/04-where-variation-comes-from
+- symbol: '\bar x'
+  name: mean of a set of counts
+  dim: 1
+  unit: 1
+  home: E1/04-where-variation-comes-from
+- symbol: s
+  name: standard deviation of a set of counts
+  dim: 1
+  unit: 1
+  home: E1/04-where-variation-comes-from
+
+# E1, Chapter 5, Selection in the wild
+
+- symbol: w
+  name: relative fitness of one type compared with another
+  dim: 1
+  unit: 1
+  home: E1/05-selection-in-the-wild
+- symbol: r
+  name: ratio of the first clone to the second
+  dim: 1
+  unit: 1
+  home: E1/05-selection-in-the-wild
+
+# E1, Chapter 6, How selection moves a trait
+
+- symbol: 'p'
+  name: share of the allele A in the population
+  dim: 1
+  unit: 1
+  home: E1/06-how-selection-moves-a-trait
+- symbol: 'q'
+  name: share of the allele a in the population
+  dim: 1
+  unit: 1
+  home: E1/06-how-selection-moves-a-trait
+- symbol: 'w'
+  name: relative fitness
+  dim: 1
+  unit: 1
+  home: E1/06-how-selection-moves-a-trait
+- symbol: '\bar{w}'
+  name: mean fitness of a population
+  dim: 1
+  unit: 1
+  home: E1/06-how-selection-moves-a-trait
+- symbol: 't'
+  name: number of generations
+  dim: 1
+  unit: 1
+  home: E1/06-how-selection-moves-a-trait
+- symbol: 'z'
+  name: value of a trait
+  dim: 1
+  unit: 1
+  home: E1/06-how-selection-moves-a-trait
+- symbol: '\bar{z}'
+  name: mean value of a trait
+  dim: 1
+  unit: 1
+  home: E1/06-how-selection-moves-a-trait
+- symbol: 'd'
+  name: change of a trait from a parent to its young
+  dim: 1
+  unit: 1
+  home: E1/06-how-selection-moves-a-trait
+- symbol: 'S'
+  name: selection differential
+  dim: 1
+  unit: 1
+  home: E1/06-how-selection-moves-a-trait
+- symbol: 'R'
+  name: response to selection
+  dim: 1
+  unit: 1
+  home: E1/06-how-selection-moves-a-trait
+- symbol: 'h'
+  name: square root of the heritability
+  dim: 1
+  unit: 1
+  home: E1/06-how-selection-moves-a-trait
+
+# E1, Chapter 7, Chance
+
+- symbol: 'N'
+  name: number of gene copies in a population
+  dim: 1
+  unit: 1
+  home: E1/07-chance
+- symbol: 'p'
+  name: allele frequency
+  dim: 1
+  unit: 1
+  home: E1/07-chance
+- symbol: 'H'
+  name: chance that two random copies differ
+  dim: 1
+  unit: 1
+  home: E1/07-chance
+- symbol: 't'
+  name: number of generations
+  dim: 1
+  unit: 1
+  home: E1/07-chance
+- symbol: 's'
+  name: advantage of a variant in one generation
+  dim: 1
+  unit: 1
+  home: E1/07-chance
+
+# E1, Chapter 11, Cooperation and conflict
+
+- symbol: 'r'
+  name: relatedness of two individuals
+  dim: 1
+  unit: 1
+  home: E1/11-cooperation-and-conflict
+- symbol: 'b'
+  name: benefit of an act for the one who gets help
+  dim: 1
+  unit: 1
+  home: E1/11-cooperation-and-conflict
+- symbol: 'c'
+  name: cost of an act for the one who helps
+  dim: 1
+  unit: 1
+  home: E1/11-cooperation-and-conflict
+- symbol: 'm'
+  name: number of males with which a queen mates
+  dim: 1
+  unit: 1
+  home: E1/11-cooperation-and-conflict
+
+# E1, Chapter 10, Why most animals and plants have sex
+
+- symbol: r
+  name: ratio of the first clone to the second
+  dim: 1
+  unit: 1
+  home: E1/10-why-sex
+- symbol: U
+  name: mean number of new harmful mutations in each young
+  dim: 1
+  unit: 1
+  home: E1/10-why-sex
+- symbol: x
+  name: share of the clone females that a parasite makes sterile
+  dim: 1
+  unit: 1
+  home: E1/10-why-sex
+- symbol: y
+  name: share of the sexual females that a parasite makes sterile
+  dim: 1
+  unit: 1
+  home: E1/10-why-sex
+
+# E1, Chapter 12, How one species becomes two
+
+- symbol: 'b_1'
+  name: share of the chances that the first barrier stops
+  dim: 1
+  unit: 1
+  home: E1/12-one-species-becomes-two
+- symbol: 'b_2'
+  name: share of the chances that the second barrier stops
+  dim: 1
+  unit: 1
+  home: E1/12-one-species-becomes-two
+- symbol: 'b_3'
+  name: share of the chances that the third barrier stops
+  dim: 1
+  unit: 1
+  home: E1/12-one-species-becomes-two
+- symbol: 'L'
+  name: share of the mixing that is left after all barriers
+  dim: 1
+  unit: 1
+  home: E1/12-one-species-becomes-two
+- symbol: 'm'
+  name: number of matings between partners of the same kind
+  dim: 1
+  unit: 1
+  home: E1/12-one-species-becomes-two
+- symbol: 'u'
+  name: number of matings between partners of different kinds
+  dim: 1
+  unit: 1
+  home: E1/12-one-species-becomes-two
+- symbol: 'I'
+  name: isolation index of a mating test
+  dim: 1
+  unit: 1
+  home: E1/12-one-species-becomes-two
+- symbol: 'n'
+  name: number of new alleles in one population
+  dim: 1
+  unit: 1
+  home: E1/12-one-species-becomes-two
+- symbol: 't'
+  name: number of steps of a walk by chance
+  dim: 1
+  unit: 1
+  home: E1/12-one-species-becomes-two

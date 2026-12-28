@@ -116,3 +116,51 @@ per-capita growth rate: tốc độ tăng trưởng trên mỗi cá thể
 carrying capacity: sức chứa của môi trường
 net reproductive rate: tỉ lệ sinh sản thuần
 finite growth rate for each time step: tốc độ tăng trưởng hữu hạn trong mỗi bước thời gian
+
+# E1 Evolution
+
+factor of growth in one step: hệ số tăng trong một bước
+
+
+mean number of mutations in a culture: số đột biến trung bình trong một mẻ cấy
+mean of a set of counts: trung bình của một bộ số đếm
+standard deviation of a set of counts: độ lệch chuẩn của một bộ số đếm
+
+# E1, Chapter 6, How selection moves a trait
+
+share of the allele A in the population: tỉ lệ của allele A trong quần thể
+share of the allele a in the population: tỉ lệ của allele a trong quần thể
+relative fitness: giá trị thích nghi tương đối
+mean fitness of a population: giá trị thích nghi trung bình của quần thể
+number of generations: số thế hệ
+advantage of a variant in one generation: lợi thế của một biến thể trong một thế hệ
+value of a trait: giá trị của tính trạng
+mean value of a trait: giá trị trung bình của tính trạng
+change of a trait from a parent to its young: thay đổi của tính trạng từ bố mẹ sang con
+selection differential: chênh lệch chọn lọc
+response to selection: đáp ứng chọn lọc
+square root of the heritability: căn bậc hai của hệ số di truyền
+
+# E1, Chapter 7, Chance
+
+number of gene copies in a population: số bản sao gene trong một quần thể
+chance that two random copies differ: xác suất hai bản sao ngẫu nhiên khác nhau
+
+# E1, Chapter 11, Cooperation and conflict
+
+relatedness of two individuals: hệ số họ hàng của hai cá thể
+benefit of an act for the one who gets help: lợi ích của một hành vi cho kẻ được giúp
+cost of an act for the one who helps: cái giá của một hành vi cho kẻ giúp
+number of males with which a queen mates: số con đực mà một con chúa giao phối
+
+# E1, Chapter 12, How one species becomes two
+
+share of the chances that the first barrier stops: tỉ lệ cơ hội mà rào cản thứ nhất chặn
+share of the chances that the second barrier stops: tỉ lệ cơ hội mà rào cản thứ hai chặn
+share of the chances that the third barrier stops: tỉ lệ cơ hội mà rào cản thứ ba chặn
+share of the mixing that is left after all barriers: tỉ lệ trộn lẫn còn lại sau mọi rào cản
+number of matings between partners of the same kind: số lần giao phối giữa hai cá thể cùng loại
+number of matings between partners of different kinds: số lần giao phối giữa hai cá thể khác loại
+isolation index of a mating test: chỉ số cách li của một phép thử giao phối
+number of new alleles in one population: số allele mới trong một quần thể
+number of steps of a walk by chance: số bước của một cuộc đi ngẫu nhiên

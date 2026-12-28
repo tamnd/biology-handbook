@@ -1,0 +1,11 @@
+title: Biến dị đến từ đâu
+source: content/E1-evolution/04-where-variation-comes-from/chapter.yaml
+source_hash: dad5af79
+translator: agent:e1-ch04
+reviewed_by: ""
+budget: 32
+concepts: [variance-to-mean-ratio, jackpot-culture, replica-plating, mutation-bias, transgressive-segregation]
+figures: [e1-04-opening-plate, e1-04-chapter-map, e1-04-jackpot-strip, e1-04-real-counts, e1-04-zero-class, e1-04-sim-spread, e1-04-replica-plates, e1-04-spectrum, e1-04-wolves, e1-04-across-scales, e1-04-summary]
+sims: [luria-delbruck]
+data: []
+sources: [luria1943, luria1984, lederberg1952, lee2012, drake1998, kong2012, jonsson2017, cairns1988, foster1997, holmes2017, devicente1993, rieseberg1999, vila2003, griffiths2020]

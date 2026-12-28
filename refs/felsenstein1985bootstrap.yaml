@@ -1,0 +1,12 @@
+key: felsenstein1985bootstrap
+type: article
+authors: [Joseph Felsenstein]
+title: 'Confidence limits on phylogenies: an approach using the bootstrap'
+journal: 'Evolution'
+volume: 39
+number: '4'
+year: 1985
+pages: '783-791'
+doi: 10.1111/j.1558-5646.1985.tb00420.x
+open: false
+note: 'Draw characters again with replacement, build the tree each time, and count how often a group comes back. The abstract was read.'

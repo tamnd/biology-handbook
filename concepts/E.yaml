@@ -10,27 +10,45 @@
   term:
     en: evolution
     vi: tiến hoá
-  home: E1/01-what-changes-and-what
-  prerequisites: []
+  home: E1/01-what-changes/04-what-evolution-is
+  prerequisites: [allele-frequency]
   first_met: S8
 - id: natural-selection
   term:
     en: natural selection
     vi: chọn lọc tự nhiên
-  home: E1/02-the-idea-of-darwin
-  prerequisites: [evolution]
+  home: E1/02-the-idea-of-darwin-and-wallace/04-the-argument-step-by-step
+  prerequisites: [evolution, struggle-for-existence]
   first_met: S15
+- id: inheritance-of-acquired-characters
+  term:
+    en: inheritance of acquired characters
+    vi: di truyền tính trạng tập nhiễm
+  home: E1/02-the-idea-of-darwin-and-wallace/01-older-ideas-of-change
+  prerequisites: [heredity]
+- id: geometric-increase
+  term:
+    en: geometric increase
+    vi: tăng theo cấp số nhân
+  home: E1/02-the-idea-of-darwin-and-wallace/03-more-are-born-than-can-live
+  prerequisites: [population]
+- id: struggle-for-existence
+  term:
+    en: struggle for existence
+    vi: đấu tranh sinh tồn
+  home: E1/02-the-idea-of-darwin-and-wallace/03-more-are-born-than-can-live
+  prerequisites: [geometric-increase]
 - id: common-descent
   term:
     en: common descent
     vi: nguồn gốc chung
-  home: E1/03-evidence-for-common-descent
+  home: E1/03-evidence-for-common-descent/01-groups-inside-groups
   prerequisites: [evolution]
 - id: adaptation
   term:
     en: adaptation
     vi: thích nghi
-  home: E1/08-adaptation-and-how-to-test
+  home: E1/08-testing-adaptation
   prerequisites: [natural-selection]
   first_met: S4
 - id: sexual-selection
@@ -39,6 +57,440 @@
     vi: chọn lọc giới tính
   home: E1/09-sexual-selection
   prerequisites: [natural-selection]
+- id: sexual-dimorphism
+  term:
+    en: sexual dimorphism
+    vi: dị hình giới tính
+  home: E1/09-sexual-selection
+  prerequisites: [sexual-selection]
+- id: parental-investment
+  term:
+    en: parental investment
+    vi: đầu tư của cha mẹ
+  home: E1/09-sexual-selection
+  prerequisites: [sexual-selection]
+- id: operational-sex-ratio
+  term:
+    en: operational sex ratio
+    vi: tỉ lệ giới tính hữu dụng
+  forms:
+    en: [operational sex ratios]
+  home: E1/09-sexual-selection
+  prerequisites: [sexual-selection]
+- id: costly-signal
+  term:
+    en: costly signal
+    vi: tín hiệu tốn kém
+  forms:
+    en: [costly signals]
+  home: E1/09-sexual-selection
+  prerequisites: [sexual-selection]
+- id: fisher-process
+  term:
+    en: Fisher process
+    vi: quá trình Fisher
+  forms:
+    en: [Fisherian runaway]
+  home: E1/09-sexual-selection
+  prerequisites: [sexual-selection]
+- id: sensory-bias
+  term:
+    en: sensory bias
+    vi: thiên lệch giác quan
+  home: E1/09-sexual-selection
+  prerequisites: [sexual-selection]
+- id: sperm-competition
+  term:
+    en: sperm competition
+    vi: cạnh tranh tinh trùng
+  home: E1/09-sexual-selection
+  prerequisites: [sexual-selection]
+- id: allele-frequency
+  term:
+    en: allele frequency
+    vi: tần số allele
+  forms:
+    en: [allele frequencies]
+  home: E1/01-what-changes/03-count-the-alleles
+  prerequisites: [allele]
+- id: fitness
+  term:
+    en: fitness
+    vi: giá trị thích nghi
+  home: E1/05-selection-in-the-wild
+  prerequisites: [natural-selection]
+- id: relative-fitness
+  term:
+    en: relative fitness
+    vi: giá trị thích nghi tương đối
+  home: E1/05-selection-in-the-wild
+  prerequisites: [fitness]
+- id: industrial-melanism
+  term:
+    en: industrial melanism
+    vi: hiện tượng hoá đen công nghiệp
+  home: E1/05-selection-in-the-wild
+  prerequisites: [natural-selection, camouflage]
+- id: vestigial-organ
+  term:
+    en: vestigial organ
+    vi: cơ quan thoái hoá
+  forms:
+    en: [vestigial organs, vestigial trait, vestigial traits]
+  home: E1/03-evidence-for-common-descent/06-broken-in-the-same-place
+  prerequisites: [common-descent]
+- id: pseudogene
+  term:
+    en: pseudogene
+    vi: gene giả
+  forms:
+    en: [pseudogenes]
+  home: E1/03-evidence-for-common-descent/06-broken-in-the-same-place
+  prerequisites: [common-descent]
+- id: transitional-fossil
+  term:
+    en: transitional fossil
+    vi: hoá thạch chuyển tiếp
+  forms:
+    en: [transitional fossils]
+  home: E1/03-evidence-for-common-descent/03-a-fossil-in-the-right-rock
+  prerequisites: [common-descent]
+- id: nested-groups
+  term:
+    en: nested groups
+    vi: nhóm lồng nhau
+  forms:
+    en: [nested group]
+  home: E1/03-evidence-for-common-descent/01-groups-inside-groups
+  prerequisites: [species]
+- id: oceanic-island
+  term:
+    en: oceanic island
+    vi: đảo đại dương
+  forms:
+    en: [oceanic islands]
+  home: E1/03-evidence-for-common-descent/04-life-on-islands
+  prerequisites: [species]
+- id: variance-to-mean-ratio
+  term:
+    en: variance-to-mean ratio
+    vi: tỉ số phương sai trên trung bình
+  forms:
+    en: [variance-to-mean ratios]
+  home: E1/04-where-variation-comes-from/02-two-predictions
+  prerequisites: [variance]
+- id: jackpot-culture
+  term:
+    en: jackpot culture
+    vi: mẻ cấy trúng lớn
+  forms:
+    en: [jackpot cultures]
+  home: E1/04-where-variation-comes-from/02-two-predictions
+  prerequisites: [mutation]
+- id: replica-plating
+  term:
+    en: replica plating
+    vi: kỹ thuật in dấu khuẩn lạc
+  forms:
+    en: [replica plate, replica plates]
+  home: E1/04-where-variation-comes-from/05-the-velvet-copy
+  prerequisites: [mutation]
+- id: mutation-bias
+  term:
+    en: mutation bias
+    vi: thiên lệch đột biến
+  forms:
+    en: [mutation biases]
+  home: E1/04-where-variation-comes-from/06-what-random-means
+  prerequisites: [mutation, mutation-rate]
+- id: transgressive-segregation
+  term:
+    en: transgressive segregation
+    vi: phân li tăng tiến
+  forms:
+    en: [transgressive offspring]
+  home: E1/04-where-variation-comes-from/07-new-mixtures-and-new-arrivals
+  prerequisites: [genetic-recombination, additive-allele]
+- id: directional-selection
+  term:
+    en: directional selection
+    vi: chọn lọc vận động
+  home: E1/06-how-selection-moves-a-trait
+  prerequisites: [fitness]
+- id: stabilizing-selection
+  term:
+    en: stabilizing selection
+    vi: chọn lọc ổn định
+  forms:
+    en: [stabilising selection]
+  home: E1/06-how-selection-moves-a-trait
+  prerequisites: [fitness]
+- id: disruptive-selection
+  term:
+    en: disruptive selection
+    vi: chọn lọc phân hoá
+  home: E1/06-how-selection-moves-a-trait
+  prerequisites: [fitness]
+- id: selection-differential
+  term:
+    en: selection differential
+    vi: chênh lệch chọn lọc
+  forms:
+    en: [selection differentials]
+  home: E1/06-how-selection-moves-a-trait
+  prerequisites: [fitness]
+- id: mean-fitness
+  term:
+    en: mean fitness
+    vi: giá trị thích nghi trung bình
+  home: E1/06-how-selection-moves-a-trait
+  prerequisites: [fitness]
+- id: heterozygote-advantage
+  term:
+    en: heterozygote advantage
+    vi: ưu thế thể dị hợp
+  home: E1/06-how-selection-moves-a-trait
+  prerequisites: [fitness, heterozygous]
+- id: response-to-selection
+  term:
+    en: response to selection
+    vi: đáp ứng chọn lọc
+  home: E1/06-how-selection-moves-a-trait
+  prerequisites: [selection-differential]
+- id: breeders-equation
+  term:
+    en: breeder's equation
+    vi: phương trình nhà chọn giống
+  home: E1/06-how-selection-moves-a-trait
+  prerequisites: [selection-differential, heritability]
+- id: neutral-variant
+  term:
+    en: neutral variant
+    vi: biến thể trung tính
+  forms:
+    en: [neutral variants]
+  home: E1/07-chance
+  prerequisites: [fitness, allele]
+- id: fixation
+  term:
+    en: fixation
+    vi: sự cố định
+  home: E1/07-chance
+  prerequisites: [neutral-variant]
+- id: founder-effect
+  term:
+    en: founder effect
+    vi: hiệu ứng kẻ sáng lập
+  forms:
+    en: [founder effects]
+  home: E1/07-chance
+  prerequisites: [allele-frequency]
+- id: population-bottleneck
+  term:
+    en: population bottleneck
+    vi: hiệu ứng thắt cổ chai
+  forms:
+    en: [population bottlenecks, bottleneck, bottlenecks]
+  home: E1/07-chance
+  prerequisites: [allele-frequency]
+- id: evolutionary-trade-off
+  term:
+    en: evolutionary trade-off
+    vi: đánh đổi tiến hoá
+  forms:
+    en: [evolutionary trade-offs]
+  home: E1/08-testing-adaptation
+  prerequisites: [adaptation, fitness]
+- id: exaptation
+  term:
+    en: exaptation
+    vi: ngoại thích nghi
+  forms:
+    en: [exaptations]
+  home: E1/08-testing-adaptation
+  prerequisites: [adaptation]
+- id: evolutionary-by-product
+  term:
+    en: evolutionary by-product
+    vi: sản phẩm phụ của tiến hoá
+  forms:
+    en: [evolutionary by-products]
+  home: E1/08-testing-adaptation
+  prerequisites: [adaptation]
+- id: comparative-method
+  term:
+    en: comparative method
+    vi: phương pháp so sánh
+  forms:
+    en: [comparative methods]
+  home: E1/08-testing-adaptation
+  prerequisites: [adaptation, common-descent]
+- id: parthenogenesis
+  term:
+    en: parthenogenesis
+    vi: trinh sản
+  home: E1/10-why-sex
+  prerequisites: [meiosis, asexual-reproduction]
+- id: cost-of-sex
+  term:
+    en: cost of sex
+    vi: cái giá của sinh sản hữu tính
+  forms:
+    en: [costs of sex]
+  home: E1/10-why-sex
+  prerequisites: [fitness]
+- id: mullers-ratchet
+  term:
+    en: Muller's ratchet
+    vi: bánh cóc Muller
+  home: E1/10-why-sex
+  prerequisites: [mutation, natural-selection]
+- id: red-queen-hypothesis
+  term:
+    en: Red Queen hypothesis
+    vi: giả thuyết Nữ hoàng Đỏ
+  home: E1/10-why-sex
+  prerequisites: [natural-selection]
+- id: altruism
+  term:
+    en: altruism
+    vi: hành vi vị tha
+  home: E1/11-cooperation-and-conflict
+  prerequisites: [fitness]
+- id: relatedness
+  term:
+    en: relatedness
+    vi: hệ số họ hàng
+  home: E1/11-cooperation-and-conflict
+  prerequisites: [altruism]
+- id: biological-species
+  term:
+    en: biological species
+    vi: loài sinh học
+  home: E1/12-one-species-becomes-two
+  prerequisites: [common-descent]
+- id: prezygotic-barrier
+  term:
+    en: prezygotic barrier
+    vi: cách li trước hợp tử
+  forms:
+    en: [prezygotic barriers]
+  home: E1/12-one-species-becomes-two
+  prerequisites: [biological-species]
+- id: postzygotic-barrier
+  term:
+    en: postzygotic barrier
+    vi: cách li sau hợp tử
+  forms:
+    en: [postzygotic barriers]
+  home: E1/12-one-species-becomes-two
+  prerequisites: [biological-species]
+- id: allopatric-speciation
+  term:
+    en: allopatric speciation
+    vi: hình thành loài khác khu vực địa lí
+  home: E1/12-one-species-becomes-two
+  prerequisites: [biological-species]
+- id: isolation-index
+  term:
+    en: isolation index
+    vi: chỉ số cách li
+  forms:
+    en: [isolation indices]
+  home: E1/12-one-species-becomes-two
+  prerequisites: [prezygotic-barrier]
+- id: sympatric-speciation
+  term:
+    en: sympatric speciation
+    vi: hình thành loài cùng khu vực địa lí
+  home: E1/12-one-species-becomes-two
+  prerequisites: [biological-species, polyploidy]
+- id: clade
+  term:
+    en: clade
+    vi: nhánh tiến hoá
+  forms:
+    en: [clades]
+  home: E1/13-trees-of-relationship
+  prerequisites: [common-descent]
+- id: sister-group
+  term:
+    en: sister group
+    vi: nhóm chị em
+  forms:
+    en: [sister groups]
+  home: E1/13-trees-of-relationship
+  prerequisites: [clade]
+- id: unequal-crossing-over
+  term:
+    en: unequal crossing over
+    vi: trao đổi chéo không cân
+  home: E1/14-new-genes-and-new-forms
+  prerequisites: [crossing-over]
+- id: gene-family
+  term:
+    en: gene family
+    vi: họ gene
+  forms:
+    en: [gene families]
+  home: E1/14-new-genes-and-new-forms
+  prerequisites: [unequal-crossing-over]
+- id: shared-new-trait
+  term:
+    en: shared new trait
+    vi: đặc điểm mới chung
+  forms:
+    en: [shared new traits]
+  home: E1/13-trees-of-relationship
+  prerequisites: [clade]
+- id: outgroup
+  term:
+    en: outgroup
+    vi: nhóm ngoài
+  forms:
+    en: [outgroups]
+  home: E1/13-trees-of-relationship
+  prerequisites: [clade]
+- id: neofunctionalization
+  term:
+    en: neofunctionalization
+    vi: chức năng hoá mới
+  home: E1/14-new-genes-and-new-forms
+  prerequisites: [natural-selection]
+- id: refuge-strategy
+  term:
+    en: refuge strategy
+    vi: chiến lược vùng trú ẩn
+  forms:
+    en: [refuge strategies]
+  home: E1/16-evolution-today
+  prerequisites: [natural-selection, allele-frequency]
+- id: domestication
+  term:
+    en: domestication
+    vi: thuần hoá
+  home: E1/16-evolution-today
+  prerequisites: [natural-selection]
+- id: harvest-induced-evolution
+  term:
+    en: harvest-induced evolution
+    vi: tiến hoá do khai thác
+  home: E1/16-evolution-today
+  prerequisites: [natural-selection]
+- id: common-garden-experiment
+  term:
+    en: common-garden experiment
+    vi: thí nghiệm vườn chung
+  forms:
+    en: [common-garden experiments]
+  home: E1/16-evolution-today
+  prerequisites: [evolution]
+- id: genetic-rescue
+  term:
+    en: genetic rescue
+    vi: giải cứu di truyền
+  home: E1/16-evolution-today
+  prerequisites: [allele-frequency]
 
 # E2 Population Genetics
 - id: hardy-weinberg-principle
@@ -487,3 +939,27 @@
     en: origin of birds
   home: E21/10-the-first-birds
   prerequisites: [origin-of-feathers]
+- id: reciprocal-selection
+  term:
+    en: reciprocal selection
+    vi: chọn lọc qua lại
+  home: E1/15-species-that-shape-each-other
+  prerequisites: [natural-selection]
+- id: brood-parasitism
+  term:
+    en: brood parasitism
+    vi: đẻ nhờ
+  home: E1/15-species-that-shape-each-other
+  prerequisites: [parasite]
+- id: host-sanctions
+  term:
+    en: host sanctions
+    vi: trừng phạt của vật chủ
+  home: E1/15-species-that-shape-each-other
+  prerequisites: [mutualism]
+- id: cospeciation
+  term:
+    en: cospeciation
+    vi: đồng hình thành loài
+  home: E1/15-species-that-shape-each-other
+  prerequisites: [phylogenetic-tree]

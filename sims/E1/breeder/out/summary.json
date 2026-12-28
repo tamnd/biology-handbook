@@ -1,0 +1,16 @@
+{
+  "animals": 500,
+  "families_slope": 0.5355120898465727,
+  "families_slope_standard_error": 0.08086627224521803,
+  "h2": 0.5,
+  "h2_times_s": 0.6985550741762819,
+  "keep": 0.2,
+  "mean_response": 0.6965504829367942,
+  "mean_selection_differential": 1.3971101483525639,
+  "one_run_response": 0.6062811222449518,
+  "one_run_selection_differential": 1.357498222059865,
+  "runs": 2000,
+  "seed": 20270101,
+  "simulated": true,
+  "standard_error": 0.0015428881796538533
+}

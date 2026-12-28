@@ -1,0 +1,34 @@
+code: E1
+title: Tiến hoá
+slug: evolution
+source: content/E1-evolution/volume.yaml
+source_hash: 7a3a8d69
+translator: agent:e1-setup
+reviewed_by: ""
+description: >-
+  Trong một năm khô hạn, độ dày trung bình của mỏ chim sẻ trên một hòn đảo nhỏ đã thay đổi, và hai người đã đo gần như mọi con chim. Tập sách này giải thích một thay đổi như vậy diễn ra thế nào, các thay đổi cộng dồn thành loài mới ra sao, và vì sao chúng ta biết rằng mọi sinh vật đã được nghiên cứu đều có chung tổ tiên. Sách bắt đầu với cái gì thay đổi và cái gì không, rồi đến bằng chứng về nguồn gốc chung. Sau đó sách xét từng nguyên nhân một: đột biến, chọn lọc, sự ngẫu nhiên, việc chọn bạn đời, sinh sản hữu tính và sự giúp đỡ giữa họ hàng. Phần cuối nói về loài mới, cây quan hệ, gene mới, và sự tiến hoá mà bạn có thể thấy ngay hôm nay trong bệnh viện, trên đồng ruộng và ngoài biển. Người đọc học cách xem xét nhận định rằng một tính trạng là một thích nghi, nêu ra các cách giải thích khác, và kiểm tra nhận định đó bằng dữ liệu thật.
+level: undergraduate
+year: 1
+budget: 460
+prerequisites: [G1, S23]
+math3: [math3:S21, math3:S22]
+physics3: []
+lean_lib: E1
+status: draft
+chapters:
+  - 01-what-changes
+  - 02-the-idea-of-darwin-and-wallace
+  - 03-evidence-for-common-descent
+  - 04-where-variation-comes-from
+  - 05-selection-in-the-wild
+  - 06-how-selection-moves-a-trait
+  - 07-chance
+  - 08-testing-adaptation
+  - 09-sexual-selection
+  - 10-why-sex
+  - 11-cooperation-and-conflict
+  - 12-one-species-becomes-two
+  - 13-trees-of-relationship
+  - 14-new-genes-and-new-forms
+  - 15-species-that-shape-each-other
+  - 16-evolution-today
