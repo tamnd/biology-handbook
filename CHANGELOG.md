@@ -46,6 +46,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 - Chapter 13 of Volume F4, "Many groups", now shows its three missing figures in English and Vietnamese: the climb of the false-alarm chance, the spread between and within groups, and the F distribution for 3 and 16 degrees of freedom. The text now puts the hump of that F distribution near 0.3; it said a little below one.
 - Five old long dashes in the sources of Volumes F2 and F3 are gone, so the dash check of `scripts/ci.sh` passes again.
+- Two DNA figures of Chapter 5 of Volume F2, "Weak forces", now show the double helix. It was drawn about a thousand times too small, so the opening plate and the figure of entry 1BNA had an empty space in its place.
 
 ## v0.9.2 (2026-12-24)
 
