@@ -1,0 +1,7 @@
+title: How selection moves a trait
+budget: 32
+concepts: [mean-fitness, heterozygote-advantage, directional-selection, stabilizing-selection, disruptive-selection, selection-differential, response-to-selection, breeders-equation]
+figures: [e1-06-opening-plate, e1-06-chapter-map, e1-06-one-generation, e1-06-many-generations, e1-06-balance, e1-06-three-shapes, e1-06-birth-weight, e1-06-parents-and-young, e1-06-response, e1-06-price, e1-06-summary]
+sims: [breeder]
+data: []
+sources: [barrett2019, dawson1970, tobler2022, mukai1959, mukai1961, herron2014tutorial, allison1954, aidoo2002, hedrick2012, karn1951, coop2020, ridley2003, smith1993, vonholdt2018, li2019, moose2004, galen1996, kruuk2002, galton1889, fisher1918, price1970]
