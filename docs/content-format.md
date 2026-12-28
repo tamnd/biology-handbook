@@ -464,6 +464,8 @@ A statement that has no Lean tie on purpose carries the reason, as the law and t
   - The unit: SI symbols with SI prefixes, or the prefix macros, as `\micro m`. A space, `*`, `.` or `\cdot` multiplies; `/` divides by the unit or the bracket after it; an exponent is an integer or a fraction: `m^2/s`, `J/(mol K)`, `s^-1`, `mol/L`, `°C`, `%`.
   - A pure number or a count has an empty unit: `\qty{0.25}{}`.
   - Write a number with its unit in a `\qty`, not as `$t = 20$ min`. The dimension check does not read a unit word after the dollar.
+- **`\qtyrange{from}{to}{unit}`** writes a range of a quantity: `\qtyrange{5.5}{10}{µm}` prints "5.5 to 10 µm", and "5,5 đến 10 µm" in Vietnamese. The two values and the unit have the same form as in `\qty`. It needs `bhb` 0.2.2.
+- **`\ang{value}`** writes an angle in degrees: `\ang{137.5}` prints "137.5°".
 - **`\unit{unit}`** writes a unit with no number, as `$\unit{1/s}$`. The unit has the same form as that of `\qty`.
 - **`\const{key}`** writes a physical constant of `constants.yaml` by its key, with the value and the unit: `\const{R}`, `\const{N_A}`, `\const{F}`. The level of the volume gives the significant digits: 2 in an elementary volume, 3 in a middle volume, 4 in a high school volume, and all the digits with the uncertainty above. `\const[4]{R}` asks for 4 digits, and `\const[full]{R}` for all of them.
 - **A number typed by hand that is the value of a known constant** is U008: write `\const{key}`. A number with a unit is compared only with the constants of the same dimension, in SI units.

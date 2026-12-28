@@ -147,6 +147,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - Chapter 16 of Volume F12 Everyday Biology, in English and Vietnamese, with its figures. Chapter 16, "Is it true?", teaches seven questions for any headline about health: who or what was studied, how many, compared with what, how big the effect is, who paid, who repeated it, and what now. It shows that mice are often lost on the way to the headline, that of 10,000 charms that do nothing 454 look useful once, that a health programme looked good only until chance drew the groups, how "18 percent more risk" becomes 10 people of 1,000, and how a magnesium drip that looked good in seven small trials did nothing for 58,050 people. It walks from a news story to the paper with free tools, tests cocoa capsules, ginkgo tablets and copper bracelets, tells how one nose found the smell of Parkinson's disease, and says when to ask a doctor or a pharmacist. The lab sets the avocado harvest of the world beside the survival of children, two lines that rise together with no link shown between them. The chapter ends with a look back over the house of the volume.
 - Chapter 16 of Volume F12 homes one concept: `health-claim`. `confounder`, `control-group`, `risk-ratio`, `publication-bias` and `placebo` are promises.
 
+### Changed
+
+- The handbook uses bhb 0.2.2. A range such as `\qtyrange{5.5}{10}{µm}` and an angle such as `\ang{137.5}` now print as they should in Volumes A1 and F12. The page showed the command itself before. The rule S013 now also reads the text outside the mathematics.
+
 ## v0.10.1 (2026-12-29)
 
 This patch release repairs the figures of five volumes and the statements that were wrong beside them. Each figure of F1, F2, F3, G1 and C1 was looked at as a picture, in English and in Vietnamese, in pull requests #132 to #136. No label, concept home or volume code changes.
