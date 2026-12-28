@@ -1,0 +1,11 @@
+title: Bao nhiêu
+source: content/F4-experiments-and-statistics/15-how-many/chapter.yaml
+source_hash: 27496b89
+translator: agent:f4-ch15
+reviewed_by: ""
+budget: 24
+concepts: [statistical-power, effect-size, sample-size-f4]
+figures: [f4-15-opening-plate, f4-15-chapter-map, f4-15-two-errors, f4-15-four-quantities, f4-15-power-curve, f4-15-summary]
+sims: []
+data: []
+sources: [cohen1962, cohen1988, lehr1992, button2013, whitlock2020]

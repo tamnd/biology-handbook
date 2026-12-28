@@ -1,0 +1,12 @@
+key: lehr1992
+type: article
+authors: [Robert Lehr]
+title: 'Sixteen S-squared over D-squared: a relation for crude sample size estimates'
+journal: Statistics in Medicine
+volume: 11
+number: 8
+year: 1992
+pages: '1099-1102'
+doi: 10.1002/sim.4780110811
+open: false
+note: Gives the rule of sixteen, a one-line sample-size guide for the common two-group comparison.

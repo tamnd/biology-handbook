@@ -75,6 +75,14 @@ symbols:
     macro: '\alpha'
     meaning: the significance level, the largest p value treated as surprising
     volume: F4
+  - latex: '\beta'
+    macro: '\beta'
+    meaning: the chance of a missed effect, one minus the power
+    volume: F4
+  - latex: '\delta'
+    macro: '\delta'
+    meaning: the effect size, the difference between the means in units of the spread
+    volume: F4
   - latex: 'F'
     meaning: the F statistic, the ratio of the between-group to the within-group mean square
     volume: F4
