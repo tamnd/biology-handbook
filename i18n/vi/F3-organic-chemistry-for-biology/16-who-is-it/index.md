@@ -1,12 +1,12 @@
 ---
 title: Nó là ai?
 source: content/F3-organic-chemistry-for-biology/16-who-is-it/index.md
-source_hash: ebd7ab9c
+source_hash: 244a2c63
 translator: agent:f3-ch16
 reviewed_by: ""
 ---
 
-::: figure fig:f3-16-opening-plate {fig=f3-16-opening-plate width=1 alt="Một bức tranh dựng quanh một lọ thuỷ tinh nhỏ đựng chất lỏng không màu ở giữa, chỉ ghi một dấu hỏi. Bốn mũi tên chạy ra bốn biểu đồ. Biểu đồ thứ nhất là một phổ khối, một dãy vạch dọc trên một trục ghi khối lượng trên điện tích, với vạch cao nhất và một vạch xa bên phải được khoanh tròn. Biểu đồ thứ hai là một phổ hồng ngoại, một đường nét lõm xuống ở vài chỗ trên một trục ghi số sóng, với một chỗ lõm nhọn được khoanh tròn và ghi là một carbonyl. Biểu đồ thứ ba là một phổ cộng hưởng từ hạt nhân, vài cụm đỉnh trên một trục ghi phần triệu, với một bộ ba vạch và một bộ bốn vạch được khoanh tròn. Biểu đồ thứ tư là một cột mảnh với những dải màu trượt xuống, ghi là một hỗn hợp đã tách. Một lời chú thích ghi bốn câu hỏi cho một ẩn số: nặng bao nhiêu, nhóm nào, khung nào, và có tinh khiết không."}
+::: figure fig:f3-16-opening-plate {fig=f3-16-opening-plate width=1 alt="Một bức tranh dựng quanh một lọ thuỷ tinh nhỏ đựng chất lỏng không màu ở giữa, có một dấu hỏi và ghi là một ẩn số. Bốn mũi tên chạy ra bốn biểu đồ. Biểu đồ thứ nhất, nặng bao nhiêu, là một phổ khối, một dãy vạch dọc trên một trục ghi khối lượng trên điện tích, với một vạch ngắn ở xa bên phải được khoanh tròn. Biểu đồ thứ hai, nhóm nào, là một phổ hồng ngoại, một đường nét lõm xuống ở vài chỗ trên một trục ghi số sóng, với chỗ lõm nhọn sâu nhất được khoanh tròn và ghi là C=O. Biểu đồ thứ ba, khung nào, là một phổ cộng hưởng từ hạt nhân, ba cụm vạch trên một trục ghi độ dịch, với một bộ bốn vạch và một bộ ba vạch được khoanh tròn. Biểu đồ thứ tư, có tinh khiết không, là một cột mảnh với ba dải màu, ghi là một hỗn hợp đã tách."}
 Năm 1906 Mikhail Tswett rót một dịch chiết lá màu xanh qua một ống thuỷ tinh nhồi bột và rửa nó bằng một dung môi. Vết xanh duy nhất ấy trải ra thành một cột gồm những dải màu, vàng, xanh và cam, mỗi dải là một sắc tố khác nhau [@tsvet1906]. Tswett không hề thay đổi các sắc tố. Ông chỉ yêu cầu chúng tách ra, và chúng trả lời bằng mức độ mỗi sắc tố bám vào bột. Chương này nói về những câu hỏi thuộc loại ấy. Một nhà hoá học gặp một mẫu chưa biết và hỏi: nó là ai? Câu trả lời không đến từ việc nhìn chằm chằm vào chất lỏng. Nó đến từ những gì phân tử làm với ánh sáng, với một nam châm và với một tập các mảnh mang điện, đọc được trên một biểu đồ.
 :::
 
@@ -39,7 +39,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu trả lời kh
 
 Lối đi qua chương nằm trong @fig:f3-16-chapter-map. Nó bắt đầu với ý tưởng về một câu hỏi hỏi một phân tử. Nó cân phân tử bằng khối phổ, rồi đọc các nhóm của nó bằng ánh sáng hồng ngoại, rồi vẽ khung của nó bằng cộng hưởng từ hạt nhân. Sau đó nó lùi lại với sắc ký, bước tách một hỗn hợp thành những hợp chất tinh khiết trước khi đọc bất kỳ biểu đồ nào. Nó ghép bốn biểu đồ lại trên một ẩn số và gọi tên ẩn số ấy. Nó kết thúc với chính các công cụ ấy dùng trên một protein và trên một tế bào. Hãy đọc các phần theo thứ tự, vì ca giải ở cuối dùng mọi phần trước nó.
 
-::: figure fig:f3-16-chapter-map {fig=f3-16-chapter-map width=0.95 alt="Một con đường có bảy chặng, từ trái sang phải. Bốn câu hỏi, một lọ nhỏ với một dấu hỏi. Khối lượng, một vạch cao và một vạch xa trên một trục khối lượng. Hồng ngoại, một đường nét với một chỗ lõm nhọn. Cộng hưởng từ hạt nhân, một bộ ba vạch và một bộ bốn vạch. Sắc ký, một cột với những dải màu. Một ca giải, bốn biểu đồ nhỏ nối vào một cấu trúc được vẽ. Trong sinh học, một protein và một chùm chấm chất chuyển hoá. Chặng ca giải được vẽ lớn hơn một chút."}
+::: figure fig:f3-16-chapter-map {fig=f3-16-chapter-map width=0.95 alt="Một con đường có bảy chặng, từ trái sang phải. Bốn câu hỏi, một lọ nhỏ với một dấu hỏi. Khối lượng, một vạch cao và một vạch xa trên một trục khối lượng. Hồng ngoại, một đường nét với một chỗ lõm nhọn. Cộng hưởng từ hạt nhân, một bộ bốn vạch và một bộ ba vạch. Sắc ký, một cột với những dải màu. Một ca giải, bốn biểu đồ nhỏ quanh một cấu trúc. Trong sinh học, một chuỗi protein và một chùm chấm chất chuyển hoá. Mỗi chặng được ghi nhãn."}
 Bảy chặng. Trước hết là ý tưởng hỏi một phân tử một câu hỏi và đọc câu trả lời trên một biểu đồ. Rồi khối phổ cân phân tử và các mảnh của nó. Rồi ánh sáng hồng ngoại đọc các nhóm. Rồi cộng hưởng từ hạt nhân vẽ khung carbon từ các hydrogen và các hàng xóm của chúng. Rồi sắc ký, tách một hỗn hợp trước. Rồi một ca giải gọi tên một ẩn số từ bốn biểu đồ của nó. Cuối cùng, chính các công cụ ấy trên một protein và trên một tế bào.
 :::
 

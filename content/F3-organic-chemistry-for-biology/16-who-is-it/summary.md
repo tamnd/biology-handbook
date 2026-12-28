@@ -11,7 +11,7 @@ title: Summary
 
 @fig:f3-16-summary puts the four questions and the chart that answers each on one picture.
 
-::: figure fig:f3-16-summary {fig=f3-16-summary width=0.97 alt="Four panels in a row, each a question and its chart. The first, how heavy, shows a mass spectrum with a molecular ion ringed. The second, which groups, shows an infrared trace with a carbonyl dip ringed. The third, what skeleton, shows an NMR spectrum with a triplet and a quartet ringed. The fourth, is it pure, shows a column with separated bands. Below the row an arrow runs to a single drawn structure, labelled a named molecule. A caption reads four questions, four charts, one name."}
+::: figure fig:f3-16-summary {fig=f3-16-summary width=0.97 alt="Four panels in a row, each a question and its chart. The first, how heavy, shows a mass spectrum with the molecular ion ringed. The second, which groups, shows an infrared trace with the carbonyl dip ringed. The third, what skeleton, shows an NMR spectrum with a quartet and a triplet ringed. The fourth, is it pure, shows a column with separated bands. Below the row an arrow runs to a single drawn structure, a chain of four carbons with a C=O on the second, labelled a named molecule, butanone."}
 The chapter in one picture. Mass spectrometry answers how heavy, infrared light answers which groups, nuclear magnetic resonance answers what skeleton, and chromatography answers whether the sample is pure. Read in turn, the four charts name the molecule.
 :::
 

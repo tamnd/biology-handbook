@@ -1,8 +1,11 @@
-# F3, Chapter 16, fig:biology-tools.
+# F3, Chapter 16, fig:f3-16-biology-tools.
 "name a protein": "gọi tên một protein"
 "name a metabolite": "gọi tên một chất chuyển hoá"
-"cut into peptides": "cắt thành các peptide"
-"a peptide mass fingerprint, matched to a database": "vân tay khối lượng peptide, dò cơ sở dữ liệu"
+"cut into peptides": "cắt thành peptide"
+"weigh each one": "cân từng cái"
+"the set of masses is a fingerprint": "tập khối lượng là một vân tay"
+"separate": "tách"
+"weigh each peak": "cân từng đỉnh"
 "$\\text{time}$": "$\\text{thời gian}$"
-"separate then weigh thousands of small molecules": "tách rồi cân hàng nghìn phân tử nhỏ"
-"the same tools scale up: cut and weigh a protein, separate and weigh a cell full of metabolites": "cùng công cụ, phóng lớn: cắt và cân protein, tách và cân chất chuyển hoá"
+"thousands of small molecules": "hàng nghìn phân tử nhỏ"
+"the same tools scale up, to a protein and to a whole cell": "cùng các công cụ ấy ở quy mô lớn hơn, cho một protein và cho cả một tế bào"

@@ -1,63 +1,54 @@
-"""F3, Chapter 16, fig:chapter-map. The seven stops of the chapter."""
+"""F3, Chapter 16, fig:f3-16-chapter-map. The seven stops of the chapter, from the four questions to biology."""
 
-from _f3_16 import CODE, w  # noqa: F401
-from bhb.figlib import figure
-
-STOPS = [
-    (1.0, "Four questions"),
-    (3.0, "Mass"),
-    (5.0, "Infrared"),
-    (7.0, "Nuclear magnetic\nresonance"),
-    (9.0, "Chromatography"),
-    (11.1, "A worked case"),
-    (13.3, "In biology"),
-]
-
-ALT = ("A path with seven stops, left to right. Four questions, a vial with a question mark. Mass, a tall line and a"
-       " far line on a mass axis. Infrared, a trace with a sharp dip. Nuclear magnetic resonance, a triplet and a"
-       " quartet of peaks. Chromatography, a column with coloured bands. A worked case, four small charts joined to"
-       " one drawn structure. In biology, a protein and a scatter of metabolite dots. The worked case is drawn a"
-       " little larger.")
+from _f3_16 import PASCAL, column, light, scale, vial
+from _f3_kit import CODE, chapter_map, hexagon, inch  # noqa: F401
+from bhb.figlib import figure, tint
 
 
-@figure("f3-16-chapter-map", size=(w(0.95), 2.6), aspect="auto", alt=ALT)
-def chapter_map(c):
-    y = 1.4
-    c.path([(0.4, y), (14.0, y)], color="light", width=1.2)
-    for i, (x, label) in enumerate(STOPS):
-        r = 0.44 if i != 5 else 0.56
-        c.circle((x, y), r, color="ink", width=0.9, fill="white")
-        c.text((x, y - r - 0.32), label.replace("\n", " "), pos="center", size="footnotesize", color="ink")
-        if i < len(STOPS) - 1:
-            c.arrow((x + r + 0.04, y), (STOPS[i + 1][0] - r - 0.08, y), color="muted", width=0.8)
-    # stop 1: a vial with a question mark
-    c.rounded_rect(0.9, y - 0.22, 1.1, y + 0.22, 0.06, color="ink", width=0.7)
-    c.text((1.0, y), "?", pos="center", size="scriptsize", color="accent")
-    # stop 2: a tall line and a far line
-    c.segment((2.85, y - 0.2), (2.85, y + 0.22), color="ink", width=1.2)
-    c.segment((3.2, y - 0.2), (3.2, y + 0.02), color="ink", width=1.2)
-    c.segment((2.75, y - 0.2), (3.3, y - 0.2), color="muted", width=0.5)
-    # stop 3: a trace with a sharp dip
-    c.path([(4.7, y + 0.18), (4.95, y + 0.18), (5.0, y - 0.18), (5.05, y + 0.18), (5.3, y + 0.18)],
-           color="ink", width=0.9)
-    # stop 4: a triplet and a quartet
-    for dx in (-0.26, -0.2, -0.14):
-        c.segment((7.0 + dx, y - 0.18), (7.0 + dx, y + 0.12), color="ink", width=0.8)
-    for dx in (0.1, 0.16, 0.22, 0.28):
-        c.segment((7.0 + dx, y - 0.18), (7.0 + dx, y + 0.18), color="ink", width=0.8)
-    # stop 5: a column with coloured bands
-    c.path([(8.82, y + 0.24), (8.82, y - 0.24), (9.18, y - 0.24), (9.18, y + 0.24)], color="muted", width=0.8)
-    for yy, col in ((y - 0.12, "plastid"), (y + 0.02, "rna"), (y + 0.16, "accent")):
-        c.circle((9.0, yy), 0.06, color=col, width=0.8, fill=col)
-    # stop 6 (larger): four small charts joined to one structure
-    for dx, dy in ((-0.3, 0.2), (0.3, 0.2), (-0.3, -0.2), (0.3, -0.2)):
-        c.rounded_rect(11.1 + dx - 0.12, y + dy - 0.09, 11.1 + dx + 0.12, y + dy + 0.09, 0.03,
-                       color="muted", width=0.6)
-    for dx, dy in ((-0.3, 0.2), (0.3, 0.2), (-0.3, -0.2), (0.3, -0.2)):
-        c.segment((11.1 + dx + (0.1 if dx < 0 else -0.1), y + dy), (11.1, y), color="light", width=0.5)
-    c.circle((11.1, y), 0.08, color="accent", width=0.9)
-    # stop 7: a protein chain and a scatter of metabolite dots
-    c.spline([(13.05, y + 0.12), (13.2, y - 0.06), (13.35, y + 0.1), (13.5, y - 0.05)],
-             color="protein", width=1.0)
-    for px, py in ((13.15, y - 0.2), (13.35, y - 0.22), (13.5, y - 0.15), (13.25, y + 0.22)):
-        c.circle((px, py), 0.03, color="signal", width=0.6, fill="signal")
+@figure("f3-16-chapter-map", size=(5.02, 1.8),
+        alt="A path with seven stops, left to right. Four questions, a vial with a question mark. Mass, a tall"
+            " line and a far line on a mass axis. Infrared, a trace with a sharp dip. Nuclear magnetic resonance,"
+            " a triplet and a quartet of peaks. Chromatography, a column with coloured bands. A worked case, four"
+            " small charts joined to one drawn structure. In biology, a protein and a scatter of metabolite dots."
+            " The worked case is drawn a little larger.")
+def draw_chapter_map(c):
+    inch(c)
+    def ask(p, color):
+        vial(p, (0, -0.02), 0.48, mark=False)
+        p.text((0, -0.06), "?", pos="center", color="accent")
+
+    def mass(p, color):
+        p.segment((-0.19, -0.13), (0.19, -0.13), width=0.9)
+        for x, h, col in ((-0.12, 0.08, "ink"), (-0.03, 0.3, "ink"), (0.05, 0.05, "ink"), (0.13, 0.13, "accent")):
+            p.segment((x, -0.13), (x, -0.13 + h), color=col, width=1.8)
+
+    def red(p, color):
+        at = scale(-0.22, 0.22, 4000, 500)
+        light(p, at, -0.14, 0.27, ((2900, 0.4, 130), (1715, 0.95, 90), (1100, 0.45, 100)))
+
+    def lines_of_h(p, color):
+        p.segment((-0.21, -0.13), (0.21, -0.13), width=0.9)
+        for x0, k in ((-0.11, PASCAL[4]), (0.11, PASCAL[3])):
+            for i, a in enumerate(k):
+                x = x0 + 0.042 * (i - (len(k) - 1) / 2)
+                p.segment((x, -0.13), (x, -0.13 + 0.26 * a / max(k)), width=1.2, color="accent")
+
+    def bands(p, color):
+        column(p, (0, -0.16), 0.15, 0.38, thick=0.055)
+
+    def case(p, color):
+        for x in (-0.14, 0.14):
+            for y in (-0.12, 0.12):
+                p.rounded_rect(x - 0.06, y - 0.05, x + 0.06, y + 0.05, 0.015, color="ink", width=0.8)
+                p.segment((0.55 * x, 0.5 * y), (0.35 * x, 0.3 * y), color="muted", width=0.8)
+        hexagon(p, (0, 0), 0.05, color="accent", width=1.2)
+
+    def life(p, color):
+        q = [(-0.17 + 0.07 * i, 0.1 + (0.03 if i % 2 else -0.03)) for i in range(6)]
+        p.polyline(q, width=0.9)
+        for a in q:
+            p.circle(a, 0.035, fill=tint("protein", 0.5), color="ink", width=0.6)
+        for i, a in enumerate(((-0.13, -0.08), (-0.03, -0.05), (0.08, -0.07), (0.15, -0.12), (0.03, -0.15), (-0.08, -0.17))):
+            p.point(a, color=("accent", "dna", "plastid")[i % 3], r=1.6)
+
+    chapter_map(c, [("Four|questions", ask), ("Mass", mass), ("Infrared", red), ("Nuclear|magnetic|resonance", lines_of_h), ("Chroma-|tography", bands), ("A worked|case", case), ("In|biology", life)], width=5.02, r=0.3)

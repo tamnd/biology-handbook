@@ -1,6 +1,7 @@
-# F3, Chapter 16, fig:ir-bands.
-"fingerprint region": "vùng vân tay"
+# F3, Chapter 16, fig:f3-16-ir-bands.
 "$\\text{wavenumber}/\\mathrm{cm^{-1}}$": "$\\text{số sóng}/\\mathrm{cm^{-1}}$"
+"fingerprint region": "vùng vân tay"
+"O-H and N-H:\\\\broad": "O-H và N-H:\\\\rộng"
 "strong": "mạnh"
 "weak": "yếu"
-"read the groups from the left; below 1500 the pattern is unique to the molecule": "đọc các nhóm từ bên trái; dưới 1500 mẫu hình là duy nhất với phân tử"
+"read the groups from the left; below 1500 the pattern belongs to one molecule": "đọc các nhóm từ bên trái; dưới 1500 mẫu hình là của riêng một phân tử"

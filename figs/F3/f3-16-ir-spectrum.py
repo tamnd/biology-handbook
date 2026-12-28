@@ -1,41 +1,33 @@
-"""F3, Chapter 16, fig:ir-spectrum. An alcohol and a ketone read side by side on the wavenumber scale."""
+"""F3, Chapter 16, fig:f3-16-ir-spectrum. The infrared spectra of an alcohol and of a ketone, one above the other."""
 
-from _f3_16 import CODE, dip, w, wn_pos  # noqa: F401
+from _f3_16 import WAVE, axis, light, ring, scale
+from _f3_kit import CODE, f, inch  # noqa: F401
 from bhb.figlib import figure
 
-ALT = ("Two infrared spectra one above the other, each a trace of transmittance that dips downward, on a wavenumber"
-       " axis from 4000 on the left to 500 on the right. The top trace, labelled an alcohol, has a broad deep dip"
-       " near 3300 ringed and labelled broad O-H, a dip near 2900 for C-H, and a dip near 1050 for C-O, with no dip"
-       " near 1715. The bottom trace, labelled a ketone, has a sharp deep dip near 1715 ringed and labelled C=O, a"
-       " dip near 2900 for C-H, and no broad dip near 3300. A caption reads the alcohol shows a broad O-H and no"
-       " carbonyl; the ketone shows a sharp carbonyl and no O-H.")
 
-
-def trace(c, top, bands):
-    c.path([(0, top), (3.6, top)], color="ink", width=1.0)
-    for wn, depth, kind, lab, ring in bands:
-        x = wn_pos(wn)
-        if kind == "broad":
-            c.spline([(x - 0.45, top), (x - 0.2, top - depth), (x, top - depth),
-                      (x + 0.2, top - depth), (x + 0.45, top)], color="ink", width=1.0)
-        else:
-            dip(c, x, depth, top, half=0.1, color="ink", width=1.0)
-        if ring:
-            c.circle((x, top - depth + 0.1), 0.22, color="accent", width=0.9)
-        c.text((x, top - depth), lab, pos="below", size="scriptsize", color="accent" if ring else "mutedtext")
-
-
-@figure("f3-16-ir-spectrum", size=(w(0.95), 3.4), aspect="auto", alt=ALT)
+@figure("f3-16-ir-spectrum", size=(5.02, 3.5),
+        alt="Two infrared spectra one above the other, each a trace of transmittance that dips downward, on a"
+            " wavenumber axis from 4000 on the left to 500 on the right. The top trace, labelled an alcohol, has a"
+            " broad deep dip near 3300 ringed and labelled broad O-H, a dip near 2900 for C-H, and a dip near 1050"
+            " for C-O, with no dip near 1715. The bottom trace, labelled a ketone, has a sharp deep dip near 1715"
+            " ringed and labelled C=O, a dip near 2900 for C-H, and no broad dip near 3300. A caption reads the"
+            " alcohol shows a broad O-H and no carbonyl; the ketone shows a sharp carbonyl and no O-H.")
 def ir_spectrum(c):
-    trace(c, 4.7, [(3300, 0.8, "broad", "broad O-H", True), (2900, 0.3, "sharp", "C-H", False),
-                   (1050, 0.5, "sharp", "C-O", False)])
-    c.text((0.3, 4.9), "an alcohol", pos="right", size="footnotesize", color="ink")
-    trace(c, 2.2, [(2900, 0.3, "sharp", "C-H", False), (1715, 0.9, "sharp", "C=O", True)])
-    c.text((0.3, 2.4), "a ketone", pos="right", size="footnotesize", color="ink")
-    # the shared wavenumber scale at the foot
-    c.path([(0, 0.4), (3.6, 0.4)], color="ink", width=0.6, arrow="->")
-    c.label((3.6, 0.4), r"\text{wavenumber}/\mathrm{cm^{-1}}", pos="below", size="footnotesize", gap=3)
-    for wn in (4000, 3000, 2000, 1000, 500):
-        x = wn_pos(wn)
-        c.segment((x, 0.4), (x, 0.32), color="ink", width=0.5)
-        c.text((x, 0.32), str(wn), pos="below", size="footnotesize", color="ink")
+    inch(c)
+    at = scale(0.1, 4.75, 4000, 500)
+    top, low = 0.72, -0.78
+    for y, title in ((top, "an alcohol"), (low, "a ketone")):
+        c.text((0.0, y + 0.98), title, pos="right", gap=0)
+        c.segment((0, y - 0.2), (4.85, y - 0.2), color="muted", width=0.5)
+    light(c, at, top, 0.8, ((3320, 0.82, 170), (2930, 0.62, 45), (1450, 0.25, 30), (1375, 0.2, 25), (1050, 0.8, 40), (880, 0.2, 22)))
+    light(c, at, low, 0.8, ((2960, 0.5, 50), (1715, 0.92, 26), (1420, 0.25, 26), (1360, 0.42, 22), (1220, 0.45, 25), (900, 0.12, 20)))
+    ring(c, (at(3320), top + 0.15), 0.1)
+    ring(c, (at(1715), low + 0.08), 0.1)
+    c.text((at(3320) - 0.14, top + 0.12), "broad O-H", pos="left", gap=0, color="accent")
+    c.label((at(2930) + 0.06, top + 0.26), f("C-H"), pos="right", gap=0)
+    c.label((at(1050) + 0.08, top + 0.14), f("C-O"), pos="right", gap=0)
+    c.label((at(1715) - 0.14, low + 0.08), f("C=O"), pos="left", gap=0, color="accent")
+    c.label((at(2960) + 0.07, low + 0.36), f("C-H"), pos="right", gap=0)
+    c.text((at(2200), top + 0.55), "no carbonyl", pos="center", color="muted")
+    c.text((at(3400), low + 0.55), "no O-H", pos="center", color="muted")
+    axis(c, 0, 4.85, low - 0.2, at, (4000, 3500, 3000, 2500, 2000, 1500, 1000, 500), WAVE)

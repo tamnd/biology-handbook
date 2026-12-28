@@ -1,5 +1,7 @@
-# F3, Chapter 16, fig:nmr-splitting.
-"each looks at its neighbour": "mỗi cái nhìn vào hàng xóm của nó"
-"2{+}1 = 3, a triplet": "2{+}1 = 3, một bộ ba vạch"
-"3{+}1 = 4, a quartet": "3{+}1 = 4, một bộ bốn vạch"
-"a set of hydrogens is split into one more line than the hydrogens on the next carbon": "một tập hydrogen bị tách thành nhiều hơn một vạch so với số hydrogen trên carbon kế tiếp"
+# F3, Chapter 16, fig:f3-16-nmr-splitting.
+"each looks at\\\\its neighbour": "mỗi nhóm nhìn\\\\hàng xóm của nó"
+"2 neighbours": "2 hàng xóm"
+"2 + 1 = 3 lines: a triplet": "2 + 1 = 3 vạch: bộ ba vạch"
+"3 neighbours": "3 hàng xóm"
+"3 + 1 = 4 lines: a quartet": "3 + 1 = 4 vạch: bộ bốn vạch"
+"one line more than the hydrogens on the next carbon": "nhiều hơn một vạch so với số hydrogen trên carbon kế bên"
