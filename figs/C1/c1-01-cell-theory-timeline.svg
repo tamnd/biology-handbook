@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.92pt" height="147.67pt" viewBox="0 0 357.92 147.67">
 <!-- figure c1-01-cell-theory-timeline from figs/C1/c1-01-cell-theory-timeline.py, function cell_theory_timeline; fig:c1-01-cell-theory-timeline -->
-<metadata id="m3-figure">{"name": "c1-01-cell-theory-timeline", "source": "figs/C1/c1-01-cell-theory-timeline.py", "function": "cell_theory_timeline", "labels": ["fig:c1-01-cell-theory-timeline"], "sha256": "32adfaec1261b500b02cb16a29cc1337e57ca00eae278fe170af87283ecd1922", "alt": "A line of years from 1660 to 1860 with six marks. 1665 Hooke names the cell. 1677 Leeuwenhoek's little animals. 1831 Brown describes the nucleus. 1838 Schleiden, plants are made of cells. 1839 Schwann, animals too. 1855 to 1858 Virchow, every cell from a cell."}</metadata>
+<metadata id="m3-figure">{"name": "c1-01-cell-theory-timeline", "source": "figs/C1/c1-01-cell-theory-timeline.py", "function": "cell_theory_timeline", "labels": ["fig:c1-01-cell-theory-timeline"], "sha256": "dadd8024adf316d2023f9ff66c812f194afb6b473e194a1f64683773a6840f5e", "alt": "A line of years from 1660 to 1860 with six marks. 1665 Hooke names the cell. 1677 Leeuwenhoek's little animals. 1831 Brown describes the nucleus. 1838 Schleiden, plants are made of cells. 1839 Schwann, animals too. 1855 to 1858 Virchow, every cell from a cell."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

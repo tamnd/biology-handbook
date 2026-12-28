@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="182.06pt" height="117.82pt" viewBox="0 0 182.06 117.82">
 <!-- figure c1-03-ecoli from figs/C1/c1-03-ecoli.py, function ecoli; fig:ecoli -->
-<metadata id="m3-figure">{"name": "c1-03-ecoli", "source": "figs/C1/c1-03-ecoli.py", "function": "ecoli", "labels": ["fig:ecoli"], "sha256": "c55ed1df4c28caab972aa9726eb387c8b9c9f210c07461ff9d86524985fa294d", "sidecar": "998d7394949819bc58ef9c3bd5560d1a327b0ac3176523b5db88a75f1c552e10", "alt": "A rod-shaped cell with a wall, a single blue coiled loop of DNA lying free inside, orange grains of ribosomes around it, and several long tails."}</metadata>
+<metadata id="m3-figure">{"name": "c1-03-ecoli", "source": "figs/C1/c1-03-ecoli.py", "function": "ecoli", "labels": ["fig:ecoli"], "sha256": "a68100b1054010415b0ac2843bbecaebd6dc4c3c552ac1eade03adb50d7a3aac", "sidecar": "998d7394949819bc58ef9c3bd5560d1a327b0ac3176523b5db88a75f1c552e10", "alt": "A rod-shaped cell with a wall, a single blue coiled loop of DNA lying free inside, orange grains of ribosomes around it, and several long tails."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

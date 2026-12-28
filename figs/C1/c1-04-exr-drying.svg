@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="219.08pt" height="161.62pt" viewBox="0 0 219.08 161.62">
 <!-- figure c1-04-exr-drying from figs/C1/c1-04-exr-drying.py, function exr_drying; fig:c1-04-exr-drying -->
-<metadata id="m3-figure">{"name": "c1-04-exr-drying", "source": "figs/C1/c1-04-exr-drying.py", "function": "exr_drying", "labels": ["fig:c1-04-exr-drying"], "sha256": "26269c6ed4bbe88d9c9db4187dd76afdbcf8913f0a38a97691374d1cdbd6d3e8", "alt": "A graph with time in days across and mass as a share of fresh mass, from 0 to 100 percent, up. Two curves fall from 100 percent and flatten. The potato curve flattens at about 21 percent on day 3. The apple curve flattens lower, at about 15 percent, on day 4."}</metadata>
+<metadata id="m3-figure">{"name": "c1-04-exr-drying", "source": "figs/C1/c1-04-exr-drying.py", "function": "exr_drying", "labels": ["fig:c1-04-exr-drying"], "sha256": "46abeb3c86c82243a357fc5ff838e1d4567ab21cbceead1ec877c2e11502af90", "alt": "A graph with time in days across and mass as a share of fresh mass, from 0 to 100 percent, up. Two curves fall from 100 percent and flatten. The potato curve flattens at about 21 percent on day 3. The apple curve flattens lower, at about 15 percent, on day 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="275.3pt" height="177.48pt" viewBox="0 0 275.3 177.48">
 <!-- figure c1-02-lab-bulbs from figs/C1/c1-02-lab-bulbs.py, function lab_bulbs; fig:lab-bulbs -->
-<metadata id="m3-figure">{"name": "c1-02-lab-bulbs", "source": "figs/C1/c1-02-lab-bulbs.py", "function": "lab_bulbs", "labels": ["fig:lab-bulbs"], "sha256": "3b3ac1eb23b36de97b95767bc0b16a30e39fb2e28de6a1a05c21a4dc84985395", "sidecar": "93cece2fd0726078d70256d4beb1ce5ff9f4d0633aed0bdbad9a5a7332936b1c", "alt": "Two columns of points, five small onions and five large ones, between 240 and 380 micrometres. A bar marks the mean of each column with its standard error. The bars overlap almost completely."}</metadata>
+<metadata id="m3-figure">{"name": "c1-02-lab-bulbs", "source": "figs/C1/c1-02-lab-bulbs.py", "function": "lab_bulbs", "labels": ["fig:lab-bulbs"], "sha256": "d4094d56a476c001317345ab389c36646fa0b47480255fdbc6e8f24c9bb3faa5", "sidecar": "93cece2fd0726078d70256d4beb1ce5ff9f4d0633aed0bdbad9a5a7332936b1c", "alt": "Two columns of points, five small onions and five large ones, between 240 and 380 micrometres. A bar marks the mean of each column with its standard error. The bars overlap almost completely."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

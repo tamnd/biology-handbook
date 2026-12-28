@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.5pt" height="248.47pt" viewBox="0 0 320.5 248.47">
 <!-- figure c1-02-motor-or-diffusion from figs/C1/c1-02-motor-or-diffusion.py, function motor_or_diffusion; fig:motor-or-diffusion -->
-<metadata id="m3-figure">{"name": "c1-02-motor-or-diffusion", "source": "figs/C1/c1-02-motor-or-diffusion.py", "function": "motor_or_diffusion", "labels": ["fig:motor-or-diffusion"], "sha256": "45b19caae1edb33c8ebdb5e3123bee4e5700fd4384b0297731023ce24e8b1a0d", "alt": "A chart with powers of ten on both axes, distance from 1 micrometre to 1 metre and time. The line for diffusion rises two steps for each step across, the line for a motor rises one. They cross at 20 micrometres. At one metre diffusion reads 1,600 years and the motor 12 days. A drawing of a nerve cell with its long axon runs along the distance axis."}</metadata>
+<metadata id="m3-figure">{"name": "c1-02-motor-or-diffusion", "source": "figs/C1/c1-02-motor-or-diffusion.py", "function": "motor_or_diffusion", "labels": ["fig:motor-or-diffusion"], "sha256": "5317d65aeb2054da24be54780601df1c05d63664a74ce19a321e1339a981c86b", "alt": "A chart with powers of ten on both axes, distance from 1 micrometre to 1 metre and time. The line for diffusion rises two steps for each step across, the line for a motor rises one. They cross at 20 micrometres. At one metre diffusion reads 1,600 years and the motor 12 days. A drawing of a nerve cell with its long axon runs along the distance axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

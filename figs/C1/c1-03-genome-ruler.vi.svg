@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.5pt" height="190.87pt" viewBox="0 0 338.5 190.87">
 <!-- figure c1-03-genome-ruler from figs/C1/c1-03-genome-ruler.py, function genome_ruler; fig:genome-ruler -->
-<metadata id="m3-figure">{"name": "c1-03-genome-ruler", "source": "figs/C1/c1-03-genome-ruler.py", "function": "genome_ruler", "labels": ["fig:genome-ruler"], "sha256": "c0186011ecdcf97474da1a823de86800e144e4a4070f4655ddbf8dd88603ed0a", "sidecar": "ad47156b2ec2cd05b8722ea530da2de6a84c7e98623c12fd8913d6f819cbd3e3", "alt": "A horizontal ruler in powers of ten from one hundred thousand to one trillion base pairs. The three prokaryotes, Mycoplasma, Haloferax and E. coli, cluster near the left. The eukaryotes, yeast, human and a fork fern, spread far to the right, up to 160 billion base pairs."}</metadata>
+<metadata id="m3-figure">{"name": "c1-03-genome-ruler", "source": "figs/C1/c1-03-genome-ruler.py", "function": "genome_ruler", "labels": ["fig:genome-ruler"], "sha256": "2bcaffad7ea27721cdd4ba9912a5fcc72d0a3a92c9f70d4e6ab0deb2a2b92a08", "sidecar": "ad47156b2ec2cd05b8722ea530da2de6a84c7e98623c12fd8913d6f819cbd3e3", "alt": "A horizontal ruler in powers of ten from one hundred thousand to one trillion base pairs. The three prokaryotes, Mycoplasma, Haloferax and E. coli, cluster near the left. The eukaryotes, yeast, human and a fork fern, spread far to the right, up to 160 billion base pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

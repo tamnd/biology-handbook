@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure c1-02-neurohr from figs/C1/c1-02-neurohr.py, function neurohr; fig:neurohr -->
-<metadata id="m3-figure">{"name": "c1-02-neurohr", "source": "figs/C1/c1-02-neurohr.py", "function": "neurohr", "labels": ["fig:neurohr"], "sha256": "2177dad501a15714523ad930f4130703ca5ea2f7c7007b1840f58509ecb7f81c", "alt": "On the left, two rows of yeast cells over six hours at 37 degrees. In the upper row the cells swell to nine times the volume, in the lower row they stay small. On the right, a bar chart of growth from hour 1 to hour 6: volume without the vacuole 7.9 times, all protein 5.5 times, dissolved protein and RNA 3.6 times."}</metadata>
+<metadata id="m3-figure">{"name": "c1-02-neurohr", "source": "figs/C1/c1-02-neurohr.py", "function": "neurohr", "labels": ["fig:neurohr"], "sha256": "ccf4ac53c3ead34f2486e90cb7955783eb015ff45489c2d0ac1756525bef3002", "alt": "On the left, two rows of yeast cells over six hours at 37 degrees. In the upper row the cells swell to nine times the volume, in the lower row they stay small. On the right, a bar chart of growth from hour 1 to hour 6: volume without the vacuole 7.9 times, all protein 5.5 times, dissolved protein and RNA 3.6 times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

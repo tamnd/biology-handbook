@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="312.23pt" height="182.1pt" viewBox="0 0 312.23 182.1">
 <!-- figure c1-03-shared-four from figs/C1/c1-03-shared-four.py, function shared_four; fig:shared-four -->
-<metadata id="m3-figure">{"name": "c1-03-shared-four", "source": "figs/C1/c1-03-shared-four.py", "function": "shared_four", "labels": ["fig:shared-four"], "sha256": "734106003c7cd949f8762e9041100b2ef19af7af512961a0898a1e055aee4395", "sidecar": "8b984a91e8243311e504b68d23ba34a5da80bd34a5c895c01eb011f4aac9bc68", "alt": "A plain round cell. Its edge is a brown double line, the membrane. Inside, a blue coiled thread is the DNA, orange grains near it are ribosomes, and a rust-red two-part molecule with a lightning sign is ATP. Each of the four is labelled."}</metadata>
+<metadata id="m3-figure">{"name": "c1-03-shared-four", "source": "figs/C1/c1-03-shared-four.py", "function": "shared_four", "labels": ["fig:shared-four"], "sha256": "42007621d329d0679422c2fb7f67320f95e989453ed723ca3dca22942aa69d97", "sidecar": "8b984a91e8243311e504b68d23ba34a5da80bd34a5c895c01eb011f4aac9bc68", "alt": "A plain round cell. Its edge is a brown double line, the membrane. Inside, a blue coiled thread is the DNA, orange grains near it are ribosomes, and a rust-red two-part molecule with a lightning sign is ATP. Each of the four is labelled."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

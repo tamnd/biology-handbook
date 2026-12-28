@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="169.27pt" viewBox="0 0 302.5 169.27">
 <!-- figure c1-02-same-shape from figs/C1/c1-02-same-shape.py, function same_shape; fig:same-shape -->
-<metadata id="m3-figure">{"name": "c1-02-same-shape", "source": "figs/C1/c1-02-same-shape.py", "function": "same_shape", "labels": ["fig:same-shape"], "sha256": "4c748b498abae62c3c0948bac09cbf563211751927da2be7d89d42ab588073f4", "alt": "An irregular cell with bumps, and beside it the same outline twice as long. One small square patch on the skin becomes four patches. One small cube of the inside becomes eight cubes."}</metadata>
+<metadata id="m3-figure">{"name": "c1-02-same-shape", "source": "figs/C1/c1-02-same-shape.py", "function": "same_shape", "labels": ["fig:same-shape"], "sha256": "26506279c6818eaa891e1e69f87af58a245c6fd4c14486310ef73cfcc1b29c53", "alt": "An irregular cell with bumps, and beside it the same outline twice as long. One small square patch on the skin becomes four patches. One small cube of the inside becomes eight cubes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

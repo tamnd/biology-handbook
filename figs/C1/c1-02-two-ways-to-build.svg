@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284.5pt" height="180.07pt" viewBox="0 0 284.5 180.07">
 <!-- figure c1-02-two-ways-to-build from figs/C1/c1-02-two-ways-to-build.py, function two_ways_to_build; fig:two-ways-to-build -->
-<metadata id="m3-figure">{"name": "c1-02-two-ways-to-build", "source": "figs/C1/c1-02-two-ways-to-build.py", "function": "two_ways_to_build", "labels": ["fig:two-ways-to-build"], "sha256": "82173311834648c9018dbd596e8e1b30226c0d58cfa04ecda0d657163db8d5d5", "alt": "A small block of 8 cells stands on the left. Two arrows lead to two large blocks of the same size. The upper block has 8 large cells. The lower block has 64 cells of the first size, and a tick mark stands beside it."}</metadata>
+<metadata id="m3-figure">{"name": "c1-02-two-ways-to-build", "source": "figs/C1/c1-02-two-ways-to-build.py", "function": "two_ways_to_build", "labels": ["fig:two-ways-to-build"], "sha256": "a271f34bc38a15311026c894014b85243b5b6f694fdaef169dcf04ebef90e620", "alt": "A small block of 8 cells stands on the left. Two arrows lead to two large blocks of the same size. The upper block has 8 large cells. The lower block has 64 cells of the first size, and a tick mark stands beside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

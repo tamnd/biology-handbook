@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.76pt" height="212.47pt" viewBox="0 0 301.76 212.47">
 <!-- figure c1-06-osmosis-u-tube from figs/C1/c1-06-osmosis-u-tube.py, function osmosis_u_tube; fig:c1-06-osmosis-u-tube -->
-<metadata id="m3-figure">{"name": "c1-06-osmosis-u-tube", "source": "figs/C1/c1-06-osmosis-u-tube.py", "function": "osmosis_u_tube", "labels": ["fig:c1-06-osmosis-u-tube"], "sha256": "e2db3ec40c1544f192797ebe61955a4a693688454688a72251d325e1770fe416", "sidecar": "1f1680a371b48406e5187e0aec049a9de6d6fb94b01642da73ddf863fe22768f", "alt": "A U-tube with a vertical membrane across the bottom bend. The left arm holds pure water at a lower level; the right arm holds sugar water that has risen. A double arrow on the right marks the height difference h. Labels give the osmotic pressure from the law of van't Hoff."}</metadata>
+<metadata id="m3-figure">{"name": "c1-06-osmosis-u-tube", "source": "figs/C1/c1-06-osmosis-u-tube.py", "function": "osmosis_u_tube", "labels": ["fig:c1-06-osmosis-u-tube"], "sha256": "e2db3ec40c1544f192797ebe61955a4a693688454688a72251d325e1770fe416", "sidecar": "eca4fbf273f4012b55302f0bed62c119a941d5a58c0a05fe41f0d9b567aabd1c", "alt": "A U-tube with a vertical membrane across the bottom bend. The left arm holds pure water at a lower level; the right arm holds sugar water that has risen. A double arrow on the right marks the height difference h. Labels give the osmotic pressure from the law of van't Hoff."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="197.09pt" height="135.23pt" viewBox="0 0 197.09 135.23">
 <!-- figure c1-03-haloferax from figs/C1/c1-03-haloferax.py, function haloferax; fig:haloferax -->
-<metadata id="m3-figure">{"name": "c1-03-haloferax", "source": "figs/C1/c1-03-haloferax.py", "function": "haloferax", "labels": ["fig:haloferax"], "sha256": "bf8d6362920d502c8615c643d544b419083edcc1dc9577a49bc0fe198039cf64", "sidecar": "d302a6a87135ce17e03b8423a2274a771fb9caca992ddb33f6b00b27666f0a7b", "alt": "A flat, irregular cell with a wall of its own kind, blue DNA in several pieces lying free, and orange grains of ribosomes. Salt crystals are drawn around it."}</metadata>
+<metadata id="m3-figure">{"name": "c1-03-haloferax", "source": "figs/C1/c1-03-haloferax.py", "function": "haloferax", "labels": ["fig:haloferax"], "sha256": "007c3a47fc7aa27a7afe17ddbe56f9ad98004b09e8e1fbf65408fc3754e06211", "sidecar": "d302a6a87135ce17e03b8423a2274a771fb9caca992ddb33f6b00b27666f0a7b", "alt": "A flat, irregular cell with a wall of its own kind, blue DNA in several pieces lying free, and orange grains of ribosomes. Salt crystals are drawn around it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

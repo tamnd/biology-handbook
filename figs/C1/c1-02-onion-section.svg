@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.5pt" height="122.47pt" viewBox="0 0 320.5 122.47">
 <!-- figure c1-02-onion-section from figs/C1/c1-02-onion-section.py, function onion_section; fig:onion-section -->
-<metadata id="m3-figure">{"name": "c1-02-onion-section", "source": "figs/C1/c1-02-onion-section.py", "function": "onion_section", "labels": ["fig:onion-section"], "sha256": "59211084456413c18a0691a54618cb8cfec6be94535b766814c03894ac01c13b", "alt": "A long onion cell cut lengthwise. A thick wall, a thin coat of cytoplasm with the nucleus pressed to one side, and a large pale vacuole that fills the middle. The arrow from the skin to the farthest living point is very short."}</metadata>
+<metadata id="m3-figure">{"name": "c1-02-onion-section", "source": "figs/C1/c1-02-onion-section.py", "function": "onion_section", "labels": ["fig:onion-section"], "sha256": "8a85c6bf1453bce90c3a83e27dde7e8e67b8c7c503d9d41d3f2091762407ab89", "alt": "A long onion cell cut lengthwise. A thick wall, a thin coat of cytoplasm with the nucleus pressed to one side, and a large pale vacuole that fills the middle. The arrow from the skin to the farthest living point is very short."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

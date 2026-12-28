@@ -22,7 +22,7 @@ def contents(c, hx, hy, inset):
                    fill=tint(WATER, 0.5), color=MEMBRANE, width=1.4)
 
 
-@figure("c1-06-tonicity-plant", size=(4.77, 1.85), panels=3,
+@figure("c1-06-tonicity-plant", size=(4.6, 1.85), panels=3,
         alt="Three plant cells in a row, each a box with a thick olive wall. Left, turgid: the membrane and sap press against the wall, water arrows in. Middle, flaccid: the membrane just meets the wall. Right, plasmolysed: the membrane and sap have shrunk into a ball in the middle, a clear gap to the wall marked in the accent, water arrows out.")
 def tonicity_plant(turgid, flaccid, plasmo):
     for c in (turgid, flaccid, plasmo):

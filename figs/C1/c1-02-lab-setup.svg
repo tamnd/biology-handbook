@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.71pt" height="155.36pt" viewBox="0 0 351.71 155.36">
 <!-- figure c1-02-lab-setup from figs/C1/c1-02-lab-setup.py, function lab_setup; fig:lab-setup -->
-<metadata id="m3-figure">{"name": "c1-02-lab-setup", "source": "figs/C1/c1-02-lab-setup.py", "function": "lab_setup", "labels": ["fig:lab-setup"], "sha256": "f8151d2061f17b6ea81fc78b86f69faf42db13dcb9046d17ec62bd1ab5f6d5b0", "alt": "Left: an onion cut in half from top to root, with the third fleshy scale marked, and a small square marked half way up on its inner side. Middle: a slide with a drop of water, a flat piece of skin and a cover. Right: a phone with a clip lens above the slide, and a lamp behind white paper below it."}</metadata>
+<metadata id="m3-figure">{"name": "c1-02-lab-setup", "source": "figs/C1/c1-02-lab-setup.py", "function": "lab_setup", "labels": ["fig:lab-setup"], "sha256": "efcc5b753b386b057e223740f1164ae00636d5f18b9fc1e121aa03e6dcf39931", "alt": "Left: an onion cut in half from top to root, with the third fleshy scale marked, and a small square marked half way up on its inner side. Middle: a slide with a drop of water, a flat piece of skin and a cover. Right: a phone with a clip lens above the slide, and a lamp behind white paper below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

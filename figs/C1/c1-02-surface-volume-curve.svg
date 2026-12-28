@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.2pt" height="217.23pt" viewBox="0 0 293.2 217.23">
 <!-- figure c1-02-surface-volume-curve from figs/C1/c1-02-surface-volume-curve.py, function surface_volume_curve; fig:surface-volume-curve -->
-<metadata id="m3-figure">{"name": "c1-02-surface-volume-curve", "source": "figs/C1/c1-02-surface-volume-curve.py", "function": "surface_volume_curve", "labels": ["fig:surface-volume-curve"], "sha256": "29f0e7b64306023b62bb970df085918705d19e9ad5c26a084354b0c09ee90945", "alt": "A chart with powers of ten on both axes. Across: the width of a ball from 1 to 1,000 micrometres. Up: surface over volume. A straight line falls from 6 to 0.006 per micrometre. Points on it mark a yeast cell, a cancer cell, a human egg and a frog egg. A human red blood cell is drawn as a point above the line."}</metadata>
+<metadata id="m3-figure">{"name": "c1-02-surface-volume-curve", "source": "figs/C1/c1-02-surface-volume-curve.py", "function": "surface_volume_curve", "labels": ["fig:surface-volume-curve"], "sha256": "9098361324e5d5dd89b9e5b797126423bedfc78a3fc02c98e6a66a086db1116e", "alt": "A chart with powers of ten on both axes. Across: the width of a ball from 1 to 1,000 micrometres. Up: surface over volume. A straight line falls from 6 to 0.006 per micrometre. Points on it mark a yeast cell, a cancer cell, a human egg and a frog egg. A human red blood cell is drawn as a point above the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

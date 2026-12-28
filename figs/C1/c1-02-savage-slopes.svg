@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="183.67pt" viewBox="0 0 302.5 183.67">
 <!-- figure c1-02-savage-slopes from figs/C1/c1-02-savage-slopes.py, function savage_slopes; fig:savage-slopes -->
-<metadata id="m3-figure">{"name": "c1-02-savage-slopes", "source": "figs/C1/c1-02-savage-slopes.py", "function": "savage_slopes", "labels": ["fig:savage-slopes"], "sha256": "cac64559e3ac62d19962e293fccf85214363466106224832a13db9a5d4db03ea", "alt": "A chart of slopes with error bars. Red cells, liver cells and fibroblasts have points on the line at 0. Small nerve cells of the cerebellum stand at 0.14, Purkinje cells at 0.18, and two sets of fat cells at 0.13 and 0.17. A dashed line far to the right, at 1, is marked: the cell grows as the body."}</metadata>
+<metadata id="m3-figure">{"name": "c1-02-savage-slopes", "source": "figs/C1/c1-02-savage-slopes.py", "function": "savage_slopes", "labels": ["fig:savage-slopes"], "sha256": "7ef880f5c5b177620ecdbbefffe8f7204438a40312b606a5738bb0f9463886fd", "alt": "A chart of slopes with error bars. Red cells, liver cells and fibroblasts have points on the line at 0. Small nerve cells of the cerebellum stand at 0.14, Purkinje cells at 0.18, and two sets of fat cells at 0.13 and 0.17. A dashed line far to the right, at 1, is marked: the cell grows as the body."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

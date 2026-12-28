@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="231.06pt" height="174.33pt" viewBox="0 0 231.06 174.33">
 <!-- figure c1-01-cork-box from figs/C1/c1-01-cork-box.py, function cork_box; fig:c1-01-cork-box -->
-<metadata id="m3-figure">{"name": "c1-01-cork-box", "source": "figs/C1/c1-01-cork-box.py", "function": "cork_box", "labels": ["fig:c1-01-cork-box"], "sha256": "aa1098c3ba7184b196f595456896b3096a69f8e4831e7dbf8be1e46cbecd3eb8", "alt": "A see-through cube one millimetre on a side, drawn with a grid of about twenty boxes along each edge. A call-out magnifies one row to show single cork cells, each about fifty micrometres across; one cell is in the accent colour. The counts are printed: about eight thousand boxes in the cube, and about a thousand million in a cubic inch."}</metadata>
+<metadata id="m3-figure">{"name": "c1-01-cork-box", "source": "figs/C1/c1-01-cork-box.py", "function": "cork_box", "labels": ["fig:c1-01-cork-box"], "sha256": "5482054d95be2f8e34467e272b435209a883ba62d805af7f51eb3d6854974bfd", "alt": "A see-through cube one millimetre on a side, drawn with a grid of about twenty boxes along each edge. A call-out magnifies one row to show single cork cells, each about fifty micrometres across; one cell is in the accent colour. The counts are printed: about eight thousand boxes in the cube, and about a thousand million in a cubic inch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

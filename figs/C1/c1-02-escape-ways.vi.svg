@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.31pt" height="115.05pt" viewBox="0 0 377.31 115.05">
 <!-- figure c1-02-escape-ways from figs/C1/c1-02-escape-ways.py, function escape_ways; fig:escape-ways -->
-<metadata id="m3-figure">{"name": "c1-02-escape-ways", "source": "figs/C1/c1-02-escape-ways.py", "function": "escape_ways", "labels": ["fig:escape-ways"], "sha256": "41b1242dc66b23507c01d0b0397a20229aef0425ee0bec0c11a4f504a50690b8", "sidecar": "44164e56e739e1166f98fd4868a0e9b844421a71d603c69673796f55a593e963", "alt": "A row of five drawings. Flat: a red blood cell from the side. Long: a nerve cell with motors on a track. Stirred: a tube with a stream that goes up one side and down the other. Folded: a cell with a brush of thin fingers on top. Mostly empty: a large cell with a thin living layer around a pale store. In each, short bent arrows mark the short way that diffusion still has to go."}</metadata>
+<metadata id="m3-figure">{"name": "c1-02-escape-ways", "source": "figs/C1/c1-02-escape-ways.py", "function": "escape_ways", "labels": ["fig:escape-ways"], "sha256": "a51974d9d7332a54744ca7d30c2da0d44c8379ef611fedcd05d60477d13026c8", "sidecar": "44164e56e739e1166f98fd4868a0e9b844421a71d603c69673796f55a593e963", "alt": "A row of five drawings. Flat: a red blood cell from the side. Long: a nerve cell with motors on a track. Stirred: a tube with a stream that goes up one side and down the other. Folded: a cell with a brush of thin fingers on top. Mostly empty: a large cell with a thin living layer around a pale store. In each, short bent arrows mark the short way that diffusion still has to go."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

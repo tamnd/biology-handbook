@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.28pt" height="159.03pt" viewBox="0 0 291.28 159.03">
 <!-- figure c1-03-chapter-map from figs/C1/c1-03-chapter-map.py, function chapter_map; fig:chapter-map -->
-<metadata id="m3-figure">{"name": "c1-03-chapter-map", "source": "figs/C1/c1-03-chapter-map.py", "function": "chapter_map", "labels": ["fig:chapter-map"], "sha256": "6f65e6a7921ffc8136b7f91b5b58a22a30f9aab28434161dc224beca7b8c670f", "sidecar": "d37ef661780260dfe8ef86f660f1652cf924f612406334e1747f8f5035e6826b", "alt": "A path with five stops. What every cell has leads to Two floor plans in the middle, drawn in the accent. From the middle two arrows go out, one to The three domains and one to Sizes and genomes, which both lead on to Across scales. The lab hangs below the middle."}</metadata>
+<metadata id="m3-figure">{"name": "c1-03-chapter-map", "source": "figs/C1/c1-03-chapter-map.py", "function": "chapter_map", "labels": ["fig:chapter-map"], "sha256": "a23855c0af5e9e554c00fad227a79607c79942ab983a3127deade8f6aeb9739e", "sidecar": "d37ef661780260dfe8ef86f660f1652cf924f612406334e1747f8f5035e6826b", "alt": "A path with five stops. What every cell has leads to Two floor plans in the middle, drawn in the accent. From the middle two arrows go out, one to The three domains and one to Sizes and genomes, which both lead on to Across scales. The lab hangs below the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

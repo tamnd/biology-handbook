@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="203.35pt" viewBox="0 0 378.1 203.35">
 <!-- figure c1-02-data-lab-plot from figs/C1/c1-02-data-lab-plot.py, function data_lab_plot; fig:data-lab-plot -->
-<metadata id="m3-figure">{"name": "c1-02-data-lab-plot", "source": "figs/C1/c1-02-data-lab-plot.py", "function": "data_lab_plot", "labels": ["fig:data-lab-plot"], "sha256": "5c82599009d7e24afd362c9132c841eb518ada21d81deacbbcdd817a86272a3b", "sidecar": "eba5cc395c784b4362ce485e365365230d8cfb3504b39d471598bbfbbfa2cc02", "alt": "Sixteen cells as points on a line with powers of ten, from 4 micrometres to 1 metre. Round cells have one sign and long cells another. Most points stand between 4 and 100 micrometres. The frog egg cell, the two giant bacteria, the stonewort, the nerve cell and the seaweed stand far to the right."}</metadata>
+<metadata id="m3-figure">{"name": "c1-02-data-lab-plot", "source": "figs/C1/c1-02-data-lab-plot.py", "function": "data_lab_plot", "labels": ["fig:data-lab-plot"], "sha256": "367787ccfca1e157f86f421ad43194d2526db252c7b935f285ca26f91a0f1746", "sidecar": "eba5cc395c784b4362ce485e365365230d8cfb3504b39d471598bbfbbfa2cc02", "alt": "Sixteen cells as points on a line with powers of ten, from 4 micrometres to 1 metre. Round cells have one sign and long cells another. Most points stand between 4 and 100 micrometres. The frog egg cell, the two giant bacteria, the stonewort, the nerve cell and the seaweed stand far to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

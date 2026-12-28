@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.9pt" height="208.87pt" viewBox="0 0 280.9 208.87">
 <!-- figure c1-04-charge-balance from figs/C1/c1-04-charge-balance.py, function charge_balance; fig:c1-04-charge-balance -->
-<metadata id="m3-figure">{"name": "c1-04-charge-balance", "source": "figs/C1/c1-04-charge-balance.py", "function": "charge_balance", "labels": ["fig:c1-04-charge-balance"], "sha256": "9543666ba4316e5c9fb73ff3308ec65c347dc7ae310f9125b4454134ee71c314", "alt": "Two columns of equal height, one for positive charge and one for negative charge. The positive column is almost all potassium, with a thin band of magnesium and other ions. The negative column is split between glutamate, other small negative molecules, and a large band marked proteins, nucleic acids and other big molecules. A note says the two columns must match."}</metadata>
+<metadata id="m3-figure">{"name": "c1-04-charge-balance", "source": "figs/C1/c1-04-charge-balance.py", "function": "charge_balance", "labels": ["fig:c1-04-charge-balance"], "sha256": "35c83ec2834cbfef702f16103a6ec34fa20538b074a2b041d58e5b2a191c361b", "alt": "Two columns of equal height, one for positive charge and one for negative charge. The positive column is almost all potassium, with a thin band of magnesium and other ions. The negative column is split between glutamate, other small negative molecules, and a large band marked proteins, nucleic acids and other big molecules. A note says the two columns must match."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

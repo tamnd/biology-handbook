@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.5pt" height="205.27pt" viewBox="0 0 356.5 205.27">
 <!-- figure c1-02-summary-two-rules from figs/C1/c1-02-summary-two-rules.py, function summary_two_rules; fig:summary-two-rules -->
-<metadata id="m3-figure">{"name": "c1-02-summary-two-rules", "source": "figs/C1/c1-02-summary-two-rules.py", "function": "summary_two_rules", "labels": ["fig:summary-two-rules"], "sha256": "a10eafec0e01650a3cbf04d6fa848ef2cc4e8d18d4d3689d4507f8f85b856c5b", "alt": "A line of lengths from 1 micrometre to 1 metre. A shaded band from 1 to 100 micrometres holds round cells and is marked: diffusion is enough. Beyond it stand the five kinds of cells that escape, each with a small picture: flat, long, stirred, folded, mostly empty. Above the line, the time for a protein grows from a twentieth of a second to 14 hours and to 1,600 years."}</metadata>
+<metadata id="m3-figure">{"name": "c1-02-summary-two-rules", "source": "figs/C1/c1-02-summary-two-rules.py", "function": "summary_two_rules", "labels": ["fig:summary-two-rules"], "sha256": "37aecbd37a9615d6cf25575d187625f3fb8b7cdc3b55619b7b18aff54d7de404", "alt": "A line of lengths from 1 micrometre to 1 metre. A shaded band from 1 to 100 micrometres holds round cells and is marked: diffusion is enough. Beyond it stand the five kinds of cells that escape, each with a small picture: flat, long, stirred, folded, mostly empty. Above the line, the time for a protein grows from a twentieth of a second to 14 hours and to 1,600 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

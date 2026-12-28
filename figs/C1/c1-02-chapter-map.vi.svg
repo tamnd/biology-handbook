@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.9pt" height="212.47pt" viewBox="0 0 334.9 212.47">
 <!-- figure c1-02-chapter-map from figs/C1/c1-02-chapter-map.py, function chapter_map; fig:c1-02-chapter-map -->
-<metadata id="m3-figure">{"name": "c1-02-chapter-map", "source": "figs/C1/c1-02-chapter-map.py", "function": "chapter_map", "labels": ["fig:c1-02-chapter-map"], "sha256": "2bdd1d9c554c68e2127ff1157d056e783002ab7bcbc2d1870baacdc90786f3fb", "sidecar": "0fa42e269a529e4ee9dc2d8dfc49e44c72acfefd3b8fbe816dc2a80b73b83763", "alt": "A path with six stops. Elephant and mouse leads to two parallel stops, surface and volume, and diffusion time. The two meet at the largest fed cell. From there the path goes to cells that escape, and then to the limits of the rule. The lab hangs below the two parallel stops."}</metadata>
+<metadata id="m3-figure">{"name": "c1-02-chapter-map", "source": "figs/C1/c1-02-chapter-map.py", "function": "chapter_map", "labels": ["fig:c1-02-chapter-map"], "sha256": "26c5d5c1f2ff41f86741c5c4e68ab3604df53f66f5eb948aaf1edeac8bbd0d1d", "sidecar": "0fa42e269a529e4ee9dc2d8dfc49e44c72acfefd3b8fbe816dc2a80b73b83763", "alt": "A path with six stops. Elephant and mouse leads to two parallel stops, surface and volume, and diffusion time. The two meet at the largest fed cell. From there the path goes to cells that escape, and then to the limits of the rule. The lab hangs below the two parallel stops."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

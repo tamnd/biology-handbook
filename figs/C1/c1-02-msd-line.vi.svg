@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284.5pt" height="133.55pt" viewBox="0 0 284.5 133.55">
 <!-- figure c1-02-msd-line from figs/C1/c1-02-msd-line.py, function msd_line; fig:msd-line -->
-<metadata id="m3-figure">{"name": "c1-02-msd-line", "source": "figs/C1/c1-02-msd-line.py", "function": "msd_line", "labels": ["fig:msd-line"], "sha256": "91542f3fd40d27f36caa3b8556ea86f298623575ca05ff87bd11ffefba7aa011", "sidecar": "e84f60fbdbb9ff1a2be77f8f5734f1f1d283a3e29aef5e88c577c3f3d597459c", "alt": "Mean square displacement against the number of steps, from 0 to 200. The simulated points lie on a straight line with the slope 1. A second small panel shows the typical distance, which bends over like a square root."}</metadata>
+<metadata id="m3-figure">{"name": "c1-02-msd-line", "source": "figs/C1/c1-02-msd-line.py", "function": "msd_line", "labels": ["fig:msd-line"], "sha256": "aae58a61b24becb25111ff671cab6b68a59509a04f8eb0854e1e18c319932a82", "sidecar": "e84f60fbdbb9ff1a2be77f8f5734f1f1d283a3e29aef5e88c577c3f3d597459c", "alt": "Mean square displacement against the number of steps, from 0 to 200. The simulated points lie on a straight line with the slope 1. A second small panel shows the typical distance, which bends over like a square root."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

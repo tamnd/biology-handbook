@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="124.83pt" viewBox="0 0 302.5 124.83">
 <!-- figure c1-02-lab-scale from figs/C1/c1-02-lab-scale.py, function lab_scale; fig:lab-scale -->
-<metadata id="m3-figure">{"name": "c1-02-lab-scale", "source": "figs/C1/c1-02-lab-scale.py", "function": "lab_scale", "labels": ["fig:lab-scale"], "sha256": "2db8d93873d77d082d73f9812f1bfcd55778db8fef8389b32bef5c1ceb9de705", "alt": "Two photographs drawn at the same zoom. Left: two lines of a printed scale, 1 millimetre apart, with the count of 1,450 pixels between them. Right: an onion cell with the count of 450 pixels from end to end."}</metadata>
+<metadata id="m3-figure">{"name": "c1-02-lab-scale", "source": "figs/C1/c1-02-lab-scale.py", "function": "lab_scale", "labels": ["fig:lab-scale"], "sha256": "8441382db5783281dbc326a93b5cd7681c80c680fb5036153ade21fa12c821cc", "alt": "Two photographs drawn at the same zoom. Left: two lines of a printed scale, 1 millimetre apart, with the count of 1,450 pixels between them. Right: an onion cell with the count of 450 pixels from end to end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

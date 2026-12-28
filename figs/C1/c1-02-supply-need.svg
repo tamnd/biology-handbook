@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="212.47pt" viewBox="0 0 302.5 212.47">
 <!-- figure c1-02-supply-need from figs/C1/c1-02-supply-need.py, function supply_need; fig:supply-need -->
-<metadata id="m3-figure">{"name": "c1-02-supply-need", "source": "figs/C1/c1-02-supply-need.py", "function": "supply_need", "labels": ["fig:supply-need"], "sha256": "d821941530c01e7c395aff275a79f23c6c25562e8110c4e33d3e02d1f10bdeca", "alt": "Two curves against the radius of the cell. Supply is a straight line from zero. Need starts below it and bends upwards ever more steeply. They cross at one radius, marked as the largest fed cell. To the left the area between them is marked enough, to the right hungry."}</metadata>
+<metadata id="m3-figure">{"name": "c1-02-supply-need", "source": "figs/C1/c1-02-supply-need.py", "function": "supply_need", "labels": ["fig:supply-need"], "sha256": "8c2ea09c02d279adda7ca3a599e95d7f782f3befdddedd143565caf971ed6f5d", "alt": "Two curves against the radius of the cell. Supply is a straight line from zero. Need starts below it and bends upwards ever more steeply. They cross at one radius, marked as the largest fed cell. To the left the area between them is marked enough, to the right hungry."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="269.64pt" height="175.21pt" viewBox="0 0 269.64 175.21">
 <!-- figure c1-02-gel-cubes from figs/C1/c1-02-gel-cubes.py, function gel_cubes; fig:gel-cubes -->
-<metadata id="m3-figure">{"name": "c1-02-gel-cubes", "source": "figs/C1/c1-02-gel-cubes.py", "function": "gel_cubes", "labels": ["fig:gel-cubes"], "sha256": "85d24e2e92f654717c6e5f11fdf53cb33556b22b3b498f05e99c5834ff1f4cba", "alt": "Three cut cubes with edges of 1, 2 and 3 centimetres, side by side at one scale. Each has a blue rim of the same depth, 2.8 millimetres. The small one is almost all blue, with a tiny clear core. The large one is mostly clear."}</metadata>
+<metadata id="m3-figure">{"name": "c1-02-gel-cubes", "source": "figs/C1/c1-02-gel-cubes.py", "function": "gel_cubes", "labels": ["fig:gel-cubes"], "sha256": "176f50b485d04766a7c88986c6ccc99554d4b08a7645ee9fd5b58dda1aa74b06", "alt": "Three cut cubes with edges of 1, 2 and 3 centimetres, side by side at one scale. Each has a blue rim of the same depth, 2.8 millimetres. The small one is almost all blue, with a tiny clear core. The large one is mostly clear."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

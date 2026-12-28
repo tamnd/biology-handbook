@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="286.97pt" height="230.2pt" viewBox="0 0 286.97 230.2">
 <!-- figure c1-02-two-bloods from figs/C1/c1-02-two-bloods.py, function two_bloods; fig:two-bloods -->
-<metadata id="m3-figure">{"name": "c1-02-two-bloods", "source": "figs/C1/c1-02-two-bloods.py", "function": "two_bloods", "labels": ["fig:two-bloods"], "sha256": "308f385a86b65810ca893e2256e9c444e7d973d89d081cfeb930b6e52a015e4a", "sidecar": "012277bf3baf6cc2936de8430316f971e2fa45149c37d522672c8a3faed950a7", "alt": "Two round fields of view at the same scale. The left field holds pale red discs of an elephant, the right field discs of a mouse that are a little smaller. A scale bar of 10 micrometres stands below both. Small outlines of an elephant and a mouse, not to scale, name the fields."}</metadata>
+<metadata id="m3-figure">{"name": "c1-02-two-bloods", "source": "figs/C1/c1-02-two-bloods.py", "function": "two_bloods", "labels": ["fig:two-bloods"], "sha256": "3dea1a72b52352e500d78b3031156705daadc3619492f1a31c3def14a3d3f54b", "sidecar": "012277bf3baf6cc2936de8430316f971e2fa45149c37d522672c8a3faed950a7", "alt": "Two round fields of view at the same scale. The left field holds pale red discs of an elephant, the right field discs of a mouse that are a little smaller. A scale bar of 10 micrometres stands below both. Small outlines of an elephant and a mouse, not to scale, name the fields."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

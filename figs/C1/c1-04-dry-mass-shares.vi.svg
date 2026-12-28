@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="176.47pt" viewBox="0 0 302.5 176.47">
 <!-- figure c1-04-dry-mass-shares from figs/C1/c1-04-dry-mass-shares.py, function dry_mass_shares_fig; fig:c1-04-dry-mass-shares -->
-<metadata id="m3-figure">{"name": "c1-04-dry-mass-shares", "source": "figs/C1/c1-04-dry-mass-shares.py", "function": "dry_mass_shares_fig", "labels": ["fig:c1-04-dry-mass-shares"], "sha256": "38237ae935c7a63d75e684f48eb1d3b9640c1702822bc63aad249d9c51318bd9", "sidecar": "92250998514d3ec5996ba322f09b8add48852d3ef868078d2d286598a8a79aa9", "alt": "A bar broken into parts that add to 100 percent of the dry mass. Protein is the largest at 55 percent. RNA is 20 percent. Then lipid 9, lipopolysaccharide 3.4, DNA 3.1, cell wall 2.5, glycogen 2.5, and small molecules and ions about 4. The four macromolecule parts, protein, RNA, DNA and the cell envelope, are grouped and together are about nine tenths."}</metadata>
+<metadata id="m3-figure">{"name": "c1-04-dry-mass-shares", "source": "figs/C1/c1-04-dry-mass-shares.py", "function": "dry_mass_shares_fig", "labels": ["fig:c1-04-dry-mass-shares"], "sha256": "7a64ea1ef47ce48aa22478aa113fee33c5a16b8c6b1ec76054473c3b7b91231a", "sidecar": "92250998514d3ec5996ba322f09b8add48852d3ef868078d2d286598a8a79aa9", "alt": "A bar broken into parts that add to 100 percent of the dry mass. Protein is the largest at 55 percent. RNA is 20 percent. Then lipid 9, lipopolysaccharide 3.4, DNA 3.1, cell wall 2.5, glycogen 2.5, and small molecules and ions about 4. The four macromolecule parts, protein, RNA, DNA and the cell envelope, are grouped and together are about nine tenths."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="324.7pt" height="194.75pt" viewBox="0 0 324.7 194.75">
 <!-- figure c1-04-crowd-diffusion from figs/C1/c1-04-crowd-diffusion.py, function crowd_diffusion; fig:c1-04-crowd-diffusion -->
-<metadata id="m3-figure">{"name": "c1-04-crowd-diffusion", "source": "figs/C1/c1-04-crowd-diffusion.py", "function": "crowd_diffusion", "labels": ["fig:c1-04-crowd-diffusion"], "sha256": "8e627a937a7929601c7a4487e263ffca171e47989714e487be3d648a1fa0ebfc", "alt": "Two panels at the same scale. Left, water: a thin crooked path from a start dot wanders far across the panel. Right, cytoplasm: the same walk is hemmed in by many grey shapes of big molecules and stays near the start. A second, lighter path of a small molecule threads the gaps between the shapes and reaches almost as far as the water path."}</metadata>
+<metadata id="m3-figure">{"name": "c1-04-crowd-diffusion", "source": "figs/C1/c1-04-crowd-diffusion.py", "function": "crowd_diffusion", "labels": ["fig:c1-04-crowd-diffusion"], "sha256": "116c62574dddaa96033b14bfbad96f825ab52daf7bf81022f95a599b894fa642", "alt": "Two panels at the same scale. Left, water: a thin crooked path from a start dot wanders far across the panel. Right, cytoplasm: the same walk is hemmed in by many grey shapes of big molecules and stays near the start. A second, lighter path of a small molecule threads the gaps between the shapes and reaches almost as far as the water path."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -3,7 +3,7 @@ carries molecules far, faster than diffusion could (goldstein2015). Not to scale
 
 import numpy as np
 
-from bhb.figlib import FULL, figure, tint
+from bhb.figlib import figure, tint
 from bhb.figlib import bio
 
 from _c1_02 import CODE, LIVING, MEMBRANE, STORE, KEY, FLOW, crooked, flow  # noqa: F401
@@ -25,7 +25,7 @@ def cell(c):
                    fill=tint(STORE, 0.86))
 
 
-@figure("c1-02-chara-streaming", size=(FULL, 3.4), panels=PANELS,
+@figure("c1-02-chara-streaming", size=(5.2, 3.4), panels=PANELS,
         alt="Four panels of one long cell. 1: a motor with a sac on an actin thread near the wall. 2: the layer "
             "of cytoplasm slides up on the left and down on the right. 3: the store in the middle turns with it. "
             "4: one molecule rides far along the cell and then takes a short crooked path to the wall.")

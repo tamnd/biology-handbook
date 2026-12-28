@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.16pt" height="176.02pt" viewBox="0 0 280.16 176.02">
 <!-- figure c1-04-lab-plot from figs/C1/c1-04-lab-plot.py, function lab_plot; fig:c1-04-lab-plot -->
-<metadata id="m3-figure">{"name": "c1-04-lab-plot", "source": "figs/C1/c1-04-lab-plot.py", "function": "lab_plot", "labels": ["fig:c1-04-lab-plot"], "sha256": "8ccb8a3c73ac9c036dcd4a219b3c593dd0d030b4d10c01ad9659505a581b43fa", "sidecar": "281ffe6ec7e76f0fcc3238bd8344869dc4fad43b4a399b28dc7221c5365855d0", "alt": "A graph of mass against time in days for one pile of potato slices. The mass starts near 27 grams, falls steeply over the first day, more slowly over the second, and flattens on the third at about 6 grams. A dashed line marks the flat dry mass. A bracket from the start down to the dashed line is marked water, about four fifths."}</metadata>
+<metadata id="m3-figure">{"name": "c1-04-lab-plot", "source": "figs/C1/c1-04-lab-plot.py", "function": "lab_plot", "labels": ["fig:c1-04-lab-plot"], "sha256": "542f8eb820b58d18de3df88beb08cb4b3f88726389d668274fdb7a974f274b79", "sidecar": "db50dea9927d3e3187157aa16b5cef3e0db3faa1f84a82d389a5f6e3bdbde09c", "alt": "A graph of mass against time in days for one pile of potato slices. The mass starts near 27 grams, falls steeply over the first day, more slowly over the second, and flattens on the third at about 6 grams. A dashed line marks the flat dry mass. A bracket from the start down to the dashed line is marked water, about four fifths."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.7pt" height="136.87pt" viewBox="0 0 327.7 136.87">
 <!-- figure c1-10-kinesin-walk from figs/C1/c1-10-kinesin-walk.py, function kinesin_walk; fig:c1-10-kinesin-walk -->
-<metadata id="m3-figure">{"name": "c1-10-kinesin-walk", "source": "figs/C1/c1-10-kinesin-walk.py", "function": "kinesin_walk", "labels": ["fig:c1-10-kinesin-walk"], "sha256": "b87dde91ebcbf34ce7d9db99a622d150e34878a9890170cc7d26cc1dc42fa0c9", "alt": "Four panels of a two-headed motor on a thread of binding sites, a load on the stalk above. Panel 1: both heads down. Panel 2: the rear head lifts and swings forward over the front head. Panel 3: the swung head binds the next site ahead. Panel 4: the new rear head lifts, ready. The load has advanced by one step from panel 1 to panel 4."}</metadata>
+<metadata id="m3-figure">{"name": "c1-10-kinesin-walk", "source": "figs/C1/c1-10-kinesin-walk.py", "function": "kinesin_walk", "labels": ["fig:c1-10-kinesin-walk"], "sha256": "ea2b276ca581be86a13d52b52bca2b6dccf60375428c14ad8e575a3d7469db8c", "alt": "Four panels of a two-headed motor on a thread of binding sites, a load on the stalk above. Panel 1: both heads down. Panel 2: the rear head lifts and swings forward over the front head. Panel 3: the swung head binds the next site ahead. Panel 4: the new rear head lifts, ready. The load has advanced by one step from panel 1 to panel 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="273.56pt" height="146.3pt" viewBox="0 0 273.56 146.3">
 <!-- figure c1-02-caulerpa-photo from figs/C1/c1-02-caulerpa-photo.py, function caulerpa_photo; fig:caulerpa-photo -->
-<metadata id="m3-figure">{"name": "c1-02-caulerpa-photo", "source": "figs/C1/c1-02-caulerpa-photo.py", "function": "caulerpa_photo", "labels": ["fig:caulerpa-photo"], "sha256": "1756771fed81114a40a6bfdbd9197d379597bb4f417180b80aa422f8a1420e5a", "sidecar": "cc95b052a33cdbdbbd227c71998b1db163e6b30165a8bfdc7201fd03f7ba9c30", "alt": "A drawing of a dense bed of bright green, feather-shaped fronds on a sandy sea floor. Creeping stems on the sand join the fronds."}</metadata>
+<metadata id="m3-figure">{"name": "c1-02-caulerpa-photo", "source": "figs/C1/c1-02-caulerpa-photo.py", "function": "caulerpa_photo", "labels": ["fig:caulerpa-photo"], "sha256": "851cf003de8e38bec46003412d0b2083d9e67055439559798bfe5e5e088ca0a8", "sidecar": "cc95b052a33cdbdbbd227c71998b1db163e6b30165a8bfdc7201fd03f7ba9c30", "alt": "A drawing of a dense bed of bright green, feather-shaped fronds on a sandy sea floor. Creeping stems on the sand join the fronds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

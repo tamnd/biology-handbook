@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure c1-04-across-scales from figs/C1/c1-04-across-scales.py, function across_scales; fig:c1-04-across-scales -->
-<metadata id="m3-figure">{"name": "c1-04-across-scales", "source": "figs/C1/c1-04-across-scales.py", "function": "across_scales", "labels": ["fig:c1-04-across-scales"], "sha256": "15563b95b56649fc9a8f32d5d3a93f203d01f91c4f14ceb68ba9ac49a08e1143", "alt": "Five stops on a line of sizes, left to right, not to scale. A single folded protein with its water coat. The crowded cytoplasm of a bacterium. A human cell with the same crowd inside one of its rooms. A whole human body marked about sixty percent water. A landscape of living things marked mostly water. Water is a pale fill at every stop and the big molecules are darker shapes."}</metadata>
+<metadata id="m3-figure">{"name": "c1-04-across-scales", "source": "figs/C1/c1-04-across-scales.py", "function": "across_scales", "labels": ["fig:c1-04-across-scales"], "sha256": "a20c64ce49e5f4277a98bec29cc28c719cc524034cd1804c032f975f59c57439", "alt": "Five stops on a line of sizes, left to right, not to scale. A single folded protein with its water coat. The crowded cytoplasm of a bacterium. A human cell with the same crowd inside one of its rooms. A whole human body marked about sixty percent water. A landscape of living things marked mostly water. Water is a pale fill at every stop and the big molecules are darker shapes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
