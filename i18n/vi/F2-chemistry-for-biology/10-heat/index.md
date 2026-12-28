@@ -45,7 +45,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu trả lời ch
 
 Đường đi xuyên chương nằm trong @fig:f2-10-chapter-map. Nó bắt đầu với nhiệt đang di chuyển, đặt tên cho lượng nhiệt đo được của một phản ứng, đo nó, đếm năng lượng trong một hạt lạc, và kết thúc với quy tắc cộng các phản ứng. Hãy đọc theo thứ tự: mỗi mục đều dùng mục trước nó.
 
-::: figure fig:f2-10-chapter-map {fig=f2-10-chapter-map width=0.9 alt="Một con đường với năm chặng dừng, từ trái sang phải. Nhiệt truyền đi, một mũi tên nhiệt rời một cái hộp đi vào môi trường xung quanh. Enthalpy, một giản đồ năng lượng với chất phản ứng ở trên cao và sản phẩm ở dưới thấp. Đo nhiệt lượng, một nhiệt kế trong một cốc nước. Năng lượng trong một hạt lạc, một hạt lạc cháy dưới một cái lon nước. Tổng của các bước, ba mức năng lượng nối thành một tam giác. Hai chặng cuối được vẽ lớn hơn một chút."}
+::: figure fig:f2-10-chapter-map {fig=f2-10-chapter-map width=1 alt="Một con đường với năm chặng dừng, từ trái sang phải. Nhiệt truyền đi, một mũi tên nhiệt rời một cái hộp đi vào môi trường xung quanh. Enthalpy, một giản đồ năng lượng với chất phản ứng ở trên cao và sản phẩm ở dưới thấp. Đo nhiệt lượng, một nhiệt kế trong một cốc nước. Năng lượng trong một hạt lạc, một hạt lạc cháy dưới một cái lon nước. Tổng của các bước, ba mức năng lượng nối thành một tam giác. Hai chặng cuối được vẽ lớn hơn một chút."}
 Năm chặng dừng. Đầu tiên, nhiệt chảy giữa một hệ và môi trường xung quanh nó. Rồi cái tên cho lượng nhiệt của một phản ứng, biến thiên enthalpy. Rồi cách đo nó, bằng một nhiệt lượng kế. Rồi câu hỏi chạy xuyên suốt chương: năng lượng trong một hạt lạc. Cuối cùng, định luật Hess, quy tắc cộng các phản ứng từng bước một.
 :::
 

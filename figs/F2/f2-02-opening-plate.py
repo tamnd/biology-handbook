@@ -3,7 +3,7 @@ four light elements as the bulk of the body, a few more as bulk minerals, a scat
 left grey. The colours are tints of the one accent, strongest for the bulk. Roles from Chemistry 2e (flowers2019).
 """
 
-from _f2_02 import POS, CODE, draw_table, w  # noqa: F401
+from _f2_02 import POS, draw_table, table_cells, w
 from bhb.figlib import figure, tint
 
 BULK = ["O", "C", "H", "N"]
@@ -30,13 +30,15 @@ def opening_plate(c):
     for sym in TRACE:
         fills[POS[sym]] = tint("accent", 0.75)
         symbols[POS[sym]] = sym
+    for spot in table_cells():
+        fills.setdefault(spot, tint("ink", 0.88))
     draw_table(c, 0.0, 0.0, cell=cell, fills=fills, symbols=symbols)
     # the key, below the grid
     ky = -7 * cell - 0.35
     kx = 0.3
     for label, k in (("bulk of the body", 0.15), ("needed in grams", 0.5), ("trace, in milligrams", 0.75),
                      ("not used by life", None)):
-        fill = tint("accent", k) if k is not None else None
+        fill = tint("accent", k) if k is not None else tint("ink", 0.88)
         c.polygon([(kx, ky), (kx + cell, ky), (kx + cell, ky - cell), (kx, ky - cell)],
                   fill=fill, color="muted", width=0.5)
         c.text((kx + cell + 0.08, ky - cell / 2), label, pos="right", size="footnotesize", math=False)

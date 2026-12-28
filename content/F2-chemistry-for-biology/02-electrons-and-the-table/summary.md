@@ -13,7 +13,7 @@ title: Summary
 
 @fig:f2-02-summary-table puts the chapter on one picture.
 
-::: figure fig:f2-02-summary-table {fig=f2-02-summary-table width=0.95 alt="A simple outline of the periodic table as a grid, marked three ways. Diagonal arrows show the trends: across to the right, atoms smaller, higher ionisation energy, more electronegative; down, the reverse. The far left column is labelled gives electrons, forms positive ions. The upper right block, next to the last column, is labelled takes or shares electrons. The last column is labelled full outer shell, unreactive. A few squares in the top corner are shaded and labelled the elements of life."}
+::: figure fig:f2-02-summary-table {fig=f2-02-summary-table width=0.95 alt="A simple outline of the periodic table as a grid, marked three ways. Two arrows show the trends: across to the right, atoms smaller, higher ionisation energy, more electronegative; down, the reverse. The far left column is labelled gives electrons, forms positive ions. The upper right block, next to the last column, is labelled takes or shares electrons. The last column is labelled full outer shell, unreactive. A few squares in the top corner are shaded and labelled the elements of life."}
 The chapter in one picture. The position of an element fixes how it treats its outer electrons: the left gives, the right takes or shares, the last column is full and aloof. The trends run across and down, and the elements of life sit in the small top corner.
 :::
 

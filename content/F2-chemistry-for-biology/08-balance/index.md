@@ -38,7 +38,7 @@ Answer these four questions first. If an answer does not come, read the place na
 
 The way through the chapter is in @fig:f2-08-chapter-map. It starts with the puzzle of the tree and builds the tool of the balanced equation. It then counts atoms, finds what runs out, and returns to the tree with the answer in hand.
 
-::: figure fig:f2-08-chapter-map {fig=f2-08-chapter-map width=0.9 alt="A row of five numbered boxes joined left to right by arrows, each with a short title: the riddle of the willow, balancing the equation, counting with moles, when one runs out, and carbon into wood. A branch arrow drops from box four to a sixth box below, labelled home lab, baking soda and vinegar under a balloon."}
+::: figure fig:f2-08-chapter-map {fig=f2-08-chapter-map width=1 alt="A row of five numbered boxes joined left to right by arrows, each with a short title: the riddle of the willow, balancing the equation, counting with moles, when one runs out, and carbon into wood. A branch arrow drops from box four to a sixth box below, labelled home lab, baking soda and vinegar under a balloon."}
 Five stops. The first sets the puzzle and the law of conservation of mass. The next three build the tools: the balanced equation, counting with moles, and the reactant that runs out first. The last stop takes the tools back to the tree and answers where its mass comes from.
 :::
 

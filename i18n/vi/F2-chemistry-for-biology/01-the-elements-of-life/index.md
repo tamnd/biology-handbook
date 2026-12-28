@@ -1,7 +1,7 @@
 ---
 title: Các nguyên tố của sự sống
 source: content/F2-chemistry-for-biology/01-the-elements-of-life/index.md
-source_hash: 38514423
+source_hash: 3210450d
 translator: agent:f2-ch01
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu không trả l
 
 Đường đi qua chương nằm ở @fig:f2-01-chapter-map. Nó bắt đầu với toàn bộ cơ thể và đi vào trong: từ đống nguyên tố, đến một nguyên tử đơn lẻ, đến các hạt bên trong nó, rồi quay ngược ra để hỏi vì sao sự sống chọn bốn nguyên tố mà nó đã chọn.
 
-::: figure fig:f2-01-chapter-map {fig=f2-01-chapter-map width=0.9 alt="Một hàng năm hộp có đánh số nối từ trái sang phải bằng các mũi tên, mỗi hộp có một tiêu đề ngắn. Hộp một, một cơ thể được làm từ gì. Hộp hai, bên trong nguyên tử. Hộp ba, đồng vị và khối lượng. Hộp bốn, vì sao là bốn nguyên tố này. Hộp năm, qua các thang bậc. Một mũi tên nhánh rẽ xuống từ hộp bốn đến một hộp thứ sáu bên dưới nó, ghi phòng thí nghiệm dữ liệu, các nguyên tố trong thức ăn."}
+::: figure fig:f2-01-chapter-map {fig=f2-01-chapter-map width=1 alt="Một hàng năm hộp có đánh số nối từ trái sang phải bằng các mũi tên, mỗi hộp có một tiêu đề ngắn. Hộp một, một cơ thể được làm từ gì. Hộp hai, bên trong nguyên tử. Hộp ba, đồng vị và khối lượng. Hộp bốn, vì sao là bốn nguyên tố này. Hộp năm, qua các thang bậc. Một mũi tên nhánh rẽ xuống từ hộp bốn đến một hộp thứ sáu bên dưới nó, ghi phòng thí nghiệm dữ liệu, các nguyên tố trong thức ăn."}
 Năm điểm dừng. Điểm đầu đi từ cơ thể xuống đến nguyên tử. Hai điểm giữa mở nguyên tử ra và cân nó. Điểm cuối hỏi vì sao sự sống được dựng từ carbon, hydrogen, oxygen và nitrogen, và theo các nguyên tử đó từ một proton đơn lẻ lên đến toàn bộ thế giới sống.
 :::
 

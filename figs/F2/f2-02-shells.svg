@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.07pt" height="126.9pt" viewBox="0 0 379.07 126.9">
 <!-- figure f2-02-shells from figs/F2/f2-02-shells.py, function shells; fig:f2-02-shells -->
-<metadata id="m3-figure">{"name": "f2-02-shells", "source": "figs/F2/f2-02-shells.py", "function": "shells", "labels": ["fig:f2-02-shells"], "sha256": "70b97892e1b8caea9ee140c3c3116857bd0bcb2b62f8c0beba618d7b7035c2b0", "alt": "Three atoms drawn as a small dark core with rings of dots around it. Sodium, labelled 2, 8, 1, has a full inner ring of two dots, a full second ring of eight, and a single dot on the third ring. Neon, labelled 2, 8, has two full rings and nothing outside. Chlorine, labelled 2, 8, 7, has a full inner ring, a full second ring, and a third ring with seven dots and one gap. The outer electrons are drawn larger."}</metadata>
+<metadata id="m3-figure">{"name": "f2-02-shells", "source": "figs/F2/f2-02-shells.py", "function": "shells", "labels": ["fig:f2-02-shells"], "sha256": "7d13d6040b50b6959f0e7eb094b6b843533bacf37ec9503d977090bf718b694d", "alt": "Three atoms drawn as a small dark core with rings of dots around it. Sodium, labelled 2, 8, 1, has a full inner ring of two dots, a full second ring of eight, and a single dot on the third ring. Neon, labelled 2, 8, has two full rings and nothing outside. Chlorine, labelled 2, 8, 7, has a full inner ring, a full second ring, and a third ring with seven dots and one gap. The outer electrons are drawn larger."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

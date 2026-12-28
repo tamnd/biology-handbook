@@ -1,7 +1,7 @@
 ---
 title: Bên trong nguyên tử
 source: content/F2-chemistry-for-biology/01-the-elements-of-life/02-inside-the-atom.md
-source_hash: 2679b34a
+source_hash: 5e40dfc9
 translator: agent:f2-ch01
 reviewed_by: ""
 ---

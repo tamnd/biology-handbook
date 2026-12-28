@@ -39,7 +39,7 @@ Answer these four questions first. If an answer does not come, read the place na
 
 The way through the chapter is in @fig:f2-06-chapter-map. The first stop sets the cause: water is a net of hydrogen bonds. The next four stops are the four surprises, one at a time, each traced back to that net. The last two stops gather the properties across the sizes of the living world and clear up the common wrong ideas.
 
-::: figure fig:f2-06-chapter-map {fig=f2-06-chapter-map width=0.9 alt="A path with five stops, left to right, each with a small icon. A net of bonds, several water molecules joined by dotted lines. Water holds heat, a flame under a pot with a small rise in a thermometer. The skin of water, an insect standing on a water surface. Ice that floats, a block of ice bobbing on water. The shell around an ion, a central ion ringed by water molecules."}
+::: figure fig:f2-06-chapter-map {fig=f2-06-chapter-map width=1 alt="A path with five stops, left to right, each with a small icon. A net of bonds, several water molecules joined by dotted lines. Water holds heat, a flame under a pot with a small rise in a thermometer. The skin of water, an insect standing on a water surface. Ice that floats, a block of ice bobbing on water. The shell around an ion, a central ion ringed by water molecules."}
 Five stops. The first is the one cause: a net of hydrogen bonds. The next four are the surprises that follow from it, in the order the chapter takes them. Keep the net in mind at every stop, because it is the answer to each question.
 :::
 

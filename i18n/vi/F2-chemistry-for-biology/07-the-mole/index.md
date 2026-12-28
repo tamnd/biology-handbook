@@ -42,7 +42,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu trả lời kh
 
 Đường đi qua chương nằm ở @fig:f2-07-chapter-map. Nó bắt đầu với bài toán đếm và mol, rồi dựng khối lượng mol nối một khối lượng với một lượng. Từ đó nó quay sang các dung dịch: một dung dịch mạnh đến đâu, làm nó loãng hơn ra sao, và pha một dung dịch theo một kế hoạch.
 
-::: figure fig:f2-07-chapter-map {fig=f2-07-chapter-map width=0.95 alt="Một hàng năm ô đánh số nối từ trái sang phải bằng các mũi tên, mỗi ô có một tiêu đề ngắn: đếm bằng cách cân, khối lượng mol, nồng độ, pha loãng, công thức pha một dung dịch. Một mũi tên nhánh rơi từ ô năm xuống ô thứ sáu ở dưới, ghi nhãn phòng thí nghiệm tại nhà, một thức uống có nồng độ biết trước."}
+::: figure fig:f2-07-chapter-map {fig=f2-07-chapter-map width=1 alt="Một hàng năm ô đánh số nối từ trái sang phải bằng các mũi tên, mỗi ô có một tiêu đề ngắn: đếm bằng cách cân, khối lượng mol, nồng độ, pha loãng, công thức pha một dung dịch. Một mũi tên nhánh rơi từ ô năm xuống ô thứ sáu ở dưới, ghi nhãn phòng thí nghiệm tại nhà, một thức uống có nồng độ biết trước."}
 Năm điểm dừng. Hai điểm đầu dựng mol và khối lượng mol, chiếc cầu từ một số đếm bạn không làm được đến một khối lượng bạn cân được. Ba điểm cuối mang ý tưởng ấy vào các dung dịch: nồng độ, pha loãng, và pha một dung dịch tới độ mạnh đích, điều mà phòng thí nghiệm tại nhà đặt vào tay bạn.
 :::
 

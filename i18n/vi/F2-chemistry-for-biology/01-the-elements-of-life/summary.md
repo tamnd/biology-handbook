@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F2-chemistry-for-biology/01-the-elements-of-life/summary.md
-source_hash: eb973b97
+source_hash: d5187897
 translator: agent:f2-ch01
 reviewed_by: ""
 ---

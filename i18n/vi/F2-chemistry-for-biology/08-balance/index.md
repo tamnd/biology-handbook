@@ -42,7 +42,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu không trả l
 
 Đường đi qua chương nằm ở @fig:f2-08-chapter-map. Nó bắt đầu với câu đố của cái cây và dựng lên công cụ của phương trình cân bằng. Rồi nó đếm nguyên tử, tìm cái gì cạn, và quay lại cái cây với câu trả lời trong tay.
 
-::: figure fig:f2-08-chapter-map {fig=f2-08-chapter-map width=0.9 alt="Một hàng năm hộp có đánh số nối từ trái sang phải bằng các mũi tên, mỗi hộp có một tiêu đề ngắn: câu đố của cây liễu, cân bằng phương trình, đếm bằng mol, khi một chất cạn, và carbon thành gỗ. Một mũi tên nhánh rẽ xuống từ hộp bốn đến một hộp thứ sáu bên dưới, ghi phòng thí nghiệm tại nhà, bột nở và giấm dưới một quả bóng."}
+::: figure fig:f2-08-chapter-map {fig=f2-08-chapter-map width=1 alt="Một hàng năm hộp có đánh số nối từ trái sang phải bằng các mũi tên, mỗi hộp có một tiêu đề ngắn: câu đố của cây liễu, cân bằng phương trình, đếm bằng mol, khi một chất cạn, và carbon thành gỗ. Một mũi tên nhánh rẽ xuống từ hộp bốn đến một hộp thứ sáu bên dưới, ghi phòng thí nghiệm tại nhà, bột nở và giấm dưới một quả bóng."}
 Năm điểm dừng. Điểm đầu đặt ra câu đố và định luật bảo toàn khối lượng. Ba điểm tiếp theo dựng các công cụ: phương trình cân bằng, đếm bằng mol, và chất phản ứng cạn trước. Điểm cuối đưa các công cụ trở lại cái cây và trả lời khối lượng của nó đến từ đâu.
 :::
 

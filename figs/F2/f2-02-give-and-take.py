@@ -25,11 +25,10 @@ def give_and_take(c):
 
     # bottom row: the ions
     r3 = shell_atom(c, xl, ybot, [2, 8], outer_color="ink")
-    c.text((xl, ybot - r3 - 0.18), "Na+ , 2, 8", pos="below", size="footnotesize", math=False)
+    c.text((xl, ybot - r3 - 0.18), r"$\mathrm{Na^+}$, 2, 8", pos="below", size="footnotesize", math=False)
     r4 = shell_atom(c, xr, ybot, [2, 8, 8], outer_color="ink")
-    c.text((xr, ybot - r4 - 0.18), "Cl- , 2, 8, 8", pos="below", size="footnotesize", math=False)
-    c.text((xl, ybot), "+", pos="center", size="small", color="accent", math=False)
-    c.text((xr + r4 + 0.12, ybot), "-", pos="right", size="small", color="accent", math=False)
+    c.text((xr, ybot - r4 - 0.18), r"$\mathrm{Cl^-}$, 2, 8, 8", pos="below", size="footnotesize", math=False)
+
     # a brace joining the two ions
-    c.brace((xr + r4 + 0.3, ybot - r4 - 0.5), (xl - r3 - 0.3, ybot - r4 - 0.5),
+    c.brace((xr + r4 + 0.3, ybot - r4 - 0.55), (xl - r3 - 0.3, ybot - r4 - 0.55),
             label="held together in salt", math=False)

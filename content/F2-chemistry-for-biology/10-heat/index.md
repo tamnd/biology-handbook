@@ -41,7 +41,7 @@ Answer these four questions first. If an answer does not come, read the place na
 
 The way through the chapter is in @fig:f2-10-chapter-map. It starts with heat on the move, names the measured heat of a reaction, measures it, counts the energy in a peanut, and ends with the rule for adding reactions. Read it in order: each section uses the one before.
 
-::: figure fig:f2-10-chapter-map {fig=f2-10-chapter-map width=0.9 alt="A path with five stops, left to right. Heat that flows, an arrow of heat leaving a box into its surroundings. Enthalpy, an energy diagram with reactants high and products low. Measuring heat, a thermometer in a cup of water. The energy in a peanut, a peanut burning under a can of water. The sum of steps, three energy levels joined into a triangle. The last two stops are drawn a little larger."}
+::: figure fig:f2-10-chapter-map {fig=f2-10-chapter-map width=1 alt="A path with five stops, left to right. Heat that flows, an arrow of heat leaving a box into its surroundings. Enthalpy, an energy diagram with reactants high and products low. Measuring heat, a thermometer in a cup of water. The energy in a peanut, a peanut burning under a can of water. The sum of steps, three energy levels joined into a triangle. The last two stops are drawn a little larger."}
 Five stops. First, heat flowing between a system and its surroundings. Then the name for the heat of a reaction, the enthalpy change. Then how to measure it, with a calorimeter. Then the question that runs through the chapter: the energy in a peanut. Last, Hess's law, the rule for adding reactions step by step.
 :::
 

@@ -1,12 +1,12 @@
 ---
 title: Electron và bảng tuần hoàn
 source: content/F2-chemistry-for-biology/02-electrons-and-the-table/index.md
-source_hash: 91cf39b3
+source_hash: a6fa7ca1
 translator: agent:f2-ch02
 reviewed_by: ""
 ---
 
-::: figure fig:f2-02-opening-plate {fig=f2-02-opening-plate width=1 alt="Bảng tuần hoàn vẽ thành một lưới các ô vuông nhỏ, mỗi ô có một kí hiệu nguyên tố. Các ô được tô màu theo vai trò trong sự sống. Bốn ô, carbon, hydrogen, oxygen và nitrogen, mang màu đậm nhất và được đánh dấu là phần khối lượng chính của cơ thể. Một màu thứ hai đánh dấu sodium, potassium, chlorine, calcium, magnesium, phosphorus và sulfur là những nguyên tố cơ thể cần theo lượng gam. Một màu thứ ba, nhạt hơn, đánh dấu iron, zinc, iodine và vài nguyên tố nữa là các nguyên tố vi lượng. Phần lớn bảng để màu xám, là những nguyên tố sự sống không dùng. Một chú thích ngắn bên dưới gọi tên ba vai trò."}
+::: figure fig:f2-02-opening-plate {fig=f2-02-opening-plate width=1 alt="Bảng tuần hoàn vẽ thành một lưới các ô vuông nhỏ, có kí hiệu trong mỗi ô của nguyên tố mà sự sống dùng. Các ô được tô màu theo vai trò trong sự sống. Bốn ô, carbon, hydrogen, oxygen và nitrogen, mang màu đậm nhất và được đánh dấu là phần khối lượng chính của cơ thể. Một màu thứ hai đánh dấu sodium, potassium, chlorine, calcium, magnesium, phosphorus và sulfur là những nguyên tố cơ thể cần theo lượng gam. Một màu thứ ba, nhạt hơn, đánh dấu iron, zinc, iodine và vài nguyên tố nữa là các nguyên tố vi lượng. Phần lớn bảng để màu xám, là những nguyên tố sự sống không dùng. Một chú thích ngắn bên dưới gọi tên ba vai trò."}
 Bảng tuần hoàn, tô màu theo phần việc mỗi nguyên tố đảm nhận trong một cơ thể sống. Một nhúm nguyên tố nhẹ, mang màu đậm nhất, làm nên gần như toàn bộ khối lượng của bạn. Vài nguyên tố nữa, mang màu thứ hai, bạn cần theo lượng gam. Một ít nguyên tố vi lượng, mang màu thứ ba, bạn cần theo lượng miligam. Phần lớn bảng, màu xám, sự sống không dùng. Chương này giải thích vì sao sự sống chọn vài nguyên tố này, và vì sao chúng nằm ở chỗ chúng nằm.
 :::
 
@@ -43,7 +43,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu không nghĩ ra câu tr�
 
 Đường đi qua chương nằm ở @fig:f2-02-chapter-map. Nó khởi đầu từ bảng như Mendeleev để lại, một quy luật không có lí do, và kết thúc ở bảng như một bản đồ của electron mà bạn đọc được. Các mục ở giữa dựng lí do lên từng lớp một: lớp electron, rồi hình dạng của các lớp, rồi những electron ngoài cùng làm nên hoá học.
 
-::: figure fig:f2-02-chapter-map {fig=f2-02-chapter-map width=0.9 alt="Một con đường có sáu chặng, từ trái sang phải, mỗi chặng có một biểu tượng nhỏ. Các chỗ trống của Mendeleev, một bảng với một ô trống. Các lớp, những vòng chấm quanh một lõi. Orbital qua tranh, một đám mây tròn và một đám mây hình quả tạ. Lớp ngoài cùng, một electron chuyển từ một kim loại sang một phi kim. Ngang bảng, một mũi tên quét qua lưới. Bảng của sự sống, lưới tô màu của hình mở đầu."}
+::: figure fig:f2-02-chapter-map {fig=f2-02-chapter-map width=1 alt="Một con đường có sáu chặng, từ trái sang phải, mỗi chặng có một biểu tượng nhỏ. Các chỗ trống của Mendeleev, một bảng với một ô trống. Các lớp, những vòng chấm quanh một lõi. Orbital qua tranh, một đám mây tròn và một đám mây hình quả tạ. Lớp ngoài cùng, một electron chuyển từ một kim loại sang một phi kim. Ngang bảng, một mũi tên quét qua lưới. Bảng của sự sống, lưới tô màu của hình mở đầu."}
 Sáu chặng. Chặng đầu là câu đố. Ba chặng tiếp theo dựng nên ý tưởng lớp electron và các electron ngoài cùng. Hai chặng cuối dùng ý tưởng ấy để đọc cả bảng và chọn ra các nguyên tố của sự sống.
 :::
 

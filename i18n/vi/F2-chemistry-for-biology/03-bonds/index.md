@@ -45,7 +45,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu trả lời ch
 
 Lối đi qua chương nằm trong @fig:f2-03-chapter-map. Nó đi từ câu hỏi, qua hai loại liên kết, tới năng lượng mà mọi liên kết giữ. Hãy đọc theo thứ tự: mỗi mục dùng mục trước nó.
 
-::: figure fig:f2-03-chapter-map {fig=f2-03-chapter-map width=0.9 alt="Một con đường có năm chặng, từ trái sang phải. Vì sao các nguyên tử ghép, hai nguyên tử tiến lại gần nhau vào một chỗ lõm. Cho và nhận, một nguyên tử trao một chấm cho nguyên tử khác. Dùng chung, hai nguyên tử với một cặp chấm dùng chung ở giữa. Dùng chung không đều, một cặp dùng chung bị kéo gần về một nguyên tử. Giá của việc phá vỡ, một liên kết đang bị kéo rời với một mũi tên năng lượng hướng lên. Chặng cuối được vẽ to hơn một chút."}
+::: figure fig:f2-03-chapter-map {fig=f2-03-chapter-map width=1 alt="Một con đường có năm chặng, từ trái sang phải. Vì sao các nguyên tử ghép, hai nguyên tử tiến lại gần nhau vào một chỗ lõm. Cho và nhận, một nguyên tử trao một chấm cho nguyên tử khác. Dùng chung, hai nguyên tử với một cặp chấm dùng chung ở giữa. Dùng chung không đều, một cặp dùng chung bị kéo gần về một nguyên tử. Giá của việc phá vỡ, một liên kết đang bị kéo rời với một mũi tên năng lượng hướng lên. Chặng cuối được vẽ to hơn một chút."}
 Năm chặng. Trước hết, vì sao một liên kết hình thành. Rồi hai loại liên kết: cho và nhận, và dùng chung. Rồi trường hợp thường gặp của việc dùng chung không đều. Cuối cùng, và quan trọng nhất, năng lượng mà một liên kết giữ.
 :::
 

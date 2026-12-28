@@ -12,7 +12,7 @@ An **atomic orbital** is a region around the core of an atom where one or two el
 
 The orbitals come in kinds, marked by letters that survive from the old study of spectral lines. An s orbital is a ball, centred on the core. A p orbital is a pair of lobes, like a dumbbell, and there are three of them, pointing along three directions at right angles. These two kinds are enough for the first twenty elements.
 
-::: figure fig:f2-02-orbitals {fig=f2-02-orbitals width=1 alt="Four shapes on a common set of axes. On the left, an s orbital drawn as a single round cloud centred on the core, densest in the middle. To the right, three p orbitals, each a pair of lobes meeting at the core, one pair along the left-right axis, one along the up-down axis, and one along the front-back axis. A note says each shape holds at most two electrons, so the four shapes together hold eight."}
+::: figure fig:f2-02-orbitals {fig=f2-02-orbitals width=1 alt="Four shapes in a row, each on its own set of the same three axes. On the left, an s orbital drawn as a single round cloud centred on the core, densest in the middle. To the right, three p orbitals, each a pair of lobes meeting at the core, one pair along the left-right axis, one along the up-down axis, and one along the front-back axis. A note says each shape holds at most two electrons, so the four shapes together hold eight."}
 The shapes of the orbitals that build the first shells. One round s orbital and three dumbbell p orbitals. Each shape is a map of where the electron is likely to be, not a track it runs along. Each holds at most two electrons.
 :::
 

@@ -43,7 +43,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu không ra lờ
 
 Đường đi qua chương nằm trong @fig:f2-05-chapter-map. Chặng đầu đặt ra thang đo: các lực này yếu đến mức nào, và tại sao nhiều liên kết yếu vẫn có thể giữ chặt. Rồi đến bốn lực, lần lượt từng lực một, với DNA là ca thực hành cho liên kết hydrogen. Hai chặng cuối gom các lực lại trên khắp thế giới sống và dọn dẹp những ý hiểu sai thường gặp.
 
-::: figure fig:f2-05-chapter-map {fig=f2-05-chapter-map width=0.9 alt="Một con đường có sáu chặng, từ trái sang phải, mỗi chặng có một biểu tượng nhỏ. Yếu nhưng đông, một chồng liên kết nhỏ. Liên kết hydrogen, hai phân tử nước nối với nhau bằng một đường chấm. DNA giữ và mở, một cái thang ngắn mở khoá được một nửa. Điện tích, một dấu cộng và một dấu trừ. Van der Waals, hai hình khớp sát vào nhau. Cú đẩy của nước lên dầu, một giọt dầu vo tròn trong nước."}
+::: figure fig:f2-05-chapter-map {fig=f2-05-chapter-map width=1 alt="Một con đường có sáu chặng, từ trái sang phải, mỗi chặng có một biểu tượng nhỏ. Yếu nhưng đông, một chồng liên kết nhỏ. Liên kết hydrogen, hai phân tử nước nối với nhau bằng một đường chấm. DNA giữ và mở, một cái thang ngắn mở khoá được một nửa. Điện tích, một dấu cộng và một dấu trừ. Van der Waals, hai hình khớp sát vào nhau. Cú đẩy của nước lên dầu, một giọt dầu vo tròn trong nước."}
 Sáu chặng. Một chặng đặt ra thang đo sự yếu. Bốn chặng là bản thân các lực. Liên kết hydrogen được dành nhiều chỗ nhất, vì nó giữ DNA và vì nước được dựng nên từ nó.
 :::
 

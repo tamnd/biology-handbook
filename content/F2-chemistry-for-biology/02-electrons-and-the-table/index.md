@@ -2,7 +2,7 @@
 title: Electrons and the table
 ---
 
-::: figure fig:f2-02-opening-plate {fig=f2-02-opening-plate width=1 alt="A periodic table drawn as a grid of small square tiles, each with an element symbol. The tiles are coloured by role in life. Four tiles, carbon, hydrogen, oxygen and nitrogen, are in the strongest colour and marked as the bulk of a body. A second colour marks sodium, potassium, chlorine, calcium, magnesium, phosphorus and sulfur as elements the body needs in gram amounts. A third, paler colour marks iron, zinc, iodine and a few more as trace elements. Most of the table is left grey, as elements life does not use. A short key below names the three roles."}
+::: figure fig:f2-02-opening-plate {fig=f2-02-opening-plate width=1 alt="A periodic table drawn as a grid of small square tiles, with a symbol in each tile that life uses. The tiles are coloured by role in life. Four tiles, carbon, hydrogen, oxygen and nitrogen, are in the strongest colour and marked as the bulk of a body. A second colour marks sodium, potassium, chlorine, calcium, magnesium, phosphorus and sulfur as elements the body needs in gram amounts. A third, paler colour marks iron, zinc, iodine and a few more as trace elements. Most of the table is left grey, as elements life does not use. A short key below names the three roles."}
 The periodic table, coloured by the part each element plays in a living body. A handful of light elements, in the strongest colour, make almost all of your mass. A few more, in the second colour, you need in gram amounts. A scatter of trace elements, in the third, you need in milligrams. Most of the table, in grey, life does not use. This chapter explains why life picks these few, and why they sit where they do.
 :::
 
@@ -39,7 +39,7 @@ Answer these four questions first. If an answer does not come, read the place na
 
 The way through the chapter is in @fig:f2-02-chapter-map. It starts from the table as Mendeleev left it, a pattern with no reason, and it ends with the table as a map of electrons that you can read. The middle sections build the reason one layer at a time: shells, then the shape of the shells, then the outer electrons that do the chemistry.
 
-::: figure fig:f2-02-chapter-map {fig=f2-02-chapter-map width=0.9 alt="A path with six stops, left to right, each with a small icon. Mendeleev's gaps, a table with an empty square. Shells, rings of dots around a core. Orbitals in pictures, a round cloud and a dumbbell cloud. The outer shell, one electron moving from a metal to a non-metal. Across the table, an arrow sweeping over the grid. The table of life, the coloured grid of the opening plate."}
+::: figure fig:f2-02-chapter-map {fig=f2-02-chapter-map width=1 alt="A path with six stops, left to right, each with a small icon. Mendeleev's gaps, a table with an empty square. Shells, rings of dots around a core. Orbitals in pictures, a round cloud and a dumbbell cloud. The outer shell, one electron moving from a metal to a non-metal. Across the table, an arrow sweeping over the grid. The table of life, the coloured grid of the opening plate."}
 Six stops. The first is the puzzle. The next three build the idea of the electron shell and the outer electrons. The last two use that idea to read the whole table and to pick out the elements of life.
 :::
 

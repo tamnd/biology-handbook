@@ -52,7 +52,8 @@ def draw_table(c, x0, y0, cell=0.3, fills=None, symbols=None, edge="muted", widt
         c.polygon([(cx, cy), (cx + cell, cy), (cx + cell, cy - cell), (cx, cy - cell)],
                   fill=fills.get((row, col)), color=edge, width=width)
         if (row, col) in symbols:
-            c.text((cx + cell / 2, cy - cell / 2), symbols[(row, col)], pos="center", size="footnotesize")
+            c.text((cx + cell / 2, cy - cell / 2), symbols[(row, col)], pos="center",
+                   color="white" if fills.get((row, col)) == tint("accent", 0.15) else "ink")
 
 
 # ------------------------------------------------------------------------------------------ Bohr-style shell atoms
