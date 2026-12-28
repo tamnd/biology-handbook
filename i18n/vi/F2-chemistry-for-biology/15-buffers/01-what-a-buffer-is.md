@@ -22,7 +22,7 @@ $$ \mathrm{HA} \rightleftharpoons \mathrm{H^+} + \mathrm{A^-}. $$
 Acid $\mathrm{HA}$ có thể cho đi một ion hydrogen; base $\mathrm{A^-}$ có thể nhận một ion lại. Một dung dịch đệm giữ cả hai thành viên của một cặp như vậy cùng một lúc.
 :::
 
-Lấy một cặp thật. Acid acetic, acid của giấm, là một acid yếu, viết là $\mathrm{CH_3COOH}$. Base liên hợp của nó là ion acetate, $\mathrm{CH_3COO^-}$. Một dung dịch đệm từ giấm mang cả hai: một số phân tử acid acetic nguyên vẹn, sẵn sàng cho đi một ion hydrogen, và một số ion acetate, sẵn sàng nhận một ion lại. Bạn làm nó bằng cách trung hoà một phần giấm bằng baking soda, hoặc bằng cách hoà tan một muối acetate trong giấm, sao cho cả hai đối tác có mặt cùng nhau. Dung dịch đệm trong bếp của @sec:the-buffers-of-the-body được dựng theo cách này.
+Lấy một cặp thật. Acetic acid, acid của giấm, là một acid yếu, viết là $\mathrm{CH_3COOH}$. Base liên hợp của nó là ion acetate, $\mathrm{CH_3COO^-}$. Một dung dịch đệm từ giấm mang cả hai: một số phân tử acetic acid nguyên vẹn, sẵn sàng cho đi một ion hydrogen, và một số ion acetate, sẵn sàng nhận một ion lại. Bạn làm nó bằng cách trung hoà một phần giấm bằng baking soda, hoặc bằng cách hoà tan một muối acetate trong giấm, sao cho cả hai đối tác có mặt cùng nhau. Dung dịch đệm trong bếp của @sec:the-buffers-of-the-body được dựng theo cách này.
 
 Vì acid yếu giữ phần lớn ion hydrogen của nó cất đi, chưa phân li, và base liên hợp đứng sẵn để bắt những ion lỏng lẻo, dung dịch có một nguồn dự trữ ở cả hai phía. @fig:f2-15-acid-into-water-vs-buffer đặt dung dịch đệm và nước thường cạnh nhau khi bạn thêm acid vào mỗi cái. Nước rơi khỏi vách đá. Dung dịch đệm chạy gần như phẳng qua một đoạn rộng, rồi chỉ rơi khi một trong các đối tác của nó cạn.
 
@@ -32,16 +32,16 @@ Thêm acid mạnh vào nước nguyên chất và vào một dung dịch đệm,
 
 Điều này trả lời câu hỏi dự đoán thứ nhất. Thêm cùng acid vào nước nguyên chất và vào một dung dịch đệm ở cùng pH ban đầu, và nước rơi nhiều hơn hẳn. Dung dịch đệm có một kho đối tác để nhận lấy acid; nước thì không có gì.
 
-Một lời cuối về những acid nào làm nên dung dịch đệm. Acid phải yếu. Một acid mạnh, như acid hydrochloric, nhả hết mọi ion hydrogen của nó và không giữ ion nào trong dự trữ, nên nó không thể đóng vai acid của một dung dịch đệm. Một acid yếu giữ phần lớn ion hydrogen của nó chưa phân li, như Chương 14 đã cho thấy, và giữ chúng như một nguồn dự trữ. Sự yếu không phải là một khiếm khuyết ở đây. Nó là toàn bộ điểm mấu chốt.
+Một lời cuối về những acid nào làm nên dung dịch đệm. Acid phải yếu. Một acid mạnh, như hydrochloric acid, nhả hết mọi ion hydrogen của nó và không giữ ion nào trong dự trữ, nên nó không thể đóng vai acid của một dung dịch đệm. Một acid yếu giữ phần lớn ion hydrogen của nó chưa phân li, như Chương 14 đã cho thấy, và giữ chúng như một nguồn dự trữ. Sự yếu không phải là một khiếm khuyết ở đây. Nó là toàn bộ điểm mấu chốt.
 
 ::: check chk:f2-15-why-water-fails
 Nước nguyên chất ở pH 7 không có dung dịch đệm trong nó. Trong một hoặc hai câu, hãy nói vì sao pH của nó rơi ngay khi bạn thêm một ít acid mạnh.
 :::
 
 ::: check chk:f2-15-name-the-pair
-Acid formic là một acid yếu, viết là $\mathrm{HCOOH}$. Hãy viết base liên hợp của nó, và nói đối tác nào nhận lấy một ion hydrogen được thêm vào và đối tác nào cho đi một ion.
+Formic acid là một acid yếu, viết là $\mathrm{HCOOH}$. Hãy viết base liên hợp của nó, và nói đối tác nào nhận lấy một ion hydrogen được thêm vào và đối tác nào cho đi một ion.
 :::
 
 ::: check chk:f2-15-strong-acid
-Vì sao một acid mạnh, như acid hydrochloric, không thể đóng vai acid của một dung dịch đệm? Hãy trả lời trong một câu.
+Vì sao một acid mạnh, như hydrochloric acid, không thể đóng vai acid của một dung dịch đệm? Hãy trả lời trong một câu.
 :::

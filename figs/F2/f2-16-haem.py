@@ -12,8 +12,8 @@ from bhb.figlib import figure
         alt="A flat porphyrin ring, seen from the side, drawn as four linked five-sided units making a square frame,"
             " with an iron ion labelled Fe at the centre. Four nitrogen atoms point inwards from the ring and hold"
             " the iron. Below the ring a protein chain, drawn as a coil, reaches up to hold the iron from underneath."
-            " Above the iron a small oxygen molecule, two joined circles, is bound. A label reads iron switches"
-            " between Fe two plus and Fe three plus.")
+            " Above the iron a small oxygen molecule, two joined circles, is bound. A label reads this iron"
+            " stays Fe two plus.")
 def haem_group(c):
     # the chain below, its unit that holds the iron, and the bond through the gap at the front of the ring
     coil = [(0.075 * t + 0.2 * math.sin(t), -1.12 + 0.15 * math.cos(t)) for t in [0.12 * i for i in range(-104, 105)]]
@@ -28,4 +28,4 @@ def haem_group(c):
     lines(c, (-0.85, 0.62), r"flat ring:\\porphyrin", align="right")
     c.segment((-0.85, 0.44), (-0.72, 0.2), color="muted", width=0.8)
     c.text((1.2, -1.12), "protein chain", pos="right")
-    c.text((0, -1.4), "iron switches between Fe$^{2+}$ and Fe$^{3+}$", pos="below", color="accent")
+    c.text((0, -1.4), "this iron stays Fe$^{2+}$", pos="below", color="accent")

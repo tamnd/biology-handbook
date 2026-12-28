@@ -55,7 +55,7 @@ Use the electrochemical series, with copper at $+0.34$ volts, zinc at $-0.76$ vo
 :::
 
 ::: exercise exr:f2-16-haem {level=2 kind=context}
-The iron of haem switches between $\mathrm{Fe^{2+}}$ and $\mathrm{Fe^{3+}}$ as it works.
+A cytochrome of the electron transport chain holds a haem. Its iron switches between $\mathrm{Fe^{2+}}$ and $\mathrm{Fe^{3+}}$ as it works.
 
 1. When the iron goes from $\mathrm{Fe^{2+}}$ to $\mathrm{Fe^{3+}}$, is it oxidised or reduced? How many electrons does it give or take?
 2. Why is iron a better electron carrier in a protein than a carbon atom would be?

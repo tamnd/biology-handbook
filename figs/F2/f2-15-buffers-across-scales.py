@@ -15,7 +15,7 @@ WINDOWS = [(2, 2, "the stomach", None), (7.2, 6.95, "inside a cell", None), (7.4
             " 7.2, and the ammonium ion at 9.25. On the right, three windows of body pH are marked: the stomach near"
             " pH 2, the inside of a cell near pH 7.2 beside the phosphate mark, and the blood near pH 7.4. A dashed"
             " line joins the blood to the carbonic acid pair that holds it, a little more than one step lower. A note"
-            " reads each buffer sits near the pH it holds.")
+            " reads a closed buffer sits near the pH it holds.")
 def buffers_across_scales(c):
     for i in range(50):
         a = 1 + i / 5
@@ -42,4 +42,4 @@ def buffers_across_scales(c):
         if pka:         # the line from the window back to the pKa of its buffer
             c.path([(2.25, y), (2.45, y), (2.45, pka * STEP), (WIDE, pka * STEP)], color="accent", width=1.1, dash="dashed")
             c.point((WIDE, pka * STEP), color="accent", r=2.4)
-    c.text((1.45, 10.3 * STEP), "each buffer sits near the pH it holds", pos="center", color="accent")
+    c.text((1.45, 10.3 * STEP), "a closed buffer sits near the pH it holds", pos="center", color="accent")

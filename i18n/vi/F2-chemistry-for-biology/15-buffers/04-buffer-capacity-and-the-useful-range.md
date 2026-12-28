@@ -28,16 +28,16 @@ Dung lượng đệm theo pH, cho một dung dịch đệm của một cặp li�
 Một dung dịch đệm chỉ giữ pH tốt trong vòng khoảng một bậc pH quanh pKa của acid yếu của nó, từ $\mathrm{p}K_\mathrm{a} - 1$ tới $\mathrm{p}K_\mathrm{a} + 1$. Qua dải này tỉ lệ base trên acid chạy từ 1 trên 10 tới 10 trên 1, nên cả hai đối tác đều dồi dào. Ngoài nó một đối tác dưới một phần mười đối tác kia, dung lượng ở phía đó nhỏ, và dung dịch đệm sớm thất bại. Để giữ một pH được chọn, hãy chọn một acid yếu có pKa gần pH đó.
 :::
 
-Vậy pKa là thứ đầu tiên bạn nhìn vào khi chọn một dung dịch đệm. Để giữ một dung dịch gần pH 7, bạn không chọn acid acetic, có pKa là 4,76. Ở pH 7, hơn hai bậc trên pKa của nó, hầu như không còn acid acetic. Bạn chọn một acid có pKa gần 7, như ion dihydrogenphosphate, có pKa là 7,2 [@flowers2019]. Hãy làm lựa chọn tới nơi.
+Vậy pKa là thứ đầu tiên bạn nhìn vào khi chọn một dung dịch đệm. Để giữ một dung dịch gần pH 7, bạn không chọn acetic acid, có pKa là 4,76. Ở pH 7, hơn hai bậc trên pKa của nó, hầu như không còn acetic acid. Bạn chọn một acid có pKa gần 7, như ion dihydrogenphosphate, có pKa là 7,2 [@flowers2019]. Hãy làm lựa chọn tới nơi.
 
 ::: example ex:f2-15-choose-buffer (Chọn một dung dịch đệm cho pH 7,4)
 Bạn cần một dung dịch đệm để giữ một mẻ nuôi tế bào ở pH 7,4. Trong các acid dưới đây, cái nào làm nên dung dịch đệm tốt nhất ở pH đó, và theo tỉ lệ base trên acid nào?
 
-- acid acetic, $\mathrm{p}K_\mathrm{a} = 4.76$;
+- acetic acid, $\mathrm{p}K_\mathrm{a} = 4.76$;
 - ion dihydrogenphosphate, $\mathrm{p}K_\mathrm{a} = 7.2$;
 - ion ammonium, $\mathrm{p}K_\mathrm{a} = 9.25$.
 
-pH đích 7,4 phải rơi trong vòng một bậc quanh pKa. Acid acetic, ở 4,76, acid hơn hẳn mức cần; ammonium, ở 9,25, base hơn mức cần. Ion dihydrogenphosphate, ở 7,2, chỉ cách 0,2 bậc, nên nó là lựa chọn đúng. Tìm tỉ lệ từ @eq:f2-15-hh:
+pH đích 7,4 phải rơi trong vòng một bậc quanh pKa. Acetic acid, ở 4,76, acid hơn hẳn mức cần; ammonium, ở 9,25, base hơn mức cần. Ion dihydrogenphosphate, ở 7,2, chỉ cách 0,2 bậc, nên nó là lựa chọn đúng. Tìm tỉ lệ từ @eq:f2-15-hh:
 $$ 7.4 = 7.2 + \log_{10}\frac{[\mathrm{A^-}]}{[\mathrm{HA}]}, \qquad \log_{10}\frac{[\mathrm{A^-}]}{[\mathrm{HA}]} = 0.2, \qquad \frac{[\mathrm{A^-}]}{[\mathrm{HA}]} = 10^{0.2} \approx 1.6. $$
 Vậy bạn trộn base, hydrogenphosphate, với acid, dihydrogenphosphate, theo tỉ lệ khoảng 1,6 trên 1. Tỉ lệ gần 1, nên dung dịch đệm nằm gần đỉnh dung lượng của nó, đó là điều bạn muốn.
 :::

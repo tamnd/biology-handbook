@@ -14,14 +14,14 @@ Bạn đã gặp điều này trong dự đoán thứ hai của mình. Cho 10 g 
 **Chất phản ứng giới hạn** là chất phản ứng được dùng hết trước trong một phản ứng. Nó định ra lượng sản phẩm có thể tạo thành. Một khi nó hết, phản ứng ngừng lại, và bất kỳ chất phản ứng nào khác còn dư lại thừa ra. Để tìm nó, đổi mỗi chất phản ứng thành mol, rồi so số mol với tỉ lệ trong phương trình cân bằng, không phải với các khối lượng.
 :::
 
-Câu cuối là cái bẫy. Bạn không thể nhận ra chất phản ứng giới hạn bằng cách xem khối lượng nào nhỏ hơn. Một khối lượng nhỏ vẫn có thể là lượng lớn hơn, vì một phân tử nhẹ cho nhiều mol hơn trên một gam. Bạn phải đi đến mol và so với tỉ lệ trong phương trình. Bột nở và giấm cho thấy điều này rõ. Bột nở là natri hydrogencarbonate, $\mathrm{NaHCO_3}$. Phần chua của giấm là acid acetic, $\mathrm{CH_3COOH}$. Chúng phản ứng một đối một:
+Câu cuối là cái bẫy. Bạn không thể nhận ra chất phản ứng giới hạn bằng cách xem khối lượng nào nhỏ hơn. Một khối lượng nhỏ vẫn có thể là lượng lớn hơn, vì một phân tử nhẹ cho nhiều mol hơn trên một gam. Bạn phải đi đến mol và so với tỉ lệ trong phương trình. Bột nở và giấm cho thấy điều này rõ. Bột nở là natri hydrogencarbonate, $\mathrm{NaHCO_3}$. Phần chua của giấm là acetic acid, $\mathrm{CH_3COOH}$. Chúng phản ứng một đối một:
 $$ \mathrm{NaHCO_3} + \mathrm{CH_3COOH} \rightarrow \mathrm{CH_3COONa} + \mathrm{H_2O} + \mathrm{CO_2}. $$
 Carbon dioxide là chất khí sủi bọt và, trong phòng thí nghiệm bên dưới, làm đầy một quả bóng.
 
 ::: example ex:f2-08-fizz (Chất nào cạn, và bao nhiêu khí?)
-Bạn trộn $m_\mathrm{b} = \qty{10}{g}$ bột nở với giấm chứa $m_\mathrm{a} = \qty{2.5}{g}$ acid acetic. Các khối lượng mol là $M_\mathrm{b} = \qty{84}{g/mol}$ cho bột nở, $M_\mathrm{a} = \qty{60}{g/mol}$ cho acid acetic, và $M_\mathrm{c} = \qty{44}{g/mol}$ cho carbon dioxide [@flowers2019]. Đổi mỗi chất phản ứng thành mol:
+Bạn trộn $m_\mathrm{b} = \qty{10}{g}$ bột nở với giấm chứa $m_\mathrm{a} = \qty{2.5}{g}$ acetic acid. Các khối lượng mol là $M_\mathrm{b} = \qty{84}{g/mol}$ cho bột nở, $M_\mathrm{a} = \qty{60}{g/mol}$ cho acetic acid, và $M_\mathrm{c} = \qty{44}{g/mol}$ cho carbon dioxide [@flowers2019]. Đổi mỗi chất phản ứng thành mol:
 $$ n_\mathrm{b} = \frac{m_\mathrm{b}}{M_\mathrm{b}} = \qty{0.119}{mol}, \qquad n_\mathrm{a} = \frac{m_\mathrm{a}}{M_\mathrm{a}} = \qty{0.0417}{mol}. $$
-Tỉ lệ trong phương trình là một đối một, nên acid acetic, với lượng nhỏ hơn, cạn trước. Acid là chất phản ứng giới hạn, dù bột nở và giấm trông giống nhau trong chai. Khí tạo thành theo acid, một mol carbon dioxide cho mỗi mol acid:
+Tỉ lệ trong phương trình là một đối một, nên acetic acid, với lượng nhỏ hơn, cạn trước. Acid là chất phản ứng giới hạn, dù bột nở và giấm trông giống nhau trong chai. Khí tạo thành theo acid, một mol carbon dioxide cho mỗi mol acid:
 $$ m_\mathrm{c} = n_\mathrm{a}\,M_\mathrm{c} = \qty{1.83}{g}. $$
 Khoảng $\qty{0.077}{mol}$ bột nở còn dư lại, chưa phản ứng, ở đáy chai.
 :::

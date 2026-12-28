@@ -1,5 +1,5 @@
-"""F2, Chapter 16, fig:opening-plate. Rust, a browning apple and the haem of blood: three faces of one chemistry,
-the move of electrons."""
+"""F2, Chapter 16, fig:opening-plate. Rust, a browning apple and the haem of blood: three meetings
+with oxygen, which pulls on electrons."""
 
 import random
 
@@ -47,8 +47,8 @@ def apple(c, x, y, s=1.0):
             " flakes of rust along its top, labelled iron rusts in the air. In the middle, an apple cut in half with a"
             " brown patch spreading across the pale cut face, labelled a cut apple browns. On the right, a flat haem"
             " ring with an iron atom at its centre and a small oxygen molecule bound just above it, labelled iron"
-            " carries oxygen in blood. A line under all three reads what do they share? electrons that move from one"
-            " substance to another.")
+            " carries oxygen in blood. A line under all three reads what do they share? oxygen, which pulls on"
+            " electrons.")
 def opening(c):
     pitch = 1.76
     for i, words in enumerate((r"iron rusts\\in the air", r"a cut apple\\browns", r"iron carries\\oxygen in blood")):
@@ -60,5 +60,5 @@ def opening(c):
     haem(c, 2 * pitch, -0.12, 0.72, iron=0.1, nitrogen=0.05)
     c.segment((2 * pitch, -0.02), (2 * pitch, 0.2), width=1.2)
     oxygen(c, 2 * pitch, 0.27, 0.09)
-    c.text((pitch, -1.12), "what do they share? electrons that move from one substance to another", pos="below",
+    c.text((pitch, -1.12), "what do they share? oxygen, which pulls on electrons", pos="below",
            color="accent")

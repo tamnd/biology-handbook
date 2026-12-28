@@ -52,7 +52,7 @@ Dùng cùng phản ứng và cùng 90 g glucose như trong @exr:f2-08-co2-for-su
 :::
 
 ::: exercise exr:f2-08-limiting-calc {level=2 kind=computation}
-Bạn trộn 8,4 g bột nở, $\mathrm{NaHCO_3}$ (84 g/mol), với giấm chứa 3,0 g acid acetic, $\mathrm{CH_3COOH}$ (60 g/mol). Chúng phản ứng một đối một: $\mathrm{NaHCO_3} + \mathrm{CH_3COOH} \rightarrow \mathrm{CH_3COONa} + \mathrm{H_2O} + \mathrm{CO_2}$.
+Bạn trộn 8,4 g bột nở, $\mathrm{NaHCO_3}$ (84 g/mol), với giấm chứa 3,0 g acetic acid, $\mathrm{CH_3COOH}$ (60 g/mol). Chúng phản ứng một đối một: $\mathrm{NaHCO_3} + \mathrm{CH_3COOH} \rightarrow \mathrm{CH_3COONa} + \mathrm{H_2O} + \mathrm{CO_2}$.
 
 1. Bạn bắt đầu với bao nhiêu mol mỗi chất phản ứng?
 2. Chất nào là chất phản ứng giới hạn?

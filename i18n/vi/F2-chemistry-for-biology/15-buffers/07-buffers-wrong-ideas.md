@@ -9,7 +9,7 @@ reviewed_by: ""
 Mỗi ý dưới đây đều phổ biến, và mỗi ý có một hạt lí lẽ trong nó. Hãy nói trước cái gì sai, rồi đọc tiếp.
 
 ::: misconception mis:f2-15-neutral (Một dung dịch đệm giữ pH ở 7)
-Từ "đệm" nghe như thể nó phải nghĩa là trung tính, nên dễ nghĩ rằng một dung dịch đệm luôn giữ pH 7. Nó không vậy. Một dung dịch đệm giữ pH gần pKa của acid yếu của nó, bất kể đó là bao nhiêu, như @sec:the-henderson-hasselbalch-equation đã cho thấy. Một dung dịch đệm acid acetic giữ gần pH 4,76; một dung dịch đệm ammonium giữ gần pH 9,25. Một dung dịch đệm giữ một pH ổn định; nó không làm pH trung tính.
+Từ "đệm" nghe như thể nó phải nghĩa là trung tính, nên dễ nghĩ rằng một dung dịch đệm luôn giữ pH 7. Nó không vậy. Một dung dịch đệm giữ pH gần pKa của acid yếu của nó, bất kể đó là bao nhiêu, như @sec:the-henderson-hasselbalch-equation đã cho thấy. Một dung dịch đệm acetic acid giữ gần pH 4,76; một dung dịch đệm ammonium giữ gần pH 9,25. Một dung dịch đệm giữ một pH ổn định; nó không làm pH trung tính.
 :::
 
 ::: misconception mis:f2-15-no-change (Một dung dịch đệm ngăn hẳn pH thay đổi)

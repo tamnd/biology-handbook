@@ -11,7 +11,7 @@ The **molar mass** of a substance is the mass of one mole of it. Its symbol is $
 Reading a molar mass off a formula is adding up masses, nothing more. You take the number of each kind of atom from the formula, multiply by its relative atomic mass, and add. @fig:f2-07-molar-mass does this for water and for glucose, drawn as stacked bars so you can see each atom's share of the whole.
 
 ::: figure fig:f2-07-molar-mass {fig=f2-07-molar-mass width=0.95 alt="Two horizontal bars, one above the other. The top bar is water, split into a short part for 2 hydrogen atoms, mass 2, and a longer part for 1 oxygen atom, mass 16; the bar is marked equals 18 grams per mole. The bottom bar is glucose, split into a part for 6 carbon atoms, mass 72, a part for 12 hydrogen atoms, mass 12, and a part for 6 oxygen atoms, mass 96; the bar is marked equals 180 grams per mole. Each part shows the mass it adds, so the molar mass is the sum of the atomic masses."}
-Molar mass is a sum. Each bar adds the masses of the atoms in one formula unit. In water the single oxygen carries most of the mass. In glucose the six carbons carry most of it. The total at the end of each bar is the molar mass.
+Molar mass is a sum. Each bar adds the masses of the atoms in one formula unit. In water the single oxygen carries most of the mass. In glucose the six oxygens carry a little more than half of it, and the six carbons most of the rest. The total at the end of each bar is the molar mass.
 :::
 
 With the molar mass in hand, you cross the left bridge of @fig:f2-07-mole-bridge. To change a mass into an amount, divide by the molar mass:

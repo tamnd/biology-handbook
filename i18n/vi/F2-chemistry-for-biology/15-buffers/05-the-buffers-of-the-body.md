@@ -6,14 +6,14 @@ translator: agent:f2-ch15
 reviewed_by: ""
 ---
 
-Cơ thể bạn chạy hoá học của nó trong một dải pH hẹp, và nó giữ dải đó bằng các hệ đệm. Dịch bên trong một tế bào được giữ gần pH 7,2, chủ yếu bởi các ion phosphate và bởi nhiều nhóm acid và base yếu trên protein. Máu được giữ gần pH 7,4, chủ yếu bởi một cặp liên hợp: acid carbonic và ion hydrogencarbonate. Hệ đệm máu này là cái ta theo dõi, vì nó làm điều mà cả tập đã nhắm tới, và vì nó làm việc theo một cách mà thoạt nhìn có vẻ bất khả.
+Cơ thể bạn chạy hoá học của nó trong một dải pH hẹp, và nó giữ dải đó bằng các hệ đệm. Dịch bên trong một tế bào được giữ gần pH 7,2, chủ yếu bởi các ion phosphate và bởi nhiều nhóm acid và base yếu trên protein. Máu được giữ gần pH 7,4, chủ yếu bởi một cặp liên hợp: carbonic acid và ion hydrogencarbonate. Hệ đệm máu này là cái ta theo dõi, vì nó làm điều mà cả tập đã nhắm tới, và vì nó làm việc theo một cách mà thoạt nhìn có vẻ bất khả.
 
-Cặp bắt đầu từ carbon dioxide mà các tế bào của bạn tạo ra. Bạn đã gặp chuỗi này ở Chương 13. Carbon dioxide hoà tan trong máu và phản ứng với nước thành acid carbonic, acid này nhả một ion hydrogen để tạo ion hydrogencarbonate [@flowers2019]:
+Cặp bắt đầu từ carbon dioxide mà các tế bào của bạn tạo ra. Bạn đã gặp chuỗi này ở Chương 13. Carbon dioxide hoà tan trong máu và phản ứng với nước thành carbonic acid, acid này nhả một ion hydrogen để tạo ion hydrogencarbonate [@flowers2019]:
 $$ \mathrm{CO_2} + \mathrm{H_2O} \rightleftharpoons \mathrm{H_2CO_3} \rightleftharpoons \mathrm{H^+} + \mathrm{HCO_3^-}. $$
-Hãy đọc hai đầu như một cặp liên hợp. Đối tác acid là carbon dioxide hoà tan, đứng thay cho acid carbonic, vì gần như toàn bộ acid được giữ dưới dạng carbon dioxide thuần. Đối tác base là ion hydrogencarbonate. Cùng nhau chúng làm nên hệ đệm bicarbonate.
+Hãy đọc hai đầu như một cặp liên hợp. Đối tác acid là carbon dioxide hoà tan, đứng thay cho carbonic acid, vì gần như toàn bộ acid được giữ dưới dạng carbon dioxide thuần. Đối tác base là ion hydrogencarbonate. Cùng nhau chúng làm nên hệ đệm bicarbonate.
 
 ::: definition def:f2-15-bicarbonate-buffer (Hệ đệm bicarbonate) {lean="none: một thuật ngữ hoá học, không phải một phát biểu toán học"}
-**Hệ đệm bicarbonate** là cặp liên hợp của acid carbonic và ion hydrogencarbonate giữ pH của máu. Carbon dioxide hoà tan đóng vai acid yếu, và ion hydrogencarbonate $\mathrm{HCO_3^-}$ đóng vai base liên hợp. Phương trình Henderson-Hasselbalch cho nó dùng lượng carbon dioxide hoà tan cho acid, lượng này được đặt bởi áp suất carbon dioxide trong phổi.
+**Hệ đệm bicarbonate** là cặp liên hợp của carbonic acid và ion hydrogencarbonate giữ pH của máu. Carbon dioxide hoà tan đóng vai acid yếu, và ion hydrogencarbonate $\mathrm{HCO_3^-}$ đóng vai base liên hợp. Phương trình Henderson-Hasselbalch cho nó dùng lượng carbon dioxide hoà tan cho acid, lượng này được đặt bởi áp suất carbon dioxide trong phổi.
 :::
 
 ## pH của máu từ hai con số
@@ -50,7 +50,7 @@ Hệ đệm bicarbonate của máu. Trái: base, hydrogencarbonate, đứng ở 
 
 ## Làm một dung dịch đệm trong bếp
 
-Bạn có thể cho thấy toàn bộ ý của chương này bằng thực phẩm. Baking soda là sodium hydrogencarbonate, một nguồn của đối tác base. Giấm là acid acetic loãng, một acid yếu. Trộn chúng theo lượng đúng và bạn giữ cả một acid và base liên hợp của nó trong một cái cốc: một dung dịch đệm. Đặt nó đối lại nước thường và thêm một acid, từng giọt, vào mỗi cái. Nước nhường ngay; dung dịch đệm giữ vững.
+Bạn có thể cho thấy toàn bộ ý của chương này bằng thực phẩm. Baking soda là sodium hydrogencarbonate, một nguồn của đối tác base. Giấm là acetic acid loãng, một acid yếu. Trộn chúng theo lượng đúng và bạn giữ cả một acid và base liên hợp của nó trong một cái cốc: một dung dịch đệm. Đặt nó đối lại nước thường và thêm một acid, từng giọt, vào mỗi cái. Nước nhường ngay; dung dịch đệm giữ vững.
 
 ::: lab lab:f2-15-kitchen-buffer (Một dung dịch đệm trong bếp đối lại một lượng acid) {kind=home kit=kitchen number=1 hazard=1 minutes=30 days=1 replicates=2 people=self organisms="" control="a glass of plain water with the same red cabbage indicator added, which takes the acid with no buffer to resist it"}
 *Câu hỏi.* Một dung dịch đệm baking soda và giấm có chống lại acid thêm vào tốt hơn nước thường không?
@@ -61,7 +61,7 @@ Bạn có thể cho thấy toàn bộ ý của chương này bằng thực phẩ
 Thực hành này chỉ dùng thực phẩm và đồ uống: baking soda, giấm, nước chanh, nước và bắp cải tím. Tất cả đều an toàn khi cầm. Đừng uống cốc nào một khi đã cho chất chỉ thị vào. Không bao giờ thêm bất kì sản phẩm tẩy rửa, thuốc tẩy hay chất thông cống nào vào các cốc, và không bao giờ trộn các sản phẩm tẩy rửa với nhau, vì một số cặp toả ra một khí nguy hiểm. Chỉ dùng các vật dụng bếp được nêu tên ở đây.
 :::
 
-Làm một chất chỉ thị bắp cải tím bằng cách ngâm vài lá thái nhỏ trong nước ấm cho tới khi nước chuyển tím sẫm, rồi gạn lấy phần chất lỏng có màu. Trong một cốc, khuấy một thìa cà phê baking soda vào nửa cốc nước. Rồi thêm giấm từng ít một cho tới khi bọt ga gần như ngừng. Đây là dung dịch đệm của bạn, giữ hydrogencarbonate và acid carbonic cùng nhau. Trong một cốc thứ hai, cho cùng thể tích nước thường làm đối chứng. Thêm một ít chất chỉ thị vào mỗi cốc, để cả hai cho cùng màu ban đầu. Giờ thêm nước chanh vào mỗi cốc, từng giọt, đếm các giọt, và khuấy sau mỗi giọt. Theo dõi màu. Nước thường chuyển về phía hồng hay đỏ sau vài giọt. Dung dịch đệm giữ màu của nó thêm nhiều giọt nữa, vì hydrogencarbonate của nó nhận lấy acid, cho tới khi cuối cùng nó cũng cạn và màu chuyển.
+Làm một chất chỉ thị bắp cải tím bằng cách ngâm vài lá thái nhỏ trong nước ấm cho tới khi nước chuyển tím sẫm, rồi gạn lấy phần chất lỏng có màu. Trong một cốc, khuấy một thìa cà phê baking soda vào nửa cốc nước. Rồi thêm giấm từng ít một cho tới khi bọt ga gần như ngừng. Đây là dung dịch đệm của bạn, giữ hydrogencarbonate và carbonic acid cùng nhau. Trong một cốc thứ hai, cho cùng thể tích nước thường làm đối chứng. Thêm một ít chất chỉ thị vào mỗi cốc, để cả hai cho cùng màu ban đầu. Giờ thêm nước chanh vào mỗi cốc, từng giọt, đếm các giọt, và khuấy sau mỗi giọt. Theo dõi màu. Nước thường chuyển về phía hồng hay đỏ sau vài giọt. Dung dịch đệm giữ màu của nó thêm nhiều giọt nữa, vì hydrogencarbonate của nó nhận lấy acid, cho tới khi cuối cùng nó cũng cạn và màu chuyển.
 :::
 
 Dung dịch đệm và đối chứng bắt đầu ở cùng màu. Đối chứng dịch chuyển sau vài giọt; dung dịch đệm dịch chuyển chỉ sau nhiều giọt. Bạn đang xem dung lượng đệm cạn dần. Hydrogencarbonate nhận lấy mỗi lượng acid, như ở @sec:how-the-pair-holds-the-line, cho tới khi nó bị dùng hết, và chỉ khi đó pH mới rơi như nó đã rơi trong nước từ giọt đầu tiên.

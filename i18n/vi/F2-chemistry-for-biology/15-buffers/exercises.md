@@ -20,7 +20,7 @@ Với mỗi phát biểu về một dung dịch đệm, hãy nói nó đúng hay
 ::: exercise exr:f2-15-conjugate {level=1 kind=computation}
 Mỗi cái sau là một acid yếu. Hãy viết base liên hợp của nó, và nói cái nào trong hai cái nhận lấy một ion hydrogen được thêm vào.
 
-1. acid carbonic, $\mathrm{H_2CO_3}$
+1. carbonic acid, $\mathrm{H_2CO_3}$
 2. ion dihydrogenphosphate, $\mathrm{H_2PO_4^-}$
 3. ion ammonium, $\mathrm{NH_4^+}$
 :::
@@ -28,13 +28,13 @@ Mỗi cái sau là một acid yếu. Hãy viết base liên hợp của nó, và
 ::: exercise exr:f2-15-hh-compute {level=2 kind=computation}
 Dùng $\mathrm{pH} = \mathrm{p}K_\mathrm{a} + \log_{10}([\mathrm{A^-}]/[\mathrm{HA}])$ cho mỗi dung dịch đệm.
 
-1. Acid acetic, $\mathrm{p}K_\mathrm{a} = 4.76$, với base và acid lượng bằng nhau. Tìm pH.
-2. Acid acetic, $\mathrm{p}K_\mathrm{a} = 4.76$, với $[\mathrm{A^-}] = \qty{0.20}{mol/L}$ và $[\mathrm{HA}] = \qty{0.020}{mol/L}$. Tìm pH.
+1. Acetic acid, $\mathrm{p}K_\mathrm{a} = 4.76$, với base và acid lượng bằng nhau. Tìm pH.
+2. Acetic acid, $\mathrm{p}K_\mathrm{a} = 4.76$, với $[\mathrm{A^-}] = \qty{0.20}{mol/L}$ và $[\mathrm{HA}] = \qty{0.020}{mol/L}$. Tìm pH.
 3. Ion ammonium, $\mathrm{p}K_\mathrm{a} = 9.25$, với $[\mathrm{A^-}] = \qty{0.010}{mol/L}$ và $[\mathrm{HA}] = \qty{0.10}{mol/L}$. Tìm pH.
 :::
 
 ::: exercise exr:f2-15-make-ratio {level=2 kind=computation}
-Bạn có acid acetic, $\mathrm{p}K_\mathrm{a} = 4.76$, và muối của nó. Hãy tìm tỉ lệ base trên acid, $[\mathrm{A^-}]/[\mathrm{HA}]$, giữ mỗi pH.
+Bạn có acetic acid, $\mathrm{p}K_\mathrm{a} = 4.76$, và muối của nó. Hãy tìm tỉ lệ base trên acid, $[\mathrm{A^-}]/[\mathrm{HA}]$, giữ mỗi pH.
 
 1. pH 5,00.
 2. pH 4,00.
@@ -50,11 +50,11 @@ Một dung dịch đệm dùng một acid yếu có $\mathrm{p}K_\mathrm{a} = 7.
 :::
 
 ::: exercise exr:f2-15-choose {level=2 kind=context}
-Bạn phải giữ ba dung dịch, một ở pH 4,7, một ở pH 7,2 và một ở pH 9,3. Bạn có ba acid yếu: acid acetic (pKa 4,76), ion dihydrogenphosphate (pKa 7,2) và ion ammonium (pKa 9,25).
+Bạn phải giữ ba dung dịch, một ở pH 4,7, một ở pH 7,2 và một ở pH 9,3. Bạn có ba acid yếu: acetic acid (pKa 4,76), ion dihydrogenphosphate (pKa 7,2) và ion ammonium (pKa 9,25).
 
 1. Hãy khớp mỗi dung dịch với acid yếu tốt nhất.
 2. Với mỗi cái, nói đại khái bạn sẽ dùng tỉ lệ base trên acid nào.
-3. Vì sao acid acetic sẽ là một lựa chọn kém để giữ pH 7,2?
+3. Vì sao acetic acid sẽ là một lựa chọn kém để giữ pH 7,2?
 :::
 
 ::: exercise exr:f2-15-blood {level=2 kind=computation}
@@ -74,7 +74,7 @@ Dùng cặp bicarbonate $\mathrm{CO_2} + \mathrm{H_2O} \rightleftharpoons \mathr
 :::
 
 ::: exercise exr:f2-15-dilute {level=3 kind=estimation}
-Một dung dịch đệm giữ acid acetic và acetate, mỗi cái ở $\qty{0.10}{mol/L}$, ở pH 4,76. Bạn thêm một thể tích nước nguyên chất bằng vậy, làm giảm cả hai nồng độ còn một nửa, xuống $\qty{0.050}{mol/L}$.
+Một dung dịch đệm giữ acetic acid và acetate, mỗi cái ở $\qty{0.10}{mol/L}$, ở pH 4,76. Bạn thêm một thể tích nước nguyên chất bằng vậy, làm giảm cả hai nồng độ còn một nửa, xuống $\qty{0.050}{mol/L}$.
 
 1. Tìm tỉ lệ base trên acid mới, và pH mới.
 2. Hãy giải thích vì sao pH hầu như không đổi khi bạn pha loãng một dung dịch đệm.

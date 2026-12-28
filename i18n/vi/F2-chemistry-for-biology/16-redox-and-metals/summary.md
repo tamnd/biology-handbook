@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F2-chemistry-for-biology/16-redox-and-metals/summary.md
-source_hash: f5b297db
+source_hash: 504259f7
 translator: agent:f2-ch16
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 - Một nửa phản ứng chỉ một phía của một thay đổi oxi hoá - khử một mình, với các electron được viết vào (@def:f2-16-half-reaction, @fig:f2-16-half-reactions). Các electron rời nửa oxi hoá là các electron tới nửa khử, nên cộng hai nửa triệt tiêu chúng và cho cả phản ứng (@eq:f2-16-zn-cu).
 - Dãy điện hoá xếp các nửa phản ứng theo lực kéo của chúng lên electron, mỗi nửa kèm một thế điện cực chuẩn (@def:f2-16-electrochemical-series, @fig:f2-16-electrochemical-series). Nửa phản ứng có thế cao hơn lấy các electron; nửa có thế thấp hơn nhường chúng đi, đó là vì sao zinc tan ra trong copper sulphate và copper không làm gì trong zinc sulphate.
 - Sức điện động là khoảng cách giữa hai nửa phản ứng, điện áp mà phản ứng có thể tạo ra (@def:f2-16-cell-potential). Nó nối với [[gibbs-free-energy|năng lượng tự do Gibbs]] của Chương 11 bằng $\Delta G = -nFE$: một thế dương là một thay đổi năng lượng tự do âm, nên một phản ứng đẩy electron mạnh là một phản ứng tự xảy ra. Volta chồng khoảng cách này thành cục pin đầu tiên (@ev:f2-16-volta).
-- Một cofactor kim loại là một ion kim loại được giữ trong một protein mà protein cần để làm việc (@def:f2-16-metal-cofactor). Một ion kim loại là một vật mang electron tốt vì nó đổi qua lại giữa hai điện tích một cách dễ dàng, như sắt làm giữa $\mathrm{Fe^{2+}}$ và $\mathrm{Fe^{3+}}$. Sắt của haem mang oxygen trong máu bạn (@fig:f2-16-haem), và một chuỗi các cofactor sắt và copper hạ các electron của thức ăn xuống oxygen, giữ năng lượng của sự rơi (@fig:f2-16-electron-tower).
+- Một cofactor kim loại là một ion kim loại được giữ trong một protein mà protein cần để làm việc (@def:f2-16-metal-cofactor). Một ion kim loại là một vật mang electron tốt vì nó đổi qua lại giữa hai điện tích một cách dễ dàng, như sắt làm giữa $\mathrm{Fe^{2+}}$ và $\mathrm{Fe^{3+}}$. Sắt của haemoglobin mang oxygen trong máu bạn và luôn ở dạng $\mathrm{Fe^{2+}}$ (@fig:f2-16-haem), và một chuỗi các cofactor sắt và copper hạ các electron của thức ăn xuống oxygen, giữ năng lượng của sự rơi (@fig:f2-16-electron-tower).
 - Nhìn toàn thể, sự sống là một vòng lặp oxi hoá - khử quay nhờ ánh nắng (@fig:f2-16-across-scales). Quang hợp tiêu ánh sáng để nâng các electron từ nước lên trên carbon, dựng đường và giải phóng oxygen; hô hấp cho chúng rơi trở lại từ đường xuống oxygen, giải phóng năng lượng đã tích trữ. Thứ hoá học của tập này kết thúc ở đây, ở electron và các kim loại mang nó, sẵn sàng cho các tập sinh học tiêu vào sự sống (@sec:redox-across-scales).
 
 @fig:f2-16-summary đặt chương lên một bức tranh.

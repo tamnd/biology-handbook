@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.47pt" height="167.82pt" viewBox="0 0 183.47 167.82">
-<!-- figure f2-04-bending-water from figs/F2/f2-04-bending-water.py, function bending_water; no label -->
-<metadata id="m3-figure">{"name": "f2-04-bending-water", "source": "figs/F2/f2-04-bending-water.py", "function": "bending_water", "labels": [], "sha256": "70721142ede39dce6635e5f372c057ded3b203e269df61f1f955028d9cbb2721", "alt": "A tap at the top left with a thin stream of water falling. A charged comb is held to the right of the stream. The stream bends toward the comb instead of falling straight. An arrow shows the bend. A label reads water is polar."}</metadata>
+<!-- figure f2-04-bending-water from figs/F2/f2-04-bending-water.py, function bending_water; fig:f2-04-bending-water -->
+<metadata id="m3-figure">{"name": "f2-04-bending-water", "source": "figs/F2/f2-04-bending-water.py", "function": "bending_water", "labels": ["fig:f2-04-bending-water"], "sha256": "70721142ede39dce6635e5f372c057ded3b203e269df61f1f955028d9cbb2721", "alt": "A tap at the top left with a thin stream of water falling. A charged comb is held to the right of the stream. The stream bends toward the comb instead of falling straight. An arrow shows the bend. A label reads water is polar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

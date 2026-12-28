@@ -46,7 +46,7 @@ Vì phản ứng đếm theo mol, không theo gam, và hai chất phản ứng c
 :::
 
 ::: answer chk:f2-08-leftover
-Bột nở còn dư lại, khoảng 0,077 mol của nó. Để dùng hết nó bạn sẽ thêm acid acetic, đủ để khớp với bột nở một đối một, hoặc bắt đầu với ít bột nở hơn.
+Bột nở còn dư lại, khoảng 0,077 mol của nó. Để dùng hết nó bạn sẽ thêm acetic acid, đủ để khớp với bột nở một đối một, hoặc bắt đầu với ít bột nở hơn.
 :::
 
 ::: answer chk:f2-08-water-role
@@ -132,12 +132,12 @@ Không khối lượng nào bị huỷ. Gỗ nối với oxygen từ không khí
 :::
 
 ::: answer exr:f2-08-limiting-calc
-1. 0,10 mol bột nở, 0,050 mol acid acetic. 2. Acid acetic. 3. 2,2 g carbon dioxide; còn dư 4,2 g bột nở.
+1. 0,10 mol bột nở, 0,050 mol acetic acid. 2. Acetic acid. 3. 2,2 g carbon dioxide; còn dư 4,2 g bột nở.
 :::
 
 ::: solution exr:f2-08-limiting-calc
 1. $n(\mathrm{NaHCO_3}) = 8.4 / 84 = 0.10$ mol. $n(\mathrm{CH_3COOH}) = 3.0 / 60 = 0.050$ mol.
-2. Tỉ lệ là một đối một, nên chất phản ứng có ít mol hơn cạn trước. Đó là acid acetic, ở 0,050 mol.
+2. Tỉ lệ là một đối một, nên chất phản ứng có ít mol hơn cạn trước. Đó là acetic acid, ở 0,050 mol.
 3. Carbon dioxide theo acid, một đối một: $0.050 \times 44 = 2.2$ g. Acid dùng 0,050 mol bột nở, để lại $0.10 - 0.050 = 0.050$ mol, tức là $0.050 \times 84 = 4.2$ g bột nở chưa phản ứng.
 :::
 

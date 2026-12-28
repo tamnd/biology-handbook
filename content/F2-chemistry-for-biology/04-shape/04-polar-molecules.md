@@ -18,7 +18,11 @@ In water, each bond pulls its shared pair toward the oxygen. Because water is be
 A **polar molecule** is a molecule with a positive end and a negative end. It is polar when two things hold at once: its bonds pull the shared electrons unevenly, and its shape does not line the pulls up to cancel. Water is polar, because it is bent. Carbon dioxide is not polar, because it is straight and its two pulls cancel, even though each bond is just as uneven as water's.
 :::
 
-This answers the second prediction. Water and carbon dioxide both have uneven bonds, yet only water is pulled about by a nearby charge. Water is polar and carbon dioxide is not, and the reason is shape, not the bonds by themselves. A polar molecule turns in an electric field to line its ends up with the field, and that is what bends the stream.
+This answers the second prediction. Water and carbon dioxide both have uneven bonds, yet only water is pulled about by a nearby charge. Water is polar and carbon dioxide is not, and the reason is shape, not the bonds by themselves. A polar molecule turns in an electric field to line its ends up with the field, and that is what bends the stream (@fig:f2-04-bending-water).
+
+::: figure fig:f2-04-bending-water {fig=f2-04-bending-water width=0.75 alt="A tap at the top left with a thin stream of water falling. A charged comb is held to the right of the stream. The stream bends toward the comb instead of falling straight. An arrow shows the bend. A label reads water is polar."}
+A thin stream of water bends toward a charged comb. The lab below lets you try it, with a stream of oil as the control.
+:::
 
 ::: lab lab:f2-04-bending-stream (Bend a stream of water with a charge) {kind=home kit=kitchen hazard=0 minutes=15 replicates=3 people=none control="a thin stream of cooking oil, run the same way"}
 *Question.* Does a charged object pull a thin stream of water sideways, and does it pull a stream of oil the same way?

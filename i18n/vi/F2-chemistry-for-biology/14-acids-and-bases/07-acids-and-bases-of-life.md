@@ -1,7 +1,7 @@
 ---
 title: Acid và base của sự sống
 source: content/F2-chemistry-for-biology/14-acids-and-bases/07-acids-and-bases-of-life.md
-source_hash: fd912cea
+source_hash: d6415613
 translator: agent:f2-ch14
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Một amino acid ở ba giá trị pH. Khi pH tăng phân tử mất các proton
 
 ## Máu giữ pH của nó chống lại một dòng acid hằng ngày
 
-Các tế bào của bạn trút carbon dioxide vào máu mỗi giây, và carbon dioxide hoà tan là một acid. Vậy mà pH máu hầu như không nhúc nhích. Nó giữ vững vì nó mang một cặp đối tác, carbonic acid và base liên hợp của nó là ion hydrogencarbonate. Cặp này thấm acid thêm hay base thêm vào và giữ pH gần pKa của cặp. Một hỗn hợp chống lại một thay đổi pH theo cách này là một [[buffer-solution>]], cả chủ đề của Chương 15. Điểm nửa của @sec:ka-and-pka là manh mối: một dung dịch ổn định nhất chống thay đổi pH khi nó nằm gần pKa của acid của nó, nơi acid và base liên hợp đều dồi dào. Máu làm việc đúng ở một điểm như thế.
+Các tế bào của bạn trút carbon dioxide vào máu mỗi giây, và carbon dioxide hoà tan là một acid. Vậy mà pH máu hầu như không nhúc nhích. Nó giữ vững vì nó mang một cặp đối tác, carbonic acid và base liên hợp của nó là ion hydrogencarbonate. Cặp này thấm lấy acid thêm vào hay base thêm vào. Một hỗn hợp chống lại một thay đổi pH theo cách này là một [[buffer-solution>]], cả chủ đề của Chương 15. Điểm nửa của @sec:ka-and-pka là manh mối: một dung dịch trong một cốc kín ổn định nhất trước thay đổi pH khi nó nằm gần pKa của acid của nó, nơi acid và base liên hợp đều dồi dào. Máu là một trường hợp đặc biệt. Nó nằm cao hơn pKa của cặp hơn một bậc, và nó giữ vững vì phổi và thận giữ cả hai đối tác ở mức của chúng.
 
 ::: lab lab:f2-14-cabbage (Một chất chỉ thị pH từ bắp cải tím) {kind=home kit=kitchen number=1 hazard=1 minutes=40 days=1 replicates=1 people=self organisms="" control="tap water as a near-neutral reference"}
 Bắp cải tím mang một phẩm màu đổi màu theo pH. Bạn có thể làm một chất chỉ thị từ nó trong một gian bếp và thử các chất lỏng thường ngày.
