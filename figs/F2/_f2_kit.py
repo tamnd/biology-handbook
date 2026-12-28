@@ -1,0 +1,73 @@
+"""Helpers that all chapters of F2 share: a part of a canvas with its own scale, words on several lines, and the
+row of stops of a chapter map."""
+
+from bhb.figlib import Canvas, tint
+
+
+class Part(Canvas):
+    """A part of a canvas with its own origin and scale. The point (x, y) of the part lies at
+    (at[0] + s x, at[1] + s k y) of the canvas. A circle stays round, whatever k is: its radius counts in the units of x.
+    So a drawing with one unit for the time and another for the energy keeps round atoms."""
+
+    def __init__(self, c, at=(0.0, 0.0), s=1.0, k=1.0):
+        super().__init__()
+        self.base, self.at, self.s, self.k = c, at, s, k
+        self.items = c.items
+
+    def P(self, p):
+        import numpy as np
+        p = np.asarray(p, dtype=float)
+        return self.base.P(np.asarray(self.at) + p * np.array([self.s, self.s * self.k]))
+
+    def circle(self, c, r, **kw):
+        x, y = self.at[0] + self.s * c[0], self.at[1] + self.s * self.k * c[1]
+        return self.base.circle((x, y), r * self.s, **kw)
+
+    def arc(self, c, r, a0, a1, **kw):
+        x, y = self.at[0] + self.s * c[0], self.at[1] + self.s * self.k * c[1]
+        return self.base.arc((x, y), r * self.s, a0, a1, **kw)
+
+    def rounded_rect(self, x0, y0, x1, y1, r, **kw):
+        x, y, s, t = *self.at, self.s, self.s * self.k
+        return self.base.rounded_rect(x + s * x0, y + t * y0, x + s * x1, y + t * y1, r * s, **kw)
+
+
+def lines(c, p, words, pos="center", align="center", size="small", **kw):
+    """Words on several lines, one under the other: "the rate\\\\\\\\law". A sidecar has the same key, with the two
+    backslashes, and its translation may have another number of lines."""
+    rows = words.split("\\\\")
+    wide = max(len(r) for r in rows) * 0.165 + 0.1
+    high = len(rows) * 0.388 + 0.1
+    c.text(p, words, pos=pos, size=f"{size},align={align}", box=(wide, high), **kw)
+
+
+def chapter_map(c, stops, width=5.1, r=0.36, last="accent", gap=0.09):
+    """The stops of a chapter in one row, in inches: a round picture for each, an arrow to the next one, and the title
+    under it. A stop is (title, icon); icon(part, colour) draws in the square from -1 to 1. The last stop is in the
+    colour `last`."""
+    pitch = width / len(stops)
+    for i, (title, icon) in enumerate(stops):
+        x = i * pitch
+        color = last if i == len(stops) - 1 else "ink"
+        c.circle((x, 0), r, color=color, width=1.0)
+        icon(Part(c, (x, 0), r * 0.72), color)
+        if i:
+            c.arrow((x - pitch + r + 0.04, 0), (x - r - 0.04, 0), color="muted", width=0.9)
+        lines(c, (x, -r - gap), title, pos="below", gap=0)
+
+
+def box_map(c, titles, lab, lab_from, bw=0.86, bh=0.86, gap=0.16):
+    """The stops of a chapter as numbered boxes in one row, in inches, with the laboratory in a dashed box under the
+    box `lab_from` (counted from 1)."""
+    for i, title in enumerate(titles):
+        x = i * (bw + gap)
+        c.rounded_rect(x, 0, x + bw, bh, 0.07, fill=tint("water", 0.75), color="ink", width=0.9)
+        c.text((x + bw / 2, bh - 0.13), str(i + 1), color="muted")
+        lines(c, (x + bw / 2, (bh - 0.2) / 2), title)
+        if i:
+            c.arrow((x - gap + 0.02, bh / 2), (x - 0.02, bh / 2), width=0.9)
+    xm = (lab_from - 1) * (bw + gap) + bw / 2
+    c.arrow((xm, -0.02), (xm, -0.22), width=0.9)
+    c.rounded_rect(xm - 0.72, -0.68, xm + 0.72, -0.24, 0.07, fill=tint("plastid", 0.75), color="ink", width=0.9,
+                   dash="dashed")
+    lines(c, (xm, -0.46), lab)

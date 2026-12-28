@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.07pt" height="208.74pt" viewBox="0 0 296.07 208.74">
 <!-- figure f2-01-opening-plate from figs/F2/f2-01-opening-plate.py, function opening_plate; fig:f2-01-opening-plate -->
-<metadata id="m3-figure">{"name": "f2-01-opening-plate", "source": "figs/F2/f2-01-opening-plate.py", "function": "opening_plate", "labels": ["fig:f2-01-opening-plate"], "sha256": "ecffb7f5a6ca65483f36f9f87b8ff16d9ffd298c7b7901959020dde83cc30372", "sidecar": "3b7d3ed74c1ba11f8c6afe4ee4e5aa511b7d062a4e106afcf129e7b59b67ebad", "alt": "A large rectangle for the mass of a 70 kilogram body, cut into blocks whose areas are the mass of each element. A wide block on the left is oxygen, about 45 kilograms. A column on the right is stacked: carbon about 13 kilograms, hydrogen about 7 kilograms, nitrogen about 2 kilograms, and a thin block for all other elements, about 3 kilograms. Each block carries the element symbol and its mass."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-opening-plate", "source": "figs/F2/f2-01-opening-plate.py", "function": "opening_plate", "labels": ["fig:f2-01-opening-plate"], "sha256": "4198b21b1fbd8f93cac2ec902834cd3344edf4d67d37f89f8e1b45b9524db2f7", "sidecar": "3b7d3ed74c1ba11f8c6afe4ee4e5aa511b7d062a4e106afcf129e7b59b67ebad", "alt": "A large rectangle for the mass of a 70 kilogram body, cut into blocks whose areas are the mass of each element. A wide block on the left is oxygen, about 45 kilograms. A column on the right is stacked: carbon about 13 kilograms, hydrogen about 7 kilograms, nitrogen about 2 kilograms, and a thin block for all other elements, about 3 kilograms. Each block carries the element symbol and its mass."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -96,11 +96,11 @@
 </g>
 </g>
 </defs>
-<path fill="#8eb6a2" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 44.9 -203.76 L 232.02 -203.76 L 232.02 0 L 44.9 0 Z M 44.9 -203.76 " transform="matrix(0.997, 0, 0, -0.997, -42.277, 2.684)"/>
-<path fill="#bd868b" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 232.02 -105.96 L 335.99 -105.96 L 335.99 0 L 232.02 0 Z M 232.02 -105.96 " transform="matrix(0.997, 0, 0, -0.997, -42.277, 2.684)"/>
-<path fill="#91c9db" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 232.02 -162.99 L 335.99 -162.99 L 335.99 -105.96 L 232.02 -105.96 Z M 232.02 -162.99 " transform="matrix(0.997, 0, 0, -0.997, -42.277, 2.684)"/>
-<path fill="#9ca5d2" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 232.02 -179.29 L 335.99 -179.29 L 335.99 -162.99 L 232.02 -162.99 Z M 232.02 -179.29 " transform="matrix(0.997, 0, 0, -0.997, -42.277, 2.684)"/>
-<path fill="#b5b8bf" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 232.02 -203.76 L 335.99 -203.76 L 335.99 -179.29 L 232.02 -179.29 Z M 232.02 -203.76 " transform="matrix(0.997, 0, 0, -0.997, -42.277, 2.684)"/>
+<path fill="#b0ccbe" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 44.9 -203.76 L 232.02 -203.76 L 232.02 0 L 44.9 0 Z M 44.9 -203.76 " transform="matrix(0.997, 0, 0, -0.997, -42.277, 2.684)"/>
+<path fill="#d1abae" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 232.02 -105.96 L 335.99 -105.96 L 335.99 0 L 232.02 0 Z M 232.02 -105.96 " transform="matrix(0.997, 0, 0, -0.997, -42.277, 2.684)"/>
+<path fill="#b2d9e6" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 232.02 -162.99 L 335.99 -162.99 L 335.99 -105.96 L 232.02 -105.96 Z M 232.02 -162.99 " transform="matrix(0.997, 0, 0, -0.997, -42.277, 2.684)"/>
+<path fill="#bac0e0" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 232.02 -179.29 L 335.99 -179.29 L 335.99 -162.99 L 232.02 -162.99 Z M 232.02 -179.29 " transform="matrix(0.997, 0, 0, -0.997, -42.277, 2.684)"/>
+<path fill="#cbced3" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 232.02 -203.76 L 335.99 -203.76 L 335.99 -179.29 L 232.02 -179.29 Z M 232.02 -203.76 " transform="matrix(0.997, 0, 0, -0.997, -42.277, 2.684)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="92.626" y="95.526"/>
 </g>
