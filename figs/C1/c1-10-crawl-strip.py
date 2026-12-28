@@ -12,6 +12,8 @@ from _c1_10 import THREAD, lead
 
 CODE = "C1"
 
+PANELS = 4          # one step of the picture for each step of the mechanism
+
 
 def cell(c, x, y, tail, body, front, old=None):
     """A crawling cell from the side, on the ground at the height `y`: tail, body and front are places in inches from

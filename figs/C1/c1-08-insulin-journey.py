@@ -15,6 +15,8 @@ from _c1_08 import (BLOOD, CARGO, CYTO, FLOW, GRAIN, MEMBRANE, NUCLEUS, big_ribo
 
 CODE = "C1"
 
+PANELS = 6          # one step of the picture for each step of the mechanism
+
 
 @figure("c1-08-insulin-journey", size=(5.3, 2.35), alt="A strip of six panels along a cell, from the nucleus to a blood vessel. One: a ribosome feeds a chain "
             "into the endoplasmic reticulum. Two: the chain folds with three cross-links. Three: a small bag carries "

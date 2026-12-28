@@ -36,7 +36,7 @@ Kinesin steps \qty{8}{nm} and moves at about \qty{1}{\micro m/s}.
 3. The treads between the rises are not all the same length. What is the motor waiting for?
 :::
 
-::: figure fig:c1-10-exr-step-trace {fig=c1-10-exr-step-trace width=0.65 alt="A graph of position in nanometres against time in seconds. The line climbs in a staircase of equal rises of 8 nanometres, joined by flat treads of different lengths. In the first 2 seconds there are 6 rises."}
+::: figure fig:c1-10-exr-step-trace {fig=c1-10-exr-step-trace width=0.7 alt="A graph of position in nanometres against time in seconds. The line climbs in a staircase of equal rises of 8 nanometres, joined by flat treads of different lengths. In the first 2 seconds there are 6 rises."}
 The staircase of a single motor, for @exr:read-steps. Each rise is one step.
 :::
 

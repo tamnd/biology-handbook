@@ -12,6 +12,8 @@ from bhb.figlib import figure, tint
 
 from _c1_15 import CYTO, DEATH, DNA, alive, eater, lead, parcels, w
 
+PANELS = 5          # one step of the picture for each step of the mechanism
+
 
 @figure("c1-15-death-switch", size=(w(1), 2.2), alt="A strip of five panels showing one cell going through ordered death. Panel 1: a signal arrow reaches"
             " a round healthy cell. Panel 2: a balance beam inside the cell tips from a life weight to a death"

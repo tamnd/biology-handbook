@@ -139,7 +139,7 @@ The data set `cell-sizes` holds 16 cells that this chapter used, with the specie
 *Next.* Add a cell of your own: the onion cell and the cheek cell that you measured.
 :::
 
-::: figure fig:data-lab-plot {fig=c1-02-data-lab-plot width=0.95 alt="Sixteen cells as points on a line with powers of ten, from 4 micrometres to 1 metre. Round cells have one sign and long cells another. Most points stand between 4 and 100 micrometres. The frog egg cell, the two giant bacteria, the stonewort, the nerve cell and the seaweed stand far to the right."}
+::: figure fig:data-lab-plot {fig=c1-02-data-lab-plot width=1 alt="Sixteen cells as points on a line with powers of ten, from 4 micrometres to 1 metre. Round cells have one sign and long cells another. Most points stand between 4 and 100 micrometres. The frog egg cell, the two giant bacteria, the stonewort, the nerve cell and the seaweed stand far to the right."}
 The 16 cells of the data set, by their longest length. Cover the names and guess: which of the points to the right of \qty{1}{mm} are single round balls?
 :::
 

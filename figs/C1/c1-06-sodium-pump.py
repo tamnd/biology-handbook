@@ -8,6 +8,8 @@ from _c1_06 import ENERGY, POTASSIUM, SODIUM, ion, membrane, phosphate, protein
 
 CODE = "C1"
 
+PANELS = 6          # one step of the picture for each step of the mechanism
+
 # The fixed count, measured many times (clausen2017). Asserted so the printed figure cannot drift.
 NA_OUT, K_IN, ATP_PER = 3, 2, 1
 assert (NA_OUT, K_IN, ATP_PER) == (3, 2, 1)

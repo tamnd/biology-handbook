@@ -15,6 +15,8 @@ from _c1_11 import ACTIN, CELL, PORE, REACH, box, lead, skin_v
 
 CODE = "C1"
 
+PANELS = 4          # one step of the picture for each step of the mechanism
+
 
 def claudin(c, x, y, way, reach=0.13):
     """A claudin: a body that crosses the membrane at `x`, and two small loops on the outer side."""

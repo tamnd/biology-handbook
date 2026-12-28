@@ -8,6 +8,8 @@ from _c1_06 import SOLUTE, membrane, protein, sugar
 
 CODE = "C1"
 
+PANELS = 4          # one step of the picture for each step of the mechanism
+
 
 @figure("c1-06-carrier", size=(5.1, 2.1), alt="Four panels of one carrier protein in a lipid bilayer, numbered. Panel 1: open to the outside, a glucose hexagon entering and binding. Panel 2: closed around the glucose. Panel 3: open to the inside, glucose leaving into the cell. Panel 4: empty and open to the outside again. A downhill arrow runs across the panels and a curved arrow returns from panel 4 to panel 1.")
 def carrier(c):

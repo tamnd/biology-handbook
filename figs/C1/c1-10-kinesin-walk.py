@@ -11,6 +11,8 @@ from _c1_10 import MEMBRANE, THREAD, sac
 
 CODE = "C1"
 
+PANELS = 4          # one step of the picture for each step of the mechanism
+
 KINESIN_STEP, MYOSIN_STEP = 8.0, 36.0   # a kinesin step on a microtubule; a myosin V step on actin, in nm
 
 

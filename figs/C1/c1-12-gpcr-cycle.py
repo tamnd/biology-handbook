@@ -16,7 +16,6 @@ from _c1_12 import (ENERGY, GPROTEIN, SIGNAL, alpha, bilayer, dot, nucleotide, p
 
 CODE = "C1"
 
-
 @figure("c1-12-gpcr-cycle", size=(4.5, 3.4),
         alt="Four states of the G protein around a circle, linked by curved arrows that run clockwise. Top, the whole "
             "G protein holding GDP, switched off. Right, the lit receptor pushes it and the GDP leaves. Bottom, it "

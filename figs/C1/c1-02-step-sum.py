@@ -30,6 +30,6 @@ def step_sum(c):
         c.arrow((s1, y + 1.2), (s1 + s2, y + 1.2), color="ink", width=0.9)
         end = s1 + s2
         c.point((end, y), color=KEY, r=2.2)
-        c.label((3.1, y + 0.3), rf"\mathrm{{end}} = {end}", pos="right", color=KEY, size="footnotesize")
-        c.label((3.1, y - 0.5), rf"\mathrm{{square}} = {end * end}", pos="right", size="footnotesize")
+        c.label((2.72, y + 0.3), rf"\mathrm{{end}} = {end}", pos="right", color=KEY, size="footnotesize")
+        c.label((2.72, y - 0.5), rf"\mathrm{{square}} = {end * end}", pos="right", size="footnotesize")
     c.text((0.3, -10.6), "mean of the squares = 2", pos="center", color=KEY)

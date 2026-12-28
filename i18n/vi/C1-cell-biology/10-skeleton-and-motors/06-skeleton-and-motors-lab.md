@@ -1,7 +1,7 @@
 ---
 title: Tự mình quan sát
 source: content/C1-cell-biology/10-skeleton-and-motors/06-skeleton-and-motors-lab.md
-source_hash: a0c15cff
+source_hash: 52db7699
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Người lớn xử lí mọi nước nóng. Lá kính và lam kính có thể v
 
 @fig:c1-10-lab-streaming cho thấy điều cần mong đợi, và bảng chứa một kết quả mô phỏng.
 
-::: figure fig:c1-10-lab-streaming {fig=c1-10-lab-streaming width=0.8 alt="Một tế bào cây rong nhìn từ trên xuống: một thành lục lạp xanh chạy vòng quanh bên trong, với các mũi tên cho thấy các đĩa trôi thành một vòng, lên một bên và xuống bên kia. Bên cạnh, một đồ thị vẽ quãng đường một đĩa đã đi theo thời gian thành một đường thẳng, nên tốc độ là đều đặn. Độ dốc được ghi là khoảng 4 micrômét mỗi giây."}
+::: figure fig:c1-10-lab-streaming {fig=c1-10-lab-streaming width=0.85 alt="Một tế bào cây rong nhìn từ trên xuống: một thành lục lạp xanh chạy vòng quanh bên trong, với các mũi tên cho thấy các đĩa trôi thành một vòng, lên một bên và xuống bên kia. Bên cạnh, một đồ thị vẽ quãng đường một đĩa đã đi theo thời gian thành một đường thẳng, nên tốc độ là đều đặn. Độ dốc được ghi là khoảng 4 micrômét mỗi giây."}
 Dòng chảy mô phỏng trong một tế bào cây rong. Các đĩa đi vòng quanh thành một vòng. Quãng đường một đĩa đi được tăng theo đường thẳng với thời gian, nên dòng chảy có tốc độ đều đặn, ở đây khoảng \qty{4}{\micro m/s}. Một bước đi ngẫu nhiên sẽ không cho một đường thẳng.
 :::
 

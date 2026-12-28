@@ -12,6 +12,8 @@ from _c1_11 import ACTIN, CELL, KERATIN, MATRIX, REACH, box, integrin, lead, mat
 
 CODE = "C1"
 
+PANELS = 4          # one step of the picture for each step of the mechanism
+
 
 @figure("c1-11-anchor", size=(4.5, 2.2), alt="Four numbered panels. One: a single integrin in the membrane reaches down and grips a strand of the "
             "laminin and collagen net of the basement membrane. Two: many integrins gather at one spot and grip the "

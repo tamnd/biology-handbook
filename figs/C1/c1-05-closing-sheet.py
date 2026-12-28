@@ -25,6 +25,8 @@ def arc_bilayer(c, centre, r_mid, a0, a1, n, length, width=1.0, closed=False):
         lipid(c, outer, angle=ang + 180, length=length, width=width, head_r=0.14, tail_len=0.5)
         lipid(c, inner, angle=ang, length=length, width=width, head_r=0.14, tail_len=0.5)
 
+PANELS = 4          # one step of the picture for each step of the mechanism
+
 
 @figure("c1-05-closing-sheet", size=(FULL, 2.0), panels=4,
         alt="Four panels. Loose lipids float in water. They lie in a flat double sheet with a bare rim of tails all "

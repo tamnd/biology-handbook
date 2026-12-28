@@ -12,6 +12,8 @@ from _c1_16 import GENE, LIT, MATURE, OFF, cell, gene, lead, pale, strand, w
 
 CODE = "C1"
 
+PANELS = 5          # one step of the picture for each step of the mechanism
+
 
 @figure("c1-16-gene-switch", size=(w(0.95), 2.3), alt="Five panels. One: a stretch of DNA with a gene and a short switch beside it. Two: two proteins bind the "
             "switch, one gold for on and one grey for off, and the gene lights up. Three: a cell holds a set of these "

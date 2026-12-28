@@ -9,6 +9,8 @@ from _c1_13 import CHROMO, ENVELOPE, FOLLOW, fibre, pair, pole, stage
 
 CODE = "C1"
 
+PANELS = 5          # one step of the picture for each step of the mechanism
+
 
 @figure("c1-13-mitosis-strip", size=(5.35, 3.45), alt="Five panels in two rows showing one round animal cell, with a key of the parts. Panel 1, prophase:"
             " short paired rods inside the nucleus, two star-shaped centrosomes outside it sending out fibres."

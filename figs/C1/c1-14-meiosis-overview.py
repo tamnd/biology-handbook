@@ -15,6 +15,8 @@ ALT = ("Four panels of a cell with two pairs of chromosomes, a long pair and a s
        " with one long and one short chromosome, still as joined sisters. Panel 4: in each cell the sisters separate,"
        " giving four cells, each with one single long and one single short chromosome.")
 
+PANELS = 4          # one step of the picture for each step of the mechanism
+
 
 @figure("c1-14-meiosis-overview", size=(w(1), 2.5), alt=ALT)
 def meiosis_overview(c):

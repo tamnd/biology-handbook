@@ -43,7 +43,7 @@ An adult handles any hot water. Cover glasses and slides can break: pick up piec
 
 @fig:c1-10-lab-streaming shows what to expect, and the table holds one simulated result.
 
-::: figure fig:c1-10-lab-streaming {fig=c1-10-lab-streaming width=0.8 alt="A waterweed cell seen from above: a green wall of chloroplasts around the inside, with arrows showing the discs drifting in a loop, up one side and down the other. Beside it, a graph plots the distance one disc has travelled against time as a straight line, so the speed is steady. The slope is marked as about 4 micrometres per second."}
+::: figure fig:c1-10-lab-streaming {fig=c1-10-lab-streaming width=0.85 alt="A waterweed cell seen from above: a green wall of chloroplasts around the inside, with arrows showing the discs drifting in a loop, up one side and down the other. Beside it, a graph plots the distance one disc has travelled against time as a straight line, so the speed is steady. The slope is marked as about 4 micrometres per second."}
 Simulated streaming in a waterweed cell. The discs go round in a loop. The distance one disc covers grows in a straight line with time, so the stream has a steady speed, here about \qty{4}{\micro m/s}. A random walk would not give a straight line.
 :::
 

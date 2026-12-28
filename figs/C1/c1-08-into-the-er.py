@@ -12,6 +12,8 @@ from _c1_08 import CARGO, ER, RIBO, TAG, big_ribosome, flow_arrow, lead
 
 CODE = "C1"
 
+PANELS = 4          # one step of the picture for each step of the mechanism
+
 
 @figure("c1-08-into-the-er", size=(5.3, 2.6), alt="Four panels. One: a ribosome on a messenger with a short lead piece on the new chain. Two: a carrier "
             "holds the lead piece and docks the ribosome on the membrane. Three: the chain feeds through a channel "

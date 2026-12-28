@@ -1,7 +1,7 @@
 ---
 title: Tự mình đo lấy
 source: content/C1-cell-biology/02-why-cells-are-small/07-why-cells-are-small-lab.md
-source_hash: 20068258
+source_hash: a85dd828
 translator: agent:vi-c1-02
 reviewed_by: ""
 ---
@@ -143,7 +143,7 @@ Tập dữ liệu `cell-sizes` chứa 16 tế bào mà chương này đã dùng,
 *Tiếp theo.* Thêm một tế bào của chính bạn: tế bào hành tây và tế bào má mà bạn đã đo.
 :::
 
-::: figure fig:data-lab-plot {fig=c1-02-data-lab-plot width=0.95 alt="Mười sáu tế bào dưới dạng các điểm trên một đường với luỹ thừa của mười, từ 4 micrômét tới 1 mét. Các tế bào hình cầu có một kí hiệu và các tế bào dài có một kí hiệu khác. Phần lớn các điểm đứng giữa 4 và 100 micrômét. Tế bào trứng ếch, hai vi khuẩn khổng lồ, tảo vòng, tế bào thần kinh và rong biển đứng xa về bên phải."}
+::: figure fig:data-lab-plot {fig=c1-02-data-lab-plot width=1 alt="Mười sáu tế bào dưới dạng các điểm trên một đường với luỹ thừa của mười, từ 4 micrômét tới 1 mét. Các tế bào hình cầu có một kí hiệu và các tế bào dài có một kí hiệu khác. Phần lớn các điểm đứng giữa 4 và 100 micrômét. Tế bào trứng ếch, hai vi khuẩn khổng lồ, tảo vòng, tế bào thần kinh và rong biển đứng xa về bên phải."}
 16 tế bào của tập dữ liệu, theo chiều dài dài nhất của chúng. Che các tên và đoán: trong các điểm ở bên phải \qty{1}{mm}, điểm nào là các hình cầu tròn đơn lẻ?
 :::
 

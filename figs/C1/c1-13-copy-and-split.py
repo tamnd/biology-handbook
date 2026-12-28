@@ -4,7 +4,7 @@ four chromosomes are told apart by length and by a shade of the DNA blue, never 
 
 
 from _c1_kit import inches
-from bhb.figlib import figure, tint
+from bhb.figlib import figure
 from _c1_13 import CELL, chromatid, pair
 
 
