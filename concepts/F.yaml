@@ -1739,7 +1739,7 @@
     en: breed
   forms:
     en: [breeds]
-  home: F12/09-the-dog-that-was-a-wolf
+  home: F12/09-the-dog-that-was-a-wolf/01-three-dogs-on-one-street
   prerequisites: []
 - id: soil-seed-bank
   term:
@@ -1754,7 +1754,7 @@
     vi: nhịp tim lúc nghỉ
   forms:
     en: [resting heart rates]
-  home: F12/12-move-breathe-sweat
+  home: F12/12-move-breathe-sweat/05-stairs-days-and-weeks
   prerequisites: []
 - id: fever
   term:
