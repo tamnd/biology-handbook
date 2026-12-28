@@ -8,18 +8,19 @@ from bhb.figlib import figure
 
 
 @figure("g1-10-gene-conversion", size=(w(0.9), 3.2), aspect="equal",
-        alt="Two vertical asci side by side, each holding eight spores grouped as four pairs. The left ascus, labelled"
-            " expected 4:4, has its top four spores dark and its bottom four pale. The right ascus, labelled gene"
-            " conversion 6:2, has six dark spores and only two pale ones: one pale spore where a dark one was"
-            " expected has been copied over to dark. A note reads one allele copied over the other, at a low rate.")
+        alt="Two tall asci side by side, each holding eight spores in a file. The left ascus, labelled"
+            " expected, four to four, reads four dark A spores above four light a spores. The right ascus,"
+            " labelled gene conversion, six to two, reads six dark A spores above two light a spores, as though"
+            " one light pair of spores had been rewritten dark. An arrow between them is labelled one allele"
+            " copied over the other.")
 def gene_conversion(c):
     ascus(c, 2.3, 5.4, "AAAAaaaa", r=0.24, gap=0.56, pair_gap=0.18)
-    c.text((2.3, 0.7), "expected", pos="center", size="footnotesize")
-    c.text((2.3, 0.3), "4 : 4", pos="center", size="footnotesize", color="mutedtext")
+    c.text((2.3, 0.2), "expected", pos="center", size="footnotesize")
+    c.text((2.3, -0.2), "4 : 4", pos="center", size="footnotesize", color="mutedtext")
     ascus(c, 6.0, 5.4, "AAAAAAaa", r=0.24, gap=0.56, pair_gap=0.18)
-    c.text((6.0, 0.7), "gene conversion", pos="center", size="footnotesize")
-    c.text((6.0, 0.3), "6 : 2", pos="center", size="footnotesize", color="mutedtext")
-    c.text((4.15, 3.0), "one allele", pos="center", size="footnotesize", color="mutedtext")
-    c.text((4.15, 2.6), "copied over", pos="center", size="footnotesize", color="mutedtext")
-    c.text((4.15, 2.2), "the other", pos="center", size="footnotesize", color="mutedtext")
-    c.arrow((4.15, 4.0), (5.2, 4.3), color="ink", width=0.9)
+    c.text((6.0, 0.2), "gene conversion", pos="center", size="footnotesize")
+    c.text((6.0, -0.2), "6 : 2", pos="center", size="footnotesize", color="mutedtext")
+    c.text((4.15, 4.4), "one allele", pos="center", size="footnotesize", color="mutedtext")
+    c.text((4.15, 4.0), "copied over", pos="center", size="footnotesize", color="mutedtext")
+    c.text((4.15, 3.6), "the other", pos="center", size="footnotesize", color="mutedtext")
+    c.arrow((3.1, 3.17), (5.2, 3.17), color="ink", width=0.9)

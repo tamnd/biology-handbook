@@ -11,23 +11,23 @@ from bhb.figlib import figure
 
 def two_points(c, x, y):
     c.segment((x - 0.35, y), (x + 0.35, y), color="ink", width=1.6)
-    c.circle((x - 0.2, y), 0.08, color="ink", width=1.0, fill=MUT)
-    c.circle((x + 0.2, y), 0.08, color="ink", width=1.0, fill=MUT)
-    c.text((x, y + 0.28), "?", pos="above", size="footnotesize", color="accent", math=False)
+    c.circle((x - 0.2, y), 0.11, color="ink", width=1.0, fill=MUT)
+    c.circle((x + 0.2, y), 0.11, color="ink", width=1.0, fill=MUT)
+    c.text((x, y + 0.16), "?", pos="above", size="footnotesize", color="accent", math=False)
 
 
 def eight_bars(c, x, y):
     hs = [0.4, 0.38, 0.18, 0.17, 0.1, 0.09, 0.04, 0.04]
     for k, h in enumerate(hs):
         bx = x - 0.5 + 0.14 * k
-        c.polygon([(bx - 0.05, y - 0.2), (bx + 0.05, y - 0.2), (bx + 0.05, y - 0.2 + h),
-                   (bx - 0.05, y - 0.2 + h)], fill="accent", color="ink", width=0.5)
+        c.polygon([(bx - 0.05, y - 0.4), (bx + 0.05, y - 0.4), (bx + 0.05, y - 0.4 + 2 * h),
+                   (bx - 0.05, y - 0.4 + 2 * h)], fill="accent", color="ink", width=0.5)
 
 
 def two_intervals(c, x, y):
     c.segment((x - 0.5, y), (x + 0.5, y), color="ink", width=1.4)
     for dx in (-0.5, 0.0, 0.5):
-        c.circle((x + dx, y), 0.07, color="ink", width=1.0, fill=WILD)
+        c.circle((x + dx, y), 0.11, color="ink", width=1.0, fill=WILD)
 
 
 def ratio_icon(c, x, y):
@@ -35,7 +35,7 @@ def ratio_icon(c, x, y):
 
 
 def curve_icon(c, x, y):
-    pts = [(x - 0.5 + 0.1 * k, y - 0.2 + 0.38 * math.tanh(2.0 * (0.1 * k))) for k in range(11)]
+    pts = [(x - 0.5 + 0.1 * k, y - 0.4 + 0.8 * math.tanh(2.0 * (0.1 * k))) for k in range(11)]
     c.spline(pts, color="accent", width=1.3)
 
 
@@ -48,7 +48,7 @@ STOPS = [
 ]
 
 
-@figure("g1-09-chapter-map", size=(w(0.9), 2.5), aspect="auto",
+@figure("g1-09-chapter-map", size=(w(0.9), 2.5), aspect="equal",
         alt="A path with five stops, left to right, each with a small icon. The trouble with two points: a short"
             " chromosome with two genes and a question mark, for the crossovers a two-point map cannot see. Eight"
             " classes, one order: a small bar chart of eight bars that fall from tall to tiny. The two map distances:"
@@ -58,6 +58,6 @@ def chapter_map(c):
     c.path([(0.4, 0), (11.6, 0)], color="muted", width=1.2, arrow="->")
     for x, icon, title in STOPS:
         c.point((x, 0), color="ink", r=2.2)
-        icon(c, x, 0.95)
+        icon(c, x, 0.75)
         for k, line in enumerate(title):
-            c.text((x, -0.42 - 0.42 * k), line, pos="below", size="footnotesize")
+            c.text((x, -0.18 - 0.42 * k), line, pos="below", size="footnotesize")

@@ -14,12 +14,13 @@ def cell(c, x, y, r, allele=None):
 
 
 @figure("g1-10-four-products", size=(w(1), 3.0), aspect="equal",
-        alt="A branching lineage, left to right, over four columns joined by short lines. The first column has one"
-            " large cell, holding a pair of chromosomes, one with a dark allele and one with a pale allele, labelled"
-            " one diploid cell. The second column has two cells, labelled meiosis I. The third column has four cells,"
-            " two with a dark allele and two with a pale allele, labelled meiosis II, a tetrad of four products. The"
-            " fourth column has eight cells, four dark and four pale, labelled one mitosis, an octad of eight spores."
-            " A brace on the right joins the eight cells under the words all held in one ascus.")
+        alt="A branching lineage in four columns, left to right, joined by short lines. The first column has"
+            " one large cell holding a pair of chromosomes, one with a dark allele and one with a pale allele,"
+            " labelled one diploid cell. The second column has two cells, one with the dark allele and one with"
+            " the pale allele, labelled meiosis I. The third column has four cells, two with a dark allele and"
+            " two with a pale allele, labelled meiosis II, a tetrad of four products. The fourth column has"
+            " eight cells, four dark and four pale, labelled one mitosis, an octad of eight spores. A brace on"
+            " the right joins the eight cells under the words all held in one ascus.")
 def four_products(c):
     x0, x1, x2, x3 = 1.0, 3.3, 5.5, 7.6
     # column 0: the diploid cell with a pair of homologues
@@ -30,9 +31,9 @@ def four_products(c):
     c.circle((x0 + 0.16, 4.18), 0.09, color="ink", width=0.8, fill="white")
     # column 1: two cells
     y1 = [5.0, 3.0]
-    for y in y1:
+    for y, a in zip(y1, ["A", "a"]):
         c.segment((x0 + 0.55, 4.0), (x1 - 0.42, y), color="muted", width=0.8)
-        cell(c, x1, y, 0.42)
+        cell(c, x1, y, 0.42, a)
     # column 2: four cells, the tetrad
     y2 = [5.6, 4.6, 3.4, 2.4]
     al2 = ["A", "A", "a", "a"]
@@ -48,9 +49,9 @@ def four_products(c):
         cell(c, x3, y, 0.3, a)
     c.brace((x3 + 0.5, 6.2), (x3 + 0.5, 1.4), "all held in one ascus", math=False)
     # column labels
-    c.text((x0, 1.0), "one diploid cell", pos="center", size="footnotesize")
-    c.text((x1, 1.0), "meiosis I", pos="center", size="footnotesize")
-    c.text((x2, 0.6), "meiosis II:", pos="center", size="footnotesize")
-    c.text((x2, 0.2), "a tetrad of four", pos="center", size="footnotesize", color="mutedtext")
-    c.text((x3, 0.6), "one mitosis:", pos="center", size="footnotesize")
-    c.text((x3, 0.2), "an octad of eight", pos="center", size="footnotesize", color="mutedtext")
+    c.text((x0, 0.8), "one diploid cell", pos="center", size="footnotesize")
+    c.text((x1, 0.8), "meiosis I", pos="center", size="footnotesize")
+    c.text((x2, 0.8), "meiosis II:", pos="center", size="footnotesize")
+    c.text((x2, 0.42), "a tetrad of four", pos="center", size="footnotesize", color="mutedtext")
+    c.text((x3, 0.8), "one mitosis:", pos="center", size="footnotesize")
+    c.text((x3, 0.42), "an octad of eight", pos="center", size="footnotesize", color="mutedtext")

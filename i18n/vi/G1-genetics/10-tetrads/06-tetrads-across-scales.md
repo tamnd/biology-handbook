@@ -1,14 +1,14 @@
 ---
 title: Xuyên qua các cấp độ
 source: content/G1-genetics/10-tetrads/06-tetrads-across-scales.md
-source_hash: 90f9ac52
+source_hash: efdb33c3
 translator: agent:g1-c1-10
 reviewed_by: ""
 ---
 
 Một ý tưởng chạy xuyên suốt cả chương: hãy giữ cả bốn sản phẩm của một lần giảm phân cùng nhau, và chúng cho bạn biết điều mà một đám đông che giấu. Ý tưởng đó vươn từ một chỗ duy nhất trên một nhiễm sắc thể lên tới toàn bộ dải sinh giới vốn có hoặc không đóng gói các lần giảm phân của nó trong một cái túi. Cái thay đổi từ cấp độ này sang cấp độ khác là điều mà bốn sản phẩm cho bạn đọc. @fig:g1-10-across-scales đặt các cấp độ ra cùng nhau.
 
-::: figure fig:g1-10-across-scales {fig=g1-10-across-scales width=1 alt="Một cái thang bốn cấp, vẽ từ dưới lên trên. Cấp thấp nhất, nhiễm sắc thể, cho thấy một thanh với một chấm tâm động gần một đầu và một gene đánh dấu xa hơn dọc theo thanh, ghi là một gene ở một khoảng cách từ tâm động của nó. Cấp tiếp theo, một lần giảm phân, cho thấy bốn bào tử gom lại trong một cái túi, ghi là bốn sản phẩm giữ cùng nhau. Cấp tiếp theo, phép lai, cho thấy nhiều cái túi phân thành các chồng với một dòng số học ngắn bên cạnh, ghi là đếm thành một khoảng cách. Cấp trên cùng, khắp sinh giới, cho thấy một bên là một cái túi nấm chứa bào tử có trật tự và bên kia là một đám tế bào đơn lẻ nằm rời, ghi là ít dòng dõi giữ bộ bốn. Một ghi chú bên phải nói cùng bốn sản phẩm được đọc ở mọi cấp độ."}
+::: figure fig:g1-10-across-scales {fig=g1-10-across-scales width=1 alt="Một cái thang bốn cấp, vẽ từ dưới lên trên. Cấp thấp nhất, nhiễm sắc thể, cho thấy một thanh với một chấm tâm động gần một đầu và một gene đánh dấu xa hơn dọc theo thanh, ghi là phân tử và tế bào, một gene đo từ tâm động của nó. Cấp tiếp theo, một lần giảm phân, cho thấy bốn bào tử gom lại trong một cái túi, ghi là thu lại cả bốn sản phẩm cùng nhau. Cấp tiếp theo, phép lai, cho thấy ba hàng bào tử cạnh nhau, ghi là khoảng cách bản đồ từ số đếm nang. Cấp trên cùng, khắp sinh giới, cho thấy một bên là một cái túi nấm chứa bào tử có trật tự và bên kia là một đám tế bào đơn lẻ nằm rời, ghi là nấm bộc lộ bộ bốn, đa số giấu nó. Một dấu ngoặc bên phải ghi cùng một lần giảm phân, đọc ở mọi cấp độ."}
 Các cấp độ của phân tích bộ bốn. Một gene nằm ở một khoảng cách từ tâm động của nó; một lần giảm phân cho ra bốn sản phẩm mà một cái túi có thể giữ cùng nhau; đếm nhiều cái túi như thế biến các cách gom nhóm thành một khoảng cách; và khắp sinh giới chỉ vài dòng dõi đóng gói các lần giảm phân của chúng sao cho bốn sản phẩm có thể được đọc. Đối tượng là một tập bốn; cái bạn đọc từ nó thay đổi theo cấp độ.
 :::
 

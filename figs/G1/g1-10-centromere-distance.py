@@ -26,9 +26,9 @@ def centromere_distance(c):
     c.text(((x0 + split) / 2, y + h + 0.15), "4 : 4", pos="center", size="footnotesize", color="mutedtext")
     c.text(((split + x1) / 2, y + h + 0.5), "second-division asci", pos="center", size="footnotesize")
     c.text(((split + x1) / 2, y + h + 0.15), "2 : 2 : 2 : 2", pos="center", size="footnotesize", color="mutedtext")
-    c.text((5.0, y - 0.6), "100 asci scored", pos="center", size="footnotesize", color="mutedtext")
+    c.text((5.0, y - 0.35), "100 asci scored", pos="center", size="footnotesize", color="mutedtext")
     # the arithmetic
-    c.text((5.0, y - 1.5), "distance = (1/2) x (30 / 100) x 100 = 15 map units",
+    c.text((5.0, y - 0.95), "distance = (1/2) $\\times$ (30 / 100) $\\times$ 100 = 15 map units",
            pos="center", size="footnotesize")
-    c.text((5.0, y - 2.0), "worked illustration, invented counts", pos="center",
+    c.text((5.0, y - 1.35), "worked illustration, invented counts", pos="center",
            size="footnotesize", color="mutedtext")

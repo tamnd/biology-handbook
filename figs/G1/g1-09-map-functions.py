@@ -34,7 +34,7 @@ def map_functions(c):
     # axes
     c.segment((px(0), py(0)), (px(DMAX) + 0.3, py(0)), color="ink", width=1.0, arrow="->")
     c.segment((px(0), py(0)), (px(0), py(0.5) + 0.4), color="ink", width=1.0, arrow="->")
-    c.text((px(DMAX) + 0.3, py(0)), "map distance d (Morgans)", pos="below", size="footnotesize", color="mutedtext")
+    c.text((px(0.5), py(0) - 0.45), "map distance d (Morgans)", pos="below", size="footnotesize", color="mutedtext")
     c.text((px(0), py(0.5) + 0.4), "recombination r", pos="above", size="footnotesize", color="mutedtext")
     for d in (0.0, 0.25, 0.5, 0.75, 1.0):
         c.tick((px(d), py(0)), (0, 1))
@@ -48,14 +48,14 @@ def map_functions(c):
 
     # raw line r = d, only up to the ceiling at d = 0.5
     c.segment((px(0), py(0)), (px(0.5), py(0.5)), color="ink", width=1.0, dash="dashed")
-    c.text((px(0.42), py(0.46)), "raw: r = d", pos="above", size="footnotesize", math=False)
+    c.text((px(0.4), py(0.43)), "raw: r = d", pos="left", size="footnotesize", math=False)
 
     # Kosambi
     ks = [(px(d / 100.0), py(kosambi(d / 100.0))) for d in range(0, 101)]
     c.spline(ks, color="accent", width=1.3)
-    c.text((px(0.82), py(kosambi(0.82)) + 0.05), "Kosambi", pos="above", size="footnotesize", color="accent")
+    c.text((px(1.0) + 0.1, py(kosambi(1.0))), "Kosambi", pos="right", size="footnotesize", color="accent")
 
     # Haldane
     hs = [(px(d / 100.0), py(haldane(d / 100.0))) for d in range(0, 101)]
     c.spline(hs, color="ink", width=1.3)
-    c.text((px(0.85), py(haldane(0.85)) - 0.1), "Haldane", pos="below", size="footnotesize")
+    c.text((px(1.0) + 0.1, py(haldane(1.0))), "Haldane", pos="right", size="footnotesize")
