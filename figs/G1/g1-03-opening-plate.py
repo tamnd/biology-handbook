@@ -30,7 +30,7 @@ def opening_plate(c):
     c.text((xr + bw / 2 + 0.35, yr), "5,493", pos="right", size="footnotesize", color="mutedtext")
     c.text((xw + bw / 2 + 0.35, yw), "1,831", pos="right", size="footnotesize", color="mutedtext")
     # counts on top of each bar
-    c.text((xr, 5474 * SCALE), "5,474", pos="above", size="footnotesize")
+    c.text((xr, 5474 * SCALE + 0.06), "5,474", pos="above", size="footnotesize")
     c.text((xw, 1850 * SCALE), "1,850", pos="above", size="footnotesize")
     # baseline and labels
     c.segment((1.0, BASE), (6.4, BASE), color="ink", width=1.0)
@@ -42,5 +42,5 @@ def opening_plate(c):
     c.text((7.0, 2.5), "a ratio of 2.96 to 1", pos="right", size="footnotesize", color="mutedtext")
     c.text((7.0, 1.6), "dashed line:", pos="right", size="footnotesize")
     c.text((7.0, 1.2), "an exact 3 to 1 split", pos="right", size="footnotesize", color="mutedtext")
-    c.text((3.7, BASE - 0.55), "near three to one, but not on it", pos="center", size="footnotesize",
+    c.text((3.7, BASE - 0.85), "near three to one, but not on it", pos="center", size="footnotesize",
            color="mutedtext")

@@ -1,12 +1,12 @@
 ---
 title: Tóm tắt
 source: content/G1-genetics/02-mendels-factors/summary.md
-source_hash: f881bc71
+source_hash: fca56573
 translator: agent:g1-c1-02
 reviewed_by: ""
 ---
 
-::: figure fig:g1-02-summary {fig=g1-02-summary width=0.95 alt="Hai bảng. Bảng bên trái, tiêu đề phân li, cho thấy một cây R r phía trên hai loại tế bào sinh dục của nó, R và r thành hai nửa bằng nhau, đổ vào một ô Punnett hai nhân hai cho ba trơn trên một nhăn, với các kiểu gene một R R, hai R r, một r r ghi bên dưới. Bảng bên phải, tiêu đề phân li độc lập, cho thấy một cây R r Y y tạo bốn loại tế bào sinh dục thành bốn phần tư bằng nhau, đổ vào một ô bốn nhân bốn nhóm thành chín trên ba trên ba trên một. Một dòng chữ bên dưới ghi: mỗi cây mang hai allele cho mỗi tính trạng, truyền một allele ngẫu nhiên, và chia các tính trạng khác nhau một cách độc lập."}
+::: figure fig:g1-02-summary {fig=g1-02-summary width=0.95 alt="Hai bảng. Bảng bên trái, tiêu đề một tính trạng, phân li, cho thấy một ô Punnett hai nhân hai với R và r ở cả hai cạnh: ba ô trơn R R, R r và R r được tô màu, còn một ô nhăn r r để trắng, ba trơn trên một nhăn. Bảng bên phải, tiêu đề hai tính trạng, phân li độc lập, cho thấy một ô bốn nhân bốn với các tế bào sinh dục R Y, R y, r Y và r y ở cả hai cạnh, các ô được tô thành bốn nhóm, chín trên ba trên ba trên một. Một dòng chữ bên dưới ghi: một nhân tố hay hai, tỉ lệ của Mendel đến từ các allele phân li và tổ hợp riêng."}
 :::
 
 Mendel lai các dòng thuần chủng đậu, mỗi lần một tính trạng, và đếm đời con hàng nghìn. Ở mỗi tính trạng trong bảy tính trạng, hai dạng trở lại ở thế hệ thứ hai theo một tỉ lệ gần ba trên một (@sec:mendels-peas, @ev:g1-02-three-to-one).

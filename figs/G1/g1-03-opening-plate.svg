@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.59pt" height="200.65pt" viewBox="0 0 362.59 200.65">
 <!-- figure g1-03-opening-plate from figs/G1/g1-03-opening-plate.py, function opening_plate; fig:g1-03-opening-plate -->
-<metadata id="m3-figure">{"name": "g1-03-opening-plate", "source": "figs/G1/g1-03-opening-plate.py", "function": "opening_plate", "labels": ["fig:g1-03-opening-plate"], "sha256": "d6d4b438580b681b313aba5cc722f2e1477cb8fd27655a017dac269b18342312", "alt": "Two tall bars for Mendel's count of 7,324 pea seeds. The left bar, round seeds, reaches 5,474; the right bar, wrinkled seeds, reaches 1,850. A faint dashed line is drawn across each bar at the height a clean three to one split would give: 5,493 for round and 1,831 for wrinkled. The observed bars sit a little below and a little above the dashed lines, close but not exact. A label on the right reads observed 5,474 to 1,850, a ratio of 2.96 to 1. Below, a short note: the count is near three to one, but not on it."}</metadata>
+<metadata id="m3-figure">{"name": "g1-03-opening-plate", "source": "figs/G1/g1-03-opening-plate.py", "function": "opening_plate", "labels": ["fig:g1-03-opening-plate"], "sha256": "91468ef4bf9a0e89dc760559378b5e57a0f89cc65396952f8c10705a7706c085", "alt": "Two tall bars for Mendel's count of 7,324 pea seeds. The left bar, round seeds, reaches 5,474; the right bar, wrinkled seeds, reaches 1,850. A faint dashed line is drawn across each bar at the height a clean three to one split would give: 5,493 for round and 1,831 for wrinkled. The observed bars sit a little below and a little above the dashed lines, close but not exact. A label on the right reads observed 5,474 to 1,850, a ratio of 2.96 to 1. Below, a short note: the count is near three to one, but not on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -105,24 +105,24 @@
 </g>
 </g>
 </defs>
-<path fill="#d09c8d" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 25.45 -174.02 L 95.95 -174.02 L 95.95 -14.6 L 25.45 -14.6 Z M 25.45 -174.02 " transform="matrix(0.998, 0, 0, -0.998, -1.704, -0.508)"/>
-<path fill="#d09c8d" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 166.45 -174.02 L 236.95 -174.02 L 236.95 -120.14 L 166.45 -120.14 Z M 166.45 -174.02 " transform="matrix(0.998, 0, 0, -0.998, -1.704, -0.508)"/>
-<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 11.37 -14.03 L 110.07 -14.03 " transform="matrix(0.998, 0, 0, -0.998, -1.704, -0.508)"/>
-<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 152.36 -120.7 L 251.04 -120.7 " transform="matrix(0.998, 0, 0, -0.998, -1.704, -0.508)"/>
-<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 4.31 -174.02 L 258.1 -174.02 " transform="matrix(0.998, 0, 0, -0.998, -1.704, -0.508)"/>
+<path fill="#d09c8d" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 25.45 -165.23 L 95.95 -165.23 L 95.95 -16.61 L 25.45 -16.61 Z M 25.45 -165.23 " transform="matrix(0.998, 0, 0, -0.998, -1.704, -0.508)"/>
+<path fill="#d09c8d" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 166.45 -165.23 L 236.95 -165.23 L 236.95 -115 L 166.45 -115 Z M 166.45 -165.23 " transform="matrix(0.998, 0, 0, -0.998, -1.704, -0.508)"/>
+<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 11.37 -16.1 L 110.07 -16.1 " transform="matrix(0.998, 0, 0, -0.998, -1.704, -0.508)"/>
+<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 152.36 -115.54 L 251.04 -115.54 " transform="matrix(0.998, 0, 0, -0.998, -1.704, -0.508)"/>
+<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 4.31 -165.23 L 258.1 -165.23 " transform="matrix(0.998, 0, 0, -0.998, -1.704, -0.508)"/>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-0" x="114.394" y="15.639"/>
-<use xlink:href="#glyph-0-1" x="118.556" y="15.639"/>
-<use xlink:href="#glyph-0-2" x="120.525" y="15.639"/>
-<use xlink:href="#glyph-0-3" x="124.687" y="15.639"/>
-<use xlink:href="#glyph-0-4" x="128.849" y="15.639"/>
+<use xlink:href="#glyph-0-0" x="114.394" y="17.704"/>
+<use xlink:href="#glyph-0-1" x="118.556" y="17.704"/>
+<use xlink:href="#glyph-0-2" x="120.525" y="17.704"/>
+<use xlink:href="#glyph-0-3" x="124.687" y="17.704"/>
+<use xlink:href="#glyph-0-4" x="128.849" y="17.704"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-5" x="255.117" y="122.117"/>
-<use xlink:href="#glyph-0-1" x="259.279" y="122.117"/>
-<use xlink:href="#glyph-0-6" x="261.248" y="122.117"/>
-<use xlink:href="#glyph-0-4" x="265.41" y="122.117"/>
-<use xlink:href="#glyph-0-5" x="269.573" y="122.117"/>
+<use xlink:href="#glyph-0-5" x="255.117" y="116.967"/>
+<use xlink:href="#glyph-0-1" x="259.279" y="116.967"/>
+<use xlink:href="#glyph-0-6" x="261.248" y="116.967"/>
+<use xlink:href="#glyph-0-4" x="265.41" y="116.967"/>
+<use xlink:href="#glyph-0-5" x="269.573" y="116.967"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="49.601" y="8.977"/>
@@ -132,142 +132,142 @@
 <use xlink:href="#glyph-0-2" x="64.056" y="8.977"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="190.324" y="114.357"/>
-<use xlink:href="#glyph-0-1" x="194.486" y="114.357"/>
-<use xlink:href="#glyph-0-6" x="196.455" y="114.357"/>
-<use xlink:href="#glyph-0-0" x="200.617" y="114.357"/>
-<use xlink:href="#glyph-0-8" x="204.779" y="114.357"/>
+<use xlink:href="#glyph-0-5" x="190.324" y="109.235"/>
+<use xlink:href="#glyph-0-1" x="194.486" y="109.235"/>
+<use xlink:href="#glyph-0-6" x="196.455" y="109.235"/>
+<use xlink:href="#glyph-0-0" x="200.617" y="109.235"/>
+<use xlink:href="#glyph-0-8" x="204.779" y="109.235"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="47.958" y="186.949"/>
+<use xlink:href="#glyph-0-9" x="47.958" y="177.951"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="51.225" y="186.949"/>
+<use xlink:href="#glyph-0-10" x="51.225" y="177.951"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-11" x="55.727" y="186.949"/>
-<use xlink:href="#glyph-0-12" x="60.48" y="186.949"/>
-<use xlink:href="#glyph-0-13" x="65.332" y="186.949"/>
+<use xlink:href="#glyph-0-11" x="55.727" y="177.951"/>
+<use xlink:href="#glyph-0-12" x="60.48" y="177.951"/>
+<use xlink:href="#glyph-0-13" x="65.332" y="177.951"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-14" x="183.217" y="186.949"/>
-<use xlink:href="#glyph-0-9" x="189.903" y="186.949"/>
-<use xlink:href="#glyph-0-15" x="193.233" y="186.949"/>
-<use xlink:href="#glyph-0-12" x="195.659" y="186.949"/>
-<use xlink:href="#glyph-0-16" x="200.51" y="186.949"/>
-<use xlink:href="#glyph-0-17" x="205.093" y="186.949"/>
-<use xlink:href="#glyph-0-18" x="207.456" y="186.949"/>
+<use xlink:href="#glyph-0-14" x="183.217" y="177.951"/>
+<use xlink:href="#glyph-0-9" x="189.903" y="177.951"/>
+<use xlink:href="#glyph-0-15" x="193.233" y="177.951"/>
+<use xlink:href="#glyph-0-12" x="195.659" y="177.951"/>
+<use xlink:href="#glyph-0-16" x="200.51" y="177.951"/>
+<use xlink:href="#glyph-0-17" x="205.093" y="177.951"/>
+<use xlink:href="#glyph-0-18" x="207.456" y="177.951"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-13" x="211.519" y="186.949"/>
+<use xlink:href="#glyph-0-13" x="211.519" y="177.951"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="287.97" y="56.917"/>
-<use xlink:href="#glyph-0-19" x="292.481" y="56.917"/>
-<use xlink:href="#glyph-0-20" x="296.894" y="56.917"/>
-<use xlink:href="#glyph-0-18" x="300.385" y="56.917"/>
-<use xlink:href="#glyph-0-9" x="304.386" y="56.917"/>
+<use xlink:href="#glyph-0-10" x="287.97" y="56.238"/>
+<use xlink:href="#glyph-0-19" x="292.481" y="56.238"/>
+<use xlink:href="#glyph-0-20" x="296.894" y="56.238"/>
+<use xlink:href="#glyph-0-18" x="300.385" y="56.238"/>
+<use xlink:href="#glyph-0-9" x="304.386" y="56.238"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-21" x="307.85" y="56.917"/>
+<use xlink:href="#glyph-0-21" x="307.85" y="56.238"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-18" x="312.236" y="56.917"/>
+<use xlink:href="#glyph-0-18" x="312.236" y="56.238"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-13" x="316.291" y="56.917"/>
+<use xlink:href="#glyph-0-13" x="316.291" y="56.238"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-0" x="287.97" y="70.464"/>
-<use xlink:href="#glyph-0-1" x="292.132" y="70.464"/>
-<use xlink:href="#glyph-0-2" x="294.102" y="70.464"/>
-<use xlink:href="#glyph-0-7" x="298.264" y="70.464"/>
-<use xlink:href="#glyph-0-2" x="302.426" y="70.464"/>
+<use xlink:href="#glyph-0-0" x="287.97" y="68.823"/>
+<use xlink:href="#glyph-0-1" x="292.132" y="68.823"/>
+<use xlink:href="#glyph-0-2" x="294.102" y="68.823"/>
+<use xlink:href="#glyph-0-7" x="298.264" y="68.823"/>
+<use xlink:href="#glyph-0-2" x="302.426" y="68.823"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-22" x="308.826" y="70.464"/>
-<use xlink:href="#glyph-0-10" x="311.654" y="70.464"/>
+<use xlink:href="#glyph-0-22" x="308.826" y="68.823"/>
+<use xlink:href="#glyph-0-10" x="311.654" y="68.823"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-5" x="318.403" y="70.464"/>
-<use xlink:href="#glyph-0-1" x="322.565" y="70.464"/>
-<use xlink:href="#glyph-0-6" x="324.534" y="70.464"/>
-<use xlink:href="#glyph-0-0" x="328.696" y="70.464"/>
-<use xlink:href="#glyph-0-8" x="332.858" y="70.464"/>
+<use xlink:href="#glyph-0-5" x="318.403" y="68.823"/>
+<use xlink:href="#glyph-0-1" x="322.565" y="68.823"/>
+<use xlink:href="#glyph-0-6" x="324.534" y="68.823"/>
+<use xlink:href="#glyph-0-0" x="328.696" y="68.823"/>
+<use xlink:href="#glyph-0-8" x="332.858" y="68.823"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-23" x="287.97" y="85.842"/>
+<use xlink:href="#glyph-0-23" x="287.97" y="83.21"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-9" x="294.299" y="85.842"/>
-<use xlink:href="#glyph-0-23" x="297.628" y="85.842"/>
-<use xlink:href="#glyph-0-22" x="301.719" y="85.842"/>
-<use xlink:href="#glyph-0-15" x="304.547" y="85.842"/>
-<use xlink:href="#glyph-0-10" x="306.973" y="85.842"/>
+<use xlink:href="#glyph-0-9" x="294.299" y="83.21"/>
+<use xlink:href="#glyph-0-23" x="297.628" y="83.21"/>
+<use xlink:href="#glyph-0-22" x="301.719" y="83.21"/>
+<use xlink:href="#glyph-0-15" x="304.547" y="83.21"/>
+<use xlink:href="#glyph-0-10" x="306.973" y="83.21"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-10" x="313.722" y="85.842"/>
-<use xlink:href="#glyph-0-24" x="318.233" y="85.842"/>
+<use xlink:href="#glyph-0-10" x="313.722" y="83.21"/>
+<use xlink:href="#glyph-0-24" x="318.233" y="83.21"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-25" x="323.245" y="85.842"/>
-<use xlink:href="#glyph-0-26" x="327.407" y="85.842"/>
-<use xlink:href="#glyph-0-3" x="329.377" y="85.842"/>
-<use xlink:href="#glyph-0-27" x="333.539" y="85.842"/>
+<use xlink:href="#glyph-0-25" x="323.245" y="83.21"/>
+<use xlink:href="#glyph-0-26" x="327.407" y="83.21"/>
+<use xlink:href="#glyph-0-3" x="329.377" y="83.21"/>
+<use xlink:href="#glyph-0-27" x="333.539" y="83.21"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-22" x="339.938" y="85.842"/>
-<use xlink:href="#glyph-0-10" x="342.767" y="85.842"/>
+<use xlink:href="#glyph-0-22" x="339.938" y="83.21"/>
+<use xlink:href="#glyph-0-10" x="342.767" y="83.21"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-5" x="349.516" y="85.842"/>
+<use xlink:href="#glyph-0-5" x="349.516" y="83.21"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-13" x="287.97" y="118.407"/>
-<use xlink:href="#glyph-0-23" x="292.499" y="118.407"/>
-<use xlink:href="#glyph-0-20" x="296.59" y="118.407"/>
-<use xlink:href="#glyph-0-28" x="300.081" y="118.407"/>
-<use xlink:href="#glyph-0-18" x="304.896" y="118.407"/>
+<use xlink:href="#glyph-0-13" x="287.97" y="113.568"/>
+<use xlink:href="#glyph-0-23" x="292.499" y="113.568"/>
+<use xlink:href="#glyph-0-20" x="296.59" y="113.568"/>
+<use xlink:href="#glyph-0-28" x="300.081" y="113.568"/>
+<use xlink:href="#glyph-0-18" x="304.896" y="113.568"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-13" x="308.96" y="118.407"/>
+<use xlink:href="#glyph-0-13" x="308.96" y="113.568"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-17" x="315.727" y="118.407"/>
-<use xlink:href="#glyph-0-15" x="318.09" y="118.407"/>
-<use xlink:href="#glyph-0-12" x="320.515" y="118.407"/>
-<use xlink:href="#glyph-0-18" x="325.367" y="118.407"/>
-<use xlink:href="#glyph-0-29" x="329.368" y="118.407"/>
+<use xlink:href="#glyph-0-17" x="315.727" y="113.568"/>
+<use xlink:href="#glyph-0-15" x="318.09" y="113.568"/>
+<use xlink:href="#glyph-0-12" x="320.515" y="113.568"/>
+<use xlink:href="#glyph-0-18" x="325.367" y="113.568"/>
+<use xlink:href="#glyph-0-29" x="329.368" y="113.568"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-23" x="287.97" y="131.878"/>
-<use xlink:href="#glyph-0-12" x="292.061" y="131.878"/>
+<use xlink:href="#glyph-0-23" x="287.97" y="126.049"/>
+<use xlink:href="#glyph-0-12" x="292.061" y="126.049"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-18" x="299.15" y="131.878"/>
+<use xlink:href="#glyph-0-18" x="299.15" y="126.049"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-30" x="303.097" y="131.878"/>
-<use xlink:href="#glyph-0-23" x="307.483" y="131.878"/>
-<use xlink:href="#glyph-0-31" x="311.573" y="131.878"/>
-<use xlink:href="#glyph-0-22" x="315.404" y="131.878"/>
+<use xlink:href="#glyph-0-30" x="303.097" y="126.049"/>
+<use xlink:href="#glyph-0-23" x="307.483" y="126.049"/>
+<use xlink:href="#glyph-0-31" x="311.573" y="126.049"/>
+<use xlink:href="#glyph-0-22" x="315.404" y="126.049"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-4" x="320.462" y="131.878"/>
+<use xlink:href="#glyph-0-4" x="320.462" y="126.049"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-22" x="326.861" y="131.878"/>
-<use xlink:href="#glyph-0-10" x="329.69" y="131.878"/>
+<use xlink:href="#glyph-0-22" x="326.861" y="126.049"/>
+<use xlink:href="#glyph-0-10" x="329.69" y="126.049"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-5" x="336.439" y="131.878"/>
+<use xlink:href="#glyph-0-5" x="336.439" y="126.049"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-20" x="342.838" y="131.878"/>
-<use xlink:href="#glyph-0-32" x="346.329" y="131.878"/>
-<use xlink:href="#glyph-0-17" x="350.975" y="131.878"/>
-<use xlink:href="#glyph-0-15" x="353.338" y="131.878"/>
-<use xlink:href="#glyph-0-22" x="355.763" y="131.878"/>
+<use xlink:href="#glyph-0-20" x="342.838" y="126.049"/>
+<use xlink:href="#glyph-0-32" x="346.329" y="126.049"/>
+<use xlink:href="#glyph-0-17" x="350.975" y="126.049"/>
+<use xlink:href="#glyph-0-15" x="353.338" y="126.049"/>
+<use xlink:href="#glyph-0-22" x="355.763" y="126.049"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-12" x="73.141" y="195.632"/>

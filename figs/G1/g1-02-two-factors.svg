@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.4pt" height="184.69pt" viewBox="0 0 345.4 184.69">
 <!-- figure g1-02-two-factors from figs/G1/g1-02-two-factors.py, function two_factors; fig:g1-02-two-factors -->
-<metadata id="m3-figure">{"name": "g1-02-two-factors", "source": "figs/G1/g1-02-two-factors.py", "function": "two_factors", "labels": ["fig:g1-02-two-factors"], "sha256": "959d38f4206414f7405e1842c57a36128a01b20fe3044d0b555e6a26a39dd1e9", "alt": "Three pea plants in a row, each carrying a pair of allele tags above it. The left plant carries R and R and bears round seeds, labelled homozygous. The middle plant carries R and r and bears round seeds, labelled heterozygous. The right plant carries r and r and bears wrinkled seeds, labelled homozygous. A note says R R and r r carry two of the same allele while R r carries one of each, and that R r looks round because R is dominant."}</metadata>
+<metadata id="m3-figure">{"name": "g1-02-two-factors", "source": "figs/G1/g1-02-two-factors.py", "function": "two_factors", "labels": ["fig:g1-02-two-factors"], "sha256": "51aa6cd1e959b00fbd66d504e0ce72a7a73b3fb8a4b16c24c4eabfb220b1690b", "alt": "Three pea plants in a row, each with a pair of allele tags above it. The left plant has the tags R R and bears round seeds; it is marked homozygous. The middle plant has the tags R r and also bears round seeds; it is marked heterozygous. The right plant has the tags r r and bears wrinkled seeds; it is marked homozygous. A line at the top reads: one allele from each parent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

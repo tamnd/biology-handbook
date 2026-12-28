@@ -16,11 +16,10 @@ PLANTS = [
 
 
 @figure("g1-02-two-factors", size=(w(0.92), 3.0), aspect="equal",
-        alt="Three pea plants in a row, each carrying a pair of allele tags above it. The left plant carries R and R"
-            " and bears round seeds, labelled homozygous. The middle plant carries R and r and bears round seeds,"
-            " labelled heterozygous. The right plant carries r and r and bears wrinkled seeds, labelled homozygous. A"
-            " note says R R and r r carry two of the same allele while R r carries one of each, and that R r looks"
-            " round because R is dominant.")
+        alt="Three pea plants in a row, each with a pair of allele tags above it. The left plant has the tags R"
+            " R and bears round seeds; it is marked homozygous. The middle plant has the tags R r and also bears"
+            " round seeds; it is marked heterozygous. The right plant has the tags r r and bears wrinkled seeds;"
+            " it is marked homozygous. A line at the top reads: one allele from each parent.")
 def two_factors(c):
     for x, left, right, kind, geno, zyg, fill in PLANTS:
         allele_pair(c, x, 3.9, left, right, s=0.24)

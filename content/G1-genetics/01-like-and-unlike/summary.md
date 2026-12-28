@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-::: figure fig:g1-01-summary {fig=g1-01-summary width=0.95 alt="Two panels contrasting the two accounts of heredity. The left panel, headed blending and marked with a cross, shows two paint pots, one dark and one white, mixing to a single grey; a small flower below it fades from white to grey across the arrow and does not come back. The right panel, headed units and marked with a tick, shows a parent passing a small tag to a child whose tag is hidden, then on to a grandchild where the tag shows again as a star-shaped flower in the accent colour. A line of text below reads: heredity is carried by discrete units, not by a blend."}
+::: figure fig:g1-01-summary {fig=g1-01-summary width=0.95 alt="Two panels contrasting the two accounts of heredity. The left panel, headed blending and marked with a cross, shows two paint pots, one dark and one white, mixing to a single grey; a small flower below it fades from white to grey across the arrow and does not come back. The right panel, headed units and marked with a tick, shows a star-shaped parent passing a small tag to a child whose tag is hidden, then on to a grandchild where the tag shows again as a star-shaped flower in the accent colour. A line of text below reads: heredity is carried by discrete units, not by a blend."}
 :::
 
 Offspring take after their parents, yet no two are the same. These two facts, [heredity]{.idx} and variation, are what any account of inheritance must give at once (@def:heredity, @def:variation).

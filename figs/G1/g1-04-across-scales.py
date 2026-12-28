@@ -16,21 +16,22 @@ from bhb.figlib import figure
             " top level, the population, shows a row of female and male glyphs in roughly equal numbers, labelled the"
             " sex ratio near one to one. A note on the right says the same idea is read at every level.")
 def across_scales(c):
-    def label(x, y, title, detail):
-        c.text((x, y + 0.2), title, pos="right", size="footnotesize")
-        c.text((x, y - 0.2), detail, pos="right", size="footnotesize", color="mutedtext")
+    def label(y, title, *details):
+        c.text((4.9, y + 0.2), title, pos="right", size="footnotesize")
+        for k, line in enumerate(details):
+            c.text((4.9, y - 0.2 - 0.36 * k), line, pos="right", size="footnotesize", color="mutedtext")
 
     # level 1: the gene on the chromosome
-    chromo(c, 2.0, 0.9, length=0.7, half_width=0.09, colour="ink")
-    allele_dot(c, 2.0, 1.0, colour="accent", filled=True)
-    label(2.6, 0.9, "the molecule and cell", "a gene sits at a place on a chromosome")
+    chromo(c, 2.95, 0.9, length=0.7, half_width=0.09, colour="ink")
+    allele_dot(c, 2.95, 1.0, colour="accent", filled=True)
+    label(0.9, "the molecule and cell", "a gene sits at a place", "on a chromosome")
 
     # level 2: the organism, the set with its odd pair
-    chromo(c, 1.7, 2.6, length=0.6, half_width=0.07, colour="ink")
-    chromo(c, 1.95, 2.6, length=0.6, half_width=0.07, colour="ink")
-    chromo(c, 2.35, 2.6, length=0.6, half_width=0.07, colour="ink")
-    chromo(c, 2.6, 2.5, length=0.34, half_width=0.07, colour="ink")
-    label(3.1, 2.6, "the organism", "the sex chromosomes among the set")
+    chromo(c, 2.4, 2.6, length=0.6, half_width=0.07, colour="ink")
+    chromo(c, 2.65, 2.6, length=0.6, half_width=0.07, colour="ink")
+    chromo(c, 3.2, 2.6, length=0.6, half_width=0.07, colour="ink")
+    chromo(c, 3.45, 2.47, length=0.34, half_width=0.07, colour="ink")
+    label(2.6, "the organism", "the sex chromosomes among the set")
 
     # level 3: the cross
     fly(c, 1.6, 4.4, eye="red", s=0.5)
@@ -40,13 +41,15 @@ def across_scales(c):
     male(c, 2.6, 3.95, s=0.5)
     c.arrow((3.1, 4.3), (3.8, 4.3), color="muted", width=0.9)
     fly(c, 4.3, 4.4, eye="red", s=0.42)
-    label(4.9, 4.3, "the cross", "read by counting a cross")
+    label(4.3, "the cross", "read by counting a cross")
 
     # level 4: the population, sex ratio near one to one
     glyphs = [female, male, female, male, male, female]
     for i, g in enumerate(glyphs):
-        g(c, 1.3 + 0.55 * i, 6.3, s=0.55)
-    label(4.9, 6.3, "the population", "the sex ratio near one to one")
+        g(c, 1.55 + 0.55 * i, 5.9, s=0.55)
+    label(5.9, "the population", "the sex ratio near one to one")
 
     # the unity of the four scales
-    c.brace((8.0, 0.5), (8.0, 6.8), "the same idea is read at every level", math=False)
+    c.brace((9.5, 6.3), (9.5, 0.4), "", math=False)
+    for k, line in enumerate(["the same idea", "is read at", "every level"]):
+        c.text((9.8, 3.71 - 0.36 * k), line, pos="right", size="footnotesize")

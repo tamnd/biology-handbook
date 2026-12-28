@@ -20,27 +20,27 @@ def paint_pots(c, x, y):
 
 
 def flower_return(c, x, y):
-    peloric_flower(c, x - 0.22, y, s=0.12)
+    peloric_flower(c, x - 0.48, y, s=0.17)
     c.text((x, y), "...", pos="center", size="footnotesize", color="muted")
-    peloric_flower(c, x + 0.24, y, s=0.12)
+    peloric_flower(c, x + 0.48, y, s=0.17)
 
 
 def beans_row(c, x, y):
-    bean(c, x - 0.28, y, length=0.26, height=0.14, fill=tint("ink", 0.3))
-    bean(c, x, y, length=0.4, height=0.2, fill=tint("ink", 0.3))
-    bean(c, x + 0.34, y, length=0.32, height=0.16, fill=tint("ink", 0.3))
+    bean(c, x - 0.52, y, length=0.32, height=0.17, fill=tint("ink", 0.3))
+    bean(c, x, y, length=0.54, height=0.28, fill=tint("ink", 0.3))
+    bean(c, x + 0.56, y, length=0.42, height=0.22, fill=tint("ink", 0.3))
 
 
 def tag_and_flower(c, x, y):
-    tag(c, x - 0.24, y, s=0.14)
-    common_flower(c, x + 0.24, y, s=0.16)
+    tag(c, x - 0.34, y, s=0.22)
+    common_flower(c, x + 0.34, y, s=0.24)
 
 
 def ruler_bean(c, x, y):
-    c.segment((x - 0.35, y - 0.18), (x + 0.35, y - 0.18), color="ink", width=1.0)
-    for t in (-0.25, -0.05, 0.15, 0.35):
-        c.tick((x + t, y - 0.18), (0, 1), length=2.0)
-    bean(c, x, y + 0.02, length=0.46, height=0.2, fill=tint("ink", 0.3))
+    c.segment((x - 0.5, y - 0.22), (x + 0.5, y - 0.22), color="ink", width=1.0)
+    for t in (-0.5, -0.25, 0.0, 0.25, 0.5):
+        c.tick((x + t, y - 0.22), (0, 1), length=3.0)
+    bean(c, x, y + 0.05, length=0.6, height=0.3, fill=tint("ink", 0.3))
 
 
 STOPS = [
@@ -53,7 +53,7 @@ STOPS = [
 ]
 
 
-@figure("g1-01-chapter-map", size=(w(0.9), 2.5), aspect="auto",
+@figure("g1-01-chapter-map", size=(w(0.9), 2.5), aspect="equal",
         alt="A path with six stops, left to right, each with a small icon. The puzzle of resemblance: a parent and a"
             " child. Why blending fails: two paint pots mixing to one grey. A trait that returns: a flower, gone, then"
             " back. Johannsen's beans: a row of beans of different sizes. Genotype and phenotype: a hidden tag beside"
@@ -64,5 +64,5 @@ def chapter_map(c):
         c.point((x, 0), color="ink", r=2.2)
         icon(c, x, 0.95)
         for k, line in enumerate(title):
-            c.text((x, -0.42 - 0.42 * k), line, pos="below", size="footnotesize")
-    c.brace((11.9, -1.75), (8.1, -1.75), "your own work", math=False)
+            c.text((x, -0.2 - 0.42 * k), line, pos="below", size="footnotesize")
+    c.brace((11.9, -1.45), (8.1, -1.45), "your own work", math=False)

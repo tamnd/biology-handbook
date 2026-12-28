@@ -1,7 +1,7 @@
 ---
 title: Hai nhân tố trong mỗi cây
 source: content/G1-genetics/02-mendels-factors/03-two-factors.md
-source_hash: b615585b
+source_hash: a1a33e88
 translator: agent:g1-c1-02
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một **allele** là một trong các dạng thay thế của một gene, một 
 
 Hãy viết các allele thành chữ cái. Với hình dạng hạt, cho $R$ đại diện cho allele của dạng trơn và $r$ cho allele của dạng nhăn. Chữ in hoa đánh dấu allele trội và chữ in thường allele lặn, một quy ước có từ chính cách kí hiệu của Mendel. Khi đó mỗi cây mang một trong ba cặp: $RR$, $Rr$ hoặc $rr$. @fig:g1-02-two-factors vẽ các cặp và cách chúng truyền qua phép lai.
 
-::: figure fig:g1-02-two-factors {fig=g1-02-two-factors width=0.92 alt="Ba cây đậu Hà Lan xếp thành hàng, mỗi cây mang một cặp thẻ allele vẽ bên trong. Cây bên trái gắn nhãn R R và mang hạt trơn; nó được đánh dấu là một dòng trơn thuần chủng. Cây ở giữa gắn nhãn R r và mang hạt trơn; nó được đánh dấu là F1. Cây bên phải gắn nhãn r r và mang hạt nhăn; nó được đánh dấu là một dòng nhăn thuần chủng. Bên dưới, một dải cho thấy R R và r r được gọi là đồng hợp, mang hai allele giống nhau, còn R r là dị hợp, mang một allele mỗi loại. Một ghi chú nói R r trông trơn vì R là trội."}
+::: figure fig:g1-02-two-factors {fig=g1-02-two-factors width=0.92 alt="Ba cây đậu Hà Lan xếp thành hàng, phía trên mỗi cây là một cặp thẻ allele. Cây bên trái có thẻ R R và mang hạt trơn; nó được ghi là đồng hợp. Cây ở giữa có thẻ R r và cũng mang hạt trơn; nó được ghi là dị hợp. Cây bên phải có thẻ r r và mang hạt nhăn; nó được ghi là đồng hợp. Một dòng ở trên cùng ghi: một allele từ mỗi bố mẹ."}
 Ba kiểu gene cho hình dạng hạt. Một cây có hai allele giống nhau, $RR$ hoặc $rr$, là đồng hợp; một cây có một allele mỗi loại, $Rr$, là dị hợp. Vì $R$ là trội, cả $RR$ và $Rr$ đều mang hạt trơn, và chỉ $rr$ mang hạt nhăn.
 :::
 

@@ -74,17 +74,18 @@ def allele_pair(c, x, y, left, right, s=0.2, colour="ink"):
     tag(c, x + 1.15 * s, y, right, s=s, colour=colour)
 
 
-def punnett(c, x0, ytop, cell, top, side, contents, shaded=(), colour="ink"):
+def punnett(c, x0, ytop, cell, top, side, contents, shaded=(), colour="ink", tones=None):
     """A Punnett square with its top-left corner at (x0, ytop). `top` are the column labels (left to right), `side`
     the row labels (top to bottom), `contents` a list of rows of cell texts, and `shaded` the set of (row, col)
-    cells to fill in the accent tint. Rows grow downward, columns rightward."""
+    cells to fill in the accent tint; `tones` gives a fill of its own to (row, col) cells instead. Rows grow downward, columns rightward."""
     ncol, nrow = len(top), len(side)
     for i in range(nrow):
         for j in range(ncol):
             cx0, cy1 = x0 + j * cell, ytop - i * cell
-            if (i, j) in shaded:
+            fill = tones.get((i, j)) if tones else tint("accent", 0.4) if (i, j) in shaded else None
+            if fill:
                 c.polygon([(cx0, cy1), (cx0 + cell, cy1), (cx0 + cell, cy1 - cell), (cx0, cy1 - cell)],
-                          fill=tint("accent", 0.4), color="light", width=0.6)
+                          fill=fill, color="light", width=0.6)
     # grid lines
     for j in range(ncol + 1):
         c.segment((x0 + j * cell, ytop), (x0 + j * cell, ytop - nrow * cell), color=colour, width=0.9)
@@ -102,3 +103,13 @@ def punnett(c, x0, ytop, cell, top, side, contents, shaded=(), colour="ink"):
     for i in range(nrow):
         c.text((x0 - 0.24 * cell, ytop - (i + 0.5) * cell), side[i], pos="left", size="footnotesize",
                color="mutedtext")
+
+
+# the four seed forms of the dihybrid cross and the fill of each group in a four by four square
+GROUPS = [("round yellow", tint("accent", 0.4)), ("round green", tint("ink", 0.6)),
+          ("wrinkled yellow", tint("accent", 0.8)), ("wrinkled green", "white")]
+
+
+def group_of(genotype):
+    """The place in GROUPS of a genotype such as RrYy."""
+    return (0 if "R" in genotype else 2) + (0 if "Y" in genotype else 1)

@@ -4,7 +4,7 @@ makes four kinds of sex cell, so the square has sixteen cells. The nine cells th
 the whole square sorts into the ratio nine round yellow, three round green, three wrinkled yellow, one wrinkled green.
 """
 
-from _g1_02 import CODE, punnett, w  # noqa: F401
+from _g1_02 import CODE, GROUPS, group_of, punnett, w  # noqa: F401
 from bhb.figlib import figure
 
 
@@ -25,16 +25,17 @@ _GAMETES = ["RY", "Ry", "rY", "ry"]
             " the square the counts read nine round yellow, three round green, three wrinkled yellow, one wrinkled"
             " green.")
 def dihybrid_square(c):
-    contents, shaded = [], set()
+    contents, tones = [], {}
     for i, side in enumerate(_GAMETES):
         row = []
         for j, top in enumerate(_GAMETES):
             g = _combine(top, side)
             row.append(g)
-            if "R" in g and "Y" in g:
-                shaded.add((i, j))
+            tones[(i, j)] = GROUPS[group_of(g)][1]
         contents.append(row)
     punnett(c, x0=1.15, ytop=3.15, cell=0.66, top=_GAMETES, side=_GAMETES,
-            contents=contents, shaded=shaded)
-    c.text((2.47, 0.3), "9 round yellow : 3 round green : 3 wrinkled yellow : 1 wrinkled green",
-           pos="center", size="footnotesize", color="mutedtext")
+            contents=contents, tones=tones)
+    for k, (n, (name, fill)) in enumerate(zip((9, 3, 3, 1), GROUPS)):
+        y = 2.68 - 0.44 * k
+        c.polygon([(4.2, y - 0.1), (4.4, y - 0.1), (4.4, y + 0.1), (4.2, y + 0.1)], fill=fill, color="ink", width=0.8)
+        c.text((4.5, y), f"{n} {name}", pos="right", size="footnotesize")

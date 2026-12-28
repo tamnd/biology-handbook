@@ -7,30 +7,30 @@ from bhb.figlib import figure
 
 
 def two_pairs(c, x, y):
-    chromo(c, x - 0.35, y, length=0.42, half_width=0.06, colour="ink")
-    chromo(c, x - 0.18, y, length=0.42, half_width=0.06, colour="accent")
-    chromo(c, x + 0.15, y, length=0.26, half_width=0.06, colour="ink")
-    chromo(c, x + 0.3, y, length=0.26, half_width=0.06, colour="accent")
+    chromo(c, x - 0.35, y, length=0.6, half_width=0.06, colour="ink")
+    chromo(c, x - 0.18, y, length=0.6, half_width=0.06, colour="accent")
+    chromo(c, x + 0.15, y, length=0.36, half_width=0.06, colour="ink")
+    chromo(c, x + 0.3, y, length=0.36, half_width=0.06, colour="accent")
 
 
 def odd_pair(c, x, y):
-    chromo(c, x - 0.16, y, length=0.42, half_width=0.06, colour="ink")
-    chromo(c, x + 0.14, y, length=0.24, half_width=0.06, colour="ink")
+    chromo(c, x - 0.16, y, length=0.6, half_width=0.06, colour="ink")
+    chromo(c, x + 0.14, y, length=0.34, half_width=0.06, colour="ink")
 
 
 def white_fly(c, x, y):
-    fly(c, x, y + 0.02, eye="white", s=0.7)
+    fly(c, x, y, eye="white", s=0.95)
 
 
 def exceptional(c, x, y):
-    chromo(c, x - 0.2, y, length=0.4, half_width=0.055, colour="ink")
-    chromo(c, x, y, length=0.4, half_width=0.055, colour="ink")
-    chromo(c, x + 0.2, y, length=0.22, half_width=0.055, colour="ink")
+    chromo(c, x - 0.2, y, length=0.6, half_width=0.055, colour="ink")
+    chromo(c, x, y, length=0.6, half_width=0.055, colour="ink")
+    chromo(c, x + 0.2, y, length=0.32, half_width=0.055, colour="ink")
 
 
 def sexes(c, x, y):
-    female(c, x - 0.22, y, s=0.7)
-    male(c, x + 0.18, y, s=0.7)
+    female(c, x - 0.22, y, s=0.95)
+    male(c, x + 0.18, y, s=0.95)
 
 
 STOPS = [
@@ -42,7 +42,7 @@ STOPS = [
 ]
 
 
-@figure("g1-04-chapter-map", size=(w(0.9), 2.5), aspect="auto",
+@figure("g1-04-chapter-map", size=(w(0.9), 2.5), aspect="equal",
         alt="A path with five stops, left to right, each with a small icon. Two of each in a cell: two pairs of"
             " chromosomes, a long pair and a short pair. The odd pair: one long and one short chromosome side by"
             " side. Morgan's white-eyed fly: a fruit fly with open eyes. The exceptional flies: three chromosomes,"
@@ -51,6 +51,6 @@ def chapter_map(c):
     c.path([(0.4, 0), (9.6, 0)], color="muted", width=1.2, arrow="->")
     for x, icon, title in STOPS:
         c.point((x, 0), color="ink", r=2.2)
-        icon(c, x, 0.95)
+        icon(c, x, 0.62)
         for k, line in enumerate(title):
-            c.text((x, -0.42 - 0.42 * k), line, pos="below", size="footnotesize")
+            c.text((x, -0.14 - 0.36 * k), line, pos="below", size="footnotesize")

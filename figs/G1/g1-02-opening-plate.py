@@ -37,25 +37,25 @@ def stem(c, x, y, tall, fill):
 
 
 FEATURES = [
-    (["seed", "shape"], "round", "wrinkled", "5474 : 1850",
+    (["shape of", "the seed"], "round", "wrinkled", "5474 : 1850",
      lambda c, x, y: round_seed(c, x, y, r=0.24, fill=DOM),
      lambda c, x, y: wrinkled_seed(c, x, y, r=0.24, fill="white")),
-    (["seed", "colour"], "yellow", "green", "6022 : 2001",
+    (["colour of", "the seed"], "yellow", "green", "6022 : 2001",
      lambda c, x, y: round_seed(c, x, y, r=0.24, fill=DOM),
      lambda c, x, y: round_seed(c, x, y, r=0.24, fill=PALE)),
-    (["seed", "coat"], "grey-brown", "white", "705 : 224",
+    (["coat of", "the seed"], "grey-brown", "white", "705 : 224",
      lambda c, x, y: coat(c, x, y, DOM),
      lambda c, x, y: coat(c, x, y, "white")),
-    (["pod", "shape"], "inflated", "pinched", "882 : 299",
+    (["shape of", "the pod"], "inflated", "pinched", "882 : 299",
      lambda c, x, y: pod(c, x, y, length=0.7, kind="inflated", fill=DOM),
      lambda c, x, y: pod(c, x, y, length=0.7, kind="pinched", fill="white")),
-    (["unripe", "pod"], "green", "yellow", "428 : 152",
+    (["colour of", "unripe pod"], "green", "yellow", "428 : 152",
      lambda c, x, y: pod(c, x, y, length=0.7, kind="inflated", fill=DOM),
      lambda c, x, y: pod(c, x, y, length=0.7, kind="inflated", fill=PALE)),
-    (["flower", "place"], "on stem", "at tip", "651 : 207",
+    (["place of", "the flower"], "on stem", "at tip", "651 : 207",
      lambda c, x, y: flower_on_stem(c, x, y, False, DOM),
      lambda c, x, y: flower_on_stem(c, x, y, True, "white")),
-    (["stem", "length"], "tall", "short", "787 : 277",
+    (["length of", "the stem"], "tall", "short", "787 : 277",
      lambda c, x, y: stem(c, x, y, True, DOM),
      lambda c, x, y: stem(c, x, y, False, "white")),
 ]
@@ -76,7 +76,7 @@ def opening_plate(c):
             c.text((x, 5.2 - 0.34 * k), line, pos="center", size="footnotesize")
         dom_icon(c, x, 4.1)
         c.text((x, 3.6), dom_w, pos="below", size="footnotesize", color="mutedtext")
-        rec_icon(c, x, 2.7)
-        c.text((x, 2.2), rec_w, pos="below", size="footnotesize", color="mutedtext")
-        c.text((x, 1.3), count, pos="center", size="footnotesize")
-    c.segment((0.5, 1.75), (14.1, 1.75), color="light", width=0.7)
+        rec_icon(c, x, 2.45)
+        c.text((x, 1.95), rec_w, pos="below", size="footnotesize", color="mutedtext")
+        c.text((x, 0.75), count, pos="center", size="footnotesize")
+    c.segment((0.5, 1.2), (14.1, 1.2), color="light", width=0.7)

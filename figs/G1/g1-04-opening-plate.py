@@ -11,11 +11,11 @@ RED = [(1.3, 4.6), (2.9, 5.0), (4.6, 4.7), (6.2, 5.1), (7.8, 4.6), (9.2, 5.0),
 
 
 @figure("g1-04-opening-plate", size=(w(1), 3.0), aspect="equal",
-        alt="A crowd of fruit flies drawn from above. Most of them, scattered across the picture, have dark filled"
-            " eyes and stand for red-eyed flies. One fly near the lower left has open, unfilled eyes and stands for"
-            " the single white-eyed male. An arrow points to it, labelled white-eyed male, 1910. A male glyph, a"
-            " circle with an arrow, sits beside that fly. A line of small text reads: one white eye among thousands"
-            " of red.")
+        alt="A crowd of fruit flies drawn from above. Most of them, scattered across the picture, have dark"
+            " filled eyes and stand for red-eyed flies. One fly near the bottom has open, unfilled eyes and"
+            " stands for the single white-eyed male. An arrow points to it, labelled white-eyed male, 1910. A"
+            " male glyph, a circle with an arrow, sits beside that fly. A line of small text reads: one white"
+            " eye among thousands of red.")
 def opening_plate(c):
     for x, y in RED:
         fly(c, x, y, eye="red", s=0.95)

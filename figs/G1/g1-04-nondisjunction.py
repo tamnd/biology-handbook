@@ -10,7 +10,7 @@ from bhb.figlib import figure
 
 def egg(c, x, y, xs):
     """An egg at (x, y). xs lists the alleles on its X chromosomes ('white' or 'red'); an empty list means no X."""
-    c.circle((x, y), 0.46, color="muted", width=0.9)
+    c.circle((x, y), 0.52, color="muted", width=0.9)
     if not xs:
         c.text((x, y), "no X", pos="center", size="footnotesize", color="mutedtext")
         return
@@ -21,9 +21,10 @@ def egg(c, x, y, xs):
 
 
 def sperm(c, x, y, kind):
-    c.circle((x, y), 0.46, color="muted", width=0.9)
+    c.circle((x, y), 0.52, color="muted", width=0.9)
     if kind == "Y":
-        chromo(c, x, y, length=0.3, half_width=0.055, colour="ink", label="Y")
+        chromo(c, x, y, length=0.3, half_width=0.055, colour="ink")
+        c.text((x + 0.09, y), "Y", pos="right", size="footnotesize")
     else:
         chromo(c, x, y, length=0.5, half_width=0.055, colour="ink")
         allele_dot(c, x, y + 0.15, colour="accent", filled=True)
@@ -32,9 +33,9 @@ def sperm(c, x, y, kind):
 def cross(c, x0, y, egg_xs, sperm_kind, eye, sex, note):
     """One fertilisation, laid left to right, with a two-word note under the offspring fly."""
     egg(c, x0, y, egg_xs)
-    c.text((x0 + 0.72, y), "+", pos="center", size="footnotesize", color="mutedtext")
-    sperm(c, x0 + 1.4, y, sperm_kind)
-    c.arrow((x0 + 1.95, y), (x0 + 2.65, y), color="muted", width=0.9)
+    c.text((x0 + 0.75, y), "+", pos="center", size="footnotesize", color="mutedtext")
+    sperm(c, x0 + 1.5, y, sperm_kind)
+    c.arrow((x0 + 2.12, y), (x0 + 2.75, y), color="muted", width=0.9)
     fly(c, x0 + 3.35, y + 0.04, eye=eye, s=0.6)
     (female if sex == "female" else male)(c, x0 + 3.95, y + 0.05, s=0.55)
     c.text((x0 + 3.35, y - 0.75), note[0], pos="below", size="footnotesize", color="mutedtext")
@@ -52,13 +53,13 @@ def cross(c, x0, y, egg_xs, sperm_kind, eye, sex, note):
             " allele and an open dot the white allele, and a female or male glyph sits beside each fly. A line below"
             " reads: the exceptional flies had exactly these chromosome counts.")
 def nondisjunction(c):
-    left, right = 0.7, 6.5
+    left, right = 0.7, 6.75
     c.text((left + 2.0, 6.7), "normal eggs: one X each", pos="center", size="footnotesize")
     cross(c, left, 5.2, ["white"], "X", "red", "female", ("two X,", "red female"))
     cross(c, left, 2.7, ["white"], "Y", "white", "male", ("X and Y,", "white male"))
     c.text((right + 2.0, 6.7), "exceptional eggs: nondisjunction", pos="center", size="footnotesize")
     cross(c, right, 5.2, ["white", "white"], "Y", "white", "female", ("two X and Y,", "white female"))
     cross(c, right, 2.7, [], "X", "red", "male", ("one X,", "red male"))
-    c.segment((6.0, 1.3), (6.0, 7.0), color="light", width=0.8)
+    c.segment((5.75, 1.3), (5.75, 7.0), color="light", width=0.8)
     c.text((6.0, 0.9), "the exceptional flies had exactly these chromosome counts",
            pos="center", size="footnotesize", color="mutedtext")

@@ -1,14 +1,14 @@
 ---
 title: Trội và lặn
 source: content/G1-genetics/02-mendels-factors/02-dominant-and-recessive.md
-source_hash: b8a0a64e
+source_hash: 9d3bc66b
 translator: agent:g1-c1-02
 reviewed_by: ""
 ---
 
 Hãy theo một trong các phép lai của Mendel từ đầu. Ông lấy một dòng thuần chủng đậu hạt trơn và một dòng thuần chủng đậu hạt nhăn, rồi lai chúng bằng tay. Hạt của phép lai ấy là thế hệ thứ nhất, mà các nhà di truyền học gọi là F1. Mọi hạt của F1 đều trơn. Không hạt nào nhăn, và không hạt nào ở giữa. Dạng nhăn đã biến mất, đúng như hoa mõm chó đối xứng đã biến mất ở cây mõm chó của Darwin trong Chương 1. @fig:g1-02-dominant-recessive theo dõi phép lai.
 
-::: figure fig:g1-02-dominant-recessive {fig=g1-02-dominant-recessive width=0.9 alt="Một sơ đồ lai gồm ba hàng. Hàng trên cùng cho thấy hai cây bố mẹ thuần chủng nối với nhau bằng một dấu lai: bên trái một cây mang hạt trơn, bên phải một cây mang hạt nhăn. Một mũi tên hướng xuống dẫn tới hàng giữa, F1, vẽ thành ba cây đều mang hạt trơn, với ghi chú rằng dạng nhăn đã biến mất. Một mũi tên tự thụ phấn dẫn tới hàng dưới cùng, F2, vẽ thành một khay hạt, phần lớn trơn và khoảng một phần tư nhăn bằng màu nhấn, với số đếm 5474 trơn và 1850 nhăn in bên cạnh."}
+::: figure fig:g1-02-dominant-recessive {fig=g1-02-dominant-recessive width=0.9 alt="Một sơ đồ lai gồm ba hàng. Hàng trên cùng cho thấy hai cây bố mẹ thuần chủng nối với nhau bằng một dấu lai: bên trái một cây mang hạt trơn, bên phải một cây mang hạt nhăn. Một mũi tên hướng xuống dẫn tới hàng giữa, F1, vẽ thành ba cây, với ghi chú rằng mọi hạt của chúng đều trơn. Một mũi tên tự thụ phấn dẫn tới hàng dưới cùng, F2, vẽ thành một khay hạt, phần lớn trơn, bằng màu nhấn, và một phần tư nhăn, để trắng, với số đếm 5474 trơn và 1850 nhăn in bên cạnh."}
 Phép lai hình dạng hạt của Mendel. Dạng nhăn biến mất ở F1, nơi mọi hạt đều trơn. Nó trở lại ở F2 ở khoảng một hạt trong bốn. Dạng trơn là trội, dạng nhăn là lặn [@mendel1866].
 :::
 

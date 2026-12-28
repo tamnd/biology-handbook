@@ -1,7 +1,7 @@
 ---
 title: Đếm một gia đình
 source: content/G1-genetics/03-chance-and-evidence/03-counting-a-family.md
-source_hash: 3e112ada
+source_hash: 5fa3b42a
 translator: agent:g1-c1-03
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ P(k) = \binom{n}{k}\, p^{k} (1-p)^{n-k}, \qquad \binom{n}{k} = \frac{n!}{k!\,
 
 Số đếm trung bình $np$ là số lượng kì vọng của @sec:expected-numbers, gặp lại cho một gia đình có kích thước cố định: trong một gia đình $n$, bạn mong đợi trung bình $np$ đứa thuộc dạng đó. Phân phối thêm vào điều mà trung bình che giấu, đó là một gia đình thực lệch khỏi $np$ rộng đến đâu. @fig:g1-03-binomial vẽ phân phối cho tám đời con của một phép lai ba trên một, nơi $p = 1/4$. Số đếm khả dĩ nhất duy nhất là hai, trung bình là $8 \times 1/4 = 2$, thế nhưng các số đếm một và ba gần như cũng phổ biến như thế, và cả không hay bốn cũng xảy ra thường xuyên. Chính độ trải, chứ không phải đỉnh đơn, mới là điều cốt yếu.
 
-::: figure fig:g1-03-binomial {fig=g1-03-binomial width=0.85 alt="Một biểu đồ cột của phân phối nhị thức cho tám đời con, mỗi đứa nhăn với cơ hội một phần tư. Trục ngang là số đời con nhăn, từ 0 đến 8. Các cột dâng lên một đỉnh ở 2, đạt khoảng 0,31, với 1 và 3 gần cũng cao như thế ở khoảng 0,27 và 0,21, rồi tụt xuống: 0 ở khoảng 0,10, 4 ở khoảng 0,09, 5 ở khoảng 0,02, và 6, 7 và 8 quá nhỏ để thấy. Một đường nét đứt đánh dấu trung bình ở 2. Một ghi chú ghi trung bình là 2, nhưng một gia đình tám thực thường ở xa 2."}
+::: figure fig:g1-03-binomial {fig=g1-03-binomial width=0.85 alt="Một biểu đồ cột của phân phối nhị thức cho tám đời con, mỗi đứa nhăn với cơ hội một phần tư. Trục ngang là số đời con nhăn, từ 0 đến 8. Các cột dâng lên một đỉnh ở 2, đạt khoảng 0,31, với 1 và 3 gần cũng cao như thế ở khoảng 0,27 và 0,21, rồi tụt xuống: 0 ở khoảng 0,10, 4 ở khoảng 0,09, 5 ở khoảng 0,02, và 6, 7 và 8 quá nhỏ để thấy. Một đường nét đứt đánh dấu trung bình ở 2."}
 Phân phối nhị thức cho $n = 8$ và $p = 1/4$, một gia đình tám từ một phép lai ba trên một. Trung bình là hai đời con nhăn, nhưng một số đếm một hoặc ba gần như cũng khả dĩ, và không hay bốn thì phổ biến. Một gia đình nhỏ tự nó cho bạn biết ít; độ trải này là lí do.
 :::
 

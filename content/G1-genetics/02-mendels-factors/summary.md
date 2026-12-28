@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-::: figure fig:g1-02-summary {fig=g1-02-summary width=0.95 alt="Two panels. The left panel, headed segregation, shows one R r plant above its two kinds of sex cell, R and r in equal halves, feeding a two by two Punnett square that gives three round to one wrinkled, with the genotypes one R R, two R r, one r r marked below. The right panel, headed independent assortment, shows an R r Y y plant making four kinds of sex cell in equal quarters, feeding a four by four square grouped nine to three to three to one. A line of text below reads: each plant carries two alleles per feature, hands on one at random, and deals different features independently."}
+::: figure fig:g1-02-summary {fig=g1-02-summary width=0.95 alt="Two panels. The left panel, headed one trait, segregation, shows a two by two Punnett square with R and r on both sides: three round cells R R, R r and R r are shaded and the one wrinkled cell r r is white, three round to one wrinkled. The right panel, headed two traits, independent assortment, shows a four by four square with the sex cells R Y, R y, r Y and r y on both sides, its cells shaded in four groups, nine to three to three to one. A line of text below reads: one factor or two, Mendel's ratios come from alleles that separate and assort."}
 :::
 
 Mendel crossed pure lines of peas, one feature at a time, and counted the offspring in their thousands. In every one of seven features the two forms returned in the second generation in a ratio close to three to one (@sec:mendels-peas, @ev:g1-02-three-to-one).
