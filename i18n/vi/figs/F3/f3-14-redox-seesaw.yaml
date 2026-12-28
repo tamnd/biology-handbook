@@ -1,7 +1,6 @@
-# F3, Chapter 14, fig:redox-seesaw.
-"oxidised": "bị oxi hoá"
-"level rises": "mức tăng"
-"reduced": "bị khử"
-"level falls": "mức giảm"
+# F3, Chapter 14, fig:f3-14-redox-seesaw.
 "two electrons": "hai electron"
-"A is the reducing agent, oxidised;  B is the oxidising agent, reduced": "A là chất khử, bị oxi hoá;  B là chất oxi hoá, bị khử"
+"oxidised:\\\\loses electrons,\\\\level rises": "bị oxi hoá:\\\\mất electron,\\\\mức tăng"
+"reduced:\\\\gains electrons,\\\\level falls": "bị khử:\\\\nhận electron,\\\\mức giảm"
+"A is the reducing agent: it is oxidised\\\\B is the oxidising agent: it is reduced": "A là chất khử: nó bị oxi hoá\\\\B là chất oxi hoá: nó bị khử"
+"one partner goes up only if the other goes down": "một bên chỉ đi lên khi bên kia đi xuống"

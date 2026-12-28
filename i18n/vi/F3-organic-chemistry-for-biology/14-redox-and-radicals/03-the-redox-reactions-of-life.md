@@ -1,7 +1,7 @@
 ---
 title: Các phản ứng oxi hoá khử của sự sống
 source: content/F3-organic-chemistry-for-biology/14-redox-and-radicals/03-the-redox-reactions-of-life.md
-source_hash: 0cc7097a
+source_hash: 494bc929
 translator: agent:f3-ch14
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Bước thường gặp thứ hai thay đổi một liên kết đôi carbon-car
 
 Tế bào chạy cả hai chiều. Khi nó phá một acid béo xuống, trước hết nó lấy hai hydrogen ra kế bên carbonyl để tạo một liên kết đôi, một sự oxi hoá, và vật mang cho bước này là một flavin, không phải NAD. Khi nó dựng một acid béo lên, nó thêm các hydrogen trở lại. Cặp ngược lại, alkene bị khử thành alkane, cũng chạy trong các con đường trung tâm, nơi acid bốn carbon fumarate, thứ mang một liên kết đôi, bị khử thành succinate [@mcmurry2016]. Hãy đếm các hydrogen và mỗi bước là một sự tăng hay giảm rõ ràng trên cái thang.
 
-::: figure fig:f3-14-ladder-of-life {fig=f3-14-ladder-of-life width=1 alt="Hai hàng. Hàng trên cho thấy cuộc trèo của một carbon từ một alcohol lên một acid: một carbon với một O H và hai H ghi là alcohol, một mũi tên sang phải ghi là trừ hai H, oxi hoá, dẫn tới một carbon liên kết đôi với O ghi là aldehyde, rồi một mũi tên ghi là cộng O trừ H, oxi hoá, dẫn tới một carbon với một O liên kết đôi và một O H ghi là carboxylic acid. Các số nhỏ dưới mỗi chất cho thấy mức oxi hoá tăng lên hai ở mỗi bước. Hàng dưới cho thấy một alkene, hai carbon nối bằng một liên kết đôi, với một mũi tên hai chiều đến một alkane, hai carbon mỗi carbon mang một H được thêm vào; mũi tên xuôi ghi là cộng hai H, khử và mũi tên ngược ghi trừ hai H, oxi hoá. Một lời chú thích ghi một tế bào trèo lên và xuống các cái thang này từng bậc một, hai hydrogen một lần."}
+::: figure fig:f3-14-ladder-of-life {fig=f3-14-ladder-of-life width=1 alt="Hai hàng. Hàng trên cho thấy cuộc trèo của một carbon từ một alcohol lên một acid: một carbon với một O H và hai H ghi là alcohol, một mũi tên sang phải ghi là trừ hai H, oxi hoá, dẫn tới một carbon liên kết đôi với O ghi là aldehyde, rồi một mũi tên ghi là cộng O, oxi hoá, dẫn tới một carbon với một O liên kết đôi và một O H ghi là carboxylic acid. Các số nhỏ dưới mỗi chất cho biết mức oxi hoá, trừ một, cộng một và cộng ba. Hàng dưới cho thấy một alkene, hai carbon nối bằng một liên kết đôi, với một mũi tên hai chiều đến một alkane, hai carbon mỗi carbon mang một H được thêm vào có màu nhấn; mũi tên xuôi ghi là cộng hai H, khử và mũi tên ngược ghi trừ hai H, oxi hoá. Một lời chú thích ghi tế bào trèo lên và xuống các cái thang này từng bậc một."}
 Hai cái thang oxi hoá khử thường gặp của tế bào. Ở hàng trên một carbon trèo từ một alcohol lên một aldehyde lên một acid; mỗi bước mất hai hydrogen hoặc nhận một oxygen và nâng mức lên hai. Ở hàng dưới một alkene nhận hai hydrogen để trở thành một alkane, một sự khử, và mất chúng lại, một sự oxi hoá.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Chất chống oxi hoá
 source: content/F3-organic-chemistry-for-biology/14-redox-and-radicals/08-the-antioxidant.md
-source_hash: 4460935a
+source_hash: 35eeeb58
 translator: agent:f3-ch14
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Vitamin E, phân tử $\alpha$-tocopherol, được dựng cho công việc này
 
 Keith Ingold và Graham Burton đã đo điều này vào năm 1981 và cho thấy $\alpha$-tocopherol là chất chống oxi hoá bẻ chuỗi chính bảo vệ các chất béo của cơ thể, và nó hoạt động đủ nhanh để thắng chuỗi [@burton1981]. Một điểm nữa khép vòng. Gốc vitamin E được phục hồi thành vitamin E khi vitamin C, tại bề mặt nước của màng, cho nó một hydrogen đến lượt mình. Vitamin C bản thân là gốc vòng-trải và đã lắng, và cơ thể có những cách riêng để phục hồi vitamin C. Vậy một chuỗi trong một chất béo được chuyển ra ngoài, từ chất béo tới vitamin E tới vitamin C, và ra khỏi màng. @fig:f3-14-antioxidant vẽ sự chuyển giao.
 
-::: figure fig:f3-14-antioxidant {fig=f3-14-antioxidant width=1 alt="Một mặt nhìn nghiêng của một phần của một màng, với các đuôi acid béo vẽ thành các đường lượn sóng đi xuống từ một hàng các nhóm đầu ở trên cùng gần nước. Giữa các đuôi là vitamin E, vẽ thành một vòng phẳng với một O H ở đầu gần nước và một đuôi dài vươn xuống giữa các chất béo. Ở bên trái một gốc peroxyl trên một acid béo, kí hiệu L O O kèm một chấm, tới vitamin E; một mũi tên cho thấy hydrogen của O H chuyển sang nó, có nhãn vitamin E cho một hydrogen, chuỗi dừng. Vitamin E bây giờ là một vòng kèm một chấm cho gốc trải rộng của nó, có nhãn đã lắng, sẽ không mang chuỗi. Tại bề mặt nước vitamin C chuyển một hydrogen trở lại vòng vitamin E, có nhãn vitamin C phục hồi vitamin E. Một chú thích ghi chuỗi được chuyển ra ngoài từ chất béo tới vitamin E tới vitamin C và ra khỏi màng."}
+::: figure fig:f3-14-antioxidant {fig=f3-14-antioxidant width=1 alt="Một mặt nhìn nghiêng của nửa trên của một màng, với các đuôi acid béo vẽ thành các đường gấp khúc đi xuống từ một hàng các nhóm đầu cạnh nước. Giữa các đuôi là vitamin E, vẽ thành hai vòng nối nhau với một O H ở đầu gần nước và một đuôi dài vươn xuống giữa các chất béo. Ở bên trái một acid béo mang một gốc peroxyl, O O kèm một chấm; một mũi tên ghi số 1 chạy từ O H tới nó, và ghi chú 1 viết vitamin E cho gốc peroxyl một hydrogen, chuỗi dừng. Xa hơn về bên phải là cùng phân tử ấy đã mất hydrogen đó, ghi số 2 và có nhãn gốc của nó, với một chấm trên oxygen; ghi chú 2 viết gốc của nó ổn định, sẽ không mang chuỗi đi. Trong nước phía trên là vitamin C, và một mũi tên ghi số 3 đưa một H xuống gốc ấy; ghi chú 3 viết vitamin C phục hồi vitamin E."}
 Vitamin E chặn một chuỗi trong một màng thế nào. Đuôi dầu giữ vitamin E giữa các chất béo và vòng của nó nằm gần nước. Nó cho hydrogen của $\mathrm{-OH}$ của nó tới một gốc peroxyl, điều dừng chuỗi, và còn lại là một gốc vòng-trải đã lắng. Vitamin C tại bề mặt phục hồi vitamin E để nó có thể hoạt động lại.
 :::
 

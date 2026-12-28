@@ -1,7 +1,7 @@
 ---
 title: Đếm mức oxi hoá
 source: content/F3-organic-chemistry-for-biology/14-redox-and-radicals/01-counting-the-oxidation-level.md
-source_hash: e9b8465e
+source_hash: 603a11c5
 translator: agent:f3-ch14
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Quy tắc thì ngắn. Đếm $+1$ cho mỗi liên kết với oxygen, nitrogen,
 
 Lấy bốn phân tử của ô Dự đoán, mỗi phân tử có một carbon. Methane $\mathrm{CH_4}$ có bốn liên kết với hydrogen và không có liên kết nào với oxygen, nên mức của nó là $-4$. Methanol $\mathrm{CH_3OH}$ có một liên kết với oxygen và ba liên kết với hydrogen, nên mức của nó là $1 - 3 = -2$. Methanal $\mathrm{CH_2O}$, còn gọi là formaldehyde, có một liên kết đôi với oxygen, trị giá $+2$, và hai liên kết với hydrogen, nên mức của nó là $2 - 2 = 0$. Carbon dioxide $\mathrm{CO_2}$ có hai liên kết đôi với oxygen và không có hydrogen, nên mức của nó là $+4$. Carbon trèo một cái thang từ $-4$ lên $+4$ khi nó đổi hydrogen lấy các liên kết với oxygen.
 
-::: figure fig:f3-14-oxidation-level {fig=f3-14-oxidation-level width=1 alt="Hai phần. Bên trái, quy tắc đếm: một carbon trung tâm với bốn liên kết vẽ ra, một đến O ghi dấu cộng một, một đến H ghi dấu trừ một, một đến một C khác ghi dấu không, và một ghi chú rằng một liên kết đôi với O đếm là cộng hai. Bên phải, một cái thang năm phân tử một carbon vẽ là các bậc tăng dần từ trái sang phải, mỗi bậc có mức oxi hoá của nó ở dưới: methane C H 4 ở trừ bốn, methanol C H 3 O H ở trừ hai, methanal C H 2 O ở không, formic acid H C O O H ở cộng hai, và carbon dioxide C O 2 ở cộng bốn. Một mũi tên hướng lên dọc cái thang ghi là bị oxi hoá hơn, một mũi tên hướng xuống ghi là bị khử hơn. Một lời chú thích ghi mỗi bậc đổi hai hydrogen lấy một liên kết với oxygen và nâng mức lên hai."}
+::: figure fig:f3-14-oxidation-level {fig=f3-14-oxidation-level width=1 alt="Hai phần. Bên trái, quy tắc đếm: một carbon trung tâm với bốn liên kết vẽ ra, một đến O ghi dấu cộng một, một đến N ghi dấu cộng một, một đến H ghi dấu trừ một, một đến một C khác ghi dấu không, và bên dưới là một liên kết đôi từ C đến O ghi dấu cộng hai. Bên phải, một cái thang năm phân tử một carbon vẽ là các bậc tăng dần từ trái sang phải, mỗi bậc có mức oxi hoá của nó ở dưới: methane C H 4 ở trừ bốn, methanol C H 3 O H ở trừ hai, methanal C H 2 O ở không, formic acid H C O O H ở cộng hai, và carbon dioxide C O 2 ở cộng bốn. Một mũi tên hướng lên dọc cái thang ghi là bị oxi hoá hơn, một mũi tên hướng xuống ghi là bị khử hơn. Một lời chú thích ghi mỗi bậc lên nâng mức thêm hai."}
 Quy tắc và cái thang. Một liên kết với oxygen hay nitrogen đếm lên một, một liên kết với hydrogen đếm xuống một, và một liên kết với carbon đếm là không. Năm phân tử một carbon trèo từ methane ở $-4$ lên carbon dioxide ở $+4$. Mỗi bậc lên đổi hai hydrogen lấy một liên kết với oxygen và nâng mức lên hai.
 :::
 

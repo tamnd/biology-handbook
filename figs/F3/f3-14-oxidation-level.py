@@ -1,47 +1,37 @@
-"""F3, Chapter 14, fig:oxidation-level. The counting rule and the one-carbon ladder from methane to carbon dioxide."""
+"""F3, Chapter 14, fig:f3-14-oxidation-level. The rule that counts the bonds of a carbon, and five one-carbon molecules
+in order of their level."""
 
-from _f3_14 import CODE, double_bond, w  # noqa: F401
+from _f3_kit import CODE, Mol, chem, inch, lines  # noqa: F401
 from bhb.figlib import figure
 
-ALT = ("Two parts. On the left, the counting rule: a central carbon with four bonds drawn out, one to O marked plus"
-       " one, one to H marked minus one, one to another C marked zero, and a note that a double bond to O counts plus"
-       " two. On the right, a ladder of five one-carbon molecules drawn as rungs rising left to right, each with its"
-       " oxidation level below it: methane at minus four, methanol at minus two, methanal at zero, formic acid at"
-       " plus two, and carbon dioxide at plus four. An upward arrow along the ladder is labelled more oxidised, a"
-       " downward arrow more reduced.")
 
-
-@figure("f3-14-oxidation-level", size=(w(1), 3.0), aspect="auto", alt=ALT)
+@figure("f3-14-oxidation-level", size=(5.29, 3.0),
+        alt="Two parts. On the left, the counting rule: a central carbon with four bonds drawn out, one to O"
+            " marked plus one, one to H marked minus one, one to another C marked zero, and a note that a double"
+            " bond to O counts plus two. On the right, a ladder of five one-carbon molecules drawn as rungs rising"
+            " left to right, each with its oxidation level below it: methane C H 4 at minus four, methanol C H 3 O"
+            " H at minus two, methanal C H 2 O at zero, formic acid H C O O H at plus two, and carbon dioxide C O"
+            " 2 at plus four. An upward arrow along the ladder is labelled more oxidised, a downward arrow more"
+            " reduced. A caption reads each step trades two hydrogens for a bond to oxygen and raises the level by"
+            " two.")
 def oxidation_level(c):
-    # left: the counting rule
-    cx, cy = 1.1, 2.0
-    c.label((cx, cy), r"\mathrm{C}", pos="center", size="small", color="ink")
-    arms = [(45, r"\mathrm{O}", "+1", "ink"), (135, r"\mathrm{H}", "-1", "accent"),
-            (225, r"\mathrm{C}", "0", "mutedtext"), (315, r"\mathrm{O}", "+2", "ink")]
-    import math
-    for ang, atom, cnt, col in arms:
-        a = math.radians(ang)
-        p0 = (cx + 0.16 * math.cos(a), cy + 0.16 * math.sin(a))
-        p1 = (cx + 0.55 * math.cos(a), cy + 0.55 * math.sin(a))
-        if cnt == "+2":
-            double_bond(c, p0, p1, offset=0.04, color=col, width=0.8)
-        else:
-            c.segment(p0, p1, color=col, width=0.8)
-        c.label((cx + 0.78 * math.cos(a), cy + 0.78 * math.sin(a)), atom, pos="center", size="scriptsize", color=col)
-        c.text((cx + 1.08 * math.cos(a), cy + 0.78 * math.sin(a)), cnt, pos="center", size="scriptsize", color=col)
-    c.text((cx, 0.65), "count up to O or N,", pos="center", size="scriptsize", color="ink")
-    c.text((cx, 0.4), "down to H, zero to C", pos="center", size="scriptsize", color="ink")
-
-    # right: the ladder
-    mols = [(r"\mathrm{CH_4}", "-4"), (r"\mathrm{CH_3OH}", "-2"), (r"\mathrm{CH_2O}", "0"),
-            (r"\mathrm{HCOOH}", "+2"), (r"\mathrm{CO_2}", "+4")]
-    x0, dx = 3.3, 0.78
-    for i, (lab, lvl) in enumerate(mols):
-        x = x0 + i * dx
-        y = 1.0 + i * 0.4
-        c.segment((x - 0.28, y - 0.22), (x + 0.28, y - 0.22), color="muted", width=0.8)
-        c.label((x, y), lab, pos="center", size="scriptsize", color="ink")
-        c.text((x, y - 0.42), lvl, pos="center", size="scriptsize", color="accent")
-    c.arrow((3.0, 0.8), (3.0, 2.9), color="ink", width=0.8)
-    c.text((2.78, 2.6), "more", pos="center", size="scriptsize", color="ink")
-    c.text((2.78, 2.4), "oxidised", pos="center", size="scriptsize", color="ink")
+    inch(c)
+    c.text((0.75, 1.2), "each bond counts", pos="center", color="muted")
+    m = Mol(c, (0.75, 0.3), "C:C 0,0; O:O C 90; N:N C 0; H:H C 180; C1:C C 270", b=0.45, width=1.3, hi="C")
+    for n, (dx, dy), s, col in (("O", (0.07, -0.2), "+1", "accent"), ("N", (-0.17, -0.13), "+1", "accent"), ("H", (0.17, 0.13), "-1", "dna"), ("C1", (-0.07, 0.18), "0", "muted")):
+        c.label(m[n] + (dx, dy), s, pos={"O": "right", "C1": "left"}.get(n, "center"), gap=0, color=col)
+    Mol(c, (0.4, -0.72), "C:C 0,0; O:O C 0 =", b=0.36, width=1.3)
+    c.label((0.95, -0.72), "+2", pos="right", gap=0, color="accent")
+    c.segment((1.68, 1.3), (1.68, -1.3), color="muted", width=0.7)
+    xs = [2.12 + 0.69 * i for i in range(5)]
+    for i, (x, form, name) in enumerate(zip(xs, ("CH4", "CH3OH", "CH2O", "HCOOH", "CO2"), ("methane", "methanol", "methanal", "formic|acid", "carbon|dioxide"), strict=True)):
+        y = -0.78 + 0.4 * i
+        c.segment((x - 0.29, y), (x + 0.29, y), width=1.4)
+        chem(c, (x, y + 0.14), form)
+        c.label((x, y - 0.13), ("-4", "-2", "0", "+2", "+4")[i], pos="center", color="accent")
+        lines(c, (x, y - 0.22), name, pos="below", gap=0, color="muted")
+    c.arrow((2.0, -0.1), (4.1, 1.12), color="accent", width=1.3)
+    c.text((2.85, 0.68), "more oxidised", pos="left", gap=0, color="accent")
+    c.arrow((5.15, 0.1), (3.6, -0.8), color="dna", width=1.3)
+    c.text((4.5, -0.72), "more reduced", pos="center", color="dna")
+    c.text((3.5, -1.42), "each step up raises the level by two", pos="center", color="muted")

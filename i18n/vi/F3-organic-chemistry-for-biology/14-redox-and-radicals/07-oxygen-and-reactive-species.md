@@ -1,7 +1,7 @@
 ---
 title: Oxygen và các dạng phản ứng của nó
 source: content/F3-organic-chemistry-for-biology/14-redox-and-radicals/07-oxygen-and-reactive-species.md
-source_hash: 4c95dec2
+source_hash: 797931e5
 translator: agent:f3-ch14
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Một **dạng oxy phản ứng** là một phân tử phản ứng được t�
 
 @fig:f3-14-oxygen-ros vẽ cái thang. Bắt đầu tại $\mathrm{O_2}$. Cộng một electron và bạn đạt tới superoxide, $\mathrm{O_2^{-}{\cdot}}$, vẫn là một gốc tự do. Cộng một electron thứ hai và hai proton và bạn đạt tới hydrogen peroxide, $\mathrm{H_2O_2}$, vốn không phải một gốc tự do nhưng vẫn phản ứng và, tệ hơn, có thể phá tại liên kết oxygen-tới-oxygen của nó để cho gốc hydroxyl. Gốc hydroxyl, $\mathrm{{\cdot}OH}$, là cuối cái thang và phản ứng mạnh nhất: nó kéo một hydrogen khỏi hầu như bất kì phân tử nào nó gặp và nên khởi đầu một chuỗi ngay tại chỗ. Cộng những electron và proton cuối và bạn đạt tới nước, vốn an toàn. Nguy hiểm nằm ở các bậc giữa, và một tế bào làm việc để qua chúng nhanh chóng.
 
-::: figure fig:f3-14-oxygen-ros {fig=f3-14-oxygen-ros width=1 alt="Một cái thang năm dạng, từ trái sang phải, mỗi dạng đạt tới bằng cách cộng một electron. Đầu tiên O 2 với hai chấm đánh dấu, ghi là oxygen, một gốc tự do gấp đôi. Một mũi tên ghi là cộng một electron dẫn tới O 2 với một dấu trừ và một chấm, ghi là superoxide, một gốc tự do. Một mũi tên ghi là cộng một electron và hai proton dẫn tới H 2 O 2, ghi là hydrogen peroxide, không phải một gốc tự do, với một mũi tên bên cho thấy liên kết oxygen-tới-oxygen của nó phá. Cú phá ấy dẫn tới một chấm trên O H, ghi là gốc hydroxyl, phản ứng mạnh nhất. Một mũi tên cuối ghi là cộng các electron và proton dẫn tới H 2 O, ghi là nước, an toàn. Ba gốc tự do được đánh dấu với một chấm và hai phi-gốc được để trơn. Một chú thích ghi khử oxygen từng bước một và các bậc giữa là các dạng phản ứng mà một tế bào phải qua nhanh chóng."}
+::: figure fig:f3-14-oxygen-ros {fig=f3-14-oxygen-ros width=1 alt="Một hàng năm dạng, từ trái sang phải, mỗi dạng đạt tới bằng cách cộng một electron. Đầu tiên O 2 với hai chấm đánh dấu, ghi là oxygen, gốc tự do gấp đôi. Một mũi tên ghi là cộng một electron dẫn tới O 2 với một dấu trừ và một chấm, ghi là superoxide, một gốc tự do. Một mũi tên ghi là cộng một electron và hai proton dẫn tới H 2 O 2, ghi là hydrogen peroxide, không là gốc. Một mũi tên đỏ ghi là cộng một electron, liên kết O-O gãy, dẫn tới O H với một chấm, ghi là gốc hydroxyl, phản ứng mạnh nhất. Một mũi tên cuối ghi là cộng một electron và một proton dẫn tới H 2 O, ghi là nước, an toàn. Ba gốc tự do nằm trong vòng tròn đỏ và mang chấm, hai dạng còn lại nằm trong vòng tròn xanh. Một chú thích ghi các bậc giữa là các dạng phản ứng mà tế bào phải qua nhanh chóng."}
 Cái thang các dạng oxy phản ứng. Oxygen giữ hai electron độc thân. Một electron cho superoxide, một gốc tự do; một electron thứ hai với hai proton cho hydrogen peroxide, không phải một gốc tự do nhưng có thể phá thành gốc hydroxyl, phản ứng mạnh nhất trong tất cả. Những electron cuối cho nước, vốn an toàn. Nguy hiểm nằm ở các bậc giữa.
 :::
 

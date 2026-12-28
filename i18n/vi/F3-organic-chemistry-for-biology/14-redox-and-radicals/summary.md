@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F3-organic-chemistry-for-biology/14-redox-and-radicals/summary.md
-source_hash: 76de02ce
+source_hash: 592f91d3
 translator: agent:f3-ch14
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ reviewed_by: ""
 
 @fig:f3-14-summary đặt hai sợi lên một bức hình.
 
-::: figure fig:f3-14-summary {fig=f3-14-summary width=0.97 alt="Hai khung cạnh nhau. Khung trái, thế giới hai electron được đếm, cho thấy một carbon leo một cái thang ngắn từ một alcohol tới một acid với mức oxi hoá của nó tăng, và bên dưới là một hydride vẽ là một chữ H với hai chấm dời trên một mũi tên cong tới một vòng phẳng ghi là NAD. Khung phải, thế giới một electron, cho thấy một liên kết phá đều thành hai chấm với hai mũi tên móc câu, một vòng lặp ba mũi tên cho chuỗi gốc tự do, một O2 đánh dấu với hai chấm, và một vòng phẳng với một chấm trao một hydrogen để dừng vòng lặp, ghi là chất chống oxi hoá. Một đường kẻ giữa ghi là flavin và oxygen cắt qua cả hai."}
+::: figure fig:f3-14-summary {fig=f3-14-summary width=0.97 alt="Hai khung cạnh nhau. Khung trái, có tiêu đề mỗi lần hai electron, cho thấy một carbon leo một cái thang ngắn từ một alcohol tới một aldehyde tới một acid với mức oxi hoá của nó tăng từ trừ một lên cộng một lên cộng ba, và bên dưới là một hydride vẽ là một chữ H với hai chấm và một dấu trừ dời trên một mũi tên cong tới một vòng phẳng ghi là NAD cộng. Khung phải, có tiêu đề mỗi lần một electron, cho thấy một liên kết A-B gãy đều thành hai gốc tự do có chấm bằng hai mũi tên móc câu, một vòng lặp ba mũi tên ghi là chuỗi, một vòng phẳng trao một H để dừng nó, ghi là chất chống oxi hoá dừng chuỗi, và một O2 đánh dấu với hai chấm. Một dòng dưới hai khung viết flavin và oxygen thuộc cả hai bên."}
 Chương trong một bức hình. Bên trái thế giới hai electron được đếm: mức oxi hoá tăng khi một carbon leo cái thang, và một hydride dời trên một mũi tên cong tới NAD. Bên phải thế giới một electron: một liên kết phá đều thành hai gốc tự do, một chuỗi chạy và bị một chất chống oxi hoá ngăn, và oxygen mang hai electron độc thân. Flavin và oxygen thuộc về cả hai bên.
 :::
 

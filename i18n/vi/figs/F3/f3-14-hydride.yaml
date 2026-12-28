@@ -1,6 +1,7 @@
-# F3, Chapter 14, fig:hydride.
-"a hydride:": "một hydride:"
-"proton + 2 electrons": "proton + 2 electron"
-"a proton: no electrons": "một proton: không electron"
-"the donor carbon": "carbon cho"
+# F3, Chapter 14, fig:f3-14-hydride.
+"a hydride:\\\\one proton,\\\\two electrons": "một hydride:\\\\một proton,\\\\hai electron"
+"a proton:\\\\one proton,\\\\no electrons": "một proton:\\\\một proton,\\\\không electron"
 "acceptor": "chất nhận"
+"the donor carbon": "carbon cho"
+"one pair": "một cặp"
+"one curved arrow carries the hydrogen and its pair\\\\from the donor to the acceptor": "một mũi tên cong mang hydrogen cùng cặp electron\\\\từ chất cho tới chất nhận"

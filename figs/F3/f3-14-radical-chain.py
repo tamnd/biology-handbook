@@ -1,41 +1,47 @@
-"""F3, Chapter 14, fig:radical-chain. The three stages of a radical chain drawn as a loop turned by propagation."""
+"""F3, Chapter 14, fig:f3-14-radical-chain. Initiation feeds a round of propagation, and termination ends it."""
 
 import math
 
-from _f3_14 import CODE, radical_dot, w  # noqa: F401
+import numpy as np
+from _f3_14 import rad
+from _f3_kit import CODE, chem, inch, lines  # noqa: F401
 from bhb.figlib import figure
 
-ALT = ("A loop of three stages. At the top, initiation: a whole molecule splits into two radicals, each with a dot,"
-       " noted by heat, light or another radical, feeding into the loop. The loop is propagation: a radical meets a"
-       " whole molecule and gives a product plus a new radical, and an arrow curves back to repeat, labelled runs"
-       " many times, the count of radicals stays at one. Leaving the loop at the bottom, termination: two radicals"
-       " meet and their dots join into a bond, labelled two radicals removed, chain ends.")
 
-
-@figure("f3-14-radical-chain", size=(w(0.9), 2.9), aspect="auto", alt=ALT)
+@figure("f3-14-radical-chain", size=(4.75, 3.6),
+        alt="A loop of three stages drawn as a cycle. At the top, initiation: a whole molecule splits into two"
+            " radicals, each with a dot, with a note by heat, light or another radical, and an arrow feeding into"
+            " the loop. The loop itself is propagation: a radical with a dot meets a whole molecule and gives a"
+            " product plus a new radical with a dot, and an arrow curves back to repeat, labelled runs many times,"
+            " the count of radicals stays at one. Leaving the loop at the bottom, termination: two radicals meet"
+            " and their two dots join into a bond, giving one molecule, labelled two radicals removed, chain ends."
+            " A caption reads one initiation feeds a loop of propagation that turns many times, until termination"
+            " removes two radicals and stops it.")
 def radical_chain(c):
-    cx, cy, r = 2.4, 1.5, 0.75
-    # the propagation loop
-    c.circle((cx, cy), r, color="muted", width=0.9)
-    # arrow heads around the loop
-    for a in (60, 300):
-        th = math.radians(a)
-        p = (cx + r * math.cos(th), cy + r * math.sin(th))
-        th2 = math.radians(a - 12)
-        q = (cx + r * math.cos(th2), cy + r * math.sin(th2))
-        c.arrow(q, p, color="muted", width=0.9)
-    c.text((cx, cy + 0.12), "propagation", pos="center", size="scriptsize", color="ink")
-    c.text((cx, cy - 0.12), "runs many times", pos="center", size="scriptsize", color="mutedtext")
-
-    # initiation at top
-    c.text((cx, 2.75), "initiation", pos="center", size="scriptsize", color="ink")
-    c.label((cx - 0.5, 2.45), r"\mathrm{X{:}X}", pos="center", size="scriptsize", color="ink")
-    c.arrow((cx - 0.05, 2.45), (cx + 0.35, 2.45), color="ink", width=0.8)
-    c.label((cx + 0.55, 2.45), r"\mathrm{X}", pos="center", size="scriptsize", color="ink")
-    radical_dot(c, (cx + 0.55, 2.45), angle_deg=30, dist=0.16, color="accent")
-    c.text((cx + 1.15, 2.6), "heat, light", pos="center", size="scriptsize", color="mutedtext")
-    c.arrow((cx + 0.2, 2.28), (cx + 0.1, cy + r + 0.05), color="ink", width=0.7)
-
-    # termination at bottom
-    c.arrow((cx - 0.1, cy - r - 0.05), (cx - 0.2, 0.75), color="ink", width=0.7)
-    c.text((cx, 0.55), "termination: two radicals join, chain ends", pos="center", size="scriptsize", color="ink")
+    inch(c)
+    o, r = np.array([2.35, 0.0]), 0.62
+    chem(c, (1.05, 1.28), "X-X")
+    c.arrow((1.3, 1.28), (1.85, 1.28), width=1.2)
+    rad(c, (2.05, 1.28), "X")
+    c.label((2.35, 1.28), "+", pos="center", color="muted")
+    rad(c, (2.66, 1.28), "X", side="left")
+    lines(c, (3.05, 1.28), "initiation: by heat, light|or another radical", pos="right", align="left", gap=0)
+    c.arrow((2.1, 1.13), (2.3, 0.86), color="accent", width=1.3)
+    rad(c, (2.33, 0.68), "R")
+    for a0, a1 in ((62, -62), (-118, -242)):
+        t = np.radians(np.linspace(a0, a1, 18))
+        c.spline([o + r * np.array([math.cos(u), math.sin(u)]) for u in t], color="accent", width=1.5, arrow="->")
+    rad(c, (2.33, -0.65), "R")
+    lines(c, (2.35, 0.0), "propagation|runs many|times", pos="center", color="accent")
+    c.spline([(3.62, 0.36), (3.25, 0.22), (3.03, 0.0)], color="ink", width=1.1)
+    c.text((3.67, 0.38), "a whole molecule in", pos="right", gap=0)
+    c.spline([(3.0, -0.12), (3.2, -0.3), (3.58, -0.36)], color="ink", width=1.1, arrow="->")
+    c.text((3.63, -0.36), "a product out", pos="right", gap=0)
+    lines(c, (1.55, 0.0), "the count of|radicals stays|at one", pos="left", align="right", gap=0, color="muted")
+    c.arrow((2.33, -0.8), (2.33, -1.1), color="ink", width=1.2)
+    rad(c, (1.35, -1.27), "R")
+    c.label((1.62, -1.27), "+", pos="center", color="muted")
+    rad(c, (1.92, -1.27), "R", side="left")
+    c.arrow((2.1, -1.27), (2.55, -1.27), width=1.2)
+    chem(c, (2.82, -1.27), "R-R")
+    lines(c, (3.2, -1.27), "termination: two radicals|removed, the chain ends", pos="right", align="left", gap=0)

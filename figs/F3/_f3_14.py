@@ -1,107 +1,73 @@
-"""Helpers shared by the figures of F3, Chapter 14, "Redox and radicals"."""
+"""Helpers of the figures of F3, Chapter 14, "Oxidation, reduction and radicals"."""
 
 import math
 
-CODE = "F3"
+import numpy as np
+from _f3_kit import PT, Mol, chem
+from bhb.figlib import tint
 
-TEXT_BLOCK = 5.35          # inches, the width of the text block (docs/figures.md)
-
-
-def w(frac: float) -> float:
-    """The print width in inches for a figure block of `width=frac`, a little under the block so the labels keep
-    their size (F007)."""
-    return round(frac * TEXT_BLOCK - 0.06, 2)
+S3 = 0.8660254
 
 
-def lone_pair(c, centre, angle_deg, dist=0.24, sep=0.07, color="ink", r=1.3):
-    """Two small dots standing for a lone pair of electrons, placed off an atom in the given direction."""
-    a = math.radians(angle_deg)
-    bx = centre[0] + dist * math.cos(a)
-    by = centre[1] + dist * math.sin(a)
-    px, py = -math.sin(a), math.cos(a)
-    c.point((bx + sep * px, by + sep * py), color=color, r=r)
-    c.point((bx - sep * px, by - sep * py), color=color, r=r)
+def span(word):
+    """The width in inches of a formula at 9 points."""
+    return sum(3.4 if ch.isdigit() else 4.2 if ch.islower() else 6.3 for ch in word) * PT
 
 
-def radical_dot(c, centre, angle_deg=90, dist=0.2, color="accent", r=1.7):
-    """A single dot standing for one unpaired electron, placed off an atom in the given direction."""
-    a = math.radians(angle_deg)
-    c.point((centre[0] + dist * math.cos(a), centre[1] + dist * math.sin(a)), color=color, r=r)
+def rad(c, p, word, side="right", color="ink", up=0.0):
+    """A radical: the formula in the middle of p, and its unpaired electron as one dot at the right or at the left."""
+    chem(c, p, word, color=color)
+    s = 1 if side == "right" else -1
+    q = np.asarray(p, float) + (s * (span(word) / 2 + 0.05), up)
+    c.point(q, color="accent", r=1.5)
+    return q
 
 
-def push(c, start, mid, end, color="accent", width=0.9):
-    """A full-headed curved electron-pushing arrow through three points, with the head at the end."""
-    c.spline([start, mid, end], color=color, width=width, arrow="->")
+def ring_places(names, r=1.0):
+    """The atoms of a ring of six as a text for Mol, for bonds of length 1; the first one stands at the top."""
+    return "; ".join(f"{n} {r * math.cos(math.radians(90 - 60 * k)):.4f},{r * math.sin(math.radians(90 - 60 * k)):.4f}" for k, n in enumerate(names))
 
 
-def fish_hook(c, start, mid, end, color="accent", width=0.9, barb=0.16):
-    """A half-headed curved arrow: the curve with a single barb at the head, for one electron."""
-    c.spline([start, mid, end], color=color, width=width)
-    dx, dy = end[0] - mid[0], end[1] - mid[1]
-    length = math.hypot(dx, dy) or 1.0
-    ux, uy = dx / length, dy / length
-    a = math.radians(150)
-    bx = ux * math.cos(a) - uy * math.sin(a)
-    by = ux * math.sin(a) + uy * math.cos(a)
-    c.segment(end, (end[0] + barb * bx, end[1] + barb * by), color=color, width=width)
+def nicotinamide(c, at, full=False, b=0.27, amide=True, **kw):
+    """The ring of NAD+, or of NADH with full=True. The carbon C4 that takes the hydride stands at the top, and the nitrogen
+    with the rest R of the molecule at the bottom."""
+    spec = ring_places(("C4", "C3", "C2", f"N1:{'N' if full else 'N+'}", "C6", "C5")) + "; R1:R N1 270"
+    if amide:
+        spec += "; C7 C3 30; O7:O C7 90 =; N7:NH2 C7 -30"
+    if full:
+        spec += "; H1:H C4 135; H2:H C4 45"
+        rings, hi = "C4-C3 C3=C2 C2-N1 N1-C6 C6=C5 C5-C4", "H1 C4-H1"
+    else:
+        rings, hi = "C4=C3 C3-C2 C2=N1 N1-C6 C6=C5 C5-C4", "N1"
+    return Mol(c, at, spec, rings, b=b, **{"width": 1.2, "hi": hi, **kw})
 
 
-def double_bond(c, p, q, offset=0.05, color="ink", width=0.9):
-    """Two parallel lines for a double bond between p and q."""
-    dx, dy = q[0] - p[0], q[1] - p[1]
-    length = math.hypot(dx, dy) or 1.0
-    px, py = -dy / length * offset, dx / length * offset
-    c.segment((p[0] + px, p[1] + py), (q[0] + px, q[1] + py), color=color, width=width)
-    c.segment((p[0] - px, p[1] - py), (q[0] - px, q[1] - py), color=color, width=width)
+def catechol(c, at, b=0.24, oxidised=False, **kw):
+    """A ring with two OH groups side by side, or the same ring with two double bonds to oxygen."""
+    places = ring_places(("C1", "C2", "C3", "C4", "C5", "C6"))
+    if oxidised:
+        return Mol(c, at, places + "; O1:O C1 90 =; O2:O C2 30 =", "C1-C2 C2-C3 C3=C4 C4-C5 C5=C6 C6-C1", b=b, **{"width": 1.2, "hi": "O1 O2 C1=O1 C2=O2", **kw})
+    return Mol(c, at, places + "; O1:OH C1 90; O2:OH C2 30", "C1=C2 C2-C3 C3=C4 C4-C5 C5=C6 C6-C1", b=b, **{"width": 1.2, **kw})
 
 
-def proton(c, x, y, r=0.14, color="accent"):
-    """A small circle marked H+ for a proton on the move."""
-    c.circle((x, y), r, color=color, width=0.8, fill="white")
-    c.label((x, y), r"\mathrm{H^+}", pos="center", size="scriptsize", color=color)
+def apple(c, p, r, flesh, k):
+    """An apple cut in half, seen from its cut side; the flesh has the tint k of a colour."""
+    x, y = p
+    pts = []
+    for t in np.linspace(0, 2 * math.pi, 60, endpoint=False):
+        a = t + math.pi / 2
+        dip = 1 - 0.24 * math.exp(-(min(t, 2 * math.pi - t) / 0.42) ** 2) - 0.08 * math.exp(-((t - math.pi) / 0.35) ** 2)
+        pts.append((x + 1.04 * r * dip * math.cos(a), y + r * dip * math.sin(a) * (1.0 if math.sin(a) > 0 else 0.95)))
+    c.path(pts, color="energy", width=1.8, fill=tint(flesh, k), closed=True)
+    c.spline([(x, y + 0.72 * r), (x + 0.03, y + 0.98 * r), (x + 0.11, y + 1.18 * r)], color="ink", width=1.6)
+    core = [(x + 0.24 * r * math.sin(t) * (1 + 0.25 * math.cos(t)), y + 0.34 * r * math.cos(t)) for t in np.linspace(0, 2 * math.pi, 30, endpoint=False)]
+    c.path(core, color="muted", width=0.8, closed=True)
+    for s in (-1, 1):
+        c.path([(x + s * 0.09 * r, y + 0.13 * r), (x + s * 0.13 * r, y - 0.04 * r), (x + s * 0.07 * r, y - 0.14 * r), (x + s * 0.03 * r, y - 0.02 * r)], color="ink", width=0.5, fill="ink", closed=True)
 
 
-def water(c, x, y, color="ink", size="footnotesize"):
-    """A small water molecule with a lone pair on its oxygen."""
-    c.label((x, y), r"\mathrm{H_2O}", pos="center", size=size, color=color)
-    lone_pair(c, (x, y + 0.18), 90, dist=0.12, color=color)
-
-
-def carbonyl(c, base, up=0.52, color="ink", width=0.9, o_size="small"):
-    """A carbonyl: a short stub up from the carbon at `base` to a double-bonded O. Returns the O position."""
-    top = (base[0], base[1] + up)
-    double_bond(c, base, top, offset=0.045, color=color, width=width)
-    c.label((top[0], top[1] + 0.12), r"\mathrm{O}", pos="center", size=o_size, color=color)
-    return top
-
-
-def ring_points(cx, cy, r, n, start_deg=90):
-    """The n vertices of a regular polygon, the first at `start_deg`, going counter-clockwise."""
-    return [(cx + r * math.cos(math.radians(start_deg + 360 * k / n)),
-             cy + r * math.sin(math.radians(start_deg + 360 * k / n))) for k in range(n)]
-
-
-def hexagon(c, cx, cy, r, color="ink", width=0.9, start_deg=90):
-    """A six-membered ring. Returns its six vertices."""
-    pts = ring_points(cx, cy, r, 6, start_deg)
-    c.polygon(pts, color=color, width=width)
-    return pts
-
-
-def aromatic_ring(c, cx, cy, r, n=6, color="ink", width=0.9, start_deg=90, circle_frac=0.55):
-    """A flat aromatic ring: a regular n-gon with an inner circle for the shared ring of electrons. Returns vertices."""
-    pts = ring_points(cx, cy, r, n, start_deg)
-    c.polygon(pts, color=color, width=width)
-    c.circle((cx, cy), r * circle_frac, color=color, width=0.6)
-    return pts
-
-
-def tick_mark(c, x, y, color="accent", s=0.15):
-    """A tick, for a right choice."""
-    c.path([(x - s, y), (x - 0.25 * s, y - 0.55 * s), (x + s, y + 0.9 * s)], color=color, width=1.3)
-
-
-def arrow_label(c, x0, x1, y, text, color="ink", size="scriptsize", width=0.9):
-    """A horizontal reaction arrow from x0 to x1 at height y, with a label above it."""
-    c.arrow((x0, y), (x1, y), color=color, width=width)
-    c.text(((x0 + x1) / 2, y + 0.16), text, pos="center", size=size, color=color)
+def turning(c, at, r, starts=(80, -40, -160), sweep=-100, color="accent", width=1.4):
+    """A round of three arrows."""
+    for a in starts:
+        t = np.radians(np.linspace(a, a + sweep, 14))
+        c.spline([np.asarray(at, float) + r * np.array([math.cos(u), math.sin(u)]) for u in t], color=color, width=width, arrow="->")

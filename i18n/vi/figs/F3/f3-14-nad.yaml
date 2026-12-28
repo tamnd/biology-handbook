@@ -1,7 +1,7 @@
-# F3, Chapter 14, fig:nad.
-"oxidised": "bị oxi hoá"
-"hydride": "hydride"
-"takes a hydride": "nhận một hydride"
-"gives it back": "trả lại"
-"NADH": "NADH"
-"reduced": "bị khử"
+# F3, Chapter 14, fig:f3-14-nad.
+"a hydride": "một hydride"
+"takes a hydride:\\\\reduced": "nhận hydride:\\\\bị khử"
+"gives it back:\\\\oxidised": "nhả nó lại:\\\\bị oxi hoá"
+"the oxidised form": "dạng oxi hoá"
+"the reduced form": "dạng khử"
+"R is the rest of the molecule;\\\\the ring comes from the vitamin niacin": "R là phần còn lại của phân tử;\\\\vòng đến từ vitamin niacin"
