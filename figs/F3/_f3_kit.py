@@ -363,7 +363,8 @@ def _notes(c, x, y, over, under, tone, gap):
 # ------------------------------------------------------------------------------------------------ frames
 def card(c, x0, y0, x1, y1, fill=None, color="muted", width=0.8, r=0.07, **kw):
     """A box with round corners."""
-    c.rounded_rect(x0, y0, x1, y1, r, fill=fill or tint("ink", 0.96), color=color, width=width, **kw)
+    from bhb.figlib import BACK
+    c.rounded_rect(x0, y0, x1, y1, r, fill=fill or tint("ink", 0.96), color=color, width=width, **{"layer": BACK, **kw})
 
 
 def chapter_map(c, stops, width=5.1, r=0.34, last="accent", gap=0.07, drop=0.0):
@@ -544,21 +545,22 @@ PURINE = {"C6": (0, 1), "N1": (-0.866, 0.5), "C2": (-0.866, -0.5), "N3": (0, -1)
           "N7": (1.817, 0.809), "C8": (2.405, 0), "N9": (1.817, -0.809)}
 
 
-def adenosine(c, at, n=0, b=BOND, deoxy=False, **kw):
+def adenosine(c, at, n=0, b=BOND, deoxy=False, end="HO", extra="", **kw):
     """Adenosine with a chain of n phosphate groups to the left (n=1 is AMP, 3 is ATP). The base stands over the sugar.
-    `at` is the middle of its six-membered ring. The sugar has the atoms A1 to A5 and O4, the phosphates PA, PB, PG."""
+    `at` is the middle of its six-membered ring. The sugar has the atoms CA1 to CA5 and O4, the phosphates PA, PB, PG.
+    With n=0, `end` is the group on the fifth carbon (atom O5), and `extra` adds more atoms to the drawing."""
     spec = "; ".join(f"{k} {x},{y}" for k, (x, y) in PURINE.items())
     spec += "; N6:NH2 C6 90; CA1 N9 -80 0; O4 CA1 144; CA4 O4 216; CA3 CA4 288; CA2 CA3 0; CA5 CA4 195 >; O3:HO CA3 -120 /"
     spec += "" if deoxy else "; O2:OH CA2 -60 /"
     rings = "C6=N1 N1-C2 C2=N3 N3-C4 C4=C5 C5-C6 C5-N7 N7=C8 C8-N9 N9-C4 CA2-CA1 CA1>N9"
     ps = "ABG"[:n]
-    spec += f"; O5{'' if n else ':HO'} CA5 150"
+    spec += f"; O5{'' if n else ':' + end} CA5 150"
     last = "O5"
     for i, k in enumerate(ps):
         spec += f"; P{k} {last} 180; O{k}1 P{k} 90 =; O{k}2:O- P{k} -90"
         last = f"O{k}3"
         spec += f"; {last}{':-O' if i == n - 1 else ''} P{k} 180"
-    spec = spec.replace(":-O", ":O-")
+    spec = spec.replace(":-O", ":O-") + (f"; {extra}" if extra else "")
     return Mol(c, at, spec, rings, b=b, **kw)
 
 
@@ -618,3 +620,38 @@ def fatty(c, at, n, cis=0, b=0.24, tilt=20.0, tail=False, **kw):
         if k == 1 and not tail:
             spec += [f"O1 C1 {angle + 120} =", f"O2:O- C1 {angle - 120}"]
     return Mol(c, at, "; ".join(spec), b=b, **kw)
+
+
+# ------------------------------------------------------------------------------------------------ one step at a carbon
+def attack(c, at, b=0.42, nu="HO-", lg="X", far=2.1, arms="H H H", arrows=True, inward=True, **kw):
+    """A nucleophile at the left of a carbon with a leaving group at the right. The two arrows show the step: a lone
+    pair makes the new bond, and the pair of the old bond goes with the leaving group."""
+    a1, a2, a3 = arms.split()
+    m = Mol(c, at, f"N:{nu} 0,0; C:C N 0 0 {far}; L:{lg} C 0; Q1:{a1} C 106; Q2:{a2} C 222 >; Q3:{a3} C 262 /", b=b,
+            **{"width": 1.2, **kw})
+    m.pair = m.lone("N", 90, color="accent")
+    if arrows:
+        push(c, m.pair + (0.03, 0.045), m["C"] + (-0.09, 0.07), bend=0.14)
+        push(c, m.mid("C", "L", 0.5) + (0, 0.04), m["L"] + (-0.01, 0.1), bend=0.12)
+    return m
+
+
+def halfway(c, at, b=0.42, nu="HO", lg="X", arms="H H H", far=1.25, brackets=True, **kw):
+    """The halfway picture of that step: two part bonds on one line, and the three other bonds straight across."""
+    a1, a2, a3 = arms.split()
+    m = Mol(c, at, f"C:C 0,0; N:{nu} C 180 ~ {far}; L:{lg} C 0 ~ {far}; Q1:{a1} C 90; Q2:{a2} C 250 >; Q3:{a3} C 290 /", b=b,
+            **{"width": 1.2, **kw})
+    for n in "NL":
+        c.label(m[n] + (0, 0.08), r"\delta^{-}", pos="above", color="accent", gap=0)
+    if brackets:
+        (x0, y), (x1, _) = m["N"], m["L"]
+        h = 1.3 * b
+        for x, s in ((x0 - 0.3, 1), (x1 + 0.22, -1)):
+            c.path([(x + 0.06 * s, y + h), (x, y + h), (x, y - h), (x + 0.06 * s, y - h)], color="muted", width=1.0)
+    return m
+
+
+def turned(c, at, b=0.42, nu="HO", arms="H H H", **kw):
+    """The product of that step: the new bond at the left, the three other bonds turned over to the right."""
+    a1, a2, a3 = arms.split()
+    return Mol(c, at, f"N:{nu} 0,0; C:C N 0; Q1:{a1} C 74; Q2:{a2} C -42 >; Q3:{a3} C -82 /", b=b, **{"width": 1.2, **kw})

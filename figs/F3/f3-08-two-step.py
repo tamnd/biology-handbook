@@ -1,52 +1,39 @@
-"""F3, Chapter 8, fig:two-step. The two-step path through a flat carbocation."""
+"""F3, Chapter 8, fig:f3-08-two-step. Two steps: the leaving group goes first, then the nucleophile comes to either
+face."""
 
-from _f3_08 import CODE, lone_pair, push, w  # noqa: F401
+from _f3_08 import cation
+from _f3_kit import CODE, Mol, card, inch, lines, push  # noqa: F401
 from bhb.figlib import figure
 
-ALT = ("A two-step substitution in two panels. Panel 1, step one: a carbon joined to three groups and to a leaving"
-       " group L, with one curved arrow from the carbon-to-L bond onto L; an arrow leads to a flat carbon with three"
-       " bonds and a plus charge, labelled carbocation, the reactive intermediate, with an empty space marked above"
-       " and below. Panel 2, step two: a nucleophile Nu with a lone pair approaches the flat carbon, and because the"
-       " carbon is flat it can be reached from either face, shown by a dashed arrow from above and a dashed arrow from"
-       " below; one curved arrow runs from the Nu lone pair to the carbon. Below, a caption reads step one is slow and"
-       " makes the carbocation; step two is fast and can add the nucleophile to either face.")
 
-
-@figure("f3-08-two-step", size=(w(1), 3.0), aspect="auto", alt=ALT)
+@figure("f3-08-two-step", size=(5.29, 2.7),
+        alt="A two-step substitution in two panels. Panel 1, step one: a carbon joined to three groups and to a"
+            " leaving group L, with one curved arrow from the carbon-to-L bond onto L; an arrow leads to a flat"
+            " carbon with three bonds and a plus charge, labelled carbocation, the reactive intermediate, with an"
+            " empty space marked above and below. Panel 2, step two: a nucleophile Nu with a lone pair approaches"
+            " the flat carbon, and because the carbon is flat it can be reached from either face, shown by a"
+            " curved arrow from the Nu lone pair above and a dashed grey arrow from a second Nu below. Below, a"
+            " caption reads step one makes the carbocation; step two adds the nucleophile to either face.")
 def two_step(c):
-    c.path([(4.7, 0.55), (4.7, 2.8)], color="light", width=0.7)
-    c.text((2.2, 2.75), "step one: slow", pos="center", size="footnotesize", color="ink")
-    c.text((7.0, 2.75), "step two: fast", pos="center", size="footnotesize", color="ink")
-
-    # panel 1: loss of the leaving group -> carbocation
-    y = 1.9
-    cx = 1.1
-    c.label((cx, y), r"\mathrm{C}", pos="center", size="footnotesize", color="ink")
-    c.label((cx, y + 0.42), r"\mathrm{R_3}", pos="center", size="scriptsize", color="mutedtext")
-    c.segment((cx + 0.16, y), (cx + 0.56, y), color="ink", width=0.8)
-    c.label((cx + 0.68, y), r"\mathrm{L}", pos="right", size="footnotesize", color="ink")
-    push(c, (cx + 0.34, y + 0.08), (cx + 0.55, y + 0.45), (cx + 0.72, y + 0.22))
-    c.arrow((2.1, y), (3.0, y), color="ink", width=1.0)
-    # the carbocation
-    kx = 3.6
-    c.label((kx, y), r"\mathrm{C^+}", pos="center", size="footnotesize", color="accent")
-    c.segment((kx, y + 0.18), (kx, y + 0.52), color="mutedtext", width=0.8)   # empty space marks
-    c.segment((kx, y - 0.18), (kx, y - 0.52), color="mutedtext", width=0.8)
-    c.text((kx, y - 0.78), "carbocation,", pos="center", size="scriptsize", color="accent")
-    c.text((kx, y - 1.0), "flat, electron-poor", pos="center", size="scriptsize", color="mutedtext")
-
-    # panel 2: the nucleophile adds from either face
-    fx = 7.0
-    c.label((fx, y), r"\mathrm{C^+}", pos="center", size="footnotesize", color="accent")
-    c.segment((fx - 0.4, y), (fx - 0.15, y), color="ink", width=0.8)
-    c.segment((fx + 0.15, y), (fx + 0.4, y), color="ink", width=0.8)
-    c.label((fx - 0.55, y), r"\mathrm{R}", pos="left", size="scriptsize", color="mutedtext")
-    c.label((fx + 0.52, y), r"\mathrm{R}", pos="right", size="scriptsize", color="mutedtext")
-    c.label((fx, y + 0.9), r"\mathrm{Nu}", pos="center", size="footnotesize", color="accent")
-    lone_pair(c, (fx, y + 0.78), -90, dist=0.14, color="accent")
-    c.segment((fx, y + 0.6), (fx, y + 0.2), color="accent", width=0.8, dash="dashed")   # from above
-    c.segment((fx, y - 0.6), (fx, y - 0.2), color="accent", width=0.8, dash="dashed")   # from below
-    c.text((fx + 1.0, y), "either face", pos="left", size="scriptsize", color="mutedtext")
-
-    c.text((4.3, 0.45), "step one makes the carbocation; step two adds the nucleophile to either face",
-           pos="center", size="footnotesize", color="mutedtext")
+    inch(c)
+    card(c, 0, -0.95, 2.75, 1.15)
+    card(c, 2.83, -0.95, 5.2, 1.15)
+    c.text((0.08, 1.0), "step one: slow", pos="right", gap=0)
+    c.text((2.91, 1.0), "step two: fast", pos="right", gap=0)
+    b = 0.36
+    m = Mol(c, (0.45, 0.1), "C:C 0,0; X:L C 0; C1 C 106; C2 C 222 >; C3 C 262 /", b=b, width=1.2)
+    push(c, m.mid("C", "X", 0.5) + (0, 0.04), m["X"] + (-0.01, 0.1), bend=0.11)
+    c.arrow((1.05, 0.1), (1.35, 0.1), width=1.0)
+    cation(c, (1.92, 0.1))
+    c.label((2.52, 0.1), r"+\;\mathrm{L^{-}}", pos="center")
+    c.text((1.92, -0.45), "carbocation", pos="center", color="accent")
+    c.text((1.92, -0.63), "the reactive intermediate", pos="center", color="accent")
+    cation(c, (4.1, 0.1))
+    m = Mol(c, (3.35, 0.72), "N:Nu- 0,0")
+    p = m.lone("N", 0, color="accent")
+    push(c, p + (0.07, 0.0), (4.09, 0.2), bend=0.18)
+    m = Mol(c, (3.35, -0.6), "N:Nu- 0,0", base="muted")
+    p = m.lone("N", 0, color="muted")
+    push(c, p + (0.07, 0.0), (4.09, 0.0), bend=-0.18, color="muted", dash="dashed")
+    lines(c, (4.72, 0.7), "either|face", pos="center")
+    c.text((2.6, -1.13), "step one makes the carbocation; step two adds the nucleophile to either face", pos="center", color="muted")

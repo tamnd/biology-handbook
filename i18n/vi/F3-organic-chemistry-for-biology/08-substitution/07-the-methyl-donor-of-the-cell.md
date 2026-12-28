@@ -1,7 +1,7 @@
 ---
 title: Chất cho methyl của tế bào
 source: content/F3-organic-chemistry-for-biology/08-substitution/07-the-methyl-donor-of-the-cell.md
-source_hash: de648d3c
+source_hash: 18671bda
 translator: agent:f3-ch08
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Chất mang có một cái tên dài và một cái tên ngắn.
 
 Một tế bào dựng SAM bằng một phản ứng thế của chính nó. Lưu huỳnh của methionine, một chất ái nhân, tấn công một carbon của ATP và đẩy ra triphosphate, một nhóm rời tốt [@mcmurry2016]. Lưu huỳnh giờ giữ ba nhóm và mang một điện tích dương. Điện tích đó là điểm mấu chốt của cả phân tử. Nó kéo electron ra khỏi carbon methyl, điều này làm cho carbon thành một [[electrophile]], và nó làm cho phần còn lại của phân tử thành một nhóm rời tốt, vì nhóm ra đi như một thioether trung hoà chứ không phải một thioether tích điện. @fig:f3-08-sam vẽ SAM và đánh dấu carbon methyl sẽ di chuyển.
 
-::: figure fig:f3-08-sam {fig=f3-08-sam width=0.95 alt="A drawing of S-adenosylmethionine. In the centre a sulfur atom carries a plus charge and joins three bonds. Up and to the left, a methyl group drawn as a carbon with three hydrogens, marked with a small part positive sign and labelled the methyl that moves. To the right, a large box labelled adenosyl, from ATP. Down and to the left, a box labelled methionine chain, with a plus charge on an amino nitrogen and a minus charge on a carboxyl group. A dashed arrow from a nucleophile below points up at the methyl carbon from the side opposite the sulfur. A note reads the positive sulfur makes the methyl an electrophile and the rest a good leaving group."}
+::: figure fig:f3-08-sam {fig=f3-08-sam width=0.95 alt="Một hình vẽ S-adenosylmethionine. Ở giữa một nguyên tử lưu huỳnh mang một điện tích cộng và nối ba liên kết. Phía trên bên trái, một nhóm methyl màu đỏ, vẽ là một carbon với ba hydrogen, đánh dấu bằng một dấu dương một phần nhỏ và ghi nhãn methyl sẽ chuyển. Bên phải, adenine và đường, ghi nhãn adenosyl, từ ATP. Phía dưới bên trái, mạch methionine, với một điện tích cộng trên một nitrogen amino và một điện tích trừ trên một nhóm carboxyl. Một mũi tên nét đứt từ một chất ái nhân ở trên bên trái chỉ vào carbon methyl từ phía đối diện với lưu huỳnh. Một chú thích viết lưu huỳnh dương làm methyl thành ái điện tử và phần còn lại thành một nhóm rời tốt."}
 S-adenosylmethionine. Lưu huỳnh mang một điện tích dương và giữ ba nhóm. Điện tích kéo electron ra khỏi carbon methyl, nên carbon nghèo electron, và nó làm cho phần còn lại của phân tử ra đi như một thioether trung hoà. Một chất ái nhân tấn công carbon methyl từ phía đối diện với lưu huỳnh.
 :::
 
@@ -36,7 +36,7 @@ Carbon methyl là carbon lý tưởng cho lối một bước. Nó nhỏ và tho
 
 Cùng phép chuyển đó chạy trên ba loại đích, vẽ trong @fig:f3-08-sam-targets. Trên DNA, một enzyme methyl hoá một base, một dấu mà một tế bào đọc để quyết định dùng gene nào [@nelson2021]. Trên một protein, một enzyme methyl hoá nitơ của một mạch nhánh lysine hay arginine, điều này tinh chỉnh cách protein gắn với các đối tác của nó [@nelson2021]. Trên một phân tử nhỏ, một enzyme methyl hoá một oxy hoặc một nitơ để tạo một phân tử mới: một tế bào tạo ra hormone adrenaline bằng cách thêm một nhóm methyl từ SAM vào nitơ của noradrenaline [@mcmurry2016]. Một chất mang, một động tác, ba họ đích.
 
-::: figure fig:f3-08-sam-targets {fig=f3-08-sam-targets width=1 alt="In the centre a box labelled SAM with a methyl group on a plus-charged sulfur. Three arrows lead out from the methyl group to three targets, each arrow labelled one methyl transferred. The top arrow points to a short ladder labelled DNA base, with a methyl now on the base. The middle arrow points to a protein chain with a side-chain nitrogen, labelled lysine side chain, now carrying a methyl. The bottom arrow points to a small molecule labelled noradrenaline, which becomes adrenaline after a methyl joins its nitrogen. Below SAM a smaller box labelled SAH shows the neutral leaving group that is left behind each time. A note reads one carrier, one move, three families of target."}
+::: figure fig:f3-08-sam-targets {fig=f3-08-sam-targets width=1 alt="Bên trái là SAM, với một nhóm methyl màu đỏ trên một lưu huỳnh mang điện tích cộng và hai hộp cho nhóm adenosyl và mạch methionine. Ba mũi tên đi từ nhóm methyl tới ba đích. Mũi tên trên chỉ tới base cytosine của DNA, nay có một methyl trên vòng của nó. Mũi tên giữa chỉ tới một chuỗi protein có một mạch nhánh lysine, mà nitrogen của nó nay mang một methyl. Mũi tên dưới chỉ tới một phân tử nhỏ, noradrenaline, vốn thành adrenaline sau khi một methyl nối vào nitrogen của nó. Dưới SAM một hộp viết SAH, trung hoà, ở lại phía sau. Một chú thích viết một chất mang, một động tác, ba họ đích."}
 SAM cho nhóm methyl của nó tới ba loại đích: một base của DNA, một mạch nhánh của một protein, và một phân tử nhỏ như noradrenaline, vốn trở thành adrenaline. Mỗi phép chuyển là phản ứng thế một bước của chương này, và mỗi phép chuyển để lại SAH. Tế bào đánh dấu bộ gene của nó, tinh chỉnh các protein của nó và dựng các phân tử nhỏ bằng một động tác.
 :::
 

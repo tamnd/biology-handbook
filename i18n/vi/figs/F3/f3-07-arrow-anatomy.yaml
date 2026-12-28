@@ -1,6 +1,10 @@
-# F3, Chapter 7, fig:arrow-anatomy. The four moves a curved arrow can make.
-"lone pair to atom": "cặp riêng tới nguyên tử"
-"lone pair to a gap": "cặp riêng tới chỗ trống"
-"bond to atom": "liên kết tới nguyên tử"
-"bond to a gap": "liên kết tới chỗ trống"
-"the tail sits on electrons, the head on their new home": "đuôi ở electron, đầu ở đích"
+# F3, Chapter 7, fig:f3-07-arrow-anatomy.
+"lone pair\\\\to atom": "cặp riêng\\\\tới nguyên tử"
+"a new\\\\lone pair": "cặp\\\\riêng mới"
+"lone pair\\\\to a gap": "cặp riêng\\\\tới khoảng trống"
+"a new\\\\bond": "liên kết\\\\mới"
+"bond\\\\to atom": "liên kết\\\\tới nguyên tử"
+"a new lone pair,\\\\the bond breaks": "cặp riêng mới,\\\\liên kết bị phá"
+"bond\\\\to a gap": "liên kết\\\\tới khoảng trống"
+"a new bond": "liên kết mới"
+"the tail is always on electrons, the head always on their new home": "đuôi luôn nằm trên electron, đầu luôn nằm trên nhà mới của chúng"

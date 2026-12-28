@@ -1,11 +1,7 @@
-# F3, Chapter 7, fig:right-and-wrong. A right arrow beside a wrong one for each of the four rules.
+# F3, Chapter 7, fig:f3-07-right-and-wrong.
 "right": "đúng"
 "wrong": "sai"
-"the tail": "cái đuôi"
-"the head": "cái đầu"
-"the count": "số đếm"
-"the charge": "điện tích"
-"a plus charge has no electrons to give": "một điện tích cộng không có electron nào để cho"
-"the pair has no home": "cặp không có nhà"
-"carbon holds only four bonds": "carbon chỉ giữ bốn liên kết"
-"charge must balance": "điện tích phải cân bằng"
+"the tail\\\\a plus charge has no\\\\electrons to give": "cái đuôi\\\\một điện tích cộng không\\\\có electron nào để cho"
+"the head\\\\the pair has no home": "cái đầu\\\\cặp không có nhà"
+"the count\\\\carbon holds only\\\\four bonds": "số đếm\\\\carbon chỉ giữ\\\\bốn liên kết"
+"the charge\\\\charge must balance": "điện tích\\\\điện tích phải cân bằng"

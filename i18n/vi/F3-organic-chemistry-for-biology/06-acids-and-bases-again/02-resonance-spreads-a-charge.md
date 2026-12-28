@@ -1,7 +1,7 @@
 ---
 title: Cộng hưởng trải một điện tích
 source: content/F3-organic-chemistry-for-biology/06-acids-and-bases-again/02-resonance-spreads-a-charge.md
-source_hash: c55f1e46
+source_hash: 88b67f87
 translator: agent:f3-ch06
 reviewed_by: ""
 ---
@@ -22,8 +22,8 @@ Tên gọi cho điều này là cộng hưởng. Ta vẽ các bức tranh riêng
 **Cộng hưởng** là sự trải các electron, và của bất kỳ điện tích nào chúng mang, ra nhiều nguyên tử của một phân tử hay ion. Nó được thể hiện bằng cách vẽ hai hoặc nhiều cấu trúc chỉ khác nhau ở nơi các electron ngồi, nối bằng một mũi tên hai đầu. Hạt thật là một bản pha trộn duy nhất của các cấu trúc này, không phải bất kỳ cấu trúc nào trong số đó và không phải một sự chập chờn giữa chúng. Cộng hưởng càng trải một điện tích rộng, hạt càng bền.
 :::
 
-::: figure fig:f3-06-resonance-acetate {fig=f3-06-resonance-acetate width=0.95 alt="Ion acetate được vẽ theo ba cách. Bên trái, dạng thứ nhất có một nhóm methyl nối với một carbon carboxyl, với một liên kết đôi tới oxygen phía trên và một liên kết đơn tới oxygen phía dưới, thứ mang điện tích âm. Một mũi tên cong cho thấy một cặp electron đang di chuyển. Một mũi tên hai đầu nối nó với dạng thứ hai, ảnh phản chiếu, với liên kết đôi và điện tích âm đổi chỗ giữa hai oxygen. Bên phải, sau một dấu bằng, ion thật được vẽ với hai liên kết một phần bằng nhau, mỗi oxygen mang nửa điện tích âm, ghi là delta trừ. Một chú thích viết không dạng nào là thật: điện tích được trải ra cả hai oxygen."}
-Ion acetate. Hai dạng bên trái chỉ khác nhau ở oxygen nào giữ liên kết đôi và điện tích; mũi tên cong theo cặp electron di chuyển giữa chúng. Mũi tên hai đầu nghĩa là ion thật là một bản pha trộn của cả hai. Bên phải là ion thật ấy: hai liên kết carbon-oxygen là như nhau, và mỗi oxygen mang nửa điện tích âm.
+::: figure fig:f3-06-resonance-acetate {fig=f3-06-resonance-acetate width=0.95 alt="Ion acetate được vẽ theo ba cách. Bên trái, dạng thứ nhất có một nhóm methyl nối với một carbon carboxyl, với một liên kết đôi tới oxygen phía trên và một liên kết đơn tới oxygen phía dưới, thứ mang điện tích âm. Hai mũi tên cong cho thấy các cặp electron đang di chuyển: một từ một cặp electron riêng của oxygen phía dưới vào liên kết của nó, một từ liên kết đôi lên oxygen phía trên. Một mũi tên hai đầu nối nó với dạng thứ hai, ảnh phản chiếu, với liên kết đôi và điện tích âm đổi chỗ giữa hai oxygen. Bên phải, sau một dấu bằng, ion thật được vẽ với hai liên kết một phần bằng nhau, mỗi oxygen mang nửa điện tích âm, ghi là delta trừ. Một chú thích viết không dạng nào là thật: điện tích được trải ra cả hai oxygen."}
+Ion acetate. Hai dạng bên trái chỉ khác nhau ở oxygen nào giữ liên kết đôi và điện tích; các mũi tên cong theo các cặp electron di chuyển giữa chúng. Mũi tên hai đầu nghĩa là ion thật là một bản pha trộn của cả hai. Bên phải là ion thật ấy: hai liên kết carbon-oxygen là như nhau, và mỗi oxygen mang nửa điện tích âm.
 :::
 
 Mũi tên cong trong hình là công cụ của cả tập sách. Nó bắt đầu từ một cặp electron và chỉ tới nơi cặp ấy di chuyển. Một cặp electron riêng hay một cặp liên kết là đuôi; đầu mũi tên cho thấy chỗ ở mới của cặp. Ở đây một mũi tên biến liên kết đôi phía trên thành một cặp electron riêng trên oxygen phía trên, và một mũi tên thứ hai biến cặp electron riêng phía dưới thành liên kết đôi mới. Theo các mũi tên và bức tranh bên trái trở thành bức bên phải. Các electron di chuyển trên giấy; trong ion thật chúng được trải ra khắp cả nhóm cùng lúc.

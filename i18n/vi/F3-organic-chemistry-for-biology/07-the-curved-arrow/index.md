@@ -1,7 +1,7 @@
 ---
 title: Mũi tên cong
 source: content/F3-organic-chemistry-for-biology/07-the-curved-arrow/index.md
-source_hash: ffe34a82
+source_hash: 936c906d
 translator: agent:f3-ch07
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu trả lời kh
 
 Đường đi qua chương nằm trong @fig:f3-07-chapter-map. Nó bắt đầu với chính mũi tên và điều nó nghĩa là. Rồi nó gọi tên hai đối tác của mọi bước phân cực, nucleophile và electrophile. Nó cho thấy một mũi tên tạo và phá một liên kết ra sao, và cách giữ điện tích cân bằng. Nó đặt mũi tên cong bên cạnh hai mũi tên khác mà bạn đã gặp, để ba cái không lẫn vào nhau. Nó liệt kê các quy tắc cấm một mũi tên sai. Nó kết thúc bằng việc đọc cả cơ chế, một bước và hai bước. Hãy đọc các mục theo thứ tự, vì mỗi mục dùng mục trước nó.
 
-::: figure fig:f3-07-chapter-map {fig=f3-07-chapter-map width=0.95 alt="Một con đường với sáu chặng, từ trái sang phải. Mũi tên theo các electron, một mũi tên cong đơn. Nucleophile và electrophile, một chấm đầy gặp một vòng tròn rỗng. Một liên kết được tạo và một liên kết bị phá, một mũi tên tạo một liên kết và một mũi tên phá một liên kết. Ba mũi tên, ba nghĩa, một mũi tên cong trên một mũi tên hai đầu trên một cặp mũi tên nửa cân bằng. Các quy tắc cấm một mũi tên sai, một dấu tick bên cạnh một dấu chéo. Đọc một cơ chế, hai bước nối nhau với một chỗ lõm giữa chúng. Chặng cuối được vẽ lớn hơn một chút."}
+::: figure fig:f3-07-chapter-map {fig=f3-07-chapter-map width=0.95 alt="Một con đường với sáu chặng, từ trái sang phải. Mũi tên theo các electron, một mũi tên cong đơn. Nucleophile và electrophile, một chấm đầy gặp một vòng tròn rỗng. Một liên kết được tạo và một liên kết bị phá, một mũi tên tạo một liên kết và một mũi tên phá một liên kết. Ba mũi tên, ba nghĩa, một mũi tên cong trên một mũi tên hai đầu trên một cặp mũi tên nửa cân bằng. Các quy tắc cấm một mũi tên sai, một dấu tick bên cạnh một dấu chéo. Đọc một cơ chế, hai bước nối nhau với một chỗ lõm giữa chúng. Chặng cuối được vẽ bằng màu nhấn."}
 Sáu chặng. Đầu tiên là mũi tên và nghĩa duy nhất của nó: một cặp electron đang dời. Rồi hai đối tác, nucleophile giàu electron và electrophile nghèo electron. Rồi mũi tên lúc làm việc, tạo một liên kết và phá một liên kết khác, với điện tích được giữ cân bằng. Rồi mũi tên cong đặt cạnh mũi tên cộng hưởng và các mũi tên cân bằng, để ba cái tách biệt. Rồi các quy tắc loại bỏ một mũi tên sai. Cuối cùng, một cơ chế trọn đọc từng bước.
 :::
 

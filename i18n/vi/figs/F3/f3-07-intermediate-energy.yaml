@@ -1,9 +1,10 @@
-# F3, Chapter 7, fig:intermediate-energy. Energy along the reaction for one step and two.
-"progress": "tiến trình"
+# F3, Chapter 7, fig:f3-07-intermediate-energy.
 "energy": "năng lượng"
+"progress": "tiến trình"
 "one step": "một bước"
+"two steps": "hai bước"
 "the barrier": "hàng rào"
 "start": "ban đầu"
 "product": "sản phẩm"
-"two steps": "hai bước"
-"reactive intermediate": "chất trung gian"
+"the\\\\intermediate": "chất\\\\trung gian"
+"the intermediate rests in the dip; it does not last,\\\\because the peaks on each side are easy to cross": "chất trung gian nghỉ trong vũng; nó không tồn tại lâu,\\\\vì các đỉnh ở mỗi phía dễ vượt qua"

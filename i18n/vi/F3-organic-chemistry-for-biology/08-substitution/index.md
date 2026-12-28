@@ -1,12 +1,12 @@
 ---
 title: Phản ứng thế
 source: content/F3-organic-chemistry-for-biology/08-substitution/index.md
-source_hash: 764691d7
+source_hash: 3479c9e4
 translator: agent:f3-ch08
 reviewed_by: ""
 ---
 
-::: figure fig:f3-08-opening-plate {fig=f3-08-opening-plate width=1 alt="Bên trái một phân tử tên là S-adenosylmethionine, SAM, được vẽ phác. Nguyên tử lưu huỳnh của nó mang một điện tích dương và nối ba nhóm: một nhóm methyl vẽ là một carbon nhỏ với ba hydrogen, một nhóm adenosyl lớn vẽ là một hộp, và một mạch vẽ là một hộp thứ hai. Một chất ái nhân, một oxygen có một cặp electron riêng trên một phân tử nhỏ, nằm bên phải nhóm methyl, ở phía đối diện với lưu huỳnh. Một mũi tên cong chạy từ cặp electron riêng của oxygen tới carbon methyl, và một mũi tên cong thứ hai chạy từ liên kết carbon-lưu huỳnh lên lưu huỳnh. Bên phải, sau một mũi tên phản ứng, các sản phẩm được vẽ: nhóm methyl nay nối với oxygen của phân tử nhỏ, và lưu huỳnh nay trung hoà với chỉ hai nhóm, ghi nhãn S-adenosylhomocysteine. Một chú thích viết một nhóm methyl đổi chủ, trong một bước duy nhất."}
+::: figure fig:f3-08-opening-plate {fig=f3-08-opening-plate width=1 alt="Bên trái một phân tử tên là S-adenosylmethionine, SAM, được vẽ phác. Nguyên tử lưu huỳnh của nó mang một điện tích dương và nối ba nhóm: một nhóm methyl vẽ là một carbon nhỏ với ba hydrogen, một nhóm adenosyl lớn vẽ là một hộp, và một mạch vẽ là một hộp thứ hai. Một chất ái nhân, một oxygen có một cặp electron riêng và một điện tích âm trên một phân tử nhỏ, nằm bên phải nhóm methyl, ở phía đối diện với lưu huỳnh. Một mũi tên cong chạy từ cặp electron riêng của oxygen tới carbon methyl, và một mũi tên cong thứ hai chạy từ liên kết carbon-lưu huỳnh lên lưu huỳnh. Bên phải, sau một mũi tên phản ứng, các sản phẩm được vẽ: nhóm methyl nay nối với oxygen của phân tử nhỏ, và lưu huỳnh nay trung hoà với chỉ hai nhóm, ghi nhãn S-adenosylhomocysteine. Một chú thích viết một nhóm methyl đổi chủ, trong một bước duy nhất."}
 Trong một tế bào một nhóm nhỏ gồm ba hydrogen trên một carbon, một nhóm methyl, được chuyền từ phân tử này sang phân tử khác hàng nghìn lần mỗi giây. Chất mang là một phân tử tên là S-adenosylmethionine, hay SAM, mà tế bào làm từ amino acid methionine và từ ATP [@mcmurry2016]. SAM giữ nhóm methyl của nó trên một lưu huỳnh mang một điện tích dương, và điện tích ấy khiến nhóm methyl sẵn sàng rời đi. Một chất ái nhân tới từ phía xa, lấy nhóm methyl, và phần còn lại của SAM ra đi. Một nhóm đã đổi chủ. Chương này nói về bước ấy.
 :::
 
@@ -38,7 +38,7 @@ Trả lời bốn câu này trước. Nếu một câu trả lời chưa tới, 
 
 Đường qua chương ở @fig:f3-08-chapter-map. Nó bắt đầu với chính bước ấy, một nhóm đổi lấy một nhóm khác tại một carbon. Rồi nó gọi tên nhóm rời đi và hỏi điều gì làm nên một nhóm tốt. Nó vẽ hai lối phản ứng có thể đi, một bước và hai bước, và cho thấy vì sao lối một bước lật carbon lại. Nó đặt ra bốn điều quyết định lối nào một phản ứng chọn. Nó kết thúc trong tế bào, với SAM, chất cho methyl chạy phản ứng này trên DNA, protein và các phân tử nhỏ. Đọc các phần theo thứ tự, vì mỗi phần dùng phần trước.
 
-::: figure fig:f3-08-chapter-map {fig=f3-08-chapter-map width=0.95 alt="Một đường với bảy trạm, từ trái sang phải. Một nhóm đổi lấy một nhóm khác, một carbon với một nhóm được đổi. Nhóm rời, một nhóm ra đi với một cặp chấm. Phản ứng thế một bước, một mũi tên vào và một mũi tên ra cùng nhau. Nghịch đảo carbon, ba liên kết lật như một cây dù. Phản ứng thế hai bước, một carbon dương phẳng giữa hai mũi tên. Điều gì quyết định lối đi, một biển chỉ đường nhỏ với bốn nhãn. Chất cho methyl của tế bào, một lưu huỳnh trao một nhóm methyl. Trạm cuối vẽ lớn hơn một chút."}
+::: figure fig:f3-08-chapter-map {fig=f3-08-chapter-map width=0.95 alt="Một đường với bảy trạm, từ trái sang phải. Một nhóm đổi lấy một nhóm khác, một carbon với một nhóm được đổi. Nhóm rời, một nhóm ra đi với một cặp chấm. Phản ứng thế một bước, một mũi tên vào và một mũi tên ra cùng nhau. Nghịch đảo carbon, ba liên kết lật như một cây dù. Phản ứng thế hai bước, một carbon dương phẳng giữa hai mũi tên. Điều gì quyết định lối đi, một biển chỉ đường nhỏ với bốn nhãn. Chất cho methyl của tế bào, một lưu huỳnh trao một nhóm methyl. Trạm cuối được vẽ bằng màu nhấn."}
 Bảy trạm. Trước hết là bước ấy: một nhóm trên một carbon đổi lấy một nhóm khác. Rồi nhóm rời đi, và điều gì làm nên một nhóm tốt. Rồi lối một bước, cả hai liên kết đổi cùng nhau, và cú lật carbon mà nó ép. Rồi lối hai bước, qua một carbon dương phẳng. Rồi bốn điều lái phản ứng, carbon, nhóm rời, chất ái nhân và dung môi. Cuối cùng, chất cho methyl SAM, chạy phản ứng khắp tế bào.
 :::
 

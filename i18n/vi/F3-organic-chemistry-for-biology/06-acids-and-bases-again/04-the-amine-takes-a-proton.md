@@ -16,7 +16,7 @@ Nhóm kia trên glycine là amine, $\mathrm{-NH_2}$. Một amine là một base:
 
 @fig:f3-06-amine-base theo bước này cho methylamine, $\mathrm{CH_3NH_2}$. Mũi tên cong bắt đầu từ cặp electron riêng trên nitrogen và chỉ tới proton. Cặp ấy trở thành liên kết $\mathrm{N-H}$ mới, và sản phẩm là ion methylammonium, $\mathrm{CH_3NH_3^+}$, thứ mang điện tích dương.
 
-::: figure fig:f3-06-amine-base {fig=f3-06-amine-base width=0.9 alt="Bên trái, một phân tử methylamine, viết H3C nối với NH2, với một cặp electron riêng vẽ thành hai chấm trên nitrogen. Một mũi tên cong chạy từ cặp electron riêng tới một proton gần đó, một vòng tròn nhỏ ghi H cộng. Một mũi tên phản ứng chỉ sang phải. Bên phải là sản phẩm, ion methylammonium, viết H3C nối với NH3 với một điện tích cộng. Một chú thích viết cặp electron riêng của nitrogen nhận proton; ion ammonium tạo thành có pKa 10.6."}
+::: figure fig:f3-06-amine-base {fig=f3-06-amine-base width=0.9 alt="Bên trái, một phân tử methylamine, viết H3C nối với NH2, với một cặp electron riêng vẽ thành hai chấm trên nitrogen. Một mũi tên cong chạy từ cặp electron riêng tới một proton gần đó, một vòng tròn nhỏ ghi H cộng. Một mũi tên phản ứng chỉ sang phải. Bên phải là sản phẩm, ion methylammonium, viết H3C nối với NH3 với một điện tích cộng. Một chú thích viết cặp electron riêng của nitrogen nhận proton; ion ammonium tạo thành có pKa 10,6."}
 Methylamine như một base. Cặp electron riêng trên nitrogen nhận proton, thể hiện bằng mũi tên cong, và liên kết mới tạo ra ion methylammonium với điện tích dương của nó. Độ mạnh base của một amine được đọc từ pKa của ion ammonium này: methylammonium có pKa 10,6.
 :::
 

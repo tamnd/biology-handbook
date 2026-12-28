@@ -1,50 +1,49 @@
-"""F3, Chapter 7, fig:chapter-map. The six stops of the chapter."""
+"""F3, Chapter 7, fig:f3-07-chapter-map. The six stops of the chapter, from one curved arrow to a whole mechanism."""
 
-from _f3_07 import CODE, cross_mark, push, tick_mark, w  # noqa: F401
+from _f3_07 import two_peaks
+from _f3_kit import CODE, Part, both, chapter_map, dots, inch, push, tick  # noqa: F401
 from bhb.figlib import figure
 
-STOPS = [
-    (1.0, "The arrow and\nits electrons"),
-    (3.0, "Nucleophile and\nelectrophile"),
-    (5.1, "A bond made\nand broken"),
-    (7.1, "Three arrows,\nthree meanings"),
-    (9.1, "Rules for a\nwrong arrow"),
-    (11.1, "Reading a\nmechanism"),
-]
 
-ALT = ("A path with six stops, left to right. The arrow that follows the electrons, a single curved arrow. The"
-       " nucleophile and the electrophile, a full dot meeting an empty circle. A bond made and a bond broken, one"
-       " arrow forming a bond and one breaking a bond. Three arrows, three meanings, a curved arrow above a"
-       " double-headed arrow above a pair of equilibrium half-arrows. Rules that forbid a wrong arrow, a tick beside"
-       " a cross. Reading a mechanism, two linked steps with a dip between them. The last stop is drawn a little"
-       " larger.")
+@figure("f3-07-chapter-map", size=(5.02, 1.7),
+        alt="A path with six stops, left to right. The arrow that follows the electrons, a single curved arrow."
+            " The nucleophile and the electrophile, a full dot meeting an empty circle. A bond made and a bond"
+            " broken, one arrow forming a bond and one breaking a bond. Three arrows, three meanings, a curved"
+            " arrow above a double-headed arrow above a pair of equilibrium half-arrows. Rules that forbid a wrong"
+            " arrow, a tick beside a cross. Reading a mechanism, two linked steps with a dip between them. The"
+            " last stop is drawn in the accent colour.")
+def draw_chapter_map(c):
+    inch(c)
+    def one(p, color):
+        dots(p, (-0.18, -0.06), 90, "ink")
+        push(p, (-0.16, 0.0), (0.19, -0.02), bend=0.12, width=1.3)
 
+    def meet(p, color):
+        p.circle((-0.16, -0.05), 0.07, fill="ink", color="ink")
+        p.circle((0.16, -0.05), 0.07, fill="white", color="ink", width=1.0)
+        push(p, (-0.14, 0.05), (0.14, 0.04), bend=0.09, width=1.0)
 
-@figure("f3-07-chapter-map", size=(w(0.95), 2.5), aspect="auto", alt=ALT)
-def chapter_map(c):
-    y = 1.3
-    c.path([(0.4, y), (11.7, y)], color="light", width=1.2)
-    for i, (x, label) in enumerate(STOPS):
-        r = 0.42 if i < 5 else 0.52
-        c.circle((x, y), r, color="ink", width=0.9, fill="white")
-        c.text((x, y - r - 0.34), label.replace("\n", " "), pos="center", size="footnotesize", color="ink")
-        if i < len(STOPS) - 1:
-            c.arrow((x + r + 0.04, y), (STOPS[i + 1][0] - r - 0.08, y), color="muted", width=0.8)
-    # stop 1: a single curved arrow
-    push(c, (0.78, y - 0.05), (1.0, y + 0.2), (1.22, y - 0.02), color="accent", width=0.7)
-    # stop 2: a full dot meeting an empty circle
-    c.point((2.82, y), color="ink", r=2.0)
-    c.circle((3.2, y), 0.1, color="ink", width=0.7, fill="white")
-    # stop 3: a bond made and a bond broken
-    c.path([(4.82, y - 0.1), (4.82, y + 0.12)], color="ink", width=0.9)
-    c.path([(5.3, y - 0.1), (5.3, y + 0.12)], color="muted", width=0.9, dash="dashed")
-    # stop 4: three stacked arrows
-    for dy in (0.13, 0.0, -0.13):
-        c.path([(6.9, y + dy), (7.3, y + dy)], color="accent", width=0.6,
-               arrow="->" if dy > 0 else ("<->" if dy == 0 else ""))
-    # stop 5: a tick beside a cross
-    tick_mark(c, 8.92, y, s=0.12)
-    cross_mark(c, 9.28, y, s=0.1)
-    # stop 6: two linked steps with a dip
-    c.spline([(10.74, y - 0.14), (10.98, y + 0.14), (11.1, y - 0.06), (11.22, y + 0.14), (11.46, y - 0.14)],
-             color="ink", width=0.8)
+    def swap(p, color):
+        p.text((-0.2, -0.08), "N", pos="center")
+        p.text((0.02, -0.08), "C", pos="center")
+        p.text((0.23, -0.08), "X", pos="center")
+        p.segment((0.08, -0.08), (0.17, -0.08), width=1.1)
+        push(p, (-0.19, 0.0), (0.0, 0.0), bend=0.07, width=0.9)
+        push(p, (0.13, -0.05), (0.25, 0.0), bend=0.06, width=0.9)
+
+    def three(p, color):
+        push(p, (-0.18, 0.08), (0.18, 0.08), bend=0.09, width=1.1)
+        p.arrow((-0.18, 0.0), (0.18, 0.0), width=1.0, both=True)
+        p.arrow((-0.18, -0.1), (0.18, -0.1), width=0.9)
+        p.arrow((0.18, -0.165), (-0.18, -0.165), width=0.9)
+
+    def judge(p, color):
+        tick(p, (-0.12, 0), 0.08)
+        tick(p, (0.13, 0), 0.08, good=False)
+
+    def dip(p, color):
+        two_peaks(Part(p, (-0.24, -0.18)), 0.48, 0.38, 0.4)
+
+    chapter_map(c, [("The arrow|follows the|electrons", one), ("Nucleophile|and|electrophile", meet), ("A bond made|and a bond|broken", swap),
+                    ("Three arrows,|three|meanings", three), ("Rules that|forbid a|wrong arrow", judge), ("Reading a|mechanism", dip)],
+                width=5.02, r=0.33)

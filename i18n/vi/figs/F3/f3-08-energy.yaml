@@ -1,8 +1,11 @@
-# F3, Chapter 8, fig:energy. Energy along the two paths.
+# F3, Chapter 8, fig:f3-08-energy.
 "energy": "năng lượng"
 "reaction progress": "tiến trình phản ứng"
-"one transition state": "một trạng thái chuyển tiếp"
 "one step": "một bước"
+"two steps": "hai bước"
+"one transition state": "một trạng thái chuyển tiếp"
+"start": "ban đầu"
+"product": "sản phẩm"
 "the slow step": "bước chậm"
 "carbocation": "carbocation"
-"two steps": "hai bước"
+"the one-step path climbs one hill; the two-step path\\\\climbs two, and rests at the carbocation between them": "lối một bước leo một ngọn đồi; lối hai bước\\\\leo hai ngọn, và nghỉ ở carbocation giữa chúng"
