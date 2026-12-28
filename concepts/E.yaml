@@ -55,19 +55,19 @@
   term:
     en: sexual selection
     vi: chọn lọc giới tính
-  home: E1/09-sexual-selection
+  home: E1/09-sexual-selection/02-contests-and-choice
   prerequisites: [natural-selection]
 - id: sexual-dimorphism
   term:
     en: sexual dimorphism
     vi: dị hình giới tính
-  home: E1/09-sexual-selection
+  home: E1/09-sexual-selection/02-contests-and-choice
   prerequisites: [sexual-selection]
 - id: parental-investment
   term:
     en: parental investment
     vi: đầu tư của cha mẹ
-  home: E1/09-sexual-selection
+  home: E1/09-sexual-selection/03-who-is-in-short-supply
   prerequisites: [sexual-selection]
 - id: operational-sex-ratio
   term:
@@ -75,7 +75,7 @@
     vi: tỉ lệ giới tính hữu dụng
   forms:
     en: [operational sex ratios]
-  home: E1/09-sexual-selection
+  home: E1/09-sexual-selection/03-who-is-in-short-supply
   prerequisites: [sexual-selection]
 - id: costly-signal
   term:
@@ -83,7 +83,7 @@
     vi: tín hiệu tốn kém
   forms:
     en: [costly signals]
-  home: E1/09-sexual-selection
+  home: E1/09-sexual-selection/04-direct-gains-and-costly-signals
   prerequisites: [sexual-selection]
 - id: fisher-process
   term:
@@ -91,19 +91,19 @@
     vi: quá trình Fisher
   forms:
     en: [Fisherian runaway]
-  home: E1/09-sexual-selection
+  home: E1/09-sexual-selection/05-trait-and-preference-together
   prerequisites: [sexual-selection]
 - id: sensory-bias
   term:
     en: sensory bias
     vi: thiên lệch giác quan
-  home: E1/09-sexual-selection
+  home: E1/09-sexual-selection/05-trait-and-preference-together
   prerequisites: [sexual-selection]
 - id: sperm-competition
   term:
     en: sperm competition
     vi: cạnh tranh tinh trùng
-  home: E1/09-sexual-selection
+  home: E1/09-sexual-selection/08-sexual-selection-across-scales
   prerequisites: [sexual-selection]
 - id: allele-frequency
   term:
@@ -329,7 +329,7 @@
   term:
     en: parthenogenesis
     vi: trinh sản
-  home: E1/10-why-sex
+  home: E1/10-why-sex/01-lives-without-males
   prerequisites: [meiosis, asexual-reproduction]
 - id: cost-of-sex
   term:
@@ -337,37 +337,37 @@
     vi: cái giá của sinh sản hữu tính
   forms:
     en: [costs of sex]
-  home: E1/10-why-sex
+  home: E1/10-why-sex/02-the-price-of-sons
   prerequisites: [fitness]
 - id: mullers-ratchet
   term:
     en: Muller's ratchet
     vi: bánh cóc Muller
-  home: E1/10-why-sex
+  home: E1/10-why-sex/04-the-ratchet
   prerequisites: [mutation, natural-selection]
 - id: red-queen-hypothesis
   term:
     en: Red Queen hypothesis
     vi: giả thuyết Nữ hoàng Đỏ
-  home: E1/10-why-sex
+  home: E1/10-why-sex/06-a-moving-target
   prerequisites: [natural-selection]
 - id: altruism
   term:
     en: altruism
     vi: hành vi vị tha
-  home: E1/11-cooperation-and-conflict
+  home: E1/11-cooperation-and-conflict/01-a-helper-who-pays
   prerequisites: [fitness]
 - id: relatedness
   term:
     en: relatedness
     vi: hệ số họ hàng
-  home: E1/11-cooperation-and-conflict
+  home: E1/11-cooperation-and-conflict/02-counting-shared-copies
   prerequisites: [altruism]
 - id: biological-species
   term:
     en: biological species
     vi: loài sinh học
-  home: E1/12-one-species-becomes-two
+  home: E1/12-one-species-becomes-two/01-two-frogs-in-one-pond
   prerequisites: [common-descent]
 - id: prezygotic-barrier
   term:
@@ -375,7 +375,7 @@
     vi: cách li trước hợp tử
   forms:
     en: [prezygotic barriers]
-  home: E1/12-one-species-becomes-two
+  home: E1/12-one-species-becomes-two/02-barriers-one-after-another
   prerequisites: [biological-species]
 - id: postzygotic-barrier
   term:
@@ -383,13 +383,13 @@
     vi: cách li sau hợp tử
   forms:
     en: [postzygotic barriers]
-  home: E1/12-one-species-becomes-two
+  home: E1/12-one-species-becomes-two/02-barriers-one-after-another
   prerequisites: [biological-species]
 - id: allopatric-speciation
   term:
     en: allopatric speciation
     vi: hình thành loài khác khu vực địa lí
-  home: E1/12-one-species-becomes-two
+  home: E1/12-one-species-becomes-two/03-a-sea-cut-in-two
   prerequisites: [biological-species]
 - id: isolation-index
   term:
@@ -397,13 +397,13 @@
     vi: chỉ số cách li
   forms:
     en: [isolation indices]
-  home: E1/12-one-species-becomes-two
+  home: E1/12-one-species-becomes-two/04-flies-on-two-foods
   prerequisites: [prezygotic-barrier]
 - id: sympatric-speciation
   term:
     en: sympatric speciation
     vi: hình thành loài cùng khu vực địa lí
-  home: E1/12-one-species-becomes-two
+  home: E1/12-one-species-becomes-two/06-a-new-species-in-a-field
   prerequisites: [biological-species, polyploidy]
 - id: clade
   term:
