@@ -35,7 +35,7 @@ You divide the mass of the Earth, about $\qty{6e24}{kg}$, by the mass of one bac
 :::
 
 ::: answer chk:f1-12-44-hours
-$t = 132 \times \qty{20}{min} = \qty{2640}{min} = \qty{44}{h}$, about 1.8 days. Most of the final mass appears in the last stretch because each doubling adds as much mass as everything grown before it, so the clump is still tiny for most of the climb and then leaps to the full size in the last few doublings.
+$t = 132 \times \qty{20}{min} = \qty{2640}{min} = \qty{44}{h}$, about 1.8 days. Most of the final mass appears in the last stretch because each doubling adds as much mass as everything grown before it, so the clump is still tiny next to the Earth for most of the climb and then leaps to the full size in the last few doublings.
 :::
 
 ::: answer chk:f1-12-why-not
