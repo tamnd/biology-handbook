@@ -1,7 +1,7 @@
 ---
 title: Hạt, sợi và nhiễm sắc thể
 source: content/C1-cell-biology/07-the-nucleus/04-beads-fibres-and-chromosomes.md
-source_hash: 59c0a4a8
+source_hash: c955e728
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Sợi dây các hạt không cứ nằm căng ra. Nó cuộn và gấp vào chí
 
 Chất nhiễm sắc được gấp chặt tới đâu thì không giống nhau ở mọi nơi, cũng không giống nhau ở mọi lúc. Trong một tế bào không phân chia, phần lớn chất nhiễm sắc được gấp lỏng, mở đủ để tế bào đọc. Một phần của nó được gói chặt hơn nhiều thành các khối đặc. Chất nhiễm sắc đặc, gấp chặt được gọi là **_heterochromatin_** (chất nhiễm sắc đóng chặt), và chất nhiễm sắc mở, gấp lỏng được gọi là *euchromatin* (chất nhiễm sắc mở). @sec:the-same-book-different-pages cho thấy vì sao sự khác nhau này quan trọng: nó là cách chính mà một tế bào đánh dấu trang nào mở để đọc và trang nào đóng.
 
-Khi một tế bào sắp phân chia, nó gấp chất nhiễm sắc chặt hơn bất kì lúc nào khác, cho tới khi mỗi sợi dài trở thành một thanh ngắn, mập. Các thanh này là các nhiễm sắc thể mà bạn có thể nhìn thấy dưới kính hiển vi, và trong một tế bào cơ thể người có 46 cái, trong 23 cặp tương xứng. @fig:c1-07-human-karyotype cho thấy một bộ đầy đủ. Bộ máy gấp một sợi thành một thanh, và các vòng nó tạo ra, thuộc về @sec:packing-for-the-journey trong Tập C10 và chương về sự phân chia, @sec:one-cell-becomes-two. Ở đây ta chỉ cần kết quả cuối, và nó gói chặt tới đâu.
+Khi một tế bào sắp phân chia, nó gấp chất nhiễm sắc chặt hơn bất kì lúc nào khác, cho tới khi mỗi sợi dài trở thành một thanh ngắn, mập. Các thanh này là các nhiễm sắc thể mà bạn có thể nhìn thấy dưới kính hiển vi, và trong một tế bào cơ thể người có 46 cái, trong 23 cặp tương xứng. @fig:c1-07-human-karyotype cho thấy một bộ đầy đủ. Bộ máy gấp một sợi thành một thanh, và các vòng nó tạo ra, thuộc về Tập C10 và chương về sự phân chia, @sec:one-cell-becomes-two. Ở đây ta chỉ cần kết quả cuối, và nó gói chặt tới đâu.
 
 ::: figure fig:c1-07-human-karyotype {fig=c1-07-human-karyotype width=0.85 alt="46 nhiễm sắc thể của một tế bào cơ thể người, mỗi cái là một thanh ngắn có vạch, xếp thành 23 cặp đánh số từ lớn nhất tới nhỏ nhất, với hai nhiễm sắc thể giới tính ở cuối. Mỗi nhiễm sắc thể thắt lại ở một điểm và cho thấy một hoa văn gồm các vạch sáng và tối."}
 46 nhiễm sắc thể của một tế bào cơ thể người, cô đặc nhất, trong khi phân chia. Chúng đến thành 23 cặp, mỗi cặp một cái từ mỗi bố mẹ. Mỗi cái là một sợi DNA đã gấp. Vào những lúc khác các sợi mở ra và không thể phân biệt bằng mắt.

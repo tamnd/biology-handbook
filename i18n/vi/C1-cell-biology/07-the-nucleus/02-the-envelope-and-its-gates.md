@@ -1,7 +1,7 @@
 ---
 title: Màng bao và các cổng của nó
 source: content/C1-cell-biology/07-the-nucleus/02-the-envelope-and-its-gates.md
-source_hash: a4f6de79
+source_hash: 4e42336d
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Ngay bên trong màng trong là một lưới protein mịn gọi là [*lamina*]
 
 ## Hàng nghìn cổng
 
-Một bức tường không có cửa sẽ vô dụng, vì DNA phải được đọc, và những thứ đọc nó được làm ra bên ngoài, trong tế bào chất. Cho nên màng bao bị xuyên thủng bởi các cổng. Tại mỗi cổng, màng trong và màng ngoài nối lại quanh một kênh, và kênh được lấp đầy bởi một vòng protein lớn. Vòng này là một [[nuclear pore complex>]] (phức hợp lỗ nhân), chủ đề của @sec:the-nuclear-pore trong Tập C6. Ở đây ta chỉ cần biết bố cục của nó và cái gì đi qua nó.
+Một bức tường không có cửa sẽ vô dụng, vì DNA phải được đọc, và những thứ đọc nó được làm ra bên ngoài, trong tế bào chất. Cho nên màng bao bị xuyên thủng bởi các cổng. Tại mỗi cổng, màng trong và màng ngoài nối lại quanh một kênh, và kênh được lấp đầy bởi một vòng protein lớn. Vòng này là một [[nuclear pore complex>]] (phức hợp lỗ nhân), một chủ đề của Tập C6. Ở đây ta chỉ cần biết bố cục của nó và cái gì đi qua nó.
 
 Mỗi lỗ được dựng từ khoảng ba mươi loại protein, gọi là *nucleoporin*, có mặt với nhiều bản sao, cho nên một lỗ chứa tất cả vài trăm chuỗi protein [@ori2013]. Chúng được đặt thành một vòng với kiểu lặp tám lần: cùng một khối bộ phận lặp lại tám lần quanh kênh, như các nan của một bánh xe [@mmegias]. Giữa vòng không phải một lỗ hổng mở. Nó được lấp bằng một mớ đầu protein lỏng lẻo hoạt động như một cái sàng.
 
@@ -32,7 +32,7 @@ Cái sàng lọc theo kích thước và theo địa chỉ. @fig:c1-07-pore-sort
 Ba trường hợp tại một lỗ. Các phân tử nhỏ qua tự do. Một phân tử lớn không có địa chỉ bị giữ lại. Cũng phân tử đó, mang một địa chỉ và một chất vận chuyển, được cho qua.
 :::
 
-Các phân tử nhỏ, như nước, muối và các protein nhỏ, tự lọt qua cái sàng bằng khuếch tán. Mức dễ qua giảm khi phân tử lớn lên. Theo một quy tắc thô, một phân tử nặng hơn khoảng 40 tới 60 kilodalton thì không tự qua được [@mmegias]. Đó vẫn là một protein nhỏ. Phần lớn protein và tất cả các khối hàng lớn phải vào hay ra khỏi nhân đều nặng hơn thế nhiều. Chúng chỉ qua được nếu mang một địa chỉ, một nhãn ngắn trên protein, và một protein vận chuyển đọc nhãn rồi dắt khối hàng qua cái sàng. Chiều của dòng đi lại này, vào hay ra, và các chất vận chuyển tạo ra nó, là chủ đề của @sec:the-gate-of-the-nucleus trong Tập C2. Với chương này điểm cần nhớ thì đơn giản: cổng mở cho cái nhỏ và kén chọn với cái lớn.
+Các phân tử nhỏ, như nước, muối và các protein nhỏ, tự lọt qua cái sàng bằng khuếch tán. Mức dễ qua giảm khi phân tử lớn lên. Theo một quy tắc thô, một phân tử nặng hơn khoảng 40 tới 60 kilodalton thì không tự qua được [@mmegias]. Đó vẫn là một protein nhỏ. Phần lớn protein và tất cả các khối hàng lớn phải vào hay ra khỏi nhân đều nặng hơn thế nhiều. Chúng chỉ qua được nếu mang một địa chỉ, một nhãn ngắn trên protein, và một protein vận chuyển đọc nhãn rồi dắt khối hàng qua cái sàng. Chiều của dòng đi lại này, vào hay ra, và các chất vận chuyển tạo ra nó, là một chủ đề của Tập C2. Với chương này điểm cần nhớ thì đơn giản: cổng mở cho cái nhỏ và kén chọn với cái lớn.
 
 ::: example ex:count-pores (Có bao nhiêu cổng trong một nhân?)
 Trên màng bao, các lỗ cách nhau khoảng 11 trên mỗi micrômét vuông [@mmegias]. Lấy một nhân rộng khoảng \qty{10}{\micro m}, cho nên bán kính của nó là \qty{5}{\micro m}. Diện tích mặt của một quả cầu là $4\pi r^2$:

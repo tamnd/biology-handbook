@@ -12,7 +12,7 @@ Just inside the inner membrane lies a fine mesh of proteins called the [lamina]{
 
 ## Thousands of gates
 
-A wall with no doors would be useless, because the DNA must be read, and the things that read it are made outside, in the cytoplasm. So the envelope is pierced by gates. At each gate the inner and the outer membrane join around a channel, and the channel is filled by a large ring of proteins. This ring is a [[nuclear pore complex>]], the subject of @sec:the-nuclear-pore in Volume C6. Here we need only its plan and what passes through it.
+A wall with no doors would be useless, because the DNA must be read, and the things that read it are made outside, in the cytoplasm. So the envelope is pierced by gates. At each gate the inner and the outer membrane join around a channel, and the channel is filled by a large ring of proteins. This ring is a [[nuclear pore complex>]], a subject of Volume C6. Here we need only its plan and what passes through it.
 
 Each pore is built from about thirty kinds of protein, called nucleoporins, present in many copies, so that one pore holds several hundred protein chains in all [@ori2013]. They are set in a ring with an eightfold pattern: the same block of parts repeats eight times around the channel, like the spokes of a wheel [@mmegias]. The middle of the ring is not an open hole. It is filled with a loose tangle of protein ends that acts as a sieve.
 
@@ -28,7 +28,7 @@ The sieve sorts by size and by address. @fig:c1-07-pore-sorting shows the rule.
 Three cases at one pore. Small molecules pass freely. A large molecule with no address is held back. The same molecule, carrying an address and a carrier, is let through.
 :::
 
-Small molecules, such as water, salts and small proteins, slip through the sieve on their own by diffusion. The ease of passage falls as the molecule grows. By a rough rule, a molecule heavier than about 40 to 60 kilodaltons does not cross on its own [@mmegias]. That is still a small protein. Most of the proteins and all of the large cargoes that must enter or leave the nucleus are far heavier. They cross only if they carry an address, a short label on the protein, and a carrier protein reads the label and walks the cargo through the sieve. The direction of this traffic, in or out, and the carriers that give it, are the subject of @sec:the-gate-of-the-nucleus in Volume C2. For this chapter the point is simple: the gate is open to the small and choosy about the large.
+Small molecules, such as water, salts and small proteins, slip through the sieve on their own by diffusion. The ease of passage falls as the molecule grows. By a rough rule, a molecule heavier than about 40 to 60 kilodaltons does not cross on its own [@mmegias]. That is still a small protein. Most of the proteins and all of the large cargoes that must enter or leave the nucleus are far heavier. They cross only if they carry an address, a short label on the protein, and a carrier protein reads the label and walks the cargo through the sieve. The direction of this traffic, in or out, and the carriers that give it, are a subject of Volume C2. For this chapter the point is simple: the gate is open to the small and choosy about the large.
 
 ::: example ex:count-pores (How many gates in one nucleus?)
 On the envelope the pores are spaced about 11 to a square micrometre [@mmegias]. Take a nucleus that is about \qty{10}{\micro m} across, so its radius is \qty{5}{\micro m}. The surface of a ball is $4\pi r^2$:

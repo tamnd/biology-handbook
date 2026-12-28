@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/C1-cell-biology/07-the-nucleus/notes.md
-source_hash: 02cb3650
+source_hash: 9ef40718
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Rằng DNA, chứ không phải protein, mang bộ chỉ dẫn, đã được ch
 
 ## Nơi ý tưởng được dùng
 
-Sự gói DNA trở lại trong tập này với sự phân chia tế bào (@sec:one-cell-becomes-two) và trong Tập C10 với sự gấp một nhiễm sắc thể để có thể di chuyển nó (@sec:packing-for-the-journey). Sự lọc tại lỗ được bàn đầy đủ trong Tập C2 (@sec:the-gate-of-the-nucleus) và Tập C6 (@sec:the-nuclear-pore). Cách một gene được bật và tắt, cái mà chương này để ở mức ý tưởng, là cả chủ đề của Tập G2. Việc đọc một gene thành một protein là Tập S19, Chương 4. Câu đố vì sao các hệ gene khác nhau nhiều đến thế về kích thước thuộc về các tập về hệ gene và về tiến hoá.
+Sự gói DNA trở lại trong tập này với sự phân chia tế bào (@sec:one-cell-becomes-two) và trong Tập C10 với sự gấp một nhiễm sắc thể để có thể di chuyển nó. Sự lọc tại lỗ được bàn đầy đủ trong Tập C2 và Tập C6. Cách một gene được bật và tắt, cái mà chương này để ở mức ý tưởng, là cả chủ đề của Tập G2. Việc đọc một gene thành một protein là Tập S19, Chương 4. Câu đố vì sao các hệ gene khác nhau nhiều đến thế về kích thước thuộc về các tập về hệ gene và về tiến hoá.
 
 ## Sách khác
 
