@@ -10,13 +10,13 @@ reviewed_by: ""
 
 1. Sự sống dùng amino acid L và phân tử đường D ở mọi nơi, và không ai chắc vì sao lại là tay đó chứ không phải tay kia. Việc sự chọn là một tai nạn thuần tuý lúc khởi đầu sự sống, hay có điều gì đó nghiêng cán cân, có quan trọng không? Bạn có thể bằng cách nào mà phân biệt được?
 2. Một thuốc thủ tính, theo một nghĩa nào đó, là hai thuốc. Một thuốc có nên luôn được bán dưới dạng một tay tinh khiết duy nhất, bất kể tốn kém, hay có những trường hợp mà một raxemat thì ổn? Bạn sẽ muốn biết gì trước khi quyết định?
-3. Mũi bạn phân biệt bạc hà lục với thì là, hai dạng ảnh gương của một phân tử, mà không cần dụng cụ nào. Việc một cơ quan cảm giác có thể đọc được một khác biệt mà một cái nhiệt kế và một cái cân không đọc được thì có ý nghĩa gì?
+3. Mũi bạn phân biệt bạc hà lục với caraway, hai dạng ảnh gương của một phân tử, mà không cần dụng cụ nào. Việc một cơ quan cảm giác có thể đọc được một khác biệt mà một cái nhiệt kế và một cái cân không đọc được thì có ý nghĩa gì?
 
-Một điều để khoe với một người bạn: cho họ ngửi một hơi bạc hà lục và một hơi thì là và hỏi hai mùi có điểm gì chung. Gần như không ai đoán rằng chúng đến từ cùng một phân tử, được dựng theo hai cách. Đó là một ô cửa nhỏ, đáng ngạc nhiên, nhìn vào tính giống bàn tay của sự sống.
+Một điều để khoe với một người bạn: cho họ ngửi một hơi bạc hà lục và một hơi caraway và hỏi hai mùi có điểm gì chung. Gần như không ai đoán rằng chúng đến từ cùng một phân tử, được dựng theo hai cách. Đó là một ô cửa nhỏ, đáng ngạc nhiên, nhìn vào tính giống bàn tay của sự sống.
 
 ## Lịch sử
 
-Tính giống bàn tay của các phân tử được phát hiện qua ánh sáng từ lâu trước khi ai thấy được một nguyên tử. Năm 1848 Louis Pasteur, khi đó là một nhà hoá học trẻ, nhìn các tinh thể của một muối của acid tartaric dưới một kính hiển vi và nhận ra rằng chúng có hai hình dạng ảnh gương của nhau. Ông phân chúng bằng tay với một cây kim nhỏ, hoà tan hai đống riêng rẽ, và tìm thấy rằng mỗi dung dịch làm quay ánh sáng phân cực về phía ngược nhau [@pasteur1848]. Đó là lần tách hai đồng phân đối quang đầu tiên, và là dấu hiệu rõ ràng đầu tiên rằng một phân tử có thể được dựng thuận tay trái hay thuận tay phải. Quy tắc gọi tên hai tay, R và S, đến một thế kỷ sau từ Robert Cahn, Christopher Ingold và Vladimir Prelog, và được đặt ra trong các sách giáo khoa ngày nay [@clayden2012].
+Tính giống bàn tay của các phân tử được phát hiện qua ánh sáng từ lâu trước khi ai thấy được một nguyên tử. Năm 1848 Louis Pasteur, khi đó là một nhà hoá học trẻ, nhìn các tinh thể của một muối của tartaric acid dưới một kính hiển vi và nhận ra rằng chúng có hai hình dạng ảnh gương của nhau. Ông phân chúng bằng tay với một cây kim nhỏ, hoà tan hai đống riêng rẽ, và tìm thấy rằng mỗi dung dịch làm quay ánh sáng phân cực về phía ngược nhau [@pasteur1848]. Đó là lần tách hai đồng phân đối quang đầu tiên, và là dấu hiệu rõ ràng đầu tiên rằng một phân tử có thể được dựng thuận tay trái hay thuận tay phải. Quy tắc gọi tên hai tay, R và S, đến một thế kỷ sau từ Robert Cahn, Christopher Ingold và Vladimir Prelog, và được đặt ra trong các sách giáo khoa ngày nay [@clayden2012].
 
 Tầm với của tính giống bàn tay vào sinh học được khắc sâu bởi hai sự việc không giống nhau. Một sự việc thì lặng lẽ: phần chứng minh cẩn thận, do Leon Friedman và John Miller báo cáo năm 1971, rằng hai dạng ảnh gương của carvone có mùi khác nhau, nên chính cái mũi của người đọc được tính thủ tính [@friedman1971]. Sự việc kia là một bi kịch. Cuối thập niên 1950 và đầu thập niên 1960 thuốc an thần thalidomide, được bán dưới dạng một hỗn hợp ngang nhau của hai tay, đã gây hại cho hàng nghìn đứa trẻ chưa ra đời. Công việc về sau cho thấy hai đồng phân đối quang của nó khác nhau về tác dụng và, điều quan trọng, biến thành nhau trong cơ thể, nên cho một tay tinh khiết duy nhất cũng không ngăn được tổn hại [@reist1998]. Sau thalidomide, các nhà quản lý thuốc ở khắp nơi bắt đầu hỏi, với mỗi thuốc thủ tính, mỗi tay làm gì.
 
@@ -32,6 +32,6 @@ Tính thủ tính không phải một góc của hoá học; nó là một sợi
 
 ## Các bài báo chính
 
-- Pasteur tách hai tay của một muối acid tartaric bằng cách nhặt tinh thể và đo các sự quay ngược nhau của chúng [@pasteur1848].
+- Pasteur tách hai tay của một muối tartaric acid bằng cách nhặt tinh thể và đo các sự quay ngược nhau của chúng [@pasteur1848].
 - Friedman và Miller cho thấy hai dạng ảnh gương của carvone có mùi khác nhau, nên cái mũi đọc được tính thủ tính [@friedman1971].
 - Reist và các cộng sự đo xem hai đồng phân đối quang của thalidomide biến thành nhau trong cơ thể ra sao [@reist1998].

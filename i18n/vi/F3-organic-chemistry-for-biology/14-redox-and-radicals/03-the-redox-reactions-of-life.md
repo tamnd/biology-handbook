@@ -1,7 +1,7 @@
 ---
 title: Các phản ứng oxi hoá khử của sự sống
 source: content/F3-organic-chemistry-for-biology/14-redox-and-radicals/03-the-redox-reactions-of-life.md
-source_hash: 494bc929
+source_hash: 643efd60
 translator: agent:f3-ch14
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một tế bào chạy một danh sách ngắn các bước oxi hoá khử lặp
 
 ## Từ alcohol sang aldehyde sang acid
 
-Bắt đầu ở một alcohol, một carbon mang một [[hydroxyl-group|nhóm hydroxyl]]. Carbon có một liên kết với oxygen và, trong một alcohol bậc một, hai liên kết với hydrogen. Lấy đi hai hydrogen và carbon tạo một liên kết thứ hai với cùng oxygen đó: một [[carbonyl-group|nhóm carbonyl]], một aldehyde. Mức tăng lên hai, nên đây là một sự oxi hoá. Đưa aldehyde đi tiếp bằng cách thêm một oxygen và mất một hydrogen và nó trở thành một [[carboxyl-group|nhóm carboxyl]], một acid. Mức lại tăng lên hai. Alcohol, aldehyde và acid là ba bậc của cái thang, mỗi bậc là một sự oxi hoá trên bậc trước.
+Bắt đầu ở một alcohol, một carbon mang một [[hydroxyl-group|nhóm hydroxyl]]. Carbon có một liên kết với oxygen và, trong một alcohol bậc một, hai liên kết với hydrogen. Lấy đi hai hydrogen và carbon tạo một liên kết thứ hai với cùng oxygen đó: một [[carbonyl-group|nhóm carbonyl]], một aldehyde. Mức tăng lên hai, nên đây là một sự oxi hoá. Đưa aldehyde đi tiếp bằng cách thêm một oxygen vào giữa carbon và hydrogen cuối cùng của nó, và nó trở thành một [[carboxyl-group|nhóm carboxyl]], một acid. Mức lại tăng lên hai. Alcohol, aldehyde và acid là ba bậc của cái thang, mỗi bậc là một sự oxi hoá trên bậc trước.
 
 Tế bào chạy cuộc trèo này trên ethanol. Gan oxi hoá ethanol $\mathrm{CH_3CH_2OH}$ thành ethanal $\mathrm{CH_3CHO}$, cái aldehyde gây phần lớn cái hại của một cơn say, rồi thành acetate $\mathrm{CH_3COO^-}$, thứ an toàn và nuôi các con đường trung tâm [@nelson2021]. Một enzyme, alcohol dehydrogenase, chạy bước thứ nhất, và hai hydrogen rời ra dưới dạng một hydride và một proton. Hydride đi đến một vật mang, thứ mà mục sau gọi tên. @fig:f3-14-ladder-of-life vẽ cuộc trèo lên và cuộc rơi xuống.
 

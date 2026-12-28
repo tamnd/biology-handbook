@@ -6,10 +6,10 @@ Benzene is a ring of six carbons. Put a nitrogen or an oxygen in place of one of
 
 ## A heterocycle is a ring with a different atom
 
-A ring need not be all carbon. When one or more of the ring atoms is a nitrogen, an oxygen or a sulphur, the ring is a heterocycle. The ring can still be aromatic, with its electrons shared all the way round, as in @sec:what-makes-a-flat-ring-stable. @fig:f3-13-heterocycles draws the common aromatic heterocycles of biology.
+A ring need not be all carbon. When one or more of the ring atoms is a nitrogen, an oxygen or a sulfur, the ring is a heterocycle. The ring can still be aromatic, with its electrons shared all the way round, as in @sec:what-makes-a-flat-ring-stable. @fig:f3-13-heterocycles draws the common aromatic heterocycles of biology.
 
 ::: definition def:f3-13-heterocycle (Heterocycle) {lean="none: a term of chemistry, not a statement of mathematics"}
-A **heterocycle** is a ring in which at least one atom of the ring is not carbon, most often a nitrogen, an oxygen or a sulphur. A heterocycle can be [[aromaticity|aromatic]], an [[aromatic-ring|aromatic ring]] with its electrons shared all the way round. The flat aromatic heterocycles of biology include pyridine, pyrrole and imidazole, and the purine and pyrimidine rings of the bases of DNA and RNA.
+A **heterocycle** is a ring in which at least one atom of the ring is not carbon, most often a nitrogen, an oxygen or a sulfur. A heterocycle can be [[aromaticity|aromatic]], an [[aromatic-ring|aromatic ring]] with its electrons shared all the way round. The flat aromatic heterocycles of biology include pyridine, pyrrole and imidazole, and the purine and pyrimidine rings of the bases of DNA and RNA.
 :::
 
 ## The lone pair sits in the plane or in the ring

@@ -13,11 +13,11 @@ In Chapter 10 the addition to an aldehyde or a ketone stopped at the tetrahedral
 :::
 
 ::: misconception mis:f3-11-all-equal (All the derivatives are the same, since they carry the same acyl group)
-The four derivatives do share one acyl group, so they look interchangeable. They are not. The atom next to the carbonyl sets how readily each gives the acyl group up, over a range so wide that an anhydride reacts in moments and an amide lasts for years. An acyl group on a sulphur is a willing donor; the same acyl group on a nitrogen is a stubborn one. @sec:the-ladder-of-acyl-donors ranks them.
+The four derivatives do share one acyl group, so they look interchangeable. They are not. The atom next to the carbonyl sets how readily each gives the acyl group up, over a range so wide that an anhydride reacts in moments and an amide lasts for years. An acyl group on a sulfur is a willing donor; the same acyl group on a nitrogen is a stubborn one. @sec:the-ladder-of-acyl-donors ranks them.
 :::
 
-::: misconception mis:f3-11-thioester-weird (The cell uses a thioester because sulphur stores extra energy in the bond)
-The thioester is called a high-energy carrier, so it is tempting to think the sulphur-to-carbon bond itself is packed with energy. The truth is about reactivity, not a loaded bond. Sulphur steadies the carbonyl poorly and makes a good leaving group, so the thioester gives its acyl group up easily and sits high on the ladder. It is a willing donor, not a spring under tension. @sec:the-ladder-of-acyl-donors gives the real reason.
+::: misconception mis:f3-11-thioester-weird (The cell uses a thioester because sulfur stores extra energy in the bond)
+The thioester is called a high-energy carrier, so it is tempting to think the sulfur-to-carbon bond itself is packed with energy. The truth is about reactivity, not a loaded bond. Sulfur steadies the carbonyl poorly and makes a good leaving group, so the thioester gives its acyl group up easily and sits high on the ladder. It is a willing donor, not a spring under tension. @sec:the-ladder-of-acyl-donors gives the real reason.
 :::
 
 ::: misconception mis:f3-11-peptide-weak (A peptide bond is fragile because proteins are easily denatured)

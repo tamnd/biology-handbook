@@ -16,7 +16,7 @@ Chỉ dùng thức ăn và các vật dụng bếp thông thường: đường, 
 :::
 
 1. **Nhóm hydroxyl bám nước.** Khuấy một thìa đường vào một cốc nước; nó tan và biến mất. Khuấy một thìa dầu ăn vào một cốc thứ hai; nó không trộn và nổi thành một lớp. Đường phủ đầy các nhóm hydroxyl buộc nó vào nước. Dầu gần như không có nhóm nào, nên nước không nhận nó.
-2. **Nhóm carboxyl là một acid.** Ngửi giấm: mùi gắt đó là acid acetic, một nhóm carboxyl. Thêm một thìa baking soda vào một chút giấm trong một cốc. Nó sủi mạnh. Nhóm carboxyl nhường proton của nó cho baking soda, và khí sủi lên là carbon dioxide. Tiếng sủi là acid đang nhường proton của nó, phóng to lên.
+2. **Nhóm carboxyl là một acid.** Ngửi giấm: mùi gắt đó là acetic acid, một nhóm carboxyl. Thêm một thìa baking soda vào một chút giấm trong một cốc. Nó sủi mạnh. Nhóm carboxyl nhường proton của nó cho baking soda, và khí sủi lên là carbon dioxide. Tiếng sủi là acid đang nhường proton của nó, phóng to lên.
 3. **Nhóm amino là một base.** Một miếng cá đã quá độ tươi bốc mùi amine, vốn là base và dễ bay vào không khí. Vắt nửa quả chanh lên một đầu miếng cá và ngửi lại. Mùi giảm ở đầu đó. Acid của chanh nhường cho amine một proton, và dạng mang điện tích bị giữ trong cá và không bay vào mũi bạn.
 4. **Nhóm thiol giữ sulfur.** Cắt một củ hành và mắt bạn cay và chảy nước. Củ hành tạo một phân tử sulfur nhỏ, gắt từ chính các nhóm thiol của nó ngay khoảnh khắc bạn cắt, và phân tử đó bay lên mắt bạn. Cái cay là sulfur của nhóm thiol, được con dao thả ra.
 :::

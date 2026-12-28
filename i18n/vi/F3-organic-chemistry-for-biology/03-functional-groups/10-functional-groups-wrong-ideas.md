@@ -21,7 +21,7 @@ Trông có vẻ như acid hẳn đã biến mất một khi proton đã rời đ
 :::
 
 ::: misconception mis:f3-03-size-reactive (Một phân tử lớn hơn thì phản ứng mạnh hơn)
-Kích thước không phải là độ phản ứng. Một phân tử lớn chỉ gồm carbon và hydrogen, như sáp nến, gần như trơ, trong khi một phân tử nhỏ với một nhóm linh hoạt, như acid acetic, hoạt động ngay lập tức. Điều một phân tử làm được định bởi các nhóm nó mang, không phải bởi bộ khung của nó lớn ra sao. Một protein khổng lồ có thể chẳng làm gì cho đến khi một nhóm nhỏ trên nó được chạm tới. Hãy đếm các nhóm, không phải các nguyên tử. @sec:what-a-functional-group-is cho quy tắc.
+Kích thước không phải là độ phản ứng. Một phân tử lớn chỉ gồm carbon và hydrogen, như sáp nến, gần như trơ, trong khi một phân tử nhỏ với một nhóm linh hoạt, như acetic acid, hoạt động ngay lập tức. Điều một phân tử làm được định bởi các nhóm nó mang, không phải bởi bộ khung của nó lớn ra sao. Một protein khổng lồ có thể chẳng làm gì cho đến khi một nhóm nhỏ trên nó được chạm tới. Hãy đếm các nhóm, không phải các nguyên tử. @sec:what-a-functional-group-is cho quy tắc.
 :::
 
 ::: misconception mis:f3-03-high-energy-bond (Năng lượng được chứa bên trong liên kết phosphate và bật ra khi bạn phá nó)

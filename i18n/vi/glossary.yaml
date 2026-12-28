@@ -1129,7 +1129,7 @@ entries:
     source: university textbooks
     note: the R-C(=O)- unit, a carbonyl carbon with its attached chain
   - en: carboxylic acid derivative
-    vi: dẫn xuất của acid carboxylic
+    vi: dẫn xuất của carboxylic acid
     home: F3
     source: university textbooks
     note: an ester, amide, thioester or anhydride, an acyl group joined to a group that can leave
@@ -1152,7 +1152,7 @@ entries:
     vi: thioester
     home: F3
     source: university textbooks
-    note: an acyl group joined to the sulphur of a thiol; the bond of acetyl-CoA
+    note: an acyl group joined to the sulfur of a thiol; the bond of acetyl-CoA
   - en: acid anhydride
     vi: anhydride acid
     home: F3
@@ -1334,7 +1334,7 @@ entries:
     source: university textbooks
     note: a run of reactions in which each step makes a new radical that drives the next; initiation, propagation and termination
   - en: reactive oxygen species
-    vi: dạng oxy phản ứng
+    vi: dạng oxygen phản ứng
     home: F3
     source: university textbooks
     note: a reactive molecule made by reducing oxygen part of the way, such as superoxide, hydrogen peroxide and the hydroxyl radical

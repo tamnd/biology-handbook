@@ -4,7 +4,7 @@ title: Across scales
 
 One idea runs through the whole chapter: a functional group is tiny, yet it sets how a molecule behaves, and the behaviour of molecules sets how a cell works, and that sets how the whole body lives. A change the width of two atoms reaches all the way up. @fig:f3-03-across-scales follows one group, the phosphate, up the ladder of sizes.
 
-::: figure fig:f3-03-across-scales {fig=f3-03-across-scales width=0.95 alt="A path with four stops, left to right, each a growing orange circle, showing one functional group reaching across scales. The group, a phosphate, about a tenth of a nanometre. The molecule, ATP, about a nanometre. The cell, which spends ATP, about ten micrometres. The body, which runs on ATP, about a metre. The circles grow from left to right to show the change in size."}
+::: figure fig:f3-03-across-scales {fig=f3-03-across-scales width=0.95 alt="A path with four stops, left to right, each a growing orange circle, showing one functional group reaching across scales. The group, a phosphate, about 0.3 nanometres. The molecule, ATP, about a nanometre. The cell, which spends ATP, about ten micrometres. The body, which runs on ATP, about a metre. The circles grow from left to right to show the change in size."}
 One phosphate group, seen at four scales. The group itself is a fraction of a nanometre. It sits on ATP, a molecule about a nanometre across. ATP is the coin a cell spends, and a cell is about ten micrometres. The body that the cells build is about a metre. The small group at the left sets what happens at every scale to its right.
 :::
 

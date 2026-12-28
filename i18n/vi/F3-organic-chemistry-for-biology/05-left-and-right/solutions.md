@@ -154,7 +154,7 @@ Nhiệt độ nóng chảy, nhiệt độ sôi và khối lượng riêng chỉ 
 :::
 
 ::: solution exr:f3-05-meso-find
-1. Acid tartaric thì đối xứng, nên các cách sắp $(R,S)$ và $(S,R)$ là một và cùng một phân tử. Điều đó để lại ba dạng riêng biệt, không phải bốn: $(R,R)$, $(S,S)$ và dạng meso $(R,S)$ duy nhất.
+1. Tartaric acid thì đối xứng, nên các cách sắp $(R,S)$ và $(S,R)$ là một và cùng một phân tử. Điều đó để lại ba dạng riêng biệt, không phải bốn: $(R,R)$, $(S,S)$ và dạng meso $(R,S)$ duy nhất.
 2. Một dạng meso có các tâm lập thể nhưng không thủ tính, vì một mặt phẳng gương chạy qua giữa nó và làm một nửa thành ảnh phản chiếu của nửa kia. Cái quay mà một nửa cho ánh sáng phân cực bị khử bởi cái quay ngược của nửa kia, nên phân tử cho không.
 3. Pasteur nhặt riêng hai tinh thể có tay, vốn là các dạng $(R,R)$ và $(S,S)$. Dạng meso không thủ tính và không tạo các tinh thể có tay, nên nó sẽ không thuộc đống nào trong hai đống của ông.
 :::
@@ -190,13 +190,13 @@ Nhiệt độ nóng chảy, nhiệt độ sôi và khối lượng riêng chỉ 
 :::
 
 ::: answer exr:f3-05-rotation-add
-1. $-\theta$. 2. Không. 3. Khoảng $+\tfrac{1}{2}\theta$, và mùi thì là, từ dạng $(+)$, trội hơn.
+1. $-\theta$. 2. Không. 3. Khoảng $+\tfrac{1}{2}\theta$, và mùi caraway, từ dạng $(+)$, trội hơn.
 :::
 
 ::: solution exr:f3-05-rotation-add
 1. Ảnh gương làm quay ánh sáng cùng một góc về phía kia, nên $(-)$-carvone tinh khiết cho $-\theta$.
 2. Một hỗn hợp bằng nhau có bằng nhau $(+)$ và $(-)$, và hai cái quay khử nhau, cho không.
-3. Coi sự quay là cộng dồn, ba phần ở $+\theta$ và một phần ở $-\theta$ cho một giá trị thực là $(3\theta - \theta)/4 = +\tfrac{1}{2}\theta$. Dạng $(+)$ dư ra, và vì $(+)$-carvone là mùi thì là, thì là trội hơn, dù mờ hơn so với trong dạng tinh khiết.
+3. Coi sự quay là cộng dồn, ba phần ở $+\theta$ và một phần ở $-\theta$ cho một giá trị thực là $(3\theta - \theta)/4 = +\tfrac{1}{2}\theta$. Dạng $(+)$ dư ra, và vì $(+)$-carvone là mùi caraway, caraway trội hơn, dù mờ hơn so với trong dạng tinh khiết.
 :::
 
 ::: hint exr:f3-05-smell-design

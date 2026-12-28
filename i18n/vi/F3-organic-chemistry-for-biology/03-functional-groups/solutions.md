@@ -50,7 +50,7 @@ Chủ yếu mang điện tích. pH của tế bào khoảng 7 cao hơn hẳn $\m
 :::
 
 ::: answer chk:f3-03-acid-and-charged
-Acid và dạng mang điện tích là cùng một phân tử, trước và sau bước nhỏ, thuận nghịch của việc mất một proton. Acid acetic là một acid vì nó có thể nhường một proton; trong tế bào nó đã làm vậy rồi, nên nó hiện diện dưới dạng acetate mang điện tích.
+Acid và dạng mang điện tích là cùng một phân tử, trước và sau bước nhỏ, thuận nghịch của việc mất một proton. Acetic acid là một acid vì nó có thể nhường một proton; trong tế bào nó đã làm vậy rồi, nên nó hiện diện dưới dạng acetate mang điện tích.
 :::
 
 ::: answer chk:f3-03-base-takes

@@ -18,10 +18,10 @@ The acyl group. A carboxylic acid is a chain ending in a carbonyl that carries a
 
 ## The family of derivatives
 
-The open bond of the acyl group has to join to something. Join it to the hydroxyl group of the acid itself and you have the acid back. Join it to any other group through an oxygen, a nitrogen or a sulphur atom, and you have a new molecule that carries the same acyl group with a different partner. These molecules are the carboxylic acid derivatives, because each one is the acid with its hydroxyl group swapped for another group.
+The open bond of the acyl group has to join to something. Join it to the hydroxyl group of the acid itself and you have the acid back. Join it to any other group through an oxygen, a nitrogen or a sulfur atom, and you have a new molecule that carries the same acyl group with a different partner. These molecules are the carboxylic acid derivatives, because each one is the acid with its hydroxyl group swapped for another group.
 
 ::: definition def:f3-11-derivative (Carboxylic acid derivative) {lean="none: a term of chemistry, not a statement of mathematics"}
-A **carboxylic acid derivative** is a molecule that carries an acyl group joined to an electron-rich atom, most often an oxygen, a nitrogen or a sulphur. Each one is a carboxylic acid with its hydroxyl group replaced by another group. The four met in this chapter are the ester, the amide, the thioester and the anhydride.
+A **carboxylic acid derivative** is a molecule that carries an acyl group joined to an electron-rich atom, most often an oxygen, a nitrogen or a sulfur. Each one is a carboxylic acid with its hydroxyl group replaced by another group. The four met in this chapter are the ester, the amide, the thioester and the anhydride.
 :::
 
 A cell is built from these derivatives. A fat is an ester, a protein is a long chain of amides, and the cell's working acyl carrier is a thioester. The chemistry of making and cutting all of them is one move, and that move is an acyl transfer.

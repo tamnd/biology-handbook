@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:f3-15-ready
 1. Một acetal là một carbon mang hai liên kết tới oxygen, hai nhóm $\mathrm{-OR}$, và không còn nhóm $\mathrm{-OH}$ tự do. Vì không còn nhóm $\mathrm{-OH}$ nào trên carbon đó, acetal không thể tự mở trở lại thành carbonyl, khác với một hemiacetal. Nó cần một acid hoặc một enzyme và nước để gãy. (Chương 10.)
-2. Khi một sự chuyển nhóm acyl tạo một ester hay một amide từ một nhóm acid carboxylic, một phân tử nước rời đi. Liên kết bị cắt bằng sự thuỷ phân, vốn cộng một phân tử nước trở lại ngang qua liên kết. (Chương 11.)
+2. Khi một sự chuyển nhóm acyl tạo một ester hay một amide từ một nhóm carboxylic acid, một phân tử nước rời đi. Liên kết bị cắt bằng sự thuỷ phân, vốn cộng một phân tử nước trở lại ngang qua liên kết. (Chương 11.)
 3. Một nhóm chức là một bộ nhỏ các nguyên tử trên một phân tử, cho phân tử hoá học của nó. Một mạch bên của một amino acid có thể mang, chẳng hạn, một nhóm hydroxyl, một nhóm carboxyl, một nhóm amino, một nhóm thiol hay một vòng thơm. (Chương 3.)
 4. Một liên kết hydrogen là một mối nối yếu giữa một hydrogen nằm trên một nitrogen, oxygen hay fluorine và một cặp electron riêng trên một nguyên tử khác như vậy. Hiệu ứng kị nước là lực đẩy mà nước dành cho một phân tử nhờn, vốn không mang điện tích và không có chỗ cho một liên kết hydrogen, nên nước khép lại quanh chính nó và bỏ phân tử nhờn ra ngoài. (F2.)
 :::

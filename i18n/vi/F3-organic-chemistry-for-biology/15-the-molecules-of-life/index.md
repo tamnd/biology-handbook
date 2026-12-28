@@ -31,7 +31,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu trả lời kh
 
 ::: check chk:f3-15-ready
 1. Một [[acetal]] hình thành khi một alcohol thứ hai cộng vào một hemiacetal và nước rời đi. Carbon của một acetal mang gì, và vì sao nó không tự mở ra? (Chương 10.)
-2. Một [[acyl-transfer|sự chuyển nhóm acyl]] tạo một [[ester]] hay một [[amide]] từ một nhóm acid carboxylic. Phân tử nhỏ nào rời đi khi liên kết hình thành, và cái gì cắt liên kết? (Chương 11.)
+2. Một [[acyl-transfer|sự chuyển nhóm acyl]] tạo một [[ester]] hay một [[amide]] từ một nhóm carboxylic acid. Phân tử nhỏ nào rời đi khi liên kết hình thành, và cái gì cắt liên kết? (Chương 11.)
 3. Một [[functional-group|nhóm chức]] là gì, và gọi tên ba nhóm mà một mạch bên của một amino acid có thể mang? (Chương 3.)
 4. Một [[hydrogen-bond|liên kết hydrogen]] là gì, và cái gì đẩy dầu ra khỏi nước, [[hydrophobic-effect|hiệu ứng kị nước]]? (F2.)
 :::

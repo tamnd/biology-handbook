@@ -1,7 +1,7 @@
 ---
 title: Sắc ký
 source: content/F3-organic-chemistry-for-biology/16-who-is-it/05-chromatography.md
-source_hash: b8a26d94
+source_hash: 52d82824
 translator: agent:f3-ch16
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Sắc ký cho một hỗn hợp chạy đua qua một bề mặt đứng yên, d
 Điều quyết định một hợp chất bám hay chạy phần lớn là độ phân cực của nó, ý từ F2 và Chương 3. Một hợp chất phân cực, với các nhóm $\mathrm{O{-}H}$ hay $\mathrm{N{-}H}$, bám chặt vào một pha tĩnh phân cực như giấy hay silica, và chuyển động chậm. Một hợp chất không phân cực, một hydrocarbon trơn, ưa một dung môi không phân cực và chạy nhanh. Vậy cuộc đua phân loại hỗn hợp theo độ phân cực, và quãng đường mỗi dải đi là một manh mối về các nhóm của nó. Quãng đường một dải đi, chia cho quãng đường dung môi đi, là một con số ổn định cho một hợp chất trong một hệ cho trước, hữu ích để phân biệt cái này với cái kia.
 
 ::: figure fig:f3-16-chromatography {fig=f3-16-chromatography width=0.9 alt="Ba giai đoạn của một lần chạy sắc ký giấy, từ trái sang phải. Trong giai đoạn thứ nhất một dải giấy treo trong một lớp dung môi nông trong một cái lọ, với một vết tối duy nhất gần đáy, ghi là một hỗn hợp. Trong giai đoạn thứ hai dung môi đã leo được một đoạn và vết đã bắt đầu trải thành những dải màu khác nhau. Trong giai đoạn thứ ba dung môi đã leo gần đỉnh và hỗn hợp đã tách thành ba dải ở ba độ cao, ghi từ dưới lên phân cực, nó bám và di chuyển ít; ở giữa hai cái kia; và trên cùng không phân cực, chạy cùng dung môi. Một lời chú thích ghi mỗi sắc tố di chuyển theo mức độ nó bám."}
-Sắc ký giấy của một dịch chiết lá, theo Tswett [@tsvet1906]. Dung môi leo lên giấy và mang các sắc tố theo. Một sắc tố phân cực bám vào giấy và di chuyển ít; một sắc tố không phân cực chạy cùng dung môi lên đỉnh. Vết đơn trở thành một cột gồm những dải đã tách, mỗi dải một sắc tố.
+Sắc ký giấy của một dịch chiết lá. Tswett nhồi bột vào một ống thuỷ tinh [@tsvet1906]; một dải giấy làm cùng việc đó. Dung môi leo lên giấy và mang các sắc tố theo. Một sắc tố phân cực bám vào giấy và di chuyển ít; một sắc tố không phân cực chạy cùng dung môi lên đỉnh. Vết đơn trở thành một cột gồm những dải đã tách, mỗi dải một sắc tố.
 :::
 
 ## Tách, rồi cân và quét

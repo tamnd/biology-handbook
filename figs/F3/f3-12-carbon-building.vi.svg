@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.34pt" height="260.77pt" viewBox="0 0 363.34 260.77">
 <!-- figure f3-12-carbon-building from figs/F3/f3-12-carbon-building.py, function carbon_building; fig:f3-12-carbon-building -->
-<metadata id="m3-figure">{"name": "f3-12-carbon-building", "source": "figs/F3/f3-12-carbon-building.py", "function": "carbon_building", "labels": ["fig:f3-12-carbon-building"], "sha256": "fe3f0f662bf3723dc04138d07c2af242c3460778bc409a51c5947aeb54094d20", "sidecar": "2a7991aea63c1f898a6a2ff63061a80d93959e66fa01580ede77bbb8b1ec547e", "alt": "Two paths from a central acetyl-CoA, drawn as a two-carbon unit on a coenzyme A block. The path to the left is labelled build a fat: a chain of four carbons grows to six and to eight, two carbons each time, in a Claisen condensation, and a note reads again and again; at the end stands a long sixteen-carbon chain, palmitate. The path to the right is labelled burn the carbon: the two-carbon unit joins a four-carbon oxaloacetate by an aldol-type addition to make a six-carbon citrate, the first step of the citric acid cycle. A note reads one activated two-carbon unit, joined carbon to carbon, builds fats and feeds the citric acid cycle."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-carbon-building", "source": "figs/F3/f3-12-carbon-building.py", "function": "carbon_building", "labels": ["fig:f3-12-carbon-building"], "sha256": "fe3f0f662bf3723dc04138d07c2af242c3460778bc409a51c5947aeb54094d20", "sidecar": "c5b63b8c5ae101c3971e33e6daf16d2f3cc566c82ced5ba2be408c9e8de6f0f4", "alt": "Two paths from a central acetyl-CoA, drawn as a two-carbon unit on a coenzyme A block. The path to the left is labelled build a fat: a chain of four carbons grows to six and to eight, two carbons each time, in a Claisen condensation, and a note reads again and again; at the end stands a long sixteen-carbon chain, palmitate. The path to the right is labelled burn the carbon: the two-carbon unit joins a four-carbon oxaloacetate by an aldol-type addition to make a six-carbon citrate, the first step of the citric acid cycle. A note reads one activated two-carbon unit, joined carbon to carbon, builds fats and feeds the citric acid cycle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -654,17 +654,17 @@
 <use xlink:href="#glyph-0-19" x="223.885" y="254.811"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-6" x="230.938" y="254.811"/>
-<use xlink:href="#glyph-0-7" x="235.028" y="254.811"/>
-<use xlink:href="#glyph-0-28" x="238.859" y="254.811"/>
-<use xlink:href="#glyph-0-13" x="241.284" y="254.811"/>
+<use xlink:href="#glyph-0-7" x="230.938" y="254.811"/>
+<use xlink:href="#glyph-0-28" x="234.769" y="254.811"/>
+<use xlink:href="#glyph-0-9" x="237.194" y="254.811"/>
+<use xlink:href="#glyph-0-25" x="240.022" y="254.811"/>
+<use xlink:href="#glyph-0-28" x="243.352" y="254.811"/>
+<use xlink:href="#glyph-0-7" x="245.777" y="254.811"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-7" x="248.051" y="254.811"/>
-<use xlink:href="#glyph-0-28" x="251.881" y="254.811"/>
-<use xlink:href="#glyph-0-9" x="254.307" y="254.811"/>
-<use xlink:href="#glyph-0-25" x="257.135" y="254.811"/>
-<use xlink:href="#glyph-0-28" x="260.464" y="254.811"/>
-<use xlink:href="#glyph-0-7" x="262.89" y="254.811"/>
+<use xlink:href="#glyph-0-6" x="251.845" y="254.811"/>
+<use xlink:href="#glyph-0-7" x="255.936" y="254.811"/>
+<use xlink:href="#glyph-0-28" x="259.766" y="254.811"/>
+<use xlink:href="#glyph-0-13" x="262.192" y="254.811"/>
 </g>
 </svg>

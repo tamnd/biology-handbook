@@ -8,7 +8,7 @@ The four derivatives all carry the same acyl group, yet they are not equal. Some
 
 Two things, read from the mechanism of @sec:add-then-eliminate, set a derivative's place on the ladder.
 
-The first is how much the neighbour steadies the carbonyl. The atom next to the carbonyl carries lone pairs, and a lone pair can share into the carbonyl through [[resonance]], feeding electron density toward the carbon. The more the neighbour shares in, the less the carbon needs a nucleophile, and the more stable and sluggish the derivative. Nitrogen shares its lone pair most freely, so the amide is the calmest. Oxygen shares less. Sulphur shares least of all, because its lone pair sits in a larger, more distant shell that overlaps the carbonyl poorly, so the thioester carbon stays hungry.
+The first is how much the neighbour steadies the carbonyl. The atom next to the carbonyl carries lone pairs, and a lone pair can share into the carbonyl through [[resonance]], feeding electron density toward the carbon. The more the neighbour shares in, the less the carbon needs a nucleophile, and the more stable and sluggish the derivative. Nitrogen shares its lone pair most freely, so the amide is the calmest. Oxygen shares less. Sulfur shares least of all, because its lone pair sits in a larger, more distant shell that overlaps the carbonyl poorly, so the thioester carbon stays hungry.
 
 The second is how good the old group is as a leaving group. For the carbonyl to reform and expel the old group, that group must be willing to leave. A weak base leaves well. The $\mathrm{-SR}$ of a thioester leaves far better than the $\mathrm{-OR}$ of an ester, and the nitrogen of an amide leaves worst of all. A good leaving group and a hungry carbon go together, so the same reasons that make a carbon reactive make its old group a good leaving group.
 
@@ -28,7 +28,7 @@ The ladder of acyl donors. The acyl chloride and anhydride are strong donors; th
 
 A cell works in water, near neutral pH, with no strong acid and no acyl chloride. It needs an acyl donor that is reactive enough to pass its acyl group to an alcohol or an amine when an enzyme calls for it. The same donor must be stable enough to be made, stored and carried without falling apart in all that water. The thioester is that compromise. It sits above the ester and well above the amide, so it is a willing donor, but it is stable enough to be held on a carrier molecule until it is needed [@mcmurry2016].
 
-This is why the cell's central acyl carrier, acetyl-CoA, is a thioester rather than an ester. The poor overlap of sulphur with the carbonyl leaves the acetyl carbon reactive and the $\mathrm{-SR}$ a good leaving group, so the acetyl group is handed off cleanly. @sec:acyl-transfer-in-the-cell follows that handoff in the making of a fat and a protein.
+This is why the cell's central acyl carrier, acetyl-CoA, is a thioester rather than an ester. The poor overlap of sulfur with the carbonyl leaves the acetyl carbon reactive and the $\mathrm{-SR}$ a good leaving group, so the acetyl group is handed off cleanly. @sec:acyl-transfer-in-the-cell follows that handoff in the making of a fat and a protein.
 
 ::: example ex:f3-11-which-donor (Which way does the acyl group go?)
 You mix a thioester and an alcohol with an enzyme that can join them. Does the acyl group move from the thioester to the alcohol, or the other way?

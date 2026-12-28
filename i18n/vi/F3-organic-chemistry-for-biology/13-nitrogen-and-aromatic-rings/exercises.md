@@ -57,7 +57,7 @@ Một imine, nhóm carbonyl của nó và nước ngồi ở một thế cân b�
 :::
 
 ::: exercise exr:f3-13-build-imine {level=3 kind=derivation}
-Dựng một trình bày đầy đủ methylamin, $\mathrm{CH_3NH_2}$, cộng vào aldehyd của ethanal, $\mathrm{CH_3CHO}$, để tạo một imine.
+Dựng một trình bày đầy đủ methylamine, $\mathrm{CH_3NH_2}$, cộng vào aldehyde của ethanal, $\mathrm{CH_3CHO}$, để tạo một imine.
 
 1. Đánh dấu carbon và oxygen carbonyl với điện tích của chúng, và nói nitrogen cộng vào nguyên tử nào.
 2. Vẽ các mũi tên của sự cộng bằng lời, và gọi tên sản phẩm giữa chừng.
@@ -89,9 +89,9 @@ Alanin và alpha-ketoglutarat phản ứng trong một sự chuyển amin.
 :::
 
 ::: exercise exr:f3-13-why-stable {level=1 kind=context}
-Benzen có công thức $\mathrm{C_6H_6}$ và trông đầy các liên kết đôi.
+Benzene có công thức $\mathrm{C_6H_6}$ và trông đầy các liên kết đôi.
 
-1. Benzen có cộng một tác nhân ái nhân hay một tác nhân ái điện tử ngang qua các liên kết của nó một cách dễ dàng không?
+1. Benzene có cộng một tác nhân ái nhân hay một tác nhân ái điện tử ngang qua các liên kết của nó một cách dễ dàng không?
 2. Sáu electron của ba liên kết đôi ngồi ở đâu?
 3. Cho một lí do vì sao vòng không cộng ngang qua các liên kết của nó.
 :::
@@ -100,7 +100,7 @@ Benzen có công thức $\mathrm{C_6H_6}$ và trông đầy các liên kết đ�
 Quy tắc Hückel cho phép đếm số electron được chia chung làm cho một vòng phẳng thơm.
 
 1. Viết dãy $4n+2$ cho $n = 0, 1, 2$, và cho ba số đếm.
-2. Vòng của benzen giữ bao nhiêu electron được chia chung, và giá trị nào của $n$ khớp?
+2. Vòng của benzene giữ bao nhiêu electron được chia chung, và giá trị nào của $n$ khớp?
 3. Một vòng phẳng giữ bốn electron được chia chung trong chu trình của nó. Nó có thơm không?
 :::
 
@@ -108,7 +108,7 @@ Quy tắc Hückel cho phép đếm số electron được chia chung làm cho m�
 Ba amino acid mang một vòng thơm trên mạch nhánh.
 
 1. Gọi tên cả ba.
-2. Amino acid nào mang một phenol, một vòng benzen với một $\mathrm{-OH}$?
+2. Amino acid nào mang một phenol, một vòng benzene với một $\mathrm{-OH}$?
 3. Gần bước sóng nào các vòng này hấp thụ ánh sáng tử ngoại, và một cách dùng của phép đọc này là gì?
 :::
 
@@ -164,6 +164,6 @@ Các base vừa bắt cặp ngang qua chuỗi xoắn vừa xếp chồng dọc n
 Chương có hai mạch: cặp electron riêng của nitrogen và vòng thơm phẳng. Chúng gặp nhau trong các base của DNA.
 
 1. Lần theo cặp electron riêng của nitrogen từ một amin, qua một imine, tới vitamin B6. Gọi tên nước đi ở mỗi bước.
-2. Lần theo vòng phẳng từ benzen, qua một dị vòng, tới một base. Gọi tên cái mỗi bước thêm vào.
+2. Lần theo vòng phẳng từ benzene, qua một dị vòng, tới một base. Gọi tên cái mỗi bước thêm vào.
 3. Trong một hay hai câu, nói hai mạch cùng nhau cho DNA giữ các mạch của nó và xếp chồng các chữ cái của nó thế nào.
 :::

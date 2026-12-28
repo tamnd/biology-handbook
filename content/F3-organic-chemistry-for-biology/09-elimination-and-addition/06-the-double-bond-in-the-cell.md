@@ -26,7 +26,11 @@ The hydration of fumarate to malate in the citric acid cycle. Water adds across 
 
 ## See an addition in the kitchen
 
-You cannot run a dehydration or a hydration safely at home, because both need a strong acid or an enzyme and careful heat. You can see the result of a different addition, the hardening of an oil, with nothing but food from the kitchen shelf.
+You cannot run a dehydration or a hydration safely at home, because both need a strong acid or an enzyme and careful heat. You can see the result of a different addition, the hardening of an oil, with nothing but food from the kitchen shelf. @fig:f3-09-hydrogenation shows what happens to the chains.
+
+::: figure fig:f3-09-hydrogenation {fig=f3-09-hydrogenation width=1 alt="On the left, three fatty acid chains of an oil, each bent by a kink at its red cis double bond, so that they lie loosely, labelled oil, kinked chains, liquid. An arrow labelled hydrogenation, plus H two, points to the right. On the right, four straight chains without a double bond lie close together, labelled fat, straight chains, solid. A note reads adding hydrogen across the double bonds straightens the chains, so the oil becomes a solid fat."}
+The hardening of an oil. Hydrogen adds across the double bonds, the kinks go, and the straight chains pack side by side into a solid.
+:::
 
 ::: lab lab:f3-09-hydrogenation (Soft oil, hard fat) {kind=home kit=kitchen number=1 hazard=0 minutes=20 days=1 replicates=1 people=self organisms="" control="compare a liquid oil with a solid fat side by side, at the same room temperature"}
 This observation uses only food: a bottle of liquid vegetable oil, a tub of solid vegetable shortening or hard margarine, and their labels. It shows what an addition does to a fat, using published information on the label and no chemistry of your own.

@@ -42,7 +42,7 @@ Một phân tử có các tâm lập thể nhưng không có đối xứng đặ
 :::
 
 ::: exercise exr:f3-05-assign-rs {level=2 kind=derivation}
-Một tâm lập thể mang bốn nhóm: $\mathrm{-OH}$, $\mathrm{-H}$, $\mathrm{-COOH}$ và $\mathrm{-CH_3}$. Đây là acid lactic.
+Một tâm lập thể mang bốn nhóm: $\mathrm{-OH}$, $\mathrm{-H}$, $\mathrm{-COOH}$ và $\mathrm{-CH_3}$. Đây là lactic acid.
 
 1. Xếp hạng bốn nhóm theo ưu tiên, một tới bốn.
 2. Một hình vẽ có hydrogen chỉ ra sau và đọc $\mathrm{OH} \to \mathrm{COOH} \to \mathrm{CH_3}$ theo chiều kim đồng hồ. Đây là dạng R hay dạng S?
@@ -66,9 +66,9 @@ Một acid thủ tính được làm trong một bình từ các chất đầu k
 :::
 
 ::: exercise exr:f3-05-meso-find {level=2 kind=context}
-Acid tartaric có hai tâm lập thể, mỗi tâm liên kết với $\mathrm{-OH}$, $\mathrm{-H}$, $\mathrm{-COOH}$ và phần còn lại của phân tử.
+Tartaric acid có hai tâm lập thể, mỗi tâm liên kết với $\mathrm{-OH}$, $\mathrm{-H}$, $\mathrm{-COOH}$ và phần còn lại của phân tử.
 
-1. Quy tắc đếm cho phép bốn dạng. Vì sao acid tartaric chỉ có ba?
+1. Quy tắc đếm cho phép bốn dạng. Vì sao tartaric acid chỉ có ba?
 2. Một dạng meso là gì, và vì sao nó không làm quay ánh sáng phân cực?
 3. Trong ba dạng, cặp nào Pasteur đã tách bằng cách nhặt tinh thể, và dạng nào sẽ không thuộc đống nào?
 :::

@@ -1,7 +1,7 @@
 ---
 title: Thang các chất cho acyl
 source: content/F3-organic-chemistry-for-biology/11-acyl-transfer/04-the-ladder-of-acyl-donors.md
-source_hash: db22f3f8
+source_hash: 88457312
 translator: agent:f3-ch11
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Hai điều, đọc từ cơ chế của @sec:add-then-eliminate, định chỗ 
 Điều thứ hai là nhóm cũ là một nhóm rời đi tốt ra sao. Để carbonyl tái tạo và đẩy nhóm cũ ra, nhóm đó phải sẵn lòng rời đi. Một base yếu rời đi tốt. $\mathrm{-SR}$ của một thioester rời đi tốt hơn nhiều so với $\mathrm{-OR}$ của một ester, và nitrogen của một amide rời đi kém nhất trong tất cả. Một nhóm rời đi tốt và một carbon đói đi cùng nhau, nên cùng những lý do làm một carbon hoạt động cũng làm nhóm cũ của nó thành một nhóm rời đi tốt.
 
 ::: principle prin:f3-11-ladder (Nhóm rời càng tốt, chất cho acyl càng tốt) {scope="a carboxylic acid derivative giving up its acyl group in a nucleophilic acyl substitution"}
-Một dẫn xuất của acid carboxylic cho nhóm acyl của nó đi dễ dàng khi hai điều cùng đúng: nguyên tử bên cạnh làm êm carbonyl ít, nên carbon vẫn nghèo electron, và nhóm cũ của nó là một nhóm rời đi tốt, một base yếu. Cả hai đều theo cùng thứ tự của nguyên tử bên cạnh. Điều này định cái thang: anhydride trên thioester, thioester trên ester, ester trên amide.
+Một dẫn xuất của carboxylic acid cho nhóm acyl của nó đi dễ dàng khi hai điều cùng đúng: nguyên tử bên cạnh làm êm carbonyl ít, nên carbon vẫn nghèo electron, và nhóm cũ của nó là một nhóm rời đi tốt, một base yếu. Cả hai đều theo cùng thứ tự của nguyên tử bên cạnh. Điều này định cái thang: anhydride trên thioester, thioester trên ester, ester trên amide.
 :::
 
 ## Cái thang

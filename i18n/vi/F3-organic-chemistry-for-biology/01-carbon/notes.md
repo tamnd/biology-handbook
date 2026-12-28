@@ -20,7 +20,7 @@ Bức tường giữa hoá học của sự sống và hoá học của vật kh
 
 Nửa thế kỷ sau Wöhler, các nhà hoá học biết công thức của một phân tử nhưng không biết hình dạng của nó. Năm 1874 Jacobus van 't Hoff, khi đó 22 tuổi, đề xuất rằng bốn liên kết của một nguyên tử carbon chỉ về các đỉnh của một tứ diện, điều này trong một nhát giải thích vì sao một số phân tử có các dạng thuận tay trái và thuận tay phải [@vanthoff1874]. Ý tưởng bị chế nhạo lúc đầu, rồi đem lại cho ông Giải Nobel Hoá học đầu tiên. Nguyên tử carbon tứ diện là nền tảng mà trên đó cả tập sách này được dựng.
 
-Hai mùi của carvone được xác định chắc chắn muộn hơn nhiều. Năm 1971 Leitereg và các cộng sự cho các người nếm được huấn luyện ngửi hai dạng ảnh gương của carvone và cho thấy người ta quả thật ngửi chúng khác nhau, bạc hà lục cho một tay và thì là cho tay kia [@leitereg1971]. Đó là một minh chứng rõ ràng rằng cơ thể đọc hình dạng của một phân tử, không chỉ công thức của nó.
+Hai mùi của carvone được xác định chắc chắn muộn hơn nhiều. Năm 1971 Leitereg và các cộng sự cho các người nếm được huấn luyện ngửi hai dạng ảnh gương của carvone và cho thấy người ta quả thật ngửi chúng khác nhau, bạc hà lục cho một tay và caraway cho tay kia [@leitereg1971]. Đó là một minh chứng rõ ràng rằng cơ thể đọc hình dạng của một phân tử, không chỉ công thức của nó.
 
 ## Ý tưởng được dùng ở đâu
 

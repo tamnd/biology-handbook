@@ -1,4 +1,4 @@
-"""F3, Chapter 11, fig:f3-11-make-a-fat. A fatty acyl group goes from the sulphur of coenzyme A to an oxygen of
+"""F3, Chapter 11, fig:f3-11-make-a-fat. A fatty acyl group goes from the sulfur of coenzyme A to an oxygen of
 glycerol."""
 
 from _f3_11 import acyl
@@ -9,11 +9,11 @@ from bhb.figlib import figure, tint
 @figure("f3-11-make-a-fat",
     size=(5.29, 2.7),
     alt="A reaction drawn left to right. On the left, a fatty acyl thioester: a long chain R joined to a"
-    " carbonyl, joined through a sulphur to a blob marked CoA. Below it, a glycerol drawn as a"
+    " carbonyl, joined through a sulfur to a blob marked CoA. Below it, a glycerol drawn as a"
     " three-carbon chain with three O H groups, one of them with its oxygen lone pair marked and a curved"
     " arrow reaching up to the carbonyl carbon of the thioester. After a reaction arrow, on the right: the"
     " acyl group now joined to the glycerol oxygen as an ester, R-CO-O-glycerol, with the thiol HS-CoA"
-    " released to one side. A note reads a fatty acyl group moves from the sulphur of coenzyme A onto an"
+    " released to one side. A note reads a fatty acyl group moves from the sulfur of coenzyme A onto an"
     " oxygen of glycerol: a thioester becomes an ester.")
 def make_a_fat(c):
     inch(c)
@@ -50,7 +50,7 @@ def make_a_fat(c):
     lines(
         c,
         (2.6, -1.2),
-        "a fatty acyl group moves from the sulphur of coenzyme A onto an oxygen|of glycerol: a thioester becomes an ester",
+        "a fatty acyl group moves from the sulfur of coenzyme A onto an oxygen|of glycerol: a thioester becomes an ester",
         pos="below",
         gap=0,
         color="muted",

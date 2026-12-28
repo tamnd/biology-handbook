@@ -105,7 +105,7 @@ Sự phân giải một chất béo dùng hai bước đi của chương trên �
 :::
 
 ::: exercise exr:f3-09-fumarate {level=2 kind=data}
-Trong chu trình acid citric enzyme fumarase biến fumarate thành malate.
+Trong chu trình citric acid enzyme fumarase biến fumarate thành malate.
 
 1. Bước đi là gì, và cái gì cộng qua liên kết đôi?
 2. Malate mang nhóm mới nào mà fumarate không có?

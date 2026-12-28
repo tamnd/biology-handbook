@@ -12,7 +12,7 @@ reviewed_by: ""
 - Mỗi bước dời hai hydrogen và hai electron như một gói, một hydride, $\mathrm{H^-}$ (@def:f3-14-hydride-transfer, @fig:f3-14-hydride). Một mũi tên cong mang hydride từ một carbon cho tới một chất nhận, oxi hoá chất cho và khử chất nhận (@mech:f3-14-hydride-transfer, @fig:f3-14-hydride-transfer-strip). NAD là chất mang chính: $\mathrm{NAD^+}$ nhận một hydride lên một carbon của vòng phẳng của nó để trở thành NADH (@def:f3-14-nad, @fig:f3-14-nad). Một flavin cũng nhận hai hydrogen, nhưng còn có thể dời các electron của nó từng cái một, điều làm nó thành bản lề tới thế giới một electron (@def:f3-14-flavin).
 - Một liên kết có thể phá đều, một electron về mỗi nguyên tử, đó là sự phân cắt đồng li và cần hai mũi tên móc câu (@def:f3-14-homolysis, @fig:f3-14-homolysis). Nó tạo hai gốc tự do. Một gốc tự do là một nguyên tử hoặc phân tử với một electron độc thân, vẽ là một chấm, và nó phản ứng dễ dàng để ghép cặp electron ấy, thường bằng cách kéo một hydrogen khỏi một láng giềng (@def:f3-14-radical).
 - Chuyền electron độc thân đi tạo một chuỗi gốc tự do, với ba giai đoạn: sự khơi mào, sự lan truyền và sự tắt mạch (@def:f3-14-radical-chain, @fig:f3-14-radical-chain). Sự lan truyền lặp lại nhiều lần cho một lần bắt đầu, nên một gốc tự do duy nhất có thể biến đổi nhiều phân tử. Trong một màng đây là sự peroxide hoá lipid, một chuỗi chạy xuống một hàng các acid béo (@mech:f3-14-chain).
-- Oxygen là một gốc tự do gấp đôi, với hai electron độc thân, nhưng phản ứng chậm với các electron đã ghép cặp, điều cho ta sống trong không khí (@fig:f3-14-oxygen-ros). Bị khử một phần đường, nó tạo các dạng oxy phản ứng: superoxide, rồi hydrogen peroxide, rồi gốc hydroxyl (@def:f3-14-reactive-oxygen-species). Một tế bào dùng oxygen tạo một dòng đều đặn các dạng ấy (@prin:f3-14-ros-made), được cho thấy bởi enzyme chuyên dụng superoxide dismutase (@ev:f3-14-superoxide).
+- Oxygen là một gốc tự do gấp đôi, với hai electron độc thân, nhưng phản ứng chậm với các electron đã ghép cặp, điều cho ta sống trong không khí (@fig:f3-14-oxygen-ros). Bị khử một phần đường, nó tạo các dạng oxygen phản ứng: superoxide, rồi hydrogen peroxide, rồi gốc hydroxyl (@def:f3-14-reactive-oxygen-species). Một tế bào dùng oxygen tạo một dòng đều đặn các dạng ấy (@prin:f3-14-ros-made), được cho thấy bởi enzyme chuyên dụng superoxide dismutase (@ev:f3-14-superoxide).
 - Một chất chống oxi hoá kết thúc một chuỗi bằng cách trao một nguyên tử hydrogen cho một gốc tự do đang mang chuỗi và chính nó trở thành một gốc tự do ổn định, trải-vòng (@def:f3-14-antioxidant, @fig:f3-14-antioxidant). Vitamin E giữ các chất béo của một màng theo cách này, và vitamin C phục hồi nó ở mặt nước. Sự hoá nâu của một quả táo cắt ra, và việc nó dừng lại nhờ nước cốt chanh, là cùng một hoá học trên một cái đĩa (@lab:f3-14-apple).
 
 @fig:f3-14-summary đặt hai sợi lên một bức hình.
@@ -32,7 +32,7 @@ Chương trong một bức hình. Bên trái thế giới hai electron được 
 | gốc tự do | @sec:the-unpaired-electron |
 | sự phân cắt đồng li | @sec:the-unpaired-electron |
 | chuỗi gốc tự do | @sec:the-radical-chain |
-| dạng oxy phản ứng | @sec:oxygen-and-reactive-species |
+| dạng oxygen phản ứng | @sec:oxygen-and-reactive-species |
 | chất chống oxi hoá | @sec:the-antioxidant |
 
 ## Kí hiệu

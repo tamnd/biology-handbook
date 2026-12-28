@@ -8,13 +8,13 @@ from bhb.figlib import figure, tint
 @figure("f3-03-across-scales",
     size=(5.02, 1.9),
     alt="A path with four stops, left to right, each a growing orange circle, showing one functional group"
-    " reaching across scales. The group, a phosphate, about a tenth of a nanometre. The molecule, ATP,"
+    " reaching across scales. The group, a phosphate, about 0.3 nanometres. The molecule, ATP,"
     " about a nanometre. The cell, which spends ATP, about ten micrometres. The body, which runs on ATP,"
     " about a metre. The circles grow from left to right to show the change in size.")
 def across_scales(c):
     inch(c)
     stops = (
-        (0.42, 0.3, "the group|a phosphate|about 0.1 nm"),
+        (0.42, 0.3, "the group|a phosphate|about 0.3 nm"),
         (1.5, 0.4, "the molecule|ATP|about 1 nm"),
         (2.8, 0.5, "the cell|spends ATP|about 10 µm"),
         (4.35, 0.62, "the body|runs on ATP|about 1 m"),

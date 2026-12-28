@@ -71,7 +71,7 @@ The four derivatives of the cell form a ladder of acyl donors.
 ::: exercise exr:f3-11-why-thioester {level=2 kind=context}
 A cell carries its acetyl group on a thioester.
 
-1. Does sulphur steady the carbonyl more or less than oxygen or nitrogen?
+1. Does sulfur steady the carbonyl more or less than oxygen or nitrogen?
 2. Is the $\mathrm{-SR}$ group a good or a poor leaving group?
 3. Why is a thioester a better compromise for the cell than an anhydride or an amide?
 :::

@@ -1,7 +1,7 @@
 ---
 title: Mũi tên theo các electron
 source: content/F3-organic-chemistry-for-biology/07-the-curved-arrow/01-the-arrow-that-follows-the-electrons.md
-source_hash: 05578bbf
+source_hash: 4e555d8a
 translator: agent:f3-ch07
 reviewed_by: ""
 ---
@@ -18,8 +18,8 @@ Một **mũi tên cong** là một mũi tên có đầu đầy đủ chỉ một
 
 Mũi tên có một hình cố định, được vẽ trong @fig:f3-07-arrow-anatomy. Nó bắt đầu nơi có electron và nó kết thúc nơi electron đi tới. Nó không bao giờ bắt đầu trong khoảng không trống, và nó không bao giờ bắt đầu trên một điện tích dương, vì một điện tích dương là một nơi thiếu electron, không phải một nơi có một cặp dư để cho. Đặt đúng đuôi và đầu thì mũi tên nói với người đọc chính xác các electron làm gì.
 
-::: figure fig:f3-07-arrow-anatomy {fig=f3-07-arrow-anatomy width=0.95 alt="Bốn hình vẽ nhỏ của một mũi tên cong trong một hàng. Thứ nhất, một mũi tên có đuôi trên một cặp electron riêng gồm hai chấm trên một nguyên tử và đầu chỉ tới một nguyên tử riêng, ghi nhãn cặp riêng tới nguyên tử, tạo một cặp electron riêng mới. Thứ hai, một mũi tên có đuôi trên một cặp electron riêng và đầu chỉ tới khoảng trống cạnh một nguyên tử, ghi nhãn cặp riêng tới một khoảng trống, tạo một liên kết mới. Thứ ba, một mũi tên có đuôi trên một đường liên kết và đầu chỉ tới một trong hai nguyên tử, ghi nhãn liên kết tới nguyên tử, tạo một cặp electron riêng mới và phá liên kết. Thứ tư, một mũi tên có đuôi trên một liên kết và đầu chỉ tới một khoảng trống kề bên, ghi nhãn liên kết tới một khoảng trống, tạo một liên kết mới. Một ghi chú viết đuôi luôn nằm trên electron, đầu luôn nằm trên nhà mới của chúng."}
-Bốn bước mà một mũi tên cong có thể làm. Đuôi nằm trên một cặp electron, một cặp electron riêng hoặc một liên kết. Đầu chỉ tới nhà mới của cặp ấy, một nguyên tử cho một cặp electron riêng mới hoặc một khoảng trống cho một liên kết mới. Mọi mũi tên trong tập này là một trong bốn bước này.
+::: figure fig:f3-07-arrow-anatomy {fig=f3-07-arrow-anatomy width=0.95 alt="Ba hình vẽ nhỏ của một mũi tên cong trong một hàng. Thứ nhất, một mũi tên có đuôi trên một cặp electron riêng gồm hai chấm trên một nguyên tử A và đầu chỉ tới khoảng trống giữa A và một nguyên tử thứ hai B, ghi nhãn cặp riêng tới khoảng trống, tạo một liên kết mới. Thứ hai, một mũi tên có đuôi trên một đường liên kết và đầu chỉ tới một trong hai nguyên tử, ghi nhãn liên kết tới nguyên tử, tạo một cặp electron riêng mới và phá liên kết. Thứ ba, một mũi tên có đuôi trên một liên kết đôi và đầu chỉ tới khoảng trống cạnh một nguyên tử thứ ba C, ghi nhãn liên kết tới khoảng trống, tạo một liên kết mới. Một ghi chú viết đuôi luôn nằm trên electron, đầu luôn nằm trên nhà mới của chúng."}
+Ba bước mà một mũi tên cong có thể làm. Đuôi nằm trên một cặp electron, một cặp electron riêng hoặc một liên kết. Đầu chỉ tới nhà mới của cặp ấy, một nguyên tử cho một cặp electron riêng mới hoặc một khoảng trống cho một liên kết mới. Mọi mũi tên trong tập này là một trong ba bước này. Khi một cặp electron riêng tạo một liên kết với một nguyên tử thứ hai, nhà hoá học thường vẽ đầu mũi tên tới tận nguyên tử đó; liên kết mới vẫn lấp khoảng trống giữa hai nguyên tử.
 :::
 
 ## Một đầu đầy đủ cho một cặp, một móc câu cho một electron đơn

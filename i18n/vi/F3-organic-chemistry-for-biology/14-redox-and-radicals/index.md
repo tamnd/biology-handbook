@@ -22,7 +22,7 @@ Sau chương này bạn có thể:
 - nói một carbon dời hướng nào khi nó bị oxi hoá hay bị khử, và gọi tên các bước oxi hoá khử thường gặp của tế bào, từ alcohol sang aldehyde sang acid và từ alkene sang alkane;
 - gọi tên [[hydride-transfer>|chuyển hydride]] là bước hai electron của oxi hoá khử, và nói [[nad>|NAD]] và các [[flavin>|flavin]] mang hydride ra sao;
 - nói một [[radical>|gốc tự do]] là gì, vẽ [[homolysis>|sự phân cắt đồng li]] bằng hai mũi tên móc câu, và theo một [[radical-chain>|chuỗi gốc tự do]] qua ba giai đoạn của nó;
-- nói vì sao oxygen là một gốc tự do và tạo ra [[reactive-oxygen-species>|dạng oxy phản ứng]], và một [[antioxidant>|chất chống oxi hoá]] như vitamin E dừng một chuỗi trong một màng ra sao.
+- nói vì sao oxygen là một gốc tự do và tạo ra [[reactive-oxygen-species>|dạng oxygen phản ứng]], và một [[antioxidant>|chất chống oxi hoá]] như vitamin E dừng một chuỗi trong một màng ra sao.
 
 ## Bạn đã sẵn sàng chưa?
 

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F3-organic-chemistry-for-biology/11-acyl-transfer/exercises.md
-source_hash: 0a35123e
+source_hash: a422d17b
 translator: agent:f3-ch11
 reviewed_by: ""
 ---
@@ -9,10 +9,10 @@ reviewed_by: ""
 Một sao nghĩa là một bài ngắn, và ba sao nghĩa là một dự án nhỏ. Với mỗi lần chuyển, hãy gọi tên chất cho acyl và tác nhân ái nhân trước, rồi vẽ các mũi tên. Với mỗi mũi tên, hãy chạy bốn câu hỏi của Chương 7: đuôi có ngự trên một cặp electron không, đầu có đáp xuống một nguyên tử hoặc một chỗ trống liên kết không, có nguyên tử nào vượt quá bốn liên kết không, và tổng điện tích có cân bằng không.
 
 ::: exercise exr:f3-11-acyl-meaning {level=1 kind=context}
-Một nhóm acyl đến từ một acid carboxylic.
+Một nhóm acyl đến từ một carboxylic acid.
 
-1. Bạn lấy đi gì khỏi một acid carboxylic để còn lại nhóm acyl?
-2. Viết nhóm acyl của acid acetic, $\mathrm{CH_3{-}CO{-}OH}$, và cho tên của nó.
+1. Bạn lấy đi gì khỏi một carboxylic acid để còn lại nhóm acyl?
+2. Viết nhóm acyl của acetic acid, $\mathrm{CH_3{-}CO{-}OH}$, và cho tên của nó.
 3. Điều gì luôn đúng với carbon ở tâm của một nhóm acyl?
 :::
 
@@ -20,7 +20,7 @@ Một nhóm acyl đến từ một acid carboxylic.
 Mỗi dẫn xuất là một nhóm acyl trên một nguyên tử khác nhau.
 
 1. Một nhóm acyl nối với $\mathrm{-O{-}R}$ là dẫn xuất nào?
-2. Một nhóm acyl nối với một nitơ là dẫn xuất nào?
+2. Một nhóm acyl nối với một nitrogen là dẫn xuất nào?
 3. Một nhóm acyl nối với $\mathrm{-S{-}R}$ là dẫn xuất nào?
 :::
 
@@ -75,7 +75,7 @@ Bốn dẫn xuất của tế bào tạo thành một cái thang các chất cho
 ::: exercise exr:f3-11-why-thioester {level=2 kind=context}
 Một tế bào mang nhóm acetyl của nó trên một thioester.
 
-1. Lưu huỳnh ổn định carbonyl nhiều hơn hay ít hơn oxy hoặc nitơ?
+1. Sulfur ổn định carbonyl nhiều hơn hay ít hơn oxygen hoặc nitrogen?
 2. Nhóm $\mathrm{-SR}$ là một nhóm rời tốt hay kém?
 3. Vì sao một thioester là một thoả hiệp tốt hơn cho tế bào so với một anhydride hoặc một amide?
 :::
@@ -89,10 +89,10 @@ Phản ứng thuỷ phân cắt một dẫn xuất bằng nước.
 :::
 
 ::: exercise exr:f3-11-peptide-length {level=2 kind=data}
-Liên kết carbon-với-nitơ của một peptide đo được khoảng $0.133\ \mathrm{nm}$. Một liên kết đơn khoảng $0.147\ \mathrm{nm}$ và một liên kết đôi khoảng $0.127\ \mathrm{nm}$.
+Liên kết carbon-với-nitrogen của một peptide đo được khoảng $0.133\ \mathrm{nm}$. Một liên kết đơn khoảng $0.147\ \mathrm{nm}$ và một liên kết đôi khoảng $0.127\ \mathrm{nm}$.
 
 1. Độ dài liên kết peptide rơi vào đâu so với giá trị đơn và giá trị đôi?
-2. Độ dài của nó cho bạn biết gì về cặp electron tự do của nitơ?
+2. Độ dài của nó cho bạn biết gì về cặp electron tự do của nitrogen?
 3. Cho một tính chất khác của nhóm peptide suy ra từ liên kết đôi một phần.
 :::
 
@@ -131,15 +131,15 @@ Phân biệt ba phản ứng của hoá học carbon.
 ::: exercise exr:f3-11-build-ester {level=3 kind=derivation}
 Dựng một trình bày đầy đủ về sự chuyển nhóm acyl tạo một ester từ một thioester và một alcohol.
 
-1. Vẽ hai mũi tên đầu: oxy alcohol cộng vào carbon carbonyl và một cặp electron đi lên oxy. Gọi tên tiểu phân hình thành.
-2. Vẽ hai mũi tên cuối: oxy đẩy ngược xuống và một nhóm rời đi. Nhóm nào rời đi, và dưới dạng gì?
+1. Vẽ hai mũi tên đầu: oxygen alcohol cộng vào carbon carbonyl và một cặp electron đi lên oxygen. Gọi tên tiểu phân hình thành.
+2. Vẽ hai mũi tên cuối: oxygen đẩy ngược xuống và một nhóm rời đi. Nhóm nào rời đi, và dưới dạng gì?
 3. Gọi tên sản phẩm và nhóm rời, và nói vì sao sự chuyển chạy theo hướng này trên thang.
 :::
 
 ::: exercise exr:f3-11-why-activate {level=3 kind=derivation}
 Một tế bào tiêu năng lượng để mang các nhóm acyl trên các thioester và để nạp các amino acid lên RNA dưới dạng các ester.
 
-1. Một acid carboxylic tự do nằm thấp trên thang. Vì sao nhóm acyl của nó không thể tự nó được trao cho một amine?
+1. Một carboxylic acid tự do nằm thấp trên thang. Vì sao nhóm acyl của nó không thể tự nó được trao cho một amine?
 2. Việc tạo một thioester hoặc một ester trước làm gì với chỗ của nhóm acyl trên thang?
 3. Dùng cái thang, giải thích vì sao tế bào phải trả giá để leo lên trước mỗi lần chuyển xuống dốc mà nó chạy.
 :::

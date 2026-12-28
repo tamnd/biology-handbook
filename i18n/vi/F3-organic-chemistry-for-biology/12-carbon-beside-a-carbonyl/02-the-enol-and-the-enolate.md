@@ -1,7 +1,7 @@
 ---
 title: Enol và enolate
 source: content/F3-organic-chemistry-for-biology/12-carbon-beside-a-carbonyl/02-the-enol-and-the-enolate.md
-source_hash: 885bd351
+source_hash: 38f8b26d
 translator: agent:f3-ch12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Hãy khởi từ dạng thường ngày, dạng có nhóm carbonyl và các hydr
 Dạng keto và dạng enol không phải là hai phân tử khác nhau mà bạn có thể đóng chai tách riêng. Chúng là một chất duy nhất chập chờn giữa hai hình dạng, như @fig:f3-12-keto-enol cho thấy. Với một ketone trơn như acetone thì enol là một phần rất nhỏ của hỗn hợp, ít hơn một phân tử trên một triệu ở bất kỳ thời điểm nào [@mcmurry2023]. Với pentane-2,4-dione, có một carbonyl ở mỗi phía để làm vững liên kết đôi, enol chiếm phần lớn hỗn hợp [@clayden2012]. Dù theo cách nào, enol luôn ở đó, và nó là dạng phản ứng.
 
 ::: figure fig:f3-12-keto-enol {fig=f3-12-keto-enol width=0.9 alt="Một hợp chất carbonyl vẽ ở hai dạng nối với nhau bằng một mũi tên cân bằng hai đầu. Bên trái, dạng keto: một carbon carbonyl nối đôi với oxygen, với một carbon alpha mang một hydrogen được tô màu. Ba mũi tên cong cho thấy một cặp electron riêng của oxygen nhận hydrogen alpha, cặp electron của liên kết carbon-hydrogen tạo liên kết đôi carbon-carbon, và cặp electron của liên kết đôi carbonyl đi lên oxygen. Bên phải, dạng enol: một liên kết đôi carbon-carbon với một nhóm O H trên carbon carbonyl trước đó. Một nhãn dưới bên trái viết dạng keto, phổ biến, và dưới bên phải viết dạng enol, lượng vết phản ứng. Một ghi chú viết một hydrogen alpha chuyển từ carbon sang oxygen."}
-Hiện tượng hỗ biến keto-enol. Một hydrogen alpha chuyển từ carbon alpha sang oxygen. Liên kết đôi carbonyl trượt thành một liên kết đôi carbon-carbon, và một $\mathrm{-OH}$ xuất hiện. Dạng keto phổ biến, enol là một lượng vết phản ứng, và hai dạng trao đổi nhanh.
+Hiện tượng hỗ biến keto-enol. Một hydrogen alpha chuyển từ carbon alpha sang oxygen. Liên kết đôi carbonyl trượt thành một liên kết đôi carbon-carbon, và một $\mathrm{-OH}$ xuất hiện. Dạng keto phổ biến, enol là một lượng vết phản ứng, và hai dạng trao đổi nhanh. Các mũi tên cho thấy tổng của sự thay đổi; trong một tế bào, một acid và một base chuyển hydrogen qua hai bước.
 :::
 
 ## Anion ở giữa hai dạng

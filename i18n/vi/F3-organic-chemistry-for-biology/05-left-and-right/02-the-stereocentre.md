@@ -24,8 +24,8 @@ Quy tắc cần nhớ là quy tắc bốn nhóm khác nhau. Một carbon là m�
 Bên trái, một carbon nối với bromine, chlorine, fluorine và hydrogen: bốn nhóm khác nhau, nên là một tâm lập thể. Bên phải, một carbon có hai chlorine: hai nhóm giống nhau, nên không phải một tâm lập thể. Phân tử thứ hai có thể đặt lên ảnh gương của nó.
 :::
 
-::: example ex:f3-05-find-centre (Tìm tâm lập thể trong acid lactic)
-Acid lactic, acid dồn lại trong một cơ bắp mỏi và làm chua sữa, là $\mathrm{CH_3{-}CHOH{-}COOH}$. Hãy nhìn carbon ở giữa. Bốn nhóm của nó là một hydrogen, một hydroxyl ($\mathrm{OH}$), một methyl ($\mathrm{CH_3}$) và một carboxyl ($\mathrm{COOH}$). Cả bốn đều khác nhau, nên carbon ở giữa là một tâm lập thể và acid lactic thì thủ tính. Hai carbon kia thì không: carbon methyl mang ba hydrogen, và carbon carboxyl có một liên kết đôi và chỉ ba nhóm. Một tâm lập thể là đủ để làm cho cả phân tử có tay.
+::: example ex:f3-05-find-centre (Tìm tâm lập thể trong lactic acid)
+Lactic acid, acid dồn lại trong một cơ bắp mỏi và làm chua sữa, là $\mathrm{CH_3{-}CHOH{-}COOH}$. Hãy nhìn carbon ở giữa. Bốn nhóm của nó là một hydrogen, một hydroxyl ($\mathrm{OH}$), một methyl ($\mathrm{CH_3}$) và một carboxyl ($\mathrm{COOH}$). Cả bốn đều khác nhau, nên carbon ở giữa là một tâm lập thể và lactic acid thì thủ tính. Hai carbon kia thì không: carbon methyl mang ba hydrogen, và carbon carboxyl có một liên kết đôi và chỉ ba nhóm. Một tâm lập thể là đủ để làm cho cả phân tử có tay.
 :::
 
 Cách nhanh nhất để tin tất cả những điều này là dựng nó. Bạn không cần một bộ dụng cụ hoá học. Một cục đất nặn hay một viên kẹo mềm làm một carbon rất tốt, và bốn que làm bốn liên kết của nó. Đặt bốn màu khác nhau lên bốn que và bạn có một carbon thủ tính trong tay. Dựng ảnh gương của nó và thử đặt cái này lên cái kia: bạn không làm được, dù xoay chúng thế nào. Bài thực hành sau dẫn bạn qua việc đó.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.87pt" height="99.94pt" viewBox="0 0 354.87 99.94">
 <!-- figure f3-02-bonds-and-rings from figs/F3/f3-02-bonds-and-rings.py, function bonds_and_rings; fig:f3-02-bonds-and-rings -->
-<metadata id="m3-figure">{"name": "f3-02-bonds-and-rings", "source": "figs/F3/f3-02-bonds-and-rings.py", "function": "bonds_and_rings", "labels": ["fig:f3-02-bonds-and-rings"], "sha256": "36738e612362c452578f0ade02a0be7145978e387a9b536914d124362a034d53", "sidecar": "cdb6fc6e735bb0d0ad4494891b14999567c39b1a8914b9892ea943dd375e618d", "alt": "Four small skeletal formulas in a row. First, labelled double bond, two dots joined by two short parallel lines, with the formula C2 H4 below. Second, labelled a ring, a plain hexagon of six lines, with the formula C6 H12 below. Third, labelled benzene, a hexagon with a circle drawn inside it, with the formula C6 H6 below. Fourth, a Y-shaped frame with a letter O joined to the central carbon by two parallel lines, labelled C equals O, with the formula C3 H6 O below."}</metadata>
+<metadata id="m3-figure">{"name": "f3-02-bonds-and-rings", "source": "figs/F3/f3-02-bonds-and-rings.py", "function": "bonds_and_rings", "labels": ["fig:f3-02-bonds-and-rings"], "sha256": "36738e612362c452578f0ade02a0be7145978e387a9b536914d124362a034d53", "sidecar": "5a62800755ac5299e9a32645b33c32574d5d8dbfb118c2eb08b89562714a5cb2", "alt": "Four small skeletal formulas in a row. First, labelled double bond, two dots joined by two short parallel lines, with the formula C2 H4 below. Second, labelled a ring, a plain hexagon of six lines, with the formula C6 H12 below. Third, labelled benzene, a hexagon with a circle drawn inside it, with the formula C6 H6 below. Fourth, a Y-shaped frame with a letter O joined to the central carbon by two parallel lines, labelled C equals O, with the formula C3 H6 O below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -156,16 +156,17 @@
 <use xlink:href="#glyph-1-0" x="135.749" y="96.331"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-17" x="215.92" y="10.643"/>
+<use xlink:href="#glyph-0-17" x="213.917" y="10.643"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-18" x="220.418" y="10.643"/>
+<use xlink:href="#glyph-0-18" x="218.416" y="10.643"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="224.433" y="10.643"/>
-<use xlink:href="#glyph-0-19" x="229.29" y="10.643"/>
-<use xlink:href="#glyph-0-18" x="233.089" y="10.643"/>
-<use xlink:href="#glyph-0-4" x="237.095" y="10.643"/>
+<use xlink:href="#glyph-0-4" x="222.43" y="10.643"/>
+<use xlink:href="#glyph-0-19" x="227.287" y="10.643"/>
+<use xlink:href="#glyph-0-18" x="231.086" y="10.643"/>
+<use xlink:href="#glyph-0-4" x="235.092" y="10.643"/>
+<use xlink:href="#glyph-0-18" x="239.949" y="10.643"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-10" x="219.495" y="94.449"/>

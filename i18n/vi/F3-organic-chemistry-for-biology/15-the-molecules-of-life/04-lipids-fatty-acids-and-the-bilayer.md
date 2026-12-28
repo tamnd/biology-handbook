@@ -10,7 +10,7 @@ Họ thứ hai là các lipid. Một lipid không được giữ với nhau như
 
 ## Acid béo là đơn vị
 
-Một acid béo là đơn vị dựng của phần lớn các lipid. Nó là một mạch dài carbon và hydrogen với một nhóm acid carboxylic ở một đầu.
+Một acid béo là đơn vị dựng của phần lớn các lipid. Nó là một mạch dài carbon và hydrogen với một nhóm carboxylic acid ở một đầu.
 
 ::: definition def:f3-15-fatty-acid (Fatty acid) {lean="none: a term of chemistry, not a statement of mathematics"}
 Một **acid béo** là một mạch hydrocarbon dài mang một [[carboxyl-group|nhóm carboxyl]] ở một đầu. Mạch thì nhờn và nước đẩy nó ra; đầu carboxyl mang điện tích và trộn với nước. Một acid béo không có liên kết đôi nào trong mạch của nó thì bão hoà và xếp thẳng; một acid béo có một liên kết đôi *cis* thì có một chỗ gập, như Chương 4 đã vẽ, và xếp lỏng. Nhóm carboxyl là chỗ acid béo nối với glycerol, qua một ester.

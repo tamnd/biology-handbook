@@ -6,7 +6,7 @@ translator: agent:f3-ch14
 reviewed_by: ""
 ---
 
-Chuỗi gốc tự do của phần trước nuôi trên oxygen. Đây không phải ngẫu nhiên. Oxygen bản thân là một gốc tự do, và các phân tử mà một tế bào tạo khi nó khử oxygen từng electron một là trong số phản ứng mạnh nhất trong sinh học. Phần này cho thấy vì sao oxygen là một gốc tự do, dựng cái thang các dạng oxy phản ứng, và đưa ra bằng chứng rằng một tế bào tạo chúng.
+Chuỗi gốc tự do của phần trước nuôi trên oxygen. Đây không phải ngẫu nhiên. Oxygen bản thân là một gốc tự do, và các phân tử mà một tế bào tạo khi nó khử oxygen từng electron một là trong số phản ứng mạnh nhất trong sinh học. Phần này cho thấy vì sao oxygen là một gốc tự do, dựng cái thang các dạng oxygen phản ứng, và đưa ra bằng chứng rằng một tế bào tạo chúng.
 
 ## Oxygen là một gốc tự do
 
@@ -15,7 +15,7 @@ Oxygen của không khí, $\mathrm{O_2}$, giữ hai electron độc thân, một
 Con đường chậm có một cái giá. Khi một tế bào dùng oxygen, phần lớn ở cuối chuỗi hô hấp, nó trao cho oxygen bốn electron và bốn proton để tạo hai nước, điều này an toàn. Thi thoảng một electron rò ra sớm, thường từ một flavin đã bị khử, và khử oxygen chỉ một phần đường. Mỗi bước một phần tạo một dạng phản ứng.
 
 ::: definition def:f3-14-reactive-oxygen-species (Reactive oxygen species) {lean="none: a term of chemistry, not a statement of mathematics"}
-Một **dạng oxy phản ứng** là một phân tử phản ứng được tạo bằng cách khử oxygen một phần đường. Cộng một electron vào $\mathrm{O_2}$ cho gốc superoxide $\mathrm{O_2^{-}{\cdot}}$; một electron thứ hai và hai proton cho hydrogen peroxide $\mathrm{H_2O_2}$, vốn không phải một gốc tự do nhưng phân rã thành một; và một bước thứ ba cho gốc hydroxyl $\mathrm{{\cdot}OH}$, phản ứng mạnh nhất trong tất cả, vốn khởi đầu các chuỗi tức thì. Các dạng này, viết là ROS, gây hại cho chất béo, protein và DNA, và một tế bào giữ một bộ phòng vệ chống lại chúng.
+Một **dạng oxygen phản ứng** là một phân tử phản ứng được tạo bằng cách khử oxygen một phần đường. Cộng một electron vào $\mathrm{O_2}$ cho gốc superoxide $\mathrm{O_2^{-}{\cdot}}$; một electron thứ hai và hai proton cho hydrogen peroxide $\mathrm{H_2O_2}$, vốn không phải một gốc tự do nhưng phân rã thành một; và một bước thứ ba cho gốc hydroxyl $\mathrm{{\cdot}OH}$, phản ứng mạnh nhất trong tất cả, vốn khởi đầu các chuỗi tức thì. Các dạng này, viết là ROS, gây hại cho chất béo, protein và DNA, và một tế bào giữ một bộ phòng vệ chống lại chúng.
 :::
 
 ## Cái thang các dạng phản ứng
@@ -23,11 +23,11 @@ Một **dạng oxy phản ứng** là một phân tử phản ứng được t�
 @fig:f3-14-oxygen-ros vẽ cái thang. Bắt đầu tại $\mathrm{O_2}$. Cộng một electron và bạn đạt tới superoxide, $\mathrm{O_2^{-}{\cdot}}$, vẫn là một gốc tự do. Cộng một electron thứ hai và hai proton và bạn đạt tới hydrogen peroxide, $\mathrm{H_2O_2}$, vốn không phải một gốc tự do nhưng vẫn phản ứng và, tệ hơn, có thể phá tại liên kết oxygen-tới-oxygen của nó để cho gốc hydroxyl. Gốc hydroxyl, $\mathrm{{\cdot}OH}$, là cuối cái thang và phản ứng mạnh nhất: nó kéo một hydrogen khỏi hầu như bất kì phân tử nào nó gặp và nên khởi đầu một chuỗi ngay tại chỗ. Cộng những electron và proton cuối và bạn đạt tới nước, vốn an toàn. Nguy hiểm nằm ở các bậc giữa, và một tế bào làm việc để qua chúng nhanh chóng.
 
 ::: figure fig:f3-14-oxygen-ros {fig=f3-14-oxygen-ros width=1 alt="Một hàng năm dạng, từ trái sang phải, mỗi dạng đạt tới bằng cách cộng một electron. Đầu tiên O 2 với hai chấm đánh dấu, ghi là oxygen, gốc tự do gấp đôi. Một mũi tên ghi là cộng một electron dẫn tới O 2 với một dấu trừ và một chấm, ghi là superoxide, một gốc tự do. Một mũi tên ghi là cộng một electron và hai proton dẫn tới H 2 O 2, ghi là hydrogen peroxide, không là gốc. Một mũi tên đỏ ghi là cộng một electron, liên kết O-O gãy, dẫn tới O H với một chấm, ghi là gốc hydroxyl, phản ứng mạnh nhất. Một mũi tên cuối ghi là cộng một electron và một proton dẫn tới H 2 O, ghi là nước, an toàn. Ba gốc tự do nằm trong vòng tròn đỏ và mang chấm, hai dạng còn lại nằm trong vòng tròn xanh. Một chú thích ghi các bậc giữa là các dạng phản ứng mà tế bào phải qua nhanh chóng."}
-Cái thang các dạng oxy phản ứng. Oxygen giữ hai electron độc thân. Một electron cho superoxide, một gốc tự do; một electron thứ hai với hai proton cho hydrogen peroxide, không phải một gốc tự do nhưng có thể phá thành gốc hydroxyl, phản ứng mạnh nhất trong tất cả. Những electron cuối cho nước, vốn an toàn. Nguy hiểm nằm ở các bậc giữa.
+Cái thang các dạng oxygen phản ứng. Oxygen giữ hai electron độc thân. Một electron cho superoxide, một gốc tự do; một electron thứ hai với hai proton cho hydrogen peroxide, không phải một gốc tự do nhưng có thể phá thành gốc hydroxyl, phản ứng mạnh nhất trong tất cả. Những electron cuối cho nước, vốn an toàn. Nguy hiểm nằm ở các bậc giữa.
 :::
 
 ::: principle prin:f3-14-ros-made (A cell that uses oxygen makes reactive oxygen species) {scope="các tế bào dùng oxygen để nhận electron, tức là hầu hết các tế bào động vật, thực vật, nấm và nhiều tế bào vi khuẩn" evidence=ev:f3-14-superoxide}
-Một tế bào khử oxygen để lấy năng lượng tạo một dòng nhỏ, đều đặn các dạng oxy phản ứng, bởi một electron thi thoảng khử oxygen một phần đường thay vì suốt đường tới nước. Dòng này là một sản phẩm phụ của việc dùng oxygen, không phải một lỗi có thể gỡ bỏ, nên mọi tế bào như vậy đều mang phòng vệ chống lại nó. Ngoại lệ: các tế bào không dùng oxygen tạo ít hơn nhiều, và một tế bào bị tấn công hoặc chịu áp lực có thể tạo ROS một cách có chủ đích như một vũ khí hoặc một tín hiệu.
+Một tế bào khử oxygen để lấy năng lượng tạo một dòng nhỏ, đều đặn các dạng oxygen phản ứng, bởi một electron thi thoảng khử oxygen một phần đường thay vì suốt đường tới nước. Dòng này là một sản phẩm phụ của việc dùng oxygen, không phải một lỗi có thể gỡ bỏ, nên mọi tế bào như vậy đều mang phòng vệ chống lại nó. Ngoại lệ: các tế bào không dùng oxygen tạo ít hơn nhiều, và một tế bào bị tấn công hoặc chịu áp lực có thể tạo ROS một cách có chủ đích như một vũ khí hoặc một tín hiệu.
 :::
 
 ::: evidence ev:f3-14-superoxide (How do we know a cell makes superoxide?)
@@ -55,7 +55,7 @@ $\mathrm{O_2}$ giữ bao nhiêu electron độc thân, và vì sao một phân t
 :::
 
 ::: check chk:f3-14-ros-ladder
-Hãy gọi tên ba dạng oxy phản ứng được tạo bằng cách khử oxygen từng bước một, và nói cái nào trong chúng không phải một gốc tự do.
+Hãy gọi tên ba dạng oxygen phản ứng được tạo bằng cách khử oxygen từng bước một, và nói cái nào trong chúng không phải một gốc tự do.
 :::
 
 ::: check chk:f3-14-sod-evidence

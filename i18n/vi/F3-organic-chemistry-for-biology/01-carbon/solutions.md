@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-organic-chemistry-for-biology/01-carbon/solutions.md
-source_hash: 26ac6829
+source_hash: 83eacb03
 translator: agent:f3-ch01
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ Sáu nguyên tử carbon cả thảy: năm trong vòng và một nữa ngoài n�
 :::
 
 ::: answer chk:f3-01-same-plan
-Cả hai đều là một khung carbon mang các nhóm các nguyên tử khác, với khung giữ hình dạng và các nhóm làm phần hoá học. Các khung khác nhau về kích thước, hai nguyên tử carbon so với mười sáu, nhưng bản thiết kế khung-cộng-các-nhóm thì như nhau.
+Cả hai đều là một khung carbon mang các nhóm các nguyên tử khác, với khung giữ hình dạng và các nhóm làm phần hoá học. Các khung khác nhau về kích thước, ba nguyên tử carbon so với mười sáu, nhưng bản thiết kế khung-cộng-các-nhóm thì như nhau.
 :::
 
 ::: answer chk:f3-01-scales-order

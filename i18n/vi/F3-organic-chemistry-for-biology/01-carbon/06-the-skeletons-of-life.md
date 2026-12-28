@@ -1,7 +1,7 @@
 ---
 title: Các khung của sự sống
 source: content/F3-organic-chemistry-for-biology/01-carbon/06-the-skeletons-of-life.md
-source_hash: 8059633e
+source_hash: a972a444
 translator: agent:f3-ch01
 reviewed_by: ""
 ---
@@ -16,9 +16,9 @@ Trước hết hãy nhìn phân tử đường glucose, nhiên liệu mà máu b
 
 Tiếp theo hãy nhìn palmitate, một trong các phân tử mỡ trữ dưới da bạn. Khung của nó là một mạch thẳng gồm mười sáu nguyên tử carbon, dựng nhờ sự tạo mạch của @sec:chains-rings-and-branches. Ở một đầu ngồi một carbon liên kết đôi với một oxygen và liên kết đơn với một oxygen khác, một nhóm gọi là [[carbonyl-group>|carbonyl]] khi nó đứng ở đầu một acid. Mạch dài là phần yên tĩnh, giữ với nhau bởi các liên kết carbon-carbon mạnh. Nhóm ở đầu là nơi phần hoá học xảy ra.
 
-Cuối cùng hãy nhìn alanine, một trong hai mươi amino acid dựng nên mọi protein. Khung của nó chỉ gồm hai nguyên tử carbon. Một carbon mang một nhóm nitrogen, và carbon kia là một carbonyl, liên kết đôi với oxygen. Nhỏ như nó vốn vậy, alanine cho thấy khuôn mẫu của cả tập sách: một khung carbon, với một nhóm các nguyên tử khác tại mỗi nơi mà có cái gì phản ứng. Một nhóm các nguyên tử cho một phân tử các phản ứng của nó là một [[functional-group>|nhóm chức]], và chương tiếp theo nói về việc đọc chúng ra từ một hình vẽ.
+Cuối cùng hãy nhìn alanine, một trong hai mươi amino acid dựng nên mọi protein. Khung của nó chỉ gồm ba nguyên tử carbon. Carbon ở giữa mang một nhóm nitrogen, carbon ở một đầu có liên kết đôi với một oxygen, và carbon ở đầu kia chỉ mang hydrogen. Nhỏ như nó vốn vậy, alanine cho thấy khuôn mẫu của cả tập sách: một khung carbon, với một nhóm các nguyên tử khác tại mỗi nơi mà có cái gì phản ứng. Một nhóm các nguyên tử cho một phân tử các phản ứng của nó là một [[functional-group>|nhóm chức]], và chương tiếp theo nói về việc đọc chúng ra từ một hình vẽ.
 
-Ba phân tử chia chung bản thiết kế chạy xuyên suốt cả sự sống. Một khung carbon, hoá trị bốn và bền, mang các nhóm các nguyên tử khác, và các nhóm đó làm việc. Khung giữ các phần đúng chỗ và định ra hình dạng; các nhóm phản ứng. Ngay cả carvone, phân tử của trang mở đầu, cũng theo bản thiết kế: một vòng carbon mang một nhóm oxygen, với hình dạng của vòng quyết định mũi bạn đọc ra bạc hà lục hay thì là. Vì cái khung có thể lấy nhiều hình dạng đến thế, và vì một hình dạng có thể có một dạng trái và một dạng phải, như một [[chirality>|bàn tay]] vẫn vậy, một sinh vật có thể dựng một phân tử khác nhau cho mỗi công việc. Các chương phía trước cho thấy bằng cách nào.
+Ba phân tử chia chung bản thiết kế chạy xuyên suốt cả sự sống. Một khung carbon, hoá trị bốn và bền, mang các nhóm các nguyên tử khác, và các nhóm đó làm việc. Khung giữ các phần đúng chỗ và định ra hình dạng; các nhóm phản ứng. Ngay cả carvone, phân tử của trang mở đầu, cũng theo bản thiết kế: một vòng carbon mang một nhóm oxygen, với hình dạng của vòng quyết định mũi bạn đọc ra bạc hà lục hay caraway. Vì cái khung có thể lấy nhiều hình dạng đến thế, và vì một hình dạng có thể có một dạng trái và một dạng phải, như một [[chirality>|bàn tay]] vẫn vậy, một sinh vật có thể dựng một phân tử khác nhau cho mỗi công việc. Các chương phía trước cho thấy bằng cách nào.
 
 ::: check chk:f3-01-frame-vs-group
 Trong glucose, palmitate và alanine, phần nào là khung carbon và phần nào làm phần hoá học? Hãy cho quy tắc chung trong một câu.
@@ -29,5 +29,5 @@ Glucose có một vòng gồm năm nguyên tử carbon và một carbon nữa ng
 :::
 
 ::: check chk:f3-01-same-plan
-Alanine có một khung chỉ gồm hai nguyên tử carbon, trong khi palmitate có mười sáu. Cả hai phân tử chia chung bản thiết kế gì, dù khung của chúng khác nhau về kích thước đến thế?
+Alanine có một khung chỉ gồm ba nguyên tử carbon, trong khi palmitate có mười sáu. Cả hai phân tử chia chung bản thiết kế gì, dù khung của chúng khác nhau về kích thước đến thế?
 :::

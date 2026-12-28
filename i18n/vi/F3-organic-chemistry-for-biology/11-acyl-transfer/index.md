@@ -1,12 +1,12 @@
 ---
 title: Sự chuyển nhóm acyl
 source: content/F3-organic-chemistry-for-biology/11-acyl-transfer/index.md
-source_hash: 8872593a
+source_hash: e62895ca
 translator: agent:f3-ch11
 reviewed_by: ""
 ---
 
-::: figure fig:f3-11-opening-plate {fig=f3-11-opening-plate width=1 alt="Aspirin lúc làm việc, vẽ từ trái sang phải. Bên trái, một phân tử aspirin được vẽ là một vòng sáu cạnh mang hai nhóm: một acid carboxylic và, phía trên nó, một ester acetyl, một nhóm ngắn viết CH3-C với một oxygen nối đôi, nối qua một oxygen vào vòng. Một mũi tên phản ứng cong chỉ sang phải tới một enzyme, vẽ là một hình bo tròn với một mạch nhánh serine thò vào một túi và kết thúc bằng một nhóm O H. Một hình vẽ thứ hai cho thấy kết quả: nhóm acetyl nay nằm trên oxygen của serine, vòng đã rời đi dưới dạng salicylate mang một nhóm O H tự do, và túi bị chặn. Một chú thích viết aspirin trao một nhóm acetyl cho một serine của enzyme, và enzyme dừng lại."}
+::: figure fig:f3-11-opening-plate {fig=f3-11-opening-plate width=1 alt="Aspirin lúc làm việc, vẽ từ trái sang phải. Bên trái, một phân tử aspirin được vẽ là một vòng sáu cạnh mang hai nhóm: một carboxylic acid và, phía trên nó, một ester acetyl, một nhóm ngắn viết CH3-C với một oxygen nối đôi, nối qua một oxygen vào vòng. Một mũi tên phản ứng cong chỉ sang phải tới một enzyme, vẽ là một hình bo tròn với một mạch nhánh serine thò vào một túi và kết thúc bằng một nhóm O H. Một hình vẽ thứ hai cho thấy kết quả: nhóm acetyl nay nằm trên oxygen của serine, vòng đã rời đi dưới dạng salicylate mang một nhóm O H tự do, và túi bị chặn. Một chú thích viết aspirin trao một nhóm acetyl cho một serine của enzyme, và enzyme dừng lại."}
 Năm 1971 John Vane cho thấy aspirin làm một tế bào ngừng tạo ra các phân tử nhỏ đem lại đau và sốt [@mcmurry2023]. Thuốc này nhỏ và làm một việc hoá học. Aspirin mang một nhóm acetyl, một mảnh hai carbon dựng quanh một carbonyl. Nó trao nhóm acetyl ấy cho một nhóm hydroxyl trên một serine trong vị trí hoạt động của một enzyme. Serine nay mang nhóm acetyl, túi của nó bị chặn, và enzyme không còn làm việc được nữa. Aspirin không phá enzyme bằng sức. Nó trao cho enzyme một nhóm hoá học, và một bước đi ấy đưa enzyme ra khỏi vòng hoạt động.
 :::
 
@@ -18,7 +18,7 @@ Chương này dựng thẳng trên [[carbonyl-group|nhóm carbonyl]] của Chư�
 
 Sau chương này bạn có thể:
 
-- gọi tên [[acyl-group>|nhóm acyl]] trên một phân tử, và gọi tên bốn [[carboxylic-acid-derivative>|dẫn xuất của acid carboxylic]], gồm [[ester>|ester]], [[amide>|amide]], [[thioester>|thioester]] và [[acid-anhydride>|anhydride]];
+- gọi tên [[acyl-group>|nhóm acyl]] trên một phân tử, và gọi tên bốn [[carboxylic-acid-derivative>|dẫn xuất của carboxylic acid]], gồm [[ester>|ester]], [[amide>|amide]], [[thioester>|thioester]] và [[acid-anhydride>|anhydride]];
 - vẽ một [[acyl-transfer>|sự chuyển nhóm acyl]] là một [[nucleophilic-acyl-substitution>|phản ứng thế acyl ái nhân]], một sự cộng vào carbonyl tạo một [[tetrahedral-intermediate>|chất trung gian tứ diện]], tiếp theo là sự mất một nhóm rời đi;
 - xếp hạng bốn dẫn xuất theo mức độ mỗi cái là một chất cho acyl tốt ra sao, và nói vì sao một tế bào dùng thioester;
 - vẽ [[hydrolysis>|phản ứng thuỷ phân]] của một ester và của một amide, và nói vì sao một liên kết peptide bền hàng năm trời;

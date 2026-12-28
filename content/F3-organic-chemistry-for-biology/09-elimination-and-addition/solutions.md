@@ -156,12 +156,12 @@ The move is an addition, a hydrogenation, which adds hydrogen across the double 
 :::
 
 ::: answer exr:f3-09-reverse
-1. An addition. 2. One path and one peak. 3. The amount of water.
+1. An addition. 2. One path and one highest point. 3. The amount of water.
 :::
 
 ::: solution exr:f3-09-reverse
 1. Running the arrows of an elimination backwards gives an addition: the double bond is used up and the two groups return.
-2. A reaction and its reverse share one path and cross the same highest point, so they share one peak on the energy graph.
+2. A reaction and its reverse share one path and cross the same highest point on the energy graph.
 3. Change the amount of water. Taking water away pushes the balance from the addition toward the elimination.
 :::
 

@@ -14,7 +14,7 @@ Phản ứng thế là phản ứng đầy đủ đầu tiên của tập, nên 
 
 ## Lịch sử
 
-Hai lối của phản ứng thế được làm sáng tỏ vào những năm 1930 bởi Edward Hughes và Christopher Ingold ở London, hai người đã đặt tên chúng theo số hạt trong bước chậm [@clayden2012]. Họ đo cách tốc độ đáp lại mỗi đối tác và tìm ra hai định luật sạch, một định luật phụ thuộc cả hợp chất carbon lẫn chất ái nhân và một định luật phụ thuộc vào hợp chất carbon chứ không vào chất ái nhân. Hoá học lập thể tới ngay sau đó: Paul Walden đã cho thấy rằng một phản ứng thế có thể lộn một tâm lập thể thành dạng ảnh gương của nó, và lối một bước được tìm thấy là nghịch đảo carbon mỗi lần. Các thí nghiệm methyl có tay vào cuối những năm 1960, vốn làm một nhóm methyl có tay bằng ba đồng vị của hydro, mang cùng phép thử đó vào các phản ứng của tế bào và cho thấy rằng phép chuyển methyl do enzyme từ SAM nghịch đảo carbon [@mcmurry2016].
+Hai lối của phản ứng thế được làm sáng tỏ vào những năm 1930 bởi Edward Hughes và Christopher Ingold ở London, hai người đã đặt tên chúng theo số hạt trong bước chậm [@clayden2012]. Họ đo cách tốc độ đáp lại mỗi đối tác và tìm ra hai định luật sạch, một định luật phụ thuộc cả hợp chất carbon lẫn chất ái nhân và một định luật phụ thuộc vào hợp chất carbon chứ không vào chất ái nhân. Hoá học lập thể tới ngay sau đó: Paul Walden đã cho thấy rằng một phản ứng thế có thể lộn một tâm lập thể thành dạng ảnh gương của nó, và lối một bước được tìm thấy là nghịch đảo carbon mỗi lần. Các thí nghiệm methyl có tay vào cuối những năm 1960, vốn làm một nhóm methyl có tay bằng ba đồng vị của hydrogen, mang cùng phép thử đó vào các phản ứng của tế bào và cho thấy rằng phép chuyển methyl do enzyme từ SAM nghịch đảo carbon [@mcmurry2016].
 
 ## Nơi ý tưởng được dùng
 

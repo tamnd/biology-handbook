@@ -1,4 +1,4 @@
-"""F3, Chapter 11, fig:f3-11-four-derivatives. The same acyl group on an oxygen, a nitrogen, a sulphur and a second
+"""F3, Chapter 11, fig:f3-11-four-derivatives. The same acyl group on an oxygen, a nitrogen, a sulfur and a second
 acyl group."""
 
 from _f3_11 import acyl
@@ -13,7 +13,7 @@ from bhb.figlib import figure
     " The amide: joined to N with two hydrogens, labelled amide, found in proteins, with the"
     " carbon-to-nitrogen bond marked as the amide bond. The thioester: joined to S-R, labelled thioester,"
     " found in acetyl-CoA. The anhydride: joined to O-C double bond O-R, a second acyl group, labelled"
-    " anhydride. Under the row a note reads one acyl group, four partners: oxygen, nitrogen, sulphur, and"
+    " anhydride. Under the row a note reads one acyl group, four partners: oxygen, nitrogen, sulfur, and"
     " a second acyl group.")
 def four_derivatives(c):
     inch(c)
@@ -33,7 +33,7 @@ def four_derivatives(c):
     c.text((0.63 + 1.315 + 0.1, -0.42), "the amide bond", pos="center", color="accent")
     c.text(
         (2.6, -1.05),
-        "one acyl group, four partners: oxygen, nitrogen, sulphur and a second acyl group",
+        "one acyl group, four partners: oxygen, nitrogen, sulfur and a second acyl group",
         pos="center",
         color="muted",
     )

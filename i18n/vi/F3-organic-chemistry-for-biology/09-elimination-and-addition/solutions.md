@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-organic-chemistry-for-biology/09-elimination-and-addition/solutions.md
-source_hash: ccaf785b
+source_hash: d35b3aeb
 translator: agent:f3-ch09
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ Bước đi là một phản ứng cộng nước. Nước cộng qua liên kế
 :::
 
 ::: answer chk:f3-09-oil-hard
-Bước đi là một phản ứng cộng, một sự hydro hóa, vốn cộng hydrogen qua các liên kết đôi. Các liên kết đôi trở thành các liên kết đơn, nên các mạch thẳng ra và xếp khít, và mỡ rắn.
+Bước đi là một phản ứng cộng, một sự hydrogen hoá, vốn cộng hydrogen qua các liên kết đôi. Các liên kết đôi trở thành các liên kết đơn, nên các mạch thẳng ra và xếp khít, và mỡ rắn.
 :::
 
 ::: answer chk:f3-09-recall
@@ -160,12 +160,12 @@ Bước đi là một phản ứng cộng, một sự hydro hóa, vốn cộng h
 :::
 
 ::: answer exr:f3-09-reverse
-1. Một phản ứng cộng. 2. Một con đường và một đỉnh. 3. Lượng nước.
+1. Một phản ứng cộng. 2. Một con đường và một điểm cao nhất. 3. Lượng nước.
 :::
 
 ::: solution exr:f3-09-reverse
 1. Chạy các mũi tên của một phản ứng tách ngược lại cho một phản ứng cộng: liên kết đôi bị dùng hết và hai nhóm trở lại.
-2. Một phản ứng và phản ứng nghịch của nó chia sẻ một con đường và vượt qua cùng điểm cao nhất, nên chúng chia sẻ một đỉnh trên đồ thị năng lượng.
+2. Một phản ứng và phản ứng nghịch của nó chia sẻ một con đường và vượt qua cùng một điểm cao nhất trên đồ thị năng lượng.
 3. Đổi lượng nước. Lấy nước đi đẩy cân bằng từ phản ứng cộng về phía phản ứng tách.
 :::
 
@@ -230,11 +230,11 @@ Bước đi là một phản ứng cộng, một sự hydro hóa, vốn cộng h
 :::
 
 ::: answer exr:f3-09-oil
-1. Một phản ứng cộng, một sự hydro hóa; hydrogen cộng qua các liên kết đôi. 2. Chúng trở thành các liên kết đơn. 3. Các mạch được làm thẳng xếp khít.
+1. Một phản ứng cộng, một sự hydrogen hoá; hydrogen cộng qua các liên kết đôi. 2. Chúng trở thành các liên kết đơn. 3. Các mạch được làm thẳng xếp khít.
 :::
 
 ::: solution exr:f3-09-oil
-1. Dầu được làm cứng bằng một phản ứng cộng, một sự hydro hóa, trong đó hydrogen cộng qua các liên kết đôi carbon-carbon.
+1. Dầu được làm cứng bằng một phản ứng cộng, một sự hydrogen hoá, trong đó hydrogen cộng qua các liên kết đôi carbon-carbon.
 2. Các liên kết đôi trở thành các liên kết đơn, nên các chỗ gập trong các mạch được bỏ đi.
 3. Các mạch được làm thẳng xếp khít vào nhau, nên mỡ giữ hình dạng của nó, trong khi các mạch gập của dầu không thể xếp và dầu chảy.
 :::

@@ -29,5 +29,5 @@ Thioester của acetyl-CoA thường được gọi là một liên kết cao n�
 :::
 
 ::: misconception mis:f3-12-strong-acid (Một hydrogen alpha có tính acid, nên một hợp chất carbonyl là một acid mạnh như giấm)
-Hydrogen alpha có tính acid hơn nhiều so với một liên kết carbon-hydrogen thông thường, nên dễ bị cám dỗ gọi cả phân tử là một acid. Nó vẫn là một acid yếu. pKa của nó khoảng 20, cao hơn nhiều so với pKa gần 2 đến 5 của acid carboxylic trong giấm, và cao hơn nước ở khoảng 16. Nước tự nó kéo ra gần như không có chút nào. Một tế bào tạo enolate bằng cách giữ một base đúng chỗ trong một enzyme, không phải vì phân tử tự mình nhường proton của nó. @sec:the-alpha-carbon đặt ba độ acid trên cùng một cái thang.
+Hydrogen alpha có tính acid hơn nhiều so với một liên kết carbon-hydrogen thông thường, nên dễ bị cám dỗ gọi cả phân tử là một acid. Nó vẫn là một acid yếu. pKa của nó khoảng 20, cao hơn nhiều so với pKa gần 2 đến 5 của carboxylic acid trong giấm, và cao hơn nước ở khoảng 16. Nước tự nó kéo ra gần như không có chút nào. Một tế bào tạo enolate bằng cách giữ một base đúng chỗ trong một enzyme, không phải vì phân tử tự mình nhường proton của nó. @sec:the-alpha-carbon đặt ba độ acid trên cùng một cái thang.
 :::

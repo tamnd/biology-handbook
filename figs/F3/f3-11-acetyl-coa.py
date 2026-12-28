@@ -1,4 +1,4 @@
-"""F3, Chapter 11, fig:f3-11-acetyl-coa. The acetyl group on the sulphur of coenzyme A."""
+"""F3, Chapter 11, fig:f3-11-acetyl-coa. The acetyl group on the sulfur of coenzyme A."""
 
 import math
 
@@ -11,8 +11,8 @@ from bhb.figlib import figure, tint
 @figure("f3-11-acetyl-coa",
     size=(4.86, 1.9),
     alt="A molecule drawn left to right. On the left, an acetyl group CH3-C with a double-bonded oxygen. It"
-    " is joined through a sulphur atom to a long chain drawn as a simplified ribbon ending in a labelled"
-    " blob marked coenzyme A, CoA. The sulphur-to-carbonyl bond is drawn in the accent colour and labelled"
+    " is joined through a sulfur atom to a long chain drawn as a simplified ribbon ending in a labelled"
+    " blob marked coenzyme A, CoA. The sulfur-to-carbonyl bond is drawn in the accent colour and labelled"
     " the thioester bond, the reactive handle. A note reads the acetyl group rides on coenzyme A as a"
     " thioester, ready to be handed off.")
 def acetyl_coa(c):

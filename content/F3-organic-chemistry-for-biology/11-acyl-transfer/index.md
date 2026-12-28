@@ -43,7 +43,7 @@ Six stops. First the acyl group and the four families it makes with a leaving gr
 
 Write your answers to these two questions on paper before you read on, and keep the paper. A wrong guess is useful: you will know the moment when you change your mind.
 
-1. An ester, an amide and a thioester all carry the same acyl group, joined to oxygen, to nitrogen or to sulphur. One of the three gives its acyl group up most easily, so it is the best acyl donor. Which one do you expect, and why? Write down your choice and your reason.
+1. An ester, an amide and a thioester all carry the same acyl group, joined to oxygen, to nitrogen or to sulfur. One of the three gives its acyl group up most easily, so it is the best acyl donor. Which one do you expect, and why? Write down your choice and your reason.
 2. A fat is an ester and a protein is a chain of amides. Left in warm water, which one falls apart first, the ester bond of the fat or the amide bond of the protein? Write your guess.
 
 @sec:the-ladder-of-acyl-donors answers the first question, and @sec:cutting-with-water answers the second.

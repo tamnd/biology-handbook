@@ -6,7 +6,7 @@ Notes for the teacher and the curious reader. These add background and point to 
 
 ## Talk about it
 
-The one idea to hold onto is that elimination and addition are a single reaction read in two directions. Draw one energy graph on the board and ask the class to read it left to right as an addition and right to left as an elimination, with the same peak for both. The most common slip is to treat the two as separate reactions to memorise. A second slip is to confuse an addition with a substitution; ask the class what leaves in each, and let them see that nothing leaves in an addition. A third is to read dehydration as drying out; make the point that the water is built new from parts that were bonded in. The rule for which carbon takes the $\mathrm{-OH}$ is best taught through the carbocation: ask which carbocation is steadier, and the rule follows.
+The one idea to hold onto is that elimination and addition are a single reaction read in two directions. Draw one energy graph on the board and ask the class to read it left to right as an addition and right to left as an elimination, with the same highest point for both. The most common slip is to treat the two as separate reactions to memorise. A second slip is to confuse an addition with a substitution; ask the class what leaves in each, and let them see that nothing leaves in an addition. A third is to read dehydration as drying out; make the point that the water is built new from parts that were bonded in. The rule for which carbon takes the $\mathrm{-OH}$ is best taught through the carbocation: ask which carbocation is steadier, and the rule follows.
 
 ## History
 

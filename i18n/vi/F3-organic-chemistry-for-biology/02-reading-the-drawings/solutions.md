@@ -9,24 +9,24 @@ reviewed_by: ""
 ## Bạn đã sẵn sàng chưa?
 
 ::: answer chk:f3-02-ready
-1. Một nguyên tử carbon tạo bốn liên kết, và một nguyên tử hydro tạo một liên kết.
+1. Một nguyên tử carbon tạo bốn liên kết, và một nguyên tử hydrogen tạo một liên kết.
 2. Một đường nét tượng trưng cho một liên kết cộng hóa trị, một cặp electron dùng chung giữa hai nguyên tử.
-3. Trong $\mathrm{C_2H_6O}$ có 2 nguyên tử carbon, 6 nguyên tử hydro và 1 nguyên tử oxy, tất cả là 9 nguyên tử.
+3. Trong $\mathrm{C_2H_6O}$ có 2 nguyên tử carbon, 6 nguyên tử hydrogen và 1 nguyên tử oxygen, tất cả là 9 nguyên tử.
 4. Nó được gọi là độ âm điện, lực kéo của một nguyên tử lên các electron của một liên kết.
 :::
 
 ## Tự kiểm tra
 
 ::: answer chk:f3-02-three-rungs
-Công thức phân tử là $\mathrm{C_2H_6O}$. Công thức thu gọn là $\mathrm{CH_3CH_2OH}$. Công thức khung vẽ một đường gấp ngắn gồm hai carbon với một nhóm $\mathrm{OH}$ ở một đầu, không có chữ carbon và không có hydro trên các carbon. Công thức thu gọn hiện ra thứ tự các nguyên tử nhưng không vẽ đường liên kết nào.
+Công thức phân tử là $\mathrm{C_2H_6O}$. Công thức thu gọn là $\mathrm{CH_3CH_2OH}$. Công thức khung vẽ một đường gấp ngắn gồm hai carbon với một nhóm $\mathrm{OH}$ ở một đầu, không có chữ carbon và không có hydrogen trên các carbon. Công thức thu gọn hiện ra thứ tự các nguyên tử nhưng không vẽ đường liên kết nào.
 :::
 
 ::: answer chk:f3-02-why-hide-h
-An toàn vì carbon có hóa trị bốn: mỗi carbon tạo đúng bốn liên kết. Một khi bộ khung liên kết đã được vẽ, số hydro trên mỗi carbon bị cố định, nên người đọc đếm lại chúng một cách chắc chắn. Tính chất ấy là hóa trị bốn của carbon.
+An toàn vì carbon có hóa trị bốn: mỗi carbon tạo đúng bốn liên kết. Một khi bộ khung liên kết đã được vẽ, số hydrogen trên mỗi carbon bị cố định, nên người đọc đếm lại chúng một cách chắc chắn. Tính chất ấy là hóa trị bốn của carbon.
 :::
 
 ::: answer chk:f3-02-condensed-propane
-Propan, $\mathrm{CH_3CH_2CH_3}$, có 3 nguyên tử carbon và $3 + 2 + 3 = 8$ nguyên tử hydro. Công thức phân tử của nó là $\mathrm{C_3H_8}$.
+Propan, $\mathrm{CH_3CH_2CH_3}$, có 3 nguyên tử carbon và $3 + 2 + 3 = 8$ nguyên tử hydrogen. Công thức phân tử của nó là $\mathrm{C_3H_8}$.
 :::
 
 ::: answer chk:f3-02-count-corners
@@ -34,7 +34,7 @@ Người đọc chỉ đếm hai đầu và quên rằng mỗi góc cũng là m�
 :::
 
 ::: answer chk:f3-02-hidden-count
-Carbon có ba liên kết được vẽ, tất cả tới các carbon khác, nên nó mang một hydro ẩn. Quy tắc là mỗi carbon được điền hydro cho đủ bốn liên kết, và $4 - 3 = 1$.
+Carbon có ba liên kết được vẽ, tất cả tới các carbon khác, nên nó mang một hydrogen ẩn. Quy tắc là mỗi carbon được điền hydrogen cho đủ bốn liên kết, và $4 - 3 = 1$.
 :::
 
 ::: answer chk:f3-02-draw-butane
@@ -42,27 +42,27 @@ Butan là một đường zigzag gồm ba đường, với hai đầu và hai g�
 :::
 
 ::: answer chk:f3-02-ethene-h
-Mỗi carbon dùng hai trong bốn liên kết của nó cho liên kết đôi. Còn lại hai liên kết, nên mỗi carbon mang hai hydro ẩn, làm cho mỗi carbon là $\mathrm{CH_2}$ và phân tử là $\mathrm{C_2H_4}$.
+Mỗi carbon dùng hai trong bốn liên kết của nó cho liên kết đôi. Còn lại hai liên kết, nên mỗi carbon mang hai hydrogen ẩn, làm cho mỗi carbon là $\mathrm{CH_2}$ và phân tử là $\mathrm{C_2H_4}$.
 :::
 
 ::: answer chk:f3-02-benzene-vs-ring
-Vòng tròn tượng trưng cho vòng electron được dùng chung đều vòng quanh benzen, chứ không phải ba liên kết đôi cố định. Benzen mang ít hydro hơn vì các electron dùng chung của nó chiếm những liên kết mà trong cyclohexan đi tới hydro: mỗi carbon benzen có một hydro ẩn, mỗi carbon cyclohexan có hai.
+Vòng tròn tượng trưng cho vòng electron được dùng chung đều vòng quanh benzene, chứ không phải ba liên kết đôi cố định. Benzene mang ít hydrogen hơn vì các electron dùng chung của nó chiếm những liên kết mà trong cyclohexan đi tới hydrogen: mỗi carbon benzene có một hydrogen ẩn, mỗi carbon cyclohexan có hai.
 :::
 
 ::: answer chk:f3-02-carbonyl-count
-Carbon có ba liên kết được vẽ: hai liên kết trong liên kết đôi tới oxy và một liên kết trong liên kết đơn tới carbon. Nên nó mang $4 - 3 = 1$ hydro ẩn.
+Carbon có ba liên kết được vẽ: hai liên kết trong liên kết đôi tới oxygen và một liên kết trong liên kết đơn tới carbon. Nên nó mang $4 - 3 = 1$ hydrogen ẩn.
 :::
 
 ::: answer chk:f3-02-what-is-shown
-Quy tắc là một công thức khung chỉ ẩn carbon và hydro gắn với carbon; mọi nguyên tử khác đều được vẽ. Oxy của ethanol không phải carbon, nên nó được vẽ; các hydro trên các carbon là hydro gắn với carbon, nên chúng bị ẩn.
+Quy tắc là một công thức khung chỉ ẩn carbon và hydrogen gắn với carbon; mọi nguyên tử khác đều được vẽ. Oxygen của ethanol không phải carbon, nên nó được vẽ; các hydrogen trên các carbon là hydrogen gắn với carbon, nên chúng bị ẩn.
 :::
 
 ::: answer chk:f3-02-nh2-hydrogens
-Hai hydro của $\mathrm{NH_2}$ nằm trên nitơ, không phải trên carbon, nên quy tắc vẽ chúng. Các hydro trên các carbon gắn với carbon, nên quy tắc ẩn chúng. Chỉ vẽ loại thứ nhất là hiện ra các hydro hoạt động và ẩn đi các hydro yên ắng.
+Hai hydrogen của $\mathrm{NH_2}$ nằm trên nitrogen, không phải trên carbon, nên quy tắc vẽ chúng. Các hydrogen trên các carbon gắn với carbon, nên quy tắc ẩn chúng. Chỉ vẽ loại thứ nhất là hiện ra các hydrogen hoạt động và ẩn đi các hydrogen yên ắng.
 :::
 
 ::: answer chk:f3-02-acid-to-ion
-Sự thay đổi duy nhất là hydro của nhóm $\mathrm{OH}$ rời đi, nên oxy còn lại với một điện tích âm. Dấu cho bạn biết bạn đang đọc cái nào là dấu trừ trên oxy đó: axit có nhóm $\mathrm{OH}$, ion có oxy mang điện.
+Sự thay đổi duy nhất là hydrogen của nhóm $\mathrm{OH}$ rời đi, nên oxygen còn lại với một điện tích âm. Dấu cho bạn biết bạn đang đọc cái nào là dấu trừ trên oxygen đó: acid có nhóm $\mathrm{OH}$, ion có oxygen mang điện.
 :::
 
 ::: answer chk:f3-02-wedge-dash-read
@@ -78,25 +78,25 @@ Sai vì giấy phẳng nhưng phân tử thì không. Bốn liên kết của m�
 :::
 
 ::: answer chk:f3-02-count-steps
-Trước hết đếm các carbon, đánh dấu mọi đầu đường và góc. Thứ hai đếm các hydro ẩn trên mỗi carbon bằng cách điền nó cho đủ bốn liên kết, và cộng chúng lại. Đánh số các carbon khi làm bảo đảm bạn đếm mỗi cái một lần và không bỏ sót cái nào.
+Trước hết đếm các carbon, đánh dấu mọi đầu đường và góc. Thứ hai đếm các hydrogen ẩn trên mỗi carbon bằng cách điền nó cho đủ bốn liên kết, và cộng chúng lại. Đánh số các carbon khi làm bảo đảm bạn đếm mỗi cái một lần và không bỏ sót cái nào.
 :::
 
 ::: answer chk:f3-02-same-formula
-Cả hai đều có năm carbon và mười hai hydro, nên cả hai đều là $\mathrm{C_5H_{12}}$. Cái khác là bộ khung: pentan là một mạch thẳng gồm năm, còn 2-methylbutan là một mạch gồm bốn với một carbon thứ năm nhánh ra từ giữa. Hai phân tử như vậy được gọi là đồng phân.
+Cả hai đều có năm carbon và mười hai hydrogen, nên cả hai đều là $\mathrm{C_5H_{12}}$. Cái khác là bộ khung: pentan là một mạch thẳng gồm năm, còn 2-methylbutan là một mạch gồm bốn với một carbon thứ năm nhánh ra từ giữa. Hai phân tử như vậy được gọi là đồng phân.
 :::
 
 ::: answer chk:f3-02-cholesterol-atoms
-Công thức cấu tạo đầy đủ sẽ vẽ cả 27 chữ carbon và cả 46 nguyên tử hydro với mọi liên kết, sẽ chen chúc thành một bụi rậm đường nét và chữ. Công thức khung ẩn 27 chữ carbon và 46 hydro trên carbon, để lại một bộ khung rõ ràng, thế mà nó nói đúng cùng một điều.
+Công thức cấu tạo đầy đủ sẽ vẽ cả 27 chữ carbon và cả 46 nguyên tử hydrogen với mọi liên kết, sẽ chen chúc thành một bụi rậm đường nét và chữ. Công thức khung ẩn 27 chữ carbon và 46 hydrogen trên carbon, để lại một bộ khung rõ ràng, thế mà nó nói đúng cùng một điều.
 :::
 
 ::: answer chk:f3-02-recall
-1. Một công thức khung chỉ vẽ các liên kết của bộ khung carbon; mỗi đầu đường và góc là một carbon; các hydro trên carbon bị ẩn và mọi nguyên tử khác đều được vẽ.
-2. Carbon có hóa trị bốn, nên một khi bộ khung được vẽ thì số hydro ẩn bị cố định và có thể điền lại cho đủ bốn liên kết trên mỗi carbon.
+1. Một công thức khung chỉ vẽ các liên kết của bộ khung carbon; mỗi đầu đường và góc là một carbon; các hydrogen trên carbon bị ẩn và mọi nguyên tử khác đều được vẽ.
+2. Carbon có hóa trị bốn, nên một khi bộ khung được vẽ thì số hydrogen ẩn bị cố định và có thể điền lại cho đủ bốn liên kết trên mỗi carbon.
 3. Một liên kết đôi là hai đường và tính là hai trong bốn liên kết của một carbon; một vòng là một mạch carbon khép lại thành một hình.
-4. Chỉ carbon và hydro trên carbon bị ẩn; mọi dị nguyên tử, các hydro của nó và mọi điện tích đều được vẽ.
+4. Chỉ carbon và hydrogen trên carbon bị ẩn; mọi dị nguyên tử, các hydrogen của nó và mọi điện tích đều được vẽ.
 5. Một nét nêm đậm là một liên kết về phía bạn và một nét nêm gạch là một liên kết ra phía sau trang giấy; chúng hiện ra hình dạng trong không gian.
 6. Pentan và 2-methylbutan đều là $\mathrm{C_5H_{12}}$ nhưng có bộ khung khác nhau, nên chúng là đồng phân.
-7. Đếm các carbon ở các đầu và các góc, rồi điền mỗi carbon cho đủ bốn liên kết bằng các hydro ẩn và cộng chúng lại.
+7. Đếm các carbon ở các đầu và các góc, rồi điền mỗi carbon cho đủ bốn liên kết bằng các hydrogen ẩn và cộng chúng lại.
 :::
 
 ## Bài toán
@@ -107,8 +107,8 @@ Bảy carbon; 3 H trên mỗi đầu, 2 H trên mỗi carbon bên trong; $\mathr
 
 ::: solution exr:f3-02-count-chain
 1. Một đường zigzag gồm sáu đường có một carbon ở mỗi đầu đường và góc, tất cả là bảy carbon.
-2. Mỗi carbon trong hai carbon đầu mạch có một liên kết được vẽ, nên ba hydro ẩn; mỗi carbon trong năm carbon bên trong có hai liên kết được vẽ, nên hai hydro ẩn.
-3. Các hydro cộng lại thành $3 + 3 + 5 \times 2 = 16$, nên phân tử là $\mathrm{C_7H_{16}}$.
+2. Mỗi carbon trong hai carbon đầu mạch có một liên kết được vẽ, nên ba hydrogen ẩn; mỗi carbon trong năm carbon bên trong có hai liên kết được vẽ, nên hai hydrogen ẩn.
+3. Các hydrogen cộng lại thành $3 + 3 + 5 \times 2 = 16$, nên phân tử là $\mathrm{C_7H_{16}}$.
 :::
 
 ::: answer exr:f3-02-ladder
@@ -116,7 +116,7 @@ $\mathrm{C_3H_8O}$; $\mathrm{CH_3CH_2CH_2OH}$; một đường zigzag ba carbon 
 :::
 
 ::: solution exr:f3-02-ladder
-Công thức phân tử là $\mathrm{C_3H_8O}$: ba carbon, tám hydro và một oxy. Công thức thu gọn là $\mathrm{CH_3CH_2CH_2OH}$. Công thức khung vẽ một đường zigzag ba carbon, hai đường, với một nhóm $\mathrm{OH}$ trên carbon đầu mạch và không có chữ carbon hay hydro carbon. Công thức thu gọn là bậc đầu tiên hiện ra thứ tự các nguyên tử nối với nhau; công thức phân tử chỉ cho các số đếm.
+Công thức phân tử là $\mathrm{C_3H_8O}$: ba carbon, tám hydrogen và một oxygen. Công thức thu gọn là $\mathrm{CH_3CH_2CH_2OH}$. Công thức khung vẽ một đường zigzag ba carbon, hai đường, với một nhóm $\mathrm{OH}$ trên carbon đầu mạch và không có chữ carbon hay hydrogen carbon. Công thức thu gọn là bậc đầu tiên hiện ra thứ tự các nguyên tử nối với nhau; công thức phân tử chỉ cho các số đếm.
 :::
 
 ::: answer exr:f3-02-hidden-h
@@ -124,35 +124,35 @@ Công thức phân tử là $\mathrm{C_3H_8O}$: ba carbon, tám hydro và một 
 :::
 
 ::: solution exr:f3-02-hidden-h
-Mỗi đáp án điền carbon cho đủ bốn liên kết. 1. Một liên kết được vẽ, nên $4 - 1 = 3$ hydro ẩn. 2. Hai liên kết được vẽ, nên $4 - 2 = 2$. 3. Một liên kết đôi tính là hai liên kết và liên kết đơn là một, nên ba liên kết được vẽ và $4 - 3 = 1$. 4. Ba liên kết đơn được vẽ, nên $4 - 3 = 1$.
+Mỗi đáp án điền carbon cho đủ bốn liên kết. 1. Một liên kết được vẽ, nên $4 - 1 = 3$ hydrogen ẩn. 2. Hai liên kết được vẽ, nên $4 - 2 = 2$. 3. Một liên kết đôi tính là hai liên kết và liên kết đơn là một, nên ba liên kết được vẽ và $4 - 3 = 1$. 4. Ba liên kết đơn được vẽ, nên $4 - 3 = 1$.
 :::
 
 ::: answer exr:f3-02-shown-or-hidden
-Quy tắc: chỉ carbon và hydro trên carbon bị ẩn. Carbon trong mạch, ẩn; hydro trên nó, ẩn; oxy của nhóm $\mathrm{OH}$, vẽ; hydro của nhóm $\mathrm{OH}$, vẽ; điện tích âm, vẽ.
+Quy tắc: chỉ carbon và hydrogen trên carbon bị ẩn. Carbon trong mạch, ẩn; hydrogen trên nó, ẩn; oxygen của nhóm $\mathrm{OH}$, vẽ; hydrogen của nhóm $\mathrm{OH}$, vẽ; điện tích âm, vẽ.
 :::
 
 ::: solution exr:f3-02-shown-or-hidden
-Một công thức khung chỉ ẩn carbon và hydro gắn với carbon, và vẽ mọi thứ khác. Nên một carbon trong mạch bị ẩn, và một hydro trên carbon đó bị ẩn. Oxy của một nhóm $\mathrm{OH}$ không phải carbon, nên nó được vẽ, và hydro trên oxy đó nằm trên một dị nguyên tử, nên nó cũng được vẽ. Một điện tích âm luôn được vẽ, bên cạnh nguyên tử mang nó.
+Một công thức khung chỉ ẩn carbon và hydrogen gắn với carbon, và vẽ mọi thứ khác. Nên một carbon trong mạch bị ẩn, và một hydrogen trên carbon đó bị ẩn. Oxygen của một nhóm $\mathrm{OH}$ không phải carbon, nên nó được vẽ, và hydrogen trên oxygen đó nằm trên một dị nguyên tử, nên nó cũng được vẽ. Một điện tích âm luôn được vẽ, bên cạnh nguyên tử mang nó.
 :::
 
 ::: answer exr:f3-02-benzene-ring
-Hình lục giác với một vòng tròn là benzen; vòng tròn tượng trưng cho vòng electron dùng chung; benzen có một hydro ẩn trên mỗi carbon, cyclohexan có hai.
+Hình lục giác với một vòng tròn là benzene; vòng tròn tượng trưng cho vòng electron dùng chung; benzene có một hydrogen ẩn trên mỗi carbon, cyclohexan có hai.
 :::
 
 ::: solution exr:f3-02-benzene-ring
-1. Hình lục giác với một vòng tròn bên trong là benzen; hình lục giác trơn là cyclohexan.
+1. Hình lục giác với một vòng tròn bên trong là benzene; hình lục giác trơn là cyclohexan.
 2. Vòng tròn tượng trưng cho các electron được dùng chung đều vòng quanh vòng, điều không thể hiện ra thành các liên kết đôi cố định.
-3. Trong benzen các electron dùng chung chiếm những liên kết mà trong cyclohexan đi tới hydro, nên mỗi carbon benzen mang một hydro ẩn, so với hai trong cyclohexan. Sáu carbon rồi cho $\mathrm{C_6H_6}$ so với $\mathrm{C_6H_{12}}$.
+3. Trong benzene các electron dùng chung chiếm những liên kết mà trong cyclohexan đi tới hydrogen, nên mỗi carbon benzene mang một hydrogen ẩn, so với hai trong cyclohexan. Sáu carbon rồi cho $\mathrm{C_6H_6}$ so với $\mathrm{C_6H_{12}}$.
 :::
 
 ::: answer exr:f3-02-formula-ethanol
-$\mathrm{C_2H_6O}$; $\mathrm{C_2H_4O_2}$; các nguyên tử thêm được vẽ là một oxy nữa và không có carbon thêm, với axit hiện ra hai oxy.
+$\mathrm{C_2H_6O}$; $\mathrm{C_2H_4O_2}$; các nguyên tử thêm được vẽ là một oxygen nữa và không có carbon thêm, với acid hiện ra hai oxygen.
 :::
 
 ::: solution exr:f3-02-formula-ethanol
-1. Ethanol có hai carbon, với $\mathrm{CH_3}$ và $\mathrm{CH_2}$, nên năm hydro trên carbon, cộng một oxy với một hydro. Đó là $\mathrm{C_2H_6O}$.
+1. Ethanol có hai carbon, với $\mathrm{CH_3}$ và $\mathrm{CH_2}$, nên năm hydrogen trên carbon, cộng một oxygen với một hydrogen. Đó là $\mathrm{C_2H_6O}$.
 2. Công thức phân tử của ethanol là $\mathrm{C_2H_6O}$.
-3. Axit axetic là $\mathrm{C_2H_4O_2}$: hai carbon, bốn hydro và hai oxy. So với ethanol nó có một oxy thứ hai được vẽ, oxy liên kết đôi của nhóm $\mathrm{C{=}O}$, nên axit axetic hiện ra hai oxy ở chỗ ethanol hiện ra một.
+3. Acetic acid là $\mathrm{C_2H_4O_2}$: hai carbon, bốn hydrogen và hai oxygen. So với ethanol nó có một oxygen thứ hai được vẽ, oxygen liên kết đôi của nhóm $\mathrm{C{=}O}$, nên acetic acid hiện ra hai oxygen ở chỗ ethanol hiện ra một.
 :::
 
 ::: answer exr:f3-02-isomers
@@ -161,7 +161,7 @@ Một mạch thẳng gồm năm so với một mạch bốn có một nhánh; c�
 
 ::: solution exr:f3-02-isomers
 1. Pentan là một đường zigzag thẳng gồm năm carbon. 2-methylbutan là một mạch bốn carbon với một carbon thứ năm nhánh ra từ carbon thứ hai.
-2. Pentan: hai đầu $\mathrm{CH_3}$ và ba $\mathrm{CH_2}$ bên trong, nên $3 + 3 + 2 + 2 + 2 = 12$ hydro trên năm carbon, $\mathrm{C_5H_{12}}$. 2-methylbutan: ba nhóm $\mathrm{CH_3}$, một $\mathrm{CH_2}$ và một $\mathrm{CH}$, nên $3 + 3 + 3 + 2 + 1 = 12$ hydro trên năm carbon, cũng $\mathrm{C_5H_{12}}$.
+2. Pentan: hai đầu $\mathrm{CH_3}$ và ba $\mathrm{CH_2}$ bên trong, nên $3 + 3 + 2 + 2 + 2 = 12$ hydrogen trên năm carbon, $\mathrm{C_5H_{12}}$. 2-methylbutan: ba nhóm $\mathrm{CH_3}$, một $\mathrm{CH_2}$ và một $\mathrm{CH}$, nên $3 + 3 + 3 + 2 + 1 = 12$ hydrogen trên năm carbon, cũng $\mathrm{C_5H_{12}}$.
 3. Hai phân tử có cùng công thức phân tử nhưng khác bộ khung là đồng phân.
 :::
 
@@ -176,13 +176,13 @@ Hai đường trơn nằm trong mặt phẳng; nét nêm đậm chỉ về phía
 :::
 
 ::: answer exr:f3-02-count-cholesterol
-$27 + 46 + 1 = 74$; một nguyên tử không phải carbon hay hydro; công thức khung ẩn 27 chữ carbon và 46 hydro.
+$27 + 46 + 1 = 74$; một nguyên tử không phải carbon hay hydrogen; công thức khung ẩn 27 chữ carbon và 46 hydrogen.
 :::
 
 ::: solution exr:f3-02-count-cholesterol
 1. $27 + 46 + 1 = 74$, nên phân tử có 74 nguyên tử.
-2. Nhóm duy nhất là một nhóm $\mathrm{OH}$, nên chỉ oxy duy nhất là không phải carbon cũng không phải hydro: một nguyên tử trong 74.
-3. Công thức khung ẩn 27 chữ carbon và 46 hydro trên carbon, để lại một bộ khung rõ ràng, còn công thức cấu tạo đầy đủ sẽ vẽ cả 73 dấu đó với mọi liên kết và chen chật trang giấy.
+2. Nhóm duy nhất là một nhóm $\mathrm{OH}$, nên chỉ oxygen duy nhất là không phải carbon cũng không phải hydrogen: một nguyên tử trong 74.
+3. Công thức khung ẩn 27 chữ carbon và 46 hydrogen trên carbon, để lại một bộ khung rõ ràng, còn công thức cấu tạo đầy đủ sẽ vẽ cả 73 dấu đó với mọi liên kết và chen chật trang giấy.
 :::
 
 ::: answer exr:f3-02-draw-from-formula

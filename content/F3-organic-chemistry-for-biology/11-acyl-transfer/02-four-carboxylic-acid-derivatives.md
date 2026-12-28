@@ -22,10 +22,10 @@ An **amide** is an acyl group joined to a nitrogen, written $\mathrm{R{-}CO{-}NR
 
 ## The thioester
 
-Join the acyl group to a sulphur, and the molecule is a thioester. The group next to the carbonyl is $\mathrm{-S{-}R}$, a sulphur with a chain, the same shape as an ester but with sulphur in place of the oxygen. The cell's main acyl carrier, acetyl-CoA, is a thioester, and @sec:the-ladder-of-acyl-donors shows why the cell chose it.
+Join the acyl group to a sulfur, and the molecule is a thioester. The group next to the carbonyl is $\mathrm{-S{-}R}$, a sulfur with a chain, the same shape as an ester but with sulfur in place of the oxygen. The cell's main acyl carrier, acetyl-CoA, is a thioester, and @sec:the-ladder-of-acyl-donors shows why the cell chose it.
 
 ::: definition def:f3-11-thioester (Thioester) {lean="none: a term of chemistry, not a statement of mathematics"}
-A **thioester** is an acyl group joined to a sulphur that carries a carbon chain, written $\mathrm{R{-}CO{-}S{-}R'}$. It has the shape of an ester with sulphur in place of the ester oxygen. The cell builds its working acyl carrier, acetyl-CoA, as a thioester.
+A **thioester** is an acyl group joined to a sulfur that carries a carbon chain, written $\mathrm{R{-}CO{-}S{-}R'}$. It has the shape of an ester with sulfur in place of the ester oxygen. The cell builds its working acyl carrier, acetyl-CoA, as a thioester.
 :::
 
 ## The anhydride
@@ -36,14 +36,14 @@ Join the acyl group to an oxygen that carries a second acyl group, and the molec
 An **acid anhydride** is two acyl groups joined to one oxygen, written $\mathrm{R{-}CO{-}O{-}CO{-}R}$. It is what is left when a molecule of water is removed between two carboxylic acids, so its name means without water. The anhydride is a strong acyl donor, met again at the top of the ladder of @sec:the-ladder-of-acyl-donors.
 :::
 
-::: figure fig:f3-11-four-derivatives {fig=f3-11-four-derivatives width=1 alt="Four molecules in a row, each an acyl group R-C double bond O joined to a different atom, with the shared acyl part drawn the same in each. The ester: joined to O-R, labelled ester, found in fats. The amide: joined to N with two hydrogens, labelled amide, found in proteins, with the carbon-to-nitrogen bond marked as the amide bond. The thioester: joined to S-R, labelled thioester, found in acetyl-CoA. The anhydride: joined to O-C double bond O-R, a second acyl group, labelled anhydride. Under the row a note reads one acyl group, four partners: oxygen, nitrogen, sulphur, and a second acyl group."}
-The four carboxylic acid derivatives. Each is the same acyl group joined to a different atom: an oxygen with a chain gives an ester, a nitrogen gives an amide, a sulphur gives a thioester, and a second acyl group through an oxygen gives an anhydride. Only the atom next to the carbonyl changes.
+::: figure fig:f3-11-four-derivatives {fig=f3-11-four-derivatives width=1 alt="Four molecules in a row, each an acyl group R-C double bond O joined to a different atom, with the shared acyl part drawn the same in each. The ester: joined to O-R, labelled ester, found in fats. The amide: joined to N with two hydrogens, labelled amide, found in proteins, with the carbon-to-nitrogen bond marked as the amide bond. The thioester: joined to S-R, labelled thioester, found in acetyl-CoA. The anhydride: joined to O-C double bond O-R, a second acyl group, labelled anhydride. Under the row a note reads one acyl group, four partners: oxygen, nitrogen, sulfur, and a second acyl group."}
+The four carboxylic acid derivatives. Each is the same acyl group joined to a different atom: an oxygen with a chain gives an ester, a nitrogen gives an amide, a sulfur gives a thioester, and a second acyl group through an oxygen gives an anhydride. Only the atom next to the carbonyl changes.
 :::
 
 ::: example ex:f3-11-name-derivative (Name the derivative)
 A molecule is drawn as $\mathrm{CH_3{-}CO{-}S{-}CH_2{-}CH_3}$. Which of the four derivatives is it, and what tells you?
 
-The acyl group $\mathrm{CH_3{-}CO{-}}$ is joined through a sulphur to a chain. An acyl group on a sulphur is a thioester, so this is a thioester. Had the sulphur been an oxygen it would be an ester, and had it been a nitrogen it would be an amide. The atom next to the carbonyl names the family.
+The acyl group $\mathrm{CH_3{-}CO{-}}$ is joined through a sulfur to a chain. An acyl group on a sulfur is a thioester, so this is a thioester. Had the sulfur been an oxygen it would be an ester, and had it been a nitrogen it would be an amide. The atom next to the carbonyl names the family.
 :::
 
 ::: check chk:f3-11-four-atoms

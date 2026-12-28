@@ -16,13 +16,13 @@ Một điều để cho một người bạn xem: vẽ một đường zigzag tr
 
 ## Lịch sử
 
-Ý tưởng rằng một phân tử có một cấu trúc cố định, với mỗi nguyên tử nối tới các lân cận có tên, còn trẻ hơn chính nguyên tử. Nó chỉ bén rễ vào cuối những năm 1850, một khi các nhà hóa học đồng thuận rằng carbon tạo bốn liên kết. Archibald Scott Couper vẽ các liên kết thành các đường giữa các nguyên tử vào năm 1858, và August Kekulé trình bày các mạch và vòng của carbon trong cùng những năm ấy. Kekulé đưa ra vòng sáu carbon của benzen vào năm 1865, vẽ thành một hình lục giác [@kekule1865]; vòng tròn bên trong, cho các electron dùng chung, đến muộn hơn nhiều.
+Ý tưởng rằng một phân tử có một cấu trúc cố định, với mỗi nguyên tử nối tới các lân cận có tên, còn trẻ hơn chính nguyên tử. Nó chỉ bén rễ vào cuối những năm 1850, một khi các nhà hóa học đồng thuận rằng carbon tạo bốn liên kết. Archibald Scott Couper vẽ các liên kết thành các đường giữa các nguyên tử vào năm 1858, và August Kekulé trình bày các mạch và vòng của carbon trong cùng những năm ấy. Kekulé đưa ra vòng sáu carbon của benzene vào năm 1865, vẽ thành một hình lục giác [@kekule1865]; vòng tròn bên trong, cho các electron dùng chung, đến muộn hơn nhiều.
 
-Công thức cấu tạo ở dạng vẫn còn dùng, mỗi nguyên tử là chữ của nó và mỗi liên kết là một đường, là nhờ Alexander Crum Brown, người vẽ phân tử theo cách này trong công trình năm 1864 của ông [@crumbrown1864]. Ông đặt mỗi chữ trong một vòng tròn nhỏ, điều mà các nhà hóa học về sau bỏ đi. Từ hình vẽ đầy đủ ấy, lối viết tắt lớn lên từng bước: trước hết các hydro trên carbon được gom thành các số đếm, cho ra công thức thu gọn, rồi chính các chữ carbon được bỏ đi, cho ra công thức khung ngày nay. Không một người nào đã phát minh ra công thức khung; nó là điểm cuối của một quá trình tinh gọn lâu dài, mỗi bước chỉ giữ lại cái mà người đọc không thể điền lại.
+Công thức cấu tạo ở dạng vẫn còn dùng, mỗi nguyên tử là chữ của nó và mỗi liên kết là một đường, là nhờ Alexander Crum Brown, người vẽ phân tử theo cách này trong công trình năm 1864 của ông [@crumbrown1864]. Ông đặt mỗi chữ trong một vòng tròn nhỏ, điều mà các nhà hóa học về sau bỏ đi. Từ hình vẽ đầy đủ ấy, lối viết tắt lớn lên từng bước: trước hết các hydrogen trên carbon được gom thành các số đếm, cho ra công thức thu gọn, rồi chính các chữ carbon được bỏ đi, cho ra công thức khung ngày nay. Không một người nào đã phát minh ra công thức khung; nó là điểm cuối của một quá trình tinh gọn lâu dài, mỗi bước chỉ giữ lại cái mà người đọc không thể điền lại.
 
 ## Nơi ý tưởng được dùng
 
-Công thức khung là hình vẽ làm việc cho phần còn lại của tập này và cho hóa học sự sống. Mọi đường, mọi chất béo, mọi amino axit và mọi base của DNA trong các chương sau đều được vẽ theo cách này, và bạn sẽ đọc từng cái bằng các quy tắc của chương này. Các nhóm chức của chương sau được đọc ra khỏi công thức khung trong một cái liếc. Tính thuận tay của Chương 5 được vẽ bằng nét nêm và nét gạch mà bạn đã gặp ở đây. Các phản ứng của các chương sau được vẽ thành những thay đổi trên một bộ khung. Hãy học đọc đường nét bây giờ, và mọi hình vẽ về sau trong sách đều mở ra cho bạn.
+Công thức khung là hình vẽ làm việc cho phần còn lại của tập này và cho hóa học sự sống. Mọi đường, mọi chất béo, mọi amino acid và mọi base của DNA trong các chương sau đều được vẽ theo cách này, và bạn sẽ đọc từng cái bằng các quy tắc của chương này. Các nhóm chức của chương sau được đọc ra khỏi công thức khung trong một cái liếc. Tính thuận tay của Chương 5 được vẽ bằng nét nêm và nét gạch mà bạn đã gặp ở đây. Các phản ứng của các chương sau được vẽ thành những thay đổi trên một bộ khung. Hãy học đọc đường nét bây giờ, và mọi hình vẽ về sau trong sách đều mở ra cho bạn.
 
 ## Sách khác
 
@@ -33,5 +33,5 @@ Công thức khung là hình vẽ làm việc cho phần còn lại của tập 
 ## Các bài báo chính
 
 - Crum Brown vẽ mỗi nguyên tử thành chữ của nó và mỗi liên kết thành một đường, công thức cấu tạo vẫn còn dùng ngày nay [@crumbrown1864].
-- Kekulé trình bày vòng sáu carbon của benzen, vẽ thành một hình lục giác [@kekule1865].
+- Kekulé trình bày vòng sáu carbon của benzene, vẽ thành một hình lục giác [@kekule1865].
 - Sách giáo khoa miễn phí của McMurry trình bày đầy đủ công thức khung và các hình dạng của phân tử [@mcmurry2023].

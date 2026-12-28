@@ -12,7 +12,7 @@ Look first at the sugar glucose, the fuel that your blood carries to every cell.
 
 Next look at palmitate, one of the fats stored under your skin. Its frame is a straight chain of sixteen carbon atoms, built by the catenation of @sec:chains-rings-and-branches. At one end sits a carbon that is double-bonded to one oxygen and single-bonded to another, a group called a [[carbonyl-group>|carbonyl]] when it stands at the end of an acid. The long chain is the calm part, held together by strong carbon-carbon bonds. The group at the end is where the chemistry happens.
 
-Last look at alanine, one of the twenty amino acids that build every protein. Its frame is only two carbon atoms. One carbon carries a nitrogen group, and the other is a carbonyl, double-bonded to oxygen. Small as it is, alanine shows the pattern of the whole volume: a carbon frame, with a group of other atoms at each place where something reacts. A group of atoms that gives a molecule its reactions is a [[functional-group>|functional group]], and the next chapter is about reading them off a drawing.
+Last look at alanine, one of the twenty amino acids that build every protein. Its frame is only three carbon atoms. The middle carbon carries a nitrogen group, one end carbon is double-bonded to an oxygen, and the other end carbon carries only hydrogen. Small as it is, alanine shows the pattern of the whole volume: a carbon frame, with a group of other atoms at each place where something reacts. A group of atoms that gives a molecule its reactions is a [[functional-group>|functional group]], and the next chapter is about reading them off a drawing.
 
 The three molecules share the plan that runs through all of life. A frame of carbon, tetravalent and stable, carries groups of other atoms, and those groups do the work. The frame holds the parts in place and sets the shape; the groups react. Even carvone, the molecule of the opening plate, follows the plan: a ring of carbon carrying one oxygen group, with the shape of the ring deciding whether your nose reads spearmint or caraway. Because the frame can take so many shapes, and because a shape can have a left form and a right form, as a [[chirality>|hand]] does, a living thing can build a different molecule for every job. The chapters ahead show how.
 
@@ -25,5 +25,5 @@ Glucose has a ring of five carbon atoms and one more outside the ring. How many 
 :::
 
 ::: check chk:f3-01-same-plan
-Alanine has a frame of only two carbon atoms, while palmitate has sixteen. What plan do both molecules share, even though their frames are so different in size?
+Alanine has a frame of only three carbon atoms, while palmitate has sixteen. What plan do both molecules share, even though their frames are so different in size?
 :::

@@ -128,7 +128,7 @@ Mạch no thẳng nóng chảy cao hơn và là chất rắn; mạch có liên k
 :::
 
 ::: solution exr:f3-04-which-melts-higher
-Cả hai mạch dài mười tám carbon, nên chúng nặng gần bằng nhau; khác biệt là một liên kết đôi cis. Mạch no thẳng nằm phẳng áp vào hàng xóm của nó và chạm nhau suốt chiều dài của nó, nên các lực hút yếu cộng lại thành một cái nắm mạnh. Nó ở rắn cho đến khi được hâm nóng kỹ: đây là loại acid stearic, nóng chảy gần \qty{69}{°C}. Mạch có một liên kết đôi cis mang một chỗ gập chống các mạch ra, nên chúng nắm yếu và nó đã là chất lỏng ở nhiệt độ phòng. Đây là loại acid oleic, nóng chảy gần \qty{13}{°C}.
+Cả hai mạch dài mười tám carbon, nên chúng nặng gần bằng nhau; khác biệt là một liên kết đôi cis. Mạch no thẳng nằm phẳng áp vào hàng xóm của nó và chạm nhau suốt chiều dài của nó, nên các lực hút yếu cộng lại thành một cái nắm mạnh. Nó ở rắn cho đến khi được hâm nóng kỹ: đây là loại stearic acid, nóng chảy gần \qty{69}{°C}. Mạch có một liên kết đôi cis mang một chỗ gập chống các mạch ra, nên chúng nắm yếu và nó đã là chất lỏng ở nhiệt độ phòng. Đây là loại oleic acid, nóng chảy gần \qty{13}{°C}.
 :::
 
 ::: answer exr:f3-04-gauche-share

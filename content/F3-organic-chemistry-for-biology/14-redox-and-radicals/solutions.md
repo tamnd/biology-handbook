@@ -38,7 +38,7 @@ It is the oxidising agent, because it causes its partner to be oxidised. In taki
 :::
 
 ::: answer chk:f3-14-three-rungs
-Alcohol, then aldehyde, then acid. From alcohol to aldehyde the carbon loses two hydrogens; from aldehyde to acid it gains an oxygen and loses a hydrogen. Each step raises the level by two.
+Alcohol, then aldehyde, then acid. From alcohol to aldehyde the carbon loses two hydrogens; from aldehyde to acid it gains an oxygen, which takes the place of the last hydrogen on the carbon. Each step raises the level by two.
 :::
 
 ::: answer chk:f3-14-alkene-alkane
@@ -187,7 +187,7 @@ Walk the top ladder two rungs: alcohol to aldehyde to acid. The aldehyde is the 
 
 ::: solution exr:f3-14-ethanol-ladder
 1. The liver oxidises ethanol to ethanal, the aldehyde, and then to acetate, the acid.
-2. Alcohol to aldehyde loses two hydrogens, a rise of two. Aldehyde to acid gains an oxygen and loses a hydrogen, another rise of two.
+2. Alcohol to aldehyde loses two hydrogens, a rise of two. Aldehyde to acid trades the last bond to hydrogen for a bond to oxygen, another rise of two.
 3. The ethanal, the aldehyde of the middle rung, causes much of the harm of a hangover.
 :::
 
