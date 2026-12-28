@@ -8,7 +8,7 @@ This repository holds the content: the text of each volume in English and Vietna
 
 ## State
 
-The project started in December 2026. The plan is complete enough to start, and the tools come first. No volume is finished yet. The milestones on GitHub show what is done and what comes next.
+The project started in December 2026. Six volumes have all their chapters, in English and Vietnamese: C1, G1, F1, F2, F3 and F4. Each release has their PDF and EPUB files. They are drafts, because no second reader has read them yet. The milestones on GitHub show what is done and what comes next.
 
 ## Who it is for
 
@@ -50,12 +50,12 @@ Chapter 2 of C1, "Why cells are small", is the sample chapter. It tests the whol
 
 | Code | Title | State |
 | --- | --- | --- |
-| C1 | Cell Biology | planned |
-| G1 | Genetics | planned |
-| F2 | Chemistry for Biology | planned |
-| F3 | Organic Chemistry for Biology | planned |
-| F1 | Biology by the Numbers | planned |
-| F4 | Experiments and Statistics | planned |
+| C1 | Cell Biology | draft, all 16 chapters |
+| G1 | Genetics | draft, all 16 chapters |
+| F2 | Chemistry for Biology | draft, all 16 chapters |
+| F3 | Organic Chemistry for Biology | draft, all 16 chapters |
+| F1 | Biology by the Numbers | draft, all 16 chapters |
+| F4 | Experiments and Statistics | draft, all 16 chapters |
 | E1 | Evolution | planned |
 | A1 | Animal Diversity | planned |
 | L5 | Field Biology | planned |
