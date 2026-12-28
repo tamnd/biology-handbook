@@ -1,7 +1,7 @@
 ---
 title: Những việc tự xảy ra
 source: content/F2-chemistry-for-biology/11-direction/01-things-that-go-by-themselves.md
-source_hash: a72a8732
+source_hash: 58127f57
 translator: agent:f2-ch11
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Chiều hướng
 source: content/F2-chemistry-for-biology/11-direction/index.md
-source_hash: 2bd430ff
+source_hash: a9dd7553
 translator: agent:f2-ch11
 reviewed_by: ""
 ---

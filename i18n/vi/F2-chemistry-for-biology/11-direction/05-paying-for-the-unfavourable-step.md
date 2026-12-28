@@ -1,7 +1,7 @@
 ---
 title: Trả giá cho bước không thuận lợi
 source: content/F2-chemistry-for-biology/11-direction/05-paying-for-the-unfavourable-step.md
-source_hash: 58fa73d2
+source_hash: 80f11eaa
 translator: agent:f2-ch11
 reviewed_by: ""
 ---

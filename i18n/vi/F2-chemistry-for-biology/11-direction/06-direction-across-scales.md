@@ -1,7 +1,7 @@
 ---
 title: Xuyên qua các thang bậc
 source: content/F2-chemistry-for-biology/11-direction/06-direction-across-scales.md
-source_hash: d7a1b2cd
+source_hash: ac437072
 translator: agent:f2-ch11
 reviewed_by: ""
 ---

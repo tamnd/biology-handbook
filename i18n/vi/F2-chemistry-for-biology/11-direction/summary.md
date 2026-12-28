@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F2-chemistry-for-biology/11-direction/summary.md
-source_hash: 286353d4
+source_hash: 106f402a
 translator: agent:f2-ch11
 reviewed_by: ""
 ---
