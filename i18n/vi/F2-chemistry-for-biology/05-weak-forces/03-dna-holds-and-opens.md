@@ -1,7 +1,7 @@
 ---
 title: DNA giữ và mở
 source: content/F2-chemistry-for-biology/05-weak-forces/03-dna-holds-and-opens.md
-source_hash: 2c782669
+source_hash: 304d679f
 translator: agent:f2-ch05
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Các đường cong nóng chảy của hai mẫu DNA. Khi ống ấm lên, mỗi
 
 Các cặp base trong @fig:f2-05-base-pairs được vẽ phẳng, cho rõ ràng. Một phân tử DNA thật là một chuỗi xoắn vặn, và các nguyên tử của nó đã được đo. @fig:f2-05-dna-1bna cho thấy một mẩu ngắn mà từng nguyên tử đã biết: dodecamer CGCGAATTCGCG, do Drew và cộng sự giải và lưu trữ dưới mã 1BNA trong Ngân hàng Dữ liệu Protein [@drew1981]. Hai sợi quấn quanh một trục chung, và các cặp base xếp chồng phẳng bên trong, cái này trên cái kia, như các bậc của một cầu thang xoắn.
 
-::: figure fig:f2-05-dna-1bna {fig=f2-05-dna-1bna width=0.85 alt="Một chuỗi xoắn kép DNA vẽ từ các vị trí nguyên tử đo được của mã 1BNA trong Ngân hàng Dữ liệu Protein. Hai dải khung xoắn quanh nhau theo một xoắn thuận tay phải. Giữa chúng, các cặp base phẳng xếp chồng lên nhau. Một cặp base được vẽ đầy đủ, cho thấy các liên kết hydrogen ngang qua giữa dưới dạng các đường chấm ngắn. Trình tự C G C G A A T T C G C G được đánh dấu dọc một sợi."}
+::: figure fig:f2-05-dna-1bna {fig=f2-05-dna-1bna width=0.85 alt="Một chuỗi xoắn kép DNA vẽ từ các vị trí nguyên tử đo được của mã 1BNA trong Ngân hàng Dữ liệu Protein. Hai dải khung xoắn quanh nhau theo một xoắn thuận tay phải. Giữa chúng, các cặp base phẳng xếp chồng lên nhau. Trình tự C G C G A A T T C G C G được ghi bên cạnh chuỗi xoắn, mỗi chữ ở độ cao của một cặp base, và một dấu ngoặc đánh dấu các cặp base xếp chồng. Các đầu của hai sợi được ghi năm phẩy và ba phẩy, và hai sợi chạy ngược chiều nhau."}
 Dodecamer của Drew, mã 1BNA trong Ngân hàng Dữ liệu Protein [@drew1981]. Hai khung đường-phosphate quấn quanh nhau, và các cặp base xếp chồng bên trong. Hình xoắn ở đây được dựng từ các vị trí nguyên tử đo được, không phải vẽ bằng tay. Bài thực hành tiếp theo dùng chính các vị trí đó để đo bản thân các liên kết hydrogen.
 :::
 
