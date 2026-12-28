@@ -232,12 +232,12 @@
   term:
     en: mark and recapture
     vi: đánh dấu và bắt lại
-  home: L5/13-counting-what-hides
+  home: L5/13-counting-what-hides/01-beads-in-a-jar
   prerequisites: []
 - id: biological-record
   term:
     en: biological record
-  home: L5/15-records-that-last
+  home: L5/15-records-that-last/01-four-parts-of-a-record
   prerequisites: [field-notebook]
 - id: coordinate-uncertainty
   term:
@@ -328,7 +328,7 @@
     en: voucher specimen
   forms:
     en: [voucher specimens]
-  home: L5/15-records-that-last
+  home: L5/15-records-that-last/03-what-an-old-label-knows
   prerequisites: [biological-record]
 - id: lichen-growth-form
   term:
@@ -356,7 +356,7 @@
     en: flight distance
   forms:
     en: [flight distances]
-  home: L5/16-care
+  home: L5/16-care/01-how-near-is-too-near
   prerequisites: []
 
 # L6 Ecosystems and Biogeochemistry
