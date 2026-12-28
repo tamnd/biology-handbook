@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.92pt" height="197.18pt" viewBox="0 0 345.92 197.18">
 <!-- figure f2-05-opening-plate from figs/F2/f2-05-opening-plate.py, function opening_plate; fig:f2-05-opening-plate -->
-<metadata id="m3-figure">{"name": "f2-05-opening-plate", "source": "figs/F2/f2-05-opening-plate.py", "function": "opening_plate", "labels": ["fig:f2-05-opening-plate"], "sha256": "f459b5f40dd387fd9b5bf7d5e094578782354ef162b359843d2bd99430b68a0a", "alt": "Two pictures side by side, joined by a bracket marked heat. On the left a DNA double helix: two backbones winding around each other, joined by many short rungs. On the right the same molecule after heating: the two strands have come apart and drift as separate threads, and the rungs are gone. A key shows each rung is a set of two or three hydrogen bonds."}</metadata>
+<metadata id="m3-figure">{"name": "f2-05-opening-plate", "source": "figs/F2/f2-05-opening-plate.py", "function": "opening_plate", "labels": ["fig:f2-05-opening-plate"], "sha256": "355b8be84732e8c1d77f3b0e8eb200d21041e5a3ad6323d5dc224ede00bb4aa6", "alt": "Two pictures side by side, joined by a bracket marked heat. On the left a DNA double helix: two backbones winding around each other, joined by many short rungs. On the right the same molecule after heating: the two strands have come apart and drift as separate threads, and the rungs are gone. A key shows each rung is a set of two or three hydrogen bonds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

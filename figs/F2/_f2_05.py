@@ -22,28 +22,32 @@ def log_y(value: float, lo: float, hi: float, y0: float, y1: float) -> float:
     return y0 + f * (y1 - y0)
 
 
-def water_molecule(c, at, r=0.16, angle=0.0, color=WATER, charges=True, dark=True):
+def water_molecule(c, at, r=0.16, angle=0.0, color=WATER, charges=True, minus=None, long=1.5):
     """A bent water molecule: one oxygen with a minus mark and two hydrogens with plus marks, at `at`, turned by
-    `angle` degrees. r is the radius of the oxygen in the units of the canvas. Returns the two hydrogen centres."""
+    `angle` degrees. r is the radius of the oxygen in the units of the canvas, long the distance from oxygen to
+    hydrogen in the same radii, and minus the direction in which the minus mark stands. Returns the two hydrogen
+    centres."""
     from bhb.figlib import tint
     ox, oy = at
-    a = math.radians(angle)
-    half = math.radians(52)     # half the H-O-H angle, about 104 degrees
-    d = r * 1.5                 # O to H distance
-    hs = []
-    for s in (+1, -1):
-        hx = ox + d * math.cos(a + s * half)
-        hy = oy + d * math.sin(a + s * half)
-        hs.append((hx, hy))
-    # bonds first, then atoms on top
-    for (hx, hy) in hs:
-        c.segment((ox, oy), (hx, hy), color=color, width=1.1)
+    turn = lambda deg, d: (ox + d * math.cos(math.radians(deg)), oy + d * math.sin(math.radians(deg)))
+    ways = [angle + 52, angle - 52]     # half the H-O-H angle, about 104 degrees, on each side
+    hs = [turn(a, r * long) for a in ways]
+    for h in hs:
+        c.segment((ox, oy), h, color=color, width=1.1)
     c.circle((ox, oy), r, fill=tint(color, 0.3), color=color, width=0.6)
-    for (hx, hy) in hs:
-        c.circle((hx, hy), r * 0.62, fill=tint(color, 0.6), color=color, width=0.5)
+    for h in hs:
+        c.circle(h, r * 0.62, fill=tint(color, 0.75), color=color, width=0.5)
     if charges:
-        c.label((ox, oy), r"\delta^{-}", pos="left", size="footnotesize", color="ink", math=True, gap=1.0)
-        for (hx, hy) in hs:
-            way = "right" if hx >= ox else "left"
-            c.label((hx, hy), r"\delta^{+}", pos=way, size="footnotesize", color="ink", math=True, gap=1.0)
+        c.label(turn(angle + 180 if minus is None else minus, r + 0.12), r"\delta^{-}", pos="center")
+        for h in hs:
+            c.label(h, r"\delta^{+}", pos="center")
     return hs
+
+
+def cage(c, at, r, n, dot=0.035):
+    """The cage of n ordered waters around a drop of radius r."""
+    from bhb.figlib import tint
+    for k in range(n):
+        a = 2 * math.pi * k / n
+        c.circle((at[0] + (r + 0.07) * math.cos(a), at[1] + (r + 0.07) * math.sin(a)), dot, fill=tint(WATER, 0.45),
+                 color=WATER, width=0.3)

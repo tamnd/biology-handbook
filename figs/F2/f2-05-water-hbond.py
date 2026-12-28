@@ -1,40 +1,26 @@
 """F2, Chapter 5, fig:water-hbond. A hydrogen bond between two water molecules: a hydrogen of the left molecule
 points at a lone pair on the oxygen of the right molecule, joined by a dotted line. The O-O distance is about 0.28 nm."""
 
-import numpy as np
-
-from _f2_05 import CODE, WATER, w, water_molecule
+from _f2_05 import CODE, w, water_molecule
 from bhb.figlib import figure
 
 
-@figure("f2-05-water-hbond", size=(w(0.7), 2.4), aspect="auto",
+@figure("f2-05-water-hbond", size=(w(0.7), 2.2),
         alt="Two bent water molecules. Each has an oxygen with a small minus mark and two hydrogens with small plus"
             " marks. A hydrogen of the left molecule points straight at the oxygen of the right molecule, joined by a"
             " dotted line labelled the hydrogen bond. The distance between the two oxygen atoms is marked as about"
             " 0.28 nanometres.")
 def water_hbond(c):
-    left = (0.0, 0.0)
-    right = (2.2, 0.0)
-    r = 0.22
-    hs_l = water_molecule(c, left, r=r, angle=-18)
-    water_molecule(c, right, r=r, angle=180 + 40)
-
-    # the donating hydrogen is the one of the left molecule nearest the right oxygen
-    donor = min(hs_l, key=lambda h: (h[0] - right[0]) ** 2 + (h[1] - right[1]) ** 2)
-    donor = np.array(donor)
-    acc = np.array(right)
-    d = acc - donor
-    start = donor + 0.12 * d
-    end = acc - 0.42 * d
-    c.segment(tuple(start), tuple(end), color="accent", width=1.4, dash="dotted")
-    c.text(((start[0] + end[0]) / 2, (start[1] + end[1]) / 2 + 0.28), "hydrogen bond",
-           pos="above", size="footnotesize", color="accent")
-
-    # the O-O distance
-    c.arrow((left[0], -0.95), (right[0], -0.95), color="muted", width=0.8)
-    c.arrow((right[0], -0.95), (left[0], -0.95), color="muted", width=0.8)
-    c.text(((left[0] + right[0]) / 2, -0.95), "\u2248 0.28 nm", pos="below",
-           size="footnotesize", color="mutedtext")
-
-    c.text((left[0] - 0.1, 0.8), "donor", pos="above", size="footnotesize", color="mutedtext")
-    c.text((right[0] + 0.1, 0.8), "acceptor", pos="above", size="footnotesize", color="mutedtext")
+    # in inches: 1.8 for the 0.28 nm between the oxygens, so 0.62 for the 0.096 nm from oxygen to hydrogen
+    r, far = 0.26, 1.8
+    donor, _ = water_molecule(c, (0, 0), r=r, angle=-52, long=0.62 / r, minus=140)
+    water_molecule(c, (far, 0), r=r, angle=0, long=0.62 / r, minus=130)
+    c.segment((donor[0] + 0.2, 0), (far - 0.3, 0), color="accent", width=1.8, dash="dotted")
+    c.text((1.17, -0.14), "hydrogen bond", pos="below", color="accent")
+    # the distance between the two oxygens
+    for x in (0, far):
+        c.segment((x, 0.3), (x, 0.72), color="muted", width=0.6)
+    c.path([(0, 0.66), (far, 0.66)], color="muted", width=0.9, arrow="<->")
+    c.text((far / 2, 0.68), "\u2248 0.28 nm", pos="above", gap=1)
+    c.text((0, -0.85), "donor", pos="below")
+    c.text((far + 0.1, -0.85), "acceptor", pos="below")

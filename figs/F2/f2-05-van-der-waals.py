@@ -3,48 +3,48 @@ two surfaces whose shapes match, held by many contacts, beside a shape that fits
 
 import math
 
-from _f2_05 import CODE, w  # noqa: F401
+from _f2_05 import CODE, w
 from bhb.figlib import figure, tint
 
-
-def atom(c, at, drift):
-    # electron cloud as a circle; the electrons have drifted by `drift` to one side
-    c.circle(at, 0.4, color="ink", width=0.8, fill=tint("ink", 0.9))
-    c.circle((at[0] + drift, at[1]), 0.22, color=None, fill=tint("ink", 0.55))
+import numpy as np
 
 
-@figure("f2-05-van-der-waals", size=(w(0.9), 2.6), aspect="auto",
+def atom(c, x):
+    """An atom at x, in inches; its electrons have drifted to the right, away from the nucleus."""
+    c.circle((x, 0), 0.42, width=0.9, fill=tint("ink", 0.93))
+    c.circle((x + 0.13, 0), 0.27, color=None, fill=tint("ink", 0.75))
+    c.point((x, 0), r=1.5)
+    c.label((x - 0.27, 0), r"\delta^{+}", pos="center")
+    c.label((x + 0.24, 0), r"\delta^{-}", pos="center")
+
+
+def bumps(x):
+    return 0.09 * math.sin(7.0 * x) + 0.03 * math.sin(15.0 * x)
+
+
+@figure("f2-05-van-der-waals", size=(w(0.9), 2.4),
         alt="On the left, two round electron clouds close together; in each the cloud has drifted to one side, giving"
             " a small plus end and a small minus end, and the two line up plus to minus, joined by a faint dotted"
             " line. On the right, two surfaces whose bumps and hollows match, fitting closely with many short dotted"
             " contacts along the join; a third shape nearby does not match and makes only one contact.")
 def van_der_waals(c):
-    # left: two atoms, dipoles in step
-    a1, a2 = (0.9, 1.4), (2.1, 1.4)
-    atom(c, a1, 0.14)
-    atom(c, a2, -0.14)
-    c.label((a1[0] - 0.4, 1.4), r"\delta^{+}", pos="left", size="footnotesize", math=True, gap=1.0)
-    c.label((a1[0] + 0.42, 1.4), r"\delta^{-}", pos="right", size="footnotesize", math=True, gap=1.0)
-    c.label((a2[0] - 0.42, 1.4), r"\delta^{+}", pos="left", size="footnotesize", math=True, gap=1.0)
-    c.label((a2[0] + 0.4, 1.4), r"\delta^{-}", pos="right", size="footnotesize", math=True, gap=1.0)
-    c.segment((a1[0] + 0.42, 1.4), (a2[0] - 0.42, 1.4), color="accent", width=0.9, dash="dotted")
-    c.text((1.5, 0.3), "electrons in step", pos="below", size="footnotesize", color="mutedtext")
-
-    # right: a matching pair of surfaces
-    xs = [5.2 + 0.1 * k for k in range(22)]
-    left_edge = [(x, 1.9 + 0.22 * math.sin((x - 5.2) * 3.0)) for x in xs]
-    right_edge = [(x, 1.9 + 0.22 * math.sin((x - 5.2) * 3.0) + 0.3) for x in xs]
-    c.spline(left_edge, color="ink", width=1.1)
-    c.spline(right_edge, color="ink", width=1.1)
-    for k in range(2, 22, 3):
-        x = xs[k]
-        y0 = 1.9 + 0.22 * math.sin((x - 5.2) * 3.0)
-        c.segment((x, y0), (x, y0 + 0.3), color="accent", width=0.8, dash="dotted")
-    c.text((6.3, 2.55), "close fit: many contacts", pos="above", size="footnotesize", color="accent")
-
-    # a shape that does not match, below
-    bad = [(5.4 + 0.12 * k, 0.5 + 0.18 * math.sin(k * 1.9)) for k in range(18)]
-    c.spline(bad, color="muted", width=1.0)
-    c.spline([(5.2, 1.05), (7.6, 1.05)], color="ink", width=1.1)
-    c.segment((6.4, 1.05), (6.4, 0.78), color="muted", width=0.8, dash="dotted")
-    c.text((6.4, 0.35), "poor fit: few contacts", pos="below", size="footnotesize", color="mutedtext")
+    # left: two atoms, the electrons of both drifted the same way
+    atom(c, 0)
+    atom(c, 0.98)
+    c.segment((0.42, 0), (0.56, 0), color="accent", width=1.6, dash="dotted")
+    c.text((0.49, -0.5), "electrons in step", pos="below")
+    # right: two surfaces that match above, two that do not match below
+    xs = np.linspace(2.1, 4.1, 70)
+    for y, top, words, col in ((0.55, lambda x: bumps(x) + 0.09, "close fit: many contacts", "accent"),
+                               (-0.55, lambda x: 0.21 - 0.09 * math.sin(4.2 * x + 0.35), "poor fit: few contacts",
+                                "ink")):
+        low = [(x, y + bumps(x)) for x in xs]
+        up = [(x, y + top(x)) for x in xs]
+        for edge, end in ((low, y - 0.25), (up, y + 0.42)):
+            c.polygon(edge + [(4.1, end), (2.1, end)], color=None, fill=tint("protein", 0.7))
+            c.curve(edge, color="ink", width=1.1)
+        gaps = [q[1] - p[1] for p, q in zip(low, up)]
+        touch = range(3, 70, 7) if y > 0 else [int(np.argmin(gaps))]
+        for k in touch:
+            c.segment(low[k], up[k], color="accent", width=1.5, dash="dotted")
+        c.text((3.1, y + 0.42 if y > 0 else y - 0.25), words, pos="above" if y > 0 else "below", color=col)

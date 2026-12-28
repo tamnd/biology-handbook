@@ -1,14 +1,14 @@
 ---
 title: Qua các thang bậc
 source: content/F2-chemistry-for-biology/05-weak-forces/07-weak-forces-across-scales.md
-source_hash: 075616a3
+source_hash: 0429cc3b
 translator: agent:f2-ch05
 reviewed_by: ""
 ---
 
 Một quy tắc chạy xuyên suốt cả chương: một liên kết yếu đơn lẻ chẳng là gì, nhưng nhiều liên kết yếu hợp lại giữ một cấu trúc chắc chắn mà vẫn để nó tách ra khi cần. @fig:f2-05-across-scales đi theo quy tắc đó lên qua các kích cỡ của sự sống, từ một liên kết đến cả một con vật.
 
-::: figure fig:f2-05-across-scales {fig=f2-05-across-scales width=1 alt="Một cái thang gồm năm bậc dâng lên về kích cỡ từ trái sang phải. Bậc một, một liên kết hydrogen đơn lẻ giữa hai nguyên tử, ghi khoảng 20 kilojoule trên mol, chỉ nhỉnh hơn sự xô đẩy nhiệt một chút. Bậc hai, một cặp base, hai hoặc ba liên kết hydrogen. Bậc ba, một chuỗi xoắn DNA ngắn, hàng nghìn liên kết hydrogen dọc chiều dài. Bậc bốn, một protein đã gấp và một mảng màng tế bào, được giữ bằng cú đẩy của nước và nhiều tiếp xúc. Bậc năm, một con tắc kè trên tường, được giữ bằng khoảng một tỉ tiếp xúc van der Waals. Một mũi tên dọc đáy ghi: mỗi bậc thêm nhiều liên kết yếu hơn."}
+::: figure fig:f2-05-across-scales {fig=f2-05-across-scales width=1 alt="Một cái thang gồm năm bậc dâng lên về kích cỡ từ trái sang phải. Bậc một, một liên kết hydrogen đơn lẻ giữa hai nguyên tử, ghi khoảng 20 kilojoule trên mol, chỉ giữ được trong chốc lát trước sự xô đẩy nhiệt. Bậc hai, một cặp base, hai hoặc ba liên kết hydrogen. Bậc ba, một chuỗi xoắn DNA ngắn, hàng nghìn liên kết hydrogen dọc chiều dài. Bậc bốn, một protein đã gấp và một mảng màng tế bào, được giữ bằng cú đẩy của nước và nhiều tiếp xúc. Bậc năm, một con tắc kè trên tường, được giữ bằng khoảng một tỉ tiếp xúc van der Waals. Một mũi tên dọc đáy ghi: mỗi bước thêm nhiều liên kết yếu."}
 Các lực yếu qua các thang bậc. Một liên kết đơn lẻ chỉ vừa đủ giữ trước sự xô đẩy nhiệt. Một cặp base dùng hai hoặc ba. Một gene dùng hàng nghìn dọc chiều dài. Một protein đã gấp và một màng được định đoạt bởi cú đẩy của nước trên cả một bề mặt. Một con tắc kè treo mình nhờ khoảng một tỉ tiếp xúc. Ở mọi thang bậc cùng một quy tắc nắm giữ: nhiều liên kết yếu, một cái nắm chắc, và một sự buông ra dễ dàng.
 :::
 

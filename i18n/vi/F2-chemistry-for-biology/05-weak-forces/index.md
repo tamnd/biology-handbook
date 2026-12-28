@@ -1,7 +1,7 @@
 ---
 title: Các lực yếu
 source: content/F2-chemistry-for-biology/05-weak-forces/index.md
-source_hash: 57634b89
+source_hash: 59efed1d
 translator: agent:f2-ch05
 reviewed_by: ""
 ---
