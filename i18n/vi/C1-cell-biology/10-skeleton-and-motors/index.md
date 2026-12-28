@@ -1,7 +1,7 @@
 ---
 title: Khung xương và động cơ
 source: content/C1-cell-biology/10-skeleton-and-motors/index.md
-source_hash: b94d3ece
+source_hash: 2df6d6be
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -12,9 +12,9 @@ Một tế bào bạch cầu đuổi theo một vi khuẩn. Tế bào đẩy mé
 
 Một vi khuẩn lọt vào một vết cắt trên da bạn. Trong vòng vài phút một tế bào bạch cầu đã lên đường tới nó. Tế bào không trôi dạt và không đợi vi khuẩn đến với mình. Nó bò, và nó bò về phía kẻ thù, ngược lên theo vệt phân tử mờ nhạt mà vi khuẩn rò ra. Một tế bào giống *neutrophil* (loại bạch cầu phổ biến nhất) leo lên một vệt như vậy với tốc độ khoảng \qty{18}{\micro m/min} [@skoge2016], tức là gấp ba lần chiều rộng của chính nó trong một phút. Cuộc đuổi bắt ở trong @fig:c1-10-chase-opening.
 
-Trong [[Chapter 2>]] bạn đã học rằng một phân tử để mặc nó thì không đi tới đâu. Nó lang thang. Đi xa gấp mười lần thì mất thời gian gấp một trăm lần. Vậy làm sao một tế bào, được dựng nên từ chính những phân tử lang thang đó, lại di chuyển cả cơ thể mình theo một hướng? Và một khi đã bắt được vi khuẩn, làm sao nó đưa đúng bộ phận tới đúng chỗ bên trong, nhanh hơn khuếch tán?
+Trong Chương 2 bạn đã học rằng một phân tử để mặc nó thì không đi tới đâu. Nó lang thang. Đi xa gấp mười lần thì mất thời gian gấp một trăm lần. Vậy làm sao một tế bào, được dựng nên từ chính những phân tử lang thang đó, lại di chuyển cả cơ thể mình theo một hướng? Và một khi đã bắt được vi khuẩn, làm sao nó đưa đúng bộ phận tới đúng chỗ bên trong, nhanh hơn khuếch tán?
 
-Câu trả lời là một bộ khung xương chẳng giống gì khung xương của bạn. Nó không phải được làm một lần rồi giữ mãi. Nó được dựng lên, phá đi và dựng lại, từng phút một, từ những sợi protein. Có ba loại sợi, mỗi loại có chiều rộng riêng và việc riêng. Dọc theo hai trong số đó là những động cơ tí hon đi lại, mỗi cái là một protein đơn lẻ, mỗi cái đốt cùng loại nhiên liệu như phần còn lại của tế bào. Một động cơ làm điều mà khuếch tán không làm được: nó chở một kiện hàng đi đường dài, theo một đường thẳng, hướng về một đích. Trong [[Chapter 2]] động cơ là mũi tên dài trơn tru còn khuếch tán là mũi tên ngoằn ngoèo. Ở đây bạn gặp chính động cơ ấy, và những sợi mà nó đi trên đó.
+Câu trả lời là một bộ khung xương chẳng giống gì khung xương của bạn. Nó không phải được làm một lần rồi giữ mãi. Nó được dựng lên, phá đi và dựng lại, từng phút một, từ những sợi protein. Có ba loại sợi, mỗi loại có chiều rộng riêng và việc riêng. Dọc theo hai trong số đó là những động cơ tí hon đi lại, mỗi cái là một protein đơn lẻ, mỗi cái đốt cùng loại nhiên liệu như phần còn lại của tế bào. Một động cơ làm điều mà khuếch tán không làm được: nó chở một kiện hàng đi đường dài, theo một đường thẳng, hướng về một đích. Trong Chương 2 động cơ là mũi tên dài trơn tru còn khuếch tán là mũi tên ngoằn ngoèo. Ở đây bạn gặp chính động cơ ấy, và những sợi mà nó đi trên đó.
 
 ## Mục tiêu
 

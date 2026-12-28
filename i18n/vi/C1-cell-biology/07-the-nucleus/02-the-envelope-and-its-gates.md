@@ -1,7 +1,7 @@
 ---
 title: Màng bao và các cổng của nó
 source: content/C1-cell-biology/07-the-nucleus/02-the-envelope-and-its-gates.md
-source_hash: 7e3f9236
+source_hash: c34aadb1
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Ngay bên trong màng trong là một lưới protein mịn gọi là [*lamina*]
 
 ## Hàng nghìn cổng
 
-Một bức tường không có cửa sẽ vô dụng, vì DNA phải được đọc, và những thứ đọc nó được làm ra bên ngoài, trong tế bào chất. Cho nên màng bao bị xuyên thủng bởi các cổng. Tại mỗi cổng, màng trong và màng ngoài nối lại quanh một kênh, và kênh được lấp đầy bởi một vòng protein lớn. Vòng này là một [[nuclear pore complex>]] (phức hợp lỗ nhân), một chủ đề của Tập C6. Ở đây ta chỉ cần biết bố cục của nó và cái gì đi qua nó.
+Một bức tường không có cửa sẽ vô dụng, vì DNA phải được đọc, và những thứ đọc nó được làm ra bên ngoài, trong tế bào chất. Cho nên màng bao bị xuyên thủng bởi các cổng. Tại mỗi cổng, màng trong và màng ngoài nối lại quanh một kênh, và kênh được lấp đầy bởi một vòng protein lớn. Vòng này là một [[nuclear-pore-complex>|nuclear pore complex]] (phức hợp lỗ nhân), một chủ đề của Tập C6. Ở đây ta chỉ cần biết bố cục của nó và cái gì đi qua nó.
 
 Mỗi lỗ được dựng từ khoảng ba mươi loại protein, gọi là *nucleoporin*, có mặt với nhiều bản sao, cho nên một lỗ chứa tất cả vài trăm chuỗi protein [@ori2013]. Chúng được đặt thành một vòng với kiểu lặp tám lần: cùng một khối bộ phận lặp lại tám lần quanh kênh, như các nan của một bánh xe [@mmegias]. Giữa vòng không phải một lỗ hổng mở. Nó được lấp bằng một mớ đầu protein lỏng lẻo hoạt động như một cái sàng.
 

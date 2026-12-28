@@ -1,20 +1,20 @@
 ---
 title: Những động cơ biết đi
 source: content/C1-cell-biology/10-skeleton-and-motors/03-motors-that-walk.md
-source_hash: 181b8eb0
+source_hash: b8a80cfe
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
 
-Một sợi là một con đường, và một con đường cần có xe cộ. Trên hai trong ba sợi có những cỗ máy tí hon gọi là [[motor protein>]] đi lại. Một protein động cơ là một protein đơn lẻ, hoặc một nhóm nhỏ các protein, bước một bước dọc theo một sợi, bám lại, bước thêm một bước, và cứ thế đi từ đầu này về phía đầu kia. Nó không trôi và không trượt. Nó đi, chân nối chân, và nó kéo một kiện hàng theo sau.
+Một sợi là một con đường, và một con đường cần có xe cộ. Trên hai trong ba sợi có những cỗ máy tí hon gọi là [[motor-protein>|motor protein]] đi lại. Một protein động cơ là một protein đơn lẻ, hoặc một nhóm nhỏ các protein, bước một bước dọc theo một sợi, bám lại, bước thêm một bước, và cứ thế đi từ đầu này về phía đầu kia. Nó không trôi và không trượt. Nó đi, chân nối chân, và nó kéo một kiện hàng theo sau.
 
-Một kẻ bước đi lấy lực từ đâu? Từ nhiên liệu của tế bào, ATP. Mỗi bước đốt vài phân tử ATP, cùng loại nhiên liệu điều khiển công việc của [[Chapter 9>]]. Động cơ gắn ATP, ATP nhường đi một phosphate, và hình dạng của động cơ thay đổi; sự thay đổi hình dạng đó là bước đi. Vậy một động cơ biến năng lượng của một phản ứng hoá học thẳng thành một bước dọc theo một sợi. Đây là điều mà một giọt nước không làm được: nó không có bộ phận nào thay đổi hình dạng theo lệnh.
+Một kẻ bước đi lấy lực từ đâu? Từ nhiên liệu của tế bào, ATP. Mỗi bước đốt vài phân tử ATP, cùng loại nhiên liệu điều khiển công việc của Chương 9. Động cơ gắn ATP, ATP nhường đi một phosphate, và hình dạng của động cơ thay đổi; sự thay đổi hình dạng đó là bước đi. Vậy một động cơ biến năng lượng của một phản ứng hoá học thẳng thành một bước dọc theo một sợi. Đây là điều mà một giọt nước không làm được: nó không có bộ phận nào thay đổi hình dạng theo lệnh.
 
 Có ba loại động cơ, và mỗi loại ở trên sợi riêng của nó và đi theo cách riêng của nó.
 
 - *Myosin* đi trên các vi sợi. Một loại *myosin*, xếp thành hàng, kéo các vi sợi trượt qua nhau và nhờ đó làm các cơ của bạn co ngắn lại. Các loại khác đi dọc theo từng vi sợi đơn lẻ và chở những túi hàng nhỏ.
-- [[Kinesin>]] đi trên vi ống, về phía đầu cộng, mà ở hầu hết các tế bào hướng ra ngoài về phía rìa.
-- [[Dynein>]] đi trên vi ống theo chiều ngược lại, về phía đầu trừ, hướng vào trong về phía trung tâm.
+- [[kinesin>|Kinesin]] đi trên vi ống, về phía đầu cộng, mà ở hầu hết các tế bào hướng ra ngoài về phía rìa.
+- [[dynein>|Dynein]] đi trên vi ống theo chiều ngược lại, về phía đầu trừ, hướng vào trong về phía trung tâm.
 
 Vậy hai động cơ của vi ống là một cặp ăn ý. *Kinesin* chở hàng ra rìa, và *dynein* mang nó về giữa. Tế bào chọn đặt động cơ nào lên một túi, và nhờ đó chọn chiều mà túi đi.
 

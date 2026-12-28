@@ -8,7 +8,7 @@ The answer is distance. A random walk and a walk with a goal grow with distance 
 
 ## Two ways to cross a distance
 
-Recall the law of [[Chapter 2>]]. By diffusion a molecule covers a distance $L$ in a time that grows with the square of $L$:
+Recall the law of Chapter 2. By diffusion a molecule covers a distance $L$ in a time that grows with the square of $L$:
 $$ t_{\text{diffuse}} = \frac{L^2}{2D}. $$
 A motor is different. It walks at a steady speed $v$ in one direction, so the time it needs grows in step with $L$, not with its square:
 $$ t_{\text{motor}} = \frac{L}{v}. $$
@@ -27,7 +27,7 @@ $$ L = \frac{2 \cdot 10}{1} = \qty{20}{\micro m}, $$
 about the width of an ordinary cell. So inside a small cell, diffusion already does the job, and a motor would not help a loose protein. The motor earns its fuel only over longer distances, or when the cargo is so large that its $D$ is tiny. A heavy sac has a far smaller $D$ than a loose protein, so for a sac the crossover distance is short and a motor pays even inside a small cell. @fig:c1-10-motor-or-diffusion sets the two times side by side.
 
 ::: figure fig:c1-10-motor-or-diffusion {fig=c1-10-motor-or-diffusion width=0.85 alt="A chart with powers of ten on both axes: distance from 1 micrometre to 1 metre across, and time up. A diffusion line rises two steps for every step across. A motor line rises one step for every step across. The two lines cross at 20 micrometres. At 1 metre the diffusion line reads about 1,600 years and the motor line about 12 days. A drawing of a nerve cell with a long axon lies along the distance axis. A thin crooked arrow marks diffusion and a long smooth arrow marks the motor."}
-Time to carry a protein a distance $L$, by diffusion and by a motor at \qty{1}{\micro m/s}. The lines cross at \qty{20}{\micro m}. The crooked arrow is the random walk of [[Chapter 2]], the smooth arrow the motor. Follow both to the length of a nerve cell in your leg.
+Time to carry a protein a distance $L$, by diffusion and by a motor at \qty{1}{\micro m/s}. The lines cross at \qty{20}{\micro m}. The crooked arrow is the random walk of Chapter 2, the smooth arrow the motor. Follow both to the length of a nerve cell in your leg.
 :::
 
 ## The longest cell in your body

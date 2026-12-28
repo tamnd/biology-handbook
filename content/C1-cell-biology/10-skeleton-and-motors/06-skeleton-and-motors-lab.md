@@ -2,7 +2,7 @@
 title: Watch it yourself
 ---
 
-You cannot see a single motor at home. It is far too small, and it takes its \qty{8}{nm} steps a hundred times a second. But you can see the work of a crowd of motors with your own eyes, in a leaf from an aquarium shop. In the cells of a waterweed, myosin motors walk along actin threads near the wall and drag the fluid of the cell around in a slow loop. This is the cytoplasmic streaming of [[Chapter 2>]]. The green discs in the cell, the chloroplasts, are caught in the loop and carried round, and they are large enough to see. Watch them, time them, and you have measured the work of motors.
+You cannot see a single motor at home. It is far too small, and it takes its \qty{8}{nm} steps a hundred times a second. But you can see the work of a crowd of motors with your own eyes, in a leaf from an aquarium shop. In the cells of a waterweed, myosin motors walk along actin threads near the wall and drag the fluid of the cell around in a slow loop. This is the cytoplasmic streaming of Chapter 2. The green discs in the cell, the chloroplasts, are caught in the loop and carried round, and they are large enough to see. Watch them, time them, and you have measured the work of motors.
 
 Nobody has done this lab with our kit yet, so the result shown here is simulated, and its caption says so. @fig:c1-10-lab-setup shows how to set it up.
 
@@ -30,7 +30,7 @@ An adult handles any hot water. Cover glasses and slides can break: pick up piec
 5. Record the phone's screen for one minute while you watch one disc. Keep the leaf still.
 6. For the control, do the same with a leaf that was kept in the dark overnight, or with a leaf that an adult dropped in hot water for a moment and then cooled. A dead cell does not stream.
 
-*From picture to micrometres.* Open the photograph of the scale on a screen. Count the pixels in one millimetre, as in the lab of [[Chapter 2>]]. Suppose you find 1,200 pixels; then one pixel is $1000/1200 = 0.83$ micrometres.
+*From picture to micrometres.* Open the photograph of the scale on a screen. Count the pixels in one millimetre, as in the lab of Chapter 2. Suppose you find 1,200 pixels; then one pixel is $1000/1200 = 0.83$ micrometres.
 
 *Analysis.* Step through the recording. Pick a disc and mark where it is at the start and after a known number of seconds. Measure how far it went in pixels, turn the pixels into micrometres, and divide by the time. Do this for five discs and take the mean and the spread. The speed is a few micrometres each second if your plant is warm and awake.
 

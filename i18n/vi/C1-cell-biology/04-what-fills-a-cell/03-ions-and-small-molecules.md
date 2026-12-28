@@ -1,7 +1,7 @@
 ---
 title: Ion và các phân tử nhỏ
 source: content/C1-cell-biology/04-what-fills-a-cell/03-ions-and-small-molecules.md
-source_hash: ff791933
+source_hash: b888724f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Hai ion nữa cũng quan trọng, theo hai cách ngược nhau. Calcium được
 
 Phần còn lại của bể hoà tan là các phân tử nhỏ của tế bào đang làm việc: các amino acid chờ được nối thành protein, các nucleotide chờ được nối thành RNA và DNA, các đường mang năng lượng, và nhiều chất trung gian của các phản ứng. Mỗi chất ở một nồng độ thấp khi đứng riêng. Gộp lại chúng cộng thành vài phần trăm của @fig:c1-04-dry-mass-shares.
 
-Tất cả các chất hoà tan này kéo nước vào trong tế bào, và lực kéo đó là chủ đề của thẩm thấu [[forward>osmosis]], trong @sec:what-fills-a-cell-lab và ở Chương 6. Hiện giờ chỉ cần ghi nhớ rằng lượng chất hoà tan định ra lượng nước mà tế bào giữ, và đó là vì sao potassium tăng theo độ đậm đặc của môi trường trong @ev:cell-ions.
+Tất cả các chất hoà tan này kéo nước vào trong tế bào, và lực kéo đó là chủ đề của [[osmosis>|thẩm thấu]], trong @sec:what-fills-a-cell-lab và ở Chương 6. Hiện giờ chỉ cần ghi nhớ rằng lượng chất hoà tan định ra lượng nước mà tế bào giữ, và đó là vì sao potassium tăng theo độ đậm đặc của môi trường trong @ev:cell-ions.
 
 ::: check chk:c1-04-why-potassium
 Hãy nêu hai lí do vì sao một tế bào giữ potassium cao và sodium thấp, dù việc này tốn năng lượng.

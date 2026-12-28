@@ -1,7 +1,7 @@
 ---
 title: Ba loại sợi
 source: content/C1-cell-biology/10-skeleton-and-motors/02-three-kinds-of-thread.md
-source_hash: 39f9d370
+source_hash: c5e513da
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Một *intermediate filament* uốn cong dễ dàng nhưng khó kéo rời. Đó
 
 Sợi rộng nhất là **vi ống**, rộng khoảng \qty{25}{nm} [@alberts2023], với một kênh rỗng rộng khoảng \qty{15}{nm} chạy dọc giữa. Nó được dựng nên từ một protein gọi là *tubulin* (một loại protein), có dạng một cặp gồm hai nửa, alpha và beta. Các cặp nối đầu nối đuôi thành những hàng dài, và 13 hàng như vậy đứng cạnh nhau rồi uốn vòng lại để khép thành một ống rỗng [@fletchermullins2010].
 
-Một vi ống cứng hơn hẳn hai sợi kia. *persistence length* của nó khoảng \qty{5000}{\micro m}, tức là \qty{5}{mm} [@fletchermullins2010], gấp một nghìn lần của một vi sợi và gấp một vạn lần của một *intermediate filament*. Ở tầm cỡ một tế bào, một vi ống là một dầm cứng. Một tế bào dùng vi ống làm những đường ray dài, thẳng. Chúng chạy ra từ một điểm gần nhân tới rìa tế bào, và dọc theo chúng các động cơ của @sec:motors-that-walk chở hàng đi khắp tế bào. Vi ống còn dựng nên *spindle* (thoi phân bào) kéo các nhiễm sắc thể tách ra khi một tế bào phân chia, đó là chủ đề của [[Chapter 13>]].
+Một vi ống cứng hơn hẳn hai sợi kia. *persistence length* của nó khoảng \qty{5000}{\micro m}, tức là \qty{5}{mm} [@fletchermullins2010], gấp một nghìn lần của một vi sợi và gấp một vạn lần của một *intermediate filament*. Ở tầm cỡ một tế bào, một vi ống là một dầm cứng. Một tế bào dùng vi ống làm những đường ray dài, thẳng. Chúng chạy ra từ một điểm gần nhân tới rìa tế bào, và dọc theo chúng các động cơ của @sec:motors-that-walk chở hàng đi khắp tế bào. Vi ống còn dựng nên *spindle* (thoi phân bào) kéo các nhiễm sắc thể tách ra khi một tế bào phân chia, đó là chủ đề của Chương 13.
 
 Một vi ống có đầu trước và đầu sau. Hai nửa của *tubulin* luôn hướng cùng một chiều dọc theo một hàng, nên một đầu của ống khác với đầu kia. Một đầu gọi là đầu cộng và mọc nhanh; đầu kia là đầu trừ. Sự khác biệt này quan trọng ở @sec:motors-that-walk, vì một động cơ đọc nó và chỉ đi một chiều.
 

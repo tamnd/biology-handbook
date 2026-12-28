@@ -2,15 +2,15 @@
 title: Motors that walk
 ---
 
-A thread is a road, and a road needs traffic. On two of the three threads walk tiny machines called [[motor protein>]]s. A motor protein is a single protein, or a small set of them, that takes a step along a thread, holds on, takes another step, and so walks from one end towards the other. It does not drift and it does not slide. It walks, foot over foot, and it drags a load behind it.
+A thread is a road, and a road needs traffic. On two of the three threads walk tiny machines called [[motor-protein>|motor proteins]]. A motor protein is a single protein, or a small set of them, that takes a step along a thread, holds on, takes another step, and so walks from one end towards the other. It does not drift and it does not slide. It walks, foot over foot, and it drags a load behind it.
 
-Where does a walker get the force? From the cell's fuel, ATP. Each step burns a few molecules of ATP, the same fuel that drives the work of [[Chapter 9>]]. The motor binds ATP, the ATP gives up a phosphate, and the shape of the motor changes; that change of shape is the step. So a motor turns the energy of a chemical reaction straight into a step along a thread. This is the thing a drop of water cannot do: it has no parts that change shape on command.
+Where does a walker get the force? From the cell's fuel, ATP. Each step burns a few molecules of ATP, the same fuel that drives the work of Chapter 9. The motor binds ATP, the ATP gives up a phosphate, and the shape of the motor changes; that change of shape is the step. So a motor turns the energy of a chemical reaction straight into a step along a thread. This is the thing a drop of water cannot do: it has no parts that change shape on command.
 
 There are three kinds of motor, and each stays on its own thread and walks its own way.
 
 - Myosin walks on actin filaments. One kind of myosin, in rows, pulls actin filaments past each other and so makes your muscles shorten. Other kinds walk along single actin filaments and carry small sacs of cargo.
-- [[Kinesin>]] walks on microtubules, towards the plus end, which in most cells points out towards the edge.
-- [[Dynein>]] walks on microtubules the other way, towards the minus end, which points in towards the centre.
+- [[kinesin>|Kinesin]] walks on microtubules, towards the plus end, which in most cells points out towards the edge.
+- [[dynein>|Dynein]] walks on microtubules the other way, towards the minus end, which points in towards the centre.
 
 So the two microtubule motors are a matched pair. Kinesin carries cargo out to the edge, and dynein brings it back to the middle. The cell chooses which motor to put on a sac, and so chooses which way the sac goes.
 

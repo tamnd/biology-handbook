@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/C1-cell-biology/10-skeleton-and-motors/notes.md
-source_hash: 18971215
+source_hash: cfb13e49
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Các động cơ vận chuyển tới sau. *Kinesin* được tìm ra năm 1985,
 
 ## Nơi ý này được dùng
 
-Khung xương tế bào được trình bày đầy đủ trong Tập C3, nơi việc dựng và phá mỗi loại sợi, và các động cơ, là toàn bộ chủ đề. Thoi vi ống kéo các nhiễm sắc thể tách ra trở lại trong [[Chapter 13>]] của tập này. Trong y học, các loại thuốc tác động lên vi ống rất quan trọng: một số chặn các tế bào ung thư phân chia bằng cách đóng băng thoi của chúng, và số khác làm dịu một khớp đau bằng cách chặn các bạch cầu bò tới đó. Lỗi trong các động cơ hay kiện hàng của chúng có thể hại các tế bào thần kinh dài nhất trước, vì lý do của @sec:moving-things-inside. Và mỗi lần một vết thương lành, các tế bào bò vào khe hở bằng các bước của @sec:how-a-cell-crawls.
+Khung xương tế bào được trình bày đầy đủ trong Tập C3, nơi việc dựng và phá mỗi loại sợi, và các động cơ, là toàn bộ chủ đề. Thoi vi ống kéo các nhiễm sắc thể tách ra trở lại trong Chương 13 của tập này. Trong y học, các loại thuốc tác động lên vi ống rất quan trọng: một số chặn các tế bào ung thư phân chia bằng cách đóng băng thoi của chúng, và số khác làm dịu một khớp đau bằng cách chặn các bạch cầu bò tới đó. Lỗi trong các động cơ hay kiện hàng của chúng có thể hại các tế bào thần kinh dài nhất trước, vì lý do của @sec:moving-things-inside. Và mỗi lần một vết thương lành, các tế bào bò vào khe hở bằng các bước của @sec:how-a-cell-crawls.
 
 ## Sách khác
 
