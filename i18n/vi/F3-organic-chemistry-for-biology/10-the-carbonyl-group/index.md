@@ -1,12 +1,12 @@
 ---
 title: Nhóm carbonyl
 source: content/F3-organic-chemistry-for-biology/10-the-carbonyl-group/index.md
-source_hash: 6b793603
+source_hash: 6df8ff47
 translator: agent:f3-ch10
 reviewed_by: ""
 ---
 
-::: figure fig:f3-10-opening-plate {fig=f3-10-opening-plate width=1 alt="Một nhóm carbonyl ở tâm của tấm, một carbon nối với một oxygen bằng một liên kết đôi. Carbon mang một dấu delta cộng nhỏ và được tô màu là nghèo electron; oxygen mang một dấu delta trừ nhỏ cùng hai cặp electron riêng và được tô màu là giàu electron. Một tác nhân ái nhân, vẽ kèm một cặp electron riêng, tiến tới carbon từ phía trên, và một mũi tên cong chạy từ tác nhân ái nhân tới carbon. Bên phải vẽ một vòng glucose, với một mũi tên cho thấy vòng mở ra tại carbon carbonyl rồi đóng lại. Một chú thích viết nhóm carbonyl: một carbon nghèo electron, một oxygen giàu electron, và bản lề mà vòng glucose mở và đóng trên đó."}
+::: figure fig:f3-10-opening-plate {fig=f3-10-opening-plate width=1 alt="Bên trái là một nhóm carbonyl, một carbon nối với một oxygen bằng một liên kết đôi. Carbon mang một dấu delta cộng nhỏ và được tô màu là nghèo electron; oxygen mang một dấu delta trừ nhỏ cùng hai cặp electron riêng và được tô màu là giàu electron. Một tác nhân ái nhân, vẽ kèm một cặp electron riêng, tiến tới carbon từ phía trên, và một mũi tên cong chạy từ tác nhân ái nhân tới carbon. Bên phải vẽ một vòng glucose, với một mũi tên phản ứng kép tới mạch hở, có carbon carbonyl là carbon một cũ của vòng. Một chú thích viết nhóm carbonyl: một carbon nghèo electron, một oxygen giàu electron, và bản lề mà vòng glucose mở và đóng trên đó."}
 Năm 1846 nhà hóa học Augustin-Pierre Dubrunfaut hòa tan glucose tinh khiết trong nước và đo cách dung dịch làm quay ánh sáng phân cực. Một dung dịch mới pha làm ánh sáng quay mạnh về một phía, rồi, trong một hai giờ, độ quay trôi dần tới một giá trị nhỏ hơn và ổn định [@mcmurry2023]. Glucose không thay đổi các nguyên tử của nó. Năm 1895 Charles Tanret kết tinh hai dạng glucose từ cùng một loại đường, một dạng làm ánh sáng quay nhiều và một dạng làm nó quay ít, và cho thấy dung dịch của dạng nào cũng trôi về cùng một hỗn hợp ổn định [@mcmurry2023]. Hai dạng khác nhau ở một carbon duy nhất, và chúng trao đổi chỗ qua một mạch mở ra rồi đóng lại. Bản lề của mạch đó là nhóm carbonyl, chủ đề của chương này.
 :::
 

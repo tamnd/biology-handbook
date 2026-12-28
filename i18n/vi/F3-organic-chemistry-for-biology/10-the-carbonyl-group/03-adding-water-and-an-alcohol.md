@@ -1,7 +1,7 @@
 ---
 title: Cộng nước và một alcohol
 source: content/F3-organic-chemistry-for-biology/10-the-carbonyl-group/03-adding-water-and-an-alcohol.md
-source_hash: 4d355392
+source_hash: 92e86aa6
 translator: agent:f3-ch10
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Một **hemiacetal** là sản phẩm của việc cộng một alcohol vào m�
 
 Một hemiacetal là một trạm dừng nửa đường thực sự. Chạy phản ứng cộng ngược lại thì alcohol rời đi, cho lại nhóm carbonyl và alcohol tự do. Vậy một hemiacetal, một carbonyl mở và một alcohol tự do cùng nằm ở một cân bằng, đổi qua đổi lại giữa chúng. Khi alcohol và carbonyl là hai phân tử tách biệt, cân bằng thường nghiêng về phía carbonyl mở, và ít hemiacetal có mặt. Cân bằng dịch khi alcohol và carbonyl nằm trên cùng một phân tử, đủ gần để chạm tới nhau. Đó là trường hợp của glucose, và phần sau sẽ bàn tới.
 
-::: figure fig:f3-10-hydrate-hemiacetal {fig=f3-10-hydrate-hemiacetal width=1 alt="Hai phản ứng vẽ chồng lên nhau, mỗi phản ứng chạy từ trái sang phải với một mũi tên phản ứng kép cho một cân bằng. Phản ứng trên: một nhóm carbonyl cộng H O H, nước, bên trái, và bên phải một carbon mang hai nhóm O H, dán nhãn một hydrat. Phản ứng dưới: cùng nhóm carbonyl đó cộng R O H, một alcohol, bên trái, và bên phải một carbon mang một nhóm O H và một nhóm O R, dán nhãn một hemiacetal. Một ghi chú bên cạnh mỗi phản ứng viết phản ứng cộng thuận nghịch, nên hai vế nằm ở một cân bằng. Một ghi chú viết nước cho một hydrat với hai nhóm O H; một alcohol cho một hemiacetal với một nhóm O H và một nhóm O R."}
+::: figure fig:f3-10-hydrate-hemiacetal {fig=f3-10-hydrate-hemiacetal width=1 alt="Hai phản ứng vẽ chồng lên nhau, mỗi phản ứng chạy từ trái sang phải với một mũi tên phản ứng kép cho một cân bằng. Phản ứng trên: một nhóm carbonyl cộng H O H, nước, bên trái, và bên phải một carbon mang hai nhóm O H, dán nhãn một hydrat. Phản ứng dưới: cùng nhóm carbonyl đó cộng R O H, một alcohol, bên trái, và bên phải một carbon mang một nhóm O H và một nhóm O R, dán nhãn một hemiacetal. Chữ thuận nghịch đứng trên mỗi mũi tên."}
 Nước và một alcohol cộng vào một nhóm carbonyl. Nước cho một hydrat, một carbon với hai nhóm $\mathrm{-OH}$. Một alcohol cho một hemiacetal, một carbon với một nhóm $\mathrm{-OH}$ và một nhóm $\mathrm{-OR}$. Cả hai phản ứng cộng đều thuận nghịch, nên mỗi phản ứng nằm ở một cân bằng với nhóm carbonyl mở.
 :::
 

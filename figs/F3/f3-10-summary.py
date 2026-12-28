@@ -1,48 +1,44 @@
-"""F3, Chapter 10, fig:summary. The chapter in one picture: the move, the two stages, and the ring of glucose."""
+"""F3, Chapter 10, fig:f3-10-summary. The addition, the way to the acetal, and the ring of glucose."""
 
-from _f3_10 import CODE, carbonyl, push, ring, w  # noqa: F401
+from _f3_10 import carbonyl, sugar
+from _f3_kit import CODE, Mol, f, inch, panels, push  # noqa: F401
 from bhb.figlib import figure
 
-ALT = ("Three panels. The left panel shows the carbonyl group: a carbon marked delta plus joined to an oxygen marked"
-       " delta minus, with a nucleophile adding to the carbon and an arrow onto the oxygen, labelled the nucleophile"
-       " adds to the carbon. The middle panel shows the stages: a carbonyl, then a hemiacetal with one O H and one O"
-       " R, then an acetal with two O R groups, labelled add one alcohol, then a second. The right panel shows the"
-       " ring of glucose, a six-membered ring closed at the carbonyl, labelled a hemiacetal glucose makes from its own"
-       " groups, with the alpha and beta anomers marked.")
 
-
-@figure("f3-10-summary", size=(w(0.97), 3.0), aspect="auto", alt=ALT)
+@figure("f3-10-summary", size=(5.13, 2.6),
+        alt="Three panels. The left panel shows the carbonyl group: a carbon marked delta plus joined to an"
+            " oxygen marked delta minus, with a nucleophile adding to the carbon and an arrow onto the oxygen,"
+            " labelled the nucleophile adds to the carbon. The middle panel shows the stages: a carbonyl, then a"
+            " hemiacetal with one O H and one O R, then an acetal with two O R groups, labelled add one alcohol,"
+            " then a second. The right panel shows the ring of glucose, a six-membered ring closed at the"
+            " carbonyl, labelled a hemiacetal glucose makes from its own groups, with the alpha and beta anomers"
+            " marked.")
 def summary(c):
-    c.path([(4.0, 0.3), (4.0, 2.7)], color="light", width=0.8)
-    c.path([(7.9, 0.3), (7.9, 2.7)], color="light", width=0.8)
+    inch(c)
+    def adds(p):
+        m = carbonyl(p, (-0.2, -0.05), b=0.38)
+        n = Mol(p, (-0.25, 0.62), "N:Nu- 0,0", base="dna")
+        q = n.lone("N", -88, color="accent")
+        push(p, q + (0.0, -0.04), m["C"] + (0.0, 0.12), bend=-0.04)
+        push(p, m.mid("C", "O") + (0, -0.05), m["O"] + (0, -0.12), bend=-0.1)
 
-    # panel A: the nucleophile adds to the carbon
-    c.text((2.0, 2.5), "the move", pos="center", size="footnotesize", color="ink")
-    carbonyl(c, 1.4, 1.7, length=0.5, delta=True)
-    c.label((1.3, 2.45 - 0.1), r"\mathrm{Nu}", pos="center", size="footnotesize", color="accent")
-    push(c, (1.35, 2.15), (1.45, 1.98), (1.4, 1.82))
-    push(c, (1.62, 1.82), (1.8, 2.05), (1.9, 1.82))
-    c.text((2.0, 0.75), "the nucleophile", pos="center", size="footnotesize", color="ink")
-    c.text((2.0, 0.5), "adds to the carbon", pos="center", size="footnotesize", color="mutedtext")
+    def stages(p):
+        b, y = 0.24, 0.15
+        Mol(p, (-0.86, y), "C:C 0,0; O:O C 90 =; C1 C 210; C2 C 330", b=b, width=1.1)
+        p.arrow((-0.55, y), (-0.35, y), width=1.0)
+        Mol(p, (0, y), "C:C 0,0; O:OH C 90; C1 C 180; C2 C 0; P1:OR C 270", b=b, width=1.1, hi="P1 C-P1")
+        p.arrow((0.3, y), (0.49, y), width=1.0)
+        Mol(p, (0.81, y), "C:C 0,0; O:OR' C 90; C1 C 180; C2 C 0; P1:OR C 270", b=b, width=1.1, hi="O C-O P1 C-P1")
+        p.text((0, y - 0.55), "hemiacetal", pos="center")
+        p.text((0.81, y - 0.55), "acetal", pos="center")
 
-    # panel B: the two stages
-    c.text((5.95, 2.5), "two stages", pos="center", size="footnotesize", color="ink")
-    c.label((5.95, 2.05), r"\mathrm{C{=}O}", pos="center", size="footnotesize", color="ink")
-    c.arrow((5.95, 1.9), (5.95, 1.6), color="ink", width=0.7)
-    c.label((6.9, 1.75), r"\mathrm{+ROH}", pos="center", size="footnotesize", color="accent")
-    c.label((5.95, 1.45), r"\mathrm{RO{-}C{-}OH}", pos="center", size="footnotesize", color="ink")
-    c.text((5.95, 1.25), "hemiacetal", pos="center", size="footnotesize", color="mutedtext")
-    c.arrow((5.95, 1.1), (5.95, 0.8), color="ink", width=0.7)
-    c.label((6.95, 0.95), r"\mathrm{+R'OH}", pos="center", size="footnotesize", color="accent")
-    c.label((5.95, 0.65), r"\mathrm{RO{-}C{-}OR'}", pos="center", size="footnotesize", color="ink")
-    c.text((5.95, 0.45), "acetal", pos="center", size="footnotesize", color="accent")
+    def ring(p):
+        m = sugar(p, (-0.18, 0.05), s=0.34, one="up", hi="O1 C1-O1", link=0.26)
+        q = m["C1"]
+        p.segment(q, q + (0, -0.19), color="accent", width=1.1, dash="dashed")
+        p.label(q + (0, -0.26), f("OH"), pos="center", color="accent")
+        p.text(q + (0.16, 0.27), "beta", pos="right", gap=0)
+        p.text(q + (0.16, -0.27), "alpha", pos="right", gap=0)
 
-    # panel C: the ring of glucose
-    c.text((10.0, 2.5), "the ring of glucose", pos="center", size="footnotesize", color="ink")
-    v = ring(c, 10.0, 1.6, r=0.5)
-    c.label(v["o"], r"\mathrm{O}", pos="center", size="footnotesize", color="ink")
-    c.point(v["c1"], color="accent", r=1.7)
-    c.label((v["c1"][0] + 0.1, v["c1"][1] + 0.3), r"\mathrm{OH}", pos="center", size="footnotesize", color="accent")
-    c.segment(v["c1"], (v["c1"][0] + 0.06, v["c1"][1] + 0.26), color="ink", width=0.7)
-    c.text((10.0, 0.75), "a hemiacetal glucose makes", pos="center", size="footnotesize", color="ink")
-    c.text((10.0, 0.5), "alpha and beta anomers", pos="center", size="footnotesize", color="mutedtext")
+    panels(c, [("the addition", adds, "the nucleophile adds|to the carbon"), ("the way to an acetal", stages, "add one alcohol,|then a second"),
+               ("the ring of glucose", ring, "a hemiacetal made|from its own groups")], high=2.3, wide=[1.42, 2.3, 1.45], middle=0.08)

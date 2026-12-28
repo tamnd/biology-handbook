@@ -1,7 +1,7 @@
 ---
 title: Vòng của glucose
 source: content/F3-organic-chemistry-for-biology/10-the-carbonyl-group/04-the-ring-of-glucose.md
-source_hash: 4d60e6de
+source_hash: 5c9b6f3c
 translator: agent:f3-ch10
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Nhóm $\mathrm{-OH}$ trên carbon năm nằm gần carbonyl tại carbon một, 
 
 Vì alcohol và carbonyl nằm trên một phân tử, chúng không bao giờ phải tìm nhau xuyên qua một dung dịch, nên cân bằng nằm xa về phía vòng. Hơn chín trên mười phân tử glucose trong nước là vòng tại bất kỳ thời điểm nào, và ít hơn một trên một nghìn là mạch hở [@mcmurry2023]. Vòng vẫn là một hemiacetal, nên nó vẫn ở một cân bằng với carbonyl mở, và nó mở và đóng nhiều lần mỗi giây. Đường lấy vòng sáu cạnh, vẽ phẳng ở đây, và trong không gian nó an vị thành [[chair-conformation|dạng ghế]] mà bạn đã gặp trong Chương 4.
 
-::: figure fig:f3-10-glucose-ring {fig=f3-10-glucose-ring width=1 panels=6 cols=6 alt="Sáu bảng, từ trái sang phải, theo dõi glucose khi nó mở và đóng vòng của nó. Bảng một: glucose mạch hở, một mạch sáu carbon thẳng đứng với một carbonyl aldehyde tại carbon trên cùng, carbon một, và các nhóm O H dọc mạch, với nhóm O H trên carbon năm được đánh dấu. Bảng hai: mạch gập sao cho oxygen của nhóm O H trên carbon năm chỉ về carbon carbonyl trên carbon một, với hai mũi tên cong, một từ oxygen đó tới carbon và một từ liên kết đôi carbon-oxygen lên oxygen. Bảng ba: vòng sáu cạnh đã đóng, với carbon một nay mang một nhóm O H mới chỉ lên trên, dán nhãn dạng beta, và đánh dấu là một hemiacetal. Bảng bốn: vòng mở trở lại thành carbonyl mạch hở phẳng tại carbon một. Bảng năm: vòng đóng theo chiều kia, với nhóm O H mới trên carbon một chỉ xuống dưới, dán nhãn dạng alpha. Bảng sáu: vòng alpha và vòng beta cạnh nhau với một chút mạch hở ở giữa chúng, dán nhãn một cân bằng, khoảng một phần ba alpha và hai phần ba beta. Một ghi chú viết glucose đóng vòng của chính nó tại carbonyl của nó, và nó có thể đóng theo hai cách."}
+::: figure fig:f3-10-glucose-ring {fig=f3-10-glucose-ring width=1 panels=6 cols=3 alt="Sáu bảng thành hai hàng, mỗi hàng ba bảng, theo dõi glucose khi nó mở và đóng vòng của nó. Bảng một: glucose mạch hở, một mạch sáu carbon thẳng đứng với một carbonyl aldehyde tại carbon trên cùng, carbon một, và các nhóm O H dọc mạch, với nhóm O H trên carbon năm được đánh dấu. Bảng hai: mạch gập sao cho oxygen của nhóm O H trên carbon năm chỉ về carbon carbonyl trên carbon một, với hai mũi tên cong, một từ oxygen đó tới carbon và một từ liên kết đôi carbon-oxygen lên oxygen. Bảng ba: vòng sáu cạnh đã đóng, với carbon một nay mang một nhóm O H mới chỉ lên trên, dán nhãn dạng beta. Bảng bốn: vòng mở trở lại thành carbonyl mạch hở phẳng tại carbon một. Bảng năm: vòng đóng theo chiều kia, với nhóm O H mới trên carbon một chỉ xuống dưới, dán nhãn dạng alpha. Bảng sáu: vòng alpha và vòng beta cạnh nhau với một chút mạch hở ở giữa chúng, dán nhãn một cân bằng, khoảng một phần ba alpha và hai phần ba beta."}
 Glucose mở và đóng vòng của nó. Nhóm $\mathrm{-OH}$ trên carbon năm cộng vào carbon carbonyl, carbon một, để tạo một vòng sáu cạnh với một hemiacetal. Vòng mở trở lại thành carbonyl phẳng và có thể đóng theo cả hai cách, nên glucose trong nước là một cân bằng của một dạng alpha, một dạng beta và một chút mạch hở. Không theo tỉ lệ.
 :::
 
