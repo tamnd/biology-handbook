@@ -411,7 +411,7 @@
     vi: nhánh tiến hoá
   forms:
     en: [clades]
-  home: E1/13-trees-of-relationship
+  home: E1/13-trees-of-relationship/03-clades-and-sister-groups
   prerequisites: [common-descent]
 - id: sister-group
   term:
@@ -419,13 +419,13 @@
     vi: nhóm chị em
   forms:
     en: [sister groups]
-  home: E1/13-trees-of-relationship
+  home: E1/13-trees-of-relationship/03-clades-and-sister-groups
   prerequisites: [clade]
 - id: unequal-crossing-over
   term:
     en: unequal crossing over
     vi: trao đổi chéo không cân
-  home: E1/14-new-genes-and-new-forms
+  home: E1/14-new-genes-and-new-forms/01-a-copy-by-mistake
   prerequisites: [crossing-over]
 - id: gene-family
   term:
@@ -433,7 +433,7 @@
     vi: họ gene
   forms:
     en: [gene families]
-  home: E1/14-new-genes-and-new-forms
+  home: E1/14-new-genes-and-new-forms/01-a-copy-by-mistake
   prerequisites: [unequal-crossing-over]
 - id: shared-new-trait
   term:
@@ -441,7 +441,7 @@
     vi: đặc điểm mới chung
   forms:
     en: [shared new traits]
-  home: E1/13-trees-of-relationship
+  home: E1/13-trees-of-relationship/04-the-fewest-changes
   prerequisites: [clade]
 - id: outgroup
   term:
@@ -449,13 +449,13 @@
     vi: nhóm ngoài
   forms:
     en: [outgroups]
-  home: E1/13-trees-of-relationship
+  home: E1/13-trees-of-relationship/04-the-fewest-changes
   prerequisites: [clade]
 - id: neofunctionalization
   term:
     en: neofunctionalization
     vi: chức năng hoá mới
-  home: E1/14-new-genes-and-new-forms
+  home: E1/14-new-genes-and-new-forms/02-what-becomes-of-the-copy
   prerequisites: [natural-selection]
 - id: refuge-strategy
   term:
@@ -463,19 +463,19 @@
     vi: chiến lược vùng trú ẩn
   forms:
     en: [refuge strategies]
-  home: E1/16-evolution-today
+  home: E1/16-evolution-today/03-a-refuge-in-the-field
   prerequisites: [natural-selection, allele-frequency]
 - id: domestication
   term:
     en: domestication
     vi: thuần hoá
-  home: E1/16-evolution-today
+  home: E1/16-evolution-today/04-crops-and-their-wild-relatives
   prerequisites: [natural-selection]
 - id: harvest-induced-evolution
   term:
     en: harvest-induced evolution
     vi: tiến hoá do khai thác
-  home: E1/16-evolution-today
+  home: E1/16-evolution-today/05-fish-that-grow-up-smaller
   prerequisites: [natural-selection]
 - id: common-garden-experiment
   term:
@@ -483,13 +483,13 @@
     vi: thí nghiệm vườn chung
   forms:
     en: [common-garden experiments]
-  home: E1/16-evolution-today
+  home: E1/16-evolution-today/06-seeds-between-the-paving-stones
   prerequisites: [evolution]
 - id: genetic-rescue
   term:
     en: genetic rescue
     vi: giải cứu di truyền
-  home: E1/16-evolution-today
+  home: E1/16-evolution-today/07-new-variants-for-a-small-population
   prerequisites: [allele-frequency]
 
 # E2 Population Genetics
@@ -943,23 +943,23 @@
   term:
     en: reciprocal selection
     vi: chọn lọc qua lại
-  home: E1/15-species-that-shape-each-other
+  home: E1/15-species-that-shape-each-other/01-newts-and-garter-snakes
   prerequisites: [natural-selection]
 - id: brood-parasitism
   term:
     en: brood parasitism
     vi: đẻ nhờ
-  home: E1/15-species-that-shape-each-other
+  home: E1/15-species-that-shape-each-other/03-hosts-and-their-parasites
   prerequisites: [parasite]
 - id: host-sanctions
   term:
     en: host sanctions
     vi: trừng phạt của vật chủ
-  home: E1/15-species-that-shape-each-other
+  home: E1/15-species-that-shape-each-other/04-figs-and-fig-wasps
   prerequisites: [mutualism]
 - id: cospeciation
   term:
     en: cospeciation
     vi: đồng hình thành loài
-  home: E1/15-species-that-shape-each-other
+  home: E1/15-species-that-shape-each-other/06-plant-poisons-and-trees-in-step
   prerequisites: [phylogenetic-tree]
