@@ -4,56 +4,52 @@ our own. Not to scale between the cell and the enlarged nucleus."""
 
 import numpy as np
 
+from _c1_kit import inches, lines
 from bhb.figlib import FULL, figure, tint
+from bhb.figlib.bio import shape
+from _c1_07 import DNA, READ, SKIN, tangle
 
-from _c1_07 import DNA, READ, SKIN
 
 CODE = "C1"
 
 
-def coil(cx, cy, r0, r1, turns, n=520):
-    """One coil of thread: a spiral from r0 out to r1 over `turns` turns, the same in both nuclei."""
-    t = np.linspace(0, turns * 2 * np.pi, n)
-    r = np.linspace(r0, r1, n)
-    wob = 1 + 0.06 * np.sin(7 * t)
-    return np.stack([cx + r * wob * np.cos(t), cy + r * wob * np.sin(t)], axis=1)
-
-
-def nucleus(c, cx, cy, rn, lit):
-    """A round nucleus with the shared coil inside; the loops whose index is in `lit` glow in the read colour."""
-    c.circle((cx, cy), rn, fill="white", color=SKIN, width=1.4)
-    pts = coil(cx, cy, rn * 0.12, rn * 0.9, 6.5)
-    c.polyline(pts, color=DNA, width=1.0)
-    # A loop is one short stretch of the same thread; the lit stretches use the read colour.
-    span = len(pts) // 7
+def nucleus(c, at, r, lit):
+    """A round nucleus with the thread in it, the same thread each time; the short stretches in `lit` glow."""
+    c.circle(at, r, fill="white", color=SKIN, width=1.6)
+    pts = tangle(c, at, 0.9 * r, 22, 11, width=0.7, step=0.03)
     for i in lit:
-        seg = pts[i * span:(i + 1) * span + 1]
-        c.polyline(seg, color=READ, width=2.4)
-    return rn
+        c.polyline(pts[i:i + 26], color=tint(READ, 0.7), width=4.4)
+        c.polyline(pts[i:i + 26], color=READ, width=2.0)
 
 
-@figure("c1-07-opening-plate", size=(FULL, 2.8),
+@figure("c1-07-opening-plate", size=(FULL, 2.55),
         alt="A nerve cell with a round body and one long thin arm, beside a plump block liver cell, at one scale. Each "
             "cell holds a large round nucleus with the same coil of DNA thread. Different short loops glow red in the "
             "two cells.")
 def opening_plate(c):
-    # Left: a nerve cell, a round body about 20 micrometres with one long thin arm leaving the frame.
-    nx, ny = -6.0, 0.0
-    c.circle((nx, ny), 4.3, fill=tint("light", 0.25), color="ink", width=1.2)
-    for ang in (110, 140, 165):
-        d = np.radians(ang)
-        tip = (nx + 7.0 * np.cos(d), ny + 7.0 * np.sin(d))
-        c.segment((nx + 4.0 * np.cos(d), ny + 4.0 * np.sin(d)), tip, color="ink", width=1.0)
-    # The long thin arm (the axon) leaves the frame at the lower left.
-    c.polyline([(nx - 2.8, ny - 3.2), (nx - 7.0, ny - 4.6), (nx - 11.5, ny - 5.0)], color="ink", width=1.6)
-    c.text((nx, -5.1), "nerve cell", pos="below")
-    nucleus(c, nx, ny, 3.1, lit=(1, 4))
-
-    # Right: a liver cell, a plump block about 20 micrometres.
-    lx, ly = 6.0, 0.0
-    c.rounded_rect(lx - 4.2, ly - 4.0, lx + 4.2, ly + 4.0, 1.3, fill=tint("light", 0.25), color="ink", width=1.2)
-    c.text((lx, -5.1), "liver cell", pos="below")
-    nucleus(c, lx, ly, 3.1, lit=(0, 3, 5))
-
-    c.text((0, 5.1), "same thread, different loops read", pos="above", color=READ)
-    c.label((0, -6.0), r"\itshape not to scale", pos="below", math=False, color="muted")
+    inches(c, FULL, 2.55)
+    soft = tint("ink", 0.92)
+    # Left: a nerve cell: a round body with branches, and one long thin arm that leaves the figure.
+    at = np.array([1.75, 1.15])
+    arms = []
+    for deg, long, bend in ((62, 0.62, 12), (112, 0.6, -14), (150, 0.8, 10), (20, 0.62, -10), (-35, 0.6, 12), (-80, 0.42, 8)):
+        h = np.linspace(0, 1, 14)
+        d = np.radians(deg + bend * h)
+        line = at + np.stack([(0.62 + long * h) * np.cos(d), (0.62 + long * h) * np.sin(d)], axis=1)
+        arms.append(shape.tube(line, np.linspace(0.2, 0.035, 14)))
+    h = np.linspace(0, 1, 30)
+    arms.append(shape.tube(np.stack([at[0] - 0.5 - 1.6 * h, at[1] - 0.4 - 0.42 * h - 0.05 * np.sin(9 * h)], axis=1),
+                           np.maximum(0.2 * (1 - 4 * h), 0.06)))
+    cell = shape.union([shape.place(shape.blob(0.78, 0.76, rough=0.02, rs=shape.rng("nerve")), at)] + arms, 0.012, blend=2.5)
+    c.view(0, FULL - 0.12, 0, 2.43)
+    c.polygon(cell, fill=soft, color="ink", width=1.2)
+    nucleus(c, at, 0.6, (60, 330, 560))
+    # Right: a liver cell, a plump block.
+    at = np.array([4.18, 1.15])
+    block = shape.soften(shape.resample([(-0.86, -0.62), (0.1, -0.78), (0.86, -0.6), (0.9, 0.5), (0.05, 0.78), (-0.84, 0.66)],
+                                        n=120, closed=True), 6)
+    c.polygon(shape.place(block, at), fill=soft, color="ink", width=1.2)
+    nucleus(c, at, 0.6, (180, 440, 650))
+    c.text((1.75, 0.1), "nerve cell", pos="center")
+    c.text((4.18, 0.1), "liver cell", pos="center")
+    lines(c, (2.98, 2.2), r"the same thread,\\other loops read", color=READ)

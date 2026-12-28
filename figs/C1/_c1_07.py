@@ -11,6 +11,7 @@ import numpy as np
 import yaml
 
 from bhb.figlib import tint
+from bhb.figlib.bio import shape
 
 CODE = "C1"
 
@@ -42,23 +43,53 @@ def thread_length_m(bp):
     return bp * RISE
 
 
-def wavy(x0, x1, y, amp=0.12, waves=3, n=80):
-    """A gently waving line from x0 to x1 at height y: the DNA thread drawn loose."""
-    x = np.linspace(x0, x1, n)
-    return np.stack([x, y + amp * np.sin(np.linspace(0, waves * np.pi, n))], axis=1)
+def bead(c, p, r, angle=0.0):
+    """A nucleosome bead: a round spool of histones with the thread twice round it."""
+    a = np.radians(angle)
+    u, v = np.array([np.cos(a), np.sin(a)]), np.array([-np.sin(a), np.cos(a)])
+    c.circle(p, r, fill=tint(HISTONE, 0.55), color=HISTONE, width=0.7)
+    for h in (-0.34, 0.34):
+        half = r * np.sqrt(1 - h * h) + 0.12 * r
+        q = np.linspace(-1, 1, 9)
+        c.polyline(np.array(p) + np.outer(q * half, u) + np.outer(h * r - 0.16 * r * (1 - q ** 2), v), color=DNA,
+                   width=1.1)
 
 
-def spool(c, p, r, angle=0.0, color=HISTONE):
-    """A histone spool: a squat protein cylinder seen a little from the side."""
-    cx, cy = p
-    t = np.linspace(0, 2 * np.pi, 48)
-    c.polygon(np.stack([cx + r * np.cos(t), cy + 0.78 * r * np.sin(t)], axis=1),
-              fill=tint(color, 0.45), color=color, width=0.8)
+def helix(c, p, q, turns=4, amp=0.07, width=1.0):
+    """The bare double helix from p to q, with its rungs."""
+    p, q = np.array(p, float), np.array(q, float)
+    d = q - p
+    n = np.array([-d[1], d[0]]) / np.hypot(*d)
+    t = np.linspace(0, 1, 30 * turns)
+    s = amp * np.sin(2 * np.pi * turns * t)
+    for k in np.arange(turns * 2 * 4) / (turns * 2 * 4) + 1 / (turns * 16):
+        h = amp * np.sin(2 * np.pi * turns * k)
+        c.segment(p + k * d - h * n, p + k * d + h * n, color=tint(DNA, 0.4), width=0.5)
+    for sg in (1, -1):
+        c.polyline(p + np.outer(t, d) + np.outer(sg * s, n), color=DNA, width=width)
 
 
-def bead(c, p, r):
-    """A nucleosome bead: a histone spool with a hint of the wrapped thread round its rim."""
-    spool(c, p, r)
-    cx, cy = p
-    t = np.linspace(0, 2 * np.pi, 48)
-    c.polyline(np.stack([cx + r * np.cos(t), cy + 0.78 * r * np.sin(t)], axis=1), color=DNA, width=0.8)
+def tangle(c, at, r, long, seed, color=DNA, width=0.7, step=0.02):
+    """A thread of the length `long` that wanders in a circle, the same for the same seed. Gives its points."""
+    ring = np.stack([at[0] + r * np.cos(np.linspace(0, 2 * np.pi, 60)[:-1]),
+                     at[1] + r * np.sin(np.linspace(0, 2 * np.pi, 60)[:-1])], axis=1)
+    pts = shape.thread(ring, np.random.RandomState(seed), long, step, turn=0.6)
+    c.polyline(pts, color=color, width=width)
+    return pts
+
+
+def bag(c, x0, x1, y0, y1, width=1.8):
+    """The two membranes of the envelope, cut across, from one pore to the next: a flat bag that is closed at each
+    pore. Where it runs out of the figure, the window cuts it."""
+    c.rounded_rect(x0, y0, x1, y1, (y1 - y0) / 2, fill=tint(SKIN, 0.86), color=SKIN, width=width)
+
+
+def sieve(c, x0, x1, y0, y1, seed=2, n=9):
+    """The tangle of loose protein ends that fills the channel of a pore."""
+    rs = np.random.RandomState(seed)
+    for k in range(n):
+        y = y0 + (k + 0.5) / n * (y1 - y0)
+        side = 1 if k % 2 else -1
+        a, b = (x0, x1) if side > 0 else (x1, x0)
+        xs = np.linspace(a, a + 0.8 * (b - a), 6)
+        c.spline(np.stack([xs, y + (y1 - y0) * 0.11 * rs.uniform(-1, 1, 6)], axis=1), color=HISTONE, width=0.6)

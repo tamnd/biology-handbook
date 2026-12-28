@@ -5,9 +5,11 @@ to 60 kDa (mmegias). A schematic of our own, not to scale."""
 
 import numpy as np
 
+from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
+from bhb.figlib.bio import shape
+from _c1_07 import CARRIER, SKIN, bag, sieve
 
-from _c1_07 import CARRIER, SKIN
 
 CODE = "C1"
 
@@ -23,36 +25,41 @@ def pore(c):
         c.segment((t, -0.35), (t + 0.2, 0.35), color="muted", width=0.5)
 
 
-@figure("c1-07-pore-sorting", size=(3.95, 2.2), panels=4,
-        alt="Four travellers at a nuclear pore. A small ball slips straight through. A medium ball of about 40 "
-            "kilodaltons passes more slowly. A large ball with no tag is turned back by the filled channel. The same "
-            "large ball carrying a small address tag is walked through by a carrier protein.")
-def pore_sorting(a, b, d, e):
-    # (a) a small ball (water or an ion) slips straight through.
-    pore(a)
-    a.arrow((0, 1.4), (0, -1.4), color="ink", width=1.0)
-    a.circle((0, 1.1), 0.18, fill=tint("water", 0.4), color="water", width=0.9)
-    a.text((0, 1.9), "slips through", pos="above", size="footnotesize")
-    a.text((0, -1.9), "nucleus", pos="below", color="muted", size="footnotesize")
-
-    # (b) a medium ball of about 40 kDa passes more slowly.
-    pore(b)
-    b.arrow((0, 1.4), (0, -1.4), color="ink", width=1.0, dash="dashed")
-    b.circle((0, 1.25), 0.33, fill=tint("water", 0.6), color="water", width=0.9)
-    b.text((0.5, 1.25), "40 kDa", pos="right", size="footnotesize")
-    b.text((0, 1.9), "slower", pos="above", size="footnotesize")
-
-    # (c) a large ball with no tag is turned back.
-    pore(d)
-    d.circle((0, 1.4), 0.45, fill=tint("muted", 0.4), color="muted", width=1.0)
-    d.polyline([(0, 0.9), (0, 0.5), (0.7, 1.3)], color="ink", width=1.0, arrow="->")
-    d.text((0, 1.95), "turned back", pos="above", size="footnotesize")
-
-    # (d) the same large ball with a small address tag, walked through by a carrier.
-    pore(e)
-    e.arrow((0, 1.4), (0, -1.4), color="ink", width=1.0)
-    e.circle((0, 1.1), 0.45, fill=tint("muted", 0.4), color="muted", width=1.0)
-    e.rounded_rect(-0.62, 1.3, -0.22, 1.7, 0.06, fill=tint(CARRIER, 0.4), color=CARRIER, width=0.8)
-    e.spline([(0.5, 1.45), (0.75, 1.1), (0.5, 0.75)], color=CARRIER, width=2.2)
-    e.text((-0.95, 1.5), "address", pos="left", color=CARRIER, size="footnotesize")
-    e.text((0, 1.95), "carried in", pos="above", size="footnotesize")
+@figure("c1-07-pore-sorting", size=(4.28, 2.25), alt="The same pore, drawn four times, with things approaching from the cytoplasm. A small ball, water or"
+            " an ion, slips straight through. A medium ball marked 40 kilodaltons also passes, more slowly. A"
+            " large ball with no tag is turned back. The same large ball, now carrying a small tag marked address,"
+            " is let through by a carrier.")
+def pore_sorting(c):
+    inches(c, 4.28, 2.25)
+    y0, y1, w = 0.72, 0.94, 0.17
+    xs = (0.86, 1.72, 2.42, 3.68)
+    edges = [(0.0, xs[0] - w)] + [(a + w, b - w) for a, b in zip(xs, xs[1:])] + [(xs[-1] + w, 4.16)]
+    for a, b in edges:
+        bag(c, a, b, y0, y1, width=1.6)
+    for k, x in enumerate(xs):
+        sieve(c, x - 0.15, x + 0.15, y0, y1, seed=k, n=6)
+    kw = dict(color="ink", width=1.1)
+    # 1: a small ball, water or an ion, slips straight through.
+    c.circle((xs[0], 1.36), 0.045, fill=tint("water", 0.4), color="water", width=0.9)
+    c.arrow((xs[0], 1.28), (xs[0], 0.4), **kw)
+    # 2: a ball of about 40 kDa goes through more slowly.
+    c.circle((xs[1], 1.4), 0.085, fill=tint("water", 0.6), color="water", width=0.9)
+    c.path([(xs[1], 1.28), (xs[1], 0.4)], arrow="->", dash="dashed", **kw)
+    # 3: a large ball with no address is turned back.
+    c.circle((xs[2], 1.4), 0.15, fill=tint("ink", 0.75), color="ink", width=0.9)
+    c.path(shape.spline(np.array([(xs[2], 1.2), (xs[2] + 0.02, 1.07), (xs[2] + 0.12, 1.02), (xs[2] + 0.23, 1.08),
+                                  (xs[2] + 0.27, 1.3)])), arrow="->", **kw)
+    # 4: the same ball with an address, held by a carrier.
+    x = xs[3]
+    c.circle((x, 1.4), 0.15, fill=tint("ink", 0.75), color="ink", width=0.9)
+    c.rounded_rect(x + 0.13, 1.34, x + 0.3, 1.46, 0.03, fill=CARRIER, color=CARRIER, width=0.8)
+    t = np.radians(np.linspace(110, 250, 20))
+    c.polyline(np.stack([x + 0.2 * np.cos(t), 1.4 + 0.2 * np.sin(t)], axis=1), color="energy", width=3.0)
+    c.arrow((x, 1.19), (x, 0.4), **kw)
+    c.segment((x + 0.22, 1.32), (x + 0.3, 1.2), color="muted", width=0.5)
+    c.text((x + 0.2, 1.12), "address", pos="right", gap=0, color=CARRIER)
+    lines(c, (x - 0.24, 1.4), "carrier", pos="left", align="right", gap=0, color="energy")
+    for x, words in zip(xs, (r"water, ions:\\slip through", r"40 kDa:\\slower", r"large:\\turned back", r"large, with\\an address:\\carried in")):
+        lines(c, (x, 1.87), words)
+    c.text((0.0, 1.14), "cytoplasm", pos="right", gap=0, color="muted")
+    c.text((0.0, 0.5), "nucleus", pos="right", gap=0, color="muted")

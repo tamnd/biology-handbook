@@ -5,55 +5,39 @@ scale."""
 
 import numpy as np
 
-from bhb.figlib import figure, tint
-
+from _c1_kit import Part, inches, lines
+from bhb.figlib import bio, figure, tint
+from bhb.figlib.bio import shape
 from _c1_07 import DNA, SKIN
+
 
 CODE = "C1"
 
 
-def person(c, x, foot, top):
-    """A plain standing figure between the feet at y=foot and the top of the head at y=top."""
-    h = top - foot
-    head = top - 0.09 * h
-    c.circle((x, head), 0.075 * h, fill=tint(SKIN, 0.4), color=SKIN, width=1.0)
-    shoulder = head - 0.1 * h
-    hip = foot + 0.42 * h
-    c.segment((x, shoulder), (x, hip), color=SKIN, width=2.4)              # trunk
-    c.segment((x, shoulder), (x - 0.16 * h, hip + 0.06 * h), color=SKIN, width=1.8)
-    c.segment((x, shoulder), (x + 0.16 * h, hip + 0.06 * h), color=SKIN, width=1.8)
-    c.segment((x, hip), (x - 0.11 * h, foot), color=SKIN, width=1.8)
-    c.segment((x, hip), (x + 0.11 * h, foot), color=SKIN, width=1.8)
-
-
-@figure("c1-07-two-metres", size=(4.5, 2.6), panels=2,
-        alt="Two panels at the same ratio. Left, a person beside a two metre measure, with a tiny dot marked the "
-            "nucleus, six micrometres. Right, the ratio blown up a hundred thousand times: a beach ball about sixty "
-            "centimetres across beside a fine thread two hundred kilometres long, coiled over a faint map scale.")
-def two_metres(a, b):
-    # Left: a person for two metres of DNA, folded into a six-micrometre nucleus.
-    person(a, -1.3, -3.0, 2.3)
-    a.segment((0.4, -3.0), (0.4, 2.3), color="ink", width=1.0)
-    for y in (-3.0, 2.3):
-        a.segment((0.25, y), (0.55, y), color="ink", width=1.0)
-    a.text((0.6, 1.4), "2 m", pos="right")
-    a.text((0.0, -3.7), "the DNA of one cell", pos="below", size="footnotesize")
-    a.circle((-1.3, -0.4), 0.1, fill=tint(DNA, 0.4), color=DNA, width=1.0)
-    a.arrow((-2.6, 0.6), (-1.42, -0.32), color="muted", width=0.8)
-    a.text((-2.7, 0.8), "the nucleus, 6 µm", pos="above", color="muted", size="footnotesize")
-
-    # Right: the same ratio blown up a hundred thousand times.
-    b.label((0, 3.0), r"\times 10^{5}", pos="above", color="muted")
-    for x0 in np.linspace(-2.6, 2.6, 9):         # a faint map scale behind the coil
-        b.segment((x0, -2.6), (x0, -2.3), color="muted", width=0.5)
-    b.segment((-2.6, -2.45), (2.6, -2.45), color="muted", width=0.5)
-    ball = (-1.4, 0.3)
-    b.circle(ball, 1.05, fill=tint(SKIN, 0.75), color=SKIN, width=1.2)
-    for dx in (-0.5, 0.0, 0.5):                  # beach-ball seams
-        b.spline([(ball[0] + dx, ball[1] + 1.0), (ball[0] + dx * 1.7, ball[1]),
-                  (ball[0] + dx, ball[1] - 1.0)], color=SKIN, width=0.7)
-    b.text((ball[0], ball[1] - 1.5), "a beach ball, 0.6 m", pos="below", size="footnotesize")
-    th = np.linspace(0, 10.5 * np.pi, 400)       # a long fine thread coiled up
-    rr = 0.1 + 0.052 * th
-    b.polyline(np.stack([1.2 + rr * np.cos(th), 0.4 + rr * np.sin(th)], axis=1), color=DNA, width=0.7)
-    b.text((1.2, -1.6), "200 km", pos="below")
+@figure("c1-07-two-metres", size=(4.77, 2.6), alt="Left: a human figure beside a two-metre line marked the DNA of one cell. A tiny dot beside them is"
+            " marked its nucleus, six micrometres. Right: the same ratio scaled up, a ball about 0.6 metres across"
+            " next to a long coil of fine thread marked 200 kilometres.")
+def two_metres(c):
+    inches(c, 4.77, 2.6)
+    # Left: a person of 1.7 m and a line of 2 m at the same scale, and the nucleus as a dot.
+    m, y = 0.86, 0.42
+    bio.person(Part(c, (0.78, y), 1), long=1.7 * m, level=1)
+    c.segment((1.42, y), (1.42, y + 2 * m), color=DNA, width=1.4)
+    for h in (0, 2 * m):
+        c.segment((1.37, y + h), (1.47, y + h), color=DNA, width=1.0)
+    c.text((1.48, y + 1.5 * m), "2 m", pos="right")
+    c.text((0.95, 0.14), "the DNA of one cell", pos="center")
+    c.circle((1.72, y + 0.55 * m), 0.012, fill=SKIN, color=SKIN, width=0.6)
+    lines(c, (1.98, y + 0.26 * m), r"its nucleus:\\6 µm")
+    c.segment((1.72, y + 0.52 * m), (1.86, y + 0.42 * m), color="muted", width=0.5)
+    # Right: both a hundred thousand times larger.
+    c.segment((2.52, 0.05), (2.52, 2.45), color="light", width=0.8)
+    c.label((3.6, 2.32), r"\times 10^{5}", pos="center", color="muted")
+    ball = (3.1, 0.86)
+    c.circle(ball, 0.3, fill=tint(SKIN, 0.8), color=SKIN, width=1.2)
+    for dx in (-0.5, 0.0, 0.5):
+        c.spline([(ball[0], ball[1] + 0.3), (ball[0] + dx * 0.36, ball[1]), (ball[0], ball[1] - 0.3)], color=SKIN, width=0.7)
+    lines(c, (3.1, 0.24), r"a beach ball,\\0.6 m")
+    pts = shape.thread(shape.place(shape.blob(0.55, 0.68, rough=0.03), (4.03, 1.36)), np.random.RandomState(4), 26, 0.04)
+    c.polyline(pts, color=DNA, width=0.6)
+    c.text((4.1, 0.5), "200 km of thread", pos="center", color=DNA)

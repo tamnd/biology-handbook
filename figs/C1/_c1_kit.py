@@ -89,3 +89,57 @@ def plot_in(c, wide, high, xr, yr, x="", y="", left=0.32, foot=0.42, right=0.25,
     if y:
         c.label((left + 0.06, high - 0.12 - top + 0.12), y, pos="right", gap=1.5, math="$" in y)
     return f
+
+
+def roadmap(c, boxes, links, main=""):
+    """The map of a chapter, in inches. boxes: key -> (x, y, wide, words, number), with the words on one to three
+    lines; links: (from, to) or (from, to, "dashed"), a straight arrow from the middle of one side to the middle of the
+    other. `main` is the box in the accent."""
+    def high(k):
+        return 0.46 if boxes[k][3].count("\\\\") < 2 else 0.62
+
+    def side(k, to):
+        (x, y, wide), (u, v, other) = boxes[k][:3], boxes[to][:3]
+        if abs(u - x) > (wide + other) / 2:
+            return x + np.sign(u - x) * wide / 2, y
+        return max(x - wide / 2, u - other / 2) / 2 + min(x + wide / 2, u + other / 2) / 2, y + np.sign(v - y) * high(k) / 2
+
+    for k, (x, y, wide, words, number) in boxes.items():
+        col, h = "accent" if k == main else "ink", high(k)
+        c.rounded_rect(x - wide / 2, y - h / 2, x + wide / 2, y + h / 2, 0.07, color=col,
+                       width=1.3 if k == main else 0.9)
+        lines(c, (x, y), words, color=col)
+        c.text((x - wide / 2 + 0.02, y + h / 2), str(number), pos="above right", color="accent", gap=1.5,
+               size="footnotesize")
+    for a, b, *dash in links:
+        kw = dict(color="muted", dash=dash[0]) if dash else {}
+        c.arrow(side(a, b), side(b, a), **kw)
+
+
+def rod(c, at, high, wide, waist, bands=(), color="dna", width=0.7, fill=None):
+    """A chromosome as an upright rod with round ends and a waist at the height share `waist` (from the top). bands:
+    pairs (top, bottom) in shares of the height, drawn darker."""
+    x, y = at
+    ys = np.linspace(0, 1, 90)
+    r = wide / 2
+    d = np.minimum(ys, 1 - ys) * high
+    w = np.where(d < r, np.sqrt(np.maximum(r ** 2 - (r - d) ** 2, 0)), r)
+    w = w * (1 - 0.42 * np.exp(-((ys - waist) * high / (0.42 * wide)) ** 2))
+    top = y + high / 2
+    side = np.stack([w, top - ys * high], axis=1)
+    c.polygon(np.vstack([side * [1, 1] + [x, 0], (side * [-1, 1] + [x, 0])[::-1]]), fill=fill or tint(color, 0.7),
+              color=None)
+    for a, b in bands:
+        m = (ys >= a) & (ys <= b)
+        if m.sum() > 1:
+            c.polygon(np.vstack([side[m] + [x, 0], (side[m] * [-1, 1] + [x, 0])[::-1]]), fill=tint(color, 0.15),
+                      color=None)
+    c.polygon(np.vstack([side + [x, 0], (side * [-1, 1] + [x, 0])[::-1]]), fill=None, color=color, width=width)
+
+
+# The lengths of the human chromosomes in million base pairs, and the place of the waist from the short arm
+# (GRCh38, rounded).
+KARYOTYPE = {"1": (248, 123), "2": (242, 94), "3": (198, 91), "4": (190, 50), "5": (182, 48), "6": (171, 60),
+             "7": (159, 60), "8": (145, 45), "9": (138, 43), "10": (134, 40), "11": (135, 53), "12": (133, 36),
+             "13": (114, 18), "14": (107, 17), "15": (102, 19), "16": (90, 37), "17": (83, 25), "18": (80, 18),
+             "19": (59, 26), "20": (64, 28), "21": (47, 12), "22": (51, 15), "X": (156, 61), "Y": (57, 10)}

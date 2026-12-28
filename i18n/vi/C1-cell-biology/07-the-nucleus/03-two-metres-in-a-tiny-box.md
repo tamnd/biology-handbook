@@ -1,7 +1,7 @@
 ---
 title: Hai mét trong một chiếc hộp tí hon
 source: content/C1-cell-biology/07-the-nucleus/03-two-metres-in-a-tiny-box.md
-source_hash: 5e34a93b
+source_hash: f5cd9ae8
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Sợi chỉ ấy được gấp vào trong nhân, một quả cầu chỉ rộng
 $$ \frac{\qty{2}{m}}{\qty{6}{\micro m}} = \frac{2}{6\times10^{-6}} \approx 3\times10^{5}. $$
 Đó là vài trăm nghìn. Nếu bạn đoán khoảng mười nghìn thì bạn đoán thấp; nếu bạn đoán một triệu thì bạn đoán hơi cao. @fig:c1-07-two-metres vẽ thang tỉ lệ.
 
-::: figure fig:c1-07-two-metres {fig=c1-07-two-metres width=0.9 alt="Trái: một hình người bên cạnh một đường dài hai mét ghi DNA của một tế bào. Một mũi tên nhỏ chỉ vào một chấm ghi nhân, sáu micrômét. Phải: cùng tỉ lệ ấy phóng to lên, một quả cầu rộng khoảng 0,6 mét bên cạnh một cuộn sợi mảnh dài ghi 200 kilômét, với một bản đồ thành phố phía sau cuộn sợi để cho thấy khoảng cách."}
+::: figure fig:c1-07-two-metres {fig=c1-07-two-metres width=0.9 alt="Trái: một hình người bên cạnh một đường dài hai mét ghi DNA của một tế bào. Một chấm tí hon bên cạnh ghi nhân của nó, sáu micrômét. Phải: cùng tỉ lệ ấy phóng to lên, một quả cầu rộng khoảng 0,6 mét bên cạnh một cuộn sợi mảnh dài ghi 200 kilômét."}
 Thang tỉ lệ của sự gấp. Hai mét sợi vừa trong một quả cầu rộng sáu micrômét. Phóng quả cầu lên to như một quả bóng bãi biển, và sợi trở thành một đường mảnh dài khoảng 200 kilômét.
 :::
 

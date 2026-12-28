@@ -24,7 +24,7 @@ A nuclear pore. Left: seen face on, with its eightfold pattern. Right: cut throu
 
 The sieve sorts by size and by address. @fig:c1-07-pore-sorting shows the rule.
 
-::: figure fig:c1-07-pore-sorting {fig=c1-07-pore-sorting width=0.8 alt="A single pore with three things approaching from the cytoplasm. A small ball, water or an ion, slips straight through. A medium ball marked 40 kilodaltons also passes, more slowly. A large ball with no tag is turned back. The same large ball, now carrying a small tag marked address, is let through by a carrier."}
+::: figure fig:c1-07-pore-sorting {fig=c1-07-pore-sorting width=0.8 alt="The same pore, drawn four times, with things approaching from the cytoplasm. A small ball, water or an ion, slips straight through. A medium ball marked 40 kilodaltons also passes, more slowly. A large ball with no tag is turned back. The same large ball, now carrying a small tag marked address, is let through by a carrier."}
 Three cases at one pore. Small molecules pass freely. A large molecule with no address is held back. The same molecule, carrying an address and a carrier, is let through.
 :::
 

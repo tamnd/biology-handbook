@@ -17,7 +17,7 @@ reviewed_by: ""
 
 @fig:c1-07-summary-nucleus đặt chương lên một bức tranh.
 
-::: figure fig:c1-07-summary-nucleus {fig=c1-07-summary-nucleus width=0.95 alt="Một nhân cắt ngang ở giữa. Tường của nó là màng bao kép có các lỗ, một lỗ được phóng to để cho thấy nó lọc cái nhỏ khỏi cái lớn. Bên trong, một dải chạy từ một chuỗi xoắn DNA trần, qua các hạt trên một sợi dây, tới một nhiễm sắc thể đã gấp, cho thấy các bước gói. Một vùng được vẽ mở và ghi nhãn đọc, một vùng khác gói đặc tối và ghi nhãn đóng, với một Barr body nhỏ ở rìa. Một dải băng ghi: cùng một cuốn sách, đọc một phần."}
+::: figure fig:c1-07-summary-nucleus {fig=c1-07-summary-nucleus width=0.95 alt="Một nhân cắt ngang ở giữa. Tường của nó là màng bao kép có các lỗ, một lỗ được phóng to để cho thấy nó lọc cái nhỏ khỏi cái lớn. Bên trong, một dải chạy từ một chuỗi xoắn DNA trần, qua các hạt trên một sợi dây, tới một nhiễm sắc thể đã gấp, cho thấy các bước gói. Một vùng được vẽ mở và ghi nhãn đọc, một vùng khác gói đặc tối và ghi nhãn đóng, với một thể Barr nhỏ ở rìa. Một dải băng ghi: cùng một cuốn sách, đọc một phần."}
 Chương trong một bức tranh: bức tường và các cổng lọc của nó, sự gói sợi từ chuỗi xoắn tới nhiễm sắc thể, và các trang mở và đóng quyết định gene nào được đọc. Hãy che các nhãn và gọi tên từng phần.
 :::
 

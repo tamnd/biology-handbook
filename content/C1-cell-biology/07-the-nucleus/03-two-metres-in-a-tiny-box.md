@@ -21,7 +21,7 @@ That thread is folded into the nucleus, a ball only a few micrometres across. Ta
 $$ \frac{\qty{2}{m}}{\qty{6}{\micro m}} = \frac{2}{6\times10^{-6}} \approx 3\times10^{5}. $$
 That is a few hundred thousand. If you guessed about ten thousand you were low; if you guessed a million you were a little high. @fig:c1-07-two-metres draws the scale.
 
-::: figure fig:c1-07-two-metres {fig=c1-07-two-metres width=0.9 alt="Left: a human figure beside a two-metre line marked the DNA of one cell. A tiny arrow points to a dot marked the nucleus, six micrometres. Right: the same ratio scaled up, a ball about 0.6 metres across next to a long coil of fine thread marked 200 kilometres, with a city map behind the coil to show the distance."}
+::: figure fig:c1-07-two-metres {fig=c1-07-two-metres width=0.9 alt="Left: a human figure beside a two-metre line marked the DNA of one cell. A tiny dot beside them is marked its nucleus, six micrometres. Right: the same ratio scaled up, a ball about 0.6 metres across next to a long coil of fine thread marked 200 kilometres."}
 The scale of the folding. Two metres of thread fit in a ball six micrometres across. Scale the ball up to a beach ball, and the thread becomes a fine line about 200 kilometres long.
 :::
 
