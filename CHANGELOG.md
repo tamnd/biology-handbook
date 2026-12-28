@@ -4,6 +4,31 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.10.1 (2026-12-29)
+
+This patch release repairs the figures of five volumes and the statements that were wrong beside them. Each figure of F1, F2, F3, G1 and C1 was looked at as a picture, in English and in Vietnamese, in pull requests #132 to #136. No label, concept home or volume code changes.
+
+### Changed
+
+- F1 Biology by the Numbers: 99 of the 114 figures are repaired or redrawn, so that labels stand clear of lines and a drawing that says it is to scale is to scale. Chapter 8 has its first Vietnamese drawings, and the figure descriptions of Chapter 15 are now in Vietnamese.
+- F2 Chemistry for Biology: 170 of the 175 figures are repaired or redrawn, and 24 have their first Vietnamese drawing. Curves follow their equations.
+- F3 Organic Chemistry for Biology: all 191 figures are drawn anew. Structures, wedges, charges and electron arrows are checked. Chapters 1, 2 and 4 have their first Vietnamese drawings.
+- G1 Genetics: 140 of the 155 figures have a new drawing, and four have their first Vietnamese drawing.
+- C1 Cell Biology: about 252 of the 262 figures are repaired or redrawn, and 22 have their first Vietnamese drawing.
+- The Vietnamese text of these volumes uses one form for each element name and acid name.
+
+### Fixed
+
+- F1 Chapter 2: the ruler example reads a pod of 7.45 cm, with the last digit estimated between two millimetre marks.
+- F1 Chapter 6: the excluded volume is the room closed to the centre of a new molecule, not the share that is filled.
+- F1 Chapter 10: the organs of a person lying still add to about 80 watts, and the brain and the liver take about 17 watts each.
+- F1 Chapter 13: the onion has about three times the genes of a human, and these genes fill under a twentieth of its extra DNA. The largest genome known is that of the fork fern *Tmesipteris oblanceolata*. Two answers of the exercises are corrected.
+- F1 Chapter 15: a mouse and an elephant have the same number of heartbeats in a life within a factor of two.
+- F2: the iron of haemoglobin stays Fe2+ when it carries oxygen, blood is steady because the lung and the kidney keep its buffer pair open, oxygen carries more of the mass of glucose than carbon, and decay and vibration no longer stand on the ladder of the Arrhenius law. Chapter 13 shows the oxygen curve of a muscle at hard work. The Vietnamese laboratory work with vinegar asks for baking soda.
+- F3: the carbon frame of alanine, the five large groups of glucose, the size of a phosphate group, the step from an aldehyde to an acid, and the arrows of the aldol and imine strips.
+- G1: the age of the mother adds a little to the count of new mutations, one of the sons of Queen Victoria had haemophilia, sterilisation laws in the United States went on after 1945, and the yarrow figure shows measured heights. The drawings of the cross of four, of the snail shells and of gene conversion show the biology right.
+- C1: karyotypes show 46 chromosomes, potassium leaves the cell through its channel, the counts of DNA in Chapters 13 and 14, the signal to the heart in Chapter 12, the Golgi protein of Chapter 8, the potato plot of Chapter 6, and the year of the first adult frogs from moved nuclei in Chapter 16. Drawings are no longer called photographs.
+
 ## v0.10.0 (2026-12-28)
 
 This is the milestone release for Volume F4 Experiments and Statistics. All 16 chapters are written, with their figures, in English and Vietnamese, and the volume passes every check with no fault. The chapters came in pull requests #102 to #116 and #120. Four statements of the volume have a proof on paper and a proof in Lean, in biology-lean v0.10.0.
