@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.68pt" height="211.07pt" viewBox="0 0 276.68 211.07">
 <!-- figure c1-12-calcium-spike from figs/C1/c1-12-calcium-spike.py, function calcium_spike; fig:c1-12-calcium-spike -->
-<metadata id="m3-figure">{"name": "c1-12-calcium-spike", "source": "figs/C1/c1-12-calcium-spike.py", "function": "calcium_spike", "labels": ["fig:c1-12-calcium-spike"], "sha256": "7393ca1bca4c2993206a9c93522549bf806dfcf77cda31d3bf9183db573544ab", "alt": "A graph of the calcium level in the cytoplasm against time. The level rests very low, then rises in three tall, sharp, evenly spaced spikes, each falling back to the low rest level with a pause between. Below the graph the same cell is drawn three times: dark at rest, bright teal at a spike, and dark again at rest."}</metadata>
+<metadata id="m3-figure">{"name": "c1-12-calcium-spike", "source": "figs/C1/c1-12-calcium-spike.py", "function": "calcium_spike", "labels": ["fig:c1-12-calcium-spike"], "sha256": "8b867e1a15bc0403a3435ebb98f474e5bea1a8bbd2bb728e8f177dd5895920a9", "alt": "A graph of the calcium level in the cytoplasm against time. The level rests very low, then rises in three tall, sharp, evenly spaced spikes, each falling back to the low rest level with a pause between. Below the graph the same cell is drawn three times: dark at rest, bright teal at a spike, and dark again at rest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

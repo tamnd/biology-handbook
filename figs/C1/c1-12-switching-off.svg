@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.1pt" height="165.67pt" viewBox="0 0 342.1 165.67">
 <!-- figure c1-12-switching-off from figs/C1/c1-12-switching-off.py, function switching_off; fig:c1-12-switching-off -->
-<metadata id="m3-figure">{"name": "c1-12-switching-off", "source": "figs/C1/c1-12-switching-off.py", "function": "switching_off", "labels": ["fig:c1-12-switching-off"], "sha256": "f050fe559c4a128d08222f3205698d5cbc7079006f4ef0c52b3c0844eb83455b", "alt": "The cyclic AMP relay drawn once more, with four off-switches side by side; scissors mark the three that cut. First, the signal molecule leaves the receptor. Second, the G protein cuts its own GTP and switches off, rejoining into one piece. Third, an enzyme called a phosphodiesterase cuts the ring of cyclic AMP into a straight, dead form. Fourth, a phosphatase pulls the phosphate tags off the target proteins."}</metadata>
+<metadata id="m3-figure">{"name": "c1-12-switching-off", "source": "figs/C1/c1-12-switching-off.py", "function": "switching_off", "labels": ["fig:c1-12-switching-off"], "sha256": "1621de7e81a8117666122f8e131749840dc8a7baf643439495363d32ddaf5aa6", "alt": "The cyclic AMP relay drawn once more, with four off-switches side by side; scissors mark the three that cut. First, the signal molecule leaves the receptor. Second, the G protein cuts its own GTP and switches off, rejoining into one piece. Third, an enzyme called a phosphodiesterase cuts the ring of cyclic AMP into a straight, dead form. Fourth, a phosphatase pulls the phosphate tags off the target proteins."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
