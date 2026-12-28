@@ -1,48 +1,25 @@
-"""F3, Chapter 9, fig:hydrogenation. Adding hydrogen across double bonds hardens an oil."""
+"""F3, Chapter 9, fig:f3-09-hydrogenation. Hydrogen added across the double bonds of an oil straightens the chains, and
+the fat turns solid."""
 
-from _f3_09 import CODE, double_bond, w  # noqa: F401
+from _f3_kit import CODE, fatty, inch, lines  # noqa: F401
 from bhb.figlib import figure
 
-ALT = ("Two chains compared. On the left, an oil chain with two carbon-to-carbon double bonds drawn as kinks, so the"
-       " chain bends; it is labelled oil, kinked chains, liquid. A reaction arrow labelled hydrogenation, hydrogen"
-       " adds, points to the right. On the right, the same chain with the double bonds turned into single bonds, so"
-       " it is straight; it is labelled fat, straight chains, solid. A note reads adding hydrogen across the double"
-       " bonds straightens the chains, so the oil becomes a solid fat.")
 
-
-def chain(c, x0, y0, segs, color, kinked):
-    """Draw a short zigzag chain of `segs` segments; put double bonds at the kinks if kinked."""
-    pts = [(x0, y0)]
-    up = True
-    for i in range(segs):
-        nx = x0 + 0.42 * (i + 1)
-        ny = y0 + (0.28 if up else -0.28) * (1 if kinked else 0.0)
-        pts.append((nx, ny))
-        up = not up
-    for i in range(len(pts) - 1):
-        if kinked and i % 2 == 1:
-            double_bond(c, pts[i], pts[i + 1], color=color, width=0.9)
-        else:
-            c.segment(pts[i], pts[i + 1], color=color, width=0.9)
-    return pts
-
-
-@figure("f3-09-hydrogenation", size=(w(1), 2.7), aspect="auto", alt=ALT)
-def hydrogenation(c):
-    # the oil, kinked
-    chain(c, 0.7, 1.7, 6, "ink", kinked=True)
-    c.text((2.0, 1.1), "oil, kinked chains, liquid", pos="center", size="footnotesize", color="ink")
-
-    # the arrow
-    c.arrow((4.0, 1.6), (5.4, 1.6), color="ink", width=1.0)
-    c.text((4.7, 2.0), "hydrogenation", pos="center", size="footnotesize", color="ink")
-    c.label((4.7, 1.75), r"\mathrm{+\,H_2}", pos="center", size="footnotesize", color="mutedtext")
-
-    # the fat, straight
-    chain(c, 5.9, 1.6, 6, "accent", kinked=False)
-    c.text((7.1, 1.1), "fat, straight chains, solid", pos="center", size="footnotesize", color="accent")
-
-    # note
-    c.text((4.3, 0.45), "adding hydrogen across the double bonds straightens the chains,", pos="center",
-           size="footnotesize", color="ink")
-    c.text((4.3, 0.2), "so the oil becomes a solid fat", pos="center", size="footnotesize", color="mutedtext")
+@figure("f3-09-hydrogenation", size=(5.02, 2.6),
+        alt="On the left, three fatty acid chains of an oil, each bent by a kink at its red cis double bond, so"
+            " that they lie loosely, labelled oil, kinked chains, liquid. An arrow labelled hydrogenation, plus H"
+            " two, points to the right. On the right, four straight chains without a double bond lie close"
+            " together, labelled fat, straight chains, solid. A note reads adding hydrogen across the double bonds"
+            " straightens the chains, so the oil becomes a solid fat.")
+def draw_hydrogenation(c):
+    inch(c)
+    c.text((0.95, 1.05), "oil, kinked chains, liquid", pos="center")
+    c.text((4.05, 1.05), "fat, straight chains, solid", pos="center")
+    for k, (x, y, t) in enumerate(((0.05, 0.45, 0), (0.1, -0.05, 0), (0.0, -0.5, 0))):
+        fatty(c, (x, y), 18, cis=9, b=0.117, turn=(-3, 6, 0)[k], hi="C9=C10", width=1.1, bare=True)
+    for y in (0.55, 0.2, -0.15, -0.5):
+        fatty(c, (3.2, y), 18, b=0.117, width=1.1, bare=True)
+    c.arrow((2.2, 0.0), (2.95, 0.0), width=1.2)
+    c.label((2.57, 0.05), r"+\,\mathrm{H_2}", pos="above", color="accent")
+    c.text((2.57, -0.06), "hydrogenation", pos="below", gap=0)
+    lines(c, (2.55, -0.95), "adding hydrogen across the double bonds straightens the chains,|so the oil becomes a solid fat", pos="below", gap=0, color="muted")

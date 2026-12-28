@@ -1,7 +1,7 @@
 ---
 title: Liên kết đôi trong tế bào
 source: content/F3-organic-chemistry-for-biology/09-elimination-and-addition/06-the-double-bond-in-the-cell.md
-source_hash: a099de3d
+source_hash: 73c97439
 translator: agent:f3-ch09
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một tế bào đốt một chất béo bằng cách cắt mạch carbon dài c
 
 Bước thứ nhất lấy hai hydrogen ra khỏi hai carbon kề nhau của mạch và tạo một liên kết đôi giữa chúng. Hai nhóm rời đi và một liên kết đôi tạo thành, nên đây là một phản ứng tách. Một phân tử mang đi lấy hai hydrogen đi, nên mạch bị để lại với một liên kết đôi carbon-carbon mới [@nelson2021]. Bước thứ hai là một phản ứng cộng nước. Một enzyme cộng nước qua liên kết đôi ấy, đặt một $\mathrm{-OH}$ trên một carbon và một hydrogen trên carbon kế. Mạch nay mang một nhóm hydroxyl ở nơi liên kết đôi từng ở. Hai bước này, một phản ứng tách rồi một phản ứng cộng nước, dựng mạch lên cho lần cắt tiếp theo trong con đường [@mcmurry2016].
 
-::: figure fig:f3-09-fat-breakdown {fig=f3-09-fat-breakdown width=1 alt="Ba giai đoạn của một mạch béo vẽ từ trái sang phải, mỗi giai đoạn hiện ra như đầu một mạch dài viết là R. Giai đoạn một: mạch với hai carbon nối đơn, mỗi carbon mang các hydrogen. Một mũi tên phản ứng ghi nhãn phản ứng tách, hai hydrogen rời đi, với một phân tử mang lấy các hydrogen, dẫn tới giai đoạn hai: cùng mạch nay với một liên kết đôi carbon-carbon và hai hydrogen đã đi. Một mũi tên phản ứng ghi nhãn phản ứng cộng nước, nước cộng, với một phân tử nước đang tới, dẫn tới giai đoạn ba: mạch với một liên kết đơn lại, nay mang một O H trên một carbon và một hydrogen trên carbon kế. Một ghi chú viết tế bào tạo một liên kết đôi bằng phản ứng tách, rồi đưa nước qua nó bằng phản ứng cộng nước."}
+::: figure fig:f3-09-fat-breakdown {fig=f3-09-fat-breakdown width=1 alt="Ba giai đoạn của một mạch béo vẽ từ trái sang phải, mỗi giai đoạn hiện ra như một phần của một mạch dài, với phần còn lại viết là R và R phẩy. Giai đoạn một: mạch với hai carbon nối đơn, mỗi carbon mang các hydrogen. Một mũi tên phản ứng ghi nhãn phản ứng tách, hai hydrogen rời đi, với một phân tử mang lấy các hydrogen, dẫn tới giai đoạn hai: cùng mạch nay với một liên kết đôi carbon-carbon và hai hydrogen đã đi. Một mũi tên phản ứng ghi nhãn phản ứng cộng nước, nước cộng, với một phân tử nước đang tới, dẫn tới giai đoạn ba: mạch với một liên kết đơn lại, nay mang một O H trên một carbon và một hydrogen trên carbon kế. Một ghi chú viết tế bào tạo một liên kết đôi bằng phản ứng tách, rồi đưa nước qua nó bằng phản ứng cộng nước."}
 Hai bước đầu tiên của sự phân giải một chất béo. Một phản ứng tách lột hai hydrogen đi và tạo một liên kết đôi trong mạch. Một phản ứng cộng nước rồi cộng nước qua liên kết đôi ấy và cho một nhóm hydroxyl. Cùng hai bước đi của chương, chạy theo thứ tự bởi hai enzyme.
 :::
 
@@ -24,7 +24,7 @@ Tấm mở đầu cho thấy fumarate nhận nước để trở thành malate. 
 
 Fumarate mang một liên kết đôi giữa hai carbon giữa của nó, với một nhóm $\mathrm{-COO^-}$ ở mỗi đầu. Nước cộng qua liên kết đôi ấy: oxygen của nước đi lên một carbon dưới dạng một $\mathrm{-OH}$, và một hydrogen đi lên carbon kia. Liên kết đôi trở thành một liên kết đơn, và sản phẩm là malate, vốn mang nhóm hydroxyl mới. Fumarase đặt $\mathrm{-OH}$ lên một carbon được chọn và trong một cách sắp xếp được chọn trong không gian, nên tế bào tạo một dạng duy nhất của malate [@nelson2021]. Không carbon nào được nhận hay mất; một liên kết đôi được dùng và một nhóm hydroxyl được tạo.
 
-::: figure fig:f3-09-fumarate-malate {fig=f3-09-fumarate-malate width=1 alt="Phản ứng fumarase vẽ từ trái sang phải. Bên trái, fumarate: một liên kết đôi carbon-carbon với một nhóm carboxylate, viết là COO trừ, trên mỗi carbon đầu. Một phân tử nước với một cặp electron riêng ngồi bên dưới liên kết đôi, và hai mũi tên cong cho thấy oxygen của nước cộng vào một carbon và một hydrogen cộng vào carbon kia. Sau một mũi tên phản ứng ghi nhãn fumarase, bên phải vẽ malate: hai carbon nay nối bằng một liên kết đơn, một carbon mang một nhóm O H mới, mỗi đầu vẫn mang một carboxylate. Một ghi chú viết nước cộng qua liên kết đôi; fumarate trở thành malate."}
+::: figure fig:f3-09-fumarate-malate {fig=f3-09-fumarate-malate width=1 alt="Phản ứng fumarase vẽ từ trái sang phải. Bên trái, fumarate: một liên kết đôi carbon-carbon với một nhóm carboxylate, viết là COO trừ, trên mỗi carbon đầu. Một phân tử nước với một cặp electron riêng ngồi bên dưới liên kết đôi, và hai mũi tên cong cho thấy oxygen của nước cộng vào một carbon và cặp của liên kết đôi lấy một hydrogen, viết là H cộng, cho carbon kia. Sau một mũi tên phản ứng ghi nhãn fumarase, bên phải vẽ malate: hai carbon nay nối bằng một liên kết đơn, một carbon mang một nhóm O H mới, mỗi đầu vẫn mang một carboxylate. Một ghi chú viết nước cộng qua liên kết đôi; fumarate trở thành malate."}
 Phản ứng cộng nước của fumarate thành malate trong chu trình acid citric. Nước cộng qua liên kết đôi, cho một $\mathrm{-OH}$ trên một carbon và một hydrogen trên carbon kế. Enzyme fumarase định đoạt carbon nào nhận $\mathrm{-OH}$ và trong cách sắp xếp nào, nên một dạng duy nhất của malate được tạo.
 :::
 

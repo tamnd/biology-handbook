@@ -1,7 +1,7 @@
 ---
 title: Phản ứng tách và phản ứng cộng
 source: content/F3-organic-chemistry-for-biology/09-elimination-and-addition/index.md
-source_hash: 8dbec6a1
+source_hash: 70fe38ec
 translator: agent:f3-ch09
 reviewed_by: ""
 ---

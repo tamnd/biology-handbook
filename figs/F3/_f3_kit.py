@@ -76,7 +76,7 @@ def chem(c, p, s, pos="center", **kw):
 
 def _split(s):
     """A label of an atom as (what stands before the element, the element, what stands after it)."""
-    m = re.match(r"^(\+?(?:H\d*)?)(Br|Cl|Nu|[A-GI-Z])(.*)$", s) or re.match(r"^()(H)(.*)$", s)
+    m = re.match(r"^(-OO|\+?(?:H\d*)?)(Br|Cl|Nu|[A-GI-Z])(.*)$", s) or re.match(r"^()(H)(.*)$", s)
     return m.groups()
 
 
@@ -91,7 +91,7 @@ def _tex(s):
     s = re.sub(r"\^?(\d[+-])$", r"^{\1}", s) if "^" in s and "_" not in s else s
     s = re.sub(r"(?<!\^\{)(?<!\d)([+-])$", r"^{\1}", s)
     s = re.sub(r"(?<=[A-Za-z)])(\d+)", r"_{\1}", s)
-    s = re.sub(r"^\+", "{}^{+}", s)
+    s = re.sub(r"^([+-])", r"{}^{\1}", s)
     return r"\smash{\mathrm{" + ("{}" if s.startswith("^") else "") + s + r"}}\vphantom{H}"
 
 
