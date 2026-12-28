@@ -1,12 +1,12 @@
 ---
 title: Tự mình quan sát
 source: content/C1-cell-biology/10-skeleton-and-motors/06-skeleton-and-motors-lab.md
-source_hash: 24ea1e68
+source_hash: b2ed064a
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
 
-Bạn không thể thấy một động cơ đơn lẻ ở nhà. Nó quá nhỏ, và nó bước những bước \qty{8}{nm} một trăm lần mỗi giây. Nhưng bạn có thể thấy công của cả một đám đông động cơ bằng chính mắt mình, trong một chiếc lá mua ở cửa hàng cá cảnh. Trong các tế bào của cây rong, những động cơ *myosin* (một loại protein động cơ) đi dọc theo các sợi *actin* gần thành tế bào và kéo dịch của tế bào chạy vòng quanh thành một vòng chậm. Đây chính là dòng tế bào chất (*cytoplasmic streaming*) của [[Chapter 2>]]. Những đĩa xanh trong tế bào, các lục lạp, bị cuốn vào vòng và được mang đi, và chúng đủ lớn để nhìn thấy. Hãy quan sát chúng, bấm giờ chúng, và bạn đã đo được công của các động cơ.
+Bạn không thể thấy một động cơ đơn lẻ ở nhà. Nó quá nhỏ, và nó bước những bước \qty{8}{nm} một trăm lần mỗi giây. Nhưng bạn có thể thấy công của cả một đám đông động cơ bằng chính mắt mình, trong một chiếc lá mua ở cửa hàng cá cảnh. Trong các tế bào của cây rong, những động cơ *myosin* (một loại protein động cơ) đi dọc theo các sợi *actin* gần thành tế bào và kéo dịch của tế bào chạy vòng quanh thành một vòng chậm. Đây chính là dòng tế bào chất (*cytoplasmic streaming*) của Chương 2. Những đĩa xanh trong tế bào, các lục lạp, bị cuốn vào vòng và được mang đi, và chúng đủ lớn để nhìn thấy. Hãy quan sát chúng, bấm giờ chúng, và bạn đã đo được công của các động cơ.
 
 Chưa ai làm bài thực hành này với bộ dụng cụ của chúng ta, nên kết quả nêu ở đây là mô phỏng, và chú thích của nó nói rõ điều đó. @fig:c1-10-lab-setup cho thấy cách bố trí.
 
@@ -34,7 +34,7 @@ Người lớn xử lí mọi nước nóng. Lá kính và lam kính có thể v
 5. Quay màn hình điện thoại trong một phút trong khi bạn quan sát một đĩa. Giữ cho lá đứng yên.
 6. Với mẫu đối chứng, hãy làm y như vậy với một lá được giữ trong bóng tối qua đêm, hoặc với một lá mà người lớn đã nhúng vào nước nóng trong chốc lát rồi làm nguội. Một tế bào chết không chảy.
 
-*Từ ảnh sang micrômét.* Mở bức ảnh chụp tờ thước trên màn hình. Đếm số pixel trong một milimét, như trong bài thực hành của [[Chapter 2>]]. Giả sử bạn đếm được 1 200 pixel; khi đó một pixel là $1000/1200 = 0.83$ micrômét.
+*Từ ảnh sang micrômét.* Mở bức ảnh chụp tờ thước trên màn hình. Đếm số pixel trong một milimét, như trong bài thực hành của Chương 2. Giả sử bạn đếm được 1 200 pixel; khi đó một pixel là $1000/1200 = 0.83$ micrômét.
 
 *Phân tích.* Tua từng bước qua đoạn ghi hình. Chọn một đĩa và đánh dấu nơi nó ở lúc đầu và sau một số giây đã biết. Đo nó đã đi bao xa tính bằng pixel, đổi pixel ra micrômét, và chia cho thời gian. Làm điều này cho năm đĩa và lấy trung bình và độ phân tán. Tốc độ là vài micrômét mỗi giây nếu cây của bạn ấm và tỉnh táo.
 

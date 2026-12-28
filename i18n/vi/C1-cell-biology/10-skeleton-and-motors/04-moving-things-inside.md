@@ -1,7 +1,7 @@
 ---
 title: Chở các thứ bên trong
 source: content/C1-cell-biology/10-skeleton-and-motors/04-moving-things-inside.md
-source_hash: bee38107
+source_hash: a69de889
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Câu trả lời là quãng đường. Một bước đi ngẫu nhiên và một
 
 ## Hai cách băng qua một quãng đường
 
-Hãy nhớ lại định luật của [[Chapter 2>]]. Bằng khuếch tán một phân tử đi hết một quãng đường $L$ trong một thời gian tăng theo bình phương của $L$:
+Hãy nhớ lại định luật của Chương 2. Bằng khuếch tán một phân tử đi hết một quãng đường $L$ trong một thời gian tăng theo bình phương của $L$:
 $$ t_{\text{diffuse}} = \frac{L^2}{2D}. $$
 Một động cơ thì khác. Nó đi với một tốc độ đều $v$ theo một hướng, nên thời gian nó cần tăng cùng nhịp với $L$, chứ không phải với bình phương của nó:
 $$ t_{\text{motor}} = \frac{L}{v}. $$
@@ -31,7 +31,7 @@ $$ L = \frac{2 \cdot 10}{1} = \qty{20}{\micro m}, $$
 khoảng chiều rộng của một tế bào thường. Vậy bên trong một tế bào nhỏ, khuếch tán đã làm xong việc, và một động cơ sẽ không giúp gì cho một protein lỏng lẻo. Động cơ chỉ đáng với nhiên liệu của nó trên những quãng đường dài hơn, hoặc khi kiện hàng lớn tới mức $D$ của nó tí hon. Một túi nặng có $D$ nhỏ hơn nhiều so với một protein lỏng lẻo, nên với một túi thì quãng đường giao nhau ngắn và một động cơ đáng giá cả bên trong một tế bào nhỏ. @fig:c1-10-motor-or-diffusion đặt hai thời gian cạnh nhau.
 
 ::: figure fig:c1-10-motor-or-diffusion {fig=c1-10-motor-or-diffusion width=0.85 alt="Một biểu đồ với luỹ thừa của mười trên cả hai trục: quãng đường từ 1 micrômét tới 1 mét theo chiều ngang, và thời gian theo chiều dọc. Một đường khuếch tán lên hai bậc cho mỗi bậc đi ngang. Một đường động cơ lên một bậc cho mỗi bậc đi ngang. Hai đường cắt nhau ở 20 micrômét. Ở 1 mét đường khuếch tán đọc được khoảng 1 600 năm và đường động cơ khoảng 12 ngày. Một hình vẽ một tế bào thần kinh với một sợi trục dài nằm dọc trục quãng đường. Một mũi tên mỏng ngoằn ngoèo đánh dấu khuếch tán và một mũi tên dài trơn tru đánh dấu động cơ."}
-Thời gian để chở một protein đi một quãng đường $L$, bằng khuếch tán và bằng một động cơ ở \qty{1}{\micro m/s}. Hai đường cắt nhau ở \qty{20}{\micro m}. Mũi tên ngoằn ngoèo là bước đi ngẫu nhiên của [[Chapter 2]], mũi tên trơn tru là động cơ. Hãy theo cả hai tới chiều dài của một tế bào thần kinh ở chân bạn.
+Thời gian để chở một protein đi một quãng đường $L$, bằng khuếch tán và bằng một động cơ ở \qty{1}{\micro m/s}. Hai đường cắt nhau ở \qty{20}{\micro m}. Mũi tên ngoằn ngoèo là bước đi ngẫu nhiên của Chương 2, mũi tên trơn tru là động cơ. Hãy theo cả hai tới chiều dài của một tế bào thần kinh ở chân bạn.
 :::
 
 ## Tế bào dài nhất trong cơ thể bạn

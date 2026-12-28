@@ -1,7 +1,7 @@
 ---
 title: Cuộc đuổi bắt
 source: content/C1-cell-biology/10-skeleton-and-motors/01-the-chase.md
-source_hash: 17fa041e
+source_hash: bafa412c
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Con đường của một tế bào bạch cầu bò ngược lên một *gradie
 
 Hãy để ý các con số. Trong một thí nghiệm cẩn thận, các tế bào giống *neutrophil* leo lên một *gradient* của một peptide vi khuẩn với trung bình \qty{18}{\micro m/min} [@skoge2016]. So với một chiếc ô tô thì chậm, nhưng với một tế bào thì nhanh: tế bào đi hết chiều rộng của chính nó trong chưa đầy một phút, và nó giữ được như vậy hàng giờ.
 
-Giờ hãy đặt điều đó cạnh một bước đi ngẫu nhiên. Một protein tự do trong tế bào chất có hệ số khuếch tán khoảng \qty{10}{\micro m^2/s} [@milo2015]. Theo định luật của [[Chapter 2>]], trong một phút nó lang thang được một quãng đường điển hình chỉ là
+Giờ hãy đặt điều đó cạnh một bước đi ngẫu nhiên. Một protein tự do trong tế bào chất có hệ số khuếch tán khoảng \qty{10}{\micro m^2/s} [@milo2015]. Theo định luật của Chương 2, trong một phút nó lang thang được một quãng đường điển hình chỉ là
 $$ \sqrt{2Dt} = \sqrt{2 \cdot 10 \cdot 60} \approx \qty{35}{\micro m}, $$
 và nó rốt cuộc ở phía sau cũng thường như ở phía trước. Tính trung bình thì protein chẳng đi tới đâu. Còn *neutrophil*, trong cùng một phút đó, đi được \qty{18}{\micro m} theo một hướng đã chọn, và giữ hướng đó. Một cơ thể dựng nên từ những bộ phận lang thang đã học được cách bước đi theo một đường thẳng.
 

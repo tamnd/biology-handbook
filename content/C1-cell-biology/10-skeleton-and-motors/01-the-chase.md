@@ -12,7 +12,7 @@ The path of a crawling white blood cell up a gradient. The cell makes wrong turn
 
 Watch the numbers. In a careful test, neutrophil-like cells climbed a gradient of a bacterial peptide at an average of \qty{18}{\micro m/min} [@skoge2016]. That is slow next to a car, but it is fast for a cell: the cell covers its own width in under a minute, and it keeps it up for hours.
 
-Now set that against a random walk. A free protein in the cytoplasm has a diffusion coefficient of about \qty{10}{\micro m^2/s} [@milo2015]. By the law of [[Chapter 2>]], in one minute it wanders a typical distance of
+Now set that against a random walk. A free protein in the cytoplasm has a diffusion coefficient of about \qty{10}{\micro m^2/s} [@milo2015]. By the law of Chapter 2, in one minute it wanders a typical distance of
 $$ \sqrt{2Dt} = \sqrt{2 \cdot 10 \cdot 60} \approx \qty{35}{\micro m}, $$
 and it ends up as often behind as ahead. The protein goes nowhere on average. The neutrophil, over the same minute, moves \qty{18}{\micro m} in one chosen direction, and keeps it. A body built of wandering parts has learned to walk in a straight line.
 

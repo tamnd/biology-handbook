@@ -28,6 +28,7 @@ This patch release repairs the figures of five volumes and the statements that w
 - F3: the carbon frame of alanine, the five large groups of glucose, the size of a phosphate group, the step from an aldehyde to an acid, and the arrows of the aldol and imine strips.
 - G1: the age of the mother adds a little to the count of new mutations, one of the sons of Queen Victoria had haemophilia, sterilisation laws in the United States went on after 1945, and the yarrow figure shows measured heights. The drawings of the cross of four, of the snail shells and of gene conversion show the biology right.
 - C1: karyotypes show 46 chromosomes, potassium leaves the cell through its channel, the counts of DNA in Chapters 13 and 14, the signal to the heart in Chapter 12, the Golgi protein of Chapter 8, the potato plot of Chapter 6, and the year of the first adult frogs from moved nuclei in Chapter 16. Drawings are no longer called photographs.
+- C1 Chapters 4, 7 and 10: fifteen links were printed with their brackets, as in "[[Chapter 2>]]", in both languages. They are links now.
 
 ## v0.10.0 (2026-12-28)
 

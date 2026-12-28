@@ -18,7 +18,7 @@ The motors of transport came later. Kinesin was found in 1985, in the giant nerv
 
 ## Where the idea is used
 
-The cytoskeleton gets its full treatment in Volume C3, where the building and tearing down of each thread, and the motors, are the whole subject. The spindle of microtubules that pulls the chromosomes apart returns in [[Chapter 13>]] of this volume. In medicine, drugs that act on microtubules are important: some stop cancer cells dividing by freezing their spindle, and others calm a painful joint by stopping white blood cells crawling to it. Faults in the motors or their cargo can harm the longest nerve cells first, for the reason of @sec:moving-things-inside. And every time a wound heals, cells crawl into the gap by the steps of @sec:how-a-cell-crawls.
+The cytoskeleton gets its full treatment in Volume C3, where the building and tearing down of each thread, and the motors, are the whole subject. The spindle of microtubules that pulls the chromosomes apart returns in Chapter 13 of this volume. In medicine, drugs that act on microtubules are important: some stop cancer cells dividing by freezing their spindle, and others calm a painful joint by stopping white blood cells crawling to it. Faults in the motors or their cargo can harm the longest nerve cells first, for the reason of @sec:moving-things-inside. And every time a wound heals, cells crawl into the gap by the steps of @sec:how-a-cell-crawls.
 
 ## Other books
 
