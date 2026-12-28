@@ -4,6 +4,12 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.10.0 (2026-12-28)
+
+This is the milestone release for Volume F4 Experiments and Statistics. All 16 chapters are written, with their figures, in English and Vietnamese, and the volume passes every check with no fault. The chapters came in pull requests #102 to #116 and #120. Four statements of the volume have a proof on paper and a proof in Lean, in biology-lean v0.10.0.
+
+No second reader has read the volume yet. No person who teaches biology in Vietnamese has read the Vietnamese text, so it is a draft.
+
 ### Added
 
 - Volume F4 Experiments and Statistics now has its skeleton: the volume file, the chapter list of 16 chapters, and the concept promises for the shelf. The volume sits at undergraduate level, year 1, and follows school Volume S25.
