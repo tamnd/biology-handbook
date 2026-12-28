@@ -12,7 +12,7 @@ from bhb.figlib import figure
 XMAX = 90.0
 YMAX = 50.0
 XS = 0.082
-YS = 0.072
+YS = 0.082
 
 
 def px(d):
@@ -28,7 +28,7 @@ def rf(d):
     return 50.0 * (1.0 - math.exp(-0.02 * d))
 
 
-@figure("g1-08-rf-vs-distance", size=(w(0.95), 2.9), aspect="auto",
+@figure("g1-08-rf-vs-distance", size=(w(0.95), 3.4), aspect="equal",
         alt="A curve on a pair of axes. The horizontal axis is the true map distance between two genes, from 0 to 90"
             " map units. The vertical axis is the recombination frequency in per cent, from 0 to 50. A dashed"
             " straight line rises from the origin at 45 degrees, labelled short gaps: frequency equals distance. A"
@@ -40,8 +40,8 @@ def rf_vs_distance(c):
     # axes
     c.segment((px(0), py(0)), (px(XMAX) + 0.3, py(0)), color="ink", width=1.0, arrow="->")
     c.segment((px(0), py(0)), (px(0), py(YMAX) + 0.3), color="ink", width=1.0, arrow="->")
-    c.text((px(XMAX) + 0.3, py(0)), "true map distance (units)", pos="below", size="footnotesize", color="mutedtext")
-    c.text((px(0), py(YMAX) + 0.3), "recombination frequency (per cent)", pos="above",
+    c.text((px(45), py(0) - 0.4), "true map distance (units)", pos="below", size="footnotesize", color="mutedtext")
+    c.text((px(12), py(YMAX) + 0.32), "recombination frequency (per cent)", pos="above",
            size="footnotesize", color="mutedtext")
     for d in (0, 30, 60, 90):
         c.tick((px(d), py(0)), (0, 1))
@@ -56,13 +56,13 @@ def rf_vs_distance(c):
 
     # dashed y = x line, frequency equals distance
     c.segment((px(0), py(0)), (px(50), py(50)), color="muted", width=1.0, dash="dashed")
-    c.text((px(26), py(34)), "short gaps:", pos="center", size="footnotesize", color="mutedtext")
-    c.text((px(30), py(28)), "frequency equals distance", pos="center", size="footnotesize", color="mutedtext")
+    for k, line in enumerate(["short gaps:", "frequency", "equals distance"]):
+        c.text((px(2), py(44 - 3.8 * k)), line, pos="right", size="footnotesize", color="mutedtext")
 
     # the curve
     pts = [(px(d), py(rf(d))) for d in [i * 1.5 for i in range(int(XMAX / 1.5) + 1)]]
     c.spline(pts, color="ink", width=1.3)
 
-    c.text((px(60), py(38)), "double crossovers hide", pos="center", size="footnotesize")
-    c.text((px(62), py(32)), "recombination over long gaps", pos="center", size="footnotesize")
-    c.text((px(12), py(6)), "distances add here", pos="right", size="footnotesize", color="mutedtext")
+    c.text((px(68), py(22)), "double crossovers hide", pos="center", size="footnotesize")
+    c.text((px(68), py(18)), "recombination over long gaps", pos="center", size="footnotesize")
+    c.text((px(14), py(6)), "distances add here", pos="right", size="footnotesize", color="mutedtext")

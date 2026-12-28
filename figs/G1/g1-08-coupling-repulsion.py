@@ -27,16 +27,16 @@ def pair(c, x, top_pair, bottom_pair):
             " dominant on each. Below both, a line reads: same genotype P p L l, two different arrangements.")
 def coupling_repulsion(c):
     # left: coupling
-    c.text((2.3, 5.4), "coupling", pos="center", size="footnotesize")
+    c.text((2.3, 4.85), "coupling", pos="center", size="footnotesize")
     pair(c, 2.3, (("P", True), ("p", False)), (("L", True), ("l", False)))
     c.text((2.3, 2.2), "two dominants together", pos="center", size="footnotesize", color="mutedtext")
 
-    c.segment((5.3, 2.0), (5.3, 5.2), color="light", width=0.8)
+    c.segment((5.1, 2.1), (5.1, 5.0), color="light", width=0.8)
 
     # right: repulsion
-    c.text((7.9, 5.4), "repulsion", pos="center", size="footnotesize")
+    c.text((7.9, 4.85), "repulsion", pos="center", size="footnotesize")
     pair(c, 7.9, (("P", True), ("p", False)), (("l", False), ("L", True)))
     c.text((7.9, 2.2), "one dominant on each", pos="center", size="footnotesize", color="mutedtext")
 
-    c.text((5.1, 1.1), "same genotype P p L l, two different arrangements", pos="center",
+    c.text((5.1, 1.5), "same genotype P p L l, two different arrangements", pos="center",
            size="footnotesize", color="mutedtext")

@@ -62,7 +62,7 @@ def blob(c, x, y, r=0.26, fill=WHITE, label=None, dy=0.0):
     c.circle((x, y), r, color="ink", width=1.1, fill=fill)
     if label:
         for k, line in enumerate(label):
-            c.text((x, y - r - 0.16 - 0.3 * k + dy), line, pos="below", size="footnotesize")
+            c.text((x, y - r - 0.1 - 0.22 * k + dy), line, pos="below", size="footnotesize")
 
 
 def step(c, x0, x1, y, over=None, under=None):

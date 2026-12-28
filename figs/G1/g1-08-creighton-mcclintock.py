@@ -27,7 +27,7 @@ def rod(c, y, left_knob, right_block, gene_a, gene_b):
     c.text((xb, y - 0.22), gene_b, pos="below", size="footnotesize")
 
 
-@figure("g1-08-creighton-mcclintock", size=(w(1), 3.5), aspect="auto",
+@figure("g1-08-creighton-mcclintock", size=(w(1), 3.5), aspect="equal",
         alt="Three chromosomes drawn as rods, each standing for one copy of maize chromosome 9. At the top, two"
             " parental chromosomes. The first has a round knob at its left end, carries marks for coloured and waxy"
             " along it, and has a short extra block at its right end for the piece of chromosome 8. The second is"
@@ -37,19 +37,19 @@ def rod(c, y, left_knob, right_block, gene_a, gene_b):
             " combination. A note reads: the recombinant kept the knob but lost the extra piece, so the visible"
             " marker changed hands with the genes.")
 def creighton_mcclintock(c):
-    c.text((XL - 0.6, 5.3), "parental chromosomes", pos="right", size="footnotesize", color="mutedtext")
-    rod(c, 4.7, left_knob=True, right_block=True, gene_a="coloured", gene_b="waxy")
-    c.text((XL - 0.5, 4.7), "knob", pos="left", size="footnotesize", color="mutedtext")
-    c.text((XR + 0.5, 4.7), "piece of chr 8", pos="right", size="footnotesize", color="mutedtext")
-    rod(c, 3.6, left_knob=False, right_block=False, gene_a="colourless", gene_b="normal")
+    c.text((XL - 0.6, 4.85), "parental chromosomes", pos="right", size="footnotesize", color="mutedtext")
+    rod(c, 4.4, left_knob=True, right_block=True, gene_a="coloured", gene_b="waxy")
+    c.text((XL - 0.5, 4.4), "knob", pos="left", size="footnotesize", color="mutedtext")
+    c.text((XR + 0.5, 4.4), "piece of chr 8", pos="right", size="footnotesize", color="mutedtext")
+    rod(c, 3.55, left_knob=False, right_block=False, gene_a="colourless", gene_b="normal")
 
-    c.arrow((XL - 0.2, 3.1), (XL - 0.2, 2.1), color="ink", width=1.1)
-    c.text((XL + 0.0, 2.6), "crossover between the genes", pos="right", size="footnotesize")
+    c.arrow((XL - 0.2, 3.1), (XL - 0.2, 2.35), color="ink", width=1.1)
+    c.text((XL + 0.0, 2.72), "crossover between the genes", pos="right", size="footnotesize")
 
-    c.text((XL - 0.6, 2.0), "recombinant", pos="right", size="footnotesize", color="accent")
-    rod(c, 1.4, left_knob=True, right_block=False, gene_a="coloured", gene_b="normal")
+    c.text((XL - 0.6, 2.15), "recombinant", pos="right", size="footnotesize", color="accent")
+    rod(c, 1.75, left_knob=True, right_block=False, gene_a="coloured", gene_b="normal")
 
-    c.text((4.2, 0.4), "the recombinant kept the knob but lost the extra piece,", pos="center",
+    c.text((4.2, 1.0), "the recombinant kept the knob but lost the extra piece,", pos="center",
            size="footnotesize", color="mutedtext")
-    c.text((4.2, 0.0), "so the visible marker changed hands with the genes", pos="center",
+    c.text((4.2, 0.72), "so the visible marker changed hands with the genes", pos="center",
            size="footnotesize", color="mutedtext")

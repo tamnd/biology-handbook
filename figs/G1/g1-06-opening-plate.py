@@ -16,7 +16,7 @@ _F2 = [
 ]
 
 
-@figure("g1-06-opening-plate", size=(w(1), 3.1), aspect="equal",
+@figure("g1-06-opening-plate", size=(w(1), 3.5), aspect="equal",
         alt="Three rows of sweet pea flowers joined by lines that run from parents down to offspring. The top row has"
             " two parents: on the left a white flower, on the right a white flower, with a cross sign between them."
             " The middle row is the first generation, three flowers, every one purple. The bottom row is the second"
@@ -32,10 +32,10 @@ def opening_plate(c):
     f1 = [3.3, 6.0, 8.7]
     for x in f1:
         petal_flower(c, x, mid, r=0.34, fill=PURPLE)
-    c.text((10.3, mid), "all purple", pos="left", size="footnotesize", color="mutedtext")
+    c.text((9.4, mid), "all purple", pos="right", size="footnotesize", color="mutedtext")
 
     # the second generation, a four by four block
-    x0, y0, dx = 3.6, 2.2, 0.82
+    x0, y0, dx = 4.77, 2.2, 0.82
     for i, row in enumerate(_F2):
         for j, purple in enumerate(row):
             petal_flower(c, x0 + j * dx, y0 - i * dx, r=0.22, fill=PURPLE if purple else WHITE)
@@ -43,9 +43,9 @@ def opening_plate(c):
 
     # the lines that join parents to offspring
     lw, col = 0.8, "muted"
-    c.segment((4.0, top - 0.95), (8.0, top - 0.95), color=col, width=lw)
-    c.segment((6.0, top - 0.95), (6.0, mid + 0.65), color=col, width=lw)
+    c.segment((4.0, top - 1.05), (8.0, top - 1.05), color=col, width=lw)
+    c.segment((6.0, top - 1.05), (6.0, mid + 0.65), color=col, width=lw)
     c.segment((f1[0], mid + 0.65), (f1[-1], mid + 0.65), color=col, width=lw)
     for x in f1:
-        c.segment((x, mid + 0.65), (x, mid + 0.42), color=col, width=lw)
-    c.segment((6.0, mid - 0.55), (6.0, y0 + dx * 0.5 + 0.45), color=col, width=lw)
+        c.segment((x, mid + 0.65), (x, mid + 0.54), color=col, width=lw)
+    c.segment((6.0, mid - 0.55), (6.0, y0 + 0.5), color=col, width=lw)

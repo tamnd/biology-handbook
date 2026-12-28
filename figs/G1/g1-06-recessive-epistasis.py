@@ -6,7 +6,7 @@ yellow.
 """
 
 from _g1_06 import BLACK, BROWN, CODE, YELLOW, blob, combine, square, w  # noqa: F401
-from bhb.figlib import figure
+from bhb.figlib import figure, tint
 
 _GAMETES = ["BE", "Be", "bE", "be"]
 
@@ -21,15 +21,18 @@ _GAMETES = ["BE", "Be", "bE", "be"]
 def recessive_epistasis(c):
     # left: the pathway, drawn top to bottom
     xp, ys = 0.95, [3.0, 1.9, 0.8]
-    blob(c, xp, ys[0], r=0.26, fill="white", label=["start"])
-    blob(c, xp, ys[1], r=0.26, fill=YELLOW, label=["dark", "pigment"])
-    blob(c, xp, ys[2], r=0.26, fill=BLACK, label=["black or", "brown"])
+    blob(c, xp, ys[0], r=0.26, fill="white")
+    blob(c, xp, ys[1], r=0.26, fill=tint("ink", 0.35))
+    blob(c, xp, ys[2], r=0.26, fill=BLACK)
+    for y, words in zip(ys, (["start"], ["dark", "pigment"], ["black or", "brown"])):
+        for k, line in enumerate(words):
+            c.text((xp - 0.34, y + 0.11 * (len(words) - 1) - 0.22 * k), line, pos="left", size="footnotesize")
     for (y0, y1, over) in [(ys[0], ys[1], ("gene E:", "switch on")), (ys[1], ys[2], ("gene B:", "set shade"))]:
-        c.arrow((xp, y0 - 0.3), (xp, y1 + 0.42), color="muted", width=1.0)
+        c.arrow((xp, y0 - 0.3), (xp, y1 + 0.32), color="muted", width=1.0)
         ym = (y0 + y1) / 2
-        c.text((xp + 0.45, ym + 0.12), over[0], pos="right", size="footnotesize", color="mutedtext")
-        c.text((xp + 0.45, ym - 0.14), over[1], pos="right", size="footnotesize", color="mutedtext")
-    c.text((xp, 0.1), "if $ee$: switch off, yellow", pos="center", size="footnotesize", color="mutedtext", math=True)
+        c.text((xp + 0.25, ym + 0.12), over[0], pos="right", size="footnotesize", color="mutedtext")
+        c.text((xp + 0.25, ym - 0.14), over[1], pos="right", size="footnotesize", color="mutedtext")
+    c.text((xp, 0.3), "if $ee$: switch off, yellow", pos="center", size="footnotesize", color="mutedtext")
 
     # right: the square
     contents, fills = [], {}

@@ -23,9 +23,8 @@ def pathway(c):
     for (x0, x1, gene, bad) in [(xs[0], xs[1], "C", "cc"), (xs[1], xs[2], "P", "pp")]:
         c.arrow((x0 + 0.38, y), (x1 - 0.38, y), color="muted", width=1.0)
         xm = (x0 + x1) / 2
-        c.text((xm, y + 0.42), "$%s$" % gene, pos="center", size="footnotesize", math=True)
+        c.text((xm, y + 0.38), "$%s$" % gene, pos="center", size="footnotesize", math=True)
         c.text((xm, y + 0.18), "enzyme", pos="center", size="footnotesize", color="mutedtext")
-        c.text((xm, y - 0.2), "if $%s$, fails" % bad, pos="center", size="footnotesize", color="mutedtext",
-               math=True)
+        c.text((xm, y - 0.2), "if $%s$, fails" % bad, pos="center", size="footnotesize", color="mutedtext")
     c.text((2.75, 0.2), "A block at either step leaves the flower white.", pos="center", size="footnotesize",
            color="mutedtext")

@@ -48,7 +48,7 @@ def one_gene_or_two_across_scales(c):
     for k in range(13):
         x = 1.1 + k * 0.19
         c.segment((x, 4.42), (x, 4.58), color="muted", width=0.6)
-    c.brace((1.0, 4.34), (3.4, 4.34), "", math=False)
+    c.brace((1.0, 4.24), (3.4, 4.24), "", math=False)
     label(3.7, 4.5, "the cistron", "one gene, one product")
 
     # level 4: the map, several cistrons in a row

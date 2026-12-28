@@ -17,7 +17,7 @@ def gamete(c, x, y, top, bot):
     c.rounded_rect(x - 0.09, y - 0.46, x + 0.09, y + 0.46, 0.09, color="ink", width=0.9)
     dot(c, x, y + 0.24, tf, r=0.06)
     dot(c, x, y - 0.24, bf, r=0.06)
-    c.text((x, y + 0.68), tl + bl, pos="above", size="footnotesize")
+    c.text((x, y + 0.52), tl + bl, pos="above", size="footnotesize")
 
 
 def parent_pair(c, x, y, crossed):
@@ -35,11 +35,11 @@ def parent_pair(c, x, y, crossed):
     c.text((x - 0.52, y - 0.24), "L", pos="left", size="footnotesize")
     c.text((x + 0.52, y - 0.24), "l", pos="right", size="footnotesize")
     if crossed:
-        c.segment((x - 0.3, y + 0.02), (x + 0.3, y - 0.14), color="muted", width=1.1)
-        c.segment((x + 0.3, y + 0.02), (x - 0.3, y - 0.14), color="muted", width=1.1)
+        c.segment((x - 0.3, y + 0.1), (x + 0.3, y - 0.1), color="muted", width=1.1)
+        c.segment((x + 0.3, y + 0.1), (x - 0.3, y - 0.1), color="muted", width=1.1)
 
 
-@figure("g1-08-crossing-over", size=(w(1), 3.6), aspect="auto",
+@figure("g1-08-crossing-over", size=(w(1), 3.6), aspect="equal",
         alt="Two rows showing meiosis of a dihybrid in coupling. The top row, headed no crossover, shows a pair of"
             " homologous chromosomes: one carries P above L as filled dots, the other carries p above l as open"
             " dots. An arrow leads to two gametes, P L and p l, labelled parental. The bottom row, headed crossover"
@@ -48,12 +48,12 @@ def parent_pair(c, x, y, crossed):
             " recombinant. A note reads: the exchange swaps the lower allele.")
 def crossing_over(c):
     # top row: no crossover
-    c.text((1.9, 3.55), "no crossover", pos="center", size="footnotesize", color="mutedtext")
-    parent_pair(c, 1.9, 2.6, crossed=False)
-    c.arrow((3.0, 2.6), (4.2, 2.6), color="ink", width=1.0)
-    gamete(c, 5.1, 2.6, ("P", True), ("L", True))
-    gamete(c, 6.1, 2.6, ("p", False), ("l", False))
-    c.text((5.6, 1.75), "parental", pos="center", size="footnotesize")
+    c.text((1.9, 3.25), "no crossover", pos="center", size="footnotesize", color="mutedtext")
+    parent_pair(c, 1.9, 2.3, crossed=False)
+    c.arrow((3.0, 2.3), (4.2, 2.3), color="ink", width=1.0)
+    gamete(c, 5.1, 2.3, ("P", True), ("L", True))
+    gamete(c, 6.1, 2.3, ("p", False), ("l", False))
+    c.text((5.6, 1.6), "parental", pos="center", size="footnotesize")
 
     # bottom row: crossover between the genes
     c.text((1.9, 0.9), "crossover between the genes", pos="center", size="footnotesize", color="mutedtext")
@@ -63,8 +63,8 @@ def crossing_over(c):
     gamete(c, 6.1, 0.0, ("p", False), ("l", False))
     gamete(c, 7.5, 0.0, ("P", True), ("l", False))
     gamete(c, 8.5, 0.0, ("p", False), ("L", True))
-    c.text((5.6, -0.85), "parental", pos="center", size="footnotesize")
-    c.text((8.0, -0.85), "recombinant", pos="center", size="footnotesize", color="accent")
+    c.text((5.6, -0.7), "parental", pos="center", size="footnotesize")
+    c.text((8.0, -0.7), "recombinant", pos="center", size="footnotesize", color="accent")
 
-    c.text((5.0, -1.7), "the exchange swaps the lower allele", pos="center",
+    c.text((5.0, -1.2), "the exchange swaps the lower allele", pos="center",
            size="footnotesize", color="mutedtext")

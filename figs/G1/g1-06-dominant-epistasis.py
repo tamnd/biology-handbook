@@ -26,15 +26,14 @@ def dominant_epistasis(c):
     blob(c, xs[1], y, r=0.26, fill=YELLOW, label=["yellow or", "green"])
     c.arrow((xs[0] + 0.32, y), (xs[1] - 0.32, y), color="muted", width=1.0)
     xm = (xs[0] + xs[1]) / 2
-    c.text((xm, y + 0.42), "gene Y", pos="center", size="footnotesize", color="mutedtext")
-    c.text((xm, y + 0.18), "$Y\\_$ yellow, $yy$ green", pos="center", size="footnotesize", color="mutedtext",
-           math=True)
+    for k, line in enumerate(["gene Y:", "$Y\\_$ yellow", "$yy$ green"]):
+        c.text((xm, y - 0.3 - 0.22 * k), line, pos="center", size="footnotesize", color="mutedtext")
     # the blocker from gene W, a down arrow ending in a cross on the step
     c.text((xm, y + 1.25), "gene W: blocker", pos="center", size="footnotesize", color="mutedtext")
     c.arrow((xm, y + 1.05), (xm, y + 0.16), color="accent", width=1.0)
     c.segment((xm - 0.12, y - 0.12), (xm + 0.12, y + 0.12), color="accent", width=1.2)
     c.segment((xm - 0.12, y + 0.12), (xm + 0.12, y - 0.12), color="accent", width=1.2)
-    c.text((xm, 0.2), "any $W$: white", pos="center", size="footnotesize", color="mutedtext", math=True)
+    c.text((xm, 0.4), "any $W$: white", pos="center", size="footnotesize", color="mutedtext")
 
     # right: the square
     contents, fills = [], {}
