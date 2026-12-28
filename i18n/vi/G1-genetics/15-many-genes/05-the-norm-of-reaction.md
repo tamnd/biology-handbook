@@ -1,7 +1,7 @@
 ---
 title: Mức phản ứng
 source: content/G1-genetics/15-many-genes/05-the-norm-of-reaction.md
-source_hash: d6691105
+source_hash: c9beb972
 translator: agent:g1-c1-15
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Nghiên cứu rõ nhất về một mức phản ứng được làm không ph�
 
 @fig:g1-15-norm-of-reaction vẽ kết quả thành ba mức phản ứng, một đường cong cho mỗi ba kiểu gene, với độ cao dọc theo đáy và chiều cao lên bên cạnh. Các đường cong không phẳng, nên mỗi kiểu gene đáp lại độ cao của nó. Các đường cong không song song, và chúng cắt nhau, nên khoảng cách giữa các kiểu gene đổi theo độ cao và thậm chí đảo ngược. Sự cắt nhau là cốt lõi của vấn đề. Khi các mức phản ứng cắt nhau, không có kiểu gene nào tốt nhất và không môi trường nào tốt nhất; câu trả lời phụ thuộc vào cặp ghép.
 
-::: figure fig:g1-15-norm-of-reaction {fig=g1-15-norm-of-reaction width=0.95 alt="Một đồ thị đường. Trục đáy chạy từ độ cao thấp qua giữa đến cao; trục cạnh là chiều cao cây, từ thấp đến cao. Ba đường, một đường cho mỗi ba kiểu gene, chạy ngang qua đồ thị với một điểm được đánh dấu ở mỗi độ cao. Kiểu gene vùng thấp bắt đầu cao ở độ cao thấp và rơi dốc xuống thấp ở độ cao cao. Kiểu gene vùng núi bắt đầu thấp ở độ cao thấp và vẫn thấp nhưng tụt ít nhất, nên nó kết thúc cao nhất trong ba ở độ cao cao. Kiểu gene giữa chạy giữa chúng và cắt cả hai. Các đường cắt nhau gần độ cao giữa, nên không đường nào cao nhất suốt cả chiều ngang. Một ghi chú ghi các đường cắt nhau: không kiểu gene nào cao nhất ở mọi nơi. Các chiều cao là một minh hoạ dựng ra của khuôn mẫu Clausen, Keck và Hiesey báo cáo."}
+::: figure fig:g1-15-norm-of-reaction {fig=g1-15-norm-of-reaction width=0.95 alt="Một đồ thị đường. Trục đáy chạy từ độ cao thấp qua giữa đến cao; trục cạnh là chiều cao cây, từ thấp đến cao. Ba đường, một đường cho mỗi ba kiểu gene, chạy ngang qua đồ thị với một điểm được đánh dấu ở mỗi độ cao. Kiểu gene vùng thấp bắt đầu cao ở độ cao thấp và rơi dốc xuống thấp ở độ cao cao. Kiểu gene vùng núi bắt đầu thấp nhất ở độ cao thấp và tăng dần về phía độ cao cao, nơi nó cao nhất trong ba. Kiểu gene giữa bắt đầu ở giữa hai kiểu kia, thấp nhất ở độ cao giữa, kết thúc ở giữa hai kiểu kia, và cắt cả hai. Các đường cắt nhau gần độ cao giữa, nên không đường nào cao nhất suốt cả chiều ngang. Một ghi chú ghi các đường cắt nhau: không kiểu gene nào cao nhất ở mọi nơi. Các chiều cao là một minh hoạ dựng ra của khuôn mẫu Clausen, Keck và Hiesey báo cáo."}
 Ba mức phản ứng cho chiều cao cây theo độ cao, vẽ để cho thấy khuôn mẫu mà cỏ thi đã cho. Mỗi kiểu gene đổi chiều cao theo độ cao, nên không đường cong nào phẳng. Các đường cong cắt nhau, nên kiểu gene cao nhất ở thấp không phải là cao nhất ở cao. Các chiều cao chính xác ở đây là một minh hoạ dựng ra; khuôn mẫu cắt nhau là kết quả được báo cáo [@clausen1948].
 :::
 

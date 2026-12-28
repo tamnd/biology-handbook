@@ -22,14 +22,15 @@ def draw_line(c, ys, color, label):
 
 
 @figure("g1-15-norm-of-reaction", size=(w(0.95), 3.2), aspect="auto",
-        alt="A line graph. The bottom axis runs from low through middle to high altitude; the side axis is plant"
-            " height, from short to tall. Three lines, one for each of three genotypes, run across the graph with a"
-            " marked point at each altitude. The lowland genotype starts tall at low altitude and falls steeply to"
-            " short at high altitude. The alpine genotype starts short at low altitude and stays short but dips least,"
-            " so it ends up the tallest of the three at high altitude. The middle genotype runs between them and"
-            " crosses both. The lines cross near the middle altitude, so no one line is highest all the way across. A"
-            " note reads the lines cross: no genotype is tallest everywhere. The heights are a worked illustration of"
-            " the pattern Clausen, Keck and Hiesey reported.")
+        alt="A line graph. The bottom axis runs from low through middle to high altitude; the side axis is"
+            " plant height, from short to tall. Three lines, one for each of three genotypes, run across the"
+            " graph with a marked point at each altitude. The lowland genotype starts tall at low altitude and"
+            " falls steeply to short at high altitude. The alpine genotype starts the shortest at low altitude"
+            " and rises towards high altitude, where it is the tallest of the three. The middle genotype starts"
+            " between them, is the shortest at middle altitude, ends between them, and crosses both. The lines"
+            " cross near the middle altitude, so no one line is highest all the way across. A note reads the"
+            " lines cross: no genotype is tallest everywhere. The heights are a worked illustration of the"
+            " pattern Clausen, Keck and Hiesey reported.")
 def norm_of_reaction(c):
     # axes
     c.segment((1.2, YBASE), (10.2, YBASE), color="ink", width=1.0)
@@ -45,5 +46,5 @@ def norm_of_reaction(c):
     draw_line(c, MIDDLE, "muted", "middle")
     draw_line(c, ALPINE, "ink", "alpine")
 
-    c.text((5.0, YBASE + 5.6), "the lines cross: no genotype is tallest everywhere", pos="center",
+    c.text((5.9, YBASE + 5.6), "the lines cross: no genotype is tallest everywhere", pos="center",
            size="footnotesize", color="mutedtext")

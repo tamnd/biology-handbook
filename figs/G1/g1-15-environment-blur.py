@@ -42,7 +42,7 @@ def environment_blur(c):
     pos2 = [cx + (k - 2) * 0.42 for k in range(5)]
     for x, v in zip(pos2, COUNTS):
         c.spline(bump(cx, x, 0.3, PEAK * v / top, x - 0.9, x + 0.9), color="muted", width=1.0)
-    c.segment((cx - 1.6, BASE), (cx + 1.6, BASE), color="ink", width=1.0)
+    c.segment((cx - 1.75, BASE), (cx + 1.75, BASE), color="ink", width=1.0)
     c.text((cx, 3.4), "each class spread by the conditions", pos="center", size="footnotesize")
 
     # panel 3: the sum, one smooth curve
@@ -59,5 +59,5 @@ def environment_blur(c):
 
     c.arrow((4.0, 2.0), (4.7, 2.0), color="muted", width=1.0)
     c.arrow((8.4, 2.0), (9.1, 2.0), color="muted", width=1.0)
-    c.text((6.4, 0.3), "genes set the classes; the conditions smooth them into a curve", pos="center",
+    c.text((6.4, 0.55), "genes set the classes; the conditions smooth them into a curve", pos="center",
            size="footnotesize", color="mutedtext")

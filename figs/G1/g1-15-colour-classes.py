@@ -46,6 +46,6 @@ def draw_chart(c, cx, title, counts, curve=False):
 def colour_classes(c):
     for cx, title, counts in CHARTS:
         draw_chart(c, cx, title, counts, curve=(title == "three genes"))
-    c.arrow((0.6, -0.15), (12.6, -0.15), color="muted", width=1.0)
-    c.text((6.4, -0.3), "more genes, finer steps, nearer a smooth curve", pos="below",
+    c.arrow((0.9, 0.3), (12.3, 0.3), color="muted", width=1.0)
+    c.text((6.4, 0.15), "more genes, finer steps, nearer a smooth curve", pos="below",
            size="footnotesize", color="mutedtext")
