@@ -1,7 +1,7 @@
 ---
 title: Kích thước và nhịp độ
 source: content/F1-biology-by-the-numbers/15-size-and-pace/index.md
-source_hash: 23ee1a9a
+source_hash: 57a74ecc
 translator: agent:f1-ch15
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Hãy trả lời năm câu hỏi này trước. Nếu một câu trả lời kh�
 
 Đường đi qua chương nằm trong @fig:f1-15-chapter-map. Nó bắt đầu với công cụ, đường log-log và độ dốc của nó, rồi đặt công suất nghỉ của các loài thú theo khối lượng của chúng và đọc độ dốc khỏi đường. Hai chặng tiếp theo cân chính độ dốc ấy: giá trị ba phần tư mà Kleiber tìm ra, và giá trị hai phần ba mà quy tắc bề mặt tiên đoán, một cuộc tranh luận vẫn còn bỏ ngỏ. Chặng thứ năm đọc nhịp độ của đời sống khỏi độ dốc, và chặng cuối dọn sạch những lỗi thường gặp.
 
-::: figure fig:f1-15-chapter-map {fig=f1-15-chapter-map width=0.95 alt="A path with six stops, left to right, each with a number and a small icon. One, reading a log-log line, two sloping axes with a straight line. Two, the rate against mass, a dot climbing with size. Three, the three-quarter slope, a line marked three over four. Four, the two-thirds debate, two lines splitting apart. Five, the pace of life, a heart and a clock. Six, wrong ideas to watch for, a warning triangle. The first stop gives the tool, the next three read and weigh the slope, the fifth reads the pace, and the last gives the cautions."}
+::: figure fig:f1-15-chapter-map {fig=f1-15-chapter-map width=0.95 alt="A path with six stops, in two rows, each read from left to right, each with a number and a small icon. One, reading a log-log line, two sloping axes with a straight line. Two, the rate against mass, a dot climbing with size. Three, the three-quarter slope, a line marked three over four. Four, the two-thirds debate, two lines splitting apart. Five, the pace of life, a heart and a clock. Six, wrong ideas to watch for, a warning triangle. The first stop gives the tool, the next three read and weigh the slope, the fifth reads the pace, and the last gives the cautions."}
 Sáu chặng, theo thứ tự bạn gặp. Bạn học đọc một luật lũy thừa khỏi một đường ở @sec:reading-a-log-log-line, đặt công suất nghỉ theo khối lượng ở @sec:the-rate-against-mass, gặp độ dốc ba phần tư ở @sec:the-three-quarter-slope, cân nó với độ dốc hai phần ba ở @sec:the-two-thirds-debate, đọc nhịp độ của đời sống ở @sec:the-pace-of-life, và dọn sạch những ý sai ở @sec:size-and-pace-wrong-ideas.
 :::
 

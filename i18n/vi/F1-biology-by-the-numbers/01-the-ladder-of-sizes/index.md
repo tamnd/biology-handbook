@@ -1,7 +1,7 @@
 ---
 title: Thang kích thước
 source: content/F1-biology-by-the-numbers/01-the-ladder-of-sizes/index.md
-source_hash: 11fa1bc8
+source_hash: 82eafa5d
 translator: agent:f1-ch01
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Hãy trả lời năm câu hỏi này trước. Nếu một câu trả lời ch�
 
 Đường đi qua chương nằm trong @fig:f1-01-chapter-map. Bốn điểm dừng đầu dựng nên phương pháp, mỗi lần một công cụ. Hai điểm cuối ghép cả cái thang lại với nhau và làm rõ các lỗi thường gặp.
 
-::: figure fig:f1-01-chapter-map {fig=f1-01-chapter-map width=0.9 alt="Một con đường với sáu điểm dừng, từ trái sang phải, mỗi điểm có một con số và một biểu tượng nhỏ. Một, vòng dạo kích thước, một cái thang nhỏ. Hai, lũy thừa của mười, dấu nhân mười. Ba, một tế bào lớn bao nhiêu, một tế bào tròn có nhân. Bốn, đọc một kích thước ra từ một bức tranh, một cái thước ngắn. Năm, kích thước qua các thang, một cái thang cao. Sáu, các lỗi cần để ý, một tam giác cảnh báo. Bốn điểm đầu dựng nên phương pháp; hai điểm cuối ghép cả cái thang lại với nhau và làm rõ các lỗi thường gặp."}
+::: figure fig:f1-01-chapter-map {fig=f1-01-chapter-map width=0.9 alt="Một con đường với sáu điểm dừng, xếp thành hai hàng, mỗi hàng đọc từ trái sang phải, mỗi điểm có một con số và một biểu tượng nhỏ. Một, vòng dạo kích thước, một cái thang nhỏ. Hai, lũy thừa của mười, dấu nhân mười. Ba, một tế bào lớn bao nhiêu, một tế bào tròn có nhân. Bốn, đọc một kích thước ra từ một bức tranh, một cái thước ngắn. Năm, kích thước qua các thang, một cái thang cao. Sáu, các lỗi cần để ý, một tam giác cảnh báo. Bốn điểm đầu dựng nên phương pháp; hai điểm cuối ghép cả cái thang lại với nhau và làm rõ các lỗi thường gặp."}
 Sáu điểm dừng, theo thứ tự bạn gặp chúng. Bạn leo lên cái thang ở @sec:the-tour-of-sizes, học đếm theo mười ở @sec:powers-of-ten, gặp kích thước của một tế bào ở @sec:how-big-is-a-cell, đọc một kích thước ra từ một bức tranh ở @sec:read-a-size-off-a-picture, và gom tất cả lại ở @sec:sizes-across-scales và @sec:sizes-wrong-ideas.
 :::
 

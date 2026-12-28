@@ -1,7 +1,7 @@
 ---
 title: Tăng trưởng
 source: content/F1-biology-by-the-numbers/12-growth/index.md
-source_hash: c9db1d25
+source_hash: fad15ac4
 translator: agent:f1-ch12
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Hãy trả lời năm câu hỏi này trước. Nếu một câu trả lời kh�
 
 Lối đi qua chương ở @fig:f1-12-chapter-map. Hai chặng đầu đặt ra câu hỏi và cố định số học của nhân đôi. Chặng thứ ba làm phép tính chủ đạo, một con vi khuẩn lên khối lượng Trái Đất. Chặng thứ tư xoay câu hỏi lại và hỏi vì sao nó không bao giờ xảy ra. Hai chặng cuối nối thời gian nhân đôi với một tốc độ tăng trưởng và làm sáng tỏ các lỗi thường gặp.
 
-::: figure fig:f1-12-chapter-map {fig=f1-12-chapter-map width=0.9 alt="Một lối đi với sáu chặng, từ trái sang phải, mỗi chặng có một số và một hình nhỏ. Một, câu hỏi hai ngày, một con vi khuẩn bên cạnh một quả cầu. Hai, nhân đôi nghĩa là gì, hai tế bào tách thành bốn. Ba, 132 lần nhân đôi, một cái thang cao của các mũi tên. Bốn, vì sao nó không bao giờ xảy ra, một cái bình với một đường mức và một dấu cảnh báo. Năm, thời gian nhân đôi và tốc độ, một cái đồng hồ với một đường cong. Sáu, các ý sai cần để ý, một tam giác cảnh báo. Ba chặng đầu dựng nên phép tính mất kiểm soát, chặng thứ tư chặn nó lại, và hai chặng cuối cho công cụ và các lời cảnh báo."}
+::: figure fig:f1-12-chapter-map {fig=f1-12-chapter-map width=0.9 alt="Một lối đi với sáu chặng, xếp thành hai hàng, mỗi hàng đọc từ trái sang phải, mỗi chặng có một số và một hình nhỏ. Một, câu hỏi hai ngày, một con vi khuẩn bên cạnh một quả địa cầu. Hai, nhân đôi nghĩa là gì, hai tế bào tách thành bốn. Ba, 132 lần nhân đôi, một cái thang cao của các mũi tên. Bốn, vì sao nó không bao giờ xảy ra, một cái bình với một đường mức và một dấu cảnh báo. Năm, thời gian nhân đôi và tốc độ, một cái đồng hồ với một đường cong. Sáu, các ý sai cần để ý, một tam giác cảnh báo. Ba chặng đầu dựng nên phép tính mất kiểm soát, chặng thứ tư chặn nó lại, và hai chặng cuối cho công cụ và các lời cảnh báo."}
 Sáu chặng, theo thứ tự bạn gặp chúng. Bạn gặp câu hỏi ở @sec:the-two-day-question, cố định số học của nhân đôi ở @sec:what-doubling-means, làm phép tính chủ đạo ở @sec:the-132-doublings, thấy vì sao nó không bao giờ xảy ra ở @sec:why-it-never-happens, nối thời gian nhân đôi với một tốc độ tăng trưởng ở @sec:doubling-time-and-rate, và làm sáng tỏ các ý sai ở @sec:growth-wrong-ideas.
 :::
 

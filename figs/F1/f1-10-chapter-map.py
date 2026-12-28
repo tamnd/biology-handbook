@@ -1,32 +1,41 @@
 """F1, Chapter 10, fig:chapter-map. The path of the chapter: from the resting power of a person and the food that
-
 feeds it, through the power for each kilogram and where it goes among the organs, to power across the range of life
 and the wrong ideas to watch for.
 """
 
-from _f1_10 import CODE, w  # noqa: F401
-from bhb.figlib import figure, tint
+from _f1_10 import w
+from _f1_map import path_map, warning
+from bhb.figlib import figure
 
 
 def glow_person(c, x, y, s=0.16):
-    c.circle((x, y), s * 1.5, width=0.5, color="muted")
-    c.circle((x - s * 0.3, y + s * 0.5), s * 0.3, width=0.9)
-    c.segment((x - s * 0.3, y + s * 0.2), (x - s * 0.3, y - s * 0.6), width=0.9)
-    c.circle((x + s * 0.7, y + s * 0.1), s * 0.32, width=0.9)
+    px, bx = x - s * 0.55, x + s * 0.55
+    c.circle((px, y + s * 0.62), s * 0.24, width=0.9)                                        # the person
+    c.segment((px, y + s * 0.38), (px, y - s * 0.3), width=0.9)
+    c.segment((px - s * 0.3, y + s * 0.15), (px + s * 0.3, y + s * 0.15), width=0.9)
+    for dx in (-0.22, 0.22):
+        c.segment((px, y - s * 0.3), (px + s * dx, y - s * 0.85), width=0.9)
+    c.circle((bx, y + s * 0.1), s * 0.3, width=0.9)                                          # the bulb and its rays
+    c.rounded_rect(bx - s * 0.12, y - s * 0.42, bx + s * 0.12, y - s * 0.2, s * 0.03, width=0.7)
+    for a, b in ((0.42, 0.0), (0.3, 0.3), (0.0, 0.42), (-0.3, 0.3), (-0.42, 0.0)):
+        c.segment((bx + s * a, y + s * (0.1 + b)), (bx + s * 1.4 * a, y + s * (0.1 + 1.4 * b)), width=0.6)
 
 
-def plate_flame(c, x, y, s=0.16):
-    c.segment((x - s, y - s * 0.6), (x + s, y - s * 0.6), width=1.0)
-    c.path([(x, y + s * 0.8), (x + s * 0.4, y - s * 0.3), (x - s * 0.4, y - s * 0.3), (x, y + s * 0.8)],
-           width=0.9, closed=True)
+def plate_flame(c, x, y):
+    c.segment((-0.16, -0.08), (0.16, -0.08), width=1.0)
+    c.segment((-0.16, -0.08), (-0.08, -0.13), width=1.0)
+    c.segment((-0.08, -0.13), (0.08, -0.13), width=1.0)
+    c.segment((0.08, -0.13), (0.16, -0.08), width=1.0)
+    c.spline([(0.01, 0.16), (0.03, 0.08), (0.08, 0.02), (0.05, -0.05), (-0.05, -0.05), (-0.08, 0.01), (-0.04, 0.07)],
+             color="accent", width=1.0, closed=True)
 
 
-def weight_sun(c, x, y, s=0.16):
-    c.rounded_rect(x - s, y - s * 0.6, x - s * 0.1, y + s * 0.3, s * 0.12, width=0.9)
-    c.circle((x + s * 0.6, y + s * 0.1), s * 0.4, width=0.9)
-    for dx, dy in ((0.9, 0), (0.6, 0.6), (0.6, -0.6)):
-        c.segment((x + s * (0.6 + 0.45 * dx), y + s * (0.1 + 0.45 * dy)),
-                  (x + s * (0.6 + 0.75 * dx), y + s * (0.1 + 0.75 * dy)), width=0.7)
+def weight_sun(c, x, y):
+    c.path([(-0.18, -0.09), (-0.03, -0.09), (-0.055, 0.03), (-0.155, 0.03)], width=0.9, closed=True)
+    c.circle((-0.105, 0.055), 0.025, width=0.8)
+    c.circle((0.1, 0.0), 0.05, color="accent", width=0.9)
+    for dx, dy in ((1, 0), (0.7, 0.7), (0, 1), (-0.7, 0.7), (-1, 0), (-0.7, -0.7), (0, -1), (0.7, -0.7)):
+        c.segment((0.1 + 0.07 * dx, 0.07 * dy), (0.1 + 0.1 * dx, 0.1 * dy), color="accent", width=0.7)
 
 
 def body_organs(c, x, y, s=0.16):
@@ -37,39 +46,27 @@ def body_organs(c, x, y, s=0.16):
 
 
 def mouse_elephant(c, x, y, s=0.16):
-    c.circle((x - s * 0.7, y - s * 0.3), s * 0.22, width=0.9)
-    c.circle((x + s * 0.5, y - s * 0.1), s * 0.55, width=0.9)
-    c.segment((x - s, y + s * 0.8), (x + s, y - s * 0.7), color="muted", width=1.0)
-
-
-def warning(c, x, y, s=0.26):
-    c.path([(x, y + s), (x + s, y - s * 0.7), (x - s, y - s * 0.7), (x, y + s)], width=1.2, closed=True)
-    c.text((x, y - 0.12), "!", size="footnotesize")
+    c.circle((x - s * 0.8, y - s * 0.55), s * 0.16, width=0.9)
+    c.circle((x + s * 0.45, y - s * 0.3), s * 0.5, width=0.9)
+    c.segment((x - s * 0.9, y + s * 0.95), (x + s * 0.9, y + s * 0.45), color="muted", width=1.0)
 
 
 STOPS = [
-    (1.0, glow_person, "1", ["The hundred-", "watt animal"]),
-    (3.3, plate_flame, "2", ["Food as", "fuel"]),
-    (5.6, weight_sun, "3", ["Power per", "kilogram"]),
-    (7.9, body_organs, "4", ["Where the", "power goes"]),
-    (10.2, mouse_elephant, "5", ["Across", "scales"]),
-    (12.5, warning, "6", ["Wrong ideas", "to watch for"]),
+    (glow_person, ["The hundred-", "watt animal"]),
+    (plate_flame, ["Food as", "fuel"]),
+    (weight_sun, ["Power per", "kilogram"]),
+    (body_organs, ["Where the", "power goes"]),
+    (mouse_elephant, ["Across", "scales"]),
+    (warning, ["Wrong ideas", "to watch for"]),
 ]
 
 
-@figure("f1-10-chapter-map", size=(w(0.9), 2.1), aspect="auto",
-        alt="A path with six stops, left to right, each with a number and a small icon. One, the hundred-watt"
-            " animal, a glowing person. Two, food as fuel, a plate with a flame. Three, power per kilogram, a weight"
-            " beside a small sun. Four, where the power goes, a body with two shaded organs. Five, power across"
-            " scales, a small mouse and a larger elephant on a sloping line. Six, wrong ideas to watch for, a warning"
-            " triangle. The first two fix the resting power, the next two divide it, and the last two carry it across"
-            " life.")
+@figure("f1-10-chapter-map", size=(w(0.9), 2.3), aspect="equal",
+        alt="A path with six stops, in two rows, each read from left to right, each with a number and a small"
+            " icon. One, the hundred-watt animal, a person beside a glowing bulb. Two, food as fuel, a plate"
+            " with a flame. Three, power per kilogram, a small weight beside a sun. Four, where the power goes,"
+            " a body with shaded organs. Five, power across scales, a mouse and an elephant with a sloping line."
+            " Six, wrong ideas to watch for, a warning triangle. The first two fix the resting power, the next"
+            " two divide it, and the last two carry it across life.")
 def chapter_map(c):
-    c.path([(0.4, 0), (13.1, 0)], color="muted", width=1.2, arrow="->")
-    for x, icon, num, title in STOPS:
-        c.point((x, 0), color="ink", r=2.2)
-        c.circle((x, 0.95), 0.33, color="muted", width=0.8, fill=tint("ink", 0.95))
-        icon(c, x, 0.95)
-        c.text((x, 0.4), num, pos="above", size="footnotesize", color="mutedtext")
-        for k, line in enumerate(title):
-            c.text((x, -0.42 - 0.42 * k), line, pos="below", size="footnotesize")
+    path_map(c, STOPS, fit=0.25)

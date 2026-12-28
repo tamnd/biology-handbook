@@ -1,7 +1,7 @@
 ---
 title: Công suất
 source: content/F1-biology-by-the-numbers/10-power/index.md
-source_hash: 253b19e3
+source_hash: 974e72b8
 translator: agent:f1-ch10
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Hãy trả lời năm câu này trước. Nếu một câu không ra, hãy đọ
 
 Đường đi qua chương nằm trong @fig:f1-10-chapter-map. Hai chặng đầu cố định con số lớn, công suất lúc nghỉ của một người, và nối nó với thức ăn nuôi nó. Hai chặng kế chia công suất đó, trước là theo trọng lượng cơ thể rồi là giữa các cơ quan. Hai chặng cuối mang ý đó qua dải sự sống và dọn sạch những sai lầm thường gặp.
 
-::: figure fig:f1-10-chapter-map {fig=f1-10-chapter-map width=0.9 alt="Một con đường có sáu chặng, từ trái sang phải, mỗi chặng có một con số và một biểu tượng nhỏ. Một, con vật trăm oát, một người cạnh một bóng đèn sáng. Hai, thức ăn như nhiên liệu, một cái đĩa với một ngọn lửa. Ba, công suất mỗi kilôgam, một quả tạ nhỏ cạnh một mặt trời. Bốn, công suất đi đâu, một cơ thể với các cơ quan tô đậm. Năm, công suất qua các thang bậc, một con chuột và một con voi với một đường dốc. Sáu, những ý sai cần coi chừng, một tam giác cảnh báo. Hai chặng đầu cố định công suất lúc nghỉ, hai chặng kế chia nó, và hai chặng cuối mang nó qua sự sống."}
+::: figure fig:f1-10-chapter-map {fig=f1-10-chapter-map width=0.9 alt="Một con đường có sáu chặng, xếp thành hai hàng, mỗi hàng đọc từ trái sang phải, mỗi chặng có một con số và một biểu tượng nhỏ. Một, con vật trăm oát, một người cạnh một bóng đèn sáng. Hai, thức ăn như nhiên liệu, một cái đĩa với một ngọn lửa. Ba, công suất mỗi kilôgam, một quả tạ nhỏ cạnh một mặt trời. Bốn, công suất đi đâu, một cơ thể với các cơ quan tô đậm. Năm, công suất qua các thang bậc, một con chuột và một con voi với một đường dốc. Sáu, những ý sai cần coi chừng, một tam giác cảnh báo. Hai chặng đầu cố định công suất lúc nghỉ, hai chặng kế chia nó, và hai chặng cuối mang nó qua sự sống."}
 Sáu chặng, theo thứ tự bạn gặp. Bạn gặp công suất lúc nghỉ của một người trong @sec:the-hundred-watt-animal, nuôi nó trong @sec:food-as-fuel, chia nó theo trọng lượng cơ thể trong @sec:power-per-kilogram, chia nó giữa các cơ quan trong @sec:where-the-power-goes, mang nó từ một con chuột tới một con voi trong @sec:power-across-scales, và dọn sạch những ý sai trong @sec:power-wrong-ideas.
 :::
 

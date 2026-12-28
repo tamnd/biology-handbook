@@ -1,14 +1,14 @@
 ---
 title: Con số trên báo
 source: content/F1-biology-by-the-numbers/02-honest-digits/01-the-number-in-the-news.md
-source_hash: 2c8daabc
+source_hash: 60038742
 translator: agent:f1-ch02
 reviewed_by: ""
 ---
 
 Suốt gần hết thế kỉ hai mươi, một người đọc hỏi cơ thể người có bao nhiêu tế bào đều gặp cùng một đáp số tròn ở khắp nơi: khoảng một trăm nghìn tỉ, $10^{14}$. Bên cạnh nó đứng một con số nổi tiếng thứ hai: rằng vi khuẩn sống trên và trong người bạn đông hơn tế bào của chính bạn mười trên một, nên bạn, tính theo đầu người, "là vi khuẩn nhiều hơn là người". Cả hai con số được lặp lại trong sách giáo khoa, trong các buổi nói chuyện và trên báo suốt hàng chục năm. Không con số nào đến từ một phép đếm cẩn thận. Con số $10^{14}$ là một ước đoán cũ kiểu tính nhẩm, và con số mười trên một, nhiều năm sau, được truy về một ước lượng duy nhất làm năm 1972 và chưa bao giờ được kiểm lại. @fig:f1-02-count-timeline theo dõi điều xảy ra khi người ta cuối cùng ngồi xuống mà đếm.
 
-::: figure fig:f1-02-count-timeline {fig=f1-02-count-timeline width=0.85 alt="Một đường thời gian từ những năm 1900 tới 2016, với số đếm tế bào người đánh dấu bên trên nó trên một thang các luỹ thừa của mười. Một ước đoán cũ gần mười mũ mười bốn, khoảng một trăm nghìn tỉ, nằm như một điểm mờ có một dấu hỏi. Năm 2013 một điểm tại 3,72 nhân mười mũ mười ba, 37,2 nghìn tỉ, vẽ sắc nhọn không có thanh. Năm 2016 một điểm tại 3 nhân mười mũ mười ba, 30 nghìn tỉ, vẽ với một ngoặc rộng quanh nó."}
+::: figure fig:f1-02-count-timeline {fig=f1-02-count-timeline width=0.85 alt="Một đường thời gian từ những năm 1900 tới 2016, với số đếm tế bào người viết bên trên mỗi điểm dừng. Một ước đoán cũ gần mười mũ mười bốn, khoảng một trăm nghìn tỉ, nằm như một điểm mờ có một dấu hỏi. Năm 2013 một điểm tại 3,72 nhân mười mũ mười ba, 37,2 nghìn tỉ, vẽ sắc nhọn không có thanh. Năm 2016 một điểm tại 3 nhân mười mũ mười ba, 30 nghìn tỉ, vẽ với một ngoặc rộng bên trên nó."}
 Số đếm tế bào người theo thời gian. Con số một trăm nghìn tỉ cũ là một ước đoán. Phép tính năm 2013 đạt tới một con số 37,2 nghìn tỉ sắc nhọn. Phép tính năm 2016 đạt tới khoảng 30 nghìn tỉ và, khác với các con số kia, nói con số có thể lệch bao xa về mỗi phía.
 :::
 

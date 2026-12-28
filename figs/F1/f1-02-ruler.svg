@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.52pt" height="84.97pt" viewBox="0 0 337.52 84.97">
 <!-- figure f1-02-ruler from figs/F1/f1-02-ruler.py, function ruler; fig:f1-02-ruler -->
-<metadata id="m3-figure">{"name": "f1-02-ruler", "source": "figs/F1/f1-02-ruler.py", "function": "ruler", "labels": ["fig:f1-02-ruler"], "sha256": "c61877f8d9af57dfc9dc5f04f7e11a6112c2a85706f7f624509281db41fef927", "alt": "A seed lying on a ruler marked in millimetres. Its end falls between the 7 and the 8. The reading is 7.45 millimetres: the 7 and the 4 are read straight off the marks, and the last 5 is a guess of the gap between marks. No digit comes after it."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-ruler", "source": "figs/F1/f1-02-ruler.py", "function": "ruler", "labels": ["fig:f1-02-ruler"], "sha256": "752fe65f05a2c13b2db71b1590b3f5f57dddb8decfc118053d495efb8aaf4a21", "alt": "A seed lying on a ruler marked in millimetres. Its end falls between the 7 and the 8. The reading is 7.45 millimetres: the 7 and the 4 are read straight off the marks, and the last 5 is a guess of the gap between marks. No digit comes after it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -83,7 +83,7 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 282.76 -51.68 L 282.76 -60.47 " transform="matrix(0.999, 0, 0, -0.999, -2.56, -1.567)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 310.23 -51.68 L 310.23 -57.18 " transform="matrix(0.999, 0, 0, -0.999, -2.56, -1.567)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 337.7 -51.68 L 337.7 -57.18 " transform="matrix(0.999, 0, 0, -0.999, -2.56, -1.567)"/>
-<path fill="#c9ced6" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 13.63 -35.21 C 21.88 -33.59 38.81 -27.41 63.07 -25.6 C 87.34 -23.76 134.25 -22.62 159.2 -24.21 C 184.14 -25.83 212.74 -31.55 212.74 -35.21 C 212.74 -38.86 184.14 -44.14 159.2 -46.18 C 134.25 -48.24 87.34 -49.38 63.07 -47.57 C 38.81 -45.73 21.88 -37.25 13.63 -35.21 C 5.38 -33.14 5.38 -36.79 13.63 -35.21 Z M 13.63 -35.21 " transform="matrix(0.999, 0, 0, -0.999, -2.56, -1.567)"/>
+<path fill="#c9ced6" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 8.13 -35.21 C 8.13 -33.2 8.62 -31.21 17.75 -29.17 C 26.9 -27.1 41.78 -23.9 63.07 -22.85 C 84.36 -21.8 122.57 -21.71 145.45 -22.85 C 168.35 -23.98 189.16 -27.64 200.38 -29.71 C 211.58 -31.78 212.74 -33.36 212.74 -35.21 C 212.74 -37.02 211.58 -38.64 200.38 -40.71 C 189.16 -42.75 168.35 -46.4 145.45 -47.57 C 122.57 -48.7 84.36 -48.62 63.07 -47.57 C 41.78 -46.52 26.9 -43.32 17.75 -41.25 C 8.62 -39.18 8.13 -37.22 8.13 -35.21 Z M 8.13 -35.21 " transform="matrix(0.999, 0, 0, -0.999, -2.56, -1.567)"/>
 <path fill="none" stroke-width="0.697" stroke="#a1381b" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 212.74 -51.68 L 212.74 -15.99 " transform="matrix(0.999, 0, 0, -0.999, -2.56, -1.567)"/>
 <path fill="#a1381b" d="M 212.07 50.04 C 212.07 48.83 211.09 47.85 209.88 47.85 C 208.67 47.85 207.69 48.83 207.69 50.04 C 207.69 51.25 208.67 52.23 209.88 52.23 C 211.09 52.23 212.07 51.25 212.07 50.04 Z M 212.07 50.04 "/>
 <g fill="#4b5563">

@@ -1,5 +1,4 @@
 """F1, Chapter 1, fig:summary. The chapter on one picture. A short ladder of sizes with four anchor points, a bracket
-
 that counts the factors of ten from a water molecule to a blue whale, and the line where the unaided eye gives out.
 """
 
@@ -32,12 +31,12 @@ def summary(c):
         c.text((SPINE - 2.5, y), name, pos="left", size="footnotesize", color="mutedtext")
 
     ye = Y(EYE)
-    c.segment((SPINE, ye), (86, ye), color="accent", width=1.0, dash="dashed")
-    c.text((86, ye), "the eye stops here", pos="above", size="footnotesize", color="accent")
+    c.segment((SPINE, ye), (98, ye), color="accent", width=1.0, dash="dashed")
+    c.text((98, ye), "the eye stops here", pos="above left", size="footnotesize", color="accent")
 
     for v, name in ANCHORS:
         y = Y(v)
         c.point((SPINE, y), color="ink", r=2.0)
         c.text((SPINE + 3, y), name, pos="right", size="footnotesize")
 
-    c.brace((20, Y(3e-10)), (20, Y(3e1)), "about 11 factors of ten", math=False)
+    c.brace((15, Y(3e-10)), (15, Y(3e1)), "about 11 factors of ten", math=False)

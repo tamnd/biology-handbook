@@ -1,14 +1,14 @@
 ---
 title: Đo và báo cáo
 source: content/F1-biology-by-the-numbers/02-honest-digits/06-measure-and-report.md
-source_hash: 232fe9b4
+source_hash: 09d9cab0
 translator: agent:f1-ch02
 reviewed_by: ""
 ---
 
 Giờ bạn tự làm cái việc ấy: thực hiện một phép đo, tính xem bao nhiêu chữ số của nó là thật, và báo cáo nó dưới dạng một khoảng. Đại lượng là bề dày của một tờ giấy. Một tờ mỏng hơn vạch nhỏ nhất trên mọi cái thước nhiều, nên bạn không thể đo nó trực diện. Nhưng bạn có thể đo nhiều tờ một lúc, nơi tổng đủ dày để đọc rõ, rồi chia. Đây là một mẹo đáng giữ: để đo một cái gì đó quá nhỏ cho công cụ của bạn, hãy đo một số lớn chúng cùng nhau và chia cho số đếm. @fig:f1-02-page-stack cho thấy ý tưởng.
 
-::: figure fig:f1-02-page-stack {fig=f1-02-page-stack width=0.8 alt="Một quyển sách dày đóng kín đứng trên một cái bàn, với một cái thước áp vào cạnh các trang của nó. Một ngoặc bắc qua khối trang và ghi là chiều cao của chồng. Một mũi tên chỉ từ chồng tới một tờ mỏng đơn rút ra một chút, ghi là một tờ bằng chiều cao chồng chia cho số tờ. Cái thước đọc khoảng 25 milimét cho chồng."}
+::: figure fig:f1-02-page-stack {fig=f1-02-page-stack width=0.8 alt="Khối trang của một quyển sách đóng kín nằm phẳng, vẽ bằng nhiều đường mảnh, với một cái thước dựng đứng áp vào cạnh nó. Một ngoặc bắc qua khối trang và ghi là chiều cao của chồng. Một mũi tên chỉ lên từ chồng tới một tờ mỏng đơn nhấc khỏi mặt trên, ghi là một tờ bằng chiều cao chồng chia cho số tờ. Cái thước đọc khoảng 25 milimét cho chồng."}
 Đo một tờ bằng cách đo chồng. Cái thước đọc chiều cao của cả khối trang rõ, tới một phần nhỏ của milimét. Chia cho số tờ thì bạn đạt tới bề dày của một tờ, thấp hơn nhiều mức mà cái thước tự nó có thể đọc.
 :::
 

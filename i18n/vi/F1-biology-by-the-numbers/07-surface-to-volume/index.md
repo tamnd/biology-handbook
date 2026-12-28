@@ -1,7 +1,7 @@
 ---
 title: Bề mặt và thể tích
 source: content/F1-biology-by-the-numbers/07-surface-to-volume/index.md
-source_hash: 0e3bb290
+source_hash: 92a5ac64
 translator: agent:f1-ch07
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Hãy trả lời năm câu hỏi này trước. Nếu một câu trả lời kh�
 
 Đường đi qua chương nằm trong @fig:f1-07-chapter-map. Hai chặng đầu dựng công cụ: cách diện tích và thể tích tăng theo chiều dài, và tỉ lệ theo sau. Chặng thứ ba biến tỉ lệ thành một thời gian, thời gian mà thức ăn mất để tới giữa một tế bào. Chặng thứ tư đọc ra các lời giải của cơ thể. Hai chặng cuối đặt ý tưởng này băng qua các thang kích thước của sự sống và dọn sạch những lỗi thường gặp.
 
-::: figure fig:f1-07-chapter-map {fig=f1-07-chapter-map width=0.9 alt="Một con đường với sáu chặng, từ trái sang phải, mỗi chặng có một con số và một biểu tượng nhỏ. Một, hình vuông và khối lập phương, một hình vuông phẳng cạnh một khối lập phương đặc. Hai, bề mặt trên thể tích, một khối lập phương với lớp da được tô và một đường dốc xuống. Ba, nuôi bằng khuếch tán, một tế bào nhỏ với các mũi tên chạm tới tâm và một tế bào lớn nơi chúng không tới nơi. Bốn, gấp, phân nhánh và làm dẹt, một tấm gấp nếp, một cái cây phân nhánh và một chiếc lá mỏng. Năm, băng qua các thang, một cái thang từ một vi khuẩn đến một con cá voi. Sáu, những ý tưởng sai cần đề phòng, một tam giác cảnh báo. Hai chặng đầu dựng công cụ, chặng thứ ba biến tỉ lệ thành một thời gian, chặng thứ tư đọc ra các lời giải của cơ thể, và hai chặng cuối đặt nó vào chỗ và dọn sạch các lỗi."}
+::: figure fig:f1-07-chapter-map {fig=f1-07-chapter-map width=0.9 alt="Một con đường với sáu chặng, xếp thành hai hàng, mỗi hàng đọc từ trái sang phải, mỗi chặng có một con số và một biểu tượng nhỏ. Một, hình vuông và khối lập phương, một hình vuông phẳng cạnh một khối lập phương đặc. Hai, bề mặt trên thể tích, một khối lập phương với lớp da được tô và một đường dốc xuống. Ba, nuôi bằng khuếch tán, một tế bào nhỏ với các mũi tên chạm tới tâm và một tế bào lớn nơi chúng không tới nơi. Bốn, gấp, phân nhánh và làm dẹt, một tấm gấp nếp, một cái cây phân nhánh và một chiếc lá mỏng. Năm, băng qua các thang, một cái thang từ một vi khuẩn đến một con cá voi. Sáu, những ý tưởng sai cần đề phòng, một tam giác cảnh báo. Hai chặng đầu dựng công cụ, chặng thứ ba biến tỉ lệ thành một thời gian, chặng thứ tư đọc ra các lời giải của cơ thể, và hai chặng cuối đặt nó vào chỗ và dọn sạch các lỗi."}
 Sáu chặng, theo thứ tự bạn gặp. Bạn học cách diện tích và thể tích tăng theo chiều dài trong @sec:the-square-and-the-cube, và đọc tỉ lệ bề mặt trên thể tích trong @sec:surface-over-volume. Bạn biến tỉ lệ thành một thời gian nuôi trong @sec:feeding-by-diffusion, và đọc ra các lời giải của cơ thể trong @sec:fold-branch-and-flatten. Bạn đặt ý tưởng này băng qua các thang kích thước của sự sống trong @sec:surface-and-volume-across-scales và dọn sạch những lỗi thường gặp trong @sec:surface-and-volume-wrong-ideas.
 :::
 

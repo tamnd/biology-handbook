@@ -1,7 +1,7 @@
 ---
 title: Một con số đến từ đâu
 source: content/F1-biology-by-the-numbers/16-where-a-number-comes-from/index.md
-source_hash: 93b80178
+source_hash: d9d196c9
 translator: agent:f1-ch16
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Hãy trả lời năm câu hỏi này trước. Nếu một câu trả lời kh�
 
 Lối đi qua chương ở @fig:f1-16-chapter-map. Nó bắt đầu với dấu vết ngược từ một con số về nguồn của nó, rồi vẽ ranh giới giữa một nguồn sơ cấp và một con số được truyền đi, rồi mở ra cái một con số đã đo mang theo với nó. Chặng thứ tư mổ xẻ hai con số cảnh báo của sách. Chặng thứ năm cho thấy một con số đã kiểm bước vào tệp số liệu của sổ tay này thế nào, và chặng cuối dọn sạch các ý sai thường gặp về nguồn.
 
-::: figure fig:f1-16-chapter-map {fig=f1-16-chapter-map width=0.95 alt="Một lối đi với sáu chặng, trái sang phải, mỗi chặng có một số và một hình nhỏ. Một, lần theo một con số về nguồn, một kính lúp trên một trang. Hai, sơ cấp đấu với thứ cấp, một tài liệu đơn bên cạnh một chồng bản sao. Ba, phương pháp và điều kiện, một tấm thẻ có nhãn. Bốn, một con số mất nguồn, một trang có dấu hỏi. Năm, tệp số liệu của sổ tay này, một ngăn kéo hồ sơ nhỏ. Sáu, các ý sai cần để ý, một tam giác cảnh báo. Chặng đầu dạy dấu vết ngược, hai chặng sau mở ra cái một con số mang theo, chặng thứ tư mổ xẻ các lời cảnh báo, chặng thứ năm cho thấy tệp số liệu, và chặng cuối cho các lời cảnh báo."}
+::: figure fig:f1-16-chapter-map {fig=f1-16-chapter-map width=0.95 alt="Một lối đi với sáu chặng, xếp thành hai hàng, mỗi hàng đọc từ trái sang phải, mỗi chặng có một số và một hình nhỏ. Một, lần theo một con số về nguồn, một kính lúp trên một trang. Hai, sơ cấp đấu với thứ cấp, một tài liệu đơn bên cạnh một chồng bản sao. Ba, phương pháp và điều kiện, một tấm thẻ có nhãn. Bốn, một con số mất nguồn, một trang có dấu hỏi. Năm, tệp số liệu của sổ tay này, một ngăn kéo hồ sơ nhỏ. Sáu, các ý sai cần để ý, một tam giác cảnh báo. Chặng đầu dạy dấu vết ngược, hai chặng sau mở ra cái một con số mang theo, chặng thứ tư mổ xẻ các lời cảnh báo, chặng thứ năm cho thấy tệp số liệu, và chặng cuối cho các lời cảnh báo."}
 Sáu chặng, theo thứ tự bạn gặp chúng. Bạn học dấu vết ngược ở @sec:tracing-a-number-back, phân biệt sơ cấp với thứ cấp ở @sec:primary-against-secondary, mở ra cái một con số mang theo ở @sec:the-method-and-the-condition, mổ xẻ hai con số cảnh báo ở @sec:a-number-that-lost-its-source, thấy một con số đã kiểm bước vào tệp số liệu ở @sec:the-number-file-of-this-handbook, và dọn sạch các ý sai ở @sec:number-wrong-ideas.
 :::
 

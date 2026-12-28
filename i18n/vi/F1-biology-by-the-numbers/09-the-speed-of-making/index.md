@@ -1,7 +1,7 @@
 ---
 title: Tốc độ chế tạo
 source: content/F1-biology-by-the-numbers/09-the-speed-of-making/index.md
-source_hash: b5621707
+source_hash: e10bdf5f
 translator: agent:f1-ch09
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Hãy trả lời năm câu hỏi này trước. Nếu một câu trả lời kh�
 
 Đường đi qua chương ở trong @fig:f1-09-chapter-map. Ba điểm dừng đầu học các tốc độ, mỗi lần một cỗ máy. Hai điểm tiếp theo đưa các tốc độ vào việc, trên một protein và trên cả một tế bào. Hai điểm cuối gom chương lại và làm rõ các lỗi thường gặp.
 
-::: figure fig:f1-09-chapter-map {fig=f1-09-chapter-map width=0.9 alt="Một con đường với bảy điểm dừng, từ trái sang phải, mỗi điểm có một con số và một biểu tượng nhỏ. Một, dây chuyền lắp ráp, một đường ray với một hạt được thêm. Hai, ribosome, một ribosome hai phần trên một sợi. Ba, các polymerase, hai sợi tách ra. Bốn, sao chép hệ gene, một vòng tròn với hai chạc. Năm, dựng nên một tế bào, một tế bào đang phân chia với một đồng hồ. Sáu, tốc độ chế tạo qua các thang bậc, một chồng thanh. Bảy, những ý tưởng sai cần đề phòng, một tam giác cảnh báo. Ba điểm đầu học các tốc độ, hai điểm tiếp dùng chúng, và hai điểm cuối gom chương lại."}
+::: figure fig:f1-09-chapter-map {fig=f1-09-chapter-map width=0.9 alt="Một con đường với bảy điểm dừng, xếp thành hai hàng, mỗi hàng đọc từ trái sang phải, mỗi điểm có một con số và một biểu tượng nhỏ. Một, dây chuyền lắp ráp, một đường ray với một hạt được thêm. Hai, ribosome, một ribosome hai phần trên một sợi. Ba, các polymerase, hai sợi tách ra. Bốn, sao chép hệ gene, một vòng tròn với hai chạc. Năm, dựng nên một tế bào, một tế bào đang phân chia với một đồng hồ. Sáu, tốc độ chế tạo qua các thang bậc, một chồng thanh. Bảy, những ý tưởng sai cần đề phòng, một tam giác cảnh báo. Ba điểm đầu học các tốc độ, hai điểm tiếp dùng chúng, và hai điểm cuối gom chương lại."}
 Bảy điểm dừng, theo thứ tự bạn gặp chúng. Bạn gặp ý tưởng về một tốc độ chế tạo ở @sec:the-assembly-line, bấm giờ ribosome ở @sec:the-ribosome, thêm hai polymerase ở @sec:the-polymerases, chép hệ gene ở @sec:copying-the-genome, dựng cả một tế bào ở @sec:building-a-cell, và gom tất cả lại ở @sec:speed-of-making-across-scales và @sec:speed-of-making-wrong-ideas.
 :::
 

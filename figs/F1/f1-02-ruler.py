@@ -19,7 +19,8 @@ def ruler(c):
             c.text((i, 0.0), str(i), pos="below", size="footnotesize", color="muted")
     c.text((11.9, 0.4), "mm", pos="left", size="footnotesize", color="muted")
     # the seed
-    c.spline([(0.2, 1.4), (2.0, 1.75), (5.5, 1.8), (7.45, 1.4), (5.5, 1.0), (2.0, 0.95), (0.2, 1.4)],
+    c.spline([(0.0, 1.4), (0.35, 1.62), (2.0, 1.85), (5.0, 1.85), (7.0, 1.6), (7.45, 1.4), (7.0, 1.2), (5.0, 0.95),
+              (2.0, 0.95), (0.35, 1.18)],
              color="muted", closed=True, fill="light")
     # the reading
     c.segment((7.45, 0.8), (7.45, 2.1), color="accent", width=0.7, dash="dashed")

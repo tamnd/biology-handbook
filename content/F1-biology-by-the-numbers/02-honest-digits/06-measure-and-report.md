@@ -4,7 +4,7 @@ title: Measure and report
 
 Now you do the thing yourself: make a measurement, work out how many of its digits are real, and report it as a range. The quantity is the thickness of one sheet of paper. One sheet is far thinner than the smallest mark on any ruler, so you cannot measure it head-on. But you can measure many sheets at once, where the total is thick enough to read well, and then divide. This is a trick worth keeping: to measure something too small for your tool, measure a large number of them together and divide by the count. @fig:f1-02-page-stack shows the idea.
 
-::: figure fig:f1-02-page-stack {fig=f1-02-page-stack width=0.8 alt="A thick closed book standing on a table, with a ruler held against the edge of its pages. A brace spans the block of pages and is labelled the height of the stack. An arrow points from the stack to a single thin sheet pulled slightly out, labelled one sheet equals the stack height divided by the number of sheets. The ruler reads about 25 millimetres for the stack."}
+::: figure fig:f1-02-page-stack {fig=f1-02-page-stack width=0.8 alt="The block of pages of a closed book lying flat, drawn as many thin lines, with a ruler held upright against its edge. A brace spans the block of pages and is labelled the height of the stack. An arrow points up from the stack to a single thin sheet lifted off the top, labelled one sheet equals the stack height divided by the number of sheets. The ruler reads about 25 millimetres for the stack."}
 Measuring one sheet by measuring the stack. The ruler reads the height of the whole block of pages well, to a fraction of a millimetre. Divide by the number of sheets and you reach the thickness of one, far below what the ruler could read on its own.
 :::
 

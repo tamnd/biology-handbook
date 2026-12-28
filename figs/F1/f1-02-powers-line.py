@@ -6,25 +6,24 @@ from _f1_02 import CODE, w  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f1-02-powers-line", size=(w(0.95), 3.5), aspect="auto",
-        alt="A vertical ladder of the powers of ten in metres, from ten to the minus nine at the bottom to ten to the"
-            " nine at the top. Marks name the prefixes nano, micro, milli, kilo, mega and giga. Living things sit at"
-            " their size: a protein near a hundred nanometres, a bacterium near a micrometre, a human cell near ten"
-            " micrometres, an ant near a millimetre, a person near a metre, a whale near thirty metres, and a forest"
-            " near a kilometre.")
+@figure("f1-02-powers-line", size=(w(0.95), 3.5), aspect="equal",
+        alt="A vertical ladder of the powers of ten in metres, from ten to the minus nine at the bottom to ten"
+            " to the nine at the top, with a tick for each power. Beside every third power stands its prefix:"
+            " nano, micro, milli, kilo, mega and giga. Living things sit at their size: a protein near ten"
+            " nanometres, a bacterium near a micrometre, a human cell near ten micrometres, an ant near a"
+            " millimetre, a person near a metre, a whale near thirty metres, and a forest near a kilometre.")
 def powers_line(c):
-    c.segment((0, -9.6), (0, 9.6), color="ink", width=1.0, arrow="<->")
-    ticks = [(-9, "10^{-9}\\,\\text{m}", "nano"), (-6, "10^{-6}\\,\\text{m}", "micro"),
-             (-3, "10^{-3}\\,\\text{m}", "milli"), (0, "10^{0}\\,\\text{m}", ""),
-             (3, "10^{3}\\,\\text{m}", "kilo"), (6, "10^{6}\\,\\text{m}", "mega"),
-             (9, "10^{9}\\,\\text{m}", "giga")]
-    for yv, lab, pre in ticks:
-        c.tick((0, yv), (1, 0), length=4.5)
-        c.text((-0.25, yv), "$" + lab + "$", pos="left", size="footnotesize")
-        if pre:
-            c.text((-0.25, yv - 0.55), pre, pos="left", size="footnotesize", color="muted")
-    marks = [(-7, "protein"), (-6, "bacterium"), (-5, "human cell"), (-3, "ant"),
-             (0, "person"), (1.5, "whale"), (3, "forest")]
-    for yv, name in marks:
-        c.point((0.25, yv), color="accent", r=2.2)
-        c.text((0.5, yv), name, pos="right", size="footnotesize", color="accent")
+    step = 0.165               # inches for one power of ten
+    c.segment((0, -9.6 * step), (0, 9.6 * step), width=1.0, arrow="<->")
+    for n in range(-9, 10):
+        c.tick((0, n * step), (1, 0), length=6 if n % 3 == 0 else 3)
+    ticks = [(-9, "nano"), (-6, "micro"), (-3, "milli"), (0, ""), (3, "kilo"), (6, "mega"), (9, "giga")]
+    for n, prefix in ticks:
+        c.text((-0.08, n * step), f"$10^{{{n}}}\\,\\text{{m}}$", pos="left", size="footnotesize")
+        if prefix:
+            c.text((-0.8, n * step), prefix, pos="left", size="footnotesize", color="mutedtext")
+    marks = [(-8, "protein"), (-6, "bacterium"), (-5, "human cell"), (-3, "ant"), (0, "person"), (1.5, "whale"),
+             (3, "forest")]
+    for n, name in marks:
+        c.point((0, n * step), color="accent", r=2.4)
+        c.text((0.12, n * step), name, pos="right", size="footnotesize", color="accent")

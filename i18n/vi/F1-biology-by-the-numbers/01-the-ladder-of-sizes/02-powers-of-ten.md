@@ -1,7 +1,7 @@
 ---
 title: Lũy thừa của mười
 source: content/F1-biology-by-the-numbers/01-the-ladder-of-sizes/02-powers-of-ten.md
-source_hash: 9287fb38
+source_hash: 961d4708
 translator: agent:f1-ch01
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Vậy *E. coli* ở \qty{2}{\micro m} và một tế bào động vật ở \qty
 
 Để làm việc theo các bậc độ lớn bạn vẽ chúng trên một thang đặc biệt. @fig:f1-01-log-axis là một cái thước ghi vạch theo lũy thừa của mười, với 1, 10, 100 và 1000 đặt cách nhau cùng một khoảng. Đây là một thang logarit. Trên nó, các bước bằng nhau là các hệ số bằng nhau, không phải các lượng bằng nhau, nên khoảng từ 1 đến 10 rộng bằng khoảng từ 100 đến 1000, dù một khoảng cộng thêm 9 còn khoảng kia cộng thêm 900. Thang kích thước là một thang logarit dựng đứng.
 
-::: figure fig:f1-01-log-axis {fig=f1-01-log-axis width=0.95 alt="Một cái thước ngang ghi vạch theo lũy thừa của mười: 1, 10, 100 và 1000, mỗi vạch cách nhau cùng một khoảng, với các vạch mờ hơn cho các số ở giữa. Các bước bằng nhau là các hệ số mười bằng nhau. Dưới thước, một phỏng đoán thấp 10 và một phỏng đoán cao 100 được đánh dấu, và điểm giữa của chúng trên thước được ghi nhãn là trung bình nhân, khoảng 30. Một trung bình cộng 55 được vẽ lệch sang bên như điểm giữa sai, nằm hẳn về bên phải của 30."}
+::: figure fig:f1-01-log-axis {fig=f1-01-log-axis width=0.95 alt="Một cái thước ngang ghi vạch theo lũy thừa của mười: 1, 10, 100 và 1000, mỗi vạch cách nhau cùng một khoảng, với các vạch nhỏ cho các số ở giữa. Các bước bằng nhau là các hệ số mười bằng nhau. Một phỏng đoán thấp 10 và một phỏng đoán cao 100 được đánh dấu, và điểm giữa của chúng trên thước được ghi nhãn là trung bình nhân, khoảng 30. Trung bình cộng 55 được đánh dấu ở bên phải nó, với dòng chữ: không phải điểm giữa."}
 Một cái thước của lũy thừa của mười. Các bước bằng nhau là các hệ số bằng nhau. Điểm giữa của một phỏng đoán thấp 10 và một phỏng đoán cao 100 nằm ở trung bình nhân của chúng, khoảng 30, không phải ở trung bình cộng 55.
 :::
 

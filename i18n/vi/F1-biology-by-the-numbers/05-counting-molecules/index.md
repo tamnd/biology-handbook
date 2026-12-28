@@ -1,7 +1,7 @@
 ---
 title: Đếm phân tử
 source: content/F1-biology-by-the-numbers/05-counting-molecules/index.md
-source_hash: c24da216
+source_hash: 3ed81d33
 translator: agent:f1-ch05
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Hãy trả lời năm câu hỏi này trước. Nếu một câu trả lời kh�
 
 Lối đi qua chương nằm ở @fig:f1-05-chapter-map. Ba trạm đầu dựng các công cụ: cây cầu đếm phân tử, nồng độ như một số đếm chia cho một thể tích, và các thể tích tế bào cần thuộc nằm lòng. Trạm thứ tư nối chúng lại để biến một nồng độ thành một số đếm, và ngược lại. Trạm thứ năm gặp sự trung thực của con số. Hai trạm cuối đặt ý tưởng qua các thang của sự sống và dọn sạch những lỗi thường gặp.
 
-::: figure fig:f1-05-chapter-map {fig=f1-05-chapter-map width=0.9 alt="Một con đường với bảy trạm, từ trái sang phải, mỗi trạm có một con số và một hình nhỏ. Một, cây cầu đếm phân tử, ba bậc nối gam, mol và phân tử. Hai, nồng độ là một số đếm chia cho một thể tích, một hộp có chấm chia cho kích thước của nó. Ba, các thể tích cần biết, ba tế bào lớn dần. Bốn, từ môlan sang số bản, một trục nồng độ ánh xạ sang một số đếm. Năm, khi may rủi quyết định, các chấm rải rác với vài hộp rỗng. Sáu, qua các thang, một cái thang. Bảy, các ý tưởng sai cần coi chừng, một tam giác cảnh báo. Ba trạm đầu dựng công cụ, trạm thứ tư nối chúng, trạm thứ năm gặp sự trung thực của con số, và hai trạm cuối đặt nó và dọn sạch các lỗi."}
+::: figure fig:f1-05-chapter-map {fig=f1-05-chapter-map width=0.9 alt="Một con đường với bảy trạm, xếp thành hai hàng, mỗi hàng đọc từ trái sang phải, mỗi trạm có một con số và một hình nhỏ. Một, cây cầu đếm phân tử, ba bậc nối gam, mol và phân tử. Hai, nồng độ là một số đếm chia cho một thể tích, một hộp có chấm chia cho kích thước của nó. Ba, các thể tích cần biết, ba tế bào lớn dần. Bốn, từ môlan sang số bản, một trục nồng độ ánh xạ sang một số đếm. Năm, khi may rủi quyết định, các chấm rải rác với vài hộp rỗng. Sáu, qua các thang, một cái thang. Bảy, các ý tưởng sai cần coi chừng, một tam giác cảnh báo. Ba trạm đầu dựng công cụ, trạm thứ tư nối chúng, trạm thứ năm gặp sự trung thực của con số, và hai trạm cuối đặt nó và dọn sạch các lỗi."}
 Bảy trạm, theo thứ tự bạn gặp chúng. Bạn dựng cây cầu đếm phân tử ở @sec:the-counting-bridge, đọc nồng độ như một số đếm chia cho một thể tích ở @sec:concentration-is-count-over-volume, và học các thể tích tế bào ở @sec:the-volumes-to-know. Bạn nối chúng ở @sec:from-molar-to-copies, gặp sự trung thực của một số đếm ở @sec:when-chance-rules, và gom tất cả ở @sec:counting-molecules-across-scales và @sec:counting-molecules-wrong-ideas.
 :::
 

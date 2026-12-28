@@ -1,14 +1,14 @@
 ---
 title: Bao nhiêu chữ số là thật
 source: content/F1-biology-by-the-numbers/02-honest-digits/04-how-many-digits-are-real.md
-source_hash: 9deadf0b
+source_hash: 96b28e71
 translator: agent:f1-ch02
 reviewed_by: ""
 ---
 
 Lấy một cái thước chia tới milimét và đo một hạt giống. Đầu của nó rơi vào giữa vạch 7 và vạch 8 của dấu xentimét, qua vạch 4 mm, hơi thiếu vạch 5. Bạn viết \qty{7.4}{mm}, và có lẽ \qty{7.45}{mm} nếu mắt bạn tốt. Hãy xem mỗi chữ số đang làm gì, trong @fig:f1-02-ruler. Số 7 là chắc chắn: đầu hạt rõ ràng qua vạch 7 mm. Số 4 gần như chắc chắn: nó qua vạch 4. Nhưng chữ số cuối, số 5 trong 7,45, bạn đã không đọc; bạn đoán nó, bằng mắt, trong khe giữa hai vạch. Nó là chữ số duy nhất không chắc. Và con số dừng ở đó. Bạn không thể viết \qty{7.453}{mm}: không có gì trên thước, và không có gì trong mắt bạn, cố định một số 3 ở vị trí thứ ba. Viết nó ra sẽ là bịa đặt.
 
-::: figure fig:f1-02-ruler {fig=f1-02-ruler width=0.9 alt="Một cái thước chia tới milimét với một hạt giống nằm dọc theo nó. Đầu trái của hạt ở số không. Đầu phải rơi vào giữa vạch 7 và 8 milimét, hơi dưới nửa khe. Ba chú thích chỉ vào số đọc bảy phẩy bốn lăm milimét: số 7 ghi là chắc chắn, số 4 ghi là chắc chắn, và số 5 cuối ghi là ước lượng bằng mắt, với các chữ số sau nó bị gạch bỏ vì không thật."}
+::: figure fig:f1-02-ruler {fig=f1-02-ruler width=0.9 alt="Một cái thước chia tới milimét với một hạt giống nằm dọc theo nó. Đầu trái của hạt ở số không. Đầu phải rơi vào giữa vạch 7 và 8 milimét, hơi dưới nửa khe. Một đường đứt nét đánh dấu đầu hạt với số đọc, bảy phẩy bốn lăm milimét. Một ghi chú bên cạnh cho biết số 7 và số 4 là đọc được, còn số 5 cuối là ước lượng."}
 Đọc một độ dài tới giới hạn của thước. Các chữ số tới vạch cuối là chắc chắn; chữ số cuối cùng được ước lượng trong khe giữa các vạch; không có chữ số nào sau đó. Các chữ số mà một phép đo được phép có gọi là các chữ số có nghĩa của nó.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Chen chúc
 source: content/F1-biology-by-the-numbers/06-crowds/index.md
-source_hash: b5cab16f
+source_hash: e337df92
 translator: agent:f1-ch06
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Hãy trả lời năm câu hỏi này trước. Nếu một câu trả lời kh�
 
 Lối đi qua chương nằm trong @fig:f1-06-chapter-map. Bốn chặng đầu dựng nên bức tranh, mỗi lần một con số, từ nồng độ đến khoảng cách đến việc đám đông làm gì. Hai chặng cuối gom tất cả lại và làm sáng tỏ những lỗi thường gặp.
 
-::: figure fig:f1-06-chapter-map {fig=f1-06-chapter-map width=0.9 alt="Một con đường có sáu chặng, từ trái sang phải, mỗi chặng có một số và một biểu tượng nhỏ. Một, không phải nước loãng, một ống nghiệm. Hai, còn lại bao nhiêu chỗ, một hình vuông được lấp một phần bằng các hình. Ba, còn bao xa đến phân tử kế tiếp, hai quả cầu với một khoảng cách được đánh dấu giữa chúng. Bốn, sự chen chúc làm gì, một mũi tên ngoằn ngoèo ngắn giữa các hình. Năm, chen chúc qua các quy mô, một chồng thanh. Sáu, những ý tưởng sai cần để ý, một tam giác cảnh báo. Bốn chặng đầu dựng nên bức tranh; hai chặng cuối gom nó lại và làm sáng tỏ các lỗi."}
+::: figure fig:f1-06-chapter-map {fig=f1-06-chapter-map width=0.9 alt="Một con đường có sáu chặng, xếp thành hai hàng, mỗi hàng đọc từ trái sang phải, mỗi chặng có một số và một biểu tượng nhỏ. Một, không phải nước loãng, một ống nghiệm. Hai, còn lại bao nhiêu chỗ, một hình vuông được lấp một phần bằng các hình. Ba, còn bao xa đến phân tử kế tiếp, hai quả cầu với một khoảng cách được đánh dấu giữa chúng. Bốn, sự chen chúc làm gì, một mũi tên ngoằn ngoèo ngắn giữa các hình. Năm, chen chúc qua các quy mô, một chồng thanh. Sáu, những ý tưởng sai cần để ý, một tam giác cảnh báo. Bốn chặng đầu dựng nên bức tranh; hai chặng cuối gom nó lại và làm sáng tỏ các lỗi."}
 Sáu chặng, theo thứ tự bạn gặp. Bạn đo đám đông trong @sec:not-dilute-water, tìm xem nó chừa lại bao nhiêu chỗ trong @sec:how-much-room-is-left, đo khoảng cách giữa các phân tử trong @sec:how-far-to-the-next-molecule, thấy đám đông làm gì trong @sec:what-crowding-does, và gom tất cả lại trong @sec:crowds-across-scales và @sec:crowds-wrong-ideas.
 :::
 

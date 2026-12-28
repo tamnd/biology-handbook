@@ -1,7 +1,7 @@
 ---
 title: Tế bào và hành khách
 source: content/F1-biology-by-the-numbers/11-cells-and-passengers/index.md
-source_hash: 8cbe51f9
+source_hash: 88b254ff
 translator: agent:f1-ch11
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Hãy trả lời năm câu hỏi này trước. Nếu một câu không ra lời
 
 Lối đi qua chương ở @fig:f1-11-chapter-map. Chặng đầu kể câu chuyện tuyên bố mười trên một, để bạn biết câu hỏi mà phần còn lại của chương trả lời. Hai chặng tiếp đếm tế bào của chính bạn và thấy hồng cầu áp đảo số đếm. Chặng thứ tư đếm các hành khách. Chặng thứ năm đặt hai lần đếm cạnh nhau cho tỷ số thật, và chặng cuối dọn sạch các lỗi thường gặp.
 
-::: figure fig:f1-11-chapter-map {fig=f1-11-chapter-map width=0.9 alt="Một con đường với sáu chặng, từ trái sang phải, mỗi chặng có một con số và một biểu tượng nhỏ. Một, câu chuyện mười trên một, một quyển sách cũ với một tỷ số lớn trên bìa. Hai, đếm tế bào của chính bạn, một chồng ba mươi khối. Ba, đa số hồng cầu, một cụm đĩa nhỏ. Bốn, đếm các hành khách, một cơ thể với ruột tô đậm. Năm, tỷ số khoảng một, một cái cân với hai đĩa gần bằng nhau. Sáu, các ý tưởng sai cần đề phòng, một tam giác cảnh báo. Chặng đầu đặt câu hỏi, ba chặng tiếp dựng hai lần đếm, và chặng thứ năm vẽ ra lời đáp."}
+::: figure fig:f1-11-chapter-map {fig=f1-11-chapter-map width=0.9 alt="Một con đường với sáu chặng, xếp thành hai hàng, mỗi hàng đọc từ trái sang phải, mỗi chặng có một con số và một biểu tượng nhỏ. Một, câu chuyện mười trên một, một quyển sách cũ với một tỷ số lớn trên bìa. Hai, đếm tế bào của chính bạn, một chồng ba mươi khối. Ba, đa số hồng cầu, một cụm đĩa nhỏ. Bốn, đếm các hành khách, một cơ thể với ruột tô đậm. Năm, tỷ số khoảng một, một cái cân với hai đĩa gần bằng nhau. Sáu, các ý tưởng sai cần đề phòng, một tam giác cảnh báo. Chặng đầu đặt câu hỏi, ba chặng tiếp dựng hai lần đếm, và chặng thứ năm vẽ ra lời đáp."}
 Sáu chặng, theo thứ tự bạn gặp. Bạn gặp tuyên bố mười trên một và lịch sử của nó ở @sec:the-ten-to-one-story, đếm tế bào của chính bạn ở @sec:counting-your-own-cells, thấy đa số hồng cầu ở @sec:the-red-cell-majority, đếm vi khuẩn ở @sec:counting-the-passengers, đặt hai con số cạnh nhau ở @sec:the-ratio-is-about-one, và dọn sạch các ý tưởng sai ở @sec:cells-wrong-ideas.
 :::
 

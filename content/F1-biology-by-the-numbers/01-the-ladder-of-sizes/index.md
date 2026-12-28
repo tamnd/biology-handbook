@@ -39,7 +39,7 @@ Answer these five questions first. If an answer does not come, read the place na
 
 The way through the chapter is in @fig:f1-01-chapter-map. The first four stops build the method, one tool at a time. The last two put the whole ladder together and clear up the common mistakes.
 
-::: figure fig:f1-01-chapter-map {fig=f1-01-chapter-map width=0.9 alt="A path with six stops, left to right, each with a number and a small icon. One, the tour of sizes, a little ladder. Two, powers of ten, the mark times ten. Three, how big is a cell, a round cell with a nucleus. Four, read a size off a picture, a short ruler. Five, sizes across scales, a tall ladder. Six, wrong ideas to watch for, a warning triangle. The first four build the method; the last two put the whole ladder together and clear up the common mistakes."}
+::: figure fig:f1-01-chapter-map {fig=f1-01-chapter-map width=0.9 alt="A path with six stops, in two rows, each read from left to right, each with a number and a small icon. One, the tour of sizes, a little ladder. Two, powers of ten, the mark times ten. Three, how big is a cell, a round cell with a nucleus. Four, read a size off a picture, a short ruler. Five, sizes across scales, a tall ladder. Six, wrong ideas to watch for, a warning triangle. The first four build the method; the last two put the whole ladder together and clear up the common mistakes."}
 Six stops, in the order you meet them. You climb the ladder in @sec:the-tour-of-sizes, learn to count in tens in @sec:powers-of-ten, meet the size of a cell in @sec:how-big-is-a-cell, read a size off a picture in @sec:read-a-size-off-a-picture, and gather it all in @sec:sizes-across-scales and @sec:sizes-wrong-ideas.
 :::
 

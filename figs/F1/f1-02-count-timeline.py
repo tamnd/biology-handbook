@@ -6,28 +6,27 @@ from _f1_02 import CODE, w  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f1-02-count-timeline", size=(w(0.85), 2.4), aspect="auto",
+@figure("f1-02-count-timeline", size=(w(0.85), 1.2), aspect="equal",
         alt="A line of time with three stops. The first stop is an old round guess of about ten to the fourteen"
             " cells, drawn faint with a question mark. The second stop, 2013, is a sharp point at 3.72 times ten to"
             " the thirteen. The third stop, 2016, is about 3 times ten to the thirteen with a small bracket of"
             " uncertainty.")
 def count_timeline(c):
-    c.segment((-0.5, 0), (10.5, 0), color="ink", width=1.0, dash="solid")
-    c.arrow((10.0, 0), (10.6, 0), color="ink", width=1.0)
-    c.text((10.6, -0.3), "time", pos="below", size="footnotesize", color="muted")
+    # the unit of the canvas is one inch
+    c.segment((0.0, 0), (4.35, 0), width=1.0, arrow="->")
+    c.text((4.35, -0.17), "\\strut time", pos="left", size="footnotesize", color="mutedtext", gap=0)
     # the old guess
-    c.point((2.0, 0), color="muted", hollow=True, r=2.6)
-    c.text((2.0, -0.35), "old guess", pos="below", size="footnotesize", color="muted")
-    c.text((2.0, 0.35), "$\\sim\\!10^{14}$ ?", pos="above", size="small", color="muted")
+    c.point((0.75, 0), color="muted", hollow=True, r=2.6)
+    c.text((0.75, -0.17), "\\strut old guess", size="footnotesize", color="mutedtext")
+    c.text((0.75, 0.2), "$\\sim\\!10^{14}$ ?", size="small", color="mutedtext")
     # 2013
-    c.point((6.0, 0), color="ink", r=2.6)
-    c.text((6.0, -0.35), "2013", pos="below", size="footnotesize")
-    c.text((6.0, 0.35), "$3.72\\times10^{13}$", pos="above", size="small")
-    # 2016
-    c.point((9.0, 0), color="accent", r=2.6)
-    c.text((9.0, -0.35), "2016", pos="below", size="footnotesize", color="accent")
-    c.segment((8.4, 1.0), (9.6, 1.0), color="accent", width=1.2)
-    c.tick((8.4, 1.0), (0, 1), length=6, color="accent")
-    c.tick((9.6, 1.0), (0, 1), length=6, color="accent")
-    c.segment((9.0, 0), (9.0, 1.0), color="accent", width=0.6, dash="dashed")
-    c.text((9.0, 1.05), "$\\sim\\!3\\times10^{13}$", pos="above", size="small", color="accent")
+    c.point((2.2, 0), r=2.6)
+    c.text((2.2, -0.17), "\\strut 2013", size="footnotesize")
+    c.text((2.2, 0.2), "$3.72\\times10^{13}$", size="small")
+    # 2016, with a bar for how far the number may lie either way
+    c.point((3.4, 0), color="accent", r=2.6)
+    c.text((3.4, -0.17), "\\strut 2016", size="footnotesize", color="accent")
+    c.text((3.4, 0.2), "$\\sim\\!3\\times10^{13}$", size="small", color="accent")
+    c.segment((3.05, 0.4), (3.75, 0.4), color="accent", width=1.3)
+    for x in (3.05, 3.75):
+        c.segment((x, 0.33), (x, 0.47), color="accent", width=1.3)

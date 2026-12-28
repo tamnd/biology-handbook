@@ -1,7 +1,7 @@
 ---
 title: Đọc một kích thước ra từ một bức tranh
 source: content/F1-biology-by-the-numbers/01-the-ladder-of-sizes/04-read-a-size-off-a-picture.md
-source_hash: 0613998c
+source_hash: 40d204e8
 translator: agent:f1-ch01
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bạn chỉ có thể đặt một vật lên thang kích thước một khi b�
 
 @fig:f1-01-onion-scale cho thấy phương pháp với một dải vảy hành. Các tế bào nằm trên một cái thước in chia vạch milimét, cả hai được chụp ở cùng độ phóng. Một tế bào thẳng hàng với cái thước ở khoảng một phần ba milimét. Không cần kính hiển vi nào tự đếm hộ bạn; chiều dài được đọc so với cái thang, giống như cách bạn đọc một tấm bản đồ so với thanh tỉ lệ của nó.
 
-::: figure fig:f1-01-onion-scale {fig=f1-01-onion-scale width=0.85 alt="Hai dải, một trên một dưới, thẳng hàng ở cùng bề rộng. Dải trên là một hàng tế bào vảy hành dài hình viên gạch, mỗi tế bào có một chấm nhỏ là nhân của nó. Dải dưới là một cái thước in ghi 0, 1, 2, 3 và 4 milimét. Một dấu ngoặc trên một tế bào hành thẳng hàng với cái thước và cho thấy tế bào dài khoảng 0,3 milimét. Một ghi chú viết: đo trên cùng bức tranh với cái thang, nên chiều dài được đọc thẳng từ cái thước."}
+::: figure fig:f1-01-onion-scale {fig=f1-01-onion-scale width=0.85 alt="Hai dải, một trên một dưới, thẳng hàng ở cùng bề rộng. Dải trên là một hàng tế bào vảy hành dài hình viên gạch, mỗi tế bào có một chấm nhỏ là nhân của nó. Dải dưới là một cái thước in ghi 0, 1, 2, 3 và 4 milimét. Một dấu ngoặc trên một tế bào hành thẳng hàng với cái thước và cho thấy tế bào dài khoảng 0,3 milimét."}
 Các tế bào vảy hành trên một cái thước in chia vạch milimét, cả hai ở cùng độ phóng. Dấu ngoặc trên một tế bào thẳng hàng với cái thước ở khoảng \qty{0.3}{mm}. Một kích thước đọc so với một thang trong cùng bức tranh không cần dụng cụ nào khác.
 :::
 

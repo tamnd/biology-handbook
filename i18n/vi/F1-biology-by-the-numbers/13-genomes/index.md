@@ -1,7 +1,7 @@
 ---
 title: Hệ gene
 source: content/F1-biology-by-the-numbers/13-genomes/index.md
-source_hash: cf6eb2fd
+source_hash: 17063279
 translator: agent:f1-ch13
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Hãy trả lời năm câu hỏi này trước. Nếu một câu trả lời kh�
 
 Lối đi qua chương ở @fig:f1-13-chapter-map. Ba chặng đầu cố định ba con số quan trọng: kích thước của một hệ gene theo cặp base, số gene của nó, và khối lượng DNA của nó, tức giá trị C. Chặng thứ tư đặt ba số đấu với nhau trên khắp sự sống và gặp củ hành tây. Chặng thứ năm hỏi cái gì lấp đầy một hệ gene lớn nếu không phải là gene, và chặng cuối dẹp các ý sai.
 
-::: figure fig:f1-13-chapter-map {fig=f1-13-chapter-map width=0.9 alt="Một lối đi với sáu chặng, trái sang phải, mỗi chặng có một con số và một biểu tượng nhỏ. Một, đếm cặp base, một cái thang ngắn với các nấc DNA. Hai, đếm gene, một dải DNA với vài khối được đánh dấu. Ba, giá trị C, một cái cân nhỏ cân một cuộn DNA. Bốn, phép thử hành tây, một củ hành tây. Năm, cái gì lấp đầy một hệ gene lớn, một dải DNA phần lớn được tô bóng với vài gene. Sáu, các ý sai cần để ý, một tam giác cảnh báo. Ba chặng đầu cố định ba con số, chặng thứ tư đặt chúng đấu nhau, chặng thứ năm giải thích khoảng cách, và chặng cuối cho các lời dặn."}
+::: figure fig:f1-13-chapter-map {fig=f1-13-chapter-map width=0.9 alt="Một lối đi với sáu chặng, xếp thành hai hàng, mỗi hàng đọc từ trái sang phải, mỗi chặng có một con số và một biểu tượng nhỏ. Một, đếm cặp base, một cái thang ngắn với các nấc DNA. Hai, đếm gene, một dải DNA với vài khối được đánh dấu. Ba, giá trị C, một cái cân nhỏ cân một cuộn DNA. Bốn, phép thử hành tây, một củ hành tây bên cạnh một hình người. Năm, cái gì lấp đầy một hệ gene lớn, một dải DNA phần lớn được tô bóng với vài gene. Sáu, các ý sai cần để ý, một tam giác cảnh báo. Ba chặng đầu cố định ba con số, chặng thứ tư đặt chúng đấu nhau, chặng thứ năm giải thích khoảng cách, và chặng cuối cho các lời dặn."}
 Sáu chặng, theo thứ tự bạn gặp. Bạn cố định kích thước theo cặp base ở @sec:counting-base-pairs, số gene ở @sec:counting-genes, và giá trị C ở @sec:the-c-value. Bạn đặt ba số đấu với nhau và gặp củ hành tây ở @sec:the-onion-test, hỏi cái gì lấp đầy một hệ gene lớn ở @sec:what-fills-a-large-genome, và dẹp các ý sai ở @sec:genomes-wrong-ideas.
 :::
 
