@@ -43,7 +43,7 @@ An adult chops the onion and handles the spirit. Surgical spirit and other stron
 :::
 
 ::: figure fig:c1-07-lab-strands {fig=c1-07-lab-strands width=0.7 alt="A close view of the boundary in the glass. Below, the pale onion liquid. Above, the clear spirit. At the line between them, white cloudy strings rise and tangle, some caught on a wooden skewer being pulled up."}
-What you should see: a white, cloudy tangle of threads at the boundary, rising into the spirit. It is the clumped DNA of a great many cells, not one molecule. The photograph is of a typical result, not from our kit.
+What you should see: a white, cloudy tangle of threads at the boundary, rising into the spirit. It is the clumped DNA of a great many cells, not one molecule. This is our own drawing of a typical result, not a photograph from our kit.
 :::
 
 ## How long is the thread, across life?
