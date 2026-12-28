@@ -9,7 +9,7 @@ from bhb.figlib import figure
 
 
 @figure("f2-16-agents", size=(w(0.98), 2.7),
-        alt="A beaker of blue copper sulphate solution with a grey strip of zinc metal dipped in. Electrons flow as a"
+        alt="A beaker of blue copper sulfate solution with a grey strip of zinc metal dipped in. Electrons flow as a"
             " labelled arrow from the zinc into the solution. The zinc strip is drawn thinning, labelled zinc loses"
             " electrons, reducing agent, oxidised. Red-brown copper settles on the strip and at the bottom, labelled"
             " copper gains electrons, oxidising agent, reduced. A side note reads the blue fades as copper ions leave"

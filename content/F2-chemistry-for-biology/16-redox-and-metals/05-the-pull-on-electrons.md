@@ -2,7 +2,7 @@
 title: The pull on electrons
 ---
 
-Drop zinc into copper sulphate and the zinc dissolves while copper plates out. Drop copper into zinc sulphate and nothing happens. The reaction goes one way and not the other. Something decides the direction: some substances pull electrons harder than others, and electrons flow towards the stronger pull. This section puts a number on that pull.
+Drop zinc into copper sulfate and the zinc dissolves while copper plates out. Drop copper into zinc sulfate and nothing happens. The reaction goes one way and not the other. Something decides the direction: some substances pull electrons harder than others, and electrons flow towards the stronger pull. This section puts a number on that pull.
 
 ::: definition def:f2-16-electrochemical-series (Electrochemical series) {lean="none: a term of chemistry, not a statement of mathematics"}
 The **electrochemical series** is a list of half-reactions in order of their pull on electrons, each with a measured voltage called its standard electrode potential. A high, positive potential means a strong pull: that half-reaction takes electrons readily and runs as a reduction. A low or negative potential means a weak pull: that half-reaction gives electrons up and runs as an oxidation.

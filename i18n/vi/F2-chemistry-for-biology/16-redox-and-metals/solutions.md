@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F2-chemistry-for-biology/16-redox-and-metals/solutions.md
-source_hash: e5eacc48
+source_hash: aac6bfa8
 translator: agent:f2-ch16
 reviewed_by: ""
 ---

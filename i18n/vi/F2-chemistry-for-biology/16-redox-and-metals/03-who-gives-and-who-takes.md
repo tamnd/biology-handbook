@@ -1,7 +1,7 @@
 ---
 title: Ai cho và ai nhận
 source: content/F2-chemistry-for-biology/16-redox-and-metals/03-who-gives-and-who-takes.md
-source_hash: 9439efbf
+source_hash: f7f8d0f5
 translator: agent:f2-ch16
 reviewed_by: ""
 ---
@@ -20,8 +20,8 @@ Tác nhân làm cho bạn đồng hành của nó đúng điều mà tên của 
 
 Hãy giữ điều đó với sodium và chlorine của @sec:two-half-stories. Chlorine lấy electron từ sodium, nên chlorine là chất oxi hoá và chính nó bị khử. Sodium cho electron cho chlorine, nên sodium là chất khử và chính nó bị oxi hoá. Hãy nói chậm cho tới khi nó khắc sâu: chất oxi hoá lấy electron và bị khử; chất khử cho electron và bị oxi hoá. @fig:f2-16-agents chỉ cùng sự trao đổi ấy với zinc và copper.
 
-::: figure fig:f2-16-agents {fig=f2-16-agents width=0.98 alt="Một cốc đựng dung dịch copper sulphate màu xanh với một dải kim loại zinc màu xám nhúng vào. Các electron chảy thành một mũi tên ghi nhãn từ zinc vào dung dịch. Dải zinc được vẽ mỏng dần, ghi nhãn zinc mất electron, chất khử, bị oxi hoá. Copper màu nâu đỏ lắng trên dải và ở đáy, ghi nhãn copper nhận electron, chất oxi hoá, bị khử. Một ghi chú bên cạnh viết màu xanh nhạt đi khi các ion copper rời dung dịch."}
-Nhúng kim loại zinc vào copper sulphate xanh và một sự trao đổi xảy ra. Zinc cho electron và tan ra thành các ion zinc không màu; nó là chất khử, và nó bị oxi hoá. Các ion copper lấy các electron ấy và lắng xuống thành kim loại copper màu nâu đỏ; ion copper là chất oxi hoá, và nó bị khử. Màu xanh của dung dịch nhạt đi khi các ion copper của nó rời đi. Cùng sự trao đổi ấy đẩy chiếc đinh mà bạn thả vào copper sulphate trong các dự đoán mở đầu.
+::: figure fig:f2-16-agents {fig=f2-16-agents width=0.98 alt="Một cốc đựng dung dịch copper sulfate màu xanh với một dải kim loại zinc màu xám nhúng vào. Các electron chảy thành một mũi tên ghi nhãn từ zinc vào dung dịch. Dải zinc được vẽ mỏng dần, ghi nhãn zinc mất electron, chất khử, bị oxi hoá. Copper màu nâu đỏ lắng trên dải và ở đáy, ghi nhãn copper nhận electron, chất oxi hoá, bị khử. Một ghi chú bên cạnh viết màu xanh nhạt đi khi các ion copper rời dung dịch."}
+Nhúng kim loại zinc vào copper sulfate xanh và một sự trao đổi xảy ra. Zinc cho electron và tan ra thành các ion zinc không màu; nó là chất khử, và nó bị oxi hoá. Các ion copper lấy các electron ấy và lắng xuống thành kim loại copper màu nâu đỏ; ion copper là chất oxi hoá, và nó bị khử. Màu xanh của dung dịch nhạt đi khi các ion copper của nó rời đi. Cùng sự trao đổi ấy đẩy chiếc đinh mà bạn thả vào copper sulfate trong các dự đoán mở đầu.
 :::
 
 Điều này trả lời dự đoán thứ hai từ đầu chương, và quả táo là một phản ứng oxi hoá - khử mà bạn có thể chạy trong bếp nhà mình. Mặt cắt của một quả táo hoá nâu vì một enzyme trong trái cây giúp oxygen lấy electron từ các hợp chất nhạt màu trong thịt quả, biến chúng thành các hợp chất nâu. Oxygen là chất oxi hoá. Nước chanh làm chậm sự hoá nâu vì nó đầy vitamin C, một chất khử: vitamin C cho các electron của chính nó cho oxygen trước, và bị dùng hết thay cho quả táo. Thực hành tại nhà dưới đây cho bạn tự thấy điều này, một cách an toàn, chỉ với trái cây.
@@ -46,7 +46,7 @@ Bạn sẽ thấy miếng trần hoá nâu trước và nhiều nhất, miếng 
 :::
 
 ::: check chk:f2-16-agents
-1. Trong phản ứng zinc và copper sulphate, hãy gọi tên chất oxi hoá và chất khử, và nói chất nào bị oxi hoá.
+1. Trong phản ứng zinc và copper sulfate, hãy gọi tên chất oxi hoá và chất khử, và nói chất nào bị oxi hoá.
 2. Hydrogen peroxide tẩy một vết bẩn bằng cách lấy electron từ hợp chất có màu. Hydrogen peroxide là chất oxi hoá hay chất khử?
 3. Trong sự hoá nâu của một quả táo cắt ra, oxygen lấy electron từ thịt quả. Chất nào là chất oxi hoá, oxygen hay thịt quả?
 :::

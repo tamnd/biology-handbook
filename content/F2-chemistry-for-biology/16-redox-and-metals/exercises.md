@@ -16,7 +16,7 @@ For each change, say whether the named atom is oxidised or reduced, and how many
 ::: exercise exr:f2-16-oxidation-numbers {level=1 kind=computation}
 Give the oxidation number of the named atom in each, using the rules of @sec:counting-the-electrons.
 
-1. Sulphur in $\mathrm{H_2S}$.
+1. Sulfur in $\mathrm{H_2S}$.
 2. Nitrogen in $\mathrm{NO_2}$.
 3. Manganese in $\mathrm{MnO_2}$.
 4. Carbon in methane, $\mathrm{CH_4}$, and in carbon dioxide, $\mathrm{CO_2}$.
@@ -41,8 +41,8 @@ Aluminium metal reacts with copper ions: $\mathrm{Al} + \mathrm{Cu^{2+}} \longri
 ::: exercise exr:f2-16-series {level=2 kind=context}
 Use the electrochemical series of @fig:f2-16-electrochemical-series, with silver at $+0.80$ volts.
 
-1. You dip an iron nail into copper sulphate. Which metal dissolves, and which plates out? Why?
-2. You dip a silver spoon into copper sulphate. Does anything happen? Why?
+1. You dip an iron nail into copper sulfate. Which metal dissolves, and which plates out? Why?
+2. You dip a silver spoon into copper sulfate. Does anything happen? Why?
 3. Rank these three as oxidising agents, strongest first: $\mathrm{Cu^{2+}}$, $\mathrm{Ag^+}$, $\mathrm{Zn^{2+}}$.
 :::
 

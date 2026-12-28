@@ -1,7 +1,7 @@
 ---
 title: Đếm các electron
 source: content/F2-chemistry-for-biology/16-redox-and-metals/02-counting-the-electrons.md
-source_hash: e1630651
+source_hash: 8297be2a
 translator: agent:f2-ch16
 reviewed_by: ""
 ---

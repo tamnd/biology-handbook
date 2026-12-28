@@ -1,7 +1,7 @@
 ---
 title: Oxi hoá - khử và kim loại
 source: content/F2-chemistry-for-biology/16-redox-and-metals/index.md
-source_hash: 168a5f0e
+source_hash: 14c02b33
 translator: agent:f2-ch16
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Sáu chặng. Đầu tiên, một chuyển dời mà mọi phản ứng oxi hoá
 
 Hãy viết câu trả lời của bạn cho hai câu hỏi này ra giấy trước khi đọc tiếp, và giữ tờ giấy. Một phỏng đoán sai thì có ích: bạn sẽ biết đúng lúc mình đổi ý.
 
-1. Bạn thả một chiếc đinh sắt sạch vào một dung dịch xanh của copper sulphate. Sau một giờ chiếc đinh được phủ một lớp copper màu nâu đỏ, và màu xanh của dung dịch đã nhạt đi. Một người bạn nói: "Copper hẳn đã dính vào sắt như sơn." Bạn có đồng ý không? Trả lời có hay không, và nói vì sao.
+1. Bạn thả một chiếc đinh sắt sạch vào một dung dịch xanh của copper sulfate. Sau một giờ chiếc đinh được phủ một lớp copper màu nâu đỏ, và màu xanh của dung dịch đã nhạt đi. Một người bạn nói: "Copper hẳn đã dính vào sắt như sơn." Bạn có đồng ý không? Trả lời có hay không, và nói vì sao.
 2. Bạn cắt một quả táo làm đôi. Trên một nửa bạn vắt nước chanh; nửa kia bạn để trần. Sau một giờ, nửa nào nâu hơn, và vì sao bạn nghĩ thế? Hãy viết phỏng đoán của bạn.
 
 @sec:splitting-the-reaction trả lời câu hỏi thứ nhất, và @sec:who-gives-and-who-takes trả lời câu hỏi thứ hai.

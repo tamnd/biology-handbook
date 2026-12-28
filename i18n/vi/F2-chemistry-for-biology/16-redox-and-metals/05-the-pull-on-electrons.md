@@ -1,12 +1,12 @@
 ---
 title: Lực kéo lên electron
 source: content/F2-chemistry-for-biology/16-redox-and-metals/05-the-pull-on-electrons.md
-source_hash: d57b676b
+source_hash: 37e250ee
 translator: agent:f2-ch16
 reviewed_by: ""
 ---
 
-Thả zinc vào copper sulphate và zinc tan ra trong khi copper kết lên. Thả copper vào zinc sulphate và không gì xảy ra. Phản ứng chạy một chiều chứ không chạy chiều kia. Có điều gì đó quyết định hướng: một số chất kéo electron mạnh hơn các chất khác, và các electron chảy về phía lực kéo mạnh hơn. Mục này đặt một con số cho lực kéo ấy.
+Thả zinc vào copper sulfate và zinc tan ra trong khi copper kết lên. Thả copper vào zinc sulfate và không gì xảy ra. Phản ứng chạy một chiều chứ không chạy chiều kia. Có điều gì đó quyết định hướng: một số chất kéo electron mạnh hơn các chất khác, và các electron chảy về phía lực kéo mạnh hơn. Mục này đặt một con số cho lực kéo ấy.
 
 ::: definition def:f2-16-electrochemical-series (Dãy điện hoá) {lean="none: a term of chemistry, not a statement of mathematics"}
 **Dãy điện hoá** là một danh sách các nửa phản ứng xếp theo thứ tự lực kéo của chúng lên electron, mỗi nửa kèm một điện áp đo được gọi là thế điện cực chuẩn của nó. Một thế cao, dương nghĩa là một lực kéo mạnh: nửa phản ứng ấy lấy electron sẵn sàng và chạy như một sự khử. Một thế thấp hoặc âm nghĩa là một lực kéo yếu: nửa phản ứng ấy nhường electron đi và chạy như một sự oxi hoá.

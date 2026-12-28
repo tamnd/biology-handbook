@@ -32,7 +32,7 @@ Answer these four questions first. If an answer does not come, read the place na
 1. What is an [[ion]], and how does an atom become one? (Chapter 2.)
 2. Which atom pulls harder on a shared pair of electrons, one of high [[electronegativity]] or one of low? (Chapter 2.)
 3. The [[gibbs-free-energy]] change of a reaction tells you whether it goes by itself. Which sign means it does? (Chapter 11.)
-4. Name one metal, and say one everyday thing it does that a non-metal such as sulphur does not. (General knowledge.)
+4. Name one metal, and say one everyday thing it does that a non-metal such as sulfur does not. (General knowledge.)
 :::
 
 ## The map of the chapter
@@ -47,7 +47,7 @@ Six stops. First, the one move that every redox reaction shares: one substance l
 
 Write your answers to these two questions on paper before you read on, and keep the paper. A wrong guess is useful: you will know the moment when you change your mind.
 
-1. You drop a clean iron nail into a blue solution of copper sulphate. After an hour the nail is coated with a film of red-brown copper, and the blue of the solution has faded. A friend says: "The copper must have stuck to the iron like paint." Do you agree? Answer yes or no, and say why.
+1. You drop a clean iron nail into a blue solution of copper sulfate. After an hour the nail is coated with a film of red-brown copper, and the blue of the solution has faded. A friend says: "The copper must have stuck to the iron like paint." Do you agree? Answer yes or no, and say why.
 2. You cut an apple in two. On one half you squeeze lemon juice; the other you leave bare. After an hour, which half is browner, and why do you think so? Write your guess.
 
 @sec:splitting-the-reaction answers the first question, and @sec:who-gives-and-who-takes answers the second.

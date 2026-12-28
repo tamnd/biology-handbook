@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F2-chemistry-for-biology/16-redox-and-metals/exercises.md
-source_hash: 799625a0
+source_hash: d6fbd44e
 translator: agent:f2-ch16
 reviewed_by: ""
 ---
@@ -45,8 +45,8 @@ Kim loại aluminium phản ứng với các ion copper: $\mathrm{Al} + \mathrm{
 ::: exercise exr:f2-16-series {level=2 kind=context}
 Hãy dùng dãy điện hoá của @fig:f2-16-electrochemical-series, với silver ở $+0.80$ vôn.
 
-1. Bạn nhúng một chiếc đinh sắt vào copper sulphate. Kim loại nào tan ra, và kim loại nào kết lên? Vì sao?
-2. Bạn nhúng một chiếc thìa silver vào copper sulphate. Có gì xảy ra không? Vì sao?
+1. Bạn nhúng một chiếc đinh sắt vào copper sulfate. Kim loại nào tan ra, và kim loại nào kết lên? Vì sao?
+2. Bạn nhúng một chiếc thìa silver vào copper sulfate. Có gì xảy ra không? Vì sao?
 3. Hãy xếp ba chất này làm chất oxi hoá, mạnh nhất trước: $\mathrm{Cu^{2+}}$, $\mathrm{Ag^+}$, $\mathrm{Zn^{2+}}$.
 :::
 
