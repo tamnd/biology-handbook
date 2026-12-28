@@ -46,7 +46,7 @@ Vì phản ứng đếm theo mol, không theo gam, và hai chất phản ứng c
 :::
 
 ::: answer chk:f2-08-leftover
-Bột nở còn dư lại, khoảng 0,077 mol của nó. Để dùng hết nó bạn sẽ thêm acetic acid, đủ để khớp với bột nở một đối một, hoặc bắt đầu với ít bột nở hơn.
+Baking soda còn dư lại, khoảng 0,077 mol của nó. Để dùng hết nó bạn sẽ thêm acetic acid, đủ để khớp với baking soda một đối một, hoặc bắt đầu với ít baking soda hơn.
 :::
 
 ::: answer chk:f2-08-water-role
@@ -132,13 +132,13 @@ Không khối lượng nào bị huỷ. Gỗ nối với oxygen từ không khí
 :::
 
 ::: answer exr:f2-08-limiting-calc
-1. 0,10 mol bột nở, 0,050 mol acetic acid. 2. Acetic acid. 3. 2,2 g carbon dioxide; còn dư 4,2 g bột nở.
+1. 0,10 mol baking soda, 0,050 mol acetic acid. 2. Acetic acid. 3. 2,2 g carbon dioxide; còn dư 4,2 g baking soda.
 :::
 
 ::: solution exr:f2-08-limiting-calc
 1. $n(\mathrm{NaHCO_3}) = 8.4 / 84 = 0.10$ mol. $n(\mathrm{CH_3COOH}) = 3.0 / 60 = 0.050$ mol.
 2. Tỉ lệ là một đối một, nên chất phản ứng có ít mol hơn cạn trước. Đó là acetic acid, ở 0,050 mol.
-3. Carbon dioxide theo acid, một đối một: $0.050 \times 44 = 2.2$ g. Acid dùng 0,050 mol bột nở, để lại $0.10 - 0.050 = 0.050$ mol, tức là $0.050 \times 84 = 4.2$ g bột nở chưa phản ứng.
+3. Carbon dioxide theo acid, một đối một: $0.050 \times 44 = 2.2$ g. Acid dùng 0,050 mol baking soda, để lại $0.10 - 0.050 = 0.050$ mol, tức là $0.050 \times 84 = 4.2$ g baking soda chưa phản ứng.
 :::
 
 ::: answer exr:f2-08-water-split
@@ -172,19 +172,19 @@ Không khối lượng nào bị huỷ. Gỗ nối với oxygen từ không khí
 :::
 
 ::: answer exr:f2-08-read-plot
-1. Ở bên trái, thêm giấm tạo thêm khí; giấm là chất giới hạn. 2. Ở bên phải, thêm giấm chẳng làm gì; bột nở là chất giới hạn. 3. Chỗ gấp đánh dấu tỉ lệ nơi không chất phản ứng nào còn thừa.
+1. Ở bên trái, thêm giấm tạo thêm khí; giấm là chất giới hạn. 2. Ở bên phải, thêm giấm chẳng làm gì; baking soda là chất giới hạn. 3. Chỗ gấp đánh dấu tỉ lệ nơi không chất phản ứng nào còn thừa.
 :::
 
 ::: solution exr:f2-08-read-plot
-Ở bên trái chỗ gấp, bột nở còn thừa và giấm cạn, nên mỗi chút giấm thêm vào phản ứng trọn vẹn và tạo thêm khí. Quả bóng lớn lên, và giấm là chất phản ứng giới hạn. Ở bên phải chỗ gấp, toàn bộ bột nở đã được dùng hết, nên bột nở nay là chất giới hạn; thêm giấm không tìm thấy gì để phản ứng và quả bóng ngừng lớn. Chỗ gấp là lượng giấm khớp đúng với bột nở cố định, điểm nơi hai chất gặp nhau theo tỉ lệ của phương trình.
+Ở bên trái chỗ gấp, baking soda còn thừa và giấm cạn, nên mỗi chút giấm thêm vào phản ứng trọn vẹn và tạo thêm khí. Quả bóng lớn lên, và giấm là chất phản ứng giới hạn. Ở bên phải chỗ gấp, toàn bộ baking soda đã được dùng hết, nên baking soda nay là chất giới hạn; thêm giấm không tìm thấy gì để phản ứng và quả bóng ngừng lớn. Chỗ gấp là lượng giấm khớp đúng với baking soda cố định, điểm nơi hai chất gặp nhau theo tỉ lệ của phương trình.
 :::
 
 ::: answer exr:f2-08-design-ratio
-Giữ bột nở cố định, đổi giấm, đo khí mỗi lần, và tìm lượng giấm dùng hết bột nở đúng vừa đủ. Lượng đó cho tỉ lệ.
+Giữ baking soda cố định, đổi giấm, đo khí mỗi lần, và tìm lượng giấm dùng hết baking soda đúng vừa đủ. Lượng đó cho tỉ lệ.
 :::
 
 ::: solution exr:f2-08-design-ratio
-Cân cùng một lượng bột nở vào vài cái chai. Thêm một lượng giấm khác nhau, đã đo, vào mỗi chai, và hứng khí bằng một quả bóng lỏng, như trong phòng thí nghiệm. Đo kích thước mỗi quả bóng và vẽ nó theo lượng giấm. Quả bóng lớn lên cho đến khi bột nở cạn, rồi ngừng; lượng giấm ở chỗ gấp dùng hết bột nở cố định đúng vừa đủ, điều này cho tỉ lệ giấm với bột nở. Chỉ dùng bột nở và giấm, và không bao giờ trộn các sản phẩm tẩy rửa. Một lần thử có thể bị hỏng theo vài cách. Khí có thể rò qua một quả bóng lỏng, giấm có thể không cùng một độ mạnh, hoặc một ít bột nở có thể dính khô vào thành và không bao giờ gặp giấm.
+Cân cùng một lượng baking soda vào vài cái chai. Thêm một lượng giấm khác nhau, đã đo, vào mỗi chai, và hứng khí bằng một quả bóng lỏng, như trong phòng thí nghiệm. Đo kích thước mỗi quả bóng và vẽ nó theo lượng giấm. Quả bóng lớn lên cho đến khi baking soda cạn, rồi ngừng; lượng giấm ở chỗ gấp dùng hết baking soda cố định đúng vừa đủ, điều này cho tỉ lệ giấm với baking soda. Chỉ dùng baking soda và giấm, và không bao giờ trộn các sản phẩm tẩy rửa. Một lần thử có thể bị hỏng theo vài cách. Khí có thể rò qua một quả bóng lỏng, giấm có thể không cùng một độ mạnh, hoặc một ít baking soda có thể dính khô vào thành và không bao giờ gặp giấm.
 :::
 
 ::: answer exr:f2-08-judge-carbon
@@ -212,9 +212,9 @@ Khối lượng carbon dioxide là $264/180$ lần khối lượng glucose, vì 
 :::
 
 ::: hint exr:f2-08-balloon-project
-Một quả bóng gần giống một quả cầu, nên thể tích của nó lớn lên theo lập phương của bề rộng. Đo bề rộng theo cùng cách mỗi lần, giữ nhiệt độ và bột nở cố định, và đọc giấm ở chỗ gấp của đồ thị thể tích theo giấm.
+Một quả bóng gần giống một quả cầu, nên thể tích của nó lớn lên theo lập phương của bề rộng. Đo bề rộng theo cùng cách mỗi lần, giữ nhiệt độ và baking soda cố định, và đọc giấm ở chỗ gấp của đồ thị thể tích theo giấm.
 :::
 
 ::: answer exr:f2-08-balloon-project
-Một kế hoạch tốt đo bề rộng của mỗi quả bóng bằng một sợi dây, tìm bán kính từ $r = \text{width}/(2\pi)$, và lấy thể tích là $\tfrac{4}{3}\pi r^3$. Nó dùng cùng cái chai, cùng bột nở và cùng nhiệt độ qua năm lần thử, và chỉ đổi giấm. Đồ thị thể tích theo giấm đi lên rồi phẳng ra; chỗ gấp cho lượng giấm khớp với bột nở cố định.
+Một kế hoạch tốt đo bề rộng của mỗi quả bóng bằng một sợi dây, tìm bán kính từ $r = \text{width}/(2\pi)$, và lấy thể tích là $\tfrac{4}{3}\pi r^3$. Nó dùng cùng cái chai, cùng baking soda và cùng nhiệt độ qua năm lần thử, và chỉ đổi giấm. Đồ thị thể tích theo giấm đi lên rồi phẳng ra; chỗ gấp cho lượng giấm khớp với baking soda cố định.
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.63pt" height="221.7pt" viewBox="0 0 372.63 221.7">
 <!-- figure f2-11-direction-across-scales from figs/F2/f2-11-direction-across-scales.py, function direction_across_scales; fig:f2-11-direction-across-scales -->
-<metadata id="m3-figure">{"name": "f2-11-direction-across-scales", "source": "figs/F2/f2-11-direction-across-scales.py", "function": "direction_across_scales", "labels": ["fig:f2-11-direction-across-scales"], "sha256": "a849e1e16a14e68faa9b48300383a8cad9b5f92789db5415ebfd5f24d132aa76", "sidecar": "3e14a3b10aaf3644e93eca4132c0c81b385b1f32649755e2bda0620951f0fc6a", "alt": "A vertical ladder of free energy in joules, climbing by factors of ten from ten to the fourth up to ten to the seventh. Near the bottom, at about 50 kilojoules, a line marked one mole of ATP spent on a coupled step. In the middle, at about 2800 kilojoules, a line marked one mole of glucose fully oxidised, with a note that the cell captures about a third of it as ATP. Near the top, at about ten megajoules, a line marked a day of food for one adult. An arrow on the right reads: at every rung a change runs down in free energy, and the body stays ordered by pouring entropy out to its surroundings."}</metadata>
+<metadata id="m3-figure">{"name": "f2-11-direction-across-scales", "source": "figs/F2/f2-11-direction-across-scales.py", "function": "direction_across_scales", "labels": ["fig:f2-11-direction-across-scales"], "sha256": "a849e1e16a14e68faa9b48300383a8cad9b5f92789db5415ebfd5f24d132aa76", "sidecar": "3e2518660b9d28d97be3199582a227533e0f1576388d752ff2f1b40600e7675a", "alt": "A vertical ladder of free energy in joules, climbing by factors of ten from ten to the fourth up to ten to the seventh. Near the bottom, at about 50 kilojoules, a line marked one mole of ATP spent on a coupled step. In the middle, at about 2800 kilojoules, a line marked one mole of glucose fully oxidised, with a note that the cell captures about a third of it as ATP. Near the top, at about ten megajoules, a line marked a day of food for one adult. An arrow on the right reads: at every rung a change runs down in free energy, and the body stays ordered by pouring entropy out to its surroundings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -418,24 +418,24 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-42" x="129.823" y="88.362"/>
-<use xlink:href="#glyph-0-33" x="134.211" y="88.362"/>
+<use xlink:href="#glyph-0-18" x="134.211" y="88.362"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-22" x="141.052" y="88.362"/>
-<use xlink:href="#glyph-0-9" x="145.869" y="88.362"/>
-<use xlink:href="#glyph-0-43" x="150.382" y="88.362"/>
-<use xlink:href="#glyph-0-27" x="154.474" y="88.362"/>
+<use xlink:href="#glyph-0-22" x="138.867" y="88.362"/>
+<use xlink:href="#glyph-0-9" x="143.684" y="88.362"/>
+<use xlink:href="#glyph-0-43" x="148.197" y="88.362"/>
+<use xlink:href="#glyph-0-27" x="152.289" y="88.362"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-44" x="159.569" y="88.362"/>
-<use xlink:href="#glyph-0-45" x="163.733" y="88.362"/>
-<use xlink:href="#glyph-0-29" x="167.897" y="88.362"/>
-<use xlink:href="#glyph-0-29" x="172.06" y="88.362"/>
+<use xlink:href="#glyph-0-44" x="157.384" y="88.362"/>
+<use xlink:href="#glyph-0-45" x="161.548" y="88.362"/>
+<use xlink:href="#glyph-0-29" x="165.712" y="88.362"/>
+<use xlink:href="#glyph-0-29" x="169.876" y="88.362"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-30" x="178.463" y="88.362"/>
-<use xlink:href="#glyph-0-11" x="183.047" y="88.362"/>
-<use xlink:href="#glyph-0-46" x="185.931" y="88.362"/>
+<use xlink:href="#glyph-0-30" x="176.278" y="88.362"/>
+<use xlink:href="#glyph-0-11" x="180.862" y="88.362"/>
+<use xlink:href="#glyph-0-46" x="183.746" y="88.362"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-30" x="53.766" y="99.306"/>

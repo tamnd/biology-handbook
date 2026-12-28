@@ -25,7 +25,7 @@ Sau chương này bạn có thể:
 - dùng các con số trong một phương trình cân bằng và [[mole]] để tính khối lượng của một chất từ khối lượng của một chất khác;
 - tìm chất phản ứng giới hạn của một phản ứng, và tính nó cho phép tạo ra bao nhiêu sản phẩm;
 - giải thích khối lượng của một cái cây đến từ đâu, bằng phương trình cân bằng của quang hợp;
-- làm một thí nghiệm tại nhà an toàn với bột nở và giấm để tìm chất phản ứng nào cạn trước.
+- làm một thí nghiệm tại nhà an toàn với baking soda và giấm để tìm chất phản ứng nào cạn trước.
 
 ## Bạn đã sẵn sàng chưa?
 
@@ -42,7 +42,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu không trả l
 
 Đường đi qua chương nằm ở @fig:f2-08-chapter-map. Nó bắt đầu với câu đố của cái cây và dựng lên công cụ của phương trình cân bằng. Rồi nó đếm nguyên tử, tìm cái gì cạn, và quay lại cái cây với câu trả lời trong tay.
 
-::: figure fig:f2-08-chapter-map {fig=f2-08-chapter-map width=1 alt="Một hàng năm hộp có đánh số nối từ trái sang phải bằng các mũi tên, mỗi hộp có một tiêu đề ngắn: câu đố của cây liễu, cân bằng phương trình, đếm bằng mol, khi một chất cạn, và carbon thành gỗ. Một mũi tên nhánh rẽ xuống từ hộp bốn đến một hộp thứ sáu bên dưới, ghi phòng thí nghiệm tại nhà, bột nở và giấm dưới một quả bóng."}
+::: figure fig:f2-08-chapter-map {fig=f2-08-chapter-map width=1 alt="Một hàng năm hộp có đánh số nối từ trái sang phải bằng các mũi tên, mỗi hộp có một tiêu đề ngắn: câu đố của cây liễu, cân bằng phương trình, đếm bằng mol, khi một chất cạn, và carbon thành gỗ. Một mũi tên nhánh rẽ xuống từ hộp bốn đến một hộp thứ sáu bên dưới, ghi phòng thí nghiệm tại nhà, baking soda và giấm dưới một quả bóng."}
 Năm điểm dừng. Điểm đầu đặt ra câu đố và định luật bảo toàn khối lượng. Ba điểm tiếp theo dựng các công cụ: phương trình cân bằng, đếm bằng mol, và chất phản ứng cạn trước. Điểm cuối đưa các công cụ trở lại cái cây và trả lời khối lượng của nó đến từ đâu.
 :::
 
@@ -51,6 +51,6 @@ Năm điểm dừng. Điểm đầu đặt ra câu đố và định luật bả
 Hãy viết câu trả lời cho hai câu hỏi này ra giấy trước khi đọc tiếp, và giữ lại tờ giấy. Một phỏng đoán sai vẫn có ích: bạn sẽ biết đúng lúc mình đổi ý.
 
 1. Bạn đốt một khúc gỗ khô nặng 1 kg trong một bếp lửa hở cho đến khi chỉ còn lại một đống tro nhỏ, nặng 20 g. Khối lượng có bị huỷ đi không? Nếu không, phần còn lại đã đi đâu?
-2. Bạn cho 10 g bột nở vào một chai và rót vào một chút giấm. Sự sủi bọt ngừng lại trong khi vẫn còn nhiều bột nở trong chai. Điều đó cho bạn biết gì về giấm?
+2. Bạn cho 10 g baking soda vào một chai và rót vào một chút giấm. Sự sủi bọt ngừng lại trong khi vẫn còn nhiều baking soda trong chai. Điều đó cho bạn biết gì về giấm?
 
 @sec:the-riddle-of-the-willow trả lời câu hỏi thứ nhất. @sec:when-one-runs-out trả lời câu thứ hai.

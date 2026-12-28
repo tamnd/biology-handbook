@@ -6,13 +6,13 @@ translator: agent:f2-ch03
 reviewed_by: ""
 ---
 
-Hãy bắt đầu với muối trong tấm mở đầu. Một nguyên tử natri có một electron ở lớp vỏ ngoài, và một nguyên tử clo có bảy, thiếu một so với tám electron đầy. Có một cuộc trao đổi đơn giản để thực hiện. Nguyên tử natri cho electron ngoài lẻ loi của nó cho nguyên tử clo. Giờ cả hai đều có một lớp vỏ ngoài đầy: natri đã tụt về lớp vỏ đầy phía dưới, và clo đã lấp đầy lớp vỏ của nó lên tám. @fig:f2-03-ionic-transfer vẽ sự trao tay này.
+Hãy bắt đầu với muối trong tấm mở đầu. Một nguyên tử sodium có một electron ở lớp vỏ ngoài, và một nguyên tử chlorine có bảy, thiếu một so với tám electron đầy. Có một cuộc trao đổi đơn giản để thực hiện. Nguyên tử sodium cho electron ngoài lẻ loi của nó cho nguyên tử chlorine. Giờ cả hai đều có một lớp vỏ ngoài đầy: sodium đã tụt về lớp vỏ đầy phía dưới, và chlorine đã lấp đầy lớp vỏ của nó lên tám. @fig:f2-03-ionic-transfer vẽ sự trao tay này.
 
-::: figure fig:f2-03-ionic-transfer {fig=f2-03-ionic-transfer width=0.85 alt="Bên trái, một nguyên tử natri có một chấm ở vòng ngoài và một nguyên tử clo có bảy chấm ở vòng ngoài. Một mũi tên cong đưa chấm đơn lẻ từ natri sang chỗ trống trong vòng của clo. Bên phải, natri giờ là một vòng tròn nhỏ hơn có ghi dấu cộng và không còn chấm ngoài, và clo là một vòng tròn lớn hơn có ghi dấu trừ và một vòng đầy tám chấm. Hai thứ được vẽ gần nhau, hút lẫn nhau."}
-Natri cho, clo nhận. Electron ngoài đơn lẻ của natri chuyển sang clo, vốn còn chỗ cho một electron nữa. Cả hai nguyên tử giờ có một lớp vỏ ngoài đầy. Natri còn lại nhiều hơn một proton so với electron, nên nó mang một điện tích dương; clo có nhiều hơn một electron so với proton, nên nó mang một điện tích âm.
+::: figure fig:f2-03-ionic-transfer {fig=f2-03-ionic-transfer width=0.85 alt="Bên trái, một nguyên tử sodium có một chấm ở vòng ngoài và một nguyên tử chlorine có bảy chấm ở vòng ngoài. Một mũi tên cong đưa chấm đơn lẻ từ sodium sang chỗ trống trong vòng của chlorine. Bên phải, sodium giờ là một vòng tròn nhỏ hơn có ghi dấu cộng và không còn chấm ngoài, và chlorine là một vòng tròn lớn hơn có ghi dấu trừ và một vòng đầy tám chấm. Hai thứ được vẽ gần nhau, hút lẫn nhau."}
+Sodium cho, chlorine nhận. Electron ngoài đơn lẻ của sodium chuyển sang chlorine, vốn còn chỗ cho một electron nữa. Cả hai nguyên tử giờ có một lớp vỏ ngoài đầy. Sodium còn lại nhiều hơn một proton so với electron, nên nó mang một điện tích dương; chlorine có nhiều hơn một electron so với proton, nên nó mang một điện tích âm.
 :::
 
-Sự trao tay để cả hai nguyên tử tích điện. Natri đã mất một electron, nên nó có nhiều hơn một proton so với electron và mang một điện tích dương đơn. Ta viết nó là $\mathrm{Na}^+$. Clo đã nhận thêm một electron, nên nó mang một điện tích âm đơn, viết là $\mathrm{Cl}^-$. Một nguyên tử tích điện như vậy là một ion, mà bạn đã gặp ở Chương 2. Hai ion mang điện tích trái dấu, nên chúng hút nhau, như hai cực khác dấu của hai thanh nam châm hút vào nhau. Lực hút này là liên kết.
+Sự trao tay để cả hai nguyên tử tích điện. Sodium đã mất một electron, nên nó có nhiều hơn một proton so với electron và mang một điện tích dương đơn. Ta viết nó là $\mathrm{Na}^+$. Chlorine đã nhận thêm một electron, nên nó mang một điện tích âm đơn, viết là $\mathrm{Cl}^-$. Một nguyên tử tích điện như vậy là một ion, mà bạn đã gặp ở Chương 2. Hai ion mang điện tích trái dấu, nên chúng hút nhau, như hai cực khác dấu của hai thanh nam châm hút vào nhau. Lực hút này là liên kết.
 
 ::: definition def:f2-03-ionic-bond (Liên kết ion) {lean="none: a term of chemistry, not a statement of mathematics"}
 Một **liên kết ion** là lực hút giữa một ion dương và một ion âm, hình thành khi một nguyên tử cho một hay nhiều electron cho nguyên tử khác. Bên cho còn lại mang điện dương và bên nhận mang điện âm, và các điện tích trái dấu giữ chúng với nhau. Liên kết không phải là một vật được thêm vào giữa các nguyên tử. Nó là lực hút điện thuần tuý của hai điện tích trái dấu, cùng một lực làm một quả bóng bay đã cọ xát dính vào tường.
@@ -22,19 +22,19 @@ Hãy theo @prin:f2-03-lower-energy qua điều này. Hai ion tích điện đã 
 
 ## Một mạng tinh thể, không phải một cặp
 
-Một ion natri không bắt cặp với một ion clo rồi giữ riêng cho mình. Mỗi ion dương hút mọi ion âm ở gần nó, và ngược lại. Vậy nên các ion xếp vào một mạng lưới ba chiều đều đặn, với mỗi ion natri được bao quanh bởi sáu ion clo và mỗi ion clo bởi sáu ion natri. Mạng lưới này là một mạng tinh thể, và đó là vì sao một hạt muối là một tinh thể cứng, cạnh thẳng. @fig:f2-03-salt-lattice cho thấy một mẩu nhỏ của nó.
+Một ion sodium không bắt cặp với một ion chlorine rồi giữ riêng cho mình. Mỗi ion dương hút mọi ion âm ở gần nó, và ngược lại. Vậy nên các ion xếp vào một mạng lưới ba chiều đều đặn, với mỗi ion sodium được bao quanh bởi sáu ion chlorine và mỗi ion chlorine bởi sáu ion sodium. Mạng lưới này là một mạng tinh thể, và đó là vì sao một hạt muối là một tinh thể cứng, cạnh thẳng. @fig:f2-03-salt-lattice cho thấy một mẩu nhỏ của nó.
 
 ::: figure fig:f2-03-salt-lattice {fig=f2-03-salt-lattice width=0.8 alt="Một khối lập phương xây từ các quả bóng nhỏ theo kiểu bàn cờ hai loại. Các bóng nhỏ hơn có ghi dấu cộng và các bóng lớn hơn có ghi dấu trừ nằm ở các góc của một lưới lặp lại, sao cho mỗi bóng cộng có các bóng trừ làm láng giềng gần nhất ở trên, dưới và mỗi bên, và ngược lại. Các đường mảnh nối các láng giềng gần nhất để cho thấy cách xếp đều đặn."}
-Một khối nhỏ của mạng tinh thể muối. Các ion natri dương nhỏ hơn và các ion clo âm lớn hơn xếp vào một lưới đều đặn. Mỗi ion được giữ bởi sáu láng giềng trái dấu. Không có phân tử muối riêng rẽ nào trong một tinh thể: cả hạt là một mạng tinh thể, nên công thức NaCl chỉ cho tỉ lệ, một natri với một clo.
+Một khối nhỏ của mạng tinh thể muối. Các ion sodium dương nhỏ hơn và các ion chlorine âm lớn hơn xếp vào một lưới đều đặn. Mỗi ion được giữ bởi sáu láng giềng trái dấu. Không có phân tử muối riêng rẽ nào trong một tinh thể: cả hạt là một mạng tinh thể, nên công thức NaCl chỉ cho tỉ lệ, một sodium với một chlorine.
 :::
 
 Vì mỗi ion bị sáu láng giềng kẹp chặt, mạng tinh thể bền, và cần nhiều năng lượng để kéo nó rời ra. Đây là vì sao muối chỉ nóng chảy ở nhiệt độ cao, khoảng 800 độ C. Nó cũng cho bạn đáp án của câu hỏi dự đoán thứ hai, mà @sec:the-cost-of-breaking sẽ đặt thành số: lực kẹp ion trong muối mạnh hơn bạn có thể đoán.
 
 ## Muối trong nước
 
-Thả một hạt muối vào nước và nó biến mất. Mạng tinh thể rã ra, từng ion một, và các ion trôi đi vào nước. Điều này không vi phạm @prin:f2-03-lower-energy. Các phân tử nước xúm quanh mỗi ion và giữ nó, và việc giữ đó giải phóng đủ năng lượng để trả cho việc phá vỡ mạng tinh thể. Vì sao nước, trong mọi chất lỏng, làm được điều này là chuyện dùng chung không đều gặp trong @sec:sharing-that-is-not-equal, và là toàn bộ chủ đề của Chương 6. Ở đây, điểm cần nắm thật đơn giản: muối tan trong máu của bạn không nằm đó dưới dạng hạt hay dưới dạng phân tử. Nó là các ion natri và clo rời rạc, mỗi ion được bọc trong nước. @fig:f2-03-salt-dissolves cho thấy một hạt đang rã ra.
+Thả một hạt muối vào nước và nó biến mất. Mạng tinh thể rã ra, từng ion một, và các ion trôi đi vào nước. Điều này không vi phạm @prin:f2-03-lower-energy. Các phân tử nước xúm quanh mỗi ion và giữ nó, và việc giữ đó giải phóng đủ năng lượng để trả cho việc phá vỡ mạng tinh thể. Vì sao nước, trong mọi chất lỏng, làm được điều này là chuyện dùng chung không đều gặp trong @sec:sharing-that-is-not-equal, và là toàn bộ chủ đề của Chương 6. Ở đây, điểm cần nắm thật đơn giản: muối tan trong máu của bạn không nằm đó dưới dạng hạt hay dưới dạng phân tử. Nó là các ion sodium và chlorine rời rạc, mỗi ion được bọc trong nước. @fig:f2-03-salt-dissolves cho thấy một hạt đang rã ra.
 
-::: figure fig:f2-03-salt-dissolves {fig=f2-03-salt-dissolves width=0.85 alt="Bên trái, một góc của mạng tinh thể muối ở rìa một khối. Bên phải, các ion tự do trôi trong nước: mỗi ion natri dương có vài phân tử nước nhỏ quay sao cho mặt âm của chúng hướng về nó, và mỗi ion clo âm có các phân tử nước quay sao cho mặt dương của chúng hướng về nó. Các mũi tên cho thấy từng ion rời khối và chuyển vào nước."}
+::: figure fig:f2-03-salt-dissolves {fig=f2-03-salt-dissolves width=0.85 alt="Bên trái, một góc của mạng tinh thể muối ở rìa một khối. Bên phải, các ion tự do trôi trong nước: mỗi ion sodium dương có vài phân tử nước nhỏ quay sao cho mặt âm của chúng hướng về nó, và mỗi ion chlorine âm có các phân tử nước quay sao cho mặt dương của chúng hướng về nó. Các mũi tên cho thấy từng ion rời khối và chuyển vào nước."}
 Muối đang tan. Các phân tử nước kéo từng ion khỏi rìa mạng tinh thể và bao quanh mỗi ion, mặt tích điện của chúng quay về phía ion. Các ion rời rạc bọc nước trôi ra xa. Muối không biến thành thứ gì mới; mạng tinh thể của nó chỉ bị rã ra và các mảnh được mang đi.
 :::
 
@@ -70,7 +70,7 @@ Chỉ dùng muối ăn thông thường, nước máy ấm và lọ sạch. Đ�
 :::
 
 ::: check chk:f2-03-why-ions
-Một nguyên tử kali ở Nhóm 1, như natri, và một nguyên tử flo ở Nhóm 17, như clo. Hãy nói cái nào cho một electron và cái nào nhận một, và viết điện tích mỗi ion mang sau đó.
+Một nguyên tử potassium ở Nhóm 1, như sodium, và một nguyên tử flo ở Nhóm 17, như chlorine. Hãy nói cái nào cho một electron và cái nào nhận một, và viết điện tích mỗi ion mang sau đó.
 :::
 
 ::: check chk:f2-03-lattice-grip

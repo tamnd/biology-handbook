@@ -35,7 +35,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu không ra lờ
 ::: check chk:f2-05-ready
 1. Một phân tử nước thì gấp khúc, và đầu oxygen kéo cặp electron dùng chung mạnh hơn các đầu hydrogen. Điện tích âm nhỏ nằm ở đâu, và các điện tích dương nhỏ nằm ở đâu? (Chương 4, và Tập S16.)
 2. Bẻ gãy một liên kết cộng hoá trị luôn tốn năng lượng. Cái nào mạnh hơn, liên kết bên trong một phân tử hay lực hút giữa hai phân tử riêng rẽ? (Chương 3.)
-3. Ion là gì, và một ion natri khác một nguyên tử natri ở chỗ nào? (Tập S16.)
+3. Ion là gì, và một ion sodium khác một nguyên tử sodium ở chỗ nào? (Tập S16.)
 4. Nhiệt độ là thước đo mức độ chuyển động nhanh của các phân tử. Trong một chất lỏng ấm, các phân tử chuyển động nhanh hơn hay chậm hơn trong một chất lỏng lạnh? (Tập S16.)
 :::
 

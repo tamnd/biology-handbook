@@ -51,7 +51,7 @@ Nước sôi, $\mathrm{H_2O(l)} \rightarrow \mathrm{H_2O(g)}$, thu vào $\Delta 
 ::: exercise exr:f2-11-sign-chart {level=2 kind=context}
 Hãy đặt mỗi phản ứng vào một trong bốn trường hợp của @fig:f2-11-sign-chart, và nói ở những nhiệt độ nào thì nó tự diễn biến.
 
-1. Hydrogen peroxide phân huỷ thành nước và khí oxy: toả nhiệt, tạo ra một chất khí.
+1. Hydrogen peroxide phân huỷ thành nước và khí oxygen: toả nhiệt, tạo ra một chất khí.
 2. Nước đóng thành băng: toả nhiệt, làm giảm entropy.
 3. Đá vôi, $\mathrm{CaCO_3}$, phân huỷ thành vôi và khí carbon dioxide: thu nhiệt vào, tạo ra một chất khí.
 4. Một phản ứng thu nhiệt vào và làm giảm entropy.

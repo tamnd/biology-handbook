@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Bàn về nó
 
-1. Natri cháy trong nước và clo từng được dùng để giết, thế mà khi ghép thành muối chúng an toàn để ăn và có trong từng giọt máu của bạn. Điều này nói gì về sự khác biệt giữa một nguyên tố và các hợp chất của nó, và về việc phán xét một chất qua các nguyên tử mà nó chứa?
+1. Sodium cháy trong nước và chlorine từng được dùng để giết, thế mà khi ghép thành muối chúng an toàn để ăn và có trong từng giọt máu của bạn. Điều này nói gì về sự khác biệt giữa một nguyên tố và các hợp chất của nó, và về việc phán xét một chất qua các nguyên tử mà nó chứa?
 2. Chương lập luận rằng các nguyên tử không "muốn" một lớp vỏ đầy, và rằng từ đó che giấu nguyên nhân thật, vốn là năng lượng. Thế mà gần như mọi sách giáo khoa đều dùng nó. Một cách nói tắt cho đáp án đúng nhưng lí do sai có đáng giữ không? Khi nào một cách nói tắt như vậy bắt đầu gây hại?
 3. Lời khẳng định rằng một liên kết "giải phóng năng lượng khi nó bị phá vỡ" có trong nhiều sách và phim. Theo bạn vì sao một ý hữu ích mà sai đến thế lại tồn tại lâu đến vậy, và điều gì làm phiên bản đúng khó giữ hơn?
 
@@ -22,7 +22,7 @@ Bức tranh hiện đại về cặp dùng chung đến từ Gilbert Lewis, tron
 
 ## Nơi ý này được dùng
 
-Liên kết là nền của phần còn lại của tập này và của phần lớn sinh học. Việc dùng chung không đều gặp ở cuối chương này là chủ đề của Chương 4, về hình dạng các phân tử. Nó dẫn thẳng tới các liên kết hydro yếu của Chương 5 và hành vi kì lạ của nước trong Chương 6. Quy tắc rằng phá vỡ thì tốn năng lượng và tạo ra thì trả lại là gốc rễ của Chương 11, về cách tế bào xử lí năng lượng. Nó là ý duy nhất cần mang theo vào mọi lần bàn về sau về ATP, về đốt cháy thức ăn, và về vì sao một số phản ứng làm nóng môi trường xung quanh còn số khác làm mát chúng. Bất cứ nơi nào một cuốn sách nói một liên kết "giải phóng" năng lượng bằng cách bị phá vỡ, chương này là người canh gác của bạn.
+Liên kết là nền của phần còn lại của tập này và của phần lớn sinh học. Việc dùng chung không đều gặp ở cuối chương này là chủ đề của Chương 4, về hình dạng các phân tử. Nó dẫn thẳng tới các liên kết hydrogen yếu của Chương 5 và hành vi kì lạ của nước trong Chương 6. Quy tắc rằng phá vỡ thì tốn năng lượng và tạo ra thì trả lại là gốc rễ của Chương 11, về cách tế bào xử lí năng lượng. Nó là ý duy nhất cần mang theo vào mọi lần bàn về sau về ATP, về đốt cháy thức ăn, và về vì sao một số phản ứng làm nóng môi trường xung quanh còn số khác làm mát chúng. Bất cứ nơi nào một cuốn sách nói một liên kết "giải phóng" năng lượng bằng cách bị phá vỡ, chương này là người canh gác của bạn.
 
 ## Các sách khác
 
@@ -31,6 +31,6 @@ Liên kết là nền của phần còn lại của tập này và của phần 
 
 ## Các bài báo chính
 
-- Davy xé các hợp chất ra bằng một cục pin và rút ra natri và kali, cho thấy lực hút giữa các nguyên tử là lực điện [@davy1808].
+- Davy xé các hợp chất ra bằng một cục pin và rút ra sodium và potassium, cho thấy lực hút giữa các nguyên tử là lực điện [@davy1808].
 - Lewis đưa ra bức tranh cặp dùng chung của liên kết cộng hoá trị và các hình chấm vẫn còn được dùng [@lewis1916].
 - Pauling trình bày bản chất của liên kết và thang độ âm điện đo việc dùng chung không đều [@pauling1960].

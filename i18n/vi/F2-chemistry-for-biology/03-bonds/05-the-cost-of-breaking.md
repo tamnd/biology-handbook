@@ -18,7 +18,7 @@ Hãy đọc định nghĩa hai lần, vì nửa sau của nó là nửa hay bị
 Phá vỡ và tạo ra một liên kết. Các nguyên tử đã ghép nằm thấp; các nguyên tử tự do nằm cao hơn một khoảng bằng năng lượng liên kết $E_\mathrm{b}$. Để phá vỡ liên kết bạn leo lên theo mũi tên hướng lên, điều đó tốn năng lượng. Để tạo ra liên kết bạn rơi xuống theo mũi tên hướng xuống, điều đó cho ra chính năng lượng đó. Mũi tên lên và mũi tên xuống cao bằng nhau: phá vỡ tốn đúng những gì việc tạo ra đã cho.
 :::
 
-Một vài năng lượng liên kết, cho các liên kết của chương này, nằm trong @tbl:f2-03-energies. Hãy để ý rằng liên kết đôi trong oxy bền hơn nhiều so với liên kết đơn trong hydro, và liên kết ba trong nitơ còn bền hơn nữa, như @sec:sharing đã nói. Cũng hãy để ý rằng lực kẹp ion trong muối là mạnh, điều này trả lời câu hỏi dự đoán thứ hai: phá vỡ một mol liên kết Na-Cl tốn hơn phá vỡ một mol liên kết H-H.
+Một vài năng lượng liên kết, cho các liên kết của chương này, nằm trong @tbl:f2-03-energies. Hãy để ý rằng liên kết đôi trong oxygen bền hơn nhiều so với liên kết đơn trong hydrogen, và liên kết ba trong nitrogen còn bền hơn nữa, như @sec:sharing đã nói. Cũng hãy để ý rằng lực kẹp ion trong muối là mạnh, điều này trả lời câu hỏi dự đoán thứ hai: phá vỡ một mol liên kết Na-Cl tốn hơn phá vỡ một mol liên kết H-H.
 
 | Liên kết | Loại | Năng lượng liên kết (kJ/mol) |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ Một vài năng lượng liên kết, cho các liên kết của chương này,
 | N#N | cộng hoá trị ba | 945 |
 | Na-Cl | ion, trong mạng tinh thể | 787 |
 
-: Năng lượng liên kết cho các liên kết gặp trong chương này. Các giá trị cộng hoá trị lấy từ một bảng chuẩn [@flowers2019]; giá trị của muối là năng lượng để kéo rời cả mạng tinh thể của nó. Liên kết ba của nitơ được viết N#N và liên kết đôi của oxy O=O. {#tbl:f2-03-energies}
+: Năng lượng liên kết cho các liên kết gặp trong chương này. Các giá trị cộng hoá trị lấy từ một bảng chuẩn [@flowers2019]; giá trị của muối là năng lượng để kéo rời cả mạng tinh thể của nó. Liên kết ba của nitrogen được viết N#N và liên kết đôi của oxygen O=O. {#tbl:f2-03-energies}
 
 ## Năng lượng của một phản ứng đến từ đâu
 
@@ -39,8 +39,8 @@ $$ E_\mathrm{net} = E_\mathrm{break} - E_\mathrm{make}. $$
 
 Nếu $E_\mathrm{net}$ âm thì năng lượng từ việc tạo ra các liên kết trả về nhiều hơn năng lượng tiêu để phá vỡ chúng, nên phản ứng toả năng lượng và làm nóng môi trường xung quanh. Nếu $E_\mathrm{net}$ dương thì phản ứng thu năng lượng vào. Hãy làm một trường hợp đến cùng.
 
-::: example ex:f2-03-hcl (Hydro cháy trong clo có toả năng lượng không?)
-Khí hydro phản ứng với khí clo để tạo hydro clorua: $\mathrm{H_2} + \mathrm{Cl_2} \rightarrow 2\,\mathrm{HCl}$. Dùng @tbl:f2-03-energies.
+::: example ex:f2-03-hcl (Hydrogen cháy trong chlorine có toả năng lượng không?)
+Khí hydrogen phản ứng với khí chlorine để tạo hydrogen chloride: $\mathrm{H_2} + \mathrm{Cl_2} \rightarrow 2\,\mathrm{HCl}$. Dùng @tbl:f2-03-energies.
 
 Trước hết phá vỡ các liên kết ban đầu: một liên kết H-H và một liên kết Cl-Cl.
 $$ E_\mathrm{break} = \qty{436}{kJ/mol} + \qty{243}{kJ/mol} = \qty{679}{kJ/mol}. $$
@@ -57,7 +57,7 @@ Bạn sẽ thường đọc thấy rằng ATP, chất mang năng lượng của 
 
 Điều xảy ra là khuôn mẫu của @ex:f2-03-hcl. Khi ATP phản ứng với nước, một vài liên kết bị phá vỡ, điều đó tốn năng lượng, và các liên kết mới hình thành trong các sản phẩm, điều đó trả lại nhiều năng lượng hơn. Các sản phẩm, xét cùng với nước quanh chúng, nằm ở mức năng lượng thấp hơn ATP ban đầu. Kết quả ròng là năng lượng được cho ra. Nhưng năng lượng đến từ toàn bộ sự đổi chác các liên kết, và trên hết từ các liên kết mới được tạo ra, chứ không phải từ chính việc phá vỡ. Chương 11 làm chuyện này đến cùng đầy đủ. Lúc này, hãy giữ quy tắc: không liên kết nào, kể cả liên kết trong ATP, giải phóng năng lượng bằng cách bị phá vỡ.
 
-Điều này trả lời câu hỏi dự đoán thứ nhất. Khi các liên kết trong đường bị phá vỡ bên trong bạn, bước đó tốn năng lượng. Năng lượng giữ ấm cho bạn đến từ điều xảy ra tiếp theo: cacbon và hydro của đường tạo các liên kết mới, bền, với oxy, thành cacbon đioxit và nước. Các liên kết mới này cho ra nhiều năng lượng hơn hẳn so với lượng mà việc phá vỡ đã lấy vào. Sự ấm áp của bạn đến từ việc tạo các liên kết với oxy, chứ không phải từ việc phá vỡ các liên kết của đường.
+Điều này trả lời câu hỏi dự đoán thứ nhất. Khi các liên kết trong đường bị phá vỡ bên trong bạn, bước đó tốn năng lượng. Năng lượng giữ ấm cho bạn đến từ điều xảy ra tiếp theo: cacbon và hydrogen của đường tạo các liên kết mới, bền, với oxygen, thành cacbon đioxit và nước. Các liên kết mới này cho ra nhiều năng lượng hơn hẳn so với lượng mà việc phá vỡ đã lấy vào. Sự ấm áp của bạn đến từ việc tạo các liên kết với oxygen, chứ không phải từ việc phá vỡ các liên kết của đường.
 
 ::: check chk:f2-03-break-cost
 Một cuốn sách nói "năng lượng được giải phóng khi các liên kết trong glucose bị phá vỡ". Dùng @def:f2-03-bond-energy, hãy nói câu này sai ở đâu và cho phiên bản đúng.

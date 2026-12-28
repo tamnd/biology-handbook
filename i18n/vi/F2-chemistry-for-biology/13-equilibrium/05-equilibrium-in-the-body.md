@@ -1,7 +1,7 @@
 ---
 title: Cân bằng trong cơ thể
 source: content/F2-chemistry-for-biology/13-equilibrium/05-equilibrium-in-the-body.md
-source_hash: 0df7350f
+source_hash: e9d7f48a
 translator: agent:f2-ch13
 reviewed_by: ""
 ---
@@ -12,10 +12,10 @@ Các quy tắc của chương này không phải một trò lạ của phòng th
 
 Các tế bào hồng cầu chật ních haemoglobin, protein mang oxygen. Oxygen gắn vào nó trong một phản ứng thuận nghịch, mà ta viết ở dạng đơn giản
 $$ \mathrm{Hb} + \mathrm{O_2} \rightleftharpoons \mathrm{HbO_2}. $$
-Sự cân bằng của phản ứng này tuỳ vào lượng oxygen quanh nó, đo bằng [[partial-pressure|áp suất riêng phần]] của oxygen từ Chương 9. Ở phổi, áp suất riêng phần của oxygen cao. Theo nguyên lí Le Chatelier, oxygen cao đẩy phản ứng sang phải, nên haemoglobin nhận oxygen và rời phổi gần đầy. Ở các bắp cơ, áp suất riêng phần của oxygen thấp, vì các bắp cơ đang dùng hết nó. Oxygen thấp kéo phản ứng sang trái, nên haemoglobin nhả oxygen của nó ra, đúng nơi cần đến. @fig:f2-13-oxygen-binding vẽ sự cân bằng ở phổi và ở các bắp cơ.
+Sự cân bằng của phản ứng này tuỳ vào lượng oxygen quanh nó, đo bằng [[partial-pressure|áp suất riêng phần]] của oxygen từ Chương 9. Ở phổi, áp suất riêng phần của oxygen cao. Theo nguyên lí Le Chatelier, oxygen cao đẩy phản ứng sang phải, nên haemoglobin nhận oxygen và rời phổi gần đầy. Ở một bắp cơ làm việc nặng, áp suất riêng phần của oxygen thấp, vì bắp cơ đang dùng hết nó. Oxygen thấp kéo phản ứng sang trái, nên haemoglobin nhả oxygen của nó ra, đúng nơi cần đến. @fig:f2-13-oxygen-binding vẽ sự cân bằng ở phổi và ở một bắp cơ như thế. Khi cơ thể nghỉ ngơi, áp suất trong các mô giảm ít hơn, và haemoglobin chỉ nhả một phần nhỏ hơn lượng oxygen của nó. Phần còn lại ở trên nó làm dự trữ.
 
-::: figure fig:f2-13-oxygen-binding {fig=f2-13-oxygen-binding width=0.85 alt="Một đường cong hình chữ S sơ đồ. Trục ngang là áp suất riêng phần của oxygen, thấp bên trái và cao bên phải. Trục dọc là tỉ phần haemoglobin đang mang oxygen, từ rỗng tới đầy. Đường cong tăng dốc ở giữa và bằng phẳng ra gần đầy ở bên phải. Một dải tô bóng bên trái, ở áp suất riêng phần thấp, được đánh dấu các mô, nơi đường cong thấp và haemoglobin nhả oxygen. Một dải tô bóng bên phải, ở áp suất riêng phần cao, được đánh dấu phổi, nơi đường cong cao và haemoglobin nạp đầy. Một mũi tên giữa hai dải đánh dấu lượng oxygen trao đi mỗi chuyến."}
-Haemoglobin đầy đến đâu, theo áp suất riêng phần của oxygen quanh nó. Đường cong là sơ đồ, vẽ để chỉ hình dạng, không phải các con số chính xác. Ở oxygen cao của phổi, bên phải, haemoglobin nạp đầy. Ở oxygen thấp của các mô, bên trái, nó cạn. Khoảng cách giữa hai bên là lượng oxygen giao mỗi chuyến. Một áp suất oxygen cao đẩy phản ứng gắn sang phải, một áp suất thấp sang trái, đúng như nguyên lí Le Chatelier nói.
+::: figure fig:f2-13-oxygen-binding {fig=f2-13-oxygen-binding width=0.85 alt="Một đường cong hình chữ S sơ đồ. Trục ngang là áp suất riêng phần của oxygen, thấp bên trái và cao bên phải. Trục dọc là tỉ phần haemoglobin đang mang oxygen, từ rỗng tới đầy. Đường cong tăng dốc ở giữa và bằng phẳng ra gần đầy ở bên phải. Một dải tô bóng bên trái, ở áp suất riêng phần thấp, được đánh dấu bắp cơ làm việc nặng, nơi đường cong thấp và haemoglobin nhả oxygen. Một dải tô bóng bên phải, ở áp suất riêng phần cao, được đánh dấu phổi, nơi đường cong cao và haemoglobin nạp đầy. Một mũi tên giữa hai dải đánh dấu lượng oxygen trao đi mỗi chuyến."}
+Haemoglobin đầy đến đâu, theo áp suất riêng phần của oxygen quanh nó. Đường cong là sơ đồ, vẽ để chỉ hình dạng, không phải các con số chính xác. Ở oxygen cao của phổi, bên phải, haemoglobin nạp đầy. Ở oxygen thấp của một bắp cơ làm việc nặng, bên trái, nó nhả phần lớn oxygen nó mang. Khoảng cách giữa hai bên là lượng oxygen giao mỗi chuyến. Một áp suất oxygen cao đẩy phản ứng gắn sang phải, một áp suất thấp sang trái, đúng như nguyên lí Le Chatelier nói.
 :::
 
 Có một vòng xoay khéo thêm vào. Một bắp cơ đang làm việc tạo ra carbon dioxide và acid, và cả hai thứ này đều nới lỏng cái nắm của haemoglobin lên oxygen, nên nó nhả ra còn nhiều oxygen hơn ở nơi công việc nặng nhất. Christian Bohr và các cộng sự của ông tìm ra hiệu ứng này năm 1904 [@bohr1904]. Đó là một cú đẩy thứ hai lên cùng sự cân bằng: không chỉ oxygen thấp của bắp cơ, mà cả acid của nó, đều đẩy oxygen rời khỏi haemoglobin và vào mô cần nó.
