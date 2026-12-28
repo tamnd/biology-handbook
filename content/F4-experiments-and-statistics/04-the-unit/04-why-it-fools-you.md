@@ -8,7 +8,17 @@ Put a number on the likeness. Call r the correlation inside a unit, a number fro
 
 The spread of an average depends on r. If you average m looks from one unit, the variance of that average is not the tidy $\sigma^2/m$ you would get from m independent draws. It carries an extra factor:
 
+::: proposition prop:f4-04-alike-looks (The variance of a mean of alike looks)
+Average $m$ looks at one unit. Let each look have the variance $\sigma^2$, and let any two different looks have the correlation $r$. Then
 $$ \operatorname{Var}(\bar{x}) = \frac{\sigma^2}{m}\,\bigl(1 + (m-1)\,r\bigr). $$
+:::
+
+::: proof
+The variance of a sum is the sum of the covariances over all ordered pairs of looks. Each of the $m$ pairs of a look with itself gives $\sigma^2$. Each of the other $m(m-1)$ pairs gives $r\sigma^2$. So the sum of the looks has the variance $m\sigma^2\bigl(1 + (m-1)r\bigr)$. The mean is this sum divided by $m$, and that divides the variance by $m^2$.
+:::
+
+::: lean prop:f4-04-alike-looks
+:::
 
 Read the factor $1 + (m-1)r$. When r is 0 it is 1, and the variance falls like $1/m$, the honest reward for m independent looks. When r is above 0 the factor is larger than 1, so the variance falls more slowly, and the gain from each extra look fades. When r is 1 the factor is m, which cancels the $1/m$ outright, so a hundred looks are worth one. This factor is why extra cells stop helping so soon, and why the pooled count lies: the test for the pooled study uses $\sigma^2/300$, the honest spread is larger by the factor, and the gap between them is the false confidence.
 

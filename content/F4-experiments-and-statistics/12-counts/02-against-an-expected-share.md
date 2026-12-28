@@ -30,6 +30,22 @@ Observed counts beside expected counts, group by group. The chi-square statistic
 
 To turn $\chi^2$ into a p value you need one more number, the degrees of freedom. For a goodness-of-fit test the degrees of freedom are the number of groups minus one. The minus one is there because the counts must add to a fixed total: once you know the count in every group but the last, the last is forced. With two groups, purple and white, there is one degree of freedom. The degrees of freedom set which chi-square curve to read the p value from, as the sample size set which curve to read in the earlier chapters.
 
+With two groups the statistic comes from one count, because the other count is forced. That gives it a second reading, as a distance you already know. In the next statement $p$ is the expected share of the first group, not a p value.
+
+::: proposition prop:f4-12-two-groups (Chi-square with two groups)
+Sort $n$ units into two groups with the expected shares $p$ and $1 - p$, where $0 < p < 1$, and let $k$ units fall in the first group. Then
+$$ \chi^2 = \left(\frac{k - np}{\sqrt{np(1-p)}}\right)^2. $$
+:::
+
+::: proof
+The gap in the first group is $k - np$. The second group has the observed count $n - k$ and the expected count $n(1-p)$, so its gap is $-(k - np)$, with the same square. So $\chi^2 = (k - np)^2 \left(\frac{1}{np} + \frac{1}{n(1-p)}\right)$. The two fractions add to $\frac{1}{np(1-p)}$, because $(1 - p) + p = 1$.
+:::
+
+::: lean prop:f4-12-two-groups
+:::
+
+The root in the bottom is the standard deviation of the count when the units are independent and the rule is true. So with two groups, $\chi^2$ is the square of how many standard deviations the count sits from its expectation.
+
 ::: example ex:f4-12-pea-fit (A cross that fits the ratio)
 A cross of 160 pea plants gives 118 purple and 42 white, against the three to one rule that predicts 120 purple and 40 white. The chi-square statistic is
 $$ \chi^2 = \frac{(118 - 120)^2}{120} + \frac{(42 - 40)^2}{40} = \frac{4}{120} + \frac{4}{40} = 0.033 + 0.100 = 0.13. $$

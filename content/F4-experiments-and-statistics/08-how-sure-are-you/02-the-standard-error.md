@@ -12,6 +12,21 @@ It measures how far the sample mean is likely to sit from the true mean. It fall
 
 Read the formula slowly, because it holds the whole idea. On top sits $s$, the spread of the single units. If the leaves vary a lot, the mean of a few of them is a shaky guess, so a large $s$ makes a large standard error. Underneath sits $\sqrt{n}$, the square root of the sample size. As you measure more units, the bottom grows, and the standard error falls. The root is the part to hold on to: the standard error falls not with the sample size but with its square root, which is slower.
 
+The root comes from the way variances add. The variance is the square of the standard deviation, and for independent measurements the variance of a sum is the sum of the variances.
+
+::: proposition prop:f4-08-variance-of-mean (The variance of a mean)
+Let $n$ independent measurements each have the variance $\sigma^2$. Then their mean has the variance $\sigma^2/n$.
+:::
+
+::: proof
+The measurements are independent, so their variances add, and the sum has the variance $n\sigma^2$. The mean is the sum divided by $n$, and that divides the variance by $n^2$. The result is $n\sigma^2/n^2 = \sigma^2/n$.
+:::
+
+::: lean prop:f4-08-variance-of-mean
+:::
+
+Take the square root of $\sigma^2/n$ and you have $\sigma/\sqrt{n}$. You do not know $\sigma$, the standard deviation of the population, so the standard error puts the standard deviation $s$ of your sample in its place.
+
 That square root has a plain cost. To halve the standard error, you do not double the sample, you quadruple it, because you must double the root and the root of four is two. @fig:f4-08-root-n draws the fall. The curve drops steeply at first, so the first few extra units buy a lot of certainty, and then it flattens, so the hundredth unit buys far less than the tenth. A study that wants a tight hold on its mean pays for it in units, four times as many for each halving, and at some point the price is not worth paying.
 
 ::: figure fig:f4-08-root-n {fig=f4-08-root-n width=0.8 alt="A curve on axes. The horizontal axis is the sample size n, from 1 to 100. The vertical axis is the standard error. The curve starts high at small n, drops steeply up to about n equals 10, then flattens and creeps down slowly towards the right. Four points are marked with dashed lines: at n equals 4 the standard error is half its value at n equals 1, at n equals 16 it is a quarter, at n equals 64 it is an eighth. A note reads to halve the standard error, quadruple the sample."}

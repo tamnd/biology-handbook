@@ -98,11 +98,11 @@ Each wrong reading matches a real question the p value does not answer. The chan
 :::
 
 ::: answer exr:f4-10-name-the-two
-A type I error is a false alarm: you call a result significant when the treatment does nothing, and its rate is the level $\alpha$. A type II error is a missed effect: you call a result not significant when the treatment does work, and its rate rises when the study is small or the effect is small.
+A type I error is a false alarm: you call a result significant when the treatment does nothing, and its rate is at most the level $\alpha$. A type II error is a missed effect: you call a result not significant when the treatment does work, and its rate rises when the study is small or the effect is small.
 :::
 
 ::: solution exr:f4-10-name-the-two
-The two mistakes live in different states of the world. A type I error happens when there is no real effect, yet the p value crosses the line by chance; its rate is exactly the level $\alpha$ you chose, since $\alpha$ is the share of dead treatments that slip through. A type II error happens when there is a real effect, yet the test fails to reach the line; its rate has no single value, because it depends on the size of the effect, the spread of the measurements and the sample size. The chance of catching a real effect, the opposite of a type II error, is the power of the test.
+The two mistakes live in different states of the world. A type I error happens when there is no real effect, yet the p value crosses the line by chance. Its rate is at most the level $\alpha$ you chose, since $\alpha$ is the ceiling on the share of dead treatments that slip through. A type II error happens when there is a real effect, yet the test fails to reach the line; its rate has no single value, because it depends on the size of the effect, the spread of the measurements and the sample size. The chance of catching a real effect, the opposite of a type II error, is the power of the test.
 :::
 
 ::: answer exr:f4-10-base-rate
@@ -126,7 +126,7 @@ The two mistakes live in different states of the world. A type I error happens w
 :::
 
 ::: solution exr:f4-10-tighten-line
-1. A tighter line at 0.001 is crossed by chance less often, so the false-alarm rate falls from 1 in 20 to 1 in 1,000. 2. The same tighter line is harder for a real effect to cross, so more real effects fail to reach it and missed effects grow more common; the power falls. 3. Moving the line only shifts weight between the two mistakes. Gathering more data narrows the null distribution and lifts the power at once, so a real effect lands clear of the line while the false-alarm rate stays at whatever level you set. More data is the only move that lowers both.
+1. A tighter line at 0.001 is crossed by chance less often, so the false-alarm rate falls from at most 1 in 20 to at most 1 in 1,000. 2. The same tighter line is harder for a real effect to cross, so more real effects fail to reach it and missed effects grow more common; the power falls. 3. Moving the line only shifts weight between the two mistakes. Gathering more data narrows the null distribution and lifts the power at once, so a real effect lands clear of the line while the false-alarm rate stays at whatever level you set. More data is the only move that lowers both.
 :::
 
 ::: answer exr:f4-10-read-off

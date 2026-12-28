@@ -1,7 +1,7 @@
 ---
 title: Sai số chuẩn
 source: content/F4-experiments-and-statistics/08-how-sure-are-you/02-the-standard-error.md
-source_hash: 210d5180
+source_hash: b16aadbf
 translator: agent:f4-ch08
 reviewed_by: ""
 ---
@@ -15,6 +15,21 @@ Nó đo trung bình mẫu có khả năng nằm cách trung bình thật bao xa.
 :::
 
 Đọc công thức chậm thôi, vì nó chứa cả ý tưởng. Trên đỉnh là $s$, độ tản của các đơn vị riêng lẻ. Nếu các lá biến thiên nhiều, trung bình của vài lá là một ước đoán lung lay, nên một $s$ lớn làm một sai số chuẩn lớn. Phía dưới là $\sqrt{n}$, căn bậc hai của cỡ mẫu. Khi bạn đo thêm đơn vị, mẫu số lớn lên, và sai số chuẩn giảm. Cái căn là phần phải giữ chặt: sai số chuẩn giảm không theo cỡ mẫu mà theo căn bậc hai của nó, chậm hơn.
+
+Cái căn đến từ cách các phương sai cộng lại. Phương sai là bình phương của độ lệch chuẩn, và với các phép đo độc lập thì phương sai của một tổng là tổng các phương sai.
+
+::: proposition prop:f4-08-variance-of-mean (Phương sai của một trung bình)
+Cho $n$ phép đo độc lập, mỗi phép đo có phương sai $\sigma^2$. Khi đó trung bình của chúng có phương sai $\sigma^2/n$.
+:::
+
+::: proof
+Các phép đo độc lập, nên phương sai của chúng cộng lại, và tổng có phương sai $n\sigma^2$. Trung bình là tổng chia cho $n$, và phép chia đó chia phương sai cho $n^2$. Kết quả là $n\sigma^2/n^2 = \sigma^2/n$.
+:::
+
+::: lean prop:f4-08-variance-of-mean
+:::
+
+Lấy căn bậc hai của $\sigma^2/n$ và bạn có $\sigma/\sqrt{n}$. Bạn không biết $\sigma$, độ lệch chuẩn của quần thể, nên sai số chuẩn đặt độ lệch chuẩn $s$ của mẫu vào chỗ của nó.
 
 Cái căn bậc hai ấy có một cái giá rõ ràng. Để giảm một nửa sai số chuẩn, bạn không nhân đôi mẫu, bạn tăng gấp bốn, vì bạn phải nhân đôi cái căn và căn của bốn là hai. @fig:f4-08-root-n vẽ sự giảm. Đường cong tụt dốc lúc đầu, nên vài đơn vị thêm đầu tiên mua được nhiều phần chắc chắn, rồi nó phẳng ra, nên đơn vị thứ một trăm mua được ít hơn nhiều so với đơn vị thứ mười. Một nghiên cứu muốn nắm trung bình rất chặt phải trả bằng đơn vị, gấp bốn lần cho mỗi lần giảm một nửa, và đến một lúc nào đó cái giá không đáng trả.
 

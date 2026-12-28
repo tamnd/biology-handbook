@@ -1,7 +1,7 @@
 ---
 title: Dựng phân bố không bằng cách xáo
 source: content/F4-experiments-and-statistics/09-the-shuffle/03-build-the-null-by-shuffling.md
-source_hash: e576d50c
+source_hash: 259caa89
 translator: agent:f4-ch09
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Dựng danh sách này bằng cách xáo nhãn là cả phương pháp, và nó 
 
 ::: definition def:f4-09-permutation-test (Phép thử hoán vị)
 Một phép thử hoán vị so hai hay nhiều nhóm bằng cách xáo các nhãn nhóm trên các phép đo gộp. Với mỗi lần xáo nó tính một thống kê kiểm định đã chọn, việc này dựng phân bố không của thống kê đó, và nó đọc kết quả thật so với phân bố đó để cho giá trị p. Nó dựa trên việc các nhãn là tùy ý dưới lời khẳng định rằng xử lí chẳng làm gì, và nó không giả định hình dạng có tên nào cho thống kê.
+:::
+
+::: lean def:f4-09-permutation-test
 :::
 
 ::: check chk:f4-09-mirror

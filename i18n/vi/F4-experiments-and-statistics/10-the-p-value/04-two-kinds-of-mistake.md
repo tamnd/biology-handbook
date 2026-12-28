@@ -1,7 +1,7 @@
 ---
 title: Hai kiểu sai lầm
 source: content/F4-experiments-and-statistics/10-the-p-value/04-two-kinds-of-mistake.md
-source_hash: 4c16bb9f
+source_hash: ac97b8a0
 translator: agent:f4-ch10
 reviewed_by: ""
 ---
@@ -14,11 +14,26 @@ Một khi bạn quyết định bằng một vạch, bạn có thể sai theo ha
 Sự thật đặt cạnh quyết định của bạn. Hai ô tô bóng là hai sai lầm: một báo động giả khi bạn gọi một phép điều trị đã chết là có ý nghĩa, và một hiệu ứng bị bỏ sót khi bạn gọi một phép điều trị còn sống là không có ý nghĩa. Một vạch chặt hơn làm báo động giả hiếm hơn và hiệu ứng bị bỏ sót thường hơn; một vạch lỏng hơn làm điều ngược lại.
 :::
 
-Báo động giả có một cái tên và một tỉ lệ đã biết.
+Báo động giả có một cái tên và một mức trần đã biết.
 
 ::: definition def:f4-10-type-i-error (Sai lầm loại I)
-**Sai lầm loại I** là một báo động giả: bạn gọi một kết quả là có ý nghĩa khi phép điều trị chẳng làm gì. Tỉ lệ của nó là mức ý nghĩa $\alpha$ bạn đã chọn. Với $\alpha = 0.05$, nếu phép điều trị chẳng làm gì, 1 phép thử trên 20 sẽ vượt vạch do ngẫu nhiên và gây một báo động giả. Mức vừa là vạch bạn vẽ vừa là tỉ lệ của sai lầm này mà bạn chấp nhận.
+**Sai lầm loại I** là một báo động giả: bạn gọi một kết quả là có ý nghĩa khi phép điều trị chẳng làm gì. Mức ý nghĩa $\alpha$ bạn đã chọn là mức trần cho tỉ lệ của nó. Với $\alpha = 0.05$, nếu phép điều trị chẳng làm gì, nhiều nhất khoảng 1 phép thử trên 20 sẽ vượt vạch do ngẫu nhiên và gây một báo động giả. Mức vừa là vạch bạn vẽ vừa là tỉ lệ cao nhất của sai lầm này mà bạn chấp nhận.
 :::
+
+Với phép thử hoán vị ở Chương 9 bạn có thể chứng minh rằng cái vạch giữ được lời hứa. Chứng minh không cần dữ liệu có hình dạng mang tên nào. Nó chỉ cần các nhãn là tùy ý khi phép điều trị chẳng làm gì.
+
+::: proposition prop:f4-10-false-alarms (Báo động giả của một phép thử hoán vị)
+Cho phép điều trị chẳng làm gì, nên một lần xáo các nhãn không đổi xác suất của các phép đo. Tính giá trị p hoán vị từ mọi lần xáo, và gọi một kết quả là có ý nghĩa khi giá trị p của nó nhiều nhất bằng $\alpha$. Khi đó xác suất của một báo động giả nhiều nhất bằng $\alpha$.
+:::
+
+::: proof
+Giữ cố định các phép đo gộp và gọi $N$ là số lần xáo. Cho mỗi lần xáo một hạng: số lần xáo có thống kê ít nhất lớn bằng thống kê của nó. Giá trị p của một lần xáo là hạng của nó chia cho $N$. Hãy nhìn các lần xáo có hạng nhiều nhất bằng $\alpha N$, và lấy trong đó một lần có thống kê nhỏ nhất. Hạng của nó đếm tất cả các lần ấy, kể cả các lần bằng nhau, nên có nhiều nhất $\alpha N$ lần như thế. Vậy nhiều nhất một tỉ lệ $\alpha$ của các lần xáo rơi vào phía có ý nghĩa của vạch. Phép điều trị chẳng làm gì, nên kết quả thật của bạn có khả năng là lần xáo này ngang với lần xáo khác. Vậy xác suất để nó ở phía ấy nhiều nhất bằng $\alpha$, dù các phép đo gộp là gì.
+:::
+
+::: lean prop:f4-10-false-alarms
+:::
+
+Cụm từ "nhiều nhất" quan trọng trong một nghiên cứu nhỏ. Ba rễ so với ba rễ cho 20 lần chia, nên một giá trị p hai phía ở đó không thể xuống dưới 2 trên 20, tức 0,10. Ở vạch 0,05 phép thử ấy không gây báo động giả nào, nhưng nó cũng không thể tìm ra hiệu ứng nào.
 
 Hiệu ứng bị bỏ sót cũng có một cái tên, và một tỉ lệ bạn có thể uốn chứ không đọc thẳng khỏi một con số duy nhất.
 

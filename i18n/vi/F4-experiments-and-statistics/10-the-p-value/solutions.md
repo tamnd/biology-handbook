@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-experiments-and-statistics/10-the-p-value/solutions.md
-source_hash: 1cc91b29
+source_hash: d4619035
 translator: agent:f4-ch10
 reviewed_by: ""
 ---
@@ -102,11 +102,11 @@ Mỗi cách đọc sai khớp với một câu hỏi thật mà giá trị p kh�
 :::
 
 ::: answer exr:f4-10-name-the-two
-Một sai lầm loại I là một báo động giả: bạn gọi một kết quả là có ý nghĩa khi phép điều trị chẳng làm gì, và tỉ lệ của nó là mức $\alpha$. Một sai lầm loại II là một hiệu ứng bị bỏ sót: bạn gọi một kết quả là không có ý nghĩa khi phép điều trị thật sự có tác dụng, và tỉ lệ của nó tăng khi nghiên cứu nhỏ hoặc hiệu ứng nhỏ.
+Một sai lầm loại I là một báo động giả: bạn gọi một kết quả là có ý nghĩa khi phép điều trị chẳng làm gì, và tỉ lệ của nó nhiều nhất bằng mức $\alpha$. Một sai lầm loại II là một hiệu ứng bị bỏ sót: bạn gọi một kết quả là không có ý nghĩa khi phép điều trị thật sự có tác dụng, và tỉ lệ của nó tăng khi nghiên cứu nhỏ hoặc hiệu ứng nhỏ.
 :::
 
 ::: solution exr:f4-10-name-the-two
-Hai sai lầm sống trong các trạng thái khác nhau của thế giới. Một sai lầm loại I xảy ra khi không có hiệu ứng thật, thế mà giá trị p vượt vạch do ngẫu nhiên; tỉ lệ của nó đúng bằng mức $\alpha$ bạn chọn, bởi $\alpha$ là phần các phép điều trị đã chết lọt qua. Một sai lầm loại II xảy ra khi có một hiệu ứng thật, thế mà phép thử không đạt vạch; tỉ lệ của nó không có một giá trị duy nhất, bởi nó tùy cỡ hiệu ứng, độ trải của các phép đo và cỡ mẫu. Cơ hội bắt được một hiệu ứng thật, điều ngược với một sai lầm loại II, là lực của phép thử.
+Hai sai lầm sống trong các trạng thái khác nhau của thế giới. Một sai lầm loại I xảy ra khi không có hiệu ứng thật, thế mà giá trị p vượt vạch do ngẫu nhiên. Tỉ lệ của nó nhiều nhất bằng mức $\alpha$ bạn chọn, bởi $\alpha$ là mức trần cho phần các phép điều trị đã chết lọt qua. Một sai lầm loại II xảy ra khi có một hiệu ứng thật, thế mà phép thử không đạt vạch; tỉ lệ của nó không có một giá trị duy nhất, bởi nó tùy cỡ hiệu ứng, độ trải của các phép đo và cỡ mẫu. Cơ hội bắt được một hiệu ứng thật, điều ngược với một sai lầm loại II, là lực của phép thử.
 :::
 
 ::: answer exr:f4-10-base-rate
@@ -130,7 +130,7 @@ Hai sai lầm sống trong các trạng thái khác nhau của thế giới. M�
 :::
 
 ::: solution exr:f4-10-tighten-line
-1. Một vạch chặt hơn ở 0,001 bị ngẫu nhiên vượt ít lần hơn, nên tỉ lệ báo động giả giảm từ 1 trên 20 xuống 1 trên 1.000. 2. Cùng cái vạch chặt hơn ấy khó cho một hiệu ứng thật vượt qua, nên nhiều hiệu ứng thật hơn không đạt nó và hiệu ứng bị bỏ sót thường hơn; lực giảm. 3. Dời vạch chỉ chuyển trọng lượng giữa hai sai lầm. Thu thêm dữ liệu làm hẹp phân phối không và nâng lực cùng lúc, nên một hiệu ứng thật rơi ra khỏi vạch trong khi tỉ lệ báo động giả giữ ở mức bạn đặt. Thêm dữ liệu là nước đi duy nhất hạ cả hai.
+1. Một vạch chặt hơn ở 0,001 bị ngẫu nhiên vượt ít lần hơn, nên tỉ lệ báo động giả giảm từ nhiều nhất 1 trên 20 xuống nhiều nhất 1 trên 1.000. 2. Cùng cái vạch chặt hơn ấy khó cho một hiệu ứng thật vượt qua, nên nhiều hiệu ứng thật hơn không đạt nó và hiệu ứng bị bỏ sót thường hơn; lực giảm. 3. Dời vạch chỉ chuyển trọng lượng giữa hai sai lầm. Thu thêm dữ liệu làm hẹp phân phối không và nâng lực cùng lúc, nên một hiệu ứng thật rơi ra khỏi vạch trong khi tỉ lệ báo động giả giữ ở mức bạn đặt. Thêm dữ liệu là nước đi duy nhất hạ cả hai.
 :::
 
 ::: answer exr:f4-10-read-off
