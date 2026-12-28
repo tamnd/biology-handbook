@@ -221,7 +221,7 @@
     vi: giun tròn
   forms:
     en: [nematodes]
-  home: A1/09-roundworms-and-water-bears
+  home: A1/09-roundworms-and-water-bears/03-a-worm-under-pressure
   prerequisites: [bilaterian]
 - id: tardigrade
   term:
@@ -229,13 +229,13 @@
     vi: gấu nước
   forms:
     en: [tardigrades]
-  home: A1/09-roundworms-and-water-bears
+  home: A1/09-roundworms-and-water-bears/05-eight-short-legs
   prerequisites: [bilaterian]
 - id: cryptobiosis
   term:
     en: cryptobiosis
     vi: tiềm sinh
-  home: A1/09-roundworms-and-water-bears
+  home: A1/09-roundworms-and-water-bears/05-eight-short-legs
   prerequisites: [animal]
 - id: ecdysozoan
   term:
@@ -243,7 +243,7 @@
     vi: động vật lột xác
   forms:
     en: [ecdysozoans]
-  home: A1/09-roundworms-and-water-bears
+  home: A1/09-roundworms-and-water-bears/02-a-skin-that-is-shed
   prerequisites: [bilaterian]
 - id: arthropod
   term:
@@ -251,7 +251,7 @@
     vi: chân khớp
   forms:
     en: [arthropods]
-  home: A1/10-joint-legged-animals
+  home: A1/10-joint-legged-animals/01-an-animal-in-plates
   prerequisites: [bilaterian]
 - id: insect
   term:
@@ -259,7 +259,7 @@
     vi: côn trùng
   forms:
     en: [insects]
-  home: A1/11-insects-at-a-glance
+  home: A1/11-insects-at-a-glance/01-a-ladybird-on-a-stem
   prerequisites: [arthropod]
 - id: echinoderm
   term:
@@ -267,7 +267,7 @@
     vi: da gai
   forms:
     en: [echinoderms]
-  home: A1/12-starfish-and-acorn-worms
+  home: A1/12-starfish-and-acorn-worms/01-a-starfish-turns-over
   prerequisites: [bilaterian]
 - id: water-vascular-system
   term:
@@ -275,7 +275,7 @@
     vi: hệ ống nước
   forms:
     en: [water vascular systems]
-  home: A1/12-starfish-and-acorn-worms
+  home: A1/12-starfish-and-acorn-worms/02-feet-worked-by-water
   prerequisites: [echinoderm]
 - id: deuterostome
   term:
@@ -283,7 +283,7 @@
     vi: động vật miệng thứ sinh
   forms:
     en: [deuterostomes]
-  home: A1/12-starfish-and-acorn-worms
+  home: A1/12-starfish-and-acorn-worms/07-which-side-of-the-tree
   prerequisites: [bilaterian]
 - id: chordate
   term:
