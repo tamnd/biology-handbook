@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.17pt" height="222.37pt" viewBox="0 0 353.17 222.37">
 <!-- figure g1-15-norm-of-reaction from figs/G1/g1-15-norm-of-reaction.py, function norm_of_reaction; fig:g1-15-norm-of-reaction -->
-<metadata id="m3-figure">{"name": "g1-15-norm-of-reaction", "source": "figs/G1/g1-15-norm-of-reaction.py", "function": "norm_of_reaction", "labels": ["fig:g1-15-norm-of-reaction"], "sha256": "995a04aa9b7cd8c23bb4d227168d28941ec94eb836c801c8aa5edc93c4cef7c0", "alt": "A line graph. The bottom axis runs from low through middle to high altitude; the side axis is plant height, from short to tall. Three lines, one for each of three genotypes, run across the graph with a marked point at each altitude. The lowland genotype starts tall at low altitude and falls steeply to short at high altitude. The alpine genotype starts the shortest at low altitude and rises towards high altitude, where it is the tallest of the three. The middle genotype starts between them, is the shortest at middle altitude, ends between them, and crosses both. The lines cross near the middle altitude, so no one line is highest all the way across. A note reads the lines cross: no genotype is tallest everywhere. The heights are a worked illustration of the pattern Clausen, Keck and Hiesey reported."}</metadata>
+<metadata id="m3-figure">{"name": "g1-15-norm-of-reaction", "source": "figs/G1/g1-15-norm-of-reaction.py", "function": "norm_of_reaction", "labels": ["fig:g1-15-norm-of-reaction"], "sha256": "b73e13c7b943d07adb5e9ce2a54e4391354c50ca124892767fe4c4936a46c7d9", "alt": "A line graph. The bottom axis runs from low through middle to high altitude; the side axis is plant height, from short to tall. Three lines, one for each of three genotypes, run across the graph with a marked point at each altitude. The lowland genotype starts tall at low altitude and falls steeply to short at high altitude. The alpine genotype starts the shortest at low altitude and rises towards high altitude, where it is the tallest of the three. The middle genotype starts between them, is the shortest at middle altitude, ends between them, and crosses both. The lines cross near the middle altitude, so no one line is highest all the way across. A note reads the lines cross: no genotype is tallest everywhere. The heights are a worked illustration of the pattern Clausen, Keck and Hiesey reported."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -167,76 +167,76 @@
 <use xlink:href="#glyph-0-6" x="301.733" y="79.442"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-4" x="76.908" y="27.131"/>
-<use xlink:href="#glyph-0-5" x="79.734" y="27.131"/>
-<use xlink:href="#glyph-0-6" x="84.544" y="27.131"/>
+<use xlink:href="#glyph-0-4" x="108.539" y="27.131"/>
+<use xlink:href="#glyph-0-5" x="111.364" y="27.131"/>
+<use xlink:href="#glyph-0-6" x="116.175" y="27.131"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-1" x="90.776" y="27.131"/>
-<use xlink:href="#glyph-0-7" x="93.136" y="27.131"/>
-<use xlink:href="#glyph-0-3" x="95.559" y="27.131"/>
-<use xlink:href="#glyph-0-6" x="100.405" y="27.131"/>
-<use xlink:href="#glyph-0-9" x="104.402" y="27.131"/>
+<use xlink:href="#glyph-0-1" x="122.406" y="27.131"/>
+<use xlink:href="#glyph-0-7" x="124.767" y="27.131"/>
+<use xlink:href="#glyph-0-3" x="127.19" y="27.131"/>
+<use xlink:href="#glyph-0-6" x="132.036" y="27.131"/>
+<use xlink:href="#glyph-0-9" x="136.033" y="27.131"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-16" x="110.124" y="27.131"/>
-<use xlink:href="#glyph-0-11" x="113.951" y="27.131"/>
+<use xlink:href="#glyph-0-16" x="141.755" y="27.131"/>
+<use xlink:href="#glyph-0-11" x="145.582" y="27.131"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-10" x="117.215" y="27.131"/>
-<use xlink:href="#glyph-0-9" x="121.721" y="27.131"/>
-<use xlink:href="#glyph-0-9" x="125.208" y="27.131"/>
-<use xlink:href="#glyph-0-17" x="128.695" y="27.131"/>
+<use xlink:href="#glyph-0-10" x="148.845" y="27.131"/>
+<use xlink:href="#glyph-0-9" x="153.351" y="27.131"/>
+<use xlink:href="#glyph-0-9" x="156.838" y="27.131"/>
+<use xlink:href="#glyph-0-17" x="160.325" y="27.131"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-3" x="133.773" y="27.131"/>
-<use xlink:href="#glyph-0-10" x="138.619" y="27.131"/>
+<use xlink:href="#glyph-0-3" x="165.404" y="27.131"/>
+<use xlink:href="#glyph-0-10" x="170.25" y="27.131"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-8" x="145.361" y="27.131"/>
-<use xlink:href="#glyph-0-6" x="149.832" y="27.131"/>
-<use xlink:href="#glyph-0-3" x="153.828" y="27.131"/>
-<use xlink:href="#glyph-0-10" x="158.674" y="27.131"/>
-<use xlink:href="#glyph-0-4" x="163.181" y="27.131"/>
-<use xlink:href="#glyph-0-18" x="166.006" y="27.131"/>
-<use xlink:href="#glyph-0-0" x="170.611" y="27.131"/>
+<use xlink:href="#glyph-0-8" x="176.992" y="27.131"/>
+<use xlink:href="#glyph-0-6" x="181.462" y="27.131"/>
+<use xlink:href="#glyph-0-3" x="185.459" y="27.131"/>
+<use xlink:href="#glyph-0-10" x="190.305" y="27.131"/>
+<use xlink:href="#glyph-0-4" x="194.811" y="27.131"/>
+<use xlink:href="#glyph-0-18" x="197.636" y="27.131"/>
+<use xlink:href="#glyph-0-0" x="202.241" y="27.131"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-6" x="175.314" y="27.131"/>
+<use xlink:href="#glyph-0-6" x="206.944" y="27.131"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-7" x="181.545" y="27.131"/>
-<use xlink:href="#glyph-0-9" x="183.968" y="27.131"/>
+<use xlink:href="#glyph-0-7" x="213.176" y="27.131"/>
+<use xlink:href="#glyph-0-9" x="215.599" y="27.131"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-4" x="189.691" y="27.131"/>
-<use xlink:href="#glyph-0-2" x="192.516" y="27.131"/>
-<use xlink:href="#glyph-0-1" x="196.602" y="27.131"/>
-<use xlink:href="#glyph-0-1" x="198.963" y="27.131"/>
-<use xlink:href="#glyph-0-6" x="201.323" y="27.131"/>
-<use xlink:href="#glyph-0-9" x="205.32" y="27.131"/>
-<use xlink:href="#glyph-0-4" x="208.807" y="27.131"/>
+<use xlink:href="#glyph-0-4" x="221.321" y="27.131"/>
+<use xlink:href="#glyph-0-2" x="224.147" y="27.131"/>
+<use xlink:href="#glyph-0-1" x="228.233" y="27.131"/>
+<use xlink:href="#glyph-0-1" x="230.593" y="27.131"/>
+<use xlink:href="#glyph-0-6" x="232.954" y="27.131"/>
+<use xlink:href="#glyph-0-9" x="236.95" y="27.131"/>
+<use xlink:href="#glyph-0-4" x="240.437" y="27.131"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-6" x="213.867" y="27.131"/>
+<use xlink:href="#glyph-0-6" x="245.498" y="27.131"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-19" x="217.81" y="27.131"/>
+<use xlink:href="#glyph-0-19" x="249.441" y="27.131"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-6" x="222.182" y="27.131"/>
-<use xlink:href="#glyph-0-11" x="226.179" y="27.131"/>
+<use xlink:href="#glyph-0-6" x="253.813" y="27.131"/>
+<use xlink:href="#glyph-0-11" x="257.81" y="27.131"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-18" x="229.63" y="27.131"/>
+<use xlink:href="#glyph-0-18" x="261.261" y="27.131"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-12" x="234.369" y="27.131"/>
-<use xlink:href="#glyph-0-5" x="241.048" y="27.131"/>
-<use xlink:href="#glyph-0-6" x="245.858" y="27.131"/>
-<use xlink:href="#glyph-0-11" x="249.855" y="27.131"/>
+<use xlink:href="#glyph-0-12" x="266" y="27.131"/>
+<use xlink:href="#glyph-0-5" x="272.679" y="27.131"/>
+<use xlink:href="#glyph-0-6" x="277.489" y="27.131"/>
+<use xlink:href="#glyph-0-11" x="281.486" y="27.131"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-6" x="253.118" y="27.131"/>
+<use xlink:href="#glyph-0-6" x="284.749" y="27.131"/>
 </g>
 </svg>
