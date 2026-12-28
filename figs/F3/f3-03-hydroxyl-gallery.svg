@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.44pt" height="152.88pt" viewBox="0 0 361.44 152.88">
 <!-- figure f3-03-hydroxyl-gallery from figs/F3/f3-03-hydroxyl-gallery.py, function hydroxyl_gallery; fig:f3-03-hydroxyl-gallery -->
-<metadata id="m3-figure">{"name": "f3-03-hydroxyl-gallery", "source": "figs/F3/f3-03-hydroxyl-gallery.py", "function": "hydroxyl_gallery", "labels": ["fig:f3-03-hydroxyl-gallery"], "sha256": "6594d4efdd6c97f416600d4f5ac2b93194cf3634615399b70bb3d767dc1f990f", "alt": "Three line structures in a row, each with every hydroxyl group lit on a blue patch. Ethanol, on the left, has one hydroxyl, labelled one. Glycerol, in the middle, has three hydroxyls, labelled three. Glucose, a six-sided ring on the right, has five hydroxyls, labelled five. A note says the more hydroxyl groups, the more the molecule mixes with water."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-hydroxyl-gallery", "source": "figs/F3/f3-03-hydroxyl-gallery.py", "function": "hydroxyl_gallery", "labels": ["fig:f3-03-hydroxyl-gallery"], "sha256": "be49d7f446957891ac135389859a9a1dd60da2ebe8d531aa53d516b28062bfcd", "alt": "Three line structures in a row, each with every hydroxyl group lit on a blue patch. Ethanol, on the left, has one hydroxyl, labelled one. Glycerol, in the middle, has three hydroxyls, labelled three. Glucose, a six-sided ring on the right, has five hydroxyls, labelled five. A note says the more hydroxyl groups, the more the molecule mixes with water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

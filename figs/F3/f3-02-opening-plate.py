@@ -4,14 +4,15 @@ from _f3_kit import CODE, Part, ball, chem, inch, known, patch  # noqa: F401
 from bhb.figlib import figure, mol
 
 
-@figure("f3-02-opening-plate", size=(5.29, 3.4),
-        alt="One molecule of glucose drawn six ways, in two rows of three. Top row, left to right: the molecular"
-            " formula C6H12O6; the condensed formula HOCH2(CHOH)4CHO; and a skeletal formula, a six-membered ring"
-            " of lines with O and OH letters at its corners and no carbon letters. Bottom row, left to right: the"
-            " same skeletal ring with its hydroxyl groups shaded; a ball-and-stick model of grey carbon balls, red"
-            " oxygen balls and small white hydrogen balls joined by rods; and a space-filling model, a solid blob"
-            " of overlapping balls with its oxygens showing as red patches. A scale bar of 0.2 nanometres sits"
-            " under the bottom row.")
+@figure("f3-02-opening-plate",
+    size=(5.29, 3.4),
+    alt="One molecule of glucose drawn six ways, in two rows of three. Top row, left to right: the molecular"
+    " formula C6H12O6; the condensed formula HOCH2(CHOH)4CHO; and a skeletal formula, a six-membered ring"
+    " of lines with O and OH letters at its corners and no carbon letters. Bottom row, left to right: the"
+    " same skeletal ring with its hydroxyl groups shaded; a ball-and-stick model of grey carbon balls, red"
+    " oxygen balls and small white hydrogen balls joined by rods; and a space-filling model, a solid blob"
+    " of overlapping balls with its oxygens showing as red patches. A scale bar of 0.2 nanometres sits"
+    " under the bottom row.")
 def opening_plate(c):
     inch(c)
     s = 1500

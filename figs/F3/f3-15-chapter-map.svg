@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.67pt" height="79.52pt" viewBox="0 0 353.67 79.52">
 <!-- figure f3-15-chapter-map from figs/F3/f3-15-chapter-map.py, function draw_chapter_map; fig:f3-15-chapter-map -->
-<metadata id="m3-figure">{"name": "f3-15-chapter-map", "source": "figs/F3/f3-15-chapter-map.py", "function": "draw_chapter_map", "labels": ["fig:f3-15-chapter-map"], "sha256": "a6e01f742588c7f5c7773aafd1e5ce25a7171f8fb0bd32be2548866313d88ae2", "alt": "A path with six stops, left to right. The plan, a single unit joining to a chain with a water molecule leaving. Carbohydrates, two sugar rings joined through an oxygen. Lipids, a fatty acid tail and an ester, with a short bilayer drawn beside it. Proteins, two amino acids joined at a carbon-to-nitrogen bond. Nucleic acids, a sugar-phosphate backbone with two bases. The last stop, the four families on one small table. Each stop is labelled, and the plan at the start is drawn a little larger."}</metadata>
+<metadata id="m3-figure">{"name": "f3-15-chapter-map", "source": "figs/F3/f3-15-chapter-map.py", "function": "draw_chapter_map", "labels": ["fig:f3-15-chapter-map"], "sha256": "c576e4e8bf5a0fc9579d779dbfcccce0a2229412ae069ee59459f3c2a1d326d1", "alt": "A path with six stops, left to right. The plan, two joined units with a water molecule leaving. Carbohydrates, two sugar rings joined through an oxygen. Lipids, a short piece of a bilayer. Proteins, the carbon-to-nitrogen bond of an amide. Nucleic acids, two sugars with their bases, joined through a phosphate. The four families, a small table. Each stop is labelled."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

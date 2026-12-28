@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.04pt" height="84.73pt" viewBox="0 0 345.04 84.73">
 <!-- figure f3-01-chapter-map from figs/F3/f3-01-chapter-map.py, function draw_chapter_map; fig:f3-01-chapter-map -->
-<metadata id="m3-figure">{"name": "f3-01-chapter-map", "source": "figs/F3/f3-01-chapter-map.py", "function": "draw_chapter_map", "labels": ["fig:f3-01-chapter-map"], "sha256": "581bf85a64708ea5486a5feed3d6d4030ce94200a38f9d8a4320b754e59573ed", "alt": "A path with six stops, left to right, each with a small icon. One carbon with four bonds, a cross of four lines. Chains, rings and branches, a zigzag and a hexagon. The same formula, many forms, two different zigzags. Single, double and triple bonds, one line, two lines and three lines between two dots. The frames of life, a ring and a long tail. Carbon across scales, a small globe. The last stop sits a little below the line."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-chapter-map", "source": "figs/F3/f3-01-chapter-map.py", "function": "draw_chapter_map", "labels": ["fig:f3-01-chapter-map"], "sha256": "3b95a43ff1f20adebabcbdbb3220e246f73d1a05dbdae2d5894ec4e89d849a74", "alt": "A path with six stops, left to right, each with a small icon. One carbon with four bonds, a cross of four lines. Chains, rings and branches, a zigzag and a hexagon. The same formula, many forms, two different zigzags. Single, double and triple bonds, one line, two lines and three lines between two dots. The frames of life, a ring and a long tail. Carbon across scales, a small globe. The last stop sits a little below the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

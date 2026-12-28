@@ -5,13 +5,14 @@ from _f3_kit import CODE, Mol, f, go, inch, lines  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-06-acid-vs-alcohol", size=(5.02, 2.6),
-        alt="Two columns compared. On the left, acetic acid loses a proton to become the acetate ion. The acetate"
-            " ion is drawn with the negative charge spread over two oxygens, each marked delta minus, and labelled"
-            " charge shared over two oxygens, stable, pKa 4.76. On the right, ethanol loses a proton to become the"
-            " ethoxide ion. The ethoxide ion carries the whole negative charge on a single oxygen, and is labelled"
-            " charge stuck on one oxygen, pKa 16. A note reads the more the charge spreads, the more freely the"
-            " acid lets its proton go.")
+@figure("f3-06-acid-vs-alcohol",
+    size=(5.02, 2.6),
+    alt="Two columns compared. On the left, acetic acid loses a proton to become the acetate ion. The acetate"
+    " ion is drawn with the negative charge spread over two oxygens, each marked delta minus, and labelled"
+    " charge shared over two oxygens, stable, pKa 4.76. On the right, ethanol loses a proton to become the"
+    " ethoxide ion. The ethoxide ion carries the whole negative charge on a single oxygen, and is labelled"
+    " charge stuck on one oxygen, pKa 16. A note reads the more the charge spreads, the more freely the"
+    " acid lets its proton go.")
 def acid_vs_alcohol(c):
     inch(c)
     b = 0.3
@@ -28,4 +29,11 @@ def acid_vs_alcohol(c):
     c.text((1.18, -0.68), f"{PKA} 4.76", pos="center")
     lines(c, (3.85, -0.2), "charge stuck|on one oxygen", pos="below", gap=0, color="accent")
     c.text((3.85, -0.68), f"{PKA} 16", pos="center")
-    lines(c, (2.5, -0.92), "the more the charge spreads, the more freely|the acid lets its proton go", pos="below", gap=0, color="muted")
+    lines(
+        c,
+        (2.5, -0.92),
+        "the more the charge spreads, the more freely|the acid lets its proton go",
+        pos="below",
+        gap=0,
+        color="muted",
+    )

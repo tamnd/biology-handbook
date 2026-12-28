@@ -4,13 +4,14 @@ from _f3_kit import CODE, frame, hill, inch  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-09-reverse-pair", size=(5.02, 2.9),
-        alt="One energy graph with the reaction progress on the horizontal axis and energy on the vertical axis."
-            " A single curve rises from a lower left well, labelled alkene plus water, to one peak in the middle,"
-            " then falls to a lower right well, labelled alcohol. A right-pointing arrow along the top is labelled"
-            " addition, uses the double bond; a left-pointing arrow along the top is labelled elimination, makes"
-            " the double bond. The one peak is marked the same highest point for both directions. A note reads a"
-            " reaction and its reverse share one path and one peak; only the direction differs.")
+@figure("f3-09-reverse-pair",
+    size=(5.02, 2.9),
+    alt="One energy graph with the reaction progress on the horizontal axis and energy on the vertical axis."
+    " A single curve rises from a lower left well, labelled alkene plus water, to one peak in the middle,"
+    " then falls to a lower right well, labelled alcohol. A right-pointing arrow along the top is labelled"
+    " addition, uses the double bond; a left-pointing arrow along the top is labelled elimination, makes"
+    " the double bond. The one peak is marked the same highest point for both directions. A note reads a"
+    " reaction and its reverse share one path and one peak; only the direction differs.")
 def reverse_pair(c):
     inch(c)
     frame(c, 4.6, 1.85, "progress", "energy")

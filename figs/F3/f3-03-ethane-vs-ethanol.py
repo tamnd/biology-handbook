@@ -6,11 +6,12 @@ from _f3_kit import CODE, Mol, go, inch, lines, patch  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-03-ethane-vs-ethanol", size=(4.49, 1.4),
-        alt="Two line structures side by side. On the left, ethane, two carbons joined by a single line, with no"
-            " coloured group, labelled a gas that the body hardly touches. An arrow points right, marked add one"
-            " hydroxyl group. On the right, ethanol, the same two carbons with an oxygen and hydrogen added, the"
-            " hydroxyl group lit on a blue patch, labelled mixes with water and acts in cells.")
+@figure("f3-03-ethane-vs-ethanol",
+    size=(4.49, 1.4),
+    alt="Two line structures side by side. On the left, ethane, two carbons joined by a single line, with no"
+    " coloured group, labelled a gas that the body hardly touches. An arrow points right, marked add one"
+    " hydroxyl group. On the right, ethanol, the same two carbons with an oxygen and hydrogen added, the"
+    " hydroxyl group lit on a blue patch, labelled mixes with water and acts in cells.")
 def ethane_vs_ethanol(c):
     inch(c)
     c.segment((0.2, -0.08), (0.52, 0.1), width=1.2)

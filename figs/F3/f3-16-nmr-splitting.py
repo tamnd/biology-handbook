@@ -6,20 +6,23 @@ from _f3_kit import CODE, Mol, card, f, inch, lines  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-16-nmr-splitting", size=(4.75, 2.2),
-        alt="A picture of the n plus 1 rule on the ethanol skeleton. On the left, the structure CH3-CH2-OH with"
-            " an arrow from the CH2 group to the CH3 group and back. On the right, two outcomes. The CH3 looks at"
-            " its neighbour the CH2, which has 2 hydrogens, so it is split into 2 plus 1 equals 3 lines, drawn as"
-            " a triplet. The CH2 looks at its neighbour the CH3, which has 3 hydrogens, so it is split into 3 plus"
-            " 1 equals 4 lines, drawn as a quartet. A caption reads a set of hydrogens is split into one more line"
-            " than the hydrogens on the next carbon.")
+@figure("f3-16-nmr-splitting",
+    size=(4.75, 2.2),
+    alt="A picture of the n plus 1 rule on the ethanol skeleton. On the left, the structure CH3-CH2-OH with"
+    " an arrow from the CH3 group to the CH2 group and one back, marked each looks at its neighbour. On"
+    " the right, two outcomes. The CH3 has 2 neighbours, so it is split into 2 plus 1 equals 3 lines,"
+    " drawn as a triplet. The CH2 has 3 neighbours, so it is split into 3 plus 1 equals 4 lines, drawn as"
+    " a quartet. A caption reads one line more than the hydrogens on the next carbon.")
 def nmr_splitting(c):
     inch(c)
     Mol(c, (0.3, 0), "C1:CH3 0,0; C2:CH2 C1 0 - 1.5; O1:OH C2 0 - 1.4", b=0.4, width=1.3)
     c.spline([(0.33, 0.13), (0.6, 0.32), (0.86, 0.14)], color="accent", width=1.2, arrow="->")
     c.spline([(0.86, -0.15), (0.6, -0.34), (0.33, -0.14)], color="dna", width=1.2, arrow="->")
     lines(c, (0.7, -0.45), "each looks at|its neighbour", pos="below", gap=0, color="muted")
-    for y, n, name, near, color, words in ((0.5, 3, "CH3", 2, "accent", "2 + 1 = 3 lines: a triplet"), (-0.5, 4, "CH2", 3, "dna", "3 + 1 = 4 lines: a quartet")):
+    for y, n, name, near, color, words in (
+        (0.5, 3, "CH3", 2, "accent", "2 + 1 = 3 lines: a triplet"),
+        (-0.5, 4, "CH2", 3, "dna", "3 + 1 = 4 lines: a quartet"),
+    ):
         card(c, 1.65, y - 0.46, 4.75, y + 0.46)
         c.label((1.9, y), f(name), pos="center", color=color)
         scale(2.15, 2.85, 0, 1)

@@ -5,13 +5,13 @@ from _f3_kit import CODE, Mol, inch, lines  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-16-mass-spectrum", size=(4.86, 2.6),
-        alt="A mass spectrum drawn as vertical lines on an axis marked mass over charge from 10 to 50 along the"
-            " page and relative count up the page from 0 to 100. A tall line stands at 31, the base peak, reaching"
-            " 100. A line at 45 reaches about 40, a line at 46 reaches about 25 and is ringed and labelled the"
-            " molecular ion, mass 46. Shorter lines stand at 29 and 15. A note reads the molecular ion gives the"
-            " mass; the gap from 46 to 31 is a lost methyl group of mass 15. A small ethanol structure sits in the"
-            " corner.")
+@figure("f3-16-mass-spectrum",
+    size=(4.86, 2.6),
+    alt="A mass spectrum drawn as vertical lines on an axis marked mass over charge from 10 to 50 along the"
+    " page and count in per cent up the page from 0 to 100. A tall line stands at 31, the base peak,"
+    " reaching 100. A line at 45 reaches about 40, a line at 46 reaches about 25 and is ringed and"
+    " labelled the molecular ion, 46. Shorter lines stand at 29 and 15. An arrow from 46 to 31 is marked"
+    " 46 minus 31 is 15, a lost methyl group. A small ethanol structure sits at the upper left.")
 def mass_spectrum(c):
     inch(c)
     at = scale(0, 4.2, 10, 50)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.48pt" height="126.24pt" viewBox="0 0 293.48 126.24">
 <!-- figure f3-05-cip-steps from figs/F3/f3-05-cip-steps.py, function cip_steps; fig:f3-05-cip-steps -->
-<metadata id="m3-figure">{"name": "f3-05-cip-steps", "source": "figs/F3/f3-05-cip-steps.py", "function": "cip_steps", "labels": ["fig:f3-05-cip-steps"], "sha256": "95a7ed9a55ad36c85492a3f883b34ee9e95909679148804794df3f632543df30", "sidecar": "c4f775d73d818a7e682c0ac8c348f2d38f021de219482fb5a57b1570f05c33af", "alt": "Two tetrahedral carbons side by side. On each the group ranked four, the lowest priority, points back on a hashed wedge, and groups one, two and three sit in front in small circles. On the left a red curved arrow runs from one to two to three clockwise, labelled R. On the right the same arrow runs anticlockwise, labelled S."}</metadata>
+<metadata id="m3-figure">{"name": "f3-05-cip-steps", "source": "figs/F3/f3-05-cip-steps.py", "function": "cip_steps", "labels": ["fig:f3-05-cip-steps"], "sha256": "043943765733d28537d6c0637202bd7c72e6bae94759ab6f7ef3739f509f086b", "sidecar": "c4f775d73d818a7e682c0ac8c348f2d38f021de219482fb5a57b1570f05c33af", "alt": "Two tetrahedral carbons side by side. On each the group ranked four, the lowest priority, points back on a hashed wedge, and groups one, two and three sit in front in small circles. On the left a red curved arrow runs from one to two to three clockwise, labelled R. On the right the same arrow runs anticlockwise, labelled S."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

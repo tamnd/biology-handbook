@@ -6,15 +6,16 @@ from _f3_kit import CODE, inch, lines  # noqa: F401
 from bhb.figlib import figure, tint
 
 
-@figure("f3-15-monomer-polymer", size=(4.75, 1.8),
-        alt="Three drawings left to right joined by arrows. On the left, one small shape labelled a monomer, one"
-            " unit, with two small marks on its sides where it can join. In the middle, five of the shapes joined"
-            " in a line through those marks, labelled a polymer, a chain of units. On the right, a long wavy line"
-            " of many of the shapes, folded back on itself, labelled a macromolecule, a chain large enough to hold"
-            " its own shape. A caption reads one unit, a chain of units, and a chain so long it is a molecule of"
-            " its own kind.")
+@figure("f3-15-monomer-polymer",
+    size=(4.75, 1.8),
+    alt="Three drawings left to right joined by arrows. On the left, one round shape labelled a monomer, one"
+    " unit, with a short mark on each side where it can join. In the middle, five of the shapes joined in"
+    " a line through those marks, labelled a polymer, a chain of units. On the right, a long line of many"
+    " of the shapes, folded back on itself, labelled a macromolecule, a chain so long that it holds its"
+    " own shape.")
 def monomer_polymer(c):
     inch(c)
+
     def unit(x, y, ends=True):
         if ends:
             c.segment((x - 0.2, y), (x + 0.2, y), width=1.6, color="accent")

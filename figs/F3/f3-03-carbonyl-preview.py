@@ -6,12 +6,13 @@ from _f3_kit import CODE, Mol, inch, lines, patch  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-03-carbonyl-preview", size=(4.49, 1.9),
-        alt="On the left, the line structure of pyruvate with its carbonyl group, a carbon double bonded to an"
-            " oxygen, lit on a purple patch, labelled the hub of metabolism. On the right, a close view of the"
-            " carbonyl bond: a carbon joined to an oxygen by a double line, with a small plus delta under the"
-            " carbon and a small minus delta under the oxygen, and an arrow showing the oxygen pulling the shared"
-            " electrons. A note says the carbon is left a little positive, the oxygen a little negative.")
+@figure("f3-03-carbonyl-preview",
+    size=(4.49, 1.9),
+    alt="On the left, the line structure of pyruvate with its carbonyl group, a carbon double bonded to an"
+    " oxygen, lit on a purple patch, labelled the hub of metabolism. On the right, a close view of the"
+    " carbonyl bond: a carbon joined to an oxygen by a double line, with a small plus delta under the"
+    " carbon and a small minus delta under the oxygen, and an arrow showing the oxygen pulling the shared"
+    " electrons. A note says the carbon is left a little positive, the oxygen a little negative.")
 def carbonyl_preview(c):
     inch(c)
     m = Mol(c, (0.25, 0.1), "C3 0,0; C2 C3 30; O2 C2 90 =; C1 C2 -30; O1 C1 -90 =; O3:O- C1 30", b=0.32, width=1.1)

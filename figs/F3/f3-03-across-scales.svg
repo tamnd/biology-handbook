@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.46pt" height="133.14pt" viewBox="0 0 357.46 133.14">
 <!-- figure f3-03-across-scales from figs/F3/f3-03-across-scales.py, function across_scales; fig:f3-03-across-scales -->
-<metadata id="m3-figure">{"name": "f3-03-across-scales", "source": "figs/F3/f3-03-across-scales.py", "function": "across_scales", "labels": ["fig:f3-03-across-scales"], "sha256": "fc8164ef4da85b40ff5901759aac237cd00ccf8719a18e91fe002b4cfb370108", "alt": "A path with four stops, left to right, each a growing orange circle, showing one functional group reaching across scales. The group, a phosphate, about a tenth of a nanometre. The molecule, ATP, about a nanometre. The cell, which spends ATP, about ten micrometres. The body, which runs on ATP, about a metre. The circles grow from left to right to show the change in size."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-across-scales", "source": "figs/F3/f3-03-across-scales.py", "function": "across_scales", "labels": ["fig:f3-03-across-scales"], "sha256": "a4e0f2c7e06770c6a3edf215c51164a7d6ee4a1c5c85e0f05159105e5a692d83", "alt": "A path with four stops, left to right, each a growing orange circle, showing one functional group reaching across scales. The group, a phosphate, about a tenth of a nanometre. The molecule, ATP, about a nanometre. The cell, which spends ATP, about ten micrometres. The body, which runs on ATP, about a metre. The circles grow from left to right to show the change in size."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

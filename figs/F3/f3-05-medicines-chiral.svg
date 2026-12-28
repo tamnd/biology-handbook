@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.21pt" height="206.29pt" viewBox="0 0 325.21 206.29">
 <!-- figure f3-05-medicines-chiral from figs/F3/f3-05-medicines-chiral.py, function medicines_chiral; fig:f3-05-medicines-chiral -->
-<metadata id="m3-figure">{"name": "f3-05-medicines-chiral", "source": "figs/F3/f3-05-medicines-chiral.py", "function": "medicines_chiral", "labels": ["fig:f3-05-medicines-chiral"], "sha256": "497b000badfd68ebaa867efbf9e9a69ecb673ba1a216e8c9f1c6299d9735fdad", "alt": "A horizontal bar chart of the number of stereocentres in ten medicines, counted from the standard structure. Morphine has five, penicillin G three, menthol three, thalidomide one, adrenaline one, naproxen one, ibuprofen one, and caffeine, aspirin and paracetamol zero each. The bars run from a baseline marked zero to five stereocentres."}</metadata>
+<metadata id="m3-figure">{"name": "f3-05-medicines-chiral", "source": "figs/F3/f3-05-medicines-chiral.py", "function": "medicines_chiral", "labels": ["fig:f3-05-medicines-chiral"], "sha256": "c2ad67d432113b53975d71acb6745c071d119f502f2c56e37fb2cc695619a922", "alt": "A horizontal bar chart of the number of stereocentres in ten medicines, counted from the standard structure. Morphine has five, penicillin G three, menthol three, thalidomide one, adrenaline one, naproxen one, ibuprofen one, and caffeine, aspirin and paracetamol zero each. The bars run from a baseline marked zero to five stereocentres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

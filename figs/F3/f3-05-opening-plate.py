@@ -5,13 +5,14 @@ from _f3_kit import CODE, inch  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-05-opening-plate", size=(5.29, 2.9),
-        alt="Two skeletal drawings of carvone, one on each side of a vertical dashed line marked mirror. Each is"
-            " a six-membered ring with a double bond, a carbon-oxygen double bond at the top, a methyl group, and"
-            " a branched group hanging below on a solid wedge. The right drawing is the left drawing flipped left"
-            " to right, so the wedge group points the other way. A red dot marks the one carbon where the two"
-            " differ, the stereocentre. Under the left drawing the word spearmint, under the right the word"
-            " caraway.")
+@figure("f3-05-opening-plate",
+    size=(5.29, 2.9),
+    alt="Two skeletal drawings of carvone, one on each side of a vertical dashed line marked mirror. Each is"
+    " a six-membered ring with a double bond, a carbon-oxygen double bond at the top, a methyl group, and"
+    " a branched group hanging below on a solid wedge. The right drawing is the left drawing flipped left"
+    " to right, so the wedge group points the other way. A red dot marks the one carbon where the two"
+    " differ, the stereocentre. Under the left drawing the word spearmint, under the right the word"
+    " caraway.")
 def opening_plate(c):
     inch(c)
     for x, flip, words in ((1.2, False, "spearmint"), (3.95, True, "caraway")):

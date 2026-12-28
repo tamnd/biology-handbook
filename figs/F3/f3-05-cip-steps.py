@@ -1,19 +1,19 @@
-"""F3, Chapter 5, fig:f3-05-cip-steps. With the lowest group at the back, one to two to three runs clockwise in R and
-anticlockwise in S."""
+"""F3, Chapter 5, fig:f3-05-cip-steps. With the lowest group at the back, one to two to three runs clockwise in R
+and anticlockwise in S."""
 
 import math
 
 import numpy as np
-
 from _f3_kit import CODE, Mol, Part, ball, inch  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-05-cip-steps", size=(5.02, 2.3),
-        alt="Two tetrahedral carbons side by side. On each the group ranked four, the lowest priority, points"
-            " back on a hashed wedge, and groups one, two and three sit in front in small circles. On the left a"
-            " red curved arrow runs from one to two to three clockwise, labelled R. On the right the same arrow"
-            " runs anticlockwise, labelled S.")
+@figure("f3-05-cip-steps",
+    size=(5.02, 2.3),
+    alt="Two tetrahedral carbons side by side. On each the group ranked four, the lowest priority, points"
+    " back on a hashed wedge, and groups one, two and three sit in front in small circles. On the left a"
+    " red curved arrow runs from one to two to three clockwise, labelled R. On the right the same arrow"
+    " runs anticlockwise, labelled S.")
 def cip_steps(c):
     inch(c)
     for x, s, words in ((1.1, 1, "clockwise: R"), (3.8, -1, "anticlockwise: S")):

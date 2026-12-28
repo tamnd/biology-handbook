@@ -7,15 +7,16 @@ from _f3_kit import CODE, both, f, inch, lines  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-15-glycosidic", size=(5.29, 3.5),
-        alt="Two drawings, one above the other. The top drawing: two glucose rings side by side, the left one"
-            " with the O H on its anomeric carbon marked, the right one offering the hydroxyl of its fourth"
-            " carbon. A double arrow, labelled condensation, lose water to the right and hydrolysis, add water to"
-            " the left, leads to a molecule of two sugars with a water molecule beside it; the bridging oxygen"
-            " between the rings is labelled the glycosidic bond, an acetal. The bottom drawing: chains of glucose"
-            " rings. On the left, one chain drawn as a loose coil, labelled starch, bonds a human enzyme can cut."
-            " On the right, three straight chains packed side by side, labelled cellulose, bonds a human enzyme"
-            " cannot cut. A caption reads the same sugar and the same kind of bond, set two ways.")
+@figure("f3-15-glycosidic",
+    size=(5.29, 3.5),
+    alt="Two drawings, one above the other. The top drawing: two glucose rings side by side, the left one"
+    " with the O H on its anomeric carbon marked, the right one offering the hydroxyl of its fourth"
+    " carbon. A double arrow, labelled condensation, lose water to the right and hydrolysis, add water to"
+    " the left, leads to a molecule of two sugars with a water molecule beside it; the bridging oxygen"
+    " between the rings is labelled the glycosidic bond, an acetal. The bottom drawing: chains of glucose"
+    " rings. On the left, one chain drawn as a loose coil, labelled starch, bonds a human enzyme can cut."
+    " On the right, three straight chains packed side by side, labelled cellulose, bonds a human enzyme"
+    " cannot cut. A caption reads the same sugar and the same kind of bond, set two ways.")
 def draw_glycosidic(c):
     inch(c)
     y = 0.9
@@ -46,5 +47,7 @@ def draw_glycosidic(c):
         for i in range(9):
             ring(c, (3.08 + 0.245 * i, yy), 0.085)
     lines(c, (1.2, -0.98), "starch: a loose coil,|bonds a human enzyme can cut", pos="below", gap=0)
-    lines(c, (4.05, -0.98), "cellulose: straight chains side by side,|bonds a human enzyme cannot cut", pos="below", gap=0)
+    lines(
+        c, (4.05, -0.98), "cellulose: straight chains side by side,|bonds a human enzyme cannot cut", pos="below", gap=0
+    )
     c.text((2.62, -1.52), "the same sugar and the same kind of bond, set two ways", pos="center", color="muted")

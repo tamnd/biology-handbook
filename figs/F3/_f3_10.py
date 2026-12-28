@@ -19,7 +19,14 @@ def carbonyl(c, at, b=0.4, turn=0, lone=(60, -60), delta=True, spots=True, **kw)
     return m
 
 
-HAWORTH = {"C1": (1, 0), "C2": (0.52, -0.46), "C3": (-0.52, -0.46), "C4": (-1, 0), "C5": (-0.52, 0.46), "O5": (0.52, 0.46)}
+HAWORTH = {
+    "C1": (1, 0),
+    "C2": (0.52, -0.46),
+    "C3": (-0.52, -0.46),
+    "C4": (-1, 0),
+    "C5": (-0.52, 0.46),
+    "O5": (0.52, 0.46),
+}
 
 
 def sugar(c, at, s=0.4, one="down", all=True, link=0.27, hi="", four=True):
@@ -35,6 +42,7 @@ def sugar(c, at, s=0.4, one="down", all=True, link=0.27, hi="", four=True):
         x, y = spot[parent] + np.array([0, link * side])
         spec.append(f"{name}:{word} {x},{y}")
         ring.append(f"{parent}-{name}")
+
     if all:
         put("O2", "OH", "C2", -1)
         put("O3", "OH", "C3", 0.72)

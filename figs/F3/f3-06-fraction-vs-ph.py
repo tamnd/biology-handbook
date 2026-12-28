@@ -6,13 +6,14 @@ from _f3_kit import CODE, f, inch, lines  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-06-fraction-vs-ph", size=(4.49, 2.7),
-        alt="A graph with pH on the horizontal axis from 0 to 14 and the fraction of a carboxyl group that has"
-            " lost its proton, and so carries a negative charge, on the vertical axis from 0 to 1. The curve is a"
-            " smooth S-shape that passes through one half at the pKa of 4, where half the groups are charged. A"
-            " dashed vertical line at pH 7 meets the curve near the top, where the fraction charged is about"
-            " 0.999. A note reads at a pH two or more units above the pKa the group is more than 99 percent"
-            " charged.")
+@figure("f3-06-fraction-vs-ph",
+    size=(4.49, 2.7),
+    alt="A graph with pH on the horizontal axis from 0 to 14 and the fraction of a carboxyl group that has"
+    " lost its proton, and so carries a negative charge, on the vertical axis from 0 to 1. The curve is a"
+    " smooth S-shape that passes through one half at the pKa of 4, where half the groups are charged. A"
+    " dashed vertical line at pH 7 meets the curve near the top, where the fraction charged is about"
+    " 0.999. A note reads at a pH two or more units above the pKa the group is more than 99 percent"
+    " charged.")
 def fraction_vs_ph(c):
     inch(c)
     wx, wy = 0.27, 1.7
@@ -31,6 +32,15 @@ def fraction_vs_ph(c):
     c.segment((7 * wx, 0), (7 * wx, 1.0 * wy), color="muted", width=1.0, dash="dashed")
     c.point((4 * wx, wy / 2), color="accent", r=2.8)
     c.point((7 * wx, 0.999 * wy), color="accent", r=2.8)
-    lines(c, (3.65 * wx, wy / 2 + 0.03), f"half charged|at the {PKA}, 4", pos="left", align="right", gap=0, color="accent")
+    lines(
+        c, (3.65 * wx, wy / 2 + 0.03), f"half charged|at the {PKA}, 4", pos="left", align="right", gap=0, color="accent"
+    )
     c.text((7 * wx, wy + 0.06), "0.999 at pH 7", pos="above", color="accent")
-    lines(c, (7.6 * wx, 0.45 * wy), f"two units above the {PKA}:|over 99 percent charged", pos="right", align="left", gap=0)
+    lines(
+        c,
+        (7.6 * wx, 0.45 * wy),
+        f"two units above the {PKA}:|over 99 percent charged",
+        pos="right",
+        align="left",
+        gap=0,
+    )

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.06pt" height="241.66pt" viewBox="0 0 360.06 241.66">
 <!-- figure f3-08-sam-targets from figs/F3/f3-08-sam-targets.py, function sam_targets; fig:f3-08-sam-targets -->
-<metadata id="m3-figure">{"name": "f3-08-sam-targets", "source": "figs/F3/f3-08-sam-targets.py", "function": "sam_targets", "labels": ["fig:f3-08-sam-targets"], "sha256": "1cbc6af51f38cba6aecc3064cb5bc83faa7ded8a3befb6a896aca83451e26c4c", "sidecar": "4cd30d2f48bae0cf0a0123c2a8cc73ca74151fe52bbfa07c185b2c2ff8c58cea", "alt": "On the left SAM, with a red methyl group on a plus-charged sulfur and two boxes for the adenosyl group and the methionine chain. Three arrows lead out from the methyl group to three targets. The top arrow points to the base cytosine of DNA, with a methyl now on its ring. The middle arrow points to a protein chain with a lysine side chain, whose nitrogen now carries a methyl. The bottom arrow points to a small molecule, noradrenaline, which becomes adrenaline after a methyl joins its nitrogen. Below SAM a box reads SAH, neutral, is left behind. A note reads one carrier, one move, three families of target."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-sam-targets", "source": "figs/F3/f3-08-sam-targets.py", "function": "sam_targets", "labels": ["fig:f3-08-sam-targets"], "sha256": "efabc9950b62a26c313327da0456bd04c8027acd67019d60c954c7a827a1198a", "sidecar": "4cd30d2f48bae0cf0a0123c2a8cc73ca74151fe52bbfa07c185b2c2ff8c58cea", "alt": "On the left SAM, with a red methyl group on a plus-charged sulfur and two boxes for the adenosyl group and the methionine chain. Three arrows lead out from the methyl group to three targets. The top arrow points to the base cytosine of DNA, with a methyl now on its ring. The middle arrow points to a protein chain with a lysine side chain, whose nitrogen now carries a methyl. The bottom arrow points to a small molecule, noradrenaline, which becomes adrenaline after a methyl joins its nitrogen. Below SAM a box reads SAH, neutral, is left behind. A note reads one carrier, one move, three families of target."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -132,6 +132,9 @@
 </g>
 <g id="glyph-2-1">
 <path d="M 1.28 -3.44 C 1.55 -3.44 1.78 -3.28 1.78 -2.89 C 1.78 -2.59 1.44 -2.14 0.84 -2.05 L 0.88 -1.86 C 0.97 -1.88 1.08 -1.88 1.16 -1.88 C 1.5 -1.88 1.94 -1.78 1.94 -1.11 C 1.94 -0.31 1.41 -0.16 1.2 -0.16 C 0.89 -0.16 0.84 -0.28 0.77 -0.39 C 0.7 -0.48 0.62 -0.55 0.52 -0.55 C 0.39 -0.55 0.27 -0.44 0.27 -0.34 C 0.27 -0.09 0.77 0.06 1.12 0.06 C 1.83 0.06 2.47 -0.41 2.47 -1.19 C 2.47 -1.84 1.97 -2.08 1.62 -2.12 L 1.62 -2.14 C 2.11 -2.38 2.25 -2.62 2.25 -2.94 C 2.25 -3.11 2.2 -3.27 2.06 -3.41 C 1.92 -3.55 1.72 -3.64 1.41 -3.64 C 0.53 -3.64 0.28 -3.06 0.28 -2.88 C 0.28 -2.78 0.34 -2.67 0.48 -2.67 C 0.69 -2.67 0.72 -2.86 0.72 -2.98 C 0.72 -3.36 1.12 -3.44 1.28 -3.44 Z M 1.28 -3.44 "/>
+</g>
+<g id="glyph-3-0">
+<path d="M 2.67 0.05 C 2.78 0.16 3.02 0.16 3.12 0.05 L 3.12 -2.09 L 5.27 -2.09 C 5.38 -2.2 5.38 -2.44 5.27 -2.55 L 3.12 -2.55 L 3.12 -4.69 C 3.02 -4.8 2.78 -4.8 2.67 -4.69 L 2.67 -2.55 L 0.53 -2.55 C 0.42 -2.44 0.42 -2.2 0.53 -2.09 L 2.67 -2.09 Z M 2.67 0.05 "/>
 </g>
 </g>
 </defs>
@@ -328,9 +331,6 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="251.488" y="99.71"/>
 </g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="253.442" y="102.631"/>
-</g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-0-1" x="261.276" y="114.241"/>
 </g>
@@ -339,6 +339,9 @@
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-2-1" x="274.163" y="116.119"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-3-0" x="246.961" y="112.081"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-11" x="284.146" y="107.966"/>
@@ -405,9 +408,6 @@
 <use xlink:href="#glyph-2-0" x="199.267" y="212.909"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="201.221" y="199.523"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-0-20" x="223.111" y="219.388"/>
 </g>
 <g fill="#1f2328">
@@ -424,6 +424,9 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="287.03" y="169.826"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-3-0" x="194.74" y="195.663"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="284.146" y="182.917"/>

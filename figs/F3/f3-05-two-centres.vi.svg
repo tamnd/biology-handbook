@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="344.73pt" height="189.29pt" viewBox="0 0 344.73 189.29">
 <!-- figure f3-05-two-centres from figs/F3/f3-05-two-centres.py, function two_centres; fig:f3-05-two-centres -->
-<metadata id="m3-figure">{"name": "f3-05-two-centres", "source": "figs/F3/f3-05-two-centres.py", "function": "two_centres", "labels": ["fig:f3-05-two-centres"], "sha256": "2c1dafa3eaa62633726e859db3644d01d2ba2733b4e29aa2140b1b06d1d57404", "sidecar": "1f61367dfbbb51ee574c61c7131fd8caf4ea52cc695a1258fc5fbaec72080d57", "alt": "At the top a short chain with two carbons each marked by a red dot, the two stereocentres, with the note two stereocentres, two to the power two is four. Below are four boxes labelled R R, S S, R S and S R. A line joins R R and S S, labelled a pair of enantiomers. A brace under R S and S R labels them one molecule, the meso form. A note reads so three stereoisomers in all."}</metadata>
+<metadata id="m3-figure">{"name": "f3-05-two-centres", "source": "figs/F3/f3-05-two-centres.py", "function": "two_centres", "labels": ["fig:f3-05-two-centres"], "sha256": "bc64bff849da04752ce10b994be6195c3f9dcce67b4cbac345bd318f650ebded", "sidecar": "1f61367dfbbb51ee574c61c7131fd8caf4ea52cc695a1258fc5fbaec72080d57", "alt": "At the top a short chain with two carbons each marked by a red dot, the two stereocentres, with the note two stereocentres, two to the power two is four. Below are four boxes labelled R R, S S, R S and S R. A line joins R R and S S, labelled a pair of enantiomers. A brace under R S and S R labels them one molecule, the meso form. A note reads so three stereoisomers in all."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -132,11 +132,6 @@
 <path clip-rule="nonzero" d="M 278 83 L 343.95 83 L 343.95 135 L 278 135 Z M 278 83 "/>
 </clipPath>
 </defs>
-<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 71.63 -33.56 L 95.33 -47.25 " transform="matrix(0.996, 0, 0, -0.996, -17.554, 0.193)"/>
-<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 95.33 -47.25 L 119.03 -33.56 " transform="matrix(0.996, 0, 0, -0.996, -17.554, 0.193)"/>
-<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 119.03 -33.56 L 142.72 -47.25 " transform="matrix(0.996, 0, 0, -0.996, -17.554, 0.193)"/>
-<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 95.33 -47.25 L 95.33 -69.03 " transform="matrix(0.996, 0, 0, -0.996, -17.554, 0.193)"/>
-<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 119.03 -33.56 L 119.03 -11.79 " transform="matrix(0.996, 0, 0, -0.996, -17.554, 0.193)"/>
 <path fill="#f6f6f6" d="M 49.52 123.29 L 50.82 123.12 L 52.03 122.62 L 53.08 121.83 L 53.87 120.78 L 54.38 119.57 L 54.54 118.27 L 54.54 99.63 L 54.38 98.33 L 53.87 97.12 L 53.08 96.07 L 52.03 95.28 L 50.82 94.77 L 49.52 94.6 L 7.92 94.6 L 6.62 94.77 L 5.41 95.28 L 4.36 96.07 L 3.57 97.12 L 3.06 98.33 L 2.89 99.63 L 2.89 118.27 L 3.06 119.57 L 3.57 120.78 L 4.36 121.83 L 5.41 122.62 L 6.62 123.12 L 7.92 123.29 Z M 49.52 123.29 "/>
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 67.33 -123.56 L 68.63 -123.39 L 69.85 -122.88 L 70.9 -122.09 L 71.69 -121.04 L 72.2 -119.82 L 72.37 -118.52 L 72.37 -99.81 L 72.2 -98.5 L 71.69 -97.29 L 70.9 -96.24 L 69.85 -95.45 L 68.63 -94.93 L 67.33 -94.76 L 25.57 -94.76 L 24.27 -94.93 L 23.05 -95.45 L 22 -96.24 L 21.2 -97.29 L 20.69 -98.5 L 20.52 -99.81 L 20.52 -118.52 L 20.69 -119.82 L 21.2 -121.04 L 22 -122.09 L 23.05 -122.88 L 24.27 -123.39 L 25.57 -123.56 Z M 67.33 -123.56 " transform="matrix(0.996, 0, 0, -0.996, -17.554, 0.193)"/>
@@ -147,6 +142,11 @@
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 355.33 -123.56 L 356.63 -123.39 L 357.85 -122.88 L 358.9 -122.09 L 359.69 -121.04 L 360.2 -119.82 L 360.37 -118.52 L 360.37 -99.81 L 360.2 -98.5 L 359.69 -97.29 L 358.9 -96.24 L 357.85 -95.45 L 356.63 -94.93 L 355.33 -94.76 L 313.57 -94.76 L 312.27 -94.93 L 311.05 -95.45 L 310 -96.24 L 309.21 -97.29 L 308.7 -98.5 L 308.53 -99.81 L 308.53 -118.52 L 308.7 -119.82 L 309.21 -121.04 L 310 -122.09 L 311.05 -122.88 L 312.27 -123.39 L 313.57 -123.56 Z M 355.33 -123.56 " transform="matrix(0.996, 0, 0, -0.996, -17.554, 0.193)"/>
 </g>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 71.63 -33.56 L 95.33 -47.25 " transform="matrix(0.996, 0, 0, -0.996, -17.554, 0.193)"/>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 95.33 -47.25 L 119.03 -33.56 " transform="matrix(0.996, 0, 0, -0.996, -17.554, 0.193)"/>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 119.03 -33.56 L 142.72 -47.25 " transform="matrix(0.996, 0, 0, -0.996, -17.554, 0.193)"/>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 95.33 -47.25 L 95.33 -69.03 " transform="matrix(0.996, 0, 0, -0.996, -17.554, 0.193)"/>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 119.03 -33.56 L 119.03 -11.79 " transform="matrix(0.996, 0, 0, -0.996, -17.554, 0.193)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 72.37 -109.16 L 121.32 -109.16 " transform="matrix(0.996, 0, 0, -0.996, -17.554, 0.193)"/>
 <path fill="none" stroke-width="0.996" stroke="#a1381b" stroke-miterlimit="10" d="M 222.13 -128.61 L 222.13 -133.65 L 360.37 -133.65 L 360.37 -128.61 " transform="matrix(0.996, 0, 0, -0.996, -17.554, 0.193)"/>
 <path fill="#a1381b" d="M 80.4 47.27 C 80.4 45.62 79.06 44.29 77.42 44.29 C 75.77 44.29 74.44 45.62 74.44 47.27 C 74.44 48.91 75.77 50.25 77.42 50.25 C 79.06 50.25 80.4 48.91 80.4 47.27 Z M 80.4 47.27 "/>

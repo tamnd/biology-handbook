@@ -6,14 +6,15 @@ from _f3_kit import CODE, Mol, card, inch, lines, push  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-08-two-step", size=(5.29, 2.7),
-        alt="A two-step substitution in two panels. Panel 1, step one: a carbon joined to three groups and to a"
-            " leaving group L, with one curved arrow from the carbon-to-L bond onto L; an arrow leads to a flat"
-            " carbon with three bonds and a plus charge, labelled carbocation, the reactive intermediate, with an"
-            " empty space marked above and below. Panel 2, step two: a nucleophile Nu with a lone pair approaches"
-            " the flat carbon, and because the carbon is flat it can be reached from either face, shown by a"
-            " curved arrow from the Nu lone pair above and a dashed grey arrow from a second Nu below. Below, a"
-            " caption reads step one makes the carbocation; step two adds the nucleophile to either face.")
+@figure("f3-08-two-step",
+    size=(5.29, 2.7),
+    alt="A two-step substitution in two panels. Panel 1, step one: a carbon joined to three groups and to a"
+    " leaving group L, with one curved arrow from the carbon-to-L bond onto L; an arrow leads to a flat"
+    " carbon with three bonds and a plus charge, labelled carbocation, the reactive intermediate, with an"
+    " empty space marked above and below. Panel 2, step two: a nucleophile Nu with a lone pair approaches"
+    " the flat carbon, and because the carbon is flat it can be reached from either face, shown by a"
+    " curved arrow from the Nu lone pair above and a dashed grey arrow from a second Nu below. Below, a"
+    " caption reads step one makes the carbocation; step two adds the nucleophile to either face.")
 def two_step(c):
     inch(c)
     card(c, 0, -0.95, 2.75, 1.15)
@@ -36,4 +37,9 @@ def two_step(c):
     p = m.lone("N", 0, color="muted")
     push(c, p + (0.07, 0.0), (4.09, 0.0), bend=-0.18, color="muted", dash="dashed")
     lines(c, (4.72, 0.7), "either|face", pos="center")
-    c.text((2.6, -1.13), "step one makes the carbocation; step two adds the nucleophile to either face", pos="center", color="muted")
+    c.text(
+        (2.6, -1.13),
+        "step one makes the carbocation; step two adds the nucleophile to either face",
+        pos="center",
+        color="muted",
+    )

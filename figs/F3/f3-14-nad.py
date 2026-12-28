@@ -6,14 +6,15 @@ from _f3_kit import CODE, both, chem, dots, inch, lines, push  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-14-nad", size=(4.49, 2.8),
-        alt="A reaction drawn with a two-way arrow. On the left a flat six-membered ring with a nitrogen and a"
-            " plus charge, labelled N A D plus, the oxidised form, with one ring carbon marked as poor in"
-            " electrons and an incoming curved arrow carrying a hydride to that carbon. On the right the same"
-            " ring, now with an H added at that carbon and no charge, labelled N A D H, the reduced form. The"
-            " forward arrow is labelled takes a hydride, reduced and the back arrow gives it back, oxidised."
-            " Below, a small note names the rest of the molecule, built from the vitamin niacin. A caption reads N"
-            " A D plus takes a hydride onto one ring carbon to become N A D H, and gives it back the other way.")
+@figure("f3-14-nad",
+    size=(4.49, 2.8),
+    alt="A reaction drawn with a two-way arrow. On the left a flat six-membered ring with a nitrogen and a"
+    " plus charge, labelled N A D plus, the oxidised form, with the ring carbon opposite the nitrogen"
+    " marked delta plus and an incoming curved arrow carrying a hydride to that carbon. On the right the"
+    " same ring, now with an H added at that carbon and no charge, labelled N A D H, the reduced form. The"
+    " forward arrow is labelled takes a hydride, reduced and the back arrow gives it back, oxidised. Both"
+    " rings carry the letter R on the nitrogen, and a note below reads R is the rest of the molecule; the"
+    " ring comes from the vitamin niacin.")
 def nad(c):
     inch(c)
     m = nicotinamide(c, (0.72, 0.1), b=0.32)
@@ -28,4 +29,11 @@ def nad(c):
     for x, s, words in ((0.72, "NAD+", "the oxidised form"), (3.5, "NADH", "the reduced form")):
         chem(c, (x, -0.84), s)
         c.text((x, -1.02), words, pos="center", color="muted")
-    lines(c, (2.2, -1.25), "R is the rest of the molecule;|the ring comes from the vitamin niacin", pos="below", gap=0, color="muted")
+    lines(
+        c,
+        (2.2, -1.25),
+        "R is the rest of the molecule;|the ring comes from the vitamin niacin",
+        pos="below",
+        gap=0,
+        color="muted",
+    )

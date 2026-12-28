@@ -5,11 +5,12 @@ from _f3_kit import CODE, inch  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-05-hands-mirror", size=(4.49, 2.4),
-        alt="A left hand and a right hand drawn as rounded shapes, one on each side of a vertical dashed line"
-            " marked mirror. Each hand has a palm, four fingers and a thumb. The right hand is the mirror image of"
-            " the left: the thumbs point toward each other. A note says no turn in the page lays one hand on the"
-            " other.")
+@figure("f3-05-hands-mirror",
+    size=(4.49, 2.4),
+    alt="A left hand and a right hand drawn as rounded shapes, one on each side of a vertical dashed line"
+    " marked mirror. Each hand has a palm, four fingers and a thumb. The right hand is the mirror image of"
+    " the left: the thumbs point toward each other. A note says no turn in the page lays one hand on the"
+    " other.")
 def hands_mirror(c):
     inch(c)
     for x, side, name in ((0.95, 1, "left hand"), (3.35, -1, "right hand")):

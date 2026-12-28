@@ -7,16 +7,35 @@ import math
 import re
 
 import numpy as np
-
 from bhb.figlib import Canvas, tint
 
 CODE = "F3"
-PT = 1 / 72.27                      # inches in a point
-BOND = 0.22                         # the length of a bond, in inches
-LINE = 0.9                          # the width of a bond, in points
-HALF_WIDTH = {"C": 3.0, "O": 3.1, "N": 3.1, "S": 2.3, "P": 2.7, "H": 3.3, "R": 3.0, "X": 2.9, "I": 1.6, "F": 2.6,
-              "Br": 4.6, "Cl": 4.4, "Nu": 5.6, "B": 2.8, "L": 2.7, "A": 3.0, "D": 3.2, "E": 2.7, "Z": 2.8, "W": 4.2,
-              "Y": 2.8}
+PT = 1 / 72.27  # inches in a point
+BOND = 0.22  # the length of a bond, in inches
+LINE = 0.9  # the width of a bond, in points
+HALF_WIDTH = {
+    "C": 3.0,
+    "O": 3.1,
+    "N": 3.1,
+    "S": 2.3,
+    "P": 2.7,
+    "H": 3.3,
+    "R": 3.0,
+    "X": 2.9,
+    "I": 1.6,
+    "F": 2.6,
+    "Br": 4.6,
+    "Cl": 4.4,
+    "Nu": 5.6,
+    "B": 2.8,
+    "L": 2.7,
+    "A": 3.0,
+    "D": 3.2,
+    "E": 2.7,
+    "Z": 2.8,
+    "W": 4.2,
+    "Y": 2.8,
+}
 
 
 def inch(c):
@@ -82,8 +101,9 @@ def _split(s):
 
 def _wide(s):
     """The width in points of the letters s of a formula at 9 pt."""
-    return sum(3.4 if ch.isdigit() else 4.4 if ch in "+-" else 0 if ch in "^{}'" else 4.2 if ch.islower() else 6.3
-               for ch in s)
+    return sum(
+        3.4 if ch.isdigit() else 4.4 if ch in "+-" else 0 if ch in "^{}'" else 4.2 if ch.islower() else 6.3 for ch in s
+    )
 
 
 def _tex(s):
@@ -96,7 +116,7 @@ def _tex(s):
 
 
 # ------------------------------------------------------------------------------------------------ molecules
-DRAWN = []                          # all molecules of the figure, so that a test can read them back
+DRAWN = []  # all molecules of the figure, so that a test can read them back
 
 
 class Mol:
@@ -106,8 +126,23 @@ class Mol:
     / (a hashed wedge), ~ (a dashed part bond), 0 (no line). `rings` has the bonds that close rings: "C6-C1 C2=C3".
     `hi` has the atoms and bonds in the accent colour: "O C2=O"."""
 
-    def __init__(self, c, at, spec, rings="", b=BOND, hi="", tone="accent", base="ink", side=None, turn=0.0,
-                 flip=False, width=LINE, centre="", bare=False):
+    def __init__(
+        self,
+        c,
+        at,
+        spec,
+        rings="",
+        b=BOND,
+        hi="",
+        tone="accent",
+        base="ink",
+        side=None,
+        turn=0.0,
+        flip=False,
+        width=LINE,
+        centre="",
+        bare=False,
+    ):
         self.c, self.at, self.b, self.width = c, np.asarray(at, float), b, width
         self.xy, self.word, self.bonds = {}, {}, []
         self.side = side or {}
@@ -180,6 +215,7 @@ class Mol:
 
         def line(u, v, **kw):
             self.c.path([u, v], color=col, width=w, **kw)
+
         if kind == ">":
             self.c.path([a, b + 0.032 * n, b - 0.032 * n], color=col, width=0.4, fill=col, closed=True)
         elif kind == "/":
@@ -194,8 +230,7 @@ class Mol:
                 line(a + s * n, b + s * n)
         elif kind == "=":
             gap = 0.042
-            near = [self[v if u in (p, q) else u] for u, v, _ in self.bonds
-                    if ((u in (p, q)) != (v in (p, q)))]
+            near = [self[v if u in (p, q) else u] for u, v, _ in self.bonds if ((u in (p, q)) != (v in (p, q)))]
             mid = (self[p] + self[q]) / 2
             lean = sum(np.sign(round(float((r - mid) @ n), 6)) for r in near)
             ends = [any({u, v} & {e} and {u, v} != {p, q} for u, v, _ in self.bonds) for e in (p, q)]
@@ -257,7 +292,7 @@ class Mol:
         for angle in angles:
             a = math.radians(angle)
             d = np.array([math.cos(a), math.sin(a)])
-            out = self[n] + ((r or self._reach(n, d) + 0.025)) * d
+            out = self[n] + (r or self._reach(n, d) + 0.025) * d
             dots(self.c, out, angle, color, single)
         return out
 
@@ -285,8 +320,13 @@ def _turn(u, v):
 def patch(c, spots, color="accent", k=0.78, r=0.12):
     """The hull of round spots, filled with a tint."""
     from bhb.figlib import BACK
-    q = np.vstack([np.asarray(p) + r * np.array([[math.cos(t), math.sin(t)] for t in np.linspace(0, 2 * math.pi, 24)])
-                   for p in spots])
+
+    q = np.vstack(
+        [
+            np.asarray(p) + r * np.array([[math.cos(t), math.sin(t)] for t in np.linspace(0, 2 * math.pi, 24)])
+            for p in spots
+        ]
+    )
     q = q[np.lexsort((q[:, 1], q[:, 0]))]
     hull = []
     for run in (q, q[::-1]):
@@ -303,7 +343,7 @@ def dots(c, p, angle=90.0, color="ink", single=False, r=1.25):
     """The two dots of a lone pair at p, seen from its atom at `angle`."""
     a = math.radians(angle + 90)
     d = 0.026 * np.array([math.cos(a), math.sin(a)])
-    for q in ([p] if single else [np.asarray(p) - d, np.asarray(p) + d]):
+    for q in [p] if single else [np.asarray(p) - d, np.asarray(p) + d]:
         c.point(q, color=color, r=r)
 
 
@@ -320,7 +360,7 @@ def _bow(p, q, bend, n=None):
     m = (p + q) / 2 + 2 * bend * np.array([-d[1], d[0]]) / far
     n = n or max(3, min(12, int((far + 1.5 * abs(bend)) / 0.12)))
     t = np.linspace(0, 1, n + 1)[:, None]
-    return (1 - t) ** 2 * p + 2 * t * (1 - t) * m + t ** 2 * q
+    return (1 - t) ** 2 * p + 2 * t * (1 - t) * m + t**2 * q
 
 
 def push(c, p, q, bend=0.15, color="accent", width=1.0, **kw):
@@ -364,6 +404,7 @@ def _notes(c, x, y, over, under, tone, gap):
 def card(c, x0, y0, x1, y1, fill=None, color="muted", width=0.8, r=0.07, **kw):
     """A box with round corners."""
     from bhb.figlib import BACK
+
     c.rounded_rect(x0, y0, x1, y1, r, fill=fill or tint("ink", 0.96), color=color, width=width, **{"layer": BACK, **kw})
 
 
@@ -381,8 +422,9 @@ def chapter_map(c, stops, width=5.1, r=0.34, last="accent", gap=0.07, drop=0.0):
         icon(Part(c, (x, y)), color)
         if i:
             d = np.array([pitch, y - y0]) / math.hypot(pitch, y - y0)
-            c.arrow(np.array([x - pitch, y0]) + (r + 0.03) * d, np.array([x, y]) - (r + 0.03) * d, color="muted",
-                    width=0.9)
+            c.arrow(
+                np.array([x - pitch, y0]) + (r + 0.03) * d, np.array([x, y]) - (r + 0.03) * d, color="muted", width=0.9
+            )
         lines(c, (x, y - r - gap), title, pos="below", gap=0)
 
 
@@ -407,8 +449,10 @@ def panels(c, items, foot=None, pitch=1.3, high=1.9, wide=None, middle=0.05):
 def hexagon(c, p, r=0.2, circle=False, color="ink", width=LINE, turn=90.0, fill=None):
     """A ring of six carbon atoms; with circle=True the ring of shared electrons is drawn in it."""
     p = np.asarray(p, float)
-    pts = [p + r * np.array([math.cos(math.radians(turn + 60 * k)), math.sin(math.radians(turn + 60 * k))])
-           for k in range(6)]
+    pts = [
+        p + r * np.array([math.cos(math.radians(turn + 60 * k)), math.sin(math.radians(turn + 60 * k))])
+        for k in range(6)
+    ]
     c.polygon(pts, color=color, width=width, fill=fill)
     if circle:
         c.circle(p, 0.6 * r, color=color, width=0.8)
@@ -428,7 +472,7 @@ def hill(c, xs, ys, **kw):
     for (x0, y0), (x1, y1) in zip(zip(xs, ys, strict=True), zip(xs[1:], ys[1:], strict=True), strict=False):
         t = np.linspace(0, 1, 25)
         s = (1 - np.cos(np.pi * t)) / 2
-        pts += list(np.stack([x0 + (x1 - x0) * t, y0 + (y1 - y0) * s], axis=1))[0 if not pts else 1:]
+        pts += list(np.stack([x0 + (x1 - x0) * t, y0 + (y1 - y0) * s], axis=1))[0 if not pts else 1 :]
     c.curve(pts, **{"width": 1.4, **kw})
 
 
@@ -467,6 +511,7 @@ def model(c, at, xyz, els, bonds, scale=0.3, r=None, stick=3.2, fills=None):
     """Balls and sticks. xyz are places in space with z to the reader; the far parts are drawn first. Gives back the
     places on paper. A bond is (i, j) or (i, j, 2)."""
     from bhb.figlib import MAIN
+
     r = {"C": 0.105, "H": 0.075, "O": 0.105, "N": 0.105, **(r or {})}
     col = {"C": tint("ink", 0.55), "H": "white", "O": tint("energy", 0.3), "N": tint("dna", 0.35), **(fills or {})}
     xyz = np.asarray(xyz, float) * scale
@@ -479,7 +524,7 @@ def model(c, at, xyz, els, bonds, scale=0.3, r=None, stick=3.2, fills=None):
             a, b = (u + 0.93 * r[els[what[0]]] * d)[:2], (v - 0.93 * r[els[what[1]]] * d)[:2]
             n = np.array([a[1] - b[1], b[0] - a[0]])
             n = n / max(np.linalg.norm(n), 1e-9)
-            for s in ((-0.035, 0.035) if len(what) > 2 else (0,)):
+            for s in (-0.035, 0.035) if len(what) > 2 else (0,):
                 c.path([at + a + s * n, at + b + s * n], color="ink", width=stick, layer=MAIN)
                 c.path([at + a + s * n, at + b + s * n], color=tint("ink", 0.8), width=stick - 1.2, layer=MAIN)
         else:
@@ -499,6 +544,7 @@ def known(c, at, name, b=BOND, turn=0.0, hi="", flip=False, scale=None, away="",
     """A molecule of the library as a Mol: `name` is one of mol.small.names(). Its middle stands at `at`. hi="group a|
     group b" gives groups of the library the accent colour. An atom is named by its element and its number."""
     from bhb.figlib.mol import small
+
     d = small.record(name)
     xy = np.array([a[1:3] for a in d["atoms"]], float)
     xy = xy - (xy.max(0) + xy.min(0)) / 2
@@ -541,8 +587,17 @@ def known(c, at, name, b=BOND, turn=0.0, hi="", flip=False, scale=None, away="",
     return m
 
 
-PURINE = {"C6": (0, 1), "N1": (-0.866, 0.5), "C2": (-0.866, -0.5), "N3": (0, -1), "C4": (0.866, -0.5), "C5": (0.866, 0.5),
-          "N7": (1.817, 0.809), "C8": (2.405, 0), "N9": (1.817, -0.809)}
+PURINE = {
+    "C6": (0, 1),
+    "N1": (-0.866, 0.5),
+    "C2": (-0.866, -0.5),
+    "N3": (0, -1),
+    "C4": (0.866, -0.5),
+    "C5": (0.866, 0.5),
+    "N7": (1.817, 0.809),
+    "C8": (2.405, 0),
+    "N9": (1.817, -0.809),
+}
 
 
 def adenosine(c, at, n=0, b=BOND, deoxy=False, end="HO", extra="", **kw):
@@ -550,7 +605,9 @@ def adenosine(c, at, n=0, b=BOND, deoxy=False, end="HO", extra="", **kw):
     `at` is the middle of its six-membered ring. The sugar has the atoms CA1 to CA5 and O4, the phosphates PA, PB, PG.
     With n=0, `end` is the group on the fifth carbon (atom O5), and `extra` adds more atoms to the drawing."""
     spec = "; ".join(f"{k} {x},{y}" for k, (x, y) in PURINE.items())
-    spec += "; N6:NH2 C6 90; CA1 N9 -80 0; O4 CA1 144; CA4 O4 216; CA3 CA4 288; CA2 CA3 0; CA5 CA4 195 >; O3:HO CA3 -120 /"
+    spec += (
+        "; N6:NH2 C6 90; CA1 N9 -80 0; O4 CA1 144; CA4 O4 216; CA3 CA4 288; CA2 CA3 0; CA5 CA4 195 >; O3:HO CA3 -120 /"
+    )
     spec += "" if deoxy else "; O2:OH CA2 -60 /"
     rings = "C6=N1 N1-C2 C2=N3 N3-C4 C4=C5 C5-C6 C5-N7 N7=C8 C8-N9 N9-C4 CA2-CA1 CA1>N9"
     ps = "ABG"[:n]
@@ -572,6 +629,7 @@ def chair(yaw=-12.0, tip=20.0, up=False):
 
     def flat(p, z):
         return np.array([p[0], p[1] * math.sin(e) + z * math.cos(e)])
+
     for k in range(6):
         a, s = math.radians(yaw - 60 * k), 1 if (k % 2 == 1) != up else -1
         d = np.array([math.cos(a), math.sin(a)]) * 0.9428
@@ -588,13 +646,14 @@ def glucopyranose(c, at, b=0.4, alpha=False, hydrogens=True, yaw=-12.0, tip=20.0
 
     def put(name, p):
         spec.append(f"{name} {p[0]:.4f},{p[1]:.4f}")
+
     links = [f"{p}-{q}" for p, q in zip(names, names[1:] + names[:1], strict=True)]
     for i, n in enumerate(names):
         put(n, ring[i])
         if n == "O5":
             continue
         big, small = (axial, equatorial) if n == "C1" and alpha else (equatorial, axial)
-        put("C6" if n == "C5" else f"O{n[1]}:{'HO' if n in "C2 C3 C4" else 'OH'}", ring[i] + big[i])
+        put("C6" if n == "C5" else f"O{n[1]}:{'HO' if n in 'C2 C3 C4' else 'OH'}", ring[i] + big[i])
         links.append(f"{n}-{'C6' if n == 'C5' else 'O' + n[1]}")
         if hydrogens:
             put(f"H{n[1]}", ring[i] + 0.72 * small[i])
@@ -627,8 +686,13 @@ def attack(c, at, b=0.42, nu="HO-", lg="X", far=2.1, arms="H H H", arrows=True, 
     """A nucleophile at the left of a carbon with a leaving group at the right. The two arrows show the step: a lone
     pair makes the new bond, and the pair of the old bond goes with the leaving group."""
     a1, a2, a3 = arms.split()
-    m = Mol(c, at, f"N:{nu} 0,0; C:C N 0 0 {far}; L:{lg} C 0; Q1:{a1} C 106; Q2:{a2} C 222 >; Q3:{a3} C 262 /", b=b,
-            **{"width": 1.2, **kw})
+    m = Mol(
+        c,
+        at,
+        f"N:{nu} 0,0; C:C N 0 0 {far}; L:{lg} C 0; Q1:{a1} C 106; Q2:{a2} C 222 >; Q3:{a3} C 262 /",
+        b=b,
+        **{"width": 1.2, **kw},
+    )
     m.pair = m.lone("N", 90, color="accent")
     if arrows:
         push(c, m.pair + (0.03, 0.045), m["C"] + (-0.09, 0.07), bend=0.14)
@@ -639,8 +703,13 @@ def attack(c, at, b=0.42, nu="HO-", lg="X", far=2.1, arms="H H H", arrows=True, 
 def halfway(c, at, b=0.42, nu="HO", lg="X", arms="H H H", far=1.25, brackets=True, **kw):
     """The halfway picture of that step: two part bonds on one line, and the three other bonds straight across."""
     a1, a2, a3 = arms.split()
-    m = Mol(c, at, f"C:C 0,0; N:{nu} C 180 ~ {far}; L:{lg} C 0 ~ {far}; Q1:{a1} C 90; Q2:{a2} C 250 >; Q3:{a3} C 290 /", b=b,
-            **{"width": 1.2, **kw})
+    m = Mol(
+        c,
+        at,
+        f"C:C 0,0; N:{nu} C 180 ~ {far}; L:{lg} C 0 ~ {far}; Q1:{a1} C 90; Q2:{a2} C 250 >; Q3:{a3} C 290 /",
+        b=b,
+        **{"width": 1.2, **kw},
+    )
     for n in "NL":
         c.label(m[n] + (0, 0.08), r"\delta^{-}", pos="above", color="accent", gap=0)
     if brackets:
@@ -654,4 +723,6 @@ def halfway(c, at, b=0.42, nu="HO", lg="X", arms="H H H", far=1.25, brackets=Tru
 def turned(c, at, b=0.42, nu="HO", arms="H H H", **kw):
     """The product of that step: the new bond at the left, the three other bonds turned over to the right."""
     a1, a2, a3 = arms.split()
-    return Mol(c, at, f"N:{nu} 0,0; C:C N 0; Q1:{a1} C 74; Q2:{a2} C -42 >; Q3:{a3} C -82 /", b=b, **{"width": 1.2, **kw})
+    return Mol(
+        c, at, f"N:{nu} 0,0; C:C N 0; Q1:{a1} C 74; Q2:{a2} C -42 >; Q3:{a3} C -82 /", b=b, **{"width": 1.2, **kw}
+    )

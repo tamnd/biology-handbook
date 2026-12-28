@@ -5,14 +5,15 @@ from _f3_kit import CODE, Mol, card, dots, fish, inch, lines, push  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-14-homolysis", size=(4.75, 3.2),
-        alt="Two ways to break the same bond, drawn side by side with a bond labelled A to B in the middle at the"
-            " top. On the left, heterolysis: one full curved arrow takes the pair of electrons to atom B, and the"
-            " products are A with a plus charge and B with a minus charge and a lone pair, labelled two ions, one"
-            " curved arrow. On the right, homolysis: two fish-hook arrows, each a half-headed arrow, take one"
-            " electron to A and one to B, and the products are A with a single dot and B with a single dot,"
-            " labelled two radicals, two fish-hook arrows. A caption reads the same bond breaks two ways: send the"
-            " pair to one atom for two ions, or one electron to each for two radicals.")
+@figure("f3-14-homolysis",
+    size=(4.75, 3.2),
+    alt="Two ways to break the same bond, drawn side by side in two frames with a bond from A to B in the"
+    " middle at the top. On the left, heterolysis: one full curved arrow takes the pair of electrons to"
+    " atom B, and the products are A with a plus charge and B with a minus charge and a lone pair,"
+    " labelled two ions, one curved arrow. On the right, homolysis: two fish-hook arrows, each a"
+    " half-headed arrow, take one electron to A and one to B, and the products are A with a single dot and"
+    " B with a single dot, labelled two radicals, two fish-hook arrows. A caption reads the pair goes to"
+    " one atom, or one electron goes to each.")
 def draw_homolysis(c):
     inch(c)
     Mol(c, (2.18, 1.35), "A1:A 0,0; D1:B A1 0", b=0.4, width=1.4)

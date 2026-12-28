@@ -4,23 +4,28 @@ from _f3_kit import CODE, Mol, ball, dots, f, inch, lines, push, tick  # noqa: F
 from bhb.figlib import figure
 
 
-@figure("f3-07-right-and-wrong", size=(5.29, 3.5),
-        alt="Four rows, each a pair of drawings, a right arrow with a tick on the left and a wrong arrow with a"
-            " cross on the right, with the reason between them. Row one, the tail: right, an arrow starts on a"
-            " lone pair; wrong, an arrow starts on a positive carbon with no pair, reason a plus charge has no"
-            " electrons to give. Row two, the head: right, a head lands in the gap to make a bond; wrong, a head"
-            " points into empty space, reason the pair has no home. Row three, the count: right, a bond made to"
-            " carbon is matched by a bond broken; wrong, a fifth bond is drawn to a carbon that keeps all four,"
-            " reason carbon holds only four bonds. Row four, the charge: right, the total charge is minus one on"
-            " both sides; wrong, the total is minus one on the left and minus two on the right, reason charge must"
-            " balance.")
+@figure("f3-07-right-and-wrong",
+    size=(5.29, 3.5),
+    alt="Four rows, each a pair of drawings, a right arrow with a tick on the left and a wrong arrow with a"
+    " cross on the right, with the reason between them. Row one, the tail: right, an arrow starts on a"
+    " lone pair; wrong, an arrow starts on a positive carbon with no pair, reason a plus charge has no"
+    " electrons to give. Row two, the head: right, a head lands in the gap to make a bond; wrong, a head"
+    " points into empty space, reason the pair has no home. Row three, the count: right, a bond made to"
+    " carbon is matched by a bond broken; wrong, a fifth bond is drawn to a carbon that keeps all four,"
+    " reason carbon holds only four bonds. Row four, the charge: right, the total charge is minus one on"
+    " both sides; wrong, the total is minus one on the left and minus two on the right, reason charge must"
+    " balance.")
 def right_and_wrong(c):
     inch(c)
     top = 1.4
     c.text((0.75, top), "right", pos="center", color="accent")
     c.text((4.35, top), "wrong", pos="center")
-    rows = (("the tail", "a plus charge has no|electrons to give"), ("the head", "the pair has no home"),
-            ("the count", "carbon holds only|four bonds"), ("the charge", "charge must balance"))
+    rows = (
+        ("the tail", "a plus charge has no|electrons to give"),
+        ("the head", "the pair has no home"),
+        ("the count", "carbon holds only|four bonds"),
+        ("the charge", "charge must balance"),
+    )
     ys = (0.95, 0.28, -0.42, -1.12)
     for (name, why), y in zip(rows, ys, strict=True):
         lines(c, (2.5, y), f"{name}|{why}", pos="center")

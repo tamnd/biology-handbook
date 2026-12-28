@@ -8,12 +8,13 @@ from _f3_kit import CODE, inch  # noqa: F401
 from bhb.figlib import figure, tint
 
 
-@figure("f3-11-acetyl-coa", size=(4.86, 1.9),
-        alt="A molecule drawn left to right. On the left, an acetyl group CH3-C with a double-bonded oxygen. It"
-            " is joined through a sulphur atom to a long chain drawn as a simplified ribbon ending in a labelled"
-            " blob marked coenzyme A, CoA. The sulphur-to-carbonyl bond is drawn in the accent colour and labelled"
-            " the thioester bond, the reactive handle. A note reads the acetyl group rides on coenzyme A as a"
-            " thioester, ready to be handed off.")
+@figure("f3-11-acetyl-coa",
+    size=(4.86, 1.9),
+    alt="A molecule drawn left to right. On the left, an acetyl group CH3-C with a double-bonded oxygen. It"
+    " is joined through a sulphur atom to a long chain drawn as a simplified ribbon ending in a labelled"
+    " blob marked coenzyme A, CoA. The sulphur-to-carbonyl bond is drawn in the accent colour and labelled"
+    " the thioester bond, the reactive handle. A note reads the acetyl group rides on coenzyme A as a"
+    " thioester, ready to be handed off.")
 def acetyl_coa(c):
     inch(c)
     b = 0.42

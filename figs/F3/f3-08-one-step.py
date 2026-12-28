@@ -4,15 +4,16 @@ from _f3_kit import CODE, Mol, attack, both, halfway, inch, lines, turned  # noq
 from bhb.figlib import figure
 
 
-@figure("f3-08-one-step", size=(5.29, 2.2),
-        alt="A one-step substitution in three frames. In the first frame a nucleophile, Nu with a lone pair,"
-            " approaches a carbon from the left, on the side opposite a leaving group L on the right; the carbon"
-            " carries three hydrogens. Two curved arrows are drawn together: one from the nucleophile to the"
-            " carbon, one from the carbon-to-L bond onto L. In the middle frame a bracket holds the carbon with"
-            " the three hydrogens in a flat plane, part bonded to the Nu on the left and to the L on the right by"
-            " dashed lines, labelled one transition state, part bonds to both. In the third frame the product: the"
-            " carbon joined to the Nu on the left, with the three hydrogens now leaning the other way, and L gone"
-            " as an anion. A note reads the two bonds change together, in one pass.")
+@figure("f3-08-one-step",
+    size=(5.29, 2.2),
+    alt="A one-step substitution in three frames. In the first frame a nucleophile, Nu with a lone pair,"
+    " approaches a carbon from the left, on the side opposite a leaving group L on the right; the carbon"
+    " carries three hydrogens. Two curved arrows are drawn together: one from the nucleophile to the"
+    " carbon, one from the carbon-to-L bond onto L. In the middle frame a bracket holds the carbon with"
+    " the three hydrogens in a flat plane, part bonded to the Nu on the left and to the L on the right by"
+    " dashed lines, labelled one transition state, part bonds to both. In the third frame the product: the"
+    " carbon joined to the Nu on the left, with the three hydrogens now leaning the other way, and L gone"
+    " as an anion. A note reads the two bonds change together, in one pass.")
 def one_step(c):
     inch(c)
     b = 0.36

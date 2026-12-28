@@ -5,14 +5,16 @@ from _f3_kit import CODE, chapter_map, hexagon, inch  # noqa: F401
 from bhb.figlib import figure, tint
 
 
-@figure("f3-16-chapter-map", size=(5.02, 1.8),
-        alt="A path with seven stops, left to right. Four questions, a vial with a question mark. Mass, a tall"
-            " line and a far line on a mass axis. Infrared, a trace with a sharp dip. Nuclear magnetic resonance,"
-            " a triplet and a quartet of peaks. Chromatography, a column with coloured bands. A worked case, four"
-            " small charts joined to one drawn structure. In biology, a protein and a scatter of metabolite dots."
-            " The worked case is drawn a little larger.")
+@figure("f3-16-chapter-map",
+    size=(5.02, 1.8),
+    alt="A path with seven stops, left to right. Four questions, a vial with a question mark. Mass, a tall"
+    " line and a far line on a mass axis. Infrared, a trace with a sharp dip. Nuclear magnetic resonance,"
+    " a quartet and a triplet of lines. Chromatography, a column with coloured bands. A worked case, four"
+    " small charts around one structure. In biology, a protein chain and a scatter of metabolite dots."
+    " Each stop is labelled.")
 def draw_chapter_map(c):
     inch(c)
+
     def ask(p, color):
         vial(p, (0, -0.02), 0.48, mark=False)
         p.text((0, -0.06), "?", pos="center", color="accent")
@@ -48,7 +50,22 @@ def draw_chapter_map(c):
         p.polyline(q, width=0.9)
         for a in q:
             p.circle(a, 0.035, fill=tint("protein", 0.5), color="ink", width=0.6)
-        for i, a in enumerate(((-0.13, -0.08), (-0.03, -0.05), (0.08, -0.07), (0.15, -0.12), (0.03, -0.15), (-0.08, -0.17))):
+        for i, a in enumerate(
+            ((-0.13, -0.08), (-0.03, -0.05), (0.08, -0.07), (0.15, -0.12), (0.03, -0.15), (-0.08, -0.17))
+        ):
             p.point(a, color=("accent", "dna", "plastid")[i % 3], r=1.6)
 
-    chapter_map(c, [("Four|questions", ask), ("Mass", mass), ("Infrared", red), ("Nuclear|magnetic|resonance", lines_of_h), ("Chroma-|tography", bands), ("A worked|case", case), ("In|biology", life)], width=5.02, r=0.3)
+    chapter_map(
+        c,
+        [
+            ("Four|questions", ask),
+            ("Mass", mass),
+            ("Infrared", red),
+            ("Nuclear|magnetic|resonance", lines_of_h),
+            ("Chroma-|tography", bands),
+            ("A worked|case", case),
+            ("In|biology", life),
+        ],
+        width=5.02,
+        r=0.3,
+    )

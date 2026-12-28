@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="192.81pt" height="79.65pt" viewBox="0 0 192.81 79.65">
 <!-- figure f3-02-read-the-line from figs/F3/f3-02-read-the-line.py, function read_the_line; fig:f3-02-read-the-line -->
-<metadata id="m3-figure">{"name": "f3-02-read-the-line", "source": "figs/F3/f3-02-read-the-line.py", "function": "read_the_line", "labels": ["fig:f3-02-read-the-line"], "sha256": "d4fd6877cfde50ede6b88bbb39bf7806426845181a89eec39aed179258b4e3c0", "alt": "A skeletal formula of pentane: a zigzag line with five carbon positions, three low and two high, drawn as five dots joined by four slanted lines. The leftmost dot is labelled end CH3, 3 H hidden, with a thin line pointing to it. A middle dot is labelled corner CH2, 2 H hidden, with a line pointing to it. Below the whole zigzag is the molecular formula C5 H12."}</metadata>
+<metadata id="m3-figure">{"name": "f3-02-read-the-line", "source": "figs/F3/f3-02-read-the-line.py", "function": "read_the_line", "labels": ["fig:f3-02-read-the-line"], "sha256": "bf3eccbca416806985e92a13991bfb7aab20b8d64b2fe501b863ff9d593024f6", "alt": "A skeletal formula of pentane: a zigzag line with five carbon positions, three low and two high, drawn as five dots joined by four slanted lines. The leftmost dot is labelled end CH3, 3 H hidden, with a thin line pointing to it. A middle dot is labelled corner CH2, 2 H hidden, with a line pointing to it. Below the whole zigzag is the molecular formula C5 H12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

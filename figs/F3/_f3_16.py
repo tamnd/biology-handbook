@@ -64,23 +64,60 @@ def column(c, p, wide=0.24, high=0.9, bands=((0.72, "rna"), (0.45, "plastid"), (
     c.rounded_rect(x - wide / 2, y, x + wide / 2, y + high, 0.05, fill="white", color="ink", width=1.0)
     for share, color in bands:
         yy = y + share * high
-        c.path([(x - wide / 2 + 0.01, yy - thick / 2), (x + wide / 2 - 0.01, yy - thick / 2), (x + wide / 2 - 0.01, yy + thick / 2), (x - wide / 2 + 0.01, yy + thick / 2)], closed=True, fill=tint(color, 0.25), color=None)
+        c.path(
+            [
+                (x - wide / 2 + 0.01, yy - thick / 2),
+                (x + wide / 2 - 0.01, yy - thick / 2),
+                (x + wide / 2 - 0.01, yy + thick / 2),
+                (x - wide / 2 + 0.01, yy + thick / 2),
+            ],
+            closed=True,
+            fill=tint(color, 0.25),
+            color=None,
+        )
     c.segment((x, y), (x, y - 0.1), width=1.6)
 
 
 def vial(c, p, s=1.0, mark=True):
     """A small vial of a clear liquid; p is its middle."""
     x, y = p
-    c.path([(x - 0.2 * s, y - 0.33 * s), (x + 0.2 * s, y - 0.33 * s), (x + 0.2 * s, y + 0.08 * s), (x - 0.2 * s, y + 0.08 * s)], closed=True, fill=tint("water", 0.75), color=None)
-    c.path([(x - 0.12 * s, y + 0.33 * s), (x - 0.12 * s, y + 0.24 * s), (x - 0.2 * s, y + 0.16 * s), (x - 0.2 * s, y - 0.33 * s), (x + 0.2 * s, y - 0.33 * s), (x + 0.2 * s, y + 0.16 * s), (x + 0.12 * s, y + 0.24 * s), (x + 0.12 * s, y + 0.33 * s)], color="ink", width=1.2)
-    c.rounded_rect(x - 0.15 * s, y + 0.33 * s, x + 0.15 * s, y + 0.43 * s, 0.02, fill=tint("ink", 0.6), color="ink", width=0.9)
+    c.path(
+        [
+            (x - 0.2 * s, y - 0.33 * s),
+            (x + 0.2 * s, y - 0.33 * s),
+            (x + 0.2 * s, y + 0.08 * s),
+            (x - 0.2 * s, y + 0.08 * s),
+        ],
+        closed=True,
+        fill=tint("water", 0.75),
+        color=None,
+    )
+    c.path(
+        [
+            (x - 0.12 * s, y + 0.33 * s),
+            (x - 0.12 * s, y + 0.24 * s),
+            (x - 0.2 * s, y + 0.16 * s),
+            (x - 0.2 * s, y - 0.33 * s),
+            (x + 0.2 * s, y - 0.33 * s),
+            (x + 0.2 * s, y + 0.16 * s),
+            (x + 0.12 * s, y + 0.24 * s),
+            (x + 0.12 * s, y + 0.33 * s),
+        ],
+        color="ink",
+        width=1.2,
+    )
+    c.rounded_rect(
+        x - 0.15 * s, y + 0.33 * s, x + 0.15 * s, y + 0.43 * s, 0.02, fill=tint("ink", 0.6), color="ink", width=0.9
+    )
     if mark:
         c.text((x, y - 0.13 * s), "?", pos="center", color="accent")
 
 
-BUTANONE = {"mass": ((15, 8), (29, 22), (43, 100), (57, 7), (72, 26)),
-            "light": ((2980, 0.5, 60), (1715, 0.9, 28), (1365, 0.45, 28), (1170, 0.5, 30), (950, 0.2, 25)),
-            "signals": ((2.45, 4, 2), (2.14, 1, 3), (1.06, 3, 3))}
+BUTANONE = {
+    "mass": ((15, 8), (29, 22), (43, 100), (57, 7), (72, 26)),
+    "light": ((2980, 0.5, 60), (1715, 0.9, 28), (1365, 0.45, 28), (1170, 0.5, 30), (950, 0.2, 25)),
+    "signals": ((2.45, 4, 2), (2.14, 1, 3), (1.06, 3, 3)),
+}
 
 
 def four_charts(c, kind, wide, high, words=True):

@@ -15,8 +15,14 @@ def part(c, m, p, q, side=1, color="accent"):
 
 def acetate(c, at, b=0.36, letters=True, **kw):
     """The real acetate ion: two equal bonds to the oxygens, each with half of the charge."""
-    m = Mol(c, at, "C1:H3C 0,0; C2 C1 0; O1:O C2 60; O2:O C2 -60" if letters else "C1 0,0; C2 C1 0; O1:O C2 60; O2:O C2 -60",
-            b=b, width=1.2, **kw)
+    m = Mol(
+        c,
+        at,
+        "C1:H3C 0,0; C2 C1 0; O1:O C2 60; O2:O C2 -60" if letters else "C1 0,0; C2 C1 0; O1:O C2 60; O2:O C2 -60",
+        b=b,
+        width=1.2,
+        **kw,
+    )
     part(c, m, "C2", "O1", 1)
     part(c, m, "C2", "O2", -1)
     for o, s in (("O1", 1), ("O2", -1)):

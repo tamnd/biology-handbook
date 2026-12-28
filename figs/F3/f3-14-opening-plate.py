@@ -8,14 +8,15 @@ from _f3_kit import CODE, chem, inch, known, lines  # noqa: F401
 from bhb.figlib import figure, tint
 
 
-@figure("f3-14-opening-plate", size=(5.29, 3.5),
-        alt="A plate in two halves. On the left, a cut apple left in the air turns from pale to brown over a few"
-            " minutes, drawn as three slices that darken. A close-up shows the chemistry: a carbon ring with two O"
-            " H groups loses two hydrogens to the air, and the carbon ends with two double bonds to oxygen,"
-            " labelled oxidation, loss of hydrogen. On the right, a second cut apple brushed with lemon juice"
-            " stays pale. Its close-up shows vitamin C giving a hydrogen to the air in place of the apple,"
-            " labelled an antioxidant takes the hit. A caption reads oxygen browns the cut apple by taking its"
-            " hydrogens; an antioxidant keeps it pale by giving its own.")
+@figure("f3-14-opening-plate",
+    size=(5.29, 3.5),
+    alt="A plate in two halves. On the left, a cut apple left in the air turns from pale to brown over a few"
+    " minutes, drawn as three halves that darken. A close-up shows the chemistry: a carbon ring with two O"
+    " H groups loses two hydrogens, and the ring ends with two double bonds to oxygen, labelled oxidation,"
+    " loss of hydrogen. On the right, a second cut apple beside a slice of lemon, headed brushed with"
+    " lemon juice, stays pale. Its close-up shows the structure of vitamin C, with an arrow marked two H"
+    " from it to O 2, labelled vitamin C, an antioxidant, takes the hit. A caption reads oxygen browns the"
+    " apple by taking its hydrogens; an antioxidant keeps it pale by giving its own.")
 def opening_plate(c):
     inch(c)
     c.text((1.3, 1.62), "left in the air", pos="center")
@@ -42,4 +43,11 @@ def opening_plate(c):
     c.label((4.55, -0.27), r"2\,\mathrm{H}", pos="above", gap=0, color="dna")
     chem(c, (4.95, -0.32), "O2")
     lines(c, (4.0, -0.9), "vitamin C,|an antioxidant, takes the hit", pos="below", gap=0, color="dna")
-    lines(c, (2.63, -1.45), "oxygen browns the apple by taking its hydrogens;|an antioxidant keeps it pale by giving its own", pos="below", gap=0, color="muted")
+    lines(
+        c,
+        (2.63, -1.45),
+        "oxygen browns the apple by taking its hydrogens;|an antioxidant keeps it pale by giving its own",
+        pos="below",
+        gap=0,
+        color="muted",
+    )

@@ -1,20 +1,21 @@
-"""F3, Chapter 13, fig:f3-13-imine-strip. An amine adds to a carbonyl group, makes a carbinolamine, and loses water to
-the imine."""
+"""F3, Chapter 13, fig:f3-13-imine-strip. An amine adds to a carbonyl group, makes a carbinolamine, and loses water
+to the imine."""
 
 from _f3_kit import CODE, Mol, card, f, inch, push  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-13-imine-strip", size=(5.29, 2.5),
-        alt="A single strip read left to right with three frames joined by reaction arrows. Frame one: a carbonyl"
-            " carbon with a double-bonded oxygen, and a primary amine R-N H 2 below with a curved arrow from the"
-            " nitrogen lone pair to the carbon and a curved arrow from the double bond up to the oxygen. Frame"
-            " two: the carbinolamine, a tetrahedral carbon carrying an O H group and an N H R group. Frame three:"
-            " the same carbon with its O H now O H 2 plus, a curved arrow from the nitrogen lone pair to the"
-            " carbon-to-nitrogen bond and one from the carbon-to-oxygen bond onto the oxygen; an arrow marked"
-            " minus water leads to the product imine, a carbon joined to the nitrogen by a double bond, C double"
-            " bond N-R. The frame is labelled water leaves, the imine. A caption reads add the amine, make the"
-            " carbinolamine, then lose water to the imine.")
+@figure("f3-13-imine-strip",
+    size=(5.29, 2.5),
+    alt="A single strip read left to right with three frames joined by reaction arrows. Frame one: a carbonyl"
+    " carbon with a double-bonded oxygen, and a primary amine R-N H 2 below with a curved arrow from the"
+    " nitrogen lone pair to the carbon and a curved arrow from the double bond up to the oxygen. Frame"
+    " two: the carbinolamine, a tetrahedral carbon carrying an O H group and an N H R group. Frame three:"
+    " the same carbon with its O H now O H 2 plus, a curved arrow from the nitrogen lone pair to the"
+    " carbon-to-nitrogen bond and one from the carbon-to-oxygen bond onto the oxygen; an arrow marked"
+    " minus water leads to the product imine, a carbon joined to the nitrogen by a double bond, C double"
+    " bond N-R. The frame is labelled water leaves, the imine. A caption reads add the amine, make the"
+    " carbinolamine, then lose water to the imine.")
 def imine_strip(c):
     inch(c)
     b = 0.37
@@ -38,4 +39,9 @@ def imine_strip(c):
     c.label((4.4, 0.1), f("-H2O"), pos="above", color="dna")
     Mol(c, (4.82, 0.1), "C:C 0,0; C1 C 100; C2 C 220; N:N C 330 =; R1:R N 270", b=0.33, width=1.2, hi="C N C=N")
     c.text((4.18, -0.79), "water leaves, the imine", pos="center")
-    c.text((2.63, -1.13), "add the amine, make the carbinolamine, then lose water to the imine", pos="center", color="muted")
+    c.text(
+        (2.63, -1.13),
+        "add the amine, make the carbinolamine, then lose water to the imine",
+        pos="center",
+        color="muted",
+    )

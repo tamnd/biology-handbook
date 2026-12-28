@@ -6,7 +6,14 @@ import numpy as np
 from _f3_kit import Mol, ball
 from bhb.figlib import tint
 
-HAWORTH = {"C1": (1, 0), "C2": (0.52, -0.46), "C3": (-0.52, -0.46), "C4": (-1, 0), "C5": (-0.52, 0.46), "O5": (0.52, 0.46)}
+HAWORTH = {
+    "C1": (1, 0),
+    "C2": (0.52, -0.46),
+    "C3": (-0.52, -0.46),
+    "C4": (-1, 0),
+    "C5": (-0.52, 0.46),
+    "O5": (0.52, 0.46),
+}
 
 
 def sugar(c, at, s=0.32, one="down", hi="", link=0.25, four=True):
@@ -19,6 +26,7 @@ def sugar(c, at, s=0.32, one="down", hi="", link=0.25, four=True):
         x, y = spot[parent] + np.array([0, link * side])
         spec.append(f"{name}:{word} {x},{y}")
         links.append(f"{parent}-{name}")
+
     put("O2", "OH", "C2", -1)
     put("O3", "OH", "C3", 0.72)
     if four:
@@ -37,7 +45,10 @@ def sugar(c, at, s=0.32, one="down", hi="", link=0.25, four=True):
 def ring(c, p, r=0.13, fill=None, **kw):
     """A small sugar ring of six, lying flat, with its oxygen as a dot at the back on the right."""
     p = np.asarray(p, float)
-    pts = [p + r * np.array([x, 0.95 * y]) for x, y in ((1, 0), (0.5, -0.8), (-0.5, -0.8), (-1, 0), (-0.5, 0.8), (0.5, 0.8))]
+    pts = [
+        p + r * np.array([x, 0.95 * y])
+        for x, y in ((1, 0), (0.5, -0.8), (-0.5, -0.8), (-1, 0), (-0.5, 0.8), (0.5, 0.8))
+    ]
     c.polygon(pts, fill=fill or tint("plastid", 0.75), color="ink", width=0.9)
     c.point(pts[5], color="accent", r=1.1)
     return pts
@@ -46,7 +57,9 @@ def ring(c, p, r=0.13, fill=None, **kw):
 def pent(c, p, r=0.15, **kw):
     """The sugar of a nucleotide: a ring of five with its point up."""
     p = np.asarray(p, float)
-    pts = [p + r * np.array([math.cos(math.radians(90 + 72 * k)), math.sin(math.radians(90 + 72 * k))]) for k in range(5)]
+    pts = [
+        p + r * np.array([math.cos(math.radians(90 + 72 * k)), math.sin(math.radians(90 + 72 * k))]) for k in range(5)
+    ]
     c.polygon(pts, fill=tint("dna", 0.8), color="ink", width=1.0)
     return pts
 
@@ -75,7 +88,16 @@ def lipid(c, p, angle=90.0, s=1.0, n=7, head=0.075, width=0.8):
     a = math.radians(angle)
     u, v = np.array([math.cos(a), math.sin(a)]), np.array([-math.sin(a), math.cos(a)])
     for side in (-1, 1):
-        c.path([p - (head * s + 0.05 * s * k) * u + side * (0.035 if k else 0.02) * s * v + (0.012 * s if k % 2 else -0.012 * s) * v for k in range(n)], width=width)
+        c.path(
+            [
+                p
+                - (head * s + 0.05 * s * k) * u
+                + side * (0.035 if k else 0.02) * s * v
+                + (0.012 * s if k % 2 else -0.012 * s) * v
+                for k in range(n)
+            ],
+            width=width,
+        )
     c.circle(p, head * s, fill=tint("membrane", 0.5), color="ink", width=0.8)
 
 

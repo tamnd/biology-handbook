@@ -1,5 +1,5 @@
-"""F3, Chapter 15, fig:f3-15-phosphodiester. Two nucleotides join through a phosphate that holds two esters, and a short
-strand."""
+"""F3, Chapter 15, fig:f3-15-phosphodiester. Two nucleotides join through a phosphate that holds two esters, and a
+short strand."""
 
 import math
 
@@ -9,18 +9,19 @@ from _f3_kit import CODE, both, f, inch, lines  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-15-phosphodiester", size=(5.29, 3.4),
-        alt="A reaction drawn left to right. On the left, two nucleotides, each a five-membered sugar ring with a"
-            " flat base hanging to one side and a phosphate group on the other, drawn as a P in a circle with"
-            " oxygens and a negative charge. A reaction arrow labelled condensation, lose water joins the"
-            " phosphate of the first to a hydroxyl on the sugar of the second, with a water molecule leaving, and"
-            " the reverse arrow is labelled hydrolysis. On the right, the two nucleotides joined, with the"
-            " phosphate now bonded to two sugars through two oxygens, marked the phosphodiester bond, a double"
-            " ester, and the spare oxygen marked negative, turns water away. Below, a short strand: a"
-            " sugar-phosphate backbone running down with a base hanging off each sugar. A caption reads two esters"
-            " to one phosphate; the backbone is negative, stable yet cut on command.")
+@figure("f3-15-phosphodiester",
+    size=(5.29, 3.4),
+    alt="A reaction drawn left to right, and a short strand beside it. On the left, two nucleotides, one"
+    " above the other, each a five-membered sugar ring with a base on its right and a phosphate group on"
+    " its left, drawn as a P in a circle with a negative oxygen. The upper sugar has a coloured O H at its"
+    " lower corner, and the lower phosphate has a coloured O H. A double arrow is labelled condensation,"
+    " lose water to the right and hydrolysis, add water to the left. In the middle, the two nucleotides"
+    " joined: the lower phosphate now holds both sugars, marked the phosphodiester bond, a double ester,"
+    " and its spare oxygen is marked negative, turns water away. On the right, a short strand of four"
+    " nucleotides with the bases A, T, G and C, labelled a backbone of sugar and phosphate.")
 def draw_phosphodiester(c):
     inch(c)
+
     def low(p):
         return np.asarray(p) + 0.15 * np.array([math.cos(math.radians(234)), math.sin(math.radians(234))])
 

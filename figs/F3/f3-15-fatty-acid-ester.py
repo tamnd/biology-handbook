@@ -7,15 +7,15 @@ from _f3_kit import CODE, Mol, f, fatty, inch, lines  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-15-fatty-acid-ester", size=(5.29, 3.5),
-        alt="Two drawings. On the left, one fatty acid: a long zigzag hydrocarbon chain with a carboxyl group"
-            " drawn at the right end, labelled greasy chain that water pushes away and charged end that mixes with"
-            " water. A second fatty acid below it has a kink in the chain labelled a cis double bond. On the"
-            " right, a reaction: three fatty acids and one glycerol, a three-carbon alcohol with three O H groups,"
-            " join through three ester bonds with three water molecules leaving, making a fat, a triglyceride; the"
-            " arrow is labelled three acyl transfers, lose three waters, and the reverse arrow is labelled"
-            " hydrolysis. A caption reads a fatty acid has two ends; three of them on a glycerol make a fat,"
-            " joined by esters.")
+@figure("f3-15-fatty-acid-ester",
+    size=(5.29, 3.5),
+    alt="Two drawings side by side. On the left, one fatty acid: a long straight zigzag hydrocarbon chain"
+    " labelled a greasy chain, water pushes it away, with a carboxylate group at the right end labelled a"
+    " charged end, it mixes with water. A second fatty acid below it is bent at a cis double bond. On the"
+    " right, a reaction drawn downwards: glycerol, a three-carbon alcohol with three O H groups, and three"
+    " fatty acids join through three ester bonds with three water molecules leaving, and make a fat, a"
+    " triglyceride. The arrow down is labelled 3 acyl transfers, lose 3 waters, and the arrow up is"
+    " labelled hydrolysis.")
 def fatty_acid_ester(c):
     inch(c)
     m = fatty(c, (1.7, 1.12), 10, b=0.18, flip=True, width=1.2, hi="O1 O2 C1=O1 C1-O2")
@@ -26,6 +26,7 @@ def fatty_acid_ester(c):
     c.text((1.0, -1.0), "a bent chain", pos="center")
     c.segment((2.38, 1.5), (2.38, -1.65), color="muted", width=0.7)
     gap = 0.4
+
     def glycerol(x, y, join=False):
         spec = f"C1 0,0; C2 0,-{gap / 0.2:.3f}; C3 0,-{2 * gap / 0.2:.3f}; "
         spec += "; ".join(f"O{i}:{'O' if join else 'OH'} C{i} 0" for i in (1, 2, 3))

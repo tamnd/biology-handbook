@@ -5,15 +5,15 @@ from _f3_kit import CODE, Mol, chapter_map, f, inch  # noqa: F401
 from bhb.figlib import figure, tint
 
 
-@figure("f3-15-chapter-map", size=(5.02, 1.8),
-        alt="A path with six stops, left to right. The plan, a single unit joining to a chain with a water"
-            " molecule leaving. Carbohydrates, two sugar rings joined through an oxygen. Lipids, a fatty acid tail"
-            " and an ester, with a short bilayer drawn beside it. Proteins, two amino acids joined at a"
-            " carbon-to-nitrogen bond. Nucleic acids, a sugar-phosphate backbone with two bases. The last stop,"
-            " the four families on one small table. Each stop is labelled, and the plan at the start is drawn a"
-            " little larger.")
+@figure("f3-15-chapter-map",
+    size=(5.02, 1.8),
+    alt="A path with six stops, left to right. The plan, two joined units with a water molecule leaving."
+    " Carbohydrates, two sugar rings joined through an oxygen. Lipids, a short piece of a bilayer."
+    " Proteins, the carbon-to-nitrogen bond of an amide. Nucleic acids, two sugars with their bases,"
+    " joined through a phosphate. The four families, a small table. Each stop is labelled.")
 def draw_chapter_map(c):
     inch(c)
+
     def plan(p, color):
         for x in (-0.15, 0.07):
             p.circle((x, -0.06), 0.09, fill=tint("protein", 0.6), color="ink", width=0.9)
@@ -49,4 +49,16 @@ def draw_chapter_map(c):
             p.segment((-0.19, y), (0.19, y), color=color, width=0.8)
         p.segment((-0.04, -0.17), (-0.04, 0.17), color=color, width=0.8)
 
-    chapter_map(c, [("The plan", plan), ("Carbo-|hydrates", rings), ("Lipids", fats), ("Proteins", peptide), ("Nucleic|acids", strand), ("The four|families", table)], width=5.02, r=0.33)
+    chapter_map(
+        c,
+        [
+            ("The plan", plan),
+            ("Carbo-|hydrates", rings),
+            ("Lipids", fats),
+            ("Proteins", peptide),
+            ("Nucleic|acids", strand),
+            ("The four|families", table),
+        ],
+        width=5.02,
+        r=0.33,
+    )

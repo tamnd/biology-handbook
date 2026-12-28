@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198.03pt" height="100.32pt" viewBox="0 0 198.03 100.32">
 <!-- figure f3-02-wedge-dash from figs/F3/f3-02-wedge-dash.py, function wedge_dash; fig:f3-02-wedge-dash -->
-<metadata id="m3-figure">{"name": "f3-02-wedge-dash", "source": "figs/F3/f3-02-wedge-dash.py", "function": "wedge_dash", "labels": ["fig:f3-02-wedge-dash"], "sha256": "f08f49e7b2492b031e629cf4d8b95ac00297e1541055885b528a77c19022407a", "alt": "One central carbon with four bonds. Two bonds are plain lines going up to the left and up to the right, each labelled in the plane. A third bond goes down to the right as a solid filled triangle, wide at the far end, labelled comes toward you. A fourth bond goes down to the left as a row of short parallel dashes, a hashed wedge, labelled goes behind. A line above reads: two wedges give a shape in space."}</metadata>
+<metadata id="m3-figure">{"name": "f3-02-wedge-dash", "source": "figs/F3/f3-02-wedge-dash.py", "function": "wedge_dash", "labels": ["fig:f3-02-wedge-dash"], "sha256": "ed94463098040f82020f4d888ebcd127768e9f5c5d81e8d8d2356e7c77894b56", "alt": "One central carbon with four bonds. Two bonds are plain lines going up to the left and up to the right, each labelled in the plane. A third bond goes down to the right as a solid filled triangle, wide at the far end, labelled comes toward you. A fourth bond goes down to the left as a row of short parallel dashes, a hashed wedge, labelled goes behind. A line above reads: two wedges give a shape in space."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

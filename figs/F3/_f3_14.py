@@ -25,7 +25,10 @@ def rad(c, p, word, side="right", color="ink", up=0.0):
 
 def ring_places(names, r=1.0):
     """The atoms of a ring of six as a text for Mol, for bonds of length 1; the first one stands at the top."""
-    return "; ".join(f"{n} {r * math.cos(math.radians(90 - 60 * k)):.4f},{r * math.sin(math.radians(90 - 60 * k)):.4f}" for k, n in enumerate(names))
+    return "; ".join(
+        f"{n} {r * math.cos(math.radians(90 - 60 * k)):.4f},{r * math.sin(math.radians(90 - 60 * k)):.4f}"
+        for k, n in enumerate(names)
+    )
 
 
 def nicotinamide(c, at, full=False, b=0.27, amide=True, **kw):
@@ -46,8 +49,17 @@ def catechol(c, at, b=0.24, oxidised=False, **kw):
     """A ring with two OH groups side by side, or the same ring with two double bonds to oxygen."""
     places = ring_places(("C1", "C2", "C3", "C4", "C5", "C6"))
     if oxidised:
-        return Mol(c, at, places + "; O1:O C1 90 =; O2:O C2 30 =", "C1-C2 C2-C3 C3=C4 C4-C5 C5=C6 C6-C1", b=b, **{"width": 1.2, "hi": "O1 O2 C1=O1 C2=O2", **kw})
-    return Mol(c, at, places + "; O1:OH C1 90; O2:OH C2 30", "C1=C2 C2-C3 C3=C4 C4-C5 C5=C6 C6-C1", b=b, **{"width": 1.2, **kw})
+        return Mol(
+            c,
+            at,
+            places + "; O1:O C1 90 =; O2:O C2 30 =",
+            "C1-C2 C2-C3 C3=C4 C4-C5 C5=C6 C6-C1",
+            b=b,
+            **{"width": 1.2, "hi": "O1 O2 C1=O1 C2=O2", **kw},
+        )
+    return Mol(
+        c, at, places + "; O1:OH C1 90; O2:OH C2 30", "C1=C2 C2-C3 C3=C4 C4-C5 C5=C6 C6-C1", b=b, **{"width": 1.2, **kw}
+    )
 
 
 def apple(c, p, r, flesh, k):
@@ -56,18 +68,41 @@ def apple(c, p, r, flesh, k):
     pts = []
     for t in np.linspace(0, 2 * math.pi, 60, endpoint=False):
         a = t + math.pi / 2
-        dip = 1 - 0.24 * math.exp(-(min(t, 2 * math.pi - t) / 0.42) ** 2) - 0.08 * math.exp(-((t - math.pi) / 0.35) ** 2)
+        dip = (
+            1
+            - 0.24 * math.exp(-((min(t, 2 * math.pi - t) / 0.42) ** 2))
+            - 0.08 * math.exp(-(((t - math.pi) / 0.35) ** 2))
+        )
         pts.append((x + 1.04 * r * dip * math.cos(a), y + r * dip * math.sin(a) * (1.0 if math.sin(a) > 0 else 0.95)))
     c.path(pts, color="energy", width=1.8, fill=tint(flesh, k), closed=True)
     c.spline([(x, y + 0.72 * r), (x + 0.03, y + 0.98 * r), (x + 0.11, y + 1.18 * r)], color="ink", width=1.6)
-    core = [(x + 0.24 * r * math.sin(t) * (1 + 0.25 * math.cos(t)), y + 0.34 * r * math.cos(t)) for t in np.linspace(0, 2 * math.pi, 30, endpoint=False)]
+    core = [
+        (x + 0.24 * r * math.sin(t) * (1 + 0.25 * math.cos(t)), y + 0.34 * r * math.cos(t))
+        for t in np.linspace(0, 2 * math.pi, 30, endpoint=False)
+    ]
     c.path(core, color="muted", width=0.8, closed=True)
     for s in (-1, 1):
-        c.path([(x + s * 0.09 * r, y + 0.13 * r), (x + s * 0.13 * r, y - 0.04 * r), (x + s * 0.07 * r, y - 0.14 * r), (x + s * 0.03 * r, y - 0.02 * r)], color="ink", width=0.5, fill="ink", closed=True)
+        c.path(
+            [
+                (x + s * 0.09 * r, y + 0.13 * r),
+                (x + s * 0.13 * r, y - 0.04 * r),
+                (x + s * 0.07 * r, y - 0.14 * r),
+                (x + s * 0.03 * r, y - 0.02 * r),
+            ],
+            color="ink",
+            width=0.5,
+            fill="ink",
+            closed=True,
+        )
 
 
 def turning(c, at, r, starts=(80, -40, -160), sweep=-100, color="accent", width=1.4):
     """A round of three arrows."""
     for a in starts:
         t = np.radians(np.linspace(a, a + sweep, 14))
-        c.spline([np.asarray(at, float) + r * np.array([math.cos(u), math.sin(u)]) for u in t], color=color, width=width, arrow="->")
+        c.spline(
+            [np.asarray(at, float) + r * np.array([math.cos(u), math.sin(u)]) for u in t],
+            color=color,
+            width=width,
+            arrow="->",
+        )

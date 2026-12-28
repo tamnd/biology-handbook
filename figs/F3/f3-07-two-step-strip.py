@@ -4,13 +4,14 @@ from _f3_kit import CODE, Mol, card, inch, lines, push  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-07-two-step-strip", size=(5.29, 2.5),
-        alt="Two panels. Panel 1: a carbon joined to three groups and to a leaving group X, with a curved arrow"
-            " from the carbon-X bond to X; an arrow leads to a flat, three-bonded carbon carrying a plus charge,"
-            " labelled carbocation, the reactive intermediate. Panel 2: a water molecule with a lone pair"
-            " approaches the positive carbon, with a curved arrow from the oxygen lone pair to the carbon; an"
-            " arrow leads to the carbon now joined to the oxygen. Below, a caption reads step 1 makes the"
-            " carbocation and is slow; step 2 uses it up and is fast.")
+@figure("f3-07-two-step-strip",
+    size=(5.29, 2.5),
+    alt="Two panels. Panel 1: a carbon joined to three groups and to a leaving group X, with a curved arrow"
+    " from the carbon-X bond to X; an arrow leads to a flat, three-bonded carbon carrying a plus charge,"
+    " labelled carbocation, the reactive intermediate. Panel 2: a water molecule with a lone pair"
+    " approaches the positive carbon, with a curved arrow from the oxygen lone pair to the carbon; an"
+    " arrow leads to the carbon now joined to the oxygen. Below, a caption reads step 1 makes the"
+    " carbocation and is slow; step 2 uses it up and is fast.")
 def two_step_strip(c):
     inch(c)
     card(c, 0, -0.62, 2.42, 0.95)
@@ -31,5 +32,11 @@ def two_step_strip(c):
     c.arrow((3.76, 0.15), (4.06, 0.15), width=1.0)
     Mol(c, (4.5, 0.15), "O:+H2O 0,0; C:C O 0; C1 C 74; C2 C -42 >; C3 C -82 /", b=b, width=1.2, hi="O O-C")
     c.text((2.8, -0.35), "water", pos="center")
-    lines(c, (2.6, -0.72), "step 1 makes the carbocation, the reactive intermediate, and is slow;|step 2 uses it up and is fast",
-          pos="below", gap=0, color="muted")
+    lines(
+        c,
+        (2.6, -0.72),
+        "step 1 makes the carbocation, the reactive intermediate, and is slow;|step 2 uses it up and is fast",
+        pos="below",
+        gap=0,
+        color="muted",
+    )

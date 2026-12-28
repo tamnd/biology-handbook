@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="126.25pt" height="137.31pt" viewBox="0 0 126.25 137.31">
 <!-- figure f3-01-four-bonds from figs/F3/f3-01-four-bonds.py, function four_bonds; fig:f3-01-four-bonds -->
-<metadata id="m3-figure">{"name": "f3-01-four-bonds", "source": "figs/F3/f3-01-four-bonds.py", "function": "four_bonds", "labels": ["fig:f3-01-four-bonds"], "sha256": "7ae8124602bb1b9f8b37c67639325ee03c3229a684a1dda0a0eb6c2a7e7c7d61", "alt": "A ball-and-stick model of methane. A grey carbon ball in the centre is joined by four sticks to four white hydrogen balls. Two bonds point up, one to each side, and two point down, one towards the reader and one away, so the four spread to the corners of a tetrahedron rather than lying flat. The angle between two bonds, 109.5 degrees, is marked, and the formula CH4 is printed below."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-four-bonds", "source": "figs/F3/f3-01-four-bonds.py", "function": "four_bonds", "labels": ["fig:f3-01-four-bonds"], "sha256": "edd37915e302d398d74e87bb46d9f99ec7a82d951a09df68434e699282da73fb", "alt": "A ball-and-stick model of methane. A grey carbon ball in the centre is joined by four sticks to four white hydrogen balls. Two bonds point up, one to each side, and two point down, one towards the reader and one away, so the four spread to the corners of a tetrahedron rather than lying flat. The angle between two bonds, 109.5 degrees, is marked, and the formula CH4 is printed below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -5,14 +5,16 @@ from _f3_kit import CODE, Mol, both, card, dots, f, fish, hexagon, inch, push  #
 from bhb.figlib import figure
 
 
-@figure("f3-14-summary", size=(5.13, 3.2),
-        alt="Two panels side by side. The left panel, the counted two-electron world, shows a carbon climbing a"
-            " short ladder from an alcohol to an acid with its oxidation level rising, and below it a hydride"
-            " drawn as an H with two dots moving on one curved arrow to a flat ring labelled NAD. The right panel,"
-            " the one-electron world, shows a bond breaking evenly into two dots with two fish-hook arrows, a loop"
-            " of three arrows for the radical chain, an O2 marked with two dots, and a flat ring with a dot giving"
-            " a hydrogen to stop the loop, labelled antioxidant. A line down the middle is labelled the flavin and"
-            " oxygen cross both.")
+@figure("f3-14-summary",
+    size=(5.13, 3.2),
+    alt="Two panels side by side. The left panel, headed two electrons at a time, shows a carbon climbing a"
+    " short ladder from an alcohol to an aldehyde to an acid with its oxidation level rising from minus"
+    " one to plus one to plus three, and below it a hydride drawn as an H with two dots and a minus sign"
+    " moving on one curved arrow to a flat ring labelled NAD plus. The right panel, headed one electron at"
+    " a time, shows a bond A-B breaking evenly into two radicals with dots by two fish-hook arrows, a loop"
+    " of three arrows labelled chain, a flat ring that gives an H to stop it, labelled an antioxidant"
+    " stops the chain, and an O2 marked with two dots. A line under the panels reads the flavin and oxygen"
+    " belong to both sides.")
 def summary(c):
     inch(c)
     for x0, x1 in ((0, 2.45), (2.6, 5.1)):

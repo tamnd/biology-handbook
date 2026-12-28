@@ -5,14 +5,20 @@ from _f3_kit import CODE, chem, inch  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-03-summary", size=(5.02, 2.2),
-        alt="A six-row table. Each row shows a functional group: its coloured name, its formula, and the job it"
-            " does in the body. The rows are hydroxyl, carboxyl, amino, thiol, phosphate and carbonyl.")
+@figure("f3-03-summary",
+    size=(5.02, 2.2),
+    alt="A six-row table. Each row shows a functional group: its coloured name, its formula, and the job it"
+    " does in the body. The rows are hydroxyl, carboxyl, amino, thiol, phosphate and carbonyl.")
 def summary(c):
     inch(c)
-    rows = [("hydroxyl", "-OH", "grips water", OH), ("carboxyl", "-COOH", "gives up a proton, an acid", COOH),
-            ("amino", "-NH2", "takes a proton, a base", NH), ("thiol", "-SH", "joins into a bridge", SH),
-            ("phosphate", "-OPO3^2-", "carries energy and charge", PO), ("carbonyl", "C=O", "the busy corner of later chapters", CO)]
+    rows = [
+        ("hydroxyl", "-OH", "grips water", OH),
+        ("carboxyl", "-COOH", "gives up a proton, an acid", COOH),
+        ("amino", "-NH2", "takes a proton, a base", NH),
+        ("thiol", "-SH", "joins into a bridge", SH),
+        ("phosphate", "-OPO3^2-", "carries energy and charge", PO),
+        ("carbonyl", "C=O", "the busy corner of later chapters", CO),
+    ]
     for i, (name, formula, job, color) in enumerate(rows):
         y = -0.3 * i
         c.text((0.05, y), name, pos="right", color=color)

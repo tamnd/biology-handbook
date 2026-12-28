@@ -3,7 +3,6 @@
 import math
 
 import numpy as np
-
 from _f3_kit import Part, chem
 from bhb.figlib import tint
 
@@ -32,17 +31,44 @@ def ice(c, p, s=0.3):
     """A block of solid."""
     x, y = p
     d = 0.32 * s
-    c.polygon([(x - s / 2, y - s / 2), (x + s / 2, y - s / 2), (x + s / 2, y + s / 2), (x - s / 2, y + s / 2)],
-              color="ink", width=1.0, fill=tint("energy", 0.72))
-    c.polygon([(x - s / 2, y + s / 2), (x + s / 2, y + s / 2), (x + s / 2 + d, y + s / 2 + d), (x - s / 2 + d, y + s / 2 + d)],
-              color="ink", width=1.0, fill=tint("energy", 0.86))
-    c.polygon([(x + s / 2, y - s / 2), (x + s / 2 + d, y - s / 2 + d), (x + s / 2 + d, y + s / 2 + d), (x + s / 2, y + s / 2)],
-              color="ink", width=1.0, fill=tint("energy", 0.6))
+    c.polygon(
+        [(x - s / 2, y - s / 2), (x + s / 2, y - s / 2), (x + s / 2, y + s / 2), (x - s / 2, y + s / 2)],
+        color="ink",
+        width=1.0,
+        fill=tint("energy", 0.72),
+    )
+    c.polygon(
+        [
+            (x - s / 2, y + s / 2),
+            (x + s / 2, y + s / 2),
+            (x + s / 2 + d, y + s / 2 + d),
+            (x - s / 2 + d, y + s / 2 + d),
+        ],
+        color="ink",
+        width=1.0,
+        fill=tint("energy", 0.86),
+    )
+    c.polygon(
+        [
+            (x + s / 2, y - s / 2),
+            (x + s / 2 + d, y - s / 2 + d),
+            (x + s / 2 + d, y + s / 2 + d),
+            (x + s / 2, y + s / 2),
+        ],
+        color="ink",
+        width=1.0,
+        fill=tint("energy", 0.6),
+    )
 
 
 def drop(c, p, s=0.2):
     """A drop of oil: a round with a point on top."""
     x, y = p
     a = np.linspace(math.radians(150), math.radians(390), 25)
-    c.path([(x, y + 2 * s), *[(x + s * math.cos(t), y + s * math.sin(t)) for t in a]], color="ink", width=1.0,
-           fill=tint("energy", 0.55), closed=True)
+    c.path(
+        [(x, y + 2 * s), *[(x + s * math.cos(t), y + s * math.sin(t)) for t in a]],
+        color="ink",
+        width=1.0,
+        fill=tint("energy", 0.55),
+        closed=True,
+    )

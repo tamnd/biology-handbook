@@ -1,20 +1,25 @@
-"""F3, Chapter 14, fig:f3-14-hydride. A hydride beside a proton, and the move of a hydride from a donor to an acceptor."""
+"""F3, Chapter 14, fig:f3-14-hydride. A hydride beside a proton, and the move of a hydride from a donor to an
+acceptor."""
 
 from _f3_kit import CODE, Mol, ball, dots, inch, lines, push  # noqa: F401
 from bhb.figlib import figure, tint
 
 
-@figure("f3-14-hydride", size=(4.49, 2.3),
-        alt="Two parts. On the left, two particles compared: a hydride drawn as the letter H with two dots beside"
-            " it and a minus sign, labelled a hydride, one proton and two electrons; and a proton drawn as the"
-            " letter H with a plus sign and no dots, labelled a proton, one proton and no electrons. On the right,"
-            " the move: a carbon carrying an O H above and an H below, labelled the donor carbon, with a single"
-            " curved arrow running from the carbon-to-hydrogen bond across to a dot marked acceptor on the right."
-            " A caption reads a hydride is a two-electron coin, the opposite of a proton; one curved arrow carries"
-            " the pair from the donor to the acceptor.")
+@figure("f3-14-hydride",
+    size=(4.49, 2.3),
+    alt="Two parts. On the left, two particles compared: a hydride drawn as the letter H with two dots beside"
+    " it and a minus sign, labelled a hydride, one proton and two electrons; and a proton drawn as the"
+    " letter H with a plus sign and no dots, labelled a proton, one proton and no electrons. On the right,"
+    " the move: a carbon carrying an O H above and an H at its right, labelled the donor carbon, with a"
+    " single curved arrow, marked one pair, running from this carbon-to-hydrogen bond across to a ball"
+    " lettered A, the acceptor, on the right. A caption reads one curved arrow carries the hydrogen and"
+    " its pair from the donor to the acceptor.")
 def draw_hydride(c):
     inch(c)
-    for y, col, sign, words in ((0.55, "accent", "-", "a hydride:|one proton,|two electrons"), (-0.55, "dna", "+", "a proton:|one proton,|no electrons")):
+    for y, col, sign, words in (
+        (0.55, "accent", "-", "a hydride:|one proton,|two electrons"),
+        (-0.55, "dna", "+", "a proton:|one proton,|no electrons"),
+    ):
         c.circle((0.3, y), 0.24, fill=tint(col, 0.85), color=None)
         c.label((0.33, y), r"\mathrm{H}^{" + sign + "}", pos="center", color=col)
         if col == "accent":
@@ -27,4 +32,11 @@ def draw_hydride(c):
     c.text((4.02, -0.2), "acceptor", pos="center", color="dna")
     c.text((2.6, -0.65), "the donor carbon", pos="center")
     c.text((3.5, 0.62), "one pair", pos="center", color="accent")
-    lines(c, (2.2, -1.05), "one curved arrow carries the hydrogen and its pair|from the donor to the acceptor", pos="below", gap=0, color="muted")
+    lines(
+        c,
+        (2.2, -1.05),
+        "one curved arrow carries the hydrogen and its pair|from the donor to the acceptor",
+        pos="below",
+        gap=0,
+        color="muted",
+    )

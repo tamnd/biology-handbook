@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.58pt" height="63.33pt" viewBox="0 0 365.58 63.33">
 <!-- figure f3-02-chapter-map from figs/F3/f3-02-chapter-map.py, function draw_chapter_map; fig:f3-02-chapter-map -->
-<metadata id="m3-figure">{"name": "f3-02-chapter-map", "source": "figs/F3/f3-02-chapter-map.py", "function": "draw_chapter_map", "labels": ["fig:f3-02-chapter-map"], "sha256": "64a8469ec5bd3167b4a577f3bfa3aa38c88274e411a31605d89e652f74bc1641", "alt": "A straight arrow pointing right with six stops marked on it, each a dot with a short title below. The stops, left to right: the shorthand of chemists; reading the line; double bonds and rings; the other atoms; the third dimension; from the line to the model. A line above the arrow reads: each stop adds one thing a drawing can show."}</metadata>
+<metadata id="m3-figure">{"name": "f3-02-chapter-map", "source": "figs/F3/f3-02-chapter-map.py", "function": "draw_chapter_map", "labels": ["fig:f3-02-chapter-map"], "sha256": "70fec5dfa92ad9e7862dff21afe41e7eff62c53374abadda15db020c4a63c7b3", "alt": "A straight arrow pointing right with six stops marked on it, each a dot with a short title below. The stops, left to right: the shorthand of chemists; reading the line; double bonds and rings; the other atoms; the third dimension; from the line to the model. A line above the arrow reads: each stop adds one thing a drawing can show."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

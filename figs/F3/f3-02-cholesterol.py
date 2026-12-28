@@ -7,11 +7,12 @@ from _f3_kit import CODE, chem, inch, known, patch  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-02-cholesterol", size=(4.75, 2.8),
-        alt="A skeletal formula of cholesterol: four fused rings, three six-membered and one five-membered,"
-            " joined in a block. A short branched chain hangs from the top right ring. At the lower left, an O H"
-            " group is attached to the first ring and shaded. There is one double bond in the ring next to the O"
-            " H. Below the molecule is the formula C27 H46 O, and under that a scale bar marked 0.5 nanometres.")
+@figure("f3-02-cholesterol",
+    size=(4.75, 2.8),
+    alt="A skeletal formula of cholesterol: four fused rings, three six-membered and one five-membered,"
+    " joined in a block. A short branched chain hangs from the top right ring. At the lower left, an O H"
+    " group is attached to the first ring and shaded. There is one double bond in the ring next to the O"
+    " H. Below the molecule is the formula C27 H46 O, and under that a scale bar marked 0.5 nanometres.")
 def draw_cholesterol(c):
     inch(c)
     m = known(c, (0, 0), "cholesterol", b=0.31, hi="hydroxyl group", width=1.1)

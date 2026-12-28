@@ -5,15 +5,17 @@ from _f3_kit import CODE, Mol, f, hexagon, inch, panels  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-13-summary", size=(5.13, 2.6),
-        alt="Three panels. The left panel shows the imine: an amine adding to a carbonyl, water leaving, and a"
-            " carbon-to-nitrogen double bond forming, labelled nitrogen adds and water leaves. The middle panel"
-            " shows a flat hexagon with a circle inside for the shared ring of electrons, titled a flat ring, with"
-            " the notes 4n plus 2 shared electrons and aromatic and steady. The right panel shows two flat bases"
-            " paired across a ladder and stacked above another pair, labelled a purine pairs with a pyrimidine,"
-            " and pairs stack.")
+@figure("f3-13-summary",
+    size=(5.13, 2.6),
+    alt="Three panels. The left panel shows the imine: an amine adding to a carbonyl, water leaving, and a"
+    " carbon-to-nitrogen double bond forming, labelled nitrogen adds and water leaves. The middle panel"
+    " shows a flat hexagon with a circle inside for the shared ring of electrons, titled a flat ring, with"
+    " the notes 4n plus 2 shared electrons and aromatic and steady. The right panel shows two flat bases"
+    " paired across a ladder and stacked above another pair, labelled a purine pairs with a pyrimidine,"
+    " and pairs stack.")
 def summary(c):
     inch(c)
+
     def imine(p):
         Mol(p, (-0.45, 0.36), "C:C 0,0; O:O C 90 =; C1 C 210; C2 C 330", b=0.28, width=1.2)
         p.label((0.02, 0.36), "+", pos="center")
@@ -32,8 +34,17 @@ def summary(c):
         for y in (0.42, -0.22):
             u = base(p, (-0.18, y), "A" if y > 0 else "G", b, tail="", bare=True)
             v = base(p, (-0.18 + 4.07 * b, y), "T" if y > 0 else "C", b, tail="", bare=True)
-            for i, j in ((("N6", "O4"), ("N1", "N3")) if y > 0 else (("O6", "N4"), ("N1", "N3"), ("N2", "O2"))):
+            for i, j in (("N6", "O4"), ("N1", "N3")) if y > 0 else (("O6", "N4"), ("N1", "N3"), ("N2", "O2")):
                 bond_h(p, u[i], v[j], 0.03)
 
-    panels(c, [("the imine", imine, "nitrogen adds,|water leaves"), ("a flat ring", flat, "aromatic|and steady"), ("the bases of DNA", pairs, "a purine pairs with a|pyrimidine, and pairs stack")],
-           high=2.35, wide=[1.6, 1.4, 2.1], middle=0.05)
+    panels(
+        c,
+        [
+            ("the imine", imine, "nitrogen adds,|water leaves"),
+            ("a flat ring", flat, "aromatic|and steady"),
+            ("the bases of DNA", pairs, "a purine pairs with a|pyrimidine, and pairs stack"),
+        ],
+        high=2.35,
+        wide=[1.6, 1.4, 2.1],
+        middle=0.05,
+    )

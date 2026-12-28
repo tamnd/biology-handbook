@@ -8,15 +8,17 @@ from _f3_kit import CODE, chapter_map, dots, f, hexagon, inch, push  # noqa: F40
 from bhb.figlib import figure
 
 
-@figure("f3-10-chapter-map", size=(5.02, 1.8),
-        alt="A path with six stops, left to right. The carbon-to-oxygen double bond, a C and an O joined by a"
-            " double line with a plus on the carbon and a minus on the oxygen. A nucleophile adds to the carbon, a"
-            " lone pair landing on the carbon. Adding water and an alcohol, a small H O H and an R O H above a"
-            " carbonyl. The ring of glucose, a six-membered ring. A second alcohol, the acetal, two rings joined"
-            " by an oxygen. The carbonyl in the cell, a hub with arrows pointing out. The last stop is drawn in"
-            " the accent colour.")
+@figure("f3-10-chapter-map",
+    size=(5.02, 1.8),
+    alt="A path with six stops, left to right. The carbon-to-oxygen double bond, a C and an O joined by a"
+    " double line with a plus on the carbon and a minus on the oxygen. A nucleophile adds to the carbon, a"
+    " lone pair landing on the carbon. Adding water and an alcohol, a small H O H and an R O H above a"
+    " carbonyl. The ring of glucose, a six-membered ring. A second alcohol, the acetal, two rings joined"
+    " by an oxygen. The carbonyl in the cell, a hub with arrows pointing out. The last stop is drawn in"
+    " the accent colour.")
 def draw_chapter_map(c):
     inch(c)
+
     def bond(p, color):
         p.text((-0.14, -0.04), "C", pos="center")
         p.text((0.14, -0.04), "O", pos="center")
@@ -54,6 +56,16 @@ def draw_chapter_map(c):
             d = np.array([math.cos(math.radians(90 + 72 * k)), math.sin(math.radians(90 + 72 * k))])
             p.arrow(0.09 * d, 0.27 * d, width=0.9, color="accent")
 
-    chapter_map(c, [("The carbon-|to-oxygen|double bond", bond), ("A nucleophile|adds to the|carbon", lands), ("Adding water|and an|alcohol", two_adds),
-                    ("The ring|of glucose", ring), ("A second|alcohol,|the acetal", two_rings), ("The carbonyl|in the cell", hub)],
-                width=5.02, r=0.33)
+    chapter_map(
+        c,
+        [
+            ("The carbon-|to-oxygen|double bond", bond),
+            ("A nucleophile|adds to the|carbon", lands),
+            ("Adding water|and an|alcohol", two_adds),
+            ("The ring|of glucose", ring),
+            ("A second|alcohol,|the acetal", two_rings),
+            ("The carbonyl|in the cell", hub),
+        ],
+        width=5.02,
+        r=0.33,
+    )

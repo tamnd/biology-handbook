@@ -6,19 +6,19 @@ Boiling points and counts as in the caption (mcmurry2023).
 import math
 
 import numpy as np
-
 from _f3_01 import COS30, zigzag
 from _f3_kit import CODE, chem, inch, lines  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-01-isomers", size=(5.29, 1.9),
-        alt="On the left, two skeletal drawings labelled with the formula C4H10. The first is a straight zigzag"
-            " of four carbon atoms, labelled butane, boils at minus 1 degree. The second is a central carbon with"
-            " three lines out to carbon atoms, a branched shape, labelled isobutane, boils at minus 12 degrees. On"
-            " the right, a small table headed carbon atoms and number of skeletons, with rows: 4 gives 2, 5 gives"
-            " 3, 6 gives 5, 7 gives 9. A note says both molecules on the left share the formula C4H10 but differ"
-            " in how the atoms are joined.")
+@figure("f3-01-isomers",
+    size=(5.29, 1.9),
+    alt="On the left, two skeletal drawings labelled with the formula C4H10. The first is a straight zigzag"
+    " of four carbon atoms, labelled butane, boils at minus 1 degree. The second is a central carbon with"
+    " three lines out to carbon atoms, a branched shape, labelled isobutane, boils at minus 12 degrees. On"
+    " the right, a small table headed carbon atoms and number of skeletons, with rows: 4 gives 2, 5 gives"
+    " 3, 6 gives 5, 7 gives 9. A note says both molecules on the left share the formula C4H10 but differ"
+    " in how the atoms are joined.")
 def isomers(c):
     inch(c)
     r = 0.32
@@ -30,7 +30,7 @@ def isomers(c):
     lines(c, (2.1, -0.3), "isobutane|boils at $-12$ °C", pos="below", gap=0)
     chem(c, (1.27, 0.5), "C4H10", pos="above")
     lines(c, (1.27, -0.76), "the same formula,|the atoms joined in another way", pos="below", gap=0, color="accent")
-    x0, x1, xm, y0 = 3.25, 5.2, 4.2, 0.62
+    x0, x1, _xm, y0 = 3.25, 5.2, 4.2, 0.62
     lines(c, (3.7, y0 + 0.02), "carbon|atoms", pos="above", gap=1)
     lines(c, (4.7, y0 + 0.02), "number of|skeletons", pos="above", gap=1)
     c.segment((x0, y0), (x1, y0), width=1.0)

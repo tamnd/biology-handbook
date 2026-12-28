@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.94pt" height="174.2pt" viewBox="0 0 364.94 174.2">
 <!-- figure f3-09-hydrogenation from figs/F3/f3-09-hydrogenation.py, function draw_hydrogenation; no label -->
-<metadata id="m3-figure">{"name": "f3-09-hydrogenation", "source": "figs/F3/f3-09-hydrogenation.py", "function": "draw_hydrogenation", "labels": [], "sha256": "ecf78ef01db953bce7ee26c3bafa57c839a8f0032632aad188a54b3dad38c938", "alt": "On the left, three fatty acid chains of an oil, each bent by a kink at its red cis double bond, so that they lie loosely, labelled oil, kinked chains, liquid. An arrow labelled hydrogenation, plus H two, points to the right. On the right, four straight chains without a double bond lie close together, labelled fat, straight chains, solid. A note reads adding hydrogen across the double bonds straightens the chains, so the oil becomes a solid fat."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-hydrogenation", "source": "figs/F3/f3-09-hydrogenation.py", "function": "draw_hydrogenation", "labels": [], "sha256": "d54a7b2d4c95be30a5e7f9feb7a14afbce10285c6f0f783dd932d1d725f7b710", "alt": "On the left, three fatty acid chains of an oil, each bent by a kink at its red cis double bond, so that they lie loosely, labelled oil, kinked chains, liquid. An arrow labelled hydrogenation, plus H two, points to the right. On the right, four straight chains without a double bond lie close together, labelled fat, straight chains, solid. A note reads adding hydrogen across the double bonds straightens the chains, so the oil becomes a solid fat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

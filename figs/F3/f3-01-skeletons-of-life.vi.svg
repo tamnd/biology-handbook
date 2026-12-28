@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.17pt" height="141.24pt" viewBox="0 0 382.17 141.24">
 <!-- figure f3-01-skeletons-of-life from figs/F3/f3-01-skeletons-of-life.py, function skeletons_of_life; fig:f3-01-skeletons-of-life -->
-<metadata id="m3-figure">{"name": "f3-01-skeletons-of-life", "source": "figs/F3/f3-01-skeletons-of-life.py", "function": "skeletons_of_life", "labels": ["fig:f3-01-skeletons-of-life"], "sha256": "8f0305c9737f17d56009f814b5ee7f149f7328327a0e8ec93a23b79e287ba691", "sidecar": "9273ca2a92db30e4fa5022fea1c204054ce18fd4f135429282be1d91f3db1384", "alt": "Three molecules drawn as skeletal structures in a row. On the left, glucose, a six-membered ring with five carbon atoms and one oxygen, with oxygen-hydrogen groups around the ring, labelled glucose, a ring of carbon. In the middle, palmitate, a long straight zigzag of sixteen carbon atoms ending in a carbon double-bonded to oxygen, labelled palmitate, a chain of carbon. On the right, alanine, a short frame: a carbon that carries a nitrogen group stands between a carbon double-bonded to oxygen and a third carbon at the free end, labelled alanine, a short frame. Under each, the count of carbon atoms is printed."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-skeletons-of-life", "source": "figs/F3/f3-01-skeletons-of-life.py", "function": "skeletons_of_life", "labels": ["fig:f3-01-skeletons-of-life"], "sha256": "94d584b810e43e62f4f84ef7e428683880975392b9d3eb2b6cd372beae8759e3", "sidecar": "9273ca2a92db30e4fa5022fea1c204054ce18fd4f135429282be1d91f3db1384", "alt": "Three molecules drawn as skeletal structures in a row. On the left, glucose, a six-membered ring with five carbon atoms and one oxygen, with oxygen-hydrogen groups around the ring, labelled glucose, a ring of carbon. In the middle, palmitate, a long straight zigzag of sixteen carbon atoms ending in a carbon double-bonded to oxygen, labelled palmitate, a chain of carbon. On the right, alanine, a short frame: a carbon that carries a nitrogen group stands between a carbon double-bonded to oxygen and a third carbon at the free end, labelled alanine, a short frame. Under each, the count of carbon atoms is printed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -199,10 +199,10 @@
 <use xlink:href="#glyph-0-2" x="335.881" y="43.607"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-1" x="334.113" y="35.447"/>
+<use xlink:href="#glyph-0-1" x="326.048" y="43.607"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-0" x="340.623" y="37.32"/>
+<use xlink:href="#glyph-2-0" x="332.559" y="45.48"/>
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-1-1" x="342.543" y="40.262"/>

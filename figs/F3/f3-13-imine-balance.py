@@ -4,14 +4,15 @@ from _f3_kit import CODE, Mol, both, f, inch  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-13-imine-balance", size=(4.75, 3.1),
-        alt="At the top, two groups side by side for comparison: a carbonyl group, a carbon double-bonded to an"
-            " oxygen with two lone pairs, and an imine, a carbon double-bonded to a nitrogen that carries one lone"
-            " pair and an R group. A note reads an imine is a carbonyl with a nitrogen in place of the oxygen."
-            " Below, a reaction drawn with a double reaction arrow for a balance: on the left a carbonyl group"
-            " plus an amine R-N H 2, on the right an imine C double bond N-R plus water. The forward direction is"
-            " labelled lose water, the reverse labelled add water, hydrolysis. A caption reads the imine forms"
-            " with the loss of water and breaks with its return.")
+@figure("f3-13-imine-balance",
+    size=(4.75, 3.1),
+    alt="At the top, two groups side by side for comparison: a carbonyl group, a carbon double-bonded to an"
+    " oxygen with two lone pairs, and an imine, a carbon double-bonded to a nitrogen that carries one lone"
+    " pair and an R group. A note reads an imine is a carbonyl with a nitrogen in place of the oxygen."
+    " Below, a reaction drawn with a double reaction arrow for a balance: on the left a carbonyl group"
+    " plus an amine R-N H 2, on the right an imine C double bond N-R plus water. The forward direction is"
+    " labelled lose water, the reverse labelled add water, hydrolysis. A caption reads the imine forms"
+    " with the loss of water and breaks with its return.")
 def imine_balance(c):
     inch(c)
     b = 0.42
@@ -31,4 +32,6 @@ def imine_balance(c):
     both(c, 2.05, 2.75, y, over="lose water", under="add water,|hydrolysis")
     Mol(c, (3.3, y), "C:C 0,0; N:N C 90 =; C1 C 210; C2 C 330; R1:R N 30", b=b, width=1.2, hi="N C=N")
     c.label((3.95, y), r"+\;" + f("H2O"), pos="center", color="dna")
-    c.text((2.3, -1.65), "the imine forms with the loss of water and breaks with its return", pos="center", color="muted")
+    c.text(
+        (2.3, -1.65), "the imine forms with the loss of water and breaks with its return", pos="center", color="muted"
+    )

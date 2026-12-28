@@ -6,19 +6,23 @@ from _f3_kit import CODE, both, inch, lines  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-13-base-pair", size=(5.02, 3.6),
-        alt="Two base pairs drawn one above the other, each a wide purine on the left joined to a narrow"
-            " pyrimidine on the right by dashed lines for the hydrogen bonds. The top pair is adenine joined to"
-            " thymine by two dashed lines, labelled two hydrogen bonds. The bottom pair is guanine joined to"
-            " cytosine by three dashed lines, labelled three hydrogen bonds. A double-headed arrow between the two"
-            " pairs, marked the same width from sugar to sugar, shows that both span the same width across the"
-            " helix. A caption reads each pair sets a wide purine against a narrow pyrimidine.")
+@figure("f3-13-base-pair",
+    size=(5.02, 3.6),
+    alt="Two base pairs drawn one above the other, each a wide purine on the left joined to a narrow"
+    " pyrimidine on the right by dashed lines for the hydrogen bonds. The top pair is adenine joined to"
+    " thymine by two dashed lines, labelled two hydrogen bonds. The bottom pair is guanine joined to"
+    " cytosine by three dashed lines, labelled three hydrogen bonds. A double-headed arrow between the two"
+    " pairs, marked the same width from sugar to sugar, shows that both span the same width across the"
+    " helix. A caption reads each pair sets a wide purine against a narrow pyrimidine.")
 def base_pair(c):
     inch(c)
     b = 0.29
     gap = 2.07
     X = 1.9
-    for y, p, q, words, links in ((0.85, "A", "T", "two|hydrogen|bonds", (("H61", "O4"), ("N1", "H3"))), (-0.93, "G", "C", "three|hydrogen|bonds", (("O6", "H41"), ("H1", "N3"), ("H21", "O2")))):
+    for y, p, q, words, links in (
+        (0.85, "A", "T", "two|hydrogen|bonds", (("H61", "O4"), ("N1", "H3"))),
+        (-0.93, "G", "C", "three|hydrogen|bonds", (("O6", "H41"), ("H1", "N3"), ("H21", "O2"))),
+    ):
         u = base(c, (X, y), p, b, tail="", far=1.0)
         v = base(c, (X + (2 + gap) * b, y), q, b, tail="", far=1.0)
         for i, j in links:

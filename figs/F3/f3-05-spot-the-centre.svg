@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.61pt" height="97.68pt" viewBox="0 0 283.61 97.68">
 <!-- figure f3-05-spot-the-centre from figs/F3/f3-05-spot-the-centre.py, function spot_the_centre; fig:f3-05-spot-the-centre -->
-<metadata id="m3-figure">{"name": "f3-05-spot-the-centre", "source": "figs/F3/f3-05-spot-the-centre.py", "function": "spot_the_centre", "labels": ["fig:f3-05-spot-the-centre"], "sha256": "2a9c6bbafa1faac23a7f2a22d346cb6b20ed0475e3e0f6c40d66911ebf4cc929", "alt": "Two carbons, each with four bonds. The left carbon joins to four different groups, bromine, chlorine, fluorine and hydrogen, and a red dot marks it as a stereocentre. The right carbon joins to chlorine, chlorine, bromine and hydrogen; its two chlorines are marked with a grey patch, so it is not a stereocentre and has no dot. Labels read a stereocentre and not a stereocentre."}</metadata>
+<metadata id="m3-figure">{"name": "f3-05-spot-the-centre", "source": "figs/F3/f3-05-spot-the-centre.py", "function": "spot_the_centre", "labels": ["fig:f3-05-spot-the-centre"], "sha256": "30e8eb61e05224d48621f34467a5066b69b0411a900c44e1c8ae56183597554a", "alt": "Two carbons, each with four bonds. The left carbon joins to four different groups, bromine, chlorine, fluorine and hydrogen, and a red dot marks it as a stereocentre. The right carbon joins to chlorine, chlorine, bromine and hydrogen; its two chlorines are marked with a grey patch, so it is not a stereocentre and has no dot. Labels read a stereocentre and not a stereocentre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

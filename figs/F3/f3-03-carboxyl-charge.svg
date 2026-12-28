@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="267.5pt" height="131.97pt" viewBox="0 0 267.5 131.97">
 <!-- figure f3-03-carboxyl-charge from figs/F3/f3-03-carboxyl-charge.py, function carboxyl_charge; fig:f3-03-carboxyl-charge -->
-<metadata id="m3-figure">{"name": "f3-03-carboxyl-charge", "source": "figs/F3/f3-03-carboxyl-charge.py", "function": "carboxyl_charge", "labels": ["fig:f3-03-carboxyl-charge"], "sha256": "e20c5af8e351e0cbf5618f4ee918d26e9009c85ce3f1ea8f45158dbc4aade5bd", "alt": "Two line structures side by side, each with the carboxyl group lit on a dark red patch. On the left, acetic acid, whose carboxyl ends in O H, labelled whole acid. A double arrow points right, marked loses a proton, with plus H plus written below it. On the right, acetate, whose carboxyl now ends in O with a minus charge, labelled charged form. A note says at the pH of the body almost every carboxyl group is the charged form."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-carboxyl-charge", "source": "figs/F3/f3-03-carboxyl-charge.py", "function": "carboxyl_charge", "labels": ["fig:f3-03-carboxyl-charge"], "sha256": "b53107b4cca1d5415613c2f6f6092b8a6dca1318e2f5b249ef41e0283a5e0f78", "alt": "Two line structures side by side, each with the carboxyl group lit on a dark red patch. On the left, acetic acid, whose carboxyl ends in O H, labelled whole acid. A double arrow points right, marked loses a proton, with plus H plus written below it. On the right, acetate, whose carboxyl now ends in O with a minus charge, labelled charged form. A note says at the pH of the body almost every carboxyl group is the charged form."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,5 +1,5 @@
-"""F3, Chapter 10, fig:f3-10-acetal-glycosidic. A second alcohol takes the place of the last OH: an acetal, and between
-two sugars the glycosidic bond."""
+"""F3, Chapter 10, fig:f3-10-acetal-glycosidic. A second alcohol takes the place of the last OH: an acetal, and
+between two sugars the glycosidic bond."""
 
 import numpy as np
 from _f3_10 import sugar
@@ -7,15 +7,16 @@ from _f3_kit import CODE, Mol, f, go, inch  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-10-acetal-glycosidic", size=(5.29, 3.4),
-        alt="Two reactions, one above the other. The top reaction, left to right: a hemiacetal, a carbon carrying"
-            " an O H and an O R, plus a second alcohol R prime O H, with a reaction arrow labelled lose water. The"
-            " product on the right is an acetal, the carbon now carrying two groups from oxygen, O R and O R"
-            " prime, and no O H, with water leaving. The bottom reaction shows the same step between two sugar"
-            " rings: a glucose ring with an O H on its anomeric carbon, plus a second glucose ring offering one of"
-            " its O H groups, joining through an oxygen to make a two-sugar molecule, labelled the glycosidic bond"
-            " is an acetal. A note reads a hemiacetal plus a second alcohol, minus water, gives an acetal; between"
-            " two sugars that acetal is the glycosidic bond.")
+@figure("f3-10-acetal-glycosidic",
+    size=(5.29, 3.4),
+    alt="Two reactions, one above the other. The top reaction, left to right: a hemiacetal, a carbon carrying"
+    " an O H and an O R, plus a second alcohol R prime O H, with a reaction arrow labelled lose water. The"
+    " product on the right is an acetal, the carbon now carrying two groups from oxygen, O R and O R"
+    " prime, and no O H, with water leaving. The bottom reaction shows the same step between two sugar"
+    " rings: a glucose ring with an O H on its anomeric carbon, plus a second glucose ring offering one of"
+    " its O H groups, joining through an oxygen to make a two-sugar molecule, labelled the glycosidic bond"
+    " is an acetal. A note reads a hemiacetal plus a second alcohol, minus water, gives an acetal; between"
+    " two sugars that acetal is the glycosidic bond.")
 def acetal_glycosidic(c):
     inch(c)
     b = 0.36
@@ -44,4 +45,6 @@ def acetal_glycosidic(c):
     c.text((0.4, y - 0.68), "glucose", pos="center")
     c.text((1.55, y - 0.68), "glucose", pos="center")
     c.text((3.75, y - 0.68), "glycosidic bond, an acetal", pos="center", color="accent")
-    c.text((2.5, y - 1.0), "hemiacetal plus a second alcohol, minus water, gives an acetal", pos="center", color="muted")
+    c.text(
+        (2.5, y - 1.0), "hemiacetal plus a second alcohol, minus water, gives an acetal", pos="center", color="muted"
+    )

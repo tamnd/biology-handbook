@@ -1,5 +1,5 @@
-"""F3, Chapter 16, fig:f3-16-biology-tools. A protein cut into peptides and weighed, and the small molecules of a cell
-separated and weighed."""
+"""F3, Chapter 16, fig:f3-16-biology-tools. A protein cut into peptides and weighed, and the small molecules of a
+cell separated and weighed."""
 
 import math
 
@@ -9,19 +9,20 @@ from _f3_kit import CODE, card, inch  # noqa: F401
 from bhb.figlib import figure, tint
 
 
-@figure("f3-16-biology-tools", size=(5.02, 2.9),
-        alt="Two panels. The left panel, labelled name a protein, shows a long chain cut by scissors into several"
-            " short peptides, each peptide carried to a mass spectrometer that reads a row of lines, one line for"
-            " each peptide mass, labelled a peptide mass fingerprint matched to a database. The right panel,"
-            " labelled name a metabolite, shows a cell releasing many small molecules into a column that separates"
-            " them into a row of peaks over time, each peak then weighed by a mass spectrometer, labelled separate"
-            " then weigh thousands of small molecules. A caption reads the same tools scale up: cut and weigh a"
-            " protein, separate and weigh a cell full of metabolites.")
+@figure("f3-16-biology-tools",
+    size=(5.02, 2.9),
+    alt="Two panels. The left panel, labelled name a protein, shows a long chain of beads with cut marks,"
+    " then the four short peptides it is cut into, then a row of four lines on a mass over charge axis,"
+    " one line for each peptide, labelled the set of masses is a fingerprint. The right panel, labelled"
+    " name a metabolite, shows a cell full of many small molecules, an arrow to a column that separates"
+    " them into bands, and below it a row of peaks over time, each to be weighed, labelled thousands of"
+    " small molecules. A caption reads the same tools scale up, to a protein and to a whole cell.")
 def biology_tools(c):
     inch(c)
     for x, title in ((1.2, "name a protein"), (3.75, "name a metabolite")):
         card(c, x - 1.2, -1.15, x + 1.2, 1.25)
         c.text((x, 1.11), title, pos="center", color="accent")
+
     def beads(x, y, n, color="protein", r=0.045):
         c.segment((x, y), (x + 0.1 * (n - 1), y), width=1.2)
         for i in range(n):
@@ -43,9 +44,28 @@ def biology_tools(c):
     sticks(c, at, -0.68, 0.46, ((2.2, 62), (4.1, 100), (4.9, 48), (7.6, 80)))
     c.text((1.2, -1.0), "the set of masses is a fingerprint", pos="center")
     o = np.array([2.98, 0.62])
-    c.path([o + 0.32 * np.array([math.cos(a) * (1 + 0.07 * math.sin(3 * a)), 0.85 * math.sin(a)]) for a in np.linspace(0, 2 * np.pi, 60)], closed=True, fill=tint("membrane", 0.8), color="ink", width=1.1)
+    c.path(
+        [
+            o + 0.32 * np.array([math.cos(a) * (1 + 0.07 * math.sin(3 * a)), 0.85 * math.sin(a)])
+            for a in np.linspace(0, 2 * np.pi, 60)
+        ],
+        closed=True,
+        fill=tint("membrane", 0.8),
+        color="ink",
+        width=1.1,
+    )
     np.random.default_rng(4)
-    spots = [(-0.17, 0.08), (-0.05, 0.16), (0.1, 0.12), (0.19, 0.0), (0.08, -0.08), (-0.06, -0.02), (-0.18, -0.08), (-0.04, -0.17), (0.13, -0.17)]
+    spots = [
+        (-0.17, 0.08),
+        (-0.05, 0.16),
+        (0.1, 0.12),
+        (0.19, 0.0),
+        (0.08, -0.08),
+        (-0.06, -0.02),
+        (-0.18, -0.08),
+        (-0.04, -0.17),
+        (0.13, -0.17),
+    ]
     for i, q in enumerate(spots):
         c.point(o + q, color=("accent", "dna", "plastid")[i % 3], r=1.9)
     c.arrow((3.38, 0.62), (3.62, 0.62), color="muted", width=1.0)
@@ -56,6 +76,10 @@ def biology_tools(c):
     axis(c, 2.75, 4.75, -0.68, label=r"$\text{time}$", low=0.05)
     t = np.linspace(2.75, 4.75, 500)
     peak = ((3.0, 0.5), (3.2, 0.9), (3.45, 0.35), (3.62, 0.7), (3.95, 1.0), (4.15, 0.45), (4.45, 0.75))
-    c.curve([(a, -0.67 + 0.44 * sum(h * math.exp(-(((a - q) / 0.035) ** 2)) for q, h in peak)) for a in t], color="ink", width=1.1)
+    c.curve(
+        [(a, -0.67 + 0.44 * sum(h * math.exp(-(((a - q) / 0.035) ** 2)) for q, h in peak)) for a in t],
+        color="ink",
+        width=1.1,
+    )
     c.text((3.75, -1.0), "thousands of small molecules", pos="center")
     c.text((2.48, -1.32), "the same tools scale up, to a protein and to a whole cell", pos="center", color="muted")

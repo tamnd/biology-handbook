@@ -5,15 +5,17 @@ from _f3_kit import CODE, Part, both, chapter_map, dots, inch, push, tick  # noq
 from bhb.figlib import figure
 
 
-@figure("f3-07-chapter-map", size=(5.02, 1.7),
-        alt="A path with six stops, left to right. The arrow that follows the electrons, a single curved arrow."
-            " The nucleophile and the electrophile, a full dot meeting an empty circle. A bond made and a bond"
-            " broken, one arrow forming a bond and one breaking a bond. Three arrows, three meanings, a curved"
-            " arrow above a double-headed arrow above a pair of equilibrium half-arrows. Rules that forbid a wrong"
-            " arrow, a tick beside a cross. Reading a mechanism, two linked steps with a dip between them. The"
-            " last stop is drawn in the accent colour.")
+@figure("f3-07-chapter-map",
+    size=(5.02, 1.7),
+    alt="A path with six stops, left to right. The arrow that follows the electrons, a single curved arrow."
+    " The nucleophile and the electrophile, a full dot meeting an empty circle. A bond made and a bond"
+    " broken, one arrow forming a bond and one breaking a bond. Three arrows, three meanings, a curved"
+    " arrow above a double-headed arrow above a pair of equilibrium half-arrows. Rules that forbid a wrong"
+    " arrow, a tick beside a cross. Reading a mechanism, two linked steps with a dip between them. The"
+    " last stop is drawn in the accent colour.")
 def draw_chapter_map(c):
     inch(c)
+
     def one(p, color):
         dots(p, (-0.18, -0.06), 90, "ink")
         push(p, (-0.16, 0.0), (0.19, -0.02), bend=0.12, width=1.3)
@@ -44,6 +46,16 @@ def draw_chapter_map(c):
     def dip(p, color):
         two_peaks(Part(p, (-0.24, -0.18)), 0.48, 0.38, 0.4)
 
-    chapter_map(c, [("The arrow|follows the|electrons", one), ("Nucleophile|and|electrophile", meet), ("A bond made|and a bond|broken", swap),
-                    ("Three arrows,|three|meanings", three), ("Rules that|forbid a|wrong arrow", judge), ("Reading a|mechanism", dip)],
-                width=5.02, r=0.33)
+    chapter_map(
+        c,
+        [
+            ("The arrow|follows the|electrons", one),
+            ("Nucleophile|and|electrophile", meet),
+            ("A bond made|and a bond|broken", swap),
+            ("Three arrows,|three|meanings", three),
+            ("Rules that|forbid a|wrong arrow", judge),
+            ("Reading a|mechanism", dip),
+        ],
+        width=5.02,
+        r=0.33,
+    )

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335.13pt" height="168.15pt" viewBox="0 0 335.13 168.15">
 <!-- figure f3-04-opening-plate from figs/F3/f3-04-opening-plate.py, function opening_plate; fig:f3-04-opening-plate -->
-<metadata id="m3-figure">{"name": "f3-04-opening-plate", "source": "figs/F3/f3-04-opening-plate.py", "function": "opening_plate", "labels": ["fig:f3-04-opening-plate"], "sha256": "110e282d7f6924f4ab460dd5c57a772dfd6eb95b4a3064ebdc6088dd1c70a751", "alt": "Two fat molecules drawn as skeletal zigzags, one above the other, joined by a bracket that reads both are fat. The top chain is straight, labelled a saturated chain, with a block of ice beside it and the word solid. The bottom chain has a single bend halfway along, labelled a cis double bond, with a drop of oil beside it and the word liquid. A note reads one bend is the whole difference."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-opening-plate", "source": "figs/F3/f3-04-opening-plate.py", "function": "opening_plate", "labels": ["fig:f3-04-opening-plate"], "sha256": "edc1404d888cb7ca382de7a1af6f0f47f15b6100524ad2b74bc19b3165469fcc", "alt": "Two fat molecules drawn as skeletal zigzags, one above the other, joined by a bracket that reads both are fat. The top chain is straight, labelled a saturated chain, with a block of ice beside it and the word solid. The bottom chain has a single bend halfway along, labelled a cis double bond, with a drop of oil beside it and the word liquid. A note reads one bend is the whole difference."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

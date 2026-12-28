@@ -5,12 +5,13 @@ from _f3_kit import CODE, inch  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-13-bases", size=(5.29, 3.6),
-        alt="Five flat bases in two groups, drawn with every double bond. Above, headed purines, two fused-ring"
-            " systems: adenine, with an N H 2 group, and guanine, with an N H 2 group and a double-bonded oxygen."
-            " Below, headed pyrimidines, three single six-membered rings with two nitrogens each: cytosine with an"
-            " N H 2 and one oxygen, thymine with two oxygens and a methyl group, and uracil like thymine but with"
-            " no methyl. A note reads DNA uses A, G, C and T; RNA uses U in place of T.")
+@figure("f3-13-bases",
+    size=(5.29, 3.6),
+    alt="Five flat bases in two groups, drawn with every double bond. Above, headed purines, two fused-ring"
+    " systems: adenine, with an N H 2 group, and guanine, with an N H 2 group and a double-bonded oxygen."
+    " Below, headed pyrimidines, three single six-membered rings with two nitrogens each: cytosine with an"
+    " N H 2 and one oxygen, thymine with two oxygens and a methyl group, and uracil like thymine but with"
+    " no methyl. A note reads DNA uses A, G, C and T; RNA uses U in place of T.")
 def bases(c):
     inch(c)
     b = 0.25

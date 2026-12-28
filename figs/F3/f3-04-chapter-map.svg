@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.56pt" height="81.02pt" viewBox="0 0 327.56 81.02">
 <!-- figure f3-04-chapter-map from figs/F3/f3-04-chapter-map.py, function draw_chapter_map; fig:f3-04-chapter-map -->
-<metadata id="m3-figure">{"name": "f3-04-chapter-map", "source": "figs/F3/f3-04-chapter-map.py", "function": "draw_chapter_map", "labels": ["fig:f3-04-chapter-map"], "sha256": "4d5ebfa19924aaac50d8caeb7db4afa17e04bca28915a1fa9729e54cb9ae822f", "alt": "A path with five stops, left to right, each with a small icon. The turning chain, with two linked circles. Butane and its energy curve, with a wavy curve that dips and rises. The chair of glucose, with a folded six-ring. The kink of a cis double bond, with a bent line. Why fat bends, with a drop and a block."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-chapter-map", "source": "figs/F3/f3-04-chapter-map.py", "function": "draw_chapter_map", "labels": ["fig:f3-04-chapter-map"], "sha256": "8c4eab4887c03eb96bc0af745fee5b842e464c78491174d99e612454b67a224f", "alt": "A path with five stops, left to right, each with a small icon. The turning chain, with two linked circles. Butane and its energy curve, with a wavy curve that dips and rises. The chair of glucose, with a folded six-ring. The kink of a cis double bond, with a bent line. Why fat bends, with a drop and a block."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

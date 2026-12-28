@@ -6,15 +6,16 @@ from _f3_kit import CODE, Mol, both, dots, inch, lines  # noqa: F401
 from bhb.figlib import BACK, figure, tint
 
 
-@figure("f3-10-carbonyl-polarity", size=(5.29, 2.2),
-        alt="On the left, a carbonyl group: a carbon joined to an oxygen by a double bond. The carbon is marked"
-            " with a small delta plus and coloured as electron-poor; the oxygen is marked with a small delta"
-            " minus, carries two lone pairs, and is coloured as electron-rich. An arrow along the double bond"
-            " points from the carbon to the oxygen, showing the pull of the electrons. On the right, the two"
-            " resonance pictures joined by a double-headed resonance arrow: first the plain double bond, then a"
-            " picture with a single bond, a full negative charge and a third lone pair on the oxygen, and a full"
-            " positive charge on the carbon. A note reads the oxygen pulls the electrons, so the carbon is poor in"
-            " electrons and acts as an electrophile.")
+@figure("f3-10-carbonyl-polarity",
+    size=(5.29, 2.2),
+    alt="On the left, a carbonyl group: a carbon joined to an oxygen by a double bond. The carbon is marked"
+    " with a small delta plus and coloured as electron-poor; the oxygen is marked with a small delta"
+    " minus, carries two lone pairs, and is coloured as electron-rich. An arrow along the double bond"
+    " points from the carbon to the oxygen, showing the pull of the electrons. On the right, the two"
+    " resonance pictures joined by a double-headed resonance arrow: first the plain double bond, then a"
+    " picture with a single bond, a full negative charge and a third lone pair on the oxygen, and a full"
+    " positive charge on the carbon. A note reads the oxygen pulls the electrons, so the carbon is poor in"
+    " electrons and acts as an electrophile.")
 def carbonyl_polarity(c):
     inch(c)
     m = carbonyl(c, (0.75, 0.0), b=0.5)
@@ -30,4 +31,11 @@ def carbonyl_polarity(c):
         c.circle(m[n], 0.105, color=None, fill=tint(col, 0.72), width=0, layer=BACK)
     m.lone("O", 90, -90, color="dna")
     dots(c, m["O"] + (0.17, -0.01), 0, "dna")
-    lines(c, (2.6, -1.1), "the oxygen pulls the electrons, so the carbon is poor in electrons|and acts as an electrophile", pos="below", gap=0, color="muted")
+    lines(
+        c,
+        (2.6, -1.1),
+        "the oxygen pulls the electrons, so the carbon is poor in electrons|and acts as an electrophile",
+        pos="below",
+        gap=0,
+        color="muted",
+    )

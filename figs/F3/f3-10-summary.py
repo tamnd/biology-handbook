@@ -5,16 +5,18 @@ from _f3_kit import CODE, Mol, f, inch, panels, push  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-10-summary", size=(5.13, 2.6),
-        alt="Three panels. The left panel shows the carbonyl group: a carbon marked delta plus joined to an"
-            " oxygen marked delta minus, with a nucleophile adding to the carbon and an arrow onto the oxygen,"
-            " labelled the nucleophile adds to the carbon. The middle panel shows the stages: a carbonyl, then a"
-            " hemiacetal with one O H and one O R, then an acetal with two O R groups, labelled add one alcohol,"
-            " then a second. The right panel shows the ring of glucose, a six-membered ring closed at the"
-            " carbonyl, labelled a hemiacetal glucose makes from its own groups, with the alpha and beta anomers"
-            " marked.")
+@figure("f3-10-summary",
+    size=(5.13, 2.6),
+    alt="Three panels. The left panel shows the carbonyl group: a carbon marked delta plus joined to an"
+    " oxygen marked delta minus, with a nucleophile adding to the carbon and an arrow onto the oxygen,"
+    " labelled the nucleophile adds to the carbon. The middle panel shows the stages: a carbonyl, then a"
+    " hemiacetal with one O H and one O R, then an acetal with two O R groups, labelled add one alcohol,"
+    " then a second. The right panel shows the ring of glucose, a six-membered ring closed at the"
+    " carbonyl, labelled a hemiacetal glucose makes from its own groups, with the alpha and beta anomers"
+    " marked.")
 def summary(c):
     inch(c)
+
     def adds(p):
         m = carbonyl(p, (-0.2, -0.05), b=0.38)
         n = Mol(p, (-0.25, 0.62), "N:Nu- 0,0", base="dna")
@@ -40,5 +42,14 @@ def summary(c):
         p.text(q + (0.16, 0.27), "beta", pos="right", gap=0)
         p.text(q + (0.16, -0.27), "alpha", pos="right", gap=0)
 
-    panels(c, [("the addition", adds, "the nucleophile adds|to the carbon"), ("the way to an acetal", stages, "add one alcohol,|then a second"),
-               ("the ring of glucose", ring, "a hemiacetal made|from its own groups")], high=2.3, wide=[1.42, 2.3, 1.45], middle=0.08)
+    panels(
+        c,
+        [
+            ("the addition", adds, "the nucleophile adds|to the carbon"),
+            ("the way to an acetal", stages, "add one alcohol,|then a second"),
+            ("the ring of glucose", ring, "a hemiacetal made|from its own groups"),
+        ],
+        high=2.3,
+        wide=[1.42, 2.3, 1.45],
+        middle=0.08,
+    )

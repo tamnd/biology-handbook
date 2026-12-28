@@ -31,8 +31,17 @@ TAIL = "C5 C4 270; O5:OH C5 0; C6 C5 270; O6:O C6 0; CP6 O6 0"
 
 def bisphosphate(c, at, b=0.27, o4="OH", h4=False, far=1.0):
     """Fructose 1,6-bisphosphate as an open chain that stands upright, with carbon one at the top."""
-    m = Mol(c, at, TOP + f"O2:O C2 0 =; C3 C2 270; O3:HO C3 180; C4 C3 270; O4:{'O' if h4 else o4} C4 0 - {far}; "
-            + ("HX:H O4 0; " if h4 else "") + TAIL, b=b, width=1.1, hi="O4 C4-O4" + (" HX O4-HX" if h4 else ""))
+    m = Mol(
+        c,
+        at,
+        TOP
+        + f"O2:O C2 0 =; C3 C2 270; O3:HO C3 180; C4 C3 270; O4:{'O' if h4 else o4} C4 0 - {far}; "
+        + ("HX:H O4 0; " if h4 else "")
+        + TAIL,
+        b=b,
+        width=1.1,
+        hi="O4 C4-O4" + (" HX O4-HX" if h4 else ""),
+    )
     phosphate(c, m, "CP1", "CP6")
     return m
 
@@ -82,4 +91,4 @@ def takes(c, m, h, a, at, turn, up=0.05, bend=0.08):
     push(c, q + 0.05 * d / np.linalg.norm(d), m[h] - 0.1 * d / np.linalg.norm(d), bend=bend)
     v = m[h] - m[a]
     v = np.array([-v[1], v[0]]) / np.linalg.norm(v) * (1 if up > 0 else -1)
-    push(c, m.mid(a, h, 0.58) + 0.045 * v, m[a] + 0.115 * v + 0.0 * d, bend=0.09 if up > 0 else -0.09)
+    push(c, m.mid(a, h, 0.58) + 0.045 * v, m[a] + 0.115 * v, bend=-0.09 if up > 0 else 0.09)

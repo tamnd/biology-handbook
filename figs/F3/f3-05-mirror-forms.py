@@ -6,12 +6,13 @@ from _f3_kit import CODE, Mol, inch  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-05-mirror-forms", size=(4.75, 2.2),
-        alt="Two drawings of a carbon bonded to hydrogen, fluorine, chlorine and bromine, one on each side of a"
-            " vertical dashed line marked mirror. The chlorine sits on a solid wedge toward the reader and the"
-            " bromine on a hashed wedge going back. The right drawing is the mirror image of the left, so the"
-            " wedge and the hashed bond swap sides. A red dot marks the stereocentre on each. A note reads no turn"
-            " in space lays one on the other.")
+@figure("f3-05-mirror-forms",
+    size=(4.75, 2.2),
+    alt="Two drawings of a carbon bonded to hydrogen, fluorine, chlorine and bromine, one on each side of a"
+    " vertical dashed line marked mirror. The chlorine sits on a solid wedge toward the reader and the"
+    " bromine on a hashed wedge going back. The right drawing is the mirror image of the left, so the"
+    " wedge and the hashed bond swap sides. A red dot marks the stereocentre on each. A note reads no turn"
+    " in space lays one on the other.")
 def mirror_forms(c):
     inch(c)
     for x, flip in ((1.05, False), (3.55, True)):

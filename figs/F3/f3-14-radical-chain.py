@@ -8,15 +8,16 @@ from _f3_kit import CODE, chem, inch, lines  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-14-radical-chain", size=(4.75, 3.6),
-        alt="A loop of three stages drawn as a cycle. At the top, initiation: a whole molecule splits into two"
-            " radicals, each with a dot, with a note by heat, light or another radical, and an arrow feeding into"
-            " the loop. The loop itself is propagation: a radical with a dot meets a whole molecule and gives a"
-            " product plus a new radical with a dot, and an arrow curves back to repeat, labelled runs many times,"
-            " the count of radicals stays at one. Leaving the loop at the bottom, termination: two radicals meet"
-            " and their two dots join into a bond, giving one molecule, labelled two radicals removed, chain ends."
-            " A caption reads one initiation feeds a loop of propagation that turns many times, until termination"
-            " removes two radicals and stops it.")
+@figure("f3-14-radical-chain",
+    size=(4.75, 3.6),
+    alt="A loop of three stages drawn as a cycle. At the top, initiation: a whole molecule X-X splits into"
+    " two radicals, each with a dot, with a note by heat, light or another radical, and an arrow feeding"
+    " into the loop. The loop itself is propagation: at the top and at the bottom stands a radical R with"
+    " a dot, and two curved arrows run round from one to the other; at the right a line brings a whole"
+    " molecule in and an arrow takes a product out. The loop is labelled propagation runs many times, and"
+    " a note reads the count of radicals stays at one. Leaving the loop at the bottom, termination: two"
+    " radicals R meet and their two dots join into a bond, giving one molecule R-R, labelled two radicals"
+    " removed, the chain ends.")
 def radical_chain(c):
     inch(c)
     o, r = np.array([2.35, 0.0]), 0.62

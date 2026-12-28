@@ -5,15 +5,16 @@ from _f3_kit import CODE, Mol, card, f, inch, lines, push  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-14-hydride-transfer-strip", size=(5.29, 2.6),
-        alt="A strip of two frames joined by a reaction arrow. Frame one, the start: on the left a carbon"
-            " carrying an O H above and an H below, labelled the alcohol, with a curved arrow running from the"
-            " carbon-to-hydrogen bond across to the right; on the right a flat six-membered ring with a plus"
-            " charge and one carbon marked as the acceptor, labelled N A D plus. Frame two, the product: on the"
-            " left a carbon now double-bonded to oxygen, labelled the aldehyde, oxidised; on the right the ring"
-            " now carrying an H at the acceptor carbon, labelled N A D H, reduced. A caption reads one curved"
-            " arrow carries the hydride from the alcohol to N A D plus, oxidising the carbon and reducing the"
-            " ring.")
+@figure("f3-14-hydride-transfer-strip",
+    size=(5.29, 2.6),
+    alt="A strip of two frames joined by a reaction arrow. Frame one, the start: on the left a carbon"
+    " carrying an O H above and an H at its right, labelled the alcohol, with a curved arrow running from"
+    " this carbon-to-hydrogen bond across to the right; on the right a flat six-membered ring with a plus"
+    " charge on its nitrogen and the carbon opposite marked delta plus, where the arrow ends, labelled N A"
+    " D plus. Frame two, the product: on the left a carbon now double-bonded to oxygen, labelled the"
+    " aldehyde, oxidised; on the right the ring now carrying an H at that carbon, labelled N A D H,"
+    " reduced, and beside it a released proton, plus H plus. A caption reads one curved arrow carries the"
+    " hydride from the alcohol to the ring: the carbon is oxidised and the ring reduced.")
 def hydride_transfer_strip(c):
     inch(c)
     for x0, x1 in ((0, 2.46), (2.81, 5.26)):
@@ -30,4 +31,11 @@ def hydride_transfer_strip(c):
     lines(c, (3.3, -0.44), "the aldehyde,|oxidised", pos="below", gap=0, color="accent")
     lines(c, (4.4, -0.62), "NADH,|reduced", pos="below", gap=0, color="dna")
     c.label((4.98, 0.75), r"+\,\mathrm{H}^{+}", pos="center", color="muted")
-    lines(c, (2.64, -1.12), "one curved arrow carries the hydride from the alcohol to the ring:|the carbon is oxidised and the ring reduced", pos="below", gap=0, color="muted")
+    lines(
+        c,
+        (2.64, -1.12),
+        "one curved arrow carries the hydride from the alcohol to the ring:|the carbon is oxidised and the ring reduced",
+        pos="below",
+        gap=0,
+        color="muted",
+    )

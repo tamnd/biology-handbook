@@ -5,13 +5,14 @@ from _f3_kit import CODE, Mol, go, inch, lines, push  # noqa: F401
 from bhb.figlib import BACK, figure, tint
 
 
-@figure("f3-11-hydrolysis", size=(5.29, 2.3),
-        alt="A reaction drawn left to right. On the left, an ester R-C double bond O joined to O-R prime, with a"
-            " water molecule below carrying a lone pair and a curved arrow from the water oxygen up to the"
-            " carbonyl carbon, and a second curved arrow from the double bond onto its oxygen. A reaction arrow"
-            " labelled water adds, old group leaves points right. On the right, two products: the carboxylic acid"
-            " R-C double bond O joined to O H, and the alcohol H-O-R prime released to one side. A note reads"
-            " water cuts the ester: the acyl group ends on the water oxygen as an acid, and the alcohol leaves.")
+@figure("f3-11-hydrolysis",
+    size=(5.29, 2.3),
+    alt="A reaction drawn left to right. On the left, an ester R-C double bond O joined to O-R prime, with a"
+    " water molecule below carrying a lone pair and a curved arrow from the water oxygen up to the"
+    " carbonyl carbon, and a second curved arrow from the double bond onto its oxygen. A reaction arrow"
+    " labelled water adds, old group leaves points right. On the right, two products: the carboxylic acid"
+    " R-C double bond O joined to O H, and the alcohol H-O-R prime released to one side. A note reads"
+    " water cuts the ester: the acyl group ends on the water oxygen as an acid, and the alcohol leaves.")
 def hydrolysis(c):
     inch(c)
     b = 0.42
@@ -28,4 +29,11 @@ def hydrolysis(c):
     c.label((4.05, 0.1), "+", pos="center")
     Mol(c, (4.45, 0.02), "H:H 0,0; O:O H 30; R1:R' O -30", b=b, width=1.2)
     c.text((4.8, -0.8), "the alcohol", pos="center")
-    lines(c, (2.6, -1.0), "water cuts the ester: the acyl group ends on the water oxygen|as an acid, and the alcohol leaves", pos="below", gap=0, color="muted")
+    lines(
+        c,
+        (2.6, -1.0),
+        "water cuts the ester: the acyl group ends on the water oxygen|as an acid, and the alcohol leaves",
+        pos="below",
+        gap=0,
+        color="muted",
+    )

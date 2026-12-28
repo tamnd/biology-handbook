@@ -5,15 +5,16 @@ from _f3_kit import CODE, Mol, both, inch, push  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-06-resonance-acetate", size=(5.02, 2.1),
-        alt="The acetate ion drawn three ways. On the left, a first form has a methyl group joined to a carboxyl"
-            " carbon, with a double bond to the upper oxygen and a single bond to the lower oxygen, which carries"
-            " the negative charge. Two curved arrows show pairs of electrons moving: one from a lone pair of the"
-            " lower oxygen into its bond, one from the double bond onto the upper oxygen. A double-headed arrow"
-            " links it to a second form, the mirror image, with the double bond and the negative charge swapped"
-            " between the two oxygens. On the right, after an equals sign, the real ion is drawn with two equal"
-            " part-bonds, each oxygen carrying half the negative charge, marked delta minus. A caption reads"
-            " neither form is real: the charge is spread over both oxygens.")
+@figure("f3-06-resonance-acetate",
+    size=(5.02, 2.1),
+    alt="The acetate ion drawn three ways. On the left, a first form has a methyl group joined to a carboxyl"
+    " carbon, with a double bond to the upper oxygen and a single bond to the lower oxygen, which carries"
+    " the negative charge. Two curved arrows show pairs of electrons moving: one from a lone pair of the"
+    " lower oxygen into its bond, one from the double bond onto the upper oxygen. A double-headed arrow"
+    " links it to a second form, the mirror image, with the double bond and the negative charge swapped"
+    " between the two oxygens. On the right, after an equals sign, the real ion is drawn with two equal"
+    " part-bonds, each oxygen carrying half the negative charge, marked delta minus. A caption reads"
+    " neither form is real: the charge is spread over both oxygens.")
 def resonance_acetate(c):
     inch(c)
     b = 0.45

@@ -1,23 +1,26 @@
-"""F3, Chapter 7, fig:f3-07-three-arrows. The curved arrow, the resonance arrow and the equilibrium arrows, and their
-meanings."""
+"""F3, Chapter 7, fig:f3-07-three-arrows. The curved arrow, the resonance arrow and the equilibrium arrows, and
+their meanings."""
 
 from _f3_kit import CODE, both, inch, lines, look, push  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-07-three-arrows", size=(5.02, 2.1),
-        alt="Three rows, each with an arrow and a meaning. The top row shows a curved arrow with a full head,"
-            " labelled curved arrow, and the meaning one pair of electrons moves, a bond is made or broken. The"
-            " middle row shows a straight double-headed arrow with a full head at each end, labelled resonance"
-            " arrow, and the meaning one molecule, two pictures, the real one is their blend. The bottom row shows"
-            " two stacked half-arrows pointing in opposite directions, labelled equilibrium arrows, and the"
-            " meaning one reaction runs both ways to a balance. A note reads same look, three meanings: do not mix"
-            " them up.")
+@figure("f3-07-three-arrows",
+    size=(5.02, 2.1),
+    alt="Three rows, each with an arrow and a meaning. The top row shows a curved arrow with a full head,"
+    " labelled curved arrow, and the meaning one pair of electrons moves, a bond is made or broken. The"
+    " middle row shows a straight double-headed arrow with a full head at each end, labelled resonance"
+    " arrow, and the meaning one molecule, two pictures, the real one is their blend. The bottom row shows"
+    " two stacked half-arrows pointing in opposite directions, labelled equilibrium arrows, and the"
+    " meaning one reaction runs both ways to a balance. A note reads same look, three meanings: do not mix"
+    " them up.")
 def three_arrows(c):
     inch(c)
-    rows = (("curved arrow", "one pair of electrons moves;|a bond is made or broken"),
-            ("resonance arrow", "one molecule, two pictures;|the real one is their blend"),
-            ("equilibrium arrows", "one reaction runs both ways|to a balance"))
+    rows = (
+        ("curved arrow", "one pair of electrons moves;|a bond is made or broken"),
+        ("resonance arrow", "one molecule, two pictures;|the real one is their blend"),
+        ("equilibrium arrows", "one reaction runs both ways|to a balance"),
+    )
     for i, (name, words) in enumerate(rows):
         y = -0.55 * i
         if i == 0:

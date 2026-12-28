@@ -10,7 +10,13 @@ BENZENE_BONDS = "C1-C2 C2=C3 C3-C4 C4=C5 C5-C6 C6=C1"
 
 def acyl(c, at, x="", b=0.36, chain="R", more="", shade=True, k=0.8, **kw):
     """An acyl group with the group x on it; the acyl part has a tint."""
-    m = Mol(c, at, f"C:C 0,0; O:O C 90 =; R1:{chain} C 210" + (f"; X:{x} C 330" if x else "") + more, b=b, **{"width": 1.2, **kw})
+    m = Mol(
+        c,
+        at,
+        f"C:C 0,0; O:O C 90 =; R1:{chain} C 210" + (f"; X:{x} C 330" if x else "") + more,
+        b=b,
+        **{"width": 1.2, **kw},
+    )
     if shade:
         m.patch("C O R1", "dna", k=k, r=0.11)
     return m
@@ -51,17 +57,35 @@ def enzyme(c, x0, y0, x1, y1, deep, low, high, up=False):
     """An enzyme with a pocket that opens to the left, from the height low to high, and goes in to the place deep. With
     up=True the pocket opens to the top, from the place low to high, and goes down to the height deep."""
     if up:
-        c.path(soft([(x0, y0), (x1, y0), (x1, y1), (high, y1), (high, deep), (low, deep), (low, y1), (x0, y1)]), closed=True,
-               fill=tint("protein", 0.82), color="protein", width=1.0, layer=BACK)
+        c.path(
+            soft([(x0, y0), (x1, y0), (x1, y1), (high, y1), (high, deep), (low, deep), (low, y1), (x0, y1)]),
+            closed=True,
+            fill=tint("protein", 0.82),
+            color="protein",
+            width=1.0,
+            layer=BACK,
+        )
         return
-    c.path(soft([(x0, y0), (x1, y0), (x1, y1), (x0, y1), (x0, high), (deep, high), (deep, low), (x0, low)]), closed=True,
-           fill=tint("protein", 0.82), color="protein", width=1.0, layer=BACK)
+    c.path(
+        soft([(x0, y0), (x1, y0), (x1, y1), (x0, y1), (x0, high), (deep, high), (deep, low), (x0, low)]),
+        closed=True,
+        fill=tint("protein", 0.82),
+        color="protein",
+        width=1.0,
+        layer=BACK,
+    )
 
 
 def aspirin(c, at, b=0.25, **kw):
     """Aspirin, with the acetyl ester at the top right and the acid at the left."""
-    return Mol(c, at, BENZENE + f"; O:O C1 90; C:C O 30; O1:O C 90 =; M:CH3 C -30; C7 C6 150; O7:O C7 90 =; O8:HO C7 210", BENZENE_BONDS, b=b,
-               **{"hi": "C O1 M C=O1 C-M", **kw})
+    return Mol(
+        c,
+        at,
+        BENZENE + "; O:O C1 90; C:C O 30; O1:O C 90 =; M:CH3 C -30; C7 C6 150; O7:O C7 90 =; O8:HO C7 210",
+        BENZENE_BONDS,
+        b=b,
+        **{"hi": "C O1 M C=O1 C-M", **kw},
+    )
 
 
 def salicylate(c, at, b=0.25, **kw):

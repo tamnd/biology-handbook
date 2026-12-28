@@ -6,15 +6,17 @@ from _f3_kit import CODE, Mol, chapter_map, f, hexagon, inch  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-13-chapter-map", size=(5.02, 1.8),
-        alt="A path with six stops, left to right. Nitrogen joins the skeleton, a nitrogen with a lone pair on a"
-            " chain. The imine, a carbon-to-nitrogen double bond with water leaving. Vitamin B6 and"
-            " transamination, a ring passing an amino group from one acid to another. What makes a flat ring"
-            " stable, a hexagon with a circle of shared electrons. Rings with nitrogen, a ring with one atom"
-            " marked N. The bases of DNA, two flat rings paired across a ladder. The last stop is drawn in the"
-            " accent colour.")
+@figure("f3-13-chapter-map",
+    size=(5.02, 1.8),
+    alt="A path with six stops, left to right. Nitrogen joins the skeleton, a nitrogen with a lone pair on a"
+    " chain. The imine, a carbon-to-nitrogen double bond with water leaving. Vitamin B6 and"
+    " transamination, a ring passing an amino group from one acid to another. What makes a flat ring"
+    " stable, a hexagon with a circle of shared electrons. Rings with nitrogen, a ring with one atom"
+    " marked N. The bases of DNA, two flat rings paired across a ladder. The last stop is drawn in the"
+    " accent colour.")
 def draw_chapter_map(c):
     inch(c)
+
     def amine(p, color):
         m = Mol(p, (0.04, -0.02), "N:NH2 0,0; C1 N 210; C2 C1 150", b=0.15, width=1.1, hi="N")
         m.lone("N", 90, color="accent")
@@ -42,5 +44,16 @@ def draw_chapter_map(c):
             p.segment((-0.15, y), (0.0 + 0.03 * np.sign(y + 0.01), y), width=2.6, color="dna")
             p.segment((0.04 + 0.03 * np.sign(y + 0.01), y), (0.15, y), width=2.6, color="accent")
 
-    chapter_map(c, [("Nitrogen|joins the|skeleton", amine), ("The imine", imine), ("Vitamin B6|and trans-|amination", passes), ("What makes|a flat ring|stable", stable),
-                    ("Rings with|nitrogen", with_n), ("The bases|of DNA", rungs)], width=5.02, r=0.33)
+    chapter_map(
+        c,
+        [
+            ("Nitrogen|joins the|skeleton", amine),
+            ("The imine", imine),
+            ("Vitamin B6|and trans-|amination", passes),
+            ("What makes|a flat ring|stable", stable),
+            ("Rings with|nitrogen", with_n),
+            ("The bases|of DNA", rungs),
+        ],
+        width=5.02,
+        r=0.33,
+    )

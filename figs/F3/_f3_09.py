@@ -6,8 +6,13 @@ from _f3_kit import Mol, dots, push
 def leave(c, at, b=0.38, base=True, arrows="123", x="X"):
     """Two neighbouring carbons with a hydrogen up on the first and a leaving group down on the second, and a base over
     the hydrogen. Arrow 1 is the lone pair to the hydrogen, 2 the bond to the gap, 3 the bond to the leaving group."""
-    m = Mol(c, at, f"C1:C 0,0; C2:C C1 0 - 1.25; H:H C1 90; C3 C1 170 /; C4 C1 215 >; X:{x} C2 -90; C5 C2 -10 >; C6 C2 35 /", b=b,
-            width=1.2)
+    m = Mol(
+        c,
+        at,
+        f"C1:C 0,0; C2:C C1 0 - 1.25; H:H C1 90; C3 C1 170 /; C4 C1 215 >; X:{x} C2 -90; C5 C2 -10 >; C6 C2 35 /",
+        b=b,
+        width=1.2,
+    )
     if base:
         p = m["H"] + (-0.55, 0.42)
         c.text(p, "B", pos="center", color="dna")
@@ -23,7 +28,9 @@ def leave(c, at, b=0.38, base=True, arrows="123", x="X"):
 
 def alkene(c, at, b=0.38):
     """The double bond that is left behind."""
-    return Mol(c, at, "C1:C 0,0; C2:C C1 0 = 1.25; C3 C1 120; C4 C1 240; C5 C2 60; C6 C2 -60", b=b, width=1.2, hi="C1=C2")
+    return Mol(
+        c, at, "C1:C 0,0; C2:C C1 0 = 1.25; C3 C1 120; C4 C1 240; C5 C2 60; C6 C2 -60", b=b, width=1.2, hi="C1=C2"
+    )
 
 
 def gone(c, x, y):

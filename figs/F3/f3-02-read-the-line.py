@@ -4,11 +4,12 @@ from _f3_kit import CODE, Mol, chem, f, inch, lines  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-02-read-the-line", size=(4.75, 1.7),
-        alt="A skeletal formula of pentane: a zigzag line with five carbon positions, three low and two high,"
-            " drawn as five dots joined by four slanted lines. The leftmost dot is labelled end CH3, 3 H hidden,"
-            " with a thin line pointing to it. A middle dot is labelled corner CH2, 2 H hidden, with a line"
-            " pointing to it. Below the whole zigzag is the molecular formula C5 H12.")
+@figure("f3-02-read-the-line",
+    size=(4.75, 1.7),
+    alt="A skeletal formula of pentane: a zigzag line with five carbon positions, three low and two high,"
+    " drawn as five dots joined by four slanted lines. The leftmost dot is labelled end CH3, 3 H hidden,"
+    " with a thin line pointing to it. A middle dot is labelled corner CH2, 2 H hidden, with a line"
+    " pointing to it. Below the whole zigzag is the molecular formula C5 H12.")
 def read_the_line(c):
     inch(c)
     m = Mol(c, (0, 0), "C1 0,0; C2 C1 30; C3 C2 -30; C4 C3 30; C5 C4 -30", b=0.62, width=1.4)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.18pt" height="134.58pt" viewBox="0 0 336.18 134.58">
 <!-- figure f3-03-summary from figs/F3/f3-03-summary.py, function summary; fig:f3-03-summary -->
-<metadata id="m3-figure">{"name": "f3-03-summary", "source": "figs/F3/f3-03-summary.py", "function": "summary", "labels": ["fig:f3-03-summary"], "sha256": "3adf4c6cda434faf65a410c4ec1d87e1a51b8db7b831397ba1b15b53df08bb54", "sidecar": "6b91be05f1ce8bcd065d2859fe3230a685e405ac45034a0bff966453ee23f6cc", "alt": "A six-row table. Each row shows a functional group: its coloured name, its formula, and the job it does in the body. The rows are hydroxyl, carboxyl, amino, thiol, phosphate and carbonyl."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-summary", "source": "figs/F3/f3-03-summary.py", "function": "summary", "labels": ["fig:f3-03-summary"], "sha256": "6ccb440d9bf2a0965c306a639f5ae38608e22c5e28ba37ba08a343152c7fb68a", "sidecar": "6b91be05f1ce8bcd065d2859fe3230a685e405ac45034a0bff966453ee23f6cc", "alt": "A six-row table. Each row shows a functional group: its coloured name, its formula, and the job it does in the body. The rows are hydroxyl, carboxyl, amino, thiol, phosphate and carbonyl."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

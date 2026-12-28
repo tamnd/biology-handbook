@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.08pt" height="241.32pt" viewBox="0 0 379.08 241.32">
 <!-- figure f3-13-bases from figs/F3/f3-13-bases.py, function bases; fig:f3-13-bases -->
-<metadata id="m3-figure">{"name": "f3-13-bases", "source": "figs/F3/f3-13-bases.py", "function": "bases", "labels": ["fig:f3-13-bases"], "sha256": "c779e8a7bedfb7048ff7a3323de8e06dbde55f6b49defecfc7566d1d3ced8b00", "alt": "Five flat bases in two groups, drawn with every double bond. Above, headed purines, two fused-ring systems: adenine, with an N H 2 group, and guanine, with an N H 2 group and a double-bonded oxygen. Below, headed pyrimidines, three single six-membered rings with two nitrogens each: cytosine with an N H 2 and one oxygen, thymine with two oxygens and a methyl group, and uracil like thymine but with no methyl. A note reads DNA uses A, G, C and T; RNA uses U in place of T."}</metadata>
+<metadata id="m3-figure">{"name": "f3-13-bases", "source": "figs/F3/f3-13-bases.py", "function": "bases", "labels": ["fig:f3-13-bases"], "sha256": "f37b79b49df08a9cec8e798a6071ec5ff8937685bb01d0c82c0f952f347bf1ea", "alt": "Five flat bases in two groups, drawn with every double bond. Above, headed purines, two fused-ring systems: adenine, with an N H 2 group, and guanine, with an N H 2 group and a double-bonded oxygen. Below, headed pyrimidines, three single six-membered rings with two nitrogens each: cytosine with an N H 2 and one oxygen, thymine with two oxygens and a methyl group, and uracil like thymine but with no methyl. A note reads DNA uses A, G, C and T; RNA uses U in place of T."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

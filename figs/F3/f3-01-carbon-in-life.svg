@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="272.28pt" height="128.73pt" viewBox="0 0 272.28 128.73">
 <!-- figure f3-01-carbon-in-life from figs/F3/f3-01-carbon-in-life.py, function carbon_in_life; fig:f3-01-carbon-in-life -->
-<metadata id="m3-figure">{"name": "f3-01-carbon-in-life", "source": "figs/F3/f3-01-carbon-in-life.py", "function": "carbon_in_life", "labels": ["fig:f3-01-carbon-in-life"], "sha256": "2bbb8738ccf5a4d66834655785980d516c5ebfd6fa42bfe85b6f3325ffe33fe1", "alt": "A horizontal bar chart of the main elements of the human body by mass. Oxygen is the longest bar at about 65 percent, then carbon at about 18 percent drawn in the accent colour, then hydrogen at about 10 percent, nitrogen at about 3 percent, and a short bar for all the other elements together at about 4 percent. A note says oxygen is high because the body is mostly water, and that carbon is about half of the dry weight."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-carbon-in-life", "source": "figs/F3/f3-01-carbon-in-life.py", "function": "carbon_in_life", "labels": ["fig:f3-01-carbon-in-life"], "sha256": "48d9959489b09be000fa4418be16437b76ab89862f642433b9f2a321bce228ce", "alt": "A horizontal bar chart of the main elements of the human body by mass. Oxygen is the longest bar at about 65 percent, then carbon at about 18 percent drawn in the accent colour, then hydrogen at about 10 percent, nitrogen at about 3 percent, and a short bar for all the other elements together at about 4 percent. A note says oxygen is high because the body is mostly water, and that carbon is about half of the dry weight."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

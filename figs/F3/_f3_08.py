@@ -38,19 +38,41 @@ def cation(c, at, b=0.36, lobes=True):
             t = np.linspace(0, 2 * np.pi, 40)
             y = 0.17 + 0.13 * np.cos(t)
             x = 0.075 * np.sin(t) * (0.55 + 1.6 * y)
-            c.path(list(np.stack([p[0] + x, p[1] + s * (y + 0.05)], axis=1)), closed=True, color="muted", width=0.7, dash="dashed")
+            c.path(
+                list(np.stack([p[0] + x, p[1] + s * (y + 0.05)], axis=1)),
+                closed=True,
+                color="muted",
+                width=0.7,
+                dash="dashed",
+            )
     return Mol(c, at, "C:C+ 0,0; C1 C 180; C2 C -22 >; C3 C 22 /", b=b, width=1.2, hi="C")
 
 
 def sam(c, at, b=0.3, side=1, **kw):
     """The sulfur of SAM with its methyl group on one side (side=1: at the right), and two boxes for the rest."""
     x, y = at
-    m = Mol(c, at, "S:S+ 0,0; C:C S 0 - 1.5; Q1:H C 74; Q2:H C -42 >; Q3:H C -82 /", b=b, width=1.2, flip=side < 0,
-            **{"hi": "C S-C C-Q1 C>Q2 C/Q3 Q1 Q2 Q3", **kw})
+    m = Mol(
+        c,
+        at,
+        "S:S+ 0,0; C:C S 0 - 1.5; Q1:H C 74; Q2:H C -42 >; Q3:H C -82 /",
+        b=b,
+        width=1.2,
+        flip=side < 0,
+        **{"hi": "C S-C C-Q1 C>Q2 C/Q3 Q1 Q2 Q3", **kw},
+    )
     for s, words in ((1, "adenosyl"), (-1, "methionine|chain")):
         q = np.array([x - 0.42 * side, y + 0.42 * s])
         c.segment((x - 0.07 * side, y + 0.08 * s), q - (0.0, 0.0), width=1.2)
         h = 0.12 if s > 0 else 0.2
-        c.rounded_rect(q[0] - 0.38, q[1] - h + 0.1 * s, q[0] + 0.38, q[1] + h + 0.1 * s, 0.05, fill=tint("dna", 0.8), color="ink", width=0.8)
+        c.rounded_rect(
+            q[0] - 0.38,
+            q[1] - h + 0.1 * s,
+            q[0] + 0.38,
+            q[1] + h + 0.1 * s,
+            0.05,
+            fill=tint("dna", 0.8),
+            color="ink",
+            width=0.8,
+        )
         lines(c, q + (0, 0.1 * s), words, pos="center")
     return m

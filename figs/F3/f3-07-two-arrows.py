@@ -4,15 +4,19 @@ from _f3_kit import CODE, ball, dots, fish, inch, lines, push  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-07-two-arrows", size=(4.75, 2.4),
-        alt="Two arrows drawn large, side by side. On the left a curved arrow with a full arrowhead of two barbs,"
-            " labelled full head, one pair of electrons, used for most reactions. On the right a curved arrow with"
-            " a half arrowhead of one barb, a fish-hook, labelled half head, one electron, used for radicals in"
-            " Chapter 14. Below each arrow is a small picture: under the full arrow a bond splits into a lone pair"
-            " that goes wholly to one atom; under the fish-hook a bond splits into one electron to each atom.")
+@figure("f3-07-two-arrows",
+    size=(4.75, 2.4),
+    alt="Two arrows drawn large, side by side. On the left a curved arrow with a full arrowhead of two barbs,"
+    " labelled full head, one pair of electrons, used for most reactions. On the right a curved arrow with"
+    " a half arrowhead of one barb, a fish-hook, labelled half head, one electron, used for radicals in"
+    " Chapter 14. Below each arrow is a small picture: under the full arrow a bond splits into a lone pair"
+    " that goes wholly to one atom; under the fish-hook a bond splits into one electron to each atom.")
 def two_arrows(c):
     inch(c)
-    for x, top, note in ((1.05, "full head|one pair of electrons", "most reactions"), (3.65, "half head|one electron", "radicals, Chapter 14")):
+    for x, top, note in (
+        (1.05, "full head|one pair of electrons", "most reactions"),
+        (3.65, "half head|one electron", "radicals, Chapter 14"),
+    ):
         lines(c, (x, 1.12), top, pos="center")
         c.text((x, -1.1), note, pos="center", color="muted")
     push(c, (0.6, 0.45), (1.5, 0.45), bend=0.24, width=1.8)

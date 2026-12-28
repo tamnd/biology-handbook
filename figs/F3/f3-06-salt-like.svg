@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.26pt" height="130.56pt" viewBox="0 0 319.26 130.56">
 <!-- figure f3-06-salt-like from figs/F3/f3-06-salt-like.py, function salt_like; fig:f3-06-salt-like -->
-<metadata id="m3-figure">{"name": "f3-06-salt-like", "source": "figs/F3/f3-06-salt-like.py", "function": "salt_like", "labels": ["fig:f3-06-salt-like"], "sha256": "6db6983ca5d64394ccacf144be5ac4ce26a20f8fe7c93a6726f9fcb3ee4ef8cc", "alt": "A bar chart of melting point in degrees Celsius for three solids of about the same small size. Table salt, an ionic solid, melts near 801 degrees. Glycine melts near 233 degrees and sits high, close to the salt. Propanoic acid, a normal covalent molecule of about the same mass as glycine, melts near minus 21 degrees and is a liquid at room temperature. Glycine groups with the salt, not with the molecule of its own size."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-salt-like", "source": "figs/F3/f3-06-salt-like.py", "function": "salt_like", "labels": ["fig:f3-06-salt-like"], "sha256": "5344dafe6eba4cf5dbf3622931cbe335c6f146c04b96b1c171fd3025538f9321", "alt": "A bar chart of melting point in degrees Celsius for three solids of about the same small size. Table salt, an ionic solid, melts near 801 degrees. Glycine melts near 233 degrees and sits high, close to the salt. Propanoic acid, a normal covalent molecule of about the same mass as glycine, melts near minus 21 degrees and is a liquid at room temperature. Glycine groups with the salt, not with the molecule of its own size."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

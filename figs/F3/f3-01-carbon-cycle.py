@@ -8,12 +8,13 @@ from _f3_kit import CODE, Mol, card, go, inch, lines  # noqa: F401
 from bhb.figlib import figure, tint
 
 
-@figure("f3-01-carbon-cycle", size=(4.75, 2.6),
-        alt="A loop diagram of the carbon cycle. At the top, a pool of carbon dioxide in the air. An arrow down"
-            " the left, labelled photosynthesis, leads to a box of living carbon frames, sugars and other"
-            " molecules, drawn in the accent colour and labelled about 550 gigatonnes of carbon in living things."
-            " An arrow up the right, labelled respiration and burning, returns carbon dioxide to the air. A"
-            " caption notes that the same carbon atoms move around the loop again and again.")
+@figure("f3-01-carbon-cycle",
+    size=(4.75, 2.6),
+    alt="A loop diagram of the carbon cycle. At the top, a pool of carbon dioxide in the air. An arrow down"
+    " the left, labelled photosynthesis, leads to a box of living carbon frames, sugars and other"
+    " molecules, drawn in the accent colour and labelled about 550 gigatonnes of carbon in living things."
+    " An arrow up the right, labelled respiration and burning, returns carbon dioxide to the air. A"
+    " caption notes that the same carbon atoms move around the loop again and again.")
 def carbon_cycle(c):
     inch(c)
     card(c, 1.2, 0.72, 3.5, 1.25, fill=tint("water", 0.85), color="water")

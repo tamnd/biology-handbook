@@ -1,18 +1,18 @@
 """F3, Chapter 4, fig:f3-04-summary. From the turning bond and the locked bond to the packing of the chains."""
 
 import numpy as np
-
 from _f3_04 import drop, ice, newman
 from _f3_kit import CODE, Mol, card, chair, inch, lines  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-04-summary", size=(5.02, 2.6),
-        alt="A line of three boxes joined by arrows. First box, a single bond turns freely, with a small"
-            " staggered Newman icon. An arrow to the second box, the chain prefers its roomy shapes, straight"
-            " zigzag or chair ring. A second input from below, a double bond is locked and a cis one bends the"
-            " chain, feeds the third box. Third box, the shape decides how the chain packs, so whether a fat is"
-            " solid or liquid, with a block and a drop.")
+@figure("f3-04-summary",
+    size=(5.02, 2.6),
+    alt="A line of three boxes joined by arrows. First box, a single bond turns freely, with a small"
+    " staggered Newman icon. An arrow to the second box, the chain prefers its roomy shapes, with a"
+    " straight zigzag and a chair ring. A second input from a box below, a double bond is locked and a cis"
+    " one bends the chain, feeds the third box. Third box, the shape sets how the chain packs, with a"
+    " block marked solid and a drop marked liquid.")
 def summary(c):
     inch(c)
     for x0, x1, y0, y1 in ((0, 1.45, 0, 1.3), (1.75, 3.2, 0, 1.3), (3.5, 4.95, 0, 1.3), (0.75, 3.2, -0.95, -0.2)):

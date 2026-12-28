@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="87.36pt" height="92.74pt" viewBox="0 0 87.36 92.74">
 <!-- figure f3-05-stereocentre from figs/F3/f3-05-stereocentre.py, function stereocentre; fig:f3-05-stereocentre -->
-<metadata id="m3-figure">{"name": "f3-05-stereocentre", "source": "figs/F3/f3-05-stereocentre.py", "function": "stereocentre", "labels": ["fig:f3-05-stereocentre"], "sha256": "d864c10b376bf841c28d4d7255fdf442a3107dd8560abf08f4da2ebfc592a12b", "sidecar": "a82309eb078e465ac4e9c8709071b0e4ffda34ffaee6fb3edb3599fac68b0b5e", "alt": "A single central carbon with four bonds to four different groups, written W, X, Y and Z. Two bonds go up to the left and up to the right in the plane of the page. One bond comes toward the reader on a solid wedge, down to the left. One bond goes back on a hashed wedge, down to the right. A red dot marks the central carbon. A note reads four different groups."}</metadata>
+<metadata id="m3-figure">{"name": "f3-05-stereocentre", "source": "figs/F3/f3-05-stereocentre.py", "function": "stereocentre", "labels": ["fig:f3-05-stereocentre"], "sha256": "f298dca106acfcfabcefdd51a354e14b9c8af535cbdeb083b6c8b9dc400f21fd", "sidecar": "a82309eb078e465ac4e9c8709071b0e4ffda34ffaee6fb3edb3599fac68b0b5e", "alt": "A single central carbon with four bonds to four different groups, written W, X, Y and Z. Two bonds go up to the left and up to the right in the plane of the page. One bond comes toward the reader on a solid wedge, down to the left. One bond goes back on a hashed wedge, down to the right. A red dot marks the central carbon. A note reads four different groups."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

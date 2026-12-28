@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.55pt" height="91.55pt" viewBox="0 0 361.55 91.55">
 <!-- figure f3-05-optical-rotation from figs/F3/f3-05-optical-rotation.py, function optical_rotation; fig:f3-05-optical-rotation -->
-<metadata id="m3-figure">{"name": "f3-05-optical-rotation", "source": "figs/F3/f3-05-optical-rotation.py", "function": "optical_rotation", "labels": ["fig:f3-05-optical-rotation"], "sha256": "994998cc58958d34c9434e19cde34610fd10d9bc28c307877c0052abc59735a6", "alt": "A polarimeter drawn left to right along a beam. A light source, then a polariser that leaves the light vibrating in one vertical plane, shown as a vertical double arrow. Then a tube holding one enantiomer. After the tube the plane of vibration has turned, shown as a tilted double arrow next to a faint vertical reference line, with the turn angle marked alpha. A detector sits at the end."}</metadata>
+<metadata id="m3-figure">{"name": "f3-05-optical-rotation", "source": "figs/F3/f3-05-optical-rotation.py", "function": "optical_rotation", "labels": ["fig:f3-05-optical-rotation"], "sha256": "3e746860f0eba982af287436365b6c70020ff07ca247bc880e4b3e504234050e", "alt": "A polarimeter drawn left to right along a beam. A light source, then a polariser that leaves the light vibrating in one vertical plane, shown as a vertical double arrow. Then a tube holding one enantiomer. After the tube the plane of vibration has turned, shown as a tilted double arrow next to a faint vertical reference line, with the turn angle marked alpha. A detector sits at the end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="141.96pt" height="120.07pt" viewBox="0 0 141.96 120.07">
 <!-- figure f3-02-count-atoms from figs/F3/f3-02-count-atoms.py, function count_atoms; fig:f3-02-count-atoms -->
-<metadata id="m3-figure">{"name": "f3-02-count-atoms", "source": "figs/F3/f3-02-count-atoms.py", "function": "count_atoms", "labels": ["fig:f3-02-count-atoms"], "sha256": "cc1138de4a64e6281fb3126579818d4b4fde3633531754c7eac26b8709bb3334", "alt": "A skeletal formula of 2-methylbutane: a central carbon with three branches, numbered. The branches run to a carbon on the lower left, a carbon straight up, and a carbon on the lower right that leads to a fourth carbon. The five carbons are numbered 1 to 5. Beside each carbon is its count of hidden hydrogens: 3 H, 1 H, 3 H, 2 H, 3 H. Below: 5 C, and 3 plus 1 plus 3 plus 2 plus 3 equals 12 H, then the molecular formula C5 H12."}</metadata>
+<metadata id="m3-figure">{"name": "f3-02-count-atoms", "source": "figs/F3/f3-02-count-atoms.py", "function": "count_atoms", "labels": ["fig:f3-02-count-atoms"], "sha256": "d936eb00510eaa221f6f0576a6142c1c1d5380815bbe7f048b30c87d35599338", "alt": "A skeletal formula of 2-methylbutane: a central carbon with three branches, numbered. The branches run to a carbon on the lower left, a carbon straight up, and a carbon on the lower right that leads to a fourth carbon. The five carbons are numbered 1 to 5. Beside each carbon is its count of hidden hydrogens: 3 H, 1 H, 3 H, 2 H, 3 H. Below: 5 C, and 3 plus 1 plus 3 plus 2 plus 3 equals 12 H, then the molecular formula C5 H12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -6,14 +6,15 @@ from _f3_kit import CODE, Mol, f, go, inch, patch  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-11-acyl-group", size=(5.02, 1.9),
-        alt="Three drawings in a row. On the left, acetic acid: a methyl group CH3 joined to a carbon that has a"
-            " double bond up to an oxygen and a single bond to an O H group, labelled a carboxylic acid. A tint"
-            " covers the carbon, its double-bonded oxygen and the chain, but not the O H. A rightward arrow leads"
-            " to the middle drawing: the same group with the O H removed and an open bond, drawn dashed, where it"
-            " was, labelled the acyl group, R-C double bond O. On the right, the acetyl group, with the chain"
-            " drawn as CH3, labelled the acetyl group. A note reads take the O H off a carboxylic acid and the"
-            " acyl group is left.")
+@figure("f3-11-acyl-group",
+    size=(5.02, 1.9),
+    alt="Three drawings in a row. On the left, acetic acid: a methyl group CH3 joined to a carbon that has a"
+    " double bond up to an oxygen and a single bond to an O H group, labelled a carboxylic acid. A tint"
+    " covers the carbon, its double-bonded oxygen and the chain, but not the O H. A rightward arrow leads"
+    " to the middle drawing: the same group with the O H removed and an open bond, drawn dashed, where it"
+    " was, labelled the acyl group, R-C double bond O. On the right, the acetyl group, with the chain"
+    " drawn as CH3, labelled the acetyl group. A note reads take the O H off a carboxylic acid and the"
+    " acyl group is left.")
 def acyl_group(c):
     inch(c)
     b = 0.4

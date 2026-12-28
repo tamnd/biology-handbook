@@ -1,5 +1,5 @@
-"""F3, Chapter 1, fig:f3-01-four-bonds. Methane as balls and sticks, turned so that two bonds come to the reader and two
-go back."""
+"""F3, Chapter 1, fig:f3-01-four-bonds. Methane as balls and sticks, turned so that two bonds come to the reader and
+two go back."""
 
 import math
 
@@ -8,11 +8,12 @@ from _f3_kit import CODE, f, inch, look, model  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-01-four-bonds", size=(3.15, 2.4),
-        alt="A ball-and-stick model of methane. A grey carbon ball in the centre is joined by four sticks to four"
-            " white hydrogen balls. Two bonds point up, one to each side, and two point down, one towards the"
-            " reader and one away, so the four spread to the corners of a tetrahedron rather than lying flat. The"
-            " angle between two bonds, 109.5 degrees, is marked, and the formula CH4 is printed below.")
+@figure("f3-01-four-bonds",
+    size=(3.15, 2.4),
+    alt="A ball-and-stick model of methane. A grey carbon ball in the centre is joined by four sticks to four"
+    " white hydrogen balls. Two bonds point up, one to each side, and two point down, one towards the"
+    " reader and one away, so the four spread to the corners of a tetrahedron rather than lying flat. The"
+    " angle between two bonds, 109.5 degrees, is marked, and the formula CH4 is printed below.")
 def four_bonds(c):
     inch(c)
     xyz = look(METHANE, 24, 6)

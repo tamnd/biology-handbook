@@ -4,14 +4,15 @@ from _f3_kit import CODE, Mol, inch, lines, tick  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-08-leaving-group", size=(5.18, 3.1),
-        alt="Two columns under a single rule, good leaving groups on the left and poor leaving groups on the"
-            " right. On the left, three entries, each a formula with a tick: iodide I minus, labelled a very weak"
-            " base; a phosphate group O P O three, labelled charge spread by resonance; and a neutral thioether,"
-            " the leaving group of SAM, labelled leaves without a charge. On the right, two entries, each a"
-            " formula with a cross: hydroxide O H minus, labelled a strong base; and amide N H two minus, labelled"
-            " a strong base. A heading over the two columns reads the weaker the base, the better it leaves. A"
-            " note under the right column reads these leave only after they are changed into something weaker.")
+@figure("f3-08-leaving-group",
+    size=(5.18, 3.1),
+    alt="Two columns under a single rule, good leaving groups on the left and poor leaving groups on the"
+    " right. On the left, three entries, each a formula with a tick: iodide I minus, labelled a very weak"
+    " base; a phosphate group O P O three, labelled charge spread by resonance; and a neutral thioether,"
+    " the leaving group of SAM, labelled leaves without a charge. On the right, two entries, each a"
+    " formula with a cross: hydroxide O H minus, labelled a strong base; and amide N H two minus, labelled"
+    " a strong base. A heading over the two columns reads the weaker the base, the better it leaves. A"
+    " note under the right column reads these leave only after they are changed into something weaker.")
 def leaving_group(c):
     inch(c)
     c.text((2.55, 1.3), "the weaker the base, the better it leaves", pos="center", color="accent")

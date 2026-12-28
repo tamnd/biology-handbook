@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.3pt" height="254.08pt" viewBox="0 0 381.3 254.08">
 <!-- figure f3-03-opening-plate from figs/F3/f3-03-opening-plate.py, function opening_plate; fig:f3-03-opening-plate -->
-<metadata id="m3-figure">{"name": "f3-03-opening-plate", "source": "figs/F3/f3-03-opening-plate.py", "function": "opening_plate", "labels": ["fig:f3-03-opening-plate"], "sha256": "5f51d8ed92b09500da91b3b7658f5c136f12b1898aba4ca0c84658df45dd4d54", "alt": "A gallery of six molecules of the body, drawn as line structures at true size, in two rows of three. On each molecule one small part, its functional group, is lit up on a coloured patch, and a different colour is used for each group. Ethanol has a blue hydroxyl group, labelled hydroxyl. Pyruvate has a purple carbonyl group, labelled carbonyl. Acetate has a dark red carboxyl group, labelled carboxyl. Dopamine has a magenta amino group, labelled amino. Cysteine has an olive thiol group, labelled thiol. AMP has an orange phosphate group, labelled phosphate. The caption says the group is the part that does the work."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-opening-plate", "source": "figs/F3/f3-03-opening-plate.py", "function": "opening_plate", "labels": ["fig:f3-03-opening-plate"], "sha256": "b5d13b85fe185d7207672c6e5e8979eb2950f19c56ee96d50fdaaa0c4a3d8b4b", "alt": "A gallery of six molecules of the body, drawn as line structures at true size, in two rows of three. On each molecule one small part, its functional group, is lit up on a coloured patch, and a different colour is used for each group. Ethanol has a blue hydroxyl group, labelled hydroxyl. Pyruvate has a purple carbonyl group, labelled carbonyl. Acetate has a dark red carboxyl group, labelled carboxyl. Dopamine has a magenta amino group, labelled amino. Cysteine has an olive thiol group, labelled thiol. AMP has an orange phosphate group, labelled phosphate. The caption says the group is the part that does the work."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -116,7 +116,7 @@
 <path fill="#e2cacc" d="M 322.6 31.11 L 323.22 33.37 L 324.43 35.37 L 326.16 36.98 L 342.94 46.64 L 345 47.74 L 347.31 48.22 L 351.66 48.22 L 354.01 48.05 L 356.21 47.26 L 358.13 45.91 L 359.6 44.1 L 360.56 41.95 L 360.87 39.61 L 360.56 37.29 L 359.6 35.14 L 338.47 6.08 L 337 4.27 L 335.08 2.92 L 332.88 2.13 L 330.54 1.98 L 328.22 2.46 L 326.16 3.54 L 324.43 5.12 L 323.22 7.13 L 322.6 9.39 Z M 322.6 31.11 "/>
 <path fill="#eed5e3" d="M 106.02 143.38 L 106.67 145.64 L 107.89 147.64 L 109.61 149.25 L 111.67 150.33 L 113.98 150.81 L 127.96 150.81 L 130.31 150.64 L 132.52 149.85 L 134.43 148.49 L 135.9 146.68 L 136.86 144.54 L 137.18 142.22 L 136.86 139.88 L 135.9 137.73 L 134.43 135.92 L 132.52 134.57 L 130.31 133.77 L 127.96 133.63 L 113.98 133.63 L 111.67 134.09 L 109.61 135.19 L 107.89 136.77 L 106.67 138.77 L 106.02 141.04 Z M 106.02 143.38 "/>
 <path fill="#e2e6d8" d="M 206.63 162.75 L 207.28 165.02 L 208.49 167.02 L 210.21 168.6 L 212.28 169.7 L 214.59 170.18 L 220.84 170.18 L 223.18 170.01 L 225.38 169.22 L 227.3 167.87 L 228.77 166.06 L 229.7 163.91 L 230.04 161.57 L 229.7 159.25 L 228.77 157.11 L 227.3 155.3 L 225.38 153.94 L 223.18 153.15 L 220.84 152.98 L 214.59 152.98 L 212.28 153.46 L 210.21 154.54 L 208.49 156.14 L 207.28 158.15 L 206.63 160.41 Z M 206.63 162.75 "/>
-<path fill="#f5decd" d="M 269.87 165.64 L 270.43 167.7 L 271.56 169.53 L 287.35 185.32 L 288.9 186.79 L 290.82 187.78 L 292.91 188.23 L 297.29 188.23 L 299.44 188.06 L 301.45 187.36 L 303.22 186.11 L 304.58 184.45 L 305.43 182.47 L 305.71 180.35 L 305.43 178.2 L 301.05 146.66 L 300.2 144.68 L 298.85 143.01 L 297.09 141.77 L 295.06 141.06 L 292.91 140.89 L 290.82 141.34 L 288.9 142.33 L 287.35 143.8 L 271.56 159.59 L 270.43 161.43 L 269.87 163.49 Z M 269.87 165.64 "/>
+<path fill="#f5decd" d="M 263.54 165.64 L 264.13 167.7 L 265.23 169.53 L 266.82 171 L 288.9 186.79 L 290.82 187.78 L 292.91 188.23 L 297.29 188.23 L 299.44 188.06 L 301.45 187.36 L 303.22 186.11 L 304.58 184.45 L 305.43 182.47 L 305.71 180.35 L 305.43 178.2 L 301.05 146.66 L 300.2 144.68 L 298.85 143.01 L 297.09 141.77 L 295.06 141.06 L 292.91 140.89 L 290.82 141.34 L 288.9 142.33 L 266.82 158.12 L 265.23 159.59 L 264.13 161.43 L 263.54 163.49 Z M 263.54 165.64 "/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 34.13 -37.76 L 50.97 -28.06 " transform="matrix(0.996, 0, 0, -0.996, 0.556, 1.986)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 50.97 -28.06 L 62.99 -34.98 " transform="matrix(0.996, 0, 0, -0.996, 0.556, 1.986)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 170.93 -37.76 L 187.77 -28.06 " transform="matrix(0.996, 0, 0, -0.996, 0.556, 1.986)"/>
@@ -173,7 +173,8 @@
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 292.45 -157.58 L 292.45 -152.9 " transform="matrix(0.996, 0, 0, -0.996, 0.556, 1.986)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 295.49 -157.58 L 295.49 -152.9 " transform="matrix(0.996, 0, 0, -0.996, 0.556, 1.986)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 293.96 -168.75 L 293.96 -173.42 " transform="matrix(0.996, 0, 0, -0.996, 0.556, 1.986)"/>
-<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 289.28 -163.16 L 287.58 -163.16 " transform="matrix(0.996, 0, 0, -0.996, 0.556, 1.986)"/>
+<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 289.28 -163.16 L 281.26 -163.16 " transform="matrix(0.996, 0, 0, -0.996, 0.556, 1.986)"/>
+<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 289.28 -163.16 L 281.26 -163.16 " transform="matrix(0.996, 0, 0, -0.996, 0.556, 1.986)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 332.93 -122.74 L 324 -127.87 " transform="matrix(0.996, 0, 0, -0.996, 0.556, 1.986)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 332.25 -126.6 L 325.53 -130.48 " transform="matrix(0.996, 0, 0, -0.996, 0.556, 1.986)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 319.21 -136.24 L 319.21 -146.5 " transform="matrix(0.996, 0, 0, -0.996, 0.556, 1.986)"/>
@@ -324,10 +325,10 @@
 <use xlink:href="#glyph-1-0" x="297.031" y="179.881"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="274.555" y="167.443"/>
+<use xlink:href="#glyph-0-0" x="268.228" y="167.443"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="281.243" y="164.092"/>
+<use xlink:href="#glyph-1-0" x="274.944" y="164.092"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="38.792" y="76.405"/>

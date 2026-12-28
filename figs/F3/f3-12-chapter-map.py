@@ -6,17 +6,21 @@ from _f3_kit import CODE, Mol, chapter_map, inch  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-12-chapter-map", size=(5.02, 1.8),
-        alt="A path with five stops, left to right. The alpha carbon, a carbonyl with the next carbon marked and"
-            " one of its hydrogens coloured. The enol and the enolate, a carbon-to-carbon double bond with an O H,"
-            " and the same with a negative charge shared with the oxygen. The aldol reaction, two carbons joined"
-            " by a new bond with an O H on the far carbon. Cutting a sugar in two, a six-carbon chain breaking"
-            " into two three-carbon pieces. The thioester and the Claisen condensation, a two-carbon unit with a"
-            " carbonyl joined to a sulfur. The last stop is drawn in the accent colour.")
+@figure("f3-12-chapter-map",
+    size=(5.02, 1.8),
+    alt="A path with five stops, left to right. The alpha carbon, a carbonyl with the next carbon marked and"
+    " one of its hydrogens coloured. The enol and the enolate, a carbon-to-carbon double bond with an O H,"
+    " and the same with a negative charge shared with the oxygen. The aldol reaction, two carbons joined"
+    " by a new bond with an O H on the far carbon. Cutting a sugar in two, a six-carbon chain breaking"
+    " into two three-carbon pieces. The thioester and the Claisen condensation, a two-carbon unit with a"
+    " carbonyl joined to a sulfur. The last stop is drawn in the accent colour.")
 def draw_chapter_map(c):
     inch(c)
+
     def alpha(p, color):
-        m = Mol(p, (-0.05, 0.0), "C1 0,0; O1:O C1 90 =; C3 C1 210; C2 C1 330; H:H C2 30", b=0.17, width=1.1, hi="H C2-H")
+        m = Mol(
+            p, (-0.05, 0.0), "C1 0,0; O1:O C1 90 =; C3 C1 210; C2 C1 330; H:H C2 30", b=0.17, width=1.1, hi="H C2-H"
+        )
         p.circle(m["C2"], 0.04, fill="accent", color="accent")
 
     def forms(p, color):
@@ -34,5 +38,15 @@ def draw_chapter_map(c):
     def thio(p, color):
         Mol(p, (0.0, -0.04), "C1 0,0; O1:O C1 90 =; S1:S C1 330; C2 C1 210", b=0.18, width=1.1, hi="S1 C1-S1")
 
-    chapter_map(c, [("The alpha|carbon", alpha), ("The enol and|the enolate", forms), ("The aldol|reaction", joins), ("Cutting a|sugar in two", cut),
-                    ("The thioester|and the|Claisen", thio)], width=5.02, r=0.35)
+    chapter_map(
+        c,
+        [
+            ("The alpha|carbon", alpha),
+            ("The enol and|the enolate", forms),
+            ("The aldol|reaction", joins),
+            ("Cutting a|sugar in two", cut),
+            ("The thioester|and the|Claisen", thio),
+        ],
+        width=5.02,
+        r=0.35,
+    )

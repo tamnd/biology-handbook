@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.56pt" height="139.21pt" viewBox="0 0 381.56 139.21">
 <!-- figure f3-01-skeletons-of-life from figs/F3/f3-01-skeletons-of-life.py, function skeletons_of_life; fig:f3-01-skeletons-of-life -->
-<metadata id="m3-figure">{"name": "f3-01-skeletons-of-life", "source": "figs/F3/f3-01-skeletons-of-life.py", "function": "skeletons_of_life", "labels": ["fig:f3-01-skeletons-of-life"], "sha256": "8f0305c9737f17d56009f814b5ee7f149f7328327a0e8ec93a23b79e287ba691", "alt": "Three molecules drawn as skeletal structures in a row. On the left, glucose, a six-membered ring with five carbon atoms and one oxygen, with oxygen-hydrogen groups around the ring, labelled glucose, a ring of carbon. In the middle, palmitate, a long straight zigzag of sixteen carbon atoms ending in a carbon double-bonded to oxygen, labelled palmitate, a chain of carbon. On the right, alanine, a short frame: a carbon that carries a nitrogen group stands between a carbon double-bonded to oxygen and a third carbon at the free end, labelled alanine, a short frame. Under each, the count of carbon atoms is printed."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-skeletons-of-life", "source": "figs/F3/f3-01-skeletons-of-life.py", "function": "skeletons_of_life", "labels": ["fig:f3-01-skeletons-of-life"], "sha256": "94d584b810e43e62f4f84ef7e428683880975392b9d3eb2b6cd372beae8759e3", "alt": "Three molecules drawn as skeletal structures in a row. On the left, glucose, a six-membered ring with five carbon atoms and one oxygen, with oxygen-hydrogen groups around the ring, labelled glucose, a ring of carbon. In the middle, palmitate, a long straight zigzag of sixteen carbon atoms ending in a carbon double-bonded to oxygen, labelled palmitate, a chain of carbon. On the right, alanine, a short frame: a carbon that carries a nitrogen group stands between a carbon double-bonded to oxygen and a third carbon at the free end, labelled alanine, a short frame. Under each, the count of carbon atoms is printed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -175,10 +175,10 @@
 <use xlink:href="#glyph-0-2" x="336.031" y="43.59"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-1" x="334.263" y="35.433"/>
+<use xlink:href="#glyph-0-1" x="326.201" y="43.59"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-0" x="340.772" y="37.306"/>
+<use xlink:href="#glyph-2-0" x="332.709" y="45.463"/>
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-1-1" x="342.691" y="40.247"/>

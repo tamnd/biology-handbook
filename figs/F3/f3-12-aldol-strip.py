@@ -1,5 +1,5 @@
-"""F3, Chapter 12, fig:f3-12-aldol-strip. The aldol reaction in four steps: the enolate, its addition, the alkoxide, and
-the product."""
+"""F3, Chapter 12, fig:f3-12-aldol-strip. The aldol reaction in four steps: the enolate, its addition, the alkoxide,
+and the product."""
 
 import numpy as np
 from _f3_12 import ringed, takes
@@ -7,23 +7,25 @@ from _f3_kit import CODE, Mol, Part, card, dots, f, inch, push  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-12-aldol-strip", size=(5.29, 3.5),
-        alt="Four panels in two rows of two, with the steps lettered. Panel one: a base, drawn as B with a lone"
-            " pair, lifts a hydrogen off the alpha carbon of a carbonyl compound, with a curved arrow from the"
-            " lone pair of the base to the hydrogen and a second one from the carbon-to-hydrogen bond onto the"
-            " alpha carbon. Panel two: the enolate that results, its alpha carbon carrying a lone pair in the"
-            " accent colour, with a second carbonyl compound drawn to the right, its carbonyl carbon marked delta"
-            " plus; a curved arrow runs from the lone pair of the alpha carbon to that carbonyl carbon, and a"
-            " second curved arrow lifts the pair of the carbon-to-oxygen double bond onto its oxygen. Panel three:"
-            " the new carbon-to-carbon bond drawn between the two carbons and ringed; the oxygen now carries a"
-            " negative charge, an alkoxide, and a curved arrow runs from its lone pair to a proton. Panel four:"
-            " the neutral product, a chain with the first carbonyl kept at one end and a new O H group on the"
-            " carbon two along, labelled a beta-hydroxy carbonyl; the new bond is ringed. A note reads the alpha"
-            " carbon of one molecule joins to the carbonyl carbon of the other.")
+@figure("f3-12-aldol-strip",
+    size=(5.29, 3.5),
+    alt="Four panels in two rows of two, with the steps lettered. Panel one: a base, drawn as B with a lone"
+    " pair, lifts a hydrogen off the alpha carbon of a carbonyl compound, with a curved arrow from the"
+    " lone pair of the base to the hydrogen and a second one from the carbon-to-hydrogen bond onto the"
+    " alpha carbon. Panel two: the enolate that results, its alpha carbon carrying a lone pair in the"
+    " accent colour, with a second carbonyl compound drawn to the right, its carbonyl carbon marked delta"
+    " plus; a curved arrow runs from the lone pair of the alpha carbon to that carbonyl carbon, and a"
+    " second curved arrow lifts the pair of the carbon-to-oxygen double bond onto its oxygen. Panel three:"
+    " the new carbon-to-carbon bond drawn between the two carbons and ringed; the oxygen now carries a"
+    " negative charge, an alkoxide, and a curved arrow runs from its lone pair to a proton. Panel four:"
+    " the neutral product, a chain with the first carbonyl kept at one end and a new O H group on the"
+    " carbon two along, labelled a beta-hydroxy carbonyl; the new bond is ringed. A note reads the alpha"
+    " carbon of one molecule joins to the carbonyl carbon of the other.")
 def aldol_strip(c):
     inch(c)
     b = 0.36
     W, H = 1.29, 0.72
+
     def place(i, name):
         x, y = 1.3 + 2.66 * (i % 2), -1.53 * (i // 2)
         card(c, x - W, y - H, x + W, y + H)
@@ -59,4 +61,9 @@ def aldol_strip(c):
     m = Mol(p, (-0.62, 0.0), JOIN.format("OH"), b=b, width=1.2, side={"C2": "below"}, hi="C2-C3")
     ringed(p, m, "C2", "C3", 0.11)
     p.text((0.1, -0.58), "beta-hydroxy carbonyl", pos="center", color="muted")
-    c.text((2.63, -2.42), "the alpha carbon of one molecule joins to the carbonyl carbon of the other", pos="center", color="muted")
+    c.text(
+        (2.63, -2.42),
+        "the alpha carbon of one molecule joins to the carbonyl carbon of the other",
+        pos="center",
+        color="muted",
+    )
