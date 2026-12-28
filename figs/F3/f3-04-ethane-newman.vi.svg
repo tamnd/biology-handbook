@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="315.27pt" height="152.61pt" viewBox="0 0 315.27 152.61">
 <!-- figure f3-04-ethane-newman from figs/F3/f3-04-ethane-newman.py, function ethane_newman; fig:f3-04-ethane-newman -->
-<metadata id="m3-figure">{"name": "f3-04-ethane-newman", "source": "figs/F3/f3-04-ethane-newman.py", "function": "ethane_newman", "labels": ["fig:f3-04-ethane-newman"], "sha256": "b821d33cec7e65163207e354adce21a2b8d16175baa12bc5ed4bff310c2b1fd2", "sidecar": "730d6562f852a8bc07c7b1d023f92b75accf349dbc42d4fb3f57c2ef96a70abf", "alt": "Two Newman projections of ethane side by side, looking straight down the carbon-carbon bond. The front carbon is a dot with three bonds in a Y. The back carbon is a circle with three bonds from its rim. On the left, the staggered shape: the three back bonds sit in the gaps between the three front bonds, 60 degrees offset. It is labelled staggered, low energy. On the right, the eclipsed shape: the three back bonds hide behind the three front bonds, and are drawn a little to the side so that they can be seen. It is labelled eclipsed, high energy. An arrow between them reads turn 60 degrees, and a note gives the gap as about 12 kilojoules per mole."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-ethane-newman", "source": "figs/F3/f3-04-ethane-newman.py", "function": "ethane_newman", "labels": ["fig:f3-04-ethane-newman"], "sha256": "b821d33cec7e65163207e354adce21a2b8d16175baa12bc5ed4bff310c2b1fd2", "sidecar": "b9cd130f4c7e6cd7ba2a3ad598e40c0b8862d30078566142a0a4a07c3e89e683", "alt": "Two Newman projections of ethane side by side, looking straight down the carbon-carbon bond. The front carbon is a dot with three bonds in a Y. The back carbon is a circle with three bonds from its rim. On the left, the staggered shape: the three back bonds sit in the gaps between the three front bonds, 60 degrees offset. It is labelled staggered, low energy. On the right, the eclipsed shape: the three back bonds hide behind the three front bonds, and are drawn a little to the side so that they can be seen. It is labelled eclipsed, high energy. An arrow between them reads turn 60 degrees, and a note gives the gap as about 12 kilojoules per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -246,50 +246,48 @@
 <use xlink:href="#glyph-0-2" x="292.096" y="20.801"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-22" x="83.665" y="146.616"/>
-<use xlink:href="#glyph-0-19" x="87.493" y="146.616"/>
-<use xlink:href="#glyph-0-24" x="92.305" y="146.616"/>
-<use xlink:href="#glyph-0-10" x="96.302" y="146.616"/>
-<use xlink:href="#glyph-0-19" x="101.15" y="146.616"/>
+<use xlink:href="#glyph-0-22" x="86.675" y="146.616"/>
+<use xlink:href="#glyph-0-19" x="90.503" y="146.616"/>
+<use xlink:href="#glyph-0-24" x="95.314" y="146.616"/>
+<use xlink:href="#glyph-0-10" x="99.312" y="146.616"/>
+<use xlink:href="#glyph-0-19" x="104.159" y="146.616"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-15" x="108.197" y="146.616"/>
-<use xlink:href="#glyph-0-25" x="110.558" y="146.616"/>
-<use xlink:href="#glyph-0-22" x="114.556" y="146.616"/>
-<use xlink:href="#glyph-0-19" x="118.384" y="146.616"/>
+<use xlink:href="#glyph-0-15" x="111.207" y="146.616"/>
+<use xlink:href="#glyph-0-25" x="113.568" y="146.616"/>
+<use xlink:href="#glyph-0-22" x="117.566" y="146.616"/>
+<use xlink:href="#glyph-0-19" x="121.393" y="146.616"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-11" x="125.431" y="146.616"/>
-<use xlink:href="#glyph-0-19" x="130.01" y="146.616"/>
-<use xlink:href="#glyph-0-2" x="134.822" y="146.616"/>
-<use xlink:href="#glyph-0-26" x="139.33" y="146.616"/>
-<use xlink:href="#glyph-0-10" x="143.417" y="146.616"/>
-<use xlink:href="#glyph-0-14" x="148.264" y="146.616"/>
+<use xlink:href="#glyph-0-11" x="128.441" y="146.616"/>
+<use xlink:href="#glyph-0-19" x="133.02" y="146.616"/>
+<use xlink:href="#glyph-0-2" x="137.832" y="146.616"/>
+<use xlink:href="#glyph-0-26" x="142.339" y="146.616"/>
+<use xlink:href="#glyph-0-10" x="146.426" y="146.616"/>
+<use xlink:href="#glyph-0-14" x="151.274" y="146.616"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-27" x="154.972" y="146.616"/>
-<use xlink:href="#glyph-0-28" x="159.131" y="146.616"/>
+<use xlink:href="#glyph-0-27" x="157.981" y="146.616"/>
+<use xlink:href="#glyph-0-28" x="162.14" y="146.616"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-11" x="165.525" y="146.616"/>
-<use xlink:href="#glyph-0-29" x="170.104" y="146.616"/>
-<use xlink:href="#glyph-0-15" x="172.528" y="146.616"/>
-<use xlink:href="#glyph-0-30" x="174.889" y="146.616"/>
-<use xlink:href="#glyph-0-31" x="179.397" y="146.616"/>
-<use xlink:href="#glyph-0-2" x="181.829" y="146.616"/>
-<use xlink:href="#glyph-0-23" x="186.337" y="146.616"/>
-<use xlink:href="#glyph-0-15" x="191.086" y="146.616"/>
-<use xlink:href="#glyph-0-9" x="193.447" y="146.616"/>
+<use xlink:href="#glyph-0-11" x="168.535" y="146.616"/>
+<use xlink:href="#glyph-0-29" x="173.114" y="146.616"/>
+<use xlink:href="#glyph-0-15" x="175.538" y="146.616"/>
+<use xlink:href="#glyph-0-30" x="177.899" y="146.616"/>
+<use xlink:href="#glyph-0-31" x="182.406" y="146.616"/>
+<use xlink:href="#glyph-0-23" x="184.839" y="146.616"/>
+<use xlink:href="#glyph-0-10" x="189.588" y="146.616"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-18" x="199.681" y="146.616"/>
-<use xlink:href="#glyph-0-32" x="202.507" y="146.616"/>
-<use xlink:href="#glyph-0-24" x="205.834" y="146.616"/>
-<use xlink:href="#glyph-0-10" x="209.831" y="146.616"/>
+<use xlink:href="#glyph-0-18" x="196.671" y="146.616"/>
+<use xlink:href="#glyph-0-32" x="199.497" y="146.616"/>
+<use xlink:href="#glyph-0-24" x="202.824" y="146.616"/>
+<use xlink:href="#glyph-0-10" x="206.822" y="146.616"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-33" x="216.915" y="146.616"/>
-<use xlink:href="#glyph-0-2" x="223.98" y="146.616"/>
-<use xlink:href="#glyph-0-15" x="228.488" y="146.616"/>
+<use xlink:href="#glyph-0-33" x="213.905" y="146.616"/>
+<use xlink:href="#glyph-0-2" x="220.971" y="146.616"/>
+<use xlink:href="#glyph-0-15" x="225.478" y="146.616"/>
 </g>
 </svg>

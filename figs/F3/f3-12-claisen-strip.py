@@ -4,6 +4,8 @@ from _f3_12 import coa, takes
 from _f3_kit import CODE, Mol, Part, card, dots, f, inch, push  # noqa: F401
 from bhb.figlib import figure
 
+PANELS = 4
+
 
 @figure("f3-12-claisen-strip",
     size=(5.29, 3.5),

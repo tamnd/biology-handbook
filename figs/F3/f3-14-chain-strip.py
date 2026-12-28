@@ -4,6 +4,8 @@ from _f3_14 import rad, span
 from _f3_kit import CODE, card, chem, inch, lines  # noqa: F401
 from bhb.figlib import figure
 
+PANELS = 4
+
 
 @figure("f3-14-chain-strip",
     size=(5.29, 2.3),

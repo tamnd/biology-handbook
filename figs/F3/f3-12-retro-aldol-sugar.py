@@ -4,6 +4,8 @@ from _f3_12 import bisphosphate, dhap, enediol, triose
 from _f3_kit import CODE, Mol, dots, f, go, inch, lines, push  # noqa: F401
 from bhb.figlib import figure
 
+PANELS = 5
+
 
 @figure("f3-12-retro-aldol-sugar",
     size=(5.29, 3.6),
@@ -37,8 +39,8 @@ def retro_aldol_sugar(c):
     c.text(m["C4"] - (0.48, 0), "beta", pos="left", gap=0, color="accent")
     n = Mol(c, m["HX"] + (0.27, -0.24), "D1:B 0,0", base="dna")
     q = n.lone("D1", 120, color="accent")
-    push(c, q + (-0.01, 0.04), m["HX"] + (0.09, 0.01), bend=0.07)
-    push(c, m.mid("O4", "HX", 0.55) + (0, 0.04), m["O4"] + (0.02, 0.1), bend=0.08)
+    push(c, q + (-0.03, 0.035), m["HX"] + (0.045, -0.085), bend=0.04)
+    push(c, m.mid("O4", "HX", 0.55) + (0, 0.04), m["O4"] + (0.02, 0.1), bend=-0.08)
     m = bisphosphate(c, (2.3, top), o4="O-", far=1.5)
     q = m.lone("O4", 270, color="accent")
     dots(c, m["O4"] + (0.17, -0.01), 0)

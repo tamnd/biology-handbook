@@ -4,6 +4,8 @@ from _f3_11 import acyl, comes, halfstep
 from _f3_kit import CODE, Mol, inch  # noqa: F401
 from bhb.figlib import figure
 
+PANELS = 4
+
 
 @figure("f3-11-acyl-mechanism-strip",
     size=(5.29, 2.2),
