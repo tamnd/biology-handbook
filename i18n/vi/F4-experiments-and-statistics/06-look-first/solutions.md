@@ -66,11 +66,11 @@ Tám trong chín giá trị nằm giữa 8 và 12, nên đám có phần giữa 
 :::
 
 ::: answer exr:f4-06-five-number
-Tóm tắt năm số là 3, 5, 8, 11.5, 20. Độ trải của nửa giữa là 11.5 trừ 5, tức 6.5.
+Tóm tắt năm số là 3, 5, 8, 11,5, 20. Độ trải của nửa giữa là 11,5 trừ 5, tức 6,5.
 :::
 
 ::: solution exr:f4-06-five-number
-Theo thứ tự chín giá trị là 3, 5, 5, 6, 8, 9, 11, 12, 20. Trung vị là cái thứ năm, 8. Nửa dưới là 3, 5, 5, 6, có trung vị là trung bình của 5 và 5, nên tứ phân vị dưới là 5. Nửa trên là 9, 11, 12, 20, có trung vị là trung bình của 11 và 12, nên tứ phân vị trên là 11.5. Nhỏ nhất là 3 và lớn nhất là 20, cho tóm tắt 3, 5, 8, 11.5, 20, và nửa giữa chạy từ 5 đến 11.5, một độ trải 6.5.
+Theo thứ tự chín giá trị là 3, 5, 5, 6, 8, 9, 11, 12, 20. Trung vị là cái thứ năm, 8. Nửa dưới là 3, 5, 5, 6, có trung vị là trung bình của 5 và 5, nên tứ phân vị dưới là 5. Nửa trên là 9, 11, 12, 20, có trung vị là trung bình của 11 và 12, nên tứ phân vị trên là 11,5. Nhỏ nhất là 3 và lớn nhất là 20, cho tóm tắt 3, 5, 8, 11,5, 20, và nửa giữa chạy từ 5 đến 11,5, một độ trải 6,5.
 :::
 
 ::: answer exr:f4-06-name-box-parts
@@ -82,11 +82,11 @@ Hộp trải từ tứ phân vị dưới đến tứ phân vị trên, nên nó
 :::
 
 ::: answer exr:f4-06-median-vs-mean
-1. Trung bình khoảng 10.4 và trung vị là 6. 2. Trung vị, vì số đọc 40 là một giá trị xa kéo trung bình khỏi khối lớn. 3. Không có 40 thì trung bình của sáu số kia là 5.5 và trung vị của chúng là 5.5, nên trung bình dịch một quãng dài, từ 10.4 xuống 5.5, trong khi trung vị gần như không dịch, từ 6 xuống 5.5.
+1. Trung bình khoảng 10,4 và trung vị là 6. 2. Trung vị, vì số đọc 40 là một giá trị xa kéo trung bình khỏi khối lớn. 3. Không có 40 thì trung bình của sáu số kia là 5,5 và trung vị của chúng là 5,5, nên trung bình dịch một quãng dài, từ 10,4 xuống 5,5, trong khi trung vị gần như không dịch, từ 6 xuống 5,5.
 :::
 
 ::: solution exr:f4-06-median-vs-mean
-1. Bảy giá trị cộng lại thành 73, nên trung bình khoảng 10.4; theo thứ tự cái ở giữa của bảy là cái thứ tư, 6, trung vị. 2. Sáu trong bảy số đọc nằm giữa 4 và 7, nên một phần giữa là 6 mô tả nhóm còn một phần giữa là 10.4 không mô tả cái nào trong nhóm; trung vị là cách đo tốt hơn vì một số đọc 40 không kéo được nó. 3. Bỏ 40 còn lại 4, 5, 5, 6, 6, 7, có trung bình là 5.5 và trung vị là 5.5. Trung bình rơi từ 10.4 xuống 5.5 khi số đọc lẻ ra đi, trong khi trung vị thay đổi gần như không đáng kể, điều cho thấy một giá trị xa kéo trung bình mà không kéo trung vị.
+1. Bảy giá trị cộng lại thành 73, nên trung bình khoảng 10,4; theo thứ tự cái ở giữa của bảy là cái thứ tư, 6, trung vị. 2. Sáu trong bảy số đọc nằm giữa 4 và 7, nên một phần giữa là 6 mô tả nhóm còn một phần giữa là 10,4 không mô tả cái nào trong nhóm; trung vị là cách đo tốt hơn vì một số đọc 40 không kéo được nó. 3. Bỏ 40 còn lại 4, 5, 5, 6, 6, 7, có trung bình là 5,5 và trung vị là 5,5. Trung bình rơi từ 10,4 xuống 5,5 khi số đọc lẻ ra đi, trong khi trung vị thay đổi gần như không đáng kể, điều cho thấy một giá trị xa kéo trung bình mà không kéo trung vị.
 :::
 
 ::: answer exr:f4-06-bar-hides

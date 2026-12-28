@@ -10,7 +10,7 @@ reviewed_by: ""
 
 1. Phép thử hoán vị tự làm thước đo bằng cách xáo dữ liệu, và nó không dựa vào đường cong có tên nào. Vì sao bạn nghĩ các đường cong có tên, như cái đứng sau phép kiểm định t của Chương 11, lại được dạy trước suốt phần lớn thế kỉ qua, khi cú xáo dễ theo dõi hơn? Hãy nghĩ về cái giá tính mỗi cái bằng tay.
 2. Chương coi một kết quả là bằng chứng theo nó hiếm tới đâu dưới lời khẳng định rằng xử lí chẳng làm gì. Hiếm có giống như quan trọng không? Một khoảng cách có thể hiếm dưới lời khẳng định tẻ nhạt mà vẫn quá nhỏ để đáng kể ngoài đồng. Hãy nói bạn sẽ tách hai điều đó ra sao.
-3. Giá trị p nhỏ nhất mà ba chọi ba có thể cho là một trong hai mươi. Một số ngành vạch một lằn tại 0.05 và gọi một kết quả dưới nó là đáng báo cáo. Điều gì hỏng nếu bạn coi lằn đó như một bức tường, với 0.049 ở một bên và 0.051 ở bên kia? Phép thử hoán vị, nơi giá trị p là một phép đếm các lần chia, giúp bạn thấy cái lằn đúng bản chất của nó ra sao?
+3. Giá trị p nhỏ nhất mà ba chọi ba có thể cho là một trong hai mươi. Một số ngành vạch một lằn tại 0,05 và gọi một kết quả dưới nó là đáng báo cáo. Điều gì hỏng nếu bạn coi lằn đó như một bức tường, với 0,049 ở một bên và 0,051 ở bên kia? Phép thử hoán vị, nơi giá trị p là một phép đếm các lần chia, giúp bạn thấy cái lằn đúng bản chất của nó ra sao?
 
 Một điều để thử với một bộ bài: chia sáu lá bài, gọi ba lá là xử lí và ba là đối chứng theo chất của chúng, và đọc ra một hiệu của các giá trị mặt. Trộn lại và chia lần nữa, hai mươi lần, và đếm các hiệu. Bạn sẽ dựng một phân bố không bằng tay và cảm nhận phần lớn lần chia rơi gần giữa ra sao.
 

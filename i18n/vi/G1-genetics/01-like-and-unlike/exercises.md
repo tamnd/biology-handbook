@@ -49,10 +49,10 @@ Một người trồng ghi lại trọng lượng hạt trung bình, cùng đơn
 
 | Thí nghiệm | cha mẹ được gieo | trọng lượng trung bình của đời con |
 | --- | --- | --- |
-| Bên trong một dòng thuần chủng | những hạt nặng nhất | 40.2 |
-| Bên trong một dòng thuần chủng | những hạt nhẹ nhất | 39.8 |
-| Toàn bộ hỗn hợp cửa hàng | những hạt nặng nhất | 45.1 |
-| Toàn bộ hỗn hợp cửa hàng | tất cả các hạt | 40.0 |
+| Bên trong một dòng thuần chủng | những hạt nặng nhất | 40,2 |
+| Bên trong một dòng thuần chủng | những hạt nhẹ nhất | 39,8 |
+| Toàn bộ hỗn hợp cửa hàng | những hạt nặng nhất | 45,1 |
+| Toàn bộ hỗn hợp cửa hàng | tất cả các hạt | 40,0 |
 
 1. Trong thí nghiệm nào chọn những hạt nặng đã dịch chuyển trung bình, và trong thí nghiệm nào thì không?
 2. Hãy giải thích sự khác biệt bằng ý tưởng biến dị di truyền.

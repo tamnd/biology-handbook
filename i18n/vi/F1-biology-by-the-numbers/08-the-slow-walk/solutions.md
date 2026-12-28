@@ -217,5 +217,5 @@ Giữ cả ba thời gian cho mỗi cái ly, không chỉ trung bình: độ tr�
 :::
 
 ::: answer exr:f1-08-food-colour-lab
-Một kết quả mẫu: trong \qty{4}{cm} nước, mỗi ly một giọt. Mép sắc bò khoảng một xentimét ở ly lạnh trong 9, 11 và \qty{12}{min}, và ở ly ấm trong 4, 5 và \qty{6}{min}, nên ly ấm lan nhanh khoảng gấp đôi, đâu đó giữa 1.5 và 3 lần. Dòng chảy khó dừng nhất đến từ giọt rơi và từ nước ấm ấm hơn ở đáy; cái bò chậm và đều của mép là khuếch tán, còn các dải nhanh bắn ngang qua trong vài giây là dòng chảy.
+Một kết quả mẫu: trong \qty{4}{cm} nước, mỗi ly một giọt. Mép sắc bò khoảng một xentimét ở ly lạnh trong 9, 11 và \qty{12}{min}, và ở ly ấm trong 4, 5 và \qty{6}{min}, nên ly ấm lan nhanh khoảng gấp đôi, đâu đó giữa 1,5 và 3 lần. Dòng chảy khó dừng nhất đến từ giọt rơi và từ nước ấm ấm hơn ở đáy; cái bò chậm và đều của mép là khuếch tán, còn các dải nhanh bắn ngang qua trong vài giây là dòng chảy.
 :::

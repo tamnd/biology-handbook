@@ -14,7 +14,7 @@ Dấu hiệu cảnh báo là một số đếm kì vọng nhỏ, không phải m
 Kiểm định khi bình phương dựa vào một xấp xỉ đúng khi các số đếm lớn. Quy tắc làm việc là mọi số đếm kì vọng nên là 5 trở lên. Khi một số đếm kì vọng rơi dưới 5, đường cong khi bình phương cho một giá trị p không đáng tin, và một kiểm định chính xác nên được dùng thay cho nó.
 :::
 
-Tại sao là 5, và tại sao là số đếm kì vọng? Đường cong khi bình phương là giới hạn mà phân bố thật của thống kê tiến tới khi các số đếm lớn lên. Xa giới hạn đó, với một ô chỉ kì vọng hai hay ba, các bước thật giữa các số đếm khả dĩ thì thô, và đường cong trơn cắt góc. Một ô có thể kì vọng một phân số như 1.2, điều không một phép thử đơn lẻ nào có thể cho, thế mà đường cong xử lí thống kê như thể mọi giá trị đều đạt tới được. Số đếm quan sát có thể lớn trong khi số đếm kì vọng nhỏ; chính số đếm kì vọng, cái mà xấp xỉ được dựng quanh, là cái quyết định.
+Tại sao là 5, và tại sao là số đếm kì vọng? Đường cong khi bình phương là giới hạn mà phân bố thật của thống kê tiến tới khi các số đếm lớn lên. Xa giới hạn đó, với một ô chỉ kì vọng hai hay ba, các bước thật giữa các số đếm khả dĩ thì thô, và đường cong trơn cắt góc. Một ô có thể kì vọng một phân số như 1,2, điều không một phép thử đơn lẻ nào có thể cho, thế mà đường cong xử lí thống kê như thể mọi giá trị đều đạt tới được. Số đếm quan sát có thể lớn trong khi số đếm kì vọng nhỏ; chính số đếm kì vọng, cái mà xấp xỉ được dựng quanh, là cái quyết định.
 
 ::: example ex:f4-12-small (Một bảng quá mỏng cho đường cong)
 Một nghiên cứu thí điểm điều trị 12 con vật và để 8 con không điều trị, và ghi sự sống sót. Ba con chết tổng cộng, số còn lại sống. Các tổng hàng là 12 và 8, các tổng cột là 17 sống và 3 chết, tổng chung là 20. Số đếm kì vọng cho được điều trị và chết là

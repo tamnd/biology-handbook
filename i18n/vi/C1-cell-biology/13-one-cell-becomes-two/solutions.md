@@ -113,11 +113,11 @@ $T = 2/0.05 = \qty{40}{h}$. Rễ này phân chia chậm hơn: một chỉ số n
 :::
 
 ::: answer exr:two-roots
-1. A khoảng 0.10, B khoảng 0.04. 2. A khoảng \qty{20}{h}, B khoảng \qty{50}{h}. 3. A, vì chỉ số của nó cao hơn.
+1. A khoảng 0,10, B khoảng 0,04. 2. A khoảng \qty{20}{h}, B khoảng \qty{50}{h}. 3. A, vì chỉ số của nó cao hơn.
 :::
 
 ::: solution exr:two-roots
-1. Đọc các trung bình từ biểu đồ: A gần 0.10, B gần 0.04.
+1. Đọc các trung bình từ biểu đồ: A gần 0,10, B gần 0,04.
 2. $T = t_M/f$: với A, $2/0.10 = \qty{20}{h}$; với B, $2/0.04 = \qty{50}{h}$.
 3. A nhanh hơn. Một chỉ số nguyên phân cao hơn nghĩa là nguyên phân chiếm một phần lớn hơn của chu kì, và vì nguyên phân là cùng \qty{2}{h} ở cả hai, chu kì phải ngắn hơn. Bạn có thể nói điều này từ chỉ số trước khi chia.
 :::
@@ -170,7 +170,7 @@ Các chữ cái đánh dấu cực, sợi chạy từ một cực tới một nh
 :::
 
 ::: answer exr:onion-count
-1. Chóp 1 khoảng 0.152, chóp 2 khoảng 0.128. 2. Kì đầu; nó là kì dài nhất trong các kì nguyên phân. 3. Khoảng \qty{14}{h}.
+1. Chóp 1 khoảng 0,152, chóp 2 khoảng 0,128. 2. Kì đầu; nó là kì dài nhất trong các kì nguyên phân. 3. Khoảng \qty{14}{h}.
 :::
 
 ::: solution exr:onion-count
@@ -184,13 +184,13 @@ Phần thật ở cuối chu kì là $2^{t/T}-1$. Hãy so sánh nó với $t/T$ 
 :::
 
 ::: answer exr:growing-correction
-2. Với $t/T = 0.1$ phần thật khoảng 0.072, và với $0.05$ khoảng 0.035; cả hai đều dưới $t/T$ đơn giản. 3. Quy tắc đơn giản nói chu kì quá cao khoảng 40 phần trăm: nó làm chu kì trông quá dài.
+2. Với $t/T = 0.1$ phần thật khoảng 0,072, và với $0.05$ khoảng 0,035; cả hai đều dưới $t/T$ đơn giản. 3. Quy tắc đơn giản nói chu kì quá cao khoảng 40 phần trăm: nó làm chu kì trông quá dài.
 :::
 
 ::: solution exr:growing-correction
 1. Phần thật hơi dưới $t/T$, vì các tế bào trẻ lấn át các tế bào ở nguyên phân muộn.
 2. $2^{0.1}-1 = 0.072$ so với $0.1$ đơn giản, và $2^{0.05}-1 = 0.035$ so với $0.05$, nên khoảng cách tăng theo tỉ số.
-3. Với nguyên phân là một phần mười của chu kì phần thật là 0.072, nên quy tắc đơn giản cho $T = t/0.072 = 13.9\,t$, trong khi chu kì thật là $t/0.1 = 10\,t$. Ước lượng quá dài khoảng 40 phần trăm. Quy tắc đơn giản luôn làm một chu kì trông quá dài, vì nó đọc pha cuối chu kì là hiếm hơn mức đáng lẽ.
+3. Với nguyên phân là một phần mười của chu kì phần thật là 0,072, nên quy tắc đơn giản cho $T = t/0.072 = 13.9\,t$, trong khi chu kì thật là $t/0.1 = 10\,t$. Ước lượng quá dài khoảng 40 phần trăm. Quy tắc đơn giản luôn làm một chu kì trông quá dài, vì nó đọc pha cuối chu kì là hiếm hơn mức đáng lẽ.
 :::
 
 ::: hint exr:film-a-division

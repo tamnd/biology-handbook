@@ -21,7 +21,7 @@ Một phép lai dự đoán một chia một trên một của cây cao và cây
 
 1. Tính thống kê khi bình phương.
 2. Nói kiểm định có bao nhiêu bậc tự do.
-3. Nói thống kê nằm trên hay dưới mốc 3.84, và điều đó nghĩa gì cho quy tắc một trên một.
+3. Nói thống kê nằm trên hay dưới mốc 3,84, và điều đó nghĩa gì cho quy tắc một trên một.
 :::
 
 ::: exercise exr:f4-12-read-table {level=1 kind=data}
@@ -53,7 +53,7 @@ Một phép lai hai cặp tính trạng dự đoán một chia chín trên ba tr
 
 1. Tính thống kê khi bình phương, từng số hạng một.
 2. Nói kiểm định có bao nhiêu bậc tự do.
-3. Mốc 0.05 cho ba bậc tự do là 7.81. Nói các số đếm có khớp với quy tắc chín trên ba trên ba trên một không.
+3. Mốc 0,05 cho ba bậc tự do là 7,81. Nói các số đếm có khớp với quy tắc chín trên ba trên ba trên một không.
 :::
 
 ::: exercise exr:f4-12-drug-table {level=2 kind=computation}
@@ -61,14 +61,14 @@ Một thử nghiệm vắc-xin cho bảng hai nhân hai này. Các con vật đ�
 
 1. Tính các tổng hàng, các tổng cột và tổng chung.
 2. Tính bốn số đếm kì vọng theo không liên kết, và thống kê khi bình phương.
-3. Với một bậc tự do và mốc 3.84, nói vắc-xin có liên kết với nhiễm không, và cho tỉ lệ nhiễm trong mỗi nhánh.
+3. Với một bậc tự do và mốc 3,84, nói vắc-xin có liên kết với nhiễm không, và cho tỉ lệ nhiễm trong mỗi nhánh.
 :::
 
 ::: exercise exr:f4-12-sample-size {level=2 kind=estimation}
 Một tỉ lệ gần một nửa, nên sai số chuẩn của nó khoảng $\sqrt{0.25 / n}$.
 
-1. Ước lượng cỡ mẫu cần cho một sai số chuẩn gần 0.05.
-2. Ước lượng cỡ mẫu cần cho một sai số chuẩn gần 0.025.
+1. Ước lượng cỡ mẫu cần cho một sai số chuẩn gần 0,05.
+2. Ước lượng cỡ mẫu cần cho một sai số chuẩn gần 0,025.
 3. Nói hai đáp án cho thấy gì về việc sai số chuẩn giảm nhanh thế nào khi mẫu lớn lên.
 :::
 
@@ -81,7 +81,7 @@ Tử số của sai số chuẩn của một tỉ lệ là $\hat{p}(1 - \hat{p})
 :::
 
 ::: exercise exr:f4-12-link-not-cause {level=2 kind=context}
-Một khảo sát 1000 người thấy việc uống cà phê và một bệnh nào đó liên kết, với một thống kê khi bình phương xa vượt mốc 0.05.
+Một khảo sát 1000 người thấy việc uống cà phê và một bệnh nào đó liên kết, với một thống kê khi bình phương xa vượt mốc 0,05.
 
 1. Nói giá trị p nhỏ có cho bạn biết gì về cà phê và bệnh.
 2. Nói nó không cho bạn biết gì, và gọi tên một lí do hai cái có thể liên kết mà không cái nào gây ra cái kia.
@@ -109,7 +109,7 @@ Thu một tập số đếm của riêng bạn: mặt tiếp đất của 60 đ�
 
 1. Nêu tỉ lệ bạn sẽ kì vọng trong mỗi nhóm nếu không có gì đáng chú ý xảy ra, và các số đếm tỉ lệ đó dự đoán.
 2. Ghi các số đếm quan sát của bạn và tính thống kê khi bình phương so với các số đếm kì vọng.
-3. Cho bậc tự do, so thống kê với mốc 0.05 đúng, và viết hai hoặc ba câu về việc các số đếm của bạn có khớp với tỉ lệ kì vọng không.
+3. Cho bậc tự do, so thống kê với mốc 0,05 đúng, và viết hai hoặc ba câu về việc các số đếm của bạn có khớp với tỉ lệ kì vọng không.
 :::
 
 ::: exercise exr:f4-12-critique {level=3 kind=context}

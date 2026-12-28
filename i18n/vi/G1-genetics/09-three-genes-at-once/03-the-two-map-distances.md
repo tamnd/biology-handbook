@@ -27,5 +27,5 @@ Vì sao các lớp trao đổi chéo kép được tính vào thể tái tổ h�
 :::
 
 ::: check chk:g1-09-add-up
-Hai khoảng ra 10 và 20 đơn vị bản đồ. Một học sinh đo $a$ và $b$ trực tiếp, như một đôi, và ra 27.6 đơn vị bản đồ, không phải 30. Học sinh sai, hay có điều gì khác đang xảy ra? (Bạn sẽ trả lời đầy đủ ở phần sau.)
+Hai khoảng ra 10 và 20 đơn vị bản đồ. Một học sinh đo $a$ và $b$ trực tiếp, như một đôi, và ra 27,6 đơn vị bản đồ, không phải 30. Học sinh sai, hay có điều gì khác đang xảy ra? (Bạn sẽ trả lời đầy đủ ở phần sau.)
 :::

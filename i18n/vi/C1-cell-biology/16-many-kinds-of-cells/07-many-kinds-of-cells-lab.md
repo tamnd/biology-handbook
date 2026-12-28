@@ -72,7 +72,7 @@ Thời gian giữa hai lần phân chia của một tế bào gốc máu ở b�
 :::
 
 ::: check chk:c1-16-per-year
-Một tế bào gốc máu của chuột phân chia khoảng mỗi 2.5 tuần một lần. Trong một năm đó là khoảng bao nhiêu lần? Làm như vậy cho người ở 40 tuần.
+Một tế bào gốc máu của chuột phân chia khoảng mỗi 2,5 tuần một lần. Trong một năm đó là khoảng bao nhiêu lần? Làm như vậy cho người ở 40 tuần.
 :::
 
 ::: check chk:c1-16-lifetime-divisions

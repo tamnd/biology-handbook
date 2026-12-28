@@ -20,9 +20,9 @@ Một **bảng liên hợp** xếp một tập cá thể theo hai cách phân nh
 Thử nghiệm thuốc dưới dạng một bảng hai nhân hai. Các hàng là nhánh điều trị, các cột là kết cục. Các ô trong là các số đếm, cột bên phải và hàng dưới cùng là các tổng lề, và góc là tổng chung của 100 con vật.
 :::
 
-Đọc bảng trước khi kiểm định nó. Trong hàng được điều trị, 45 trong 50 sống, một tỉ lệ sống sót 0.90. Trong hàng không điều trị, 30 trong 50 sống, một tỉ lệ 0.60. Hai tỉ lệ khác nhau, điều này gợi ý một liên kết. Nhưng một khác biệt về tỉ lệ là điều đôi khi bạn sẽ thấy từ ngẫu nhiên ngay cả khi không có liên kết nào, như một đồng xu tung cho những chuỗi mặt ngửa. Mắt không thể phân biệt một liên kết thật với một dao động ngẫu nhiên. Bạn cần kì vọng theo không liên kết, rồi thống kê khi bình phương để cân khoảng chênh.
+Đọc bảng trước khi kiểm định nó. Trong hàng được điều trị, 45 trong 50 sống, một tỉ lệ sống sót 0,90. Trong hàng không điều trị, 30 trong 50 sống, một tỉ lệ 0,60. Hai tỉ lệ khác nhau, điều này gợi ý một liên kết. Nhưng một khác biệt về tỉ lệ là điều đôi khi bạn sẽ thấy từ ngẫu nhiên ngay cả khi không có liên kết nào, như một đồng xu tung cho những chuỗi mặt ngửa. Mắt không thể phân biệt một liên kết thật với một dao động ngẫu nhiên. Bạn cần kì vọng theo không liên kết, rồi thống kê khi bình phương để cân khoảng chênh.
 
-Đây là ý tưởng cho ra kì vọng. Nếu điều trị không ảnh hưởng gì đến sự sống sót, thì tỉ lệ sống sót nên như nhau trong cả hai nhánh, và bằng tỉ lệ chung. Qua tất cả 100 con vật, 75 con sống, một tỉ lệ 0.75. Theo không liên kết, 0.75 đó nên giữ trong nhánh được điều trị và trong nhánh không điều trị như nhau. Nên nhánh được điều trị, với 50 con vật, sẽ được kì vọng cho $0.75 \times 50 = 37.5$ con sống, và nhánh không điều trị cũng vậy. Số đếm kì vọng trong một ô là tỉ lệ chung cho cột của nó, nhân với cỡ của hàng của nó.
+Đây là ý tưởng cho ra kì vọng. Nếu điều trị không ảnh hưởng gì đến sự sống sót, thì tỉ lệ sống sót nên như nhau trong cả hai nhánh, và bằng tỉ lệ chung. Qua tất cả 100 con vật, 75 con sống, một tỉ lệ 0,75. Theo không liên kết, 0,75 đó nên giữ trong nhánh được điều trị và trong nhánh không điều trị như nhau. Nên nhánh được điều trị, với 50 con vật, sẽ được kì vọng cho $0.75 \times 50 = 37.5$ con sống, và nhánh không điều trị cũng vậy. Số đếm kì vọng trong một ô là tỉ lệ chung cho cột của nó, nhân với cỡ của hàng của nó.
 
 Quy tắc đó có một dạng gọn. Tỉ lệ chung cho một cột là tổng cột chia cho tổng chung. Nhân với tổng hàng, số đếm kì vọng trong một ô là tổng hàng nhân tổng cột, chia cho tổng chung.
 
@@ -38,7 +38,7 @@ $$ E = \frac{50 \times 75}{100} = 37.5. $$
 Các ô khác theo cùng cách: được điều trị và chết, $50 \times 25 / 100 = 12.5$; không điều trị và sống, $50 \times 75 / 100 = 37.5$; không điều trị và chết, $50 \times 25 / 100 = 12.5$. Bốn số đếm kì vọng giữ cả hai lề: các hàng vẫn cộng về 50 và 50, các cột vẫn cộng về 75 và 25. Lưu ý một số đếm kì vọng không nhất thiết là một số nguyên, dù mọi số đếm quan sát thì là.
 :::
 
-Các số đếm quan sát là 45, 5, 30, 20. Các số đếm kì vọng theo không liên kết là 37.5, 12.5, 37.5, 12.5. Nhánh được điều trị cho nhiều con sống hơn điều không liên kết sẽ cho, và nhánh không điều trị thì ít hơn. Những khoảng chênh đó có lớn hơn điều ngẫu nhiên tạo ra không là việc của mục tiếp, nơi chạy thống kê khi bình phương qua bảng.
+Các số đếm quan sát là 45, 5, 30, 20. Các số đếm kì vọng theo không liên kết là 37,5, 12,5, 37,5, 12,5. Nhánh được điều trị cho nhiều con sống hơn điều không liên kết sẽ cho, và nhánh không điều trị thì ít hơn. Những khoảng chênh đó có lớn hơn điều ngẫu nhiên tạo ra không là việc của mục tiếp, nơi chạy thống kê khi bình phương qua bảng.
 
 ::: check chk:f4-12-expected
 Một bảng ghi 60 con côn trùng đực và 40 con cái, mỗi con có cánh hoặc không cánh. Qua tất cả 100 con, 70 con có cánh. Theo không liên kết giữa giới tính và dạng cánh, bạn sẽ kì vọng bao nhiêu con đực có cánh? Dùng tổng hàng cho đực, tổng cột cho có cánh, và tổng chung.

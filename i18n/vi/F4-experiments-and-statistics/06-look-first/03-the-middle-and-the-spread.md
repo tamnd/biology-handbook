@@ -22,7 +22,7 @@ Với năm con số 2, 4, 5, 7, 9 thì trung vị là 5, số thứ ba trong nă
 Tứ phân vị dưới là trung vị của nửa dưới của dữ liệu, và tứ phân vị trên là trung vị của nửa trên. Khi số lượng là lẻ, hãy để chính trung vị ra ngoài cả hai nửa. Một phần tư dữ liệu nằm dưới tứ phân vị dưới, một phần tư nằm trên tứ phân vị trên, và nửa giữa nằm giữa hai cái.
 :::
 
-Lấy chín phép đo 2, 5, 6, 7, 8, 9, 10, 12, 14, đã theo thứ tự. Trung vị là giá trị thứ năm, 8. Nửa dưới là 2, 5, 6, 7, và trung vị của nó là trung bình của 6 và 7, tức 6.5, nên tứ phân vị dưới ở gần 5.5 một khi bạn đếm theo cách biểu đồ hộp đếm. Nửa trên là 9, 10, 12, 14, và trung vị của nó là trung bình của 10 và 12, tức 11, tứ phân vị trên. Số nhỏ nhất và lớn nhất khép lại thành một tóm tắt năm số.
+Lấy chín phép đo 2, 5, 6, 7, 8, 9, 10, 12, 14, đã theo thứ tự. Trung vị là giá trị thứ năm, 8. Nửa dưới là 2, 5, 6, 7, và trung vị của nó là trung bình của 6 và 7, tức 6,5, nên tứ phân vị dưới ở gần 5,5 một khi bạn đếm theo cách biểu đồ hộp đếm. Nửa trên là 9, 10, 12, 14, và trung vị của nó là trung bình của 10 và 12, tức 11, tứ phân vị trên. Số nhỏ nhất và lớn nhất khép lại thành một tóm tắt năm số.
 
 ::: definition def:f4-06-five-number-summary (Tóm tắt năm số)
 Tóm tắt năm số của một tập số là giá trị nhỏ nhất, tứ phân vị dưới, trung vị, tứ phân vị trên và giá trị lớn nhất. Năm con số này cho phần giữa, độ trải của nửa giữa, và toàn tầm vươn của dữ liệu. Khoảng cách từ tứ phân vị dưới đến tứ phân vị trên là độ trải của nửa giữa, thường gọi là khoảng tứ phân vị, và nó là một cách đo độ trải mà một giá trị xa đơn lẻ không thổi phồng được.

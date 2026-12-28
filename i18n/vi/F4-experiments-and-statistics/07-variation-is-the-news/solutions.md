@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:f4-07-ready
 1. Trung bình là $(8 + 9 + 10 + 11 + 12)/5 = 50/5 = 10$.
 2. Bình phương một số là nhân nó với chính nó. Bình phương của một số âm là dương, vì âm nhân âm là dương, nên $(-3)^2 = 9$.
-3. Căn bậc hai của 9 là 3. Căn bậc hai của 2 vào khoảng 1.41.
+3. Căn bậc hai của 9 là 3. Căn bậc hai của 2 vào khoảng 1,41.
 4. Một chiều dài tính bằng xentimét. Một chiều dài nhân một chiều dài tính bằng xentimét vuông, đơn vị của một diện tích.
 5. Trung bình của một nghìn con chuột nằm gần khối lượng trung bình thật hơn, vì một mẫu lớn không thể lệch xa do may, trong khi một mẫu nhỏ mười con có thể rơi cách xa sự thật chỉ do rút mẫu.
 :::

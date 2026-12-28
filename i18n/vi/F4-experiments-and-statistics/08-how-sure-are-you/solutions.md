@@ -103,7 +103,7 @@ Căn của 64 là 8, nên sai số chuẩn là $\qty{8}{mg} / 8 = \qty{1}{mg}$. 
 :::
 
 ::: solution exr:f4-08-pseudo-se
-1. Các đơn vị độc lập là 3 con chuột, không phải 300 lần đọc, vốn là các lần đo lặp của cùng những đơn vị. 2. Dùng 300 đặt một căn khoảng 17 dưới mẫu số thay vì một căn khoảng 1.7, nên sai số chuẩn ra nhỏ hơn thực tế khoảng mười lần, và trung bình trông chắc hơn nhiều so với thực. Đây là sự giả lặp của Chương 4. 3. Tóm tắt mỗi con chuột bằng trung bình của 100 lần đọc của nó, cho ba con số, rồi tính độ lệch chuẩn của ba con số ấy và chia cho căn của 3.
+1. Các đơn vị độc lập là 3 con chuột, không phải 300 lần đọc, vốn là các lần đo lặp của cùng những đơn vị. 2. Dùng 300 đặt một căn khoảng 17 dưới mẫu số thay vì một căn khoảng 1,7, nên sai số chuẩn ra nhỏ hơn thực tế khoảng mười lần, và trung bình trông chắc hơn nhiều so với thực. Đây là sự giả lặp của Chương 4. 3. Tóm tắt mỗi con chuột bằng trung bình của 100 lần đọc của nó, cho ba con số, rồi tính độ lệch chuẩn của ba con số ấy và chia cho căn của 3.
 :::
 
 ::: hint exr:f4-08-two-studies
@@ -111,11 +111,11 @@ Hãy tính mỗi sai số chuẩn trước, là độ lệch chuẩn trên căn 
 :::
 
 ::: answer exr:f4-08-two-studies
-Nghiên cứu A: sai số chuẩn 0.2 phần trăm, khoảng 1.6 phần trăm đến 2.4 phần trăm. Nghiên cứu B: sai số chuẩn 0.04 phần trăm, khoảng 2.02 phần trăm đến 2.18 phần trăm. Các khoảng chồng nhau và mỗi cái chứa một giá trị gần trung bình kia, nên các nghiên cứu không bất đồng về trung bình thật. Các độ lệch chuẩn bằng nhau nói lá biến thiên như nhau ở cả hai; sai số chuẩn nhỏ hơn của Nghiên cứu B nói nó biết trung bình của nó tốt hơn nhiều.
+Nghiên cứu A: sai số chuẩn 0,2 phần trăm, khoảng 1,6 phần trăm đến 2,4 phần trăm. Nghiên cứu B: sai số chuẩn 0,04 phần trăm, khoảng 2,02 phần trăm đến 2,18 phần trăm. Các khoảng chồng nhau và mỗi cái chứa một giá trị gần trung bình kia, nên các nghiên cứu không bất đồng về trung bình thật. Các độ lệch chuẩn bằng nhau nói lá biến thiên như nhau ở cả hai; sai số chuẩn nhỏ hơn của Nghiên cứu B nói nó biết trung bình của nó tốt hơn nhiều.
 :::
 
 ::: solution exr:f4-08-two-studies
-1. Với Nghiên cứu A căn của 16 là 4, nên sai số chuẩn là $0.8 / 4 = 0.2$ phần trăm và khoảng là $2.0 \pm 0.4$, từ 1.6 phần trăm đến 2.4 phần trăm. Với Nghiên cứu B căn của 400 là 20, nên sai số chuẩn là $0.8 / 20 = 0.04$ phần trăm và khoảng là $2.1 \pm 0.08$, từ 2.02 phần trăm đến 2.18 phần trăm. 2. Khoảng rộng của Nghiên cứu A dễ dàng chứa 2.1 phần trăm, và hai dải chồng nhau, nên khoảng cách 0.1 phần trăm nằm gọn trong mức mà may rủi ở mẫu nhỏ có thể tạo ra: các nghiên cứu không bất đồng. 3. Người đọc sai khi đọc các độ lệch chuẩn bằng nhau thành khác nhau. Cả hai độ lệch chuẩn là 0.8 phần trăm, nên lá biến thiên cùng một mức ở cả hai; cái khác là sai số chuẩn, nhỏ hơn với Nghiên cứu B vì nó đo nhiều lá hơn hẳn.
+1. Với Nghiên cứu A căn của 16 là 4, nên sai số chuẩn là $0.8 / 4 = 0.2$ phần trăm và khoảng là $2.0 \pm 0.4$, từ 1,6 phần trăm đến 2,4 phần trăm. Với Nghiên cứu B căn của 400 là 20, nên sai số chuẩn là $0.8 / 20 = 0.04$ phần trăm và khoảng là $2.1 \pm 0.08$, từ 2,02 phần trăm đến 2,18 phần trăm. 2. Khoảng rộng của Nghiên cứu A dễ dàng chứa 2,1 phần trăm, và hai dải chồng nhau, nên khoảng cách 0,1 phần trăm nằm gọn trong mức mà may rủi ở mẫu nhỏ có thể tạo ra: các nghiên cứu không bất đồng. 3. Người đọc sai khi đọc các độ lệch chuẩn bằng nhau thành khác nhau. Cả hai độ lệch chuẩn là 0,8 phần trăm, nên lá biến thiên cùng một mức ở cả hai; cái khác là sai số chuẩn, nhỏ hơn với Nghiên cứu B vì nó đo nhiều lá hơn hẳn.
 :::
 
 ::: hint exr:f4-08-design-interval
@@ -127,5 +127,5 @@ Hãy biến khoảng bạn muốn thành sai số chuẩn bạn cần: nửa b�
 :::
 
 ::: solution exr:f4-08-design-interval
-1. Một nửa bề rộng \qty{1}{cm} ở hệ số nhân 2.0 nghĩa là một sai số chuẩn \qty{0.5}{cm}. Đặt $\qty{5}{cm} / \sqrt{n} = \qty{0.5}{cm}$ cho $\sqrt{n} = 10$, nên $n = 100$ cây. 2. Kế hoạch dựa trên độ tản mồi \qty{5}{cm} đại diện cho độ tản thật; nếu cỏ biến thiên nhiều hơn mồi cho thấy, sai số chuẩn sẽ lớn hơn và khoảng rộng hơn kế hoạch, nên bạn sẽ cần thêm cây. 3. Một cánh đồng có thể không chứa 100 cây của loài ấy, hoặc thời gian có thể cạn; khi đó bạn báo cáo trung bình với khoảng bạn thực sự đạt và nêu bề rộng của nó rõ ràng, thay vì giả vờ đạt bề rộng bạn muốn.
+1. Một nửa bề rộng \qty{1}{cm} ở hệ số nhân 2,0 nghĩa là một sai số chuẩn \qty{0.5}{cm}. Đặt $\qty{5}{cm} / \sqrt{n} = \qty{0.5}{cm}$ cho $\sqrt{n} = 10$, nên $n = 100$ cây. 2. Kế hoạch dựa trên độ tản mồi \qty{5}{cm} đại diện cho độ tản thật; nếu cỏ biến thiên nhiều hơn mồi cho thấy, sai số chuẩn sẽ lớn hơn và khoảng rộng hơn kế hoạch, nên bạn sẽ cần thêm cây. 3. Một cánh đồng có thể không chứa 100 cây của loài ấy, hoặc thời gian có thể cạn; khi đó bạn báo cáo trung bình với khoảng bạn thực sự đạt và nêu bề rộng của nó rõ ràng, thay vì giả vờ đạt bề rộng bạn muốn.
 :::

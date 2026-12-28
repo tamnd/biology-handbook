@@ -14,16 +14,16 @@ Gọi $k$ là số nhóm và $n$ tổng số số đo qua tất cả các nhóm.
 Ví dụ xuyên suốt có $k = 4$ nhóm và $n = 20$ cây tất cả. Trung bình bình phương giữa nhóm có $k - 1 = 3$ bậc tự do, đó là vì sao tổng bình phương giữa nhóm bằng 175 được chia cho 3. Trung bình bình phương trong nhóm có $n - k = 20 - 4 = 16$ bậc tự do, đó là vì sao tổng bình phương trong nhóm bằng 40 được chia cho 16. Hai số đếm cộng thành $3 + 16 = 19$, ít hơn hai mươi cây một, đúng như phải vậy.
 :::
 
-Với hai bậc tự do trong tay, F có một hình dạng đã biết khi các nhóm thật ra giống nhau. Hình dạng đó là phân bố F, và có một cái cho mỗi cặp bậc tự do. @fig:f4-13-f-distribution vẽ cái cho 3 và 16. Nó bắt đầu ở không, lên nhanh tới một bướu gần 0.3, và kéo lê thành một đuôi dài về bên phải. Đuôi dài đó kéo trung bình của nó lên gần một, khớp với cách đọc của phần trước: không có tác động của phân, hai độ trải cỡ bằng nhau và tỉ số của chúng cỡ một. Các giá trị xa ngoài đuôi phải là hiếm khi các nhóm giống nhau.
+Với hai bậc tự do trong tay, F có một hình dạng đã biết khi các nhóm thật ra giống nhau. Hình dạng đó là phân bố F, và có một cái cho mỗi cặp bậc tự do. @fig:f4-13-f-distribution vẽ cái cho 3 và 16. Nó bắt đầu ở không, lên nhanh tới một bướu gần 0,3, và kéo lê thành một đuôi dài về bên phải. Đuôi dài đó kéo trung bình của nó lên gần một, khớp với cách đọc của phần trước: không có tác động của phân, hai độ trải cỡ bằng nhau và tỉ số của chúng cỡ một. Các giá trị xa ngoài đuôi phải là hiếm khi các nhóm giống nhau.
 
 ::: figure fig:f4-13-f-distribution {fig=f4-13-f-distribution width=0.9 alt="Một đường cong trên hai trục: thống kê F và tần suất của nó, cho 3 và 16 bậc tự do. Đường cong bắt đầu ở không, lên nhanh tới một bướu gần không phẩy ba, rồi kéo thành một đuôi dài về bên phải và xuống gần không ở khoảng năm. Một vạch đứng nằm ở ba phẩy hai bốn, giá trị cắt ra năm trong một trăm trên cùng, và diện tích đuôi nhỏ phía ngoài nó được tô. Một mũi tên chạy ra ngoài bên phải thang, cạnh một nhãn ghi F quan sát bằng hai mươi ba, xa ngoài đuôi, nơi diện tích phía ngoài là tí xíu."}
-Phân bố F cho 3 và 16 bậc tự do, hình dạng của F khi các nhóm thật ra giống nhau. Phần đuôi được tô phía ngoài 3.24 chiếm năm trong một trăm diện tích. F quan sát bằng 23 nằm xa ngoài bên phải thang.
+Phân bố F cho 3 và 16 bậc tự do, hình dạng của F khi các nhóm thật ra giống nhau. Phần đuôi được tô phía ngoài 3,24 chiếm năm trong một trăm diện tích. F quan sát bằng 23 nằm xa ngoài bên phải thang.
 :::
 
 Giá trị p là diện tích của đuôi phải đó vượt quá F của bạn. Nó là cơ hội, nếu các nhóm thật ra giống nhau, của một F lớn bằng cái bạn có được hoặc lớn hơn. Một F lớn ngồi xa ngoài đuôi, cắt ra một diện tích tí xíu, và vậy cho một giá trị p nhỏ. Bạn đọc diện tích từ một bảng của phân bố F hoặc từ phần mềm, nhập vào với hai bậc tự do.
 
 ::: example ex:f4-13-the-p-value (Từ F tới một giá trị p)
-Với 3 và 16 bậc tự do, giá trị cắt ra năm phần trăm trên cùng của phân bố F là khoảng 3.24. Một F ở hoặc trên 3.24 sẽ được gọi là có ý nghĩa ở mức thường. Ví dụ xuyên suốt cho ra một F bằng 23, xa vượt 3.24 và xa ngoài đuôi, nên diện tích đuôi vượt quá nó là tí xíu, dưới hẳn một phần nghìn. Bốn loại phân khác nhau nhiều hơn biến thiên trong nhóm giải thích nổi, và kết quả là có ý nghĩa.
+Với 3 và 16 bậc tự do, giá trị cắt ra năm phần trăm trên cùng của phân bố F là khoảng 3,24. Một F ở hoặc trên 3,24 sẽ được gọi là có ý nghĩa ở mức thường. Ví dụ xuyên suốt cho ra một F bằng 23, xa vượt 3,24 và xa ngoài đuôi, nên diện tích đuôi vượt quá nó là tí xíu, dưới hẳn một phần nghìn. Bốn loại phân khác nhau nhiều hơn biến thiên trong nhóm giải thích nổi, và kết quả là có ý nghĩa.
 :::
 
 ::: check chk:f4-13-count-df

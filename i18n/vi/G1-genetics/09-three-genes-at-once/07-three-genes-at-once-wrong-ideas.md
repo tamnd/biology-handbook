@@ -25,9 +25,9 @@ Các lớp trao đổi chéo kép trông giống các lớp bố mẹ ở hai ge
 :::
 
 ::: misconception mis:g1-09-interference-blocks-all (Sự nhiễu nghĩa là một trao đổi chéo thứ hai không thể xảy ra gần trao đổi chéo thứ nhất)
-Từ "nhiễu" nghe có vẻ tuyệt đối, như thể một trao đổi chéo đóng cửa với một cái khác. Nó chỉ làm giảm cơ hội. Hệ số trùng hợp đo mức giảm đến đâu: $c = 1$ là không có nhiễu gì, $c = 0$ là chặn hoàn toàn, và các giá trị thật nằm giữa, như 0.6 trong phép lai đã làm. Một giá trị 0.6 nghĩa là 60 phần trăm số trao đổi chéo kép chờ đợi vẫn xuất hiện, không phải không có cái nào. @sec:interference-and-coincidence đặt con số giữa hai cực.
+Từ "nhiễu" nghe có vẻ tuyệt đối, như thể một trao đổi chéo đóng cửa với một cái khác. Nó chỉ làm giảm cơ hội. Hệ số trùng hợp đo mức giảm đến đâu: $c = 1$ là không có nhiễu gì, $c = 0$ là chặn hoàn toàn, và các giá trị thật nằm giữa, như 0,6 trong phép lai đã làm. Một giá trị 0,6 nghĩa là 60 phần trăm số trao đổi chéo kép chờ đợi vẫn xuất hiện, không phải không có cái nào. @sec:interference-and-coincidence đặt con số giữa hai cực.
 :::
 
 ::: misconception mis:g1-09-always-map-function (Bạn luôn phải đưa một tần số tái tổ hợp qua một hàm bản đồ)
-Các hàm bản đồ sửa một vấn đề thật, nên có vẻ an toàn nhất là dùng một cái mỗi lần. Với các gene gần nó hầu như không thay đổi gì, vì $r$ và $d$ gần bằng nhau ở đó, và nó có thể thêm độ chính xác giả. Một hàm bản đồ đáng dùng chỉ khi một khoảng cách đủ lớn để các trao đổi chéo bội cắn, cỡ trên 0.15 trở lên. Hãy dựng từ các khoảng ngắn nơi bạn có thể, và chỉ với tới Haldane hoặc Kosambi cho những đoạn dài. @sec:map-functions nói khi nào mỗi cái đáng dùng.
+Các hàm bản đồ sửa một vấn đề thật, nên có vẻ an toàn nhất là dùng một cái mỗi lần. Với các gene gần nó hầu như không thay đổi gì, vì $r$ và $d$ gần bằng nhau ở đó, và nó có thể thêm độ chính xác giả. Một hàm bản đồ đáng dùng chỉ khi một khoảng cách đủ lớn để các trao đổi chéo bội cắn, cỡ trên 0,15 trở lên. Hãy dựng từ các khoảng ngắn nơi bạn có thể, và chỉ với tới Haldane hoặc Kosambi cho những đoạn dài. @sec:map-functions nói khi nào mỗi cái đáng dùng.
 :::

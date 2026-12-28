@@ -121,7 +121,7 @@ Con chuột chù cháy nhanh hơn nhiều so với trọng lượng của nó, v
 :::
 
 ::: answer exr:f1-10-food-balance
-1. Khoảng \qty{1.3e7}{J}. 2. Khoảng \qty{145}{W}. 3. Khoảng 1.5 lần mốc nghỉ.
+1. Khoảng \qty{1.3e7}{J}. 2. Khoảng \qty{145}{W}. 3. Khoảng 1,5 lần mốc nghỉ.
 :::
 
 ::: solution exr:f1-10-food-balance
@@ -137,7 +137,7 @@ Con chuột chù cháy nhanh hơn nhiều so với trọng lượng của nó, v
 ::: solution exr:f1-10-per-kg
 1. $\qty{100}{W} / \qty{70}{kg} \approx \qty{1.4}{W/kg}$.
 2. $\qty{80}{W} / \qty{50}{kg} \approx \qty{1.6}{W/kg}$.
-3. Hai cái gần nhau, 1.4 và 1.6 oát một kilôgam, nên một mốc duy nhất khoảng 1 tới 2 oát một kilôgam phục vụ cho người ở các kích thước khác nhau.
+3. Hai cái gần nhau, 1,4 và 1,6 oát một kilôgam, nên một mốc duy nhất khoảng 1 tới 2 oát một kilôgam phục vụ cho người ở các kích thước khác nhau.
 :::
 
 ::: answer exr:f1-10-sun
@@ -201,12 +201,12 @@ Con chuột chù cháy nhanh hơn nhiều so với trọng lượng của nó, v
 :::
 
 ::: answer exr:f1-10-geometric
-1. Trung bình 100, trung bình nhân khoảng 98. 2. Trung bình khoảng 12.7, trung bình nhân khoảng 3.2. 3. Dải thứ hai; trung bình nhân nằm cách mỗi đầu một thừa số bằng nhau.
+1. Trung bình 100, trung bình nhân khoảng 98. 2. Trung bình khoảng 12,7, trung bình nhân khoảng 3,2. 3. Dải thứ hai; trung bình nhân nằm cách mỗi đầu một thừa số bằng nhau.
 :::
 
 ::: solution exr:f1-10-geometric
 1. Với 80 và 120, trung bình thường là 100 và trung bình nhân là $\sqrt{80 \times 120} = \sqrt{9600} \approx 98$. Hai cái gần nhau.
-2. Với 0.4 và 25, trung bình thường là $(0.4 + 25)/2 \approx 12.7$ và trung bình nhân là $\sqrt{0.4 \times 25} = \sqrt{10} \approx 3.2$. Hai cái khác nhau nhiều.
+2. Với 0,4 và 25, trung bình thường là $(0.4 + 25)/2 \approx 12.7$ và trung bình nhân là $\sqrt{0.4 \times 25} = \sqrt{10} \approx 3.2$. Hai cái khác nhau nhiều.
 3. Chúng khác nhau với dải thứ hai, vốn trải qua một thừa số lớn. Trung bình nhân là điểm giữa trung thực của một dải như vậy vì nó nằm cách mỗi đầu một thừa số bằng nhau, trong khi trung bình thường bị kéo về đầu lớn hơn.
 :::
 
@@ -219,13 +219,13 @@ Một kết quả mẫu: 1900 kilocalorie một ngày và 2300 ngày khác. Theo
 :::
 
 ::: hint exr:f1-10-kleiber
-Tính $m^{0.75}$ trước cho mỗi khối lượng, rồi nhân với 3.4 cho công suất theo oát, rồi chia cho khối lượng cho công suất trên mỗi kilôgam. Giữ khối lượng theo kilôgam suốt.
+Tính $m^{0.75}$ trước cho mỗi khối lượng, rồi nhân với 3,4 cho công suất theo oát, rồi chia cho khối lượng cho công suất trên mỗi kilôgam. Giữ khối lượng theo kilôgam suốt.
 :::
 
 ::: answer exr:f1-10-kleiber
 1. Mèo: $P \approx 3.4 \times 4^{0.75} \approx 3.4 \times 2.8 \approx \qty{9.6}{W}$. Bò: $P \approx 3.4 \times 500^{0.75} \approx 3.4 \times 106 \approx \qty{360}{W}$.
 2. Trên mỗi kilôgam: mèo $\qty{9.6}{W} / \qty{4}{kg} \approx \qty{2.4}{W/kg}$; bò $\qty{360}{W} / \qty{500}{kg} \approx \qty{0.7}{W/kg}$; người $3.4 \times 70^{0.75} / 70 \approx \qty{83}{W} / \qty{70}{kg} \approx \qty{1.2}{W/kg}$.
-3. Theo thứ tự công suất trên mỗi kilôgam: mèo khoảng 2.4, người khoảng 1.2, bò khoảng 0.7. Con nhỏ nhất cháy nóng nhất so với trọng lượng của nó và con lớn nhất mát nhất, đúng là sự giảm của công suất trên mỗi kilôgam theo kích thước vẽ ở @sec:power-across-scales.
+3. Theo thứ tự công suất trên mỗi kilôgam: mèo khoảng 2,4, người khoảng 1,2, bò khoảng 0,7. Con nhỏ nhất cháy nóng nhất so với trọng lượng của nó và con lớn nhất mát nhất, đúng là sự giảm của công suất trên mỗi kilôgam theo kích thước vẽ ở @sec:power-across-scales.
 :::
 
 ::: hint exr:f1-10-room-heat
