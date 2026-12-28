@@ -1,7 +1,7 @@
 ---
 title: Qua các thang bậc
 source: content/F2-chemistry-for-biology/12-rates/07-rates-across-scales.md
-source_hash: d198dbee
+source_hash: 5ec7e46a
 translator: agent:f2-ch12
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Tốc độ
 source: content/F2-chemistry-for-biology/12-rates/index.md
-source_hash: f052bd51
+source_hash: 84fda5ae
 translator: agent:f2-ch12
 reviewed_by: ""
 ---
