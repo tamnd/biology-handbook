@@ -1,14 +1,14 @@
 ---
 title: Sự bắt cặp
 source: content/C1-cell-biology/14-halving-the-set/03-the-pairing.md
-source_hash: ae37f469
+source_hash: 29fa7f87
 translator: agent:vi-c1-14
 reviewed_by: ""
 ---
 
 Bước 2 của @mech:meiosis giấu khác biệt sâu nhất giữa giảm phân và nguyên phân. Trong nguyên phân, 46 nhiễm sắc thể xếp hàng thành 46 que đơn, mỗi cái một mình. Không cái nào tìm một bạn. Trong giảm phân I, mỗi nhiễm sắc thể trước hết tìm thấy cái tương đồng của nó, và hai cái nằm sát nhau dọc cả chiều dài của chúng. Sự bắt cặp của hai nhiễm sắc thể tương đồng này được gọi là sự tiếp hợp, và nhóm hai nhiễm sắc thể đã bắt cặp, với bốn chromatid của nó, là một thể lưỡng trị. @fig:pairing cho thấy nó.
 
-::: figure fig:pairing {fig=c1-14-pairing width=0.8 alt="Ba bước. Thứ nhất, hai nhiễm sắc thể tương đồng, mỗi cái đã là hai chị em nối nhau, nằm tách nhau trong nhân. Thứ hai, chúng tiến lại với nhau và xếp hàng đầu nối đầu, khớp vạch với vạch. Thứ ba, một khóa kéo protein nối chúng dọc cả chiều dài thành một thể lưỡng trị gồm bốn chromatid."}
+::: figure fig:pairing {fig=c1-14-pairing width=0.8 alt="Ba bước. Thứ nhất, hai nhiễm sắc thể tương đồng, mỗi cái đã là hai chị em nối nhau, nằm tách nhau trong nhân. Thứ hai, chúng nằm cạnh nhau, khớp vạch với vạch. Thứ ba, một khóa kéo protein nối chúng dọc cả chiều dài thành một thể lưỡng trị gồm bốn chromatid."}
 Hai nhiễm sắc thể tương đồng bắt cặp dọc chiều dài của chúng thành một thể lưỡng trị. Mỗi nhiễm sắc thể đã là hai chromatid chị em, nên thể lưỡng trị giữ bốn cái. Một khung protein, vẽ thành một khóa kéo, giữ hai cái với nhau. Không theo tỷ lệ.
 :::
 

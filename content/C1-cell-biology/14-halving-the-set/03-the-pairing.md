@@ -4,7 +4,7 @@ title: The pairing
 
 Step 2 of @mech:meiosis hides the deepest difference between meiosis and mitosis. In mitosis, the 46 chromosomes line up as 46 single rods, each on its own. None looks for a partner. In meiosis I, each chromosome first finds its homologue, and the two lie down side by side along their whole length. This pairing of the two homologues is called synapsis, and the paired group of two chromosomes, with its four chromatids, is a bivalent. @fig:pairing shows it.
 
-::: figure fig:pairing {fig=c1-14-pairing width=0.8 alt="Three steps. First, two homologous chromosomes, each already two joined sisters, lie apart in the nucleus. Second, they move together and line up end to end, matching band to band. Third, a protein zip joins them along their whole length into a bivalent of four chromatids."}
+::: figure fig:pairing {fig=c1-14-pairing width=0.8 alt="Three steps. First, two homologous chromosomes, each already two joined sisters, lie apart in the nucleus. Second, they lie side by side, matching band to band. Third, a protein zip joins them along their whole length into a bivalent of four chromatids."}
 Two homologous chromosomes pair along their length into a bivalent. Each chromosome is already two sister chromatids, so the bivalent holds four. A protein frame, drawn as a zip, holds the two together. Not to scale.
 :::
 

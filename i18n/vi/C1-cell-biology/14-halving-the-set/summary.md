@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/C1-cell-biology/14-halving-the-set/summary.md
-source_hash: 941f113d
+source_hash: c1fefb90
 translator: agent:vi-c1-14
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ reviewed_by: ""
 
 @fig:summary đặt chương lên một dòng.
 
-::: figure fig:summary {fig=c1-14-summary width=0.95 alt="Một dải từ trái sang phải. Một tế bào lưỡng bội với 23 cặp, một mũi tên ghi sao chép một lần, một mũi tên ghi phân chia hai lần, bốn tế bào đơn bội mỗi tế bào với 23 nhiễm sắc thể đơn vẽ như các tấm chắp vá hai màu. Phía dưới, hai trong các tế bào nối lại ở sự thụ tinh để tạo lại một tế bào lưỡng bội. Một ghi chú bên lề đánh dấu cặp duy nhất có thể không tách ra được."}
+::: figure fig:summary {fig=c1-14-summary width=0.95 alt="Một dải từ trái sang phải. Một tế bào lưỡng bội với 23 cặp, trong đó vẽ hai cặp, một mũi tên ghi sao chép một lần, một mũi tên ghi phân chia hai lần, bốn tế bào đơn bội mỗi tế bào với 23 nhiễm sắc thể đơn vẽ như các tấm chắp vá hai màu. Phía dưới, hai trong các tế bào nối lại ở sự thụ tinh để tạo lại một tế bào lưỡng bội. Một ghi chú bên lề đánh dấu cặp duy nhất có thể không tách ra được."}
 Chương trong một bức tranh. Hãy che nửa phải và nói từ trí nhớ giảm phân I và giảm phân II mỗi cái tách gì. Không theo tỷ lệ.
 :::
 

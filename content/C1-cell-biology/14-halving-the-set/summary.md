@@ -13,7 +13,7 @@ title: Summary
 
 @fig:summary puts the chapter on one line.
 
-::: figure fig:summary {fig=c1-14-summary width=0.95 alt="A strip from left to right. A diploid cell with 23 pairs, an arrow marked copy once, an arrow marked divide twice, four haploid cells each with 23 single chromosomes drawn as patchworks of two colours. Below, two of the cells join at fertilisation to remake a diploid cell. A side note marks the one pair that can fail to separate."}
+::: figure fig:summary {fig=c1-14-summary width=0.95 alt="A strip from left to right. A diploid cell with 23 pairs, of which two are drawn, an arrow marked copy once, an arrow marked divide twice, four haploid cells each with 23 single chromosomes drawn as patchworks of two colours. Below, two of the cells join at fertilisation to remake a diploid cell. A side note marks the one pair that can fail to separate."}
 The chapter in one picture. Cover the right half and say from memory what meiosis I and meiosis II each separate. Not to scale.
 :::
 

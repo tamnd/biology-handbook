@@ -39,7 +39,7 @@ Answer these four questions first. If an answer does not come, read the place na
 
 @fig:c1-14-chapter-map shows the way through. The lab stands after @sec:when-halving-goes-wrong, but it needs only coins and paper, so you can do it at any point.
 
-::: figure fig:c1-14-chapter-map {fig=c1-14-chapter-map width=0.9 alt="A path. Two of each leads to two divisions after one copy, which is set beside mitosis. From there two parallel stops, the pairing with crossing over and the independent lining-up, join at why every egg and sperm differs. The path ends at when halving goes wrong. The lab hangs below the two parallel stops."}
+::: figure fig:c1-14-chapter-map {fig=c1-14-chapter-map width=0.9 alt="A path. Two of each leads to two divisions after one copy, which is set beside mitosis. From there two parallel stops, the pairing with crossing over and the independent lining-up, join at why every egg and sperm differs. The path ends at when halving goes wrong. A dashed arrow leads from the independent lining-up to the lab."}
 The pairing of the two sets and their independent lining-up are the two sources of mixing. They meet in the question of @sec:every-pair-on-its-own: how many kinds of egg or sperm can one person make?
 :::
 

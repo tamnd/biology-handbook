@@ -1,7 +1,7 @@
 ---
 title: Mỗi cặp theo cách riêng của nó
 source: content/C1-cell-biology/14-halving-the-set/05-every-pair-on-its-own.md
-source_hash: e1db8f76
+source_hash: 6e8642b4
 translator: agent:vi-c1-14
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ hỗn hợp khác nhau của các nhiễm sắc thể nguyên vẹn trong một 
 
 Vậy hai sự trộn làm việc cùng một lúc. Trao đổi chéo, từ @sec:crossing-over, làm mỗi nhiễm sắc thể đơn thành một mảnh chắp vá mới của hai cha mẹ của nó. Phân li độc lập rồi chia các nhiễm sắc thể chắp vá này vào các giao tử theo hàng triệu cách. Cùng nhau chúng là vì sao một tinh trùng hoặc một trứng gần như không bao giờ giống bất kỳ cái nào được tạo trước nó, và vì sao hai đứa con của cùng cha mẹ, không phải sinh đôi cùng trứng, không bao giờ giống nhau. @fig:combinations đặt hai sự trộn cạnh nhau.
 
-::: figure fig:combinations {fig=c1-14-combinations width=0.7 alt="Hai ô. Ô trái, phân li độc lập, cho thấy ba cặp cho tám cột kết quả như một cây nhỏ. Ô phải, trao đổi chéo, cho thấy một nhiễm sắc thể bị cắt và nối lại tại hai điểm thành nhiều kiểu. Một dấu cộng giữa chúng và một con số lớn bên dưới: hai cái cùng nhau cho nhiều hơn hẳn mỗi cái một mình."}
+::: figure fig:combinations {fig=c1-14-combinations width=0.7 alt="Hai ô. Ô trái, phân li độc lập, cho thấy ba cặp cho tám cột kết quả như một cây nhỏ. Ô phải, trao đổi chéo, cho thấy một nhiễm sắc thể bị cắt và nối lại tại hai điểm thành nhiều kiểu. Một dấu nhân đứng giữa chúng, và một dòng bên dưới nói rằng hai cái cùng nhau cho nhiều hơn hẳn mỗi cái riêng."}
 Hai nguồn của các hỗn hợp mới. Phân li độc lập chọn các nhiễm sắc thể nguyên vẹn; trao đổi chéo cắt bên trong chúng. Các tác động của chúng nhân lên nhau.
 :::
 

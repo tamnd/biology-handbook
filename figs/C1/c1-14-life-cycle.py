@@ -4,48 +4,43 @@ Meiosis halves the number and fertilisation doubles it, so the count returns to 
 is drawn in the accent, because it is the one step this chapter is about.
 """
 
-from _c1_14 import CODE, FATHER, MOTHER, cell, rod, w  # noqa: F401
-from bhb.figlib import bio, figure
+import math
+
+import numpy as np
+
+from _c1_kit import inches, lines
+from bhb.figlib import figure
+from _c1_14 import CODE, FATHER, MOTHER, cell, crowd, w  # noqa: F401
 
 ALT = ("A ring. A diploid body cell with 46 chromosomes undergoes meiosis to give haploid gametes with 23. An egg and"
        " a sperm, each 23, join at fertilisation to give a diploid zygote with 46. The zygote grows by mitosis into a"
        " body, which makes new gametes. Meiosis halves the number and fertilisation doubles it.")
 
-N1, N2, N3 = (0.0, 4.2), (4.16, -2.4), (-4.16, -2.4)
-
-
-def pairs(c, cx, cy, n=2):
-    for i in range(n):
-        x = cx - 0.4 + 0.8 * i
-        rod(c, x - 0.16, cy, 1.0, MOTHER, p=0.5)
-        rod(c, x + 0.16, cy, 1.0, FATHER, p=0.5)
-
 
 @figure("c1-14-life-cycle", size=(w(0.8), 3.4), alt=ALT)
 def life_cycle(c):
-    c.circle((0, 0.0), 4.8, color="light", width=1.0)
+    W, H = w(0.8), 3.4
+    inches(c, W, H)
+    m, r = np.array([2.02, 1.68]), 1.12
 
-    cell(c, N1[0], N1[1], 1.2, 1.1)
-    pairs(c, N1[0], N1[1], 2)
-    c.text((N1[0], N1[1] - 1.3), "body cell, diploid 46", pos="below")
-
-    cell(c, N2[0] - 0.1, N2[1] + 0.8, 0.8, 0.6)
-    for i in range(3):
-        rod(c, N2[0] - 0.5 + 0.4 * i, N2[1] + 0.8, 0.8, MOTHER, p=0.5)
-    c.text((N2[0] + 1.1, N2[1] + 0.8), "egg 23", pos="right")
-    cell(c, N2[0] - 0.1, N2[1] - 0.8, 0.8, 0.6)
-    for i in range(3):
-        rod(c, N2[0] - 0.5 + 0.4 * i, N2[1] - 0.8, 0.8, FATHER, p=0.5)
-    c.text((N2[0] + 1.1, N2[1] - 0.8), "sperm 23", pos="right")
-
-    cell(c, N3[0], N3[1], 1.2, 1.1)
-    pairs(c, N3[0], N3[1], 2)
-    c.text((N3[0], N3[1] - 1.3), "zygote, diploid 46", pos="below")
-
-    c.arrow((1.2, 3.6), (3.2, -0.9), color="accent")
-    c.text((2.9, 1.7), "meiosis halves", pos="right", color="accent")
-    c.arrow((2.9, -3.3), (-2.9, -3.3))
-    c.text((0, -3.3), "fertilisation doubles", pos="below")
-    c.arrow((-3.2, -0.9), (-1.2, 3.6))
-    c.text((-2.9, 1.7), "mitosis grows", pos="left")
-    bio.not_to_scale(c, (0, -4.6))
+    def arc(a, b, color):
+        c.path([tuple(m + r * np.array([math.cos(math.radians(t)), math.sin(math.radians(t))])) for t in np.linspace(a, b, 24)],
+               arrow="->", color=color, width=1.3)
+    body, zygote = (m[0], m[1] + r), (m[0] - 0.98, m[1] - 0.62)
+    egg, sperm = (m[0] + 1.08, m[1] - 0.18), (m[0] + 0.72, m[1] - 0.92)
+    for at, n in ((body, "body"), (zygote, "zygote")):
+        cell(c, at, 0.43)
+        crowd(c, at, 0.35, (MOTHER, FATHER), n)
+    for at, col in ((egg, MOTHER), (sperm, FATHER)):
+        cell(c, at, 0.32)
+        crowd(c, at, 0.24, (col,), col)
+    arc(66, 10, "accent")
+    arc(273, 236, "ink")
+    arc(188, 114, "ink")
+    lines(c, (body[0] + 0.48, body[1] + 0.1), r"body cell\\diploid, 46", pos="right", align="left")
+    lines(c, (3.06, 2.36), r"meiosis\\halves", pos="right", align="left", color="accent")
+    c.text((egg[0] + 0.34, egg[1]), "egg, 23", pos="right")
+    c.text((sperm[0] + 0.34, sperm[1] - 0.05), "sperm, 23", pos="right")
+    lines(c, (m[0] - 0.12, m[1] - 0.72), r"fertilisation\\doubles", pos="above")
+    lines(c, (zygote[0], zygote[1] - 0.45), r"zygote\\diploid, 46", pos="below")
+    lines(c, (1.0, 2.42), r"growth\\by mitosis", pos="left", align="right")

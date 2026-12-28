@@ -5,8 +5,8 @@ member is drawn in the mother's shade and one in the father's, to foreshadow the
 pair match in length and in the pattern of bands.
 """
 
-from _c1_14 import CODE, karyotype, w  # noqa: F401
 from bhb.figlib import figure
+from _c1_14 import CODE, karyotype, w  # noqa: F401
 
 ALT = ("Forty-six human chromosomes sorted into 23 numbered pairs by size. The two members of each pair have the same"
        " length and the same pattern of bands. The last pair, the sex chromosomes, is a large X beside a small Y.")
@@ -14,4 +14,4 @@ ALT = ("Forty-six human chromosomes sorted into 23 numbered pairs by size. The t
 
 @figure("c1-14-karyotype", size=(w(0.85), 3.4), alt=ALT)
 def fig(c):
-    karyotype(c)
+    karyotype(c, w(0.85), 3.4)

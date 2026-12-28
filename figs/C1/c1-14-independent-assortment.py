@@ -4,44 +4,30 @@ Our own schematic drawing, not to scale. Each pair settles its orientation on it
 different mixes to the gametes. The real human number is 23 pairs, 46 in all (tjio1956); two pairs are drawn.
 """
 
-from _c1_14 import CODE, FATHER, MOTHER, cell, dyad, rod, w  # noqa: F401
+from _c1_kit import inches
 from bhb.figlib import figure
+from _c1_14 import CODE, FATHER, LONG, MOTHER, SHORT, SPINDLE, cell, dyad, w  # noqa: F401
 
 ALT = ("Two pairs of chromosomes at the middle of a cell, a long pair and a short pair, mother's copies in one shade"
        " and father's in another. Two layouts are drawn. In the first, both mother's chromosomes face the top. In the"
        " second, mother's long and father's short face the top. Arrows show that each layout sends a different mix to"
        " each end.")
 
-PLATE = 6.0
-LONG, SHORT = 1.9, 1.1
-
-
-def bivalent(c, cx, top_color, bot_color, length):
-    dyad(c, cx, PLATE + length / 2 + 0.4, length, top_color)
-    dyad(c, cx, PLATE - length / 2 - 0.4, length, bot_color)
-
-
-def mini(c, cx, cy, long_color, short_color):
-    """A small gamete: one long and one short single chromosome in the two chosen shades."""
-    rod(c, cx - 0.4, cy, 1.1, long_color)
-    rod(c, cx + 0.4, cy, 0.7, short_color)
-
-
-def layout(c, cx, title, short_top, short_bot):
-    cell(c, cx, PLATE, 2.4, 2.7)
-    c.segment((cx - 2.2, PLATE), (cx + 2.2, PLATE), color="muted", width=0.8, dash="dashed")
-    bivalent(c, cx - 1.1, MOTHER, FATHER, LONG)     # long pair: mother always on top here
-    bivalent(c, cx + 1.1, short_top, short_bot, SHORT)
-    c.text((cx, 11.4), title, pos="above")
-    c.arrow((cx, 9.0), (cx, 9.9))
-    mini(c, cx, 10.6, MOTHER, short_top)
-    c.arrow((cx, 3.0), (cx, 2.1))
-    mini(c, cx, 1.4, FATHER, short_bot)
-
 
 @figure("c1-14-independent-assortment", size=(w(0.8), 3.5), alt=ALT)
 def independent_assortment(c):
-    layout(c, 3.3, "Layout A", MOTHER, FATHER)
-    layout(c, 10.3, "Layout B", FATHER, MOTHER)
-    c.text((6.8, -0.3), "2 pairs: 2 x 2 = 4 ways", pos="below")
-    c.text((6.8, -1.3), "23 pairs: 2 to the 23", pos="below")
+    inches(c, w(0.8), 3.5)
+    y = 1.86
+    for x, words, short in ((1.0, "Layout A", (MOTHER, FATHER)), (3.1, "Layout B", (FATHER, MOTHER))):
+        c.text((x, 3.27), words, pos="center")
+        cell(c, (x, y), 0.72, 0.56)
+        for s, long, sh in ((1, MOTHER, short[0]), (-1, FATHER, short[1])):
+            for q, size, col in ((x - 0.28, LONG, long), (x + 0.3, SHORT, sh)):
+                c.segment((x, y + s * 0.5), (q, y + s * 0.13), color=SPINDLE, width=0.7)
+                dyad(c, (q, y + s * 0.09), size, col, 90)
+            c.arrow((x, y + s * 0.6), (x, y + s * 0.78))
+            cell(c, (x, y + s * 1.02), 0.38, 0.23)
+            dyad(c, (x - 0.12, y + s * 1.02), LONG * 0.8, long)
+            dyad(c, (x + 0.15, y + s * 1.02), SHORT, sh)
+    c.text((2.05, 0.36), r"2 pairs: $2 \times 2 = 4$ kinds of gamete", pos="center", math=False)
+    c.text((2.05, 0.1), r"23 pairs: $2^{23}$, more than 8 million", pos="center", math=False)

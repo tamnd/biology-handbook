@@ -4,65 +4,47 @@ Our own schematic drawing, not to scale. A side note marks the one pair that can
 real human number is 23 pairs, 46 in all (tjio1956); two pairs are drawn.
 """
 
-from _c1_14 import (CODE, FATHER, MOTHER, cell, centromere, chromatid,  # noqa: F401
-                    dyad, rod, w)
+from _c1_kit import inches, lines
 from bhb.figlib import figure
+from _c1_14 import FATHER, LONG, MOTHER, SHORT, SWAPPED, cell, dyad, lead, single, w
 
-ALT = ("A strip from left to right. A diploid cell with 23 pairs, an arrow marked copy once, an arrow marked divide"
-       " twice, four haploid cells each with 23 single chromosomes drawn as patchworks of two colours. Below, two of"
-       " the cells join at fertilisation to remake a diploid cell. A side note marks the one pair that can fail to"
-       " separate.")
-
-
-def two_pairs(c, cx, cy):
-    rod(c, cx - 0.9, cy, 1.6, MOTHER)
-    rod(c, cx - 0.4, cy, 1.6, FATHER)
-    rod(c, cx + 0.4, cy, 0.9, MOTHER)
-    rod(c, cx + 0.9, cy, 0.9, FATHER)
+ALT = ("A strip from left to right. A diploid cell with 23 pairs, of which two are drawn, an arrow marked"
+       " copy once, an arrow marked divide twice, four haploid cells each with 23 single chromosomes drawn as"
+       " patchworks of two colours. Below, two of the cells join at fertilisation to remake a diploid cell. A"
+       " side note marks the one pair that can fail to separate.")
 
 
-def haploid(c, cx, cy, long_pieces, short_color):
-    cell(c, cx, cy, 0.95, 1.5)
-    chromatid(c, cx - 0.35, cy - 0.8, cy + 0.8, long_pieces[0], hw=0.16,
-              swap_to=long_pieces[1], swap_frac=0.45)
-    centromere(c, cx - 0.35, cy, r=0.1)
-    rod(c, cx + 0.35, cy, 0.9, short_color)
-
-
-@figure("c1-14-summary", size=(w(0.95), 2.9), alt=ALT)
+@figure("c1-14-summary", size=(w(0.95), 2.75), alt=ALT)
 def summary(c):
-    # The diploid cell, copied once and divided twice.
-    cell(c, 2.3, 8.6, 2.0, 1.6)
-    two_pairs(c, 2.3, 8.6)
-    c.label((2.3, 6.6), r"\textrm{23 pairs, }46", pos="below", math=True)
-
-    c.arrow((4.5, 8.6), (5.7, 8.6))
-    c.text((5.1, 9.2), "copy once", pos="above")
-    cell(c, 7.2, 8.6, 2.0, 1.6)
-    dyad(c, 6.5, 8.6, 1.6, MOTHER)
-    dyad(c, 6.9, 8.6, 1.6, FATHER)
-    dyad(c, 7.6, 8.6, 0.9, MOTHER)
-    dyad(c, 7.9, 8.6, 0.9, FATHER)
-    c.arrow((9.4, 8.6), (10.6, 8.6))
-    c.text((10.0, 9.2), "divide twice", pos="above")
-
-    # Four haploid cells, each a new patchwork mix.
-    specs = [((MOTHER, FATHER), FATHER), ((MOTHER, MOTHER), MOTHER),
-             ((FATHER, MOTHER), FATHER), ((FATHER, FATHER), MOTHER)]
-    xs = (12.2, 14.2, 16.2, 18.2)
-    for x, (lp, sc) in zip(xs, specs):
-        haploid(c, x, 8.6, lp, sc)
-    c.text((15.2, 10.6), "four haploid cells, each 23", pos="above")
-
-    # Fertilisation remakes the diploid set from two of the cells.
-    c.arrow((12.2, 6.9), (14.2, 4.0))
-    c.arrow((14.2, 6.9), (14.4, 4.0))
-    cell(c, 14.3, 2.9, 2.0, 1.5)
-    two_pairs(c, 14.3, 2.9)
-    c.label((14.3, 1.1), "46", pos="below")
-    c.text((11.2, 3.4), "fertilisation", pos="left")
-
-    # The side note: the one pair that can fail to separate.
-    c.circle((7.75, 8.6), 0.7, color="accent", width=1.4)
-    c.arrow((7.75, 7.7), (6.0, 5.2), color="accent")
-    c.text((6.0, 5.2), "this pair can fail to separate (Section 6)", pos="below", color="accent")
+    inches(c, w(0.95), 2.75)
+    y = 1.95
+    cell(c, (0.46, y), 0.44, 0.33)
+    for x, long, col in ((-0.22, LONG, MOTHER), (-0.07, LONG, FATHER), (0.1, SHORT, MOTHER), (0.23, SHORT, FATHER)):
+        single(c, (0.46 + x, y), long, col)
+    c.text((0.46, y - 0.35), "23 pairs, 46", pos="below")
+    c.arrow((0.94, y), (1.3, y))
+    lines(c, (1.12, y + 0.22), r"copy\\once", pos="above")
+    m = 1.92
+    cell(c, (m, y), 0.58, 0.36)
+    for q, long, col in ((-0.38, LONG, MOTHER), (-0.16, LONG, FATHER), (0.13, SHORT, MOTHER), (0.33, SHORT, FATHER)):
+        dyad(c, (m + q, y), long, col)
+    c.circle((m + 0.23, y), 0.23, color="accent", width=1.4)
+    c.arrow((2.53, y), (2.86, y))
+    lines(c, (2.69, y + 0.22), r"divide\\twice", pos="above")
+    xs = (3.12, 3.62, 4.12, 4.62)
+    for x, a, b in zip(xs, (SWAPPED[0][0], SWAPPED[0][1], SWAPPED[1][0], SWAPPED[1][1]),
+                       (SWAPPED[1][1], SWAPPED[1][0], SWAPPED[0][1], SWAPPED[0][0])):
+        cell(c, (x, y), 0.235, 0.33)
+        single(c, (x - 0.07, y), LONG, a)
+        single(c, (x + 0.1, y), SHORT, b)
+    c.text((3.87, y + 0.36), "four haploid cells, each 23", pos="above")
+    z = (3.87, 0.62)
+    for x, s in ((xs[1], -1), (xs[2], 1)):
+        c.arrow((x + s * 0.02, y - 0.36), (z[0] + s * 0.17, z[1] + 0.36))
+    cell(c, z, 0.44, 0.33)
+    for x, long, p in ((-0.22, LONG, SWAPPED[0][1]), (-0.07, LONG, SWAPPED[1][0]), (0.1, SHORT, SWAPPED[1][0]), (0.23, SHORT, SWAPPED[0][1])):
+        single(c, (z[0] + x, z[1]), long, p)
+    c.text((z[0], z[1] - 0.35), "23 pairs, 46", pos="below")
+    c.text((3.57, 1.2), "fertilisation", pos="left")
+    lead(c, (1.6, 1.12), (m + 0.17, y - 0.23))
+    lines(c, (1.4, 1.1), r"this pair can fail\\to separate (Section 6)", pos="below", color="accent")
