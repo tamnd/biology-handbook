@@ -1458,6 +1458,36 @@
     vi: ngoại suy
   home: F4/14-lines/05-beyond-the-data
   prerequisites: [regression-line]
+- id: preregistration
+  term:
+    en: preregistration
+    vi: đăng kí trước
+  forms:
+    en: [preregister, preregistered, preregistering, pre-registration]
+  home: F4/16-the-honest-report/01-the-plan-before-you-look
+  prerequisites: [significance-level, statistical-power]
+- id: p-hacking
+  term:
+    en: p-hacking
+    vi: p-hacking
+  forms:
+    en: [p-hack, p-hacked, p hacking]
+  home: F4/16-the-honest-report/02-the-garden-of-forking-paths
+  prerequisites: [type-i-error, multiple-comparisons]
+- id: harking
+  term:
+    en: HARKing
+    vi: HARKing
+  home: F4/16-the-honest-report/03-the-story-told-as-a-prediction
+  prerequisites: [p-value]
+- id: reproducibility
+  term:
+    en: reproducibility
+    vi: khả năng tái lập
+  forms:
+    en: [reproducible]
+  home: F4/16-the-honest-report/05-sharing-so-others-can-check
+  prerequisites: [preregistration]
 
 # F5 Mathematical Models in Biology
 - id: mathematical-model
@@ -1724,11 +1754,6 @@
   prerequisites: [data-leakage]
 
 # F16 Research Practice in the Life Sciences
-- id: preregistration
-  term:
-    en: preregistration
-  home: F16/04-writing-it-down-first
-  prerequisites: []
 - id: data-management-plan
   term:
     en: data management plan
