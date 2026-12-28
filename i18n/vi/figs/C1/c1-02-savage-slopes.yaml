@@ -1,2 +1,11 @@
 # Vietnamese labels for figure c1-02-savage-slopes.
 # Add English to Vietnamese label pairs here when the translation is ready.
+"$\\mathrm{slope}$": "$\\text{độ dốc}$"
+"one size in\\\\all mammals": "một kích thước\\\\ở mọi loài thú"
+"the cell grows\\\\as the body": "tế bào lớn lên\\\\theo cơ thể"
+"red cells": "hồng cầu"
+"liver cells": "tế bào gan"
+"fibroblasts": "nguyên bào sợi"
+"granule nerve cells": "tế bào thần kinh nhỏ"
+"Purkinje cells": "tế bào Purkinje"
+"fat cells": "tế bào mỡ"

@@ -1,2 +1,9 @@
 # Vietnamese labels for figure c1-02-surface-volume-curve.
 # Add English to Vietnamese label pairs here when the translation is ready.
+"yeast": "nấm men"
+"cancer cell": "tế bào ung thư"
+"human egg": "trứng người"
+"frog egg": "trứng ếch"
+"human red cell": "hồng cầu người"
+"width of a ball": "chiều rộng của hình cầu"
+"$\\dfrac{\\mathrm{surface}}{\\mathrm{volume}}\\ \\ (\\mathrm{per}\\ \\mu\\mathrm{m})$": "$\\dfrac{\\text{diện tích}}{\\text{thể tích}}\\ \\ (\\text{mỗi}\\ \\mu\\mathrm{m})$"

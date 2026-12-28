@@ -1,2 +1,5 @@
 # Vietnamese labels for figure c1-02-walkers.
 # Add English to Vietnamese label pairs here when the translation is ready.
+"(a)~1 step": "(a)~1 bước"
+"(b)~10 steps": "(b)~10 bước"
+"(c)~100 steps": "(c)~100 bước"

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="152.71pt" height="167.71pt" viewBox="0 0 152.71 167.71">
 <!-- figure c1-02-red-cell-photo from figs/C1/c1-02-red-cell-photo.py, function red_cell_photo; fig:red-cell-photo -->
-<metadata id="m3-figure">{"name": "c1-02-red-cell-photo", "source": "figs/C1/c1-02-red-cell-photo.py", "function": "red_cell_photo", "labels": ["fig:red-cell-photo"], "sha256": "c37b2bf2657ec6b407c39caeaa557c985bfcc3b3f95a373461b78a36d0e34202", "sidecar": "00f77a9c0f58ae3a671997ee523f76cbc64e6ca9f3ffe4e1023ee2fcf0f5048e", "alt": "Electron micrograph of human red blood cells: discs with a dent in the middle, some lying flat and some on edge."}</metadata>
+<metadata id="m3-figure">{"name": "c1-02-red-cell-photo", "source": "figs/C1/c1-02-red-cell-photo.py", "function": "red_cell_photo", "labels": ["fig:red-cell-photo"], "sha256": "40d05fed1dd72979bb1d0edab2c4fb65b9343b65a8ec78def0077aa8e7b1f5bb", "sidecar": "00f77a9c0f58ae3a671997ee523f76cbc64e6ca9f3ffe4e1023ee2fcf0f5048e", "alt": "A drawing in the style of an electron micrograph of human red blood cells: discs with a dent in the middle, some lying flat and some on edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

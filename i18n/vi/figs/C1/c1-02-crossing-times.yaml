@@ -1,2 +1,13 @@
 # Vietnamese labels for figure c1-02-crossing-times.
 # Add English to Vietnamese label pairs here when the translation is ready.
+"$1\\,\\mathrm{hour}$": "$1\\,\\text{giờ}$"
+"$1\\,\\mathrm{day}$": "$1\\,\\text{ngày}$"
+"$1\\,\\mathrm{year}$": "$1\\,\\text{năm}$"
+"body\\\\cell": "tế bào\\\\cơ thể"
+"frog\\\\egg": "trứng\\\\ếch"
+"nerve\\\\cell": "tế bào\\\\thần kinh"
+"distance": "quãng đường"
+"time": "thời gian"
+"oxygen": "oxygen"
+"protein": "protein"
+"\\textit{E. coli}": "\\textit{E. coli}"

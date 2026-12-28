@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.27pt" height="106.31pt" viewBox="0 0 183.27 106.31">
 <!-- figure c1-02-onion-photo from figs/C1/c1-02-onion-photo.py, function onion_photo; fig:onion-photo -->
-<metadata id="m3-figure">{"name": "c1-02-onion-photo", "source": "figs/C1/c1-02-onion-photo.py", "function": "onion_photo", "labels": ["fig:onion-photo"], "sha256": "6ee430d284015bdf066052010aed0369567de7b6ea76b8af9a7d573ae831d219", "sidecar": "5a024c1f7116326db957dee98b0c3b650b9dad20571eea5726b7f988cc7e888f", "alt": "Living onion skin under a light microscope: long boxes side by side like bricks, with thin clear walls and a small round nucleus in many of them."}</metadata>
+<metadata id="m3-figure">{"name": "c1-02-onion-photo", "source": "figs/C1/c1-02-onion-photo.py", "function": "onion_photo", "labels": ["fig:onion-photo"], "sha256": "e9893639219d5d3c0f801a24c9655ed037472968e0aa02c88fdb7120afc3e4d7", "sidecar": "5a024c1f7116326db957dee98b0c3b650b9dad20571eea5726b7f988cc7e888f", "alt": "A drawing of living onion skin under a light microscope: long boxes side by side like bricks, with thin clear walls and a small round nucleus in many of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

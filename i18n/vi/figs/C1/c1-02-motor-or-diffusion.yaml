@@ -1,2 +1,12 @@
 # Vietnamese labels for figure c1-02-motor-or-diffusion.
 # Add English to Vietnamese label pairs here when the translation is ready.
+"$1\\,\\mathrm{hour}$": "$1\\,\\text{giờ}$"
+"$1\\,\\mathrm{day}$": "$1\\,\\text{ngày}$"
+"$1\\,\\mathrm{year}$": "$1\\,\\text{năm}$"
+"diffusion": "khuếch tán"
+"motor": "động cơ"
+"1,600 years": "1 600 năm"
+"12 days": "12 ngày"
+"distance": "quãng đường"
+"time": "thời gian"
+"a nerve cell": "một tế bào thần kinh"

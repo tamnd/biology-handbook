@@ -13,8 +13,8 @@ PALE = tint("energy", 0.82)
 
 
 @figure("c1-02-spherocyte-photo", size=(HALF, 2.4), aspect="equal",
-        alt="Stained blood smear. Most red cells are pale in the middle. Several are smaller, darker and evenly "
-            "coloured, because they are round.")
+        alt="A drawing of a stained blood smear. Most red cells are pale in the middle. Several are smaller,"
+            " darker and evenly coloured, because they are round.")
 def spherocyte_photo(c):
     rng = np.random.default_rng(11)
     placed = []

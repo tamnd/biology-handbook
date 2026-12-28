@@ -1,7 +1,7 @@
 ---
 title: Những tế bào thoát khỏi quy tắc
 source: content/C1-cell-biology/02-why-cells-are-small/05-cells-that-escape.md
-source_hash: c95be4d3
+source_hash: cdf4cade
 translator: agent:vi-c1-02
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Năm 2022, các nhà sinh học mô tả một loài vi khuẩn mà bạn có th
 
 Hãy nhìn cách các quy tắc được lập ra. Quy tắc về hình dạng nói "không thay đổi hình dạng". Quy tắc về thời gian nói "không có dòng chảy và không có lực kéo". Giới hạn ở @sec:what-diffusion-can-feed lấy một hình cầu ăn ở mọi phần thể tích của nó. Mỗi từ ngữ này là một cánh cửa, và @fig:escape-ways cho thấy năm loại tế bào đi qua một trong các cửa đó.
 
-::: figure fig:escape-ways {fig=c1-02-escape-ways width=1 alt="Một hàng năm hình vẽ. Dẹt: một hồng cầu nhìn từ cạnh. Dài: một tế bào thần kinh với các động cơ trên một đường ray. Được khuấy: một ống với một dòng chảy lên một bên và xuống bên kia. Gấp nếp: một tế bào với một bàn chải gồm những ngón tay mảnh ở trên. Phần lớn rỗng: một tế bào lớn với một lớp sống mỏng quanh một kho chứa nhạt màu. Dưới mỗi hình, các mũi tên cho thấy quãng đường ngắn mà khuếch tán vẫn phải đi."}
+::: figure fig:escape-ways {fig=c1-02-escape-ways width=1 alt="Một hàng năm hình vẽ. Dẹt: một hồng cầu nhìn từ cạnh. Dài: một tế bào thần kinh với các động cơ trên một đường ray. Được khuấy: một ống với một dòng chảy lên một bên và xuống bên kia. Gấp nếp: một tế bào với một bàn chải gồm những ngón tay mảnh ở trên. Phần lớn rỗng: một tế bào lớn với một lớp sống mỏng quanh một kho chứa nhạt màu. Trong mỗi hình, các mũi tên ngắn gấp khúc đánh dấu quãng đường mà khuếch tán vẫn phải đi."}
 Năm cách thoát ra. Trong mỗi hình, các mũi tên đánh dấu phần đường còn lại cho khuếch tán. Trong cả năm, nó đều ngắn. Không theo tỉ lệ.
 :::
 
@@ -18,8 +18,8 @@ Năm cách thoát ra. Trong mỗi hình, các mũi tên đánh dấu phần đư
 
 Hồng cầu của bạn mang oxygen, và chúng phải nạp và tháo oxygen nhanh. Mỗi tế bào là một đĩa rộng khoảng \qty{8}{\micro m} với một vết lõm ở cả hai mặt, như trong @fig:red-cell-photo. Không phần nào của nó cách xa da.
 
-::: figure fig:red-cell-photo {fig=c1-02-red-cell-photo width=0.7 alt="Ảnh hiển vi điện tử của hồng cầu người: các đĩa với một vết lõm ở giữa, một số nằm phẳng và một số đứng cạnh."}
-Hồng cầu người dưới kính hiển vi điện tử quét. Hãy tìm một tế bào đứng cạnh: nó cho thấy đĩa mỏng đến mức nào.
+::: figure fig:red-cell-photo {fig=c1-02-red-cell-photo width=0.7 alt="Hình vẽ theo lối ảnh hiển vi điện tử của hồng cầu người: các đĩa với một vết lõm ở giữa, một số nằm phẳng và một số đứng cạnh."}
+Hồng cầu người như kính hiển vi điện tử quét cho thấy, trong một hình vẽ. Hãy tìm một tế bào đứng cạnh: nó cho thấy đĩa mỏng đến mức nào.
 :::
 
 ::: example ex:red-cell (Nó dẹt đến mức nào?)
@@ -52,8 +52,8 @@ Phần da dư có một công dụng thứ hai. Các mạch máu hẹp nhất th
 Một bé gái ra đời ở Maroc sau một thời gian bình thường trong bụng mẹ. Vào ngày thứ hai, da của bé vàng. Máu của bé chứa nhiều chất thải vàng được tạo ra khi hồng cầu vỡ. Vào ngày 30, bé có chưa tới một nửa sắc tố đỏ của máu so với lúc mới sinh. Mẹ của bé cũng mắc cùng bệnh, bệnh hồng cầu hình cầu di truyền, và các bác sĩ đã cắt lá lách của bà nhiều năm trước [@mbarki2026]. Trong bệnh này, màng của hồng cầu bám kém vào lưới protein bên dưới nó. Nó bị mất dần từng mảnh nhỏ, và các tế bào trở nên tròn, như trong @fig:spherocyte-photo. Bé gái nhận hồng cầu từ một người hiến, và máu của bé hồi phục. Câu chuyện này giải thích một bệnh. Nó không phải là lời khuyên y khoa.
 :::
 
-::: figure fig:spherocyte-photo {fig=c1-02-spherocyte-photo width=0.7 alt="Một tiêu bản máu nhuộm. Phần lớn hồng cầu nhạt màu ở giữa. Vài tế bào nhỏ hơn, sẫm hơn và màu đều, vì chúng tròn."}
-Máu của một bệnh nhân mắc bệnh hồng cầu hình cầu di truyền. Các tế bào nhỏ sẫm màu không có tâm nhạt là những tế bào tròn. Tâm nhạt của các tế bào khác là vết lõm của đĩa.
+::: figure fig:spherocyte-photo {fig=c1-02-spherocyte-photo width=0.7 alt="Hình vẽ một tiêu bản máu nhuộm. Phần lớn hồng cầu nhạt màu ở giữa. Vài tế bào nhỏ hơn, sẫm hơn và màu đều, vì chúng tròn."}
+Máu của một bệnh nhân mắc bệnh hồng cầu hình cầu di truyền, trong một hình vẽ. Các tế bào nhỏ sẫm màu không có tâm nhạt là những tế bào tròn. Tâm nhạt của các tế bào khác là vết lõm của đĩa.
 :::
 
 ::: example ex:chain-round-cell (Từ một mảnh màng bị mất tới da vàng)
@@ -97,16 +97,16 @@ Dòng chảy đạt tới \qty{100}{\micro m/s}. Ở tốc độ đó, \qty{10}{
 
 Một loài rong biển nhiệt đới còn đi xa hơn nữa. *Caulerpa taxifolia* có một thân bò, lá xanh trông như lông vũ, và giác bám như rễ, như trong @fig:caulerpa-photo. Thân có thể dài hơn một mét. Không có một vách nào cắt ngang nó từ đầu tới cuối: cả cây rong là một tế bào, với rất nhiều nhân [@ranjan2015]. Một tế bào như vậy gọi là cộng bào. Các dải tế bào chất chạy qua nó theo cả hai chiều [@goldstein2015].
 
-::: figure fig:caulerpa-photo {fig=c1-02-caulerpa-photo width=0.75 alt="Một thảm dày những tán lá màu xanh tươi hình lông vũ trên đáy biển cát."}
-*Caulerpa taxifolia* trong một đầm phá ở California năm 2000, nơi nó là loài xâm lấn. Mỗi lá lông vũ, cùng với thân nối nó với lá kế tiếp, là một phần của một tế bào.
+::: figure fig:caulerpa-photo {fig=c1-02-caulerpa-photo width=0.75 alt="Hình vẽ một thảm dày những tán lá màu xanh tươi hình lông vũ trên đáy biển cát. Những thân bò trên cát nối các tán lá với nhau."}
+*Caulerpa taxifolia*, trong một hình vẽ. Năm 2000 nó là loài xâm lấn trong một đầm phá ở California. Mỗi lá lông vũ, cùng với thân nối nó với lá kế tiếp, là một phần của một tế bào.
 :::
 
 ## Gấp nếp: lớp lót ruột
 
 Các tế bào lót ruột non của bạn phải thu nhận thức ăn cho cả cơ thể. Mặt của mỗi tế bào quay về phía thức ăn là một bàn chải gồm hàng nghìn ngón tay mảnh, như trong @fig:microvilli-photo. Một ngón tay là một **vi nhung mao**. Màng của nó được nâng đỡ bởi các sợi actin bên trong. Thành ruột cũng có những nếp gấp lớn hơn. Ở người, các ngón tay lớn của thành và các vi nhung mao cùng nhau làm diện tích bề mặt lớn gấp 60 tới 120 lần [@helander2014].
 
-::: figure fig:microvilli-photo {fig=c1-02-microvilli-photo width=0.7 alt="Ảnh hiển vi điện tử phần đỉnh của các tế bào từ ruột. Một bàn chải dày và đều gồm những ngón tay mảnh song song phủ mép trên của mỗi tế bào."}
-Bàn chải của một tế bào ruột dưới kính hiển vi điện tử, ở đây lấy từ một con gà. Mỗi ngón tay là một vi nhung mao. Thể tích của tế bào gần như không đổi, còn diện tích bề mặt tăng lên nhiều lần.
+::: figure fig:microvilli-photo {fig=c1-02-microvilli-photo width=0.7 alt="Hình vẽ theo lối ảnh hiển vi điện tử, phần đỉnh của các tế bào từ ruột. Một bàn chải dày và đều gồm những ngón tay mảnh song song phủ mép trên của mỗi tế bào."}
+Bàn chải của một tế bào ruột như kính hiển vi điện tử cho thấy, trong một hình vẽ. Mỗi ngón tay là một vi nhung mao. Thể tích của tế bào gần như không đổi, còn diện tích bề mặt tăng lên nhiều lần.
 :::
 
 ## Phần lớn rỗng: hành tây và vi khuẩn khổng lồ

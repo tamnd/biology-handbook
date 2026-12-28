@@ -2,6 +2,7 @@
 
 import numpy as np
 
+from _c1_kit import elephant
 from bhb.figlib import WIDE, figure, tint
 from bhb.figlib import bio
 
@@ -49,35 +50,19 @@ def field(c, cx, cells, d, seed):
         disc(c, p, d, edge=(i % 6 == 0), seed=seed + i)
 
 
-@figure("c1-02-two-bloods", size=(WIDE, 3.0), aspect="equal",
+@figure("c1-02-two-bloods", size=(4.8, 3.3), aspect="equal",
         alt="Two round fields of view at the same scale. The left field holds pale red discs of an elephant, the "
             "right field discs of a mouse that are a little smaller. A scale bar of 10 micrometres stands below "
             "both. Small outlines of an elephant and a mouse, not to scale, name the fields.")
 def two_bloods(c):
     assert round(ELEPHANT, 1) == 8.0 and round(MOUSE, 1) == 6.0
-    left, right = -FIELD - 6, FIELD + 6
+    left, right = -FIELD - 5, FIELD + 5
     field(c, left, 15, ELEPHANT, seed=3)
     field(c, right, 15, MOUSE, seed=17)
-    bio.mouse(c, at=(right, FIELD + 20), long=40)
-    _elephant(c, (left, FIELD + 18), 48)
-    c.text((left, FIELD + 34), "elephant", pos="center", color="muted")
-    c.text((right, FIELD + 34), "mouse", pos="center", color="muted")
-    bio.not_to_scale(c, (0, FIELD + 26))
-    bio.scale_bar(c, (-5, -FIELD - 8), 10)
-
-
-def _elephant(c, at, w):
-    """A plain side outline of an elephant, to name a field. Not to scale."""
-    x, y = at
-    s = w / 48
-    body = [(-22, 2), (-20, 12), (-10, 18), (4, 20), (16, 18), (22, 12), (23, 2), (20, -2), (14, -1),
-            (8, -2), (-6, -2), (-16, -1), (-20, -2)]
-    c.spline([(x + px * s, y + py * s) for px, py in body], color="muted", width=1.0, closed=True,
-             fill="light")
-    # trunk and ear
-    c.spline([(x + px * s, y + py * s) for px, py in [(20, 6), (26, 2), (28, -6), (26, -14), (23, -18)]],
-             color="muted", width=2.2)
-    c.circle((x + 10 * s, y + 8 * s), 7 * s, fill="light", color="muted", width=0.9)
-    for lx in (-16, -6, 10, 18):        # four legs
-        c.path([(x + lx * s, y - 1 * s), (x + lx * s, y - 16 * s)], color="muted", width=3.0)
-    c.path([(x - 22 * s, y + 2 * s), (x - 27 * s, y - 2 * s), (x - 26 * s, y - 8 * s)], color="muted", width=1.6)
+    ground = FIELD + 5
+    elephant(c, (left - 4, ground), 40)
+    bio.mouse(c, at=(right - 18, ground), long=24)
+    c.text((left - 4, ground + 26), "elephant", pos="above")
+    c.text((right, ground + 26), "mouse", pos="above")
+    bio.not_to_scale(c, (0, ground + 24), pos="above")
+    bio.scale_bar(c, (-5, -FIELD - 1), 10)

@@ -9,7 +9,7 @@ from _c1_02 import CODE, KEY  # noqa: F401
 
 WALKERS = 20
 STEP = 1.0
-RADIUS = 12.0       # radius of the drawn cell, in step lengths
+RADIUS = 22.0       # radius of the drawn cell, in step lengths
 
 
 def walks(seed):
@@ -32,14 +32,16 @@ def panel(c, paths, n):
         c.point(pts[-1], color=KEY if key else "ink", r=1.6 if key else 1.0)
 
 
-@figure("c1-02-walkers", size=(FULL, 2.2), panels=3,
+@figure("c1-02-walkers", size=(FULL, 2.15), panels=3,
         alt="Three round cells side by side, each with 20 thin crooked paths that start at the centre. After 1 "
             "step the ends form a small ring. After 10 steps they lie in a small cloud. After 100 steps the "
             "cloud is about ten times as wide as the first ring, not a hundred times.")
 def walkers(a, b, c):
     assert round(np.sqrt(100) / np.sqrt(1)) == 10
     paths = walks(20270101)
+    assert np.hypot(*np.moveaxis(paths, 2, 0)).max() < RADIUS
     for panel_c, n, cap in ((a, 1, "1 step"), (b, 10, "10 steps"), (c, 100, "100 steps")):
+        panel_c.view(-RADIUS - 0.3, RADIUS + 0.3, -RADIUS - 4.5, RADIUS + 0.3)
         panel(panel_c, paths, n)
         panel_c.caption = cap
-    bio.not_to_scale(a, (0, -RADIUS - 2))
+    bio.not_to_scale(a, (0, -RADIUS - 0.3))

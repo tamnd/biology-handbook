@@ -1,7 +1,7 @@
 ---
 title: Tự mình đo lấy
 source: content/C1-cell-biology/02-why-cells-are-small/07-why-cells-are-small-lab.md
-source_hash: 7d6a2751
+source_hash: 20068258
 translator: agent:vi-c1-02
 reviewed_by: ""
 ---
@@ -49,12 +49,12 @@ Một người lớn cắt hành tây. Lá kính đậy và lam kính có thể 
 *Tiếp theo.* So sánh vảy thứ ba của một củ hành với vảy trong cùng của nó. Bạn có tìm ra khác biệt lớn mà nghiên cứu đã tìm ra không?
 :::
 
-::: figure fig:onion-photo {fig=c1-02-onion-photo width=0.75 alt="Biểu bì hành tây sống dưới kính hiển vi quang học: những cái hộp dài nằm cạnh nhau như gạch, với thành mỏng trong suốt và một nhân tròn nhỏ trong nhiều hộp."}
-Các tế bào sống của biểu bì hành tây. Hãy tìm thành giữa hai tế bào và một nhân. Rồi tìm một tế bào mà bạn có thể đo từ đầu này tới đầu kia. Bức ảnh lấy từ một thư viện mở chứ không phải từ bộ dụng cụ của ta.
+::: figure fig:onion-photo {fig=c1-02-onion-photo width=0.75 alt="Hình vẽ biểu bì hành tây sống dưới kính hiển vi quang học: những cái hộp dài nằm cạnh nhau như gạch, với thành mỏng trong suốt và một nhân tròn nhỏ trong nhiều hộp."}
+Các tế bào sống của biểu bì hành tây. Hãy tìm thành giữa hai tế bào và một nhân. Rồi tìm một tế bào mà bạn có thể đo từ đầu này tới đầu kia. Đây là một hình vẽ: bức ảnh của chính bạn sẽ không gọn gàng như thế.
 :::
 
-::: figure fig:cheek-photo {fig=c1-02-cheek-photo width=0.75 alt="Các tế bào phẳng, nhợt nhạt với mép không đều và mỗi tế bào có một nhân nhỏ sẫm màu. Một số nằm riêng lẻ và một số nằm thành cụm."}
-Các tế bào từ mặt trong của một má, từ một thư viện mở. Mép không đều vì các tế bào này mỏng, phẳng và đã chết hoặc đang chết: chúng sắp bong ra. Hãy đo các tế bào riêng lẻ và bỏ qua cụm.
+::: figure fig:cheek-photo {fig=c1-02-cheek-photo width=0.75 alt="Hình vẽ các tế bào phẳng, nhợt nhạt với mép không đều và mỗi tế bào có một nhân nhỏ sẫm màu. Một số nằm riêng lẻ và một số nằm thành cụm."}
+Các tế bào từ mặt trong của một má, trong một hình vẽ. Mép không đều vì các tế bào này mỏng, phẳng và đã chết hoặc đang chết: chúng sắp bong ra. Hãy đo các tế bào riêng lẻ và bỏ qua cụm.
 :::
 
 ::: figure fig:lab-scale {fig=c1-02-lab-scale width=0.8 alt="Hai bức ảnh vẽ ở cùng một mức phóng. Bên trái: hai vạch của một thước in sẵn, cách nhau 1 milimét, với con số đếm 1 450 pixel giữa chúng. Bên phải: một tế bào hành tây với con số đếm 450 pixel từ đầu này tới đầu kia."}

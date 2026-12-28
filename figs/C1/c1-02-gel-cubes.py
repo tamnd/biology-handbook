@@ -11,7 +11,7 @@ RIM = 2.8        # millimetres, the simulated mean depth of the dye on every sid
 CUBES = [(10, 0, "1 cm", r"91\%"), (20, 15, "2 cm", r"63\%"), (30, 40, "3 cm", r"46\%")]
 
 
-@figure("c1-02-gel-cubes", size=(FULL, 2.9),
+@figure("c1-02-gel-cubes", size=(4.8, 2.6),
         alt="Three cut cubes with edges of 1, 2 and 3 centimetres, side by side at one scale. Each has a blue "
             "rim of the same depth, 2.8 millimetres. The small one is almost all blue, with a tiny clear core. "
             "The large one is mostly clear.")

@@ -1,2 +1,8 @@
 # Vietnamese labels for figure c1-02-step-sum.
 # Add English to Vietnamese label pairs here when the translation is ready.
+"$\\mathrm{end} = 2$": "$\\text{cuối} = 2$"
+"$\\mathrm{end} = 0$": "$\\text{cuối} = 0$"
+"$\\mathrm{end} = -2$": "$\\text{cuối} = -2$"
+"$\\mathrm{square} = 4$": "$\\text{bình phương} = 4$"
+"$\\mathrm{square} = 0$": "$\\text{bình phương} = 0$"
+"mean of the squares = 2": "trung bình của các bình phương = 2"

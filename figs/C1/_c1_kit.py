@@ -55,3 +55,23 @@ def slipper(c, cx, cy, long, wide, angle=0.0, hair=6.0, **kw):
         c.segment(at(t), at(t, hair), color="muted", width=0.5)
     kw.setdefault("fill", tint("ink", 0.94))
     c.spline([at(math.radians(k)) for k in range(0, 360, 15)], color="ink", width=1.1, closed=True, **kw)
+
+
+def elephant(c, at, wide, fill=None):
+    """An elephant from the side, with the head at the right. It stands at `at` (the middle of its feet) and is
+    `wide` from the tail to the trunk."""
+    x, y = at
+    s = wide / 116
+
+    def q(pts):
+        return [(x + (a - 12) * s, y + b * s) for a, b in pts]
+    skin = fill or tint("ink", 0.78)
+    c.spline(q([(-40, 24), (-42, 42), (-34, 58), (-14, 65), (8, 62), (22, 60), (32, 66), (44, 66), (54, 58), (60, 44),
+                (64, 28), (65, 12), (70, 7), (68, 2), (60, 3), (57, 14), (55, 26), (49, 32), (40, 30), (34, 24),
+                (33, 12), (33, 1), (26, 0), (19, 1), (18, 12), (16, 20), (2, 17), (-12, 19), (-15, 12), (-15, 1),
+                (-22, 0), (-30, 1), (-32, 12)]), color="ink", width=0.8, closed=True, fill=skin)
+    c.spline(q([(40, 58), (28, 60), (18, 50), (19, 36), (27, 28), (34, 36), (40, 44)]), color="ink", width=0.7,
+             closed=True, fill=tint("ink", 0.66))
+    c.spline(q([(51, 34), (58, 27), (64, 27)]), color="white", width=1.8)
+    c.point(q([(48, 52)])[0], color="ink", r=0.7)
+    c.spline(q([(-41, 46), (-47, 34), (-46, 22)]), color="ink", width=0.9)

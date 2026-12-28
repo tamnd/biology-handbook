@@ -23,8 +23,8 @@ def cheek(c, centre, r, seed):
 
 
 @figure("c1-02-cheek-photo", size=(HALF, 2.4), aspect="equal",
-        alt="Flat, pale cells with uneven edges and one small dark nucleus each. Some lie single and some in a "
-            "clump.")
+        alt="A drawing of flat, pale cells with uneven edges and one small dark nucleus each. Some lie single and"
+            " some in a clump.")
 def cheek_photo(c):
     cheek(c, np.array([-16.0, 8.0]), 10, 1)         # single cells
     cheek(c, np.array([15.0, -11.0]), 11, 2)

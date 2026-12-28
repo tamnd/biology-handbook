@@ -45,12 +45,12 @@ An adult cuts the onions. Cover glasses and slides can break: pick up pieces wit
 *Next.* Compare the third scale of one onion with its innermost scale. Do you find the large difference that the study found?
 :::
 
-::: figure fig:onion-photo {fig=c1-02-onion-photo width=0.75 alt="Living onion skin under a light microscope: long boxes side by side like bricks, with thin clear walls and a small round nucleus in many of them."}
-Living cells of onion skin. Find the wall between two cells and one nucleus. Then find a cell that you can measure from end to end. The photograph comes from an open library and not from our kit.
+::: figure fig:onion-photo {fig=c1-02-onion-photo width=0.75 alt="A drawing of living onion skin under a light microscope: long boxes side by side like bricks, with thin clear walls and a small round nucleus in many of them."}
+Living cells of onion skin. Find the wall between two cells and one nucleus. Then find a cell that you can measure from end to end. This is a drawing: your own photograph will be less tidy.
 :::
 
-::: figure fig:cheek-photo {fig=c1-02-cheek-photo width=0.75 alt="Flat, pale cells with uneven edges and one small dark nucleus each. Some lie single and some in a clump."}
-Cells from the inside of a cheek, from an open library. The edges are uneven because these cells are thin, flat and dead or dying: they were about to come off. Measure single cells and leave the clump.
+::: figure fig:cheek-photo {fig=c1-02-cheek-photo width=0.75 alt="A drawing of flat, pale cells with uneven edges and one small dark nucleus each. Some lie single and some in a clump."}
+Cells from the inside of a cheek, in a drawing. The edges are uneven because these cells are thin, flat and dead or dying: they were about to come off. Measure single cells and leave the clump.
 :::
 
 ::: figure fig:lab-scale {fig=c1-02-lab-scale width=0.8 alt="Two photographs drawn at the same zoom. Left: two lines of a printed scale, 1 millimetre apart, with the count of 1,450 pixels between them. Right: an onion cell with the count of 450 pixels from end to end."}

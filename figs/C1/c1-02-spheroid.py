@@ -40,4 +40,4 @@ def spheroid(c):
     dead_dots(c, xb, CORE, seed=5)
     c.text((xb, LARGE + 40), "living rim, dead core", pos="center", size="footnotesize")
     bio.scale_bar(c, (xa - SMALL + 20, -LARGE - 40), 200)
-    bio.not_to_scale(c, ((xa + xb) / 2, -LARGE - 80))
+    c.text(((xa + xb) / 2 - 60, -LARGE - 75), "cells not drawn", pos="center", color="muted")

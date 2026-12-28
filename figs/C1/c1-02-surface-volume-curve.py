@@ -8,7 +8,7 @@ from bhb.figlib import physics as ph
 from _c1_02 import CODE, KEY, lg, decade_grid, log_line  # noqa: F401
 
 # width of a ball (micrometres), surface over volume (per micrometre); all on the line S/V = 6/w
-ONLINE = [("yeast", 5.0, 1.2), ("DLD1", 13.9, 0.43), ("human egg", 120.0, 0.05), ("frog egg", 1250.0, 0.0048)]
+ONLINE = [("yeast", 5.0, 1.2), ("cancer cell", 13.9, 0.43), ("human egg", 120.0, 0.05), ("frog egg", 1250.0, 0.0048)]
 XEXP = [0, 1, 2, 3]
 XLAB = [r"1\,\mu\mathrm{m}", r"10\,\mu\mathrm{m}", r"100\,\mu\mathrm{m}", r"1\,\mathrm{mm}"]
 
