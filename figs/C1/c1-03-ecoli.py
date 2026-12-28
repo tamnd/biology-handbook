@@ -1,21 +1,24 @@
 """C1, Chapter 3, fig:ecoli. Escherichia coli, a bacterium. A close portrait, not to scale with the eukaryotes."""
 
-from bhb.figlib import HALF, bio, figure
+import numpy as np
 
+from _c1_kit import Part, inches
 import _c1_03 as k
+from bhb.figlib import HALF, bio, figure
 
 CODE = "C1"
 
 
-@figure("c1-03-ecoli", size=(HALF, 2.0),
+@figure("c1-03-ecoli", size=(HALF, 1.7),
         alt="A rod-shaped cell with a wall, a single blue coiled loop of DNA lying free inside, orange grains of "
             "ribosomes around it, and several long tails.")
 def ecoli(c):
-    spots = k.draw_bacterium(c, (0, 0), 3.0, 1.3, seed=7, flagella=4, tail_len=3.6)
-    c.text((1.2, 1.1), "wall", pos="right")
-    c.segment((1.1, 1.0), (0.8, 0.62), color="muted", width=0.4)
-    c.text((0, 0), "DNA", pos="center")
-    c.text((1.2, -0.9), "ribosomes", pos="right")
-    c.segment((1.1, -0.8), (spots["ribosome"][0], spots["ribosome"][1]), color="muted", width=0.4)
-    c.text((-3.4, 1.0), "flagella", pos="left")
-    bio.scale_bar(c, (1.5 - 1.0, -1.7), 1.0)
+    inches(c, HALF, 1.7)
+    p = Part(c, (1.62, 0.92), 0.6)                  # inches for one micrometre
+    spots = k.draw_bacterium(p, (0, 0), 2.0, 0.9, seed=7, flagella=4, tail_len=1.75)
+    for at, name, words, pos in (((2.12, 1.36), "wall", "wall", "above"), ((2.12, 0.42), "ribosome", "ribosomes", "below"),
+                                 ((1.42, 0.42), "DNA", "DNA", "below")):
+        c.segment(at, np.array([1.62, 0.92]) + 0.6 * np.array(spots[name]), color="muted", width=0.5)
+        c.text(at, words, pos=pos, gap=1.5)
+    c.text((0.5, 1.4), "flagella", pos="above", gap=1.5)
+    bio.scale_bar(c, (0.1, 0.24), 0.6, text="1 µm")

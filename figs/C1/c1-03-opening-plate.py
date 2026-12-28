@@ -17,9 +17,9 @@ BAR = 10.0       # the shared scale bar, in micrometres
             "large pale vacuole. A 10 micrometre bar stands below all three.")
 def opening_plate(c):
     assert ROD == 2.0 and 10 <= WIDE <= 20 and BAR == 10.0
-    k.draw_bacterium(c, (0, 0), ROD, 0.9, seed=1, flagella=1)
+    k.draw_bacterium(c, (1.5, 0), ROD, 0.9, seed=1, flagella=1)
     k.draw_animal(c, (16, 0), WIDE / 2, seed=2, rooms=False)
     k.draw_plant(c, (34, 0), WIDE / 2, WIDE / 2 - 0.5, seed=4, rooms=False)
-    for x, name in ((0, "bacterium"), (16, "animal cell"), (34, "plant cell")):
-        c.text((x, -8.6), name, pos="below")
-    bio.scale_bar(c, (16 - BAR / 2, -11.2), BAR)
+    for x, name in ((1.5, "bacterium"), (16, "animal cell"), (34, "plant cell")):
+        c.text((x, -7.9), name, pos="below")
+    bio.scale_bar(c, (16 - BAR / 2, -10.9), BAR)

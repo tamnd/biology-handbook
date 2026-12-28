@@ -29,30 +29,27 @@ def small_euk(c, at, r, accent_mito=False, mito=True):
             "soil and gut where bacteria, archaea and eukaryotes live together. A tag at each stop names the domains.")
 def across_scales(c):
     for a, b in zip(STOPS[:-1], STOPS[1:]):
-        c.arrow((a + 3.2, 0), (b - 3.2, 0), color="muted")
+        c.arrow((a + (2.2 if a == 0 else 3.4), 0), (b - (3.6 if b == 27 else 3.2), 0), color="muted")
     # 1. a single bacterium
     k.draw_bacterium(c, (STOPS[0], 0), 3.0, 1.3, seed=7, flagella=2, tail_len=2.4)
     # 2. a eukaryote cell; the accent marks the mitochondria, the trace of the bacterial guest
     small_euk(c, (STOPS[1], 0), 2.6, accent_mito=True)
-    c.text((STOPS[1], 3.0), "mitochondria: former bacteria", pos="above", color="accent")
+    c.text((STOPS[1], 3.6), "mitochondria: former bacteria", pos="above", color="accent")
     # 3. a tissue of many eukaryote cells
     rng = np.random.default_rng(5)
-    for gx in (-2, 0, 2):
-        for gy in (-2, 0, 2):
+    for gx in (-1.95, 0, 1.95):
+        for gy in (-1.95, 0, 1.95):
             p = (STOPS[2] + gx + rng.uniform(-0.3, 0.3), gy + rng.uniform(-0.3, 0.3))
             poly = k.blob(p, 1.1, 1.1, abs(int(10 * gx + gy)) + 1, wobble=0.18, n=18)
             c.path(poly, color=k.MEMBRANE, width=0.6, closed=True, fill=k.CYTO)
             c.circle(p, 0.3, color=k.DNA, width=0.0, fill=k.DNA)
     # 4. a whole tree beside a whole animal
-    tx = STOPS[3] - 1.4
-    c.segment((tx, -3), (tx, 0), color=k.WALL, width=1.4)
-    c.circle((tx, 1.4), 1.6, color=k.CHLORO, width=1.0, fill="#DDEBDD")
-    ax = STOPS[3] + 2.0
-    c.path([(ax - 1.1, -2.2), (ax - 1.1, -0.6), (ax - 0.4, 0.2), (ax + 0.9, 0.2), (ax + 1.1, -0.6),
-            (ax + 1.1, -2.2)], color="ink", width=0.9, closed=True, fill="#EFEBE4")
-    c.circle((ax + 1.0, 0.7), 0.5, color="ink", width=0.9, fill="#EFEBE4")
-    for dx in (-0.8, -0.3, 0.6, 1.0):
-        c.segment((ax + dx, -2.2), (ax + dx, -3.0), color="ink", width=0.8)
+    tx = STOPS[3] - 1.7
+    c.path([(tx - 0.28, -2.6), (tx - 0.16, 0.2), (tx + 0.16, 0.2), (tx + 0.28, -2.6)], color=k.WALL, width=0.9,
+           closed=True, fill=k.WALL)
+    c.path(k.blob((tx, 1.4), 1.7, 1.8, 12, wobble=0.3, modes=(5, 7, 9)), color=k.CHLORO, width=1.0, closed=True,
+           fill="#DDEBDD")
+    bio.mouse(c, at=(STOPS[3] + 0.6, -2.6), long=2.4)
     # 5. a patch of soil and gut with all three domains
     px = STOPS[4]
     c.rounded_rect(px - 2.6, -2.6, px + 2.6, 2.6, 0.5, color="muted", width=0.7, fill="#F3EFE6")

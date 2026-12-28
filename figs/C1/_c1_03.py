@@ -123,8 +123,8 @@ def flagellum(c, start, direction, length, seed, color="ink"):
     along = np.array(direction, float)
     along = along / np.hypot(*along)
     perp = np.array([-along[1], along[0]])
-    amp = 0.18 * length * np.clip(s * 6, 0, 1)
-    wave = amp * np.sin(2 * np.pi * 3.0 * s + rng.uniform(0, 2))
+    amp = 0.075 * length * np.clip(s * 6, 0, 1)
+    wave = amp * np.sin(2 * np.pi * 4.0 * s + rng.uniform(0, 2))
     pts = np.array(start) + np.outer(s * length, along) + np.outer(wave, perp)
     c.path(pts, color=color, width=0.7)
 
@@ -135,7 +135,7 @@ def draw_bacterium(c, centre, length, width, seed=1, flagella=0, tail_len=None):
     half, r = length / 2, width / 2
     tail_len = tail_len if tail_len is not None else 1.3 * length
     for i in range(flagella):
-        ang = 180 + (i - (flagella - 1) / 2) * 22
+        ang = 180 - (i - (flagella - 1) / 2) * 13
         d = (np.cos(np.radians(ang)), np.sin(np.radians(ang)))
         flagellum(c, (cx - half + 0.05, cy + (i - (flagella - 1) / 2) * 0.18 * width), d, tail_len, seed + i)
     c.rounded_rect(cx - half, cy - r, cx + half, cy + r, r, fill=CYTO, color=None)
@@ -143,11 +143,12 @@ def draw_bacterium(c, centre, length, width, seed=1, flagella=0, tail_len=None):
     g = 0.14 * width
     c.rounded_rect(cx - half + g, cy - r + g, cx + half - g, cy + r - g, r - g, color=MEMBRANE, width=0.7)
     body = blob(centre, half * 0.98, r * 0.98, seed, wobble=0.02, n=60)
-    lp = loop(centre, 0.42 * length, 0.30 * width, seed + 3)
+    lp = loop(centre, 0.29 * length, 0.21 * width, seed + 3)      # it stays inside the membrane
     c.path(lp, color=DNA, width=1.0, closed=True)
-    pts = scatter(body * 0.82 + np.array(centre) * 0.18, seed + 5, 11, 0.20 * width)
+    pts = scatter((body - centre) * (0.80, 0.58) + centre, seed + 5, 11, 0.20 * width)
     grains(c, pts, 0.07 * width)
-    return {"wall": (cx + half * 0.5, cy + r), "DNA": (cx, cy), "ribosome": tuple(pts[0]) if len(pts) else centre,
+    return {"wall": (cx + half * 0.5, cy + r), "DNA": tuple(lp[np.argmin(lp[:, 1])]),
+            "ribosome": tuple(max(pts, key=lambda q: q[0] - q[1])) if len(pts) else centre,
             "membrane": (cx - half * 0.5, cy - r),
             "flagellum": (cx - half - 0.4 * tail_len, cy) if flagella else None}
 
@@ -168,23 +169,32 @@ def draw_animal(c, centre, radius, seed=2, accent_nucleus=True, rooms=True):
         x = npos[0] + nr * 0.5 * np.cos(a) + nr * 0.33 * np.sin(5 * np.pi * s + i)
         y = npos[1] + nr * 0.5 * np.sin(a) + nr * 0.33 * (s - 0.5)
         c.path(np.stack([x, y], axis=1), color="white", width=0.5)
+    taken = [(npos, nr + 0.07 * radius)]
+    spots = {"nucleus": (npos[0] + 0.6 * nr, npos[1] + 0.6 * nr), "membrane": (cx, cy + radius)}
     if rooms:
-        for i, ang in enumerate((300, 20, 70, 340)):
-            p = (cx + 0.62 * radius * np.cos(np.radians(ang)), cy + 0.62 * radius * np.sin(np.radians(ang)))
+        for i, ang in enumerate((28, 78, 322, 236)):
+            p = (cx + 0.7 * radius * np.cos(np.radians(ang)), cy + 0.7 * radius * np.sin(np.radians(ang)))
             sausage(c, p, 0.42 * radius, 0.17 * radius, ang + 90, seed + 10 + i)
-        _er(c, (npos[0] + nr + 0.10 * radius, npos[1] - 0.2 * radius), 0.5 * radius, seed)
-        _golgi(c, (cx + 0.12 * radius, cy - 0.52 * radius), 0.42 * radius)
-        for i, ang in enumerate((150, 210, 110)):
+            taken.append((p, 0.24 * radius))
+            spots["mitochondrion"] = p if i == 0 else spots["mitochondrion"]
+        p = (cx + 0.46 * radius, cy - 0.06 * radius)
+        _er(c, p, 0.44 * radius, seed)
+        taken.append((p, 0.26 * radius))
+        spots["rough ER"] = (p[0] + 0.1 * radius, p[1] - 0.12 * radius)
+        p = (cx + 0.08 * radius, cy - 0.56 * radius)
+        _golgi(c, p, 0.42 * radius)
+        taken.append((p, 0.24 * radius))
+        spots["Golgi"] = (p[0] - 0.08 * radius, p[1] - 0.06 * radius)
+        for ang in (150, 200, 112):
             p = (cx + 0.78 * radius * np.cos(np.radians(ang)), cy + 0.78 * radius * np.sin(np.radians(ang)))
             c.circle(p, 0.07 * radius, color="ink", width=0.6, fill="#F0F0F0")
-    body = blob(centre, radius * 0.9, radius * 0.9, seed, wobble=0.0, n=60)
-    pts = scatter(body, seed + 30, 26, 0.12 * radius)
-    pts = [p for p in pts if np.hypot(*(p - np.array(npos))) > nr + 0.1 * radius]
+            taken.append((p, 0.12 * radius))
+    body = blob(centre, radius * 0.87, radius * 0.87, seed, wobble=0.0, n=60)
+    pts = scatter(body, seed + 30, 46, 0.12 * radius)
+    pts = [p for p in pts if all(np.hypot(*(p - np.array(q))) > r + 0.03 * radius for q, r in taken)]
     grains(c, np.array(pts), 0.035 * radius)
-    return {"nucleus": npos, "mitochondrion": (cx + 0.62 * radius, cy - 0.3 * radius),
-            "membrane": (cx, cy + radius), "ribosome": tuple(pts[0]) if pts else centre}
-
-
+    spots["ribosome"] = tuple(pts[0]) if pts else centre
+    return spots
 def _er(c, at, size, seed):
     """A folded sheet of rough endoplasmic reticulum with grains on it."""
     rng = np.random.default_rng(seed + 7)
@@ -218,30 +228,36 @@ def draw_plant(c, centre, half_w, half_h, seed=4, accent_nucleus=True, rooms=Tru
     c.rounded_rect(x0, y0, x1, y1, rr, color=WALL, width=1.6)
     t = 0.10 * min(half_w, half_h)
     c.rounded_rect(x0 + t, y0 + t, x1 - t, y1 - t, rr, color=MEMBRANE, width=0.7)
-    vac = blob(centre, half_w * 0.74, half_h * 0.72, seed + 1, wobble=0.05, n=60)
+    npos = (cx - half_w * 0.64, cy + half_h * 0.62)
+    nr = 0.21 * min(half_w, half_h)
+    vac = []                    # the vacuole fills the middle and leaves room for the nucleus in the corner
+    for t in np.linspace(0, 2 * np.pi, 90, endpoint=False):
+        u = np.array([np.cos(t), np.sin(t)])
+        r = 0.66 / (abs(u[0]) ** 3.2 + abs(u[1]) ** 3.2) ** (1 / 3.2)
+        while r > 0.2 and np.hypot(cx + r * half_w * u[0] - npos[0], cy + r * half_h * u[1] - npos[1]) < 1.35 * nr:
+            r -= 0.01
+        vac.append((cx + r * half_w * u[0], cy + r * half_h * u[1]))
     c.path(vac, color=STORE, width=0.9, closed=True, fill="#E6F2F6")
-    npos = (cx - half_w * 0.56, cy + half_h * 0.5)
-    nr = 0.22 * min(half_w, half_h)
     ncol = NUCLEUS if accent_nucleus else DNA
     c.circle(npos, nr, fill=ncol, color=ncol, width=1.0)
     c.circle(npos, nr, color="#5A1E10" if accent_nucleus else "ink", width=0.8)
+    spots = {"nucleus": npos, "cell wall": (cx + half_w, cy), "vacuole": (cx + half_w * 0.2, cy - half_h * 0.1)}
     if not rooms:
-        return {"nucleus": npos, "cell wall": (cx + half_w, cy),
-                "vacuole": (cx + half_w * 0.2, cy - half_h * 0.1)}
-    for i, ang in enumerate((210, 150, 30, 330)):
-        p = (cx + 0.80 * half_w * np.cos(np.radians(ang)), cy + 0.80 * half_h * np.sin(np.radians(ang)))
-        _chloroplast(c, p, 0.26 * min(half_w, half_h), ang + 90, seed + 20 + i)
-    for i, ang in enumerate((255, 285)):
-        p = (cx + 0.5 * half_w * np.cos(np.radians(ang)), cy + 0.8 * half_h * np.sin(np.radians(ang)))
-        sausage(c, p, 0.34 * min(half_w, half_h), 0.13 * min(half_w, half_h), ang, seed + 40 + i)
-    return {"nucleus": npos, "cell wall": (cx + half_w, cy),
-            "vacuole": (cx + half_w * 0.2, cy - half_h * 0.1),
-            "chloroplast": (cx + 0.80 * half_w * np.cos(np.radians(30)), cy + 0.80 * half_h * np.sin(np.radians(30)))}
-
-
+        return spots
+    m = min(half_w, half_h)
+    for i, (x, y, ang) in enumerate(((0.785, 0.45, 90), (0.785, -0.2, 90), (-0.785, -0.45, 90), (-0.785, 0.1, 90),
+                                     (0.3, 0.785, 0), (-0.25, -0.785, 0))):
+        p = (cx + x * half_w, cy + y * half_h)
+        _chloroplast(c, p, 0.19 * m, ang, seed + 20 + i)
+        spots.setdefault("chloroplast", p)
+    for i, (x, y, ang) in enumerate(((0.35, -0.79, 0), (0.78, -0.62, 80))):
+        p = (cx + x * half_w, cy + y * half_h)
+        sausage(c, p, 0.3 * m, 0.12 * m, ang, seed + 40 + i)
+        spots.setdefault("mitochondrion", p)
+    return spots
 def _chloroplast(c, at, size, angle, seed):
     """A green oval with a few stacks of discs (grana)."""
-    out = blob(at, size, 0.55 * size, seed, wobble=0.04, n=40)
+    out = blob(at, size, 0.46 * size, seed, wobble=0.03, n=40)
     ca, sa = np.cos(np.radians(angle)), np.sin(np.radians(angle))
     rot = np.array([[ca, -sa], [sa, ca]])
     out = (out - at) @ rot.T + at

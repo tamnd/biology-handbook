@@ -2,6 +2,7 @@
 
 import numpy as np
 
+from _c1_kit import lines
 from bhb.figlib import WIDE, figure
 
 import _c1_03 as k
@@ -32,8 +33,8 @@ def icon_membrane(c, at):
 def icon_two(c, at):
     cx, cy = at
     c.rounded_rect(cx - 0.6, cy - 0.12, cx - 0.2, cy + 0.12, 0.12, color="ink", width=0.7)
-    c.circle((cx + 0.3, cy), 0.33, color="ink", width=0.7)
-    c.circle((cx + 0.3, cy), 0.12, color="accent", width=0.0, fill="accent")
+    c.circle((cx + 0.14, cy), 0.33, color="ink", width=0.7)
+    c.circle((cx + 0.14, cy), 0.12, color="accent", width=0.0, fill="accent")
 
 
 def icon_tree(c, at):
@@ -71,18 +72,18 @@ def chapter_map(c):
     n1, n2, n3, n4, n6 = (0, 0), (4.6, 0), (9.2, 2.6), (9.2, -2.6), (13.8, 0)
     lab = (4.6, -3.4)
     c.arrow(n1, (n2[0] - BW / 2, n2[1]), color="muted")
-    c.arrow((n2[0], n2[1] + BH / 2), (n3[0] - BW / 2, n3[1]), color="muted")
-    c.arrow((n2[0], n2[1] - BH / 2), (n4[0] - BW / 2, n4[1]), color="muted")
+    c.arrow((n2[0] + BW / 2, n2[1] + 0.2), (n3[0] - BW / 2, n3[1]), color="muted")
+    c.arrow((n2[0] + BW / 2, n2[1] - 0.2), (n4[0] - BW / 2, n4[1]), color="muted")
     c.arrow((n3[0] + BW / 2, n3[1]), (n6[0], n6[1] + BH / 2), color="muted")
-    c.arrow((n4[0] + BW / 2, n4[1]), (n6[0], n6[1] - BH / 2), color="muted")
+    c.arrow((n4[0] + BW / 2, n4[1]), (n6[0] - BW / 2, n6[1] - 0.25), color="muted")
     c.segment((n2[0], n2[1] - BH / 2), (lab[0], lab[1] + BH / 2), color="muted", width=0.5, dash="dashed")
     for at, num, icon in ((n1, 1, icon_membrane), (n2, 2, icon_two), (n3, 3, icon_tree),
                           (n4, 4, icon_ruler), (n6, 6, icon_scales), (lab, 5, icon_flask)):
         box(c, at, num, accent=(num == 2))
         icon(c, (at[0] + 0.25, at[1]))
     name(c, (n1[0], n1[1] - BH / 2), "what every cell has")
-    name(c, (n2[0], n2[1] + BH / 2), "two floor plans", pos="above")
-    name(c, (n3[0], n3[1] + BH / 2), "the three domains", pos="above")
+    lines(c, (n2[0], n2[1] + BH / 2 + 0.35), "two floor\\\\plans", pos="above")
+    name(c, (n3[0], n3[1] + BH / 2 + 0.35), "the three domains", pos="above")
     name(c, (n4[0], n4[1] - BH / 2), "sizes and genomes")
-    name(c, (n6[0], n6[1] - BH / 2), "across scales")
+    lines(c, (n6[0], n6[1] - BH / 2), "across\\\\scales", pos="below")
     name(c, (lab[0], lab[1] - BH / 2), "the lab")

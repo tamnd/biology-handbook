@@ -2,6 +2,7 @@
 
 import numpy as np
 
+from _c1_kit import Part, inches
 from bhb.figlib import WIDE, figure
 
 import _c1_03 as k
@@ -37,35 +38,34 @@ def icon_atp(c, at):
     c.text((at[0], at[1] - 0.9), "ATP", pos="below")
 
 
-@figure("c1-03-summary-two-plans", size=(WIDE, 2.9),
+@figure("c1-03-summary-two-plans", size=(5.0, 3.25),
         alt="On the left, four icons under the words every cell: a double-line membrane, a DNA thread, a ribosome "
             "grain and an ATP molecule. On the right, a small bacterium labelled prokaryote and a large cell with a "
             "rust-red nucleus and rooms labelled eukaryote. Above, three branches labelled Bacteria, Archaea and "
             "Eukaryotes, with the Eukaryote branch rising from within the Archaea.")
 def summary_two_plans(c):
+    inches(c, 5.0, 3.25)
     # the three domains, above both, drawn in ink so the accent stays on the nucleus alone
-    root = (-6, 7.0)
-    c.segment(root, (root[0], 8.0), color="ink", width=1.2)
-    c.segment((root[0], 8.0), (2.0, 8.0), color="ink", width=1.2)        # Bacteria
-    c.text((2.1, 8.0), "Bacteria", pos="right")
-    c.segment(root, (root[0] + 2.0, 7.0), color="ink", width=1.2)
-    c.segment((root[0] + 2.0, 7.0), (root[0] + 2.0, 7.6), color="ink", width=1.2)
-    c.segment((root[0] + 2.0, 7.6), (2.0, 7.6), color="ink", width=1.2)  # Archaea
-    c.text((2.1, 7.6), "Archaea", pos="right")
-    c.segment((root[0] + 2.0, 7.0), (root[0] + 2.0, 6.4), color="ink", width=1.2)
-    c.segment((root[0] + 2.0, 6.4), (2.0, 6.4), color="ink", width=1.2)  # Eukaryotes, from within the archaea
-    c.text((2.1, 6.4), "Eukaryotes", pos="right")
+    top, mid, low = 3.0, 2.75, 2.5
+    for pts in ([(1.3, 2.8), (1.3, top), (2.9, top)], [(1.3, 2.8), (1.3, 2.62), (1.8, 2.62), (1.8, mid), (2.9, mid)],
+                [(1.8, 2.62), (1.8, low), (2.9, low)]):       # the Eukaryotes rise from within the Archaea
+        c.path(pts, color="ink", width=1.2)
+    for y, words in ((top, "Bacteria"), (mid, "Archaea"), (low, "Eukaryotes")):
+        c.text((2.9, y), words, pos="right")
     # left: every cell has the same four things
-    c.text((-6.4, 4.6), "every cell", pos="center")
-    icon_membrane(c, (-8.3, 3.0))
-    icon_dna(c, (-4.5, 3.0))
-    icon_ribosome(c, (-8.3, 0.8))
-    icon_atp(c, (-4.5, 0.8))
-    c.segment((-2.6, 5.0), (-2.6, -2.0), color="light", width=0.6)
+    c.text((0.98, 2.1), "every cell", pos="center")
+    p = Part(c, (0, 0), 0.24)
+    icon_membrane(p, (2.1, 6.9))
+    icon_dna(p, (6.2, 6.9))
+    icon_ribosome(p, (2.1, 3.1))
+    icon_atp(p, (6.2, 3.1))
+    c.segment((2.05, 2.2), (2.05, 0.1), color="light", width=0.6)
     # right: the two plans
-    k.draw_bacterium(c, (1.0, 2.6), 2.2, 1.0, seed=1, flagella=1, tail_len=2.0)
-    c.text((1.0, 1.4), "prokaryote", pos="below")
-    r = k.draw_animal(c, (8.0, 0.5), 3.4, seed=2)
-    c.text((8.0, -3.2), "eukaryote", pos="below")
-    c.segment((11.4, 4.0), r["nucleus"], color="muted", width=0.4)
-    c.text((11.4, 4.0), "nucleus", pos="right", color="accent")
+    p = Part(c, (2.86, 1.3), 0.24)
+    k.draw_bacterium(p, (0, 0), 2.2, 1.0, seed=1, flagella=1, tail_len=1.7)
+    c.text((2.68, 1.12), "prokaryote", pos="below")
+    p = Part(c, (4.08, 1.16), 0.2)
+    r = k.draw_animal(p, (0, 0), 3.9, seed=2)
+    c.text((4.08, 0.34), "eukaryote", pos="below")
+    c.segment((3.4, 2.02), np.array([4.08, 1.16]) + 0.2 * np.array(r["nucleus"]) - (0.25, 0), color="muted", width=0.5)
+    c.text((3.4, 2.02), "nucleus", pos="above", color="accent", gap=1.5)
