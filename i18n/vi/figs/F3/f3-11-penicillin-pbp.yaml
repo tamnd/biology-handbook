@@ -1,6 +1,7 @@
-# F3, Chapter 11, fig:penicillin-pbp. Penicillin acylates a penicillin-binding protein.
-"beta-lactam ring": "vòng beta-lactam"
-"strained": "căng"
-"ring opened, serine acylated": "vòng đã mở, serine đã acyl hoá"
-"active site blocked": "vị trí hoạt động bị chặn"
-"the serine opens the strained amide ring and ends up acylated, so the wall-building enzyme is stopped": "serine mở vòng amide căng và cuối cùng bị acyl hoá, nên enzyme dựng thành bị dừng"
+# F3, Chapter 11, fig:f3-11-penicillin-pbp.
+"enzyme": "enzyme"
+"Ser": "Ser"
+"the strained beta-lactam ring": "vòng beta-lactam bị căng"
+"blocked": "bị chặn"
+"ring opened": "vòng đã mở"
+"the serine opens the strained amide ring and ends up acylated,\\\\so the enzyme that builds the wall is stopped": "serine mở vòng amide căng và cuối cùng bị acyl hoá,\\\\nên enzyme dựng thành bị dừng"

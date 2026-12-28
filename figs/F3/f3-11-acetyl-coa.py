@@ -1,34 +1,29 @@
-"""F3, Chapter 11, fig:acetyl-coa. The acetyl group rides on coenzyme A as a thioester."""
+"""F3, Chapter 11, fig:f3-11-acetyl-coa. The acetyl group on the sulphur of coenzyme A."""
 
-from _f3_11 import CODE, carbonyl, w  # noqa: F401
-from bhb.figlib import figure
+import math
 
-ALT = ("A molecule drawn left to right. On the left, an acetyl group CH3-C with a double-bonded oxygen. It is"
-       " joined through a sulphur atom to a long chain drawn as a simplified ribbon ending in a labelled blob"
-       " marked coenzyme A, CoA. The sulphur-to-carbonyl bond is ringed and labelled the thioester bond, the"
-       " reactive handle. A note reads the acetyl group rides on coenzyme A as a thioester, ready to be handed"
-       " off.")
+import numpy as np
+from _f3_11 import acyl
+from _f3_kit import CODE, inch  # noqa: F401
+from bhb.figlib import figure, tint
 
 
-@figure("f3-11-acetyl-coa", size=(w(0.92), 2.6), aspect="auto", alt=ALT)
+@figure("f3-11-acetyl-coa", size=(4.86, 1.9),
+        alt="A molecule drawn left to right. On the left, an acetyl group CH3-C with a double-bonded oxygen. It"
+            " is joined through a sulphur atom to a long chain drawn as a simplified ribbon ending in a labelled"
+            " blob marked coenzyme A, CoA. The sulphur-to-carbonyl bond is drawn in the accent colour and labelled"
+            " the thioester bond, the reactive handle. A note reads the acetyl group rides on coenzyme A as a"
+            " thioester, ready to be handed off.")
 def acetyl_coa(c):
-    y = 1.9
-    # the acetyl group
-    c.label((0.6, y), r"\mathrm{CH_3}", pos="center", size="small", color="accent")
-    c.segment((0.92, y), (1.18, y), color="accent", width=0.9)
-    carbonyl(c, (1.3, y), color="accent")
-    # the thioester bond to sulphur
-    c.segment((1.42, y), (1.72, y), color="ink", width=0.9)
-    c.label((1.88, y), r"\mathrm{S}", pos="center", size="small", color="ink")
-    # ring and label the thioester bond
-    c.circle((1.57, y), 0.28, color="muted", width=0.8)
-    c.text((1.57, y - 0.55), "the thioester bond,", pos="center", size="scriptsize", color="mutedtext")
-    c.text((1.57, y - 0.82), "the reactive handle", pos="center", size="scriptsize", color="mutedtext")
-    # the ribbon to coenzyme A
-    c.spline([(2.05, y), (2.6, y + 0.3), (3.2, y - 0.3), (3.8, y + 0.25), (4.3, y)], color="muted", width=1.2)
-    c.circle((4.75, y), 0.4, color="ink", width=1.0, fill="light")
-    c.label((4.75, y), r"\mathrm{CoA}", pos="center", size="scriptsize", color="ink")
-    c.text((4.75, y - 0.6), "coenzyme A", pos="center", size="footnotesize", color="ink")
-
-    c.text((2.6, 0.55), "the acetyl group rides on coenzyme A as a thioester, ready to be handed off",
-           pos="center", size="footnotesize", color="ink")
+    inch(c)
+    b = 0.42
+    m = acyl(c, (0.75, 0), "S", b, chain="H3C", hi="X C-X")
+    q = m["X"]
+    xs = np.linspace(q[0] + 0.12, 3.05, 60)
+    c.curve([(x, q[1] + 0.07 * math.sin((x - xs[0]) * 14)) for x in xs], color="ink", width=1.6)
+    c.rounded_rect(3.05, q[1] - 0.3, 4.4, q[1] + 0.3, 0.14, fill=tint("dna", 0.8), color="ink", width=1.0)
+    c.text((3.72, q[1]), "coenzyme A", pos="center")
+    c.segment((1.0, -0.2), (1.25, -0.56), color="accent", width=0.8)
+    c.text((1.3, -0.62), "the thioester bond, the reactive handle", pos="right", gap=0, color="accent")
+    c.text((0.65, 0.68), "the acetyl group", pos="center", color="dna")
+    c.text((2.2, -0.95), "the acetyl group rides on coenzyme A, ready to be handed off", pos="center", color="muted")

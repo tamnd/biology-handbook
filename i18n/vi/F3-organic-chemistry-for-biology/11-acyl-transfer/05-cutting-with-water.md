@@ -1,7 +1,7 @@
 ---
 title: Cắt bằng nước
 source: content/F3-organic-chemistry-for-biology/11-acyl-transfer/05-cutting-with-water.md
-source_hash: 2c8cee61
+source_hash: 8aadeaab
 translator: agent:f3-ch11
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Một lần cắt bằng nước là một phản ứng thuỷ phân, từ tiế
 
 @fig:f3-11-hydrolysis vẽ lần cắt một ester làm trường hợp đơn giản. Oxy của nước là tác nhân ái nhân, còn alcohol là nhóm rời.
 
-::: figure fig:f3-11-hydrolysis {fig=f3-11-hydrolysis width=1 alt="Một phản ứng vẽ từ trái sang phải. Bên trái, một ester R-C nối đôi O nối với O-R phẩy, với một phân tử nước ở dưới mang một cặp electron tự do và một mũi tên cong đi từ oxy của nước lên carbon carbonyl. Một mũi tên phản ứng ghi nước cộng vào, nhóm cũ rời đi chỉ sang phải. Bên phải, hai sản phẩm: acid carboxylic R-C nối đôi O nối với O H, và alcohol H-O-R phẩy được giải phóng sang một bên. Một ghi chú viết nước cắt ester: nhóm acyl kết thúc trên oxy của nước thành một acid, và alcohol rời đi."}
+::: figure fig:f3-11-hydrolysis {fig=f3-11-hydrolysis width=1 alt="Một phản ứng vẽ từ trái sang phải. Bên trái, một ester R-C nối đôi O nối với O-R phẩy, với một phân tử nước ở dưới mang một cặp electron tự do và một mũi tên cong đi từ oxy của nước lên carbon carbonyl, và một mũi tên cong thứ hai từ liên kết đôi lên oxy của nó. Một mũi tên phản ứng ghi nước cộng vào, nhóm cũ rời đi chỉ sang phải. Bên phải, hai sản phẩm: acid carboxylic R-C nối đôi O nối với O H, và alcohol H-O-R phẩy được giải phóng sang một bên. Một ghi chú viết nước cắt ester: nhóm acyl kết thúc trên oxy của nước thành một acid, và alcohol rời đi."}
 Phản ứng thuỷ phân một ester. Nước là tác nhân ái nhân: oxy của nó cộng vào carbon carbonyl, chất trung gian tứ diện hình thành, và alcohol rời đi. Nhóm acyl kết thúc trên một oxy đến từ nước, nên ester trở thành một acid carboxylic. Cùng một lần cắt ấy chạy trên bất kỳ dẫn xuất nào, nhanh với một ester và chậm với một amide.
 :::
 
@@ -34,7 +34,7 @@ Amide nằm ở chân thang, nên một liên kết peptide là liên kết khó
 
 Vì cặp electron tự do của nitơ được chia sẻ vào carbonyl, liên kết carbon-với-nitơ một phần là đơn và một phần là đôi. Một liên kết carbon-với-nitơ đơn thuần dài khoảng $0.147\ \mathrm{nm}$ và một liên kết đôi thuần khoảng $0.127\ \mathrm{nm}$; liên kết peptide đo được khoảng $0.133\ \mathrm{nm}$, nằm giữa hai giá trị [@pauling1960]. Liên kết đôi một phần cũng cứng, nên sáu nguyên tử của nhóm peptide nằm phẳng, một sự thật định hình mọi protein. Độ dài liên kết cho thấy điều này có thể đọc thẳng từ bất kỳ cấu trúc protein nào đã giải, chẳng hạn lysozyme trong ngân hàng dữ liệu công cộng.
 
-::: figure fig:f3-11-peptide-bond {fig=f3-11-peptide-bond width=1 alt="Hai hình vẽ một liên kết peptide cạnh nhau. Bên trái, nhóm amide: một carbon carbonyl nối đôi lên một oxy và nối đơn ngang sang một nitơ mang một hydro, với cặp electron tự do của nitơ được vẽ và một mũi tên cong cho thấy nó chia sẻ về phía liên kết carbon-với-nitơ; nhóm sáu nguyên tử phẳng được tô bóng. Bên phải, một thang độ dài liên kết carbon-với-nitơ: một vạch ngắn ở 0.127 nanomét ghi liên kết đôi, một vạch dài ở 0.147 nanomét ghi liên kết đơn, và một vạch giữa chúng ở 0.133 nanomét ghi liên kết peptide, với một dấu ngoặc cho thấy nó nằm giữa đơn và đôi. Một ghi chú viết nitơ chia sẻ cặp electron của nó, nên liên kết peptide một phần là đôi, ngắn, cứng và khó cắt."}
+::: figure fig:f3-11-peptide-bond {fig=f3-11-peptide-bond width=1 alt="Hai hình vẽ một liên kết peptide cạnh nhau. Bên trái, nhóm amide: một carbon carbonyl nối đôi lên một oxy và nối đơn ngang sang một nitơ mang một hydro, với cặp electron tự do của nitơ được vẽ và một mũi tên cong cho thấy nó chia sẻ về phía liên kết carbon-với-nitơ, trong khi một mũi tên thứ hai đưa cặp của liên kết đôi lên oxy; nhóm sáu nguyên tử phẳng được tô bóng. Bên phải, một thang độ dài liên kết carbon-với-nitơ: một điểm ở 0,127 nanomét ghi liên kết đôi, một điểm ở 0,147 nanomét ghi liên kết đơn, và một điểm giữa chúng ở 0,133 nanomét ghi liên kết peptide, gần liên kết đôi hơn. Một ghi chú viết nitơ chia sẻ cặp electron của nó, nên liên kết peptide một phần là đôi, ngắn, cứng và khó cắt."}
 Vì sao một liên kết peptide bền lâu. Cặp electron tự do của nitơ chia sẻ vào carbonyl, nên liên kết carbon-với-nitơ một phần là đôi: ngắn hơn một liên kết đơn, dài hơn một liên kết đôi, và cứng đủ để giữ nhóm nằm phẳng. Cặp electron được chia sẻ ổn định carbonyl trước nước và làm nitơ thành một nhóm rời kém, nên amide là dẫn xuất khó cắt nhất.
 :::
 

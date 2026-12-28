@@ -1,45 +1,31 @@
-"""F3, Chapter 11, fig:hydrolysis. Water cuts an ester to an acid and an alcohol."""
+"""F3, Chapter 11, fig:f3-11-hydrolysis. Water adds to the carbonyl carbon of an ester, and the alcohol leaves."""
 
-from _f3_11 import CODE, carbonyl, lone_pair, push, w  # noqa: F401
-from bhb.figlib import figure
-
-ALT = ("A reaction drawn left to right. On the left, an ester R-C double bond O joined to O-R prime, with a water"
-       " molecule below carrying a lone pair and a curved arrow from the water oxygen up to the carbonyl carbon. A"
-       " reaction arrow labelled water adds, old group leaves points right. On the right, two products: the"
-       " carboxylic acid R-C double bond O joined to O H, and the alcohol H-O-R prime released to one side. A note"
-       " reads water cuts the ester: the acyl group ends on the water oxygen as an acid, and the alcohol leaves.")
+from _f3_11 import acyl
+from _f3_kit import CODE, Mol, go, inch, lines, push  # noqa: F401
+from bhb.figlib import BACK, figure, tint
 
 
-@figure("f3-11-hydrolysis", size=(w(1), 2.8), aspect="auto", alt=ALT)
+@figure("f3-11-hydrolysis", size=(5.29, 2.3),
+        alt="A reaction drawn left to right. On the left, an ester R-C double bond O joined to O-R prime, with a"
+            " water molecule below carrying a lone pair and a curved arrow from the water oxygen up to the"
+            " carbonyl carbon, and a second curved arrow from the double bond onto its oxygen. A reaction arrow"
+            " labelled water adds, old group leaves points right. On the right, two products: the carboxylic acid"
+            " R-C double bond O joined to O H, and the alcohol H-O-R prime released to one side. A note reads"
+            " water cuts the ester: the acyl group ends on the water oxygen as an acid, and the alcohol leaves.")
 def hydrolysis(c):
-    y = 2.0
-    # the ester on the left
-    x = 1.3
-    c.label((x - 0.5, y), r"\mathrm{R}", pos="center", size="small", color="ink")
-    c.segment((x - 0.34, y), (x - 0.1, y), color="ink", width=0.9)
-    carbonyl(c, (x, y), color="ink")
-    c.segment((x + 0.1, y), (x + 0.34, y), color="ink", width=0.9)
-    c.label((x + 0.62, y), r"\mathrm{O{-}R'}", pos="center", size="small", color="ink")
-    # water attacking
-    c.label((x, y - 0.95), r"\mathrm{H_2O}", pos="center", size="footnotesize", color="accent")
-    lone_pair(c, (x, y - 0.75), 90, dist=0.1, color="accent")
-    push(c, (x, y - 0.56), (x + 0.04, y - 0.3), (x, y - 0.08), color="accent")
-
-    # reaction arrow
-    c.arrow((2.6, y), (3.5, y), color="ink", width=0.9)
-    c.text((3.05, y + 0.26), "water adds,", pos="center", size="scriptsize", color="mutedtext")
-    c.text((3.05, y - 0.26), "old group leaves", pos="center", size="scriptsize", color="mutedtext")
-
-    # products on the right
-    x = 4.8
-    c.label((x - 0.5, y), r"\mathrm{R}", pos="center", size="small", color="ink")
-    c.segment((x - 0.34, y), (x - 0.1, y), color="ink", width=0.9)
-    carbonyl(c, (x, y), color="ink")
-    c.segment((x + 0.1, y), (x + 0.34, y), color="accent", width=0.9)
-    c.label((x + 0.56, y), r"\mathrm{OH}", pos="center", size="small", color="accent")
-    c.label((x + 1.1, y), r"+", pos="center", size="small", color="mutedtext")
-    c.label((x + 1.75, y), r"\mathrm{H{-}O{-}R'}", pos="center", size="small", color="ink")
-    c.text((x + 1.75, y - 0.5), "the alcohol", pos="center", size="scriptsize", color="mutedtext")
-
-    c.text((4.0, 0.6), "water cuts the ester: the acyl group ends on the water oxygen as an acid, and the alcohol"
-           " leaves", pos="center", size="footnotesize", color="ink")
+    inch(c)
+    b = 0.42
+    m = acyl(c, (0.75, 0.2), "OR'", b, shade=False)
+    n = Mol(c, m["C"] + (0.0, -0.62), "O:O 0,0; H1:H O 210; H2:H O 330", b=0.28, base="dna")
+    q = n.lone("O", 90, color="accent")
+    push(c, q + (-0.03, 0.04), m["C"] + (-0.03, -0.1), bend=0.05)
+    push(c, m.mid("C", "O", 0.5) + (0.05, 0), m["O"] + (0.11, -0.02), bend=-0.12)
+    c.text((0.3, -0.8), "an ester", pos="center")
+    go(c, 1.65, 2.55, 0.1, over="water adds,", under="old group leaves")
+    m = acyl(c, (3.25, 0.2), "OH", b, shade=False)
+    c.circle(m["X"], 0.105, color=None, fill=tint("dna", 0.75), width=0, layer=BACK)
+    c.text((3.3, -0.8), "the acid", pos="center")
+    c.label((4.05, 0.1), "+", pos="center")
+    Mol(c, (4.45, 0.02), "H:H 0,0; O:O H 30; R1:R' O -30", b=b, width=1.2)
+    c.text((4.8, -0.8), "the alcohol", pos="center")
+    lines(c, (2.6, -1.0), "water cuts the ester: the acyl group ends on the water oxygen|as an acid, and the alcohol leaves", pos="below", gap=0, color="muted")

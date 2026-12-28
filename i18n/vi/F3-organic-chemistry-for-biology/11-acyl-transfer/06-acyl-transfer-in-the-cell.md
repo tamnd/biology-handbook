@@ -1,7 +1,7 @@
 ---
 title: Sự chuyển nhóm acyl trong tế bào
 source: content/F3-organic-chemistry-for-biology/11-acyl-transfer/06-acyl-transfer-in-the-cell.md
-source_hash: 8cc80233
+source_hash: 48def89f
 translator: agent:f3-ch11
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Một tế bào không để các nhóm acyl của nó dưới dạng acid tự 
 **Acetyl-CoA** là chất mang acyl chính của tế bào: một nhóm acetyl nối dưới dạng một thioester với coenzyme A, viết là $\mathrm{CH_3{-}CO{-}S{-}CoA}$. Vì liên kết là một thioester, nhóm acetyl nằm đủ cao trên thang để được trao cho một alcohol hoặc một amine, nhưng lại bền đủ để được mang qua nước của tế bào. Nó là trung tâm của sự tổng hợp chất béo, của chu trình acid citric, và của nhiều thứ khác.
 :::
 
-::: figure fig:f3-11-acetyl-coa {fig=f3-11-acetyl-coa width=0.92 alt="Một phân tử vẽ từ trái sang phải. Bên trái, một nhóm acetyl CH3-C với một oxy nối đôi. Nó được nối qua một nguyên tử lưu huỳnh với một chuỗi dài vẽ như một dải ruy băng giản lược, kết thúc ở một khối được ghi coenzyme A, CoA. Liên kết lưu huỳnh-với-carbonyl được khoanh tròn và ghi là liên kết thioester, tay nắm phản ứng. Một ghi chú viết nhóm acetyl cưỡi trên coenzyme A dưới dạng một thioester, sẵn sàng được trao đi."}
+::: figure fig:f3-11-acetyl-coa {fig=f3-11-acetyl-coa width=0.92 alt="Một phân tử vẽ từ trái sang phải. Bên trái, một nhóm acetyl CH3-C với một oxy nối đôi. Nó được nối qua một nguyên tử lưu huỳnh với một chuỗi dài vẽ như một dải ruy băng giản lược, kết thúc ở một khối được ghi coenzyme A, CoA. Liên kết lưu huỳnh-với-carbonyl được vẽ bằng màu nhấn và ghi là liên kết thioester, tay nắm phản ứng. Một ghi chú viết nhóm acetyl cưỡi trên coenzyme A dưới dạng một thioester, sẵn sàng được trao đi."}
 Acetyl-CoA, chất mang acetyl của tế bào. Nhóm acetyl được nối với coenzyme A lớn qua một lưu huỳnh, nên phần phản ứng là một thioester. Một liên kết ấy là tay nắm: tế bào cộng một tác nhân ái nhân vào carbonyl của nó và chuyển nhóm acetyl đi, với coenzyme A rời đi dưới dạng thiol.
 :::
 
@@ -46,7 +46,7 @@ Một acid carboxylic tự do là một chất cho acyl kém, gần với amide 
 
 Tấm hình mở đầu đã cho thấy aspirin đang hoạt động. Aspirin là ester acetyl của acid salicylic, nên nó là một chất cho acyl mang một nhóm acetyl. Trong enzyme tạo ra các phân tử của đau và sốt, một mạch nhánh serine vươn vào vị trí hoạt động với một nhóm hydroxyl. Oxy hydroxyl đó là tác nhân ái nhân. Nó cộng vào carbonyl acetyl của aspirin, chất trung gian tứ diện hình thành, và salicylate rời đi. Serine nay mang nhóm acetyl dưới dạng một ester, túi của nó bị chặn, và enzyme bị tắt hẳn [@loll1995]. @fig:f3-11-aspirin-serine vẽ sự chuyển.
 
-::: figure fig:f3-11-aspirin-serine {fig=f3-11-aspirin-serine width=1 alt="Một phản ứng vẽ từ trái sang phải. Bên trái, aspirin: một vòng sáu cạnh mang một nhóm acid carboxylic và, phía trên nó, một ester acetyl vẽ như CH3-C nối đôi O nối qua một oxy với vòng. Một serine enzyme vươn vào từ dưới với một nhóm O H mà cặp electron tự do của oxy có một mũi tên cong tới carbon carbonyl acetyl. Một mũi tên phản ứng chỉ sang phải. Bên phải: nhóm acetyl nay nối với oxy serine dưới dạng một ester, CH3-CO-O-serine, và salicylate rời đi dưới dạng vòng mang một O H tự do và carboxylate của nó. Vị trí hoạt động được đánh dấu bị chặn. Một ghi chú viết aspirin trao nhóm acetyl của nó cho serine; salicylate rời đi và enzyme bị dừng."}
+::: figure fig:f3-11-aspirin-serine {fig=f3-11-aspirin-serine width=1 alt="Một phản ứng vẽ từ trái sang phải. Bên trái, aspirin: một vòng sáu cạnh mang một nhóm acid carboxylic và, phía trên nó, một ester acetyl vẽ như CH3-C nối đôi O nối qua một oxy với vòng. Một serine trong túi của enzyme vươn vào từ bên phải với một nhóm O H mà cặp electron tự do của oxy có một mũi tên cong tới carbon carbonyl acetyl. Một mũi tên phản ứng chỉ sang phải. Bên phải: nhóm acetyl nay nối với oxy serine dưới dạng một ester, CH3-CO-O-serine, và salicylate rời đi dưới dạng vòng mang một O H tự do và carboxylate của nó. Vị trí hoạt động được đánh dấu bị chặn. Một ghi chú viết aspirin trao nhóm acetyl của nó cho serine; salicylate rời đi và enzyme bị dừng."}
 Aspirin acetyl hoá serine ở vị trí hoạt động. Oxy serine cộng vào carbonyl acetyl của aspirin, và salicylate rời đi. Serine bị để lại mang nhóm acetyl dưới dạng một ester, nên vị trí hoạt động bị chặn và enzyme không thể tạo các tín hiệu của nó. Cấu trúc lưu dưới mã 1PTH cho thấy nhóm acetyl trên serine đó.
 :::
 
@@ -60,7 +60,7 @@ Penicillin hoạt động theo cùng cách, trên một enzyme khác. Ở tâm c
 
 Oxy serine cộng vào carbonyl của vòng căng, chất trung gian tứ diện hình thành, và vòng mở ra khi nitơ rời đi. Serine bị để lại mang penicillin đã mở dưới dạng một ester, vị trí hoạt động của nó bị chặn, nên vi khuẩn không còn dựng được thành của nó nữa và chết [@lim2002]. Cấu trúc của protein gắn penicillin đã acyl hoá của một tụ cầu kháng thuốc, lưu dưới mã 1MWT, cho thấy thuốc đã mở trên serine.
 
-::: figure fig:f3-11-penicillin-pbp {fig=f3-11-penicillin-pbp width=1 alt="Một phản ứng vẽ từ trái sang phải. Bên trái, penicillin vẽ với vòng beta-lactam bốn cạnh của nó được làm nổi, một hình vuông căng với một carbon carbonyl và một nitơ; các dấu căng cong cho thấy vòng đang căng. Một serine enzyme vươn vào với một nhóm O H mà cặp electron tự do của oxy có một mũi tên cong tới carbon carbonyl của vòng. Sau một mũi tên phản ứng, bên phải: vòng đã mở ra, nitơ nay mang một hydro, và carbon acyl được nối với oxy serine dưới dạng một ester; vị trí hoạt động được đánh dấu bị chặn. Một ghi chú viết serine mở vòng amide căng và cuối cùng bị acyl hoá, nên enzyme dựng thành bị dừng."}
+::: figure fig:f3-11-penicillin-pbp {fig=f3-11-penicillin-pbp width=1 alt="Một phản ứng vẽ từ trái sang phải. Bên trái, penicillin vẽ với vòng beta-lactam bốn cạnh của nó được làm nổi, một hình vuông với một carbon carbonyl và một nitơ, ghi là bị căng. Một serine enzyme vươn vào từ dưới với một nhóm O H mà cặp electron tự do của oxy có một mũi tên cong tới carbon carbonyl của vòng. Sau một mũi tên phản ứng, bên phải: vòng đã mở ra, nitơ nay mang một hydro, và carbon acyl được nối với oxy serine dưới dạng một ester; vị trí hoạt động được đánh dấu bị chặn. Một ghi chú viết serine mở vòng amide căng và cuối cùng bị acyl hoá, nên enzyme dựng thành bị dừng."}
 Penicillin acyl hoá một protein gắn penicillin. Serine ở vị trí hoạt động cộng vào carbonyl của vòng beta-lactam căng, vòng này mở ra khi nitơ rời đi. Serine bị để lại đã acyl hoá, vị trí hoạt động của nó bị chặn, nên vi khuẩn không thể hoàn tất thành tế bào của nó. Vòng căng làm amide phản ứng đủ mạnh để đóng vai chất cho acyl.
 :::
 

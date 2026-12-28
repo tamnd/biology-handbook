@@ -1,7 +1,7 @@
-# F3, Chapter 11, fig:opening-plate. Aspirin hands one acetyl group to a serine.
+# F3, Chapter 11, fig:f3-11-opening-plate.
 "aspirin": "aspirin"
-"the acetyl ester": "ester acetyl"
-"the enzyme": "enzyme"
-"serine now carries the acetyl group": "serine nay mang nhóm acetyl"
+"Ser": "Ser"
+"enzyme": "enzyme"
+"blocked": "bị chặn"
+"salicylate": "salicylate"
 "aspirin hands one acetyl group to a serine, and the enzyme stops": "aspirin trao một nhóm acetyl cho một serine, và enzyme dừng"
-"$\\mathrm{+\\ salicylate}$": "$\\mathrm{+\\ salicylate}$"

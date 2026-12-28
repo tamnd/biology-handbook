@@ -1,7 +1,7 @@
 ---
 title: Nhóm acyl và họ của nó
 source: content/F3-organic-chemistry-for-biology/11-acyl-transfer/01-the-acyl-group-and-its-family.md
-source_hash: b833015e
+source_hash: 2cea3230
 translator: agent:f3-ch11
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Carbon của một carbonyl, với mạch của nó ở một bên và một li�
 Một **nhóm acyl** là carbon của một carbonyl nối với một mạch hoặc một vòng, với một liên kết để mở, viết $\mathrm{R{-}CO{-}}$. Nó là phần còn lại của một acid carboxylic khi nhóm hydroxyl bị lấy đi. Cái đơn giản và thường gặp nhất, $\mathrm{CH_3{-}CO{-}}$, là nhóm acetyl, mảnh hai carbon mà aspirin và tế bào đều mang.
 :::
 
-::: figure fig:f3-11-acyl-group {fig=f3-11-acyl-group width=0.95 alt="Ba hình vẽ xếp thành hàng. Bên trái, acid acetic: một nhóm methyl CH3 nối với một carbon có một liên kết đôi lên một oxygen và một liên kết đơn tới một nhóm O H, được ghi là một acid carboxylic. Một vòng nét đứt khoanh quanh carbon, oxygen nối đôi của nó và mạch, nhưng không khoanh O H. Một mũi tên sang phải dẫn tới hình giữa: cùng nhóm đó với O H bị lấy đi và một liên kết để mở nơi nó từng ở, được ghi là nhóm acyl, R-C nối đôi O. Bên phải, nhóm acetyl, với mạch được vẽ là CH3, được ghi là nhóm acetyl. Một chú thích viết lấy O H ra khỏi một acid carboxylic thì còn lại nhóm acyl."}
+::: figure fig:f3-11-acyl-group {fig=f3-11-acyl-group width=0.95 alt="Ba hình vẽ xếp thành hàng. Bên trái, acid acetic: một nhóm methyl CH3 nối với một carbon có một liên kết đôi lên một oxygen và một liên kết đơn tới một nhóm O H, được ghi là một acid carboxylic. Một mảng màu nhạt phủ carbon, oxygen nối đôi của nó và mạch, nhưng không phủ O H. Một mũi tên sang phải dẫn tới hình giữa: cùng nhóm đó với O H bị lấy đi và một liên kết để mở, vẽ nét đứt, nơi nó từng ở, được ghi là nhóm acyl, R-C nối đôi O. Bên phải, nhóm acetyl, với mạch được vẽ là CH3, được ghi là nhóm acetyl. Một chú thích viết lấy O H ra khỏi một acid carboxylic thì còn lại nhóm acyl."}
 Nhóm acyl. Một acid carboxylic là một mạch kết thúc bằng một carbonyl mang một nhóm hydroxyl. Lấy nhóm hydroxyl ra thì còn lại nhóm acyl $\mathrm{R{-}CO{-}}$, với một liên kết để mở. Khi mạch là một nhóm methyl đơn thì nhóm acyl là nhóm acetyl, $\mathrm{CH_3{-}CO{-}}$.
 :::
 

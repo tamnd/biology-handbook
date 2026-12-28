@@ -1,7 +1,7 @@
 ---
 title: Sự chuyển nhóm acyl
 source: content/F3-organic-chemistry-for-biology/11-acyl-transfer/index.md
-source_hash: 18a6e8ef
+source_hash: 8872593a
 translator: agent:f3-ch11
 reviewed_by: ""
 ---

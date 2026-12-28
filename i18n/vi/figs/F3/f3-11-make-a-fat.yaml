@@ -1,7 +1,6 @@
-# F3, Chapter 11, fig:make-a-fat. A fatty acyl group moves from a thioester onto glycerol.
+# F3, Chapter 11, fig:f3-11-make-a-fat.
+"CoA": "CoA"
 "fatty acyl thioester": "thioester acyl béo"
 "glycerol": "glycerol"
 "an ester": "một ester"
-"a fatty acyl group moves from the sulphur of coenzyme A": "một nhóm acyl béo di chuyển từ lưu huỳnh của coenzyme A"
-"onto an oxygen of glycerol: a thioester becomes an ester": "lên một oxy của glycerol: một thioester trở thành một ester"
-"$\\mathrm{O{-}glycerol}$": "$\\mathrm{O{-}glycerol}$"
+"a fatty acyl group moves from the sulphur of coenzyme A onto an oxygen\\\\of glycerol: a thioester becomes an ester": "một nhóm acyl béo đi từ lưu huỳnh của coenzyme A lên một oxygen\\\\của glycerol: một thioester trở thành một ester"

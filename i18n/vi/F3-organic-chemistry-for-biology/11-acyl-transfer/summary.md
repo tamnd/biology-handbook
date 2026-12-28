@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F3-organic-chemistry-for-biology/11-acyl-transfer/summary.md
-source_hash: caf1da7a
+source_hash: 2c5340bd
 translator: agent:f3-ch11
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ reviewed_by: ""
 
 @fig:f3-11-summary đặt nhóm acyl, động tác cộng-rồi-tách, cái thang và thioester của tế bào lên một bức tranh.
 
-::: figure fig:f3-11-summary {fig=f3-11-summary width=0.97 alt="Ba bảng. Bảng trái cho thấy nhóm acyl R-C nối đôi O với một liên kết để hở, và bốn bạn nhỏ toả ra từ nó ghi O-R ester, N amide, S-R thioester và O-CO-R anhydride. Bảng giữa cho thấy động tác duy nhất: một tác nhân ái nhân đến tại một carbonyl, một chất trung gian tứ diện với một điện tích âm trên oxy, và một carbonyl sản phẩm với một nhóm rời ra đi, ghi cộng, nghỉ, tách. Bảng phải cho thấy một cái thang ngắn, anhydride ở trên cùng, rồi thioester đánh dấu một ngôi sao cho tế bào, rồi ester, rồi amide ở dưới cùng, với một mũi tên đi xuống ghi sự chuyển nhóm acyl chạy xuống dốc."}
+::: figure fig:f3-11-summary {fig=f3-11-summary width=0.97 alt="Ba bảng. Bảng trái cho thấy nhóm acyl R-C nối đôi O với một liên kết để hở, và bốn bạn nhỏ toả ra từ nó ghi O-R ester, N amide, S-R thioester và O-CO-R anhydride. Bảng giữa cho thấy động tác duy nhất: một tác nhân ái nhân đến tại một carbonyl, một chất trung gian tứ diện với một điện tích âm trên oxy, và một carbonyl sản phẩm với một nhóm rời ra đi, ghi cộng, nghỉ, tách. Bảng phải cho thấy một cái thang ngắn, anhydride ở trên cùng, rồi thioester bằng màu nhấn, rồi ester, rồi amide ở dưới cùng, với một mũi tên đi xuống ghi sự chuyển nhóm acyl chạy xuống dốc."}
 Cả chương trong một bức tranh. Một nhóm acyl tạo bốn dẫn xuất, một cho mỗi nguyên tử bên cạnh. Một động tác, cộng rồi tách qua một chất trung gian tứ diện, tạo và cắt tất cả chúng. Một cái thang xếp hạng chúng như những chất cho, và sự chuyển chạy xuống dốc, đó là lý do tế bào mang nhóm acetyl của nó trên một thioester.
 :::
 

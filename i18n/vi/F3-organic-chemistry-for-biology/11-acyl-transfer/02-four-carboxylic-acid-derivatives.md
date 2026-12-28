@@ -1,7 +1,7 @@
 ---
 title: Bốn dẫn xuất của acid carboxylic
 source: content/F3-organic-chemistry-for-biology/11-acyl-transfer/02-four-carboxylic-acid-derivatives.md
-source_hash: 5e50221a
+source_hash: b1687da9
 translator: agent:f3-ch11
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Nối nhóm acyl với một oxygen mang một nhóm acyl thứ hai, thì phân 
 Một **anhydride acid** là hai nhóm acyl nối với một oxygen, viết $\mathrm{R{-}CO{-}O{-}CO{-}R}$. Nó là cái còn lại khi một phân tử nước được lấy ra giữa hai acid carboxylic, nên tên của nó nghĩa là không có nước. Anhydride là một chất cho acyl mạnh, gặp lại ở đỉnh thang của @sec:the-ladder-of-acyl-donors.
 :::
 
-::: figure fig:f3-11-four-derivatives {fig=f3-11-four-derivatives width=1 alt="Bốn phân tử xếp thành hàng, mỗi cái là một nhóm acyl R-C nối đôi O nối với một nguyên tử khác nhau, với phần acyl chung được vẽ giống nhau trong mỗi cái. Ester: nối với O-R, được ghi là ester, có trong chất béo. Amide: nối với N mang hai hydrogen, được ghi là amide, có trong protein, với liên kết carbon-nitrogen được đánh dấu là liên kết amide hay peptide. Thioester: nối với S-R, được ghi là thioester, có trong acetyl-CoA. Anhydride: nối với O-C nối đôi O-R, một nhóm acyl thứ hai, được ghi là anhydride. Dưới hàng một chú thích viết một nhóm acyl, bốn bạn: oxygen, nitrogen, sulphur, và một nhóm acyl thứ hai."}
+::: figure fig:f3-11-four-derivatives {fig=f3-11-four-derivatives width=1 alt="Bốn phân tử xếp thành hàng, mỗi cái là một nhóm acyl R-C nối đôi O nối với một nguyên tử khác nhau, với phần acyl chung được vẽ giống nhau trong mỗi cái. Ester: nối với O-R, được ghi là ester, có trong chất béo. Amide: nối với N mang hai hydrogen, được ghi là amide, có trong protein, với liên kết carbon-nitrogen được đánh dấu là liên kết amide. Thioester: nối với S-R, được ghi là thioester, có trong acetyl-CoA. Anhydride: nối với O-C nối đôi O-R, một nhóm acyl thứ hai, được ghi là anhydride. Dưới hàng một chú thích viết một nhóm acyl, bốn bạn: oxygen, nitrogen, sulphur, và một nhóm acyl thứ hai."}
 Bốn dẫn xuất của acid carboxylic. Mỗi cái là cùng một nhóm acyl nối với một nguyên tử khác nhau: một oxygen với một mạch cho một ester, một nitrogen cho một amide, một sulphur cho một thioester, và một nhóm acyl thứ hai qua một oxygen cho một anhydride. Chỉ nguyên tử kế carbonyl thay đổi.
 :::
 

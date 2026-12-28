@@ -1,7 +1,7 @@
 ---
 title: Thang các chất cho acyl
 source: content/F3-organic-chemistry-for-biology/11-acyl-transfer/04-the-ladder-of-acyl-donors.md
-source_hash: 70a6005e
+source_hash: db22f3f8
 translator: agent:f3-ch11
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Một dẫn xuất của acid carboxylic cho nhóm acyl của nó đi dễ dàng
 
 @fig:f3-11-reactivity-ladder vẽ cái thang. Trong phòng thí nghiệm một acyl chloride, $\mathrm{R{-}CO{-}Cl}$, nằm trên tất cả, vì chloride là một nhóm rời đi tuyệt vời; nó quá hoạt động với tế bào đầy nước và ở lại trong bình. Dưới nó đến anhydride, rồi thioester, rồi ester, và ở chân là amide. Một dẫn xuất có thể chuyển nhóm acyl của nó xuống thang để tạo một cái ít hoạt động hơn, nhưng không ngược lên nếu không có trợ giúp. Một anhydride acyl hoá một alcohol để cho một ester một cách dễ dàng; một amide không tự tạo một anhydride một mình.
 
-::: figure fig:f3-11-reactivity-ladder {fig=f3-11-reactivity-ladder width=0.9 alt="Một cái thang dọc năm bậc, hoạt động mạnh nhất ở trên đỉnh, yếu nhất ở dưới đáy. Bậc trên cùng, acyl chloride R-CO-Cl, ghi chỉ trong bình, hoạt động mạnh nhất. Kế đến, anhydride acid R-CO-O-CO-R. Kế đến, thioester R-CO-S-R, ghi chất chở của tế bào, với một ngôi sao. Kế đến, ester R-CO-O-R. Bậc dưới cùng, amide R-CO-N, ghi bền nhất, giữ một protein với nhau. Một mũi tên xuống bên trái chạy từ bậc trên cùng tới bậc dưới cùng, ghi dễ cho hơn; một mũi tên lên bên phải chạy từ dưới lên trên, ghi cần năng lượng. Một chú thích viết sự chuyển nhóm acyl chạy xuống dốc: một bậc cao hơn có thể acyl hoá một bậc thấp hơn."}
+::: figure fig:f3-11-reactivity-ladder {fig=f3-11-reactivity-ladder width=0.9 alt="Một cái thang dọc năm bậc, hoạt động mạnh nhất ở trên đỉnh, yếu nhất ở dưới đáy. Bậc trên cùng, acyl chloride R-CO-Cl, ghi chỉ trong bình, hoạt động mạnh nhất. Kế đến, anhydride acid R-CO-O-CO-R. Kế đến, thioester R-CO-S-R, ghi chất mang của tế bào, bằng màu nhấn. Kế đến, ester R-CO-O-R. Bậc dưới cùng, amide R-CO-NH-R, ghi giữ một protein với nhau. Một mũi tên xuống bên trái chạy từ bậc trên cùng tới bậc dưới cùng, ghi chạy xuống dốc; một mũi tên lên bên phải chạy từ dưới lên trên, ghi cần năng lượng. Một chú thích viết một bậc cao hơn có thể trao nhóm acyl để tạo một bậc thấp hơn."}
 Thang các chất cho acyl. Acyl chloride và anhydride là những chất cho mạnh; amide là yếu nhất. Sự chuyển nhóm acyl chạy xuống thang: một bậc cao hơn sẵn sàng trao nhóm acyl của nó để tạo một bậc thấp hơn, còn leo ngược lên thì cần năng lượng từ nơi khác. Thioester nằm ở khoảng giữa hữu ích, đó là vì sao tế bào dựng chất chở của mình thành một thioester.
 :::
 
