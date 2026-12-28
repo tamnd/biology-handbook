@@ -39,7 +39,7 @@ def oxygen_ros(c):
         c.arrow((x0, y), (x1, y), color="ink", width=0.8)
         if labels[i]:
             c.text(((x0 + x1) / 2, y + 0.18), labels[i], pos="center", size="scriptsize", color="ink")
-    # break of H2O2 to hydroxyl (downward-ish) — draw as arrow to the 4th
+    # break of H2O2 to hydroxyl (downward-ish), drawn as arrow to the 4th
     c.arrow((species[2][0] + 0.35, y), (species[3][0] - 0.25, y), color="accent", width=0.8)
     c.text(((species[2][0] + species[3][0]) / 2, y + 0.18), "O-O breaks", pos="center", size="scriptsize",
            color="accent")

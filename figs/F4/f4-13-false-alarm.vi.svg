@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284.32pt" height="207.31pt" viewBox="0 0 284.32 207.31">
-<!-- figure f4-13-false-alarm from figs/F4/f4-13-false-alarm.py, function false_alarm; no label -->
-<metadata id="m3-figure">{"name": "f4-13-false-alarm", "source": "figs/F4/f4-13-false-alarm.py", "function": "false_alarm", "labels": [], "sha256": "e3d54253b83d53aabe4711ca631728ef539cd7cbaf6c6c7f7b4a6b8b437357cd", "sidecar": "dd23e5b6a6c91dca79232032ff21a73f7666b2948a6d9f46bdab98f27536d5f0", "alt": "A rising curve on axes of the number of tests, from zero to twenty, against the chance of at least one false alarm, from zero to one. The curve starts low at one test, where the chance is the five in a hundred you chose, climbs through about a quarter at six tests, crosses a half near fourteen tests, and keeps rising toward one. Three points are marked: one test at five in a hundred, six tests at about a quarter, and fourteen tests just past a half. A dotted line marks the half. The more tests you run on groups that are alike, the more likely a false alarm."}</metadata>
+<!-- figure f4-13-false-alarm from figs/F4/f4-13-false-alarm.py, function false_alarm; fig:f4-13-false-alarm -->
+<metadata id="m3-figure">{"name": "f4-13-false-alarm", "source": "figs/F4/f4-13-false-alarm.py", "function": "false_alarm", "labels": ["fig:f4-13-false-alarm"], "sha256": "2987de9240fcae204c1829dc120dcaf9cb6d9e3277ddd80a064d8ea9307d221b", "sidecar": "dd23e5b6a6c91dca79232032ff21a73f7666b2948a6d9f46bdab98f27536d5f0", "alt": "A rising curve on axes of the number of tests, from zero to twenty, against the chance of at least one false alarm, from zero to one. The curve starts low at one test, where the chance is the five in a hundred you chose, climbs through about a quarter at six tests, crosses a half near fourteen tests, and keeps rising toward one. Three points are marked: one test at five in a hundred, six tests at about a quarter, and fourteen tests just past a half. A dotted line marks the half. The more tests you run on groups that are alike, the more likely a false alarm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -176,18 +176,18 @@
 <use xlink:href="#glyph-1-2" x="31.267" y="64.19"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-18" x="52.011" y="182.005"/>
+<use xlink:href="#glyph-0-18" x="59.329" y="189.412"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-2" x="58.401" y="182.005"/>
-<use xlink:href="#glyph-0-3" x="63.039" y="182.005"/>
-<use xlink:href="#glyph-0-4" x="67.847" y="182.005"/>
-<use xlink:href="#glyph-0-2" x="71.842" y="182.005"/>
+<use xlink:href="#glyph-0-2" x="65.718" y="189.412"/>
+<use xlink:href="#glyph-0-3" x="70.356" y="189.412"/>
+<use xlink:href="#glyph-0-4" x="75.164" y="189.412"/>
+<use xlink:href="#glyph-0-2" x="79.159" y="189.412"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-5" x="78.714" y="182.005"/>
-<use xlink:href="#glyph-0-3" x="81.538" y="182.005"/>
-<use xlink:href="#glyph-0-6" x="86.346" y="182.005"/>
+<use xlink:href="#glyph-0-5" x="86.031" y="189.412"/>
+<use xlink:href="#glyph-0-3" x="88.855" y="189.412"/>
+<use xlink:href="#glyph-0-6" x="93.663" y="189.412"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-19" x="54.194" y="153.611"/>

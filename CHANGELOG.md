@@ -42,6 +42,11 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - Three F4 concepts now have their home in a section of Volume F4 Chapter 15: statistical-power in Section 1, effect-size in Section 2, and sample-size-f4 in Section 3. The concept statistical-power, promised earlier for the chapter, moves from the chapter to its Section 1. The Vietnamese edition renders the terms as "lực thống kê", "cỡ hiệu ứng" and "cỡ mẫu".
 - Two symbols enter the registry for Volume F4: the effect size and the chance of a missed effect, one minus the power.
 
+### Fixed
+
+- Chapter 13 of Volume F4, "Many groups", now shows its three missing figures in English and Vietnamese: the climb of the false-alarm chance, the spread between and within groups, and the F distribution for 3 and 16 degrees of freedom. The text now puts the hump of that F distribution near 0.3; it said a little below one.
+- Five old long dashes in the sources of Volumes F2 and F3 are gone, so the dash check of `scripts/ci.sh` passes again.
+
 ## v0.9.2 (2026-12-24)
 
 ### Fixed
