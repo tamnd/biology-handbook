@@ -291,7 +291,7 @@
     vi: động vật có dây sống
   forms:
     en: [chordates]
-  home: A1/13-animals-with-a-rod-in-the-back
+  home: A1/13-animals-with-a-rod-in-the-back/01-a-tadpole-from-a-bag
   prerequisites: [deuterostome]
 - id: notochord
   term:
@@ -299,7 +299,7 @@
     vi: dây sống
   forms:
     en: [notochords]
-  home: A1/13-animals-with-a-rod-in-the-back
+  home: A1/13-animals-with-a-rod-in-the-back/02-a-rod-that-bends
   prerequisites: [chordate]
 - id: tunicate
   term:
@@ -307,7 +307,7 @@
     vi: sống đuôi
   forms:
     en: [tunicates]
-  home: A1/13-animals-with-a-rod-in-the-back
+  home: A1/13-animals-with-a-rod-in-the-back/04-from-tadpole-to-bag
   prerequisites: [chordate]
 - id: gill-slit
   term:
@@ -315,7 +315,7 @@
     vi: khe mang
   forms:
     en: [gill slits]
-  home: A1/13-animals-with-a-rod-in-the-back
+  home: A1/13-animals-with-a-rod-in-the-back/03-a-lancelet-in-the-sand
   prerequisites: [chordate]
 - id: tetrapod
   term:
@@ -323,7 +323,7 @@
     vi: động vật bốn chân
   forms:
     en: [tetrapods]
-  home: A1/14-fishes-to-mammals
+  home: A1/14-fishes-to-mammals/04-from-fin-to-limb
   prerequisites: [chordate]
 - id: colonial-animal
   term:
@@ -331,13 +331,13 @@
     vi: động vật tập đoàn
   forms:
     en: [colonial animals]
-  home: A1/15-ways-to-live
+  home: A1/15-ways-to-live/04-one-animal-or-many
   prerequisites: [animal]
 - id: described-species
   term:
     en: described species
     vi: loài đã được mô tả
-  home: A1/16-how-many-kinds-are-there
+  home: A1/16-how-many-kinds-are-there/01-a-moth-with-no-name
   prerequisites: [animal]
 
 # A2 Human Anatomy and Physiology
