@@ -1,7 +1,7 @@
 ---
 title: Kiểu gene của mẹ
 source: content/G1-genetics/13-outside-mendels-rules/04-the-mothers-genotype.md
-source_hash: a07a4bba
+source_hash: a18a6ba0
 translator: agent:g1-c1-13
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Quy luật hóa ra lại kì lạ. Chiều cuốn do một gene đơn lẻ đặ
 
 Khi kiểu gene của mẹ, chứ không phải của chính đời con, đặt kiểu hình của đời con, đó là một hiệu ứng mẹ. Nó xảy ra vì mẹ chất vào mỗi trứng các sản phẩm của gene của bà, từ lâu trước khi thụ tinh, và những sản phẩm ấy lái các bước sớm nhất của con vật non. Ở con ốc, gene của mẹ đặt cách lần phân chia tế bào đầu tiên xoắn, và cái xoắn ấy cố định chiều cuốn cho cả đời. Allele của bố tới quá muộn để đổi cái trứng đã dựng xong. Nên chiều cuốn của con ốc non báo cáo kiểu gene của mẹ nó, không phải của chính nó.
 
-::: figure fig:g1-13-limnaea {fig=g1-13-limnaea width=1 alt="Một phép lai ốc vẽ trên ba hàng. Ở hàng trên một con ốc mẹ cuốn trái, kiểu gene d d, được lai với một người bố cuốn phải, kiểu gene D D. Hàng giữa là thế hệ thứ nhất: mọi con ốc đều có kiểu gene D d, nhưng mọi vỏ đều cuốn trái, hợp với mẹ. Hàng dưới cùng là thế hệ thứ hai từ một con ốc thế hệ thứ nhất sinh sản: các kiểu gene là một D D, hai D d và một d d, nhưng mọi vỏ đều cuốn phải, vì con mẹ thế hệ thứ nhất là D d. Một ghi chú ghi: chiều cuốn theo kiểu gene của mẹ, sau một thế hệ."}
+::: figure fig:g1-13-limnaea {fig=g1-13-limnaea width=1 alt="Một phép lai ốc vẽ trên ba hàng, mỗi vỏ được giữ cho đỉnh hướng lên; vỏ cuốn trái mở miệng ở bên trái và vỏ cuốn phải mở miệng ở bên phải. Ở hàng trên một con ốc mẹ cuốn trái, kiểu gene d d, được lai với một con ốc bố cuốn phải, kiểu gene D D. Hàng giữa là thế hệ thứ nhất: mọi con ốc đều có kiểu gene D d, nhưng mọi vỏ đều cuốn trái, hợp với mẹ. Hàng dưới cùng là thế hệ thứ hai từ một con ốc thế hệ thứ nhất sinh sản: các kiểu gene là một D D, hai D d và một d d, nhưng mọi vỏ đều cuốn phải, vì con mẹ thế hệ thứ nhất là D d. Một dòng chữ bên dưới ghi: chiều cuốn theo kiểu gene của mẹ, sau một thế hệ."}
 Chiều cuốn ở *Lymnaea*, qua hai thế hệ. Một con mẹ cuốn trái $dd$ lai với một người bố cuốn phải $DD$ cho một thế hệ thứ nhất đều là $Dd$ nhưng cuốn trái, như mẹ. Khi những con ốc $Dd$ ấy sinh sản, đời con của chúng là $1\,DD : 2\,Dd : 1\,dd$ thế mà đều cuốn phải, vì mẹ của chúng là $Dd$. Chiều cuốn luôn báo cáo kiểu gene của mẹ, sau gene một thế hệ.
 :::
 

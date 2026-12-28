@@ -46,7 +46,7 @@ ROWS = [
 ]
 
 
-@figure("g1-12-summary", size=(w(0.95), 3.5), aspect="auto",
+@figure("g1-12-summary", size=(w(0.95), 3.5), aspect="equal",
         alt="A table of five rows, one for each change, with three columns: the change, its sign in a cross, and its"
             " sign under the microscope. Row one, deletion: a chromosome bar with a gap; cross sign, a recessive"
             " shows from one copy, pseudodominance; microscope sign, a loop opposite the gap. Row two, duplication: a"
@@ -58,13 +58,13 @@ ROWS = [
             " odd number of sets is sterile; microscope sign, a set with no partner to pair with. A line reads: read"
             " each change in a cross and under the microscope.")
 def summary(c):
-    x_icon, x_cross, x_micro = 1.0, 3.0, 7.0
+    x_icon, x_cross, x_micro = 1.2, 4.9, 9.1
     top = 7.2
     # header
     c.text((x_icon, top), "change", pos="center", size="footnotesize")
     c.text((x_cross, top), "sign in a cross", pos="center", size="footnotesize")
     c.text((x_micro, top), "sign under the microscope", pos="center", size="footnotesize")
-    c.segment((0.3, top - 0.35), (10.6, top - 0.35), color="muted", width=1.0)
+    c.segment((0.3, top - 0.35), (11.2, top - 0.35), color="muted", width=1.0)
     for r, (icon, name, cross, micro) in enumerate(ROWS):
         y = top - 0.95 - 1.2 * r
         icon(c, x_icon, y + 0.22)
@@ -73,6 +73,6 @@ def summary(c):
             c.text((x_cross, y + 0.18 - 0.34 * k), line, pos="center", size="footnotesize", color="mutedtext")
         for k, line in enumerate(micro):
             c.text((x_micro, y + 0.18 - 0.34 * k), line, pos="center", size="footnotesize", color="mutedtext")
-        c.segment((0.3, y - 0.6), (10.6, y - 0.6), color="light", width=0.7)
-    c.text((5.3, top - 0.95 - 1.2 * 5 - 0.1), "read each change in a cross and under the microscope",
+        c.segment((0.3, y - 0.6), (11.2, y - 0.6), color="light", width=0.7)
+    c.text((5.75, top - 0.95 - 1.2 * 5 - 0.1), "read each change in a cross and under the microscope",
            pos="center", size="footnotesize", color="mutedtext")

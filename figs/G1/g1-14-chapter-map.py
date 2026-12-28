@@ -18,10 +18,11 @@ STOPS = [(1.3, "the", "symbols"), (3.0, "autosomal", "dominant"), (4.7, "autosom
             " stops in order.")
 def chapter_map(c):
     y = 3.4
-    c.segment((STOPS[0][0], y), (STOPS[-1][0], y), color="muted", width=0.8)
+    c.segment((STOPS[0][0], y), (STOPS[-1][0], y), color="muted", width=1.2)
     for x, w1, w2 in STOPS:
-        c.text((x, 1.7), w1, pos="center", size="footnotesize", color="mutedtext")
-        c.text((x, 1.38), w2, pos="center", size="footnotesize", color="mutedtext")
+        c.point((x, y), color="ink", r=2.2)
+        c.text((x, y - 0.18), w1, pos="below", size="footnotesize")
+        c.text((x, y - 0.56), w2, pos="below", size="footnotesize")
 
     s = 0.5
     # 1 symbols
@@ -36,7 +37,8 @@ def chapter_map(c):
     x = STOPS[2][0]
     male(c, x - 0.3, y + 1.3, s=s)
     female(c, x + 0.3, y + 1.3, s=s)
-    c.segment((x, y + 1.13), (x, y + 0.62), color="ink", width=0.9)
+    c.segment((x - 0.14, y + 1.3), (x + 0.14, y + 1.3), color="ink", width=0.9)
+    c.segment((x, y + 1.3), (x, y + 0.62), color="ink", width=0.9)
     male(c, x, y + 0.45, affected=True, s=s)
     # 4 genes on the X
     x = STOPS[3][0]
@@ -49,4 +51,4 @@ def chapter_map(c):
     female(c, x - 0.28, y + 0.6, affected=True, s=s * 0.8)
     male(c, x + 0.28, y + 0.6, s=s * 0.8)
     # 6 a risk
-    c.text((STOPS[5][0], y + 0.85), r"\tfrac{2}{3}", pos="center", size="small", math=True)
+    c.text((STOPS[5][0], y + 0.85), r"\dfrac{2}{3}", pos="center", size="normalsize", math=True)

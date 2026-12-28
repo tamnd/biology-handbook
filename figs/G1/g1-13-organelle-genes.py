@@ -17,37 +17,38 @@ def organelle(c, x, y, colour, s=1.0):
     c.spline(pts, color="ink", width=1.0, closed=True, fill=tint(colour, 0.6))
     loop = [(x + 0.2 * s * math.cos(math.radians(t)), y + 0.12 * s * math.sin(math.radians(t)))
             for t in range(0, 360, 40)]
-    c.spline(loop, color=colour, width=1.1, closed=True)
+    c.spline(loop, color=colour, width=1.1 if s < 2 else 1.6, closed=True)
 
 
-@figure("g1-13-organelle-genes", size=(w(0.8), 3.2), aspect="equal",
+@figure("g1-13-organelle-genes", size=(w(0.8), 3.3), aspect="equal",
         alt="A single cell drawn in cutaway. In the middle is the nucleus, holding paired rod chromosomes. Scattered"
             " in the cytoplasm around it are several mitochondria and chloroplasts, each drawn with a small closed"
             " loop of DNA inside. A call-out magnifies one mitochondrion to show its loop. A label reads: most genes"
             " sit in the nucleus, but the mitochondria and chloroplasts hold a few of their own.")
 def organelle_genes(c):
-    c.circle((3.4, 3.9), 2.9, color="ink", width=1.3, fill="white")
+    cx, cy = 2.8, 3.8
+    # the call-out: two lines from one mitochondrion to the same one drawn large
+    big = (7.1, 4.75)
+    c.circle((cx, cy), 2.6, color="ink", width=1.3, fill="white")
     # the nucleus with paired chromosomes
-    c.circle((3.4, 3.9), 1.15, color="muted", width=1.1, fill=tint("dna", 0.82))
-    for dx in (-0.45, 0.0, 0.45):
-        chrom(c, 3.4 + dx - 0.07, 3.9, length=0.7)
-        chrom(c, 3.4 + dx + 0.07, 3.9, length=0.7)
-    c.text((3.4, 2.55), "nucleus", pos="below", size="footnotesize", color="mutedtext")
+    c.circle((cx, cy), 1.0, color="muted", width=1.1, fill=tint("dna", 0.82))
+    for dx in (-0.5, 0.0, 0.5):
+        chrom(c, cx + dx - 0.1, cy, length=0.7)
+        chrom(c, cx + dx + 0.1, cy, length=0.7)
+    c.text((cx, cy - 1.05), "nucleus", pos="below", size="footnotesize", color="mutedtext")
     # mitochondria and chloroplasts in the cytoplasm
-    organelle(c, 1.9, 5.7, MITO)
-    organelle(c, 5.0, 5.6, LEAF)
-    organelle(c, 5.4, 2.6, MITO)
-    organelle(c, 1.7, 2.3, LEAF)
-    # the call-out magnifying one mitochondrion
-    c.segment((1.9, 5.7), (0.9, 6.9), color="light", width=0.7)
-    org_x, org_y = 1.3, 6.9
-    pts = [(org_x + 0.7 * math.cos(math.radians(t)), org_y + 0.4 * math.sin(math.radians(t)))
-           for t in range(0, 360, 20)]
-    c.spline(pts, color="ink", width=1.0, closed=True, fill=tint(MITO, 0.6))
-    loop = [(org_x + 0.34 * math.cos(math.radians(t)), org_y + 0.2 * math.sin(math.radians(t)))
-            for t in range(0, 360, 20)]
-    c.spline(loop, color=MITO, width=1.3, closed=True)
-    c.text((org_x + 0.9, org_y), "its own DNA", pos="right", size="footnotesize", color="mutedtext")
+    organelle(c, 1.2, 5.0, LEAF)
+    organelle(c, 2.6, 5.7, MITO)
+    organelle(c, 4.3, 4.95, MITO)
+    organelle(c, 1.1, 2.6, MITO)
+    organelle(c, 4.5, 2.7, LEAF)
+    c.segment((4.35, 5.19), (6.9, 5.4), color="muted", width=0.8)
+    c.segment((4.35, 4.71), (6.9, 4.1), color="muted", width=0.8)
+    organelle(c, *big, MITO, s=2.8)
+    c.text((big[0], big[1] + 0.75), "mitochondrion", pos="above", size="footnotesize", color="mutedtext")
+    c.text((big[0], big[1] - 0.75), "its own DNA", pos="below", size="footnotesize", color="mutedtext")
+    c.segment((4.92, 2.68), (5.95, 2.55), color="muted", width=0.8)
+    c.text((6.0, 2.53), "chloroplast", pos="right", size="footnotesize", color="mutedtext")
 
-    c.text((3.4, 0.55), "most genes sit in the nucleus, but the mitochondria", pos="center", size="footnotesize")
-    c.text((3.4, 0.15), "and chloroplasts hold a few of their own", pos="center", size="footnotesize")
+    c.text((4.2, 0.85), "most genes sit in the nucleus, but the mitochondria", pos="center", size="footnotesize")
+    c.text((4.2, 0.45), "and chloroplasts hold a few of their own", pos="center", size="footnotesize")

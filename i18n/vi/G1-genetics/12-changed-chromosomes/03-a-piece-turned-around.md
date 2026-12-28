@@ -1,7 +1,7 @@
 ---
 title: Một đoạn quay ngược lại
 source: content/G1-genetics/12-changed-chromosomes/03-a-piece-turned-around.md
-source_hash: d1322b0d
+source_hash: aa881eee
 translator: agent:g1-c1-12
 reviewed_by: ""
 ---
@@ -23,14 +23,14 @@ Hiệu ứng sâu xa hơn là lên trao đổi chéo. Một trao đổi chéo c�
 2. Một trao đổi chéo bên trong vòng lặp thì khác. Với một đảo đoạn ngoài tâm nó làm nên một nhiễm sắc thể có hai tâm động và một nhiễm sắc thể không có tâm động nào. Nhiễm sắc thể hai tâm động bị kéo về cả hai cực và đứt, còn đoạn không có tâm động bị bỏ lại và mất đi.
 3. Vậy các nhiễm sắc thể lẽ ra sẽ mang một trật tự mới, tái tổ hợp, thì bị mất cân bằng và không đến được đời con sống nào. Các kiểu tái tổ hợp được tạo ra nhưng không bao giờ được thu lại. Một đảo đoạn không ngăn trao đổi chéo; nó loại bỏ các thể tái tổ hợp mà trao đổi chéo lẽ ra đã tạo ra [@sturtevant1936].
 
-::: figure fig:g1-12-inversion-loop-strip {fig=g1-12-inversion-loop-strip width=1 alt="Ba ô theo dõi một thể dị hợp đảo đoạn ngoài tâm trong giảm phân. Ô 1: hai nhiễm sắc thể ghép đôi bằng cách vung đoạn đảo thành một vòng lặp khớp nhau, vẽ là một vòng ở giữa với một chấm tâm động trên mỗi cánh tay trái. Ô 2: cùng vòng lặp ấy với một dấu chéo nhỏ bên trong nó, một trao đổi chéo bên trong đoạn đảo. Ô 3: hai sản phẩm trao đổi chéo, một thanh dài mang hai chấm tâm động với một vết đứt lởm chởm ngang giữa ghi nhãn đứt, và một thanh ngắn không có chấm tâm động trôi ra xa ghi nhãn mất."}
+::: figure fig:g1-12-inversion-loop-strip {fig=g1-12-inversion-loop-strip width=1 alt="Ba ô theo dõi một thể dị hợp đảo đoạn ngoài tâm trong giảm phân. Ô 1: hai nhiễm sắc thể ghép đôi bằng cách vung đoạn đảo thành một vòng lặp khớp nhau, vẽ là một vòng kép ở giữa, nhiễm sắc thể đảo đoạn bắt chéo chính nó ở chân vòng, với một chấm tâm động trên mỗi cánh trái. Ô 2: cùng vòng lặp ấy với một dấu chéo nhỏ trên hai nhiễm sắc thể ghép đôi ở đỉnh vòng, một trao đổi chéo bên trong đoạn đảo. Ô 3: hai sản phẩm trao đổi chéo, một thanh dài mang hai chấm tâm động với một vết đứt lởm chởm ngang giữa ghi nhãn đứt, và một thanh ngắn không có chấm tâm động trôi ra xa ghi nhãn mất."}
 Vì sao một đảo đoạn giấu các thể tái tổ hợp của nó, qua ba bước. Số của mỗi ô là số của bước.
 :::
 :::
 
 Đây là lý do một đảo đoạn thường được gọi là một thể ức chế trao đổi chéo, dù nó ức chế không phải trao đổi chéo mà là sự thu lại các sản phẩm của nó. Sturtevant và Beadle đã làm rõ hiệu ứng này đầy đủ cho các đảo đoạn trên nhiễm sắc thể X của ruồi giấm năm 1936: một vùng nằm bên trong một đảo đoạn cho ít thể tái tổ hợp hơn nhiều so với cùng vùng ấy trên một nhiễm sắc thể bình thường, vì các nhiễm sắc thể tái tổ hợp bị mất trước khi chúng đến được một trứng hay một tinh trùng sống được [@sturtevant1936].
 
-::: figure fig:g1-12-inversion-recombinants {fig=g1-12-inversion-recombinants width=1 alt="Ba giai đoạn, từ trái sang phải. Bên trái, hai nhiễm sắc thể: một cái bình thường với trật tự gene A B C D E F, và một cái đảo đoạn với phần giữa bị đảo ngược, A D C B E F, mỗi cái có một chấm tâm động vẽ bên trái chuỗi chữ cái. Ở giữa, hai nhiễm sắc thể ghép đôi trong giảm phân bằng cách tạo thành một vòng lặp khớp nhau trên đoạn đảo B C D, ghi nhãn vòng đảo đoạn, với một dấu chéo trao đổi chéo vẽ bên trong vòng lặp. Bên phải, hai sản phẩm trao đổi chéo: một nhiễm sắc thể vẽ với hai chấm tâm động và một vết đứt lởm chởm ngang nó, ghi nhãn hai tâm động, đứt và mất đi, và một nhiễm sắc thể không có chấm tâm động, ghi nhãn không tâm động, bị bỏ lại. Một dòng chữ ghi: chỉ các nhiễm sắc thể không trao đổi chéo đến được một đời con sống, nên các thể tái tổ hợp không được thu lại."}
+::: figure fig:g1-12-inversion-recombinants {fig=g1-12-inversion-recombinants width=1 alt="Ba giai đoạn, từ trái sang phải. Bên trái, hai nhiễm sắc thể: một cái bình thường với trật tự gene A B C D E F, và một cái đảo đoạn với phần giữa bị đảo ngược, A D C B E F, mỗi cái có một chấm tâm động vẽ bên trái chuỗi chữ cái. Ở giữa, hai nhiễm sắc thể ghép đôi trong giảm phân bằng cách tạo thành một vòng lặp khớp nhau trên đoạn đảo B C D, ghi nhãn vòng lặp đảo đoạn, với một dấu chéo trao đổi chéo trên hai nhiễm sắc thể ghép đôi trong vòng lặp. Bên phải, hai sản phẩm trao đổi chéo: một nhiễm sắc thể vẽ với hai chấm tâm động và một vết đứt lởm chởm ngang nó, ghi nhãn hai tâm động, đứt và mất đi, và một nhiễm sắc thể không có chấm tâm động, ghi nhãn không tâm động, bị bỏ lại. Một dòng chữ ghi: chỉ các nhiễm sắc thể không trao đổi chéo đến được một đời con sống, nên các thể tái tổ hợp không được thu lại."}
 Một thể dị hợp đảo đoạn trong giảm phân. Hai nhiễm sắc thể chỉ có thể ghép đôi bằng cách tạo vòng lặp cho đoạn đảo. Một trao đổi chéo bên trong vòng lặp của một đảo đoạn ngoài tâm làm nên một nhiễm sắc thể có hai tâm động, vốn đứt, và một nhiễm sắc thể không có tâm động, vốn mất đi. Các nhiễm sắc thể tái tổ hợp không bao giờ đến được một đời con sống, nên một phép lai hầu như chỉ thu lại các trật tự bố mẹ.
 :::
 

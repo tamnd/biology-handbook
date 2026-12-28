@@ -25,23 +25,23 @@ def gene(c, x, y, letter, filled, colour="ink"):
             "nothing opposite it, so the recessive a trait shows.")
 def pseudodominance_strip(p1, p2, p3):
     for p in (p1, p2, p3):
-        hbar(p, 1.0, 9.0, 1.6)                 # bottom chromosome, always whole, carries a
+        hbar(p, 1.0, 9.0, 1.6, hw=0.3)                 # bottom chromosome, always whole, carries a
     # panel 1: heterozygote, A masks a
-    hbar(p1, 1.0, 9.0, 4.4)
-    gene(p1, 5.0, 4.4, "A", True)
+    hbar(p1, 1.0, 9.0, 4.6, hw=0.3)
+    gene(p1, 5.0, 4.6, "A", True)
     gene(p1, 5.0, 1.6, "a", False)
     p1.caption = "A masks a"
     # panel 2: a deletion removes the piece carrying A, leaving a gap
-    hbar(p2, 1.0, 3.6, 4.4)
-    hbar(p2, 6.4, 9.0, 4.4)
-    tick(p2, 5.0, 4.4, ok=False, s=0.28)       # A removed
-    p2.label((5.0, 3.3), "A removed", pos="below", color="muted", math=False)
+    hbar(p2, 1.0, 3.6, 4.6, hw=0.3)
+    hbar(p2, 6.4, 9.0, 4.6, hw=0.3)
+    tick(p2, 5.0, 4.6, ok=False, s=0.28)       # A removed
+    p2.label((5.0, 5.3), "A removed", pos="above", color="muted", math=False)
     gene(p2, 5.0, 1.6, "a", False)
     p2.caption = "deletion removes A"
     # panel 3: only a is left, so the recessive shows
-    hbar(p3, 1.0, 3.6, 4.4)
-    hbar(p3, 6.4, 9.0, 4.4)
+    hbar(p3, 1.0, 3.6, 4.6, hw=0.3)
+    hbar(p3, 6.4, 9.0, 4.6, hw=0.3)
     p3.circle((5.0, 1.6), 0.42, color="accent", width=1.3)
     gene(p3, 5.0, 1.6, "a", False)
-    p3.label((5.0, 0.5), "shows", pos="below", color="accent", math=False)
+    p3.label((5.8, 2.75), "shows", pos="right", color="accent", math=False)
     p3.caption = "a shows: pseudodominance"

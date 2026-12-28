@@ -39,16 +39,16 @@ def opening_plate(c):
     fly(c, 1.9, 3.7, eye="round", s=1.2)
     c.text((1.9, 4.5), "normal eye", pos="above", size="footnotesize", color="mutedtext")
     xend, cen = banded(c, 0.4, 2.1, [(3, False), (3, True), (3, False)])
-    c.text((cen[0], 1.55), "one copy", pos="below", size="footnotesize", color="accent")
+    c.text((cen[0], 1.8), "one copy", pos="below", size="footnotesize", color="accent")
     # right: Bar fly, the stretch doubled
     fly(c, 6.9, 3.7, eye="slit", s=1.2)
     c.text((6.9, 4.5), "Bar eye", pos="above", size="footnotesize", color="mutedtext")
     xend2, cen2 = banded(c, 5.0, 2.1, [(3, False), (3, True), (3, True), (3, False)])
     mid = (cen2[0] + cen2[-1]) / 2
-    c.text((mid, 1.55), "two copies", pos="below", size="footnotesize", color="accent")
+    c.text((mid, 1.8), "two copies", pos="below", size="footnotesize", color="accent")
     # the arrow that joins the two bars
     c.arrow((xend + 0.15, 2.1), (4.85, 2.1), color="ink", width=1.0)
     c.text((xend / 2 + 2.4, 2.75), "the Bar mutation is", pos="center", size="footnotesize")
     c.text((xend / 2 + 2.4, 2.45), "a doubled band, 1936", pos="center", size="footnotesize")
-    c.text((3.7, 0.75), "a change you can count in a cross and see down a microscope",
+    c.text((3.7, 1.05), "a change you can count in a cross and see down a microscope",
            pos="center", size="footnotesize", color="mutedtext")

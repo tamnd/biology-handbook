@@ -40,7 +40,7 @@ Answer these five questions first. If an answer does not come, read the place na
 
 The way through the chapter is in @fig:g1-12-chapter-map. The first four stops take the chromosome apart piece by piece: a piece lost, a piece doubled, a piece turned around, a piece swapped. The last stop steps back and changes the number of whole sets.
 
-::: figure fig:g1-12-chapter-map {fig=g1-12-chapter-map width=0.9 alt="A path with five stops, left to right, each with a small icon drawn as a chromosome bar with lettered segments. A piece goes missing: a bar with one segment cut out and a gap. A piece doubled: a bar with one segment drawn twice in a row. A piece turned around: a bar with three middle segments in reversed order. Pieces swapped: two different bars, each carrying a piece that came from the other. Whole sets: three identical bars stacked together, standing for three sets of chromosomes."}
+::: figure fig:g1-12-chapter-map {fig=g1-12-chapter-map width=0.9 alt="A path with five stops, left to right, each with a small icon drawn as a chromosome bar with cross-bands. A piece goes missing: a bar with one segment cut out and a gap. A piece doubled: a bar with one segment drawn twice in a row. A piece turned around: a bar with a curved arrow over its three middle bands. Pieces swapped: two different bars, each carrying a piece that came from the other. Whole sets: three identical bars stacked together, standing for three sets of chromosomes."}
 Five stops. The first four change the shape of one chromosome, by losing, doubling, turning or swapping a stretch of it. The last changes the count of whole sets. Each stop asks the same two questions: what does the change do in a cross, and what does it look like under the microscope.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Một đoạn nhân đôi
 source: content/G1-genetics/12-changed-chromosomes/02-a-piece-doubled.md
-source_hash: 544d4c72
+source_hash: daba718f
 translator: agent:g1-c1-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Trường hợp sớm rõ ràng nhất là mắt Bar của ruồi giấm, con ru
 
 Câu chuyện Bar mang một bài học thứ hai. Ba bản của đoạn liền nhau, nhiễm sắc thể Bar kép, làm một mắt nhỏ hơn hai bản, và hai bản làm một mắt nhỏ hơn một bản. Tính trạng bám theo số bản [@sturtevant1925]. Một đoạn lặp cũng bất ổn định, vì các bản của nó có thể ghép đôi lệch khung lần nữa và trao đổi chéo bất đối, thêm hoặc bớt một bản mỗi lần.
 
-::: figure fig:g1-12-duplication-bar {fig=g1-12-duplication-bar width=1 alt="Hai phần. Phần trên cho thấy hai nhiễm sắc thể ghép đôi lệch khung: thanh trên mang một đoạn tô bóng ghi nhãn đoạn nhân đôi và thanh dưới mang chính đoạn tô bóng ấy, nhưng chúng lệch nhau sao cho một bản ở trên xếp thẳng với khoảng trống bên cạnh bản ở dưới. Một dấu chéo trao đổi chéo nằm giữa chúng. Các mũi tên dẫn tới hai nhiễm sắc thể sản phẩm: một cái với một bản duy nhất của đoạn, ghi nhãn một bản, mắt tròn, và một cái với ba bản liền nhau, ghi nhãn ba bản, mắt nhỏ hơn. Phần dưới cho thấy một nhiễm sắc thể X bình thường với một đoạn tô bóng bên cạnh một nhiễm sắc thể X Bar với đoạn ấy vẽ hai lần; khi chúng ghép đôi trong giảm phân nhiễm sắc thể X Bar vặn phồng ra thành một vòng trên bản dư của nó, ghi nhãn vòng lặp đoạn."}
+::: figure fig:g1-12-duplication-bar {fig=g1-12-duplication-bar width=1 alt="Hai phần. Phần trên cho thấy hai nhiễm sắc thể ghép đôi lệch khung: mỗi thanh mang hai bản tô bóng của một đoạn nằm cạnh nhau, ghi nhãn đoạn nhân đôi, nhưng thanh dưới lệch đi một bản, nên bản thứ hai ở trên nằm trên bản thứ nhất ở dưới. Một dấu chéo trao đổi chéo nằm giữa chúng. Các mũi tên dẫn tới hai nhiễm sắc thể sản phẩm: một cái với một bản duy nhất của đoạn, ghi nhãn một bản, mắt tròn, và một cái với ba bản liền nhau, ghi nhãn ba bản, mắt nhỏ hơn. Phần dưới cho thấy một nhiễm sắc thể X bình thường với một đoạn tô bóng bên cạnh một nhiễm sắc thể X Bar với đoạn ấy vẽ hai lần; khi chúng ghép đôi trong giảm phân nhiễm sắc thể X Bar vặn phồng ra thành một vòng trên bản dư của nó, ghi nhãn vòng lặp đoạn."}
 Một lặp đoạn hành xử như thế nào. Khi hai bản của một đoạn lặp ghép đôi lệch khung, một trao đổi chéo bất đối cho một nhiễm sắc thể một bản duy nhất và nhiễm sắc thể kia ba bản, đó là vì sao ruồi Bar sinh ra những đời con hiếm mắt tròn và mắt cực nhỏ. Ở một thể dị hợp lặp đoạn, nhiễm sắc thể có bản dư phồng ra thành vòng khi nó ghép đôi với một nhiễm sắc thể bình thường, đánh dấu lặp đoạn dưới kính hiển vi.
 :::
 
