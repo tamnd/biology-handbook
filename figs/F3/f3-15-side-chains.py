@@ -1,34 +1,38 @@
-"""F3, Chapter 15, fig:side-chains. The twenty side chains carry the functional groups of Chapter 3."""
+"""F3, Chapter 15, fig:f3-15-side-chains. Six groups of side chains, sorted by the functional group they carry."""
 
-from _f3_15 import aromatic_ring, w
+from _f3_kit import CODE, Mol, card, hexagon, inch, lines  # noqa: F401
 from bhb.figlib import figure
 
-ALT = "A grid of six boxes, each a group of amino acid side chains sorted by the functional group it carries. Box one, greasy: plain hydrocarbon side chains, no charge, marked water pushes them in. Box two, hydroxyl and amide: side chains with an O H or an amide, marked hydrogen bonds. Box three, acidic: side chains with a carboxyl group, marked negative at pH 7. Box four, basic: side chains with an amino group or another nitrogen base, marked positive at pH 7. Box five, thiol: one side chain with an S H, marked forms a bridge. Box six, aromatic: three side chains with flat rings, marked the rings of Chapter 13. A caption reads the twenty side chains carry the functional groups of Chapter 3, grouped here by kind."
 
-
-BOXES = [
-    ("greasy", r"\mathrm{CH_3}", "no charge, water pushes them in"),
-    ("hydroxyl and amide", r"\mathrm{O\,H}", "hydrogen bonds"),
-    ("acidic", r"\mathrm{COO^-}", "negative at pH 7"),
-    ("basic", r"\mathrm{NH_3^+}", "positive at pH 7"),
-    ("thiol", r"\mathrm{S\,H}", "forms a bridge"),
-    ("aromatic", None, "the rings of Chapter 13"),
-]
-
-
-@figure("f3-15-side-chains", size=(w(1.0), 3.0), aspect="auto", alt=ALT)
+@figure("f3-15-side-chains", size=(5.29, 3.2),
+        alt="A grid of six boxes, each a group of amino acid side chains sorted by the functional group it"
+            " carries. Box one, greasy: plain hydrocarbon side chains, no charge, marked water pushes them in. Box"
+            " two, hydroxyl and amide: side chains with an O H or an amide, marked hydrogen bonds. Box three,"
+            " acidic: side chains with a carboxyl group, marked negative at pH 7. Box four, basic: side chains"
+            " with an amino group or another nitrogen base, marked positive at pH 7. Box five, thiol: one side"
+            " chain with an S H, marked forms a bridge. Box six, aromatic: three side chains with flat rings,"
+            " marked the rings of Chapter 13. A caption reads the twenty side chains carry the functional groups"
+            " of Chapter 3, grouped here by kind.")
 def side_chains(c):
-    bw, bh = 2.4, 1.0
-    for i, (title, group, note) in enumerate(BOXES):
-        col, row = i % 3, i // 3
-        x0 = 0.3 + col * (bw + 0.2)
-        y0 = 2.6 - row * (bh + 0.25)
-        c.rounded_rect(x0, y0, x0 + bw, y0 + bh, 0.08, color="muted", width=0.8)
-        c.text((x0 + bw / 2, y0 + bh - 0.2), title, pos="center", size="scriptsize", color="ink")
-        if group:
-            c.label((x0 + bw / 2, y0 + 0.5), group, pos="center", size="scriptsize", color="accent")
-        else:
-            aromatic_ring(c, x0 + bw / 2, y0 + 0.45, 0.17, color="accent", width=0.8)
-        c.text((x0 + bw / 2, y0 + 0.17), note, pos="center", size="scriptsize", color="mutedtext")
-    c.text((4.0, 0.15), "the twenty side chains carry the functional groups of Chapter 3, grouped here by kind",
-           pos="center", size="footnotesize", color="mutedtext")
+    inch(c)
+    rows = (("greasy", "no charge:|water pushes them in", "C2 C1 270; C3 C2 210; C4 C2 330", ""),
+            ("hydroxyl and amide", "hydrogen bonds", "O2:OH C1 270", "O2 C1-O2"),
+            ("acidic", "negative at pH 7", "C2 C1 270; O1:O C2 210 =; O2:O- C2 330", "O1 O2 C2=O1 C2-O2"),
+            ("basic", "positive at pH 7", "C2 C1 -30; C3 C2 30; C4 C3 -30; N1:NH3+ C4 30", "N1 C4-N1"),
+            ("thiol", "forms a bridge", "S1:SH C1 270", "S1 C1-S1"),
+            ("aromatic", "the rings of Chapter 13", "", ""))
+    for i, (title, note, spec, hi) in enumerate(rows):
+        x, y = 0.88 + 1.77 * (i % 3), 0.72 - 1.46 * (i // 3)
+        card(c, x - 0.85, y - 0.7, x + 0.85, y + 0.7)
+        c.text((x, y + 0.57), title, pos="center")
+        lines(c, (x, y - 0.62), note, pos="above", gap=0, color="accent" if hi or i in (0, 5) else "ink")
+        top = y + 0.36
+        for dx in ((-0.42, 0.32) if i == 1 else (-0.4,) if i == 3 else (0,)):
+            c.segment((x + dx - 0.16, top), (x + dx + 0.16, top), color="protein", width=2.6)
+            if i == 5:
+                c.segment((x, top - 0.02), (x, top - 0.18), width=1.2)
+                hexagon(c, (x, top - 0.38), 0.2, circle=True, width=1.2)
+                continue
+            s, h = (spec, hi) if not (i == 1 and dx > 0) else ("C2 C1 270; O1:O C2 210 =; N1:NH2 C2 330", "O1 N1 C2=O1 C2-N1")
+            Mol(c, (x + dx, top - 0.02), "C0 0,0; C1 C0 270 - 0.9; " + s, b=0.2, width=1.2, hi=h)
+    c.text((2.65, -1.62), "the side chains carry the functional groups of Chapter 3", pos="center", color="muted")

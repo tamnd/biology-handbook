@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F3-organic-chemistry-for-biology/15-the-molecules-of-life/summary.md
-source_hash: 8374cfca
+source_hash: 3f888409
 translator: agent:f3-ch15
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ reviewed_by: ""
 
 @fig:f3-15-summary đặt bốn họ và một kế hoạch trên một bức tranh duy nhất.
 
-::: figure fig:f3-15-summary {fig=f3-15-summary width=0.97 alt="Một bức tranh gồm hai phần. Ở trên, một kế hoạch: hai đơn vị nối lại với một phân tử nước rời đi, ghi là ngưng tụ, và chiều ngược ghi là thuỷ phân. Bên dưới nó, bốn bảng nhỏ xếp thành một hàng, mỗi họ một bảng: một liên kết glycoside giữa hai vòng đường ghi là một acetal; một ester nối một acid béo với một glycerol ghi là một sự chuyển nhóm acyl; một liên kết peptide giữa hai amino acid ghi là một amide; và một liên kết phosphodiester giữa hai nucleotide ghi là một ester kép. Một ghi chú chạy ngang chân ghi một cặp phản ứng, bốn liên kết, mỗi cái là một nhóm từ một chương trước."}
+::: figure fig:f3-15-summary {fig=f3-15-summary width=0.97 alt="Một bức tranh gồm hai phần. Ở trên, kế hoạch chung: hai đơn vị, 1 và 2, một mũi tên kép ghi là ngưng tụ, mất nước theo chiều sang phải và thuỷ phân, cộng nước theo chiều sang trái, và hai đơn vị đã nối với một phân tử nước bên cạnh. Bên dưới, bốn ô nhỏ xếp thành một hàng, mỗi họ một ô: một liên kết glycoside giữa hai vòng đường ghi là một acetal; một ester ghi là chuyển nhóm acyl; một liên kết peptide ghi là một amide; và một liên kết phosphodiester giữa hai đường ghi là một ester kép. Một ghi chú chạy ngang chân ghi một cặp phản ứng, bốn liên kết, mỗi cái là một nhóm từ một chương trước."}
 Cả chương trong một bức tranh. Một cặp phản ứng, ngưng tụ và thuỷ phân, dựng và phá mọi họ. Bên dưới, bốn liên kết: liên kết glycoside là một acetal, ester là một sự chuyển nhóm acyl, liên kết peptide là một amide, và liên kết phosphodiester là một ester kép. Mọi liên kết là một nhóm mà người đọc đã gặp ở một chương trước.
 :::
 

@@ -11,7 +11,7 @@ title: Summary
 
 @fig:f3-15-summary puts the four families and the one plan on a single picture.
 
-::: figure fig:f3-15-summary {fig=f3-15-summary width=0.97 alt="One picture in two parts. At the top, the one plan: two units joining with a water molecule leaving, labelled condensation, and the reverse labelled hydrolysis. Below it, four small panels in a row, one per family: a glycosidic bond between two sugar rings labelled an acetal; an ester joining a fatty acid to a glycerol labelled an acyl transfer; a peptide bond between two amino acids labelled an amide; and a phosphodiester bond between two nucleotides labelled a double ester. A note across the foot reads one pair of reactions, four bonds, each a group from an earlier chapter."}
+::: figure fig:f3-15-summary {fig=f3-15-summary width=0.97 alt="One picture in two parts. At the top, the one plan: two units, 1 and 2, a double arrow labelled condensation, lose water to the right and hydrolysis, add water to the left, and the two units joined with a water molecule beside them. Below it, four small panels in a row, one per family: a glycosidic bond between two sugar rings labelled an acetal; an ester labelled an acyl transfer; a peptide bond labelled an amide; and a phosphodiester bond between two sugars labelled a double ester. A note across the foot reads one pair of reactions, four bonds, each a group from an earlier chapter."}
 The chapter in one picture. The one pair of reactions, condensation and hydrolysis, builds and breaks every family. Below, the four bonds: the glycosidic bond is an acetal, the ester is an acyl transfer, the peptide bond is an amide, and the phosphodiester bond is a double ester. Every bond is a group the reader met in an earlier chapter.
 :::
 

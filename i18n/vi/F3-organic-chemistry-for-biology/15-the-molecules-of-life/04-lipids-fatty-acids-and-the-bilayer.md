@@ -1,7 +1,7 @@
 ---
 title: Lipid, acid béo và lớp kép
 source: content/F3-organic-chemistry-for-biology/15-the-molecules-of-life/04-lipids-fatty-acids-and-the-bilayer.md
-source_hash: da974c12
+source_hash: a3ed289e
 translator: agent:f3-ch15
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Hai đầu của một acid béo làm những việc khác nhau, và sự tách 
 
 Để lấy lại năng lượng, một tế bào cắt các ester bằng sự thuỷ phân, cộng nước ngang qua mỗi ester để giải phóng các acid béo và glycerol. Các acid béo tự do sau đó bị phá thành các mảnh nhỏ bằng các phản ứng [[redox-reaction|oxi hoá]] của Chương 14, đó là nơi phần lớn năng lượng của một chất béo được rút ra. Vậy ester được dựng và cắt bằng sự chuyển nhóm acyl và sự thuỷ phân của Chương 11, và chính mạch thì bị tháo rời bằng hoá học oxi hoá - khử của chương kế tiếp.
 
-::: figure fig:f3-15-fatty-acid-ester {fig=f3-15-fatty-acid-ester width=1 alt="Hai hình. Bên trái, một acid béo: một mạch hydrocarbon zigzag dài với một nhóm carboxyl vẽ ở đầu phải, ghi là mạch nhờn mà nước đẩy ra và đầu mang điện tích trộn với nước. Một acid béo thứ hai ở dưới nó có một chỗ gập trong mạch ghi là một liên kết đôi cis. Bên phải, một phản ứng: ba acid béo và một glycerol, một alcohol ba carbon với ba nhóm O H, nối qua ba liên kết ester với ba phân tử nước rời đi, tạo một chất béo, một triglyceride; mũi tên ghi là ba lần chuyển nhóm acyl, mất ba nước, và mũi tên ngược ghi là thuỷ phân. Một lời chú thích ghi một acid béo có hai đầu; ba acid béo trên một glycerol tạo một chất béo, nối bằng các ester."}
+::: figure fig:f3-15-fatty-acid-ester {fig=f3-15-fatty-acid-ester width=1 alt="Hai hình cạnh nhau. Bên trái, một acid béo: một mạch hydrocarbon zigzag dài và thẳng ghi là mạch nhờn, nước đẩy nó ra, với một nhóm carboxylate ở đầu phải ghi là đầu mang điện, trộn được với nước. Một acid béo thứ hai ở dưới nó gập lại ở một liên kết đôi cis. Bên phải, một phản ứng vẽ từ trên xuống: glycerol, một alcohol ba carbon với ba nhóm O H, và ba acid béo nối qua ba liên kết ester với ba phân tử nước rời đi, tạo một chất béo, một triglyceride. Mũi tên xuống ghi là 3 lần chuyển nhóm acyl, mất 3 nước, và mũi tên lên ghi là thuỷ phân."}
 Acid béo và chất béo. Một acid béo là một mạch nhờn với một đầu carboxyl. Một mạch thẳng thì bão hoà; một mạch gập mang một liên kết đôi *cis*. Ba acid béo nối một glycerol qua ba ester, mỗi ester hình thành bằng một sự chuyển nhóm acyl mất nước, cho một chất béo. Sự thuỷ phân cắt các ester và giải phóng các phần.
 :::
 
@@ -34,7 +34,7 @@ Một lipid màng được dựng theo cùng cách nhưng với một thay đổ
 
 Năm 1925 Evert Gorter và François Grendel đo điều này. Họ lấy lipid từ một số hồng cầu đã biết, trải nó dày một phân tử trên nước, và thấy nó phủ khoảng gấp đôi diện tích bề mặt của các tế bào [@gorter1925]. Gấp đôi diện tích nghĩa là hai lớp: màng là một lớp kép. Hai sai số trong phương pháp của họ gần như triệt tiêu nhau, nên câu trả lời đúng đến từ một phép đo thô, nhưng kết luận vẫn đứng vững. Lớp kép hình thành không phải vì một liên kết đặc biệt giữ nó mà vì hình dạng của lipid, một đầu mang điện tích và hai đuôi nhờn, không để nó cách nào tốt hơn để ngồi trong nước. @fig:f3-15-membrane-bilayer vẽ lipid và tấm kép.
 
-::: figure fig:f3-15-membrane-bilayer {fig=f3-15-membrane-bilayer width=0.95 alt="Bên trái, một phospholipid vẽ là một đầu tròn ghi là đầu mang điện tích, trộn với nước, nối với hai đuôi lượn sóng ghi là các đuôi nhờn, nước đẩy chúng ra. Ở giữa, nhiều phân tử này xếp thành một hàng kép: các đầu hướng ra ngoài sang trái và phải nơi nước được vẽ là các chấm nhỏ, và các đuôi gặp nhau ở giữa xa nước, ghi là lớp kép, dày hai phân tử. Bên phải, một vòng khép kín nhỏ của cùng hàng kép ấy, ghi là một màng tế bào là một lớp kép khép kín. Một lời chú thích ghi hình dạng của lipid, không phải một liên kết đặc biệt, dựng nên tấm: các đuôi trốn khỏi nước, các đầu hướng về nó."}
+::: figure fig:f3-15-membrane-bilayer {fig=f3-15-membrane-bilayer width=0.95 alt="Bên trái, một phospholipid vẽ là một đầu tròn ghi là đầu mang điện, trộn với nước, nối với hai đuôi lượn sóng ghi là hai đuôi nhờn, nước đẩy chúng ra. Ở giữa, nhiều phân tử này xếp thành một hàng kép: các đầu hướng lên và xuống về phía nước được tô màu ở trên và ở dưới, và các đuôi gặp nhau ở giữa xa nước; hình này ghi là lớp kép, dày hai phân tử. Bên phải, một vòng khép kín nhỏ của cùng hàng kép ấy, ghi là lớp kép khép kín, một màng tế bào. Một lời chú thích ghi hình dạng của lipid, không phải một liên kết đặc biệt, dựng nên tấm."}
 Lipid và lớp kép. Một phospholipid có một đầu mang điện tích trộn với nước và hai đuôi nhờn mà nước đẩy ra. Nhiều phân tử xếp hàng đuôi chạm đuôi và các đầu hướng ra, thành một tấm dày hai phân tử. Tấm đó là lớp kép lipid. Một màng tế bào là một lớp kép khép kín. Tấm hình thành từ hình dạng của phân tử và lực đẩy của nước, không phải từ một liên kết giữa các lipid.
 :::
 

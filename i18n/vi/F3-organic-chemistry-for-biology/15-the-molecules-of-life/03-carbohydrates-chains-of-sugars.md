@@ -1,7 +1,7 @@
 ---
 title: Carbohydrate, các mạch đường
 source: content/F3-organic-chemistry-for-biology/15-the-molecules-of-life/03-carbohydrates-chains-of-sugars.md
-source_hash: 74abb4d2
+source_hash: d396c471
 translator: agent:f3-ch15
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Một **liên kết glycoside** là liên kết nối một đường với đư
 
 Lần nối là một sự ngưng tụ: một liên kết hình thành và nước rời đi. Lần cắt là một sự thuỷ phân: nước cộng trở lại và liên kết đứt. Liên kết glycoside bền vì nó là một acetal, không có hydroxyl tự do trên carbon anomer để cho nó mở ra. Vậy nên một hạt tinh bột hay một sợi cellulose có thể tồn tại nhiều năm, thế mà một enzyme có thể cắt nó để giải phóng đường khi tế bào cần năng lượng. @fig:f3-15-glycosidic vẽ hai đơn vị glucose nối lại và các mạch chúng dựng.
 
-::: figure fig:f3-15-glycosidic {fig=f3-15-glycosidic width=1 alt="Hai hình, một ở trên một ở dưới. Hình trên: hai vòng glucose cạnh nhau, vòng trái có một O H trên carbon anomer của nó được đánh dấu, vòng phải chìa ra một hydroxyl, một mũi tên phản ứng ghi là ngưng tụ, mất nước nối chúng qua một oxygen cầu nối để tạo một phân tử hai đường, với một phân tử nước rời đi; oxygen nối được ghi là liên kết glycoside, một acetal. Mũi tên ngược được ghi là thuỷ phân, cộng nước. Hình dưới: hai mạch dài các vòng glucose. Mạch trên được vẽ là một xoắn lỏng ghi là tinh bột, các liên kết mà một enzyme người có thể cắt. Mạch dưới được vẽ là các dải phẳng thẳng xếp sát cạnh nhau ghi là cellulose, các liên kết mà một enzyme người không thể cắt. Một lời chú thích ghi một liên kết, hai mạch: cùng một đường và cùng một liên kết, đặt theo hai cách."}
+::: figure fig:f3-15-glycosidic {fig=f3-15-glycosidic width=1 alt="Hai hình, một ở trên một ở dưới. Hình trên: hai vòng glucose cạnh nhau, vòng trái có O H trên carbon anomer của nó được đánh dấu, vòng phải chìa ra hydroxyl ở carbon thứ tư. Một mũi tên kép, ghi là ngưng tụ, mất nước theo chiều sang phải và thuỷ phân, cộng nước theo chiều sang trái, dẫn đến một phân tử hai đường với một phân tử nước bên cạnh; oxygen cầu nối giữa hai vòng được ghi là liên kết glycoside, một acetal. Hình dưới: các mạch vòng glucose. Bên trái, một mạch vẽ là một xoắn lỏng, ghi là tinh bột, liên kết mà enzyme của người cắt được. Bên phải, ba mạch thẳng xếp sát cạnh nhau, ghi là cellulose, liên kết mà enzyme của người không cắt được. Một lời chú thích ghi cùng một đường và cùng một loại liên kết, đặt theo hai cách."}
 Liên kết glycoside. Hai đơn vị glucose nối tại carbon anomer của đơn vị thứ nhất và một hydroxyl của đơn vị thứ hai, kèm mất nước. Oxygen cầu nối là liên kết glycoside, một acetal. Sự thuỷ phân cộng nước trở lại và giải phóng các đường. Tinh bột và cellulose đều là các mạch dài glucose, nhưng liên kết được đặt một cách trong tinh bột, mà một enzyme người có thể cắt, và một cách khác trong cellulose, mà nó không cắt được.
 :::
 

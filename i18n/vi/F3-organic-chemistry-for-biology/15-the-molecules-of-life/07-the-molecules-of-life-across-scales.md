@@ -1,7 +1,7 @@
 ---
 title: Qua các bậc quy mô
 source: content/F3-organic-chemistry-for-biology/15-the-molecules-of-life/07-the-molecules-of-life-across-scales.md
-source_hash: bd6b00de
+source_hash: 55309e47
 translator: agent:f3-ch15
 reviewed_by: ""
 ---
@@ -18,6 +18,6 @@ Lên một bậc tới một cụm của tế bào. Các lipid không cần mộ
 
 Lên một bậc tới cả tế bào và thế giới sống. Mỗi tế bào trữ năng lượng trong các liên kết glycoside của một mạch đường và các ester của một chất béo, giữ các bộ phận làm việc của nó dưới dạng các protein xâu trên các liên kết peptide, bọc mình trong một lớp kép lipid, và giữ mã của nó trong khung phosphodiester của DNA. Cùng hai phản ứng dựng và phá tất cả chúng, với một enzyme để định tốc độ. Sự sống không phát minh một hoá học mới cho mỗi họ. Nó lấy một danh sách ngắn các nước đi, các nước đi của tập sách này, và dùng chúng lặp đi lặp lại trên các phân tử ngày càng lớn hơn [@mcmurry2016]. Đó là cách đọc mà chương này đặt ra để trao.
 
-::: figure fig:f3-15-four-families {fig=f3-15-four-families width=1 alt="Một bảng với bốn hàng, mỗi họ một hàng, và bốn cột. Các cột có tiêu đề họ, đơn vị, liên kết, và chương của liên kết. Hàng một: carbohydrate, một đường, liên kết glycoside, acetal của Chương 10. Hàng hai: lipid, một acid béo, ester, sự chuyển nhóm acyl của Chương 11. Hàng ba: protein, một amino acid, liên kết peptide, amide của Chương 11. Hàng bốn: nucleic acid, một nucleotide, liên kết phosphodiester, một ester kép của Chương 11. Một ghi chú chạy ngang chân bảng ghi mọi liên kết được hình thành bằng ngưng tụ, mất nước, và cắt bằng thuỷ phân, cộng nước. Một lời chú thích ghi bốn họ, bốn đơn vị, bốn liên kết, một kế hoạch."}
+::: figure fig:f3-15-four-families {fig=f3-15-four-families width=1 alt="Một bảng với bốn hàng, mỗi họ một hàng, và bốn cột. Các cột có tiêu đề họ, đơn vị, liên kết, và chương của liên kết. Hàng một: carbohydrate, một đường, liên kết glycoside, acetal của Chương 10. Hàng hai: lipid, một acid béo, ester, sự chuyển nhóm acyl của Chương 11. Hàng ba: protein, một amino acid, liên kết peptide, amide của Chương 11. Hàng bốn: nucleic acid, một nucleotide, liên kết phosphodiester, một ester kép của Chương 11. Một ghi chú chạy ngang chân bảng ghi mọi liên kết được tạo bởi ngưng tụ, mất nước, và cắt bởi thuỷ phân, cộng nước."}
 Bốn họ cạnh nhau. Mỗi họ có đơn vị riêng và liên kết riêng, nhưng mọi liên kết là một nhóm từ một chương trước: liên kết glycoside là một acetal, ester và liên kết peptide là các sự chuyển nhóm acyl, và liên kết phosphodiester là một ester kép. Mọi liên kết được hình thành bằng ngưng tụ và cắt bằng thuỷ phân. Một kế hoạch dựng và phá cả bốn.
 :::

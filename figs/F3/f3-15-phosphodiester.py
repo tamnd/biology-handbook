@@ -1,55 +1,74 @@
-"""F3, Chapter 15, fig:phosphodiester. A phosphate joins two sugars by two esters; the backbone is stable yet cut."""
+"""F3, Chapter 15, fig:f3-15-phosphodiester. Two nucleotides join through a phosphate that holds two esters, and a short
+strand."""
 
-from _f3_15 import w
+import math
+
+import numpy as np
+from _f3_15 import nucleotide, ph
+from _f3_kit import CODE, both, f, inch, lines  # noqa: F401
 from bhb.figlib import figure
 
-ALT = "A reaction drawn left to right. On the left, two nucleotides, each a five-membered sugar ring with a flat base hanging to one side and a phosphate group on the other, drawn as a P in a circle with oxygens and a negative charge. A reaction arrow labelled condensation, lose water joins the phosphate of the first to a hydroxyl on the sugar of the second, with a water molecule leaving, and the reverse arrow is labelled hydrolysis. On the right, the two nucleotides joined, with the phosphate now bonded to two sugars through two oxygens, marked the phosphodiester bond, a double ester, and the spare oxygen marked negative, turns water away. Below, a short strand: a sugar-phosphate backbone running down with a base hanging off each sugar. A caption reads two esters to one phosphate; the backbone is negative, stable yet cut on command."
 
+@figure("f3-15-phosphodiester", size=(5.29, 3.4),
+        alt="A reaction drawn left to right. On the left, two nucleotides, each a five-membered sugar ring with a"
+            " flat base hanging to one side and a phosphate group on the other, drawn as a P in a circle with"
+            " oxygens and a negative charge. A reaction arrow labelled condensation, lose water joins the"
+            " phosphate of the first to a hydroxyl on the sugar of the second, with a water molecule leaving, and"
+            " the reverse arrow is labelled hydrolysis. On the right, the two nucleotides joined, with the"
+            " phosphate now bonded to two sugars through two oxygens, marked the phosphodiester bond, a double"
+            " ester, and the spare oxygen marked negative, turns water away. Below, a short strand: a"
+            " sugar-phosphate backbone running down with a base hanging off each sugar. A caption reads two esters"
+            " to one phosphate; the backbone is negative, stable yet cut on command.")
+def draw_phosphodiester(c):
+    inch(c)
+    def low(p):
+        return np.asarray(p) + 0.15 * np.array([math.cos(math.radians(234)), math.sin(math.radians(234))])
 
-def nucleotide(c, cx, cy, phosphate=True):
-    """A schematic nucleotide: a five-membered sugar, a base to one side, a phosphate to the other."""
-    import math
-    pts = [(cx + 0.26 * math.cos(math.radians(90 + 72 * k)),
-            cy + 0.26 * math.sin(math.radians(90 + 72 * k))) for k in range(5)]
-    c.polygon(pts, color="ink", width=0.9)
-    c.rounded_rect(cx + 0.35, cy - 0.12, cx + 0.75, cy + 0.12, 0.05, color="accent", width=0.8)
-    c.text((cx + 0.55, cy), "base", pos="center", size="scriptsize", color="accent")
-    if phosphate:
-        c.circle((cx - 0.5, cy), 0.14, color="accent", width=0.9, fill="white")
-        c.label((cx - 0.5, cy), r"\mathrm{P}", pos="center", size="scriptsize", color="accent")
-        c.segment((cx - 0.36, cy), (cx - 0.26, cy), color="ink", width=0.8)
-        c.label((cx - 0.5, cy + 0.26), r"\mathrm{O^-}", pos="center", size="scriptsize", color="accent")
+    def high(p):
+        return np.asarray(p) + 0.15 * np.array([math.cos(math.radians(162)), math.sin(math.radians(162))])
 
+    def group(p, q=None):
+        """The phosphate p with its spare oxygens at the left; q is the corner of the sugar it holds."""
+        ph(c, p)
+        if q is not None:
+            c.segment(np.asarray(p) + 0.09 * (q - p) / np.linalg.norm(q - p), q, width=1.1)
+        c.segment((p[0] - 0.09, p[1]), (p[0] - 0.2, p[1]), width=1.0)
+        c.label((p[0] - 0.29, p[1]), f("O-"), pos="center", color="energy")
 
-@figure("f3-15-phosphodiester", size=(w(1.0), 3.2), aspect="auto", alt=ALT)
-def phosphodiester(c):
-    y = 4.6
-    nucleotide(c, 1.3, y)
-    nucleotide(c, 3.0, y)
-    c.arrow((3.9, y + 0.07), (5.3, y + 0.07), color="ink", width=0.9)
-    c.arrow((5.3, y - 0.07), (3.9, y - 0.07), color="ink", width=0.9)
-    c.text((4.6, y + 0.32), "condensation, lose water", pos="center", size="scriptsize", color="mutedtext")
-    c.text((4.6, y - 0.34), "hydrolysis", pos="center", size="scriptsize", color="mutedtext")
-    c.label((4.6, y + 0.62), r"\mathrm{H_2O}", pos="center", size="scriptsize", color="accent")
-    # right: joined
-    nucleotide(c, 6.0, y, phosphate=True)
-    c.segment((6.0 - 0.5, y), (5.7, y - 0.5), color="accent", width=1.0)
-    c.text((6.0, y - 0.75), "phosphodiester bond, a double ester", pos="center", size="scriptsize", color="accent")
-    c.label((5.5, y + 0.28), r"\mathrm{O^-}", pos="center", size="scriptsize", color="accent")
-    c.text((5.5, y + 0.55), "negative, turns water away", pos="center", size="scriptsize", color="mutedtext")
-    # below: a short strand
-    xs = 1.6
-    ys = [2.5, 1.9, 1.3]
-    for i, yy in enumerate(ys):
-        import math
-        pts = [(xs + 0.2 * math.cos(math.radians(90 + 72 * k)),
-                yy + 0.2 * math.sin(math.radians(90 + 72 * k))) for k in range(5)]
-        c.polygon(pts, color="ink", width=0.8)
-        c.rounded_rect(xs + 0.3, yy - 0.09, xs + 0.6, yy + 0.09, 0.04, color="accent", width=0.7)
-        if i < len(ys) - 1:
-            c.circle((xs, yy - 0.3), 0.1, color="accent", width=0.8, fill="white")
-            c.label((xs, yy - 0.3), r"\mathrm{P}", pos="center", size="scriptsize", color="accent")
-    c.text((xs + 1.4, 1.9), "a sugar-phosphate backbone, a base on each sugar", pos="center", size="scriptsize",
-           color="ink")
-    c.text((4.0, 0.6), "two esters to one phosphate; the backbone is negative, stable yet cut on command",
-           pos="center", size="scriptsize", color="mutedtext")
+    for x, joined in ((0.75, False), (3.05, True)):
+        a, b = np.array([x, 0.62]), np.array([x, -0.62])
+        for q in (a, b):
+            nucleotide(c, q)
+        p = high(a) + (-0.12, 0.3)
+        group(p, high(a))
+        p = high(b) + (-0.12, 0.33)
+        if joined:
+            (low(a) + p) / 2 + (0.0, 0.02)
+            group(p, high(b))
+            c.segment(low(a), p + (0.03, 0.085), color="accent", width=1.3)
+            c.segment(p + (0.035, -0.083), high(b), color="accent", width=1.3)
+            c.text((p[0] + 0.16, p[1] + 0.02), "a double ester", pos="right", gap=0, color="accent")
+        else:
+            group(p, high(b))
+            c.segment(low(a), low(a) + (-0.06, -0.12), color="accent", width=1.1)
+            c.label(low(a) + (-0.03, -0.19), f("OH"), pos="center", color="accent")
+            c.segment(p + (0.06, 0.07), p + (0.12, 0.13), color="accent", width=1.1)
+            c.label(p + (0.2, 0.17), f("OH"), pos="center", color="accent")
+        c.segment(low(b), low(b) + (-0.05, -0.12), width=1.0)
+        c.label(low(b) + (-0.03, -0.19), f("OH"), pos="center")
+    both(c, 1.62, 2.44, 0.0, "condensation:|lose water", "hydrolysis:|add water")
+    c.text((0.85, 1.42), "two nucleotides", pos="center")
+    c.text((3.15, 1.42), "the phosphodiester bond", pos="center", color="accent")
+    lines(c, (3.15, -1.08), "the spare oxygen is negative|and turns water away", pos="below", gap=0, color="energy")
+    x = 4.55
+    ys = [1.02 - 0.55 * i for i in range(4)]
+    for i, y in enumerate(ys):
+        a = np.array([x, y])
+        nucleotide(c, a, word="ATGC"[i], wide=0.24)
+        p = high(a) + (-0.06, 0.2)
+        c.segment(high(a), p, width=1.0)
+        if i:
+            c.segment(low((x, ys[i - 1])), p, width=1.0)
+        ph(c, p, 0.075)
+    c.text((4.7, 1.42), "a short strand", pos="center")
+    lines(c, (4.7, -1.08), "a backbone of sugar|and phosphate", pos="below", gap=0)
