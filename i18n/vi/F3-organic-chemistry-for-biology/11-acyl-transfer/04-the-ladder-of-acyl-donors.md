@@ -12,7 +12,7 @@ Bốn dẫn xuất đều mang cùng một nhóm acyl, thế mà chúng không n
 
 Hai điều, đọc từ cơ chế của @sec:add-then-eliminate, định chỗ của một dẫn xuất trên thang.
 
-Điều thứ nhất là nguyên tử bên cạnh làm êm carbonyl bao nhiêu. Nguyên tử kế carbonyl mang cặp electron riêng, và một cặp riêng có thể chia vào carbonyl qua [[resonance]], đẩy mật độ electron về phía carbon. Nguyên tử bên cạnh chia vào càng nhiều, carbon càng ít cần một nucleophile, và dẫn xuất càng bền và càng ì. Nitrogen chia cặp riêng của nó thoải mái nhất, nên amide là êm nhất. Oxygen chia ít hơn. Sulphur chia ít nhất trong tất cả, vì cặp riêng của nó nằm trong một lớp lớn hơn, xa hơn, chồng lấp với carbonyl kém, nên carbon của thioester vẫn đói.
+Điều thứ nhất là nguyên tử bên cạnh làm êm carbonyl bao nhiêu. Nguyên tử kế carbonyl mang cặp electron riêng, và một cặp riêng có thể chia vào carbonyl qua [[resonance]], đẩy mật độ electron về phía carbon. Nguyên tử bên cạnh chia vào càng nhiều, carbon càng ít cần một nucleophile, và dẫn xuất càng bền và càng ì. Nitrogen chia cặp riêng của nó thoải mái nhất, nên amide là êm nhất. Oxygen chia ít hơn. Sulfur chia ít nhất trong tất cả, vì cặp riêng của nó nằm trong một lớp lớn hơn, xa hơn, chồng lấp với carbonyl kém, nên carbon của thioester vẫn đói.
 
 Điều thứ hai là nhóm cũ là một nhóm rời đi tốt ra sao. Để carbonyl tái tạo và đẩy nhóm cũ ra, nhóm đó phải sẵn lòng rời đi. Một base yếu rời đi tốt. $\mathrm{-SR}$ của một thioester rời đi tốt hơn nhiều so với $\mathrm{-OR}$ của một ester, và nitrogen của một amide rời đi kém nhất trong tất cả. Một nhóm rời đi tốt và một carbon đói đi cùng nhau, nên cùng những lý do làm một carbon hoạt động cũng làm nhóm cũ của nó thành một nhóm rời đi tốt.
 
@@ -32,7 +32,7 @@ Thang các chất cho acyl. Acyl chloride và anhydride là những chất cho m
 
 Một tế bào làm việc trong nước, gần pH trung tính, không có acid mạnh và không có acyl chloride. Nó cần một chất cho acyl đủ hoạt động để trao nhóm acyl của nó cho một alcohol hoặc một amine khi một enzyme gọi tới. Cùng chất cho ấy phải đủ bền để được tạo ra, trữ và chở mà không rã ra trong tất cả nước đó. Thioester là sự thoả hiệp ấy. Nó nằm trên ester và trên hẳn amide, nên nó là một chất cho sẵn lòng, nhưng nó đủ bền để được giữ trên một phân tử chở cho tới khi cần [@mcmurry2016].
 
-Đây là vì sao chất chở acyl trung tâm của tế bào, acetyl-CoA, là một thioester chứ không phải một ester. Sự chồng lấp kém của sulphur với carbonyl để carbon acetyl hoạt động và $\mathrm{-SR}$ là một nhóm rời đi tốt, nên nhóm acetyl được trao đi gọn gàng. @sec:acyl-transfer-in-the-cell theo dõi sự trao ấy trong sự tạo một chất béo và một protein.
+Đây là vì sao chất chở acyl trung tâm của tế bào, acetyl-CoA, là một thioester chứ không phải một ester. Sự chồng lấp kém của sulfur với carbonyl để carbon acetyl hoạt động và $\mathrm{-SR}$ là một nhóm rời đi tốt, nên nhóm acetyl được trao đi gọn gàng. @sec:acyl-transfer-in-the-cell theo dõi sự trao ấy trong sự tạo một chất béo và một protein.
 
 ::: example ex:f3-11-which-donor (Nhóm acyl đi theo hướng nào?)
 Bạn trộn một thioester và một alcohol với một enzyme có thể nối chúng. Nhóm acyl dời từ thioester sang alcohol, hay ngược lại?

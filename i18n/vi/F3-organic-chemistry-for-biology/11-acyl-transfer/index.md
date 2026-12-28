@@ -47,7 +47,7 @@ Sáu chặng. Đầu tiên là nhóm acyl và bốn họ mà nó tạo ra với 
 
 Hãy viết câu trả lời của bạn cho hai câu hỏi này ra giấy trước khi đọc tiếp, và giữ tờ giấy. Một phỏng đoán sai là hữu ích: bạn sẽ biết khoảnh khắc khi mình đổi ý.
 
-1. Một ester, một amide và một thioester đều mang cùng một nhóm acyl, nối với oxygen, với nitrogen hoặc với sulphur. Một trong ba cái cho đi nhóm acyl của mình dễ nhất, nên nó là chất cho acyl tốt nhất. Bạn mong cái nào, và vì sao? Hãy viết lựa chọn và lý do của bạn.
+1. Một ester, một amide và một thioester đều mang cùng một nhóm acyl, nối với oxygen, với nitrogen hoặc với sulfur. Một trong ba cái cho đi nhóm acyl của mình dễ nhất, nên nó là chất cho acyl tốt nhất. Bạn mong cái nào, và vì sao? Hãy viết lựa chọn và lý do của bạn.
 2. Một chất béo là một ester và một protein là một mạch các amide. Để trong nước ấm, cái nào rã trước, liên kết ester của chất béo hay liên kết amide của protein? Hãy viết phỏng đoán của bạn.
 
 @sec:the-ladder-of-acyl-donors trả lời câu hỏi thứ nhất, và @sec:cutting-with-water trả lời câu thứ hai.

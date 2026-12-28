@@ -22,10 +22,10 @@ Nhóm acyl. Một carboxylic acid là một mạch kết thúc bằng một carb
 
 ## Họ các dẫn xuất
 
-Liên kết để mở của nhóm acyl phải nối vào một cái gì đó. Nối nó vào chính nhóm hydroxyl của acid thì bạn có lại acid. Nối nó vào bất kỳ nhóm nào khác qua một nguyên tử oxygen, nitrogen hoặc sulphur, thì bạn có một phân tử mới mang cùng nhóm acyl với một bạn khác. Các phân tử này là các dẫn xuất của carboxylic acid, vì mỗi cái là acid với nhóm hydroxyl của nó được đổi lấy một nhóm khác.
+Liên kết để mở của nhóm acyl phải nối vào một cái gì đó. Nối nó vào chính nhóm hydroxyl của acid thì bạn có lại acid. Nối nó vào bất kỳ nhóm nào khác qua một nguyên tử oxygen, nitrogen hoặc sulfur, thì bạn có một phân tử mới mang cùng nhóm acyl với một bạn khác. Các phân tử này là các dẫn xuất của carboxylic acid, vì mỗi cái là acid với nhóm hydroxyl của nó được đổi lấy một nhóm khác.
 
 ::: definition def:f3-11-derivative (Dẫn xuất của carboxylic acid) {lean="none: a term of chemistry, not a statement of mathematics"}
-Một **dẫn xuất của carboxylic acid** là một phân tử mang một nhóm acyl nối với một nguyên tử giàu electron, thường gặp nhất là một oxygen, một nitrogen hoặc một sulphur. Mỗi cái là một carboxylic acid với nhóm hydroxyl của nó được thay bằng một nhóm khác. Bốn cái gặp trong chương này là ester, amide, thioester và anhydride.
+Một **dẫn xuất của carboxylic acid** là một phân tử mang một nhóm acyl nối với một nguyên tử giàu electron, thường gặp nhất là một oxygen, một nitrogen hoặc một sulfur. Mỗi cái là một carboxylic acid với nhóm hydroxyl của nó được thay bằng một nhóm khác. Bốn cái gặp trong chương này là ester, amide, thioester và anhydride.
 :::
 
 Một tế bào được dựng từ các dẫn xuất này. Một chất béo là một ester, một protein là một mạch dài các amide, và chất chở acyl lúc làm việc của tế bào là một thioester. Hoá học của việc tạo ra và cắt tất cả chúng là một bước đi, và bước đi ấy là một sự chuyển nhóm acyl.
