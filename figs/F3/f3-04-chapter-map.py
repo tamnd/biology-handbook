@@ -1,42 +1,33 @@
-"""F3, Chapter 4, fig:chapter-map. The five stops of the chapter, left to right: the turning chain, butane and its
-energy curve, the chair of glucose, the kink of a cis double bond, and why fat bends."""
+"""F3, Chapter 4, fig:f3-04-chapter-map. The five stops of the chapter: turning, butane, the chair, the cis bond,
+packing."""
 
-import math
-
-from _f3_04 import w  # noqa: F401
+from _f3_04 import drop, ice, newman
+from _f3_kit import CODE, Mol, chair, chapter_map, hill, inch  # noqa: F401
 from bhb.figlib import figure
 
-XS = [-4.2, -2.1, 0.0, 2.1, 4.2]
-LABELS = ["turning\nchain", "butane\ncurve", "chair of\nglucose", "cis\nkink", "why fat\nbends"]
 
-
-@figure("f3-04-chapter-map", size=(w(0.9), 2.0),
+@figure("f3-04-chapter-map", size=(4.75, 1.4),
         alt="A path with five stops, left to right, each with a small icon. The turning chain, with two linked"
             " circles. Butane and its energy curve, with a wavy curve that dips and rises. The chair of glucose,"
             " with a folded six-ring. The kink of a cis double bond, with a bent line. Why fat bends, with a drop"
             " and a block.")
-def chapter_map(c):
-    c.segment((XS[0], 0.0), (XS[-1], 0.0), color="muted", width=0.8)
-    for x in XS:
-        c.point((x, 0.0), color="ink", r=2.2)
+def draw_chapter_map(c):
+    inch(c)
+    def turning(p, color):
+        q = newman(p, (0, 0), (90, 210, 330), (30, 150, 270), r=0.13, far=0.24, color=color)
 
-    # 1 turning chain: two linked circles
-    c.circle((XS[0] - 0.18, 0.9), 0.18, color="accent", width=1.1)
-    c.circle((XS[0] + 0.18, 0.9), 0.18, color="accent", width=1.1)
-    # 2 energy curve: a small wave
-    xs = [XS[1] - 0.45 + 0.09 * k for k in range(11)]
-    c.curve([(x, 0.9 + 0.22 * math.cos((x - XS[1]) * 7)) for x in xs], color="accent", width=1.1)
-    # 3 chair: a folded six-ring
-    ring = [(-0.4, 0.05), (-0.13, 0.22), (0.13, 0.05), (0.4, -0.1), (0.13, -0.27), (-0.13, -0.1)]
-    c.polygon([(XS[2] + dx, 0.9 + dy) for dx, dy in ring], color="accent", width=1.1)
-    # 4 cis kink: a bent line
-    c.polyline([(XS[3] - 0.4, 0.75), (XS[3], 1.05), (XS[3] + 0.4, 0.75)], color="accent", width=1.2)
-    # 5 drop and block
-    c.circle((XS[4] - 0.22, 0.9), 0.17, color="accent", width=1.1)
-    c.polygon([(XS[4] + 0.05, 0.75), (XS[4] + 0.42, 0.75), (XS[4] + 0.42, 1.08), (XS[4] + 0.05, 1.08)],
-              color="accent", width=1.1)
+    def wave(p, color):
+        hill(p, [-0.24, -0.16, -0.08, 0, 0.08, 0.16, 0.24], [0.13, -0.05, 0.1, -0.13, 0.1, -0.05, 0.13], color=color)
 
-    for x, lab in zip(XS, LABELS):
-        top, bottom = lab.split("\n")
-        c.text((x, -0.55), top, pos="center", size="footnotesize")
-        c.text((x, -0.95), bottom, pos="center", size="footnotesize")
+    def ring(p, color):
+        p.polygon([0.23 * r for r in chair()[0]], color=color, width=1.2)
+
+    def bent(p, color):
+        Mol(p, (-0.235, -0.04), "C1 0,0; C2 C1 -10; C3 C2 50; C4 C3 0 =; C5 C4 -50; C6 C5 10", b=0.115, base=color)
+
+    def fat(p, color):
+        ice(p, (-0.13, -0.02), 0.17)
+        drop(p, (0.15, -0.04), 0.075)
+
+    chapter_map(c, [("The turning|chain", turning), ("Butane and its|energy curve", wave), ("The chair|of glucose", ring),
+                    ("The kink of a|cis double bond", bent), ("Why fat|bends", fat)], width=4.75, r=0.34)

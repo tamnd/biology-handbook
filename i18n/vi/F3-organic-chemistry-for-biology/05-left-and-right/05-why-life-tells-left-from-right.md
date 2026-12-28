@@ -1,7 +1,7 @@
 ---
 title: Vì sao sự sống phân biệt trái với phải
 source: content/F3-organic-chemistry-for-biology/05-left-and-right/05-why-life-tells-left-from-right.md
-source_hash: ea4300b9
+source_hash: 7e358650
 translator: agent:f3-ch05
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một nhiệt độ sôi không cảm được một tay, nhưng một tế bào
 
 @fig:f3-05-enzyme-one-hand cho thấy cách làm. Một vị trí gắn đọc một phân tử bằng cách chạm vào nó ở vài điểm cùng một lúc. Đồng phân đối quang đúng đặt mọi nhóm của nó lên các điểm khớp của chúng và được giữ lại. Ảnh gương của nó có thể đặt xuống một số nhóm nhưng không đủ hết, vì xoay nó để cố định hai nhóm thì đẩy nhóm thứ ba ra khỏi chỗ. Ba điểm chạm là đủ: hai điểm thì một ảnh gương luôn khớp được, nhưng điểm thứ ba để lộ tay.
 
-::: figure fig:f3-05-enzyme-one-hand {fig=f3-05-enzyme-one-hand width=1 alt="Hai cảnh. Trong mỗi cảnh một khối ở dưới là bề mặt enzyme, với ba vị trí gắn có hình một hình tròn, một hình tam giác và một hình vuông. Phía trên ngồi một phân tử với ba nhóm khớp trên một carbon. Bên trái cả ba nhóm nằm trên các vị trí khớp của chúng và phân tử gắn vào. Bên phải phân tử là ảnh gương; hai nhóm khớp nhưng nhóm thứ ba không với tới vị trí của nó, nên nó không gắn vào."}
+::: figure fig:f3-05-enzyme-one-hand {fig=f3-05-enzyme-one-hand width=1 alt="Hai cảnh. Trong mỗi cảnh một khối ở dưới là bề mặt enzyme, với ba vị trí gắn có hình một hình tròn, một hình tam giác và một hình vuông. Phía trên ngồi một phân tử với ba nhóm khớp trên một carbon. Bên trái cả ba nhóm nằm trên các vị trí khớp của chúng và phân tử gắn vào. Bên phải phân tử là ảnh gương, xoay sao cho hai nhóm khớp; nhóm thứ ba, hình vuông, hướng lên trên và không với tới vị trí của nó, nên nó không gắn vào."}
 Vì sao một cái túi có hình dạng phân biệt trái với phải. Đồng phân đối quang đúng đặt cả ba nhóm lên các vị trí khớp của chúng và gắn vào. Dạng ảnh gương có thể đặt hai nhóm nhưng không đặt được nhóm thứ ba, nên nó không khớp. Một chiếc găng phải chỉ khớp một bàn tay phải.
 :::
 

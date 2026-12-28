@@ -120,7 +120,7 @@ class Mol:
             el = re.match(r"[A-Z][a-z]?", name).group(0)
             self.word[name] = "" if bare else word or ("" if el == "C" else el)
             if "," in t[1]:
-                self.xy[name] = np.array([float(v) for v in t[1].split(",")]) * b
+                self.xy[name] = np.array([float(v) for v in t[1].split(",")]) * b * (-1 if flip else 1, 1)
                 continue
             angle = math.radians((180 - float(t[2]) if flip else float(t[2])) + turn)
             kind = t[3] if len(t) > 3 else "-"
@@ -560,3 +560,61 @@ def adenosine(c, at, n=0, b=BOND, deoxy=False, **kw):
         spec += f"; {last}{':-O' if i == n - 1 else ''} P{k} 180"
     spec = spec.replace(":-O", ":O-")
     return Mol(c, at, spec, rings, b=b, **kw)
+
+
+def chair(yaw=-12.0, tip=20.0, up=False):
+    """The chair of a ring of six, for bonds of length 1: three lists of six points on paper, the places of the ring
+    atoms, and the steps along the axial and the equatorial bonds. Atom 0 is at the right, the next one in front of
+    it, and so on round. Atom 0 is a low one, or a high one if `up`."""
+    e, ring, axial, equatorial = math.radians(tip), [], [], []
+
+    def flat(p, z):
+        return np.array([p[0], p[1] * math.sin(e) + z * math.cos(e)])
+    for k in range(6):
+        a, s = math.radians(yaw - 60 * k), 1 if (k % 2 == 1) != up else -1
+        d = np.array([math.cos(a), math.sin(a)]) * 0.9428
+        ring.append(flat(d, s / 6))
+        axial.append(flat((0, 0), s))
+        equatorial.append(flat(d, -s / 3))
+    return ring, axial, equatorial
+
+
+def glucopyranose(c, at, b=0.4, alpha=False, hydrogens=True, yaw=-12.0, tip=20.0, **kw):
+    """The ring of D-glucose in its chair: atoms C1 to C6, O5 in the ring, O1 to O4 and O6, and H1 to H5."""
+    ring, axial, equatorial = chair(yaw, tip)
+    names, spec = ["C1", "C2", "C3", "C4", "C5", "O5"], []
+
+    def put(name, p):
+        spec.append(f"{name} {p[0]:.4f},{p[1]:.4f}")
+    links = [f"{p}-{q}" for p, q in zip(names, names[1:] + names[:1], strict=True)]
+    for i, n in enumerate(names):
+        put(n, ring[i])
+        if n == "O5":
+            continue
+        big, small = (axial, equatorial) if n == "C1" and alpha else (equatorial, axial)
+        put("C6" if n == "C5" else f"O{n[1]}:{'HO' if n in "C2 C3 C4" else 'OH'}", ring[i] + big[i])
+        links.append(f"{n}-{'C6' if n == 'C5' else 'O' + n[1]}")
+        if hydrogens:
+            put(f"H{n[1]}", ring[i] + 0.72 * small[i])
+            links.append(f"{n}-H{n[1]}")
+    put("O6:OH", ring[4] + equatorial[4] + np.array([0.3, 0.9]))
+    return Mol(c, at, "; ".join(spec), " ".join([*links, "C6-O6"]), b=b, **kw)
+
+
+def fatty(c, at, n, cis=0, b=0.24, tilt=20.0, tail=False, **kw):
+    """A fatty acid of n carbon atoms from the left to the right, C1 with its two oxygens. A cis double bond after the
+    carbon `cis` lies flat, and the two halves of the chain fall away from it by `tilt` degrees."""
+    spec = ["C1 0,0"]
+    for k in range(1, n):
+        if not cis:
+            angle, kind = (30 if k % 2 else -30), "-"
+        elif k == cis:
+            angle, kind = 0, "="
+        elif k < cis:
+            angle, kind = tilt + (30 if (cis - k) % 2 else -30), "-"
+        else:
+            angle, kind = -tilt + (-30 if (k - cis) % 2 else 30), "-"
+        spec.append(f"C{k + 1} C{k} {angle} {kind}")
+        if k == 1 and not tail:
+            spec += [f"O1 C1 {angle + 120} =", f"O2:O- C1 {angle - 120}"]
+    return Mol(c, at, "; ".join(spec), b=b, **kw)

@@ -1,7 +1,7 @@
 ---
 title: Tâm lập thể
 source: content/F3-organic-chemistry-for-biology/05-left-and-right/02-the-stereocentre.md
-source_hash: 086d211e
+source_hash: c92adf48
 translator: agent:f3-ch05
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Một tâm lập thể: một carbon liên kết với bốn nhóm khác nhau. H
 
 Quy tắc cần nhớ là quy tắc bốn nhóm khác nhau. Một carbon là một tâm lập thể khi, và chỉ khi, bốn nhóm của nó đều khác nhau. Nếu dù chỉ hai nhóm giống nhau, carbon có một mặt phẳng đối xứng đi qua nó, và phân tử qua được phép thử gương. @fig:f3-05-spot-the-centre đưa quy tắc vào việc.
 
-::: figure fig:f3-05-spot-the-centre {fig=f3-05-spot-the-centre width=0.95 alt="Hai carbon, mỗi carbon có bốn liên kết. Carbon bên trái nối với bốn nhóm khác nhau, bromine, chlorine, fluorine và hydrogen, và một vòng đỏ đánh dấu nó là một tâm lập thể. Carbon bên phải nối với chlorine, chlorine, bromine và hydrogen; hai nhóm của nó giống nhau, nên nó không phải một tâm lập thể và không có vòng. Các nhãn đọc là một tâm lập thể và không phải một tâm lập thể."}
+::: figure fig:f3-05-spot-the-centre {fig=f3-05-spot-the-centre width=0.95 alt="Hai carbon, mỗi carbon có bốn liên kết. Carbon bên trái nối với bốn nhóm khác nhau, bromine, chlorine, fluorine và hydrogen, và một chấm đỏ đánh dấu nó là một tâm lập thể. Carbon bên phải nối với chlorine, chlorine, bromine và hydrogen; hai chlorine của nó được đánh dấu bằng một đốm xám, nên nó không phải một tâm lập thể và không có chấm. Các nhãn đọc là một tâm lập thể và không phải một tâm lập thể."}
 Bên trái, một carbon nối với bromine, chlorine, fluorine và hydrogen: bốn nhóm khác nhau, nên là một tâm lập thể. Bên phải, một carbon có hai chlorine: hai nhóm giống nhau, nên không phải một tâm lập thể. Phân tử thứ hai có thể đặt lên ảnh gương của nó.
 :::
 

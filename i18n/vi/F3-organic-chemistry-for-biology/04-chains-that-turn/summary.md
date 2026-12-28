@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F3-organic-chemistry-for-biology/04-chains-that-turn/summary.md
-source_hash: df588da5
+source_hash: 3f3f0606
 translator: agent:f3-ch04
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 
 @fig:f3-04-summary đặt cả chương lên một dòng.
 
-::: figure fig:f3-04-summary {fig=f3-04-summary width=0.95 alt="Một dòng gồm ba hộp nối bằng các mũi tên. Hộp thứ nhất, một liên kết đơn xoay tự do, với một biểu tượng Newman xen kẽ nhỏ. Một mũi tên sang hộp thứ hai, mạch ưa các hình rộng rãi của nó, đường gấp khúc thẳng hay vòng ghế. Một đầu vào thứ hai từ bên dưới, một liên kết đôi bị khoá và một liên kết cis làm cong mạch, dẫn vào hộp thứ ba. Hộp thứ ba, hình dạng quyết định mạch xếp thế nào, nên một chất béo là rắn hay lỏng, với một khối và một giọt."}
+::: figure fig:f3-04-summary {fig=f3-04-summary width=0.95 alt="Một dòng gồm ba hộp nối bằng các mũi tên. Hộp thứ nhất, một liên kết đơn xoay tự do, với một biểu tượng Newman xen kẽ nhỏ. Một mũi tên sang hộp thứ hai, mạch ưa các hình rộng rãi của nó, với một đường gấp khúc thẳng và một vòng ghế. Một đầu vào thứ hai từ một hộp bên dưới, một liên kết đôi bị khoá và một liên kết cis làm cong mạch, dẫn vào hộp thứ ba. Hộp thứ ba, hình dạng định cách mạch xếp, với một khối ghi rắn và một giọt ghi lỏng."}
 Cả chương trên một dòng. Một liên kết đơn xoay, nên một mạch ưa các hình rộng rãi của nó. Một liên kết đôi bị khoá, và một liên kết cis làm cong mạch. Cùng nhau chúng định ra một mạch xếp thế nào, và do đó một chất béo là một chất rắn hay một chất lỏng.
 :::
 

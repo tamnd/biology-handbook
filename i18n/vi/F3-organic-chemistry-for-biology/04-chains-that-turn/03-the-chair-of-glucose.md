@@ -1,7 +1,7 @@
 ---
 title: Chiếc ghế của glucose
 source: content/F3-organic-chemistry-for-biology/04-chains-that-turn/03-the-chair-of-glucose.md
-source_hash: 50893039
+source_hash: eaf5f2d4
 translator: agent:f3-ch04
 reviewed_by: ""
 ---
@@ -24,8 +24,8 @@ Vòng không ngồi yên. Nó lật từ chiếc ghế này sang chiếc ghế k
 
 Giờ hãy lấy vòng sáu cạnh quan trọng nhất trong tất cả, vòng của glucose. Chương 10 cho thấy mạch hở của glucose khép thành vòng này thế nào, vòng gồm năm nguyên tử carbon và một nguyên tử oxygen. Ở đây bạn chỉ xét hình dạng của nó. Quanh vòng glucose mang bốn nhóm lớn: ba nhóm hydroxyl và một nhóm giữ carbon thứ sáu. Ở dạng thường gặp của glucose, vòng chọn chiếc ghế duy nhất mà cả bốn nhóm lớn này đều ngồi ở biên, mỗi nhóm hướng ra khoảng không rộng. @fig:f3-04-glucose-chair cho thấy nó.
 
-::: figure fig:f3-04-glucose-chair {fig=f3-04-glucose-chair width=0.95 alt="Chiếc ghế của beta-D-glucose. Một vòng sáu cạnh ở hình ghế, với oxygen của vòng ghi O ở phía sau bên phải. Bốn nhóm lớn được vẽ trên các liên kết biên, hướng ra ngoài quanh vành: ba nhóm hydroxyl ghi OH và một nhóm ghi CH2OH trên carbon trên cùng. Mỗi nhóm có nhãn biên. Các nguyên tử hydrogen nhỏ ngồi trên các liên kết trục. Một ghi chú ghi mọi nhóm lớn đều ở biên, nên không nhóm nào chen chúc nhóm khác."}
-Chiếc ghế của glucose. Mọi nhóm lớn, ba nhóm hydroxyl và nhóm giữ carbon thứ sáu, đều ngồi ở biên, ra khoảng không rộng. Không nhóm lớn nào chen chúc nhóm khác. Không một đường thường gặp nào khác đặt được tất cả các nhóm lớn của mình ở biên cùng một lúc.
+::: figure fig:f3-04-glucose-chair {fig=f3-04-glucose-chair width=0.95 alt="Chiếc ghế của beta-D-glucose. Một vòng sáu cạnh ở hình ghế, với oxygen của vòng ghi O ở phía sau bên phải. Bốn nhóm lớn được vẽ bằng màu nhấn trên các liên kết biên, hướng ra ngoài quanh vành: ba nhóm hydroxyl ghi HO, và ở phía sau là liên kết tới carbon thứ sáu, kết thúc bằng OH. Nhóm hydroxyl của carbon 1, bên phải, cũng ở biên và được vẽ bằng màu đen, với ghi chú rằng nó có thể hướng cả hai phía. Các nguyên tử hydrogen nhỏ ngồi trên các liên kết trục. Một ghi chú ghi mọi nhóm lớn đều ở biên, nên không nhóm nào chen chúc nhóm khác."}
+Chiếc ghế của glucose. Mọi nhóm lớn, ba nhóm hydroxyl và nhóm giữ carbon thứ sáu, đều ngồi ở biên, ra khoảng không rộng. Không nhóm lớn nào chen chúc nhóm khác. Không một đường thường gặp nào khác đặt được tất cả các nhóm lớn của mình ở biên cùng một lúc. Nhóm hydroxyl của carbon 1 được vẽ bằng màu đen, vì nó có thể hướng cả hai phía, như Chương 10 cho thấy.
 :::
 
 Glucose là đường đơn thường gặp duy nhất đặt được tất cả các nhóm lớn của mình ở biên trong một chiếc ghế [@mcmurrybegley2016]. Vòng của nó ngồi thoải mái, không gì chen chúc gì cả. Sự thoải mái hiếm có này là một lý do tế bào chọn glucose, trên những họ hàng gần của nó, làm đường nó mang trong máu và đốt để lấy năng lượng. Hình dạng, một lần nữa, quyết định cơ thể dùng phân tử nào.

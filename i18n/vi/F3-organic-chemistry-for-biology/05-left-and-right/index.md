@@ -1,7 +1,7 @@
 ---
 title: Trái và phải
 source: content/F3-organic-chemistry-for-biology/05-left-and-right/index.md
-source_hash: 088d4788
+source_hash: fd33aa09
 translator: agent:f3-ch05
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu trả lời kh
 
 Đường đi qua chương nằm trong @fig:f3-05-chapter-map. Nó chạy từ một mùi bạn phân biệt được, qua một carbon duy nhất tạo nên khác biệt, tới nhiều loại thuốc có hai tay. Bạn có thể dựng các mô hình của @sec:the-stereocentre ngay ngày đầu, vì cầm chúng trên tay là cách nhanh nhất để cảm được điều các con chữ muốn nói.
 
-::: figure fig:f3-05-chapter-map {fig=f3-05-chapter-map width=0.95 alt="Một con đường có sáu trạm được đánh số, từ trái sang phải. Một, một mùi trong gương. Hai, tâm lập thể. Ba, hai dạng ảnh gương. Bốn, gọi tên hai dạng. Năm, vì sao sự sống phân biệt trái với phải. Sáu, nhiều hơn một tâm. Các chú thích nằm lần lượt trên và dưới con đường."}
+::: figure fig:f3-05-chapter-map {fig=f3-05-chapter-map width=0.95 alt="Một con đường có sáu trạm, từ trái sang phải, mỗi trạm có một biểu tượng nhỏ và tên ở bên dưới. Một mùi trong gương, với hai bàn tay nhỏ. Tâm lập thể, với một carbon và bốn liên kết. Hai dạng ảnh gương, với một phân tử và ảnh gương của nó. Gọi tên hai dạng, với các chữ R và S. Vì sao sự sống phân biệt trái với phải, với một phân tử trong một cái túi có hình dạng. Nhiều hơn một tâm, với một mạch và hai chấm đỏ."}
 Sáu trạm, theo thứ tự đọc. Ba trạm đầu dựng ý tưởng về một phân tử có tay. Trạm thứ tư cho các cái tên. Trạm thứ năm hỏi vì sao tế bào quan tâm, và trạm thứ sáu đếm các dạng khi có nhiều hơn một carbon có tay.
 :::
 

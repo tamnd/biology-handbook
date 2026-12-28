@@ -15,7 +15,7 @@ title: Summary
 
 @fig:f3-04-summary puts the chapter on one line.
 
-::: figure fig:f3-04-summary {fig=f3-04-summary width=0.95 alt="A line of three boxes joined by arrows. First box, a single bond turns freely, with a small staggered Newman icon. An arrow to the second box, the chain prefers its roomy shapes, straight zigzag or chair ring. A second input from below, a double bond is locked and a cis one bends the chain, feeds the third box. Third box, the shape decides how the chain packs, so whether a fat is solid or liquid, with a block and a drop."}
+::: figure fig:f3-04-summary {fig=f3-04-summary width=0.95 alt="A line of three boxes joined by arrows. First box, a single bond turns freely, with a small staggered Newman icon. An arrow to the second box, the chain prefers its roomy shapes, with a straight zigzag and a chair ring. A second input from a box below, a double bond is locked and a cis one bends the chain, feeds the third box. Third box, the shape sets how the chain packs, with a block marked solid and a drop marked liquid."}
 The chapter in one line. A single bond turns, so a chain prefers its roomy shapes. A double bond is locked, and a cis one bends the chain. Together these set how a chain packs, and so whether a fat is a solid or a liquid.
 :::
 

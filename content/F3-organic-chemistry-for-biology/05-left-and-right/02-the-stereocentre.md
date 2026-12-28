@@ -16,7 +16,7 @@ A stereocentre: one carbon bonded to four different groups. Two bonds are in the
 
 The rule to remember is the four-different-groups rule. A carbon is a stereocentre when, and only when, its four groups are all different from one another. If even two of the groups are the same, the carbon has a plane of symmetry through it, and the molecule passes the mirror test. @fig:f3-05-spot-the-centre puts the rule to work.
 
-::: figure fig:f3-05-spot-the-centre {fig=f3-05-spot-the-centre width=0.95 alt="Two carbons, each with four bonds. The left carbon joins to four different groups, bromine, chlorine, fluorine and hydrogen, and a red ring marks it as a stereocentre. The right carbon joins to chlorine, chlorine, bromine and hydrogen; two of its groups are the same, so it is not a stereocentre and has no ring. Labels read a stereocentre and not a stereocentre."}
+::: figure fig:f3-05-spot-the-centre {fig=f3-05-spot-the-centre width=0.95 alt="Two carbons, each with four bonds. The left carbon joins to four different groups, bromine, chlorine, fluorine and hydrogen, and a red dot marks it as a stereocentre. The right carbon joins to chlorine, chlorine, bromine and hydrogen; its two chlorines are marked with a grey patch, so it is not a stereocentre and has no dot. Labels read a stereocentre and not a stereocentre."}
 On the left, a carbon bonded to bromine, chlorine, fluorine and hydrogen: four different groups, so a stereocentre. On the right, a carbon with two chlorines: two groups the same, so not a stereocentre. The second molecule can be laid on its mirror image.
 :::
 

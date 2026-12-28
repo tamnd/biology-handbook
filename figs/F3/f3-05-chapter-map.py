@@ -1,33 +1,45 @@
-"""F3, Chapter 5, fig:chapter-map. The six sections of the chapter, in reading order, from a smell you can tell apart
-to the many medicines that come in two hands."""
+"""F3, Chapter 5, fig:f3-05-chapter-map. The six stops of the chapter, from the mirror to molecules with more than one
+centre."""
 
-from _f3_05 import w  # noqa: F401
-from bhb.figlib import figure
-
-STOPS = [
-    ("1", "A smell in\nthe mirror", "above"),
-    ("2", "The\nstereocentre", "below"),
-    ("3", "The two\nmirror forms", "above"),
-    ("4", "Naming the\ntwo forms", "below"),
-    ("5", "Why life tells\nleft from right", "above"),
-    ("6", "More than\none centre", "below"),
-]
+from _f3_05 import centre, hand, mirror
+from _f3_kit import CODE, Mol, chapter_map, inch  # noqa: F401
+from bhb.figlib import figure, tint
 
 
-@figure("f3-05-chapter-map", size=(w(0.95), 2.3),
-        alt="A path with six numbered stops, left to right. One, a smell in the mirror. Two, the stereocentre. Three,"
-            " the two mirror forms. Four, naming the two forms. Five, why life tells left from right. Six, more than"
-            " one centre. The captions sit above and below the path in turn.")
-def chapter_map(c):
-    x0, x1 = 0.0, 10.0
-    y = 0.0
-    c.segment((x0 - 0.3, y), (x1 + 0.3, y), color="muted", width=1.2)
-    for i, (num, label, side) in enumerate(STOPS):
-        x = x0 + i * (x1 - x0) / (len(STOPS) - 1)
-        c.circle((x, y), 0.28, fill="light", color="ink", width=1.1)
-        c.text((x, y), num, pos="center")
-        lines = label.split("\n")
-        base = 0.95 if side == "above" else -0.6
-        for k, line in enumerate(lines):
-            yy = base - 0.34 * k if side == "above" else base - 0.34 * k
-            c.text((x, yy), line, pos="center", size="footnotesize")
+@figure("f3-05-chapter-map", size=(5.02, 1.6),
+        alt="A path with six stops, left to right, each with a small icon and its title below. A smell in the"
+            " mirror, with two small hands. The stereocentre, with one carbon and four bonds. The two mirror"
+            " forms, with a molecule and its mirror image. Naming the two forms, with the letters R and S. Why"
+            " life tells left from right, with a molecule in a shaped pocket. More than one centre, with a chain"
+            " and two red dots.")
+def draw_chapter_map(c):
+    inch(c)
+    def smell(p, color):
+        p.segment((0, -0.24), (0, 0.24), color="muted", width=0.9, dash="dashed")
+        hand(p, (-0.155, 0.01), 0.23, 1, color, 0.9)
+        hand(p, (0.155, 0.01), 0.23, -1, color, 0.9)
+
+    def one(p, color):
+        centre(Mol(p, (0, 0.02), "C 0,0; W C 145; X C 35; Y C -125 >; Z C -55 /", b=0.22, bare=True), "C", r=2.2)
+
+    def two(p, color):
+        p.segment((0, -0.24), (0, 0.24), color="muted", width=0.9, dash="dashed")
+        for s in (-1, 1):
+            centre(Mol(p, (0.15 * s, 0), "C 0,0; H C 90; F C 205; Cl C -50 >", b=0.14, bare=True, flip=s > 0), "C", r=1.7)
+
+    def names(p, color):
+        p.text((-0.12, 0), "R", pos="center")
+        p.text((0.12, 0), "S", pos="center")
+
+    def pocket(p, color):
+        p.path([(-0.25, 0.06), (-0.12, 0.06), (-0.12, -0.06), (0.02, -0.06), (0.1, 0.06), (0.25, 0.06), (0.2, -0.2), (-0.2, -0.2)],
+               closed=True, fill=tint("protein", 0.72), color="ink", width=0.9)
+        p.path([(-0.1, 0.18), (-0.1, 0.0), (0.0, 0.0), (0.07, 0.1), (0.07, 0.18)], closed=True, fill=tint("dna", 0.6), color="ink",
+               width=0.9)
+
+    def pair(p, color):
+        centre(Mol(p, (-0.2, 0.05), "C1 0,0; C2 C1 -30; C3 C2 30; C4 C3 -30; O2 C2 -90; O3 C3 90", b=0.155, bare=True), "C2", "C3", r=2.2)
+
+    chapter_map(c, [("A smell in|the mirror", smell), ("The|stereocentre", one), ("The two|mirror forms", two),
+                    ("Naming the|two forms", names), ("Why life tells|left from right", pocket), ("More than|one centre", pair)],
+                width=5.02, r=0.32)
