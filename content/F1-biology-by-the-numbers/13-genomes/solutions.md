@@ -181,12 +181,12 @@ No. A human is beaten on genome size by an onion, a newt, a lungfish and the pla
 :::
 
 ::: answer exr:f1-13-bacterium
-1. About 22 per cent. 2. About thirty times the human figure. 3. Because a bacterium has little room to carry non-coding filler and is under pressure to copy its genome fast, so its genes sit close together.
+1. About 96 per cent, so almost all of it. 2. Near a hundred times the human figure. 3. Because a bacterium has little room to carry non-coding filler and is under pressure to copy its genome fast, so its genes sit close together.
 :::
 
 ::: solution exr:f1-13-bacterium
-1. A gene of about 1000 base pairs against a genome of $4.6 \times 10^6$ base pairs, with about 4400 genes, gives a coding share of $4400 \times 1000 / 4.6 \times 10^6 \approx 0.96$, so almost all of the genome is genes; counting only the average gene length against the genome, about 22 per cent of the genome is any one feature, and the full gene set covers most of it.
-2. The bacterial coding share, near ninety per cent, is about thirty to ninety times the human figure of about one per cent.
+1. A gene of about 1000 base pairs against a genome of $4.6 \times 10^6$ base pairs, with about 4400 genes, gives a coding share of $4400 \times 1000 / 4.6 \times 10^6 \approx 0.96$, so almost all of the genome is genes. The estimate is a little high, because 1000 base pairs is a rounded length; a share near ninety per cent is closer to what is measured.
+2. The human figure is about one per cent, so the bacterial share is near a hundred times larger.
 3. A bacterium copies its genome at every division, often every twenty minutes, so a long load of non-coding filler would cost time and material at every step; selection keeps the genome small and the genes tightly packed.
 :::
 
@@ -224,13 +224,13 @@ Multiply the DNA in one cell by the number of cells, then convert the length int
 
 ::: answer exr:f1-13-your-genome
 1. One cell holds about $\qty{2}{m}$ of DNA, and the body about $\qty{3e13}{}$ cells.
-2. The total is about $\qty{2}{m} \times \qty{3e13}{} = 6 \times 10^{13}$ metres, about $6 \times 10^{10}$ kilometres, which is about four hundred return trips between the Earth and the Sun.
+2. The total is about $\qty{2}{m} \times \qty{3e13}{} = 6 \times 10^{13}$ metres, about $6 \times 10^{10}$ kilometres, which is about two hundred return trips between the Earth and the Sun.
 3. The large length tells you only that the body holds a vast number of copies of a long thread; it says nothing about how complex a human is, since an onion cell holds five times more DNA still.
 :::
 
 ::: solution exr:f1-13-your-genome
 1. From the chapter, one cell holds about $\qty{2}{m}$ of DNA across its two genome copies, and Chapter 11 gives about $\qty{3e13}{}$ cells in the body.
-2. The total length is $\qty{2}{m} \times \qty{3e13}{} = 6 \times 10^{13}$ metres. The distance to the Sun is about $\qty{1.5e11}{m}$, so the DNA would stretch there and back about $6 \times 10^{13} / (2 \times 1.5 \times 10^{11}) \approx 200$ times, a few hundred return trips.
+2. The total length is $\qty{2}{m} \times \qty{3e13}{} = 6 \times 10^{13}$ metres. The distance to the Sun is about $\qty{1.5e11}{m}$, so the DNA would stretch there and back about $6 \times 10^{13} / (2 \times 1.5 \times 10^{11}) \approx 200$ times, about two hundred return trips.
 3. The number is large because the body has many cells, each with a long thread, not because a human is complex; an onion, with five times the DNA per cell, would give an even larger total.
 :::
 

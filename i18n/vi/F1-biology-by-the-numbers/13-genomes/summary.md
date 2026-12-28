@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F1-biology-by-the-numbers/13-genomes/summary.md
-source_hash: 5d82e117
+source_hash: 6c6e7550
 translator: agent:f1-ch13
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 - Một hệ gene giữ hai con số phải được giữ tách nhau: [[genome-size]], số cặp base trong một bản, khoảng $3.2 \times 10^9$ cho một con người, và số gene, khoảng 20000 gene mã hóa protein (@sec:counting-base-pairs, @sec:counting-genes).
 - Một kích thước hệ gene có thể được cho như một khối lượng DNA, [[c-value]], khoảng $\qty{3.5}{pg}$ cho một con người. Hai cách đọc buộc với nhau bằng quy tắc rằng một picôgam DNA là khoảng một tỉ cặp base (@sec:the-c-value).
 - Chỉ khoảng một phần trăm hệ gene người mã hóa cho protein (@est:f1-13-coding-fraction). Phần còn lại là intron, DNA lặp lại và các yếu tố di động, với các lặp lại khoảng một nửa của cả thảy (@sec:what-fills-a-large-genome).
-- Kích thước hệ gene không theo sự phức tạp. Một hành tây mang khoảng năm lần nhiều DNA hơn một con người, một con cá phổi khoảng bốn mươi lần, và cây *Paris japonica* khoảng năm mươi lần, hệ gene lớn nhất đo được, trong khi một con cá nóc làm trọn việc của một động vật có xương sống trên khoảng một phần tám lượng của con người (@sec:the-onion-test).
+- Kích thước hệ gene không theo sự phức tạp. Một hành tây mang khoảng năm lần nhiều DNA hơn một con người, một con cá phổi khoảng bốn mươi lần, và cây *Paris japonica* khoảng năm mươi lần, gần bằng hệ gene lớn nhất đo được, trong khi một con cá nóc làm trọn việc của một động vật có xương sống trên khoảng một phần tám lượng của con người (@sec:the-onion-test).
 - Phép thử hành tây giải xong một khi bạn thấy các gene chiếm ít chỗ đến đâu. Hành tây có khoảng ba lần nhiều gene hơn một con người, nhưng tất cả gộp lại lấp chưa tới một phần hai mươi hệ gene của nó, nên DNA thừa của nó là chất độn, không phải gene (@est:f1-13-onion-genes). Câu đố số gene, nghịch lí giá trị C, đã giải; vì sao một dòng giữ lượng DNA mà nó giữ, điều bí giá trị C, vẫn còn mở.
 - Hệ gene gài cái trí theo các cách đều đặn (@sec:genomes-wrong-ideas): một hệ gene lớn hơn không nghĩa là một chủ phức tạp hơn, nhiều gene hơn cũng không, phần lớn DNA của bạn không phải gene, một kích thước hệ gene không cố định một số gene, và một con người chẳng có hệ gene lớn nhất cũng chẳng nhiều gene nhất.
 

@@ -1,7 +1,7 @@
 ---
 title: Nhịp độ của đời sống
 source: content/F1-biology-by-the-numbers/15-size-and-pace/05-the-pace-of-life.md
-source_hash: 84304a51
+source_hash: 6c211435
 translator: agent:f1-ch15
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ khoảng một nghìn triệu. Con chuột và con voi khác nhau theo một h�
 
 Vậy nhịp độ của đời sống thu về một bức tranh duy nhất. Một loài thú nhỏ chạy cả bản thân nó nhanh, một trái tim nhanh, hơi thở nhanh, sự lớn nhanh, một đời ngắn; một loài thú lớn chạy chậm, một trái tim chậm, hơi thở chậm, sự lớn chậm, một đời dài; và số nhịp tim của một đời ra gần như nhau cho cả hai, sát một nghìn triệu. Con người là ngoại lệ rõ ràng duy nhất, và ngoại lệ chứng cho quy tắc. Tim ta đập như kích thước ta tiên đoán, khoảng 70 một phút, nhưng giờ ta sống lâu hơn nhiều so với một loài thú 70 kilôgam nên sống, quá bảy mươi năm thay vì ba mươi hay cỡ đó mà xu hướng sẽ cho, nên tim ta chạm hai đến ba nghìn triệu nhịp trong một đời. Những nhịp thêm là món quà của sự ấm, thức ăn và y học, đã kéo dài đời người vượt xa nhịp độ tự nhiên của nó.
 
-::: figure fig:f1-15-pace-of-life {fig=f1-15-pace-of-life width=0.85 alt="Một biểu đồ với cả hai trục logarit. Trục ngang là khối lượng cơ thể tính bằng kilôgam theo các lũy thừa của mười, đánh dấu ở một con chuột, một con mèo, một người và một con voi. Trục đứng là nhịp tim lúc nghỉ tính bằng nhịp một phút, từ khoảng mười tới khoảng một nghìn. Bốn con vật nằm dọc một đường thẳng dốc xuống từ trái sang phải: chuột cao nhất ở khoảng 600, mèo ở khoảng 150, người ở khoảng 70, voi thấp nhất ở khoảng 30. Một nhãn ghi độ dốc của đường, trừ một phần tư. Một ghi chú dưới đường ghi số nhịp trong một đời, khoảng một nghìn triệu ở mọi kích thước."}
+::: figure fig:f1-15-pace-of-life {fig=f1-15-pace-of-life width=0.85 alt="Một biểu đồ với cả hai trục logarit. Trục ngang là khối lượng cơ thể tính bằng kilôgam theo các lũy thừa của mười, đánh dấu ở một con chuột, một con mèo, một người và một con voi. Trục đứng là nhịp tim lúc nghỉ tính bằng nhịp một phút, từ khoảng mười tới khoảng một nghìn. Bốn con vật nằm dọc một đường thẳng dốc xuống từ trái sang phải: chuột cao nhất ở khoảng 600, mèo ở khoảng 150, người ở khoảng 70, voi thấp nhất ở khoảng 30. Một nhãn ghi độ dốc của đường, trừ một phần tư. Một ghi chú dưới đường ghi số nhịp trong một đời, gần một nghìn triệu ở mọi kích thước."}
 Nhịp tim lúc nghỉ theo khối lượng cơ thể cho các loài thú, cả hai trục logarit. Trái tim chậm lại khi con vật lớn lên, dọc theo một đường độ dốc khoảng trừ một phần tư, cùng cái phần tư làm mát mỗi kilôgam. Bởi tuổi thọ tăng theo cái lũy thừa phần tư khớp, hai thứ triệt nhau. Tim của một con chuột cùng tim của một con voi đập cùng một số lần trong một đời, trong vòng một hệ số hai, sát một nghìn triệu. Tốc độ từ [@schmidtnielsen1984] và [@levine1997].
 :::
 

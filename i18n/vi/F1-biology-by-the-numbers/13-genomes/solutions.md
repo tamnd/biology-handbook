@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-biology-by-the-numbers/13-genomes/solutions.md
-source_hash: 476a04ca
+source_hash: 84ba7153
 translator: agent:f1-ch13
 reviewed_by: ""
 ---
@@ -185,12 +185,12 @@ Không. Một con người bị thắng về kích thước hệ gene bởi mộ
 :::
 
 ::: answer exr:f1-13-bacterium
-1. Khoảng 22 phần trăm. 2. Khoảng ba mươi lần con số người. 3. Vì một vi khuẩn có ít chỗ để mang chất độn không mã hóa và chịu sức ép chép hệ gene của nó nhanh, nên các gene của nó ngồi sát nhau.
+1. Khoảng 96 phần trăm, tức gần hết. 2. Gần một trăm lần con số người. 3. Vì một vi khuẩn có ít chỗ để mang chất độn không mã hóa và chịu sức ép chép hệ gene của nó nhanh, nên các gene của nó ngồi sát nhau.
 :::
 
 ::: solution exr:f1-13-bacterium
-1. Một gene khoảng 1000 cặp base so với một hệ gene $4.6 \times 10^6$ cặp base, với khoảng 4400 gene, cho một phần mã hóa $4400 \times 1000 / 4.6 \times 10^6 \approx 0.96$, nên gần hết hệ gene là gene; đếm chỉ chiều dài gene trung bình so với hệ gene, khoảng 22 phần trăm của hệ gene là một đặc trưng bất kì, và bộ gene đầy đủ phủ phần lớn nó.
-2. Phần mã hóa vi khuẩn, gần chín mươi phần trăm, là khoảng ba mươi tới chín mươi lần con số người khoảng một phần trăm.
+1. Một gene khoảng 1000 cặp base so với một hệ gene $4.6 \times 10^6$ cặp base, với khoảng 4400 gene, cho một phần mã hóa $4400 \times 1000 / 4.6 \times 10^6 \approx 0.96$, nên gần hết hệ gene là gene. Ước lượng này hơi cao, vì 1000 cặp base là một chiều dài đã làm tròn; một phần gần chín mươi phần trăm thì sát với số đo hơn.
+2. Con số người là khoảng một phần trăm, nên phần của vi khuẩn lớn hơn gần một trăm lần.
 3. Một vi khuẩn chép hệ gene của nó ở mỗi lần chia, thường mỗi hai mươi phút, nên một tải dài chất độn không mã hóa sẽ tốn thời gian và vật liệu ở mỗi bước; chọn lọc giữ hệ gene nhỏ và các gene dồn chặt.
 :::
 
@@ -228,13 +228,13 @@ Nhân DNA trong một tế bào với số tế bào, rồi đổi chiều dài 
 
 ::: answer exr:f1-13-your-genome
 1. Một tế bào giữ khoảng $\qty{2}{m}$ DNA, và cơ thể khoảng $\qty{3e13}{}$ tế bào.
-2. Tổng là khoảng $\qty{2}{m} \times \qty{3e13}{} = 6 \times 10^{13}$ mét, khoảng $6 \times 10^{10}$ kilômét, khoảng bốn trăm chuyến khứ hồi giữa Trái Đất và Mặt Trời.
+2. Tổng là khoảng $\qty{2}{m} \times \qty{3e13}{} = 6 \times 10^{13}$ mét, khoảng $6 \times 10^{10}$ kilômét, khoảng hai trăm chuyến khứ hồi giữa Trái Đất và Mặt Trời.
 3. Chiều dài lớn chỉ cho bạn biết rằng cơ thể giữ một số khổng lồ các bản của một sợi dài; nó không nói gì về mức một con người phức tạp đến đâu, vì một tế bào hành tây giữ năm lần nhiều DNA hơn nữa.
 :::
 
 ::: solution exr:f1-13-your-genome
 1. Từ chương, một tế bào giữ khoảng $\qty{2}{m}$ DNA qua hai bản hệ gene của nó, và Chương 11 cho khoảng $\qty{3e13}{}$ tế bào trong cơ thể.
-2. Tổng chiều dài là $\qty{2}{m} \times \qty{3e13}{} = 6 \times 10^{13}$ mét. Khoảng cách tới Mặt Trời là khoảng $\qty{1.5e11}{m}$, nên DNA sẽ trải tới đó và về khoảng $6 \times 10^{13} / (2 \times 1.5 \times 10^{11}) \approx 200$ lần, vài trăm chuyến khứ hồi.
+2. Tổng chiều dài là $\qty{2}{m} \times \qty{3e13}{} = 6 \times 10^{13}$ mét. Khoảng cách tới Mặt Trời là khoảng $\qty{1.5e11}{m}$, nên DNA sẽ trải tới đó và về khoảng $6 \times 10^{13} / (2 \times 1.5 \times 10^{11}) \approx 200$ lần, tức khoảng hai trăm chuyến khứ hồi.
 3. Con số lớn vì cơ thể có nhiều tế bào, mỗi tế bào với một sợi dài, không phải vì một con người phức tạp; một hành tây, với năm lần DNA trên mỗi tế bào, sẽ cho một tổng còn lớn hơn.
 :::
 

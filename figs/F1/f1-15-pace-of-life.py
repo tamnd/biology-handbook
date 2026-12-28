@@ -27,7 +27,7 @@ def ay(v):
             " beats a minute, from about ten to about a thousand. The four animals fall along a straight line"
             " that slopes down from left to right: the mouse highest at about 600, the cat at about 150, the"
             " human at about 70, the elephant lowest at about 30. A label gives the slope of the line, minus one"
-            " quarter. A note below the line reads beats in a life, about one thousand million at every size.")
+            " quarter. A note below the line reads beats in a life, near one thousand million at every size.")
 def pace_of_life(c):
     log_axes(c, ax, ay, XS, YS, "body mass / kg", "resting heart rate / beats a minute")
     # the line of slope minus one quarter: f = 202.5 M^-0.25
@@ -36,5 +36,5 @@ def pace_of_life(c):
     for name, m, r in ANIMALS:
         c.point((ax(m), ay(r)), color="ink", r=2.6)
         c.text((ax(m) + 0.05, ay(r) + 0.14), "\\strut " + name, pos="right", size="footnotesize", gap=0)
-    for k, words in enumerate(("beats in a life:", "about one thousand million", "at every size")):
+    for k, words in enumerate(("beats in a life:", "near one thousand million", "at every size")):
         c.text((0.6, 1.05 - 0.18 * k), "\\strut " + words, pos="right", size="footnotesize", color="mutedtext", gap=0)

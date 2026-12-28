@@ -1,7 +1,7 @@
 ---
 title: Đếm cặp base
 source: content/F1-biology-by-the-numbers/13-genomes/01-counting-base-pairs.md
-source_hash: de7e2e4d
+source_hash: e21d9a58
 translator: agent:f1-ch13
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Hãy bắt đầu từ thứ được đếm. Một hệ gene là toàn bộ DNA
 
 Với một con người thì kích thước hệ gene là khoảng 3,2 tỉ cặp base, tức $3.2 \times 10^9$ [@ihgsc2001]. Đó là một con số lớn, nhưng đáng biến nó thành một thứ mà cơ thể có thể giữ. Mỗi cặp base là một bước dài khoảng một phần ba nanômét dọc theo sợi, nên DNA của một tế bào người, kéo thẳng đầu nối đầu, dài khoảng một mét, cuộn trong một nhân rộng vài micrômét. Bộ đầy đủ được mang hai lần trong phần lớn tế bào của bạn, một bản từ mỗi cha mẹ, nên một tế bào giữ tổng cộng khoảng hai mét DNA. Hệ gene là một bản đơn, khoảng 3,2 tỉ cặp base và khoảng một mét.
 
-Những sinh vật khác mang những kích thước khác, và dải thì rộng. Một con vi khuẩn như *Escherichia coli* có hệ gene khoảng 4,6 triệu cặp base, tức $4.6 \times 10^6$, nhỏ hơn của bạn khoảng bảy trăm lần. Nấm men bánh mì có khoảng 12 triệu. Một con ruồi giấm có khoảng 140 triệu. Củ hành tây của câu hỏi mở đầu có khoảng 16 tỉ, gấp năm lần của bạn, và các hệ gene lớn nhất từng được đo, ở một con cá phổi và ở cây *Paris japonica*, lên tới hơn một trăm tỉ cặp base [@gregory2005]. Trên khắp sự sống, kích thước hệ gene trải qua hơn một trăm nghìn lần, từ một con vi khuẩn nhỏ đến một loài cây lớn.
+Những sinh vật khác mang những kích thước khác, và dải thì rộng. Một con vi khuẩn như *Escherichia coli* có hệ gene khoảng 4,6 triệu cặp base, tức $4.6 \times 10^6$, nhỏ hơn của bạn khoảng bảy trăm lần. Nấm men bánh mì có khoảng 12 triệu. Một con ruồi giấm có khoảng 140 triệu. Củ hành tây của câu hỏi mở đầu có khoảng 16 tỉ, gấp năm lần của bạn, và các hệ gene lớn nhất từng được đo, ở một con cá phổi, ở cây *Paris japonica* và ở một loài dương xỉ nhỏ, lên tới hơn một trăm tỉ cặp base [@gregory2005] [@cho2025] [@fernandez2024]. Trên khắp sự sống, kích thước hệ gene trải qua hơn một trăm nghìn lần, từ một con vi khuẩn nhỏ đến một loài cây lớn.
 
 Có một cách thứ hai để cho một kích thước hệ gene, và chương cần nó, vì các phép đo cũ nhất và đơn giản nhất dùng nó. Thay vì đếm cặp base, việc cần toàn bộ trình tự, bạn có thể cân DNA. DNA trong một bản của một hệ gene có một khối lượng, và với một con người thì khối lượng đó là khoảng 3,5 picôgam, viết $\qty{3.5}{pg}$, trong đó một picôgam là một phần triệu của một phần triệu gam. Khối lượng và số cặp base là hai lần đọc của cùng một thứ, vì mỗi cặp base có một khối lượng cố định, và quy tắc buộc chúng lại đáng thuộc lòng.
 

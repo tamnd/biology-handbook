@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.36pt" height="190.34pt" viewBox="0 0 306.36 190.34">
 <!-- figure f1-15-pace-of-life from figs/F1/f1-15-pace-of-life.py, function pace_of_life; fig:f1-15-pace-of-life -->
-<metadata id="m3-figure">{"name": "f1-15-pace-of-life", "source": "figs/F1/f1-15-pace-of-life.py", "function": "pace_of_life", "labels": ["fig:f1-15-pace-of-life"], "sha256": "ba1011adb107ec47a7785b7fdad9a289eef53ae3d44dcc8b9228d3fcfc91f20b", "alt": "A chart with both axes logarithmic. The horizontal axis is body mass in kilograms by powers of ten, marked at a mouse, a cat, a human and an elephant. The vertical axis is resting heart rate in beats a minute, from about ten to about a thousand. The four animals fall along a straight line that slopes down from left to right: the mouse highest at about 600, the cat at about 150, the human at about 70, the elephant lowest at about 30. A label gives the slope of the line, minus one quarter. A note below the line reads beats in a life, about one thousand million at every size."}</metadata>
+<metadata id="m3-figure">{"name": "f1-15-pace-of-life", "source": "figs/F1/f1-15-pace-of-life.py", "function": "pace_of_life", "labels": ["fig:f1-15-pace-of-life"], "sha256": "2df66ffa53293107be45ff89681d878c3f35dabf27b2a6dc3c14a2e18f06bc2d", "alt": "A chart with both axes logarithmic. The horizontal axis is body mass in kilograms by powers of ten, marked at a mouse, a cat, a human and an elephant. The vertical axis is resting heart rate in beats a minute, from about ten to about a thousand. The four animals fall along a straight line that slopes down from left to right: the mouse highest at about 600, the cat at about 150, the human at about 70, the elephant lowest at about 30. A label gives the slope of the line, minus one quarter. A note below the line reads beats in a life, near one thousand million at every size."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -347,37 +347,34 @@
 <use xlink:href="#glyph-2-21" x="87.217" y="119.119"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-5" x="38.743" y="131.746"/>
-<use xlink:href="#glyph-2-0" x="42.826" y="131.746"/>
+<use xlink:href="#glyph-2-14" x="38.743" y="131.746"/>
+<use xlink:href="#glyph-2-11" x="43.586" y="131.746"/>
+<use xlink:href="#glyph-2-5" x="47.58" y="131.746"/>
+<use xlink:href="#glyph-2-10" x="51.663" y="131.746"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-1" x="47.321" y="131.746"/>
-<use xlink:href="#glyph-2-16" x="51.824" y="131.746"/>
-<use xlink:href="#glyph-2-12" x="56.569" y="131.746"/>
+<use xlink:href="#glyph-2-1" x="57.221" y="131.746"/>
+<use xlink:href="#glyph-2-14" x="61.724" y="131.746"/>
+<use xlink:href="#glyph-2-11" x="66.567" y="131.746"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-1" x="61.626" y="131.746"/>
-<use xlink:href="#glyph-2-14" x="66.13" y="131.746"/>
-<use xlink:href="#glyph-2-11" x="70.973" y="131.746"/>
+<use xlink:href="#glyph-2-12" x="72.795" y="131.746"/>
+<use xlink:href="#glyph-2-15" x="75.619" y="131.746"/>
+<use xlink:href="#glyph-2-1" x="80.426" y="131.746"/>
+<use xlink:href="#glyph-2-16" x="84.93" y="131.746"/>
+<use xlink:href="#glyph-2-6" x="89.674" y="131.746"/>
+<use xlink:href="#glyph-2-5" x="93.159" y="131.746"/>
+<use xlink:href="#glyph-2-14" x="97.243" y="131.746"/>
+<use xlink:href="#glyph-2-2" x="102.086" y="131.746"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-12" x="77.2" y="131.746"/>
-<use xlink:href="#glyph-2-15" x="80.024" y="131.746"/>
-<use xlink:href="#glyph-2-1" x="84.831" y="131.746"/>
-<use xlink:href="#glyph-2-16" x="89.335" y="131.746"/>
-<use xlink:href="#glyph-2-6" x="94.079" y="131.746"/>
-<use xlink:href="#glyph-2-5" x="97.564" y="131.746"/>
-<use xlink:href="#glyph-2-14" x="101.648" y="131.746"/>
-<use xlink:href="#glyph-2-2" x="106.491" y="131.746"/>
-</g>
-<g fill="#4b5563">
-<use xlink:href="#glyph-2-4" x="113.246" y="131.746"/>
-<use xlink:href="#glyph-2-13" x="120.305" y="131.746"/>
-<use xlink:href="#glyph-2-17" x="122.726" y="131.746"/>
-<use xlink:href="#glyph-2-17" x="125.085" y="131.746"/>
-<use xlink:href="#glyph-2-13" x="127.444" y="131.746"/>
-<use xlink:href="#glyph-2-1" x="129.866" y="131.746"/>
-<use xlink:href="#glyph-2-14" x="134.369" y="131.746"/>
+<use xlink:href="#glyph-2-4" x="108.841" y="131.746"/>
+<use xlink:href="#glyph-2-13" x="115.9" y="131.746"/>
+<use xlink:href="#glyph-2-17" x="118.321" y="131.746"/>
+<use xlink:href="#glyph-2-17" x="120.68" y="131.746"/>
+<use xlink:href="#glyph-2-13" x="123.039" y="131.746"/>
+<use xlink:href="#glyph-2-1" x="125.461" y="131.746"/>
+<use xlink:href="#glyph-2-14" x="129.964" y="131.746"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-2-5" x="38.743" y="144.374"/>

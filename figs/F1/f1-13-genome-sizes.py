@@ -1,6 +1,7 @@
 """F1, Chapter 13, fig:genome-sizes. Genome size across life on a logarithmic axis, a range of more than a hundred
 thousandfold. The human sits in the middle, below an onion, a lungfish and a lily, so the order on the axis is not
-an order of complexity. Sizes from Gregory [gregory2005].
+an order of complexity. Sizes of the animals from [gregory2005], of the onion from [cho2025], of Paris japonica from
+[fernandez2024].
 """
 
 from _f1_13 import CODE, log_x, w  # noqa: F401
@@ -28,7 +29,7 @@ POINTS = [
             " one hundred forty million. A pufferfish at about four hundred million. A human at about three"
             " point two billion, drawn dark. An onion at about sixteen billion, about five times the human. A"
             " marbled lungfish at about one hundred thirty billion. The plant Paris japonica at about one"
-            " hundred fifty billion, the largest. The points show that genome size ranges over more than a"
+            " hundred fifty billion, the largest shown. The points show that genome size ranges over more than a"
             " hundred thousandfold and that the largest genomes belong to a plant and a fish, not to the animals"
             " we call most complex.")
 def genome_sizes(c):
