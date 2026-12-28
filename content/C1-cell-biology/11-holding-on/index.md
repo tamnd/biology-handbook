@@ -39,7 +39,7 @@ Answer these four questions first. If an answer does not come, read the place na
 
 The way through the chapter is in @fig:c1-11-chapter-map. The four joins come in the order that they stand in a real cell, from the top of the sheet down to its base. The lab stands at the end, but you can start it today.
 
-::: figure fig:c1-11-chapter-map {fig=c1-11-chapter-map width=0.9 alt="A tall epithelial cell on the left with four joins marked down its side. Arrows lead from each join to a box. From the top: the seal leads to Section 2, the rivets and cables to Section 3, the pore between cells to Section 4, and the anchor at the base to Section 5. A separate box at the bottom, the plant wall, is Section 6, and the lab hangs below."}
+::: figure fig:c1-11-chapter-map {fig=c1-11-chapter-map width=0.9 alt="A tall epithelial cell on the left with four joins marked down its side. Arrows lead from each join to a box. From the top: the seal leads to Section 2, the rivets and cables to Section 3, the pore between cells to Section 4, and the anchor at the base to Section 5. A separate box at the bottom, the plant wall, is Section 6, and a dashed arrow leads on to the lab."}
 The four joins of an epithelial sheet, each in its place, and the section that treats it. A plant does the same work in another way (@sec:the-plant-wall), and the lab asks what holds a tissue together.
 :::
 

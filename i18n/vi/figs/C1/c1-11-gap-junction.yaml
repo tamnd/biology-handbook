@@ -1,4 +1,10 @@
 # C1, Chapter 11, fig:gap-junction. Vietnamese labels.
-'\text{six connexins}': '\text{sáu connexin}'
-'\text{inside}': '\text{bên trong}'
-'\text{too wide}': '\text{quá rộng}'
+"six connexins:\\\\one connexon": "sáu connexin:\\\\một connexon"
+"pore": "lỗ"
+"protein:\\\\too wide": "protein:\\\\quá rộng"
+"small molecule": "phân tử nhỏ"
+"1.4 nm": "1.4 nm"
+"upper\\\\membrane": "màng\\\\trên"
+"gap": "khe"
+"lower\\\\membrane": "màng\\\\dưới"
+"inside": "bên trong"

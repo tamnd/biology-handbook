@@ -1,7 +1,7 @@
 ---
 title: Giữ chặt lấy nhau
 source: content/C1-cell-biology/11-holding-on/index.md
-source_hash: eb0f0bfd
+source_hash: 3fa8b875
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu trả lời ch
 
 Lối đi qua chương ở @fig:c1-11-chapter-map. Bốn mối nối đến theo thứ tự mà chúng đứng trong một tế bào thật, từ đỉnh của tấm xuống đến đáy của nó. Bài thực hành đứng ở cuối, nhưng bạn có thể bắt đầu nó ngay hôm nay.
 
-::: figure fig:c1-11-chapter-map {fig=c1-11-chapter-map width=0.9 alt="Một tế bào biểu mô cao ở bên trái với bốn mối nối được đánh dấu dọc theo cạnh của nó. Các mũi tên dẫn từ mỗi mối nối tới một hộp. Từ trên xuống: chỗ bịt kín dẫn tới Mục 2, các đinh tán và dây cáp dẫn tới Mục 3, cái lỗ giữa các tế bào dẫn tới Mục 4, và cái neo ở đáy dẫn tới Mục 5. Một hộp riêng ở dưới cùng, vách thực vật, là Mục 6, và bài thực hành treo bên dưới."}
+::: figure fig:c1-11-chapter-map {fig=c1-11-chapter-map width=0.9 alt="Một tế bào biểu mô cao ở bên trái với bốn mối nối được đánh dấu dọc theo cạnh của nó. Các mũi tên dẫn từ mỗi mối nối tới một hộp. Từ trên xuống: chỗ bịt kín dẫn tới Mục 2, các đinh tán và dây cáp dẫn tới Mục 3, cái lỗ giữa các tế bào dẫn tới Mục 4, và cái neo ở đáy dẫn tới Mục 5. Một hộp riêng ở dưới cùng, vách thực vật, là Mục 6, và một mũi tên nét đứt dẫn tiếp tới bài thực hành."}
 Bốn mối nối của một tấm biểu mô, mỗi cái ở chỗ của nó, và mục bàn về nó. Một cây làm cùng công việc theo một cách khác (@sec:the-plant-wall), và bài thực hành hỏi cái gì giữ một mô lại với nhau.
 :::
 

@@ -15,7 +15,7 @@ title: Summary
 
 @fig:c1-11-summary-four-joins puts the chapter on one picture.
 
-::: figure fig:c1-11-summary-four-joins {fig=c1-11-summary-four-joins width=0.95 alt="Two cells of a sheet, drawn large, with all the joins of the chapter in place from top to bottom: the tight junction seal, the adherens belt, the desmosome buttons with keratin, a gap junction pore, and at the base the integrins and hemidesmosome on the basement membrane. Each is labelled with its one job: seal, hold, hold, share, anchor."}
+::: figure fig:c1-11-summary-four-joins {fig=c1-11-summary-four-joins width=0.95 alt="Two cells of a sheet, drawn large, with all the joins of the chapter in place from top to bottom: the tight junction seal, the adherens belt, the desmosome buttons with keratin, a gap junction pore, and at the base the integrins and hemidesmosome on the basement membrane. Each is labelled with its name and its one job: seal, hold, hold, share, anchor."}
 The chapter in one picture. Cover the labels and say, for each join, its name and its one job.
 :::
 

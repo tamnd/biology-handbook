@@ -1,7 +1,12 @@
 # C1, Chapter 11, fig:junctional-complex. Vietnamese labels.
-'\text{seal}': '\text{bịt kín}'
-'\text{actin}': '\text{actin}'
-'\text{adherens belt}': '\text{đai adherens}'
-'\text{desmosome}': '\text{desmosome}'
-'\text{gap-junction pore}': '\text{lỗ mối nối hở}'
-'\text{mat}': '\text{tấm nền}'
+"tight junction": "tight junction"
+"adherens belt": "đai adherens"
+"desmosome": "desmosome"
+"gap junction": "gap junction"
+"feet": "bàn chân"
+"mat": "tấm đệm"
+"actin": "actin"
+"keratin": "keratin"
+"no gap": "không khe"
+"20 nm": "20 nm"
+"24 nm": "24 nm"

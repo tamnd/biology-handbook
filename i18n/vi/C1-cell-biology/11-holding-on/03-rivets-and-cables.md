@@ -1,7 +1,7 @@
 ---
 title: Đinh tán và dây cáp
 source: content/C1-cell-biology/11-holding-on/03-rivets-and-cables.md
-source_hash: 68ef9e02
+source_hash: 79630c73
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Giờ đến phần giữ. Khi bạn kéo da trên mu bàn tay, lực không đi
 
 Các cúc bấm là **desmosome**. Ở đây đinh tán là một cadherin loại khác, desmoglein, nó nắm lấy bạn đồng hành là desmocollin ở tế bào đối diện. Ở phía trong, một *desmosome* không buộc vào actin mà vào một mảng protein dày, và từ mảng đó một dây cáp keratin, loại sợi dai cũng tạo nên tóc và móng của bạn, chạy sâu vào trong tế bào. Các *desmosome* của một tế bào buộc các dây cáp keratin của nó vào dây cáp của mọi tế bào bên cạnh. @fig:c1-11-cadherins cho thấy hai mối nối cạnh nhau.
 
-::: figure fig:c1-11-cadherins {fig=c1-11-cadherins width=0.9 alt="Hai ô. Bên trái, một adherens junction: các cadherin hình que từ hai tế bào gặp nhau trong khe, và bên trong mỗi tế bào một catenin tròn nối cadherin với một bó actin chạy dọc phần trên. Bên phải, một desmosome: desmoglein và desmocollin gặp nhau trong khe, khe này có một đường đậm ở giữa, và bên trong mỗi tế bào một mảng đậm neo một dây cáp keratin dày vòng đi vào trong tế bào."}
+::: figure fig:c1-11-cadherins {fig=c1-11-cadherins width=0.9 alt="Hai ô. Bên trái, một adherens junction: các cadherin hình que từ hai tế bào gặp nhau trong khe, và bên trong mỗi tế bào một catenin tròn nối cadherin với một bó actin chạy dọc bên màng. Bên phải, một desmosome: desmoglein và desmocollin gặp nhau trong khe, khe này có một đường đậm ở giữa, và bên trong mỗi tế bào một mảng đậm neo một dây cáp keratin dày vòng đi vào trong tế bào."}
 Bên trái: *adherens junction*, với các cadherin buộc qua các catenin vào đai actin. Bên phải: *desmosome*, với desmoglein và desmocollin buộc qua một mảng vào các dây cáp keratin. Khe trong *desmosome* có một đường đậm chạy dọc giữa nó, nơi các cadherin của hai tế bào gặp nhau. Không theo tỉ lệ.
 :::
 

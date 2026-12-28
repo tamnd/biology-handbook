@@ -1,9 +1,13 @@
 # C1, Chapter 11, fig:summary-four-joins. Vietnamese labels.
-'\text{seal}': '\text{bịt kín}'
-'\text{hold}': '\text{giữ}'
-'\text{share}': '\text{chia sẻ}'
-'\text{anchor}': '\text{neo}'
-'\text{actin}': '\text{actin}'
-'\text{keratin}': '\text{keratin}'
-'\text{basement membrane}': '\text{màng đáy}'
-'not to scale': 'không theo tỉ lệ'
+"actin": "actin"
+"keratin": "keratin"
+"tight junction": "tight junction"
+"adherens belt": "đai adherens"
+"desmosomes": "desmosome"
+"gap junction": "gap junction"
+"hemidesmosome": "hemidesmosome"
+"seal": "bịt kín"
+"hold": "giữ"
+"share": "chia sẻ"
+"anchor": "neo"
+"basement membrane": "basement membrane"

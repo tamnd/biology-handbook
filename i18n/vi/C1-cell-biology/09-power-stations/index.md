@@ -6,7 +6,7 @@ translator: agent:vi-2027-01
 reviewed_by: ""
 ---
 
-::: figure fig:c1-09-opening-power {fig=c1-09-opening-power width=1 alt="Một ty thể cắt mở, vẽ từ một ảnh chụp cắt lớp điện tử. Một màng ngoài trơn nhẵn bọc cả thân. Một màng trong nằm ngay bên dưới nó và gấp sâu vào bên trong thành nhiều ngăn mỏng. Khoảng không giữa các nếp gấp chứa đầy một chất xám mịn, trong đó có một vòng DNA nhỏ và nhiều hạt sẫm màu li ti."}
+::: figure fig:c1-09-opening-power {fig=c1-09-opening-power width=1 alt="Một ty thể cắt mở, vẽ theo các ảnh chụp cắt lớp điện tử. Một màng ngoài trơn nhẵn bọc cả thân. Một màng trong nằm ngay bên dưới nó và gấp sâu vào bên trong thành nhiều ngăn mỏng. Khoảng không giữa các nếp gấp chứa đầy một chất xám mịn, trong đó có một vòng DNA nhỏ và nhiều hạt sẫm màu li ti."}
 Một ty thể, cắt mở. Lớp màng ngoài trơn nhẵn. Lớp màng trong gấp lại thành những ngăn sâu, và gần như toàn bộ ATP của tế bào được tạo ra trên chúng. Bên trong có một vòng DNA và những hạt đọc vòng đó. Cả hai đều là dấu vết của một quá khứ vi khuẩn.
 :::
 
