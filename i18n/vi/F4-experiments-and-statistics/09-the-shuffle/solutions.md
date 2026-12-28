@@ -31,7 +31,7 @@ Lần chia cho cộng 9 là lần có 20, 23 và 26 xử lí; lần chia cho tr�
 :::
 
 ::: answer chk:f4-09-count-tail
-Với kết quả thật tại cộng 7, các lần chia cho cộng 7 trở lên là lần tại cộng 7 và lần tại cộng 9, nên hai lần chia trong hai mươi, một giá trị p một phía 0.10. Các lần chia cho 7 trở lên theo hướng nào cũng được là hai cái đó cùng các lần soi gương của chúng tại trừ 7 và trừ 9, nên bốn lần chia trong hai mươi, một giá trị p hai phía 0.20.
+Với kết quả thật tại cộng 7, các lần chia cho cộng 7 trở lên là lần tại cộng 7 và lần tại cộng 9, nên hai lần chia trong hai mươi, một giá trị p một phía 0,10. Các lần chia cho 7 trở lên theo hướng nào cũng được là hai cái đó cùng các lần soi gương của chúng tại trừ 7 và trừ 9, nên bốn lần chia trong hai mươi, một giá trị p hai phía 0,20.
 :::
 
 ::: answer chk:f4-09-how-many
@@ -44,7 +44,7 @@ Rút khoảng một trăm nghìn lần xáo. Cái rung co lại theo căn bậc 
 3. Bạn xáo các nhãn trên các phép đo cố định và tính thống kê cho mỗi lần xáo; các giá trị gom lại, cùng tần suất mỗi cái xuất hiện, là phân bố không, bức tranh của điều riêng ngẫu nhiên tạo ra.
 4. Giá trị p là phần của các lần xáo cực đoan ít nhất bằng kết quả thật. Một phép đếm một phía lấy các lần chia vươn xa bằng theo một hướng; một phép đếm hai phía lấy các lần chia vươn xa bằng theo hướng nào cũng được.
 5. Bạn rút một mẫu ngẫu nhiên lớn các lần xáo thay vì liệt kê hết, và phần cực đoan bằng kết quả ước lượng giá trị p. Số lần xáo đặt độ sắc của ước lượng.
-6. Giá trị p nhỏ nhất là 1 trong 20, bằng 0.05, vì khoảng cách rộng nhất mà ba chọi ba có thể cho được đạt bởi đúng một lần chia trong hai mươi, nên không lần chia nào có thể đẩy cái đuôi một phía xuống dưới mức đó.
+6. Giá trị p nhỏ nhất là 1 trong 20, bằng 0,05, vì khoảng cách rộng nhất mà ba chọi ba có thể cho được đạt bởi đúng một lần chia trong hai mươi, nên không lần chia nào có thể đẩy cái đuôi một phía xuống dưới mức đó.
 :::
 
 ## Bài tập
@@ -74,19 +74,19 @@ Dưới lời khẳng định rằng xử lí chẳng làm gì, mỗi phép đo 
 :::
 
 ::: answer exr:f4-09-read-tail
-1. Một lần chia cho cộng 6, nên giá trị p một phía là 1 trong 20, bằng 0.05. 2. Một lần chia tại cộng 6 và một tại trừ 6, nên giá trị p hai phía là 2 trong 20, bằng 0.10.
+1. Một lần chia cho cộng 6, nên giá trị p một phía là 1 trong 20, bằng 0,05. 2. Một lần chia tại cộng 6 và một tại trừ 6, nên giá trị p hai phía là 2 trong 20, bằng 0,10.
 :::
 
 ::: solution exr:f4-09-read-tail
-Kết quả thật, cộng 6, là khoảng cách rộng nhất trong bảng đếm, đạt bởi một lần chia, nên phần một phía là một trong hai mươi, 0.05. Với phép đếm hai phía thêm lần chia soi gương tại trừ 6, cách không xa bằng theo hướng kia, cho hai lần chia trong hai mươi, 0.10. Giá trị hai phía gấp đôi giá trị một phía ở đây vì phân bố không cân quanh không.
+Kết quả thật, cộng 6, là khoảng cách rộng nhất trong bảng đếm, đạt bởi một lần chia, nên phần một phía là một trong hai mươi, 0,05. Với phép đếm hai phía thêm lần chia soi gương tại trừ 6, cách không xa bằng theo hướng kia, cho hai lần chia trong hai mươi, 0,10. Giá trị hai phía gấp đôi giá trị một phía ở đây vì phân bố không cân quanh không.
 :::
 
 ::: answer exr:f4-09-small-null
-1. Sáu cặp xử lí cho các hiệu trừ 6, trừ 4, cộng 2, trừ 2, cộng 4 và cộng 6. 2. Bảng đếm là một lần chia mỗi cái tại trừ 6, trừ 4, trừ 2, cộng 2, cộng 4 và cộng 6. 3. Giá trị p một phía là 1 trong 6, khoảng 0.17; giá trị p hai phía là 2 trong 6, khoảng 0.33.
+1. Sáu cặp xử lí cho các hiệu trừ 6, trừ 4, cộng 2, trừ 2, cộng 4 và cộng 6. 2. Bảng đếm là một lần chia mỗi cái tại trừ 6, trừ 4, trừ 2, cộng 2, cộng 4 và cộng 6. 3. Giá trị p một phía là 1 trong 6, khoảng 0,17; giá trị p hai phía là 2 trong 6, khoảng 0,33.
 :::
 
 ::: solution exr:f4-09-small-null
-Hiệu hai trung bình cho một cặp xử lí là tổng của nó trừ đi mười sáu, vì bốn giá trị tổng lại là ba mươi hai. Các cặp và hiệu là: 4 và 6 cho trừ 6; 4 và 8 cho trừ 4; 6 và 8 cho trừ 2; 4 và 14 cho cộng 2; 6 và 14 cho cộng 4; 8 và 14 cho cộng 6. Vậy phân bố không có một lần chia tại mỗi giá trị trừ 6, trừ 4, trừ 2, cộng 2, cộng 4 và cộng 6. Cặp thật, 8 và 14, cho cộng 6, khoảng cách rộng nhất, đạt bởi một trong sáu lần chia, nên giá trị p một phía là một trong sáu, khoảng 0.17, và giá trị p hai phía thêm cái soi gương tại trừ 6 cho hai trong sáu, khoảng 0.33. Hai chọi hai không thể cho một giá trị p một phía dưới một trong sáu.
+Hiệu hai trung bình cho một cặp xử lí là tổng của nó trừ đi mười sáu, vì bốn giá trị tổng lại là ba mươi hai. Các cặp và hiệu là: 4 và 6 cho trừ 6; 4 và 8 cho trừ 4; 6 và 8 cho trừ 2; 4 và 14 cho cộng 2; 6 và 14 cho cộng 4; 8 và 14 cho cộng 6. Vậy phân bố không có một lần chia tại mỗi giá trị trừ 6, trừ 4, trừ 2, cộng 2, cộng 4 và cộng 6. Cặp thật, 8 và 14, cho cộng 6, khoảng cách rộng nhất, đạt bởi một trong sáu lần chia, nên giá trị p một phía là một trong sáu, khoảng 0,17, và giá trị p hai phía thêm cái soi gương tại trừ 6 cho hai trong sáu, khoảng 0,33. Hai chọi hai không thể cho một giá trị p một phía dưới một trong sáu.
 :::
 
 ::: answer exr:f4-09-one-two-sided
@@ -106,11 +106,11 @@ Cái rung của ước lượng co lại theo căn bậc hai của số lần x�
 :::
 
 ::: answer exr:f4-09-why-floor
-1. Sáu lần chia, giá trị p một phía nhỏ nhất 1 trong 6, khoảng 0.17. 2. Bảy mươi lần chia, giá trị p một phía nhỏ nhất 1 trong 70, khoảng 0.014. 3. Giá trị p nhỏ nhất mà một nghiên cứu có thể cho được đặt bởi số lần chia của nó, nên một thí nghiệm nhỏ không thể mang bằng chứng mạnh dù kết quả rơi thế nào.
+1. Sáu lần chia, giá trị p một phía nhỏ nhất 1 trong 6, khoảng 0,17. 2. Bảy mươi lần chia, giá trị p một phía nhỏ nhất 1 trong 70, khoảng 0,014. 3. Giá trị p nhỏ nhất mà một nghiên cứu có thể cho được đặt bởi số lần chia của nó, nên một thí nghiệm nhỏ không thể mang bằng chứng mạnh dù kết quả rơi thế nào.
 :::
 
 ::: solution exr:f4-09-why-floor
-Hai chọi hai có sáu lần chia, nên khoảng cách rộng nhất đạt bởi một trong số đó và giá trị p một phía nhỏ nhất là một trong sáu, khoảng 0.17. Bốn chọi bốn có bảy mươi lần chia, nên giá trị p một phía nhỏ nhất là một trong bảy mươi, khoảng 0.014, dưới mức 0.05. Cái sàn của giá trị p là một chia cho số lần chia, mà được đặt bởi cỡ mẫu, nên một nghiên cứu rất nhỏ không thể tạo một giá trị p nhỏ dù các nhóm tách ra gọn tới đâu; bạn cần nhiều đơn vị hơn để giành một cái đuôi mịn hơn.
+Hai chọi hai có sáu lần chia, nên khoảng cách rộng nhất đạt bởi một trong số đó và giá trị p một phía nhỏ nhất là một trong sáu, khoảng 0,17. Bốn chọi bốn có bảy mươi lần chia, nên giá trị p một phía nhỏ nhất là một trong bảy mươi, khoảng 0,014, dưới mức 0,05. Cái sàn của giá trị p là một chia cho số lần chia, mà được đặt bởi cỡ mẫu, nên một nghiên cứu rất nhỏ không thể tạo một giá trị p nhỏ dù các nhóm tách ra gọn tới đâu; bạn cần nhiều đơn vị hơn để giành một cái đuôi mịn hơn.
 :::
 
 ::: hint exr:f4-09-full-by-hand
@@ -118,7 +118,7 @@ Sáu giá trị tăng theo bước ba, nên mỗi lần chia cho một hiệu ng
 :::
 
 ::: answer exr:f4-09-full-by-hand
-Trung bình xử lí quan sát được là 16 và trung bình đối chứng là 9, một hiệu 7 milimét. Phân bố không chạy từ trừ 9 tới cộng 9 theo bước hai, với số lần chia 1, 1, 2, 3, 3, 3, 3, 2, 1, 1 từ trừ 9 lên tới cộng 9. Kết quả thật cộng 7 đạt bởi các lần chia tại cộng 7 và cộng 9, hai trong hai mươi, nên giá trị p một phía là 0.10; phép đếm hai phía thêm các lần soi gương tại trừ 7 và trừ 9 cho bốn trong hai mươi, 0.20. Nhóm xử lí dẫn trước, nhưng một giá trị p một phía 0.10 là yếu, và sáu cây con không thể mang một lời khẳng định chắc chắn; kết quả chỉ về hướng đó và đòi một thử nghiệm lớn hơn.
+Trung bình xử lí quan sát được là 16 và trung bình đối chứng là 9, một hiệu 7 milimét. Phân bố không chạy từ trừ 9 tới cộng 9 theo bước hai, với số lần chia 1, 1, 2, 3, 3, 3, 3, 2, 1, 1 từ trừ 9 lên tới cộng 9. Kết quả thật cộng 7 đạt bởi các lần chia tại cộng 7 và cộng 9, hai trong hai mươi, nên giá trị p một phía là 0,10; phép đếm hai phía thêm các lần soi gương tại trừ 7 và trừ 9 cho bốn trong hai mươi, 0,20. Nhóm xử lí dẫn trước, nhưng một giá trị p một phía 0,10 là yếu, và sáu cây con không thể mang một lời khẳng định chắc chắn; kết quả chỉ về hướng đó và đòi một thử nghiệm lớn hơn.
 :::
 
 ::: hint exr:f4-09-your-own

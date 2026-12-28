@@ -98,7 +98,7 @@ Một lớp học đếm các tế bào trong các chóp rễ hành và ghi lạ
 ::: exercise exr:growing-correction {level=3 kind=derivation}
 Trong một quần thể đang tăng trưởng có nhiều tế bào trẻ hơn tế bào già, vì mỗi tế bào phân chia được thay bằng hai. Một pha ở cuối chu kì vì vậy bị đếm thiếu theo quy tắc đơn giản $f = t/T$.
 
-1. Với một quần thể tăng trưởng đều đặn, phần thật ở một pha ở cuối chu kì là $2^{t/T} - 1$, không phải $t/T$ đơn giản. Hãy tính phần thật cho vài tỉ số $t/T$, từ 0.5 xuống 0.05.
+1. Với một quần thể tăng trưởng đều đặn, phần thật ở một pha ở cuối chu kì là $2^{t/T} - 1$, không phải $t/T$ đơn giản. Hãy tính phần thật cho vài tỉ số $t/T$, từ 0,5 xuống 0,05.
 2. Hãy so sánh phần thật với $t/T$ đơn giản cho $t/T = 0.1$ và $0.05$. Mỗi cái cách $t/T$ đơn giản bao xa?
 3. Với một rễ hành có nguyên phân là một phần mười của chu kì, quy tắc đơn giản nói sai chu kì bao nhiêu? Nó làm chu kì trông quá dài hay quá ngắn?
 :::

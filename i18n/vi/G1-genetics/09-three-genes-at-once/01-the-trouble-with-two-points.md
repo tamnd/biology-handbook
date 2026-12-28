@@ -6,9 +6,9 @@ translator: agent:g1-c1-09
 reviewed_by: ""
 ---
 
-Hai gene cho một khoảng cách. Giả sử tần số tái tổ hợp giữa gene $a$ và $b$ là 0.28. Bây giờ bạn biết chúng liên kết, và cách nhau khoảng 28 đơn vị bản đồ, nhưng bạn không biết cái gì nằm giữa chúng, và với chỉ hai gene thì không có cái "giữa" nào để nói đến. Một đường thẳng với hai điểm trên đó không có điểm giữa. Để xếp các gene theo thứ tự bạn cần ít nhất ba gene.
+Hai gene cho một khoảng cách. Giả sử tần số tái tổ hợp giữa gene $a$ và $b$ là 0,28. Bây giờ bạn biết chúng liên kết, và cách nhau khoảng 28 đơn vị bản đồ, nhưng bạn không biết cái gì nằm giữa chúng, và với chỉ hai gene thì không có cái "giữa" nào để nói đến. Một đường thẳng với hai điểm trên đó không có điểm giữa. Để xếp các gene theo thứ tự bạn cần ít nhất ba gene.
 
-Với ba gene bức tranh thay đổi ngay. Ba gene cho ba khoảng cách từng đôi, và ba khoảng cách chỉ có thể sắp một cách trên một đường thẳng. Giả sử bạn đo $a$ đến $c$ là 0.10, $c$ đến $b$ là 0.20, và $a$ đến $b$ là khoảng 0.28. Hai khoảng nhỏ, 0.10 và 0.20, cộng lại thành 0.30, gần với khoảng lớn nhất, 0.28. Thứ tự duy nhất làm cho các khoảng ngắn cộng lại thành khoảng dài đặt $c$ ở giữa: $a$, rồi $c$, rồi $b$. Gene nằm giữa hai gene kia là gene mà hai khoảng cách của nó cộng lại thành khoảng thứ ba.
+Với ba gene bức tranh thay đổi ngay. Ba gene cho ba khoảng cách từng đôi, và ba khoảng cách chỉ có thể sắp một cách trên một đường thẳng. Giả sử bạn đo $a$ đến $c$ là 0,10, $c$ đến $b$ là 0,20, và $a$ đến $b$ là khoảng 0,28. Hai khoảng nhỏ, 0,10 và 0,20, cộng lại thành 0,30, gần với khoảng lớn nhất, 0,28. Thứ tự duy nhất làm cho các khoảng ngắn cộng lại thành khoảng dài đặt $c$ ở giữa: $a$, rồi $c$, rồi $b$. Gene nằm giữa hai gene kia là gene mà hai khoảng cách của nó cộng lại thành khoảng thứ ba.
 
 Bạn có thể tìm thứ tự theo cách đó, bằng cách đo ba gene theo từng đôi và cộng lại. Nhưng như vậy là ba phép lai riêng và ba phép đếm riêng, và việc cộng lại bị hỏng một chút bởi các trao đổi chéo kép, như chặng cuối của chương sẽ chỉ ra. Có một cách tốt hơn. Một phép lai, với cả ba gene được theo dõi cùng nhau, cho thứ tự, cả hai khoảng cách và hơn nữa, từ một bộ phép đếm duy nhất. Phép lai đó là phép lai phân tích ba điểm.
 

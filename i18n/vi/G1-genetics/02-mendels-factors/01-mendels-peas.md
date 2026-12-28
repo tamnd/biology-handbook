@@ -31,7 +31,7 @@ Hãy đọc dọc cột cuối. Mỗi phép lai trong bảy phép lai đều cho
 
 *Quan sát.* Hình dạng hạt thì sắc nét và dễ chấm điểm: một hạt thì trơn hoặc nhăn, với gần như không có gì ở giữa. Ở đây không có nhóm xử lí. Phép so sánh là giữa hai dạng trong một số đếm lớn.
 
-*Kết quả.* Thế hệ thứ nhất hoàn toàn trơn. Thế hệ thứ hai có 5474 hạt trơn và 1850 hạt nhăn, tổng cộng 7324. Tỉ lệ là 2.96 trên 1, gần 3 trên 1. Sáu tính trạng còn lại cho cùng một tỉ lệ gần như vậy [@mendel1866].
+*Kết quả.* Thế hệ thứ nhất hoàn toàn trơn. Thế hệ thứ hai có 5474 hạt trơn và 1850 hạt nhăn, tổng cộng 7324. Tỉ lệ là 2,96 trên 1, gần 3 trên 1. Sáu tính trạng còn lại cho cùng một tỉ lệ gần như vậy [@mendel1866].
 
 *Loại trừ.* Nó loại trừ di truyền hoà hợp, như Chương 1 đã làm với cây mõm chó, và nó loại trừ ngẫu nhiên thuần tuý. Một sự hoà hợp không thể làm dạng nhăn biến mất rồi trở lại nguyên vẹn. Ngẫu nhiên thuần tuý không thể đặt cả bảy tỉ lệ gần cùng một giá trị đơn giản. Một thứ gì đó đếm được quyết định dạng, và nó trở lại theo những tỉ lệ cố định.
 

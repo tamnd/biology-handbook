@@ -12,7 +12,7 @@ reviewed_by: ""
 1. Chọn ngẫu nhiên là để cơ hội quyết định, bằng một quy tắc như một lần rút số, sao cho không đặc điểm nào của vật được chọn và không mong muốn nào của người chọn tác động tới con nào ra.
 2. Bạn trông chờ khoảng 6 đỏ, vì 60 trong 100 là đỏ và 60 phần trăm của 10 là 6. Bảy đỏ sẽ không là một bất ngờ, bởi vì sự may rủi của một lần rút mười dao động quanh con số trông chờ vài con theo mỗi hướng.
 3. Một cây con có thể lạ thường, cao hay thấp do cơ hội, nên nó nói cho bạn ít. Nhiều cây cho thấy độ trải, nên một cây lạ thường đơn lẻ không quyết định câu trả lời.
-4. Một phân số viết như một phần của một toàn thể, như 3 trong 20, là số đếm của phần chia cho số đếm của toàn thể, ở đây 3 chia cho 20, hay 0.15.
+4. Một phân số viết như một phần của một toàn thể, như 3 trong 20, là số đếm của phần chia cho số đếm của toàn thể, ở đây 3 chia cho 20, hay 0,15.
 5. Những người trong một con phố có thể chung một độ tuổi, một mức giàu hay một kiểu nhà, nên họ có thể khác phần còn lại của thị trấn đúng ngay ở cái mà cuộc khảo sát hỏi tới.
 :::
 

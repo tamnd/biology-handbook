@@ -1,0 +1,34 @@
+code: F4
+title: Thí nghiệm và thống kê
+slug: experiments-and-statistics
+source: content/F4-experiments-and-statistics/volume.yaml
+source_hash: ea761182
+translator: agent:f4-setup
+reviewed_by: ""
+description: >-
+  Cách xử lí có tác dụng, hay bạn bị sự ngẫu nhiên đánh lừa? Sinh học trả lời những câu hỏi như vậy bằng cách so sánh, và tập sách này dạy cách làm cho phép so sánh công bằng và cách đọc kết quả. Sách bắt đầu với câu hỏi và thiết kế: nêu rõ bạn so sánh những gì, mỗi lần chỉ thay đổi một thứ, dùng sự ngẫu nhiên có chủ đích, và đếm đúng đơn vị. Sau đó sách dạy bạn nhìn dữ liệu trên đồ thị trước mọi phép kiểm định, đo xem kết quả có thể cách sự thật bao xa, và ra quyết định bằng phép thử hoán vị, giá trị p, phép kiểm định t và các phép khác, tất cả đều được xây dựng từ cùng một ý tưởng. Chương cuối là bản báo cáo trung thực, trong đó bạn nói rõ mình đã định làm gì trước khi nhìn vào dữ liệu.
+level: undergraduate
+year: 1
+budget: 420
+prerequisites: [S25]
+math3: [math3:S22]
+physics3: []
+lean_lib: F4
+status: draft
+chapters:
+  - 01-a-fair-question
+  - 02-compare
+  - 03-chance-as-a-tool
+  - 04-the-unit
+  - 05-taking-a-sample
+  - 06-look-first
+  - 07-variation-is-the-news
+  - 08-how-sure-are-you
+  - 09-the-shuffle
+  - 10-the-p-value
+  - 11-two-groups
+  - 12-counts
+  - 13-many-groups
+  - 14-lines
+  - 15-how-many
+  - 16-the-honest-report

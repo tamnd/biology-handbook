@@ -50,7 +50,7 @@ Chính số đếm của Mendel là phép thử của định lí, và chúng v�
 
 *Quan sát.* Mỗi tính trạng được chấm là một trong hai dạng sắc nét. Phép so sánh là giữa tỉ lệ đếm được và tỉ lệ ba trên một được dự đoán; không có nhóm xử lí.
 
-*Kết quả.* F2 hình dạng hạt có 5474 trơn và 1850 nhăn, một tỉ lệ 2.96 trên 1. Sáu tính trạng còn lại cho 3.01, 3.15, 2.95, 2.82, 3.14 và 2.84 trên 1. Mỗi cái đều nằm gần 3 trên 1 [@mendel1866].
+*Kết quả.* F2 hình dạng hạt có 5474 trơn và 1850 nhăn, một tỉ lệ 2,96 trên 1. Sáu tính trạng còn lại cho 3,01, 3,15, 2,95, 2,82, 3,14 và 2,84 trên 1. Mỗi cái đều nằm gần 3 trên 1 [@mendel1866].
 
 *Loại trừ.* Nó loại trừ sự hoà hợp, cái không cho tỉ lệ sắc nét nào, và nó loại trừ mọi quy tắc đơn giản sẽ cho một trên một hoặc một giá trị nào khác. Việc cả bảy số đếm tụ lại gần ba trên một là điều mà một cặp allele, phân li ngẫu nhiên, phải tạo ra.
 

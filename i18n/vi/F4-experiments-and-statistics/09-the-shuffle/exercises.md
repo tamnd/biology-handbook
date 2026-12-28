@@ -63,7 +63,7 @@ Một phép thử hoán vị trên một mẫu lớn được chạy với các 
 :::
 
 ::: exercise exr:f4-09-why-floor {level=2 kind=context}
-Chương cho thấy ba rễ chọi ba rễ không thể cho một giá trị p một phía dưới một trong hai mươi, bằng 0.05.
+Chương cho thấy ba rễ chọi ba rễ không thể cho một giá trị p một phía dưới một trong hai mươi, bằng 0,05.
 
 1. Có bao nhiêu lần chia cho hai đơn vị chọi hai đơn vị, và giá trị p một phía nhỏ nhất mà lần chia đó có thể cho là gì?
 2. Có bao nhiêu lần chia cho bốn đơn vị chọi bốn đơn vị, và giá trị p một phía nhỏ nhất là gì?

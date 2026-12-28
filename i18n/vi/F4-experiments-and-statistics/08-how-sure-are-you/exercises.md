@@ -21,7 +21,7 @@ Một mẫu 64 hạt có khối lượng trung bình \qty{25}{mg} và độ lệ
 
 1. Hãy tính sai số chuẩn của trung bình.
 2. Một mẫu lớn bao nhiêu sẽ giảm một nửa sai số chuẩn?
-3. Hãy cho khoảng tin cậy 95 phần trăm cho trung bình, dùng hệ số nhân 2.0.
+3. Hãy cho khoảng tin cậy 95 phần trăm cho trung bình, dùng hệ số nhân 2,0.
 :::
 
 ::: exercise exr:f4-08-root-n {level=1 kind=computation}
@@ -65,17 +65,17 @@ Một nhóm đo cùng một hoóc môn trong máu của 3 con chuột, lấy 100
 :::
 
 ::: exercise exr:f4-08-two-studies {level=3 kind=data}
-Hai nghiên cứu đo hàm lượng nitơ trung bình của lá trên một ngọn đồi. Nghiên cứu A đo 16 lá và báo cáo một trung bình 2.0 phần trăm với độ lệch chuẩn 0.8 phần trăm. Nghiên cứu B đo 400 lá và báo cáo một trung bình 2.1 phần trăm với độ lệch chuẩn 0.8 phần trăm.
+Hai nghiên cứu đo hàm lượng nitơ trung bình của lá trên một ngọn đồi. Nghiên cứu A đo 16 lá và báo cáo một trung bình 2,0 phần trăm với độ lệch chuẩn 0,8 phần trăm. Nghiên cứu B đo 400 lá và báo cáo một trung bình 2,1 phần trăm với độ lệch chuẩn 0,8 phần trăm.
 
-1. Hãy tính sai số chuẩn và khoảng tin cậy 95 phần trăm cho mỗi nghiên cứu, dùng hệ số nhân 2.0.
-2. Hai trung bình khác nhau 0.1 phần trăm. Dùng các khoảng, hãy nói hai nghiên cứu có bất đồng về trung bình thật không.
+1. Hãy tính sai số chuẩn và khoảng tin cậy 95 phần trăm cho mỗi nghiên cứu, dùng hệ số nhân 2,0.
+2. Hai trung bình khác nhau 0,1 phần trăm. Dùng các khoảng, hãy nói hai nghiên cứu có bất đồng về trung bình thật không.
 3. Một người đọc nói Nghiên cứu B thấy lá biến thiên nhiều hơn vì nó có thanh độ lệch chuẩn dài hơn. Điều đó đúng không? Hãy giải thích các độ lệch chuẩn bằng nhau và các sai số chuẩn không bằng nhau mỗi cái nói gì.
 :::
 
 ::: exercise exr:f4-08-design-interval {level=3 kind=context}
 Bạn định đo chiều cao trung bình của một loài cỏ trong một cánh đồng và muốn khoảng tin cậy 95 phần trăm vươn không quá \qty{1}{cm} mỗi bên trung bình. Một thử nghiệm mồi 10 cây cho một độ lệch chuẩn \qty{5}{cm}.
 
-1. Dùng hệ số nhân 2.0, hãy tính sai số chuẩn bạn cần, rồi cỡ mẫu cho ra nó.
+1. Dùng hệ số nhân 2,0, hãy tính sai số chuẩn bạn cần, rồi cỡ mẫu cho ra nó.
 2. Hãy nói bạn đã phải giả định gì về độ lệch chuẩn mồi, và một độ tản thật lớn hơn sẽ đổi câu trả lời của bạn thế nào.
 3. Hãy mô tả một giới hạn thực tế có thể ngăn bạn đạt cỡ mẫu, và bạn sẽ báo cáo gì nếu không đạt được.
 :::

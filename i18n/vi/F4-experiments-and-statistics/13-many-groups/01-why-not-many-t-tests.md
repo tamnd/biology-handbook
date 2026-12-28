@@ -19,7 +19,7 @@ Bốn nhóm thực sự đều giống nhau cho ra sáu cặp để thử. Mỗi
 Đây là vấn đề của **so sánh bội**: khi bạn chạy nhiều phép thử trên một bộ dữ liệu, cơ hội ít nhất một cái cho ra báo động giả tăng theo số phép thử, và nó tăng nhanh. @fig:f4-13-false-alarm vẽ cái leo thang đó. Với một phép thử cơ hội là năm trong một trăm bạn đã chọn. Đến sáu phép thử nó gần một phần tư. Đến mười bốn phép thử nó quá nửa, nên một báo động giả dễ xảy ra hơn là không. Số cặp tăng nhanh hơn số nhóm, vì mỗi nhóm mới ghép cặp với mọi nhóm đã có, nên cái leo thang chỉ dốc thêm khi thêm nhóm.
 
 ::: figure fig:f4-13-false-alarm {fig=f4-13-false-alarm width=0.9 alt="Một đường cong đi lên trên hai trục: số phép thử, từ không đến hai mươi, và cơ hội có ít nhất một báo động giả, từ không đến một. Đường cong bắt đầu thấp ở một phép thử, nơi cơ hội là năm trong một trăm bạn đã chọn, leo qua khoảng một phần tư ở sáu phép thử, vượt một nửa ở gần mười bốn phép thử, và tiếp tục lên về phía một. Ba điểm được đánh dấu: một phép thử ở năm trong một trăm, sáu phép thử ở khoảng một phần tư, và mười bốn phép thử hơi quá một nửa. Một đường chấm đánh dấu mức một nửa. Càng chạy nhiều phép thử trên các nhóm giống nhau, báo động giả càng dễ xảy ra."}
-Cơ hội có ít nhất một báo động giả theo số phép thử tách rời nhau, mỗi phép thử ở mức năm trong một trăm. Cơ hội là 0.05 với một phép thử, 0.26 với sáu và 0.51 với mười bốn. Đường chấm đánh dấu mức một nửa.
+Cơ hội có ít nhất một báo động giả theo số phép thử tách rời nhau, mỗi phép thử ở mức năm trong một trăm. Cơ hội là 0,05 với một phép thử, 0,26 với sáu và 0,51 với mười bốn. Đường chấm đánh dấu mức một nửa.
 :::
 
 ::: check chk:f4-13-count-pairs

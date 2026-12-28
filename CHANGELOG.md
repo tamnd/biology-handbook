@@ -64,6 +64,8 @@ No second reader has read the volume yet. No person who teaches biology in Vietn
 - Chapter 12 of Volume F1, "Growth", now shows the figure of the climb from one cell to the mass of the Earth, with clear labels and numbers on the mass axis. The text beside it no longer says that the clump is too small to see for most of the first day.
 - Eight chapters of Volume F4 (6 to 9, 11 to 13, and 15) now say under the opening picture that the example measurements are made up for the chapter, as Chapter 14 did. A reader could take them for the data of a real study.
 - The caption of the onion DNA picture in Chapter 7 of Volume C1 called the picture a photograph. It is a drawing, and the caption now says so in both languages.
+- Volume F4 now has its Vietnamese volume file, with the title "Thí nghiệm và thống kê". Without this file the release had no Vietnamese book of the volume.
+- The Vietnamese text of Volumes C1, F1, F4 and G1 now writes its decimal numbers with a comma. In 334 places the text still had the English point.
 
 ## v0.9.2 (2026-12-24)
 

@@ -109,7 +109,7 @@ Một pin điện thoại di động đầy chứa khoảng \qty{4.3e4}{J}. Mộ
 Một công suất nghỉ cho người được dẫn là một dải từ khoảng \qty{80}{W} tới khoảng \qty{120}{W}, và một công suất trên mỗi kilôgam qua các con vật là một dải từ khoảng \qty{0.4}{W/kg} tới khoảng \qty{25}{W/kg}.
 
 1. Tìm trung bình thường và trung bình nhân của 80 và 120.
-2. Tìm trung bình thường và trung bình nhân của 0.4 và 25.
+2. Tìm trung bình thường và trung bình nhân của 0,4 và 25.
 3. Với dải nào hai loại điểm giữa khác nhau nhiều, và vì sao trung bình nhân là điểm giữa trung thực của một dải trải qua một thừa số?
 :::
 

@@ -10,7 +10,7 @@ Một người đang nghỉ chạy ở khoảng 100 oát. Một con chuột đan
 
 Với một người phép chia nhanh. Khoảng 100 oát chia qua khoảng 70 kilôgam là
 $$ \frac{\qty{100}{W}}{\qty{70}{kg}} \approx \qty{1.4}{W/kg}. $$
-Vậy mỗi kilôgam của một người đang nghỉ tỏa nhiệt ở hơn một oát một chút. Con số cơ bản, gần 80 oát hơn, cho khoảng 1.2 oát một kilôgam, nên hãy lấy giá trị nghỉ là khoảng 1 tới 2 oát cho mỗi kilôgam. Đây là công suất của một kilôgam người sống, đang nghỉ: một hơi ấm nhỏ, đều, như một đèn ngủ yếu chôn trong mỗi kilôgam của bạn.
+Vậy mỗi kilôgam của một người đang nghỉ tỏa nhiệt ở hơn một oát một chút. Con số cơ bản, gần 80 oát hơn, cho khoảng 1,2 oát một kilôgam, nên hãy lấy giá trị nghỉ là khoảng 1 tới 2 oát cho mỗi kilôgam. Đây là công suất của một kilôgam người sống, đang nghỉ: một hơi ấm nhỏ, đều, như một đèn ngủ yếu chôn trong mỗi kilôgam của bạn.
 
 ::: estimate est:f1-10-per-kg (Một kilôgam của bạn tốn công suất bao nhiêu?)
 Một người đang nghỉ tỏa khoảng $P = \qty{100}{W}$ và có khối lượng khoảng $m = \qty{70}{kg}$. Công suất cho mỗi kilôgam là
@@ -23,7 +23,7 @@ Giờ đặt nó bên cạnh Mặt Trời. Mặt Trời tỏa năng lượng ở
 ::: estimate est:f1-10-sun (Một kilôgam của bạn có cháy sáng hơn một kilôgam Mặt Trời không?)
 Công suất ra của Mặt Trời là $L = \qty{3.8e26}{W}$ và khối lượng của nó là $M = \qty{2.0e30}{kg}$ [@milo2015]. Công suất cho mỗi kilôgam Mặt Trời là
 $$ \frac{L}{M} = \frac{\qty{3.8e26}{W}}{\qty{2.0e30}{kg}} \approx \qty{1.9e-4}{W/kg}. $$
-Một kilôgam Mặt Trời tỏa khoảng hai phần mười nghìn của một oát. Một kilôgam người đang nghỉ tỏa khoảng 1.4 oát. Tỉ số là
+Một kilôgam Mặt Trời tỏa khoảng hai phần mười nghìn của một oát. Một kilôgam người đang nghỉ tỏa khoảng 1,4 oát. Tỉ số là
 $$ \frac{\qty{1.4}{W/kg}}{\qty{1.9e-4}{W/kg}} \approx 7000. $$
 Vậy một kilôgam người đang nghỉ sinh nhiệt nhanh hơn một kilôgam Mặt Trời khoảng bảy nghìn lần.
 :::
@@ -37,9 +37,9 @@ Công suất cho mỗi kilôgam, trên trục lôgarit. Mặt Trời, so với t
 :::
 
 ::: check chk:f1-10-human-per-kg
-Cho thấy một người đang nghỉ tỏa khoảng 1.4 oát cho mỗi kilôgam cơ thể. Bạn đã chia cho đại lượng đơn giản nào để lấy kích thước con vật ra khỏi phép so sánh?
+Cho thấy một người đang nghỉ tỏa khoảng 1,4 oát cho mỗi kilôgam cơ thể. Bạn đã chia cho đại lượng đơn giản nào để lấy kích thước con vật ra khỏi phép so sánh?
 :::
 
 ::: check chk:f1-10-vs-sun
-Một kilôgam Mặt Trời tỏa khoảng $2 \times 10^{-4}$ oát. Một kilôgam người đang nghỉ tỏa khoảng 1.4 oát. Cái nào cháy sáng hơn so với trọng lượng của nó, và khoảng theo thừa số nào? Trong một dòng, nói vì sao Mặt Trời mờ như vậy so với trọng lượng của nó dù tổng công suất ra của nó mênh mông như vậy.
+Một kilôgam Mặt Trời tỏa khoảng $2 \times 10^{-4}$ oát. Một kilôgam người đang nghỉ tỏa khoảng 1,4 oát. Cái nào cháy sáng hơn so với trọng lượng của nó, và khoảng theo thừa số nào? Trong một dòng, nói vì sao Mặt Trời mờ như vậy so với trọng lượng của nó dù tổng công suất ra của nó mênh mông như vậy.
 :::

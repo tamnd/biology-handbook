@@ -53,7 +53,7 @@ Cái căn ở mẫu số là độ lệch chuẩn của số đếm khi các đ�
 ::: example ex:f4-12-pea-fit (Một phép lai khớp với tỉ lệ)
 Một phép lai 160 cây đậu cho 118 tím và 42 trắng, so với quy tắc ba trên một dự đoán 120 tím và 40 trắng. Thống kê khi bình phương là
 $$ \chi^2 = \frac{(118 - 120)^2}{120} + \frac{(42 - 40)^2}{40} = \frac{4}{120} + \frac{4}{40} = 0.033 + 0.100 = 0.13. $$
-Có một bậc tự do. Một khi bình phương 0.13 là nhỏ, và xác suất của một khoảng chênh ít nhất lớn thế này, nếu quy tắc đúng, là trên 0.7. Các số đếm khớp với tỉ lệ ba trên một. Các miếng trượt nhỏ là kiểu ngẫu nhiên tạo ra suốt.
+Có một bậc tự do. Một khi bình phương 0,13 là nhỏ, và xác suất của một khoảng chênh ít nhất lớn thế này, nếu quy tắc đúng, là trên 0,7. Các số đếm khớp với tỉ lệ ba trên một. Các miếng trượt nhỏ là kiểu ngẫu nhiên tạo ra suốt.
 :::
 
 Phép lai mở đầu của chương là trường hợp kia. Ở đó bạn thấy 132 tím và 28 trắng, so với cùng dự đoán 120 và 40. Các khoảng chênh là $132 - 120 = 12$ và $28 - 40 = -12$, gấp sáu lần các khoảng chênh của phép lai khớp.
@@ -61,11 +61,11 @@ Phép lai mở đầu của chương là trường hợp kia. Ở đó bạn th�
 ::: example ex:f4-12-pea-misfit (Phép lai mở đầu, đã kiểm định)
 Phép lai mở đầu cho 132 tím và 28 trắng, so với 120 và 40. Thống kê khi bình phương là
 $$ \chi^2 = \frac{(132 - 120)^2}{120} + \frac{(28 - 40)^2}{40} = \frac{144}{120} + \frac{144}{40} = 1.2 + 3.6 = 4.8. $$
-Với một bậc tự do, một khi bình phương trên 3.84 rơi dưới một giá trị p 0.05. Ở đây $\chi^2 = 4.8$, nên xác suất của một khoảng chênh lớn thế này theo quy tắc ba trên một là dưới 0.05. Khoảng chênh lớn hơn điều ngẫu nhiên tự thân tạo ra một cách đều đặn, và tỉ lệ ba trên một bị nghi ngờ. Hai phép lai, một dự đoán, hai phán quyết: thống kê, không phải mắt, đã phân biệt chúng.
+Với một bậc tự do, một khi bình phương trên 3,84 rơi dưới một giá trị p 0,05. Ở đây $\chi^2 = 4.8$, nên xác suất của một khoảng chênh lớn thế này theo quy tắc ba trên một là dưới 0,05. Khoảng chênh lớn hơn điều ngẫu nhiên tự thân tạo ra một cách đều đặn, và tỉ lệ ba trên một bị nghi ngờ. Hai phép lai, một dự đoán, hai phán quyết: thống kê, không phải mắt, đã phân biệt chúng.
 :::
 
 ::: check chk:f4-12-goodness-of-fit
-Một phép lai dự đoán một chia một trên một của hai màu hoa. Trong 80 cây, 46 là một màu và 34 là màu kia, nên quy tắc dự đoán 40 và 40. Tính thống kê khi bình phương và nói kiểm định có bao nhiêu bậc tự do. Kết quả nằm trên hay dưới mốc 3.84?
+Một phép lai dự đoán một chia một trên một của hai màu hoa. Trong 80 cây, 46 là một màu và 34 là màu kia, nên quy tắc dự đoán 40 và 40. Tính thống kê khi bình phương và nói kiểm định có bao nhiêu bậc tự do. Kết quả nằm trên hay dưới mốc 3,84?
 :::
 
 Kiểm định mức độ phù hợp cân các số đếm với một tỉ lệ bạn đã ấn định trước. Câu hỏi tiếp bỏ tỉ lệ ấn định. Bạn có hai cách phân nhóm của cùng các cá thể, như một điều trị và một kết cục, và bạn hỏi chúng có liên kết không. Cho việc đó bạn bày các số đếm vào một bảng, và tính kì vọng từ chính dữ liệu.

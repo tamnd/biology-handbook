@@ -55,7 +55,7 @@ Gấp sách lại và trả lời ra giấy. Ba câu hỏi cuối quay về các
 5. Cái gì bắt một nhiễm sắc thể để thoi có thể kéo nó, và nó ở đâu trên nhiễm sắc thể?
 6. Điểm kiểm soát thoi kiểm tra gì, và tế bào làm gì cho tới khi lần kiểm tra qua?
 7. Phân chia tế bào chất khác nhau ra sao giữa một tế bào động vật và một tế bào thực vật?
-8. Một chóp rễ có một chỉ số nguyên phân 0.1 và nguyên phân kéo dài \qty{2}{h}. Chu kì khoảng bao lâu?
+8. Một chóp rễ có một chỉ số nguyên phân 0,1 và nguyên phân kéo dài \qty{2}{h}. Chu kì khoảng bao lâu?
 9. Một nhiễm sắc thể được làm từ cái gì, và cái gì cuốn quanh cái gì? (Tập S17, Chương 2.)
 10. Khi DNA được sao, điều gì xảy ra với hai mạch của chuỗi xoắn cũ? (Chương 7 của tập này.)
 :::

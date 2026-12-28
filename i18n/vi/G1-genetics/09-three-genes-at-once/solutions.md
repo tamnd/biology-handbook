@@ -43,11 +43,11 @@ Nếu các trao đổi chéo hoàn toàn độc lập, hệ số trùng hợp s�
 :::
 
 ::: answer chk:g1-09-why-half
-Một giao tử là tái tổ hợp đối với hai gene chỉ khi một số lẻ trao đổi chéo rơi vào giữa chúng. Khi các gene xa nhau số trao đổi chéo lớn, và một tổng lẻ cùng một tổng chẵn trở nên bằng khả năng, mỗi cái với cơ hội khoảng một nửa. Nên tần số tái tổ hợp tăng về 0.5 và không hơn, đó cũng là con số mà các gene không liên kết cho.
+Một giao tử là tái tổ hợp đối với hai gene chỉ khi một số lẻ trao đổi chéo rơi vào giữa chúng. Khi các gene xa nhau số trao đổi chéo lớn, và một tổng lẻ cùng một tổng chẵn trở nên bằng khả năng, mỗi cái với cơ hội khoảng một nửa. Nên tần số tái tổ hợp tăng về 0,5 và không hơn, đó cũng là con số mà các gene không liên kết cho.
 :::
 
 ::: answer chk:g1-09-which-function
-Hàm Kosambi, vì nó tính đến sự nhiễu. Ở một tần số tái tổ hợp 0.30 các trao đổi chéo bội bị giấu có vai trò, và Haldane, vốn giả thiết các trao đổi chéo rơi độc lập, sẽ đặt các gene quá xa nhau. Nơi sự nhiễu được biết là mạnh, Kosambi cho khoảng cách gần sự thật hơn.
+Hàm Kosambi, vì nó tính đến sự nhiễu. Ở một tần số tái tổ hợp 0,30 các trao đổi chéo bội bị giấu có vai trò, và Haldane, vốn giả thiết các trao đổi chéo rơi độc lập, sẽ đặt các gene quá xa nhau. Nơi sự nhiễu được biết là mạnh, Kosambi cho khoảng cách gần sự thật hơn.
 :::
 
 ::: answer chk:g1-09-recall
@@ -58,7 +58,7 @@ Hàm Kosambi, vì nó tính đến sự nhiễu. Ở một tần số tái tổ 
 5. Một trao đổi chéo kép có một trao đổi chéo ở khoảng I và ở khoảng II, nên nó tái tổ hợp ngang qua mỗi khoảng và tính vào cả hai khoảng cách.
 6. Vì một phép đếm trực tiếp hai gene ngoài bỏ sót các trao đổi chéo kép: một trao đổi chéo ở cả hai khoảng đưa các gene ngoài trở lại cách ghép đôi bố mẹ, nên chúng không hiện ra là tái tổ hợp ở đó.
 7. Sự nhiễu là xu hướng của một trao đổi chéo làm giảm cơ hội của một cái khác ở gần đó. Hệ số trùng hợp là số trao đổi chéo kép quan sát chia cho số chờ đợi dưới độc lập, $r_{1} r_{2}$ nhân tổng.
-8. Một giá trị 0.6 nghĩa là 60 phần trăm số trao đổi chéo kép mà độc lập tiên đoán thì có xuất hiện, nên sự nhiễu đã loại bỏ 40 phần trăm của chúng.
+8. Một giá trị 0,6 nghĩa là 60 phần trăm số trao đổi chéo kép mà độc lập tiên đoán thì có xuất hiện, nên sự nhiễu đã loại bỏ 40 phần trăm của chúng.
 9. Vì một thể tái tổ hợp cần một số lẻ trao đổi chéo giữa các gene, và trên các khoảng cách lớn một số lẻ cùng một số chẵn trở nên bằng khả năng.
 10. Một hàm bản đồ biến một tần số tái tổ hợp thành một khoảng cách bản đồ, hiệu chỉnh cho các trao đổi chéo bội bị giấu. Haldane giả thiết không có nhiễu và Kosambi cho phép nó; sự khác nhau quan trọng khi tần số tái tổ hợp lớn.
 :::
@@ -110,33 +110,33 @@ Hai lớp phổ biến nhất, $p\,q\,t$ và $+\,+\,+$, là các lớp bố mẹ
 :::
 
 ::: answer exr:g1-09-outer-gap
-1. $r_{pq} = 308/2000 = 0.154$. 2. Tổng khoảng là 0.16; phép đếm trực tiếp nhỏ hơn vì nó bỏ sót các trao đổi chéo kép. 3. $r_{1} + r_{2} - 2c\,r_{1}r_{2} = 0.10 + 0.06 - 2(0.5)(0.10)(0.06) = 0.154$.
+1. $r_{pq} = 308/2000 = 0.154$. 2. Tổng khoảng là 0,16; phép đếm trực tiếp nhỏ hơn vì nó bỏ sót các trao đổi chéo kép. 3. $r_{1} + r_{2} - 2c\,r_{1}r_{2} = 0.10 + 0.06 - 2(0.5)(0.10)(0.06) = 0.154$.
 :::
 
 ::: solution exr:g1-09-outer-gap
 1. Cặp ngoài $p$ và $q$ tái tổ hợp trong bốn lớp trao đổi chéo đơn: $(97 + 97 + 57 + 57)/2000 = 308/2000 = 0.154$.
-2. Hai khoảng cộng lại thành $0.10 + 0.06 = 0.16$, lớn hơn con số trực tiếp 0.154. Phép đếm trực tiếp bỏ ra sáu trao đổi chéo kép, vốn là bố mẹ đối với cặp ngoài dù tái tổ hợp ở mỗi khoảng.
+2. Hai khoảng cộng lại thành $0.10 + 0.06 = 0.16$, lớn hơn con số trực tiếp 0,154. Phép đếm trực tiếp bỏ ra sáu trao đổi chéo kép, vốn là bố mẹ đối với cặp ngoài dù tái tổ hợp ở mỗi khoảng.
 3. Với $r_{1} = 0.10$, $r_{2} = 0.06$ và $c = 0.5$, công thức cho $0.10 + 0.06 - 2(0.5)(0.10)(0.06) = 0.16 - 0.006 = 0.154$, khớp với phép đếm trực tiếp. Số hạng $2c\,r_{1}r_{2} = 0.006$ là các trao đổi chéo kép, trừ đi một lần cho mỗi khoảng chúng đã được tính vào.
 :::
 
 ::: answer exr:g1-09-map-functions-calc
-1. 30 đơn vị bản đồ. 2. Haldane: 45.8 đơn vị bản đồ. 3. Kosambi: 34.7 đơn vị bản đồ; Kosambi là con số để tin trên khoảng cách này.
+1. 30 đơn vị bản đồ. 2. Haldane: 45,8 đơn vị bản đồ. 3. Kosambi: 34,7 đơn vị bản đồ; Kosambi là con số để tin trên khoảng cách này.
 :::
 
 ::: solution exr:g1-09-map-functions-calc
 1. Đọc thô, $r = 0.30$ là 30 đơn vị bản đồ.
-2. Haldane: $d = -\tfrac{1}{2}\ln(1 - 0.60) = -\tfrac{1}{2}\ln(0.40) = -\tfrac{1}{2}(-0.916) = 0.458$ morgan, hay 45.8 đơn vị bản đồ.
-3. Kosambi: $d = \tfrac{1}{4}\ln(1.60/0.40) = \tfrac{1}{4}\ln(4) = \tfrac{1}{4}(1.386) = 0.347$ morgan, hay 34.7 đơn vị bản đồ. Ở khoảng cách này con số thô 30 là một phép đếm thiếu, vì các trao đổi chéo bội giấu trong nó. Haldane hiệu chỉnh quá đà vì bỏ qua sự nhiễu, nên Kosambi, ở khoảng 35 đơn vị bản đồ, là con số để tin nơi các trao đổi chéo thật có nhiễu.
+2. Haldane: $d = -\tfrac{1}{2}\ln(1 - 0.60) = -\tfrac{1}{2}\ln(0.40) = -\tfrac{1}{2}(-0.916) = 0.458$ morgan, hay 45,8 đơn vị bản đồ.
+3. Kosambi: $d = \tfrac{1}{4}\ln(1.60/0.40) = \tfrac{1}{4}\ln(4) = \tfrac{1}{4}(1.386) = 0.347$ morgan, hay 34,7 đơn vị bản đồ. Ở khoảng cách này con số thô 30 là một phép đếm thiếu, vì các trao đổi chéo bội giấu trong nó. Haldane hiệu chỉnh quá đà vì bỏ qua sự nhiễu, nên Kosambi, ở khoảng 35 đơn vị bản đồ, là con số để tin nơi các trao đổi chéo thật có nhiễu.
 :::
 
 ::: answer exr:g1-09-which-trust
-1. Cặp 0.05: $r$ và $d$ gần bằng nhau ở đó, nên một hàm bản đồ hầu như không thay đổi con số. 2. Kosambi, vì nó tính đến sự nhiễu mạnh. 3. Dùng một hàm bản đồ khi tần số tái tổ hợp lớn, cỡ trên 0.15; với các tần số nhỏ hãy để nguyên nó.
+1. Cặp 0,05: $r$ và $d$ gần bằng nhau ở đó, nên một hàm bản đồ hầu như không thay đổi con số. 2. Kosambi, vì nó tính đến sự nhiễu mạnh. 3. Dùng một hàm bản đồ khi tần số tái tổ hợp lớn, cỡ trên 0,15; với các tần số nhỏ hãy để nguyên nó.
 :::
 
 ::: solution exr:g1-09-which-trust
 1. Ở $r = 0.05$ các gene gần, ít trao đổi chéo bội giấu trong phép đếm, và $r$ cùng $d$ gần như như nhau. Một hàm bản đồ dịch con số đi một chút xíu, nên việc áp dụng một cái hầu như không quan trọng.
 2. Ở $r = 0.35$ các trao đổi chéo bội là thường. Vì sự nhiễu mạnh ở đây, Kosambi, vốn cài sự nhiễu vào, cho khoảng cách gần sự thật hơn; Haldane, vốn giả thiết không có, đặt các gene quá xa.
-3. Một hàm bản đồ đáng dùng chỉ khi tần số tái tổ hợp đủ lớn để các trao đổi chéo bị giấu cắn, cỡ trên 0.15. Dưới mức đó, hãy dựng từ tần số thô; trên mức đó, hãy hiệu chỉnh, và ưu tiên Kosambi nơi sự nhiễu được biết là mạnh.
+3. Một hàm bản đồ đáng dùng chỉ khi tần số tái tổ hợp đủ lớn để các trao đổi chéo bị giấu cắn, cỡ trên 0,15. Dưới mức đó, hãy dựng từ tần số thô; trên mức đó, hãy hiệu chỉnh, và ưu tiên Kosambi nơi sự nhiễu được biết là mạnh.
 :::
 
 ::: hint exr:g1-09-derive-outer
@@ -163,7 +163,7 @@ Hãy nghĩ các trao đổi chéo giữa hai gene như một phép đếm có th
 
 ::: solution exr:g1-09-half-ceiling
 1. Một giao tử là bố mẹ đối với hai gene trừ khi mẩu giữa chúng bị đổi chỗ một số lẻ lần. Một trao đổi chéo đổi chỗ hai đầu, cho một thể tái tổ hợp; một trao đổi chéo thứ hai đổi chúng về, cho một thể bố mẹ; một cái thứ ba cho một thể tái tổ hợp lần nữa. Nên một phép đếm lẻ trao đổi chéo tạo một thể tái tổ hợp và một phép đếm chẵn tạo một thể bố mẹ.
-2. Các gene càng xa nhau, càng nhiều trao đổi chéo rơi vào giữa chúng, và với một phép đếm lớn thì cơ hội của một tổng lẻ cùng cơ hội của một tổng chẵn mỗi cái tiến đến một nửa. Phần tái tổ hợp là cơ hội của một tổng lẻ, nên nó tiến đến 0.5 và leo không cao hơn.
+2. Các gene càng xa nhau, càng nhiều trao đổi chéo rơi vào giữa chúng, và với một phép đếm lớn thì cơ hội của một tổng lẻ cùng cơ hội của một tổng chẵn mỗi cái tiến đến một nửa. Phần tái tổ hợp là cơ hội của một tổng lẻ, nên nó tiến đến 0,5 và leo không cao hơn.
 3. Trong dạng Haldane $r = \tfrac{1}{2}(1 - e^{-2d})$, khi $d$ lớn lên $e^{-2d}$ rơi về không và $r$ tăng lên $\tfrac{1}{2}$. Với $d$ nhỏ, $e^{-2d} \approx 1 - 2d$, nên $r \approx \tfrac{1}{2}(2d) = d$, đường thẳng gần gốc. Để nghịch đảo, viết $2r = 1 - e^{-2d}$, nên $e^{-2d} = 1 - 2r$, và lấy logarit cho $-2d = \ln(1 - 2r)$, tức là $d = -\tfrac{1}{2}\ln(1 - 2r)$.
 :::
 

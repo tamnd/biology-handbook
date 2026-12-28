@@ -10,7 +10,7 @@ Một người đang nghỉ tiêu khoảng 100 oát. Nó đi về đâu? Không 
 
 Hai cách đặt câu hỏi cho hai bức tranh khác nhau, và bạn cần cả hai. Cái thứ nhất là phần của tổng: mỗi cơ quan chiếm bao nhiêu trong 100 oát. Cái thứ hai là công suất cho mỗi kilôgam của chính cơ quan đó, cùng phép đo theo mỗi kilôgam của @sec:power-per-kilogram nhưng giờ theo từng cơ quan. Một cơ quan có thể lớn trong một bức tranh và nhỏ trong bức kia. @fig:f1-10-organs vẽ cả hai.
 
-Lấy bộ não trước, vì nó trả lời dự đoán. Bộ não nặng khoảng 1.4 kilôgam, chừng một phần năm mươi của một cơ thể 70 kilôgam, khoảng 2 phần trăm. Thế mà nó đốt khoảng một phần năm công suất nghỉ, gần 20 oát [@elia1992]. Nó tốn kém không tương xứng chút nào với trọng lượng của nó.
+Lấy bộ não trước, vì nó trả lời dự đoán. Bộ não nặng khoảng 1,4 kilôgam, chừng một phần năm mươi của một cơ thể 70 kilôgam, khoảng 2 phần trăm. Thế mà nó đốt khoảng một phần năm công suất nghỉ, gần 20 oát [@elia1992]. Nó tốn kém không tương xứng chút nào với trọng lượng của nó.
 
 ::: estimate est:f1-10-brain (Bộ não tốn công suất bao nhiêu?)
 Bộ não có khối lượng khoảng $m = \qty{1.4}{kg}$ và đốt ở khoảng $\qty{12}{W/kg}$ [@elia1992]. Công suất của nó là

@@ -73,7 +73,7 @@ Với đường thẳng cây con $\hat{y} = 1.5 + 2.5 x$ được khớp với c
 :::
 
 ::: exercise exr:f4-14-estimate-slope {level=2 kind=estimation}
-Một biểu đồ phân tán của tốc độ chạy của một con thằn lằn tính bằng mét mỗi giây theo nhiệt độ cơ thể của nó tính bằng độ C cho thấy một đám điểm chặt đi lên. Ở 20 độ đám điểm nằm gần 0.5 mét mỗi giây, và ở 35 độ nó nằm gần 2.0.
+Một biểu đồ phân tán của tốc độ chạy của một con thằn lằn tính bằng mét mỗi giây theo nhiệt độ cơ thể của nó tính bằng độ C cho thấy một đám điểm chặt đi lên. Ở 20 độ đám điểm nằm gần 0,5 mét mỗi giây, và ở 35 độ nó nằm gần 2,0.
 
 1. Ước lượng độ dốc của đường thẳng tính bằng mét mỗi giây cho mỗi độ.
 2. Ước lượng tung độ gốc bằng cách đọc đường thẳng lùi về 0 độ.

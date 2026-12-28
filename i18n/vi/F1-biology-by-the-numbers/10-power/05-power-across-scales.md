@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Tới đây chương vẫn ở với con người. Giờ mang một phép đo, công suất cho mỗi kilôgam, qua dải của sự sống, từ một con chuột chù nặng vài gam tới một con voi nặng bốn tấn. Hai sự thật hiện ra, và chúng kéo về hai hướng ngược nhau. Tổng công suất tăng khi con vật lớn hơn, vì có nhiều phần của nó hơn. Nhưng công suất cho mỗi kilôgam giảm khi con vật lớn hơn, nên một gam của con vật lớn mát hơn một gam của con vật nhỏ. Sự thật thứ nhất hiển nhiên. Sự thật thứ hai là cái sâu, và nó định hình cách mỗi con vật phải sống.
 
-Đặt số vào đó. Một con chuột khoảng 25 gam nghỉ ở khoảng 0.2 oát, tức là khoảng 8 oát một kilôgam. Một người 70 kilôgam nghỉ ở khoảng 100 oát, tức là khoảng 1.4 oát một kilôgam. Một con voi 4 tấn nghỉ ở hơn một nghìn oát xa, nhưng chỉ khoảng 0.4 oát một kilôgam.
+Đặt số vào đó. Một con chuột khoảng 25 gam nghỉ ở khoảng 0,2 oát, tức là khoảng 8 oát một kilôgam. Một người 70 kilôgam nghỉ ở khoảng 100 oát, tức là khoảng 1,4 oát một kilôgam. Một con voi 4 tấn nghỉ ở hơn một nghìn oát xa, nhưng chỉ khoảng 0,4 oát một kilôgam.
 
 ::: estimate est:f1-10-mouse-vs-elephant (Một gam chuột có cháy nhanh hơn một gam voi không?)
 Một con chuột $m = \qty{0.025}{kg}$ nghỉ ở khoảng $\qty{8}{W/kg}$, nên tổng công suất của nó là

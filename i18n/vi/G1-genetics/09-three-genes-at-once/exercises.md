@@ -66,7 +66,7 @@ Vẫn với phép lai của @exr:g1-09-full.
 :::
 
 ::: exercise exr:g1-09-map-functions-calc {level=2 kind=computation}
-Một phép lai hai gene cho một tần số tái tổ hợp 0.30.
+Một phép lai hai gene cho một tần số tái tổ hợp 0,30.
 
 1. Đọc như một khoảng cách thô, đó là bao nhiêu đơn vị bản đồ?
 2. Đưa nó qua hàm Haldane $d = -\tfrac{1}{2}\ln(1 - 2r)$. Cho khoảng cách tính bằng đơn vị bản đồ.
@@ -74,7 +74,7 @@ Một phép lai hai gene cho một tần số tái tổ hợp 0.30.
 :::
 
 ::: exercise exr:g1-09-which-trust {level=2 kind=context}
-Hai gene cho một tần số tái tổ hợp 0.05, và hai gene khác cho 0.35. Bạn biết sự nhiễu ở sinh vật này mạnh trên các khoảng cách trung bình.
+Hai gene cho một tần số tái tổ hợp 0,05, và hai gene khác cho 0,35. Bạn biết sự nhiễu ở sinh vật này mạnh trên các khoảng cách trung bình.
 
 1. Với cặp nào thì việc áp dụng một hàm bản đồ hầu như không quan trọng, và vì sao?
 2. Với cặp kia, Haldane hay Kosambi sẽ cho khoảng cách mà bạn tin hơn? Hãy nói vì sao.
@@ -93,7 +93,7 @@ Ba gene nằm theo thứ tự $a$, $c$, $b$. Khoảng I có tần số tái tổ
 Một giao tử là tái tổ hợp đối với hai gene chỉ khi một số lẻ trao đổi chéo rơi vào giữa chúng.
 
 1. Hãy giải thích vì sao một trao đổi chéo tạo một thể tái tổ hợp, hai tạo một thể bố mẹ, ba tạo một thể tái tổ hợp, và cứ thế.
-2. Khi hai gene đi xa nhau, số trao đổi chéo giữa chúng lớn lên, và cơ hội của một số lẻ cùng cơ hội của một số chẵn đều tiến về một nửa. Hãy dùng điều này để nói vì sao tần số tái tổ hợp tiến về 0.5.
+2. Khi hai gene đi xa nhau, số trao đổi chéo giữa chúng lớn lên, và cơ hội của một số lẻ cùng cơ hội của một số chẵn đều tiến về một nửa. Hãy dùng điều này để nói vì sao tần số tái tổ hợp tiến về 0,5.
 3. Hàm Haldane là $r = \tfrac{1}{2}(1 - e^{-2d})$. Hãy chỉ ra rằng nó cho $r \to 0.5$ khi $d$ lớn lên và $r \approx d$ với $d$ nhỏ, và nghịch đảo nó để được $d$ theo $r$.
 :::
 

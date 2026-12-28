@@ -51,7 +51,7 @@ Năm chặng. Chặng thứ nhất chỉ ra vì sao hai gene là không đủ. C
 
 Hãy viết câu trả lời của bạn cho hai câu hỏi này ra giấy trước khi đọc tiếp, và giữ tờ giấy lại. Một dự đoán sai thì có ích: bạn sẽ biết khoảnh khắc mình đổi ý.
 
-1. Ba gene nằm đâu đó trên một nhiễm sắc thể. Bạn biết ba tần số tái tổ hợp từng đôi: $a$ đến $b$ là khoảng 0.28, $a$ đến $c$ là 0.10, và $c$ đến $b$ là 0.20. Ba gene nằm theo thứ tự nào, và làm sao bạn biết?
-2. Nếu $a$ đến $c$ là 0.10 và $c$ đến $b$ là 0.20, bạn có thể chờ đợi $a$ đến $b$ là 0.30. Nó ra ít hơn một chút, 0.28. Các thể tái tổ hợp thiếu đi đã đi đâu?
+1. Ba gene nằm đâu đó trên một nhiễm sắc thể. Bạn biết ba tần số tái tổ hợp từng đôi: $a$ đến $b$ là khoảng 0,28, $a$ đến $c$ là 0,10, và $c$ đến $b$ là 0,20. Ba gene nằm theo thứ tự nào, và làm sao bạn biết?
+2. Nếu $a$ đến $c$ là 0,10 và $c$ đến $b$ là 0,20, bạn có thể chờ đợi $a$ đến $b$ là 0,30. Nó ra ít hơn một chút, 0,28. Các thể tái tổ hợp thiếu đi đã đi đâu?
 
 @sec:the-trouble-with-two-points và @sec:eight-classes-and-the-order trả lời câu hỏi thứ nhất, và @sec:interference-and-coincidence trả lời câu hỏi thứ hai.

@@ -23,11 +23,11 @@ Chiều cao và khối lượng của cây cùng đi lên. Nhiệt độ không 
 :::
 
 ::: answer chk:f4-14-read-r
-Một $r$ bằng 0.05 là dương nhưng gần không, nên hầu như không có mối liên hệ thẳng theo hướng nào. Một $r$ bằng $-0.8$ là một mối liên hệ mạnh đi xuống: khi phép đo này tăng, phép đo kia giảm, ít tản. Một $r$ bằng 0.9 là một mối liên hệ mạnh đi lên: hai thứ cùng tăng, sát một đường thẳng.
+Một $r$ bằng 0,05 là dương nhưng gần không, nên hầu như không có mối liên hệ thẳng theo hướng nào. Một $r$ bằng $-0.8$ là một mối liên hệ mạnh đi xuống: khi phép đo này tăng, phép đo kia giảm, ít tản. Một $r$ bằng 0,9 là một mối liên hệ mạnh đi lên: hai thứ cùng tăng, sát một đường thẳng.
 :::
 
 ::: answer chk:f4-14-slope-units
-Một độ dốc $-0.9$ nghĩa là mỗi kilôgam khối lượng cơ thể thêm vào đi cùng với nhịp tim lúc nghỉ ít hơn khoảng 0.9 nhịp mỗi phút. Dấu trừ nói mối liên hệ đi xuống: trong phạm vi này, các loài thú nặng hơn có tim đập chậm hơn lúc nghỉ.
+Một độ dốc $-0.9$ nghĩa là mỗi kilôgam khối lượng cơ thể thêm vào đi cùng với nhịp tim lúc nghỉ ít hơn khoảng 0,9 nhịp mỗi phút. Dấu trừ nói mối liên hệ đi xuống: trong phạm vi này, các loài thú nặng hơn có tim đập chậm hơn lúc nghỉ.
 :::
 
 ::: answer chk:f4-14-lurking
@@ -68,11 +68,11 @@ Tại $r = -1$ mọi điểm nằm đúng trên một đường thẳng đi xu�
 :::
 
 ::: answer exr:f4-14-slope-meaning
-1. Mỗi xentimét chiều dài lá thêm vào đi cùng với khoảng 0.4 gam khối lượng nữa. 2. $\hat{y} = -1 + 0.4 \times 10 = 3$ gam. 3. Tung độ gốc là khối lượng mà đường thẳng cho tại chiều dài bằng không, vừa nằm ngoài dữ liệu vừa là một khối lượng âm, và không chiếc lá nào có cái nào trong hai thứ đó.
+1. Mỗi xentimét chiều dài lá thêm vào đi cùng với khoảng 0,4 gam khối lượng nữa. 2. $\hat{y} = -1 + 0.4 \times 10 = 3$ gam. 3. Tung độ gốc là khối lượng mà đường thẳng cho tại chiều dài bằng không, vừa nằm ngoài dữ liệu vừa là một khối lượng âm, và không chiếc lá nào có cái nào trong hai thứ đó.
 :::
 
 ::: solution exr:f4-14-slope-meaning
-Độ dốc là mức thay đổi của phép đo thứ hai cho mỗi đơn vị của phép đo thứ nhất, nên một độ dốc 0.4 nghĩa là thêm 0.4 gam cho mỗi xentimét thêm vào. Tại chiều dài 10 xentimét đường thẳng cho $\hat{y} = -1 + 0.4 \times 10 = 3$ gam. Tung độ gốc $-1$ là độ cao của đường thẳng tại chiều dài bằng không; một chiếc lá dài bằng không không phải là lá thật, và một khối lượng âm không thể đo, nên tung độ gốc chỉ ghim đường thẳng lại và không phải là một khối lượng.
+Độ dốc là mức thay đổi của phép đo thứ hai cho mỗi đơn vị của phép đo thứ nhất, nên một độ dốc 0,4 nghĩa là thêm 0,4 gam cho mỗi xentimét thêm vào. Tại chiều dài 10 xentimét đường thẳng cho $\hat{y} = -1 + 0.4 \times 10 = 3$ gam. Tung độ gốc $-1$ là độ cao của đường thẳng tại chiều dài bằng không; một chiếc lá dài bằng không không phải là lá thật, và một khối lượng âm không thể đo, nên tung độ gốc chỉ ghim đường thẳng lại và không phải là một khối lượng.
 :::
 
 ::: answer exr:f4-14-line-predict
@@ -100,11 +100,11 @@ Các lượng nước $1, 2, 3, 4, 5$ có trung bình 3, nên các độ lệch 
 :::
 
 ::: answer exr:f4-14-fit-line
-1. $b = 25 / 10 = 2.5$ xentimét cho mỗi mililít. 2. $a = 9 - 2.5 \times 3 = 1.5$ xentimét. 3. Đường thẳng là $\hat{y} = 1.5 + 2.5 x$; độ dốc 2.5 nghĩa là mỗi mililít nước thêm vào cho mỗi ngày đi cùng với khoảng 2.5 xentimét chiều cao nữa.
+1. $b = 25 / 10 = 2.5$ xentimét cho mỗi mililít. 2. $a = 9 - 2.5 \times 3 = 1.5$ xentimét. 3. Đường thẳng là $\hat{y} = 1.5 + 2.5 x$; độ dốc 2,5 nghĩa là mỗi mililít nước thêm vào cho mỗi ngày đi cùng với khoảng 2,5 xentimét chiều cao nữa.
 :::
 
 ::: solution exr:f4-14-fit-line
-Độ dốc là tổng các tích theo cặp trên tổng các độ lệch bình phương của phép đo thứ nhất, $b = 25 / 10 = 2.5$. Tung độ gốc đặt độ cao sao cho đường thẳng chạy qua hai trung bình, $a = \bar{y} - b \bar{x} = 9 - 2.5 \times 3 = 1.5$. Vậy đường thẳng là $\hat{y} = 1.5 + 2.5 x$, và độ dốc 2.5 của nó nói chiều cao tăng khoảng 2.5 xentimét cho mỗi mililít nước thêm vào mỗi ngày.
+Độ dốc là tổng các tích theo cặp trên tổng các độ lệch bình phương của phép đo thứ nhất, $b = 25 / 10 = 2.5$. Tung độ gốc đặt độ cao sao cho đường thẳng chạy qua hai trung bình, $a = \bar{y} - b \bar{x} = 9 - 2.5 \times 3 = 1.5$. Vậy đường thẳng là $\hat{y} = 1.5 + 2.5 x$, và độ dốc 2,5 của nó nói chiều cao tăng khoảng 2,5 xentimét cho mỗi mililít nước thêm vào mỗi ngày.
 :::
 
 ::: answer exr:f4-14-residuals

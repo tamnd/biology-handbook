@@ -45,9 +45,9 @@ Ba allele lặn có tần số $q = 0.1$, $q = 0.01$ và $q = 0.001$. Lấy $p =
 
 | $q$ | bị ảnh hưởng $q^2$ | cá thể mang $2pq$ | cá thể mang trên mỗi người bị ảnh hưởng |
 | --- | --- | --- | --- |
-| 0.1 | ? | ? | ? |
-| 0.01 | ? | ? | ? |
-| 0.001 | ? | ? | ? |
+| 0,1 | ? | ? | ? |
+| 0,01 | ? | ? | ? |
+| 0,001 | ? | ? | ? |
 
 1. Hãy điền ba cột.
 2. Số cá thể mang trên mỗi người bị ảnh hưởng xảy ra chuyện gì khi allele trở nên hiếm hơn?

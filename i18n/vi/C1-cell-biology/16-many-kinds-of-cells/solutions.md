@@ -123,7 +123,7 @@ Rộng nhất trước: trứng đã thụ tinh là toàn năng, vì nó tạo c
 :::
 
 ::: answer exr:per-year
-Chuột 21, mèo 6.3, khỉ 2.1, người 1.3 mỗi năm; nhịp giảm khi con vật lớn hơn và sống lâu hơn.
+Chuột 21, mèo 6,3, khỉ 2,1, người 1,3 mỗi năm; nhịp giảm khi con vật lớn hơn và sống lâu hơn.
 :::
 
 ::: solution exr:per-year
@@ -133,7 +133,7 @@ Chuột 21, mèo 6.3, khỉ 2.1, người 1.3 mỗi năm; nhịp giảm khi con 
 :::
 
 ::: answer exr:red-cells
-Khoảng 3.4 triệu tế bào máu một giây; khoảng \qty{2.5e13}{} hồng cầu, sống khoảng 85 ngày.
+Khoảng 3,4 triệu tế bào máu một giây; khoảng \qty{2.5e13}{} hồng cầu, sống khoảng 85 ngày.
 :::
 
 ::: solution exr:red-cells

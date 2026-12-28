@@ -170,7 +170,7 @@ Một dòng thuần chủng là một họ hàng đều là hậu duệ, qua t�
 :::
 
 ::: solution exr:read-the-selection
-1. Bên trong dòng thuần chủng, đời con gieo-từ-hạt-nặng và gieo-từ-hạt-nhẹ có trung bình 40.2 và 39.8, gần như nhau, nên chọn lọc không dịch chuyển gì. Trong toàn hỗn hợp, đời con gieo-từ-hạt-nặng trung bình 45.1 so với 40.0 cho tất cả các hạt, nên chọn lọc dịch chuyển trung bình lên.
+1. Bên trong dòng thuần chủng, đời con gieo-từ-hạt-nặng và gieo-từ-hạt-nhẹ có trung bình 40,2 và 39,8, gần như nhau, nên chọn lọc không dịch chuyển gì. Trong toàn hỗn hợp, đời con gieo-từ-hạt-nặng trung bình 45,1 so với 40,0 cho tất cả các hạt, nên chọn lọc dịch chuyển trung bình lên.
 2. Chọn lọc chỉ có thể phân loại biến dị di truyền. Hỗn hợp chứa nhiều dòng với các kiểu gene khác nhau, nên những hạt đậu nặng nhất thuộc về các dòng nặng hơn, và gieo chúng gom các dòng đó lại. Bên trong một dòng, mọi cây có cùng kiểu gene, nên không có biến dị di truyền nào để chọn lọc phân loại.
 3. Kết quả của dòng thuần chủng cho thấy độ trải của các trọng lượng bên trong một dòng đơn lẻ không di truyền. Nó được tạo lại mới mỗi thế hệ bởi các điều kiện, đó là lí do vì sao chọn lọc trên nó không thay đổi gì.
 :::
@@ -186,7 +186,7 @@ Một dòng thuần chủng là một họ hàng đều là hậu duệ, qua t�
 :::
 
 ::: answer exr:bean-numbers
-1. Trung bình 13.4 mm, khoảng 5 mm. 2. Chủ yếu là khác biệt thật. 3. Không; một cái thước không thể tách di truyền khỏi điều kiện.
+1. Trung bình 13,4 mm, khoảng 5 mm. 2. Chủ yếu là khác biệt thật. 3. Không; một cái thước không thể tách di truyền khỏi điều kiện.
 :::
 
 ::: solution exr:bean-numbers

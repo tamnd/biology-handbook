@@ -33,7 +33,7 @@ Một phân tích phương sai cho một tổng bình phương giữa nhóm bằ
 :::
 
 ::: exercise exr:f4-13-read-f-values {level=1 kind=context}
-Ba nghiên cứu báo các thống kê F bằng 0.9, 4.0 và 30.0, mỗi cái trên cùng bậc tự do.
+Ba nghiên cứu báo các thống kê F bằng 0,9, 4,0 và 30,0, mỗi cái trên cùng bậc tự do.
 
 1. Giá trị nào gần nhất với cái bạn mong đợi khi các nhóm thật ra giống nhau, và vì sao?
 2. Giá trị nào cho dấu hiệu mạnh nhất rằng các nhóm khác nhau?
@@ -41,7 +41,7 @@ Ba nghiên cứu báo các thống kê F bằng 0.9, 4.0 và 30.0, mỗi cái tr
 :::
 
 ::: exercise exr:f4-13-which-is-bigger {level=1 kind=data}
-Một đồ thị dải cho thấy ba nhóm sáu cây mỗi nhóm. Ba trung bình nhóm ngồi ở 10, 11 và 10.5 xentimét. Trong mỗi nhóm các cây chạy qua khoảng 6 xentimét.
+Một đồ thị dải cho thấy ba nhóm sáu cây mỗi nhóm. Ba trung bình nhóm ngồi ở 10, 11 và 10,5 xentimét. Trong mỗi nhóm các cây chạy qua khoảng 6 xentimét.
 
 1. Gọi tên độ trải giữa nhóm và độ trải trong nhóm trong bức tranh này.
 2. Nói trong hai cái cái nào lớn hơn.
@@ -73,7 +73,7 @@ Ba nhóm bốn cây cho các chiều cao sau tính bằng xentimét. Nhóm 1: 4,
 :::
 
 ::: exercise exr:f4-13-interpret-report {level=2 kind=context}
-Một bài báo viết: bốn chế độ ăn khác nhau về khối lượng tăng trung bình, F bằng 8.5 trên 3 và 36 bậc tự do, p dưới 0.001.
+Một bài báo viết: bốn chế độ ăn khác nhau về khối lượng tăng trung bình, F bằng 8,5 trên 3 và 36 bậc tự do, p dưới 0,001.
 
 1. Dòng đó ngụ ý bao nhiêu nhóm và bao nhiêu con vật tất cả?
 2. Nói bằng lời giản dị kết quả có bảo người đọc gì.

@@ -12,7 +12,7 @@ reviewed_by: ""
 1. Phương sai đo các giá trị tản quanh trung bình của chúng xa đến đâu. Bạn lấy độ lệch của mỗi giá trị so với trung bình, bình phương lên, cộng các bình phương, và chia cho một ít hơn số đếm.
 2. Một giá trị p nhỏ nói kết quả sẽ hiếm nếu các nhóm thật ra giống nhau, nên nó là bằng chứng rằng chúng không phải vậy.
 3. Phép thử t cân khác biệt giữa hai trung bình nhóm với độ trải trong các nhóm.
-4. Cơ hội không có mặt sấp trong hai lần gieo là $0.95 \times 0.95 = 0.9025$, khoảng 0.90.
+4. Cơ hội không có mặt sấp trong hai lần gieo là $0.95 \times 0.95 = 0.9025$, khoảng 0,90.
 5. $0.95 \times 0.95 = 0.9025$.
 :::
 
@@ -27,7 +27,7 @@ Năm nhóm làm thành $5 \times 4 / 2 = 10$ cặp, nên có mười phép thử
 :::
 
 ::: answer chk:f4-13-read-f
-Một F bằng 1.1 là gần một, nên các nhóm trông không tản hơn mức biến thiên trong nhóm do tình cờ sẽ làm, và có ít dấu hiệu của một khác biệt thật. Một F bằng 9.0 là trên hẳn một, nên các nhóm cách xa nhau hơn biến thiên trong nhóm giải thích nổi, một dấu hiệu mạnh rằng chúng khác nhau.
+Một F bằng 1,1 là gần một, nên các nhóm trông không tản hơn mức biến thiên trong nhóm do tình cờ sẽ làm, và có ít dấu hiệu của một khác biệt thật. Một F bằng 9,0 là trên hẳn một, nên các nhóm cách xa nhau hơn biến thiên trong nhóm giải thích nổi, một dấu hiệu mạnh rằng chúng khác nhau.
 :::
 
 ::: answer chk:f4-13-count-df
@@ -76,15 +76,15 @@ Một trung bình bình phương là một tổng bình phương trên bậc t�
 :::
 
 ::: answer exr:f4-13-read-f-values
-1. Giá trị 0.9 gần một nhất, cái bạn mong đợi khi không có khác biệt thật. 2. Giá trị 30.0 cho dấu hiệu mạnh nhất của một khác biệt. 3. Một F dưới một nghĩa là độ trải giữa nhóm nhỏ hơn độ trải trong nhóm, cái không là bằng chứng gì của một khác biệt.
+1. Giá trị 0,9 gần một nhất, cái bạn mong đợi khi không có khác biệt thật. 2. Giá trị 30,0 cho dấu hiệu mạnh nhất của một khác biệt. 3. Một F dưới một nghĩa là độ trải giữa nhóm nhỏ hơn độ trải trong nhóm, cái không là bằng chứng gì của một khác biệt.
 :::
 
 ::: solution exr:f4-13-read-f-values
-1. Không có tác động của phân hai độ trải cỡ bằng nhau, nên F cỡ một; 0.9 là giá trị gần cái đó nhất. 2. F lớn hơn ngồi xa hơn ngoài đuôi phải, nên 30.0 là dấu hiệu mạnh nhất rằng các nhóm khác nhau. 3. Một F dưới một nói các trung bình nhóm còn gần nhau hơn mức biến thiên trong nhóm tự nó sẽ tản chúng, nên không có gì ở đó để gọi là một khác biệt.
+1. Không có tác động của phân hai độ trải cỡ bằng nhau, nên F cỡ một; 0,9 là giá trị gần cái đó nhất. 2. F lớn hơn ngồi xa hơn ngoài đuôi phải, nên 30,0 là dấu hiệu mạnh nhất rằng các nhóm khác nhau. 3. Một F dưới một nói các trung bình nhóm còn gần nhau hơn mức biến thiên trong nhóm tự nó sẽ tản chúng, nên không có gì ở đó để gọi là một khác biệt.
 :::
 
 ::: answer exr:f4-13-which-is-bigger
-1. Độ trải giữa nhóm là độ tản của ba trung bình, 10, 11 và 10.5; độ trải trong nhóm là độ tản bên trong một nhóm, khoảng 6 xentimét. 2. Độ trải trong nhóm lớn hơn. 3. Thống kê F sẽ gần một, vì các trung bình ngồi trong bề rộng của độ tản trong nhóm.
+1. Độ trải giữa nhóm là độ tản của ba trung bình, 10, 11 và 10,5; độ trải trong nhóm là độ tản bên trong một nhóm, khoảng 6 xentimét. 2. Độ trải trong nhóm lớn hơn. 3. Thống kê F sẽ gần một, vì các trung bình ngồi trong bề rộng của độ tản trong nhóm.
 :::
 
 ::: solution exr:f4-13-which-is-bigger
@@ -96,7 +96,7 @@ Ba trung bình chạy qua chỉ 1 xentimét, từ 10 đến 11, trong khi các c
 :::
 
 ::: solution exr:f4-13-false-alarm-four
-Mỗi phép thử lặng với cơ hội 0.95 và các phép thử tách rời nhau, nên cả sáu lặng với cơ hội $0.95^6 = 0.74$, và ít nhất một kêu khác biệt với cơ hội $1 - 0.74 = 0.26$. Giữa ba nhóm chỉ có ba cặp, nên cả ba lặng với cơ hội $0.95^3 = 0.86$ và rủi ro một báo động giả là $1 - 0.86 = 0.14$. Ít nhóm hơn nghĩa là ít cặp hơn và một đống cơ hội nhỏ hơn, nên rủi ro giảm.
+Mỗi phép thử lặng với cơ hội 0,95 và các phép thử tách rời nhau, nên cả sáu lặng với cơ hội $0.95^6 = 0.74$, và ít nhất một kêu khác biệt với cơ hội $1 - 0.74 = 0.26$. Giữa ba nhóm chỉ có ba cặp, nên cả ba lặng với cơ hội $0.95^3 = 0.86$ và rủi ro một báo động giả là $1 - 0.86 = 0.14$. Ít nhóm hơn nghĩa là ít cặp hơn và một đống cơ hội nhỏ hơn, nên rủi ro giảm.
 :::
 
 ::: answer exr:f4-13-bonferroni-level
@@ -112,7 +112,7 @@ Các trung bình là 5, 8 và 11, và trung bình chung là 8. Tổng bình phư
 :::
 
 ::: solution exr:f4-13-full-anova
-Nhóm 1 có trung bình 5, nhóm 2 trung bình 8, nhóm 3 trung bình 11, và trung bình chung của cả mười hai là 8. Trong mỗi nhóm bốn độ lệch là $-1, 0, 1, 0$, bình phương và cộng thành 2 mỗi nhóm, nên tổng bình phương trong nhóm là $3 \times 2 = 6$ trên $12 - 3 = 9$ bậc tự do, một trung bình bình phương khoảng 0.67. Các trung bình nhóm lệch khỏi trung bình chung các lượng $-3, 0$ và $3$, nên tổng bình phương giữa nhóm là $4 \times (9 + 0 + 9) = 72$ trên $3 - 1 = 2$ bậc tự do, một trung bình bình phương 36. Thống kê F là $36 / 0.67 = 54$, xa trên một, nên ba nhóm khác nhau nhiều hơn biến thiên trong nhóm giải thích nổi.
+Nhóm 1 có trung bình 5, nhóm 2 trung bình 8, nhóm 3 trung bình 11, và trung bình chung của cả mười hai là 8. Trong mỗi nhóm bốn độ lệch là $-1, 0, 1, 0$, bình phương và cộng thành 2 mỗi nhóm, nên tổng bình phương trong nhóm là $3 \times 2 = 6$ trên $12 - 3 = 9$ bậc tự do, một trung bình bình phương khoảng 0,67. Các trung bình nhóm lệch khỏi trung bình chung các lượng $-3, 0$ và $3$, nên tổng bình phương giữa nhóm là $4 \times (9 + 0 + 9) = 72$ trên $3 - 1 = 2$ bậc tự do, một trung bình bình phương 36. Thống kê F là $36 / 0.67 = 54$, xa trên một, nên ba nhóm khác nhau nhiều hơn biến thiên trong nhóm giải thích nổi.
 :::
 
 ::: answer exr:f4-13-interpret-report

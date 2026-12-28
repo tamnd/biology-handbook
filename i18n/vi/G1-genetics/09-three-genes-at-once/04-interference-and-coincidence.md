@@ -8,9 +8,9 @@ reviewed_by: ""
 
 Quay lại khoảng chênh từ phần trước. Bản đồ, dựng từng khoảng một, đặt $a$ và $b$ cách nhau 30 đơn vị bản đồ. Vậy mà nếu bạn đo $a$ và $b$ như một đôi, đếm mỗi đời con mà các allele $a$ và $b$ của nó đã tách ra, bạn ra ít hơn. Các thể tái tổ hợp đối với $a$ và $b$ là bốn lớp trao đổi chéo đơn, vì một trao đổi chéo đơn ở một trong hai khoảng tách hai gene ngoài. Các trao đổi chéo kép không nằm trong số đó: một trao đổi chéo ở cả hai khoảng đưa $a$ và $b$ trở lại với nhau theo cách ghép đôi bố mẹ. Vậy
 $$ r_{ab} = \frac{46 + 42 + 95 + 93}{1000} = \frac{276}{1000} = 0.276, $$
-tức là 27.6 đơn vị bản đồ, thiếu 30. Các trao đổi chéo kép đã biến mất khỏi phép đếm hai gene. Đó là bài học thứ nhất: một khoảng cách hai gene giữa các gene xa luôn thiếu một chút, vì các trao đổi chéo kép giấu mình bên trong các lớp bố mẹ. Cộng các khoảng ngắn của một phép lai ba điểm thu lại chúng, và đó là lý do một bản đồ dựng từ các khoảng ngắn là bản đồ đúng hơn.
+tức là 27,6 đơn vị bản đồ, thiếu 30. Các trao đổi chéo kép đã biến mất khỏi phép đếm hai gene. Đó là bài học thứ nhất: một khoảng cách hai gene giữa các gene xa luôn thiếu một chút, vì các trao đổi chéo kép giấu mình bên trong các lớp bố mẹ. Cộng các khoảng ngắn của một phép lai ba điểm thu lại chúng, và đó là lý do một bản đồ dựng từ các khoảng ngắn là bản đồ đúng hơn.
 
-Bây giờ câu hỏi sâu hơn. Phải có bao nhiêu trao đổi chéo kép? Nếu một trao đổi chéo ở khoảng I không ảnh hưởng gì đến việc có một trao đổi chéo ở khoảng II, hai cái sẽ là các biến cố độc lập, và xác suất của cả hai sẽ là tích của hai xác suất riêng. Khoảng I có tần số tái tổ hợp 0.10 và khoảng II có 0.20, nên phần trao đổi chéo kép chờ đợi sẽ là
+Bây giờ câu hỏi sâu hơn. Phải có bao nhiêu trao đổi chéo kép? Nếu một trao đổi chéo ở khoảng I không ảnh hưởng gì đến việc có một trao đổi chéo ở khoảng II, hai cái sẽ là các biến cố độc lập, và xác suất của cả hai sẽ là tích của hai xác suất riêng. Khoảng I có tần số tái tổ hợp 0,10 và khoảng II có 0,20, nên phần trao đổi chéo kép chờ đợi sẽ là
 $$ 0.10 \times 0.20 = 0.02, $$
 tức là 20 đời con trong 1000. Nhưng ta chỉ đếm được 12. Có ít trao đổi chéo kép hơn so với độc lập tiên đoán. Một trao đổi chéo ở một khoảng đã làm cho một trao đổi chéo thứ hai ở khoảng bên cạnh ít khả năng hơn. Đây là sự nhiễu.
 
@@ -28,7 +28,7 @@ Số chờ đợi là tích của hai tần số tái tổ hợp khoảng, nhân
 
 Hãy làm cho phép lai của ta. Số trao đổi chéo kép chờ đợi là $0.10 \times 0.20 \times 1000 = 20$, và ta quan sát được 12, nên
 $$ c = \frac{12}{20} = 0.6, $$
-và sự nhiễu là $1 - c = 0.4$. Đọc thành lời: chỉ 60 phần trăm số trao đổi chéo kép mà độc lập sẽ cho thì có xuất hiện, nên một trao đổi chéo thứ nhất đã loại bỏ 40 phần trăm số trao đổi chéo thứ hai ở khoảng kế tiếp. Điều này cũng buộc các con số lại với nhau. Các trao đổi chéo kép thiếu đi là khoảng chênh giữa 30 và 27.6: khoảng cách hai gene là $r_{ab} = r_{1} + r_{2} - 2 c\, r_{1} r_{2} = 0.10 + 0.20 - 2(0.6)(0.02) = 0.276$, vì mỗi trao đổi chéo kép bị mất hai lần, một lần từ phép đếm thể tái tổ hợp của mỗi khoảng.
+và sự nhiễu là $1 - c = 0.4$. Đọc thành lời: chỉ 60 phần trăm số trao đổi chéo kép mà độc lập sẽ cho thì có xuất hiện, nên một trao đổi chéo thứ nhất đã loại bỏ 40 phần trăm số trao đổi chéo thứ hai ở khoảng kế tiếp. Điều này cũng buộc các con số lại với nhau. Các trao đổi chéo kép thiếu đi là khoảng chênh giữa 30 và 27,6: khoảng cách hai gene là $r_{ab} = r_{1} + r_{2} - 2 c\, r_{1} r_{2} = 0.10 + 0.20 - 2(0.6)(0.02) = 0.276$, vì mỗi trao đổi chéo kép bị mất hai lần, một lần từ phép đếm thể tái tổ hợp của mỗi khoảng.
 
 ::: evidence ev:g1-09-fewer-doubles (Các trao đổi chéo có độc lập không, hay một cái chặn cái kia?)
 *Câu hỏi.* Nếu các trao đổi chéo rơi độc lập dọc theo nhiễm sắc thể, phần trao đổi chéo kép sẽ là tích của hai tần số khoảng. Có đúng vậy không?

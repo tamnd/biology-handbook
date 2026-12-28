@@ -13,7 +13,7 @@ Một người đang nghỉ tỏa nhiệt ở khoảng 100 oát, công suất c�
 :::
 
 ::: misconception mis:f1-10-sun-brighter (Một kilôgam Mặt Trời hẳn phải cháy sáng hơn một kilôgam người nhiều)
-Ngược lại. Một kilôgam Mặt Trời tỏa khoảng $2 \times 10^{-4}$ oát, trong khi một kilôgam người đang nghỉ tỏa khoảng 1.4 oát, chừng bảy nghìn lần nhiều hơn [@est:f1-10-sun]. Công suất ra của Mặt Trời mênh mông chỉ vì Mặt Trời mênh mông; so với trọng lượng của nó thì nó là thứ mờ nhất trong chương này. @sec:power-per-kilogram làm phép so sánh.
+Ngược lại. Một kilôgam Mặt Trời tỏa khoảng $2 \times 10^{-4}$ oát, trong khi một kilôgam người đang nghỉ tỏa khoảng 1,4 oát, chừng bảy nghìn lần nhiều hơn [@est:f1-10-sun]. Công suất ra của Mặt Trời mênh mông chỉ vì Mặt Trời mênh mông; so với trọng lượng của nó thì nó là thứ mờ nhất trong chương này. @sec:power-per-kilogram làm phép so sánh.
 :::
 
 ::: misconception mis:f1-10-muscle-biggest (Cơ bắp, là phần lớn nhất của cơ thể, dùng phần lớn nhất công suất nghỉ)
