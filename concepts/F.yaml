@@ -1412,6 +1412,52 @@
     vi: bảng liên hợp
   home: F4/12-counts/03-the-contingency-table
   prerequisites: [proportion]
+- id: scatter-plot
+  term:
+    en: scatter plot
+    vi: biểu đồ phân tán
+  forms:
+    en: [scatter plots]
+  home: F4/14-lines/01-the-scatter-plot
+  prerequisites: [random-sample]
+- id: correlation
+  term:
+    en: correlation
+    vi: tương quan
+  forms:
+    en: [correlation coefficient, correlations]
+  home: F4/14-lines/02-the-correlation-coefficient
+  prerequisites: [scatter-plot, standard-deviation]
+- id: least-squares
+  term:
+    en: least squares
+    vi: bình phương tối thiểu
+  forms:
+    en: [method of least squares]
+  home: F4/14-lines/03-the-least-squares-line
+  prerequisites: [correlation]
+- id: regression-line
+  term:
+    en: regression line
+    vi: đường hồi quy
+  forms:
+    en: [regression lines, fitted line]
+  home: F4/14-lines/03-the-least-squares-line
+  prerequisites: [least-squares]
+- id: lurking-variable
+  term:
+    en: lurking variable
+    vi: biến ẩn
+  forms:
+    en: [lurking variables]
+  home: F4/14-lines/04-correlation-is-not-causation
+  prerequisites: [correlation]
+- id: extrapolation
+  term:
+    en: extrapolation
+    vi: ngoại suy
+  home: F4/14-lines/05-beyond-the-data
+  prerequisites: [regression-line]
 
 # F5 Mathematical Models in Biology
 - id: mathematical-model

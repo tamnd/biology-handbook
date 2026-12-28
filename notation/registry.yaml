@@ -31,7 +31,7 @@ symbols:
       - scope: L2
         meaning: per-capita growth rate
       - scope: F4
-        meaning: correlation coefficient
+        meaning: the correlation coefficient
   - latex: 'J'
     meaning: flux of molecules through an area
     volume: C1
@@ -112,6 +112,22 @@ symbols:
   - latex: '\chi^2'
     macro: '\chi^2'
     meaning: the chi-square statistic, the summed scaled squared gaps between observed and expected counts
+    volume: F4
+  - latex: 'x'
+    meaning: a value of the measurement on the horizontal axis
+    volume: F4
+  - latex: 'y'
+    meaning: a value of the measurement on the vertical axis
+    volume: F4
+  - latex: 'b'
+    meaning: the slope of the least-squares line
+    volume: F4
+  - latex: 'a'
+    meaning: the intercept of the least-squares line
+    volume: F4
+  - latex: '\hat{y}'
+    macro: '\hat{y}'
+    meaning: the fitted value of y on the least-squares line
     volume: F4
 
 #   # Cells and molecules (C1, F2, F5, M1)
