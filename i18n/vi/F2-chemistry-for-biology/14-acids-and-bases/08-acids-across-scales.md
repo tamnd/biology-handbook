@@ -1,7 +1,7 @@
 ---
 title: Qua các thang bậc
 source: content/F2-chemistry-for-biology/14-acids-and-bases/08-acids-across-scales.md
-source_hash: 39576fad
+source_hash: db49a623
 translator: agent:f2-ch14
 reviewed_by: ""
 ---

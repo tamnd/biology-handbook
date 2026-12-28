@@ -1,7 +1,7 @@
 ---
 title: Acid và base
 source: content/F2-chemistry-for-biology/14-acids-and-bases/index.md
-source_hash: de2d0a06
+source_hash: c466ff1a
 translator: agent:f2-ch14
 reviewed_by: ""
 ---
