@@ -1,0 +1,8 @@
+# L5, Chapter 14, fig:l5-14-swap-strip. The swap test in four steps.
+"$3.5$": "$3{,}5$"
+"$2.5$": "$2{,}5$"
+"$-2.5$": "$-2{,}5$"
+"(a)~the real three": "(a)~ba cặp thật"
+"(b)~swap one": "(b)~đổi một cặp"
+"(c)~all eight": "(c)~cả tám cách"
+"(d)~the two ends": "(d)~hai đầu"
