@@ -22,14 +22,14 @@ def py(h):
 
 
 @figure("g1-11-muller-dose", size=(w(0.85), 2.9), aspect="auto",
-        alt="A line chart. The horizontal axis is the dose of X-rays, from zero to the right, with no numbers but an"
-            " arrow and the word dose. The vertical axis is the mutation rate, with an arrow and the words mutation"
-            " rate. A straight line rises from the lower left to the upper right. It does not start at zero on the"
-            " vertical axis: it starts a little above zero, at a short tick marked spontaneous rate, which is where the"
-            " line meets the axis at zero dose. Three dots sit on the line at doses marked one, two and three units, at"
-            " heights roughly one, two and three steps above the spontaneous start, showing that double the dose gives"
-            " double the induced rate. A dashed guide shows the line passing straight through, with no flat stretch"
-            " near the origin, and a label reads no threshold: even a small dose adds some mutations.")
+        alt="A line chart. The horizontal axis is the dose of X-rays, from zero to the right, with an arrow and"
+            " the word dose. The vertical axis is the mutation rate, with an arrow and the words mutation rate."
+            " A straight line rises from the lower left to the upper right. It does not start at zero on the"
+            " vertical axis: it starts a little above zero, at a short tick marked spontaneous rate, which is"
+            " where the line meets the axis at zero dose. Three dots sit on the line at doses marked one, two"
+            " and three units, at heights roughly one, two and three steps above the spontaneous start, showing"
+            " that double the dose gives double the induced rate. The line has no flat stretch near the origin,"
+            " and a label reads no threshold: any dose adds some.")
 def muller_dose(c):
     # axes
     c.segment((OX, OY), (px(3.6), OY), color="ink", width=1.0, arrow="->")
@@ -50,7 +50,5 @@ def muller_dose(c):
         c.tick((px(d), OY), (0, 1))
         c.text((px(d), OY), str(d), pos="below", size="footnotesize", color="mutedtext", math=False)
 
-    # no-threshold guide near the origin
-    c.segment((px(0), py(SPONT)), (px(0), OY), color="muted", width=0.8, dash="dashed")
-    c.text((px(1.5), py(SPONT + 1.5 * SLOPE) + 0.5), "no threshold: any dose adds some",
-           pos="above", size="footnotesize", color="accent")
+    c.text((px(2.3), py(1.0)), "no threshold: any dose adds some",
+           pos="center", size="footnotesize", color="accent")

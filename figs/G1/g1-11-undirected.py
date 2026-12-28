@@ -17,7 +17,8 @@ def ring(n, r, phase=0.0):
 TOP = [ring(3, 0.14, 0.3), ring(4, 0.16, 0.1), ring(3, 0.15, 0.8), ring(4, 0.16, 0.5), ring(3, 0.14, 0.2)]
 
 # bottom: empty, few, few, jackpot (filled cluster), medium
-JACK = [(0.05 * (i % 5 - 2), 0.05 * (i // 5 - 2)) for i in range(25)]
+JACK = [(0.075 * math.sqrt(i + 0.5) * math.cos(2.4 * i), 0.075 * math.sqrt(i + 0.5) * math.sin(2.4 * i))
+        for i in range(40)]
 BOT = [[], ring(2, 0.12, 0.4), ring(3, 0.14, 0.9), JACK, ring(5, 0.17, 0.2)]
 
 
@@ -42,6 +43,6 @@ def undirected(c):
         dish(c, x, ybot, r, dots, colour="ink", dotcol=dc)
     c.text((xs[3], ybot - r - 0.1), "jackpot", pos="below", size="footnotesize", color="accent")
     c.text((xs[0], ybot - r - 0.1), "none", pos="below", size="footnotesize", color="mutedtext")
-    c.text((9.1, ytop), "the real counts", pos="right", size="footnotesize", color="mutedtext")
-    c.text((9.1, ytop - 0.4), "looked like the", pos="right", size="footnotesize", color="mutedtext")
-    c.text((9.1, ytop - 0.8), "bottom row", pos="right", size="footnotesize", color="mutedtext")
+    c.text((9.1, ybot + 0.4), "the real counts", pos="right", size="footnotesize", color="mutedtext")
+    c.text((9.1, ybot), "looked like the", pos="right", size="footnotesize", color="mutedtext")
+    c.text((9.1, ybot - 0.4), "bottom row", pos="right", size="footnotesize", color="mutedtext")

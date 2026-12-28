@@ -31,12 +31,14 @@ def dna_row(c, x0, y, letters, changed=None, colour="ink"):
     If `changed` is an index, that rung's letter is drawn in the accent colour."""
     step = 0.5
     n = len(letters)
-    c.segment((x0 - 0.1, y + 0.28), (x0 + (n - 1) * step + 0.1, y + 0.28), color="muted", width=1.0)
-    c.segment((x0 - 0.1, y - 0.28), (x0 + (n - 1) * step + 0.1, y - 0.28), color="muted", width=1.0)
+    c.segment((x0 - 0.1, y + 0.32), (x0 + (n - 1) * step + 0.1, y + 0.32), color="muted", width=1.0)
+    c.segment((x0 - 0.1, y - 0.32), (x0 + (n - 1) * step + 0.1, y - 0.32), color="muted", width=1.0)
     for i, ch in enumerate(letters):
         lx = x0 + i * step
         rung = "accent" if i == changed else "light"
-        c.segment((lx, y - 0.28), (lx, y + 0.28), color=rung, width=1.0)
+        # the rung is broken round its letter, so that the letter does not stand on a line
+        c.segment((lx, y - 0.32), (lx, y - 0.19), color=rung, width=1.0)
+        c.segment((lx, y + 0.19), (lx, y + 0.32), color=rung, width=1.0)
         c.text((lx, y), ch, pos="center", size="footnotesize",
                color="accent" if i == changed else colour, math=False)
 

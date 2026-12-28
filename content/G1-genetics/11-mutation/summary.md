@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-::: figure fig:g1-11-summary {fig=g1-11-summary width=0.95 alt="Two panels. The left panel, headed mutation aims at a need and marked with a cross, shows an arrow curving from a poison bottle back to a DNA strand, under a line that reads need calls the change. The right panel, headed how mutation really works and marked with a tick, shows three things in a row: a DNA strand with one changed letter labelled a point mutation, a rising dose line labelled a mutagen adds to the rate, and a rising age line labelled the father's years add more. A line below reads: mutation happens on its own, at a rate, without aiming."}
+::: figure fig:g1-11-summary {fig=g1-11-summary width=0.95 alt="Two panels. The left panel, headed mutation aims at a need and marked with a cross, shows an arrow from a dark bottle labelled need to a DNA strand with one changed letter, above a line that reads need calls the change. The right panel, headed how mutation really works and marked with a tick, shows three things, one below the other: a DNA strand with one changed letter labelled a point mutation, a rising dose line labelled a mutagen adds to the rate, and a rising age line labelled the father's years add more. A line below reads: mutation happens on its own, at a rate, without aiming."}
 :::
 
 Mutation is the only source of wholly new [[allele]]s (@sec:where-new-alleles-come-from). A [point mutation]{.idx} is a change in a single letter of DNA (@def:g1-11-point-mutation). A [forward mutation]{.idx} breaks a working gene and a [reverse mutation]{.idx} mends it, and because there are many ways to break a gene and few to mend the one letter, forward rates are the larger (@def:g1-11-forward-mutation, @def:g1-11-reverse-mutation).

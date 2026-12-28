@@ -1,7 +1,7 @@
 ---
 title: Muller và tia X
 source: content/G1-genetics/11-mutation/03-muller-and-the-x-rays.md
-source_hash: dc32e89d
+source_hash: 004690db
 translator: agent:g1-c1-11
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Bài toán của Muller là làm sao đếm được đột biến chút nào. M
 
 Kết quả của Muller làm hai việc một lúc. Nó mở đột biến ra cho thực nghiệm, và nó mang theo một lời cảnh báo về bức xạ vươn xa ra ngoài di truyền học. Ông được trao Giải Nobel năm 1946, khi tác hại của bức xạ lên di truyền trở thành một vấn đề công cộng. Lời cảnh báo dựa trên hình dạng chính xác của liều-đáp, đó là đường bạn phải học đọc. @fig:g1-11-muller-dose vẽ đường ấy.
 
-::: figure fig:g1-11-muller-dose {fig=g1-11-muller-dose width=0.85 alt="Một biểu đồ đường. Trục ngang là liều tia X, từ không về bên phải, không có số mà có một mũi tên và chữ liều. Trục dọc là tần số đột biến, với một mũi tên và các chữ tần số đột biến. Một đường thẳng dâng lên từ dưới trái tới trên phải. Nó không bắt đầu ở không trên trục dọc: nó bắt đầu hơi trên không, tại một vạch ngắn ghi tần số tự phát, là nơi đường gặp trục ở liều không. Ba chấm nằm trên đường tại các liều ghi một, hai và ba đơn vị, ở độ cao xấp xỉ một, hai và ba bậc trên điểm khởi đầu tự phát, cho thấy gấp đôi liều cho gấp đôi tần số cảm ứng. Một đường dẫn nét đứt cho thấy đường đi thẳng qua, không có đoạn phẳng gần gốc, và một nhãn ghi không có ngưỡng: ngay cả một liều nhỏ cũng thêm một ít đột biến."}
+::: figure fig:g1-11-muller-dose {fig=g1-11-muller-dose width=0.85 alt="Một biểu đồ đường. Trục ngang là liều tia X, từ không về bên phải, có một mũi tên và chữ liều. Trục dọc là tần số đột biến, với một mũi tên và các chữ tần số đột biến. Một đường thẳng dâng lên từ dưới trái tới trên phải. Nó không bắt đầu ở không trên trục dọc: nó bắt đầu hơi trên không, tại một vạch ngắn ghi tần số tự phát, là nơi đường gặp trục ở liều không. Ba chấm nằm trên đường tại các liều ghi một, hai và ba đơn vị, ở độ cao xấp xỉ một, hai và ba bậc trên điểm khởi đầu tự phát, cho thấy gấp đôi liều cho gấp đôi tần số cảm ứng. Đường không có đoạn phẳng gần gốc, và một nhãn ghi không ngưỡng: liều nào cũng thêm chút ít."}
 Đường liều-đáp cho tia X, theo Muller và các cộng sự [@muller1927]. Tần số dâng lên tỉ lệ với liều: gấp đôi liều, gấp đôi tần số cảm ứng. Đường gặp trục dọc ở trên không, tại tần số tự phát, vì đột biến xảy ra ngay cả khi không có tia X. Nó không có đoạn phẳng gần gốc, nên không có ngưỡng an toàn. Các con số trên trục ở đây là một minh hoạ dựng sẵn cho hình dạng tuyến tính, không ngưỡng này.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Đo tần số
 source: content/G1-genetics/11-mutation/04-measuring-the-rate.md
-source_hash: 70dfadbb
+source_hash: c200dd91
 translator: agent:g1-c1-11
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Cách thứ hai là gián tiếp, và nó cũ hơn và khôn khéo hơn. Một a
 
 Cách thứ ba trực tiếp nhất trong tất cả, và nó mới. Hãy đọc toàn bộ dãy DNA của một người mẹ, một người cha và con của họ, từng chữ một, và tìm những chữ ở đứa trẻ không khớp với cha mẹ nào. Mỗi chữ như vậy là một đột biến nảy ra mới trong các giao tử đã tạo ra đứa trẻ. Đây là cách tần số được đo ngày nay, và @sec:the-fathers-age theo chi tiết một nghiên cứu như vậy. @fig:g1-11-rate-bar đặt vài tần số đã đo trên mỗi gene cạnh nhau.
 
-::: figure fig:g1-11-rate-bar {fig=g1-11-rate-bar width=0.9 alt="Một biểu đồ cột về tần số đột biến trên mỗi gene mỗi thế hệ cho năm gene người, vẽ trên thang logarit từ một phần mười triệu ở dưới đến một phần mười nghìn ở trên. Các cột, từ cao nhất đến thấp nhất: u xơ thần kinh khoảng một phần mười nghìn; loạn dưỡng cơ Duchenne khoảng một phần mười nghìn; bệnh ưa chảy máu A khoảng ba phần trăm nghìn; loạn sản sụn khoảng một phần trăm nghìn; bệnh Huntington khoảng một phần triệu, cột thấp nhất. Mỗi cột được ghi tên gene và tần số của nó. Một chú thích ghi các tần số khác nhau cỡ trăm lần, phần lớn vì các gene khác nhau về kích cỡ."}
+::: figure fig:g1-11-rate-bar {fig=g1-11-rate-bar width=0.9 alt="Một biểu đồ cột về tần số đột biến trên mỗi gene mỗi thế hệ cho năm gene người, vẽ trên thang logarit từ một phần mười triệu ở dưới đến một phần mười nghìn ở trên. Các cột, từ cao nhất đến thấp nhất: u xơ thần kinh khoảng một phần mười nghìn; loạn dưỡng cơ Duchenne khoảng một phần mười nghìn; bệnh ưa chảy máu A khoảng ba phần trăm nghìn; loạn sản sụn khoảng một phần trăm nghìn; bệnh Huntington khoảng một phần triệu, cột thấp nhất. Mỗi cột được ghi tên gene, và chiều cao đọc theo các vạch nét đứt ở mỗi bước gấp mười. Một chú thích ghi các tần số khác nhau cỡ trăm lần, phần lớn vì các gene khác nhau về kích cỡ."}
 Các tần số đột biến đã đo cho năm gene người, trên mỗi gene mỗi thế hệ, trên thang logarit [@griffiths2020]. Các tần số trải khoảng trăm lần. Một gene lớn là một bia lớn hơn và có xu hướng tới tần số cao hơn; loạn dưỡng cơ Duchenne, từ một trong những gene người lớn nhất, nằm gần đỉnh. Đây là các ước lượng trên mỗi locus kinh điển, và mỗi cái tuỳ thuộc vào gene và vào cách nó được đếm.
 :::
 

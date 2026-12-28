@@ -1,12 +1,12 @@
 ---
 title: Tóm tắt
 source: content/G1-genetics/11-mutation/summary.md
-source_hash: 23e93377
+source_hash: 4f59999b
 translator: agent:g1-c1-11
 reviewed_by: ""
 ---
 
-::: figure fig:g1-11-summary {fig=g1-11-summary width=0.95 alt="Hai khung. Khung bên trái, tiêu đề đột biến nhắm vào một nhu cầu và được đánh dấu bằng một dấu chéo, cho thấy một mũi tên cong từ một chai chất độc trở về một sợi DNA, dưới một dòng ghi nhu cầu gọi ra thay đổi. Khung bên phải, tiêu đề đột biến thật sự hoạt động ra sao và được đánh dấu bằng một dấu tích, cho thấy ba thứ trong một hàng: một sợi DNA với một chữ cái bị đổi ghi một đột biến điểm, một đường liều đang dâng ghi một tác nhân gây đột biến thêm vào tần số, và một đường tuổi đang dâng ghi những năm của người cha thêm vào nhiều hơn. Một dòng bên dưới ghi: đột biến xảy ra tự nó, ở một tần số, không nhắm hướng."}
+::: figure fig:g1-11-summary {fig=g1-11-summary width=0.95 alt="Hai khung. Khung bên trái, tiêu đề đột biến nhắm vào một nhu cầu và được đánh dấu bằng một dấu chéo, cho thấy một mũi tên từ một cái chai tối ghi nhu cầu tới một sợi DNA có một chữ cái bị đổi, phía trên một dòng ghi nhu cầu gọi ra thay đổi. Khung bên phải, tiêu đề đột biến thật sự diễn ra ra sao và được đánh dấu bằng một dấu tích, cho thấy ba thứ, cái này dưới cái kia: một sợi DNA với một chữ cái bị đổi ghi một đột biến điểm, một đường liều đang dâng ghi một tác nhân gây đột biến thêm vào tần số, và một đường tuổi đang dâng ghi những năm của người cha thêm vào nhiều hơn. Một dòng bên dưới ghi: đột biến xảy ra tự nó, ở một tần số, không nhắm hướng."}
 :::
 
 Đột biến là nguồn duy nhất của những [[allele]] hoàn toàn mới (@sec:where-new-alleles-come-from). Một [đột biến điểm]{.idx} là một thay đổi ở một chữ cái đơn lẻ của DNA (@def:g1-11-point-mutation). Một [đột biến thuận]{.idx} phá một gene đang làm việc và một [đột biến nghịch]{.idx} vá nó, và vì có nhiều cách phá một gene và ít cách vá đúng một chữ cái, các tần số thuận là lớn hơn (@def:g1-11-forward-mutation, @def:g1-11-reverse-mutation).

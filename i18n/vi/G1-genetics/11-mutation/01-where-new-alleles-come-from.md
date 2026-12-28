@@ -1,7 +1,7 @@
 ---
 title: Allele mới đến từ đâu
 source: content/G1-genetics/11-mutation/01-where-new-alleles-come-from.md
-source_hash: ca2a1a74
+source_hash: 20022c2d
 translator: agent:g1-c1-11
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Một **đột biến điểm** là một thay đổi ở một base đơn lẻ 
 
 Phần lớn chương này nói về đột biến điểm, vì chúng là vật liệu thô thường gặp của các allele mới và vì tần số của chúng có thể đo được một cách sạch sẽ. Các thay đổi lớn hơn, những đoạn nhiễm sắc thể nguyên vẹn bị dời đi, mất đi hay nhân đôi, là nội dung của Chương 12. Về sau người ta phát hiện cừu chân ngắn của Wright mang một thay đổi như vậy, không phải một sự đổi chỗ một chữ đơn lẻ; nhưng bài học là như nhau ở mọi kích cỡ. Một allele mới là một thay đổi trong DNA vốn không có ở cha mẹ, và nó di truyền được ngay từ lúc nó được tạo ra. @fig:g1-11-point-mutation vẽ một thay đổi một chữ cái và sự đảo ngược của nó.
 
-::: figure fig:g1-11-point-mutation {fig=g1-11-point-mutation width=0.95 alt="Một đoạn DNA ngắn vẽ thành một cái thang với các chữ cái của nó, trong ba hàng. Hàng trên cùng, ghi allele thông thường, đọc dãy A C G T A C. Hàng giữa, ghi một đột biến thuận, cho thấy một mũi tên chỉ vào chữ cái thứ tư, nơi chữ T đã đổi thành G, nên hàng giờ đọc A C G G A C, với chữ bị đổi mang màu nhấn. Hàng dưới cùng, ghi một đột biến nghịch, cho thấy một mũi tên chỉ ngược về đúng chỗ đó, nơi chữ G đã đổi trở lại thành T, trả dãy về A C G T A C. Một dấu ngoặc bên phải ghép hai mũi tên và ghi thuận đi tới allele mới, nghịch đi ngược lại."}
+::: figure fig:g1-11-point-mutation {fig=g1-11-point-mutation width=0.95 alt="Một đoạn DNA ngắn vẽ thành một cái thang với các chữ cái của nó, trong ba hàng. Hàng trên cùng, ghi allele thông thường, đọc dãy A C G T A C. Hàng giữa, ghi một đột biến thuận, cho thấy một mũi tên chỉ vào chữ cái thứ tư, nơi chữ T đã đổi thành G, nên hàng giờ đọc A C G G A C, với chữ bị đổi mang màu nhấn. Hàng dưới cùng, ghi một đột biến nghịch, cho thấy một mũi tên chỉ ngược về đúng chỗ đó, nơi chữ G đã đổi trở lại thành T, trả dãy về A C G T A C. Mũi tên thứ nhất ghi tới allele mới, mũi tên thứ hai ghi trở lại."}
 Một đột biến điểm nhìn gần. Allele thông thường đọc ra một dãy chữ cái. Một đột biến thuận đổi một chữ và tạo một allele mới. Một đột biến nghịch ở cùng chỗ đổi nó trở lại. Các chữ cái ở đây là một minh hoạ dựng sẵn, không phải một gene thật.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Tuổi của cha
 source: content/G1-genetics/11-mutation/05-the-fathers-age.md
-source_hash: 1c06f75b
+source_hash: 6ecec241
 translator: agent:g1-c1-11
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Phần lớn đột biến điểm mới ở một đứa trẻ đến từ ngư
 
 Vì sao là người cha, và vì sao tệ hơn theo tuổi? Câu trả lời nằm ở cách hai loại giao tử được tạo ra, điều Tập C1 mô tả. Một bé gái sinh ra với tất cả trứng của mình đã hình thành; chúng chờ, dừng lại, và không được sao lại nữa. Một bé trai tạo tinh trùng suốt đời, bằng [[mitosis]], một tế bào phân chia lặp đi lặp lại để giữ nguồn cung. Mỗi lần phân chia sao toàn bộ bộ gene, và mỗi bản sao có nguy cơ một lỗi mới. Đến khi một người đàn ông 40 tuổi, dòng tế bào tạo tinh trùng của ông đã phân chia nhiều lần hơn hẳn so với khi ông 20, và mỗi lần phân chia thêm đã cộng vào nguy cơ nhỏ của nó. Các trứng, được sao một lần từ lâu, mang ít thay đổi mới hơn nhiều, và số của chúng không tăng theo tuổi của mẹ. Các đột biến của người cha là cái giá của việc tạo tinh trùng lặp đi lặp lại. @fig:g1-11-fathers-age vẽ sự dâng theo tuổi.
 
-::: figure fig:g1-11-fathers-age {fig=g1-11-fathers-age width=0.85 alt="Một biểu đồ đường. Trục ngang là tuổi của cha tính bằng năm, từ 15 đến 45. Trục dọc là số đột biến điểm mới ở đứa trẻ, từ 0 đến khoảng 80. Một đường thẳng dâng từ dưới trái tới trên phải, với độ dốc khoảng hai đột biến cho mỗi năm tuổi. Vài chấm tản mát sát quanh đường. Hai tuổi được đánh dấu bằng đường dẫn nét đứt: ở tuổi 20 đường ở khoảng 40 đột biến, và ở tuổi 40 nó ở khoảng 80, gấp đôi. Một nhãn trên đường ghi khoảng hai cái nữa cho mỗi năm thêm vào. Một chú thích ghi tuổi của mẹ không đổi con số."}
+::: figure fig:g1-11-fathers-age {fig=g1-11-fathers-age width=0.85 alt="Một biểu đồ đường. Trục ngang là tuổi của cha tính bằng năm, từ 15 đến 45. Trục dọc là số đột biến điểm mới ở đứa trẻ, từ 0 đến khoảng 80. Một đường thẳng dâng từ dưới trái tới trên phải, với độ dốc khoảng hai đột biến cho mỗi năm tuổi. Vài chấm tản mát sát quanh đường. Hai tuổi được đánh dấu bằng đường dẫn nét đứt: ở tuổi 20 đường ở khoảng 40 đột biến, và ở tuổi 40 nó ở khoảng 80, gấp đôi. Một nhãn phía trên đường ghi thêm khoảng hai mỗi năm. Một chú thích ghi tuổi của mẹ không đổi con số."}
 Đột biến điểm mới ở một đứa trẻ theo tuổi của cha, theo Kong và các cộng sự [@kong2012]. Đường dâng khoảng hai đột biến cho mỗi năm thêm vào tuổi của cha. Như đường liều-đáp của Muller, nó thẳng, nên người đọc có thể tiên đoán một điểm từ một điểm khác. Các chấm tản mát quanh đường vì bất kì một đứa trẻ nào cũng là một lần rút đơn lẻ. Các giá trị trục chính xác là một minh hoạ cho khớp tuyến tính của Kong.
 :::
 

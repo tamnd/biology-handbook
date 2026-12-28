@@ -29,13 +29,13 @@ def ytop(rate):
 
 
 @figure("g1-11-rate-bar", size=(w(0.9), 3.2), aspect="auto",
-        alt="A bar chart of mutation rate per gene per generation for five human genes, drawn on a logarithmic scale"
-            " from one in ten million at the bottom to one in ten thousand at the top. The bars, from tallest to"
-            " shortest: neurofibromatosis about one in ten thousand; Duchenne muscular dystrophy about one in ten"
-            " thousand; haemophilia A about three in a hundred thousand; achondroplasia about one in a hundred"
-            " thousand; Huntington disease about one in a million, the shortest bar. Each bar is labelled with its gene"
-            " and its rate. A note reads the rates differ about a hundredfold, mostly because the genes differ in"
-            " size.")
+        alt="A bar chart of mutation rate per gene per generation for five human genes, drawn on a logarithmic"
+            " scale from one in ten million at the bottom to one in ten thousand at the top. The bars, from"
+            " tallest to shortest: neurofibromatosis about one in ten thousand; Duchenne muscular dystrophy"
+            " about one in ten thousand; haemophilia A about three in a hundred thousand; achondroplasia about"
+            " one in a hundred thousand; Huntington disease about one in a million, the shortest bar. Each bar"
+            " is labelled with its gene, and its height is read against dashed lines at each tenfold step. A"
+            " note reads the rates differ about a hundredfold, mostly because the genes differ in size.")
 def rate_bar(c):
     # y gridlines and axis labels
     c.segment((3.0, OY), (3.0, ytop(1e-4) + 0.3), color="ink", width=1.0)
