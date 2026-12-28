@@ -1,5 +1,6 @@
-# F3, Chapter 16, fig:mass-spectrum.
+# F3, Chapter 16, fig:f3-16-mass-spectrum.
 "$\\text{count}/\\%$": "$\\text{số đếm}/\\%$"
-"base peak": "đỉnh gốc"
-"molecular ion, 46": "ion phân tử, 46"
-"gap 46 to 31 is a lost methyl, 15": "khoảng cách 46 tới 31: mất methyl, 15"
+"the base peak, 31": "đỉnh gốc, 31"
+"the molecular\\\\ion, 46": "ion phân tử,\\\\46"
+"a lost methyl group": "mất một nhóm methyl"
+"ethanol": "ethanol"

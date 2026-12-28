@@ -12,7 +12,7 @@ Một sao nghĩa là một bài toán ngắn, và ba sao nghĩa là một dự �
 Một công thức khung là một đường zigzag trơn gồm sáu đường, không có nguyên tử nào khác.
 
 1. Nó có bao nhiêu carbon?
-2. Có bao nhiêu hydro ẩn trên mỗi carbon đầu mạch, và bao nhiêu trên mỗi carbon bên trong?
+2. Có bao nhiêu hydrogen ẩn trên mỗi carbon đầu mạch, và bao nhiêu trên mỗi carbon bên trong?
 3. Cho công thức phân tử của nó.
 :::
 
@@ -21,7 +21,7 @@ Hãy viết phân tử propan-1-ol, $\mathrm{CH_3CH_2CH_2OH}$, trên ba bậc c�
 :::
 
 ::: exercise exr:f3-02-hidden-h {level=1 kind=computation}
-Với mỗi carbon được mô tả, hãy cho số hydro ẩn và quy tắc bạn đã dùng.
+Với mỗi carbon được mô tả, hãy cho số hydrogen ẩn và quy tắc bạn đã dùng.
 
 1. Một carbon với một đường, tới một carbon khác.
 2. Một carbon với hai đường, tới hai carbon khác.
@@ -30,30 +30,30 @@ Với mỗi carbon được mô tả, hãy cho số hydro ẩn và quy tắc b�
 :::
 
 ::: exercise exr:f3-02-shown-or-hidden {level=1 kind=context}
-Hãy nêu một quy tắc duy nhất quyết định một nguyên tử có được vẽ trong công thức khung hay không. Với mỗi điều sau, hãy nói nó được vẽ hay bị ẩn: một carbon trong mạch; một hydro trên carbon đó; oxy của một nhóm $\mathrm{OH}$; hydro của nhóm $\mathrm{OH}$ đó; một điện tích âm trên một oxy.
+Hãy nêu một quy tắc duy nhất quyết định một nguyên tử có được vẽ trong công thức khung hay không. Với mỗi điều sau, hãy nói nó được vẽ hay bị ẩn: một carbon trong mạch; một hydrogen trên carbon đó; oxygen của một nhóm $\mathrm{OH}$; hydrogen của nhóm $\mathrm{OH}$ đó; một điện tích âm trên một oxygen.
 :::
 
 ::: exercise exr:f3-02-benzene-ring {level=1 kind=context}
 Một hình lục giác trơn và một hình lục giác với một vòng tròn bên trong đều có sáu carbon.
 
-1. Cái nào là benzen?
+1. Cái nào là benzene?
 2. Vòng tròn tượng trưng cho điều gì?
-3. Vì sao benzen, $\mathrm{C_6H_6}$, mang một nửa số hydro so với cyclohexan, $\mathrm{C_6H_{12}}$?
+3. Vì sao benzene, $\mathrm{C_6H_6}$, mang một nửa số hydrogen so với cyclohexan, $\mathrm{C_6H_{12}}$?
 :::
 
 ::: exercise exr:f3-02-formula-ethanol {level=2 kind=computation}
 Ethanol được vẽ thành một công thức khung hai carbon kết thúc bằng $\mathrm{OH}$.
 
-1. Đếm các carbon, các hydro ẩn trên mỗi carbon, oxy và hydro của nó.
+1. Đếm các carbon, các hydrogen ẩn trên mỗi carbon, oxygen và hydrogen của nó.
 2. Cho công thức phân tử.
-3. Axit axetic, $\mathrm{CH_3COOH}$, có cùng hai carbon nhưng một trong số đó mang một oxy liên kết đôi và một nhóm $\mathrm{OH}$. Cho công thức phân tử của nó, và nói hai nguyên tử nào được vẽ trong axit axetic mà không có trong ethanol.
+3. Acetic acid, $\mathrm{CH_3COOH}$, có cùng hai carbon nhưng một trong số đó mang một oxygen liên kết đôi và một nhóm $\mathrm{OH}$. Cho công thức phân tử của nó, và nói hai nguyên tử nào được vẽ trong acetic acid mà không có trong ethanol.
 :::
 
 ::: exercise exr:f3-02-isomers {level=2 kind=computation}
 Cả pentan và 2-methylbutan đều là $\mathrm{C_5H_{12}}$.
 
 1. Hãy mô tả, bằng lời, bộ khung carbon của mỗi phân tử được vẽ thế nào.
-2. Đếm các carbon và các hydro ẩn của mỗi phân tử để cho thấy cả hai đều là $\mathrm{C_5H_{12}}$.
+2. Đếm các carbon và các hydrogen ẩn của mỗi phân tử để cho thấy cả hai đều là $\mathrm{C_5H_{12}}$.
 3. Tên gọi cho hai phân tử có cùng công thức phân tử nhưng khác bộ khung là gì?
 :::
 
@@ -69,7 +69,7 @@ Một carbon duy nhất được vẽ với hai đường trơn, một nét nêm
 Cholesterol là $\mathrm{C_{27}H_{46}O}$ và tất cả là 74 nguyên tử.
 
 1. Hãy kiểm tra rằng $27 + 46 + 1 = 74$.
-2. Nhóm dị nguyên tử duy nhất của nó là một nhóm $\mathrm{OH}$. Trong 74 nguyên tử có bao nhiêu nguyên tử không phải carbon hay hydro?
+2. Nhóm dị nguyên tử duy nhất của nó là một nhóm $\mathrm{OH}$. Trong 74 nguyên tử có bao nhiêu nguyên tử không phải carbon hay hydrogen?
 3. Hãy giải thích trong một câu vì sao công thức khung vừa một con tem còn công thức cấu tạo đầy đủ thì không.
 :::
 

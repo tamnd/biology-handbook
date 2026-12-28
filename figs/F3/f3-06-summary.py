@@ -1,37 +1,49 @@
-"""F3, Chapter 6, fig:summary. The chapter in one picture: resonance, the pH-pKa rule, and the zwitterion."""
+"""F3, Chapter 6, fig:f3-06-summary. Resonance spreads a charge; pH against pKa sets the charge; the amino acid has
+one at each end."""
 
-from _f3_06 import CODE, carboxylate, w  # noqa: F401
+from _f3_06 import PKA, acetate
+from _f3_kit import CODE, Mol, f, inch, lines, panels, patch  # noqa: F401
 from bhb.figlib import figure
 
-ALT = ("Three panels. The left panel shows the acetate ion with its negative charge spread over two oxygens, each"
-       " marked delta minus, labelled resonance spreads a charge. The middle panel states the rule: compare the pH"
-       " with the pKa; an acid group is charged when the pH is above its pKa, giving a negative charge, and a base"
-       " group is charged when the pH is below its pKa, giving a positive charge. The right panel shows glycine as a"
-       " zwitterion, plus H3N joined through CH2 to COO minus, with its plus and minus ends marked and a net charge"
-       " of zero.")
 
-
-@figure("f3-06-summary", size=(w(0.97), 2.6), aspect="auto", alt=ALT)
+@figure("f3-06-summary",
+    size=(5.13, 2.2),
+    alt="Three panels. The left panel shows the acetate ion with its negative charge spread over two oxygens,"
+    " each marked delta minus, labelled resonance spreads a charge. The middle panel states the rule:"
+    " compare the pH with the pKa; an acid group is charged when the pH is above its pKa, giving a"
+    " negative charge, and a base group is charged when the pH is below its pKa, giving a positive charge."
+    " The right panel shows glycine as a zwitterion, plus H3N joined through CH2 to COO minus, with its"
+    " plus and minus ends marked and a net charge of zero.")
 def summary(c):
-    c.path([(3.75, 0.4), (3.75, 2.4)], color="light", width=0.8)
-    c.path([(7.35, 0.4), (7.35, 2.4)], color="light", width=0.8)
+    inch(c)
 
-    # panel A: resonance
-    co = (1.9, 1.6)
-    c.label((co[0] - 0.72, co[1] - 0.28), r"\mathrm{H_3C}", pos="left", size="scriptsize", color="ink")
-    c.segment((co[0] - 0.7, co[1] - 0.28), co, color="ink", width=0.8)
-    carboxylate(c, co, up=0.55, side=0.68, delocalised=True)
-    c.text((1.9, 0.6), "resonance spreads a charge", pos="center", size="footnotesize", color="ink")
+    def left(p):
+        acetate(p, (-0.32, -0.05), b=0.34)
 
-    # panel B: the rule
-    c.text((5.55, 2.15), "compare pH with pKa", pos="center", size="footnotesize", color="ink")
-    c.label((5.55, 1.55), r"\mathrm{pH}>\mathrm{p}K_\mathrm{a}:\ \text{acid charged } (-)",
-            pos="center", size="footnotesize", color="accent")
-    c.label((5.55, 1.05), r"\mathrm{pH}<\mathrm{p}K_\mathrm{a}:\ \text{base charged } (+)",
-            pos="center", size="footnotesize", color="ink")
+    def rule(p):
+        lines(p, (0, 0.25), f"pH above {PKA}:|acid group charged, $-$", color="dna")
+        lines(p, (0, -0.2), f"pH below {PKA}:|base group charged, $+$", color="accent")
 
-    # panel C: the zwitterion
-    c.label((9.35, 1.6), r"\mathrm{^+H_3N{-}CH_2{-}COO^-}", pos="center", size="footnotesize", color="ink")
-    c.label((8.3, 1.95), r"+", pos="center", size="footnotesize", color="accent")
-    c.label((10.5, 1.95), r"-", pos="center", size="footnotesize", color="accent")
-    c.text((9.35, 0.6), "the amino acid is a zwitterion, net 0", pos="center", size="footnotesize", color="ink")
+    def right(p):
+        m = Mol(
+            p,
+            (-0.32, -0.05),
+            "N:+H3N 0,0; C1 N -30; C2 C1 30; O1:O C2 90 =; O2:O- C2 -30",
+            b=0.32,
+            width=1.2,
+            centre="C2=O1",
+        )
+        patch(p, [m["N"] + (-0.2, 0), m["N"]], "accent", 0.78, 0.13)
+        patch(p, [m["C2"], m["O1"], m["O2"], m["O2"] + (0.07, 0)], "dna", 0.75, 0.13)
+
+    panels(
+        c,
+        [
+            ("resonance|spreads a charge", left, "two oxygens share it"),
+            (f"compare the pH|with the {PKA}", rule, ""),
+            ("the amino acid|is a zwitterion", right, "net charge $0$"),
+        ],
+        high=1.8,
+        wide=[1.62, 1.86, 1.62],
+        middle=0.0,
+    )

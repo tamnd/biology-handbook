@@ -1,80 +1,35 @@
-"""F3, Chapter 5, fig:thalidomide. The two mirror forms of thalidomide. One carbon is the stereocentre, with a
-hydrogen on a wedge. In the body the two forms turn into each other, so a patient given one form soon carries both
-(Reist and others 1998). The rings are drawn in outline."""
+"""F3, Chapter 5, fig:f3-05-thalidomide. The two mirror forms of thalidomide; in the body each turns into the other."""
 
-import math
-
-from _f3_05 import wedge, w  # noqa: F401
+from _f3_05 import centre
+from _f3_kit import CODE, Mol, both, inch  # noqa: F401
 from bhb.figlib import figure
 
 
-def poly(cx, cy, n, r, phase):
-    return [(cx + r * math.cos(math.radians(phase + i * 360 / n)),
-             cy + r * math.sin(math.radians(phase + i * 360 / n))) for i in range(n)]
-
-
-def carbonyl(c, v, direction, label_pos):
-    dx, dy = direction
-    out = (v[0] + dx, v[1] + dy)
-    nx, ny = -dy, dx
-    L = math.hypot(nx, ny)
-    nx, ny = 0.045 * nx / L, 0.045 * ny / L
-    c.segment((v[0] + nx, v[1] + ny), (out[0] + nx, out[1] + ny), color="ink", width=1.0)
-    c.segment((v[0] - nx, v[1] - ny), (out[0] - nx, out[1] - ny), color="ink", width=1.0)
-    c.label(out, r"\mathrm{O}", pos=label_pos)
-
-
-def molecule(c, ox, flip):
-    # the glutarimide six-ring, with the stereocentre at the bottom vertex
-    gc = (ox, 1.0)
-    gv = poly(gc[0], gc[1], 6, 0.52, -90)      # -90 bottom, 90 top, 30 upper-right, 150 upper-left
-    cstar = gv[0]
-    for i in range(6):
-        c.segment(gv[i], gv[(i + 1) % 6], color="ink", width=1.3)
-    c.label(gv[3], r"\mathrm{NH}", pos="above")
-    carbonyl(c, gv[2], (0.42, 0.18), "right")
-    carbonyl(c, gv[4], (-0.42, 0.18), "left")
-    c.circle(cstar, 0.07, fill="accent", color="accent", width=0.8)
-    # the hydrogen on a wedge, toward the reader
-    wedge(c, cstar, (cstar[0], cstar[1] - 0.72))
-    c.label((cstar[0], cstar[1] - 0.78), r"\mathrm{H}", pos="below")
-    # the bond to the phthalimide nitrogen, to the outer side
-    npos = (ox - flip * 0.95, cstar[1] + 0.02)
-    c.segment(cstar, npos, color="ink", width=1.3)
-    c.label(npos, r"\mathrm{N}", pos="below")
-    # the five-membered imide ring, fused to a benzene ring, further out
-    p5 = poly(ox - flip * 1.55, cstar[1] + 0.42, 5, 0.46, 90 - flip * 18)
-    # order the pentagon so the vertex nearest N sits by npos
-    for i in range(5):
-        c.segment(p5[i], p5[(i + 1) % 5], color="ink", width=1.2)
-    c.segment(npos, min(p5, key=lambda q: (q[0] - npos[0]) ** 2 + (q[1] - npos[1]) ** 2),
-              color="ink", width=1.2)
-    # two carbonyls on the pentagon, pointing up and out
-    top2 = sorted(p5, key=lambda q: -q[1])[:2]
-    for v in top2:
-        carbonyl(c, v, (flip * 0.12 * (1 if v[0] > ox - flip * 1.55 else -1), 0.4), "above")
-    # the benzene ring fused on the far edge of the pentagon
-    far = sorted(p5, key=lambda q: (q[0] - ox) * flip)[:2]   # the two outermost pentagon vertices
-    mx = (far[0][0] + far[1][0]) / 2
-    my = (far[0][1] + far[1][1]) / 2
-    bc = (mx - flip * 0.55, my)
-    bz = poly(bc[0], bc[1], 6, 0.5, 0)
-    for i in range(6):
-        c.segment(bz[i], bz[(i + 1) % 6], color="ink", width=1.3)
-    c.circle(bc, 0.27, color="ink", width=0.9)
-
-
-@figure("f3-05-thalidomide", size=(w(1), 3.1),
-        alt="Two outline drawings of thalidomide, one on each side of a double-headed arrow. Each has a six-membered"
-            " ring carrying an N-H and two carbon-oxygen double bonds, joined at the stereocentre carbon to a nitrogen"
-            " that belongs to a five-membered ring fused to a benzene ring. A hydrogen sits on a solid wedge at the"
-            " stereocentre, marked with a red dot. The right molecule is the mirror image of the left. The double"
-            " arrow is labelled the forms turn into each other in the body.")
+@figure("f3-05-thalidomide",
+    size=(5.29, 2.4),
+    alt="Two outline drawings of thalidomide, one on each side of a double-headed arrow. Each has a"
+    " six-membered ring carrying an N-H and two carbon-oxygen double bonds, joined at the stereocentre"
+    " carbon to a nitrogen that belongs to a five-membered ring fused to a benzene ring. A hydrogen sits"
+    " on a solid wedge at the stereocentre, marked with a red dot. The right molecule is the mirror image"
+    " of the left. The double arrow is labelled the forms turn into each other in the body.")
 def thalidomide(c):
-    molecule(c, -2.3, +1)
-    molecule(c, 2.3, -1)
-    c.arrow((-0.6, 0.6), (0.6, 0.6), color="ink", width=1.2, both=True)
-    c.text((0.0, 0.95), "in the body", pos="above", size="footnotesize")
-    c.text((0.0, 0.3), "the two forms turn into each other", pos="below", size="footnotesize")
-    c.text((-2.3, -0.6), "one mirror form", pos="below")
-    c.text((2.3, -0.6), "the other", pos="below")
+    inch(c)
+    spec = (
+        "N 0,0; CA N 0; H:H CA -120 >; C2 CA 60; O2:O C2 120 =; N1:NH C2 0; C6 N1 -60; O6:O C6 0 =; C5 C6 -120; C4 C5 180;"
+        "C1 -0.588,0.809; O1:O C1 72 =; C7a -1.539,0.5; C3a -1.539,-0.5; C3 -0.588,-0.809; O3:O C3 -72 =;"
+        "CB1 C7a 150; CB2 CB1 210 =; CB3 CB2 270; CB4 CB3 330 ="
+    )
+    for x, flip in ((1.15, False), (3.98, True)):
+        m = Mol(
+            c,
+            (x, 0),
+            spec,
+            "C4-CA N-C1 N-C3 C1-C7a C3-C3a C7a=C3a CB4-C3a",
+            b=0.27,
+            flip=flip,
+            width=1.1,
+            side={"N1": "above"},
+        )
+        centre(m, "CA", r=2.8)
+    c.arrow((2.32, 0), (2.81, 0), color="ink", width=1.0, both=True)
+    c.text((2.565, -0.75), "the forms turn into each other in the body", pos="center")

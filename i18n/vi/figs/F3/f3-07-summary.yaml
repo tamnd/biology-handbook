@@ -1,10 +1,13 @@
-# F3, Chapter 7, fig:summary. The chapter in one picture: the move, the four rules, the energy dip.
+# F3, Chapter 7, fig:f3-07-summary.
+"the one move": "bước đi duy nhất"
 "rich": "giàu"
 "poor": "nghèo"
-"from nucleophile to electrophile": "nucleophile tới electrophile"
+"from nucleophile\\\\to electrophile": "từ nucleophile\\\\tới electrophile"
 "the four rules": "bốn quy tắc"
 "tail on electrons": "đuôi trên electron"
-"head on an atom or a gap": "đầu trên nguyên tử hoặc khoảng trống"
-"no atom past four bonds": "không vượt bốn liên kết"
+"head on an atom or a gap": "đầu ở nguyên tử hay khoảng trống"
+"at most four bonds": "nhiều nhất bốn liên kết"
 "charge balances": "điện tích cân bằng"
-"reactive intermediate": "chất trung gian"
+"check every arrow": "kiểm mọi mũi tên"
+"two steps": "hai bước"
+"the intermediate\\\\rests in the dip": "chất trung gian\\\\nghỉ trong vũng"

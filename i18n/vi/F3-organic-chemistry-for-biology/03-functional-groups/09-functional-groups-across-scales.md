@@ -1,14 +1,14 @@
 ---
 title: Qua các thang
 source: content/F3-organic-chemistry-for-biology/03-functional-groups/09-functional-groups-across-scales.md
-source_hash: 467c5205
+source_hash: a0ad79fc
 translator: agent:f3-ch03
 reviewed_by: ""
 ---
 
 Một ý tưởng chạy xuyên cả chương: một nhóm chức thì tí hon, vậy mà nó định phân tử hành xử ra sao, và cách hành xử của các phân tử định một tế bào làm việc ra sao, và điều đó định cả cơ thể sống ra sao. Một thay đổi rộng bằng hai nguyên tử vươn lên tận cùng. @fig:f3-03-across-scales theo một nhóm, phosphate, lên theo cái thang các kích thước.
 
-::: figure fig:f3-03-across-scales {fig=f3-03-across-scales width=0.95 alt="Một con đường với bốn trạm, từ trái sang phải, mỗi trạm là một vòng tròn cam lớn dần, cho thấy một nhóm chức vươn qua các thang. Nhóm, một phosphate, khoảng một phần mười nanômét. Phân tử, ATP, khoảng một nanômét. Tế bào, nơi tiêu ATP, khoảng mười micrômét. Cơ thể, nơi chạy bằng ATP, khoảng một mét. Các vòng tròn lớn dần từ trái sang phải để cho thấy sự thay đổi kích thước."}
+::: figure fig:f3-03-across-scales {fig=f3-03-across-scales width=0.95 alt="Một con đường với bốn trạm, từ trái sang phải, mỗi trạm là một vòng tròn cam lớn dần, cho thấy một nhóm chức vươn qua các thang. Nhóm, một phosphate, khoảng 0,3 nanômét. Phân tử, ATP, khoảng một nanômét. Tế bào, nơi tiêu ATP, khoảng mười micrômét. Cơ thể, nơi chạy bằng ATP, khoảng một mét. Các vòng tròn lớn dần từ trái sang phải để cho thấy sự thay đổi kích thước."}
 Một nhóm phosphate, nhìn ở bốn thang. Bản thân nhóm là một phần nhỏ của một nanômét. Nó ngồi trên ATP, một phân tử rộng khoảng một nanômét. ATP là đồng tiền mà một tế bào tiêu, và một tế bào rộng khoảng mười micrômét. Cơ thể mà các tế bào dựng nên rộng khoảng một mét. Nhóm nhỏ ở bên trái định điều xảy ra ở mọi thang về phía phải của nó.
 :::
 

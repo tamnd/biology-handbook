@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-organic-chemistry-for-biology/13-nitrogen-and-aromatic-rings/solutions.md
-source_hash: 0b6621ec
+source_hash: ba11f7de
 translator: agent:f3-ch13
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Nước phá một imine, bằng phản ứng thuỷ phân của Chương 11: n�
 :::
 
 ::: answer chk:f3-13-plp-aldehyde
-Aldehyd của pyridoxal phosphat tạo imine với nhóm amino của một amino acid. Đó là nước đi tạo imine của @sec:the-imine, từ Chương 13.
+Aldehyde của pyridoxal phosphat tạo imine với nhóm amino của một amino acid. Đó là nước đi tạo imine của @sec:the-imine, từ Chương 13.
 :::
 
 ::: answer chk:f3-13-electron-sink
@@ -54,11 +54,11 @@ Amino acid trở thành một keto acid, và keto acid trở thành một amino 
 :::
 
 ::: answer chk:f3-13-why-stable
-Sáu electron không phải ba liên kết đôi cố định. Chúng được chia trong một vòng trên cả sáu carbon, điều này hạ năng lượng. Cộng ngang qua một liên kết sẽ phá vòng được chia chung đó và mất sự vững, nên benzen không cộng theo cách một alken cộng.
+Sáu electron không phải ba liên kết đôi cố định. Chúng được chia trong một vòng trên cả sáu carbon, điều này hạ năng lượng. Cộng ngang qua một liên kết sẽ phá vòng được chia chung đó và mất sự vững, nên benzene không cộng theo cách một alken cộng.
 :::
 
 ::: answer chk:f3-13-huckel
-Quy tắc Hückel: một vòng phẳng thơm khi các electron được chia chung của vòng nó đếm là 2, 6 hay 10, dãy $4n+2$. Benzen có sáu electron được chia chung, khớp với $n = 1$, nên benzen thơm.
+Quy tắc Hückel: một vòng phẳng thơm khi các electron được chia chung của vòng nó đếm là 2, 6 hay 10, dãy $4n+2$. Benzene có sáu electron được chia chung, khớp với $n = 1$, nên benzene thơm.
 :::
 
 ::: answer chk:f3-13-aromatic-amino-acids
@@ -160,7 +160,7 @@ Dùng dạng Henderson-Hasselbalch của @est:f3-13-amine-charge. Khoảng cách
 :::
 
 ::: hint exr:f3-13-build-imine
-Theo @mech:f3-13-imine với methylamin là amin. Đánh dấu carbon carbonyl $\delta^+$ và oxygen $\delta^-$. Cặp electron riêng của nitrogen là tác nhân ái nhân.
+Theo @mech:f3-13-imine với methylamine là amin. Đánh dấu carbon carbonyl $\delta^+$ và oxygen $\delta^-$. Cặp electron riêng của nitrogen là tác nhân ái nhân.
 :::
 
 ::: answer exr:f3-13-build-imine
@@ -168,18 +168,18 @@ Theo @mech:f3-13-imine với methylamin là amin. Đánh dấu carbon carbonyl $
 :::
 
 ::: solution exr:f3-13-build-imine
-1. Đánh dấu carbon carbonyl của ethanal $\delta^+$ và oxygen của nó $\delta^-$. Cặp electron riêng của nitrogen methylamin là tác nhân ái nhân và cộng vào carbon.
+1. Đánh dấu carbon carbonyl của ethanal $\delta^+$ và oxygen của nó $\delta^-$. Cặp electron riêng của nitrogen methylamine là tác nhân ái nhân và cộng vào carbon.
 2. Mũi tên thứ nhất chạy từ cặp electron riêng của nitrogen tới carbon carbonyl; mũi tên thứ hai từ liên kết đôi carbon với oxygen lên oxygen, cái trở thành âm. Sau khi các proton dịch chuyển, carbon mang một $\mathrm{-OH}$ và một $\mathrm{-NHCH_3}$, carbinolamin.
 3. $\mathrm{-OH}$ nhận một proton và rời đi dưới dạng nước, và cặp electron riêng của nitrogen đẩy xuống để tạo liên kết đôi carbon với nitrogen. Một proton cuối rời khỏi nitrogen. Sản phẩm là imine $\mathrm{CH_3CH{=}NCH_3}$.
 :::
 
 ::: answer exr:f3-13-plp-aldehyde
-1. Aldehyd của nó. 2. Một vòng phẳng sáu cạnh giữ một nitrogen, một vòng pyridin. 3. Nước đi tạo imine của Chương 13.
+1. Aldehyde của nó. 2. Một vòng phẳng sáu cạnh giữ một nitrogen, một vòng pyridin. 3. Nước đi tạo imine của Chương 13.
 :::
 
 ::: solution exr:f3-13-plp-aldehyde
-1. Aldehyd của pyridoxal phosphat tạo imine với nhóm amino của một amino acid.
-2. PLP mang aldehyd đó trên một vòng phẳng sáu cạnh giữ một nitrogen, một vòng pyridin.
+1. Aldehyde của pyridoxal phosphat tạo imine với nhóm amino của một amino acid.
+2. PLP mang aldehyde đó trên một vòng phẳng sáu cạnh giữ một nitrogen, một vòng pyridin.
 3. Imine hình thành bằng nước đi của @sec:the-imine, nơi một amin cộng vào một carbonyl và nước rời đi.
 :::
 
@@ -208,7 +208,7 @@ Theo @mech:f3-13-imine với methylamin là amin. Đánh dấu carbon carbonyl $
 :::
 
 ::: solution exr:f3-13-why-stable
-1. Benzen không cộng một tác nhân ái nhân hay một tác nhân ái điện tử ngang qua các liên kết của nó một cách dễ dàng.
+1. Benzene không cộng một tác nhân ái nhân hay một tác nhân ái điện tử ngang qua các liên kết của nó một cách dễ dàng.
 2. Sáu electron của ba liên kết đôi ngồi trong một vòng, được chia chung cho cả sáu carbon cùng lúc, phía trên và phía dưới hình sáu cạnh phẳng.
 3. Cộng ngang qua một liên kết sẽ phá vòng electron được chia chung và mất sự vững của tính thơm, nên vòng giữ với nhau thay vào đó.
 :::
@@ -223,7 +223,7 @@ Dãy $4n+2$ nghĩa là hai lần một, hai lần ba, hai lần năm. Chỉ đ�
 
 ::: solution exr:f3-13-huckel
 1. Với $n = 0, 1, 2$ dãy $4n+2$ cho 2, 6 và 10.
-2. Vòng của benzen giữ sáu electron được chia chung, khớp với quy tắc với $n = 1$, nên benzen thơm.
+2. Vòng của benzene giữ sáu electron được chia chung, khớp với quy tắc với $n = 1$, nên benzene thơm.
 3. Một vòng phẳng với bốn electron được chia chung không khớp với dãy 2, 6, 10, nên nó không thơm.
 :::
 
@@ -233,7 +233,7 @@ Dãy $4n+2$ nghĩa là hai lần một, hai lần ba, hai lần năm. Chỉ đ�
 
 ::: solution exr:f3-13-aromatic-amino-acids
 1. Ba amino acid là phenylalanin, tyrosin và tryptophan.
-2. Tyrosin mang một phenol, một vòng benzen với một $\mathrm{-OH}$.
+2. Tyrosin mang một phenol, một vòng benzene với một $\mathrm{-OH}$.
 3. Các vòng hấp thụ ánh sáng tử ngoại gần 280 nm, một phép đọc mà một người làm việc dùng để đo lượng protein trong một mẫu.
 :::
 
@@ -298,15 +298,15 @@ Dãy $4n+2$ nghĩa là hai lần một, hai lần ba, hai lần năm. Chỉ đ�
 :::
 
 ::: hint exr:f3-13-two-threads
-Mạch một chạy amin, imine, vitamin B6. Mạch hai chạy benzen, dị vòng, base. Mỗi phần của chương là một bước của một mạch.
+Mạch một chạy amin, imine, vitamin B6. Mạch hai chạy benzene, dị vòng, base. Mỗi phần của chương là một bước của một mạch.
 :::
 
 ::: answer exr:f3-13-two-threads
-1. Cặp electron riêng hoạt động như một tác nhân ái nhân trong amin, cộng vào một carbonyl để tạo một imine, và tạo imine của vitamin B6 cái chuyển một nhóm amino. 2. Benzen là vòng thơm thông thường; một dị vòng đặt một nitrogen trong vòng; một base là một dị vòng thơm phẳng. 3. Vì các base là những vòng thơm phẳng chúng xếp chồng, và vì cạnh của chúng mang nitrogen và oxygen chúng bắt cặp, nên DNA vừa giữ các mạch của nó vừa xếp chồng các chữ cái của nó.
+1. Cặp electron riêng hoạt động như một tác nhân ái nhân trong amin, cộng vào một carbonyl để tạo một imine, và tạo imine của vitamin B6 cái chuyển một nhóm amino. 2. Benzene là vòng thơm thông thường; một dị vòng đặt một nitrogen trong vòng; một base là một dị vòng thơm phẳng. 3. Vì các base là những vòng thơm phẳng chúng xếp chồng, và vì cạnh của chúng mang nitrogen và oxygen chúng bắt cặp, nên DNA vừa giữ các mạch của nó vừa xếp chồng các chữ cái của nó.
 :::
 
 ::: solution exr:f3-13-two-threads
 1. Trong một amin cặp electron riêng của nitrogen là một base và một tác nhân ái nhân. Là một tác nhân ái nhân nó cộng vào một carbonyl và nước rời đi, tạo một imine. Vitamin B6 tạo một imine như vậy với một amino acid và chuyển nhóm amino của nó qua trong sự chuyển amin.
-2. Benzen là vòng thơm thông thường nhất, phẳng và vững nhờ vòng electron được chia chung của nó. Một dị vòng đặt một nitrogen, một oxygen hay một sulfur vào vòng. Một base của DNA là một dị vòng thơm phẳng, một purin hay một pyrimidin.
+2. Benzene là vòng thơm thông thường nhất, phẳng và vững nhờ vòng electron được chia chung của nó. Một dị vòng đặt một nitrogen, một oxygen hay một sulfur vào vòng. Một base của DNA là một dị vòng thơm phẳng, một purin hay một pyrimidin.
 3. Hai mạch gặp nhau trong các base. Vì các vòng thơm chúng phẳng, nên chúng xếp chồng mặt đối mặt dọc chuỗi xoắn; vì cạnh của chúng mang nitrogen và oxygen theo những khuôn cố định, chúng bắt cặp ngang qua nó. Nitrogen trong một vòng phẳng là điều cho DNA vừa giữ hai mạch của nó với nhau vừa xếp các chữ cái của nó thành một hàng.
 :::

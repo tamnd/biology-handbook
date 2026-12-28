@@ -26,9 +26,9 @@ Khác biệt này thì hữu ích. Vì các đồng phân dia có các nhiệt �
 
 ## Dạng meso, và trở lại Pasteur
 
-Đôi khi hai trong bốn dạng hoá ra là cùng một phân tử. Acid tartaric, hợp chất Pasteur đã phân bằng tay, là trường hợp kinh điển. Nó có hai tâm lập thể, nên quy tắc đếm cho phép tới bốn dạng. Nhưng phân tử thì đối xứng: cách sắp $(R,S)$ có một mặt phẳng gương chạy qua giữa nó, nên một nửa là ảnh phản chiếu của nửa kia, và do đó cả phân tử không thủ tính. Nó có thể đặt lên ảnh gương của chính nó, nên $(R,S)$ và $(S,R)$ là một và cùng một thứ. Một phân tử như thế này, được dựng từ các tâm lập thể mà vẫn không thủ tính vì một mặt phẳng gương bên trong, gọi là một dạng meso.
+Đôi khi hai trong bốn dạng hoá ra là cùng một phân tử. Tartaric acid, hợp chất Pasteur đã phân bằng tay, là trường hợp kinh điển. Nó có hai tâm lập thể, nên quy tắc đếm cho phép tới bốn dạng. Nhưng phân tử thì đối xứng: cách sắp $(R,S)$ có một mặt phẳng gương chạy qua giữa nó, nên một nửa là ảnh phản chiếu của nửa kia, và do đó cả phân tử không thủ tính. Nó có thể đặt lên ảnh gương của chính nó, nên $(R,S)$ và $(S,R)$ là một và cùng một thứ. Một phân tử như thế này, được dựng từ các tâm lập thể mà vẫn không thủ tính vì một mặt phẳng gương bên trong, gọi là một dạng meso.
 
-Vậy acid tartaric có ba đồng phân lập thể, không phải bốn: một cặp đồng phân đối quang, $(R,R)$ và $(S,S)$, vốn có tay và bẻ ánh sáng về các phía ngược nhau, và dạng meso duy nhất, vốn không thủ tính và không bẻ ánh sáng chút nào. Khi Pasteur nhặt các tinh thể của mình thành hai đống, ông đang tách hai dạng có tay; dạng meso, giá mà có mặt, sẽ không thuộc đống nào. Chương khép lại nơi nó mở ra, với cái muối dưới kính hiển vi của Pasteur, nay được hiểu tới tận carbon cuối cùng của nó.
+Vậy tartaric acid có ba đồng phân lập thể, không phải bốn: một cặp đồng phân đối quang, $(R,R)$ và $(S,S)$, vốn có tay và bẻ ánh sáng về các phía ngược nhau, và dạng meso duy nhất, vốn không thủ tính và không bẻ ánh sáng chút nào. Khi Pasteur nhặt các tinh thể của mình thành hai đống, ông đang tách hai dạng có tay; dạng meso, giá mà có mặt, sẽ không thuộc đống nào. Chương khép lại nơi nó mở ra, với cái muối dưới kính hiển vi của Pasteur, nay được hiểu tới tận carbon cuối cùng của nó.
 
 ## Nhiều loại thuốc có tay
 
@@ -71,5 +71,5 @@ Một phân tử có ba tâm lập thể và không có sự đối xứng đặ
 :::
 
 ::: check chk:f3-05-meso
-Acid tartaric có hai tâm lập thể nhưng chỉ ba đồng phân lập thể, không phải bốn. Hãy giải thích một dạng meso là gì, và vì sao nó bẻ một chùm sáng đi không độ dù nó có các tâm lập thể.
+Tartaric acid có hai tâm lập thể nhưng chỉ ba đồng phân lập thể, không phải bốn. Hãy giải thích một dạng meso là gì, và vì sao nó bẻ một chùm sáng đi không độ dù nó có các tâm lập thể.
 :::

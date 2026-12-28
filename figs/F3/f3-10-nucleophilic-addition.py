@@ -1,50 +1,47 @@
-"""F3, Chapter 10, fig:nucleophilic-addition. The nucleophile adds to the carbon; the oxygen takes the pair."""
+"""F3, Chapter 10, fig:f3-10-nucleophilic-addition. The nucleophile adds to the carbon, the pair of the double bond
+goes to the oxygen, then a proton."""
 
-from _f3_10 import CODE, carbonyl, lone_pair, push, w  # noqa: F401
-from bhb.figlib import figure
-
-ALT = ("A nucleophilic addition drawn left to right in three stages. On the left, a carbonyl group: a flat carbon"
-       " marked delta plus joined to an oxygen marked delta minus with two lone pairs. A nucleophile drawn as Nu with"
-       " a lone pair approaches the carbon from above. Two curved arrows are drawn: one from the nucleophile lone pair"
-       " to the carbon, and one from the carbon-to-oxygen double bond up onto the oxygen. In the middle, the product"
-       " of the two arrows: a tetrahedral carbon now carrying the nucleophile and a single bond to an oxygen that has"
-       " a full negative charge and three lone pairs, an alkoxide. On the right, after the oxygen takes a proton, the"
-       " neutral product: the tetrahedral carbon carrying the nucleophile and an O H group. A note reads the"
-       " nucleophile adds to the carbon; the oxygen takes the pair, then a proton.")
+from _f3_kit import CODE, Mol, dots, f, go, inch, push  # noqa: F401
+from bhb.figlib import BACK, figure, tint
 
 
-@figure("f3-10-nucleophilic-addition", size=(w(1), 3.0), aspect="auto", alt=ALT)
+@figure("f3-10-nucleophilic-addition",
+    size=(5.29, 2.6),
+    alt="A nucleophilic addition drawn left to right in three stages. On the left, a carbonyl group: a flat"
+    " carbon marked delta plus joined to an oxygen marked delta minus with two lone pairs. A nucleophile"
+    " drawn as Nu with a lone pair approaches the carbon from above. Two curved arrows are drawn: one from"
+    " the nucleophile lone pair to the carbon, and one from the carbon-to-oxygen double bond up onto the"
+    " oxygen. In the middle, the product of the two arrows: a tetrahedral carbon now carrying the"
+    " nucleophile and a single bond to an oxygen that has a full negative charge and three lone pairs, an"
+    " alkoxide. On the right, after the oxygen takes a proton, the neutral product: the tetrahedral carbon"
+    " carrying the nucleophile and an O H group. A note reads the nucleophile adds to the carbon; the"
+    " oxygen takes the pair, then a proton.")
 def nucleophilic_addition(c):
-    y = 2.0
-    # stage 1: the carbonyl with the nucleophile approaching
-    cc, oo = carbonyl(c, 0.8, y, length=0.55, delta=True)
-    c.label((0.65, y + 0.95), r"\mathrm{Nu}", pos="center", size="small", color="accent")
-    lone_pair(c, (0.82, y + 0.8), -70, dist=0.13, color="accent")
-    push(c, (0.78, y + 0.62), (0.86, y + 0.4), (0.8, y + 0.22))
-    push(c, (1.12, y + 0.14), (1.28, y + 0.42), (1.42, y + 0.2))
-    c.arrow((1.85, y), (2.45, y), color="ink", width=0.9)
-
-    # stage 2: the alkoxide
-    c.label((3.1, y), r"\mathrm{C}", pos="center", size="small", color="ink")
-    c.label((2.72, y - 0.32), r"\mathrm{Nu}", pos="center", size="footnotesize", color="accent")
-    c.segment((2.98, y - 0.12), (2.82, y - 0.26), color="ink", width=0.8)
-    c.segment((3.25, y), (3.6, y), color="ink", width=0.9)
-    c.label((3.7, y), r"\mathrm{O}", pos="right", size="small", color="ink")
-    c.label((3.98, y + 0.26), r"-", pos="center", size="footnotesize", color="accent")
-    lone_pair(c, (3.85, y + 0.22), 90, dist=0.1, color="ink")
-    lone_pair(c, (4.03, y), 0, dist=0.1, color="ink")
-    lone_pair(c, (3.85, y - 0.22), -90, dist=0.1, color="ink")
-    c.text((3.4, y - 0.62), "alkoxide", pos="center", size="footnotesize", color="mutedtext")
-    c.arrow((4.35, y), (4.95, y), color="ink", width=0.9)
-    c.text((4.65, y + 0.26), "take a proton", pos="center", size="footnotesize", color="mutedtext")
-
-    # stage 3: the neutral product
-    c.label((5.6, y), r"\mathrm{C}", pos="center", size="small", color="ink")
-    c.label((5.22, y - 0.32), r"\mathrm{Nu}", pos="center", size="footnotesize", color="accent")
-    c.segment((5.48, y - 0.12), (5.32, y - 0.26), color="ink", width=0.8)
-    c.label((5.95, y), r"\mathrm{OH}", pos="right", size="small", color="ink")
-
-    # note
-    c.text((3.3, 0.72), "the nucleophile adds to the carbon;", pos="center", size="footnotesize", color="ink")
-    c.text((3.3, 0.44), "the oxygen takes the pair, then a proton", pos="center", size="footnotesize",
-           color="mutedtext")
+    inch(c)
+    b = 0.44
+    m = Mol(c, (0.55, 0), "C:C 0,0; O:O C 0 =; C1 C 218 >; C2 C 165 /", b=b, width=1.2)
+    c.circle(m["C"], 0.105, color=None, fill=tint("accent", 0.72), width=0, layer=BACK)
+    c.circle(m["O"], 0.105, color=None, fill=tint("dna", 0.72), width=0, layer=BACK)
+    m.lone("O", 30, -60, color="dna")
+    c.label(m["C"] + (0.07, -0.18), r"\delta^{+}", pos="center", color="accent")
+    c.label(m["O"] + (0.24, -0.04), r"\delta^{-}", pos="center", color="dna")
+    n = Mol(c, (0.38, 0.82), "N:Nu- 0,0", base="dna")
+    q = n.lone("N", -80, color="accent")
+    push(c, q + (0.01, -0.05), m["C"] + (-0.02, 0.12), bend=-0.07)
+    push(c, m.mid("C", "O", 0.5) + (0, 0.05), m["O"] + (-0.03, 0.12), bend=0.14)
+    c.text((0.75, -0.62), "a flat carbon", pos="center")
+    go(c, 1.5, 1.9, 0)
+    m = Mol(c, (2.55, 0), "C:C 0,0; N:Nu C 98; O:O- C -8; C1 C 228 >; C2 C 192 /", b=b, width=1.2, hi="N C-N")
+    m.lone("O", 82, -98, color="dna")
+    dots(c, m["O"] + (0.17, -0.05), -8, "dna")
+    c.text((2.6, -0.62), "an alkoxide", pos="center", color="accent")
+    go(c, 3.42, 3.95, 0, over="$" + f("+H+") + "$", under="take a|proton")
+    m = Mol(c, (4.55, 0), "C:C 0,0; N:Nu C 98; O:OH C -8; C1 C 228 >; C2 C 192 /", b=b, width=1.2, hi="N C-N")
+    m.lone("O", 82, -98, color="dna")
+    c.text((4.6, -0.62), "a tetrahedral carbon", pos="center")
+    c.text(
+        (2.6, -1.0),
+        "the nucleophile adds to the carbon; the oxygen takes the pair, then a proton",
+        pos="center",
+        color="muted",
+    )

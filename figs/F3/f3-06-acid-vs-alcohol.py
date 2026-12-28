@@ -1,42 +1,39 @@
-"""F3, Chapter 6, fig:acid-vs-alcohol. Acetic acid gives its proton far more freely than ethanol, because its
+"""F3, Chapter 6, fig:f3-06-acid-vs-alcohol. Acetate spreads its charge over two oxygens; ethoxide holds it on one."""
 
-conjugate base spreads the charge."""
-
-from _f3_06 import CODE, carboxylate, proton, w  # noqa: F401
+from _f3_06 import PKA, acetate
+from _f3_kit import CODE, Mol, f, go, inch, lines  # noqa: F401
 from bhb.figlib import figure
 
-ALT = ("Two columns compared. On the left, acetic acid loses a proton to become the acetate ion. The acetate ion is"
-       " drawn with the negative charge spread over two oxygens, each marked delta minus, and labelled charge shared"
-       " over two oxygens, stable, pKa 4.76. On the right, ethanol loses a proton to become the ethoxide ion. The"
-       " ethoxide ion carries the whole negative charge on a single oxygen, and is labelled charge stuck on one"
-       " oxygen, pKa 16. A note reads the more the charge spreads, the more freely the acid lets its proton go.")
 
-
-@figure("f3-06-acid-vs-alcohol", size=(w(0.95), 3.2), aspect="auto", alt=ALT)
+@figure("f3-06-acid-vs-alcohol",
+    size=(5.02, 2.6),
+    alt="Two columns compared. On the left, acetic acid loses a proton to become the acetate ion. The acetate"
+    " ion is drawn with the negative charge spread over two oxygens, each marked delta minus, and labelled"
+    " charge shared over two oxygens, stable, pKa 4.76. On the right, ethanol loses a proton to become the"
+    " ethoxide ion. The ethoxide ion carries the whole negative charge on a single oxygen, and is labelled"
+    " charge stuck on one oxygen, pKa 16. A note reads the more the charge spreads, the more freely the"
+    " acid lets its proton go.")
 def acid_vs_alcohol(c):
-    # left column: acetic acid -> acetate
-    lx = 1.9
-    top = (lx, 2.75)
-    c.label((top[0] - 0.74, top[1] - 0.28), r"\mathrm{H_3C}", pos="left", size="scriptsize", color="ink")
-    c.segment((top[0] - 0.72, top[1] - 0.28), top, color="ink", width=0.8)
-    carboxylate(c, top, up=0.55, side=0.7, acid=True)
-    c.text((lx, 3.15), "acetic acid", pos="center", size="footnotesize", color="ink")
-    c.arrow((lx, 2.25), (lx, 1.75), color="ink", width=0.9)
-    proton(c, lx + 0.5, 2.0)
-    bot = (lx, 1.2)
-    c.label((bot[0] - 0.74, bot[1] - 0.28), r"\mathrm{H_3C}", pos="left", size="scriptsize", color="ink")
-    c.segment((bot[0] - 0.72, bot[1] - 0.28), bot, color="ink", width=0.8)
-    carboxylate(c, bot, up=0.55, side=0.7, delocalised=True)
-    c.text((lx, 0.55), "charge shared over two oxygens", pos="center", size="footnotesize", color="accent")
-    c.text((lx, 0.3), "stable; pKa 4.76", pos="center", size="footnotesize", color="mutedtext")
-
-    # right column: ethanol -> ethoxide
-    rx = 5.8
-    c.label((rx, 2.75), r"\mathrm{CH_3CH_2\!-\!O\!-\!H}", pos="center", size="small", color="ink")
-    c.text((rx, 3.15), "ethanol", pos="center", size="footnotesize", color="ink")
-    c.arrow((rx, 2.4), (rx, 1.75), color="ink", width=0.9)
-    proton(c, rx + 1.1, 2.05)
-    c.label((rx, 1.3), r"\mathrm{CH_3CH_2\!-\!O^-}", pos="center", size="small", color="ink")
-    c.label((rx + 0.95, 1.3), r"-", pos="center", size="scriptsize", color="accent")
-    c.text((rx, 0.55), "charge stuck on one oxygen", pos="center", size="footnotesize", color="ink")
-    c.text((rx, 0.3), "barely an acid; pKa 16", pos="center", size="footnotesize", color="mutedtext")
+    inch(c)
+    b = 0.3
+    Mol(c, (0.2, 0.55), "C1:H3C 0,0; C2 C1 0; O1:O C2 60 =; O2:OH C2 -60", b=b, width=1.2, hi="", centre="C2=O1")
+    go(c, 0.95, 1.33, 0.55, under=f"$-{f('H+')}$")
+    acetate(c, (1.64, 0.55), b=b)
+    Mol(c, (2.87, 0.45), "C1:H3C 0,0; C2 C1 30; O:OH C2 -30", b=b, width=1.2)
+    go(c, 3.7, 4.06, 0.55, under=f"$-{f('H+')}$")
+    Mol(c, (4.28, 0.45), "C1:H3C 0,0; C2 C1 30; O:O- C2 -30", b=b, width=1.2, hi="O")
+    for x, words in ((0.4, "acetic acid"), (1.87, "acetate"), (3.12, "ethanol"), (4.55, "ethoxide")):
+        c.text((x, 0.03), words, pos="center")
+    c.segment((2.47, 0.95), (2.47, -0.75), color="light", width=0.9)
+    lines(c, (1.18, -0.2), "charge shared over|two oxygens: stable", pos="below", gap=0, color="accent")
+    c.text((1.18, -0.68), f"{PKA} 4.76", pos="center")
+    lines(c, (3.85, -0.2), "charge stuck|on one oxygen", pos="below", gap=0, color="accent")
+    c.text((3.85, -0.68), f"{PKA} 16", pos="center")
+    lines(
+        c,
+        (2.5, -0.92),
+        "the more the charge spreads, the more freely|the acid lets its proton go",
+        pos="below",
+        gap=0,
+        color="muted",
+    )

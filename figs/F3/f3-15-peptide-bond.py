@@ -1,55 +1,84 @@
-"""F3, Chapter 15, fig:peptide-bond. The peptide bond is an amide; the backbone repeats, the side chains differ."""
+"""F3, Chapter 15, fig:f3-15-peptide-bond. Two amino acids join at an amide bond, and the backbone repeats it."""
 
-from _f3_15 import carbonyl, w
-from bhb.figlib import figure
-
-ALT = "A reaction drawn left to right. On the left, two amino acids side by side, each a central alpha carbon carrying an amino group N H 2, a carboxyl group C O O H, a hydrogen, and a side chain marked R. A reaction arrow labelled condensation, lose water joins the carboxyl of the first to the amino group of the second, with a water molecule leaving, and the reverse arrow is labelled hydrolysis, add water. On the right, the joined molecule, a dipeptide, with the new carbon-to-nitrogen bond marked the peptide bond, an amide, and a shaded flat plate drawn over the carbonyl and the nitrogen labelled flat and stiff. Below, a longer backbone is drawn: amino group, alpha carbon, carbonyl, repeated, with side chains R1, R2, R3 hanging off. A caption reads the peptide bond is an amide; the backbone repeats and the side chains differ."
+from _f3_kit import CODE, Mol, f, inch  # noqa: F401
+from bhb.figlib import BACK, figure, tint
 
 
-def amino_acid(c, cx, cy):
-    """A schematic amino acid: alpha carbon with NH2, COOH, R and H."""
-    c.label((cx, cy), r"\mathrm{C}", pos="center", size="scriptsize", color="ink")
-    c.label((cx - 0.4, cy), r"\mathrm{H_2N}", pos="center", size="scriptsize", color="accent")
-    c.segment((cx - 0.2, cy), (cx - 0.1, cy), color="ink", width=0.8)
-    c.label((cx + 0.45, cy), r"\mathrm{COOH}", pos="center", size="scriptsize", color="accent")
-    c.segment((cx + 0.1, cy), (cx + 0.2, cy), color="ink", width=0.8)
-    c.label((cx, cy + 0.3), r"\mathrm{R}", pos="center", size="scriptsize", color="ink")
-    c.label((cx, cy - 0.3), r"\mathrm{H}", pos="center", size="scriptsize", color="mutedtext")
-
-
-@figure("f3-15-peptide-bond", size=(w(1.0), 3.0), aspect="auto", alt=ALT)
+@figure("f3-15-peptide-bond",
+    size=(5.29, 3.6),
+    alt="A reaction drawn from top to bottom. At the top, two amino acids side by side, each a central alpha"
+    " carbon carrying an amino group N H 2, a carboxyl group C O O H, a hydrogen, and a side chain, R1 or"
+    " R2. The O H of the first and the amino group of the second are coloured. The arrow down is labelled"
+    " condensation, lose water, and the arrow up hydrolysis, add water. In the middle, the joined"
+    " molecule, a dipeptide, with a water molecule beside it; the new carbon-to-nitrogen bond is coloured,"
+    " a shaded plate lies behind the carbonyl and the nitrogen, and the label reads the peptide bond, an"
+    " amide, flat and stiff. Below, a longer backbone is drawn: nitrogen, alpha carbon, carbonyl,"
+    " repeated, with side chains R1, R2, R3 hanging off. A caption reads the backbone repeats and the side"
+    " chains differ.")
 def peptide_bond(c):
-    y = 4.4
-    amino_acid(c, 1.0, y)
-    amino_acid(c, 2.4, y)
-    c.arrow((3.3, y + 0.07), (4.9, y + 0.07), color="ink", width=0.9)
-    c.arrow((4.9, y - 0.07), (3.3, y - 0.07), color="ink", width=0.9)
-    c.text((4.1, y + 0.32), "condensation, lose water", pos="center", size="scriptsize", color="mutedtext")
-    c.text((4.1, y - 0.34), "hydrolysis, add water", pos="center", size="scriptsize", color="mutedtext")
-    c.label((4.1, y + 0.62), r"\mathrm{H_2O}", pos="center", size="scriptsize", color="accent")
-    # right: a dipeptide, the peptide bond as a shaded plate
-    bx = 5.6
-    c.label((bx, y), r"\mathrm{C}", pos="center", size="scriptsize", color="ink")
-    cn = carbonyl(c, (bx, y), up=0.3)
-    c.segment((bx + 0.1, y), (bx + 0.35, y), color="accent", width=1.1)
-    c.label((bx + 0.5, y), r"\mathrm{N}", pos="center", size="scriptsize", color="accent")
-    c.label((bx + 0.5, y - 0.26), r"\mathrm{H}", pos="center", size="scriptsize", color="mutedtext")
-    c.region([(bx - 0.18, y - 0.12), (bx + 0.68, y - 0.12), (bx + 0.68, cn[1] + 0.1),
-              (bx - 0.18, cn[1] + 0.1)], color="accent", k=0.8)
-    c.text((bx + 0.25, y - 0.5), "the peptide bond, an amide, flat and stiff", pos="center", size="scriptsize",
-           color="accent")
-    # below: a longer backbone
-    yb = 2.0
-    xs = [0.8 + 0.75 * k for k in range(7)]
-    labels = [r"\mathrm{N}", r"\mathrm{C_\alpha}", r"\mathrm{C}", r"\mathrm{N}", r"\mathrm{C_\alpha}",
-              r"\mathrm{C}", r"\mathrm{N}"]
-    for i, x in enumerate(xs):
-        c.label((x, yb), labels[i], pos="center", size="scriptsize", color="ink")
-        if i:
-            c.segment((xs[i - 1] + 0.15, yb), (x - 0.15, yb), color="ink", width=0.8)
-    for i, rx in enumerate([xs[1], xs[4]]):
-        c.label((rx, yb + 0.35), rf"\mathrm{{R_{i + 1}}}", pos="center", size="scriptsize", color="accent")
-        c.segment((rx, yb + 0.12), (rx, yb + 0.22), color="accent", width=0.7)
-    c.label((xs[2], yb + 0.32), r"\mathrm{O}", pos="center", size="scriptsize", color="mutedtext")
-    c.text((3.0, 1.2), "the peptide bond is an amide; the backbone repeats and the side chains differ",
-           pos="center", size="footnotesize", color="mutedtext")
+    inch(c)
+    b = 0.3
+
+    def acid(x, y, n, hi=""):
+        return Mol(
+            c,
+            (x, y),
+            f"N:H2N 0,0; CA:C N 0; R1:R{n} CA 90; H1:H CA 270; C1:C CA 0; O:O C1 90 =; O2:OH C1 0",
+            b=b,
+            width=1.2,
+            hi=hi,
+        )
+
+    y = 1.33
+    acid(1.15, y, 1, "O2 C1-O2")
+    c.label((2.62, y), "+", pos="center", color="muted")
+    acid(3.12, y, 2, "N")
+    c.arrow((2.58, 0.87), (2.58, 0.52), width=1.1)
+    c.arrow((2.68, 0.52), (2.68, 0.87), width=1.1)
+    c.text((2.5, 0.69), "condensation: lose water", pos="left", gap=0, color="muted")
+    c.text((2.76, 0.69), "hydrolysis: add water", pos="right", gap=0, color="muted")
+    y = 0.05
+    m = Mol(
+        c,
+        (1.3, y),
+        "N1:H2N 0,0; CA:C N1 0; R1:R1 CA 90; H1:H CA 270; C1:C CA 0; O:O C1 90 =; N2:N C1 0; H2:H N2 270; CB:C N2 0; R2:R2 CB 90; H3:H CB 270; C3:C CB 0; O3:O C3 90 =; O4:OH C3 0",
+        b=b,
+        width=1.2,
+        hi="C1-N2",
+    )
+    c.rounded_rect(
+        m["C1"][0] - 0.12, y - 0.42, m["N2"][0] + 0.12, y + 0.42, 0.08, fill=tint("accent", 0.8), color=None, layer=BACK
+    )
+    c.label((3.95, y), r"+\;" + f("H2O"), pos="center", color="water")
+    c.text(
+        ((m["C1"][0] + m["N2"][0]) / 2, y - 0.55),
+        "the peptide bond, an amide, flat and stiff",
+        pos="center",
+        color="accent",
+    )
+    y = -1.2
+    places, links, n = [], [], 0
+    for i in range(3):
+        for name, word in ((f"N{i + 1}", "N"), (f"CA{i + 1}", ""), (f"C{i + 1}", "")):
+            places.append(f"{name}{':' + word if word else ''} {0.95 * n:.3f},{0.27 if n % 2 else -0.27}")
+            links.append(name)
+            n += 1
+    spec = "; ".join(places)
+    for i in range(3):
+        s = 90 if (3 * i) % 2 else 270
+        spec += f"; H{i + 1}:H N{i + 1} {s} - 0.85"
+        s = 90 if (3 * i + 1) % 2 else 270
+        spec += f"; R{i + 1}:R{i + 1} CA{i + 1} {s}"
+        s = 90 if (3 * i + 2) % 2 else 270
+        spec += f"; O{i + 1}:O C{i + 1} {s} ="
+    spec += "; C8 N1 150 - 0.8; C9 C3 30 - 0.8"
+    m = Mol(
+        c,
+        (1.3, y),
+        spec,
+        " ".join(f"{p}-{q}" for p, q in zip(links, links[1:], strict=False)),
+        b=b,
+        width=1.2,
+        hi="R1 R2 R3 C1-N2 C2-N3",
+    )
+    c.text((2.55, -1.8), "the backbone repeats and the side chains differ", pos="center", color="muted")

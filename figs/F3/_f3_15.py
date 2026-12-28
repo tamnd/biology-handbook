@@ -1,108 +1,127 @@
-"""Helpers shared by the figures of F3, Chapter 15, "The molecules of life"."""
+"""Helpers of the figures of F3, Chapter 15, "The molecules of life"."""
 
 import math
 
-CODE = "F3"
+import numpy as np
+from _f3_kit import Mol, ball
+from bhb.figlib import tint
 
-TEXT_BLOCK = 5.35          # inches, the width of the text block (docs/figures.md)
-
-
-def w(frac: float) -> float:
-    """The print width in inches for a figure block of `width=frac`, a little under the block so the labels keep
-    their size (F007)."""
-    return round(frac * TEXT_BLOCK - 0.06, 2)
-
-
-def lone_pair(c, centre, angle_deg, dist=0.24, sep=0.07, color="ink", r=1.3):
-    """Two small dots standing for a lone pair of electrons, placed off an atom in the given direction."""
-    a = math.radians(angle_deg)
-    bx = centre[0] + dist * math.cos(a)
-    by = centre[1] + dist * math.sin(a)
-    px, py = -math.sin(a), math.cos(a)
-    c.point((bx + sep * px, by + sep * py), color=color, r=r)
-    c.point((bx - sep * px, by - sep * py), color=color, r=r)
+HAWORTH = {
+    "C1": (1, 0),
+    "C2": (0.52, -0.46),
+    "C3": (-0.52, -0.46),
+    "C4": (-1, 0),
+    "C5": (-0.52, 0.46),
+    "O5": (0.52, 0.46),
+}
 
 
-def push(c, start, mid, end, color="accent", width=0.9):
-    """A full-headed curved electron-pushing arrow through three points, with the head at the end."""
-    c.spline([start, mid, end], color=color, width=width, arrow="->")
+def sugar(c, at, s=0.32, one="down", hi="", link=0.25, four=True):
+    """The flat ring of D-glucose seen from the front; one is the side of the OH on carbon one, "" leaves it out."""
+    spot = {k: np.array(v) * s for k, v in HAWORTH.items()}
+    spec = [f"{k} {x},{y}" for k, (x, y) in spot.items()]
+    links = ["C4-C5", "C5-O5", "O5-C1"]
+
+    def put(name, word, parent, side):
+        x, y = spot[parent] + np.array([0, link * side])
+        spec.append(f"{name}:{word} {x},{y}")
+        links.append(f"{parent}-{name}")
+
+    put("O2", "OH", "C2", -1)
+    put("O3", "OH", "C3", 0.72)
+    if four:
+        put("O4", "HO", "C4", -1)
+    put("M", "CH2OH", "C5", 1)
+    if one:
+        put("O1", "OH", "C1", 1 if one == "up" else -1)
+    m = Mol(c, at, "; ".join(spec), " ".join(links), b=1.0, width=1.1, hi=hi)
+    p = [np.asarray(at) + spot[k] for k in ("C4", "C3", "C2", "C1")]
+    t = 0.022
+    low = [p[0], p[1] + (0.012, -t), p[2] + (-0.012, -t), p[3], p[2] + (-0.024, t), p[1] + (0.024, t)]
+    c.path(low, closed=True, color="ink", fill="ink", width=0.6)
+    return m
 
 
-def double_bond(c, p, q, offset=0.05, color="ink", width=0.9):
-    """Two parallel lines for a double bond between p and q."""
-    dx, dy = q[0] - p[0], q[1] - p[1]
-    length = math.hypot(dx, dy) or 1.0
-    px, py = -dy / length * offset, dx / length * offset
-    c.segment((p[0] + px, p[1] + py), (q[0] + px, q[1] + py), color=color, width=width)
-    c.segment((p[0] - px, p[1] - py), (q[0] - px, q[1] - py), color=color, width=width)
-
-
-def carbonyl(c, base, up=0.5, color="ink", width=0.9, o_size="small"):
-    """A carbonyl: a short stub up from the carbon at `base` to a double-bonded O. Returns the O position."""
-    top = (base[0], base[1] + up)
-    double_bond(c, base, top, offset=0.045, color=color, width=width)
-    c.label((top[0], top[1] + 0.12), r"\mathrm{O}", pos="center", size=o_size, color=color)
-    return top
-
-
-def water(c, x, y, color="mutedtext", size="scriptsize"):
-    """A small water molecule."""
-    c.label((x, y), r"\mathrm{H_2O}", pos="center", size=size, color=color)
-
-
-def ring_points(cx, cy, r, n, start_deg=90):
-    """The n vertices of a regular polygon, the first at `start_deg`, going counter-clockwise."""
-    return [(cx + r * math.cos(math.radians(start_deg + 360 * k / n)),
-             cy + r * math.sin(math.radians(start_deg + 360 * k / n))) for k in range(n)]
-
-
-def hexagon(c, cx, cy, r, color="ink", width=0.9, start_deg=90):
-    """A six-membered ring. Returns its six vertices."""
-    pts = ring_points(cx, cy, r, 6, start_deg)
-    c.polygon(pts, color=color, width=width)
+def ring(c, p, r=0.13, fill=None, **kw):
+    """A small sugar ring of six, lying flat, with its oxygen as a dot at the back on the right."""
+    p = np.asarray(p, float)
+    pts = [
+        p + r * np.array([x, 0.95 * y])
+        for x, y in ((1, 0), (0.5, -0.8), (-0.5, -0.8), (-1, 0), (-0.5, 0.8), (0.5, 0.8))
+    ]
+    c.polygon(pts, fill=fill or tint("plastid", 0.75), color="ink", width=0.9)
+    c.point(pts[5], color="accent", r=1.1)
     return pts
 
 
-def aromatic_ring(c, cx, cy, r, n=6, color="ink", width=0.9, start_deg=90, circle_frac=0.55):
-    """A flat aromatic ring: a regular n-gon with an inner circle for the shared ring of electrons."""
-    pts = ring_points(cx, cy, r, n, start_deg)
-    c.polygon(pts, color=color, width=width)
-    c.circle((cx, cy), r * circle_frac, color=color, width=0.6)
+def pent(c, p, r=0.15, **kw):
+    """The sugar of a nucleotide: a ring of five with its point up."""
+    p = np.asarray(p, float)
+    pts = [
+        p + r * np.array([math.cos(math.radians(90 + 72 * k)), math.sin(math.radians(90 + 72 * k))]) for k in range(5)
+    ]
+    c.polygon(pts, fill=tint("dna", 0.8), color="ink", width=1.0)
     return pts
 
 
-def sugar_ring(c, cx, cy, r=0.28, color="ink", width=0.9, label=True):
-    """A schematic sugar ring: a six-membered ring with an O marked at the top. Returns the vertices."""
-    pts = ring_points(cx, cy, r, 6, start_deg=90)
-    c.polygon(pts, color=color, width=width)
-    if label:
-        c.label((cx, cy + r + 0.1), r"\mathrm{O}", pos="center", size="scriptsize", color=color)
+def ph(c, p, r=0.09):
+    """A phosphate group: P in a round."""
+    ball(c, p, r, "P", "energy", 0.7)
+
+
+def nucleotide(c, p, end=True, start=True, word="base", wide=0.42):
+    """A sugar with a base at the right, a phosphate at its upper left, and an OH at its lower left. Gives back the places
+    of the phosphate and of the lower corner."""
+    p = np.asarray(p, float)
+    pts = pent(c, p)
+    a, b = p + (0.155, 0.05), p + (0.32, 0.05)
+    c.segment(a, b, width=1.0)
+    c.rounded_rect(b[0], p[1] - 0.07, b[0] + wide, p[1] + 0.17, 0.05, fill=tint("rna", 0.75), color="ink", width=0.9)
+    if word:
+        c.text((b[0] + wide / 2, p[1] + 0.05), word, pos="center")
     return pts
 
 
-def fatty_tail(c, start, length=1.4, n=6, amp=0.1, color="ink", width=0.9, kink=None):
-    """A zigzag hydrocarbon tail from `start` going right. If `kink` is an index, put a bend there (a cis bond)."""
-    step = length / n
-    pts = [start]
-    x, y = start
-    up = True
-    for k in range(n):
-        x += step
-        yy = y + (amp if up else -amp)
-        if kink is not None and k == kink:
-            yy += 0.22      # a visible bend standing for a cis double bond
-        pts.append((x, yy))
-        up = not up
-    c.polyline(pts, color=color, width=width)
-    return pts[-1]
+def lipid(c, p, angle=90.0, s=1.0, n=7, head=0.075, width=0.8):
+    """A membrane lipid: a round head at p and two tails that run away from it against `angle`."""
+    p = np.asarray(p, float)
+    a = math.radians(angle)
+    u, v = np.array([math.cos(a), math.sin(a)]), np.array([-math.sin(a), math.cos(a)])
+    for side in (-1, 1):
+        c.path(
+            [
+                p
+                - (head * s + 0.05 * s * k) * u
+                + side * (0.035 if k else 0.02) * s * v
+                + (0.012 * s if k % 2 else -0.012 * s) * v
+                for k in range(n)
+            ],
+            width=width,
+        )
+    c.circle(p, head * s, fill=tint("membrane", 0.5), color="ink", width=0.8)
 
 
-def balance(c, p, q, color="ink", width=0.9, top="", bottom=""):
-    """A forward-and-back pair of arrows for a balance, with a label above and below."""
-    mid_y = (p[1] + q[1]) / 2
-    c.arrow((p[0], mid_y + 0.05), (q[0], mid_y + 0.05), color=color, width=width)
-    c.arrow((q[0], mid_y - 0.05), (p[0], mid_y - 0.05), color=color, width=width)
-    if top:
-        c.text(((p[0] + q[0]) / 2, mid_y + 0.22), top, pos="center", size="scriptsize", color="mutedtext")
-    if bottom:
-        c.text(((p[0] + q[0]) / 2, mid_y - 0.26), bottom, pos="center", size="scriptsize", color="mutedtext")
+def chain(c, pts, r=0.06, fill="protein", k=0.6, link="accent"):
+    """Beads on a line."""
+    c.polyline(pts, color=link, width=1.4)
+    for q in pts:
+        c.circle(q, r, fill=tint(fill, k), color="ink", width=0.8)
+
+
+def along(points, step):
+    """Places at the same distance from each other along a line of many points."""
+    q = np.asarray(points, float)
+    d = np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(q, axis=0), axis=1))])
+    s = np.arange(0, d[-1] + 1e-9, step)
+    return np.stack([np.interp(s, d, q[:, 0]), np.interp(s, d, q[:, 1])], axis=1)
+
+
+def tails(c, at, n=8, b=0.15, gap=0.4, acid=False, **kw):
+    """Three acyl groups one under the other: each has its C=O at the left and its chain to the right."""
+    out = []
+    for i in range(3):
+        spec = f"C1 0,0; O1:O C1 90 = 1.0; {'O2:HO C1 200; ' if acid else ''}C2 C1 -30"
+        for k in range(3, n + 1):
+            spec += f"; C{k} C{k - 1} {30 if k % 2 else -30}"
+        out.append(Mol(c, np.asarray(at, float) - (0, gap * i), spec, b=b, **{"width": 1.1, **kw}))
+    return out

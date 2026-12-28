@@ -40,7 +40,7 @@ Answer these four questions first. If an answer does not come, read the place na
 
 The way through the chapter is in @fig:f3-05-chapter-map. It runs from a smell you can tell apart, through the one carbon that makes the difference, to the many medicines that come in two hands. You can build the models of @sec:the-stereocentre on the first day, because handling them is the fastest way to feel what the words mean.
 
-::: figure fig:f3-05-chapter-map {fig=f3-05-chapter-map width=0.95 alt="A path with six numbered stops, left to right. One, a smell in the mirror. Two, the stereocentre. Three, the two mirror forms. Four, naming the two forms. Five, why life tells left from right. Six, more than one centre. The captions sit above and below the path in turn."}
+::: figure fig:f3-05-chapter-map {fig=f3-05-chapter-map width=0.95 alt="A path with six stops, left to right, each with a small icon and its title below. A smell in the mirror, with two small hands. The stereocentre, with one carbon and four bonds. The two mirror forms, with a molecule and its mirror image. Naming the two forms, with the letters R and S. Why life tells left from right, with a molecule in a shaped pocket. More than one centre, with a chain and two red dots."}
 Six stops, in reading order. The first three build the idea of a handed molecule. The fourth gives the names. The fifth asks why the cell cares, and the sixth counts the forms when there is more than one handed carbon.
 :::
 

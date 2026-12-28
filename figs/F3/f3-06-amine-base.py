@@ -1,31 +1,33 @@
-"""F3, Chapter 6, fig:amine-base. An amine is a base: its nitrogen lone pair takes a proton."""
+"""F3, Chapter 6, fig:f3-06-amine-base. The lone pair of methylamine takes a proton."""
 
-from _f3_06 import CODE, lone_pair, proton, push, w  # noqa: F401
-from bhb.figlib import figure
-
-ALT = ("On the left, a methylamine molecule, written H3C joined to NH2, with a lone pair of electrons drawn as two"
-       " dots on the nitrogen. A curved arrow runs from the lone pair to a nearby proton, a small circle marked H"
-       " plus. A reaction arrow points right. On the right is the product, the methylammonium ion, written H3C"
-       " joined to NH3 with a plus charge. A caption reads the nitrogen lone pair takes the proton; the ammonium ion"
-       " that forms has pKa 10.6.")
+from _f3_06 import PKA
+from _f3_kit import CODE, Mol, f, go, inch, lines, push  # noqa: F401
+from bhb.figlib import figure, tint
 
 
-@figure("f3-06-amine-base", size=(w(0.9), 2.3), aspect="auto", alt=ALT)
+@figure("f3-06-amine-base",
+    size=(4.75, 1.8),
+    alt="On the left, a methylamine molecule, written H3C joined to NH2, with a lone pair of electrons drawn"
+    " as two dots on the nitrogen. A curved arrow runs from the lone pair to a nearby proton, a small"
+    " circle marked H plus. A reaction arrow points right. On the right is the product, the methylammonium"
+    " ion, written H3C joined to NH3 with a plus charge. A caption reads the nitrogen lone pair takes the"
+    " proton; the ammonium ion that forms has pKa 10.6.")
 def amine_base(c):
-    y = 1.5
-    # methylamine, with a lone pair on the nitrogen
-    nx, ny = 1.9, y
-    c.label((1.1, ny), r"\mathrm{H_3C\!-\!N}", pos="left", size="small", color="ink")
-    c.label((nx + 0.02, ny - 0.02), r"\mathrm{H_2}", pos="right", size="scriptsize", color="ink")
-    lone_pair(c, (nx, ny + 0.08), 90, dist=0.24, color="ink")
-    c.text((1.5, ny - 0.5), "methylamine", pos="center", size="footnotesize", color="ink")
-    # the proton and the curved arrow
-    proton(c, 3.1, y + 0.55)
-    push(c, (nx, ny + 0.34), (2.55, y + 0.62), (2.96, y + 0.55))
-    # the reaction arrow
-    c.arrow((3.6, y), (4.5, y), color="ink", width=1.0)
-    # methylammonium
-    c.label((5.3, y), r"\mathrm{H_3C\!-\!NH_3^+}", pos="right", size="small", color="accent")
-    c.text((6.0, y - 0.5), "methylammonium", pos="center", size="footnotesize", color="accent")
-    c.text((3.6, 0.45), "the nitrogen lone pair takes the proton; the ammonium ion has pKa 10.6",
-           pos="center", size="footnotesize", color="mutedtext")
+    inch(c)
+    m = Mol(c, (0.25, 0), "C1:H3C 0,0; N:NH2 C1 0", b=0.5, width=1.2)
+    q = m.lone("N", 90, color="accent")
+    c.circle((1.5, 0.42), 0.14, color="ink", width=1.0, fill=tint("accent", 0.85))
+    c.label((1.5, 0.42), f("H+"), pos="center")
+    push(c, q + (0.02, 0.05), (1.34, 0.47), bend=-0.14)
+    go(c, 1.95, 2.75, 0)
+    m = Mol(c, (3.35, 0), "C1:H3C 0,0; N:NH3+ C1 0", b=0.5, width=1.2)
+    c.text((0.6, -0.3), "methylamine", pos="center")
+    c.text((3.7, -0.3), "methylammonium", pos="center")
+    lines(
+        c,
+        (2.2, -0.55),
+        f"the lone pair of nitrogen takes the proton;|the ammonium ion that forms has {PKA} 10.6",
+        pos="below",
+        gap=0,
+        color="muted",
+    )

@@ -1,8 +1,9 @@
-# F3, Chapter 16, fig:opening-plate.
-"mass": "khối lượng"
-"carbonyl": "carbonyl"
+# F3, Chapter 16, fig:f3-16-opening-plate.
+"how heavy?": "nặng bao nhiêu?"
+"which groups?": "nhóm nào?"
 "$\\text{wavenumber}$": "$\\text{số sóng}$"
-"infrared": "hồng ngoại"
-"nuclear magnetic resonance": "cộng hưởng từ hạt nhân"
-"a mixture separated": "một hỗn hợp được tách"
-"four questions for an unknown: how heavy, which groups, what skeleton, and is it pure": "bốn câu hỏi cho một ẩn số: nặng bao nhiêu, nhóm nào, khung nào, và có tinh khiết không"
+"what skeleton?": "khung nào?"
+"$\\text{shift}$": "$\\text{độ dịch}$"
+"is it pure?": "có tinh khiết không?"
+"a mixture,\\\\separated": "một hỗn hợp\\\\đã tách"
+"an unknown": "một ẩn số"

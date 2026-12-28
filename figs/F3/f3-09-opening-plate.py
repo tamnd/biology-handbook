@@ -1,41 +1,52 @@
-"""F3, Chapter 9, fig:opening-plate. One double bond: elimination makes it, addition uses it."""
+"""F3, Chapter 9, fig:f3-09-opening-plate. One double bond: elimination makes it and addition uses it."""
 
-from _f3_09 import CODE, double_bond, w  # noqa: F401
+from _f3_kit import CODE, Mol, f, inch, lines  # noqa: F401
 from bhb.figlib import figure
 
-ALT = ("A single double bond at the centre of the plate, read two ways. On the left an alcohol is drawn: a short"
-       " carbon chain with an O H group on one carbon and a hydrogen on the next. A curved reaction arrow points"
-       " right and is labelled elimination, loses water; above it a small water molecule leaves. In the middle the"
-       " product is drawn, the same chain now with a carbon-to-carbon double bond and no O H. A second curved"
-       " reaction arrow points back to the left and is labelled addition, takes on water. A caption reads one double"
-       " bond: elimination makes it, addition uses it, and water is what leaves and returns.")
 
-
-@figure("f3-09-opening-plate", size=(w(1), 3.0), aspect="auto", alt=ALT)
+@figure("f3-09-opening-plate",
+    size=(5.29, 2.3),
+    alt="A single double bond at the centre of the plate, read two ways. On the left an alcohol is drawn: a"
+    " short carbon chain with an O H group on one carbon and a hydrogen on the next. A curved reaction"
+    " arrow points right and is labelled elimination, loses water; above it a small water molecule leaves."
+    " In the middle the product is drawn, the same chain now with a carbon-to-carbon double bond and no O"
+    " H. A second curved reaction arrow points back to the left and is labelled addition, takes on water."
+    " A caption reads one double bond: elimination makes it, addition uses it, and water is what leaves"
+    " and returns.")
 def opening_plate(c):
-    y = 1.95
-    # the alcohol on the left
-    c.label((1.1, y), r"\mathrm{H_3C\!-\!CH\!-\!CH_3}", pos="center", size="small", color="ink")
-    c.label((1.15, y + 0.42), r"\mathrm{OH}", pos="center", size="scriptsize", color="ink")
-    c.text((1.1, y - 0.5), "an alcohol", pos="center", size="footnotesize", color="mutedtext")
-
-    # the alkene on the right
-    ax = 4.75
-    c.label((ax - 0.35, y), r"\mathrm{H_3C\!-\!C}", pos="left", size="small", color="accent")
-    double_bond(c, (ax + 0.32, y), (ax + 0.74, y), color="accent", width=0.9)
-    c.label((ax + 0.84, y), r"\mathrm{CH_2}", pos="right", size="small", color="accent")
-    c.text((ax + 0.35, y - 0.5), "an alkene", pos="center", size="footnotesize", color="accent")
-
-    # the two reaction arrows between them
-    c.spline([(2.35, y + 0.3), (3.3, y + 0.62), (4.2, y + 0.3)], color="ink", width=1.0, arrow="->")
-    c.text((3.3, y + 0.82), "elimination, loses water", pos="center", size="footnotesize", color="ink")
-    c.spline([(4.2, y - 0.3), (3.3, y - 0.62), (2.35, y - 0.3)], color="ink", width=1.0, arrow="->")
-    c.text((3.3, y - 0.84), "addition, takes on water", pos="center", size="footnotesize", color="ink")
-
-    # the water that leaves and returns
-    c.label((3.3, y + 1.05), r"\mathrm{+\,H_2O}", pos="center", size="footnotesize", color="mutedtext")
-
-    # caption
-    c.text((3.0, 0.78), "one double bond: elimination makes it, addition uses it", pos="center",
-           size="footnotesize", color="ink")
-    c.text((3.0, 0.5), "water is what leaves and returns", pos="center", size="footnotesize", color="mutedtext")
+    inch(c)
+    b = 0.45
+    Mol(
+        c,
+        (0.55, 0),
+        "C1:C 0,0; C2:C C1 0 - 1.2; O:OH C1 90; H1:H C1 180; H2:H C1 -90; H3:H C2 90; H4:H C2 0; H5:H C2 -90",
+        b=b,
+        width=1.2,
+        hi="O C1-O H3 C2-H3",
+    )
+    Mol(
+        c,
+        (3.95, 0),
+        "C1:C 0,0; C2:C C1 0 = 1.2; H1:H C1 120; H2:H C1 -120; H4:H C2 60; H5:H C2 -60",
+        b=b,
+        width=1.2,
+        hi="C1=C2",
+    )
+    c.text((0.8, -0.7), "an alcohol", pos="center")
+    c.text((4.2, -0.7), "an alkene", pos="center")
+    c.spline([(1.8, 0.17), (2.55, 0.35), (3.3, 0.17)], width=1.2, arrow="->")
+    c.spline([(3.3, -0.17), (2.55, -0.35), (1.8, -0.17)], width=1.2, arrow="->")
+    c.spline([(2.62, 0.36), (2.95, 0.48), (3.05, 0.7)], width=1.0, arrow="->", color="accent")
+    c.label((3.07, 0.82), f("H2O"), pos="center", color="accent")
+    c.spline([(3.05, -0.7), (2.95, -0.48), (2.62, -0.36)], width=1.0, color="accent")
+    c.label((3.07, -0.82), f("H2O"), pos="center", color="accent")
+    lines(c, (2.3, 0.45), "elimination,|loses water", pos="above", gap=0)
+    lines(c, (2.3, -0.45), "addition,|takes on water", pos="below", gap=0)
+    lines(
+        c,
+        (2.55, -1.05),
+        "one double bond: elimination makes it, addition uses it;|water is what leaves and returns",
+        pos="below",
+        gap=0,
+        color="muted",
+    )

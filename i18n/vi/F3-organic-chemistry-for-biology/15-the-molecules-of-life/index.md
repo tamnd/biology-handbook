@@ -1,12 +1,12 @@
 ---
 title: Các phân tử của sự sống
 source: content/F3-organic-chemistry-for-biology/15-the-molecules-of-life/index.md
-source_hash: 70663c2b
+source_hash: 2de05bd2
 translator: agent:f3-ch15
 reviewed_by: ""
 ---
 
-::: figure fig:f3-15-opening-plate {fig=f3-15-opening-plate width=1 alt="Một bức tranh chia bốn hàng, mỗi hàng cho một họ phân tử của sự sống. Mỗi hàng cho thấy một đơn vị nhỏ bên trái, một mũi tên phản ứng ở giữa làm mất một phân tử nước, và một mạch các đơn vị bên phải. Hàng một, carbohydrate: một vòng đường nối với một vòng đường thứ hai qua một oxygen, nước rời đi, và một mạch dài các vòng được vẽ là tinh bột. Hàng hai, lipid: một acid béo và một alcohol nối thành một ester, nước rời đi, và ba acid béo trên một glycerol được vẽ là một chất béo. Hàng ba, protein: hai amino acid nối ở một liên kết carbon-nitrogen, nước rời đi, và một mạch amino acid được vẽ là một protein. Hàng bốn, nucleic acid: hai nucleotide nối qua một phosphate, nước rời đi, và một mạch được vẽ là một sợi DNA. Một lời chú thích ghi bốn họ, một kế hoạch: các đơn vị nhỏ nối với nhau bằng cách mất nước, và nước cắt chúng ra."}
+::: figure fig:f3-15-opening-plate {fig=f3-15-opening-plate width=1 alt="Một bức tranh chia bốn hàng, mỗi hàng cho một họ phân tử của sự sống. Mỗi hàng cho thấy các đơn vị nhỏ bên trái, một mũi tên ở giữa ghi trừ H 2 O cho phân tử nước rời đi, và thứ mà các đơn vị dựng nên ở bên phải. Hàng một, carbohydrate: hai vòng đường, một vòng có O H và một vòng có H O, và một mạch dài các vòng ghi là tinh bột. Hàng hai, lipid: một acid béo và glycerol với ba nhóm hydroxyl của nó, và ba mạch trên một glycerol ghi là một chất béo. Hàng ba, protein: hai amino acid, một cái chìa ra C O O H và một cái chìa ra H 2 N, và một mạch gồm nhiều amino acid ghi là một protein. Hàng bốn, nucleic acid: hai nucleotide, một cái có O H và một cái có phosphate, và một mạch ghi là một sợi DNA. Một lời chú thích ghi các đơn vị nhỏ nối lại bằng cách mất nước, và nước cắt chúng ra."}
 Năm 1920 Hermann Staudinger đưa ra một khẳng định mà phần lớn các nhà hoá học không chịu chấp nhận. Cao su, tinh bột và các protein của một tế bào, ông nói, không phải là những cụm rời rạc các phân tử nhỏ được giữ với nhau bởi một lực yếu nào đó. Mỗi thứ là một phân tử khổng lồ đơn nhất, một mạch dài các đơn vị nhỏ nối đầu nối đuôi bằng các liên kết cộng hoá trị thông thường [@staudinger1920]. Các phép đo của những năm 1930 chứng minh ông đúng, và ông nhận giải Nobel năm 1953. Chương này đọc bốn họ lớn các phân tử của sự sống theo cách Staudinger thấy chúng. Một tế bào dựng mỗi họ bằng cách nối các đơn vị nhỏ thành những mạch dài, và nó phá mỗi họ bằng cách cắt mạch trở lại thành các đơn vị. Điều bất ngờ của chương này là bạn đã biết mọi nước đi rồi.
 :::
 
@@ -31,7 +31,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu trả lời kh
 
 ::: check chk:f3-15-ready
 1. Một [[acetal]] hình thành khi một alcohol thứ hai cộng vào một hemiacetal và nước rời đi. Carbon của một acetal mang gì, và vì sao nó không tự mở ra? (Chương 10.)
-2. Một [[acyl-transfer|sự chuyển nhóm acyl]] tạo một [[ester]] hay một [[amide]] từ một nhóm acid carboxylic. Phân tử nhỏ nào rời đi khi liên kết hình thành, và cái gì cắt liên kết? (Chương 11.)
+2. Một [[acyl-transfer|sự chuyển nhóm acyl]] tạo một [[ester]] hay một [[amide]] từ một nhóm carboxylic acid. Phân tử nhỏ nào rời đi khi liên kết hình thành, và cái gì cắt liên kết? (Chương 11.)
 3. Một [[functional-group|nhóm chức]] là gì, và gọi tên ba nhóm mà một mạch bên của một amino acid có thể mang? (Chương 3.)
 4. Một [[hydrogen-bond|liên kết hydrogen]] là gì, và cái gì đẩy dầu ra khỏi nước, [[hydrophobic-effect|hiệu ứng kị nước]]? (F2.)
 :::
@@ -40,7 +40,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu trả lời kh
 
 Đường đi qua chương nằm ở @fig:f3-15-chapter-map. Nó bắt đầu với kế hoạch mà cả bốn họ cùng chia sẻ: một đơn vị, một mạch, và phản ứng nối cùng phản ứng cắt. Rồi nó lần lượt lấy bốn họ. Carbohydrate là các mạch đường nối bằng liên kết glycoside. Lipid là các acid béo và ester, và hình dạng của chúng dựng nên màng. Protein là các amino acid nối bằng liên kết peptide, với các mạch bên được nhóm theo nhóm chức của chúng. Nucleic acid là các nucleotide nối bằng liên kết phosphodiester, với các base của Chương 13. Hãy đọc các phần theo thứ tự, vì mỗi họ dùng kế hoạch đặt ra trước tiên.
 
-::: figure fig:f3-15-chapter-map {fig=f3-15-chapter-map width=0.95 alt="Một con đường có sáu chặng, từ trái sang phải. Kế hoạch, một đơn vị đơn nối vào một mạch với một phân tử nước rời đi. Carbohydrate, hai vòng đường nối qua một oxygen. Lipid, một đuôi acid béo và một ester, với một lớp kép ngắn vẽ bên cạnh. Protein, hai amino acid nối ở một liên kết carbon-nitrogen. Nucleic acid, một khung đường-phosphate với hai base. Chặng cuối, bốn họ trên một bảng nhỏ. Mỗi chặng được ghi nhãn, và kế hoạch ở đầu được vẽ lớn hơn một chút."}
+::: figure fig:f3-15-chapter-map {fig=f3-15-chapter-map width=0.95 alt="Một con đường có sáu chặng, từ trái sang phải. Kế hoạch, hai đơn vị đã nối với một phân tử nước rời đi. Carbohydrate, hai vòng đường nối qua một oxygen. Lipid, một đoạn ngắn của lớp kép. Protein, liên kết carbon-nitrogen của một amide. Nucleic acid, hai đường với base của chúng, nối qua một phosphate. Bốn họ, một bảng nhỏ. Mỗi chặng được ghi nhãn."}
 Sáu chặng. Trước hết là kế hoạch mà cả bốn họ cùng chia sẻ: một monomer, một polymer, và sự ngưng tụ nối lại kèm mất nước, được gỡ bởi sự thuỷ phân. Rồi lần lượt bốn họ: carbohydrate và liên kết glycoside, lipid và ester và màng, protein và liên kết peptide, và nucleic acid và liên kết phosphodiester. Chặng cuối đặt bốn họ cạnh nhau, mỗi họ với đơn vị của nó, liên kết của nó và các phản ứng dựng và phá nó.
 :::
 

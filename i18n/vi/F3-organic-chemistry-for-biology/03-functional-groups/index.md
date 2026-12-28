@@ -52,6 +52,6 @@ Sáu nhóm, theo thứ tự chương gặp chúng. Mỗi màu ở lại với nh
 Hãy viết câu trả lời của bạn cho hai câu hỏi này ra giấy trước khi đọc tiếp, và giữ tờ giấy. Một phỏng đoán sai cũng hữu ích: bạn sẽ biết khoảnh khắc mình đổi ý.
 
 1. Ethane là một chất khí đi qua cơ thể gần như không bị động tới. Ethanol gần như là cùng phân tử đó, thêm một nhóm hydroxyl, và nó trộn với nước và làm bạn say. Điều gì ở nhóm phụ thêm đó làm phân tử đổi khác nhiều đến vậy? Hãy viết phỏng đoán tốt nhất của bạn.
-2. Giấm là một acid, nên nó nhường một ion hydrogen lỏng lẻo cho nước. Vậy mà bên trong tế bào của bạn, cùng acid acetic đó lại mang một điện tích âm và không giữ proton lỏng lẻo nào. Làm sao một phân tử vừa là acid lại vừa là dạng mang điện tích? Hãy viết điều bạn nghĩ đang diễn ra.
+2. Giấm là một acid, nên nó nhường một ion hydrogen lỏng lẻo cho nước. Vậy mà bên trong tế bào của bạn, cùng acetic acid đó lại mang một điện tích âm và không giữ proton lỏng lẻo nào. Làm sao một phân tử vừa là acid lại vừa là dạng mang điện tích? Hãy viết điều bạn nghĩ đang diễn ra.
 
 @sec:the-hydroxyl-group trả lời câu hỏi thứ nhất, và @sec:the-carboxyl-group trả lời câu hỏi thứ hai.

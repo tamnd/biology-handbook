@@ -1,7 +1,7 @@
 ---
 title: Oxi hoá là mất, khử là nhận
 source: content/F3-organic-chemistry-for-biology/14-redox-and-radicals/02-oxidation-as-loss-reduction-as-gain.md
-source_hash: cd9d447b
+source_hash: 84a0f3c1
 translator: agent:f3-ch14
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Sự oxi hoá là sự mất electron, và trong hoá học carbon nó hiện ra
 
 Các electron không biến mất. Khi một đối tác mất electron, một đối tác khác nhận chúng, nên một sự oxi hoá và một sự khử luôn xảy ra cùng nhau. Đó là lý do chủ đề này được gọi là oxi hoá khử, từ sự khử và sự oxi hoá ghép lại. @fig:f3-14-redox-seesaw vẽ cặp này là một cái bập bênh: khi một bên đi xuống thì bên kia phải đi lên.
 
-::: figure fig:f3-14-redox-seesaw {fig=f3-14-redox-seesaw width=0.9 alt="Một cái bập bênh cân bằng trên một trụ. Trên ghế trái một phân tử ghi chữ A và dâng lên, với một mũi tên lên ghi là bị oxi hoá, mất electron, mức tăng. Trên ghế phải một phân tử ghi chữ B và hạ xuống, với một mũi tên xuống ghi là bị khử, nhận electron, mức giảm. Một mũi tên cong của hai electron chạy từ A ngang qua trụ đến B. Dưới trụ một ghi chú đọc A là chất khử, nó bị oxi hoá; B là chất oxi hoá, nó bị khử. Một lời chú thích ghi một đối tác đi lên chỉ khi đối tác kia đi xuống, nên oxi hoá và khử luôn đến thành một cặp."}
+::: figure fig:f3-14-redox-seesaw {fig=f3-14-redox-seesaw width=0.9 alt="Một cái bập bênh cân bằng trên một trụ. Trên ghế trái một quả bóng ghi chữ A và dâng lên, với một mũi tên lên ghi là bị oxi hoá, mất electron, mức tăng. Trên ghế phải một quả bóng ghi chữ B và hạ xuống, với một mũi tên xuống ghi là bị khử, nhận electron, mức giảm. Một mũi tên cong của hai electron chạy từ A ngang qua trụ đến B. Dưới trụ một ghi chú đọc A là chất khử, nó bị oxi hoá; B là chất oxi hoá, nó bị khử. Một lời chú thích ghi một bên chỉ đi lên khi bên kia đi xuống."}
 Oxi hoá khử như một cái bập bênh. Các electron truyền từ A sang B. A mất chúng, nên A bị oxi hoá và mức của nó tăng. B nhận chúng, nên B bị khử và mức của nó giảm. Hai thay đổi là một biến cố nhìn từ hai phía.
 :::
 

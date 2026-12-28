@@ -1,53 +1,20 @@
-"""F3, Chapter 4, fig:glucose-chair. The chair of glucose. Every large group, the three hydroxyl groups and the
-group holding the sixth carbon, sits equatorial, out in open space, so none crowds another."""
+"""F3, Chapter 4, fig:f3-04-glucose-chair. The chair of beta-D-glucose with every large group equatorial."""
 
-import numpy as np
-
-from _f3_04 import w  # noqa: F401
+from _f3_kit import CODE, glucopyranose, inch, lines  # noqa: F401
 from bhb.figlib import figure
 
-RING = np.array([
-    (-1.5,  0.15),   # C1
-    (-0.5,  0.55),   # C2
-    (0.5,  0.15),    # ring oxygen
-    (1.5, -0.25),    # C4
-    (0.5, -0.65),    # C5
-    (-0.5, -0.25),   # C6
-])
-CENTRE = RING.mean(axis=0)
-AX_UP = {1, 3, 5}
 
-
-def outward(i):
-    v = RING[i] - CENTRE
-    return v / np.linalg.norm(v)
-
-
-@figure("f3-04-glucose-chair", size=(w(0.95), 2.6),
-        alt="The chair of glucose. A six-membered ring in the chair shape, with the ring oxygen marked O. Four large"
-            " groups are drawn on bonds that point outward around the rim: three hydroxyl groups marked OH and one"
-            " group marked CH2OH, each equatorial. A small hydrogen atom sits on an axial bond, pointing straight"
-            " down. A note reads every large group is equatorial, so none crowds another.")
+@figure("f3-04-glucose-chair",
+    size=(5.02, 2.4),
+    alt="The chair of beta-D-glucose. A six-membered ring in the chair shape, with the ring oxygen marked O"
+    " at the back right. Four large groups are drawn in the accent colour on equatorial bonds, pointing"
+    " outward around the rim: three hydroxyl groups marked HO, and at the back the bond to the sixth"
+    " carbon, which ends in OH. The hydroxyl group of carbon 1, at the right, is equatorial too and drawn"
+    " in black, with the note that it can point either way. The small hydrogen atoms sit on the axial"
+    " bonds. A note reads every large group is equatorial, so none crowds another.")
 def glucose_chair(c):
-    c.polygon([(x, y) for x, y in RING], color="ink", width=1.4)
-
-    # the ring oxygen
-    c.point(RING[2], color="white", r=5.5)
-    c.label(RING[2], r"\mathrm{O}", pos="center", color="membrane")
-
-    groups = {0: r"\mathrm{OH}", 1: r"\mathrm{CH_2OH}", 3: r"\mathrm{OH}", 5: r"\mathrm{OH}"}
-    for i, lab in groups.items():
-        x, y = RING[i]
-        d = outward(i)
-        tip = (x + 0.78 * d[0], y + 0.78 * d[1])
-        c.segment((x, y), tip, color="muted", width=1.1)
-        pos = "left" if d[0] < -0.3 else "right" if d[0] > 0.3 else ("above" if d[1] > 0 else "below")
-        c.label(tip, lab, pos=pos, size="footnotesize", color="membrane")
-
-    # one axial hydrogen, pointing straight down, well clear of the groups
-    x, y = RING[4]
-    c.segment((x, y), (x, y - 0.6), color="accent", width=1.1)
-    c.label((x, y - 0.6), r"\mathrm{H}", pos="below", size="footnotesize")
-    c.label((x, y - 0.3), r"\text{axial}", pos="right", size="footnotesize", color="accent", math=False)
-
-    c.text((0.0, -2.25), "every large group is equatorial", pos="center", size="footnotesize", color="mutedtext")
+    inch(c)
+    m = glucopyranose(c, (2.4, 0), b=0.55, width=1.2, hi="O2 C2-O2 O3 C3-O3 O4 C4-O4 C6 C5-C6 O6 C6-O6")
+    m.number("C1", "$1$", -60, 0.13, color="muted")
+    lines(c, (3.55, 0.08), "carbon 1, its group|can point either way", pos="right", align="left", color="muted")
+    lines(c, (2.75, -0.95), "every large group is equatorial,|so none crowds another", pos="below", gap=0)

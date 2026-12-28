@@ -1,7 +1,7 @@
 ---
 title: Ánh sáng hồng ngoại
 source: content/F3-organic-chemistry-for-biology/16-who-is-it/03-infrared-light.md
-source_hash: ba074885
+source_hash: 9253563d
 translator: agent:f3-ch16
 reviewed_by: ""
 ---
@@ -26,13 +26,13 @@ Dao động dãn carbonyl là tín hiệu to và rõ nhất trong cả phổ. M�
 
 Dao động dãn $\mathrm{O{-}H}$ là một ngọn đồi rộng gần $3200\ \mathrm{to}\ 3550\ \mathrm{cm^{-1}}$. Nó rộng, không nhọn, vì các nhóm $\mathrm{O{-}H}$ tạo liên kết hydrogen với nhau ở một dải cường độ, và mỗi cường độ dịch dải đi một chút. Một ngọn đồi rộng ở xa bên trái nói một alcohol hay một acid. Dao động dãn $\mathrm{N{-}H}$ của một amin nằm trong cùng vùng cao nhưng hẹp hơn, và thường hiện thành một hoặc hai chỗ lõm nhỏ.
 
-::: figure fig:f3-16-ir-bands {fig=f3-16-ir-bands width=0.95 alt="Một thang số sóng nằm ngang chạy từ 4000 bên trái xuống 500 bên phải, chiều thường gặp của một biểu đồ hồng ngoại. Các dải có nhãn nằm dọc theo nó: một dải rộng ghi O-H và N-H gần 3300, một dải ghi C-H gần 2900, một dải hẹp mạnh ghi C=O gần 1715, một dải yếu ghi C=C gần 1650, và một dải ghi C-O gần 1100. Vùng dưới 1500 được tô bóng và ghi là vùng vân tay. Một lời chú thích ghi đọc các nhóm từ bên trái; dưới 1500 mẫu hình là riêng có ở phân tử."}
+::: figure fig:f3-16-ir-bands {fig=f3-16-ir-bands width=0.95 alt="Một thang số sóng nằm ngang chạy từ 4000 bên trái xuống 500 bên phải, chiều thường gặp của một biểu đồ hồng ngoại. Các dải màu đứng trên nó: một dải rộng ghi O-H và N-H gần 3300, một dải ghi C-H gần 2900, một dải hẹp và cao ghi C=O, mạnh, gần 1715, một dải thấp ghi C=C, yếu, gần 1650, và một dải ghi C-O gần 1100. Vùng dưới 1500 được tô bóng và ghi là vùng vân tay. Một lời chú thích ghi đọc các nhóm từ bên trái; dưới 1500 mẫu hình là của riêng một phân tử."}
 Các dải hồng ngoại của các nhóm thường gặp, trên thang số sóng. Các dải $\mathrm{O{-}H}$ và $\mathrm{N{-}H}$ rộng nằm xa bên trái gần $3300\ \mathrm{cm^{-1}}$, carbonyl nhọn gần $1715\ \mathrm{cm^{-1}}$, và $\mathrm{C{-}O}$ đơn gần $1100\ \mathrm{cm^{-1}}$ [@mcmurry2023]. Dưới $1500\ \mathrm{cm^{-1}}$ là vùng vân tay, một mẫu hình dày đặc riêng có ở mỗi phân tử.
 :::
 
 Dưới khoảng $1500\ \mathrm{cm^{-1}}$ phổ biến thành một tập dày đặc các chỗ lõm gọi là vùng vân tay. Các chỗ lõm ở đó đến từ cả khung chuyển động cùng lúc, nên chúng quá rối để đọc theo từng nhóm. Nhưng mẫu hình là riêng có ở một phân tử, như một vân tay. Nếu một ẩn số và một hợp chất đã biết cho cùng một vùng vân tay, chúng là cùng một phân tử.
 
-::: figure fig:f3-16-ir-spectrum {fig=f3-16-ir-spectrum width=0.95 alt="Hai phổ hồng ngoại, cái nọ trên cái kia, mỗi phổ là một đường nét độ truyền qua lõm xuống, trên một trục số sóng từ 4000 bên trái đến 500 bên phải. Đường trên, ghi là một alcohol, có một chỗ lõm sâu rộng gần 3300 được khoanh tròn và ghi là O-H rộng, một chỗ lõm gần 2900 cho C-H, và một chỗ lõm gần 1050 cho C-O, không có chỗ lõm gần 1715. Đường dưới, ghi là một ketone, có một chỗ lõm sâu nhọn gần 1715 được khoanh tròn và ghi là C=O, một chỗ lõm gần 2900 cho C-H, và không có chỗ lõm rộng gần 3300. Một lời chú thích ghi alcohol cho thấy một O-H rộng và không có carbonyl; ketone cho thấy một carbonyl nhọn và không có O-H."}
+::: figure fig:f3-16-ir-spectrum {fig=f3-16-ir-spectrum width=0.95 alt="Hai phổ hồng ngoại, cái nọ trên cái kia, mỗi phổ là một đường nét lõm xuống ở nơi ánh sáng bị hấp thụ, trên cùng một trục số sóng từ 4000 bên trái đến 500 bên phải. Đường trên, ghi là một alcohol, có một chỗ lõm sâu rộng gần 3300 được khoanh tròn và ghi là O-H rộng, một chỗ lõm gần 2900 cho C-H, và một chỗ lõm gần 1050 cho C-O; đoạn phẳng gần 1715 ghi là không có carbonyl. Đường dưới, ghi là một ketone, có một chỗ lõm sâu nhọn gần 1715 được khoanh tròn và ghi là C=O và một chỗ lõm gần 2900 cho C-H; đoạn phẳng gần 3300 ghi là không có O-H."}
 Hai phổ đọc cạnh nhau, các minh hoạ đã dựng với các dải chính từ phổ chuẩn [@mcmurry2023]. Alcohol cho thấy một ngọn đồi $\mathrm{O{-}H}$ rộng gần $3300\ \mathrm{cm^{-1}}$ và không có carbonyl. Ketone cho thấy một chỗ lõm carbonyl nhọn, mạnh gần $1715\ \mathrm{cm^{-1}}$ và không có đồi rộng. Một cái liếc phân biệt hai nhóm.
 :::
 

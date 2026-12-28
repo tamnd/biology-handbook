@@ -35,7 +35,7 @@ Answer these four questions first. If an answer does not come, read the place na
 
 The way through the chapter is in @fig:f3-11-chapter-map. It starts with the acyl group and the four families it makes. It then draws the one mechanism that makes and cuts them all, addition to the carbonyl and then the loss of a group. It ranks the four families as acyl donors and says why the cell chose the thioester. It cuts a derivative with water, the hydrolysis, and shows why a peptide bond is so hard to cut. It ends in the cell, with the acetyl group of acetyl-CoA, the making of a fat and a peptide, and the drugs aspirin and penicillin. Read the sections in order, because each one uses the one before.
 
-::: figure fig:f3-11-chapter-map {fig=f3-11-chapter-map width=0.95 alt="A path with six stops, left to right. The acyl group and its family, an acyl group with four partner groups fanning off it. Four derivatives, four small boxes for ester, amide, thioester and anhydride. Add then eliminate, a nucleophile arriving at a carbonyl and a group leaving. The ladder of donors, a staircase from anhydride down to amide. Cutting with water, a water molecule splitting a bond. Acyl transfer in the cell, a ring and a chain with a small enzyme. The last stop is drawn a little larger."}
+::: figure fig:f3-11-chapter-map {fig=f3-11-chapter-map width=0.95 alt="A path with six stops, left to right. The acyl group and its family, an acyl group with four partner groups fanning off it. Four derivatives, four small boxes for ester, amide, thioester and anhydride. Add then eliminate, a nucleophile arriving at a carbonyl and a group leaving. The ladder of donors, a staircase from anhydride down to amide. Cutting with water, a water molecule splitting a bond. Acyl transfer in the cell, a ring and a chain with a small enzyme. The last stop is drawn in the accent colour."}
 Six stops. First the acyl group and the four families it makes with a leaving group. Then a closer look at the ester, the amide, the thioester and the anhydride. Then the one add-then-eliminate mechanism that makes and cuts them all. Then the ladder that ranks them as acyl donors. Then the cut with water, the hydrolysis. Last, the transfer at work in the cell and in two medicines.
 :::
 
@@ -43,7 +43,7 @@ Six stops. First the acyl group and the four families it makes with a leaving gr
 
 Write your answers to these two questions on paper before you read on, and keep the paper. A wrong guess is useful: you will know the moment when you change your mind.
 
-1. An ester, an amide and a thioester all carry the same acyl group, joined to oxygen, to nitrogen or to sulphur. One of the three gives its acyl group up most easily, so it is the best acyl donor. Which one do you expect, and why? Write down your choice and your reason.
+1. An ester, an amide and a thioester all carry the same acyl group, joined to oxygen, to nitrogen or to sulfur. One of the three gives its acyl group up most easily, so it is the best acyl donor. Which one do you expect, and why? Write down your choice and your reason.
 2. A fat is an ester and a protein is a chain of amides. Left in warm water, which one falls apart first, the ester bond of the fat or the amide bond of the protein? Write your guess.
 
 @sec:the-ladder-of-acyl-donors answers the first question, and @sec:cutting-with-water answers the second.

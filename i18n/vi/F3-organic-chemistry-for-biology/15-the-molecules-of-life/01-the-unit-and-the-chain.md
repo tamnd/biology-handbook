@@ -1,7 +1,7 @@
 ---
 title: Đơn vị và mạch
 source: content/F3-organic-chemistry-for-biology/15-the-molecules-of-life/01-the-unit-and-the-chain.md
-source_hash: 96ce50ca
+source_hash: 7173d11f
 translator: agent:f3-ch15
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Một polymer của tế bào là lớn. Một phân tử tinh bột giữ hàng
 Một đại phân tử là một phân tử lớn đến mức nó hành xử không giống một phân tử nhỏ: nó không trôi tự do theo cách một đường trôi, và hình dạng của nó quan trọng ngang với các phần của nó. Các đại phân tử của tế bào là các polymer của bốn họ, cùng với vài thứ khác. Staudinger lần đầu lập luận rằng đây là những phân tử đơn nhất chứ không phải các cụm, và các phép đo của những năm 1930 đã chứng minh điều đó [@staudinger1920].
 :::
 
-::: figure fig:f3-15-monomer-polymer {fig=f3-15-monomer-polymer width=0.9 alt="Ba hình từ trái sang phải nối bằng các mũi tên. Bên trái, một hình nhỏ ghi là một monomer, một đơn vị, với hai dấu nhỏ ở hai bên nơi nó có thể nối. Ở giữa, năm hình nối thành một hàng qua các dấu ấy, ghi là một polymer, một mạch các đơn vị. Bên phải, một đường lượn sóng dài gồm nhiều hình, gập lại trên chính nó, ghi là một đại phân tử, một mạch đủ lớn để giữ hình dạng riêng. Một lời chú thích ghi một đơn vị, một mạch các đơn vị, và một mạch dài đến mức là một phân tử của loại riêng nó."}
+::: figure fig:f3-15-monomer-polymer {fig=f3-15-monomer-polymer width=0.9 alt="Ba hình từ trái sang phải nối bằng các mũi tên. Bên trái, một hình tròn ghi là một monomer, một đơn vị, với một dấu ngắn ở mỗi bên nơi nó có thể nối. Ở giữa, năm hình nối thành một hàng qua các dấu ấy, ghi là một polymer, một mạch đơn vị. Bên phải, một hàng dài gồm nhiều hình, gập lại trên chính nó, ghi là một đại phân tử, một mạch dài đến mức giữ được hình dạng riêng."}
 Đơn vị, mạch và phân tử lớn. Một monomer là một đơn vị với các chỗ để nối. Một polymer là nhiều monomer nối đầu nối đuôi. Một đại phân tử là một polymer đủ dài để kích thước và hình dạng của nó định cách nó hành xử. Bốn họ phân tử của sự sống được dựng trên một kế hoạch này.
 :::
 

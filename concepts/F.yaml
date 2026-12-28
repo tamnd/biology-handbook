@@ -876,7 +876,7 @@
 - id: carboxylic-acid-derivative
   term:
     en: carboxylic acid derivative
-    vi: dẫn xuất của acid carboxylic
+    vi: dẫn xuất của carboxylic acid
   home: F3/11-acyl-transfer/01-the-acyl-group-and-its-family
   prerequisites: [acyl-group, carboxyl-group]
 - id: acyl-transfer

@@ -1,12 +1,12 @@
 ---
 title: Oxi hoá khử và gốc tự do
 source: content/F3-organic-chemistry-for-biology/14-redox-and-radicals/index.md
-source_hash: c798426d
+source_hash: 869aa271
 translator: agent:f3-ch14
 reviewed_by: ""
 ---
 
-::: figure fig:f3-14-opening-plate {fig=f3-14-opening-plate width=1 alt="Một bức tranh chia hai nửa. Bên trái, một quả táo cắt ra để trong không khí chuyển từ nhạt sang nâu trong vài phút, vẽ là ba lát sẫm dần. Một hình phóng to cho thấy hoá học: một vòng carbon với hai nhóm O H mất hai hydrogen vào không khí, và carbon kết thúc với hai liên kết đôi với oxygen, ghi là sự oxi hoá, mất hydrogen. Bên phải, một quả táo cắt thứ hai quét nước chanh vẫn giữ nhạt màu. Hình phóng to của nó cho thấy vitamin C đưa một hydrogen cho không khí thay cho quả táo, ghi là một chất chống oxi hoá chịu đòn thay. Một lời chú thích ghi oxygen làm quả táo cắt ngả nâu bằng cách lấy đi hydrogen của nó; một chất chống oxi hoá giữ nó nhạt màu bằng cách đưa hydrogen của chính mình."}
+::: figure fig:f3-14-opening-plate {fig=f3-14-opening-plate width=1 alt="Một bức tranh chia hai nửa. Bên trái, một quả táo cắt ra để trong không khí chuyển từ nhạt sang nâu trong vài phút, vẽ là ba nửa quả sẫm dần. Một hình phóng to cho thấy hoá học: một vòng carbon với hai nhóm O H mất hai hydrogen, và vòng kết thúc với hai liên kết đôi với oxygen, ghi là sự oxi hoá, mất hydrogen. Bên phải, một quả táo cắt thứ hai cạnh một lát chanh, có tiêu đề quét nước chanh, vẫn giữ nhạt màu. Hình phóng to của nó cho thấy cấu trúc của vitamin C, với một mũi tên ghi hai H từ nó tới O 2, ghi là vitamin C, một chất chống oxi hoá, chịu đòn thay. Một lời chú thích ghi oxygen làm táo ngả nâu bằng cách lấy hydrogen của nó; chất chống oxi hoá giữ táo nhạt màu bằng cách cho hydrogen của mình."}
 Cắt một quả táo và để nó trên bàn. Trong vài phút phần thịt nhạt màu ngả nâu. Quét nước chanh lên một lát cắt thứ hai và nó giữ nhạt màu suốt một giờ. Màu nâu là quả táo phản ứng với oxygen của không khí: phần thịt mất các nguyên tử hydrogen và nhận các liên kết với oxygen. Thay đổi đó là một sự oxi hoá. Nước chanh mang một phân tử, vitamin C, phản ứng với oxygen trước và nhờ đó bảo vệ quả táo. Phân tử đó là một chất chống oxi hoá. Chương này nói về hai thứ hoá học đằng sau bức tranh: sự cho và nhận electron chậm, đếm được mà một tế bào chạy trên đó, và hoá học một electron nhanh của gốc tự do mà nó phải giữ trong vòng kiểm soát.
 :::
 
@@ -22,7 +22,7 @@ Sau chương này bạn có thể:
 - nói một carbon dời hướng nào khi nó bị oxi hoá hay bị khử, và gọi tên các bước oxi hoá khử thường gặp của tế bào, từ alcohol sang aldehyde sang acid và từ alkene sang alkane;
 - gọi tên [[hydride-transfer>|chuyển hydride]] là bước hai electron của oxi hoá khử, và nói [[nad>|NAD]] và các [[flavin>|flavin]] mang hydride ra sao;
 - nói một [[radical>|gốc tự do]] là gì, vẽ [[homolysis>|sự phân cắt đồng li]] bằng hai mũi tên móc câu, và theo một [[radical-chain>|chuỗi gốc tự do]] qua ba giai đoạn của nó;
-- nói vì sao oxygen là một gốc tự do và tạo ra [[reactive-oxygen-species>|dạng oxy phản ứng]], và một [[antioxidant>|chất chống oxi hoá]] như vitamin E dừng một chuỗi trong một màng ra sao.
+- nói vì sao oxygen là một gốc tự do và tạo ra [[reactive-oxygen-species>|dạng oxygen phản ứng]], và một [[antioxidant>|chất chống oxi hoá]] như vitamin E dừng một chuỗi trong một màng ra sao.
 
 ## Bạn đã sẵn sàng chưa?
 
@@ -39,7 +39,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu trả lời kh
 
 Lối đi qua chương nằm trong @fig:f3-14-chapter-map. Nó bắt đầu bằng cách đếm mức oxi hoá của một carbon, một con số đọc thẳng ra từ hình vẽ. Nó gọi tên sự tăng của con số đó là sự oxi hoá và sự giảm là sự khử. Nó đi qua các bước oxi hoá khử thường gặp của tế bào. Rồi nó cho thấy hydride, đồng xu hai electron mà một tế bào chi, và các vật mang NAD và các flavin. Chương sau đó chuyển sang thế giới một electron: gốc tự do và sự phá đều một liên kết, chuỗi gốc tự do, oxygen và các dạng phản ứng của nó, và chất chống oxi hoá kết thúc một chuỗi. Hãy đọc các mục theo thứ tự, vì mỗi mục dùng mục trước.
 
-::: figure fig:f3-14-chapter-map {fig=f3-14-chapter-map width=0.95 alt="Một con đường có tám điểm dừng, từ trái sang phải. Đếm mức oxi hoá, một carbon với các liên kết của nó với oxygen được ghi dấu. Sự oxi hoá và sự khử, một mũi tên lên và một mũi tên xuống. Các bước oxi hoá khử của sự sống, một alcohol chuyển thành một acid. Đồng tiền hydride, một H với hai chấm dời đến một vòng. Electron chưa ghép đôi, một chấm đơn trên một nguyên tử. Chuỗi gốc tự do, một vòng lặp ba mũi tên. Oxygen và các dạng phản ứng, một O2 với hai chấm. Chất chống oxi hoá, một phân tử dừng vòng lặp lại. Bốn điểm dừng đầu được vẽ bằng một màu cho thế giới hai electron và bốn điểm cuối bằng một màu khác cho thế giới một electron."}
+::: figure fig:f3-14-chapter-map {fig=f3-14-chapter-map width=0.95 alt="Một con đường có tám điểm dừng xếp thành hai hàng, mỗi hàng bốn điểm. Hàng trên, màu xanh và có tiêu đề thế giới hai electron: đếm mức oxi hoá, một carbon với liên kết đôi của nó với oxygen được đánh dấu; sự oxi hoá và sự khử, một mũi tên lên và một mũi tên xuống; các bước oxi hoá khử của sự sống, một bậc thang với một mũi tên đi lên; đồng tiền hydride, một H với hai chấm dời đến một vòng. Hàng dưới, màu đỏ và có tiêu đề thế giới một electron: electron độc thân, một chấm đơn trên một nguyên tử; chuỗi gốc tự do, một vòng lặp ba mũi tên; oxygen và các dạng phản ứng, một O2 với hai chấm; chất chống oxi hoá, một vòng nhỏ bên trong vòng lặp làm nó dừng lại."}
 Tám điểm dừng chia hai nhóm. Bốn điểm đầu là thế giới hai electron đếm được của oxi hoá khử: đếm mức oxi hoá của một carbon, gọi tên sự tăng của nó là sự oxi hoá và sự giảm là sự khử, đi qua các bước oxi hoá khử của tế bào, và chi hydride qua NAD và các flavin. Bốn điểm cuối là thế giới một electron của gốc tự do: electron chưa ghép đôi và sự phân cắt đồng li, chuỗi gốc tự do, oxygen và các dạng phản ứng của nó, và chất chống oxi hoá kết thúc một chuỗi.
 :::
 

@@ -1,35 +1,29 @@
-"""F3, Chapter 9, fig:reverse-pair. Elimination and addition on one energy graph."""
+"""F3, Chapter 9, fig:f3-09-reverse-pair. Addition and elimination run over the same highest point from the two sides."""
 
-from _f3_09 import CODE, w  # noqa: F401
+from _f3_kit import CODE, frame, hill, inch  # noqa: F401
 from bhb.figlib import figure
 
-ALT = ("One energy graph with the reaction progress on the horizontal axis and energy on the vertical axis. A single"
-       " curve rises from a lower left well, labelled alkene plus water, to one peak in the middle, then falls to a"
-       " lower right well, labelled alcohol. A right-pointing arrow along the top is labelled addition, uses the"
-       " double bond; a left-pointing arrow along the top is labelled elimination, makes the double bond. The one"
-       " peak is marked the same highest point for both directions. A note reads a reaction and its reverse share one"
-       " path and one peak; only the direction differs.")
 
-
-@figure("f3-09-reverse-pair", size=(w(0.95), 2.9), aspect="auto", alt=ALT)
+@figure("f3-09-reverse-pair",
+    size=(5.02, 2.9),
+    alt="One energy graph with the reaction progress on the horizontal axis and energy on the vertical axis."
+    " A single curve rises from a well at the left, labelled alkene plus water, to a high peak, drops into"
+    " a dip labelled carbocation, crosses a second, lower peak, and falls to a lower well at the right,"
+    " labelled alcohol. A right-pointing arrow along the top is labelled addition, uses the double bond; a"
+    " left-pointing arrow along the top is labelled elimination, makes the double bond. The high peak is"
+    " marked the same highest point. A note reads a reaction and its reverse share one path and one"
+    " highest point.")
 def reverse_pair(c):
-    x0, x1, y0, y1 = 0.9, 9.6, 0.8, 2.6
-    c.path([(x0, y0), (x1 + 0.2, y0)], color="ink", width=0.9, arrow="->")
-    c.path([(x0, y0), (x0, y1 + 0.3)], color="ink", width=0.9, arrow="->")
-    c.text(((x0 + x1) / 2, y0 - 0.32), "progress", pos="center", size="footnotesize", color="mutedtext")
-    c.text((x0 - 0.1, y1 + 0.2), "energy", pos="right", size="footnotesize", color="mutedtext")
-
-    # the single curve with one peak
-    c.spline([(1.6, 1.2), (3.2, 1.35), (5.25, 2.5), (7.3, 1.1), (8.9, 0.98)], color="accent", width=1.3)
-    c.point((5.25, 2.5), color="ink", r=1.6)
-    c.text((5.25, 2.72), "the same highest point", pos="center", size="footnotesize", color="mutedtext")
-
-    # the wells
-    c.text((2.0, 1.0), "alkene + water", pos="center", size="footnotesize", color="ink")
-    c.text((8.3, 0.78), "alcohol", pos="center", size="footnotesize", color="ink")
-
-    # the two directions, each along its slope
-    c.arrow((2.9, 1.7), (4.3, 2.2), color="ink", width=0.8)
-    c.text((2.7, 2.05), "addition", pos="center", size="footnotesize", color="ink")
-    c.arrow((7.0, 1.7), (5.9, 2.2), color="mutedtext", width=0.8)
-    c.text((7.6, 2.05), "elimination", pos="center", size="footnotesize", color="mutedtext")
+    inch(c)
+    frame(c, 4.6, 1.85, "progress", "energy")
+    hill(c, [0.25, 1.6, 2.4, 3.05, 4.35], [0.7, 1.55, 0.95, 1.2, 0.35], color="ink")
+    c.point((1.6, 1.55), color="accent", r=2.8)
+    c.text((1.6, 1.62), "the same highest point", pos="above", color="accent")
+    c.text((2.4, 0.88), "carbocation", pos="below", gap=0, color="muted")
+    c.text((0.7, 0.56), "alkene + water", pos="below", gap=0)
+    c.text((4.1, 0.26), "alcohol", pos="below", gap=0)
+    c.arrow((0.35, 2.2), (1.95, 2.2), color="accent", width=1.3)
+    c.text((1.15, 2.24), "addition, uses the double bond", pos="above")
+    c.arrow((4.25, 2.2), (2.65, 2.2), color="dna", width=1.3)
+    c.text((3.45, 2.24), "elimination, makes the double bond", pos="above")
+    c.text((2.3, -0.4), "a reaction and its reverse share one path and one highest point", pos="center", color="muted")

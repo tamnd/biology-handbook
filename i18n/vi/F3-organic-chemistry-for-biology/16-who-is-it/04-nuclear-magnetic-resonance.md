@@ -1,7 +1,7 @@
 ---
 title: Cộng hưởng từ hạt nhân
 source: content/F3-organic-chemistry-for-biology/16-who-is-it/04-nuclear-magnetic-resonance.md
-source_hash: 85236093
+source_hash: 02ba9eb5
 translator: agent:f3-ch16
 reviewed_by: ""
 ---
@@ -38,11 +38,11 @@ Lần đọc thứ tư là phong phú nhất. Một tín hiệu thường không
 
 Trong ethanol $\mathrm{CH_3}$ có $\mathrm{CH_2}$ làm hàng xóm, với hai hydrogen, nên $\mathrm{CH_3}$ bị tách thành $2+1=3$ vạch, một bộ ba vạch. $\mathrm{CH_2}$ có $\mathrm{CH_3}$ làm hàng xóm, với ba hydrogen, nên $\mathrm{CH_2}$ bị tách thành $3+1=4$ vạch, một bộ bốn vạch. Một bộ ba vạch cạnh một bộ bốn vạch là dấu hiệu của một nhóm ethyl, $\mathrm{CH_3CH_2}$, gắn vào một thứ khác, và các nhà hoá học đọc nó chỉ bằng một cái liếc.
 
-::: figure fig:f3-16-nmr-spectrum {fig=f3-16-nmr-spectrum width=0.95 alt="Một phổ cộng hưởng từ hạt nhân trên một trục ghi phần triệu, chạy từ khoảng 5 bên trái xuống 0 bên phải, với một đường mốc ở 0 ghi là TMS. Ba tín hiệu đứng lên từ đường nền. Một bộ bốn vạch gần 3,7 ghi là CH2, cạnh oxygen, diện tích 2. Một vạch đơn gần 2,5 ghi là OH, diện tích 1. Một bộ ba vạch gần 1,2 ghi là CH3, diện tích 3. Dưới mỗi tín hiệu một bậc nhỏ cho thấy diện tích của nó, theo tỉ lệ 2 trên 1 trên 3. Một lời chú thích ghi ba tín hiệu: CH2 là một bộ bốn vạch, CH3 một bộ ba vạch, và các diện tích đếm các hydrogen."}
+::: figure fig:f3-16-nmr-spectrum {fig=f3-16-nmr-spectrum width=0.95 alt="Một phổ cộng hưởng từ hạt nhân trên một trục ghi độ dịch tính bằng phần triệu, chạy từ 5 bên trái xuống 0 bên phải, với một vạch mốc nhỏ ở 0 ghi là TMS. Ba tín hiệu đứng lên từ đường nền. Một bộ bốn vạch gần 3,7 ghi là CH2, cạnh oxygen, diện tích 2. Một vạch đơn gần 2,5 ghi là OH, diện tích 1. Một bộ ba vạch gần 1,2 ghi là CH3, diện tích 3. Trên mỗi tín hiệu một bậc nhỏ cho thấy diện tích của nó, theo tỉ lệ 2 trên 1 trên 3. Một lời chú thích ghi các diện tích đếm số hydrogen; khoảng tách được vẽ rộng hơn thực tế."}
 Phổ NMR của ethanol, một minh hoạ đã dựng với các độ dịch và sự tách vạch từ phổ chuẩn [@mcmurry2023]. Ba tín hiệu, nên ba loại hydrogen. $\mathrm{CH_2}$ gần 3,7 ppm là một bộ bốn vạch, bị tách bởi ba hydrogen của $\mathrm{CH_3}$; $\mathrm{CH_3}$ gần 1,2 ppm là một bộ ba vạch, bị tách bởi hai của $\mathrm{CH_2}$. Các diện tích là 2 trên 1 trên 3.
 :::
 
-::: figure fig:f3-16-nmr-splitting {fig=f3-16-nmr-splitting width=0.9 alt="Một bức tranh về quy tắc n cộng 1 trên khung ethanol. Bên trái, cấu trúc CH3-CH2-OH với một mũi tên từ nhóm CH2 sang nhóm CH3 và ngược lại. Bên phải, hai kết quả. CH3 nhìn hàng xóm của nó là CH2, có 2 hydrogen, nên nó bị tách thành 2 cộng 1 bằng 3 vạch, vẽ thành một bộ ba vạch. CH2 nhìn hàng xóm của nó là CH3, có 3 hydrogen, nên nó bị tách thành 3 cộng 1 bằng 4 vạch, vẽ thành một bộ bốn vạch. Một lời chú thích ghi một tập hydrogen bị tách thành nhiều hơn một vạch so với số hydrogen trên carbon kế bên."}
+::: figure fig:f3-16-nmr-splitting {fig=f3-16-nmr-splitting width=0.9 alt="Một bức tranh về quy tắc n cộng 1 trên khung ethanol. Bên trái, cấu trúc CH3-CH2-OH với một mũi tên từ nhóm CH3 sang nhóm CH2 và một mũi tên ngược lại, ghi là mỗi nhóm nhìn hàng xóm của nó. Bên phải, hai kết quả. CH3 có 2 hàng xóm, nên nó bị tách thành 2 cộng 1 bằng 3 vạch, vẽ thành một bộ ba vạch. CH2 có 3 hàng xóm, nên nó bị tách thành 3 cộng 1 bằng 4 vạch, vẽ thành một bộ bốn vạch. Một lời chú thích ghi nhiều hơn một vạch so với số hydrogen trên carbon kế bên."}
 Quy tắc $n+1$ trên ethanol. Một tập hydrogen bị tách thành nhiều hơn một vạch so với số hydrogen trên carbon hàng xóm. $\mathrm{CH_3}$, cạnh hai hydrogen, là một bộ ba vạch; $\mathrm{CH_2}$, cạnh ba, là một bộ bốn vạch. Sự tách vạch đếm các hàng xóm và nhờ đó nối các carbon thành một mạch.
 :::
 

@@ -34,11 +34,11 @@ Một nhóm rời tốt là một base yếu, bằng lòng giữ cặp liên k�
 :::
 
 ::: answer chk:f3-08-why-protonate
-Thêm một proton vào oxy của nhóm hydroxyl. Khi đó nó có thể ra đi như nước, một base yếu và một nhóm rời tốt, thay vì như hydroxide, một base mạnh.
+Thêm một proton vào oxygen của nhóm hydroxyl. Khi đó nó có thể ra đi như nước, một base yếu và một nhóm rời tốt, thay vì như hydroxide, một base mạnh.
 :::
 
 ::: answer chk:f3-08-cell-leaving
-Một nhóm phosphate, mà điện tích của nó được trải ra trên nhiều oxy nhờ cộng hưởng, nên nó bằng lòng với cặp. Thioether trung hoà của SAM, vì một phân tử trung hoà giữ cặp tốt hơn nhiều so với một phân tử tích điện.
+Một nhóm phosphate, mà điện tích của nó được trải ra trên nhiều oxygen nhờ cộng hưởng, nên nó bằng lòng với cặp. Thioether trung hoà của SAM, vì một phân tử trung hoà giữ cặp tốt hơn nhiều so với một phân tử tích điện.
 :::
 
 ::: answer chk:f3-08-backside
@@ -58,7 +58,7 @@ Cái cán đại diện cho nhóm rời. Khi chất ái nhân đẩy vào lưng,
 :::
 
 ::: answer chk:f3-08-need-stereocentre
-Một nhóm methyl trơn có ba hydro giống hệt nhau, nên carbon trông như nhau trước và sau cú lộn. Để thấy cú lộn bạn cần một tâm lập thể, một carbon có bốn nhóm đều khác nhau.
+Một nhóm methyl trơn có ba hydrogen giống hệt nhau, nên carbon trông như nhau trước và sau cú lộn. Để thấy cú lộn bạn cần một tâm lập thể, một carbon có bốn nhóm đều khác nhau.
 :::
 
 ::: answer chk:f3-08-inversion-proves
@@ -98,7 +98,7 @@ Vì carbon methyl nhỏ và thoáng, nên một chất ái nhân tới lưng c�
 :::
 
 ::: answer chk:f3-08-sam-targets
-DNA, qua một base; một protein, qua nitơ của một mạch nhánh lysine hay arginine; và một phân tử nhỏ, qua một oxy hoặc một nitơ, như nitơ của noradrenaline.
+DNA, qua một base; một protein, qua nitrogen của một mạch nhánh lysine hay arginine; và một phân tử nhỏ, qua một oxygen hoặc một nitrogen, như nitrogen của noradrenaline.
 :::
 
 ::: answer chk:f3-08-recall
@@ -106,7 +106,7 @@ DNA, qua một base; một protein, qua nitơ của một mạch nhánh lysine h
 2. Một nhóm rời tốt là một base yếu, bằng lòng giữ cặp một khi nó ra đi.
 3. Lối một bước là một cuộc tấn công từ phía sau qua một trạng thái chuyển tiếp, kèm nghịch đảo; lối hai bước mất nhóm rời trước thành một carbocation, rồi cộng chất ái nhân từ một trong hai mặt.
 4. Carbon, nhóm rời, chất ái nhân và dung môi; định luật tốc độ báo cáo một phản ứng đã đi lối nào.
-5. SAM, với nhóm methyl của nó trên một lưu huỳnh dương, theo lối một bước, để lại SAH. Nó methyl hoá DNA, protein và các phân tử nhỏ.
+5. SAM, với nhóm methyl của nó trên một sulfur dương, theo lối một bước, để lại SAH. Nó methyl hoá DNA, protein và các phân tử nhỏ.
 :::
 
 ## Bài toán
@@ -122,13 +122,13 @@ DNA, qua một base; một protein, qua nitơ của một mạch nhánh lysine h
 :::
 
 ::: answer exr:f3-08-name-partners
-1. Chất ái nhân thiolate, nhóm rời bromide. 2. Chất ái nhân oxy của nước, nhóm rời nước. 3. Chất ái nhân oxy của phân tử nhỏ, nhóm rời SAH.
+1. Chất ái nhân thiolate, nhóm rời bromide. 2. Chất ái nhân oxygen của nước, nhóm rời nước. 3. Chất ái nhân oxygen của phân tử nhỏ, nhóm rời SAH.
 :::
 
 ::: solution exr:f3-08-name-partners
-1. Lưu huỳnh thiolate là chất ái nhân, qua cặp electron tự do và điện tích âm của nó; brom là nhóm rời và ra đi như bromide.
-2. Oxy của nước đi vào là chất ái nhân; hydroxyl đã proton hoá ra đi như nước, một base yếu.
-3. Oxy của phân tử nhỏ là chất ái nhân; nhóm rời là phần còn lại của SAM, vốn ra đi như thioether trung hoà SAH.
+1. Sulfur thiolate là chất ái nhân, qua cặp electron tự do và điện tích âm của nó; brom là nhóm rời và ra đi như bromide.
+2. Oxygen của nước đi vào là chất ái nhân; hydroxyl đã proton hoá ra đi như nước, một base yếu.
+3. Oxygen của phân tử nhỏ là chất ái nhân; nhóm rời là phần còn lại của SAM, vốn ra đi như thioether trung hoà SAH.
 :::
 
 ::: answer exr:f3-08-leaving-rank
@@ -162,12 +162,12 @@ DNA, qua một base; một protein, qua nitơ của một mạch nhánh lysine h
 :::
 
 ::: answer exr:f3-08-inversion
-1. Cái cán đại diện cho nhóm rời; ba nan đại diện cho ba nhóm còn lại. 2. Ba hydro của nó giống nhau, nên cú lộn không hiện ra. 3. Sản phẩm là dạng ảnh gương, enantiomer, tại carbon đó.
+1. Cái cán đại diện cho nhóm rời; ba nan đại diện cho ba nhóm còn lại. 2. Ba hydrogen của nó giống nhau, nên cú lộn không hiện ra. 3. Sản phẩm là dạng ảnh gương, enantiomer, tại carbon đó.
 :::
 
 ::: solution exr:f3-08-inversion
 1. Cái cán là nhóm rời, và ba nan là ba nhóm còn lại trên carbon; đỉnh ô đã khép là lưng, nơi chất ái nhân đẩy vào.
-2. Một nhóm methyl trơn có ba hydro giống hệt nhau, nên carbon trông như nhau trước và sau cú lộn; không có tính thuận nghịch tay nào để đảo.
+2. Một nhóm methyl trơn có ba hydrogen giống hệt nhau, nên carbon trông như nhau trước và sau cú lộn; không có tính thuận nghịch tay nào để đảo.
 3. Nếu carbon là một tâm lập thể, cú lộn một bước làm cho sản phẩm thành dạng ảnh gương, enantiomer, của chất phản ứng tại carbon đó.
 :::
 
@@ -192,32 +192,32 @@ DNA, qua một base; một protein, qua nitơ của một mạch nhánh lysine h
 :::
 
 ::: answer exr:f3-08-protonate-oh
-1. Nó sẽ ra đi như hydroxide, một base mạnh. 2. Khi đó oxy có thể ra đi như nước, một base yếu. 3. Nối oxy với một phosphate, để nó ra đi như một nhóm phosphate.
+1. Nó sẽ ra đi như hydroxide, một base mạnh. 2. Khi đó oxygen có thể ra đi như nước, một base yếu. 3. Nối oxygen với một phosphate, để nó ra đi như một nhóm phosphate.
 :::
 
 ::: solution exr:f3-08-protonate-oh
 1. Một hydroxyl trơn sẽ phải ra đi như hydroxide, vốn là một base mạnh và giữ cặp của nó quá chặt để đi.
 2. Thêm một proton cho $\mathrm{-OH_2^+}$, vốn có thể ra đi như nước, một base yếu và một nhóm rời tốt.
-3. Một tế bào có thể nối oxy với một nhóm phosphate, nên oxy ra đi như một phosphate bền mà điện tích của nó được trải ra nhờ cộng hưởng.
+3. Một tế bào có thể nối oxygen với một nhóm phosphate, nên oxygen ra đi như một phosphate bền mà điện tích của nó được trải ra nhờ cộng hưởng.
 :::
 
 ::: answer exr:f3-08-sam
-1. Nitơ của mạch nhánh là chất ái nhân, carbon methyl là ái điện tử, SAH là nhóm rời. 2. Một mũi tên từ cặp electron tự do của nitơ tới carbon methyl, một mũi tên từ liên kết carbon-với-lưu-huỳnh sang lưu huỳnh. 3. Carbon methyl thoáng và không thể giữ một điện tích.
+1. Nitrogen của mạch nhánh là chất ái nhân, carbon methyl là ái điện tử, SAH là nhóm rời. 2. Một mũi tên từ cặp electron tự do của nitrogen tới carbon methyl, một mũi tên từ liên kết carbon-với-lưu-huỳnh sang sulfur. 3. Carbon methyl thoáng và không thể giữ một điện tích.
 :::
 
 ::: solution exr:f3-08-sam
-1. Cặp electron tự do của nitơ là chất ái nhân, carbon methyl là ái điện tử, bị làm cho nghèo bởi lưu huỳnh dương, và nhóm rời là SAH, thioether trung hoà.
-2. Một mũi tên cong chạy từ cặp electron tự do của nitơ tới carbon methyl, và một mũi tên thứ hai chạy từ liên kết carbon-với-lưu-huỳnh sang lưu huỳnh.
-3. Carbon methyl nhỏ và thoáng, nên nitơ tới lưng của nó, và nó không thể giữ một điện tích dương, nên không có carbocation hình thành; phép chuyển đi theo lối một bước.
+1. Cặp electron tự do của nitrogen là chất ái nhân, carbon methyl là ái điện tử, bị làm cho nghèo bởi sulfur dương, và nhóm rời là SAH, thioether trung hoà.
+2. Một mũi tên cong chạy từ cặp electron tự do của nitrogen tới carbon methyl, và một mũi tên thứ hai chạy từ liên kết carbon-với-lưu-huỳnh sang sulfur.
+3. Carbon methyl nhỏ và thoáng, nên nitrogen tới lưng của nó, và nó không thể giữ một điện tích dương, nên không có carbocation hình thành; phép chuyển đi theo lối một bước.
 :::
 
 ::: answer exr:f3-08-sam-targets
-1. DNA, protein và các phân tử nhỏ. 2. Một base của DNA; một nitơ của một mạch nhánh lysine hay arginine; một oxy hoặc một nitơ của một phân tử nhỏ. 3. SAH, một thioether trung hoà.
+1. DNA, protein và các phân tử nhỏ. 2. Một base của DNA; một nitrogen của một mạch nhánh lysine hay arginine; một oxygen hoặc một nitrogen của một phân tử nhỏ. 3. SAH, một thioether trung hoà.
 :::
 
 ::: solution exr:f3-08-sam-targets
 1. Một tế bào methyl hoá DNA của nó, các protein của nó và các phân tử nhỏ bằng SAM.
-2. Chất ái nhân là một base của DNA, nitơ của một mạch nhánh lysine hay arginine của một protein, hoặc một oxy hay nitơ của một phân tử nhỏ, như nitơ của noradrenaline.
+2. Chất ái nhân là một base của DNA, nitrogen của một mạch nhánh lysine hay arginine của một protein, hoặc một oxygen hay nitrogen của một phân tử nhỏ, như nitrogen của noradrenaline.
 3. Mỗi phép chuyển để lại SAH, S-adenosylhomocysteine, một thioether trung hoà.
 :::
 
@@ -228,7 +228,7 @@ Hãy để đỉnh ô đã khép là lưng của carbon, nơi chất ái nhân �
 ::: answer exr:f3-08-umbrella-lab
 1. Đỉnh, lưng của carbon, bị đẩy vào; cái cán, nhóm rời, nhượng bộ; và ba nan đu xuyên qua phía bên kia, nên carbon lộn ngược.
 2. Ba màu hiện ra ở trật tự ảnh gương, cho thấy tâm lập thể đã lộn thành dạng ảnh gương của nó.
-3. Với hai nan cùng một màu bạn không thể phân biệt trước với sau, vì hai nhóm giống nhau; một nhóm methyl trơn, với ba hydro giống hệt nhau, không cho thấy cú lộn vì cùng lý do.
+3. Với hai nan cùng một màu bạn không thể phân biệt trước với sau, vì hai nhóm giống nhau; một nhóm methyl trơn, với ba hydrogen giống hệt nhau, không cho thấy cú lộn vì cùng lý do.
 :::
 
 ::: hint exr:f3-08-build-mechanism

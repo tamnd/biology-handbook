@@ -4,7 +4,7 @@ title: From the line to the model
 
 You can now read any skeletal formula. The last skill is to go the whole way back: from a bare line to the full count of atoms, and then to a model you can hold. Counting the atoms is the test that you have truly read the drawing, because it uses every rule at once. @fig:f3-02-count-atoms shows how to count a small branched molecule.
 
-::: figure fig:f3-02-count-atoms {fig=f3-02-count-atoms width=0.85 alt="A skeletal formula of 2-methylbutane: a central carbon with three branches, numbered. The branches run to a carbon on the lower left, a carbon straight up, and a carbon on the lower right that leads to a fourth carbon. The five carbons are numbered 1 to 5. Beside each carbon is its count of hidden hydrogens: 3 H, 1 H, 3 H, 2 H, 3 H. Below: 5 C, and 3 plus 1 plus 2 plus 3 plus 3 equals 12 H, then the molecular formula C5 H12."}
+::: figure fig:f3-02-count-atoms {fig=f3-02-count-atoms width=0.85 alt="A skeletal formula of 2-methylbutane: a central carbon with three branches, numbered. The branches run to a carbon on the lower left, a carbon straight up, and a carbon on the lower right that leads to a fourth carbon. The five carbons are numbered 1 to 5. Beside each carbon is its count of hidden hydrogens: 3 H, 1 H, 3 H, 2 H, 3 H. Below: 5 C, and 3 plus 1 plus 3 plus 2 plus 3 equals 12 H, then the molecular formula C5 H12."}
 Counting the atoms of 2-methylbutane. Number the carbons so you miss none: here there are five. Then count the hidden hydrogens on each from the rule of @sec:reading-the-line, and add them up to twelve. The molecular formula is $\mathrm{C_5H_{12}}$.
 :::
 

@@ -1,48 +1,56 @@
-"""F3, Chapter 16, fig:ir-bands. Where the common groups absorb on the infrared wavenumber scale."""
+"""F3, Chapter 16, fig:f3-16-ir-bands. The infrared bands of the common groups on the scale of wavenumber."""
 
-from _f3_16 import CODE, w, wn_pos  # noqa: F401
-from bhb.figlib import figure
-
-ALT = ("A horizontal scale of wavenumber running from 4000 on the left down to 500 on the right, the usual direction"
-       " of an infrared chart. Labelled bands sit along it: a broad band marked O-H and N-H near 3300, a band marked"
-       " C-H near 2900, a strong narrow band marked C=O near 1715, a weak band marked C=C near 1650, and a band"
-       " marked C-O near 1100. The region below 1500 is shaded and labelled the fingerprint region. A caption reads"
-       " read the groups from the left; below 1500 the pattern is unique to the molecule.")
-
-TICKS = [4000, 3000, 2000, 1000, 500]
-BANDS = [
-    (3300, 1.4, r"\mathrm{O{-}H},\ \mathrm{N{-}H}", "broad"),
-    (2900, 1.0, r"\mathrm{C{-}H}", None),
-    (1715, 1.7, r"\mathrm{C{=}O}", "strong"),
-    (1650, 0.7, r"\mathrm{C{=}C}", "weak"),
-    (1100, 1.1, r"\mathrm{C{-}O}", None),
-]
+from _f3_16 import WAVE, axis, scale
+from _f3_kit import CODE, f, inch, lines  # noqa: F401
+from bhb.figlib import BACK, figure, tint
 
 
-@figure("f3-16-ir-bands", size=(w(0.95), 3.0), aspect="auto", alt=ALT)
+@figure("f3-16-ir-bands",
+    size=(5.02, 2.2),
+    alt="A horizontal scale of wavenumber running from 4000 on the left down to 500 on the right, the usual"
+    " direction of an infrared chart. Coloured bands stand on it: a broad band marked O-H and N-H near"
+    " 3300, a band marked C-H near 2900, a narrow tall band marked C=O, strong, near 1715, a low band"
+    " marked C=C, weak, near 1650, and a band marked C-O near 1100. The region below 1500 is shaded and"
+    " labelled the fingerprint region. A caption reads read the groups from the left; below 1500 the"
+    " pattern belongs to one molecule.")
 def ir_bands(c):
-    y = 0.5
-    # the shaded fingerprint region, below 1500 wavenumbers
-    xf = wn_pos(1500)
-    c.region([(xf, y), (3.5, y), (3.5, y + 2.6), (xf, y + 2.6)], color="light", k=0.5)
-    c.text(((xf + 3.5) / 2, y + 0.25), "fingerprint region", pos="center", size="scriptsize", color="mutedtext")
-    # the scale, drawn left (4000) to right (500)
-    c.path([(0, y), (3.6, y)], color="ink", width=0.6, arrow="->")
-    c.label((3.6, y), r"\text{wavenumber}/\mathrm{cm^{-1}}", pos="below", size="footnotesize", gap=3)
-    for wn in TICKS:
-        x = wn_pos(wn)
-        c.segment((x, y), (x, y - 0.08), color="ink", width=0.5)
-        c.text((x, y - 0.08), str(wn), pos="below", size="footnotesize", color="ink")
-    # the bands, as narrow or broad markers rising from the scale
-    for wn, h, lab, note in BANDS:
-        x = wn_pos(wn)
-        if note == "broad":
-            c.spline([(x - 0.22, y + h - 0.35), (x, y + h), (x + 0.22, y + h - 0.35)],
-                     color="accent", width=1.3)
-        else:
-            c.segment((x, y), (x, y + h), color="accent", width=1.4)
-        c.label((x, y + h), lab, pos="above", size="scriptsize", color="ink")
-        if note and note != "broad":
-            c.text((x, y + h - 0.3), note, pos="right", size="scriptsize", color="mutedtext")
-    c.text((1.8, y + 2.85), "read the groups from the left; below 1500 the pattern is unique to the molecule",
-           pos="center", size="scriptsize", color="ink")
+    inch(c)
+    at = scale(0.1, 4.75, 4000, 500)
+    axis(c, 0, 4.85, 0, at, (4000, 3500, 3000, 2500, 2000, 1500, 1000, 500))
+    c.label((1.75, -0.32), WAVE, pos="below", gap=0)
+    high = 0.85
+    c.path(
+        [(at(1500), 0), (at(500), 0), (at(500), high), (at(1500), high)],
+        closed=True,
+        fill=tint("ink", 0.9),
+        color=None,
+        layer=BACK,
+    )
+    c.polyline(
+        [(at(1500) + 0.02, -0.28), (at(1500) + 0.02, -0.33), (at(500), -0.33), (at(500), -0.28)],
+        color="muted",
+        width=0.8,
+    )
+    c.text((at(1000), -0.37), "fingerprint region", pos="below", gap=0, color="muted")
+    for a, b, h, color in (
+        (3550, 3150, 0.7, "water"),
+        (3000, 2850, 0.6, "membrane"),
+        (1745, 1690, 0.85, "accent"),
+        (1665, 1635, 0.3, "plastid"),
+        (1200, 1050, 0.6, "dna"),
+    ):
+        c.path([(at(a), 0), (at(b), 0), (at(b), h), (at(a), h)], closed=True, fill=tint(color, 0.35), color=None)
+    lines(c, (at(3350), 0.76), "O-H and N-H:|broad", pos="above", gap=0)
+    c.label((at(2925), 0.66), f("C-H"), pos="above", gap=0)
+    c.label((at(1745) - 0.05, 0.75), f("C=O"), pos="left", gap=0, color="accent")
+    c.text((at(1745) - 0.05, 0.56), "strong", pos="left", gap=0, color="accent")
+    c.segment((at(1650), 0.32), (at(1600), 0.95), color="muted", width=0.7)
+    c.label((at(1600), 1.14), f("C=C"), pos="above", gap=0)
+    c.text((at(1600), 0.98), "weak", pos="above", gap=0)
+    c.label((at(1125), 0.62), f("C-O"), pos="above", gap=0)
+    c.text(
+        (2.43, -0.68),
+        "read the groups from the left; below 1500 the pattern belongs to one molecule",
+        pos="center",
+        color="muted",
+    )

@@ -1,54 +1,51 @@
-"""F3, Chapter 4, fig:no-rotation. Left: a double bond cannot turn, because its second shared pair, the cloud above
-and below, would have to tear. Right: the chains on a double bond are therefore fixed. On the same side, cis, the
-chain bends into a wide V; on opposite sides, trans, the chain runs nearly straight."""
+"""F3, Chapter 4, fig:f3-04-no-rotation. A double bond cannot turn, so the chains on it are fixed on one side or on
+opposite sides."""
+
+import math
 
 import numpy as np
-
-from _f3_04 import w  # noqa: F401
-from bhb.figlib import figure
-
-
-def oval(cx, cy, rx, ry, n=48):
-    a = np.linspace(0, 2 * np.pi, n, endpoint=False)
-    return [(cx + rx * np.cos(t), cy + ry * np.sin(t)) for t in a]
+from _f3_kit import CODE, Mol, Part, inch, lines, tick  # noqa: F401
+from bhb.figlib import figure, tint
 
 
-@figure("f3-04-no-rotation", size=(w(1), 2.6),
-        alt="On the left, a carbon-carbon double bond drawn as two parallel lines, with a shaded cloud above and"
-            " below the bond to show the second shared pair. A curved arrow tries to turn one end, and a large cross"
-            " through it is labelled no turn, about 260 kilojoules per mole. On the right, two molecules. The top"
-            " one, labelled cis, has both chains leaving the double bond on the same side, so the whole molecule"
-            " bends into a wide V. The bottom one, labelled trans, has the chains on opposite sides, so the molecule"
-            " runs nearly straight.")
+@figure("f3-04-no-rotation",
+    size=(5.29, 2.8),
+    alt="On the left, a carbon-carbon double bond drawn as two parallel lines, with a cloud shaded above and"
+    " below the bond to show the second shared pair. A curved arrow tries to turn one end, and a large"
+    " cross through it is labelled no turn, about 260 kilojoules per mole. On the right, two molecules."
+    " The top one, labelled cis, has both chains leaving the double bond on the same side, so the whole"
+    " molecule bends into a wide V. The bottom one, labelled trans, has the chains on opposite sides, so"
+    " the molecule runs nearly straight. A note says cis bends, trans stays straight.")
 def no_rotation(c):
-    # --- left panel: the locked double bond with its cloud
-    lx = -3.2
-    a, b = (lx - 0.7, 0.0), (lx + 0.7, 0.0)
-    c.region(oval(lx, 0.55, 0.95, 0.42), color="accent", k=0.78)
-    c.region(oval(lx, -0.55, 0.95, 0.42), color="accent", k=0.78)
-    c.segment((a[0], 0.09), (b[0], 0.09), color="ink", width=1.4)
-    c.segment((a[0], -0.09), (b[0], -0.09), color="ink", width=1.4)
-    c.point(a, color="ink", r=2.0)
-    c.point(b, color="ink", r=2.0)
-    # a curved arrow for the attempted turn, with a cross over it
-    c.arc((b[0], 0.0), 0.75, 40, 150, color="ink", width=0.9, arrow="->")
-    c.segment((lx - 0.5, 1.5), (lx + 0.5, 0.9), color="accent", width=1.6)
-    c.segment((lx - 0.5, 0.9), (lx + 0.5, 1.5), color="accent", width=1.6)
-    c.text((lx, -1.6), "no turn: about 260 kJ/mol", pos="center", size="footnotesize", color="ink")
-
-    # --- right panel: cis bends, trans stays straight
-    # cis: double bond horizontal, both chains leave upward (same side)
-    cx, cyt = 2.6, 1.0
-    c.segment((cx - 0.45, cyt + 0.08), (cx + 0.45, cyt + 0.08), color="ink", width=1.3)
-    c.segment((cx - 0.45, cyt - 0.08), (cx + 0.45, cyt - 0.08), color="ink", width=1.3)
-    c.segment((cx - 0.45, cyt), (cx - 1.4, cyt + 0.85), color="ink", width=1.3)
-    c.segment((cx + 0.45, cyt), (cx + 1.4, cyt + 0.85), color="ink", width=1.3)
-    c.text((cx, cyt - 0.7), "cis: bends", pos="center", size="footnotesize")
-
-    # trans: chains leave on opposite sides, nearly straight
-    cyb = -1.3
-    c.segment((cx - 0.45, cyb + 0.08), (cx + 0.45, cyb + 0.08), color="ink", width=1.3)
-    c.segment((cx - 0.45, cyb - 0.08), (cx + 0.45, cyb - 0.08), color="ink", width=1.3)
-    c.segment((cx - 0.45, cyb), (cx - 1.4, cyb - 0.75), color="ink", width=1.3)
-    c.segment((cx + 0.45, cyb), (cx + 1.4, cyb + 0.75), color="ink", width=1.3)
-    c.text((cx, cyb - 1.15), "trans: nearly straight", pos="center", size="footnotesize")
+    inch(c)
+    p = Part(c, (0.95, 0.25))
+    for s in (1, -1):
+        p.path(
+            [(0.42 * math.cos(t), 0.19 * s + 0.12 * math.sin(t)) for t in np.linspace(0, 2 * math.pi, 40)],
+            color=None,
+            fill=tint("accent", 0.72),
+            closed=True,
+        )
+    Mol(p, (-0.22, 0), "C1:C 0,0; C2:C C1 0 =; H1:H C1 125; H2:H C1 -125; H3:H C2 55; H4:H C2 -55", b=0.44, width=1.2)
+    p.spline([(0.72, -0.42), (0.88, -0.15), (0.88, 0.15), (0.72, 0.42)], arrow="->", color="muted", width=1.2)
+    tick(p, (0.88, 0), 0.12, good=False)
+    lines(c, (0.95, -0.5), "no turn,|about 260 kilojoules per mole", pos="below", gap=0)
+    Mol(
+        c,
+        (2.75, 0.55),
+        "C0 0,0; C1 C0 50; C2 C1 -10; C3 C2 50; C4 C3 0 =; C5 C4 -50; C6 C5 10; C7 C6 -50",
+        b=0.3,
+        hi="C3=C4",
+        width=1.2,
+    )
+    c.text((4.85, 0.83), "cis", pos="center", color="accent")
+    Mol(
+        c,
+        (2.55, -0.55),
+        "C0 0,0; C1 C0 30; C2 C1 -30; C3 C2 30; C4 C3 -30 =; C5 C4 30; C6 C5 -30; C7 C6 30",
+        b=0.3,
+        hi="C3=C4",
+        width=1.2,
+    )
+    c.text((4.85, -0.47), "trans", pos="center", color="accent")
+    c.text((3.7, -0.95), "cis bends, trans stays straight", pos="center", color="muted")

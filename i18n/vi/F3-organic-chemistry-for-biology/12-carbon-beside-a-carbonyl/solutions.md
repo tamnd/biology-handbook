@@ -78,7 +78,7 @@ Thứ nhất, thioester làm enolate dễ hình thành hơn, vì sulfur làm v�
 :::
 
 ::: answer chk:f3-12-acetyl-uses
-Một tế bào dựng một acid béo bằng cách nối các đơn vị acetyl với các phản ứng ngưng tụ Claisen lặp lại, và nó khởi động chu trình acid citric bằng cách nối hai carbon của acetyl-CoA vào bốn carbon của oxaloacetate. Cái nào cũng được.
+Một tế bào dựng một acid béo bằng cách nối các đơn vị acetyl với các phản ứng ngưng tụ Claisen lặp lại, và nó khởi động chu trình citric acid bằng cách nối hai carbon của acetyl-CoA vào bốn carbon của oxaloacetate. Cái nào cũng được.
 :::
 
 ::: answer chk:f3-12-recall

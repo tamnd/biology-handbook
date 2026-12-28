@@ -1,6 +1,5 @@
-# F3, Chapter 14, fig:hydride-transfer-strip.
-"start": "đầu"
+# F3, Chapter 14, fig:f3-14-hydride-transfer-strip.
 "the alcohol": "alcohol"
-"product": "sản phẩm"
-"the aldehyde, oxidised": "aldehyde, bị oxi hoá"
-"NADH, reduced": "NADH, bị khử"
+"the aldehyde,\\\\oxidised": "aldehyde,\\\\bị oxi hoá"
+"NADH,\\\\reduced": "NADH,\\\\bị khử"
+"one curved arrow carries the hydride from the alcohol to the ring:\\\\the carbon is oxidised and the ring reduced": "một mũi tên cong mang hydride từ alcohol tới vòng:\\\\carbon bị oxi hoá và vòng bị khử"

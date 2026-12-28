@@ -1,7 +1,7 @@
 ---
 title: Amino acid và liên kết peptide
 source: content/F3-organic-chemistry-for-biology/15-the-molecules-of-life/05-amino-acids-and-the-peptide-bond.md
-source_hash: d931682e
+source_hash: 416f3234
 translator: agent:f3-ch15
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Lần nối là một sự ngưng tụ và lần cắt là một sự thuỷ ph�
 
 Một mạch amino acid có một khung lặp lại, giống nhau cho mọi protein, với các mạch bên treo trên nó từng cái một. Khung chạy nhóm amino, carbon alpha, carbonyl, rồi lặp lại, liên kết ở mỗi bước bằng một liên kết peptide. Thứ tự các mạch bên dọc theo khung này là điều làm một protein khác với protein khác, và thứ tự đó do gene định.
 
-::: figure fig:f3-15-peptide-bond {fig=f3-15-peptide-bond width=1 alt="Một phản ứng vẽ từ trái sang phải. Bên trái, hai amino acid cạnh nhau, mỗi amino acid có một carbon alpha trung tâm mang một nhóm amino N H 2, một nhóm carboxyl C O O H, một hydrogen, và một mạch bên đánh dấu R. Một mũi tên phản ứng ghi là ngưng tụ, mất nước nối nhóm carboxyl của amino acid thứ nhất với nhóm amino của amino acid thứ hai, với một phân tử nước rời đi, và mũi tên ngược ghi là thuỷ phân, cộng nước. Bên phải, phân tử đã nối, một dipeptide, với liên kết carbon-nitrogen mới đánh dấu là liên kết peptide, một amide, và một tấm phẳng tô bóng vẽ trên carbonyl và nitrogen ghi là phẳng và cứng. Bên dưới, một khung dài hơn được vẽ: nhóm amino, carbon alpha, carbonyl, lặp lại, với các mạch bên R1, R2, R3 treo ra. Một lời chú thích ghi liên kết peptide là một amide; khung lặp lại và các mạch bên khác nhau."}
+::: figure fig:f3-15-peptide-bond {fig=f3-15-peptide-bond width=1 alt="Một phản ứng vẽ từ trên xuống dưới. Ở trên cùng, hai amino acid cạnh nhau, mỗi amino acid có một carbon alpha trung tâm mang một nhóm amino N H 2, một nhóm carboxyl C O O H, một hydrogen, và một mạch bên, R1 hoặc R2. O H của amino acid thứ nhất và nhóm amino của amino acid thứ hai được tô màu. Mũi tên xuống ghi là ngưng tụ, mất nước, và mũi tên lên ghi là thuỷ phân, cộng nước. Ở giữa, phân tử đã nối, một dipeptide, với một phân tử nước bên cạnh; liên kết carbon-nitrogen mới được tô màu, một tấm màu nằm sau carbonyl và nitrogen, và nhãn ghi liên kết peptide, một amide, phẳng và cứng. Bên dưới, một khung dài hơn được vẽ: nitrogen, carbon alpha, carbonyl, lặp lại, với các mạch bên R1, R2, R3 treo ra. Một lời chú thích ghi khung lặp lại và các mạch bên khác nhau."}
 Liên kết peptide. Nhóm carboxyl của một amino acid và nhóm amino của amino acid kế tiếp tạo một amide, kèm mất nước. Amide đó là liên kết peptide. Nitrogen chia sẻ cặp của nó với carbonyl, nên liên kết phẳng và cứng. Khung lặp lại cùng ba nguyên tử, và các mạch bên, đánh dấu R, khác nhau từ đơn vị này sang đơn vị kia.
 :::
 
@@ -34,7 +34,7 @@ Hai mươi mạch bên là nơi các nhóm chức của Chương 3 trở lại. 
 
 Điểm là một protein không cần hoá học mới nào để làm việc của nó. Nó giữ, trong các mạch bên của nó, các acid và base, các liên kết hydrogen, các mảng nhờn, các cầu thiol và các vòng phẳng mà người đọc đã gặp từng cái một. Một protein là một mạch mang một bộ chọn lọc các nhóm chức của tập sách này, sắp theo một thứ tự đã chọn, và thế là đủ để dựng một enzyme, một sợi hay một bơm.
 
-::: figure fig:f3-15-side-chains {fig=f3-15-side-chains width=1 alt="Một lưới sáu ô, mỗi ô là một nhóm các mạch bên amino acid sắp theo nhóm chức mà nó mang. Ô một, nhờn: các mạch bên hydrocarbon thuần, không điện tích, đánh dấu nước đẩy chúng vào trong. Ô hai, hydroxyl và amide: các mạch bên với một O H hay một amide, đánh dấu các liên kết hydrogen. Ô ba, tính acid: các mạch bên với một nhóm carboxyl, đánh dấu âm ở pH 7. Ô bốn, tính base: các mạch bên với một nhóm amino hay một base nitrogen khác, đánh dấu dương ở pH 7. Ô năm, thiol: một mạch bên với một S H, đánh dấu tạo một cầu nối. Ô sáu, vòng thơm: ba mạch bên với các vòng phẳng, đánh dấu các vòng của Chương 13. Một lời chú thích ghi hai mươi mạch bên mang các nhóm chức của Chương 3, nhóm ở đây theo loại."}
+::: figure fig:f3-15-side-chains {fig=f3-15-side-chains width=1 alt="Một lưới sáu ô, mỗi ô là một nhóm các mạch bên amino acid sắp theo nhóm chức mà nó mang. Một thanh dày ở đầu mỗi ô chỉ khung. Ô một, nhờn: một mạch bên hydrocarbon thuần phân nhánh, đánh dấu không điện tích, nước đẩy vào trong. Ô hai, hydroxyl và amide: một mạch bên với một O H và một mạch bên với một amide, đánh dấu liên kết hydrogen. Ô ba, có tính acid: một mạch bên với một nhóm carboxylate, đánh dấu âm ở pH 7. Ô bốn, có tính base: một mạch bên dài kết thúc bằng N H 3 cộng, đánh dấu dương ở pH 7. Ô năm, thiol: một mạch bên với một S H, đánh dấu tạo một cầu nối. Ô sáu, thơm: một mạch bên với một vòng phẳng, đánh dấu các vòng của Chương 13. Một lời chú thích ghi các mạch bên mang các nhóm chức của Chương 3."}
 Các mạch bên, nhóm theo nhóm chức. Một mạch bên có thể là hydrocarbon nhờn, hoặc mang một hydroxyl hay amide cho các liên kết hydrogen, hoặc một carboxyl có tính acid, hoặc một nhóm amino có tính base, hoặc một thiol tạo một cầu nối, hoặc một vòng thơm phẳng. Đây là các nhóm chức của Chương 3 và các vòng của Chương 13, mang trên một khung.
 :::
 

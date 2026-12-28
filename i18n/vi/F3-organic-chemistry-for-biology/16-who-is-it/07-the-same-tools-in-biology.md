@@ -1,7 +1,7 @@
 ---
 title: Chính các công cụ ấy trong sinh học
 source: content/F3-organic-chemistry-for-biology/16-who-is-it/07-the-same-tools-in-biology.md
-source_hash: 5d943237
+source_hash: 8fed4b27
 translator: agent:f3-ch16
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một protein là một chuỗi amino acid nối với nhau bằng các liên k�
 
 Bước làm điều này thành khả thi là một cách nhẹ nhàng để biến một protein nguyên vẹn thành một ion mà không phá vỡ nó. Năm 1989 John Fenn cho thấy một màn phun mịn gồm những giọt mang điện có thể mang một protein nguyên vẹn vào thể khí dưới dạng một ion, một phương pháp gọi là phun điện [@fenn1989]. Trước nó, một protein vỡ vụn trên đường vào. Sau nó, một protein có thể được cân nguyên vẹn hoặc theo mảnh, và một lĩnh vực mới, nghiên cứu toàn bộ protein của một tế bào, mọc lên từ đó. @fig:f3-16-biology-tools vẽ vân tay peptide cạnh ca phân tử nhỏ.
 
-::: figure fig:f3-16-biology-tools {fig=f3-16-biology-tools width=0.95 alt="Hai bảng. Bảng trái, ghi là gọi tên một protein, cho thấy một chuỗi dài bị kéo cắt thành vài peptide ngắn, mỗi peptide được mang đến một máy khối phổ đọc ra một dãy vạch, một vạch cho mỗi khối lượng peptide, ghi là một vân tay khối lượng peptide đối chiếu với một cơ sở dữ liệu. Bảng phải, ghi là gọi tên một chất chuyển hoá, cho thấy một tế bào giải phóng nhiều phân tử nhỏ vào một cột tách chúng thành một dãy đỉnh theo thời gian, mỗi đỉnh sau đó được một máy khối phổ cân, ghi là tách rồi cân hàng ngàn phân tử nhỏ. Một lời chú thích ghi chính các công cụ ấy mở rộng quy mô: cắt và cân một protein, tách và cân một tế bào đầy chất chuyển hoá."}
+::: figure fig:f3-16-biology-tools {fig=f3-16-biology-tools width=0.95 alt="Hai bảng. Bảng trái, ghi là gọi tên một protein, cho thấy một chuỗi hạt dài với các dấu cắt, rồi bốn peptide ngắn mà nó bị cắt thành, rồi một dãy bốn vạch trên một trục khối lượng trên điện tích, mỗi peptide một vạch, ghi là tập khối lượng là một vân tay. Bảng phải, ghi là gọi tên một chất chuyển hoá, cho thấy một tế bào đầy các phân tử nhỏ, một mũi tên đến một cột tách chúng thành các dải, và bên dưới là một dãy đỉnh theo thời gian, mỗi đỉnh sẽ được cân, ghi là hàng nghìn phân tử nhỏ. Một lời chú thích ghi cùng các công cụ ấy ở quy mô lớn hơn, cho một protein và cho cả một tế bào."}
 Bốn câu hỏi ở quy mô sinh học. Bên trái, một protein được cắt thành các peptide và mỗi peptide được cân; tập các khối lượng là một vân tay gọi tên protein [@fenn1989] [@nelson2021]. Bên phải, các phân tử nhỏ của một tế bào được tách bằng sắc ký và cân từng cái một. Các công cụ là của chương, được mở rộng quy mô.
 :::
 

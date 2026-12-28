@@ -1,40 +1,41 @@
-"""F3, Chapter 1, fig:isomers. Two molecules with the same formula: butane and isobutane, both C4H10.
+"""F3, Chapter 1, fig:f3-01-isomers. The two forms of four carbon atoms, and how fast the number of frames grows.
 
-Butane is a straight chain; isobutane is branched. Below, a small table of how many carbon skeletons each small
-formula allows.
+Boiling points and counts as in the caption (mcmurry2023).
 """
 
-from _f3_01 import CODE, chain, w, zigzag  # noqa: F401
+import math
+
+import numpy as np
+from _f3_01 import COS30, zigzag
+from _f3_kit import CODE, chem, inch, lines  # noqa: F401
 from bhb.figlib import figure
 
-COUNTS = [("4", "2"), ("5", "3"), ("6", "5"), ("7", "9")]
 
-
-@figure("f3-01-isomers", size=(w(1), 2.9),
-        alt="At the top, two skeletal molecules side by side, both labelled C4H10. On the left, butane, a straight"
-            " zigzag of four carbon atoms, boiling at minus 1 degree. On the right, isobutane, a central carbon"
-            " with three branches, boiling at minus 12 degrees. Below is a small table: four carbon atoms give two"
-            " skeletons, five give three, six give five, seven give nine.")
+@figure("f3-01-isomers",
+    size=(5.29, 1.9),
+    alt="On the left, two skeletal drawings labelled with the formula C4H10. The first is a straight zigzag"
+    " of four carbon atoms, labelled butane, boils at minus 1 degree. The second is a central carbon with"
+    " three lines out to carbon atoms, a branched shape, labelled isobutane, boils at minus 12 degrees. On"
+    " the right, a small table headed carbon atoms and number of skeletons, with rows: 4 gives 2, 5 gives"
+    " 3, 6 gives 5, 7 gives 9. A note says both molecules on the left share the formula C4H10 but differ"
+    " in how the atoms are joined.")
 def isomers(c):
-    # butane, a straight chain of four
-    pts = zigzag(-2.6, 1.3, 4, step=0.5, rise=0.34)
-    chain(c, pts)
-    c.text((-2.6, 0.5), r"butane", pos="center", size="footnotesize")
-    c.text((-2.6, 0.15), r"\mathrm{C_4H_{10}},\ -1\,°\mathrm{C}", pos="center", size="footnotesize", math=True)
-
-    # isobutane, a central carbon with three branches
-    cx, cy = 2.4, 1.35
-    c.segment((cx, cy), (cx, cy + 0.5))
-    c.segment((cx, cy), (cx - 0.5, cy - 0.34))
-    c.segment((cx, cy), (cx + 0.5, cy - 0.34))
-    c.text((cx, 0.5), r"isobutane", pos="center", size="footnotesize")
-    c.text((cx, 0.15), r"\mathrm{C_4H_{10}},\ -12\,°\mathrm{C}", pos="center", size="footnotesize", math=True)
-
-    # the count table, below a dividing line
-    c.segment((-3.4, -0.2), (3.4, -0.2), color="muted", width=0.7)
-    c.text((-3.2, -0.6), "carbon atoms", pos="left", size="footnotesize")
-    c.text((-3.2, -1.05), "skeletons", pos="left", size="footnotesize")
-    for i, (n, s) in enumerate(COUNTS):
-        x = 0.4 + i * 0.9
-        c.text((x, -0.6), n, pos="center", size="footnotesize")
-        c.text((x, -1.05), s, pos="center", size="footnotesize")
+    inch(c)
+    r = 0.32
+    zigzag(c, (0.05, 0), 4, r)
+    m = np.array([2.1, 0.1])
+    for a in (90, 210, 330):
+        c.segment(m, m + r * np.array([math.cos(math.radians(a)), math.sin(math.radians(a))]), width=1.2)
+    lines(c, (0.05 + 1.5 * r * COS30, -0.3), "butane|boils at $-1$ °C", pos="below", gap=0)
+    lines(c, (2.1, -0.3), "isobutane|boils at $-12$ °C", pos="below", gap=0)
+    chem(c, (1.27, 0.5), "C4H10", pos="above")
+    lines(c, (1.27, -0.76), "the same formula,|the atoms joined in another way", pos="below", gap=0, color="accent")
+    x0, x1, _xm, y0 = 3.25, 5.2, 4.2, 0.62
+    lines(c, (3.7, y0 + 0.02), "carbon|atoms", pos="above", gap=1)
+    lines(c, (4.7, y0 + 0.02), "number of|skeletons", pos="above", gap=1)
+    c.segment((x0, y0), (x1, y0), width=1.0)
+    for i, (n, k) in enumerate(((4, 2), (5, 3), (6, 5), (7, 9))):
+        y = y0 - 0.19 - 0.29 * i
+        c.label((3.7, y), str(n), pos="center")
+        c.label((4.7, y), str(k), pos="center", color="accent")
+        c.segment((x0, y - 0.145), (x1, y - 0.145), color="light" if i < 3 else "ink", width=0.7)

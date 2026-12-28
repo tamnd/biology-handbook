@@ -1,92 +1,94 @@
-"""F3, Chapter 12, fig:claisen-strip. The Claisen condensation of two acetyl units, in four numbered panels."""
+"""F3, Chapter 12, fig:f3-12-claisen-strip. The Claisen condensation of two acetyl-CoA in four steps."""
 
-from _f3_12 import CODE, double_bond, lone_pair, push, w  # noqa: F401
+from _f3_12 import coa, takes
+from _f3_kit import CODE, Mol, Part, card, dots, f, inch, push  # noqa: F401
 from bhb.figlib import figure
-
-ALT = ("Four panels, left to right, numbered. Panel one: an acetyl-CoA drawn as a methyl carbon, a carbonyl, and a"
-       " sulfur joined to a block labelled CoA; a base drawn as B lifts an alpha hydrogen off the methyl carbon, with"
-       " a curved arrow. Panel two: the enolate of the donor, its alpha carbon carrying a lone pair in the accent"
-       " colour, beside a second acetyl-CoA whose carbonyl carbon is marked delta plus; a curved arrow runs from the"
-       " alpha carbon to that carbonyl carbon. Panel three: the new carbon-to-carbon bond drawn, the acceptor oxygen"
-       " now an alkoxide, and a curved arrow showing the alkoxide pushing back down to reform the carbonyl and push the"
-       " S-CoA group out, which leaves as coenzyme A. Panel four: the product, a four-carbon chain with a carbonyl two"
-       " carbons from the thioester carbonyl, labelled a beta-keto thioester, with one coenzyme A released. A note"
-       " reads an aldol addition, then the leaving group goes: carbon joins to carbon.")
-
-
-def _acetyl(c, x, y, delta=False, alpha_accent=False):
-    """An acetyl-CoA: methyl carbon at (x, y), carbonyl to its right, then S and a CoA block."""
-    mcol = "accent" if alpha_accent else "ink"
-    c.label((x, y), r"\mathrm{CH_3}", pos="center", size="scriptsize", color=mcol)
-    c.segment((x + 0.22, y), (x + 0.42, y), color="ink", width=0.8)
-    c.label((x + 0.55, y), r"\mathrm{C}", pos="center", size="scriptsize", color="ink")
-    double_bond(c, (x + 0.55, y + 0.12), (x + 0.55, y + 0.34), color="ink", width=0.7)
-    c.label((x + 0.55, y + 0.46), r"\mathrm{O}", pos="center", size="scriptsize", color="ink")
-    c.segment((x + 0.67, y), (x + 0.85, y), color="ink", width=0.8)
-    c.label((x + 0.97, y), r"\mathrm{S}", pos="center", size="scriptsize", color="accent")
-    c.segment((x + 1.07, y), (x + 1.2, y), color="ink", width=0.8)
-    c.text((x + 1.35, y), "CoA", pos="left", size="scriptsize", color="mutedtext")
-    if delta:
-        c.label((x + 0.55, y - 0.2), r"\delta^+", pos="center", size="scriptsize", color="accent")
-
 
 PANELS = 4
 
 
-@figure("f3-12-claisen-strip", size=(w(1), 2.6), panels=4, cols=4, alt=ALT)
-def claisen_strip(cs):
-    # panel 1: a base lifts an alpha hydrogen off the methyl
-    a = cs[0]
-    a.text((0.05, 2.1), "1", pos="left", size="small", color="accent")
-    _acetyl(a, 0.35, 1.3)
-    a.label((0.35, 1.6), r"\alpha", pos="center", size="scriptsize", color="accent")
-    a.label((0.35, 1.0), r"\mathrm{H}", pos="center", size="scriptsize", color="accent")
-    a.segment((0.35, 1.18), (0.35, 1.08), color="accent", width=0.7)
-    a.label((0.1, 0.8), r"\mathrm{B}", pos="center", size="scriptsize", color="accent")
-    lone_pair(a, (0.2, 0.92), 150, dist=0.09, color="accent")
-    push(a, (0.35, 1.0), (0.2, 1.0), (0.2, 0.9))
-    a.caption = "lift the alpha H"
+@figure("f3-12-claisen-strip",
+    size=(5.29, 3.5),
+    alt="Four panels in two rows of two, lettered. Panel one: an acetyl-CoA drawn as a methyl carbon, a"
+    " carbonyl, and a sulfur joined to a block labelled CoA; a base drawn as B lifts an alpha hydrogen off"
+    " the methyl carbon, with two curved arrows. Panel two: the enolate of the donor, its alpha carbon"
+    " carrying a lone pair in the accent colour, beside a second acetyl-CoA whose carbonyl carbon is"
+    " marked delta plus; a curved arrow runs from the alpha carbon to that carbonyl carbon, and a second"
+    " one from the double bond onto the oxygen. Panel three: the new carbon-to-carbon bond drawn, the"
+    " acceptor oxygen now an alkoxide, and two curved arrows showing the alkoxide pushing back down to"
+    " reform the carbonyl and the S-CoA group going out with the pair of its bond, to leave as coenzyme A."
+    " Panel four: the product, a four-carbon chain with a carbonyl two carbons from the thioester"
+    " carbonyl, labelled a beta-keto thioester, with one coenzyme A released. A note reads an aldol"
+    " addition, then the leaving group goes: carbon joins to carbon.")
+def claisen_strip(c):
+    inch(c)
+    b = 0.34
+    W, H = 1.285, 0.72
 
-    # panel 2: the enolate meets a second acetyl-CoA
-    b = cs[1]
-    b.text((0.05, 2.1), "2", pos="left", size="small", color="accent")
-    _acetyl(b, 0.35, 1.6, alpha_accent=True)
-    lone_pair(b, (0.2, 1.6), 180, dist=0.12, color="accent")
-    _acetyl(b, 0.35, 0.7, delta=True)
-    push(b, (0.25, 1.5), (0.5, 1.05), (0.82, 0.78))
-    b.caption = "the enolate adds"
+    def place(i, name):
+        x, y = 1.31 + 2.68 * (i % 2), -1.53 * (i // 2)
+        card(c, x - W, y - H, x + W, y + H)
+        c.text((x - W + 0.08, y + H - 0.13), f"({'abcd'[i]})~{name}", pos="right", gap=0)
+        return Part(c, (x, y))
 
-    # panel 3: new bond, alkoxide, the S-CoA leaves
-    d = cs[2]
-    d.text((0.05, 2.1), "3", pos="left", size="small", color="accent")
-    d.label((0.35, 1.5), r"\mathrm{CH_2}", pos="center", size="scriptsize", color="accent")
-    d.segment((0.4, 1.36), (0.6, 1.1), color="accent", width=1.0)
-    d.circle((0.5, 1.22), 0.15, color="accent", width=0.8)
-    d.label((0.75, 0.95), r"\mathrm{C}", pos="center", size="scriptsize", color="ink")
-    d.label((0.75, 1.25), r"\mathrm{O}", pos="center", size="scriptsize", color="ink")
-    d.label((0.98, 1.4), r"-", pos="center", size="scriptsize", color="accent")
-    d.segment((0.75, 1.12), (0.75, 1.0), color="ink", width=0.7)
-    d.segment((0.87, 0.95), (1.05, 0.95), color="ink", width=0.8)
-    d.label((1.18, 0.95), r"\mathrm{S}", pos="center", size="scriptsize", color="accent")
-    push(d, (0.9, 1.1), (1.0, 1.0), (1.02, 0.95))
-    d.text((0.95, 0.5), "S-CoA leaves", pos="center", size="scriptsize", color="mutedtext")
-    d.caption = "reform, push out"
-
-    # panel 4: the beta-keto thioester product
-    e = cs[3]
-    e.text((0.05, 2.1), "4", pos="left", size="small", color="accent")
-    e.label((0.35, 1.3), r"\mathrm{CH_3}", pos="center", size="scriptsize", color="ink")
-    e.label((0.7, 1.5), r"\mathrm{O}", pos="center", size="scriptsize", color="ink")
-    double_bond(e, (0.7, 1.4), (0.7, 1.22), color="ink", width=0.7)
-    e.segment((0.52, 1.3), (0.62, 1.3), color="ink", width=0.8)
-    e.label((0.7, 1.1), r"\mathrm{C}", pos="center", size="scriptsize", color="ink")
-    e.segment((0.78, 1.1), (0.95, 1.1), color="ink", width=0.8)
-    e.circle((0.86, 1.1), 0.12, color="accent", width=0.8)
-    e.label((1.05, 1.1), r"\mathrm{C}", pos="center", size="scriptsize", color="ink")
-    e.label((1.3, 1.3), r"\mathrm{O}", pos="center", size="scriptsize", color="ink")
-    double_bond(e, (1.1, 1.18), (1.26, 1.26), color="ink", width=0.7)
-    e.segment((1.13, 1.1), (1.3, 1.1), color="ink", width=0.8)
-    e.label((1.42, 1.1), r"\mathrm{S}", pos="center", size="scriptsize", color="accent")
-    e.text((0.9, 0.55), "beta-keto thioester", pos="center", size="scriptsize", color="mutedtext")
-    e.text((0.9, 0.3), "one CoA freed", pos="center", size="scriptsize", color="mutedtext")
-    e.caption = "the product"
+    p = place(0, "lift the alpha H")
+    m = Mol(
+        p,
+        (0.25, 0.0),
+        "C1:C 0,0; O1:O C1 90 =; S1:S C1 330; C2:C C1 210; H1:H C2 150; H2:H C2 230; H3:H C2 300",
+        b=b,
+        width=1.2,
+        hi="H1 C2-H1",
+    )
+    coa(p, m["S1"])
+    takes(p, m, "H1", "C2", (-0.95, 0.12), 0, up=-0.05, bend=-0.06)
+    DONOR = "C1:C 0,0; O1:O C1 90 =; S1:S C1 210; "
+    p = place(1, "the enolate adds")
+    m = Mol(p, (-0.4, -0.1), DONOR + "C2:C C1 330; H2:H C2 -45; H3:H C2 240", b=b, width=1.2, hi="C2")
+    coa(p, m["S1"], left=True)
+    q = m.lone("C2", 40, color="accent")
+    p.label(m["C2"] + (0.0, 0.16), "-", pos="center", color="accent")
+    n = Mol(p, (0.38, 0.08), "C3:C 0,0; O3:O C3 100 =; M:CH3 C3 262; S2:S C3 -18", b=b, width=1.2)
+    coa(p, n["S2"])
+    p.label(n["C3"] + (0.14, 0.1), r"\delta^{+}", pos="center", color="accent")
+    push(p, q + (0.03, 0.04), n["C3"] + (-0.1, 0.0), bend=0.06)
+    push(p, n.mid("C3", "O3", 0.55) + (-0.05, 0), n["O3"] + (-0.11, -0.02), bend=0.12)
+    p = place(2, "reform, push out")
+    m = Mol(
+        p,
+        (-0.4, 0.0),
+        DONOR + "C2:CH2 C1 330; C3:C C2 30; O3:O- C3 90; M:CH3 C3 270; S2:S C3 340",
+        b=b,
+        width=1.2,
+        hi="C2-C3",
+        side={"C2": "below"},
+    )
+    coa(p, m["S1"], left=True)
+    coa(p, m["S2"])
+    q = m.lone("O3", 180, color="accent")
+    dots(p, m["O3"] + (0.17, -0.01), 0)
+    push(p, q + (-0.02, -0.04), m.mid("C3", "O3", 0.5) + (-0.03, 0), bend=-0.08)
+    push(p, m.mid("C3", "S2", 0.5) + (0, 0.05), m["S2"] + (0.02, 0.1), bend=0.1)
+    p = place(3, "the product")
+    m = Mol(
+        p,
+        (-0.36, 0.1),
+        DONOR + "C2:CH2 C1 330; C3:C C2 30; O3:O C3 90 =; M:CH3 C3 330",
+        b=b,
+        width=1.2,
+        hi="C2-C3",
+        side={"C2": "below"},
+    )
+    coa(p, m["S1"], left=True)
+    p.text((-0.55, -0.42), "beta-keto thioester", pos="center", color="muted")
+    n = Mol(p, (0.62, -0.36), "S9:S 0,0")
+    n.lone("S9", 180, 90, 270)
+    p.label((0.71, -0.24), "-", pos="center")
+    coa(p, n["S9"])
+    p.text((0.86, -0.59), "one CoA freed", pos="center", color="muted")
+    c.text(
+        (2.65, -2.42),
+        "an aldol addition, then the leaving group goes: carbon joins to carbon",
+        pos="center",
+        color="muted",
+    )

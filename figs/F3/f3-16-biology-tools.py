@@ -1,55 +1,85 @@
-"""F3, Chapter 16, fig:biology-tools. The same tools at the scale of biology: a protein and a cell of metabolites."""
+"""F3, Chapter 16, fig:f3-16-biology-tools. A protein cut into peptides and weighed, and the small molecules of a
+cell separated and weighed."""
 
-from _f3_16 import CODE, w  # noqa: F401
-from bhb.figlib import figure
+import math
 
-ALT = ("Two panels. The left panel, labelled name a protein, shows a long chain cut by scissors into several short"
-       " peptides, each peptide carried to a mass spectrometer that reads a row of lines, one line for each peptide"
-       " mass, labelled a peptide mass fingerprint matched to a database. The right panel, labelled name a"
-       " metabolite, shows a cell releasing many small molecules into a column that separates them into a row of"
-       " peaks over time, each peak then weighed by a mass spectrometer, labelled separate then weigh thousands of"
-       " small molecules. A caption reads the same tools scale up: cut and weigh a protein, separate and weigh a"
-       " cell full of metabolites.")
+import numpy as np
+from _f3_16 import MASS, axis, column, scale, sticks
+from _f3_kit import CODE, card, inch  # noqa: F401
+from bhb.figlib import figure, tint
 
 
-@figure("f3-16-biology-tools", size=(w(0.95), 3.3), aspect="auto", alt=ALT)
+@figure("f3-16-biology-tools",
+    size=(5.02, 2.9),
+    alt="Two panels. The left panel, labelled name a protein, shows a long chain of beads with cut marks,"
+    " then the four short peptides it is cut into, then a row of four lines on a mass over charge axis,"
+    " one line for each peptide, labelled the set of masses is a fingerprint. The right panel, labelled"
+    " name a metabolite, shows a cell full of many small molecules, an arrow to a column that separates"
+    " them into bands, and below it a row of peaks over time, each to be weighed, labelled thousands of"
+    " small molecules. A caption reads the same tools scale up, to a protein and to a whole cell.")
 def biology_tools(c):
-    # a divider between the two panels
-    c.segment((6.0, 0.3), (6.0, 3.0), color="light", width=0.8)
-    c.text((3.0, 3.0), "name a protein", pos="center", size="footnotesize", color="protein")
-    c.text((9.0, 3.0), "name a metabolite", pos="center", size="footnotesize", color="signal")
+    inch(c)
+    for x, title in ((1.2, "name a protein"), (3.75, "name a metabolite")):
+        card(c, x - 1.2, -1.15, x + 1.2, 1.25)
+        c.text((x, 1.11), title, pos="center", color="accent")
 
-    # left: a long chain cut into peptides, then weighed
-    chain = [(0.5, 2.2), (0.9, 2.45), (1.3, 2.2), (1.7, 2.45), (2.1, 2.2), (2.5, 2.45), (2.9, 2.2)]
-    c.path(chain, color="protein", width=1.2)
-    for cx in (1.1, 1.9, 2.7):
-        c.segment((cx, 2.55), (cx, 2.1), color="accent", width=0.7, dash="dashed")
-    c.text((1.7, 1.85), "cut into peptides", pos="center", size="scriptsize", color="mutedtext")
-    c.arrow((1.7, 1.6), (1.7, 1.25), color="ink", width=0.8)
-    # the row of peptide-mass lines
-    y = 0.7
-    c.path([(0.6, y), (2.9, y)], color="ink", width=0.6, arrow="->")
-    for dx, h in ((0.2, 0.4), (0.6, 0.5), (1.0, 0.35), (1.4, 0.45), (1.8, 0.3), (2.1, 0.4)):
-        c.segment((0.6 + dx, y), (0.6 + dx, y + h), color="ink", width=0.9)
-    c.text((1.7, 0.35), "a peptide mass fingerprint, matched to a database", pos="center",
-           size="scriptsize", color="ink")
+    def beads(x, y, n, color="protein", r=0.045):
+        c.segment((x, y), (x + 0.1 * (n - 1), y), width=1.2)
+        for i in range(n):
+            c.circle((x + 0.1 * i, y), r, fill=tint(color, 0.5), color="ink", width=0.7)
 
-    # right: a cell releasing small molecules into a column, then weighed
-    c.circle((7.0, 2.3), 0.4, color="water", width=1.0)
-    for px, py in ((7.4, 2.5), (7.5, 2.3), (7.45, 2.1), (7.6, 2.4)):
-        c.circle((px, py), 0.05, color="signal", width=0.6, fill="signal")
-    c.arrow((7.7, 2.3), (8.2, 2.3), color="ink", width=0.8)
-    # a column producing a row of peaks over time
-    c.path([(8.4, 2.55), (8.4, 2.05), (8.7, 2.05), (8.7, 2.55)], color="muted", width=0.9)
-    c.arrow((8.9, 2.3), (9.3, 2.3), color="ink", width=0.8)
-    yy = 1.0
-    c.path([(9.5, yy), (11.9, yy)], color="ink", width=0.6, arrow="->")
-    c.label((11.9, yy), r"\text{time}", pos="below", size="scriptsize", gap=2)
-    for px, h in ((0.2, 0.6), (0.8, 0.8), (1.4, 0.5), (2.0, 0.7)):
-        c.spline([(9.6 + px - 0.12, yy), (9.6 + px, yy + h), (9.6 + px + 0.12, yy)], color="ink", width=0.9)
-    c.text((9.0, 0.35), "separate then weigh thousands of small molecules", pos="center",
-           size="scriptsize", color="ink")
-
-    c.text((6.0, 0.05),
-           "the same tools scale up: cut and weigh a protein, separate and weigh a cell full of metabolites",
-           pos="center", size="scriptsize", color="ink")
+    beads(0.25, 0.8, 20)
+    for i in (5, 9, 14):
+        c.segment((0.2 + 0.1 * i, 0.9), (0.2 + 0.1 * i, 0.7), color="accent", width=1.4)
+    c.arrow((1.2, 0.62), (1.2, 0.4), color="muted", width=1.0)
+    c.text((1.28, 0.51), "cut into peptides", pos="right", gap=0, color="muted")
+    x = 0.18
+    for n in (5, 4, 5, 6):
+        beads(x, 0.24, n)
+        x += 0.1 * n + 0.03
+    c.arrow((1.2, 0.08), (1.2, -0.14), color="muted", width=1.0)
+    c.text((1.28, -0.03), "weigh each one", pos="right", gap=0, color="muted")
+    at = scale(0.2, 2.2, 0, 10)
+    axis(c, 0.2, 2.2, -0.68, label=MASS, low=0.05)
+    sticks(c, at, -0.68, 0.46, ((2.2, 62), (4.1, 100), (4.9, 48), (7.6, 80)))
+    c.text((1.2, -1.0), "the set of masses is a fingerprint", pos="center")
+    o = np.array([2.98, 0.62])
+    c.path(
+        [
+            o + 0.32 * np.array([math.cos(a) * (1 + 0.07 * math.sin(3 * a)), 0.85 * math.sin(a)])
+            for a in np.linspace(0, 2 * np.pi, 60)
+        ],
+        closed=True,
+        fill=tint("membrane", 0.8),
+        color="ink",
+        width=1.1,
+    )
+    np.random.default_rng(4)
+    spots = [
+        (-0.17, 0.08),
+        (-0.05, 0.16),
+        (0.1, 0.12),
+        (0.19, 0.0),
+        (0.08, -0.08),
+        (-0.06, -0.02),
+        (-0.18, -0.08),
+        (-0.04, -0.17),
+        (0.13, -0.17),
+    ]
+    for i, q in enumerate(spots):
+        c.point(o + q, color=("accent", "dna", "plastid")[i % 3], r=1.9)
+    c.arrow((3.38, 0.62), (3.62, 0.62), color="muted", width=1.0)
+    column(c, (3.8, 0.32), 0.2, 0.62, bands=((0.78, "accent"), (0.5, "dna"), (0.2, "plastid")), thick=0.07)
+    c.text((4.0, 0.62), "separate", pos="right", gap=0, color="muted")
+    c.arrow((3.8, 0.17), (3.8, -0.09), color="muted", width=1.0)
+    c.text((3.88, 0.04), "weigh each peak", pos="right", gap=0, color="muted")
+    axis(c, 2.75, 4.75, -0.68, label=r"$\text{time}$", low=0.05)
+    t = np.linspace(2.75, 4.75, 500)
+    peak = ((3.0, 0.5), (3.2, 0.9), (3.45, 0.35), (3.62, 0.7), (3.95, 1.0), (4.15, 0.45), (4.45, 0.75))
+    c.curve(
+        [(a, -0.67 + 0.44 * sum(h * math.exp(-(((a - q) / 0.035) ** 2)) for q, h in peak)) for a in t],
+        color="ink",
+        width=1.1,
+    )
+    c.text((3.75, -1.0), "thousands of small molecules", pos="center")
+    c.text((2.48, -1.32), "the same tools scale up, to a protein and to a whole cell", pos="center", color="muted")

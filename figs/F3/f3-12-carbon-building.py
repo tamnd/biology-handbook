@@ -1,53 +1,85 @@
-"""F3, Chapter 12, fig:carbon-building. Acetyl-CoA builds a fat and feeds the citric acid cycle."""
+"""F3, Chapter 12, fig:f3-12-carbon-building. Acetyl-CoA builds a fatty acid at the left and starts the citric acid
+cycle at the right."""
 
-from _f3_12 import CODE, w  # noqa: F401
+from _f3_12 import coa
+from _f3_kit import CODE, Mol, card, f, inch, lines  # noqa: F401
 from bhb.figlib import figure
 
-ALT = ("Two paths from a central acetyl-CoA, drawn as a two-carbon unit on a coenzyme A block. The path to the left is"
-       " labelled build a fat: the two-carbon unit joins a growing chain by a Claisen condensation, and a small loop"
-       " shows the step repeating to give a long sixteen-carbon chain, palmitate. The path to the right is labelled"
-       " burn the carbon: the two-carbon unit joins a four-carbon oxaloacetate by an aldol-type addition to make a"
-       " six-carbon citrate, the first step of the citric acid cycle. A note reads one activated two-carbon unit,"
-       " joined carbon to carbon, builds fats and feeds the citric acid cycle.")
 
-
-def _unit(c, x, y, label, math=True):
-    c.rounded_rect(x - 0.45, y - 0.22, x + 0.45, y + 0.22, 0.08, color="ink", width=0.8, fill="light")
-    if math:
-        c.label((x, y), label, pos="center", size="footnotesize", color="ink")
-    else:
-        c.text((x, y), label, pos="center", size="footnotesize", color="ink")
-
-
-@figure("f3-12-carbon-building", size=(w(0.95), 2.8), aspect="auto", alt=ALT)
+@figure("f3-12-carbon-building",
+    size=(5.02, 3.5),
+    alt="Two paths from a central acetyl-CoA, drawn as a two-carbon unit on a coenzyme A block. The path to"
+    " the left is labelled build a fat: a chain of four carbons grows to six and to eight, two carbons"
+    " each time, in a Claisen condensation, and a note reads again and again; at the end stands a long"
+    " sixteen-carbon chain, palmitate. The path to the right is labelled burn the carbon: the two-carbon"
+    " unit joins a four-carbon oxaloacetate by an aldol-type addition to make a six-carbon citrate, the"
+    " first step of the citric acid cycle. A note reads one activated two-carbon unit, joined carbon to"
+    " carbon, builds fats and feeds the citric acid cycle.")
 def carbon_building(c):
-    # central acetyl-CoA
-    cx, cy = 2.9, 1.9
-    c.text((cx, cy + 0.6), "acetyl-CoA", pos="center", size="footnotesize", color="accent")
-    c.text((cx, cy + 0.38), "a two-carbon unit", pos="center", size="scriptsize", color="mutedtext")
-    _unit(c, cx, cy, r"\mathrm{C_2{-}CoA}")
+    inch(c)
+    b = 0.34
+    m = Mol(
+        c, (2.35, 1.15), "C1:C 0,0; O1:O C1 90 =; S1:S C1 330; C2:H3C C1 210", b=b, width=1.2, hi="C1 C2 O1 C1=O1 C1-C2"
+    )
+    coa(c, m["S1"])
+    c.text((2.5, 0.72), "acetyl-CoA", pos="center")
+    c.arrow((1.8, 0.95), (1.35, 0.62), color="accent", width=1.3)
+    c.arrow((3.35, 0.95), (3.75, 0.62), color="accent", width=1.3)
+    card(c, 0, -1.6, 2.48, 0.55)
+    card(c, 2.6, -1.6, 4.98, 0.55)
+    c.text((1.24, 0.41), "build a fat", pos="center", color="accent")
+    c.text((3.81, 0.41), "burn the carbon", pos="center", color="accent")
 
-    # left path: build a fat
-    c.arrow((cx - 0.5, cy - 0.1), (1.3, 1.15), color="muted", width=0.8)
-    c.text((1.6, 1.5), "build a fat", pos="center", size="footnotesize", color="ink")
-    _unit(c, 1.1, 0.85, "Claisen", math=False)
-    c.spline([(0.75, 0.6), (0.5, 0.85), (0.75, 1.1)], color="accent", width=0.8, arrow="->")
-    c.text((0.75, 0.3), "again and again", pos="center", size="scriptsize", color="mutedtext")
-    c.arrow((1.55, 0.85), (2.1, 0.85), color="muted", width=0.8)
-    c.text((2.65, 0.85), "palmitate, 16 C", pos="left", size="footnotesize", color="ink")
-    c.path([(2.1, 0.78), (3.0, 0.78)], color="ink", width=1.2)
+    def zigzag(x, y, n, fresh, bb=0.155):
+        spec = "C1 0,0" + "".join(f"; C{k + 1} C{k} {30 if k % 2 else -30}" for k in range(1, n))
+        spec += "; O1:O C1 90 =" if n < 16 else "; O1:O C1 90 = 1.6; O2:O- C1 210 - 1.6"
+        hi = " ".join(f"C{k}-C{k + 1}" for k in range(1, fresh + 1))
+        return Mol(c, (x, y), spec, b=bb, width=1.2, hi=hi)
 
-    # right path: burn the carbon
-    c.arrow((cx + 0.5, cy - 0.1), (4.5, 1.15), color="muted", width=0.8)
-    c.text((4.4, 1.5), "burn the carbon", pos="center", size="footnotesize", color="ink")
-    _unit(c, 4.7, 0.85, r"\mathrm{C_4}")
-    c.text((4.7, 0.45), "oxaloacetate", pos="center", size="scriptsize", color="mutedtext")
-    c.arrow((5.2, 0.85), (5.6, 0.85), color="muted", width=0.8)
-    c.text((5.9, 0.85), "citrate, 6 C", pos="left", size="footnotesize", color="ink")
-    c.text((5.6, 0.45), "citric acid cycle", pos="left", size="scriptsize", color="mutedtext")
-
-    # note
-    c.text((3.4, 0.0), "one activated two-carbon unit, joined carbon to carbon,", pos="center",
-           size="footnotesize", color="ink")
-    c.text((3.4, -0.22), "builds fats and feeds the citric acid cycle", pos="center", size="footnotesize",
-           color="mutedtext")
+    for i, n in enumerate((4, 6, 8)):
+        y = 0.1 - 0.4 * i
+        Mol(
+            c,
+            (0.32, y - 0.02),
+            "C1 0,0; O1:O C1 90 = 1.25; "
+            + "; ".join(f"C{k + 1} C{k} {30 if k % 2 == 0 else -30}" for k in range(1, n)),
+            b=0.155,
+            width=1.2,
+            hi="C1-C2",
+        )
+        if i:
+            c.arrow((0.14, y + 0.33), (0.14, y + 0.05), color="muted", width=0.9)
+    lines(c, (1.42, -0.2), "again and again,|two carbons|each time", pos="right", align="left", gap=0, color="muted")
+    c.arrow((0.14, -0.77), (0.14, -1.03), color="muted", width=0.9)
+    Mol(
+        c,
+        (0.33, -1.17),
+        "C1 0,0; O1:O C1 90 = 1.25; O2:O- C1 210 - 1.4; "
+        + "; ".join(f"C{k + 1} C{k} {30 if k % 2 == 0 else -30}" for k in range(1, 16)),
+        b=0.148,
+        width=1.2,
+        hi="C1-C2",
+    )
+    c.text((1.24, -1.46), "palmitate, 16 C", pos="center")
+    b = 0.27
+    Mol(c, (3.42, -0.04), "C2:C 0,0; O2:O C2 90 =; C1:-OOC C2 210; C3 C2 330; C4:COO- C3 30", b=b, width=1.2)
+    c.text((3.65, -0.36), "oxaloacetate, 4 C", pos="center")
+    c.arrow((3.0, -0.45), (3.0, -0.72), width=1.0)
+    c.text((3.07, -0.56), "add the two-carbon unit", pos="right", gap=0, color="muted")
+    Mol(
+        c,
+        (3.78, -1.02),
+        "C3:C 0,0; O3:OH C3 90; C6:COO- C3 270; C2 C3 330; C1:COO- C2 30; C4 C3 210; C5:-OOC C4 150",
+        b=b,
+        width=1.2,
+        hi="C1 C1-C2 C2-C3",
+    )
+    c.text((3.25, -1.46), "citrate, 6 C", pos="center")
+    lines(
+        c,
+        (2.5, -1.7),
+        "one activated two-carbon unit, joined carbon to carbon,|builds fats and feeds the citric acid cycle",
+        pos="below",
+        gap=0,
+        color="muted",
+    )

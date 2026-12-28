@@ -1,53 +1,57 @@
-"""F3, Chapter 11, fig:make-a-fat. A fatty acyl group moves from a thioester onto glycerol."""
+"""F3, Chapter 11, fig:f3-11-make-a-fat. A fatty acyl group goes from the sulfur of coenzyme A to an oxygen of
+glycerol."""
 
-from _f3_11 import CODE, carbonyl, lone_pair, push, w  # noqa: F401
-from bhb.figlib import figure
-
-ALT = ("A reaction drawn left to right. On the left, a fatty acyl thioester: a long chain R joined to a carbonyl,"
-       " joined through a sulphur to a blob marked CoA. Below it, a glycerol drawn as a three-carbon chain with"
-       " three O H groups, one of them with its oxygen lone pair marked and a curved arrow reaching up to the"
-       " carbonyl carbon of the thioester. After a reaction arrow, on the right: the acyl group now joined to the"
-       " glycerol oxygen as an ester, R-CO-O-glycerol, with the thiol HS-CoA released to one side. A note reads a"
-       " fatty acyl group moves from the sulphur of coenzyme A onto an oxygen of glycerol: a thioester becomes an"
-       " ester.")
+from _f3_11 import acyl
+from _f3_kit import CODE, Mol, f, fatty, go, inch, lines, push  # noqa: F401
+from bhb.figlib import figure, tint
 
 
-@figure("f3-11-make-a-fat", size=(w(1), 3.0), aspect="auto", alt=ALT)
+@figure("f3-11-make-a-fat",
+    size=(5.29, 2.7),
+    alt="A reaction drawn left to right. On the left, a fatty acyl thioester: a long chain R joined to a"
+    " carbonyl, joined through a sulfur to a blob marked CoA. Below it, a glycerol drawn as a"
+    " three-carbon chain with three O H groups, one of them with its oxygen lone pair marked and a curved"
+    " arrow reaching up to the carbonyl carbon of the thioester. After a reaction arrow, on the right: the"
+    " acyl group now joined to the glycerol oxygen as an ester, R-CO-O-glycerol, with the thiol HS-CoA"
+    " released to one side. A note reads a fatty acyl group moves from the sulfur of coenzyme A onto an"
+    " oxygen of glycerol: a thioester becomes an ester.")
 def make_a_fat(c):
-    y = 2.3
-    # the fatty acyl thioester on the left
-    x = 1.1
-    c.label((x - 0.5, y), r"\mathrm{R}", pos="center", size="small", color="ink")
-    c.segment((x - 0.34, y), (x - 0.1, y), color="ink", width=0.9)
-    carbonyl(c, (x, y), color="ink")
-    c.segment((x + 0.1, y), (x + 0.34, y), color="ink", width=0.9)
-    c.label((x + 0.5, y), r"\mathrm{S}", pos="center", size="small", color="ink")
-    c.circle((x + 0.95, y), 0.3, color="ink", width=0.9, fill="light")
-    c.label((x + 0.95, y), r"\mathrm{CoA}", pos="center", size="scriptsize", color="ink")
-    c.text((x + 0.2, y + 0.75), "fatty acyl thioester", pos="center", size="scriptsize", color="mutedtext")
+    inch(c)
+    b = 0.34
 
-    # glycerol below with its three OH groups
-    gx, gy = 1.1, 0.95
-    for k in range(3):
-        c.label((gx + 0.5 * k, gy), r"\mathrm{OH}", pos="center", size="scriptsize", color="accent")
-    c.text((gx + 0.5, gy - 0.4), "glycerol", pos="center", size="scriptsize", color="mutedtext")
-    lone_pair(c, (gx, gy + 0.16), 90, dist=0.1, color="accent")
-    push(c, (gx, gy + 0.3), (x - 0.1, 1.5), (x - 0.02, y - 0.1), color="accent")
+    def coa(p, y):
+        c.rounded_rect(p, y - 0.13, p + 0.46, y + 0.13, 0.07, fill=tint("dna", 0.8), color="ink", width=0.9)
+        c.text((p + 0.23, y), "CoA", pos="center")
 
-    # reaction arrow
-    c.arrow((2.6, y), (3.4, y), color="ink", width=0.9)
-
-    # the ester product on the right
-    x = 4.4
-    c.label((x - 0.5, y), r"\mathrm{R}", pos="center", size="small", color="ink")
-    c.segment((x - 0.34, y), (x - 0.1, y), color="ink", width=0.9)
-    carbonyl(c, (x, y), color="ink")
-    c.segment((x + 0.1, y), (x + 0.34, y), color="accent", width=0.9)
-    c.label((x + 0.78, y), r"\mathrm{O{-}glycerol}", pos="center", size="scriptsize", color="accent")
-    c.text((x + 0.3, y - 0.5), "an ester", pos="center", size="scriptsize", color="accent")
-    c.label((x + 0.4, y + 0.7), r"\mathrm{+\ HS{-}CoA}", pos="center", size="scriptsize", color="mutedtext")
-
-    c.text((3.4, 0.42), "a fatty acyl group moves from the sulphur of coenzyme A",
-           pos="center", size="footnotesize", color="ink")
-    c.text((3.4, 0.14), "onto an oxygen of glycerol: a thioester becomes an ester",
-           pos="center", size="footnotesize", color="ink")
+    m = acyl(c, (0.65, 0.35), "S", b, hi="X C-X")
+    coa(m["X"][0] + 0.18, m["X"][1])
+    c.segment(m["X"] + (0.07, 0), m["X"] + (0.18, 0), width=1.2)
+    g = Mol(
+        c,
+        (0.72, -0.55),
+        "C1 0,0; C2 C1 -30; C3 C2 30; O1:OH C1 90; O2:OH C2 270; O3:OH C3 -30",
+        b=b,
+        width=1.2,
+        hi="O1 C1-O1",
+    )
+    q = g.lone("O1", 100, color="accent")
+    push(c, q + (-0.03, 0.04), m["C"] + (0.0, -0.1), bend=0.05)
+    push(c, m.mid("C", "O", 0.5) + (0.05, 0), m["O"] + (0.11, -0.02), bend=-0.12)
+    c.text((1.0, 0.82), "fatty acyl thioester", pos="right", gap=0)
+    c.text((0.2, -0.98), "glycerol", pos="center")
+    go(c, 2.1, 2.6, 0)
+    m = acyl(
+        c, (3.05, 0.15), "O", b, more="; C1 X 30; C2 C1 -30; C3 C2 30; O2:OH C2 270; O3:OH C3 -30", hi="X C-X X-C1"
+    )
+    c.text((3.65, 0.6), "an ester", pos="center", color="accent")
+    c.label((3.0, -0.62), r"+\;" + f("HS"), pos="center")
+    c.segment((3.17, -0.62), (3.28, -0.62), width=1.2)
+    coa(3.28, -0.62)
+    lines(
+        c,
+        (2.6, -1.2),
+        "a fatty acyl group moves from the sulfur of coenzyme A onto an oxygen|of glycerol: a thioester becomes an ester",
+        pos="below",
+        gap=0,
+        color="muted",
+    )

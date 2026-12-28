@@ -1,7 +1,7 @@
 ---
 title: Phản ứng thế trong hai bước
 source: content/F3-organic-chemistry-for-biology/08-substitution/05-substitution-in-two-steps.md
-source_hash: 1df698e3
+source_hash: abe9475e
 translator: agent:f3-ch08
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Trong lối hai bước không có gì đẩy nhóm rời ra. Liên kết carbon
 
 Hai bước được vẽ trong @fig:f3-08-two-step. Mũi tên đầu chạy từ liên kết carbon-với-nhóm-rời sang nhóm rời. Mũi tên thứ hai, ở một bước riêng, chạy từ một cặp electron tự do của chất ái nhân tới carbon dương. Giữa hai bước, carbocation là có thật, dù nó chỉ tồn tại trong một khoảnh khắc.
 
-::: figure fig:f3-08-two-step {fig=f3-08-two-step width=1 alt="A two-step substitution in two panels. Panel 1, step one: a carbon joined to three groups and to a leaving group L, with one curved arrow from the carbon-to-L bond onto L; an arrow leads to a flat carbon with three bonds and a plus charge, labelled carbocation, the reactive intermediate, with an empty space marked above and below. Panel 2, step two: a nucleophile Nu with a lone pair approaches the flat carbon, and because the carbon is flat it can be reached from either face, shown by a dashed arrow from above and a dashed arrow from below; one curved arrow runs from the Nu lone pair to the carbon. Below, a caption reads step one is slow and makes the carbocation; step two is fast and can add the nucleophile to either face."}
+::: figure fig:f3-08-two-step {fig=f3-08-two-step width=1 alt="Một phản ứng thế hai bước trong hai khung. Khung 1, bước một: một carbon nối với ba nhóm và với một nhóm rời L, với một mũi tên cong từ liên kết carbon-L lên L; một mũi tên dẫn tới một carbon phẳng có ba liên kết và một điện tích cộng, ghi nhãn carbocation, chất trung gian phản ứng, với một chỗ trống đánh dấu ở trên và ở dưới. Khung 2, bước hai: một chất ái nhân Nu với một cặp electron riêng tới gần carbon phẳng, và vì carbon phẳng nên có thể tới nó từ mặt nào cũng được, cho thấy bằng một mũi tên cong từ cặp riêng của Nu ở trên và một mũi tên xám nét đứt từ một Nu thứ hai ở dưới. Bên dưới, một chú thích viết bước một tạo carbocation; bước hai thêm chất ái nhân vào mặt nào cũng được."}
 Lối hai bước. Bước một bẻ gãy liên kết và tạo ra carbocation phẳng, và nó chậm. Bước hai cộng chất ái nhân vào, và nó nhanh. Vì carbocation phẳng, chất ái nhân có thể tới từ một trong hai mặt. Không theo tỉ lệ.
 :::
 
@@ -28,7 +28,7 @@ Hai điều đặt lối hai bước khác với lối một bước. Thứ nh�
 
 Sự khác biệt về lịch trình hiện ra trên một đồ thị năng lượng dọc theo phản ứng, trong @fig:f3-08-energy. Lối một bước có một ngọn đồi duy nhất, một [[activation-energy]] để leo. Lối hai bước có hai ngọn đồi với một chỗ trũng ở giữa, và carbocation nghỉ ở chỗ trũng đó. Ngọn đồi đầu là ngọn cao hơn, nên bước đầu chậm và quyết định tốc độ.
 
-::: figure fig:f3-08-energy {fig=f3-08-energy width=0.95 alt="Two energy graphs side by side, each with reaction progress on the horizontal axis and energy on the vertical axis. On the left, the one-step path: a single smooth hill from start up to one peak and down to product, the peak marked one transition state. On the right, the two-step path: the curve rises to a first high peak, falls into a dip, then rises to a second lower peak and falls to the product. The dip is marked carbocation, above the start and product but below both peaks. The first peak is drawn higher than the second and is marked the slow step. A note reads the one-step path climbs one hill; the two-step path climbs two, resting at the carbocation between them."}
+::: figure fig:f3-08-energy {fig=f3-08-energy width=0.95 alt="Hai đồ thị năng lượng cạnh nhau, mỗi đồ thị có tiến trình phản ứng trên trục ngang và năng lượng trên trục đứng. Bên trái, lối một bước: một ngọn đồi trơn duy nhất từ điểm đầu lên một đỉnh rồi xuống sản phẩm, đỉnh được đánh dấu một trạng thái chuyển tiếp. Bên phải, lối hai bước: đường cong lên tới một đỉnh cao thứ nhất, rơi vào một chỗ trũng, rồi lên tới một đỉnh thứ hai thấp hơn và xuống sản phẩm. Chỗ trũng được đánh dấu carbocation, cao hơn điểm đầu và sản phẩm nhưng thấp hơn cả hai đỉnh. Đỉnh thứ nhất được vẽ cao hơn đỉnh thứ hai và được đánh dấu bước chậm. Một chú thích viết lối một bước leo một ngọn đồi; lối hai bước leo hai ngọn, và nghỉ ở carbocation giữa chúng."}
 Năng lượng dọc theo hai lối. Lối một bước vượt qua một hàng rào. Lối hai bước vượt qua hai, với carbocation nghỉ ở chỗ trũng giữa chúng. Hàng rào đầu của lối hai bước là hàng rào cao hơn, nên bước đầu, sự ra đi của nhóm rời, quyết định tốc độ.
 :::
 

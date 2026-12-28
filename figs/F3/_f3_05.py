@@ -1,55 +1,56 @@
-"""Helpers shared by the figures of F3, Chapter 5, "Left and right"."""
+"""Helpers of the figures of F3, Chapter 5, "Left hand, right hand"."""
 
 import math
 
 import numpy as np
-
-CODE = "F3"
-
-TEXT_BLOCK = 5.35          # inches, the width of the text block (docs/figures.md)
+from _f3_kit import Mol
 
 
-def w(frac: float) -> float:
-    """The print width in inches for a figure block of width=frac, a little under the block so the labels keep their
-    size (F007). A smaller width would shrink the labels below 9 point."""
-    return round(frac * TEXT_BLOCK - 0.06, 2)
+def hand(c, at, s=1.0, side=1, color="ink", width=1.3, fill="white"):
+    """A hand with the fingers up. The thumb is at the right for side=1 and at the left for side=-1."""
+    fingers = [
+        ((-0.27, -0.02), (-0.40, 0.33), 0.065),
+        ((-0.11, 0.05), (-0.17, 0.52), 0.07),
+        ((0.05, 0.05), (0.06, 0.57), 0.072),
+        ((0.20, 0.0), (0.28, 0.47), 0.068),
+        ((0.24, -0.33), (0.56, 0.02), 0.075),
+    ]
+    pts = [np.array([-0.21, -0.72]), np.array([-0.3, -0.4])]
+    for base, tip, h in fingers:
+        base, tip = np.array(base), np.array(tip)
+        a = math.atan2(*(tip - base)[::-1])
+        n = np.array([-math.sin(a), math.cos(a)])
+        pts += [
+            base + h * n,
+            *[tip + h * np.array([math.cos(t), math.sin(t)]) for t in np.linspace(a + math.pi / 2, a - math.pi / 2, 9)],
+            base - h * n,
+        ]
+    pts += [np.array([0.2, -0.5]), np.array([0.17, -0.72])]
+    c.path([np.asarray(at) + s * p * (side, 1) for p in pts], color=color, width=width, fill=fill)
 
 
-def _np(p):
-    return np.asarray(p, dtype=float)
+def carvone(c, at, flip=False, b=0.4, **kw):
+    """Carvone: the R form, which smells of spearmint, or its mirror image."""
+    return Mol(
+        c,
+        at,
+        "C1 0,1; O C1 90 =; C2 C1 -30; C7 C2 30; C3 C2 -90 =; C4 C3 -150; C5 C4 150; C6 C5 90; C8 C5 -150 >;"
+        "C9 C8 -90 =; C10 C8 150",
+        "C6-C1",
+        b=b,
+        flip=flip,
+        **kw,
+    )
 
 
-def wedge(c, p, q, wide=0.14, color="ink"):
-    """A solid wedge from a point p (the thin end) to q (the wide end): a bond that comes toward the reader."""
-    p, q = _np(p), _np(q)
-    d = q - p
-    n = np.array([-d[1], d[0]])
-    n = n / np.linalg.norm(n)
-    c.polygon([tuple(p), tuple(q + wide * n), tuple(q - wide * n)], fill=color, color=color, width=0.5)
+def mirror(c, x, y0, y1, words=True):
+    """The dashed line of a mirror, with its name on top."""
+    c.segment((x, y0), (x, y1), color="muted", width=1.2, dash="dashed")
+    if words:
+        c.text((x, y1 + 0.02), "mirror", pos="above", color="muted")
 
 
-def hashed(c, p, q, n=6, color="ink"):
-    """A hashed wedge from p (near) to q (far): a bond that goes away from the reader."""
-    p, q = _np(p), _np(q)
-    d = q - p
-    nrm = np.array([-d[1], d[0]])
-    nrm = nrm / np.linalg.norm(nrm)
-    for i in range(1, n + 1):
-        t = i / (n + 1)
-        half = 0.03 + 0.11 * t
-        mid = p + t * d
-        c.segment(tuple(mid - half * nrm), tuple(mid + half * nrm), color=color, width=1.0)
-
-
-def bond(c, p, q, color="ink", width=1.3):
-    c.segment(tuple(_np(p)), tuple(_np(q)), color=color, width=width)
-
-
-def centre(cx, cy, length=1.0, spread=0.0):
-    """The four ends of a tetrahedral carbon drawn in the plane: two plain bonds up-left and up-right, one wedge down,
-    one dash up. Returns (left, right, down, up) ends around the centre (cx, cy)."""
-    left = (cx - length * math.cos(math.radians(30)), cy + length * math.sin(math.radians(30)))
-    right = (cx + length * math.cos(math.radians(30)), cy + length * math.sin(math.radians(30)))
-    down = (cx - 0.12, cy - length)
-    up = (cx + 0.15, cy + length * 0.95)
-    return left, right, down, up
+def centre(m, *names, r=2.8):
+    """A red dot on each stereocentre."""
+    for n in names:
+        m.c.point(m[n], color="accent", r=r)

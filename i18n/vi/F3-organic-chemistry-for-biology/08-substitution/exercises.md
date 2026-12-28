@@ -19,9 +19,9 @@ Một phản ứng thế đổi một nhóm trên một carbon lấy một nhóm
 ::: exercise exr:f3-08-name-partners {level=1 kind=context}
 Với mỗi cặp, hãy nêu tên chất ái nhân và nhóm rời.
 
-1. Một lưu huỳnh thiolate, $\mathrm{R{-}S^-}$, tới một carbon nối với một brom.
-2. Một oxy của nước tới một carbon nối với một hydroxyl đã proton hoá, $\mathrm{-OH_2^+}$.
-3. Oxy của một phân tử nhỏ tới carbon methyl của SAM.
+1. Một sulfur thiolate, $\mathrm{R{-}S^-}$, tới một carbon nối với một brom.
+2. Một oxygen của nước tới một carbon nối với một hydroxyl đã proton hoá, $\mathrm{-OH_2^+}$.
+3. Oxygen của một phân tử nhỏ tới carbon methyl của SAM.
 :::
 
 ::: exercise exr:f3-08-leaving-rank {level=1 kind=context}
@@ -65,7 +65,7 @@ Bạn đo cách tốc độ của một phản ứng thế đáp lại lượng 
 :::
 
 ::: exercise exr:f3-08-pick-path {level=2 kind=context}
-Hai carbon mỗi carbon mang một clo. Một là carbon nối với ba carbon khác. Một là carbon nối với một carbon khác.
+Hai carbon mỗi carbon mang một chlorine. Một là carbon nối với ba carbon khác. Một là carbon nối với một carbon khác.
 
 1. Carbon nào thoáng hơn ở lưng, và carbon nào giữ một điện tích dương tốt hơn?
 2. Mỗi carbon đi theo lối nào?
@@ -76,12 +76,12 @@ Hai carbon mỗi carbon mang một clo. Một là carbon nối với ba carbon k
 Một carbon mang một nhóm hydroxyl, $\mathrm{-OH}$, vốn sẽ không tự ra đi.
 
 1. Vì sao một hydroxyl trơn là một nhóm rời kém?
-2. Thêm một proton vào oxy làm gì, và khi đó nhóm ra đi như cái gì?
+2. Thêm một proton vào oxygen làm gì, và khi đó nhóm ra đi như cái gì?
 3. Hãy nêu một cách khác mà một tế bào biến một nhóm rời kém thành một nhóm rời tốt.
 :::
 
 ::: exercise exr:f3-08-sam {level=2 kind=context}
-Một nitơ có một cặp electron tự do, trên một mạch nhánh protein, lấy nhóm methyl từ SAM.
+Một nitrogen có một cặp electron tự do, trên một mạch nhánh protein, lấy nhóm methyl từ SAM.
 
 1. Hãy nêu tên chất ái nhân, ái điện tử và nhóm rời.
 2. Cho hai mũi tên cong của bước.

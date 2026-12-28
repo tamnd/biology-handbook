@@ -17,7 +17,7 @@ Một amin cộng vào một carbonyl như một alcohol làm, nên hai sản ph
 :::
 
 ::: misconception mis:f3-13-benzene-adds (Benzene is full of double bonds, so it adds like an alkene)
-Benzen có ba liên kết đôi trong hình vẽ Kekulé, nên có vẻ nó phải cộng một tác nhân ái nhân hay một tác nhân ái điện tử một cách dễ dàng, như các alken của Chương 9 làm. Không phải vậy. Sáu electron của nó không phải ba liên kết đôi cố định mà là một vòng được chia chung cho cả sáu carbon, và sự chia chúng hạ năng lượng xuống một lượng lớn. Cộng ngang qua một liên kết sẽ phá vòng đó và mất sự vững, nên benzen giữ nguyên một vòng. @sec:what-makes-a-flat-ring-stable vẽ vòng được chia chung.
+Benzene có ba liên kết đôi trong hình vẽ Kekulé, nên có vẻ nó phải cộng một tác nhân ái nhân hay một tác nhân ái điện tử một cách dễ dàng, như các alken của Chương 9 làm. Không phải vậy. Sáu electron của nó không phải ba liên kết đôi cố định mà là một vòng được chia chung cho cả sáu carbon, và sự chia chúng hạ năng lượng xuống một lượng lớn. Cộng ngang qua một liên kết sẽ phá vòng đó và mất sự vững, nên benzene giữ nguyên một vòng. @sec:what-makes-a-flat-ring-stable vẽ vòng được chia chung.
 :::
 
 ::: misconception mis:f3-13-every-ring-aromatic (Every flat ring with double bonds is aromatic)
@@ -33,5 +33,5 @@ Các base đã bắt cặp được vẽ nối bằng liên kết hydrogen, nên
 :::
 
 ::: misconception mis:f3-13-schiff-base-special (A Schiff base is a different thing from an imine)
-Một base Schiff có tên riêng trong hoá sinh, nên nó có vẻ là một nhóm riêng. Nó là một imine, liên kết đôi carbon với nitrogen thông thường của chương này. Cái tên đánh dấu một imine tạo từ một amin và một aldehyd hay một ketone, như trong vitamin B6 hay trong sự hoá nâu của thức ăn. Nó là một cái tên cho nơi imine ngồi, không phải một loại liên kết mới. @sec:the-imine gọi tên cả hai cùng nhau.
+Một base Schiff có tên riêng trong hoá sinh, nên nó có vẻ là một nhóm riêng. Nó là một imine, liên kết đôi carbon với nitrogen thông thường của chương này. Cái tên đánh dấu một imine tạo từ một amin và một aldehyde hay một ketone, như trong vitamin B6 hay trong sự hoá nâu của thức ăn. Nó là một cái tên cho nơi imine ngồi, không phải một loại liên kết mới. @sec:the-imine gọi tên cả hai cùng nhau.
 :::

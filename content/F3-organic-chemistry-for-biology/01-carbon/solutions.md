@@ -78,7 +78,7 @@ Six carbon atoms in all: five in the ring and one more outside it. The one non-c
 :::
 
 ::: answer chk:f3-01-same-plan
-Both are a carbon frame carrying groups of other atoms, with the frame holding the shape and the groups doing the chemistry. The frames differ in size, two carbon atoms against sixteen, but the plan of frame-plus-groups is the same.
+Both are a carbon frame carrying groups of other atoms, with the frame holding the shape and the groups doing the chemistry. The frames differ in size, three carbon atoms against sixteen, but the plan of frame-plus-groups is the same.
 :::
 
 ::: answer chk:f3-01-scales-order

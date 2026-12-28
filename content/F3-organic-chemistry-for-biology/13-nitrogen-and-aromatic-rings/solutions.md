@@ -62,7 +62,7 @@ The three are phenylalanine, tyrosine and tryptophan. Their aromatic rings take 
 :::
 
 ::: answer chk:f3-13-heterocycle
-A heterocycle is a ring in which at least one ring atom is not carbon, most often a nitrogen, an oxygen or a sulphur. It can be aromatic, with its electrons shared all the way round.
+A heterocycle is a ring in which at least one ring atom is not carbon, most often a nitrogen, an oxygen or a sulfur. It can be aromatic, with its electrons shared all the way round.
 :::
 
 ::: answer chk:f3-13-lone-pair-place
@@ -244,11 +244,11 @@ The series $4n+2$ means twice one, twice three, twice five. Count only the elect
 :::
 
 ::: answer exr:f3-13-heterocycle
-1. Nitrogen, oxygen, sulphur. 2. Yes. 3. The purine ring and the pyrimidine ring; pyridine and pyrrole also count as building rings.
+1. Nitrogen, oxygen, sulfur. 2. Yes. 3. The purine ring and the pyrimidine ring; pyridine and pyrrole also count as building rings.
 :::
 
 ::: solution exr:f3-13-heterocycle
-1. A nitrogen, an oxygen or a sulphur can sit in a ring in place of a carbon.
+1. A nitrogen, an oxygen or a sulfur can sit in a ring in place of a carbon.
 2. A heterocycle can be aromatic, with its electrons shared all the way round.
 3. The purine ring and the pyrimidine ring of the bases are aromatic heterocycles, built from pyridine-like and pyrrole-like rings.
 :::
@@ -303,6 +303,6 @@ Thread one runs amine, imine, vitamin B6. Thread two runs benzene, heterocycle, 
 
 ::: solution exr:f3-13-two-threads
 1. In an amine the nitrogen lone pair is a base and a nucleophile. As a nucleophile it adds to a carbonyl and water leaves, making an imine. Vitamin B6 forms such an imine with an amino acid and carries its amino group across in transamination.
-2. Benzene is the plainest aromatic ring, flat and steady from its shared ring of electrons. A heterocycle puts a nitrogen, an oxygen or a sulphur into the ring. A base of DNA is a flat aromatic heterocycle, a purine or a pyrimidine.
+2. Benzene is the plainest aromatic ring, flat and steady from its shared ring of electrons. A heterocycle puts a nitrogen, an oxygen or a sulfur into the ring. A base of DNA is a flat aromatic heterocycle, a purine or a pyrimidine.
 3. The two threads meet in the bases. Because the rings are aromatic they are flat, so they stack face to face up the helix; because their edges carry nitrogen and oxygen in set patterns, they pair across it. Nitrogen in a flat ring is what lets DNA both hold its two strands together and stack its letters in a line.
 :::

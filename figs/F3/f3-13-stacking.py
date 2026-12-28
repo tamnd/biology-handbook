@@ -1,38 +1,46 @@
-"""F3, Chapter 13, fig:stacking. The flat aromatic rings stack up the helix and pair across it."""
+"""F3, Chapter 13, fig:f3-13-stacking. The flat rings of DNA stack up the helix, and pair across it."""
 
-from _f3_13 import CODE, aromatic_ring, fused_bicyclic, w  # noqa: F401
-from bhb.figlib import figure
+import math
 
-ALT = ("A side view of a short stretch of DNA. Flat bars lie across the middle of the helix, one above the next,"
-       " drawn edge-on so each looks like a thin plate, labelled the flat rings stack face to face. Two sugar-"
-       "phosphate backbones run up the two sides as ribbons, joined to the ends of the bars. A small inset shows"
-       " two bars in one plane joined at the centre by short dashed lines, labelled a pair held by hydrogen bonds."
-       " A caption reads the flat aromatic rings stack up the helix and pair across it.")
+import numpy as np
+from _f3_13 import base, bond_h
+from _f3_kit import CODE, inch, lines  # noqa: F401
+from bhb.figlib import figure, tint
 
 
-@figure("f3-13-stacking", size=(w(0.9), 3.1), aspect="auto", alt=ALT)
+@figure("f3-13-stacking",
+    size=(4.75, 3.3),
+    alt="A side view of a short stretch of DNA. Flat bars lie across the middle of the helix, one above the"
+    " next, drawn edge-on so each looks like a thin plate, labelled the flat rings stack face to face. Two"
+    " sugar-phosphate backbones run up the two sides as ribbons, joined to the ends of the bars. A small"
+    " inset shows one pair from above, a fused ring system and a single ring in one plane, joined at the"
+    " centre by short dashed lines, labelled a pair held by hydrogen bonds. A caption reads the flat"
+    " aromatic rings stack up the helix and pair across it.")
 def stacking(c):
-    # two backbones as gentle ribbons
-    left = [(1.3, 0.6), (1.0, 1.3), (1.3, 2.0), (1.0, 2.7)]
-    right = [(3.5, 0.6), (3.8, 1.3), (3.5, 2.0), (3.8, 2.7)]
-    c.spline(left, color="muted", width=1.6)
-    c.spline(right, color="muted", width=1.6)
-
-    # stacked flat bars
-    ys = [0.75, 1.1, 1.45, 1.8, 2.15, 2.5]
-    for i, y in enumerate(ys):
-        xl = 1.15 + 0.12 * (0 if i % 2 else 1)
-        xr = 3.55 - 0.12 * (0 if i % 2 else 1)
-        c.path([(xl, y), (xr, y)], color="ink", width=2.2)
-    c.text((2.35, 2.85), "the flat rings stack face to face", pos="center", size="scriptsize", color="ink")
-
-    # inset: a pair in plane
-    c.polygon([(4.7, 0.9), (6.9, 0.9), (6.9, 1.9), (4.7, 1.9)], color="light", width=0.8)
-    fused_bicyclic(c, 5.0, 1.4, 0.2, color="ink", width=0.8)
-    aromatic_ring(c, 6.4, 1.4, 0.19, color="ink", width=0.8)
-    for dy in (0.1, -0.1):
-        c.path([(5.7, 1.4 + dy), (6.2, 1.4 + dy)], color="muted", width=0.6, dash="dashed")
-    c.text((5.8, 2.05), "a pair held by hydrogen bonds", pos="center", size="scriptsize", color="accent")
-
-    c.text((3.3, 0.3), "the flat aromatic rings stack up the helix and pair across it",
-           pos="center", size="footnotesize", color="ink")
+    inch(c)
+    n = 8
+    for i in range(n):
+        y = 1.2 - 0.32 * i
+        long_left = i in (0, 2, 3, 6)
+        cut = 1.28 if long_left else 0.98
+        for x0, x1, big in ((0.5, cut - 0.05, long_left), (cut + 0.05, 1.76, not long_left)):
+            c.rounded_rect(
+                x0, y - 0.055, x1, y + 0.055, 0.04, fill=tint("dna" if big else "accent", 0.55), color="ink", width=0.8
+            )
+        c.segment((cut - 0.05, y), (cut + 0.05, y), color="accent", width=1.1, dash="dotted")
+    for x, s in ((0.4, 1), (1.86, -1)):
+        ys = np.linspace(1.42, -1.26, 50)
+        c.curve([(x + 0.035 * math.sin(6.0 * y) * s, y) for y in ys], color="muted", width=5.0)
+    lines(c, (2.12, 1.02), "the flat rings stack|face to face", pos="right", align="left", gap=0)
+    c.segment((2.08, 1.02), (1.78, 0.9), color="muted", width=0.8)
+    c.segment((2.08, 1.02), (1.78, 0.6), color="muted", width=0.8)
+    c.text((2.12, 0.36), "sugar-phosphate backbone", pos="right", gap=0, color="muted")
+    c.segment((2.08, 0.36), (1.93, 0.3), color="muted", width=0.8)
+    b = 0.17
+    o = (2.95, -0.55)
+    u = base(c, o, "A", b, tail="", bare=True)
+    v = base(c, (o[0] + 4.07 * b, o[1]), "T", b, tail="", bare=True)
+    for i, j in (("N6", "O4"), ("N1", "N3")):
+        bond_h(c, u[i], v[j], 0.05)
+    c.text((3.35, -1.12), "a pair held by hydrogen bonds", pos="center", color="accent")
+    c.text((2.35, -1.52), "the flat aromatic rings stack up the helix and pair across it", pos="center", color="muted")

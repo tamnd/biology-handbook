@@ -1,7 +1,7 @@
 ---
 title: Nucleotide và liên kết phosphodiester
 source: content/F3-organic-chemistry-for-biology/15-the-molecules-of-life/06-nucleotides-and-the-phosphodiester-bond.md
-source_hash: 336ee257
+source_hash: e17c8d3a
 translator: agent:f3-ch15
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Kế hoạch của tập sách này kết thúc ở một điểm về liên k�
 
 Hai sợi của DNA sau đó giữ với nhau bằng các base, không phải bằng khung. Mỗi base bắt cặp với bạn của nó ngang qua chuỗi xoắn bằng các [[hydrogen-bond|liên kết hydrogen]], adenine với thymine và guanine với cytosine, và các vòng phẳng xếp chồng mặt đối mặt lên chuỗi xoắn, như Chương 13 đã vẽ [@watson1953]. Khung là cái khung bền; các base đã bắt cặp là thông điệp và là cái giữ yếu hơn cho phép hai sợi tách ra để được đọc [@franklin1953].
 
-::: figure fig:f3-15-phosphodiester {fig=f3-15-phosphodiester width=1 alt="Một phản ứng vẽ từ trái sang phải. Bên trái, hai nucleotide, mỗi nucleotide là một vòng đường năm cạnh với một base phẳng treo sang một bên và một nhóm phosphate ở bên kia, vẽ là một P trong một vòng tròn với các oxygen và một điện tích âm. Một mũi tên phản ứng ghi là ngưng tụ, mất nước nối phosphate của nucleotide thứ nhất với một hydroxyl trên đường của nucleotide thứ hai, với một phân tử nước rời đi, và mũi tên ngược ghi là thuỷ phân. Bên phải, hai nucleotide đã nối, với phosphate giờ liên kết với hai đường qua hai oxygen, đánh dấu là liên kết phosphodiester, một ester kép, và oxygen dư đánh dấu âm, đẩy nước ra. Bên dưới, một sợi ngắn: một khung đường-phosphate chạy xuống với một base treo trên mỗi đường. Một lời chú thích ghi hai ester, một phosphate; khung âm, bền mà cắt được khi có lệnh."}
+::: figure fig:f3-15-phosphodiester {fig=f3-15-phosphodiester width=1 alt="Một phản ứng vẽ từ trái sang phải, và một sợi ngắn bên cạnh. Bên trái, hai nucleotide, cái này trên cái kia, mỗi nucleotide là một vòng đường năm cạnh với một base ở bên phải và một nhóm phosphate ở bên trái, vẽ là một P trong một vòng tròn với một oxygen mang điện âm. Đường ở trên có một O H tô màu ở góc dưới, và phosphate ở dưới có một O H tô màu. Một mũi tên kép ghi là ngưng tụ, mất nước theo chiều sang phải và thuỷ phân, cộng nước theo chiều sang trái. Ở giữa, hai nucleotide đã nối: phosphate ở dưới giờ giữ cả hai đường, đánh dấu là liên kết phosphodiester, một ester kép, và oxygen còn lại của nó được đánh dấu mang điện âm, đẩy nước đi. Bên phải, một sợi ngắn gồm bốn nucleotide với các base A, T, G và C, ghi là khung đường và phosphate."}
 Liên kết phosphodiester. Một nhóm phosphate tạo một ester với đường của một nucleotide và một ester thứ hai với đường của nucleotide kế tiếp, nên nó liên kết hai đường như một ester kép. Mỗi ester hình thành bằng sự ngưng tụ kèm mất nước. Oxygen dư mang một điện tích âm đẩy nước ra, nên khung giữ được nhiều năm cho tới khi một enzyme thúc đẩy sự thuỷ phân. Các base treo trên khung như các chữ cái của mã.
 :::
 

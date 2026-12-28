@@ -1,7 +1,7 @@
 ---
 title: Electron độc thân
 source: content/F3-organic-chemistry-for-biology/14-redox-and-radicals/05-the-unpaired-electron.md
-source_hash: 38b050e6
+source_hash: bce67978
 translator: agent:f3-ch14
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Một **gốc tự do** là một nguyên tử hoặc một phân tử với m�
 
 @fig:f3-14-homolysis đặt hai cú phá cạnh nhau. Một bên một mũi tên cong mang cặp về một nguyên tử, cho hai ion, hoá học của nửa đầu của sách. Bên kia, hai mũi tên móc câu mang một electron về mỗi nguyên tử, cho hai gốc tự do. Chấm trên mỗi gốc tự do là điểm cần để ý: đó là một electron đang tìm một bạn.
 
-::: figure fig:f3-14-homolysis {fig=f3-14-homolysis width=0.9 alt="Hai cách phá cùng một liên kết, vẽ cạnh nhau với một liên kết ghi là A tới B ở giữa trên đỉnh. Bên trái, sự phân cắt dị li: một mũi tên cong đầy đủ mang cặp electron về nguyên tử B, và các sản phẩm là A với một điện tích cộng và B với một điện tích trừ và một cặp electron riêng, ghi là hai ion, một mũi tên cong. Bên phải, sự phân cắt đồng li: hai mũi tên móc câu, mỗi cái là một mũi tên nửa đầu, mang một electron về A và một về B, và các sản phẩm là A với một chấm đơn và B với một chấm đơn, ghi là hai gốc tự do, hai mũi tên móc câu. Một chú thích ghi cùng một liên kết phá hai cách: gửi cặp về một nguyên tử cho hai ion, hoặc một electron về mỗi nguyên tử cho hai gốc tự do."}
+::: figure fig:f3-14-homolysis {fig=f3-14-homolysis width=0.9 alt="Hai cách phá cùng một liên kết, vẽ cạnh nhau trong hai khung với một liên kết từ A tới B ở giữa trên đỉnh. Bên trái, sự phân cắt dị li: một mũi tên cong đầy đủ mang cặp electron về nguyên tử B, và các sản phẩm là A với một điện tích cộng và B với một điện tích trừ và một cặp electron riêng, ghi là hai ion, một mũi tên cong. Bên phải, sự phân cắt đồng li: hai mũi tên móc câu, mỗi cái là một mũi tên nửa đầu, mang một electron về A và một về B, và các sản phẩm là A với một chấm đơn và B với một chấm đơn, ghi là hai gốc tự do, hai mũi tên móc câu. Một chú thích ghi cặp về một nguyên tử, hoặc mỗi nguyên tử một electron."}
 Hai cách một liên kết phá. Bên trái cú phá không đều, sự phân cắt dị li: một mũi tên cong mang cặp về một nguyên tử, cho hai ion. Bên phải cú phá đều, sự phân cắt đồng li: hai mũi tên móc câu mang một electron về mỗi nguyên tử, cho hai gốc tự do, mỗi cái với một electron độc thân vẽ là một chấm.
 :::
 

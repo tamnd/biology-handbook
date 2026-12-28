@@ -1,12 +1,12 @@
 ---
 title: Nhóm carbonyl
 source: content/F3-organic-chemistry-for-biology/10-the-carbonyl-group/index.md
-source_hash: 6b793603
+source_hash: 6df8ff47
 translator: agent:f3-ch10
 reviewed_by: ""
 ---
 
-::: figure fig:f3-10-opening-plate {fig=f3-10-opening-plate width=1 alt="Một nhóm carbonyl ở tâm của tấm, một carbon nối với một oxygen bằng một liên kết đôi. Carbon mang một dấu delta cộng nhỏ và được tô màu là nghèo electron; oxygen mang một dấu delta trừ nhỏ cùng hai cặp electron riêng và được tô màu là giàu electron. Một tác nhân ái nhân, vẽ kèm một cặp electron riêng, tiến tới carbon từ phía trên, và một mũi tên cong chạy từ tác nhân ái nhân tới carbon. Bên phải vẽ một vòng glucose, với một mũi tên cho thấy vòng mở ra tại carbon carbonyl rồi đóng lại. Một chú thích viết nhóm carbonyl: một carbon nghèo electron, một oxygen giàu electron, và bản lề mà vòng glucose mở và đóng trên đó."}
+::: figure fig:f3-10-opening-plate {fig=f3-10-opening-plate width=1 alt="Bên trái là một nhóm carbonyl, một carbon nối với một oxygen bằng một liên kết đôi. Carbon mang một dấu delta cộng nhỏ và được tô màu là nghèo electron; oxygen mang một dấu delta trừ nhỏ cùng hai cặp electron riêng và được tô màu là giàu electron. Một tác nhân ái nhân, vẽ kèm một cặp electron riêng, tiến tới carbon từ phía trên, và một mũi tên cong chạy từ tác nhân ái nhân tới carbon. Bên phải vẽ một vòng glucose, với một mũi tên phản ứng kép tới mạch hở, có carbon carbonyl là carbon một cũ của vòng. Một chú thích viết nhóm carbonyl: một carbon nghèo electron, một oxygen giàu electron, và bản lề mà vòng glucose mở và đóng trên đó."}
 Năm 1846 nhà hóa học Augustin-Pierre Dubrunfaut hòa tan glucose tinh khiết trong nước và đo cách dung dịch làm quay ánh sáng phân cực. Một dung dịch mới pha làm ánh sáng quay mạnh về một phía, rồi, trong một hai giờ, độ quay trôi dần tới một giá trị nhỏ hơn và ổn định [@mcmurry2023]. Glucose không thay đổi các nguyên tử của nó. Năm 1895 Charles Tanret kết tinh hai dạng glucose từ cùng một loại đường, một dạng làm ánh sáng quay nhiều và một dạng làm nó quay ít, và cho thấy dung dịch của dạng nào cũng trôi về cùng một hỗn hợp ổn định [@mcmurry2023]. Hai dạng khác nhau ở một carbon duy nhất, và chúng trao đổi chỗ qua một mạch mở ra rồi đóng lại. Bản lề của mạch đó là nhóm carbonyl, chủ đề của chương này.
 :::
 
@@ -39,7 +39,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu trả lời kh
 
 Đường đi qua chương nằm trong @fig:f3-10-chapter-map. Nó bắt đầu ở liên kết đôi carbon-oxygen và cho thấy vì sao carbon nghèo electron. Rồi nó vẽ bước đi chính, một tác nhân ái nhân cộng vào carbon đó bằng hai mũi tên. Nó cộng nước và một alcohol để tạo một hemiacetal, rồi đọc vòng glucose như một hemiacetal. Nó cộng một alcohol thứ hai để tạo một acetal, liên kết glycosid của các đường. Nó kết thúc trong tế bào, với nhóm carbonyl như trung tâm mà phần lớn hóa sinh chạy từ đó. Hãy đọc các mục theo thứ tự, vì mỗi mục dùng mục trước.
 
-::: figure fig:f3-10-chapter-map {fig=f3-10-chapter-map width=0.95 alt="Một con đường với sáu chặng, từ trái sang phải. Liên kết đôi carbon-oxygen, một C và một O nối bằng một đường đôi với một dấu cộng trên carbon và một dấu trừ trên oxygen. Một tác nhân ái nhân cộng vào carbon, một cặp electron riêng đáp xuống carbon. Cộng nước và một alcohol, một H O H nhỏ và một R O H phía trên một carbonyl. Vòng glucose, một vòng sáu cạnh. Một alcohol thứ hai, acetal, hai vòng nối với nhau bằng một oxygen. Carbonyl trong tế bào, một trung tâm với các mũi tên chỉ ra ngoài. Chặng cuối được vẽ lớn hơn một chút."}
+::: figure fig:f3-10-chapter-map {fig=f3-10-chapter-map width=0.95 alt="Một con đường với sáu chặng, từ trái sang phải. Liên kết đôi carbon-oxygen, một C và một O nối bằng một đường đôi với một dấu cộng trên carbon và một dấu trừ trên oxygen. Một tác nhân ái nhân cộng vào carbon, một cặp electron riêng đáp xuống carbon. Cộng nước và một alcohol, một H O H nhỏ và một R O H phía trên một carbonyl. Vòng glucose, một vòng sáu cạnh. Một alcohol thứ hai, acetal, hai vòng nối với nhau bằng một oxygen. Carbonyl trong tế bào, một trung tâm với các mũi tên chỉ ra ngoài. Chặng cuối được vẽ bằng màu nhấn."}
 Sáu chặng. Trước hết liên kết đôi carbon-oxygen, và vì sao carbon của nó nghèo electron. Rồi phản ứng cộng của một tác nhân ái nhân vào carbon đó, bước đi chính. Rồi phản ứng cộng nước và một alcohol, tạo một hemiacetal. Rồi vòng glucose, một hemiacetal mà đường tạo ra từ các nhóm của chính nó. Rồi phản ứng cộng của một alcohol thứ hai, tạo một acetal và nối hai đường. Cuối cùng, nhóm carbonyl như trung tâm của hóa sinh.
 :::
 

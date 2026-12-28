@@ -1,6 +1,5 @@
-# F3, Chapter 3, fig:thiol-bridge.
-"cysteine": "cysteine"
-"a free thiol": "một thiol tự do"
-"two join": "hai nối lại"
-"disulfide bridge": "cầu disulfide"
-"pins a protein": "ghim một protein"
+# F3, Chapter 3, fig:f3-03-thiol-bridge.
+"cysteine\\\\a free thiol": "cysteine\\\\một thiol tự do"
+"two thiols join,\\\\lose two hydrogens": "hai thiol nối lại,\\\\mất hai hydrogen"
+"a disulfide bridge,\\\\S joined to S": "một cầu disulfide,\\\\S nối với S"
+"the bridge pins two parts of a protein together": "cầu ghim hai phần của một protein lại với nhau"

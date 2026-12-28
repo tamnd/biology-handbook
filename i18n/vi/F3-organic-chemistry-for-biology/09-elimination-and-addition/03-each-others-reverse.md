@@ -1,7 +1,7 @@
 ---
 title: Nghịch đảo của nhau
 source: content/F3-organic-chemistry-for-biology/09-elimination-and-addition/03-each-others-reverse.md
-source_hash: 1d7b3f26
+source_hash: cc0fa60f
 translator: agent:f3-ch09
 reviewed_by: ""
 ---
@@ -10,10 +10,10 @@ Phản ứng tách tạo một liên kết đôi; phản ứng cộng dùng hế
 
 ## Cùng con đường, hai hướng
 
-Chạy các mũi tên của một phản ứng tách xuôi thì bạn mất hai nhóm và nhận một liên kết đôi. Chạy cùng các mũi tên ngược lại thì bạn mất liên kết đôi và nhận hai nhóm: đó là một phản ứng cộng. Một bức tranh duy nhất giữ cả hai, như @fig:f3-09-reverse-pair cho thấy. Trên một đồ thị năng lượng của phản ứng, chất ban đầu của một bước đi là sản phẩm của bước đi kia, và cả hai cùng vượt qua điểm cao nhất ở giữa. Một phản ứng và phản ứng nghịch của nó trèo tới cùng một đỉnh từ hai phía đối diện.
+Chạy các mũi tên của một phản ứng tách xuôi thì bạn mất hai nhóm và nhận một liên kết đôi. Chạy cùng các mũi tên ngược lại thì bạn mất liên kết đôi và nhận hai nhóm: đó là một phản ứng cộng. Một bức tranh duy nhất giữ cả hai, như @fig:f3-09-reverse-pair cho thấy. Trên một đồ thị năng lượng của phản ứng, chất ban đầu của một bước đi là sản phẩm của bước đi kia, và cả hai cùng đi qua một chỗ trũng, carbocation của @fig:f3-09-addition, và cùng vượt qua một điểm cao nhất. Một phản ứng và phản ứng nghịch của nó trèo tới điểm ấy từ hai phía đối diện.
 
-::: figure fig:f3-09-reverse-pair {fig=f3-09-reverse-pair width=0.95 alt="Một đồ thị năng lượng với tiến trình phản ứng trên trục ngang và năng lượng trên trục đứng. Một đường cong duy nhất đi lên từ một vũng thấp bên trái, ghi nhãn alkene cộng nước, tới một đỉnh ở giữa, rồi rơi xuống một vũng thấp bên phải, ghi nhãn alcohol. Một mũi tên chỉ sang phải dọc theo đỉnh ghi nhãn phản ứng cộng, dùng liên kết đôi; một mũi tên chỉ sang trái dọc theo đỉnh ghi nhãn phản ứng tách, tạo liên kết đôi. Đỉnh duy nhất được đánh dấu cùng một điểm cao nhất cho cả hai hướng. Một ghi chú viết một phản ứng và phản ứng nghịch của nó chia sẻ một con đường và một đỉnh; chỉ hướng khác nhau."}
-Phản ứng tách và phản ứng cộng trên một đồ thị năng lượng. Hai bước đi chạy dọc theo cùng con đường và qua cùng một đỉnh, từ hai phía đối diện. Đọc từ trái sang phải là một phản ứng cộng dùng một liên kết đôi; đọc từ phải sang trái là một phản ứng tách tạo một liên kết đôi. Việc phân tử đi hướng này hay hướng kia do điều kiện định đoạt, không phải do hai cơ chế tách biệt.
+::: figure fig:f3-09-reverse-pair {fig=f3-09-reverse-pair width=0.95 alt="Một đồ thị năng lượng với tiến trình phản ứng trên trục ngang và năng lượng trên trục đứng. Một đường cong duy nhất đi lên từ một vũng bên trái, ghi nhãn alkene cộng nước, tới một đỉnh cao, hạ xuống một chỗ trũng ghi nhãn carbocation, qua một đỉnh thứ hai thấp hơn, rồi rơi xuống một vũng thấp hơn bên phải, ghi nhãn alcohol. Một mũi tên chỉ sang phải ở phía trên ghi nhãn cộng, dùng liên kết đôi; một mũi tên chỉ sang trái ở phía trên ghi nhãn tách, tạo liên kết đôi. Đỉnh cao được ghi là cùng một điểm cao nhất. Một ghi chú viết một phản ứng và phản ứng ngược của nó chung một đường và một điểm cao nhất."}
+Phản ứng tách và phản ứng cộng trên một đồ thị năng lượng. Hai bước đi chạy dọc theo cùng con đường và qua cùng một điểm cao nhất, từ hai phía đối diện. Giữa hai đỉnh là carbocation. Đọc từ trái sang phải là một phản ứng cộng dùng một liên kết đôi; đọc từ phải sang trái là một phản ứng tách tạo một liên kết đôi. Việc phân tử đi hướng này hay hướng kia do điều kiện định đoạt, không phải do hai cơ chế tách biệt.
 :::
 
 ## Nó đi theo hướng nào

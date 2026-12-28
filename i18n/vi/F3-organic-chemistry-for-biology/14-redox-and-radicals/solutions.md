@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-organic-chemistry-for-biology/14-redox-and-radicals/solutions.md
-source_hash: 3c3fd9f9
+source_hash: 7253af4f
 translator: agent:f3-ch14
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Nó là chất oxi hoá, bởi nó làm cho bạn của nó bị oxi hoá. Khi n
 :::
 
 ::: answer chk:f3-14-three-rungs
-Alcohol, rồi aldehyde, rồi acid. Từ alcohol tới aldehyde carbon mất hai hydrogen; từ aldehyde tới acid nó có thêm một oxygen và mất một hydrogen. Mỗi bước nâng mức lên hai.
+Alcohol, rồi aldehyde, rồi acid. Từ alcohol tới aldehyde carbon mất hai hydrogen; từ aldehyde tới acid nó có thêm một oxygen, thế chỗ hydrogen cuối cùng trên carbon. Mỗi bước nâng mức lên hai.
 :::
 
 ::: answer chk:f3-14-alkene-alkane
@@ -191,7 +191,7 @@ Chất được gọi tên theo điều nó làm cho bạn của nó, nên mỗi
 
 ::: solution exr:f3-14-ethanol-ladder
 1. Gan oxi hoá ethanol thành ethanal, aldehyde, rồi thành acetate, acid.
-2. Alcohol tới aldehyde mất hai hydrogen, tăng hai. Aldehyde tới acid có thêm một oxygen và mất một hydrogen, lại tăng hai.
+2. Alcohol tới aldehyde mất hai hydrogen, tăng hai. Aldehyde tới acid đổi liên kết cuối cùng với hydrogen lấy một liên kết với oxygen, lại tăng hai.
 3. Ethanal, aldehyde của bậc giữa, gây phần lớn tác hại của cơn nôn nao sau khi say rượu.
 :::
 
@@ -377,6 +377,6 @@ Sợi thứ nhất là thế giới hai electron được đếm; sợi thứ ha
 
 ::: solution exr:f3-14-two-threads
 1. Sợi thứ nhất bắt đầu với mức oxi hoá, một con số đọc được từ hình vẽ. Một thay đổi trong con số ấy là một bước redox hai electron. Hai electron dời như một hydride, và NAD cùng các flavin là các chất mang lấy hydride vào và nhả nó ra.
-2. Sợi thứ hai bắt đầu với sự phân cắt đồng li, cú phá đều tạo hai gốc tự do. Một gốc tự do chuyền electron độc thân của nó đi, điều này tạo một chuỗi. Oxygen tự nó là một gốc tự do và, bị khử một phần đường, tạo các dạng oxy phản ứng khởi đầu các chuỗi.
+2. Sợi thứ hai bắt đầu với sự phân cắt đồng li, cú phá đều tạo hai gốc tự do. Một gốc tự do chuyền electron độc thân của nó đi, điều này tạo một chuỗi. Oxygen tự nó là một gốc tự do và, bị khử một phần đường, tạo các dạng oxygen phản ứng khởi đầu các chuỗi.
 3. Hai sợi gặp nhau ở flavin, vốn có thể dời một hydride hai electron hoặc một electron đơn, và ở oxygen, vốn được khử bốn electron thành nước nhưng rò rỉ các electron đơn để tạo các gốc tự do. Mỗi cái thuộc về cả thế giới được đếm lẫn thế giới gốc tự do.
 :::

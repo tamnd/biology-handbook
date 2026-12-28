@@ -1,30 +1,22 @@
-"""F3, Chapter 2, fig:wedge-dash. How a flat drawing shows the third dimension at one carbon. Two bonds lie in the
-plane of the paper, a solid wedge comes toward the reader, and a hashed wedge goes behind. Drawn by hand in units of
-one bond.
-"""
+"""F3, Chapter 2, fig:f3-02-wedge-dash. One carbon with two bonds in the plane, a wedge and a hashed wedge."""
 
-from _f3_02 import hashes, w, wedge  # noqa: F401
+from _f3_kit import CODE, Mol, inch  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f3-02-wedge-dash", size=(w(0.75), 2.3),
-        alt="One central carbon with four bonds that show a tetrahedron on a flat page. Two plain lines go up to the"
-            " left and up to the right, marked in the plane of the paper. A solid filled wedge goes down to the"
-            " right, marked comes toward you. A hashed wedge, a row of short lines that widen, goes down to the left,"
-            " marked goes behind. A note reads: the two wedges turn a flat drawing into a shape in space.")
+@figure("f3-02-wedge-dash",
+    size=(3.95, 2.0),
+    alt="One central carbon with four bonds. Two bonds are plain lines going up to the left and up to the"
+    " right, each labelled in the plane. A third bond goes down to the right as a solid filled triangle,"
+    " wide at the far end, labelled comes toward you. A fourth bond goes down to the left as a row of"
+    " short parallel dashes, a hashed wedge, labelled goes behind. A line above reads: two wedges give a"
+    " shape in space.")
 def wedge_dash(c):
-    centre = (0.0, 0.0)
-    up_left = (-0.95, 0.55)
-    up_right = (0.95, 0.55)
-    down_right = (0.6, -0.95)
-    down_left = (-0.6, -0.95)
-    c.segment(centre, up_left, color="ink", width=1.3)
-    c.segment(centre, up_right, color="ink", width=1.3)
-    wedge(c, centre, down_right)
-    hashes(c, centre, down_left)
-    c.label(centre, r"\mathrm{C}", pos="center")
-    c.text((up_left[0] - 0.1, up_left[1] + 0.15), "in the plane", pos="above", size="footnotesize")
-    c.text((up_right[0] + 0.1, up_right[1] + 0.15), "in the plane", pos="above", size="footnotesize")
-    c.text((down_right[0] + 0.2, down_right[1] - 0.1), "comes toward you", pos="below", size="footnotesize")
-    c.text((down_left[0] - 0.2, down_left[1] - 0.1), "goes behind", pos="below", size="footnotesize")
-    c.text((0.0, 1.35), "two wedges give a shape in space", pos="above", size="footnotesize", color="mutedtext")
+    inch(c)
+    Mol(c, (0, 0), "C1 0,0; C2 C1 145; C3 C1 35; C4 C1 -50 >; C5 C1 -130 /", b=0.6, width=1.4)
+    c.point((0, 0), r=2.0)
+    c.text((-0.56, 0.38), "in the plane", pos="left", color="muted")
+    c.text((0.56, 0.38), "in the plane", pos="right", color="muted")
+    c.text((0.45, -0.46), "comes toward you", pos="right", color="accent")
+    c.text((-0.45, -0.46), "goes behind", pos="left", color="accent")
+    c.text((0, 0.72), "two wedges give a shape in space", pos="center")

@@ -31,7 +31,7 @@ Lối một bước. Chất ái nhân tới từ phía đối diện nhóm rời
 :::
 :::
 
-Một tế bào chạy sự chuyển methyl của SAM đúng theo lối này. Carbon methyl nhỏ và trống, nên một chất ái nhân tới được phía sau nó dễ dàng, và lưu huỳnh dương là một nhóm rời tốt. @sec:the-methyl-donor-of-the-cell quay lại SAM một khi hai lối đã nắm trong tay.
+Một tế bào chạy sự chuyển methyl của SAM đúng theo lối này. Carbon methyl nhỏ và trống, nên một chất ái nhân tới được phía sau nó dễ dàng, và sulfur dương là một nhóm rời tốt. @sec:the-methyl-donor-of-the-cell quay lại SAM một khi hai lối đã nắm trong tay.
 
 ::: check chk:f3-08-backside
 Trong lối một bước, chất ái nhân tấn công carbon từ phía nào, và nhóm rời đang ra sao khi chất ái nhân tới?

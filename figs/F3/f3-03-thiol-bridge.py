@@ -1,35 +1,30 @@
-"""F3, Chapter 3, fig:thiol-bridge. Two thiol groups join into a disulfide bridge. On the left, cysteine with its
-thiol group lit. On the right, a schematic of two thiols that have lost their hydrogens and joined sulfur to sulfur, a
-bridge that pins two parts of a protein together.
-"""
+"""F3, Chapter 3, fig:f3-03-thiol-bridge. Cysteine with its thiol, and two sulfurs joined in a disulfide bridge."""
 
-from _f3_03 import GROUPS, w  # noqa: F401
-from bhb.figlib import bio, figure, mol, tint
-
-NM = bio.shape.NM
-OLIVE = GROUPS["thiol group"]
+from _f3_03 import SH
+from _f3_kit import CODE, Mol, go, inch, lines, patch  # noqa: F401
+from bhb.figlib import figure
 
 
-@figure("f3-03-thiol-bridge", size=(w(0.9), 2.1),
-        alt="On the left, the line structure of cysteine with its thiol group, an S H, lit on an olive patch,"
-            " labelled a free thiol. An arrow points right, marked two thiols join and lose two hydrogens. On the"
-            " right, a schematic: two short carbon lines, each ending in a sulfur, and the two sulfurs joined by a"
-            " line, with both sulfurs on an olive patch. It is labelled a disulfide bridge, S joined to S. A note"
-            " says the bridge pins two parts of a protein together.")
+@figure("f3-03-thiol-bridge",
+    size=(4.75, 1.8),
+    alt="On the left, the line structure of cysteine with its thiol group, an S H, lit on an olive patch,"
+    " labelled a free thiol. An arrow points right, marked two thiols join and lose two hydrogens. On the"
+    " right, a schematic: two short carbon lines, each ending in a sulfur, and the two sulfurs joined by a"
+    " line, with both sulfurs on an olive patch. It is labelled a disulfide bridge, S joined to S. A note"
+    " says the bridge pins two parts of a protein together.")
 def thiol_bridge(c):
-    mol.structure(c, "cysteine", at=(0, 0), mark={"thiol group": OLIVE})
-    c.text((0.2 * NM, -1.0 * NM), "cysteine", pos="below", color=OLIVE)
-    c.text((0.2 * NM, -1.33 * NM), "a free thiol", pos="below", size="footnotesize", color="mutedtext")
-    c.arrow((1.3 * NM, 0.1 * NM), (2.1 * NM, 0.1 * NM))
-    c.text((1.7 * NM, 0.25 * NM), "two join", pos="above", size="footnotesize")
-    # a hand-drawn disulfide bridge
-    b = 0.5 * NM
-    c1, s1, s2, c2 = (2.5 * NM, 0.45 * NM), (2.8 * NM, 0.1 * NM), (3.5 * NM, 0.1 * NM), (3.8 * NM, 0.45 * NM)
-    c.segment(c1, s1)
-    c.segment(s1, s2)
-    c.segment(s2, c2)
-    c.circle(((s1[0] + s2[0]) / 2, 0.1 * NM), 0.55 * b, fill=tint(OLIVE, 0.8), color=None)
-    c.label(s1, r"\mathrm{S}")
-    c.label(s2, r"\mathrm{S}")
-    c.text((3.15 * NM, -1.0 * NM), "disulfide bridge", pos="below", color=OLIVE)
-    c.text((3.15 * NM, -1.33 * NM), "pins a protein", pos="below", size="footnotesize", color="mutedtext")
+    inch(c)
+    m = Mol(
+        c,
+        (0.45, 0.2),
+        "CA 0,0; CB CA -30; S:SH CB 30; N:H3N+ CA 210 /; C CA 90; O1 C 150 =; O2:O- C 30",
+        b=0.3,
+        width=1.1,
+    )
+    m.patch("S", SH)
+    lines(c, (0.72, -0.3), "cysteine|a free thiol", pos="below", gap=0)
+    go(c, 1.6, 2.72, 0.2, over="two thiols join,|lose two hydrogens")
+    m = Mol(c, (3.62, 0.05), "S1 -0.5,0; S2 S1 0; C1 S1 120; C2 C1 180; C3 S2 60; C4 C3 0", b=0.36, width=1.1)
+    m.patch("S1 S2", SH)
+    lines(c, (3.62, -0.3), "a disulfide bridge,|S joined to S", pos="below", gap=0)
+    c.text((2.2, -0.85), "the bridge pins two parts of a protein together", pos="below", color="muted")

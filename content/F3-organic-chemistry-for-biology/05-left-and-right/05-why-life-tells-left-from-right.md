@@ -6,7 +6,7 @@ A boiling point cannot feel a hand, but a cell can. The reason is that a cell is
 
 @fig:f3-05-enzyme-one-hand shows how. A binding site reads a molecule by touching it at several points at once. The correct enantiomer sets all its groups on their matching points and is held. Its mirror image can set down some of the groups but not all, because turning it to fix two of them throws the third out of place. Three points of contact are enough: two points a mirror image can always match, but the third gives the hand away.
 
-::: figure fig:f3-05-enzyme-one-hand {fig=f3-05-enzyme-one-hand width=1 alt="Two scenes. In each a block at the bottom is the enzyme surface, with three binding sites shaped as a circle, a triangle and a square. Above sits a molecule with three matching groups on one carbon. On the left all three groups rest on their matching sites and the molecule binds. On the right the molecule is the mirror image; two groups match but the third cannot reach its site, so it does not bind."}
+::: figure fig:f3-05-enzyme-one-hand {fig=f3-05-enzyme-one-hand width=1 alt="Two scenes. In each a block at the bottom is the enzyme surface, with three binding sites shaped as a circle, a triangle and a square. Above sits a molecule with three matching groups on one carbon. On the left all three groups rest on their matching sites and the molecule binds. On the right the molecule is the mirror image, turned so that two groups match; the third group, the square, points up and cannot reach its site, so it does not bind."}
 Why a shaped pocket tells left from right. The correct enantiomer sets all three groups on their matching sites and binds. The mirror form can place two groups but not the third, so it does not fit. A right glove fits a right hand only.
 :::
 

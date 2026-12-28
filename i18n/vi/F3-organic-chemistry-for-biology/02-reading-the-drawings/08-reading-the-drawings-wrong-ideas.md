@@ -12,8 +12,8 @@ Mỗi ý tưởng dưới đây đều phổ biến, và mỗi ý đều có m�
 Một công thức khung ẩn đi các chữ carbon, nên một góc trông như khoảng trống nơi đường nét đổi hướng. Nó không trống. Mỗi góc và mỗi đầu đường là một nguyên tử carbon, chắc chắn như thể chữ C được in ở đó. Một đường zigzag gồm bốn đường có năm carbon, không phải hai. @sec:reading-the-line cho quy tắc, và cách chữa nhanh nhất là dựng một phân tử từ đất nặn ở @sec:from-the-line-to-the-model, nơi mỗi góc là một quả cầu trong tay bạn.
 :::
 
-::: misconception mis:f3-02-h-not-there (Các nguyên tử hydro ẩn không phải là một phần của phân tử)
-Các hydro trên carbon bị bỏ khỏi trang giấy, nhưng chúng ở trên phân tử. Ethanol có sáu hydro dù bạn có vẽ chúng hay không, và khối lượng cùng các phản ứng của nó phụ thuộc vào tất cả chúng. Một nhà hóa học bỏ chúng đi chỉ vì carbon có hóa trị bốn, nên số của chúng bị cố định và luôn có thể đếm lại. Bỏ một thứ ra khỏi hình vẽ không giống với thứ ấy vắng mặt. @sec:the-shorthand-of-chemists cho thấy cách khôi phục số đếm.
+::: misconception mis:f3-02-h-not-there (Các nguyên tử hydrogen ẩn không phải là một phần của phân tử)
+Các hydrogen trên carbon bị bỏ khỏi trang giấy, nhưng chúng ở trên phân tử. Ethanol có sáu hydrogen dù bạn có vẽ chúng hay không, và khối lượng cùng các phản ứng của nó phụ thuộc vào tất cả chúng. Một nhà hóa học bỏ chúng đi chỉ vì carbon có hóa trị bốn, nên số của chúng bị cố định và luôn có thể đếm lại. Bỏ một thứ ra khỏi hình vẽ không giống với thứ ấy vắng mặt. @sec:the-shorthand-of-chemists cho thấy cách khôi phục số đếm.
 :::
 
 ::: misconception mis:f3-02-less-accurate (Một công thức khung là một bản phác sơ sài, kém chính xác hơn một hình vẽ đầy đủ)

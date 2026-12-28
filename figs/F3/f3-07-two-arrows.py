@@ -1,39 +1,38 @@
-"""F3, Chapter 7, fig:two-arrows. The two arrows of the volume: full head and fish-hook."""
+"""F3, Chapter 7, fig:f3-07-two-arrows. A full head for a pair of electrons, a fish-hook for one electron."""
 
-from _f3_07 import CODE, fish_hook, lone_pair, push, w  # noqa: F401
+from _f3_kit import CODE, ball, dots, fish, inch, lines, push  # noqa: F401
 from bhb.figlib import figure
 
-ALT = ("Two arrows drawn large, side by side. On the left a curved arrow with a full arrowhead of two barbs,"
-       " labelled full head, one pair of electrons, used for most reactions. On the right a curved arrow with a half"
-       " arrowhead of one barb, a fish-hook, labelled half head, one electron, used for radicals in Chapter 14."
-       " Below each arrow is a small picture: under the full arrow a bond splits into a lone pair that goes wholly to"
-       " one atom; under the fish-hook a bond splits into one electron to each atom.")
 
-
-@figure("f3-07-two-arrows", size=(w(0.9), 2.6), aspect="auto", alt=ALT)
+@figure("f3-07-two-arrows",
+    size=(4.75, 2.4),
+    alt="Two arrows drawn large, side by side. On the left a curved arrow with a full arrowhead of two barbs,"
+    " labelled full head, one pair of electrons, used for most reactions. On the right a curved arrow with"
+    " a half arrowhead of one barb, a fish-hook, labelled half head, one electron, used for radicals in"
+    " Chapter 14. Below each arrow is a small picture: under the full arrow a bond splits into a lone pair"
+    " that goes wholly to one atom; under the fish-hook a bond splits into one electron to each atom.")
 def two_arrows(c):
-    c.path([(3.6, 0.3), (3.6, 2.4)], color="light", width=0.8)
-    # left: full head
-    push(c, (0.7, 1.75), (1.8, 2.25), (2.9, 1.75), color="accent", width=1.4)
-    c.text((1.8, 2.0), "full head", pos="center", size="small", color="ink")
-    c.text((1.8, 1.45), "one pair of electrons", pos="center", size="footnotesize", color="mutedtext")
-    c.text((1.8, 1.18), "most reactions", pos="center", size="footnotesize", color="mutedtext")
-    # left picture: bond splits, pair goes wholly to one atom
-    c.label((1.1, 0.75), r"\mathrm{A}", pos="center", size="footnotesize", color="ink")
-    c.label((2.5, 0.75), r"\mathrm{B}", pos="center", size="footnotesize", color="ink")
-    c.segment((1.3, 0.75), (2.3, 0.75), color="ink", width=0.9)
-    push(c, (1.8, 0.85), (2.2, 1.05), (2.45, 0.9), color="accent", width=0.8)
-    lone_pair(c, (2.5, 0.75), 90, dist=0.17, color="accent")
-    # right: half head
-    fish_hook(c, (4.4, 1.75), (5.5, 2.25), (6.6, 1.75), color="accent", width=1.4, barb=0.22)
-    c.text((5.5, 2.0), "half head", pos="center", size="small", color="ink")
-    c.text((5.5, 1.45), "one electron", pos="center", size="footnotesize", color="mutedtext")
-    c.text((5.5, 1.18), "radicals, Chapter 14", pos="center", size="footnotesize", color="mutedtext")
-    # right picture: bond splits, one electron to each atom
-    c.label((4.8, 0.75), r"\mathrm{A}", pos="center", size="footnotesize", color="ink")
-    c.label((6.2, 0.75), r"\mathrm{B}", pos="center", size="footnotesize", color="ink")
-    c.segment((5.0, 0.75), (6.0, 0.75), color="ink", width=0.9)
-    fish_hook(c, (5.5, 0.85), (5.2, 1.05), (5.0, 0.9), color="accent", width=0.8, barb=0.14)
-    fish_hook(c, (5.5, 0.85), (5.8, 1.05), (6.0, 0.9), color="accent", width=0.8, barb=0.14)
-    c.point((4.95, 0.75), color="accent", r=1.4)
-    c.point((6.05, 0.75), color="accent", r=1.4)
+    inch(c)
+    for x, top, note in (
+        (1.05, "full head|one pair of electrons", "most reactions"),
+        (3.65, "half head|one electron", "radicals, Chapter 14"),
+    ):
+        lines(c, (x, 1.12), top, pos="center")
+        c.text((x, -1.1), note, pos="center", color="muted")
+    push(c, (0.6, 0.45), (1.5, 0.45), bend=0.24, width=1.8)
+    fish(c, (3.2, 0.45), (4.1, 0.45), bend=0.24, width=1.8)
+    for x in (0.52, 3.12):
+        c.segment((x - 0.2, -0.2), (x + 0.2, -0.2), width=1.3)
+        ball(c, (x - 0.32, -0.2), 0.12, "A")
+        ball(c, (x + 0.32, -0.2), 0.12, "B", fill="dna", k=0.75)
+        c.arrow((x + 0.55, -0.2), (x + 0.85, -0.2), width=1.0)
+        ball(c, (x + 1.05, -0.2), 0.12, "A")
+        ball(c, (x + 1.55, -0.2), 0.12, "B", fill="dna", k=0.75)
+    push(c, (0.54, -0.16), (0.82, -0.05), bend=0.09)
+    dots(c, (1.86, -0.2), 0, "accent")
+    c.text((1.32, -0.6), "the pair goes with B", pos="center")
+    fish(c, (3.14, -0.16), (3.41, -0.05), bend=0.09)
+    fish(c, (3.1, -0.16), (2.83, -0.05), bend=-0.09)
+    dots(c, (4.35, -0.2), 0, "accent", single=True)
+    dots(c, (4.49, -0.2), 180, "accent", single=True)
+    c.text((3.9, -0.6), "one electron for each", pos="center")

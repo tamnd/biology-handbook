@@ -1,56 +1,52 @@
-"""F3, Chapter 14, fig:ladder-of-life. The two common redox ladders of the cell: alcohol to acid, and alkene to alkane."""
+"""F3, Chapter 14, fig:f3-14-ladder-of-life. From alcohol to aldehyde to acid, and the pair of alkene and alkane."""
 
-from _f3_14 import CODE, arrow_label, double_bond, w  # noqa: F401
+from _f3_kit import CODE, Mol, both, go, inch  # noqa: F401
 from bhb.figlib import figure
 
-ALT = ("Two rows. The top row shows a carbon climbing from an alcohol with an O H and two H, through an aldehyde"
-       " double-bonded to O, to a carboxylic acid with a double-bonded O and an O H; the arrows are labelled minus"
-       " two H, oxidation and plus O minus H, oxidation, and the oxidation level rises by two at each step. The"
-       " bottom row shows an alkene, two carbons joined by a double bond, with a two-way arrow to an alkane with two"
-       " added H; the forward arrow is labelled plus two H, reduction and the back arrow minus two H, oxidation.")
 
-
-@figure("f3-14-ladder-of-life", size=(w(1), 2.7), aspect="auto", alt=ALT)
+@figure("f3-14-ladder-of-life",
+    size=(5.29, 3.4),
+    alt="Two rows. The top row shows the climb of a carbon from an alcohol to an acid: a carbon with an O H"
+    " and two H labelled alcohol, an arrow to the right labelled minus two H, oxidation, leading to a"
+    " carbon double-bonded to O labelled aldehyde, then an arrow labelled plus O, oxidation, leading to a"
+    " carbon with a double-bonded O and an O H labelled carboxylic acid. Small numbers under each give the"
+    " oxidation level, minus one, plus one and plus three. The bottom row shows an alkene, two carbons"
+    " joined by a double bond, with a two-way arrow to an alkane, the two carbons each carrying an added H"
+    " in the accent colour; the forward arrow is labelled plus two H, reduction and the back arrow minus"
+    " two H, oxidation. A caption reads a cell climbs and descends these ladders step by step.")
 def ladder_of_life(c):
-    # top row: alcohol -> aldehyde -> acid
-    y = 2.0
-    # alcohol
-    c.label((0.7, y), r"\mathrm{C}", pos="center", size="small", color="ink")
-    c.label((0.7, y + 0.42), r"\mathrm{OH}", pos="center", size="scriptsize", color="ink")
-    c.segment((0.7, y + 0.14), (0.7, y + 0.28), color="ink", width=0.8)
-    c.label((0.7, y - 0.4), r"\mathrm{H_2}", pos="center", size="scriptsize", color="accent")
-    c.text((0.7, 0.98 + 1.0), "alcohol", pos="center", size="scriptsize", color="mutedtext")
-    c.text((0.7, y - 0.65), "-1", pos="center", size="scriptsize", color="accent")
-    arrow_label(c, 1.15, 2.05, y, "-2 H, oxidation", color="ink")
-    # aldehyde
-    c.label((2.45, y), r"\mathrm{C}", pos="center", size="small", color="ink")
-    double_bond(c, (2.45, y + 0.14), (2.45, y + 0.4), offset=0.035, color="ink", width=0.8)
-    c.label((2.45, y + 0.52), r"\mathrm{O}", pos="center", size="scriptsize", color="ink")
-    c.text((2.45, y - 0.65), "+1", pos="center", size="scriptsize", color="accent")
-    c.text((2.45, 1.98), "aldehyde", pos="center", size="scriptsize", color="mutedtext")
-    arrow_label(c, 2.9, 3.8, y, "+O -H, oxidation", color="ink")
-    # acid
-    c.label((4.2, y), r"\mathrm{C}", pos="center", size="small", color="ink")
-    double_bond(c, (4.2, y + 0.14), (4.2, y + 0.4), offset=0.035, color="ink", width=0.8)
-    c.label((4.2, y + 0.52), r"\mathrm{O}", pos="center", size="scriptsize", color="ink")
-    c.label((4.7, y), r"\mathrm{OH}", pos="center", size="scriptsize", color="ink")
-    c.segment((4.36, y), (4.5, y), color="ink", width=0.8)
-    c.text((4.3, y - 0.65), "+3", pos="center", size="scriptsize", color="accent")
-    c.text((4.3, 1.98), "carboxylic acid", pos="center", size="scriptsize", color="mutedtext")
-
-    # bottom row: alkene <-> alkane
-    yb = 0.6
-    c.label((1.1, yb), r"\mathrm{C}", pos="center", size="small", color="ink")
-    c.label((1.6, yb), r"\mathrm{C}", pos="center", size="small", color="ink")
-    double_bond(c, (1.26, yb), (1.44, yb), offset=0.045, color="ink", width=0.8)
-    c.text((1.35, yb - 0.3), "alkene", pos="center", size="scriptsize", color="mutedtext")
-    c.arrow((2.0, yb + 0.08), (3.2, yb + 0.08), color="ink", width=0.8)
-    c.text((2.6, yb + 0.24), "+2 H, reduction", pos="center", size="scriptsize", color="ink")
-    c.arrow((3.2, yb - 0.08), (2.0, yb - 0.08), color="ink", width=0.8)
-    c.text((2.6, yb - 0.3), "-2 H, oxidation", pos="center", size="scriptsize", color="ink")
-    c.label((3.6, yb), r"\mathrm{C}", pos="center", size="small", color="ink")
-    c.label((4.1, yb), r"\mathrm{C}", pos="center", size="small", color="ink")
-    c.segment((3.76, yb), (3.94, yb), color="ink", width=0.8)
-    c.label((3.6, yb + 0.32), r"\mathrm{H}", pos="center", size="scriptsize", color="accent")
-    c.label((4.1, yb + 0.32), r"\mathrm{H}", pos="center", size="scriptsize", color="accent")
-    c.text((3.85, yb - 0.3), "alkane", pos="center", size="scriptsize", color="mutedtext")
+    inch(c)
+    b = 0.36
+    y = 0.95
+    Mol(c, (0.75, y), "C:C 0,0; R1:R C 180; O:OH C 90; H1:H C 0; H2:H C 270", b=b, width=1.2, hi="C")
+    Mol(c, (2.72, y - 0.05), "C:C 0,0; R1:R C 210; O:O C 90 =; H1:H C 330", b=b, width=1.2, hi="C")
+    Mol(c, (4.6, y - 0.05), "C:C 0,0; R1:R C 210; O:O C 90 =; O2:OH C 330", b=b, width=1.2, hi="C")
+    for x, name, level in ((0.75, "alcohol", "-1"), (2.72, "aldehyde", "+1"), (4.6, "carboxylic acid", "+3")):
+        c.text((x, y - 0.62), name, pos="center")
+        c.label((x, y - 0.8), level, pos="center", color="accent")
+    go(c, 1.4, 2.1, y, "$-2\\,\\mathrm{H}$", "oxidation", tone="accent")
+    go(c, 3.32, 4.02, y, "$+\\mathrm{O}$", "oxidation", tone="accent")
+    c.segment((0.1, -0.08), (5.15, -0.08), color="muted", width=0.7)
+    y = -0.72
+    Mol(
+        c,
+        (0.95, y),
+        "C1:C 0,0; C2:C C1 0 =; R1:R C1 210; H1:H C1 150; R2:R C2 -30; H2:H C2 30",
+        b=b,
+        width=1.2,
+        hi="C1 C2 C1=C2",
+    )
+    Mol(
+        c,
+        (3.95, y),
+        "C1:C 0,0; C2:C C1 0; R1:R C1 180; H1:H C1 90; R2:R C2 0; H2:H C2 90; H3:H C1 270; H4:H C2 270",
+        b=b,
+        width=1.2,
+        hi="H3 H4 C1-H3 C2-H4",
+    )
+    c.text((1.13, y - 0.6), "alkene", pos="center")
+    c.text((4.13, y - 0.6), "alkane", pos="center")
+    both(c, 2.0, 2.95, y, "$+2\\,\\mathrm{H}$", "$-2\\,\\mathrm{H}$", tone="accent")
+    c.text((2.47, y + 0.34), "reduction", pos="center", color="dna")
+    c.text((2.47, y - 0.34), "oxidation", pos="center", color="accent")
+    c.text((2.63, -1.62), "a cell climbs and descends these ladders step by step", pos="center", color="muted")

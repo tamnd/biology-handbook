@@ -1,69 +1,78 @@
-"""Helpers shared by the figures of F3, Chapter 8, "Substitution"."""
+"""Helpers of the figures of F3, Chapter 8, "Substitution"."""
 
 import math
 
-CODE = "F3"
+import numpy as np
+from _f3_kit import Mol, f, lines
+from bhb.figlib import tint
 
-TEXT_BLOCK = 5.35          # inches, the width of the text block (docs/figures.md)
-
-
-def w(frac: float) -> float:
-    """The print width in inches for a figure block of `width=frac`, a little under the block so the labels keep
-    their size (F007)."""
-    return round(frac * TEXT_BLOCK - 0.06, 2)
+CYTOSINE = "N1:N 0,-1; C2 -0.866,-0.5; N3 -0.866,0.5; C4 0,1; C5 0.866,0.5; C6 0.866,-0.5; O2 C2 210 =; N4:NH2 C4 90"
+CYTOSINE_BONDS = "N1-C2 C2-N3 N3=C4 C4-C5 C5=C6 C6-N1"
 
 
-def proton(c, x, y, r=0.14, color="accent"):
-    """A small circle marked H+ for a proton on the move."""
-    c.circle((x, y), r, color=color, width=0.8, fill="white")
-    c.label((x, y), r"\mathrm{H^+}", pos="center", size="scriptsize", color=color)
+def umbrella(c, at, angles, nu=None, lg=None, b=0.33, dash=False):
+    """A carbon with three ribs, as an umbrella. nu and lg are the places of the nucleophile and of the leaving group;
+    dash=True joins both with a part bond."""
+    p = np.asarray(at, float)
+    top, near, far = angles
+    kind = "~" if dash else "-"
+    spec = f"C:C 0,0; C1 C {top}; C2 C {near} >; C3 C {far} /"
+    rib = [p + 1.12 * b * np.array([math.cos(math.radians(a)), math.sin(math.radians(a))]) for a in (top, near)]
+    c.polygon([rib[0], p, rib[1]], color=None, fill=tint("dna", 0.82), width=0)
+    if lg is not None and lg < 0.5:
+        spec += f"; L:L C 0 {kind} {lg / b}"
+    if nu is not None and nu < 0.5:
+        spec += f"; N:Nu C 180 {kind} {nu / b}"
+    Mol(c, at, spec, b=b, width=1.2, hi="N C-N")
+    if lg is not None and lg >= 0.5:
+        c.label(p + (lg, 0), f("L-"), pos="center")
+    if nu is not None and nu >= 0.5:
+        c.label(p - (nu, 0), f("Nu-"), pos="center", color="accent")
 
 
-def lone_pair(c, centre, angle_deg, dist=0.26, sep=0.07, color="ink", r=1.3):
-    """Two small dots standing for a lone pair of electrons, placed off an atom in the given direction."""
-    a = math.radians(angle_deg)
-    bx = centre[0] + dist * math.cos(a)
-    by = centre[1] + dist * math.sin(a)
-    px, py = -math.sin(a), math.cos(a)
-    c.point((bx + sep * px, by + sep * py), color=color, r=r)
-    c.point((bx - sep * px, by - sep * py), color=color, r=r)
+def cation(c, at, b=0.36, lobes=True):
+    """A flat carbocation seen from its edge, with the empty place above and below the carbon."""
+    p = np.asarray(at, float)
+    if lobes:
+        for s in (1, -1):
+            t = np.linspace(0, 2 * np.pi, 40)
+            y = 0.17 + 0.13 * np.cos(t)
+            x = 0.075 * np.sin(t) * (0.55 + 1.6 * y)
+            c.path(
+                list(np.stack([p[0] + x, p[1] + s * (y + 0.05)], axis=1)),
+                closed=True,
+                color="muted",
+                width=0.7,
+                dash="dashed",
+            )
+    return Mol(c, at, "C:C+ 0,0; C1 C 180; C2 C -22 >; C3 C 22 /", b=b, width=1.2, hi="C")
 
 
-def push(c, start, mid, end, color="accent", width=0.9):
-    """A full-headed curved electron-pushing arrow through three points, with the head at the end."""
-    c.spline([start, mid, end], color=color, width=width, arrow="->")
-
-
-def box(c, centre, half_w, half_h, label, color="ink", fill="white", size="footnotesize", width=0.9):
-    """A rounded rectangle with a label in it, for a group drawn as a block."""
-    x, y = centre
-    c.path([(x - half_w, y - half_h), (x + half_w, y - half_h), (x + half_w, y + half_h),
-            (x - half_w, y + half_h)], color=color, width=width, closed=True, fill=fill)
-    c.text((x, y), label, pos="center", size=size, color=color)
-
-
-def tick_mark(c, x, y, color="accent", s=0.15):
-    """A tick, for a good case."""
-    c.path([(x - s, y), (x - 0.25 * s, y - 0.55 * s), (x + s, y + 0.9 * s)], color=color, width=1.3)
-
-
-def cross_mark(c, x, y, color="mutedtext", s=0.13):
-    """A cross, for a poor case."""
-    c.segment((x - s, y - s), (x + s, y + s), color=color, width=1.3)
-    c.segment((x - s, y + s), (x + s, y - s), color=color, width=1.3)
-
-
-def methyl(c, x, y, color="ink", size="footnotesize"):
-    """A methyl group drawn as a carbon with three hydrogens."""
-    c.label((x, y), r"\mathrm{CH_3}", pos="center", size=size, color=color)
-
-
-def umbrella(c, cx, cy, direction=1, color="ink", width=1.0, flat=False):
-    """A small umbrella of a central node and three ribs; direction +1 opens right, -1 opens left. flat draws the
-    three ribs in a vertical line."""
-    if flat:
-        for dy in (0.42, 0.0, -0.42):
-            c.segment((cx, cy), (cx, cy + dy), color=color, width=width)
-        return
-    for dy in (0.34, 0.0, -0.34):
-        c.segment((cx, cy), (cx - direction * 0.44, cy + dy), color=color, width=width)
+def sam(c, at, b=0.3, side=1, **kw):
+    """The sulfur of SAM with its methyl group on one side (side=1: at the right), and two boxes for the rest."""
+    x, y = at
+    m = Mol(
+        c,
+        at,
+        "S:S+ 0,0; C:C S 0 - 1.5; Q1:H C 74; Q2:H C -42 >; Q3:H C -82 /",
+        b=b,
+        width=1.2,
+        flip=side < 0,
+        **{"hi": "C S-C C-Q1 C>Q2 C/Q3 Q1 Q2 Q3", **kw},
+    )
+    for s, words in ((1, "adenosyl"), (-1, "methionine|chain")):
+        q = np.array([x - 0.42 * side, y + 0.42 * s])
+        c.segment((x - 0.07 * side, y + 0.08 * s), q - (0.0, 0.0), width=1.2)
+        h = 0.12 if s > 0 else 0.2
+        c.rounded_rect(
+            q[0] - 0.38,
+            q[1] - h + 0.1 * s,
+            q[0] + 0.38,
+            q[1] + h + 0.1 * s,
+            0.05,
+            fill=tint("dna", 0.8),
+            color="ink",
+            width=0.8,
+        )
+        lines(c, q + (0, 0.1 * s), words, pos="center")
+    return m

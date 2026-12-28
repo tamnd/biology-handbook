@@ -1,5 +1,6 @@
-# F3, Chapter 6, fig:fraction-vs-ph. How much of a group carries charge as the pH passes its pKa.
-"$\\text{fraction charged}$": "$\\text{phần tích điện}$"
-"half charged": "một nửa tích điện"
-"pH 7: fully charged": "pH 7: tích điện hoàn toàn"
-"two units above the pKa: over 99 percent charged": "hai đơn vị trên pKa: tích điện hơn 99 phần trăm"
+# F3, Chapter 6, fig:f3-06-fraction-vs-ph.
+"pH": "pH"
+"fraction charged": "phần mang điện tích"
+"half charged\\\\at the p$K_\\mathrm{a}$, 4": "một nửa\\\\mang điện\\\\ở p$K_\\mathrm{a}$, 4"
+"0.999 at pH 7": "0,999 ở pH 7"
+"two units above the p$K_\\mathrm{a}$:\\\\over 99 percent charged": "cao hơn p$K_\\mathrm{a}$ hai đơn vị:\\\\hơn 99 phần trăm mang điện"

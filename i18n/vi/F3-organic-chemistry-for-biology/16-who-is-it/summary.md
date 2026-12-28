@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F3-organic-chemistry-for-biology/16-who-is-it/summary.md
-source_hash: f0b26481
+source_hash: 276ef51b
 translator: agent:f3-ch16
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ reviewed_by: ""
 
 @fig:f3-16-summary đặt bốn câu hỏi và biểu đồ trả lời mỗi câu lên một bức tranh.
 
-::: figure fig:f3-16-summary {fig=f3-16-summary width=0.97 alt="Bốn bảng xếp thành một hàng, mỗi bảng là một câu hỏi và biểu đồ của nó. Bảng thứ nhất, nặng bao nhiêu, cho thấy một phổ khối với một ion phân tử được khoanh tròn. Bảng thứ hai, những nhóm nào, cho thấy một vết hồng ngoại với một chỗ lõm carbonyl được khoanh tròn. Bảng thứ ba, khung nào, cho thấy một phổ NMR với một bộ ba vạch và một bộ bốn vạch được khoanh tròn. Bảng thứ tư, có tinh khiết không, cho thấy một cột với các dải đã tách. Bên dưới hàng một mũi tên chạy tới một cấu trúc được vẽ đơn, ghi nhãn một phân tử có tên. Một chú thích ghi bốn câu hỏi, bốn biểu đồ, một cái tên."}
+::: figure fig:f3-16-summary {fig=f3-16-summary width=0.97 alt="Bốn bảng xếp thành một hàng, mỗi bảng là một câu hỏi và biểu đồ của nó. Bảng thứ nhất, nặng bao nhiêu, cho thấy một phổ khối với ion phân tử được khoanh tròn. Bảng thứ hai, nhóm nào, cho thấy một đường hồng ngoại với chỗ lõm carbonyl được khoanh tròn. Bảng thứ ba, khung nào, cho thấy một phổ NMR với một bộ bốn vạch và một bộ ba vạch được khoanh tròn. Bảng thứ tư, có tinh khiết không, cho thấy một cột với các dải đã tách. Bên dưới hàng một mũi tên chạy tới một cấu trúc được vẽ duy nhất, một mạch bốn carbon với một C=O ở carbon thứ hai, ghi là một phân tử có tên, butanone."}
 Chương trong một bức tranh. Khối phổ trả lời nặng bao nhiêu, ánh sáng hồng ngoại trả lời những nhóm nào, cộng hưởng từ hạt nhân trả lời khung nào, và sắc ký trả lời mẫu có tinh khiết không. Đọc lần lượt, bốn biểu đồ gọi tên phân tử.
 :::
 

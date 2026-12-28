@@ -1,41 +1,39 @@
-"""F3, Chapter 14, fig:nad. The two forms of NAD: NAD+ takes a hydride onto one ring carbon to become NADH."""
+"""F3, Chapter 14, fig:f3-14-nad. The ring of NAD without the hydride, and with it."""
 
-from _f3_14 import CODE, hexagon, push, w  # noqa: F401
+import numpy as np
+from _f3_14 import nicotinamide
+from _f3_kit import CODE, both, chem, dots, inch, lines, push  # noqa: F401
 from bhb.figlib import figure
 
-ALT = ("A reaction drawn with a two-way arrow. On the left a flat six-membered ring with a nitrogen and a plus"
-       " charge, labelled N A D plus, the oxidised form, with one ring carbon marked poor in electrons and an"
-       " incoming curved arrow carrying a hydride to it. On the right the same ring with an H added at that carbon"
-       " and no charge, labelled N A D H, the reduced form. The forward arrow is labelled takes a hydride, reduced"
-       " and the back arrow gives it back, oxidised.")
 
-
-@figure("f3-14-nad", size=(w(0.85), 2.4), aspect="auto", alt=ALT)
+@figure("f3-14-nad",
+    size=(4.49, 2.8),
+    alt="A reaction drawn with a two-way arrow. On the left a flat six-membered ring with a nitrogen and a"
+    " plus charge, labelled N A D plus, the oxidised form, with the ring carbon opposite the nitrogen"
+    " marked delta plus and an incoming curved arrow carrying a hydride to that carbon. On the right the"
+    " same ring, now with an H added at that carbon and no charge, labelled N A D H, the reduced form. The"
+    " forward arrow is labelled takes a hydride, reduced and the back arrow gives it back, oxidised. Both"
+    " rings carry the letter R on the nitrogen, and a note below reads R is the rest of the molecule; the"
+    " ring comes from the vitamin niacin.")
 def nad(c):
-    # left ring: NAD+
-    cx, cy, r = 1.1, 1.5, 0.42
-    pts = hexagon(c, cx, cy, r, color="ink", width=0.9)
-    c.label((cx, cy), r"\mathrm{N^+}", pos="center", size="scriptsize", color="accent")
-    bottom = pts[4]  # a lower ring carbon as the acceptor
-    c.point(bottom, color="accent", r=1.4)
-    c.text((cx, cy - 0.95), r"NAD$^+$", pos="center", size="scriptsize", color="ink")
-    c.text((cx, cy - 1.2), "oxidised", pos="center", size="scriptsize", color="mutedtext")
-    push(c, (cx - 0.7, cy - 0.5), (cx - 0.4, cy - 0.65), (bottom[0] - 0.08, bottom[1] - 0.06),
-         color="accent", width=0.8)
-    c.text((cx - 0.75, cy - 0.2), "hydride", pos="center", size="scriptsize", color="accent")
-
-    # arrows
-    c.arrow((2.05, 1.6), (3.25, 1.6), color="ink", width=0.8)
-    c.text((2.65, 1.78), "takes a hydride", pos="center", size="scriptsize", color="ink")
-    c.arrow((3.25, 1.4), (2.05, 1.4), color="ink", width=0.8)
-    c.text((2.65, 1.2), "gives it back", pos="center", size="scriptsize", color="ink")
-
-    # right ring: NADH
-    cx2, cy2 = 4.2, 1.5
-    pts2 = hexagon(c, cx2, cy2, r, color="ink", width=0.9)
-    c.label((cx2, cy2), r"\mathrm{N}", pos="center", size="scriptsize", color="ink")
-    b2 = pts2[4]
-    c.label((b2[0] - 0.02, b2[1] - 0.26), r"\mathrm{H}", pos="center", size="scriptsize", color="accent")
-    c.segment((b2[0], b2[1]), (b2[0], b2[1] - 0.14), color="accent", width=0.8)
-    c.text((cx2, cy2 - 0.95), "NADH", pos="center", size="scriptsize", color="ink")
-    c.text((cx2, cy2 - 1.2), "reduced", pos="center", size="scriptsize", color="mutedtext")
+    inch(c)
+    m = nicotinamide(c, (0.72, 0.1), b=0.32)
+    c.label(m["C4"] + (-0.13, 0.1), r"\delta^{+}", pos="center", color="accent")
+    q = np.array([0.32, 1.12])
+    c.label(q + (0.03, 0), r"\mathrm{H}^{-}", pos="center", color="accent")
+    dots(c, q + (0.0, -0.11), 270, "accent")
+    push(c, q + (0.05, -0.14), m["C4"] + (0.0, 0.07), bend=0.12)
+    c.text(q + (0.26, 0.02), "a hydride", pos="right", gap=0, color="accent")
+    both(c, 1.83, 2.75, 0.1, "takes a hydride:|reduced", "gives it back:|oxidised")
+    nicotinamide(c, (3.42, 0.1), full=True, b=0.32)
+    for x, s, words in ((0.72, "NAD+", "the oxidised form"), (3.5, "NADH", "the reduced form")):
+        chem(c, (x, -0.84), s)
+        c.text((x, -1.02), words, pos="center", color="muted")
+    lines(
+        c,
+        (2.2, -1.25),
+        "R is the rest of the molecule;|the ring comes from the vitamin niacin",
+        pos="below",
+        gap=0,
+        color="muted",
+    )

@@ -1,23 +1,26 @@
-"""F3, Chapter 2, fig:cholesterol. One skeletal drawing of cholesterol, a molecule of 74 atoms. The same rules that
-read pentane read this: every corner and end is a carbon, the hydrogens are filled to four, and only the oxygen and
-its hydrogen are written. Drawn at true size with bhb.figlib.mol.
+"""F3, Chapter 2, fig:f3-02-cholesterol. Cholesterol at true scale: four joined rings, a branched tail and one OH.
+
+The places of the atoms are those of the library (PubChem 5997); a bond of 0.154 nm gives the scale of the bar.
 """
 
-from _f3_02 import w  # noqa: F401
-from bhb.figlib import bio, figure, mol
-
-NM = bio.shape.NM
+from _f3_kit import CODE, chem, inch, known, patch  # noqa: F401
+from bhb.figlib import figure
 
 
-@figure("f3-02-cholesterol", size=(w(0.9), 2.6),
-        alt="The skeletal formula of cholesterol: four rings fused together, three of six carbons and one of five, a"
-            " short branched tail on the right, and an O H group at the lower left. No carbon letters and no carbon"
-            " hydrogens are drawn. A note reads: 27 carbons, 46 hydrogens and 1 oxygen, 74 atoms, in one line. The"
-            " molecular formula C27H46O is printed below. A scale bar of 0.5 nanometre stands under the drawing.")
-def cholesterol(c):
-    part = mol.structure(c, "cholesterol", at=(0.0, 0.0), mark=["hydroxyl group"])
-    out = part.outline
-    lo = out[:, 1].min()
-    c.label((0.0, lo - 0.18 * NM), r"\mathrm{C_{27}H_{46}O}", pos="below")
-    c.text((0.0, out[:, 1].max() + 0.12 * NM), "74 atoms in one line", pos="above", size="footnotesize")
-    bio.scale_bar(c, (out[:, 0].min(), lo - 0.5 * NM), 0.5 * NM, text="0.5 nm")
+@figure("f3-02-cholesterol",
+    size=(4.75, 2.8),
+    alt="A skeletal formula of cholesterol: four fused rings, three six-membered and one five-membered,"
+    " joined in a block. A short branched chain hangs from the top right ring. At the lower left, an O H"
+    " group is attached to the first ring and shaded. There is one double bond in the ring next to the O"
+    " H. Below the molecule is the formula C27 H46 O, and under that a scale bar marked 0.5 nanometres.")
+def draw_cholesterol(c):
+    inch(c)
+    m = known(c, (0, 0), "cholesterol", b=0.31, hi="hydroxyl group", width=1.1)
+    m.patch(m.groups["hydroxyl group"][0], r=0.13)
+    low = min(p[1] for p in m.xy.values()) - 0.28
+    bar = 0.31 / 0.154 * 0.5
+    chem(c, (0, low), "C27H46O")
+    c.segment((-bar / 2, low - 0.22), (bar / 2, low - 0.22), width=1.6)
+    for x in (-bar / 2, bar / 2):
+        c.segment((x, low - 0.255), (x, low - 0.185), width=1.0)
+    c.label((0, low - 0.25), r"0.5\,\mathrm{nm}", pos="below")

@@ -1,7 +1,7 @@
 ---
 title: Đồng tiền hydride
 source: content/F3-organic-chemistry-for-biology/14-redox-and-radicals/04-the-hydride-currency.md
-source_hash: c9f1b2ac
+source_hash: ec4e79a3
 translator: agent:f3-ch14
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Một **chuyển hydride** là một bước redox trong đó một hydride, m�
 
 @fig:f3-14-hydride vẽ hydride và cú dời. Chất cho thường là một carbon mang một $\mathrm{-OH}$, như trong alcohol của phần trước. Liên kết carbon-tới-hydrogen trên carbon ấy phá, hai electron rời đi theo hydrogen, và cái còn lại là một nhóm carbonyl. Carbon đã bị oxi hoá do mất một hydride. Hydride đáp xuống chất nhận, và chất nhận đã bị khử.
 
-::: figure fig:f3-14-hydride {fig=f3-14-hydride width=0.85 alt="Hai phần. Bên trái, hai hạt được so sánh: một hydride vẽ là chữ H với hai chấm bên cạnh và một dấu trừ, ghi là một hydride, một proton và hai electron; và một proton vẽ là chữ H với một dấu cộng và không chấm, ghi là một proton, một proton và không electron. Bên phải, cú dời: một carbon mang một O H ở trên và một H ở dưới, ghi là carbon cho, với một mũi tên cong đơn chạy từ liên kết carbon-tới-hydrogen băng qua tới một chấm ghi là chất nhận bên phải. Một chú thích ghi một hydride là một đồng tiền hai electron, đối lập của một proton; một mũi tên cong mang cặp từ chất cho tới chất nhận."}
+::: figure fig:f3-14-hydride {fig=f3-14-hydride width=0.85 alt="Hai phần. Bên trái, hai hạt được so sánh: một hydride vẽ là chữ H với hai chấm bên cạnh và một dấu trừ, ghi là một hydride, một proton và hai electron; và một proton vẽ là chữ H với một dấu cộng và không chấm, ghi là một proton, một proton và không electron. Bên phải, cú dời: một carbon mang một O H ở trên và một H ở bên phải, ghi là carbon cho, với một mũi tên cong đơn, ghi là một cặp, chạy từ liên kết carbon-tới-hydrogen này băng qua tới một quả bóng ghi chữ A, chất nhận, ở bên phải. Một chú thích ghi một mũi tên cong mang hydrogen cùng cặp electron từ chất cho tới chất nhận."}
 Hydride và cú dời của nó. Một hydride $\mathrm{H^-}$ là một hydrogen với cả hai electron liên kết, đối lập của proton $\mathrm{H^+}$, vốn không có electron nào. Trong một chuyển hydride, một mũi tên cong mang cặp từ liên kết carbon-tới-hydrogen của chất cho tới chất nhận. Chất cho bị oxi hoá và chất nhận bị khử.
 :::
 
@@ -26,7 +26,7 @@ Hydride và cú dời của nó. Một hydride $\mathrm{H^-}$ là một hydrogen
 
 Chất nhận chính là một phân tử dựng quanh một vòng phẳng mang nitrogen, một vòng nicotinamide làm từ vitamin niacin. Otto Warburg và Walter Christian đã cho thấy vào năm 1936 rằng phân tử này mang hydrogen từ phản ứng này sang phản ứng khác, và đặt tên nó theo công việc ấy [@warburg1936]. Dạng oxi hoá của nó, $\mathrm{NAD^+}$, có một vòng phẳng, tích điện dương, nghèo electron tại một carbon. Một hydride cộng vào carbon ấy, đúng như một tác nhân ái nhân cộng vào một carbonyl ở Chương 10, và vòng trở thành $\mathrm{NADH}$, dạng khử. Cặp ấy ra và vào cùng một carbon của vòng, nên NAD mang hydride trọn vẹn. @fig:f3-14-nad vẽ vòng và hai dạng của nó.
 
-::: figure fig:f3-14-nad {fig=f3-14-nad width=0.85 alt="Một phản ứng vẽ với một mũi tên hai chiều. Bên trái một vòng sáu cạnh phẳng với một nitrogen và một điện tích cộng, ghi là N A D cộng, dạng oxi hoá, với một carbon của vòng đánh dấu là nghèo electron và một mũi tên cong đi vào mang một hydride tới carbon ấy. Bên phải cùng vòng ấy, nay với một H được cộng tại carbon ấy và không điện tích, ghi là N A D H, dạng khử. Mũi tên thuận ghi là nhận một hydride, bị khử và mũi tên nghịch nhả nó lại, bị oxi hoá. Bên dưới, một chú thích nhỏ gọi tên phần còn lại của phân tử, dựng từ vitamin niacin. Một chú thích ghi N A D cộng nhận một hydride lên một carbon của vòng để trở thành N A D H, và nhả nó lại theo chiều kia."}
+::: figure fig:f3-14-nad {fig=f3-14-nad width=0.85 alt="Một phản ứng vẽ với một mũi tên hai chiều. Bên trái một vòng sáu cạnh phẳng với một nitrogen và một điện tích cộng, ghi là N A D cộng, dạng oxi hoá, với carbon của vòng đối diện nitrogen ghi dấu delta cộng và một mũi tên cong đi vào mang một hydride tới carbon ấy. Bên phải cùng vòng ấy, nay với một H được cộng tại carbon ấy và không điện tích, ghi là N A D H, dạng khử. Mũi tên thuận ghi là nhận hydride, bị khử và mũi tên nghịch ghi là nhả nó lại, bị oxi hoá. Cả hai vòng mang chữ R trên nitrogen, và một ghi chú bên dưới viết R là phần còn lại của phân tử; vòng đến từ vitamin niacin."}
 Hai dạng của NAD. Dạng oxi hoá $\mathrm{NAD^+}$ mang một vòng dương, nghèo electron. Một hydride cộng vào một carbon của vòng để cho dạng khử NADH, và cú dời chạy theo chiều kia để nhả hydride lại. Hydride ra và vào cùng một carbon, nên NAD mang nó trọn vẹn.
 :::
 
@@ -52,7 +52,7 @@ Flavin là bản lề của chương. Một bên nó gặp NADH và thế giới
 3. Tạo carbonyl. Khi hydride rời đi, cặp electron riêng của oxygen đẩy xuống để tạo liên kết đôi carbon-tới-oxygen, và một proton rời khỏi $\mathrm{-OH}$. Chất cho nay là một aldehyde hoặc một ketone, bị oxi hoá thêm hai.
 4. Đọc sản phẩm. Vòng nay là NADH, bị khử bởi hydride nó nhận. Hai electron đã dời trong một bước, từ alcohol tới NAD.
 
-::: figure fig:f3-14-hydride-transfer-strip {fig=f3-14-hydride-transfer-strip width=1 alt="Một dải hai khung nối bằng một mũi tên phản ứng. Khung một, điểm bắt đầu: bên trái một carbon mang một O H ở trên và một H ở dưới, ghi là alcohol, với một mũi tên cong chạy từ liên kết carbon-tới-hydrogen băng qua bên phải; bên phải một vòng sáu cạnh phẳng với một điện tích cộng và một carbon đánh dấu là chất nhận, ghi là N A D cộng. Khung hai, sản phẩm: bên trái một carbon nay nối đôi với oxygen, ghi là aldehyde, bị oxi hoá; bên phải vòng nay mang một H tại carbon nhận, ghi là N A D H, bị khử. Một chú thích ghi một mũi tên cong mang hydride từ alcohol tới N A D cộng, oxi hoá carbon và khử vòng."}
+::: figure fig:f3-14-hydride-transfer-strip {fig=f3-14-hydride-transfer-strip width=1 alt="Một dải hai khung nối bằng một mũi tên phản ứng. Khung một, điểm bắt đầu: bên trái một carbon mang một O H ở trên và một H ở bên phải, ghi là alcohol, với một mũi tên cong chạy từ liên kết carbon-tới-hydrogen này băng qua bên phải; bên phải một vòng sáu cạnh phẳng với một điện tích cộng trên nitrogen và carbon đối diện ghi dấu delta cộng, nơi mũi tên kết thúc, ghi là N A D cộng. Khung hai, sản phẩm: bên trái một carbon nay nối đôi với oxygen, ghi là aldehyde, bị oxi hoá; bên phải vòng nay mang một H tại carbon ấy, ghi là N A D H, bị khử, và bên cạnh là một proton được nhả ra, cộng H cộng. Một chú thích ghi một mũi tên cong mang hydride từ alcohol tới vòng: carbon bị oxi hoá và vòng bị khử."}
 Chuyển hydride của alcohol dehydrogenase. Liên kết carbon-tới-hydrogen của alcohol phá và cặp electron rời đi như một hydride, đáp xuống carbon của vòng $\mathrm{NAD^+}$. Alcohol trở thành một aldehyde, bị oxi hoá, và vòng trở thành NADH, bị khử. Một mũi tên, hai electron, một bước.
 :::
 :::

@@ -22,7 +22,7 @@ Hai sợi của chương này chạy qua phần còn lại của sinh học. Red
 
 ## Sách khác
 
-Hoá học hữu cơ của McMurry, mở và miễn phí từ OpenStax, trình bày sự oxi hoá và sự khử trong hoá học carbon, việc đếm mức oxi hoá, và các phản ứng cùng các chuỗi gốc tự do một cách đầy đủ, với các cơ chế được vẽ từng bước [@mcmurry2023]. Clayden và các đồng nghiệp cho một trình bày cẩn thận về sự hình thành gốc tự do, mũi tên móc câu và độ bền của một gốc tự do được trải ra, và về vì sao sự phân cắt đồng li cần nhiệt hoặc ánh sáng [@clayden2012]. Về sinh học, McMurry và Begley theo hoá học hydride của NAD và các flavin qua các con đường của tế bào với các mũi tên được vẽ, và đặt sự peroxide hoá lipid vào đúng chỗ của nó [@mcmurry2016]. Nelson và Cox đặt NAD, các flavin và chuỗi hô hấp vào chuyển hoá năng lượng của tế bào, và bao quát các dạng oxy phản ứng cùng các phòng vệ chống lại chúng [@nelson2021].
+Hoá học hữu cơ của McMurry, mở và miễn phí từ OpenStax, trình bày sự oxi hoá và sự khử trong hoá học carbon, việc đếm mức oxi hoá, và các phản ứng cùng các chuỗi gốc tự do một cách đầy đủ, với các cơ chế được vẽ từng bước [@mcmurry2023]. Clayden và các đồng nghiệp cho một trình bày cẩn thận về sự hình thành gốc tự do, mũi tên móc câu và độ bền của một gốc tự do được trải ra, và về vì sao sự phân cắt đồng li cần nhiệt hoặc ánh sáng [@clayden2012]. Về sinh học, McMurry và Begley theo hoá học hydride của NAD và các flavin qua các con đường của tế bào với các mũi tên được vẽ, và đặt sự peroxide hoá lipid vào đúng chỗ của nó [@mcmurry2016]. Nelson và Cox đặt NAD, các flavin và chuỗi hô hấp vào chuyển hoá năng lượng của tế bào, và bao quát các dạng oxygen phản ứng cùng các phòng vệ chống lại chúng [@nelson2021].
 
 ## Các bài báo chính
 

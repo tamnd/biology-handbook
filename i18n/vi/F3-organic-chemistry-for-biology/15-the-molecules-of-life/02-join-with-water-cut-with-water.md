@@ -1,7 +1,7 @@
 ---
 title: Nối kèm mất nước, cắt bằng nước
 source: content/F3-organic-chemistry-for-biology/15-the-molecules-of-life/02-join-with-water-cut-with-water.md
-source_hash: 22d3b35a
+source_hash: b7ca9afa
 translator: agent:f3-ch15
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Sự ngưng tụ không phải một nước đi mới. Nó là một tên cho k
 
 Hai chiều không tự chạy cùng tốc độ. Một mạch đường hay một protein có thể nằm yên nhiều năm trong một hạt khô hay trong một cái xương mà không rã ra, vì nước thường cắt các liên kết rất chậm. Để dựng một mạch, hoặc để cắt một mạch khi cần, một tế bào dùng một enzyme, và nó thường tiêu năng lượng để thúc đẩy việc dựng. Vậy nên cán cân của @fig:f3-15-condensation-hydrolysis cho bạn biết chiều nào là xuôi dốc nhưng không cho biết mỗi chiều chạy nhanh đến đâu. Tốc độ do enzyme định, như Chương 12 của F2 đã đặt ra cho các tốc độ [@mcmurry2016].
 
-::: figure fig:f3-15-condensation-hydrolysis {fig=f3-15-condensation-hydrolysis width=1 alt="Một phản ứng vẽ với một mũi tên kép làm một cán cân. Bên trái, hai đơn vị cạnh nhau, đơn vị thứ nhất kết thúc bằng một nhóm vẽ là X-O H và đơn vị thứ hai bắt đầu bằng một nhóm vẽ là H-Y. Bên phải, hai đơn vị nối bằng một liên kết X-Y mới, với một phân tử nước H 2 O vẽ phía trên mũi tên đang rời đi. Chiều xuôi, từ trái sang phải, được ghi là ngưng tụ, mất nước. Chiều ngược, từ phải sang trái, được ghi là thuỷ phân, cộng nước. Bên dưới, bốn ô nhỏ gọi tên liên kết của mỗi họ: liên kết glycoside của một đường, ester của một chất béo, liên kết peptide của một protein, và liên kết phosphodiester của một nucleic acid, mỗi cái được đánh dấu là hình thành bằng ngưng tụ và cắt bằng thuỷ phân. Một lời chú thích ghi một cặp phản ứng dựng và phá cả bốn họ."}
+::: figure fig:f3-15-condensation-hydrolysis {fig=f3-15-condensation-hydrolysis width=1 alt="Một phản ứng vẽ với một mũi tên kép chỉ một cân bằng. Bên trái, hai đơn vị cạnh nhau, đơn vị thứ nhất kết thúc bằng một nhóm vẽ là X-O H và đơn vị thứ hai bắt đầu bằng một nhóm vẽ là H-Y; O H và H được tô màu, vì chúng rời đi thành nước. Bên phải, hai đơn vị nối bằng một liên kết X-Y mới, với một phân tử nước H 2 O ở dưới. Chiều xuôi, từ trái sang phải, được ghi là ngưng tụ, mất nước. Chiều ngược, từ phải sang trái, được ghi là thuỷ phân, cộng nước. Bên dưới, bốn ô nhỏ gọi tên liên kết của mỗi họ: liên kết glycoside của một đường, ester của một chất béo, liên kết peptide của một protein, và liên kết phosphodiester của một nucleic acid. Một lời chú thích ghi mỗi cái được tạo bởi ngưng tụ và cắt bởi thuỷ phân: một cặp phản ứng dựng và phá cả bốn họ."}
 Một cặp phản ứng. Một sự ngưng tụ nối hai đơn vị và mất một phân tử nước, vẽ từ trái sang phải. Một sự thuỷ phân cộng nước trở lại và cắt liên kết, vẽ từ phải sang trái. Hai lần chạy là hai chiều của một cán cân. Bốn ô bên dưới gọi tên liên kết mà mỗi họ tạo bằng cặp phản ứng này: liên kết glycoside, ester, liên kết peptide và liên kết phosphodiester.
 :::
 

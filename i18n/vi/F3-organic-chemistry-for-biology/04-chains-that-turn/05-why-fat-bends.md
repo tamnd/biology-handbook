@@ -1,7 +1,7 @@
 ---
 title: Vì sao chất béo cong
 source: content/F3-organic-chemistry-for-biology/04-chains-that-turn/05-why-fat-bends.md
-source_hash: a68df476
+source_hash: 02e4d6c4
 translator: agent:f3-ch04
 reviewed_by: ""
 ---
@@ -12,11 +12,11 @@ Một chất béo là một chất rắn khi các mạch của nó giữ chặt 
 
 Đây là nơi chỗ gập quyết định tất cả. Một mạch no thẳng nằm duỗi ra thành đường gấp khúc anti dài của @sec:butane-and-its-energy-curve, và các mạch thẳng xếp chồng vào nhau như những cọng mì khô trong một gói, sát và song song, chạm nhau suốt chiều dài của chúng. Một mạch có một liên kết đôi cis mang chỗ gập của @sec:the-kink-of-a-cis-bond, và một mạch gập không thể nằm áp vào hàng xóm của nó. Chỗ gập chống các mạch tách ra, nên chúng chạm nhau ở ít điểm hơn và cái nắm yếu hơn. @fig:f3-04-packing-melt cho thấy hai mạch.
 
-::: figure fig:f3-04-packing-melt {fig=f3-04-packing-melt width=1 alt="Hai khung. Bên trái, có nhãn no, xếp chặt, rắn, vài mạch gấp khúc thẳng đứng song song và sát nhau, như những que diêm trong một hộp, với nhiều vạch ngắn giữa chúng đánh dấu các điểm chúng chạm nhau. Bên phải, có nhãn một liên kết đôi cis, xếp lỏng, lỏng, vài mạch mỗi mạch có một chỗ gập không thể xếp thẳng hàng, nên chúng nghiêng ra xa với các khe hở giữa chúng và ít vạch giữa chúng. Một ghi chú ghi nhiều tiếp xúc hơn nghĩa là cái nắm mạnh hơn và nhiệt độ nóng chảy cao hơn."}
+::: figure fig:f3-04-packing-melt {fig=f3-04-packing-melt width=1 alt="Hai khung. Bên trái, có nhãn no, xếp chặt, rắn, vài mạch gấp khúc thẳng đứng song song và sát nhau, như những que diêm trong một hộp, với nhiều vạch ngắn giữa chúng đánh dấu các điểm chúng chạm nhau. Bên phải, có nhãn một liên kết đôi cis, xếp thưa, lỏng, vài mạch mỗi mạch có một chỗ gập không thể xếp thẳng hàng, nên chúng đứng xa nhau với các khe hở giữa chúng và ít vạch giữa chúng. Một ghi chú ghi nhiều tiếp xúc hơn nghĩa là cái nắm mạnh hơn và nhiệt độ nóng chảy cao hơn."}
 Vì sao chỗ gập quan trọng. Các mạch no thẳng, bên trái, xếp sát và chạm nhau suốt chiều dài của chúng, nên chúng nắm chặt và chỉ chảy khi được hâm nóng kỹ. Các mạch cis gập, bên phải, không thể xếp, nên chúng chạm ít, nắm yếu, và đã là chất lỏng ở nhiệt độ phòng.
 :::
 
-Các con số nói lên điều đó. Acid stearic là một mạch no thẳng gồm mười tám nguyên tử carbon, và nó nóng chảy ở khoảng \qty{69}{°C}, cao hơn hẳn cái ấm của một gian bếp, nên nó là một chất rắn cứng [@mcmurry2023]. Acid oleic là cùng mạch mười tám nguyên tử carbon đó, nhưng với một liên kết đôi cis ở giữa. Nó nóng chảy ở khoảng \qty{13}{°C}, dưới nhiệt độ phòng, nên nó là một dầu lỏng [@mcmurry2023]. Một chỗ gập cis, và không gì khác, kéo nhiệt độ nóng chảy xuống hơn \qty{50}{°C}. Bơ giàu các mạch no thẳng, nên nó cứng; dầu ô liu giàu các mạch có một liên kết đôi cis, nên nó chảy.
+Các con số nói lên điều đó. Stearic acid là một mạch no thẳng gồm mười tám nguyên tử carbon, và nó nóng chảy ở khoảng \qty{69}{°C}, cao hơn hẳn cái ấm của một gian bếp, nên nó là một chất rắn cứng [@mcmurry2023]. Oleic acid là cùng mạch mười tám nguyên tử carbon đó, nhưng với một liên kết đôi cis ở giữa. Nó nóng chảy ở khoảng \qty{13}{°C}, dưới nhiệt độ phòng, nên nó là một dầu lỏng [@mcmurry2023]. Một chỗ gập cis, và không gì khác, kéo nhiệt độ nóng chảy xuống hơn \qty{50}{°C}. Bơ giàu các mạch no thẳng, nên nó cứng; dầu ô liu giàu các mạch có một liên kết đôi cis, nên nó chảy.
 
 Cùng quy tắc ấy định hình tế bào sống. Lớp da mỏng quanh mỗi tế bào là một tấm kép gồm chất béo, và tế bào phải giữ lớp da đó đủ mềm để làm việc, như dầu chứ không như bơ. Một tế bào sống trong cái lạnh dựng thêm nhiều liên kết đôi cis vào lớp da của nó, mỗi chỗ gập giữ các chất béo khỏi xếp thành một chất rắn cứng, nên lớp da vẫn mềm kể cả gần điểm đóng băng [@mcmurrybegley2016]. Một con cá từ nước lạnh, hay một lá cây giữa mùa đông, mang nhiều mạch gập hơn so với cùng mô ấy trong cái ấm. Chỗ gập bạn gặp trong một chai dầu là mẹo riêng của tế bào để ở lỏng trong cái lạnh.
 

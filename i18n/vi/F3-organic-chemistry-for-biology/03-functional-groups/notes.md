@@ -19,7 +19,7 @@ reviewed_by: ""
 ## Nơi ý tưởng được dùng
 
 - Thiết kế thuốc dựa vào các nhóm chức. Một nhà hoá học thêm một nhóm hydroxyl để làm một loại thuốc tan, hoặc một nhóm amino để giúp nó vượt vào một tế bào.
-- Khi đọc nhãn của một thức ăn hay mỹ phẩm, bạn thường có thể đoán một phân tử làm gì từ các nhóm trong tên của nó: một "-ol" là một alcohol, một "-oic acid" là một acid carboxylic.
+- Khi đọc nhãn của một thức ăn hay mỹ phẩm, bạn thường có thể đoán một phân tử làm gì từ các nhóm trong tên của nó: một "-ol" là một alcohol, một "-oic acid" là một carboxylic acid.
 - Toàn bộ cách cơ thể chứa và tiêu năng lượng xoay quanh một nhóm, nhóm phosphate, và chuỗi của nó trong ATP [@mcmurry2016].
 
 ## Các sách khác

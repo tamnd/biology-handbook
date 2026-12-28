@@ -1,66 +1,58 @@
-"""F3, Chapter 12, fig:alpha-carbon. The alpha carbon marked on three compounds, and the pKa ladder."""
+"""F3, Chapter 12, fig:f3-12-alpha-carbon. Three carbonyl compounds with their alpha carbons, and a ladder of acid
+strength."""
 
-from _f3_12 import CODE, double_bond, w  # noqa: F401
+from _f3_kit import CODE, Mol, inch, lines, patch  # noqa: F401
 from bhb.figlib import figure
 
-ALT = ("Three carbonyl compounds on the left, each with its carbonyl group and its alpha carbon marked. Acetaldehyde,"
-       " with one alpha carbon carrying three alpha hydrogens. Acetone, with an alpha carbon on each side of the"
-       " carbonyl. Pyruvate, with one alpha carbon, the methyl group, next to its ketone. On the right a vertical"
-       " ladder of acid strength, strongest acid at the bottom, marked in pKa. An ordinary carbon-to-hydrogen bond"
-       " sits high at about 50. Water sits at about 16. An alpha hydrogen sits at about 20, far below the ordinary"
-       " carbon-to-hydrogen bond. A note reads the alpha hydrogen comes off about thirty powers of ten more readily"
-       " than an ordinary one.")
 
+@figure("f3-12-alpha-carbon",
+    size=(5.02, 3.2),
+    alt="Three carbonyl compounds on the left, each with its carbonyl group and its alpha carbon marked."
+    " Acetaldehyde, with one alpha carbon carrying three alpha hydrogens. Acetone, with an alpha carbon on"
+    " each side of the carbonyl. Pyruvate, with one alpha carbon, the methyl group, next to its ketone. On"
+    " the right a vertical ladder of acid strength, strongest acid at the bottom, marked in pKa. An"
+    " ordinary carbon-to-hydrogen bond sits high at about 50. Water sits at about 16. An alpha hydrogen"
+    " sits at about 20, far below the ordinary carbon-to-hydrogen bond. A note reads the alpha hydrogen"
+    " comes off about thirty powers of ten more readily than an ordinary one.")
+def alpha_carbon(c):
+    inch(c)
+    b = 0.36
+    rows = (
+        (
+            "acetaldehyde",
+            "C1:C 0,0; O1:O C1 90 =; H1:H C1 330; C2:C C1 210; H2:H C2 120; H3:H C2 210; H4:H C2 300",
+            "C2 H2 H3 H4 C2-H2 C2-H3 C2-H4",
+        ),
+        ("acetone", "C1:C 0,0; O1:O C1 90 =; C2:H3C C1 210; C3:CH3 C1 330", "C2 C3"),
+        ("pyruvate", "C1:C 0,0; O1:O C1 90 =; C2:H3C C1 210; C3:COO- C1 330", "C2"),
+    )
+    for (name, spec, hi), y in zip(rows, (0.95, -0.1, -1.08), strict=False):
+        m = Mol(c, (0.85, y), spec, b=b, width=1.2, hi=hi)
+        m.patch("C1 O1", "dna", k=0.8, r=0.11)
+        c.text((1.72, y + 0.05), name, pos="right", gap=0)
 
-def _carbonyl_down(c, cx, cy, length=0.42):
-    double_bond(c, (cx, cy - 0.14), (cx, cy - length + 0.14), color="ink", width=0.8)
-    c.label((cx, cy), r"\mathrm{C}", pos="center", size="footnotesize", color="ink")
-    c.label((cx, cy - length - 0.04), r"\mathrm{O}", pos="center", size="footnotesize", color="ink")
+    def at(v):
+        return -1.3 + (v - 10) * 0.056
 
-
-@figure("f3-12-alpha-carbon", size=(w(0.95), 3.0), aspect="auto", alt=ALT)
-def alpha_carbon_fig(c):
-    # acetaldehyde
-    c.text((1.1, 2.75), "acetaldehyde", pos="center", size="footnotesize", color="mutedtext")
-    c.label((0.7, 2.3), r"\mathrm{CH_3}", pos="center", size="footnotesize", color="accent")
-    c.label((0.7, 2.6), r"\alpha", pos="center", size="footnotesize", color="accent")
-    c.segment((0.95, 2.3), (1.3, 2.3), color="ink", width=0.8)
-    _carbonyl_down(c, 1.45, 2.3)
-    c.label((1.78, 2.3), r"\mathrm{H}", pos="center", size="footnotesize", color="ink")
-    c.segment((1.55, 2.3), (1.7, 2.3), color="ink", width=0.8)
-
-    # acetone
-    c.text((1.1, 1.55), "acetone", pos="center", size="footnotesize", color="mutedtext")
-    c.label((0.55, 1.15), r"\mathrm{CH_3}", pos="center", size="footnotesize", color="accent")
-    c.label((0.55, 1.42), r"\alpha", pos="center", size="footnotesize", color="accent")
-    c.segment((0.82, 1.15), (1.15, 1.15), color="ink", width=0.8)
-    _carbonyl_down(c, 1.3, 1.15)
-    c.segment((1.42, 1.15), (1.72, 1.15), color="ink", width=0.8)
-    c.label((1.95, 1.15), r"\mathrm{CH_3}", pos="center", size="footnotesize", color="accent")
-    c.label((1.95, 1.42), r"\alpha", pos="center", size="footnotesize", color="accent")
-
-    # pyruvate
-    c.text((1.1, 0.5), "pyruvate", pos="center", size="footnotesize", color="mutedtext")
-    c.label((0.55, 0.1), r"\mathrm{CH_3}", pos="center", size="footnotesize", color="accent")
-    c.label((0.55, 0.37), r"\alpha", pos="center", size="footnotesize", color="accent")
-    c.segment((0.82, 0.1), (1.15, 0.1), color="ink", width=0.8)
-    _carbonyl_down(c, 1.3, 0.1)
-    c.segment((1.42, 0.1), (1.72, 0.1), color="ink", width=0.8)
-    c.label((2.05, 0.1), r"\mathrm{COO^-}", pos="center", size="footnotesize", color="ink")
-
-    # the pKa ladder, right
-    lx = 3.6
-    c.path([(lx, 0.3), (lx, 2.75)], color="ink", width=1.0)
-    c.arrow((lx, 0.55), (lx, 0.3), color="ink", width=0.9)
-    c.text((lx - 0.1, 0.2), "stronger acid", pos="right", size="scriptsize", color="mutedtext")
-    rungs = [(2.45, r"\mathrm{C{-}H}", "about 50"), (0.95, "an alpha H", "about 20"), (0.55, r"\mathrm{H_2O}", "about 16")]
-    for yy, lab, num in rungs:
-        c.segment((lx - 0.12, yy), (lx + 0.12, yy), color="ink", width=0.9)
-        c.label((lx + 0.3, yy), lab, pos="left", size="footnotesize", color="ink")
-        c.text((lx + 1.3, yy), num, pos="left", size="scriptsize", color="mutedtext")
-    c.text((lx + 0.2, 2.72), "pKa", pos="left", size="scriptsize", color="mutedtext")
-
-    # note
-    c.text((4.8, 0.05), "the alpha H comes off about thirty powers of ten", pos="center", size="scriptsize",
-           color="ink")
-    c.text((4.8, -0.18), "more readily than an ordinary one", pos="center", size="scriptsize", color="mutedtext")
+    c.arrow((3.55, at(8)), (3.55, at(56)), color="muted", width=1.1)
+    c.text((3.55, at(56) + 0.03), "pKa", pos="above")
+    for v in (10, 20, 30, 40, 50):
+        c.segment((3.5, at(v)), (3.6, at(v)), color="muted", width=0.9)
+        c.label((3.46, at(v)), str(v), pos="left", gap=0, color="muted")
+    for v, words, col in (
+        (50, "ordinary C{-}H|about 50", "ink"),
+        (20, "alpha H|about 20", "accent"),
+        (15.7, "water|about 16", "ink"),
+    ):
+        c.point((3.55, at(v)), color=col, r=3.4)
+        y = at(v) + (0.17 if v == 20 else -0.13 if v < 20 else 0)
+        c.segment((3.62, at(v)), (3.77, y), color=col, width=0.8)
+        lines(c, (3.82, y), words, pos="right", align="left", gap=0, color=col)
+    c.arrow((3.1, at(44)), (3.1, at(16)), color="accent", width=1.4)
+    lines(c, (3.02, at(30)), "stronger|acid", pos="left", align="right", gap=0, color="accent")
+    c.text(
+        (2.5, -1.68),
+        "the alpha H comes off about thirty powers of ten more readily than an ordinary one",
+        pos="center",
+        color="muted",
+    )

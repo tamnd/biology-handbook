@@ -1,7 +1,7 @@
 ---
 title: Một ca giải
 source: content/F3-organic-chemistry-for-biology/16-who-is-it/06-a-worked-case.md
-source_hash: 499aa7fd
+source_hash: d1d694d2
 translator: agent:f3-ch16
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Phổ NMR cho thấy hai tín hiệu. Một tín hiệu nằm xa về bên trái
 
 Công thức là $\mathrm{C_2H_4O_2}$ với một liên kết đôi. Các biểu đồ cho một $\mathrm{O{-}H}$ của acid, một carbonyl, và một $\mathrm{CH_3}$ gắn với một carbon không có hydrogen. Chỉ có một cách để dựng điều này: một nhóm methyl gắn với một nhóm carboxylic acid, $\mathrm{CH_3COOH}$. Ẩn số là acetic acid, acid của giấm. Bốn biểu đồ, mỗi cái đọc lần lượt, và phạm vi đã thu hẹp còn một phân tử.
 
-::: figure fig:f3-16-worked-case {fig=f3-16-worked-case width=1 alt="Bốn biểu đồ nhỏ quanh một cấu trúc được vẽ duy nhất. Trên trái, một sắc ký đồ cho thấy một dải, ghi là tinh khiết, một hợp chất. Trên phải, một phổ khối với một ion phân tử ở 60 và một đỉnh gốc ở 43, khoảng cách 17 ghi là mất O-H. Dưới trái, một phổ hồng ngoại với một chỗ lõm nhọn ở 1715 ghi là C=O và một ngọn đồi rộng gần 3000 ghi là O-H của acid. Dưới phải, một phổ cộng hưởng từ hạt nhân với một vạch đơn gần 11 ghi là O-H, diện tích 1, và một vạch đơn gần 2,1 ghi là CH3, diện tích 3. Ở giữa là cấu trúc của acetic acid, CH3-COOH, với một mũi tên từ mỗi biểu đồ chỉ vào phần nó gọi tên. Một lời chú thích ghi bốn biểu đồ cùng nhau gọi tên ẩn số là acetic acid."}
+::: figure fig:f3-16-worked-case {fig=f3-16-worked-case width=1 alt="Bốn biểu đồ nhỏ quanh một cấu trúc được vẽ duy nhất. Trên trái, một sắc ký đồ cho thấy một đỉnh theo thời gian, ghi là tinh khiết, một hợp chất. Trên phải, một phổ khối với ion phân tử ở 60 và đỉnh gốc ở 43 được đánh dấu, ghi là mất 17, một nhóm O H. Dưới trái, một phổ hồng ngoại ghi là một acid, với một chỗ lõm rộng gần 3000 ghi là O-H và một chỗ lõm nhọn ở 1715 ghi là C=O. Dưới phải, một phổ cộng hưởng từ hạt nhân ghi là hai vạch đơn, với một vạch gần 11 ghi là OH, diện tích 1, và một vạch gần 2,1 ghi là CH3, diện tích 3. Ở giữa là cấu trúc của acetic acid, với một mũi tên từ mỗi biểu đồ: từ phổ khối đến O H, từ phổ hồng ngoại đến C=O, từ phổ cộng hưởng đến CH3, và từ sắc ký đồ đến cả phân tử. Một lời chú thích ghi bốn biểu đồ cùng nhau gọi tên ẩn số."}
 Bốn biểu đồ của ẩn số, đọc từng đỉnh một. Khối lượng cho công thức $\mathrm{C_2H_4O_2}$ và một $\mathrm{OH}$ đã mất. Hồng ngoại cho carbonyl và $\mathrm{O{-}H}$ của acid. NMR cho một hydrogen của acid và một vạch đơn $\mathrm{CH_3}$ lẻ loi. Chỉ acetic acid, $\mathrm{CH_3COOH}$, khớp cả bốn, một minh hoạ đã dựng với các giá trị từ phổ chuẩn [@mcmurry2023].
 :::
 

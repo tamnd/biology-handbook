@@ -8,7 +8,7 @@ title: Solutions
 1. The carbon carries the small positive charge, because the oxygen is more electronegative and pulls the shared electrons toward itself; the oxygen carries the small negative charge.
 2. A nucleophile is rich in electrons and brings the pair; an electrophile is poor in electrons and takes it. The arrow runs from the nucleophile to the electrophile.
 3. A leaving group is the group that departs in a substitution, and it takes the bonding pair with it, leaving as a stable, weakly basic species.
-4. The group $\mathrm{-OH}$ is a hydroxyl group, $\mathrm{-NH_2}$ an amino group and $\mathrm{-SH}$ a thiol group. The oxygen, the nitrogen and the sulphur each carry lone pairs.
+4. The group $\mathrm{-OH}$ is a hydroxyl group, $\mathrm{-NH_2}$ an amino group and $\mathrm{-SH}$ a thiol group. The oxygen, the nitrogen and the sulfur each carry lone pairs.
 :::
 
 ## Check yourself
@@ -26,7 +26,7 @@ The acyl group moves from one partner to another; the acyl group itself stays th
 :::
 
 ::: answer chk:f3-11-four-atoms
-The ester has an oxygen with a chain next to the carbonyl, the amide a nitrogen, the thioester a sulphur, and the anhydride a second acyl group joined through an oxygen.
+The ester has an oxygen with a chain next to the carbonyl, the amide a nitrogen, the thioester a sulfur, and the anhydride a second acyl group joined through an oxygen.
 :::
 
 ::: answer chk:f3-11-amide-bond
@@ -78,7 +78,7 @@ Acetyl-CoA is an acetyl group joined as a thioester to coenzyme A, $\mathrm{CH_3
 :::
 
 ::: answer chk:f3-11-fat-direction
-The thioester is the acyl donor and the ester is the product, because the fatty acyl group moves from the sulphur of coenzyme A onto a hydroxyl oxygen of glycerol. The transfer runs downhill, from thioester to ester.
+The thioester is the acyl donor and the ester is the product, because the fatty acyl group moves from the sulfur of coenzyme A onto a hydroxyl oxygen of glycerol. The transfer runs downhill, from thioester to ester.
 :::
 
 ::: answer chk:f3-11-drugs
@@ -112,7 +112,7 @@ Each shuts its enzyme down by nucleophilic acyl substitution onto an active-site
 ::: solution exr:f3-11-name-family
 1. An acyl group on an oxygen that carries a chain is an ester.
 2. An acyl group on a nitrogen is an amide.
-3. An acyl group on a sulphur that carries a chain is a thioester.
+3. An acyl group on a sulfur that carries a chain is a thioester.
 :::
 
 ::: answer exr:f3-11-transfer-meaning
@@ -132,7 +132,7 @@ Each shuts its enzyme down by nucleophilic acyl substitution onto an active-site
 ::: solution exr:f3-11-name-the-derivative
 1. The acyl group is on an oxygen with a chain, so it is an ester.
 2. The acyl group is on a nitrogen, so it is an amide.
-3. The acyl group is on a sulphur with a chain, so it is a thioester.
+3. The acyl group is on a sulfur with a chain, so it is a thioester.
 :::
 
 ::: answer exr:f3-11-four-arrows
@@ -180,7 +180,7 @@ Each shuts its enzyme down by nucleophilic acyl substitution onto an active-site
 :::
 
 ::: solution exr:f3-11-why-thioester
-1. Sulphur steadies the carbonyl less, because its lone pair sits in a larger, more distant shell that overlaps the carbonyl poorly.
+1. Sulfur steadies the carbonyl less, because its lone pair sits in a larger, more distant shell that overlaps the carbonyl poorly.
 2. The $\mathrm{-SR}$ group is a good leaving group, better than the $\mathrm{-OR}$ of an ester.
 3. An anhydride is so reactive it would not survive in the watery cell. An amide is so stable it would not give its acyl group up. The thioester sits in the useful middle, a willing donor that can still be stored and carried.
 :::
@@ -246,7 +246,7 @@ Each shuts its enzyme down by nucleophilic acyl substitution onto an active-site
 :::
 
 ::: hint exr:f3-11-build-ester
-Draw the thioester $\mathrm{R{-}CO{-}S{-}CoA}$ and the alcohol $\mathrm{R'{-}OH}$. The alcohol oxygen is the nucleophile. Follow the four arrows of @fig:f3-11-acyl-mechanism-strip: two to make the tetrahedral intermediate, two to expel the sulphur. Then place the product on the ladder.
+Draw the thioester $\mathrm{R{-}CO{-}S{-}CoA}$ and the alcohol $\mathrm{R'{-}OH}$. The alcohol oxygen is the nucleophile. Follow the four arrows of @fig:f3-11-acyl-mechanism-strip: two to make the tetrahedral intermediate, two to expel the sulfur. Then place the product on the ladder.
 :::
 
 ::: answer exr:f3-11-build-ester

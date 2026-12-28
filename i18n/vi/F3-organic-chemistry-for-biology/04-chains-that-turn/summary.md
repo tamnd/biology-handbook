@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F3-organic-chemistry-for-biology/04-chains-that-turn/summary.md
-source_hash: df588da5
+source_hash: 3f3f0606
 translator: agent:f3-ch04
 reviewed_by: ""
 ---
@@ -14,12 +14,12 @@ reviewed_by: ""
 - Glucose là đường đơn thường gặp duy nhất mà vòng của nó giữ được tất cả các nhóm lớn ở biên cùng một lúc, nên nó ngồi không chen chúc gì (@fig:f3-04-glucose-chair). Sự thoải mái này là một lý do cơ thể mang glucose trên những họ hàng của nó [@mcmurrybegley2016].
 - Một liên kết đôi không xoay, vì xoay nó sẽ xé toang cặp dùng chung thứ hai của nó, cái tốn khoảng \qty{260}{kJ/mol} (@sec:the-kink-of-a-cis-bond). Một liên kết đôi bị khoá cố định các nhóm của nó ở cùng một bên (cis) hoặc hai bên đối nhau (trans): đây là đồng phân cis-trans (@def:f3-04-cis-trans). Cis và trans là những phân tử khác nhau, không phải các cấu dạng.
 - Một liên kết đôi cis làm cong một mạch khoảng \qty{30}{°}; một liên kết đôi trans để nó gần như thẳng (@fig:f3-04-no-rotation).
-- Các mạch thẳng xếp sát và nắm chặt, nên chúng chảy cao và làm thành một chất rắn; các mạch cis gập không thể xếp, nên chúng chảy thấp và làm thành một chất lỏng (@sec:why-fat-bends). Acid stearic nóng chảy ở \qty{69}{°C} còn acid oleic, cùng mạch ấy với một chỗ gập cis, ở \qty{13}{°C} [@mcmurry2023]. Bơ cứng và dầu ô liu chảy là vì lí do này (@lab:f3-04-butter-oil).
+- Các mạch thẳng xếp sát và nắm chặt, nên chúng chảy cao và làm thành một chất rắn; các mạch cis gập không thể xếp, nên chúng chảy thấp và làm thành một chất lỏng (@sec:why-fat-bends). Stearic acid nóng chảy ở \qty{69}{°C} còn oleic acid, cùng mạch ấy với một chỗ gập cis, ở \qty{13}{°C} [@mcmurry2023]. Bơ cứng và dầu ô liu chảy là vì lí do này (@lab:f3-04-butter-oil).
 - Một tế bào trong cái lạnh dựng thêm nhiều chỗ gập cis vào chất béo của lớp da nó để ở mềm; một nhà máy loại bỏ các chỗ gập, hoặc lật cis sang trans, để làm cứng một dầu thành một chất phết [@mcmurrybegley2016].
 
 @fig:f3-04-summary đặt cả chương lên một dòng.
 
-::: figure fig:f3-04-summary {fig=f3-04-summary width=0.95 alt="Một dòng gồm ba hộp nối bằng các mũi tên. Hộp thứ nhất, một liên kết đơn xoay tự do, với một biểu tượng Newman xen kẽ nhỏ. Một mũi tên sang hộp thứ hai, mạch ưa các hình rộng rãi của nó, đường gấp khúc thẳng hay vòng ghế. Một đầu vào thứ hai từ bên dưới, một liên kết đôi bị khoá và một liên kết cis làm cong mạch, dẫn vào hộp thứ ba. Hộp thứ ba, hình dạng quyết định mạch xếp thế nào, nên một chất béo là rắn hay lỏng, với một khối và một giọt."}
+::: figure fig:f3-04-summary {fig=f3-04-summary width=0.95 alt="Một dòng gồm ba hộp nối bằng các mũi tên. Hộp thứ nhất, một liên kết đơn xoay tự do, với một biểu tượng Newman xen kẽ nhỏ. Một mũi tên sang hộp thứ hai, mạch ưa các hình rộng rãi của nó, với một đường gấp khúc thẳng và một vòng ghế. Một đầu vào thứ hai từ một hộp bên dưới, một liên kết đôi bị khoá và một liên kết cis làm cong mạch, dẫn vào hộp thứ ba. Hộp thứ ba, hình dạng định cách mạch xếp, với một khối ghi rắn và một giọt ghi lỏng."}
 Cả chương trên một dòng. Một liên kết đơn xoay, nên một mạch ưa các hình rộng rãi của nó. Một liên kết đôi bị khoá, và một liên kết cis làm cong mạch. Cùng nhau chúng định ra một mạch xếp thế nào, và do đó một chất béo là một chất rắn hay một chất lỏng.
 :::
 

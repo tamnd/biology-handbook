@@ -1,7 +1,7 @@
 ---
 title: Khối phổ
 source: content/F3-organic-chemistry-for-biology/16-who-is-it/02-mass-spectrometry.md
-source_hash: 5054cb84
+source_hash: 2daa70b9
 translator: agent:f3-ch16
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Trong phương pháp thường gặp, một phân tử trong thể khí gặp m�
 
 @fig:f3-16-mass-spectrum là phổ khối của ethanol. Vạch xa nhất bên phải nằm ở $m/z$ 46, ion phân tử, và 46 là khối lượng của ethanol, $\mathrm{C_2H_6O}$: hai carbon ở 12, sáu hydrogen ở 1, một oxygen ở 16, cộng lại thành 46. Lần đọc thứ nhất, khối lượng, đã xong.
 
-::: figure fig:f3-16-mass-spectrum {fig=f3-16-mass-spectrum width=0.92 alt="Một phổ khối được vẽ thành những vạch dọc trên một trục ghi khối lượng trên điện tích từ 10 đến 50 theo chiều ngang trang và số đếm tương đối theo chiều dọc trang từ 0 đến 100. Một vạch cao đứng ở 31, đỉnh gốc, đạt tới 100. Một vạch ở 45 đạt khoảng 40, một vạch ở 46 đạt khoảng 25 và được khoanh tròn và ghi là ion phân tử, khối lượng 46. Những vạch thấp hơn đứng ở 29 và 15. Một ghi chú viết ion phân tử cho ra khối lượng; khoảng cách từ 46 đến 31 là một nhóm methyl khối lượng 15 đã mất. Một cấu trúc ethanol nhỏ nằm ở góc."}
+::: figure fig:f3-16-mass-spectrum {fig=f3-16-mass-spectrum width=0.92 alt="Một phổ khối được vẽ thành những vạch dọc trên một trục ghi khối lượng trên điện tích từ 10 đến 50 theo chiều ngang trang và số đếm tính bằng phần trăm theo chiều dọc trang từ 0 đến 100. Một vạch cao đứng ở 31, đỉnh gốc, đạt tới 100. Một vạch ở 45 đạt khoảng 40, một vạch ở 46 đạt khoảng 25 và được khoanh tròn và ghi là ion phân tử, 46. Những vạch thấp hơn đứng ở 29 và 15. Một mũi tên từ 46 đến 31 ghi 46 trừ 31 bằng 15, mất một nhóm methyl. Một cấu trúc ethanol nhỏ nằm ở phía trên bên trái."}
 Phổ khối của ethanol, một minh hoạ đã dựng với các vạch chính từ phổ chuẩn [@mcmurry2023]. Ion phân tử ở $m/z$ 46 cho ra khối lượng. Đỉnh gốc ở 31 là mảnh còn lại khi một nhóm methyl khối lượng 15 tách đi. Mỗi vạch là một mảnh mang điện của phân tử.
 :::
 
@@ -52,7 +52,7 @@ Vậy phân tử giữ khoảng hai carbon. Số đếm là một chỉ dẫn, k
 
 Một số nguyên tử thì la lớn. Chlorine đến ở hai đồng vị thường gặp, chlorine-35 và chlorine-37, theo tỉ lệ gần 3 trên 1. Một phân tử có một chlorine do đó cho thấy hai vạch ion phân tử cách nhau hai đơn vị, $\mathrm{M}$ và $\mathrm{M}{+}2$, theo tỉ lệ 3 trên 1. Bromine đến ở bromine-79 và bromine-81 theo tỉ lệ gần 1 trên 1, nên một bromine cho hai vạch cao gần bằng nhau cách nhau hai đơn vị. Một cái liếc lên đỉnh của phổ cho bạn biết ngay có một chlorine hay một bromine hay không. @fig:f3-16-isotope-pattern vẽ mẫu hình carbon và chlorine cạnh nhau.
 
-::: figure fig:f3-16-isotope-pattern {fig=f3-16-isotope-pattern width=0.92 alt="Hai phổ khối nhỏ cạnh nhau, mỗi phổ chỉ cho thấy đầu trên gần ion phân tử. Bên trái, ghi là carbon, một vạch cao ở M và một vạch rất ngắn cách một đơn vị về bên phải ở M cộng 1, với một ghi chú vạch M cộng 1 khoảng 1,1 phần trăm cho mỗi carbon. Bên phải, ghi là một chlorine, một vạch cao ở M và một vạch cách hai đơn vị về bên phải ở M cộng 2 cao khoảng một phần ba, với một ghi chú chlorine cho M và M cộng 2 gần 3 trên 1. Một lời chú thích ghi các đồng vị đếm số carbon và phát hiện một chlorine hay một bromine."}
+::: figure fig:f3-16-isotope-pattern {fig=f3-16-isotope-pattern width=0.92 alt="Hai phổ khối nhỏ cạnh nhau, mỗi phổ chỉ cho thấy đầu trên gần ion phân tử. Bên trái, ghi là carbon, một vạch cao ở M và một vạch rất ngắn cách một đơn vị về bên phải ở M cộng 1, với ghi chú M cộng 1 bằng khoảng 1,1 phần trăm của M cho mỗi carbon. Bên phải, ghi là một chlorine, một vạch cao ở M và một vạch cách hai đơn vị về bên phải ở M cộng 2, cao khoảng một phần ba, với ghi chú M và M cộng 2 gần 3 trên 1. Một lời chú thích ghi các đồng vị đếm số carbon và phát hiện một chlorine hay một bromine."}
 Các vạch đồng vị cạnh ion phân tử. Carbon-13 tạo một vạch $\mathrm{M}{+}1$ nhỏ mà chiều cao đếm số carbon. Chlorine tạo một vạch $\mathrm{M}$ và một vạch $\mathrm{M}{+}2$ gần 3 trên 1; bromine tạo chúng gần 1 trên 1. Đầu trên của phổ báo các nguyên tử nặng.
 :::
 

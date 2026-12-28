@@ -1,58 +1,51 @@
-"""F3, Chapter 14, fig:summary. The two threads of the chapter: the counted two-electron world and the one-electron world."""
+"""F3, Chapter 14, fig:f3-14-summary. Redox with pairs of electrons, and radicals with single ones."""
 
-from _f3_14 import CODE, fish_hook, hexagon, push, radical_dot, w  # noqa: F401
+from _f3_14 import rad, turning
+from _f3_kit import CODE, Mol, both, card, dots, f, fish, hexagon, inch, push  # noqa: F401
 from bhb.figlib import figure
 
-ALT = ("Two panels side by side. The left panel, the counted two-electron world, shows a carbon climbing a short"
-       " ladder from an alcohol to an acid with its oxidation level rising, and below it a hydride drawn as an H"
-       " with two dots moving on one curved arrow to a flat ring labelled NAD. The right panel, the one-electron"
-       " world, shows a bond breaking evenly into two dots with two fish-hook arrows, a loop of three arrows for the"
-       " radical chain, an O2 marked with two dots, and a flat ring with a dot giving a hydrogen to stop the loop,"
-       " labelled antioxidant. A line down the middle is labelled the flavin and oxygen cross both.")
 
-
-@figure("f3-14-summary", size=(w(0.97), 2.8), aspect="auto", alt=ALT)
+@figure("f3-14-summary",
+    size=(5.13, 3.2),
+    alt="Two panels side by side. The left panel, headed two electrons at a time, shows a carbon climbing a"
+    " short ladder from an alcohol to an aldehyde to an acid with its oxidation level rising from minus"
+    " one to plus one to plus three, and below it a hydride drawn as an H with two dots and a minus sign"
+    " moving on one curved arrow to a flat ring labelled NAD plus. The right panel, headed one electron at"
+    " a time, shows a bond A-B breaking evenly into two radicals with dots by two fish-hook arrows, a loop"
+    " of three arrows labelled chain, a flat ring that gives an H to stop it, labelled an antioxidant"
+    " stops the chain, and an O2 marked with two dots. A line under the panels reads the flavin and oxygen"
+    " belong to both sides.")
 def summary(c):
-    # divider
-    c.segment((2.7, 0.4), (2.7, 2.5), color="muted", width=0.6, dash="dashed")
-    c.text((2.7, 2.65), "the flavin and oxygen cross both", pos="center", size="scriptsize", color="mutedtext")
-
-    # left: counted world
-    c.text((1.3, 2.35), "the counted, two-electron world", pos="center", size="scriptsize", color="accent")
-    # short rising ladder
-    for i, lvl in enumerate(["-2", "0", "+3"]):
-        x = 0.6 + i * 0.5
-        yy = 1.6 + i * 0.22
-        c.segment((x - 0.18, yy), (x + 0.18, yy), color="muted", width=0.8)
-        c.text((x, yy + 0.14), lvl, pos="center", size="scriptsize", color="accent")
-    c.text((1.1, 1.3), "oxidation level rises", pos="center", size="scriptsize", color="ink")
-    # hydride to NAD
-    c.label((0.6, 0.8), r"\mathrm{H^-}", pos="center", size="scriptsize", color="ink")
-    radical_dot(c, (0.6, 0.8), angle_deg=200, dist=0.2, color="accent")
-    radical_dot(c, (0.6, 0.8), angle_deg=240, dist=0.2, color="accent")
-    push(c, (0.85, 0.75), (1.3, 0.95), (1.75, 0.8), color="accent", width=0.8)
-    hexagon(c, 2.05, 0.8, 0.26, color="ink", width=0.8)
-    c.text((2.05, 0.4), "NAD", pos="center", size="scriptsize", color="ink")
-
-    # right: one-electron world
-    c.text((4.5, 2.35), "the one-electron world", pos="center", size="scriptsize", color="ink")
-    # bond breaking into two radicals
-    c.label((3.4, 1.9), r"\mathrm{A}", pos="center", size="scriptsize", color="ink")
-    c.label((3.7, 1.9), r"\mathrm{B}", pos="center", size="scriptsize", color="ink")
-    fish_hook(c, (3.5, 1.78), (3.4, 1.55), (3.35, 1.35), color="accent", width=0.7)
-    fish_hook(c, (3.6, 1.78), (3.7, 1.55), (3.75, 1.35), color="ink", width=0.7)
-    radical_dot(c, (3.35, 1.2), angle_deg=90, dist=0.08, color="accent")
-    radical_dot(c, (3.75, 1.2), angle_deg=90, dist=0.08, color="accent")
-    c.text((3.55, 1.0), "homolysis", pos="center", size="scriptsize", color="mutedtext")
-    # chain loop
-    c.circle((4.7, 1.6), 0.3, color="muted", width=0.8)
-    c.text((4.7, 1.6), "chain", pos="center", size="scriptsize", color="ink")
-    # O2 with two dots
-    c.label((5.5, 1.6), r"\mathrm{O_2}", pos="center", size="scriptsize", color="ink")
-    radical_dot(c, (5.5, 1.6), angle_deg=60, dist=0.26, color="accent")
-    radical_dot(c, (5.5, 1.6), angle_deg=120, dist=0.26, color="accent")
-    # antioxidant ring with dot stopping the loop
-    hexagon(c, 4.5, 0.75, 0.24, color="ink", width=0.8)
-    c.circle((4.5, 0.75), 0.13, color="ink", width=0.5)
-    radical_dot(c, (4.5, 0.75), angle_deg=0, dist=0.3, color="accent")
-    c.text((4.5, 0.35), "antioxidant", pos="center", size="scriptsize", color="ink")
+    inch(c)
+    for x0, x1 in ((0, 2.45), (2.6, 5.1)):
+        card(c, x0, -1.2, x1, 1.2)
+    c.text((1.22, 1.05), "two electrons at a time", pos="center", color="dna")
+    c.text((3.85, 1.05), "one electron at a time", pos="center", color="accent")
+    for i, (name, level) in enumerate((("alcohol", "-1"), ("aldehyde", "+1"), ("acid", "+3"))):
+        x, y = 0.5 + 0.7 * i, 0.0 + 0.24 * i
+        c.segment((x - 0.31, y), (x + 0.31, y), width=1.4)
+        c.text((x, y + 0.11), name, pos="center")
+        c.label((x, y - 0.12), level, pos="center", color="accent")
+    c.text((0.62, 0.72), "level rises", pos="center", color="muted")
+    c.label((0.45, -0.55), r"\mathrm{H}^{-}", pos="center", color="accent")
+    dots(c, (0.42, -0.43), 90, "accent")
+    hexagon(c, (1.4, -0.66), 0.2, width=1.2)
+    push(c, (0.48, -0.4), (1.38, -0.42), bend=0.12)
+    c.label((1.68, -0.66), f("NAD+"), pos="right", gap=0)
+    c.text((1.22, -1.05), "a hydride moves", pos="center", color="dna")
+    m = Mol(c, (2.95, 0.55), "A1:A 0,0; D1:B A1 0", b=0.42, width=1.3)
+    fish(c, m.mid("A1", "D1", 0.56) + (0, 0.05), m["D1"] + (0.0, 0.12), bend=0.1)
+    fish(c, m.mid("A1", "D1", 0.44) + (0, 0.05), m["A1"] + (0.0, 0.12), bend=-0.1)
+    c.arrow((3.6, 0.55), (3.9, 0.55), width=1.1)
+    rad(c, (4.15, 0.55), "A")
+    rad(c, (4.6, 0.55), "B", side="left")
+    c.text((3.85, 0.26), "a bond breaks evenly", pos="center")
+    turning(c, (3.3, -0.4), 0.3)
+    c.text((3.3, -0.4), "chain", pos="center", color="accent")
+    c.arrow((4.02, -0.4), (3.68, -0.4), color="dna", width=1.3)
+    c.label((3.85, -0.35), r"\mathrm{H}", pos="above", gap=0, color="dna")
+    hexagon(c, (4.25, -0.4), 0.18, circle=True, width=1.2)
+    rad(c, (4.8, -0.4), "O2")
+    c.point((4.8 - 0.155, -0.38), color="accent", r=1.5)
+    c.text((3.85, -0.9), "an antioxidant stops the chain", pos="center", color="dna")
+    c.text((2.55, -1.36), "the flavin and oxygen belong to both sides", pos="center", color="muted")

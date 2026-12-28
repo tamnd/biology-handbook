@@ -1,33 +1,30 @@
-"""F3, Chapter 3, fig:summary. The chapter in one picture: the six functional groups, each in its own colour, with its
-formula, its name and the one thing it does for the body. Cover the right two columns and name, for each group, what it
-does.
-"""
+"""F3, Chapter 3, fig:f3-03-summary. The six functional groups, their formulas and their jobs."""
 
-from _f3_03 import GROUPS, w  # noqa: F401
+from _f3_03 import CO, COOH, NH, OH, PO, SH
+from _f3_kit import CODE, chem, inch  # noqa: F401
 from bhb.figlib import figure
 
-ROWS = [
-    ("hydroxyl group", r"-\mathrm{OH}", "Hydroxyl", "grips water"),
-    ("carboxyl group", r"-\mathrm{COOH}", "Carboxyl", "gives up a proton, an acid"),
-    ("amino group", r"-\mathrm{NH_2}", "Amino", "takes a proton, a base"),
-    ("thiol group", r"-\mathrm{SH}", "Thiol", "joins into a bridge"),
-    ("phosphate group", r"-\mathrm{OPO_3}", "Phosphate", "carries energy and charge"),
-    ("carbonyl group", r"\mathrm{C{=}O}", "Carbonyl", "the busy corner"),
-]
 
-
-@figure("f3-03-summary", size=(w(0.9), 3.2), aspect="auto",
-        alt="A table of the six functional groups, one to a row, each in its own colour. Hydroxyl, minus O H, blue,"
-            " grips water. Carboxyl, minus C O O H, dark red, gives up a proton and is an acid. Amino, minus N H 2,"
-            " magenta, takes a proton and is a base. Thiol, minus S H, olive, joins into a bridge. Phosphate, minus O"
-            " P O 3, orange, carries energy and charge. Carbonyl, C double bond O, purple, the busy corner of later"
-            " chapters. Each row has the formula, the name and the one job it does.")
+@figure("f3-03-summary",
+    size=(5.02, 2.2),
+    alt="A six-row table. Each row shows a functional group: its coloured name, its formula, and the job it"
+    " does in the body. The rows are hydroxyl, carboxyl, amino, thiol, phosphate and carbonyl.")
 def summary(c):
-    n = len(ROWS)
-    for k, (group, formula, name, job) in enumerate(ROWS):
-        y = (n - 1 - k) * 1.0
-        col = GROUPS[group]
-        c.point((0.3, y), color=col, r=3.0)
-        c.label((1.1, y), formula, color=col)
-        c.text((3.0, y), name, color=col)
-        c.text((6.6, y), job, color="mutedtext")
+    inch(c)
+    rows = [
+        ("hydroxyl", "-OH", "grips water", OH),
+        ("carboxyl", "-COOH", "gives up a proton, an acid", COOH),
+        ("amino", "-NH2", "takes a proton, a base", NH),
+        ("thiol", "-SH", "joins into a bridge", SH),
+        ("phosphate", "-OPO3^2-", "carries energy and charge", PO),
+        ("carbonyl", "C=O", "the busy corner of later chapters", CO),
+    ]
+    for i, (name, formula, job, color) in enumerate(rows):
+        y = -0.3 * i
+        c.text((0.05, y), name, pos="right", color=color)
+        chem(c, (1.5, y), formula, color=color)
+        c.text((2.2, y), job, pos="right")
+        if i:
+            c.segment((0, y + 0.15), (4.6, y + 0.15), color="light", width=0.7)
+    for y in (0.15, -1.65):
+        c.segment((0, y), (4.6, y), width=1.0)

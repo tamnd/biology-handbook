@@ -1,7 +1,7 @@
 ---
 title: Sự nghịch đảo của carbon
 source: content/F3-organic-chemistry-for-biology/08-substitution/04-inversion-of-the-carbon.md
-source_hash: d7b70cb7
+source_hash: 17f0761a
 translator: agent:f3-ch08
 reviewed_by: ""
 ---
@@ -16,9 +16,9 @@ Hãy hình dung carbon cùng ba nhóm còn lại của nó như một chiếc ô
 **Sự nghịch đảo cấu hình** (inversion of configuration) là cú lộn mà một carbon thực hiện trong phản ứng thế một bước. Khi chất ái nhân đi vào từ phía đối diện với nhóm rời, ba nhóm còn lại đu xuyên qua phía bên kia, như một chiếc ô trong gió. Nếu carbon là một [[stereocentre]], sản phẩm là dạng ảnh gương của chất phản ứng tại carbon đó.
 :::
 
-Năm khung của @fig:f3-08-inversion theo một carbon qua suốt cú lộn. Một nhóm methyl trơn, với ba hydro giống hệt nhau, cũng lộn, nhưng bạn không thấy được cú lộn, vì ba hydro vẫn như nhau trước và sau. Để thấy cú lộn bạn cần một [[stereocentre]], một carbon có bốn nhóm đều khác nhau. Khi đó sản phẩm là [[enantiomer]], dạng ảnh gương, của thứ bạn đã khởi đầu.
+Năm khung của @fig:f3-08-inversion theo một carbon qua suốt cú lộn. Một nhóm methyl trơn, với ba hydrogen giống hệt nhau, cũng lộn, nhưng bạn không thấy được cú lộn, vì ba hydrogen vẫn như nhau trước và sau. Để thấy cú lộn bạn cần một [[stereocentre]], một carbon có bốn nhóm đều khác nhau. Khi đó sản phẩm là [[enantiomer]], dạng ảnh gương, của thứ bạn đã khởi đầu.
 
-::: figure fig:f3-08-inversion {fig=f3-08-inversion width=1 alt="Five panels in a row showing one carbon turning inside out, like an umbrella. Panel 1: a carbon with three bonds drawn as an open umbrella pointing left, and a leaving group L on a handle to the right; a nucleophile Nu sits far to the left. Panel 2: the Nu moves in from the left and the three ribs begin to flatten. Panel 3: the carbon is flat, its three bonds in a straight vertical line, Nu part bonded on the left and L part bonded on the right by dashed lines, labelled the flat transition state. Panel 4: the three ribs swing through to the right and L leaves. Panel 5: the umbrella is now open to the right, with Nu on the handle where L used to be, labelled the carbon is turned over. A note under the strip reads the cartoon shows the shape change, not the electrons; the two arrows are in the earlier figure."}
+::: figure fig:f3-08-inversion {fig=f3-08-inversion width=1 alt="Năm khung trong một hàng cho thấy một carbon lộn ngược, như một cây dù. Khung 1: một carbon với ba liên kết vẽ như một cây dù mở quay sang trái, và một nhóm rời L trên cán ở bên phải; một chất ái nhân Nu nằm bên trái. Khung 2: Nu tiến vào từ bên trái và ba gọng dù bắt đầu duỗi phẳng. Khung 3: ba liên kết dựng thẳng đứng, Nu liên kết một phần ở bên trái và L liên kết một phần ở bên phải bằng các nét đứt, ghi nhãn trạng thái chuyển tiếp phẳng. Khung 4: ba gọng dù lật sang phải và L rời đi. Khung 5: cây dù mở sang phải, với Nu trên cán ở bên trái, ghi nhãn carbon đã lật ngược. Một chú thích dưới dải viết hình vẽ cho thấy sự đổi hình, không phải electron."}
 Một carbon qua lối một bước, vẽ như một chiếc ô trong gió. Chất ái nhân đẩy vào từ phía sau, ba nhóm đu xuyên qua, và nhóm rời buông ra. Carbon kết thúc ở tư thế lộn ngược, với liên kết mới đối diện với nơi nhóm rời từng ở. Hình cho thấy sự thay đổi hình dạng; các mũi tên electron ở trong @fig:f3-08-one-step.
 :::
 
@@ -29,9 +29,9 @@ Hãy để ý hình dừng lại ở đâu. Chiếc ô cho thấy hình dạng c
 Một cú lộn mà bạn không thể ngăn là chứng cứ mạnh. Nếu mọi phản ứng thế một bước đều lộn carbon ngược lại, thì đo tính thuận nghịch tay của carbon trước và sau sẽ cho bạn biết phản ứng đã đi lối nào. Lối hai bước, mà bạn sắp gặp, đi qua một carbon phẳng đã mất tính thuận nghịch tay, nên nó không cho một cú lộn sạch. Cú lộn sạch là dấu hiệu của một bước.
 
 ::: evidence ev:f3-08-chiral-methyl (Phản ứng chuyển methyl của tế bào có lộn carbon ngược lại không?)
-*Câu hỏi.* Một nhóm methyl có ba hydro giống hệt nhau, nên carbon của nó không phải là một tâm lập thể và không thể cho thấy một cú lộn. Làm sao ai đó biết được liệu một enzyme có chuyển một nhóm methyl bằng lối một bước, kèm nghịch đảo, hay không?
+*Câu hỏi.* Một nhóm methyl có ba hydrogen giống hệt nhau, nên carbon của nó không phải là một tâm lập thể và không thể cho thấy một cú lộn. Làm sao ai đó biết được liệu một enzyme có chuyển một nhóm methyl bằng lối một bước, kèm nghịch đảo, hay không?
 
-*Phương pháp.* Hãy làm cho nhóm methyl thành một tâm lập thể bằng cách dựng nó từ ba đồng vị của hydro: hydro thường, deuteri và triti. Một carbon mang mỗi loại một, cộng với liên kết tới phần còn lại, có bốn nhóm khác nhau, nên nó có tay. Đo tính thuận nghịch tay của nó, cho một enzyme chuyển methyl từ SAM sang một đích, rồi đo tính thuận nghịch tay lại lần nữa [@mcmurry2016].
+*Phương pháp.* Hãy làm cho nhóm methyl thành một tâm lập thể bằng cách dựng nó từ ba đồng vị của hydrogen: hydrogen thường, deuteri và triti. Một carbon mang mỗi loại một, cộng với liên kết tới phần còn lại, có bốn nhóm khác nhau, nên nó có tay. Đo tính thuận nghịch tay của nó, cho một enzyme chuyển methyl từ SAM sang một đích, rồi đo tính thuận nghịch tay lại lần nữa [@mcmurry2016].
 
 *Quan sát.* Tính thuận nghịch tay của một nhóm methyl có tay tự do có thể đọc được từ sự khác biệt nhỏ về tốc độ khi lần lượt gỡ ba đồng vị của nó, một phép đo được nghĩ ra vào cuối những năm 1960.
 
@@ -55,7 +55,7 @@ Dựng carbon. Cầm một chiếc ô nhỏ mở nửa chừng, sao cho ba nan c
 
 Đánh dấu các nhóm. Buộc một màu chỉ hoặc băng dính khác nhau vào mỗi nan trong ba nan, sao cho carbon giờ là một tâm lập thể với ba nhóm khác nhau. Lộn chiếc ô từ trong ra ngoài lần nữa và nhìn: ba màu giờ ở trật tự ảnh gương. Carbon đã bị lộn ngược, như một tâm lập thể trong một phản ứng thế một bước.
 
-Chạy đối chứng. Làm cho hai trong ba nan cùng một màu và lộn chiếc ô lần nữa. Giờ bạn không thể phân biệt trước với sau, vì hai nhóm giống nhau. Đây là lý do một nhóm methyl trơn, với ba hydro giống hệt nhau, không cho thấy cú lộn, và vì sao bạn cần một tâm lập thể để thấy sự nghịch đảo.
+Chạy đối chứng. Làm cho hai trong ba nan cùng một màu và lộn chiếc ô lần nữa. Giờ bạn không thể phân biệt trước với sau, vì hai nhóm giống nhau. Đây là lý do một nhóm methyl trơn, với ba hydrogen giống hệt nhau, không cho thấy cú lộn, và vì sao bạn cần một tâm lập thể để thấy sự nghịch đảo.
 
 ::: safety
 Hoạt động này chỉ dùng một chiếc ô hoặc một nút bần và các que, và không có mối nguy hoá học nào. Nó là một bài tập mô hình, không phải một thí nghiệm hoá học. Đừng mang bất kỳ sản phẩm tẩy rửa, dung môi hay acid nào vào đó, và không bao giờ trộn các sản phẩm tẩy rửa với nhau, vì một số hỗn hợp toả ra khí độc. Hãy coi chừng các nan và mũi nhọn của chiếc ô gần mắt bạn.

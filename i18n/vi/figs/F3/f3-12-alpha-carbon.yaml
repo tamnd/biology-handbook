@@ -1,11 +1,10 @@
-# F3, Chapter 12, fig:alpha-carbon. The alpha carbon and the pKa ladder.
+# F3, Chapter 12, fig:f3-12-alpha-carbon.
 "acetaldehyde": "acetaldehyde"
 "acetone": "acetone"
 "pyruvate": "pyruvate"
-"stronger acid": "acid mạnh hơn"
 "pKa": "pKa"
-"about 50": "khoảng 50"
-"about 20": "khoảng 20"
-"about 16": "khoảng 16"
-"the alpha H comes off about thirty powers of ten": "hydrogen alpha rời đi khoảng ba mươi lũy thừa mười"
-"more readily than an ordinary one": "dễ hơn một liên kết thông thường"
+"ordinary C{-}H\\\\about 50": "C{-}H thường\\\\khoảng 50"
+"alpha H\\\\about 20": "H alpha\\\\khoảng 20"
+"water\\\\about 16": "nước\\\\khoảng 16"
+"stronger\\\\acid": "acid\\\\mạnh hơn"
+"the alpha H comes off about thirty powers of ten more readily than an ordinary one": "H alpha rời đi dễ hơn một H thường khoảng ba mươi luỹ thừa của mười"

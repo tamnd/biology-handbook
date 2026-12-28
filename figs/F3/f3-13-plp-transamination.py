@@ -1,50 +1,73 @@
-"""F3, Chapter 13, fig:plp-transamination. The amino group rides on vitamin B6 from one acid to the other."""
+"""F3, Chapter 13, fig:f3-13-plp-transamination. Vitamin B6 takes an amino group from one acid and hands it to
+another."""
 
-from _f3_13 import CODE, aromatic_ring, carbonyl, w  # noqa: F401
+import numpy as np
+from _f3_13 import pyridoxal
+from _f3_kit import CODE, Mol, f, inch, lines  # noqa: F401
 from bhb.figlib import figure
 
-ALT = ("A cycle in two halves around a central flat ring of pyridoxal phosphate, drawn with its nitrogen and its"
-       " aldehyde. On the left, an amino acid, a carbon carrying an N H 3 plus group and a carboxylate, comes in."
-       " An arrow shows its amino group forming an imine with the aldehyde of the ring; the ring pulls electrons,"
-       " and the amino acid leaves as a keto acid carrying a carbonyl in place of the amino group. The ring now"
-       " carries the amino group, labelled pyridoxamine. On the right, the ring hands the amino group to a second"
-       " keto acid, which leaves as a second amino acid, and the ring returns to its aldehyde. A caption reads the"
-       " amino group rides on vitamin B6 from one acid to the other.")
 
-
-@figure("f3-13-plp-transamination", size=(w(1), 3.1), aspect="auto", alt=ALT)
+@figure("f3-13-plp-transamination",
+    size=(5.29, 3.6),
+    alt="A cycle in two halves. In the middle, at the top, the flat ring of pyridoxal phosphate, marked PLP,"
+    " with its nitrogen and its aldehyde; under it the same ring with the amino group, marked PMP. A black"
+    " arrow runs down at the left from PLP to PMP, and one runs up at the right from PMP to PLP. On the"
+    " left, an amino acid, drawn as a carbon carrying an N H 3 plus group and a carboxylate, comes in, and"
+    " it leaves as a keto acid carrying a carbonyl in place of the amino group; a note reads an imine"
+    " forms, the ring pulls electrons. On the right, a second keto acid comes in and leaves as a second"
+    " amino acid; a note reads the group goes on, the ring returns. A caption reads P M P is vitamin B6"
+    " while it holds the group: the amino group rides on the ring from one acid to the other.")
 def plp_transamination(c):
-    # central ring
-    cx, cy = 4.7, 1.75
-    aromatic_ring(c, cx, cy, 0.6, color="ink", width=0.9)
-    c.label((cx, cy - 0.78), r"\mathrm{N}", pos="center", size="scriptsize", color="accent")
-    c.text((cx, cy + 0.02), "vitamin B6", pos="center", size="scriptsize", color="mutedtext")
-    # aldehyde off the ring
-    c.segment((cx + 0.6, cy + 0.3), (cx + 0.95, cy + 0.45), color="ink", width=0.8)
-    carbonyl(c, (cx + 0.95, cy + 0.45), up=0.32, color="ink", o_size="scriptsize")
-    c.label((cx + 1.12, cy + 0.42), r"\mathrm{H}", pos="center", size="scriptsize", color="ink")
+    inch(c)
+    top, low = 0.85, -0.85
+    pyridoxal(c, (2.6, top), b=0.25)
+    c.text((3.2, top - 0.2), "PLP", pos="center", color="accent")
+    pyridoxal(c, (2.6, low - 0.05), b=0.25, amine=True)
+    c.text((3.2, low - 0.25), "PMP", pos="center", color="accent")
+    b = 0.32
 
-    # left half: amino acid in, keto acid out
-    c.label((0.9, 2.6), r"\mathrm{amino\ acid}", pos="center", size="scriptsize", color="accent")
-    c.label((0.9, 2.25), r"\mathrm{R{-}CH(NH_3^+)COO^-}", pos="center", size="scriptsize", color="accent")
-    c.spline([(2.2, 2.4), (3.3, 2.3), (4.0, 2.1)], color="accent", width=0.9, arrow="->")
-    c.label((0.9, 0.95), r"\mathrm{keto\ acid}", pos="center", size="scriptsize", color="mutedtext")
-    c.label((0.9, 0.6), r"\mathrm{R{-}CO{-}COO^-}", pos="center", size="scriptsize", color="mutedtext")
-    c.spline([(4.0, 1.4), (3.3, 1.2), (2.2, 1.1)], color="muted", width=0.9, arrow="->")
-    c.text((2.9, 1.72), "form an imine,\nthe ring pulls electrons".replace("\n", " "),
-           pos="center", size="scriptsize", color="ink")
+    def acid(x, y, r, keto=False):
+        if keto:
+            return Mol(c, (x, y), f"C1:C 0,0; O1:O C1 90 =; R1:{r} C1 210; C2:COO- C1 330", b=b, width=1.2)
+        return Mol(
+            c,
+            (x, y),
+            f"C1:CH 0,0; N1:NH3+ C1 90; R1:{r} C1 210; C2:COO- C1 330",
+            b=b,
+            width=1.2,
+            hi="N1 C1-N1",
+            side={"C1": "below"},
+        )
 
-    # right half: hands group to a second keto acid
-    c.label((8.5, 2.6), r"\mathrm{keto\ acid}", pos="center", size="scriptsize", color="mutedtext")
-    c.label((8.5, 2.25), r"\mathrm{R'{-}CO{-}COO^-}", pos="center", size="scriptsize", color="mutedtext")
-    c.spline([(5.4, 2.1), (6.3, 2.3), (7.3, 2.4)], color="muted", width=0.9, arrow="->")
-    c.label((8.5, 0.95), r"\mathrm{amino\ acid}", pos="center", size="scriptsize", color="accent")
-    c.label((8.5, 0.6), r"\mathrm{R'{-}CH(NH_3^+)COO^-}", pos="center", size="scriptsize", color="accent")
-    c.spline([(7.3, 1.1), (6.3, 1.2), (5.4, 1.4)], color="accent", width=0.9, arrow="->")
-    c.text((6.5, 1.72), "hand the group on,\nring returns".replace("\n", " "),
-           pos="center", size="scriptsize", color="ink")
-    c.text((cx, cy + 0.82), "pyridoxamine while it holds the group", pos="center", size="scriptsize",
-           color="accent")
-
-    c.text((4.7, 0.12), "the amino group rides on vitamin B6 from one acid to the other",
-           pos="center", size="footnotesize", color="ink")
+    acid(0.42, top, "R")
+    c.text((0.45, top - 0.42), "amino acid", pos="center")
+    acid(0.42, low, "R", keto=True)
+    c.text((0.45, low - 0.42), "keto acid", pos="center")
+    acid(4.62, low, "R'", keto=True)
+    c.text((4.65, low - 0.42), "second keto acid", pos="center")
+    acid(4.62, top, "R'")
+    c.text((4.65, top - 0.42), "second amino acid", pos="center")
+    for s in (-1, 1):
+        x = 2.6 + 1.15 * s
+        y0, y1 = (0.6, -0.62) if s < 0 else (-0.62, 0.6)
+        c.spline([(x - 0.12 * s, y0), (x, y0 * 0.55), (x, y1 * 0.55), (x - 0.12 * s, y1)], width=1.4, arrow="->")
+        far = 2.6 + 1.62 * s
+        c.spline(
+            [(far, y0 * 0.95), (x + 0.12 * s, y0 * 0.55), (x + 0.03 * s, 0.05 * np.sign(y0))], color="accent", width=1.2
+        )
+        c.spline(
+            [(x + 0.03 * s, 0.05 * np.sign(y0)), (x + 0.12 * s, y1 * 0.55), (far, y1 * 0.95)],
+            color="accent",
+            width=1.2,
+            arrow="->",
+        )
+    lines(c, (0.68, 0.0), "an imine forms,|the ring pulls electrons", pos="center", color="muted")
+    lines(c, (4.6, 0.0), "the group goes on,|the ring returns", pos="center", color="muted")
+    lines(
+        c,
+        (2.6, -1.72),
+        "PMP is vitamin B6 while it holds the group: the amino group rides|on the ring from one acid to the other",
+        pos="below",
+        gap=0,
+        color="muted",
+    )

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F3-organic-chemistry-for-biology/12-carbon-beside-a-carbonyl/summary.md
-source_hash: 4c52ef9e
+source_hash: 9978cc8b
 translator: agent:f3-ch12
 reviewed_by: ""
 ---
@@ -11,12 +11,12 @@ reviewed_by: ""
 - Phản ứng aldol nối carbon alpha của một phân tử vào carbon carbonyl của một phân tử khác, một liên kết carbon-carbon mới (@def:f3-12-aldol, @mech:f3-12-aldol, @fig:f3-12-aldol-strip). Nó là phản ứng cộng ái nhân của Chương 10 chạy bởi một nucleophile carbon. Sản phẩm là một hợp chất carbonyl beta-hydroxy (@ex:f3-12-build-aldol).
 - Phản ứng retro-aldol là cùng bước đó chạy ngược lại, và nó cắt liên kết carbon-carbon giữa carbon alpha và carbon beta (@def:f3-12-retro-aldol, @prin:f3-12-retro-aldol). Trong đường phân, enzyme aldolase cắt fructose-1,6-bisphosphate thành hai đường ba carbon, dihydroxyacetone phosphate và glyceraldehyde-3-phosphate (@mech:f3-12-retro-aldol, @fig:f3-12-retro-aldol-sugar, @ev:f3-12-two-trioses). Đun đường ăn chạy cùng loại vết cắt (@lab:f3-12-caramel).
 - Phản ứng ngưng tụ Claisen là một phản ứng cộng aldol vào một ester hoặc một thioester, theo sau bởi sự mất đi của một nhóm rời đi, một sự chuyển acyl (@def:f3-12-claisen, @mech:f3-12-claisen, @fig:f3-12-claisen-strip). Sản phẩm của nó là một hợp chất beta-keto. Tế bào mang đơn vị hai carbon của nó dưới dạng thioester acetyl-CoA, vì các hydrogen alpha của nó cho một enolate sẵn sàng và nhóm sulfur của nó là một nhóm rời đi tốt (@fig:f3-12-acetyl-coa).
-- Một đơn vị hai carbon đã được hoạt hóa, nối carbon với carbon, dựng các chất béo và nuôi chu trình acid citric (@fig:f3-12-carbon-building, @ex:f3-12-palmitate). Cả chương là một bước: biến một carbon kề một carbonyl thành một nucleophile, và cộng nó vào một carbon khác.
+- Một đơn vị hai carbon đã được hoạt hóa, nối carbon với carbon, dựng các chất béo và nuôi chu trình citric acid (@fig:f3-12-carbon-building, @ex:f3-12-palmitate). Cả chương là một bước: biến một carbon kề một carbonyl thành một nucleophile, và cộng nó vào một carbon khác.
 
 @fig:f3-12-summary đặt carbon alpha, enol và enolate, mối nối và vết cắt aldol, và thioester trên một bức tranh.
 
-::: figure fig:f3-12-summary {fig=f3-12-summary width=0.97 alt="Ba khung. Khung trái cho thấy một carbonyl với carbon alpha của nó; một base nhấc hydrogen alpha để cho một enolate, carbon alpha của nó đánh dấu là nucleophile. Khung giữa cho thấy phản ứng aldol như một mũi tên thuận nối hai carbon với một liên kết mới và một O H, và phản ứng retro-aldol như một mũi tên ngược cắt một đường sáu carbon thành hai mảnh ba carbon. Khung phải cho thấy acetyl-CoA, một đơn vị hai carbon trên một khối coenzyme A nối bởi một liên kết thioester, chạy một phản ứng ngưng tụ Claisen để nối carbon với carbon. Một chú thích đọc rằng hãy biến một carbon kề một carbonyl thành một nucleophile, rồi cộng nó vào một carbon khác."}
-Cả chương trong một bức tranh. Một base biến carbon alpha thành một nucleophile, dưới dạng một enol hoặc một enolate. Carbon đó cộng vào một carbonyl thứ hai trong phản ứng aldol, và vết cắt ngược là phản ứng retro-aldol tách một đường. Với một nhóm rời đi trên carbonyl, mối nối là phản ứng ngưng tụ Claisen, mà thioester acetyl-CoA chạy để dựng các chất béo và nuôi chu trình acid citric.
+::: figure fig:f3-12-summary {fig=f3-12-summary width=0.97 alt="Ba khung. Khung trái cho thấy một carbonyl với carbon alpha của nó; một base nhấc hydrogen alpha để cho một enolate, carbon alpha của nó mang một cặp electron riêng màu nhấn; tiêu đề viết tạo tác nhân ái nhân. Khung giữa cho thấy hai mảnh ba carbon ở trên và một đường sáu carbon ở dưới: một mũi tên xuống, phản ứng aldol, nối chúng bằng một liên kết mới, được khoanh tròn, và một mũi tên lên, phản ứng retro-aldol, cắt đường thành hai mảnh. Khung phải cho thấy hai acetyl-CoA, mỗi phân tử là một đơn vị hai carbon nối với S CoA, chạy một phản ứng ngưng tụ Claisen thành một mạch bốn carbon; một ghi chú viết nối carbon với carbon."}
+Cả chương trong một bức tranh. Một base biến carbon alpha thành một nucleophile, dưới dạng một enol hoặc một enolate. Carbon đó cộng vào một carbonyl thứ hai trong phản ứng aldol, và vết cắt ngược là phản ứng retro-aldol tách một đường. Với một nhóm rời đi trên carbonyl, mối nối là phản ứng ngưng tụ Claisen, mà thioester acetyl-CoA chạy để dựng các chất béo và nuôi chu trình citric acid.
 :::
 
 ## Thuật ngữ mới

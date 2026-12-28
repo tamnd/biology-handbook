@@ -1,5 +1,6 @@
-# F3, Chương 5, fig:optical-rotation. Một phân cực kế làm quay mặt phẳng ánh sáng.
+# F3, Chapter 5, fig:f3-05-optical-rotation.
+"light": "nguồn sáng"
 "polariser": "bộ phân cực"
-"one enantiomer": "một đồng phân đối quang"
-"sample tube": "ống mẫu"
+"one enantiomer\\\\in the tube": "một đồng phân\\\\đối quang trong ống"
+"the plane\\\\has turned": "mặt phẳng\\\\đã xoay"
 "detector": "đầu dò"
