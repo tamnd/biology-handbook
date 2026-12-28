@@ -3,35 +3,30 @@ each carrying off a packet of heat, so the skin left behind is cooler."""
 
 import math
 
-from _f2_06 import CODE, WATER, w  # noqa: F401
+from _f2_06 import CODE, OIL, WATER, w, water_molecule
 from bhb.figlib import figure, tint
 
-
-def drop(c, at, s=0.4):
-    x, y = at
-    c.spline([(x - s * 0.5, y), (x - s * 0.3, y + s * 0.7), (x, y + s * 0.95),
-              (x + s * 0.3, y + s * 0.7), (x + s * 0.5, y), (x, y - s * 0.1), (x - s * 0.5, y)],
-             color=WATER, width=0.9, fill=tint(WATER, 0.6))
+import numpy as np
 
 
-@figure("f2-06-sweat-cooling", size=(w(0.75), 2.5), aspect="auto",
+@figure("f2-06-sweat-cooling", size=(w(0.75), 2.5),
         alt="A patch of warm skin with drops of sweat on it. Some water molecules are shown leaving the drops as"
             " vapour, each drawn with an arrow going up and a small tag marked heat carried away. The skin below the"
             " drops is marked cooler. A caption notes that the fastest molecules leave, so what stays behind is"
             " cooler.")
 def sweat_cooling(c):
-    # the skin, a band at the bottom
-    c.polygon([(0.2, 0.0), (6.6, 0.0), (6.6, 0.7), (0.2, 0.7)], fill=tint(OIL := "membrane", 0.55),
-              color="membrane", width=0.8)
-    c.text((3.4, 0.35), "skin: cooler", pos="center", size="footnotesize", color="mutedtext")
-
-    # three sweat drops sitting on the skin
-    for x in (1.4, 3.4, 5.4):
-        drop(c, (x, 0.7), s=0.5)
-
-    # molecules leaving as vapour, with upward arrows
-    for x, h in ((1.8, 2.1), (3.0, 2.3), (4.1, 2.0), (5.0, 2.2)):
-        c.arrow((x, 1.3), (x, h), color="accent", width=0.8)
-        c.circle((x, h + 0.12), 0.07, fill=tint(WATER, 0.5), color=WATER, width=0.5)
-    c.text((3.4, 2.75), "fast molecules leave, carrying heat away",
-           pos="above", size="footnotesize", color="accent")
+    # the skin with three drops of sweat on it
+    c.polygon([(0, 0), (3.7, 0), (3.7, -0.4), (0, -0.4)], fill=tint(OIL, 0.6), color=OIL, width=0.9)
+    c.text((1.85, -0.2), "cooler skin")
+    for x in (0.65, 1.85, 3.05):
+        c.path([(x + 0.33 * math.cos(t), 0.27 * math.sin(t)) for t in np.linspace(0, math.pi, 50)], closed=True,
+               color=WATER, width=1.0, fill=tint(WATER, 0.6))
+        for dx, dy in ((-0.18, 0.07), (0.0, 0.14), (0.17, 0.06)):
+            water_molecule(c, (x + dx, dy), r=0.03, angle=90 * dx / 0.18 + 40)
+    # the molecules that leave as vapour
+    for x, h, a in ((0.5, 1.05, 30), (0.9, 0.85, 200), (1.7, 0.95, 120), (2.1, 1.15, 300), (2.9, 0.85, 60),
+                    (3.3, 1.05, 170)):
+        c.arrow((x, 0.32), (x, h - 0.14), color="accent", width=1.2)
+        water_molecule(c, (x, h), r=0.05, angle=a)
+    c.text((1.85, 1.3), "heat carried away", pos="above", color="accent")
+    c.text((1.85, -0.45), "the fastest molecules leave: the rest is cooler", pos="below")

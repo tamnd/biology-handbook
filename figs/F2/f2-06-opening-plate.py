@@ -2,50 +2,53 @@
 near 4 degrees, with fish alive below. Right: an imagined pond in which ice sank, frozen solid with the fish trapped.
 A bracket marked "ice floats" joins the two."""
 
-from _f2_06 import CODE, WATER, w  # noqa: F401
+import math
+
+from _f2_06 import CODE, WATER, fish, w
 from bhb.figlib import figure, tint
 
-
-def fish(c, at, s=0.18, color="ink"):
-    x, y = at
-    c.circle((x, y), s * 0.5, fill=tint(color, 0.5), color=color, width=0.6)
-    c.polygon([(x - s * 0.5, y), (x - s * 0.95, y + s * 0.3), (x - s * 0.95, y - s * 0.3)],
-              fill=tint(color, 0.5), color=color, width=0.6)
+import numpy as np
 
 
-def pond(c, x0, x1, ground, sky, ice_top, ice_bot, water_fill, ice_fill):
-    # the bowl of the pond, a trapezoid walls
-    c.polygon([(x0, sky), (x0, ground), (x1, ground), (x1, sky)], fill="none", color="none")
-    # water body
-    c.polygon([(x0 + 0.1, ice_bot), (x1 - 0.1, ice_bot), (x1 - 0.1, ground + 0.1), (x0 + 0.1, ground + 0.1)],
-              fill=water_fill, color=WATER, width=0.8)
-    # ice lid
-    c.polygon([(x0 + 0.1, ice_top), (x1 - 0.1, ice_top), (x1 - 0.1, ice_bot), (x0 + 0.1, ice_bot)],
-              fill=ice_fill, color=WATER, width=0.8)
+def basin(x0, y1):
+    """The points of a pond of 2.4 inches with its left bank at x0, from the height y1 down and up again."""
+    bed = lambda x: 1.35 * (1 - abs(2 * x / 2.4 - 1) ** 3.2) if 0 <= x <= 2.4 else 0
+    xs = np.linspace(0, 2.4, 601)
+    return [(x0 + x, -bed(x)) for x in xs if -bed(x) <= y1]
 
 
-@figure("f2-06-opening-plate", size=(w(1), 3.0), aspect="auto",
+def plant(c, x, y, h, color):
+    for s in (-1, 0, 1):
+        c.spline([(x, y), (x + 0.03 * s, y + 0.35 * h), (x + 0.05 * s - 0.02, y + 0.7 * h),
+                  (x + 0.09 * s, y + h * (1 - 0.15 * abs(s)))], color=color, width=1.3, cap="round")
+
+
+@figure("f2-06-opening-plate", size=(w(1), 2.6),
         alt="Two ponds in winter, side by side. On the left, the real pond: a lid of ice floats on the top, and below"
             " it the water is liquid, with fish alive in the dark. A thermometer in the deep water reads about 4"
             " degrees Celsius. On the right, an imagined pond in which ice sinks: the pond has frozen solid from the"
             " bottom up, and the fish are trapped in the ice. A bracket joins the two and is marked ice floats.")
 def opening_plate(c):
-    # Left: the real pond. Ice lid on top, liquid water below, fish alive.
-    pond(c, 0.3, 4.3, ground=0.3, sky=4.3, ice_top=3.7, ice_bot=3.2,
-         water_fill=tint(WATER, 0.65), ice_fill=tint(WATER, 0.9))
-    c.text((2.3, 3.45), "ice", pos="center", size="footnotesize", color="mutedtext")
-    for p in ((1.3, 1.6), (2.6, 1.0), (3.4, 1.9), (1.9, 0.8)):
-        fish(c, p)
-    c.text((2.3, 2.6), r"$\approx 4\,^{\circ}$C", pos="center", size="footnotesize", color="ink", math=True)
-    c.text((2.3, -0.05), "ice floats: the fish live on", pos="below", size="footnotesize", color="mutedtext")
-
-    # bracket
-    c.brace((4.6, 4.2), (6.0, 4.2), label=r"\text{ice floats}", color="accent")
-
-    # Right: the imagined pond, frozen solid, fish trapped.
-    pond(c, 6.3, 10.3, ground=0.3, sky=4.3, ice_top=3.7, ice_bot=0.4,
-         water_fill=tint(WATER, 0.9), ice_fill=tint(WATER, 0.9))
-    c.text((8.3, 3.45), "solid ice", pos="center", size="footnotesize", color="mutedtext")
-    for p in ((7.3, 1.6), (8.6, 1.0), (9.4, 1.9), (7.9, 0.8)):
-        fish(c, p, color="muted")
-    c.text((8.3, -0.05), "if ice sank: frozen solid", pos="below", size="footnotesize", color="mutedtext")
+    for x0, sinks in ((0, False), (2.8, True)):
+        ice = tint(WATER, 0.88)
+        c.polygon(basin(x0, 0), color=None, fill=ice if sinks else tint(WATER, 0.6))
+        if not sinks:
+            c.polygon([p for p in basin(x0, 0) if p[1] >= -0.24], color=None, fill=ice)
+            low = basin(x0, -0.24)
+            c.segment(low[0], low[-1], color=WATER, width=1.0)
+        c.segment((x0, 0), (x0 + 2.4, 0), color=WATER, width=1.2)
+        c.path([(x0 - 0.1, 0)] + basin(x0, 0) + [(x0 + 2.5, 0)], width=1.2)
+        col = "muted" if sinks else "ink"
+        for x, y in ((0.55, -0.62), (0.95, -0.98), (1.05, -0.45)):
+            fish(c, (x0 + x, y), 0.32, col)
+        for x, h in ((0.75, 0.35), (1.75, 0.4)):
+            plant(c, x0 + x, -1.3, h, "muted" if sinks else "plastid")
+        c.text((x0 + 1.2, -0.12), "solid ice" if sinks else "ice")
+        c.text((x0 + 1.2, -1.42), "if ice sank: frozen solid" if sinks else "ice floats: the fish live on", pos="below")
+    # the thermometer in the deep water
+    x, y = 1.5, -0.75
+    c.rounded_rect(x - 0.035, y, x + 0.035, y + 0.42, 0.03, width=0.8, fill="white")
+    c.circle((x, y - 0.02), 0.06, width=0.8, fill="accent")
+    c.segment((x, y), (x, y + 0.16), color="accent", width=1.6)
+    c.label((x + 0.05, y - 0.02), r"\approx 4\,^{\circ}\mathrm{C}", pos="right", gap=1)
+    c.brace((1.2, 0.12), (4.0, 0.12), label=r"\text{ice floats}", color="accent")

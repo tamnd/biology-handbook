@@ -4,7 +4,7 @@ weak bonds. The same rule holds at every scale: many weak bonds, a firm hold, an
 import math
 
 from _f2_05 import CODE, DNA, w
-from _f2_kit import Part, lines
+from _f2_kit import Part, stairs
 from bhb.figlib import figure, mol, tint
 
 
@@ -65,11 +65,4 @@ STEPS = [
             " five, a gecko, about a billion van der Waals contacts. Along the bottom: each step adds more weak"
             " bonds.")
 def across_scales(c):
-    for i, (icon, half, title, note) in enumerate(STEPS):
-        x, top = i * 1.06, i * 0.24
-        c.rounded_rect(x - 0.5, top - 0.44, x + 0.5, top, 0.05, color="muted", width=0.8, fill=tint("ink", 0.94))
-        lines(c, (x, top - 0.22), note)
-        icon(Part(c, (x, top + half + 0.05)))
-        lines(c, (x, top + 2 * half + 0.1), title, pos="above", gap=1)
-    c.arrow((-0.5, -0.62), (4.74, -0.62), color="accent", width=1.1)
-    c.text((2.12, -0.64), "each step adds more weak bonds", pos="below", color="accent")
+    stairs(c, STEPS, "each step adds more weak bonds")

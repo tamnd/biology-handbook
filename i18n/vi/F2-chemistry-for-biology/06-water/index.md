@@ -1,7 +1,7 @@
 ---
 title: Nước
 source: content/F2-chemistry-for-biology/06-water/index.md
-source_hash: 4529cf2e
+source_hash: 6a854f78
 translator: agent:f2-ch06
 reviewed_by: ""
 ---

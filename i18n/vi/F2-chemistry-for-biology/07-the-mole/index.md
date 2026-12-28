@@ -1,7 +1,7 @@
 ---
 title: Mol
 source: content/F2-chemistry-for-biology/07-the-mole/index.md
-source_hash: 002865a1
+source_hash: b68cea14
 translator: agent:f2-ch07
 reviewed_by: ""
 ---

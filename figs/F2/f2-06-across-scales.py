@@ -3,60 +3,61 @@ of water seen at a larger size."""
 
 import math
 
-from _f2_06 import CODE, OIL, WATER, water_molecule, w  # noqa: F401
+from _f2_06 import CODE, OIL, WATER, shell, w, water_molecule
+from _f2_kit import stairs
 from bhb.figlib import figure, tint
 
 
-def one_bond(c, x, y):
-    a = water_molecule(c, (x - 0.3, y - 0.05), r=0.09, angle=0, color=WATER)
-    water_molecule(c, (x + 0.3, y - 0.05), r=0.09, angle=180, color=WATER)
-    c.segment((x - 0.1, y - 0.05), (x + 0.1, y - 0.05), color="accent", width=0.7, dash="dotted")
+def one_bond(c):
+    a = water_molecule(c, (-0.27, 0.05), r=0.085, angle=-52)
+    water_molecule(c, (0.25, 0.05), r=0.085, angle=0)
+    c.segment((a[0][0] + 0.06, 0.05), (0.15, 0.05), color="accent", width=1.4, dash="dotted")
 
 
-def net(c, x, y):
-    water_molecule(c, (x, y), r=0.08, angle=90, color=WATER)
-    for k in range(4):
-        ang = 90 * k + 45
-        p = (x + 0.42 * math.cos(math.radians(ang)), y + 0.42 * math.sin(math.radians(ang)))
-        water_molecule(c, p, r=0.07, angle=ang + 180, color=WATER)
-        c.segment((x + 0.12 * math.cos(math.radians(ang)), y + 0.12 * math.sin(math.radians(ang))),
-                  (p[0] - 0.1 * math.cos(math.radians(ang)), p[1] - 0.1 * math.sin(math.radians(ang))),
-                  color="accent", width=0.6, dash="dotted")
+def net(c):
+    u, v = (0.29, 0.21), (-0.29, 0.21)
+    for p, angle in ((u, 60), (v, 120), ((-u[0], -u[1]), 88), ((-v[0], -v[1]), 92)):
+        c.segment((0, 0), p, color="accent", width=1.4, dash="dotted")
+        water_molecule(c, p, r=0.06, angle=angle)
+    water_molecule(c, (0, 0), r=0.06, angle=90)
 
 
-def cell(c, x, y):
-    c.circle((x, y), 0.46, color=WATER, width=1.0, fill=tint(WATER, 0.8))
-    for dx, dy in [(-0.18, 0.12), (0.16, -0.14)]:
-        c.circle((x + dx, y + dy), 0.05, color="accent", width=0.6, fill=tint("accent", 0.5))
-        c.circle((x + dx, y + dy), 0.12, color=WATER, width=0.4, dash="dotted")
-    c.circle((x + 0.18, y + 0.2), 0.1, color=OIL, width=0.7, fill=tint(OIL, 0.5))
+def cell(c):
+    c.circle((0, 0), 0.37, color=OIL, width=1.0, fill=tint(WATER, 0.8))
+    c.circle((0, 0), 0.34, color=OIL, width=1.0)
+    c.circle((0.12, 0.13), 0.12, color=OIL, width=0.8, fill=tint("dna", 0.6))
+    for x, y in ((-0.17, 0.1), (0.13, -0.17), (-0.1, -0.17)):
+        c.circle((x, y), 0.03, color=None, fill="signal")
+        for k in range(6):
+            a = math.radians(60 * k)
+            c.circle((x + 0.065 * math.cos(a), y + 0.065 * math.sin(a)), 0.017, color=None, fill=tint(WATER, 0.1))
 
 
-def pond(c, x, y):
-    c.rounded_rect(x - 0.5, y - 0.4, x + 0.5, y + 0.3, 0.05, color=WATER, width=0.8, fill=tint(WATER, 0.82))
-    c.polygon([(x - 0.5, y + 0.18), (x + 0.5, y + 0.18), (x + 0.5, y + 0.3), (x - 0.5, y + 0.3)],
-              color=WATER, width=0.5, fill=tint(WATER, 0.55))
-    c.polygon([(x - 0.18, y + 0.18), (x + 0.02, y + 0.18), (x - 0.02, y + 0.33), (x - 0.22, y + 0.33)],
-              color="muted", width=0.5, fill="white")
-    c.circle((x + 0.1, y - 0.15), 0.05, color="ink", width=0.5, fill=tint("ink", 0.6))
+def pond(c):
+    c.path([(-0.45, 0.2), (-0.36, -0.1), (-0.18, -0.26), (0.18, -0.26), (0.36, -0.1), (0.45, 0.2)], color="muted",
+           width=1.0, fill=tint(WATER, 0.6))
+    c.polygon([(-0.45, 0.2), (0.45, 0.2), (0.42, 0.09), (-0.42, 0.09)], color=WATER, width=0.7, fill=tint(WATER, 0.92))
 
 
-def earth(c, x, y):
-    c.circle((x, y), 0.46, color=WATER, width=1.0, fill=tint(WATER, 0.6))
-    for dx, dy, r in [(-0.15, 0.12, 0.16), (0.2, -0.1, 0.13), (0.05, 0.28, 0.1)]:
-        c.circle((x + dx, y + dy), r, color=OIL, width=0.5, fill=tint(OIL, 0.45))
+def earth(c):
+    c.circle((0, 0), 0.38, color=WATER, width=1.0, fill=tint(WATER, 0.5))
+    for land in (((-0.2, 0.12), (-0.05, 0.13), (0.06, 0.08), (0.15, -0.03), (0.07, -0.06), (0.05, -0.18), (-0.03, -0.27),
+                  (-0.08, -0.12), (-0.1, -0.03), (-0.22, 0.0)),
+                 ((-0.15, 0.17), (-0.1, 0.27), (0.04, 0.33), (0.2, 0.25), (0.31, 0.12), (0.2, 0.06), (0.1, 0.12),
+                  (0.0, 0.18))):
+        c.spline(land, closed=True, color=OIL, width=0.6, fill=tint(OIL, 0.35))
 
 
 STEPS = [
-    (one_bond, ["two molecules,", "one bond"], "the smallest"),
-    (net, ["one molecule,", "four bonds"], "the net"),
-    (cell, ["a cell"], "ions and membranes"),
-    (pond, ["a pond"], "floating ice, life below"),
-    (earth, ["the planet"], "oceans steady the climate"),
+    (one_bond, 0.18, r"two\\molecules", r"one\\bond"),
+    (net, 0.33, "the net", r"four bonds\\each"),
+    (cell, 0.37, "a cell", r"ions and\\membranes"),
+    (pond, 0.25, "a pond", r"floating ice,\\life below"),
+    (earth, 0.38, "the planet", r"oceans steady\\the climate"),
 ]
 
 
-@figure("f2-06-across-scales", size=(w(1), 3.0), aspect="auto",
+@figure("f2-06-across-scales", size=(w(1), 3.0),
         alt="A ladder of five steps rising in size from left to right. Step one, two water molecules joined by one"
             " hydrogen bond. Step two, one molecule bonded to four neighbours in the shifting net. Step three, a"
             " single cell, mostly water, holding its ions each in a shell and its oily parts gathered into membranes."
@@ -64,13 +65,4 @@ STEPS = [
             " space, its oceans steadying the climate. An arrow along the bottom reads: the same hydrogen bond at"
             " every scale.")
 def across_scales(c):
-    for i, (icon, title, note) in enumerate(STEPS):
-        x = 1.0 + i * 2.3
-        base = 0.4 + i * 0.5
-        c.rounded_rect(x - 0.9, base - 0.25, x + 0.9, base, 0.06, color="muted", width=0.7, fill=tint("ink", 0.92))
-        icon(c, x, base + 0.7)
-        for k, line in enumerate(title):
-            c.text((x, base + 1.3 + 0.3 * k), line, pos="center", size="footnotesize")
-        c.text((x, base - 0.45), note, pos="below", size="footnotesize", color="mutedtext")
-    c.text((5.5, -0.5), "the same hydrogen bond at every scale \u2192", pos="below", size="footnotesize",
-           color="accent")
+    stairs(c, STEPS, "the same hydrogen bond at every scale")

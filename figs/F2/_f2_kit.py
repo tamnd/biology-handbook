@@ -71,3 +71,37 @@ def box_map(c, titles, lab, lab_from, bw=0.86, bh=0.86, gap=0.16):
     c.rounded_rect(xm - 0.72, -0.68, xm + 0.72, -0.24, 0.07, fill=tint("plastid", 0.75), color="ink", width=0.9,
                    dash="dashed")
     lines(c, (xm, -0.46), lab)
+
+
+def stairs(c, steps, foot, pitch=1.06, rise=0.24):
+    """A thing across the scales, in inches: one stair for each scale with a note on it, a picture that stands on it and
+    a title above, and an arrow with the words `foot` along the bottom. A step is (picture, half, title, note);
+    picture(part) draws in inches around (0, 0) and reaches `half` up and down."""
+    n = len(steps)
+    for i, (picture, half, title, note) in enumerate(steps):
+        x, top = i * pitch, i * rise
+        c.rounded_rect(x - pitch / 2 + 0.03, top - 0.44, x + pitch / 2 - 0.03, top, 0.05, color="muted", width=0.8,
+                       fill=tint("ink", 0.94))
+        lines(c, (x, top - 0.22), note)
+        picture(Part(c, (x, top + half + 0.05)))
+        lines(c, (x, top + 2 * half + 0.1), title, pos="above", gap=1)
+    left, right = 0.03 - pitch / 2, (n - 0.5) * pitch - 0.03
+    c.arrow((left, -0.62), (right, -0.62), color="accent", width=1.1)
+    c.text(((left + right) / 2, -0.64), foot, pos="below", color="accent")
+
+
+def panels(c, items, foot=None, pitch=1.26, high=1.9, middle=0.05):
+    """The panels of a summary in one row, in inches. A panel is (title, picture, note): the title at the top, the
+    picture in the middle, the note in the accent colour at the bottom; `foot` is a line under all of them.
+    picture(part) draws in inches around (0, 0)."""
+    h = high / 2
+    for i, (title, picture, note) in enumerate(items):
+        x = i * pitch
+        c.rounded_rect(x - pitch / 2 + 0.03, -h, x + pitch / 2 - 0.03, h, 0.07, color="muted", width=0.8,
+                       fill=tint("ink", 0.96))
+        lines(c, (x, h - 0.08), title, pos="below", gap=0)
+        picture(Part(c, (x, middle)))
+        if note:
+            lines(c, (x, 0.27 - h), note, color="accent")
+    if foot:
+        c.text(((len(items) - 1) * pitch / 2, -h - 0.07), foot, pos="below", color="accent")

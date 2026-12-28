@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F2-chemistry-for-biology/07-the-mole/summary.md
-source_hash: 4eb0c378
+source_hash: f6e549cc
 translator: agent:f2-ch07
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ reviewed_by: ""
 
 @fig:f2-07-summary đặt cả chương lên một hình.
 
-::: figure fig:f2-07-summary {fig=f2-07-summary width=0.95 alt="Ba khung. Khung thứ nhất, ba ô nhỏ nối nhau bằng các mũi tên, khối lượng tính bằng gam, lượng tính bằng mol và số thực thể, với khối lượng mol M và hằng số Avogadro là hai mối nối. Khung thứ hai, một cốc với vài hạt, phía trên dòng nồng độ bằng lượng chia thể tích, c bằng n chia V. Khung thứ ba, một cốc nhỏ các hạt sát nhau và một cốc lớn hơn cùng những hạt ấy trải ra, phía trên các từ pha loãng giữ nguyên các hạt và thêm thể tích."}
+::: figure fig:f2-07-summary {fig=f2-07-summary width=0.95 alt="Ba khung. Khung thứ nhất, ba ô nhỏ nối nhau bằng các mũi tên, khối lượng tính bằng gam, lượng tính bằng mol và số thực thể, với khối lượng mol M và hằng số Avogadro là hai mối nối. Khung thứ hai, một cốc với vài hạt, phía trên dòng nồng độ bằng lượng chia thể tích, c bằng n chia V. Khung thứ ba, một cốc nhỏ các hạt sát nhau và một cốc lớn hơn cùng những hạt ấy trải ra, phía trên các từ cùng số hạt, thêm thể tích."}
 Cả chương trong một hình. Bên trái, hai chiếc cầu nối một khối lượng với một số đếm qua mol. Ở giữa, nồng độ là lượng chia thể tích. Bên phải, pha loãng, vốn giữ nguyên các hạt và thêm thể tích. Che các nhãn đi và gọi tên từng phần.
 :::
 

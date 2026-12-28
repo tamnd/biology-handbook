@@ -3,7 +3,7 @@
 mole, and the push of water that beads oil. A strap reads "weak alone, strong in numbers"."""
 
 from _f2_05 import CODE, w, water_molecule
-from _f2_kit import Part, lines
+from _f2_kit import panels
 from bhb.figlib import figure, tint
 
 
@@ -60,10 +60,4 @@ PANELS = [
             " contact below 1 kilojoule per mole. The fourth shows a round bead of oil in water, the push of water. A"
             " strap below reads weak alone, strong in numbers.")
 def summary(c):
-    for i, (title, picture, note) in enumerate(PANELS):
-        x = i * 1.26
-        c.rounded_rect(x - 0.6, -0.95, x + 0.6, 0.95, 0.07, color="muted", width=0.8, fill=tint("ink", 0.96))
-        lines(c, (x, 0.7), title)
-        picture(Part(c, (x, 0.05)))
-        lines(c, (x, -0.68), note, color="accent")
-    c.text((1.89, -1.02), "weak on their own, strong in numbers", pos="below", color="accent")
+    panels(c, PANELS, "weak on their own, strong in numbers")
