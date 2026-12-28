@@ -15,11 +15,11 @@ ANCHORS = [(3e-10, "water molecule"), (2e-6, "E. coli"), (1.7e0, "a person"), (3
 
 
 @figure("f1-01-summary", size=(w(0.7), 3.4), aspect="auto",
-        alt="A ladder of sizes in powers of ten from 0.1 nanometre to 100 metres. Four points are marked: a water"
-            " molecule near the bottom, an Escherichia coli cell, a person and a blue whale near the top. A tall"
-            " bracket beside the ladder runs from the water molecule to the blue whale and is labelled about eleven"
-            " factors of ten. A dashed line at about a tenth of a millimetre marks where the unaided eye gives out:"
-            " everything below it needs a lens.")
+        alt="A ladder of sizes in powers of ten from 0.1 nanometre to 100 metres, marked in decades. Four"
+            " points are labelled: a water molecule near the bottom, an Escherichia coli cell, a person, and a"
+            " blue whale near the top. A tall bracket beside the ladder runs from the water molecule to the blue"
+            " whale and reads about eleven factors of ten. A dashed line near a tenth of a millimetre marks"
+            " where the unaided eye gives out; everything below it needs a lens.")
 def summary(c):
     def Y(v):
         return ladder_y(v, LO, HI, Y0, Y1)

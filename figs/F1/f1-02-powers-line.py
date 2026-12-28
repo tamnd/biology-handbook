@@ -7,11 +7,12 @@ from bhb.figlib import figure
 
 
 @figure("f1-02-powers-line", size=(w(0.95), 3.5), aspect="equal",
-        alt="A vertical ladder of the powers of ten in metres, from ten to the minus nine at the bottom to ten"
-            " to the nine at the top, with a tick for each power. Beside every third power stands its prefix:"
-            " nano, micro, milli, kilo, mega and giga. Living things sit at their size: a protein near ten"
-            " nanometres, a bacterium near a micrometre, a human cell near ten micrometres, an ant near a"
-            " millimetre, a person near a metre, a whale near thirty metres, and a forest near a kilometre.")
+        alt="A vertical ladder of powers of ten from ten to the minus nine metres at the bottom to ten to the"
+            " ninth at the top, each rung a power of ten. Marks on it: a protein at about ten to the minus eight"
+            " metres, a bacterium near ten to the minus six, a human cell near ten to the minus five, an ant"
+            " near ten to the minus three, a person near ten to the zeroth, a whale between ten to the first and"
+            " ten to the second, and a forest near ten to the third. The prefixes nano, micro, milli, kilo, mega"
+            " and giga are named beside their powers.")
 def powers_line(c):
     step = 0.165               # inches for one power of ten
     c.segment((0, -9.6 * step), (0, 9.6 * step), width=1.0, arrow="<->")

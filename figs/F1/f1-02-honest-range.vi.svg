@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.88pt" height="159.99pt" viewBox="0 0 311.88 159.99">
 <!-- figure f1-02-honest-range from figs/F1/f1-02-honest-range.py, function honest_range; fig:f1-02-honest-range -->
-<metadata id="m3-figure">{"name": "f1-02-honest-range", "source": "figs/F1/f1-02-honest-range.py", "function": "honest_range", "labels": ["fig:f1-02-honest-range"], "sha256": "5f4b5da511ef8640f482b2f3a73f6cbb75175f438c3b4ff1350eed5ba4599966", "sidecar": "62a3b43240d754c1927b29c510fb23146eb590a47cf7d49f9fb8971fef715ab9", "alt": "A scale of the count of cells in trillions, from 0 to 40. A false point sits at 37.2 trillion, drawn as a single dot. An honest range is drawn below as a wide band from about 20 to about 40 trillion, with its best value of about 30 in the middle."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-honest-range", "source": "figs/F1/f1-02-honest-range.py", "function": "honest_range", "labels": ["fig:f1-02-honest-range"], "sha256": "c8e1171474e82b7b5fd672345b5eafc201165b8606b5998ada903d1870e387b7", "sidecar": "62a3b43240d754c1927b29c510fb23146eb590a47cf7d49f9fb8971fef715ab9", "alt": "Two ways to report the cell count, one above the other on the same scale of trillions from 0 to 40. The upper way is a single sharp point at 37.2 trillion, labelled a false point: it claims a digit nobody knows. The lower way is a shaded band from about 20 to 40 trillion with a tick at 30 in the middle, labelled an honest range: a low, a middle and a high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -15,10 +15,10 @@ BARS = [
 
 
 @figure("f1-14-people-wild", size=(w(0.85), 2.3), aspect="auto",
-        alt="Three bars on one linear scale of carbon mass in gigatonnes. The tallest, livestock, reaches about"
-            " 0.1. The next, people, reaches about 0.06. The third, wild mammals, is a short stub at about 0.007,"
-            " about a tenth of the people bar. A caption reads among the mammals the wild are now a remnant, and"
-            " the mass has moved to people and their livestock.")
+        alt="Three bars on one scale of carbon mass. The longest, livestock, reaches about 0.1 gigatonnes. The"
+            " next, people, reaches about 0.06. The third, wild mammals, is a short stub at about 0.007, about a"
+            " tenth of the human bar and a fifteenth of the livestock bar. The picture shows people outweighing"
+            " wild mammals by about ten to one and livestock outweighing them by more still.")
 def people_wild(c):
     x0, x1 = 20, 92
     ybase = 8

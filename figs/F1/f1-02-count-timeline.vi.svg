@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.63pt" height="57.9pt" viewBox="0 0 319.63 57.9">
 <!-- figure f1-02-count-timeline from figs/F1/f1-02-count-timeline.py, function count_timeline; fig:f1-02-count-timeline -->
-<metadata id="m3-figure">{"name": "f1-02-count-timeline", "source": "figs/F1/f1-02-count-timeline.py", "function": "count_timeline", "labels": ["fig:f1-02-count-timeline"], "sha256": "93c109faf80942ac425be8fea4e8c01d314f917525b7556f40efa748335bf581", "sidecar": "ba072b463a280301edf76943c1a36ec350882b51951543257b74b4377a09b2be", "alt": "A line of time with three stops. The first stop is an old round guess of about ten to the fourteen cells, drawn faint with a question mark. The second stop, 2013, is a sharp point at 3.72 times ten to the thirteen. The third stop, 2016, is about 3 times ten to the thirteen with a small bracket of uncertainty."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-count-timeline", "source": "figs/F1/f1-02-count-timeline.py", "function": "count_timeline", "labels": ["fig:f1-02-count-timeline"], "sha256": "ebc1f6b97cdaadad544cd23aa3ab5e8bcd5275b5aba33eb8ba37e7462eab6018", "sidecar": "ba072b463a280301edf76943c1a36ec350882b51951543257b74b4377a09b2be", "alt": "A line of time from the 1900s to 2016, with the count of human cells written above each stop. An old guess near ten to the fourteenth, about one hundred trillion, sits as a faint point with a question mark. In 2013 a point at 3.72 times ten to the thirteenth, 37.2 trillion, is drawn sharp with no bar. In 2016 a point at 3 times ten to the thirteenth, 30 trillion, is drawn with a wide bracket above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

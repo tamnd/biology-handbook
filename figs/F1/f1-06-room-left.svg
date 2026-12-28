@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="251.34pt" height="191.1pt" viewBox="0 0 251.34 191.1">
 <!-- figure f1-06-room-left from figs/F1/f1-06-room-left.py, function room_left; fig:f1-06-room-left -->
-<metadata id="m3-figure">{"name": "f1-06-room-left", "source": "figs/F1/f1-06-room-left.py", "function": "room_left", "labels": ["fig:f1-06-room-left"], "sha256": "6457acb9d6af19608e108003e405ba9e7b0144b44636411632c89f683b196b8a", "alt": "A square drawn as a patch of cytoplasm, filled about a quarter full with rounded protein shapes and thin channels of water between them. Around one protein near the middle a dashed ring is drawn, larger than the protein, marking the excluded volume, the room closed to any new molecule because this protein is already there. A label reads about a quarter of the volume is full, and another points to the dashed ring and reads excluded volume."}</metadata>
+<metadata id="m3-figure">{"name": "f1-06-room-left", "source": "figs/F1/f1-06-room-left.py", "function": "room_left", "labels": ["fig:f1-06-room-left"], "sha256": "d119dfee37290ea7f673489a09d1b695c1a3b972a7a967a0654b42d71de7937b", "alt": "A square drawn as a patch of cytoplasm, filled about a quarter full with rounded protein shapes, with water between them. Around one protein near the middle a dashed ring is drawn, larger than the protein, marking the excluded volume, the room closed to any new molecule because this protein is already there. A label reads about a quarter of the volume is full, and another points to the dashed ring and reads excluded volume."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

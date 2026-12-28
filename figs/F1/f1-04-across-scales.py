@@ -19,13 +19,14 @@ CARD, GAP, STEP = 1.12, 0.26, 0.24          # inches: width of a card, space bet
 
 
 @figure("f1-04-across-scales", size=(w(1.0), 2.6), aspect="equal",
-        alt="Four stations along an arrow that climbs from left to right, one for each scale of life. The first, the"
-            " molecule, lists an amino acid at 110 daltons, the thermal energy 2.5 kilojoules per mole, and a ribosome"
-            " 20 nanometres across. The second, the cell, lists an Escherichia coli of one cubic micrometre, three"
-            " million proteins, and a doubling time of twenty minutes. The third, the body, lists thirty trillion"
-            " cells and a resting power of one hundred watts. The fourth, the planet, lists 550 gigatonnes of carbon"
-            " in all life. Arrows between the stations are labelled multiply, to show that a number at one scale is"
-            " reached by multiplying the numbers at the scale below.")
+        alt="Four cards in a row, each higher than the last, above an arrow that climbs from left to right, one"
+            " card for each scale of life. The first card, the molecule, lists an amino acid at 110 daltons, the"
+            " thermal energy 2.5 kilojoules per mole, and a ribosome 20 nanometres across. The second, the cell,"
+            " lists an Escherichia coli of one cubic micrometre, three million proteins, and a doubling time of"
+            " twenty minutes. The third, the body, lists thirty trillion cells and a resting power of one"
+            " hundred watts. The fourth, the planet, lists 550 gigatonnes of carbon in all life. Arrows between"
+            " the cards carry a multiplication sign, to show that a number at one scale is reached by"
+            " multiplying the numbers at the scale below.")
 def across_scales(c):
     # the unit of the canvas is one inch
     for i, (name, numbers) in enumerate(STATIONS):

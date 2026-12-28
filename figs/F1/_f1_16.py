@@ -45,3 +45,22 @@ def drawer(c, cx, cy, s=1.0):
     c.segment((cx - hw, cy), (cx + hw, cy), color="muted", width=0.7)
     c.point((cx, cy + 0.15 * s), color="ink", r=1.3)
     c.point((cx, cy - 0.15 * s), color="ink", r=1.3)
+
+
+def paper_with_chart(c, x, y, s):
+    """The primary paper: a sheet with one line of text and a small bar chart, the measurement."""
+    document(c, x, y, s=s, lines=1, fill=tint("ink", 0.9))
+    for k, h in enumerate((0.2, 0.42, 0.3)):
+        a = x + s * (-0.2 + 0.15 * k)
+        c.polygon([(a, y - 0.4 * s), (a + 0.1 * s, y - 0.4 * s), (a + 0.1 * s, y + (h - 0.4) * s), (a, y + (h - 0.4) * s)],
+                  color="ink", width=0.5, fill="ink")
+    c.segment((x - 0.28 * s, y - 0.4 * s), (x + 0.28 * s, y - 0.4 * s), color="ink", width=0.8)
+
+
+def table(c, x, y, s):
+    """A table: a plain grid of three rows and two columns."""
+    hw, hh = 0.42 * s, 0.56 * s
+    c.polygon([(x - hw, y - hh), (x + hw, y - hh), (x + hw, y + hh), (x - hw, y + hh)], color="ink", width=1.0, fill="white")
+    for k in (-1, 1):
+        c.segment((x - hw, y + k * hh / 3), (x + hw, y + k * hh / 3), color="muted", width=0.7)
+    c.segment((x, y - hh), (x, y + hh), color="muted", width=0.7)

@@ -17,10 +17,9 @@ ROWS = [
 
 @figure("f1-16-number-card", size=(w(0.85), 2.8), aspect="auto",
         alt="A single card headed one number, with a large figure near the top reading about 38 trillion"
-            " bacteria. Below it four labelled rows, each with a small marker. Method, a volume times a density."
-            " Organism, a reference man of 70 kilograms. Condition, the large intestine. Range, about a factor of"
-            " two. A source line at the foot names a 2016 paper. A measured number carries its method, its"
-            " organism, its condition and its range, and the source that holds all four.")
+            " bacteria. Below it four labelled rows. Method, a volume times a density. Organism, a reference man"
+            " of 70 kilograms. Condition, the large intestine. Range, about a factor of two. A source line at"
+            " the foot reads Sender, Fuchs and Milo, 2016.")
 def number_card(c):
     x0, x1 = 0.6, 7.4
     y0, y1 = 0.4, 8.6

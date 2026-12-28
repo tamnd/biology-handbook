@@ -17,14 +17,15 @@ XLAB = [r"1\,\mu\mathrm{m}", r"10\,\mu\mathrm{m}", r"100\,\mu\mathrm{m}", r"1\,\
 
 
 @figure("f1-08-time-vs-distance", size=(w(0.9), 3.2), aspect="auto",
-        alt="A chart with powers of ten on both axes. The horizontal axis is distance, from one micrometre to one"
-            " metre. The vertical axis is diffusion time, from a ten-thousandth of a second up to more than a thousand"
-            " years. A single straight line rises two steps for every one step across, the square law. Three points"
-            " are marked on the line: a bacterium at one micrometre and about half a millisecond; a body cell at"
-            " twenty micrometres and about a fifth of a second; and a nerve at one metre and about sixteen years."
-            " Marks on the time axis read one millisecond, one second, one hour, one day, one year and a thousand"
-            " years. A dashed line high up marks the region where diffusion is too slow and a cell must pump or push a"
-            " flow instead.")
+        alt="A chart with powers of ten on both axes. The horizontal axis is distance, from one micrometre to"
+            " one metre. The vertical axis is diffusion time, from a ten-thousandth of a second up to more than"
+            " a thousand years. A single straight line rises two steps for every one step across, the square"
+            " law. Three points are marked on the line: a bacterium at one micrometre and about half a"
+            " millisecond; a body cell at twenty micrometres and about a fifth of a second; and a nerve at one"
+            " metre and about sixteen years. A small corner under the line shows one step across and two steps"
+            " up. Marks on the time axis read one millisecond, one second, one hour, one day, one year and a"
+            " thousand years. A dashed line high up marks the region where diffusion is too slow and a cell must"
+            " pump or push a flow instead.")
 def time_vs_distance(c):
     # check the printed times
     assert abs(time_dir(1, D_SMALL) - 5e-4) < 1e-12

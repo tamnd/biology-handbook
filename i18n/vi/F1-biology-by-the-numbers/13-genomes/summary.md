@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F1-biology-by-the-numbers/13-genomes/summary.md
-source_hash: 37e95954
+source_hash: de2a3b03
 translator: agent:f1-ch13
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ reviewed_by: ""
 
 @fig:f1-13-summary đặt chương lên một hình.
 
-::: figure fig:f1-13-summary {fig=f1-13-summary width=0.8 alt="Bốn ô trong một hàng nối bằng các mũi tên, mỗi ô một bước đã làm từ chương. Ô đầu, kích thước, cho thấy một dải DNA và đọc khoảng 3,2 tỉ cặp base. Ô thứ hai, các gene, cho thấy vài khối đánh dấu trên dải và đọc khoảng 20000 gene, khoảng một phần trăm. Ô thứ ba, phép thử hành tây, cho thấy một hành tây cạnh một con người và đọc năm lần nhiều DNA hơn, cùng gene. Ô thứ tư, câu trả lời, cho thấy một dải phần lớn tô bóng với vài gene và đọc phần thừa là chất độn, không phải gene. Hình cho thấy hai con số giữ tách nhau, kích thước và số gene, mang từ một hệ gene người qua phép thử hành tây tới câu trả lời rằng DNA thừa là chất độn, không phải gene."}
+::: figure fig:f1-13-summary {fig=f1-13-summary width=1 alt="Bốn ô trong một hàng nối bằng các mũi tên, mỗi ô một bước đã làm từ chương. Ô đầu, kích thước, cho thấy một dải DNA và đọc khoảng 3,2 tỉ cặp base. Ô thứ hai, các gene, cho thấy vài khối đánh dấu trên dải và đọc khoảng 20000 gene, khoảng một phần trăm. Ô thứ ba, phép thử hành tây, cho thấy một hành tây cạnh một con người và đọc năm lần nhiều DNA hơn, cùng gene. Ô thứ tư, câu trả lời, cho thấy một dải phần lớn tô bóng với vài gene và đọc phần thừa là chất độn, không phải gene. Hình cho thấy hai con số giữ tách nhau, kích thước và số gene, mang từ một hệ gene người qua phép thử hành tây tới câu trả lời rằng DNA thừa là chất độn, không phải gene."}
 Chương trong một hình. Hai con số giữ tách nhau, kích thước hệ gene và số gene, mang qua bốn bước: kích thước, khoảng 3,2 tỉ cặp base; các gene, khoảng 20000 và khoảng một phần trăm của DNA; phép thử hành tây, năm lần nhiều DNA hơn nhưng cùng gene; và câu trả lời, rằng DNA thừa là chất độn, không phải gene. Che các câu trả lời và làm mỗi bước từ bước trước.
 :::
 

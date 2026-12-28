@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F1-biology-by-the-numbers/12-growth/summary.md
-source_hash: 636afa1f
+source_hash: d9f75e2a
 translator: agent:f1-ch12
 reviewed_by: ""
 ---

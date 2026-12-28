@@ -18,13 +18,14 @@ def crowd(c, x, y, n):
 
 
 @figure("f1-12-opening-plate", size=(w(1), 2.5), aspect="equal",
-        alt="On the left a single tiny bacterium, a small rod, labelled one cell, about one picogram. A row of"
-            " arrows marked doubling leads right, each step twice the last, past growing clusters of dots. On the"
-            " far right a globe labelled the mass of the Earth, about six times ten to the twenty-four kilograms. A"
-            " large label between them reads 132 doublings, about 44 hours. Below, a conical flask holds a thin"
-            " layer of liquid with a note that a real culture runs out of food at about forty doublings, far short"
-            " of the Earth. The picture shows that doubling is so fast on paper that one bacterium would outweigh"
-            " the Earth in under two days, and that food and room stop it long before.")
+        alt="On the left a single tiny bacterium, drawn as a small rod with a label that reads one cell, about"
+            " one picogram. A row of arrows marked doubling leads to the right, each step twice the last, and"
+            " the drawn cells grow into a dark crowd. On the far right a globe of the Earth, labelled the mass"
+            " of the Earth, about six times ten to the twenty-four kilograms. A large number between them reads"
+            " 132 doublings, about 44 hours. Below the row a flask holds a thin layer of cells with a line"
+            " marked the culture runs out of food at about forty doublings, far short of the Earth. The picture"
+            " shows that doubling is so fast on paper that a single bacterium would outweigh the Earth in under"
+            " two days, and that food, waste and space stop it long before.")
 def opening_plate(c):
     # the unit of the canvas is one inch; the row: one cell, doubling to the Earth
     bacterium(c, 0.33, 1.96, s=0.22)

@@ -7,10 +7,12 @@ from bhb.figlib import figure
 
 
 @figure("f1-10-food-to-power", size=(w(0.85), 1.35), aspect="equal",
-        alt="On the left a plate of food labelled two thousand kilocalories. An arrow leads right to a glowing bulb"
-            " labelled one hundred watts. Along the arrow a calculation reads two thousand kilocalories is about"
-            " eight point four million joules, divided by eighty-six thousand four hundred seconds, is about"
-            " ninety-seven watts. A day's food spread over the day is a steady output of about one hundred watts.")
+        alt="On the left a plate holds a day's food, labelled two thousand kilocalories. An arrow leads to the"
+            " right, where a bulb glows steadily, labelled one hundred watts. Along the arrow a short"
+            " calculation reads two thousand kilocalories equals about eight point four million joules, divided"
+            " by eighty-six thousand four hundred seconds in a day, equals about ninety-seven watts. The picture"
+            " shows that a whole day's food, spread evenly over the day, is the same as a steady output of about"
+            " one hundred watts.")
 def food_to_power(c):
     # the unit of the canvas is one inch
     plate(c, 0.55, 0.75, s=0.36)

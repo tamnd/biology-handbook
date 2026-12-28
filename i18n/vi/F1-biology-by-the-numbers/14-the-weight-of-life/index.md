@@ -1,12 +1,12 @@
 ---
 title: Trọng lượng của sự sống
 source: content/F1-biology-by-the-numbers/14-the-weight-of-life/index.md
-source_hash: 91089685
+source_hash: 4ed75cc9
 translator: agent:f1-ch14
 reviewed_by: ""
 ---
 
-::: figure fig:f1-14-opening-plate {fig=f1-14-opening-plate width=1 alt="Một hình vuông duy nhất đại diện cho toàn bộ sự sống trên Trái Đất, khoảng 550 gigatonne carbon, gần như lấp đầy bởi một khối lớn ghi thực vật, khoảng 450. Một dải mỏng bên cạnh chứa các vi sinh vật, vi khuẩn khoảng 70, với các lát nhỏ hơn cho nấm, cổ khuẩn và nguyên sinh. Ở góc xa một hình vuông tí hon, quá nhỏ để chứa nhãn của chính nó, được ghi động vật, khoảng 2, và một chấm bên trong nó ghi người. Một dòng chú thích đọc rằng thế giới sống theo trọng lượng chủ yếu là thực vật, động vật là một lát mỏng, và người là một chấm trong lát mỏng đó. Mọi con số là gigatonne carbon từ cuộc kiểm kê năm 2018."}
+::: figure fig:f1-14-opening-plate {fig=f1-14-opening-plate width=1 alt="Một hình vuông duy nhất đại diện cho toàn bộ sự sống trên Trái Đất, khoảng 550 gigatonne carbon, gần như lấp đầy bởi một khối lớn ghi thực vật, khoảng 450. Một dải mỏng bên cạnh chứa các vi sinh vật, vi khuẩn khoảng 70, với các lát nhỏ hơn cho nấm, cổ khuẩn và nguyên sinh. Ở góc xa một hình vuông tí hon, quá nhỏ để chứa nhãn của chính nó, được ghi động vật, khoảng 2, và một chấm bên trong nó ghi người. Mọi con số là gigatonne carbon từ cuộc kiểm kê năm 2018."}
 Thế giới sống cân theo carbon. Một hình vuông đại diện cho toàn bộ sự sống, khoảng 550 gigatonne carbon. Thực vật lấp đầy phần lớn nó, khoảng 450. Các vi sinh vật, dẫn đầu là vi khuẩn ở khoảng 70, giữ phần lớn phần còn lại. Mọi động vật cộng lại khoảng 2, một lát mỏng ở góc, và người là một chấm trong lát mỏng đó. Các con số từ cuộc kiểm kê của Bar-On, Phillips và Milo [@baron2018].
 :::
 

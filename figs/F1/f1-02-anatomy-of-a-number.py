@@ -7,9 +7,10 @@ from bhb.figlib import figure
 
 
 @figure("f1-02-anatomy-of-a-number", size=(w(0.75), 1.5), aspect="equal",
-        alt="The number 3 times ten to the thirteen taken apart. A brace under the 3 marks it as the coefficient, the"
-            " digits we trust. A brace under ten to the thirteen marks it as the power of ten, which gives the size."
-            " An arrow points to the exponent 13, named the order of magnitude.")
+        alt="The number three times ten to the thirteenth drawn large and taken apart by two braces. A brace"
+            " under the 3 is labelled the coefficient: the digits we trust. A brace under the ten to the"
+            " thirteenth is labelled the power of ten: how large the number is, its order of magnitude. An arrow"
+            " points to the exponent 13 and names it the order of magnitude.")
 def anatomy(c):
     # the unit of the canvas is one inch
     a, b = 0.5, 2.0            # the middle of the two parts

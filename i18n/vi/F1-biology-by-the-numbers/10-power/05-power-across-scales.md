@@ -1,7 +1,7 @@
 ---
 title: Công suất qua các thang
 source: content/F1-biology-by-the-numbers/10-power/05-power-across-scales.md
-source_hash: e26bd819
+source_hash: f1068646
 translator: agent:f1-ch10
 reviewed_by: ""
 ---

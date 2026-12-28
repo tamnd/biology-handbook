@@ -1,7 +1,7 @@
 ---
 title: Thực vật thắng
 source: content/F1-biology-by-the-numbers/14-the-weight-of-life/02-the-plants-win.md
-source_hash: f4f9ee9d
+source_hash: 74f2931f
 translator: agent:f1-ch14
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ khoảng 82 phần trăm, bốn phần năm của tất cả carbon trong sự s
 
 @fig:f1-14-biomass-tree đặt khối thực vật bên cạnh tất cả các khối khác, để mắt có thể nắm cả cuộc kiểm kê cùng lúc. Khối thực vật lấp phần lớn khung. Vi khuẩn làm khối lớn tiếp theo, thấp hơn thực vật nhiều. Nấm, cổ khuẩn và nguyên sinh làm những khối còn nhỏ hơn, và động vật là một lát mỏng ở góc, quá nhỏ để chia bằng mắt. Các mục theo sau lấy những khối nhỏ hơn đó lần lượt.
 
-::: figure fig:f1-14-biomass-tree {fig=f1-14-biomass-tree width=1 alt="Một hình vuông lớn chia thành các khối theo diện tích, mỗi khối một giới sự sống và diện tích của nó là phần sinh khối của nó. Một khối khổng lồ, khoảng bốn phần năm hình vuông, ghi thực vật, 450 gigatonne carbon. Một khối nhỏ hơn ghi vi khuẩn, 70. Ba khối nhỏ ghi nấm, 12, cổ khuẩn, 7, và nguyên sinh, 4. Một lát mỏng tí hon ở một góc ghi động vật, 2, với một ghi chú rằng người là một phần nhỏ ngay cả của đó. Một dòng chú thích đọc rằng cả thế giới sống theo trọng lượng, vẽ thành các diện tích, chủ yếu là thực vật. Bức tranh cho thấy thực vật thống trị, vi sinh vật thứ hai, và động vật một lát mỏng ở góc."}
+::: figure fig:f1-14-biomass-tree {fig=f1-14-biomass-tree width=1 alt="Một hình vuông lớn chia thành các khối theo diện tích, mỗi khối một giới sự sống và diện tích của nó là phần sinh khối của nó. Một khối khổng lồ, khoảng bốn phần năm hình vuông, ghi thực vật, 450 gigatonne carbon. Một khối nhỏ hơn ghi vi khuẩn, 70. Ba khối nhỏ ghi nấm, 12, cổ khuẩn, 7, và nguyên sinh, 4. Một lát mỏng tí hon ở một góc ghi động vật, 2, với một ghi chú rằng người là một phần nhỏ ngay cả của đó. Bức tranh cho thấy thực vật thống trị, vi sinh vật thứ hai, và động vật một lát mỏng ở góc."}
 Cả cuộc kiểm kê vẽ thành các diện tích, diện tích mỗi giới là sinh khối của nó tính bằng gigatonne carbon. Thực vật lấp khoảng bốn phần năm hình vuông. Vi khuẩn làm khối tiếp theo, rồi nấm, cổ khuẩn và nguyên sinh, mỗi khối nhỏ hơn nhiều. Mọi động vật cộng lại là lát mỏng ở góc. Thế giới sống theo trọng lượng là một thế giới của thực vật, với vi sinh vật thứ hai và động vật một viền ở mép. Các con số từ [@baron2018].
 :::
 

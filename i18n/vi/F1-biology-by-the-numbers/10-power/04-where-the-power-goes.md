@@ -1,7 +1,7 @@
 ---
 title: Công suất đi về đâu
 source: content/F1-biology-by-the-numbers/10-power/04-where-the-power-goes.md
-source_hash: 7406c5c3
+source_hash: fff89ff3
 translator: agent:f1-ch10
 reviewed_by: ""
 ---

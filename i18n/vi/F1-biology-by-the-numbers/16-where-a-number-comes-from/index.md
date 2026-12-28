@@ -1,12 +1,12 @@
 ---
 title: Một con số đến từ đâu
 source: content/F1-biology-by-the-numbers/16-where-a-number-comes-from/index.md
-source_hash: d9d196c9
+source_hash: dec85c38
 translator: agent:f1-ch16
 reviewed_by: ""
 ---
 
-::: figure fig:f1-16-opening-plate {fig=f1-16-opening-plate width=1 alt="Hai tấm thẻ cạnh nhau. Thẻ trái, đề một con số có nhà, mang một con số, khoảng 38 nghìn tỉ vi khuẩn, và bốn dòng bên dưới: phương pháp, một thể tích nhân một mật độ; sinh vật, một người tham chiếu 70 kilôgam; điều kiện, ruột già; biên độ, khoảng hai lần. Một dòng nguồn ở chân đọc Sender, Fuchs và Milo, 2016. Thẻ phải, đề một con số không nhà, mang một con số, mười trên một, trôi nổi một mình, với bốn dòng để trống và dòng nguồn ghi một dấu hỏi. Một dòng chú thích đọc rằng một con số có phương pháp, sinh vật, điều kiện và nguồn của nó thì kiểm được, còn một con số không có chúng là một tin đồn."}
+::: figure fig:f1-16-opening-plate {fig=f1-16-opening-plate width=1 alt="Hai tấm thẻ cạnh nhau. Thẻ trái, đề một con số có nhà, mang một con số, khoảng 38 nghìn tỉ vi khuẩn, và bốn dòng bên dưới: phương pháp, một thể tích nhân một mật độ; sinh vật, một người tham chiếu 70 kilôgam; điều kiện, ruột già; biên độ, khoảng hai lần. Một dòng nguồn ở chân đọc Sender, Fuchs và Milo, 2016. Thẻ phải, đề một con số không nhà, mang một con số, mười trên một, trôi nổi một mình, với bốn dòng để trống và dòng nguồn ghi một dấu hỏi."}
 Một con số có nhà và một con số không nhà. Thẻ trái mang một con số bạn kiểm được: nó nêu tên phương pháp, sinh vật, điều kiện và biên độ, và nó nêu tên bài báo đã đo nó trước nhất. Thẻ phải mang một con số trần đã mất hết những thứ đó, một con số được truyền tay đến khi không ai nói được nó từ đâu ra. Chương này nói về sự khác biệt, và về cách biến thẻ thứ hai thành thẻ thứ nhất.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F1-biology-by-the-numbers/10-power/summary.md
-source_hash: af22ddd3
+source_hash: bb981ffa
 translator: agent:f1-ch10
 reviewed_by: ""
 ---

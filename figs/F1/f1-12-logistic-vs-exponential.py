@@ -15,13 +15,13 @@ RATE = 0.09
 
 
 @figure("f1-12-logistic-vs-exponential", size=(w(0.85), 2.4), aspect="equal",
-        alt="A chart of number of cells against time, with two curves from the same start at bottom left. One"
-            " curve, labelled exponential, the paper answer, rises ever more steeply and runs off the top of the"
-            " chart with an upward arrow. The other, labelled logistic, a real culture, follows the first closely"
-            " at the start, then bends over and flattens into a level line near the top, at a dashed horizontal"
-            " line marked carrying capacity. A note where the two part reads food runs short, waste builds up. The"
-            " picture shows that real growth tracks the runaway curve only at the start and then levels off at a"
-            " ceiling set by food and room.")
+        alt="A chart of number of cells against time, with two curves from the same start at the bottom left."
+            " One curve, labelled exponential, the paper answer, rises ever more steeply and runs off the top of"
+            " the chart. The other curve, labelled logistic, the real culture, follows the first closely at the"
+            " start, then bends over and flattens into a level line near the top, marked carrying capacity with"
+            " a dashed horizontal line. An arrow marks where the two curves part, labelled food runs short,"
+            " waste builds up. The picture shows that real growth tracks the runaway curve only at the start and"
+            " then levels off at a ceiling set by food and room.")
 def logistic_vs_exponential(c):
     # the unit of the canvas is one inch
     x0, x1, yb, yt = 0.12, 4.4, 0.32, 2.05

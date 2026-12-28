@@ -12,12 +12,13 @@ BANDS = [(2.1, "grams", "a mass on a balance"), (1.05, "moles", "an amount of su
 
 
 @figure("f1-05-counting-bridge", size=(w(0.8), 2.8), aspect="equal",
-        alt="A bridge with three rungs drawn as three stacked bands joined by arrows that point both ways. The top"
-            " band is labelled grams, a mass you read off a balance. The middle band is labelled moles, the amount of"
-            " substance. The bottom band is labelled molecules, the count. The arrow from grams to moles is labelled"
-            " divide by the molar mass. The arrow from moles to molecules is labelled times Avogadro's number. The two"
-            " arrows run both ways, so the bridge is crossed in either direction. The picture shows that a mass becomes"
-            " a count, and a count becomes a mass, through the mole.")
+        alt="A bridge with three rungs drawn as three stacked bands joined by arrows that point both ways. The"
+            " top band is labelled grams, a mass you read off a balance. The middle band is labelled moles, the"
+            " amount of substance. The bottom band is labelled molecules, the count. The arrow from grams to"
+            " moles is labelled divide by the molar mass. The arrow from moles to molecules is labelled times"
+            " Avogadro's number. The arrows back are labelled times the molar mass and divide by Avogadro's"
+            " number, so the bridge is crossed in either direction. The picture shows that a mass becomes a"
+            " count, and a count becomes a mass, through the mole.")
 def counting_bridge(c):
     # the unit of the canvas is one inch
     for y, title, sub in BANDS:

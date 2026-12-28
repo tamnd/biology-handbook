@@ -15,11 +15,12 @@ BY_MASS = [("red blood cells, 3 per cent", "", 3, 0.5), ("muscle,", "40 per cent
 
 
 @figure("f1-11-human-cells", size=(w(0.95), 2.35), aspect="equal",
-        alt="Two stacked bars for a reference man. The left bar, by number, is almost all one shade, red blood cells"
-            " at about eighty-four per cent, with a small block for all other cells on top. The right bar, by mass,"
-            " is the reverse: a large block of muscle, then fat, then bone and the rest, with red blood cells only a"
-            " few per cent at the bottom. Red blood cells rule the body by number but are a small part of it by"
-            " weight, while muscle rules by weight but is almost absent by number.")
+        alt="Two stacked bars for a reference man. The left bar, labelled by number, is almost all one shade,"
+            " red blood cells at about eighty-four per cent, with one smaller block at the top for all other"
+            " cells. The right bar, labelled by mass, is almost the reverse: a large block of muscle, then fat,"
+            " then bone and the rest, with red blood cells now only a few per cent at the bottom. The picture"
+            " shows that red blood cells rule the body by number but are a small part of it by weight, while"
+            " muscle rules by weight but is almost absent by number.")
 def human_cells(c):
     # the unit of the canvas is one inch
     for xl, segments, title in ((0.25, BY_NUMBER, "by number"), (2.7, BY_MASS, "by mass")):

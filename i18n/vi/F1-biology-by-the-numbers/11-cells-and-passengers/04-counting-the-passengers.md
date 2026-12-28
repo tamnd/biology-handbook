@@ -1,7 +1,7 @@
 ---
 title: Đếm các hành khách
 source: content/F1-biology-by-the-numbers/11-cells-and-passengers/04-counting-the-passengers.md
-source_hash: b9651985
+source_hash: 0a1df1e2
 translator: agent:f1-ch11
 reviewed_by: ""
 ---

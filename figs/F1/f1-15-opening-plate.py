@@ -1,5 +1,4 @@
 """F1, Chapter 15, fig:opening-plate. The mouse and the elephant set by their pace: the small animal with a fast
-
 heart and a short life, the large one with a slow heart and a long life, yet each heart beats about the same number
 of times in a whole life.
 """
@@ -8,30 +7,25 @@ from _f1_15 import CODE, elephant, heart, mouse, trace, w  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f1-15-opening-plate", size=(w(1), 3.1), aspect="auto",
-        alt="A mouse on the left drawn small and an elephant on the right drawn large. Above the mouse a fast"
-            " flutter trace and the words heart about 600 a minute, lives about 2 years. Above the elephant a slow"
-            " wide trace and the words heart about 30 a minute, lives about 65 years. A band across the middle reads"
-            " each heart beats about one thousand million times in a life, whatever the size. The small animal lives"
-            " fast and dies young, the large one lives slow and long, and the count of heartbeats comes out the"
-            " same.")
+@figure("f1-15-opening-plate", size=(w(1), 2.5), aspect="equal",
+        alt="A mouse on the left and an elephant on the right, drawn small and large. Above the mouse is a"
+            " pulse line with forty close spikes, and below it the words heart about 600 a minute, lives about 2"
+            " years. Above the elephant is a pulse line with two spikes for the same four seconds, and below it"
+            " the words heart about 30 a minute, lives about 65 years. Between them is a heart, with the words"
+            " about one thousand million beats in a life.")
 def opening_plate(c):
-    # Mouse, small, on the left.
-    mouse(c, 1.6, 2.1, s=1.0)
-    trace(c, 0.7, 2.5, 3.5, fast=True)
-    c.text((1.6, 1.1), "mouse", pos="center", size="footnotesize")
-    c.text((1.6, 0.65), "heart about 600 a minute", pos="center", size="footnotesize", color="mutedtext")
-    c.text((1.6, 0.25), "lives about 2 years", pos="center", size="footnotesize", color="mutedtext")
-
-    # Elephant, large, on the right.
-    elephant(c, 6.9, 2.1, s=1.3)
-    trace(c, 5.9, 8.4, 3.5, fast=False)
-    c.text((6.9, 1.0), "elephant", pos="center", size="footnotesize")
-    c.text((6.9, 0.55), "heart about 30 a minute", pos="center", size="footnotesize", color="mutedtext")
-    c.text((6.9, 0.15), "lives about 65 years", pos="center", size="footnotesize", color="mutedtext")
-
-    # The band that ties them.
-    heart(c, 4.25, 3.5, s=0.9)
-    c.text((4.25, 2.75), "about one", pos="center", size="footnotesize")
-    c.text((4.25, 2.4), "thousand million", pos="center", size="footnotesize")
-    c.text((4.25, 2.05), "beats in a life", pos="center", size="footnotesize", color="mutedtext")
+    # the unit of the canvas is one inch
+    trace(c, 0.05, 1.65, 2.25, 40)
+    trace(c, 3.6, 5.2, 2.25, 2)
+    c.text((2.62, 2.32), "\\strut the same four seconds", pos="center", size="footnotesize", color="mutedtext")
+    mouse(c, 0.95, 0.75, 0.62)
+    elephant(c, 4.3, 0.75, 1.15)
+    for x, lines in ((0.85, ("mouse", "heart about 600 a minute", "lives about 2 years")),
+                     (4.4, ("elephant", "heart about 30 a minute", "lives about 65 years"))):
+        for k, words in enumerate(lines):
+            c.text((x, 0.54 - 0.18 * k), "\\strut " + words, pos="center", size="footnotesize",
+                   color="mutedtext" if k else "ink")
+    # what ties them
+    heart(c, 2.55, 1.72, s=0.75)
+    for k, words in enumerate(("about one", "thousand million", "beats in a life")):
+        c.text((2.55, 1.3 - 0.18 * k), "\\strut " + words, pos="center", size="footnotesize")

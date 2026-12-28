@@ -2,7 +2,7 @@
 title: The weight of life
 ---
 
-::: figure fig:f1-14-opening-plate {fig=f1-14-opening-plate width=1 alt="A single square stands for all the life on Earth, about 550 gigatonnes of carbon, filled almost entirely by one large block marked plants, about 450. A thin strip at the side holds the microbes, bacteria about 70, with smaller slivers for fungi, archaea and protists. At the far corner a tiny square, too small to hold its own label, is marked animals, about 2, and a dot inside it marks people. A caption reads the living world by weight is mostly plants, the animals are a sliver, and people are a dot within the sliver. All figures are gigatonnes of carbon from the census of 2018."}
+::: figure fig:f1-14-opening-plate {fig=f1-14-opening-plate width=1 alt="A single square stands for all the life on Earth, about 550 gigatonnes of carbon, filled almost entirely by one large block marked plants, about 450. A thin strip at the side holds the microbes, bacteria about 70, with smaller slivers for fungi, archaea and protists. At the far corner a tiny square, too small to hold its own label, is marked animals, about 2, and a dot inside it marks people. All figures are gigatonnes of carbon from the census of 2018."}
 The living world weighed in carbon. One square stands for all life, about 550 gigatonnes of carbon. Plants fill most of it, about 450. The microbes, led by the bacteria at about 70, hold most of the rest. All animals together are about 2, a sliver in the corner, and people are a dot inside that sliver. Figures from the census of Bar-On, Phillips and Milo [@baron2018].
 :::
 

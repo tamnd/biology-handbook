@@ -35,11 +35,12 @@ def walk(radius, blocks, seed):
 
 
 @figure("f1-06-crowd-path", size=(w(0.9), 2.7), panels=2, cols=2, aspect="equal",
-        alt="Two panels at the same scale, each with a crooked random-walk path starting at a dot. The left panel,"
-            " marked water, has an open path that wanders far from the start across clear space. The right panel,"
-            " marked the inside of a cell, has the same number of steps but the path is boxed in by many grey protein"
-            " shapes and stays close to the start. A second, finer path on the right, marked a small molecule,"
-            " threads through the gaps and reaches much further than the large one.")
+        alt="Two panels at the same scale, each with a crooked random-walk path starting at a dot. The left"
+            " panel, marked water, has an open path that wanders far from the start across clear space. The"
+            " right panel, marked the inside of a cell, has the same number of steps but the path is boxed in by"
+            " many grey protein shapes and stays close to the start. A second path on the right, in another"
+            " colour, marked a small molecule, threads through the gaps and reaches much further than the large"
+            " one.")
 def crowd_path(*ps):
     for c in ps:
         c.rounded_rect(0, 0, SIDE, SIDE, 0.5, color="ink", width=1.2, fill="white")

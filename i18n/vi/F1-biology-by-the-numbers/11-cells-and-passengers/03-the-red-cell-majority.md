@@ -1,7 +1,7 @@
 ---
 title: Đa số hồng cầu
 source: content/F1-biology-by-the-numbers/11-cells-and-passengers/03-the-red-cell-majority.md
-source_hash: 53fd33a1
+source_hash: 223e5bfd
 translator: agent:f1-ch11
 reviewed_by: ""
 ---

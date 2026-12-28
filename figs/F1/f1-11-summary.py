@@ -15,9 +15,14 @@ BOXES = [(0.62, "your cells", ("$\\approx$ 30 trillion", "human cells")),
 
 
 @figure("f1-11-summary", size=(w(1), 1.95), aspect="equal",
-        alt="Four panels on one card. The first reads about 30 trillion, your own cells. The second reads about 84"
-            " per cent, red blood cells. The third reads about 38 trillion, bacteria, almost all in the colon. The"
-            " fourth reads about 1.3 to one, bacteria to your cells. These are the four numbers of the chapter.")
+        alt="Four panels in a row joined by arrows, each a worked step from the chapter. The first panel, your"
+            " cells, shows a stack of thirty blocks and reads about thirty trillion human cells. The second, the"
+            " red majority, shades about twenty-five of those blocks and reads eighty-four per cent red blood"
+            " cells. The third, the passengers, shows a body with the colon shaded and reads about thirty-eight"
+            " trillion bacteria, almost all in the colon. The fourth, the ratio, shows a balance with two"
+            " near-equal pans and reads about one point three to one, close to one. The picture carries one"
+            " lesson from your own cells to the ratio: two honest counts of the same order give a ratio of about"
+            " one, not ten.")
 def summary(c):
     # the unit of the canvas is one inch
     for x, title, lines in BOXES:

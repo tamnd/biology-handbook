@@ -7,11 +7,11 @@ from bhb.figlib import figure
 
 
 @figure("f1-02-page-stack", size=(w(0.8), 2.4), aspect="equal",
-        alt="The block of pages of a closed book lying flat, drawn as many thin lines, with a ruler marked in"
-            " millimetres held upright against its edge. The ruler runs from 0 at the foot of the block to 25"
-            " millimetres at its top. A brace spans the block and is labelled the height of the stack. An arrow"
-            " points up from the block to one thin sheet lifted off the top, with the rule that one sheet equals"
-            " the stack height divided by the number of sheets.")
+        alt="The block of pages of a closed book lying flat, drawn as many thin lines, with a ruler held"
+            " upright against its edge. A brace spans the block of pages and is labelled the height of the"
+            " stack. An arrow points up from the stack to a single thin sheet lifted off the top, labelled one"
+            " sheet equals the stack height divided by the number of sheets. The ruler reads about 25"
+            " millimetres for the stack.")
 def page_stack(c):
     # the unit of the canvas is one inch; 25 mm of the stack are 1.5 of them
     high, wide = 1.5, 1.9

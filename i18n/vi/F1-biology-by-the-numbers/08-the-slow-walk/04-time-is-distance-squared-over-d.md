@@ -1,7 +1,7 @@
 ---
 title: Thời gian là khoảng cách bình phương chia D
 source: content/F1-biology-by-the-numbers/08-the-slow-walk/04-time-is-distance-squared-over-d.md
-source_hash: 0c5f4faf
+source_hash: 17c6f815
 translator: agent:f1-ch08
 reviewed_by: ""
 ---

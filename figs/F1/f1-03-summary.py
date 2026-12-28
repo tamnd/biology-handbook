@@ -8,13 +8,14 @@ from bhb.figlib import figure
 
 
 @figure("f1-03-summary", size=(w(0.9), 3.3), aspect="equal",
-        alt="The envelope method shown as a chain of four steps across the page. Step one, split: one box labelled"
-            " leaves on a tree branches into four smaller boxes, leaves per twig, twigs per branch, branches per limb,"
-            " limbs per tree. Step two, bracket: each small box gets a low and a high value, such as 20 and 80. Step"
-            " three, geometric mean: each bracket collapses to its geometric mean, the square root of low times high,"
-            " giving 40, 20, 20, 6. Step four, multiply: the four means multiply to about ten to the fifth leaves,"
-            " written with a range from six thousand to two million below it. A curved arrow labelled check from a"
-            " second direction loops back from the answer to a small leaf-area sketch.")
+        alt="The envelope method shown as a chain of four steps across the page. Step one, split: one box"
+            " labelled leaves on a tree branches into four smaller boxes, leaves per twig, twigs per branch,"
+            " branches per limb, limbs per tree. Step two, bracket: each small box gets a low and a high value,"
+            " such as 20 and 80. Step three, geometric mean: each bracket collapses to its geometric mean, the"
+            " square root of low times high, giving 40, 20, 20, 6. Step four, multiply: the four means multiply"
+            " to about ten to the fifth leaves, written with a range from six thousand to one and a half million"
+            " below it. A curved arrow labelled check from a second direction loops back from the answer to a"
+            " small sketch of a tree with leaves on the ground under it.")
 def summary(c):
     # the unit of the canvas is one inch
     for x, words in ((0.72, "1. split"), (1.88, "2. bracket"), (2.92, "3. geometric mean"), (4.1, "4. multiply")):

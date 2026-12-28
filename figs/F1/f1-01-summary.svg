@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="242.66pt" height="236.27pt" viewBox="0 0 242.66 236.27">
 <!-- figure f1-01-summary from figs/F1/f1-01-summary.py, function summary; fig:f1-01-summary -->
-<metadata id="m3-figure">{"name": "f1-01-summary", "source": "figs/F1/f1-01-summary.py", "function": "summary", "labels": ["fig:f1-01-summary"], "sha256": "d68304a18fd5fe8445721389ce59a540efdef16fa9cdff474a51f932f3d1e850", "alt": "A ladder of sizes in powers of ten from 0.1 nanometre to 100 metres. Four points are marked: a water molecule near the bottom, an Escherichia coli cell, a person and a blue whale near the top. A tall bracket beside the ladder runs from the water molecule to the blue whale and is labelled about eleven factors of ten. A dashed line at about a tenth of a millimetre marks where the unaided eye gives out: everything below it needs a lens."}</metadata>
+<metadata id="m3-figure">{"name": "f1-01-summary", "source": "figs/F1/f1-01-summary.py", "function": "summary", "labels": ["fig:f1-01-summary"], "sha256": "44054e10ed14766690f2c1fc98a3ed3e33bcb3c5a985fdf691a99fdde2e5b8de", "alt": "A ladder of sizes in powers of ten from 0.1 nanometre to 100 metres, marked in decades. Four points are labelled: a water molecule near the bottom, an Escherichia coli cell, a person, and a blue whale near the top. A tall bracket beside the ladder runs from the water molecule to the blue whale and reads about eleven factors of ten. A dashed line near a tenth of a millimetre marks where the unaided eye gives out; everything below it needs a lens."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

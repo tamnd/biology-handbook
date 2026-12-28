@@ -7,10 +7,11 @@ from bhb.figlib import figure
 
 
 @figure("f1-02-count-timeline", size=(w(0.85), 1.2), aspect="equal",
-        alt="A line of time with three stops. The first stop is an old round guess of about ten to the fourteen"
-            " cells, drawn faint with a question mark. The second stop, 2013, is a sharp point at 3.72 times ten to"
-            " the thirteen. The third stop, 2016, is about 3 times ten to the thirteen with a small bracket of"
-            " uncertainty.")
+        alt="A line of time from the 1900s to 2016, with the count of human cells written above each stop. An"
+            " old guess near ten to the fourteenth, about one hundred trillion, sits as a faint point with a"
+            " question mark. In 2013 a point at 3.72 times ten to the thirteenth, 37.2 trillion, is drawn sharp"
+            " with no bar. In 2016 a point at 3 times ten to the thirteenth, 30 trillion, is drawn with a wide"
+            " bracket above it.")
 def count_timeline(c):
     # the unit of the canvas is one inch
     c.segment((0.0, 0), (4.35, 0), width=1.0, arrow="->")

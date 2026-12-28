@@ -2,7 +2,7 @@
 title: Size and pace
 ---
 
-::: figure fig:f1-15-opening-plate {fig=f1-15-opening-plate width=1 alt="A mouse on the left and an elephant on the right, drawn small and large. Above the mouse a fast flutter line and the words heart about 600 a minute, lives about 2 years. Above the elephant a slow wide line and the words heart about 30 a minute, lives about 65 years. Between them a label reads each heart beats about one thousand million times in a life, whatever the size. A caption reads the small animal lives fast and dies young, the large one lives slow and long, and the count of heartbeats comes out about the same."}
+::: figure fig:f1-15-opening-plate {fig=f1-15-opening-plate width=1 alt="A mouse on the left and an elephant on the right, drawn small and large. Above the mouse is a pulse line with forty close spikes, and below it the words heart about 600 a minute, lives about 2 years. Above the elephant is a pulse line with two spikes for the same four seconds, and below it the words heart about 30 a minute, lives about 65 years. Between them is a heart, with the words about one thousand million beats in a life."}
 The mouse and the elephant, set by their pace. The mouse burns fast for its weight, its heart races at about 600 beats a minute, and it lives about two years. The elephant burns slow for its weight, its heart idles at about 30 beats a minute, and it lives about sixty-five years. The pace runs in step with the size. Yet the two hearts beat about the same number of times, close to one thousand million, over a whole life.
 :::
 

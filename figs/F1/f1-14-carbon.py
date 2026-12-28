@@ -8,25 +8,25 @@ from bhb.figlib import figure, tint
 
 
 @figure("f1-14-carbon", size=(w(0.9), 2.3), aspect="auto",
-        alt="Three bars for the same organism, each shorter than the last. The top bar, wet mass, is longest and"
-            " shaded mostly as water with a thin solid part at the left. The middle bar, dry mass, is the solid"
-            " part alone, about a fifth as long. The bottom bar, carbon, is about half the dry bar. Arrows link"
-            " them, labelled drive off the water and then keep only the carbon. A caption reads biomass is weighed"
-            " as carbon so a tree, a fish and a bacterium can be added on one scale.")
+        alt="Three stacked bars for the same organism, a fish, each shorter than the last. The top bar, wet"
+            " mass, is longest and is mostly water, with a small shaded solid part. The middle bar, dry mass, is"
+            " the solid part alone, about a fifth as long. The bottom bar, carbon, is about half the dry bar."
+            " Arrows link them, labelled drive off the water and then keep only the carbon.")
 def carbon(c):
     x0 = 3.2
     full = 9.0
     bars = [("wet mass", 1.0, 5.4), ("dry mass", 0.2, 3.4), ("carbon", 0.1, 1.4)]
     h = 0.75
     for name, frac, y in bars:
-        c.rounded_rect(x0, y - h / 2, x0 + full * frac, y + h / 2, 0.06, color="ink", width=1.0, fill="white")
+        c.rounded_rect(x0, y - h / 2, x0 + full * frac, y + h / 2, 0.06, color="ink", width=1.0,
+                       fill=tint("ink", 0.85) if name == "dry mass" else "white")
         c.text((x0 - 0.3, y), name, pos="left", size="footnotesize")
     # Wet mass split into a solid part and a water part.
     c.rounded_rect(x0, 5.4 - h / 2, x0 + full * 0.2, 5.4 + h / 2, 0.06, color="ink", width=1.0,
                    fill=tint("ink", 0.85))
     c.text((x0 + full * 0.58, 5.4), "water", pos="center", size="footnotesize", color="mutedtext")
     c.text((x0 + full * 0.1, 5.4 + 0.72), "solid", pos="center", size="footnotesize", color="mutedtext")
-    # Carbon shaded in the dry bar.
+    # The carbon, shaded darker.
     c.rounded_rect(x0, 1.4 - h / 2, x0 + full * 0.1, 1.4 + h / 2, 0.06, color="ink", width=1.0,
                    fill=tint("ink", 0.7))
     # Arrows between the bars.

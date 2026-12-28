@@ -7,9 +7,10 @@ from bhb.figlib import figure
 
 
 @figure("f1-02-opening-plate", size=(w(1), 1.8), aspect="equal",
-        alt="A number line of the count of cells in one human body, in trillions, from 20 to 40. The reading of 2013"
-            " is a single sharp point at 37.2 trillion with no bar around it. The reading of 2016 is a point at 30"
-            " trillion with a wide bracket across it, from about 20 to about 40, marked give or take.")
+        alt="A number line of the count of cells in one human body, running from 20 trillion to 40 trillion."
+            " Two readings sit on it. The first, from 2013, is a single sharp point at 37.2 trillion, with no"
+            " bar around it. The second, from 2016, is a point at 30 trillion, below the line, with a wide"
+            " bracket across it, from about 20 to about 40 trillion, marked give or take.")
 def opening_plate(c):
     def X(v):                  # the unit of the canvas is one inch
         return 0.25 * (v - 20)

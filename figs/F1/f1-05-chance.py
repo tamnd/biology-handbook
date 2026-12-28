@@ -36,12 +36,13 @@ def field(c, x0, y0, counts, title):
 
 
 @figure("f1-05-chance", size=(w(0.85), 3.0), aspect="equal",
-        alt="Two fields of cells side by side, each a grid of small rounded boxes standing for cells, with dots inside"
-            " for molecules. On the left, an average of one copy each: the boxes differ, some empty, some with one"
-            " dot, a few with two or three, so the field looks ragged. A label reads average one copy, about a third"
-            " empty. On the right, a large average: every box holds a dense, near-equal spray of dots, so the field"
-            " looks uniform. A label reads large average, every cell alike. The picture shows that a small count"
-            " scatters from cell to cell while a large count looks the same everywhere.")
+        alt="Two fields of cells side by side, each a grid of sixteen small rounded boxes standing for cells,"
+            " with dots inside for molecules. On the left, an average of one copy each: the boxes differ, some"
+            " empty, some with one dot, a few with two or three, so the field looks ragged. A label reads"
+            " average one copy, about a third empty. On the right, a large average: every box holds a dense,"
+            " near-equal spray of dots, so the field looks uniform. A label reads large average, every cell"
+            " alike. The picture shows that a small count scatters from cell to cell while a large count looks"
+            " the same everywhere.")
 def chance(c):
     y0 = 0.9
     field(c, 0.2, y0, LEFT_COUNTS, "average one copy")

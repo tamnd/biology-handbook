@@ -1,7 +1,7 @@
 ---
 title: Tốc độ chế tạo
 source: content/F1-biology-by-the-numbers/09-the-speed-of-making/index.md
-source_hash: e10bdf5f
+source_hash: e52b8745
 translator: agent:f1-ch09
 reviewed_by: ""
 ---

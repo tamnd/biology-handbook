@@ -14,12 +14,12 @@ BOXES = [(0.62, "the rule", ("double $n$ times:", "multiply by $2^n$")), (1.97, 
 
 
 @figure("f1-12-summary", size=(w(1), 1.95), aspect="equal",
-        alt="Four boxes left to right joined by arrows. The first, the rule, reads number equals start times two"
-            " to the n. The second, the question, shows a bacterium and a globe and reads one cell to the mass of"
-            " the Earth. The third, the sum, reads 132 doublings equals about 44 hours. The fourth, the limit,"
-            " shows an S-shaped curve levelling at a dashed line and reads a flask stops at about 40 doublings, the"
-            " carrying capacity. One rule, doubling, carried from a question through a runaway sum to the limit"
-            " that always stops it.")
+        alt="Four panels in a row joined by arrows, each a worked step from the chapter. The first panel, the"
+            " rule, reads number equals start times two to the n. The second, the question, shows a bacterium"
+            " and a globe and reads one cell to the mass of the Earth. The third, the sum, reads 132 doublings,"
+            " about 44 hours. The fourth, the limit, shows an S-shaped curve levelling at a dashed line and"
+            " reads a flask stops at about 40 doublings, carrying capacity. The picture shows one rule,"
+            " doubling, carried from a question through a runaway sum to the limit that always stops it.")
 def summary(c):
     # the unit of the canvas is one inch
     for x, title, lines in BOXES:

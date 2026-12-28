@@ -7,11 +7,11 @@ from bhb.figlib import figure
 
 
 @figure("f1-03-factor-tree", size=(w(0.85), 2.8), aspect="equal",
-        alt="A diagram shaped like a tree lying on its side. At the left root is the unknown, the leaves on a tree. It"
-            " branches to the right into four factors written as ratios: leaves per twig, twigs per branch, branches"
-            " per limb, and limbs per tree. A line under the four shows them multiplied together to give the root."
-            " Beside it, smaller, the piano example branches the same way: people, into households, into pianos, into"
-            " tuners.")
+        alt="A diagram shaped like a tree lying on its side. At the left root is the unknown, the leaves on a"
+            " tree. It branches to the right into four factors written as ratios: leaves per twig, twigs per"
+            " branch, branches per limb, and limbs per tree. A line under the four shows them multiplied"
+            " together to give the root. Below it, the piano example goes the same way: people, to homes, to"
+            " pianos, to tuners.")
 def factor_tree(c):
     # the unit of the canvas is one inch
     c.rounded_rect(0.0, 1.2, 1.45, 1.55, r=0.05, color="accent", width=1.0)

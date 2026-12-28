@@ -41,12 +41,13 @@ def _panel(c, rows, vmax, top, title, dark):
 
 
 @figure("f1-10-organs", size=(w(0.85), 3.0), aspect="equal",
-        alt="Two horizontal bar panels for a resting adult. The top panel, share of the resting power in watts, has"
-            " liver and brain at about seventeen watts, muscle about eighteen, heart and kidneys together about"
-            " twelve, and the rest of the body about sixteen. The bottom panel, power for each kilogram of the organ,"
-            " has heart and kidney tallest at about twenty-one watts a kilogram, brain about twelve, liver about ten,"
-            " muscle under one and fat about one fifth. A small hot organ and a large cool one can take the same share"
-            " of the total.")
+        alt="Two bar charts, one above the other, for a resting adult. The upper chart, share of resting power"
+            " in watts, has bars for liver and brain at about seventeen watts each, resting muscle at about"
+            " eighteen, heart and kidneys together about twelve, and the rest of the body about sixteen. The"
+            " lower chart, power for each kilogram of the organ, has heart and kidney longest at about twenty"
+            " watts a kilogram, brain and liver at about ten, resting muscle under one, and fat about one fifth."
+            " The two charts disagree on which organ matters, because a small hot organ takes a large share"
+            " while a large cool one takes little for its size.")
 def organs(c):
     _panel(c, SHARE, 22.0, 2.88, "share of resting power (W)", dark="brain")
     _panel(c, PERKG, 22.0, 1.47, "power for each kilogram (W/kg)", dark="heart")

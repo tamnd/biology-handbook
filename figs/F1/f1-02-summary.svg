@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.53pt" height="125.65pt" viewBox="0 0 326.53 125.65">
 <!-- figure f1-02-summary from figs/F1/f1-02-summary.py, function summary; fig:f1-02-summary -->
-<metadata id="m3-figure">{"name": "f1-02-summary", "source": "figs/F1/f1-02-summary.py", "function": "summary", "labels": ["fig:f1-02-summary"], "sha256": "785893923158560faabe0358f0a6984d548c028b154c9fe52cc28c3628fde43e", "alt": "The honest cell count written large as 3 times ten to the thirteen cells, with the range 2 to 4 times ten to the thirteen below it. Four call-outs name the parts: the coefficient 3 is one significant figure, the power of ten gives the size, the word cells is the unit, and the bracket from 2 to 4 is the honest range. Beside it a crossed-out 37.2 trillion is labelled false precision."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-summary", "source": "figs/F1/f1-02-summary.py", "function": "summary", "labels": ["fig:f1-02-summary"], "sha256": "f582e39ab3fbcc002feb8640aef86fe59377a7b3cedfff5f26aa14f403e7218c", "alt": "The cell count written as an honest number and taken apart by call-outs. The number reads 3 times ten to the thirteenth cells, with a range of 2 to 4 times ten to the thirteenth below it. Four call-outs name the parts: the word cells is the unit; the 3 is the coefficient, one significant figure; the ten to the thirteenth is the power of ten, the order of magnitude; the bracket from 2 to 4 is the honest range. A crossed-out 37.2 trillion beside it is labelled false precision."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -7,11 +7,11 @@ from bhb.figlib import figure
 
 
 @figure("f1-06-room-left", size=(w(0.8), 2.7), aspect="equal",
-        alt="A square drawn as a patch of cytoplasm, filled about a quarter full with rounded protein shapes and thin"
-            " channels of water between them. Around one protein near the middle a dashed ring is drawn, larger than"
-            " the protein, marking the excluded volume, the room closed to any new molecule because this protein is"
-            " already there. A label reads about a quarter of the volume is full, and another points to the dashed"
-            " ring and reads excluded volume.")
+        alt="A square drawn as a patch of cytoplasm, filled about a quarter full with rounded protein shapes,"
+            " with water between them. Around one protein near the middle a dashed ring is drawn, larger than"
+            " the protein, marking the excluded volume, the room closed to any new molecule because this protein"
+            " is already there. A label reads about a quarter of the volume is full, and another points to the"
+            " dashed ring and reads excluded volume.")
 def room_left(c):
     # the unit of the canvas is one inch; the molecules fill a quarter of the square
     side = 2.3

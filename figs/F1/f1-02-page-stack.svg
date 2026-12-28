@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.26pt" height="167.57pt" viewBox="0 0 258.26 167.57">
 <!-- figure f1-02-page-stack from figs/F1/f1-02-page-stack.py, function page_stack; fig:f1-02-page-stack -->
-<metadata id="m3-figure">{"name": "f1-02-page-stack", "source": "figs/F1/f1-02-page-stack.py", "function": "page_stack", "labels": ["fig:f1-02-page-stack"], "sha256": "9eb990bef3d4eb5ba72edae3fa935322388a6fa38f970d43a4a44d14d574b6a7", "alt": "The block of pages of a closed book lying flat, drawn as many thin lines, with a ruler marked in millimetres held upright against its edge. The ruler runs from 0 at the foot of the block to 25 millimetres at its top. A brace spans the block and is labelled the height of the stack. An arrow points up from the block to one thin sheet lifted off the top, with the rule that one sheet equals the stack height divided by the number of sheets."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-page-stack", "source": "figs/F1/f1-02-page-stack.py", "function": "page_stack", "labels": ["fig:f1-02-page-stack"], "sha256": "bb6774deb7b57473f5d4cf26c6d774bee23c575cf5524223adf9a8a7cfd3f47e", "alt": "The block of pages of a closed book lying flat, drawn as many thin lines, with a ruler held upright against its edge. A brace spans the block of pages and is labelled the height of the stack. An arrow points up from the stack to a single thin sheet lifted off the top, labelled one sheet equals the stack height divided by the number of sheets. The ruler reads about 25 millimetres for the stack."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

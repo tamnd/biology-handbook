@@ -7,10 +7,11 @@ from bhb.figlib import figure
 
 
 @figure("f1-02-summary", size=(w(0.9), 1.8), aspect="equal",
-        alt="The honest cell count written large as 3 times ten to the thirteen cells, with the range 2 to 4 times"
-            " ten to the thirteen below it. Four call-outs name the parts: the coefficient 3 is one significant"
-            " figure, the power of ten gives the size, the word cells is the unit, and the bracket from 2 to 4 is"
-            " the honest range. Beside it a crossed-out 37.2 trillion is labelled false precision.")
+        alt="The cell count written as an honest number and taken apart by call-outs. The number reads 3 times"
+            " ten to the thirteenth cells, with a range of 2 to 4 times ten to the thirteenth below it. Four"
+            " call-outs name the parts: the word cells is the unit; the 3 is the coefficient, one significant"
+            " figure; the ten to the thirteenth is the power of ten, the order of magnitude; the bracket from 2"
+            " to 4 is the honest range. A crossed-out 37.2 trillion beside it is labelled false precision.")
 def summary(c):
     # the unit of the canvas is one inch; the honest number, large
     c.text((1.0, 0.0), "$3$", size="Large")

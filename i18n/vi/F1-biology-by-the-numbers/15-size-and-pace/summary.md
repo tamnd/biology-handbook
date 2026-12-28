@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F1-biology-by-the-numbers/15-size-and-pace/summary.md
-source_hash: fb62d855
+source_hash: 715d22be
 translator: agent:f1-ch15
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ reviewed_by: ""
 
 @fig:f1-15-summary đặt chương lên một bức tranh.
 
-::: figure fig:f1-15-summary {fig=f1-15-summary width=1 alt="Four panels in a row joined by arrows, each a step from the chapter. The first, the tool, shows two logarithmic axes with a straight line and reads a power law is a straight line, its slope is the exponent. The second, the law, shows a line climbing with size and reads resting power rises as mass to about three quarters. The third, the debate, shows two lines spreading apart and reads three quarters or two thirds, still open. The fourth, the pace, shows a fast small heart and a slow large heart and reads about one thousand million beats in every life. The picture carries one slope from the line, through the law and the debate, to the pace of life."}
+::: figure fig:f1-15-summary {fig=f1-15-summary width=1 alt="Bốn bảng theo một hàng nối bằng các mũi tên, mỗi bảng một bước từ chương. Bảng đầu, công cụ, cho thấy hai trục logarit với một đường thẳng và ghi luật lũy thừa là đường thẳng có độ dốc là số mũ. Bảng thứ hai, quy luật, cho thấy một đường leo lên theo kích thước và ghi công suất nghỉ theo khối lượng mũ khoảng ba phần tư. Bảng thứ ba, cuộc tranh luận, cho thấy hai đường tách xa nhau và ghi ba phần tư hay hai phần ba, còn bỏ ngỏ. Bảng thứ tư, nhịp độ, cho thấy một trái tim nhỏ đập nhanh và một trái tim lớn đập chậm và ghi khoảng một nghìn triệu nhịp trong một đời. Bức tranh mang một độ dốc từ đường thẳng, qua quy luật và cuộc tranh luận, tới nhịp độ của đời sống."}
 Chương trong một bức tranh. Một độ dốc mang qua bốn bước: công cụ, một luật lũy thừa thành một đường thẳng mà độ dốc của nó là số mũ; quy luật, công suất nghỉ tăng như khối lượng lên khoảng ba phần tư; cuộc tranh luận, ba phần tư so với hai phần ba, vẫn còn bỏ ngỏ; và nhịp độ của đời sống, khoảng một nghìn triệu nhịp tim trong mỗi đời thú. Che các đáp án và làm từng bước từ bước trước nó.
 :::
 

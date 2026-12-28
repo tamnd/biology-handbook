@@ -35,13 +35,14 @@ def heading(c, x, r, span):
 
 
 @figure("f1-09-nested-forks", size=(w(0.75), 1.85), aspect="equal",
-        alt="Three circles in a row, each the loop of E. coli DNA, showing rounds of copying that overlap. The left"
-            " circle has one pair of forks newly started at the origin at the top, copying a short way down each side."
-            " The middle circle, twenty minutes later, has that first pair of forks halfway round, and a new pair of"
-            " forks newly started at each of the two new origins inside, so the loop now carries forks from two rounds"
-            " nested inside each other. The right circle shows the first round meeting at the bottom as a second round"
-            " continues. Arrows mark the direction each fork travels. The picture shows a cell starts a new round of"
-            " copying before the last one finishes.")
+        alt="Three circles in a row, each the loop of E. coli DNA, showing rounds of copying that overlap. The"
+            " left circle has one pair of forks newly started at the origin at the top, and between them the"
+            " copied DNA is drawn as two strands side by side. The middle circle, twenty minutes later, has that"
+            " first pair of forks halfway round, and a new pair of forks newly started at each of the two new"
+            " origins, one on each copy, so the loop now carries forks from two rounds nested inside each other."
+            " The right circle shows the first round meeting at the bottom as a second round continues. Arrows"
+            " mark the direction each fork travels. The picture shows a cell starts a new round of copying"
+            " before the last one finishes.")
 def nested_forks(c):
     # the unit of the canvas is one inch
     for x, first, second, words in ((0.66, 24, 0, ("start",)), (1.97, 90, 24, ("20 min:", "two rounds")),

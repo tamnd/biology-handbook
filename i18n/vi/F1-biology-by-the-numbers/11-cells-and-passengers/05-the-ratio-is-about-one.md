@@ -1,7 +1,7 @@
 ---
 title: Tỷ số khoảng một
 source: content/F1-biology-by-the-numbers/11-cells-and-passengers/05-the-ratio-is-about-one.md
-source_hash: 8e495cbf
+source_hash: 49e02b66
 translator: agent:f1-ch11
 reviewed_by: ""
 ---

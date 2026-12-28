@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="248.78pt" height="104.87pt" viewBox="0 0 248.78 104.87">
 <!-- figure f1-02-anatomy-of-a-number from figs/F1/f1-02-anatomy-of-a-number.py, function anatomy; fig:f1-02-anatomy-of-a-number -->
-<metadata id="m3-figure">{"name": "f1-02-anatomy-of-a-number", "source": "figs/F1/f1-02-anatomy-of-a-number.py", "function": "anatomy", "labels": ["fig:f1-02-anatomy-of-a-number"], "sha256": "803e75c2679a4f6fcb8ef426a378736207ce55b2c904bcf50944db250fecdfa5", "alt": "The number 3 times ten to the thirteen taken apart. A brace under the 3 marks it as the coefficient, the digits we trust. A brace under ten to the thirteen marks it as the power of ten, which gives the size. An arrow points to the exponent 13, named the order of magnitude."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-anatomy-of-a-number", "source": "figs/F1/f1-02-anatomy-of-a-number.py", "function": "anatomy", "labels": ["fig:f1-02-anatomy-of-a-number"], "sha256": "68110b57db0f65076fdcf561088099fdfa3614bb339769f982d2c0ce03192bc7", "alt": "The number three times ten to the thirteenth drawn large and taken apart by two braces. A brace under the 3 is labelled the coefficient: the digits we trust. A brace under the ten to the thirteenth is labelled the power of ten: how large the number is, its order of magnitude. An arrow points to the exponent 13 and names it the order of magnitude."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

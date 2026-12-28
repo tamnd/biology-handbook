@@ -13,13 +13,14 @@ VMAX = 2.0 ** NMAX                      # about one million
 
 
 @figure("f1-12-exponential", size=(w(0.95), 2.2), aspect="equal",
-        alt="Two panels side by side, each the number of cells against the number of doublings from zero to"
-            " twenty. In the left panel the vertical axis is an ordinary straight scale up to one million. The"
-            " curve hugs the bottom, almost flat, until about the fifteenth doubling, then shoots almost vertically"
-            " to the top right. In the right panel the vertical axis is logarithmic, marked at one, a thousand and"
-            " a million. The same growth is a straight line climbing steadily at a constant angle. A caption notes"
-            " both panels show the same numbers. The picture shows that a straight axis hides exponential growth"
-            " until it suddenly leaps, while a logarithmic axis reveals a steady straight climb.")
+        alt="Two panels side by side, each showing the number of cells against the number of doublings from"
+            " zero to twenty. In the left panel the vertical axis is an ordinary straight scale of cell number."
+            " The curve hugs the bottom, almost flat, until about the fifteenth doubling, then shoots almost"
+            " vertically to the top right corner. In the right panel the vertical axis is logarithmic, marked at"
+            " one, a thousand and a million. The same growth is now a straight line climbing steadily from"
+            " bottom left to top right at a constant angle. A caption notes that both panels show the same"
+            " numbers. The picture shows that a straight axis hides exponential growth until it suddenly leaps,"
+            " while a logarithmic axis reveals it as a steady straight climb.")
 def exponential(c):
     # the unit of the canvas is one inch
     yb, yt = 0.62, 1.82

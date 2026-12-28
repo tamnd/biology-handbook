@@ -13,12 +13,14 @@ PER_BEAD = 20           # monomers that one bead stands for
 
 
 @figure("f1-09-opening-plate", size=(w(1), 2.55), aspect="equal",
-        alt="Three assembly lines drawn one above the other, each a track with a machine on it that adds beads to a"
-            " growing chain. The top line is a ribosome building a protein, and it adds about twenty beads each second."
-            " The middle line is an RNA polymerase copying DNA into RNA, and it adds about sixty beads each second. The"
-            " bottom line is a DNA polymerase copying DNA, and it adds about a thousand beads each second, shown by a"
-            " much longer finished chain in the same time. A clock beside the three lines reads one second. The picture"
-            " shows that the three making-machines of a cell run at different, measured speeds.")
+        alt="Three assembly lines drawn one above the other, each a track with a machine on it that adds beads"
+            " to a growing chain. The top line is a ribosome building a protein, and it adds about twenty units"
+            " each second, drawn as one bead. The middle line is an RNA polymerase copying DNA into RNA, and it"
+            " adds about sixty units each second, drawn as three beads. The bottom line is a DNA polymerase"
+            " copying DNA, and it adds about a thousand units each second, drawn as a chain of fifty beads in"
+            " the same time. A note says that one bead stands for twenty monomers. A clock beside the three"
+            " lines reads one second. The picture shows that the three making-machines of a cell run at"
+            " different, measured speeds.")
 def opening_plate(c):
     # the unit of the canvas is one inch
     for y, name, rate, n in ROWS:

@@ -1,7 +1,7 @@
 ---
 title: Người đấu với hoang dã
 source: content/F1-biology-by-the-numbers/14-the-weight-of-life/05-people-and-the-wild.md
-source_hash: 3931b0d4
+source_hash: 9be1dc6b
 translator: agent:f1-ch14
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Không phải lúc nào cũng vậy, và cuộc kiểm kê cho bạn cảm đư�
 
 @fig:f1-14-people-wild vẽ ba khối lượng thành các thanh trên một thang, để cuộc đấu có thể đọc trong một cái liếc. Thanh vật nuôi cao nhất, thanh người kế tiếp, và thanh thú hoang là một khúc ngắn bên cạnh chúng. Bức tranh là bức cần mang ra khỏi chương: trong các loài thú, loài tự do và hoang giờ là một tàn dư, và khối lượng đã chuyển sang người và các con vật họ nuôi.
 
-::: figure fig:f1-14-people-wild {fig=f1-14-people-wild width=0.85 alt="Ba thanh trên một thang khối lượng carbon. Cao nhất, vật nuôi, đạt khoảng 0,1 gigatonne. Kế tiếp, người, đạt khoảng 0,06. Thanh thứ ba, thú hoang, là một khúc ngắn ở khoảng 0,007, khoảng một phần mười thanh người và một phần mười lăm thanh vật nuôi. Một dòng chú thích đọc rằng trong các loài thú, loài hoang giờ là một tàn dư, và khối lượng đã chuyển sang người và vật nuôi của họ. Bức tranh cho thấy người nặng hơn thú hoang khoảng mười trên một và vật nuôi nặng hơn chúng còn nhiều hơn."}
+::: figure fig:f1-14-people-wild {fig=f1-14-people-wild width=0.85 alt="Ba thanh trên một thang khối lượng carbon. Dài nhất, vật nuôi, đạt khoảng 0,1 gigatonne. Kế tiếp, người, đạt khoảng 0,06. Thanh thứ ba, thú hoang, là một khúc ngắn ở khoảng 0,007, khoảng một phần mười thanh người và một phần mười lăm thanh vật nuôi. Bức tranh cho thấy người nặng hơn thú hoang khoảng mười trên một và vật nuôi nặng hơn chúng còn nhiều hơn."}
 Các loài thú của Trái Đất, cân theo carbon. Vật nuôi giữ khoảng $\qty{0.1}{Gt}$, người khoảng $\qty{0.06}{Gt}$, và tất cả thú hoang khoảng $\qty{0.007}{Gt}$. Người nặng hơn thú hoang khoảng mười trên một, và người cùng vật nuôi hơn hai mươi trên một. Trong các loài thú, loài hoang giờ là một tàn dư mỏng. Các con số từ [@baron2018].
 :::
 

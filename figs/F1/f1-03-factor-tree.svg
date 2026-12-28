@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.77pt" height="198.2pt" viewBox="0 0 301.77 198.2">
 <!-- figure f1-03-factor-tree from figs/F1/f1-03-factor-tree.py, function factor_tree; fig:f1-03-factor-tree -->
-<metadata id="m3-figure">{"name": "f1-03-factor-tree", "source": "figs/F1/f1-03-factor-tree.py", "function": "factor_tree", "labels": ["fig:f1-03-factor-tree"], "sha256": "ddaa1bd139f587459b1f0e1e4069b928024932b733e4fbb624b27472ae417588", "alt": "A diagram shaped like a tree lying on its side. At the left root is the unknown, the leaves on a tree. It branches to the right into four factors written as ratios: leaves per twig, twigs per branch, branches per limb, and limbs per tree. A line under the four shows them multiplied together to give the root. Beside it, smaller, the piano example branches the same way: people, into households, into pianos, into tuners."}</metadata>
+<metadata id="m3-figure">{"name": "f1-03-factor-tree", "source": "figs/F1/f1-03-factor-tree.py", "function": "factor_tree", "labels": ["fig:f1-03-factor-tree"], "sha256": "cc604350be467c496f58ee6b708cb303aeed3057e52ccfe5b8ac2461958a892c", "alt": "A diagram shaped like a tree lying on its side. At the left root is the unknown, the leaves on a tree. It branches to the right into four factors written as ratios: leaves per twig, twigs per branch, branches per limb, and limbs per tree. A line under the four shows them multiplied together to give the root. Below it, the piano example goes the same way: people, to homes, to pianos, to tuners."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

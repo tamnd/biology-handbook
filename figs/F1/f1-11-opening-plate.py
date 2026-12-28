@@ -8,11 +8,12 @@ from bhb.figlib import figure, tint
 
 
 @figure("f1-11-opening-plate", size=(w(1), 2.75), aspect="equal",
-        alt="Two columns of small blocks. The left column has thirty-eight blocks, labelled bacteria, the passengers."
-            " The right column has thirty blocks, labelled human cells, and the lower twenty-five of them are shaded"
-            " and labelled red blood cells. A line between the columns reads about the same height. The bacteria you"
-            " carry are about as many as your own cells, not ten times as many, and most of your own cells are tiny"
-            " red blood cells.")
+        alt="Two columns of small blocks stand side by side. The left column holds thirty-eight blocks labelled"
+            " bacteria, the passengers. The right column holds thirty blocks labelled human cells, and most of"
+            " those blocks, about twenty-five of the thirty, are shaded in a separate colour and labelled red"
+            " blood cells. A line between the two columns reads about the same height. The picture shows that"
+            " the bacteria you carry are about as many as your own cells, not ten times as many, and that most"
+            " of your own cells are tiny red blood cells.")
 def opening_plate(c):
     # the unit of the canvas is one inch
     step = 0.057

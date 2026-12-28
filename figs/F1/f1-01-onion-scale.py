@@ -11,10 +11,10 @@ MM = (X1 - X0) / 4.0           # one millimetre on the printed scale, in canvas 
 
 
 @figure("f1-01-onion-scale", size=(w(0.85), 1.5), aspect="auto",
-        alt="Two strips, one above the other, lined up at the same width. The top strip is a row of long brick-"
-            " shaped onion skin cells, each with a small dot for its nucleus. The bottom strip is a printed"
-            " ruler marked 0, 1, 2, 3 and 4 millimetres. A bracket over one onion cell lines up with the ruler"
-            " and shows the cell is about 0.3 millimetre long.")
+        alt="Two strips, one above the other, lined up at the same width. The top strip is a row of long"
+            " brick-shaped onion skin cells, each with a small dot for its nucleus. The bottom strip is a"
+            " printed ruler marked 0, 1, 2, 3 and 4 millimetres. A bracket over one onion cell lines up with the"
+            " ruler and shows the cell is about 0.3 millimetre long.")
 def onion_scale(c):
     ytop, ybot = 47, 39        # the onion strip
     cell = 0.33 * MM

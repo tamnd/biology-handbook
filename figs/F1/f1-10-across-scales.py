@@ -18,11 +18,13 @@ ANIMALS = [(0.002, 25.0, "shrew", "above right"), (0.025, 8.0, "mouse", "below l
 
 
 @figure("f1-10-across-scales", size=(w(0.85), 2.5), aspect="equal",
-        alt="A chart with both axes logarithmic. The horizontal axis is body mass from one gram to one tonne. The"
-            " vertical axis is power for each kilogram from one tenth to one hundred watts a kilogram. Four points"
-            " fall along a straight downward line: a shrew high at about twenty-five, a mouse at about eight, a human"
-            " at about one point four and drawn dark, and an elephant low at about four tenths. A label reads power"
-            " per kilogram falls as mass rises, about as mass to the power minus one quarter. A small animal burns"
+        alt="A chart with both axes logarithmic. The horizontal axis is body mass from a few grams to a few"
+            " tonnes, marked at a shrew, a mouse, a human and an elephant. The vertical axis is power for each"
+            " kilogram, in watts per kilogram, from about one tenth to about thirty. The four animals lie close"
+            " to a straight line that slopes downward from left to right: the shrew highest at about twenty-five"
+            " watts a kilogram, then the mouse at about eight, the human at about one point four, and the"
+            " elephant lowest at about four tenths. A label on the line reads power per kilogram falls as mass"
+            " rises, roughly as mass to the power minus one quarter. The picture shows that a small animal burns"
             " far faster for its weight than a large one.")
 def across_scales(c):
     # the unit of the canvas is one inch

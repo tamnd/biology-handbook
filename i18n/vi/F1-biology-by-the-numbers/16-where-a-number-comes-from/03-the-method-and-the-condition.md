@@ -1,7 +1,7 @@
 ---
 title: Phương pháp và điều kiện
 source: content/F1-biology-by-the-numbers/16-where-a-number-comes-from/03-the-method-and-the-condition.md
-source_hash: 0563d62f
+source_hash: 64cdbc1e
 translator: agent:f1-ch16
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Sinh vật là cái được đo. Sinh học hầu như không có một giá tr
 
 Biên độ là con số có thể sai bao nhiêu. Mỗi phép đo có một độ trải, và các phép đo thật thà nêu nó: không phải 37,2 nghìn tỉ mà khoảng 38 nghìn tỉ, hơn kém một ít, như Chương 2 đã dạy. Biên độ là chỗ xuất xứ bị mất trước nhất và thường nhất, vì nó là thứ dễ bỏ nhất. Một con số viết là "khoảng $10^{14}$, tốt tới một thừa số vài lần" trở thành, ba trích dẫn sau, một "$10^{14}$" phẳng, và sự mất các chữ "một thừa số vài lần" là sự mất biến một ước lượng cẩn thận thành một sự thật giả. Một con số không có biên độ giả vờ một độ chính xác mà không phép đo nào giữ.
 
-::: figure fig:f1-16-number-card {fig=f1-16-number-card width=0.85 alt="Một tấm thẻ đơn đề một con số, với một con số lớn gần đỉnh đọc khoảng 38 nghìn tỉ vi khuẩn. Bên dưới nó bốn hàng có nhãn, mỗi hàng có một dấu nhỏ. Phương pháp, một thể tích nhân một mật độ. Sinh vật, một người tham chiếu 70 kilôgam. Điều kiện, ruột già. Biên độ, khoảng hai lần. Một dòng nguồn ở chân đọc Sender, Fuchs và Milo, 2016. Một dòng chú thích đọc rằng một con số đã đo mang theo phương pháp, sinh vật, điều kiện và biên độ của nó, và nguồn giữ cả bốn."}
+::: figure fig:f1-16-number-card {fig=f1-16-number-card width=0.85 alt="Một tấm thẻ đơn đề một con số, với một con số lớn gần đỉnh đọc khoảng 38 nghìn tỉ vi khuẩn. Bên dưới nó bốn hàng có nhãn, mỗi hàng có một dấu nhỏ. Phương pháp, một thể tích nhân một mật độ. Sinh vật, một người tham chiếu 70 kilôgam. Điều kiện, ruột già. Biên độ, khoảng hai lần. Một dòng nguồn ở chân đọc Sender, Fuchs và Milo, 2016."}
 Bốn phần của một con số đã đo, vẽ như một tấm thẻ. Con số ở đỉnh, khoảng 38 nghìn tỉ vi khuẩn trong cơ thể, ít dùng được tự nó. Bốn hàng bên dưới làm nó dùng được: phương pháp đã tìm nó, một thể tích nhân một mật độ; sinh vật, một người tham chiếu 70 kilôgam; điều kiện, ruột già nơi phần lớn vi khuẩn ngồi; và biên độ, khoảng hai lần. Dòng nguồn nêu tên bài báo giữ cả bốn [@senderfuchs2016]. Đây là hình dáng mà sổ tay giữ một con số.
 :::
 

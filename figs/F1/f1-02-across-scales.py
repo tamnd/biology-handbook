@@ -35,10 +35,12 @@ def earth(c, x, y):
 
 
 @figure("f1-02-across-scales", size=(w(0.95), 2.2), aspect="equal",
-        alt="Four things in a row, growing left to right: a single molecule, one cell, a human body, and the Earth."
-            " Under each is how many significant figures its number is known to: the molecule to many figures, the"
-            " cell to about two, the body count to one, and the living mass of the Earth to a factor of two, less"
-            " than one figure. A wedge below the row narrows from left to right to show the trusted digits shrink.")
+        alt="Four things in a row, left to right, growing in size: a single molecule, one cell, a whole human"
+            " body, and the living skin of the Earth. Under each is written how many significant figures its"
+            " number is known to: the molecule's mass to many figures, the cell's size to about two figures, the"
+            " body's cell count to one figure, and the Earth's biomass to less than one figure, a factor of two."
+            " A wedge under the row, thinner towards the right, shows the trusted digits shrinking as the size"
+            " grows.")
 def across_scales(c):
     # the unit of the canvas is one inch
     xs = [0.45, 1.7, 2.95, 4.35]

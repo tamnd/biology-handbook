@@ -12,11 +12,12 @@ def tx(sec):
 
 
 @figure("f1-09-ribosome-timeline", size=(w(0.8), 1.6), aspect="equal",
-        alt="A horizontal time bar from zero to twenty seconds, marked every five seconds. A ribosome sits at the left"
-            " and a growing protein chain stretches along the bar as time passes, reaching its full length of three"
-            " hundred amino acids at the fifteen-second mark, which is highlighted. Short notes under the bar read a"
-            " short protein of one hundred amino acids finishes at about five seconds, and a long one of six hundred"
-            " at about thirty seconds, off the end of the bar. The picture shows that a typical protein is built in"
+        alt="A horizontal time bar from zero to twenty seconds, marked every five seconds. A ribosome sits at"
+            " the left and a growing protein chain stretches along the bar as time passes, reaching its full"
+            " length of three hundred amino acids at the fifteen-second mark, which is highlighted. Each bead of"
+            " the chain is one second of work. Another mark shows that a short protein of one hundred amino"
+            " acids is done at five seconds, and a note at the right says that a long one of six hundred takes"
+            " about thirty seconds, off the end of the bar. The picture shows that a typical protein is built in"
             " about fifteen seconds.")
 def ribosome_timeline(c):
     # the unit of the canvas is one inch

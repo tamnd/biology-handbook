@@ -6,9 +6,10 @@ from bhb.figlib import figure
 
 
 @figure("f1-02-honest-range", size=(w(0.85), 2.3), aspect="auto",
-        alt="A scale of the count of cells in trillions, from 0 to 40. A false point sits at 37.2 trillion, drawn as"
-            " a single dot. An honest range is drawn below as a wide band from about 20 to about 40 trillion, with"
-            " its best value of about 30 in the middle.")
+        alt="Two ways to report the cell count, one above the other on the same scale of trillions from 0 to"
+            " 40. The upper way is a single sharp point at 37.2 trillion, labelled a false point: it claims a"
+            " digit nobody knows. The lower way is a shaded band from about 20 to 40 trillion with a tick at 30"
+            " in the middle, labelled an honest range: a low, a middle and a high.")
 def honest_range(c):
     c.number_line(0, 40, step=10, y=0, size="footnotesize")
     c.text((20, 1.9), "cells in one body (trillions)", pos="center", size="footnotesize", color="muted")

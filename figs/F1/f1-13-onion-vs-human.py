@@ -9,11 +9,12 @@ from bhb.figlib import figure
 
 
 @figure("f1-13-onion-vs-human", size=(w(0.85), 2.3), aspect="auto",
-        alt="A chart with two measures for a human and an onion, side by side. On the left, two bars for the amount"
-            " of DNA: the human at about 3.2 billion base pairs and the onion about five times longer at about 16"
-            " billion. On the right, two bars for the gene count: the human at about 20000 and the onion at about"
-            " 27000, close to each other. The picture shows the onion has about five times more DNA than a human"
-            " but only a similar number of genes, so the extra DNA is not extra genes.")
+        alt="A chart with two measures for a human and for an onion, side by side. On the left, two bars for"
+            " the amount of DNA: the human bar at about 3.2 billion base pairs and the onion bar about five"
+            " times longer at about 16 billion. On the right, two bars for the gene count: the human at about"
+            " 20000 and the onion at about 27000, close to each other. The picture shows that the onion has"
+            " about five times more DNA than a human but only a similar number of genes, so the extra DNA is not"
+            " extra genes.")
 def onion_vs_human(c):
     # Left panel: DNA amount, bars grow upward.
     def panel(bx, title, hvalue, ovalue, hmax, hlabel, olabel, unit_top):

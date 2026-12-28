@@ -7,11 +7,13 @@ from bhb.figlib import figure, tint
 
 
 @figure("f1-10-opening-plate", size=(w(1), 2.35), aspect="equal",
-        alt="On the left a person sits at rest with a soft glow, labelled about one hundred watts. On the right a"
-            " bulb glows with the same label, and the words same power sit between them. Below, a small cut-away of"
-            " the body shades the brain and the liver darkest, each about twenty watts, with a note that the brain is"
-            " about one fiftieth of the body weight. A resting person gives off heat like a bright bulb, and a few"
-            " small organs spend most of it.")
+        alt="On the left a person is at rest, drawn with a soft glow around them and a label that reads about"
+            " one hundred watts. In the middle is an ordinary light bulb marked one hundred watts, with the same"
+            " glow. An equals sign between them reads same power. On the right a small cut-away of the body"
+            " shows its organs shaded by how hard they work, with the brain and the liver darkest, each labelled"
+            " about twenty watts, and a note that the brain is only one fiftieth of the body weight. The picture"
+            " shows that a resting human gives off heat at the steady rate of a bright light bulb, and that a"
+            " few small organs spend most of it.")
 def opening_plate(c):
     # the unit of the canvas is one inch; first a person and a bulb, equal in power
     for x, name, power in ((0.72, "a resting person", "about 100 W"), (2.62, "a bright bulb", "100 W")):

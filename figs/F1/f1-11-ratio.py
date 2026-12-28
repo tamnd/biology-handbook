@@ -19,10 +19,12 @@ def at(ratio, r):
 
 
 @figure("f1-11-ratio", size=(w(0.8), 2.1), aspect="equal",
-        alt="A half-circle dial reading from zero on the left to ten on the right, with a mark at one in the"
-            " middle. One needle points just past one and is labelled colon full, about 1.3. A fainter needle points"
-            " just below one and is labelled soon after the toilet, about 0.9. A greyed mark far to the right at ten"
-            " is labelled the old claim. The real ratio swings around one, nowhere near ten.")
+        alt="A dial with a needle, marked from zero on the left through one in the centre to two on the right,"
+            " with a far mark at ten, off the dial, greyed out and labelled the old claim. The needle sits a"
+            " little past one, labelled colon full, about 1.3. A faint second needle sits a little below one,"
+            " labelled soon after the toilet, about 0.9. A note under the dial reads the ratio swings around"
+            " one. The picture shows that the ratio of bacteria to human cells stays close to one and moves"
+            " about it, nowhere near the old mark of ten.")
 def ratio(c):
     # the unit of the canvas is one inch
     c.arc((X, Y), R, 0, 180, color="ink", width=1.2)

@@ -19,12 +19,13 @@ BARS = [
 
 
 @figure("f1-10-per-kg", size=(w(0.85), 2.2), aspect="auto",
-        alt="A chart with a logarithmic axis of power for each kilogram, in watts per kilogram, marked at one"
-            " ten-thousandth, one hundredth, one and one hundred. Five bars grow from the left edge to each value."
-            " The Sun is a tiny sliver at about two ten-thousandths. The elephant reaches about four tenths, the"
-            " human about one point four and drawn dark, the mouse about eight, and the shrew about twenty-five. The"
-            " bars climb from left to right, which shows every animal burns far brighter for its weight than the Sun,"
-            " and that smaller animals burn brightest.")
+        alt="A chart with a logarithmic axis of power for each kilogram, in watts per kilogram, running from"
+            " about one ten-thousandth to about one hundred. Five horizontal bars climb from left to right. The"
+            " lowest, the Sun, sits at about two ten-thousandths of a watt a kilogram. Far to its right an"
+            " elephant sits at about four tenths, a human at about one point four and drawn dark, a mouse at"
+            " about eight, and a shrew at about twenty-five. The gap between the Sun and every living thing is"
+            " wide, more than three powers of ten, which shows that a kilogram of any animal burns far brighter"
+            " than a kilogram of the Sun, and that smaller animals burn brightest of all.")
 def per_kg(c):
     def X(v):
         return ladder_x(v, LO, HI, X0, X1)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.13pt" height="126.02pt" viewBox="0 0 377.13 126.02">
 <!-- figure f1-02-opening-plate from figs/F1/f1-02-opening-plate.py, function opening_plate; fig:f1-02-opening-plate -->
-<metadata id="m3-figure">{"name": "f1-02-opening-plate", "source": "figs/F1/f1-02-opening-plate.py", "function": "opening_plate", "labels": ["fig:f1-02-opening-plate"], "sha256": "9267e84181513b9de12f0fa781af0060579cd1c9be2faacd618b31b8e9ce66cb", "sidecar": "6d0730c8e83651dd4d36b25553df4b662446754d23a9acfe32f5f835b8dd5237", "alt": "A number line of the count of cells in one human body, in trillions, from 20 to 40. The reading of 2013 is a single sharp point at 37.2 trillion with no bar around it. The reading of 2016 is a point at 30 trillion with a wide bracket across it, from about 20 to about 40, marked give or take."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-opening-plate", "source": "figs/F1/f1-02-opening-plate.py", "function": "opening_plate", "labels": ["fig:f1-02-opening-plate"], "sha256": "f87e82ca7a6611552684debb6b7a6ea2dbe1aa1f1507a1d312a5c1ebbe3d31a2", "sidecar": "6d0730c8e83651dd4d36b25553df4b662446754d23a9acfe32f5f835b8dd5237", "alt": "A number line of the count of cells in one human body, running from 20 trillion to 40 trillion. Two readings sit on it. The first, from 2013, is a single sharp point at 37.2 trillion, with no bar around it. The second, from 2016, is a point at 30 trillion, below the line, with a wide bracket across it, from about 20 to about 40 trillion, marked give or take."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

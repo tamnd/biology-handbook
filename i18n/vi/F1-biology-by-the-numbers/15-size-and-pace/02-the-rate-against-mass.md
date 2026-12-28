@@ -1,7 +1,7 @@
 ---
 title: Tốc độ theo khối lượng
 source: content/F1-biology-by-the-numbers/15-size-and-pace/02-the-rate-against-mass.md
-source_hash: 18e57728
+source_hash: 4008d3bd
 translator: agent:f1-ch15
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Giờ là đại lượng cần vẽ theo khối lượng. Công suất nghỉ c
 
 Mức lượng nhỏ hơn nhiều so với điều khối lượng khiến bạn trông đợi. Con voi nặng khoảng 160000 lần con chuột, thế mà công suất nghỉ của nó chỉ khoảng 8000 lần của con chuột, không phải 160000 lần. Tốc độ tăng, nhưng nó tụt xa sau khối lượng. Nói cách khác, nếu công suất theo kịp khối lượng, một kilôgam voi sẽ đốt nhanh như một kilôgam chuột, và con voi, ở 160000 lần trọng lượng, sẽ nghỉ ở khoảng 30000 oát, đủ để sưởi một căn nhà. Nó không vậy. Nó nghỉ ở dưới một phần hai mươi của mức đó. Ở đâu đó giữa con chuột và con voi, mỗi kilôgam con vật đã nguội đi.
 
-::: figure fig:f1-15-metabolic-mass {fig=f1-15-metabolic-mass width=0.9 alt="A chart with both axes logarithmic. The horizontal axis is body mass in kilograms, by powers of ten from a hundredth to ten thousand, marked at a mouse, a cat, a human, a cow and an elephant. The vertical axis is resting power in watts, by powers of ten from a tenth to ten thousand. The five animals fall close to one straight line that climbs from left to right: the mouse lowest at about 0.2 watts, then the cat at about 10, the human at about 85, the cow at about 350, and the elephant highest at about 1700. The line is less steep than a line of slope one, drawn faint for comparison, which would climb much faster. A label reads resting power rises as mass to about the power three quarters."}
+::: figure fig:f1-15-metabolic-mass {fig=f1-15-metabolic-mass width=0.9 alt="Một biểu đồ với cả hai trục logarit. Trục ngang là khối lượng cơ thể tính bằng kilôgam, theo các lũy thừa của mười từ một phần trăm tới mười nghìn, đánh dấu ở một con chuột, một con mèo, một người, một con bò và một con voi. Trục đứng là công suất nghỉ tính bằng oát, theo các lũy thừa của mười từ một phần mười tới mười nghìn. Năm con vật nằm sát một đường thẳng leo từ trái sang phải: chuột thấp nhất ở khoảng 0,2 oát, rồi mèo ở khoảng 10, người ở khoảng 85, bò ở khoảng 350, và voi cao nhất ở khoảng 1700. Đường này ít dốc hơn một đường có độ dốc một, vẽ mờ để so sánh, vốn leo nhanh hơn nhiều. Các nhãn trên hai đường ghi độ dốc của chúng, ba phần tư và một."}
 Công suất nghỉ theo khối lượng cơ thể cho các loài thú, cả hai trục logarit, từ một con chuột đến một con voi. Năm con vật rơi sát một đường thẳng. Đường leo lên, nên một con vật lớn hơn đốt nhiều hơn về tổng, nhưng nó ít dốc hơn đường mờ độ dốc một bên cạnh, đường mà công suất sẽ theo nếu nó theo kịp khối lượng. Khoảng cách giữa hai độ dốc là cả chủ đề của chương. Tốc độ từ [@schmidtnielsen1984]; quy luật từ [@kleiber1932].
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Tế bào và hành khách
 source: content/F1-biology-by-the-numbers/11-cells-and-passengers/index.md
-source_hash: 88b254ff
+source_hash: 71de3c61
 translator: agent:f1-ch11
 reviewed_by: ""
 ---

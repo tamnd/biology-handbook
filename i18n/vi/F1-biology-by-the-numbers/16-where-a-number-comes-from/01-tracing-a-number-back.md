@@ -1,7 +1,7 @@
 ---
 title: Lần theo một con số về nguồn
 source: content/F1-biology-by-the-numbers/16-where-a-number-comes-from/01-tracing-a-number-back.md
-source_hash: c7bff8c7
+source_hash: 4d0a3989
 translator: agent:f1-ch16
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Phần lớn các con số tới bạn ở xa nguồn của chúng. Cái bảng 
 
 Một nguồn sơ cấp là bài báo nơi một con số được đo và báo cáo trước nhất, bởi những người đã làm việc. Một nguồn thứ cấp là bất cứ cái gì truyền con số đi mà không đo lại nó: một bài tổng quan, một sách giáo khoa, một cơ sở dữ liệu, một bản tin. Sự phân biệt là tâm điểm của việc lần một con số về nguồn. Một nguồn thứ cấp có ích để tìm đường, vì nó chỉ về nguồn sơ cấp, nhưng tự nó không phải là chứng cứ. Chứng cứ là phép đo, và phép đo nằm trong nguồn sơ cấp. @fig:f1-16-provenance-chain vẽ chuỗi và dấu vết ngược dọc theo nó.
 
-::: figure fig:f1-16-provenance-chain {fig=f1-16-provenance-chain width=0.95 alt="Một chuỗi bốn tài liệu trái sang phải, nối bằng các mũi tên xuôi màu xám ghi trích dẫn. Phía xa bên trái một bài báo sơ cấp, đề phép đo, vẽ với một biểu đồ nhỏ trên nó. Kế đến hai bài tổng quan, rồi phía xa bên phải một bảng sách giáo khoa vẽ như một lưới trơn. Một mũi tên đậm chạy ngược dọc theo đỉnh từ bảng sách giáo khoa về bài báo sơ cấp, ghi đường về nguồn. Một dòng chú thích đọc rằng một con số đi xuôi từ bài báo đã đo nó, qua các bài tổng quan, tới cái bảng bạn đọc, và để kiểm nó bạn theo đường về nguồn tới phép đo."}
+::: figure fig:f1-16-provenance-chain {fig=f1-16-provenance-chain width=0.95 alt="Một chuỗi bốn tài liệu trái sang phải, nối bằng các mũi tên xuôi màu xám ghi được trích. Phía xa bên trái một bài báo sơ cấp, đề phép đo, vẽ với một biểu đồ nhỏ trên nó. Kế đến hai bài tổng quan, rồi phía xa bên phải một bảng sách giáo khoa vẽ như một lưới trơn. Một mũi tên đậm chạy ngược dọc theo đỉnh từ bảng sách giáo khoa về bài báo sơ cấp, ghi đường về nguồn."}
 Một con số đi thế nào, và bạn theo nó ngược thế nào. Con số sinh ra trong bài báo sơ cấp bên trái, nơi nó được đo. Nó đi xuôi, các mũi tên xám, khi mỗi tác phẩm sau trích dẫn tác phẩm trước nó, qua các bài tổng quan, tới cái bảng sách giáo khoa bên phải mà bạn tình cờ đọc. Để kiểm con số bạn chạy mũi tên đậm ngược lại, từ cái bảng về bài báo đã đo nó, vì chỉ bài báo sơ cấp giữ phương pháp, điều kiện và biên độ.
 :::
 

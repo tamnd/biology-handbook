@@ -1,12 +1,12 @@
 ---
 title: Kích thước và nhịp độ
 source: content/F1-biology-by-the-numbers/15-size-and-pace/index.md
-source_hash: 57a74ecc
+source_hash: 922a9690
 translator: agent:f1-ch15
 reviewed_by: ""
 ---
 
-::: figure fig:f1-15-opening-plate {fig=f1-15-opening-plate width=1 alt="A mouse on the left and an elephant on the right, drawn small and large. Above the mouse a fast flutter line and the words heart about 600 a minute, lives about 2 years. Above the elephant a slow wide line and the words heart about 30 a minute, lives about 65 years. Between them a label reads each heart beats about one thousand million times in a life, whatever the size. A caption reads the small animal lives fast and dies young, the large one lives slow and long, and the count of heartbeats comes out about the same."}
+::: figure fig:f1-15-opening-plate {fig=f1-15-opening-plate width=1 alt="Một con chuột bên trái và một con voi bên phải, vẽ nhỏ và lớn. Trên con chuột là một đường mạch với bốn mươi gai sát nhau, và dưới nó là dòng chữ tim khoảng 600 một phút, sống khoảng 2 năm. Trên con voi là một đường mạch với hai gai cho cùng bốn giây, và dưới nó là dòng chữ tim khoảng 30 một phút, sống khoảng 65 năm. Giữa hai con là một trái tim, với dòng chữ khoảng một nghìn triệu nhịp trong một đời."}
 Con chuột và con voi, đặt theo nhịp độ của chúng. Con chuột đốt nhanh so với trọng lượng, tim nó đập dồn ở khoảng 600 nhịp một phút, và nó sống khoảng hai năm. Con voi đốt chậm so với trọng lượng, tim nó thong thả ở khoảng 30 nhịp một phút, và nó sống qua sáu mươi lăm năm. Nhịp độ chạy theo kích thước. Thế nhưng hai trái tim lại đập cùng một số lần gần như nhau, sát một nghìn triệu, trong cả một đời.
 :::
 
@@ -43,7 +43,7 @@ Hãy trả lời năm câu hỏi này trước. Nếu một câu trả lời kh�
 
 Đường đi qua chương nằm trong @fig:f1-15-chapter-map. Nó bắt đầu với công cụ, đường log-log và độ dốc của nó, rồi đặt công suất nghỉ của các loài thú theo khối lượng của chúng và đọc độ dốc khỏi đường. Hai chặng tiếp theo cân chính độ dốc ấy: giá trị ba phần tư mà Kleiber tìm ra, và giá trị hai phần ba mà quy tắc bề mặt tiên đoán, một cuộc tranh luận vẫn còn bỏ ngỏ. Chặng thứ năm đọc nhịp độ của đời sống khỏi độ dốc, và chặng cuối dọn sạch những lỗi thường gặp.
 
-::: figure fig:f1-15-chapter-map {fig=f1-15-chapter-map width=0.95 alt="A path with six stops, in two rows, each read from left to right, each with a number and a small icon. One, reading a log-log line, two sloping axes with a straight line. Two, the rate against mass, a dot climbing with size. Three, the three-quarter slope, a line marked three over four. Four, the two-thirds debate, two lines splitting apart. Five, the pace of life, a heart and a clock. Six, wrong ideas to watch for, a warning triangle. The first stop gives the tool, the next three read and weigh the slope, the fifth reads the pace, and the last gives the cautions."}
+::: figure fig:f1-15-chapter-map {fig=f1-15-chapter-map width=0.95 alt="Một lối đi với sáu chặng, xếp thành hai hàng, mỗi hàng đọc từ trái sang phải, mỗi chặng có một con số và một biểu tượng nhỏ. Một, đọc một đường log-log, hai trục với một đường thẳng dốc. Hai, tốc độ theo khối lượng, một chấm leo lên theo kích thước. Ba, độ dốc ba phần tư, một đường ghi ba trên bốn. Bốn, cuộc tranh luận hai phần ba, hai đường tách ra. Năm, nhịp độ của đời sống, một trái tim và một chiếc đồng hồ. Sáu, các ý sai cần để ý, một tam giác cảnh báo. Chặng đầu cho công cụ, ba chặng sau đọc và cân nhắc độ dốc, chặng thứ năm đọc nhịp độ, và chặng cuối cho các lời cảnh báo."}
 Sáu chặng, theo thứ tự bạn gặp. Bạn học đọc một luật lũy thừa khỏi một đường ở @sec:reading-a-log-log-line, đặt công suất nghỉ theo khối lượng ở @sec:the-rate-against-mass, gặp độ dốc ba phần tư ở @sec:the-three-quarter-slope, cân nó với độ dốc hai phần ba ở @sec:the-two-thirds-debate, đọc nhịp độ của đời sống ở @sec:the-pace-of-life, và dọn sạch những ý sai ở @sec:size-and-pace-wrong-ideas.
 :::
 

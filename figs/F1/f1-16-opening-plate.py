@@ -14,10 +14,11 @@ def card(c, x0, x1, y0, y1, fill):
 
 @figure("f1-16-opening-plate", size=(w(1), 3.3), aspect="auto",
         alt="Two cards side by side. The left card, headed a number with a home, carries one figure, about 38"
-            " trillion bacteria, and four lines below it: method, a volume times a density; organism, a reference"
-            " man of 70 kilograms; condition, the large intestine; range, about a factor of two. A source line at"
-            " the foot names a 2016 paper. The right card, headed a number with no home, carries one figure, ten to"
-            " one, floating alone, with the four lines blank and the source line marked with a question mark.")
+            " trillion bacteria, and four lines below it: method, a volume times a density; organism, a"
+            " reference man of 70 kilograms; condition, the large intestine; range, about a factor of two. A"
+            " source line at the foot reads Sender, Fuchs and Milo, 2016. The right card, headed a number with"
+            " no home, carries one figure, ten to one, floating alone, with the four lines blank and the source"
+            " line marked with a question mark.")
 def opening_plate(c):
     gap = 0.5
     y0, y1 = 0.5, 8.2

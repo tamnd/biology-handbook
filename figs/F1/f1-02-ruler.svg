@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.52pt" height="84.97pt" viewBox="0 0 337.52 84.97">
 <!-- figure f1-02-ruler from figs/F1/f1-02-ruler.py, function ruler; fig:f1-02-ruler -->
-<metadata id="m3-figure">{"name": "f1-02-ruler", "source": "figs/F1/f1-02-ruler.py", "function": "ruler", "labels": ["fig:f1-02-ruler"], "sha256": "752fe65f05a2c13b2db71b1590b3f5f57dddb8decfc118053d495efb8aaf4a21", "alt": "A seed lying on a ruler marked in millimetres. Its end falls between the 7 and the 8. The reading is 7.45 millimetres: the 7 and the 4 are read straight off the marks, and the last 5 is a guess of the gap between marks. No digit comes after it."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-ruler", "source": "figs/F1/f1-02-ruler.py", "function": "ruler", "labels": ["fig:f1-02-ruler"], "sha256": "a52728e971708ed33ca27b8413af3806039e70b72328a77e75313c96d03afbd9", "alt": "A ruler marked in millimetres with a seed lying along it. The left end of the seed is at zero. The right end falls between the 7 and 8 millimetre marks, a little under halfway. A dashed line marks the end of the seed with the reading, seven point four five millimetres. A note beside it says that the 7 and the 4 are read, and that the last 5 is estimated."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

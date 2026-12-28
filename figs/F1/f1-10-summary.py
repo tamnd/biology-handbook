@@ -13,12 +13,14 @@ BOXES = [(0.62, "the rule", ("power =", "energy /", "time (watts)")),
 
 
 @figure("f1-10-summary", size=(w(1), 1.95), aspect="equal",
-        alt="Four boxes left to right joined by arrows. The first, the rule, reads power equals energy over time, in"
-            " watts. The second, the human, shows a person and a bulb and reads two thousand kilocalories a day"
-            " equals about one hundred watts. The third, per kilogram, shows a weight and a sun and reads one hundred"
-            " watts over seventy kilograms equals about one point four watts a kilogram, seven thousand times the"
-            " Sun. The fourth, the organs, shows a body with the brain shaded dark and reads the brain is two per cent"
-            " of the weight but a fifth of the power. One rule carried from a whole person to one costly organ.")
+        alt="Four panels in a row joined by arrows, each a worked step from the chapter. The first panel, the"
+            " rule, reads power equals energy over time, in watts. The second, the human, shows a person and a"
+            " bulb and reads two thousand kilocalories a day equals about one hundred watts. The third, per"
+            " kilogram, shows a small weight and reads one hundred watts over seventy kilograms equals about one"
+            " point four watts a kilogram, seven thousand times the Sun. The fourth, the organs, shows a body"
+            " with the brain shaded dark and reads the brain, two per cent of the weight, takes a fifth of the"
+            " power. The picture shows one rule, power as energy over time, carried from a whole person down to"
+            " one costly organ.")
 def summary(c):
     # the unit of the canvas is one inch
     for x, title, lines in BOXES:

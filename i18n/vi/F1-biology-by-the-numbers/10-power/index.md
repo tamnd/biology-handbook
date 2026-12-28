@@ -1,7 +1,7 @@
 ---
 title: Công suất
 source: content/F1-biology-by-the-numbers/10-power/index.md
-source_hash: 974e72b8
+source_hash: ba0f1c90
 translator: agent:f1-ch10
 reviewed_by: ""
 ---

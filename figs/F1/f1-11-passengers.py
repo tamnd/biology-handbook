@@ -8,11 +8,12 @@ from bhb.figlib import figure, tint
 
 
 @figure("f1-11-passengers", size=(w(0.85), 2.3), aspect="equal",
-        alt="A human body in outline with the gut inside. The large intestine, the colon, is shaded dark and"
-            " labelled about thirty-eight trillion bacteria in about four tenths of a litre. The skin, mouth,"
-            " stomach and small intestine are shaded faintly and labelled together only a few per cent. A box to the"
-            " side reads total bacterial mass about zero point two kilograms. Almost all your bacteria live in one"
-            " organ, the colon, and they weigh only about two hundred grams in all.")
+        alt="A human body in outline with the gut drawn inside. The large intestine, the colon, is shaded dark"
+            " and labelled about thirty-eight trillion bacteria in about four tenths of a litre. The mouth,"
+            " stomach and small intestine are shaded faintly, and a label says that they and the skin together"
+            " hold only a few per cent. A box to the side reads total bacterial mass about 0.2 kilograms. The"
+            " picture shows that almost all the bacteria you carry live in one organ, the colon, and that they"
+            " weigh only about two hundred grams in all.")
 def passengers(c):
     # the unit of the canvas is one inch
     x, y, pale = 0.6, 0.1, tint("ink", 0.88)

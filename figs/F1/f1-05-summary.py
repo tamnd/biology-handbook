@@ -16,12 +16,12 @@ SMALL_COUNTS = [1, 0, 2, 1, 0, 1, 1, 0, 3, 1, 2, 0]          # an average of one
 
 
 @figure("f1-05-summary", size=(w(0.75), 2.8), aspect="equal",
-        alt="The chapter in one picture. In the centre is the relation: the count equals the concentration times the"
-            " volume times Avogadro's number. An arrow to the left, labelled divide, leads from a count back to a"
-            " concentration. To the right stand three worked rungs for an Escherichia coli: one nanomolar gives about"
-            " one copy, one micromolar gives about six hundred, two hundred millimolar gives about one hundred"
-            " million. Below sits a field of cells with an average of one copy each, some empty and some with two,"
-            " labelled chance rules when the count is small.")
+        alt="The chapter in one picture. In the centre is the relation: the count equals the concentration"
+            " times the volume times Avogadro's number. An arrow down, labelled divide, leads from a count back"
+            " to a concentration. To the right stand three worked rungs for an Escherichia coli: one nanomolar"
+            " gives about one copy, one micromolar gives about six hundred, two hundred millimolar gives about"
+            " one hundred million. Below sits a field of cells with an average of one copy each, some empty and"
+            " some with two, labelled chance rules when the count is small.")
 def summary(c):
     # the central relation; the unit of the canvas is one inch
     c.rounded_rect(0.0, 1.95, 2.0, 2.45, 0.06, color="ink", width=1.2, fill=tint("accent", 0.9))

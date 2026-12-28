@@ -26,12 +26,12 @@ def across(volume):
 
 
 @figure("f1-05-cell-volumes", size=(w(0.85), 2.5), aspect="equal",
-        alt="Three cells drawn to scale against a volume axis marked in femtolitres by powers of ten, from one to ten"
-            " thousand. A small rod on the left is Escherichia coli at one femtolitre, the same as one cubic"
-            " micrometre. A middle round cell is budding yeast at about forty femtolitres. A large round cell on the"
-            " right is a human cell at about two thousand femtolitres, which is two picolitres. A note reads one"
-            " femtolitre is one cubic micrometre. The cells grow from left to right by thousands, so a human cell"
-            " holds a few thousand times the volume of a bacterium.")
+        alt="Three cells drawn to scale above a volume axis marked in femtolitres by powers of ten, from one to"
+            " ten thousand. A small rod on the left is Escherichia coli at one femtolitre, the same as one cubic"
+            " micrometre. A middle round cell is budding yeast at about forty femtolitres. A large round cell on"
+            " the right is a human cell at about two thousand femtolitres, which is two picolitres. A note on"
+            " the axis reads one femtolitre is one cubic micrometre. The cells grow from left to right by"
+            " thousands, so a human cell holds a few thousand times the volume of a bacterium.")
 def cell_volumes(c):
     # the unit of the canvas is one inch
     c.segment((-0.2, 0), (4.2, 0), color="muted", width=1.0, arrow="->")

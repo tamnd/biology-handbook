@@ -6,9 +6,10 @@ from bhb.figlib import figure
 
 
 @figure("f1-02-ruler", size=(w(0.9), 2.3), aspect="equal",
-        alt="A seed lying on a ruler marked in millimetres. Its end falls between the 7 and the 8. The reading is"
-            " 7.45 millimetres: the 7 and the 4 are read straight off the marks, and the last 5 is a guess of the"
-            " gap between marks. No digit comes after it.")
+        alt="A ruler marked in millimetres with a seed lying along it. The left end of the seed is at zero. The"
+            " right end falls between the 7 and 8 millimetre marks, a little under halfway. A dashed line marks"
+            " the end of the seed with the reading, seven point four five millimetres. A note beside it says"
+            " that the 7 and the 4 are read, and that the last 5 is estimated.")
 def ruler(c):
     # the ruler body
     c.rounded_rect(0, 0, 12, 0.8, r=0.06, color="ink", fill="white")
