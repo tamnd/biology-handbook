@@ -1,0 +1,12 @@
+key: gelman2014
+type: article
+authors: [Andrew Gelman, Eric Loken]
+title: 'The Statistical Crisis in Science'
+journal: American Scientist
+volume: 102
+number: 6
+year: 2014
+pages: 460-465
+doi: 10.1511/2014.111.460
+open: true
+note: Introduces the garden of forking paths, showing inflated error rates without a deliberate hunt.
