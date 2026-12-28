@@ -15,8 +15,8 @@ def _x(v):
 
 
 @figure("f1-03-low-and-high", size=(w(0.8), 2.3), aspect="auto",
-        alt="A logarithmic scale of the leaves on one twig, marked at 10, 20, 50, 100 and 200, the tick spacings"
-            " shrinking to the right as on a ratio scale. A shaded band runs from a low of 20 to a high of 80. Below"
+        alt="A logarithmic scale of the leaves on one twig, marked at 10, 20, 50, 100 and 200, spaced by"
+            " ratio, so that equal steps are equal factors. A shaded band runs from a low of 20 to a high of 80. Below"
             " the band the words you are sure it lies in here. A lone question mark hovers over the band to show no"
             " single point is claimed yet.")
 def low_and_high(c):

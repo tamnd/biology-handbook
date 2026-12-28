@@ -21,12 +21,12 @@ def summary(c):
     c.text((0.5, 1.95), "with a source", pos="right", size="footnotesize", color="mutedtext")
 
     c.arrow((3.7, 3.4), (5.2, 4.0), color="muted", width=0.8)
-    c.text((4.3, 4.0), "check", pos="above", size="footnotesize", color="accent")
+    c.text((4.3, 3.95), "check", pos="above", size="footnotesize", color="accent")
     c.rounded_rect(5.3, 3.5, 8.9, 4.5, 0.2, color="muted", width=0.9, fill="white")
     c.text((7.1, 4.0), "catch a claim", pos="center", size="footnotesize")
 
     c.arrow((3.7, 2.4), (5.2, 1.5), color="muted", width=0.8)
-    c.text((4.3, 1.85), "estimate", pos="below", size="footnotesize", color="accent")
+    c.text((4.25, 1.45), "estimate", pos="below", size="footnotesize", color="accent")
     c.rounded_rect(5.3, 0.9, 8.9, 1.9, 0.2, color="muted", width=0.9, fill="white")
     c.text((7.1, 1.4), "chain an estimate", pos="center", size="footnotesize")
 

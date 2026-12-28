@@ -15,7 +15,7 @@ reviewed_by: ""
 
 @fig:f1-05-summary đặt cả chương lên một bức tranh.
 
-::: figure fig:f1-05-summary {fig=f1-05-summary width=0.75 alt="Cả chương trong một bức tranh. Ở giữa là quan hệ: số đếm bằng nồng độ nhân thể tích nhân số Avogadro. Một mũi tên sang trái, dán nhãn chia, dẫn từ một số đếm trở lại một nồng độ. Bên phải đứng ba bậc đã tính cho một Escherichia coli: một nanômôlan cho khoảng một bản, một micrômôlan cho khoảng sáu trăm, hai trăm milimôlan cho khoảng một trăm triệu. Bên dưới là một cánh đồng tế bào với trung bình một bản mỗi tế bào, một số rỗng và một số có hai, dán nhãn may rủi quyết định khi số đếm nhỏ."}
+::: figure fig:f1-05-summary {fig=f1-05-summary width=0.75 alt="Cả chương trong một bức tranh. Ở giữa là quan hệ: số đếm bằng nồng độ nhân thể tích nhân số Avogadro. Một mũi tên xuống dưới, dán nhãn chia, dẫn từ một số đếm trở lại một nồng độ. Bên phải đứng ba bậc đã tính cho một Escherichia coli: một nanômôlan cho khoảng một bản, một micrômôlan cho khoảng sáu trăm, hai trăm milimôlan cho khoảng một trăm triệu. Bên dưới là một cánh đồng tế bào với trung bình một bản mỗi tế bào, một số rỗng và một số có hai, dán nhãn may rủi quyết định khi số đếm nhỏ."}
 Cả chương trong một bức tranh. Một số đếm là một nồng độ nhân một thể tích nhân số Avogadro, và quan hệ chạy cả hai chiều. Trong một *E. coli* quy tắc đọc một nanômôlan là khoảng một bản. Khi số đếm nhỏ, trung bình che giấu một độ tản, và may rủi quyết định.
 :::
 

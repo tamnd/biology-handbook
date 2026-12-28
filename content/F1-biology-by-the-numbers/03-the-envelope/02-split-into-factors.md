@@ -10,7 +10,7 @@ $$ \text{leaves} = \frac{\text{leaves}}{\text{twig}} \times \frac{\text{twigs}}{
 
 Each factor on the right is a ratio you can picture: the leaves clustered on a single twig, the twigs that fan from a small branch, the branches that rise from a great limb, and the few limbs that leave the trunk. @fig:f1-03-factor-tree draws the split as a tree of its own, the quantity at the root and the guessable factors as branches.
 
-::: figure fig:f1-03-factor-tree {fig=f1-03-factor-tree width=0.85 alt="A diagram shaped like a tree lying on its side. At the left root is the unknown, the leaves on a tree. It branches to the right into four factors written as ratios: leaves per twig, twigs per branch, branches per limb, and limbs per tree. A line under the four shows them multiplied together to give the root. Beside it, smaller, the piano example branches the same way: people, into households, into pianos, into tuners."}
+::: figure fig:f1-03-factor-tree {fig=f1-03-factor-tree width=0.85 alt="A diagram shaped like a tree lying on its side. At the left root is the unknown, the leaves on a tree. It branches to the right into four factors written as ratios: leaves per twig, twigs per branch, branches per limb, and limbs per tree. A line under the four shows them multiplied together to give the root. Below it, the piano example goes the same way: people, to homes, to pianos, to tuners."}
 Splitting the unknown into factors. The quantity you want sits at the root; the factors you can guess are the branches. Each is a ratio of one layer to the next, and their product rebuilds the whole. A good split has few factors, and each one is something you can picture and guess.
 :::
 

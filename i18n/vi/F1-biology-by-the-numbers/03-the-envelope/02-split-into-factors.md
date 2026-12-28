@@ -14,7 +14,7 @@ $$ \text{lá} = \frac{\text{lá}}{\text{nhánh con}} \times \frac{\text{nhánh c
 
 Mỗi thừa số bên phải là một tỉ số bạn có thể hình dung: những chiếc lá tụm trên một nhánh con, những nhánh con toả từ một nhánh nhỏ, những nhánh vươn từ một cành lớn, và vài cành rời khỏi thân. @fig:f1-03-factor-tree vẽ phép tách thành một cái cây của riêng nó, đại lượng ở gốc và các thừa số đoán được là các nhánh.
 
-::: figure fig:f1-03-factor-tree {fig=f1-03-factor-tree width=0.85 alt="Một sơ đồ hình một cái cây nằm nghiêng. Ở gốc bên trái là ẩn số, số lá trên một cây. Nó phân nhánh sang phải thành bốn thừa số viết dưới dạng tỉ số: lá trên một nhánh con, nhánh con trên một nhánh, nhánh trên một cành, và cành trên một cây. Một đường dưới bốn cái cho thấy chúng được nhân lại với nhau để cho ra gốc. Bên cạnh, nhỏ hơn, ví dụ đàn piano phân nhánh theo cùng cách: người, thành hộ, thành đàn piano, thành người lên dây."}
+::: figure fig:f1-03-factor-tree {fig=f1-03-factor-tree width=0.85 alt="Một sơ đồ hình một cái cây nằm nghiêng. Ở gốc bên trái là ẩn số, số lá trên một cây. Nó phân nhánh sang phải thành bốn thừa số viết dưới dạng tỉ số: lá trên một nhánh con, nhánh con trên một nhánh, nhánh trên một cành, và cành trên một cây. Một đường dưới bốn cái cho thấy chúng được nhân lại với nhau để cho ra gốc. Bên dưới, ví dụ đàn piano đi theo cùng cách: từ người, tới nhà, tới đàn piano, tới người lên dây."}
 Tách ẩn số thành các thừa số. Đại lượng bạn muốn nằm ở gốc; các thừa số bạn có thể đoán là các nhánh. Mỗi cái là một tỉ số của một lớp so với lớp kế tiếp, và tích của chúng dựng lại cái toàn thể. Một phép tách tốt có ít thừa số, và mỗi cái là một thứ bạn có thể hình dung và đoán.
 :::
 

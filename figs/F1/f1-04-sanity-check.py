@@ -27,8 +27,8 @@ def sanity_check(c):
     c.segment((X0, yb), (X1, yb), color="ink", width=1.0)
     for v, name in DECADES:
         x = X(v)
-        c.tick((x, yb), (0, -1), length=2.2)
-        c.label((x, yb - 0.35), name, pos="below", size="footnotesize", color="mutedtext")
+        c.tick((x, yb), (0, -1), length=4)
+        c.label((x, yb - 0.1), name, pos="below", size="footnotesize", color="mutedtext")
 
     xt, xc = X(TRUE), X(CLAIM)
     c.point((xt, yb), color="ink", r=2.4)

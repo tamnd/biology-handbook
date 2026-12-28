@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.71pt" height="211.52pt" viewBox="0 0 280.71 211.52">
 <!-- figure f1-04-summary from figs/F1/f1-04-summary.py, function summary; fig:f1-04-summary -->
-<metadata id="m3-figure">{"name": "f1-04-summary", "source": "figs/F1/f1-04-summary.py", "function": "summary", "labels": ["fig:f1-04-summary"], "sha256": "8c42d38c4202de85c0268fe0e463ea530d39a47c6ccaa86826067ad2bc760d80", "sidecar": "b22d13f8b1f4b8c26375a37d4745caeaf3f2a87a2170d12861b35f988e308d20", "alt": "The chapter in one picture. On the left, a benchmark card with its four parts labelled: the value one cubic micrometre, the organism Escherichia coli, the condition growing, and the source. On the right, two arrows leaving the card. The first arrow, labelled check, points to a claim being tested against the benchmark. The second arrow, labelled estimate, points to a chain of benchmarks multiplied together. Below, a short reminder that a benchmark is good to about a factor of two and moves with its condition."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-summary", "source": "figs/F1/f1-04-summary.py", "function": "summary", "labels": ["fig:f1-04-summary"], "sha256": "cc10be3c16686fad67bf4e5189a0ca8432cdf143059e2dd661ac16f4db2d9e90", "sidecar": "b22d13f8b1f4b8c26375a37d4745caeaf3f2a87a2170d12861b35f988e308d20", "alt": "The chapter in one picture. On the left, a benchmark card with its four parts labelled: the value one cubic micrometre, the organism Escherichia coli, the condition growing, and the source. On the right, two arrows leaving the card. The first arrow, labelled check, points to a claim being tested against the benchmark. The second arrow, labelled estimate, points to a chain of benchmarks multiplied together. Below, a short reminder that a benchmark is good to about a factor of two and moves with its condition."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -224,10 +224,10 @@
 <use xlink:href="#glyph-0-5" x="64.839" y="126.409"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-19" x="123.299" y="22.347"/>
-<use xlink:href="#glyph-0-11" x="127.879" y="22.347"/>
-<use xlink:href="#glyph-0-20" x="130.303" y="22.347"/>
-<use xlink:href="#glyph-0-0" x="134.302" y="22.347"/>
+<use xlink:href="#glyph-0-19" x="123.299" y="24.751"/>
+<use xlink:href="#glyph-0-11" x="127.879" y="24.751"/>
+<use xlink:href="#glyph-0-20" x="130.303" y="24.751"/>
+<use xlink:href="#glyph-0-0" x="134.302" y="24.751"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-21" x="189.692" y="28.614"/>
@@ -251,16 +251,16 @@
 <use xlink:href="#glyph-0-7" x="247.573" y="28.614"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-25" x="114.227" y="139.195"/>
-<use xlink:href="#glyph-0-15" x="118.977" y="139.195"/>
-<use xlink:href="#glyph-0-3" x="123.459" y="139.195"/>
+<use xlink:href="#glyph-0-25" x="112.643" y="158.286"/>
+<use xlink:href="#glyph-0-15" x="117.394" y="158.286"/>
+<use xlink:href="#glyph-0-3" x="121.876" y="158.286"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-10" x="129.525" y="139.195"/>
-<use xlink:href="#glyph-0-25" x="131.887" y="139.195"/>
-<use xlink:href="#glyph-0-26" x="136.637" y="139.195"/>
-<use xlink:href="#glyph-0-5" x="141.119" y="139.195"/>
-<use xlink:href="#glyph-0-14" x="145.968" y="139.195"/>
+<use xlink:href="#glyph-0-10" x="127.941" y="158.286"/>
+<use xlink:href="#glyph-0-25" x="130.303" y="158.286"/>
+<use xlink:href="#glyph-0-26" x="135.053" y="158.286"/>
+<use xlink:href="#glyph-0-5" x="139.535" y="158.286"/>
+<use xlink:href="#glyph-0-14" x="144.384" y="158.286"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-27" x="186.73" y="152.636"/>

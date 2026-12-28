@@ -2,7 +2,7 @@
 title: Crowds
 ---
 
-::: figure fig:f1-06-opening-plate {fig=f1-06-opening-plate width=1 alt="Two panels at the same scale. The left panel, marked a test tube, shows a few protein shapes scattered in clear space with wide gaps between them, the way an enzyme is studied in the laboratory. The right panel, marked the inside of a cell, shows the same kind of protein shapes packed almost solid, with ribosomes, strands of RNA and DNA threaded between them and only thin channels of water left. Both panels are drawn to one scale, so the only difference is how many molecules fill the space. The cell holds about a hundred times as many large molecules in the same volume as the tube."}
+::: figure fig:f1-06-opening-plate {fig=f1-06-opening-plate width=1 alt="Two panels at the same scale. The left panel, marked a test tube, shows two protein shapes far apart in clear space, the way an enzyme is studied in the laboratory. The right panel, marked the inside of a cell, shows the same kind of protein shapes packed so close that they almost touch, with two ribosomes, a strand of DNA and a strand of RNA between them and only thin channels of water left. Both panels are drawn to one scale, so the only difference is how many molecules fill the space. The cell holds about a hundred times as many large molecules in the same volume as the tube."}
 Left, proteins in a test tube at the concentration a laboratory uses, 1 to 10 grams in a litre. Right, the inside of an *Escherichia coli* cell at the same scale, where large molecules reach 300 to 400 grams in a litre and almost touch. Both are drawn to one scale. After Goodsell [@goodsell1991]; concentration from [@zimmerman1991].
 :::
 

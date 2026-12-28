@@ -15,7 +15,7 @@ reviewed_by: ""
 
 @fig:f1-06-summary đặt chương lên một bức tranh.
 
-::: figure fig:f1-06-summary {fig=f1-06-summary width=0.75 alt="Một hình vuông duy nhất vẽ như bên trong một tế bào, nhồi khoảng một phần tư đầy các hình protein, các ribosome và một sợi axit nucleic, với các kênh nước mỏng giữa chúng. Bốn nhãn chỉ vào bức tranh: các đại phân tử ở 300 đến 400 gam trên lít; chúng lấp đầy khoảng một phần tư thể tích; khoảng cách từ protein này tới protein kế tiếp khoảng sáu nanômét; và khoảng sáu nghìn phân tử nước vây quanh mỗi protein. Một chuỗi mũi tên ngắn dọc theo đáy đọc là nồng độ, rồi số đếm, rồi khoảng cách."}
+::: figure fig:f1-06-summary {fig=f1-06-summary width=0.75 alt="Một hình vuông duy nhất vẽ như bên trong một tế bào, nhồi khoảng một phần tư đầy các hình protein, một ribosome và một sợi axit nucleic, với các kênh nước mỏng giữa chúng. Bốn nhãn nằm cạnh bức tranh: các đại phân tử ở 300 đến 400 gam trên lít; chúng lấp đầy khoảng một phần tư thể tích; khoảng cách từ protein này tới protein kế tiếp khoảng sáu nanômét; và khoảng sáu nghìn phân tử nước vây quanh mỗi protein. Một chuỗi mũi tên ngắn dọc theo đáy đọc là nồng độ, rồi số đếm, rồi khoảng cách."}
 Chương trong một bức tranh. Hãy che các nhãn và nói, với đám đông vẽ ở đây, nồng độ là bao nhiêu, nó lấp đầy phần nào của thể tích, các protein nằm cách nhau bao xa, và khoảng cách ấy suy ra từ số đếm thế nào.
 :::
 

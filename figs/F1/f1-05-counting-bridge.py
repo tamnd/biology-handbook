@@ -6,15 +6,12 @@ moles to molecules.
 from _f1_05 import CODE, w  # noqa: F401
 from bhb.figlib import figure, tint
 
-# (centre y, title, subtitle)
-BANDS = [
-    (6.4, "grams", "a mass on a balance"),
-    (3.8, "moles", "an amount of substance"),
-    (1.2, "molecules", "a count"),
-]
+
+# (the lower edge, title, subtitle), in inches
+BANDS = [(2.1, "grams", "a mass on a balance"), (1.05, "moles", "an amount of substance"), (0.0, "molecules", "a count")]
 
 
-@figure("f1-05-counting-bridge", size=(w(0.8), 3.2), aspect="auto",
+@figure("f1-05-counting-bridge", size=(w(0.8), 2.8), aspect="equal",
         alt="A bridge with three rungs drawn as three stacked bands joined by arrows that point both ways. The top"
             " band is labelled grams, a mass you read off a balance. The middle band is labelled moles, the amount of"
             " substance. The bottom band is labelled molecules, the count. The arrow from grams to moles is labelled"
@@ -22,22 +19,15 @@ BANDS = [
             " arrows run both ways, so the bridge is crossed in either direction. The picture shows that a mass becomes"
             " a count, and a count becomes a mass, through the mole.")
 def counting_bridge(c):
-    xl, xr = 1.6, 6.4
-    for cy, title, sub in BANDS:
-        c.rounded_rect(xl, cy - 0.7, xr, cy + 0.7, 0.18, color="ink", width=1.1, fill=tint("accent", 0.92))
-        c.text(((xl + xr) / 2, cy + 0.22), title, pos="center", size="normalsize")
-        c.text(((xl + xr) / 2, cy - 0.32), sub, pos="center", size="footnotesize", color="mutedtext")
-    xmid = (xl + xr) / 2
-    # grams <-> moles
-    c.arrow((xmid - 0.35, BANDS[0][0] - 0.7), (xmid - 0.35, BANDS[1][0] + 0.7), color="muted", width=0.9)
-    c.arrow((xmid + 0.35, BANDS[1][0] + 0.7), (xmid + 0.35, BANDS[0][0] - 0.7), color="muted", width=0.9)
-    c.text((xr + 0.2, (BANDS[0][0] + BANDS[1][0]) / 2), "divide by", pos="right", size="footnotesize", color="accent")
-    c.text((xr + 0.2, (BANDS[0][0] + BANDS[1][0]) / 2 - 0.42), "the molar mass", pos="right",
-           size="footnotesize", color="accent")
-    # moles <-> molecules
-    c.arrow((xmid - 0.35, BANDS[1][0] - 0.7), (xmid - 0.35, BANDS[2][0] + 0.7), color="muted", width=0.9)
-    c.arrow((xmid + 0.35, BANDS[2][0] + 0.7), (xmid + 0.35, BANDS[1][0] - 0.7), color="muted", width=0.9)
-    c.label((xr + 0.2, (BANDS[1][0] + BANDS[2][0]) / 2), r"\times\, N_A", pos="right",
-            size="footnotesize", color="accent")
-    c.text((xr + 0.2, (BANDS[1][0] + BANDS[2][0]) / 2 - 0.42), "Avogadro's number", pos="right",
-           size="footnotesize", color="accent")
+    # the unit of the canvas is one inch
+    for y, title, sub in BANDS:
+        c.rounded_rect(0.0, y, 4.1, y + 0.5, 0.06, color="ink", width=1.1, fill=tint("accent", 0.92))
+        c.text((2.05, y + 0.34), "\\strut " + title, size="normalsize")
+        c.text((2.05, y + 0.14), "\\strut " + sub, size="footnotesize", color="mutedtext")
+    down = ["divide by the molar mass", "times Avogadro's number"]
+    up = ["times the molar mass", "divide by Avogadro's number"]
+    for (y, _, _), one, two in zip(BANDS, down, up):
+        c.arrow((1.93, y - 0.03), (1.93, y - 0.52), color="accent", width=0.9)
+        c.text((1.85, y - 0.275), "\\strut " + one, pos="left", size="footnotesize", color="accent", gap=0)
+        c.arrow((2.17, y - 0.52), (2.17, y - 0.03), color="muted", width=0.9)
+        c.text((2.25, y - 0.275), "\\strut " + two, pos="right", size="footnotesize", color="mutedtext", gap=0)

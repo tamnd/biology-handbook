@@ -11,7 +11,7 @@ title: Summary
 
 @fig:f1-06-summary puts the chapter on one picture.
 
-::: figure fig:f1-06-summary {fig=f1-06-summary width=0.75 alt="A single square drawn as the inside of a cell, packed about a quarter full with protein shapes, ribosomes and a strand of nucleic acid, with thin channels of water between. Four labels point into the picture: the macromolecules are at 300 to 400 grams per litre; they fill about a quarter of the volume; the spacing from one protein to the next is about six nanometres; and about six thousand water molecules surround each protein. A short arrow chain along the bottom reads concentration, then count, then spacing."}
+::: figure fig:f1-06-summary {fig=f1-06-summary width=0.75 alt="A single square drawn as the inside of a cell, packed about a quarter full with protein shapes, a ribosome and a strand of nucleic acid, with thin channels of water between. Four labels stand beside the picture: the macromolecules are at 300 to 400 grams per litre; they fill about a quarter of the volume; the spacing from one protein to the next is about six nanometres; and about six thousand water molecules surround each protein. A short arrow chain along the bottom reads concentration, then count, then spacing."}
 The chapter in one picture. Cover the labels and say, for the crowd drawn here, what the concentration is, what share of the volume it fills, how far apart the proteins sit, and how that spacing follows from the count.
 :::
 
