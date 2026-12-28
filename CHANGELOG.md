@@ -44,6 +44,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - Chapter 16 of Volume F4 Experiments and Statistics, in English and Vietnamese, with its figures. Chapter 16, "The honest report", teaches that a plan written before you look keeps the false-alarm rate at the line you chose, how the garden of forking paths and a story told as a prediction empty a p value of its meaning, why a report gives the effect with its interval, and how open data and the registered report let another team check the work. It closes the volume.
 - Four F4 concepts now have their home in a section of Volume F4 Chapter 16: preregistration in Section 1, p-hacking in Section 2, harking in Section 3, and reproducibility in Section 5. The concept preregistration, promised earlier for Volume F16, takes its home here. The Vietnamese edition renders them as "đăng kí trước", "p-hacking", "HARKing" and "khả năng tái lập".
 
+### Changed
+
+- The handbook now pins biology-lean v0.10.0. The file `lean/book.json` is the asset of that release. It has 21 ties: 14 for Chapter 2 of Volume C1 and 7 for Volume F4. The earlier pin, v0.1.0, had none.
+
 ### Fixed
 
 - Chapter 13 of Volume F4, "Many groups", now shows its three missing figures in English and Vietnamese: the climb of the false-alarm chance, the spread between and within groups, and the F distribution for 3 and 16 degrees of freedom. The text now puts the hump of that F distribution near 0.3; it said a little below one.

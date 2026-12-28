@@ -4,8 +4,8 @@
 # The formal source: the commit of biology-lean that lean/book.json comes from.
 # lean/book.json is the asset book.json of the release lean_tag of biology-lean.
 lean_repo: tamnd/biology-lean
-lean_commit: cea2c06f47c184cc17d52b3318dc95e7ada3a30e   # main of biology-lean at the tag below
-lean_tag: v0.1.0                 # the tag of biology-lean at that commit
+lean_commit: 238ec6e97ba4f65f00c9a732c532d416a35fd60c   # main of biology-lean at the tag below
+lean_tag: v0.10.0                # the tag of biology-lean at that commit
 mathlib_tag: v4.36.0             # commit fc4f59e577feb1a4956671bc04ac18aaaf8cd842 in the lake-manifest of biology-lean
 lean_toolchain: leanprover/lean4:v4.36.0
 
