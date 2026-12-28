@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-biology-by-the-numbers/12-growth/solutions.md
-source_hash: d722f7a9
+source_hash: 1fe02f2e
 translator: agent:f1-ch12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Bạn chia khối lượng Trái Đất, khoảng $\qty{6e24}{kg}$, cho khối l
 :::
 
 ::: answer chk:f1-12-44-hours
-$t = 132 \times \qty{20}{min} = \qty{2640}{min} = \qty{44}{h}$, khoảng 1,8 ngày. Phần lớn khối lượng cuối xuất hiện ở chặng cuối vì mỗi lần nhân đôi thêm nhiều khối lượng bằng tất cả những gì đã lớn ra trước nó, nên cục tế bào vẫn bé suốt phần lớn cú leo rồi vọt lên kích thước đầy đủ trong mấy lần nhân đôi cuối.
+$t = 132 \times \qty{20}{min} = \qty{2640}{min} = \qty{44}{h}$, khoảng 1,8 ngày. Phần lớn khối lượng cuối xuất hiện ở chặng cuối vì mỗi lần nhân đôi thêm nhiều khối lượng bằng tất cả những gì đã lớn ra trước nó, nên cục tế bào vẫn bé so với Trái Đất suốt phần lớn cú leo rồi vọt lên kích thước đầy đủ trong mấy lần nhân đôi cuối.
 :::
 
 ::: answer chk:f1-12-why-not

@@ -1,7 +1,7 @@
 ---
 title: 132 lần nhân đôi
 source: content/F1-biology-by-the-numbers/12-growth/03-the-132-doublings.md
-source_hash: 8ca78eb2
+source_hash: 7a4cf32f
 translator: agent:f1-ch12
 reviewed_by: ""
 ---
@@ -36,7 +36,11 @@ $$ t = 132 \times \qty{20}{min} = \qty{2640}{min} = \qty{44}{h} \approx 1.8 \tex
 Vậy một con vi khuẩn đơn độc, nhân đôi mỗi 20 phút không bị chặn, sẽ tạo ra một khối tế bào nặng bằng Trái Đất trong khoảng 44 giờ, chưa đầy hai ngày. Câu trả lời nghe phi lí cho câu hỏi hai ngày là có.
 :::
 
-@fig:f1-12-doublings-to-earth vẽ cú leo. Nó là một cái thang, mỗi bậc cho một khối mười lần nhân đôi, với khối lượng của cục tế bào đang lớn ghi bên cạnh những thứ quen thuộc: một hạt bụi, một hạt cát, một con sâu bọ, một con mèo, một con người, một ngọn núi, Trái Đất. Suốt phần lớn ngày đầu cục tế bào quá nhỏ để thấy. Đến 40 lần nhân đôi nó khoảng một gam, khối lượng của một đồng xu nhỏ, sau hơn nửa ngày lớn lên. Rồi đỉnh thang tới trong một cú vọt: từ một gam lên tới Trái Đất là 92 lần nhân đôi cuối, chưa đầy một ngày rưỡi, vì mỗi bậc giờ thêm nhiều khối lượng bằng tất cả những gì đã lớn ra cho tới đó.
+@fig:f1-12-doublings-to-earth vẽ cú leo. Trục khối lượng là trục lôgarit, nên mỗi khối mười lần nhân đôi nâng đường lên cùng một độ cao, một hệ số khoảng một nghìn, và cú leo là một đường thẳng. Những khối lượng quen thuộc đánh dấu chặng đường: một hạt cát, một gam, một con người, một ngọn núi, Trái Đất. Sau 30 lần nhân đôi, tức 10 giờ, cục tế bào có khối lượng của một hạt cát. Đến 40 lần nhân đôi nó khoảng một gam, khối lượng của một đồng xu nhỏ, sau hơn nửa ngày lớn lên. Rồi phần còn lại tới trong một cú vọt: từ một gam lên tới Trái Đất là 92 lần nhân đôi cuối, chưa đầy một ngày rưỡi. Phần lớn khối lượng đến ở cuối, vì mỗi lần nhân đôi thêm nhiều khối lượng bằng tất cả những gì đã lớn ra cho tới đó.
+
+::: figure fig:f1-12-doublings-to-earth {fig=f1-12-doublings-to-earth width=0.9 alt="Một biểu đồ với số lần nhân đôi từ không đến một trăm ba mươi hai trên trục ngang và khối lượng của cục tế bào tính bằng kilôgam trên trục đứng lôgarit, từ mười mũ trừ mười lăm lên đến mười mũ hai mươi lăm. Một đường thẳng leo đều từ góc dưới bên trái lên góc trên bên phải. Các điểm trên đường được đánh dấu: một tế bào ở không lần nhân đôi, một hạt cát ở ba mươi, một gam ở bốn mươi, một con người ở khoảng năm mươi sáu, một ngọn núi ở một trăm, và Trái Đất ở một trăm ba mươi hai. Cú leo thẳng trên trục lôgarit cho thấy mỗi khối lần nhân đôi nhân khối lượng lên cùng một hệ số."}
+Khối lượng của một cục tế bào bắt đầu từ một tế bào và nhân đôi không bị chặn. Trên trục lôgarit sự tăng trưởng là một đường thẳng, từ một tế bào ở $10^{-15}$ kilôgam đến Trái Đất ở $6 \times 10^{24}$ kilôgam sau 132 lần nhân đôi. Ở 20 phút một lần nhân đôi, cả cú leo mất 44 giờ.
+:::
 
 Độ lớn của kết quả đáng thêm một phép so sánh, vì 44 giờ ngắn đến thế. Một con người mất khoảng chín tháng để nuôi một em bé từ một tế bào, và em bé đó nặng vài kilôgam. Cũng 44 giờ đó, thứ sẽ, trên giấy, nuôi một con vi khuẩn lên khối lượng Trái Đất, sẽ không đưa một phôi người qua một cụm tế bào nhỏ. Khác biệt là thời gian nhân đôi và không gì khác: 20 phút so với khoảng một ngày. Rút ngắn thời gian nhân đôi và cú mất kiểm soát tới sớm hơn; chỉ một con số đó đặt ra cả nhịp, như @sec:doubling-time-and-rate làm cho chính xác.
 
