@@ -96,7 +96,7 @@
     vi: ruột khoang
   forms:
     en: [cnidarians]
-  home: A1/05-jellyfish-corals-and-anemones
+  home: A1/05-jellyfish-corals-and-anemones/01-a-hunter-without-a-head
   prerequisites: [body-plan]
 - id: stinging-cell
   term:
@@ -104,7 +104,7 @@
     vi: tế bào gai
   forms:
     en: [stinging cells]
-  home: A1/05-jellyfish-corals-and-anemones
+  home: A1/05-jellyfish-corals-and-anemones/03-the-stinging-cell
   prerequisites: [cnidarian]
 - id: nerve-net
   term:
@@ -112,7 +112,7 @@
     vi: mạng lưới thần kinh
   forms:
     en: [nerve nets]
-  home: A1/05-jellyfish-corals-and-anemones
+  home: A1/05-jellyfish-corals-and-anemones/04-a-net-of-nerves
   prerequisites: [cnidarian]
 - id: polyp
   term:
@@ -120,7 +120,7 @@
     vi: polip
   forms:
     en: [polyps]
-  home: A1/05-jellyfish-corals-and-anemones
+  home: A1/05-jellyfish-corals-and-anemones/02-one-plan-two-forms
   prerequisites: [cnidarian]
 - id: medusa
   term:
@@ -128,7 +128,7 @@
     vi: dạng sứa
   forms:
     en: [medusae]
-  home: A1/05-jellyfish-corals-and-anemones
+  home: A1/05-jellyfish-corals-and-anemones/02-one-plan-two-forms
   prerequisites: [cnidarian]
 - id: flatworm
   term:
@@ -136,7 +136,7 @@
     vi: giun dẹp
   forms:
     en: [flatworms]
-  home: A1/06-flatworms-and-other-small-lives
+  home: A1/06-flatworms-and-other-small-lives/01-a-worm-that-glides
   prerequisites: [bilaterian]
 - id: rotifer
   term:
@@ -144,7 +144,7 @@
     vi: trùng bánh xe
   forms:
     en: [rotifers]
-  home: A1/06-flatworms-and-other-small-lives
+  home: A1/06-flatworms-and-other-small-lives/06-animals-the-size-of-a-full-stop
   prerequisites: [bilaterian]
 - id: ribbon-worm
   term:
@@ -152,7 +152,7 @@
     vi: giun vòi
   forms:
     en: [ribbon worms]
-  home: A1/06-flatworms-and-other-small-lives
+  home: A1/06-flatworms-and-other-small-lives/05-flat-guests-and-long-hunters
   prerequisites: [flatworm]
 - id: gastrotrich
   term:
@@ -160,7 +160,7 @@
     vi: giun bụng lông
   forms:
     en: [gastrotrichs]
-  home: A1/06-flatworms-and-other-small-lives
+  home: A1/06-flatworms-and-other-small-lives/06-animals-the-size-of-a-full-stop
   prerequisites: [flatworm]
 - id: mollusc
   term:
@@ -168,7 +168,7 @@
     vi: thân mềm
   forms:
     en: [molluscs]
-  home: A1/07-snails-clams-and-squid
+  home: A1/07-snails-clams-and-squid/01-three-animals-one-plan
   prerequisites: [bilaterian]
 - id: mantle
   term:
@@ -176,13 +176,13 @@
     vi: vạt áo
   forms:
     en: [mantles]
-  home: A1/07-snails-clams-and-squid
+  home: A1/07-snails-clams-and-squid/01-three-animals-one-plan
   prerequisites: [mollusc]
 - id: torsion
   term:
     en: torsion
     vi: xoắn vặn
-  home: A1/07-snails-clams-and-squid
+  home: A1/07-snails-clams-and-squid/02-a-snail-with-a-twist
   prerequisites: [mollusc, mantle]
 - id: radula
   term:
@@ -190,7 +190,7 @@
     vi: lưỡi gai
   forms:
     en: [radulae]
-  home: A1/07-snails-clams-and-squid
+  home: A1/07-snails-clams-and-squid/05-a-tongue-of-teeth
   prerequisites: [mollusc]
 - id: annelid
   term:
@@ -198,7 +198,7 @@
     vi: giun đốt
   forms:
     en: [annelids]
-  home: A1/08-segmented-worms-and-lamp-shells
+  home: A1/08-segmented-worms-and-lamp-shells/01-a-worm-at-night
   prerequisites: [bilaterian]
 - id: body-segment
   term:
@@ -206,14 +206,14 @@
     vi: đốt thân
   forms:
     en: [body segments]
-  home: A1/08-segmented-worms-and-lamp-shells
+  home: A1/08-segmented-worms-and-lamp-shells/01-a-worm-at-night
   prerequisites: [bilaterian]
 - id: lophophore
   term:
     en: lophophore
   forms:
     en: [lophophores]
-  home: A1/08-segmented-worms-and-lamp-shells
+  home: A1/08-segmented-worms-and-lamp-shells/07-a-crown-of-tentacles
   prerequisites: [bilaterian]
 - id: nematode
   term:
