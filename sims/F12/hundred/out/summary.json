@@ -1,0 +1,10 @@
+{
+  "fall_as_a_share_of_the_ill": "1/4",
+  "fall_in_people_of_100": "1",
+  "ill_with": 3,
+  "ill_without": 4,
+  "seed": 20270101,
+  "side_effects": 2,
+  "simulated": true,
+  "trials": 2000
+}

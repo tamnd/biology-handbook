@@ -1,0 +1,19 @@
+One yeast cell at the start. The cells double every 2 hours.
+
+  after       food never runs out     sugar for 30 new cells     sugar left
+  0 hours                  1 cells                   1 cells           100 of 100
+  2 hours                  2 cells                   2 cells            97 of 100
+  4 hours                  4 cells                 3.8 cells            91 of 100
+  6 hours                  8 cells                 6.9 cells            80 of 100
+  8 hours                 16 cells                11.5 cells            65 of 100
+ 10 hours                 32 cells                16.9 cells            47 of 100
+ 12 hours                 64 cells                  22 cells            30 of 100
+ 14 hours                128 cells                25.9 cells            17 of 100
+ 16 hours                256 cells                28.3 cells             9 of 100
+ 18 hours                512 cells                29.6 cells             5 of 100
+ 20 hours              1,024 cells                30.3 cells             2 of 100
+ 22 hours              2,048 cells                30.7 cells             1 of 100
+ 24 hours              4,096 cells                30.8 cells             1 of 100
+
+With food that never runs out, each doubling makes as many new cells as there were cells before.
+With a limited amount of sugar the growth stops when the sugar is gone: no more than 31 cells.

@@ -1,0 +1,8 @@
+Two buckets of rain water. In each one 10 young mosquitoes hatch every day for 8 weeks: 560 in all.
+Each young one needs 7.18 days in the water before it has wings.
+
+The bucket that nobody touches:                486 fly away
+The bucket that is emptied every 7 days:         0 fly away
+
+The young need 7.18 days, and they never have more than 7. So none gets wings.
+In real life the young are not all alike. If two of three need up to a day more or less, about 5 in 100 get away.

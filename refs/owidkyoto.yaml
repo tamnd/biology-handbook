@@ -1,0 +1,9 @@
+key: owidkyoto
+type: web
+authors: [Our World in Data]
+title: 'Date of the peak cherry tree blossom in Kyoto'
+publisher: 'Our World in Data'
+url: https://ourworldindata.org/grapher/date-of-the-peak-cherry-tree-blossom-in-kyoto
+accessed: 2026-12-28
+open: true
+note: 'The data file was downloaded and the means were worked out from it: 838 years from 812 to 2026. Original data by Aono, Kazui, Saito and Katata.'

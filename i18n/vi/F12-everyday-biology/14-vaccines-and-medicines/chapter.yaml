@@ -1,0 +1,11 @@
+title: Vaccine và thuốc
+source: content/F12-everyday-biology/14-vaccines-and-medicines/chapter.yaml
+source_hash: 4e9e93c7
+translator: agent:f12-ch14
+reviewed_by: ""
+budget: 20
+concepts: [placebo, absolute-risk-reduction]
+figures: [f12-14-opening-plate, f12-14-chapter-map, f12-14-memory, f12-14-tablet, f12-14-trial-strip, f12-14-hundred, f12-14-four-numbers, f12-14-many, f12-14-summary]
+sims: [hundred]
+data: [rotavirus-trial]
+sources: [armah2010, cdc2024howvaccines, cdc2024rotavirus, cdc2024smallpox, cdc2026measlesspread, dipietrantonj2021, duex2020, gibney2019, guerra2017, haas2022, hrobjartsson2010, hviid2019, knapp2004, meier1972, mhra2026yellowcard, minta2024, mmwr1999intussusception, mmwr1999withdrawal, mrc1948, msd2025adherence, msd2026absorption, msd2026distribution, msd2026elimination, murphy2001, nhs2023anaphylaxis, nhs2023antihistamines, nhs2023rotavirus, nhs2023vaccination, nhs2024mmr, nhs2025measles, roeder2013, tashiro2008, vesikari2006, wakefield1998, wechsler2011, wu2023samoa, zaman2010]

@@ -1,0 +1,14 @@
+{
+  "beads": 200,
+  "exact_mean_with_no_lost_marks": 200,
+  "exact_sd_with_no_lost_marks": 44.5478,
+  "lost": 0,
+  "marked": 50,
+  "mean_estimate": 199.682,
+  "runs": 10000,
+  "sd_estimate": 44.4868,
+  "second": 50,
+  "seed": 20270101,
+  "share_of_ranges_that_hold_the_truth": 0.9786,
+  "simulated": true
+}

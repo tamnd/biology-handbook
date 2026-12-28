@@ -1,0 +1,10 @@
+# simulated: go run ./F12/bucket -temperature 30 -days 0 -spread 0 -every 7 -weeks 8 -hatch 10 -seed 20270101 -out F12/bucket/out
+temperature_c,food,days_needed,hatched,flown_away_untouched,flown_away_emptied
+21,plenty,13.37,560,427,0
+21,mean of all,16.23,560,397,0
+24,plenty,9.98,560,460,0
+24,mean of all,13.16,560,429,0
+27,plenty,8.45,560,477,0
+27,mean of all,11.51,560,444,0
+30,plenty,7.18,560,486,0
+30,mean of all,9.92,560,460,0

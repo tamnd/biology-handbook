@@ -1,0 +1,17 @@
+{
+  "clam_turns_from_1_mm_to_16_mm": 0.30102999566398114,
+  "flat_coil_turns_touch_below_d": 0.5,
+  "measured_shells": 0,
+  "shells": 8,
+  "simulated": true,
+  "snail_distance_after_turns_0_to_4": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "snail_turns_from_1_mm_to_16_mm": 4,
+  "steps_in_one_turn": 36,
+  "tower_turns_from_1_mm_to_16_mm": 12.42513487802156
+}

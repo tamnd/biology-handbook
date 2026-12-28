@@ -1,0 +1,9 @@
+key: androidlocation
+type: web
+authors: [Google]
+title: 'Location: getAccuracy'
+publisher: 'Android Developers'
+url: https://developer.android.com/reference/android/location/Location
+accessed: 2026-12-28
+open: true
+note: 'The page was read. The circle holds the true place with a chance of 68 percent.'

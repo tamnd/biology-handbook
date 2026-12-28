@@ -1,0 +1,11 @@
+key: col2026
+type: web
+authors: [Catalogue of Life]
+title: 'Catalogue of Life, base release of 4 December 2026'
+publisher: 'Catalogue of Life Foundation'
+url: https://doi.org/10.48580/dgzzv
+doi: 10.48580/dgzzv
+year: 2026
+accessed: 2026-12-28
+open: true
+note: 'Counts were read from the open interface of ChecklistBank, dataset 317052. Volume A1 counts names of rank species with the status accepted or provisionally accepted: 1,622,524 animals in 34 phyla, of them 131,203 marked as extinct. The counts of single groups leave out the extinct ones.'

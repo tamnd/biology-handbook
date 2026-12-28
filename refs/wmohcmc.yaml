@@ -1,0 +1,9 @@
+key: wmohcmc
+type: web
+authors: [World Meteorological Organization]
+title: 'World Weather Information Service: Ho Chi Minh City'
+publisher: 'World Meteorological Organization'
+url: https://worldweather.wmo.int/en/city.html?cityId=309
+accessed: 2026-12-28
+open: true
+note: 'The monthly table of the page was read from its data file. Means of 1991 to 2020.'

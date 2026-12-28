@@ -1,0 +1,10 @@
+key: gbiflamdong2026
+type: web
+authors: [GBIF.org]
+title: 'Occurrence search, animals of Lam Dong, Viet Nam, 28 December 2026'
+publisher: 'Global Biodiversity Information Facility'
+url: https://www.gbif.org/occurrence/search?taxon_key=1&gadm_gid=VNM.37_1
+year: 2026
+accessed: 2026-12-28
+open: true
+note: 'Counts of 148,919 records from 154 data sets, read with the open interface. gadmGid=VNM.37_1, taxonKey=1. The counts are in data/A1/province-records.'

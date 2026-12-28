@@ -1,0 +1,12 @@
+key: erlich2018
+type: article
+authors: ['Yaniv Erlich', 'Tal Shor', 'Itsik Pe’er', 'Shai Carmi']
+title: 'Identity inference of genomic data using long-range familial searches'
+journal: 'Science'
+volume: '362'
+number: '6415'
+year: 2018
+pages: '690-694'
+doi: '10.1126/science.aau4832'
+open: true
+note: 'Abstract read: 1.28 million people in a database; about 60 of 100 searches for people of European descent give a third cousin or closer.'

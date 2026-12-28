@@ -1,0 +1,33 @@
+code: F12
+title: Sinh học mỗi ngày
+slug: everyday-biology
+source: content/F12-everyday-biology/volume.yaml
+source_hash: 66f3d785
+translator: agent:f12-setup
+reviewed_by: ""
+description: >-
+  Vì sao một quả táo đã cắt lại chuyển sang màu nâu? Vì sao bạn thấy mệt lúc ba giờ chiều? Bạn gặp sinh học từ trước bữa sáng và suốt cả ngày, và không ai hỏi bạn đã học nó hay chưa. Cuốn sách này dành cho người đọc chưa có chút nền tảng nào: một người cha hay người mẹ, một người nấu ăn, một người làm vườn, một người đã rời trường học từ lâu. Mỗi chương bắt đầu ở một nơi mà bạn biết, trong bếp, ngoài cửa, bên những con vật trong nhà hay trong chính cơ thể bạn, và kết thúc với một điều mà bạn có thể làm hoặc đánh giá tốt hơn. Sách không có công thức nào mà bạn buộc phải theo, và mỗi từ mới đến sau sự vật mà nó gọi tên. Chương cuối cho bạn bảy câu hỏi để hỏi bất cứ tiêu đề nào về sức khoẻ. Sách giải thích cơ thể hoạt động như thế nào. Sách không phải là lời khuyên y khoa: về sức khoẻ của chính bạn, hãy hỏi bác sĩ, điều dưỡng hoặc dược sĩ.
+level: undergraduate
+year: 1
+budget: 320
+prerequisites: []
+math3: []
+physics3: []
+status: draft
+chapters:
+  - 01-bread-yoghurt-and-pickles
+  - 02-the-brown-apple
+  - 03-safe-to-eat
+  - 04-what-food-becomes
+  - 05-a-pot-on-the-window
+  - 06-under-the-garden
+  - 07-visitors
+  - 08-weeds-lawns-and-street-trees
+  - 09-the-dog-that-was-a-wolf
+  - 10-what-does-the-cat-see
+  - 11-sleep
+  - 12-move-breathe-sweat
+  - 13-a-cold-a-fever
+  - 14-vaccines-and-medicines
+  - 15-it-runs-in-the-family
+  - 16-is-it-true

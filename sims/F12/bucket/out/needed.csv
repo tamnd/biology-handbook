@@ -1,0 +1,11 @@
+# simulated: go run ./F12/bucket -temperature 30 -days 0 -spread 0 -every 7 -weeks 8 -hatch 10 -seed 20270101 -out F12/bucket/out
+days_needed,of_100_all_alike,of_100_with_a_spread_of_1_day
+4,42.8571,42.8626
+5,28.5714,28.6927
+6,14.2857,15.4759
+7,0,5.69918
+8,0,1.19022
+9,0,0.121296
+10,0,0.00545935
+11,0,0.000102075
+12,0,7.63738e-07

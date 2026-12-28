@@ -834,3 +834,88 @@
   dim: 1
   unit: 1
   home: E1/12-one-species-becomes-two
+
+# A1, Chapter 9, Roundworms and water bears
+
+- symbol: '\gamma'
+  name: surface tension
+  dim: M T^-2
+  unit: N/m
+  home: A1/09-roundworms-and-water-bears
+
+# A1, Chapter 6, Flatworms and other small lives
+
+- symbol: 'h'
+  name: thickness of a flat body
+  dim: L
+  unit: m
+  home: A1/06-flatworms-and-other-small-lives
+- symbol: 'm'
+  name: use of oxygen by one cubic metre of body in one second
+  dim: N L^-3 T^-1
+  unit: mol/(m^3 s)
+  home: A1/06-flatworms-and-other-small-lives
+
+# L5, Chapter 12, A fair sample
+
+- symbol: 'n'
+  name: number of finds, or number of squares drawn
+  dim: 1
+  unit: 1
+  home: L5/12-a-fair-sample
+- symbol: 'S'
+  name: number of species that live in a place
+  dim: 1
+  unit: 1
+  home: L5/12-a-fair-sample
+
+# L5, Chapter 13, Counting what hides
+
+- symbol: 'N'
+  name: number of animals in a closed place, or of beads in a jar
+  dim: 1
+  unit: 1
+  home: L5/13-counting-what-hides
+- symbol: 'M'
+  name: number of marked animals
+  dim: 1
+  unit: 1
+  home: L5/13-counting-what-hides
+- symbol: 'C'
+  name: size of the second catch
+  dim: 1
+  unit: 1
+  home: L5/13-counting-what-hides
+- symbol: 'R'
+  name: number of marked animals in the second catch
+  dim: 1
+  unit: 1
+  home: L5/13-counting-what-hides
+- symbol: 'r'
+  name: one possible number of marked animals in the second catch
+  dim: 1
+  unit: 1
+  home: L5/13-counting-what-hides
+- symbol: 'S'
+  name: standard error of the estimate of a number of animals
+  dim: 1
+  unit: 1
+  home: L5/13-counting-what-hides
+
+# L5, Chapter 10, Fungi, lichens and mosses
+
+- symbol: 'r'
+  name: radius of a round lichen
+  dim: L
+  unit: m
+  home: L5/10-fungi-lichens-and-mosses
+- symbol: 'g'
+  name: growth of the radius of a lichen in one year
+  dim: L T^-1
+  unit: mm/a
+  home: L5/10-fungi-lichens-and-mosses
+- symbol: 'T'
+  name: age of a stone
+  dim: T
+  unit: a
+  home: L5/10-fungi-lichens-and-mosses

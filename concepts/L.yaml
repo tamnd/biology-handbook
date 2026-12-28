@@ -201,27 +201,163 @@
   prerequisites: [fish-stock]
 
 # L5 Field Biology
+- id: field-biology
+  term:
+    en: field biology
+    vi: sinh học thực địa
+  home: L5/01-going-out/02-what-amateurs-gave
+  prerequisites: []
+- id: epiphyte
+  term:
+    en: epiphyte
+    vi: thực vật bì sinh
+  forms:
+    en: [epiphytes]
+  home: L5/01-going-out/01-one-tree-by-the-road
+  prerequisites: []
 - id: field-notebook
   term:
     en: field notebook
-  home: L5/02-the-notebook
+    vi: sổ ghi chép thực địa
+  forms:
+    en: [field notebooks]
+  home: L5/02-the-notebook/01-a-page-for-a-stranger
   prerequisites: []
 - id: identification-key
   term:
     en: identification key
-  home: L5/05-how-to-name-a-thing
+  home: L5/05-how-to-name-a-thing/02-a-key-in-the-field
   prerequisites: []
 - id: mark-and-recapture
   term:
     en: mark and recapture
     vi: đánh dấu và bắt lại
-  home: L5/13-counting-what-hides
+  home: L5/13-counting-what-hides/01-beads-in-a-jar
   prerequisites: []
 - id: biological-record
   term:
     en: biological record
-  home: L5/15-records-that-last
+  home: L5/15-records-that-last/01-four-parts-of-a-record
   prerequisites: [field-notebook]
+- id: coordinate-uncertainty
+  term:
+    en: coordinate uncertainty
+    vi: độ không chắc chắn của toạ độ
+  home: L5/04-time-and-place/06-how-sure-is-the-point
+  prerequisites: []
+- id: identification-confidence
+  term:
+    en: identification confidence
+  home: L5/05-how-to-name-a-thing/05-i-do-not-know
+  prerequisites: []
+- id: growth-habit
+  term:
+    en: growth habit
+    vi: dạng sống
+  forms:
+    en: [growth habits]
+  home: L5/06-trees-and-other-plants/01-the-whole-tree-first
+  prerequisites: []
+- id: field-mark
+  term:
+    en: field mark
+  forms:
+    en: [field marks]
+  home: L5/07-birds/02-field-marks
+  prerequisites: []
+- id: sound-picture
+  term:
+    en: sound picture
+  forms:
+    en: [sound pictures]
+  home: L5/07-birds/04-the-sound-picture
+  prerequisites: []
+- id: pitfall-trap
+  term:
+    en: pitfall trap
+    vi: bẫy hố
+  forms:
+    en: [pitfall traps]
+  home: L5/08-insects-and-other-small-animals/05-a-cup-in-the-soil
+  prerequisites: []
+- id: camera-trap
+  term:
+    en: camera trap
+    vi: bẫy ảnh
+  forms:
+    en: [camera traps]
+  home: L5/09-signs-of-the-unseen/05-a-camera-that-waits
+  prerequisites: []
+- id: plant-gall
+  term:
+    en: plant gall
+  forms:
+    en: [plant galls]
+  home: L5/09-signs-of-the-unseen/04-written-on-a-leaf
+  prerequisites: []
+- id: leaf-mine
+  term:
+    en: leaf mine
+  forms:
+    en: [leaf mines]
+  home: L5/09-signs-of-the-unseen/04-written-on-a-leaf
+  prerequisites: []
+- id: animal-sign
+  term:
+    en: animal sign
+  forms:
+    en: [animal signs]
+  home: L5/09-signs-of-the-unseen/01-four-prints-in-the-mud
+  prerequisites: []
+- id: transect
+  term:
+    en: transect
+    vi: tuyến lấy mẫu
+  forms:
+    en: [transects]
+  home: L5/12-a-fair-sample/03-a-line-across-a-change
+  prerequisites: []
+- id: sampling-effort
+  term:
+    en: sampling effort
+    vi: nỗ lực lấy mẫu
+  home: L5/12-a-fair-sample/05-an-hour-or-a-day
+  prerequisites: []
+- id: voucher-specimen
+  term:
+    en: voucher specimen
+  forms:
+    en: [voucher specimens]
+  home: L5/15-records-that-last/03-what-an-old-label-knows
+  prerequisites: [biological-record]
+- id: lichen-growth-form
+  term:
+    en: lichen growth form
+  forms:
+    en: [lichen growth forms]
+  home: L5/10-fungi-lichens-and-mosses/03-a-life-together
+  prerequisites: [lichen]
+- id: bioindicator
+  term:
+    en: bioindicator
+  forms:
+    en: [bioindicators]
+  home: L5/10-fungi-lichens-and-mosses/04-lichens-air-and-time
+  prerequisites: []
+- id: spore-print
+  term:
+    en: spore print
+  forms:
+    en: [spore prints]
+  home: L5/10-fungi-lichens-and-mosses/05-how-to-look-at-a-mushroom
+  prerequisites: []
+- id: flight-distance
+  term:
+    en: flight distance
+  forms:
+    en: [flight distances]
+  home: L5/16-care/01-how-near-is-too-near
+  prerequisites: []
 
 # L6 Ecosystems and Biogeochemistry
 - id: net-primary-production

@@ -1,0 +1,10 @@
+key: chapman2020sensitive
+type: web
+authors: ['Arthur D. Chapman']
+title: 'Current Best Practices for Generalizing Sensitive Species Occurrence Data'
+publisher: 'GBIF Secretariat'
+url: https://doi.org/10.15468/doc-5jp4-5g10
+year: 2020
+accessed: 2026-12-28
+open: true
+note: 'Read in part: grids of 0.1, 0.01 and 0.001 degrees, no random points, a note in the record, the original kept as it is.'

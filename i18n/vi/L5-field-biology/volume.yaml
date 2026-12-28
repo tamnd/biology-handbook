@@ -1,0 +1,34 @@
+code: L5
+title: Sinh học thực địa
+slug: field-biology
+source: content/L5-field-biology/volume.yaml
+source_hash: 5fe334c7
+translator: agent:l5-setup
+reviewed_by: ""
+description: >-
+  Hầu hết mọi người có thể kể tên hai mươi nhãn hàng mà không kể được tên năm cái cây trên chính con phố của mình. Sinh học thực địa là kĩ năng nhìn: bạn quan sát, gọi tên, đếm, ghi lại và kiểm tra. Nó chỉ tốn một cuốn sổ và một chút kiên nhẫn, và nó dùng được trong một con ngõ ở thành phố cũng như trong rừng. Tập sách này bắt đầu với việc đi ra ngoài và với cuốn sổ. Sau đó sách chỉ cách gọi tên những gì bạn thấy, từ cây đường phố và chim đến những con vật nhỏ dưới một chậu cây, và cách nói bạn chắc đến đâu. Phần tiếp theo là đếm: một mẫu công bằng, những con vật hay trốn, và một nghiên cứu nhỏ từ câu hỏi đến đồ thị. Phần cuối nói về cách chia sẻ những bản ghi mà một người lạ có thể kiểm tra và sử dụng, và về cách giữ gìn nơi chốn, các con vật và con người ở đó. Người đọc giữ một cuốn sổ trong một mùa ở một nơi và gọi tên năm mươi loài với độ chắc chắn được ghi rõ.
+level: undergraduate
+year: 1
+budget: 340
+prerequisites: [A1]
+math3: []
+physics3: []
+lean_lib: L5
+status: draft
+chapters:
+  - 01-going-out
+  - 02-the-notebook
+  - 03-drawing-and-photographs
+  - 04-time-and-place
+  - 05-how-to-name-a-thing
+  - 06-trees-and-other-plants
+  - 07-birds
+  - 08-insects-and-other-small-animals
+  - 09-signs-of-the-unseen
+  - 10-fungi-lichens-and-mosses
+  - 11-water-life
+  - 12-a-fair-sample
+  - 13-counting-what-hides
+  - 14-asking-a-question
+  - 15-records-that-last
+  - 16-care

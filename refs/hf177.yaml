@@ -1,0 +1,11 @@
+key: hf177
+type: web
+authors: [Tara Sackett, Aaron Ellison]
+title: 'Soil Arthropods in Hemlock Removal Experiment at Harvard Forest 2008, data set HF177'
+publisher: 'Harvard Forest Data Archive'
+url: https://harvardforest1.fas.harvard.edu/exist/apps/datasets/showData.html?id=hf177
+doi: 10.6073/pasta/1d65cf68f691248fe6d554f06b2c0da9
+year: 2008
+accessed: 2026-12-28
+open: true
+note: 'Version 10, CC0 1.0. Table hf177-03-spiders. The counts of the chapter use the adult spiders of the plots with girdled hemlocks: 617 spiders of 47 kinds in three rounds.'
