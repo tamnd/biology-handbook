@@ -827,7 +827,6 @@ entries:
     vi: cặp acid-base liên hợp
     home: F2
     source: university textbooks
-    note: a weak acid and the base it turns into when it gives up a proton
   - en: buffer capacity
     vi: dung lượng đệm
     home: F2
@@ -1208,7 +1207,8 @@ entries:
     vi: acetyl-CoA
     home: F3
     source: university textbooks
-    note: an acetyl group carried on coenzyme A by a thioester bond; the cell's activated two-carbon unit
+    kept: true
+    note: acetyl coenzyme A, the thioester that is the cell's acyl donor
   - en: alpha carbon
     vi: carbon alpha
     home: F3
@@ -2234,8 +2234,8 @@ entries:
   - en: linkage
     vi: liên kết gene
     home: G1
-    source: GDPT 2018
-    note: the tendency of genes on one chromosome to pass together; liên kết gene is the school term for genetic linkage
+    source: university textbooks
+    note: the state of two genes on the same chromosome; liên kết gene is the pattern of inheritance
   - en: linked genes
     vi: gene liên kết
     home: G1
@@ -2259,15 +2259,17 @@ entries:
     vi: thể tái tổ hợp
     home: G1
     source: university textbooks
+    note: kiểu tổ hợp lại is also in use for the recombinant combination
   - en: recombination frequency
     vi: tần số tái tổ hợp
     home: G1
     source: university textbooks
+    note: tần số hoán vị gene is the school-book form
   - en: map unit
     vi: đơn vị bản đồ
     home: G1
     source: university textbooks
-    note: one per cent recombination; the centimorgan, named for Morgan
+    note: centimorgan, cM; the unit of map distance
   - en: reciprocal cross
     vi: phép lai thuận nghịch
     home: G1
@@ -2366,8 +2368,9 @@ entries:
     source: university textbooks
   - en: norm of reaction
     vi: mức phản ứng
-    home: S18
+    home: G1
     source: GDPT 2018
+    note: the set of phenotypes one genotype gives across a range of conditions
   - en: phenotypic plasticity
     vi: thường biến
     home: S18
@@ -4031,13 +4034,10 @@ entries:
     home: G1
     source: university textbooks
     note: one allele copied over the other at meiosis; chuyển đổi gene is also in use
-
-  # G1 Genetics, Chapter 11 "Mutation"
   - en: point mutation
     vi: đột biến điểm
-    home: G1
-    source: GDPT 2018
-    note: a change in a single base of the DNA
+    home: S19
+    source: university textbooks
   - en: forward mutation
     vi: đột biến thuận
     home: G1
@@ -4058,9 +4058,10 @@ entries:
     source: university textbooks
     note: đột biến nhân tạo is used when a person causes it on purpose
   - en: mutagen
-    vi: tác nhân gây đột biến
-    home: G1
-    source: GDPT 2018
+    vi: tác nhân đột biến
+    home: S19
+    source: university textbooks
+    note: tác nhân gây đột biến is also in use
   - en: mutation rate
     vi: tần số đột biến
     home: G1
@@ -4081,3 +4082,294 @@ entries:
     home: F1
     source: university textbooks
     note: the geometric mean of a low and a high; trung bình hình học is also in use
+  - en: fitness
+    vi: giá trị thích nghi
+    home: E1
+    source: school and university textbooks
+    note: the mean number of offspring that survive to breed, for a type, against another type
+  - en: pseudogene
+    vi: gene giả
+    home: E1
+    source: school and university textbooks
+    note: a copy of a gene that no longer makes its product
+  - en: directional selection
+    vi: chọn lọc vận động
+    home: E1
+    source: school and university textbooks
+    note: sách giáo khoa Sinh học 12 gọi là chọn lọc vận động
+  - en: stabilizing selection
+    vi: chọn lọc ổn định
+    home: E1
+    source: school and university textbooks
+    note: middle values do best
+  - en: disruptive selection
+    vi: chọn lọc phân hoá
+    home: E1
+    source: school and university textbooks
+    note: both ends do better than the middle; chọn lọc gián đoạn is also in use
+  - en: founder effect
+    vi: hiệu ứng kẻ sáng lập
+    home: E1
+    source: school and university textbooks
+    note: a few individuals start a new population
+  - en: population bottleneck
+    vi: hiệu ứng thắt cổ chai
+    home: E1
+    source: school and university textbooks
+    note: a population falls to a few individuals and then grows again
+  - en: allopatric speciation
+    vi: hình thành loài khác khu vực địa lí
+    home: E1
+    source: school and university textbooks
+    note: two parts of a species are kept apart by a place
+  - en: inheritance of acquired characters
+    vi: di truyền tính trạng tập nhiễm
+    home: E1
+    source: school and university textbooks
+    note: di truyền các đặc tính thu được is also in use
+  - en: geometric increase
+    vi: tăng theo cấp số nhân
+    home: E1
+    source: school and university textbooks
+    note: each step multiplies by the same number
+  - en: struggle for existence
+    vi: đấu tranh sinh tồn
+    home: E1
+    source: school and university textbooks
+    note: Darwin used the words in a wide sense; it is not only a fight
+  - en: transitional fossil
+    vi: hoá thạch chuyển tiếp
+    home: E1
+    source: school and university textbooks
+    note: dạng chuyển tiếp is also in use
+  - en: nested groups
+    vi: nhóm lồng nhau
+    home: E1
+    source: school and university textbooks
+    note: groups inside groups, as a set inside a larger set
+  - en: oceanic island
+    vi: đảo đại dương
+    home: E1
+    source: school and university textbooks
+    note: an island that rose from the floor of the sea; sách giáo khoa Sinh học 12 dùng đảo đại dương
+  - en: variance-to-mean ratio
+    vi: tỉ số phương sai trên trung bình
+    home: E1
+    source: school and university textbooks
+    note: close to 1 for counts that vary by chance only
+  - en: jackpot culture
+    vi: mẻ cấy trúng lớn
+    home: E1
+    source: school and university textbooks
+    note: a culture with many mutants, because one mutation came early
+  - en: replica plating
+    vi: kỹ thuật in dấu khuẩn lạc
+    home: E1
+    source: school and university textbooks
+    note: colonies are copied from plate to plate with their positions; some books write đóng dấu
+  - en: mutation bias
+    vi: thiên lệch đột biến
+    home: E1
+    source: school and university textbooks
+    note: some mutations arise more often than others
+  - en: transgressive segregation
+    vi: phân li tăng tiến
+    home: E1
+    source: school and university textbooks
+    note: offspring pass outside the range of the two parents
+  - en: relative fitness
+    vi: giá trị thích nghi tương đối
+    home: E1
+    source: school and university textbooks
+    note: the fitness of one type divided by the fitness of another
+  - en: industrial melanism
+    vi: hiện tượng hoá đen công nghiệp
+    home: E1
+    source: school and university textbooks
+    note: dark inherited forms become common in places darkened with soot
+  - en: selection differential
+    vi: chênh lệch chọn lọc
+    home: E1
+    source: university textbooks
+    note: the mean of the chosen parents minus the mean of all
+  - en: heterozygote advantage
+    vi: ưu thế thể dị hợp
+    home: E1
+    source: university textbooks
+    note: not ưu thế lai, which is heterosis of a cross
+  - en: mean fitness
+    vi: giá trị thích nghi trung bình
+    home: E1
+    source: university textbooks
+  - en: response to selection
+    vi: đáp ứng chọn lọc
+    home: E1
+    source: university textbooks
+  - en: breeder's equation
+    vi: phương trình nhà chọn giống
+    home: E1
+    source: university textbooks
+  - en: neutral variant
+    vi: biến thể trung tính
+    home: E1
+    source: school and university textbooks
+    note: a variant that does not change the number of offspring
+  - en: fixation
+    vi: sự cố định
+    home: E1
+    source: school and university textbooks
+    note: a variant reaches a share of 1; cố định is the verb
+  - en: evolutionary trade-off
+    vi: đánh đổi tiến hoá
+    home: E1
+    source: university textbooks
+    note: a gain in one trait goes with a loss in another
+  - en: comparative method
+    vi: phương pháp so sánh
+    home: E1
+    source: university textbooks
+    note: a test of a claim about adaptation that compares species and counts separate origins
+  - en: altruism
+    vi: hành vi vị tha
+    home: E1
+    source: university textbooks
+    note: an act that costs the actor young and gives young to another; no motive is meant
+  - en: relatedness
+    vi: hệ số họ hàng
+    home: E1
+    source: university textbooks
+    note: a number from 0 to 1; quan hệ họ hàng is the everyday word for kinship
+  - en: sexual dimorphism
+    vi: dị hình giới tính
+    home: E1
+    source: university textbooks
+    note: a lasting difference between the sexes in size, colour or form
+  - en: parental investment
+    vi: đầu tư của cha mẹ
+    home: E1
+    source: university textbooks
+    note: what a parent spends on one young at the cost of others
+  - en: operational sex ratio
+    vi: tỉ lệ giới tính hữu dụng
+    home: E1
+    source: university textbooks
+    note: males ready to mate for each female ready to mate
+  - en: costly signal
+    vi: tín hiệu tốn kém
+    home: E1
+    source: university textbooks
+    note: a signal that costs a weak sender more than a strong one
+  - en: Fisher process
+    vi: quá trình Fisher
+    home: E1
+    source: university textbooks
+    note: a trait and the preference for it spread together
+  - en: sensory bias
+    vi: thiên lệch giác quan
+    home: E1
+    source: university textbooks
+    note: a preference that was there before the trait
+  - en: sperm competition
+    vi: cạnh tranh tinh trùng
+    home: E1
+    source: university textbooks
+    note: the sperm of different males compete for the same eggs
+  - en: ornament
+    vi: vật trang trí
+    home: E1
+    source: university textbooks
+    note: a trait that attracts mates, such as a long tail
+  - en: mate choice
+    vi: sự chọn bạn đời
+    home: E1
+    source: university textbooks
+  - en: parthenogenesis
+    vi: trinh sản
+    home: E1
+    source: school and university textbooks
+    note: growth of an embryo from an egg that has not been fertilised
+  - en: cost of sex
+    vi: cái giá của sinh sản hữu tính
+    home: E1
+    source: school and university textbooks
+    note: what a sexual female loses beside a female that breeds without sex
+  - en: Muller's ratchet
+    vi: bánh cóc Muller
+    home: E1
+    source: school and university textbooks
+    note: classes with the fewest harmful mutations are lost by chance and do not come back
+  - en: Red Queen hypothesis
+    vi: giả thuyết Nữ hoàng Đỏ
+    home: E1
+    source: school and university textbooks
+    note: sex lasts because parasites adapt to common types of host
+  - en: prezygotic barrier
+    vi: cách li trước hợp tử
+    home: E1
+    source: school and university textbooks
+    note: acts before fertilisation
+  - en: postzygotic barrier
+    vi: cách li sau hợp tử
+    home: E1
+    source: school and university textbooks
+    note: acts after fertilisation
+  - en: sympatric speciation
+    vi: hình thành loài cùng khu vực địa lí
+    home: E1
+    source: school and university textbooks
+    note: a new species forms inside the area of the old one
+  - en: isolation index
+    vi: chỉ số cách li
+    home: E1
+    source: school and university textbooks
+    note: matings of like with like minus matings of unlike, divided by all
+  - en: unequal crossing over
+    vi: trao đổi chéo không cân
+    home: E1
+    source: university textbooks
+    note: two chromosomes swap at places that do not match; one gets a stretch twice
+  - en: gene family
+    vi: họ gene
+    home: E1
+    source: university textbooks
+    note: genes that descend from one gene by copying
+  - en: brood parasitism
+    vi: đẻ nhờ
+    home: E1
+    source: university textbooks
+    note: 'the eggs are raised by another bird; "kí sinh nuôi dưỡng" is also seen'
+  - en: refuge strategy
+    vi: chiến lược vùng trú ẩn
+    home: E1
+    source: university textbooks
+    note: ordinary plants beside plants with a toxin, so that insects without resistance live on; also vùng trú ẩn for the field itself
+  - en: domestication
+    vi: thuần hoá
+    home: E1
+    source: school and university textbooks
+    note: an animal or a plant changes by inheritance under the care of people
+  - en: clade
+    vi: nhánh tiến hoá
+    home: E1
+    source: school and university textbooks
+    note: an ancestor together with all of its descendants
+  - en: sister group
+    vi: nhóm chị em
+    home: E1
+    source: school and university textbooks
+    note: two clades that part at one node
+  - en: shared new trait
+    vi: đặc điểm mới chung
+    home: E1
+    source: school and university textbooks
+    note: a trait that arose in the ancestor of a group; also called a shared derived trait
+  - en: outgroup
+    vi: nhóm ngoài
+    home: E1
+    source: school and university textbooks
+    note: a species that parted from the others first
+  - en: support of a branch
+    vi: độ ủng hộ của nhánh
+    home: E1
+    source: school and university textbooks
+    note: the share of repeated samples in which the branch comes back

@@ -1,0 +1,11 @@
+title: Cái gì thay đổi
+source: content/E1-evolution/01-what-changes/chapter.yaml
+source_hash: 29064598
+translator: agent:e1-ch01
+reviewed_by: ""
+budget: 32
+concepts: [allele-frequency, evolution]
+figures: [e1-01-opening-plate, e1-01-chapter-map, e1-01-beetle-strip, e1-01-ladybird-years, e1-01-life-and-population, e1-01-counting-alleles, e1-01-mustard-seeds, e1-01-leaf-lengths, e1-01-paper-moths, e1-01-across-scales, e1-01-summary]
+sims: []
+data: []
+sources: [brakefield2011, zimova2016, jones2018, jones2020, weismann1889, fisher1947, ohara2005, franks2007, johannsen1903, darwin1859, dobzhansky1937, futuyma2017, herron2014, griffiths2020]

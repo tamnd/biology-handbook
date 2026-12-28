@@ -1,0 +1,10 @@
+key: tobler2022
+type: web
+authors: [Michi Tobler]
+title: 'Primer of Evolution'
+publisher: 'Michi Tobler, open online book'
+year: 2022
+url: https://michitobler.github.io/primer-of-evolution/
+accessed: 2026-12-28
+open: true
+note: 'An open textbook with exercises in R. Its chapter on models of selection lists the allele shares of the beetles of Dawson for each generation.'

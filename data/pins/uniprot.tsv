@@ -1,6 +1,6 @@
 # source: UniProtKB, from rest.uniprot.org/uniprotkb
 # release: 2026_04
-# date: 2026-12-22
+# date: 2026-12-28
 accession	entry	reviewed	gene	organism	length
 O43306	ADCY6_HUMAN	yes	ADCY6 | KIAA0422	Homo sapiens	1168
 O61667	EGL1_CAEEL	yes	egl-1	Caenorhabditis elegans	106
@@ -25,8 +25,10 @@ P07550	ADRB2_HUMAN	yes	ADRB2 | ADRB2R | B2AR	Homo sapiens	413
 P07942	LAMB1_HUMAN	yes	LAMB1	Homo sapiens	1786
 P08588	ADRB1_HUMAN	yes	ADRB1 | ADRB1R | B1AR	Homo sapiens	477
 P08670	VIME_HUMAN	yes	VIM	Homo sapiens	466
+P09065	HME1_MOUSE	yes	En1 | En-1	Mus musculus	401
 P09848	LPH_HUMAN	yes	LCT | LPH	Homo sapiens	1927
 P0A9A6	FTSZ_ECOLI	yes	ftsZ | sfiB | sulB	Escherichia coli (strain K12)	383
+P0AE74	CITT_ECOLI	yes	citT | ybdS	Escherichia coli (strain K12)	487
 P0C510	RBL_ORYSA	yes	rbcL	Oryza sativa	477
 P0DUB6	AMY1A_HUMAN	yes	AMY1A | AMY1	Homo sapiens	511
 P11166	GTR1_HUMAN	yes	SLC2A1 | GLUT1	Homo sapiens	492
@@ -45,18 +47,24 @@ P29972	AQP1_HUMAN	yes	AQP1 | CHIP28	Homo sapiens	269
 P30429	CED4_CAEEL	yes	ced-4	Caenorhabditis elegans	549
 P33176	KINH_HUMAN	yes	KIF5B | KNS | KNS1	Homo sapiens	963
 P35222	CTNB1_HUMAN	yes	CTNNB1 | CTNNB	Homo sapiens	781
+P38398	BRCA1_HUMAN	yes	BRCA1 | RNF53	Homo sapiens	1863
 P41958	CED9_CAEEL	yes	ced-9	Caenorhabditis elegans	280
 P42573	CED3_CAEEL	yes	ced-3	Caenorhabditis elegans	503
+P53841	BSC4_YEAST	yes	BSC4	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	131
 P60709	ACTB_HUMAN	yes	ACTB	Homo sapiens	375
+P63015	PAX6_MOUSE	yes	Pax6 | Pax-6 | Sey	Mus musculus	422
 P63092	GNAS2_HUMAN	yes	GNAS | GNAS1 | GSP	Homo sapiens	394
 P68363	TBA1B_HUMAN	yes	TUBA1B	Homo sapiens	451
 P68431	H31_HUMAN	yes	H3C1 | H3FA | HIST1H3A | H3C2 | H3FL | HIST1H3B | H3C3 | H3FC HIST1H3C | H3C4 | H3FB | HIST1H3D | H3C6 | H3FD | HIST1H3E | H3C7 | H3FI | HIST1H3F | H3C8 | H3FH | HIST1H3G | H3C10 | H3FK | HIST1H3H | H3C11 | H3FF | HIST1H3I | H3C12 | H3FJ | HIST1H3J	Homo sapiens	136
 P68871	HBB_HUMAN	yes	HBB	Homo sapiens	147
 P69905	HBA_HUMAN	yes	HBA1 | HBA2	Homo sapiens	142
+P70314	PITX1_MOUSE	yes	Pitx1 | Bft | Potx | Ptx1	Mus musculus	315
 Q02413	DSG1_HUMAN	yes	DSG1 | CDHF4	Homo sapiens	1049
 Q07157	ZO1_HUMAN	yes	TJP1 | ZO1	Homo sapiens	1748
 Q07864	DPOE1_HUMAN	yes	POLE | POLE1	Homo sapiens	2286
 Q08554	DSC1_HUMAN	yes	DSC1 | CDHF1	Homo sapiens	894
 Q14204	DYHC1_HUMAN	yes	DYNC1H1 | DHC1 | DNCH1 | DNCL | DNECL | DYHC | KIAA0325	Homo sapiens	4646
 Q16625	OCLN_HUMAN	yes	OCLN	Homo sapiens	522
+Q8HXW0	GGLO_PIG	yes	GULO	Sus scrofa	440
+Q9NQW8	CNGB3_HUMAN	yes	CNGB3	Homo sapiens	809
 Q9Y4I1	MYO5A_HUMAN	yes	MYO5A | MYH12	Homo sapiens	1855

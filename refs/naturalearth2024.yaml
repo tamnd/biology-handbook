@@ -1,0 +1,8 @@
+key: naturalearth2024
+type: database
+authors: [Natural Earth]
+title: 'Natural Earth: free vector and raster map data, coastline at 1:10 million'
+year: 2024
+url: https://www.naturalearthdata.com
+open: true
+note: The coastlines of the Galápagos on the map of Chapter 5 of E1 come from this public domain data set.

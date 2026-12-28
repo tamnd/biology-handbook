@@ -537,6 +537,27 @@
   length: 1024
   uniprot: P00722
   hint: the enzyme of bacteria that cuts lactose
+- id: bsc4
+  kind: protein
+  name:
+    en: Bsc4
+    vi: Bsc4
+  gene: BSC4
+  organism: saccharomyces-cerevisiae
+  length: 131
+  uniprot: P53841
+  hint: a small protein of yeast whose gene arose from DNA that coded for nothing
+- id: brca1
+  kind: protein
+  name:
+    en: BRCA1 protein
+    vi: protein BRCA1
+  gene: BRCA1
+  organism: homo-sapiens
+  length: 1863
+  uniprot: P38398
+  hgnc: HGNC:1100
+  hint: a large protein that helps to mend broken DNA
 - id: c-peptide
   kind: protein
   name:
@@ -596,6 +617,16 @@
   uniprot: P13569
   hgnc: HGNC:1884
   hint: a channel for chloride; a fault in it causes cystic fibrosis
+- id: citt
+  kind: protein
+  name:
+    en: CitT
+    vi: CitT
+  gene: citT
+  organism: escherichia-coli
+  length: 487
+  uniprot: P0AE74
+  hint: the protein that lets citrate into a bacterium and lets succinate out
 - id: claudin-1
   kind: protein
   name:
@@ -641,6 +672,17 @@
   uniprot: P17302
   hgnc: HGNC:4274
   hint: the connexin of the heart; six of them make one pore of a gap junction
+- id: cyclic-nucleotide-gated-channel-beta-3
+  kind: protein
+  name:
+    en: cyclic nucleotide-gated channel beta-3
+    vi: tiểu đơn vị beta-3 của kênh đóng mở bằng nucleotide vòng
+  gene: CNGB3
+  organism: homo-sapiens
+  length: 809
+  uniprot: Q9NQW8
+  hgnc: HGNC:2153
+  hint: a part of the ion channel with which the cone cells of the eye answer to light
 - id: cyclin-b1
   kind: protein
   name:
@@ -760,6 +802,16 @@
   length: 106
   uniprot: O61667
   hint: the worm protein that starts ordered death by blocking ced-9
+- id: engrailed-1
+  kind: protein
+  name:
+    en: engrailed-1
+    vi: engrailed-1
+  gene: En1
+  organism: mus-musculus
+  length: 401
+  uniprot: P09065
+  hint: a protein that turns genes on and off in the limb bud and in the hindbrain
 - id: fibronectin
   kind: protein
   name:
@@ -804,6 +856,25 @@
   hgnc: HGNC:4392
   hint: the part of the G protein that switches on adenylyl cyclase, on while it holds GTP
   note: The GNAS gene makes several proteins; this is the short form of the Gs alpha subunit.
+- id: gulo
+  kind: protein
+  name:
+    en: L-gulonolactone oxidase
+    vi: L-gulonolactone oxidase
+  gene: GULO
+  organism: sus-scrofa
+  length: 440
+  uniprot: Q8HXW0
+  hint: the enzyme of the last step in making vitamin C, broken in humans and other apes
+- id: gulop
+  kind: gene
+  name:
+    en: L-gulonolactone oxidase pseudogene
+    vi: gene giả của L-gulonolactone oxidase
+  gene: GULOP
+  organism: homo-sapiens
+  hgnc: HGNC:4695
+  hint: the human remains of the gene for the last step in making vitamin C
 - id: haemoglobin-alpha
   kind: protein
   name:
@@ -982,6 +1053,26 @@
   hgnc: HGNC:11998
   hint: a protein that stops the cell cycle or starts cell death when DNA is damaged
   note: In mice the gene is Trp53 and the protein is p53.
+- id: pax6
+  kind: protein
+  name:
+    en: Pax6
+    vi: Pax6
+  gene: Pax6
+  organism: mus-musculus
+  length: 422
+  uniprot: P63015
+  hint: a protein that turns genes on and off early in the making of an eye
+- id: pitx1
+  kind: protein
+  name:
+    en: Pitx1
+    vi: Pitx1
+  gene: Pitx1
+  organism: mus-musculus
+  length: 315
+  uniprot: P70314
+  hint: a protein that turns genes on in the hind limb, in the face and under the brain
 - id: proinsulin
   kind: protein
   name:

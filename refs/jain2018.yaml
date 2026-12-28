@@ -1,0 +1,12 @@
+key: jain2018
+type: article
+authors: [Chirag Jain, Luis M. Rodriguez-R, Adam M. Phillippy, Konstantinos T. Konstantinidis, Srinivas Aluru]
+title: 'High throughput ANI analysis of 90K prokaryotic genomes reveals clear species boundaries'
+journal: 'Nature Communications'
+volume: 9
+number: 1
+year: 2018
+pages: '5114'
+doi: 10.1038/s41467-018-07641-9
+open: true
+note: 'Abstract read. Of 8 billion pairs of genomes of prokaryotes, 99.8 percent were either more than 95 percent alike or less than 83 percent alike.'

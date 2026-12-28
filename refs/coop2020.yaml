@@ -1,0 +1,10 @@
+key: coop2020
+type: web
+authors: [Graham Coop]
+title: 'Population and Quantitative Genetics: notes, figures and data'
+publisher: 'Coop Lab, University of California, Davis'
+year: 2020
+url: https://github.com/cooplab/popgen-notes
+accessed: 2026-12-28
+open: true
+note: 'Open lecture notes. The data folder holds a transcription of the birth weight table of Karn and Penrose, by class of half a pound.'
