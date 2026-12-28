@@ -1727,12 +1727,12 @@
   term:
     en: compost
     vi: phân ủ
-  home: F12/06-under-the-garden
+  home: F12/06-under-the-garden/05-the-warm-heap
   prerequisites: []
 - id: source-reduction
   term:
     en: source reduction
-  home: F12/07-visitors
+  home: F12/07-visitors/05-fewer-mosquitoes
   prerequisites: []
 - id: breed
   term:
@@ -1746,7 +1746,7 @@
     en: soil seed bank
   forms:
     en: [soil seed banks]
-  home: F12/08-weeds-lawns-and-street-trees
+  home: F12/08-weeds-lawns-and-street-trees/03-seeds-that-wait
   prerequisites: []
 - id: resting-heart-rate
   term:
