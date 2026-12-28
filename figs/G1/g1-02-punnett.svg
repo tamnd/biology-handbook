@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="172.1pt" height="206.96pt" viewBox="0 0 172.1 206.96">
 <!-- figure g1-02-punnett from figs/G1/g1-02-punnett.py, function punnett_square; fig:g1-02-punnett -->
-<metadata id="m3-figure">{"name": "g1-02-punnett", "source": "figs/G1/g1-02-punnett.py", "function": "punnett_square", "labels": ["fig:g1-02-punnett"], "sha256": "febf6696060da53cec4888a387e81414193a362b067952cd7311bdb84a480c90", "alt": "A two by two Punnett square. The father's sex cells R and r label the two columns; the mother's sex cells R and r label the two rows. The four inner cells read R R, R r in the top row and R r, r r in the bottom row. The three round cells R R, R r and R r are shaded in the accent colour and the one wrinkled cell r r is pale. A note reads one R R, two R r, one r r: three round to one wrinkled."}</metadata>
+<metadata id="m3-figure">{"name": "g1-02-punnett", "source": "figs/G1/g1-02-punnett.py", "function": "punnett_square", "labels": ["fig:g1-02-punnett"], "sha256": "bad44c3f992fb1f53485400572e3f458b6db98ae337ab4bc8a43acc4b169359c", "alt": "A two by two Punnett square. The father's sex cells R and r label the two columns; the mother's sex cells R and r label the two rows. The four inner cells read R R, R r in the top row and R r, r r in the bottom row. The three round cells R R, R r and R r are shaded in the accent colour and the one wrinkled cell r r is pale. A note reads one R R, two R r, one r r: three round to one wrinkled."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

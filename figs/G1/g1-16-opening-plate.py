@@ -40,5 +40,5 @@ def opening_plate(c):
     c.point((kx, 58), color=tint("ink", 0.55), r=1.8)
     c.text((kx + 7, 58), "no copy", pos="right", size="footnotesize", color="mutedtext")
     c.text((kx, 40), "about 99 in 100 copies", pos="right", size="footnotesize")
-    c.text((kx, 31), "are in carriers you", pos="right", size="footnotesize")
-    c.text((kx, 22), "cannot see", pos="right", size="footnotesize")
+    c.text((kx, 33), "are in carriers you", pos="right", size="footnotesize")
+    c.text((kx, 26), "cannot see", pos="right", size="footnotesize")

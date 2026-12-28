@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/G1-genetics/16-genetics-misused/solutions.md
-source_hash: addbd822
+source_hash: 8b7f1bc4
 translator: agent:g1-c1-16
 reviewed_by: ""
 ---
@@ -162,11 +162,11 @@ Hai sự lạm dụng chỉ về những chiều ngược nhau. Thuyết ưu sin
 :::
 
 ::: answer exr:g1-16-timeline
-1. Công trình của Mendel được tái phát hiện, 1900; Galton đặt ra từ thuyết ưu sinh, 1883; luật triệt sản cưỡng bức đầu tiên (Indiana), 1907; *Buck v. Bell*, 1927; luật triệt sản của Đức, 1933; phiên họp Lysenko, 1948. Theo thứ tự: 1883, 1900, 1907, 1927, 1933, 1948. 2. Từ của Galton (1883) và cuộc tái phát hiện (1900) là khoa học; các luật năm 1907, 1927 và 1933 là ưu sinh tiêu cực được đưa vào luật. 3. Phiên họp Lysenko năm 1948 đứng tách vì nó là sự chối bỏ di truyền học, không phải sự lạm dụng nó.
+1. Công trình của Mendel được tái phát hiện, 1900; Galton đặt ra từ thuyết ưu sinh, 1883; luật triệt sản cưỡng bức đầu tiên (Indiana), 1907; *Buck v. Bell*, 1927; luật triệt sản của Đức, 1933; phiên họp Lysenko, 1948. Theo thứ tự: 1883, 1900, 1907, 1927, 1933, 1948. 2. Cuộc tái phát hiện (1900) là khoa học; từ của Galton (1883) đặt tên cho một chương trình; các luật năm 1907, 1927 và 1933 là ưu sinh tiêu cực được đưa vào luật. 3. Phiên họp Lysenko năm 1948 đứng tách vì nó là sự chối bỏ di truyền học, không phải sự lạm dụng nó.
 :::
 
 ::: solution exr:g1-16-timeline
-Xếp theo thứ tự thời gian, các sự kiện là: Galton đặt ra từ thuyết ưu sinh năm 1883; công trình của Mendel được tái phát hiện năm 1900; Indiana thông qua luật triệt sản cưỡng bức đầu tiên năm 1907; Toà án Tối cao quyết định *Buck v. Bell* năm 1927; Đức thông qua luật triệt sản của nó năm 1933; và phiên họp Viện Hàn lâm Lenin cấm di truyền học ở Liên Xô năm 1948. Việc đặt ra từ này và cuộc tái phát hiện Mendel là khoa học. Ba sự kiện giữa, từ 1907 đến 1933, là ưu sinh tiêu cực được viết thành luật. Phiên họp năm 1948 là một sự lạm dụng khác: ở đó di truyền học không bị kéo giãn mà bị chối bỏ, nên nó đứng riêng chứ không nằm trong dải các luật ưu sinh.
+Xếp theo thứ tự thời gian, các sự kiện là: Galton đặt ra từ thuyết ưu sinh năm 1883; công trình của Mendel được tái phát hiện năm 1900; Indiana thông qua luật triệt sản cưỡng bức đầu tiên năm 1907; Toà án Tối cao quyết định *Buck v. Bell* năm 1927; Đức thông qua luật triệt sản của nó năm 1933; và phiên họp Viện Hàn lâm Lenin cấm di truyền học ở Liên Xô năm 1948. Cuộc tái phát hiện Mendel là khoa học. Từ mà Galton đặt ra là tên của một chương trình: nó nói một dân tộc nên làm gì, không phải một phép lai đã cho thấy gì. Ba sự kiện giữa, từ 1907 đến 1933, là ưu sinh tiêu cực được viết thành luật. Phiên họp năm 1948 là một sự lạm dụng khác: ở đó di truyền học không bị kéo giãn mà bị chối bỏ, nên nó đứng riêng chứ không nằm trong dải các luật ưu sinh.
 :::
 
 ::: answer exr:g1-16-is-ought

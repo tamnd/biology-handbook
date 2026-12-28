@@ -7,13 +7,14 @@ from bhb.figlib import figure
 
 
 @figure("g1-10-across-scales", size=(w(1), 3.5), aspect="equal",
-        alt="A ladder of four levels, drawn from bottom to top. The lowest level, the molecule and cell, shows one"
-            " chromosome as a rod with a centromere dot and a gene mark some way along it, labelled a gene at a place,"
-            " measured from its centromere. The next level, one meiosis, shows four spores in a cluster, labelled all"
-            " four products recovered together. The next level, the cross, shows three small asci of different spore"
-            " patterns with a tally beside them, labelled map distance from counts of asci. The top level, across"
-            " life, shows one ordered ascus beside a loose scatter of single spores, labelled fungi show the tetrad,"
-            " most organisms hide it. A brace joins the levels under the words the same meiosis, read at every level.")
+        alt="A ladder of four levels, drawn from bottom to top. The lowest level, the chromosome, shows one rod"
+            " with a centromere dot near one end and a gene marked further along, labelled the molecule and"
+            " cell, a gene measured from its centromere. The next level, one meiosis, shows four spores grouped"
+            " in a sac, labelled all four products recovered together. The next level, the cross, shows three"
+            " files of spores side by side, labelled map distance from counts of asci. The top level, across"
+            " life, shows on one side a fungal sac of ordered spores and on the other a scatter of loose single"
+            " cells, labelled fungi show the tetrad, most hide it. A brace on the right says the same meiosis,"
+            " read at every level.")
 def across_scales(c):
     def label(x, y, title, detail):
         c.text((x, y + 0.2), title, pos="right", size="footnotesize")

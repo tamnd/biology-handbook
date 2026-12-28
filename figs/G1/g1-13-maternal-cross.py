@@ -21,10 +21,10 @@ def maternal_cross(c):
         fcol = MITO_PALE if mother_dark else MITO
         egg(c, 1.3, y, 0.8, mcol, n=11)
         c.text((1.3, y - 1.05), "mother", pos="below", size="footnotesize", color="mutedtext")
-        c.text((3.0, y + 0.25), "x", pos="center", size="footnotesize", color="mutedtext")
-        sperm(c, 4.3, y, 0.8, fcol)
-        c.text((4.1, y - 1.05), "father", pos="below", size="footnotesize", color="mutedtext")
-        c.arrow((5.2, y), (6.1, y), color="muted", width=1.0)
+        c.text((2.45, y), "x", pos="center", size="footnotesize", color="mutedtext")
+        sperm(c, 3.2, y, 1.0, fcol, left=True)
+        c.text((3.6, y - 1.05), "father", pos="below", size="footnotesize", color="mutedtext")
+        c.arrow((5.5, y), (6.5, y), color="muted", width=1.0)
         egg(c, 7.6, y, 0.8, mcol, n=11)
         c.text((7.6, y - 1.05), "all young", pos="below", size="footnotesize", color="mutedtext")
 

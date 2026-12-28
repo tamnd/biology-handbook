@@ -2,7 +2,7 @@
 title: Tetrads
 ---
 
-::: figure fig:g1-10-opening-plate {fig=g1-10-opening-plate width=1 alt="On the left, a narrow flask-shaped sac, a perithecium of the mould Neurospora, with a neck at the top. A line leads from it to an enlarged view on the right: a long thin sac, an ascus, standing upright. Inside the ascus, eight spores lie stacked in a single file. The top four are dark and filled; the bottom four are open and unfilled. A bracket on the right marks the eight spores as the products of one meiosis plus one mitosis, held in the order they were made."}
+::: figure fig:g1-10-opening-plate {fig=g1-10-opening-plate width=1 alt="On the left, a narrow flask-shaped sac, a perithecium of the mould Neurospora, with a neck at the top. A line leads from it to an enlarged view on the right: a long thin sac, an ascus, standing upright. Inside the ascus, eight spores lie stacked in a single file. The top four are dark and filled; the bottom four are open and unfilled. A brace on the right joins the eight spores, with the words eight spores, in the order meiosis made them. A line below reads one meiosis, all four products kept and counted."}
 A spore sac of the mould *Neurospora*, cut open. The eight spores sit in a single file, in the order they were made. The top four carry one allele and the bottom four carry the other. That order is a record of a single meiosis, and this chapter reads it [@lindegren1933].
 :::
 
@@ -38,7 +38,7 @@ Answer these five questions first. If an answer does not come, read the place na
 
 The way through the chapter is in @fig:g1-10-chapter-map. It starts from the four products of one meiosis, learns to read them when they are ordered, turns that reading into a distance, then does the same work with unordered yeast tetrads, and ends with the sac that breaks the ratio.
 
-::: figure fig:g1-10-chapter-map {fig=g1-10-chapter-map width=0.9 alt="A path with five stops, left to right, each with a small icon. Four products: one circle splitting into four. Ordered asci: a tall sac with four stacked pairs of spores. Centromere distance: a short ruler with a dot at one end. Unordered tetrads in yeast: four loose spores in a round sac. Gene conversion: a stack of spores reading six dark and two light instead of four and four."}
+::: figure fig:g1-10-chapter-map {fig=g1-10-chapter-map width=0.9 alt="A path with five stops, left to right, each with a small icon. Four products: four round cells, two dark and two pale. Ordered asci: a tall sac with four stacked pairs of spores. Centromere distance: a short line with a dark dot for the centromere and a coloured dot for the gene. Unordered tetrads in yeast: four loose spores in a round sac. Gene conversion: a stack of spores reading six dark and two light instead of four and four."}
 Five stops. The first says why four cells are the real output of a meiosis; the second reads the order of the spores; the third turns that reading into a centromere distance; the fourth repeats the measurement with loose yeast tetrads; the last meets the rare sac where one allele has overwritten the other.
 :::
 

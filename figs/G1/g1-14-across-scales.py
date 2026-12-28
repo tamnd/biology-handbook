@@ -19,12 +19,12 @@ from bhb.figlib import figure, tint
 def across_scales(c):
     xi, xt = 2.6, 3.4
     # level 1: an allele on a chromosome
-    y = 1.1
+    y = 0.8
     c.rounded_rect(xi - 0.1, y - 0.45, xi + 0.1, y + 0.45, 0.1, color="ink", width=1.0, fill=tint("ink", 0.72))
     c.circle((xi, y + 0.12), 0.08, color="ink", width=0.8, fill="accent")
-    c.text((xt, y), "an allele at a place on a chromosome", pos="right", size="footnotesize")
+    c.text((xt + 0.4, y), "an allele at a place on a chromosome", pos="right", size="footnotesize")
     # level 2: a person with two alleles
-    y = 3.0
+    y = 2.35
     female(c, xi, y, carrier=True, s=0.9)
     c.text((xi + 0.5, y), "Aa", pos="right", size="footnotesize", math=True)
     c.text((xt + 0.4, y), "a person carries two alleles", pos="right", size="footnotesize")
@@ -33,11 +33,11 @@ def across_scales(c):
     male(c, xi - 0.55, y, s=0.75)
     female(c, xi + 0.55, y, s=0.75)
     mate(c, xi - 0.55, xi + 0.55, y, s=0.75)
-    c.segment((xi, y - 0.25), (xi, y - 0.95), color="ink", width=0.9)
+    c.segment((xi, y), (xi, y - 0.9), color="ink", width=0.9)
     male(c, xi, y - 1.15, affected=True, s=0.75)
-    c.text((xt, y - 0.5), "a pedigree shows how it passes", pos="right", size="footnotesize")
+    c.text((xt + 0.4, y - 0.5), "a pedigree shows how it passes", pos="right", size="footnotesize")
     # level 4: a population
-    y = 6.7
+    y = 6.4
     kinds = ["m", "f", "fc", "m", "mc", "f", "ma", "f"]
     for i, k in enumerate(kinds):
         x = 1.1 + i * 0.44
@@ -47,6 +47,6 @@ def across_scales(c):
             female(c, x, y, affected=(k == "fa"), carrier=(k == "fc"), s=0.42)
     c.text((xt + 1.0, y), "carriers common, affected rare", pos="right", size="footnotesize")
 
-    c.text((9.9, 3.9), "one allele,", pos="center", size="footnotesize", color="mutedtext")
-    c.text((9.9, 3.58), "read at", pos="center", size="footnotesize", color="mutedtext")
-    c.text((9.9, 3.26), "every level", pos="center", size="footnotesize", color="mutedtext")
+    c.text((10.0, 3.9), "one allele,", pos="center", size="footnotesize", color="mutedtext")
+    c.text((10.0, 3.55), "read at", pos="center", size="footnotesize", color="mutedtext")
+    c.text((10.0, 3.2), "every level", pos="center", size="footnotesize", color="mutedtext")

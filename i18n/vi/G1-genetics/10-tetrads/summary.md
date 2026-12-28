@@ -1,12 +1,12 @@
 ---
 title: Tóm tắt
 source: content/G1-genetics/10-tetrads/summary.md
-source_hash: 808b0dc6
+source_hash: 76f6d8be
 translator: agent:g1-c1-10
 reviewed_by: ""
 ---
 
-::: figure fig:g1-10-summary {fig=g1-10-summary width=0.95 alt="Hai khung đối lập hai cách đọc một lần giảm phân. Khung bên trái, mang tiêu đề một sản phẩm và được đánh dấu bằng một dấu chéo, cho thấy một bào tử đơn với một allele, dưới dòng chữ bạn chỉ biết allele của nó. Khung bên phải, mang tiêu đề cả bốn theo trật tự và được đánh dấu bằng một dấu tích, cho thấy một hàng bào tử với các allele của chúng theo trật tự, với ba nhãn chỉ vào nó: thời điểm của sự phân li, khoảng cách đến tâm động, và chuyển gene. Một dòng chữ bên dưới đọc: một bộ bốn giữ một lần giảm phân nguyên cả, nên nó nói lên điều mà một đám đông che giấu."}
+::: figure fig:g1-10-summary {fig=g1-10-summary width=0.95 alt="Hai khung đối lập hai cách đọc một lần giảm phân. Khung bên trái, mang tiêu đề một sản phẩm ngẫu nhiên và được đánh dấu bằng một dấu chéo, cho thấy một bào tử đơn với một allele, phía trên dòng chữ bạn chỉ biết allele của riêng nó. Khung bên phải, mang tiêu đề cả bốn sản phẩm, theo trật tự, và được đánh dấu bằng một dấu tích, cho thấy một hàng bào tử với các allele của chúng theo trật tự, với ba ghi chú bên cạnh: trật tự cho thấy khi nào các allele tách ra, dạng sắp xếp cho khoảng cách tới tâm động, và tỉ lệ bất thường cho thấy một allele bị chép đè. Một dòng chữ bên dưới đọc: bốn sản phẩm của một lần giảm phân, khi thu lại, làm cho chính giảm phân đọc được."}
 :::
 
 Một phép lai đọc từ một đám đông cho một tỉ lệ nhưng che giấu mọi lần giảm phân đơn lẻ. Hãy giữ bốn sản phẩm của một lần giảm phân cùng nhau, như một [[tetrad]], và một lần giảm phân đơn lẻ có thể được đọc sản phẩm này tới sản phẩm khác. Các nấm nang giữ bốn sản phẩm trong một cái túi, một [[ascus]], và thường nhân đôi chúng thành tám bằng một lần nguyên phân, nên cái túi có thể được tách ra và mỗi bào tử được nuôi (@def:g1-10-tetrad, @def:g1-10-ascus, @sec:the-four-products).

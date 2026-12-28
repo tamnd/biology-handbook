@@ -21,7 +21,7 @@ GAMETES = [
 ]
 
 
-@figure("g1-09-opening-plate", size=(w(1), 3.2), aspect="auto",
+@figure("g1-09-opening-plate", size=(w(1), 3.2), aspect="equal",
         alt="At the top, one pair of homologous chromosomes drawn as two long bars, close together. The upper bar"
             " carries three filled dots, the three mutant alleles; the lower bar carries three open dots, the three"
             " wild-type alleles. Two small crosses mark where a crossover can fall: one in the interval between the"
@@ -33,25 +33,23 @@ GAMETES = [
 def opening_plate(c):
     # the bivalent: two homologues with three loci, and two crossover marks
     xs_top = chrom(c, 3.2, 8.8, 6.3, (True, True, True))
-    xs_bot = chrom(c, 3.2, 8.8, 5.7, (False, False, False))
+    xs_bot = chrom(c, 3.2, 8.8, 5.5, (False, False, False))
     mid1 = (xs_top[0] + xs_top[1]) / 2
     mid2 = (xs_top[1] + xs_top[2]) / 2
-    scissors(c, mid1, 6.0)
-    scissors(c, mid2, 6.0)
+    scissors(c, mid1, 5.9)
+    scissors(c, mid2, 5.9)
     c.text((3.0, 6.3), "mutant", pos="left", size="footnotesize", color="mutedtext")
-    c.text((3.0, 5.7), "wild", pos="left", size="footnotesize", color="mutedtext")
-    c.text((xs_top[2] + 0.9, 6.0), "two homologues", pos="right", size="footnotesize", color="mutedtext")
+    c.text((3.0, 5.5), "wild", pos="left", size="footnotesize", color="mutedtext")
+    c.text((xs_top[2] + 0.9, 5.9), "two homologues", pos="right", size="footnotesize", color="mutedtext")
 
     # arrow down
-    c.segment((6.0, 5.3), (6.0, 4.5), color="muted", width=1.1, arrow="->")
+    c.segment((6.0, 5.2), (6.0, 4.5), color="muted", width=1.1, arrow="->")
 
     # the eight gametes
     xs = [0.9 + 1.42 * k for k in range(8)]
-    y = 3.2
-    for x, (states, tagword) in zip(xs, GAMETES):
+    y = 3.85
+    for x, (states, _) in zip(xs, GAMETES):
         chrom(c, x - 0.55, x + 0.55, y, states, r=0.09, width=1.4)
-        if tagword == "most":
-            c.text((x, y + 0.42), "most", pos="above", size="footnotesize", color="mutedtext")
-        elif tagword == "rarest":
-            c.text((x, y - 0.4), "rarest", pos="below", size="footnotesize", color="accent")
-    c.text((6.0, 1.9), "eight kinds of gamete from one pair of chromosomes", pos="center", size="footnotesize")
+    c.text(((xs[0] + xs[1]) / 2, y + 0.4), "most common", pos="center", size="footnotesize", color="mutedtext")
+    c.text(((xs[6] + xs[7]) / 2, y + 0.4), "rarest", pos="center", size="footnotesize", color="accent")
+    c.text((6.0, 3.2), "eight kinds of gamete from one pair of chromosomes", pos="center", size="footnotesize")

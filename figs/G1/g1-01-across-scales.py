@@ -24,8 +24,8 @@ def across_scales(c):
     label(3.0, 0.9, "the unit", "the gene (cell and molecule volumes)")
 
     # level 2: the organism and its genotype
-    plant(c, 2.0, 2.3, colour="ink", filled=True, h=0.8)
-    for dy in (0.2, 0.55, 0.9):
+    plant(c, 2.0, 2.0, colour="ink", filled=True, h=1.2)
+    for dy in (0.12, 0.36, 1.0):
         tag(c, 2.0, 2.3 + dy, s=0.1)
     label(3.0, 2.8, "the organism", "its genotype")
 
@@ -49,9 +49,11 @@ def across_scales(c):
             peloric_flower(c, x, 6.4, s=0.16)
         else:
             common_flower(c, x, 6.4, s=0.16)
-    c.arrow((0.9, 6.4), (4.4, 6.4), color="muted", width=0.9)
-    c.text((2.65, 6.55), "selection", pos="above", size="footnotesize", color="mutedtext")
+    c.arrow((0.9, 6.02), (4.4, 6.02), color="muted", width=0.9)
+    c.text((2.65, 5.98), "selection", pos="below", size="footnotesize", color="mutedtext")
     label(5.5, 6.4, "the population", "read by selection and pedigrees")
 
     # the unity of the four scales
-    c.brace((8.4, 0.5), (8.4, 6.8), "the same unit is seen at every level", math=False)
+    c.brace((9.9, 6.8), (9.9, 0.5), "", math=False)
+    for k, line in enumerate(["the same unit", "is seen at", "every level"]):
+        c.text((10.15, 4.0 - 0.36 * k), line, pos="right", size="footnotesize")

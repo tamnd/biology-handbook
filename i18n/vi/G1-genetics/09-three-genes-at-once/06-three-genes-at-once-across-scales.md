@@ -1,14 +1,14 @@
 ---
 title: Xuyên các thang
 source: content/G1-genetics/09-three-genes-at-once/06-three-genes-at-once-across-scales.md
-source_hash: 82cda64d
+source_hash: 661303ec
 translator: agent:g1-c1-09
 reviewed_by: ""
 ---
 
 Một ý tưởng chạy xuyên suốt chương: một khoảng cách bản đồ đếm các trao đổi chéo. Thứ tự ba gene, bề rộng mỗi khoảng, sự nhiễu, và phép hiệu chỉnh mà một hàm bản đồ làm, tất cả đều là những cách đếm các trao đổi chéo và đọc xem phép đếm nói gì về khoảng cách. Cùng một trao đổi chéo có thể được thấy ở mọi thang, từ hai sợi DNA đổi chỗ cho đến cả hệ gene bày ra thành một bộ bản đồ. Cái thay đổi từ thang này sang thang khác là câu hỏi bạn đặt ra. @fig:g1-09-across-scales bày các thang ra cùng nhau.
 
-::: figure fig:g1-09-across-scales {fig=g1-09-across-scales width=1 alt="Bốn khung trong một hàng, mỗi khung là một thang của cùng một ý tưởng. Khung phân tử cho thấy hai sợi DNA với một thanh màu nơi chúng trao đổi. Khung nhiễm sắc thể cho thấy hai sợi bắt chéo một lần, một trao đổi chéo nhìn thấy. Khung bản đồ cho thấy một đường thẳng với ba chấm gene trên đó. Khung hệ gene cho thấy ba đường như thế xếp chồng, mỗi đường với các chấm riêng. Các nhãn gọi tên bốn thang từ phân tử đến hệ gene. Một dấu ngoặc ghi một khoảng cách bản đồ đếm các trao đổi chéo."}
+::: figure fig:g1-09-across-scales {fig=g1-09-across-scales width=1 alt="Bốn khung trong một hàng, mỗi khung là một thang của cùng một ý tưởng. Khung phân tử cho thấy hai sợi DNA với một thanh màu nơi chúng trao đổi. Khung nhiễm sắc thể cho thấy hai sợi bắt chéo một lần, một trao đổi chéo nhìn thấy. Khung bản đồ cho thấy một đường thẳng với ba chấm gene trên đó. Khung hệ gene cho thấy ba đường như thế xếp chồng, mỗi đường với các chấm riêng. Các nhãn gọi tên bốn thang từ phân tử đến hệ gene. Một dòng phía trên các khung ghi một khoảng cách bản đồ đếm các trao đổi chéo."}
 Một trao đổi chéo ở bốn thang. Ở phân tử hai sợi DNA trao đổi; trong tế bào sự trao đổi hiện thành một trao đổi chéo nhìn thấy giữa các nhiễm sắc thể đã ghép cặp; trên bản đồ các trao đổi chéo qua nhiều lần giảm phân cộng lại thành một khoảng cách; trong hệ gene mỗi nhiễm sắc thể mang bản đồ riêng. Trao đổi chéo là một biến cố xuyên suốt; chỉ câu hỏi thay đổi.
 :::
 

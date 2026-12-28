@@ -59,7 +59,7 @@ def deletion_map(c):
         xa = seg_x(s0)[0]
         xb = seg_x(s1)[1]
         c.segment((xa, y), (xb, y), color="muted", width=3.0)
-        c.text((xa - 0.25, y), "D" + str(DEL_Y.index(y) + 1), pos="left", size="footnotesize", color="mutedtext")
+        c.text((xa - 0.1, y), "D" + str(DEL_Y.index(y) + 1), pos="left", size="footnotesize", color="mutedtext")
 
     # the new mutant
     c.arrow((xm, 2.35), (xm, 2.95), color="ink", width=1.0)

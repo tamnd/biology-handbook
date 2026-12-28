@@ -1,12 +1,12 @@
 ---
 title: Gene trên nhiễm sắc thể
 source: content/G1-genetics/04-genes-on-chromosomes/index.md
-source_hash: aaf25317
+source_hash: aef687ae
 translator: agent:g1-c1-04
 reviewed_by: ""
 ---
 
-::: figure fig:g1-04-opening-plate {fig=g1-04-opening-plate width=1 alt="Một đám ruồi giấm vẽ nhìn từ trên xuống. Phần lớn trong số chúng, rải khắp bức tranh, có mắt tô đậm và biểu thị những con ruồi mắt đỏ. Một con ruồi gần góc dưới bên trái có mắt để trống, không tô, biểu thị con đực mắt trắng duy nhất. Một mũi tên chỉ vào nó, ghi là con đực mắt trắng, 1910. Một ký hiệu đực, một vòng tròn kèm mũi tên, nằm cạnh con ruồi ấy. Một dòng chữ nhỏ ghi: một mắt trắng giữa hàng nghìn mắt đỏ."}
+::: figure fig:g1-04-opening-plate {fig=g1-04-opening-plate width=1 alt="Một đám ruồi giấm vẽ nhìn từ trên xuống. Phần lớn trong số chúng, rải khắp bức tranh, có mắt tô đậm và biểu thị những con ruồi mắt đỏ. Một con ruồi gần đáy tranh có mắt để trống, không tô, biểu thị con đực mắt trắng duy nhất. Một mũi tên chỉ vào nó, ghi là con đực mắt trắng, 1910. Một ký hiệu đực, một vòng tròn kèm mũi tên, nằm cạnh con ruồi ấy. Một dòng chữ nhỏ ghi: một mắt trắng giữa hàng nghìn mắt đỏ."}
 Những con ruồi giấm của Morgan năm 1910. Trong một lọ ruồi mắt đỏ, một con đực duy nhất xuất hiện với mắt trắng. Cách mà con ruồi lạ ấy truyền mắt trắng của nó cho các cháu đã buộc một gene duy nhất vào một nhiễm sắc thể duy nhất, và biến các nhân tố ẩn của Mendel thành những thứ bạn có thể nhìn thấy dưới kính hiển vi [@morgan1910].
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Qua các thang bậc
 source: content/G1-genetics/12-changed-chromosomes/06-changed-chromosomes-across-scales.md
-source_hash: b5ac6fc3
+source_hash: 8fb806f6
 translator: agent:g1-c1-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Các thang bậc của một thay đổi nhiễm sắc thể. Ở thang bậc nh
 
 Ở thang bậc nhỏ nhất là một lần giảm phân duy nhất, được quan sát dưới kính hiển vi. Ở đây một thay đổi cấu trúc hiện ra trong cách các nhiễm sắc thể ghép đôi, vì mỗi nhiễm sắc thể vẫn phải tìm được cái giống nó và xếp hàng gene đối gene. Một mất đoạn để lại nhiễm sắc thể bình thường với một đoạn dư thừa, nên nó phồng ra thành vòng đối diện khoảng trống. Một đảo đoạn buộc thành một vòng lặp để đoạn đảo có thể gặp bạn đôi của nó. Một chuyển đoạn tương hỗ kéo bốn nhiễm sắc thể vào một chữ thập, vì mỗi nhiễm sắc thể chuyển đoạn chia sẻ gene với hai nhiễm sắc thể khác. @fig:g1-12-rearrangement-meiosis đặt ba hình ghép đôi cạnh nhau. Đọc một thay đổi nhiễm sắc thể ở thang bậc này là nhìn vào các hình dạng mà các nhiễm sắc thể tạo nên khi chúng ghép đôi.
 
-::: figure fig:g1-12-rearrangement-meiosis {fig=g1-12-rearrangement-meiosis width=1 alt="Ba ô cạnh nhau, mỗi ô cho thấy một cặp hoặc nhóm nhiễm sắc thể ghép đôi trong giảm phân thế nào. Ô trái, một mất đoạn, cho thấy hai nhiễm sắc thể xếp hàng gene đối gene; một cái ngắn hơn, và cái bình thường dài hơn vặn phồng ra thành một vòng nhỏ đối diện đoạn thiếu, ghi nhãn vòng mất đoạn, phần dư phồng ra. Ô giữa, một đảo đoạn, cho thấy hai nhiễm sắc thể cùng vặn thành một vòng lặp khớp nhau để đoạn đảo của cái này có thể nằm sát đoạn bình thường của cái kia, ghi nhãn vòng đảo đoạn, đoạn đảo xếp thẳng. Ô phải, một chuyển đoạn tương hỗ, cho thấy bốn nhiễm sắc thể gặp nhau trong một chữ thập với điểm gãy ở trung tâm và một cánh vươn tới mỗi cái, ghi nhãn chữ thập chuyển đoạn, bốn nhiễm sắc thể chia sẻ gene. Một dòng chữ ghi: mỗi thay đổi tạo hình dạng riêng của nó khi các nhiễm sắc thể ghép đôi."}
+::: figure fig:g1-12-rearrangement-meiosis {fig=g1-12-rearrangement-meiosis width=1 alt="Ba ô cạnh nhau, mỗi ô cho thấy một cặp hoặc nhóm nhiễm sắc thể ghép đôi trong giảm phân thế nào. Ô trái, một mất đoạn, cho thấy hai nhiễm sắc thể xếp hàng gene đối gene; một cái ngắn hơn, và cái bình thường dài hơn vặn phồng ra thành một vòng nhỏ đối diện đoạn thiếu, ghi nhãn vòng mất đoạn, phần dư phồng ra. Ô giữa, một đảo đoạn, cho thấy hai nhiễm sắc thể cùng vặn thành một vòng lặp khớp nhau để đoạn đảo của cái này có thể nằm sát đoạn bình thường của cái kia, ghi nhãn vòng đảo đoạn, đoạn đảo xếp thẳng. Ô phải, một chuyển đoạn tương hỗ, cho thấy bốn nhiễm sắc thể gặp nhau trong một chữ thập với điểm gãy ở trung tâm, mỗi cái gập ở đó nên nằm dọc theo hai cánh, ghi nhãn chữ thập chuyển đoạn, bốn nhiễm sắc thể chia sẻ gene. Một dòng chữ ghi: mỗi thay đổi tạo hình dạng riêng của nó khi các nhiễm sắc thể ghép đôi."}
 Ba thay đổi cấu trúc khi chúng ghép đôi trong một lần giảm phân. Một mất đoạn làm phần dài dư của nhiễm sắc thể bình thường phồng ra thành vòng đối diện khoảng trống. Một đảo đoạn vặn đoạn đảo thành một vòng lặp để nó có thể gặp bạn đôi của mình. Một chuyển đoạn tương hỗ đưa bốn nhiễm sắc thể vào một chữ thập. Mỗi hình dạng là dấu hiệu rõ ràng của thay đổi của nó dưới kính hiển vi.
 :::
 

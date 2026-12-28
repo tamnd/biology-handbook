@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.77pt" height="248.14pt" viewBox="0 0 294.77 248.14">
 <!-- figure g1-11-across-scales from figs/G1/g1-11-across-scales.py, function across_scales; fig:g1-11-across-scales -->
-<metadata id="m3-figure">{"name": "g1-11-across-scales", "source": "figs/G1/g1-11-across-scales.py", "function": "across_scales", "labels": ["fig:g1-11-across-scales"], "sha256": "66e1fb029bcb8e131522574de536f07455ec2d5a85e4b7ff3f267118b5161e1b", "alt": "A ladder of four levels, drawn from bottom to top. The lowest level, the molecule, shows a short DNA ladder with one rung a different colour, labelled one letter changes. The next level, the gene, shows a bar for a gene with a mark on it and two arrows, a long one labelled forward and a short one labelled reverse, pointing to a new allele. The next level, the organism, shows a plant that differs from its neighbours, labelled a new phenotype. The top level, the population, shows a row of organisms with a few marked, labelled the store of variation. A brace on the right says the same change, read at four scales."}</metadata>
+<metadata id="m3-figure">{"name": "g1-11-across-scales", "source": "figs/G1/g1-11-across-scales.py", "function": "across_scales", "labels": ["fig:g1-11-across-scales"], "sha256": "829402d5bf3d68fd7d8374434263d02d744049bf9f7728555af361977b355bd2", "alt": "A ladder of four levels, drawn from bottom to top. The lowest level, the molecule, shows a short DNA ladder with one rung a different colour, labelled one letter changes. The next level, the gene, shows a bar for a gene with a mark on it and two arrows, a long one labelled forward and a short one labelled reverse, pointing to a new allele. The next level, the organism, shows a plant that differs from its neighbours, labelled a new phenotype. The top level, the population, shows a row of organisms with a few marked, labelled the store of variation. A brace on the right says the same change, read at four scales."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -123,12 +123,16 @@
 <path clip-rule="nonzero" d="M 279 0 L 294.14 0 L 294.14 247.28 L 279 247.28 Z M 279 0 "/>
 </clipPath>
 </defs>
-<path fill="none" stroke-width="0.996" stroke="#6b7280" stroke-miterlimit="10" d="M 51.65 -214.62 L 114.27 -214.62 " transform="matrix(0.997, 0, 0, -0.997, -42.258, 2.486)"/>
-<path fill="none" stroke-width="0.996" stroke="#6b7280" stroke-miterlimit="10" d="M 51.65 -235.25 L 114.27 -235.25 " transform="matrix(0.997, 0, 0, -0.997, -42.258, 2.486)"/>
-<path fill="none" stroke-width="0.996" stroke="#c9ced6" stroke-miterlimit="10" d="M 55.33 -235.25 L 55.33 -214.62 " transform="matrix(0.997, 0, 0, -0.997, -42.258, 2.486)"/>
-<path fill="none" stroke-width="0.996" stroke="#c9ced6" stroke-miterlimit="10" d="M 73.76 -235.25 L 73.76 -214.62 " transform="matrix(0.997, 0, 0, -0.997, -42.258, 2.486)"/>
-<path fill="none" stroke-width="0.996" stroke="#a1381b" stroke-miterlimit="10" d="M 92.15 -235.25 L 92.15 -214.62 " transform="matrix(0.997, 0, 0, -0.997, -42.258, 2.486)"/>
-<path fill="none" stroke-width="0.996" stroke="#c9ced6" stroke-miterlimit="10" d="M 110.58 -235.25 L 110.58 -214.62 " transform="matrix(0.997, 0, 0, -0.997, -42.258, 2.486)"/>
+<path fill="none" stroke-width="0.996" stroke="#6b7280" stroke-miterlimit="10" d="M 51.65 -213.14 L 114.27 -213.14 " transform="matrix(0.997, 0, 0, -0.997, -42.258, 2.486)"/>
+<path fill="none" stroke-width="0.996" stroke="#6b7280" stroke-miterlimit="10" d="M 51.65 -236.72 L 114.27 -236.72 " transform="matrix(0.997, 0, 0, -0.997, -42.258, 2.486)"/>
+<path fill="none" stroke-width="0.996" stroke="#c9ced6" stroke-miterlimit="10" d="M 55.33 -236.72 L 55.33 -231.93 " transform="matrix(0.997, 0, 0, -0.997, -42.258, 2.486)"/>
+<path fill="none" stroke-width="0.996" stroke="#c9ced6" stroke-miterlimit="10" d="M 55.33 -217.93 L 55.33 -213.14 " transform="matrix(0.997, 0, 0, -0.997, -42.258, 2.486)"/>
+<path fill="none" stroke-width="0.996" stroke="#c9ced6" stroke-miterlimit="10" d="M 73.76 -236.72 L 73.76 -231.93 " transform="matrix(0.997, 0, 0, -0.997, -42.258, 2.486)"/>
+<path fill="none" stroke-width="0.996" stroke="#c9ced6" stroke-miterlimit="10" d="M 73.76 -217.93 L 73.76 -213.14 " transform="matrix(0.997, 0, 0, -0.997, -42.258, 2.486)"/>
+<path fill="none" stroke-width="0.996" stroke="#a1381b" stroke-miterlimit="10" d="M 92.15 -236.72 L 92.15 -231.93 " transform="matrix(0.997, 0, 0, -0.997, -42.258, 2.486)"/>
+<path fill="none" stroke-width="0.996" stroke="#a1381b" stroke-miterlimit="10" d="M 92.15 -217.93 L 92.15 -213.14 " transform="matrix(0.997, 0, 0, -0.997, -42.258, 2.486)"/>
+<path fill="none" stroke-width="0.996" stroke="#c9ced6" stroke-miterlimit="10" d="M 110.58 -236.72 L 110.58 -231.93 " transform="matrix(0.997, 0, 0, -0.997, -42.258, 2.486)"/>
+<path fill="none" stroke-width="0.996" stroke="#c9ced6" stroke-miterlimit="10" d="M 110.58 -217.93 L 110.58 -213.14 " transform="matrix(0.997, 0, 0, -0.997, -42.258, 2.486)"/>
 <path fill="#ffffff" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 47.96 -164.16 L 103.21 -164.16 L 103.21 -153.1 L 47.96 -153.1 Z M 47.96 -164.16 " transform="matrix(0.997, 0, 0, -0.997, -42.258, 2.486)"/>
 <path fill="none" stroke-width="1.395" stroke="#a1381b" stroke-miterlimit="10" d="M 84.81 -164.16 L 84.81 -153.1 " transform="matrix(0.997, 0, 0, -0.997, -42.258, 2.486)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 110.58 -158.63 L 125.94 -158.63 " transform="matrix(0.997, 0, 0, -0.997, -42.258, 2.486)"/>

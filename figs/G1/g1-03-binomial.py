@@ -18,11 +18,11 @@ BASE = 0.0
 
 
 @figure("g1-03-binomial", size=(w(0.85), 2.9), aspect="auto",
-        alt="A bar chart of the binomial distribution for eight offspring, each wrinkled with chance one quarter. The"
-            " horizontal axis is the number of wrinkled offspring, from 0 to 8. The bars rise to a peak at 2, which"
-            " reaches about 0.31, with 1 and 3 almost as tall at about 0.27 and 0.21, then fall away: 0 at about 0.10,"
-            " 4 at about 0.09, 5 at about 0.02, and 6, 7 and 8 too small to see. A dashed line marks the mean at 2. A"
-            " note reads the mean is 2, but a real family of eight is often far from 2.")
+        alt="A bar chart of the binomial distribution for eight offspring, each wrinkled with chance one"
+            " quarter. The horizontal axis is the number of wrinkled offspring, from 0 to 8. The bars rise to a"
+            " peak at 2, which reaches about 0.31, with 1 and 3 almost as tall at about 0.27 and 0.21, then fall"
+            " away: 0 at about 0.10, 4 at about 0.09, 5 at about 0.02, and 6, 7 and 8 too small to see. A dashed"
+            " line marks the mean at 2.")
 def binomial(c):
     dx = 1.1
     for k in range(N + 1):
@@ -38,5 +38,7 @@ def binomial(c):
            color="mutedtext")
     # mean line at k = 2
     xmean = 0.8 + 2 * dx
-    c.segment((xmean, BASE), (xmean, BASE + 0.31 * SCALE + 0.6), color="ink", width=0.9, dash="dashed")
-    c.text((xmean, BASE + 0.31 * SCALE + 0.65), "mean 2", pos="above", size="footnotesize", color="mutedtext")
+    htop = BASE + binom(N, 2, P) * SCALE       # the line breaks where the number of the bar stands
+    c.segment((xmean, BASE), (xmean, htop), color="ink", width=0.9, dash="dashed")
+    c.segment((xmean, htop + 0.4), (xmean, htop + 0.8), color="ink", width=0.9, dash="dashed")
+    c.text((xmean, htop + 0.8), "mean 2", pos="above", size="footnotesize", color="mutedtext")

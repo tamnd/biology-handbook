@@ -71,7 +71,7 @@ The count rises by about two per year of the father's age, and the two children 
 :::
 
 ::: answer chk:g1-11-mother-flat
-A woman's eggs are all made once, early in her own life, and then paused. They are not copied again as she ages, so they do not gather new copying errors over the years, and the number from the mother stays about the same. Sperm, by contrast, come from a cell line that keeps dividing all a man's life, so the number of copying errors, and of new mutations, grows with his age.
+A woman's eggs are all made once, early in her own life, and then paused. They are not copied again as she ages, so they gather no new copying errors over the years. Sperm, by contrast, come from a cell line that keeps dividing all a man's life, so copying errors, and new mutations, pile up with his age. That is why his rise is so much the larger. The small rise with her age tells you that copying is not the only source of new mutations. DNA can also be damaged and mended wrongly in a cell that rests.
 :::
 
 ::: answer chk:g1-11-why-mutagen
@@ -154,13 +154,13 @@ The induced part of the rate is the height of the line above its starting point,
 :::
 
 ::: answer exr:g1-11-fathers-age
-1. About 30 more. 2. About 72. 3. Eggs are made once and wait; sperm keep being made by a dividing cell line.
+1. About 30 more. 2. About 72. 3. Sperm keep being made by a dividing cell line, while eggs are made once and wait. The small rise with the mother's age must come from something other than copying, such as damage in a resting cell.
 :::
 
 ::: solution exr:g1-11-fathers-age
 1. The father is $37 - 22 = 15$ years older at the second birth, and the count rises by about two per year, so $2 \times 15 = 30$ more new mutations are expected in the second child from his age only.
 2. The 36-year-old father is 16 years older than the 20-year-old, so his child is expected to carry about $2 \times 16 = 32$ more, that is about $40 + 32 = 72$ new mutations.
-3. A woman's eggs are all made once, early, and then paused, so they gather no new copying errors as she ages. Sperm come from a cell line that keeps dividing and copying all through a man's life, so their new mutations grow with his age while hers do not.
+3. A woman's eggs are all made once, early, and then paused, so they gather no new copying errors as she ages. Sperm come from a cell line that keeps dividing and copying all through a man's life, so their new mutations grow much faster with his age. Her count still rises a little, by about 0.37 a year against 1.51 for his. Copying cannot be the cause of that, so damage that waits in a resting cell, and is mended wrongly, must add its share.
 :::
 
 ::: answer exr:g1-11-dose-table
@@ -216,11 +216,11 @@ Count the cell divisions behind each gamete. Every division copies the DNA and r
 :::
 
 ::: answer exr:g1-11-why-father
-1. Each division copies the DNA and can make a copying error, so more divisions mean more new mutations passed on. 2. The father's count should rise with his age; the mother's should stay about flat. 3. More divisions in older men's sperm fit the rise of about two per year; a different pattern of which parent and which age would overturn it.
+1. Each division copies the DNA and can make a copying error, so more divisions mean more new mutations passed on. 2. From copying errors only, the father's count should rise with his age and the mother's should stay flat. 3. More divisions in older men's sperm fit the steep rise with the father's age; the small rise with the mother's age shows that copying is not the whole cause. A father's count that did not follow his age would overturn the picture.
 :::
 
 ::: solution exr:g1-11-why-father
 1. Every cell division copies the whole genome, and each copy risks a fresh error. The more divisions a gamete's cell line has gone through, the more chances there have been for a new mutation, so more divisions mean more new mutations passed to the child.
-2. Sperm come from a cell line that keeps dividing all a man's life, so the number of divisions, and of new mutations, grows with his age; the father's count should rise with age. A woman's eggs are made once, early, and then wait, so the mother's count should stay about the same whatever her age.
-3. Kong and colleagues found that the count rises by about two mutations per year of the father's age, and does not rise with the mother's age. This is what the cell-division picture predicts: the father's ever-dividing sperm line gathers more errors with time while the mother's paused eggs do not. To overturn the picture you would have to find that the count does not track the father's number of cell divisions, for example that it rose with the mother's age instead, or did not rise with the father's.
+2. Sperm come from a cell line that keeps dividing all a man's life, so the number of divisions, and of new mutations, grows with his age; the father's count should rise with age. A woman's eggs are made once, early, and then wait, so if copying errors were the only cause, the mother's count should stay the same whatever her age.
+3. The steep rise with the father's age is what the cell-division picture predicts: his ever-dividing sperm line gathers more errors with time. The picture does not explain the rise with the mother's age, small as it is, because her paused eggs are not copied. So the picture is right about the larger part and leaves something out: damage to DNA in a resting cell, mended wrongly, can also make a new mutation. To overturn the picture for the father you would have to find that his count does not follow his number of cell divisions. It would be so if the count did not rise with his age, or if it rose as fast with the mother's age as with his.
 :::

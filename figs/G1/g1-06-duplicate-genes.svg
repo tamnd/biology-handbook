@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.23pt" height="223.01pt" viewBox="0 0 377.23 223.01">
 <!-- figure g1-06-duplicate-genes from figs/G1/g1-06-duplicate-genes.py, function duplicate_genes; fig:g1-06-duplicate-genes -->
-<metadata id="m3-figure">{"name": "g1-06-duplicate-genes", "source": "figs/G1/g1-06-duplicate-genes.py", "function": "duplicate_genes", "labels": ["fig:g1-06-duplicate-genes"], "sha256": "404436c579abe45162c53e1485a9aa07b25dc66fbe7ef4e953692e8cd148020b", "alt": "On the left, a pathway with one step that builds a triangular capsule; two genes, A and B, both point at the same step, each labelled with an enzyme that does the same work. A note says one working copy at either gene is enough. On the right, a four by four Punnett square for A a B b crossed with A a B b, the sixteen cells labelled with their genotypes. The nine A B cells, the three A with b b cells and the three a a with B cells are all filled green and marked triangular, fifteen in all; the single a a b b cell is left pale and marked oval. Below, the counts read fifteen triangular to one oval."}</metadata>
+<metadata id="m3-figure">{"name": "g1-06-duplicate-genes", "source": "figs/G1/g1-06-duplicate-genes.py", "function": "duplicate_genes", "labels": ["fig:g1-06-duplicate-genes"], "sha256": "cf5dfda79b291c6e5fee20ef6cd23851e04b9b6e7d32b1aac84384afcca54581", "alt": "On the left, a pathway with one step that builds a triangular capsule; two genes, A and B, both point at the same step, each labelled with an enzyme that does the same work. A note says one working copy at either gene is enough. On the right, a four by four Punnett square for A a B b crossed with A a B b, the sixteen cells labelled with their genotypes. The nine A B cells, the three A with b b cells and the three a a with B cells are all filled green and marked triangular, fifteen in all; the single a a b b cell is left pale and marked oval. Below, the counts read fifteen triangular to one oval."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -119,11 +119,11 @@
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 231.65 -131.24 L 376.56 -131.24 " transform="matrix(0.996, 0, 0, -0.996, -1.31, -0.84)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 231.65 -167.47 L 376.56 -167.47 " transform="matrix(0.996, 0, 0, -0.996, -1.31, -0.84)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="9.647" y="155.052"/>
-<use xlink:href="#glyph-0-1" x="13.129" y="155.052"/>
-<use xlink:href="#glyph-0-2" x="15.949" y="155.052"/>
-<use xlink:href="#glyph-0-3" x="20.029" y="155.052"/>
-<use xlink:href="#glyph-0-1" x="23.35" y="155.052"/>
+<use xlink:href="#glyph-0-0" x="9.647" y="151.326"/>
+<use xlink:href="#glyph-0-1" x="13.129" y="151.326"/>
+<use xlink:href="#glyph-0-2" x="15.949" y="151.326"/>
+<use xlink:href="#glyph-0-3" x="20.029" y="151.326"/>
+<use xlink:href="#glyph-0-1" x="23.35" y="151.326"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="111.616" y="162.296"/>

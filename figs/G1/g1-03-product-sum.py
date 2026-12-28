@@ -25,8 +25,8 @@ def product_sum(c):
     c.segment(root, p[1], color="ink", width=1.0)
     c.text((1.6, 4.0), r"\tfrac{1}{2}", pos="above", size="footnotesize", math=True)
     c.text((1.6, 2.0), r"\tfrac{1}{2}", pos="below", size="footnotesize", math=True)
-    c.text((3.0, 4.5), "R", pos="left", size="footnotesize")
-    c.text((3.0, 1.5), "r", pos="left", size="footnotesize")
+    c.text((3.0, 4.52), "R", pos="above", size="footnotesize")
+    c.text((3.0, 1.48), "r", pos="below", size="footnotesize")
     # egg branches
     pairs = [(p[0], ends[0]), (p[0], ends[1]), (p[1], ends[2]), (p[1], ends[3])]
     for a, b in pairs:
@@ -36,9 +36,9 @@ def product_sum(c):
         c.text((e[0] + 0.9, e[1]), r"\tfrac{1}{4}", pos="right", size="footnotesize", math=True)
     # half labels on egg draws
     c.text((4.4, 5.0), r"\tfrac{1}{2}", pos="above", size="footnotesize", math=True)
-    c.text((4.4, 4.0), r"\tfrac{1}{2}", pos="above", size="footnotesize", math=True)
+    c.text((4.3, 4.1), r"\tfrac{1}{2}", pos="below", size="footnotesize", math=True)
     c.text((4.4, 2.0), r"\tfrac{1}{2}", pos="above", size="footnotesize", math=True)
-    c.text((4.4, 1.0), r"\tfrac{1}{2}", pos="above", size="footnotesize", math=True)
+    c.text((4.3, 1.1), r"\tfrac{1}{2}", pos="below", size="footnotesize", math=True)
     # grouping braces on the right
     xb = 7.8
     c.brace((xb, 5.5), (xb, 5.1), "round-breeding, 1/4", math=False)

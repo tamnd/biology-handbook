@@ -3,12 +3,11 @@ change as a loop or a cross of paired chromosomes; at the scale of a cross it sh
 fails to set; at the largest scale a change in whole sets founds a new kind of plant.
 """
 
-from _g1_12 import CODE, tick, w  # noqa: F401
+from _g1_12 import CODE, cross_of_four, looped, tick, w  # noqa: F401
 from bhb.figlib import figure, tint
 
 DARK = tint("ink", 0.45)
 LITE = tint("accent", 0.4)
-HW = 0.08
 
 
 def band(c, y):
@@ -16,17 +15,13 @@ def band(c, y):
 
 
 def small_loop(c, x, y):
-    c.rounded_rect(x - 0.55, y - HW, x - 0.15, y + HW, 0.06, color="ink", width=0.8, fill="white")
-    c.spline([(x - 0.15, y + HW), (x - 0.02, y + 0.35), (x + 0.02, y + 0.35), (x + 0.15, y + HW)],
-             color="ink", width=0.9)
-    c.rounded_rect(x + 0.15, y - HW, x + 0.55, y + HW, 0.06, color="ink", width=0.8, fill="white")
+    looped(c, x - 0.55, x - 0.08, x + 0.08, x + 0.55, y - 0.02, 0.06, r=0.17)
+    for x0, x1 in ((x - 0.6, x - 0.12), (x + 0.12, x + 0.6)):
+        c.rounded_rect(x0, y - 0.28, x1, y - 0.16, 0.06, color="ink", width=0.8, fill=DARK)
 
 
 def small_cross(c, x, y):
-    c.rounded_rect(x - HW, y + 0.1, x + HW, y + 0.5, 0.06, color="ink", width=0.8, fill=DARK)
-    c.rounded_rect(x - HW, y - 0.5, x + HW, y - 0.1, 0.06, color="ink", width=0.8, fill=LITE)
-    c.rounded_rect(x - 0.5, y - HW, x - 0.1, y + HW, 0.06, color="ink", width=0.8, fill=LITE)
-    c.rounded_rect(x + 0.1, y - HW, x + 0.5, y + HW, 0.06, color="ink", width=0.8, fill=DARK)
+    cross_of_four(c, x, y, (0.55, 0.55, 0.55, 0.55), 0.055, 0.075, DARK, LITE)
 
 
 def offspring_square(c, x, y):

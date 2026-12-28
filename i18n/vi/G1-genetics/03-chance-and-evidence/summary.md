@@ -1,12 +1,12 @@
 ---
 title: Tóm tắt
 source: content/G1-genetics/03-chance-and-evidence/summary.md
-source_hash: de7f7342
+source_hash: 25f371c0
 translator: agent:g1-c1-03
 reviewed_by: ""
 ---
 
-::: figure fig:g1-03-summary {fig=g1-03-summary width=0.95 alt="Hai khung về một ý tưởng của chương này. Khung trái, đề một số đếm không bao giờ chính xác, cho thấy một cột ngắn cho một lớp đã đếm nằm hơi trên một đường nét đứt đánh dấu kì vọng, với một mũi tên hai đầu giữa chúng dán nhãn rung lắc cơ hội. Khung phải, đề biến khoảng chênh thành một con số, cho thấy công thức chi bình phương tổng của O trừ E bình phương chia cho E dẫn một mũi tên vào một đường cong chi bình phương; một đường đứng cắt đuôi ở giá trị tới hạn, và một dấu tích bên dưới đường ghi hợp, một dấu chéo bên trên nó ghi bác bỏ. Một dòng chữ bên dưới cả hai khung ghi: một số đếm hợp với một tỉ lệ khi chi bình phương của nó ở dưới giá trị tới hạn cho bậc tự do của nó."}
+::: figure fig:g1-03-summary {fig=g1-03-summary width=0.95 alt="Hai khung về một ý tưởng của chương này. Khung trái, đề một số đếm không bao giờ chính xác, cho thấy một cột ngắn cho một lớp đã đếm nằm hơi trên một đường nét đứt đánh dấu kì vọng, với một mũi tên hai đầu giữa chúng dán nhãn rung lắc cơ hội. Khung phải, đề biến khoảng chênh thành một con số, cho thấy công thức chi bình phương tổng của O trừ E bình phương chia cho E dẫn một mũi tên vào một đường cong chi bình phương; một đường đứng cắt đuôi ở giá trị tới hạn, với chữ khớp ở bên trái và chữ bác bỏ ở bên phải. Một dòng chữ bên dưới cả hai khung ghi: một số đếm hợp với một tỉ lệ khi chi bình phương của nó ở dưới giá trị tới hạn."}
 :::
 
 Một lí thuyết tiên đoán một tỉ lệ, nhưng một số đếm thực không bao giờ nằm đúng trên nó. Cơ hội dịch mỗi số đếm. Toàn bộ công việc của chương này là quyết định khi nào một khoảng chênh giữa một số đếm và một tỉ lệ là sự rung lắc thông thường, và khi nào nó quá lớn để đổ cho cơ hội (@sec:when-does-a-count-fit).

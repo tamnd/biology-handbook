@@ -1,14 +1,14 @@
 ---
 title: Qua các thang
 source: content/G1-genetics/02-mendels-factors/07-mendels-factors-across-scales.md
-source_hash: a39a16be
+source_hash: 270c526c
 translator: agent:g1-c1-02
 reviewed_by: ""
 ---
 
 Một ý tưởng chạy xuyên suốt cả chương: di truyền được mang bởi các allele, những thứ đi theo cặp, tách ra khi tế bào sinh dục hình thành, và phân li độc lập. Cùng những allele ấy tự lộ mình ở mọi thang, từ một cặp đôi tế bào sinh dục duy nhất đến cả một quần thể sinh sản. Thứ thay đổi từ thang này sang thang khác là cách bạn đọc chúng. @fig:g1-02-across-scales bày các thang ra cùng nhau.
 
-::: figure fig:g1-02-across-scales {fig=g1-02-across-scales width=1 alt="Một cái thang gồm bốn mức, vẽ từ dưới lên trên. Mức thấp nhất, allele, cho thấy hai thẻ nhỏ đánh dấu R và r, gắn nhãn là một dạng của một gene, được nghiên cứu trong các tập tế bào và phân tử. Mức kế tiếp, cây, cho thấy một cây đậu mang một cặp thẻ R r, gắn nhãn là kiểu gene của nó. Mức kế tiếp, phép lai, cho thấy hai bố mẹ R r phía trên một ô Punnett hai nhân hai cho ba trên một, gắn nhãn đọc bằng cách đếm một phép lai. Mức trên cùng, quần thể, cho thấy nhiều cây mang các cặp allele khác nhau với một mũi tên, gắn nhãn đọc như các phần allele giữ nguyên chỗ. Một ghi chú bên phải nói cùng một allele được thấy ở mọi mức."}
+::: figure fig:g1-02-across-scales {fig=g1-02-across-scales width=1 alt="Một cái thang gồm bốn mức, vẽ từ dưới lên trên. Mức thấp nhất, đơn vị, cho thấy một thẻ nhỏ đánh dấu R, gắn nhãn là allele, một nhân tố, được nghiên cứu trong tập về gene. Mức kế tiếp, sinh vật, cho thấy một cây đậu với một cặp thẻ R r, gắn nhãn là kiểu gene của nó. Mức kế tiếp, phép lai, cho thấy hai bố mẹ R r và một mũi tên dẫn tới một khay bốn hạt, ba trơn và một nhăn, gắn nhãn đọc bằng cách đếm, ba trên một. Mức trên cùng, quần thể, cho thấy một hàng tám hạt, sáu trơn và hai nhăn, gắn nhãn đọc thành tỉ lệ. Một ghi chú bên phải nói cùng một nhân tố được thấy ở mọi tầng."}
 Các thang của nhân tố Mendel. Một allele nằm bên trong một cây như một phần của kiểu gene của nó; một phép lai giữa hai cây cho thấy các allele phân li thành các tỉ lệ; một quần thể giữ các allele ở những phần ổn định qua các thế hệ. Allele là cùng một thứ xuyên suốt; chỉ có cách bạn đọc nó thay đổi.
 :::
 

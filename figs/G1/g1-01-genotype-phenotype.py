@@ -37,18 +37,19 @@ PLANTS = [(2.8, "rich, watered soil", 0.68, 0.3, True), (7.2, "poor, dry soil", 
 def genotype_phenotype(c):
     c.text((5.0, 5.4), "same genotype", pos="center", size="footnotesize")
     for x, soil, length, shade, watered in PLANTS:
-        c.segment((5.0, 5.2), (x, 4.0), color="light", width=0.6)
+        c.segment((5.0, 5.2), (x, 4.25), color="light", width=0.6)
         plant(c, x, 2.6, colour="ink", filled=True, h=0.9)
         tag(c, x, 3.2, s=0.15)
-        c.text((x, 2.35), soil, pos="below", size="footnotesize", color="mutedtext")
         # conditions icon, outer side of each plant
         ix = x - 1.5 if x < 5 else x + 1.5
         sun(c, ix, 4.3)
         if watered:
-            watering_can(c, ix + 0.5, 4.2)
+            watering_can(c, ix + 0.6, 4.2)
+        c.text((ix, 4.7), soil, pos="above", size="footnotesize", color="mutedtext")
         # arrows: from the genotype tag and from the conditions, meeting at the beans
-        c.arrow((x, 2.95), (x, 1.75), color="muted", width=0.9)
-        c.arrow((ix + 0.1, 4.0), (x - 0.45, 1.75), color="muted", width=0.9)
+        c.arrow((x, 2.5), (x, 1.75), color="muted", width=0.9)
+        side = -1 if x < 5 else 1
+        c.arrow((ix, 3.9), (x + side * 0.4, 1.75), color="muted", width=0.9)
         for dx in (-0.5, 0.0, 0.5):
             bean(c, x + dx * (length + 0.1), 1.4, length=length, height=length * 0.5, fill=tint("ink", shade))
         c.text((x, 0.75), "phenotype", pos="below", size="footnotesize")

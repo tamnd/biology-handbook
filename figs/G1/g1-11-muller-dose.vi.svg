@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.8pt" height="200.52pt" viewBox="0 0 294.8 200.52">
 <!-- figure g1-11-muller-dose from figs/G1/g1-11-muller-dose.py, function muller_dose; fig:g1-11-muller-dose -->
-<metadata id="m3-figure">{"name": "g1-11-muller-dose", "source": "figs/G1/g1-11-muller-dose.py", "function": "muller_dose", "labels": ["fig:g1-11-muller-dose"], "sha256": "47b3a503bf1f0bbaddc1e0e72a33f04bf726af7e7b60dabe0f95d1ebe3511aff", "sidecar": "e7a008860e05ac2ac225c7aea1a56c8e1f096fd5dc2a74626a5f6b4bb611fdb2", "alt": "A line chart. The horizontal axis is the dose of X-rays, from zero to the right, with no numbers but an arrow and the word dose. The vertical axis is the mutation rate, with an arrow and the words mutation rate. A straight line rises from the lower left to the upper right. It does not start at zero on the vertical axis: it starts a little above zero, at a short tick marked spontaneous rate, which is where the line meets the axis at zero dose. Three dots sit on the line at doses marked one, two and three units, at heights roughly one, two and three steps above the spontaneous start, showing that double the dose gives double the induced rate. A dashed guide shows the line passing straight through, with no flat stretch near the origin, and a label reads no threshold: even a small dose adds some mutations."}</metadata>
+<metadata id="m3-figure">{"name": "g1-11-muller-dose", "source": "figs/G1/g1-11-muller-dose.py", "function": "muller_dose", "labels": ["fig:g1-11-muller-dose"], "sha256": "19d95cb94d69e341ee596a14b26bb6796d508c2541c9bd9f2a742bb8736768ab", "sidecar": "e7a008860e05ac2ac225c7aea1a56c8e1f096fd5dc2a74626a5f6b4bb611fdb2", "alt": "A line chart. The horizontal axis is the dose of X-rays, from zero to the right, with an arrow and the word dose. The vertical axis is the mutation rate, with an arrow and the words mutation rate. A straight line rises from the lower left to the upper right. It does not start at zero on the vertical axis: it starts a little above zero, at a short tick marked spontaneous rate, which is where the line meets the axis at zero dose. Three dots sit on the line at doses marked one, two and three units, at heights roughly one, two and three steps above the spontaneous start, showing that double the dose gives double the induced rate. The line has no flat stretch near the origin, and a label reads no threshold: any dose adds some."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -123,7 +123,6 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 146.61 -187.06 L 146.61 -184.06 " transform="matrix(0.998, 0, 0, -0.998, -23.318, 1.071)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 208.75 -187.06 L 208.75 -184.06 " transform="matrix(0.998, 0, 0, -0.998, -23.318, 1.071)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 270.88 -187.06 L 270.88 -184.06 " transform="matrix(0.998, 0, 0, -0.998, -23.318, 1.071)"/>
-<path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 84.5 -144.37 L 84.5 -185.56 " transform="matrix(0.998, 0, 0, -0.998, -23.318, 1.071)"/>
 <path fill="#a1381b" d="M 125.33 110.14 C 125.33 108.83 124.26 107.76 122.94 107.76 C 121.62 107.76 120.55 108.83 120.55 110.14 C 120.55 111.46 121.62 112.53 122.94 112.53 C 124.26 112.53 125.33 111.46 125.33 110.14 Z M 125.33 110.14 "/>
 <path fill="#a1381b" d="M 187.32 75.22 C 187.32 73.9 186.25 72.83 184.93 72.83 C 183.61 72.83 182.54 73.9 182.54 75.22 C 182.54 76.54 183.61 77.61 184.93 77.61 C 186.25 77.61 187.32 76.54 187.32 75.22 Z M 187.32 75.22 "/>
 <path fill="#a1381b" d="M 249.3 40.29 C 249.3 38.98 248.23 37.91 246.92 37.91 C 245.6 37.91 244.53 38.98 244.53 40.29 C 244.53 41.61 245.6 42.68 246.92 42.68 C 248.23 42.68 249.3 41.61 249.3 40.29 Z M 249.3 40.29 "/>
@@ -182,54 +181,54 @@
 <use xlink:href="#glyph-0-19" x="244.838" y="195.51"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-20" x="76.564" y="66.14"/>
-<use xlink:href="#glyph-0-15" x="81.144" y="66.14"/>
-<use xlink:href="#glyph-0-21" x="85.956" y="66.14"/>
-<use xlink:href="#glyph-0-6" x="90.464" y="66.14"/>
-<use xlink:href="#glyph-0-22" x="95.312" y="66.14"/>
+<use xlink:href="#glyph-0-20" x="126.137" y="147.23"/>
+<use xlink:href="#glyph-0-15" x="130.717" y="147.23"/>
+<use xlink:href="#glyph-0-21" x="135.529" y="147.23"/>
+<use xlink:href="#glyph-0-6" x="140.037" y="147.23"/>
+<use xlink:href="#glyph-0-22" x="144.885" y="147.23"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-6" x="102.021" y="66.14"/>
-<use xlink:href="#glyph-0-22" x="106.869" y="66.14"/>
-<use xlink:href="#glyph-0-23" x="111.342" y="66.14"/>
-<use xlink:href="#glyph-0-24" x="116.092" y="66.14"/>
-<use xlink:href="#glyph-0-6" x="120.573" y="66.14"/>
-<use xlink:href="#glyph-0-22" x="125.421" y="66.14"/>
-<use xlink:href="#glyph-0-25" x="129.894" y="66.14"/>
+<use xlink:href="#glyph-0-6" x="151.594" y="147.23"/>
+<use xlink:href="#glyph-0-22" x="156.442" y="147.23"/>
+<use xlink:href="#glyph-0-23" x="160.915" y="147.23"/>
+<use xlink:href="#glyph-0-24" x="165.665" y="147.23"/>
+<use xlink:href="#glyph-0-6" x="170.146" y="147.23"/>
+<use xlink:href="#glyph-0-22" x="174.994" y="147.23"/>
+<use xlink:href="#glyph-0-25" x="179.467" y="147.23"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-0" x="134.983" y="66.14"/>
-<use xlink:href="#glyph-0-1" x="137.345" y="66.14"/>
-<use xlink:href="#glyph-0-2" x="139.769" y="66.14"/>
-<use xlink:href="#glyph-0-3" x="143.767" y="66.14"/>
+<use xlink:href="#glyph-0-0" x="184.556" y="147.23"/>
+<use xlink:href="#glyph-0-1" x="186.918" y="147.23"/>
+<use xlink:href="#glyph-0-2" x="189.342" y="147.23"/>
+<use xlink:href="#glyph-0-3" x="193.34" y="147.23"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-6" x="150.753" y="66.14"/>
-<use xlink:href="#glyph-0-26" x="155.602" y="66.14"/>
+<use xlink:href="#glyph-0-6" x="200.326" y="147.23"/>
+<use xlink:href="#glyph-0-26" x="205.175" y="147.23"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-27" x="159.779" y="66.14"/>
+<use xlink:href="#glyph-0-27" x="209.352" y="147.23"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-28" x="166.523" y="66.14"/>
-<use xlink:href="#glyph-0-29" x="170.352" y="66.14"/>
-<use xlink:href="#glyph-0-6" x="175.102" y="66.14"/>
-<use xlink:href="#glyph-0-22" x="179.95" y="66.14"/>
+<use xlink:href="#glyph-0-28" x="216.096" y="147.23"/>
+<use xlink:href="#glyph-0-29" x="219.925" y="147.23"/>
+<use xlink:href="#glyph-0-6" x="224.675" y="147.23"/>
+<use xlink:href="#glyph-0-22" x="229.523" y="147.23"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-4" x="186.658" y="66.14"/>
-<use xlink:href="#glyph-0-15" x="189.485" y="66.14"/>
-<use xlink:href="#glyph-0-30" x="194.297" y="66.14"/>
-<use xlink:href="#glyph-0-31" x="198.296" y="66.14"/>
+<use xlink:href="#glyph-0-4" x="236.231" y="147.23"/>
+<use xlink:href="#glyph-0-15" x="239.058" y="147.23"/>
+<use xlink:href="#glyph-0-30" x="243.87" y="147.23"/>
+<use xlink:href="#glyph-0-31" x="247.869" y="147.23"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-28" x="207.599" y="66.14"/>
-<use xlink:href="#glyph-0-15" x="211.427" y="66.14"/>
-<use xlink:href="#glyph-0-32" x="216.239" y="66.14"/>
-<use xlink:href="#glyph-0-4" x="220.989" y="66.14"/>
+<use xlink:href="#glyph-0-28" x="257.172" y="147.23"/>
+<use xlink:href="#glyph-0-15" x="261" y="147.23"/>
+<use xlink:href="#glyph-0-32" x="265.812" y="147.23"/>
+<use xlink:href="#glyph-0-4" x="270.562" y="147.23"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-33" x="226.052" y="66.14"/>
-<use xlink:href="#glyph-0-4" x="228.476" y="66.14"/>
+<use xlink:href="#glyph-0-33" x="275.625" y="147.23"/>
+<use xlink:href="#glyph-0-4" x="278.049" y="147.23"/>
 </g>
 </svg>

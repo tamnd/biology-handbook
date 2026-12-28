@@ -158,11 +158,11 @@ The two abuses point in opposite directions. Eugenics claimed that single genes 
 :::
 
 ::: answer exr:g1-16-timeline
-1. Mendel's work rediscovered, 1900; Galton coins eugenics, 1883; first compulsory sterilisation law (Indiana), 1907; *Buck v. Bell*, 1927; German sterilisation law, 1933; Lysenko session, 1948. In order: 1883, 1900, 1907, 1927, 1933, 1948. 2. Galton's word (1883) and the rediscovery (1900) are science; the laws of 1907, 1927 and 1933 are negative eugenics put into law. 3. The Lysenko session of 1948 stands apart because it was the denial of genetics, not its misuse.
+1. Mendel's work rediscovered, 1900; Galton coins eugenics, 1883; first compulsory sterilisation law (Indiana), 1907; *Buck v. Bell*, 1927; German sterilisation law, 1933; Lysenko session, 1948. In order: 1883, 1900, 1907, 1927, 1933, 1948. 2. The rediscovery (1900) is science; Galton's word (1883) names a programme; the laws of 1907, 1927 and 1933 are negative eugenics put into law. 3. The Lysenko session of 1948 stands apart because it was the denial of genetics, not its misuse.
 :::
 
 ::: solution exr:g1-16-timeline
-Set in time order the events are: Galton coins eugenics in 1883; Mendel's work is rediscovered in 1900; Indiana passes the first compulsory sterilisation law in 1907; the Supreme Court decides *Buck v. Bell* in 1927; Germany passes its sterilisation law in 1933; and the Lenin Academy session bans genetics in the Soviet Union in 1948. The coining of the word and the rediscovery of Mendel are science. The three middle events, from 1907 to 1933, are negative eugenics written into law. The 1948 session is a different abuse: there genetics was not stretched but denied, so it sits by itself rather than in the band of eugenic laws.
+Set in time order the events are: Galton coins eugenics in 1883; Mendel's work is rediscovered in 1900; Indiana passes the first compulsory sterilisation law in 1907; the Supreme Court decides *Buck v. Bell* in 1927; Germany passes its sterilisation law in 1933; and the Lenin Academy session bans genetics in the Soviet Union in 1948. The rediscovery of Mendel is science. The word that Galton coined is the name of a programme: it says what a nation should do, not what a cross has shown. The three middle events, from 1907 to 1933, are negative eugenics written into law. The 1948 session is a different abuse: there genetics was not stretched but denied, so it sits by itself rather than in the band of eugenic laws.
 :::
 
 ::: answer exr:g1-16-is-ought

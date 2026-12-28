@@ -1,14 +1,14 @@
 ---
 title: Qua các thang bậc
 source: content/G1-genetics/03-chance-and-evidence/07-chance-and-evidence-across-scales.md
-source_hash: c9d901e7
+source_hash: 74abc71e
 translator: agent:g1-c1-03
 reviewed_by: ""
 ---
 
 Một ý tưởng chạy xuyên suốt chương này: cơ hội tác động ở mọi thang bậc của một phép lai, và cách đúng để đọc một số đếm phụ thuộc vào thang bậc. Chính sự ngẫu nhiên quyết định một tế bào sinh dục đơn lẻ cũng ấn định một cả thí nghiệm có thể lệch bao xa khỏi một tỉ lệ, và một trăm thí nghiệm cùng nhau nên cư xử ra sao. Cái thay đổi từ thang bậc này sang thang bậc kia là cơ hội trung bình ra bao nhiêu, và do đó số đếm có thể mang một kết luận chắc đến đâu. @fig:g1-03-across-scales bày các thang bậc ra cùng nhau.
 
-::: figure fig:g1-03-across-scales {fig=g1-03-across-scales width=1 alt="Một cái thang năm bậc, vẽ từ dưới lên trên. Bậc thấp nhất, một tế bào sinh dục, cho thấy một đồng xu đơn đang giữa lúc tung, dán nhãn một nhân tố chọn ngẫu nhiên, cơ hội một phần hai. Bậc kế, một hạt, cho thấy hai đồng xu, dán nhãn hai lần rút kết hợp bằng quy tắc nhân. Bậc kế, một gia đình, cho thấy một hàng tám hạt, một số được tô đầy, dán nhãn độ trải nhị thức, rộng khi gia đình nhỏ. Bậc kế, một thí nghiệm, cho thấy một chồng cao hàng trăm hạt với một cái cân, dán nhãn phép kiểm định chi bình phương cân cả số đếm với tỉ lệ. Bậc trên cùng, nhiều thí nghiệm, cho thấy vài chồng cạnh nhau với một đường cong bên trên chúng, dán nhãn các sự khớp nên trải ra, và một sự khớp quá tốt là một tín hiệu. Một ghi chú bên phải nói cơ hội trung bình ra khi số đếm lớn lên."}
+::: figure fig:g1-03-across-scales {fig=g1-03-across-scales width=1 alt="Một cái thang năm bậc, vẽ từ dưới lên trên. Bậc thấp nhất, một tế bào sinh dục, cho thấy một đồng xu đơn ghi r, dán nhãn một nhân tố chọn ngẫu nhiên, cơ hội một phần hai. Bậc kế, một hạt, cho thấy hai đồng xu, ghi R và r, dán nhãn hai lần rút kết hợp bằng quy tắc nhân. Bậc kế, một gia đình, cho thấy một hàng tám hạt, một số được tô đầy, dán nhãn độ trải nhị thức, rộng khi gia đình nhỏ. Bậc kế, một thí nghiệm, cho thấy một khối vuông gồm nhiều hạt với một cái cân, dán nhãn phép kiểm định chi bình phương cân cả số đếm với tỉ lệ. Bậc trên cùng, nhiều thí nghiệm, cho thấy bốn cột cạnh nhau với một đường cong bên trên chúng, dán nhãn các sự khớp nên trải ra, và một sự khớp quá tốt là một tín hiệu. Một ghi chú bên phải nói cơ hội trung bình ra khi số đếm lớn lên."}
 Các thang bậc của cơ hội trong một phép lai. Ở dưới cùng là một lần rút ngẫu nhiên đơn lẻ, và lên một bậc hai lần rút làm nên một hạt. Rồi đến một gia đình nhỏ, nơi cơ hội vẫn đung đưa số đếm rộng. Rồi một thí nghiệm lớn, nơi phép kiểm định chi bình phương có thể cân số đếm với một tỉ lệ. Ở trên cùng là nhiều thí nghiệm, mà các sự khớp của chúng nên trải ra chứ không hội tụ.
 :::
 

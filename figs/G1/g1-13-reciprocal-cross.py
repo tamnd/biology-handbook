@@ -42,7 +42,7 @@ def reciprocal_cross(c):
     c.segment((6.2, 0.2), (6.2, 6.2), color="light", width=0.8)
 
     c.text((9.2, 5.9), "a gene outside Mendel's rules", pos="center", size="footnotesize")
-    foc_row(7.1, 3.7, True)
-    foc_row(7.1, 1.4, False)
-    cross_mark(c, 7.2, 0.5, s=0.22)
-    c.text((7.6, 0.5), "the two disagree", pos="right", size="footnotesize", color="mutedtext")
+    foc_row(7.1, 3.6, True)
+    foc_row(7.1, 1.3, False)
+    cross_mark(c, 7.2, 0.4, s=0.22)
+    c.text((7.6, 0.4), "the two disagree", pos="right", size="footnotesize", color="mutedtext")

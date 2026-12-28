@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G1-genetics/16-genetics-misused/exercises.md
-source_hash: 5568269d
+source_hash: a835fa6e
 translator: agent:g1-c1-16
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ Thuyết ưu sinh và chủ nghĩa Lysenko đều được gọi là lạm dụn
 Hãy xếp các sự kiện này theo thứ tự, và cho năm của mỗi sự kiện: luật triệt sản của Đức; Galton đặt ra từ thuyết ưu sinh; luật triệt sản cưỡng bức đầu tiên trên thế giới; *Buck v. Bell*; phiên họp Lysenko cấm di truyền học ở Liên Xô; cuộc tái phát hiện công trình của Mendel.
 
 1. Hãy liệt kê sáu sự kiện theo thứ tự, mỗi sự kiện kèm năm của nó.
-2. Trong sáu sự kiện, cái nào là khoa học, và cái nào là ưu sinh tiêu cực được đưa vào luật?
+2. Hãy phân loại năm sự kiện đầu. Cái nào là một kết quả của khoa học, cái nào đặt tên cho một chương trình, và những cái nào là ưu sinh tiêu cực được đưa vào luật?
 3. Phiên họp Lysenko đứng tách khỏi các sự kiện khác. Vì sao?
 :::
 

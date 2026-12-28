@@ -28,5 +28,5 @@ def abo(c):
         blood_cell(c, x, 4.7, r=0.5, **anti)
         for k, g in enumerate(genos):
             c.text((x, 3.2 - 0.55 * k), g, pos="center", size="footnotesize", math=True, color="mutedtext")
-    c.text((5.65, 1.1), "In AB both antigens show: the alleles are codominant.",
+    c.text((5.65, 1.75), "In AB both antigens show: the alleles are codominant.",
            pos="center", size="footnotesize", color="ink")

@@ -41,6 +41,7 @@ For the genetics itself, the carrier calculation and selection against a recessi
 - The Supreme Court ruling in *Buck v. Bell* (1927), the decision that let the laws stand [@buckvbell1927].
 - Kevles, *In the Name of Eugenics* (1985), the standard history of the movement [@kevles1985].
 - Lombardo, *Three Generations, No Imbeciles* (2008), the record behind *Buck v. Bell* [@lombardo2008].
+- The state of North Carolina on its own programme, which ran from 1929 to 1974 [@ncsterilization].
 - Proctor, *Racial Hygiene* (1988), medicine and the German law [@proctor1988].
 - Friedlander, *The Origins of Nazi Genocide* (1995), from sterilisation to murder [@friedlander1995].
 - Soyfer, *Lysenko and the Tragedy of Soviet Science* (1994), the denial of genetics [@soyfer1994].

@@ -1,12 +1,12 @@
 ---
 title: Tóm tắt
 source: content/G1-genetics/01-like-and-unlike/summary.md
-source_hash: 0ef9b4da
+source_hash: f4574ab7
 translator: agent:g1-c1-01
 reviewed_by: ""
 ---
 
-::: figure fig:g1-01-summary {fig=g1-01-summary width=0.95 alt="Hai khung đối lập hai lời giải thích về di truyền. Khung bên trái, tiêu đề hoà trộn và được đánh dấu bằng một dấu chéo, cho thấy hai lọ sơn, một sẫm và một trắng, trộn thành một màu xám duy nhất; một bông hoa nhỏ bên dưới phai từ trắng sang xám dọc theo mũi tên và không quay lại. Khung bên phải, tiêu đề đơn vị và được đánh dấu bằng một dấu tích, cho thấy một cây bố mẹ truyền một cái thẻ nhỏ cho một cây con có thẻ bị ẩn, rồi tiếp sang một cây cháu nơi cái thẻ lại lộ ra như một bông hoa hình sao bằng màu nhấn. Một dòng chữ bên dưới ghi: di truyền được mang theo bởi các đơn vị rời rạc, không phải bởi một sự hoà trộn."}
+::: figure fig:g1-01-summary {fig=g1-01-summary width=0.95 alt="Hai khung đối lập hai lời giải thích về di truyền. Khung bên trái, tiêu đề hoà trộn và được đánh dấu bằng một dấu chéo, cho thấy hai lọ sơn, một sẫm và một trắng, trộn thành một màu xám duy nhất; một bông hoa nhỏ bên dưới phai từ trắng sang xám dọc theo mũi tên và không quay lại. Khung bên phải, tiêu đề đơn vị và được đánh dấu bằng một dấu tích, cho thấy một cây bố mẹ hình sao truyền một cái thẻ nhỏ cho một cây con có thẻ bị ẩn, rồi tiếp sang một cây cháu nơi cái thẻ lại lộ ra như một bông hoa hình sao bằng màu nhấn. Một dòng chữ bên dưới ghi: di truyền được mang theo bởi các đơn vị rời rạc, không phải bởi một sự hoà trộn."}
 :::
 
 Đời con giống cha mẹ chúng, thế nhưng không hai cá thể nào y hệt nhau. Hai sự kiện này, [di truyền]{.idx} và biến dị, là điều mà bất kì lời giải thích nào về thừa kế cũng phải cho ra cùng một lúc (@def:heredity, @def:variation).

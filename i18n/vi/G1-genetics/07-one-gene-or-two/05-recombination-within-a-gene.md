@@ -1,7 +1,7 @@
 ---
 title: Tái tổ hợp trong một gene
 source: content/G1-genetics/07-one-gene-or-two/05-recombination-within-a-gene.md
-source_hash: 44d7de65
+source_hash: 99472438
 translator: agent:g1-c1-07
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Giờ hãy lấy hai đột biến mà phép thử bổ trợ đặt vào một 
 
 Tái tổ hợp là sự trao đổi các phần giữa hai nhiễm sắc thể, mà bạn đã gặp ở Chương 4 giữa các gene nằm trên một nhiễm sắc thể. Hai gene xa nhau tái tổ hợp thường xuyên; hai gene gần nhau tái tổ hợp hiếm, tỷ lệ thuận với khoảng cách giữa chúng. Benzer hỏi liệu tái tổ hợp cũng hoạt động bên trong một gene đơn lẻ không. Ông lai hai thể đột biến rIIA bằng cách lây nhiễm chủng B, nơi cả hai thể đột biến mọc được, với cả hai cùng lúc. Bên trong tế bào hai hệ gene phage có thể trao đổi chéo. Nếu hai đột biến nằm ở hai chỗ khác nhau trong gene, một trao đổi chéo giữa hai chỗ đó dựng nên một hệ gene không mang đột biến nào, một bản sao kiểu dại nguyên vẹn, và một hệ gene đối ứng mang cả hai. @fig:g1-07-intragenic-recombination vẽ trao đổi chéo đó.
 
-::: figure fig:g1-07-intragenic-recombination {fig=g1-07-intragenic-recombination width=0.86 alt="Phía trên, hai thanh dài cho hai hệ gene cha mẹ, cái trên cái dưới, mỗi cái cho thấy một gene là một vùng với hai vị trí đánh dấu bên trong, vị trí một gần bên trái hơn và vị trí hai gần bên phải hơn. Thanh trên có một dấu chéo ở vị trí một và vị trí hai nguyên vẹn; thanh dưới có vị trí một nguyên vẹn và một dấu chéo ở vị trí hai. Một chữ X giữa các thanh, vẽ giữa hai vị trí, đánh dấu một trao đổi chéo. Hai mũi tên dẫn xuống hai sản phẩm. Sản phẩm thứ nhất là một thanh đơn với cả hai vị trí nguyên vẹn, dán nhãn kiểu dại, với một dấu đúng. Sản phẩm thứ hai là một thanh đơn với một dấu chéo ở cả hai vị trí, dán nhãn thể đột biến kép. Phía dưới, một đĩa nhỏ chủng K-12 với lambda cho thấy một vết tan, dán nhãn chỉ thể tái tổ hợp kiểu dại mọc ở đây."}
+::: figure fig:g1-07-intragenic-recombination {fig=g1-07-intragenic-recombination width=0.86 alt="Phía trên, hai thanh dài cho hai hệ gene cha mẹ, cái trên cái dưới, mỗi cái cho thấy một gene là một vùng với hai vị trí đánh dấu bên trong, vị trí một gần bên trái hơn và vị trí hai gần bên phải hơn. Thanh trên có một dấu chéo ở vị trí một và vị trí hai nguyên vẹn; thanh dưới có vị trí một nguyên vẹn và một dấu chéo ở vị trí hai. Một chữ X giữa các thanh, vẽ giữa hai vị trí, đánh dấu một trao đổi chéo. Một mũi tên dẫn xuống hai sản phẩm. Sản phẩm thứ nhất là một thanh đơn với một dấu chéo ở cả hai vị trí, dán nhãn đột biến kép. Sản phẩm thứ hai là một thanh đơn với cả hai vị trí nguyên vẹn, dán nhãn kiểu dại, với một dấu đúng. Từ đó một mũi tên dẫn xuống một đĩa nhỏ chủng K-12 với lambda cho thấy một vết tan, dán nhãn chỉ thể tái tổ hợp kiểu dại mọc ở đây."}
 Tái tổ hợp giữa hai vị trí đột biến trong một gene. Hai hệ gene cha mẹ mang hai đột biến ở hai chỗ khác nhau bên trong một gene. Một trao đổi chéo giữa hai chỗ làm một hệ gene kiểu dại, nguyên vẹn ở cả hai chỗ, và một hệ gene đột biến kép, vỡ ở cả hai. Cấy trên K-12(λ), chỉ thể tái tổ hợp kiểu dại mọc được, nên một lần đếm các vết tan của nó đo xem trao đổi chéo xảy ra thường xuyên thế nào, và do đó hai vị trí nằm xa nhau bao nhiêu.
 :::
 

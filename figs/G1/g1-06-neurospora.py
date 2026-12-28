@@ -43,23 +43,23 @@ def neurospora(c):
     cols = ["ornithine", "citrulline", "arginine"]
     rows = ["blocked at 1", "blocked at 2", "blocked at 3"]
     grow = [[True, True, True], [False, True, True], [False, False, True]]
-    cell = 0.72
-    tx, ty = 2.1, 2.7
+    cell, wide = 0.6, 0.95
+    tx, ty = 1.9, 2.6
     for j, col in enumerate(cols):
-        c.text((tx + (j + 0.5) * cell, ty + 0.18), col, pos="above", size="footnotesize", color="mutedtext")
+        c.text((tx + (j + 0.5) * wide, ty + 0.18), col, pos="above", size="footnotesize", color="mutedtext")
     for i, rlab in enumerate(rows):
         c.text((tx - 0.15, ty - (i + 0.5) * cell), rlab, pos="left", size="footnotesize", color="mutedtext")
     for j in range(4):
-        c.segment((tx + j * cell, ty), (tx + j * cell, ty - 3 * cell), color="light", width=0.8)
+        c.segment((tx + j * wide, ty), (tx + j * wide, ty - 3 * cell), color="light", width=0.8)
     for i in range(4):
-        c.segment((tx, ty - i * cell), (tx + 3 * cell, ty - i * cell), color="light", width=0.8)
+        c.segment((tx, ty - i * cell), (tx + 3 * wide, ty - i * cell), color="light", width=0.8)
     for i in range(3):
         for j in range(3):
-            cx, cy = tx + (j + 0.5) * cell, ty - (i + 0.5) * cell
+            cx, cy = tx + (j + 0.5) * wide, ty - (i + 0.5) * cell
             if grow[i][j]:
                 _tick(c, cx, cy)
             else:
                 _cross(c, cx, cy)
 
-    c.text((3.3, -0.2), "each mutant is rescued by its own molecule and every one downstream", pos="center",
+    c.text((3.3, 0.35), "each mutant is rescued by its own molecule and every one downstream", pos="center",
            size="footnotesize", color="mutedtext")

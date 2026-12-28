@@ -54,7 +54,7 @@ The count of new point mutations in a child rises by about two for each extra ye
 
 1. A man has one child at 22 and another at 37. About how many more new mutations do you expect in the second child, from his age only?
 2. If a child of a 20-year-old father carries about 40 new mutations, about how many would you expect for a child of a 36-year-old father?
-3. The mother's age does not change the count. Say why, using how eggs and sperm are made.
+3. The mother's age adds much less to the count, about a quarter as much for each year [@jonsson2017]. Say why, using how eggs and sperm are made. Then say why copying errors cannot be the cause of the small rise that is left.
 :::
 
 ::: exercise exr:g1-11-dose-table {level=2 kind=data}
@@ -100,6 +100,6 @@ A dominant condition is harmful enough that affected people have no children, so
 Sperm come from a cell line that keeps dividing through a man's life; a woman's eggs are made once, early, and then wait.
 
 1. Explain why more cell divisions mean more new mutations passed on.
-2. From this, predict how the number of new mutations from the father should change with his age, and how the number from the mother should change with hers.
-3. Kong and colleagues found about two more mutations per year of the father's age. Explain how this result fits the cell-division picture, and what it would take to overturn that picture.
+2. Suppose copying errors were the only cause of new mutations. Predict how the number of new mutations from the father should change with his age, and how the number from the mother should change with hers.
+3. Kong and colleagues found about two more mutations per year of the father's age. A larger study found about 1.51 more per year of the father's age and 0.37 more per year of the mother's [@jonsson2017]. Say which part of these results the cell-division picture explains, which part it does not, and what it would take to overturn it.
 :::

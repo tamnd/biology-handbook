@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-::: figure fig:g1-10-summary {fig=g1-10-summary width=0.95 alt="Two panels contrasting two ways of reading a meiosis. The left panel, headed one product and marked with a cross, shows a single spore with one allele, under the words you learn only its allele. The right panel, headed all four in order and marked with a tick, shows a file of spores with their alleles in order, with three labels pointing to it: the timing of segregation, the centromere distance, and gene conversion. A line of text below reads: a tetrad holds one whole meiosis, so it says what a crowd hides."}
+::: figure fig:g1-10-summary {fig=g1-10-summary width=0.95 alt="Two panels contrasting two ways of reading a meiosis. The left panel, headed one random product and marked with a cross, shows a single spore with one allele, above the words you learn only its own allele. The right panel, headed all four products, in order, and marked with a tick, shows a file of spores with their alleles in order, with three notes beside it: the order shows when alleles separated, the pattern gives the centromere distance, and an aberrant ratio shows an allele copied over. A line of text below reads: the four products of one meiosis, recovered, make meiosis itself readable."}
 :::
 
 A cross read from a crowd gives a ratio but hides every single meiosis. Hold the four products of one meiosis together, as a [[tetrad]], and a single meiosis can be read product by product. The ascomycete fungi keep the four in a sac, an [[ascus]], and often double them to eight by one mitosis, so the sac can be dissected and each spore grown (@def:g1-10-tetrad, @def:g1-10-ascus, @sec:the-four-products).

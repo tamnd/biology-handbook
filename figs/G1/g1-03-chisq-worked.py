@@ -41,5 +41,5 @@ def chisq_worked(c):
     c.text((xl + 0.3, 4.85), "observed", pos="right", size="footnotesize")
     bar(c, xl, 4.1, 4.4, 0.4, fill=tint("ink", 0.2), edge="ink")
     c.text((xl + 0.3, 4.25), "expected", pos="right", size="footnotesize")
-    c.text((5.3, -0.95), "close in every class: chi-square 0.47 on 3 degrees of freedom", pos="center",
+    c.text((5.3, -1.3), "close in every class: chi-square 0.47 on 3 degrees of freedom", pos="center",
            size="footnotesize", color="mutedtext")

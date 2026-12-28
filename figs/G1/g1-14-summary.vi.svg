@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.23pt" height="61.96pt" viewBox="0 0 377.23 61.96">
 <!-- figure g1-14-summary from figs/G1/g1-14-summary.py, function summary; fig:g1-14-summary -->
-<metadata id="m3-figure">{"name": "g1-14-summary", "source": "figs/G1/g1-14-summary.py", "function": "summary", "labels": ["fig:g1-14-summary"], "sha256": "8c275616fe8d395ac584908c46352f620991ec761e7484ce6c479f67495ac767", "sidecar": "781717672eba60fc94dc7ce81d693d81269a605b9745bbe76d7cf3662daf2b7c", "alt": "Three boxes in a row joined by arrows that point from left to right. The first box reads read the symbols, who is affected and how they are joined. The second box reads assign the pattern, dominant or recessive, autosomal or X-linked. The third box reads compute the risk from the genotypes you can infer. The flow runs from reading to a pattern to a number."}</metadata>
+<metadata id="m3-figure">{"name": "g1-14-summary", "source": "figs/G1/g1-14-summary.py", "function": "summary", "labels": ["fig:g1-14-summary"], "sha256": "712d4261d69d2355a353d77e6964d66f1c86969641ec1962afd51ec5950e6a2f", "sidecar": "781717672eba60fc94dc7ce81d693d81269a605b9745bbe76d7cf3662daf2b7c", "alt": "Three boxes in a row joined by arrows that point from left to right. The first box reads read the symbols, who is affected and how they are joined. The second box reads assign the pattern, dominant or recessive, autosomal or X-linked. The third box reads compute the risk from the genotypes you can infer. The flow runs from reading to a pattern to a number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

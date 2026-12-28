@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.2pt" height="211.39pt" viewBox="0 0 336.2 211.39">
 <!-- figure g1-03-product-sum from figs/G1/g1-03-product-sum.py, function product_sum; fig:g1-03-product-sum -->
-<metadata id="m3-figure">{"name": "g1-03-product-sum", "source": "figs/G1/g1-03-product-sum.py", "function": "product_sum", "labels": ["fig:g1-03-product-sum"], "sha256": "946b72dc0de89b834bd446abccd788cb2ff29635e4feedcd009e9fe37b969364", "alt": "A probability tree for a self-fertilised hybrid. On the left a single point splits into two branches for the pollen draw, each labelled one half: round factor R and wrinkled factor r. Each of those splits again into two branches for the egg draw, each labelled one half, giving four end points: R with R, R with r, r with R, r with r. Beside each end point is the product of the two halves, one quarter. A bracket on the right groups the four ends into seed kinds: the single RR end is round-breeding, chance one quarter; the two mixed ends Rr and rR are added to give the hybrid, chance one half; the single rr end is wrinkled, chance one quarter. A note reads multiply along a branch, add across the branches that give the same seed."}</metadata>
+<metadata id="m3-figure">{"name": "g1-03-product-sum", "source": "figs/G1/g1-03-product-sum.py", "function": "product_sum", "labels": ["fig:g1-03-product-sum"], "sha256": "0a3f1fac43ede647c85c335328b8acaf9da9fe663ad6a195b8fedbac0954bed9", "alt": "A probability tree for a self-fertilised hybrid. On the left a single point splits into two branches for the pollen draw, each labelled one half: round factor R and wrinkled factor r. Each of those splits again into two branches for the egg draw, each labelled one half, giving four end points: R with R, R with r, r with R, r with r. Beside each end point is the product of the two halves, one quarter. A bracket on the right groups the four ends into seed kinds: the single RR end is round-breeding, chance one quarter; the two mixed ends Rr and rR are added to give the hybrid, chance one half; the single rr end is wrinkled, chance one quarter. A note reads multiply along a branch, add across the branches that give the same seed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -187,10 +187,10 @@
 <use xlink:href="#glyph-1-1" x="61.762" y="141.806"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-20" x="96.8" y="40.613"/>
+<use xlink:href="#glyph-0-20" x="103.318" y="33.082"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="98.723" y="145.281"/>
+<use xlink:href="#glyph-0-0" x="104.279" y="151.837"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-20" x="195.394" y="11.911"/>
@@ -260,11 +260,11 @@
 <use xlink:href="#glyph-1-1" x="147.35" y="16.257"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="147.35" y="42.863"/>
+<use xlink:href="#glyph-1-0" x="144.269" y="59.309"/>
 </g>
-<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M -84.72 71.77 L -81.94 71.77 " transform="matrix(0.997, 0, 0, -0.997, 231.825, 116.399)"/>
+<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M -84.72 71.77 L -81.94 71.77 " transform="matrix(0.997, 0, 0, -0.997, 228.744, 132.845)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="147.35" y="51.447"/>
+<use xlink:href="#glyph-1-1" x="144.269" y="67.892"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="147.35" y="113.243"/>
@@ -274,11 +274,11 @@
 <use xlink:href="#glyph-1-1" x="147.35" y="121.827"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="147.35" y="148.434"/>
+<use xlink:href="#glyph-1-0" x="144.269" y="164.879"/>
 </g>
-<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M -84.72 71.77 L -81.94 71.77 " transform="matrix(0.997, 0, 0, -0.997, 231.825, 221.97)"/>
+<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M -84.72 71.77 L -81.94 71.77 " transform="matrix(0.997, 0, 0, -0.997, 228.744, 238.416)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="147.35" y="157.018"/>
+<use xlink:href="#glyph-1-1" x="144.269" y="173.463"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-21" x="3.562" y="205.18"/>

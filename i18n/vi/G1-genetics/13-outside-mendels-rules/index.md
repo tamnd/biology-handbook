@@ -1,7 +1,7 @@
 ---
 title: Ngoài các quy luật của Mendel
 source: content/G1-genetics/13-outside-mendels-rules/index.md
-source_hash: 70e199a9
+source_hash: dd70e899
 translator: agent:g1-c1-13
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Hãy trả lời năm câu hỏi này trước. Nếu một câu trả lời kh�
 
 Đường đi qua chương nằm ở @fig:g1-13-chapter-map. Nó khởi đầu với công cụ duy nhất bạn dùng xuyên suốt, phép lai thuận nghịch. Rồi nó lấy bốn kiểu di truyền phá vỡ các quy luật của Mendel, theo thứ tự dễ phân biệt dần: gene ngoài nhân, kiểu gene của mẹ hoạt động sớm, cây bố mẹ mà một gene tới từ đó, và các gene thiên vị đường truyền của chính chúng.
 
-::: figure fig:g1-13-chapter-map {fig=g1-13-chapter-map width=0.9 alt="Một con đường có sáu chặng, trái sang phải, mỗi chặng có một hình nhỏ. Khi thuận nghịch không hợp: hai mũi tên chéo, một lên một xuống, cho kết quả khác nhau. Gene ngoài nhân: một tế bào với một vòng DNA nhỏ trong một ti thể. Di truyền qua mẹ: một trứng lớn và một tinh trùng bé, với một mũi tên từ trứng. Kiểu gene của mẹ: một vỏ ốc với một mũi tên từ con ốc bố mẹ. Gene tới từ cây bố mẹ nào: một allele gắn nhãn bố và một gắn nhãn mẹ. Gene gian lận đồng xu: một đồng xu rơi cùng một mặt ngửa hai lần."}
+::: figure fig:g1-13-chapter-map {fig=g1-13-chapter-map width=0.9 alt="Một con đường có sáu chặng, trái sang phải, mỗi chặng có một hình nhỏ. Khi thuận nghịch không hợp: hai mũi tên chéo, một lên một xuống, cho kết quả khác nhau. Gene ngoài nhân: một tế bào với một vòng DNA nhỏ trong một ti thể. Di truyền qua mẹ: một trứng lớn và một tinh trùng bé, với một mũi tên từ trứng. Kiểu gene của mẹ: một con ốc ao có vỏ mở miệng ở bên trái. Gene tới từ cây bố mẹ nào: một allele gắn nhãn bố và một gắn nhãn mẹ. Gene gian lận đồng xu: một đồng xu rơi cùng một mặt ngửa hai lần."}
 Sáu chặng. Chặng đầu là công cụ: một phép lai và phép lai thuận nghịch của nó. Bốn chặng tiếp theo là các kiểu di truyền phá vỡ các quy luật của Mendel, và chương kết thúc bằng việc đặt chúng lên một thang duy nhất từ phân tử tới quần thể.
 :::
 

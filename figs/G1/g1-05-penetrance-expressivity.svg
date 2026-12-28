@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.82pt" height="148.84pt" viewBox="0 0 370.82 148.84">
 <!-- figure g1-05-penetrance-expressivity from figs/G1/g1-05-penetrance-expressivity.py, function penetrance_expressivity; fig:g1-05-penetrance-expressivity -->
-<metadata id="m3-figure">{"name": "g1-05-penetrance-expressivity", "source": "figs/G1/g1-05-penetrance-expressivity.py", "function": "penetrance_expressivity", "labels": ["fig:g1-05-penetrance-expressivity"], "sha256": "8ba6f4284587a1d4bfe0cd2f0039e3de7d8c6db56400af115b3b9925859db2bd", "alt": "Two panels. The left panel, penetrance, shows six discs of the same genotype in a row: four are filled, meaning they show the trait, and two are open, meaning they do not. A caption reads same genotype, four of six show the trait. The right panel, expressivity, shows five filled discs in a row whose shading runs from faint to strong. A caption reads all show it, each to a different degree. A thin line divides the two panels."}</metadata>
+<metadata id="m3-figure">{"name": "g1-05-penetrance-expressivity", "source": "figs/G1/g1-05-penetrance-expressivity.py", "function": "penetrance_expressivity", "labels": ["fig:g1-05-penetrance-expressivity"], "sha256": "f29b11e87d1c5742b0647c3678a6a6dcb87796df25fa991e42f8f603b730b9f7", "alt": "Two panels. The left panel, penetrance, shows six discs of the same genotype in a row: four are filled, meaning they show the trait, and two are open, meaning they do not. A caption reads same genotype, four of six show the trait. The right panel, expressivity, shows five filled discs in a row whose shading runs from faint to strong. A caption reads all show it, each to a different degree. A thin line divides the two panels."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -213,39 +213,46 @@
 <use xlink:href="#glyph-0-17" x="330.603" y="9.28"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-11" x="270.633" y="33.248"/>
-<use xlink:href="#glyph-0-8" x="275.452" y="33.248"/>
+<use xlink:href="#glyph-0-11" x="262.957" y="33.248"/>
+<use xlink:href="#glyph-0-8" x="267.776" y="33.248"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-12" x="279.912" y="33.248"/>
+<use xlink:href="#glyph-0-12" x="272.236" y="33.248"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-9" x="288.824" y="33.248"/>
+<use xlink:href="#glyph-0-9" x="281.148" y="33.248"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-3" x="292.326" y="33.248"/>
-<use xlink:href="#glyph-0-4" x="295.157" y="33.248"/>
+<use xlink:href="#glyph-0-3" x="284.65" y="33.248"/>
+<use xlink:href="#glyph-0-4" x="287.481" y="33.248"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-8" x="298.426" y="33.248"/>
-<use xlink:href="#glyph-0-2" x="302.94" y="33.248"/>
-<use xlink:href="#glyph-0-16" x="307.795" y="33.248"/>
-<use xlink:href="#glyph-0-13" x="312.273" y="33.248"/>
-<use xlink:href="#glyph-0-17" x="314.638" y="33.248"/>
+<use xlink:href="#glyph-0-8" x="290.75" y="33.248"/>
+<use xlink:href="#glyph-0-2" x="295.264" y="33.248"/>
+<use xlink:href="#glyph-0-16" x="300.119" y="33.248"/>
+<use xlink:href="#glyph-0-13" x="304.597" y="33.248"/>
+<use xlink:href="#glyph-0-17" x="306.962" y="33.248"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-10" x="321.48" y="33.248"/>
-<use xlink:href="#glyph-0-3" x="323.908" y="33.248"/>
+<use xlink:href="#glyph-0-7" x="313.804" y="33.248"/>
+<use xlink:href="#glyph-0-8" x="318.337" y="33.248"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-9" x="328.977" y="33.248"/>
-<use xlink:href="#glyph-0-11" x="332.47" y="33.248"/>
-<use xlink:href="#glyph-0-8" x="337.289" y="33.248"/>
+<use xlink:href="#glyph-0-1" x="322.913" y="33.248"/>
+<use xlink:href="#glyph-0-9" x="326.917" y="33.248"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-12" x="341.75" y="33.248"/>
-<use xlink:href="#glyph-0-9" x="348.44" y="33.248"/>
-<use xlink:href="#glyph-0-14" x="351.933" y="33.248"/>
+<use xlink:href="#glyph-0-10" x="332.649" y="33.248"/>
+<use xlink:href="#glyph-0-3" x="335.077" y="33.248"/>
+</g>
+<g fill="#4b5563">
+<use xlink:href="#glyph-0-9" x="340.146" y="33.248"/>
+<use xlink:href="#glyph-0-11" x="343.639" y="33.248"/>
+<use xlink:href="#glyph-0-8" x="348.458" y="33.248"/>
+</g>
+<g fill="#4b5563">
+<use xlink:href="#glyph-0-12" x="352.919" y="33.248"/>
+<use xlink:href="#glyph-0-14" x="359.609" y="33.248"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="262.491" y="130.089"/>

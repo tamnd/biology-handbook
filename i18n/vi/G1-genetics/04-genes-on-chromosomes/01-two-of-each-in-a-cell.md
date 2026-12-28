@@ -1,7 +1,7 @@
 ---
 title: Hai bản mỗi loại trong một tế bào
 source: content/G1-genetics/04-genes-on-chromosomes/01-two-of-each-in-a-cell.md
-source_hash: 22006b45
+source_hash: edc58947
 translator: agent:g1-c1-04
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Bây giờ hãy nhớ lại những cặp này làm gì khi tế bào sinh dục
 Hãy đặt điều này cạnh các quy luật của Mendel, những quy luật mà các chương trước đã rút ra từ những con số. Các nhân tố của Mendel đi theo cặp; các nhiễm sắc thể đi theo cặp. Hai nhân tố của một cặp tách nhau ra khi giao tử hình thành; hai nhiễm sắc thể của một cặp tách nhau ra trong giảm phân. Các nhân tố cho những tính trạng khác nhau được chia ra một cách độc lập; các cặp nhiễm sắc thể khác nhau xếp hàng và tách ra một cách độc lập. Sự khớp nhau không lỏng lẻo. Điểm này sang điểm khác, hành vi mà một nhà di truyền học buộc phải giả định cho các nhân tố chính là hành vi mà một nhà hiển vi học có thể quan sát ở các nhiễm sắc thể.
 
 ::: figure fig:g1-04-homologues-assort {fig=g1-04-homologues-assort width=0.98 alt="Hai tế bào tròn cạnh nhau, mỗi tế bào ở lần phân chia thứ nhất của giảm phân, với một đường đứt nét cắt ngang giữa làm mặt phẳng. Tế bào trái, cách sắp xếp một, có nhiễm sắc thể dài và ngắn của mẹ (mực) ở trên đường và cả hai nhiễm sắc thể của bố (nhấn) ở dưới. Tế bào phải, cách sắp xếp hai, có nhiễm sắc thể dài của mẹ ở trên cùng với nhiễm sắc thể ngắn của bố ở trên, và nhiễm sắc thể dài của bố ở dưới với nhiễm sắc thể ngắn của mẹ ở dưới. Các mũi tên dẫn từ mỗi tế bào đến hai giao tử mà nó tạo ra, vẽ thành những vòng tròn nhỏ mỗi vòng giữ một nhiễm sắc thể dài và một ngắn. Tế bào trái cho một giao tử toàn mực và một giao tử toàn nhấn; tế bào phải cho hai giao tử pha trộn. Một dấu ngoặc nối bốn giao tử dưới nhãn bốn loại giao tử với số lượng bằng nhau."}
-Hai cặp tương đồng, xếp hàng cho lần phân chia thứ nhất của giảm phân. Các nhiễm sắc thể của mẹ vẽ đậm, của bố vẽ bằng màu nhấn. Cặp dài và cặp ngắn định hướng trên mặt phẳng mà không bận tâm đến nhau, nên hai cách sắp xếp đồng khả năng. Cùng nhau chúng cho bốn loại tế bào sinh dục với số lượng bằng nhau. Đây là sự phân li độc lập của Mendel, nhìn thấy trong các nhiễm sắc thể.
+Hai cặp tương đồng, xếp hàng cho lần phân chia thứ nhất của giảm phân. Các nhiễm sắc thể của mẹ vẽ đậm, của bố vẽ bằng màu nhấn. Mỗi nhiễm sắc thể được vẽ thành một đường, dù ở giai đoạn này nó có hai chromatid. Cặp dài và cặp ngắn định hướng trên mặt phẳng mà không bận tâm đến nhau, nên hai cách sắp xếp đồng khả năng. Cùng nhau chúng cho bốn loại tế bào sinh dục với số lượng bằng nhau. Đây là sự phân li độc lập của Mendel, nhìn thấy trong các nhiễm sắc thể.
 :::
 
 @fig:g1-04-homologues-assort cho thấy vì sao. Hai cặp có thể xếp hàng trên mặt phẳng của lần phân chia thứ nhất theo hai cách, với tần suất bằng nhau. Một cách đưa cả hai nhiễm sắc thể của mẹ về cùng một cực; cách kia pha trộn chúng. Hai cách sắp xếp cùng nhau cho bốn loại tế bào sinh dục với số lượng bằng nhau, đúng kết quả mà [[independent-assortment|phân li độc lập]] tiên đoán cho hai gene trên những cặp khác nhau. Tỉ lệ mà một nhà chọn giống đọc từ một khay đời con được viết ra trước tiên trong cách các nhiễm sắc thể hướng mặt trên mặt phẳng.

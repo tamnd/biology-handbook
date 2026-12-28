@@ -10,34 +10,44 @@ from bhb.figlib import figure
 
 
 @figure("g1-13-limnaea", size=(w(1), 3.6), aspect="equal",
-        alt="A snail cross drawn over three rows. In the top row a left-coiling mother snail, genotype d d, is crossed"
-            " with a right-coiling father, genotype D D. The middle row is the first generation: all snails are"
-            " genotype D d, but every shell coils to the left, matching the mother. The bottom row is the second"
-            " generation from a first-generation snail breeding: the genotypes are one D D, two D d and one d d, but"
-            " every shell coils to the right, because the first-generation mother was D d. A note reads: the coiling"
-            " follows the mother's genotype, one generation behind.")
+        alt="A snail cross drawn over three rows, each shell held point up; a left-coiling shell opens on the"
+            " left and a right-coiling one on the right. In the top row a left-coiling mother snail, genotype d"
+            " d, is crossed with a right-coiling father, genotype D D. The middle row is the first generation:"
+            " all snails are genotype D d, but every shell coils to the left, matching the mother. The bottom"
+            " row is the second generation from a first-generation snail breeding: the genotypes are one D D,"
+            " two D d and one d d, but every shell coils to the right, because the first-generation mother was D"
+            " d. A line below reads: the coiling follows the mother's genotype, one generation behind.")
 def limnaea(c):
-    top, mid, bot = 8.1, 5.0, 2.0
-    s = 0.42
-    # parents
-    snail(c, 2.6, top, s=s, left=True, fill="white")
-    c.text((2.6, top - 2.1), "d d", pos="below", size="footnotesize", math=True)
-    c.text((5.5, top - 0.5), "x", pos="center", size="footnotesize", color="mutedtext")
-    snail(c, 8.4, top, s=s, left=False, fill="white")
-    c.text((8.4, top - 2.1), "D D", pos="below", size="footnotesize", math=True)
-    c.arrow((5.5, top - 2.5), (5.5, mid + 1.2), color="muted", width=1.0)
-    c.text((6.0, (top - 2.5 + mid + 1.2) / 2), "first generation", pos="right", size="footnotesize",
-           color="mutedtext")
-    # first generation, all left-coiling, genotype D d
-    for x in (3.0, 5.5, 8.0):
-        snail(c, x, mid, s=s, left=True, fill="white")
-    c.text((5.5, mid - 2.1), "all D d, all coil left (like the mother)", pos="below", size="footnotesize")
-    c.arrow((5.5, mid - 2.5), (5.5, bot + 1.2), color="muted", width=1.0)
-    c.text((6.0, (mid - 2.5 + bot + 1.2) / 2), "second generation", pos="right", size="footnotesize",
-           color="mutedtext")
-    # second generation, all right-coiling
-    for x in (2.2, 4.4, 6.6, 8.8):
-        snail(c, x, bot, s=s, left=False, fill="white")
-    c.text((5.5, bot - 2.1), "1 D D : 2 D d : 1 d d, all coil right", pos="below", size="footnotesize")
-    c.text((5.5, bot - 2.55), "(the coiling follows the mother's genotype, one generation behind)",
+    top, mid, bot = 6.7, 4.2, 1.7
+    s, xm = 0.72, 5.2
+
+    def row(y, xs, genotypes, left):
+        for x, genotype in zip(xs, genotypes):
+            snail(c, x, y, s=s, left=left)
+            c.text((x, y - 0.8), genotype, pos="below", size="footnotesize", math=True)
+
+    # the parents
+    row(top, (xm - 1.4,), ("dd",), True)
+    row(top, (xm + 1.4,), ("DD",), False)
+    c.text((xm - 1.4, top + 0.75), "mother", pos="above", size="footnotesize", color="mutedtext")
+    c.text((xm + 1.4, top + 0.75), "father", pos="above", size="footnotesize", color="mutedtext")
+    c.text((xm, top), "x", pos="center", size="footnotesize", color="mutedtext")
+
+    # the first generation, all left-coiling, genotype Dd
+    c.arrow((xm, top - 0.75), (xm, mid + 0.9), color="muted", width=1.0)
+    c.text((-0.1, mid + 0.25), "first generation,", pos="right", size="footnotesize", color="mutedtext")
+    c.text((-0.1, mid - 0.15), "all young Dd", pos="right", size="footnotesize", color="mutedtext")
+    row(mid, (xm - 1.9, xm, xm + 1.9), ("Dd", "Dd", "Dd"), True)
+    c.text((8.7, mid + 0.25), "all coil left,", pos="right", size="footnotesize")
+    c.text((8.7, mid - 0.15), "like the mother", pos="right", size="footnotesize")
+
+    # the second generation, all right-coiling
+    c.arrow((xm, mid - 1.25), (xm, bot + 0.9), color="muted", width=1.0)
+    c.text((-0.1, bot + 0.25), "second generation,", pos="right", size="footnotesize", color="mutedtext")
+    c.text((-0.1, bot - 0.15), "1 : 2 : 1", pos="right", size="footnotesize", color="mutedtext")
+    row(bot, (xm - 2.25, xm - 0.75, xm + 0.75, xm + 2.25), ("DD", "Dd", "Dd", "dd"), False)
+    c.text((8.7, bot + 0.45), "all coil right,", pos="right", size="footnotesize")
+    c.text((8.7, bot + 0.05), "because their", pos="right", size="footnotesize")
+    c.text((8.7, bot - 0.35), "mother was Dd", pos="right", size="footnotesize")
+    c.text((5.6, 0.15), "the coiling follows the mother's genotype, one generation behind",
            pos="below", size="footnotesize", color="mutedtext")

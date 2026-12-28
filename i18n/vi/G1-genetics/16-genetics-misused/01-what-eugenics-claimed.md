@@ -1,7 +1,7 @@
 ---
 title: Thuyết ưu sinh tuyên bố điều gì
 source: content/G1-genetics/16-genetics-misused/01-what-eugenics-claimed.md
-source_hash: 24c934c7
+source_hash: 519a1643
 translator: agent:g1-c1-16
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Chương trình đến dưới hai hình thức, và giữ chúng tách nhau th�
 **Ưu sinh tiêu cực** là nhánh của thuyết ưu sinh làm việc để hạ số con sinh ra cho những người bị xét là có các tính trạng không mong muốn, bằng cách li, bằng cấm hôn nhân, hoặc bằng triệt sản. Các luật triệt sản ở @sec:sterilisation-in-the-united-states và @sec:germany-and-lysenko là ưu sinh tiêu cực được đưa vào luật.
 :::
 
-::: figure fig:g1-16-two-arms {fig=g1-16-two-arms width=0.85 alt="Một dải ngang gồm những hình người nhỏ trơn, đại diện cho một quần thể. Từ phía trên, một mũi tên hướng lên có nhãn ưu sinh tích cực chỉ vào một nhóm hình bên trái, kèm các chữ khuyến khích sinh. Từ phía dưới, một mũi tên hướng xuống có nhãn ưu sinh tiêu cực chỉ vào một nhóm hình bên phải, kèm các chữ ngăn sinh, và một nhãn nhỏ hơn, bằng triệt sản. Một chú thích ghi: cả hai đều giả định tính trạng là di truyền và đáng thay đổi bằng nhân giống."}
+::: figure fig:g1-16-two-arms {fig=g1-16-two-arms width=0.85 alt="Một dải ngang gồm những hình người nhỏ trơn, đại diện cho một quần thể. Ba hình bên trái được tô xám; phía trên chúng một mũi tên hướng lên có nhãn ưu sinh tích cực, kèm các chữ khuyến khích sinh. Ba hình bên phải được tô đỏ; phía dưới chúng một mũi tên hướng xuống có nhãn ưu sinh tiêu cực, kèm các chữ ngăn sinh (bằng triệt sản). Một chú thích ghi: cả hai đều giả định tính trạng là di truyền và đáng thay đổi bằng nhân giống."}
 Hai nhánh của thuyết ưu sinh. Ưu sinh tích cực làm việc để cộng thêm số sinh trong những người nó ưa thích; ưu sinh tiêu cực làm việc để ngăn số sinh trong những người nó chối bỏ. Cả hai dựa trên cùng một giả định, rằng các tính trạng đang bàn truyền xuống bằng di truyền và có thể thay đổi bằng kiểm soát ai được sinh con.
 :::
 

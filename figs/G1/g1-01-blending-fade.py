@@ -23,7 +23,7 @@ SHARES = [("1/2", 0.5), ("1/4", 0.25), ("1/8", 0.125), ("1/16", 0.0625), ("1/32"
 CROWD = [(-0.32, 1.5), (0.32, 1.55), (0.0, 1.2), (-0.36, 1.0), (0.36, 1.0), (0.0, 1.85)]
 
 
-@figure("g1-01-blending-fade", size=(w(0.85), 2.4), aspect="auto",
+@figure("g1-01-blending-fade", size=(w(0.85), 2.4), aspect="equal",
         alt="A row of five columns, one per generation, left to right. In the first column one white flower stands"
             " among many dark ones. In each column to the right the single different flower is drawn a step closer to"
             " the dark colour of the crowd: white, then pale, then light grey, then nearly dark, then the same dark as"
@@ -38,7 +38,7 @@ def blending_fade(c):
     for (cx, y), (frac, _) in zip(pts, SHARES):
         c.point((cx, y), color="ink", r=1.6)
         c.text((cx, y + 0.22), frac, pos="above", size="footnotesize")
-    c.text((0.2, 3.9), "the share of the new form", pos="right", size="footnotesize", color="mutedtext")
+    c.text((8.0, 3.7), "the share of the new form", pos="left", size="footnotesize", color="mutedtext")
     # the crowd and the one fading flower, column by column
     for cx, shade in zip(COLS, SHADES):
         for dx, dy in CROWD:

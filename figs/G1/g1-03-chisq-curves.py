@@ -32,14 +32,14 @@ def chisq_curves(c):
     # axes
     c.segment((px(0), 0), (px(XMAX) + 0.3, 0), color="ink", width=1.0, arrow="->")
     c.segment((px(0), 0), (px(0), py(0.5) + 0.3), color="ink", width=1.0, arrow="->")
-    c.text((px(XMAX) + 0.3, 0), "chi-square", pos="below", size="footnotesize", color="mutedtext")
+    c.text((px(6), -0.16), "chi-square", pos="below", size="footnotesize", color="mutedtext")
     c.text((px(0), py(0.5) + 0.3), "density", pos="above", size="footnotesize", color="mutedtext")
     for x in (0, 2, 4, 6, 8, 10, 12):
         c.tick((px(x), 0), (0, 1))
         c.text((px(x), 0), str(x), pos="below", size="footnotesize", color="mutedtext", math=False)
 
-    # df = 1 curve (solid), clipped at top
-    xs1 = [0.22 + 0.04 * i for i in range(int((XMAX - 0.22) / 0.04) + 1)]
+    # df = 1 curve (solid), from the top of the axis
+    xs1 = [0.43 + 0.04 * i for i in range(int((XMAX - 0.43) / 0.04) + 1)]   # 0.5 at x = 0.43
     pts1 = [(px(x), min(py(chisq_pdf(x, 1)), py(0.5))) for x in xs1]
     c.spline(pts1, color="ink", width=1.2)
 
@@ -61,7 +61,7 @@ def chisq_curves(c):
     c.region(tail3, color="accent", edge=None)
 
     # labels
-    c.text((px(1.1), py(0.33)), "1 degree of freedom", pos="right", size="footnotesize")
+    c.text((px(0.85), py(0.42)), "1 degree of freedom", pos="right", size="footnotesize")
     c.text((px(4.2), py(0.17)), "3 degrees of freedom", pos="right", size="footnotesize")
     c.text((px(crit1), py(0.3)), "3.84", pos="above", size="footnotesize", color="accent", math=False)
     c.text((px(crit3), py(0.3)), "7.81", pos="above", size="footnotesize", color="accent", math=False)

@@ -22,8 +22,8 @@ def expected(c, x, y):
 
 
 def family(c, x, y):
-    for i, dx in enumerate((-0.33, -0.11, 0.11, 0.33)):
-        seed(c, x + dx, y, r=0.1, filled=(i == 1))
+    for i, dx in enumerate((-0.48, -0.16, 0.16, 0.48)):
+        seed(c, x + dx, y, r=0.14, filled=(i == 1))
 
 
 def balance(c, x, y):
@@ -31,8 +31,8 @@ def balance(c, x, y):
     c.segment((x, y + 0.05), (x, y - 0.25), color="ink", width=1.0)
     c.polygon([(x - 0.18, y - 0.25), (x + 0.18, y - 0.25), (x, y - 0.02)], fill=tint("ink", 0.2), color="ink",
               width=0.8)
-    c.circle((x - 0.35, y - 0.12), 0.07, color="ink", width=0.8)
-    c.circle((x + 0.35, y + 0.18), 0.07, color="ink", width=0.8)
+    c.circle((x - 0.35, y - 0.12), 0.1, color="ink", width=0.8)
+    c.circle((x + 0.35, y + 0.18), 0.1, color="ink", width=0.8)
 
 
 def curve_cut(c, x, y):
@@ -56,14 +56,14 @@ STOPS = [
     (1.0, two_rules, ["Two rules", "of chance"]),
     (3.0, expected, ["Expected", "numbers"]),
     (5.0, family, ["Counting", "a family"]),
-    (7.0, balance, ["When a count", "fits a ratio"]),
+    (7.0, balance, ["When a", "count fits", "a ratio"]),
     (9.0, curve_cut, ["Degrees of", "freedom"]),
     (11.0, left_tail, ["Fisher's", "claim"]),
-    (13.0, question, ["What a test", "can claim"]),
+    (13.0, question, ["What a", "test", "can claim"]),
 ]
 
 
-@figure("g1-03-chapter-map", size=(w(0.9), 2.6), aspect="auto",
+@figure("g1-03-chapter-map", size=(w(0.9), 2.6), aspect="equal",
         alt="A path with seven stops, left to right, each with a small icon. Two rules of chance: two branches joined,"
             " one multiplied and one added. Expected numbers: a ratio three to one turning into a count. Counting a"
             " family: a row of four seeds, some filled. When does a count fit: a balance weighing a count against a"
@@ -73,7 +73,7 @@ def chapter_map(c):
     c.path([(0.4, 0), (13.6, 0)], color="muted", width=1.2, arrow="->")
     for x, icon, title in STOPS:
         c.point((x, 0), color="ink", r=2.2)
-        icon(c, x, 0.95)
+        icon(c, x, 1.15)
         for k, line in enumerate(title):
-            c.text((x, -0.42 - 0.42 * k), line, pos="below", size="footnotesize")
-    c.brace((13.9, -1.8), (12.1, -1.8), "stands apart", math=False)
+            c.text((x, -0.18 - 0.46 * k), line, pos="below", size="footnotesize")
+    c.brace((13.9, -1.75), (12.1, -1.75), "stands apart", math=False)

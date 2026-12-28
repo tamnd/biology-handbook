@@ -12,27 +12,27 @@ from bhb.figlib import figure
 
 def dna_swap(c, x, y):
     for dx in (-0.3, 0.3):
-        pts = [(x + dx * math.cos(t / 6.0), y - 0.5 + t / 12.0) for t in range(0, 13)]
+        pts = [(x + dx * math.cos(math.pi * t / 12.0), y - 0.6 + t / 20.0) for t in range(0, 25)]
         c.spline(pts, color="ink", width=1.0)
     c.segment((x - 0.3, y), (x + 0.3, y), color="accent", width=1.2)
 
 
 def chiasma(c, x, y):
-    c.spline([(x - 0.5, y + 0.3), (x, y), (x + 0.5, y - 0.3)], color="ink", width=1.2)
-    c.spline([(x - 0.5, y - 0.3), (x, y), (x + 0.5, y + 0.3)], color="accent", width=1.2)
+    c.spline([(x - 0.5, y + 0.45), (x, y), (x + 0.5, y - 0.45)], color="ink", width=1.2)
+    c.spline([(x - 0.5, y - 0.45), (x, y), (x + 0.5, y + 0.45)], color="accent", width=1.2)
 
 
 def map_line(c, x, y):
     c.segment((x - 0.5, y), (x + 0.5, y), color="ink", width=1.4)
     for dx in (-0.4, -0.05, 0.45):
-        c.circle((x + dx, y), 0.06, color="ink", width=1.0, fill=WILD)
+        c.circle((x + dx, y), 0.09, color="ink", width=1.0, fill=WILD)
 
 
 def genome(c, x, y):
-    for k, dy in enumerate((0.25, 0.0, -0.25)):
+    for k, dy in enumerate((0.4, 0.0, -0.4)):
         c.segment((x - 0.45, y + dy), (x + 0.45, y + dy), color="ink", width=1.2)
         for dx in (-0.3, 0.1, 0.35):
-            c.circle((x + dx, y + dy), 0.045, color="ink", width=0.8, fill=WILD)
+            c.circle((x + dx, y + dy), 0.075, color="ink", width=0.8, fill=WILD)
 
 
 LEVELS = [
@@ -43,18 +43,18 @@ LEVELS = [
 ]
 
 
-@figure("g1-09-across-scales", size=(w(1), 2.8), aspect="auto",
-        alt="Four panels in a row, each a scale of the same idea. The molecule panel shows two DNA strands with a"
-            " coloured bar where they exchange. The chromosome panel shows two threads crossing once, a chiasma. The"
-            " map panel shows a line with three gene dots on it. The genome panel shows three such lines stacked, each"
-            " with its own dots. Labels name the four scales from molecule to genome. A brace reads a map distance"
-            " counts crossovers.")
+@figure("g1-09-across-scales", size=(w(1), 2.8), aspect="equal",
+        alt="Four panels in a row, each a scale of the same idea. The molecule panel shows two DNA strands with"
+            " a coloured bar where they exchange. The chromosome panel shows two threads crossing once, a"
+            " chiasma. The map panel shows a line with three gene dots on it. The genome panel shows three such"
+            " lines stacked, each with its own dots. Labels name the four scales from molecule to genome. A line"
+            " above the panels reads a map distance counts crossovers.")
 def across_scales(c):
     for x, icon, label in LEVELS:
         icon(c, x, 1.8)
         words = label.split(": ")
-        c.text((x, 0.9), words[0] + ":", pos="center", size="footnotesize")
-        c.text((x, 0.55), words[1], pos="center", size="footnotesize", color="mutedtext")
+        c.text((x, 0.85), words[0] + ":", pos="center", size="footnotesize")
+        c.text((x, 0.45), words[1], pos="center", size="footnotesize", color="mutedtext")
     for k in range(len(LEVELS) - 1):
         x0 = LEVELS[k][0]
         x1 = LEVELS[k + 1][0]

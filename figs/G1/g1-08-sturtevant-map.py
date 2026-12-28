@@ -16,11 +16,11 @@ def px(p):
 
 
 GENES = [
-    (0.0, "yellow", 0, 4.1),
-    (1.0, "white", 1, 4.8),
-    (30.7, "vermilion", 0, 4.1),
-    (33.7, "miniature", 1, 4.8),
-    (57.6, "rudimentary", 0, 4.1),
+    (0.0, "yellow", "left"),
+    (1.0, "white", "right"),
+    (30.7, "vermilion", "left"),
+    (33.7, "miniature", "right"),
+    (57.6, "rudimentary", "left"),
 ]
 
 STEPS = [
@@ -31,7 +31,7 @@ STEPS = [
 ]
 
 
-@figure("g1-08-sturtevant-map", size=(w(1), 3.0), aspect="auto",
+@figure("g1-08-sturtevant-map", size=(w(1), 3.0), aspect="equal",
         alt="A horizontal line standing for the X chromosome of the fruit fly, with five named points marked along it"
             " by short ticks. From the left end: yellow at 0.0, white at 1.0 very close to yellow, then a long empty"
             " stretch to vermilion at 30.7, miniature just beyond it at 33.7, then another long stretch to"
@@ -40,23 +40,22 @@ STEPS = [
             " vermilion to miniature 3.0, miniature to rudimentary 23.9. A heading reads Sturtevant's map, 1913,"
             " distances in map units.")
 def sturtevant_map(c):
-    c.text((px(28), 5.7), "Sturtevant's map, 1913, distances in map units", pos="center",
+    c.text((px(28), 4.0), "Sturtevant's map, 1913, distances in map units", pos="center",
            size="footnotesize", color="mutedtext")
 
     # the chromosome line
     c.segment((px(0) - 0.2, YLINE), (px(57.6) + 0.2, YLINE), color="ink", width=1.4)
 
-    for pos, name, row, laby in GENES:
+    for pos, name, side in GENES:
         x = px(pos)
         c.segment((x, YLINE - 0.14), (x, YLINE + 0.14), color="ink", width=1.1)
         c.point((x, YLINE), color="ink", r=1.8)
-        # name above, with a leader for the staggered (upper) row
-        if row == 1:
-            c.segment((x, YLINE + 0.14), (x, laby - 0.2), color="light", width=0.7)
-        c.text((x, laby), name, pos="above", size="footnotesize")
-        c.text((x, YLINE - 0.26), f"{pos:.1f}", pos="below", size="footnotesize", color="mutedtext")
+        # of two close genes the first has its words to the left of the tick, the second to the right
+        dx = 0.06 if side == "right" else -0.06
+        c.text((x - 1.6 * dx, YLINE + 0.34), name, pos=side, size="footnotesize")
+        c.text((x - 1.6 * dx, YLINE - 0.32), f"{pos:.1f}", pos=side, size="footnotesize", color="mutedtext")
 
     # step braces under the line
     for a, b, label in STEPS:
         xa, xb = px(a), px(b)
-        c.brace((xb, YLINE - 0.5), (xa, YLINE - 0.5), label=label, math=False, color="muted")
+        c.brace((xb, YLINE - 0.56), (xa, YLINE - 0.56), label=label, math=False, color="muted")

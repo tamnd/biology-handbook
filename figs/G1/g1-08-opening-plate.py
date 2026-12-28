@@ -5,11 +5,13 @@ parents enter at the left; the second generation shows four kinds, the parental 
 from _g1_08 import CODE, w  # noqa: F401
 from bhb.figlib import figure, tint
 
+PURPLE = "#7C3A8D"
+
 
 def flower(c, x, y, purple=True, s=1.0):
     """A sweet-pea flower glyph: an upright banner petal over two wing petals."""
-    fill = tint("accent", 0.55) if purple else "white"
-    edge = "accent" if purple else "ink"
+    fill = "#B99AC4" if purple else tint("accent", 0.2)
+    edge = PURPLE if purple else "ink"
     c.spline([(x, y + 0.26 * s), (x + 0.2 * s, y + 0.22 * s), (x + 0.16 * s, y - 0.04 * s),
               (x, y - 0.02 * s), (x - 0.16 * s, y - 0.04 * s), (x - 0.2 * s, y + 0.22 * s)],
              color=edge, width=1.0, closed=True, fill=fill)
@@ -52,12 +54,12 @@ def opening_plate(c):
     for k in range(4):
         unit(c, 5.9, 5.9 - 0.95 * k, purple=True, long=True, s=0.82)
         unit(c, 7.1, 5.9 - 0.95 * k, purple=False, long=False, s=0.82)
-    c.text((6.5, 1.5), "many", pos="center", size="footnotesize")
+    c.text((6.5, 2.0), "many", pos="center", size="footnotesize")
 
     # the two rare, new kinds: short stacks
     unit(c, 8.6, 5.9, purple=True, long=False, s=0.82)
     unit(c, 9.8, 5.9, purple=False, long=True, s=0.82)
-    c.text((9.2, 4.4), "few", pos="center", size="footnotesize")
+    c.text((9.2, 4.75), "few", pos="center", size="footnotesize")
 
-    c.text((5.6, 0.5), "purple keeps to long, red keeps to round", pos="center",
+    c.text((5.6, 1.45), "purple keeps to long, red keeps to round", pos="center",
            size="footnotesize", color="mutedtext")

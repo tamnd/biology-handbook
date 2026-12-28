@@ -29,7 +29,7 @@ def yeast_tetrads(c):
         c.text((x, y - 1.15), name, pos="center", size="footnotesize")
         c.text((x, y - 1.55), geno, pos="center", size="footnotesize", color="mutedtext")
     # legend
-    lx, ly = 1.2, 1.1
+    lx, ly = 1.2, 1.5
     c.circle((lx, ly), 0.08, color="ink", width=0.8, fill="accent")
     c.text((lx + 0.2, ly), "gene A (filled = A, open = a)", pos="right", size="footnotesize", color="mutedtext")
     c.rounded_rect(5.0 - 0.07, ly - 0.08, 5.0 + 0.07, ly + 0.08, 0.03, color="ink", width=0.8, fill="ink")

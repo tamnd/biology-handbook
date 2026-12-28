@@ -10,28 +10,32 @@ from bhb.figlib import figure
 
 
 def new_allele(c, x, y):
-    dna_row(c, x - 0.5, y, ["A", "C", "G", "T"], changed=2)
+    dna_row(c, x - 0.75, y, ["A", "C", "G", "T"], changed=2)
 
 
 def no_aim(c, x, y):
-    c.arrow((x - 0.35, y + 0.2), (x + 0.3, y + 0.2), color="muted", width=0.9)
-    c.segment((x - 0.1, y + 0.32), (x + 0.1, y + 0.08), color="accent", width=1.1)
-    c.text((x + 0.4, y + 0.2), "need", pos="right", size="footnotesize", color="mutedtext")
-    c.arrow((x - 0.35, y - 0.2), (x + 0.3, y - 0.2), color="ink", width=0.9)
-    c.text((x + 0.4, y - 0.2), "chance", pos="right", size="footnotesize", color="mutedtext")
+    c.arrow((x - 0.35, y + 0.14), (x + 0.35, y + 0.14), color="muted", width=0.9)
+    c.segment((x - 0.1, y + 0.26), (x + 0.1, y + 0.02), color="accent", width=1.1)
+    c.text((x, y + 0.45), "need", pos="center", size="footnotesize", color="mutedtext")
+    c.arrow((x - 0.35, y - 0.14), (x + 0.35, y - 0.14), color="ink", width=0.9)
+    c.text((x, y - 0.42), "chance", pos="center", size="footnotesize", color="mutedtext")
 
 
 def xrays(c, x, y):
     for dy in (0.22, 0.0, -0.22):
         c.arrow((x - 0.5, y + dy), (x - 0.05, y + dy * 0.4), color="accent", width=0.9)
-    c.circle((x + 0.22, y), 0.16, color="ink", width=1.0, fill="white")
-    c.segment((x + 0.22, y + 0.16), (x + 0.22, y + 0.32), color="ink", width=0.8)
+    # a fly: a head, a body and two wings
+    for side in (-1, 1):
+        c.spline([(x + 0.3, y + 0.08), (x + 0.3 + 0.14 * side, y - 0.05), (x + 0.3 + 0.24 * side, y - 0.28),
+                  (x + 0.3 + 0.08 * side, y - 0.2)], color="ink", width=0.8, closed=True, fill="white")
+    c.rounded_rect(x + 0.22, y - 0.25, x + 0.38, y + 0.15, 0.08, color="ink", width=0.9, fill="white")
+    c.circle((x + 0.3, y + 0.22), 0.09, color="ink", width=0.9, fill="white")
 
 
 def a_rate(c, x, y):
-    c.text((x, y + 0.18), "1", pos="center", size="footnotesize", math=False)
+    c.text((x, y + 0.22), "1", pos="center", size="footnotesize", math=False)
     c.segment((x - 0.3, y), (x + 0.3, y), color="ink", width=1.0)
-    c.text((x, y - 0.2), "100000", pos="center", size="footnotesize", math=False)
+    c.text((x, y - 0.22), "100,000", pos="center", size="footnotesize", math=False)
 
 
 def rising(c, x, y):
@@ -48,8 +52,8 @@ def net(c, x, y):
 
 
 STOPS = [
-    (1.0, 0.0, new_allele, ["Where new alleles", "come from"]),
-    (3.0, 0.0, no_aim, ["Mutation does", "not aim"]),
+    (1.0, 0.0, new_allele, ["Where new", "alleles", "come from"]),
+    (3.0, 0.0, no_aim, ["Mutation", "does", "not aim"]),
     (5.0, 0.0, xrays, ["Muller and", "the X-rays"]),
     (7.0, 0.0, a_rate, ["Measuring", "the rate"]),
     (9.0, 0.0, rising, ["The father's", "age"]),
@@ -57,18 +61,18 @@ STOPS = [
 ]
 
 
-@figure("g1-11-chapter-map", size=(w(0.9), 2.7), aspect="auto",
-        alt="A path with six stops, left to right, each with a small icon and a short label. Where new alleles come"
-            " from: a strand of DNA with one letter changed. Mutation does not aim: two arrows, one labelled need"
-            " crossed out, one labelled chance kept. Muller and the X-rays: a burst of rays hitting a fly. Measuring"
-            " the rate: a small fraction written over a large count. The father's age: a rising line against a number"
-            " of years. Screens for mutants: a net gathering odd-looking flies. The last stop sits a little below the"
-            " line.")
+@figure("g1-11-chapter-map", size=(w(0.9), 2.7), aspect="equal",
+        alt="A path with six stops, left to right, each with a small icon and a short label. Where new alleles"
+            " come from: a strand of DNA with one letter changed. Mutation does not aim: two arrows, one"
+            " labelled need crossed out, one labelled chance kept. Muller and the X-rays: a burst of rays"
+            " hitting a fly. Measuring the rate: a small fraction written over a large count. The father's age:"
+            " a rising line against a number of years. Screens for mutants: two coiled worms above a wavy line."
+            " The last stop sits a little below the line.")
 def chapter_map(c):
     c.path([(0.4, 0), (9.4, 0)], color="muted", width=1.2)
     c.path([(9.4, 0), (11.0, -0.8)], color="muted", width=1.2, arrow="->")
     for x, y, icon, title in STOPS:
         c.point((x, y), color="ink", r=2.2)
-        icon(c, x, y + 1.0)
+        icon(c, x, y + 0.85)
         for k, line in enumerate(title):
-            c.text((x, y - 0.42 - 0.42 * k), line, pos="below", size="footnotesize")
+            c.text((x, y - 0.18 - 0.42 * k), line, pos="below", size="footnotesize")

@@ -1,7 +1,7 @@
 ---
 title: Nhiễm sắc thể biến đổi
 source: content/G1-genetics/12-changed-chromosomes/index.md
-source_hash: f6813ea2
+source_hash: 7c20f15c
 translator: agent:g1-c1-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Hãy trả lời năm câu hỏi này trước. Nếu một câu trả lời kh�
 
 Lối đi qua chương nằm trong @fig:g1-12-chapter-map. Bốn chặng đầu tháo rời nhiễm sắc thể ra từng đoạn một: một đoạn bị mất, một đoạn nhân đôi, một đoạn quay ngược lại, một đoạn tráo đổi. Chặng cuối lùi lại một bước và thay đổi số bộ trọn vẹn.
 
-::: figure fig:g1-12-chapter-map {fig=g1-12-chapter-map width=0.9 alt="Một con đường với năm chặng, từ trái sang phải, mỗi chặng có một biểu tượng nhỏ vẽ là một thanh nhiễm sắc thể với các đoạn mang chữ cái. Một đoạn bị mất: một thanh với một đoạn bị cắt ra và một khoảng trống. Một đoạn nhân đôi: một thanh với một đoạn được vẽ hai lần liền nhau. Một đoạn quay ngược lại: một thanh với ba đoạn giữa theo trật tự đảo ngược. Các đoạn tráo đổi: hai thanh khác nhau, mỗi thanh mang một đoạn đến từ thanh kia. Các bộ trọn vẹn: ba thanh giống hệt nhau xếp chồng lại, biểu thị ba bộ nhiễm sắc thể."}
+::: figure fig:g1-12-chapter-map {fig=g1-12-chapter-map width=0.9 alt="Một con đường với năm chặng, từ trái sang phải, mỗi chặng có một biểu tượng nhỏ vẽ là một thanh nhiễm sắc thể với các vạch ngang. Một đoạn bị mất: một thanh với một đoạn bị cắt ra và một khoảng trống. Một đoạn nhân đôi: một thanh với một đoạn được vẽ hai lần liền nhau. Một đoạn quay ngược lại: một thanh với một mũi tên cong trên ba vạch ở giữa. Các đoạn tráo đổi: hai thanh khác nhau, mỗi thanh mang một đoạn đến từ thanh kia. Các bộ trọn vẹn: ba thanh giống hệt nhau xếp chồng lại, biểu thị ba bộ nhiễm sắc thể."}
 Năm chặng. Bốn chặng đầu thay đổi hình dạng của một nhiễm sắc thể, bằng cách làm mất, nhân đôi, quay hoặc tráo đổi một đoạn của nó. Chặng cuối thay đổi số bộ trọn vẹn. Mỗi chặng đặt ra cùng hai câu hỏi: thay đổi làm gì trong một phép lai, và nó trông thế nào dưới kính hiển vi.
 :::
 

@@ -28,7 +28,7 @@ def penetrance_expressivity(c):
     c.segment((6.0, 1.2), (6.0, 4.9), color="light", width=0.8)
 
     c.text((9.1, 5.0), "expressivity", pos="center", size="footnotesize")
-    c.text((9.1, 4.35), "how strongly it shows?", pos="center", size="footnotesize", color="mutedtext")
+    c.text((9.1, 4.35), "how strongly does it show?", pos="center", size="footnotesize", color="mutedtext")
     for k, share in enumerate([0.8, 0.6, 0.4, 0.2, 0.0]):
         x = 7.1 + 0.8 * k
         c.circle((x, 2.9), 0.3, color="ink", width=1.0, fill=tint("accent", share))

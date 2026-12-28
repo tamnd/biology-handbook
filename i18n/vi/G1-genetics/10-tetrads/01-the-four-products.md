@@ -1,7 +1,7 @@
 ---
 title: Bốn sản phẩm của một lần giảm phân
 source: content/G1-genetics/10-tetrads/01-the-four-products.md
-source_hash: a510e0f8
+source_hash: ad34e334
 translator: agent:g1-c1-10
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Một nang do đó là một lần giảm phân đóng gói để xem xét. Mở
 
 @fig:g1-10-four-products truy ra các tế bào đến từ đâu. Điểm cần mang theo là một đám đông tế bào sinh dục đơn lẻ và một bộ bốn giữ cùng các allele theo cùng một tỉ lệ, nhưng bộ bốn giữ chúng gom theo lần giảm phân đã tạo ra chúng. Một đám đông cho bạn biết tỉ lệ; một bộ bốn cho bạn biết điều gì đã xảy ra cùng nhau trong một sự kiện. Các mục tiếp theo cho thấy thông tin thêm đó mua được gì, bắt đầu với các loài nấm mà nang của chúng giữ các bào tử không chỉ gom lại mà còn theo trật tự.
 
-::: figure fig:g1-10-four-products {fig=g1-10-four-products width=1 alt="Một dòng dõi phân nhánh trong bốn cột, từ trái sang phải, nối với nhau bằng các đoạn ngắn. Cột thứ nhất có một tế bào lớn giữ một cặp nhiễm sắc thể, một chiếc mang allele tối và một chiếc mang allele nhạt, ghi là một tế bào lưỡng bội. Cột thứ hai có hai tế bào, ghi là giảm phân I. Cột thứ ba có bốn tế bào, hai tế bào mang allele tối và hai tế bào mang allele nhạt, ghi là giảm phân II, một bộ bốn gồm bốn sản phẩm. Cột thứ tư có tám tế bào, bốn tối và bốn nhạt, ghi là một nguyên phân, một bộ tám gồm tám bào tử. Một dấu ngoặc bên phải nối tám tế bào lại dưới dòng chữ tất cả nằm trong một nang."}
+::: figure fig:g1-10-four-products {fig=g1-10-four-products width=1 alt="Một dòng dõi phân nhánh trong bốn cột, từ trái sang phải, nối với nhau bằng các đoạn ngắn. Cột thứ nhất có một tế bào lớn giữ một cặp nhiễm sắc thể, một chiếc mang allele tối và một chiếc mang allele nhạt, ghi là một tế bào lưỡng bội. Cột thứ hai có hai tế bào, một mang allele tối và một mang allele nhạt, ghi là giảm phân I. Cột thứ ba có bốn tế bào, hai tế bào mang allele tối và hai tế bào mang allele nhạt, ghi là giảm phân II, một bộ bốn gồm bốn sản phẩm. Cột thứ tư có tám tế bào, bốn tối và bốn nhạt, ghi là một nguyên phân, một bộ tám gồm tám bào tử. Một dấu ngoặc bên phải nối tám tế bào lại dưới dòng chữ tất cả nằm trong một nang."}
 Bốn sản phẩm đến từ đâu. Giảm phân I tách hai allele, giảm phân II chép mỗi allele, và kết quả là một bộ bốn gồm bốn tế bào, mỗi allele do hai tế bào mang. Một lần nguyên phân nữa tạo ra một bộ tám gồm tám, thành bốn cặp giống hệt. Ở một loài nấm nang cả tập ở lại bên trong một nang, sẵn sàng để lấy ra và nuôi.
 :::
 

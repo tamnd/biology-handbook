@@ -63,7 +63,7 @@ No. The chart of the trait shows the total spread, but not how much of it is gen
 :::
 
 ::: answer chk:g1-15-read-norm
-At low altitude the lowland genotype is tallest; at high altitude the alpine genotype is tallest. The two answers differ because the norms of reaction cross: which genotype is tallest depends on the altitude, so no genotype is tallest everywhere.
+At low altitude genotype 1 is tallest, at 64 cm; at high altitude genotype 3 is tallest, at 40 cm, though it is the shortest of the three low down. The two answers differ because the norms of reaction cross: which genotype is tallest depends on the altitude, so no genotype is tallest everywhere.
 :::
 
 ::: answer chk:g1-15-flat-curve

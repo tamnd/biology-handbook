@@ -35,7 +35,7 @@ def risk_tree(c):
     c.text((cxr, y1 + 0.3), "a", pos="center", size="small", math=True)
     c.text((x0 - 0.3, cyt), "A", pos="center", size="small", math=True)
     c.text((x0 - 0.3, cyb), "a", pos="center", size="small", math=True)
-    c.text((cxl, y1 + 0.95), "father", pos="center", size="footnotesize", color="mutedtext")
+    c.text((cxl, y1 + 0.72), "father", pos="center", size="footnotesize", color="mutedtext")
     c.text((x0 - 0.95, (y0 + y1) / 2), "mother", pos="center", size="footnotesize", color="mutedtext")
 
     # the four genotypes
@@ -53,4 +53,4 @@ def risk_tree(c):
     c.text((tx, 3.0), "carry one a.", pos="right", size="footnotesize")
     c.text((tx, 2.25), "carrier with", pos="right", size="footnotesize")
     c.text((tx, 1.9), "chance", pos="right", size="footnotesize")
-    c.text((tx + 1.55, 2.08), r"\tfrac{2}{3}", pos="center", size="large", math=True)
+    c.text((tx + 1.6, 2.08), r"\dfrac{2}{3}", pos="center", size="normalsize", math=True)

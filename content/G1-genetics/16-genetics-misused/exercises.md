@@ -78,7 +78,7 @@ Eugenics and Lysenkoism are both called abuses of science.
 Put these events in order, and give the year of each: the German sterilisation law; Galton coins the word eugenics; the first compulsory sterilisation law in the world; *Buck v. Bell*; the Lysenko session that banned genetics in the Soviet Union; the rediscovery of Mendel's work.
 
 1. List the six events in order, each with its year.
-2. Which of the six are science, and which are negative eugenics put into law?
+2. Sort the first five events. Which one is a result of science, which one names a programme, and which are negative eugenics put into law?
 3. The Lysenko session stands apart from the others. Why?
 :::
 

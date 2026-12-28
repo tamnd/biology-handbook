@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-::: figure fig:g1-03-summary {fig=g1-03-summary width=0.95 alt="Two panels on the one idea of this chapter. The left panel, headed a count is never exact, shows a short bar for a counted class sitting a little above a dashed line marked expected, with a two-headed arrow between them labelled chance jitter. The right panel, headed turn the gap into a number, shows the chi-square formula sum of O minus E squared over E feeding an arrow into a chi-square curve; a vertical line cuts the tail at the critical value, and a tick below the line reads fit, a cross above it reads reject. A line of text below both panels reads: a count fits a ratio when its chi-square stays below the critical value for its degrees of freedom."}
+::: figure fig:g1-03-summary {fig=g1-03-summary width=0.95 alt="Two panels on the one idea of this chapter. The left panel, headed a count is never exact, shows a short bar for a counted class sitting a little above a dashed line marked expected, with a two-headed arrow between them labelled chance jitter. The right panel, headed turn the gap into a number, shows the chi-square formula sum of O minus E squared over E feeding an arrow into a chi-square curve; a vertical line cuts the tail at the critical value, with the word fit on its left and the word reject on its right. A line of text below both panels reads: a count fits a ratio when its chi-square stays below the critical value."}
 :::
 
 A theory predicts a ratio, but a real count never lands on it exactly. Chance moves each count. The whole work of this chapter is to decide when a gap between a count and a ratio is ordinary jitter, and when it is too large to blame on chance (@sec:when-does-a-count-fit).

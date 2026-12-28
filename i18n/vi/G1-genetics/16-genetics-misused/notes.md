@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/G1-genetics/16-genetics-misused/notes.md
-source_hash: 8854619b
+source_hash: eeee1444
 translator: agent:g1-c1-16
 reviewed_by: ""
 ---
@@ -45,6 +45,7 @@ Về chính di truyền học, phép tính cá thể mang và chọn lọc chố
 - Phán quyết của Toà án Tối cao trong *Buck v. Bell* (1927), quyết định cho phép các luật đứng vững [@buckvbell1927].
 - Kevles, *In the Name of Eugenics* (1985), cuốn lịch sử chuẩn mực của phong trào [@kevles1985].
 - Lombardo, *Three Generations, No Imbeciles* (2008), hồ sơ nằm sau *Buck v. Bell* [@lombardo2008].
+- Bang North Carolina, về chương trình của chính bang này, chạy từ 1929 đến 1974 [@ncsterilization].
 - Proctor, *Racial Hygiene* (1988), y khoa và luật của Đức [@proctor1988].
 - Friedlander, *The Origins of Nazi Genocide* (1995), từ triệt sản đến giết chóc [@friedlander1995].
 - Soyfer, *Lysenko and the Tragedy of Soviet Science* (1994), sự chối bỏ di truyền học [@soyfer1994].

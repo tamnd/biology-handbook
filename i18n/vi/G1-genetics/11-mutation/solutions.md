@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/G1-genetics/11-mutation/solutions.md
-source_hash: 10ae4cd9
+source_hash: 4f3b5484
 translator: agent:g1-c1-11
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ Con số dâng khoảng hai mỗi năm tuổi của cha, và hai đứa trẻ c�
 :::
 
 ::: answer chk:g1-11-mother-flat
-Trứng của một phụ nữ đều được tạo một lần, sớm trong đời bà, rồi dừng lại. Chúng không được sao lại khi bà già đi, nên chúng không gom các lỗi sao chép mới qua các năm, và số từ người mẹ giữ gần như nhau. Tinh trùng, trái lại, đến từ một dòng tế bào cứ phân chia suốt đời một người đàn ông, nên số lỗi sao chép, và số đột biến mới, tăng theo tuổi của ông.
+Trứng của một phụ nữ đều được tạo một lần, sớm trong đời bà, rồi dừng lại. Chúng không được sao lại khi bà già đi, nên chúng không gom các lỗi sao chép mới qua các năm. Tinh trùng, trái lại, đến từ một dòng tế bào cứ phân chia suốt đời một người đàn ông, nên lỗi sao chép, và đột biến mới, dồn lại theo tuổi của ông. Đó là vì sao sự dâng của người cha lớn hơn nhiều. Sự dâng nhỏ theo tuổi của người mẹ cho bạn biết rằng sao chép không phải là nguồn duy nhất của đột biến mới. DNA cũng có thể bị hỏng và bị sửa không đúng trong một tế bào đang nghỉ.
 :::
 
 ::: answer chk:g1-11-why-mutagen
@@ -158,13 +158,13 @@ Phần cảm ứng của tần số là độ cao của đường trên điểm 
 :::
 
 ::: answer exr:g1-11-fathers-age
-1. Khoảng 30 nhiều hơn. 2. Khoảng 72. 3. Trứng được tạo một lần và chờ; tinh trùng cứ được tạo tiếp bởi một dòng tế bào phân chia.
+1. Khoảng 30 nhiều hơn. 2. Khoảng 72. 3. Tinh trùng cứ được tạo tiếp bởi một dòng tế bào phân chia, còn trứng được tạo một lần và chờ; sự dâng nhỏ theo tuổi của mẹ phải đến từ một thứ khác việc sao chép, như chỗ hỏng trong một tế bào đang nghỉ.
 :::
 
 ::: solution exr:g1-11-fathers-age
 1. Người cha lớn hơn $37 - 22 = 15$ tuổi lúc sinh con thứ hai, và con số dâng khoảng hai mỗi năm, nên dự kiến $2 \times 15 = 30$ đột biến mới nhiều hơn ở con thứ hai chỉ từ tuổi của ông.
 2. Người cha 36 tuổi lớn hơn người cha 20 tuổi 16 tuổi, nên con của ông được trông đợi mang khoảng $2 \times 16 = 32$ cái nhiều hơn, tức khoảng $40 + 32 = 72$ đột biến mới.
-3. Trứng của một phụ nữ đều được tạo một lần, sớm, rồi dừng lại, nên chúng không gom lỗi sao chép mới nào khi bà già đi. Tinh trùng đến từ một dòng tế bào cứ phân chia và sao suốt đời một người đàn ông, nên các đột biến mới của chúng tăng theo tuổi của ông trong khi của bà thì không.
+3. Trứng của một phụ nữ đều được tạo một lần, sớm, rồi dừng lại, nên chúng không gom lỗi sao chép mới nào khi bà già đi. Tinh trùng đến từ một dòng tế bào cứ phân chia và sao suốt đời một người đàn ông, nên các đột biến mới của chúng tăng nhanh hơn nhiều theo tuổi của ông. Con số của bà vẫn dâng một chút, khoảng 0,37 mỗi năm so với 1,51 của ông. Sao chép không thể là nguyên nhân của điều đó, nên chỗ hỏng nằm chờ trong một tế bào đang nghỉ, rồi bị sửa không đúng, hẳn góp phần của nó.
 :::
 
 ::: answer exr:g1-11-dose-table
@@ -220,11 +220,11 @@ Hãy đếm các lần phân chia tế bào đứng sau mỗi giao tử. Mỗi l
 :::
 
 ::: answer exr:g1-11-why-father
-1. Mỗi lần phân chia sao DNA và có thể tạo một lỗi sao chép, nên nhiều lần phân chia hơn nghĩa là nhiều đột biến mới được truyền đi hơn. 2. Số của người cha nên dâng theo tuổi ông; số của người mẹ nên giữ gần như phẳng. 3. Nhiều lần phân chia hơn trong tinh trùng của những người đàn ông lớn tuổi khớp với sự dâng khoảng hai mỗi năm; một khuôn mẫu khác về cha mẹ nào và tuổi nào sẽ lật đổ nó.
+1. Mỗi lần phân chia sao DNA và có thể tạo một lỗi sao chép, nên nhiều lần phân chia hơn nghĩa là nhiều đột biến mới được truyền đi hơn. 2. Nếu chỉ có lỗi sao chép, số của người cha phải dâng theo tuổi ông và số của người mẹ phải giữ phẳng. 3. Nhiều lần phân chia hơn trong tinh trùng của những người đàn ông lớn tuổi khớp với sự dâng dốc theo tuổi của cha; sự dâng nhỏ theo tuổi của mẹ cho thấy sao chép không phải toàn bộ nguyên nhân. Nếu con số của người cha không theo tuổi của ông thì bức tranh bị lật đổ.
 :::
 
 ::: solution exr:g1-11-why-father
 1. Mỗi lần phân chia tế bào sao toàn bộ bộ gene, và mỗi bản sao có nguy cơ một lỗi mới. Dòng tế bào của một giao tử đã trải qua càng nhiều lần phân chia, thì càng có nhiều cơ hội cho một đột biến mới, nên nhiều lần phân chia hơn nghĩa là nhiều đột biến mới được truyền cho đứa trẻ hơn.
-2. Tinh trùng đến từ một dòng tế bào cứ phân chia suốt đời một người đàn ông, nên số lần phân chia, và số đột biến mới, tăng theo tuổi của ông; số của người cha nên dâng theo tuổi. Trứng của một phụ nữ được tạo một lần, sớm, rồi chờ, nên số của người mẹ nên giữ gần như nhau dù tuổi bà bao nhiêu.
-3. Kong và các cộng sự tìm thấy con số dâng khoảng hai đột biến mỗi năm tuổi của cha, và không dâng theo tuổi của mẹ. Đây là điều bức tranh phân chia tế bào tiên đoán: dòng tinh trùng cứ phân chia mãi của người cha gom nhiều lỗi hơn theo thời gian trong khi các trứng đã dừng của người mẹ thì không. Để lật đổ bức tranh bạn sẽ phải tìm thấy rằng con số không theo số lần phân chia tế bào của người cha, ví dụ nó dâng theo tuổi của mẹ thay vì, hoặc không dâng theo tuổi của cha.
+2. Tinh trùng đến từ một dòng tế bào cứ phân chia suốt đời một người đàn ông, nên số lần phân chia, và số đột biến mới, tăng theo tuổi của ông; số của người cha nên dâng theo tuổi. Trứng của một phụ nữ được tạo một lần, sớm, rồi chờ, nên nếu lỗi sao chép là nguyên nhân duy nhất, số của người mẹ phải giữ nguyên dù tuổi bà bao nhiêu.
+3. Sự dâng dốc theo tuổi của cha là điều bức tranh phân chia tế bào tiên đoán: dòng tinh trùng cứ phân chia mãi của ông gom nhiều lỗi hơn theo thời gian. Bức tranh không giải thích được sự dâng theo tuổi của mẹ, dù nhỏ, vì các trứng đã dừng của bà không được sao lại. Vậy bức tranh đúng về phần lớn hơn và bỏ sót một điều: chỗ hỏng của DNA trong một tế bào đang nghỉ, khi bị sửa không đúng, cũng có thể tạo một đột biến mới. Để lật đổ bức tranh ở người cha, bạn sẽ phải tìm thấy rằng con số của ông không theo số lần phân chia tế bào. Đó là khi con số không dâng theo tuổi của ông, hoặc khi nó dâng theo tuổi của mẹ nhanh như theo tuổi của cha.
 :::

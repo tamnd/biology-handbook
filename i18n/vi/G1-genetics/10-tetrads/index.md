@@ -1,12 +1,12 @@
 ---
 title: Bộ bốn
 source: content/G1-genetics/10-tetrads/index.md
-source_hash: c3990ce4
+source_hash: c3126dc1
 translator: agent:g1-c1-10
 reviewed_by: ""
 ---
 
-::: figure fig:g1-10-opening-plate {fig=g1-10-opening-plate width=1 alt="Bên trái là một túi hình bình hẹp, một quả thể của mốc *Neurospora*, với một cổ ở phía trên. Một đường dẫn từ nó sang một hình phóng to bên phải: một túi dài và mảnh, một nang, dựng thẳng đứng. Bên trong nang, tám bào tử nằm xếp thành một hàng dọc. Bốn bào tử trên cùng tối màu và được tô đầy; bốn bào tử dưới cùng để trống và không tô. Một dấu ngoặc bên phải đánh dấu tám bào tử là sản phẩm của một lần giảm phân cộng một lần nguyên phân, giữ theo đúng trật tự chúng được tạo ra."}
+::: figure fig:g1-10-opening-plate {fig=g1-10-opening-plate width=1 alt="Bên trái là một túi hình bình hẹp, một quả thể của mốc *Neurospora*, với một cổ ở phía trên. Một đường dẫn từ nó sang một hình phóng to bên phải: một túi dài và mảnh, một nang, dựng thẳng đứng. Bên trong nang, tám bào tử nằm xếp thành một hàng dọc. Bốn bào tử trên cùng tối màu và được tô đầy; bốn bào tử dưới cùng để trống và không tô. Một dấu ngoặc bên phải nối tám bào tử, với dòng chữ tám bào tử, theo đúng thứ tự mà giảm phân tạo ra. Một dòng bên dưới ghi một lần giảm phân, giữ và đếm cả bốn sản phẩm."}
 Một túi bào tử của mốc *Neurospora*, cắt mở ra. Tám bào tử nằm thành một hàng dọc duy nhất, theo đúng trật tự chúng được tạo ra. Bốn bào tử trên cùng mang một allele và bốn bào tử dưới cùng mang allele kia. Trật tự đó là bản ghi của một lần giảm phân duy nhất, và chương này đọc nó [@lindegren1933].
 :::
 
@@ -42,7 +42,7 @@ Hãy trả lời năm câu hỏi này trước. Nếu một câu trả lời kh�
 
 Con đường qua chương nằm ở @fig:g1-10-chapter-map. Nó khởi đầu từ bốn sản phẩm của một lần giảm phân, học cách đọc chúng khi chúng có trật tự, biến việc đọc đó thành một khoảng cách, rồi làm đúng công việc ấy với các bộ bốn nấm men không trật tự, và kết thúc với cái túi phá vỡ tỉ lệ.
 
-::: figure fig:g1-10-chapter-map {fig=g1-10-chapter-map width=0.9 alt="Một con đường với năm chặng, từ trái sang phải, mỗi chặng có một hình biểu tượng nhỏ. Bốn sản phẩm: một vòng tròn tách thành bốn. Nang có trật tự: một túi cao với bốn cặp bào tử xếp chồng. Khoảng cách tâm động: một cây thước ngắn có một chấm ở một đầu. Bộ bốn không trật tự ở nấm men: bốn bào tử nằm lỏng trong một túi tròn. Chuyển gene: một chồng bào tử đọc thành sáu tối và hai sáng thay vì bốn và bốn."}
+::: figure fig:g1-10-chapter-map {fig=g1-10-chapter-map width=0.9 alt="Một con đường với năm chặng, từ trái sang phải, mỗi chặng có một hình biểu tượng nhỏ. Bốn sản phẩm: bốn tế bào tròn, hai tối và hai nhạt. Nang có trật tự: một túi cao với bốn cặp bào tử xếp chồng. Khoảng cách tâm động: một đoạn thẳng ngắn với một chấm tối là tâm động và một chấm màu là gene. Bộ bốn không trật tự ở nấm men: bốn bào tử nằm lỏng trong một túi tròn. Chuyển gene: một chồng bào tử đọc thành sáu tối và hai sáng thay vì bốn và bốn."}
 Năm chặng. Chặng thứ nhất nói vì sao bốn tế bào là sản phẩm thật của một lần giảm phân; chặng thứ hai đọc trật tự của các bào tử; chặng thứ ba biến việc đọc đó thành một khoảng cách tâm động; chặng thứ tư lặp lại phép đo với các bộ bốn nấm men lỏng; chặng cuối gặp cái túi hiếm hoi nơi một allele đã ghi đè lên allele kia.
 :::
 

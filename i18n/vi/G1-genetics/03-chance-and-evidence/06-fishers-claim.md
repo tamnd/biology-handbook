@@ -1,7 +1,7 @@
 ---
 title: Khẳng định của Fisher về một sự khớp quá tốt
 source: content/G1-genetics/03-chance-and-evidence/06-fishers-claim.md
-source_hash: 25693a61
+source_hash: 73adc55f
 translator: agent:g1-c1-03
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Đây là cốt lõi của một lập luận mà nhà thống kê và di truyền học Ronald Fisher đưa ra năm 1936. Trong một bài báo hỏi công trình của Mendel đã được đón nhận như thế nào, Fisher xem xét lại các số đếm trong bài báo năm 1866 của Mendel, từng lớp một và từng thí nghiệm một [@fisher1936]. Ông cộng các con số chi bình phương từ các thí nghiệm riêng rẽ thành một con số gộp, mà dưới cơ hội lẽ ra phải xấp xỉ bằng tổng bậc tự do. Thay vào đó nó nhỏ hơn nhiều: các số đếm, gộp lại, nằm gần tỉ lệ của chúng hơn mức cơ hội cho phép. Fisher tính ra một sự khớp gần như thế này, hoặc gần hơn, sẽ nảy sinh do cơ hội bao nhiêu lần, và thấy nó sẽ xảy ra khoảng 7 lần trong 100,000 [@fisher1936]. @fig:g1-03-too-good đặt một sự khớp như vậy vào đuôi trái của đường cong. Một sự khớp tốt đến thế không phải là cái mà việc đếm trung thực những hạt thực sinh ra.
 
-::: figure fig:g1-03-too-good {fig=g1-03-too-good width=0.9 alt="Một đường cong chi bình phương đơn được vẽ như một ụ rộng, mật độ cơ hội của một chi bình phương gộp dưới một tỉ lệ đúng. Trục ngang là giá trị chi bình phương gộp. Phần lớn của đường cong nằm trên một khoảng giữa, dán nhãn cái mà cơ hội thường cho. Đuôi phải xa được tô và dán nhãn quá nhiều sự trải, một số đếm lệch xa tỉ lệ. Đuôi trái xa, gần không, được tô bằng màu nhấn và dán nhãn quá ít sự trải, một sự khớp quá tốt. Một mũi tên ngắn chỉ xuống trên đuôi trái được đánh dấu các số đếm gộp của Mendel rơi vào đây, theo tính toán của Fisher. Một ghi chú ghi một tỉ lệ đúng cho một chi bình phương trung bình, hiếm khi cho một chi bình phương tí hon."}
+::: figure fig:g1-03-too-good {fig=g1-03-too-good width=0.9 alt="Một đường cong chi bình phương đơn được vẽ như một ụ rộng, mật độ cơ hội của một chi bình phương gộp dưới một tỉ lệ đúng. Trục ngang là giá trị chi bình phương gộp. Phần lớn của đường cong nằm trên một khoảng giữa, dán nhãn cái mà cơ hội thường cho. Đuôi phải xa được tô và dán nhãn quá nhiều sự trải, một số đếm lệch xa tỉ lệ. Đuôi trái xa, gần không, được tô bằng màu nhấn và dán nhãn quá ít sự trải, một sự khớp quá tốt. Một mũi tên chỉ xuống trên đuôi trái được đánh dấu các số đếm gộp của Mendel, theo tính toán của Fisher. Một ghi chú ghi một tỉ lệ đúng cho một chi bình phương trung bình, hiếm khi cho một chi bình phương tí hon."}
 Một sự khớp có thể trượt theo hai hướng. Đuôi phải là thất bại quen thuộc, một số đếm lệch quá xa khỏi tỉ lệ. Đuôi trái, gần không, là một sự khớp quá tốt, một số đếm ôm tỉ lệ chặt hơn mức cơ hội cho phép. Fisher đặt các số đếm gộp của Mendel vào đuôi trái đó [@fisher1936].
 :::
 

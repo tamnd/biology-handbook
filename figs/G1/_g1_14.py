@@ -30,7 +30,7 @@ def _marks(c, x, y, r, carrier, dead, color):
     if carrier:
         c.circle((x, y), 0.095 * r / R, color=color, width=0.8, fill="ink")
     if dead:
-        c.segment((x - 1.35 * r, y + 1.35 * r), (x + 1.35 * r, y - 1.35 * r), color=color, width=1.0)
+        c.segment((x - 1.22 * r, y - 1.22 * r), (x + 1.22 * r, y + 1.22 * r), color=color, width=1.0)
 
 
 def male(c, x, y, affected=False, carrier=False, dead=False, s=1.0, color="ink"):

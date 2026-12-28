@@ -7,11 +7,11 @@ from bhb.figlib import figure
 
 
 def travel(c, x, y):
-    chromo(c, x - 0.16, y, length=0.5, half_width=0.06, colour="ink")
-    chromo(c, x + 0.16, y, length=0.5, half_width=0.06, colour="accent")
-    for dy in (0.12, -0.12):
-        c.circle((x - 0.16, y + dy), 0.045, color="ink", width=0.6, fill="ink")
-        c.circle((x + 0.16, y + dy), 0.045, color="accent", width=0.6, fill="accent")
+    chromo(c, x - 0.16, y, length=0.7, half_width=0.09, colour="ink")
+    chromo(c, x + 0.16, y, length=0.7, half_width=0.09, colour="accent")
+    for dy in (0.17, -0.17):
+        c.circle((x - 0.16, y + dy), 0.06, color="ink", width=0.6, fill="ink")
+        c.circle((x + 0.16, y + dy), 0.06, color="accent", width=0.6, fill="accent")
 
 
 def crossing(c, x, y):
@@ -37,21 +37,21 @@ def mapline(c, x, y):
 
 
 def maize(c, x, y):
-    chromo(c, x, y, length=0.5, half_width=0.07, colour="ink")
-    knob(c, x, y + 0.25, r=0.08)
+    chromo(c, x, y, length=0.7, half_width=0.07, colour="ink")
+    knob(c, x, y + 0.35, r=0.13)
 
 
 STOPS = [
-    (1.0, travel, ["Genes that", "travel together"]),
-    (2.8, crossing, ["Crossing over", "breaks linkage"]),
+    (1.0, travel, ["Genes", "that travel", "together"]),
+    (2.8, crossing, ["Crossing over", "breaks", "linkage"]),
     (4.6, bars, ["Measuring", "recombination"]),
-    (6.4, ruler, ["Distance on a", "chromosome"]),
-    (8.2, mapline, ["Sturtevant's", "first map"]),
+    (6.4, ruler, ["Distance", "on a", "chromosome"]),
+    (8.2, mapline, ["Sturtevant's", "first", "map"]),
     (10.0, maize, ["Seeing the", "exchange"]),
 ]
 
 
-@figure("g1-08-chapter-map", size=(w(0.9), 2.5), aspect="auto",
+@figure("g1-08-chapter-map", size=(w(0.9), 2.5), aspect="equal",
         alt="A path with six stops, left to right, each with a small icon. Genes that travel together: two"
             " chromosomes side by side, each carrying two marked dots. Crossing over breaks linkage: an X shape where"
             " two chromosomes cross. Measuring recombination: a short bar beside a tall bar. Distance on a"
@@ -61,6 +61,6 @@ def chapter_map(c):
     c.path([(0.4, 0), (10.6, 0)], color="muted", width=1.2, arrow="->")
     for x, icon, title in STOPS:
         c.point((x, 0), color="ink", r=2.2)
-        icon(c, x, 0.95)
+        icon(c, x, 0.6)
         for k, line in enumerate(title):
-            c.text((x, -0.42 - 0.42 * k), line, pos="below", size="footnotesize")
+            c.text((x, -0.16 - 0.4 * k), line, pos="below", size="footnotesize")

@@ -12,21 +12,20 @@ def peas(c, x, y):
 
 
 def vanish_return(c, x, y):
-    round_seed(c, x - 0.28, y, r=0.13, fill=tint("accent", 0.5))
-    c.text((x, y), ".", pos="center", size="footnotesize", color="muted")
-    wrinkled_seed(c, x + 0.3, y, r=0.13)
+    round_seed(c, x - 0.4, y, r=0.18, fill=tint("accent", 0.5))
+    c.arrow((x - 0.14, y), (x + 0.14, y), color="muted", width=0.8)
+    wrinkled_seed(c, x + 0.42, y, r=0.18)
 
 
 def carrier(c, x, y):
-    c.segment((x, y - 0.3), (x, y + 0.12), color="muted", width=1.2)
-    tag(c, x - 0.16, y + 0.3, "R", s=0.14)
-    tag(c, x + 0.18, y + 0.3, "r", s=0.14)
+    c.segment((x, y - 0.35), (x, y + 0.05), color="muted", width=1.2)
+    tag(c, x - 0.26, y + 0.25, "R", s=0.22)
+    tag(c, x + 0.26, y + 0.25, "r", s=0.22)
 
 
 def square2(c, x, y):
-    for gx in (-0.2, 0.2):
-        c.segment((x + gx, y - 0.3), (x + gx, y + 0.3), color="ink", width=0.9)
-        c.segment((x - 0.3, y + gx), (x + 0.3, y + gx), color="ink", width=0.9)
+    c.segment((x, y - 0.3), (x, y + 0.3), color="ink", width=0.9)
+    c.segment((x - 0.3, y), (x + 0.3, y), color="ink", width=0.9)
     c.segment((x - 0.3, y - 0.3), (x - 0.3, y + 0.3), color="ink", width=0.9)
     c.segment((x + 0.3, y - 0.3), (x + 0.3, y + 0.3), color="ink", width=0.9)
     c.segment((x - 0.3, y - 0.3), (x + 0.3, y - 0.3), color="ink", width=0.9)
@@ -34,10 +33,10 @@ def square2(c, x, y):
 
 
 def unknown_cross(c, x, y):
-    c.text((x - 0.3, y), "?", pos="center", size="normalsize")
-    round_seed(c, x - 0.3, y - 0.26, r=0.1, fill=tint("accent", 0.5))
+    c.text((x - 0.4, y + 0.35), "?", pos="center", size="normalsize")
+    round_seed(c, x - 0.4, y - 0.02, r=0.17, fill=tint("accent", 0.5))
     c.text((x, y), "x", pos="center", size="footnotesize", color="mutedtext")
-    wrinkled_seed(c, x + 0.3, y - 0.02, r=0.12)
+    wrinkled_seed(c, x + 0.4, y - 0.02, r=0.17)
 
 
 def square4(c, x, y):
@@ -57,7 +56,7 @@ STOPS = [
 ]
 
 
-@figure("g1-02-chapter-map", size=(w(0.9), 2.5), aspect="auto",
+@figure("g1-02-chapter-map", size=(w(0.9), 2.5), aspect="equal",
         alt="A path with six stops, left to right, each with a small icon. Mendel's peas: a pod of seeds. Dominant and"
             " recessive: a round seed and a wrinkled seed, one vanishing and returning. Two factors in each plant: a"
             " plant carrying a pair of tags R and r. The law of segregation: a two by two Punnett square. The test"
@@ -69,5 +68,5 @@ def chapter_map(c):
         c.point((x, 0), color="ink", r=2.2)
         icon(c, x, 0.95)
         for k, line in enumerate(title):
-            c.text((x, -0.42 - 0.42 * k), line, pos="below", size="footnotesize")
-    c.brace((11.9, -1.75), (6.1, -1.75), "the two tools", math=False)
+            c.text((x, -0.2 - 0.42 * k), line, pos="below", size="footnotesize")
+    c.brace((11.9, -1.45), (6.1, -1.45), "the two tools", math=False)

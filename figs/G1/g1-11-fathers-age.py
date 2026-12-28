@@ -30,17 +30,17 @@ DOTS = [(18, 42), (21, 38), (24, 52), (27, 50), (30, 66), (33, 60), (36, 78), (3
 
 
 @figure("g1-11-fathers-age", size=(w(0.85), 3.0), aspect="auto",
-        alt="A line chart. The horizontal axis is the father's age in years, from 15 to 45. The vertical axis is the"
-            " number of new point mutations in the child, from 0 to about 80. A straight line rises from lower left to"
-            " upper right, with a slope of about two mutations for each year of age. Several dots scatter close around"
-            " the line. Two ages are marked with dashed guides: at age 20 the line is at about 40 mutations, and at age"
-            " 40 it is at about 80, twice as many. A label on the line reads about two more for each extra year. A note"
-            " reads the mother's age does not change the count.")
+        alt="A line chart. The horizontal axis is the father's age in years, from 15 to 45. The vertical axis"
+            " is the number of new point mutations in the child, from 0 to about 80. A straight line rises from"
+            " lower left to upper right, with a slope of about two mutations for each year of age. Several dots"
+            " scatter close around the line. Two ages are marked with dashed guides: at age 20 the line is at"
+            " about 40 mutations, and at age 40 it is at about 80, twice as many. A label above the line reads"
+            " about two more each year. A note reads the mother's age adds much less.")
 def fathers_age(c):
     # axes
     c.segment((OX, OY), (px(AGE1) + 0.3, OY), color="ink", width=1.0, arrow="->")
     c.segment((OX, OY), (OX, py(90) + 0.2), color="ink", width=1.0, arrow="->")
-    c.text((px(AGE1) + 0.3, OY), "father's age (years)", pos="below", size="footnotesize", color="mutedtext")
+    c.text((px(30), OY - 0.45), "father's age (years)", pos="below", size="footnotesize", color="mutedtext")
     c.text((OX, py(90) + 0.2), "new mutations in the child", pos="above", size="footnotesize", color="mutedtext")
     for age in (15, 25, 35, 45):
         c.tick((px(age), OY), (0, 1))
@@ -61,6 +61,6 @@ def fathers_age(c):
         c.segment((px(age), OY), (px(age), py(count_of(age))), color="muted", width=0.8, dash="dashed")
         c.segment((OX, py(count_of(age))), (px(age), py(count_of(age))), color="muted", width=0.8, dash="dashed")
 
-    c.text((px(30), py(count_of(30)) + 0.45), "about two more each year", pos="above", size="footnotesize")
-    c.text((px(23), py(82)), "the mother's age does not change the count", pos="right", size="footnotesize",
-           color="mutedtext")
+    c.text((px(22.2), py(71)), "about two more each year", pos="center", size="footnotesize")
+    c.text((px(30), py(23)), "the mother's age", pos="center", size="footnotesize", color="mutedtext")
+    c.text((px(30), py(16)), "adds much less", pos="center", size="footnotesize", color="mutedtext")

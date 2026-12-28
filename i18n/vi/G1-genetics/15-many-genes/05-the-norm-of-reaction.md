@@ -1,7 +1,7 @@
 ---
 title: Mức phản ứng
 source: content/G1-genetics/15-many-genes/05-the-norm-of-reaction.md
-source_hash: d6691105
+source_hash: 2ca80e5b
 translator: agent:g1-c1-15
 reviewed_by: ""
 ---
@@ -28,10 +28,10 @@ Nghiên cứu rõ nhất về một mức phản ứng được làm không ph�
 *Còn bỏ ngỏ.* Phép chuyển trồng không nói những gene nào đặt phản ứng, cũng không nói những đặc điểm nào của mỗi nơi, cái lạnh, mùa ngắn hay đất mỏng, quan trọng nhất. Đó là những câu hỏi riêng.
 :::
 
-@fig:g1-15-norm-of-reaction vẽ kết quả thành ba mức phản ứng, một đường cong cho mỗi ba kiểu gene, với độ cao dọc theo đáy và chiều cao lên bên cạnh. Các đường cong không phẳng, nên mỗi kiểu gene đáp lại độ cao của nó. Các đường cong không song song, và chúng cắt nhau, nên khoảng cách giữa các kiểu gene đổi theo độ cao và thậm chí đảo ngược. Sự cắt nhau là cốt lõi của vấn đề. Khi các mức phản ứng cắt nhau, không có kiểu gene nào tốt nhất và không môi trường nào tốt nhất; câu trả lời phụ thuộc vào cặp ghép.
+@fig:g1-15-norm-of-reaction vẽ kết quả của ba trong số các cây thành ba mức phản ứng, một đường cong cho mỗi kiểu gene, với độ cao dọc theo đáy và chiều cao lên bên cạnh. Các đường cong không phẳng, nên mỗi kiểu gene đáp lại độ cao của nó. Các đường cong không song song, và chúng cắt nhau, nên khoảng cách giữa các kiểu gene đổi theo độ cao và thậm chí đảo ngược. Sự cắt nhau là cốt lõi của vấn đề. Khi các mức phản ứng cắt nhau, không có kiểu gene nào tốt nhất và không môi trường nào tốt nhất; câu trả lời phụ thuộc vào cặp ghép.
 
-::: figure fig:g1-15-norm-of-reaction {fig=g1-15-norm-of-reaction width=0.95 alt="Một đồ thị đường. Trục đáy chạy từ độ cao thấp qua giữa đến cao; trục cạnh là chiều cao cây, từ thấp đến cao. Ba đường, một đường cho mỗi ba kiểu gene, chạy ngang qua đồ thị với một điểm được đánh dấu ở mỗi độ cao. Kiểu gene vùng thấp bắt đầu cao ở độ cao thấp và rơi dốc xuống thấp ở độ cao cao. Kiểu gene vùng núi bắt đầu thấp ở độ cao thấp và vẫn thấp nhưng tụt ít nhất, nên nó kết thúc cao nhất trong ba ở độ cao cao. Kiểu gene giữa chạy giữa chúng và cắt cả hai. Các đường cắt nhau gần độ cao giữa, nên không đường nào cao nhất suốt cả chiều ngang. Một ghi chú ghi các đường cắt nhau: không kiểu gene nào cao nhất ở mọi nơi. Các chiều cao là một minh hoạ dựng ra của khuôn mẫu Clausen, Keck và Hiesey báo cáo."}
-Ba mức phản ứng cho chiều cao cây theo độ cao, vẽ để cho thấy khuôn mẫu mà cỏ thi đã cho. Mỗi kiểu gene đổi chiều cao theo độ cao, nên không đường cong nào phẳng. Các đường cong cắt nhau, nên kiểu gene cao nhất ở thấp không phải là cao nhất ở cao. Các chiều cao chính xác ở đây là một minh hoạ dựng ra; khuôn mẫu cắt nhau là kết quả được báo cáo [@clausen1948].
+::: figure fig:g1-15-norm-of-reaction {fig=g1-15-norm-of-reaction width=0.95 alt="Một đồ thị đường. Trục đáy chạy từ độ cao thấp qua giữa đến cao; trục cạnh là chiều cao cây tính bằng xentimét, từ 0 đến 80. Ba đường, một đường cho mỗi kiểu gene, chạy ngang qua đồ thị với một điểm được đánh dấu ở mỗi độ cao. Kiểu gene 1 ở mức 64 tại độ cao thấp, 56 tại độ cao giữa và 29 tại độ cao cao. Kiểu gene 2 ở mức 47, 84 và 23. Kiểu gene 3 ở mức 14, 62 và 40. Vậy kiểu gene 1 cao nhất ở độ cao thấp, kiểu gene 2 ở độ cao giữa và kiểu gene 3 ở độ cao cao, và các đường cắt nhau ở khoảng giữa các khu vườn. Một ghi chú ghi các đường cắt nhau: không kiểu gene nào cao nhất ở mọi nơi. Các chiều cao là số đo của Clausen, Keck và Hiesey."}
+Ba mức phản ứng, đo trên ba cây cỏ thi từ một quần thể hoang dại. Chiều cao là độ dài của thân dài nhất. Không đường cong nào phẳng, và các đường cong cắt nhau, nên mỗi khu vườn có một kiểu gene cao nhất khác nhau. Ba cây được chọn từ một bảng ba mươi cây vì chúng cho thấy rõ sự cắt nhau: đó là các cây 11, 24 và 15 của quần thể từ Yosemite Creek [@clausen1948].
 :::
 
 Điều này trả lời tiên đoán thứ hai. Ba mảnh của người làm vườn chung một kiểu gene, nên mảnh mọc cao nhất không có "các gene tốt hơn" các mảnh khác; nó có cùng các gene, mọc ở một nơi tử tế hơn với kiểu gene đó. Để hỏi kiểu gene nào tốt nhất cho chiều cao, bạn phải nêu tên nơi chốn trước. Một kiểu gene thắng trên đồng bằng có thể thua trên núi. Đây là vì sao một cây trồng được chọn giống để cho năng suất tốt ở một nước có thể thất bại ở nước khác, và vì sao bạn không thể đọc giá trị của một kiểu gene từ một bối cảnh đơn lẻ. Mức phản ứng là công cụ giữ cho kiểu gene và môi trường khỏi bị lẫn lộn, và đọc nó là một kỹ năng đáng có: hãy nhìn trước xem các đường cong phẳng hay dốc, rồi xem chúng có cắt nhau không.

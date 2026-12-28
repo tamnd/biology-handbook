@@ -60,8 +60,8 @@ def chromatids(c, x, y, top_allele, crossed, s=1.0):
             c.circle((xx, y + length / 2 - 0.12 * s), 0.07 * s, color="ink", width=0.8, fill=fill)
     if crossed:
         xm = x
-        c.segment((xm - 0.12 * s, y + 0.02 * s), (xm + 0.12 * s, y + 0.20 * s), color="ink", width=1.3)
-        c.segment((xm - 0.12 * s, y + 0.20 * s), (xm + 0.12 * s, y + 0.02 * s), color="ink", width=1.3)
+        c.segment((xm - 0.4 * s, y - 0.12 * s), (xm + 0.4 * s, y + 0.18 * s), color="ink", width=1.3)
+        c.segment((xm - 0.4 * s, y + 0.18 * s), (xm + 0.4 * s, y - 0.12 * s), color="ink", width=1.3)
 
 
 def four_spore_cluster(c, x, y, alleles_a, alleles_b, r=0.19, d=0.26):

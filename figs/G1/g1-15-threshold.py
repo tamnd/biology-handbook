@@ -53,9 +53,10 @@ def threshold(c):
 
     # labels
     c.text((4.3, BASE + PEAK + 0.25), "the whole population", pos="above", size="footnotesize")
-    c.text((8.7, BASE + 1.9), "relatives of an", pos="center", size="footnotesize", color="mutedtext")
-    c.text((8.7, BASE + 1.55), "affected individual", pos="center", size="footnotesize", color="mutedtext")
-    c.text((3.4, BASE + 0.4), "do not show", pos="center", size="footnotesize", color="mutedtext")
-    c.text((8.3, BASE + 0.45), "show the trait", pos="center", size="footnotesize", color="accent")
+    c.text((8.95, BASE + 2.6), "relatives of an", pos="center", size="footnotesize", color="mutedtext")
+    c.text((8.95, BASE + 2.2), "affected individual", pos="center", size="footnotesize", color="mutedtext")
+    c.text((5.15, BASE + 0.4), "do not show", pos="center", size="footnotesize", color="mutedtext")
+    c.text((8.75, BASE + 1.0), "show the trait", pos="right", size="footnotesize", color="accent")
+    c.segment((8.7, BASE + 0.9), (7.65, BASE + 0.05), color="accent", width=0.6)
     c.text(((X0 + X1) / 2, BASE - 1.1), "a higher mean liability puts more of the tail past the threshold",
            pos="below", size="footnotesize", color="mutedtext")

@@ -35,7 +35,7 @@ def complementation_table(c):
         c.text((X0 - 0.28, Y1 - (i + 0.5) * CELL), name, pos="center", size="footnotesize")
     for i in range(6):
         for j in range(6):
-            mark = "-" if group(i) == group(j) else "+"
+            mark = "$-$" if group(i) == group(j) else "$+$"
             c.text((X0 + (j + 0.5) * CELL, Y1 - (i + 0.5) * CELL), mark, pos="center", size="footnotesize")
 
     xb = X0 + 6 * CELL + 0.25

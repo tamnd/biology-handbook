@@ -1,7 +1,7 @@
 ---
 title: Chuyển gene
 source: content/G1-genetics/10-tetrads/05-gene-conversion.md
-source_hash: 64e544f3
+source_hash: efdb5daf
 translator: agent:g1-c1-10
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cái này không thể là một sai sót khi đếm, vì nang giữ mọi sản
 
 @fig:g1-10-gene-conversion đặt nang bình thường và nang đã chuyển đổi cạnh nhau. Cái túi bình thường đọc thành bốn $A$ và bốn $a$; cái túi đã chuyển đổi đọc thành sáu $A$ và hai $a$, như thể một $a$ đã bị viết lại thành $A$. Hiệu ứng hiếm, một phần nhỏ của một phần trăm số lần giảm phân tại một locus thông thường, đó là lý do một đám đông không bao giờ cho thấy nó: lấy trung bình trên nhiều lần giảm phân, những bản sao thừa lạc mất trong nhiễu. Chỉ một nang, giữ một lần giảm phân nguyên cả, mới làm cho một sự chuyển đổi đơn lẻ nhìn thấy được.
 
-::: figure fig:g1-10-gene-conversion {fig=g1-10-gene-conversion width=0.8 alt="Hai nang cao cạnh nhau, mỗi nang giữ tám bào tử thành một hàng. Nang bên trái, ghi là kì vọng, bốn trên bốn, đọc thành bốn bào tử A tối ở trên bốn bào tử a sáng. Nang bên phải, ghi là chuyển gene, sáu trên hai, đọc thành sáu bào tử A tối ở trên hai bào tử a sáng, như thể một bào tử sáng đã bị viết lại thành tối. Một mũi tên giữa chúng ghi là một allele bị chép đè lên allele kia."}
+::: figure fig:g1-10-gene-conversion {fig=g1-10-gene-conversion width=0.8 alt="Hai nang cao cạnh nhau, mỗi nang giữ tám bào tử thành một hàng. Nang bên trái, ghi là kì vọng, bốn trên bốn, đọc thành bốn bào tử A tối ở trên bốn bào tử a sáng. Nang bên phải, ghi là chuyển gene, sáu trên hai, đọc thành sáu bào tử A tối ở trên hai bào tử a sáng, như thể một cặp bào tử sáng đã bị viết lại thành tối. Một mũi tên giữa chúng ghi là một allele bị chép đè lên allele kia."}
 Một nang bình thường và một nang đã chuyển đổi. Cái túi kì vọng cho thấy cái bốn trên bốn của phân li thông thường. Cái túi đã chuyển đổi cho thấy sáu trên hai: một allele đã bị chép đè lên allele kia tại locus này trong lần giảm phân đơn lẻ này. Sự kiện hiếm và chỉ một nang mới làm cho nó nhìn thấy được.
 :::
 

@@ -3,27 +3,22 @@ dominant A masks the recessive a. A deletion that removes the piece carrying A l
 trait shows. When the two chromosomes pair in meiosis the normal one loops out opposite the missing piece.
 """
 
-from _g1_12 import CODE, w  # noqa: F401
+from _g1_12 import CODE, looped, w  # noqa: F401
 from bhb.figlib import figure
 
-HW = 0.1
+
+HW = 0.11
 
 
-def vchrom(c, x, y, top, bot, colour="ink"):
-    """A vertical chromosome from y+bot to y+top, centred on x."""
-    c.rounded_rect(x - HW, y + bot, x + HW, y + top, HW, color=colour, width=1.0, fill="white")
+def vchrom(c, x, y0, y1):
+    """A vertical chromosome from y0 up to y1, centred on x."""
+    c.rounded_rect(x - HW, y0, x + HW, y1, HW, color="ink", width=1.0, fill="white")
 
 
-def gapped(c, x, y, top, bot, gy, colour="ink"):
-    """A vertical chromosome with a gap (a missing segment) centred at height gy."""
-    vchrom(c, x, y, top, gy + 0.14, colour=colour)
-    vchrom(c, x, y, gy - 0.14, bot, colour=colour)
-
-
-def dot(c, x, y, filled, letter):
-    c.circle((x, y), 0.07, color="ink", width=0.9, fill="ink" if filled else "white")
-    c.text((x + 0.26, y), letter, pos="right", size="footnotesize",
-           color="ink")
+def gene(c, x, y, filled, letter, side="left"):
+    """The marked place on a chromosome: a filled dot for A, an open one for a, with its letter beside the bar."""
+    c.circle((x, y), 0.075, color="ink", width=1.0, fill="ink" if filled else "white")
+    c.text((x + (0.17 if side == "right" else -0.17), y), letter, pos=side, size="footnotesize", math=True)
 
 
 @figure("g1-12-deletion-pseudodominance", size=(w(1), 3.6), aspect="equal",
@@ -36,37 +31,36 @@ def dot(c, x, y, filled, letter):
             " of the bottom row are shown pairing in meiosis, with the normal one buckling out into a small loop"
             " opposite the gap, labelled deletion loop.")
 def deletion_pseudodominance(c):
-    # top row: normal heterozygote
+    # top row: the normal heterozygote
     ty = 5.0
-    vchrom(c, 1.0, ty, 0.8, -0.8)
-    dot(c, 1.0, ty + 0.2, True, "A")
-    vchrom(c, 1.8, ty, 0.8, -0.8)
-    dot(c, 1.8, ty + 0.2, False, "a")
-    c.text((3.1, ty + 0.1), "shows the", pos="right", size="footnotesize", color="mutedtext")
-    c.text((3.1, ty - 0.25), "dominant A trait", pos="right", size="footnotesize", color="mutedtext")
+    vchrom(c, 1.0, ty - 0.8, ty + 0.8)
+    gene(c, 1.0, ty + 0.2, True, "A")
+    vchrom(c, 1.6, ty - 0.8, ty + 0.8)
+    gene(c, 1.6, ty + 0.2, False, "a", side="right")
+    c.text((2.35, ty + 0.4), "shows the", pos="right", size="footnotesize", color="mutedtext")
+    c.text((2.35, ty), "dominant A trait", pos="right", size="footnotesize", color="mutedtext")
 
-    # arrow down
-    c.arrow((1.4, ty - 1.1), (1.4, 3.1), color="ink", width=1.0)
-    c.text((1.75, 3.5), "a deletion", pos="right", size="footnotesize")
-    c.text((1.75, 3.15), "removes A", pos="right", size="footnotesize")
+    # the deletion
+    c.arrow((1.3, ty - 1.0), (1.3, 2.75), color="ink", width=1.0)
+    c.text((1.55, 3.55), "a deletion", pos="right", size="footnotesize")
+    c.text((1.55, 3.17), "removes A", pos="right", size="footnotesize")
 
-    # bottom row: deletion heterozygote
-    by = 1.6
-    gapped(c, 1.0, by, 0.8, -0.8, by + 0.2)
-    c.text((1.0, by + 0.2), "", pos="center", size="footnotesize")
-    vchrom(c, 1.8, by, 0.8, -0.8)
-    dot(c, 1.8, by + 0.2, False, "a")
-    c.text((3.1, by + 0.1), "shows the recessive", pos="right", size="footnotesize", color="mutedtext")
-    c.text((3.1, by - 0.25), "a trait: pseudodominance", pos="right", size="footnotesize", color="mutedtext")
+    # bottom row: the deletion heterozygote
+    by = 1.75
+    vchrom(c, 1.0, by - 0.8, by + 0.05)
+    vchrom(c, 1.0, by + 0.35, by + 0.8)
+    vchrom(c, 1.6, by - 0.8, by + 0.8)
+    gene(c, 1.6, by + 0.2, False, "a", side="right")
+    c.text((2.35, by + 0.4), "shows the recessive", pos="right", size="footnotesize", color="mutedtext")
+    c.text((2.35, by), "a trait: pseudodominance", pos="right", size="footnotesize", color="mutedtext")
 
-    # right: the pair in meiosis, with a deletion loop
-    px = 8.3
-    vchrom(c, px + 0.25, 3.0, 1.2, -1.2)          # normal chromosome
-    dot(c, px + 0.25, 3.0 + 0.3, False, "a")
-    gapped(c, px - 0.25, 3.0, 1.2, -1.2, 3.0 + 0.3)  # deleted chromosome
-    # the loop: the normal chromosome bulges out opposite the gap
-    c.spline([(px + 0.33, 3.0 + 0.44), (px + 0.72, 3.0 + 0.3), (px + 0.72, 3.0 + 0.16),
-              (px + 0.33, 3.0 + 0.04)], color="ink", width=1.0)
-    c.text((px + 0.95, 3.0 + 0.3), "deletion", pos="right", size="footnotesize")
-    c.text((px + 0.95, 3.0 - 0.02), "loop", pos="right", size="footnotesize")
-    c.text((px, 1.5), "pairing in meiosis", pos="below", size="footnotesize", color="mutedtext")
+    # right: the two chromosomes of the bottom row pair in meiosis; the normal one loops out over the gap
+    x, y = 8.6, 3.35
+    looped(c, x - 1.35, x - 0.13, x + 0.13, x + 1.35, y, 0.11, r=0.42)
+    c.circle((x, y + 1.47 * 0.42 + 0.25), 0.075, color="ink", width=1.0, fill="white")
+    c.text((x, y + 1.18), "a", pos="above", size="footnotesize", math=True)
+    for x0, x1 in ((x - 1.46, x - 0.14), (x + 0.14, x + 1.46)):
+        c.rounded_rect(x0, y - 0.42, x1, y - 0.2, HW, color="ink", width=1.0, fill="white")
+    c.text((x + 0.65, y + 0.62), "deletion", pos="right", size="footnotesize")
+    c.text((x + 0.65, y + 0.28), "loop", pos="right", size="footnotesize")
+    c.text((x, y - 0.6), "pairing in meiosis", pos="below", size="footnotesize", color="mutedtext")

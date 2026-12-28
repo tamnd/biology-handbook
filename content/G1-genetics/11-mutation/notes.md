@@ -20,7 +20,7 @@ The question of whether mutation is aimed was settled by Salvador Luria and Max 
 
 Measuring the rate came in stages. J. B. S. Haldane, in 1935, estimated the human haemophilia mutation rate from the balance of selective loss against fresh supply, inferring a rate he never saw directly [@haldane1935]. Decades of such per-locus estimates were gathered and compared across organisms by John Drake and colleagues, who found the rate per genome nearly constant across microbes [@drake1998]. Michael Nachman and Susan Crowell put the human per-base rate near $2.5 \times 10^{-8}$ from human and chimpanzee DNA [@nachman2000].
 
-The father's age was known to matter long before its cause was clear. James Crow drew together the evidence that many dominant mutations rise in frequency with the father's age [@crow2000]. In 2012 Augustine Kong and colleagues read whole genomes of Icelandic families and measured the effect directly [@kong2012]. Most new point mutations come from the father, and their number rises by about two for each year of his age.
+The father's age was known to matter long before its cause was clear. James Crow drew together the evidence that many dominant mutations rise in frequency with the father's age [@crow2000]. In 2012 Augustine Kong and colleagues read whole genomes of Icelandic families and measured the effect directly [@kong2012]. Most new point mutations come from the father, and their number rises by about two for each year of his age. In 2017 Hákon Jónsson and colleagues read 1,548 families and could measure the mother's part as well. They found 0.37 more for each year of her age, against 1.51 for each year of his [@jonsson2017].
 
 Sydney Brenner chose the worm *Caenorhabditis elegans*, and his 1974 screen for movement mutants showed how mutation could be harnessed as a tool [@brenner1974]. It turned an undirected process into a way to name the genes behind a behaviour.
 
@@ -46,4 +46,5 @@ A clear modern account of mutation, mutation rates, the fluctuation test and gen
 - Nachman and Crowell, on the mutation rate per base in humans (2000), the per-base rate [@nachman2000].
 - Crow, on the origins and consequences of the father's age (2000), the paternal-age effect [@crow2000].
 - Kong and others, on the rate of de novo mutations and the father's age (2012), measured directly from genomes [@kong2012].
+- Jónsson and others, on the influence of both parents on new mutations in 1,548 families from Iceland (2017) [@jonsson2017].
 - Brenner, on the genetics of *Caenorhabditis elegans* (1974), the worm screen [@brenner1974].

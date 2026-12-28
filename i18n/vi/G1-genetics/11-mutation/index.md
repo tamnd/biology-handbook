@@ -1,7 +1,7 @@
 ---
 title: Đột biến
 source: content/G1-genetics/11-mutation/index.md
-source_hash: 47691f93
+source_hash: 307c1a3b
 translator: agent:g1-c1-11
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Hãy trả lời năm câu hỏi này trước. Nếu một câu trả lời ch�
 
 Đường đi qua chương nằm trong @fig:g1-11-chapter-map. Nó bắt đầu từ chính thay đổi và điều nó làm với một allele. Rồi nó dẹp bỏ câu hỏi về hướng: nhu cầu có lái đột biến không? Giải quyết xong điều đó, nó quay sang hai kĩ năng định lượng của chương, đọc một đường liều-đáp và đo một tần số, và kết thúc bằng công cụ đưa đột biến vào việc.
 
-::: figure fig:g1-11-chapter-map {fig=g1-11-chapter-map width=0.9 alt="Một con đường với sáu điểm dừng, trái sang phải, mỗi điểm có một biểu tượng nhỏ và một nhãn ngắn. Allele mới đến từ đâu: một sợi DNA với một chữ cái bị đổi. Đột biến không nhắm hướng: hai mũi tên, một ghi nhu cầu bị gạch chéo, một ghi may rủi được giữ lại. Muller và tia X: một chùm tia bắn vào một con ruồi. Đo tần số: một phân số nhỏ viết trên một số đếm lớn. Tuổi của cha: một đường tăng theo số năm. Sàng lọc đột biến: một tấm lưới gom những con ruồi trông khác thường. Điểm dừng cuối nằm hơi thấp hơn đường."}
+::: figure fig:g1-11-chapter-map {fig=g1-11-chapter-map width=0.9 alt="Một con đường với sáu điểm dừng, trái sang phải, mỗi điểm có một biểu tượng nhỏ và một nhãn ngắn. Allele mới đến từ đâu: một sợi DNA với một chữ cái bị đổi. Đột biến không nhắm hướng: hai mũi tên, một ghi nhu cầu bị gạch chéo, một ghi may rủi được giữ lại. Muller và tia X: một chùm tia bắn vào một con ruồi. Đo tần số: một phân số nhỏ viết trên một số đếm lớn. Tuổi của cha: một đường tăng theo số năm. Sàng lọc đột biến: hai con giun cuộn phía trên một đường lượn sóng. Điểm dừng cuối nằm hơi thấp hơn đường."}
 Sáu điểm dừng. Hai điểm đầu nói về một đột biến là gì và nó có nhắm hướng không. Hai điểm giữa là các kĩ năng: đọc một đường liều-đáp, và đo một tần số. Hai điểm cuối theo tần số vào con người rồi vào phòng thí nghiệm.
 :::
 

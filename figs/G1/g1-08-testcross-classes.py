@@ -43,9 +43,9 @@ def testcross_classes(c):
             c.text((x, Y0 - 0.18 - 0.3 * k), line, pos="below", size="footnotesize")
         c.text((x, py(n) + 0.12), str(n), pos="above", size="footnotesize", color="mutedtext")
 
-    c.text((2.35, py(455)), "parental", pos="center", size="footnotesize")
-    c.brace((7.3, py(130)), (4.8, py(130)), color="accent")
-    c.text((6.05, py(210)), "recombinants", pos="center", size="footnotesize", color="accent")
-    c.text((6.05, py(170)), "180 of 1000, RF 18 per cent", pos="center", size="footnotesize", color="accent")
+    c.text((2.35, py(485)), "parental", pos="center", size="footnotesize")
+    c.brace((7.3, py(150)), (4.8, py(150)), color="accent")
+    c.text((6.05, py(232)), "recombinants", pos="center", size="footnotesize", color="accent")
+    c.text((6.05, py(190)), "180 of 1000, RF 18 per cent", pos="center", size="footnotesize", color="accent")
     c.text((4.2, py(500) + 0.2), "a worked illustration, not a real count", pos="right",
            size="footnotesize", color="mutedtext")

@@ -18,7 +18,7 @@ def pleiotropy(c):
     gx, gy = 1.6, 3.0
     tag(c, gx, gy, s=0.42)
     c.text((gx, gy - 0.9), "one gene", pos="center", size="footnotesize")
-    ys = [5.0, 3.0, 1.0]
+    ys = [4.4, 3.0, 1.6]
     for y, label in zip(ys, EFFECTS):
         c.arrow((gx + 0.7, gy), (5.0, y), color="muted", width=0.9)
-        c.text((5.3, y), label, pos="left", size="footnotesize", color="mutedtext")
+        c.text((5.1, y), label, pos="right", size="footnotesize", color="mutedtext")

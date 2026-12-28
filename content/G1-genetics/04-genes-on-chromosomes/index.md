@@ -2,7 +2,7 @@
 title: Genes on chromosomes
 ---
 
-::: figure fig:g1-04-opening-plate {fig=g1-04-opening-plate width=1 alt="A crowd of fruit flies drawn from above. Most of them, scattered across the picture, have dark filled eyes and stand for red-eyed flies. One fly near the lower left has open, unfilled eyes and stands for the single white-eyed male. An arrow points to it, labelled white-eyed male, 1910. A male glyph, a circle with an arrow, sits beside that fly. A line of small text reads: one white eye among thousands of red."}
+::: figure fig:g1-04-opening-plate {fig=g1-04-opening-plate width=1 alt="A crowd of fruit flies drawn from above. Most of them, scattered across the picture, have dark filled eyes and stand for red-eyed flies. One fly near the bottom has open, unfilled eyes and stands for the single white-eyed male. An arrow points to it, labelled white-eyed male, 1910. A male glyph, a circle with an arrow, sits beside that fly. A line of small text reads: one white eye among thousands of red."}
 Morgan's fruit flies in 1910. In a bottle of red-eyed flies a single male turned up with white eyes. The way that one odd fly passed its white eyes to its grandchildren tied a single gene to a single chromosome, and turned Mendel's hidden factors into things you can see down a microscope [@morgan1910].
 :::
 

@@ -37,11 +37,11 @@ def meiotic_drive(c):
     parent(2.7, 4.3, "a fair split", [DARK, DARK, PALE, PALE])
     c.text((2.7, 2.2), "two dark : two pale", pos="below", size="footnotesize", color="mutedtext")
 
-    c.segment((5.3, 1.0), (5.3, 5.2), color="light", width=0.8)
+    c.segment((5.3, 1.65), (5.3, 5.2), color="light", width=0.8)
 
     parent(7.9, 4.3, "meiotic drive", [DARK, DARK, DARK, DARK])
     c.text((7.9, 2.2), "almost all dark", pos="below", size="footnotesize", color="mutedtext")
 
-    c.text((5.3, 0.6), "a driving allele reaches far more than half of the sex cells,", pos="center",
+    c.text((5.3, 1.25), "a driving allele reaches far more than half of the sex cells,", pos="center",
            size="footnotesize")
-    c.text((5.3, 0.2), "so the coin is no longer fair", pos="center", size="footnotesize")
+    c.text((5.3, 0.85), "so the coin is no longer fair", pos="center", size="footnotesize")
