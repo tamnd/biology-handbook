@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F3-organic-chemistry-for-biology/12-carbon-beside-a-carbonyl/summary.md
-source_hash: 4c52ef9e
+source_hash: 9978cc8b
 translator: agent:f3-ch12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ reviewed_by: ""
 
 @fig:f3-12-summary đặt carbon alpha, enol và enolate, mối nối và vết cắt aldol, và thioester trên một bức tranh.
 
-::: figure fig:f3-12-summary {fig=f3-12-summary width=0.97 alt="Ba khung. Khung trái cho thấy một carbonyl với carbon alpha của nó; một base nhấc hydrogen alpha để cho một enolate, carbon alpha của nó đánh dấu là nucleophile. Khung giữa cho thấy phản ứng aldol như một mũi tên thuận nối hai carbon với một liên kết mới và một O H, và phản ứng retro-aldol như một mũi tên ngược cắt một đường sáu carbon thành hai mảnh ba carbon. Khung phải cho thấy acetyl-CoA, một đơn vị hai carbon trên một khối coenzyme A nối bởi một liên kết thioester, chạy một phản ứng ngưng tụ Claisen để nối carbon với carbon. Một chú thích đọc rằng hãy biến một carbon kề một carbonyl thành một nucleophile, rồi cộng nó vào một carbon khác."}
+::: figure fig:f3-12-summary {fig=f3-12-summary width=0.97 alt="Ba khung. Khung trái cho thấy một carbonyl với carbon alpha của nó; một base nhấc hydrogen alpha để cho một enolate, carbon alpha của nó mang một cặp electron riêng màu nhấn; tiêu đề viết tạo tác nhân ái nhân. Khung giữa cho thấy hai mảnh ba carbon ở trên và một đường sáu carbon ở dưới: một mũi tên xuống, phản ứng aldol, nối chúng bằng một liên kết mới, được khoanh tròn, và một mũi tên lên, phản ứng retro-aldol, cắt đường thành hai mảnh. Khung phải cho thấy hai acetyl-CoA, mỗi phân tử là một đơn vị hai carbon nối với S CoA, chạy một phản ứng ngưng tụ Claisen thành một mạch bốn carbon; một ghi chú viết nối carbon với carbon."}
 Cả chương trong một bức tranh. Một base biến carbon alpha thành một nucleophile, dưới dạng một enol hoặc một enolate. Carbon đó cộng vào một carbonyl thứ hai trong phản ứng aldol, và vết cắt ngược là phản ứng retro-aldol tách một đường. Với một nhóm rời đi trên carbonyl, mối nối là phản ứng ngưng tụ Claisen, mà thioester acetyl-CoA chạy để dựng các chất béo và nuôi chu trình acid citric.
 :::
 

@@ -1,62 +1,85 @@
-"""Helpers shared by the figures of F3, Chapter 12, "Carbon beside a carbonyl"."""
+"""Helpers of the figures of F3, Chapter 12, "Enols, enolates and the carbon-carbon bond"."""
 
-import math
-
-CODE = "F3"
-
-TEXT_BLOCK = 5.35          # inches, the width of the text block (docs/figures.md)
+import numpy as np
+from _f3_kit import Mol, ball, push
+from bhb.figlib import BACK, tint
 
 
-def w(frac: float) -> float:
-    """The print width in inches for a figure block of `width=frac`, a little under the block so the labels keep
-    their size (F007)."""
-    return round(frac * TEXT_BLOCK - 0.06, 2)
+def ringed(c, m, p, q, r=0.13):
+    """A round mark about the bond from p to q."""
+    c.circle(m.mid(p, q), r, color="accent", fill=tint("accent", 0.85), width=0.9, layer=BACK)
 
 
-def lone_pair(c, centre, angle_deg, dist=0.22, sep=0.07, color="ink", r=1.3):
-    """Two small dots standing for a lone pair of electrons, placed off an atom in the given direction."""
-    a = math.radians(angle_deg)
-    bx = centre[0] + dist * math.cos(a)
-    by = centre[1] + dist * math.sin(a)
-    px, py = -math.sin(a), math.cos(a)
-    c.point((bx + sep * px, by + sep * py), color=color, r=r)
-    c.point((bx - sep * px, by - sep * py), color=color, r=r)
+def coa(c, s, left=False, color="ink"):
+    """The block of coenzyme A at the right (or the left) of a sulfur atom at s."""
+    d = -1 if left else 1
+    c.segment((s[0] + 0.07 * d, s[1]), (s[0] + 0.14 * d, s[1]), width=1.2, color=color)
+    x0, x1 = sorted((s[0] + 0.14 * d, s[0] + 0.5 * d))
+    c.rounded_rect(x0, s[1] - 0.115, x1, s[1] + 0.115, 0.06, fill=tint("dna", 0.8), color="ink", width=0.9)
+    c.text(((x0 + x1) / 2, s[1]), "CoA", pos="center")
 
 
-def push(c, start, mid, end, color="accent", width=0.9):
-    """A full-headed curved electron-pushing arrow through three points, with the head at the end."""
-    c.spline([start, mid, end], color=color, width=width, arrow="->")
+def phosphate(c, m, *names):
+    """A phosphate group as a ball at the atoms with these names."""
+    for n in names:
+        ball(c, m[n], 0.085, "P", "energy", 0.6)
 
 
-def double_bond(c, p, q, offset=0.05, color="ink", width=0.9):
-    """Two parallel lines for a double bond between p and q."""
-    dx, dy = q[0] - p[0], q[1] - p[1]
-    length = math.hypot(dx, dy) or 1.0
-    px, py = -dy / length * offset, dx / length * offset
-    c.segment((p[0] + px, p[1] + py), (q[0] + px, q[1] + py), color=color, width=width)
-    c.segment((p[0] - px, p[1] - py), (q[0] - px, q[1] - py), color=color, width=width)
+TOP = "C1 0,0; O1:O C1 0; CP1 O1 0; C2 C1 270; "
+TAIL = "C5 C4 270; O5:OH C5 0; C6 C5 270; O6:O C6 0; CP6 O6 0"
 
 
-def carbonyl(c, cx, cy, length=0.5, color="ink", clabel=r"\mathrm{C}", oxlabel=r"\mathrm{O}",
-             delta=False, lone=True):
-    """A carbonyl group drawn across the page: the carbon at (cx, cy), the oxygen `length` to the right, joined by a
-    double bond. With delta=True the carbon gets a delta plus and the oxygen a delta minus, both in the accent."""
-    c.label((cx, cy), clabel, pos="center", size="small", color=color)
-    ox = cx + length
-    double_bond(c, (cx + 0.17, cy), (ox - 0.17, cy), color=color, width=0.9)
-    c.label((ox, cy), oxlabel, pos="center", size="small", color=color)
-    if lone:
-        lone_pair(c, (ox, cy + 0.2), 90, dist=0.1, color=color)
-        lone_pair(c, (ox + 0.19, cy), 0, dist=0.1, color=color)
-    if delta:
-        c.label((cx - 0.02, cy - 0.33), r"\delta^+", pos="center", size="footnotesize", color="accent")
-        c.label((ox + 0.02, cy - 0.33), r"\delta^-", pos="center", size="footnotesize", color="accent")
-    return (cx, cy), (ox, cy)
+def bisphosphate(c, at, b=0.27, o4="OH", h4=False, far=1.0):
+    """Fructose 1,6-bisphosphate as an open chain that stands upright, with carbon one at the top."""
+    m = Mol(c, at, TOP + f"O2:O C2 0 =; C3 C2 270; O3:HO C3 180; C4 C3 270; O4:{'O' if h4 else o4} C4 0 - {far}; "
+            + ("HX:H O4 0; " if h4 else "") + TAIL, b=b, width=1.1, hi="O4 C4-O4" + (" HX O4-HX" if h4 else ""))
+    phosphate(c, m, "CP1", "CP6")
+    return m
 
 
-def alpha_carbon(c, ax, ay, color="ink", label=r"\mathrm{C}", alpha=True):
-    """An alpha carbon drawn at (ax, ay), with a small Greek alpha above it when alpha=True."""
-    c.label((ax, ay), label, pos="center", size="small", color=color)
-    if alpha:
-        c.label((ax, ay + 0.3), r"\alpha", pos="center", size="footnotesize", color="accent")
-    return (ax, ay)
+def enediol(c, at, b=0.27, far=1.0):
+    """The enolate that is the top half of the cut sugar."""
+    m = Mol(c, at, TOP + f"O2:O- C2 0 - {far}; C3 C2 270 =; O3:HO C3 210; H3:H C3 330", b=b, width=1.1, hi="O2 C2-O2")
+    phosphate(c, m, "CP1")
+    return m
+
+
+def dhap(c, at, b=0.27, **kw):
+    m = Mol(c, at, TOP + "O2:O C2 0 =; C3 C2 270; O3:OH C3 0", b=b, width=1.1, **kw)
+    phosphate(c, m, "CP1")
+    return m
+
+
+def triose(c, at, b=0.27, **kw):
+    """Glyceraldehyde 3-phosphate, upright; its carbons have the numbers of the hexose, 4 to 6."""
+    m = Mol(c, at, "C4 0,0; O4:O C4 30 =; H4:H C4 150; " + TAIL, b=b, width=1.1, **kw)
+    phosphate(c, m, "CP6")
+    return m
+
+
+def beads(c, x, y, n, d=0.2, r=0.055, ends="", hot=(), start=0):
+    """A row of n carbon atoms as balls, with a phosphate at the ends that `ends` names (l, r)."""
+    pts = [(x + d * i, y) for i in range(n)]
+    if "l" in ends:
+        c.segment((x - d, y), pts[0], width=1.2)
+    if "r" in ends:
+        c.segment(pts[-1], (pts[-1][0] + d, y), width=1.2)
+    c.segment(pts[0], pts[-1], width=1.2)
+    for i, p in enumerate(pts):
+        c.circle(p, r, fill="accent" if i in hot else tint("ink", 0.45), color="ink", width=0.8)
+    if "l" in ends:
+        ball(c, (x - d, y), 0.085, "P", "energy", 0.6)
+    if "r" in ends:
+        ball(c, (pts[-1][0] + d, y), 0.085, "P", "energy", 0.6)
+    return pts
+
+
+def takes(c, m, h, a, at, turn, up=0.05, bend=0.08):
+    """A base at the place `at` takes the hydrogen h from the atom a of m: two arrows."""
+    n = Mol(c, at, "D1:B 0,0", base="dna")
+    q = n.lone("D1", turn, color="accent")
+    d = m[h] - q
+    push(c, q + 0.05 * d / np.linalg.norm(d), m[h] - 0.1 * d / np.linalg.norm(d), bend=bend)
+    v = m[h] - m[a]
+    v = np.array([-v[1], v[0]]) / np.linalg.norm(v) * (1 if up > 0 else -1)
+    push(c, m.mid(a, h, 0.58) + 0.045 * v, m[a] + 0.115 * v + 0.0 * d, bend=0.09 if up > 0 else -0.09)

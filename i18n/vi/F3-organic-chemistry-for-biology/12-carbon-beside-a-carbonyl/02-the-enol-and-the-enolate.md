@@ -1,7 +1,7 @@
 ---
 title: Enol và enolate
 source: content/F3-organic-chemistry-for-biology/12-carbon-beside-a-carbonyl/02-the-enol-and-the-enolate.md
-source_hash: c15c3940
+source_hash: 885bd351
 translator: agent:f3-ch12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Hãy khởi từ dạng thường ngày, dạng có nhóm carbonyl và các hydr
 
 Dạng keto và dạng enol không phải là hai phân tử khác nhau mà bạn có thể đóng chai tách riêng. Chúng là một chất duy nhất chập chờn giữa hai hình dạng, như @fig:f3-12-keto-enol cho thấy. Với một ketone trơn như acetone thì enol là một phần rất nhỏ của hỗn hợp, ít hơn một phân tử trên một triệu ở bất kỳ thời điểm nào [@mcmurry2023]. Với pentane-2,4-dione, có một carbonyl ở mỗi phía để làm vững liên kết đôi, enol chiếm phần lớn hỗn hợp [@clayden2012]. Dù theo cách nào, enol luôn ở đó, và nó là dạng phản ứng.
 
-::: figure fig:f3-12-keto-enol {fig=f3-12-keto-enol width=0.9 alt="Một hợp chất carbonyl vẽ ở hai dạng nối với nhau bằng một mũi tên cân bằng hai đầu. Bên trái, dạng keto: một carbon carbonyl nối đôi với oxygen, với một carbon alpha mang một hydrogen được tô màu. Các mũi tên cong cho thấy hydrogen alpha rời carbon và một liên kết mới hình thành tới oxygen, và liên kết đôi chuyển từ carbon-oxygen sang carbon-carbon. Bên phải, dạng enol: một liên kết đôi carbon-carbon với một nhóm O H trên carbon carbonyl trước đó. Một nhãn dưới bên trái viết dạng keto, phổ biến, và dưới bên phải viết dạng enol, lượng vết phản ứng. Một ghi chú viết một hydrogen alpha chuyển từ carbon sang oxygen."}
+::: figure fig:f3-12-keto-enol {fig=f3-12-keto-enol width=0.9 alt="Một hợp chất carbonyl vẽ ở hai dạng nối với nhau bằng một mũi tên cân bằng hai đầu. Bên trái, dạng keto: một carbon carbonyl nối đôi với oxygen, với một carbon alpha mang một hydrogen được tô màu. Ba mũi tên cong cho thấy một cặp electron riêng của oxygen nhận hydrogen alpha, cặp electron của liên kết carbon-hydrogen tạo liên kết đôi carbon-carbon, và cặp electron của liên kết đôi carbonyl đi lên oxygen. Bên phải, dạng enol: một liên kết đôi carbon-carbon với một nhóm O H trên carbon carbonyl trước đó. Một nhãn dưới bên trái viết dạng keto, phổ biến, và dưới bên phải viết dạng enol, lượng vết phản ứng. Một ghi chú viết một hydrogen alpha chuyển từ carbon sang oxygen."}
 Hiện tượng hỗ biến keto-enol. Một hydrogen alpha chuyển từ carbon alpha sang oxygen. Liên kết đôi carbonyl trượt thành một liên kết đôi carbon-carbon, và một $\mathrm{-OH}$ xuất hiện. Dạng keto phổ biến, enol là một lượng vết phản ứng, và hai dạng trao đổi nhanh.
 :::
 
@@ -32,7 +32,7 @@ Enol cho thấy proton lỏng lẻo đi đâu. Giờ hãy lấy proton đi hẳn
 
 @fig:f3-12-enolate vẽ enolate dưới dạng hai cấu trúc cộng hưởng của nó. Cấu trúc trên giấy mang điện tích trên oxygen là cấu trúc vững hơn trong hai cấu trúc, nên enolate trông giống một oxygen âm nhất. Tuy nhiên, các phản ứng của chương này xoay quanh cấu trúc kia, cấu trúc có cặp electron trên carbon. Đó là cấu trúc mà trong đó carbon alpha là một [[nucleophile]], một carbon giàu electron có thể vươn ra và tạo một liên kết mới.
 
-::: figure fig:f3-12-enolate {fig=f3-12-enolate width=0.95 alt="Enolate vẽ dưới dạng hai cấu trúc cộng hưởng nối với nhau bằng một mũi tên cộng hưởng, bên trong dấu ngoặc vuông. Bên trái, cấu trúc carbanion: một carbon carbonyl vẫn nối đôi với oxygen, với carbon alpha mang một cặp electron riêng và một điện tích âm, đánh dấu bằng màu nhấn. Bên phải, cấu trúc oxyanion: một liên kết đôi carbon-carbon với oxygen mang ba cặp electron riêng và điện tích âm. Một mũi tên cong trên cấu trúc bên trái cho thấy cặp electron trên carbon trượt vào liên kết carbon-carbon và liên kết đôi carbonyl nâng lên oxygen, cho ra cấu trúc bên phải. Bên dưới, một bức vẽ pha trộn duy nhất cho thấy điện tích trải trên cả carbon alpha lẫn oxygen, với carbon alpha được đánh dấu là tác nhân ái nhân. Một ghi chú viết điện tích nằm chủ yếu trên oxygen, nhưng carbon là tác nhân ái nhân."}
+::: figure fig:f3-12-enolate {fig=f3-12-enolate width=0.95 alt="Enolate vẽ dưới dạng hai cấu trúc cộng hưởng nối với nhau bằng một mũi tên cộng hưởng, bên trong dấu ngoặc vuông. Bên trái, cấu trúc carbanion: một carbon carbonyl vẫn nối đôi với oxygen, với carbon alpha mang một cặp electron riêng và một điện tích âm, đánh dấu bằng màu nhấn. Bên phải, cấu trúc oxyanion: một liên kết đôi carbon-carbon với oxygen mang ba cặp electron riêng và điện tích âm. Một mũi tên cong trên cấu trúc bên trái cho thấy cặp electron trên carbon trượt vào liên kết carbon-carbon và liên kết đôi carbonyl nâng lên oxygen, cho ra cấu trúc bên phải. Bên dưới, một bức vẽ pha trộn duy nhất với hai liên kết đôi một phần, tô màu nhạt, cho thấy điện tích trải trên cả carbon alpha lẫn oxygen, với oxygen được ghi là phần lớn điện tích và carbon alpha được ghi là tác nhân ái nhân. Một ghi chú viết điện tích nằm chủ yếu trên oxygen, nhưng carbon là tác nhân ái nhân."}
 Enolate và hai cấu trúc cộng hưởng của nó. Điện tích được chia sẻ giữa carbon alpha và oxygen. Oxygen giữ phần lớn nó, nên enolate vững, nhưng carbon alpha giữ đủ để hoạt động như một tác nhân ái nhân. Sự chia tách này, một anion vững với một carbon có tính ái nhân, là động cơ của chương.
 :::
 

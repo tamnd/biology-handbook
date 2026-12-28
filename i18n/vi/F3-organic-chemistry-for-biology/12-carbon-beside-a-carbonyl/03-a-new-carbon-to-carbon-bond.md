@@ -1,7 +1,7 @@
 ---
 title: Một liên kết carbon-carbon mới
 source: content/F3-organic-chemistry-for-biology/12-carbon-beside-a-carbonyl/03-a-new-carbon-to-carbon-bond.md
-source_hash: 4ffff750
+source_hash: d6971823
 translator: agent:f3-ch12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Sản phẩm của phản ứng Wurtz cho thấy khuôn mẫu. Carbon alpha củ
 3. Trong cùng bước, liên kết đôi carbon-oxygen của phân tử nhận nâng lên oxygen của nó, oxygen này thành một alkoxide. Carbon nhận giờ tứ diện và mang liên kết mới.
 4. Alkoxide nhận một proton từ nước gần đó. Nó thành một nhóm $\mathrm{-OH}$ trung hòa. Sản phẩm là một hợp chất carbonyl beta-hydroxy, nối bằng một liên kết carbon-carbon mới.
 
-::: figure fig:f3-12-aldol-strip {fig=f3-12-aldol-strip width=1 panels=4 alt="Bốn ô, từ trái sang phải, với các bước được đánh số. Ô một: một base, vẽ là B với một cặp electron riêng, nhấc một hydrogen khỏi carbon alpha của một hợp chất carbonyl, với một mũi tên cong từ liên kết carbon alpha-hydrogen tới base. Ô hai: enolate tạo ra, carbon alpha của nó mang một cặp electron riêng tô bằng màu nhấn, với một hợp chất carbonyl thứ hai vẽ ở bên phải, carbon carbonyl của nó đánh dấu delta cộng; một mũi tên cong chạy từ carbon alpha tới carbon carbonyl đó. Ô ba: liên kết carbon-carbon mới vẽ giữa hai carbon, và một mũi tên cong thứ hai nâng liên kết đôi carbon-oxygen của phân tử nhận lên oxygen của nó, oxygen này giờ mang một điện tích âm, một alkoxide. Ô bốn: sản phẩm trung hòa, một mạch với carbonyl thứ nhất giữ ở một đầu và một nhóm O H mới trên carbon kế tiếp, ghi là một carbonyl beta-hydroxy; liên kết mới được khoanh tròn. Một ghi chú viết carbon alpha của một phân tử nối với carbon carbonyl của phân tử kia."}
+::: figure fig:f3-12-aldol-strip {fig=f3-12-aldol-strip width=1 panels=4 alt="Bốn ô xếp thành hai hàng, mỗi hàng hai ô, với các bước được đánh chữ cái. Ô một: một base, vẽ là B với một cặp electron riêng, nhấc một hydrogen khỏi carbon alpha của một hợp chất carbonyl, với một mũi tên cong từ cặp electron riêng của base tới hydrogen và một mũi tên thứ hai từ liên kết carbon-hydrogen lên carbon alpha. Ô hai: enolate tạo ra, carbon alpha của nó mang một cặp electron riêng tô bằng màu nhấn, với một hợp chất carbonyl thứ hai vẽ ở bên phải, carbon carbonyl của nó đánh dấu delta cộng; một mũi tên cong chạy từ cặp electron riêng của carbon alpha tới carbon carbonyl đó, và một mũi tên cong thứ hai nâng cặp electron của liên kết đôi carbon-oxygen lên oxygen của nó. Ô ba: liên kết carbon-carbon mới vẽ giữa hai carbon và được khoanh tròn; oxygen giờ mang một điện tích âm, một alkoxide, và một mũi tên cong chạy từ cặp electron riêng của nó tới một proton. Ô bốn: sản phẩm trung hòa, một mạch với carbonyl thứ nhất giữ ở một đầu và một nhóm O H mới trên carbon kế tiếp, ghi là một carbonyl beta-hydroxy; liên kết mới được khoanh tròn. Một ghi chú viết carbon alpha của một phân tử nối với carbon carbonyl của phân tử kia."}
 Phản ứng aldol trong bốn bước. Một base tạo enolate; carbon alpha của enolate cộng vào carbon carbonyl của một phân tử thứ hai. Oxygen nhận cặp electron thành một alkoxide, và một proton đáp xuống để cho carbonyl beta-hydroxy. Liên kết được khoanh tròn là liên kết carbon-carbon mới.
 :::
 :::

@@ -1,61 +1,49 @@
-"""F3, Chapter 12, fig:summary. The chapter in one picture: the nucleophile, the join and cut, the thioester."""
+"""F3, Chapter 12, fig:f3-12-summary. The alpha carbon becomes a nucleophile, the aldol reaction joins and cuts, and the
+Claisen condensation joins two acetyl groups."""
 
-from _f3_12 import CODE, carbonyl, double_bond, lone_pair, push, w  # noqa: F401
-from bhb.figlib import figure
-
-ALT = ("Three panels. The left panel shows a carbonyl with its alpha carbon; a base lifts the alpha hydrogen to give"
-       " an enolate, whose alpha carbon is marked the nucleophile. The middle panel shows the aldol reaction as a"
-       " forward arrow joining two carbons with a new bond and an O H, and the retro-aldol as a backward arrow cutting"
-       " a six-carbon sugar into two three-carbon pieces. The right panel shows acetyl-CoA, a two-carbon unit on a"
-       " coenzyme A block joined by a thioester bond, running a Claisen condensation to join carbon to carbon. A"
-       " caption reads make a carbon beside a carbonyl a nucleophile, then add it to another carbon.")
+import numpy as np
+from _f3_12 import beads, takes
+from _f3_kit import CODE, Mol, inch, panels  # noqa: F401
+from bhb.figlib import BACK, figure, tint
 
 
-@figure("f3-12-summary", size=(w(0.97), 3.0), aspect="auto", alt=ALT)
+@figure("f3-12-summary", size=(5.13, 2.6),
+        alt="Three panels. The left panel shows a carbonyl with its alpha carbon; a base lifts the alpha hydrogen"
+            " to give an enolate, whose alpha carbon carries a lone pair in the accent colour; the title reads"
+            " make it a nucleophile. The middle panel shows two three-carbon pieces above and a six-carbon sugar"
+            " below: a downward arrow, the aldol reaction, joins them with a new bond, which is ringed, and an"
+            " upward arrow, the retro-aldol, cuts the sugar into the two pieces. The right panel shows two"
+            " acetyl-CoA, each a two-carbon unit joined to S CoA, running a Claisen condensation to a four-carbon"
+            " chain; a note reads joins carbon to carbon.")
 def summary(c):
-    c.path([(4.0, 0.4), (4.0, 2.7)], color="light", width=0.8)
-    c.path([(7.9, 0.4), (7.9, 2.7)], color="light", width=0.8)
+    inch(c)
+    def make(p):
+        m = Mol(p, (-0.36, 0.42), "C1:C 0,0; O1:O C1 90 =; C3 C1 210; C2:C C1 330; H1:H C2 30", b=0.32, width=1.2, hi="H1 C2-H1")
+        m.at = np.array([-0.36, 0.42])
+        takes(p, m, "H1", "C2", (0.6, 0.42), 180, bend=0.05)
+        p.arrow((0, 0.1), (0, -0.1), width=1.0)
+        m = Mol(p, (-0.2, -0.35), "C1:C 0,0; O1:O C1 90 =; C3 C1 210; C2:C C1 330", b=0.27, width=1.2, hi="C2")
+        m.lone("C2", 30, color="accent")
+        p.label(m["C2"] + (0.0, 0.15), "-", pos="center", color="accent")
+        p.text((0.0, -0.66), "the enolate", pos="center", color="muted")
 
-    # panel A: make the alpha carbon a nucleophile
-    c.text((2.0, 2.5), "make it a nucleophile", pos="center", size="footnotesize", color="ink")
-    c.label((1.3, 1.8), r"\mathrm{C}", pos="center", size="small", color="accent")
-    c.label((1.3, 2.1), r"\alpha", pos="center", size="footnotesize", color="accent")
-    c.segment((1.46, 1.8), (1.7, 1.8), color="ink", width=0.9)
-    carbonyl(c, 1.85, 1.8, length=0.5)
-    c.label((0.95, 1.5), r"\mathrm{B}", pos="center", size="footnotesize", color="accent")
-    push(c, (1.3, 1.6), (1.05, 1.55), (1.0, 1.4))
-    lone_pair(c, (1.3, 1.55), -90, dist=0.1, color="accent")
-    c.text((2.0, 0.9), "the enolate:", pos="center", size="footnotesize", color="ink")
-    c.text((2.0, 0.65), "the carbon is the nucleophile", pos="center", size="footnotesize", color="accent")
+    def both_ways(p):
+        beads(p, -0.6, 0.4, 3, 0.18, 0.055, "l")
+        beads(p, 0.24, 0.4, 3, 0.18, 0.055, "r")
+        p.arrow((-0.12, 0.2), (-0.12, -0.25), color="accent", width=1.2)
+        p.arrow((0.12, -0.25), (0.12, 0.2), width=1.2)
+        p.text((-0.18, -0.02), "aldol", pos="left", gap=0, color="accent")
+        p.text((0.18, -0.02), "retro-aldol", pos="right", gap=0)
+        p.circle((0, -0.45), 0.1, color="accent", fill=tint("accent", 0.85), width=0.9, layer=BACK)
+        beads(p, -0.5, -0.45, 6, 0.2, 0.055, "lr")
 
-    # panel B: join and cut
-    c.text((5.95, 2.5), "join and cut", pos="center", size="footnotesize", color="ink")
-    c.point((5.2, 1.95), color="ink", r=1.5)
-    c.segment((5.25, 1.95), (5.55, 1.95), color="ink", width=0.9)
-    c.point((5.6, 1.95), color="ink", r=1.5)
-    c.label((5.6, 2.2), r"\mathrm{OH}", pos="center", size="footnotesize", color="accent")
-    c.arrow((4.9, 1.6), (6.0, 1.6), color="ink", width=0.8)
-    c.text((5.45, 1.38), "aldol", pos="center", size="footnotesize", color="mutedtext")
-    c.label((5.0, 1.0), r"\mathrm{C_6}", pos="center", size="footnotesize", color="ink")
-    c.arrow((6.3, 1.0), (5.3, 1.0), color="ink", width=0.8)
-    c.text((5.75, 0.78), "retro-aldol", pos="center", size="footnotesize", color="mutedtext")
-    c.label((6.55, 1.0), r"\mathrm{C_3 + C_3}", pos="center", size="footnotesize", color="ink")
+    def claisen(p):
+        y = 0.4
+        for x in (-0.6, 0.22):
+            Mol(p, (x, y), "C1 0,0; O1:O C1 90 =; S1:SCoA C1 330; C2 C1 210", b=0.22, width=1.2)
+        p.label((-0.03, y + 0.08), "+", pos="center")
+        p.arrow((0, 0.12), (0, -0.1), width=1.0)
+        Mol(p, (0.1, -0.42), "C1 0,0; O1:O C1 90 =; S1:SCoA C1 330; C2 C1 210; C3 C2 150; O3:O C3 90 =; C4 C3 210", b=0.24, width=1.2, hi="C2-C3")
 
-    # panel C: the thioester and the Claisen
-    c.text((10.0, 2.5), "the thioester", pos="center", size="footnotesize", color="ink")
-    c.label((9.2, 1.9), r"\mathrm{CH_3}", pos="center", size="footnotesize", color="accent")
-    c.segment((9.46, 1.9), (9.66, 1.9), color="ink", width=0.9)
-    c.label((9.8, 1.9), r"\mathrm{C}", pos="center", size="footnotesize", color="ink")
-    double_bond(c, (9.8, 2.04), (9.8, 2.26), color="ink", width=0.8)
-    c.label((9.8, 2.38), r"\mathrm{O}", pos="center", size="footnotesize", color="ink")
-    c.segment((9.94, 1.9), (10.12, 1.9), color="ink", width=0.9)
-    c.label((10.26, 1.9), r"\mathrm{S}", pos="center", size="footnotesize", color="accent")
-    c.rounded_rect(10.5, 1.68, 11.3, 2.12, 0.1, color="ink", width=0.8, fill="light")
-    c.text((10.9, 1.9), "CoA", pos="center", size="footnotesize", color="ink")
-    c.segment((10.4, 1.9), (10.5, 1.9), color="ink", width=0.9)
-    c.text((10.0, 0.9), "a Claisen condensation", pos="center", size="footnotesize", color="ink")
-    c.text((10.0, 0.65), "joins carbon to carbon", pos="center", size="footnotesize", color="mutedtext")
-
-    # caption
-    c.text((5.95, 0.2), "make a carbon beside a carbonyl a nucleophile, then add it to another carbon",
-           pos="center", size="footnotesize", color="ink")
+    panels(c, [("make it a nucleophile", make, "a base lifts|the alpha H"), ("join and cut", both_ways, "the aldol reaction,|forward and back"),
+               ("the Claisen", claisen, "joins carbon|to carbon")], high=2.35, wide=[1.52, 1.86, 1.72], middle=0.07)
