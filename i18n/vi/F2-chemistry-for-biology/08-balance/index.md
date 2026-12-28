@@ -1,12 +1,12 @@
 ---
 title: Cân bằng
 source: content/F2-chemistry-for-biology/08-balance/index.md
-source_hash: 138b5211
+source_hash: 1b286f38
 translator: agent:f2-ch08
 reviewed_by: ""
 ---
 
-::: figure fig:f2-08-opening-plate {fig=f2-08-opening-plate width=1 alt="Một cây sồi lớn trên một khoảnh đất. Những mũi tên dày chỉ vào tán lá từ không khí, mỗi mũi tên ghi carbon dioxide. Một mũi tên mảnh chỉ lên từ rễ, ghi nước. Một mũi tên ngắn, mờ từ đất ghi chất khoáng, chỉ một vết. Một dấu ngoặc trên thân và tán ghi khối lượng khô của gỗ khoảng một nửa là carbon. Một khung nhỏ ở góc dưới bên trái cho thấy một cây liễu trong chậu trên một cái cân, với cây nặng hơn nhiều so với chút đất mà nó mọc lên trong đó."}
+::: figure fig:f2-08-opening-plate {fig=f2-08-opening-plate width=1 alt="Một cây sồi lớn trên một khoảnh đất. Những mũi tên dày chỉ vào tán lá từ không khí, mỗi mũi tên ghi carbon dioxide. Một mũi tên mảnh chỉ lên từ rễ, ghi nước. Một mũi tên ngắn, mờ từ đất ghi chất khoáng, chỉ một vết. Một dấu ngoặc trên thân và tán ghi khối lượng khô của gỗ khoảng một nửa là carbon. Một khung nhỏ ở góc dưới bên trái cho thấy một cây liễu trong chậu của nó, với hai ghi chú: cây nặng hơn, đất vẫn như cũ."}
 Khối lượng của một cây đến từ đâu. Gần như toàn bộ khối lượng khô của gỗ được dựng từ carbon dioxide lấy từ không khí và nước rút từ đất [@lamlom2003]. Các chất khoáng từ đất chỉ là một vết của khối lượng. Khung nhỏ cho thấy câu đố đã khởi đầu tất cả: một cái cây nặng lên trong khi chậu đất của nó không nhẹ đi.
 :::
 

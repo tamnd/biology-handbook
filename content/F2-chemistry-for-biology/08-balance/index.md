@@ -2,7 +2,7 @@
 title: Balance
 ---
 
-::: figure fig:f2-08-opening-plate {fig=f2-08-opening-plate width=1 alt="A large oak tree on a patch of ground. Thick arrows point into the leafy crown from the air, each labelled carbon dioxide. A thin arrow points up from the roots, labelled water. A short, faint arrow from the soil is labelled minerals, only a trace. A bracket over the trunk and crown is labelled the dry mass of the wood is about half carbon. A small panel at the bottom left shows a potted willow on a balance, with the tree much heavier than the little soil it grew in."}
+::: figure fig:f2-08-opening-plate {fig=f2-08-opening-plate width=1 alt="A large oak tree on a patch of ground. Thick arrows point into the leafy crown from the air, each labelled carbon dioxide. A thin arrow points up from the roots, labelled water. A short, faint arrow from the soil is labelled minerals, only a trace. A bracket over the trunk and crown is labelled the dry mass of the wood is about half carbon. A small panel at the bottom left shows a willow in its pot, with two notes: the tree is heavier, the soil is the same."}
 Where the mass of a tree comes from. Almost all the dry mass of the wood is built from carbon dioxide taken from the air and water drawn from the soil [@lamlom2003]. The minerals from the soil are only a trace of the mass. The small panel shows the puzzle that started it all: a tree that grew heavy while its pot of soil did not grow light.
 :::
 
