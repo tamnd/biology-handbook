@@ -9,7 +9,7 @@ reviewed_by: ""
 Mỗi ý tưởng dưới đây đều thường gặp, và mỗi cái có một hạt lý trong nó. Hãy nói trước điều gì sai, rồi đọc tiếp.
 
 ::: misconception mis:f1-11-ten-to-one (Vi khuẩn nhiều hơn tế bào của chính bạn mười trên một)
-Tỷ số thật là khoảng 1,3 trên một, gần bằng một, không phải mười trên một [@est:f1-11-ratio]. Con số mười trên một đến từ một ước tính duy nhất năm 1972 đặt khoảng $10^{14}$ vi khuẩn cạnh khoảng $10^{13}$ tế bào người, và nó được lặp suốt bốn mươi năm mà không có một lần đếm lại. Lần đếm cẩn thận năm 2016 đặt vi khuẩn ở khoảng $3.8 \times 10^{13}$ và tế bào của chính bạn ở khoảng $3.0 \times 10^{13}$. @sec:the-ten-to-one-story kể câu chuyện và @sec:the-ratio-is-about-one cho con số.
+Tỉ số thật là khoảng 1,3 trên một, gần bằng một, không phải mười trên một [@est:f1-11-ratio]. Con số mười trên một đến từ một ước tính duy nhất năm 1972 đặt khoảng $10^{14}$ vi khuẩn cạnh khoảng $10^{13}$ tế bào người, và nó được lặp suốt bốn mươi năm mà không có một lần đếm lại. Lần đếm cẩn thận năm 2016 đặt vi khuẩn ở khoảng $3.8 \times 10^{13}$ và tế bào của chính bạn ở khoảng $3.0 \times 10^{13}$. @sec:the-ten-to-one-story kể câu chuyện và @sec:the-ratio-is-about-one cho con số.
 :::
 
 ::: misconception mis:f1-11-microbiome-weight (Vi khuẩn trong ruột bạn nặng một hay hai kilôgam)
@@ -25,13 +25,13 @@ Hồng cầu là khoảng 84 phần trăm tế bào của bạn theo số lượ
 :::
 
 ::: misconception mis:f1-11-more-microbe (Theo số đếm tế bào bạn là vi khuẩn nhiều hơn là người, nên bạn phần lớn không phải chính mình)
-Theo số đếm tế bào bạn là khoảng nửa nửa, một tỷ số gần một, không phải phần lớn vi khuẩn [@est:f1-11-ratio]. Theo khối lượng bạn là người áp đảo: vi khuẩn của bạn nặng khoảng 0,2 kilôgam đối lại hàng chục kilôgam của chính bạn. Câu "vi khuẩn nhiều hơn là người" dựng trên tuyên bố mười trên một, và nó đổ cùng với tuyên bố đó. Bạn mang một cộng đồng hành khách lớn và có ích, nhưng theo bất cứ số đếm trung thực nào bạn phần lớn là chính mình. @sec:the-ratio-is-about-one cho tỷ số.
+Theo số đếm tế bào bạn là khoảng nửa nửa, một tỉ số gần một, không phải phần lớn vi khuẩn [@est:f1-11-ratio]. Theo khối lượng bạn là người áp đảo: vi khuẩn của bạn nặng khoảng 0,2 kilôgam đối lại hàng chục kilôgam của chính bạn. Câu "vi khuẩn nhiều hơn là người" dựng trên tuyên bố mười trên một, và nó đổ cùng với tuyên bố đó. Bạn mang một cộng đồng hành khách lớn và có ích, nhưng theo bất cứ số đếm trung thực nào bạn phần lớn là chính mình. @sec:the-ratio-is-about-one cho tỉ số.
 :::
 
 ::: misconception mis:f1-11-well-measured (Một con số lặp trong một trăm bài phải được đo tốt)
 Một số đếm trích dẫn không phải một phép đo. Tuyên bố mười trên một xuất hiện trong một trăm bài và sách giáo khoa, mỗi bài dẫn bài trước, nhưng cả chuỗi dựa trên một ước tính năm 1972 mà không ai kiểm lại suốt bốn mươi năm [@luckey1972; @savage1977]. Số lần một con số được lặp nói nó phổ biến thế nào, không nói nó đúng thế nào. Phép thử duy nhất là tìm nguồn gốc và đọc nó. @sec:the-ten-to-one-story lần theo dấu vết.
 :::
 
-::: misconception mis:f1-11-exact-count (Ta biết các lần đếm tới từng nghìn tỷ, như 37,2 nghìn tỷ tế bào)
-Các lần đếm tốt trong khoảng một hệ số hai, không hơn. Mỗi cái là một ước tính bao thư, một thể tích nhân một mật độ hay một tổng qua các mô, với mỗi số hạng biết trong khoảng một hệ số vài lần [@senderfuchs2016]. Nên các con số trung thực là khoảng 30 nghìn tỷ tế bào người và khoảng 38 nghìn tỷ vi khuẩn, không phải 30,0 và 37,2. Viết thêm chữ số đòi một độ chính xác mà phương pháp không có, đó là cảnh báo của Chương 2. @sec:counting-the-passengers cho thấy vì sao một số đếm dựng từ hai số hạng thô thì bản thân chỉ thô.
+::: misconception mis:f1-11-exact-count (Ta biết các lần đếm tới từng nghìn tỉ, như 37,2 nghìn tỉ tế bào)
+Các lần đếm tốt trong khoảng một hệ số hai, không hơn. Mỗi cái là một ước tính bao thư, một thể tích nhân một mật độ hay một tổng qua các mô, với mỗi số hạng biết trong khoảng một hệ số vài lần [@senderfuchs2016]. Nên các con số trung thực là khoảng 30 nghìn tỉ tế bào người và khoảng 38 nghìn tỉ vi khuẩn, không phải 30,0 và 37,2. Viết thêm chữ số đòi một độ chính xác mà phương pháp không có, đó là cảnh báo của Chương 2. @sec:counting-the-passengers cho thấy vì sao một số đếm dựng từ hai số hạng thô thì bản thân chỉ thô.
 :::

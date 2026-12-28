@@ -6,7 +6,7 @@ translator: agent:f1-ch05
 reviewed_by: ""
 ---
 
-- Một số đếm phân tử được đạt tới từ một đại lượng đo được qua mol. Số Avogadro, $\const{N_A}$, là tỷ giá trao đổi: một khối lượng cho mol qua khối lượng mol, và mol cho một số đếm (@sec:the-counting-bridge).
+- Một số đếm phân tử được đạt tới từ một đại lượng đo được qua mol. Số Avogadro, $\const{N_A}$, là tỉ giá trao đổi: một khối lượng cho mol qua khối lượng mol, và mol cho một số đếm (@sec:the-counting-bridge).
 - Một nồng độ là một số đếm chia sẻ trên một thể tích, nên [[molecules-per-cell|số phân tử mỗi tế bào]] của một chất là nồng độ của nó nhân thể tích tế bào nhân số Avogadro, $N = c \, V \, \const{N_A}$ (@def:f1-05-molecules-per-cell và @eq:f1-05-count). Quan hệ chạy cả hai chiều, nên một số đếm cho một nồng độ.
 - Ba thể tích tế bào đáng mang theo: một *E. coli* gần \qty{1}{fL}, một tế bào nấm men gần \qty{40}{fL}, và một tế bào người gần \qty{2000}{fL}, tức \qty{2}{pL}. Một micrômét khối đúng bằng một femtôlít (@eq:f1-05-femtolitre).
 - Quy tắc nanômôlan: một nanômôlan là khoảng một phân tử trong thể tích của một vi khuẩn (@est:f1-05-nanomolar). Một protein ở micrômôlan là khoảng sáu trăm bản trong một *E. coli* (@est:f1-05-micromolar), và một ion nhỏ ở vài trăm milimôlan là khoảng một trăm triệu (@est:f1-05-ions).

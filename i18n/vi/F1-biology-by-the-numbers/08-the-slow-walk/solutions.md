@@ -51,7 +51,7 @@ Vì khoảng cách vào theo một bình phương. Vi khuẩn chỉ rộng một
 :::
 
 ::: answer chk:f1-08-why-small
-Một tế bào được phục vụ qua bề mặt của nó, và nguồn cung phải tới bên trong bằng khuếch tán. Khi tế bào lớn lên, đường đi qua nó lớn lên, và thời gian khuếch tán tăng theo bình phương của đường đi. Nên giữa một tế bào lớn chờ lâu hơn nhiều so với bề mặt của nó, và nó chịu đói trong khi mép được nuôi đầy đủ. Tỷ số bề mặt trên thể tích cũng giảm khi tế bào lớn lên, nên cả hai hiệu ứng giới hạn một tế bào sống nhờ khuếch tán có thể lớn tới đâu.
+Một tế bào được phục vụ qua bề mặt của nó, và nguồn cung phải tới bên trong bằng khuếch tán. Khi tế bào lớn lên, đường đi qua nó lớn lên, và thời gian khuếch tán tăng theo bình phương của đường đi. Nên giữa một tế bào lớn chờ lâu hơn nhiều so với bề mặt của nó, và nó chịu đói trong khi mép được nuôi đầy đủ. Tỉ số bề mặt trên thể tích cũng giảm khi tế bào lớn lên, nên cả hai hiệu ứng giới hạn một tế bào sống nhờ khuếch tán có thể lớn tới đâu.
 :::
 
 ::: answer chk:f1-08-motor-vs-diffusion
@@ -101,7 +101,7 @@ Thời gian tăng theo bình phương của bề rộng.
 
 ::: solution exr:f1-08-crossing-time
 1. $t = x^2/(2D) = (\qty{10}{\micro m})^2 / (2 \times \qty{1000}{\micro m^2/s}) = \qty{100}{\micro m^2} / \qty{2000}{\micro m^2/s} = \qty{0.05}{s}$.
-2. Vi khuẩn, rộng \qty{1}{\micro m}, mất $\qty{1}{\micro m^2}/\qty{2000}{\micro m^2/s} = \qty{5e-4}{s}$. Tỷ số là $0.05/0.0005 = 100$. Mười lần bề rộng, một trăm lần thời gian.
+2. Vi khuẩn, rộng \qty{1}{\micro m}, mất $\qty{1}{\micro m^2}/\qty{2000}{\micro m^2/s} = \qty{5e-4}{s}$. Tỉ số là $0.05/0.0005 = 100$. Mười lần bề rộng, một trăm lần thời gian.
 :::
 
 ::: answer exr:f1-08-what-is-d
@@ -141,7 +141,7 @@ Thời gian tăng theo bình phương của bề rộng.
 ::: solution exr:f1-08-protein-in-cell
 1. $t = (\qty{20}{\micro m})^2 / (2 \times \qty{10}{\micro m^2/s}) = \qty{400}{\micro m^2} / \qty{20}{\micro m^2/s} = \qty{20}{s}$.
 2. $t = (\qty{20}{\micro m})^2 / (2 \times \qty{1000}{\micro m^2/s}) = \qty{400}{\micro m^2} / \qty{2000}{\micro m^2/s} = \qty{0.2}{s}$.
-3. Tỷ số là $20/0.2 = 100$. Protein chậm hơn vì hệ số khuếch tán của nó nhỏ hơn một trăm lần: nó lớn hơn một phân tử nhỏ, và đám đông của tế bào giữ nó lại.
+3. Tỉ số là $20/0.2 = 100$. Protein chậm hơn vì hệ số khuếch tán của nó nhỏ hơn một trăm lần: nó lớn hơn một phân tử nhỏ, và đám đông của tế bào giữ nó lại.
 :::
 
 ::: answer exr:f1-08-oxygen-tissue

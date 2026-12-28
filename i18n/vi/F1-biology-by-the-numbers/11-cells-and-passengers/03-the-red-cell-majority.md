@@ -6,7 +6,7 @@ translator: agent:f1-ch11
 reviewed_by: ""
 ---
 
-Đây là điều bất ngờ mà phần trước hứa, và lời đáp cho dự đoán đầu. Trong khoảng 30 nghìn tỷ tế bào của cơ thể bạn, khoảng 25 nghìn tỷ là hồng cầu. Đó là khoảng 84 phần trăm của mọi tế bào của bạn, hơn bốn trong năm [@senderfuchs2016]. Tế bào mà bạn dựng nên, xét thuần theo số lượng, là cái đĩa đỏ nhỏ chở ôxy, và gần như mọi thứ khác, mỗi sợi cơ, mỗi nơ-ron, mỗi tế bào của ruột và da và gan, chia nhau một tế bào còn lại trong sáu.
+Đây là điều bất ngờ mà phần trước hứa, và lời đáp cho dự đoán đầu. Trong khoảng 30 nghìn tỉ tế bào của cơ thể bạn, khoảng 25 nghìn tỉ là hồng cầu. Đó là khoảng 84 phần trăm của mọi tế bào của bạn, hơn bốn trong năm [@senderfuchs2016]. Tế bào mà bạn dựng nên, xét thuần theo số lượng, là cái đĩa đỏ nhỏ chở ôxy, và gần như mọi thứ khác, mỗi sợi cơ, mỗi nơ-ron, mỗi tế bào của ruột và da và gan, chia nhau một tế bào còn lại trong sáu.
 
 ::: estimate est:f1-11-red-share (Bao nhiêu phần tế bào của bạn là hồng cầu?)
 Một người đàn ông tham chiếu chứa tất cả khoảng $N = 3.0 \times 10^{13}$ tế bào, trong đó khoảng $N_\mathrm{red} = 2.5 \times 10^{13}$ là hồng cầu [@senderfuchs2016]. Phần hồng cầu là

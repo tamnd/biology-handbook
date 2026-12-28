@@ -91,7 +91,7 @@ Một số đếm một bản là chính xác vì một tế bào giữ một s�
 :::
 
 ::: answer chk:f1-05-recall
-1. Số đếm là nồng độ nhân thể tích nhân số Avogadro, $N = c \, V \, \const{N_A}$. Số Avogadro là tỷ giá trao đổi giữa một lượng tính bằng mol và một số đếm phân tử.
+1. Số đếm là nồng độ nhân thể tích nhân số Avogadro, $N = c \, V \, \const{N_A}$. Số Avogadro là tỉ giá trao đổi giữa một lượng tính bằng mol và một số đếm phân tử.
 2. Một nanômôlan là khoảng một phân tử trong thể tích của một vi khuẩn. Một protein ở \qty{1}{\micro M} trong một *E. coli* là khoảng sáu trăm bản, làm tròn thành khoảng một nghìn.
 3. Một *E. coli* là khoảng \qty{1}{fL}, một nấm men nảy chồi khoảng \qty{40}{fL}, và một tế bào người khoảng \qty{2000}{fL}, tức là \qty{2}{pL}.
 4. Vì một khối lập phương một micrômét mỗi cạnh có thể tích \qty{1e-15}{L}, và đó là một femtôlít.
