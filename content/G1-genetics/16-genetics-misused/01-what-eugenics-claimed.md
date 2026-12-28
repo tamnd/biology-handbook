@@ -20,7 +20,7 @@ The programme came in two forms, and it helps to keep them apart. One form tried
 **Negative eugenics** is the arm of eugenics that works to lower the number of children born to people judged to have undesired traits, by segregation, by bans on marriage, or by sterilisation. The sterilisation laws of @sec:sterilisation-in-the-united-states and @sec:germany-and-lysenko were negative eugenics put into law.
 :::
 
-::: figure fig:g1-16-two-arms {fig=g1-16-two-arms width=0.85 alt="A horizontal band of small plain figures stands for a population. From above, an upward arrow labelled positive eugenics points to a group of figures on the left, with the words encourage births. From below, a downward arrow labelled negative eugenics points to a group of figures on the right, with the words prevent births, and a smaller label, by sterilisation. A note reads: both assume the trait is inherited and worth changing by breeding."}
+::: figure fig:g1-16-two-arms {fig=g1-16-two-arms width=0.85 alt="A horizontal band of small plain figures stands for a population. Three figures on the left are shaded grey; above them an arrow points up, labelled positive eugenics, with the words encourage births. Three figures on the right are shaded red; below them an arrow points down, labelled negative eugenics, with the words prevent births (by sterilisation). A note reads: both assume the trait is inherited and worth changing by breeding."}
 The two arms of eugenics. Positive eugenics works to add births among those it favours; negative eugenics works to prevent births among those it rejects. Both rest on the same assumption, that the traits in question pass down by heredity and can be changed by controlling who has children.
 :::
 

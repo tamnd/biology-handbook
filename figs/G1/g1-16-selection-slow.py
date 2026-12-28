@@ -19,15 +19,17 @@ def fall(q0, t):
             " generation 100. A label on the lower curve reads starts at 1 in 100, halved only after 100 generations."
             " A note reads best case: every affected person prevented from having children.")
 def selection_slow(c):
-    c.axes(0, 100, 0, 0.1, xlabel="generations", ylabel="allele frequency q",
-           xticks=[0, 20, 40, 60, 80, 100], yticks=[0, 0.02, 0.04, 0.06, 0.08, 0.1])
+    # one unit is ten generations across and 0.02 of allele frequency up
+    c.axes(0, 10, 0, 5, xlabel="", ylabel="", xticks=[0, 2, 4, 6, 8, 10], yticks=[0, 1, 2, 3, 4, 5],
+           xticklabels=["0", "20", "40", "60", "80", "100"], yticklabels=["0", "0.02", "0.04", "0.06", "0.08", "0.1"])
+    c.text((5, -0.55), "generations", pos="below", size="footnotesize", color="mutedtext")
+    c.text((0.2, 5.4), "allele frequency", pos="right", size="footnotesize", color="mutedtext")
     gens = list(range(0, 101, 2))
-    upper = [(t, fall(0.1, t)) for t in gens]
-    lower = [(t, fall(0.01, t)) for t in gens]
-    c.spline(upper, color="ink", width=1.2)
-    c.spline(lower, color="accent", width=1.4)
-    c.text((46, 0.03), "starts at 1 in 10", pos="above", size="footnotesize", color="mutedtext")
-    c.text((60, 0.014), "starts at 1 in 100, halved only after 100 generations", pos="above",
-           size="footnotesize", color="accent")
-    c.text((50, 0.093), "best case: every affected person prevented from having children", pos="center",
-           size="footnotesize")
+    c.spline([(t / 10, 50 * fall(0.1, t)) for t in gens], color="ink", width=1.2)
+    c.spline([(t / 10, 50 * fall(0.01, t)) for t in gens], color="accent", width=1.4)
+    c.text((1.35, 2.6), "starts at 1 in 10", pos="right", size="footnotesize")
+    c.text((4.5, 2.1), "starts at 1 in 100, halved", pos="right", size="footnotesize", color="accent")
+    c.text((4.5, 1.7), "only after 100 generations", pos="right", size="footnotesize", color="accent")
+    c.segment((6.2, 1.45), (6.2, 50 * fall(0.01, 62) + 0.05), color="accent", width=0.6)
+    c.text((1.35, 4.4), "best case: every affected person prevented from having children", pos="right",
+           size="footnotesize", color="mutedtext")

@@ -70,10 +70,29 @@ def dot_grid(c, cx, cy, n=5, cell=0.26, ring=(2, 2), shaded=None, color="ink"):
                 c.point((x, y), color=tint("ink", 0.55), r=1.2)
 
 
-def gavel(c, x, y, s=0.5, color="ink"):
-    """A simple gavel: a cylindrical head on a handle, resting over a sound block."""
-    c.polygon([(x - 0.5 * s, y + 0.22 * s), (x + 0.1 * s, y + 0.22 * s),
-               (x + 0.1 * s, y + 0.5 * s), (x - 0.5 * s, y + 0.5 * s)],
+def gavel(c, x, y, s=1.0, color="ink"):
+    """A gavel over its sound block: a head across the end of a handle. (x, y) is the middle; s is the width."""
+    a = math.radians(-22)
+    d = (math.cos(a), math.sin(a))
+    n = (-d[1], d[0])
+    hx, hy = x - 0.22 * s, y + 0.16 * s
+
+    def at(u, v):
+        return (hx + u * s * d[0] + v * s * n[0], hy + u * s * d[1] + v * s * n[1])
+
+    c.segment(at(0.0, 0.0), at(0.75, 0.0), color=color, width=2.0)
+    c.polygon([at(-0.14, -0.27), at(0.14, -0.27), at(0.14, 0.27), at(-0.14, 0.27)],
               color=color, width=1.0, fill=tint("ink", 0.5))
-    c.segment((x + 0.05 * s, y + 0.36 * s), (x + 0.7 * s, y - 0.3 * s), color=color, width=1.6)
-    c.segment((x - 0.5 * s, y - 0.5 * s), (x + 0.5 * s, y - 0.5 * s), color=color, width=1.4)
+    c.polygon([(x - 0.62 * s, y - 0.34 * s), (x + 0.0 * s, y - 0.34 * s),
+               (x + 0.0 * s, y - 0.2 * s), (x - 0.62 * s, y - 0.2 * s)],
+              color=color, width=1.0, fill=tint("ink", 0.5))
+
+
+def cloud(c, cx, cy, rx, ry, color="muted", width=0.9):
+    """A cloud, the conditions of life: an oval with a scalloped edge."""
+    pts = []
+    for i in range(96):
+        t = 2 * math.pi * i / 96
+        k = 1 + 0.07 * abs(math.sin(4.5 * t)) if ry > 0.3 else 1
+        pts.append((cx + rx * k * math.cos(t), cy + ry * k * math.sin(t)))
+    c.spline(pts, color=color, width=width, closed=True, fill=tint("ink", 0.85))

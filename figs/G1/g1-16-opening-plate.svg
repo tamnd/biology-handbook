@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.47pt" height="208.92pt" viewBox="0 0 357.47 208.92">
 <!-- figure g1-16-opening-plate from figs/G1/g1-16-opening-plate.py, function opening_plate; fig:g1-16-opening-plate -->
-<metadata id="m3-figure">{"name": "g1-16-opening-plate", "source": "figs/G1/g1-16-opening-plate.py", "function": "opening_plate", "labels": ["fig:g1-16-opening-plate"], "sha256": "d9cd2ece3cda585c3fcc74fa8ecfe2ca9e2a6086d49b8ab9d34a498fabd395de", "alt": "A large square grid of ten thousand small dots, arranged as one hundred rows of one hundred. Almost all the dots are pale and plain. About two hundred of them, scattered across the grid, are drawn in a darker shade. One single dot, near the middle, is drawn solid and ringed. A key to the right reads: one solid dot, a person who shows the recessive trait, one in ten thousand; the darker dots, healthy carriers who hold one hidden copy, about one in fifty; the pale dots, people with no copy. A line under the key reads: for this allele about 99 in 100 copies are in the carriers you cannot see."}</metadata>
+<metadata id="m3-figure">{"name": "g1-16-opening-plate", "source": "figs/G1/g1-16-opening-plate.py", "function": "opening_plate", "labels": ["fig:g1-16-opening-plate"], "sha256": "9b85ff689197687c3cbbf03bec76818187e4ae20b99344bfa1474cda1fd4ccb8", "alt": "A large square grid of ten thousand small dots, arranged as one hundred rows of one hundred. Almost all the dots are pale and plain. About two hundred of them, scattered across the grid, are drawn in a darker shade. One single dot, near the middle, is drawn solid and ringed. A key to the right reads: one solid dot, a person who shows the recessive trait, one in ten thousand; the darker dots, healthy carriers who hold one hidden copy, about one in fifty; the pale dots, people with no copy. A line under the key reads: for this allele about 99 in 100 copies are in the carriers you cannot see."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -222,46 +222,46 @@
 <use xlink:href="#glyph-0-0" x="313.643" y="126.027"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="236.485" y="144.262"/>
-<use xlink:href="#glyph-0-6" x="240.577" y="144.262"/>
+<use xlink:href="#glyph-0-7" x="236.485" y="140.158"/>
+<use xlink:href="#glyph-0-6" x="240.577" y="140.158"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="243.845" y="144.262"/>
+<use xlink:href="#glyph-0-5" x="243.845" y="140.158"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="250.076" y="144.262"/>
-<use xlink:href="#glyph-0-11" x="252.502" y="144.262"/>
+<use xlink:href="#glyph-0-8" x="250.076" y="140.158"/>
+<use xlink:href="#glyph-0-11" x="252.502" y="140.158"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-14" x="259.593" y="144.262"/>
-<use xlink:href="#glyph-0-7" x="263.425" y="144.262"/>
-<use xlink:href="#glyph-0-6" x="267.517" y="144.262"/>
-<use xlink:href="#glyph-0-6" x="270.847" y="144.262"/>
-<use xlink:href="#glyph-0-8" x="274.178" y="144.262"/>
-<use xlink:href="#glyph-0-5" x="276.604" y="144.262"/>
-<use xlink:href="#glyph-0-6" x="280.606" y="144.262"/>
-<use xlink:href="#glyph-0-0" x="283.937" y="144.262"/>
+<use xlink:href="#glyph-0-14" x="259.593" y="140.158"/>
+<use xlink:href="#glyph-0-7" x="263.425" y="140.158"/>
+<use xlink:href="#glyph-0-6" x="267.517" y="140.158"/>
+<use xlink:href="#glyph-0-6" x="270.847" y="140.158"/>
+<use xlink:href="#glyph-0-8" x="274.178" y="140.158"/>
+<use xlink:href="#glyph-0-5" x="276.604" y="140.158"/>
+<use xlink:href="#glyph-0-6" x="280.606" y="140.158"/>
+<use xlink:href="#glyph-0-0" x="283.937" y="140.158"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-19" x="289.667" y="144.262"/>
+<use xlink:href="#glyph-0-19" x="289.667" y="140.158"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="294.215" y="144.262"/>
-<use xlink:href="#glyph-0-16" x="298.727" y="144.262"/>
+<use xlink:href="#glyph-0-2" x="294.215" y="140.158"/>
+<use xlink:href="#glyph-0-16" x="298.727" y="140.158"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-14" x="236.485" y="163.448"/>
-<use xlink:href="#glyph-0-7" x="240.317" y="163.448"/>
-<use xlink:href="#glyph-0-11" x="244.409" y="163.448"/>
-<use xlink:href="#glyph-0-11" x="249.261" y="163.448"/>
-<use xlink:href="#glyph-0-2" x="254.114" y="163.448"/>
-<use xlink:href="#glyph-0-4" x="258.626" y="163.448"/>
+<use xlink:href="#glyph-0-14" x="236.485" y="155.24"/>
+<use xlink:href="#glyph-0-7" x="240.317" y="155.24"/>
+<use xlink:href="#glyph-0-11" x="244.409" y="155.24"/>
+<use xlink:href="#glyph-0-11" x="249.261" y="155.24"/>
+<use xlink:href="#glyph-0-2" x="254.114" y="155.24"/>
+<use xlink:href="#glyph-0-4" x="258.626" y="155.24"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="263.694" y="163.448"/>
-<use xlink:href="#glyph-0-5" x="267.186" y="163.448"/>
+<use xlink:href="#glyph-0-0" x="263.694" y="155.24"/>
+<use xlink:href="#glyph-0-5" x="267.186" y="155.24"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="271.25" y="163.448"/>
+<use xlink:href="#glyph-0-5" x="271.25" y="155.24"/>
 </g>
 </svg>
