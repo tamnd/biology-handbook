@@ -20,6 +20,10 @@ Control: 11, 12, 13, 14, 15, with mean $\bar{x} = 13$. Feed A: 15, 16, 17, 18, 1
 
 @fig:f4-13-between-within sets the two spreads side by side. On the left the treatments do nothing: the four group means sit close, within the width of the within-group scatter, and the between-group spread is no larger than the within-group spread. On the right the treatments act: the group means are pulled apart, so the between-group spread stands well above the within-group spread, which has not changed. The eye reads the difference at once. The next section turns that reading into a single number.
 
+::: figure fig:f4-13-between-within {fig=f4-13-between-within width=1 alt="Two panels, each with four columns of points up one scale of height in centimetres and a line at each group mean. The left panel, headed no effect, has the four group means sitting close together near fifteen, no further apart than the spread of points inside one group. The right panel, headed an effect, has the same tight within-group spread but the four group means pulled far apart, climbing from twelve to twenty-one. The within-group spread is about the same in both panels; only the between-group spread has grown."}
+Two made-up experiments with four groups of five plants each. In panel (a) the group means all sit near 15 centimetres. In panel (b) they climb from 12 to 21 centimetres. The scatter inside a group is about the same in both panels, so the wide gaps between the means in panel (b) come from the treatments.
+:::
+
 ::: check chk:f4-13-which-spread
 In the running example, within each group the five plants run across about 4 centimetres, while the four group means run from 13 to 21. Which spread is the between-group spread and which is the within-group spread, and which of the two is larger here?
 :::

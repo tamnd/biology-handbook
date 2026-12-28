@@ -14,6 +14,10 @@ Four groups that are in truth all alike give six pairs to test. Each test is qui
 
 This is the problem of **multiple comparisons**: when you run many tests on one set of data, the chance that at least one gives a false alarm grows with the number of tests, and it grows fast. @fig:f4-13-false-alarm draws the climb. With one test the chance is the five in a hundred you chose. By six tests it is near a quarter. By fourteen tests it is better than even, so a false alarm is more likely than not. The number of pairs grows faster than the number of groups, because each new group pairs with all the groups already there, so the climb only steepens as groups are added.
 
+::: figure fig:f4-13-false-alarm {fig=f4-13-false-alarm width=0.9 alt="A rising curve on axes of the number of tests, from zero to twenty, against the chance of at least one false alarm, from zero to one. The curve starts low at one test, where the chance is the five in a hundred you chose, climbs through about a quarter at six tests, crosses a half near fourteen tests, and keeps rising toward one. Three points are marked: one test at five in a hundred, six tests at about a quarter, and fourteen tests a little past a half. A dotted line marks the half. The more tests you run on groups that are alike, the more likely a false alarm."}
+The chance of at least one false alarm against the number of separate tests, each at the five in a hundred level. The chance is 0.05 for one test, 0.26 for six and 0.51 for fourteen. The dotted line marks one half.
+:::
+
 ::: check chk:f4-13-count-pairs
 You have five groups to compare. How many pairs of groups are there to test? Use the rule that $k$ groups make $k(k-1)/2$ pairs.
 :::

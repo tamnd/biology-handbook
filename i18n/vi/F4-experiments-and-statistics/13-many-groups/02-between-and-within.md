@@ -1,7 +1,7 @@
 ---
 title: Giữa và trong
 source: content/F4-experiments-and-statistics/13-many-groups/02-between-and-within.md
-source_hash: a7219bb2
+source_hash: f19ef9b0
 translator: agent:f4-ch13
 reviewed_by: ""
 ---
@@ -23,6 +23,10 @@ Mỗi phần được đo như một phương sai, theo cách của Chương 7: 
 :::
 
 @fig:f4-13-between-within đặt hai độ trải cạnh nhau. Bên trái phân bón chẳng làm gì: bốn trung bình nhóm ngồi sát nhau, trong bề rộng của độ tản trong nhóm, và độ trải giữa nhóm không lớn hơn độ trải trong nhóm. Bên phải phân bón tác động: các trung bình nhóm bị kéo ra xa, nên độ trải giữa nhóm đứng cao hẳn trên độ trải trong nhóm, cái vẫn không đổi. Mắt đọc ra khác biệt ngay. Phần tiếp theo biến cách đọc đó thành một con số duy nhất.
+
+::: figure fig:f4-13-between-within {fig=f4-13-between-within width=1 alt="Hai khung, mỗi khung có bốn cột điểm trên một thang chiều cao tính bằng xentimét và một đoạn ngang ở trung bình của mỗi nhóm. Khung trái, ghi không tác động, có bốn trung bình nhóm nằm sát nhau gần mười lăm, không cách nhau xa hơn độ trải của các điểm bên trong một nhóm. Khung phải, ghi có tác động, có cùng độ trải chặt trong nhóm nhưng bốn trung bình nhóm bị kéo ra xa nhau, leo từ mười hai đến hai mươi mốt. Độ trải trong nhóm gần như nhau ở hai khung; chỉ độ trải giữa nhóm lớn lên."}
+Hai thí nghiệm giả định, mỗi thí nghiệm có bốn nhóm, mỗi nhóm năm cây. Ở khung (a) các trung bình nhóm đều nằm gần 15 xentimét. Ở khung (b) chúng leo từ 12 đến 21 xentimét. Độ tản bên trong một nhóm gần như nhau ở hai khung, nên các khoảng cách rộng giữa các trung bình ở khung (b) là do phân bón.
+:::
 
 ::: check chk:f4-13-which-spread
 Trong ví dụ xuyên suốt, trong mỗi nhóm năm cây chạy qua khoảng 4 xentimét, trong khi bốn trung bình nhóm chạy từ 13 đến 21. Độ trải nào là độ trải giữa nhóm và độ trải nào là độ trải trong nhóm, và trong hai cái cái nào lớn hơn ở đây?

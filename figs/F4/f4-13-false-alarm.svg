@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.29pt" height="205.27pt" viewBox="0 0 304.29 205.27">
-<!-- figure f4-13-false-alarm from figs/F4/f4-13-false-alarm.py, function false_alarm; no label -->
-<metadata id="m3-figure">{"name": "f4-13-false-alarm", "source": "figs/F4/f4-13-false-alarm.py", "function": "false_alarm", "labels": [], "sha256": "e3d54253b83d53aabe4711ca631728ef539cd7cbaf6c6c7f7b4a6b8b437357cd", "alt": "A rising curve on axes of the number of tests, from zero to twenty, against the chance of at least one false alarm, from zero to one. The curve starts low at one test, where the chance is the five in a hundred you chose, climbs through about a quarter at six tests, crosses a half near fourteen tests, and keeps rising toward one. Three points are marked: one test at five in a hundred, six tests at about a quarter, and fourteen tests just past a half. A dotted line marks the half. The more tests you run on groups that are alike, the more likely a false alarm."}</metadata>
+<!-- figure f4-13-false-alarm from figs/F4/f4-13-false-alarm.py, function false_alarm; fig:f4-13-false-alarm -->
+<metadata id="m3-figure">{"name": "f4-13-false-alarm", "source": "figs/F4/f4-13-false-alarm.py", "function": "false_alarm", "labels": ["fig:f4-13-false-alarm"], "sha256": "2987de9240fcae204c1829dc120dcaf9cb6d9e3277ddd80a064d8ea9307d221b", "alt": "A rising curve on axes of the number of tests, from zero to twenty, against the chance of at least one false alarm, from zero to one. The curve starts low at one test, where the chance is the five in a hundred you chose, climbs through about a quarter at six tests, crosses a half near fourteen tests, and keeps rising toward one. Three points are marked: one test at five in a hundred, six tests at about a quarter, and fourteen tests just past a half. A dotted line marks the half. The more tests you run on groups that are alike, the more likely a false alarm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -174,13 +174,13 @@
 <use xlink:href="#glyph-1-2" x="37.312" y="62.143"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-14" x="58.052" y="181.932"/>
+<use xlink:href="#glyph-0-14" x="65.368" y="187.935"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-8" x="64.44" y="181.932"/>
-<use xlink:href="#glyph-0-4" x="67.263" y="181.932"/>
-<use xlink:href="#glyph-0-9" x="71.257" y="181.932"/>
-<use xlink:href="#glyph-0-8" x="74.741" y="181.932"/>
+<use xlink:href="#glyph-0-8" x="71.756" y="187.935"/>
+<use xlink:href="#glyph-0-4" x="74.579" y="187.935"/>
+<use xlink:href="#glyph-0-9" x="78.573" y="187.935"/>
+<use xlink:href="#glyph-0-8" x="82.057" y="187.935"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-15" x="76.308" y="153.536"/>

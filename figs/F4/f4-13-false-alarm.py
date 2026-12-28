@@ -27,6 +27,6 @@ def false_alarm(c):
     c.function(chance, 0.0, VHI, n=200, color="accent", width=1.3)
     for t in (1, 6, 14):
         c.point((t, chance(t)), color="ink", r=1.8)
-    c.label((1, chance(1)), r"\text{1 test}", pos="above right", size="scriptsize", color="mutedtext")
+    c.label((1.7, chance(1)), r"\text{1 test}", pos="right", size="scriptsize", color="mutedtext")
     c.label((6, chance(6)), r"\text{6 tests}", pos="above left", size="scriptsize", color="mutedtext")
     c.label((14, chance(14)), r"\text{14 tests}", pos="below right", size="scriptsize", color="mutedtext")

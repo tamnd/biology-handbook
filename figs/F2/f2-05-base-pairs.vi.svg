@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.78pt" height="167.95pt" viewBox="0 0 357.78 167.95">
 <!-- figure f2-05-base-pairs from figs/F2/f2-05-base-pairs.py, function base_pairs; fig:f2-05-base-pairs -->
-<metadata id="m3-figure">{"name": "f2-05-base-pairs", "source": "figs/F2/f2-05-base-pairs.py", "function": "base_pairs", "labels": ["fig:f2-05-base-pairs"], "sha256": "7611dcb97662f01a2ef5eef1d24a2b073652daeae075dc926b4447e8e42ec013", "sidecar": "e2a7c1fd1d5da16c7dd19a9a87fb91f11d42969b2dec6faca642102a73f28711", "alt": "Two base pairs drawn as flat shapes. On the left, adenine faces thymine, joined across the middle by two dotted lines, each a hydrogen bond. On the right, guanine faces cytosine, joined by three dotted lines. The ends of each dotted line are marked N or O. A label notes two bonds for A to T and three for G to C."}</metadata>
+<metadata id="m3-figure">{"name": "f2-05-base-pairs", "source": "figs/F2/f2-05-base-pairs.py", "function": "base_pairs", "labels": ["fig:f2-05-base-pairs"], "sha256": "7611dcb97662f01a2ef5eef1d24a2b073652daeae075dc926b4447e8e42ec013", "sidecar": "72620ebe3098cffbfa871b423e5ff3f0481e30b378c45cd81d4c05eddf844d97", "alt": "Two base pairs drawn as flat shapes. On the left, adenine faces thymine, joined across the middle by two dotted lines, each a hydrogen bond. On the right, guanine faces cytosine, joined by three dotted lines. The ends of each dotted line are marked N or O. A label notes two bonds for A to T and three for G to C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
