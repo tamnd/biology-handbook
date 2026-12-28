@@ -2,7 +2,7 @@
 title: Shape
 ---
 
-::: figure fig:f2-04-opening-plate {fig=f2-04-opening-plate width=1 alt="Water drawn four ways in a row, joined by a bracket that reads one molecule. One, the formula H2O. Two, a ball-and-stick model: a red oxygen ball joined by two sticks to two white hydrogen balls, bent in a wide V. Three, a space-filling model: the same atoms as fat overlapping spheres. Four, a hand-drawn charge map: the oxygen marked with a small double-minus and each hydrogen with a small plus, and an arrow for the pull toward the oxygen. A scale bar of 0.1 nanometres stands below. A note reads the formula hides the bend."}
+::: figure fig:f2-04-opening-plate {fig=f2-04-opening-plate width=1 alt="Water drawn four ways in a row, each with its name above and what it hides below. One, the formula H2O, which hides the shape. Two, a ball-and-stick model: a red oxygen ball joined by two sticks to two white hydrogen balls, bent in a wide V. Three, a space-filling model: the same atoms as fat overlapping spheres. Four, a hand-drawn charge map: the oxygen marked with a double delta-minus and each hydrogen with a delta-plus, and an arrow for the pull toward the oxygen. A scale bar of 0.1 nanometres stands below."}
 Water, drawn four ways. The formula $\mathrm{H_2O}$ says only which atoms and how many. The ball-and-stick and space-filling models show the bend. The charge map shows that one end pulls harder on the shared electrons. Each drawing hides something the next one shows.
 :::
 
@@ -39,7 +39,7 @@ Answer these four questions first. If an answer does not come, read the place na
 
 The way through the chapter is in @fig:f2-04-chapter-map. It starts with the plain fact that a molecule has a shape, then builds the one rule that sets the shape. It uses the rule on water and draws out what shape does to charge. It ends with the drawings that let you put a shape in space on a flat page.
 
-::: figure fig:f2-04-chapter-map {fig=f2-04-chapter-map width=0.9 alt="A path with five stops, left to right, each with a small icon. A molecule has a shape, with the formula H2O. Electron pairs that keep apart, with two balls on a stick. Why water is bent, with a wide V. Polar molecules, with a plus and a minus. Drawings that stand for space, with a wedge arrow."}
+::: figure fig:f2-04-chapter-map {fig=f2-04-chapter-map width=1 alt="A path with five stops, left to right, each with a small icon. A molecule has a shape, with the formula H2O. Electron pairs that keep apart, with two balls on a stick. Why water is bent, with a wide V. Polar molecules, with a plus and a minus. Drawings that stand for space, with a wedge arrow."}
 Five stops. The first names the question. The second gives the one rule. The third and fourth use it on water and on charge. The fifth is about putting a shape in space onto a flat page.
 :::
 

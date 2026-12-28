@@ -31,9 +31,9 @@ def polar_cancel(c):
         n = math.hypot(*v)
         c.arrow((h[0] + 0.22 * v[0] / n, h[1] + 0.22 * v[1] / n),
                 (o[0] - 0.34 * v[0] / n, o[1] - 0.34 * v[1] / n), color="accent", width=0.9)
-    c.arrow((o[0], o[1] - 0.1), (o[0], o[1] + 0.9), color="ink", width=1.4)
+    c.arrow((o[0], o[1] + 0.36), (o[0], o[1] + 1.0), color="ink", width=1.4)
     c.text((0.0, 1.35), "net pull", pos="above")
-    c.text((0.0, -1.35), "water: polar", pos="below")
+    c.text((0.0, -0.75), "water: polar", pos="below")
 
     # carbon dioxide, not polar
     cx = 4.6
@@ -48,5 +48,5 @@ def polar_cancel(c):
         v = (oo[0] - cc[0], 0.0)
         n = abs(v[0])
         c.arrow((cc[0] + 0.3 * v[0] / n, 0.45), (oo[0] - 0.34 * v[0] / n, 0.45), color="accent", width=0.9)
-    c.text((cx, 1.0), "two pulls cancel", pos="above")
-    c.text((cx, -1.35), "carbon dioxide: not polar", pos="below")
+    c.text((cx, 0.6), "two pulls cancel", pos="above")
+    c.text((cx, -0.75), "carbon dioxide: not polar", pos="below")

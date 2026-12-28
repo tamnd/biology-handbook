@@ -1,7 +1,7 @@
 ---
 title: Liên kết
 source: content/F2-chemistry-for-biology/03-bonds/index.md
-source_hash: a82f110c
+source_hash: d69f5904
 translator: agent:f2-ch03
 reviewed_by: ""
 ---

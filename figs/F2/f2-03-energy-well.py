@@ -22,21 +22,21 @@ def energy_well(c):
     # axes, drawn by hand so that they carry no numbers
     c.arrow((x0 - 0.08, ybot), (x1 + 0.15, ybot), color="ink", width=0.5)
     c.arrow((x0 - 0.08, ybot), (x0 - 0.08, 0.85), color="ink", width=0.5)
-    c.text((x1 + 0.1, ybot - 0.12), "distance between the atoms", pos="below left", size="footnotesize",
+    c.text((x1 + 0.17, ybot), "distance between the atoms", pos="below left", size="footnotesize",
            color="mutedtext")
     c.text((x0 - 0.08, 0.9), "energy", pos="above", size="footnotesize", color="mutedtext")
     # the zero level: two atoms far apart
     c.path([(x0 - 0.08, 0), (x1 + 0.1, 0)], color="muted", width=0.5, dash="dashed")
     c.label((x1 + 0.08, 0), "0", pos="right", size="footnotesize", color="mutedtext")
     # the curve
-    c.function(well, x0, x1, ymax=0.75, color="accent", width=1.2)
+    c.function(well, 0.875, x1, ymax=1.05, color="accent", width=1.2)
     # the minimum
     xm, ym = RM, -1.0
     c.point((xm, ym), color="ink", r=1.8)
     # bond length
     c.helper((xm, ybot), (xm, ym))
-    c.label((xm, ybot), "bond length", pos="below", size="footnotesize")
+    c.text((xm - 0.1, ybot), "bond length", pos="below right", gap=3)
     # bond energy: the depth of the well
     c.helper((xm, ym), (2.05, ym))
-    c.arrow((2.0, ym), (2.0, 0), color="ink", width=0.8, both=True)
+    c.arrow((2.0, ym), (2.0, 0.0), color="ink", width=0.8, both=True)
     c.label((2.05, -0.5), r"\text{bond energy } E_\mathrm{b}", pos="right", size="footnotesize")

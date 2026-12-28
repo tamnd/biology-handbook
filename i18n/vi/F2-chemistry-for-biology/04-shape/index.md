@@ -1,12 +1,12 @@
 ---
 title: Hình dạng
 source: content/F2-chemistry-for-biology/04-shape/index.md
-source_hash: 8ba471fd
+source_hash: 37912eea
 translator: agent:f2-ch04
 reviewed_by: ""
 ---
 
-::: figure fig:f2-04-opening-plate {fig=f2-04-opening-plate width=1 alt="Nước được vẽ theo bốn cách trên một hàng, nối bằng một dấu ngoặc ghi một phân tử. Một, công thức H2O. Hai, một mô hình quả cầu và que: một quả cầu oxygen đỏ nối bằng hai que tới hai quả cầu hydrogen trắng, gập thành chữ V rộng. Ba, một mô hình lấp đầy không gian: vẫn những nguyên tử ấy nhưng là các khối cầu mập chồng lên nhau. Bốn, một bản đồ điện tích vẽ tay: oxygen ghi một dấu trừ kép nhỏ và mỗi hydrogen một dấu cộng nhỏ, cùng một mũi tên chỉ lực kéo về phía oxygen. Một thanh tỉ lệ 0,1 nanomet nằm dưới. Một ghi chú viết: công thức giấu đi cái gập."}
+::: figure fig:f2-04-opening-plate {fig=f2-04-opening-plate width=1 alt="Nước được vẽ theo bốn cách trên một hàng, mỗi cách có tên ở trên và điều nó giấu ở dưới. Một, công thức H2O, giấu hình dạng. Hai, một mô hình quả cầu và que: một quả cầu oxygen đỏ nối bằng hai que tới hai quả cầu hydrogen trắng, gập thành chữ V rộng. Ba, một mô hình lấp đầy không gian: vẫn những nguyên tử ấy nhưng là các khối cầu mập chồng lên nhau. Bốn, một bản đồ điện tích vẽ tay: oxygen ghi hai delta trừ và mỗi hydrogen một delta cộng, cùng một mũi tên chỉ lực kéo về phía oxygen. Một thanh tỉ lệ 0,1 nanomet nằm dưới."}
 Nước, vẽ theo bốn cách. Công thức $\mathrm{H_2O}$ chỉ nói có những nguyên tử nào và bao nhiêu mỗi loại. Mô hình quả cầu và que cùng mô hình lấp đầy không gian cho thấy cái gập. Bản đồ điện tích cho thấy một đầu kéo electron dùng chung mạnh hơn. Mỗi hình vẽ giấu đi một điều mà hình sau phơi bày.
 :::
 
@@ -43,7 +43,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu không ra đá
 
 Đường đi qua chương ở @fig:f2-04-chapter-map. Nó bắt đầu từ sự thật giản dị rằng một phân tử có hình dạng, rồi dựng lên quy tắc duy nhất đặt ra hình dạng. Nó dùng quy tắc ấy cho nước và rút ra điều hình dạng làm với điện tích. Nó kết thúc bằng các hình vẽ cho phép bạn đặt một hình dạng trong không gian lên một trang giấy phẳng.
 
-::: figure fig:f2-04-chapter-map {fig=f2-04-chapter-map width=0.9 alt="Một con đường có năm chặng, từ trái sang phải, mỗi chặng có một biểu tượng nhỏ. Một phân tử có hình dạng, với công thức H2O. Các cặp electron tránh xa nhau, với hai quả cầu trên một que. Tại sao nước gập, với một chữ V rộng. Phân tử phân cực, với một dấu cộng và một dấu trừ. Các hình vẽ đại diện cho không gian, với một mũi tên nêm."}
+::: figure fig:f2-04-chapter-map {fig=f2-04-chapter-map width=1 alt="Một con đường có năm chặng, từ trái sang phải, mỗi chặng có một biểu tượng nhỏ. Một phân tử có hình dạng, với công thức H2O. Các cặp electron tránh xa nhau, với hai quả cầu trên một que. Tại sao nước gập, với một chữ V rộng. Phân tử phân cực, với một dấu cộng và một dấu trừ. Các hình vẽ đại diện cho không gian, với một mũi tên nêm."}
 Năm chặng. Chặng đầu nêu câu hỏi. Chặng thứ hai cho quy tắc duy nhất. Chặng thứ ba và thứ tư dùng nó cho nước và cho điện tích. Chặng thứ năm nói về việc đặt một hình dạng trong không gian lên một trang giấy phẳng.
 :::
 
