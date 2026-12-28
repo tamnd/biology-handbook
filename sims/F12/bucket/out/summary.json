@@ -1,0 +1,13 @@
+{
+  "days_needed": 7.18,
+  "emptied_every_days": 7,
+  "flown_away_emptied": 0,
+  "flown_away_untouched": 486,
+  "hatched": 560,
+  "of_100_when_the_young_differ_by_1_day": 4.51,
+  "seed": 20270101,
+  "simulated": true,
+  "source_of_the_days": "couret2014, Table 3",
+  "spread_days": 0,
+  "weeks": 8
+}

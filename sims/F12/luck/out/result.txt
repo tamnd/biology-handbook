@@ -1,0 +1,9 @@
+10000 charms. None of them does anything.
+Each one is tested with 30 tosses of a coin.
+A charm looks useful with 20 right calls or more. Luck does that 4.9 times in 100.
+
+Test 1: 10000 charms tested,  454 look useful
+Test 2:   454 charms tested,   23 look useful
+Test 3:    23 charms tested,    1 look useful
+
+Each charm that looks useful here is an accident. A test that is done again finds most of the accidents.

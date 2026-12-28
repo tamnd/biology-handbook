@@ -1,0 +1,13 @@
+{
+  "chance_by_luck": 0.0494,
+  "charms": 10000,
+  "expected_first_test": 493.6857,
+  "limit_percent": 5,
+  "look_useful_first_test": 454,
+  "right_calls_needed": 20,
+  "right_percent": 50,
+  "seed": 20270101,
+  "share_first_test": 0.0454,
+  "simulated": true,
+  "tosses": 30
+}

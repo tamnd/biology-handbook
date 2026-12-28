@@ -1,0 +1,29 @@
+code: F12
+title: Everyday Biology
+slug: everyday-biology
+description: >-
+  Why does a cut apple turn brown? Why do you feel tired at three in the afternoon? You meet biology before breakfast and all day long, and nobody asks whether you studied it. This book is for a reader with no background at all: a parent, a cook, a gardener, somebody who left school long ago. Each chapter starts at a place that you know, in the kitchen, outside the door, with the animals at home or in your own body, and ends with something that you can do or judge better. There are no formulas that you must follow, and each new word comes after the thing that it names. The last chapter gives seven questions for any health headline. The book explains how bodies work. It is not medical advice: for your own health, ask a doctor, a nurse or a pharmacist.
+level: undergraduate
+year: 1
+budget: 320
+prerequisites: []
+math3: []
+physics3: []
+status: draft
+chapters:
+  - 01-bread-yoghurt-and-pickles
+  - 02-the-brown-apple
+  - 03-safe-to-eat
+  - 04-what-food-becomes
+  - 05-a-pot-on-the-window
+  - 06-under-the-garden
+  - 07-visitors
+  - 08-weeds-lawns-and-street-trees
+  - 09-the-dog-that-was-a-wolf
+  - 10-what-does-the-cat-see
+  - 11-sleep
+  - 12-move-breathe-sweat
+  - 13-a-cold-a-fever
+  - 14-vaccines-and-medicines
+  - 15-it-runs-in-the-family
+  - 16-is-it-true
