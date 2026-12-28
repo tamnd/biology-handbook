@@ -6,7 +6,7 @@ Now the strange part. A mitochondrion and a chloroplast do not behave like the o
 
 *The first sign: its own DNA.* Most of a cell's DNA is kept in the nucleus. Yet a mitochondrion carries a small loop of DNA of its own, inside its matrix, and so does a chloroplast, in its stroma. A free bacterium keeps its DNA as a ring, not as the long threads of a nucleus, and these loops are rings too. The human mitochondrial ring was read in full in 1981: it is \qty{16569}{bp} long and holds 37 genes [@anderson1981]. The chloroplast ring of tobacco, read in 1986, is larger, \qty{155844}{bp} [@shinozaki1986]. No tool that a cell merely builds brings its own genes.
 
-::: figure fig:mtdna-ring {fig=c1-09-mtdna-ring width=0.8 alt="Two rings of DNA side by side at the same scale. The left ring is small and labelled human mitochondrion, 16,569 base pairs, 37 genes; its genes are drawn as 37 coloured blocks around the ring. The right ring is about nine times larger and labelled tobacco chloroplast, 155,844 base pairs. A note says a free bacterium keeps its DNA as a ring like these, while the nucleus keeps long threads."}
+::: figure fig:mtdna-ring {fig=c1-09-mtdna-ring width=0.8 alt="Two rings of DNA side by side at the same scale. The left ring is small and labelled human mitochondrion, 16,569 base pairs, 37 genes; an enlarged copy above it shows its genes as 37 coloured blocks around the ring. The right ring is about nine times larger and labelled tobacco chloroplast, 155,844 base pairs. A note says a free bacterium keeps its DNA as a ring like these, while the nucleus keeps long threads."}
 The DNA rings of a human mitochondrion and a tobacco chloroplast, to the same scale. Both are loops, as in a bacterium, not threads as in the nucleus.
 :::
 

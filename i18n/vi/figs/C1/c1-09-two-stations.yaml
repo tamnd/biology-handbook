@@ -1,11 +1,11 @@
 # C1, Chapter 9, fig:two-stations. The two stations run one loop in opposite directions.
-'chloroplast': 'lục lạp'
-'mitochondrion': 'ty thể'
-'light + water + CO2': 'ánh sáng + nước + CO2'
-'give sugar + oxygen': 'cho đường + oxygen'
-'sugar + oxygen give': 'đường + oxygen cho'
-'CO2 + water + ATP': 'CO2 + nước + ATP'
-'$\text{sugar + oxygen}$': '$\text{đường + oxygen}$'
-'$\text{CO2 + water}$': '$\text{CO2 + nước}$'
-'sunlight': 'ánh sáng mặt trời'
-'ATP': 'ATP'
+"chloroplast": "lục lạp"
+"mitochondrion": "ty thể"
+"$\\text{light + water + CO}_2$": "$\\text{ánh sáng + nước + CO}_2$"
+"$\\text{give sugar + oxygen}$": "$\\text{cho đường + oxygen}$"
+"$\\text{sugar + oxygen give}$": "$\\text{đường + oxygen cho}$"
+"$\\text{CO}_2\\text{ + water + ATP}$": "$\\text{CO}_2\\text{ + nước + ATP}$"
+"sugar + oxygen": "đường + oxygen"
+"$\\text{CO}_2\\text{ + water}$": "$\\text{CO}_2\\text{ + nước}$"
+"sunlight": "ánh nắng"
+"ATP": "ATP"

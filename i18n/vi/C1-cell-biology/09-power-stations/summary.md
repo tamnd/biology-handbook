@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/C1-cell-biology/09-power-stations/summary.md
-source_hash: 33699133
+source_hash: 166d5392
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ reviewed_by: ""
 
 @fig:summary-energy đặt cả chương trên một hàng.
 
-::: figure fig:summary-energy {fig=c1-09-summary-energy width=0.95 alt="Một vòng đơn. Ánh nắng đi vào một lục lạp ở bên trái, lục lạp này biến nước và carbon dioxide thành đường và oxygen. Một mũi tên đường dẫn tới một ty thể ở bên phải, ty thể này biến đường và oxygen thành carbon dioxide, nước và ATP. Từ ty thể, ATP chảy tới một hàng biểu tượng nhỏ của việc: một bơm, một động cơ, một thợ dựng. Carbon dioxide và nước trở về lục lạp, khép vòng lại."}
+::: figure fig:summary-energy {fig=c1-09-summary-energy width=0.95 alt="Một vòng đơn. Ánh nắng đi vào một lục lạp ở bên trái, lục lạp này biến nước và carbon dioxide thành đường và oxygen. Một mũi tên đường và oxygen dẫn tới một ty thể ở bên phải, ty thể này biến đường và oxygen thành carbon dioxide, nước và ATP. Từ ty thể, ATP chảy tới một hàng biểu tượng nhỏ của việc: một bơm, một động cơ, một thợ dựng. Carbon dioxide và nước trở về lục lạp, khép vòng lại."}
 Cả chương trong một bức tranh. Che các nhãn lại và gọi tên mỗi mũi tên: cái gì đi vào, cái gì đi ra, và nơi ATP được tiêu.
 :::
 

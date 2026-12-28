@@ -1,7 +1,7 @@
 ---
 title: Đồng tiền chung
 source: content/C1-cell-biology/09-power-stations/01-the-common-currency.md
-source_hash: d57b8dc4
+source_hash: 021ff6c3
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ Một tế bào làm nhiều loại việc. Nó dựng các phân tử dài, nó
 
 Phân tử đó là **ATP**, viết tắt của adenosine triphosphate. Cái tên nói nó là gì: một base tên adenosine với một đuôi gồm ba nhóm phosphate, nối tiếp nhau. Liên kết nối phosphate cuối với phần còn lại là nơi tế bào giữ năng lượng sẵn sàng của nó. Khi tế bào cần làm việc, nó phá liên kết đó, phosphate cuối rời ra, và năng lượng được giải phóng ngay tại chỗ. Thứ còn lại là ADP, adenosine với chỉ hai phosphate, và một phosphate tự do.
 
-::: figure fig:atp-molecule {fig=c1-09-atp-molecule width=0.7 alt="Một phân tử vẽ thành ba khối xếp hàng nối với một base. Bên trái là một vòng ghi adenine, nối với một đường năm cạnh ghi ribose. Từ đường một chuỗi ba nhóm phosphate tròn vươn sang phải. Liên kết với phosphate cuối được vẽ bằng một đường lượn sóng dày và ghi: năng lượng được giải phóng ở đây."}
+::: figure fig:atp-molecule {fig=c1-09-atp-molecule width=0.7 alt="Một phân tử vẽ thành ba khối xếp hàng nối với một base. Bên trái là hai vòng dính nhau ghi adenine, nối với một đường năm cạnh ghi ribose. Từ đường một chuỗi ba nhóm phosphate tròn vươn sang phải. Liên kết với phosphate cuối được vẽ bằng một đường lượn sóng dày và ghi: năng lượng được giải phóng ở đây."}
 ATP: một base, một đường và một đuôi gồm ba phosphate. Tế bào tiêu liên kết với phosphate cuối. Lấy một phosphate ra thì bạn có ADP.
 :::
 
 Đây là ý chính. ATP không phải là một kho năng lượng, theo cách một bồn dầu là một kho. Nó là một đồng tiền được tiêu và kiếm lại không ngừng. Cơ thể chỉ giữ khoảng \qty{50}{g} ATP vào bất cứ lúc nào, vậy mà nó tiêu khoảng \qty{65}{kg} trong một ngày [@rich2003]. Cách duy nhất để khớp hai con số đó là mỗi phân tử được dùng và tạo lại hàng ngàn lần một ngày. Phá ATP thành ADP là tiêu. Nối một phosphate trở lại lên ADP, để tạo lại ATP, là kiếm, và đó là việc của các trạm năng lượng.
 
-::: figure fig:atp-cycle {fig=c1-09-atp-cycle width=0.75 alt="Một vòng với hai mũi tên. Bên phải, ATP vỡ thành ADP và một phosphate, và mũi tên ghi: việc của tế bào, như bơm, động cơ và dựng. Bên trái, ADP và một phosphate nối lại thành ATP, và mũi tên ghi: trạm năng lượng, từ thức ăn hoặc từ ánh sáng. Vòng quay nhiều ngàn lần một ngày."}
+::: figure fig:atp-cycle {fig=c1-09-atp-cycle width=0.75 alt="Một vòng với hai mũi tên. Bên phải, ATP vỡ thành ADP và một phosphate, và mũi tên ghi: việc của tế bào, như bơm, động cơ và dựng. Bên trái, ADP và một phosphate nối lại thành ATP, và mũi tên ghi: trạm năng lượng, từ thức ăn hoặc từ ánh sáng. Vòng quay hàng nghìn lần một ngày."}
 Chu trình ATP. Tế bào tiêu ATP vào việc và trạm năng lượng kiếm nó lại. Vòng quay hàng ngàn lần một ngày cho mỗi phân tử.
 :::
 

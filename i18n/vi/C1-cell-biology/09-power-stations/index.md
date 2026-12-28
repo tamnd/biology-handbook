@@ -1,7 +1,7 @@
 ---
 title: Các trạm năng lượng
 source: content/C1-cell-biology/09-power-stations/index.md
-source_hash: c2bbe717
+source_hash: f8b4ddd6
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---

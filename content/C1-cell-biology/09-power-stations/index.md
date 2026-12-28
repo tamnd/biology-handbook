@@ -2,7 +2,7 @@
 title: Power stations
 ---
 
-::: figure fig:c1-09-opening-power {fig=c1-09-opening-power width=1 alt="A single mitochondrion in cutaway, drawn from an electron tomogram. A smooth outer membrane wraps the whole body. An inner membrane lies just under it and folds deep into the inside in many thin shelves. The space between the folds is filled with a fine grey material, in which sit a small ring of DNA and many tiny dark grains."}
+::: figure fig:c1-09-opening-power {fig=c1-09-opening-power width=1 alt="A single mitochondrion in cutaway, drawn after electron tomograms. A smooth outer membrane wraps the whole body. An inner membrane lies just under it and folds deep into the inside in many thin shelves. The space between the folds is filled with a fine grey material, in which sit a small ring of DNA and many tiny dark grains."}
 One mitochondrion, cut open. The outer skin is smooth. The inner skin folds into deep shelves, and almost all the ATP of the cell is made on them. In the inside sit a ring of DNA and grains that read it. Both are signs of a bacterial past.
 :::
 

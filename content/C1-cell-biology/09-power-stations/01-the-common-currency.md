@@ -6,13 +6,13 @@ A cell does many kinds of work. It builds long molecules, it drags cargo along t
 
 That molecule is **ATP**, short for adenosine triphosphate. The name says what it is: a base called adenosine with a tail of three phosphate groups, one after the other. The bond that joins the last phosphate to the rest is where the cell keeps its ready energy. When the cell needs to do work, it breaks that bond, the last phosphate comes off, and energy is set free on the spot. What is left is ADP, adenosine with only two phosphates, and a loose phosphate.
 
-::: figure fig:atp-molecule {fig=c1-09-atp-molecule width=0.7 alt="A molecule drawn as three blocks in a row joined to a base. On the left is a ring marked adenine, joined to a five-sided sugar marked ribose. From the sugar a chain of three round phosphate groups reaches to the right. The bond to the last phosphate is drawn as a thick wavy line and marked: energy is set free here."}
+::: figure fig:atp-molecule {fig=c1-09-atp-molecule width=0.7 alt="A molecule drawn as three blocks in a row joined to a base. On the left are two joined rings marked adenine, joined to a five-sided sugar marked ribose. From the sugar a chain of three round phosphate groups reaches to the right. The bond to the last phosphate is drawn as a thick wavy line and marked: energy is set free here."}
 ATP: a base, a sugar and a tail of three phosphates. The cell spends the bond to the last phosphate. Take one phosphate off and you have ADP.
 :::
 
 Here is the key idea. ATP is not a store of energy, the way a tank of oil is a store. It is a currency that is spent and earned again without rest. The body holds only about \qty{50}{g} of ATP at any moment, yet it spends about \qty{65}{kg} of it in a day [@rich2003]. The only way to square those two numbers is that each molecule is used and made again thousands of times a day. Breaking ATP into ADP is spending. Joining a phosphate back onto ADP, to make ATP again, is earning, and that is the work of the power stations.
 
-::: figure fig:atp-cycle {fig=c1-09-atp-cycle width=0.75 alt="A ring with two arrows. On the right, ATP breaks into ADP and a phosphate, and the arrow is marked: work of the cell, such as pumps, motors and building. On the left, ADP and a phosphate join back into ATP, and the arrow is marked: power station, from food or from light. The ring turns many thousands of times a day."}
+::: figure fig:atp-cycle {fig=c1-09-atp-cycle width=0.75 alt="A ring with two arrows. On the right, ATP breaks into ADP and a phosphate, and the arrow is marked: work of the cell, such as pumps, motors and building. On the left, ADP and a phosphate join back into ATP, and the arrow is marked: power station, from food or from light. The ring turns thousands of times a day."}
 The ATP cycle. The cell spends ATP on work and the power station earns it back. The ring turns thousands of times a day for each molecule.
 :::
 

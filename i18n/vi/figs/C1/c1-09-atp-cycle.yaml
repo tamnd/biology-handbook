@@ -1,10 +1,6 @@
 # C1, Chapter 9, fig:atp-cycle. The ATP ring: earn on the left, spend on the right.
-'ATP': 'ATP'
-'ADP + P': 'ADP + P'
-'power station:': 'trạm năng lượng:'
-'from food or light': 'từ thức ăn hoặc ánh sáng'
-'work of the cell:': 'việc của tế bào:'
-'pumps, motors, building': 'bơm, động cơ, dựng'
-'the ring turns': 'vòng quay'
-'many thousands': 'hàng nghìn'
-'of times a day': 'lần mỗi ngày'
+"ATP": "ATP"
+"ADP + P": "ADP + P"
+"power\\\\station:\\\\from food\\\\or light": "trạm\\\\năng lượng:\\\\từ thức ăn\\\\hoặc ánh sáng"
+"work of the\\\\cell: pumps,\\\\motors,\\\\building": "việc của\\\\tế bào: bơm,\\\\động cơ,\\\\xây dựng"
+"the ring turns\\\\thousands of\\\\times a day": "vòng quay\\\\hàng nghìn lần\\\\mỗi ngày"
