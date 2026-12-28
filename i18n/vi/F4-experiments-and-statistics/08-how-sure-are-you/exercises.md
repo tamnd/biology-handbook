@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-experiments-and-statistics/08-how-sure-are-you/exercises.md
-source_hash: f08f14e5
+source_hash: 25c7c014
 translator: agent:f4-ch08
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Một nghiên cứu có sai số chuẩn \qty{4}{g} từ một mẫu 25.
 :::
 
 ::: exercise exr:f4-08-read-interval {level=2 kind=context}
-Một bài báo báo cáo một diện tích lá trung bình \qty{30}{cm^2}, khoảng tin cậy 95 phần trăm \qtyrange{28}{32}{cm^2}.
+Một bài báo báo cáo một diện tích lá trung bình \qty{30}{cm^2}, khoảng tin cậy 95 phần trăm \qty{28}{cm^2} đến \qty{32}{cm^2}.
 
 1. Hãy nêu, bằng lời đúng, khoảng khẳng định gì.
 2. Một người đọc nói có 95 phần trăm khả năng trung bình thật nằm giữa \qty{28}{cm^2} và \qty{32}{cm^2}. Hãy giải thích cái sai.

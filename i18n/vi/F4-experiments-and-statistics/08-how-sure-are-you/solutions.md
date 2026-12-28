@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-experiments-and-statistics/08-how-sure-are-you/solutions.md
-source_hash: 48877da3
+source_hash: 31748d3d
 translator: agent:f4-ch08
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Căn của 100 là 10, nên sai số chuẩn là $\qty{1.5}{mm} / 10 = \qty{0.15
 :::
 
 ::: answer chk:f4-08-build-it
-Căn của 36 là 6, nên sai số chuẩn là $\qty{3.0}{mm} / 6 = \qty{0.5}{mm}$. Khoảng vươn $2.0 \times \qty{0.5}{mm} = \qty{1.0}{mm}$ mỗi bên, nên khoảng tin cậy 95 phần trăm cho trung bình chạy từ \qty{11.0}{mm} đến \qty{13.0}{mm}. Báo cáo nó thành một trung bình \qty{12.0}{mm}, khoảng tin cậy 95 phần trăm \qtyrange{11.0}{13.0}{mm}.
+Căn của 36 là 6, nên sai số chuẩn là $\qty{3.0}{mm} / 6 = \qty{0.5}{mm}$. Khoảng vươn $2.0 \times \qty{0.5}{mm} = \qty{1.0}{mm}$ mỗi bên, nên khoảng tin cậy 95 phần trăm cho trung bình chạy từ \qty{11.0}{mm} đến \qty{13.0}{mm}. Báo cáo nó thành một trung bình \qty{12.0}{mm}, khoảng tin cậy 95 phần trăm \qty{11.0}{mm} đến \qty{13.0}{mm}.
 :::
 
 ::: answer chk:f4-08-right-reading
@@ -59,7 +59,7 @@ Sự biến thiên giữa các con bọ cánh cứng riêng lẻ là độ lệc
 :::
 
 ::: answer exr:f4-08-compute-se
-1. \qty{1}{mg}. 2. 256 hạt. 3. \qtyrange{23}{27}{mg}.
+1. \qty{1}{mg}. 2. 256 hạt. 3. \qty{23}{mg} đến \qty{27}{mg}.
 :::
 
 ::: solution exr:f4-08-compute-se
@@ -79,7 +79,7 @@ Căn của 64 là 8, nên sai số chuẩn là $\qty{8}{mg} / 8 = \qty{1}{mg}$. 
 :::
 
 ::: solution exr:f4-08-read-interval
-1. Một khoảng tin cậy 95 phần trăm \qtyrange{28}{32}{cm^2} nghĩa là công thức làm ra nó bắt được trung bình thật ở 95 trong mỗi 100 mẫu, và đây là dải nó cho ở đây. 2. Trung bình thật là một con số cố định, hoặc trong dải hoặc không, nên không có khả năng nào gắn với một khoảng đơn lẻ. 3. Khoảng chặn trung bình thật, không phải trung bình mẫu kế tiếp, mà sẽ tản ra rộng hơn vì một trung bình tương lai đơn lẻ có sai số chuẩn riêng của nó quanh sự thật.
+1. Một khoảng tin cậy 95 phần trăm \qty{28}{cm^2} đến \qty{32}{cm^2} nghĩa là công thức làm ra nó bắt được trung bình thật ở 95 trong mỗi 100 mẫu, và đây là dải nó cho ở đây. 2. Trung bình thật là một con số cố định, hoặc trong dải hoặc không, nên không có khả năng nào gắn với một khoảng đơn lẻ. 3. Khoảng chặn trung bình thật, không phải trung bình mẫu kế tiếp, mà sẽ tản ra rộng hơn vì một trung bình tương lai đơn lẻ có sai số chuẩn riêng của nó quanh sự thật.
 :::
 
 ::: answer exr:f4-08-widen-narrow

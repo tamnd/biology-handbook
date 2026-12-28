@@ -29,7 +29,7 @@ A study has a standard error of \qty{4}{g} from a sample of 25.
 :::
 
 ::: exercise exr:f4-08-read-interval {level=2 kind=context}
-A paper reports a mean leaf area of \qty{30}{cm^2}, 95 percent confidence interval \qtyrange{28}{32}{cm^2}.
+A paper reports a mean leaf area of \qty{30}{cm^2}, 95 percent confidence interval \qty{28}{cm^2} to \qty{32}{cm^2}.
 
 1. State, in correct words, what the interval claims.
 2. A reader says there is a 95 percent chance the true mean is between \qty{28}{cm^2} and \qty{32}{cm^2}. Explain what is wrong.
