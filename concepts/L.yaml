@@ -226,7 +226,7 @@
 - id: identification-key
   term:
     en: identification key
-  home: L5/05-how-to-name-a-thing
+  home: L5/05-how-to-name-a-thing/02-a-key-in-the-field
   prerequisites: []
 - id: mark-and-recapture
   term:
@@ -248,7 +248,7 @@
 - id: identification-confidence
   term:
     en: identification confidence
-  home: L5/05-how-to-name-a-thing
+  home: L5/05-how-to-name-a-thing/05-i-do-not-know
   prerequisites: []
 - id: growth-habit
   term:
@@ -256,21 +256,21 @@
     vi: dạng sống
   forms:
     en: [growth habits]
-  home: L5/06-trees-and-other-plants
+  home: L5/06-trees-and-other-plants/01-the-whole-tree-first
   prerequisites: []
 - id: field-mark
   term:
     en: field mark
   forms:
     en: [field marks]
-  home: L5/07-birds
+  home: L5/07-birds/02-field-marks
   prerequisites: []
 - id: sound-picture
   term:
     en: sound picture
   forms:
     en: [sound pictures]
-  home: L5/07-birds
+  home: L5/07-birds/04-the-sound-picture
   prerequisites: []
 - id: pitfall-trap
   term:
@@ -278,7 +278,7 @@
     vi: bẫy hố
   forms:
     en: [pitfall traps]
-  home: L5/08-insects-and-other-small-animals
+  home: L5/08-insects-and-other-small-animals/05-a-cup-in-the-soil
   prerequisites: []
 - id: camera-trap
   term:
