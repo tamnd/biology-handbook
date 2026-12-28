@@ -1,7 +1,7 @@
 ---
 title: Mặt sau phong bì
 source: content/F1-biology-by-the-numbers/03-the-envelope/index.md
-source_hash: 9be2a764
+source_hash: 542e3a56
 translator: agent:f1-ch03
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Hãy trả lời năm câu hỏi này trước. Nếu một câu trả lời kh�
 
 Lối đi qua chương ở trong @fig:f1-03-chapter-map. Nó theo một phương pháp qua một ví dụ chạy suốt, số lá trên một cây, và dựng phương pháp từng bước một. Trước hết là toàn bộ ý tưởng, với những người lên dây đàn piano. Rồi ba nước đi: tách thành các thừa số, đặt một thấp và một cao cho mỗi cái, và gộp chúng bằng trung bình nhân. Rồi lần chạy đầy đủ trên cái cây, một phép kiểm từ một hướng thứ hai, và cùng phương pháp ấy căng ra qua các thang của sự sống. Bài thực hành của @sec:the-leaves-on-a-tree chỉ cần một cái lọ và ít gạo, nên bạn có thể làm nó ngay ngày đầu.
 
-::: figure fig:f1-03-chapter-map {fig=f1-03-chapter-map width=0.9 alt="Một lối đi với bảy chặng, từ trái sang phải rồi quay lại, mỗi chặng có một hình nhỏ. Những người lên dây đàn piano: một chiếc phong bì với một đáp số khoanh tròn. Tách thành các thừa số: một con số phân nhánh thành một tích các con số nhỏ hơn. Một thấp và một cao: một ngoặc trên một đường. Trung bình nhân: một điểm giữa một thấp và một cao trên một thang các chục. Số lá trên một cây: một cái cây với một nhánh con được chỉ ra. Kiểm từ một hướng thứ hai: hai mũi tên gặp nhau. Ước lượng qua các thang: một hàng những vật lớn dần."}
+::: figure fig:f1-03-chapter-map {fig=f1-03-chapter-map width=0.9 alt="Một lối đi với bảy chặng, xếp thành hai hàng, mỗi hàng đọc từ trái sang phải, mỗi chặng có một hình nhỏ. Những người lên dây đàn piano: một chiếc phong bì với một đáp số khoanh tròn. Tách thành các thừa số: một con số phân nhánh thành một tích các con số nhỏ hơn. Một thấp và một cao: một ngoặc trên một đường. Trung bình nhân: một điểm giữa một thấp và một cao trên một thang các chục. Số lá trên một cây: một cái cây với một nhánh con được chỉ ra. Kiểm từ một hướng thứ hai: hai mũi tên gặp nhau. Ước lượng qua các thang: một hàng những vật lớn dần."}
 Bảy chặng. Chặng đầu cho thấy toàn bộ phương pháp trên những cây đàn piano của Fermi. Ba chặng giữa dựng nó: tách thành các thừa số, cho mỗi cái một thấp và một cao, và lấy trung bình nhân. Ba chặng cuối chạy nó đầy đủ trên số lá của một cây, kiểm đáp số theo một cách thứ hai, và mang phương pháp từ một lọ gạo tới sự sống của một hành tinh.
 :::
 

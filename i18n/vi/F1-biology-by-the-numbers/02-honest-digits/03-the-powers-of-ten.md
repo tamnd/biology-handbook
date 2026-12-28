@@ -1,7 +1,7 @@
 ---
 title: Các luỹ thừa của mười
 source: content/F1-biology-by-the-numbers/02-honest-digits/03-the-powers-of-ten.md
-source_hash: 1fb0d0fa
+source_hash: e524ecfa
 translator: agent:f1-ch02
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $$ \text{con số} = a \times 10^{n}, \qquad 1 \le a < 10. $$
 
 Phần $a$ là hệ số; nó mang các chữ số bạn tin. Luỹ thừa $10^{n}$ mang độ lớn: $n$ là bậc độ lớn, số các số mười nhân với nhau. Vậy ba mươi nghìn tỉ là $3 \times 10^{13}$: số $3$ là một chữ số ta tin, và $10^{13}$ nói nó cao mười ba số mười trên một. Một protein ngang \qty{5}{nm} là $5 \times 10^{-9}$ mét; dấu trừ nói chín bước *xuống* từ một. Bạn đã gặp cái thang luỹ thừa này như [[order-of-magnitude]] ở Chương 1; lối viết khoa học là cách viết một con số sao cho bậc độ lớn của nó là thứ bạn thấy trước nhất. @fig:f1-02-powers-line đặt vài kích thước của sinh học lên cái thang.
 
-::: figure fig:f1-02-powers-line {fig=f1-02-powers-line width=0.95 alt="Một cái thang đứng các luỹ thừa của mười từ mười mũ trừ chín mét ở đáy tới mười mũ chín ở đỉnh, mỗi bậc là một luỹ thừa của mười. Các dấu trên nó: một protein tại khoảng mười mũ trừ tám mét, một vi khuẩn gần mười mũ trừ sáu, một tế bào người gần mười mũ trừ năm, một con kiến gần mười mũ trừ ba, một người gần mười mũ không, một con cá voi xanh gần mười mũ một, và một khu rừng gần mười mũ ba. Các tiền tố nanô, micrô, mili, kilô, mega và giga được gọi tên bên cạnh luỹ thừa của chúng."}
+::: figure fig:f1-02-powers-line {fig=f1-02-powers-line width=0.95 alt="Một cái thang đứng các luỹ thừa của mười từ mười mũ trừ chín mét ở đáy tới mười mũ chín ở đỉnh, mỗi bậc là một luỹ thừa của mười. Các dấu trên nó: một protein tại khoảng mười mũ trừ tám mét, một vi khuẩn gần mười mũ trừ sáu, một tế bào người gần mười mũ trừ năm, một con kiến gần mười mũ trừ ba, một người gần mười mũ không, một con cá voi giữa mười mũ một và mười mũ hai, và một khu rừng gần mười mũ ba. Các tiền tố nanô, micrô, mili, kilô, mega và giga được gọi tên bên cạnh luỹ thừa của chúng."}
 Các kích thước của sinh học trên cái thang các luỹ thừa của mười. Mỗi bậc gấp mười lần bậc dưới nó. Chỗ của một vật trên cái thang là bậc độ lớn của nó; lối viết khoa học viết chỗ đó thành số mũ.
 :::
 

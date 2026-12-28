@@ -1,21 +1,122 @@
 """F1, Chapter 1, fig:opening-plate. A ladder of twelve living things and molecules, one panel for each factor of
-
 ten, from a water molecule at 0.1 nanometre to a blue whale at 10 metres. Every panel carries a scale bar, drawn the
 same length in every panel but labelled with that panel's decade, so the drawn size of each thing against its bar
 shows how it compares with the decade. Schematic drawings; the true sizes are in the captions and the alt text. Micro
 sizes from Cell Biology by the Numbers [milo2015]; the blue whale from [goldbogen2019].
 """
 
-from _f1_01 import (CODE, animal_cell, bee, blob, cat, molecule,  # noqa: F401
-                    mouse, ribosome, rod, virus, w, whale)
+import math
+
+from _f1_01 import blob, w
 from bhb.figlib import bio, figure
 
-BAR = 3.0                      # the scale bar is this many canvas units in every panel
-CX, CY = 5.0, 6.2              # where the thing sits in each panel
+BAR = 4.0                      # the scale bar is this many canvas units in every panel
+FRAME = (-6.5, 6.5, -7.0, 3.8)  # the window of every panel, so that the bars of a row stand on one line
 
 
-def size(ratio):               # the drawn size of a thing, in canvas units, from its size in decades
-    return max(1.2, min(8.5, ratio * BAR))
+def water(c):                  # 0.3 nm across: an oxygen atom and two hydrogen atoms, 104.5 degrees apart
+    for s in (-1, 1):
+        a = math.radians(-90 + s * 52.25)
+        p = (6.1 * math.cos(a), 2.0 + 6.1 * math.sin(a))
+        c.segment((0, 2.0), p, width=1.0)
+        c.circle(p, 1.15, width=1.0, fill="white")
+    c.circle((0, 2.0), 1.7, width=1.2, fill="white")
+
+
+def dna(c):                    # 2 nm wide, one turn in 3.4 nm
+    ys = [-3.6 + 0.1 * k for k in range(73)]
+    turn = 2 * math.pi / (3.4 * BAR)
+    for k in range(6):
+        y = -3.4 + 0.34 * BAR * k
+        c.segment((4 * math.sin(turn * y), y), (4 * math.sin(turn * y + 0.75 * math.pi), y), color="muted", width=0.7)
+    c.path([(4 * math.sin(turn * y), y) for y in ys], width=1.3)
+    c.path([(4 * math.sin(turn * y + 0.75 * math.pi), y) for y in ys], width=1.3)
+
+
+def oval(c, x, y, rx, ry, **kw):
+    c.path([(x + rx * math.cos(2 * math.pi * k / 72), y + ry * math.sin(2 * math.pi * k / 72)) for k in range(72)],
+           closed=True, **kw)
+
+
+def ribosome(c):               # 25 nm across: the small subunit on the large one
+    oval(c, 0, -0.9, 5.0, 2.7, width=1.2, fill="white")
+    oval(c, 0, 2.0, 3.7, 1.5, width=1.2, fill="white")
+
+
+def virus(c):                  # 100 nm across with its spikes
+    for k in range(12):
+        a = math.radians(30 * k)
+        c.segment((1.4 * math.cos(a), 1.4 * math.sin(a)), (2.0 * math.cos(a), 2.0 * math.sin(a)), width=0.8)
+    c.circle((0, 0), 1.45, width=1.2, fill="white")
+
+
+def rod(c):                    # 2 um long, with a tail beside the length
+    pts = [(-2.6 - 0.65 * k, 0.45 * math.sin(k * math.pi / 2)) for k in range(6)]
+    c.spline(pts, width=0.8)
+    c.rounded_rect(-2.6, -1.6, 5.4, 1.6, 1.6, width=1.2, fill="white")
+
+
+def animal_cell(c):            # 15 um across, with its nucleus
+    c.circle((0, 0), 3.0, width=1.2, fill="white")
+    c.circle((0.8, -0.5), 1.1, width=1.0, fill="light")
+
+
+def hair(c):                   # 0.08 mm wide, a piece cut out of the length
+    for x in (-1.6, 1.6):
+        c.segment((x, -3.1), (x, 3.2), width=1.2)
+    for y in (-3.1, 3.2):
+        c.spline([(-1.6, y), (-0.8, y + 0.35), (0.8, y - 0.35), (1.6, y)], color="muted", width=0.7)
+
+
+def bee(c):                    # 1.2 cm long
+    c.spline([(0.1, 0.9), (-1.5, 2.7), (-2.3, 2.3), (-0.6, 0.8)], width=0.8, closed=True, fill="white")
+    c.spline([(0.4, 0.9), (0.2, 3.0), (-0.8, 3.0), (-0.1, 0.9)], width=0.8, closed=True, fill="white")
+    oval(c, -1.0, 0, 1.4, 0.85, width=1.1, fill="white")
+    for x, h in ((-1.6, 0.76), (-1.05, 0.85), (-0.5, 0.79)):
+        c.segment((x, -h), (x, h), width=0.9)
+    c.circle((0.85, 0.05), 0.75, width=1.1, fill="light")
+    c.circle((1.95, -0.05), 0.45, width=1.0, fill="white")
+
+
+def mouse(c):                  # 9 cm long, with a tail beside the length
+    c.spline([(-1.7, -0.7), (-3.6, -1.1), (-5.0, -0.3)], width=0.8)
+    c.spline([(1.8, -0.55), (1.0, 0.35), (-0.2, 0.75), (-1.3, 0.5), (-1.8, -0.4), (-1.2, -1.05), (0.6, -1.05)],
+             width=1.1, closed=True, fill="white")
+    c.circle((0.55, 0.65), 0.4, width=0.9, fill="white")
+    c.point((1.1, -0.15), r=0.7)
+
+
+def cat(c):                    # 0.5 m long, with a tail beside the length
+    c.spline([(-0.9, 0.35), (-1.5, 0.7), (-1.5, 1.4)], width=0.9)
+    for x in (-0.75, -0.45, 0.2, 0.5):
+        c.segment((x, 0.0), (x, -0.85), width=0.9)
+    c.rounded_rect(-0.95, -0.15, 0.6, 0.55, 0.3, width=1.0, fill="white")
+    c.path([(0.35, 0.45), (0.35, 1.25), (0.6, 1.0), (0.8, 1.0), (1.05, 1.25), (1.05, 0.45)], width=1.0, closed=True,
+           fill="white")
+
+
+def whale(c):                  # 30 m long
+    c.spline([(-6.0, 0.0), (-4.0, 1.1), (-0.5, 1.3), (3.0, 0.6), (4.9, 0.25), (6.0, 0.9), (5.7, 0.05), (6.0, -0.7),
+              (4.8, -0.1), (2.5, -0.6), (-1.0, -1.2), (-4.4, -0.9)], width=1.2, closed=True, fill="white")
+    c.spline([(-2.2, -0.75), (-1.6, -1.9), (-0.7, -2.1), (-1.0, -1.0)], width=0.9, closed=True, fill="white")
+    c.path([(-5.9, -0.1), (-4.2, -0.15), (-3.5, 0.15)], width=0.7)
+    c.point((-3.2, 0.35), r=0.8)
+
+
+PANELS = [
+    (water, "0.1 nm", "water, 0.3 nm"),
+    (dna, "1 nm", "DNA, 2 nm wide"),
+    (ribosome, "10 nm", "ribosome, 25 nm"),
+    (virus, "100 nm", "a virus, 100 nm"),
+    (rod, "1 µm", "E. coli, 2 µm"),
+    (animal_cell, "10 µm", "an animal cell, 15 µm"),
+    (hair, "0.1 mm", "a hair, 0.08 mm"),
+    (lambda c: blob(c, 0, 0, 1.85, 1.6, seed=2.0), "1 mm", "a grain of sand, 1 mm"),
+    (bee, "1 cm", "a honey bee, 1.2 cm"),
+    (mouse, "10 cm", "a mouse, 9 cm"),
+    (cat, "1 m", "a cat, 0.5 m"),
+    (whale, "10 m", "a blue whale, 30 m"),
+]
 
 
 @figure("f1-01-opening-plate", size=(w(0.95), 3.6), panels=12, cols=4, aspect="equal",
@@ -31,80 +132,8 @@ def size(ratio):               # the drawn size of a thing, in canvas units, fro
             " with a bar of 10 centimetres; a cat 0.5 metre long with a bar of 1 metre; and a blue whale 30 metres"
             " long with a bar of 10 metres. Each step up the ladder is ten times the last.")
 def opening_plate(*ps):
-    def bar(c, text):
-        bio.scale_bar(c, (CX - BAR / 2, 1.6), BAR, text=text)
-
-    # 1. a water molecule, 0.3 nm, with a bar of 0.1 nm (ratio 3)
-    c = ps[0]
-    molecule(c, CX, CY, r=size(3) / 4)
-    bar(c, "0.1 nm")
-    c.caption = "water, 0.3 nm"
-
-    # 2. the width of a DNA double helix, 2 nm, with a bar of 1 nm (ratio 2)
-    c = ps[1]
-    hw = size(2) / 2
-    for dx in (-hw, hw):
-        c.spline([(CX + dx, CY - 3), (CX - dx, CY - 1), (CX + dx, CY + 1), (CX - dx, CY + 3)], width=1.1)
-    bar(c, "1 nm")
-    c.caption = "DNA, 2 nm wide"
-
-    # 3. a ribosome, 25 nm, with a bar of 10 nm (ratio 2.5)
-    c = ps[2]
-    ribosome(c, CX, CY, r=size(2.5) / 2.6)
-    bar(c, "10 nm")
-    c.caption = "ribosome, 25 nm"
-
-    # 4. a virus, 100 nm, with a bar of 100 nm (ratio 1)
-    c = ps[3]
-    virus(c, CX, CY, r=size(1) / 2.7)
-    bar(c, "100 nm")
-    c.caption = "a virus, 100 nm"
-
-    # 5. Escherichia coli, 2 um long, with a bar of 1 um (ratio 2)
-    c = ps[4]
-    rod(c, CX, CY, half=size(2) / 2, r=size(2) / 5)
-    bar(c, "1 µm")
-    c.caption = "E. coli, 2 µm"
-
-    # 6. an animal cell, 15 um, with a bar of 10 um (ratio 1.5)
-    c = ps[5]
-    animal_cell(c, CX, CY, r=size(1.5) / 2)
-    bar(c, "10 µm")
-    c.caption = "an animal cell, 15 µm"
-
-    # 7. a human hair, 0.08 mm wide, with a bar of 0.1 mm (ratio 0.8)
-    c = ps[6]
-    hw = size(0.8) / 2
-    c.rounded_rect(CX - hw, CY - 3.2, CX + hw, CY + 3.2, hw, width=1.2, fill="white")
-    bar(c, "0.1 mm")
-    c.caption = "a hair, 0.08 mm"
-
-    # 8. a grain of sand, 1 mm, with a bar of 1 mm (ratio 1)
-    c = ps[7]
-    blob(c, CX, CY, size(1) / 2, size(1) / 2.4, seed=2.0)
-    bar(c, "1 mm")
-    c.caption = "a grain of sand, 1 mm"
-
-    # 9. a honey bee, 1.2 cm, with a bar of 1 cm (ratio 1.2)
-    c = ps[8]
-    bee(c, CX, CY)
-    bar(c, "1 cm")
-    c.caption = "a honey bee, 1.2 cm"
-
-    # 10. a mouse, 9 cm, with a bar of 10 cm (ratio 0.9)
-    c = ps[9]
-    mouse(c, CX, CY)
-    bar(c, "10 cm")
-    c.caption = "a mouse, 9 cm"
-
-    # 11. a cat, 0.5 m, with a bar of 1 m (ratio 0.5)
-    c = ps[10]
-    cat(c, CX, CY)
-    bar(c, "1 m")
-    c.caption = "a cat, 0.5 m"
-
-    # 12. a blue whale, 30 m, with a bar of 10 m (ratio 3)
-    c = ps[11]
-    whale(c, CX, CY)
-    bar(c, "10 m")
-    c.caption = "a blue whale, 30 m"
+    for c, (thing, bar, caption) in zip(ps, PANELS):
+        c.view(*FRAME)
+        thing(c)
+        bio.scale_bar(c, (-BAR / 2, -4.7), BAR, text=bar)
+        c.caption = caption

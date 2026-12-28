@@ -1,7 +1,7 @@
 ---
 title: Còn lại bao nhiêu chỗ?
 source: content/F1-biology-by-the-numbers/06-crowds/02-how-much-room-is-left.md
-source_hash: a278aee0
+source_hash: 8f9b9c51
 translator: agent:f1-ch06
 reviewed_by: ""
 ---
@@ -18,9 +18,9 @@ Khoảng một phần tư toàn bộ thể tích của tế bào là đại phâ
 
 Trạng thái chen chúc này của tế bào, nhìn qua các con số của nó, là **sự chen chúc đại phân tử**: các phân tử lớn lấp đầy một phần năm đến một phần ba thể tích, nên khoảng trống tự do nhỏ và không phân tử nào nằm xa một láng giềng. Từ *chen chúc* là từ đúng. Một đám đông không kín đặc, và bạn vẫn có thể di chuyển qua nó, nhưng bạn không thể đi xa mà không gặp ai đó, và đám đông chiếm càng nhiều chỗ thì mỗi bước lại càng bị những thân người quanh bạn định hình.
 
-Phần bị lấp đầy được gọi là thể tích loại trừ, phần chỗ bị đóng với mọi phân tử mới vì đã có một phân tử khác ở đó. Thể tích loại trừ là lí do một phần tư thể tích có một hiệu ứng lớn hơn một phần tư rất nhiều. Một protein mới thả vào tế bào không thể đi đâu tuỳ ý. Nó bị cấm khỏi mọi chỗ đã bị chiếm, và cũng bị cấm khỏi lớp vỏ mỏng quanh mỗi phân tử nơi chính phần thân của nó không vừa. Chỗ thực sự mở cho nó ít hơn ba phần tư nhiều. @fig:f1-06-room-left vẽ tế bào một phần tư đầy và lớp vỏ loại trừ quanh một phân tử. Bạn có thể tự cảm nhận điều này với một cái lọ và một nắm bi.
+Các phân tử đóng nhiều chỗ hơn phần chúng lấp đầy. Một protein mới thả vào tế bào không thể đi đâu tuỳ ý. Tâm của nó bị cấm khỏi mọi chỗ đã bị chiếm, và cũng bị cấm khỏi một lớp vỏ quanh mỗi phân tử, nơi chính phần thân của nó không vừa. Phần chỗ bị đóng như thế với tâm của một phân tử mới, gồm chính mỗi phân tử cộng lớp vỏ quanh nó, được gọi là thể tích loại trừ. Nó không phải phần bị lấp đầy. Nó lớn hơn, và nó tăng theo kích thước của phân tử mới. Thể tích loại trừ là lí do một phần tư thể tích có một hiệu ứng lớn hơn một phần tư rất nhiều. Chỗ thực sự mở cho protein mới ít hơn ba phần tư nhiều. @fig:f1-06-room-left vẽ tế bào một phần tư đầy và lớp vỏ loại trừ quanh một phân tử. Bạn có thể tự cảm nhận điều này với một cái lọ và một nắm bi.
 
-::: figure fig:f1-06-room-left {fig=f1-06-room-left width=0.8 alt="Một hình vuông vẽ như một mảng tế bào chất, lấp đầy khoảng một phần tư các hình protein bo tròn với các kênh nước mỏng giữa chúng. Quanh một protein gần giữa một vòng nét đứt được vẽ, lớn hơn protein, đánh dấu thể tích loại trừ, phần chỗ bị đóng với mọi phân tử mới vì protein này đã ở đó. Một nhãn đọc là khoảng một phần tư thể tích bị lấp đầy, và một nhãn khác chỉ vào vòng nét đứt và đọc là thể tích loại trừ."}
+::: figure fig:f1-06-room-left {fig=f1-06-room-left width=0.8 alt="Một hình vuông vẽ như một mảng tế bào chất, lấp đầy khoảng một phần tư bằng các hình protein bo tròn, với nước giữa chúng. Quanh một protein gần giữa một vòng nét đứt được vẽ, lớn hơn protein, đánh dấu thể tích loại trừ, phần chỗ bị đóng với tâm của một phân tử mới: chính protein ấy cộng lớp vỏ quanh nó. Một nhãn đọc là khoảng một phần tư thể tích bị lấp đầy, và một nhãn khác chỉ vào vòng nét đứt và đọc là thể tích loại trừ."}
 Một mảng tế bào chất, khoảng một phần tư đầy đại phân tử. Vòng nét đứt quanh một phân tử là thể tích loại trừ: một phân tử mới bị cấm không chỉ khỏi chỗ mà phân tử ấy lấp đầy, mà cả khỏi lớp vỏ quanh nó nơi chính phần thân của nó không vừa. Vậy chỗ thực sự mở ít hơn ba phần tư còn trống nhiều. Phần thể tích lấy từ @est:f1-06-room-left.
 :::
 

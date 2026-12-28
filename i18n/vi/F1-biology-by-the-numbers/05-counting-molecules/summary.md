@@ -1,12 +1,12 @@
 ---
 title: Tóm tắt
 source: content/F1-biology-by-the-numbers/05-counting-molecules/summary.md
-source_hash: 1fc4591b
+source_hash: 44bf5951
 translator: agent:f1-ch05
 reviewed_by: ""
 ---
 
-- Một số đếm phân tử được đạt tới từ một đại lượng đo được qua mol. Số Avogadro, $\const{N_A}$, là tỷ giá trao đổi: một khối lượng cho mol qua khối lượng mol, và mol cho một số đếm (@sec:the-counting-bridge).
+- Một số đếm phân tử được đạt tới từ một đại lượng đo được qua mol. Số Avogadro, $\const{N_A}$, là tỉ giá trao đổi: một khối lượng cho mol qua khối lượng mol, và mol cho một số đếm (@sec:the-counting-bridge).
 - Một nồng độ là một số đếm chia sẻ trên một thể tích, nên [[molecules-per-cell|số phân tử mỗi tế bào]] của một chất là nồng độ của nó nhân thể tích tế bào nhân số Avogadro, $N = c \, V \, \const{N_A}$ (@def:f1-05-molecules-per-cell và @eq:f1-05-count). Quan hệ chạy cả hai chiều, nên một số đếm cho một nồng độ.
 - Ba thể tích tế bào đáng mang theo: một *E. coli* gần \qty{1}{fL}, một tế bào nấm men gần \qty{40}{fL}, và một tế bào người gần \qty{2000}{fL}, tức \qty{2}{pL}. Một micrômét khối đúng bằng một femtôlít (@eq:f1-05-femtolitre).
 - Quy tắc nanômôlan: một nanômôlan là khoảng một phân tử trong thể tích của một vi khuẩn (@est:f1-05-nanomolar). Một protein ở micrômôlan là khoảng sáu trăm bản trong một *E. coli* (@est:f1-05-micromolar), và một ion nhỏ ở vài trăm milimôlan là khoảng một trăm triệu (@est:f1-05-ions).
@@ -15,7 +15,7 @@ reviewed_by: ""
 
 @fig:f1-05-summary đặt cả chương lên một bức tranh.
 
-::: figure fig:f1-05-summary {fig=f1-05-summary width=0.75 alt="Cả chương trong một bức tranh. Ở giữa là quan hệ: số đếm bằng nồng độ nhân thể tích nhân số Avogadro. Một mũi tên sang trái, dán nhãn chia, dẫn từ một số đếm trở lại một nồng độ. Bên phải đứng ba bậc đã tính cho một Escherichia coli: một nanômôlan cho khoảng một bản, một micrômôlan cho khoảng sáu trăm, hai trăm milimôlan cho khoảng một trăm triệu. Bên dưới là một cánh đồng tế bào với trung bình một bản mỗi tế bào, một số rỗng và một số có hai, dán nhãn may rủi quyết định khi số đếm nhỏ."}
+::: figure fig:f1-05-summary {fig=f1-05-summary width=0.75 alt="Cả chương trong một bức tranh. Ở giữa là quan hệ: số đếm bằng nồng độ nhân thể tích nhân số Avogadro. Một mũi tên xuống dưới, dán nhãn chia, dẫn từ một số đếm trở lại một nồng độ. Bên phải đứng ba bậc đã tính cho một Escherichia coli: một nanômôlan cho khoảng một bản, một micrômôlan cho khoảng sáu trăm, hai trăm milimôlan cho khoảng một trăm triệu. Bên dưới là một cánh đồng tế bào với trung bình một bản mỗi tế bào, một số rỗng và một số có hai, dán nhãn may rủi quyết định khi số đếm nhỏ."}
 Cả chương trong một bức tranh. Một số đếm là một nồng độ nhân một thể tích nhân số Avogadro, và quan hệ chạy cả hai chiều. Trong một *E. coli* quy tắc đọc một nanômôlan là khoảng một bản. Khi số đếm nhỏ, trung bình che giấu một độ tản, và may rủi quyết định.
 :::
 

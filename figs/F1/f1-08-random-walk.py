@@ -9,7 +9,7 @@ from bhb.figlib import figure
 
 WALKERS = 24
 STEP = 1.0
-BOX = 5.6          # a fixed faint boundary, the same in every panel, so the three clouds share one scale
+BOX = 6.6          # a fixed faint boundary, the same in every panel, so the three clouds share one scale
 
 
 def panel(c, paths, n):
@@ -33,7 +33,7 @@ def panel(c, paths, n):
 def random_walk(a, b, c):
     assert round(np.sqrt(16) / np.sqrt(1)) == 4
     assert round(np.sqrt(4) / np.sqrt(1)) == 2
-    paths = walks(20270901, WALKERS, 16, STEP)
+    paths = walks(2193, WALKERS, 16, STEP)
     for panel_c, n, cap in ((a, 1, "1 step"), (b, 4, "4 steps"), (c, 16, "16 steps")):
         panel(panel_c, paths, n)
         panel_c.caption = cap

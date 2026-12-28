@@ -1,5 +1,4 @@
 """F1, Chapter 1, fig:size-ladder. The ladder of sizes in one tall picture, from a water molecule at 0.1 nanometre to
-
 a blue whale at tens of metres. Eleven things sit at their true heights on a logarithmic scale, so each step of one
 rung is a factor of ten. Three brackets group the rungs into molecules, cells and whole bodies. A dashed line marks
 where the unaided eye gives out, at about a tenth of a millimetre. Sizes from Cell Biology by the Numbers [milo2015]
@@ -48,20 +47,19 @@ def size_ladder(c):
         c.tick((SPINE, y), (-1, 0), length=3.0)
         c.text((SPINE - 2.5, y), name, pos="left", size="footnotesize", color="mutedtext")
 
-    # the eye line: where the unaided eye gives out, broken so it does not cross the labels
+    # the eye line: where the unaided eye gives out; no label stands on it
     ye = Y(EYE)
-    c.segment((SPINE, ye), (48, ye), color="accent", width=1.0, dash="dashed")
-    c.segment((86, ye), (92, ye), color="accent", width=1.0, dash="dashed")
-    c.text((92, ye), "the eye stops here", pos="above", size="footnotesize", color="accent")
+    c.segment((SPINE, ye), (100, ye), color="accent", width=1.0, dash="dashed")
+    c.text((100, ye), "the eye stops here", pos="above left", size="footnotesize", color="accent", gap=1.5)
 
-    # the items, each a dot at its true height with a leader to a de-collided label on the right
-    rows = [Y1 - 2 - i * ((Y1 - Y0 - 4) / (len(ITEMS) - 1)) for i in range(len(ITEMS))]
-    order = sorted(range(len(ITEMS)), key=lambda i: -Y(ITEMS[i][0]))
-    ay = {}
-    for rank, i in enumerate(order):
-        ay[i] = rows[rank]
-    for i, (v, words) in enumerate(ITEMS):
-        ty = Y(v)
-        c.point((SPINE, ty), color="ink", r=1.6)
-        c.polyline([(SPINE, ty), (49, ay[i]), (51, ay[i])], color="muted", width=0.5)
-        c.text((52, ay[i]), words, pos="right", size="footnotesize")
+    # the items, each a dot at its true height with a leader to a label on the right; the labels of the things the
+    # eye can see stand above the eye line, the others below it
+    order = sorted(ITEMS, key=lambda item: -item[0])
+    above = [item for item in order if item[0] > EYE]
+    below = [item for item in order if item[0] < EYE]
+    heights = [Y1 - 2 - i * (Y1 - 2 - ye - 4.5) / (len(above) - 1) for i in range(len(above))]
+    heights += [ye - 6 - i * (ye - 6 - Y0 - 2) / (len(below) - 1) for i in range(len(below))]
+    for (v, words), ay in zip(above + below, heights):
+        c.point((SPINE, Y(v)), color="ink", r=1.6)
+        c.polyline([(SPINE, Y(v)), (49, ay), (51, ay)], color="muted", width=0.5)
+        c.text((52, ay), words, pos="right", size="footnotesize")

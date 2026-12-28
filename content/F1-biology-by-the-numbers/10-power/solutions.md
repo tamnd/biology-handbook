@@ -43,7 +43,7 @@ A kilogram of resting human burns brighter, by about $\qty{1.4}{W/kg} / \qty{2e-
 :::
 
 ::: answer chk:f1-10-brain-cost
-The brain takes about a fifth of the power from about a fiftieth of the weight, so it is about ten times as costly for each kilogram as the body on average. Numerically, about $\qty{12}{W/kg}$ against a body average of about $\qty{1.4}{W/kg}$ is a factor of roughly 9.
+The brain takes about a fifth of the power from about a fiftieth of the weight, so it is about ten times as costly for each kilogram as the body on average. Numerically, about $\qty{12}{W/kg}$ against an average of about $\qty{1.1}{W/kg}$ for the body of a person who lies still, \qty{80}{W} over \qty{70}{kg}, is a factor of roughly 10.
 :::
 
 ::: answer chk:f1-10-two-pictures
@@ -147,13 +147,13 @@ The shrew burns far faster for its weight, because the power for each kilogram r
 :::
 
 ::: answer exr:f1-10-brain
-1. About \qty{17}{W}. 2. About a fifth. 3. About 9 times.
+1. About \qty{17}{W}. 2. About a fifth. 3. About 10 times.
 :::
 
 ::: solution exr:f1-10-brain
 1. $\qty{1.4}{kg} \times \qty{12}{W/kg} \approx \qty{17}{W}$.
-2. $\qty{17}{W} / \qty{100}{W} \approx 0.17$, about a fifth.
-3. $\qty{12}{W/kg} / \qty{1.4}{W/kg} \approx 9$, so brain tissue is about nine times as costly per kilogram as the body average.
+2. $\qty{17}{W} / \qty{80}{W} \approx 0.21$, about a fifth.
+3. The body average is $\qty{80}{W} / \qty{70}{kg} \approx \qty{1.1}{W/kg}$. Then $12 / 1.1 \approx 11$, so brain tissue is about ten times as costly per kilogram as the body average.
 :::
 
 ::: answer exr:f1-10-organ-sum

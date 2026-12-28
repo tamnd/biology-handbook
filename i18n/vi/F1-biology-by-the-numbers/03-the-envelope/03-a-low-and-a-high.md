@@ -1,7 +1,7 @@
 ---
 title: Một thấp và một cao
 source: content/F1-biology-by-the-numbers/03-the-envelope/03-a-low-and-a-high.md
-source_hash: b0f5106b
+source_hash: 8731a7aa
 translator: agent:f1-ch03
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Giờ hãy đoán một thừa số. Lấy số lá trên một nhánh con. Nế
 
 Đặt một thấp và một cao thì dễ hơn nêu một điểm, và đây là bí mật lặng lẽ của ước lượng. Đầu óc bạn từ chối rút năm mươi ra từ hư không, nhưng nó sẽ vui lòng đồng ý rằng hai mươi thì quá ít nên không thể sai và tám mươi thì quá nhiều. Hai giới hạn kẹp sự thiếu hiểu biết của bạn một cách trung thực. Một cặp ngoặc tốt rộng vừa đủ để bạn thật sự chắc rằng sự thật nằm bên trong, và không rộng hơn. Nếu bạn thấy mình đặt thấp ở một và cao ở một nghìn, bạn chưa nghĩ đủ kĩ về nhánh con; hãy nhìn một nhánh con thật và cặp ngoặc sẽ thắt lại.
 
-::: figure fig:f1-03-low-and-high {fig=f1-03-low-and-high width=0.8 alt="Một thang lôgarit của số lá trên một nhánh con, đánh dấu tại 10, 20, 50, 100 và 200, khoảng cách các vạch nhỏ dần sang phải như trên một thang tỉ số. Một dải tô bóng chạy từ một thấp là 20 tới một cao là 80. Dưới dải là các chữ bạn chắc chắn nó nằm trong đây. Một dấu hỏi đơn độc lơ lửng trên dải để cho thấy chưa điểm đơn nào được khẳng định."}
+::: figure fig:f1-03-low-and-high {fig=f1-03-low-and-high width=0.8 alt="Một thang lôgarit của số lá trên một nhánh con, đánh dấu tại 10, 20, 50, 100 và 200, chia theo tỉ số, nên các bước bằng nhau là các hệ số bằng nhau. Một dải tô bóng chạy từ một thấp là 20 tới một cao là 80. Dưới dải là các chữ bạn chắc chắn nó nằm trong đây. Một dấu hỏi đơn độc lơ lửng trên dải để cho thấy chưa điểm đơn nào được khẳng định."}
 Một thừa số đoán dưới dạng một cặp ngoặc. Bạn không thể nói có bao nhiêu lá trên nhánh con, nhưng bạn chắc chắn một thấp, 20, và một cao, 80. Dải giữa chúng là tri thức trung thực của bạn về thừa số. Thang là theo tỉ số, nên các bước bằng nhau là các hệ số bằng nhau, thang tự nhiên cho một phỏng đoán.
 :::
 

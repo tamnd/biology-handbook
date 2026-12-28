@@ -6,7 +6,7 @@ You can place a thing on the ladder of sizes only once you know its size, and mo
 
 @fig:f1-01-onion-scale shows the method with a strip of onion skin. The cells sit above a printed ruler marked in millimetres, both photographed at the same zoom. One cell lines up against the ruler at about a third of a millimetre. No microscope that counts for you is needed; the length is read against the scale, the same way you read a map against its scale bar.
 
-::: figure fig:f1-01-onion-scale {fig=f1-01-onion-scale width=0.85 alt="Two strips, one above the other, lined up at the same width. The top strip is a row of long brick-shaped onion skin cells, each with a small dot for its nucleus. The bottom strip is a printed ruler marked 0, 1, 2, 3 and 4 millimetres. A bracket over one onion cell lines up with the ruler and shows the cell is about 0.3 millimetre long. A note reads: measured on the same picture as the scale, so the length is read straight off the ruler."}
+::: figure fig:f1-01-onion-scale {fig=f1-01-onion-scale width=0.85 alt="Two strips, one above the other, lined up at the same width. The top strip is a row of long brick-shaped onion skin cells, each with a small dot for its nucleus. The bottom strip is a printed ruler marked 0, 1, 2, 3 and 4 millimetres. A bracket over one onion cell lines up with the ruler and shows the cell is about 0.3 millimetre long."}
 Onion skin cells above a printed millimetre ruler, both at the same zoom. The bracket over one cell lines up with the ruler at about \qty{0.3}{mm}. A size read against a scale in the same picture needs no other instrument.
 :::
 

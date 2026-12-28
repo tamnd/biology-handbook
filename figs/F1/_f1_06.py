@@ -1,6 +1,7 @@
 """Helpers shared by the figures of F1, Chapter 6, "Crowds"."""
 
 import math
+import random
 
 CODE = "F1"
 
@@ -19,50 +20,47 @@ def ladder_x(value: float, lo: float, hi: float, x0: float, x1: float) -> float:
     return x0 + f * (x1 - x0)
 
 
-def blob(c, cx, cy, r, color="ink", fill="white", seed=0.0, width=1.0):
-    """A rounded, slightly irregular blob, for a protein."""
+def blob(c, cx, cy, r, color="ink", fill="light", seed=0.0, width=0.9):
+    """A rounded, slightly irregular blob, for a protein. It stays inside the circle of radius r."""
     pts = []
-    n = 9
+    n = 14
     for i in range(n):
         a = 2 * math.pi * i / n
-        wob = 1.0 + 0.16 * math.sin(3 * a + seed)
+        wob = 0.92 + 0.05 * math.sin(3 * a + seed) + 0.03 * math.sin(2 * a + 2.3 * seed)
         pts.append((cx + r * wob * math.cos(a), cy + r * wob * math.sin(a)))
-    pts.append(pts[0])
     c.spline(pts, color=color, width=width, closed=True, fill=fill)
 
 
 def ribosome(c, cx, cy, r, color="ink", fill="white"):
-    """Two stacked subunits, a large one below and a small one above."""
-    c.circle((cx, cy - 0.25 * r), r, color=color, width=1.0, fill=fill)
-    c.circle((cx, cy + 0.85 * r), 0.62 * r, color=color, width=1.0, fill=fill)
+    """A ribosome of radius r: a small subunit above, and a large one below that covers its foot."""
+    c.circle((cx, cy + 0.42 * r), 0.56 * r, color=color, width=1.0, fill=fill)
+    c.circle((cx, cy - 0.24 * r), 0.76 * r, color=color, width=1.0, fill=fill)
 
 
-def rna(c, x0, y0, length, color="ink"):
-    """A short wavy strand, for a nucleic acid."""
+def wave(x0, y0, length, height, turns, tilt=0.0, n=60):
+    """The points of a wavy strand that starts at (x0, y0)."""
     pts = []
-    for k in range(9):
-        t = k / 8.0
-        pts.append((x0 + t * length, y0 + 0.9 * math.sin(4 * math.pi * t)))
-    c.spline(pts, color=color, width=1.0)
+    for k in range(n + 1):
+        t = k / n
+        u, v = t * length, height * math.sin(2 * math.pi * turns * t)
+        pts.append((x0 + u * math.cos(tilt) - v * math.sin(tilt), y0 + u * math.sin(tilt) + v * math.cos(tilt)))
+    return pts
 
 
-def crowd(c, x0, y0, x1, y1, step, r, seed=0.0, fill="white", skip=None):
-    """Fill a box with blobs on a jittered grid. `skip` leaves room near a point (px, py, pr)."""
-    nx = int((x1 - x0) / step)
-    ny = int((y1 - y0) / step)
-    i = 0
-    for ix in range(nx + 1):
-        for iy in range(ny + 1):
-            jx = 0.33 * step * math.sin(2.3 * ix + 1.7 * iy + seed)
-            jy = 0.33 * step * math.cos(1.9 * ix - 2.1 * iy + seed)
-            cx = x0 + ix * step + jx
-            cy = y0 + iy * step + jy
-            if cx < x0 or cx > x1 or cy < y0 or cy > y1:
-                continue
-            if skip is not None:
-                px, py, pr = skip
-                if (cx - px) ** 2 + (cy - py) ** 2 < pr ** 2:
-                    continue
-            rr = r * (0.8 + 0.3 * math.sin(3.1 * ix + 2.7 * iy + seed))
-            blob(c, cx, cy, rr, seed=i + seed, fill=fill)
-            i += 1
+def pack(width, height, count, radii, gap, seed, taken=(), strands=()):
+    """Places for at most count round molecules in a box from (0, 0) to (width, height). No two touch: at least gap
+    is left between them, and between them and the taken circles (x, y, r), the strands (points, half width) and the
+    wall. Returns a list of (x, y, r)."""
+    rng = random.Random(seed)
+    out = []
+    for _ in range(count * 400):
+        if len(out) == count:
+            break
+        r = rng.uniform(*radii)
+        x, y = rng.uniform(r + gap, width - r - gap), rng.uniform(r + gap, height - r - gap)
+        if any((x - a) ** 2 + (y - b) ** 2 < (r + s + gap) ** 2 for a, b, s in list(taken) + out):
+            continue
+        if any((x - a) ** 2 + (y - b) ** 2 < (r + half + gap) ** 2 for pts, half in strands for a, b in pts):
+            continue
+        out.append((x, y, r))
+    return out

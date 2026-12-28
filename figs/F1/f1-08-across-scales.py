@@ -3,10 +3,11 @@ diffusion is quick; down a nerve it would take years, so the cell runs a motor a
 """
 
 from _f1_08 import CODE, KEY, D_SMALL, YEAR, crooked, flow, time_dir, w  # noqa: F401
+from _f1_shapes import rod
 from bhb.figlib import figure, tint
 
 
-@figure("f1-08-across-scales", size=(w(0.9), 2.8), aspect="auto",
+@figure("f1-08-across-scales", size=(w(0.9), 1.85), aspect="equal",
         alt="Three scenes in a row, drawn larger to the right. First, a tiny bacterium about one micrometre wide,"
             " labelled crossed in about half a millisecond, with a short crooked diffusion arrow across it. Second, a"
             " body cell about twenty micrometres wide, labelled crossed in about a fifth of a second, with a longer"
@@ -15,28 +16,25 @@ from bhb.figlib import figure, tint
             " years; a long smooth arrow along the same track, a motor, is labelled about two weeks. The first two"
             " cross by diffusion; the third must pump.")
 def across_scales(c):
+    # the unit of the canvas is one inch
     assert abs(time_dir(1e6, D_SMALL) / YEAR - 15.84) < 0.1
-
+    soft = tint(KEY, 0.75)
     # 1: a bacterium, crossed by diffusion in about half a millisecond
-    c.circle((1.0, 2.4), 0.45, fill=tint(KEY, 0.5), color=KEY, width=1.0)
-    crooked(c, (0.65, 2.4), (1.35, 2.5), color=KEY, width=0.9, steps=7, wobble=0.12)
-    for k, t in enumerate(["bacterium", r"1 $\mu$m", "~0.5 ms"]):
-        c.text((1.0, 1.6 - 0.42 * k), t, pos="center", size="footnotesize")
-
+    rod(c, 0.42, 1.2, 0.42, 0.24, fill=soft, color=KEY)
+    crooked(c, (0.27, 1.19), (0.57, 1.21), color=KEY, width=0.8, steps=6, wobble=0.1)
     # 2: a body cell, crossed by diffusion in about a fifth of a second
-    c.circle((3.4, 2.4), 1.0, fill=tint(KEY, 0.5), color=KEY, width=1.1)
-    crooked(c, (2.5, 2.3), (4.3, 2.6), color=KEY, width=0.9, steps=9, wobble=0.12)
-    for k, t in enumerate(["body cell", r"20 $\mu$m", "~0.2 s"]):
-        c.text((3.4, 1.1 - 0.42 * k), t, pos="center", size="footnotesize")
-
+    c.circle((1.6, 1.2), 0.5, fill=soft, color=KEY, width=1.0)
+    crooked(c, (1.16, 1.17), (2.04, 1.24), color=KEY, width=0.9, steps=9, wobble=0.08)
     # 3: a nerve, a round body and a long track; diffusion is hopeless, so a motor runs the track
-    c.circle((6.1, 2.8), 0.4, fill=tint(KEY, 0.5), color=KEY, width=1.0)
-    c.path([(6.4, 2.8), (11.4, 2.8)], color="muted", width=0.9)
-    for xt in (7.4, 8.6, 9.8, 11.0):
-        c.point((xt, 2.8), color="ink", r=1.1)
-    crooked(c, (6.6, 3.3), (11.2, 3.5), color=KEY, width=0.9, steps=15, wobble=0.07)
-    c.label((8.8, 3.6), "diffusion, 16 yr", pos="above", size="footnotesize", color=KEY, math=False)
-    flow(c, (6.6, 2.3), (11.2, 2.3), color="signal", width=1.3)
-    c.label((8.8, 2.1), "a motor, ~2 weeks", pos="below", size="footnotesize", math=False)
-    for k, t in enumerate(["nerve", "1 m", "pump"]):
-        c.text((8.8, 1.3 - 0.42 * k), t, pos="center", size="footnotesize")
+    c.circle((2.62, 1.2), 0.15, fill=soft, color=KEY, width=1.0)
+    c.segment((2.77, 1.2), (4.62, 1.2), color=KEY, width=1.6)
+    for dy in (-0.08, 0.08):
+        c.segment((4.62, 1.2), (4.7, 1.2 + dy), color=KEY, width=1.2)
+    crooked(c, (2.85, 1.42), (4.6, 1.42), color=KEY, width=0.9, steps=17, wobble=0.026)
+    c.text((3.72, 1.7), "\\strut diffusion: about 16 years", pos="center", size="footnotesize", color=KEY)
+    flow(c, (2.85, 1.05), (4.6, 1.05), color="signal", width=1.3)
+    c.text((3.72, 0.86), "\\strut a motor: about 2 weeks", pos="center", size="footnotesize")
+    for x, rows in ((0.42, ("bacterium", "1 $\\mu$m", "$\\approx$ 0.5 ms")),
+                    (1.6, ("body cell", "20 $\\mu$m", "$\\approx$ 0.2 s")), (3.72, ("nerve", "1 m", "pump"))):
+        for k, words in enumerate(rows):
+            c.text((x, 0.48 - 0.18 * k), "\\strut " + words, pos="center", size="footnotesize")

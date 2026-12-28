@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-biology-by-the-numbers/10-power/solutions.md
-source_hash: 0aed8441
+source_hash: 1d2c1a2f
 translator: agent:f1-ch10
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Một kilôgam người đang nghỉ cháy sáng hơn, theo khoảng $\qty{1.4}{
 :::
 
 ::: answer chk:f1-10-brain-cost
-Bộ não lấy khoảng một phần năm công suất từ khoảng một phần năm mươi trọng lượng, nên nó tốn kém khoảng mười lần cho mỗi kilôgam so với cơ thể trung bình. Theo số, khoảng $\qty{12}{W/kg}$ so với một trung bình cơ thể khoảng $\qty{1.4}{W/kg}$ là một thừa số chừng 9.
+Bộ não lấy khoảng một phần năm công suất từ khoảng một phần năm mươi trọng lượng, nên nó tốn kém khoảng mười lần cho mỗi kilôgam so với cơ thể trung bình. Theo số, khoảng $\qty{12}{W/kg}$ so với một trung bình khoảng $\qty{1.1}{W/kg}$ cho cơ thể của một người nằm yên, \qty{80}{W} chia cho \qty{70}{kg}, là một thừa số chừng 10.
 :::
 
 ::: answer chk:f1-10-two-pictures
@@ -151,13 +151,13 @@ Con chuột chù cháy nhanh hơn nhiều so với trọng lượng của nó, v
 :::
 
 ::: answer exr:f1-10-brain
-1. Khoảng \qty{17}{W}. 2. Khoảng một phần năm. 3. Khoảng 9 lần.
+1. Khoảng \qty{17}{W}. 2. Khoảng một phần năm. 3. Khoảng 10 lần.
 :::
 
 ::: solution exr:f1-10-brain
 1. $\qty{1.4}{kg} \times \qty{12}{W/kg} \approx \qty{17}{W}$.
-2. $\qty{17}{W} / \qty{100}{W} \approx 0.17$, khoảng một phần năm.
-3. $\qty{12}{W/kg} / \qty{1.4}{W/kg} \approx 9$, nên mô não tốn kém khoảng chín lần trên mỗi kilôgam so với trung bình cơ thể.
+2. $\qty{17}{W} / \qty{80}{W} \approx 0.21$, khoảng một phần năm.
+3. Trung bình cơ thể là $\qty{80}{W} / \qty{70}{kg} \approx \qty{1.1}{W/kg}$. Khi đó $12 / 1.1 \approx 11$, nên mô não tốn kém khoảng mười lần trên mỗi kilôgam so với trung bình cơ thể.
 :::
 
 ::: answer exr:f1-10-organ-sum

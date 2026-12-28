@@ -1,10 +1,10 @@
 """F1, Chapter 9, fig:chapter-map. The path of the chapter: from the idea of an assembly line and its speed, through
-
 the ribosome and the polymerases, to copying the genome and building a whole cell, and the wrong ideas to watch for.
 """
 
-from _f1_09 import CODE, w  # noqa: F401
-from bhb.figlib import figure, tint
+from _f1_09 import w
+from _f1_map import path_map, warning
+from bhb.figlib import figure
 
 
 def line_bead(c, x, y, s=0.16):
@@ -31,45 +31,35 @@ def loop_forks(c, x, y, s=0.17):
 
 
 def cell_clock(c, x, y, s=0.16):
-    c.circle((x - s * 0.5, y), s * 0.6, width=1.0)
-    c.circle((x + s * 0.5, y), s * 0.6, width=1.0)
+    c.circle((x - s * 0.95, y), s * 0.35, width=1.0)
+    c.circle((x - s * 0.35, y), s * 0.35, width=1.0)
+    c.circle((x + s * 0.65, y), s * 0.48, width=1.0)
+    c.segment((x + s * 0.65, y), (x + s * 0.65, y + s * 0.34), width=0.8)
+    c.segment((x + s * 0.65, y), (x + s * 0.88, y), width=0.8)
 
 
-def bars(c, x, y, s=0.16):
-    for k, h in enumerate((0.6, 1.0, 1.5)):
-        xx = x - s + k * s
-        c.segment((xx, y - s), (xx, y - s + h * s), width=1.4)
-
-
-def warning(c, x, y, s=0.26):
-    c.path([(x, y + s), (x + s, y - s * 0.7), (x - s, y - s * 0.7), (x, y + s)], width=1.2, closed=True)
-    c.text((x, y - 0.12), "!", size="footnotesize")
+def bars(c, x, y):
+    for dx, h in ((-0.1, 0.09), (0.0, 0.16), (0.1, 0.26)):
+        c.segment((dx, -0.13), (dx, -0.13 + h), width=1.6)
 
 
 STOPS = [
-    (1.0, line_bead, "1", ["The assembly", "line"]),
-    (2.9, ribo, "2", ["The ribosome"]),
-    (4.8, split, "3", ["The two", "polymerases"]),
-    (6.7, loop_forks, "4", ["Copying the", "genome"]),
-    (8.6, cell_clock, "5", ["Building", "a cell"]),
-    (10.5, bars, "6", ["Across", "scales"]),
-    (12.4, warning, "7", ["Wrong ideas", "to watch for"]),
+    (line_bead, ["The assembly", "line"]),
+    (ribo, ["The ribosome"]),
+    (split, ["The two", "polymerases"]),
+    (loop_forks, ["Copying the", "genome"]),
+    (cell_clock, ["Building", "a cell"]),
+    (bars, ["Across", "scales"]),
+    (warning, ["Wrong ideas", "to watch for"]),
 ]
 
 
-@figure("f1-09-chapter-map", size=(w(0.9), 2.1), aspect="auto",
-        alt="A path with seven stops, left to right, each with a number and a small icon. One, the assembly line, a"
-            " track with a bead added. Two, the ribosome, a two-part ribosome on a strand. Three, the polymerases, two"
-            " strands splitting. Four, copying the genome, a circle with two forks. Five, building a cell, a dividing"
-            " cell with a clock. Six, the speed of making across scales, a stack of bars. Seven, wrong ideas to watch"
-            " for, a warning triangle. The first three learn the speeds, the next two use them, and the last two"
-            " gather the chapter.")
+@figure("f1-09-chapter-map", size=(w(0.9), 2.3), aspect="equal",
+        alt="A path with seven stops, in two rows, each read from left to right, each with a number and a small"
+            " icon. One, the assembly line, a track with a bead added. Two, the ribosome, a two-part ribosome on"
+            " a strand. Three, the polymerases, two strands splitting. Four, copying the genome, a circle with"
+            " two forks. Five, building a cell, a dividing cell with a clock. Six, the speed of making across"
+            " scales, a stack of bars. Seven, wrong ideas to watch for, a warning triangle. The first three"
+            " learn the speeds, the next two use them, and the last two gather the chapter.")
 def chapter_map(c):
-    c.path([(0.4, 0), (13.0, 0)], color="muted", width=1.2, arrow="->")
-    for x, icon, num, title in STOPS:
-        c.point((x, 0), color="ink", r=2.2)
-        c.circle((x, 0.95), 0.33, color="muted", width=0.8, fill=tint("ink", 0.95))
-        icon(c, x, 0.95)
-        c.text((x, 0.4), num, pos="above", size="footnotesize", color="mutedtext")
-        for k, line in enumerate(title):
-            c.text((x, -0.42 - 0.42 * k), line, pos="below", size="footnotesize")
+    path_map(c, STOPS, fit=0.25)

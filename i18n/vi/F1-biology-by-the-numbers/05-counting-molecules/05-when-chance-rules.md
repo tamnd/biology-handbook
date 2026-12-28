@@ -1,7 +1,7 @@
 ---
 title: Khi may rủi quyết định
 source: content/F1-biology-by-the-numbers/05-counting-molecules/05-when-chance-rules.md
-source_hash: a6482231
+source_hash: 1f3db788
 translator: agent:f1-ch05
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Vậy khi trung bình là một bản, khoảng một phần ba tế bào không
 
 Đây không phải một lỗi trong phép đo. Đó là ý nghĩa của một số đếm nhỏ. @fig:f1-05-chance vẽ nó: một cánh đồng tế bào với trung bình một bản mỗi tế bào, một số rỗng và một số có hai hoặc ba, bên cạnh một cánh đồng với một trung bình lớn, nơi mọi tế bào trông giống nhau. Số đếm lớn giấu đi hạt của nó; số đếm nhỏ phơi nó ra.
 
-::: figure fig:f1-05-chance {fig=f1-05-chance width=0.85 alt="Hai cánh đồng tế bào cạnh nhau, mỗi cánh đồng là một lưới các ô bo tròn nhỏ đại diện cho tế bào, với các chấm bên trong là phân tử. Bên trái, trung bình một bản mỗi tế bào: các ô khác nhau, một số rỗng, một số có một chấm, một vài có hai hoặc ba, nên cánh đồng trông lởm chởm. Một nhãn ghi trung bình một bản, khoảng một phần ba rỗng. Bên phải, một trung bình lớn: mỗi ô chứa một đám chấm dày, gần bằng nhau, nên cánh đồng trông đồng đều. Một nhãn ghi trung bình lớn, mọi tế bào như nhau. Bức tranh cho thấy rằng một số đếm nhỏ tản từ tế bào này sang tế bào khác trong khi một số đếm lớn trông giống nhau khắp nơi."}
+::: figure fig:f1-05-chance {fig=f1-05-chance width=0.85 alt="Hai cánh đồng tế bào cạnh nhau, mỗi cánh đồng là một lưới mười sáu ô bo tròn nhỏ đại diện cho tế bào, với các chấm bên trong là phân tử. Bên trái, trung bình một bản mỗi tế bào: các ô khác nhau, một số rỗng, một số có một chấm, một vài có hai hoặc ba, nên cánh đồng trông lởm chởm. Một nhãn ghi trung bình một bản, khoảng một phần ba rỗng. Bên phải, một trung bình lớn: mỗi ô chứa một đám chấm dày, gần bằng nhau, nên cánh đồng trông đồng đều. Một nhãn ghi trung bình lớn, mọi tế bào như nhau. Bức tranh cho thấy rằng một số đếm nhỏ tản từ tế bào này sang tế bào khác trong khi một số đếm lớn trông giống nhau khắp nơi."}
 May rủi quyết định khi số đếm nhỏ. Bên trái, các tế bào với trung bình một bản mỗi tế bào: khoảng một phần ba không chứa gì, một phần ba chứa một, và phần còn lại chứa hai hoặc hơn, nên cánh đồng lởm chởm. Bên phải, các tế bào với một trung bình lớn: mọi tế bào trông giống nhau, vì độ tản tương đối co lại khi số đếm tăng.
 :::
 

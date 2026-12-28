@@ -1,5 +1,4 @@
 """F1, Chapter 10, fig:food-to-power. A day's food of about two thousand kilocalories, spread over the day, is the
-
 same as a steady output of about one hundred watts.
 """
 
@@ -7,21 +6,22 @@ from _f1_10 import CODE, bulb, plate, w  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f1-10-food-to-power", size=(w(0.85), 2.0), aspect="auto",
-        alt="On the left a plate of food labelled two thousand kilocalories. An arrow leads right to a glowing bulb"
-            " labelled one hundred watts. Along the arrow a calculation reads two thousand kilocalories is about"
-            " eight point four million joules, divided by eighty-six thousand four hundred seconds, is about"
-            " ninety-seven watts. A day's food spread over the day is a steady output of about one hundred watts.")
+@figure("f1-10-food-to-power", size=(w(0.85), 1.35), aspect="equal",
+        alt="On the left a plate holds a day's food, labelled two thousand kilocalories. An arrow leads to the"
+            " right, where a bulb glows steadily, labelled one hundred watts. Along the arrow a short"
+            " calculation reads two thousand kilocalories equals about eight point four million joules, divided"
+            " by eighty-six thousand four hundred seconds in a day, equals about ninety-seven watts. The picture"
+            " shows that a whole day's food, spread evenly over the day, is the same as a steady output of about"
+            " one hundred watts.")
 def food_to_power(c):
-    plate(c, 2.0, 2.4, s=0.95)
-    c.text((2.0, 1.3), "a day's food", pos="below", size="footnotesize")
-    c.text((2.0, 0.85), "2000 kcal", pos="below", size="footnotesize", color="mutedtext")
-
-    c.path([(3.7, 2.5), (9.2, 2.5)], color="ink", width=1.1, arrow="->")
-    c.text((6.4, 3.25), "2000 kcal = 8.4 MJ", pos="above", size="footnotesize")
-    c.text((6.4, 2.95), "over 86400 s", pos="above", size="footnotesize", color="mutedtext")
-    c.text((6.4, 2.35), "= 97 W", pos="below", size="footnotesize")
-
-    bulb(c, 11.0, 2.7, s=0.8, glow=True)
-    c.text((11.0, 1.3), "steady output", pos="below", size="footnotesize")
-    c.text((11.0, 0.85), "about 100 W", pos="below", size="footnotesize", color="mutedtext")
+    # the unit of the canvas is one inch
+    plate(c, 0.55, 0.75, s=0.36)
+    c.text((0.55, 0.32), "\\strut a day's food", pos="center", size="footnotesize")
+    c.text((0.55, 0.13), "\\strut 2000 kcal", pos="center", size="footnotesize", color="mutedtext")
+    c.segment((1.2, 0.77), (3.2, 0.77), color="ink", width=1.1, arrow="->")
+    c.text((2.2, 1.12), "\\strut 2000 kcal = 8.4 MJ", pos="center", size="footnotesize")
+    c.text((2.2, 0.93), "\\strut over 86400 s", pos="center", size="footnotesize", color="mutedtext")
+    c.text((2.2, 0.61), "\\strut = 97 W", pos="center", size="footnotesize")
+    bulb(c, 3.85, 0.9, s=0.24, glow=True)
+    c.text((3.85, 0.32), "\\strut steady output", pos="center", size="footnotesize")
+    c.text((3.85, 0.13), "\\strut about 100 W", pos="center", size="footnotesize", color="mutedtext")

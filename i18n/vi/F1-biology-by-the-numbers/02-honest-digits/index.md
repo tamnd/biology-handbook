@@ -1,12 +1,12 @@
 ---
 title: Những chữ số trung thực
 source: content/F1-biology-by-the-numbers/02-honest-digits/index.md
-source_hash: f70ff047
+source_hash: c17a5993
 translator: agent:f1-ch02
 reviewed_by: ""
 ---
 
-::: figure fig:f1-02-opening-plate {fig=f1-02-opening-plate width=1 alt="Một trục số của số đếm tế bào trong một cơ thể người, chạy từ 20 nghìn tỉ đến 40 nghìn tỉ. Hai số đọc nằm trên nó. Số thứ nhất, từ năm 2013, là một điểm sắc nhọn duy nhất tại 37,2 nghìn tỉ, không có thanh nào quanh nó. Số thứ hai, từ năm 2016, là một điểm thấp hơn tại 30 nghìn tỉ với một ngoặc rộng bắc qua nó, từ khoảng 25 đến khoảng 35 nghìn tỉ, ghi là xê xích. Một ghi chú hỏi số đọc nào là trung thực hơn."}
+::: figure fig:f1-02-opening-plate {fig=f1-02-opening-plate width=1 alt="Một trục số của số đếm tế bào trong một cơ thể người, chạy từ 20 nghìn tỉ đến 40 nghìn tỉ. Hai số đọc nằm trên nó. Số thứ nhất, từ năm 2013, là một điểm sắc nhọn duy nhất tại 37,2 nghìn tỉ, không có thanh nào quanh nó. Số thứ hai, từ năm 2016, là một điểm tại 30 nghìn tỉ, dưới trục, với một ngoặc rộng bắc qua nó, từ khoảng 20 đến khoảng 40 nghìn tỉ, ghi là xê xích."}
 Hai số đếm tế bào trong một cơ thể người. Số đọc năm 2013 cho một con số 37,2 nghìn tỉ sắc nhọn và không có thanh [@bianconi2013]. Số đọc năm 2016 cho khoảng 30 nghìn tỉ và một ngoặc chỉ con số thật có thể lệch bao xa về mỗi phía [@sender2016]. Chương này nói về việc trong hai số đó số nào trung thực hơn, và vì sao con số giản dị hơn lại thắng.
 :::
 
@@ -44,7 +44,7 @@ Hãy trả lời năm câu hỏi này trước. Nếu một đáp án không đ�
 
 Đường đi qua chương nằm trong @fig:f1-02-chapter-map. Nó theo một con số, số đếm tế bào trong một cơ thể, từ dòng tít báo tới một phát biểu trung thực về nó, và trên đường nhặt lấy các công cụ đếm trung thực. Những công cụ đó là đơn vị, các luỹ thừa của mười, số đếm các chữ số thật, và khoảng. Bài thực hành của @sec:measure-and-report chỉ cần một quyển sách dày và một cái thước, nên bạn có thể làm nó ngay ngày đầu.
 
-::: figure fig:f1-02-chapter-map {fig=f1-02-chapter-map width=0.9 alt="Một con đường có sáu trạm dừng, từ trái sang phải, mỗi trạm có một biểu tượng nhỏ. Con số trên báo: một tờ báo với một con số lớn. Một con số cần một đơn vị: một cái thước có một nhãn. Các luỹ thừa của mười: một cái thang các số mười. Bao nhiêu chữ số là thật: một con số với chữ số cuối mờ đi. Một khoảng, không phải một điểm: một ngoặc trên một đường. Đo và báo cáo: một chồng giấy dưới một cái thước. Trạm cuối đặt hơi thấp hơn đường một chút."}
+::: figure fig:f1-02-chapter-map {fig=f1-02-chapter-map width=0.9 alt="Một con đường có sáu trạm dừng, xếp thành hai hàng, mỗi hàng đọc từ trái sang phải, mỗi trạm có một biểu tượng nhỏ. Con số trên báo: một tờ báo với một con số lớn. Một con số cần một đơn vị: một cái thước có một nhãn. Các luỹ thừa của mười: một cái thang các số mười. Bao nhiêu chữ số là thật: một con số với chữ số cuối mờ đi. Một khoảng, không phải một điểm: một ngoặc trên một đường. Đo và báo cáo: một chồng giấy dưới một cái thước."}
 Sáu trạm dừng. Trạm đầu đặt ra câu đố của hai số đếm. Bốn trạm giữa dựng các công cụ của một con số trung thực: đơn vị, các luỹ thừa của mười, số đếm các chữ số thật, và khoảng. Trạm cuối là một phép đo bạn tự làm và báo cáo một cách trung thực.
 :::
 

@@ -2,7 +2,7 @@
 title: Honest digits
 ---
 
-::: figure fig:f1-02-opening-plate {fig=f1-02-opening-plate width=1 alt="A number line of the count of cells in one human body, running from 20 trillion to 40 trillion. Two readings sit on it. The first, from 2013, is a single sharp point at 37.2 trillion, with no bar around it. The second, from 2016, is a shorter point at 30 trillion with a wide bracket across it, from about 25 to about 35 trillion, marked give or take. A note asks which reading is the more honest."}
+::: figure fig:f1-02-opening-plate {fig=f1-02-opening-plate width=1 alt="A number line of the count of cells in one human body, running from 20 trillion to 40 trillion. Two readings sit on it. The first, from 2013, is a single sharp point at 37.2 trillion, with no bar around it. The second, from 2016, is a point at 30 trillion, below the line, with a wide bracket across it, from about 20 to about 40 trillion, marked give or take."}
 Two counts of the cells in one human body. The reading of 2013 gives a sharp 37.2 trillion and no bar [@bianconi2013]. The reading of 2016 gives about 30 trillion and a bracket for how far the true number may lie either way [@sender2016]. This chapter is about which of the two is the more honest, and why the plainer number wins.
 :::
 
@@ -40,7 +40,7 @@ Answer these five questions first. If an answer does not come, read the place na
 
 The way through the chapter is in @fig:f1-02-chapter-map. It follows one number, the count of cells in a body, from the news headline to an honest statement of it, and picks up the tools of honest counting on the way. Those tools are the unit, the powers of ten, the count of true digits, and the range. The lab of @sec:measure-and-report needs only a thick book and a ruler, so you can do it on the first day.
 
-::: figure fig:f1-02-chapter-map {fig=f1-02-chapter-map width=0.9 alt="A path with six stops, left to right, each with a small icon. The number in the news: a newspaper with a big figure. A number needs a unit: a ruler with a tag. The powers of ten: a ladder of tens. How many digits are real: a number with its last digit faded. A range, not a point: a bracket on a line. Measure and report: a stack of paper under a ruler. The last stop is set a little below the line."}
+::: figure fig:f1-02-chapter-map {fig=f1-02-chapter-map width=0.9 alt="A path with six stops, in two rows, each read from left to right, each with a small icon. The number in the news: a newspaper with a big figure. A number needs a unit: a ruler with a tag. The powers of ten: a ladder of tens. How many digits are real: a number with its last digit faded. A range, not a point: a bracket on a line. Measure and report: a stack of paper under a ruler."}
 Six stops. The first sets the puzzle of the two counts. The middle four build the tools of an honest number: the unit, the powers of ten, the count of real digits, and the range. The last is a measurement you make yourself and report honestly.
 :::
 

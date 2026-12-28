@@ -16,7 +16,19 @@ $$ 1\% \text{ code} \;+\; 25\% \text{ introns} \;+\; 50\% \text{ repeats} \;+\; 
 The code is the smallest slice by far. A large genome is mostly repeats, with the genes a thin seasoning through it.
 :::
 
-Now the onion test answers itself. The onion carries five times more DNA than a human but about the same number of genes, so the extra DNA is not genes. It is more of the filler, above all more repetitive DNA and more transposable-element copies, which have built up in the onion lineage more than in the human one. The lungfish and *Paris japonica* are the same story carried further: huge genomes, ordinary gene counts, the difference made up almost entirely of repeats. The pufferfish is the reverse: a small genome with the usual gene count, because its lineage has shed most of the filler and packed its genes close together.
+::: estimate est:f1-13-onion-genes (Could extra genes explain the onion?)
+The onion genome is about $16 \times 10^9$ base pairs and the human one about $3.2 \times 10^9$, so there are about $12.8 \times 10^9$ extra base pairs to explain. The onion has about 66000 genes, each about 8800 base pairs long on average, introns and all [@cho2025]. Together its genes take up about
+
+$$ 66000 \times 8800 \approx 5.8 \times 10^{8} \text{ base pairs}. $$
+
+Set beside the extra DNA, that is
+
+$$ \frac{5.8 \times 10^8}{12.8 \times 10^9} \approx 0.045, $$
+
+between four and five parts in a hundred. So even if every gene of the onion were an extra one, the genes would explain less than a twentieth of the difference. Repeats fill about 77 per cent of the onion genome [@cho2025], which is about 12 billion base pairs, close to the whole of the difference.
+:::
+
+Now the onion test answers itself. The onion carries five times more DNA than a human and about three times as many genes, but the genes take up so little room that they cannot explain the difference. The extra DNA is more of the filler, above all more repetitive DNA and more transposable-element copies, which have built up in the onion lineage more than in the human one. The lungfish is the same story carried further: a huge genome, an ordinary gene count, the difference made up almost entirely of repeats. For *Paris japonica* and the fork fern the same answer is the likely one, but a size does not prove it. The pufferfish is the reverse: a small genome with the usual gene count, because its lineage has shed most of the filler and packed its genes close together.
 
 This leaves one honest piece of unfinished business, and it has a name. Why a particular lineage builds up a large genome and another sheds its filler is not fully understood. Some of the extra DNA affects the size of the cell and the pace of its division, some may be close to neutral, copied because it is good at being copied and tolerated because it does little harm. The reframed question, why genomes hold the amounts of DNA that they do, is called the C-value enigma, to mark that the paradox of the gene count is solved but the deeper account of the amounts is not [@gregory2001]. The chapter closes the paradox and leaves the enigma open, which is the honest state of the subject.
 
@@ -25,5 +37,5 @@ Name the three main kinds of DNA that fill a large genome besides the coding exo
 :::
 
 ::: check chk:f1-13-onion-resolved
-Use the fillers to answer the onion test. Since the onion has about the same gene count as a human but five times more DNA, what is the extra DNA made of?
+Use the fillers to answer the onion test. The onion has about three times as many genes as a human and five times more DNA. Why can the genes not explain the extra DNA, and what is it made of?
 :::

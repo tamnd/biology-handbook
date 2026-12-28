@@ -1,7 +1,7 @@
 ---
 title: Công suất qua các thang
 source: content/F1-biology-by-the-numbers/10-power/05-power-across-scales.md
-source_hash: e26bd819
+source_hash: f1068646
 translator: agent:f1-ch10
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Vì sao con vật nhỏ lại cháy sáng hơn so với trọng lượng của n
 
 Cuộc sống mà nó buộc thì khắc nghiệt. Một con vật nhỏ, cháy nhanh so với trọng lượng của nó, phải ăn một phần lớn trọng lượng của chính nó mỗi ngày chỉ để sống. Một con chuột chù, trong số các loài thú nhỏ nhất, cháy nhanh tới mức nó phải ăn gần trọng lượng cơ thể của chính nó trong một ngày và không thể sống sót quá vài giờ không có thức ăn, thức suốt đêm để kiếm ăn. Một con voi, cháy chậm so với trọng lượng của nó, ăn một phần nhỏ hơn nhiều của chính nó mỗi ngày và có thể kéo dài lâu hơn giữa các bữa. Cùng quy tắc đó định mỗi quả tim đập nhanh ra sao, mỗi con vật thường sống lâu bao nhiêu, và mỗi con lớn nhanh ra sao, đó là vì sao chương sau gom tất cả chúng dưới một ý về nhịp độ. Kích thước không phải một lựa chọn tự do. Nó cố định nhịp của cả con vật.
 
-::: figure fig:f1-10-across-scales {fig=f1-10-across-scales width=0.85 alt="Một biểu đồ với cả hai trục lôgarit. Trục ngang là khối lượng cơ thể từ vài gam tới vài tấn, đánh dấu ở một con chuột chù, một con chuột, một người và một con voi. Trục dọc là công suất cho mỗi kilôgam, theo oát trên kilôgam, từ khoảng một phần mười tới khoảng ba mươi. Bốn con vật rơi dọc theo một đường thẳng dốc xuống từ trái sang phải: con chuột chù cao nhất ở khoảng hai mươi lăm oát một kilôgam, rồi con chuột ở khoảng tám, con người ở khoảng một phẩy bốn, và con voi thấp nhất ở khoảng bốn phần mười. Một nhãn trên đường ghi công suất trên mỗi kilôgam giảm khi khối lượng tăng, xấp xỉ theo khối lượng lũy thừa âm một phần tư. Bức tranh cho thấy một con vật nhỏ cháy nhanh hơn nhiều so với trọng lượng của nó so với một con lớn."}
+::: figure fig:f1-10-across-scales {fig=f1-10-across-scales width=0.85 alt="Một biểu đồ với cả hai trục lôgarit. Trục ngang là khối lượng cơ thể từ vài gam tới vài tấn, đánh dấu ở một con chuột chù, một con chuột, một người và một con voi. Trục dọc là công suất cho mỗi kilôgam, theo oát trên kilôgam, từ khoảng một phần mười tới khoảng ba mươi. Bốn con vật nằm gần một đường thẳng dốc xuống từ trái sang phải: con chuột chù cao nhất ở khoảng hai mươi lăm oát một kilôgam, rồi con chuột ở khoảng tám, con người ở khoảng một phẩy bốn, và con voi thấp nhất ở khoảng bốn phần mười. Một nhãn trên đường ghi công suất trên mỗi kilôgam giảm khi khối lượng tăng, xấp xỉ theo khối lượng lũy thừa âm một phần tư. Bức tranh cho thấy một con vật nhỏ cháy nhanh hơn nhiều so với trọng lượng của nó so với một con lớn."}
 Công suất cho mỗi kilôgam theo khối lượng cơ thể, cả hai trục lôgarit, từ một con chuột chù tới một con voi. Các con vật rơi dọc một đường dốc xuống: con vật càng lớn, mỗi kilôgam càng mát. Độ dốc khoảng âm một phần tư, mặt theo mỗi kilôgam của định luật ba phần tư của Kleiber, vẽ như một định luật trong chương sau về kích thước và nhịp độ. Tốc độ từ [@schmidtnielsen1984]; định luật từ [@kleiber1932].
 :::
 

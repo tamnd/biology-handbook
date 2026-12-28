@@ -1,14 +1,14 @@
 ---
 title: Chữ số trung thực qua các thang
 source: content/F1-biology-by-the-numbers/02-honest-digits/07-honest-digits-across-scales.md
-source_hash: e278fc5c
+source_hash: f6e65e05
 translator: agent:f1-ch02
 reviewed_by: ""
 ---
 
 Một con số đáng có bao nhiêu chữ số tuỳ vào nó được đạt tới ra sao, và trong sinh học điều đó có khuynh hướng bám theo kích thước của vật. Những vật nhỏ, lặp lại được, đo nhiều lần trong một ống, có thể được biết tới vài chữ số. Những vật lớn, có một không hai, khó với tới thì được biết tới một chữ số, hoặc chỉ tới một bậc độ lớn. @fig:f1-02-across-scales đi lên các thang và nhìn các chữ số tin được rụng dần.
 
-::: figure fig:f1-02-across-scales {fig=f1-02-across-scales width=0.95 alt="Bốn vật trong một hàng, từ trái sang phải, lớn dần: một phân tử đơn, một tế bào, một cơ thể người, và lớp da sống của Trái Đất. Dưới mỗi vật viết con số của nó được biết tới bao nhiêu chữ số có nghĩa: khối lượng của phân tử tới nhiều chữ số, kích thước của tế bào tới khoảng hai chữ số, số đếm tế bào của cơ thể tới một chữ số, và sinh khối của Trái Đất tới dưới một chữ số, một hệ số hai. Một cái nêm hướng xuống dưới hàng cho thấy các chữ số tin được co lại khi kích thước lớn lên."}
+::: figure fig:f1-02-across-scales {fig=f1-02-across-scales width=0.95 alt="Bốn vật trong một hàng, từ trái sang phải, lớn dần: một phân tử đơn, một tế bào, một cơ thể người, và lớp da sống của Trái Đất. Dưới mỗi vật viết con số của nó được biết tới bao nhiêu chữ số có nghĩa: khối lượng của phân tử tới nhiều chữ số, kích thước của tế bào tới khoảng hai chữ số, số đếm tế bào của cơ thể tới một chữ số, và sinh khối của Trái Đất tới dưới một chữ số, một hệ số hai. Một cái nêm dưới hàng, mỏng dần về bên phải, cho thấy các chữ số tin được co lại khi kích thước lớn lên."}
 Các chữ số tin được của một con số có khuynh hướng co lại khi vật lớn lên. Một phân tử cân dựa vào một hằng số cố định được biết tới nhiều chữ số; khối lượng sống của cả Trái Đất chỉ được biết tới một hệ số hai. Kích thước và tầm với, không phải sự cẩn thận, đặt giới hạn.
 :::
 

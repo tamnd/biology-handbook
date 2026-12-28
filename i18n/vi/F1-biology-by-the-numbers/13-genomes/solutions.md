@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-biology-by-the-numbers/13-genomes/solutions.md
-source_hash: 63790399
+source_hash: 84ba7153
 translator: agent:f1-ch13
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Khoảng $1 \times 10^9$ cặp base, một tỉ, dùng quy tắc rằng một pi
 :::
 
 ::: answer chk:f1-13-onion-test
-Phép thử hành tây hỏi vì sao một hành tây cần khoảng năm lần nhiều DNA hơn một con người khi nó không phức tạp hơn năm lần theo nghĩa nào. Hai con số cho một hành tây so với một con người là kích thước hệ gene, khoảng 16 tỉ cặp base so với 3,2 tỉ, và số gene, cả hai gần 20000 tới 27000. Kích thước hệ gene là con số lớn hơn khoảng năm lần.
+Phép thử hành tây hỏi vì sao một hành tây cần khoảng năm lần nhiều DNA hơn một con người khi nó không phức tạp hơn năm lần theo nghĩa nào. Hai con số cho một hành tây so với một con người là kích thước hệ gene, khoảng 16 tỉ cặp base so với 3,2 tỉ, và số gene, khoảng 65000 so với khoảng 20000. Kích thước hệ gene là con số lớn hơn khoảng năm lần; số gene thì lớn hơn khoảng ba lần.
 :::
 
 ::: answer chk:f1-13-paradox
@@ -55,7 +55,7 @@ Ngoài các exon mã hóa, một hệ gene lớn được lấp bởi các intro
 :::
 
 ::: answer chk:f1-13-onion-resolved
-Vì hành tây có khoảng cùng số gene như một con người nhưng năm lần nhiều DNA hơn, DNA thừa không phải gene thừa. Nó là nhiều chất độn hơn, trên hết là nhiều DNA lặp lại hơn và nhiều bản yếu tố di động hơn, đã chất lên trong dòng hành tây.
+Tất cả gene của hành tây gộp lại chỉ chiếm khoảng 0,6 tỉ cặp base, chưa tới một phần hai mươi của gần 13 tỉ cặp base thừa. Vậy dù nhiều gấp ba các gene cũng không thể giải thích khác biệt. DNA thừa là nhiều chất độn hơn, trên hết là nhiều DNA lặp lại hơn và nhiều bản yếu tố di động hơn, đã chất lên trong dòng hành tây.
 :::
 
 ::: answer chk:f1-13-complexity
@@ -63,7 +63,7 @@ Lời sửa là rằng kích thước hệ gene không đo sự phức tạp, n�
 :::
 
 ::: answer chk:f1-13-most-dna
-Không. Một con người bị thắng về kích thước hệ gene bởi một hành tây, một con sa giông, một con cá phổi và cây *Paris japonica*, và ngồi ở giữa khoảng trải. Về số gene một con người bị sánh bởi một con giun tròn và bị thắng bởi nhiều cây, như lúa mì hay ngô.
+Không. Một con người bị thắng về kích thước hệ gene bởi một hành tây, một con sa giông, một con cá phổi và cây *Paris japonica*, và ngồi ở giữa khoảng trải. Về số gene một con người bị sánh bởi một con giun tròn và bị thắng bởi nhiều cây, như hành tây, lúa mì hay ngô.
 :::
 
 ## Nhớ lại
@@ -75,10 +75,10 @@ Không. Một con người bị thắng về kích thước hệ gene bởi mộ
 4. Một picôgam là khoảng một tỉ cặp base.
 5. Khoảng một phần trăm.
 6. Rằng một hành tây mang khoảng năm lần nhiều DNA hơn một con người mà không phức tạp hơn, nên kích thước hệ gene không theo sự phức tạp.
-7. DNA thừa là chất độn, trên hết là DNA lặp lại và các yếu tố di động, không phải gene thừa.
+7. Tất cả gene của nó gộp lại lấp chưa tới một phần hai mươi hệ gene của nó, quá ít để giải thích khác biệt. DNA thừa là chất độn, trên hết là DNA lặp lại và các yếu tố di động.
 8. Các intron, DNA lặp lại và các yếu tố di động; các yếu tố di động và các lặp lại khác là khoảng một nửa hệ gene người.
 9. Một con cá nóc, với khoảng một phần tám hệ gene người và một số gene tương tự.
-10. Không; một con người ngồi ở giữa khoảng trải về kích thước hệ gene và trong dải chung về số gene.
+10. Không; một con người ngồi ở giữa khoảng trải về kích thước hệ gene và ở phần thấp của dải về số gene.
 :::
 
 ## Bài tập
@@ -125,12 +125,12 @@ Không. Một con người bị thắng về kích thước hệ gene bởi mộ
 :::
 
 ::: answer exr:f1-13-onion-factor
-1. Khoảng 5. 2. DNA thừa không phải gene thừa. 3. Vì sao một hành tây cần năm lần nhiều DNA hơn một con người?
+1. Khoảng 5. 2. Gần như không có phần nào của DNA thừa là gene thừa. 3. Vì sao một hành tây cần năm lần nhiều DNA hơn một con người?
 :::
 
 ::: solution exr:f1-13-onion-factor
 1. $16 \times 10^9 / 3.2 \times 10^9 = 5$.
-2. Số gene khoảng bằng nhau, nên năm lần nhiều DNA hơn trong hành tây không phải một bảng kê các phần dài gấp năm lần; DNA thừa là chất độn, không phải gene.
+2. Hành tây có khoảng ba lần nhiều gene hơn, nhưng chúng không thể giải thích khác biệt. DNA thừa là $16 - 3.2 = 12.8$ tỉ cặp base, và tất cả gene của hành tây gộp lại chỉ chiếm 0,6 tỉ, $0.6 / 12.8 \approx 0.05$ của số đó. DNA thừa là chất độn, không phải gene.
 3. Phép thử hành tây hỏi vì sao một hành tây cần khoảng năm lần nhiều DNA hơn một con người khi nó không phức tạp hơn theo nghĩa nào.
 :::
 
@@ -185,22 +185,22 @@ Không. Một con người bị thắng về kích thước hệ gene bởi mộ
 :::
 
 ::: answer exr:f1-13-bacterium
-1. Khoảng 22 phần trăm. 2. Khoảng ba mươi lần con số người. 3. Vì một vi khuẩn có ít chỗ để mang chất độn không mã hóa và chịu sức ép chép hệ gene của nó nhanh, nên các gene của nó ngồi sát nhau.
+1. Khoảng 96 phần trăm, tức gần hết. 2. Gần một trăm lần con số người. 3. Vì một vi khuẩn có ít chỗ để mang chất độn không mã hóa và chịu sức ép chép hệ gene của nó nhanh, nên các gene của nó ngồi sát nhau.
 :::
 
 ::: solution exr:f1-13-bacterium
-1. Một gene khoảng 1000 cặp base so với một hệ gene $4.6 \times 10^6$ cặp base, với khoảng 4400 gene, cho một phần mã hóa $4400 \times 1000 / 4.6 \times 10^6 \approx 0.96$, nên gần hết hệ gene là gene; đếm chỉ chiều dài gene trung bình so với hệ gene, khoảng 22 phần trăm của hệ gene là một đặc trưng bất kì, và bộ gene đầy đủ phủ phần lớn nó.
-2. Phần mã hóa vi khuẩn, gần chín mươi phần trăm, là khoảng ba mươi tới chín mươi lần con số người khoảng một phần trăm.
+1. Một gene khoảng 1000 cặp base so với một hệ gene $4.6 \times 10^6$ cặp base, với khoảng 4400 gene, cho một phần mã hóa $4400 \times 1000 / 4.6 \times 10^6 \approx 0.96$, nên gần hết hệ gene là gene. Ước lượng này hơi cao, vì 1000 cặp base là một chiều dài đã làm tròn; một phần gần chín mươi phần trăm thì sát với số đo hơn.
+2. Con số người là khoảng một phần trăm, nên phần của vi khuẩn lớn hơn gần một trăm lần.
 3. Một vi khuẩn chép hệ gene của nó ở mỗi lần chia, thường mỗi hai mươi phút, nên một tải dài chất độn không mã hóa sẽ tốn thời gian và vật liệu ở mỗi bước; chọn lọc giữ hệ gene nhỏ và các gene dồn chặt.
 :::
 
 ::: answer exr:f1-13-gene-count-range
-1. Một con ruồi giấm gần đầu thấp, một cây cỏ như *Arabidopsis* gần đầu cao. 2. Khoảng ở giữa. 3. Vì cái khác là cách cùng loại các gene được dùng, không phải bao nhiêu gene có.
+1. Một con ruồi giấm gần đầu thấp, một hành tây gần đầu cao. 2. Gần đầu thấp. 3. Vì cái khác là cách cùng loại các gene được dùng, không phải bao nhiêu gene có.
 :::
 
 ::: solution exr:f1-13-gene-count-range
-1. Một con ruồi giấm có khoảng 14000 gene, gần đầu thấp, và một cây cỏ nhỏ như *Arabidopsis* khoảng 27000, gần đầu cao.
-2. Một con người ở khoảng 20000 ngồi khoảng ở giữa dải.
+1. Một con ruồi giấm có khoảng 14000 gene, gần đầu thấp, và một hành tây khoảng 65000, gần đầu cao. Một cây cỏ nhỏ như *Arabidopsis*, ở khoảng 27000, ngồi giữa hai cái.
+2. Một con người ở khoảng 20000 ngồi gần đầu thấp, với chưa tới một phần ba số gene của hành tây.
 3. Một con người có thể rất khác một con giun tròn với khoảng cùng số gene vì khác biệt là ở cách các gene được bật và tắt, trong tế bào nào và ở thời nào, không phải ở số gene.
 :::
 
@@ -219,7 +219,7 @@ Trải hai mươi loài của bạn rộng hết mức bạn có thể, với c�
 :::
 
 ::: answer exr:f1-13-onion-test
-Một kết quả mẫu: hai mươi loài từ một vi khuẩn ở khoảng 5 triệu cặp base tới một cây ở khoảng 16 tỉ cho các số gene chỉ leo yếu và với sự tản rộng, từ khoảng 4000 trong các vi khuẩn tới khoảng 20000 tới 30000 trong các động vật và cây, nên một khoảng trải ba mươi nghìn lần trong kích thước hệ gene chỉ trải một khoảng mười lần trong số gene. Cặp rộng nhất có thể là một con cá nóc và một con người, hay một hành tây và một con người, với kích thước hệ gene rất khác nhau và số gene tương tự. Thứ hạng kích thước hệ gene không khớp thứ hạng phức tạp, với một cây hay một loài lưỡng cư gần đỉnh danh sách kích thước, cho thấy kích thước hệ gene không theo sạch sẽ số gene cũng không sự phức tạp.
+Một kết quả mẫu: hai mươi loài từ một vi khuẩn ở khoảng 5 triệu cặp base tới một hành tây ở khoảng 16 tỉ cho các số gene chỉ leo yếu và với sự tản rộng, từ khoảng 4000 trong các vi khuẩn tới khoảng 14000 tới 40000 trong phần lớn động vật và cây và khoảng 66000 trong hành tây, nên một khoảng trải chừng ba nghìn lần trong kích thước hệ gene chỉ trải chừng mười sáu lần trong số gene. Cặp rộng nhất có thể là một con giun tròn và một con người, cách nhau khoảng ba mươi lần về kích thước hệ gene với khoảng cùng số gene. Thứ hạng kích thước hệ gene không khớp thứ hạng phức tạp, với một cây hay một loài lưỡng cư gần đỉnh danh sách kích thước, cho thấy kích thước hệ gene không theo sạch sẽ số gene cũng không sự phức tạp.
 :::
 
 ::: hint exr:f1-13-your-genome
@@ -228,13 +228,13 @@ Nhân DNA trong một tế bào với số tế bào, rồi đổi chiều dài 
 
 ::: answer exr:f1-13-your-genome
 1. Một tế bào giữ khoảng $\qty{2}{m}$ DNA, và cơ thể khoảng $\qty{3e13}{}$ tế bào.
-2. Tổng là khoảng $\qty{2}{m} \times \qty{3e13}{} = 6 \times 10^{13}$ mét, khoảng $6 \times 10^{10}$ kilômét, khoảng bốn trăm chuyến khứ hồi giữa Trái Đất và Mặt Trời.
+2. Tổng là khoảng $\qty{2}{m} \times \qty{3e13}{} = 6 \times 10^{13}$ mét, khoảng $6 \times 10^{10}$ kilômét, khoảng hai trăm chuyến khứ hồi giữa Trái Đất và Mặt Trời.
 3. Chiều dài lớn chỉ cho bạn biết rằng cơ thể giữ một số khổng lồ các bản của một sợi dài; nó không nói gì về mức một con người phức tạp đến đâu, vì một tế bào hành tây giữ năm lần nhiều DNA hơn nữa.
 :::
 
 ::: solution exr:f1-13-your-genome
 1. Từ chương, một tế bào giữ khoảng $\qty{2}{m}$ DNA qua hai bản hệ gene của nó, và Chương 11 cho khoảng $\qty{3e13}{}$ tế bào trong cơ thể.
-2. Tổng chiều dài là $\qty{2}{m} \times \qty{3e13}{} = 6 \times 10^{13}$ mét. Khoảng cách tới Mặt Trời là khoảng $\qty{1.5e11}{m}$, nên DNA sẽ trải tới đó và về khoảng $6 \times 10^{13} / (2 \times 1.5 \times 10^{11}) \approx 200$ lần, vài trăm chuyến khứ hồi.
+2. Tổng chiều dài là $\qty{2}{m} \times \qty{3e13}{} = 6 \times 10^{13}$ mét. Khoảng cách tới Mặt Trời là khoảng $\qty{1.5e11}{m}$, nên DNA sẽ trải tới đó và về khoảng $6 \times 10^{13} / (2 \times 1.5 \times 10^{11}) \approx 200$ lần, tức khoảng hai trăm chuyến khứ hồi.
 3. Con số lớn vì cơ thể có nhiều tế bào, mỗi tế bào với một sợi dài, không phải vì một con người phức tạp; một hành tây, với năm lần DNA trên mỗi tế bào, sẽ cho một tổng còn lớn hơn.
 :::
 

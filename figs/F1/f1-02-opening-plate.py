@@ -6,23 +6,33 @@ from _f1_02 import CODE, w  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f1-02-opening-plate", size=(w(1), 2.4), aspect="auto",
-        alt="A number line of the count of cells in one human body, in trillions, from 20 to 40. The reading of 2013"
-            " is a single sharp point at 37.2 trillion with no bar around it. The reading of 2016 is a point at 30"
-            " trillion with a wide bracket across it, from about 20 to about 40, marked give or take.")
+@figure("f1-02-opening-plate", size=(w(1), 1.8), aspect="equal",
+        alt="A number line of the count of cells in one human body, running from 20 trillion to 40 trillion."
+            " Two readings sit on it. The first, from 2013, is a single sharp point at 37.2 trillion, with no"
+            " bar around it. The second, from 2016, is a point at 30 trillion, below the line, with a wide"
+            " bracket across it, from about 20 to about 40 trillion, marked give or take.")
 def opening_plate(c):
-    c.text((30, 2.1), "cells in one human body (trillions)", pos="center", size="footnotesize", color="muted")
-    c.number_line(20, 40, step=5, y=0, size="footnotesize")
+    def X(v):                  # the unit of the canvas is one inch
+        return 0.25 * (v - 20)
+
+    # the line, with its numbers below it
+    c.segment((-0.1, 0), (5.1, 0), arrow="<->", width=0.9)
+    for v in range(20, 41, 5):
+        c.tick((X(v), 0), (0, 1), length=5)
+        c.text((X(v), -0.04), str(v), pos="below", size="footnotesize")
+    c.text((X(20), 0.62), "cells in one human body (trillions)", pos="right", size="footnotesize",
+           color="mutedtext", gap=0)
     # 2013: a sharp point, no bar
-    c.segment((37.2, 0), (37.2, 1.0), color="ink", width=0.6, dash="dashed")
-    c.point((37.2, 1.0), color="ink", r=2.6)
-    c.text((37.2, 1.1), "37.2 trillion", pos="above", size="small")
-    c.text((34.0, 1.5), "2013: one sharp point", pos="center", size="footnotesize", color="muted")
+    c.segment((X(37.2), 0), (X(37.2), 0.3), width=0.6, dash="dashed")
+    c.point((X(37.2), 0.3), r=2.6)
+    c.text((X(37.2), 0.47), "\\strut 37.2 trillion", size="small")
+    c.text((X(37.2), 0.65), "\\strut 2013: one sharp point", size="footnotesize", color="mutedtext")
     # 2016: a range
-    c.segment((20, -1.1), (40, -1.1), color="accent", width=1.4)
-    c.tick((20, -1.1), (0, 1), length=7, color="accent")
-    c.tick((40, -1.1), (0, 1), length=7, color="accent")
-    c.segment((30, 0), (30, -1.1), color="accent", width=0.6, dash="dashed")
-    c.point((30, -1.1), color="accent", r=2.6)
-    c.text((30, -1.2), "about 30, give or take", pos="below", size="small", color="accent")
-    c.text((30, -1.9), "2016: an honest range", pos="below", size="footnotesize", color="muted")
+    y = -0.5
+    c.segment((X(20), y), (X(40), y), color="accent", width=1.4)
+    for v in (20, 40):
+        c.segment((X(v), y - 0.07), (X(v), y + 0.07), color="accent", width=1.4)
+    c.segment((X(30), -0.22), (X(30), y), color="accent", width=0.6, dash="dashed")
+    c.point((X(30), y), color="accent", r=2.6)
+    c.text((X(30), y - 0.18), "\\strut about 30, give or take", size="small", color="accent")
+    c.text((X(30), y - 0.36), "\\strut 2016: an honest range", size="footnotesize", color="mutedtext")

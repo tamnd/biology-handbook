@@ -1,7 +1,7 @@
 ---
 title: Lát mỏng động vật
 source: content/F1-biology-by-the-numbers/14-the-weight-of-life/04-the-animal-sliver.md
-source_hash: 60297f22
+source_hash: cafb0685
 translator: agent:f1-ch14
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Trong lát mỏng đó khối lượng không trải đều, và các nhóm gi�
 
 Các con vật mà một người nghĩ tới trước nhất thì nằm xa dưới danh sách. Thân mềm và giun đốt giữ vài phần mười gigatonne mỗi nhóm. Rồi đến các nhóm mà chương này quan tâm nhất: vật nuôi ở khoảng 0,1, loài người ở khoảng 0,06, và, nhỏ hơn bất kì nhóm nào trong số này, thú hoang ở khoảng 0,007 và chim hoang ở khoảng 0,002. Thú và chim, các con vật của mọi phim thiên nhiên và sách thiếu nhi, là những lát được gọi tên nhỏ nhất của giới nhỏ nhất. @fig:f1-14-animal-sliver phá 2 gigatonne ra để thứ tự rõ ràng.
 
-::: figure fig:f1-14-animal-sliver {fig=f1-14-animal-sliver width=0.85 alt="Một hàng thanh cho các nhóm trong giới động vật, trên một thang khối lượng carbon, cao nhất trước. Chân khớp cao nhất ở khoảng một gigatonne. Cá kế tiếp ở khoảng 0,7. Rồi thân mềm và giun đốt ở khoảng 0,2 mỗi nhóm, sứa ruột khoang và vật nuôi ở khoảng 0,1, loài người ở khoảng 0,06, và thú hoang cùng chim hoang như những khúc ngắn ở khoảng 0,007 và 0,002. Một dòng chú thích đọc rằng mọi động vật cộng lại khoảng 2 gigatonne carbon, và khối lượng nằm với cái nhỏ và đông, không phải cái lớn và nổi tiếng. Bức tranh cho thấy chân khớp và cá giữ phần lớn khối lượng động vật và thú cùng chim những lát nhỏ nhất."}
+::: figure fig:f1-14-animal-sliver {fig=f1-14-animal-sliver width=0.85 alt="Một hàng thanh cho các nhóm trong giới động vật, trên một thang khối lượng carbon, dài nhất trước. Chân khớp dài nhất ở khoảng một gigatonne. Cá kế tiếp ở khoảng 0,7. Rồi thân mềm và giun đốt ở khoảng 0,2 mỗi nhóm, ruột khoang và vật nuôi ở khoảng 0,1, loài người ở khoảng 0,06, và thú hoang cùng chim hoang như những khúc ngắn ở khoảng 0,007 và 0,002. Bức tranh cho thấy chân khớp và cá giữ phần lớn khối lượng động vật và thú cùng chim những lát nhỏ nhất."}
 2 gigatonne carbon động vật phá ra theo nhóm. Chân khớp, côn trùng và giáp xác, giữ khoảng một nửa; cá giữ phần lớn phần còn lại. Vật nuôi, loài người, thú hoang và chim hoang là những lát nhỏ ở cuối. Khối lượng động vật nằm với cái nhỏ và đông, không phải cái lớn và nổi tiếng. Các con số từ [@baron2018].
 :::
 

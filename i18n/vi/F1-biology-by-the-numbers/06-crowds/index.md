@@ -1,12 +1,12 @@
 ---
 title: Chen chúc
 source: content/F1-biology-by-the-numbers/06-crowds/index.md
-source_hash: b5cab16f
+source_hash: e461318b
 translator: agent:f1-ch06
 reviewed_by: ""
 ---
 
-::: figure fig:f1-06-opening-plate {fig=f1-06-opening-plate width=1 alt="Hai khung ở cùng một tỉ lệ. Khung bên trái, ghi là một ống nghiệm, cho thấy một vài hình protein rải rác trong khoảng trống rộng rãi với những khe hở lớn giữa chúng, theo cách một enzyme được nghiên cứu trong phòng thí nghiệm. Khung bên phải, ghi là bên trong một tế bào, cho thấy cùng loại hình protein ấy xếp gần như kín đặc, với các ribosome, những sợi RNA và DNA len lỏi giữa chúng và chỉ còn những kênh nước mỏng. Cả hai khung được vẽ ở một tỉ lệ, nên khác biệt duy nhất là có bao nhiêu phân tử lấp đầy không gian. Tế bào chứa khoảng một trăm lần số phân tử lớn trong cùng một thể tích so với ống nghiệm."}
+::: figure fig:f1-06-opening-plate {fig=f1-06-opening-plate width=1 alt="Hai khung ở cùng một tỉ lệ. Khung bên trái, ghi là một ống nghiệm, cho thấy hai hình protein cách xa nhau trong khoảng trống, theo cách một enzyme được nghiên cứu trong phòng thí nghiệm. Khung bên phải, ghi là bên trong một tế bào, cho thấy cùng loại hình protein ấy xếp sát đến mức gần như chạm nhau, với hai ribosome, một sợi DNA và một sợi RNA nằm giữa chúng và chỉ còn những kênh nước mỏng. Cả hai khung được vẽ ở một tỉ lệ, nên khác biệt duy nhất là có bao nhiêu phân tử lấp đầy không gian. Tế bào chứa khoảng một trăm lần số phân tử lớn trong cùng một thể tích so với ống nghiệm."}
 Bên trái, các protein trong một ống nghiệm ở nồng độ mà phòng thí nghiệm dùng, 1 đến 10 gam trong một lít. Bên phải, bên trong một tế bào *Escherichia coli* ở cùng tỉ lệ, nơi các phân tử lớn đạt 300 đến 400 gam trong một lít và gần như chạm vào nhau. Cả hai được vẽ ở một tỉ lệ. Theo Goodsell [@goodsell1991]; nồng độ từ [@zimmerman1991].
 :::
 
@@ -43,7 +43,7 @@ Hãy trả lời năm câu hỏi này trước. Nếu một câu trả lời kh�
 
 Lối đi qua chương nằm trong @fig:f1-06-chapter-map. Bốn chặng đầu dựng nên bức tranh, mỗi lần một con số, từ nồng độ đến khoảng cách đến việc đám đông làm gì. Hai chặng cuối gom tất cả lại và làm sáng tỏ những lỗi thường gặp.
 
-::: figure fig:f1-06-chapter-map {fig=f1-06-chapter-map width=0.9 alt="Một con đường có sáu chặng, từ trái sang phải, mỗi chặng có một số và một biểu tượng nhỏ. Một, không phải nước loãng, một ống nghiệm. Hai, còn lại bao nhiêu chỗ, một hình vuông được lấp một phần bằng các hình. Ba, còn bao xa đến phân tử kế tiếp, hai quả cầu với một khoảng cách được đánh dấu giữa chúng. Bốn, sự chen chúc làm gì, một mũi tên ngoằn ngoèo ngắn giữa các hình. Năm, chen chúc qua các quy mô, một chồng thanh. Sáu, những ý tưởng sai cần để ý, một tam giác cảnh báo. Bốn chặng đầu dựng nên bức tranh; hai chặng cuối gom nó lại và làm sáng tỏ các lỗi."}
+::: figure fig:f1-06-chapter-map {fig=f1-06-chapter-map width=0.9 alt="Một con đường có sáu chặng, xếp thành hai hàng, mỗi hàng đọc từ trái sang phải, mỗi chặng có một số và một biểu tượng nhỏ. Một, không phải nước loãng, một ống nghiệm. Hai, còn lại bao nhiêu chỗ, một hình vuông được lấp một phần bằng các hình. Ba, còn bao xa đến phân tử kế tiếp, hai quả cầu với một khoảng cách được đánh dấu giữa chúng. Bốn, sự chen chúc làm gì, một mũi tên ngoằn ngoèo ngắn giữa các hình. Năm, chen chúc qua các quy mô, một chồng thanh. Sáu, những ý tưởng sai cần để ý, một tam giác cảnh báo. Bốn chặng đầu dựng nên bức tranh; hai chặng cuối gom nó lại và làm sáng tỏ các lỗi."}
 Sáu chặng, theo thứ tự bạn gặp. Bạn đo đám đông trong @sec:not-dilute-water, tìm xem nó chừa lại bao nhiêu chỗ trong @sec:how-much-room-is-left, đo khoảng cách giữa các phân tử trong @sec:how-far-to-the-next-molecule, thấy đám đông làm gì trong @sec:what-crowding-does, và gom tất cả lại trong @sec:crowds-across-scales và @sec:crowds-wrong-ideas.
 :::
 

@@ -20,24 +20,23 @@ BARS = [
 
 
 @figure("f1-12-doubling-times", size=(w(0.85), 2.3), aspect="auto",
-        alt="A chart with a logarithmic axis of doubling time, from about ten minutes to about a hundred years,"
-            " marked at one hour, one day and one year. Five bars grow from the left. E. coli in rich food is"
-            " shortest at about twenty minutes and drawn dark. Baker's yeast at about ninety minutes. A human cell"
-            " in a dish at about one day. Duckweed on a windowsill at about three days. The human population of the"
-            " last century is longest at about forty years. The bars span more than a millionfold in time, which"
-            " shows the same doubling arithmetic runs at paces from minutes to decades.")
+        alt="A chart with a logarithmic axis of doubling time, running from about ten minutes to about one"
+            " hundred years, marked at an hour, a day, a year. Five bars, each a living population. E. coli in"
+            " rich food is shortest at about twenty minutes. Baker's yeast at about ninety minutes. A human cell"
+            " in a dish at about one day. Duckweed on a windowsill at about three days. The human population of"
+            " the twentieth century longest at about forty years. The bars span more than a millionfold in time,"
+            " which shows that the same doubling arithmetic runs at paces from minutes to decades.")
 def doubling_times(c):
     def X(v):
         return ladder_x(v, LO, HI, X0, X1)
 
     ytop, ystep = 62, 11
-    ybase = ytop - ystep * len(BARS) - 6
+    ybase = ytop - ystep * len(BARS) + 1
     c.segment((X0, ybase), (X1, ybase), color="ink", width=1.0)
     for v, name in TICKS:
         x = X(v)
         c.tick((x, ybase), (0, -1), length=2.2)
         c.text((x, ybase - 3), name, pos="below", size="footnotesize", color="mutedtext")
-        c.segment((x, ybase), (x, ytop), color="muted", width=0.3, dash="dotted")
     c.text(((X0 + X1) / 2, ybase - 9), "doubling time", pos="below", size="footnotesize", color="mutedtext")
 
     for i, (name, value, label, fill) in enumerate(BARS):

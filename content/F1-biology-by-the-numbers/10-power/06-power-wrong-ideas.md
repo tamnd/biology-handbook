@@ -17,7 +17,7 @@ At rest the muscles are nearly switched off, burning under one watt a kilogram, 
 :::
 
 ::: misconception mis:f1-10-brain-cheap (The brain is cheap to run because it has no moving parts)
-The brain is one of the costliest organs in the body. It is about 2 per cent of the body weight but takes about a fifth of the resting power, close to 20 watts, because holding and resetting the ions across the membranes of its cells never stops and never comes cheap [@elia1992]. Having no moving parts does not make it cheap; the work is chemical, not mechanical. @sec:where-the-power-goes gives the figure.
+The brain is one of the costliest organs in the body. It is about 2 per cent of the body weight but takes about a fifth of the resting power, about 17 watts, because holding and resetting the ions across the membranes of its cells never stops and never comes cheap [@elia1992]. Having no moving parts does not make it cheap; the work is chemical, not mechanical. @sec:where-the-power-goes gives the figure.
 :::
 
 ::: misconception mis:f1-10-calorie-confusion (A food Calorie is the same as the calorie of chemistry)

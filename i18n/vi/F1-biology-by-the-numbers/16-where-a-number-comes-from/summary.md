@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F1-biology-by-the-numbers/16-where-a-number-comes-from/summary.md
-source_hash: 18b32ee0
+source_hash: c6d37e64
 translator: agent:f1-ch16
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ reviewed_by: ""
 
 @fig:f1-16-summary đặt chương lên một bức tranh.
 
-::: figure fig:f1-16-summary {fig=f1-16-summary width=1 alt="Bốn ô trong một hàng nối bởi các mũi tên, mỗi ô là một bước từ chương. Ô thứ nhất, dấu vết, cho thấy một kính lúp theo một mũi tên từ một bảng ngược về một bài báo và đọc lần một con số về nguồn sơ cấp của nó. Ô thứ hai, các phần, cho thấy một thẻ với bốn hàng và đọc phương pháp, sinh vật, điều kiện, biên độ. Ô thứ ba, các cảnh báo, cho thấy hai con số mờ và đọc lời tuyên bố mười trên một và bộ gen con amip mất nguồn. Ô thứ tư, bài học, đọc một con số đáng bằng dấu vết ngược tới phép đo. Bức tranh mang một ý, xuất xứ, từ dấu vết ngược tới bài học của tập."}
+::: figure fig:f1-16-summary {fig=f1-16-summary width=1 alt="Bốn ô trong một hàng nối bởi các mũi tên, mỗi ô là một bước từ chương. Ô thứ nhất, dấu vết, cho thấy một kính lúp theo một mũi tên từ một bảng ngược về một bài báo và đọc lần một con số về nguồn sơ cấp của nó. Ô thứ hai, các phần, cho thấy một thẻ với bốn hàng và đọc phương pháp, sinh vật, điều kiện, biên độ. Ô thứ ba, các cảnh báo, cho thấy hai con số mờ, 10 trên 1 và 200 lần, và đọc mười trên một và bộ gen con amip đã mất nguồn. Ô thứ tư, bài học, cho thấy một mũi tên đi vào một bài báo có biểu đồ và đọc con số đáng giá bằng đường về tới phép đo. Bức tranh mang một ý, xuất xứ, từ dấu vết ngược tới bài học của tập."}
 Chương trong một bức tranh. Một ý, xuất xứ, mang qua bốn bước: dấu vết ngược từ một con số về nguồn sơ cấp của nó; bốn phần một con số được đo mang theo, phương pháp, sinh vật, điều kiện và biên độ; hai con số cảnh báo mất nguồn; và bài học rằng một con số đáng đúng bằng dấu vết ngược tới phép đo đã làm ra nó. Che các đáp án và làm mỗi cái từ bước trước.
 :::
 

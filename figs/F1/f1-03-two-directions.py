@@ -26,7 +26,7 @@ def two_directions(c):
         c.tick((_x(v), 0), (0, -1), length=6, color="ink")
         c.text((_x(v), -0.15), "$10^{%d}$" % n, pos="below", size="footnotesize")
     # the band where the two routes agree
-    c.region([(_x(5e4), -0.4), (_x(1.3e5), -0.4), (_x(1.3e5), 1.5), (_x(5e4), 1.5)], color="accent")
+    c.region([(_x(5e4), 0), (_x(1.3e5), 0), (_x(1.3e5), 1.5), (_x(5e4), 1.5)], color="accent")
     c.text((_x(8e4), 1.75), "they agree here", pos="center", size="footnotesize", color="accent")
     # route one, from the left
     c.arrow((_x(1.2e4), 1.0), (_x(1e5), 1.0), color="ink", width=0.7)

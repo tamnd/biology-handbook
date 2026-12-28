@@ -1,7 +1,15 @@
-# F1, Chapter 2, fig:f1-02-chapter-map. Vietnamese labels.
-'1. The number in the news': '1. Con số trên báo'
-'2. A number needs a unit': '2. Một con số cần một đơn vị'
-'3. The powers of ten': '3. Các luỹ thừa của mười'
-'4. How many digits are real': '4. Bao nhiêu chữ số là thật'
-'5. A range, not a point': '5. Một khoảng, không phải một điểm'
-'6. Measure and report': '6. Đo và báo cáo'
+# F1, Chapter 2, fig:f1-02-chapter-map. The six stops of the chapter.
+"37": "37"
+"2": "2"
+"The number": "Con số"
+"in the news": "trên báo"
+"A number": "Một con số"
+"needs a unit": "cần một đơn vị"
+"The powers": "Các luỹ thừa"
+"of ten": "của mười"
+"How many": "Bao nhiêu"
+"digits are real": "chữ số là thật"
+"A range,": "Một khoảng,"
+"not a point": "không phải một điểm"
+"Measure": "Đo"
+"and report": "và báo cáo"

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F1-biology-by-the-numbers/12-growth/summary.md
-source_hash: 636afa1f
+source_hash: d9f75e2a
 translator: agent:f1-ch12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ reviewed_by: ""
 
 @fig:f1-12-summary đặt chương lên một bức tranh.
 
-::: figure fig:f1-12-summary {fig=f1-12-summary width=0.8 alt="Bốn khung thành một hàng nối bởi mũi tên, mỗi khung một bước đã tính từ chương. Khung thứ nhất, quy tắc, ghi số bằng khởi đầu nhân hai mũ n. Khung thứ hai, câu hỏi, cho thấy một con vi khuẩn và một quả cầu và ghi một tế bào lên khối lượng Trái Đất. Khung thứ ba, phép tính, ghi 132 lần nhân đôi, khoảng 44 giờ. Khung thứ tư, giới hạn, cho thấy một đường cong hình chữ S bằng phẳng lại ở một đường nét đứt và ghi một cái bình dừng ở khoảng 40 lần nhân đôi, sức chứa. Bức tranh cho thấy một quy tắc, nhân đôi, mang từ một câu hỏi qua một phép tính mất kiểm soát tới giới hạn luôn chặn nó lại."}
+::: figure fig:f1-12-summary {fig=f1-12-summary width=1 alt="Bốn khung thành một hàng nối bởi mũi tên, mỗi khung một bước đã tính từ chương. Khung thứ nhất, quy tắc, ghi số bằng khởi đầu nhân hai mũ n. Khung thứ hai, câu hỏi, cho thấy một con vi khuẩn và một quả cầu và ghi một tế bào lên khối lượng Trái Đất. Khung thứ ba, phép tính, ghi 132 lần nhân đôi, khoảng 44 giờ. Khung thứ tư, giới hạn, cho thấy một đường cong hình chữ S bằng phẳng lại ở một đường nét đứt và ghi một cái bình dừng ở khoảng 40 lần nhân đôi, sức chứa. Bức tranh cho thấy một quy tắc, nhân đôi, mang từ một câu hỏi qua một phép tính mất kiểm soát tới giới hạn luôn chặn nó lại."}
 Chương trong một bức tranh. Một quy tắc, một con số nhân với $2^n$ sau $n$ lần nhân đôi, mang qua bốn bước: câu hỏi một tế bào lên khối lượng Trái Đất; phép tính, 132 lần nhân đôi hay khoảng 44 giờ; và giới hạn, nơi một cái bình thật dừng ở khoảng 40 lần nhân đôi và đường cong bằng phẳng lại ở sức chứa của nó. Che các câu trả lời và làm mỗi bước từ bước trước.
 :::
 

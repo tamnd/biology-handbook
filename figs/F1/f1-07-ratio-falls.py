@@ -42,7 +42,7 @@ def ratio_falls(c):
         if v in xlabels:
             c.label((x, PY0 - 0.16), xlabels[v], pos="below", size="footnotesize", color="mutedtext")
         v *= 10
-    c.text((PX1 + 0.3, PY0 - 0.5), "width of a body", pos="left", size="footnotesize", color="mutedtext")
+    c.text((PX1 + 0.3, PY0 - 0.85), "width of a body", pos="left", size="footnotesize", color="mutedtext")
 
     # y ticks, powers of ten in per metre
     for p in range(0, 8):
@@ -50,12 +50,12 @@ def ratio_falls(c):
         y = py(yv)
         c.segment((PX0 - 0.08, y), (PX0 + 0.08, y), color="muted", width=0.7)
         c.label((PX0 - 0.14, y), rf"10^{{{p}}}", pos="left", size="footnotesize", color="mutedtext")
-    c.label((PX0 - 0.1, PY1 + 0.35), r"S/V \ / \ \mathrm{m}^{-1}", pos="right", size="footnotesize",
+    c.label((PX0 + 0.12, PY1 + 0.42), r"S/V \ / \ \mathrm{m}^{-1}", pos="right", size="footnotesize",
             color="mutedtext")
 
     # the falling line S/V = 6/L, from (1e-6, 6e6) to (6, 1)
     c.segment((px(1e-6), py(6e6)), (px(6.0), py(1.0)), color="accent", width=1.4)
-    c.label((px(3e-4), py(1.2e5)), r"S/V = 6/L", pos="above", size="footnotesize", color="accent")
+    c.label((px(5e-3) + 0.1, py(1.2e3) + 0.1), r"S/V = 6/L", pos="right", size="footnotesize", color="accent")
 
     # three bodies on the line
     pts = [(1e-6, 6e6, "bacterium"), (2e-5, 3e5, "human cell"), (1e0, 6e0, "a person")]

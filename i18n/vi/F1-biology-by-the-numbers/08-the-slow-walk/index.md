@@ -1,7 +1,7 @@
 ---
 title: Bước đi chậm
 source: content/F1-biology-by-the-numbers/08-the-slow-walk/index.md
-source_hash: 513c5e82
+source_hash: b66a9d9c
 translator: agent:f1-ch08
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Hãy trả lời năm câu hỏi này trước. Nếu một câu trả lời kh�
 
 Đường đi qua chương ở trong @fig:f1-08-chapter-map. Bốn chặng đầu dựng nên quy tắc, mỗi lần một bước, từ bước đi ngẫu nhiên đến con số bạn có thể mang theo. Hai chặng cuối đọc quy tắc qua các tầm cỡ của sự sống và dọn sạch những lỗi hay gặp.
 
-::: figure fig:f1-08-chapter-map {fig=f1-08-chapter-map width=0.9 alt="Một con đường với sáu chặng, từ trái sang phải, mỗi chặng có một con số và một biểu tượng nhỏ. Một, phân tử lung lay, một vệt gấp khúc ngắn. Hai, căn bậc hai của thời gian, một đường cong uốn gập khi nó đi lên. Ba, hệ số khuếch tán, một giọt nước ghi D. Bốn, thời gian là khoảng cách bình phương chia cho D, một hình vuông nhỏ. Năm, khuếch tán qua các tầm cỡ, ba cột cao dần. Sáu, những ý tưởng sai cần đề phòng, một tam giác cảnh báo. Bốn chặng đầu dựng nên quy tắc; hai chặng cuối đọc nó qua các tầm cỡ và dọn sạch những sai lầm."}
+::: figure fig:f1-08-chapter-map {fig=f1-08-chapter-map width=0.9 alt="Một con đường với sáu chặng, xếp thành hai hàng, mỗi hàng đọc từ trái sang phải, mỗi chặng có một con số và một biểu tượng nhỏ. Một, phân tử lung lay, một vệt gấp khúc ngắn. Hai, căn bậc hai của thời gian, một đường cong uốn gập khi nó đi lên. Ba, hệ số khuếch tán, một giọt nước ghi D. Bốn, thời gian là khoảng cách bình phương chia cho D, một hình vuông nhỏ. Năm, khuếch tán qua các tầm cỡ, ba cột cao dần. Sáu, những ý tưởng sai cần đề phòng, một tam giác cảnh báo. Bốn chặng đầu dựng nên quy tắc; hai chặng cuối đọc nó qua các tầm cỡ và dọn sạch những sai lầm."}
 Sáu chặng, theo thứ tự bạn gặp chúng. Bạn gặp cuộc đi bộ ở @sec:the-jiggling-molecule, tìm định luật căn bậc hai ở @sec:the-square-root-of-time, đặt một con số lên nó bằng $D$ ở @sec:the-diffusion-coefficient, đạt tới quy tắc ở @sec:time-is-distance-squared-over-d, và đọc nó qua sự sống ở @sec:diffusion-across-scales và @sec:diffusion-wrong-ideas.
 :::
 

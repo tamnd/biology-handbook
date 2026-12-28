@@ -1,7 +1,7 @@
 ---
 title: Những con số nằm lòng
 source: content/F1-biology-by-the-numbers/04-rules-of-thumb/index.md
-source_hash: 9e7ab6b2
+source_hash: a80f1cdb
 translator: agent:f1-ch04
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Hãy trả lời năm câu hỏi này trước. Nếu một đáp số không đ
 
 Đường đi qua chương ở @fig:f1-04-chapter-map. Hai chặng đầu gom các con số. Hai chặng giữa cho thấy cách dùng chúng và vì sao mỗi con số cần một điều kiện. Hai chặng cuối đặt bộ số qua các thang của sự sống và dọn sạch các lầm tưởng thường gặp.
 
-::: figure fig:f1-04-chapter-map {fig=f1-04-chapter-map width=0.9 alt="Một con đường với sáu chặng, từ trái sang phải, mỗi chặng kèm một con số và một biểu tượng nhỏ. Một, một nhúm con số, một tấm thẻ nhỏ. Hai, hai mươi con số để biết, một danh sách. Ba, cách dùng một con số mốc, một dấu đúng và một dấu sai để kiểm. Bốn, mỗi con số có một điều kiện, một nhiệt kế. Năm, qua các thang, một cái thang bốn dải. Sáu, các ý sai phải để ý, một tam giác cảnh báo. Hai chặng đầu gom bộ số; hai chặng giữa dùng nó và đặt điều kiện cho nó; hai chặng cuối đặt nó vào chỗ và dọn sạch các lầm tưởng."}
+::: figure fig:f1-04-chapter-map {fig=f1-04-chapter-map width=0.9 alt="Một con đường với sáu chặng, xếp thành hai hàng, mỗi hàng đọc từ trái sang phải, mỗi chặng kèm một con số và một biểu tượng nhỏ. Một, một nhúm con số, một tấm thẻ nhỏ. Hai, hai mươi con số để biết, một danh sách. Ba, cách dùng một con số mốc, một dấu đúng và một dấu sai để kiểm. Bốn, mỗi con số có một điều kiện, một nhiệt kế. Năm, qua các thang, một cái thang bốn dải. Sáu, các ý sai phải để ý, một tam giác cảnh báo. Hai chặng đầu gom bộ số; hai chặng giữa dùng nó và đặt điều kiện cho nó; hai chặng cuối đặt nó vào chỗ và dọn sạch các lầm tưởng."}
 Sáu chặng, theo thứ tự bạn gặp chúng. Bạn gặp ý về một con số đáng giữ ở @sec:a-handful-of-numbers, thấy cả bộ số ở @sec:the-twenty-to-know, dùng một con số mốc ở @sec:how-to-use-a-benchmark, cho mỗi con số điều kiện của nó ở @sec:every-number-has-a-condition, và gom tất cả ở @sec:rules-of-thumb-across-scales và @sec:rules-of-thumb-wrong-ideas.
 :::
 

@@ -48,15 +48,15 @@ def block(c, origin, edge, n, gap, key="accent"):
     o = np.asarray(origin, float)
     s = edge / n
     cells = [(i, j, k) for i in range(n) for j in range(n) for k in range(n)]
-    for i, j, k in sorted(cells, key=lambda t: (-t[2], -t[1], t[0])):
+    for i, j, k in sorted(cells, key=lambda t: (-t[2], t[1], t[0])):
         corner = o + (i * (s + gap)) * np.array([1.0, 0.0]) + (j * (s + gap)) * np.array([0.0, 1.0]) \
             + k * (s + gap) * DEPTH
         faces = set()
         if n > 1:
-            if k < n - 1:
+            if j < n - 1:
                 faces.add("top")
             if i < n - 1:
                 faces.add("right")
-            if j < n - 1 or k < n - 1:
+            if k > 0:
                 faces.add("front")
         cube(c, corner, s, faces, key=key)

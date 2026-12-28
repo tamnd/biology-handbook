@@ -1,5 +1,10 @@
 # F1, Chapter 9, fig:f1-09-summary. Labels for the one-picture summary.
-"one protein": "một protein"
-"one genome": "một hệ gene"
-"one cell": "một tế bào"
-"floor: shortest division time": "sàn: thời gian phân chia ngắn nhất"
+'one protein': 'một protein'
+'one genome': 'một hệ gene'
+'one cell': 'một tế bào'
+'floor: the shortest': 'sàn: thời gian phân'
+'division time': 'chia ngắn nhất'
+'$\dfrac{10^{9}\,\mathrm{aa}}{4\times10^{4}\ \mathrm{ribosomes}}$': '$\dfrac{10^{9}\,\mathrm{aa}}{4\times10^{4}\ \mathrm{ribosome}}$'
+'$\approx 40\,\mathrm{min}$': '$\approx 40\,\text{phút}$'
+'$\approx 20\,\mathrm{min}$': '$\approx 20\,\text{phút}$'
+'$\dfrac{300\,\mathrm{aa}}{20/\mathrm{s}}$': '$\dfrac{300\,\mathrm{aa}}{20/\mathrm{s}}$'

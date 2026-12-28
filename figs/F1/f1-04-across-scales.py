@@ -5,35 +5,39 @@ A number at a high scale is reached by multiplying the numbers at the scale belo
 from _f1_04 import CODE, w  # noqa: F401
 from bhb.figlib import figure, tint
 
-# (x centre, bottom y, name, chips top to bottom)
+
+# name, then the numbers of the scale and what each one is
 STATIONS = [
-    (1.4, 0.3, "molecule", [r"110\ \mathrm{Da}", r"2.5\ \mathrm{kJ/mol}", r"20\ \mathrm{nm}"]),
-    (3.9, 0.7, "cell", [r"1\ \mu\mathrm{m}^3", r"3\times10^{6}", r"20\ \mathrm{min}"]),
-    (6.5, 1.1, "body", [r"3\times10^{13}", r"100\ \mathrm{W}"]),
-    (9.1, 1.5, "planet", [r"550\ \mathrm{Gt}"]),
+    ("molecule", [("$110\\ \\mathrm{Da}$", "amino acid"), ("$2.5\\ \\mathrm{kJ/mol}$", "thermal energy"),
+                  ("$20\\ \\mathrm{nm}$", "ribosome")]),
+    ("cell", [("$1\\ \\mu\\mathrm{m}^3$", "E. coli cell"), ("$3\\times10^{6}$", "proteins in it"),
+              ("$20\\ \\mathrm{min}$", "doubling time")]),
+    ("body", [("$3\\times10^{13}$", "cells"), ("$100\\ \\mathrm{W}$", "power at rest")]),
+    ("planet", [("$550\\ \\mathrm{Gt}$", "carbon of all life")]),
 ]
-CW, CH = 1.05, 2.4
+CARD, GAP, STEP = 1.12, 0.26, 0.24          # inches: width of a card, space between two, rise from one to the next
 
 
-@figure("f1-04-across-scales", size=(w(1), 3.6), aspect="auto",
-        alt="Four stations along an arrow that climbs from left to right, one for each scale of life. The first, the"
-            " molecule, lists an amino acid at 110 daltons, the thermal energy 2.5 kilojoules per mole, and a ribosome"
-            " 20 nanometres across. The second, the cell, lists an Escherichia coli of one cubic micrometre, three"
-            " million proteins, and a doubling time of twenty minutes. The third, the body, lists thirty trillion"
-            " cells and a resting power of one hundred watts. The fourth, the planet, lists 550 gigatonnes of carbon"
-            " in all life. Arrows between the stations are labelled multiply, to show that a number at one scale is"
-            " reached by multiplying the numbers at the scale below.")
+@figure("f1-04-across-scales", size=(w(1.0), 2.6), aspect="equal",
+        alt="Four cards in a row, each higher than the last, above an arrow that climbs from left to right, one"
+            " card for each scale of life. The first card, the molecule, lists an amino acid at 110 daltons, the"
+            " thermal energy 2.5 kilojoules per mole, and a ribosome 20 nanometres across. The second, the cell,"
+            " lists an Escherichia coli of one cubic micrometre, three million proteins, and a doubling time of"
+            " twenty minutes. The third, the body, lists thirty trillion cells and a resting power of one"
+            " hundred watts. The fourth, the planet, lists 550 gigatonnes of carbon in all life. Arrows between"
+            " the cards carry a multiplication sign, to show that a number at one scale is reached by"
+            " multiplying the numbers at the scale below.")
 def across_scales(c):
-    c.arrow((0.4, 0.5), (9.9, 3.5), color="muted", width=1.0)
-    mids = []
-    for cx, y0, name, chips in STATIONS:
-        top = y0 + CH
-        c.rounded_rect(cx - CW, y0, cx + CW, top, 0.2, color="muted", width=0.9, fill=tint("ink", 0.98))
-        c.text((cx, top - 0.3), name, pos="center", size="footnotesize")
-        for i, chip in enumerate(chips):
-            c.label((cx, top - 0.75 - i * 0.5), chip, pos="center", size="footnotesize", color="ink")
-        mids.append((cx, (y0 + top) / 2))
-    for (x0, y0), (x1, y1) in zip(mids[:-1], mids[1:]):
-        c.arrow((x0 + CW, y0), (x1 - CW, y1), color="accent", width=0.8)
-        c.label(((x0 + CW + x1 - CW) / 2, (y0 + y1) / 2 + 0.28), r"\times", pos="center",
-                size="footnotesize", color="accent")
+    # the unit of the canvas is one inch
+    for i, (name, numbers) in enumerate(STATIONS):
+        x, y = i * (CARD + GAP), i * STEP
+        c.rounded_rect(x, y, x + CARD, y + 1.45, 0.06, color="muted", width=0.9, fill=tint("ink", 0.98))
+        c.text((x + CARD / 2, y + 1.32), "\\strut " + name, size="footnotesize", color="accent")
+        for k, (value, what) in enumerate(numbers):
+            c.text((x + CARD / 2, y + 1.08 - 0.39 * k), "\\strut " + value, size="footnotesize")
+            c.text((x + CARD / 2, y + 0.92 - 0.39 * k), "\\strut " + what, size="footnotesize", color="mutedtext")
+        if i < 3:
+            c.arrow((x + CARD + 0.02, y + 0.84), (x + CARD + GAP - 0.02, y + 0.84), color="accent", width=0.8)
+            c.text((x + CARD + GAP / 2, y + 0.96), "$\\times$", size="footnotesize", color="accent")
+    # the climb from scale to scale
+    c.arrow((0.55, -0.16), (0.55 + 3.3 * (CARD + GAP), -0.16 + 3.3 * STEP), color="muted", width=0.9)

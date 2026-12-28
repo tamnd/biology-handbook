@@ -1,13 +1,13 @@
 ---
 title: Tốc độ chế tạo
 source: content/F1-biology-by-the-numbers/09-the-speed-of-making/index.md
-source_hash: b5621707
+source_hash: e52b8745
 translator: agent:f1-ch09
 reviewed_by: ""
 ---
 
-::: figure fig:f1-09-opening-plate {fig=f1-09-opening-plate width=1 alt="Ba dây chuyền lắp ráp vẽ chồng lên nhau, mỗi dây là một đường ray với một cỗ máy trên đó thêm các hạt vào một chuỗi đang lớn. Dây trên cùng là một ribosome đang dựng một protein, và nó thêm khoảng hai mươi hạt mỗi giây. Dây ở giữa là một RNA polymerase chép DNA thành RNA, và nó thêm khoảng sáu mươi hạt mỗi giây. Dây dưới cùng là một DNA polymerase chép DNA, và nó thêm khoảng một nghìn hạt mỗi giây, thể hiện bằng một chuỗi hoàn thành dài hơn nhiều trong cùng thời gian. Một chiếc đồng hồ bên cạnh ba dây chỉ một giây. Bức tranh cho thấy ba cỗ máy chế tạo của một tế bào chạy ở những tốc độ khác nhau, đã đo được."}
-Ba cỗ máy dựng nên các phân tử lớn của một tế bào, mỗi cỗ vẽ như một dây chuyền lắp ráp thêm từng đơn phân một. Trong một giây, ribosome thêm khoảng 20 amino acid, RNA polymerase khoảng 60 nucleotide, và DNA polymerase khoảng 1000 nucleotide. Tốc độ lấy từ [@bremer1996], [@vogel1994] và [@cooper1968]; gom trong [@milo2015].
+::: figure fig:f1-09-opening-plate {fig=f1-09-opening-plate width=1 alt="Ba dây chuyền lắp ráp vẽ chồng lên nhau, mỗi dây là một đường ray với một cỗ máy trên đó thêm các hạt vào một chuỗi đang lớn. Dây trên cùng là một ribosome đang dựng một protein, và nó thêm khoảng hai mươi đơn vị mỗi giây, vẽ thành một hạt. Dây ở giữa là một RNA polymerase chép DNA thành RNA, và nó thêm khoảng sáu mươi đơn vị mỗi giây, vẽ thành ba hạt. Dây dưới cùng là một DNA polymerase chép DNA, và nó thêm khoảng một nghìn đơn vị mỗi giây, vẽ thành một chuỗi năm mươi hạt trong cùng thời gian. Một ghi chú nói rằng một hạt thay cho hai mươi đơn phân. Một chiếc đồng hồ bên cạnh ba dây chỉ một giây. Bức tranh cho thấy ba cỗ máy chế tạo của một tế bào chạy ở những tốc độ khác nhau, đã đo được."}
+Ba cỗ máy dựng nên các phân tử lớn của một tế bào, mỗi cỗ vẽ như một dây chuyền lắp ráp thêm từng đơn phân một. Trong một giây, ribosome thêm khoảng 20 amino acid, RNA polymerase khoảng 60 nucleotide, và DNA polymerase khoảng 1000 nucleotide. Một hạt thay cho 20 đơn phân. Tốc độ lấy từ [@bremer1996], [@vogel1994] và [@cooper1968]; gom trong [@milo2015].
 :::
 
 Năm 1968 Stephen Cooper và Charles Helmstetter bấm giờ một trong những câu đố lâu đời nhất trong ngành nghiên cứu vi khuẩn. Một tế bào *Escherichia coli* trong môi trường giàu phân chia khoảng mỗi 20 phút một lần. Thế mà khi họ đo tế bào mất bao lâu để chép xong vòng DNA duy nhất của nó, từ lúc bắt đầu một vòng tới lúc kết thúc, họ thấy khoảng 40 phút [@cooper1968]. Phép tính không khớp. Một tế bào cần 40 phút để chép DNA của nó thì không thể trao một bản đầy đủ cho mỗi tế bào con mỗi 20 phút, trừ khi có điều gì đó trong bức tranh đơn giản là sai. Cooper và Helmstetter đã tìm ra điều đó, và câu trả lời là trái tim của chương này: một tế bào không chờ một bản chép xong trước khi bắt đầu bản kế tiếp.
@@ -43,7 +43,7 @@ Hãy trả lời năm câu hỏi này trước. Nếu một câu trả lời kh�
 
 Đường đi qua chương ở trong @fig:f1-09-chapter-map. Ba điểm dừng đầu học các tốc độ, mỗi lần một cỗ máy. Hai điểm tiếp theo đưa các tốc độ vào việc, trên một protein và trên cả một tế bào. Hai điểm cuối gom chương lại và làm rõ các lỗi thường gặp.
 
-::: figure fig:f1-09-chapter-map {fig=f1-09-chapter-map width=0.9 alt="Một con đường với bảy điểm dừng, từ trái sang phải, mỗi điểm có một con số và một biểu tượng nhỏ. Một, dây chuyền lắp ráp, một đường ray với một hạt được thêm. Hai, ribosome, một ribosome hai phần trên một sợi. Ba, các polymerase, hai sợi tách ra. Bốn, sao chép hệ gene, một vòng tròn với hai chạc. Năm, dựng nên một tế bào, một tế bào đang phân chia với một đồng hồ. Sáu, tốc độ chế tạo qua các thang bậc, một chồng thanh. Bảy, những ý tưởng sai cần đề phòng, một tam giác cảnh báo. Ba điểm đầu học các tốc độ, hai điểm tiếp dùng chúng, và hai điểm cuối gom chương lại."}
+::: figure fig:f1-09-chapter-map {fig=f1-09-chapter-map width=0.9 alt="Một con đường với bảy điểm dừng, xếp thành hai hàng, mỗi hàng đọc từ trái sang phải, mỗi điểm có một con số và một biểu tượng nhỏ. Một, dây chuyền lắp ráp, một đường ray với một hạt được thêm. Hai, ribosome, một ribosome hai phần trên một sợi. Ba, các polymerase, hai sợi tách ra. Bốn, sao chép hệ gene, một vòng tròn với hai chạc. Năm, dựng nên một tế bào, một tế bào đang phân chia với một đồng hồ. Sáu, tốc độ chế tạo qua các thang bậc, một chồng thanh. Bảy, những ý tưởng sai cần đề phòng, một tam giác cảnh báo. Ba điểm đầu học các tốc độ, hai điểm tiếp dùng chúng, và hai điểm cuối gom chương lại."}
 Bảy điểm dừng, theo thứ tự bạn gặp chúng. Bạn gặp ý tưởng về một tốc độ chế tạo ở @sec:the-assembly-line, bấm giờ ribosome ở @sec:the-ribosome, thêm hai polymerase ở @sec:the-polymerases, chép hệ gene ở @sec:copying-the-genome, dựng cả một tế bào ở @sec:building-a-cell, và gom tất cả lại ở @sec:speed-of-making-across-scales và @sec:speed-of-making-wrong-ideas.
 :::
 

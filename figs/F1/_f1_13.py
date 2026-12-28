@@ -21,26 +21,18 @@ def log_x(value: float, lo: float, hi: float, x0: float, x1: float) -> float:
     return x0 + f * (x1 - x0)
 
 
-def person(c, cx, cy, s=0.6):
-    """A simple standing human figure, a head and a body."""
-    c.circle((cx, cy + 1.0 * s), 0.32 * s, color="ink", width=1.0, fill="white")
-    c.path([(cx, cy + 0.68 * s), (cx, cy - 0.5 * s)], color="ink", width=1.0)
-    c.segment((cx - 0.5 * s, cy + 0.35 * s), (cx + 0.5 * s, cy + 0.35 * s), color="ink", width=1.0)
-    c.segment((cx, cy - 0.5 * s), (cx - 0.35 * s, cy - 1.1 * s), color="ink", width=1.0)
-    c.segment((cx, cy - 0.5 * s), (cx + 0.35 * s, cy - 1.1 * s), color="ink", width=1.0)
+def onion(c, x, y, h):
+    """An onion bulb of height h inches centred at (x, y): a round body drawn up to a neck, with the lines of its skins."""
+    half = [(0.0, -0.5), (0.3, -0.42), (0.44, -0.16), (0.36, 0.12), (0.14, 0.3), (0.06, 0.5)]
 
+    def side(k):
+        return [(x + k * h * a, y + h * b) for a, b in half]
 
-def onion(c, cx, cy, s=0.6):
-    """An onion bulb, a rounded body with a pointed top and a few vertical lines."""
-    c.path([(cx, cy + 1.25 * s), (cx + 0.9 * s, cy + 0.1 * s), (cx + 0.55 * s, cy - 1.0 * s),
-            (cx - 0.55 * s, cy - 1.0 * s), (cx - 0.9 * s, cy + 0.1 * s), (cx, cy + 1.25 * s)],
-           color="ink", width=1.1, closed=True, fill=tint("ink", 0.9))
-    c.segment((cx, cy + 1.25 * s), (cx, cy + 1.7 * s), color="ink", width=0.8)
-    c.segment((cx - 0.12 * s, cy + 1.25 * s), (cx - 0.2 * s, cy + 1.6 * s), color="ink", width=0.7)
-    c.segment((cx + 0.12 * s, cy + 1.25 * s), (cx + 0.2 * s, cy + 1.6 * s), color="ink", width=0.7)
-    for dx in (-0.35, 0.0, 0.35):
-        c.path([(cx + dx * s, cy + 1.0 * s), (cx + dx * 1.7 * s, cy + 0.0 * s), (cx + dx * s, cy - 0.95 * s)],
-               color="muted", width=0.5)
+    c.spline(side(1) + side(-1)[::-1][:-1], closed=True, color="ink", width=1.0, fill=tint("ink", 0.9))
+    for k in (-0.62, -0.22, 0.22, 0.62):
+        c.spline(side(k)[:-1], color="muted", width=0.6)
+    for k in (-0.05, 0.0, 0.05):
+        c.segment((x + k * h, y - 0.5 * h), (x + 1.8 * k * h, y - 0.58 * h), color="ink", width=0.6)
 
 
 def dna_strip(c, x0, x1, y, h=0.22, genes=(), shade=False):

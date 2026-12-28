@@ -29,7 +29,7 @@ Give each length with the prefix that makes the coefficient a number between 1 a
 :::
 
 ::: exercise exr:f1-02-count-figures {level=1 kind=context}
-How many significant figures does each number have: \qty{7.45}{mm}; \qty{0.0040}{m}; $\qty{3.00e13}{}$; 500 written plainly; $\qty{5e2}{}$?
+How many significant figures does each number have: \qty{7.45}{cm}; \qty{0.0040}{m}; $\qty{3.00e13}{}$; 500 written plainly; $\qty{5e2}{}$?
 :::
 
 ::: exercise exr:f1-02-round-product {level=2 kind=computation}

@@ -12,11 +12,13 @@ MAX = 1.0e14
 
 
 @figure("f1-11-ten-to-one", size=(w(0.85), 2.2), aspect="auto",
-        alt="Two rows compare the old claim and the new count on the same scale. The top row, the old claim from a"
-            " 1972 estimate, has a short human cell bar at ten to the thirteen and a bacteria bar ten times as long"
-            " at ten to the fourteen, ratio ten to one. The bottom row, the 2016 recount, has a human cell bar at"
-            " three times ten to the thirteen and a bacteria bar only a little longer at three point eight times ten"
-            " to the thirteen, ratio about one point three to one.")
+        alt="Two rows compare the old claim and the new count. The top row, labelled the old claim from a 1972"
+            " estimate, shows a short bar of human cells at ten to the thirteen and a bar of bacteria ten times"
+            " as long at ten to the fourteen, with the ratio ten to one. The bottom row, labelled the 2016"
+            " recount, shows a bar of human cells at three times ten to the thirteen and a bar of bacteria only"
+            " a little longer at three point eight times ten to the thirteen, with the ratio about one point"
+            " three to one. The picture shows that the careful recount cut the bacteria figure by a factor of"
+            " about three and brought the ratio down from ten to one to about one.")
 def ten_to_one(c):
     def bar(y, value, label, fill):
         xb = X0 + (value / MAX) * (X1 - X0)

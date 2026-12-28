@@ -1,7 +1,7 @@
 ---
 title: Các thể tích cần biết
 source: content/F1-biology-by-the-numbers/05-counting-molecules/03-the-volumes-to-know.md
-source_hash: 4b0bb91d
+source_hash: e925d1e9
 translator: agent:f1-ch05
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Ba thể tích phủ hầu hết sinh học tế bào, mỗi thể tích đúng 
 | \qty{40}{fL} | nấm men nảy chồi | một tế bào; từ khoảng 20 đến \qty{80}{fL} tùy giai đoạn sinh trưởng | [@milo2015] |
 | \qty{2000}{fL} | một tế bào người | một tế bào điển hình, khoảng 2 đến \qty{4}{pL}; nó thay đổi tùy loại tế bào | [@milo2015] |
 
-::: figure fig:f1-05-cell-volumes {fig=f1-05-cell-volumes width=0.85 alt="Ba tế bào vẽ theo đúng tỉ lệ trên một trục thể tích đánh dấu bằng femtôlít theo lũy thừa của mười, từ một đến mười nghìn. Một que nhỏ bên trái là Escherichia coli ở một femtôlít, bằng một micrômét khối. Một tế bào tròn ở giữa là nấm men nảy chồi ở khoảng bốn mươi femtôlít. Một tế bào tròn lớn bên phải là một tế bào người ở khoảng hai nghìn femtôlít, tức hai picôlít. Một ghi chú trên trục ghi một femtôlít là một micrômét khối. Các tế bào lớn dần từ trái sang phải theo cấp nghìn, nên một tế bào người chứa thể tích gấp vài nghìn lần một vi khuẩn."}
+::: figure fig:f1-05-cell-volumes {fig=f1-05-cell-volumes width=0.85 alt="Ba tế bào vẽ theo đúng tỉ lệ bên trên một trục thể tích đánh dấu bằng femtôlít theo lũy thừa của mười, từ một đến mười nghìn. Một que nhỏ bên trái là Escherichia coli ở một femtôlít, bằng một micrômét khối. Một tế bào tròn ở giữa là nấm men nảy chồi ở khoảng bốn mươi femtôlít. Một tế bào tròn lớn bên phải là một tế bào người ở khoảng hai nghìn femtôlít, tức hai picôlít. Một ghi chú trên trục ghi một femtôlít là một micrômét khối. Các tế bào lớn dần từ trái sang phải theo cấp nghìn, nên một tế bào người chứa thể tích gấp vài nghìn lần một vi khuẩn."}
 Ba thể tích tế bào cần mang theo, vẽ theo đúng tỉ lệ trên một trục thể tích theo lũy thừa của mười. Một *E. coli* vào khoảng \qty{1}{fL}, một tế bào nấm men khoảng \qty{40}{fL}, và một tế bào người khoảng \qty{2000}{fL}, tức \qty{2}{pL}. Một tế bào người chứa thể tích gấp vài nghìn lần một vi khuẩn, nên ở cùng nồng độ nó chứa số đếm gấp vài nghìn lần.
 :::
 

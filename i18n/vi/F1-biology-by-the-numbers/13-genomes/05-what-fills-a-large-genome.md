@@ -1,7 +1,7 @@
 ---
 title: Cái gì lấp một hệ gene lớn
 source: content/F1-biology-by-the-numbers/13-genomes/05-what-fills-a-large-genome.md
-source_hash: 416c981e
+source_hash: 39de3142
 translator: agent:f1-ch13
 reviewed_by: ""
 ---
@@ -20,7 +20,19 @@ $$ 1\% \text{ mã} \;+\; 25\% \text{ intron} \;+\; 50\% \text{ lặp lại} \;+\
 Mã là lát nhỏ nhất xa nhất. Một hệ gene lớn phần lớn là các lặp lại, với các gene là một chút gia vị mỏng rải qua nó.
 :::
 
-Giờ phép thử hành tây tự trả lời. Hành tây mang năm lần nhiều DNA hơn một con người nhưng khoảng cùng số gene, nên DNA thừa không phải gene. Nó là nhiều chất độn hơn, trên hết là nhiều DNA lặp lại hơn và nhiều bản yếu tố di động hơn, đã chất lên trong dòng hành tây nhiều hơn trong dòng người. Con cá phổi và *Paris japonica* là cùng câu chuyện đẩy xa hơn: các hệ gene khổng lồ, số gene thường, khác biệt làm nên gần như hoàn toàn bởi các lặp lại. Con cá nóc thì ngược lại: một hệ gene nhỏ với số gene thường, vì dòng của nó đã rụng phần lớn chất độn và dồn các gene của nó sát nhau.
+::: estimate est:f1-13-onion-genes (Gene thừa có giải thích được hành tây không?)
+Hệ gene hành tây là khoảng $16 \times 10^9$ cặp base và hệ gene người khoảng $3.2 \times 10^9$, nên có khoảng $12.8 \times 10^9$ cặp base thừa cần giải thích. Hành tây có khoảng 66000 gene, mỗi gene dài trung bình khoảng 8800 cặp base, tính cả các intron [@cho2025]. Gộp lại, các gene của nó chiếm khoảng
+
+$$ 66000 \times 8800 \approx 5.8 \times 10^{8} \text{ cặp base}. $$
+
+Đặt cạnh DNA thừa, đó là
+
+$$ \frac{5.8 \times 10^8}{12.8 \times 10^9} \approx 0.045, $$
+
+giữa bốn và năm phần trong một trăm. Vậy dù mọi gene của hành tây đều là gene thừa, các gene cũng chỉ giải thích được chưa tới một phần hai mươi của khác biệt. Các đoạn lặp lại lấp khoảng 77 phần trăm hệ gene hành tây [@cho2025], tức khoảng 12 tỉ cặp base, gần bằng toàn bộ khác biệt.
+:::
+
+Giờ phép thử hành tây tự trả lời. Hành tây mang năm lần nhiều DNA hơn một con người và khoảng ba lần nhiều gene hơn, nhưng các gene chiếm ít chỗ tới mức chúng không thể giải thích khác biệt. DNA thừa là nhiều chất độn hơn, trên hết là nhiều DNA lặp lại hơn và nhiều bản yếu tố di động hơn, đã chất lên trong dòng hành tây nhiều hơn trong dòng người. Con cá phổi là cùng câu chuyện đẩy xa hơn: một hệ gene khổng lồ, số gene thường, khác biệt làm nên gần như hoàn toàn bởi các lặp lại. Với *Paris japonica* và loài dương xỉ kia, câu trả lời có lẽ cũng như vậy, nhưng một kích thước thì không chứng minh được điều đó. Con cá nóc thì ngược lại: một hệ gene nhỏ với số gene thường, vì dòng của nó đã rụng phần lớn chất độn và dồn các gene của nó sát nhau.
 
 Điều này để lại một mẩu việc chưa xong thật thà, và nó có một cái tên. Vì sao một dòng cụ thể chất lên một hệ gene lớn và dòng khác rụng chất độn của nó thì chưa được hiểu đầy đủ. Một ít DNA thừa ảnh hưởng cỡ của tế bào và nhịp chia của nó, một ít có thể gần trung tính, được chép vì nó giỏi được chép và được dung vì nó gây ít hại. Câu hỏi đặt lại, vì sao các hệ gene giữ các lượng DNA mà chúng giữ, được gọi là điều bí giá trị C, để đánh dấu rằng nghịch lí của số gene được giải nhưng bản kể sâu hơn về các lượng thì không [@gregory2001]. Chương khép lại nghịch lí và để điều bí mở, đó là trạng thái thật thà của đề tài.
 
@@ -29,5 +41,5 @@ Giờ phép thử hành tây tự trả lời. Hành tây mang năm lần nhiề
 :::
 
 ::: check chk:f1-13-onion-resolved
-Dùng các chất độn để trả lời phép thử hành tây. Vì hành tây có khoảng cùng số gene như một con người nhưng năm lần nhiều DNA hơn, DNA thừa làm bằng gì?
+Dùng các chất độn để trả lời phép thử hành tây. Hành tây có khoảng ba lần nhiều gene và năm lần nhiều DNA hơn một con người. Vì sao các gene không thể giải thích DNA thừa, và DNA thừa làm bằng gì?
 :::

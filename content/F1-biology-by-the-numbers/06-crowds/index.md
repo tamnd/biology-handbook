@@ -2,7 +2,7 @@
 title: Crowds
 ---
 
-::: figure fig:f1-06-opening-plate {fig=f1-06-opening-plate width=1 alt="Two panels at the same scale. The left panel, marked a test tube, shows a few protein shapes scattered in clear space with wide gaps between them, the way an enzyme is studied in the laboratory. The right panel, marked the inside of a cell, shows the same kind of protein shapes packed almost solid, with ribosomes, strands of RNA and DNA threaded between them and only thin channels of water left. Both panels are drawn to one scale, so the only difference is how many molecules fill the space. The cell holds about a hundred times as many large molecules in the same volume as the tube."}
+::: figure fig:f1-06-opening-plate {fig=f1-06-opening-plate width=1 alt="Two panels at the same scale. The left panel, marked a test tube, shows two protein shapes far apart in clear space, the way an enzyme is studied in the laboratory. The right panel, marked the inside of a cell, shows the same kind of protein shapes packed so close that they almost touch, with two ribosomes, a strand of DNA and a strand of RNA between them and only thin channels of water left. Both panels are drawn to one scale, so the only difference is how many molecules fill the space. The cell holds about a hundred times as many large molecules in the same volume as the tube."}
 Left, proteins in a test tube at the concentration a laboratory uses, 1 to 10 grams in a litre. Right, the inside of an *Escherichia coli* cell at the same scale, where large molecules reach 300 to 400 grams in a litre and almost touch. Both are drawn to one scale. After Goodsell [@goodsell1991]; concentration from [@zimmerman1991].
 :::
 
@@ -39,7 +39,7 @@ Answer these five questions first. If an answer does not come, read the place na
 
 The way through the chapter is in @fig:f1-06-chapter-map. The first four stops build the picture, one number at a time, from the concentration to the spacing to what the crowd does. The last two put it together and clear up the common mistakes.
 
-::: figure fig:f1-06-chapter-map {fig=f1-06-chapter-map width=0.9 alt="A path with six stops, left to right, each with a number and a small icon. One, not dilute water, a test tube. Two, how much room is left, a square part filled with shapes. Three, how far to the next molecule, two balls with a gap marked between them. Four, what crowding does, a short crooked arrow among shapes. Five, crowds across scales, a stack of bars. Six, wrong ideas to watch for, a warning triangle. The first four build the picture; the last two gather it and clear up the mistakes."}
+::: figure fig:f1-06-chapter-map {fig=f1-06-chapter-map width=0.9 alt="A path with six stops, in two rows, each read from left to right, each with a number and a small icon. One, not dilute water, a test tube. Two, how much room is left, a square part filled with shapes. Three, how far to the next molecule, two balls with a gap marked between them. Four, what crowding does, a short crooked arrow among shapes. Five, crowds across scales, a stack of bars. Six, wrong ideas to watch for, a warning triangle. The first four build the picture; the last two gather it and clear up the mistakes."}
 Six stops, in the order you meet them. You measure the crowd in @sec:not-dilute-water, find how much room it leaves in @sec:how-much-room-is-left, measure the gap between molecules in @sec:how-far-to-the-next-molecule, see what the crowd does in @sec:what-crowding-does, and gather it all in @sec:crowds-across-scales and @sec:crowds-wrong-ideas.
 :::
 

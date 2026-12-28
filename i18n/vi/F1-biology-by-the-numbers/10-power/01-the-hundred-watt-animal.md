@@ -1,7 +1,7 @@
 ---
 title: Con vật trăm oát
 source: content/F1-biology-by-the-numbers/10-power/01-the-hundred-watt-animal.md
-source_hash: 2adb992e
+source_hash: 7b7fc412
 translator: agent:f1-ch10
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Không có nguy hiểm vật lý nào trong bài này. Điều duy nhất cần 
 *Tiếp theo.* So con số của bạn với một người ở chung. Một người lớn hơn thường đọc ra cao hơn về tổng oát. Người lớn hơn đó cũng đọc ra cao hơn cho mỗi kilôgam cơ thể, hay thấp hơn? Hãy giữ câu hỏi; @sec:power-per-kilogram và @sec:power-across-scales trả lời nó.
 :::
 
-Phần còn lại của chương mở ra từ một con số này. @sec:food-as-fuel cho thấy một ngày thức ăn chứa vừa đúng năng lượng mà 100 oát cần, nên sổ sách cân bằng. @sec:power-per-kilogram chia 100 oát cho trọng lượng cơ thể và đặt kết quả cạnh một ngôi sao. @sec:where-the-power-goes mở cơ thể ra và thấy rằng một vài cơ quan nhỏ tiêu phần lớn 100 oát. @sec:power-across-scales mang ý đó từ một con chuột tới một con voi. Trước hết, thức ăn.
+Phần còn lại của chương mở ra từ một con số này. @sec:food-as-fuel cho thấy một ngày thức ăn chứa vừa đúng năng lượng mà 100 oát cần, nên sổ sách cân bằng. @sec:power-per-kilogram chia 100 oát cho trọng lượng cơ thể và đặt kết quả cạnh một ngôi sao. @sec:where-the-power-goes mở cơ thể ra và thấy rằng một vài cơ quan nhỏ tiêu phần lớn công suất. @sec:power-across-scales mang ý đó từ một con chuột tới một con voi. Trước hết, thức ăn.
 
 ::: check chk:f1-10-what-is-power
 Bằng lời của mình, tốc độ trao đổi chất là gì, và cho theo đơn vị nào? Đơn vị đó liên hệ với jun và giây ra sao?

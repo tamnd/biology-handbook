@@ -4,11 +4,14 @@ grain knocked about by the water molecules around it. After Brown 1827 [brown182
 
 import numpy as np
 
-from _f1_08 import CODE, KEY, crooked, w  # noqa: F401
+from _f1_08 import CODE, KEY, w  # noqa: F401
 from bhb.figlib import figure, tint
 
 
-@figure("f1-08-opening-plate", size=(w(1), 3.0), panels=2, cols=2, aspect="equal",
+SEED = 148          # a walk that stays in the panel and crosses its own track
+
+
+@figure("f1-08-opening-plate", size=(w(1), 2.75), panels=2, cols=2, aspect="equal",
         alt="Two panels. The left panel, marked what Brown saw, shows one large round grain seen through a"
             " microscope, with a jagged track of straight segments joining the places it sat at equal beats of a"
             " clock. The track never settles and never heads one way; it doubles back on itself. The right panel,"
@@ -18,31 +21,34 @@ from bhb.figlib import figure, tint
             " about at random by its unseen neighbours.")
 def opening_plate(a, b):
     # left: the recorded track of one grain, a random walk of straight segments between equal beats of a clock
-    rng = np.random.default_rng(20270827)
-    ang = rng.uniform(0, 2 * np.pi, 15)
-    step = np.stack([np.cos(ang), np.sin(ang)], axis=1)
-    path = np.concatenate([np.zeros((1, 2)), np.cumsum(step, axis=0)], axis=0)
-    path = path - path.mean(axis=0)
-    path = 5.0 + 1.5 * path                 # centre the track in a 0..10 panel
-    a.path(path, color="ink", width=1.0)
+    rng = np.random.default_rng(SEED)
+    ang = rng.uniform(0, 2 * np.pi, 22)
+    path = np.concatenate([np.zeros((1, 2)), np.cumsum(np.stack([np.cos(ang), np.sin(ang)], axis=1), axis=0)])
+    path = 5.0 + 1.6 * (path - (path.max(axis=0) + path.min(axis=0)) / 2)      # the track in the middle of the panel
+    a.circle(path[-1], 0.85, fill=tint(KEY, 0.75), color=KEY, width=1.1)
+    a.path(path, color="ink", width=0.9)
     for p in path:
-        a.point(p, color="ink", r=1.1)
-    a.circle(path[-1], 0.9, fill=tint(KEY, 0.5), color=KEY, width=1.1)
+        a.point(p, color="ink", r=1.2)
     a.caption = "what Brown saw"
+    # right: the same grain among water molecules; at this instant five push from the left and only three elsewhere
+    g, r = np.array([5.0, 5.0]), 1.7
+    b.circle(g, r, fill=tint(KEY, 0.75), color=KEY, width=1.2)
 
-    # right: the same grain struck from every side, more arrows from the left at this instant, so it lurches right
-    gx, gy, gr = 5.0, 5.0, 1.7
-    b.circle((gx, gy), gr, fill=tint(KEY, 0.5), color=KEY, width=1.2)
-    ring = 3.8
-    for k in range(16):
-        a0 = 2 * np.pi * k / 16
-        mol = (gx + ring * np.cos(a0), gy + ring * np.sin(a0))
-        b.circle(mol, 0.28, fill=tint("ink", 0.9), color="muted", width=0.6)
-        hit = (gx + (gr + 0.15) * np.cos(a0), gy + (gr + 0.15) * np.sin(a0))
-        b.segment(mol, hit, color="muted", width=0.8, arrow="->")
-    for a0 in (np.pi - 0.5, np.pi, np.pi + 0.5):        # an extra push from the left at this instant
-        start = (gx + (ring + 0.8) * np.cos(a0), gy + (ring + 0.8) * np.sin(a0))
-        hit = (gx + (gr + 0.15) * np.cos(a0), gy + (gr + 0.15) * np.sin(a0))
-        b.segment(start, hit, color="ink", width=1.1, arrow="->")
-    crooked(b, (gx, gy), (gx + 1.4, gy + 0.2), color=KEY, width=1.2, steps=7, wobble=0.1)
+    def water(p):
+        b.circle(p, 0.2, fill=tint("ink", 0.85), color="muted", width=0.6)
+
+    used = []
+    for deg in (130, 155, 180, 205, 230, 62, 0, -62):
+        out = np.array([np.cos(np.radians(deg)), np.sin(np.radians(deg))])
+        p = g + 3.0 * out
+        water(p)
+        used.append(p)
+        b.segment(p - 0.22 * out, g + (r + 0.08) * out, color="ink", width=1.0, arrow="->")
+    rng = np.random.default_rng(3)
+    while len(used) < 34:                       # the molecules that miss the grain at this instant
+        p = rng.uniform(0.6, 9.4, 2)
+        if np.hypot(*(p - g)) > 2.4 and min(np.hypot(*(p - q)) for q in used) > 0.95:
+            water(p)
+            used.append(p)
+    b.segment(g - (0.6, 0), g + (0.9, 0), color=KEY, width=1.6, arrow="->")
     b.caption = "why it moves"

@@ -1,13 +1,13 @@
 ---
 title: Công suất
 source: content/F1-biology-by-the-numbers/10-power/index.md
-source_hash: 253b19e3
+source_hash: 4df388c5
 translator: agent:f1-ch10
 reviewed_by: ""
 ---
 
-::: figure fig:f1-10-opening-plate {fig=f1-10-opening-plate width=1 alt="Bên trái là một người đang ngồi nghỉ, vẽ với một quầng sáng mờ quanh người và một nhãn ghi khoảng một trăm oát. Bên phải là một chiếc đèn đọc sách thường với bóng đèn ghi một trăm oát, cùng quầng sáng đó. Một đường kẻ giữa hai bên ghi cùng công suất. Bên dưới người là một lát cắt nhỏ của cơ thể cho thấy bốn cơ quan tô đậm theo mức làm việc, với não và gan đậm nhất, mỗi cái ghi khoảng hai mươi oát, và một ghi chú rằng não chỉ bằng một phần năm mươi trọng lượng cơ thể. Bức tranh cho thấy một người đang nghỉ tỏa nhiệt ở tốc độ đều của một bóng đèn sáng, và một vài cơ quan nhỏ tiêu phần lớn công suất đó."}
-Một người đang nghỉ biến thức ăn thành nhiệt ở khoảng 100 oát, cùng công suất mà một bóng đèn sợi đốt sáng lấy từ ổ cắm. Lát cắt đánh dấu nơi công suất đi tới: một vài cơ quan nhỏ, dẫn đầu là gan và não, tiêu phần lớn. Công suất lúc nghỉ gần 100 oát lấy từ [@atwater1903]; phần chia theo cơ quan từ [@elia1992].
+::: figure fig:f1-10-opening-plate {fig=f1-10-opening-plate width=1 alt="Bên trái là một người đang nghỉ, vẽ với một quầng sáng mờ quanh người và một nhãn ghi khoảng một trăm oát. Ở giữa là một bóng đèn thường ghi một trăm oát, cùng quầng sáng đó. Một dấu bằng giữa hai bên ghi cùng công suất. Bên phải là một lát cắt nhỏ của cơ thể cho thấy các cơ quan tô đậm theo mức làm việc, với não và gan đậm nhất, mỗi cái ghi khoảng mười bảy oát, và một ghi chú rằng não chỉ bằng một phần năm mươi trọng lượng cơ thể. Bức tranh cho thấy một người đang nghỉ tỏa nhiệt ở tốc độ đều của một bóng đèn sáng, và một vài cơ quan nhỏ tiêu phần lớn công suất đó."}
+Một người đang nghỉ biến thức ăn thành nhiệt ở khoảng 100 oát, cùng công suất mà một bóng đèn sợi đốt sáng lấy từ ổ cắm. Lát cắt đánh dấu nơi công suất đi tới: một vài cơ quan nhỏ, dẫn đầu là gan và não, tiêu phần lớn. Công suất lúc nghỉ gần 100 oát lấy từ [@atwater1903]; các giá trị theo cơ quan, từ [@elia1992], được đo ở một người nằm yên, tổng cộng khoảng 80 oát.
 :::
 
 Vào mùa đông năm 1783, Antoine Lavoisier và Pierre-Simon Laplace đặt một con chuột lang vào một lồng kim loại, chèn băng quanh nó, rồi hứng lượng nước mà băng nhả ra khi tan. Con vật thì ấm còn băng thì lạnh, nên nhiệt của con vật làm tan băng, và trọng lượng nước tan đo lấy lượng nhiệt đó. Rồi họ đốt một lượng than đã cân trong cùng cỗ máy và hứng nước tan từ đó. Hai bên khớp nhau. Lượng nhiệt một con chuột lang sống tỏa ra trong một ngày gần bằng lượng nhiệt khi đốt chậm một ít thức ăn [@lavoisier1783]. Lavoisier rút ra bài học trong một câu vẫn còn đúng: hô hấp là một sự cháy chậm. Một con vật đang nghỉ là một ngọn lửa nhỏ và mát, và như mọi ngọn lửa nó có một công suất, một tốc độ mà nó biến nhiên liệu thành nhiệt.
@@ -43,7 +43,7 @@ Hãy trả lời năm câu này trước. Nếu một câu không ra, hãy đọ
 
 Đường đi qua chương nằm trong @fig:f1-10-chapter-map. Hai chặng đầu cố định con số lớn, công suất lúc nghỉ của một người, và nối nó với thức ăn nuôi nó. Hai chặng kế chia công suất đó, trước là theo trọng lượng cơ thể rồi là giữa các cơ quan. Hai chặng cuối mang ý đó qua dải sự sống và dọn sạch những sai lầm thường gặp.
 
-::: figure fig:f1-10-chapter-map {fig=f1-10-chapter-map width=0.9 alt="Một con đường có sáu chặng, từ trái sang phải, mỗi chặng có một con số và một biểu tượng nhỏ. Một, con vật trăm oát, một người cạnh một bóng đèn sáng. Hai, thức ăn như nhiên liệu, một cái đĩa với một ngọn lửa. Ba, công suất mỗi kilôgam, một quả tạ nhỏ cạnh một mặt trời. Bốn, công suất đi đâu, một cơ thể với các cơ quan tô đậm. Năm, công suất qua các thang bậc, một con chuột và một con voi với một đường dốc. Sáu, những ý sai cần coi chừng, một tam giác cảnh báo. Hai chặng đầu cố định công suất lúc nghỉ, hai chặng kế chia nó, và hai chặng cuối mang nó qua sự sống."}
+::: figure fig:f1-10-chapter-map {fig=f1-10-chapter-map width=0.9 alt="Một con đường có sáu chặng, xếp thành hai hàng, mỗi hàng đọc từ trái sang phải, mỗi chặng có một con số và một biểu tượng nhỏ. Một, con vật trăm oát, một người cạnh một bóng đèn sáng. Hai, thức ăn như nhiên liệu, một cái đĩa với một ngọn lửa. Ba, công suất mỗi kilôgam, một quả tạ nhỏ cạnh một mặt trời. Bốn, công suất đi đâu, một cơ thể với các cơ quan tô đậm. Năm, công suất qua các thang bậc, một con chuột và một con voi với một đường dốc. Sáu, những ý sai cần coi chừng, một tam giác cảnh báo. Hai chặng đầu cố định công suất lúc nghỉ, hai chặng kế chia nó, và hai chặng cuối mang nó qua sự sống."}
 Sáu chặng, theo thứ tự bạn gặp. Bạn gặp công suất lúc nghỉ của một người trong @sec:the-hundred-watt-animal, nuôi nó trong @sec:food-as-fuel, chia nó theo trọng lượng cơ thể trong @sec:power-per-kilogram, chia nó giữa các cơ quan trong @sec:where-the-power-goes, mang nó từ một con chuột tới một con voi trong @sec:power-across-scales, và dọn sạch những ý sai trong @sec:power-wrong-ideas.
 :::
 

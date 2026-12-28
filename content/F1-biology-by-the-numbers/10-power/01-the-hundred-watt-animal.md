@@ -39,7 +39,7 @@ There is no physical hazard in this lab. The one caution is about yourself, not 
 *Next.* Compare your figure with a housemate's. A larger person usually reads higher in total watts. Does the larger person also read higher for each kilogram of body weight, or lower? Hold the question; @sec:power-per-kilogram and @sec:power-across-scales answer it.
 :::
 
-The rest of the chapter unfolds from this one number. @sec:food-as-fuel shows that a day's food holds just the energy 100 watts needs, so the books balance. @sec:power-per-kilogram divides the 100 watts by body weight and sets the result beside a star. @sec:where-the-power-goes opens the body and finds that a few small organs spend most of the 100 watts. @sec:power-across-scales carries the idea from a mouse to an elephant. First, the food.
+The rest of the chapter unfolds from this one number. @sec:food-as-fuel shows that a day's food holds just the energy 100 watts needs, so the books balance. @sec:power-per-kilogram divides the 100 watts by body weight and sets the result beside a star. @sec:where-the-power-goes opens the body and finds that a few small organs spend most of the power. @sec:power-across-scales carries the idea from a mouse to an elephant. First, the food.
 
 ::: check chk:f1-10-what-is-power
 In your own words, what is a metabolic rate, and in what unit is it given? How does that unit relate to the joule and the second?

@@ -1,12 +1,12 @@
 ---
 title: Trọng lượng của sự sống
 source: content/F1-biology-by-the-numbers/14-the-weight-of-life/index.md
-source_hash: c9d9238b
+source_hash: 4ed75cc9
 translator: agent:f1-ch14
 reviewed_by: ""
 ---
 
-::: figure fig:f1-14-opening-plate {fig=f1-14-opening-plate width=1 alt="Một hình vuông duy nhất đại diện cho toàn bộ sự sống trên Trái Đất, khoảng 550 gigatonne carbon, gần như lấp đầy bởi một khối lớn ghi thực vật, khoảng 450. Một dải mỏng bên cạnh chứa các vi sinh vật, vi khuẩn khoảng 70, với các lát nhỏ hơn cho nấm, cổ khuẩn và nguyên sinh. Ở góc xa một hình vuông tí hon, quá nhỏ để chứa nhãn của chính nó, được ghi động vật, khoảng 2, và một chấm bên trong nó ghi người. Một dòng chú thích đọc rằng thế giới sống theo trọng lượng chủ yếu là thực vật, động vật là một lát mỏng, và người là một chấm trong lát mỏng đó. Mọi con số là gigatonne carbon từ cuộc kiểm kê năm 2018."}
+::: figure fig:f1-14-opening-plate {fig=f1-14-opening-plate width=1 alt="Một hình vuông duy nhất đại diện cho toàn bộ sự sống trên Trái Đất, khoảng 550 gigatonne carbon, gần như lấp đầy bởi một khối lớn ghi thực vật, khoảng 450. Một dải mỏng bên cạnh chứa các vi sinh vật, vi khuẩn khoảng 70, với các lát nhỏ hơn cho nấm, cổ khuẩn và nguyên sinh. Ở góc xa một hình vuông tí hon, quá nhỏ để chứa nhãn của chính nó, được ghi động vật, khoảng 2, và một chấm bên trong nó ghi người. Mọi con số là gigatonne carbon từ cuộc kiểm kê năm 2018."}
 Thế giới sống cân theo carbon. Một hình vuông đại diện cho toàn bộ sự sống, khoảng 550 gigatonne carbon. Thực vật lấp đầy phần lớn nó, khoảng 450. Các vi sinh vật, dẫn đầu là vi khuẩn ở khoảng 70, giữ phần lớn phần còn lại. Mọi động vật cộng lại khoảng 2, một lát mỏng ở góc, và người là một chấm trong lát mỏng đó. Các con số từ cuộc kiểm kê của Bar-On, Phillips và Milo [@baron2018].
 :::
 
@@ -45,7 +45,7 @@ Hãy trả lời năm câu hỏi này trước. Nếu một câu trả lời kh�
 
 Lối đi qua chương ở @fig:f1-14-chapter-map. Nó đọc từ trên xuống, từ cả thế giới sống tới một nhóm nhỏ bên trong nó. Chặng đầu cố định đơn vị và tổng. Ba chặng sau lấy ba khối lớn lần lượt: thực vật giữ phần lớn carbon, các vi sinh vật giữ phần lớn phần còn lại, và lớp động vật mỏng. Chặng thứ năm giải quyết cuộc đấu của người với hoang dã, và chặng cuối dọn sạch các lỗi thường gặp.
 
-::: figure fig:f1-14-chapter-map {fig=f1-14-chapter-map width=0.95 alt="Một lối đi với sáu chặng, trái sang phải, mỗi chặng có một số và một hình nhỏ. Một, cân sự sống theo carbon, một cái cân với một cục than. Hai, thực vật thắng, một cái cây cao. Ba, các vi sinh vật, một chùm que tí hon. Bốn, lát mỏng động vật, một cái nêm mỏng. Năm, người đấu với hoang dã, một người bên cạnh một con hươu nhỏ. Sáu, các ý sai cần để ý, một tam giác cảnh báo. Chặng đầu đặt đơn vị và tổng, ba chặng sau cân các khối lớn của sự sống, chặng thứ năm giải quyết cuộc đấu, và chặng cuối cho các lời cảnh báo."}
+::: figure fig:f1-14-chapter-map {fig=f1-14-chapter-map width=0.95 alt="Một lối đi với sáu chặng, xếp thành hai hàng, mỗi hàng đọc từ trái sang phải, mỗi chặng có một số và một hình nhỏ. Một, cân sự sống theo carbon, một cái cân với một cục than. Hai, thực vật thắng, một cái cây cao. Ba, các vi sinh vật, một chùm que tí hon. Bốn, lát mỏng động vật, một cái nêm mỏng. Năm, người đấu với hoang dã, một người bên cạnh một con hươu nhỏ. Sáu, các ý sai cần để ý, một tam giác cảnh báo. Chặng đầu đặt đơn vị và tổng, ba chặng sau cân các khối lớn của sự sống, chặng thứ năm giải quyết cuộc đấu, và chặng cuối cho các lời cảnh báo."}
 Sáu chặng, theo thứ tự bạn gặp chúng. Bạn cố định đơn vị và tổng ở @sec:weighing-life-in-carbon, cân thực vật ở @sec:the-plants-win, các vi sinh vật ở @sec:the-microbes, và động vật ở @sec:the-animal-sliver, giải quyết cuộc đấu của người với hoang dã ở @sec:people-and-the-wild, và dọn sạch các ý sai ở @sec:weight-wrong-ideas.
 :::
 

@@ -14,7 +14,7 @@ So *E. coli* at \qty{2}{\micro m} and an animal cell at \qty{15}{\micro m} are o
 
 To work in orders of magnitude you draw them on a special scale. @fig:f1-01-log-axis is a ruler marked in powers of ten, with 1, 10, 100 and 1000 set the same distance apart. This is a logarithmic scale. On it, equal steps are equal factors, not equal amounts, so the gap from 1 to 10 is as wide as the gap from 100 to 1000, although one gap adds 9 and the other adds 900. The ladder of sizes is a logarithmic scale stood on its end.
 
-::: figure fig:f1-01-log-axis {fig=f1-01-log-axis width=0.95 alt="A horizontal ruler marked with powers of ten: 1, 10, 100 and 1000, each the same distance apart, with fainter ticks for the numbers between. Equal steps are equal factors of ten. Below the ruler, a low guess of 10 and a high guess of 100 are marked, and their midpoint on the ruler is labelled as the geometric mean, about 30. An arithmetic mean of 55 is shown off to the side as the wrong middle, well to the right of 30."}
+::: figure fig:f1-01-log-axis {fig=f1-01-log-axis width=0.95 alt="A horizontal ruler marked with powers of ten: 1, 10, 100 and 1000, each the same distance apart, with small ticks for the numbers between. Equal steps are equal factors of ten. A low guess of 10 and a high guess of 100 are marked, and their midpoint on the ruler is labelled as the geometric mean, about 30. The ordinary mean of 55 is marked to its right, with the words: not the middle."}
 A ruler of powers of ten. Equal steps are equal factors. The midpoint between a low guess of 10 and a high guess of 100 sits at their geometric mean, about 30, not at the ordinary average of 55.
 :::
 

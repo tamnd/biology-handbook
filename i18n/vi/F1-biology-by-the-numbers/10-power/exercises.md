@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F1-biology-by-the-numbers/10-power/exercises.md
-source_hash: 6d28e68c
+source_hash: bf541eb5
 translator: agent:f1-ch10
 reviewed_by: ""
 ---
@@ -69,8 +69,8 @@ Mặt Trời tỏa khoảng \qty{3.8e26}{W} và có khối lượng khoảng \qt
 Bộ não có khối lượng khoảng \qty{1.4}{kg} và đốt ở khoảng \qty{12}{W/kg}.
 
 1. Công suất của bộ não theo oát là bao nhiêu?
-2. Cái này là khoảng phần nào của một công suất ra nghỉ \qty{100}{W}?
-3. Bộ não khoảng 2 phần trăm trọng lượng cơ thể. Theo khoảng thừa số nào mô não tốn kém hơn cho mỗi kilôgam so với trung bình cơ thể khoảng \qty{1.4}{W/kg}?
+2. Cái này là khoảng phần nào của \qty{80}{W} mà một người \qty{70}{kg} tiêu khi nằm yên?
+3. Bộ não khoảng 2 phần trăm trọng lượng cơ thể. Theo khoảng thừa số nào mô não tốn kém hơn cho mỗi kilôgam so với trung bình của cơ thể đó, \qty{80}{W} chia cho \qty{70}{kg}?
 :::
 
 ::: exercise exr:f1-10-organ-sum {level=2 kind=estimation}

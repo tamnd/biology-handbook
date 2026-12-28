@@ -1,7 +1,7 @@
 ---
 title: Một con số mất nguồn
 source: content/F1-biology-by-the-numbers/16-where-a-number-comes-from/04-a-number-that-lost-its-source.md
-source_hash: 5b4c3d01
+source_hash: 0268946d
 translator: agent:f1-ch16
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Bộ gen con amip hỏng theo cùng cách từ một điểm khởi đầu khác
 *Còn bỏ ngỏ.* Lời tuyên bố mười trên một giờ có một thứ thay thế vững từ lần đếm lại năm 2016; bộ gen thật của con amip vẫn chưa được đo bằng một phương pháp thời nay, nên mục đúng cho nó vẫn là "không biết", không phải con số cũ.
 :::
 
-::: figure fig:f1-16-lost-source {fig=f1-16-lost-source width=0.9 alt="Hai hàng, mỗi hàng lần một con số từ nguồn của nó bên trái tới cách dùng sau của nó bên phải. Hàng trên, lời tuyên bố mười trên một, bắt đầu ở một ước lượng 1972 ghi khoảng mười mũ mười bốn với một biên độ rộng, rồi một mũi tên ghi bỏ mất biên độ dẫn tới một hộp sách giáo khoa đọc mười trên một, một sự thật cứng, và một mũi tên cuối ghi đếm lại 2016 dẫn tới một hộp đã sửa đọc khoảng một trên một. Hàng dưới, bộ gen con amip, bắt đầu ở một phép đo cũ ghi phương pháp thô, không kiểm lại thời nay, rồi một mũi tên ghi mất nguồn dẫn tới một hộp bảng đọc gấp hơn hai trăm lần người, và một dấu cuối đọc gác lại vì chưa chứng tỏ. Một dòng chú thích đọc rằng cả hai con số mất xuất xứ khi chúng đi, một bằng cách bỏ biên độ và một bằng cách mất phương pháp."}
+::: figure fig:f1-16-lost-source {fig=f1-16-lost-source width=1 alt="Hai hàng, mỗi hàng lần một con số từ nguồn của nó bên trái tới cách dùng sau của nó bên phải. Hàng trên, lời tuyên bố mười trên một, bắt đầu ở một ước lượng 1972 ghi khoảng mười mũ mười bốn với một biên độ rộng, rồi một mũi tên ghi bỏ mất biên độ dẫn tới một hộp sách giáo khoa đọc mười trên một, một sự thật chắc, và một mũi tên cuối ghi đếm lại 2016 dẫn tới một hộp đã sửa đọc khoảng một trên một. Hàng dưới, bộ gen con amip, bắt đầu ở một phép đo cũ ghi phương pháp thô, không kiểm lại thời nay, rồi một mũi tên ghi mất nguồn dẫn tới một hộp bảng đọc gấp hơn hai trăm lần người, và một dấu cuối đọc gác lại vì chưa chứng tỏ."}
 Hai con số mất nguồn. Hàng trên là lời tuyên bố mười trên một: một ước lượng 1972 với một biên độ rộng, được chép cho tới khi biên độ bị bỏ và nó đứng như một sự thật cứng, rồi được sửa bởi lần đếm lại năm 2016 thành một tỉ số gần một [@luckey1972; @senderfuchs2016]. Hàng dưới là bộ gen con amip: một phép đo cũ thô không có kiểm lại thời nay, được trích dẫn ở hàng thứ hai cho tới khi nguồn của nó mất, giờ gác lại vì chưa chứng tỏ [@gregory2005]. Các điểm khởi đầu khác nhau, cùng một thất bại, một con số bị cắt rời khỏi bản ghi nó được tìm ra thế nào.
 :::
 

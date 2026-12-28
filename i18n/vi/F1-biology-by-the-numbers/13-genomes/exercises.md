@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F1-biology-by-the-numbers/13-genomes/exercises.md
-source_hash: 37c205ba
+source_hash: b157150c
 translator: agent:f1-ch13
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Một protein điển hình là khoảng 400 axit amin, và 3 cặp base viết 
 Một hệ gene hành tây là khoảng 16 tỉ cặp base, một hệ gene người khoảng 3,2 tỉ.
 
 1. Hệ gene hành tây lớn hơn theo thừa số nào?
-2. Hai cái có khoảng cùng số gene, gần 20000 tới 27000. Điều đó cho bạn biết gì về DNA thừa trong hành tây?
+2. Hành tây có khoảng 66000 gene so với khoảng 20000 của một con người, và tất cả gene của nó gộp lại chiếm khoảng 0,6 tỉ cặp base. Điều đó cho bạn biết gì về DNA thừa trong hành tây?
 3. Trong một dòng, nêu phép thử hành tây mà các con số này nêu lên.
 :::
 
@@ -98,7 +98,7 @@ Hệ gene *E. coli* là khoảng 4,6 triệu cặp base với khoảng 4400 gene
 :::
 
 ::: exercise exr:f1-13-gene-count-range {level=2 kind=context}
-Số gene trên khắp cây và động vật ngồi trong một dải hẹp, từ khoảng 14000 tới khoảng 30000.
+Hãy để riêng các hệ gene ghép từ vài hệ gene khác, như của lúa mì bánh mì. Khi đó số gene của cây và động vật ngồi trong một dải chỉ rộng vài lần, từ khoảng 14000 tới khoảng 65000.
 
 1. Cho một sinh vật sống gần đầu thấp và một gần đầu cao của dải này.
 2. Một con người có khoảng 20000 gene. Nó ngồi ở đâu trong dải?

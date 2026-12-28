@@ -6,23 +6,23 @@ from _f1_02 import CODE, w  # noqa: F401
 from bhb.figlib import figure
 
 
-@figure("f1-02-anatomy-of-a-number", size=(w(0.75), 2.4), aspect="auto",
-        alt="The number 3 times ten to the thirteen taken apart. A brace under the 3 marks it as the coefficient, the"
-            " digits we trust. A brace under ten to the thirteen marks it as the power of ten, which gives the size."
-            " An arrow points to the exponent 13, named the order of magnitude.")
+@figure("f1-02-anatomy-of-a-number", size=(w(0.75), 1.5), aspect="equal",
+        alt="The number three times ten to the thirteenth drawn large and taken apart by two braces. A brace"
+            " under the 3 is labelled the coefficient: the digits we trust. A brace under the ten to the"
+            " thirteenth is labelled the power of ten: how large the number is, its order of magnitude. An arrow"
+            " points to the exponent 13 and names it the order of magnitude.")
 def anatomy(c):
-    c.text((0.0, 0.0), "$3$", pos="center", size="Large", color="ink")
-    c.text((0.9, 0.0), "$\\times$", pos="center", size="large", color="muted")
-    c.text((2.1, 0.0), "$10^{13}$", pos="center", size="Large", color="ink")
-    # the coefficient
-    c.brace((0.35, -0.45), (-0.35, -0.45), "", color="muted")
-    c.text((0.0, -0.95), "coefficient:", pos="center", size="footnotesize")
-    c.text((0.0, -1.35), "digits we trust", pos="center", size="footnotesize", color="muted")
-    # the power of ten
-    c.brace((2.75, -0.45), (1.45, -0.45), "", color="muted")
-    c.text((2.1, -0.95), "power of ten:", pos="center", size="footnotesize")
-    c.text((2.1, -1.35), "the size", pos="center", size="footnotesize", color="muted")
+    # the unit of the canvas is one inch
+    a, b = 0.5, 2.0            # the middle of the two parts
+    c.text((a, 0.0), "$3$", size="Large")
+    c.text(((a + b) / 2 - 0.05, 0.0), "$\\times$", size="large", color="muted")
+    c.text((b, 0.0), "$10^{13}$", size="Large")
+    # the coefficient, and the power of ten
+    for x, half, name, job in ((a, 0.16, "coefficient:", "digits we trust"), (b, 0.3, "power of ten:", "the size")):
+        c.brace((x + half, -0.17), (x - half, -0.17), "", color="muted")
+        c.text((x, -0.4), "\\strut " + name, size="footnotesize")
+        c.text((x, -0.57), "\\strut " + job, size="footnotesize", color="mutedtext")
     # the exponent
-    c.arrow((3.4, 1.1), (2.55, 0.55), color="accent", width=0.8)
-    c.text((3.45, 1.15), "order of", pos="above", size="footnotesize", color="accent")
-    c.text((3.45, 0.85), "magnitude", pos="right", size="footnotesize", color="accent")
+    c.arrow((b + 0.6, 0.38), (b + 0.27, 0.13), color="accent", width=0.8)
+    c.text((b + 0.65, 0.5), "\\strut order of", pos="right", size="footnotesize", color="accent", gap=0)
+    c.text((b + 0.65, 0.33), "\\strut magnitude", pos="right", size="footnotesize", color="accent", gap=0)

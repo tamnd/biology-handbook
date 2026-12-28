@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F1-biology-by-the-numbers/14-the-weight-of-life/summary.md
-source_hash: 7fa188e1
+source_hash: 30f8c6b2
 translator: agent:f1-ch14
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ reviewed_by: ""
 
 @fig:f1-14-summary đặt chương lên một bức tranh.
 
-::: figure fig:f1-14-summary {fig=f1-14-summary width=1 alt="Bốn bảng theo một hàng nối bằng các mũi tên, mỗi bảng một bước từ chương. Bảng đầu, đơn vị, cho thấy một cục carbon và đọc cân sự sống theo carbon, 550 gigatonne tất cả. Bảng thứ hai, các khối, cho thấy một khối thực vật lớn, một khối vi sinh vật nhỏ hơn và một lát động vật tí hon và đọc thực vật bốn phần năm, vi sinh vật phần lớn phần còn lại, động vật một lát mỏng. Bảng thứ ba, cuộc đấu, cho thấy ba thanh và đọc người nặng hơn thú hoang mười trên một, vật nuôi nhiều hơn. Bảng thứ tư, bài học, đọc trọng lượng của sự sống không ở nơi mắt nhìn. Bức tranh mang một thước đo, carbon, từ cả thế giới sống xuống tới cuộc đấu của người với hoang dã."}
+::: figure fig:f1-14-summary {fig=f1-14-summary width=1 alt="Bốn bảng theo một hàng nối bằng các mũi tên, mỗi bảng một bước từ chương. Bảng đầu, đơn vị, cho thấy một cục carbon và đọc cân sự sống theo carbon, 550 gigatonne tất cả. Bảng thứ hai, các khối, cho thấy một khối thực vật lớn, một khối vi sinh vật nhỏ hơn và một lát động vật tí hon và đọc thực vật bốn phần năm, vi sinh vật phần lớn phần còn lại, động vật một lát mỏng. Bảng thứ ba, cuộc đấu, cho thấy ba thanh và đọc người nặng hơn thú hoang mười trên một, vật nuôi nhiều hơn. Bảng thứ tư, bài học, cho thấy một con mắt và đọc trọng lượng của sự sống không ở nơi mắt nhìn. Bức tranh mang một thước đo, carbon, từ cả thế giới sống xuống tới cuộc đấu của người với hoang dã."}
 Chương trong một bức tranh. Một thước đo, carbon, mang qua bốn bước: đơn vị và tổng 550 gigatonne; ba khối lớn, thực vật ở bốn phần năm, vi sinh vật phần lớn phần còn lại, và động vật một lát mỏng; cuộc đấu của người với thú hoang; và bài học rằng trọng lượng của sự sống không ở nơi mắt nhìn. Che các câu trả lời và làm mỗi bước từ bước trước.
 :::
 

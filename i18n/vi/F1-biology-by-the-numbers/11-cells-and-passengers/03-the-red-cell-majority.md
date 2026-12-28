@@ -1,12 +1,12 @@
 ---
 title: Đa số hồng cầu
 source: content/F1-biology-by-the-numbers/11-cells-and-passengers/03-the-red-cell-majority.md
-source_hash: 53fd33a1
+source_hash: 223e5bfd
 translator: agent:f1-ch11
 reviewed_by: ""
 ---
 
-Đây là điều bất ngờ mà phần trước hứa, và lời đáp cho dự đoán đầu. Trong khoảng 30 nghìn tỷ tế bào của cơ thể bạn, khoảng 25 nghìn tỷ là hồng cầu. Đó là khoảng 84 phần trăm của mọi tế bào của bạn, hơn bốn trong năm [@senderfuchs2016]. Tế bào mà bạn dựng nên, xét thuần theo số lượng, là cái đĩa đỏ nhỏ chở ôxy, và gần như mọi thứ khác, mỗi sợi cơ, mỗi nơ-ron, mỗi tế bào của ruột và da và gan, chia nhau một tế bào còn lại trong sáu.
+Đây là điều bất ngờ mà phần trước hứa, và lời đáp cho dự đoán đầu. Trong khoảng 30 nghìn tỉ tế bào của cơ thể bạn, khoảng 25 nghìn tỉ là hồng cầu. Đó là khoảng 84 phần trăm của mọi tế bào của bạn, hơn bốn trong năm [@senderfuchs2016]. Tế bào mà bạn dựng nên, xét thuần theo số lượng, là cái đĩa đỏ nhỏ chở ôxy, và gần như mọi thứ khác, mỗi sợi cơ, mỗi nơ-ron, mỗi tế bào của ruột và da và gan, chia nhau một tế bào còn lại trong sáu.
 
 ::: estimate est:f1-11-red-share (Bao nhiêu phần tế bào của bạn là hồng cầu?)
 Một người đàn ông tham chiếu chứa tất cả khoảng $N = 3.0 \times 10^{13}$ tế bào, trong đó khoảng $N_\mathrm{red} = 2.5 \times 10^{13}$ là hồng cầu [@senderfuchs2016]. Phần hồng cầu là
@@ -18,7 +18,7 @@ Vì sao nhiều hồng cầu đến thế? Hai lý do cùng nhau, và cả hai �
 
 Khác biệt đó, theo số lượng đối lại theo khối lượng, là bài học thật của phần này, và @fig:f1-11-human-cells vẽ nó thành hai thanh. Đếm theo số lượng, hồng cầu là 84 phần trăm và phần còn lại của cơ thể chỉ là một lát mỏng. Cân trên cân, hồng cầu là vài phần trăm và cơ, thứ gần như vắng mặt trong số đếm, là phần lớn khối lượng. Cả hai bức tranh đều đúng, và chúng trả lời những câu hỏi khác nhau. Nếu bạn hỏi bạn là bao nhiêu tế bào, lời đáp là phần lớn hồng cầu. Nếu bạn hỏi bạn làm từ gì theo khối lượng, lời đáp là phần lớn cơ và mỡ và xương. Một con số không có câu hỏi của nó, theo số lượng hay theo khối lượng, có thể gây lầm, đó là cùng cảnh báo mà câu chuyện mười trên một cho ở @sec:the-ten-to-one-story.
 
-::: figure fig:f1-11-human-cells {fig=f1-11-human-cells width=0.95 alt="Hai thanh xếp chồng cho một người đàn ông tham chiếu. Thanh bên trái, ghi theo số lượng, gần như toàn một màu, hồng cầu ở khoảng tám mươi tư phần trăm, với một lát mỏng trên đỉnh cho tiểu cầu và một lát mỏng hơn cho mọi tế bào khác. Thanh bên phải, ghi theo khối lượng, gần như ngược lại: một khối lớn cơ, rồi mỡ và xương và mô khác, với hồng cầu giờ chỉ vài phần trăm gần đáy. Bức tranh cho thấy hồng cầu áp đảo cơ thể theo số lượng nhưng chỉ là một phần nhỏ của nó theo khối lượng, trong khi cơ áp đảo theo khối lượng nhưng gần như vắng mặt theo số lượng."}
+::: figure fig:f1-11-human-cells {fig=f1-11-human-cells width=0.95 alt="Hai thanh xếp chồng cho một người đàn ông tham chiếu. Thanh bên trái, ghi theo số lượng, gần như toàn một màu, hồng cầu ở khoảng tám mươi tư phần trăm, với một khối nhỏ hơn trên đỉnh cho mọi tế bào khác. Thanh bên phải, ghi theo khối lượng, gần như ngược lại: một khối lớn cơ, rồi mỡ, rồi xương và phần còn lại, với hồng cầu giờ chỉ vài phần trăm ở đáy. Bức tranh cho thấy hồng cầu áp đảo cơ thể theo số lượng nhưng chỉ là một phần nhỏ của nó theo khối lượng, trong khi cơ áp đảo theo khối lượng nhưng gần như vắng mặt theo số lượng."}
 Cơ thể sắp theo hai cách. Theo số lượng, bên trái, hồng cầu là khoảng 84 phần trăm tế bào của bạn và mọi thứ khác chỉ là một lát mỏng. Theo khối lượng, bên phải, cơ, mỡ và xương áp đảo và hồng cầu co lại còn vài phần trăm. Hai bức tranh trả lời những câu hỏi khác nhau và cả hai đều đúng. Số đếm từ [@senderfuchs2016].
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Cân sự sống theo carbon
 source: content/F1-biology-by-the-numbers/14-the-weight-of-life/01-weighing-life-in-carbon.md
-source_hash: 9397ae9b
+source_hash: 8ca827d2
 translator: agent:f1-ch14
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ cơ thể người, khoảng bảy mươi nghìn triệu người, hay cỡ chí
 
 Cuộc kiểm kê đạt tổng lớn của nó bằng cách cộng sinh khối của từng nhóm sự sống, một giới mỗi lần: thực vật, vi khuẩn, cổ khuẩn, nấm, nguyên sinh, và động vật. @fig:f1-14-carbon cho thấy ý của thước đo, bước từ một cơ thể ướt trên cân tới carbon là thứ tiền tệ chung thật thà. Tổng của mọi giới là khoảng 550 gigatonne carbon, và phần còn lại của chương lấy các khối của tổng đó lần lượt, từ lớn nhất xuống tới lát mỏng chứa chúng ta.
 
-::: figure fig:f1-14-carbon {fig=f1-14-carbon width=0.9 alt="Ba thanh xếp chồng cho cùng một sinh vật, một con cá, mỗi thanh ngắn hơn thanh trước. Thanh trên, khối lượng ướt, dài nhất và tô chủ yếu là nước với một phần rắn mỏng. Thanh giữa, khối lượng khô, chỉ là phần rắn, khoảng một phần năm chiều dài. Thanh dưới, carbon, khoảng một nửa thanh khô. Các mũi tên nối chúng, ghi đuổi nước đi rồi chỉ giữ carbon. Một dòng chú thích đọc rằng sinh khối cân theo carbon để một cái cây, một con cá và một con vi khuẩn có thể cộng trên một cân."}
+::: figure fig:f1-14-carbon {fig=f1-14-carbon width=0.9 alt="Ba thanh xếp chồng cho cùng một sinh vật, một con cá, mỗi thanh ngắn hơn thanh trước. Thanh trên, khối lượng ướt, dài nhất và chủ yếu là nước, với một phần rắn nhỏ tô bóng. Thanh giữa, khối lượng khô, chỉ là phần rắn, khoảng một phần năm chiều dài. Thanh dưới, carbon, khoảng một nửa thanh khô. Các mũi tên nối chúng, ghi đuổi nước đi rồi chỉ giữ carbon."}
 Vì sao sự sống cân theo carbon. Phần lớn một cơ thể ướt là nước, thứ khác nhau từ sinh vật này sang sinh vật khác, nên khối lượng ướt là một thước đo chung kém. Đuổi nước đi để được khối lượng khô, rồi chỉ giữ carbon, nguyên tố khung chung của mọi vật chất sống. Carbon là một thứ tiền tệ duy nhất trong đó mọi giới có thể cộng thành một tổng duy nhất.
 :::
 

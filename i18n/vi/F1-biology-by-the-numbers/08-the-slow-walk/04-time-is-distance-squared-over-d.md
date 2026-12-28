@@ -1,7 +1,7 @@
 ---
 title: Thời gian là khoảng cách bình phương chia D
 source: content/F1-biology-by-the-numbers/08-the-slow-walk/04-time-is-distance-squared-over-d.md
-source_hash: 0c5f4faf
+source_hash: 17c6f815
 translator: agent:f1-ch08
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ $$ t = \frac{(\qty{1}{m})^2}{2 \times \qty{1e-9}{m^2/s}} \approx \qty{5e8}{s}. $
 
 Vậy cùng một phân tử, dưới cùng một định luật, là nhanh, rồi chậm, rồi vô vọng, khi khoảng cách leo từ một micrômét lên một mét. @fig:f1-08-time-vs-distance vẽ cả dải trên một biểu đồ. Đọc ra thời gian cho bất kỳ khoảng cách nào bạn thích, và xem đường leo hai bước cho mỗi một bước ngang, đó là định luật bình phương vẽ thành thẳng.
 
-::: figure fig:f1-08-time-vs-distance {fig=f1-08-time-vs-distance width=0.9 alt="Một biểu đồ với các luỹ thừa của mười trên cả hai trục. Trục ngang là khoảng cách, từ một micrômét tới một mét. Trục dọc là thời gian khuếch tán, từ một phần mười nghìn của một giây lên tới hơn một nghìn năm. Một đường thẳng duy nhất đi lên hai bước cho mỗi một bước ngang, định luật bình phương. Ba điểm được đánh dấu trên đường: một vi khuẩn ở một micrômét và khoảng nửa mili giây; một tế bào cơ thể ở hai mươi micrômét và khoảng một phần năm giây; và một dây thần kinh ở một mét và khoảng mười sáu năm. Các mốc trên trục thời gian ghi một mili giây, một giây, một giờ, một ngày, một năm và một nghìn năm. Một đường gạch nối trên cao đánh dấu vùng mà khuếch tán quá chậm và một tế bào phải bơm hay đẩy một dòng chảy thay vào đó."}
+::: figure fig:f1-08-time-vs-distance {fig=f1-08-time-vs-distance width=0.9 alt="Một biểu đồ với các luỹ thừa của mười trên cả hai trục. Trục ngang là khoảng cách, từ một micrômét tới một mét. Trục dọc là thời gian khuếch tán, từ một phần mười nghìn của một giây lên tới hơn một nghìn năm. Một đường thẳng duy nhất đi lên hai bước cho mỗi một bước ngang, định luật bình phương. Ba điểm được đánh dấu trên đường: một vi khuẩn ở một micrômét và khoảng nửa mili giây; một tế bào cơ thể ở hai mươi micrômét và khoảng một phần năm giây; và một dây thần kinh ở một mét và khoảng mười sáu năm. Một góc vuông nhỏ dưới đường cho thấy một bậc sang ngang và hai bậc lên. Các mốc trên trục thời gian ghi một mili giây, một giây, một giờ, một ngày, một năm và một nghìn năm. Một đường gạch nối trên cao đánh dấu vùng mà khuếch tán quá chậm và một tế bào phải bơm hay đẩy một dòng chảy thay vào đó."}
 Thời gian để khuếch tán một khoảng cách cho một phân tử nhỏ trong nước, $t = x^2/(2D)$ với $D = \qty{1000}{\micro m^2/s}$. Mỗi bước sang phải tốn hai bước lên. Một vi khuẩn, một tế bào cơ thể và một dây thần kinh được đánh dấu. Trên đường gạch nối khuếch tán quá chậm để có ích, và một tế bào phải bơm hay đẩy dòng thay vào đó. Số liệu từ @est:f1-08-cross-coli, @est:f1-08-cross-human và @est:f1-08-down-nerve.
 :::
 

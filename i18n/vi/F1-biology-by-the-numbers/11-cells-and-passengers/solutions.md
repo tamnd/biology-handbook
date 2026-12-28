@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Bạn đã sẵn sàng chưa?
 
 ::: answer chk:f1-11-ready
-1. Ba mươi nghìn tỷ, hay ba mươi triệu triệu. Chữ "3" đòi một chữ số có nghĩa, nên cách đọc trung thực là "khoảng 30 nghìn tỷ".
+1. Ba mươi nghìn tỉ, hay ba mươi triệu triệu. Chữ "3" đòi một chữ số có nghĩa, nên cách đọc trung thực là "khoảng 30 nghìn tỉ".
 2. Trung bình nhân, căn bậc hai của tích của phỏng đoán thấp và phỏng đoán cao.
 3. Điều kiện của nó, như loại cơ thể và trạng thái của nó, cùng với việc số đếm là theo số lượng hay theo khối lượng. Một số đếm trần có nghĩa rất ít.
 4. Khoảng 125, vì $\qty{1}{mm} = \qty{1000}{\micro m}$ và $1000 / 8 \approx 125$.
@@ -19,7 +19,7 @@ reviewed_by: ""
 ## Tự kiểm
 
 ::: answer chk:f1-11-where-from
-Luckey lấy một mật độ vi sinh vật trong chất chứa trong ruột, khoảng $10^{11}$ trong mỗi gam, và nhân với một khối lượng chất chứa trong ruột, khoảng một kilôgam, để ra khoảng $10^{14}$. Đó là một phương pháp vững, một mật độ nhân một thể tích, cùng phương pháp mà lần đếm lại năm 2016 dùng. Tỷ số sai vì một số hạng, thể tích chất, quá lớn, không phải vì phương pháp sai.
+Luckey lấy một mật độ vi sinh vật trong chất chứa trong ruột, khoảng $10^{11}$ trong mỗi gam, và nhân với một khối lượng chất chứa trong ruột, khoảng một kilôgam, để ra khoảng $10^{14}$. Đó là một phương pháp vững, một mật độ nhân một thể tích, cùng phương pháp mà lần đếm lại năm 2016 dùng. Tỉ số sai vì một số hạng, thể tích chất, quá lớn, không phải vì phương pháp sai.
 :::
 
 ::: answer chk:f1-11-why-lasted
@@ -27,7 +27,7 @@ Con số được lặp từ bài này sang bài khác, mỗi bài dẫn bài tr
 :::
 
 ::: answer chk:f1-11-estimate-count
-$\qty{60}{kg} / \qty{1e-12}{kg} \approx 6 \times 10^{13}$. Đây là trong khoảng một hệ số vài lần của con số cẩn thận $3 \times 10^{13}$, nên phép tính thô rơi đúng thang bậc, hàng chục nghìn tỷ.
+$\qty{60}{kg} / \qty{1e-12}{kg} \approx 6 \times 10^{13}$. Đây là trong khoảng một hệ số vài lần của con số cẩn thận $3 \times 10^{13}$, nên phép tính thô rơi đúng thang bậc, hàng chục nghìn tỉ.
 :::
 
 ::: answer chk:f1-11-how-counted
@@ -51,20 +51,20 @@ Thể tích chất chứa trong ruột. Luckey lấy khoảng một kilôgam, tr
 :::
 
 ::: answer chk:f1-11-ratio-value
-$3.8 \times 10^{13} / 3.0 \times 10^{13} \approx 1.3$. "Khoảng một" trung thực hơn "1,27 trên một" vì mỗi số đếm chỉ tốt trong khoảng một hệ số hai, nên các chữ số của chính tỷ số sau chữ số đầu không được chống đỡ, và con số dù sao cũng dao động qua một ngày.
+$3.8 \times 10^{13} / 3.0 \times 10^{13} \approx 1.3$. "Khoảng một" trung thực hơn "1,27 trên một" vì mỗi số đếm chỉ tốt trong khoảng một hệ số hai, nên các chữ số của chính tỉ số sau chữ số đầu không được chống đỡ, và con số dù sao cũng dao động qua một ngày.
 :::
 
 ::: answer chk:f1-11-swing
-Nó tăng khi đại tràng đầy vi khuẩn giữa các lần đi vệ sinh, và giảm khi đại tràng rỗng, điều mang đi khoảng một phần ba vi khuẩn cùng lúc. Vì một sự kiện duy nhất đổi số đếm chừng một phần ba, tỷ số không thể là một con số cố định, lại càng không phải một con số ghi tới hai chữ số.
+Nó tăng khi đại tràng đầy vi khuẩn giữa các lần đi vệ sinh, và giảm khi đại tràng rỗng, điều mang đi khoảng một phần ba vi khuẩn cùng lúc. Vì một sự kiện duy nhất đổi số đếm chừng một phần ba, tỉ số không thể là một con số cố định, lại càng không phải một con số ghi tới hai chữ số.
 :::
 
 ## Nhắc lại
 
 ::: answer chk:f1-11-recall
-1. Khoảng 30 nghìn tỷ, $3 \times 10^{13}$, cho một người đàn ông tham chiếu nặng 70 kilôgam. Nó không chắc trong khoảng một hệ số hai vì nó dựng từ những số hạng thô.
+1. Khoảng 30 nghìn tỉ, $3 \times 10^{13}$, cho một người đàn ông tham chiếu nặng 70 kilôgam. Nó không chắc trong khoảng một hệ số hai vì nó dựng từ những số hạng thô.
 2. Khoảng 84 phần trăm, chừng $2.5 \times 10^{13}$ cái.
 3. Vì một hồng cầu nhỏ, khoảng 90 micrômét khối, và cơ thể đóng chúng ở mật độ cao, khoảng $5 \times 10^{12}$ trong mỗi lít qua chừng 5 lít.
-4. Khoảng 38 nghìn tỷ, $3.8 \times 10^{13}$, gần hết trong ruột già, hay đại tràng.
+4. Khoảng 38 nghìn tỉ, $3.8 \times 10^{13}$, gần hết trong ruột già, hay đại tràng.
 5. Khoảng 1,3 trên một, gần bằng một, từ $3.8 \times 10^{13}$ vi khuẩn chia cho $3.0 \times 10^{13}$ tế bào người.
 6. Nó lên khi đại tràng đầy và xuống khi nó rỗng, lên xuống quanh một qua một ngày.
 7. Một ước tính duy nhất năm 1972 của Luckey khoảng $10^{14}$ vi sinh vật, đặt cạnh $10^{13}$ tế bào người bởi Savage năm 1977 và rồi lặp lại mà không có một lần đếm lại.
@@ -76,13 +76,13 @@ Nó tăng khi đại tràng đầy vi khuẩn giữa các lần đi vệ sinh, v
 ## Bài tập
 
 ::: answer exr:f1-11-powers-words
-1. Ba mươi nghìn tỷ. 2. Ba mươi tám nghìn tỷ. 3. Hai chữ số mỗi cái, điều đó không trung thực; một chữ số thì trung thực.
+1. Ba mươi nghìn tỉ. 2. Ba mươi tám nghìn tỉ. 3. Hai chữ số mỗi cái, điều đó không trung thực; một chữ số thì trung thực.
 :::
 
 ::: solution exr:f1-11-powers-words
-1. $3.0 \times 10^{13}$ là ba mươi nghìn tỷ, hay ba mươi triệu triệu.
-2. $3.8 \times 10^{13}$ là ba mươi tám nghìn tỷ.
-3. Mỗi cái viết với hai chữ số có nghĩa. Điều đó không trung thực cho một con số dựng từ một thể tích nhân một mật độ, nơi mỗi số hạng tốt trong khoảng một hệ số hai, nên các dạng trung thực là "khoảng 30 nghìn tỷ" và "khoảng 40 nghìn tỷ", một chữ số mỗi cái.
+1. $3.0 \times 10^{13}$ là ba mươi nghìn tỉ, hay ba mươi triệu triệu.
+2. $3.8 \times 10^{13}$ là ba mươi tám nghìn tỉ.
+3. Mỗi cái viết với hai chữ số có nghĩa. Điều đó không trung thực cho một con số dựng từ một thể tích nhân một mật độ, nơi mỗi số hạng tốt trong khoảng một hệ số hai, nên các dạng trung thực là "khoảng 30 nghìn tỉ" và "khoảng 40 nghìn tỉ", một chữ số mỗi cái.
 :::
 
 ::: answer exr:f1-11-ratio
@@ -100,7 +100,7 @@ Nó tăng khi đại tràng đầy vi khuẩn giữa các lần đi vệ sinh, v
 :::
 
 ::: solution exr:f1-11-true-false
-1. Sai: tỷ số là khoảng 1,3 trên một, gần bằng một.
+1. Sai: tỉ số là khoảng 1,3 trên một, gần bằng một.
 2. Đúng: khoảng 84 phần trăm tế bào của bạn là hồng cầu.
 3. Sai: vi khuẩn của bạn nặng khoảng 0,2 kilôgam, không phải 2.
 4. Sai: một số đếm trích dẫn không phải một phép đo; phép thử duy nhất là nguồn gốc.
@@ -157,13 +157,13 @@ Nó tăng khi đại tràng đầy vi khuẩn giữa các lần đi vệ sinh, v
 :::
 
 ::: answer exr:f1-11-swing
-1. Khoảng $2.8 \times 10^{13}$. 2. Khoảng 0,9 trên một. 3. Tỷ số không cố định; nó lên xuống quanh một.
+1. Khoảng $2.8 \times 10^{13}$. 2. Khoảng 0,9 trên một. 3. Tỉ số không cố định; nó lên xuống quanh một.
 :::
 
 ::: solution exr:f1-11-swing
 1. $3.8 \times 10^{13} - 1 \times 10^{13} = 2.8 \times 10^{13}$ vi khuẩn còn lại.
 2. $2.8 \times 10^{13} / 3.0 \times 10^{13} \approx 0.9$, giờ dưới một.
-3. Một sự kiện duy nhất đổi số đếm khoảng một phần ba, nên tỷ số dịch từ một chút trên một đến một chút dưới một qua một ngày và không thể là một con số cố định.
+3. Một sự kiện duy nhất đổi số đếm khoảng một phần ba, nên tỉ số dịch từ một chút trên một đến một chút dưới một qua một ngày và không thể là một con số cố định.
 :::
 
 ::: answer exr:f1-11-provenance
@@ -172,7 +172,7 @@ Nó tăng khi đại tràng đầy vi khuẩn giữa các lần đi vệ sinh, v
 
 ::: solution exr:f1-11-provenance
 1. Bài tổng quan năm 1972 của Thomas Luckey, đạt khoảng $10^{14}$ vi sinh vật từ một mật độ khoảng $10^{11}$ trong mỗi gam nhân một khối lượng chất chứa trong ruột khoảng một kilôgam.
-2. Bài tổng quan năm 1977 của Dwayne Savage, đặt con số đó cạnh một số đếm tế bào người và nêu tỷ số mười trên một.
+2. Bài tổng quan năm 1977 của Dwayne Savage, đặt con số đó cạnh một số đếm tế bào người và nêu tỉ số mười trên một.
 3. Một chuỗi trích dẫn dài nghĩa là một con số đã được chép nhiều lần, không phải đo nhiều lần. Mỗi mắt xích có thể trỏ về một ước tính gốc, nên chỉ đọc nguồn gốc mới cho bạn biết con số có dựa trên một phép đo hay không.
 :::
 
@@ -192,8 +192,8 @@ Nó tăng khi đại tràng đầy vi khuẩn giữa các lần đi vệ sinh, v
 
 ::: solution exr:f1-11-reference
 1. Chia đôi khối lượng chia đôi mỗi số đếm: khoảng $1.5 \times 10^{13}$ tế bào người và khoảng $1.9 \times 10^{13}$ vi khuẩn.
-2. $1.9 \times 10^{13} / 1.5 \times 10^{13} \approx 1.3$, cùng tỷ số.
-3. Cả số đếm tế bào người và số đếm vi khuẩn đều co giãn với cỡ cơ thể, nên chia cái này cho cái kia triệt tiêu cỡ, và tỷ số vẫn gần một cho một trẻ em hay một người lớn.
+2. $1.9 \times 10^{13} / 1.5 \times 10^{13} \approx 1.3$, cùng tỉ số.
+3. Cả số đếm tế bào người và số đếm vi khuẩn đều co giãn với cỡ cơ thể, nên chia cái này cho cái kia triệt tiêu cỡ, và tỉ số vẫn gần một cho một trẻ em hay một người lớn.
 :::
 
 ::: hint exr:f1-11-count-yourself
@@ -209,5 +209,5 @@ Bắt đầu từ nơi bạn gặp con số và tìm một trích dẫn. Lần t
 :::
 
 ::: answer exr:f1-11-trace
-Một lời đáp tốt nêu con số và nguồn của nó, lần các trích dẫn về một phép đo gốc hay một ước tính gốc, và báo cáo khoảng có sống sót qua hành trình không. Một kết quả một dòng mẫu, theo kiểu của chương: "khoảng 30 nghìn tỷ tế bào người trong một người đàn ông tham chiếu nặng 70 kilôgam, tốt trong một hệ số hai, từ lần đếm lại năm 2016 của Sender, Fuchs và Milo". Điểm của bài tập là lần theo dấu vết, không phải con số cụ thể.
+Một lời đáp tốt nêu con số và nguồn của nó, lần các trích dẫn về một phép đo gốc hay một ước tính gốc, và báo cáo khoảng có sống sót qua hành trình không. Một kết quả một dòng mẫu, theo kiểu của chương: "khoảng 30 nghìn tỉ tế bào người trong một người đàn ông tham chiếu nặng 70 kilôgam, tốt trong một hệ số hai, từ lần đếm lại năm 2016 của Sender, Fuchs và Milo". Điểm của bài tập là lần theo dấu vết, không phải con số cụ thể.
 :::

@@ -11,7 +11,7 @@ title: Summary
 
 @fig:f1-05-summary puts the chapter on one picture.
 
-::: figure fig:f1-05-summary {fig=f1-05-summary width=0.75 alt="The chapter in one picture. In the centre is the relation: the count equals the concentration times the volume times Avogadro's number. An arrow to the left, labelled divide, leads from a count back to a concentration. To the right stand three worked rungs for an Escherichia coli: one nanomolar gives about one copy, one micromolar gives about six hundred, two hundred millimolar gives about one hundred million. Below sits a field of cells with an average of one copy each, some empty and some with two, labelled chance rules when the count is small."}
+::: figure fig:f1-05-summary {fig=f1-05-summary width=0.75 alt="The chapter in one picture. In the centre is the relation: the count equals the concentration times the volume times Avogadro's number. An arrow down, labelled divide, leads from a count back to a concentration. To the right stand three worked rungs for an Escherichia coli: one nanomolar gives about one copy, one micromolar gives about six hundred, two hundred millimolar gives about one hundred million. Below sits a field of cells with an average of one copy each, some empty and some with two, labelled chance rules when the count is small."}
 The chapter in one picture. A count is a concentration times a volume times Avogadro's number, and the relation runs both ways. In an *E. coli* the rule reads one nanomolar as about one copy. When the count is small, the average hides a scatter, and chance rules.
 :::
 

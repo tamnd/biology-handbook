@@ -50,7 +50,7 @@ def summary(c):
     c.point((6.2, 3.9), color="ink", r=2.4)
     c.text((1.2, 5.7), "bacterium", pos="center", size="footnotesize", color="ink")
     c.text((1.2, 5.0), "much skin", pos="center", size="footnotesize", color="mutedtext")
-    c.text((6.2, 4.2), "a person", pos="center", size="footnotesize", color="ink")
+    c.text((6.3, 4.32), "a person", pos="center", size="footnotesize", color="ink")
     c.text((6.2, 3.5), "little skin", pos="center", size="footnotesize", color="mutedtext")
     c.label((3.9, 5.0), r"\times\,\mathrm{a\ million}", pos="center", size="footnotesize", color="accent")
 

@@ -6,7 +6,7 @@ translator: agent:f1-ch11
 reviewed_by: ""
 ---
 
-Một sao nghĩa là một bài ngắn, và ba sao nghĩa là một dự án nhỏ. Cho mỗi số đếm kèm lũy thừa của mười, và hỏi mỗi lời đáp: là hàng tỷ, hàng nghìn tỷ hay hàng triệu tỷ, và phương pháp thực sự đỡ được bao nhiêu chữ số?
+Một sao nghĩa là một bài ngắn, và ba sao nghĩa là một dự án nhỏ. Cho mỗi số đếm kèm lũy thừa của mười, và hỏi mỗi lời đáp: là hàng tỉ, hàng nghìn tỉ hay hàng triệu tỉ, và phương pháp thực sự đỡ được bao nhiêu chữ số?
 
 ::: exercise exr:f1-11-powers-words {level=1 kind=context}
 Các số đếm trong chương này cho dưới dạng lũy thừa của mười.
@@ -19,8 +19,8 @@ Các số đếm trong chương này cho dưới dạng lũy thừa của mườ
 ::: exercise exr:f1-11-ratio {level=1 kind=computation}
 Một người đàn ông tham chiếu chứa khoảng $3.8 \times 10^{13}$ vi khuẩn và khoảng $3.0 \times 10^{13}$ tế bào người.
 
-1. Tính tỷ số vi khuẩn trên tế bào người.
-2. Tuyên bố cũ đặt $1 \times 10^{14}$ vi khuẩn cạnh $1 \times 10^{13}$ tế bào người. Đó là tỷ số nào?
+1. Tính tỉ số vi khuẩn trên tế bào người.
+2. Tuyên bố cũ đặt $1 \times 10^{14}$ vi khuẩn cạnh $1 \times 10^{13}$ tế bào người. Đó là tỉ số nào?
 3. Tuyên bố cũ cao hơn khoảng một hệ số bao nhiêu?
 :::
 
@@ -77,15 +77,15 @@ Bạn mang khoảng $3.8 \times 10^{13}$ vi khuẩn, và một vi khuẩn ruột
 Một người đàn ông tham chiếu chứa khoảng $3.8 \times 10^{13}$ vi khuẩn trong đại tràng và khoảng $3.0 \times 10^{13}$ tế bào người. Một lần đi vệ sinh mang đi khoảng $1 \times 10^{13}$ vi khuẩn.
 
 1. Bao nhiêu vi khuẩn còn lại ngay sau khi đại tràng rỗng?
-2. Tỷ số vi khuẩn trên tế bào người khi đó là bao nhiêu?
-3. Trong một dòng, nói điều này làm gì với tuyên bố rằng tỷ số là một con số cố định.
+2. Tỉ số vi khuẩn trên tế bào người khi đó là bao nhiêu?
+3. Trong một dòng, nói điều này làm gì với tuyên bố rằng tỉ số là một con số cố định.
 :::
 
 ::: exercise exr:f1-11-provenance {level=2 kind=context}
 Tuyên bố mười trên một có thể lần ngược qua tài liệu.
 
 1. Nêu tên nguồn năm 1972 của số đếm gốc và phương pháp nó dùng.
-2. Nêu tên bài tổng quan năm 1977 giúp tỷ số lan ra.
+2. Nêu tên bài tổng quan năm 1977 giúp tỉ số lan ra.
 3. Trong một hay hai câu, nói vì sao một chuỗi trích dẫn dài không phải một phép đo.
 :::
 
@@ -101,8 +101,8 @@ Một hồng cầu có khối lượng khoảng $9 \times 10^{-14}$ kilôgam, v�
 Các số đếm của chương là cho một người đàn ông tham chiếu nặng $\qty{70}{kg}$: khoảng $3.0 \times 10^{13}$ tế bào người và khoảng $3.8 \times 10^{13}$ vi khuẩn.
 
 1. Với một trẻ em $\qty{35}{kg}$, ước tính mỗi số đếm, giả sử cả hai co giãn với khối lượng cơ thể.
-2. Tỷ số vi khuẩn trên tế bào người cho trẻ em là bao nhiêu?
-3. Trong một dòng, nói vì sao tỷ số vẫn gần một qua các cỡ cơ thể.
+2. Tỉ số vi khuẩn trên tế bào người cho trẻ em là bao nhiêu?
+3. Trong một dòng, nói vì sao tỉ số vẫn gần một qua các cỡ cơ thể.
 :::
 
 ::: exercise exr:f1-11-count-yourself {level=3 kind=data}

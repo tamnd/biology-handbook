@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="245.97pt" height="240.42pt" viewBox="0 0 245.97 240.42">
 <!-- figure f1-07-summary from figs/F1/f1-07-summary.py, function summary; fig:f1-07-summary -->
-<metadata id="m3-figure">{"name": "f1-07-summary", "source": "figs/F1/f1-07-summary.py", "function": "summary", "labels": ["fig:f1-07-summary"], "sha256": "1198a5078a4f93bc1e4e51552e7dd94353503e15713dd9e4957e1da293ea2fb7", "sidecar": "c6259c6b720f9373ca2649b62dfffd36aa7588c9f03e2ef01578aac7d7392942", "alt": "The chapter in one picture. At the top, the rule: surface grows as length squared, volume as length cubed, so the surface-to-volume ratio falls as one over the length. Below it a line falls from left to right, from a bacterium with much skin for its bulk to a whole person with little, a fall of about a million. At the bottom a row of four escapes: a folded gut, a branched lung, a flat leaf and a cell full of small mitochondria, under the words change the shape and the surface need not fall."}</metadata>
+<metadata id="m3-figure">{"name": "f1-07-summary", "source": "figs/F1/f1-07-summary.py", "function": "summary", "labels": ["fig:f1-07-summary"], "sha256": "5efa541a0da6ab631def7174ee967642696e7604f42aedc985994bd7acd6bfbe", "sidecar": "c6259c6b720f9373ca2649b62dfffd36aa7588c9f03e2ef01578aac7d7392942", "alt": "The chapter in one picture. At the top, the rule: surface grows as length squared, volume as length cubed, so the surface-to-volume ratio falls as one over the length. Below it a line falls from left to right, from a bacterium with much skin for its bulk to a whole person with little, a fall of about a million. At the bottom a row of four escapes: a folded gut, a branched lung, a flat leaf and a cell full of small mitochondria, under the words change the shape and the surface need not fall."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -244,16 +244,16 @@
 <use xlink:href="#glyph-2-9" x="47.344" y="78.49"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-10" x="198.841" y="106.423"/>
-<use xlink:href="#glyph-2-11" x="205.908" y="106.423"/>
-<use xlink:href="#glyph-2-12" x="210.416" y="106.423"/>
+<use xlink:href="#glyph-2-10" x="202.49" y="102.068"/>
+<use xlink:href="#glyph-2-11" x="209.556" y="102.068"/>
+<use xlink:href="#glyph-2-12" x="214.064" y="102.068"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-6" x="215.479" y="106.423"/>
-<use xlink:href="#glyph-2-13" x="220.327" y="106.423"/>
-<use xlink:href="#glyph-2-14" x="224.799" y="106.423"/>
-<use xlink:href="#glyph-2-15" x="229.549" y="106.423"/>
-<use xlink:href="#glyph-2-1" x="234.03" y="106.423"/>
+<use xlink:href="#glyph-2-6" x="219.127" y="102.068"/>
+<use xlink:href="#glyph-2-13" x="223.975" y="102.068"/>
+<use xlink:href="#glyph-2-14" x="228.448" y="102.068"/>
+<use xlink:href="#glyph-2-15" x="233.197" y="102.068"/>
+<use xlink:href="#glyph-2-1" x="237.679" y="102.068"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-2-16" x="209.598" y="133.048"/>

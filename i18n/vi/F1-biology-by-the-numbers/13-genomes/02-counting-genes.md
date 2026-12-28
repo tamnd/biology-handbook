@@ -1,7 +1,7 @@
 ---
 title: Đếm gene
 source: content/F1-biology-by-the-numbers/13-genomes/02-counting-genes.md
-source_hash: 8d3b75a2
+source_hash: 6aae7a25
 translator: agent:f1-ch13
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $$ \frac{2.4 \times 10^7}{3.2 \times 10^9} \approx 0.0075, $$
 khoảng ba phần tư của một phần trăm. Vậy chỉ khoảng một hay hai phần trong một trăm của hệ gene người là mã đánh vần ra protein. Phần còn lại, khoảng chín mươi tám phần trong một trăm, là thứ gì khác, mà @sec:what-fills-a-large-genome lấy lên.
 :::
 
-Khoảng cách giữa số gene và kích thước hệ gene là điều bất ngờ dẫn dắt chương. Một con người có số gene gần bằng một con giun tròn, và đánh vần chúng bằng gần cùng một lượng DNA mã hoá, thế mà mang nhiều hơn ba mươi lần tổng DNA. Một củ hành tây có một bản danh sách bộ phận không dài hơn của người, thế mà mang nhiều hơn năm lần DNA nữa. Nếu gene là phần lớn của một hệ gene thì các con số này không thể đứng vững. Vì gene là một phần nhỏ của một hệ gene lớn, kích thước hệ gene được tự do thay đổi rộng trong khi số gene ở trong một dải hẹp, và sự tự do đó là cái làm cho củ hành tây có thể xảy ra.
+Khoảng cách giữa số gene và kích thước hệ gene là điều bất ngờ dẫn dắt chương. Một con người có số gene gần bằng một con giun tròn, và đánh vần chúng bằng gần cùng một lượng DNA mã hoá, thế mà mang nhiều hơn ba mươi lần tổng DNA. Một củ hành tây còn mang nhiều DNA hơn người năm lần, và dù nó có số gene gấp khoảng ba lần của người, tất cả các gene ấy gộp lại lấp chưa tới một phần hai mươi hệ gene của nó [@cho2025]. Nếu gene là phần lớn của một hệ gene thì các con số này không thể đứng vững. Vì gene là một phần nhỏ của một hệ gene lớn, kích thước hệ gene được tự do thay đổi rộng trong khi số gene ở trong một dải chỉ rộng vài lần. Sự tự do đó là cái làm cho củ hành tây có thể xảy ra.
 
 ::: check chk:f1-13-gene-count
 Một gene là gì, và số gene của một hệ gene người là bao nhiêu? Vì sao lần đọc đầu tiên của hệ gene người làm bất ngờ những người đã đoán con số trước?

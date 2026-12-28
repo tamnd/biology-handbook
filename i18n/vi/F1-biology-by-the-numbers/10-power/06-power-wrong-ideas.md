@@ -1,7 +1,7 @@
 ---
 title: Những ý sai cần để ý
 source: content/F1-biology-by-the-numbers/10-power/06-power-wrong-ideas.md
-source_hash: c399dd1e
+source_hash: 84225603
 translator: agent:f1-ch10
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Khi nghỉ cơ bắp gần như tắt, đốt dưới một oát một kilôgam,
 :::
 
 ::: misconception mis:f1-10-brain-cheap (Bộ não rẻ để chạy vì nó không có bộ phận chuyển động)
-Bộ não là một trong những cơ quan tốn kém nhất trong cơ thể. Nó khoảng 2 phần trăm trọng lượng cơ thể nhưng lấy khoảng một phần năm công suất nghỉ, gần 20 oát, vì việc giữ và đặt lại các ion qua các màng của tế bào của nó không bao giờ dừng và không bao giờ rẻ [@elia1992]. Không có bộ phận chuyển động không làm nó rẻ; công việc là hóa học, không phải cơ học. @sec:where-the-power-goes cho con số.
+Bộ não là một trong những cơ quan tốn kém nhất trong cơ thể. Nó khoảng 2 phần trăm trọng lượng cơ thể nhưng lấy khoảng một phần năm công suất nghỉ, khoảng 17 oát, vì việc giữ và đặt lại các ion qua các màng của tế bào của nó không bao giờ dừng và không bao giờ rẻ [@elia1992]. Không có bộ phận chuyển động không làm nó rẻ; công việc là hóa học, không phải cơ học. @sec:where-the-power-goes cho con số.
 :::
 
 ::: misconception mis:f1-10-calorie-confusion (Một Calorie thức ăn giống calorie của hóa học)

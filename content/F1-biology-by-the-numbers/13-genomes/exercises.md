@@ -41,7 +41,7 @@ A typical protein is about 400 amino acids, and 3 base pairs spell one amino aci
 An onion genome is about 16 billion base pairs, a human genome about 3.2 billion.
 
 1. By what factor is the onion genome larger?
-2. The two have about the same gene count, near 20000 to 27000. What does that tell you about the extra DNA in the onion?
+2. The onion has about 66000 genes against about 20000 for a human, and all its genes together take up about 0.6 billion base pairs. What does that tell you about the extra DNA in the onion?
 3. In one line, state the onion test that these numbers raise.
 :::
 
@@ -94,7 +94,7 @@ The *E. coli* genome is about 4.6 million base pairs with about 4400 genes.
 :::
 
 ::: exercise exr:f1-13-gene-count-range {level=2 kind=context}
-Gene counts across plants and animals sit in a narrow band, from about 14000 to about 30000.
+Leave out genomes joined from several others, such as that of bread wheat. The gene counts of plants and animals then sit in a band of a few fold, from about 14000 to about 65000.
 
 1. Give a living thing near the low end and one near the high end of this band.
 2. A human has about 20000 genes. Where in the band does that sit?
