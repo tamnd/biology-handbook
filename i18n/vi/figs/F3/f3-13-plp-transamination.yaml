@@ -1,8 +1,10 @@
-# F3, Chapter 13, fig:plp-transamination. The amino group rides on vitamin B6.
-"vitamin B6": "vitamin B6"
-"form an imine, the ring pulls electrons": "tạo một imine, vòng kéo electron"
-"hand the group on, ring returns": "trao nhóm đi, vòng trở lại"
-"pyridoxamine while it holds the group": "pyridoxamine khi nó giữ nhóm"
-"the amino group rides on vitamin B6 from one acid to the other": "nhóm amino cưỡi trên vitamin B6 từ acid này sang acid kia"
-"$\\mathrm{amino\\ acid}$": "$\\mathrm{amino\\ acid}$"
-"$\\mathrm{keto\\ acid}$": "$\\mathrm{keto\\ acid}$"
+# F3, Chapter 13, fig:f3-13-plp-transamination.
+"PLP": "PLP"
+"PMP": "PMP"
+"amino acid": "amino acid"
+"keto acid": "keto acid"
+"second keto acid": "keto acid thứ hai"
+"second amino acid": "amino acid thứ hai"
+"an imine forms,\\\\the ring pulls electrons": "một imine hình thành,\\\\vòng kéo electron"
+"the group goes on,\\\\the ring returns": "nhóm được trao đi,\\\\vòng trở lại"
+"PMP is vitamin B6 while it holds the group: the amino group rides\\\\on the ring from one acid to the other": "PMP là vitamin B6 khi nó giữ nhóm: nhóm amino cưỡi\\\\trên vòng từ acid này sang acid kia"

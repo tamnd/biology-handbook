@@ -1,7 +1,7 @@
 ---
 title: Vitamin B6 và sự chuyển amin
 source: content/F3-organic-chemistry-for-biology/13-nitrogen-and-aromatic-rings/03-vitamin-b6-and-transamination.md
-source_hash: 8c655387
+source_hash: b56a5c58
 translator: agent:f3-ch13
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Phản ứng tế bào chạy nhiều nhất với PLP là sự chuyển amin. M
 
 PLP chuyển nhóm amino sang theo hai nửa. Ở nửa đầu amino acid tạo một imine với PLP, vòng kéo electron, và nhóm amino kết thúc trên PLP trong khi khung carbon rời đi dưới dạng một keto acid. PLP giờ giữ nhóm amino, dưới dạng pyridoxamine phosphat. Ở nửa sau các bước ấy chạy ngược với một keto acid khác. PLP trao nhóm amino cho keto acid ấy, thứ trở thành một amino acid mới, và PLP trở lại dạng aldehyde của nó. Một cặp thường gặp là alanine và alpha-ketoglutarate, trao đổi để cho pyruvate và glutamate [@nelson2021]. Imine được tạo và phá ở mỗi nửa, nên nhóm amino chỉ được giữ đủ lâu để chuyền nó đi.
 
-::: figure fig:f3-13-plp-transamination {fig=f3-13-plp-transamination width=1 alt="Một chu trình hai nửa quanh một vòng phẳng trung tâm của pyridoxal phosphat vẽ với nitrogen và aldehyde của nó. Bên trái, một amino acid, vẽ như một carbon mang một nhóm N H 3 cộng và một carboxylate, đi vào. Một mũi tên cho thấy nhóm amino của nó tạo một imine với aldehyde của vòng; vòng kéo electron, và amino acid rời đi dưới dạng một keto acid mang một carbonyl ở chỗ nhóm amino. Vòng giờ mang nhóm amino, ghi là pyridoxamine. Bên phải, vòng trao nhóm amino cho một keto acid thứ hai, thứ rời đi dưới dạng một amino acid thứ hai, và vòng trở lại aldehyde của nó. Một lời chú thích ghi nhóm amino cưỡi trên vitamin B6 từ acid này sang acid kia."}
+::: figure fig:f3-13-plp-transamination {fig=f3-13-plp-transamination width=1 alt="Một chu trình hai nửa. Ở giữa, phía trên, là vòng phẳng của pyridoxal phosphat, ghi PLP, với nitrogen và aldehyde của nó; bên dưới là cùng vòng ấy mang nhóm amino, ghi PMP. Một mũi tên đen chạy xuống ở bên trái từ PLP tới PMP, và một mũi tên chạy lên ở bên phải từ PMP tới PLP. Bên trái, một amino acid, vẽ như một carbon mang một nhóm N H 3 cộng và một carboxylate, đi vào, và nó rời đi dưới dạng một keto acid mang một carbonyl ở chỗ nhóm amino; một ghi chú viết một imine hình thành, vòng kéo electron. Bên phải, một keto acid thứ hai đi vào và rời đi dưới dạng một amino acid thứ hai; một ghi chú viết nhóm được trao đi, vòng trở lại. Một lời chú thích ghi P M P là vitamin B6 khi nó giữ nhóm: nhóm amino cưỡi trên vòng từ acid này sang acid kia."}
 Sự chuyển amin qua pyridoxal phosphat. Nhóm amino rời amino acid thứ nhất lên vòng, thứ trở thành pyridoxamine, rồi đi từ vòng lên một keto acid để tạo một amino acid thứ hai. Vòng phẳng giữ nitrogen là hố hút electron làm mỗi nửa chạy.
 :::
 

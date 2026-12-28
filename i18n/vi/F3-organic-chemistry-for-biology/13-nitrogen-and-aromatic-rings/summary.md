@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F3-organic-chemistry-for-biology/13-nitrogen-and-aromatic-rings/summary.md
-source_hash: 27dabbb9
+source_hash: 0109b4ff
 translator: agent:f3-ch13
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ reviewed_by: ""
 
 @fig:f3-13-summary đặt imine, vòng phẳng và các base lên một bức hình.
 
-::: figure fig:f3-13-summary {fig=f3-13-summary width=0.97 alt="Ba khung. Khung trái cho thấy imine: một amin cộng vào một carbonyl, nước rời đi, và một liên kết đôi carbon với nitrogen hình thành, ghi nitrogen cộng vào và nước rời đi. Khung giữa cho thấy một hình sáu cạnh phẳng với một vòng tròn bên trong cho vòng electron được chia chung, ghi một vòng phẳng, thơm và vững, với ghi chú 4n cộng 2 electron được chia chung. Khung phải cho thấy hai base phẳng bắt cặp ngang qua một cái thang và xếp chồng trên một cặp khác, ghi một purin bắt cặp với một pyrimidin, và các vòng phẳng xếp chồng."}
+::: figure fig:f3-13-summary {fig=f3-13-summary width=0.97 alt="Ba khung. Khung trái cho thấy imine: một amin cộng vào một carbonyl, nước rời đi, và một liên kết đôi carbon với nitrogen hình thành, ghi nitrogen cộng vào và nước rời đi. Khung giữa cho thấy một hình sáu cạnh phẳng với một vòng tròn bên trong cho vòng electron được chia chung, có tiêu đề một vòng phẳng, với các ghi chú 4n cộng 2 electron dùng chung và thơm và bền. Khung phải cho thấy hai base phẳng bắt cặp ngang qua một cái thang và xếp chồng trên một cặp khác, ghi purin bắt cặp với pyrimidin, các cặp xếp chồng."}
 Chương trong một bức hình. Một amin cộng vào một carbonyl và nước rời đi, tạo một imine. Một vòng phẳng với một chu trình đầy đủ electron được chia chung thì thơm và vững. Các base thơm phẳng của DNA bắt cặp ngang qua chuỗi xoắn và xếp chồng dọc nó.
 :::
 

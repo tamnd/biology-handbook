@@ -1,7 +1,7 @@
 ---
 title: Imine
 source: content/F3-organic-chemistry-for-biology/13-nitrogen-and-aromatic-rings/02-the-imine.md
-source_hash: 3cd063ec
+source_hash: 647c125b
 translator: agent:f3-ch13
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Amin phải giữ một hydrogen trên nitrogen để imine hình thành. Một 
 2. Các proton dịch chuyển. Oxygen nhận một proton để thành một $\mathrm{-OH}$, và nitrogen mất một. Carbon giờ mang một $\mathrm{-OH}$ và một $\mathrm{-NHR}$. Đây là carbinolamine, trạm giữa đường.
 3. Nước rời đi. $\mathrm{-OH}$ nhận một proton và rời đi dưới dạng nước, và cặp electron riêng của nitrogen đẩy xuống để tạo liên kết đôi carbon-nitrogen. Một proton cuối rời khỏi nitrogen. Sản phẩm là một imine, $\mathrm{C{=}N}$.
 
-::: figure fig:f3-13-imine-strip {fig=f3-13-imine-strip width=1 alt="Một dải đọc từ trái sang phải với ba khung nối bằng các mũi tên phản ứng. Khung một: một carbon carbonyl với một oxygen liên kết đôi, và một amin bậc một R-N H 2 bên dưới với một mũi tên cong từ cặp electron riêng của nitrogen đến carbon và một mũi tên cong từ liên kết đôi lên oxygen. Khung hai: carbinolamine, một carbon tứ diện mang một nhóm O H và một nhóm N H R. Khung ba: cùng carbon ấy mất nước để thành imine sản phẩm, với một mũi tên cong từ cặp electron riêng của nitrogen, nhóm O H rời đi dưới dạng nước ghi là nước rời đi, và một carbon nối với nitrogen bằng một liên kết đôi, C liên kết đôi N-R. Một lời chú thích ghi gắn amin, tạo carbinolamine, rồi mất nước để thành imine."}
+::: figure fig:f3-13-imine-strip {fig=f3-13-imine-strip width=1 alt="Một dải đọc từ trái sang phải với ba khung nối bằng các mũi tên phản ứng. Khung một: một carbon carbonyl với một oxygen liên kết đôi, và một amin bậc một R-N H 2 bên dưới với một mũi tên cong từ cặp electron riêng của nitrogen đến carbon và một mũi tên cong từ liên kết đôi lên oxygen. Khung hai: carbinolamine, một carbon tứ diện mang một nhóm O H và một nhóm N H R. Khung ba: cùng carbon ấy với O H giờ là O H 2 cộng, một mũi tên cong từ cặp electron riêng của nitrogen tới liên kết carbon-nitrogen và một mũi tên cong từ liên kết carbon-oxygen lên oxygen; một mũi tên ghi trừ nước dẫn tới imine sản phẩm, một carbon nối với nitrogen bằng một liên kết đôi, C liên kết đôi N-R. Khung ghi là nước rời đi, imine. Một lời chú thích ghi gắn amin, tạo carbinolamine, rồi mất nước để thành imine."}
 Imine trong ba khung. Amin gắn vào carbon carbonyl, các proton dịch chuyển để cho carbinolamine, rồi nước rời đi khi cặp electron riêng của nitrogen tạo liên kết đôi carbon-nitrogen. Khung cuối là imine.
 :::
 :::

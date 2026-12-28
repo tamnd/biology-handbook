@@ -1,7 +1,7 @@
 ---
 title: Nitrogen gắn vào khung
 source: content/F3-organic-chemistry-for-biology/13-nitrogen-and-aromatic-rings/01-nitrogen-joins-the-skeleton.md
-source_hash: d8e74e6d
+source_hash: 178cc291
 translator: agent:f3-ch13
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Vậy khoảng một amin trong một nghìn ở dạng base tự do, còn lại
 
 Cũng cặp electron riêng ấy là một tác nhân ái nhân. Khi một amin gặp một carbon nghèo electron, cặp electron riêng có thể gắn vào nó, đúng như cặp electron riêng của nước hay một alcohol đã gắn vào một carbon carbonyl trong Chương 10. Mũi tên cong của Chương 7 chạy từ cặp electron riêng của nitrogen đến carbon. Đây là bước mở ra mục sau, nơi carbon là một carbon carbonyl và sản phẩm là một imine.
 
-::: figure fig:f3-13-nitrogen-amine {fig=f3-13-nitrogen-amine width=0.9 alt="Bên trái, một nguyên tử nitrogen với ba liên kết và một cặp electron riêng vẽ bằng hai chấm, ghi là cặp electron riêng. Bên dưới là hai công dụng của cặp: một mũi tên cong từ cặp electron riêng đến một proton, ghi là một base, và một mũi tên cong từ cặp electron riêng đến một carbon ghi dấu delta cộng, ghi là một tác nhân ái nhân. Bên phải, ba amin xếp hàng: một amin bậc một với một carbon và nhóm N H 2, một amin bậc hai với hai carbon và N H, và một amin bậc ba với ba carbon và N. Một ghi chú ghi cặp electron riêng là một base và một tác nhân ái nhân; số carbon đặt tên cho amin."}
+::: figure fig:f3-13-nitrogen-amine {fig=f3-13-nitrogen-amine width=0.9 alt="Bên trái, một nguyên tử nitrogen với ba liên kết và một cặp electron riêng vẽ bằng hai chấm, ghi là cặp electron riêng. Bên dưới là hai công dụng của cặp: một mũi tên cong từ cặp electron riêng đến một proton, ghi là một base, và một mũi tên cong từ cặp electron riêng đến một carbon carbonyl ghi dấu delta cộng, ghi là một tác nhân ái nhân. Bên phải, ba amin, cái này dưới cái kia: một amin bậc một với một carbon và nhóm N H 2, một amin bậc hai với hai carbon và N H, và một amin bậc ba với ba carbon và N. Một ghi chú ghi cặp electron riêng là một base và một tác nhân ái nhân; số carbon đặt tên cho amin."}
 Một amin là một nitrogen trên một mạch carbon, với một cặp electron riêng. Cặp electron riêng nhận một proton, nên amin là một base, và nó gắn vào một carbon nghèo electron, nên amin là một tác nhân ái nhân. Một amin bậc một mang một carbon trên nitrogen, bậc hai mang hai, bậc ba mang ba.
 :::
 

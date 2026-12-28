@@ -1,103 +1,77 @@
-"""Helpers shared by the figures of F3, Chapter 13, "Nitrogen and aromatic rings"."""
+"""Helpers of the figures of F3, Chapter 13, "Nitrogen and aromatic rings"."""
 
 import math
 
-CODE = "F3"
+import numpy as np
+from _f3_kit import Mol, ball
 
-TEXT_BLOCK = 5.35          # inches, the width of the text block (docs/figures.md)
-
-
-def w(frac: float) -> float:
-    """The print width in inches for a figure block of `width=frac`, a little under the block so the labels keep
-    their size (F007)."""
-    return round(frac * TEXT_BLOCK - 0.06, 2)
+S3 = 0.8660254
 
 
-def lone_pair(c, centre, angle_deg, dist=0.24, sep=0.07, color="ink", r=1.3):
-    """Two small dots standing for a lone pair of electrons, placed off an atom in the given direction."""
-    a = math.radians(angle_deg)
-    bx = centre[0] + dist * math.cos(a)
-    by = centre[1] + dist * math.sin(a)
-    px, py = -math.sin(a), math.cos(a)
-    c.point((bx + sep * px, by + sep * py), color=color, r=r)
-    c.point((bx - sep * px, by - sep * py), color=color, r=r)
+def pentagon_places():
+    """The ring of five that shares the bond C4 to C5 of a purine, for bonds of length 1; N1 stands at the right."""
+    c4, c5 = np.array([-1.0, 0.0]), np.array([-0.5, S3])
+    u, n = c5 - c4, np.array([-S3, 0.5])
+    n9, n7, c8 = c4 + 0.951 * n - 0.309 * u, c5 + 0.951 * n + 0.309 * u, (c4 + c5) / 2 + 1.539 * n
+    middle = (c4 + c5) / 2 + 0.688 * n
+    out = n9 - middle
+    return n9, n7, c8, middle, math.degrees(math.atan2(out[1], out[0]))
 
 
-def push(c, start, mid, end, color="accent", width=0.9):
-    """A full-headed curved electron-pushing arrow through three points, with the head at the end."""
-    c.spline([start, mid, end], color=color, width=width, arrow="->")
+SHAPES = {
+    "A": ("C6=N1 N1-C2 C2=N3 N3-C4 C4=C5 C5-C6", "N6:N C6 60; H61:H N6 0 - 0.8; H62:H N6 120 - 0.8"),
+    "G": ("C6-N1 N1-C2 C2=N3 N3-C4 C4=C5 C5-C6", "O6:O C6 60 =; H1:H N1 0 - 0.8; N2:N C2 300; H21:H N2 0 - 0.8; H22:H N2 240 - 0.8"),
+    "C": ("C4=N3 N3-C2 C2-N1 N1-C6 C6=C5 C5-C4", "N4:N C4 120; H41:H N4 180 - 0.8; H42:H N4 60 - 0.8; O2:O C2 240 ="),
+    "T": ("C4-N3 N3-C2 C2-N1 N1-C6 C6=C5 C5-C4", "O4:O C4 120 =; O2:O C2 240 =; H3:H N3 180 - 0.8; C7:CH3 C5 60"),
+    "U": ("C4-N3 N3-C2 C2-N1 N1-C6 C6=C5 C5-C4", "O4:O C4 120 =; O2:O C2 240 =; H3:H N3 180 - 0.8"),
+}
 
 
-def double_bond(c, p, q, offset=0.05, color="ink", width=0.9):
-    """Two parallel lines for a double bond between p and q."""
-    dx, dy = q[0] - p[0], q[1] - p[1]
-    length = math.hypot(dx, dy) or 1.0
-    px, py = -dy / length * offset, dx / length * offset
-    c.segment((p[0] + px, p[1] + py), (q[0] + px, q[1] + py), color=color, width=width)
-    c.segment((p[0] - px, p[1] - py), (q[0] - px, q[1] - py), color=color, width=width)
+def base(c, at, kind, b=0.27, tail="H", far=0.8, **kw):
+    """A base of DNA or RNA with the edge that pairs at the right (A, G) or at the left (C, T, U). `at` is the middle of
+    its ring of six; `tail` stands on the nitrogen that carries the sugar (C9 is a plain line)."""
+    rings, more = SHAPES[kind]
+    if kind in "AG":
+        n9, n7, c8, _, out = pentagon_places()
+        places = {"N1": (1, 0), "C6": (0.5, S3), "C5": (-0.5, S3), "C4": (-1, 0), "N3": (-0.5, -S3), "C2": (0.5, -S3), "N9": n9, "N7": n7, "C8": c8}
+        rings += " C5-N7 N7=C8 C8-N9 N9-C4"
+        end = f"; C9{':' + tail if tail else ''} N9 {out:.1f} - {far}"
+    else:
+        places = {"N3": (-1, 0), "C4": (-0.5, S3), "C5": (0.5, S3), "C6": (1, 0), "N1": (0.5, -S3), "C2": (-0.5, -S3)}
+        end = f"; C9{':' + tail if tail else ''} N1 300 - {far}"
+    spec = "; ".join(f"{k} {v[0]:.4f},{v[1]:.4f}" for k, v in places.items())
+    return Mol(c, at, f"{spec}; {more}{end}", rings, b=b, **{"width": 1.1, **kw})
 
 
-def proton(c, x, y, r=0.14, color="accent"):
-    """A small circle marked H+ for a proton on the move."""
-    c.circle((x, y), r, color=color, width=0.8, fill="white")
-    c.label((x, y), r"\mathrm{H^+}", pos="center", size="scriptsize", color=color)
+def bond_h(c, p, q, d=0.09):
+    """A hydrogen bond, dashed, between two atoms with letters."""
+    p, q = np.asarray(p, float), np.asarray(q, float)
+    t = (q - p) / np.linalg.norm(q - p)
+    c.segment(p + d * t, q - d * t, color="accent", width=1.2, dash="dashed")
 
 
-def water(c, x, y, color="ink", size="footnotesize"):
-    """A small water molecule with a lone pair on its oxygen."""
-    c.label((x, y), r"\mathrm{H_2O}", pos="center", size=size, color=color)
-    lone_pair(c, (x, y + 0.18), 90, dist=0.12, color=color)
+def ring_of(n, r=1.0, start=90.0):
+    """The places of a ring of n atoms with bonds of length 1; the first atom stands at the angle start."""
+    far = 0.5 / math.sin(math.pi / n) * r
+    return [(far * math.cos(math.radians(start - 360 * k / n)), far * math.sin(math.radians(start - 360 * k / n))) for k in range(n)]
 
 
-def carbonyl(c, base, up=0.52, color="ink", width=0.9, o_size="small"):
-    """A carbonyl: a short stub up from the carbon at `base` to a double-bonded O. Returns the O position."""
-    top = (base[0], base[1] + up)
-    double_bond(c, base, top, offset=0.045, color=color, width=width)
-    c.label((top[0], top[1] + 0.12), r"\mathrm{O}", pos="center", size=o_size, color=color)
-    return top
+def loop(c, at, names, b=0.25, start=90.0, more="", circle=True, **kw):
+    """A flat ring of the atoms in `names`, with a circle in it for the shared electrons."""
+    names = names.split()
+    spec = "; ".join(f"{n} {x:.4f},{y:.4f}" for n, (x, y) in zip(names, ring_of(len(names), start=start), strict=True))
+    links = " ".join(f"{p.split(':')[0]}-{q.split(':')[0]}" for p, q in zip(names, names[1:] + names[:1], strict=True))
+    m = Mol(c, at, spec + (f"; {more}" if more else ""), links, b=b, **{"width": 1.1, **kw})
+    if circle:
+        c.circle(at, b * (0.62 if len(names) == 6 else 0.48), color="ink", width=0.8)
+    return m
 
 
-def acyl(c, base, r_label=r"\mathrm{R}", color="ink", width=0.9, size="small"):
-    """Draw the acyl group R-C(=O)- at the carbon `base`, with R to the left. Returns the carbonyl carbon point."""
-    c.label((base[0] - 0.52, base[1]), r_label, pos="center", size=size, color=color)
-    c.segment((base[0] - 0.34, base[1]), (base[0] - 0.08, base[1]), color=color, width=width)
-    carbonyl(c, base, color=color, width=width)
-    return base
-
-
-def ring_points(cx, cy, r, n, start_deg=90):
-    """The n vertices of a regular polygon, the first at `start_deg`, going counter-clockwise."""
-    return [(cx + r * math.cos(math.radians(start_deg + 360 * k / n)),
-             cy + r * math.sin(math.radians(start_deg + 360 * k / n))) for k in range(n)]
-
-
-def hexagon(c, cx, cy, r, color="ink", width=0.9, start_deg=90):
-    """A six-membered ring. Returns its six vertices."""
-    pts = ring_points(cx, cy, r, 6, start_deg)
-    c.polygon(pts, color=color, width=width)
-    return pts
-
-
-def aromatic_ring(c, cx, cy, r, n=6, color="ink", width=0.9, start_deg=90, circle_frac=0.55):
-    """A flat aromatic ring: a regular n-gon with an inner circle for the shared ring of electrons. Returns vertices."""
-    pts = ring_points(cx, cy, r, n, start_deg)
-    c.polygon(pts, color=color, width=width)
-    c.circle((cx, cy), r * circle_frac, color=color, width=0.6)
-    return pts
-
-
-def fused_bicyclic(c, cx, cy, r, color="ink", width=0.9, circles=True):
-    """A six-membered ring at (cx, cy) fused to a five-membered ring on its right, the shape of a purine or an
-    indole. Returns (hexagon_centre, pentagon_apex)."""
-    hx = cx + 0.87 * r          # the shared vertical edge
-    top = (hx, cy + 0.5 * r)
-    bot = (hx, cy - 0.5 * r)
-    hexagon(c, cx, cy, r, color=color, width=width)
-    apex = (hx + 0.98 * r, cy)
-    ur = (hx + 0.62 * r, cy + 0.46 * r)
-    lr = (hx + 0.62 * r, cy - 0.46 * r)
-    c.polygon([top, ur, apex, lr, bot], color=color, width=width)
-    if circles:
-        c.circle((cx, cy), r * 0.5, color=color, width=0.6)
-        c.circle((hx + 0.42 * r, cy), r * 0.33, color=color, width=0.6)
-    return (cx, cy), apex
+def pyridoxal(c, at, b=0.25, amine=False, **kw):
+    """Pyridoxal phosphate, or pyridoxamine phosphate with amine=True. Its nitrogen stands at the bottom."""
+    top = "CA:CH2 C4 90; NA:NH3+ CA 90" if amine else "CA:C C4 90; OA:O CA 30 =; HA:H CA 150"
+    places = "; ".join(f"{n} {x:.4f},{y:.4f}" for n, (x, y) in zip(("C4", "C5", "C6", "N1:N+", "C2", "C3"), ring_of(6), strict=True))
+    m = Mol(c, at, f"{places}; {top}; CB C5 30; OB:O CB -30; CP OB 30; OC:HO C3 150; CM:H3C C2 210; HN:H N1 270", "C4-C5 C5=C6 C6-N1 N1=C2 C2-C3 C3=C4",
+            b=b, **{"width": 1.1, "hi": "CA NA CA-NA" if amine else "CA OA CA=OA", **kw})
+    ball(c, m["CP"], 0.085, "P", "energy", 0.6)
+    return m

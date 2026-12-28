@@ -1,58 +1,56 @@
-"""F3, Chapter 13, fig:aromatic-ring. What makes benzene aromatic: the shared ring and the 4n+2 rule."""
+"""F3, Chapter 13, fig:f3-13-aromatic-ring. Benzene in three drawings, its shared ring of electrons from the side, and
+the rule."""
 
 import math
 
-from _f3_13 import CODE, aromatic_ring, double_bond, hexagon, w  # noqa: F401
-from bhb.figlib import figure
-
-ALT = ("Three parts. On the left, benzene drawn three ways: a Kekule hexagon with three double bonds, a double-"
-       "headed resonance arrow, a second Kekule hexagon with the double bonds shifted round, then a hexagon with a"
-       " circle inside for the shared ring of electrons. In the middle, a side view of the flat ring with a p"
-       " orbital drawn as two lobes above and below each carbon, the lobes joining into one band above the plane"
-       " and one below, labelled the shared ring of electrons. On the right, a short checklist: flat ring, every"
-       " atom offers a p orbital, and the shared electrons number 4n+2, that is 2, 6 or 10. A caption reads a flat"
-       " ring with a full cycle of 4n+2 shared electrons is aromatic and steady.")
+import numpy as np
+from _f3_kit import CODE, both, hexagon, inch, lines  # noqa: F401
+from bhb.figlib import BACK, FILL, figure, tint
 
 
-def kekule(c, cx, cy, r):
-    pts = hexagon(c, cx, cy, r, color="ink", width=0.9)
-    for k in (0, 2, 4):
-        p, q = pts[k], pts[(k + 1) % 6]
-        mx, my = (p[0] + q[0]) / 2, (p[1] + q[1]) / 2
-        ix, iy = cx + (mx - cx) * 0.72, cy + (my - cy) * 0.72
-        double_bond(c, (p[0] + (ix - mx), p[1] + (iy - my)), (q[0] + (ix - mx), q[1] + (iy - my)),
-                    offset=0.0, color="ink", width=0.8)
+@figure("f3-13-aromatic-ring", size=(5.29, 2.6),
+        alt="Three parts. On the left, benzene drawn three ways: the first Kekulé hexagon with three double"
+            " bonds, a double-headed resonance arrow, the second Kekulé hexagon with the double bonds shifted"
+            " round, then a hexagon with a circle inside for the shared ring of electrons. In the middle, a side"
+            " view of the flat hexagon with a p orbital drawn as a dumbbell above and below each carbon, the lobes"
+            " joining into one ring above the plane and one below, labelled the shared ring of electrons. On the"
+            " right, a short checklist: flat ring, every atom offers a p orbital, and the shared electrons number"
+            " 4n+2, that is 2, 6 or 10. A caption reads a flat ring with a full cycle of 4n+2 shared electrons is"
+            " aromatic and steady.")
+def aromatic_ring(c):
+    inch(c)
+    def kekule(x, y, k, r=0.24):
+        p = hexagon(c, (x, y), r, width=1.1)
+        for i in range(3):
+            u, v = p[(2 * i + k) % 6], p[(2 * i + 1 + k) % 6]
+            o = np.array([x, y])
+            d = 0.18 * (o - (u + v) / 2)
+            c.segment(u + d + 0.12 * (v - u), v + d - 0.12 * (v - u), width=1.1)
 
+    kekule(0.25, 0.4, 0)
+    c.arrow((0.6, 0.4), (0.95, 0.4), both=True, width=1.0)
+    kekule(1.3, 0.4, 1)
+    hexagon(c, (0.78, -0.3), 0.24, circle=True, width=1.1)
+    c.text((0.78, -0.75), "one shared ring", pos="center", color="accent")
+    o, rx, ry = np.array([2.6, 0.02]), 0.62, 0.2
+    ring = [o + (rx * math.cos(math.radians(60 * k + 10)), ry * math.sin(math.radians(60 * k + 10))) for k in range(6)]
+    def oval(y, s=1.0, **kw):
+        t = np.linspace(0, 2 * math.pi, 60)
+        c.path([(o[0] + s * rx * math.cos(a), o[1] + y + s * ry * math.sin(a)) for a in t], closed=True, **kw)
 
-@figure("f3-13-aromatic-ring", size=(w(1), 3.0), aspect="auto", alt=ALT)
-def aromatic_ring_fig(c):
-    # left: two Kekule and the circle
-    kekule(c, 0.95, 2.2, 0.4)
-    c.text((0.95, 1.55), "Kekule", pos="center", size="scriptsize", color="mutedtext")
-    c.arrow((1.45, 2.2), (1.9, 2.2), color="ink", width=0.8)
-    c.arrow((1.9, 2.2), (1.45, 2.2), color="ink", width=0.8)
-    kekule(c, 2.35, 2.2, 0.4)
-    c.arrow((2.85, 2.2), (3.3, 2.2), color="muted", width=0.8)
-    aromatic_ring(c, 3.75, 2.2, 0.4, color="ink", width=0.9)
-    c.text((3.75, 1.55), "one shared ring", pos="center", size="scriptsize", color="accent")
-
-    # middle: side view with p orbitals
-    y0 = 0.75
-    c.segment((0.6, y0), (3.9, y0), color="ink", width=1.0)
-    for x in (0.9, 1.5, 2.1, 2.7, 3.3):
-        c.circle((x, y0 + 0.18), 0.1, color="accent", width=0.7, fill="white")
-        c.circle((x, y0 - 0.18), 0.1, color="accent", width=0.7, fill="white")
-    c.path([(0.75, y0 + 0.3), (2.25, y0 + 0.42), (3.6, y0 + 0.3)], color="accent", width=0.7)
-    c.path([(0.75, y0 - 0.3), (2.25, y0 - 0.42), (3.6, y0 - 0.3)], color="accent", width=0.7)
-    c.text((2.25, y0 - 0.65), "the shared ring of electrons", pos="center", size="scriptsize", color="accent")
-
-    # right: checklist
-    xr = 5.0
-    c.text((xr, 2.55), "a ring is aromatic when:", pos="left", size="scriptsize", color="ink")
-    c.text((xr, 2.15), "- it is flat", pos="left", size="scriptsize", color="ink")
-    c.text((xr, 1.75), "- every atom offers a p orbital", pos="left", size="scriptsize", color="ink")
-    c.text((xr, 1.35), "- the shared electrons number", pos="left", size="scriptsize", color="ink")
-    c.label((xr + 0.55, 0.98), r"4n+2 = 2,\ 6,\ 10", pos="left", size="scriptsize", color="accent")
-
-    c.text((3.3, 0.18), "a flat ring with a full cycle of 4n+2 shared electrons is aromatic and steady",
-           pos="center", size="footnotesize", color="ink")
+    for s in (1, -1):
+        oval(0.3 * s, 1.17, color="accent", fill=tint("accent", 0.8), width=1.0, layer=BACK)
+        oval(0.3 * s, 0.6, color="accent", fill="white", width=0.8, layer=BACK)
+    for p in ring:
+        for s in (1, -1):
+            t = np.linspace(0, 2 * math.pi, 30)
+            c.path([p + (0.062 * math.sin(a), s * (0.15 - 0.13 * math.cos(a))) for a in t], closed=True, color="dna", fill=tint("dna", 0.6), width=0.7, layer=FILL)
+    c.polygon([tuple(p) for p in ring], color="ink", width=1.4)
+    for p in ring:
+        c.circle(p, 0.035, fill="ink", color="ink")
+    lines(c, (2.6, -0.75), "the shared ring|of electrons", pos="center", color="accent")
+    lines(c, (3.62, 0.5), "a ring is aromatic when", pos="right", align="left", gap=0, color="accent")
+    for y, words in ((0.2, "it is flat"), (-0.12, "every atom offers|a p orbital"), (-0.52, "it shares 4n+2 electrons:|2, 6 or 10")):
+        c.circle((3.68, y), 0.03, fill="ink", color="ink")
+        lines(c, (3.78, y), words, pos="right", align="left", gap=0)
+    c.text((2.6, -1.13), "a flat ring with a full cycle of 4n+2 shared electrons is aromatic and steady", pos="center", color="muted")

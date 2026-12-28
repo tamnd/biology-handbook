@@ -11,7 +11,7 @@ title: Summary
 
 @fig:f3-13-summary puts the imine, the flat ring and the bases on one picture.
 
-::: figure fig:f3-13-summary {fig=f3-13-summary width=0.97 alt="Three panels. The left panel shows the imine: an amine adding to a carbonyl, water leaving, and a carbon-to-nitrogen double bond forming, labelled nitrogen adds and water leaves. The middle panel shows a flat hexagon with a circle inside for the shared ring of electrons, labelled a flat ring, aromatic and steady, with the note 4n plus 2 shared electrons. The right panel shows two flat bases paired across a ladder and stacked above another pair, labelled a purine pairs with a pyrimidine, and the flat rings stack."}
+::: figure fig:f3-13-summary {fig=f3-13-summary width=0.97 alt="Three panels. The left panel shows the imine: an amine adding to a carbonyl, water leaving, and a carbon-to-nitrogen double bond forming, labelled nitrogen adds and water leaves. The middle panel shows a flat hexagon with a circle inside for the shared ring of electrons, titled a flat ring, with the notes 4n plus 2 shared electrons and aromatic and steady. The right panel shows two flat bases paired across a ladder and stacked above another pair, labelled a purine pairs with a pyrimidine, and pairs stack."}
 The chapter in one picture. An amine adds to a carbonyl and water leaves, making an imine. A flat ring with a full cycle of shared electrons is aromatic and steady. The flat aromatic bases of DNA pair across the helix and stack up it.
 :::
 

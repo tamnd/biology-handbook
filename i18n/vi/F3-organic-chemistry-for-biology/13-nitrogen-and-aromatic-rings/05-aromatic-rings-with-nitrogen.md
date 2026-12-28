@@ -1,7 +1,7 @@
 ---
 title: Vòng thơm có nitrogen
 source: content/F3-organic-chemistry-for-biology/13-nitrogen-and-aromatic-rings/05-aromatic-rings-with-nitrogen.md
-source_hash: daba80af
+source_hash: de662373
 translator: agent:f3-ch13
 reviewed_by: ""
 ---

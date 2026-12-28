@@ -1,47 +1,34 @@
-"""F3, Chapter 13, fig:imine-balance. The imine beside the carbonyl, and the balance between them."""
+"""F3, Chapter 13, fig:f3-13-imine-balance. The imine beside the carbonyl group, and the balance between them."""
 
-from _f3_13 import CODE, double_bond, lone_pair, w  # noqa: F401
+from _f3_kit import CODE, Mol, both, f, inch  # noqa: F401
 from bhb.figlib import figure
 
-ALT = ("At the top, two groups side by side: a carbonyl group, a carbon double-bonded to an oxygen with two lone"
-       " pairs, and an imine, a carbon double-bonded to a nitrogen that carries one lone pair and an R group. A note"
-       " reads an imine is a carbonyl with a nitrogen in place of the oxygen. Below, a reaction drawn with a double"
-       " reaction arrow for a balance: on the left a carbonyl group plus an amine R-N H 2, on the right an imine C"
-       " double bond N-R plus water. The forward step is labelled lose water, the reverse labelled add water,"
-       " hydrolysis. A caption reads the imine forms with the loss of water and breaks with its return.")
 
-
-@figure("f3-13-imine-balance", size=(w(0.9), 2.7), aspect="auto", alt=ALT)
+@figure("f3-13-imine-balance", size=(4.75, 3.1),
+        alt="At the top, two groups side by side for comparison: a carbonyl group, a carbon double-bonded to an"
+            " oxygen with two lone pairs, and an imine, a carbon double-bonded to a nitrogen that carries one lone"
+            " pair and an R group. A note reads an imine is a carbonyl with a nitrogen in place of the oxygen."
+            " Below, a reaction drawn with a double reaction arrow for a balance: on the left a carbonyl group"
+            " plus an amine R-N H 2, on the right an imine C double bond N-R plus water. The forward direction is"
+            " labelled lose water, the reverse labelled add water, hydrolysis. A caption reads the imine forms"
+            " with the loss of water and breaks with its return.")
 def imine_balance(c):
-    # top comparison
-    yt = 2.2
-    # carbonyl
-    c.label((1.0, yt), r"\mathrm{C}", pos="center", size="small", color="ink")
-    double_bond(c, (1.14, yt), (1.5, yt), offset=0.05, color="ink", width=0.9)
-    c.label((1.66, yt), r"\mathrm{O}", pos="center", size="small", color="ink")
-    lone_pair(c, (1.9, yt), 0, dist=0.1, color="ink")
-    lone_pair(c, (1.66, yt + 0.22), 90, dist=0.1, color="ink")
-    c.text((1.35, yt - 0.4), "carbonyl", pos="center", size="scriptsize", color="mutedtext")
-    # imine
-    c.label((3.6, yt), r"\mathrm{C}", pos="center", size="small", color="ink")
-    double_bond(c, (3.74, yt), (4.1, yt), offset=0.05, color="accent", width=0.9)
-    c.label((4.3, yt), r"\mathrm{N{-}R}", pos="center", size="small", color="accent")
-    lone_pair(c, (4.26, yt + 0.22), 90, dist=0.1, color="accent")
-    c.text((3.95, yt - 0.4), "imine", pos="center", size="scriptsize", color="accent")
-    c.text((2.8, yt + 0.5), "an imine is a carbonyl with a nitrogen in place of the oxygen",
-           pos="center", size="scriptsize", color="ink")
-
-    # bottom balance
-    yb = 1.0
-    c.label((0.8, yb), r"\mathrm{C{=}O}", pos="center", size="scriptsize", color="ink")
-    c.label((1.7, yb), r"+\ \mathrm{R{-}NH_2}", pos="center", size="scriptsize", color="accent")
-    # double reaction arrow
-    c.arrow((2.7, yb + 0.07), (3.7, yb + 0.07), color="ink", width=0.8)
-    c.arrow((3.7, yb - 0.07), (2.7, yb - 0.07), color="ink", width=0.8)
-    c.text((3.2, yb + 0.35), "lose water", pos="center", size="scriptsize", color="mutedtext")
-    c.text((3.2, yb - 0.4), "add water, hydrolysis", pos="center", size="scriptsize", color="mutedtext")
-    c.label((4.5, yb), r"\mathrm{C{=}N{-}R}", pos="center", size="scriptsize", color="accent")
-    c.label((5.6, yb), r"+\ \mathrm{H_2O}", pos="center", size="scriptsize", color="ink")
-
-    c.text((3.1, 0.3), "the imine forms with the loss of water and breaks with its return",
-           pos="center", size="footnotesize", color="ink")
+    inch(c)
+    b = 0.42
+    m = Mol(c, (1.0, 0.75), "C:C 0,0; O:O C 90 =; C1 C 210; C2 C 330", b=b, width=1.2)
+    m.lone("O", 45, 135, color="accent")
+    m = Mol(c, (3.3, 0.75), "C:C 0,0; N:N C 90 =; C1 C 210; C2 C 330; R1:R N 30", b=b, width=1.2, hi="N C=N")
+    m.lone("N", 135, color="accent")
+    c.text((1.0, 0.32), "carbonyl", pos="center")
+    c.text((3.3, 0.32), "imine", pos="center", color="accent")
+    c.text((2.3, 0.04), "an imine is a carbonyl with a nitrogen in place of the oxygen", pos="center", color="muted")
+    c.segment((0.1, -0.16), (4.6, -0.16), color="muted", width=0.7)
+    y = -0.88
+    b = 0.38
+    Mol(c, (0.45, y), "C:C 0,0; O:O C 90 =; C1 C 210; C2 C 330", b=b, width=1.2)
+    c.label((0.98, y), "+", pos="center")
+    Mol(c, (1.25, y), "R1:R 0,0; N:NH2 R1 0", b=0.33, width=1.2, hi="N")
+    both(c, 2.05, 2.75, y, over="lose water", under="add water,|hydrolysis")
+    Mol(c, (3.3, y), "C:C 0,0; N:N C 90 =; C1 C 210; C2 C 330; R1:R N 30", b=b, width=1.2, hi="N C=N")
+    c.label((3.95, y), r"+\;" + f("H2O"), pos="center", color="dna")
+    c.text((2.3, -1.65), "the imine forms with the loss of water and breaks with its return", pos="center", color="muted")

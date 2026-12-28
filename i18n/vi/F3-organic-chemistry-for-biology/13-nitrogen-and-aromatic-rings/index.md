@@ -1,12 +1,12 @@
 ---
 title: Nitrogen và vòng thơm
 source: content/F3-organic-chemistry-for-biology/13-nitrogen-and-aromatic-rings/index.md
-source_hash: b2fac6af
+source_hash: 01ff58f6
 translator: agent:f3-ch13
 reviewed_by: ""
 ---
 
-::: figure fig:f3-13-opening-plate {fig=f3-13-opening-plate width=1 alt="Một bức tranh chia hai nửa nối bằng một mũi tên. Bên trái, một lát bánh mì ngả nâu trong máy nướng. Một hình phóng to cho thấy hoá học của sự ngả nâu: một amino acid đưa một nitrogen mang cặp electron riêng đến carbon carbonyl của một đường, một mũi tên cong chạy từ nitrogen sang carbon, nước rời đi, và một liên kết đôi carbon-nitrogen mới hình thành, ghi là một imine hay base Schiff. Bên phải, những vòng sáu cạnh phẳng và vòng hợp nhất mang nitrogen được vẽ là các sản phẩm nâu và, bên dưới chúng, là các base của DNA, hai vòng phẳng xếp chồng và bắt cặp ngang một cái thang. Một lời chú thích ghi nitrogen gắn vào một carbonyl để tạo một imine, và những vòng phẳng mang nitrogen là các chữ cái bền của mã di truyền."}
+::: figure fig:f3-13-opening-plate {fig=f3-13-opening-plate width=1 alt="Một bức tranh chia hai nửa nối bằng một mũi tên. Bên trái, một lát bánh mì ngả nâu trong máy nướng. Một hình phóng to cho thấy hoá học của sự ngả nâu: một amino acid đưa một nitrogen mang cặp electron riêng đến carbon carbonyl của một đường, một mũi tên cong chạy từ nitrogen sang carbon, nước rời đi, và một liên kết đôi carbon-nitrogen mới hình thành, ghi là một imine hay base Schiff. Bên phải, những vòng sáu cạnh phẳng mang nitrogen được vẽ là các sản phẩm nâu và, bên dưới chúng, là các base của DNA vẽ như các thanh phẳng, bắt cặp ngang một cái thang và xếp chồng. Một lời chú thích ghi nitrogen gắn vào một carbonyl để tạo một imine, và những vòng phẳng mang nitrogen là các chữ cái bền của mã di truyền."}
 Năm 1912 Louis-Camille Maillard đun nóng các amino acid với đường và quan sát hỗn hợp ngả nâu [@maillard1912]. Cùng màu nâu ấy hình thành trên bánh mì nướng, trên thịt quay và trên hành phi, và nó mang phần lớn mùi và vị của chúng. Maillard đã tìm ra bước đầu tiên của một chặng đường dài. Nitrogen của một amino acid gắn vào carbon carbonyl của một đường, nước rời đi, và một liên kết đôi carbon-nitrogen hình thành. Liên kết đôi ấy là một imine, và màu nâu tiếp theo đến từ những vòng phẳng mang nitrogen. Chương này theo nitrogen vào các phân tử hữu cơ, từ imine của phản ứng ngả nâu đến những vòng phẳng, bền đánh vần nên mã di truyền.
 :::
 
