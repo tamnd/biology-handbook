@@ -80,6 +80,9 @@ Think of one copy of $A$ in a newborn mouse. Its partner in the same mouse is an
 Selection multiplies the copies of $A$ by $w_A$ and all copies on average by $\bar{w}$. So the new share is $p w_A / \bar{w}$, and the change is $p (w_A - \bar{w}) / \bar{w}$. Because $q = 1 - p$, the gap $w_A - \bar{w}$ equals $w_A - p w_A - q w_a = q (w_A - w_a)$. The change is therefore $pq (w_A - w_a)/\bar{w}$. Last, $w_A - w_a = p(w_{11} - w_{12}) + q(w_{12} - w_{22})$, which is the bracket of the statement.
 :::
 
+::: lean prop:e1-06-allele-change
+:::
+
 The formula has three parts, and each one says something.
 
 - The factor $pq$ is largest at one half, where it is 0.25, and it falls towards 0 at both ends. Selection moves a share fast when both alleles are common. When one is rare there is little to choose between.

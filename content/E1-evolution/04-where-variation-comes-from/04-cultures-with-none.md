@@ -20,6 +20,9 @@ and this chance tends to $e^{-m}$ when $N$ grows and $m$ stays the same.
 One cell stays without a mutation with the chance $1 - m/N$. No cell affects another, so the chance for all $N$ cells is the product of $N$ equal factors, which is $(1 - m/N)^N$. For the limit, take the logarithm: $N \ln(1 - m/N)$. For a small number $x$, $\ln(1 - x)$ is close to $-x$, and the error is of the size of $x^2$. Put $x = m/N$. The logarithm is then close to $-N \cdot m/N = -m$, with an error of the size of $m^2/N$, which tends to 0 when $N$ grows. So the chance tends to $e^{-m}$.
 :::
 
+::: lean prop:e1-04-no-mutant
+:::
+
 The number $e$ is about 2.718. Try the formula for $m = 1$. With 4 cells, $(3/4)^4 = 0.316$. With 100 cells, $(0.99)^{100} = 0.366$. In the limit, $e^{-1} = 0.368$. Real cultures have hundreds of millions of cells, so the limit is as good as exact. A culture with a mean of one mutation has no mutant in 37 cases of 100.
 
 The proposition counts one chance for each cell. In a growing culture the chances belong to the divisions. To make $N$ cells from one cell takes $N - 1$ divisions, because each division adds one cell. For a large culture $N - 1$ and $N$ are the same for our purpose, so the formula holds for a growing culture too.

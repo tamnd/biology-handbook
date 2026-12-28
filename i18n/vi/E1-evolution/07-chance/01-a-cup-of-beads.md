@@ -1,7 +1,7 @@
 ---
 title: Một cốc hạt
 source: content/E1-evolution/07-chance/01-a-cup-of-beads.md
-source_hash: 618b69cd
+source_hash: 09f6c3db
 translator: agent:e1-ch07
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ Mỗi bản sao trong $N$ bản sao của một gene ở thế hệ sau được
 
 ::: proof
 Xét một lần bốc. Mọi bản sao trong cốc có cùng cơ hội, và một phần $p$ trong đó thuộc biến thể của ta, nên lần bốc này cho biến thể với xác suất $p$. Vậy số bản sao kì vọng của biến thể từ một lần bốc là $p$. Có $N$ lần bốc, và các số kì vọng cộng lại được với nhau, nên số kì vọng ở thế hệ sau là $Np$. Chia cho $N$ bản sao, ta được tỉ lệ kì vọng là $p$.
+:::
+
+::: lean prop:e1-07-mean-share-stays
 :::
 
 Còn thế hệ thứ hai thì sao? Dù thế hệ thứ nhất đạt tỉ lệ nào, tỉ lệ kì vọng của thế hệ thứ hai cũng bằng chính tỉ lệ ấy. Trung bình của mọi tỉ lệ mà thế hệ thứ nhất có thể đạt là $p$, nên trung bình của thế hệ thứ hai lại là $p$. Bước này dùng được cho mỗi thế hệ về sau, nên tỉ lệ kì vọng vẫn là $p$ sau bất kì số thế hệ nào.

@@ -1,7 +1,7 @@
 ---
 title: Cái giá của con đực
 source: content/E1-evolution/10-why-sex/02-the-price-of-sons.md
-source_hash: 3e1ff6cb
+source_hash: 34c5cd6e
 translator: agent:e1-ch10
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ Gọi $a$ và $s$ là số con cái vô tính và số con cái hữu tính ở 
 $$ \frac{n a}{\frac{1}{2} n s} = 2\, \frac{a}{s}. $$
 Tỉ số được nhân với 2 trong một thế hệ. Sau $t$ thế hệ nó đã được nhân với 2 tổng cộng $t$ lần, cho ta $r_t = r_0\, 2^t$.
 :::
+:::
+
+::: lean prop:e1-10-cost-of-sex
 :::
 
 Nói theo Chương 5, dòng vô tính có giá trị thích nghi tương đối bằng 2 khi ta đếm con cái. Một lợi thế 5 phần trăm đã chiếm cả một bình trong thời gian vài trăm thế hệ. Đây là một lợi thế 100 phần trăm.

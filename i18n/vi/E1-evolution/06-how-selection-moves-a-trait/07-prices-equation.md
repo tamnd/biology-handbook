@@ -1,7 +1,7 @@
 ---
 title: Phương trình Price
 source: content/E1-evolution/06-how-selection-moves-a-trait/07-prices-equation.md
-source_hash: f30f32ff
+source_hash: 42d82d57
 translator: agent:e1-ch06
 reviewed_by: ""
 ---
@@ -64,6 +64,9 @@ Chữ $i$ nhỏ là số thứ tự của bố mẹ trong danh sách. Gạch dà
 Các con của bố mẹ $i$ cộng lại bằng $w_i (z_i + d_i)$. Trung bình trên mọi con là tổng của các số này trên mọi bố mẹ, chia cho tổng số con. Hãy chia cả trên lẫn dưới cho số bố mẹ, và các tổng trở thành trung bình. Vậy trung bình của các con là $\overline{w z}/\bar{w} + \overline{w d}/\bar{w}$.
 
 Hiệp phương sai có thể viết theo cách thứ hai: nhân tung tích $(w - \bar{w})(z - \bar{z})$ rồi lấy trung bình, bạn được $\operatorname{cov}(w, z) = \overline{w z} - \bar{w}\,\bar{z}$. Vậy $\overline{w z}/\bar{w} = \operatorname{cov}(w, z)/\bar{w} + \bar{z}$. Hãy thay điều này vào và trừ đi $\bar{z}$. Phần còn lại chính là mệnh đề.
+:::
+
+::: lean prop:e1-06-price
 :::
 
 ## Nó dùng để làm gì

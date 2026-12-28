@@ -1,7 +1,7 @@
 ---
 title: Phương trình nhà chọn giống
 source: content/E1-evolution/06-how-selection-moves-a-trait/06-the-breeders-equation.md
-source_hash: 0128a656
+source_hash: 9cfc7a5d
 translator: agent:e1-ch06
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$ R = h^2 S. $$ {#eq:e1-06-breeders}
 
 ::: proof
 Hãy lấy trung bình của $\bar{z} + h^2(z - \bar{z})$ trên các bố mẹ được chọn. Các số $\bar{z}$ và $h^2$ như nhau với mọi bố mẹ, nên chỉ có $z$ được lấy trung bình. Trung bình của $z - \bar{z}$ trên các bố mẹ được chọn là trung bình của họ trừ trung bình cũ, và theo định nghĩa đó là $S$. Vậy trung bình của con là $\bar{z} + h^2 S$, cao hơn trung bình cũ một lượng $h^2 S$.
+:::
+
+::: lean prop:e1-06-breeders-equation
 :::
 
 ::: example ex:e1-06-bean-crop (Vụ đậu tiếp theo)

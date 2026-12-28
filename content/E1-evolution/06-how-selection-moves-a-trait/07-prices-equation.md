@@ -62,6 +62,9 @@ The young of parent $i$ add up to $w_i (z_i + d_i)$. The mean over all young is 
 The covariance can be written in a second way: multiply out the product $(w - \bar{w})(z - \bar{z})$ and take the mean, and you get $\operatorname{cov}(w, z) = \overline{w z} - \bar{w}\,\bar{z}$. So $\overline{w z}/\bar{w} = \operatorname{cov}(w, z)/\bar{w} + \bar{z}$. Put this in and take away $\bar{z}$. What is left is the statement.
 :::
 
+::: lean prop:e1-06-price
+:::
+
 ## What it is for
 
 The equation is not a law about nature that a test could break. It is bookkeeping: it is true for each table of parents and young. Its use is that it asks two plain questions of any case. Does the trait go with the number of young? And how do young differ from their parents?

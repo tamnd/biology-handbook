@@ -1,7 +1,7 @@
 ---
 title: Quần thể nhỏ mất độ đa dạng nhanh hơn
 source: content/E1-evolution/07-chance/03-small-populations-lose-variety.md
-source_hash: 181c434a
+source_hash: 8374f0d4
 translator: agent:e1-ch07
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Mỗi bản sao trong $N$ bản sao của một gene ở thế hệ sau được
 
 ::: proof
 Xét thế hệ mới và bốc từ đó hai bản sao, có bỏ trở lại. Với xác suất $1/N$, lần bốc thứ hai trúng cùng bản sao với lần thứ nhất, và hai lần không khác nhau. Với xác suất $1 - 1/N$, hai lần bốc trúng hai bản sao khác nhau của thế hệ mới. Mỗi bản có bản gốc của riêng nó, được bốc ngẫu nhiên và độc lập từ thế hệ cũ. Vậy hai bản khác nhau với đúng xác suất để hai bản sao ngẫu nhiên của thế hệ cũ khác nhau, tức là $H$. Gộp lại, xác suất kì vọng ở thế hệ mới là $(1 - 1/N)\,H$.
+:::
+
+::: lean prop:e1-07-variety-falls
 :::
 
 Thế hệ tiếp theo nhân giá trị kì vọng với cùng thừa số ấy, dù thế hệ thứ nhất đạt độ đa dạng nào. Sau $t$ thế hệ, thừa số đã được dùng $t$ lần. Vậy với độ đa dạng $H_0$ lúc đầu, độ đa dạng kì vọng sau $t$ thế hệ là

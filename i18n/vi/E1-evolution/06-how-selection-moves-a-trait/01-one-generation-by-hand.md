@@ -1,7 +1,7 @@
 ---
 title: Một thế hệ, tính bằng tay
 source: content/E1-evolution/06-how-selection-moves-a-trait/01-one-generation-by-hand.md
-source_hash: 38f7f9aa
+source_hash: 3ea894b8
 translator: agent:e1-ch06
 reviewed_by: ""
 ---
@@ -82,6 +82,9 @@ $$ \Delta p = \frac{0.24 \times 0.5}{0.90} = 0.133, $$
 Hãy nghĩ về một bản sao của $A$ trong một con chuột mới sinh. Bạn cặp của nó trong cùng con chuột là một $A$ khác với xác suất $p$ và là một $a$ với xác suất $q$. Vậy những con chuột chứa các bản sao của $A$ có giá trị thích nghi trung bình là $w_A = p w_{11} + q w_{12}$. Tương tự, với các bản sao của $a$, con số đó là $w_a = p w_{12} + q w_{22}$. Trung bình trên mọi bản sao là $\bar{w} = p w_A + q w_a$, chính là tổng trong mệnh đề.
 
 Chọn lọc nhân số bản sao của $A$ với $w_A$ và nhân số bản sao nói chung, tính trung bình, với $\bar{w}$. Vậy tỉ lệ mới là $p w_A / \bar{w}$, và thay đổi là $p (w_A - \bar{w}) / \bar{w}$. Vì $q = 1 - p$, khoảng cách $w_A - \bar{w}$ bằng $w_A - p w_A - q w_a = q (w_A - w_a)$. Do đó thay đổi là $pq (w_A - w_a)/\bar{w}$. Cuối cùng, $w_A - w_a = p(w_{11} - w_{12}) + q(w_{12} - w_{22})$, chính là dấu ngoặc trong mệnh đề.
+:::
+
+::: lean prop:e1-06-allele-change
 :::
 
 Công thức có ba phần, và mỗi phần nói lên một điều.

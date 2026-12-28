@@ -19,6 +19,9 @@ This is the **breeder's equation**. In words: the young keep the fraction $h^2$ 
 Take the average of $\bar{z} + h^2(z - \bar{z})$ over the chosen parents. The numbers $\bar{z}$ and $h^2$ are the same for all of them, so only $z$ is averaged. The average of $z - \bar{z}$ over the chosen parents is their mean minus the old mean, and that is $S$ by definition. So the mean of the young is $\bar{z} + h^2 S$, and it lies $h^2 S$ above the old mean.
 :::
 
+::: lean prop:e1-06-breeders-equation
+:::
+
 ::: example ex:e1-06-bean-crop (The next crop of beans)
 The bean plants had the mean 10 cm. The chosen two had the mean 12.5 cm, so $S = 2.5$. Suppose that the slope of young on parents is $h^2 = 0.4$. Then
 $$ R = 0.4 \times 2.5 = 1.0, $$

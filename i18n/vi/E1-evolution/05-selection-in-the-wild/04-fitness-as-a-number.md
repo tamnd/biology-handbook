@@ -1,7 +1,7 @@
 ---
 title: Giá trị thích nghi là một con số
 source: content/E1-evolution/05-selection-in-the-wild/04-fitness-as-a-number.md
-source_hash: 0bc5e54e
+source_hash: 48d0b569
 translator: agent:e1-ch05
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ $$ r_t = r_0\, w^t. $$
 ::: proof
 Giả sử có $a$ tế bào của dòng thứ nhất và $b$ tế bào của dòng thứ hai, với $b > 0$, nên tỉ số là $a/b$. Trong một thế hệ, mỗi tế bào của dòng thứ hai để lại $k$ tế bào, và mỗi tế bào của dòng thứ nhất để lại $wk$, vì giá trị thích nghi của nó lớn gấp $w$ lần. Các số trở thành $wka$ và $kb$. Tỉ số của chúng là $wka/(kb) = w\,(a/b)$, và $k$ đã bị triệt tiêu. Vậy một thế hệ nhân tỉ số với $w$, dù $k$ bằng bao nhiêu. Thức ăn có thể cạn và $k$ có thể giảm, nhưng cả hai dòng đều chịu điều đó. Sau $t$ thế hệ, tỉ số đã được nhân với $w$ tổng cộng $t$ lần, tức là $w^t$.
 :::
+:::
+
+::: lean prop:e1-05-odds-multiply
 :::
 
 Chứng minh cho thấy vì sao tỉ số là thứ nên theo dõi. Tổng số có thể tăng, giảm hay giữ nguyên, và tỉ số không hề hay biết. Nó cũng cho thấy một con số nhỏ có sức mạnh nhờ được lặp lại. Thừa số 1,05 gần bằng 1, nhưng nhân với chính nó 95 lần thì được khoảng 103.

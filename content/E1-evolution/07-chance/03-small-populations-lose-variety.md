@@ -26,6 +26,9 @@ Each of the $N$ copies of a gene in the next generation is drawn at random from 
 Look at the new generation and draw two copies from it with putting back. With chance $1/N$ the second draw hits the same copy as the first, and the two do not differ. With chance $1 - 1/N$ the draws hit two different copies of the new generation. Each of these has its own parent copy, drawn at random and independently from the old generation. So the two differ with exactly the chance that two random copies of the old generation differ, which is $H$. Together the expected chance in the new generation is $(1 - 1/N)\,H$.
 :::
 
+::: lean prop:e1-07-variety-falls
+:::
+
 The next generation multiplies the expected value by the same factor, whatever variety the first one reached. After $t$ generations the factor has been used $t$ times. So with the variety $H_0$ at the start, the expected variety after $t$ generations is
 $$ H_t = H_0 \left(1 - \frac{1}{N}\right)^t. $$ {#eq:e1-07-variety-falls}
 
