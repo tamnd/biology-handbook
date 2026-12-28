@@ -2,12 +2,13 @@
 The numbers are read from data/C1/blood-lineage/extract/blood-lineage.csv (catlin2011). The bigger the animal, the
 longer the gap between divisions. The human bar carries the range the paper gives."""
 
+from _c1_kit import plot_in
 import csv
 from pathlib import Path
 
-from bhb.figlib import figure, physics as ph, tint
+from bhb.figlib import figure, tint
 
-import _c1_16 as k
+from _c1_16 import STEM, w
 
 CODE = "C1"
 
@@ -24,8 +25,7 @@ def _read():
     return rows
 
 
-@figure("c1-16-division-rate", size=(4.0, 3.2), aspect="auto",
-        alt="A bar chart. The weeks between divisions of a blood stem cell rise from the mouse (about two and a half "
+@figure("c1-16-division-rate", size=(w(0.8), 2.9), alt="A bar chart. The weeks between divisions of a blood stem cell rise from the mouse (about two and a half "
             "weeks) to the cat (about eight weeks) to the rhesus macaque (about twenty five weeks) to the human (about "
             "forty weeks). The human bar carries an error bar from twenty five to fifty weeks. The bigger the mammal, "
             "the longer the gap.")
@@ -36,21 +36,15 @@ def division_rate(c):
     human = rows["human"]
     low, high = float(human["low_weeks"]), float(human["high_weeks"])
     assert (low, high) == (25.0, 50.0), (low, high)
-    labels = ["mouse", "cat", "macaque", "human"]
-
-    f = ph.Frame(c, (0, 4), (0, 50), box=(0, 0, 4.4, 3.0))
-    f.axes("", "", "", "", xticks=[], yticks=(0, 10, 20, 30, 40, 50))
-    top = f(0, 50)
-    c.text((top[0] + 0.1, top[1] + 0.15), "weeks between divisions", pos="right")
-    bw = 0.5
-    for i, (w, lab) in enumerate(zip(weeks, labels, strict=True)):
-        cx = i + 0.5
-        p0, p1 = f(cx - bw / 2, 0), f(cx + bw / 2, w)
-        c.path([(p0[0], p0[1]), (p1[0], p0[1]), (p1[0], p1[1]), (p0[0], p1[1])], color=k.STEM, width=1.0,
-               closed=True, fill=tint(k.STEM, 0.6))
-        c.text((f(cx, 0)[0], f(cx, 0)[1] - 0.12), lab, pos="below")
-    lo, hi, mid = f(3.5, low), f(3.5, high), f(3.5, 40.0)
-    c.segment((lo[0], lo[1]), (hi[0], hi[1]), color="accent", width=1.2)
-    for p in (lo, hi):
-        c.segment((p[0] - 0.08, p[1]), (p[0] + 0.08, p[1]), color="accent", width=1.2)
-    c.text((hi[0] + 0.12, mid[1]), "range", pos="right", color="accent")
+    f = plot_in(c, w(0.8), 2.9, (0, 4), (0, 50), y="weeks between divisions", foot=0.3, xticks=[],
+                yticks=(0, 10, 20, 30, 40, 50))
+    for i, (v, name) in enumerate(zip(weeks, ("mouse", "cat", "macaque", "human"), strict=True)):
+        x = i + 0.5
+        c.polygon([f(x - 0.25, 0), f(x + 0.25, 0), f(x + 0.25, v), f(x - 0.25, v)], color=STEM, width=0.9, fill=tint(STEM, 0.65))
+        c.text(f(x, 0), name, pos="below")
+        if name != "human":
+            c.text(f(x, v), f"{v:g}", pos="above")
+    for a, b in ((f(3.5, low), f(3.5, high)), (f(3.43, low), f(3.57, low)), (f(3.43, high), f(3.57, high))):
+        c.segment(a, b, color="accent", width=1.2)
+    c.text(f(3.25, 40), "40", pos="left", gap=3)
+    c.text(f(3.5, 50), "range 25 to 50", pos="above", color="accent")

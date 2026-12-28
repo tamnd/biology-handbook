@@ -1,12 +1,12 @@
 ---
 title: Nhiều loại tế bào
 source: content/C1-cell-biology/16-many-kinds-of-cells/index.md
-source_hash: 89ff6e58
+source_hash: f1b6543d
 translator: agent:vi-c1-16
 reviewed_by: ""
 ---
 
-::: figure fig:c1-16-opening-fan {fig=c1-16-opening-fan width=1 alt="Ở trên cùng, một trứng đã thụ tinh hình tròn. Một nan quạt các mũi tên dẫn xuống từ nó đến tám tế bào rất khác nhau, vẽ cùng một thang tỷ lệ: một tế bào thần kinh dài, một hồng cầu, một bạch cầu, một tế bào cơ dài và mảnh, một tế bào ruột hình hộp với một bàn chải ở trên, một tế bào da dẹt, một tế bào mỡ gần như chỉ là một giọt, và một tế bào xương với những cánh tay mảnh. Một nhãn ghi: mọi tế bào bên dưới đều giữ cùng một DNA như trứng."}
+::: figure fig:c1-16-opening-fan {fig=c1-16-opening-fan width=1 alt="Ở trên cùng, một trứng đã thụ tinh hình tròn. Một nan quạt các mũi tên dẫn xuống từ nó đến tám tế bào rất khác nhau, vẽ cùng tỉ lệ với trứng: một hồng cầu tí hon, một bạch cầu, một tế bào thần kinh có các nhánh và một sợi trục kéo dài tiếp, một đoạn sợi cơ có vân, một tế bào ruột cao với một bàn chải ở trên, một tế bào xương với những cánh tay mảnh, một tế bào mỡ lớn gần như chỉ là một giọt, và một tế bào da dẹt. Một nhãn ghi: mọi tế bào bên dưới đều giữ cùng một DNA như trứng."}
 Một trứng, và vài loại tế bào mà nó dựng nên. Các tế bào được vẽ đúng thang tỷ lệ. Mỗi tế bào mang cùng một DNA như trứng ở trên, vậy mà mỗi tế bào làm một việc khác nhau.
 :::
 

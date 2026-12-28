@@ -8,7 +8,7 @@ There are two pieces of work here. In the first you watch ordinary plant cells t
 
 A piece cut from the stem of many plants will grow new roots if you stand it in water. Think about what that means. The cut end had no root cells. Within days, cells there divide and some of them differentiate into root cells, building a whole new organ. Plant cells keep a wide potency (@sec:potency) all their lives: a cell that was part of a stem can set off down a new path. This is the home version of the chapter's whole idea.
 
-::: figure fig:c1-16-cutting-setup {fig=c1-16-cutting-setup width=0.9 alt="Left: a stem of a houseplant with leaves, and a cut made just below a node where a leaf joins. The lower leaves are removed. Right: the cutting standing in a clear glass of water on a windowsill, with the node under the water and the leaves above it. A second glass holds a cutting with no node for comparison."}
+::: figure fig:c1-16-cutting-setup {fig=c1-16-cutting-setup width=0.9 alt="Left: a stem of a houseplant with leaves, and a cut made just below a node where a leaf joins. The lower leaves, drawn with dashed lines, are taken off. Right: the cutting standing in a clear glass of water, with the node under the water and the leaves above it. A second glass holds a cutting with no node for comparison."}
 Left: cut just below a node, the small bump where a leaf joins the stem, and take off the lower leaves. Right: stand the node under water, out of direct sun. The second glass is the control, a piece with no node.
 :::
 

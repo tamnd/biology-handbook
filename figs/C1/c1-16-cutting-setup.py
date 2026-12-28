@@ -1,56 +1,61 @@
 """C1, Chapter 16, fig:cutting-setup. How to root a cutting from a houseplant, and the control that tells you the node
 is what matters. Schematic, not to scale."""
 
-from bhb.figlib import figure, tint
+import numpy as np
 
-import _c1_16 as k
+from _c1_kit import inches, lines
+from bhb.figlib import figure, tint
+from bhb.figlib.bio import shape
+
+from _c1_16 import STEM, lead, w
 
 CODE = "C1"
 
-WATER = "water"
-LEAF = "plastid"
+
+def leaf(c, base, angle, long, **kw):
+    """A leaf with its stalk at `base`."""
+    out = shape.spline(np.array([(0.12, 0), (0.3, 0.16), (0.62, 0.17), (1, 0), (0.62, -0.17), (0.3, -0.16)]), 8, closed=True)
+    line = shape.place(np.array([(0, 0), (0.88, 0)]), base, angle, long)
+    c.polygon(shape.place(out, base, angle, long), color=STEM, width=0.8, **{"fill": tint(STEM, 0.7), **kw})
+    c.segment(tuple(line[0]), tuple(line[1]), color=STEM, width=0.7)
 
 
-def glass(c, cx, water_top=1.1):
-    c.polyline([(cx - 0.95, 2.1), (cx - 0.75, 0.0), (cx + 0.75, 0.0), (cx + 0.95, 2.1)], color=k.INK, width=1.1)
-    c.path([(cx - 0.86, water_top), (cx - 0.75, 0.05), (cx + 0.75, 0.05), (cx + 0.86, water_top)],
-           color=None, closed=True, fill=tint(WATER, 0.75))
-    c.segment((cx - 0.86, water_top), (cx + 0.86, water_top), color=WATER, width=0.8)
-
-
-def leaf(c, at, sign=1):
-    x, y = at
-    c.path([(x, y), (x + sign * 0.5, y + 0.28), (x + sign * 0.85, y + 0.05), (x + sign * 0.45, y - 0.12), (x, y)],
-           color=LEAF, width=0.9, closed=True, fill=tint(LEAF, 0.7))
-
-
-@figure("c1-16-cutting-setup", size=(4.4, 3.0),
-        alt="Two glasses of water on a windowsill. In the left glass a stem cutting stands with a node below the water "
-            "line; its lower leaves have been removed and a pair of leaves is kept at the top. In the right glass, the "
-            "control, a plain length of stem with no node sits in the water. A note says this is not to scale.")
+@figure("c1-16-cutting-setup", size=(w(0.9), 2.75),
+        alt="Left: a stem of a houseplant with leaves, and a cut made just below a node where a leaf joins. The"
+            " lower leaves, drawn with dashed lines, are taken off. Right: the cutting standing in a clear glass"
+            " of water, with the node under the water and the leaves above it. A second glass holds a cutting with"
+            " no node for comparison.")
 def cutting_setup(c):
-    c.segment((-0.3, 0.0), (8.3, 0.0), color=k.INK, width=1.2)         # the windowsill
-    c.segment((-0.3, 0.0), (-0.3, -0.25), color=k.INK, width=1.0)
-    c.segment((8.3, 0.0), (8.3, -0.25), color=k.INK, width=1.0)
+    inches(c, w(0.9), 2.75)
 
-    # Left: the cutting, a node held under the water.
-    glass(c, 2.0)
-    c.segment((2.0, 0.4), (2.0, 3.4), color=LEAF, width=1.6)
-    node = (2.0, 0.8)
-    c.circle(node, 0.1, color="accent", width=1.2, fill=tint("accent", 0.5))
-    for s in (-1, 1):
-        c.segment((2.0, 2.0), (2.0 + s * 0.08, 2.0), color=LEAF, width=1.2)   # scars where leaves were removed
-    leaf(c, (2.0, 3.1), sign=1)
-    leaf(c, (2.0, 3.0), sign=-1)
-    c.arrow((3.5, 0.8), (2.2, 0.8), color="accent", width=0.9)
-    c.text((3.6, 0.8), "node under water", pos="right", color="accent")
-    c.text((2.0, -0.35), "cutting with a node", pos="below")
+    def stem(x, low, top, nodes):
+        c.segment((x, low), (x, top), color=STEM, width=2.6)
+        for k, y in enumerate(nodes):
+            c.point((x, y), color=STEM, r=2.6)
 
-    # Right: the control, a length of stem with no node.
-    glass(c, 6.5)
-    c.segment((6.5, 0.4), (6.5, 3.0), color=LEAF, width=1.6)
-    leaf(c, (6.5, 2.8), sign=1)
-    leaf(c, (6.5, 2.7), sign=-1)
-    c.text((6.5, -0.35), "control: no node", pos="below")
-
-    k.note(c, (8.3, 3.6), "not to scale", pos="left")
+    def glass(x):
+        wet = 0.92
+        c.polygon([(x - 0.33, 0.3), (x + 0.33, 0.3), (x + 0.37, wet), (x - 0.37, wet)], color=None, fill=tint("water", 0.75))
+        c.segment((x - 0.37, wet), (x + 0.37, wet), color="water", width=0.9)
+        c.polyline([(x - 0.42, 1.3), (x - 0.33, 0.3), (x + 0.33, 0.3), (x + 0.42, 1.3)], color="ink", width=1.1)
+    # the cut
+    x = 0.82
+    stem(x, 0.42, 2.3, (0.98, 1.5, 2.02))
+    leaf(c, (x, 2.02), 28, 0.55)
+    leaf(c, (x, 2.02), 152, 0.55)
+    leaf(c, (x, 2.3), 80, 0.33)
+    leaf(c, (x, 1.5), 160, 0.55, fill="white", dash="dashed")
+    leaf(c, (x, 0.98), 20, 0.55, fill="white", dash="dashed")
+    c.segment((x - 0.3, 0.76), (x + 0.3, 0.88), color="accent", width=1.4)
+    c.text((x + 0.33, 0.84), "cut here", pos="right", color="accent", gap=1)
+    lines(c, (x + 0.24, 1.52), r"lower leaves\\taken off", pos="right", align="left")
+    c.text((x - 0.24, 1.06), "node", pos="left", gap=1)
+    lead(c, (x - 0.23, 1.05), (x - 0.06, 0.99))
+    # the two glasses
+    for x, nodes, words in ((2.72, (0.7, 1.45), r"node\\under water"), (4.02, (), r"control:\\no node")):
+        glass(x)
+        stem(x, 0.52, 2.05 if nodes else 1.62, nodes)
+        for a, y, long in ((35, 1.98, 0.5), (145, 1.98, 0.5), (90, 2.05, 0.4)) if nodes else ():
+            leaf(c, (x, y), a, long)
+        lines(c, (x, 0.24), words, pos="below", color="accent" if nodes else "ink", gap=0)
+    c.segment((2.15, 0.29), (4.6, 0.29), color="ink", width=1.4)

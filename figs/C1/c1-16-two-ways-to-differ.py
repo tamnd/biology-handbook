@@ -2,55 +2,35 @@
 on and off. Schematic, not to scale."""
 
 
-from bhb.figlib import figure
+from _c1_kit import inches, lines
+from bhb.figlib import figure, tint
 
-import _c1_16 as k
+from _c1_16 import MATURE, cell, gene, w
 
 CODE = "C1"
 
-SKIN, MUSCLE = 0, 2       # which of the five genes is the skin gene and the muscle gene
 
-
-def gene_row(c, cx, cy, states, bw=0.2, gap=0.08):
-    """A row of genes centred on (cx, cy). states is a list of "plain", "off", "on" or None (a gene thrown away)."""
-    n = len(states)
-    span = n * bw + (n - 1) * gap
-    x0 = cx - span / 2
-    for i, s in enumerate(states):
-        if s is None:
-            continue
-        k.gene_bar(c, x0 + i * (bw + gap), cy - 0.06, bw, 0.12, state=s)
-
-
-def daughter(c, at, kept, present, name):
-    """A skin or muscle cell: `kept` is the lit gene; `present` is the list of genes it still holds (others gone)."""
-    k.cell(c, at, 0.92, kind=k.MATURE, seed=int(abs(at[0]) * 7) + 1, nucleus=False)
-    states = ["off"] * 5
-    states[kept] = "on"
-    states = [states[i] if i in present else None for i in range(5)]
-    gene_row(c, at[0], at[1], states)
-    c.text((at[0], at[1] - 1.05), name, pos="below")
-
-
-@figure("c1-16-two-ways-to-differ", size=(4.0, 2.5), aspect="auto",
-        alt="Two columns from the same egg, which holds five genes. Left, throw away: a skin cell holds only the skin "
-            "gene and a muscle cell holds only the muscle gene, the others gone. Right, switch on and off: a skin cell "
-            "holds all five genes but only the skin gene is lit, and a muscle cell holds all five but only the muscle "
-            "gene is lit. A mark shows the right column is the way the body uses.")
+@figure("c1-16-two-ways-to-differ", size=(w(0.9), 2.75), alt="Two columns. Left column, headed throw away the genes it does not use: an egg with a full row of"
+            " five blue genes, then a skin cell that holds only one gene, lit, beside four empty places, and a"
+            " muscle cell that holds only another gene. Right column, headed keep them all, switch some on: the"
+            " same egg, then a skin cell with the full row but only one gene lit, and a muscle cell with the full"
+            " row but only another gene lit.")
 def two_ways_to_differ(c):
-    c.segment((0, -1.6), (0, 4.2), color="light", width=0.6, dash="dashed")
-    for X, head, accent in ((-3.3, "throw away", False), (3.3, "switch on and off", True)):
-        col = "accent" if accent else "ink"
-        c.text((X, 4.5), head, pos="above", color=col)
-        if accent:
-            k.tick(c, (X - 2.3, 4.6), s=0.4)
-        k.egg(c, (X, 2.7), 0.95)
-        gene_row(c, X, 2.5, ["plain"] * 5)
-        c.text((X, 1.55), "egg", pos="below", color="muted")
-        skin, muscle = (X - 1.25, -0.1), (X + 1.25, -0.1)
-        k.diff_arrow(c, (X - 0.4, 1.8), (skin[0], skin[1] + 1.0))
-        k.diff_arrow(c, (X + 0.4, 1.8), (muscle[0], muscle[1] + 1.0))
-        present = [SKIN] if not accent else [0, 1, 2, 3, 4]
-        daughter(c, skin, SKIN, present, "skin cell")
-        present = [MUSCLE] if not accent else [0, 1, 2, 3, 4]
-        daughter(c, muscle, MUSCLE, present, "muscle cell")
+    inches(c, w(0.9), 2.75)
+    c.segment((2.31, 0.0), (2.31, 2.6), color="muted", width=0.6, dash="dashed")
+
+    def genes(at, states):
+        for i, st in enumerate(states):
+            gene(c, (at[0] + 0.155 * (i - 2), at[1]), 0.125, 0.085, st, copy=st == "on")
+    for x, title, rest, col in ((1.1, r"1 throw away the genes\\it does not use", "gone", "ink"),
+                                (3.52, r"2 keep them all,\\switch some on", "off", "accent")):
+        lines(c, (x, 2.42), title, color=col)
+        c.circle((x, 1.68), 0.44, color="accent", width=1.2, fill=tint("accent", 0.92))
+        genes((x, 1.68), ["plain"] * 5)
+        c.text((x - 0.5, 1.72), "egg", pos="left")
+        for side, lit, name in ((-1, 1, "skin cell"), (1, 3, "muscle cell")):
+            u = x + 0.58 * side
+            c.arrow((x + 0.28 * side, 1.26), (x + 0.44 * side, 1.1), width=1.1)
+            cell(c, (u, 0.63), 0.44, MATURE, f"{name}", nucleus=False)
+            genes((u, 0.6), ["on" if i == lit else rest for i in range(5)])
+            c.text((u, 0.14), name, pos="below", gap=0)

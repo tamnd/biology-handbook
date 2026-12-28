@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure c1-09-evidence-strip from figs/C1/c1-09-evidence-strip.py, function evidence_strip; fig:evidence-strip -->
-<metadata id="m3-figure">{"name": "c1-09-evidence-strip", "source": "figs/C1/c1-09-evidence-strip.py", "function": "evidence_strip", "labels": ["fig:evidence-strip"], "sha256": "82fedbd555fc7ca43b72fe5a836f68d41e3cdd240c549148733e2719d6aaed9e", "alt": "A strip of four panels, each a sign of a bacterial past. Panel one: a small DNA ring, labelled its own genes. Panel two: a body with two membranes, the inner one shaded, labelled a double skin. Panel three: a small grain beside a larger one, labelled bacterial ribosomes. Panel four: one body pinching into two, labelled division by splitting."}</metadata>
+<metadata id="m3-figure">{"name": "c1-09-evidence-strip", "source": "figs/C1/c1-09-evidence-strip.py", "function": "evidence_strip", "labels": ["fig:evidence-strip"], "sha256": "1225aa79c44cfbd2820d4bba1912ad09c0e86a7a40b197dd981105c353a53b91", "alt": "A strip of four panels, each a sign of a bacterial past. Panel one: a small DNA ring, labelled its own genes. Panel two: a body with two membranes, the inner one shaded, labelled a double skin. Panel three: a small grain beside a larger one, labelled bacterial ribosomes. Panel four: one body pinching into two, labelled division by splitting."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
