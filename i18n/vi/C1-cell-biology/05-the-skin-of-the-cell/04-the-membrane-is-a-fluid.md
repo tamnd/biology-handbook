@@ -1,7 +1,7 @@
 ---
 title: Màng là một chất lỏng
 source: content/C1-cell-biology/05-the-skin-of-the-cell/04-the-membrane-is-a-fluid.md
-source_hash: 5e407696
+source_hash: fd1c823a
 translator: ""
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Gọi màng là một chất lỏng tức là nói các bộ phận của nó ch
 :::
 
 ::: figure fig:c1-05-fusion-strip {fig=c1-05-fusion-strip width=1 alt="Một dải bốn tế bào tròn từ trái sang phải, đánh dấu thời gian sau dung hợp. Thứ nhất ở phút 0: một tế bào, nửa trái phủ chấm xanh lục, nửa phải phủ chấm đỏ, một đường sắc nét ở giữa. Thứ hai ở vài phút: đường ấy mờ đi, vài chấm đã vượt qua. Thứ ba quanh phút 20: xanh lục và đỏ trải đều hơn. Thứ tư ở phút 40: các chấm xanh lục và đỏ trộn đều khắp tế bào. Bên dưới, một đồ thị nhỏ cho thấy tỉ lệ tế bào trộn hoàn toàn tăng theo thời gian tới trên 0.9 vào phút 40."}
-Thí nghiệm Frye và Edidin. Một tế bào chuột và người đã dung hợp, protein chuột màu xanh lục và protein người màu đỏ. Hai bộ bắt đầu ở hai nửa riêng và trộn hoàn toàn trong khoảng 40 phút ở \qty{37}{°C}. Dải phải cho thấy đường sắc nét ở phút 0 và sự trộn đều ở phút 40. Hơn chín trong mười tế bào đã trộn vào phút 40.
+Thí nghiệm Frye và Edidin. Một tế bào chuột và người đã dung hợp, protein chuột màu xanh lục và protein người màu đỏ. Hai bộ bắt đầu ở hai nửa riêng và trộn hoàn toàn trong khoảng 40 phút ở \qty{37}{°C}. Dải hình cho thấy đường sắc nét ở phút 0 và sự trộn đều ở phút 40. Hơn chín trong mười tế bào đã trộn vào phút 40.
 :::
 
 ## Các bộ phận chuyển động nhanh thế nào?

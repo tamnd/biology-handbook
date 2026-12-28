@@ -24,14 +24,16 @@ def dots(c, centre, r, blur, rng):
     """Dots in a cell. Each keeps its label (mouse or human) but spreads from its start half as `blur` grows, so
     the sharp line of 0 min washes out to a full mix."""
     cx, cy = centre
-    n = 46
-    done = 0
-    while done < n:
+    n = 38
+    put = []
+    while len(put) < n:
         x = rng.uniform(cx - r, cx + r)
         y = rng.uniform(cy - r, cy + r)
-        if (x - cx) ** 2 + (y - cy) ** 2 > (r - 0.12) ** 2:
+        if (x - cx) ** 2 + (y - cy) ** 2 > (r - 0.16) ** 2 or any(np.hypot(x - a, y - b) < 0.25 for a, b in put):
             continue
-        done += 1
+        if blur < 0.1 and abs(x - cx) < 0.16:      # at 0 min nothing lies on the line between the halves
+            continue
+        put.append((x, y))
         p_mouse = 1.0 / (1.0 + np.exp((x - cx) / max(blur, 1e-3)))
         if rng.random() < p_mouse:
             c.circle((x, y), 0.09, color=MOUSE, width=0.6, fill=MOUSE)        # mouse: a filled dot

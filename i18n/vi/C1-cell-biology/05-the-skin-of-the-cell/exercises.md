@@ -36,7 +36,7 @@ Một protein màng trôi với $D = \qty{0.01}{\micro m^2/s}$. Hãy dùng bư�
 3. Một đường cong thứ hai, đo trong lạnh, lên chậm hơn nhiều. Hãy đánh dấu nơi bạn sẽ vẽ nó, và nói vì sao lạnh làm chậm sự trộn.
 :::
 
-::: figure fig:c1-05-exr-patch {fig=c1-05-exr-patch width=0.65 alt="A graph with time from 0 to 60 minutes across and the share of fully mixed cells from 0 to 1 up. An S-shaped curve starts near 0, stays low to about 10 minutes, climbs steeply between 15 and 35 minutes, and flattens near 0.95 by 50 minutes."}
+::: figure fig:c1-05-exr-patch {fig=c1-05-exr-patch width=0.65 alt="Một đồ thị với thời gian từ 0 tới 60 phút theo chiều ngang và tỉ lệ tế bào đã trộn hoàn toàn từ 0 tới 1 theo chiều dọc. Một đường cong hình chữ S bắt đầu gần 0, giữ thấp tới khoảng 10 phút, dâng dốc giữa 15 và 35 phút, và phẳng ra gần 0,95 vào phút 50."}
 Tỉ lệ tế bào đã dung hợp có màu trộn hoàn toàn theo thời gian, trong @exr:read-the-strip.
 :::
 

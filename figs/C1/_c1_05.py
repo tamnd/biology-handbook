@@ -61,13 +61,15 @@ def lipid(c, at, angle=-90.0, length=2.0, head=HEAD, tail=TAIL, width=1.1, head_
     return {"head": centre, "tip": tip, "r": r, "along": along}
 
 
-def bilayer(c, x0, x1, ymid, spacing, length, head_r=None, tail_len=None, **kw):
+def bilayer(c, x0, x1, ymid, spacing, length, head_r=None, tail_len=None, skip=(), **kw):
     """A strip of bilayer seen edge on, from x0 to x1, centred on y = ymid. Two rows of lipids, heads out and tails
-    to the dry middle. Returns the x of the lipids and the y of the two head lines (top, bottom)."""
+    to the dry middle. `skip` holds (x, half width) of the proteins: no lipid is drawn there. Returns the x of the lipids and the y of the two head lines (top, bottom)."""
     n = max(2, int(round((x1 - x0) / spacing)) + 1)
     xs = np.linspace(x0, x1, n)
     r = HR * length if head_r is None else head_r
     for x in xs:
+        if any(abs(x - at) < wide for at, wide in skip):
+            continue
         lipid(c, (x, ymid + length), angle=-90, length=length, head_r=head_r, tail_len=tail_len, **kw)
         lipid(c, (x, ymid - length), angle=+90, length=length, head_r=head_r, tail_len=tail_len, **kw)
     return xs, (ymid + length, ymid - length)

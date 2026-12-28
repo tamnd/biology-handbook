@@ -29,7 +29,7 @@ def sugar(c, at, up=0.6):
     c.circle((x, y + up), 0.07, color=SUGAR, width=0.8, fill=SUGAR)
 
 
-@figure("c1-05-fluid-mosaic", size=(FULL, 2.85),
+@figure("c1-05-fluid-mosaic", size=(FULL, 2.2),
         alt="A broad sweep of bilayer drawn in three dimensions, slightly curved. Many lipids make the double sheet. "
             "Proteins of different shapes are set into it: some crossing the whole sheet, some on the surface, some "
             "tied by a tail. A few proteins carry branching sugar chains on the outer face. Thin crooked arrows show "
@@ -45,15 +45,19 @@ def fluid_mosaic(c):
     face = front_top + [p + back for p in reversed(front_top)]
     c.region(face, color=HEAD, k=0.85)
     rng = np.random.default_rng(5)
-    for _ in range(26):                   # heads of the lipids packed on the top face
-        t = rng.uniform(0.05, 0.95)
-        x = xl + t * (xr - xl)
-        p = np.array([x, ymid_at(x, xl, xr) + length]) + back * rng.uniform(0.2, 0.9)
+    keep = [(2.65, 0.75, 0.3), (6.3, 0.7, 0.85), (10.4, 0.5, 0.95), (11.4, 0.7, 0.35), (4.0, 0.5, 0.95), (8.2, 0.5, 0.95)]
+    for k in range(60):                   # heads of the lipids on the top face, clear of the proteins and arrows
+        x = xl + (0.02 + 0.96 * k / 59) * (xr - xl)
+        p = np.array([x, ymid_at(x, xl, xr) + length]) + back * (0.3, 0.55, 0.8)[k % 3] + rng.uniform(-0.04, 0.04, 2)
+        if any(abs(p[0] - at) < w for at, w, _ in keep):
+            continue
         c.circle(p, 0.08, color=HEAD, width=0.6, fill=tint(HEAD, 0.4))
 
     # the cut front edge: two rows of lipids, heads out and tails to the dry middle
     xs = np.arange(xl, xr + 0.01, 0.82)
     for x in xs:
+        if min(abs(x - 4.0), abs(x - 8.2)) < 0.6:      # the two proteins that cross the sheet stand here
+            continue
         ym = ymid_at(x, xl, xr)
         lipid(c, (x, ym + length), angle=-90, length=length, head_r=0.14, tail_len=0.5, width=0.9)
         lipid(c, (x, ym - length), angle=+90, length=length, head_r=0.14, tail_len=0.5, width=0.9)
@@ -74,7 +78,7 @@ def fluid_mosaic(c):
     c.spline(tail_pts, color=TAIL, width=0.9)
 
     # the accent: sideways drift of two lipids and one protein, the one new idea here
-    crooked_arrow(c, (2.0, ym4 + length + 0.55), (3.0, ymid_at(3.0, xl, xr) + length + 0.55), color=ACCENT, width=1.1)
-    crooked_arrow(c, (11.3, ym8 + length + 0.55), (10.4, ym10 + length + 1.15), color=ACCENT, width=1.1)
-    crooked_arrow(c, (5.0, ym6 + length + 0.95), (6.0, ym6 + length + 0.95), color=ACCENT, width=1.1)
-    c.label((6.5, 0.35), "sideways drift", pos="center", color=ACCENT, math=False)
+    crooked_arrow(c, (2.1, ym4 + length + 0.35), (3.2, ym4 + length + 0.45), color=ACCENT, width=1.1)
+    crooked_arrow(c, (10.85, ym10 + length + 0.7), (11.9, ym10 + length + 0.6), color=ACCENT, width=1.1)
+    crooked_arrow(c, (5.75, ym6 + length + 0.85), (6.9, ym6 + length + 0.85), color=ACCENT, width=1.1)
+    c.label((6.3, ym6 + length + 1.05), "sideways drift", pos="above", color=ACCENT, math=False)

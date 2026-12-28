@@ -20,7 +20,7 @@ reviewed_by: ""
 
 @fig:c1-05-summary-skin đặt cả chương vào một bức tranh.
 
-::: figure fig:c1-05-summary-skin {fig=c1-05-summary-skin width=0.95 alt="A single picture built in four labelled steps from left to right: one lipid with two ends, then a closed bilayer bag, then the bag with proteins set in it, then thin crooked arrows on the lipids and proteins marking the fluid. Below, a small inset of the Frye and Edidin strip, half green and half red going to fully mixed."}
+::: figure fig:c1-05-summary-skin {fig=c1-05-summary-skin width=0.95 alt="Một bức tranh dựng qua bốn bước có nhãn từ trái sang phải: một lipid với hai đầu, rồi một túi lớp kép khép kín, rồi túi ấy với các protein gắn vào, rồi những mũi tên mảnh ngoằn ngoèo trên lipid và protein để chỉ chất lỏng. Bên dưới, một hình nhỏ lấy từ dải hình Frye và Edidin, từ nửa xanh lục nửa đỏ tới trộn hoàn toàn."}
 Cả chương trong một bức tranh: một lipid, một tấm khép kín, các protein trong tấm, và tấm đang chuyển động. Hãy che các nhãn và gọi tên từng bước.
 :::
 

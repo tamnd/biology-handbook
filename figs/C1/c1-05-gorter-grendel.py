@@ -23,7 +23,7 @@ def biconcave(c, centre, w, h, **kw):
     c.path(top + bot[::-1], closed=True, **kw)
 
 
-@figure("c1-05-gorter-grendel", size=(W, 2.1),
+@figure("c1-05-gorter-grendel", size=(W, 1.75),
         alt="On the left a small heap of red blood cells with an arrow to a trough of water holding a thin film of "
             "lipid, pushed by a bar. On the right two squares: the lipid film is drawn twice the area of the cells, "
             "with a times two between them.")
@@ -31,10 +31,10 @@ def gorter_grendel(c):
     # a small heap of red blood cells
     for dx, dy in ((0, 0), (0.7, 0.15), (0.35, 0.55), (-0.2, 0.45), (0.9, 0.62)):
         biconcave(c, (1.2 + dx, 2.5 + dy), 1.1, 0.5, color="ink", width=1.0, fill=tint("muted", 0.55))
-    c.text((1.4, 1.55), "red cells", pos="below")
+    c.text((1.5, 1.9), "red cells", pos="below")
 
     # the arrow to the Langmuir trough
-    c.arrow((2.55, 2.9), (3.5, 2.9), width=1.1)
+    c.arrow((2.85, 2.75), (3.55, 2.75), width=1.1)
 
     # the trough: water with a film one molecule thick on the surface, a bar pushing it together
     x0, x1, yb, yw = 3.7, 6.3, 1.9, 3.1
@@ -43,7 +43,7 @@ def gorter_grendel(c):
     for x in np.linspace(x0 + 0.2, 5.6, 11):            # the lipid film, heads at the surface
         c.circle((x, yw), 0.07, color=HEAD, width=0.8, fill=HEAD)
     c.path([(5.75, yw + 0.25), (5.75, yb)], color="ink", width=2.6)   # the movable bar
-    c.arrow((6.0, 2.5), (5.6, 2.5), width=1.0)
+    c.arrow((6.25, 2.5), (5.82, 2.5), width=1.0)      # it pushes the bar to the left
     c.text((4.7, yb), "lipid film, one molecule thick", pos="below")
 
     # the result: two squares at one scale, the film twice the area of the cells

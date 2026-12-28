@@ -75,3 +75,17 @@ def elephant(c, at, wide, fill=None):
     c.spline(q([(51, 34), (58, 27), (64, 27)]), color="white", width=1.8)
     c.point(q([(48, 52)])[0], color="ink", r=0.7)
     c.spline(q([(-41, 46), (-47, 34), (-46, 22)]), color="ink", width=0.9)
+
+
+def plot_in(c, wide, high, xr, yr, x="", y="", left=0.32, foot=0.42, right=0.25, top=0.32, **kw):
+    """The axes of a plot in a figure of size=(wide, high) in inches. The name of the x axis stands below its right
+    end, the name of the y axis above its top, so both keep their place in every language. Gives the Frame."""
+    from bhb.figlib import physics as ph
+    inches(c, wide, high)
+    f = ph.Frame(c, xr, yr, box=(left, foot, wide - 0.12 - right, high - 0.12 - top))
+    f.axes(x="", y="", over=0.14, **kw)
+    if x:
+        c.label((wide - 0.12 - right + 0.15, 0.0), x, pos="above left", gap=0, math="$" in x)
+    if y:
+        c.label((left + 0.06, high - 0.12 - top + 0.12), y, pos="right", gap=1.5, math="$" in y)
+    return f

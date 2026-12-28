@@ -19,7 +19,7 @@ To call the membrane a fluid is to say its parts move. This property, how freely
 :::
 
 ::: figure fig:c1-05-fusion-strip {fig=c1-05-fusion-strip width=1 alt="A strip of four round cells left to right, marking time after fusion. First at 0 minutes: one cell, left half covered in green dots, right half in red dots, a sharp line between. Second at a few minutes: the line is blurred, some dots have crossed. Third around 20 minutes: green and red are spread more evenly. Fourth at 40 minutes: green and red dots are mixed evenly all over the cell. Below, a small plot shows the fraction of fully mixed cells rising with time toward over 0.9 by 40 minutes."}
-The Frye and Edidin experiment. A fused mouse and human cell, mouse proteins green and human proteins red. The two sets start in separate halves and mix fully within about 40 minutes at \qty{37}{°C}. The strip must show the sharp line at 0 minutes and the even mix at 40 minutes. Over nine in ten cells are mixed by 40 minutes.
+The Frye and Edidin experiment. A fused mouse and human cell, mouse proteins green and human proteins red. The two sets start in separate halves and mix fully within about 40 minutes at \qty{37}{°C}. The strip shows the sharp line at 0 minutes and the even mix at 40 minutes. Over nine in ten cells are mixed by 40 minutes.
 :::
 
 ## How fast do the parts move?
