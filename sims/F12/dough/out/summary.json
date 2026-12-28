@@ -1,0 +1,9 @@
+{
+  "cells_at_the_end_with_limited_sugar": 30.8315,
+  "cells_at_the_end_with_no_limit": 4096,
+  "doubling_hours": 2,
+  "hours": 24,
+  "most_cells_that_the_sugar_feeds": 31,
+  "simulated": true,
+  "sugar_for_new_cells": 30
+}

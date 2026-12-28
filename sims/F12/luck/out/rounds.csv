@@ -1,0 +1,5 @@
+# simulated: go run ./F12/luck -charms 10000 -tosses 30 -limit 5 -right 50 -rounds 3 -seed 20270101 -out F12/luck/out
+round,charms_tested,look_useful,expected
+1,10000,454,493.686
+2,454,23,24.3726
+3,23,1,1.20324

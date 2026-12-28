@@ -1686,7 +1686,98 @@
 - id: health-claim
   term:
     en: health claim
+    vi: công bố khuyến cáo sức khoẻ
+  forms:
+    en: [health claims]
   home: F12/16-is-it-true
+  prerequisites: []
+- id: sourdough-starter
+  term:
+    en: sourdough starter
+  forms:
+    en: [sourdough starters]
+  home: F12/01-bread-yoghurt-and-pickles/03-a-shared-home
+  prerequisites: []
+- id: enzymatic-browning
+  term:
+    en: enzymatic browning
+  home: F12/02-the-brown-apple/01-a-cut-apple
+  prerequisites: []
+- id: dietary-fibre
+  term:
+    en: dietary fibre
+    vi: chất xơ
+  forms:
+    en: [dietary fibres]
+  home: F12/04-what-food-becomes/06-guests-at-the-far-end
+  prerequisites: []
+- id: foodborne-illness
+  term:
+    en: foodborne illness
+  forms:
+    en: [foodborne illnesses]
+  home: F12/03-safe-to-eat/02-a-nose-is-no-test
+  prerequisites: []
+- id: cross-contamination
+  term:
+    en: cross-contamination
+  home: F12/03-safe-to-eat/05-hands-boards-and-raw-meat
+  prerequisites: []
+- id: compost
+  term:
+    en: compost
+    vi: phân ủ
+  home: F12/06-under-the-garden
+  prerequisites: []
+- id: source-reduction
+  term:
+    en: source reduction
+  home: F12/07-visitors
+  prerequisites: []
+- id: breed
+  term:
+    en: breed
+  forms:
+    en: [breeds]
+  home: F12/09-the-dog-that-was-a-wolf
+  prerequisites: []
+- id: soil-seed-bank
+  term:
+    en: soil seed bank
+  forms:
+    en: [soil seed banks]
+  home: F12/08-weeds-lawns-and-street-trees
+  prerequisites: []
+- id: resting-heart-rate
+  term:
+    en: resting heart rate
+    vi: nhịp tim lúc nghỉ
+  forms:
+    en: [resting heart rates]
+  home: F12/12-move-breathe-sweat
+  prerequisites: []
+- id: fever
+  term:
+    en: fever
+    vi: sốt
+  forms:
+    en: [fevers]
+  home: F12/13-a-cold-a-fever
+  prerequisites: []
+- id: placebo
+  term:
+    en: placebo
+    vi: giả dược
+  forms:
+    en: [placebos]
+  home: F12/14-vaccines-and-medicines
+  prerequisites: []
+- id: absolute-risk-reduction
+  term:
+    en: absolute risk reduction
+  forms:
+    en: [absolute risk reductions]
+  home: F12/14-vaccines-and-medicines
   prerequisites: []
 
 # F13 Microscopy and Imaging

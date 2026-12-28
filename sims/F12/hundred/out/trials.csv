@@ -1,0 +1,5 @@
+# simulated: go run ./F12/hundred -without 4 -with 3 -side 2 -trials 2000 -seed 20270101 -out F12/hundred/out
+people_in_each_group,medicine_better_percent,same_percent,medicine_worse_percent,exact_better_percent
+100,59.25,13.55,27.2,57.4838
+1000,87.75,2.6,9.65,87.6729
+10000,100,0,0,99.9938

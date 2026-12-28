@@ -34,6 +34,10 @@ The first pull request of each one adds a row here.
 | [`L5/beads`](L5/beads/README.md) | L5, 13 | mark and recapture with beads: the Chapman estimate, by chance and exactly | the mean of the estimate is exactly N when M + C is at least N, and below N by a known amount when it is less, in fractions for all jars of up to 30 beads |
 | [`L5/effort`](L5/effort/README.md) | L5, 12 | kinds found against sightings, with equal and with unequal shares | S equally common kinds give S(1 - (1 - 1/S)^n), by every sequence of sightings |
 | [`L5/songpicture`](L5/songpicture/README.md) | L5, 7 | a short Fourier transform of three made-up sounds, with no chance | a tone of 4 kHz is one line at 4 kHz; a whistle rises within half a row; a trill has twelve notes |
+| [`F12/dough`](F12/dough/README.md) | F12, 1 | cells that double, with and without a limit of sugar, with no chance | 16 times as many after 8 hours; cells and sugar together stay the same; the exact curve of limited growth |
+| [`F12/hundred`](F12/hundred/README.md) | F12, 14 | one hundred people with and without a medicine, and trials with two groups | from 4 to 3 in 100 is exactly one quarter less and 1 person in 100; the trials agree with the exact chance |
+| [`F12/luck`](F12/luck/README.md) | F12, 16 | charms that do nothing, tested with 30 tosses each | 20 right calls or more come by luck 4.94 times in 100, counted in whole numbers |
+| [`F12/bucket`](F12/bucket/README.md) | F12, 7 | young mosquitoes in a bucket that is emptied each week, with measured times | none leaves when they need 7 days or more; the share that leaves in the other cases follows an exact formula |
 
 ## Shared packages
 

@@ -1,0 +1,30 @@
+One hundred people. The numbers are made up.
+
+Without the medicine 4 of 100 fall ill. With it 3 of 100 fall ill.
+
+    . . . . . . . . . o
+    . . . . . . . . . .
+    . . . . . . . . . .
+    . . . . . . . . . .
+    . . . . . . . . . .
+    o . . . . . . . . .
+    . . . + . . . . . .
+    . . . . . . . . . .
+    o x . . . . . . . .
+    . . . . . x . . . .
+
+  .  stays well with the medicine and without it, with no side effect: 94
+  o  falls ill with the medicine and without it, with no side effect: 3
+  +  stays well because of the medicine, with no side effect: 1
+  x  has a side effect, and is not helped: 2
+  *  stays well because of the medicine, and has a side effect: 0
+
+Two ways to say the same thing:
+  The number of ill people falls by 1/4, which is 25 percent: 3 instead of 4.
+  The medicine keeps 1 person in 100 from this illness.
+So about 100 people take the medicine for each one who stays well because of it.
+
+A trial has two groups of different people, so chance plays a part:
+   100 people in each group: of 100 trials, the medicine does better in  59, the same in 14, worse in 27
+  1000 people in each group: of 100 trials, the medicine does better in  88, the same in  3, worse in 10
+ 10000 people in each group: of 100 trials, the medicine does better in 100, the same in  0, worse in  0

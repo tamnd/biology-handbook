@@ -1,0 +1,12 @@
+key: kienberger2004
+type: article
+authors: ['Ferry Kienberger', 'Rong Zhu', 'Rosita Moser', 'Dieter Blaas', 'Peter Hinterdorfer']
+title: 'Monitoring RNA Release from Human Rhinovirus by Dynamic Force Microscopy'
+journal: 'Journal of Virology'
+volume: 78
+number: '7'
+year: 2004
+pages: '3203-3209'
+doi: 10.1128/jvi.78.7.3203-3209.2004
+open: true
+note: 'Gives 30 nm as the width of the particle of a human rhinovirus.'
