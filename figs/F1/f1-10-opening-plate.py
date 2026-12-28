@@ -11,7 +11,7 @@ from bhb.figlib import figure, tint
             " one hundred watts. In the middle is an ordinary light bulb marked one hundred watts, with the same"
             " glow. An equals sign between them reads same power. On the right a small cut-away of the body"
             " shows its organs shaded by how hard they work, with the brain and the liver darkest, each labelled"
-            " about twenty watts, and a note that the brain is only one fiftieth of the body weight. The picture"
+            " about seventeen watts, and a note that the brain is only one fiftieth of the body weight. The picture"
             " shows that a resting human gives off heat at the steady rate of a bright light bulb, and that a"
             " few small organs spend most of it.")
 def opening_plate(c):
@@ -37,5 +37,5 @@ def opening_plate(c):
     for part, name in ((0.8, "brain"), (0.02, "liver")):
         c.segment((x + (0.13 if part > 0.5 else 0.28), y + part), (x + 0.5, y + part), color="muted", width=0.6)
         c.text((x + 0.53, y + part + 0.09), "\\strut " + name, pos="right", size="footnotesize", gap=0)
-        c.text((x + 0.53, y + part - 0.09), "\\strut about 20 W", pos="right", size="footnotesize", gap=0)
+        c.text((x + 0.53, y + part - 0.09), "\\strut about 17 W", pos="right", size="footnotesize", gap=0)
     c.text((x, 0.57), "\\strut brain is 1/50 of the weight", pos="center", size="footnotesize", color="mutedtext")

@@ -12,7 +12,7 @@ title: Summary
 @fig:f1-10-summary puts the chapter on one picture.
 
 ::: figure fig:f1-10-summary {fig=f1-10-summary width=1 alt="Four panels in a row joined by arrows, each a worked step from the chapter. The first panel, the rule, reads power equals energy over time, in watts. The second, the human, shows a person and a bulb and reads two thousand kilocalories a day equals about one hundred watts. The third, per kilogram, shows a small weight and reads one hundred watts over seventy kilograms equals about one point four watts a kilogram, seven thousand times the Sun. The fourth, the organs, shows a body with the brain shaded dark and reads the brain, two per cent of the weight, takes a fifth of the power. The picture shows one rule, power as energy over time, carried from a whole person down to one costly organ."}
-The chapter in one picture. One rule, power equals energy divided by time, carried across four steps: the resting human at 100 watts, the same power as a day's food; the power for each kilogram, far above the Sun; and the share of that power the small, busy organs take. Cover the answers and work each from the step before.
+The chapter in one picture. One rule, power equals energy divided by time, carried across four steps: the resting human at 100 watts, the same power as a day's food; the power for each kilogram, far above the Sun; and the share of the resting power the small, busy organs take. Cover the answers and work each from the step before.
 :::
 
 ## New terms

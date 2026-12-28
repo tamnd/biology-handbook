@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-biology-by-the-numbers/02-honest-digits/solutions.md
-source_hash: 6cda51fc
+source_hash: d259afcc
 translator: agent:f1-ch02
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ reviewed_by: ""
 2. $10^{3} = 1000$; $10^{6} = 1\,000\,000$; $10^{-3} = 0.001$.
 3. Một bậc độ lớn là một hệ số mười, một bước từ luỹ thừa của mười này sang luỹ thừa kế tiếp. Một milimét là $10^{-3}$ m và một kilômét là $10^{3}$ m, nên chúng cách nhau sáu bậc độ lớn.
 4. "3" không nói đại lượng gì hay trong đơn vị nào: ba quả táo, ba kilôgam, ba cân Anh? Giá là cho mỗi kilôgam, nên cân nặng phải tính bằng kilôgam thì giá mới dùng được. \qty{3}{kg} là một phát biểu về thế giới; "3" thì không.
-5. Chữ số cuối, số 2 ở hàng đơn vị, là kém chắc chắn nhất: nó là chữ số được ước lượng giữa các vạch milimét. Số 7 và số 4 đọc thẳng được trên thước.
+5. Chữ số cuối, số 2 ở hàng đơn vị, là kém chắc chắn nhất. Cạnh bàn rơi gần vạch milimét đó, và bạn chọn vạch gần nhất bằng mắt, nên số 2 có thể lệch một đơn vị. Số 7 và số 4 thì không còn gì để ngờ.
 :::
 
 ## Tự kiểm
@@ -134,7 +134,7 @@ Ba; hai; ba; một; một.
 :::
 
 ::: solution exr:f1-02-count-figures
-\qty{7.45}{mm} có ba chữ số. \qty{0.0040}{m} có hai: các số không đứng đầu đặt dấu phẩy, và số không cuối là kiếm được. $\qty{3.00e13}{}$ có ba, hai số không đứng cuối là các khẳng định về phép đo. Một số 500 trơn khẳng định chỉ chữ số đầu của nó, nên một. $\qty{5e2}{}$ cũng có một, viết sao cho không còn nghi ngờ.
+\qty{7.45}{cm} có ba chữ số. \qty{0.0040}{m} có hai: các số không đứng đầu đặt dấu phẩy, và số không cuối là kiếm được. $\qty{3.00e13}{}$ có ba, hai số không đứng cuối là các khẳng định về phép đo. Một số 500 trơn khẳng định chỉ chữ số đầu của nó, nên một. $\qty{5e2}{}$ cũng có một, viết sao cho không còn nghi ngờ.
 :::
 
 ::: answer exr:f1-02-round-product

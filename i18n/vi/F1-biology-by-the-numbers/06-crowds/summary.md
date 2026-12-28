@@ -1,14 +1,14 @@
 ---
 title: Tóm tắt
 source: content/F1-biology-by-the-numbers/06-crowds/summary.md
-source_hash: 0fc008df
+source_hash: 1f8f8d09
 translator: agent:f1-ch06
 reviewed_by: ""
 ---
 
 - Bên trong một tế bào không phải nước loãng. Các đại phân tử của *E. coli* đạt \qty{300}{} đến \qty{400}{g/L}, khoảng một trăm lần dung dịch mà một phòng thí nghiệm dùng để nghiên cứu cùng các phân tử ấy (@ev:f1-06-concentration). Điều này được đo bằng cách cộng protein, RNA và DNA trong một thể tích tế bào đã biết [@zimmerman1991].
 - Xét theo số đếm tế bào gần như toàn nước, vài nghìn phân tử nước cho mỗi protein (@est:f1-06-water-per-protein). Xét theo chỗ chúng chiếm, các phân tử lớn lấp đầy khoảng một phần tư tế bào (@est:f1-06-room-left). Cả hai đều đúng; chúng đếm những thứ khác nhau.
-- Các phân tử lớn lấp đầy một phần năm đến một phần ba thể tích. Trạng thái nhồi chặt này là [[macromolecular-crowding]] (@sec:how-much-room-is-left), và phần được lấp đầy, thể tích loại trừ, có một hiệu ứng lớn hơn kích thước của nó nhiều, bởi nó đóng chỗ với mọi phân tử khác.
+- Các phân tử lớn lấp đầy một phần năm đến một phần ba thể tích. Trạng thái nhồi chặt này là [[macromolecular-crowding]] (@sec:how-much-room-is-left), và nó có một hiệu ứng lớn hơn phần được lấp đầy nhiều. Lí do là thể tích loại trừ, phần chỗ bị đóng với tâm của một phân tử mới: chính các phân tử cộng lớp vỏ quanh mỗi phân tử, nơi phần thân của phân tử mới không vừa.
 - Khoảng cách trung bình từ protein này tới protein kế tiếp chỉ khoảng \qty{6}{nm}, và một protein rộng khoảng \qty{5}{nm}, nên các protein gần như chạm nhau (@est:f1-06-spacing). Một protein đi được chưa tới bề rộng của chính nó, khoảng \qty{3}{nm}, trước khi nó gặp một phân tử khác (@est:f1-06-mean-free-path).
 - Sự chen chúc làm chậm các phân tử lớn khoảng mười lần, nhiều hơn hẳn các phân tử nhỏ (@ev:f1-06-diffusion), và đồng thời nó ép các phân tử lại với nhau, nên sự gắn kết và cuộn gập xảy ra dễ dàng hơn so với trong một ống loãng (@prin:f1-06-crowding).
 - Một nồng độ là một số đếm đang chờ được tìm ra, và một số đếm là một khoảng cách đang chờ được tìm ra. Chuỗi chạy nồng độ, số đếm, khoảng cách, và nó đúng cho bất cứ hỗn hợp chen chúc nào (@sec:crowds-across-scales).

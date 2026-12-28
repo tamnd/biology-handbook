@@ -1,13 +1,13 @@
 ---
 title: Công suất
 source: content/F1-biology-by-the-numbers/10-power/index.md
-source_hash: ba0f1c90
+source_hash: 4df388c5
 translator: agent:f1-ch10
 reviewed_by: ""
 ---
 
-::: figure fig:f1-10-opening-plate {fig=f1-10-opening-plate width=1 alt="Bên trái là một người đang nghỉ, vẽ với một quầng sáng mờ quanh người và một nhãn ghi khoảng một trăm oát. Ở giữa là một bóng đèn thường ghi một trăm oát, cùng quầng sáng đó. Một dấu bằng giữa hai bên ghi cùng công suất. Bên phải là một lát cắt nhỏ của cơ thể cho thấy các cơ quan tô đậm theo mức làm việc, với não và gan đậm nhất, mỗi cái ghi khoảng hai mươi oát, và một ghi chú rằng não chỉ bằng một phần năm mươi trọng lượng cơ thể. Bức tranh cho thấy một người đang nghỉ tỏa nhiệt ở tốc độ đều của một bóng đèn sáng, và một vài cơ quan nhỏ tiêu phần lớn công suất đó."}
-Một người đang nghỉ biến thức ăn thành nhiệt ở khoảng 100 oát, cùng công suất mà một bóng đèn sợi đốt sáng lấy từ ổ cắm. Lát cắt đánh dấu nơi công suất đi tới: một vài cơ quan nhỏ, dẫn đầu là gan và não, tiêu phần lớn. Công suất lúc nghỉ gần 100 oát lấy từ [@atwater1903]; phần chia theo cơ quan từ [@elia1992].
+::: figure fig:f1-10-opening-plate {fig=f1-10-opening-plate width=1 alt="Bên trái là một người đang nghỉ, vẽ với một quầng sáng mờ quanh người và một nhãn ghi khoảng một trăm oát. Ở giữa là một bóng đèn thường ghi một trăm oát, cùng quầng sáng đó. Một dấu bằng giữa hai bên ghi cùng công suất. Bên phải là một lát cắt nhỏ của cơ thể cho thấy các cơ quan tô đậm theo mức làm việc, với não và gan đậm nhất, mỗi cái ghi khoảng mười bảy oát, và một ghi chú rằng não chỉ bằng một phần năm mươi trọng lượng cơ thể. Bức tranh cho thấy một người đang nghỉ tỏa nhiệt ở tốc độ đều của một bóng đèn sáng, và một vài cơ quan nhỏ tiêu phần lớn công suất đó."}
+Một người đang nghỉ biến thức ăn thành nhiệt ở khoảng 100 oát, cùng công suất mà một bóng đèn sợi đốt sáng lấy từ ổ cắm. Lát cắt đánh dấu nơi công suất đi tới: một vài cơ quan nhỏ, dẫn đầu là gan và não, tiêu phần lớn. Công suất lúc nghỉ gần 100 oát lấy từ [@atwater1903]; các giá trị theo cơ quan, từ [@elia1992], được đo ở một người nằm yên, tổng cộng khoảng 80 oát.
 :::
 
 Vào mùa đông năm 1783, Antoine Lavoisier và Pierre-Simon Laplace đặt một con chuột lang vào một lồng kim loại, chèn băng quanh nó, rồi hứng lượng nước mà băng nhả ra khi tan. Con vật thì ấm còn băng thì lạnh, nên nhiệt của con vật làm tan băng, và trọng lượng nước tan đo lấy lượng nhiệt đó. Rồi họ đốt một lượng than đã cân trong cùng cỗ máy và hứng nước tan từ đó. Hai bên khớp nhau. Lượng nhiệt một con chuột lang sống tỏa ra trong một ngày gần bằng lượng nhiệt khi đốt chậm một ít thức ăn [@lavoisier1783]. Lavoisier rút ra bài học trong một câu vẫn còn đúng: hô hấp là một sự cháy chậm. Một con vật đang nghỉ là một ngọn lửa nhỏ và mát, và như mọi ngọn lửa nó có một công suất, một tốc độ mà nó biến nhiên liệu thành nhiệt.

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F1-biology-by-the-numbers/02-honest-digits/exercises.md
-source_hash: e7a6a133
+source_hash: 7c5d1df4
 translator: agent:f1-ch02
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Hãy cho mỗi độ dài với tiền tố làm hệ số thành một con số
 :::
 
 ::: exercise exr:f1-02-count-figures {level=1 kind=context}
-Mỗi con số có bao nhiêu chữ số có nghĩa: \qty{7.45}{mm}; \qty{0.0040}{m}; $\qty{3.00e13}{}$; 500 viết trơn; $\qty{5e2}{}$?
+Mỗi con số có bao nhiêu chữ số có nghĩa: \qty{7.45}{cm}; \qty{0.0040}{m}; $\qty{3.00e13}{}$; 500 viết trơn; $\qty{5e2}{}$?
 :::
 
 ::: exercise exr:f1-02-round-product {level=2 kind=computation}

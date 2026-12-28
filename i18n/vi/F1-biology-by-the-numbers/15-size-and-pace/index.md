@@ -1,20 +1,20 @@
 ---
 title: Kích thước và nhịp độ
 source: content/F1-biology-by-the-numbers/15-size-and-pace/index.md
-source_hash: 922a9690
+source_hash: 23d2c3e1
 translator: agent:f1-ch15
 reviewed_by: ""
 ---
 
-::: figure fig:f1-15-opening-plate {fig=f1-15-opening-plate width=1 alt="Một con chuột bên trái và một con voi bên phải, vẽ nhỏ và lớn. Trên con chuột là một đường mạch với bốn mươi gai sát nhau, và dưới nó là dòng chữ tim khoảng 600 một phút, sống khoảng 2 năm. Trên con voi là một đường mạch với hai gai cho cùng bốn giây, và dưới nó là dòng chữ tim khoảng 30 một phút, sống khoảng 65 năm. Giữa hai con là một trái tim, với dòng chữ khoảng một nghìn triệu nhịp trong một đời."}
-Con chuột và con voi, đặt theo nhịp độ của chúng. Con chuột đốt nhanh so với trọng lượng, tim nó đập dồn ở khoảng 600 nhịp một phút, và nó sống khoảng hai năm. Con voi đốt chậm so với trọng lượng, tim nó thong thả ở khoảng 30 nhịp một phút, và nó sống qua sáu mươi lăm năm. Nhịp độ chạy theo kích thước. Thế nhưng hai trái tim lại đập cùng một số lần gần như nhau, sát một nghìn triệu, trong cả một đời.
+::: figure fig:f1-15-opening-plate {fig=f1-15-opening-plate width=1 alt="Một con chuột bên trái và một con voi bên phải, vẽ nhỏ và lớn. Trên con chuột là một đường mạch với bốn mươi gai sát nhau, và dưới nó là dòng chữ tim khoảng 600 một phút, sống khoảng 2 năm, khoảng 0,6 nghìn triệu nhịp. Trên con voi là một đường mạch với hai gai cho cùng bốn giây, và dưới nó là dòng chữ tim khoảng 30 một phút, sống khoảng 65 năm, khoảng 1 nghìn triệu nhịp. Giữa hai con là một trái tim, với dòng chữ số nhịp trong một đời, như nhau trong vòng một hệ số hai."}
+Con chuột và con voi, đặt theo nhịp độ của chúng. Con chuột đốt nhanh so với trọng lượng, tim nó đập dồn ở khoảng 600 nhịp một phút, và nó sống khoảng hai năm. Con voi đốt chậm so với trọng lượng, tim nó thong thả ở khoảng 30 nhịp một phút, và nó sống khoảng sáu mươi lăm năm. Nhịp độ chạy theo kích thước. Thế nhưng trong cả một đời hai trái tim lại đập cùng một số lần trong vòng một hệ số hai: khoảng 0,6 nghìn triệu ở con chuột, khoảng một nghìn triệu ở con voi.
 :::
 
 Vì sao một con chuột sống nhanh còn một con voi sống chậm? Một con chuột ăn gần bằng trọng lượng của chính nó mỗi ngày, tim nó đập dồn, nó thở như một làn mờ, và nó đã già ở tuổi hai năm. Một con voi ăn một phần nhỏ của chính nó, tim nó thong thả, nó thở chậm, và nó sống quá sáu mươi. Cùng khoảng cách ấy chạy suốt cả lớp thú, từ chuột chù đến cá voi, và nó chạy theo cùng một hướng mỗi lần: con vật càng nhỏ thì càng sống nhanh. Chương này đặt khoảng cách ấy lên một đường và đọc ra quy luật đằng sau nó.
 
 Đường ấy là điểm chính của chương. Đặt công suất nghỉ của mỗi con vật theo khối lượng cơ thể của nó, trên hai trục logarit, và các loài thú từ chuột đến voi rơi dọc theo một đường thẳng. Một đường thẳng trên các trục như thế là một luật lũy thừa, và độ dốc của nó là con số duy nhất giữ lấy quy luật. Max Kleiber đo độ dốc ấy năm 1932 và thấy nó sát ba phần tư [@kleiber1932]. Công suất nghỉ của một con vật tăng không theo khối lượng của nó mà theo khối lượng nâng lên khoảng lũy thừa ba phần tư, nên một con vật lớn đốt ít hơn cho mỗi kilôgam so với một con vật nhỏ. Chương 10 đã vẽ mặt tính theo kilôgam của quy luật này. Ở đây bạn gặp chính quy luật ấy, độ dốc đặt ra nó, và cuộc tranh luận, vẫn còn bỏ ngỏ, về chuyện độ dốc là ba phần tư hay hai phần ba.
 
-Từ độ dốc đến nhịp độ. Nếu công suất tăng theo khối lượng lũy thừa ba phần tư, thì nhịp tim, nhịp thở và tuổi thọ đều theo từ đó, mỗi thứ như khối lượng nâng lên một lũy thừa phần tư, lên hoặc xuống. Một con vật nhỏ chạy nóng và nhanh rồi chết sớm; một con vật lớn chạy mát và chậm rồi sống lâu. Nhân trái tim đập dồn của con chuột với đời ngắn của nó, hay trái tim thong thả của con voi với đời dài của nó, và bạn đi tới gần cùng một số nhịp, sát một nghìn triệu trong một đời. Kích thước không chỉ làm một con vật lớn hơn. Nó đặt ra tiết tấu của cả con vật.
+Từ độ dốc đến nhịp độ. Nếu công suất tăng theo khối lượng lũy thừa ba phần tư, thì nhịp tim, nhịp thở và tuổi thọ đều theo từ đó, mỗi thứ như khối lượng nâng lên một lũy thừa phần tư, lên hoặc xuống. Một con vật nhỏ chạy nóng và nhanh rồi chết sớm; một con vật lớn chạy mát và chậm rồi sống lâu. Nhân trái tim đập dồn của con chuột với đời ngắn của nó, hay trái tim thong thả của con voi với đời dài của nó. Bạn đi tới cùng một số nhịp trong vòng một hệ số hai, sát một nghìn triệu trong một đời. Kích thước không chỉ làm một con vật lớn hơn. Nó đặt ra tiết tấu của cả con vật.
 
 ## Mục tiêu
 

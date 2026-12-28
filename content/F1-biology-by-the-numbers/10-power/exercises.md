@@ -65,8 +65,8 @@ The Sun gives off about \qty{3.8e26}{W} and has a mass of about \qty{2.0e30}{kg}
 The brain has a mass of about \qty{1.4}{kg} and burns at about \qty{12}{W/kg}.
 
 1. What is the brain's power in watts?
-2. About what share of a resting output of \qty{100}{W} is this?
-3. The brain is about 2 per cent of the body weight. By about what factor is brain tissue more costly for each kilogram than the body average of about \qty{1.4}{W/kg}?
+2. About what share is this of the \qty{80}{W} that a person of \qty{70}{kg} spends when lying still?
+3. The brain is about 2 per cent of the body weight. By about what factor is brain tissue more costly for each kilogram than the average of that body, \qty{80}{W} over \qty{70}{kg}?
 :::
 
 ::: exercise exr:f1-10-organ-sum {level=2 kind=estimation}

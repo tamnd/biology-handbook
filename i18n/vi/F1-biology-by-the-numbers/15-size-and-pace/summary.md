@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F1-biology-by-the-numbers/15-size-and-pace/summary.md
-source_hash: 715d22be
+source_hash: 2c9e8a61
 translator: agent:f1-ch15
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 - [[metabolic-rate>]] lúc nghỉ của một loài thú, đặt theo khối lượng cơ thể trên một đồ thị log-log, rơi sát một đường thẳng từ một con chuột đến một con voi (@sec:the-rate-against-mass). Con voi, ở khoảng 160000 lần khối lượng của con chuột, nghỉ ở chỉ khoảng 8000 lần công suất của nó, nên đường leo lên ngắn hơn hẳn một độ dốc một.
 - Độ dốc là khoảng ba phần tư, quy luật Kleiber đọc năm 1932: công suất nghỉ tăng như khối lượng cơ thể nâng lên lũy thừa ba phần tư, $B = a\, M^{3/4}$ (@sec:the-three-quarter-slope). Sự co giãn của tốc độ theo kích thước này là [[metabolic-scaling>|tỉ lệ trao đổi chất theo kích thước]]. Chia cho khối lượng cho một công suất tính theo mỗi kilôgam giảm như khối lượng lên lũy thừa trừ một phần tư, nên một gam chuột đốt nhanh hơn một gam voi khoảng hai mươi lần.
 - Quy tắc bề mặt cũ hơn tiên đoán một độ dốc hai phần ba, từ mất nhiệt qua một lớp da lớn lên như khối lượng lên hai phần ba (@sec:the-two-thirds-debate). Hai phần ba và ba phần tư gần nhau đến mức một nghiên cứu không phân biệt nổi, và cuộc tranh luận, với một lí thuyết mạng cho ba phần tư, vẫn còn bỏ ngỏ.
-- Độ dốc đặt ra nhịp độ của đời sống (@sec:the-pace-of-life). Nhịp tim và nhịp thở giảm như khối lượng lên lũy thừa trừ một phần tư, còn tuổi thọ tăng như khối lượng lên lũy thừa cộng một phần tư, nên hai thứ triệt nhau và tim của một con chuột cùng tim của một con voi mỗi trái đập khoảng một nghìn triệu lần trong một đời.
+- Độ dốc đặt ra nhịp độ của đời sống (@sec:the-pace-of-life). Nhịp tim và nhịp thở giảm như khối lượng lên lũy thừa trừ một phần tư, còn tuổi thọ tăng như khối lượng lên lũy thừa cộng một phần tư, nên hai thứ triệt nhau và tim của một con chuột cùng tim của một con voi đập cùng một số lần trong một đời, trong vòng một hệ số hai, sát một nghìn triệu.
 - Kích thước đặt ra nhịp độ (@sec:size-and-pace-wrong-ideas): con vật nhỏ đốt nóng, đập dồn trái tim, và chết sớm; con lớn đốt mát, cho tim thong thả, và sống lâu; và một độ dốc sát ba phần tư buộc cả lớp thú lại với nhau. Con người là ngoại lệ, sống vượt xa nhịp độ mà kích thước của họ sẽ đặt.
 
 @fig:f1-15-summary đặt chương lên một bức tranh.

@@ -39,7 +39,7 @@ About $1 \times 10^9$ base pairs, a billion, using the rule that one picogram is
 :::
 
 ::: answer chk:f1-13-onion-test
-The onion test asks why an onion needs about five times more DNA than a human when it is in no sense five times more complex. The two numbers for an onion against a human are the genome size, about 16 billion base pairs against 3.2 billion, and the gene count, both near 20000 to 27000. The genome size is the one that is about five times larger.
+The onion test asks why an onion needs about five times more DNA than a human when it is in no sense five times more complex. The two numbers for an onion against a human are the genome size, about 16 billion base pairs against 3.2 billion, and the gene count, about 65000 against about 20000. The genome size is the one that is about five times larger; the gene count is about three times larger.
 :::
 
 ::: answer chk:f1-13-paradox
@@ -51,7 +51,7 @@ Besides the coding exons, a large genome is filled by introns, the non-coding pi
 :::
 
 ::: answer chk:f1-13-onion-resolved
-Since the onion has about the same gene count as a human but five times more DNA, the extra DNA is not extra genes. It is more of the filler, above all more repetitive DNA and more transposable-element copies, which have built up in the onion lineage.
+All the genes of the onion together take up only about 0.6 billion base pairs, less than a twentieth of the almost 13 billion extra. So even three times as many genes cannot explain the difference. The extra DNA is more of the filler, above all more repetitive DNA and more transposable-element copies, which have built up in the onion lineage.
 :::
 
 ::: answer chk:f1-13-complexity
@@ -59,7 +59,7 @@ The correction is that genome size does not measure complexity, so forty times m
 :::
 
 ::: answer chk:f1-13-most-dna
-No. A human is beaten on genome size by an onion, a newt, a lungfish and the plant *Paris japonica*, and sits in the middle of the range. On gene count a human is matched by a roundworm and beaten by many plants, such as wheat or maize.
+No. A human is beaten on genome size by an onion, a newt, a lungfish and the plant *Paris japonica*, and sits in the middle of the range. On gene count a human is matched by a roundworm and beaten by many plants, such as the onion, wheat or maize.
 :::
 
 ## Recall
@@ -71,10 +71,10 @@ No. A human is beaten on genome size by an onion, a newt, a lungfish and the pla
 4. One picogram is about a billion base pairs.
 5. About one per cent.
 6. That an onion carries about five times more DNA than a human without being more complex, so genome size does not track complexity.
-7. The extra DNA is filler, above all repetitive DNA and transposable elements, not extra genes.
+7. All its genes together fill less than a twentieth of its genome, far too little to explain the difference. The extra DNA is filler, above all repetitive DNA and transposable elements.
 8. Introns, repetitive DNA and transposable elements; the transposable elements and other repeats are about half the human genome.
 9. A pufferfish, with about one eighth of the human genome and a similar gene count.
-10. No; a human sits in the middle of the range on genome size and in the common band on gene count.
+10. No; a human sits in the middle of the range on genome size and in the lower part of the band on gene count.
 :::
 
 ## Problems
@@ -121,12 +121,12 @@ No. A human is beaten on genome size by an onion, a newt, a lungfish and the pla
 :::
 
 ::: answer exr:f1-13-onion-factor
-1. About 5. 2. The extra DNA is not extra genes. 3. Why does an onion need five times more DNA than a human?
+1. About 5. 2. Almost none of the extra DNA is extra genes. 3. Why does an onion need five times more DNA than a human?
 :::
 
 ::: solution exr:f1-13-onion-factor
 1. $16 \times 10^9 / 3.2 \times 10^9 = 5$.
-2. The gene counts are about equal, so the fivefold more DNA in the onion is not a fivefold longer parts list; the extra DNA is filler, not genes.
+2. The onion has about three times as many genes, but they cannot explain the difference. The extra DNA is $16 - 3.2 = 12.8$ billion base pairs, and all the genes of the onion together take up only 0.6 billion, $0.6 / 12.8 \approx 0.05$ of that. The extra DNA is filler, not genes.
 3. The onion test asks why an onion needs about five times more DNA than a human when it is in no sense more complex.
 :::
 
@@ -191,12 +191,12 @@ No. A human is beaten on genome size by an onion, a newt, a lungfish and the pla
 :::
 
 ::: answer exr:f1-13-gene-count-range
-1. A fruit fly near the low end, a weed such as *Arabidopsis* near the high end. 2. About in the middle. 3. Because what differs is how the same kind of genes are used, not how many there are.
+1. A fruit fly near the low end, an onion near the high end. 2. Near the low end. 3. Because what differs is how the same kind of genes are used, not how many there are.
 :::
 
 ::: solution exr:f1-13-gene-count-range
-1. A fruit fly has about 14000 genes, near the low end, and a small weed such as *Arabidopsis* about 27000, near the high end.
-2. A human at about 20000 sits about in the middle of the band.
+1. A fruit fly has about 14000 genes, near the low end, and an onion about 65000, near the high end. A small weed such as *Arabidopsis*, at about 27000, sits between them.
+2. A human at about 20000 sits near the low end, with less than a third of the onion's count.
 3. A human can differ greatly from a roundworm with about the same gene count because the difference is in how the genes are switched on and off, in which cells and at which times, not in the number of genes.
 :::
 
@@ -215,7 +215,7 @@ Spread your twenty species as widely as you can, with bacteria and a yeast as lo
 :::
 
 ::: answer exr:f1-13-onion-test
-A sample result: twenty species from a bacterium at about 5 million base pairs to a plant at about 16 billion show gene counts that climb only weakly and with wide scatter, from about 4000 in the bacteria to about 20000 to 30000 in the animals and plants, so a thirty thousandfold range in genome size spans only about a tenfold range in gene count. The widest pair might be a pufferfish and a human, or an onion and a human, with widely different genome sizes and similar gene counts. The genome-size ranking does not match the complexity ranking, with a plant or an amphibian near the top of the size list, which shows that genome size tracks neither gene count nor complexity cleanly.
+A sample result: twenty species from a bacterium at about 5 million base pairs to an onion at about 16 billion show gene counts that climb only weakly and with wide scatter, from about 4000 in the bacteria to about 14000 to 40000 in most of the animals and plants and about 66000 in the onion, so a range of about three thousandfold in genome size spans only about sixteenfold in gene count. The widest pair might be a roundworm and a human, about thirty times apart in genome size with about the same gene count. The genome-size ranking does not match the complexity ranking, with a plant or an amphibian near the top of the size list, which shows that genome size tracks neither gene count nor complexity cleanly.
 :::
 
 ::: hint exr:f1-13-your-genome

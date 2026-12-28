@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.06pt" height="136.74pt" viewBox="0 0 376.06 136.74">
 <!-- figure f1-13-summary from figs/F1/f1-13-summary.py, function summary; fig:f1-13-summary -->
-<metadata id="m3-figure">{"name": "f1-13-summary", "source": "figs/F1/f1-13-summary.py", "function": "summary", "labels": ["fig:f1-13-summary"], "sha256": "c615d433ba8a96c2fe8fc9f83bb774d87450005e1d556fffcc6624cfa71b3af2", "alt": "Four panels in a row joined by arrows, each a worked step from the chapter. The first, the size, shows a strip of DNA and reads about 3.2 billion base pairs. The second, the genes, shows a few marked blocks on the strip and reads about 20000 genes, about one per cent. The third, the onion test, shows an onion beside a human and reads five times more DNA, same genes. The fourth, the answer, shows a strip mostly shaded with a few genes and reads the extra is filler, not genes. The picture shows two numbers kept apart, the size and the gene count, carried from a human genome through the onion test to the answer that the extra DNA is filler."}</metadata>
+<metadata id="m3-figure">{"name": "f1-13-summary", "source": "figs/F1/f1-13-summary.py", "function": "summary", "labels": ["fig:f1-13-summary"], "sha256": "b05aa330d8324673418ad7624529a03c2edae9fab3b2a3269b2f997f6417930e", "alt": "Four panels in a row joined by arrows, each a worked step from the chapter. The first, the size, shows a strip of DNA and reads about 3.2 billion base pairs. The second, the genes, shows a few marked blocks on the strip and reads about 20000 genes, about one per cent. The third, the onion test, shows an onion beside a human and reads five times more DNA, three times the genes. The fourth, the answer, shows a strip mostly shaded with a few genes and reads the extra is filler, not genes. The picture shows two numbers kept apart, the size and the gene count, carried from a human genome through the onion test to the answer that the extra DNA is filler."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -309,17 +309,26 @@
 <use xlink:href="#glyph-0-19" x="268.641" y="98.48"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-3" x="214.668" y="111.289"/>
-<use xlink:href="#glyph-0-6" x="218.156" y="111.289"/>
-<use xlink:href="#glyph-0-23" x="222.244" y="111.289"/>
-<use xlink:href="#glyph-0-2" x="229.31" y="111.289"/>
+<use xlink:href="#glyph-0-10" x="203.953" y="111.289"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-17" x="235.544" y="111.289"/>
-<use xlink:href="#glyph-0-2" x="240.016" y="111.289"/>
-<use xlink:href="#glyph-0-14" x="244.014" y="111.289"/>
-<use xlink:href="#glyph-0-2" x="248.861" y="111.289"/>
-<use xlink:href="#glyph-0-3" x="252.859" y="111.289"/>
+<use xlink:href="#glyph-0-0" x="210.348" y="111.289"/>
+<use xlink:href="#glyph-0-4" x="213.174" y="111.289"/>
+<use xlink:href="#glyph-0-23" x="215.598" y="111.289"/>
+<use xlink:href="#glyph-0-2" x="222.664" y="111.289"/>
+<use xlink:href="#glyph-0-3" x="226.662" y="111.289"/>
+</g>
+<g fill="#4b5563">
+<use xlink:href="#glyph-0-0" x="232.386" y="111.289"/>
+<use xlink:href="#glyph-0-1" x="235.212" y="111.289"/>
+<use xlink:href="#glyph-0-2" x="240.024" y="111.289"/>
+</g>
+<g fill="#4b5563">
+<use xlink:href="#glyph-0-17" x="246.258" y="111.289"/>
+<use xlink:href="#glyph-0-2" x="250.73" y="111.289"/>
+<use xlink:href="#glyph-0-14" x="254.728" y="111.289"/>
+<use xlink:href="#glyph-0-2" x="259.576" y="111.289"/>
+<use xlink:href="#glyph-0-3" x="263.574" y="111.289"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="311.305" y="14.669"/>

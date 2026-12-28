@@ -8,15 +8,15 @@ from bhb.figlib import figure
 
 
 BOXES = [(0.62, "the size", ("about 3.2 billion", "base pairs")), (1.97, "the genes", ("about 20000 genes,", "about 1 per cent")),
-         (3.32, "the onion test", ("5 times more DNA,", "same genes")), (4.67, "the answer", ("the extra", "is filler,", "not genes"))]
+         (3.32, "the onion test", ("5 times more DNA,", "3 times the genes")), (4.67, "the answer", ("the extra", "is filler,", "not genes"))]
 
 
 @figure("f1-13-summary", size=(w(1), 1.95), aspect="equal",
         alt="Four panels in a row joined by arrows, each a worked step from the chapter. The first, the size,"
             " shows a strip of DNA and reads about 3.2 billion base pairs. The second, the genes, shows a few"
             " marked blocks on the strip and reads about 20000 genes, about one per cent. The third, the onion"
-            " test, shows an onion beside a human and reads five times more DNA, same genes. The fourth, the"
-            " answer, shows a strip mostly shaded with a few genes and reads the extra is filler, not genes. The"
+            " test, shows an onion beside a human and reads five times more DNA, three times the genes. The"
+            " fourth, the answer, shows a strip mostly shaded with a few genes and reads the extra is filler, not genes. The"
             " picture shows two numbers kept apart, the size and the gene count, carried from a human genome"
             " through the onion test to the answer that the extra DNA is filler.")
 def summary(c):

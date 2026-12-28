@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-biology-by-the-numbers/06-crowds/solutions.md
-source_hash: 6e49133c
+source_hash: e3b14344
 translator: agent:f1-ch06
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Xét theo số đếm tế bào gần như toàn nước: có khoảng sáu ngh�
 :::
 
 ::: answer chk:f1-06-quarter-full
-Một phần tư căn phòng bị đóng với bất cứ phân tử mới nào, bởi một phân tử khác đã ở đó. Nhưng một phân tử mới cũng bị cấm khỏi lớp vỏ mỏng quanh mỗi phân tử nơi chính phần thân của nó không vừa, nên chỗ thực sự mở cho nó ít hơn ba phần tư nhiều. Chỗ bị đóng này, thể tích loại trừ, là vì sao một phần tư đầy hành xử như nhiều hơn một phần tư rất nhiều.
+Một phần tư căn phòng bị đóng với bất cứ phân tử mới nào, bởi một phân tử khác đã ở đó. Nhưng một phân tử mới cũng bị cấm khỏi lớp vỏ mỏng quanh mỗi phân tử nơi chính phần thân của nó không vừa, nên chỗ thực sự mở cho nó ít hơn ba phần tư nhiều. Chỗ bị đóng này, các phân tử cộng các lớp vỏ quanh chúng, là thể tích loại trừ, và nó là vì sao một phần tư đầy hành xử như nhiều hơn một phần tư rất nhiều.
 :::
 
 ::: answer chk:f1-06-marbles-vs-cell

@@ -9,7 +9,7 @@ title: Solutions
 2. $10^{3} = 1000$; $10^{6} = 1\,000\,000$; $10^{-3} = 0.001$.
 3. An order of magnitude is a factor of ten, a step from one power of ten to the next. A millimetre is $10^{-3}$ m and a kilometre is $10^{3}$ m, so they are six orders of magnitude apart.
 4. "3" does not say what quantity or in what unit: three apples, three kilograms, three pounds? The price is for each kilogram, so the weight must be in kilograms for the price to work. \qty{3}{kg} is a statement about the world; "3" is not.
-5. The last digit, the 2 in the units place, is the least sure: it is the one estimated between the millimetre marks. The 7 and the 4 are read straight off the ruler.
+5. The last digit, the 2 in the units place, is the least sure. The edge of the desk falls near that millimetre mark, and you choose the nearest mark by eye, so the 2 could be one out. The 7 and the 4 are beyond doubt.
 :::
 
 ## Check yourself
@@ -130,7 +130,7 @@ Three; two; three; one; one.
 :::
 
 ::: solution exr:f1-02-count-figures
-\qty{7.45}{mm} has three figures. \qty{0.0040}{m} has two: the leading zeros place the point, and the final zero is earned. $\qty{3.00e13}{}$ has three, the two trailing zeros being claims of measurement. A plain 500 claims only its leading figure, so one. $\qty{5e2}{}$ also has one, written so as to leave no doubt.
+\qty{7.45}{cm} has three figures. \qty{0.0040}{m} has two: the leading zeros place the point, and the final zero is earned. $\qty{3.00e13}{}$ has three, the two trailing zeros being claims of measurement. A plain 500 claims only its leading figure, so one. $\qty{5e2}{}$ also has one, written so as to leave no doubt.
 :::
 
 ::: answer exr:f1-02-round-product

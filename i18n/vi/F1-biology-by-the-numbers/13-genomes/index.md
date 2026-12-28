@@ -1,13 +1,13 @@
 ---
 title: Hệ gene
 source: content/F1-biology-by-the-numbers/13-genomes/index.md
-source_hash: 17063279
+source_hash: 33879c7e
 translator: agent:f1-ch13
 reviewed_by: ""
 ---
 
-::: figure fig:f1-13-opening-plate {fig=f1-13-opening-plate width=1 alt="Bên trái một hình người với nhãn ghi khoảng 3,2 tỉ cặp base, khoảng 20000 gene. Bên phải một củ hành tây, vẽ lớn hơn, với nhãn ghi khoảng 16 tỉ cặp base, khoảng năm lần nhiều DNA hơn. Một câu hỏi lớn giữa hai bên ghi cái nào phức tạp hơn? Dưới hai bên, một thanh cho người và một thanh cho hành tây cho thấy thanh hành tây dài hơn khoảng năm lần, trong khi hai chấm nhỏ cho thấy số gene gần bằng nhau. Bức tranh cho thấy hành tây mang khoảng năm lần nhiều DNA hơn một người nhưng không phức tạp hơn năm lần, nên lượng DNA trong một hệ gene không đo được một sinh vật phức tạp đến đâu."}
-Một người mang khoảng 3,2 tỉ cặp base DNA và khoảng 20000 gene. Một củ hành tây mang khoảng năm lần nhiều DNA hơn. Hành tây không phức tạp hơn năm lần, cũng không có nhiều hơn năm lần số gene, nên kích thước của một hệ gene không đo được độ phức tạp. Kích thước hệ gene lấy từ [@gregory2005]; số gene của người lấy từ [@ihgsc2001].
+::: figure fig:f1-13-opening-plate {fig=f1-13-opening-plate width=1 alt="Bên trái một hình người với nhãn ghi khoảng 3,2 tỉ cặp base, khoảng 20000 gene. Bên phải một củ hành tây, vẽ lớn hơn, với nhãn ghi khoảng 16 tỉ cặp base, khoảng năm lần nhiều DNA hơn. Một câu hỏi lớn giữa hai bên ghi cái nào phức tạp hơn? Dưới hai bên, một thanh cho người và một thanh cho hành tây cho thấy thanh hành tây dài hơn khoảng năm lần, và bên dưới, một chấm cho người và ba chấm cho hành tây cho thấy hành tây có khoảng ba lần nhiều gene hơn. Bức tranh cho thấy hành tây mang khoảng năm lần nhiều DNA hơn một người nhưng không phức tạp hơn năm lần, nên lượng DNA trong một hệ gene không đo được một sinh vật phức tạp đến đâu."}
+Một người mang khoảng 3,2 tỉ cặp base DNA và khoảng 20000 gene. Một củ hành tây mang khoảng năm lần nhiều DNA hơn. Nó có khoảng ba lần nhiều gene hơn, nhưng tất cả các gene ấy gộp lại lấp chưa tới một phần hai mươi hệ gene của nó. Hành tây không phức tạp hơn năm lần, nên kích thước của một hệ gene không đo được độ phức tạp. Kích thước hệ gene lấy từ [@gregory2005]; số gene của người lấy từ [@ihgsc2001]; các gene của hành tây lấy từ [@cho2025].
 :::
 
 Đây là một câu hỏi nghe như một cái bẫy nhưng không phải. Lấy một con người và một củ hành tây. Cái nào có nhiều DNA hơn trong mỗi tế bào? Câu trả lời thật thà, làm hầu hết mọi người bất ngờ, là củ hành tây, và không phải hơn một chút. Một củ hành tây mang trong mỗi tế bào của nó khoảng năm lần lượng DNA mà bạn mang trong mỗi tế bào của bạn. Hành tây không lớn hơn bạn năm lần, không sống lâu hơn bạn năm lần, và theo bất cứ cách đọc nào cũng không phức tạp hơn năm lần. Vậy bài học đầu tiên của chương đến trước mọi phép tính: lượng DNA trong một tế bào không cho bạn biết chủ của nó lớn đến đâu, khôn đến đâu hay phức tạp đến đâu.

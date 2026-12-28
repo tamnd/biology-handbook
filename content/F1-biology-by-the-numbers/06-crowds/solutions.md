@@ -23,7 +23,7 @@ By count the cell is almost all water: there are about six thousand water molecu
 :::
 
 ::: answer chk:f1-06-quarter-full
-A quarter of the room is closed to any new molecule, because another molecule is already there. But a new molecule is also barred from the thin shell around each molecule where its own bulk would not fit, so the room truly open to it is much less than three quarters. This closed room, the excluded volume, is why a quarter full behaves like far more than a quarter.
+A quarter of the room is closed to any new molecule, because another molecule is already there. But a new molecule is also barred from the thin shell around each molecule where its own bulk would not fit, so the room truly open to it is much less than three quarters. This closed room, the molecules plus the shells around them, is the excluded volume, and it is why a quarter full behaves like far more than a quarter.
 :::
 
 ::: answer chk:f1-06-marbles-vs-cell
