@@ -1,0 +1,10 @@
+key: inaturalist2025counts
+type: web
+authors: ['iNaturalist']
+title: 'Observations with a date in 2025, by group and quality grade'
+publisher: 'iNaturalist'
+url: https://api.inaturalist.org/v1/docs/
+year: 2026
+accessed: 2026-12-28
+open: true
+note: 'Counts read from the open interface on 28 December 2026: records with a date in 2025 that can be checked, against those with research grade at the rank of species or finer.'

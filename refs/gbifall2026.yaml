@@ -1,0 +1,10 @@
+key: gbifall2026
+type: web
+authors: ['GBIF.org']
+title: 'Occurrence search, all records, 28 December 2026'
+publisher: 'Global Biodiversity Information Facility'
+url: https://www.gbif.org/occurrence/search
+year: 2026
+accessed: 2026-12-28
+open: true
+note: 'Counts read with the open interface: 3,922,712,752 records by kind, by licence and with coordinates; 2,768 papers of 2025 that used the data.'

@@ -1,0 +1,8 @@
+key: darwin1876
+type: book
+authors: ["Charles Darwin"]
+title: "The Effects of Cross and Self Fertilisation in the Vegetable Kingdom"
+publisher: John Murray
+year: 1876
+open: true
+note: The heights of the 15 pairs of maize were taken from the data set ZeaMays of the R package HistData, whose help page also names Fisher's use of them.

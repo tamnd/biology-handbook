@@ -1,0 +1,12 @@
+key: white2023
+type: article
+authors: ['Elizabeth White', 'Pamela S. Soltis', 'Douglas E. Soltis', 'Robert Guralnick']
+title: 'Quantifying error in occurrence data: Comparing the data quality of iNaturalist and digitized herbarium specimen data in flowering plant families of the southeastern United States'
+journal: 'PLOS ONE'
+volume: 18
+number: 12
+year: 2023
+pages: 'e0295298'
+doi: 10.1371/journal.pone.0295298
+open: true
+note: 'Read at PMC. iNaturalist 84.3 percent right, 13.9 unsure; herbarium 76.3 and 14.5.'

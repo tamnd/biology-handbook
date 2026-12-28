@@ -1,0 +1,15 @@
+{
+  "even_exact_mean": 49.9845,
+  "even_simulated_mean": 49.982,
+  "hours": 20,
+  "kinds": 50,
+  "rate": 20,
+  "seed": 20270101,
+  "sightings": 400,
+  "simulated": true,
+  "uneven_exact_mean": 47.4213,
+  "uneven_most_common_share": 0.2223,
+  "uneven_rarest_share": 0.0044,
+  "uneven_simulated_mean": 47.4045,
+  "walks": 2000
+}

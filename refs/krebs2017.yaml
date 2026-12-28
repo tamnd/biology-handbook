@@ -1,0 +1,10 @@
+key: krebs2017
+type: web
+authors: [Charles J. Krebs]
+title: 'Ecological Methodology, third edition in preparation, Chapter 4: Estimating density: quadrat counts'
+publisher: 'University of British Columbia'
+url: https://www.zoology.ubc.ca/~krebs/downloads/krebs_chapter_04_2017.pdf
+year: 2017
+accessed: 2026-12-28
+open: true
+note: 'The chapter was read. Observers tend to count a plant at the edge rather than leave it out, so edges raise the count. Clapham (1932) counted Prunella vulgaris in 16 quadrats of 1 m by 1 m (mean 24, variance 565.3) and in 16 of 4 m by 0.25 m (mean 24, variance 333.3).'

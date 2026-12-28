@@ -31,6 +31,9 @@ The first pull request of each one adds a row here.
 | [`E1/breeder`](E1/breeder/README.md) | E1, 6 | additive inheritance with truncation selection | the mean response is h2 times the selection differential |
 | [`A1/coil`](A1/coil/README.md) | A1, 7 | a tube that turns and grows, from three numbers after Raup, with no chance | the distance from the axis is multiplied by W in each full turn, at each angle, within 1e-12; the turns of a flat shell touch at D = 1/W |
 | [`A1/keytree`](A1/keytree/README.md) | A1, 2 | identification keys as trees of yes or no questions, by a rule, in all orders and by chance | no key has a longest path below the logarithm of N in base 2, rounded up, with every key tried for up to 8 species; halving reaches it |
+| [`L5/beads`](L5/beads/README.md) | L5, 13 | mark and recapture with beads: the Chapman estimate, by chance and exactly | the mean of the estimate is exactly N when M + C is at least N, and below N by a known amount when it is less, in fractions for all jars of up to 30 beads |
+| [`L5/effort`](L5/effort/README.md) | L5, 12 | kinds found against sightings, with equal and with unequal shares | S equally common kinds give S(1 - (1 - 1/S)^n), by every sequence of sightings |
+| [`L5/songpicture`](L5/songpicture/README.md) | L5, 7 | a short Fourier transform of three made-up sounds, with no chance | a tone of 4 kHz is one line at 4 kHz; a whistle rises within half a row; a trill has twelve notes |
 
 ## Shared packages
 

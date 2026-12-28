@@ -41,10 +41,16 @@ symbols:
     meaning: selection differential
     concept: selection-differential
     volume: E1
+    local:
+      - scope: L5/13-counting-what-hides
+        meaning: standard error of the estimate of a number of animals
   - latex: 'R'
     meaning: response to selection
     concept: response-to-selection
     volume: E1
+    local:
+      - scope: L5/13-counting-what-hides
+        meaning: number of marked animals in the second catch
   - latex: 'h^2'
     meaning: heritability
     concept: heritability
@@ -63,6 +69,8 @@ symbols:
         meaning: the correlation coefficient
       - scope: E1
         meaning: ratio of the first clone to the second
+      - scope: L5/13-counting-what-hides
+        meaning: one possible number of marked animals in the second catch
   - latex: 'J'
     meaning: flux of molecules through an area
     volume: C1
@@ -304,10 +312,20 @@ symbols:
         meaning: number of new alleles in one population
       - scope: A1/03-trees-not-ladders
         meaning: number of tips of a tree
+  # Field Biology (L5), Chapter 13
+  - latex: 'M'
+    meaning: number of marked animals
+    volume: L5
+  - latex: 'C'
+    meaning: size of the second catch
+    volume: L5
   # Evolution (E1), Chapter 7
   - latex: 'N'
     meaning: number of gene copies in a population
     volume: E1
+    local:
+      - scope: L5/13-counting-what-hides
+        meaning: number of animals in a closed place, or of beads in a jar
   - latex: 'H'
     meaning: chance that two random copies differ
     volume: E1

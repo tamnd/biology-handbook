@@ -4546,6 +4546,24 @@ entries:
     vi: giun bụng lông
     home: A1
     source: "Wikipedia tiếng Việt, Phân loại giới Động vật (Gastrotricha)"
+  # Volume L5
+  - en: pitfall trap
+    vi: bẫy hố
+    home: L5
+    source: university textbooks
+  - en: camera trap
+    vi: bẫy ảnh
+    home: L5
+    source: university textbooks
+  - en: growth habit
+    vi: dạng sống
+    home: L5
+    source: "Wikipedia tiếng Việt, Hình thái học thực vật, mục Dạng sống"
+  # Volume F12
+  - en: placebo
+    vi: giả dược
+    home: F12
+    source: university textbooks
   - en: mantle cavity
     vi: xoang áo
     home: A1
@@ -4556,3 +4574,8 @@ entries:
     home: A1
     source: http://baigiang.co/bai-giang/nganh-dong-vat-than-mem-mollusca-18785/
     note: mother-of-pearl, the inner layer of some shells
+  - en: health claim
+    vi: công bố khuyến cáo sức khoẻ
+    home: F12
+    source: TCVN 14429:2025
+    note: the term of the food standard, seen in its title; the text of Chapter 16 says lời công bố for short

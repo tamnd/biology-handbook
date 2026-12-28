@@ -1,0 +1,9 @@
+key: tzdatabase
+type: web
+authors: [Paul Eggert, Tim Parenti]
+title: 'Time Zone Database'
+publisher: 'Internet Assigned Numbers Authority'
+url: https://www.iana.org/time-zones
+accessed: 2026-12-28
+open: true
+note: 'The files asia and zone1970.tab were read. Vietnam at +07:00; clocks of southern Vietnam at +08:00 until 13 June 1975.'

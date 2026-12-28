@@ -1,0 +1,12 @@
+key: condit2002
+type: article
+authors: [Richard Condit, Nigel Pitman, Egbert G. Leigh, Jérôme Chave, John Terborgh, Robin B. Foster, Percy Núñez, Salomón Aguilar, Renato Valencia, Gorky Villa, Helene C. Muller-Landau, Elizabeth Losos, Stephen P. Hubbell]
+title: 'Beta-diversity in tropical forest trees'
+journal: 'Science'
+volume: 295
+number: 5555
+year: 2002
+pages: '666-669'
+doi: 10.1126/science.1066854
+open: false
+note: 'The page of the article refused the request (HTTP 403). The table of its trees was read as the data set BCI of the R package vegan, whose documentation names this paper as the source: trees at least 10 cm thick in 50 plots of one hectare, census of 1982; 21,457 trees of 225 species. The counts of the chapter were computed from this table.'
