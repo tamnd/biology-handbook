@@ -1,0 +1,30 @@
+code: A1
+title: Animal Diversity
+slug: animal-diversity
+description: >-
+  Most people can name a hundred animals, and almost all of them have a backbone. But animals with a backbone are only about one in twenty of the named animal species. A garden, a pond and a rock pool hold most of the great body plans. This volume shows the living animal groups, large and small, with one real species to stand for each. It starts with what an animal is, how to read a body, and how to read the tree that joins all animals. Then it goes through the groups: sponges and comb jellies, jellyfish, flatworms, molluscs, segmented worms, roundworms, arthropods, starfish, and the animals with a rod in the back, which include you. It ends with ways to live and with the question how many kinds there are. The reader learns to place an unknown animal in its group with two reasons, and to mark what is uncertain as uncertain.
+level: undergraduate
+year: 1
+budget: 460
+prerequisites: [S23]
+math3: []
+physics3: []
+lean_lib: A1
+status: draft
+chapters:
+  - 01-what-counts-as-an-animal
+  - 02-how-to-read-a-body
+  - 03-trees-not-ladders
+  - 04-sponges-and-comb-jellies
+  - 05-jellyfish-corals-and-anemones
+  - 06-flatworms-and-other-small-lives
+  - 07-snails-clams-and-squid
+  - 08-segmented-worms-and-lamp-shells
+  - 09-roundworms-and-water-bears
+  - 10-joint-legged-animals
+  - 11-insects-at-a-glance
+  - 12-starfish-and-acorn-worms
+  - 13-animals-with-a-rod-in-the-back
+  - 14-fishes-to-mammals
+  - 15-ways-to-live
+  - 16-how-many-kinds-are-there

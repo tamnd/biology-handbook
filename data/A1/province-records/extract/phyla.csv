@@ -1,0 +1,11 @@
+gbif_key,name,records,records_with_species,species
+44,Chordata,145297,143347,807
+54,Arthropoda,3491,2805,964
+52,Mollusca,75,61,31
+42,Annelida,22,16,14
+108,Platyhelminthes,8,4,2
+14,Tardigrada,7,0,0
+43,Cnidaria,2,2,1
+5967481,Nematoda,1,0,0
+,no phylum given,16,2,1
+1,all,148919,146237,1820

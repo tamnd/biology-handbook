@@ -1,0 +1,6 @@
+# simulated: go run ./A1/keytree -seed 20270101 -runs 20000 -out A1/keytree/out, table animals.csv
+longest_path,orders,share
+4,4060,0.100694
+5,8912,0.221032
+6,22044,0.546726
+7,5304,0.131548

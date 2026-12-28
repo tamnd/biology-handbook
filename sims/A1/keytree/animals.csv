@@ -1,0 +1,11 @@
+animal,scientific_name,lives_on_land,two_openings,many_equal_cuts,jointed_legs,row_of_rings,backbone,coiled_shell,fixed_to_the_ground
+bath sponge,Spongia officinalis,no,no,no,no,no,no,no,yes
+moon jelly,Aurelia aurita,no,no,yes,no,no,no,no,no
+planarian,Dugesia japonica,no,no,no,no,no,no,no,no
+common starfish,Asterias rubens,no,yes,yes,no,no,no,no,no
+sea squirt,Ciona intestinalis,no,yes,no,no,no,no,no,yes
+common carp,Cyprinus carpio,no,yes,no,no,no,yes,no,no
+common earthworm,Lumbricus terrestris,yes,yes,no,no,yes,no,no,no
+garden snail,Cornu aspersum,yes,yes,no,no,no,no,yes,no
+garden spider,Araneus diadematus,yes,yes,no,yes,no,no,no,no
+honey bee,Apis mellifera,yes,yes,no,yes,yes,no,no,no

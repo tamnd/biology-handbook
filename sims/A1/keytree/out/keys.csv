@@ -1,0 +1,59 @@
+# simulated: go run ./A1/keytree -seed 20270101 -runs 20000 -out A1/keytree/out, table animals.csv
+key,node,parent,answer,depth,animals_left,trait,animal
+halving,1,,,0,10,lives_on_land,
+halving,2,1,yes,1,4,jointed_legs,
+halving,3,2,yes,2,2,row_of_rings,
+halving,4,3,yes,3,1,,honey bee
+halving,5,3,no,3,1,,garden spider
+halving,6,2,no,2,2,row_of_rings,
+halving,7,6,yes,3,1,,common earthworm
+halving,8,6,no,3,1,,garden snail
+halving,9,1,no,1,6,two_openings,
+halving,10,9,yes,2,3,many_equal_cuts,
+halving,11,10,yes,3,1,,common starfish
+halving,12,10,no,3,2,backbone,
+halving,13,12,yes,4,1,,common carp
+halving,14,12,no,4,1,,sea squirt
+halving,15,9,no,2,3,many_equal_cuts,
+halving,16,15,yes,3,1,,moon jelly
+halving,17,15,no,3,2,fixed_to_the_ground,
+halving,18,17,yes,4,1,,bath sponge
+halving,19,17,no,4,1,,planarian
+worst order,1,,,0,10,two_openings,
+worst order,2,1,yes,1,7,many_equal_cuts,
+worst order,3,2,yes,2,1,,common starfish
+worst order,4,2,no,2,6,backbone,
+worst order,5,4,yes,3,1,,common carp
+worst order,6,4,no,3,5,lives_on_land,
+worst order,7,6,yes,4,4,coiled_shell,
+worst order,8,7,yes,5,1,,garden snail
+worst order,9,7,no,5,3,jointed_legs,
+worst order,10,9,yes,6,2,row_of_rings,
+worst order,11,10,yes,7,1,,honey bee
+worst order,12,10,no,7,1,,garden spider
+worst order,13,9,no,6,1,,common earthworm
+worst order,14,6,no,4,1,,sea squirt
+worst order,15,1,no,1,3,many_equal_cuts,
+worst order,16,15,yes,2,1,,moon jelly
+worst order,17,15,no,2,2,fixed_to_the_ground,
+worst order,18,17,yes,3,1,,bath sponge
+worst order,19,17,no,3,1,,planarian
+chance,1,,,0,10,lives_on_land,
+chance,2,1,yes,1,4,coiled_shell,
+chance,3,2,yes,2,1,,garden snail
+chance,4,2,no,2,3,jointed_legs,
+chance,5,4,yes,3,2,row_of_rings,
+chance,6,5,yes,4,1,,honey bee
+chance,7,5,no,4,1,,garden spider
+chance,8,4,no,3,1,,common earthworm
+chance,9,1,no,1,6,many_equal_cuts,
+chance,10,9,yes,2,2,two_openings,
+chance,11,10,yes,3,1,,common starfish
+chance,12,10,no,3,1,,moon jelly
+chance,13,9,no,2,4,backbone,
+chance,14,13,yes,3,1,,common carp
+chance,15,13,no,3,3,two_openings,
+chance,16,15,yes,4,1,,sea squirt
+chance,17,15,no,4,2,fixed_to_the_ground,
+chance,18,17,yes,5,1,,bath sponge
+chance,19,17,no,5,1,,planarian

@@ -1,0 +1,12 @@
+key: tendler2015
+type: article
+authors: ['Avichai Tendler', 'Avraham Mayo', 'Uri Alon']
+title: 'Evolutionary tradeoffs, Pareto optimality and the morphology of ammonite shells'
+journal: 'BMC Systems Biology'
+volume: 9
+number: 1
+year: 2015
+pages: '12'
+doi: 10.1186/s12918-015-0149-z
+open: true
+note: 'Text opened: the parameters W and D for the shells of ammonoids, and the curve W = 1/D beyond which the turns lose contact.'
