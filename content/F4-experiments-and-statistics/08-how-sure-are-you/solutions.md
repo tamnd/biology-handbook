@@ -23,7 +23,7 @@ The root of 100 is 10, so the standard error is $\qty{1.5}{mm} / 10 = \qty{0.15}
 :::
 
 ::: answer chk:f4-08-build-it
-The root of 36 is 6, so the standard error is $\qty{3.0}{mm} / 6 = \qty{0.5}{mm}$. The interval reaches $2.0 \times \qty{0.5}{mm} = \qty{1.0}{mm}$ either side, so the 95 percent confidence interval for the mean runs from \qty{11.0}{mm} to \qty{13.0}{mm}. Report it as a mean of \qty{12.0}{mm}, 95 percent confidence interval \qtyrange{11.0}{13.0}{mm}.
+The root of 36 is 6, so the standard error is $\qty{3.0}{mm} / 6 = \qty{0.5}{mm}$. The interval reaches $2.0 \times \qty{0.5}{mm} = \qty{1.0}{mm}$ either side, so the 95 percent confidence interval for the mean runs from \qty{11.0}{mm} to \qty{13.0}{mm}. Report it as a mean of \qty{12.0}{mm}, 95 percent confidence interval \qty{11.0}{mm} to \qty{13.0}{mm}.
 :::
 
 ::: answer chk:f4-08-right-reading
@@ -55,7 +55,7 @@ The variation among individual beetles is the standard deviation, and it does no
 :::
 
 ::: answer exr:f4-08-compute-se
-1. \qty{1}{mg}. 2. 256 seeds. 3. \qtyrange{23}{27}{mg}.
+1. \qty{1}{mg}. 2. 256 seeds. 3. \qty{23}{mg} to \qty{27}{mg}.
 :::
 
 ::: solution exr:f4-08-compute-se
@@ -75,7 +75,7 @@ The root of 64 is 8, so the standard error is $\qty{8}{mg} / 8 = \qty{1}{mg}$. T
 :::
 
 ::: solution exr:f4-08-read-interval
-1. A 95 percent confidence interval of \qtyrange{28}{32}{cm^2} means the recipe that made it catches the true mean in 95 of every 100 samples, and this is the range it gave here. 2. The true mean is a fixed number, either inside the range or not, so no chance attaches to the single interval. 3. The interval bounds the true mean, not the next sample mean, which would scatter more widely because a single future mean has its own standard error around the truth.
+1. A 95 percent confidence interval of \qty{28}{cm^2} to \qty{32}{cm^2} means the recipe that made it catches the true mean in 95 of every 100 samples, and this is the range it gave here. 2. The true mean is a fixed number, either inside the range or not, so no chance attaches to the single interval. 3. The interval bounds the true mean, not the next sample mean, which would scatter more widely because a single future mean has its own standard error around the truth.
 :::
 
 ::: answer exr:f4-08-widen-narrow

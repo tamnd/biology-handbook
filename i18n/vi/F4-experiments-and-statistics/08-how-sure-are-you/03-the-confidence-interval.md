@@ -1,7 +1,7 @@
 ---
 title: Khoảng tin cậy
 source: content/F4-experiments-and-statistics/08-how-sure-are-you/03-the-confidence-interval.md
-source_hash: a6af65c0
+source_hash: 17e26e68
 translator: agent:f4-ch08
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ trong đó hệ số nhân $t$ gần 2 với một mẫu vừa và lớn hơn m�
 Công thức thì ngắn. Lấy trung bình mẫu $\bar{x}$. Tính sai số chuẩn. Vươn khoảng hai sai số chuẩn mỗi bên. Hệ số nhân không đúng bằng 2, vì bản thân sai số chuẩn là một ước đoán từ mẫu, nên bạn trả một khoản phạt nhỏ mà lớn hơn khi mẫu nhỏ. Khoản phạt đến từ một dạng gọi là phân bố t, mà bạn có thể đọc từ một bảng hoặc để phần mềm cho bạn. Với một mẫu khoảng 30 trở lên, hệ số nhân gần 2, và hai sai số chuẩn mỗi bên là một quy tắc kinh nghiệm vững.
 
 ::: example ex:f4-08-build-interval (Khoảng cho các lá)
-Bốn mươi lá có trung bình \qty{6.2}{cm}. Giả sử độ lệch chuẩn của chúng là \qty{1.3}{cm}. Căn của bốn mươi là khoảng 6,3, nên sai số chuẩn là $\qty{1.3}{cm} / 6.3 = \qty{0.21}{cm}$. Hệ số nhân cho bốn mươi đơn vị là khoảng 2,0, nên khoảng vươn $2.0 \times \qty{0.21}{cm} = \qty{0.42}{cm}$ mỗi bên. Khoảng tin cậy 95 phần trăm cho chiều dài lá trung bình chạy từ \qty{5.8}{cm} đến \qty{6.6}{cm}. Bạn báo cáo trung bình là \qty{6.2}{cm}, khoảng tin cậy 95 phần trăm \qtyrange{5.8}{6.6}{cm}.
+Bốn mươi lá có trung bình \qty{6.2}{cm}. Giả sử độ lệch chuẩn của chúng là \qty{1.3}{cm}. Căn của bốn mươi là khoảng 6,3, nên sai số chuẩn là $\qty{1.3}{cm} / 6.3 = \qty{0.21}{cm}$. Hệ số nhân cho bốn mươi đơn vị là khoảng 2,0, nên khoảng vươn $2.0 \times \qty{0.21}{cm} = \qty{0.42}{cm}$ mỗi bên. Khoảng tin cậy 95 phần trăm cho chiều dài lá trung bình chạy từ \qty{5.8}{cm} đến \qty{6.6}{cm}. Bạn báo cáo trung bình là \qty{6.2}{cm}, khoảng tin cậy 95 phần trăm \qty{5.8}{cm} đến \qty{6.6}{cm}.
 :::
 
 Ba thứ làm thay đổi bề rộng của khoảng, và cả ba đều đã trong tay bạn. Một độ tản lớn hơn trong dữ liệu làm nó rộng ra, qua $s$. Một mẫu lớn hơn làm nó hẹp lại, qua căn của $n$ trong sai số chuẩn. Và một mức tin cậy cao hơn, như 99 phần trăm thay vì 95, làm nó rộng ra, vì bắt được trung bình thật thường xuyên hơn nghĩa là quăng một cái lưới rộng hơn. Không có bữa trưa miễn phí: bạn có thể chắc hơn hoặc chính xác hơn, nhưng để mua cả hai bạn phải thu thập thêm đơn vị.
