@@ -24,7 +24,7 @@ You cannot tell how two cells are related by looking at them. Two bacteria can l
 
 So there are three great branches of life, the **three domains of life**: the Bacteria, the Archaea and the Eukaryotes. The first two are prokaryotes by their plan, with no nucleus. But by their molecules the archaea are a world of their own. Some of their ways of copying and reading DNA are closer to ours than to those of the bacteria.
 
-::: figure fig:domains-tree {fig=c1-03-domains-tree width=0.9 alt="A tree with three main branches rising from one root. The left branch is Bacteria, with E. coli named. The right side splits into two: Archaea, with Haloferax named and a group marked Asgard, and Eukaryotes, with animals, plants and fungi named. The Eukaryote branch joins the tree from within the Archaea, close to the Asgard group. A note says the branch lengths are not times."}
+::: figure fig:domains-tree {fig=c1-03-domains-tree width=0.9 alt="A tree that grows from one root at the left. The top branch is Bacteria, with E. coli named. The other branch splits into two: Archaea, with Haloferax named and a group marked Asgard, and Eukaryotes, with animals, plants and fungi named. The Eukaryote branch joins the tree from within the Archaea, close to the Asgard group. A note says the branch lengths are not times."}
 The three domains, drawn from the comparison of molecules [@woese1990; @eme2017]. The eukaryotes rise from within the archaea, near the Asgard group. The lengths of the branches are not times, and living groups sit only at the tips.
 :::
 

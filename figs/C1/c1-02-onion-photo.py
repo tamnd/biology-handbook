@@ -13,8 +13,8 @@ CELL = tint(MEMBRANE, 0.86)
 
 
 @figure("c1-02-onion-photo", size=(HALF, 2.4), aspect="equal",
-        alt="Living onion skin under a light microscope: long boxes side by side like bricks, with thin clear "
-            "walls and a small round nucleus in many of them.")
+        alt="A drawing of living onion skin under a light microscope: long boxes side by side like bricks, with"
+            " thin clear walls and a small round nucleus in many of them.")
 def onion_photo(c):
     rng = np.random.default_rng(2)
     h = 6.0

@@ -7,16 +7,15 @@ curve is a logistic through the points. The rust accent marks the control at 20 
 
 import numpy as np
 
+from _c1_kit import plot_in
 from bhb.figlib import WIDE, figure
-from bhb.figlib import physics as ph
 
 from _c1_05 import CODE  # noqa: F401
 
 ACCENT = "accent"
 
 
-@figure("c1-05-lab-plot", size=(WIDE, 2.8), aspect="auto",
-        alt="A plot of colour score from 0 to 10 against bath temperature from 20 to 70 degrees. The points stay near "
+@figure("c1-05-lab-plot", size=(WIDE, 2.8), alt="A plot of colour score from 0 to 10 against bath temperature from 20 to 70 degrees. The points stay near "
             "zero to 40 degrees, climb steeply between 40 and 60, and level near 9 by 70. A smooth S-shaped curve "
             "runs through the points, which carry error bars from five cores. The point at 20 degrees is marked "
             "control.")
@@ -32,15 +31,15 @@ def lab_plot(c):
         cores = np.clip(rng.normal(mu, 0.45, 5), 0, 10)
         errs.append(float(np.std(cores, ddof=1)))
 
-    ph.plot_frame(c, 16, 73, 0, 10.5, x="temperature", y=r"colour\ score", xunit="°C",
-                  xticks=temps, yticks=[0, 2, 4, 6, 8, 10])
-    ph.errorbars(c, temps[1:], means[1:], yerr=errs[1:], color="ink")
+    f = plot_in(c, WIDE, 2.8, (11, 73), (0, 10.5), x="temperature (°C)", y="colour score", xticks=temps,
+                yticks=[0, 2, 4, 6, 8, 10])
+    f.errorbars(temps[1:], means[1:], yerr=errs[1:], color="ink")
 
     def score(t):                                 # the logistic through the points
         return 9.6 / (1.0 + np.exp(-(t - 52.0) / 4.5))
 
-    curve = [(t, score(t)) for t in np.linspace(16, 73, 120)]
+    curve = [f(t, score(t)) for t in np.linspace(16, 73, 120)]
     c.path(curve, color="ink", width=1.4)
 
-    ph.errorbars(c, [temps[0]], [means[0]], yerr=[errs[0]], color=ACCENT)
-    c.label((temps[0], means[0] + 0.9), "control", pos="above", color=ACCENT, math=False)
+    f.errorbars([temps[0]], [means[0]], yerr=[errs[0]], color=ACCENT)
+    c.label(f(temps[0], means[0] + 0.45), "control", pos="above", color=ACCENT, math=False)

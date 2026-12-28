@@ -6,7 +6,7 @@ In 2022 biologists described a bacterium that you can pick up with tweezers. It 
 
 Look at how the rules were made. The rule of shape said "with no change of shape". The rule of time said "with no current and no pull". The limit of @sec:what-diffusion-can-feed took a ball that eats in every part of its volume. Each of these words is a door, and @fig:escape-ways shows five kinds of cells that go through one.
 
-::: figure fig:escape-ways {fig=c1-02-escape-ways width=1 alt="A row of five drawings. Flat: a red blood cell from the side. Long: a nerve cell with motors on a track. Stirred: a tube with a stream that goes up one side and down the other. Folded: a cell with a brush of thin fingers on top. Mostly empty: a large cell with a thin living layer around a pale store. Under each, arrows show the short way that diffusion still has to go."}
+::: figure fig:escape-ways {fig=c1-02-escape-ways width=1 alt="A row of five drawings. Flat: a red blood cell from the side. Long: a nerve cell with motors on a track. Stirred: a tube with a stream that goes up one side and down the other. Folded: a cell with a brush of thin fingers on top. Mostly empty: a large cell with a thin living layer around a pale store. In each, short bent arrows mark the short way that diffusion still has to go."}
 Five ways out. In each drawing the arrows mark the part of the way that is left to diffusion. In all five it is short. Not to scale.
 :::
 
@@ -14,8 +14,8 @@ Five ways out. In each drawing the arrows mark the part of the way that is left 
 
 Your red blood cells carry oxygen, and they must load it and unload it fast. Each one is a disc about \qty{8}{\micro m} wide with a dent on both sides, as in @fig:red-cell-photo. No part of it is far from the skin.
 
-::: figure fig:red-cell-photo {fig=c1-02-red-cell-photo width=0.7 alt="Electron micrograph of human red blood cells: discs with a dent in the middle, some lying flat and some on edge."}
-Human red blood cells in a scanning electron microscope. Look for a cell on its edge: it shows how thin the disc is.
+::: figure fig:red-cell-photo {fig=c1-02-red-cell-photo width=0.7 alt="A drawing in the style of an electron micrograph of human red blood cells: discs with a dent in the middle, some lying flat and some on edge."}
+Human red blood cells as a scanning electron microscope shows them, in a drawing. Look for a cell on its edge: it shows how thin the disc is.
 :::
 
 ::: example ex:red-cell (How flat is it?)
@@ -48,8 +48,8 @@ What happens to a person whose red cells lose this spare skin?
 A girl was born in Morocco after a normal time in the womb. On her second day her skin was yellow. Her blood held much of the yellow waste that is made when red cells break. On day 30 she had less than half of the red blood pigment that she was born with. Her mother had the same condition, hereditary spherocytosis, and doctors had removed her spleen years before [@mbarki2026]. In this condition the membrane of the red cells is badly anchored to the net of proteins below it. It is lost in small pieces, and the cells become round, as in @fig:spherocyte-photo. The girl received red cells from a donor, and her blood recovered. This story explains a disease. It is not medical advice.
 :::
 
-::: figure fig:spherocyte-photo {fig=c1-02-spherocyte-photo width=0.7 alt="Stained blood smear. Most red cells are pale in the middle. Several are smaller, darker and evenly coloured, because they are round."}
-Blood of a patient with hereditary spherocytosis. The small dark cells with no pale centre are round ones. The pale centre of the others is the dent of the disc.
+::: figure fig:spherocyte-photo {fig=c1-02-spherocyte-photo width=0.7 alt="A drawing of a stained blood smear. Most red cells are pale in the middle. Several are smaller, darker and evenly coloured, because they are round."}
+Blood of a patient with hereditary spherocytosis, in a drawing. The small dark cells with no pale centre are round ones. The pale centre of the others is the dent of the disc.
 :::
 
 ::: example ex:chain-round-cell (From a lost piece of membrane to yellow skin)
@@ -93,16 +93,16 @@ The stream goes up to \qty{100}{\micro m/s}. At that speed \qty{10}{cm} takes \q
 
 A tropical seaweed goes further still. *Caulerpa taxifolia* has a creeping stem, green leaves that look like feathers, and holdfasts like roots, as in @fig:caulerpa-photo. The stem can be more than a metre long. There is not one wall across it from end to end: the whole seaweed is one cell, with a great many nuclei [@ranjan2015]. Such a cell is called a coenocyte. Bands of cytoplasm run through it in both directions [@goldstein2015].
 
-::: figure fig:caulerpa-photo {fig=c1-02-caulerpa-photo width=0.75 alt="A dense bed of bright green, feather-shaped fronds on a sandy sea floor."}
-*Caulerpa taxifolia* in a lagoon in California in 2000, where it was an invader. Each feather, with the stem that joins it to the next, is part of one cell.
+::: figure fig:caulerpa-photo {fig=c1-02-caulerpa-photo width=0.75 alt="A drawing of a dense bed of bright green, feather-shaped fronds on a sandy sea floor. Creeping stems on the sand join the fronds."}
+*Caulerpa taxifolia*, in a drawing. In 2000 it was an invader in a lagoon in California. Each feather, with the stem that joins it to the next, is part of one cell.
 :::
 
 ## Folded: the lining of the gut
 
 The cells that line your small intestine must take in the food of the whole body. The side of each cell that faces the food is a brush of thousands of thin fingers, as in @fig:microvilli-photo. One finger is a **microvillus**. Its membrane is supported by threads of actin inside. The wall of the intestine also has larger folds. In people, the large fingers of the wall and the microvilli together make the surface 60 to 120 times as large [@helander2014].
 
-::: figure fig:microvilli-photo {fig=c1-02-microvilli-photo width=0.7 alt="Electron micrograph of the top of cells from the intestine. A dense, even brush of fine parallel fingers covers the upper edge of each cell."}
-The brush of a gut cell in an electron microscope, here from a chicken. Each finger is a microvillus. The volume of the cell hardly changes, and the surface grows many times.
+::: figure fig:microvilli-photo {fig=c1-02-microvilli-photo width=0.7 alt="A drawing in the style of an electron micrograph of the top of cells from the intestine. A dense, even brush of fine parallel fingers covers the upper edge of each cell."}
+The brush of a gut cell as an electron microscope shows it, in a drawing. Each finger is a microvillus. The volume of the cell hardly changes, and the surface grows many times.
 :::
 
 ## Mostly empty: the onion and the giant bacterium

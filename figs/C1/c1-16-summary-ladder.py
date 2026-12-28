@@ -4,41 +4,47 @@ sentence that ties the book together. Schematic, not to scale."""
 
 import numpy as np
 
+from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
 
-import _c1_16 as k
+from _c1_16 import COMMIT, MATURE, STEM, cell, loop, w
 
 CODE = "C1"
 
-RUNGS = (("totipotent", "accent"), ("pluripotent", k.STEM), ("multipotent", k.STEM), ("specialised", k.MATURE))
 
-
-@figure("c1-16-summary-ladder", size=(5.0, 3.4), aspect="auto",
-        alt="Two halves. On the left, a ladder of four rungs from totipotent at the top down to specialised at the "
-            "bottom; a solid down arrow is labelled differentiation and a dashed up arrow is labelled reprogramming. "
-            "On the right, one slow stem cell with a self-renewal loop fans out through arrows to many fast mature "
-            "cells. A line between the halves reads: same DNA, different genes switched on.")
+@figure("c1-16-summary-ladder", size=(w(0.95), 2.95), alt="On the left, the ladder of potency from totipotent egg at the top down to a specialised cell at the"
+            " bottom, with a downward arrow labelled differentiation and an upward arrow labelled reprogramming."
+            " On the right, the blood family tree growing from one slow stem cell to millions of fast-made mature"
+            " cells. A line at the foot reads: same DNA, different genes switched on.")
 def summary_ladder(c):
-    # Left: the ladder of potency.
-    ys = np.linspace(2.2, -2.0, 4)
-    for y, (name, col) in zip(ys, RUNGS, strict=True):
-        c.rounded_rect(-4.3, y - 0.3, -2.3, y + 0.3, 0.1, color=col, width=1.0, fill=tint(col, 0.7))
-        c.text((-3.3, y), name, pos="center")
-    c.arrow((-4.65, 2.2), (-4.65, -2.0), color=k.INK, width=1.1)
-    c.text((-4.8, 0.1), "differentiation", pos="left")
-    c.arrow((-1.95, -2.0), (-1.95, 2.2), color="muted", width=0.9, dash="dashed")
-    c.text((-1.8, 0.1), "reprogramming", pos="right", color="muted")
-
-    # Right: the blood family, one slow stem feeding many fast cells.
-    stem = (1.6, 0.0)
-    c.circle(stem, 0.4, color=k.STEM, width=1.1, fill=tint(k.STEM, 0.6))
-    k.loop_arrow(c, (stem[0], stem[1] + 0.55), 0.3)
-    c.text((stem[0], stem[1] - 0.55), "one slow stem", pos="below", color="muted")
-    tipy = np.linspace(2.0, -2.0, 5)
-    for y in tipy:
-        c.arrow((stem[0] + 0.45, 0.0), (3.7, y), color=k.COMMIT, width=0.8)
-        c.circle((4.0, y), 0.22, color=k.MATURE, width=1.0, fill=tint(k.MATURE, 0.8))
-    c.text((4.3, 2.0), "many fast cells", pos="right", color="muted")
-
-    # Between the halves: the one sentence.
-    c.text((0.0, -3.1), "same DNA, different genes switched on", pos="center", color="accent")
+    inches(c, w(0.95), 2.95)
+    x = 1.05
+    for k, (name, col) in enumerate((("totipotent", "accent"), ("pluripotent", STEM), ("multipotent", STEM), ("specialised", MATURE))):
+        y, half = 2.62 - 0.56 * k, 0.56 - 0.03 * k
+        c.rounded_rect(x - half, y - 0.15, x + half, y + 0.15, 0.06, color=col, width=1.0, fill=tint(col, 0.86))
+        c.text((x, y), name, pos="center")
+    c.arrow((0.32, 2.78), (0.32, 0.78), width=1.4)
+    c.arrow((1.78, 0.78), (1.78, 2.78), color="muted", width=1.1, dash="dashed")
+    c.text((0.0, 0.6), "differentiation", pos="right", gap=0)
+    c.text((2.05, 0.6), "reprogramming", pos="center", color="mutedtext")
+    root = (2.55, 1.88)
+    x1, x2, x3 = 3.1, 3.6, 4.1
+    ends = np.linspace(2.72, 1.04, 8)
+    mid = ends.reshape(4, 2).mean(axis=1)
+    first = mid.reshape(2, 2).mean(axis=1)
+    for i in range(2):
+        c.segment((root[0] + 0.2, root[1]), (x1 - 0.12, first[i]), color="muted", width=1.2)
+    for i in range(4):
+        c.segment((x1 + 0.12, first[i // 2]), (x2 - 0.1, mid[i]), color="muted", width=0.9)
+    for i in range(8):
+        c.segment((x2 + 0.1, mid[i // 2]), (x3 - 0.08, ends[i]), color="muted", width=0.6)
+        cell(c, (x3, ends[i]), 0.085, MATURE, f"end{i}")
+    for i in range(4):
+        cell(c, (x2, mid[i]), 0.1, COMMIT, f"mid{i}")
+    for i in range(2):
+        cell(c, (x1, first[i]), 0.12, COMMIT, f"first{i}")
+    cell(c, root, 0.2, STEM, "root")
+    loop(c, root, 0.2)
+    lines(c, (root[0] - 0.02, root[1] - 0.22), r"one slow\\stem cell", pos="below", color=STEM)
+    lines(c, (x3 + 0.12, 1.88), r"millions,\\made fast", pos="right", align="left", color=MATURE)
+    c.text((2.45, 0.12), "same DNA, different genes switched on", pos="center", color="accent")

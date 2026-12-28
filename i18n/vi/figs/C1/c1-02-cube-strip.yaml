@@ -1,2 +1,4 @@
 # Vietnamese labels for figure c1-02-cube-strip.
 # Add English to Vietnamese label pairs here when the translation is ready.
+"20 µm": "20 µm"
+"$V = 64000\\ \\mu\\mathrm{m}^3 \\ \\mathrm{in\\ each}$": "$V = 64000\\ \\mu\\mathrm{m}^3\\ \\text{mỗi bảng}$"

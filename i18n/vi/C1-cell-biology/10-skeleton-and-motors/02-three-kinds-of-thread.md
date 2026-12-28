@@ -1,7 +1,7 @@
 ---
 title: Ba loại sợi
 source: content/C1-cell-biology/10-skeleton-and-motors/02-three-kinds-of-thread.md
-source_hash: d8c6dceb
+source_hash: 39f9d370
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Khung xương tế bào là tập hợp các sợi protein bên trong một tế
 
 Có ba loại sợi, và một tế bào giữ cả ba. Chúng khác nhau ở chỗ làm bằng gì, rộng bao nhiêu, và cứng ra sao. @fig:c1-10-three-threads cho thấy cả ba đặt cạnh nhau ở cùng một tỉ lệ.
 
-::: figure fig:c1-10-three-threads {fig=c1-10-three-threads width=0.95 alt="Ba sợi vẽ cạnh nhau ở cùng một tỉ lệ, với một vạch tỉ lệ 20 nanômét. Trái: một vi sợi, một sợi dây đặc mảnh gồm hai chuỗi hạt tròn xoắn vào nhau, rộng khoảng 7 nanômét. Giữa: một intermediate filament, một sợi dây thừng dày hơn gồm nhiều chuỗi dài cuốn vào nhau, rộng khoảng 10 nanômét, vẽ hơi cong để cho thấy nó mềm. Phải: một vi ống, một ống thẳng rỗng dựng nên từ 13 hàng cặp hạt chạy theo chiều dài, rộng khoảng 25 nanômét, vẽ thẳng và cứng."}
+::: figure fig:c1-10-three-threads {fig=c1-10-three-threads width=0.95 alt="Ba sợi vẽ cạnh nhau ở cùng một tỉ lệ, với một vạch tỉ lệ 20 nanômét. Trái: một vi sợi, một sợi dây đặc mảnh gồm hai chuỗi hạt tròn xoắn vào nhau, rộng khoảng 7 nanômét. Giữa: một intermediate filament, một sợi dây thừng dày hơn gồm nhiều chuỗi dài cuốn vào nhau, rộng khoảng 10 nanômét, vẽ hơi cong để cho thấy nó mềm. Phải: một vi ống, một ống thẳng rỗng dựng nên từ 13 hàng cặp hạt chạy theo chiều dài, rộng khoảng 25 nanômét, vẽ thẳng và cứng, bên cạnh là vòng 13 hạt của nó nhìn từ đầu ống."}
 Ba loại sợi ở cùng một tỉ lệ. Vi sợi là một dây đặc mảnh xoắn, *intermediate filament* là một dây thừng uốn được, vi ống là một ống rỗng rộng. Các chiều rộng nằm trong vòng hệ số ba so với nhau [@fletchermullins2010], nhưng các công việc thì cách xa nhau.
 :::
 

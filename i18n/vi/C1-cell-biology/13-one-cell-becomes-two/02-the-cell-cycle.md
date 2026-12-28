@@ -38,8 +38,8 @@ Lượng DNA trong một tế bào qua hai chu kì. Nó gấp đôi trong S khi 
 
 Các pha được phân biệt lần đầu vào năm 1953, trước khi ai có thể quay tốt một tế bào sống. Alma Howard và Stephen Pelc cho các tế bào rễ đậu ăn một dạng phóng xạ của phosphorus, chất mà một tế bào chỉ thu nhận khi nó đang sao DNA của nó. Bằng cách tìm xem tế bào nào đã thu nhận nó, và bao lâu sau đó chúng phân chia, họ cho thấy DNA được sao trong một cửa sổ cố định tách khỏi nguyên phân, với một khoảng trống ở mỗi bên. Họ đặt tên cho các khoảng trống và thời gian sao chép, và sơ đồ G1, S, G2 và M đã đứng vững từ đó [@howard1953].
 
-::: example ex:fraction-in-phase (Tỷ lệ tế bào trong mỗi pha là bao nhiêu?)
-Nếu một tế bào dành một tỷ lệ của chu kì ở một pha, thì tại bất cứ lúc nào cũng có cùng tỷ lệ đó của một quần thể lớn, phân chia đều đặn, đang ở pha đó. Với tế bào HeLa ở trên, pha S là \qty{8}{h} trong \qty{24}{h}, một phần ba của chu kì. Vậy nếu bạn làm đông một đĩa các tế bào này và nhìn, bạn chờ đợi khoảng một phần ba trong chúng đang sao DNA. Nguyên phân là \qty{1}{h} trong \qty{24}{h}, nên chỉ khoảng một tế bào trong hai mươi tư đang trong nguyên phân tại bất cứ khoảnh khắc nào. Đây là vì sao nguyên phân khó bắt gặp: bạn phải nhìn nhiều tế bào mới thấy vài cái đang làm. @sec:two-cells-from-one lật ngược ý này, để đo chu kì bằng cách đếm.
+::: example ex:fraction-in-phase (Tỉ lệ tế bào trong mỗi pha là bao nhiêu?)
+Nếu một tế bào dành một tỉ lệ của chu kì ở một pha, thì tại bất cứ lúc nào cũng có cùng tỉ lệ đó của một quần thể lớn, phân chia đều đặn, đang ở pha đó. Với tế bào HeLa ở trên, pha S là \qty{8}{h} trong \qty{24}{h}, một phần ba của chu kì. Vậy nếu bạn làm đông một đĩa các tế bào này và nhìn, bạn chờ đợi khoảng một phần ba trong chúng đang sao DNA. Nguyên phân là \qty{1}{h} trong \qty{24}{h}, nên chỉ khoảng một tế bào trong hai mươi tư đang trong nguyên phân tại bất cứ khoảnh khắc nào. Đây là vì sao nguyên phân khó bắt gặp: bạn phải nhìn nhiều tế bào mới thấy vài cái đang làm. @sec:two-cells-from-one lật ngược ý này, để đo chu kì bằng cách đếm.
 :::
 
 ::: check chk:slow-cell

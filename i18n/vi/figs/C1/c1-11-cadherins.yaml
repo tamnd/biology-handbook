@@ -1,5 +1,13 @@
 # C1, Chapter 11, fig:cadherins. Vietnamese labels.
-'\text{actin}': '\text{actin}'
-'\text{keratin}': '\text{keratin}'
-'\text{adherens: actin}': '\text{adherens: actin}'
-'\text{desmosome: keratin}': '\text{desmosome: keratin}'
+"adherens junction": "adherens junction"
+"desmosome": "desmosome"
+"actin": "actin"
+"cadherin": "cadherin"
+"catenin": "catenin"
+"keratin": "keratin"
+"dense line": "đường đậm"
+"plaque": "mảng"
+"desmoglein": "desmoglein"
+"desmocollin": "desmocollin"
+"20 nm": "20 nm"
+"24 nm": "24 nm"

@@ -1,2 +1,10 @@
 # Vietnamese labels for figure c1-02-supply-need.
 # Add English to Vietnamese label pairs here when the translation is ready.
+"$\\mathrm{radius}\\ (\\mu\\mathrm{m})$": "$\\text{bán kính}\\ (\\mu\\mathrm{m})$"
+"$\\mathrm{oxygen}\\;(\\mathrm{10^{-12}\\,\\mathrm{mol/s}})$": "$\\text{oxygen}\\;(10^{-12}\\,\\mathrm{mol/s})$"
+"supply": "cung"
+"need": "cầu"
+"largest fed cell": "tế bào được nuôi lớn nhất"
+"enough": "đủ"
+"hungry": "đói"
+"real cell": "tế bào thật"

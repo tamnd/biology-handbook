@@ -20,7 +20,7 @@ different mixes of whole chromosomes in a child, about 70 trillion. And this sti
 
 So two mixings work at once. Crossing over, from @sec:crossing-over, makes each single chromosome a new patchwork of its two parents. Independent assortment then deals these patchwork chromosomes into gametes in millions of ways. Together they are why a sperm or an egg is almost never the same as any made before it, and why two children of the same parents, who are not identical twins, are never the same. @fig:combinations lays the two mixings side by side.
 
-::: figure fig:combinations {fig=c1-14-combinations width=0.7 alt="Two boxes. The left box, independent assortment, shows three pairs giving eight columns of outcomes like a small tree. The right box, crossing over, shows one chromosome cut and rejoined at two points into many patterns. A plus sign between them and a large number beneath: the two together give far more than either alone."}
+::: figure fig:combinations {fig=c1-14-combinations width=0.7 alt="Two boxes. The left box, independent assortment, shows three pairs giving eight columns of outcomes like a small tree. The right box, crossing over, shows one chromosome cut and rejoined at two points into many patterns. A times sign stands between them, and a line beneath says that the two together give far more than either one."}
 The two sources of new mixtures. Independent assortment chooses whole chromosomes; crossing over cuts within them. Their effects multiply.
 :::
 

@@ -1,14 +1,14 @@
 ---
 title: Qua các thang kích thước
 source: content/C1-cell-biology/08-the-export-route/07-the-export-route-across-scales.md
-source_hash: a33ee09c
+source_hash: 3dba5b38
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
 
 Hãy lấy một ý, "một hàng hoá có địa chỉ đi trong một phương tiện mang tới nơi của nó", và theo nó từ một phân tử đơn lẻ tới cả cơ thể. @fig:c1-08-across-scales cho thấy các chặng dừng.
 
-::: figure fig:c1-08-across-scales {fig=c1-08-across-scales width=1 alt="Bốn chặng dừng từ trái sang phải, mỗi chặng lớn hơn chặng trước. Một protein đơn lẻ với một thẻ ngắn. Một tế bào với các túi mang hàng hoá đã gắn thẻ từ một mạng lưới bên trong tới màng. Một cơ quan, tuyến tuỵ, với hormone đi từ các tế bào tiểu đảo vào một mạch máu. Một cơ thể trọn vẹn với một hormone đi trong máu từ tuyến tuỵ tới một cơ. Ở mỗi chặng có một thẻ và một phương tiện được đánh dấu."}
+::: figure fig:c1-08-across-scales {fig=c1-08-across-scales width=1 alt="Bốn chặng dừng từ trái sang phải, mỗi chặng lớn hơn chặng trước. Một protein đơn lẻ với một thẻ ngắn. Một tế bào với các túi mang hàng hoá đã gắn thẻ từ một mạng lưới bên trong tới màng. Một cơ quan, tuyến tuỵ, với hormone đi từ các tế bào tiểu đảo vào một mạch máu. Một cơ thể trọn vẹn với một hormone đi trong máu từ tuyến tuỵ tới một cơ. Chiếc thẻ và các phương tiện, một túi và máu, được ghi tên."}
 Cùng một ý ở bốn kích thước. Một thẻ gọi tên hàng hoá, và một phương tiện đưa nó tới nơi. Không theo tỉ lệ.
 :::
 

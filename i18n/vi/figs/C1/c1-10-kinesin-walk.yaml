@@ -1,7 +1,9 @@
 # C1, Chapter 10, fig:kinesin-walk. Vietnamese labels. The protein names and the step in nanometres
 # are the same in both languages.
-'load': 'tải'
-'both hold': 'cả hai bám'
-'rear swings over': 'đầu sau vung qua'
-'binds ahead': 'bám phía trước'
-'one step': 'một bước'
+"load": "tải"
+"both hold": "cả hai bám"
+"rear swings": "đầu sau vung"
+"binds ahead": "bám phía trước"
+"next one lifts": "đầu kế nhấc"
+"one step": "một bước"
+"one step: kinesin 8 nm, myosin V 36 nm": "một bước: kinesin 8 nm, myosin V 36 nm"

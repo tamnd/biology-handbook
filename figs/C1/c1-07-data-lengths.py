@@ -5,9 +5,9 @@ The fern holds about fifty times the human length, so DNA amount does not track 
 
 import numpy as np
 
-from bhb.figlib import figure, tint
+from bhb.figlib import figure
+from _c1_07 import DNA, read_genomes, thread_length_m
 
-from _c1_07 import DNA, SKIN, read_genomes, thread_length_m
 
 CODE = "C1"
 
@@ -56,9 +56,9 @@ def data_lengths(c):
     for key, name, val, up in POINTS:
         x = logx(MM[key])
         c.point((x, 0), color=DNA, r=3.0)
-        hi = 2.3 if up else 1.25
+        hi = 2.55 if up else 1.25
         c.segment((x, 0.15), (x, hi - 0.35), color="muted", width=0.5)
         if key == "human-genome":
-            person(c, x - 0.9, 0.5, 0.8)
+            person(c, x - 0.8, 0.05, 1.1)
         c.text((x, hi), name, pos="above")
         c.text((x, hi - 0.55), val, pos="above", color="muted", size="footnotesize")

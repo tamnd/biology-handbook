@@ -1,7 +1,6 @@
 """C1, Chapter 5, fig:two-ends. One membrane lipid: a water-loving head and two water-fearing tails. Lengths in
 nanometres."""
 
-import numpy as np
 
 from bhb.figlib import figure
 

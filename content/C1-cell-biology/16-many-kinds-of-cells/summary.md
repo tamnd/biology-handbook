@@ -12,7 +12,7 @@ title: Summary
 
 @fig:c1-16-summary-ladder puts the chapter on one picture.
 
-::: figure fig:c1-16-summary-ladder {fig=c1-16-summary-ladder width=0.95 alt="On the left, the ladder of potency from totipotent egg at the top down to a specialised cell at the bottom, with a downward arrow labelled differentiation and an upward arrow labelled reprogramming. On the right, the blood family tree growing from one slow stem cell to millions of fast-made mature cells. A line across the middle reads: same DNA, different genes switched on."}
+::: figure fig:c1-16-summary-ladder {fig=c1-16-summary-ladder width=0.95 alt="On the left, the ladder of potency from totipotent egg at the top down to a specialised cell at the bottom, with a downward arrow labelled differentiation and an upward arrow labelled reprogramming. On the right, the blood family tree growing from one slow stem cell to millions of fast-made mature cells. A line at the foot reads: same DNA, different genes switched on."}
 The chapter in one picture. Cover the labels and say, for each arrow, what changes and what stays the same.
 :::
 

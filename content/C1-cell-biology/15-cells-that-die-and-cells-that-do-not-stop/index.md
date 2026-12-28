@@ -37,7 +37,7 @@ Answer these four questions first. If an answer does not come, read the place na
 
 The way through the chapter is in @fig:c1-15-chapter-map. The first half is about cells that die when they should. The second half is about cells that do not.
 
-::: figure fig:c1-15-chapter-map {fig=c1-15-chapter-map width=0.9 alt="A path with four stops. Death on purpose leads to the body keeps the count, which leads to how a cell takes itself apart. An arrow then crosses to cells that do not stop. A box for across the scales hangs below the path. Each stop has a small icon."}
+::: figure fig:c1-15-chapter-map {fig=c1-15-chapter-map width=0.9 alt="A path with four stops. Death on purpose leads to the body keeps the count, which leads to how a cell takes itself apart. An arrow then crosses to cells that do not stop. A box for across the scales hangs below the path."}
 The chapter turns at the middle. The first three stops are about ordered death, and the last is about its failure: cells that ignore the signal to stop.
 :::
 

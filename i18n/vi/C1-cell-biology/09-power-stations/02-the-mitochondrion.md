@@ -1,7 +1,7 @@
 ---
 title: Ty thể
 source: content/C1-cell-biology/09-power-stations/02-the-mitochondrion.md
-source_hash: 117d9c57
+source_hash: d129c317
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Một tế bào chứa bao nhiêu ty thể? Câu trả lời thật là nó thay
 *Còn bỏ ngỏ.* Nghiên cứu này là về gan chuột nhắt. Các cơ quan khác và các loài khác có thể thay đổi theo những cách khác.
 :::
 
-::: figure fig:mito-in-cell {fig=c1-09-mito-in-cell width=0.9 alt="Hai tế bào gan cạnh nhau cùng một thang tỷ lệ, mỗi tế bào là một hộp tròn với một nhân lớn. Tế bào bên trái, ghi nhãn được cho ăn, chứa đầy khoảng ba mươi ty thể nhỏ tách biệt vẽ thành những thanh ngắn. Tế bào bên phải, ghi nhãn nhịn ăn, chứa khoảng chục ty thể lớn hơn, một số dài và nối liền. Một ghi chú nói các số đếm thật là khoảng 2,500 và khoảng 1,000; hình vẽ cho thấy quy luật, chứ không từng thân."}
+::: figure fig:mito-in-cell {fig=c1-09-mito-in-cell width=0.9 alt="Hai tế bào gan cạnh nhau cùng một thang tỉ lệ, mỗi tế bào là một hộp tròn với một nhân lớn. Tế bào bên trái, ghi nhãn được cho ăn, chứa đầy khoảng ba mươi ty thể nhỏ tách biệt vẽ thành những thanh ngắn. Tế bào bên phải, ghi nhãn nhịn ăn, chứa khoảng chục ty thể lớn hơn, một số dài và nối liền. Bên dưới ghi các số đếm thật, khoảng 2,500 đến 3,000 và khoảng 1,000, cùng thể tích trung bình; hình vẽ cho thấy quy luật, chứ không từng thân."}
 Một tế bào gan được cho ăn và một tế bào nhịn ăn, từ @ev:count-mitochondria. Cho ăn cho nhiều ty thể nhỏ; một ngày không ăn cho ít hơn, lớn hơn. Hình vẽ cho thấy quy luật, chứ không số đếm thật.
 :::
 

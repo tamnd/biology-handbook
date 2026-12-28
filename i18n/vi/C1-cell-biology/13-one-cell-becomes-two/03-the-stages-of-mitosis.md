@@ -1,7 +1,7 @@
 ---
 title: Các kì của nguyên phân
 source: content/C1-cell-biology/13-one-cell-becomes-two/03-the-stages-of-mitosis.md
-source_hash: 3f5da8e9
+source_hash: f7fcc000
 translator: agent:vi-c1-13
 reviewed_by: ""
 ---
@@ -15,17 +15,17 @@ reviewed_by: ""
 4. *Kì sau.* Chất keo giữ mỗi cặp chị em bị cắt, tất cả cùng một lúc. Hai chị em của mỗi nhiễm sắc thể tách nhau, và các sợi kéo một chị em của mỗi cặp về mỗi đầu. Nay mỗi đầu của tế bào có một bộ đầy đủ.
 5. *Kì cuối.* Một màng mới hình thành quanh mỗi bộ trong hai bộ. Các nhiễm sắc thể cuốn ra lại. Nay có hai nhân trong một tế bào. Việc chia các nhiễm sắc thể đã xong; việc tách tế bào theo sau ở @sec:two-cells-from-one.
 
-::: figure fig:mitosis-strip {fig=c1-13-mitosis-strip width=1 alt="Năm khung xếp thành hàng cho thấy một tế bào động vật tròn. Khung 1, kì đầu: các thanh ngắn thành cặp bên trong nhân, hai trung thể hình sao bên ngoài nó phát ra các sợi. Khung 2, kì trước giữa: màng nhân đã mất, các sợi vươn vào và chạm các nhiễm sắc thể. Khung 3, kì giữa: mọi nhiễm sắc thể xếp thành một hàng duy nhất ngang qua giữa, các sợi chạy tới cả hai đầu. Khung 4, kì sau: mỗi nhiễm sắc thể đã tách, và các nửa chuyển về hai đầu. Khung 5, kì cuối: hai nhóm nhiễm sắc thể ở hai đầu, mỗi nhóm được bọc trong một màng mới. Mỗi khung được đánh số để khớp với các bước."}
-Năm kì của nguyên phân trong một tế bào động vật, vẽ để khớp với các bước của @mech:mitosis. Hãy theo một nhiễm sắc thể, vẽ sẫm hơn, từ một cặp nối nhau ở khung 1 tới một bản đơn ở mỗi đầu ở khung 4. Không theo tỉ lệ.
+::: figure fig:mitosis-strip {fig=c1-13-mitosis-strip width=1 alt="Năm khung xếp thành hai hàng cho thấy một tế bào động vật tròn, kèm một bảng chú giải các phần. Khung 1, kì đầu: các thanh ngắn thành cặp bên trong nhân, hai trung thể hình sao bên ngoài nó phát ra các sợi. Khung 2, kì trước giữa: màng nhân đã mất, các sợi vươn vào và chạm các nhiễm sắc thể. Khung 3, kì giữa: mọi nhiễm sắc thể xếp thành một hàng duy nhất ngang qua giữa, các sợi chạy tới cả hai đầu. Khung 4, kì sau: mỗi nhiễm sắc thể đã tách, và các nửa chuyển về hai đầu. Khung 5, kì cuối: hai nhóm nhiễm sắc thể ở hai đầu, mỗi nhóm được bọc trong một màng mới. Mỗi khung được đánh số để khớp với các bước."}
+Năm kì của nguyên phân trong một tế bào động vật, vẽ để khớp với các bước của @mech:mitosis. Hãy theo một nhiễm sắc thể, vẽ màu đỏ, từ một cặp nối nhau ở khung 1 tới một bản đơn ở mỗi đầu ở khung 4. Không theo tỉ lệ.
 :::
 :::
 
 ## Đọc các kì trong một ví dụ mẫu
 
-Các kì được xác định theo các nhiễm sắc thể, nên bạn có thể gọi tên kì của một tế bào từ một tấm ảnh duy nhất. @fig:mitosis-photo cho thấy các tế bào thật bắt gặp ở những kì khác nhau.
+Các kì được xác định theo các nhiễm sắc thể, nên bạn có thể gọi tên kì của một tế bào từ một tấm ảnh duy nhất. @fig:mitosis-photo vẽ các tế bào bắt gặp ở những kì khác nhau.
 
-::: figure fig:mitosis-photo {fig=c1-13-mitosis-photo width=0.85 alt="Bốn ảnh kính hiển vi của các tế bào đang phân chia của phổi sa giông, nhuộm sao cho các nhiễm sắc thể sẫm màu và các sợi thoi là những đường mảnh. Một tế bào cho thấy các thanh thành cặp lỏng lẻo, một tế bào cho thấy một hàng chặt ngang qua giữa, một tế bào cho thấy hai nhóm đang tách, và một tế bào cho thấy hai nhóm gần như đã tách hẳn."}
-Các tế bào đang phân chia của phổi sa giông, mỗi tế bào bắt gặp ở một kì khác nhau. Hãy gọi tên kì của mỗi cái theo quy tắc: thành cặp và lỏng là kì đầu, một hàng duy nhất là kì giữa, hai nhóm đang chuyển động là kì sau. Các ảnh đến từ một thư viện mở chứ không phải từ công việc của chính chúng ta.
+::: figure fig:mitosis-photo {fig=c1-13-mitosis-photo width=0.85 alt="Bốn hình vẽ các tế bào đang phân chia của phổi sa giông, như kính hiển vi cho thấy khi chúng được nhuộm sao cho các nhiễm sắc thể sẫm màu và các sợi thoi là những đường mảnh. Một tế bào cho thấy các thanh thành cặp lỏng lẻo, một tế bào cho thấy một hàng chặt ngang qua giữa, một tế bào cho thấy hai nhóm đang tách, và một tế bào cho thấy hai nhóm gần như đã tách hẳn."}
+Các tế bào đang phân chia của phổi sa giông, mỗi tế bào bắt gặp ở một kì khác nhau. Hãy gọi tên kì của mỗi cái theo quy tắc: thành cặp và lỏng là kì đầu, một hàng duy nhất là kì giữa, hai nhóm đang chuyển động là kì sau. Đây là các hình vẽ, không phải ảnh chụp.
 :::
 
 ::: example ex:name-the-stage (Gọi tên kì)

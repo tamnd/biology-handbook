@@ -3,7 +3,7 @@ title: What fills a cell
 ---
 
 ::: figure fig:c1-04-opening {fig=c1-04-opening width=1 alt="A square window into the cytoplasm of a bacterium, drawn to scale at a magnification of about one million. Large machines crowd the space: ribosomes as clusters of two lumps, long thin strands of messenger RNA, folded balls of protein of many sizes, and a tangle of DNA at one edge. The gaps between them are small and filled with tiny dots, the water and the ions. A bar marks 100 nanometres."}
-A window into the cytoplasm of *Escherichia coli*, drawn to scale after Goodsell [@goodsell1991]. Every large shape is a real kind of molecule, in about its real number. Find the gaps: they are narrow, and water fills them. This is not a bag of water.
+A window into the cytoplasm of *Escherichia coli*, drawn to scale after Goodsell [@goodsell1991]. Every large shape is a real kind of molecule at its real size. A slab under this window, \qty{10}{nm} deep, holds about 300 proteins and 2 ribosomes. Fewer proteins are drawn here, so that none hides another. Find the gaps: they are narrow, and water fills them. This is not a bag of water.
 :::
 
 Hold a cell up to the light and it looks like a drop of water, because most of it is water. So a fair first guess is that a cell is a tiny bag of water with a few things dissolved in it, the way sugar dissolves in tea. That guess is half right and half wrong, and the wrong half is the interesting one.

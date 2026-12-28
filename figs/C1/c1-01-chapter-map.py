@@ -3,6 +3,7 @@
 your own. Not to scale.
 """
 
+from _c1_kit import inches, lines
 from _c1_01 import CODE, w  # noqa: F401
 from bhb.figlib import figure, tint
 
@@ -41,28 +42,33 @@ def drop(c, x, y, color="ink"):
 
 
 STOPS = [
-    (1.0, 0.0, box_icon, "1665", ["The cork", "and the word"]),
-    (3.0, 0.0, lens_microscope, "1677", ["The little", "animals"]),
-    (5.0, 0.0, dividing, "1838 to 1858", ["Every cell", "from a cell"]),
-    (7.0, 0.0, blur_dots, "1873", ["Why the", "light stops"]),
-    (9.0, 0.0, beam, "1931", ["Seeing the", "very small"]),
-    (11.0, -1.7, drop, "today", ["A first", "look"]),
+    (box_icon, "1665", "The cork\\\\and the\\\\word"),
+    (lens_microscope, "1677", "The little\\\\animals"),
+    (dividing, "1838 to 1858", "Every cell\\\\from\\\\a cell"),
+    (blur_dots, "1873", "Why the\\\\light stops"),
+    (beam, "1931", "Seeing the\\\\very small"),
+    (drop, "today", "A first\\\\look"),
 ]
 
 
-@figure("c1-01-chapter-map", size=(w(0.9), 2.3), aspect="auto",
-        alt="A path with six stops, left to right, each with a year and a small icon. The cork and the word, 1665, a"
+@figure("c1-01-chapter-map", size=(w(0.9), 2.0), alt="A path with six stops, left to right, each with a year and a small icon. The cork and the word, 1665, a"
             " box pattern. The little animals, 1677, a single-lens microscope. Every cell from a cell, 1838 to 1858,"
             " two cells. Why the light stops, 1873, two blurred dots. Seeing the very small, 1931, an electron beam."
             " A first look, today, a drop of water, hung a little below the line.")
 def chapter_map(c):
-    c.path([(0.4, 0), (9.7, 0)], color="muted", width=1.2, arrow="->")
-    c.path([(9.0, 0), (9.9, 0), (10.6, -1.7), (11.5, -1.7)], color="muted", width=1.2, arrow="->", smooth=True)
-    for x, y, icon, year, title in STOPS:
-        accent = year == "today"
-        c.point((x, y), color="accent" if accent else "ink", r=2.2)
-        icon(c, x, y + 0.95, "accent") if accent else icon(c, x, y + 0.95)
-        c.text((x, y + 0.42), year, pos="above", size="footnotesize",
-               color="accent" if accent else "mutedtext")
-        for k, line in enumerate(title):
-            c.text((x, y - 0.42 - 0.42 * k), line, pos="below", size="footnotesize")
+    inches(c, w(0.9), 2.0)
+    y = 0.85
+    xs = [0.4 + 0.765 * k for k in range(6)]
+    end = xs[-1]
+    c.path([(0.05, y), (end - 0.12, y), (end - 0.035, y - 0.035), (end, y - 0.12), (end, y - 0.33)], color="muted",
+           width=1.2, arrow="->")
+    for x, (icon, year, title) in zip(xs, STOPS, strict=True):
+        last = year == "today"
+        py = y - 0.38 if last else y
+        c.point((x, py), color="accent" if last else "ink", r=2.2)
+        if last:
+            icon(c, x, y + 0.6, "accent")
+        else:
+            icon(c, x, y + 0.6)
+        c.text((x, y + 0.08), year, pos="above", color="accent" if last else "mutedtext")
+        lines(c, (x, py - 0.08), title, pos="below")

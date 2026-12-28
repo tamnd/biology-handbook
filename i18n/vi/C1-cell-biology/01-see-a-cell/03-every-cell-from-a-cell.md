@@ -1,7 +1,7 @@
 ---
 title: Mọi tế bào từ một tế bào
 source: content/C1-cell-biology/01-see-a-cell/03-every-cell-from-a-cell.md
-source_hash: 84cfe1ba
+source_hash: dd06cfda
 translator: agent:vi-c1-01
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Giờ ta có thể phát biểu trọn ý tưởng. Ba khẳng định cùng nha
 Hai phần đầu đến từ công trình của Schleiden và Schwann năm 1838 và 1839; phần thứ ba đến từ Virchow vào thập niên 1850 [@mazzarello1999].
 :::
 
-::: figure fig:c1-01-cell-theory-timeline {fig=c1-01-cell-theory-timeline width=0.95 alt="Một đường năm tháng từ 1660 đến 1860 với sáu dấu mốc, mỗi mốc một biểu tượng nhỏ. 1665 Hooke đặt tên cho tế bào. 1677 những con vật nhỏ của Leeuwenhoek. 1831 Brown mô tả nhân. 1838 Schleiden, thực vật được làm từ tế bào. 1839 Schwann, động vật cũng vậy. 1855 đến 1858 Virchow, mọi tế bào từ một tế bào."}
+::: figure fig:c1-01-cell-theory-timeline {fig=c1-01-cell-theory-timeline width=0.95 alt="Một đường năm tháng từ 1660 đến 1860 với sáu dấu mốc. 1665 Hooke đặt tên cho tế bào. 1677 những con vật nhỏ của Leeuwenhoek. 1831 Brown mô tả nhân. 1838 Schleiden, thực vật được làm từ tế bào. 1839 Schwann, động vật cũng vậy. 1855 đến 1858 Virchow, mọi tế bào từ một tế bào."}
 Học thuyết tế bào mất gần hai trăm năm. Các phần đến theo một thứ tự: trước là cái tên và lần nhìn thấy đầu tiên, rồi cái nhân bên trong, rồi sự hợp nhất giữa thực vật và động vật, và cuối cùng, khó nhất, là quy tắc rằng tế bào chỉ đến từ tế bào.
 :::
 

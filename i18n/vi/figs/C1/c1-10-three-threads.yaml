@@ -1,5 +1,9 @@
 # C1, Chapter 10, fig:three-threads. Vietnamese labels.
-'actin': 'actin'
-'intermediate': 'trung gian'
-'microtubule': 'vi ống'
-'13 rows': '13 hàng'
+"15 nm": "15 nm"
+"actin": "vi sợi actin"
+"intermediate": "sợi trung gian"
+"microtubule": "vi ống"
+"7 nm": "7 nm"
+"10 nm": "10 nm"
+"25 nm": "25 nm"
+"end on:\\\\13 rows": "nhìn từ đầu:\\\\13 hàng"

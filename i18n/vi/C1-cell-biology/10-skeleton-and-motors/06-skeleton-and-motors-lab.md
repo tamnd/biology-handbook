@@ -1,7 +1,7 @@
 ---
 title: Tự mình quan sát
 source: content/C1-cell-biology/10-skeleton-and-motors/06-skeleton-and-motors-lab.md
-source_hash: a0c15cff
+source_hash: 24ea1e68
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Người lớn xử lí mọi nước nóng. Lá kính và lam kính có thể v
 
 @fig:c1-10-lab-streaming cho thấy điều cần mong đợi, và bảng chứa một kết quả mô phỏng.
 
-::: figure fig:c1-10-lab-streaming {fig=c1-10-lab-streaming width=0.8 alt="Một tế bào cây rong nhìn từ trên xuống: một thành lục lạp xanh chạy vòng quanh bên trong, với các mũi tên cho thấy các đĩa trôi thành một vòng, lên một bên và xuống bên kia. Bên cạnh, một đồ thị vẽ quãng đường một đĩa đã đi theo thời gian thành một đường thẳng, nên tốc độ là đều đặn. Độ dốc được ghi là khoảng 4 micrômét mỗi giây."}
+::: figure fig:c1-10-lab-streaming {fig=c1-10-lab-streaming width=0.85 alt="Một tế bào cây rong nhìn từ trên xuống: một thành lục lạp xanh chạy vòng quanh bên trong, với các mũi tên cho thấy các đĩa trôi thành một vòng, lên một bên và xuống bên kia. Bên cạnh, một đồ thị vẽ quãng đường một đĩa đã đi theo thời gian thành một đường thẳng, nên tốc độ là đều đặn. Độ dốc được ghi là khoảng 4 micrômét mỗi giây."}
 Dòng chảy mô phỏng trong một tế bào cây rong. Các đĩa đi vòng quanh thành một vòng. Quãng đường một đĩa đi được tăng theo đường thẳng với thời gian, nên dòng chảy có tốc độ đều đặn, ở đây khoảng \qty{4}{\micro m/s}. Một bước đi ngẫu nhiên sẽ không cho một đường thẳng.
 :::
 
@@ -56,7 +56,7 @@ Dòng chảy mô phỏng trong một tế bào cây rong. Các đĩa đi vòng q
 | Lá ấm, trong ánh sáng | 4,1 | 3,6 | 4,8 | 3,9 | 4,2 | 4,1 | 0,4 |
 | Lá tối hoặc chết | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 | 0,0 | 0,1 |
 
-Bây giờ hãy đọc con số của bạn đối chiếu với chương này. Đĩa chuyển động theo một đường thẳng với tốc độ đều đặn, không theo con đường ngoằn ngoèo của một bước đi ngẫu nhiên. Nó được mang đi, chứ không lang thang. Và tốc độ, vài micrômét mỗi giây, gần với tốc độ của một *kinesin* đơn lẻ dọc theo đường ray của nó, khoảng \qty{1}{\micro m/s} [@maday2014]. Đó không phải tình cờ: cùng một loại động cơ, *myosin* đi trên *actin*, điều khiển dòng chảy mà bạn đang quan sát. Bạn đang nhìn thấy, qua một chiếc điện thoại, tổng của hàng triệu bước \qty{8}{nm}.
+Bây giờ hãy đọc con số của bạn đối chiếu với chương này. Đĩa chuyển động theo một đường thẳng với tốc độ đều đặn, không theo con đường ngoằn ngoèo của một bước đi ngẫu nhiên. Nó được mang đi, chứ không lang thang. Và tốc độ, vài micrômét mỗi giây, gần với tốc độ của một *kinesin* đơn lẻ dọc theo đường ray của nó, khoảng \qty{1}{\micro m/s} [@maday2014]. Động cơ ở đây là một loại khác: *myosin*, đi trên *actin*, điều khiển dòng chảy mà bạn đang quan sát. Nhưng nó cũng là một động cơ bước. Bạn đang nhìn thấy, qua một chiếc điện thoại, tổng của hàng triệu bước, mỗi bước dài vài nanômét.
 
 ::: check chk:c1-10-straight-line
 Trong đồ thị của @fig:c1-10-lab-streaming quãng đường tăng theo một đường thẳng với thời gian. Vì sao điều này cho thấy đĩa được một dòng chảy mang đi chứ không phải lang thang ngẫu nhiên? Đồ thị cho một bước đi ngẫu nhiên trông sẽ ra sao?

@@ -2,7 +2,8 @@
 
 import numpy as np
 
-from bhb.figlib import WIDE, figure
+from _c1_kit import inches
+from bhb.figlib import figure
 from bhb.figlib import bio
 
 from _c1_02 import CODE  # noqa: F401
@@ -28,19 +29,20 @@ def cube(c, origin, edge, n):
             c.segment(p + b * i, p + a * n + b * i, color="light", width=0.4)
 
 
-@figure("c1-02-two-ways-to-build", size=(WIDE, 2.0),
+@figure("c1-02-two-ways-to-build", size=(4.0, 2.55),
         alt="A small block of 8 cells stands on the left. Two arrows lead to two large blocks of the same "
             "size. The upper block has 8 large cells. The lower block has 64 cells of the first size, and a "
             "tick mark stands beside it.")
 def two_ways_to_build(c):
-    cube(c, (0, 1.4), 1.0, 2)
-    c.text((0.75, 1.3), "8 cells", pos="below")
-    c.arrow((2.2, 2.4), (3.4, 3.1), color="muted", width=0.8)
-    c.arrow((2.2, 1.6), (3.4, 0.7), color="muted", width=0.8)
-    cube(c, (3.8, 3.0), 2.0, 2)             # twice the edge, 8 big cells
-    c.text((5.0, 2.9), "8 cells", pos="below")
-    cube(c, (3.8, 0.0), 2.0, 4)             # 64 cells of the first size
-    c.text((5.0, -0.1), "64 cells", pos="below")
-    tick = np.array([(6.9, 0.9), (7.15, 0.6), (7.7, 1.4)])
-    c.path(tick, color="accent", width=1.6)      # the way that keeps the cells small
-    bio.not_to_scale(c, (4.0, 3.9))
+    inches(c, 4.0, 2.55)
+    e = 0.4
+    cube(c, (0.25, 0.95), e, 2)
+    c.text((0.53, 0.93), "8 cells", pos="below")
+    cube(c, (1.75, 1.3), 2 * e, 2)             # twice the edge, 8 big cells
+    cube(c, (1.75, 0.04), 2 * e, 4)            # 64 cells of the first size
+    c.arrow((1.0, 1.35), (1.62, 1.65), color="muted", width=1.0)
+    c.arrow((1.0, 1.0), (1.62, 0.7), color="muted", width=1.0)
+    c.text((2.98, 1.82), "8 cells", pos="right")
+    c.text((2.98, 0.56), "64 cells", pos="right")
+    c.path([(3.62, 0.55), (3.68, 0.48), (3.82, 0.7)], color="accent", width=1.6)      # the way of mammals
+    bio.not_to_scale(c, (0.53, 0.28))

@@ -6,47 +6,57 @@ scale."""
 
 import numpy as np
 
+from _c1_kit import inches
 from bhb.figlib import figure, tint
+from bhb.figlib.bio import shape
+from _c1_07 import HISTONE, SKIN, sieve
 
-from _c1_07 import HISTONE, SKIN
 
 CODE = "C1"
 
 
-@figure("c1-07-pore-cutaway", size=(4.25, 2.5), panels=2,
-        alt="Two views of a nuclear pore. Face on, eight blocks sit in a ring around a central opening. Cut through, "
+@figure("c1-07-pore-cutaway", size=(4.55, 2.45), alt="Two views of a nuclear pore. Face on, eight blocks sit in a ring around a central opening. Cut through, "
             "the pore spans the two membranes of the envelope, with fibrils reaching into the cytoplasm above and a "
             "basket hanging into the nucleus below, and the central channel filled with a tangle, the sieve.")
-def pore_cutaway(a, b):
-    # Left: the pore seen face on from the cytoplasm, eight blocks round a central opening.
-    a.circle((0, 0), 2.1, color="muted", width=0.7, dash="dashed")
+def pore_cutaway(c):
+    inches(c, 4.55, 2.45)
+    # Left: face on, from the cytoplasm: eight blocks round the opening.
+    at = np.array([0.85, 1.25])
+    c.circle(at, 0.78, fill=tint(SKIN, 0.86), color=SKIN, width=1.4)
+    c.circle(at, 0.7, fill="white", color=None)
     for k in range(8):
-        ang = np.pi / 2 + k * np.pi / 4
-        cx, cy = 1.5 * np.cos(ang), 1.5 * np.sin(ang)
-        a.circle((cx, cy), 0.42, fill=tint(HISTONE, 0.5), color=HISTONE, width=0.9)
-    a.circle((0, 0), 0.7, fill="white", color="muted", width=0.8)
-    a.text((0, -2.7), "a ring of eight", pos="below")
-
-    # Right: the pore cut through, spanning both membranes.
-    out, inn = 0.75, -0.75
-    for y in (out, inn):
-        b.segment((-2.6, y), (-0.8, y), color=SKIN, width=3.0)
-        b.segment((0.8, y), (2.6, y), color=SKIN, width=3.0)
-    # the two necks of the pore joining the membranes round the channel
-    for sx in (-1, 1):
-        b.spline([(sx * 0.8, out + 0.1), (sx * 1.0, 0), (sx * 0.8, inn - 0.1)],
-                 fill=tint(HISTONE, 0.5), color=HISTONE, width=1.0, closed=False)
-        b.segment((sx * 0.8, out + 0.1), (sx * 0.8, inn - 0.1), color=HISTONE, width=2.6)
-    # the sieve: a hatched tangle filling the central channel
-    for t in np.linspace(-0.6, 0.6, 7):
-        b.segment((t, inn), (t + 0.3, out), color="muted", width=0.6)
-        b.segment((t + 0.3, inn), (t, out), color="muted", width=0.6)
-    # fibrils reaching up into the cytoplasm, a basket hanging into the nucleus
-    for sx in (-0.6, 0.0, 0.6):
-        b.polyline([(sx, out), (sx * 1.3, out + 0.7), (sx * 1.1, out + 1.2)], color=HISTONE, width=0.9)
-    b.spline([(-0.7, inn), (-0.5, inn - 1.1), (0, inn - 1.3)], color=HISTONE, width=0.9)
-    b.spline([(0.7, inn), (0.5, inn - 1.1), (0, inn - 1.3)], color=HISTONE, width=0.9)
-    b.segment((-0.45, inn - 0.55), (0.45, inn - 0.55), color=HISTONE, width=0.7)
-    b.text((0, out + 1.6), "cytoplasm", pos="above", color="muted", size="footnotesize")
-    b.text((0, inn - 2.0), "nucleus", pos="below", color="muted", size="footnotesize")
-    b.text((2.2, 0.0), "the sieve", pos="right")
+        d = np.radians(22.5 + 45 * k)
+        block = shape.place(shape.blob(0.155, 0.185, rough=0.04, rs=shape.rng("block"), power=2.6),
+                            at + 0.5 * np.array([np.cos(d), np.sin(d)]), 22.5 + 45 * k)
+        c.polygon(block, fill=tint(HISTONE, 0.55), color=HISTONE, width=0.9)
+    ring = shape.place(shape.blob(0.27, 0.27, rough=0), at)
+    for seed in (1, 2):
+        c.polyline(shape.thread(ring, np.random.RandomState(seed), 1.6, 0.03, turn=0.7), color=HISTONE, width=0.5)
+    c.text((at[0], 0.2), "a ring of eight", pos="center")
+    # Right: cut through. The two membranes go over into each other at the pore.
+    x, y0, y1, w = 3.0, 1.1, 1.42, 0.36
+    c.view(0, 4.43, 0, 2.33)
+    for s in (-1, 1):
+        t = np.radians(np.linspace(-90, 90, 24))
+        r = (y1 - y0) / 2
+        end = np.stack([x + s * (w + r - r * np.cos(t)), y0 + r + r * np.sin(t)], axis=1)
+        line = np.vstack([[(x + s * 1.02, y0)], end, [(x + s * 1.02, y1)]])
+        c.polygon(line, fill=tint(SKIN, 0.86), color=None)
+        c.polyline(line, color=SKIN, width=1.8)
+        c.rounded_rect(x + s * 0.32 - 0.09, y0 - 0.07, x + s * 0.32 + 0.09, y1 + 0.07, 0.06, fill=tint(HISTONE, 0.55),
+                       color=HISTONE, width=0.9)
+        # Fibrils above, the staves of the basket below.
+        for a, b in ((0.36, 0.44), (0.26, 0.2)):
+            c.spline([(x + s * a, y1 + 0.07), (x + s * (a + 0.05), y1 + 0.24), (x + s * b, y1 + 0.42)], color=HISTONE,
+                     width=1.4)
+        c.spline([(x + s * 0.36, y0 - 0.07), (x + s * 0.34, y0 - 0.28), (x + s * 0.17, y0 - 0.5)], color=HISTONE, width=1.4)
+        c.spline([(x + s * 0.24, y0 - 0.07), (x + s * 0.17, y0 - 0.28), (x + s * 0.07, y0 - 0.5)], color=HISTONE, width=1.4)
+    c.segment((x - 0.2, y0 - 0.5), (x + 0.2, y0 - 0.5), color=HISTONE, width=2.4)
+    c.segment((x - 0.3, y0 - 0.26), (x + 0.3, y0 - 0.26), color=HISTONE, width=0.8)
+    sieve(c, x - 0.23, x + 0.23, y0 - 0.02, y1 + 0.02, n=11)
+    c.text((x, 2.22), "cytoplasm", pos="center", color="muted")
+    c.text((x, 0.2), "nucleus", pos="center", color="muted")
+    c.text((x + 0.56, y1 + 0.38), "fibrils", pos="right", gap=0)
+    c.text((x + 0.56, y0 - 0.32), "basket", pos="right", gap=0)
+    c.segment((x + 0.1, y1 - 0.14), (x - 0.62, y1 + 0.38), color="muted", width=0.6)
+    c.text((x - 0.64, y1 + 0.38), "the sieve", pos="left", gap=0)

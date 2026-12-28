@@ -34,7 +34,7 @@ How many mitochondria does a cell hold? The honest answer is that it changes wit
 *Open.* The study is of the mouse liver. Other organs and other species may change in other ways.
 :::
 
-::: figure fig:mito-in-cell {fig=c1-09-mito-in-cell width=0.9 alt="Two liver cells side by side at the same scale, each a rounded box with a large nucleus. The left cell, labelled fed, is filled with about thirty small separate mitochondria drawn as short rods. The right cell, labelled fasted, holds about a dozen larger mitochondria, some of them long and joined. A note says the real counts are about 2,500 and about 1,000; the drawing shows the pattern, not every body."}
+::: figure fig:mito-in-cell {fig=c1-09-mito-in-cell width=0.9 alt="Two liver cells side by side at the same scale, each a rounded box with a large nucleus. The left cell, labelled fed, is filled with about thirty small separate mitochondria drawn as short rods. The right cell, labelled fasted, holds about a dozen larger mitochondria, some of them long and joined. Below stand the real counts, about 2,500 to 3,000 and about 1,000, and the mean volumes; the drawing shows the pattern, not every body."}
 A fed liver cell and a fasted one, from @ev:count-mitochondria. Feeding gives many small mitochondria; a day without food gives fewer, larger ones. The drawing shows the pattern, not the true count.
 :::
 

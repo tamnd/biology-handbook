@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/C1-cell-biology/09-power-stations/exercises.md
-source_hash: 2e757eb4
+source_hash: a15ee551
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -84,7 +84,7 @@ Trong @lab:yeast-balloon chai ấm thắng cả chai lạnh lẫn chai nóng. H�
 3. Một bạn học thêm \qty{20}{g} đường và chờ đợi gấp mười lần khí của \qty{2}{g}. Phần đi ngang nói gì về phỏng đoán này?
 :::
 
-::: figure fig:exr-yeast-sugar {fig=c1-09-exr-yeast-sugar width=0.65 alt="Một biểu đồ với đường thêm vào theo gam ở trục ngang, từ 0 đến 20, và khí trong một giờ theo centimet bề rộng quả bóng ở trục dọc, từ 0 đến 12. Một đường cong đi lên dốc từ không, cong lại gần 8 gam, và chạy ngang ở khoảng 11 centimet quá đó."}
+::: figure fig:exr-yeast-sugar {fig=c1-09-exr-yeast-sugar width=0.7 alt="Một biểu đồ với đường thêm vào theo gam ở trục ngang, từ 0 đến 20, và khí trong một giờ theo centimet bề rộng quả bóng ở trục dọc, từ 0 đến 12. Một đường cong đi lên dốc từ không, cong lại gần 8 gam, và chạy ngang ở khoảng 11 centimet quá đó."}
 Khí từ một chai nấm men ấm trong một giờ, theo lượng đường thêm vào, cho @exr:read-the-gas. Các con số mô phỏng.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Vi khuẩn từng tự do
 source: content/C1-cell-biology/09-power-stations/04-once-free-bacteria.md
-source_hash: b50bb767
+source_hash: 45545e34
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ Nay đến phần lạ lùng. Một ty thể và một lục lạp không cư x�
 
 *Dấu hiệu thứ nhất: DNA riêng của nó.* Phần lớn DNA của một tế bào được giữ trong nhân. Vậy mà một ty thể mang một vòng DNA nhỏ của riêng nó, bên trong *matrix* của nó, và một lục lạp cũng vậy, trong *stroma* của nó. Một vi khuẩn tự do giữ DNA của nó dưới dạng một vòng, không phải dưới dạng các sợi dài của nhân, và các vòng này cũng là vòng. Vòng DNA ty thể của người đã được đọc đầy đủ vào năm 1981: nó dài \qty{16569}{bp} và chứa 37 gene [@anderson1981]. Vòng lục lạp của cây thuốc lá, đọc năm 1986, lớn hơn, \qty{155844}{bp} [@shinozaki1986]. Không một công cụ nào mà tế bào chỉ dựng nên lại mang gene của riêng nó.
 
-::: figure fig:mtdna-ring {fig=c1-09-mtdna-ring width=0.8 alt="Hai vòng DNA cạnh nhau cùng một thang tỷ lệ. Vòng bên trái nhỏ và ghi nhãn ty thể người, 16,569 cặp base, 37 gene; các gene của nó vẽ thành 37 khối màu quanh vòng. Vòng bên phải lớn hơn khoảng chín lần và ghi nhãn lục lạp cây thuốc lá, 155,844 cặp base. Một ghi chú nói một vi khuẩn tự do giữ DNA của nó dưới dạng một vòng như thế này, còn nhân giữ các sợi dài."}
-Các vòng DNA của một ty thể người và một lục lạp cây thuốc lá, cùng một thang tỷ lệ. Cả hai đều là vòng, như trong một vi khuẩn, chứ không phải các sợi như trong nhân.
+::: figure fig:mtdna-ring {fig=c1-09-mtdna-ring width=0.8 alt="Hai vòng DNA cạnh nhau cùng một thang tỉ lệ. Vòng bên trái nhỏ và ghi nhãn ty thể người, 16,569 cặp base, 37 gene; một bản phóng to bên trên vẽ các gene của nó thành 37 khối màu quanh vòng. Vòng bên phải lớn hơn khoảng chín lần và ghi nhãn lục lạp cây thuốc lá, 155,844 cặp base. Một ghi chú nói một vi khuẩn tự do giữ DNA của nó dưới dạng một vòng như thế này, còn nhân giữ các sợi dài."}
+Các vòng DNA của một ty thể người và một lục lạp cây thuốc lá, cùng một thang tỉ lệ. Cả hai đều là vòng, như trong một vi khuẩn, chứ không phải các sợi như trong nhân.
 :::
 
 *Dấu hiệu thứ hai: một lớp màng đôi.* Bạn đã gặp hai màng của mỗi trạm ở @sec:the-mitochondrion và @sec:the-chloroplast. Ý tưởng nội cộng sinh làm cho chúng có nghĩa rõ ràng. Khi một tế bào lớn nuốt một tế bào nhỏ, nó bọc tế bào nhỏ trong một mẩu màng của chính nó. Vậy vi khuẩn bị nuốt rốt cuộc có hai lớp màng: màng của chính nó, nay là màng trong, và màng của chủ, nay là màng ngoài. Màng trong, nơi các cỗ máy ATP ngồi, là lớp màng vi khuẩn cũ. Màng ngoài đến từ chủ.
 
-::: figure fig:endosymbiont-story {fig=c1-09-endosymbiont-story width=0.95 alt="Hai hàng, mỗi hàng có ba khung. Hàng trên: một tế bào lớn gặp một vi khuẩn nhỏ hình que; tế bào lớn bọc vi khuẩn trong một túi màng của chính nó; vi khuẩn nay ngồi bên trong với hai lớp màng và trở thành một ty thể. Hàng dưới: một tế bào đã có một ty thể gặp một cyanobacterium xanh, một vi khuẩn quang hợp; nó bọc vi khuẩn này theo cùng cách; vi khuẩn xanh trở thành một lục lạp. Mỗi thân cuối giữ một vòng DNA nhỏ bên trong."}
+::: figure fig:endosymbiont-story {fig=c1-09-endosymbiont-story width=1 alt="Hai hàng, mỗi hàng có ba khung. Hàng trên: một tế bào lớn gặp một vi khuẩn nhỏ hình que; tế bào lớn bọc vi khuẩn trong một túi màng của chính nó; vi khuẩn nay ngồi bên trong với hai lớp màng và trở thành một ty thể. Hàng dưới: một tế bào đã có một ty thể gặp một cyanobacterium xanh, một vi khuẩn quang hợp; nó bọc vi khuẩn này theo cùng cách; vi khuẩn xanh trở thành một lục lạp. Mỗi thân cuối giữ một vòng DNA nhỏ bên trong."}
 Hai lớp màng sinh ra ra sao. Một tế bào chủ bọc một vi khuẩn trong màng của chính nó, nên người thuê trọ giữ hai lớp màng. Một ty thể đến từ một vi khuẩn đốt thức ăn; một lục lạp từ một vi khuẩn bắt ánh sáng.
 :::
 

@@ -4,9 +4,10 @@ are the simulated indices of the chapter table, so the caption is marked simulat
 
 import numpy as np
 
-from bhb.figlib import figure, physics as ph, tint
-
+from _c1_kit import plot_in
+from bhb.figlib import figure, tint
 from _c1_13 import FOLLOW
+
 
 CODE = "C1"
 
@@ -18,38 +19,22 @@ assert abs(np.mean(INDEX) - MEAN) < 5e-4
 assert abs(T_M / MEAN - 18.9) < 0.3     # T = t_M / f gives about 19 h
 
 
-@figure("c1-13-lab-mitotic-index", size=(4.25, 2.4), aspect="auto",
-        alt="Left, a bar chart of the mitotic index of five onion root tips, each between about 0.09 and 0.12, with a "
+@figure("c1-13-lab-mitotic-index", size=(4.28, 2.4), alt="Left, a bar chart of the mitotic index of five onion root tips, each between about 0.09 and 0.12, with a "
             "dashed line at the mean of 0.106 carrying a small error bar for its standard error. A single low bar at "
             "about 0.01, set apart and labelled control, comes from higher up the root. Right, the formula T equals t "
             "sub M over f, with t sub M of 2 hours and f of 0.106, giving T of about 19 hours.")
 def lab_mitotic_index(c):
-    f = ph.Frame(c, (0, 7.4), (0, 0.14), box=(0, 0, 4.4, 2.6))
-    f.axes("", r"\text{mitotic index}", "", "", xticks=[], yticks=[0, 0.05, 0.10], over=(0.3, 0.2))
-
-    bw = 0.5
-    for i, v in enumerate(INDEX):
-        cx = 0.8 + i * 0.72
-        p0, p1 = f(cx - bw / 2, 0), f(cx + bw / 2, v)
-        c.path([(p0[0], p0[1]), (p1[0], p0[1]), (p1[0], p1[1]), (p0[0], p1[1])],
-               color="muted", width=1.0, closed=True, fill=tint("muted", 0.55))
-    c.text((f(2.6, 0)[0], f(2.6, 0)[1] - 0.1), "five tips", pos="below", color="muted", size="footnotesize")
-
-    # the control bar, set apart
-    cx = 5.1
-    p0, p1 = f(cx - bw / 2, 0), f(cx + bw / 2, CONTROL)
-    c.path([(p0[0], p0[1]), (p1[0], p0[1]), (p1[0], p1[1]), (p0[0], p1[1])],
-           color="muted", width=1.0, closed=True, fill=tint("muted", 0.55))
-    c.text((f(cx, 0)[0], f(cx, 0)[1] - 0.1), "control", pos="below", color="muted", size="footnotesize")
-
-    # the mean and its standard error, in the accent
-    ml, mr = f(0.4, MEAN), f(4.5, MEAN)
-    c.segment((ml[0], ml[1]), (mr[0], mr[1]), color=FOLLOW, width=1.2, dash="dashed")
-    f.errorbars([4.5], [MEAN], yerr=[SE], color=FOLLOW)
-    c.text((mr[0] + 0.05, mr[1]), "mean 0.106", pos="right", color=FOLLOW, size="footnotesize")
-
-    # the formula, on the right (drawing units: the chart box ends at x = 4.4, y = 2.6)
-    c.label((5.0, 2.15), r"T = \dfrac{t_M}{f}", pos="right", color="ink")
-    c.label((5.0, 1.35), r"t_M = 2\ \mathrm{h}", pos="right", color="muted", size="footnotesize")
-    c.label((5.0, 0.95), r"f = 0.106", pos="right", color="muted", size="footnotesize")
-    c.label((5.0, 0.4), r"T \approx 19\ \mathrm{h}", pos="right", color=FOLLOW)
+    f = plot_in(c, 4.28, 2.4, (0, 7.0), (0, 0.15), y="mitotic index", left=0.42, foot=0.42, right=1.2, xticks=[],
+                yticks=[0, 0.05, 0.1, 0.15])
+    for x, v in [(0.8 + 0.85 * i, v) for i, v in enumerate(INDEX)] + [(6.2, CONTROL)]:
+        c.polygon([f(x - 0.3, 0), f(x + 0.3, 0), f(x + 0.3, v), f(x - 0.3, v)], fill=tint("muted", 0.6), color="muted", width=1.0)
+    y = f(0, 0)[1]
+    c.text((f(2.5, 0)[0], y), "five tips", pos="below", gap=4)
+    c.text((f(6.2, 0)[0], y), "control", pos="below", gap=4)
+    c.segment(f(0.3, MEAN), f(5.2, MEAN), color=FOLLOW, width=1.2, dash="dashed")
+    f.errorbars([5.2], [MEAN], yerr=[SE], color=FOLLOW)
+    c.text(f(5.45, 0.13), "mean 0.106", pos="center", color=FOLLOW)
+    c.label((3.3, 1.75), r"T = \dfrac{t_M}{f}", pos="right", color="ink")
+    c.label((3.3, 1.25), r"t_M = 2\ \mathrm{h}", pos="right", color="ink")
+    c.label((3.3, 0.95), r"f = 0.106", pos="right", color="ink")
+    c.label((3.3, 0.6), r"T \approx 19\ \mathrm{h}", pos="right", color=FOLLOW)

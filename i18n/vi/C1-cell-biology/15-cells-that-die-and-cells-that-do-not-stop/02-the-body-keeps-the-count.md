@@ -1,7 +1,7 @@
 ---
 title: Cơ thể giữ nguyên số đếm
 source: content/C1-cell-biology/15-cells-that-die-and-cells-that-do-not-stop/02-the-body-keeps-the-count.md
-source_hash: 09e2902d
+source_hash: d1f85779
 translator: agent:vi-c1-15
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Phần đóng góp vào sự thay mới tế bào hằng ngày của cơ thể, 
 
 Hồng cầu và lớp lót ruột cho thấy quy luật rõ. Một hồng cầu sống khoảng bốn tháng, không mang nhân, và không thể tự sửa, nên tuỷ phải thay nó. Lớp lót ruột được tái sinh mỗi vài ngày: các tế bào mới được tạo ở đáy mỗi hố nhỏ, leo lên bề mặt, và rụng đi ở đỉnh, như trong @fig:gut-renewal. Trong cả hai trường hợp, một mô ổn định là một dòng sông, không phải một cái ao. Dòng nước, tức các tế bào, chảy qua, trong khi hình dạng ở lại.
 
-::: figure fig:gut-renewal {fig=c1-15-gut-renewal width=0.8 alt="Một lát cắt qua một nếp gấp hình ngón tay của lớp lót ruột. Các tế bào mới được sinh ở một hố tại đáy, vẽ đang phân chia. Các mũi tên đưa chúng lên dọc theo thành của nếp gấp. Ở đỉnh, các tế bào già tròn lại, trải qua apoptosis, và rơi xuống vào ruột. Một chú thích ghi rằng chuyến đi mất vài ngày."}
+::: figure fig:gut-renewal {fig=c1-15-gut-renewal width=0.8 alt="Một lát cắt qua một nếp gấp hình ngón tay của lớp lót ruột. Lớp lót là một lớp tế bào. Các tế bào mới được sinh ở các hố tại đáy, vẽ đang phân chia. Các mũi tên đưa chúng lên dọc theo hai bên của nếp gấp. Ở đỉnh, các tế bào già tròn lại, trải qua apoptosis, và rơi xuống vào ruột. Một chú thích ghi rằng chuyến đi mất vài ngày."}
 Lớp lót ruột như một dòng sông tế bào. Các tế bào được sinh ở đáy, đi lên trong vài ngày, và chết bằng apoptosis rồi rụng xuống ở đỉnh. Nếp gấp giữ hình dạng của nó trong khi mọi tế bào trong nó được thay.
 :::
 

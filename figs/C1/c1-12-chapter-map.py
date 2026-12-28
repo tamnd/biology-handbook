@@ -3,67 +3,48 @@ receptor in the skin, the relay inside with a branch for cyclic AMP and one for 
 below, the switch-off, returns from the response to the start. Section 5 stands beside a row of other cells and section
 6 beside a wrong idea, crossed out. A map, not to scale."""
 
-from bhb.figlib import figure
-from bhb.figlib import tint
+from _c1_kit import inches, lines
+from bhb.figlib import figure, tint
+from bhb.figlib.bio import shape
+from _c1_12 import CELL, MESSENGER, RECEPTOR, RESPONSE, SIGNAL, SKIN
 
-from _c1_12 import MESSENGER, RECEPTOR, RELAY_INK, RESPONSE, SIGNAL, SKIN
 
 CODE = "C1"
 
-HH = 0.62
 
-# Each stop: centre, label, colour, section number, half-width of its box.
-STOPS = (
-    ((1.7, 6.5), "signal molecule", SIGNAL, 1, 1.5),
-    ((5.0, 6.5), "receptor", RECEPTOR, 2, 1.1),
-    ((7.9, 6.5), "relay", RELAY_INK, 3, 1.0),
-    ((10.8, 6.5), "response", RESPONSE, 4, 1.1),
-)
-
-
-def box(c, cen, text, col, half):
-    c.rounded_rect(cen[0] - half, cen[1] - HH, cen[0] + half, cen[1] + HH, 0.22, color=col, width=1.2)
-    c.text(cen, text, pos="center", color=col, math=False)
-
-
-@figure("c1-12-chapter-map", size=(4.77, 3.0),
-        alt="A path of four stops drawn at one cell: signal molecule outside, receptor in the skin, relay inside with "
-            "two branches labelled cyclic AMP and calcium, and response. A dashed loop below, marked switch off, "
-            "returns from the response to the signal molecule. Section numbers 1 to 4 stand at the stops. Below, "
-            "section 5 marks a row of three other cells and section 6 marks a crossed-out wrong idea.")
+@figure("c1-12-chapter-map", size=(4.77, 2.9),
+        alt="A path with four stops in a row, with a small heart cell drawn around them. First stop, the signal"
+            " molecule outside the cell. Second stop, the receptor in the skin. Third stop, the relay inside the"
+            " cell, with a branch for cyclic AMP and one for calcium. Fourth stop, the response. A loop below the"
+            " path, marked switch off, returns from the response to the start. Section numbers 1 to 4 stand at the"
+            " stops, 5 beside a row of other cells, 6 beside the wrong ideas, marked with a cross.")
 def chapter_map(c):
-    # the cell: a skin wall at the left, the inside to its right
-    c.segment((3.0, 2.2), (3.0, 7.6), color=SKIN, width=2.2)
-    c.text((3.0, 7.9), "skin", pos="above", color=SKIN, math=False)
-
-    for cen, text, col, num, half in STOPS:
-        box(c, cen, text, col, half)
-        c.label((cen[0] - half + 0.1, cen[1] + HH - 0.06), str(num), pos="above right", color="accent",
-                size="footnotesize")
-
-    # the path along the top
-    for a, b in zip(STOPS, STOPS[1:]):
-        c.arrow((a[0][0] + a[4], a[0][1]), (b[0][0] - b[4], b[0][1]), color=RELAY_INK, width=1.1)
-
-    # the two branches under the relay
-    for dx, name, col in ((-0.9, "cyclic AMP", MESSENGER), (0.9, "calcium", MESSENGER)):
-        c.arrow((7.9, 6.5 - HH), (7.9 + dx, 5.1), color=col, width=0.9)
-        c.text((7.9 + dx, 4.9), name, pos="below", color=col, math=False)
-
-    # the switch-off loop, from the response back to the signal molecule
-    c.path([(10.8, 6.5 - HH), (10.8, 3.4), (1.7, 3.4), (1.7, 6.5 - HH)],
-           color="muted", dash="dashed", arrow="->")
-    c.text((6.1, 3.4), "switch off", pos="below", color="muted", math=False)
-
-    # 5: a row of other cells
-    for i in range(3):
-        c.circle((1.2 + i * 1.1, 1.0), 0.42, fill=tint(SKIN, 0.6), color=SKIN, width=1.0)
-    c.label((0.5, 1.7), "5", pos="above right", color="accent", size="footnotesize")
-    c.text((1.2, 0.2), "other cells", pos="below", color="muted", math=False)
-
-    # 6: a wrong idea, crossed out
-    c.rounded_rect(8.4, 0.5, 11.2, 1.5, 0.2, color="muted", width=1.0)
-    c.text((9.8, 1.0), "a wrong idea", pos="center", color="muted", math=False)
-    c.segment((8.4, 0.5), (11.2, 1.5), color="accent", width=1.4)
-    c.segment((8.4, 1.5), (11.2, 0.5), color="accent", width=1.4)
-    c.label((8.4, 1.7), "6", pos="above right", color="accent", size="footnotesize")
+    inches(c, 4.77, 2.9)
+    # One heart cell: the signal stands outside, the receptor in the skin, the rest inside.
+    c.rounded_rect(1.72, 1.0, 4.6, 2.62, 0.16, fill=CELL, color=SKIN, width=1.6)
+    y = 2.1
+    c.rounded_rect(0.03, y - 0.24, 0.95, y + 0.24, 0.07, color=SIGNAL, width=1.2)
+    lines(c, (0.49, y), r"signal\\molecule", color=SIGNAL)
+    for x, wide, words, col in ((1.72, 0.8, "receptor", RECEPTOR), (2.86, 0.72, "relay", "ink"), (3.99, 0.86, "response", RESPONSE)):
+        c.rounded_rect(x - wide / 2, y - 0.24, x + wide / 2, y + 0.24, 0.07, fill="white", color=col, width=1.2)
+        lines(c, (x, y), words, color=col)
+    for x, n in ((0.03, 1), (1.32, 2), (2.5, 3), (3.56, 4)):
+        c.text((x + 0.02, y + 0.24), str(n), pos="above right", color="accent", gap=1.5)
+    for a, b in ((0.95, 1.32), (2.12, 2.5), (3.22, 3.56)):
+        c.arrow((a + 0.02, y), (b - 0.02, y), color="ink")
+    for x, words in ((2.45, "cyclic AMP"), (3.3, "calcium")):
+        c.arrow((2.86 + (0.1 if x > 2.86 else -0.1), y - 0.26), (x + (0.0 if x > 2.86 else 0.05), 1.58), color=MESSENGER)
+        c.text((x, 1.56), words, pos="below", color=MESSENGER, gap=1)
+    c.path([(3.99, y - 0.26), (3.99, 0.8), (0.49, 0.8), (0.49, y - 0.27)], color="muted", dash="dashed", arrow="->")
+    c.text((1.1, 0.8), "switch off", pos="above", color="muted", gap=2)
+    for k in range(3):
+        p = (0.28 + 0.4 * k, 0.33)
+        c.polygon(shape.place(shape.blob(0.17, 0.14, rough=0.06, rs=shape.rng(f"other{k}")), p), fill=CELL, color=SKIN, width=1.1)
+        c.circle(p, 0.045, fill=tint("dna", 0.6), color="dna", width=0.6)
+    c.text((0.02, 0.48), "5", pos="above right", color="accent", gap=0.5)
+    c.text((1.32, 0.33), "other cells", pos="right", gap=0)
+    c.rounded_rect(3.06, 0.16, 4.6, 0.5, 0.07, color="ink", width=0.9)
+    for s in (-1, 1):
+        c.segment((3.18, 0.33 - 0.07 * s), (3.32, 0.33 + 0.07 * s), color="accent", width=1.8)
+    c.text((3.4, 0.33), "wrong ideas", pos="right", gap=0)
+    c.text((3.08, 0.5), "6", pos="above right", color="accent", gap=1)

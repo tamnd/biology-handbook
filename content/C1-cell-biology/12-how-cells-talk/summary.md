@@ -14,7 +14,7 @@ title: Summary
 
 @fig:c1-12-summary puts the chapter on one picture.
 
-::: figure fig:c1-12-summary {fig=c1-12-summary width=0.95 alt="One wide figure of a cell. Across the top, the four parts named in order: signal molecule, receptor, relay, response. In the middle, the cyclic AMP relay drawn as a widening funnel from one receptor to a hundred million sugar molecules. Below, a loop of off-switches returns to rest. Along the bottom, five small icons for the other signals: bacterium, taste, eye, insulin, nerve-to-muscle."}
+::: figure fig:c1-12-summary {fig=c1-12-summary width=0.95 alt="One wide figure of a cell. Across the top, the four parts named in order: signal molecule, receptor, relay, response. In the middle, the cyclic AMP relay drawn as a widening funnel from one receptor to a hundred million sugar molecules. At the left, a dashed loop of off-switches leads back to the receptor. Along the bottom, five small icons for the other signals: bacterium, taste, eye, insulin, nerve-to-muscle."}
 The chapter in one picture. Cover the labels and say, from memory, the four parts, the second messenger, where the signal grows, and how it stops.
 :::
 

@@ -1,9 +1,8 @@
 # C1, Chapter 9, fig:across-scales. The same loop at every scale.
-'ATP': 'ATP'
-'molecule': 'phân tử'
-'mitochondrion': 'ty thể'
-'$65\ \mathrm{kg/day}$': '$65\ \mathrm{kg/ngày}$'
-'a human': 'con người'
-'the Earth': 'Trái Đất'
-'$\text{carbon loop}$': '$\text{vòng carbon}$'
-'not to scale': 'không theo tỷ lệ'
+"65 kg\\\\of ATP\\\\a day": "65 kg\\\\ATP\\\\mỗi ngày"
+"ATP molecule": "phân tử ATP"
+"mitochondrion": "ty thể"
+"a human": "một người"
+"the Earth": "Trái Đất"
+"450 Gt of carbon": "450 Gt carbon"
+"carbon loop": "vòng carbon"

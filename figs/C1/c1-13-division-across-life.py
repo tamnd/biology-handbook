@@ -5,74 +5,63 @@ scale."""
 
 import numpy as np
 
+from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
+from bhb.figlib.bio import shape
+from _c1_13 import CELL, CHROMO, ENVELOPE, NUCLEUS, WALL, chromatid, polar, stage
 
-from _c1_13 import CHROMO, CYTO, ENVELOPE, FOLLOW, WALL, chromo_x, fibre, pole
 
 CODE = "C1"
 
-XS = (1.6, 4.4, 7.2, 10.4)
 
-
-def bacterium(c, x):
-    c.rounded_rect(x - 1.0, -0.45, x + 1.0, 0.45, 0.45, color=WALL, width=1.6, fill=tint(CYTO, 0.85))
-    for dx in (-0.5, 0.5):
-        c.circle((x + dx, 0), 0.2, color=CHROMO, width=1.6, fill=None)
-    # the pinch in the middle
-    c.segment((x, 0.45), (x, 0.2), color="ink", width=1.0)
-    c.segment((x, -0.45), (x, -0.2), color="ink", width=1.0)
-
-
-def yeast(c, x):
-    c.circle((x - 0.1, 0), 0.6, color="ink", width=1.4, fill=tint(CYTO, 0.85))
-    c.circle((x + 0.6, 0.35), 0.32, color="ink", width=1.4, fill=tint(CYTO, 0.85))   # the bud
-    c.circle((x - 0.1, 0), 0.2, color=ENVELOPE, width=1.1, fill=tint(ENVELOPE, 0.8))  # the nucleus
-    c.arrow((x + 0.15, 0.12), (x + 0.45, 0.3), color=ENVELOPE, width=0.9)
-    for a in (200, 225, 250):   # the bud scar
-        c.segment((x - 0.1 + 0.6 * np.cos(np.radians(a)), 0.6 * np.sin(np.radians(a))),
-                  (x - 0.1 + 0.72 * np.cos(np.radians(a)), 0.72 * np.sin(np.radians(a))), color=WALL, width=0.8)
-
-
-def animal(c, x):
-    c.circle((x, 0), 0.7, color="ink", width=1.4, fill=tint(CYTO, 0.85))
-    pole(c, (x - 0.58, 0), reach=0.2)
-    pole(c, (x + 0.58, 0), reach=0.2)
-    for dy in (0.3, 0.0, -0.3):
-        chromo_x(c, (x, dy), h=0.11, spread=0.06, width=1.8)
-        fibre(c, (x - 0.58, 0), (x - 0.08, dy))
-        fibre(c, (x + 0.58, 0), (x + 0.08, dy))
-
-
-def body(c, x):
-    # a tree of divisions, from one cell at the root to many at the crown
-    levels = [[(x, -0.9)]]
-    for d in range(3):
-        nxt = []
-        for (px, py) in levels[-1]:
-            for s in (-1, 1):
-                q = (px + s * 0.55 / (d + 1), py + 0.6)
-                c.segment((px, py), q, color="ink", width=0.9)
-                nxt.append(q)
-        levels.append(nxt)
-    for (lx, ly) in levels[-1]:
-        c.circle((lx, ly), 0.07, color="ink", width=0.7, fill=tint("ink", 0.7))
-    crown = levels[-1]
-    c.arrow((x - 1.6, 0.9), (crown[0][0] - 0.05, crown[0][1]), color=FOLLOW, width=0.8)
-    c.text((x - 1.6, 0.95), "skin wound", pos="above", color=FOLLOW, size="footnotesize")
-    c.arrow((x + 1.6, 0.4), (crown[-1][0] + 0.05, crown[-1][1]), color=FOLLOW, width=0.8)
-    c.text((x + 1.6, 0.35), "bone marrow", pos="below", color=FOLLOW, size="footnotesize")
-
-
-@figure("c1-13-division-across-life", size=(5.3, 2.4),
-        alt="Four stops in a row. First, a bacterium: a capsule with two copied DNA rings moved to the ends and a "
-            "pinch in the middle. Second, a budding yeast: a round mother cell sending one nucleus into a small bud, "
-            "with a bud scar on its wall. Third, an animal cell dividing with a full spindle, two poles and three "
-            "chromosomes in a row, as in this chapter. Fourth, a whole body drawn as a tree of divisions from one "
-            "cell at the root to many at the crown, with arrows at a skin wound and in the bone marrow.")
+@figure("c1-13-division-across-life", size=(5.35, 1.95),
+        alt="Four stops on a line from left to right. First, a bacterium: a ring of DNA copied, the two rings"
+            " moved to the ends, the cell pinched in two. Second, a yeast cell with a small bud, its nucleus"
+            " stretched into the bud. Third, an animal cell dividing with a full spindle, as in this chapter."
+            " Fourth, a body shown as a tree of divisions from one cell at the root to many cells at the crown,"
+            " with arrows at a skin wound and in the bone marrow.")
 def division_across_life(c):
-    bacterium(c, XS[0])
-    yeast(c, XS[1])
-    animal(c, XS[2])
-    body(c, XS[3])
-    for x, name in zip(XS, ("bacterium", "yeast", "animal cell", "a whole body")):
-        c.text((x, -1.35), name, pos="below", color="muted", size="footnotesize")
+    inches(c, 5.35, 1.95)
+    y = 0.9
+    # A bacterium: two copies of one ring of DNA at the ends, the cell pinched in the middle.
+    x = 0.6
+    pts = shape.capsule(1.05, 0.46, 160)
+    pts = pts * np.stack([np.ones(len(pts)), 1 - 0.45 * np.exp(-(pts[:, 0] / 0.07) ** 2)], axis=1)
+    c.polygon(pts + (x, y), fill=CELL, color=WALL, width=1.6)
+    for s in (-1, 1):
+        rs = shape.rng("ring of DNA")
+        c.polygon(shape.place(shape.blob(0.125, 0.11, rough=0.22, rs=rs, modes=(3, 6)), (x + s * 0.27, y)), color=CHROMO, width=1.3, fill=None)
+    # A budding yeast: the nucleus stretches into the bud. Scars of earlier buds on the far side.
+    x = 1.72
+    body = shape.union([shape.place(shape.blob(0.34, 0.31, rough=0), (x, y)), shape.place(shape.blob(0.19, 0.18, rough=0), (x + 0.33, y + 0.3))], 0.01, blend=1.5, n=140)
+    c.polygon(body, fill=CELL, color="ink", width=1.4)
+    ends = [(x + 0.02, y + 0.02), (x + 0.2, y + 0.18), (x + 0.36, y + 0.32)]
+    c.polygon(shape.tube(shape.resample(shape.spline(np.array(ends)), n=30), 0.09 + 0.13 * np.abs(np.linspace(-1, 1, 30)) ** 1.5), fill=NUCLEUS, color=ENVELOPE, width=1.0)
+    for p in (ends[0], ends[2]):
+        for s in (-1, 1):
+            chromatid(c, [(p[0] + s * 0.03, p[1] - 0.05), (p[0] + s * 0.035, p[1]), (p[0] + s * 0.03, p[1] + 0.05)], 0.025, CHROMO)
+    for a in (195, 235):
+        p = polar((x, y), 0.265, a)
+        c.polygon(shape.place(shape.blob(0.07, 0.022, rough=0), p, a + 90), fill=tint("ink", 0.7), color="ink", width=0.6)
+    # An animal cell with its spindle.
+    stage(c, (2.92, y), 0.46, "meta")
+    # A body: a tree of divisions, the first cell at the foot.
+    x0, x1, top, foot = 3.75, 5.1, 1.24, 0.42
+    leaves = np.linspace(x0, x1, 8)
+    rows = [leaves]
+    while len(rows[-1]) > 1:
+        rows.append((rows[-1][::2] + rows[-1][1::2]) / 2)
+    ys = np.linspace(top, foot, len(rows))
+    for k in range(1, len(rows)):
+        for i, u in enumerate(rows[k]):
+            for v in rows[k - 1][2 * i:2 * i + 2]:
+                c.segment((u, ys[k]), (v, ys[k - 1]), color="ink", width=0.9)
+    for row, v in zip(rows, ys):
+        for u in row:
+            c.circle((u, v), 0.055, fill=tint("ink", 0.8), color="ink", width=0.8)
+    c.arrow((leaves[1], 1.5), (leaves[1], top + 0.08), color="accent")
+    c.arrow((leaves[6], 1.5), (leaves[6], top + 0.08), color="accent")
+    lines(c, (leaves[1], 1.5), r"skin\\wound", pos="above", color="accent", gap=1)
+    lines(c, (leaves[6], 1.5), r"bone\\marrow", pos="above", color="accent", gap=1)
+    for x, words in ((0.6, "bacterium"), (1.72, "yeast"), (2.92, "animal cell"), (4.43, "a whole body")):
+        c.text((x, 0.13), words, pos="center")

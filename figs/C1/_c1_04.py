@@ -58,17 +58,17 @@ def ribosome_at(c, at, seed):
         c.polygon(pts, fill=tint(NUCLEIC, 0.5), color="ink", width=0.6)
 
 
-def log_axis(c, x0, x1, y, lo_exp, hi_exp, tall):
-    """A horizontal scale from 10^lo_exp to 10^hi_exp, each power of ten one equal step. Gives a map exp -> x."""
-    span = x1 - x0
-    step = span / (hi_exp - lo_exp)
+def log_axis(c, x0, x1, y, lo_exp, hi_exp, tall, every=1):
+    """A horizontal scale from 10^lo_exp to 10^hi_exp, each power of ten one equal step. The ticks are `tall` long and
+    point down; each `every`-th has its number. Gives a map exp -> x."""
+    step = (x1 - x0) / (hi_exp - lo_exp)
 
     def at(exp):
         return x0 + (exp - lo_exp) * step
 
     c.segment((x0, y), (x1, y), color="muted", width=0.5)
     for e in range(lo_exp, hi_exp + 1):
-        x = at(e)
-        c.segment((x, y), (x, y + tall), color="muted", width=0.4)
-        c.label((x, y), rf"10^{{{e}}}" if e else "1", pos="below", tick=True, color="mutedtext")
+        c.segment((at(e), y), (at(e), y - tall), color="muted", width=0.4)
+        if (e - lo_exp) % every == 0:
+            c.label((at(e), y - tall), rf"10^{{{e}}}" if e else "1", pos="below", tick=True, color="mutedtext", gap=1.5)
     return at

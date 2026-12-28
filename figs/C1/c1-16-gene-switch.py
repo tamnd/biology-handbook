@@ -2,60 +2,76 @@
 step by step. Schematic, not to scale. Five panels, one for each numbered step. The panels are narrow, so each carries
 one short caption and tells the rest by its glyphs and the chapter colours (a lit gold gene, a grey off gene)."""
 
-from bhb.figlib import figure, tint
+import numpy as np
 
-import _c1_16 as k
+from _c1_kit import inches, lines
+from bhb.figlib import figure, tint
+from bhb.figlib.bio import shape
+
+from _c1_16 import GENE, LIT, MATURE, OFF, cell, gene, lead, pale, strand, w
 
 CODE = "C1"
-PANELS = 5      # one panel for each numbered step of mech:gene-switch, for the K011 check
+
+PANELS = 5          # one step of the picture for each step of the mechanism
 
 
-def switch_box(p, x, state="plain"):
-    col = {"plain": "ink", "on": k.LIT, "off": k.OFF}[state]
-    p.rounded_rect(x - 0.18, -0.1, x + 0.18, 0.1, 0.04, color=col, width=0.9,
-                   fill="#EFEFEA" if state == "plain" else k.pale(col, 0.6))
-
-
-def three_bars(p, cx, states=("on", "off", "on"), w=0.22, gap=0.3):
-    for i, s in enumerate(states):
-        k.gene_bar(p, cx - gap + i * gap, -0.07, w, 0.12, state=s)
-
-
-@figure("c1-16-gene-switch", size=(4.4, 2.0), panels=5,
-        alt="Five panels. One: a stretch of DNA with a gene and a short switch beside it. Two: two proteins bind the "
+@figure("c1-16-gene-switch", size=(w(0.95), 2.3), alt="Five panels. One: a stretch of DNA with a gene and a short switch beside it. Two: two proteins bind the "
             "switch, one gold for on and one grey for off, and the gene lights up. Three: a cell holds a set of these "
             "proteins, its on genes lit, which fix its kind. Four: the cell divides and both daughters keep the same "
             "settings. Five: a master protein flips many switches at once and the cell takes a new path.")
-def gene_switch(*panels):
-    p1, p2, p3, p4, p5 = panels
-    # 1. a switch beside a gene on the DNA
-    k.strand(p1, -0.75, 0.75, 0.0)
-    switch_box(p1, -0.32)
-    k.gene_bar(p1, 0.1, -0.1, 0.42, 0.18, state="plain")
-    p1.caption = "switch"
-    # 2. proteins bind the switch; the gene lights up
-    k.strand(p2, -0.75, 0.75, 0.0)
-    switch_box(p2, -0.32, state="on")
-    k.gene_bar(p2, 0.1, -0.1, 0.42, 0.18, state="on")
-    p2.circle((-0.5, 0.52), 0.15, color=k.LIT, width=0.9, fill=k.pale(k.LIT, 0.4))
-    p2.circle((-0.12, 0.52), 0.15, color=k.OFF, width=0.9, fill=tint(k.OFF, 0.6))
-    p2.arrow((-0.4, 0.35), (-0.32, 0.12), color=k.LIT, width=0.8)
-    p2.caption = "bind"
-    # 3. a cell holds a set of proteins; its on genes fix its kind
-    k.cell(p3, (0, 0.0), 0.72, kind=k.COMMIT, seed=3, nucleus=False)
-    three_bars(p3, 0.0)
-    for dx, dy in ((-0.42, 0.4), (0.08, 0.44), (0.4, 0.3)):
-        p3.circle((dx, dy), 0.09, color=k.LIT, width=0.7, fill=k.pale(k.LIT, 0.4))
-    p3.caption = "kind"
-    # 4. the cell divides; both daughters keep the settings
-    for cx in (-0.9, 0.9):
-        k.cell(p4, (cx, 0.0), 0.55, kind=k.COMMIT, seed=4, nucleus=False)
-        three_bars(p4, cx, w=0.16, gap=0.26)
-    p4.arrow((-0.3, 0.0), (0.3, 0.0), color="ink", width=0.9, both=True)
-    p4.caption = "copied"
-    # 5. a master protein flips many switches; a new path
-    p5.circle((-0.62, 0.0), 0.22, color="accent", width=1.1, fill=tint("accent", 0.6))
-    for y in (0.42, 0.0, -0.42):
-        p5.arrow((-0.4, 0.0), (0.12, y), color="accent", width=0.7)
-        k.gene_bar(p5, 0.22, y - 0.06, 0.4, 0.12, state="on")
-    p5.caption = "master"
+def gene_switch(c):
+    inches(c, w(0.95), 2.3)
+    xs = [0.46 + 0.99 * k for k in range(5)]
+    for x, words in zip(xs, (r"1 a switch\\by a gene", r"2 proteins\\bind it", r"3 the set\\fixes the kind", r"4 both\\inherit it",
+                             r"5 a master\\sets many"), strict=True):
+        lines(c, (x, 2.0), words)
+    for x in xs[:-1]:
+        c.segment((x + 0.495, 0.05), (x + 0.495, 1.72), color="muted", width=0.4, dash="dotted")
+
+    def site(x, y, state="plain", copy=False, s=1.0):
+        strand(c, x - 0.38 * s, x + 0.42 * s, y)
+        c.polygon([(x + a * s, y + b * s) for a, b in ((-0.3, -0.05), (-0.12, -0.05), (-0.12, 0.05), (-0.3, 0.05))], color="accent",
+                  width=0.9, fill="white")
+        gene(c, (x + 0.18 * s, y), 0.34 * s, 0.1 * s, state, copy=copy)
+    # 1 the switch and its gene
+    site(xs[0], 1.15)
+    lead(c, (xs[0] - 0.21, 0.86), (xs[0] - 0.21, 1.09))
+    lead(c, (xs[0] + 0.2, 0.86), (xs[0] + 0.2, 1.09))
+    c.text((xs[0] - 0.21, 0.86), "switch", pos="below", color="accent")
+    c.text((xs[0] + 0.24, 0.86), "gene", pos="below", color=GENE)
+    # 2 one protein turns the gene on, another holds it off
+    x = xs[1]
+    site(x, 1.32, "on", copy=True)
+    c.circle((x - 0.21, 1.42), 0.075, color=LIT, width=0.8, fill=pale(LIT, 0.5))
+    c.text((x, 1.25), "on", pos="below")
+    site(x, 0.62, "off")
+    c.polygon([(x - 0.29, 0.65), (x - 0.13, 0.65), (x - 0.13, 0.79), (x - 0.29, 0.79)], color="ink", width=0.8, fill=tint(OFF, 0.5))
+    c.text((x, 0.55), "off", pos="below")
+    # 3 the set of genes that are on
+
+    def settings(at, s=1.0):
+        for i, st in enumerate(("on", "off", "on", "on", "off")):
+            gene(c, (at[0] + 0.135 * s * (i - 2), at[1]), 0.105 * s, 0.075 * s, st, copy=st == "on" and s == 1)
+    cell(c, (xs[2], 1.12), 0.43, MATURE, "kind", nucleus=False)
+    settings((xs[2], 1.12))
+    c.text((xs[2], 0.62), "a skin cell", pos="below")
+    # 4 both daughters have the same settings
+    x = xs[3]
+    cell(c, (x, 1.44), 0.24, MATURE, "mother", nucleus=False)
+    settings((x, 1.44), 0.55)
+    for side in (-1, 1):
+        cell(c, (x + 0.24 * side, 0.68), 0.22, MATURE, f"twin{side}", nucleus=False)
+        settings((x + 0.24 * side, 0.68), 0.5)
+        c.arrow((x + 0.1 * side, 1.16), (x + 0.2 * side, 0.94), width=1.0)
+    c.text((x, 0.42), "same kind", pos="below")
+    # 5 one protein sets many switches
+    x = xs[4]
+    c.polygon(shape.place(shape.blob(0.13, 0.11, 0.1, shape.rng("master")), (x - 0.28, 1.05)), color="accent", width=1.1,
+              fill=tint("accent", 0.6))
+    for y in (1.45, 1.05, 0.65):
+        strand(c, x + 0.08, x + 0.42, y)
+        gene(c, (x + 0.27, y), 0.2, 0.09, "on", copy=True)
+        d = np.array([x + 0.06, y]) - (x - 0.28, 1.05)
+        d /= np.hypot(*d)
+        c.arrow((x - 0.28 + 0.15 * d[0], 1.05 + 0.15 * d[1]), (x + 0.05, y), color="accent", width=0.9)
+    c.text((x, 0.42), "a new path", pos="below")

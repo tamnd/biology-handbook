@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/C1-cell-biology/10-skeleton-and-motors/exercises.md
-source_hash: 65cb94f2
+source_hash: 8c021d10
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Hãy ghép mỗi loại sợi với việc của nó, và cho lý do từ cách 
 3. Các nhịp bằng giữa các lần lên không dài bằng nhau cả. Động cơ đang chờ gì?
 :::
 
-::: figure fig:c1-10-exr-step-trace {fig=c1-10-exr-step-trace width=0.65 alt="Một biểu đồ vị trí theo nanômét so với thời gian theo giây. Đường leo lên thành một cầu thang gồm các nhịp lên bằng nhau 8 nanômét, nối với nhau bằng các nhịp bằng phẳng dài khác nhau. Trong 2 giây đầu có 6 nhịp lên."}
+::: figure fig:c1-10-exr-step-trace {fig=c1-10-exr-step-trace width=0.7 alt="Một biểu đồ vị trí theo nanômét so với thời gian theo giây. Đường leo lên thành một cầu thang gồm các nhịp lên bằng nhau 8 nanômét, nối với nhau bằng các nhịp bằng phẳng dài khác nhau. Trong 2 giây đầu có 6 nhịp lên."}
 Cầu thang của một động cơ đơn lẻ, cho @exr:read-steps. Mỗi nhịp lên là một bước.
 :::
 

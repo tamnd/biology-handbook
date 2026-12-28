@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="184.23pt" height="155.32pt" viewBox="0 0 184.23 155.32">
 <!-- figure c1-02-cheek-photo from figs/C1/c1-02-cheek-photo.py, function cheek_photo; fig:cheek-photo -->
-<metadata id="m3-figure">{"name": "c1-02-cheek-photo", "source": "figs/C1/c1-02-cheek-photo.py", "function": "cheek_photo", "labels": ["fig:cheek-photo"], "sha256": "722168db2d4a4d1288a8fb69129096495c9a0119e99b83542bbe6a9c9dbcd19b", "alt": "Flat, pale cells with uneven edges and one small dark nucleus each. Some lie single and some in a clump."}</metadata>
+<metadata id="m3-figure">{"name": "c1-02-cheek-photo", "source": "figs/C1/c1-02-cheek-photo.py", "function": "cheek_photo", "labels": ["fig:cheek-photo"], "sha256": "4af06ebd307c7b385daa4da9a49fcd1e631c9c47c953d48706d5c2b96d0e440a", "alt": "A drawing of flat, pale cells with uneven edges and one small dark nucleus each. Some lie single and some in a clump."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

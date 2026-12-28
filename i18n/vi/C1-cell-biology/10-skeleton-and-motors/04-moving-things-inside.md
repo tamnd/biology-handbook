@@ -1,7 +1,7 @@
 ---
 title: Chở các thứ bên trong
 source: content/C1-cell-biology/10-skeleton-and-motors/04-moving-things-inside.md
-source_hash: 13bf9fcf
+source_hash: bee38107
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Dọc theo *axon* hai động cơ chia việc theo chiều. *Kinesin* chở hàn
 Một protein động cơ chậm hơn khuếch tán trên một quãng đường ngắn, và nó tốn nhiên liệu. Giá trị của nó là thời gian nó cần chỉ tăng cùng nhịp với quãng đường, trong khi thời gian của khuếch tán tăng theo bình phương của quãng đường. Vậy một tế bào dùng động cơ ở nơi con đường dài, hoặc nơi kiện hàng lớn tới mức nó hầu như không khuếch tán được chút nào. Trên một con đường ngắn, với một phân tử nhỏ, tế bào để khuếch tán làm việc miễn phí.
 :::
 
-::: figure fig:c1-10-cargo-walk {fig=c1-10-cargo-walk width=0.8 alt="Một tế bào rộng với các đường ray vi ống chạy từ một điểm gần nhân ra tới rìa. Trên một đường ray một động cơ kéo một túi tròn theo một đường thẳng trơn tru về phía rìa. Bên cạnh, một phân tử nhỏ tự do được vẽ với một con đường ngắn ngoằn ngoèo quay ngược lại chính nó và tiến được rất ít. Một vạch tỉ lệ đọc được 5 micrômét."}
+::: figure fig:c1-10-cargo-walk {fig=c1-10-cargo-walk width=0.8 alt="Một tế bào rộng với các đường ray vi ống chạy từ một điểm gần nhân ra tới rìa. Trên một đường ray một động cơ kéo một túi tròn theo một đường thẳng trơn tru về phía rìa. Bên cạnh, một phân tử nhỏ tự do được vẽ với một con đường ngoằn ngoèo quay ngược lại chính nó và không giữ hướng nào. Một vạch tỉ lệ đọc được 5 micrômét."}
 Trong một tế bào rộng, một động cơ kéo một túi dọc theo một đường ray vi ống theo một đường thẳng, trong khi một phân tử nhỏ tự do lang thang. Với cái túi, vốn hầu như không khuếch tán, động cơ là cách duy nhất băng qua.
 :::
 

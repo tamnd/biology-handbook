@@ -30,7 +30,7 @@ Các tế bào trong màng da giữa hai ngón tay có thể đã không chết 
 :::
 
 ::: answer chk:count-steady
-Nếu số tế bào không đổi, số chết phải bằng số sinh, nên 1.000 tế bào chết mỗi giờ. Nếu tốc độ chết giảm xuống 900 mỗi giờ trong khi số sinh vẫn ở 1.000, mô sẽ thêm 100 tế bào mỗi giờ, khoảng 72.000 trong một tháng, và sẽ chậm rãi lớn lên.
+Nếu số tế bào không đổi, số chết phải bằng số sinh, nên 1 000 tế bào chết mỗi giờ. Nếu tốc độ chết giảm xuống 900 mỗi giờ trong khi số sinh vẫn ở 1 000, mô sẽ thêm 100 tế bào mỗi giờ, khoảng 72.000 trong một tháng, và sẽ chậm rãi lớn lên.
 :::
 
 ::: answer chk:river-pond

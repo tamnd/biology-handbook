@@ -31,8 +31,8 @@ def on_edge(c, centre, r):
 
 
 @figure("c1-02-red-cell-photo", size=(HALF, 2.4), aspect="equal",
-        alt="Electron micrograph of human red blood cells: discs with a dent in the middle, some lying flat and "
-            "some on edge.")
+        alt="A drawing in the style of an electron micrograph of human red blood cells: discs with a dent in the"
+            " middle, some lying flat and some on edge.")
 def red_cell_photo(c):
     disc(c, (0, 0), 7, 10)
     disc(c, (12, 6), 7, -20)

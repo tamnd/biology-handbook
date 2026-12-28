@@ -32,7 +32,7 @@ The **cell theory** has three parts:
 The first two parts are from the work of Schleiden and Schwann in 1838 and 1839; the third is from Virchow in the 1850s [@mazzarello1999].
 :::
 
-::: figure fig:c1-01-cell-theory-timeline {fig=c1-01-cell-theory-timeline width=0.95 alt="A line of years from 1660 to 1860 with six marks, each with a small icon. 1665 Hooke names the cell. 1677 Leeuwenhoek's little animals. 1831 Brown describes the nucleus. 1838 Schleiden, plants are made of cells. 1839 Schwann, animals too. 1855 to 1858 Virchow, every cell from a cell."}
+::: figure fig:c1-01-cell-theory-timeline {fig=c1-01-cell-theory-timeline width=0.95 alt="A line of years from 1660 to 1860 with six marks. 1665 Hooke names the cell. 1677 Leeuwenhoek's little animals. 1831 Brown describes the nucleus. 1838 Schleiden, plants are made of cells. 1839 Schwann, animals too. 1855 to 1858 Virchow, every cell from a cell."}
 The cell theory took almost two hundred years. The parts came in an order: first the name and the first sight, then the nucleus inside, then the unity of plants and animals, and last, hardest, the rule that cells come only from cells.
 :::
 

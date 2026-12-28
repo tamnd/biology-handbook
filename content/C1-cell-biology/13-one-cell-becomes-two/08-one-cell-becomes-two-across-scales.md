@@ -4,7 +4,7 @@ title: Across scales
 
 Take one rule, "copy the whole set, then give one copy to each new cell", and walk with it from a single bacterium to a whole body. @fig:division-across-life shows the stops.
 
-::: figure fig:division-across-life {fig=c1-13-division-across-life width=1 alt="Four stops on a line from left to right. First, a bacterium: a ring of DNA copied, the two rings moved to the ends, the cell pinched in two. Second, a yeast cell growing a small bud that gets one nucleus and breaks off. Third, an animal cell dividing with a full spindle, as in this chapter. Fourth, a body shown as a tree of divisions from one cell at the root to many cells at the crown, with arrows at a skin wound and in the bone marrow."}
+::: figure fig:division-across-life {fig=c1-13-division-across-life width=1 alt="Four stops on a line from left to right. First, a bacterium: a ring of DNA copied, the two rings moved to the ends, the cell pinched in two. Second, a yeast cell with a small bud, its nucleus stretched into the bud. Third, an animal cell dividing with a full spindle, as in this chapter. Fourth, a body shown as a tree of divisions from one cell at the root to many cells at the crown, with arrows at a skin wound and in the bone marrow."}
 Division across life. A bacterium copies one ring of DNA and pinches in two. A yeast buds. An animal cell uses a spindle. A whole body is a tree of such divisions from one cell. Not to scale.
 :::
 

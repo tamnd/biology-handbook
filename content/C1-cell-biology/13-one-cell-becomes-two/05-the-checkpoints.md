@@ -10,7 +10,7 @@ There are three main checkpoints, shown in @fig:checkpoints-map.
 - At the G2 checkpoint, the cell asks whether all its DNA has been copied, once and in full, and whether any of it is damaged. If a copy is incomplete or broken, the cell waits in G2 and tries to mend it before mitosis.
 - At the [[spindle-checkpoint>|spindle checkpoint]], in mitosis, the cell asks whether every chromosome is gripped by the spindle from both poles. Until the last one is attached, it does not begin anaphase.
 
-::: figure fig:checkpoints-map {fig=c1-13-checkpoints-map width=0.75 alt="The cell cycle clock from section 2, with three gates drawn on the loop. A gate near the end of G1 is labelled G1 checkpoint, is it large enough and is the DNA sound. A gate at the end of G2 is labelled G2 checkpoint, is all the DNA copied and undamaged. A gate inside M, between metaphase and anaphase, is labelled spindle checkpoint, is every chromosome gripped from both sides. Each gate has a stop sign that lifts when the condition is met."}
+::: figure fig:checkpoints-map {fig=c1-13-checkpoints-map width=0.75 alt="The cell cycle clock from section 2, with three gates drawn on the loop. A gate near the end of G1 is labelled G1 checkpoint, is it large enough and is the DNA sound. A gate at the end of G2 is labelled G2 checkpoint, is all the DNA copied and undamaged. A gate inside M, between metaphase and anaphase, is labelled spindle checkpoint, is every chromosome gripped from both sides. Each gate has a stop sign."}
 The three main checkpoints on the loop. Each is a gate that stays shut until its condition is met. The spindle checkpoint sits between metaphase and anaphase: it holds the cut of the sister glue until the last chromosome is attached.
 :::
 

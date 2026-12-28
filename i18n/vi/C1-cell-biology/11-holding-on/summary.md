@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/C1-cell-biology/11-holding-on/summary.md
-source_hash: c7ca1bc9
+source_hash: 16372f6f
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 
 @fig:c1-11-summary-four-joins đặt cả chương lên một bức tranh.
 
-::: figure fig:c1-11-summary-four-joins {fig=c1-11-summary-four-joins width=0.95 alt="Hai tế bào của một tấm, được vẽ to, với tất cả các mối nối của chương ở đúng chỗ từ trên xuống dưới: chỗ bịt kín tight junction, đai adherens, các cúc bấm desmosome với keratin, một lỗ gap junction, và ở đáy là các integrin và hemidesmosome trên basement membrane. Mỗi cái được ghi nhãn với một việc của nó: bịt, giữ, giữ, chia sẻ, neo."}
+::: figure fig:c1-11-summary-four-joins {fig=c1-11-summary-four-joins width=0.95 alt="Hai tế bào của một tấm, được vẽ to, với tất cả các mối nối của chương ở đúng chỗ từ trên xuống dưới: chỗ bịt kín tight junction, đai adherens, các cúc bấm desmosome với keratin, một lỗ gap junction, và ở đáy là các integrin và hemidesmosome trên basement membrane. Mỗi cái được ghi nhãn với tên và một việc của nó: bịt, giữ, giữ, chia sẻ, neo."}
 Cả chương trong một bức tranh. Hãy che các nhãn và nói, với mỗi mối nối, tên của nó và một việc của nó.
 :::
 

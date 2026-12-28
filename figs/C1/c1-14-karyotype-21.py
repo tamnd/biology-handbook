@@ -5,8 +5,8 @@ Laid out like fig:karyotype, with the relative lengths to scale. Every position 
 caption, not drawn.
 """
 
-from _c1_14 import CODE, karyotype, w  # noqa: F401
 from bhb.figlib import figure
+from _c1_14 import CODE, karyotype, w  # noqa: F401
 
 ALT = ("A karyotype laid out like the one earlier in the chapter, 22 numbered pairs and the sex chromosomes. Every"
        " position holds two chromosomes except position 21, which holds three. The three at position 21 are circled.")
@@ -14,4 +14,4 @@ ALT = ("A karyotype laid out like the one earlier in the chapter, 22 numbered pa
 
 @figure("c1-14-karyotype-21", size=(w(0.7), 3.4), alt=ALT)
 def fig(c):
-    karyotype(c, trisomy21=True)
+    karyotype(c, w(0.7), 3.4, trisomy21=True)

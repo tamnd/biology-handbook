@@ -1,7 +1,7 @@
 ---
 title: Tự mình đo thẩm thấu
 source: content/C1-cell-biology/06-in-and-out/07-in-and-out-lab.md
-source_hash: d878f55f
+source_hash: 4a99a72d
 translator: agent:vi-c1-06
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Một quả khoai tây thực cho kết quả gì? Phần bên trong của nó c
 Sáu cái cốc. Các thanh trong các loại nước đường loãng bên trái phồng lên và trở nên cứng; các thanh trong các loại nước đường đậm bên phải mềm đi và mỏng đi. Không theo tỉ lệ.
 :::
 
-::: figure fig:c1-06-potato-plot {fig=c1-06-potato-plot width=0.8 alt="Một đồ thị với nồng độ sucrose từ 0 đến 0.5 mol mỗi lít theo chiều ngang, và độ đổi khối lượng từ âm 15 đến dương 15 phần trăm theo chiều dọc. Năm điểm nhạt ở mỗi nồng độ với một giá trị trung bình và một thanh sai số: khoảng dương 12, dương 7, dương 2, âm 4, âm 9 và âm 13 phần trăm. Một đường thẳng qua các giá trị trung bình cắt số không gần 0.27 mol mỗi lít."}
+::: figure fig:c1-06-potato-plot {fig=c1-06-potato-plot width=0.8 alt="Một đồ thị với nồng độ sucrose từ 0 đến 0.5 mol mỗi lít theo chiều ngang, và độ đổi khối lượng từ âm 15 đến dương 15 phần trăm theo chiều dọc. Năm điểm nhạt ở mỗi nồng độ với một giá trị trung bình và một thanh sai số: khoảng dương 13, dương 8, dương 4, âm 2, âm 7 và âm 11 phần trăm. Một đường thẳng qua các giá trị trung bình cắt số không gần 0.27 mol mỗi lít."}
 Kết quả mô phỏng của @lab:potato. Đường vẽ cắt số không gần \qty{0.27}{mol/L}, sát với \qty{0.29}{mol/L} chờ đợi từ áp suất thẩm thấu đo được của một quả khoai tây [@bland1985]. Quả khoai của bạn có thể khác: một củ đã lưu kho mạnh hơn một củ tươi.
 :::
 
@@ -86,8 +86,8 @@ Một người lớn cắt củ hành. Lá kính và lam kính có thể vỡ: n
 *Tiếp theo.* Đo thời gian sự kéo khỏi thành diễn ra trong nước muối đậm và trong nước muối loãng. Loại nào nhanh hơn, và điều đó có khớp với thẩm thấu không?
 :::
 
-::: figure fig:c1-06-onion-plasmolysis {fig=c1-06-onion-plasmolysis width=0.8 alt="Hai bức ảnh các tế bào vỏ hành tím đặt cạnh nhau. Bên trái, trong nước lã: mỗi tế bào hình hộp được lấp đầy tới thành bằng màu đỏ đều. Bên phải, trong nước muối: trong mỗi tế bào phần đỏ đã co thành một cục tròn gần giữa, với một khe hở không màu rõ giữa nó và thành."}
-Các tế bào hành tím trước và sau nước muối, từ một thư viện mở. Bên trái, phần sống màu đỏ lấp đầy mỗi tế bào tới thành. Bên phải, nó đã kéo khỏi thành: tế bào đã co nguyên sinh. Các bức ảnh lấy từ một thư viện mở, không phải từ bộ dụng cụ của chúng ta.
+::: figure fig:c1-06-onion-plasmolysis {fig=c1-06-onion-plasmolysis width=0.8 alt="Hai hình vẽ các tế bào vỏ hành tím đặt cạnh nhau. Bên trái, trong nước lã: mỗi tế bào hình hộp được lấp đầy tới thành bằng màu đỏ đều. Bên phải, trong nước muối: trong mỗi tế bào phần đỏ đã co thành một cục tròn gần giữa, với một khe hở không màu rõ giữa nó và thành."}
+Các tế bào hành tím trước và sau nước muối. Bên trái, phần sống màu đỏ lấp đầy mỗi tế bào tới thành. Bên phải, nó đã kéo khỏi thành: tế bào đã co nguyên sinh. Cả hai đều là hình vẽ, không phải ảnh chụp.
 :::
 
 ## Bảng ion

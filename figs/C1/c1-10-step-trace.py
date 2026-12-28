@@ -3,8 +3,8 @@ rises, treads of varied length. A schematic of the kind of record, not a copy of
 
 import numpy as np
 
+from _c1_kit import plot_in
 from bhb.figlib import figure
-from bhb.figlib import physics as ph
 
 CODE = "C1"
 
@@ -27,19 +27,23 @@ def staircase(seed, n):
     return np.array(pts), waits
 
 
-@figure("c1-10-step-trace", size=(4.0, 2.6), aspect="auto",
-        alt="A graph of the position of a bead pulled by one kinesin against time. The line climbs as a staircase of "
-            "flat treads joined by sharp equal rises. A bracket marks one rise as 8 nanometres. The treads vary in "
-            "length, so the pauses between steps vary.")
+@figure("c1-10-step-trace", size=(4.0, 2.6), alt="A graph of the position of a bead pulled by one kinesin, against time. The line climbs in a"
+            " staircase: flat treads joined by sharp rises, each rise about 8 nanometres tall. A double arrow"
+            " marks one rise as 8 nanometres. The treads have no fixed length, so the pauses between steps vary.")
 def step_trace(c):
     assert RISE == 8.0
     pts, _ = staircase(7, 9)
-    tmax = 1.4
-    f = ph.Frame(c, (0, tmax), (0, 80))
-    f.axes("t", "x", "s", r"\mathrm{nm}", xticks=[0, 0.5, 1.0], yticks=[0, 16, 32, 48, 64, 80])
-    c.path(f.pts(pts[:, 0], pts[:, 1]), color="ink", width=1.3)
-    # mark one rise as 8 nm, in the accent: rise i runs from pts[2i-1] (tread end) to pts[2i] (rise top)
+    f = plot_in(c, 4.0, 2.6, (0, 1.5), (0, 80), "time (s)", "position (nm)", left=0.36, xticks=[0, 0.5, 1.0, 1.5],
+                yticks=[0, 16, 32, 48, 64, 80])
+    line = np.vstack([pts, [1.5, pts[-1][1]]])
+    c.path(f.pts(line[:, 0], line[:, 1]), color="ink", width=1.3)
+    # One rise is marked: it runs from the end of a tread to the top of the rise.
     i = 6
     lo, hi = pts[2 * i - 1], pts[2 * i]
     assert hi[1] - lo[1] == RISE and lo[0] == hi[0]
-    c.brace(f(*hi), f(*lo), r"8\ \mathrm{nm}", color="accent")
+    a, b = f(*lo), f(*hi)
+    x = a[0] + 0.34
+    for q in (a, b):
+        c.segment((q[0] + 0.03, q[1]), (x + 0.05, q[1]), color="accent", width=0.6, dash="dashed")
+    c.arrow((x, a[1]), (x, b[1]), color="accent", width=0.8, both=True)
+    c.text((x + 0.06, (a[1] + b[1]) / 2), "8 nm", pos="right", color="accent", gap=1.5)

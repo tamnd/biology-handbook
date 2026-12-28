@@ -4,51 +4,43 @@ Our own schematic drawing, not to scale. Only the chromosome 21 pair is drawn cl
 background. The accent marks the fault, where one gamete ends with two copies and the other with none.
 """
 
-from _c1_14 import CODE, FATHER, MOTHER, cell, dyad, rod, w  # noqa: F401
+from _c1_kit import inches
 from bhb.figlib import figure
+from _c1_14 import CODE, FATHER, MOTHER, SPINDLE, cell, dyad, single, w  # noqa: F401
 
 ALT = ("Two columns. The normal column: a pair separates, one homologue to each side, and each of the two gametes"
        " gets one copy. The fault column: the pair stays together and both homologues go to one side, so one gamete"
        " gets two copies and the other gets none.")
 
-FAINT = "#C9CED6"
-C21 = 1.0                      # the short chromosome 21, drawn small
-
-
-def faint_background(c, cx, cy):
-    for dx, dy in [(-1.6, 0.9), (1.5, 0.7), (-1.2, -0.9), (1.3, -0.8), (0.0, 1.2)]:
-        rod(c, cx + dx, cy + dy, 1.0, FAINT)
-
 
 @figure("c1-14-nondisjunction", size=(w(0.8), 3.4), alt=ALT)
 def nondisjunction(c):
-    # Left column: normal. The pair separates, one homologue to each gamete.
-    cell(c, 3.4, 9.0, 2.3, 1.8)
-    faint_background(c, 3.4, 9.0)
-    dyad(c, 3.0, 9.0, C21, MOTHER)
-    dyad(c, 3.9, 9.0, C21, FATHER)
-    c.text((3.4, 11.2), "Normal", pos="above")
-    c.arrow((3.0, 7.2), (2.0, 6.0))
-    c.arrow((3.9, 7.2), (4.9, 6.0))
-    cell(c, 1.9, 4.8, 1.2, 1.3)
-    rod(c, 1.9, 4.8, C21, MOTHER)
-    c.text((1.9, 3.4), "1 copy", pos="below")
-    cell(c, 4.9, 4.8, 1.2, 1.3)
-    rod(c, 4.9, 4.8, C21, FATHER)
-    c.text((4.9, 3.4), "1 copy", pos="below")
-
-    # Right column: fault. The pair stays together, both homologues to one gamete.
-    cell(c, 10.4, 9.0, 2.3, 1.8)
-    faint_background(c, 10.4, 9.0)
-    dyad(c, 10.0, 9.0, C21, MOTHER)
-    dyad(c, 10.9, 9.0, C21, FATHER)
-    c.text((10.4, 11.2), "Fault", pos="above")
-    c.arrow((10.4, 7.2), (8.8, 6.0), color="accent")
-    cell(c, 8.7, 4.8, 1.3, 1.3)
-    rod(c, 8.4, 4.8, C21, MOTHER)
-    rod(c, 9.0, 4.8, C21, FATHER)
-    c.circle((8.7, 4.8), 1.0, color="accent", width=1.5)
-    c.text((8.7, 3.4), "2 copies", pos="below", color="accent")
-    cell(c, 11.9, 4.8, 1.2, 1.3)
-    c.text((11.9, 4.8), "none", pos="center", color="accent")
-    c.text((11.9, 3.4), "0 copies", pos="below", color="accent")
+    inches(c, w(0.8), 3.4)
+    grey = "muted"
+    for x, words, fault in ((1.0, "Normal", False), (3.1, "Fault", True)):
+        y = 2.25
+        c.text((x, 3.1), words, pos="center", color="accent" if fault else "ink")
+        cell(c, (x, y), 0.86, 0.62)
+        for s, col in ((-1, MOTHER), (1, FATHER)):
+            for v in (0.33, -0.33):
+                c.segment((x + s * 0.78, y), (x + s * 0.34, y + v), color=SPINDLE, width=0.7)
+                dyad(c, (x + s * 0.34, y + v), 0.26, grey, s * 12)
+            u = x + s * 0.3 if not fault else x - 0.42 + 0.24 * (s > 0)
+            to = x + s * 0.78 if not fault else x - 0.78
+            c.segment((to, y), (u, y), color=SPINDLE, width=0.7)
+        for s, col in ((-1, MOTHER), (1, FATHER)):
+            u = x + s * 0.3 if not fault else x - 0.42 + 0.24 * (s > 0)
+            dyad(c, (u, y), 0.26, col)
+        for s, col in ((-1, MOTHER), (1, FATHER)):
+            q = x + s * 0.5
+            c.arrow((x + s * 0.3, 1.58), (q - s * 0.04, 1.3))
+            cell(c, (q, 0.86), 0.38)
+            for v in (0.23, -0.23):
+                single(c, (q, 0.86 + v), 0.2, grey, 90)
+            if not fault:
+                single(c, (q, 0.86), 0.2, col)
+            elif s < 0:
+                single(c, (q - 0.07, 0.86), 0.2, MOTHER)
+                single(c, (q + 0.07, 0.86), 0.2, FATHER)
+            n = 1 if not fault else (2 if s < 0 else 0)
+            c.text((q, 0.3), {0: "none", 1: "1 copy", 2: "2 copies"}[n], pos="center", color="accent" if fault else "ink")

@@ -1,7 +1,7 @@
 ---
 title: Khuếch tán có thể nuôi được gì
 source: content/C1-cell-biology/02-why-cells-are-small/04-what-diffusion-can-feed.md
-source_hash: 12afbb5d
+source_hash: 9ef95cd2
 translator: agent:vi-c1-02
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Bạn có ngờ không? Tế bào có thể rộng gấp 27 lần trước khi o
 Một cục gồm những tế bào như vậy thì có chạm giới hạn. Chính các nhà nghiên cứu đó nuôi các tế bào thành những khối cầu mô và xem oxygen tới đâu, như trong @fig:spheroid. Một khối cầu bán kính tới \qty{233}{\micro m} có oxygen tới tận tâm, với độ bất định 22. Các khối cầu lớn hơn có một lõi chết [@grimes2014]. Mô hình của ta cho 190. Hai con số không trả lời cùng một câu hỏi: ta hỏi bao nhiêu tới được da, còn họ hỏi oxygen đi sâu vào mô đến đâu. Nhưng cả hai đến từ cùng một cuộc so kè, và cả hai đều nói khoảng \qty{0.2}{mm}.
 
 ::: figure fig:spheroid {fig=c1-02-spheroid width=0.8 alt="Hai khối cầu tế bào, cắt qua giữa, với một thước 200 micrômét. Khối cầu nhỏ hơn, bán kính 200 micrômét, sống tới tận tâm. Khối lớn hơn, bán kính 400 micrômét, có một viền sống và một lõi chết với hoa văn khác."}
-Các khối cầu tế bào ung thư, cắt đôi. Vượt quá bán kính khoảng \qty{233}{\micro m}, oxygen bị dùng hết trước khi tới giữa. Vẽ từ các con số trong bài báo; các tế bào không theo tỉ lệ.
+Các khối cầu tế bào ung thư, cắt đôi. Vượt quá bán kính khoảng \qty{233}{\micro m}, oxygen bị dùng hết trước khi tới giữa. Vẽ từ các con số trong bài báo; từng tế bào riêng không được vẽ.
 :::
 
 Đó là một lí do vì sao một cơ thể gồm nhiều tế bào không thể sống chỉ bằng khuếch tán. Trong cơ thể bạn, máu mang oxygen tới gần hầu như mỗi tế bào, nên phần cuối của con đường ngắn.

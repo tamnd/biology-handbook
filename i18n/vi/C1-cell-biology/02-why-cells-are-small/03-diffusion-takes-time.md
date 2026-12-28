@@ -1,7 +1,7 @@
 ---
 title: Khuếch tán cần thời gian
 source: content/C1-cell-biology/02-why-cells-are-small/03-diffusion-takes-time.md
-source_hash: 68dd371a
+source_hash: 3505bee0
 translator: agent:vi-c1-02
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $$ (x_1+x_2)^2 = x_1^2 + x_2^2 + 2x_1x_2. $$
 
 Với một đồng xu, số hạng cuối là $+2$ khi cả hai bước đi cùng chiều và $-2$ khi không cùng chiều. Mỗi trường hợp xảy ra nửa số lần, nên trung bình của nó bằng không. @fig:step-sum cho thấy cả bốn trường hợp. Chỉ còn lại các bình phương, mỗi bước một bình phương.
 
-::: figure fig:step-sum {fig=c1-02-step-sum width=0.8 alt="Một bảng tranh có bốn hàng, mỗi hàng cho một kết quả của hai bước tung xu. Phải phải kết thúc ở 2, phải trái ở 0, trái phải ở 0, trái trái ở trừ 2. Bình phương của các đầu mút là 4, 0, 0 và 4, và trung bình của chúng là 2."}
+::: figure fig:step-sum {fig=c1-02-step-sum width=0.85 alt="Một bảng tranh có bốn hàng, mỗi hàng cho một kết quả của hai bước tung xu. Phải phải kết thúc ở 2, phải trái ở 0, trái phải ở 0, trái trái ở trừ 2. Bình phương của các đầu mút là 4, 0, 0 và 4, và trung bình của chúng là 2."}
 Cả bốn bước đi hai bước. Lấy trung bình các bình phương ở cột cuối: $(4+0+0+4)/4 = 2$. Hai bước cho 2.
 :::
 

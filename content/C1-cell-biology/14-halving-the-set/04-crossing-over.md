@@ -4,7 +4,7 @@ title: Crossing over
 
 While the two homologues lie paired in a bivalent, something happens that cannot happen in mitosis. The two homologues swap matching pieces. A chromatid of the mother's chromosome breaks, a chromatid of the father's chromosome breaks at the same place, and the broken ends join across. This swap of matching pieces between paired homologues is **crossing over**. @fig:crossing-over shows one swap.
 
-::: figure fig:crossing-over {fig=c1-14-crossing-over width=0.8 alt="A bivalent of four chromatids. Two inner chromatids, one from each homologue, cross each other at one point. After the swap, each of the two chromatids carries a length of the other shade below the crossing point, so each is part mother and part father."}
+::: figure fig:crossing-over {fig=c1-14-crossing-over width=0.8 alt="Two drawings of a bivalent of four chromatids. Two inner chromatids, one from each homologue, cross each other at one point. In the second drawing, after the swap, each of the two chromatids carries a length of the other shade below the crossing point, so each is part mother and part father."}
 One crossing over in a bivalent. The two chromatids break at the same place and rejoin across, so each ends up part mother and part father. The crossing point is called a chiasma. Not to scale.
 :::
 
@@ -26,7 +26,7 @@ How many crossovers happen in one meiosis? The number can be counted, because ea
 *Open.* Why eggs make more crossovers than sperm is a real difference that is still not fully explained.
 :::
 
-::: figure fig:crossover-counts {fig=c1-14-crossover-counts width=0.6 alt="A simple bar chart with two bars. The left bar, labelled sperm, reaches about 49. The right bar, labelled egg, reaches about 69. A note gives the small error on each."}
+::: figure fig:crossover-counts {fig=c1-14-crossover-counts width=0.6 alt="A simple bar chart with two bars. The left bar, labelled sperm, reaches about 49. The right bar, labelled egg, reaches about 69. The standard errors, 0.07 and 0.29, are too small to draw."}
 Mean crossovers per meiosis in human cells. Egg cells show about 1.4 times as many as sperm cells. Data: [@gruhn2013].
 :::
 

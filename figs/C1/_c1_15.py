@@ -1,167 +1,184 @@
 """Shared helpers for the figures of C1, chapter 15, Cells that die, and cells that do not stop. The drawings are
-schematic and our own; no figure of a paper is copied. One colour keeps one meaning across the whole chapter, and no
-part is told by its colour alone: each one carries a shape and a label too.
+schematic and our own; no figure of a paper is copied. All lengths are in inches.
 
-Colours (from the bio families of the figure library):
-    MEMBRANE   the skin of the cell
-    CYTO       living cytoplasm, a cell that is alive
-    DNA        the DNA inside the cell
-    DEATH      the death signal, the order to die
-    CLEAR      a clearing cell, the neighbour that swallows the parcels
-The rust-red accent marks the one key thing in each figure, and never sits on a chapter colour.
-
-Two looks stay apart in every figure. Ordered death is a cell that shrinks and breaks into rounded sealed parcels.
-Death by injury is a cell that swells and bursts with a ragged edge. Birth is a long smooth arrow; death is a short
-blunt arrow that ends in a filled dot.
+One colour keeps one meaning across the chapter: the green of living cytoplasm, the blue of DNA, the magenta of the
+order to die and of cells that die, the sand colour of a cell that eats. The rust-red accent marks the one key thing.
+Two looks stay apart in every figure. Ordered death is a cell that shrinks and breaks into round sealed parcels. Death
+by injury is a cell that swells and bursts, with a torn membrane and its contents outside.
 """
 
-import os
+import math
 
 import numpy as np
-import yaml
 
 from bhb.figlib import tint
+from bhb.figlib.bio import shape
 
 CODE = "C1"
 
-# One colour, one meaning, through the whole chapter.
+TEXT_BLOCK = 5.35       # inches, the width of the text block (docs/figures.md)
 MEMBRANE = "membrane"   # the skin of the cell
 CYTO = "plastid"        # living cytoplasm, a cell that is alive
 DNA = "dna"             # the DNA inside the cell
-DEATH = "signal"        # the death signal, the order to die
-CLEAR = "rna"           # a clearing cell, the neighbour that eats the parcels
+DEATH = "signal"        # the order to die, and cells that die
+CLEAR = "rna"           # a cell that eats the parcels
 KEY = "accent"          # the one key thing of a figure
+SKIN = tint(CYTO, 0.86)
 
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
-
-
-def read_numbers(ids):
-    """A map from each id to its row of numbers.yaml, read and not typed here, so a printed number is checked against
-    the registry."""
-    with open(os.path.join(ROOT, "numbers.yaml"), encoding="utf-8") as fh:
-        rows = {r["id"]: r for r in yaml.safe_load(fh)}
-    return {k: rows[k] for k in ids}
+# The digits of a limb: angle from upright, length, width. The middle digit of the hand has the length 1.
+LIMB = {"hand": ((58, 0.80, 0.19), (25, 0.95, 0.17), (4, 1.0, 0.17), (-16, 0.96, 0.17), (-38, 0.80, 0.15)),
+        "duck": ((40, 0.97, 0.13), (0, 1.05, 0.13), (-40, 0.97, 0.13))}
 
 
-def _blob(at, r, lobes=0, amp=0.0, n=120, seed=0, squash=1.0):
-    """A closed outline near a circle of radius r at `at`. With lobes and amp it gains rounded bumps (blebs); with a
-    seed and amp but no lobes it gains a ragged, torn edge."""
-    cx, cy = at
-    t = np.linspace(0, 2 * np.pi, n, endpoint=False)
-    rng = np.random.default_rng(seed)
-    rr = np.full(n, float(r))
-    if lobes:
-        rr = rr + amp * r * np.abs(np.sin(lobes * t / 2.0))
-    if amp and not lobes:
-        rr = rr * (1.0 + amp * rng.uniform(-1.0, 1.0, n))
-    return np.stack([cx + rr * np.cos(t), cy + squash * rr * np.sin(t)], axis=1)
+def w(frac: float) -> float:
+    """The print width in inches for a figure block of `width=frac`, a little under the block (F007)."""
+    return round(frac * TEXT_BLOCK - 0.06, 2)
 
 
-def living_cell(c, at, r, nucleus=True, color=CYTO, seed=1, width=1.1):
-    """A living round cell: a tinted cytoplasm disc with a membrane skin and an optional nucleus."""
-    c.circle(at, r, fill=tint(color, 0.80), color=MEMBRANE, width=width)
-    if nucleus:
-        c.circle(at, 0.40 * r, fill=tint(DNA, 0.55), color=DNA, width=0.9)
-    return at
+def lead(c, p, q):
+    """A thin grey line from the words at `p` to the part at `q`."""
+    c.segment(p, q, color="muted", width=0.5)
 
 
-def blebbed_cell(c, at, r, nucleus=True, seed=3):
-    """A cell part way through ordered death: shrunk, with rounded blebs on its surface. Still sealed and quiet."""
-    pts = _blob(at, r, lobes=10, amp=0.16, seed=seed)
-    c.spline(pts, color=MEMBRANE, width=1.1, closed=True, fill=tint(CYTO, 0.80))
-    if nucleus:
-        c.circle(at, 0.34 * r, fill=tint(DNA, 0.45), color=DNA, width=0.9)
+def nucleus(c, at, r, name="n", k=0.55):
+    c.spline(shape.place(shape.blob(r, r, 0.06, shape.rng(name)), at), color=DNA, width=0.7, closed=True,
+             fill=tint(DNA, k))
 
 
-def parcels(c, at, r, n=5, seed=7, nucleus=True):
-    """Ordered death done: the cell broken into several small rounded sealed parcels in a loose cluster."""
-    cx, cy = at
-    rng = np.random.default_rng(seed)
-    ang = np.linspace(0, 2 * np.pi, n, endpoint=False) + rng.uniform(0, 1.0)
-    spread = 0.62 * r
-    for i, a in enumerate(ang):
-        pr = 0.30 * r * (0.85 + 0.3 * rng.uniform())
-        px, py = cx + spread * np.cos(a), cy + spread * np.sin(a)
-        c.circle((px, py), pr, fill=tint(CYTO, 0.80), color=MEMBRANE, width=1.0)
-        if nucleus and i % 2 == 0:
-            c.circle((px, py), 0.4 * pr, fill=tint(DNA, 0.45), color=DNA, width=0.7)
+def alive(c, at, r, name="cell", core=True, color=CYTO, k=0.8, width=0.9):
+    """A living cell, nearly round, with its nucleus."""
+    c.spline(shape.place(shape.blob(r, r, 0.035, shape.rng("alive", name)), at), color=MEMBRANE, width=width,
+             closed=True, fill=tint(color, k))
+    if core:
+        nucleus(c, at, 0.42 * r, name)
 
 
-def bursting_cell(c, at, r, seed=11, spill=True):
-    """Death by injury: a swollen cell with a ragged, torn membrane that spills its contents."""
-    pts = _blob(at, r, amp=0.12, seed=seed)
-    c.spline(pts, color=MEMBRANE, width=1.1, closed=True, fill=tint(CYTO, 0.86))
-    cx, cy = at
-    if spill:
-        rng = np.random.default_rng(seed + 1)
-        out = rng.uniform(-1, 1, (14, 2))
-        out = out[np.hypot(out[:, 0], out[:, 1]) > 0.3][:10]
-        for dx, dy in out:
-            d = np.hypot(dx, dy)
-            p = (cx + dx / d * r * (1.25 + 0.5 * d), cy + dy / d * r * (1.25 + 0.5 * d))
-            c.point(p, color=MEMBRANE, r=1.3)
+def blebbing(c, at, r, name="bleb", blebs=8):
+    """A cell part way through ordered death: shrunk, with round blebs on its skin and dense DNA. Still sealed."""
+    rs = shape.rng("blebbing", name)
+    parts = [shape.place(shape.blob(0.78 * r), at)]
+    for t in np.linspace(0, 2 * math.pi, blebs, endpoint=False) + rs.uniform(-0.12, 0.12, blebs):
+        parts.append(shape.place(shape.blob(r * rs.uniform(0.21, 0.32)), np.add(at, 0.8 * r * np.array([math.cos(t), math.sin(t)]))))
+    c.polygon(shape.union(parts, r / 30, blend=1.2), color=MEMBRANE, width=0.9, fill=tint(CYTO, 0.72))
+    nucleus(c, at, 0.34 * r, name, 0.25)
 
 
-def swollen_cell(c, at, r, nucleus=True, seed=9):
-    """Death by injury, part way: the cell swollen but not yet torn."""
-    c.circle(at, r, fill=tint(CYTO, 0.86), color=MEMBRANE, width=1.1)
-    if nucleus:
-        c.circle(at, 0.34 * r, fill=tint(DNA, 0.45), color=DNA, width=0.9)
+def parcels(c, at, r, name="parcels", n=6, core=True):
+    """Ordered death done: the cell broken into small round sealed parcels, some with a piece of dense DNA."""
+    rs = shape.rng("parcels", name)
+    for i in range(n):
+        t = 2 * math.pi * i / (n - 1) + 0.4
+        far = 0.0 if i == n - 1 else 0.68 * r
+        p = np.add(at, far * np.array([math.cos(t), math.sin(t)]))
+        s = r * rs.uniform(0.25, 0.31)
+        c.circle(tuple(p), s, fill=tint(CYTO, 0.72), color=MEMBRANE, width=0.8)
+        if core and i % 2:
+            c.circle(tuple(p), 0.42 * s, fill=tint(DNA, 0.25), color=DNA, width=0.5)
 
 
-def clearing_cell(c, at, r, seed=5):
-    """A larger neighbour or clearing cell, the one that swallows the parcels."""
-    pts = _blob(at, r, lobes=6, amp=0.08, seed=seed)
-    c.spline(pts, color=MEMBRANE, width=1.1, closed=True, fill=tint(CLEAR, 0.82))
-    c.circle(at, 0.30 * r, fill=tint(DNA, 0.5), color=DNA, width=0.8)
+def eater(c, at, r, name="eater"):
+    """A neighbour that has eaten the parcels: they lie in a pocket inside it, beside its own nucleus."""
+    c.spline(shape.place(shape.blob(r, 0.92 * r, 0.05, shape.rng("eater", name)), at), color=MEMBRANE, width=0.9,
+             closed=True, fill=tint(CLEAR, 0.8))
+    nucleus(c, (at[0] - 0.52 * r, at[1] + 0.32 * r), 0.3 * r, name)
+    pocket = (at[0] + 0.24 * r, at[1] - 0.14 * r)
+    c.circle(pocket, 0.52 * r, fill="white", color=MEMBRANE, width=0.6)
+    parcels(c, pocket, 0.46 * r, name, core=False)
 
 
-def birth_arrow(c, p, q, color="ink", label=None, pos="above"):
-    """Birth, that is division: a long smooth arrow."""
-    c.arrow(p, q, color=color, width=1.0)
-    if label:
-        mid = (np.asarray(p, float) + np.asarray(q, float)) / 2
-        c.text(mid, label, pos=pos, color=color, size="footnotesize")
+def burst(c, at, r, name="burst"):
+    """Death by injury: a swollen cell with a torn membrane, its contents spilled into the tissue."""
+    rs = shape.rng("burst", name)
+    ring = shape.spline(shape.blob(r, r, 0.07, rs), closed=True)
+    turn = np.degrees(np.arctan2(ring[:, 1], ring[:, 0])) % 360
+    c.polygon(shape.place(ring, at), color=None, fill=tint(CYTO, 0.9))
+    gaps = ((10, 52), (128, 168), (238, 276))
+    for (_, a), (b, _) in zip(gaps, gaps[1:] + ((370, 0),), strict=True):
+        i = np.nonzero((turn > a) & (turn < b))[0]
+        i = i[np.argsort(turn[i])]
+        arc = ring[i]
+        arc = np.vstack([arc[0] * 1.13, arc, arc[-1] * 1.12])      # the torn ends curl out
+        c.spline(shape.place(arc, at), color=MEMBRANE, width=1.1)
+    nucleus(c, (at[0] - 0.1 * r, at[1] - 0.05 * r), 0.36 * r, name, 0.7)
+    for a, b in gaps:
+        for _ in range(9):
+            t, far = math.radians(rs.uniform(a - 4, b + 4)), rs.uniform(0.72, 1.42)
+            c.circle((at[0] + far * r * math.cos(t), at[1] + far * r * math.sin(t)), r * rs.uniform(0.03, 0.055),
+                     color=MEMBRANE, width=0.4, fill=tint(CYTO, 0.4))
+        t = math.radians((a + b) / 2)
+        p = (at[0] + 1.02 * r * math.cos(t), at[1] + 1.02 * r * math.sin(t))
+        c.polygon(shape.place(shape.capsule(0.34 * r, 0.15 * r), p, math.degrees(t) + 25), color="energy", width=0.5,
+                  fill=tint("energy", 0.7))
 
 
-def death_arrow(c, p, q, color="ink", label=None, pos="below"):
-    """Death: a short blunt arrow that ends in a filled dot."""
-    p, q = np.asarray(p, float), np.asarray(q, float)
-    c.segment(p, q, color=color, width=1.6)
-    c.point(q, color=color, r=2.4)
-    if label:
-        c.text((p + q) / 2, label, pos=pos, color=color, size="footnotesize")
+def _turn(a):
+    """The unit vector at the angle a (degrees) to the left of upright."""
+    return np.array([-math.sin(math.radians(a)), math.cos(math.radians(a))])
 
 
-def finger_plate(c, at, scale=1.0, notch=0.0, free=0.0, mark_band=None, band_color=DEATH):
-    """A developing hand plate centred near `at`. With free=0 the hand is a smooth paddle with no gaps between the
-    fingers; as `free` grows from 0 to 1 the fingers draw apart and stand free. mark_band, when set, marks the tissue
-    between the five finger rays in band_color, the band of cells that dies. Gives back the finger centres and the tip
-    height. A schematic of shape, not size."""
-    cx, cy = at
-    s = scale
-    n = 5
-    fw = 0.33 * s                          # half-width of a finger
-    gap = free * 0.62 * s                   # the white gap that opens between the fingers
-    pitch = 2 * fw + gap
-    xs = [cx + (i - (n - 1) / 2) * pitch for i in range(n)]
-    palm_bot = cy - 1.25 * s
-    palm_top = cy + 0.35 * s
-    fh = 1.95 * s
-    c.rounded_rect(xs[0] - fw, palm_bot, xs[-1] + fw, palm_top + 0.1 * s, 0.45 * s,
-                   color=MEMBRANE, width=1.1, fill=tint(CYTO, 0.86))
-    if gap <= 1e-6:
-        # a fused paddle, the fingers not yet parted
-        c.rounded_rect(xs[0] - fw, palm_top - 0.3 * s, xs[-1] + fw, palm_top + fh, 0.5 * s,
-                       color=MEMBRANE, width=1.1, fill=tint(CYTO, 0.86))
-    else:
-        for k, x in enumerate(xs):
-            h = fh * (1.0 - 0.13 * ((k - (n - 1) / 2) / 2.0) ** 2)
-            c.rounded_rect(x - fw, palm_top - 0.3 * s, x + fw, palm_top + h, fw * 0.95,
-                           color=MEMBRANE, width=1.1, fill=tint(CYTO, 0.86))
-    if mark_band is not None:
-        for i in range(n - 1):
-            midx = (xs[i] + xs[i + 1]) / 2
-            band = _blob((midx, palm_top + 0.55 * fh), 0.22 * s, lobes=8, amp=0.12, seed=20 + i, squash=2.1)
-            c.spline(band, color=band_color, width=0.9, closed=True, fill=tint(band_color, 0.5))
-    return xs, palm_top + fh
+def limb(c, at, s, web=0.0, kind="hand", band=None, rays=False):
+    """A hand or a duck's foot, with the wrist below and the digits up. `s` is the length of the middle digit from the
+    middle of the palm at `at`. web: how far up the digits the tissue between them reaches, 0 to 1. band: the colour of
+    the tissue between the digits, drawn as cells. rays: the digits inside a flat plate, drawn faint."""
+    digits, foot = LIMB[kind], kind == "duck"
+    palm = shape.blob(0.2, 0.2) if foot else shape.blob(0.42, 0.40, power=2.5)
+    stalk = shape.tube([(0, 0), (0, -0.82)], 0.24 if foot else 0.52)
+    parts = [palm, stalk]
+    for a, far, wide in digits:
+        d = _turn(a)
+        parts.append(shape.tube([0.1 * d, (far - wide / 2) * d], wide))
+    if web:
+        for (a, far, wa), (b, far2, wb) in zip(digits, digits[1:], strict=False):
+            sag = 0.8 if foot else 1.03 if web > 0.95 else 0.86
+            t = np.linspace(0, 1, 9)
+            edge = [_turn(a + (b - a) * u) * web * (far + (far2 - far) * u) * (1 - (1 - sag) * math.sin(math.pi * u)) for u in t]
+            parts.append(np.vstack([[0, 0], edge]))
+    out = shape.union([np.asarray(q) for q in parts], 0.02, blend=1.6, step=0.03)
+    out = out[out[:, 1] > -0.72] if foot else out[out[:, 1] > -0.66]
+    start = int(np.argmax(np.hypot(*np.diff(np.vstack([out, out[:1]]), axis=0).T)))
+    out = np.roll(out, -(start + 1), axis=0)        # the outline is open at the wrist
+    c.polygon(shape.place(out, at, 0, s), color=None, fill=SKIN)
+    if band:
+        for (a, far, wa), (b, far2, wb) in zip(digits, digits[1:], strict=False):
+            top, low = 0.9 * web * min(far, far2) * (0.92 if foot else 1.0), 0.3 if foot else 0.46
+            rad = np.linspace(low, top, 8)
+            left = [_turn(a - math.degrees(math.asin((wa / 4 + 0.03) / r))) * r for r in rad]
+            right = [_turn(b + math.degrees(math.asin((wb / 4 + 0.03) / r))) * r for r in rad]
+            patch = np.vstack([left, right[::-1]])
+            c.polygon(shape.place(patch, at, 0, s), color=band, width=0.6, fill=tint(band, 0.55))
+            step = 0.085
+            grid = [(x + (step / 2 if j % 2 else 0), y) for j, y in enumerate(np.arange(0, 1.1, step * 0.87))
+                    for x in np.arange(-0.9, 0.9, step)]
+            grid = np.array(grid)
+            for p in grid[shape.inside(patch, grid)]:
+                c.point(tuple(shape.place(p, at, 0, s)), color=band, r=0.75)
+    if rays:
+        for a, far, wide in digits:
+            d = _turn(a)
+            c.polygon(shape.place(shape.tube([0.42 * d, (far - 0.13) * d], wide * 0.5), at, 0, s), color="muted", width=0.4,
+                      fill=tint("muted", 0.8))
+    c.spline(shape.place(out, at, 0, s), color=MEMBRANE, width=1.0)
+    if foot and not rays:
+        for a, far, wide in digits:
+            d, n = _turn(a), _turn(a + 90)
+            c.polygon([tuple(shape.place(q, at, 0, s)) for q in ((far - 0.02) * d + 0.04 * n, (far + 0.1) * d, (far - 0.02) * d - 0.04 * n)],
+                      color=MEMBRANE, width=0.5, fill=MEMBRANE)
+
+
+def scale(c, pivot, half, tilt=0.0, color="ink", high=0.42, drop=0.42, pan=0.3):
+    """A pair of scales: a stand, a beam that goes down on the left by `tilt` degrees, and two pans on strings. Gives
+    the middle of the floor of the left and of the right pan."""
+    x, y = pivot
+    c.polygon([(x - 0.16, y - high), (x + 0.16, y - high), (x, y)], fill=tint("muted", 0.8), color=color, width=0.8)
+    d = np.array([math.cos(math.radians(tilt)), math.sin(math.radians(tilt))])
+    floor = []
+    for sign in (-1, 1):
+        e = np.array(pivot) + sign * half * d
+        for side in (-1, 1):
+            c.segment(tuple(e), (e[0] + side * pan, e[1] - drop), color=color, width=0.5)
+        t = np.linspace(-1, 1, 15)
+        c.spline([(e[0] + pan * u, e[1] - drop - 0.09 * (1 - u * u)) for u in t], color=color, width=1.1)
+        floor.append((e[0], e[1] - drop - 0.09))
+    c.segment(tuple(np.array(pivot) - half * d), tuple(np.array(pivot) + half * d), color=color, width=1.8)
+    c.point(pivot, color=color, r=1.6)
+    return floor

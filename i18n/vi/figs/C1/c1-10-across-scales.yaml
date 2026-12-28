@@ -1,5 +1,9 @@
 # C1, Chapter 10, fig:across-scales. Vietnamese labels. The step size and speeds are set in maths
 # and units, the same in both languages.
-'a muscle fibre': 'một sợi cơ'
-'an arm lifts': 'một cánh tay nâng'
-'the short crooked arrow is a random walk, going nowhere': 'mũi tên cong ngắn là bước ngẫu nhiên, không đi tới đâu'
+"a motor:\\\\8 nm a step": "động cơ:\\\\8 nm mỗi bước"
+"a chloroplast:\\\\a few µm/s": "lục lạp:\\\\vài µm/s"
+"a white cell:\\\\18 µm/min": "bạch cầu:\\\\18 µm/phút"
+"a muscle fibre\\\\shortens": "một sợi cơ\\\\co ngắn"
+"a whole\\\\arm lifts": "cả cánh\\\\tay nâng lên"
+"a random walk, going nowhere": "bước ngẫu nhiên, không tới đâu"
+"motion in one direction": "chuyển động có hướng"

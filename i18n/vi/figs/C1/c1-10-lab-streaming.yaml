@@ -1,7 +1,8 @@
 # C1, Chapter 10, fig:lab-streaming. Vietnamese labels. The axis names and the speed in maths are
 # left in the shared form.
-'discs carried round a loop': 'các đĩa được chở vòng quanh'
-'one disc': 'một đĩa'
-'a random walk': 'bước ngẫu nhiên'
-'bends over': 'cong xuống'
-'(simulated)': '(mô phỏng)'
+"discs go round": "các đĩa chạy vòng"
+"one disc": "một đĩa"
+"a random walk": "bước ngẫu nhiên"
+"about 4 µm/s": "khoảng 4 µm/s"
+"time (s)": "thời gian (s)"
+"distance (µm)": "quãng đường (µm)"

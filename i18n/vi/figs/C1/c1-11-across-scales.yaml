@@ -1,9 +1,7 @@
 # C1, Chapter 11, fig:across-scales. Vietnamese labels.
-'\text{one bond}': '\text{một liên kết}'
-'\text{one cell}': '\text{một tế bào}'
-'\text{a sheet}': '\text{một tấm}'
-'\text{skin}': '\text{da}'
-'\text{an organ}': '\text{một cơ quan}'
-'\text{a body}': '\text{một cơ thể}'
-'\text{from one bond to one body}': '\text{từ một liên kết đến một cơ thể}'
-'not to scale': 'không theo tỉ lệ'
+"one bond:\\\\two cadherins": "một liên kết:\\\\hai cadherin"
+"one cell:\\\\thousands\\\\of bonds": "một tế bào:\\\\hàng nghìn\\\\liên kết"
+"a sheet:\\\\held, sealed,\\\\anchored": "một tấm:\\\\giữ, bịt,\\\\neo"
+"an organ:\\\\many sheets": "một cơ quan:\\\\nhiều tấm"
+"a body:\\\\the same\\\\few joins": "một cơ thể:\\\\cùng vài\\\\mối nối đó"
+"from one bond to one body": "từ một liên kết đến một cơ thể"

@@ -8,7 +8,7 @@ Follow the water out of the cucumber. The water crosses the membrane, which it c
 
 Picture a tank split by a membrane that passes water but not salt, as in @fig:c1-06-osmosis-why. On the left is pure water. On the right is salt water. The water molecules on both sides wander at random and knock against the membrane. Some that hit a gap go through. The question is which way more of them go.
 
-::: figure fig:c1-06-osmosis-why {fig=c1-06-osmosis-why width=0.85 alt="A tank split by a vertical membrane drawn as a row of narrow gaps. On the left, pure water, drawn as many small water molecules. On the right, salt water, with fewer water molecules because large salt ions take up room. Thin crooked arrows show water crossing both ways, more from left to right. The salt ions on the right bounce off the membrane."}
+::: figure fig:c1-06-osmosis-why {fig=c1-06-osmosis-why width=0.85 alt="A tank split by a vertical membrane drawn as a row of narrow gaps. On the left, pure water, drawn as many small water molecules. On the right, salt water, with fewer water molecules because large salt ions take up room. Thin crooked arrows show water crossing both ways, more from left to right. The salt ions stay on the right. Later the level on the right has risen, and the difference in height is marked h."}
 Pure water on the left, salt water on the right. The salt ions take up room, so a spoonful on the right holds slightly fewer water molecules. More water crosses from left to right than back, until something stops it.
 :::
 

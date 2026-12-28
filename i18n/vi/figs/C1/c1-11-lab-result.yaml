@@ -1,7 +1,6 @@
 # C1, Chapter 11, fig:lab-result. Vietnamese labels.
-'$\text{single cells}\;(\mathrm{\%})$': '$\text{tế bào đơn lẻ}\;(\mathrm{\%})$'
-'\text{simulated}': '\text{mô phỏng}'
-'\text{cold}': '\text{lạnh}'
-'\text{hot}': '\text{nóng}'
-'\text{lemon}': '\text{chanh}'
-'\text{soda}': '\text{soda}'
+"single cells (\\%), simulated": "tế bào đơn (\\%), mô phỏng"
+"cold": "lạnh"
+"hot water": "nước nóng"
+"with lemon": "pha chanh"
+"with soda": "pha baking soda"

@@ -1,14 +1,14 @@
 ---
 title: Cùng một DNA, được đọc khác nhau
 source: content/C1-cell-biology/16-many-kinds-of-cells/02-the-same-dna-read-differently.md
-source_hash: e12da8e5
+source_hash: b159c025
 translator: agent:vi-c1-16
 reviewed_by: ""
 ---
 
 Có hai cách mà các tế bào của một cơ thể có thể đến chỗ khác nhau, và @fig:c1-16-two-ways-to-differ vẽ chúng. Theo cách thứ nhất, mỗi tế bào vứt bỏ những gene nó không cần, và chỉ giữ gene của riêng mình. Khi đó một tế bào da sẽ giữ gene da và không giữ gene nào khác. Theo cách thứ hai, mỗi tế bào giữ cả bộ, và chỉ khác nhau ở chỗ nó đọc những gene nào. Nhìn từ bên ngoài, hai cách trông giống nhau. Để phân biệt chúng, ta phải yêu cầu một tế bào chứng tỏ nó còn giữ bao nhiêu gene.
 
-::: figure fig:c1-16-two-ways-to-differ {fig=c1-16-two-ways-to-differ width=0.9 alt="Hai cột. Cột trái, ghi nhãn vứt bỏ: một trứng với một bộ gene màu đầy đủ, rồi một tế bào da chỉ giữ gene da và một tế bào cơ chỉ giữ gene cơ. Cột phải, ghi nhãn bật và tắt: cùng một trứng, rồi một tế bào da có đủ bộ nhưng chỉ gene da sáng lên và một tế bào cơ có đủ bộ nhưng chỉ gene cơ sáng lên."}
+::: figure fig:c1-16-two-ways-to-differ {fig=c1-16-two-ways-to-differ width=0.9 alt="Hai cột. Cột trái, đề là vứt bỏ những gene không dùng tới: một trứng với đủ một hàng năm gene màu xanh, rồi một tế bào da chỉ giữ một gene, sáng lên, bên cạnh bốn chỗ trống, và một tế bào cơ chỉ giữ một gene khác. Cột phải, đề là giữ tất cả, chỉ bật một số: cùng một trứng, rồi một tế bào da có đủ hàng nhưng chỉ một gene sáng lên, và một tế bào cơ có đủ hàng nhưng chỉ một gene khác sáng lên."}
 Hai cách một tế bào có thể khác tế bào bên cạnh. Trái: nó chỉ giữ những gene nó dùng. Phải: nó giữ hết và chỉ thắp sáng một số. Thí nghiệm của @ev:gurdon cho thấy cơ thể dùng cách bên phải.
 :::
 
@@ -21,7 +21,7 @@ Phép thử sạch nhất là lấy nhân của một tế bào đã chuyên và
 
 *Quan sát.* Không có cách nào đọc một nhân và liệt kê gene của nó một cách trực tiếp. Vậy phép thử là cái mà nhân có thể dựng nên. Một con vật mới đầy đủ là bằng chứng mạnh nhất rằng cả bộ còn đó.
 
-*Kết quả.* Một số trứng này lớn lên thành nòng nọc bình thường, biết ăn, và vài con thành ếch trưởng thành. Nhân của một tế bào ruột, đặt vào một trứng, có thể chạy lại toàn bộ quá trình phát triển [@gurdon1962].
+*Kết quả.* Trong 726 trứng như vậy, 10 trứng lớn lên thành nòng nọc bình thường, biết ăn [@gurdon1962]. Một số con vật từ những lần chuyển nhân như thế về sau thành ếch trưởng thành, cả đực lẫn cái, và sinh sản được [@gurdon1966]. Nhân của một tế bào ruột, đặt vào một trứng, có thể chạy lại toàn bộ quá trình phát triển.
 
 *Loại trừ.* Nó loại trừ cách thứ nhất của @fig:c1-16-two-ways-to-differ: một tế bào ruột đã chuyên chưa vứt bỏ các gene khác của nó. Nó vẫn giữ gene cho mọi loại tế bào trong con ếch.
 

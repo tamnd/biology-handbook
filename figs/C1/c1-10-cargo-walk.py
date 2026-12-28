@@ -3,41 +3,45 @@ rail, while a loose molecule only wanders. Our own drawing. One unit is one micr
 
 import numpy as np
 
+from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
+from bhb.figlib.bio import shape
+from _c1_10 import THREAD, WATER, lead, motor, rail, random_walk, scalebar
 
-from _c1_10 import MEMBRANE, THREAD, WATER, crooked, random_walk, scalebar, smooth_arrow
 
 CODE = "C1"
 
 
-@figure("c1-10-cargo-walk", size=(4.25, 2.6),
+@figure("c1-10-cargo-walk", size=(4.25, 2.5),
         alt="A wide cell with microtubule rails running from near the central nucleus out to the edge. On one rail a "
             "motor drags a round sac in a straight smooth line towards the edge. Beside it a free small molecule has "
-            "a short crooked path that doubles back and makes little progress. A 5 micrometre scale bar.")
+            "a crooked path that doubles back and keeps no direction. A 5 micrometre scale bar.")
 def cargo_walk(c):
-    # the cell outline and nucleus
-    ang = np.linspace(0, 2 * np.pi, 200)
-    out = np.stack([14 * np.cos(ang), 9.5 * np.sin(ang)], axis=1)
-    c.path(out, color="ink", width=1.2, fill=tint("ink", 0.96), closed=True)
-    c.circle((0, 0), 3.2, fill=tint("dna", 0.8), color="dna", width=1.0)
-    c.text((0, 0), "nucleus", pos="center", color="dna")
-    # microtubule rails from the nucleus out to the edge
-    for a in np.linspace(0, 2 * np.pi, 9, endpoint=False):
-        p = np.array([3.2 * np.cos(a), 3.2 * np.sin(a)])
-        q = np.array([13.5 * np.cos(a), 9.0 * np.sin(a)])
-        c.segment(p, q, color=THREAD, width=0.9)
-    # a motor drags a sac straight out along one rail (long smooth arrow, in the accent)
-    a = np.radians(-18)
-    rail = lambda r: np.array([r * np.cos(a), r * np.sin(a)])
-    sac = rail(7.5)
-    c.circle(sac, 1.3, fill=tint(MEMBRANE, 0.6), color=MEMBRANE, width=1.0)
-    c.circle(rail(6.1), 0.5, fill=tint(THREAD, 0.5), color=THREAD, width=0.8)
-    smooth_arrow(c, rail(9.0), rail(12.0), color="accent", width=1.6)
-    c.text(sac + (0, 1.8), "sac, carried", pos="above", color="accent")
-    # a loose molecule wanders and makes little ground (thin crooked path and arrow)
-    rng = np.random.default_rng(5)
-    walk = random_walk(rng, (4.0, 4.5), 40, step=0.45)
-    c.path(walk, color=WATER, width=0.8)
-    crooked(c, walk[0], walk[-1], color=WATER, amp=0.25, waves=4, width=0.9)
-    c.text((5.5, 6.6), "loose molecule", pos="above", color=WATER)
-    scalebar(c, (4.0, -8.6), 5, r"5\ \mu\mathrm{m}")
+    inches(c, 4.25, 2.5)
+    s, mid = 0.105, (1.72, 1.3)            # inches for one micrometre
+    skin = shape.blob(12.6 * s, 9.6 * s, rough=0.03, rs=shape.rng("cargo-cell"), power=2.3) + np.array(mid)
+    c.polygon(skin, fill=tint("ink", 0.95), color="ink", width=1.3)
+    c.circle((1.16, 1.34), 3.0 * s, fill=tint("dna", 0.75), color="dna", width=1.0)
+    c.text((1.16, 1.34), "nucleus", pos="center", color="dna")
+    hub = np.array([1.62, 1.28])
+    for a in (-128, -95, -17, 42, 80, 118):
+        t = np.radians(a)
+        d = np.array([np.cos(t), np.sin(t)])
+        r = next(r for r in np.arange(0.3, 2.5, 0.01) if not shape.inside(skin, [hub + (r + 0.08) * d])[0])
+        rail(c, hub + 0.05 * d, hub + r * d)
+    c.circle(tuple(hub), 0.05, fill=tint(THREAD, 0.3), color=THREAD, width=0.6)
+    t = np.radians(-17)
+    u, v = np.array([np.cos(t), np.sin(t)]), np.array([-np.sin(t), np.cos(t)])
+    load = motor(c, hub + 0.52 * u, angle=-17, load=0.1)
+    c.arrow(tuple(load + 0.13 * u), tuple(load + 0.42 * u), color="accent", width=1.6)
+    lead(c, (3.18, 1.28), tuple(load + 0.4 * u + 0.04 * v))
+    lines(c, (3.2, 1.28), r"sac, carried\\by a motor", pos="right", align="left", color="accent", gap=0)
+    lead(c, (3.18, 2.02), tuple(hub + 0.82 * np.array([np.cos(np.radians(42)), np.sin(np.radians(42))])))
+    c.text((3.2, 2.02), "microtubule", pos="right", color=THREAD, gap=0)
+    walk = random_walk(3, (0, 0), 34, 0.05)
+    walk = walk - walk.mean(axis=0) + np.array([2.12, 0.78])
+    c.polyline(walk, color=WATER, width=0.8)
+    c.point(tuple(walk[-1]), color=WATER, r=2.2)
+    lead(c, (3.18, 0.62), tuple(walk[-1]))
+    c.text((3.2, 0.62), "loose molecule", pos="right", color=WATER, gap=0)
+    scalebar(c, (3.6, 0.24), 5 * s, r"5\ \mu\mathrm{m}")

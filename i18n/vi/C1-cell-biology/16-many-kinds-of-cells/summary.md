@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/C1-cell-biology/16-many-kinds-of-cells/summary.md
-source_hash: 20333395
+source_hash: fa116c40
 translator: agent:vi-c1-16
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ reviewed_by: ""
 
 @fig:c1-16-summary-ladder đặt cả chương lên một bức tranh.
 
-::: figure fig:c1-16-summary-ladder {fig=c1-16-summary-ladder width=0.95 alt="Bên trái, thang tiềm năng từ trứng toàn năng ở trên cùng xuống một tế bào đã chuyên ở dưới cùng, với một mũi tên hướng xuống ghi nhãn sự biệt hoá và một mũi tên hướng lên ghi nhãn tái lập trình. Bên phải, cây gia phả của máu mọc từ một tế bào gốc chậm đến hàng triệu tế bào trưởng thành tạo nhanh. Một dòng ngang giữa đọc: cùng một DNA, những gene khác nhau được bật."}
+::: figure fig:c1-16-summary-ladder {fig=c1-16-summary-ladder width=0.95 alt="Bên trái, thang tiềm năng từ trứng toàn năng ở trên cùng xuống một tế bào đã chuyên ở dưới cùng, với một mũi tên hướng xuống ghi nhãn sự biệt hoá và một mũi tên hướng lên ghi nhãn tái lập trình. Bên phải, cây gia phả của máu mọc từ một tế bào gốc chậm đến hàng triệu tế bào trưởng thành tạo nhanh. Một dòng ở dưới cùng đọc: cùng một DNA, những gene khác nhau được bật."}
 Cả chương trên một bức tranh. Che các nhãn và nói, cho mỗi mũi tên, cái gì thay đổi và cái gì giữ nguyên.
 :::
 
@@ -54,5 +54,5 @@ Gấp sách và trả lời trên giấy. Ba câu cuối trở lại các chươ
 7. Tái lập trình đổi cái gì trong một tế bào, và để cái gì giữ nguyên?
 8. Một tế bào tuyến tạo một hormone để gửi ra ngoài cơ thể. Hormone đi theo con đường nào bên trong tế bào? (Chương 8.)
 9. Khi một tế bào phân chia thành hai, mỗi tế bào con nhận một bộ nhiễm sắc thể đầy đủ như thế nào? (Chương 13.)
-10. Cơ thể tạo khoảng 330 tỷ tế bào mới một ngày, phần lớn là tế bào máu. Chuyện gì xảy ra nếu một dòng tế bào cứ phân chia và không dừng? (Chương 15.)
+10. Cơ thể tạo khoảng 330 tỉ tế bào mới một ngày, phần lớn là tế bào máu. Chuyện gì xảy ra nếu một dòng tế bào cứ phân chia và không dừng? (Chương 15.)
 :::

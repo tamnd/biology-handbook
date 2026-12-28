@@ -9,39 +9,53 @@ G protein docks at the bottom. Not to scale."""
 
 import numpy as np
 
-from bhb.figlib import figure
-from bhb.figlib import tint
+from _c1_kit import inches, lines
+from bhb.figlib import figure, tint
+from bhb.figlib.bio import shape
+from _c1_12 import GPROTEIN, RECEPTOR, SIGNAL, box, lead
 
-from _c1_12 import GPROTEIN, RECEPTOR, bilayer, gprotein, seven_helix, signal_dot
 
 CODE = "C1"
 
-X = 0.0
 
-
-@figure("c1-12-beta2-structure", size=(3.71, 3.3),
+@figure("c1-12-beta2-structure", size=(3.71, 2.75),
         alt="A side view of the beta-2 adrenergic receptor as a schematic. Seven plum helices stand in a bundle "
             "crossing a membrane marked by two dashed lines. A rust-red signal molecule sits in a pocket near the "
             "outer, upper end. Against the inner, lower end the three-part green G protein is docked, and one helix is "
             "swung outward to make room for it.")
 def beta2_structure(c):
-    # the two faces of the membrane, drawn as dashed lines, with a faint bilayer between
-    bilayer(c, -2.4, 2.4, 0.0, h=2.0, rh=0.26)
-    c.segment((-2.6, 1.0), (2.6, 1.0), color="muted", width=0.9, dash="dashed")
-    c.segment((-2.6, -1.0), (2.6, -1.0), color="muted", width=0.9, dash="dashed")
-    c.text((-2.7, 1.6), "outside", pos="left", color="muted")
-    c.text((-2.7, -1.6), "inside", pos="left", color="muted")
-
-    foot = seven_helix(c, X, 0.0, h=2.9, color=RECEPTOR, lit=False)
-
-    # a receptor helix swung out at the inner foot, to make room for the G protein
-    c.rounded_rect(-0.1, -1.45, 0.1, -0.1, 0.1, fill=tint(RECEPTOR, 0.4), color=RECEPTOR, width=0.9)
-    c.arc((X, -1.45), 0.55, 200, 250)
-    c.text((X - 0.2, -1.8), "helix swung out", pos="below", color=RECEPTOR, math=False)
-
-    # the signal molecule in the pocket near the outer end
-    signal_dot(c, (X, 1.0), r=0.26, key=False, label="signal", pos="above")
-
-    # the three-part G protein docked against the inner end
-    gx, gy = gprotein(c, (foot + 0.1, -1.7), color=GPROTEIN)
-    c.text((gx + 0.3, -2.3), "G protein", pos="below", color=GPROTEIN, math=False)
+    inches(c, 3.71, 2.75)
+    x, y, up = 1.55, 1.52, 0.36
+    # The oily middle of the membrane, a pale band between its two faces.
+    box(c, 0.1, y - up, 2.75, y + up, fill=tint("membrane", 0.82), color=None)
+    # Six straight rods; the sixth in the row swings its inner half out to the right.
+    step, wide = 0.165, 0.13
+    lean = (2, 3, 1, 0, -2, 0, 1)
+    for i in (4, 1, 3, 2, 0, 6):
+        a = x + (i - 3) * step
+        top = y + 0.62 - (0.2 if i in (2, 3, 4) else 0.03 * (i % 2))
+        low = y - 0.62 + (0.2 if i == 6 else 0.03 * (i % 3))
+        rod7 = shape.place(shape.capsule(top - low, wide, 80), (a, (top + low) / 2), 90 + lean[i])
+        c.polygon(rod7, fill=tint(RECEPTOR, 0.5), color=RECEPTOR, width=1.0)
+    line = shape.resample(shape.spline(np.array([(x + 2 * step, y + 0.6), (x + 2 * step + 0.01, y + 0.1), (x + 2 * step + 0.18, y - 0.35), (x + 2 * step + 0.34, y - 0.66)])), n=40)
+    c.polygon(shape.tube(line, np.full(40, wide)), fill=tint(RECEPTOR, 0.2), color=RECEPTOR, width=1.1)
+    c.arrow((x + 2 * step + 0.03, y - 0.78), (x + 2 * step + 0.3, y - 0.78), color="ink")
+    for v in (y - up, y + up):
+        c.segment((0.1, v), (2.75, v), color="muted", width=0.9, dash="dashed")
+    c.circle((x, y + 0.45), 0.1, fill=tint(SIGNAL, 0.25), color=SIGNAL, width=1.1)
+    # The G protein: one finger of alpha reaches up between the rods; beta and gamma hold on beside it.
+    finger = shape.tube(np.array([(x - 0.08, y - 0.86), (x - 0.02, y - 0.56)]), np.array([0.13, 0.1]))
+    lobe = shape.place(shape.blob(0.42, 0.27, rough=0.05, rs=shape.rng("alpha")), (x + 0.02, y - 1.08))
+    c.polygon(shape.place(shape.blob(0.1, 0.17), (x - 0.86, y - 1.06), 20), fill=tint(GPROTEIN, 0.8), color=GPROTEIN, width=1.0)
+    c.polygon(shape.place(shape.blob(0.27, 0.25, rough=0.05, rs=shape.rng("beta")), (x - 0.55, y - 1.08)), fill=tint(GPROTEIN, 0.7), color=GPROTEIN, width=1.0)
+    c.polygon(shape.union([finger, lobe], 0.03), fill=tint(GPROTEIN, 0.45), color=GPROTEIN, width=1.1)
+    for p, g in (((x + 0.02, y - 1.1), r"\alpha"), ((x - 0.56, y - 1.1), r"\beta"), ((x - 0.87, y - 1.07), r"\gamma")):
+        c.label(p, g, pos="center", color="ink")
+    c.text((0.02, y + 0.72), "outside", pos="right", color="muted", gap=0)
+    c.text((0.02, y - 0.62), "inside", pos="right", color="muted", gap=0)
+    lead(c, (2.62, y + 0.88), (x + 0.09, y + 0.5))
+    c.text((2.65, y + 0.88), "signal", pos="right", color=SIGNAL, gap=0)
+    lead(c, (2.62, y - 0.56), (x + 2 * step + 0.33, y - 0.5))
+    lines(c, (2.65, y - 0.56), r"helix\\swung out", pos="right", align="left", color=RECEPTOR, gap=0)
+    lead(c, (2.62, y - 1.1), (x + 0.42, y - 1.1))
+    c.text((2.65, y - 1.1), "G protein", pos="right", color=GPROTEIN, gap=0)

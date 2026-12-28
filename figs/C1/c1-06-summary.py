@@ -1,84 +1,59 @@
 """C1, Chapter 6, fig:summary. The whole chapter on one membrane. Above, osmosis: water crosses to the salty side. Below, four crossings in a row: the oil passing oxygen, a channel passing an ion fast downhill, a carrier turning a sugar downhill, and the sodium-potassium pump driving three sodium and two potassium uphill for one ATP. Downhill is free; uphill costs ATP. A drawing of our own, not to scale."""
 
-import numpy as np
 
+from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
+from _c1_06 import POTASSIUM, SODIUM, SOLUTE, WATER, crooked, ion, membrane, open_head, protein, sugar, water
 
-from _c1_06 import (POTASSIUM, PROTEIN, SODIUM, SOLUTE, WATER, atp_token,
-                    bilayer, crooked, ion, water)
 
 CODE = "C1"
 
 
-def open_head(c, p, q, color):
-    """A downhill, free crossing: a smooth arrow with an open chevron head."""
-    p, q = np.asarray(p, float), np.asarray(q, float)
-    c.segment(p, q, color=color, width=1.3)
-    u = (q - p) / np.hypot(*(q - p))
-    n = np.array([-u[1], u[0]])
-    for s in (1, -1):
-        c.segment(q, q - 0.5 * u + 0.36 * s * n, color=color, width=1.3)
 
 
-def body(c, x, w=1.1, h=1.4):
-    c.rounded_rect(x - w, -h, x + w, h, 0.35, fill=tint(PROTEIN, 0.5), color=PROTEIN)
-
-
-def hexagon(c, p, r=0.36):
-    t = np.linspace(0, 2 * np.pi, 6, endpoint=False) + np.pi / 6
-    c.polygon(np.stack([p[0] + r * np.cos(t), p[1] + r * np.sin(t)], axis=1),
-              fill=tint(SOLUTE, 0.4), color=SOLUTE)
-
-
-@figure("c1-06-summary", size=(5.0, 3.0),
-        alt="One lipid bilayer across the middle. Above it a crooked water arrow crosses to a salty side marked with solute dots, labelled water goes to the salt. Below, four crossings in a row: oxygen straight through the oil, an ion through an open channel on a downhill open-head arrow, a sugar turned by a carrier downhill, and the sodium-potassium pump driving three sodium and two potassium uphill with an ATP. A side bar reads downhill free, uphill ATP.")
+@figure("c1-06-summary", size=(5.0, 2.9),
+        alt="A single membrane across the picture, outside above and inside below, with five crossings in a row."
+            " A crooked arrow of water crosses to the salty side, with the words water goes to the salt. Oxygen"
+            " passes straight through the oil. A channel passes potassium ions out, fast and downhill. A carrier"
+            " turns a sugar in, downhill. The sodium-potassium pump moves three sodium out and two potassium in"
+            " with an ATP. A line below lists downhill: free, and uphill: ATP.")
 def summary(c):
-    bilayer(c, -14.5, 11, 0, h=2.0)
-    c.text((-14.8, 1.5), "outside", pos="left", color="muted")
-    c.text((-14.8, -1.5), "inside", pos="left", color="muted")
-
+    inches(c, 5.0, 2.9)
+    y, w = 1.62, 0.5
+    xw, xg, xc, xr, xp = 0.95, 1.5, 2.12, 2.94, 3.92
+    edges = [0.66] + [q for x in (xc, xr, xp) for q in (x - w / 2, x + w / 2)] + [4.86]
+    membrane(c, list(zip(edges[::2], edges[1::2])), y)
+    c.text((0, y + 0.42), "outside", pos="right", gap=0, color="muted")
+    c.text((0, y - 0.42), "inside", pos="right", gap=0, color="muted")
     # Osmosis: water crosses to the salty side.
-    xo = -12.0
-    for dx in (-0.6, 0.0, 0.6):
-        c.circle((xo + dx, -2.2), 0.24, fill=tint(SOLUTE, 0.3), color=SOLUTE)
-    crooked(c, (xo, 2.6), (xo, -1.3), color=WATER, amp=0.18, waves=3, width=1.3)
-    water(c, (xo, 3.1), r=0.26)
-    c.text((xo, 3.8), "water goes to the salt", pos="center", color=WATER)
-
-    # Oil: oxygen straight through.
-    xg = -7.0
-    c.circle((xg, 2.7), 0.3, fill=tint("light", 0.2), color="ink")
-    c.label((xg, 3.2), r"\mathrm{O_2}", pos="above")
-    c.arrow((xg, 2.3), (xg, -2.3), color="ink", width=1.2)
-    c.text((xg, -3.3), "oil", pos="center")
-
-    # Channel: an ion fast downhill, open head.
-    xc = -2.8
-    body(c, xc, w=0.9)
-    c.rounded_rect(xc - 0.3, -1.3, xc + 0.3, 1.3, 0.25, fill="white", color=None)
-    ion(c, (xc, 2.4), r"\mathrm{K^+}", POTASSIUM, r=0.4, size="footnotesize")
-    open_head(c, (xc, 1.9), (xc, -2.3), POTASSIUM)
-    c.text((xc, -3.3), "channel", pos="center")
-
+    for dx, dy in ((-0.14, -0.52), (0.02, -0.6), (0.16, -0.5), (-0.08, -0.7), (0.12, -0.72)):
+        c.circle((xw + dx, y + dy), 0.045, fill=tint(SOLUTE, 0.3), color=SOLUTE)
+    water(c, (xw, y + 0.52), r=0.06)
+    crooked(c, (xw, y + 0.44), (xw, y - 0.42), color=WATER, amp=0.03, waves=4, width=1.3)
+    lines(c, (xw, y + 0.82), r"water goes\\to the salt", color=WATER)
+    # The oil: oxygen straight through.
+    c.circle((xg, y + 0.52), 0.06, fill=tint("light", 0.2), color="ink")
+    c.label((xg, y + 0.58), r"\mathrm{O_2}", pos="above")
+    c.arrow((xg, y + 0.44), (xg, y - 0.52), color="ink", width=1.2)
+    # Channel: potassium, crowded inside, runs out downhill.
+    protein(c, xc, y, "pore", w)
+    ion(c, (xc, y - 0.48), r"\mathrm{K^+}", POTASSIUM, r=0.1, size="footnotesize")
+    open_head(c, (xc, y - 0.36), (xc, y + 0.6), POTASSIUM)
     # Carrier: a sugar turned downhill.
-    xr = 2.0
-    body(c, xr, w=1.0)
-    hexagon(c, (xr, 2.3))
-    open_head(c, (xr + 1.4, 2.0), (xr + 1.4, -2.0), SOLUTE)
-    c.text((xr, -3.3), "carrier", pos="center")
-
-    # Pump: 3 Na and 2 K uphill for one ATP.
-    xp = 7.5
-    body(c, xp, w=1.1)
-    ion(c, (xp - 0.5, 0.0), r"\mathrm{Na^+}", SODIUM, r=0.36, size="scriptsize")
-    ion(c, (xp + 0.5, 0.0), r"\mathrm{K^+}", POTASSIUM, r=0.36, size="scriptsize")
-    c.arrow((xp - 0.5, -2.3), (xp - 0.5, 2.3), color=SODIUM, width=1.3)
-    c.arrow((xp + 0.5, -2.3), (xp + 0.5, 2.3), color=POTASSIUM, width=1.3)
-    atp_token(c, (xp + 2.4, 0.0), w=1.5, h=0.8)
-    c.text((xp, -3.3), "pump", pos="center", color=PROTEIN)
-    c.text((xp, 3.4), "3 Na, 2 K uphill", pos="center", color="accent")
-
-    # Side bar: the one rule of the chapter.
-    c.rounded_rect(12.5, -1.6, 19.0, 1.6, 0.25, fill=tint("light", 0.12), color="muted")
-    c.text((15.75, 0.7), "downhill: free", pos="center")
-    c.text((15.75, -0.7), "uphill: ATP", pos="center", color="accent")
+    protein(c, xr, y, "in", w)
+    sugar(c, (xr, y + 0.5))
+    sugar(c, (xr, y - 0.09))
+    open_head(c, (xr, y - 0.2), (xr, y - 0.62), SOLUTE)
+    # Pump: 3 Na out and 2 K in, both uphill, for one ATP.
+    protein(c, xp, y, "closed", w)
+    c.arrow((xp - 0.12, y - 0.5), (xp - 0.12, y + 0.56), color=SODIUM, width=1.4)
+    c.arrow((xp + 0.12, y + 0.5), (xp + 0.12, y - 0.56), color=POTASSIUM, width=1.4)
+    c.label((xp - 0.14, y + 0.58), r"3\,\mathrm{Na^+}", pos="above left", gap=0, color=SODIUM)
+    c.label((xp + 0.14, y + 0.58), r"2\,\mathrm{K^+}", pos="above right", gap=0, color=POTASSIUM)
+    c.label((xp + 0.3, y - 0.45), r"\mathrm{ATP}\to\mathrm{ADP}", pos="right", gap=0, color="energy")
+    for x, name in ((xg, "oil"), (xc, "channel"), (xr, "carrier"), (xp, "pump")):
+        c.text((x, 0.76), name, pos="center", color="protein" if name != "oil" else "ink")
+    # The one rule of the chapter.
+    c.segment((0.66, 0.52), (4.86, 0.52), color="light", width=0.8)
+    c.text(((xg + xr) / 2, 0.36), "downhill: free", pos="center")
+    c.text((xp, 0.36), "uphill: ATP", pos="center", color="accent")

@@ -2,8 +2,8 @@
 title: Many kinds of cells
 ---
 
-::: figure fig:c1-16-opening-fan {fig=c1-16-opening-fan width=1 alt="At the top, one round fertilised egg cell. A fan of arrows leads down from it to eight very different cells drawn at one scale: a long nerve cell, a red blood cell, a white blood cell, a long thin muscle cell, a cube-shaped gut cell with a brush on top, a flat skin cell, a fat cell that is mostly one drop, and a bone cell with fine arms. A label reads: every cell below holds the same DNA as the egg."}
-One egg, and a few of the cell kinds it builds. The cells are drawn to scale. Each one carries the same DNA as the egg above it, yet each does a different job.
+::: figure fig:c1-16-opening-fan {fig=c1-16-opening-fan width=1 alt="At the top, one round fertilised egg cell. A fan of arrows leads down from it to eight very different cells, drawn at the same scale as the egg: a tiny red blood cell, a white blood cell, a nerve cell with branches and an axon that runs on, a piece of a striped muscle fibre, a tall gut cell with a brush on top, a bone cell with fine arms, a large fat cell that is mostly one drop, and a flat skin cell. A label reads: every cell below was made with the same DNA as the egg."}
+One egg, and a few of the cell kinds it builds. The cells are drawn to scale. Each one was made with the same DNA as the egg above it, yet each does a different job. The red blood cell has since thrown out its nucleus, and its DNA with it.
 :::
 
 You began as a single cell: one egg, fertilised by one sperm. That cell divided, and divided again, and in about nine months it had become a baby with some trillions of cells. An adult man has about \qty{3.6e13}{} cells [@hatton2023]. They are not all alike. A careful count of the adult body in 2006 found 411 kinds of cell, of which 145 were kinds of nerve cell [@vickaryous2006]. Older books say about 200, and newer methods that read genes give larger numbers, because there is no agreed way to count. However you count, the answer is in the hundreds.

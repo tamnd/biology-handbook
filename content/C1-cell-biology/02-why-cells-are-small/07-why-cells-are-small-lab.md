@@ -45,12 +45,12 @@ An adult cuts the onions. Cover glasses and slides can break: pick up pieces wit
 *Next.* Compare the third scale of one onion with its innermost scale. Do you find the large difference that the study found?
 :::
 
-::: figure fig:onion-photo {fig=c1-02-onion-photo width=0.75 alt="Living onion skin under a light microscope: long boxes side by side like bricks, with thin clear walls and a small round nucleus in many of them."}
-Living cells of onion skin. Find the wall between two cells and one nucleus. Then find a cell that you can measure from end to end. The photograph comes from an open library and not from our kit.
+::: figure fig:onion-photo {fig=c1-02-onion-photo width=0.75 alt="A drawing of living onion skin under a light microscope: long boxes side by side like bricks, with thin clear walls and a small round nucleus in many of them."}
+Living cells of onion skin. Find the wall between two cells and one nucleus. Then find a cell that you can measure from end to end. This is a drawing: your own photograph will be less tidy.
 :::
 
-::: figure fig:cheek-photo {fig=c1-02-cheek-photo width=0.75 alt="Flat, pale cells with uneven edges and one small dark nucleus each. Some lie single and some in a clump."}
-Cells from the inside of a cheek, from an open library. The edges are uneven because these cells are thin, flat and dead or dying: they were about to come off. Measure single cells and leave the clump.
+::: figure fig:cheek-photo {fig=c1-02-cheek-photo width=0.75 alt="A drawing of flat, pale cells with uneven edges and one small dark nucleus each. Some lie single and some in a clump."}
+Cells from the inside of a cheek, in a drawing. The edges are uneven because these cells are thin, flat and dead or dying: they were about to come off. Measure single cells and leave the clump.
 :::
 
 ::: figure fig:lab-scale {fig=c1-02-lab-scale width=0.8 alt="Two photographs drawn at the same zoom. Left: two lines of a printed scale, 1 millimetre apart, with the count of 1,450 pixels between them. Right: an onion cell with the count of 450 pixels from end to end."}
@@ -139,7 +139,7 @@ The data set `cell-sizes` holds 16 cells that this chapter used, with the specie
 *Next.* Add a cell of your own: the onion cell and the cheek cell that you measured.
 :::
 
-::: figure fig:data-lab-plot {fig=c1-02-data-lab-plot width=0.95 alt="Sixteen cells as points on a line with powers of ten, from 4 micrometres to 1 metre. Round cells have one sign and long cells another. Most points stand between 4 and 100 micrometres. The frog egg cell, the two giant bacteria, the stonewort, the nerve cell and the seaweed stand far to the right."}
+::: figure fig:data-lab-plot {fig=c1-02-data-lab-plot width=1 alt="Sixteen cells as points on a line with powers of ten, from 4 micrometres to 1 metre. Round cells have one sign and long cells another. Most points stand between 4 and 100 micrometres. The frog egg cell, the two giant bacteria, the stonewort, the nerve cell and the seaweed stand far to the right."}
 The 16 cells of the data set, by their longest length. Cover the names and guess: which of the points to the right of \qty{1}{mm} are single round balls?
 :::
 

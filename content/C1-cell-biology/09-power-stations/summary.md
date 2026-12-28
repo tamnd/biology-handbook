@@ -14,7 +14,7 @@ title: Summary
 
 @fig:summary-energy puts the chapter on one line.
 
-::: figure fig:summary-energy {fig=c1-09-summary-energy width=0.95 alt="A single loop. Sunlight enters a chloroplast on the left, which turns water and carbon dioxide into sugar and oxygen. An arrow of sugar leads to a mitochondrion on the right, which turns sugar and oxygen into carbon dioxide, water and ATP. From the mitochondrion, ATP flows to a row of small icons of work: a pump, a motor, a builder. The carbon dioxide and water return to the chloroplast, closing the loop."}
+::: figure fig:summary-energy {fig=c1-09-summary-energy width=0.95 alt="A single loop. Sunlight enters a chloroplast on the left, which turns water and carbon dioxide into sugar and oxygen. An arrow of sugar and oxygen leads to a mitochondrion on the right, which turns sugar and oxygen into carbon dioxide, water and ATP. From the mitochondrion, ATP flows to a row of small icons of work: a pump, a motor, a builder. The carbon dioxide and water return to the chloroplast, closing the loop."}
 The chapter in one picture. Cover the labels and name each arrow: what goes in, what comes out, and where the ATP is spent.
 :::
 

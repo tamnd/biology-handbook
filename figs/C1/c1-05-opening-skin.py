@@ -37,11 +37,11 @@ def opening_skin(c):
     # frame 1: the whole cell, about 20 micrometres, bar 5 micrometres
     frame(c, 0, 0, 3.2, 3.4)
     cell_d = 2.3
-    c.circle((1.6, 1.85), cell_d / 2, width=1.1)
-    c.circle((1.4, 2.0), 0.42, color="muted", width=0.9)
-    bar(c, (0.95, 0.3), cell_d * 5 / 20, "5 µm")
+    c.circle((1.6, 2.0), cell_d / 2, width=1.1)
+    c.circle((1.4, 2.1), 0.42, color="muted", width=0.9)
+    bar(c, (1.3, 0.52), cell_d * 5 / 20, "5 µm")
     assert round(cell_d * 5 / 20 / cell_d * 20) == 5
-    zc1 = (2.35, 2.55)
+    zc1 = (2.41, 2.81)
     zoom_box(c, zc1, 0.32)
 
     # frame 2: a small square of the edge, a thin double line, bar 100 nm
@@ -49,10 +49,10 @@ def opening_skin(c):
     a, b = np.array([4.75, 1.3]), np.array([6.85, 2.1])
     u = (b - a) / np.hypot(*(b - a))
     perp = np.array([-u[1], u[0]])
-    for off in (0.08, -0.08):
+    for off in (0.035, -0.035):
         pts = [(1 - t) * a + t * b + perp * (off + 0.03 * np.sin(6 * np.pi * t)) for t in np.linspace(0, 1, 24)]
-        c.path(pts, color=ACCENT, width=1.1)
-    bar(c, (5.3, 0.7), 0.7, "100 nm")
+        c.path(pts, color="membrane", width=0.8)
+    bar(c, (5.45, 0.92), 0.7, "100 nm")
     zc2 = (5.75, 1.6)
     zoom_box(c, zc2, 0.28)
 
@@ -60,14 +60,15 @@ def opening_skin(c):
     x0, x1 = 8.9, 11.6
     frame(c, 8.4, 0, 12.1, 3.4)
     ymid, length = 1.95, 0.42
-    bilayer(c, x0, x1, ymid, 0.3, length, head_r=0.1, tail_len=0.26, width=0.8)
+    bilayer(c, x0, x1, ymid, 0.3, length, head_r=0.1, tail_len=0.26, width=0.8,
+            skip=[(xp, 0.24) for xp in (9.5, 10.4, 11.2)])
     for xp in (9.5, 10.4, 11.2):
         protein_blob(c, (xp, ymid), 0.34, 2 * length + 0.5, width=0.9)
     protein_blob(c, (9.95, ymid + length + 0.45), 0.5, 0.42, width=0.9)
-    bar(c, (9.0, 0.35), 0.6, "4 nm")
+    bar(c, (9.83, 0.75), 2 * length, "4 nm")
 
     # the thin lines that link each frame to the small part of the one before
     for corner in ((zc1[0] + 0.32, zc1[1] + 0.32), (zc1[0] + 0.32, zc1[1] - 0.32)):
-        c.segment(corner, (4.5, corner[1] + 0.2 * (3.0 - corner[1])), color="muted", width=0.5, dash="dashed")
+        c.segment(corner, (4.5, 2.95 if corner[1] > zc1[1] else 0.45), color="muted", width=0.5, dash="dashed")
     for corner in ((zc2[0] + 0.28, zc2[1] + 0.28), (zc2[0] + 0.28, zc2[1] - 0.28)):
-        c.segment(corner, (8.4, 1.7), color="muted", width=0.5, dash="dashed")
+        c.segment(corner, (8.4, 3.35 if corner[1] > zc2[1] else 0.05), color="muted", width=0.5, dash="dashed")

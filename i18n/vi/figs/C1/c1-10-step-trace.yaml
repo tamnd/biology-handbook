@@ -1,3 +1,5 @@
 # C1, Chapter 10, fig:step-trace. Vietnamese labels. The axis names and the step size are
 # mathematical symbols and units, the same in both languages, so there is nothing to translate.
-{}
+"time (s)": "thời gian (s)"
+"position (nm)": "vị trí (nm)"
+"8 nm": "8 nm"

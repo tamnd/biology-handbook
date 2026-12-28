@@ -1,41 +1,42 @@
 """C1, Chapter 11, fig:chapter-map. The map of Holding on: a tall epithelial cell with the four joins down its side,
 each leading to its section. A drawing of our own, not to scale."""
 
-from _c1_11 import KERATIN, MATRIX, MEMBRANE, PORE, REACH
 
-from bhb.figlib import figure, tint
+from _c1_kit import inches
+from bhb.figlib import figure
+from _c1_11 import REACH, cell, foot, loop, mat, pore, zip_seal
 
 CODE = "C1"
 
-# The four joins, top of the cell to base, with the section each leads to.
-JOINS = [("seal", 30.0, "2", "the seal"), ("hold", 24.0, "3", "rivets and cables"),
-         ("share", 17.0, "4", "doors between cells"), ("anchor", 9.0, "5", "anchored to the ground")]
 
-
-@figure("c1-11-chapter-map", size=(4.7, 3.3), aspect="equal",
-        alt="A tall epithelial cell on the left with four joins marked down its side. From the top, an arrow leads "
-            "from the seal to a box for Section 2, from the rivets and cables to Section 3, from the pore between "
-            "cells to Section 4, and from the anchor at the base to Section 5. A separate box below, the plant wall, "
-            "is Section 6, and the lab hangs beneath it.")
+@figure("c1-11-chapter-map", size=(4.8, 2.75), aspect="equal",
+        alt="A tall epithelial cell on the left with four joins marked down its side. Arrows lead from each join"
+            " to a box. From the top: the seal leads to Section 2, the rivets and cables to Section 3, the pore"
+            " between cells to Section 4, and the anchor at the base to Section 5. A separate box at the bottom,"
+            " the plant wall, is Section 6, and a dashed arrow leads on to the lab.")
 def chapter_map(c):
-    # the tall cell
-    cx0, cx1, cy0, cy1 = 1.5, 8.5, 4.0, 34.0
-    c.rounded_rect(cx0, cy0, cx1, cy1, 1.0, fill=tint(MEMBRANE, 0.85), color=MEMBRANE, width=1.1)
-    c.segment((cx0 - 0.4, cy0 - 0.4), (cx1 + 0.4, cy0 - 0.4), color=MATRIX, width=2.0)   # the mat under the cell
-    bx = 17.0
-    for word, y, sec, title in JOINS:
-        colour = {"seal": REACH, "hold": REACH, "share": PORE, "anchor": MATRIX}[word]
-        c.circle((cx1, y), 0.9, fill=tint(colour, 0.4), color=colour, width=1.0)         # the join on the cell side
-        c.arrow((cx1 + 1.1, y), (bx - 0.3, y), color="muted", width=0.9)
-        c.rounded_rect(bx, y - 1.9, bx + 23.0, y + 1.9, 0.6, fill="white", color="ink", width=0.8)
-        c.label((bx + 1.3, y), rf"\mathbf{{{sec}}}", pos="center", color="accent")
-        c.text((bx + 2.8, y), rf"\text{{{word}: {title}}}", pos="right", color="ink")
-    # a hint of a keratin cable inside the cell
-    c.curve([(cx0 + 1.2, 9.0), (cx1 - 1.5, 16.0), (cx0 + 1.4, 23.0)], color=KERATIN, width=1.6, smooth=True)
-    # the plant wall box, Section 6, and the lab beneath
-    c.rounded_rect(bx, 1.0, bx + 23.0, 4.0, 0.6, fill=tint(MATRIX, 0.7), color="ink", width=0.8)
-    c.label((bx + 1.3, 2.5), r"\mathbf{6}", pos="center", color="accent")
-    c.text((bx + 2.8, 2.5), r"\text{the plant wall}", pos="right", color="ink")
-    c.rounded_rect(bx + 5.0, -3.4, bx + 18.0, -0.6, 0.6, fill="white", color="muted", width=0.8)
-    c.text((bx + 11.5, -2.0), r"\text{the lab}", pos="center", color="mutedtext")
-    c.arrow((bx + 11.5, 0.9), (bx + 11.5, -0.4), color="muted", width=0.9)
+    inches(c, 4.8, 2.75)
+    mat(c, 0.0, 0.95, 0.42, 0.52)
+    cell(c, 0.1, 0.6, 0.8, 2.55, nucleus=0.13)
+    x = 0.8
+    zip_seal(c, x, x + 0.1, 2.24, 2.48)
+    for y in (1.92, 1.8):
+        c.segment((x - 0.08, y), (x + 0.09, y), color=REACH, width=1.7)
+    loop(c, (x - 0.07, 1.86), -1, 0.3, 0.2)
+    pore(c, x, x, 1.4, high=0.2, past=0.1, molecule=0)
+    foot(c, 0.45, 0.63, 0.45)
+    for y, words, n, q in ((2.36, "the seal", 2, x + 0.12), (1.86, "rivets and cables", 3, x + 0.12), (1.36, "doors between cells", 4, x + 0.13),
+                           (0.86, "anchored to the ground", 5, None)):
+        c.rounded_rect(1.75, y - 0.17, 3.55, y + 0.17, 0.07, color="ink", width=0.9)
+        c.text((2.65, y), words, pos="center")
+        c.text((1.7, y + 0.05), str(n), pos="above left", color="accent", gap=0.5)
+        if q:
+            c.arrow((q, y if n != 4 else 1.4), (1.73, y), color="muted")
+    c.arrow((0.62, 0.55), (1.73, 0.82), color="muted")
+    c.rounded_rect(1.75, 0.03, 2.9, 0.37, 0.07, color="ink", width=0.9)
+    c.text((2.325, 0.2), "the plant wall", pos="center")
+    c.text((1.7, 0.25), "6", pos="above left", color="accent", gap=0.5)
+    c.rounded_rect(3.5, 0.03, 4.62, 0.37, 0.07, color="ink", width=0.9)
+    c.text((4.06, 0.2), "the lab", pos="center")
+    c.text((3.45, 0.25), "7", pos="above left", color="accent", gap=0.5)
+    c.arrow((2.92, 0.2), (3.48, 0.2), color="muted", dash="dashed")

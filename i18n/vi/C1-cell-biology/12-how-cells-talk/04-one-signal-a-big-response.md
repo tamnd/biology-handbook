@@ -1,7 +1,7 @@
 ---
 title: Một tín hiệu, một đáp ứng lớn
 source: content/C1-cell-biology/12-how-cells-talk/04-one-signal-a-big-response.md
-source_hash: ad290bbd
+source_hash: f553c39b
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Hãy nhìn lại @mech:camp-relay. Hai trong các bước của nó là loại có thể tạo nhiều từ một. Đó là các bước mà một enzyme được bật lên, vì một enzyme không chỉ hành động một lần. Một khi đã bật, nó làm việc trên phân tử này rồi phân tử kia, chừng nào nó còn bật. @fig:c1-12-amplification-cascade vẽ sự rộng ra này.
 
-::: figure fig:c1-12-amplification-cascade {fig=c1-12-amplification-cascade width=1 alt="Một cái phễu được vẽ thành bốn hàng rộng dần xuống dưới. Hàng trên, một thụ thể đã sáng. Hàng thứ hai, vài protein G được thụ thể đó bật lên. Hàng thứ ba, một adenylyl cyclase tạo ra nhiều chấm cyclic AMP. Hàng thứ tư, nhiều phân tử kinase, mỗi cái thêm các dấu phosphate vào nhiều enzyme đích, mỗi enzyme lại thay đổi nhiều phân tử đường. Các con số bên cạnh các hàng tăng từ một tới nhiều tới một trăm triệu."}
+::: figure fig:c1-12-amplification-cascade {fig=c1-12-amplification-cascade width=1 alt="Một cái phễu được vẽ thành năm hàng rộng dần xuống dưới. Hàng trên, một thụ thể đã sáng. Hàng thứ hai, khoảng mười protein G được thụ thể đó bật lên. Hàng thứ ba, nhiều vòng nhỏ cyclic AMP. Hàng thứ tư, các enzyme đích, mỗi enzyme có một dấu phosphate. Hàng thứ năm, một dòng lũ các phân tử đường. Các con số bên cạnh các hàng tăng từ một tới một trăm triệu, ở giữa là hệ số của từng bước."}
 Một tín hiệu trở thành một dòng lũ. Mỗi bước enzyme, được vẽ thành một chỗ rộng ra của phễu, tạo ra nhiều sản phẩm từ một đầu vào. Hai bước rộng nhất là các enzyme: adenylyl cyclase tạo ra cyclic AMP, và các enzyme ở đáy phân giải đường dự trữ.
 :::
 
@@ -34,7 +34,7 @@ Mỗi bước ở đó một tín hiệu bật lên một enzyme đều nhân t�
 
 Một tín hiệu không thể dừng lại sẽ tệ như không có tín hiệu. Nếu tim, một khi đã được một cơn sợ hãi làm nhanh lên, cứ giữ nhanh mãi mãi, thì cơn sợ hãi kế tiếp sẽ chẳng có nghĩa gì, và tim không thể chậm lại khi mối nguy đã qua. Vậy nên mọi bước có thể được bật lên cũng phải được tắt đi. @fig:c1-12-switching-off cho thấy ba công tắc tắt chính của trạm tiếp sức cyclic AMP.
 
-::: figure fig:c1-12-switching-off {fig=c1-12-switching-off width=0.9 alt="Trạm tiếp sức cyclic AMP được vẽ lại một lần nữa, với ba công tắc tắt được đánh dấu bằng những cái kéo. Thứ nhất, phân tử tín hiệu rời thụ thể. Thứ hai, protein G cắt GTP của chính nó và tắt đi, nhập lại thành một mảnh. Thứ ba, một enzyme gọi là phosphodiesterase cắt vòng của cyclic AMP thành một dạng thẳng, chết. Một dấu nhỏ thứ tư cho thấy một phosphatase kéo các dấu phosphate ra khỏi các protein đích."}
+::: figure fig:c1-12-switching-off {fig=c1-12-switching-off width=0.9 alt="Trạm tiếp sức cyclic AMP được vẽ lại một lần nữa, với bốn công tắc tắt đặt cạnh nhau; những cái kéo đánh dấu ba công tắc cắt. Thứ nhất, phân tử tín hiệu rời thụ thể. Thứ hai, protein G cắt GTP của chính nó và tắt đi, nhập lại thành một mảnh. Thứ ba, một enzyme gọi là phosphodiesterase cắt vòng của cyclic AMP thành một dạng thẳng, chết. Thứ tư, một phosphatase kéo các dấu phosphate ra khỏi các protein đích."}
 Tín hiệu dừng lại như thế nào. Phân tử rời thụ thể. Protein G tự tắt bằng bộ đếm giờ của nó. Một phosphodiesterase phá cyclic AMP. Và các phosphatase kéo các dấu phosphate ra. Mỗi công tắc bật đều có một công tắc tắt tương ứng.
 :::
 

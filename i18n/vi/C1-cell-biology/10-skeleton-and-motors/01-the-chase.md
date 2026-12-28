@@ -1,7 +1,7 @@
 ---
 title: Cuộc đuổi bắt
 source: content/C1-cell-biology/10-skeleton-and-motors/01-the-chase.md
-source_hash: 75df4465
+source_hash: 17fa041e
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -10,8 +10,8 @@ reviewed_by: ""
 
 Nó tìm ra vi khuẩn bằng cách nào? Một vi khuẩn, và mô bị thương quanh nó, rò ra những phân tử nhỏ vào trong dịch. Những phân tử này lan ra bằng khuếch tán, nên có nhiều hơn ở gần vi khuẩn và ít hơn ở xa. Độ dốc nồng độ này là một *gradient* (một độ dốc của nồng độ). *neutrophil* đọc *gradient* và bò ngược lên nó, về phía nơi có nhiều những phân tử này nhất. Sự chuyển động ngược lên một *gradient* của một hoá chất gọi là *chemotaxis* (sự vận động theo hoá chất). @fig:c1-10-chase-track lần theo tế bào ngược lên *gradient*.
 
-::: figure fig:c1-10-chase-track {fig=c1-10-chase-track width=0.8 alt="Một vi khuẩn hình que ở bên phải phát ra những vòng mờ nhạt tắt dần theo khoảng cách, vẽ thành một độ dốc có bóng. Một tế bào bạch cầu ở bên trái để lại một vệt ngoằn ngoèo gồm các vị trí trước đây của nó. Vệt trôi đều về bên phải, về phía vi khuẩn, với vài lần rẽ sai dọc đường. Một mũi tên mỏng ngoằn ngoèo ở một góc đánh dấu một phân tử tự do sẽ lang thang được bao xa trong cùng thời gian, một quãng đường ngắn hơn nhiều."}
-Con đường của một tế bào bạch cầu bò ngược lên một *gradient*. Tế bào rẽ sai, nhưng nó tiến được về phía vi khuẩn sau mỗi phút. Trong cùng thời gian, một phân tử tự do chỉ lang thang được quãng đường ngoằn ngoèo ngắn ngủi vẽ ở góc.
+::: figure fig:c1-10-chase-track {fig=c1-10-chase-track width=0.8 alt="Một vi khuẩn hình que ở bên phải phát ra những vòng mờ nhạt tắt dần theo khoảng cách, vẽ thành một độ dốc có bóng. Một tế bào bạch cầu ở bên trái để lại một vệt ngoằn ngoèo gồm các vị trí trước đây của nó. Vệt trôi đều về bên phải, về phía vi khuẩn, với vài lần rẽ sai dọc đường. Một đường mảnh ngoằn ngoèo ở một góc thay cho con đường của một phân tử tự do, con đường không có hướng nào."}
+Con đường của một tế bào bạch cầu bò ngược lên một *gradient*. Tế bào rẽ sai, nhưng nó tiến được về phía vi khuẩn sau mỗi phút. Một phân tử tự do cũng chuyển động, nhưng con đường của nó, phác ở góc, không có hướng nào. Ở đó chỉ vẽ kiểu đường đi, không vẽ độ dài.
 :::
 
 Hãy để ý các con số. Trong một thí nghiệm cẩn thận, các tế bào giống *neutrophil* leo lên một *gradient* của một peptide vi khuẩn với trung bình \qty{18}{\micro m/min} [@skoge2016]. So với một chiếc ô tô thì chậm, nhưng với một tế bào thì nhanh: tế bào đi hết chiều rộng của chính nó trong chưa đầy một phút, và nó giữ được như vậy hàng giờ.

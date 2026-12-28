@@ -17,7 +17,7 @@ Việc sao chép là cùng bước khởi đầu nguyên phân, và Chương 13 
 4. Tách các chị em. Không có một bản sao DNA mới, mỗi trong hai tế bào lại phân chia. Bây giờ các chromatid chị em của mỗi nhiễm sắc thể bị kéo rời nhau. Đây là giảm phân II. Kết quả là bốn tế bào, mỗi tế bào với 23 nhiễm sắc thể đơn.
 
 ::: figure fig:meiosis-overview {fig=c1-14-meiosis-overview width=1 alt="Bốn khung của một tế bào với hai cặp nhiễm sắc thể, một cặp dài và một cặp ngắn, các bản của mẹ ở một sắc độ và của cha ở một sắc độ khác. Khung 1: mỗi nhiễm sắc thể được sao thành hai chị em nối nhau. Khung 2: hai cặp xếp hàng ngang qua giữa, mỗi cặp thành một nhóm bốn. Khung 3: các cặp tách thành hai tế bào, mỗi tế bào với một nhiễm sắc thể dài và một ngắn, vẫn là các chị em nối nhau. Khung 4: trong mỗi tế bào các chị em tách ra, cho bốn tế bào, mỗi tế bào với một nhiễm sắc thể dài đơn và một ngắn đơn."}
-Giảm phân với hai cặp. Trong mỗi khung một điều xảy ra. Việc chia đôi ở khung 3, nơi cả cặp tách ra và các chị em thì không. Không theo tỷ lệ.
+Giảm phân với hai cặp. Trong mỗi khung một điều xảy ra. Việc chia đôi ở khung 3, nơi cả cặp tách ra và các chị em thì không. Không theo tỉ lệ.
 :::
 :::
 
@@ -45,7 +45,7 @@ Bây giờ bạn biết hai loại phân chia. Nguyên phân, từ Chương 13, 
 | Nó dùng để làm gì | Lớn lên, sửa chữa, giữ cơ thể | Tạo trứng và tinh trùng |
 
 ::: figure fig:mitosis-meiosis {fig=c1-14-mitosis-meiosis width=1 alt="Hai cột từ một tế bào lưỡng bội với hai cặp nhiễm sắc thể. Cột trái, nguyên phân, cho hai tế bào mỗi tế bào với hai cặp đầy đủ, giống như lúc khởi đầu. Cột phải, giảm phân, cho bốn tế bào mỗi tế bào với một nhiễm sắc thể của mỗi cặp, và các nhiễm sắc thể trong chúng là hỗn hợp của hai sắc độ vì các mảnh đã được đổi."}
-Đếm các nhiễm sắc thể ở hàng cuối của mỗi cột. Nguyên phân giữ hai bộ; giảm phân cho một bộ. Lưu ý rằng các tế bào giảm phân đều khác nhau. Không theo tỷ lệ.
+Đếm các nhiễm sắc thể ở hàng cuối của mỗi cột. Nguyên phân giữ hai bộ; giảm phân cho một bộ. Lưu ý rằng các tế bào giảm phân đều khác nhau. Không theo tỉ lệ.
 :::
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.17pt" height="175.16pt" viewBox="0 0 280.17 175.16">
 <!-- figure c1-03-domains-tree from figs/C1/c1-03-domains-tree.py, function domains_tree; fig:domains-tree -->
-<metadata id="m3-figure">{"name": "c1-03-domains-tree", "source": "figs/C1/c1-03-domains-tree.py", "function": "domains_tree", "labels": ["fig:domains-tree"], "sha256": "0f17a5afdb8a7a9cd4050e1780f9f3ab1f35b195ef7274cd8fdcf1808f1e1aeb", "alt": "A tree with three branches from one root. The left branch is Bacteria, with E. coli named. The right side splits into Archaea, with Haloferax and a group marked Asgard, and Eukaryotes with animals, plants and fungi. The Eukaryote branch rises from within the Archaea, close to the Asgard group. A note says the branch lengths are not times."}</metadata>
+<metadata id="m3-figure">{"name": "c1-03-domains-tree", "source": "figs/C1/c1-03-domains-tree.py", "function": "domains_tree", "labels": ["fig:domains-tree"], "sha256": "bd92ef46b96bee6c42bbce4a0b5037be3bdce66f1deaa3ec257f802a9e4db5e9", "alt": "A tree that grows from one root at the left. The top branch is Bacteria, with E. coli named. The other branch splits into two: Archaea, with Haloferax named and a group marked Asgard, and Eukaryotes, with animals, plants and fungi named. The Eukaryote branch joins the tree from within the Archaea, close to the Asgard group. A note says the branch lengths are not times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

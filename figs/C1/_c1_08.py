@@ -21,6 +21,8 @@ the same as in Chapter 2. The drawings are our own; the papers give the numbers,
 import numpy as np
 
 from bhb.figlib import tint
+from bhb.figlib.bio import shape
+
 
 MEMBRANE = "membrane"   # the plasma membrane, brown
 CYTO = "#F3ECDC"        # the living cytoplasm, a pale warm fill
@@ -32,137 +34,131 @@ TAG = "signal"          # the address tag: the signal piece and the mannose-6-ph
 RIBO = "rna"            # a ribosome, orange
 NUCLEUS = "dna"         # the nucleus, blue
 BLOOD = "energy"        # the blood, dark red
-
 FLOW = "ink"            # the flow of the pathway, a long smooth arrow
 
 
-def blob(centre, rx, ry, seed, wobble=0.1, n=64, modes=(2, 3, 5)):
-    """A closed organic outline about `centre`, roughly an ellipse of half-widths rx and ry, with a gentle wobble."""
-    rng = np.random.default_rng(seed)
-    a = np.linspace(0, 2 * np.pi, n, endpoint=False)
-    r = np.ones(n)
-    for m in modes:
-        r += wobble * rng.uniform(0.4, 1.0) * np.sin(m * a + rng.uniform(0, 2 * np.pi)) / m
-    return np.stack([centre[0] + rx * r * np.cos(a), centre[1] + ry * r * np.sin(a)], axis=1)
-
-
-def cargo_dot(c, at, r, label=None, pos="above"):
+def cargo_dot(c, at, r=0.045):
     """One piece of cargo, the protein the reader follows: a rust-red dot with a dark rim."""
     c.circle(at, r, fill=tint(CARGO, 0.25), color=CARGO, width=0.8)
-    if label:
-        c.label(at, label, pos=pos, color=CARGO)
 
 
-def tag_flag(c, base, tip, label=None, pos="right"):
+def tag_flag(c, base, tip):
     """The address tag: a pink triangular flag on a short stalk, from `base` (on the cargo) to `tip`. A triangle, not
     a dot, so the tag is never told by its colour alone."""
     base, tip = np.asarray(base, float), np.asarray(tip, float)
-    c.segment(base, tip, color=TAG, width=0.8)
+    c.segment(base, tip, color=TAG, width=0.9)
     d = tip - base
-    length = np.hypot(*d) + 1e-9
-    n = np.array([-d[1], d[0]]) / length
-    along = d / length
-    s = 0.5 * length
-    flag = [tip, tip + s * n - 0.55 * s * along, tip - 0.55 * s * along]
-    c.polygon(flag, fill=tint(TAG, 0.3), color=TAG, width=0.7)
-    if label:
-        c.label(tip + 0.5 * s * n, label, pos=pos, color=TAG)
-
-
-def grain(c, at, r, core=True, color=GRAIN, label=None, pos="right"):
-    """A secretory granule: an olive bag with a rust-red dense core (crystallised insulin). Without `core` it is a
-    young, empty bag."""
-    c.circle(at, r, fill=tint(color, 0.55), color=color, width=0.9)
-    if core:
-        c.circle(at, 0.79 * r, fill=tint(CARGO, 0.2), color=CARGO, width=0.6)
-    if label:
-        c.label(at, label, pos=pos)
-
-
-def vesicle(c, at, r, carries=True, color=GRAIN):
-    """A small transport vesicle: an olive ring. With `carries` it holds one cargo dot."""
-    c.circle(at, r, fill=tint(color, 0.6), color=color, width=0.8)
-    if carries:
-        cargo_dot(c, at, 0.42 * r)
-
-
-def clock(c, at, r, hands=(0.5, 0.0), label=None, pos="below"):
-    """A small clock face with two hands, and a time written below it. `hands` are the fractions of a turn (from 12
-    o'clock, clockwise) of the long and the short hand."""
-    at = np.asarray(at, float)
-    c.circle(at, r, fill="white", color="ink", width=0.7)
-    for frac, length in zip(hands, (0.84 * r, 0.56 * r)):
-        a = np.pi / 2 - 2 * np.pi * frac
-        c.segment(at, at + length * np.array([np.cos(a), np.sin(a)]), color="ink", width=0.8)
-    if label:
-        c.label(at + np.array([0, -r]), label, pos=pos, math=False, gap=2.6)
-
-
-def flow_arrow(c, pts, width=1.6):
-    """The flow of the pathway: one long smooth arrow in ink through the points."""
-    pts = np.asarray(pts, float)
-    c.spline(pts[:-1], color=FLOW, width=width, cap="round")
-    c.arrow(pts[-2], pts[-1], color=FLOW, width=width)
-
-
-def crooked_arrow(c, p, q, color="ink", wiggles=3, amp=0.18):
-    """A thin crooked arrow: diffusion or a leak, drawn as in Chapter 2."""
-    p, q = np.asarray(p, float), np.asarray(q, float)
-    d = q - p
     n = np.array([-d[1], d[0]])
-    n = n / (np.hypot(*n) + 1e-9)
-    t = np.linspace(0, 1, 2 * wiggles + 3)
-    pts = p + np.outer(t, d) + np.outer(amp * np.sin(np.pi * wiggles * t), n)
-    c.polyline(pts[:-1], color=color, width=0.7)
-    c.arrow(pts[-2], pts[-1], color=color, width=0.7)
+    c.polygon([tip, tip - 0.6 * n - 0.3 * d, tip - 0.6 * d], fill=tint(TAG, 0.3), color=TAG, width=0.7)
 
 
-def nucleus(c, at, r, label=None, pos="center"):
-    """The nucleus: a blue disc with a paler inside and a few chromatin squiggles."""
-    at = np.asarray(at, float)
-    c.circle(at, r, fill=tint(NUCLEUS, 0.55), color=NUCLEUS, width=1.0)
-    rng = np.random.default_rng(7)
-    for i in range(4):
-        a = 2 * np.pi * i / 4 + 0.3
-        s = np.linspace(0, 1, 16)
-        x = at[0] + r * 0.45 * np.cos(a) + r * 0.3 * np.sin(5 * np.pi * s + i)
-        y = at[1] + r * 0.45 * np.sin(a) + r * 0.3 * (s - 0.5)
-        c.polyline(np.stack([x, y], axis=1), color=tint(NUCLEUS, 0.2), width=0.5)
-    if label:
-        c.label(at, label, pos=pos, color="white" if pos == "center" else "ink")
+def grain(c, at, r, core=True, load=False):
+    """A secretory granule: an olive bag with a rust-red dense core (crystallised insulin). With `load` it is a young
+    bag with loose cargo."""
+    c.circle(at, r, fill=tint(GRAIN, 0.6), color=GRAIN, width=0.9)
+    if core:
+        c.circle(at, 0.7 * r, fill=tint(CARGO, 0.2), color=CARGO, width=0.6)
+    elif load:
+        for a in (90, 210, 330):
+            t = np.radians(a)
+            cargo_dot(c, (at[0] + 0.45 * r * np.cos(t), at[1] + 0.45 * r * np.sin(t)), 0.2 * r)
 
 
-def er_patch(c, at, w, h, sheets=3, seed=1, ribosomes=True):
-    """A folded sheet of rough endoplasmic reticulum, seen in section: stacked teal lines with orange ribosome dots on
-    the outer faces. A schematic for a whole-cell scene, not to scale."""
-    at = np.asarray(at, float)
-    rng = np.random.default_rng(seed)
-    for k in range(sheets):
-        y = at[1] + (k - (sheets - 1) / 2) * h / max(sheets, 1)
-        s = np.linspace(0, 1, 40)
-        x = at[0] + (s - 0.5) * w
-        yy = y + 0.06 * h * np.sin(2 * np.pi * 1.6 * s + k)
-        line = np.stack([x, yy], axis=1)
-        c.polyline(line, color=ER, width=1.2)
-        if ribosomes:
-            for i in range(0, 40, 6):
-                c.circle((x[i], yy[i] + 0.05 * h), 0.028 * w, fill=tint(RIBO, 0.2), color=RIBO, width=0.3)
+def vesicle(c, at, r=0.09):
+    """A small transport vesicle: an olive ring that holds one piece of cargo."""
+    c.circle(at, r, fill=tint(GRAIN, 0.7), color=GRAIN, width=0.9)
+    cargo_dot(c, at, 0.45 * r)
 
 
-def golgi_patch(c, at, w, h, sacs=5, cis_down=True):
-    """The Golgi apparatus as a stack of flat curved sacs in plum. cis_down puts the cis face at the bottom."""
-    at = np.asarray(at, float)
-    for k in range(sacs):
-        y = at[1] + (k - (sacs - 1) / 2) * h / sacs
-        bend = 0.09 * h * (1 - 2 * abs(k - (sacs - 1) / 2) / sacs)
-        s = np.linspace(-0.5, 0.5, 24)
-        x = at[0] + s * w * (0.82 + 0.18 * (k / sacs if cis_down else 1 - k / sacs))
-        yy = y + bend * (1 - (2 * s) ** 2)
-        c.polyline(np.stack([x, yy], axis=1), color=GOLGI, width=1.3)
+def flow_arrow(c, pts, width=1.5, color=FLOW, **kw):
+    """The flow of the pathway: one long smooth arrow in ink through the points."""
+    c.path(shape.spline(np.asarray(pts, float)), color=color, width=width, arrow="->", **kw)
 
 
-def vessel_band(c, x0, x1, y, h, label=None):
-    """A blood vessel: a dark-red band with a pale lumen, drawn along the lower edge of a scene."""
-    c.polygon([(x0, y), (x1, y), (x1, y - h), (x0, y - h)], fill=tint(BLOOD, 0.7), color=BLOOD, width=0.8)
-    if label:
-        c.label(((x0 + x1) / 2, y - h), label, pos="below")
+def sac(c, line, wide, color=ER, fill=None, width=0.9, swell=0.0):
+    """A flat bag of membrane along `line`, with round ends that may swell. Gives the outline."""
+    q = shape.resample(np.asarray(line, float), n=600)
+    q = q[np.unique(np.concatenate([np.arange(0, 600, 8), np.arange(0, 40, 2), np.arange(561, 600, 2), [599]]))]
+    s = np.concatenate([[0], np.cumsum(np.hypot(*np.diff(q, axis=0).T))])
+    d = np.minimum(s, s[-1] - s)
+    r = wide / 2 * (1 + swell * np.exp(-(d / (1.4 * wide)) ** 2))
+    r = r * np.sqrt(np.maximum(1 - (1 - np.minimum(d / (wide / 2), 1)) ** 2, 0))
+    n = shape.normals(q) * r[:, None]
+    out = np.vstack([q + n, (q - n)[::-1]])
+    c.polygon(out, fill=fill or tint(color, 0.72), color=color, width=width)
+    return out
+
+
+def ribosomes(c, line, away, r=0.022, step=0.075, start=0.08, faces=(1, -1)):
+    """Small ribosomes along both faces of a sac: dots at the distance `away` from its middle line."""
+    q = np.asarray(line, float)
+    long = shape.length(q)
+    k = max(int((long - 2 * start) / step), 2)
+    at = shape.resample(q, step=0.01)
+    n = shape.normals(at)
+    pick = np.linspace(start / long, 1 - start / long, k) * (len(at) - 1)
+    for i in pick.astype(int):
+        for f in faces:
+            c.circle(tuple(at[i] + f * away * n[i]), r, fill=tint(RIBO, 0.25), color=RIBO, width=0.4)
+
+
+def folds(at, r0, step, n, a0, a1):
+    """The middle line of one sheet folded round the nucleus: n arcs about `at` from the angle a0 to a1 (degrees),
+    joined by turns at their ends."""
+    at, out = np.asarray(at, float), []
+    for k in range(n):
+        r = r0 + k * step
+        d = np.radians(np.linspace(a0, a1, 40)[:: 1 if k % 2 == 0 else -1])
+        out.append(np.stack([at[0] + r * np.cos(d), at[1] + r * np.sin(d)], axis=1))
+        if k < n - 1:
+            end, way = d[-1], 1 if k % 2 == 0 else -1
+            m = at + (r + step / 2) * np.array([np.cos(end), np.sin(end)])
+            t = np.linspace(-np.pi / 2, np.pi / 2, 9)[1:-1]
+            u, v = np.array([np.cos(end), np.sin(end)]), way * np.array([-np.sin(end), np.cos(end)])
+            out.append(m + step / 2 * (np.outer(np.sin(t), u) + np.outer(np.cos(t), v)))
+    return np.vstack(out)
+
+
+def rough_er(c, at, r0, step, n, a0, a1, wide=0.055, r=0.02):
+    """The rough endoplasmic reticulum near the nucleus at `at`: one folded sheet with ribosomes on its outer face."""
+    line = folds(at, r0, step, n, a0, a1)
+    sac(c, line, wide)
+    ribosomes(c, line, wide / 2 + r, r=r, step=0.09)
+    return line
+
+
+def golgi(c, at, wide, high, n=5, angle=0.0, bow=0.12):
+    """The Golgi apparatus: a stack of flat curved sacs in plum, the cis face below (turned by `angle` degrees). Gives
+    the middle lines of the sacs, from cis to trans."""
+    rows = []
+    for k in range(n):
+        half = wide / 2 * (1 - 0.05 * k)
+        x = np.linspace(-half, half, 30)
+        y = (k - (n - 1) / 2) * high / n + bow * (1 - (x / half) ** 2) - bow / 2
+        line = shape.place(np.stack([x, y], axis=1), at, angle)
+        sac(c, line, 0.55 * high / n, color=GOLGI, width=0.8, swell=0.35)
+        rows.append(line)
+    return rows
+
+
+def nucleus(c, at, r, seed=1):
+    """The nucleus: a blue disc with its double envelope and loose threads of chromatin."""
+    c.circle(at, r, fill=tint(NUCLEUS, 0.82), color=NUCLEUS, width=0.8)
+    c.circle(at, 0.93 * r, color=NUCLEUS, width=0.5)
+    q = shape.thread(shape.place(shape.blob(0.78 * r, 0.78 * r, rough=0.0), at), np.random.RandomState(seed), 14 * r, 0.12 * r)
+    c.polyline(shape.spline(q), color=tint(NUCLEUS, 0.35), width=0.8)
+
+
+def big_ribosome(c, at, r=0.2):
+    """A ribosome with its two parts: the large one below, where the new chain comes out, the small one above, and the
+    messenger between the two."""
+    x, y = at
+    c.polygon(shape.place(shape.blob(0.8 * r, 0.42 * r, rough=0.05, rs=shape.rng("small")), (x, y + 0.72 * r)),
+              fill=tint(RIBO, 0.35), color=RIBO, width=0.8)
+    c.polygon(shape.place(shape.blob(r, 0.72 * r, rough=0.05, rs=shape.rng("large")), (x, y - 0.35 * r)),
+              fill=tint(RIBO, 0.6), color=RIBO, width=0.8)
+
+
+def lead(c, p, q):
+    """A thin line from a name to its thing."""
+    c.segment(p, q, color="muted", width=0.5)

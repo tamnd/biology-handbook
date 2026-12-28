@@ -1,14 +1,14 @@
 """C1, Chapter 2, fig:crossing-times. The time to diffuse a distance, for oxygen and for a protein."""
 
-import numpy as np
 
-from bhb.figlib import WIDE, figure
+from _c1_kit import inches, lines
+from bhb.figlib import figure
 from bhb.figlib import physics as ph
 
 from _c1_02 import CODE, KEY, D_PROTEIN, D_OXYGEN, YEAR, lg, decade_grid, log_line, time_dir  # noqa: F401
 
 # distance marks (micrometres) and their names
-PLACES = [(4.0, r"\textit{E. coli}"), (14.0, "body cell"), (1250.0, "frog egg"), (1.0e6, "nerve cell")]
+PLACES = [(4.0, r"\textit{E. coli}", -0.04), (14.0, "body\\\\cell", 0.08), (1250.0, "frog\\\\egg", 0), (1.0e6, "nerve\\\\cell", 0)]
 # time marks: (seconds, math label)
 TIMES = [(1.0, r"1\,\mathrm{s}"), (3600.0, r"1\,\mathrm{hour}"), (86400.0, r"1\,\mathrm{day}"),
          (YEAR, r"1\,\mathrm{year}")]
@@ -17,7 +17,7 @@ XLAB = [r"1\,\mu\mathrm{m}", r"10\,\mu\mathrm{m}", r"100\,\mu\mathrm{m}", r"1\,\
         r"10\,\mathrm{cm}", r"1\,\mathrm{m}"]
 
 
-@figure("c1-02-crossing-times", size=(WIDE, 3.4), aspect="auto",
+@figure("c1-02-crossing-times", size=(4.8, 3.4), aspect="auto",
         alt="A chart with powers of ten on both axes: distance from 1 micrometre to 1 metre, and time from a "
             "ten-thousandth of a second to ten thousand years. Two parallel lines rise two steps for each step "
             "across, one for oxygen and one, higher, for a protein. Marks on the time axis read one second, one "
@@ -30,18 +30,19 @@ def crossing_times(c):
     assert abs(time_dir(1e6, D_PROTEIN) / YEAR - 1584) < 2
     assert abs(time_dir(1, D_OXYGEN) - 0.00025) < 1e-9
     assert abs(time_dir(1e6, D_OXYGEN) / YEAR - 7.9) < 0.1
-    y0, y1 = -4.0, lg(1e4 * YEAR)
-    f = ph.Frame(c, (0, 6), (y0, y1))
-    decade_grid(c, f, XEXP, list(range(-4, 12)))
+    inches(c, 4.8, 3.4)
+    y0, y1 = -4.0, 12.0
+    f = ph.Frame(c, (0, 6), (y0, y1), box=(0.62, 0.5, 4.4, 2.8))
+    decade_grid(c, f, XEXP, list(range(-4, 13)))
     f.axes(x="", y="", xticks=XEXP, xticklabels=XLAB,
-           yticks=[lg(s) for s, _ in TIMES], yticklabels=[name for _, name in TIMES], grid=False, over=(0.2, 0.3))
-    for D, name, col, where in ((D_OXYGEN, "oxygen", "muted", 5.3), (D_PROTEIN, "protein", KEY, 4.1)):
+           yticks=[lg(s) for s, _ in TIMES], yticklabels=[name for _, name in TIMES], grid=False, over=(0.18, 0.18))
+    for D, name, col, where, pos in ((D_OXYGEN, "oxygen", "ink", 4.2, "below right"),
+                                     (D_PROTEIN, "protein", KEY, 3.9, "above left")):
         log_line(c, f, (1.0, time_dir(1, D)), (1e6, time_dir(1e6, D)), color=col, width=1.4)
-        c.label(f(where, lg(time_dir(10 ** where, D))), name, pos="above left", color=col, math=False)
-    poses = ["above left", "above right", "above", "above left"]
-    for (um, name), where in zip(PLACES, poses):
+        c.label(f(where, lg(time_dir(10 ** where, D))), name, pos=pos, color=col, math=False, gap=3)
+    for um, name, dx in PLACES:
         x = lg(um)
-        c.path([f(x, y0), f(x, y1)], color="muted", width=0.5, dash="dashed", layer=0)
-        c.label(f(x, y1), name, pos=where, size="footnotesize", gap=2, math=False)
-    c.label(f(6, y0), "distance", pos="below", gap=12, math=False)
-    c.label(f(0, y1), "time", pos="left", gap=12, math=False)
+        c.path([f(x, y0), f(x, y1)], color="muted", width=0.6, dash="dashed", layer=0)
+        lines(c, f(x, y1) + (dx, 0.02), name, pos="above", size="footnotesize")
+    c.text((4.68, 0.02), "distance", pos="above left")
+    c.text((0.55, 3.0), "time", pos="left")

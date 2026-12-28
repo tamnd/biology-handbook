@@ -23,8 +23,8 @@ def cell(c, x0, x1, top):
 
 
 @figure("c1-02-microvilli-photo", size=(HALF, 2.4), aspect="equal",
-        alt="Electron micrograph of the top of cells from the intestine. A dense, even brush of fine parallel "
-            "fingers covers the upper edge of each cell.")
+        alt="A drawing in the style of an electron micrograph of the top of cells from the intestine. A dense,"
+            " even brush of fine parallel fingers covers the upper edge of each cell.")
 def microvilli_photo(c):
     cell(c, -24, -1, 2)
     cell(c, 1, 24, 2)

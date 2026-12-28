@@ -1,7 +1,7 @@
 ---
 title: Ba lãnh giới
 source: content/C1-cell-biology/03-two-plans-of-cells/03-the-three-domains.md
-source_hash: 0fefa890
+source_hash: f53c8d98
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Bạn không thể biết hai tế bào liên hệ với nhau thế nào chỉ b
 
 Vậy có ba nhánh lớn của sự sống, **ba lãnh giới của sự sống**: Vi khuẩn, Vi khuẩn cổ và Sinh vật nhân thực. Hai nhóm đầu là sinh vật nhân sơ theo kiểu cấu tạo, không có nhân. Nhưng theo các phân tử của chúng thì vi khuẩn cổ là một thế giới riêng. Một số cách sao và đọc DNA của chúng gần với của ta hơn là với của vi khuẩn.
 
-::: figure fig:domains-tree {fig=c1-03-domains-tree width=0.9 alt="Một cây có ba nhánh chính mọc lên từ một gốc. Nhánh bên trái là Vi khuẩn, có E. coli được gọi tên. Phía bên phải tách thành hai: Vi khuẩn cổ, có Haloferax được gọi tên và một nhóm ghi là Asgard, và Sinh vật nhân thực, có động vật, thực vật và nấm được gọi tên. Nhánh Sinh vật nhân thực nối vào cây từ bên trong nhóm Vi khuẩn cổ, gần nhóm Asgard. Một ghi chú nói rằng chiều dài các nhánh không phải là thời gian."}
+::: figure fig:domains-tree {fig=c1-03-domains-tree width=0.9 alt="Một cây mọc từ một gốc ở bên trái. Nhánh trên cùng là Vi khuẩn, có E. coli được gọi tên. Nhánh còn lại tách thành hai: Vi khuẩn cổ, có Haloferax được gọi tên và một nhóm ghi là Asgard, và Sinh vật nhân thực, có động vật, thực vật và nấm được gọi tên. Nhánh Sinh vật nhân thực nối vào cây từ bên trong nhóm Vi khuẩn cổ, gần nhóm Asgard. Một ghi chú nói rằng chiều dài các nhánh không phải là thời gian."}
 Ba lãnh giới, vẽ từ việc so sánh các phân tử [@woese1990; @eme2017]. Sinh vật nhân thực mọc lên từ bên trong các vi khuẩn cổ, gần nhóm Asgard. Chiều dài các nhánh không phải là thời gian, và các nhóm đang sống chỉ nằm ở các đầu mút.
 :::
 

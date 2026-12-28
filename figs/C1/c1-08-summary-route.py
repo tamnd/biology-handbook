@@ -8,54 +8,63 @@ verissimo2013 and asai2022 (vesicle 60 to 80 nm, granule 250 nm)."""
 
 import numpy as np
 
-from bhb.figlib import WIDE, figure, tint
+from _c1_kit import inches, lines
+from bhb.figlib import figure, tint
+from _c1_08 import (BLOOD, CYTO, ER, FLOW, GOLGI, GRAIN, MEMBRANE, TAG, cargo_dot, flow_arrow, golgi, grain, lead, ribosomes, sac,
+    tag_flag, vesicle)
 
-from _c1_08 import (BLOOD, CYTO, ER, FLOW, GOLGI, MEMBRANE, TAG, clock, er_patch, flow_arrow, golgi_patch, grain,
-                    tag_flag, vesicle)
 
 CODE = "C1"
 
-T_GOLGI, T_GRANULE, T_CUT = 30, 2, 3        # minutes, hours, hours (boyer2023)
-VESICLE_LOW, VESICLE_HIGH, GRANULE_NM = 60, 80, 250      # nm (verissimo2013, asai2022)
 
-
-@figure("c1-08-summary-route", size=(WIDE, 2.6), aspect="auto",
-        alt="One road across a cell with five marks: the endoplasmic reticulum, the Golgi apparatus, a storage "
+@figure("c1-08-summary-route", size=(5.0, 2.75), alt="One road across a cell with five marks: the endoplasmic reticulum, the Golgi apparatus, a storage "
             "grain, and the cell membrane where a grain empties into the blood. A side branch leaves the Golgi "
             "apparatus towards a lysosome, marked with a tag. Above the road, the times: fold and check, 30 minutes "
             "to the Golgi, 2 hours to a grain, 3 hours to cut.")
 def summary_route(c):
-    assert T_GOLGI == 30 and T_GRANULE == 2 and T_CUT == 3
-    assert VESICLE_LOW == 60 and VESICLE_HIGH == 80 and GRANULE_NM == 250
-
-    c.rounded_rect(-8.3, -2.7, 7.6, 2.7, 1.0, fill=CYTO, color=MEMBRANE, width=1.4)
-    c.polygon([(7.6, 2.7), (9.2, 2.7), (9.2, -2.7), (7.6, -2.7)], fill=tint(BLOOD, 0.7), color=BLOOD, width=0.8)
-    c.text((8.4, -2.9), "blood", pos="below", color=BLOOD)
-
-    er_patch(c, (-6.2, 0.3), 1.7, 1.4, sheets=3)
-    vesicle(c, (-3.7, 0.1), 0.42)
-    golgi_patch(c, (-1.3, 0.0), 1.5, 1.4, sacs=5)
-    grain(c, (2.6, 0.0), 0.72, core=True)
-    grain(c, (6.9, 0.0), 0.6, core=False)                 # the granule fusing at the membrane
-
-    flow_arrow(c, [(-6.2, 0.3), (-3.7, 0.1), (-1.3, 0.0), (2.6, 0.0), (6.2, 0.0)])
-    for dx in (-0.2, 0.2):
-        c.circle((7.9 + dx, 0.0), 0.12, fill=tint("accent", 0.2), color="accent", width=0.4)
-
-    # the fork to the lysosome
-    c.spline([(-1.3, -0.9), (0.0, -1.7), (0.9, -2.0)], color=TAG, width=0.9)
-    tag_flag(c, (-0.3, -1.4), (0.2, -0.9))
-    c.circle((1.5, -2.0), 0.5, fill=tint("wall", 0.35), color="mutedtext", width=0.8)
-    c.text((1.9, -2.2), "lysosome", pos="right")
-
-    # the terms, where they act, set at stepped heights so the names do not run together
-    c.text((-6.2, -1.2), "endoplasmic reticulum", pos="below", color=ER)
-    c.text((-3.9, -2.4), "vesicle", pos="below")
-    c.text((-1.3, -1.9), "Golgi apparatus", pos="below", color=GOLGI)
-    c.text((2.9, -1.2), "secretory granule", pos="below")
-    c.text((6.9, 1.3), "exocytosis", pos="above", color=BLOOD)
-    c.text((-2.5, 2.4), "the secretory pathway", pos="above", color=FLOW)
-
-    clock(c, (-1.3, 1.6), 0.4, hands=(0.5, 0.25), label="30 min")
-    clock(c, (2.6, 1.6), 0.4, hands=(0.0, 0.17), label="2 h")
-    clock(c, (5.0, 1.6), 0.4, hands=(0.0, 0.25), label="3 h")
+    inches(c, 5.0, 2.75)
+    right, lo, hi, y = 4.1, 0.05, 2.3, 1.45
+    c.polygon([(0, lo), (right, lo), (right, hi), (0, hi)], fill=CYTO, color=None)
+    for a, b in ((lo, y - 0.12), (y + 0.12, hi)):
+        c.segment((right, a), (right, b), color=MEMBRANE, width=1.7)
+    c.polygon([(4.32, lo), (4.66, lo), (4.66, hi), (4.32, hi)], fill=tint(BLOOD, 0.75), color=None)
+    for x in (4.32, 4.66):
+        c.segment((x, lo), (x, hi), color=BLOOD, width=1.0)
+    # The stations: sheet, bag, stack, grain, open grain.
+    for k in range(3):
+        x = np.linspace(0.1, 0.92, 30)
+        line = np.stack([x, y - 0.2 + 0.2 * k + 0.02 * np.sin(9 * x + k)], axis=1)
+        sac(c, line, 0.06)
+        ribosomes(c, line, 0.03 + 0.02, r=0.02, step=0.11)
+    c.arrow((1.0, y), (1.14, y), color=FLOW, width=1.2)
+    vesicle(c, (1.27, y), 0.09)
+    c.arrow((1.4, y), (1.56, y), color=FLOW, width=1.2)
+    golgi(c, (1.82, y), 0.72, 0.42, n=5, angle=-90, bow=0.08)
+    c.arrow((2.07, y), (2.5, y), color=FLOW, width=1.2)
+    grain(c, (2.8, y), 0.2)
+    c.arrow((3.08, y), (3.62, y), color=FLOW, width=1.2)
+    a = np.radians(np.linspace(40, 320, 50))
+    bag = np.vstack([[(right, y + 0.12)], np.stack([right - 0.2 + 0.19 * np.cos(a), y + 0.19 * np.sin(a)], axis=1), [(right, y - 0.12)]])
+    c.polygon(bag, fill="white", color=None)
+    c.polyline(bag, color=MEMBRANE, width=1.7)
+    for q in ((-0.26, 0.05), (-0.2, -0.06), (-0.1, 0.03), (0.08, 0.05), (0.12, -0.05), (0.32, 0.1), (0.4, -0.03), (0.3, -0.15)):
+        cargo_dot(c, (right + q[0], y + q[1]), 0.03)
+    # The side branch to the lysosome.
+    flow_arrow(c, [(2.05, y - 0.22), (2.22, y - 0.52), (2.5, y - 0.72)], width=1.2, color=TAG)
+    tag_flag(c, (2.2, y - 0.5), (2.32, y - 0.24))
+    c.circle((2.76, y - 0.8), 0.19, fill=tint(GRAIN, 0.35), color=GRAIN, width=1.0)
+    for q in ((-0.08, 0.05), (0.06, 0.07), (0.01, -0.06)):
+        cargo_dot(c, (2.76 + q[0], y - 0.8 + q[1]), 0.028)
+    c.text((2.98, y - 0.8), "lysosome", pos="right", gap=0.5)
+    # The names, and the times above the road.
+    lines(c, (0.5, y - 0.55), r"endoplasmic\\reticulum", color=ER)
+    lines(c, (1.62, y - 0.68), r"Golgi\\apparatus", color=GOLGI)
+    c.text((2.8, y + 0.32), "secretory granule", pos="center")
+    c.text((3.68, 0.2), "exocytosis", pos="center")
+    lead(c, (3.76, 0.3), (3.86, y - 0.24))
+    lines(c, (0.5, 2.05), r"fold and check", color="muted")
+    for x, words in ((1.82, "30 min"), (2.8, "2 h"), (3.5, r"3 h: cut")):
+        c.text((x, 2.05), words, pos="center", color="muted")
+    c.text((2.05, 2.46), "the secretory pathway", pos="center")
+    c.arrow((3.0, 2.46), (3.9, 2.46), color=FLOW, width=1.0)
+    c.text((4.49, 2.46), "blood", pos="center", color=BLOOD)

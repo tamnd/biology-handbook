@@ -44,7 +44,7 @@ What does a real potato give? Its own contents balance a pressure of about \qty{
 The six cups. The strips in the weak sugar waters on the left swell and go firm; those in the strong sugar waters on the right go limp and thin. Not to scale.
 :::
 
-::: figure fig:c1-06-potato-plot {fig=c1-06-potato-plot width=0.8 alt="A graph with sucrose concentration from 0 to 0.5 moles per litre across, and change in weight from minus 15 to plus 15 percent up. Five pale points at each concentration with a mean and an error bar: about plus 12, plus 7, plus 2, minus 4, minus 9 and minus 13 percent. A straight line through the means crosses zero near 0.27 moles per litre."}
+::: figure fig:c1-06-potato-plot {fig=c1-06-potato-plot width=0.8 alt="A graph with sucrose concentration from 0 to 0.5 moles per litre across, and change in weight from minus 15 to plus 15 percent up. Five pale points at each concentration with a mean and an error bar: about plus 13, plus 8, plus 4, minus 2, minus 7 and minus 11 percent. A straight line through the means crosses zero near 0.27 moles per litre."}
 Simulated result of @lab:potato. The line crosses zero near \qty{0.27}{mol/L}, close to the \qty{0.29}{mol/L} expected from the measured osmotic pressure of a potato [@bland1985]. Your potato may differ: a stored one is stronger than a fresh one.
 :::
 
@@ -82,8 +82,8 @@ An adult cuts the onion. Cover glasses and slides can break: pick up pieces with
 *Next.* Time how long the pulling-away takes in strong and in weak salt water. Which is faster, and does that fit osmosis?
 :::
 
-::: figure fig:c1-06-onion-plasmolysis {fig=c1-06-onion-plasmolysis width=0.8 alt="Two photographs of red onion skin cells side by side. Left, in plain water: each box-shaped cell is filled to its wall with even red colour. Right, in salt water: in each cell the red part has shrunk into a rounded blob near the middle, with a clear colourless gap between it and the wall."}
-Red onion cells before and after salt water, from an open library. Left, the red living part fills each cell to the wall. Right, it has pulled away from the wall: the cell is plasmolysed. The photographs come from an open library, not from our kit.
+::: figure fig:c1-06-onion-plasmolysis {fig=c1-06-onion-plasmolysis width=0.8 alt="Two drawings of red onion skin cells side by side. Left, in plain water: each box-shaped cell is filled to its wall with even red colour. Right, in salt water: in each cell the red part has shrunk into a rounded blob near the middle, with a clear colourless gap between it and the wall."}
+Red onion cells before and after salt water. Left, the red living part fills each cell to the wall. Right, it has pulled away from the wall: the cell is plasmolysed. Both pictures are drawings, not photographs.
 :::
 
 ## The ion table

@@ -14,7 +14,7 @@ Now follow what happens at fertilisation. A normal gamete carries one copy of ea
 A karyotype with trisomy 21: three copies of chromosome 21 in place of two, circled. Every other chromosome is a normal pair. Compare with the normal karyotype in @fig:karyotype.
 :::
 
-Why chromosome 21? An extra copy of any chromosome upsets the balance of the cell, because the dose of every gene on it is raised by half. For most chromosomes this is too much, and the embryo does not survive to birth. Chromosome 21 is the smallest human chromosome and carries the fewest genes, so a third copy is one of the few that an embryo can survive with, though not without harm. This is why trisomy 21 is the most common trisomy seen at birth.
+Why chromosome 21? An extra copy of any chromosome upsets the balance of the cell, because the dose of every gene on it is raised by half. For most chromosomes this is too much, and the embryo does not survive to birth. Chromosome 21 is the shortest human chromosome and, apart from the Y, carries the fewest genes that code for proteins, so a third copy is one of the few that an embryo can survive with, though not without harm. This is why trisomy 21 is the most common trisomy seen at birth.
 
 ::: evidence ev:where-extra (Where the extra chromosome comes from)
 *Question.* In trisomy 21, which parent and which division gives the extra chromosome 21, and what raises the chance?

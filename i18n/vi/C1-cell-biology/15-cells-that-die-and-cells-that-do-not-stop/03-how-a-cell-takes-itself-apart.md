@@ -1,7 +1,7 @@
 ---
 title: Tế bào tự tháo rời mình ra sao
 source: content/C1-cell-biology/15-cells-that-die-and-cells-that-do-not-stop/03-how-a-cell-takes-itself-apart.md
-source_hash: e8aa3379
+source_hash: 210fd913
 translator: agent:vi-c1-15
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Một tế bào chết có chủ đích đi qua các bước dưới đây. Mỗ
 4. Tế bào tự gói mình lại. Tế bào co lại, DNA bị cắt thành những mảnh đều nhau, và tế bào bọc chất bên trong vào những gói nhỏ niêm kín. Không có gì tràn ra.
 5. Một láng giềng dọn nó. Các gói mang trên bề mặt một dấu hiệu nói "hãy ăn tôi". Một tế bào láng giềng hoặc một tế bào dọn dẹp nuốt chúng, và vật liệu được dùng lại. Không báo động nào nổi lên.
 
-::: figure fig:death-switch {fig=c1-15-death-switch width=1 alt="Một dải năm ô cho thấy một tế bào đi qua cái chết có trật tự. Ô 1: một mũi tên tín hiệu tới một tế bào khoẻ mạnh hình tròn. Ô 2: một đòn cân bên trong tế bào lật từ một quả cân sự sống sang một quả cân cái chết. Ô 3: những hình cái kéo nhỏ chuyển từ xám sang hoạt động và bắt đầu cắt. Ô 4: tế bào co lại và vỡ thành vài gói nhỏ niêm kín, với DNA của nó bị cắt thành những vạch đều nhau vẽ bên cạnh. Ô 5: một tế bào láng giềng lớn hơn nuốt các gói, không để lại gì."}
+::: figure fig:death-switch {fig=c1-15-death-switch width=1 alt="Một dải năm ô cho thấy một tế bào đi qua cái chết có trật tự. Ô 1: một mũi tên tín hiệu tới một tế bào khoẻ mạnh hình tròn. Ô 2: một đòn cân bên trong tế bào lật từ một quả cân sự sống sang một quả cân cái chết. Ô 3: trong các protein cắt, vẽ là những đĩa tròn, một cái còn xám và khép, hai cái đã thức, mở ra và đang cắt các chuỗi. Ô 4: tế bào co lại và vỡ thành vài gói nhỏ niêm kín, với DNA của nó bị cắt thành những đoạn đều nhau vẽ bên dưới. Ô 5: một tế bào láng giềng lớn hơn nuốt các gói, không để lại gì."}
 Cái chết có trật tự như một chương trình năm bước, khớp với các bước của @mech:death-switch. Tế bào tự gói mình vào các gói niêm kín mà một láng giềng dọn, nên không có gì rò ra và không báo động nào nổi lên. Hãy so với sự vỡ và tràn của cái chết do tổn thương trong @fig:two-deaths.
 :::
 :::

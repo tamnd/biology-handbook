@@ -3,34 +3,41 @@ the nucleosome beads sit loosely spaced, a copying machine (polymerase) rides th
 the gene is on. Dense heterochromatin: the beads are packed into a tight block with no room for a machine, the gene is
 off. A schematic of our own, not to scale."""
 
-import numpy as np
 
+from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
+from bhb.figlib.bio import shape
+from _c1_07 import CARRIER, DNA, READ, SHUT, bead
 
-from _c1_07 import CARRIER, DNA, READ, SHUT
-from _c1_07 import bead, wavy
 
 CODE = "C1"
 
 
-@figure("c1-07-eu-hetero", size=(4.25, 2.4), panels=2,
-        alt="Two states of the same DNA. Left, open chromatin: beads spaced loosely on the thread, a copying machine "
+@figure("c1-07-eu-hetero", size=(4.55, 2.0), alt="Two states of the same DNA. Left, open chromatin: beads spaced loosely on the thread, a copying machine "
             "on a bare stretch with an RNA strand coming off, marked on. Right, packed chromatin: the beads pressed "
             "into a tight block with no machine, marked off.")
-def eu_hetero(a, b):
-    # Left: open euchromatin, read by a copying machine.
-    a.polyline(wavy(-2.6, 2.6, 0.0, amp=0.18, waves=5, n=120), color=DNA, width=1.0)
-    for x in (-2.1, -1.3, 1.6, 2.3):
-        bead(a, (x, 0.12 * np.sin(x * 2)), 0.3)
-    a.rounded_rect(-0.4, -0.5, 0.6, 0.6, 0.25, fill=tint(CARRIER, 0.4), color=CARRIER, width=1.0)
-    a.polyline(wavy(0.3, 1.1, 0.9, amp=0.12, waves=3, n=40), color="rna", width=1.2)
-    a.text((0.1, 1.3), "copying machine", pos="above", color=CARRIER, size="footnotesize")
-    a.text((0, -1.4), "open: can be read", pos="below", size="footnotesize")
-    a.text((-2.2, 1.5), r"\textbf{on}", pos="above", color=READ)
-
-    # Right: dense heterochromatin, no room for a machine.
-    for r in range(4):
-        for col in range(5):
-            bead(b, (-1.6 + col * 0.8, 1.0 - r * 0.62), 0.32)
-    b.text((0, -1.4), "packed: cannot", pos="below", size="footnotesize")
-    b.text((-2.0, 1.9), r"\textbf{off}", pos="above", color=SHUT)
+def eu_hetero(c):
+    inches(c, 4.55, 2.0)
+    # Left: open chromatin, read by a copying machine.
+    y = 0.95
+    at = [(0.2, y + 0.06, 20), (0.52, y - 0.08, -15), (1.62, y - 0.06, 12), (1.95, y + 0.07, -20)]
+    c.spline([(0, y - 0.05)] + [(a, b) for a, b, _ in at[:2]] + [(0.78, y), (1.1, y), (1.4, y)] +
+             [(a, b) for a, b, _ in at[2:]] + [(2.15, y)], color=DNA, width=1.3)
+    for a, b, turn in at:
+        bead(c, (a, b), 0.13, turn)
+    c.polygon(shape.place(shape.blob(0.23, 0.17, rough=0.05, rs=shape.rng("machine")), (1.09, y + 0.03)),
+              fill=tint(CARRIER, 0.6), color=CARRIER, width=1.0)
+    c.segment((0.84, y), (1.34, y), color=DNA, width=1.3)
+    c.spline([(1.12, y + 0.02), (1.2, y + 0.24), (1.36, y + 0.28), (1.46, y + 0.42), (1.64, y + 0.42)], color="rna",
+             width=1.4)
+    c.text((1.68, y + 0.42), "RNA", pos="right", gap=0, color="rna")
+    lines(c, (0.72, y + 0.52), r"copying\\machine", color=CARRIER)
+    c.segment((0.88, y + 0.33), (0.99, y + 0.18), color="muted", width=0.5)
+    c.text((1.07, 0.4), "open: can be read", pos="center")
+    c.label((1.07, 0.12), r"\textbf{on}", pos="center", math=False, color=READ)
+    # Right: packed chromatin, no room for a machine.
+    for row in range(4):
+        for k in range(6):
+            bead(c, (2.86 + 0.235 * k + 0.1175 * (row % 2), 0.68 + 0.205 * row), 0.117, 35 * ((k + row) % 3) - 30)
+    c.text((3.5, 0.4), "packed: cannot", pos="center")
+    c.label((3.5, 0.12), r"\textbf{off}", pos="center", math=False, color=SHUT)

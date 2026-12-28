@@ -28,7 +28,7 @@ $$ (x_1+x_2)^2 = x_1^2 + x_2^2 + 2x_1x_2. $$
 
 With a coin, the last term is $+2$ when both steps go the same way and $-2$ when they do not. Each happens half of the time, so its mean is zero. @fig:step-sum shows all four cases. Only the squares are left, one for each step.
 
-::: figure fig:step-sum {fig=c1-02-step-sum width=0.8 alt="A table of pictures with four rows, one for each result of two coin steps. Right right ends at 2, right left at 0, left right at 0, left left at minus 2. The squares of the ends are 4, 0, 0 and 4, and their mean is 2."}
+::: figure fig:step-sum {fig=c1-02-step-sum width=0.85 alt="A table of pictures with four rows, one for each result of two coin steps. Right right ends at 2, right left at 0, left right at 0, left left at minus 2. The squares of the ends are 4, 0, 0 and 4, and their mean is 2."}
 All four walks of two steps. Take the mean of the squares in the last column: $(4+0+0+4)/4 = 2$. Two steps give 2.
 :::
 

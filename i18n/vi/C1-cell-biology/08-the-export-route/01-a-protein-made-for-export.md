@@ -1,7 +1,7 @@
 ---
 title: Một protein được tạo ra để xuất khẩu
 source: content/C1-cell-biology/08-the-export-route/01-a-protein-made-for-export.md
-source_hash: f879c04f
+source_hash: 81512b2b
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Một ribosome không hoàn thành protein rồi mới đẩy nó qua màng. Hai
 4. Một enzyme ở mặt trong cắt bỏ đoạn tín hiệu. Chuỗi còn lại là *proinsulin* (tiền chất của insulin), dạng đầy đủ đầu tiên của hormone. Ribosome hoàn thành, và proinsulin giờ đã được niêm kín bên trong lưới nội chất.
 
 ::: figure fig:c1-08-into-the-er {fig=c1-08-into-the-er width=1 alt="Bốn khung. Một: một ribosome trên một bản sao với một đoạn dẫn ngắn trên chuỗi mới. Hai: một chất vận chuyển giữ đoạn dẫn và đưa ribosome cập vào màng. Ba: chuỗi luồn qua một kênh vào khoảng bên trong. Bốn: một enzyme kéo cắt đoạn dẫn, và chuỗi đã gấp trôi nổi bên trong, ghi là proinsulin."}
-Số của mỗi khung là số của bước. Đoạn dẫn được vẽ sẫm hơn. Không theo tỉ lệ.
+Số của mỗi khung là số của bước. Đoạn dẫn được vẽ dày hơn. Không theo tỉ lệ.
 :::
 :::
 

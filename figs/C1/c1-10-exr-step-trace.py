@@ -4,8 +4,8 @@ labelled; the learner reads it off."""
 
 import numpy as np
 
+from _c1_kit import plot_in
 from bhb.figlib import figure
-from bhb.figlib import physics as ph
 
 CODE = "C1"
 
@@ -26,14 +26,11 @@ def staircase():
     return np.array(pts), waits
 
 
-@figure("c1-10-exr-step-trace", size=(3.45, 2.6), aspect="auto",
-        alt="A graph of position in nanometres against time in seconds. The line climbs as a staircase of equal rises "
+@figure("c1-10-exr-step-trace", size=(3.6, 2.6), alt="A graph of position in nanometres against time in seconds. The line climbs as a staircase of equal rises "
             "joined by flat treads of different lengths. In the first 2 seconds there are six rises.")
 def exr_step_trace(c):
     assert RISE == 8.0
     pts, waits = staircase()
-    rises_before_2s = sum(1 for dt in np.cumsum(waits) if dt < 2.0)
-    assert rises_before_2s == 6
-    f = ph.Frame(c, (0, 2.2), (0, 56))
-    f.axes("t", "x", "s", r"\mathrm{nm}", xticks=[0, 1, 2], yticks=[0, 16, 32, 48])
+    assert sum(1 for t in np.cumsum(waits) if t < 2.0) == 6
+    f = plot_in(c, 3.6, 2.6, (0, 2.4), (0, 56), "time (s)", "position (nm)", left=0.36, xticks=[0, 1, 2], yticks=[0, 16, 32, 48])
     c.path(f.pts(pts[:, 0], pts[:, 1]), color="ink", width=1.3)

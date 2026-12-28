@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.17pt" height="137.31pt" viewBox="0 0 183.17 137.31">
 <!-- figure c1-02-microvilli-photo from figs/C1/c1-02-microvilli-photo.py, function microvilli_photo; fig:microvilli-photo -->
-<metadata id="m3-figure">{"name": "c1-02-microvilli-photo", "source": "figs/C1/c1-02-microvilli-photo.py", "function": "microvilli_photo", "labels": ["fig:microvilli-photo"], "sha256": "db93be479582154d6682ee1689a759666e6829f114c278e0d20dc277c90f6d0b", "alt": "Electron micrograph of the top of cells from the intestine. A dense, even brush of fine parallel fingers covers the upper edge of each cell."}</metadata>
+<metadata id="m3-figure">{"name": "c1-02-microvilli-photo", "source": "figs/C1/c1-02-microvilli-photo.py", "function": "microvilli_photo", "labels": ["fig:microvilli-photo"], "sha256": "0f7218a1a887785a9c110f291be17efe70c365bdac423aba7423094a712c028b", "alt": "A drawing in the style of an electron micrograph of the top of cells from the intestine. A dense, even brush of fine parallel fingers covers the upper edge of each cell."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

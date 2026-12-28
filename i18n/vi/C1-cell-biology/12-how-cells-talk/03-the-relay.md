@@ -1,7 +1,7 @@
 ---
 title: Trạm tiếp sức và chất truyền tin thứ hai
 source: content/C1-cell-biology/12-how-cells-talk/03-the-relay.md
-source_hash: 8aac4534
+source_hash: 2ed47460
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Protein G như một công tắc có bộ đếm giờ, vòng lặp bên trong b
 
 Phân tử mang tin tức bên trong tế bào, ở đây là cyclic AMP, là một **chất truyền tin thứ hai**. Người đưa tin thứ nhất là phân tử tín hiệu ở bên ngoài, adrenaline. Chất truyền tin thứ hai là phân tử nhỏ mà công việc của thụ thể tạo ra ở bên trong. Cái tên đánh dấu sự chuyển giao: người đưa tin thứ nhất không bao giờ vào trong, và một phân tử khác, ở bên trong, mang tin tức đi tiếp. @fig:c1-12-camp-molecule cho thấy cyclic AMP. Nó được tạo ra từ ATP bằng cách đóng một vòng, và nó đủ nhỏ để lan qua tế bào một cách nhanh chóng.
 
-::: figure fig:c1-12-camp-molecule {fig=c1-12-camp-molecule width=0.5 alt="Cấu trúc của cyclic AMP: một base adenine, một đường năm carbon, và một phosphate duy nhất bắc cầu nối hai carbon của đường để đóng một vòng. Bên cạnh nó, để so sánh, ATP với chuỗi ba phosphate của nó, và một mũi tên từ ATP tới cyclic AMP được đánh dấu bởi enzyme adenylyl cyclase."}
+::: figure fig:c1-12-camp-molecule {fig=c1-12-camp-molecule width=0.7 alt="Cấu trúc của cyclic AMP: một base adenine, một đường năm carbon, và một phosphate duy nhất bắc cầu nối hai carbon của đường để đóng một vòng. Bên cạnh nó, để so sánh, ATP với chuỗi ba phosphate của nó, và một mũi tên từ ATP tới cyclic AMP được đánh dấu bởi enzyme adenylyl cyclase."}
 Cyclic AMP, công thức C10H12N5O6P, khối lượng \qty{329}{g/mol} [@pubchem]. Một enzyme tạo ra nó từ ATP bằng cách đóng phosphate thành một vòng. Một enzyme thứ hai sau đó mở vòng ra và kết thúc thông điệp, như @sec:one-signal-a-big-response cho thấy.
 :::
 

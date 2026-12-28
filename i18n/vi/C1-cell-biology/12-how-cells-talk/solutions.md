@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/C1-cell-biology/12-how-cells-talk/solutions.md
-source_hash: f72ec03c
+source_hash: 254e77d6
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -145,13 +145,13 @@ Cyclic AMP được adenylyl cyclase tạo ra và được phosphodiesterase d�
 :::
 
 ::: answer exr:read-timing
-1. A bắt đầu vào khoảng 0,7 s, B vào khoảng 1,5 s. 2. A bằng phẳng vào khoảng 6 s, B muộn hơn. 3. Có, A phù hợp với một độ trễ gần 0,7 s và một mức tăng trong vài giây. 4. Vì một đáp ứng không thể dừng sẽ không thể theo một lời gọi đang thay đổi.
+1. A bắt đầu vào khoảng 0,7 s, B vào khoảng 0,4 s. 2. A bằng phẳng vào khoảng 6 s, B vào khoảng 4 s. 3. Có, A phù hợp với một độ trễ gần 0,7 s và một mức tăng trong vài giây. Tín hiệu yếu ổn định trước, ở một nhịp thấp hơn. 4. Vì một đáp ứng không thể dừng sẽ không thể theo một lời gọi đang thay đổi.
 :::
 
 ::: solution exr:read-timing
-1. Đường cong A giữ phẳng khoảng 0,7 giây trước khi nó tăng; đường cong B khoảng 1,5 giây.
-2. Đường cong A tới được phần lớn mức mới của nó vào khoảng 6 giây; đường cong B mất lâu hơn và dừng ở mức thấp hơn.
-3. Với một mức tăng bậc một, phần lớn sự thay đổi hoàn tất trong khoảng ba hằng số thời gian. Với một hằng số thời gian 2,1 giây thì đó là khoảng 6 giây, phù hợp với đường cong A, và độ trễ 0,7 giây cũng phù hợp.
+1. Đường cong A giữ phẳng khoảng 0,7 giây trước khi nó tăng; đường cong B khoảng 0,4 giây.
+2. Đường cong A tới được phần lớn mức mới của nó vào khoảng 6 giây; đường cong B vào khoảng 4 giây, và nó dừng ở mức thấp hơn.
+3. Với một mức tăng bậc một, phần lớn sự thay đổi hoàn tất trong khoảng ba hằng số thời gian. Với một hằng số thời gian 2,1 giây thì đó là khoảng 6 giây, gần với đường cong A, và độ trễ 0,7 giây cũng phù hợp. Đường cong B ổn định trước. Nhiều người nghĩ rằng tín hiệu mạnh phải nhanh hơn, nhưng nghiên cứu thật tìm ra đúng như vậy: với một tín hiệu yếu, độ trễ là 0,4 giây và hằng số thời gian là 1,1 giây.
 4. Cơ thể thay đổi lời gọi của nó suốt thời gian. Nếu đáp ứng của tim bắt đầu nhưng không bao giờ dừng, nhịp sẽ leo quá mức đúng và không thể trở xuống để theo một lời gọi thấp hơn. Vì đáp ứng vừa bắt đầu vừa dừng trong vòng vài giây, nhịp có thể bám theo lời gọi lên và xuống.
 :::
 

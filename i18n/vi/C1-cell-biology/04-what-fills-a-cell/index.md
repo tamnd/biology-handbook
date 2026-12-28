@@ -1,13 +1,13 @@
 ---
 title: Những gì lấp đầy tế bào
 source: content/C1-cell-biology/04-what-fills-a-cell/index.md
-source_hash: 709c76bf
+source_hash: eedb3a7f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
 ::: figure fig:c1-04-opening {fig=c1-04-opening width=1 alt="Một ô cửa sổ vuông nhìn vào tế bào chất của một vi khuẩn, vẽ đúng tỉ lệ ở độ phóng đại khoảng một triệu lần. Các cỗ máy lớn chen chúc trong không gian: các ribosome như những cụm hai khối, các sợi RNA thông tin dài và mảnh, các khối protein cuộn tròn đủ mọi kích thước, và một búi DNA ở một mép. Các khoảng trống giữa chúng nhỏ và được lấp đầy bởi những chấm li ti, đó là nước và các ion. Một vạch đánh dấu 100 nanômét."}
-Một ô cửa sổ nhìn vào tế bào chất của *Escherichia coli*, vẽ đúng tỉ lệ theo Goodsell [@goodsell1991]. Mỗi hình lớn là một loại phân tử có thật, với số lượng gần đúng như thật. Hãy tìm các khoảng trống: chúng hẹp, và nước lấp đầy chúng. Đây không phải là một túi nước.
+Một ô cửa sổ nhìn vào tế bào chất của *Escherichia coli*, vẽ đúng tỉ lệ theo Goodsell [@goodsell1991]. Mỗi hình lớn là một loại phân tử có thật với kích thước thật của nó. Một lớp dưới ô cửa sổ này, sâu \qty{10}{nm}, chứa khoảng 300 protein và 2 ribosome. Ở đây vẽ ít protein hơn, để không phân tử nào che khuất phân tử khác. Hãy tìm các khoảng trống: chúng hẹp, và nước lấp đầy chúng. Đây không phải là một túi nước.
 :::
 
 Đưa một tế bào ra trước ánh sáng và nó trông như một giọt nước, bởi vì phần lớn tế bào là nước. Vậy một phỏng đoán ban đầu hợp lí là tế bào chỉ là một túi nước nhỏ với vài thứ hoà tan trong đó, giống như đường tan trong nước trà. Phỏng đoán ấy đúng một nửa và sai một nửa, và nửa sai mới là nửa thú vị.

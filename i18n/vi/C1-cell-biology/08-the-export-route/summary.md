@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/C1-cell-biology/08-the-export-route/summary.md
-source_hash: 5aeec6ac
+source_hash: 196929be
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---

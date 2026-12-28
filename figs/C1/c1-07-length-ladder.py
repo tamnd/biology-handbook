@@ -6,76 +6,53 @@ rungs. A drawing of our own."""
 
 import numpy as np
 
-from bhb.figlib import figure, tint
+from _c1_kit import inches, rod
+from bhb.figlib import FULL, figure
+from _c1_07 import DNA, HISTONE, bead, helix
 
-from _c1_07 import DNA, HISTONE
 
 CODE = "C1"
-XS = (-11.0, -5.5, 0.0, 5.5, 11.0)
 
 
-def helix(c, x):
-    """Rung 1: the bare double helix."""
-    y = np.linspace(-1.3, 1.3, 90)
-    s = 0.28 * np.sin(y * 3.4)
-    c.polyline(np.stack([x + s, y], axis=1), color=DNA, width=1.0)
-    c.polyline(np.stack([x - s, y], axis=1), color=DNA, width=1.0)
-    for yy in np.linspace(-1.1, 1.1, 9):
-        ss = 0.28 * np.sin(yy * 3.4)
-        c.segment((x - ss, yy), (x + ss, yy), color=DNA, width=0.6)
+def fibre(c, x, y):
+    """Rung 3: the string of beads coiled into a thicker fibre."""
+    for k in range(18):
+        h = y - 0.42 + 0.84 * k / 17
+        bead(c, (x + 0.12 * np.sin(2.1 * k), h), 0.075, 20 * np.cos(2.1 * k))
 
 
-def beads(c, x):
-    """Rung 2: beads on a string."""
-    ys = np.linspace(-1.1, 1.1, 4)
-    for i, yy in enumerate(ys):
-        c.polygon(np.stack([x + 0.42 * np.cos(np.linspace(0, 2 * np.pi, 40)),
-                            yy + 0.33 * np.sin(np.linspace(0, 2 * np.pi, 40))], axis=1),
-                  fill=tint(HISTONE, 0.45), color=HISTONE, width=0.7)
-        if i < len(ys) - 1:
-            c.spline([(x, yy + 0.33), (x + 0.3, (yy + ys[i + 1]) / 2), (x, ys[i + 1] - 0.33)], color=DNA, width=0.9)
-    c.segment((x, 1.3), (x, 1.44), color=DNA, width=0.9)
-
-
-def fibre(c, x):
-    """Rung 3: the string coiled into a thicker fibre."""
-    for yy in np.linspace(-1.2, 1.2, 7):
-        for dx in (-0.35, 0.35):
-            c.polygon(np.stack([x + dx + 0.38 * np.cos(np.linspace(0, 2 * np.pi, 32)),
-                                yy + 0.28 * np.sin(np.linspace(0, 2 * np.pi, 32))], axis=1),
-                      fill=tint(HISTONE, 0.5), color=HISTONE, width=0.5)
-
-
-def loops(c, x):
+def loops(c, x, y):
     """Rung 4: the fibre thrown into loops on a scaffold."""
-    c.segment((x, -1.4), (x, 1.4), color=HISTONE, width=2.2)
-    for yy in np.linspace(-1.15, 1.15, 5):
-        for sx in (-1, 1):
-            c.spline([(x, yy - 0.2), (x + sx * 0.95, yy), (x, yy + 0.2)], color=DNA, width=0.9)
+    for k in range(6):
+        h = y - 0.4 + 0.16 * k
+        for s in (-1, 1):
+            c.spline([(x, h - 0.05), (x + s * 0.2, h - 0.07), (x + s * 0.34, h), (x + s * 0.2, h + 0.07), (x, h + 0.05)],
+                     color=DNA, width=1.8)
+    c.segment((x, y - 0.5), (x, y + 0.5), color=HISTONE, width=3.0)
 
 
-def rod(c, x):
-    """Rung 5: a short fat chromosome, pinched at the centromere."""
-    for sy in (1, -1):
-        c.rounded_rect(x - 0.55, sy * 0.15, x + 0.55, sy * 1.35, 0.4, fill=tint(DNA, 0.4), color=DNA, width=1.1)
-    c.segment((x - 0.5, 0.0), (x + 0.5, 0.0), color="white", width=1.6)
-
-
-@figure("c1-07-length-ladder", size=(4.9, 2.1),
+@figure("c1-07-length-ladder", size=(FULL, 2.05),
         alt="Five rungs left to right, thin to thick, all in the one DNA-thread colour. The bare helix two nanometres "
             "wide, the helix wound on histone beads at eleven nanometres (beads on a string), the beads coiled into a "
             "thirty nanometre fibre, the fibre looped on a scaffold, and a short fat chromosome. Not to scale between "
             "rungs.")
 def length_ladder(c):
-    helix(c, XS[0])
-    beads(c, XS[1])
-    fibre(c, XS[2])
-    loops(c, XS[3])
-    rod(c, XS[4])
-    titles = ("helix", "beads on a string", "fibre", "loops", "chromosome")
-    widths = ("2 nm", "11 nm", "30 nm", "", "")
-    for x, t, w in zip(XS, titles, widths):
-        c.text((x, 1.9), t, pos="above", size="footnotesize")
-        if w:
-            c.text((x, -1.7), w, pos="below")
-    c.label((0, -2.9), r"\itshape not to scale between rungs", pos="below", math=False, color="muted")
+    inches(c, FULL, 2.05)
+    xs, y = (0.35, 1.38, 2.5, 3.55, 4.68), 1.0
+    helix(c, (xs[0], y - 0.5), (xs[0], y + 0.5), turns=4, amp=0.055)
+    c.spline([(xs[1], y - 0.5)] + [(xs[1] + (0.05 if k % 2 else -0.05), y - 0.36 + 0.24 * k) for k in range(4)] +
+             [(xs[1], y + 0.5)], color=DNA, width=1.2)
+    for k in range(4):
+        bead(c, (xs[1] + (0.05 if k % 2 else -0.05), y - 0.36 + 0.24 * k), 0.09, 90 + 20 * (-1) ** k)
+    fibre(c, xs[2], y)
+    loops(c, xs[3], y)
+    rod(c, (xs[4], y), 1.0, 0.34, 0.4, [(0.08, 0.16), (0.24, 0.3), (0.5, 0.6), (0.68, 0.72), (0.82, 0.9)], width=1.1)
+    for a, b in zip(xs, xs[1:]):
+        c.arrow(((a + b) / 2 - 0.13, y), ((a + b) / 2 + 0.13, y), color="muted", width=0.8)
+    for k, (x, name, wide) in enumerate(zip(xs, ("helix", "beads on a string", "fibre", "loops", "chromosome"),
+                                            ("2 nm", "11 nm", "30 nm", "", ""))):
+        c.text((x, 1.8), name, pos="center")
+        c.text((x, 1.62), str(k + 1), pos="center", color="muted", size="footnotesize")
+        if wide:
+            c.text((x, 0.36), wide, pos="center")
+    c.label((xs[2], 0.02), r"\itshape not to scale between rungs", pos="above", gap=0, math=False, color="muted")

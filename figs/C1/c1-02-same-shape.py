@@ -2,8 +2,8 @@
 
 import numpy as np
 
-from bhb.figlib import WIDE, figure, tint
-from bhb.figlib import bio
+from _c1_kit import Part, inches
+from bhb.figlib import figure, tint
 
 from _c1_02 import CODE, MEMBRANE, LIVING, KEY  # noqa: F401
 
@@ -46,18 +46,22 @@ def block(c, origin, edge, n):
         c.segment(o + [0, i * s], o + [edge, i * s], color=LIVING, width=0.4)
 
 
-@figure("c1-02-same-shape", size=(WIDE, 2.4),
+@figure("c1-02-same-shape", size=(4.25, 2.4),
         alt="An irregular cell with bumps, and beside it the same outline twice as long. One small square "
             "patch on the skin becomes four patches. One small cube of the inside becomes eight cubes.")
 def same_shape(c):
     assert 2 ** 2 == 4 and 2 ** 3 == 8
-    blob(c, (0, 0), 1.0)
-    blob(c, (22, 0), 2.0)
-    patch(c, (-2.0, 5.2), 1.6, 1, 1)
-    patch(c, (18.5, 10.0), 1.6, 2, 2)
-    block(c, (-3.0, -7.5), 3.0, 1)
-    block(c, (16.5, -9.5), 6.0, 2)
-    c.arrow((9.5, 0), (13.5, 0), color=KEY, width=1.0, label=r"k = 2", pos="above")
-    c.text((-1.0, 13.5), "skin: 4 times", pos="right", color=MEMBRANE)
-    c.text((-3.5, -9.5), "inside: 8 times", pos="right", color=LIVING)
-    bio.not_to_scale(c, (11, -13))
+    inches(c, 4.25, 2.4)
+    s = 0.07                                    # inches for one unit of the small cell
+    small, big = Part(c, (0.62, 1.14), s), Part(c, (3.06, 1.14), s)
+    blob(small, (0, 0), 1.0)
+    blob(big, (0, 0), 2.0)
+    patch(small, (-1.4, 1.7), 1.8, 1, 1)
+    patch(big, (-2.8, 3.4), 1.8, 2, 2)
+    block(small, (-2.2, -4.2), 2.6, 1)
+    block(big, (-4.4, -8.4), 5.2, 2)
+    c.arrow((1.3, 1.14), (1.92, 1.14), color=KEY, width=1.2, label=r"k = 2", pos="above")
+    c.text((0.0, 2.12), "skin: 4 times", pos="right", color=MEMBRANE)
+    c.path([(0.86, 2.1), (3.06 - 2.9 * s, 1.14 + 5.8 * s)], color=MEMBRANE, width=0.6)
+    c.text((0.0, 0.12), "inside: 8 times", pos="right", color=LIVING)
+    c.path([(0.95, 0.14), (3.06 - 4.5 * s, 1.14 - 7.4 * s)], color=LIVING, width=0.6)

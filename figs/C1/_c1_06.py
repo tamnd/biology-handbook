@@ -105,3 +105,68 @@ def phosphate(c, p, r=0.34):
     """A phosphate group on a pump, drawn as a small energy-coloured disc marked P."""
     c.circle(p, r, fill=tint(ENERGY, 0.4), color=ENERGY)
     c.label(p, r"\mathrm{P}", pos="center", color=ENERGY)
+
+
+# Drawings with the inch as their unit, for a canvas made with `inches`.
+def soft(pts, r=0.05, n=5):
+    """A closed outline with its corners rounded off by about r."""
+    pts = [np.asarray(p, float) for p in pts]
+    out = []
+    for a, b, d in zip(pts[-1:] + pts[:-1], pts, pts[1:] + pts[:1]):
+        ra, rd = (min(r, 0.45 * float(np.hypot(*(q - b)))) for q in (a, d))
+        p, q = b + ra * (a - b) / np.hypot(*(a - b)), b + rd * (d - b) / np.hypot(*(d - b))
+        out += [(1 - t) ** 2 * p + 2 * t * (1 - t) * b + t * t * q for t in np.linspace(0, 1, n)]
+    return out
+
+
+def membrane(c, spans, y, h=0.46, r=0.07):
+    """A bilayer centred on y, drawn on each stretch (x0, x1), so that the proteins stand in the gaps between."""
+    for x0, x1 in spans:
+        n = max(1, int((x1 - x0) / (2 * r + 0.008)))
+        step = (x1 - x0) / n
+        for k in range(n):
+            x = x0 + (k + 0.5) * step
+            for side in (1, -1):
+                for dx in (-0.35 * r, 0.35 * r):
+                    c.segment((x + dx, y + side * (h / 2 - r)), (x + dx, y + side * 0.015), color=MEMBRANE, width=0.6)
+                c.circle((x, y + side * (h / 2 - r)), r, fill=tint(MEMBRANE, 0.45), color=MEMBRANE)
+
+
+def protein(c, x, y, opening, w=0.5, h=0.66):
+    """A membrane protein at (x, y). `opening` says where its mouth is: "out" (up), "in" (down), "closed", or "pore"
+    for a pipe open at both ends."""
+    a, b = w / 2, h / 2
+    if opening == "pore":
+        for s in (1, -1):
+            c.polygon(soft([(x + s * p, y + q) for p, q in
+                            ((a, -b), (a, b), (0.36 * a, b), (0.22 * a, 0.0), (0.36 * a, -b))]),
+                      fill=tint(PROTEIN, 0.5), color=PROTEIN)
+        return
+    pts = [(-a, -b), (a, -b), (a, b), (-a, b)]
+    if opening != "closed":
+        pts = [(-a, -b), (a, -b), (a, b), (0.62 * a, b), (0.4 * a, -0.02 * h), (-0.4 * a, -0.02 * h), (-0.62 * a, b), (-a, b)]
+    if opening == "in":
+        pts = [(p, -q) for p, q in pts]
+    c.polygon(soft([(x + p, y + q) for p, q in pts]), fill=tint(PROTEIN, 0.5), color=PROTEIN)
+
+
+def sugar(c, p, r=0.075):
+    """A sugar molecule: a hexagon."""
+    t = np.linspace(0, 2 * np.pi, 6, endpoint=False) + np.pi / 6
+    c.polygon(np.stack([p[0] + r * np.cos(t), p[1] + r * np.sin(t)], axis=1), fill=tint(SOLUTE, 0.4), color=SOLUTE,
+              width=0.8)
+
+
+def ball(c, p, color, r=0.06):
+    """One ion of a crowd, without its symbol."""
+    c.circle(p, r, fill=tint(color, 0.45), color=color)
+
+
+def open_head(c, p, q, color):
+    """A downhill, free crossing: a smooth arrow with an open head."""
+    p, q = np.asarray(p, float), np.asarray(q, float)
+    c.segment(p, q, color=color, width=1.4)
+    u = (q - p) / np.hypot(*(q - p))
+    n = np.array([-u[1], u[0]])
+    for s in (1, -1):
+        c.segment(q, q - 0.09 * u + 0.07 * s * n, color=color, width=1.4)

@@ -5,80 +5,81 @@ are not copied. A drawing of our own, not to scale."""
 
 import numpy as np
 
-from bhb.figlib import FULL, figure, tint
-
+from _c1_kit import Part, inches, lines
+from bhb.figlib import FULL, bio, figure, tint
 from _c1_07 import DNA, READ, SKIN
 
+
 CODE = "C1"
-PANELS = 4   # the four steps of the nuclear transfer (K011)
 
 
-def egg(c, p, r):
-    c.circle(p, r, fill=tint(SKIN, 0.82), color=SKIN, width=1.2)
+def tadpole(c, at, long):
+    """A tadpole from the side: a round front with an eye, and a long tail with its fin."""
+    x, y = at
+    s = long
+
+    def q(pts):
+        return [(x + a * s, y + b * s) for a, b in pts]
+    c.spline(q([(0.36, 0), (0.6, 0.12), (0.85, 0.1), (1, 0), (0.85, -0.1), (0.6, -0.1)]), color="ink", width=0.7,
+             closed=True, fill=tint("ink", 0.88))
+    c.spline(q([(0.4, 0.02), (0.65, 0.03), (0.97, 0)]), color="ink", width=0.7)
+    c.spline(q([(0, 0), (0.08, 0.13), (0.26, 0.17), (0.42, 0.08), (0.46, 0), (0.42, -0.1), (0.24, -0.16), (0.08, -0.12)]),
+             color="ink", width=0.9, closed=True, fill=tint("ink", 0.7))
+    c.circle(q([(0.12, 0.05)])[0], 0.022 * s, fill="ink", color=None)
 
 
-def donor_nucleus(c, p, r):
-    c.circle(p, r, fill=tint(READ, 0.5), color=READ, width=1.1)
-
-
-def tadpole(c, p, s, color="ink"):
-    x, y = p
-    c.polygon([(x - 1.6 * s, y), (x - 0.7 * s, y + 0.5 * s), (x + 0.5 * s, y + 0.4 * s),
-               (x + 0.9 * s, y + 0.9 * s), (x + 0.9 * s, y - 0.9 * s), (x + 0.5 * s, y - 0.4 * s),
-               (x - 0.7 * s, y - 0.5 * s)], fill=tint(color, 0.7), color=color, width=1.0)
-    c.circle((x + 0.45 * s, y + 0.12 * s), 0.1 * s, color=color, width=0.8)
-
-
-@figure("c1-07-gurdon", size=(4.8, 2.1), panels=4,
-        alt="Four steps. A frog egg has its own nucleus destroyed by ultraviolet light. A fine pipette lifts a nucleus "
+@figure("c1-07-gurdon", size=(FULL, 2.35), alt="Four steps. A frog egg has its own nucleus destroyed by ultraviolet light. A fine pipette lifts a nucleus "
             "from a gut cell of a feeding tadpole. The nucleus is pushed into the egg. The egg divides and grows into a "
             "swimming tadpole and then an adult frog.")
-def gurdon(a, b, d, e):
+def gurdon(c):
+    inches(c, FULL, 2.35)
+    xs, y, r = (0.6, 1.86, 3.12, 4.4), 1.2, 0.36
+    for k, x in enumerate(xs):
+        c.text((x, 2.1), str(k + 1), pos="center", color="muted")
+
+    def egg(x):
+        c.circle((x, y), r, fill=tint(SKIN, 0.88), color=SKIN, width=1.3)
     # 1: ultraviolet light destroys the egg's own nucleus.
-    egg(a, (0.3, -0.3), 1.6)
-    for x in (-0.3, 0.3, 0.9):
-        a.polyline([(x, 2.6), (x - 0.16, 2.3), (x + 0.16, 2.0), (x, 1.7)], color=READ, width=0.8)
-    a.circle((0.3, -0.3), 0.45, fill=tint(DNA, 0.5), color=DNA, width=1.0)
-    a.segment((-0.02, -0.62), (0.62, 0.02), color="ink", width=1.4)
-    a.segment((-0.02, 0.02), (0.62, -0.62), color="ink", width=1.4)
-    a.text((0.3, 2.9), "ultraviolet", pos="above", color=READ, size="footnotesize")
-    a.text((0, -2.6), "egg nucleus destroyed", pos="below", size="footnotesize")
+    egg(xs[0])
+    c.circle((xs[0], y), 0.11, fill=tint(DNA, 0.6), color=DNA, width=1.0)
+    for s in (-1, 1):
+        c.segment((xs[0] - 0.13, y - 0.13 * s), (xs[0] + 0.13, y + 0.13 * s), color="ink", width=1.4)
+    for dx in (-0.13, 0, 0.13):
+        t = np.linspace(0, 1, 40)
+        c.path(np.stack([xs[0] + dx + 0.025 * np.sin(2 * np.pi * 4 * t) * (t < 0.9), 1.84 - 0.38 * t], axis=1),
+               color=READ, width=0.9)
+    c.text((xs[0] + 0.2, 1.75), "ultraviolet", pos="right", gap=0, color=READ)
+    # 2: a pipette lifts a nucleus out of a cell of the lining of the gut, with its brush border.
+    x = xs[1]
+    c.rounded_rect(x - 0.2, y - r, x + 0.2, y + r, 0.05, fill=tint("ink", 0.92), color="ink", width=1.0)
+    for dx in np.linspace(-0.17, 0.17, 9):
+        c.segment((x + dx, y + r), (x + dx, y + r + 0.09), color="ink", width=0.8)
 
-    # 2: a fine pipette lifts a nucleus from a gut cell of a feeding tadpole (its brush border shown).
-    b.rounded_rect(-1.7, -1.6, 1.7, 1.0, 0.4, fill=tint("light", 0.3), color="ink", width=1.0)
-    for x in np.linspace(-1.4, 1.4, 11):   # the brush border of a gut-lining cell
-        b.segment((x, 1.0), (x, 1.45), color="ink", width=0.7)
-    donor_nucleus(b, (-0.2, -0.4), 0.5)
-    b.polygon([(1.9, 2.6), (2.25, 2.6), (0.1, -0.2), (-0.2, 0.1)], fill="white", color="ink", width=1.0)
-    b.arrow((-0.1, 0.0), (1.1, 1.3), color="ink", width=0.9)
-    b.text((0, -2.6), "nucleus from a gut cell", pos="below", size="footnotesize")
+    def pipette(tip):
+        d = np.array([np.cos(np.radians(35)), np.sin(np.radians(35))])
+        n = np.array([-d[1], d[0]])
+        tip = np.array(tip)
+        for s in (-1, 1):
+            c.polyline([tip + 0.05 * s * n, tip + 0.3 * d + 0.06 * s * n, tip + 0.62 * d + 0.1 * s * n], color="ink",
+                       width=1.0)
 
-    # 3: that nucleus pushed into the egg.
-    egg(d, (0, -0.3), 1.6)
-    d.polygon([(2.3, 2.6), (2.65, 2.6), (0.5, -0.2), (0.2, 0.1)], fill="white", color="ink", width=1.0)
-    donor_nucleus(d, (0.1, -0.1), 0.45)
-    d.arrow((1.1, 1.0), (0.2, 0.0), color="ink", width=0.9)
-    d.text((0, -2.6), "nucleus pushed in", pos="below", size="footnotesize")
-
-    # 4: the egg divides and grows into a tadpole and then a frog.
-    for dx, dy in ((-1.95, 0.0), (-1.5, 0.0), (-1.95, -0.45), (-1.5, -0.45)):
-        e.circle((dx, dy - 0.0), 0.33, fill=tint(SKIN, 0.82), color=SKIN, width=0.9)
-    e.arrow((-1.0, -0.2), (-0.4, -0.2), color="ink", width=0.9)
-    tadpole(e, (0.3, -0.2), 0.55)
-    e.arrow((1.1, -0.2), (1.7, -0.2), color="ink", width=0.9)
-    frog(e, (2.3, -0.3), 0.5)
-    e.text((2.3, 0.75), "frog", pos="above", color=READ, size="footnotesize")
-    e.text((0.0, -2.6), "7 in 100 grew to a tadpole", pos="below", size="footnotesize")
-
-
-def frog(c, p, s):
-    """A small frog seen from above: body, two eyes, two splayed hind legs."""
-    x, y = p
-    c.polygon([(x - 0.55 * s, y - 0.2 * s), (x - 0.4 * s, y + 0.5 * s), (x, y + 0.75 * s),
-               (x + 0.4 * s, y + 0.5 * s), (x + 0.55 * s, y - 0.2 * s), (x + 0.25 * s, y - 0.7 * s),
-               (x - 0.25 * s, y - 0.7 * s)], fill=tint(READ, 0.6), color=READ, width=1.1)
-    for ex in (-0.3, 0.3):
-        c.circle((x + ex * s, y + 0.6 * s), 0.12 * s, fill="white", color=READ, width=0.8)
-    for sx in (-1, 1):
-        c.polyline([(x + sx * 0.45 * s, y - 0.25 * s), (x + sx * 0.95 * s, y - 0.45 * s),
-                    (x + sx * 0.8 * s, y - 0.95 * s)], color=READ, width=1.0)
+    def donor(p):
+        c.circle(p, 0.1, fill=tint(READ, 0.5), color=READ, width=1.0)
+    donor((x, y - 0.12))
+    pipette((x + 0.1, y - 0.06))
+    # 3: that nucleus goes into the egg.
+    egg(xs[2])
+    pipette((xs[2] + 0.1, y + 0.02))
+    donor((xs[2] - 0.02, y - 0.05))
+    # 4: the egg divides, and in a few cases a tadpole and then a frog grow.
+    x = xs[3]
+    for a, b in ((-1, 1), (1, 1), (-1, -1), (1, -1)):
+        c.circle((x - 0.42 + 0.1 * a, y + 0.1 * b), 0.115, fill=tint(SKIN, 0.88), color=SKIN, width=1.0)
+    c.arrow((x - 0.14, y), (x + 0.02, y), color="ink", width=0.9)
+    tadpole(c, (x + 0.08, y), 0.62)
+    c.arrow((x + 0.36, y - 0.13), (x + 0.36, y - 0.29), color="ink", width=0.9)
+    bio.frog(Part(c, (x + 0.36, y - 0.58), 1), long=0.36, angle=90, level=1)
+    for x, words in zip(xs, (r"egg nucleus\\destroyed", r"nucleus from\\a gut cell", r"nucleus\\pushed in")):
+        lines(c, (x, 0.5), words)
+    lines(c, (xs[3] - 0.36, 0.5), r"7 in 100:\\a tadpole", align="center")
+    c.text((xs[3] + 0.36, 0.2), "frog", pos="center")

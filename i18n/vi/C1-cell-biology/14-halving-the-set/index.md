@@ -1,7 +1,7 @@
 ---
 title: Chia đôi bộ nhiễm sắc thể
 source: content/C1-cell-biology/14-halving-the-set/index.md
-source_hash: a5de776f
+source_hash: 8d57af06
 translator: agent:vi-c1-14
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu trả lời kh
 
 @fig:c1-14-chapter-map cho thấy lối đi qua. Bài thực hành đứng sau @sec:when-halving-goes-wrong, nhưng nó chỉ cần đồng xu và giấy, nên bạn có thể làm nó ở bất cứ điểm nào.
 
-::: figure fig:c1-14-chapter-map {fig=c1-14-chapter-map width=0.9 alt="Một lối đi. Hai cái mỗi loại dẫn tới hai lần phân chia sau một lần sao chép, chặng này được đặt bên cạnh nguyên phân. Từ đó hai chặng song song, sự bắt cặp với trao đổi chéo và sự xếp hàng độc lập, gặp nhau ở vì sao mọi trứng và tinh trùng đều khác nhau. Lối đi kết thúc ở khi chia đôi gặp trục trặc. Bài thực hành treo bên dưới hai chặng song song."}
+::: figure fig:c1-14-chapter-map {fig=c1-14-chapter-map width=0.9 alt="Một lối đi. Hai cái mỗi loại dẫn tới hai lần phân chia sau một lần sao chép, chặng này được đặt bên cạnh nguyên phân. Từ đó hai chặng song song, sự bắt cặp với trao đổi chéo và sự xếp hàng độc lập, gặp nhau ở vì sao mọi trứng và tinh trùng đều khác nhau. Lối đi kết thúc ở khi chia đôi gặp trục trặc. Một mũi tên nét đứt dẫn từ sự xếp hàng độc lập tới bài thực hành."}
 Sự bắt cặp của hai bộ và sự xếp hàng độc lập của chúng là hai nguồn trộn. Chúng gặp nhau ở câu hỏi của @sec:every-pair-on-its-own: một người có thể tạo ra bao nhiêu loại trứng hoặc tinh trùng?
 :::
 

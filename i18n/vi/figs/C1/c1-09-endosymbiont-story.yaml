@@ -1,9 +1,11 @@
 # C1, Chapter 9, fig:endosymbiont-story. Two rows of three frames: meet, wrap, become.
-'mitochondrion': 'ty thể'
-'chloroplast': 'lục lạp'
-'1 meet': '1 gặp'
-'2 wrap': '2 bọc'
-'3 become': '3 trở thành'
-'inner = old bacterial skin,': 'trong = lớp màng vi khuẩn cũ,'
-'outer = from the host': 'ngoài = từ chủ'
-'not to scale': 'không theo tỷ lệ'
+"1  meet": "1  gặp"
+"2  wrap": "2  bọc"
+"3  become": "3  trở thành"
+"outer skin:\\\\from the host": "màng ngoài:\\\\của tế bào chủ"
+"inner skin:\\\\the bacterium's": "màng trong:\\\\của vi khuẩn"
+"chloroplast": "lục lạp"
+"mitochondrion": "ty thể"
+"a green bacterium": "vi khuẩn lam"
+"a bacterium that burns food": "vi khuẩn đốt thức ăn"
+"not to scale": "không theo tỉ lệ"

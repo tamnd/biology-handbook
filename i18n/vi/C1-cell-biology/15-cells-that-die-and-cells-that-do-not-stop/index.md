@@ -1,7 +1,7 @@
 ---
 title: Tế bào chết đi, và tế bào không dừng lại
 source: content/C1-cell-biology/15-cells-that-die-and-cells-that-do-not-stop/index.md
-source_hash: bad8a1ac
+source_hash: 972e7152
 translator: agent:vi-c1-15
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu trả lời kh
 
 Đường đi qua chương nằm trong @fig:c1-15-chapter-map. Nửa đầu nói về những tế bào chết khi chúng nên chết. Nửa sau nói về những tế bào không chết.
 
-::: figure fig:c1-15-chapter-map {fig=c1-15-chapter-map width=0.9 alt="Một con đường có bốn chặng. Cái chết có chủ đích dẫn tới cơ thể giữ nguyên số đếm, rồi dẫn tới tế bào tự tháo rời mình ra sao. Một mũi tên sau đó băng qua tới những tế bào không dừng lại. Một hộp cho xuyên các thang bậc treo dưới con đường. Mỗi chặng có một hình nhỏ."}
+::: figure fig:c1-15-chapter-map {fig=c1-15-chapter-map width=0.9 alt="Một con đường có bốn chặng. Cái chết có chủ đích dẫn tới cơ thể giữ nguyên số đếm, rồi dẫn tới tế bào tự tháo rời mình ra sao. Một mũi tên sau đó băng qua tới những tế bào không dừng lại. Một hộp cho xuyên các thang bậc treo dưới con đường."}
 Chương rẽ hướng ở giữa. Ba chặng đầu nói về cái chết có trật tự, và chặng cuối nói về sự thất bại của nó: những tế bào bỏ qua tín hiệu dừng lại.
 :::
 

@@ -1,10 +1,11 @@
 # C1, Chapter 11, fig:lab-setup. Vietnamese labels.
-'\text{a block of inner flesh}': '\text{một khối thịt bên trong}'
-'\text{three warm, one cold}': '\text{ba ấm, một lạnh}'
-'\text{phone and lens}': '\text{điện thoại và thấu kính}'
-'\text{slide}': '\text{lam kính}'
-'\text{water}': '\text{nước}'
-'\text{soda}': '\text{soda}'
-'\text{lemon}': '\text{chanh}'
-'\text{cold}': '\text{lạnh}'
-'not to scale': 'không theo tỉ lệ'
+"a block of the\\\\soft flesh": "một khối\\\\thịt mềm"
+"water": "nước"
+"with\\\\soda": "pha\\\\baking soda"
+"with\\\\lemon": "pha\\\\chanh"
+"cold": "lạnh"
+"warm": "hâm nóng"
+"phone": "điện thoại"
+"clip lens": "ống kính"
+"cells in\\\\a drop": "tế bào\\\\trong giọt"
+"slide": "lam kính"

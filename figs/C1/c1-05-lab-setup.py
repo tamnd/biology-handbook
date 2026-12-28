@@ -21,7 +21,7 @@ def core(c, x0, y0, x1, y1):
     c.rounded_rect(x0, y0, x1, y1, 0.12, color=BEET, width=1.0, fill=tint(BEET, 0.55))
 
 
-@figure("c1-05-lab-setup", size=(W, 2.6),
+@figure("c1-05-lab-setup", size=(W, 2.35),
         alt="Three parts. On the left a beetroot with a cork borer and a pile of equal cut cylinders, with a ruler "
             "setting them to one length of about 2 cm. In the middle six numbered tubes in a rack, each standing in a "
             "water bath at a marked temperature from 20 to 70 degrees. On the right a tube of pink water held in "
@@ -33,18 +33,18 @@ def lab_setup(c):
     assert core_cm == 2
 
     # part 1: the beetroot, the cork borer, the cut cores and the ruler
-    c.circle((2.0, 6.0), 0.95, color=BEET, width=1.1, fill=tint(BEET, 0.5))
-    c.polygon([(1.6, 5.2), (2.4, 5.2), (2.0, 4.4)], color=BEET, width=1.0, fill=tint(BEET, 0.5))  # the root
-    c.segment((1.9, 7.2), (1.9, 5.6), color="ink", width=1.0)        # the cork borer
-    c.segment((2.1, 7.2), (2.1, 5.6), color="ink", width=1.0)
+    c.circle((1.5, 6.0), 0.95, color=BEET, width=1.1, fill=tint(BEET, 0.5))
+    c.polygon([(1.0, 5.2), (2.0, 5.2), (1.5, 4.3)], color=BEET, width=1.0, fill=tint(BEET, 0.5))  # the root
+    c.segment((1.35, 7.4), (1.35, 5.6), color="ink", width=1.0)        # the cork borer
+    c.segment((1.65, 7.4), (1.65, 5.6), color="ink", width=1.0)
     for i in range(3):                                              # a pile of equal cut cores
-        core(c, 0.5 + 0.55 * i, 3.9, 0.85 + 0.55 * i, 4.8)
+        core(c, 2.75 + 0.5 * i, 5.3, 3.1 + 0.5 * i, 6.5)
     c.segment((0.7, 2.7), (3.5, 2.7), color="muted", width=1.2)      # the ruler
     for t in np.linspace(0.7, 3.5, 8):
         c.segment((t, 2.7), (t, 2.85), color="muted", width=0.7)
     core(c, 1.3, 2.75, 2.7, 3.2)
     c.brace((1.3, 3.3), (2.7, 3.3), "about 2 cm", color=ACCENT, math=False)
-    c.text((2.1, 2.1), "equal cores")
+    c.text((2.1, 2.2), "equal cores")
 
     # part 2: six tubes, each in a water bath at its own temperature
     x0 = 5.6
@@ -52,9 +52,9 @@ def lab_setup(c):
         bx = x0 + 0.82 * i
         c.rounded_rect(bx, 3.4, bx + 0.6, 5.0, 0.08, color=WATER, width=0.9, fill=tint(WATER, 0.65))
         c.rounded_rect(bx + 0.18, 3.6, bx + 0.42, 5.3, 0.1, color="ink", width=0.9, fill=tint(BEET, 0.55))
-        c.label((bx + 0.3, 3.3), f"{t}", pos="below", math=False, size="small")
-    c.label((x0 + 0.82 * 2.5, 2.75), "°C", pos="below", math=False, size="small")
-    c.text((x0 + 0.82 * 2.5, 2.1), "one bath each")
+        c.label((bx + 0.3, 3.3), f"{t}", pos="below", math=False)
+    c.label((x0 + 0.82 * 5 + 0.5, 3.14), "°C", pos="right", math=False)
+    c.text((x0 + 0.82 * 2.5, 2.2), "one bath each")
 
     # part 3: read the colour the same way each time, tube before a phone with card and a lamp
     c.rounded_rect(11.3, 3.2, 12.9, 5.4, 0.05, color="muted", width=0.9, fill=tint("muted", 0.8))  # white card
@@ -65,4 +65,4 @@ def lab_setup(c):
     for ang in range(0, 360, 45):
         d = np.array([np.cos(np.radians(ang)), np.sin(np.radians(ang))])
         c.segment((12.3, 6.3) + 0.38 * d, (12.3, 6.3) + 0.55 * d, color="ink", width=0.8)
-    c.text((12.7, 2.1), "read the colour")
+    c.text((12.7, 2.2), "read the colour")

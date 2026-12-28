@@ -2,91 +2,39 @@
 mech:mitosis, so PANELS = 5. Three chromosomes, one in the rust-red accent to follow from a joined X in panel 1 to one
 single rod at each pole in panel 4. A drawing of our own, schematic, not to scale."""
 
+from _c1_kit import inches
 from bhb.figlib import figure
 
-from _c1_13 import CYTO, ENVELOPE, FOLLOW, chromo_rod, chromo_x, fibre, pole
-from bhb.figlib import tint
+from _c1_13 import CHROMO, ENVELOPE, FOLLOW, fibre, pair, pole, stage
 
 CODE = "C1"
 
-PANELS = 5
-
-RC = 1.5          # the radius of the cell
-LP, RP = (-1.3, 0), (1.3, 0)   # the two poles, left and right
+PANELS = 5          # one step of the picture for each step of the mechanism
 
 
-def cell(c):
-    c.circle((0, 0), RC, color="ink", width=1.3, fill=tint(CYTO, 0.85))
-
-
-def smallx(c, cen, accent=False):
-    chromo_x(c, cen, h=0.3, spread=0.13, color=FOLLOW if accent else "dna", width=2.4, plate=True)
-
-
-def smallrod(c, cen, accent=False):
-    chromo_rod(c, cen, h=0.26, color=FOLLOW if accent else "dna", width=2.4)
-
-
-@figure("c1-13-mitosis-strip", size=(5.3, 1.9), panels=5,
-        alt="Five panels of one round animal cell through mitosis. Panel 1 prophase: an intact nuclear membrane holds "
-            "three paired X chromosomes, with two star-shaped centrosomes just inside the cell sending out fibres. "
-            "Panel 2 prometaphase: the nuclear membrane is gone and fibres from the two poles reach in and touch the "
-            "chromosomes. Panel 3 metaphase: the three chromosomes line up in one row across the middle, each held by "
-            "fibres to both poles. Panel 4 anaphase: every X has split into two single rods, three moving to each "
-            "pole. Panel 5 telophase: two groups of three rods sit at the ends, each wrapped in a new membrane. One "
-            "chromosome is drawn in rust red throughout, a joined X in panel 1 and one rod at each pole by panel 4.")
-def mitosis_strip(p1, p2, p3, p4, p5):
-    for k, c in enumerate((p1, p2, p3, p4, p5), start=1):
-        c.label((0, 2.05), str(k), pos="above")
-
-    # 1 prophase
-    cell(p1)
-    p1.circle((0, 0), 0.92, color=ENVELOPE, width=1.3, fill=tint(ENVELOPE, 0.9))
-    smallx(p1, (-0.38, -0.08), accent=True)
-    smallx(p1, (0.34, 0.26))
-    smallx(p1, (0.14, -0.46))
-    for px in (-1.1, 1.1):
-        pole(p1, (px, 0), reach=0.3)
-        for dy in (-0.2, 0.2):
-            fibre(p1, (px, dy), (px * 0.3, dy), ragged=True)
-    p1.caption = "prophase"
-
-    # 2 prometaphase
-    cell(p2)
-    pole(p2, LP, reach=0.3)
-    pole(p2, RP, reach=0.3)
-    spots = [((-0.3, 0.32), True), ((0.42, -0.18), False), ((-0.06, -0.52), False)]
-    for cen, acc in spots:
-        smallx(p2, cen, accent=acc)
-        fibre(p2, LP, cen)
-        fibre(p2, RP, cen)
-    p2.caption = "prometaphase"
-
-    # 3 metaphase
-    cell(p3)
-    pole(p3, LP, reach=0.3)
-    pole(p3, RP, reach=0.3)
-    for dy, acc in ((0.62, False), (0.0, True), (-0.62, False)):
-        smallx(p3, (0, dy), accent=acc)
-        fibre(p3, LP, (-0.13, dy))
-        fibre(p3, RP, (0.13, dy))
-    p3.caption = "metaphase"
-
-    # 4 anaphase
-    cell(p4)
-    pole(p4, LP, reach=0.3)
-    pole(p4, RP, reach=0.3)
-    for dy, acc in ((0.62, False), (0.0, True), (-0.62, False)):
-        smallrod(p4, (-0.58, dy), accent=acc)
-        smallrod(p4, (0.58, dy), accent=acc)
-        fibre(p4, LP, (-0.58, dy))
-        fibre(p4, RP, (0.58, dy))
-    p4.caption = "anaphase"
-
-    # 5 telophase
-    cell(p5)
-    for cx, acc_dy in ((-0.82, 0.0), (0.82, 0.0)):
-        p5.circle((cx, 0), 0.64, color=ENVELOPE, width=1.3, fill=tint(ENVELOPE, 0.9))
-        for dy, acc in ((0.34, False), (0.0, True), (-0.34, False)):
-            smallrod(p5, (cx, dy), accent=acc)
-    p5.caption = "telophase"
+@figure("c1-13-mitosis-strip", size=(5.35, 3.45), alt="Five panels in two rows showing one round animal cell, with a key of the parts. Panel 1, prophase:"
+            " short paired rods inside the nucleus, two star-shaped centrosomes outside it sending out fibres."
+            " Panel 2, prometaphase: the nuclear membrane is gone, fibres reach in and touch the chromosomes."
+            " Panel 3, metaphase: all chromosomes line up in a single row across the middle, fibres running to"
+            " both ends. Panel 4, anaphase: each chromosome has split, and the halves move toward the two ends."
+            " Panel 5, telophase: two groups of chromosomes at the two ends, each wrapped in a new membrane. Each"
+            " panel is numbered to match the steps.")
+def mitosis_strip(c):
+    inches(c, 5.35, 3.45)
+    cells = (("pro", "prophase"), ("prometa", "prometaphase"), ("meta", "metaphase"), ("ana", "anaphase"), ("telo", "telophase"))
+    for k, (name, words) in enumerate(cells):
+        x, y = 0.86 + 1.75 * (k % 3), (2.6, 0.9)[k // 3]
+        stage(c, (x, y), 0.7, name)
+        c.text((x - 0.78, y + 0.55), str(k + 1), pos="center", color="accent")
+        c.text((x, y - 0.83), words, pos="center")
+    x = 3.68
+    pair(c, (x, 1.42), 0.26, 0, FOLLOW, 0.05, open=0.03)
+    c.text((x + 0.17, 1.42), "chromosome to follow", pos="right", gap=0)
+    pair(c, (x, 1.08), 0.26, 0, CHROMO, 0.05, open=0.03)
+    c.text((x + 0.17, 1.08), "other chromosomes", pos="right", gap=0)
+    pole(c, (x, 0.75), reach=0.12, r=0.035)
+    c.text((x + 0.17, 0.75), "centrosome", pos="right", gap=0)
+    fibre(c, (x - 0.12, 0.44), (x + 0.12, 0.44), width=1.0)
+    c.text((x + 0.17, 0.44), "fibre", pos="right", gap=0)
+    c.segment((x - 0.12, 0.15), (x + 0.12, 0.15), color=ENVELOPE, width=1.6)
+    c.text((x + 0.17, 0.15), "nuclear membrane", pos="right", gap=0)

@@ -1,4 +1,5 @@
 # C1, Chapter 10, fig:cargo-walk. Vietnamese labels.
-'nucleus': 'nhân'
-'sac, carried': 'túi, được chở'
-'loose molecule': 'phân tử tự do'
+"nucleus": "nhân"
+"sac, carried\\\\by a motor": "túi được\\\\động cơ chở"
+"microtubule": "vi ống"
+"loose molecule": "phân tử tự do"

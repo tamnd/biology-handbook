@@ -43,7 +43,7 @@ Bài thực hành này không có nguy cơ. Hạt cườm nhỏ có thể bị n
 @fig:bead-model cho thấy cách bố trí và một lần tung.
 
 ::: figure fig:bead-model {fig=c1-14-bead-model width=0.85 alt="Ba chuỗi hạt cườm theo cặp, một đỏ dài và xanh dài, một cặp trung bình và một cặp ngắn, đặt thành một hàng. Một đồng xu bên cạnh mỗi cặp cho thấy ngửa hoặc sấp. Phía trên, ba thành viên được các đồng xu chọn tạo thành một giao tử, với một chuỗi vẽ một phần đỏ và một phần xanh để cho thấy một sự đổi chỗ."}
-Mô hình hạt cườm của @lab:bead-meiosis. Mỗi đồng xu định thành viên nào của một cặp đi vào giao tử. Chuỗi màu từng phần cho thấy một lần trao đổi chéo. Không theo tỷ lệ.
+Mô hình hạt cườm của @lab:bead-meiosis. Mỗi đồng xu định thành viên nào của một cặp đi vào giao tử. Chuỗi màu từng phần cho thấy một lần trao đổi chéo. Không theo tỉ lệ.
 :::
 
 ## Một mô hình tung thay bạn

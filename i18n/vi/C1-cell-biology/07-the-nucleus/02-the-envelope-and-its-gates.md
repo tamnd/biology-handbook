@@ -1,7 +1,7 @@
 ---
 title: Màng bao và các cổng của nó
 source: content/C1-cell-biology/07-the-nucleus/02-the-envelope-and-its-gates.md
-source_hash: 4e42336d
+source_hash: 7e3f9236
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Một lỗ nhân. Trái: nhìn trực diện, với kiểu lặp tám lần củ
 
 Cái sàng lọc theo kích thước và theo địa chỉ. @fig:c1-07-pore-sorting cho thấy quy tắc.
 
-::: figure fig:c1-07-pore-sorting {fig=c1-07-pore-sorting width=0.8 alt="Một lỗ đơn với ba thứ đang tiến tới từ tế bào chất. Một quả bóng nhỏ, nước hay một ion, lọt thẳng qua. Một quả bóng vừa ghi 40 kilodalton cũng qua, chậm hơn. Một quả bóng lớn không có thẻ bị quay lại. Cũng quả bóng lớn đó, nay mang một thẻ nhỏ ghi địa chỉ, được một chất vận chuyển cho qua."}
+::: figure fig:c1-07-pore-sorting {fig=c1-07-pore-sorting width=0.8 alt="Cùng một lỗ, vẽ bốn lần, với các thứ đang tiến tới từ tế bào chất. Một quả bóng nhỏ, nước hay một ion, lọt thẳng qua. Một quả bóng vừa ghi 40 kilodalton cũng qua, chậm hơn. Một quả bóng lớn không có thẻ bị quay lại. Cũng quả bóng lớn đó, nay mang một thẻ nhỏ ghi địa chỉ, được một chất vận chuyển cho qua."}
 Ba trường hợp tại một lỗ. Các phân tử nhỏ qua tự do. Một phân tử lớn không có địa chỉ bị giữ lại. Cũng phân tử đó, mang một địa chỉ và một chất vận chuyển, được cho qua.
 :::
 

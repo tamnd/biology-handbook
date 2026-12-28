@@ -5,6 +5,7 @@ lamp and a water globe. An instrument, drawn to show the parts. Not to scale.
 
 import math
 
+from _c1_kit import lines
 from _c1_01 import CODE, w  # noqa: F401
 from bhb.figlib import bio, figure
 
@@ -28,7 +29,7 @@ def hooke_microscope(c):
     lens(c, (1.7, 1.7), 0.6)          # lens near the object
     c.segment((1.7, 7.9), (1.7, 8.3))                 # eye tube
     # the stand: a foot and a column that carries the tube
-    c.segment((0.2, 0.2), (3.4, 0.2), width=1.6)
+    c.segment((0.2, 0.2), (3.1, 0.2), width=1.6)
     c.polygon([(0.3, 0.2), (0.7, 0.2), (0.6, 4.6), (0.4, 4.6)], color="muted", width=1.0)
     c.segment((0.5, 4.6), (1.1, 3.0), color="muted")
     # the object on a pin, just below the lower lens
@@ -43,7 +44,8 @@ def hooke_microscope(c):
     c.arrow((3.85, 1.25), (2.0, 1.25), color="muted")                 # the gathered light to the object
     # labels
     c.text((1.9, 0.5), "object", pos="right")
-    c.text((2.45, 1.7), "lens near the object", pos="right")
+    c.segment((2.33, 1.75), (2.7, 2.3), color="muted", width=0.5)
+    c.text((2.7, 2.4), "lens near the object", pos="right")
     c.text((2.45, 7.5), "lens near the eye", pos="right")
-    c.text((5.0, 2.35), "lamp and water globe for light", pos="above")
-    bio.not_to_scale(c, (1.75, 8.6))
+    lines(c, (5.2, 0.62), "lamp and water globe\\\\for light", pos="below")
+    bio.not_to_scale(c, (5.2, 8.3))

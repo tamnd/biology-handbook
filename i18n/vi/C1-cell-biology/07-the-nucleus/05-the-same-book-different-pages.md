@@ -24,7 +24,7 @@ Hai trạng thái của chất nhiễm sắc. Chất nhiễm sắc mở, bên tr
 
 Có một trường hợp nào bạn có thể nhìn thấy một trang đang bị đóng không? Có, và nó là một trong những dấu hiệu rõ đầu tiên rằng một tế bào làm im lặng DNA của chính nó có chủ đích. Một con cái thuộc động vật có vú có hai nhiễm sắc thể X trong mỗi tế bào, một con đực chỉ có một. Nếu cả hai nhiễm sắc thể X của con cái đều được đọc, các tế bào của nó sẽ làm ra lượng sản phẩm gấp đôi của một con đực. Chúng không làm thế. Trong mỗi tế bào của con cái, một trong hai nhiễm sắc thể X được gói thành *heterochromatin* và bị tắt, sớm trong đời và một cách ngẫu nhiên. Nhiễm sắc thể X bị làm im lặng có thể nhìn thấy dưới kính hiển vi như một đốm nhỏ đặc ở rìa nhân, gọi là *Barr body* (thể Barr, nhiễm sắc thể X đã bị tắt).
 
-::: figure fig:c1-07-barr-body {fig=c1-07-barr-body width=0.75 alt="Hai nhân tế bào vẽ cạnh nhau. Nhân của một tế bào đực lốm đốm đều. Nhân của một tế bào cái có cùng kiểu lốm đốm cộng thêm một cục nhỏ đặc ép sát vào rìa trong, ghi Barr body, nhiễm sắc thể X đã bị tắt."}
+::: figure fig:c1-07-barr-body {fig=c1-07-barr-body width=0.75 alt="Hai nhân tế bào vẽ cạnh nhau. Nhân của một tế bào đực lốm đốm đều. Nhân của một tế bào cái có cùng kiểu lốm đốm cộng thêm một cục nhỏ đặc ép sát vào rìa trong, ghi thể Barr, nhiễm sắc thể X đã bị tắt."}
 Nhân của một tế bào động vật có vú cái, bên phải, mang một cục nhỏ đặc ở rìa của nó: một nhiễm sắc thể X được gói chặt và bị tắt. Nhân đực, bên trái, không có. Cục ấy là cùng một DNA như nhiễm sắc thể X đang hoạt động, được gấp đóng.
 :::
 

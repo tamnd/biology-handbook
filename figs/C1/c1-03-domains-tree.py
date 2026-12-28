@@ -16,10 +16,10 @@ def branch(c, x0, y0, x1, y1, colour, dash="solid"):
 
 
 @figure("c1-03-domains-tree", size=(WIDE, 2.6),
-        alt="A tree with three branches from one root. The left branch is Bacteria, with E. coli named. The right side "
-            "splits into Archaea, with Haloferax and a group marked Asgard, and Eukaryotes with animals, plants and "
-            "fungi. The Eukaryote branch rises from within the Archaea, close to the Asgard group. A note says the "
-            "branch lengths are not times.")
+        alt="A tree that grows from one root at the left. The top branch is Bacteria, with E. coli named. The"
+            " other branch splits into two: Archaea, with Haloferax named and a group marked Asgard, and"
+            " Eukaryotes, with animals, plants and fungi named. The Eukaryote branch joins the tree from within"
+            " the Archaea, close to the Asgard group. A note says the branch lengths are not times.")
 def domains_tree(c):
     root = (0.6, 5.0)
     c.point(root, color="ink", r=1.6)

@@ -7,6 +7,7 @@ take their width from their volume: mouse 6.0, elephant 8.0 micrometres.
 
 import numpy as np
 
+from _c1_kit import lines
 from bhb.figlib import FULL, figure, tint
 from bhb.figlib import bio
 
@@ -64,11 +65,11 @@ def flat(c, at, w, nucleus):
 
 def frame(c, y0, bar_text):
     c.rounded_rect(0, y0, FW, y0 + FH, 0.4, color="muted", width=1.0, fill="white")
-    bio.scale_bar(c, (3, y0 + 2), 10, text=bar_text)       # ten units, each frame to its own scale
+    bio.scale_bar(c, (2.5, y0 + 4.6), 10, text=bar_text)        # ten units, each frame to its own scale
 
 
-def name(c, at, below, text):
-    c.text((at[0], at[1] - below), text, pos="center", size="scriptsize")
+def name(c, at, words, pos="center"):
+    lines(c, at, words, pos=pos, size="footnotesize", align="left" if pos == "right" else "center")
 
 
 @figure("c1-02-opening-plate", size=(FULL, 3.5), aspect="equal",
@@ -80,23 +81,23 @@ def opening_plate(c):
     # frame 1, one unit is one micrometre, scale bar 10 um
     y = 35.0
     frame(c, y, r"10 µm")
-    m = y + 8.5
-    rod(c, (14, m), 3.9, 1.3); name(c, (14, m), 4, "bacterium")
-    ball(c, (24, m), 2.5, bud=True); name(c, (24, m), 4, "yeast")
-    disc(c, (34, m), 6.0); disc(c, (41, m), 7.5); disc(c, (49, m), 8.0)
-    name(c, (41, m), 6, "red cells")
-    ball(c, (68, m), 6.95, nucleus=True); name(c, (68, m), 9, "cancer cell")
+    m, low = y + 9.6, y + 2.6
+    rod(c, (21, m), 3.9, 1.3); name(c, (21, low), "bacterium")
+    ball(c, (31.5, m), 2.5, bud=True); name(c, (31.5, low), "yeast")
+    disc(c, (40, m), 6.0); disc(c, (47.5, m), 7.5); disc(c, (56, m), 8.0)
+    name(c, (47.5, low), "red cells")
+    ball(c, (69, y + 8.25), 6.95, nucleus=True); name(c, (76.3, y + 8.25), "cancer\\\\cell", pos="right")
     # frame 2, one unit is ten micrometres, scale bar 100 um
     y = 17.5
     frame(c, y, r"100 µm")
-    m = y + 8.5
-    flat(c, (14, m), 7.1, 1.2); name(c, (14, m), 5, "cheek cell")
-    ball(c, (25, m - 2), 0.7, nucleus=False); name(c, (25, m - 2), 2, "cancer cell")
-    egg(c, (38, m), 6.0, coat=True); name(c, (38, m), 9, "human egg")
-    box_cell(c, (62, m), 30, 7.5); name(c, (62, m), 6, "onion cell")
+    m, low = y + 9.6, y + 2.6
+    flat(c, (19, m), 7.1, 1.2); name(c, (19, low), "cheek cell")
+    ball(c, (28.5, m), 0.7, nucleus=False); name(c, (28.5, low + 1.2), "cancer\\\\cell")
+    egg(c, (39.5, y + 8.25), 6.0, coat=True); name(c, (46.2, low), "human egg", pos="right")
+    box_cell(c, (66.5, m), 30, 7.5); name(c, (68, low), "onion cell")
     # frame 3, one unit is a hundred micrometres, scale bar 1 mm
     y = 0.0
     frame(c, y, r"1 mm")
-    m = y + 8.5
-    frog(c, (22, m), 6.25); name(c, (22, m), 8, "frog egg")
-    egg(c, (40, m), 0.6); name(c, (40, m), 2.4, "human egg")
+    m, low = y + 9.6, y + 2.6
+    frog(c, (26, y + 8.25), 6.25); name(c, (33, y + 8.25), "frog egg", pos="right")
+    egg(c, (54, m), 0.6); name(c, (54, low), "human egg")

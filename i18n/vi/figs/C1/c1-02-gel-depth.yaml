@@ -1,2 +1,6 @@
 # Vietnamese labels for figure c1-02-gel-depth.
 # Add English to Vietnamese label pairs here when the translation is ready.
+"$\\mathrm{time}\\;(\\mathrm{h})$": "$\\text{thời gian}\\;(\\mathrm{h})$"
+"$\\mathrm{depth}\\;(\\mathrm{\\mathrm{mm}})$": "$\\text{độ sâu}\\;(\\mathrm{mm})$"
+"$\\mathrm{depth}^2\\;(\\mathrm{\\mathrm{mm}^2})$": "$\\text{độ sâu}^2\\;(\\mathrm{mm}^2)$"
+"simulated": "mô phỏng"

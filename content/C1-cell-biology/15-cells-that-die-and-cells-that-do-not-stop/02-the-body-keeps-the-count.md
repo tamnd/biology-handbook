@@ -24,7 +24,7 @@ The share of the body's daily cell turnover, by cell type [@sender2021]. Blood c
 
 Red blood cells and the lining of the gut show the pattern well. A red blood cell lives about four months, carries no nucleus, and cannot mend itself, so the marrow must replace it. The gut lining is reborn every few days: new cells are made at the base of each small pit, climb to the surface, and are shed at the tip, as in @fig:gut-renewal. In both cases a steady tissue is a river, not a pond. The water, the cells, flows through, while the shape stays.
 
-::: figure fig:gut-renewal {fig=c1-15-gut-renewal width=0.8 alt="A cut through one finger-shaped fold of the gut lining. New cells are born in a pit at the base, shown dividing. Arrows carry them up the side of the fold. At the tip, old cells round up, undergo apoptosis, and drop off into the gut. A caption notes the trip takes a few days."}
+::: figure fig:gut-renewal {fig=c1-15-gut-renewal width=0.8 alt="A cut through one finger-shaped fold of the gut lining. The lining is one layer of cells. New cells are born in the pits at the base, shown dividing. Arrows carry them up the two sides of the fold. At the tip, old cells round up, undergo apoptosis, and drop off into the gut. A caption notes the trip takes a few days."}
 The lining of the gut as a river of cells. Cells are born at the base, travel up over a few days, and die by apoptosis and drop off at the tip. The fold keeps its shape while every cell in it is replaced.
 :::
 

@@ -32,17 +32,19 @@ def rod(c, left_fill, right_fill):
 def spot(c):
     """A bright laser spot over the right end, with a thin arrow that points at it."""
     p = (L / 2 - H / 2, 0)
-    c.circle(p, 0.9 * H, color=KEY, width=1.0, dash="dashed")
-    c.path([(L / 2 + 2.4, 2.6), p], color=KEY, width=1.0, arrow="->")
+    c.circle(p, 0.65 * H, color=KEY, width=1.0, dash="dashed")
+    c.path([(L / 2 + 0.5, 2.3), (p[0] + 0.2, 0.3)], color=KEY, width=1.2, arrow="->")
 
 
-@figure("c1-02-elowitz-strip", size=(FULL, 2.0), panels=4,
+@figure("c1-02-elowitz-strip", size=(FULL, 1.35), panels=4,
         alt="Four panels of one rod-shaped cell. First, the whole rod glows green. Second, a laser spot covers "
             "one end. Third, that end is dark. Fourth, the glow is even again over the whole rod, but weaker.")
 def elowitz_strip(a, b, c, d):
     bright = tint("plastid", 0.3)
     dark = tint("muted", 0.55)
     faint = tint("plastid", 0.62)
+    for p in (a, b, c, d):
+        p.view(-3.3, 3.6, -2.4, 2.4)
     rod(a, bright, bright)
     rod(b, bright, bright)
     spot(b)
@@ -52,4 +54,4 @@ def elowitz_strip(a, b, c, d):
     b.caption = "laser on one end"
     c.caption = "just after"
     d.caption = "a moment later"
-    bio.not_to_scale(a, (0, -H / 2 - 0.6))
+    bio.not_to_scale(a, (0, -H / 2 - 0.1))

@@ -1,3 +1,4 @@
 # C1, Chapter 10, fig:exr-step-trace. Vietnamese labels. Only axis symbols and units, the same
 # in both languages, so there is nothing to translate.
-{}
+"time (s)": "thời gian (s)"
+"position (nm)": "vị trí (nm)"

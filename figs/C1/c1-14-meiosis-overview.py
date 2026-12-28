@@ -5,8 +5,9 @@ joined; panel 4 is like mitosis. The real human number is 23 pairs, 46 in all (t
 chromosomes can be told apart.
 """
 
-from _c1_14 import CODE, FATHER, MOTHER, cell, centromere, chromatid, dyad, rod, w  # noqa: F401
+from _c1_kit import inches, lines
 from bhb.figlib import figure
+from _c1_14 import CODE, FATHER, LONG, MOTHER, SHORT, SPINDLE, SWAPPED, cell, dyad, single, w  # noqa: F401
 
 ALT = ("Four panels of a cell with two pairs of chromosomes, a long pair and a short pair, mother's copies in one"
        " shade and father's in another. Panel 1: each chromosome is copied into two joined sisters. Panel 2: the two"
@@ -14,53 +15,42 @@ ALT = ("Four panels of a cell with two pairs of chromosomes, a long pair and a s
        " with one long and one short chromosome, still as joined sisters. Panel 4: in each cell the sisters separate,"
        " giving four cells, each with one single long and one single short chromosome.")
 
-PANELS = 4             # the strip of this many steps, named by the mechanism mech:meiosis in the chapter
-
-LONG, SHORT = 2.8, 1.5
+PANELS = 4          # one step of the picture for each step of the mechanism
 
 
-def single(c, cx, cy, length, color, patch=None, p=0.5):
-    """One single chromosome (after the sisters have parted), with an optional crossed-over patch of the other shade."""
-    y0, y1 = cy - p * length, cy + (1 - p) * length
-    chromatid(c, cx, y0, y1, color, swap_to=patch, swap_frac=0.42)
-    centromere(c, cx, cy, r=0.12)
-
-
-@figure("c1-14-meiosis-overview", size=(w(1), 2.5), panels=4, alt=ALT)
-def meiosis_overview(p1, p2, p3, p4):
-    # Panel 1: copy. Each of the four chromosomes becomes two joined sister chromatids.
-    cell(p1, 3, 5, 2.4, 4.3)
-    dyad(p1, 1.9, 6.6, LONG, MOTHER)
-    dyad(p1, 4.1, 6.6, LONG, FATHER)
-    dyad(p1, 1.9, 3.0, SHORT, MOTHER)
-    dyad(p1, 4.1, 3.0, SHORT, FATHER)
-    p1.text((3, 9.9), "1 Copy", pos="above")
-
-    # Panel 2: pair and line up. Each pair forms a bivalent across the plate, placed at random.
-    cell(p2, 3, 5, 2.4, 4.3)
-    p2.segment((0.7, 5), (5.3, 5), color="muted", width=0.8, dash="dashed")
-    dyad(p2, 2.0, 6.7, LONG, MOTHER)          # long bivalent: mother up
-    dyad(p2, 2.0, 3.3, LONG, FATHER)
-    dyad(p2, 4.1, 6.1, SHORT, FATHER)         # short bivalent: father up (the random mix)
-    dyad(p2, 4.1, 3.9, SHORT, MOTHER)
-    p2.text((3, 9.9), "2 Pair and line up", pos="above")
-
-    # Panel 3: separate the pairs (meiosis I). Homologues part, sisters stay joined. This is the halving.
-    cell(p3, 3, 7.3, 2.3, 2.3)
-    dyad(p3, 2.2, 7.3, LONG, MOTHER)
-    dyad(p3, 4.1, 7.3, SHORT, FATHER)
-    cell(p3, 3, 2.5, 2.3, 2.3)
-    dyad(p3, 2.2, 2.5, LONG, FATHER)
-    dyad(p3, 4.1, 2.5, SHORT, MOTHER)
-    p3.text((3, 9.9), "3 Separate pairs", pos="above", color="accent")
-
-    # Panel 4: separate the sisters (meiosis II). Four cells, each one single long and one single short chromosome.
-    for cx, cy, lc, sc, lp, sp in [
-            (1.6, 7.3, MOTHER, FATHER, None, None),
-            (4.4, 7.3, MOTHER, FATHER, FATHER, None),
-            (1.6, 2.5, FATHER, MOTHER, None, None),
-            (4.4, 2.5, FATHER, MOTHER, MOTHER, None)]:
-        cell(p4, cx, cy, 1.25, 2.1)
-        single(p4, cx - 0.4, cy, LONG, lc, patch=lp)
-        single(p4, cx + 0.5, cy, SHORT, sc, patch=sp)
-    p4.text((3, 9.9), "4 Separate sisters", pos="above")
+@figure("c1-14-meiosis-overview", size=(w(1), 2.5), alt=ALT)
+def meiosis_overview(c):
+    inches(c, w(1), 2.5)
+    y = 0.98
+    for k, words in enumerate(("1 Copy", r"2 Pair and\\line up", r"3 Separate\\the pairs", r"4 Separate\\the sisters")):
+        x = 0.62 + 1.31 * k
+        lines(c, (x, 2.18), words, color="accent" if k == 2 else "ink")
+        if k < 3:
+            c.arrow((x + 0.59, y), (x + 0.75, y), width=1.2)
+        if k == 0:
+            cell(c, (x, y), 0.55, 0.72)
+            dyad(c, (x - 0.2, y + 0.2), LONG, MOTHER, 14)
+            dyad(c, (x + 0.2, y - 0.22), LONG, FATHER, -16)
+            dyad(c, (x + 0.24, y + 0.3), SHORT, MOTHER, -24)
+            dyad(c, (x - 0.2, y - 0.33), SHORT, FATHER, 30)
+        elif k == 1:
+            cell(c, (x, y), 0.55, 0.72)
+            for q, long, up in ((x - 0.17, LONG, 0), (x + 0.26, SHORT, 1)):
+                for s in (-1, 1):
+                    c.segment((x, y - s * 0.62), (q, y - s * 0.14), color=SPINDLE, width=0.7)
+                    dyad(c, (q, y - s * 0.09), long, (MOTHER, FATHER)[(s > 0) != up], 90)
+        elif k == 2:
+            for s in (-1, 1):
+                at = (x, y + s * 0.42)
+                cell(c, at, 0.5, 0.36)
+                a, b = SWAPPED[s < 0], SWAPPED[s > 0]
+                dyad(c, (at[0] - 0.14, at[1]), LONG, a)
+                dyad(c, (at[0] + 0.2, at[1]), SHORT, b)
+        else:
+            for s in (-1, 1):
+                a, b = SWAPPED[s < 0], SWAPPED[s > 0]
+                for j in (0, 1):
+                    at = (x + (-0.27, 0.27)[j], y + s * 0.42)
+                    cell(c, at, 0.24, 0.33)
+                    single(c, (at[0] - 0.08, at[1]), LONG, a[j])
+                    single(c, (at[0] + 0.1, at[1]), SHORT, b[j])

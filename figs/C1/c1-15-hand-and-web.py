@@ -2,38 +2,24 @@
 and the fingers come free. In a duck's foot the cells between the toes live and the web stays. Our own schematic, not
 to scale."""
 
-import numpy as np
 
-from bhb.figlib import figure, tint
+from _c1_kit import inches, lines
+from bhb.figlib import figure
 
-from _c1_15 import CODE, CYTO, DEATH, KEY, finger_plate  # noqa: F401
-from bhb.figlib import bio
-
-
-def web_fill(c, tips_x, tip_y, color):
-    """Fill the tissue between the finger rays, from the base up to part way, to show a kept web."""
-    base_y = 0.3
-    rise = tip_y * 0.62
-    for i in range(len(tips_x) - 1):
-        x0, x1 = tips_x[i], tips_x[i + 1]
-        pts = [(x0, base_y), (x1, base_y), ((x0 + x1) / 2 + 0.0, rise), ]
-        c.polygon(np.array(pts), fill=tint(color, 0.55), color=color, width=0.8)
+from _c1_15 import CYTO, DEATH, KEY, limb, w
 
 
-@figure("c1-15-hand-and-web", size=(4.5, 2.5), panels=2,
-        alt="Two hands side by side. On the left, a human hand plate: the tissue between the fingers is marked as "
-            "dying cells, and the gaps open to give free fingers. On the right, a duck's foot: the same tissue "
-            "between the toes is marked as living, and the web stays in place.")
-def hand_and_web(a, b):
-    finger_plate(a, (0, 0), scale=0.95, free=1.0)
-    a.arrow((2.6, 2.4), (0.5, 1.4), color=KEY, width=1.0)
-    a.text((2.7, 2.5), "cells died,", pos="right", color=KEY)
-    a.text((2.7, 2.0), "fingers free", pos="right", color=KEY)
-    a.caption = "human hand"
-    tips_x, tip_y = finger_plate(b, (0, 0), scale=0.95, free=0.5)
-    web_fill(b, tips_x, tip_y, CYTO)
-    b.text((0, -0.5), "web kept,", pos="below")
-    b.text((0, -0.95), "cells live", pos="below")
-    b.caption = "duck's foot"
-    bio.not_to_scale(a, (0, -1.9))
-    bio.not_to_scale(b, (0, -1.9))
+@figure("c1-15-hand-and-web", size=(w(0.85), 3.3), alt="Two rows. The top row is a human hand: first a flat plate in which the tissue between the finger"
+            " rays is marked as cells that die, then, after an arrow, a hand with free fingers. The bottom row is"
+            " a duck's foot: first a flat plate in which the same tissue is marked as cells that live, then a foot"
+            " with a web between the toes.")
+def hand_and_web(c):
+    inches(c, w(0.85), 3.3)
+    for y, kind, col, words, name, end in ((2.24, "hand", DEATH, r"cells\\die", "human hand", r"free\\fingers"),
+                                           (0.6, "duck", CYTO, r"cells\\live", "duck's foot", r"a web\\stays")):
+        c.text((0.0, y + 0.86), name, pos="right", gap=0)
+        limb(c, (1.05, y), 0.72, 0.97 if kind == "hand" else 0.95, kind, band=col, rays=True)
+        c.arrow((1.98, y + 0.2), (2.42, y + 0.2), width=1.2)
+        lines(c, (2.2, y + 0.24), words, pos="above", color=KEY)
+        limb(c, (3.15, y), 0.72, 0.0 if kind == "hand" else 0.93, kind, band=None if kind == "hand" else col)
+        lines(c, (3.86, y + 0.2), end, pos="right", align="left")

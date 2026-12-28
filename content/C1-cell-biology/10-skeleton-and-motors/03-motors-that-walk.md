@@ -34,7 +34,7 @@ A step is tiny, and the first task is to measure it. The thread sets a natural r
 
 @fig:c1-10-step-trace shows the staircase. Each flat tread is a pause, and each rise is one \qty{8}{nm} step.
 
-::: figure fig:c1-10-step-trace {fig=c1-10-step-trace width=0.75 alt="A graph of the position of a bead pulled by one kinesin, against time. The line climbs in a staircase: flat treads joined by sharp rises, each rise about 8 nanometres tall. A bracket marks one rise as 8 nanometres. The treads have no fixed length, so the pauses between steps vary."}
+::: figure fig:c1-10-step-trace {fig=c1-10-step-trace width=0.75 alt="A graph of the position of a bead pulled by one kinesin, against time. The line climbs in a staircase: flat treads joined by sharp rises, each rise about 8 nanometres tall. A double arrow marks one rise as 8 nanometres. The treads have no fixed length, so the pauses between steps vary."}
 The staircase of a single kinesin, after the kind of record in @ev:kinesin-step. Each rise is one step of about \qty{8}{nm}. The pauses vary in length, because the motor waits for its fuel.
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="148.2pt" height="165.51pt" viewBox="0 0 148.2 165.51">
 <!-- figure c1-02-spherocyte-photo from figs/C1/c1-02-spherocyte-photo.py, function spherocyte_photo; fig:spherocyte-photo -->
-<metadata id="m3-figure">{"name": "c1-02-spherocyte-photo", "source": "figs/C1/c1-02-spherocyte-photo.py", "function": "spherocyte_photo", "labels": ["fig:spherocyte-photo"], "sha256": "df7f0409c506d2126f98d29ab13a7467d4acfc5de7fc8c56d46c05fdd29d4427", "alt": "Stained blood smear. Most red cells are pale in the middle. Several are smaller, darker and evenly coloured, because they are round."}</metadata>
+<metadata id="m3-figure">{"name": "c1-02-spherocyte-photo", "source": "figs/C1/c1-02-spherocyte-photo.py", "function": "spherocyte_photo", "labels": ["fig:spherocyte-photo"], "sha256": "71c833b0509ea07ae79f58c2d583cfa016865a5f44159e2d0f75a2e3ef4a49b3", "alt": "A drawing of a stained blood smear. Most red cells are pale in the middle. Several are smaller, darker and evenly coloured, because they are round."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

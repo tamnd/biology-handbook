@@ -1,7 +1,6 @@
 """C1, Chapter 5, fig:chapter-map. The path of the chapter: one lipid builds a sheet, the sheet takes proteins and
 the sheet moves. No scale."""
 
-import numpy as np
 
 from bhb.figlib import figure, tint
 
@@ -17,11 +16,12 @@ def box(c, centre, lines, number=None, accent=False):
     col = "accent" if accent else "ink"
     c.rounded_rect(cx - BW / 2, cy - BH / 2, cx + BW / 2, cy + BH / 2, 0.25, color=col, width=1.1)
     dy = 0.42
+    shift = 0.7 if len(lines) > 1 and not accent else 0.0      # room for the icon on the left
     for i, line in enumerate(lines):
         y = cy + (len(lines) - 1) * dy / 2 - i * dy
-        c.text((cx + 0.7, y), line, pos="center")
+        c.text((cx + shift, y), line, pos="center")
     if number is not None:
-        c.text((cx - BW / 2 + 0.42, cy + BH / 2 - 0.4), str(number), pos="center", color="muted")
+        c.text((cx - BW / 2 + 0.27, cy + BH / 2 - 0.32), str(number), pos="center", color="muted")
 
 
 def icon_lipid(c, at):
@@ -68,7 +68,7 @@ def chapter_map(c):
     box(c, E, ["The living", "membrane"], accent=True)
     box(c, Lab, ["The lab"], number=5)
     # one icon in each numbered box
-    icon_lipid(c, (A[0] - 1.7, A[1]))
-    icon_bag(c, (B[0] - 1.7, B[1]))
-    icon_sheet(c, (Cc[0] - 1.7, Cc[1]))
-    icon_arrow(c, (Dd[0] - 1.7, Dd[1]))
+    icon_lipid(c, (A[0] - 1.5, A[1]))
+    icon_bag(c, (B[0] - 1.5, B[1]))
+    icon_sheet(c, (Cc[0] - 1.5, Cc[1]))
+    icon_arrow(c, (Dd[0] - 1.5, Dd[1]))

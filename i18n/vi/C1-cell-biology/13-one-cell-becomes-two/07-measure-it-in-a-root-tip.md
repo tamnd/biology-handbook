@@ -1,22 +1,22 @@
 ---
 title: Đo nó trong một chóp rễ
 source: content/C1-cell-biology/13-one-cell-becomes-two/07-measure-it-in-a-root-tip.md
-source_hash: 42003794
+source_hash: 165ac381
 translator: agent:vi-c1-13
 reviewed_by: ""
 ---
 
 Bạn không thể xem một tế bào người phân chia ở nhà, nhưng bạn có thể bắt gặp các tế bào thực vật đang làm. Một rễ mọc ở chóp của nó, nơi một khối tế bào phân chia lặp đi lặp lại. Nhuộm một chóp, ép nó phẳng, và bạn thấy các tế bào bị đông cứng ở mọi kì của nguyên phân cùng một lúc, vì mỗi tế bào bị bắt gặp đúng chỗ nó tình cờ đang ở. @fig:root-tip-photo cho thấy điều cần chờ đợi. Cây hành, *Allium cepa*, là lựa chọn kinh điển: nhiễm sắc thể của nó lớn và ít, và một củ mọc rễ trong vài ngày trên một lọ nước.
 
-::: figure fig:root-tip-photo {fig=c1-13-root-tip-photo width=0.75 alt="Một chóp rễ hành đã ép dưới một kính hiển vi quang học, nhuộm sao cho các nhiễm sắc thể sẫm màu. Phần lớn tế bào là những hộp nhỏ với một nhân tròn sẫm màu, đang ở kì trung gian. Rải rác giữa chúng là các tế bào bị bắt gặp trong nguyên phân: một tế bào với một hàng nhiễm sắc thể chặt ngang qua giữa, một tế bào với hai nhóm đang tách, một tế bào với các thanh thành cặp lỏng lẻo."}
-Một chóp rễ hành đã ép. Phần lớn tế bào chỉ cho thấy một nhân tròn: chúng đang ở kì trung gian. Vài cái, được đánh dấu, bị bắt gặp trong nguyên phân. Hãy đếm chúng, và bạn có thể đo chu kì tế bào. Ảnh đến từ một thư viện mở chứ không phải từ bộ dụng cụ của chính chúng ta.
+::: figure fig:root-tip-photo {fig=c1-13-root-tip-photo width=0.75 alt="Hình vẽ một chóp rễ hành đã ép như một kính hiển vi quang học cho thấy, nhuộm sao cho các nhiễm sắc thể sẫm màu. Phần lớn tế bào là những hộp nhỏ với một nhân tròn sẫm màu, đang ở kì trung gian. Rải rác giữa chúng là các tế bào bị bắt gặp trong nguyên phân: một tế bào với một hàng nhiễm sắc thể chặt ngang qua giữa, một tế bào với hai nhóm đang tách, một tế bào với các thanh thành cặp lỏng lẻo."}
+Một chóp rễ hành đã ép. Phần lớn tế bào chỉ cho thấy một nhân tròn: chúng đang ở kì trung gian. Vài cái, được đánh dấu, bị bắt gặp trong nguyên phân. Hãy đếm chúng, và bạn có thể đo chu kì tế bào. Đây là một hình vẽ, không phải ảnh chụp.
 :::
 
 ## Từ một số đếm tới một thời gian
 
-Mối liên hệ giữa số đếm và chu kì thì đơn giản. Nếu một khối tế bào phân chia đều đặn bị bắt gặp ở một khoảnh khắc, thì tỷ lệ tế bào ở bất cứ pha nào bằng phần của pha đó trong cả chu kì.
+Mối liên hệ giữa số đếm và chu kì thì đơn giản. Nếu một khối tế bào phân chia đều đặn bị bắt gặp ở một khoảnh khắc, thì tỉ lệ tế bào ở bất cứ pha nào bằng phần của pha đó trong cả chu kì.
 
-::: proposition prop:mitotic-index (Tỷ lệ ở một pha cho phần của nó trong chu kì)
+::: proposition prop:mitotic-index (Tỉ lệ ở một pha cho phần của nó trong chu kì)
 Trong một quần thể lớn gồm các tế bào phân chia đều đặn, nơi mỗi tế bào sinh ra được bù bởi một tế bào phân chia, phần tế bào bị bắt gặp ở một pha bằng chiều dài của pha đó chia cho chiều dài của cả chu kì.
 :::
 
@@ -27,9 +27,9 @@ Hãy chụp một ảnh tức thời của $N$ tế bào. Một tế bào dành 
 Phần tế bào bị bắt gặp trong nguyên phân được gọi là chỉ số nguyên phân. Theo mệnh đề, nếu bạn đo chỉ số nguyên phân $f$ và bạn biết nguyên phân kéo dài bao lâu, $t_M$, bạn có thể tìm cả chu kì: $T = t_M / f$. Bài thực hành đo $f$. Với $t_M$ ta dựa vào một giá trị đã đo cho một rễ cây.
 
 ::: lab lab:onion-root (Chỉ số nguyên phân của một rễ hành) {kind=home kit=extras number=13 hazard=1 minutes=120 days=4 organisms="allium-cepa" people=none adult=true replicates=5 control="a count from a part of the root above the tip, where few cells divide"}
-*Câu hỏi.* Tỷ lệ các tế bào trong một chóp rễ hành bị bắt gặp trong nguyên phân là bao nhiêu? Hãy dùng nó để ước lượng chiều dài của chu kì tế bào.
+*Câu hỏi.* Tỉ lệ các tế bào trong một chóp rễ hành bị bắt gặp trong nguyên phân là bao nhiêu? Hãy dùng nó để ước lượng chiều dài của chu kì tế bào.
 
-*Dự đoán của bạn.* Hãy viết ra tỷ lệ bạn chờ đợi: một trên năm, một trên hai mươi, hay một trên một trăm? Và viết một phỏng đoán cho chiều dài của chu kì theo giờ.
+*Dự đoán của bạn.* Hãy viết ra tỉ lệ bạn chờ đợi: một trên năm, một trên hai mươi, hay một trên một trăm? Và viết một phỏng đoán cho chiều dài của chu kì theo giờ.
 
 ::: safety
 Một người lớn cầm chất nhuộm và acid. Chất nhuộm dùng để hiện các nhiễm sắc thể thường là một phẩm màu trong acid loãng: nó làm vấy da và quần áo, nên hãy đeo găng và mặc đồ cũ, và giữ nó khỏi da và mắt bạn. Đừng hơ nó trên một ngọn lửa trần gần mặt bạn. Lam kính vỡ: hãy nhặt các mảnh bằng bìa. Đừng ăn củ hành sau khi nó đã chạm chất nhuộm. Rửa tay sau đó.
@@ -65,7 +65,7 @@ Bảng cho thấy một kết quả mô phỏng cho năm chóp, và @fig:lab-mit
 | Trong nguyên phân | 23 | 17 | 29 | 19 | 26 | | |
 | Chỉ số nguyên phân | 0,110 | 0,090 | 0,119 | 0,095 | 0,116 | 0,106 | 0,006 |
 
-::: figure fig:lab-mitotic-index {fig=c1-13-lab-mitotic-index width=0.8 alt="Bên trái: một cột cho mỗi chóp trong năm chóp cho thấy một chỉ số nguyên phân giữa 0.09 và 0.12, với trung bình được đánh dấu bằng một đường ở 0.106 và sai số của nó. Một cột thấp đơn lẻ ở 0.01 đứng riêng, ghi đối chứng, từ cao hơn trên rễ. Bên phải: công thức T bằng t chỉ số M trên f, với t chỉ số M là 2 giờ và f là 0.106 cho khoảng 19 giờ."}
+::: figure fig:lab-mitotic-index {fig=c1-13-lab-mitotic-index width=0.8 alt="Bên trái: một cột cho mỗi chóp trong năm chóp cho thấy một chỉ số nguyên phân giữa 0,09 và 0,12, với trung bình được đánh dấu bằng một đường ở 0,106 và sai số của nó. Một cột thấp đơn lẻ ở 0,01 đứng riêng, ghi đối chứng, từ cao hơn trên rễ. Bên phải: công thức T bằng t chỉ số M trên f, với t chỉ số M là 2 giờ và f là 0,106 cho khoảng 19 giờ."}
 Chỉ số nguyên phân mô phỏng của năm chóp rễ hành, với đối chứng từ cao hơn trên rễ. Bên phải, ước lượng của chu kì: với một nguyên phân khoảng \qty{2}{h} và một chỉ số nguyên phân 0,106, chu kì ra gần \qty{19}{h}.
 :::
 

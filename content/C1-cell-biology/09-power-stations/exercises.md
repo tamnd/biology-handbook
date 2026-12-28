@@ -80,7 +80,7 @@ In @lab:yeast-balloon the warm bottle beat both the cold one and the hot one. Pl
 3. A classmate adds \qty{20}{g} of sugar and expects ten times the gas of \qty{2}{g}. What does the flat part say about this guess?
 :::
 
-::: figure fig:exr-yeast-sugar {fig=c1-09-exr-yeast-sugar width=0.65 alt="A chart with sugar added in grams across, from 0 to 20, and gas in one hour in centimetres of balloon width up, from 0 to 12. A curve rises steeply from zero, bends over near 8 grams, and runs flat at about 11 centimetres beyond it."}
+::: figure fig:exr-yeast-sugar {fig=c1-09-exr-yeast-sugar width=0.7 alt="A chart with sugar added in grams across, from 0 to 20, and gas in one hour in centimetres of balloon width up, from 0 to 12. A curve rises steeply from zero, bends over near 8 grams, and runs flat at about 11 centimetres beyond it."}
 The gas from a warm bottle of yeast in one hour, against the sugar added, for @exr:read-the-gas. Simulated numbers.
 :::
 

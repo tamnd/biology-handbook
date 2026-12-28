@@ -31,7 +31,7 @@ Two deaths of one cell. Top: apoptosis, which packs the cell into sealed parcels
 
 A body is built and kept in order by death as much as by growth. @fig:hand-and-web shows the clearest case. In the womb, the human hand and the webbed foot of a duck both start as a flat plate. In the hand, the cells between the finger rays die by apoptosis, and the gaps open. In the duck's foot, those same cells are told to stay alive, so the web remains. The fingers are not carved by a tool from outside. The tissue between them removes itself.
 
-::: figure fig:hand-and-web {fig=c1-15-hand-and-web width=0.85 alt="Two hands side by side. On the left, a human hand plate: the tissue between the fingers is marked as dying cells, and arrows show the gaps opening to give free fingers. On the right, a duck's foot: the same tissue between the toes is marked as living, and the web stays in place."}
+::: figure fig:hand-and-web {fig=c1-15-hand-and-web width=0.85 alt="Two rows. The top row is a human hand: first a flat plate in which the tissue between the finger rays is marked as cells that die, then, after an arrow, a hand with free fingers. The bottom row is a duck's foot: first a flat plate in which the same tissue is marked as cells that live, then a foot with a web between the toes."}
 One rule, two outcomes. Where the tissue between the digits dies, free fingers form. Where it lives, a web stays. The difference is a signal, not a knife.
 :::
 

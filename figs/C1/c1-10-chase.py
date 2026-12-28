@@ -3,9 +3,11 @@ is one micrometre."""
 
 import numpy as np
 
-from bhb.figlib import FULL, figure, tint
+from _c1_kit import inches
+from bhb.figlib import figure
+from bhb.figlib.bio import shape
+from _c1_10 import bacterium, lead, neutrophil, scalebar, signal_rings
 
-from _c1_10 import THREAD, ground, scalebar, signal_rings
 
 CODE = "C1"
 
@@ -13,39 +15,26 @@ CELL_WIDTH = 12.0      # neutrophil width in micrometres
 BACT_LEN = 2.0         # bacterium rod length in micrometres
 
 
-@figure("c1-10-chase", size=(FULL, 3.1),
+@figure("c1-10-chase", size=(5.3, 2.5),
         alt="A large white blood cell with a broad ruffled front edge crawls to the right across a surface towards a "
             "small rod-shaped bacterium that gives off faint rings of signal. A dotted crooked path trails behind the "
             "cell. Inside the front edge fine threads fan out towards the membrane.")
 def chase(c):
-    assert CELL_WIDTH == 12.0 and BACT_LEN == 2.0
-    ground(c, -9, 19, -6.2)
-    # the bacterium and its fading signal, ahead on the right
-    bx, by = 16.0, -1.0
-    signal_rings(c, (bx, by), n=5, step=2.2)
-    c.rounded_rect(bx - BACT_LEN / 2, by - 0.4, bx + BACT_LEN / 2, by + 0.4, 0.4,
-                   fill=tint("ink", 0.6), color="ink", width=0.8)
-    c.text((bx, by - 1.6), "bacterium", pos="below")
-    # the neutrophil: a broad round body with a wide ruffled front edge on the right
-    r = CELL_WIDTH / 2
-    ang = np.linspace(-np.pi, np.pi, 240)
-    ruffle = 1 + 0.10 * np.sin(9 * ang) * np.clip(np.cos(ang), 0, 1)
-    body = np.stack([ruffle * r * np.cos(ang), 0.9 * ruffle * r * np.sin(ang)], axis=1)
-    c.path(body, color="ink", width=1.2, fill=tint("ink", 0.92), closed=True)
-    c.text((-2.6, 0), "neutrophil", pos="center", color="ink")
-    # fine threads fan from inside the front towards the membrane: the subject of the chapter, in the accent
-    base = np.array([2.0, 0.0])
-    for a in np.linspace(-0.9, 0.9, 11):
-        tip = np.array([r * 0.96 * np.cos(a), 0.9 * r * 0.96 * np.sin(a)])
-        c.segment(base + (tip - base) * 0.12, tip, color="accent", width=0.9)
-    c.text((8.8, 4.2), "actin threads", pos="right", color="accent")
-    c.segment((7.1, 1.6), (8.6, 4.0), color="accent", width=0.5)
-    # the past path: a crooked dotted track that always drifts right, towards the bacterium
-    rng = np.random.default_rng(10)
-    xs = np.linspace(-8.5, -r + 0.5, 9)
-    track = np.stack([xs, -4.6 + rng.normal(0, 0.6, xs.size)], axis=1)
-    for p in track:
-        c.point(p, color="muted", r=1.3)
-    c.path(track, color="muted", width=0.8, dash="dotted")
-    c.text((-7.0, -4.6), "past path", pos="above", color="muted")
-    scalebar(c, (8.5, -5.6), 10, r"10\ \mu\mathrm{m}")
+    inches(c, 5.3, 2.5)
+    s = 0.15   # inches for one micrometre
+    prey = (4.0, 1.25)
+    signal_rings(c, prey, (0.32, 0.55, 0.8, 1.06))
+    bacterium(c, prey, BACT_LEN * s, 12)
+    track = [(0.12, 0.55), (0.24, 0.85), (0.42, 0.95), (0.5, 0.72), (0.68, 0.6), (0.86, 0.72), (1.0, 0.98)]
+    c.path(shape.spline(np.array(track)), color="muted", width=1.2, dash="dotted")
+    to = neutrophil(c, (1.88, 1.25), CELL_WIDTH * s, angle=6)
+    lead(c, (2.55, 2.2), to(0.33, 0.2))
+    c.text((2.55, 2.2), "actin threads", pos="above", color="accent", gap=1.0)
+    lead(c, (1.2, 2.0), to(-0.1, 0.1))
+    c.text((1.2, 2.0), "nucleus", pos="above", color="dna", gap=1.0)
+    c.text((1.75, 0.5), "neutrophil", pos="center")
+    c.text((0.05, 0.42), "past path", pos="right", color="mutedtext", gap=0)
+    lead(c, (4.0, 0.66), (4.0, 1.18))
+    c.text((4.0, 0.66), "bacterium", pos="below", gap=1.0)
+    c.arrow((2.86, 1.33), (3.3, 1.3), color="ink", width=1.4)
+    scalebar(c, (2.35, 0.22), 10 * s, r"10\ \mu\mathrm{m}")

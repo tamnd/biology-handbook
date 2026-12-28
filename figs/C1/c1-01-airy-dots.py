@@ -13,18 +13,19 @@ assert SEPS[0] > SEPS[1] > SEPS[2]
 
 
 @figure("c1-01-airy-dots", size=(w(0.9), 1.9), panels=3,
-        alt="Three panels, each with two points of light seen through a lens, each spread into a small blurred disc."
-            " In the first the discs are 0.5 micrometres apart and clearly two. In the second they are 0.25"
-            " micrometres apart and just separate, ringed in the accent colour. In the third they are 0.1 micrometres"
-            " apart and merge into one. A scale bar in each panel.")
+        alt="Three panels, each showing two point sources of light seen through a lens. Each point is not a point"
+            " but a small blurred disc. Panel one, the discs far apart: clearly two. Panel two, closer, the discs"
+            " overlap, but their bright centres stand apart: still two. Panel three, closer still, the discs merge"
+            " into one blob: now one. The centre-to-centre distance is printed under each: 0.5, 0.25 and 0.1"
+            " micrometres. The place where the two just separate is outlined in the accent colour.")
 def airy_dots(*panels):
     for i, (c, sep) in enumerate(zip(panels, SEPS, strict=True)):
-        for s in (-1, 1):
-            cx = s * sep / 2
-            c.circle((cx, 0), BLUR, fill=tint("ink", 0.16), color=None)
-            c.circle((cx, 0), BLUR * 0.42, fill=tint("ink", 0.5), color=None)
+        c.view(-0.62, 0.62, -0.86, 0.42)
+        for r, k in ((BLUR, 0.16), (BLUR * 0.42, 0.5)):      # both discs first, then both bright centres
+            for s in (-1, 1):
+                c.circle((s * sep / 2, 0), r, fill=tint("ink", k), color=None)
         if i == 1:                            # the one place where the two just separate
             c.circle((0, 0), sep / 2 + BLUR + 0.03, color="accent", width=1.5)
-        c.text((0, -BLUR - 0.12), f"{sep:g} µm", pos="below")
-        bio.scale_bar(c, (0.18, -BLUR - 0.46), 0.5)
+        c.text((0, -BLUR - 0.2), f"{sep:g} µm", pos="below")
+        bio.scale_bar(c, (-0.25, -BLUR - 0.45), 0.5)
         c.caption = CAPTIONS[i]

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/C1-cell-biology/12-how-cells-talk/summary.md
-source_hash: 5e54ce47
+source_hash: 213c8801
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ reviewed_by: ""
 
 @fig:c1-12-summary đặt cả chương lên một bức tranh.
 
-::: figure fig:c1-12-summary {fig=c1-12-summary width=0.95 alt="Một hình rộng của một tế bào. Dọc phía trên, bốn phần được nêu tên theo thứ tự: phân tử tín hiệu, thụ thể, trạm tiếp sức, đáp ứng. Ở giữa, trạm tiếp sức cyclic AMP được vẽ thành một cái phễu rộng dần từ một thụ thể tới một trăm triệu phân tử đường. Phía dưới, một vòng lặp các công tắc tắt quay về trạng thái nghỉ. Dọc phía dưới cùng, năm biểu tượng nhỏ cho các tín hiệu khác: vi khuẩn, vị giác, mắt, insulin, thần kinh tới cơ."}
+::: figure fig:c1-12-summary {fig=c1-12-summary width=0.95 alt="Một hình rộng của một tế bào. Dọc phía trên, bốn phần được nêu tên theo thứ tự: phân tử tín hiệu, thụ thể, trạm tiếp sức, đáp ứng. Ở giữa, trạm tiếp sức cyclic AMP được vẽ thành một cái phễu rộng dần từ một thụ thể tới một trăm triệu phân tử đường. Ở bên trái, một vòng lặp nét đứt của các công tắc tắt dẫn trở lại thụ thể. Dọc phía dưới cùng, năm biểu tượng nhỏ cho các tín hiệu khác: vi khuẩn, vị giác, mắt, insulin, thần kinh tới cơ."}
 Cả chương trong một bức tranh. Hãy che các nhãn và nói, theo trí nhớ, bốn phần, chất truyền tin thứ hai, nơi tín hiệu lớn lên, và nó dừng lại như thế nào.
 :::
 

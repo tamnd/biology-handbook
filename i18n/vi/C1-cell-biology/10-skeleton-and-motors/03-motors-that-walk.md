@@ -1,7 +1,7 @@
 ---
 title: Những động cơ biết đi
 source: content/C1-cell-biology/10-skeleton-and-motors/03-motors-that-walk.md
-source_hash: 6aac99a6
+source_hash: 181b8eb0
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Một bước thì tí hon, và việc đầu tiên là đo nó. Sợi đặt s�
 
 @fig:c1-10-step-trace cho thấy cái cầu thang. Mỗi bậc phẳng là một chỗ nghỉ, và mỗi bậc cao lên là một bước \qty{8}{nm}.
 
-::: figure fig:c1-10-step-trace {fig=c1-10-step-trace width=0.75 alt="Một đồ thị vị trí của một hạt bị một kinesin kéo, theo thời gian. Đường leo lên thành một cầu thang: các bậc phẳng nối với nhau bằng các bậc dựng đứng, mỗi bậc cao khoảng 8 nanômét. Một dấu ngoặc đánh dấu một bậc là 8 nanômét. Các bậc phẳng không có chiều dài cố định, nên các chỗ nghỉ giữa các bước thay đổi."}
+::: figure fig:c1-10-step-trace {fig=c1-10-step-trace width=0.75 alt="Một đồ thị vị trí của một hạt bị một kinesin kéo, theo thời gian. Đường leo lên thành một cầu thang: các bậc phẳng nối với nhau bằng các bậc dựng đứng, mỗi bậc cao khoảng 8 nanômét. Một mũi tên hai đầu đánh dấu một bậc là 8 nanômét. Các bậc phẳng không có chiều dài cố định, nên các chỗ nghỉ giữa các bước thay đổi."}
 Cái cầu thang của một *kinesin* đơn lẻ, theo kiểu ghi trong @ev:kinesin-step. Mỗi bậc dựng lên là một bước khoảng \qty{8}{nm}. Các chỗ nghỉ thay đổi về chiều dài, vì động cơ đợi nhiên liệu của nó.
 :::
 

@@ -67,11 +67,11 @@ Read @case:cholera again. The toxin locks the G protein on.
 
 1. Read the delay before each curve begins to rise.
 2. Read the time at which each curve reaches most of its new level.
-3. The real study found a delay of \qty{0.7}{s} and a time constant of \qty{2.1}{s} for a strong signal [@mokrane1998]. Do your readings of curve A agree, roughly?
+3. The real study found a delay of \qty{0.7}{s} and a time constant of \qty{2.1}{s} for a strong signal [@mokrane1998]. Do your readings of curve A agree, roughly? Which curve settles first, and does that surprise you?
 4. Why can the heart follow a changing signal only because the response both starts and stops within seconds?
 :::
 
-::: figure fig:c1-12-exr-timing {fig=c1-12-exr-timing width=0.7 alt="A graph of heart rate against time in seconds from 0 to 12. A step arrow at time zero marks the start of the signal. Curve A stays flat for about 0.7 seconds, then rises steeply and levels off by about 6 seconds. Curve B stays flat for about 1.5 seconds, then rises more slowly and levels off later and lower."}
+::: figure fig:c1-12-exr-timing {fig=c1-12-exr-timing width=0.7 alt="A graph of heart rate against time in seconds from 0 to 12. A step arrow at time zero marks the start of the signal. Curve A stays flat for about 0.7 seconds, then rises steeply and levels off by about 6 seconds. Curve B stays flat for about 0.4 seconds, then rises and levels off by about 4 seconds, at a lower rate."}
 Two made-up heart-rate responses in the shape of @ev:heart-rate-timing, for @exr:read-timing.
 :::
 

@@ -22,7 +22,7 @@ A cell \qty{10}{\micro m} wide then looks \qty{4}{mm} wide, the size of a small 
 
 Magnification is easy. You can always grind a stronger lens, or add one more, and make the image larger. So you might think there is no limit: keep enlarging, and you will see the atoms. This is wrong, and the reason is the heart of this chapter. Look at @fig:c1-01-airy-dots.
 
-::: figure fig:c1-01-airy-dots {fig=c1-01-airy-dots width=0.9 alt="Three panels, each showing two point sources of light seen through a lens. Each point is not a point but a small blurred disc. Panel one, the discs far apart: clearly two. Panel two, closer, the discs just touch: still two. Panel three, closer still, the discs merge into one blob: now one. The centre-to-centre distance is printed under each: 0.5, 0.25 and 0.1 micrometres. The place where the two just separate is outlined in the accent colour."}
+::: figure fig:c1-01-airy-dots {fig=c1-01-airy-dots width=0.9 alt="Three panels, each showing two point sources of light seen through a lens. Each point is not a point but a small blurred disc. Panel one, the discs far apart: clearly two. Panel two, closer, the discs overlap, but their bright centres stand apart: still two. Panel three, closer still, the discs merge into one blob: now one. The centre-to-centre distance is printed under each: 0.5, 0.25 and 0.1 micrometres. The place where the two just separate is outlined in the accent colour."}
 Two tiny points of light, seen through a lens, as they are brought closer. Each point spreads into a small disc. When the discs overlap too much, the two merge into one blob. More magnification only makes a larger blob, not two dots.
 :::
 

@@ -4,6 +4,7 @@ three bands beside it for the eye, the light microscope and the electron microsc
 times deeper than the one before.
 """
 
+from _c1_kit import lines
 from _c1_01 import CODE, ladder_y, w  # noqa: F401
 from bhb.figlib import figure, tint
 
@@ -33,13 +34,13 @@ def scale_ladder(c):
         return ladder_y(um, LO, HI, y0, y1)
 
     # the three bands, each a little past its hand-over so the overlap shows
-    for x, (hi, lo) in (((39, 45), (1e6, 3e1)), ((49, 55), (3e2, 1e-1)), ((59, 65), (4e-1, 1e-4))):
+    for x, (hi, lo) in (((39, 45), (1e6, 6e1)), ((49, 55), (6e2, LIMIT)), ((59, 65), (4e-1, 1e-4))):
         yt, yb = Y(hi), Y(lo)
         c.rounded_rect(x[0], yb, x[1], yt, 2.5, color="muted", width=0.8, fill=tint("ink", 0.9))
     # the band names, each in a clear space by its band
     c.text((42, 97), "the eye", pos="above", size="footnotesize", color="mutedtext")
-    c.text((43, 29), "light microscope", pos="center", size="footnotesize", color="mutedtext")
-    c.text((45, 15), "electron microscope", pos="center", size="footnotesize", color="mutedtext")
+    c.text((44, 30), "light microscope", pos="center", size="footnotesize", color="mutedtext")
+    c.text((48.5, 15), "electron microscope", pos="center", size="footnotesize", color="mutedtext")
 
     # the ladder spine with a tick and a label at each power of ten
     c.segment((spine, y0), (spine, y1), color="ink", width=1.2)
@@ -63,4 +64,4 @@ def scale_ladder(c):
     # the accent line: the light-microscope limit at 0.2 micrometres, where light hands over to the electron
     yl = Y(LIMIT)
     c.segment((spine, yl), (58, yl), color="accent", width=1.2, dash="dashed")
-    c.text((57, yl), "light limit, 0.2 µm", pos="above", size="footnotesize", color="accent")
+    lines(c, (spine + 0.4, yl + 0.5), "light limit,\\\\0.2 µm", pos="above right", align="left", color="accent")

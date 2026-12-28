@@ -3,94 +3,51 @@ growing cell at G1, a chromosome becoming a joined X at S, a check mark at G2, a
 across the top. A pinch at the end splits the cell in two, each starting a new G1. The three checkpoint gates are
 marked in the rust-red accent. A drawing of our own, schematic, not to scale."""
 
-import numpy as np
 
+from _c1_kit import inches
 from bhb.figlib import figure, tint
+from _c1_13 import CELL, CHROMO, FOLLOW, PHASE, arc_line, chromatid, gate, nucleus, pair, polar, ring_wedge, stage
 
-from _c1_13 import CHROMO, ENVELOPE, FOLLOW, chromo_rod, chromo_x, polar
 
 CODE = "C1"
 
-O = (0, 0)
-R = 2.1
 
-
-def grow(c, cen):
-    x, y = cen
-    c.circle((x - 0.3, y), 0.16, color=ENVELOPE, width=1.0, fill=tint(ENVELOPE, 0.85))
-    c.arrow((x - 0.08, y), (x + 0.02, y), color="muted", width=0.8)
-    c.circle((x + 0.32, y), 0.26, color=ENVELOPE, width=1.0, fill=tint(ENVELOPE, 0.85))
-
-
-def sphase(c, cen):
-    x, y = cen
-    chromo_rod(c, (x - 0.32, y), h=0.24, color=CHROMO, width=2.2)
-    c.arrow((x - 0.14, y), (x + 0.0, y), color="muted", width=0.8)
-    chromo_x(c, (x + 0.3, y), h=0.26, spread=0.1, color=CHROMO, width=2.2)
-
-
-def g2check(c, cen):
-    x, y = cen
-    c.polyline([(x - 0.22, y), (x - 0.05, y - 0.2), (x + 0.26, y + 0.24)], color="ink", width=2.0)
-
-
-def twocells(c, cen):
-    x, y = cen
-    for dx in (-0.18, 0.18):
-        c.circle((x + dx, y), 0.2, color=FOLLOW, width=1.1, fill=tint(FOLLOW, 0.6))
-
-
-def mpanel(c, cen, kind):
-    x, y = cen
-    c.circle((x, y), 0.26, color="ink", width=0.9, fill=tint("muted", 0.85))
-    if kind == 0:      # prophase: paired rods
-        chromo_x(c, (x, y), h=0.12, spread=0.06, width=1.4)
-    elif kind == 1:    # prometaphase: a pole and a reaching line
-        c.segment((x - 0.2, y), (x + 0.1, y + 0.05), color="protein", width=0.7)
-        chromo_x(c, (x + 0.08, y), h=0.1, spread=0.05, width=1.4)
-    elif kind == 2:    # metaphase: a row
-        for dy in (0.1, -0.1):
-            chromo_x(c, (x, y + dy), h=0.05, spread=0.04, width=1.3)
-    elif kind == 3:    # anaphase: two groups
-        chromo_rod(c, (x - 0.1, y), h=0.1, width=1.4)
-        chromo_rod(c, (x + 0.1, y), h=0.1, width=1.4)
-    else:              # telophase: two nuclei
-        for dx in (-0.1, 0.1):
-            c.circle((x + dx, y), 0.08, color=ENVELOPE, width=0.8, fill=tint(ENVELOPE, 0.8))
-
-
-def gate(c, deg, label):
-    c.segment(polar(O, R - 0.12, deg), polar(O, R + 0.12, deg), color=FOLLOW, width=1.6)
-    pts = [polar(polar(O, R, deg), 0.12, a) for a in range(22, 382, 45)]
-    c.polygon(pts, color=FOLLOW, width=1.0, fill="white")
-
-
-@figure("c1-13-summary-cycle", size=(5.05, 3.5),
+@figure("c1-13-summary-cycle", size=(5.08, 3.55),
         alt="The cell cycle drawn as one loop for self-testing. At G1 on the right, a small cell growing into a "
             "bigger one. At S at the bottom, a single chromosome becoming a joined X. At G2 on the left, a check mark. "
             "Across the top, M is broken into five small panels: prophase, prometaphase, metaphase, anaphase, "
             "telophase. A pinch at the top right splits the cell into two, each starting a new G1. Three rust-red "
             "gates mark the checkpoints: near the end of G1, at the end of G2, and inside M.")
 def summary_cycle(c):
-    c.circle(O, R, color="muted", width=1.0, fill=None)
-    c.path([polar(O, R, t) for t in np.linspace(80, 40, 12)], color="muted", width=0.9, arrow="->")
-
-    grow(c, polar(O, R + 0.75, 0))
-    c.text(polar(O, R + 0.75, 0), "G1", pos="right", color="ink", size="footnotesize")
-    sphase(c, polar(O, R + 0.8, -90))
-    c.text(polar(O, R + 0.78, -90), "S", pos="below", color="ink", size="footnotesize")
-    g2check(c, polar(O, R + 0.75, 180))
-    c.text(polar(O, R + 0.78, 180), "G2", pos="left", color="ink", size="footnotesize")
-
-    # M, five small panels fanned across the top
-    for i, ang in enumerate(np.linspace(125, 55, 5)):
-        mpanel(c, polar(O, R + 0.95, ang), i)
-    c.text((0, R + 1.5), "M", pos="above", color="ink", size="footnotesize")
-
-    # the pinch at the end of M, into two new cells
-    twocells(c, polar(O, R + 0.75, 32))
-
-    # the three checkpoint gates
-    gate(c, -45, "G1 gate")
-    gate(c, 135, "G2 gate")
-    gate(c, 90, "spindle gate")
+    inches(c, 5.08, 3.55)
+    m, r0, r1 = (2.45, 1.0), 0.42, 0.72
+    arcs = {"G1": (-60, 62), "S": (-150, -60), "G2": (-242, -150), "M": (62, 118)}
+    # M opens into its five stages above.
+    c.polygon([polar(m, r1, 118), polar(m, r1, 90), polar(m, r1, 62), (4.6, 2.36), (0.05, 2.36)], fill=tint(FOLLOW, 0.9), color=None)
+    for name, (low, high) in arcs.items():
+        ring_wedge(c, m, r0, r1, low, high, PHASE[name])
+        c.text(polar(m, 0.57, (low + high) / 2), name, pos="center")
+    c.path(arc_line(m, 0.32, 150, -150), color="muted", arrow="->")
+    names = (("pro", "prophase"), ("prometa", "prometaphase"), ("meta", "metaphase"), ("ana", "anaphase"), ("telo", "telophase"))
+    for k, (name, words) in enumerate(names):
+        x = 0.46 + 0.97 * k + (0.06 if k == 4 else 0)
+        stage(c, (x, 2.78), 0.36, name, width=1.0)
+        c.text((x, 3.3), words, pos="center", size="footnotesize")
+    # The split at the end of M, and the new cells that grow in G1.
+    x = 4.4
+    c.arrow((x, 2.36), (x, 2.12), color="ink")
+    stage(c, (x, 1.86), 0.33, "two", width=1.0)
+    c.arrow((x, 1.58), (x - 0.12, 1.36), color="ink")
+    for u, r in ((3.6, 0.16), (4.3, 0.27)):
+        c.circle((u, 1.0), r, color="ink", width=1.0, fill=CELL)
+        nucleus(c, (u, 1.0), r * 0.48, width=0.8)
+    c.arrow((3.8, 1.0), (4.0, 1.0), color="ink")
+    # S: one rod becomes a joined pair. G2: checked.
+    chromatid(c, [(3.0, 0.06), (3.0, 0.18), (3.0, 0.3)], 0.05, CHROMO)
+    c.arrow((3.1, 0.18), (3.3, 0.18), color="ink")
+    pair(c, (3.42, 0.18), 0.24, 0, CHROMO, 0.05, open=0.025)
+    c.path([(1.28, 1.03), (1.37, 0.92), (1.55, 1.18)], color="plastid", width=2.6)
+    for a in (-54, 123, 90):
+        gate(c, polar(m, r1 + 0.02, a))
+    gate(c, (0.14, 0.12))
+    c.text((0.27, 0.12), "checkpoint", pos="right", gap=0)

@@ -4,9 +4,11 @@ read from numbers.yaml (parlakgul2024). A drawing to a loose scale: it shows the
 
 import numpy as np
 
+from _c1_kit import inches
 from bhb.figlib import figure, tint
+from bhb.figlib.bio import shape
+from _c1_09 import INNER, OUTER, numbers
 
-from _c1_09 import INNER, OUTER, mito, numbers
 
 CODE = "C1"
 
@@ -25,42 +27,45 @@ def cell(c, cx, cy, w, h, label):
     c.text((cx, cy - h / 2 - 0.22), label, pos="below")
 
 
-def small_rod(c, cx, cy, horizontal):
-    """A short rod-shaped mitochondrion, a capsule of length 0.3 and thickness 0.12."""
-    half_l, half_t = 0.15, 0.06
-    if horizontal:
-        x0, y0, x1, y1 = cx - half_l, cy - half_t, cx + half_l, cy + half_t
-    else:
-        x0, y0, x1, y1 = cx - half_t, cy - half_l, cx + half_t, cy + half_l
-    c.rounded_rect(x0, y0, x1, y1, half_t, color=INNER, width=1.0, fill=tint(INNER, 0.55))
-
-
 @figure("c1-09-mito-in-cell", size=(4.8, 2.9),
-        alt="Two liver cells side by side at the same scale, each a rounded box with a large nucleus. The left cell, "
-            "labelled fed, is filled with about thirty small separate mitochondria drawn as short rods. The right "
-            "cell, labelled fasted, holds about a dozen larger mitochondria, some of them long and joined. A note says "
-            "the real counts are about 2,500 and about 1,000; the drawing shows the pattern, not every body.")
+        alt="Two liver cells side by side at the same scale, each a rounded box with a large nucleus. The left"
+            " cell, labelled fed, is filled with about thirty small separate mitochondria drawn as short rods. The"
+            " right cell, labelled fasted, holds about a dozen larger mitochondria, some of them long and joined."
+            " Below stand the real counts, about 2,500 to 3,000 and about 1,000, and the mean volumes; the drawing"
+            " shows the pattern, not every body.")
 def mito_in_cell(c):
-    w, h = 2.0, 2.3
-    cell(c, 0.0, 0.0, w, h, "fed")
-    cell(c, 2.7, 0.0, w, h, "fasted")
-    rng = np.random.default_rng(7)
-    placed = []
-    nuc = (-0.28 * w, 0.22 * h, 0.22 * h)              # the nucleus to keep clear of (x, y, radius)
-    for _ in range(600):
-        if len(placed) >= 30:
-            break
-        px = rng.uniform(-0.40 * w, 0.40 * w)
-        py = rng.uniform(-0.40 * h, 0.40 * h)
-        if (px - nuc[0]) ** 2 + (py - nuc[1]) ** 2 < (nuc[2] + 0.18) ** 2:
-            continue
-        if all((px - qx) ** 2 + (py - qy) ** 2 > 0.075 for qx, qy in placed):
-            placed.append((px, py))
-            small_rod(c, px, py, bool(rng.integers(2)))
-    for cx, cy, ln in [(3.0, 0.62, 0.8), (3.55, 0.5, 0.5), (3.3, -0.05, 1.0), (2.45, -0.2, 0.6),
-                       (3.05, -0.35, 0.55), (2.55, -0.62, 0.8), (3.2, -0.66, 0.55), (3.55, -0.1, 0.4)]:
-        mito(c, cx, cy, ln, 0.26, cristae=max(3, int(ln * 5)))
-    c.label((0.0, -1.55), r"\text{fed: about } 2{,}500 \text{ to } 3{,}000\text{, mean } 1.1\ \mu\mathrm{m}^3",
-            pos="below")
-    c.label((2.7, -1.55), r"\text{fasted: about } 1{,}000\text{, mean } 2.5\ \mu\mathrm{m}^3", pos="below")
-    c.text((1.35, -1.95), "the drawing shows the pattern, not every body", pos="below", color="muted")
+    inches(c, 4.8, 2.9)
+    rs = np.random.RandomState(11)
+    for x, state in ((1.17, "fed"), (3.51, "fasted")):
+        at = np.array([x, 1.7])
+        cell = shape.place(shape.blob(1.1, 0.98, 0.03, shape.rng("liver", state), power=3.2), at)
+        c.polygon(cell, fill=tint("muted", 0.93), color=OUTER, width=1.7)
+        core = at + [0.0, 0.05]
+        c.circle(tuple(core), 0.36, fill=tint("dna", 0.8), color="dna", width=1.1)
+        c.text(tuple(core), "nucleus", pos="center", color="dna", size="footnotesize")
+        taken = []
+
+        def fits(line, far):
+            q = shape.resample(np.asarray(line, float), step=0.03)
+            if not shape.inside(shape.offset(cell, -0.1), q).all() or np.hypot(*(q - core).T).min() < 0.36 + far:
+                return False
+            return all(np.hypot(*(q[:, None] - t[None]).reshape(-1, 2).T).min() > far + 0.03 for t in taken)
+        plan = [(0.13, 0.085, 0)] * 30 if state == "fed" else (
+            [(0.62, 0.115, 1), (0.52, 0.115, -1), (0.46, 0.115, 1)] + [(0.2, 0.115, 0)] * 9)
+        for long, wide, bow in plan:
+            for _ in range(6000):
+                p = at + rs.uniform(-1.05, 1.05, 2)
+                t = rs.uniform(0, np.pi)
+                d, n = np.array([np.cos(t), np.sin(t)]), np.array([-np.sin(t), np.cos(t)])
+                u = np.linspace(-1, 1, 15)[:, None]
+                line = p + u * long / 2 * d + bow * 0.18 * long * (1 - u ** 2) * n
+                if fits(line, wide / 2 + (0.055 if state == "fed" else 0.07)):
+                    taken.append(shape.resample(line, step=0.03))
+                    c.polygon(shape.tube(line, wide), fill=tint(INNER, 0.55), color=INNER, width=0.9)
+                    break
+        c.text((x, 0.68), state, pos="below", color=INNER, gap=0)
+    assert (FED_LO, FED_HI, FASTED) == (2500, 3000, 1000)
+    c.text((1.17, 0.46), "about 2,500 to 3,000", pos="below", gap=0)
+    c.text((3.51, 0.46), "about 1,000", pos="below", gap=0)
+    c.label((1.17, 0.24), r"\text{mean } 1.1\ \mu\mathrm{m}^3", pos="below", gap=0)
+    c.label((3.51, 0.24), r"\text{mean } 2.5\ \mu\mathrm{m}^3", pos="below", gap=0)

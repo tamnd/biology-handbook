@@ -1,68 +1,41 @@
 """C1, Chapter 16, fig:across-scales. The one idea, read at six sizes: from a single gene switched on, up to two
 mammals that run the same plan at different speeds. Schematic, not to scale."""
 
-import numpy as np
-
-from bhb.figlib import figure, tint
-
-import _c1_16 as k
+from _c1_kit import inches, lines
+from bhb.figlib import bio, figure, tint
+from bhb.figlib.bio import shape
+from _c1_16 import COMMIT, MATURE, STEM, cell, core, gene, strand, w
 
 CODE = "C1"
 
 
-def s_gene(c, x, y):
-    k.strand(c, x - 0.7, x + 0.7, y + 0.1, w=0.9)
-    k.gene_bar(c, x - 0.25, y + 0.35, 0.5, 0.18, state="on")
-
-
-def s_cell(c, x, y):
-    k.cell(c, (x, y), 0.5, kind=k.MATURE, seed=3)
-    c.point((x + 0.2, y - 0.2), color=k.COMMIT, r=2.2)
-
-
-def s_tissue(c, x, y):
-    for dx, dy in ((-0.35, 0.3), (0.0, 0.35), (0.35, 0.3), (-0.2, -0.05), (0.2, -0.05)):
-        k.cell(c, (x + dx, y + dy), 0.22, kind=k.MATURE, seed=10 + int(10 * dx), nucleus=False)
-    c.circle((x, y - 0.45), 0.2, color=k.STEM, width=1.0, fill=tint(k.STEM, 0.6))
-    c.text((x, y - 0.7), "niche", pos="below", color="muted")
-
-
-def s_organ(c, x, y):
-    out = k.blob((x, y), 0.6, 0.55, 20, wobble=0.12, n=30)
-    c.path(out, color=k.INK, width=1.0, closed=True, fill="white")
-    for col, dx, dy in ((k.MATURE, -0.22, 0.18), (k.COMMIT, 0.2, 0.2), (k.GENE, 0.0, -0.22)):
-        c.circle((x + dx, y + dy), 0.16, color=col, width=0.0, fill=tint(col, 0.55))
-
-
-def s_body(c, x, y):
-    c.circle((x, y + 0.45), 0.18, color=k.INK, width=1.0)
-    c.path(k.blob((x, y - 0.05), 0.3, 0.42, 21, wobble=0.05, n=24), color=k.INK, width=1.0, closed=True, fill="white")
-    for i, col in enumerate((k.MATURE, k.COMMIT, k.STEM, k.GENE)):
-        c.point((x - 0.12 + 0.08 * i, y - 0.05), color=col, r=1.8)
-
-
-def s_two(c, x, y):
-    for cx, s in ((x - 0.3, 0.7), (x + 0.35, 1.0)):
-        c.path(k.blob((cx, y), 0.28 * s, 0.2 * s, 22 + int(10 * cx), wobble=0.08, n=20),
-               color=k.INK, width=1.0, closed=True, fill="white")
-    c.text((x, y - 0.45), "mouse, human", pos="below", color="muted")
-
-
-STOPS = ((s_gene, "a gene on"), (s_cell, "a cell"), (s_tissue, "a tissue"),
-         (s_organ, "an organ"), (s_body, "a body"), (s_two, "same plan"))
-
-
-@figure("c1-16-across-scales", size=(5.2, 2.6),
+@figure("c1-16-across-scales", size=(w(1), 1.85),
         alt="Six stops in a row, joined by arrows. First, a single gene switched on along a strand of DNA. Second, "
             "one cell that has built one tool. Third, a tissue of one kind of cell fed by a stem cell in its niche. "
             "Fourth, an organ made of several tissues. Fifth, a whole body that keeps its cell families in balance. "
             "Sixth, a mouse and a human, the same plan run at different speeds. Not to scale.")
 def across_scales(c):
-    xs = np.arange(6) * 2.1
-    y = 0.0
-    for i, (draw, lab) in enumerate(zip([s for s, _ in STOPS], [t for _, t in STOPS], strict=True)):
-        draw(c, xs[i], y)
-        c.text((xs[i], -1.15), lab, pos="below")
-        if i < 5:
-            c.arrow((xs[i] + 0.8, y), (xs[i] + 1.3, y), color="muted", width=0.9)
-    c.text((xs[-1], 1.3), "not to scale", pos="above", color="muted")
+    inches(c, w(1), 1.85)
+    y, xs = 1.05, [0.4 + 0.83 * k for k in range(6)]
+    for x, words in zip([*xs[:5], 4.66], (r"a gene\\on", r"a cell,\\one job", r"a tissue and\\its stem cell", "an organ", "a body",
+                             r"one plan,\\two speeds"), strict=True):
+        lines(c, (x, 0.45), words, pos="below")
+    for k, (a, b) in enumerate(((0.35, 0.35), (0.33, 0.36), (0.35, 0.35), (0.35, 0.28), (0.28, 0.42))):
+        c.arrow((xs[k] + a, y), (xs[k + 1] - b + 0.02, y), color="muted")
+    strand(c, xs[0] - 0.3, xs[0] + 0.3, y)
+    gene(c, (xs[0] + 0.04, y), 0.34, 0.11, "on", copy=True)
+    cell(c, (xs[1], y), 0.28, MATURE, "scale")
+    for a, b in ((0.17, -0.02), (0.13, -0.14), (0.02, -0.18), (0.19, 0.1), (-0.12, -0.15)):
+        c.circle((xs[1] + a, y + b), 0.026, color=COMMIT, width=0.4, fill=tint(COMMIT, 0.4))
+    for i in range(4):
+        u = xs[2] - 0.225 + 0.15 * i
+        c.rounded_rect(u - 0.075, y - 0.1, u + 0.075, y + 0.28, 0.03, color=MATURE, width=0.8, fill=tint(MATURE, 0.84))
+        core(c, (u, y + 0.02), 0.045, f"sheet{i}")
+    cell(c, (xs[2], y - 0.24), 0.13, STEM, "niche")
+    ring = shape.blob(0.3, 0.29, 0.05, shape.rng("organ"))
+    for s, col, k in ((1.0, "energy", 0.7), (0.72, "muted", 0.75), (0.52, MATURE, 0.7), (0.3, "muted", 1.0)):
+        out = shape.place(ring, (xs[3], y), 0, s)
+        c.spline(out, color=col, width=0.8, closed=True, fill="white" if k == 1.0 else tint(col, k))
+    bio.person(c, (xs[4], 0.5), long=1.1, level=1)
+    bio.mouse(c, at=(xs[5] - 0.38, 0.5), long=0.22)
+    bio.person(c, (xs[5] + 0.38, 0.5), long=1.1, level=1)

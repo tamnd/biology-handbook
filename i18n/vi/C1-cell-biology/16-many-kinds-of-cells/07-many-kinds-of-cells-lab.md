@@ -1,7 +1,7 @@
 ---
 title: Tự mình xem
 source: content/C1-cell-biology/16-many-kinds-of-cells/07-many-kinds-of-cells-lab.md
-source_hash: 8decf099
+source_hash: 74ed44cf
 translator: agent:vi-c1-16
 reviewed_by: ""
 ---
@@ -12,11 +12,11 @@ reviewed_by: ""
 
 Một mẩu cắt từ thân của nhiều cây sẽ mọc rễ mới nếu bạn cắm nó trong nước. Hãy nghĩ xem điều đó nghĩa là gì. Đầu cắt không có tế bào rễ nào. Trong vòng vài ngày, các tế bào ở đó phân chia và một số biệt hoá thành tế bào rễ, dựng nên cả một cơ quan mới. Tế bào thực vật giữ một tiềm năng rộng (@sec:potency) suốt đời: một tế bào từng là một phần của thân có thể khởi hành xuống một con đường mới. Đây là phiên bản tại nhà của cả ý tưởng của chương.
 
-::: figure fig:c1-16-cutting-setup {fig=c1-16-cutting-setup width=0.9 alt="Trái: một thân cây cảnh có lá, và một vết cắt làm ngay dưới một mắt nơi một lá nối vào. Các lá dưới đã được bỏ đi. Phải: đoạn cắt cắm trong một cốc thuỷ tinh trong suốt đựng nước trên bệ cửa sổ, với mắt nằm dưới nước và lá ở trên. Một cốc thứ hai giữ một đoạn cắt không có mắt để so sánh."}
+::: figure fig:c1-16-cutting-setup {fig=c1-16-cutting-setup width=0.9 alt="Trái: một thân cây cảnh có lá, và một vết cắt làm ngay dưới một mắt nơi một lá nối vào. Các lá dưới, vẽ bằng nét đứt, được bỏ đi. Phải: đoạn cắt cắm trong một cốc thuỷ tinh trong suốt đựng nước, với mắt nằm dưới nước và lá ở trên. Một cốc thứ hai giữ một đoạn cắt không có mắt để so sánh."}
 Trái: cắt ngay dưới một mắt, cái u nhỏ nơi một lá nối vào thân, và bỏ các lá dưới. Phải: cắm mắt dưới nước, tránh nắng trực tiếp. Cốc thứ hai là đối chứng, một mẩu không có mắt.
 :::
 
-::: lab lab:cutting (Xem một cây tạo một cơ quan mới) {kind=home kit=kitchen hazard=1 minutes=30 days=21 replicates=5 people=none adult=true organisms="epipremnum-aureum, mentha-spicata" control="a cutting with no node, cut at the same time and kept in the same glass of water"}
+::: lab lab:cutting (Xem một cây tạo một cơ quan mới) {kind=home kit=kitchen hazard=1 minutes=30 days=21 replicates=5 people=none adult=true organisms="epipremnum-aureum, mentha-spicata" control="một mẩu không có mắt, cắt cùng lúc và giữ trong cốc nước riêng ở cùng một chỗ"}
 *Câu hỏi.* Một đoạn cắt mất bao nhiêu ngày để mọc rễ đầu tiên? Một mẩu có mắt mọc rễ sớm hơn một mẩu không có mắt không?
 
 *Dự đoán của bạn.* Viết ngày mà bạn chờ đợi sẽ thấy rễ đầu tiên, và mẩu nào bạn nghĩ sẽ mọc rễ trước, kèm một lý do.
@@ -67,7 +67,7 @@ Bộ dữ liệu `blood-lineage` giữ thời gian trung bình giữa hai lần 
 *Tiếp theo.* Bài báo gợi ý rằng số lần phân chia của tế bào gốc máu trong một đời là xấp xỉ như nhau ở các động vật có vú. Bước 4 của bạn có ủng hộ điều đó không? Bạn cần đo gì để kiểm tra nó cho đúng cách?
 :::
 
-::: figure fig:c1-16-division-rate {fig=c1-16-division-rate width=0.8 alt="Một biểu đồ cột. Ngang: bốn con vật, chuột, mèo, khỉ rhesus, người. Dọc: số tuần giữa hai lần phân chia của một tế bào gốc máu, từ 0 đến 50. Các cột tăng từ chuột ở 2.5, mèo ở 8.3, khỉ ở 25, đến người ở 40, với một thanh sai số trên cột người từ 25 đến 50."}
+::: figure fig:c1-16-division-rate {fig=c1-16-division-rate width=0.8 alt="Một biểu đồ cột. Ngang: bốn con vật, chuột, mèo, khỉ rhesus, người. Dọc: số tuần giữa hai lần phân chia của một tế bào gốc máu, từ 0 đến 50. Các cột tăng từ chuột ở 2,5, mèo ở 8,3, khỉ ở 25, đến người ở 40, với một thanh sai số trên cột người từ 25 đến 50."}
 Thời gian giữa hai lần phân chia của một tế bào gốc máu ở bốn động vật có vú, từ bộ dữ liệu `blood-lineage` [@catlin2011]. Các con vật lớn hơn, sống lâu hơn phân chia các tế bào gốc máu của chúng ít thường hơn hẳn. Chỉ giá trị của người mang một khoảng đã công bố.
 :::
 

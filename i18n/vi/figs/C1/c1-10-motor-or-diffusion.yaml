@@ -1,9 +1,17 @@
 # C1, Chapter 10, fig:motor-or-diffusion. Vietnamese labels. The axis names and the time units
 # (hour, day, year) are set in maths, so they are left in the shared form.
-'diffusion': 'khuếch tán'
-'motor': 'động cơ'
-'12 days': '12 ngày'
-'size of a cell': 'cỡ một tế bào'
-'nerve cell, with a long axon': 'tế bào thần kinh, với sợi trục dài'
-'wander': 'lang thang'
-'carried': 'được chở'
+"distance": "khoảng cách"
+"time": "thời gian"
+"1 s": "1 s"
+"1 hour": "1 giờ"
+"1 day": "1 ngày"
+"1 year": "1 năm"
+"1,600 years": "1.600 năm"
+"1 µm": "1 µm"
+"1 mm": "1 mm"
+"1 m": "1 m"
+"diffusion": "khuếch tán"
+"motor": "động cơ"
+"12 days": "12 ngày"
+"20 µm,\\\\size of a cell": "20 µm,\\\\cỡ một tế bào"
+"a nerve cell of\\\\your leg": "một tế bào thần\\\\kinh ở chân bạn"

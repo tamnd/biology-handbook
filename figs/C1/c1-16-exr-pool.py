@@ -4,40 +4,37 @@ the randomness is seeded so the picture is the same each time."""
 
 import numpy as np
 
-from bhb.figlib import figure, physics as ph
+from _c1_kit import plot_in
+from bhb.figlib import figure
 
-import _c1_16 as k
+from _c1_16 import GENE, MATURE, STEM, w
 
 CODE = "C1"
 
 ROUNDS = 20
+RUNS = ((0.525, 3), (0.42, 3), (0.5, 7))     # the chance p and the seed of the reserves A, B and C
 
 
-def _walk(drift, seed, start=100.0):
+def _run(p, seed):
+    """One reserve that starts with 100 stem cells. In each round every stem cell divides, and each of the two
+    daughters stays a stem cell with the chance p."""
     rng = np.random.default_rng(seed)
-    ys = [start]
+    ys = [100]
     for _ in range(ROUNDS):
-        nxt = ys[-1] + drift + rng.uniform(-9, 9)
-        ys.append(max(0.0, min(300.0, nxt)))
-    return np.array(ys)
+        ys.append(int(rng.binomial(2 * ys[-1], p)))
+    return ys
 
 
-@figure("c1-16-exr-pool", size=(3.3, 3.2), aspect="auto",
-        alt="A line chart. The x axis is the round, from zero to twenty; the y axis is the number of stem cells, from "
+@figure("c1-16-exr-pool", size=(w(0.65), 2.7), alt="A line chart. The x axis is the round, from zero to twenty; the y axis is the number of stem cells, from "
             "zero to three hundred. Three lines all start at one hundred. Line A, with chance above one half, climbs "
-            "to about two hundred and eighty. Line B, with chance below one half, falls to zero by round eighteen. "
+            "to about two hundred and eighty. Line B, with chance below one half, falls to near zero by round eighteen. "
             "Line C, with chance one half, wanders near one hundred.")
 def exr_pool(c):
+    f = plot_in(c, w(0.65), 2.7, (0, 20), (0, 300), x="rounds of division", y="stem cells", left=0.38, foot=0.46,
+                xticks=(0, 5, 10, 15, 20), yticks=(0, 100, 200, 300))
     xs = np.arange(ROUNDS + 1)
-    a = _walk(9.0, 1)
-    b = _walk(-6.0, 2)
-    cc = _walk(0.0, 3)
-
-    f = ph.Frame(c, (0, 20), (0, 300), box=(0, 0, 2.9, 2.8))
-    f.axes("", "", "", "", xticks=(0, 5, 10, 15, 20), yticks=(0, 100, 200, 300))
-    c.text((1.45, -0.5), "round", pos="below")
-    top = f(0, 300)
-    c.text((top[0] + 0.1, top[1] + 0.15), "stem cells", pos="right")
-    f.curve((xs, a), color=k.STEM, label="A", pos="above")
-    f.curve((xs, b), color=k.MATURE, label="B", pos="below")
-    f.curve((xs, cc), color=k.GENE, label="C", pos="above")
+    for (p, seed), name, col, x, pos in zip(RUNS, "ABC", (STEM, MATURE, GENE), (15, 9, 16),
+                                            ("above left", "above right", "above"), strict=True):
+        ys = _run(p, seed)
+        f.curve((xs, ys), color=col, width=1.5)
+        c.label(f(x, ys[x]), name, pos=pos, color=col, gap=4)

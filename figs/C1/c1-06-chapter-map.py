@@ -9,17 +9,17 @@ CODE = "C1"
 # Each box: centre (x, y), its text, its section number.
 BOXES = {
     "salad": ((2.4, 7.5), "The wet salad", 1),
-    "across": ((2.4, 5.1), "Across the membrane", 2),
+    "across": ((2.4, 5.0), "Across the membrane", 2),
     "osmosis": ((6.0, 7.5), "Osmosis", 3),
     "tonicity": ((9.6, 7.5), "Tonicity", 4),
-    "ccp": ((6.3, 2.8), "Channels, carriers and pumps", 5),
+    "ccp": ((6.3, 2.5), "Channels, carriers and pumps", 5),
     "pump": ((11.9, 5.0), "Sodium-potassium pump", 6),
-    "lab": ((11.9, 2.5), "Lab", 7),
+    "lab": ((11.9, 2.5), "The lab", 7),
 }
 
 
 def hw(key):
-    return 0.093 * len(BOXES[key][1]) + 0.5
+    return {"salad": 1.85, "osmosis": 1.2, "tonicity": 1.2, "lab": 1.5}.get(key, 0.093 * len(BOXES[key][1]) + 0.5)
 
 
 HH = 0.78
