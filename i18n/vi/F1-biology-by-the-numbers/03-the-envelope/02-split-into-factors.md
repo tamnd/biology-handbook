@@ -1,7 +1,7 @@
 ---
 title: Tách thành các thừa số
 source: content/F1-biology-by-the-numbers/03-the-envelope/02-split-into-factors.md
-source_hash: b5f5e679
+source_hash: 1773d802
 translator: agent:f1-ch03
 reviewed_by: ""
 ---

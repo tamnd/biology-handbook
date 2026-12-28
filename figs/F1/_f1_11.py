@@ -21,16 +21,10 @@ def ladder_x(value: float, lo: float, hi: float, x0: float, x1: float) -> float:
     return x0 + f * (x1 - x0)
 
 
-def block_column(c, x0, x1, ybase, n, shaded=0, step=1.0, gap=0.25, shade=0.45, light=0.9):
-    """A vertical column of `n` small blocks from `ybase` up. The lowest `shaded` blocks take the darker fill."""
-    for i in range(n):
-        y = ybase + i * step
-        fill = tint("ink", shade) if i < shaded else tint("ink", light)
-        c.rounded_rect(x0, y, x1, y + step - gap, 0.1, color="ink", width=0.6, fill=fill)
-
-
-def body(c, cx, cy, s=1.0):
-    """A simple standing human outline, a round head over a tapered trunk, for a body diagram."""
-    c.circle((cx, cy + 2.0 * s), 0.45 * s, color="ink", width=1.0, fill="white")
-    c.path([(cx - 0.75 * s, cy - 2.2 * s), (cx - 0.6 * s, cy + 1.4 * s), (cx + 0.6 * s, cy + 1.4 * s),
-            (cx + 0.75 * s, cy - 2.2 * s)], color="ink", width=1.0, closed=True, fill="white")
+def trunk(c, x, y, s=1.0):
+    """The head and the trunk of a body with the colon shaded dark; (x, y) is the foot of the trunk, s its scale."""
+    c.circle((x, y + 1.76 * s), 0.27 * s, color="ink", width=1.0, fill="white")
+    c.rounded_rect(x - 0.5 * s, y, x + 0.5 * s, y + 1.42 * s, 0.2 * s, color="ink", width=1.0, fill="white")
+    pts = [(-0.27, 0.32), (-0.29, 0.6), (-0.25, 0.8), (0.0, 0.76), (0.25, 0.82), (0.29, 0.6), (0.27, 0.36), (0.1, 0.26),
+           (0.02, 0.12)]
+    c.spline([(x + a * s, y + b * s) for a, b in pts], color=tint("ink", 0.35), width=8.0 * s)

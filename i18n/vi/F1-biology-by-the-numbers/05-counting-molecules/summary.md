@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F1-biology-by-the-numbers/05-counting-molecules/summary.md
-source_hash: 1fc4591b
+source_hash: 44bf5951
 translator: agent:f1-ch05
 reviewed_by: ""
 ---

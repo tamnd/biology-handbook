@@ -2,7 +2,7 @@
 title: Cells and passengers
 ---
 
-::: figure fig:f1-11-opening-plate {fig=f1-11-opening-plate width=1 alt="A standing human figure drawn as two columns of small blocks. The left column holds thirty-eight blocks labelled bacteria, the passengers. The right column holds thirty blocks labelled human cells, and most of those blocks, about twenty-five of the thirty, are shaded in a separate colour and labelled red blood cells. A line between the two columns reads about the same height. The picture shows that the bacteria you carry are about as many as your own cells, not ten times as many, and that most of your own cells are tiny red blood cells."}
+::: figure fig:f1-11-opening-plate {fig=f1-11-opening-plate width=1 alt="Two columns of small blocks stand side by side. The left column holds thirty-eight blocks labelled bacteria, the passengers. The right column holds thirty blocks labelled human cells, and most of those blocks, about twenty-five of the thirty, are shaded in a separate colour and labelled red blood cells. A line between the two columns reads about the same height. The picture shows that the bacteria you carry are about as many as your own cells, not ten times as many, and that most of your own cells are tiny red blood cells."}
 The bacteria you carry are about as many as your own cells, not ten times as many. On the left, about 38 trillion bacteria, the passengers. On the right, about 30 trillion human cells, of which about 25 trillion, the shaded blocks, are tiny red blood cells. Counts for a reference man of 70 kilograms from [@senderfuchs2016].
 :::
 

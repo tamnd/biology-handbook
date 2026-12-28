@@ -1,7 +1,7 @@
 ---
 title: Sự chen chúc làm gì
 source: content/F1-biology-by-the-numbers/06-crowds/04-what-crowding-does.md
-source_hash: adbc920e
+source_hash: 4590654e
 translator: agent:f1-ch06
 reviewed_by: ""
 ---

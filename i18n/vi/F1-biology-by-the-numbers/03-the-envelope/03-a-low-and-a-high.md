@@ -1,7 +1,7 @@
 ---
 title: Một thấp và một cao
 source: content/F1-biology-by-the-numbers/03-the-envelope/03-a-low-and-a-high.md
-source_hash: b0f5106b
+source_hash: 8731a7aa
 translator: agent:f1-ch03
 reviewed_by: ""
 ---

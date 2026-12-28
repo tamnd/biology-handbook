@@ -31,13 +31,12 @@ def doubling_times(c):
         return ladder_x(v, LO, HI, X0, X1)
 
     ytop, ystep = 62, 11
-    ybase = ytop - ystep * len(BARS) - 6
+    ybase = ytop - ystep * len(BARS) + 1
     c.segment((X0, ybase), (X1, ybase), color="ink", width=1.0)
     for v, name in TICKS:
         x = X(v)
         c.tick((x, ybase), (0, -1), length=2.2)
         c.text((x, ybase - 3), name, pos="below", size="footnotesize", color="mutedtext")
-        c.segment((x, ybase), (x, ytop), color="muted", width=0.3, dash="dotted")
     c.text(((X0 + X1) / 2, ybase - 9), "doubling time", pos="below", size="footnotesize", color="mutedtext")
 
     for i, (name, value, label, fill) in enumerate(BARS):

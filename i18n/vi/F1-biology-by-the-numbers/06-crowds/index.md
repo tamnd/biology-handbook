@@ -1,7 +1,7 @@
 ---
 title: Chen chúc
 source: content/F1-biology-by-the-numbers/06-crowds/index.md
-source_hash: e337df92
+source_hash: e461318b
 translator: agent:f1-ch06
 reviewed_by: ""
 ---

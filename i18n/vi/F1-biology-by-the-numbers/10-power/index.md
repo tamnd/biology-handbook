@@ -6,7 +6,7 @@ translator: agent:f1-ch10
 reviewed_by: ""
 ---
 
-::: figure fig:f1-10-opening-plate {fig=f1-10-opening-plate width=1 alt="Bên trái là một người đang ngồi nghỉ, vẽ với một quầng sáng mờ quanh người và một nhãn ghi khoảng một trăm oát. Bên phải là một chiếc đèn đọc sách thường với bóng đèn ghi một trăm oát, cùng quầng sáng đó. Một đường kẻ giữa hai bên ghi cùng công suất. Bên dưới người là một lát cắt nhỏ của cơ thể cho thấy bốn cơ quan tô đậm theo mức làm việc, với não và gan đậm nhất, mỗi cái ghi khoảng hai mươi oát, và một ghi chú rằng não chỉ bằng một phần năm mươi trọng lượng cơ thể. Bức tranh cho thấy một người đang nghỉ tỏa nhiệt ở tốc độ đều của một bóng đèn sáng, và một vài cơ quan nhỏ tiêu phần lớn công suất đó."}
+::: figure fig:f1-10-opening-plate {fig=f1-10-opening-plate width=1 alt="Bên trái là một người đang nghỉ, vẽ với một quầng sáng mờ quanh người và một nhãn ghi khoảng một trăm oát. Ở giữa là một bóng đèn thường ghi một trăm oát, cùng quầng sáng đó. Một dấu bằng giữa hai bên ghi cùng công suất. Bên phải là một lát cắt nhỏ của cơ thể cho thấy các cơ quan tô đậm theo mức làm việc, với não và gan đậm nhất, mỗi cái ghi khoảng hai mươi oát, và một ghi chú rằng não chỉ bằng một phần năm mươi trọng lượng cơ thể. Bức tranh cho thấy một người đang nghỉ tỏa nhiệt ở tốc độ đều của một bóng đèn sáng, và một vài cơ quan nhỏ tiêu phần lớn công suất đó."}
 Một người đang nghỉ biến thức ăn thành nhiệt ở khoảng 100 oát, cùng công suất mà một bóng đèn sợi đốt sáng lấy từ ổ cắm. Lát cắt đánh dấu nơi công suất đi tới: một vài cơ quan nhỏ, dẫn đầu là gan và não, tiêu phần lớn. Công suất lúc nghỉ gần 100 oát lấy từ [@atwater1903]; phần chia theo cơ quan từ [@elia1992].
 :::
 

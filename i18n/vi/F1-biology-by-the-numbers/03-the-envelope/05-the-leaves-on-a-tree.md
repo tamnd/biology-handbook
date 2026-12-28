@@ -1,7 +1,7 @@
 ---
 title: Số lá trên một cây
 source: content/F1-biology-by-the-numbers/03-the-envelope/05-the-leaves-on-a-tree.md
-source_hash: f2538814
+source_hash: 09a6e979
 translator: agent:f1-ch03
 reviewed_by: ""
 ---

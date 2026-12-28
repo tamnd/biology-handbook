@@ -1,7 +1,7 @@
 ---
 title: Cây cầu đếm phân tử
 source: content/F1-biology-by-the-numbers/05-counting-molecules/01-the-counting-bridge.md
-source_hash: 90cf93bc
+source_hash: 3b790247
 translator: agent:f1-ch05
 reviewed_by: ""
 ---

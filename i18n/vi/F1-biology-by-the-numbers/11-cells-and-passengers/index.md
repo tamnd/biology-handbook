@@ -6,7 +6,7 @@ translator: agent:f1-ch11
 reviewed_by: ""
 ---
 
-::: figure fig:f1-11-opening-plate {fig=f1-11-opening-plate width=1 alt="Một hình người đứng vẽ thành hai cột khối nhỏ. Cột bên trái có ba mươi tám khối, ghi vi khuẩn, những hành khách. Cột bên phải có ba mươi khối, ghi tế bào người, và phần lớn các khối đó, khoảng hai mươi lăm trong ba mươi, được tô một màu khác và ghi hồng cầu. Một đường kẻ giữa hai cột ghi cao gần bằng nhau. Bức tranh cho thấy số vi khuẩn bạn mang gần bằng số tế bào của chính bạn, không phải gấp mười lần, và phần lớn tế bào của chính bạn là những hồng cầu nhỏ."}
+::: figure fig:f1-11-opening-plate {fig=f1-11-opening-plate width=1 alt="Hai cột khối nhỏ đứng cạnh nhau. Cột bên trái có ba mươi tám khối, ghi vi khuẩn, những hành khách. Cột bên phải có ba mươi khối, ghi tế bào người, và phần lớn các khối đó, khoảng hai mươi lăm trong ba mươi, được tô một màu khác và ghi hồng cầu. Một đường kẻ giữa hai cột ghi cao gần bằng nhau. Bức tranh cho thấy số vi khuẩn bạn mang gần bằng số tế bào của chính bạn, không phải gấp mười lần, và phần lớn tế bào của chính bạn là những hồng cầu nhỏ."}
 Số vi khuẩn bạn mang gần bằng số tế bào của chính bạn, không phải gấp mười lần. Bên trái, khoảng 38 nghìn tỷ vi khuẩn, những hành khách. Bên phải, khoảng 30 nghìn tỷ tế bào người, trong đó khoảng 25 nghìn tỷ, các khối tô đậm, là những hồng cầu nhỏ. Số đếm cho một người đàn ông tham chiếu nặng 70 kilôgam lấy từ [@senderfuchs2016].
 :::
 

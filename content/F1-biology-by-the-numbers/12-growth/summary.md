@@ -11,7 +11,7 @@ title: Summary
 
 @fig:f1-12-summary puts the chapter on one picture.
 
-::: figure fig:f1-12-summary {fig=f1-12-summary width=0.8 alt="Four panels in a row joined by arrows, each a worked step from the chapter. The first panel, the rule, reads number equals start times two to the n. The second, the question, shows a bacterium and a globe and reads one cell to the mass of the Earth. The third, the sum, reads 132 doublings, about 44 hours. The fourth, the limit, shows an S-shaped curve levelling at a dashed line and reads a flask stops at about 40 doublings, carrying capacity. The picture shows one rule, doubling, carried from a question through a runaway sum to the limit that always stops it."}
+::: figure fig:f1-12-summary {fig=f1-12-summary width=1 alt="Four panels in a row joined by arrows, each a worked step from the chapter. The first panel, the rule, reads number equals start times two to the n. The second, the question, shows a bacterium and a globe and reads one cell to the mass of the Earth. The third, the sum, reads 132 doublings, about 44 hours. The fourth, the limit, shows an S-shaped curve levelling at a dashed line and reads a flask stops at about 40 doublings, carrying capacity. The picture shows one rule, doubling, carried from a question through a runaway sum to the limit that always stops it."}
 The chapter in one picture. One rule, a number multiplied by $2^n$ after $n$ doublings, carried across four steps: the question of one cell to the mass of the Earth; the sum, 132 doublings or about 44 hours; and the limit, where a real flask stops at about 40 doublings and the curve levels at its carrying capacity. Cover the answers and work each from the step before.
 :::
 

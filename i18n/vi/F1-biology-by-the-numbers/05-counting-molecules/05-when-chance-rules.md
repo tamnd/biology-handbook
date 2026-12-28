@@ -1,7 +1,7 @@
 ---
 title: Khi may rủi quyết định
 source: content/F1-biology-by-the-numbers/05-counting-molecules/05-when-chance-rules.md
-source_hash: a6482231
+source_hash: 1f3db788
 translator: agent:f1-ch05
 reviewed_by: ""
 ---

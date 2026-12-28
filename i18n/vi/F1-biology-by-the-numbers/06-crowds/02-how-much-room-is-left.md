@@ -1,7 +1,7 @@
 ---
 title: Còn lại bao nhiêu chỗ?
 source: content/F1-biology-by-the-numbers/06-crowds/02-how-much-room-is-left.md
-source_hash: a278aee0
+source_hash: d1e412e7
 translator: agent:f1-ch06
 reviewed_by: ""
 ---

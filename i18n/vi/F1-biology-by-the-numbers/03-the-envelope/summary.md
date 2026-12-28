@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F1-biology-by-the-numbers/03-the-envelope/summary.md
-source_hash: 2a54a69e
+source_hash: 164b324f
 translator: agent:f1-ch03
 reviewed_by: ""
 ---

@@ -1,20 +1,18 @@
 """F1, Chapter 9, fig:opening-plate. The three making-machines of a cell, each an assembly line adding monomers to a
-
 growing chain in one second. The ribosome adds about 20, the RNA polymerase about 60, and the DNA polymerase about
 1000, shown by a longer finished chain in the same time. Rates gathered in Milo and Phillips [milo2015].
 """
 
-from _f1_09 import CODE, bead_chain, clock, machine, ribosome, w  # noqa: F401
+from _f1_09 import CODE, bead_chain, clock, w  # noqa: F401
 from bhb.figlib import figure
 
-ROWS = [
-    (8.4, "ribosome", "protein, about 20 a second", 5, "bead"),
-    (5.0, "RNA polymerase", "RNA, about 60 a second", 8, "bead"),
-    (1.6, "DNA polymerase", "DNA, about 1000 a second", 15, "bead"),
-]
+
+ROWS = [(2.05, "ribosome", "protein, about 20 a second", 20), (1.25, "RNA polymerase", "RNA, about 60 a second", 60),
+        (0.45, "DNA polymerase", "DNA, about 1000 a second", 1000)]
+PER_BEAD = 20           # monomers that one bead stands for
 
 
-@figure("f1-09-opening-plate", size=(w(1), 3.4), aspect="auto",
+@figure("f1-09-opening-plate", size=(w(1), 2.55), aspect="equal",
         alt="Three assembly lines drawn one above the other, each a track with a machine on it that adds beads to a"
             " growing chain. The top line is a ribosome building a protein, and it adds about twenty beads each second."
             " The middle line is an RNA polymerase copying DNA into RNA, and it adds about sixty beads each second. The"
@@ -22,11 +20,13 @@ ROWS = [
             " much longer finished chain in the same time. A clock beside the three lines reads one second. The picture"
             " shows that the three making-machines of a cell run at different, measured speeds.")
 def opening_plate(c):
-    xm = 3.4               # the machine sits here on every track
-    for y, name, rate, n, _ in ROWS:
-        c.segment((1.2, y - 0.95), (16.5, y - 0.95), color="muted", width=0.8)
-        bead_chain(c, xm + 1.3, y, n, 0.78, 0.33)
-        machine(c, xm, y, s=0.95)
-        c.text((1.0, y), name, pos="left", size="footnotesize")
-        c.text((xm, y + 1.15), rate, pos="above", size="footnotesize", color="mutedtext")
-    clock(c, 17.6, 5.0, 1.0, "1 second")
+    # the unit of the canvas is one inch
+    for y, name, rate, n in ROWS:
+        c.segment((0.05, y - 0.17), (4.35, y - 0.17), color="muted", width=0.8)
+        c.rounded_rect(0.12, y - 0.14, 0.57, y + 0.14, 0.08, color="ink", width=1.1, fill="light")
+        bead_chain(c, 0.615, y, n // PER_BEAD, 0.074, 0.033)
+        c.text((0.05, y + 0.31), "\\strut " + name, pos="right", size="footnotesize", gap=0)
+        c.text((1.25, y + 0.31), "\\strut " + rate, pos="right", size="footnotesize", color="mutedtext", gap=0)
+    clock(c, 4.88, 1.3, 0.28, "1 second")
+    c.text((0.05, 0.08), "\\strut one bead stands for 20 monomers", pos="right", size="footnotesize", color="mutedtext",
+           gap=0)

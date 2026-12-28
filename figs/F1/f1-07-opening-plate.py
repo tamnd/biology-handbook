@@ -18,22 +18,19 @@ from bhb.figlib import figure, tint
 def opening_plate(c):
     # small cube, edge 1
     cube(c, (1.0, 3.2), 1.0, faces={"front"})
-    c.text((1.5, 3.0), "edge 1", pos="below", size="footnotesize", color="mutedtext")
-    c.label((1.5, 2.45), r"S = 6,\ \ V = 1", pos="center", size="footnotesize", color="ink")
-    c.label((1.5, 1.95), r"S/V = 6", pos="center", size="footnotesize", color="accent")
-
+    c.text((1.5, 3.05), "edge 1", pos="below", size="footnotesize", color="mutedtext")
+    c.label((1.5, 2.25), r"S = 6,\ \ V = 1", pos="center", size="footnotesize", color="ink")
+    c.label((1.5, 1.8), r"S/V = 6", pos="center", size="footnotesize", color="accent")
     # large cube, edge 3
-    cube(c, (5.2, 3.2), 3.0, faces={"front"})
-    c.text((6.7, 3.0), "edge 3", pos="below", size="footnotesize", color="mutedtext")
-    c.label((6.7, 2.45), r"S = 54,\ \ V = 27", pos="center", size="footnotesize", color="ink")
-    c.label((6.7, 1.95), r"S/V = 2", pos="center", size="footnotesize", color="accent")
-
+    cube(c, (7.2, 3.2), 3.0, faces={"front"})
+    c.text((8.7, 3.05), "edge 3", pos="below", size="footnotesize", color="mutedtext")
+    c.label((8.7, 2.25), r"S = 54,\ \ V = 27", pos="center", size="footnotesize", color="ink")
+    c.label((8.7, 1.8), r"S/V = 2", pos="center", size="footnotesize", color="accent")
     # the arrow between them
-    c.arrow((2.9, 4.9), (5.0, 4.9), color="muted", width=1.0)
-    c.text((4.0, 5.8), "three times longer,", pos="center", size="footnotesize", color="mutedtext")
-    c.text((4.0, 5.35), "a third the skin per unit inside", pos="center", size="footnotesize", color="mutedtext")
-
+    c.arrow((2.9, 4.2), (6.9, 4.2), color="muted", width=1.0)
+    for y, words in ((5.4, "three times longer,"), (5.0, "a third of the skin"), (4.6, "per unit of the inside")):
+        c.text((4.9, y), "\\strut " + words, pos="center", size="footnotesize", color="mutedtext")
     # the law along the bottom
-    c.text((4.3, 0.9), "volume grows as the cube, surface as the square", pos="center", size="footnotesize",
+    c.text((5.5, 1.0), "volume grows as the cube, surface as the square", pos="center", size="footnotesize",
            color="ink")
-    c.label((4.3, 0.35), r"S/V \propto 1/L", pos="center", size="normalsize", color="ink")
+    c.label((5.5, 0.4), r"S/V \propto 1/L", pos="center", size="normalsize", color="ink")

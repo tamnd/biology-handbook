@@ -1,7 +1,7 @@
 ---
 title: Các thể tích cần biết
 source: content/F1-biology-by-the-numbers/05-counting-molecules/03-the-volumes-to-know.md
-source_hash: 4b0bb91d
+source_hash: e925d1e9
 translator: agent:f1-ch05
 reviewed_by: ""
 ---

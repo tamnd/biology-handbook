@@ -29,21 +29,14 @@ def bacterium(c, cx, cy, s=0.5):
     c.segment((cx + 0.9 * s, cy - 0.1 * s), (cx + 1.45 * s, cy - 0.28 * s), color="ink", width=0.7)
 
 
-def earth(c, cx, cy, s=0.6):
-    """A globe, a disc with two simple land shapes."""
-    c.circle((cx, cy), s, color="ink", width=1.1, fill="white")
-    c.path([(cx - 0.55 * s, cy + 0.3 * s), (cx - 0.1 * s, cy + 0.45 * s), (cx + 0.2 * s, cy + 0.1 * s),
-            (cx - 0.2 * s, cy - 0.05 * s)], color="ink", width=0.8, closed=True, fill=tint("ink", 0.85))
-    c.path([(cx + 0.1 * s, cy - 0.3 * s), (cx + 0.5 * s, cy - 0.5 * s), (cx + 0.55 * s, cy - 0.1 * s)],
-           color="ink", width=0.8, closed=True, fill=tint("ink", 0.85))
-
-
 def flask(c, cx, cy, s=0.6, level=0.35):
     """A conical flask with a liquid level, seen from the front."""
     top = cy + 1.2 * s
+    ly = cy - 0.6 * s + level * (1.6 * s)
+    hw = 0.9 * s - (0.9 * s - 0.22 * s) * level
+    c.polygon([(cx - 0.9 * s, cy - 0.6 * s), (cx + 0.9 * s, cy - 0.6 * s), (cx + hw, ly), (cx - hw, ly)], color="muted",
+              width=0.5, fill=tint("ink", 0.8))
     c.path([(cx - 0.22 * s, top), (cx - 0.22 * s, top - 0.4 * s), (cx - 0.9 * s, cy - 0.6 * s),
             (cx + 0.9 * s, cy - 0.6 * s), (cx + 0.22 * s, top - 0.4 * s), (cx + 0.22 * s, top)],
            color="ink", width=1.1, closed=False)
-    ly = cy - 0.6 * s + level * (1.6 * s)
-    hw = 0.9 * s - (0.9 * s - 0.22 * s) * ((ly - (cy - 0.6 * s)) / (1.6 * s))
     c.segment((cx - hw, ly), (cx + hw, ly), color="ink", width=0.8)

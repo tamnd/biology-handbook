@@ -50,8 +50,8 @@ def fold_and_branch(c):
 
     # panel 4: a cell full of small mitochondria
     c.circle((9.8, 2.75), 0.72, color="ink", width=1.0, fill=tint("ink", 0.97))
-    spots = [(-0.3, 0.2), (0.1, 0.35), (0.35, 0.0), (-0.1, -0.05), (0.2, -0.3),
-             (-0.35, -0.25), (-0.05, 0.3), (0.3, 0.3)]
+    spots = [(-0.38, 0.25), (-0.07, 0.45), (0.45, 0.02), (-0.02, 0.0), (0.25, -0.38),
+             (-0.4, -0.2), (-0.1, -0.45), (0.3, 0.35)]
     for dx, dy in spots:
         c.circle((9.8 + dx, 2.75 + dy), 0.1, color="muted", width=0.6, fill=tint("accent", 0.85))
     c.text((9.8, 1.6), "cell: divide", pos="center", size="footnotesize", color="ink")

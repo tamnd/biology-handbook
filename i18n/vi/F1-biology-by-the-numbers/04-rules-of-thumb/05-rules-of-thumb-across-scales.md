@@ -1,7 +1,7 @@
 ---
 title: Qua các thang
 source: content/F1-biology-by-the-numbers/04-rules-of-thumb/05-rules-of-thumb-across-scales.md
-source_hash: 66ac9795
+source_hash: b264915f
 translator: agent:f1-ch04
 reviewed_by: ""
 ---

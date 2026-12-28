@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F1-biology-by-the-numbers/06-crowds/summary.md
-source_hash: 9a65fab1
+source_hash: 0fc008df
 translator: agent:f1-ch06
 reviewed_by: ""
 ---

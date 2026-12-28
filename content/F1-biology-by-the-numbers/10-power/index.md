@@ -2,7 +2,7 @@
 title: Power
 ---
 
-::: figure fig:f1-10-opening-plate {fig=f1-10-opening-plate width=1 alt="On the left a person sits at rest, drawn with a soft glow around them and a label that reads about one hundred watts. On the right an ordinary reading lamp holds a bulb marked one hundred watts, with the same glow. A line between them reads same power. Below the person a small cut-away of the body shows four organs shaded by how hard they work, with the brain and the liver darkest, each labelled about twenty watts, and a note that the brain is only one fiftieth of the body weight. The picture shows that a resting human gives off heat at the steady rate of a bright light bulb, and that a few small organs spend most of it."}
+::: figure fig:f1-10-opening-plate {fig=f1-10-opening-plate width=1 alt="On the left a person is at rest, drawn with a soft glow around them and a label that reads about one hundred watts. In the middle is an ordinary light bulb marked one hundred watts, with the same glow. An equals sign between them reads same power. On the right a small cut-away of the body shows its organs shaded by how hard they work, with the brain and the liver darkest, each labelled about twenty watts, and a note that the brain is only one fiftieth of the body weight. The picture shows that a resting human gives off heat at the steady rate of a bright light bulb, and that a few small organs spend most of it."}
 A person at rest turns food into heat at about 100 watts, the same power a bright incandescent bulb draws from the wall. The cut-away marks where the power goes: a few small organs, led by the liver and the brain, spend most of it. Resting power near 100 watts from [@atwater1903]; organ share from [@elia1992].
 :::
 
