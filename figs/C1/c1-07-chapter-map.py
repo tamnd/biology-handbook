@@ -1,26 +1,12 @@
 """C1, Chapter 7, fig:chapter-map (index.md). The path through the chapter: the evidence first, then the three facts of
 the nucleus, which meet in the question of how one book is read many ways, and the lab below. A map, not to scale."""
 
-import numpy as np
 
 from _c1_kit import inches, roadmap
 from bhb.figlib import figure
 
 
 CODE = "C1"
-
-# Each box: centre (x, y), its lines of text, its section number. Two short lines keep the boxes narrow so the
-# fixed-size labels sit inside them.
-BOXES = {
-    "cells": ((0.0, 5.0), ("two cells,", "one book"), 1),
-    "envelope": ((6.0, 8.4), ("the envelope", "and its gates"), 2),
-    "metres": ((6.0, 5.0), ("two metres", "in a box"), 3),
-    "beads": ((6.0, 1.6), ("beads, fibres", "and chromosomes"), 4),
-    "pages": ((12.4, 5.0), ("the same book,", "different pages"), 5),
-    "stops": ((18.4, 5.0), ("where the", "picture stops"), 6),
-    "lab": ((6.0, -1.8), ("the lab",), 7),
-}
-HH = 1.25
 
 
 @figure("c1-07-chapter-map", size=(4.77, 2.5),

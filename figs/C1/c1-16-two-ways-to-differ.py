@@ -1,9 +1,8 @@
 """C1, Chapter 16, fig:two-ways-to-differ. Two ways that cells could come to differ: throw genes away, or switch them
 on and off. Schematic, not to scale."""
 
-import numpy as np
 
-from bhb.figlib import figure, tint
+from bhb.figlib import figure
 
 import _c1_16 as k
 

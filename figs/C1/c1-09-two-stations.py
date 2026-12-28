@@ -2,7 +2,6 @@
 chloroplast builds sugar from light, water and carbon dioxide; the mitochondrion burns sugar back to carbon dioxide
 and water and makes ATP. Only sunlight is added from outside. A schematic, not to scale."""
 
-import numpy as np
 
 from _c1_kit import inches
 from bhb.figlib import figure, tint

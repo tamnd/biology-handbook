@@ -12,7 +12,6 @@ from _c1_07 import CARRIER, DNA, HISTONE, READ, SHUT, SKIN, bead, helix
 
 
 CODE = "C1"
-R = 3.0
 
 
 @figure("c1-07-summary-nucleus", size=(5.0, 3.25),

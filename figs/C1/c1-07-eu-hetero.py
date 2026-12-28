@@ -3,7 +3,6 @@ the nucleosome beads sit loosely spaced, a copying machine (polymerase) rides th
 the gene is on. Dense heterochromatin: the beads are packed into a tight block with no room for a machine, the gene is
 off. A schematic of our own, not to scale."""
 
-import numpy as np
 
 from _c1_kit import inches, lines
 from bhb.figlib import figure, tint

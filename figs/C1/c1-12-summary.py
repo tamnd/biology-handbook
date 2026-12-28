@@ -10,7 +10,6 @@ import numpy as np
 from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from bhb.figlib import tint
 from _c1_12 import CELL, GPROTEIN, MESSENGER, RECEPTOR, RESPONSE, SIGNAL, SKIN, bilayer, dot, pocket, ring, seven
 
 

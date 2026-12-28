@@ -7,12 +7,10 @@ import math
 
 from _c1_kit import inches
 from bhb.figlib import figure, tint
-from _c1_13 import CHROMO, POLE, SPINDLE, fibre, pair, pole, vee
+from _c1_13 import CHROMO, POLE, SPINDLE, fibre, pair, vee
 
 
 CODE = "C1"
-
-LP, RP = (-1.7, 0), (1.7, 0)
 
 
 @figure("c1-13-attach-pull", size=(4.54, 1.5), alt="Three panels of one chromosome, a joined X. Panel 1: ragged probe fibres from the left and right poles "

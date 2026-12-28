@@ -11,13 +11,10 @@ import numpy as np
 
 from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
-from bhb.figlib import tint
-from _c1_12 import (ENERGY, GPROTEIN, SIGNAL, alpha, bilayer, cyclase, dot, nucleotide, partner, pocket, ring, seven, whole)
+from _c1_12 import (ENERGY, GPROTEIN, SIGNAL, alpha, bilayer, dot, nucleotide, partner, pocket, seven, whole)
 
 
 CODE = "C1"
-
-R = 3.3                 # the radius of the ring of states
 
 
 @figure("c1-12-gpcr-cycle", size=(4.5, 3.4),

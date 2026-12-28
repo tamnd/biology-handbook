@@ -3,11 +3,10 @@ share of the time in a HeLa cell (milo2015). G1, S and G2 together make interpha
 of mitosis, is the rust-red accent: a tiny slice, and the short step this chapter is about. A small cell splitting in
 two marks the M slice. A drawing of our own, schematic, not to scale."""
 
-import numpy as np
 
 from _c1_kit import inches
 from bhb.figlib import figure, tint
-from _c1_13 import CHROMO, FOLLOW, PHASE, arc_line, lead, phase_arcs, polar, ring_wedge
+from _c1_13 import FOLLOW, PHASE, arc_line, lead, phase_arcs, polar, ring_wedge
 
 
 CODE = "C1"

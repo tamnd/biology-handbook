@@ -1,6 +1,5 @@
 """C1, Chapter 2, fig:surface-volume-curve. Surface over volume falls as the width grows; a flat cell sits above."""
 
-import numpy as np
 
 from bhb.figlib import WIDE, figure
 from bhb.figlib import physics as ph

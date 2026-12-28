@@ -3,7 +3,7 @@ Not to scale."""
 
 import numpy as np
 
-from bhb.figlib import FULL, figure, tint
+from bhb.figlib import figure, tint
 from bhb.figlib import bio
 
 from _c1_02 import CODE, LIVING, MEMBRANE, STORE  # noqa: F401

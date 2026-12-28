@@ -6,8 +6,7 @@ below, the switch-off, returns from the response to the start. Section 5 stands 
 from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from bhb.figlib import tint
-from _c1_12 import CELL, MESSENGER, RECEPTOR, RESPONSE, SIGNAL, SKIN, box
+from _c1_12 import CELL, MESSENGER, RECEPTOR, RESPONSE, SIGNAL, SKIN
 
 
 CODE = "C1"

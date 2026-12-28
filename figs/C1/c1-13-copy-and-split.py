@@ -2,7 +2,6 @@
 a wrong path below with no copy, which leaves each new cell short. A drawing of our own, schematic, not to scale. The
 four chromosomes are told apart by length and by a shade of the DNA blue, never by colour alone."""
 
-import numpy as np
 
 from _c1_kit import inches
 from bhb.figlib import figure, tint
@@ -10,14 +9,6 @@ from _c1_13 import CELL, chromatid, pair
 
 
 CODE = "C1"
-
-# Four chromosomes of a stand-in set: (half length, shade of the DNA blue). Length and shade tell them apart.
-SET = ((0.58, 0.0), (0.44, 0.28), (0.33, 0.5), (0.24, 0.72))
-OFF = (-0.54, -0.18, 0.18, 0.54)   # the across positions inside a cell
-
-
-def cell(c, cen, r):
-    c.circle(cen, r, color="ink", width=1.3, fill=tint(CYTO, 0.82))
 
 
 @figure("c1-13-copy-and-split", size=(4.54, 2.35),

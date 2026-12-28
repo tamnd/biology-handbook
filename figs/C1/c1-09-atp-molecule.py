@@ -19,16 +19,6 @@ def ring(c, cx, cy, r, n, start):
               fill=tint("ink", 0.92), color="ink", width=1.2)
 
 
-def wavy(p, q, amp=0.1, waves=5, n=60):
-    p, q = np.asarray(p, float), np.asarray(q, float)
-    d = q - p
-    length = np.hypot(*d)
-    u = d / length
-    nrm = np.array([-u[1], u[0]])
-    t = np.linspace(0, 1, n)
-    return p + np.outer(t, d) + np.outer(amp * np.sin(waves * np.pi * t), nrm)
-
-
 @figure("c1-09-atp-molecule", size=(3.75, 1.75),
         alt="A molecule drawn as three blocks in a row joined to a base. On the left are two joined rings marked"
             " adenine, joined to a five-sided sugar marked ribose. From the sugar a chain of three round phosphate"

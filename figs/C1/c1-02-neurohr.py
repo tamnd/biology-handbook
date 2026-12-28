@@ -6,7 +6,6 @@ import numpy as np
 from _c1_kit import Part, inches, lines
 from bhb.figlib import FULL, figure, tint
 from bhb.figlib import bio
-from bhb.figlib import physics as ph
 
 from _c1_02 import CODE, LIVING, STORE  # noqa: F401
 

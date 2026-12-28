@@ -6,7 +6,7 @@ unit of the canvas is one micrometre; a mitochondrion is about 1 to 2 micrometre
 
 from _c1_kit import inches
 from bhb.figlib import figure
-from _c1_09 import DNA, dna_ring, mito, ribosomes, scalebar
+from _c1_09 import dna_ring, mito, ribosomes, scalebar
 
 
 CODE = "C1"

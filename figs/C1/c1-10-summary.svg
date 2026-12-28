@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.7pt" height="190.87pt" viewBox="0 0 363.7 190.87">
 <!-- figure c1-10-summary from figs/C1/c1-10-summary.py, function summary; fig:c1-10-summary -->
-<metadata id="m3-figure">{"name": "c1-10-summary", "source": "figs/C1/c1-10-summary.py", "function": "summary", "labels": ["fig:c1-10-summary"], "sha256": "3fb23c0e485a182f988dfcc4e47f8eafb2f1c853d55f3eca513938d91366b63a", "alt": "Two halves. Left, the three threads at one scale with a 20 nanometre bar: actin, a thin twisted cord, 7 nanometres, job movement; an intermediate filament, 10 nanometres, job strength; a microtubule, a hollow tube 25 nanometres, job rail. Right, a cell with a 5 micrometre bar: a microtubule rail carries a sac by motor along a rust-red smooth arrow, and a crawling front pushes out with actin along another smooth arrow, with a crooked blue arrow for diffusion set beside it."}</metadata>
+<metadata id="m3-figure">{"name": "c1-10-summary", "source": "figs/C1/c1-10-summary.py", "function": "summary", "labels": ["fig:c1-10-summary"], "sha256": "15e2b729a3de091e2ebfda6bbec6f6b1de011c44e442d33cdb2f2eae2a6c501d", "alt": "Two halves. Left, the three threads at one scale with a 20 nanometre bar: actin, a thin twisted cord, 7 nanometres, job movement; an intermediate filament, 10 nanometres, job strength; a microtubule, a hollow tube 25 nanometres, job rail. Right, a cell with a 5 micrometre bar: a microtubule rail carries a sac by motor along a rust-red smooth arrow, and a crawling front pushes out with actin along another smooth arrow, with a crooked blue arrow for diffusion set beside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

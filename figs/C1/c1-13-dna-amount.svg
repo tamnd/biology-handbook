@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.66pt" height="176.47pt" viewBox="0 0 304.66 176.47">
 <!-- figure c1-13-dna-amount from figs/C1/c1-13-dna-amount.py, function dna_amount; fig:dna-amount -->
-<metadata id="m3-figure">{"name": "c1-13-dna-amount", "source": "figs/C1/c1-13-dna-amount.py", "function": "dna_amount", "labels": ["fig:dna-amount"], "sha256": "02718805428ba5d2c10e4163f916ef352f4159b5aafe36bfab19f3d3540aa431", "alt": "A line showing the DNA in one cell over two cell cycles. Time runs along the bottom, DNA per cell up the side with marks at one set and two sets. The line is flat at one set through G1, rises as a slope through S to two sets, stays flat at two sets through G2 and M, then drops straight back to one set at division. The same shape repeats for a second cycle. G1, S, G2 and M are marked along the bottom."}</metadata>
+<metadata id="m3-figure">{"name": "c1-13-dna-amount", "source": "figs/C1/c1-13-dna-amount.py", "function": "dna_amount", "labels": ["fig:dna-amount"], "sha256": "66e6850642ea3805ae537b636a3e92bc2994dfecd9a8152a19173bb0f3951c12", "alt": "A line showing the DNA in one cell over two cell cycles. Time runs along the bottom, DNA per cell up the side with marks at one set and two sets. The line is flat at one set through G1, rises as a slope through S to two sets, stays flat at two sets through G2 and M, then drops straight back to one set at division. The same shape repeats for a second cycle. G1, S, G2 and M are marked along the bottom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

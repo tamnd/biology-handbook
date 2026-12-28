@@ -5,7 +5,7 @@ import math
 from _c1_kit import inches
 from _c1_04 import NUCLEIC, PROTEIN, SMALL, WATER, counts, log_axis
 
-from bhb.figlib import WIDE, figure, tint
+from bhb.figlib import figure, tint
 
 CODE = "C1"
 

@@ -11,8 +11,7 @@ import numpy as np
 from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from bhb.figlib import tint
-from _c1_12 import CELL, RECEPTOR, RESPONSE, SIGNAL, SKIN, bilayer, box, dot, fibres, gate, seven, twin
+from _c1_12 import CELL, RESPONSE, SIGNAL, SKIN, box, dot, fibres, gate, seven, twin
 
 
 CODE = "C1"

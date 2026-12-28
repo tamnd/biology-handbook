@@ -11,8 +11,6 @@ import numpy as np
 
 from _c1_kit import inches, lines
 from bhb.figlib import bio, figure, tint
-from bhb.figlib import bio
-from bhb.figlib import tint
 from _c1_12 import ENERGY, RESPONSE, SIGNAL, box, clock, dot, fibres, lead, patch, pocket, seven, wide7
 
 

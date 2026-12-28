@@ -7,8 +7,6 @@ from bhb.figlib import FULL, figure
 
 from _c1_05 import CODE, TAIL, bilayer, lipid  # noqa: F401
 
-PANELS = 4
-
 
 def rim_mark(c, at):
     """The one key thing: a bare rim of tails, marked in the accent."""

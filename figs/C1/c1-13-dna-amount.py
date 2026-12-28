@@ -3,8 +3,8 @@ doubles through S, holds at two sets through G2 and M, and halves back to one se
 (milo2015) set the width of each phase. A plot of our own; the shape is the teaching point, not a measured trace."""
 
 from _c1_kit import plot_in
-from bhb.figlib import figure, physics as ph, tint
-from _c1_13 import FOLLOW, TOTAL
+from bhb.figlib import figure, tint
+from _c1_13 import FOLLOW
 
 
 CODE = "C1"

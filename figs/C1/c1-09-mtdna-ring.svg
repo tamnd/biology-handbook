@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="309.7pt" height="216.07pt" viewBox="0 0 309.7 216.07">
 <!-- figure c1-09-mtdna-ring from figs/C1/c1-09-mtdna-ring.py, function mtdna_ring; fig:mtdna-ring -->
-<metadata id="m3-figure">{"name": "c1-09-mtdna-ring", "source": "figs/C1/c1-09-mtdna-ring.py", "function": "mtdna_ring", "labels": ["fig:mtdna-ring"], "sha256": "80e3af04d118f82f373d0fb24341662dc3620c7f864a1a85944ba13566a05081", "alt": "Two rings of DNA side by side at the same scale. The left ring is small and labelled human mitochondrion, 16,569 base pairs, 37 genes; an enlarged copy above it shows its genes as 37 coloured blocks around the ring. The right ring is about nine times larger and labelled tobacco chloroplast, 155,844 base pairs. A note says a free bacterium keeps its DNA as a ring like these, while the nucleus keeps long threads."}</metadata>
+<metadata id="m3-figure">{"name": "c1-09-mtdna-ring", "source": "figs/C1/c1-09-mtdna-ring.py", "function": "mtdna_ring", "labels": ["fig:mtdna-ring"], "sha256": "6439fef368d99dda881cab1aec6427e7760a8b2107227381f5ce1fc577020a8d", "alt": "Two rings of DNA side by side at the same scale. The left ring is small and labelled human mitochondrion, 16,569 base pairs, 37 genes; an enlarged copy above it shows its genes as 37 coloured blocks around the ring. The right ring is about nine times larger and labelled tobacco chloroplast, 155,844 base pairs. A note says a free bacterium keeps its DNA as a ring like these, while the nucleus keeps long threads."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

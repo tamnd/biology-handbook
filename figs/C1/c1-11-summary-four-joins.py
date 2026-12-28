@@ -5,7 +5,6 @@ bottom, each marked with its one job. A drawing of our own, not to scale."""
 from _c1_kit import inches
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from bhb.figlib.bio import not_to_scale
 from _c1_11 import ACTIN, KERATIN, MATRIX, belt, button, cell, foot, lead, mat, pore, zip_seal
 
 CODE = "C1"

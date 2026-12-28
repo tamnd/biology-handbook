@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="262.9pt" height="244.87pt" viewBox="0 0 262.9 244.87">
 <!-- figure c1-12-camp-molecule from figs/C1/c1-12-camp-molecule.py, function camp_molecule; fig:c1-12-camp-molecule -->
-<metadata id="m3-figure">{"name": "c1-12-camp-molecule", "source": "figs/C1/c1-12-camp-molecule.py", "function": "camp_molecule", "labels": ["fig:c1-12-camp-molecule"], "sha256": "fbc0283ea83d8b6d247b60f42f76fd409e55a6b6b852c86137578479f78c4ace", "alt": "At the top, the structure of ATP, with an adenine base, a five-carbon sugar and a chain of three phosphates. A downward arrow labelled adenylyl cyclase leads to the structure of cyclic AMP below: the same adenine base and sugar, but now a single phosphate bridges two carbons of the sugar to close a small ring. Its formula is C10H12N5O6P, about 329 grams per mole."}</metadata>
+<metadata id="m3-figure">{"name": "c1-12-camp-molecule", "source": "figs/C1/c1-12-camp-molecule.py", "function": "camp_molecule", "labels": ["fig:c1-12-camp-molecule"], "sha256": "ca63787feea54d339cf2433b767ac82237936c2911a4382cb10b04b5804dc0c9", "alt": "At the top, the structure of ATP, with an adenine base, a five-carbon sugar and a chain of three phosphates. A downward arrow labelled adenylyl cyclase leads to the structure of cyclic AMP below: the same adenine base and sugar, but now a single phosphate bridges two carbons of the sugar to close a small ring. Its formula is C10H12N5O6P, about 329 grams per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -10,22 +10,10 @@ import numpy as np
 from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from _c1_08 import (BLOOD, CARGO, CYTO, ER, FLOW, GRAIN, MEMBRANE, NUCLEUS, big_ribosome, cargo_dot, folds, golgi, grain, nucleus,
-    sac, vesicle)
+from _c1_08 import (BLOOD, CARGO, CYTO, FLOW, GRAIN, MEMBRANE, NUCLEUS, big_ribosome, cargo_dot, golgi, grain, sac, vesicle)
 
 
 CODE = "C1"
-
-PANELS = 6
-
-GRANULE_NM = 250        # the granule is 250 nm across (asai2022)
-CORE_NM = 198           # its dense core is 198 nm (asai2022)
-INSULIN_PER = 60000     # about 60,000 insulin molecules per granule (asai2022)
-
-
-def road(c):
-    """The flow of the road under a panel: a short smooth arrow to the right."""
-    c.arrow((-2.5, -2.7), (2.5, -2.7), color=FLOW, width=1.4)
 
 
 @figure("c1-08-insulin-journey", size=(5.3, 2.35), alt="A strip of six panels along a cell, from the nucleus to a blood vessel. One: a ribosome feeds a chain "

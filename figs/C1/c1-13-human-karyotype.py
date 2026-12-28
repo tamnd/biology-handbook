@@ -7,10 +7,7 @@ import numpy as np
 
 from _c1_kit import KARYOTYPE, inches, rod
 from bhb.figlib import figure
-from _c1_13 import CHROMO, pair
-
-
-BAND = f"{CHROMO}!60!black"   # a darker band of the chromosome
+from _c1_13 import CHROMO
 
 CODE = "C1"
 
@@ -22,9 +19,6 @@ REL = {
 }
 PAIRS = 23
 assert 2 * (len(REL) - 2) + 2 == 46 and PAIRS == 23   # 22 autosome pairs make 44, plus X and Y, is 46 in 23 pairs
-
-COLS = 8
-HMAX = 1.3        # the half height of the longest chromosome
 
 
 @figure("c1-13-human-karyotype", size=(4.81, 3.2),

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure c1-09-opening-power from figs/C1/c1-09-opening-power.py, function opening_power; fig:c1-09-opening-power -->
-<metadata id="m3-figure">{"name": "c1-09-opening-power", "source": "figs/C1/c1-09-opening-power.py", "function": "opening_power", "labels": ["fig:c1-09-opening-power"], "sha256": "c36ca252f66aa2c2831252464fe45e8e7695ffa1ac731a1b0dca673e9776c99f", "sidecar": "10658754ce8241e829ae44e8cf5fa7ae2e8ea45cc335bbc1811b2df2e4cbb905", "alt": "A single mitochondrion in cutaway, drawn after electron tomograms. A smooth outer membrane wraps the whole body. An inner membrane lies just under it and folds deep into the inside in many thin shelves. The space between the folds is filled with a fine grey material, in which sit a small ring of DNA and many tiny dark grains."}</metadata>
+<metadata id="m3-figure">{"name": "c1-09-opening-power", "source": "figs/C1/c1-09-opening-power.py", "function": "opening_power", "labels": ["fig:c1-09-opening-power"], "sha256": "89f27547055f83b23d15e68e723ceed5f8bdfb7960dec4d3086d7fc6c76f85bc", "sidecar": "10658754ce8241e829ae44e8cf5fa7ae2e8ea45cc335bbc1811b2df2e4cbb905", "alt": "A single mitochondrion in cutaway, drawn after electron tomograms. A smooth outer membrane wraps the whole body. An inner membrane lies just under it and folds deep into the inside in many thin shelves. The space between the folds is filled with a fine grey material, in which sit a small ring of DNA and many tiny dark grains."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

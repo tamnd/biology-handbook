@@ -1,6 +1,5 @@
 """C1, Chapter 16, fig:chapter-map. The path through the chapter, six stops and the lab. No scale."""
 
-import numpy as np
 
 from bhb.figlib import WIDE, figure
 

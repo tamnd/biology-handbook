@@ -1,9 +1,7 @@
 """C1, Chapter 2, fig:lab-scale. How to turn pixels into micrometres: measure a printed scale, then the cell."""
 
-import numpy as np
 
 from bhb.figlib import WIDE, figure, tint
-from bhb.figlib import bio
 
 from _c1_02 import CODE, MEMBRANE, STORE  # noqa: F401
 

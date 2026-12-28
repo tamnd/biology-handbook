@@ -7,7 +7,6 @@ import numpy as np
 from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from bhb.figlib.bio import not_to_scale
 from _c1_11 import CELL, MATRIX, MEMBRANE, belt, box, button, cell, foot, lead, mat, pore, zip_seal
 
 CODE = "C1"

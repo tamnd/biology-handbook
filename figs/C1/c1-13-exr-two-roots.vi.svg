@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="246.32pt" height="162.07pt" viewBox="0 0 246.32 162.07">
 <!-- figure c1-13-exr-two-roots from figs/C1/c1-13-exr-two-roots.py, function exr_two_roots; fig:exr-two-roots -->
-<metadata id="m3-figure">{"name": "c1-13-exr-two-roots", "source": "figs/C1/c1-13-exr-two-roots.py", "function": "exr_two_roots", "labels": ["fig:exr-two-roots"], "sha256": "e853553b9b5c7b39c23ac3bb07320d85a636e3c872e12cd89df1d1068a29949a", "sidecar": "584fe9d0d72649721aec4f43df104d6cd70a7375e7321fe4e249b3e0dd0dffac", "alt": "A chart with two groups of five points. Group A, on the left, scatters around a mitotic index of 0.10; group B, on the right, scatters around 0.04. A rust-red bar marks the mean of each group with a small error bar. The two means do not overlap."}</metadata>
+<metadata id="m3-figure">{"name": "c1-13-exr-two-roots", "source": "figs/C1/c1-13-exr-two-roots.py", "function": "exr_two_roots", "labels": ["fig:exr-two-roots"], "sha256": "6ad48fb1b32d5eb390ad4229b5d5e4e4c68ec4c987a7a4c005738d19cbda3b5e", "sidecar": "584fe9d0d72649721aec4f43df104d6cd70a7375e7321fe4e249b3e0dd0dffac", "alt": "A chart with two groups of five points. Group A, on the left, scatters around a mitotic index of 0.10; group B, on the right, scatters around 0.04. A rust-red bar marks the mean of each group with a small error bar. The two means do not overlap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

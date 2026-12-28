@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.5pt" height="183.67pt" viewBox="0 0 338.5 183.67">
 <!-- figure c1-08-sorting-fork from figs/C1/c1-08-sorting-fork.py, function sorting_fork; fig:c1-08-sorting-fork -->
-<metadata id="m3-figure">{"name": "c1-08-sorting-fork", "source": "figs/C1/c1-08-sorting-fork.py", "function": "sorting_fork", "labels": ["fig:c1-08-sorting-fork"], "sha256": "d78635e7ab8723caa3da712113b8507a4c97c28b152f90fe47401100ee985b86", "sidecar": "84c95ba099ada5280722b5b5c33373aa95abd677d83febb4f455a8e6d0090ff1", "alt": "The trans side of the Golgi apparatus with two roads leaving. On the main road a cargo with no tag goes straight out to the cell membrane. On the side road a cargo carrying a small flag, marked mannose-6-phosphate, is caught by a receptor in the membrane and packed into a vesicle heading towards a lysosome."}</metadata>
+<metadata id="m3-figure">{"name": "c1-08-sorting-fork", "source": "figs/C1/c1-08-sorting-fork.py", "function": "sorting_fork", "labels": ["fig:c1-08-sorting-fork"], "sha256": "ec38836fc520970c71dc202f59a3ad369f7127f4dac7a56a42f7a0a955643c2b", "sidecar": "84c95ba099ada5280722b5b5c33373aa95abd677d83febb4f455a8e6d0090ff1", "alt": "The trans side of the Golgi apparatus with two roads leaving. On the main road a cargo with no tag goes straight out to the cell membrane. On the side road a cargo carrying a small flag, marked mannose-6-phosphate, is caught by a receptor in the membrane and packed into a vesicle heading towards a lysosome."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

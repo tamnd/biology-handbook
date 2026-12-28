@@ -1,7 +1,7 @@
 ---
 title: Cái chết có chủ đích
 source: content/C1-cell-biology/15-cells-that-die-and-cells-that-do-not-stop/01-death-on-purpose.md
-source_hash: 5f40c0c0
+source_hash: a48835b9
 translator: agent:vi-c1-15
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Hai cái chết của một tế bào. Trên: apoptosis, gói tế bào vào cá
 
 Một cơ thể được dựng nên và giữ trật tự nhờ cái chết cũng nhiều như nhờ sự lớn lên. @fig:hand-and-web cho thấy trường hợp rõ nhất. Trong bụng mẹ, bàn tay người và bàn chân có màng của một con vịt đều khởi đầu là một tấm phẳng. Ở bàn tay, các tế bào giữa các tia ngón tay chết đi bằng apoptosis, và các khe mở ra. Ở bàn chân vịt, chính những tế bào ấy được lệnh sống, nên màng vẫn còn. Các ngón không được chạm khắc bằng một công cụ từ bên ngoài. Mô giữa chúng tự dọn bỏ mình.
 
-::: figure fig:hand-and-web {fig=c1-15-hand-and-web width=0.85 alt="Hai bàn tay cạnh nhau. Bên trái, một tấm bàn tay người: mô giữa các ngón được tô là tế bào đang chết, và các mũi tên cho thấy các khe mở ra để cho các ngón tự do. Bên phải, một bàn chân vịt: cùng loại mô giữa các ngón được tô là đang sống, và màng ở lại."}
+::: figure fig:hand-and-web {fig=c1-15-hand-and-web width=0.85 alt="Hai hàng. Hàng trên là bàn tay người: đầu tiên là một tấm phẳng trong đó mô giữa các tia ngón được tô là tế bào chết đi, rồi sau một mũi tên là bàn tay có các ngón tự do. Hàng dưới là chân vịt: đầu tiên là một tấm phẳng trong đó cùng loại mô ấy được tô là tế bào sống, rồi là bàn chân có màng giữa các ngón."}
 Một quy luật, hai kết cục. Nơi mô giữa các ngón chết đi, các ngón tự do hình thành. Nơi nó sống, một màng ở lại. Khác biệt là một tín hiệu, không phải một con dao.
 :::
 

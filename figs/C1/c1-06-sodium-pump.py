@@ -1,10 +1,9 @@
 """C1, Chapter 6, fig:sodium-pump. One cycle of the sodium-potassium pump in six steps, numbered to match mech:sodium-pump. One ATP drives three sodium out and two potassium in, both uphill, so one net positive charge leaves the cell each turn (3:2:1, clausen2017). A drawing of our own, not to scale."""
 
-import numpy as np
 
 from _c1_kit import inches, lines
-from bhb.figlib import figure, tint
-from _c1_06 import ENERGY, POTASSIUM, PROTEIN, SODIUM, bilayer, ion, membrane, phosphate, protein
+from bhb.figlib import figure
+from _c1_06 import ENERGY, POTASSIUM, SODIUM, ion, membrane, phosphate, protein
 
 
 CODE = "C1"
@@ -12,29 +11,6 @@ CODE = "C1"
 # The fixed count, measured many times (clausen2017). Asserted so the printed figure cannot drift.
 NA_OUT, K_IN, ATP_PER = 3, 2, 1
 assert (NA_OUT, K_IN, ATP_PER) == (3, 2, 1)
-
-
-def pump_body(c, opening):
-    """The pump straddling the oil. opening is "in" (mouth down) or "out" (mouth up)."""
-    bilayer(c, -3.4, 3.4, 0, h=2.2)
-    c.rounded_rect(-1.4, -1.6, 1.4, 1.6, 0.4, fill=tint(PROTEIN, 0.5), color=PROTEIN)
-    if opening == "in":
-        c.arc((0, -1.6), 0.8, 20, 160, color="white", width=6)
-    else:
-        c.arc((0, 1.6), 0.8, 200, 340, color="white", width=6)
-
-
-def sodiums(c, pts):
-    for p in pts:
-        ion(c, p, r"\mathrm{Na^+}", SODIUM, r=0.38, size="scriptsize")
-
-
-def potassiums(c, pts):
-    for p in pts:
-        ion(c, p, r"\mathrm{K^+}", POTASSIUM, r=0.38, size="scriptsize")
-
-
-PANELS = 6
 
 
 @figure("c1-06-sodium-pump", size=(5.3, 3.6), alt="Six panels of the sodium-potassium pump in the membrane, numbered. 1: open to the inside, three"

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284.5pt" height="219.67pt" viewBox="0 0 284.5 219.67">
 <!-- figure c1-13-cell-cycle-clock from figs/C1/c1-13-cell-cycle-clock.py, function cell_cycle_clock; fig:cell-cycle-clock -->
-<metadata id="m3-figure">{"name": "c1-13-cell-cycle-clock", "source": "figs/C1/c1-13-cell-cycle-clock.py", "function": "cell_cycle_clock", "labels": ["fig:cell-cycle-clock"], "sha256": "effb157f59b09eb48ebcb00e28488c0d898f6480126cef6a5c05be0710c22aab", "alt": "A ring like a 24 hour clock face showing one cell cycle of a HeLa cell. The ring is split into four arcs sized by time: G1 gap 11 hours, S phase copying DNA 8 hours, G2 gap 4 hours, and M for mitosis just 1 hour, picked out in rust red. An outer bracket marks that G1, S and G2 together make interphase, almost the whole loop. A small cell splitting in two sits at the tiny M slice. The four times add to 24 hours, shown at the centre."}</metadata>
+<metadata id="m3-figure">{"name": "c1-13-cell-cycle-clock", "source": "figs/C1/c1-13-cell-cycle-clock.py", "function": "cell_cycle_clock", "labels": ["fig:cell-cycle-clock"], "sha256": "f7260f642d9c502b0fd3c2d82b258002f7958b2abf59f39d1d260455f8ee55ff", "alt": "A ring like a 24 hour clock face showing one cell cycle of a HeLa cell. The ring is split into four arcs sized by time: G1 gap 11 hours, S phase copying DNA 8 hours, G2 gap 4 hours, and M for mitosis just 1 hour, picked out in rust red. An outer bracket marks that G1, S and G2 together make interphase, almost the whole loop. A small cell splitting in two sits at the tiny M slice. The four times add to 24 hours, shown at the centre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

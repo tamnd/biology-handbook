@@ -10,7 +10,7 @@ import numpy as np
 from _c1_kit import Part, inches
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from _c1_13 import CELL, CHROMO, ENVELOPE, FOLLOW, WALL, lead, nucleus, outline, stage, strands
+from _c1_13 import CELL, CHROMO, WALL, lead, nucleus, outline, strands
 
 
 CODE = "C1"

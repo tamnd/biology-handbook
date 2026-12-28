@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="266.5pt" height="190.87pt" viewBox="0 0 266.5 190.87">
 <!-- figure c1-09-lab-gas from figs/C1/c1-09-lab-gas.py, function lab_gas; fig:c1-09-lab-gas -->
-<metadata id="m3-figure">{"name": "c1-09-lab-gas", "source": "figs/C1/c1-09-lab-gas.py", "function": "lab_gas", "labels": ["fig:c1-09-lab-gas"], "sha256": "229b8d30713a9fdd8ba21b1e484c53df8296cb4b7b1f9d40013ab10cbbddb161", "alt": "A chart with time in minutes across, from 0 to 60, and balloon width in centimetres up, from 0 to 12. Four curves rise from zero. The warm curve rises fastest and reaches about 11. The cool curve reaches about 6. The hot curve rises a little then flattens at about 3. The cold curve barely leaves the bottom, at about 1. The numbers are simulated."}</metadata>
+<metadata id="m3-figure">{"name": "c1-09-lab-gas", "source": "figs/C1/c1-09-lab-gas.py", "function": "lab_gas", "labels": ["fig:c1-09-lab-gas"], "sha256": "98b75d040bea3e62c9f7591dbae747509c1b5543845c526a5972df4cc4bb6ae2", "alt": "A chart with time in minutes across, from 0 to 60, and balloon width in centimetres up, from 0 to 12. Four curves rise from zero. The warm curve rises fastest and reaches about 11. The cool curve reaches about 6. The hot curve rises a little then flattens at about 3. The cold curve barely leaves the bottom, at about 1. The numbers are simulated."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

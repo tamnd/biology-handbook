@@ -6,7 +6,7 @@ import numpy as np
 from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from _c1_10 import THREAD, WATER, crooked, lead, microtubule, motor, rail, random_walk, sac, scalebar
+from _c1_10 import THREAD, WATER, lead, motor, rail, random_walk, scalebar
 
 
 CODE = "C1"

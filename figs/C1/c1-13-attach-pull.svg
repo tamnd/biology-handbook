@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.86pt" height="104.02pt" viewBox="0 0 321.86 104.02">
 <!-- figure c1-13-attach-pull from figs/C1/c1-13-attach-pull.py, function attach_pull; fig:attach-pull -->
-<metadata id="m3-figure">{"name": "c1-13-attach-pull", "source": "figs/C1/c1-13-attach-pull.py", "function": "attach_pull", "labels": ["fig:attach-pull"], "sha256": "0b04f9aa850a0c63b919056e35477d242e4c47940e6b79c947a0848de91f913e", "alt": "Three panels of one chromosome, a joined X. Panel 1: ragged probe fibres from the left and right poles reach near it but none has caught it, with a question mark above. Panel 2: the left sister is caught by a fibre from the left pole and the right sister by a fibre from the right pole, and the chromosome is pulled taut between them. Panel 3: the glue at the centromere is cut and the two single rods slide along the fibres toward opposite poles."}</metadata>
+<metadata id="m3-figure">{"name": "c1-13-attach-pull", "source": "figs/C1/c1-13-attach-pull.py", "function": "attach_pull", "labels": ["fig:attach-pull"], "sha256": "afb7a7ae449701d4637fee3caf90ea00f3609503ea4a8d6545cbffb18d63b5ee", "alt": "Three panels of one chromosome, a joined X. Panel 1: ragged probe fibres from the left and right poles reach near it but none has caught it, with a question mark above. Panel 2: the left sister is caught by a fibre from the left pole and the right sister by a fibre from the right pole, and the chromosome is pulled taut between them. Panel 3: the glue at the centromere is cut and the two single rods slide along the fibres toward opposite poles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

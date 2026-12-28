@@ -5,7 +5,7 @@ are the simulated indices of the chapter table, so the caption is marked simulat
 import numpy as np
 
 from _c1_kit import plot_in
-from bhb.figlib import figure, physics as ph, tint
+from bhb.figlib import figure, tint
 from _c1_13 import FOLLOW
 
 

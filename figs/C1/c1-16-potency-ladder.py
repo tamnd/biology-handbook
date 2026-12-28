@@ -1,7 +1,7 @@
 """C1, Chapter 16, fig:potency-ladder. Potency narrows from the totipotent egg down to a cell of one kind. Schematic,
 not to scale."""
 
-from bhb.figlib import figure, tint
+from bhb.figlib import figure
 
 import _c1_16 as k
 

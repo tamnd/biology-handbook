@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.5pt" height="194.47pt" viewBox="0 0 320.5 194.47">
 <!-- figure c1-11-gut-sheet from figs/C1/c1-11-gut-sheet.py, function gut_sheet; fig:c1-11-gut-sheet -->
-<metadata id="m3-figure">{"name": "c1-11-gut-sheet", "source": "figs/C1/c1-11-gut-sheet.py", "function": "gut_sheet", "labels": ["fig:c1-11-gut-sheet"], "sha256": "6888d526a00968d75ed6556f20dbc00fc59929380af858a15f1a2a3b4c7ec176", "alt": "A single row of tall cells standing on a thin line. Above them a space marked food, with small dots for bacteria. Below the line, loose tissue with a blood vessel. One arrow crosses straight through a cell from top to bottom and is ticked. A second arrow tries to pass between two cells and is stopped by a bar near the top. A third arrow runs from the tissue up to the base of a cell."}</metadata>
+<metadata id="m3-figure">{"name": "c1-11-gut-sheet", "source": "figs/C1/c1-11-gut-sheet.py", "function": "gut_sheet", "labels": ["fig:c1-11-gut-sheet"], "sha256": "24b0dbfb4595878b94375ebee1db6f1e48747e69ebda8fd748061be72c7684e3", "alt": "A single row of tall cells standing on a thin line. Above them a space marked food, with small dots for bacteria. Below the line, loose tissue with a blood vessel. One arrow crosses straight through a cell from top to bottom and is ticked. A second arrow tries to pass between two cells and is stopped by a bar near the top. A third arrow runs from the tissue up to the base of a cell."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

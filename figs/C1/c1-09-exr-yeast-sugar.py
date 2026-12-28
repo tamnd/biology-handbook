@@ -2,12 +2,9 @@
 steeply, bends near 8 g and runs flat at about 11 cm: more sugar helps until something else runs short. The two read
 points are about 4 cm at 2 g and about 8 cm at 4 g. The numbers are made up for the exercise: no data set is read."""
 
-import numpy as np
 
 from _c1_kit import lines, plot_in
 from bhb.figlib import figure
-from bhb.figlib import physics as ph
-from _c1_09 import numbers
 
 CODE = "C1"
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.59pt" height="98.08pt" viewBox="0 0 338.59 98.08">
 <!-- figure c1-06-tonicity-animal from figs/C1/c1-06-tonicity-animal.py, function tonicity_animal; fig:c1-06-tonicity-animal -->
-<metadata id="m3-figure">{"name": "c1-06-tonicity-animal", "source": "figs/C1/c1-06-tonicity-animal.py", "function": "tonicity_animal", "labels": ["fig:c1-06-tonicity-animal"], "sha256": "2dab8cb7c29a19644d6a74218947872edacfa40538e680be6e985d15879e3645", "sidecar": "11b033ccc5e69f13461917af9db62f1e09a78a5564c7636a48bd69c44f5f822e", "alt": "Three red blood cells in a row. Left, in hypotonic water, a cell swollen into a ball with another drawn burst, water arrows pointing in. Middle, in isotonic water, a normal dented disc with equal arrows both ways. Right, in hypertonic water, a shrunken crinkled cell with water arrows pointing out."}</metadata>
+<metadata id="m3-figure">{"name": "c1-06-tonicity-animal", "source": "figs/C1/c1-06-tonicity-animal.py", "function": "tonicity_animal", "labels": ["fig:c1-06-tonicity-animal"], "sha256": "4ea7fb39cd7eee52867ded43269b54694852e87bcbc875c7335a409c81752e1e", "sidecar": "11b033ccc5e69f13461917af9db62f1e09a78a5564c7636a48bd69c44f5f822e", "alt": "Three red blood cells in a row. Left, in hypotonic water, a cell swollen into a ball with another drawn burst, water arrows pointing in. Middle, in isotonic water, a normal dented disc with equal arrows both ways. Right, in hypertonic water, a shrunken crinkled cell with water arrows pointing out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

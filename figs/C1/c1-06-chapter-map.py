@@ -3,7 +3,6 @@
 import numpy as np
 
 from bhb.figlib import figure
-from _c1_06 import membrane
 
 CODE = "C1"
 

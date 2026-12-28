@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.12pt" height="160.77pt" viewBox="0 0 332.12 160.77">
 <!-- figure c1-08-chapter-map from figs/C1/c1-08-chapter-map.py, function chapter_map; fig:c1-08-chapter-map -->
-<metadata id="m3-figure">{"name": "c1-08-chapter-map", "source": "figs/C1/c1-08-chapter-map.py", "function": "chapter_map", "labels": ["fig:c1-08-chapter-map"], "sha256": "010435270fef0face280d1f508fe80b9b419f28307038e4b596c7f88acdea7a7", "sidecar": "289dee0b3b82cee3842dd7faa7a60b1c19af21287d838d7e307610665175f5a3", "alt": "A path with five stops along a cell. First a protein made for export, then folding and a quality check, then the journey to the Golgi with a clock, then packing into a grain and release, and last a fork where a tagged enzyme turns off towards the lysosome. The lab hangs below the last stop."}</metadata>
+<metadata id="m3-figure">{"name": "c1-08-chapter-map", "source": "figs/C1/c1-08-chapter-map.py", "function": "chapter_map", "labels": ["fig:c1-08-chapter-map"], "sha256": "fcb43b806e85a65f2f7dff8402daf8f314ce098e73d8ed74bc06c6aef66b3ec3", "sidecar": "289dee0b3b82cee3842dd7faa7a60b1c19af21287d838d7e307610665175f5a3", "alt": "A path with five stops along a cell. First a protein made for export, then folding and a quality check, then the journey to the Golgi with a clock, then packing into a grain and release, and last a fork where a tagged enzyme turns off towards the lysosome. The lab hangs below the last stop."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

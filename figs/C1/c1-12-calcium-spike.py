@@ -8,8 +8,6 @@ import numpy as np
 from _c1_kit import plot_in
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from bhb.figlib import physics as ph
-from bhb.figlib import tint
 from _c1_12 import MESSENGER, lead
 
 

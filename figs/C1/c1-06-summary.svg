@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.55pt" height="205.27pt" viewBox="0 0 358.55 205.27">
 <!-- figure c1-06-summary from figs/C1/c1-06-summary.py, function summary; fig:c1-06-summary -->
-<metadata id="m3-figure">{"name": "c1-06-summary", "source": "figs/C1/c1-06-summary.py", "function": "summary", "labels": ["fig:c1-06-summary"], "sha256": "ab20dfa2bfcdcd50cbc776f7e545404f7715f5869306550841ab20b807940378", "alt": "A single membrane across the picture, outside above and inside below, with five crossings in a row. A crooked arrow of water crosses to the salty side, with the words water goes to the salt. Oxygen passes straight through the oil. A channel passes potassium ions out, fast and downhill. A carrier turns a sugar in, downhill. The sodium-potassium pump moves three sodium out and two potassium in with an ATP. A line below lists downhill: free, and uphill: ATP."}</metadata>
+<metadata id="m3-figure">{"name": "c1-06-summary", "source": "figs/C1/c1-06-summary.py", "function": "summary", "labels": ["fig:c1-06-summary"], "sha256": "48b73d1a96f30c829108ccbfb672c6f275d0b190f8c32b9d9abb051b6881dcd3", "alt": "A single membrane across the picture, outside above and inside below, with five crossings in a row. A crooked arrow of water crosses to the salty side, with the words water goes to the salt. Oxygen passes straight through the oil. A channel passes potassium ions out, fast and downhill. A carrier turns a sugar in, downhill. The sodium-potassium pump moves three sodium out and two potassium in with an ATP. A line below lists downhill: free, and uphill: ATP."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

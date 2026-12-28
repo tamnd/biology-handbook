@@ -4,8 +4,7 @@ rule, with the lab hanging below. No scale."""
 import numpy as np
 
 from _c1_kit import Part, inches, lines
-from bhb.figlib import FULL, figure, tint
-from bhb.figlib import bio
+from bhb.figlib import figure, tint
 
 from _c1_02 import CODE, LIVING, KEY, crooked  # noqa: F401
 

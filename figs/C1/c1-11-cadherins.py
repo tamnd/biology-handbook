@@ -8,8 +8,7 @@ import numpy as np
 
 from _c1_kit import inches
 from bhb.figlib import figure, tint
-from bhb.figlib import physics as ph
-from _c1_11 import ACTIN, CELL, KERATIN, REACH, box, cell, lead, loop, skin_v
+from _c1_11 import ACTIN, CELL, KERATIN, REACH, box, lead, loop, skin_v
 
 CODE = "C1"
 

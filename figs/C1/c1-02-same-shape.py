@@ -3,8 +3,7 @@
 import numpy as np
 
 from _c1_kit import Part, inches
-from bhb.figlib import WIDE, figure, tint
-from bhb.figlib import bio
+from bhb.figlib import figure, tint
 
 from _c1_02 import CODE, MEMBRANE, LIVING, KEY  # noqa: F401
 

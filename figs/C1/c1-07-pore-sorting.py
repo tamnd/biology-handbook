@@ -8,21 +8,10 @@ import numpy as np
 from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from _c1_07 import CARRIER, SKIN, bag, sieve
+from _c1_07 import CARRIER, bag, sieve
 
 
 CODE = "C1"
-
-
-def pore(c):
-    """One pore in the double envelope: cytoplasm above, nucleus below, a filled channel between."""
-    for y in (0.35, -0.35):
-        c.segment((-2.0, y), (-0.55, y), color=SKIN, width=2.6)
-        c.segment((0.55, y), (2.0, y), color=SKIN, width=2.6)
-    for sx in (-0.55, 0.55):
-        c.segment((sx, 0.45), (sx, -0.45), color=SKIN, width=2.2)
-    for t in np.linspace(-0.35, 0.35, 4):      # the sieve in the channel
-        c.segment((t, -0.35), (t + 0.2, 0.35), color="muted", width=0.5)
 
 
 @figure("c1-07-pore-sorting", size=(4.28, 2.25), alt="The same pore, drawn four times, with things approaching from the cytoplasm. A small ball, water or"

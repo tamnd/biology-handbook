@@ -7,7 +7,6 @@ import numpy as np
 
 from _c1_kit import plot_in
 from bhb.figlib import figure
-from bhb.figlib import physics as ph
 from _c1_12 import lead
 
 CODE = "C1"

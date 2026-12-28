@@ -1,23 +1,11 @@
 """C1, Chapter 10, fig:chapter-map (index.md). The path of the chapter. No scale."""
 
-import numpy as np
 
 from _c1_kit import inches, roadmap
-from bhb.figlib import figure, tint
+from bhb.figlib import figure
 
 
 CODE = "C1"
-
-W, H = 4.8, 2.9
-
-
-def box(c, cx, cy, w, h, title, num, accent=False):
-    col = "accent" if accent else "ink"
-    c.rounded_rect(cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2, 0.08,
-                   fill=tint(col, 0.9 if accent else 0.96), color=col, width=1.0)
-    c.text((cx, cy + 0.14), title, pos="center", color=col)
-    if num:
-        c.label((cx - w / 2 + 0.16, cy + h / 2 - 0.12), num, pos="center", color="muted", size="footnotesize")
 
 
 @figure("c1-10-chapter-map", size=(4.75, 1.6), alt="Boxes on a path. The chase leads to the three kinds of thread. From the threads the path splits into two "

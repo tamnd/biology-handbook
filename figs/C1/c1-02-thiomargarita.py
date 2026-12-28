@@ -3,7 +3,7 @@
 
 import numpy as np
 
-from bhb.figlib import WIDE, figure, tint
+from bhb.figlib import figure, tint
 from bhb.figlib import bio
 
 from _c1_02 import CODE, DNA, LIVING, MEMBRANE, STORE  # noqa: F401

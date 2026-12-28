@@ -3,7 +3,7 @@
 import numpy as np
 
 from bhb.figlib import figure, tint
-from _c1_06 import MEMBRANE, water
+from _c1_06 import MEMBRANE
 
 
 CODE = "C1"

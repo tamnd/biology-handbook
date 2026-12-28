@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="165.67pt" viewBox="0 0 302.5 165.67">
 <!-- figure c1-10-keratocyte from figs/C1/c1-10-keratocyte.py, function keratocyte; fig:c1-10-keratocyte -->
-<metadata id="m3-figure">{"name": "c1-10-keratocyte", "source": "figs/C1/c1-10-keratocyte.py", "function": "keratocyte", "labels": ["fig:c1-10-keratocyte"], "sha256": "36a2cab5e853edc943f0cc54f372d53caf05dec5c7ad09599d3f6f24b13b033c", "alt": "A fish keratocyte seen from above, a fan shape moving up towards its broad front, which is filled with a fine criss-cross net of actin. A short bright line of marked actin lies across the cell. A fainter outline shows the cell a few seconds later, moved up, with the bright line left behind near its first place over the ground."}</metadata>
+<metadata id="m3-figure">{"name": "c1-10-keratocyte", "source": "figs/C1/c1-10-keratocyte.py", "function": "keratocyte", "labels": ["fig:c1-10-keratocyte"], "sha256": "a7ae36446972648475544ca5fb77ca7dcf1582f17ea44448d9f96139070fad77", "alt": "A fish keratocyte seen from above, a fan shape moving up towards its broad front, which is filled with a fine criss-cross net of actin. A short bright line of marked actin lies across the cell. A fainter outline shows the cell a few seconds later, moved up, with the bright line left behind near its first place over the ground."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

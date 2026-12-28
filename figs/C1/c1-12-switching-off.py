@@ -6,8 +6,7 @@ scale."""
 
 from _c1_kit import inches, lines
 from bhb.figlib import figure
-from bhb.figlib import tint
-from _c1_12 import (ENERGY, ENZYME, GPROTEIN, MESSENGER, SIGNAL, alpha, dot, enzyme, nucleotide, partner, patch, ring, scissors,
+from _c1_12 import (ENERGY, ENZYME, GPROTEIN, MESSENGER, SIGNAL, alpha, dot, nucleotide, partner, patch, ring, scissors,
     seven, tag, target, whole, wide7)
 
 

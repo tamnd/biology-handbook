@@ -7,31 +7,10 @@ import numpy as np
 from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from _c1_08 import CARGO, ER, MEMBRANE, RIBO, TAG, big_ribosome, flow_arrow, lead
+from _c1_08 import CARGO, ER, RIBO, TAG, big_ribosome, flow_arrow, lead
 
 
 CODE = "C1"
-
-PANELS = 4
-
-CARRIER = "mutedtext"      # the guide particle that grips the signal piece, a neutral grey
-
-
-def ribosome(c, at, s=1.0):
-    """A ribosome: a large lower lobe and a smaller upper lobe, with a groove where the chain comes out."""
-    at = np.asarray(at, float)
-    c.circle(at, 0.9 * s, fill=tint(RIBO, 0.45), color=RIBO, width=0.7)
-    c.circle(at + (0, 1.1 * s), 0.62 * s, fill=tint(RIBO, 0.25), color=RIBO, width=0.7)
-
-
-def membrane(c, y=-1.1, x0=-3.0, x1=3.0, gap=None):
-    """The endoplasmic-reticulum membrane as a band, with the lumen below. gap=(a, b) leaves a channel open."""
-    c.polygon([(x0, y), (x1, y), (x1, y - 0.42), (x0, y - 0.42)], fill=tint(MEMBRANE, 0.4), color=MEMBRANE, width=0.6)
-    if gap:
-        c.polygon([(gap[0], y + 0.02), (gap[1], y + 0.02), (gap[1], y - 0.44), (gap[0], y - 0.44)],
-                  fill="white", color=None)
-        for x in gap:
-            c.segment((x, y), (x, y - 0.42), color=MEMBRANE, width=0.8)
 
 
 @figure("c1-08-into-the-er", size=(5.3, 2.6), alt="Four panels. One: a ribosome on a messenger with a short lead piece on the new chain. Two: a carrier "

@@ -9,18 +9,10 @@ import numpy as np
 
 from _c1_kit import Part, inches, lines
 from bhb.figlib import figure, tint
-from _c1_13 import CELL, CHROMO, POLE, SET, SPINDLE, fibre, lead, outline, pair, pole
+from _c1_13 import CELL, CHROMO, POLE, SET, SPINDLE, lead, outline, pair
 
 
 CODE = "C1"
-
-LP, RP = (-2.9, 0), (2.9, 0)
-YS = (1.0, 0.0, -1.0)   # the three chromosomes across the middle
-
-
-def oval(c, rx, ry, n=120):
-    a = np.linspace(0, 2 * np.pi, n)
-    c.polygon([(rx * np.cos(t), ry * np.sin(t)) for t in a], color="ink", width=1.3, fill=tint(CYTO, 0.85))
 
 
 @figure("c1-13-spindle-anatomy", size=(4.81, 3.1),

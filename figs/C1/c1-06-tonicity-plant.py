@@ -1,9 +1,8 @@
 """C1, Chapter 6, fig:tonicity-plant. A plant cell in the same three waters. The wall takes the strain: the cell goes turgid, not burst, in hypotonic water, is flaccid when matched, and plasmolyses in hypertonic water, the living part pulling from the wall. A drawing of our own, not to scale."""
 
-import numpy as np
 
 from bhb.figlib import figure, tint
-from _c1_06 import MEMBRANE, WATER, ball, crooked, membrane, water
+from _c1_06 import MEMBRANE, WATER, crooked
 
 
 CODE = "C1"
@@ -21,9 +20,6 @@ def contents(c, hx, hy, inset):
     x, y = hx - inset, hy - inset
     c.rounded_rect(-x, -y, x, y, 0.45 if inset > 0.5 else 0.25,
                    fill=tint(WATER, 0.5), color=MEMBRANE, width=1.4)
-
-
-PANELS = 3
 
 
 @figure("c1-06-tonicity-plant", size=(4.77, 1.85), panels=3,

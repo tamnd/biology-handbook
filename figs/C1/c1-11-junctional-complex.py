@@ -11,17 +11,12 @@ import numpy as np
 from _c1_kit import inches
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from bhb.figlib import physics as ph
-from _c1_11 import ACTIN, CELL, KERATIN, MATRIX, MEMBRANE, PORE, REACH, belt, button, cell, foot, lead, mat, pore
+from _c1_11 import ACTIN, CELL, KERATIN, MATRIX, MEMBRANE, PORE, REACH, belt, button, foot, lead, mat, pore
 
 CODE = "C1"
 
 SEAL, ADHERENS, DESMOSOME = 0, 20, 24      # the gaps in nanometres [farquhar1963]
 assert ADHERENS == 20 and DESMOSOME == 24 and SEAL == 0
-
-# the inner edge of the right cell membrane, top to bottom, with the gap set by each junction
-RIGHT = [(0, 120), (0, 104), (ADHERENS, 98), (ADHERENS, 78), (DESMOSOME, 70), (DESMOSOME, 50),
-         (8, 42), (8, 22), (12, 14), (12, 0)]
 
 
 @figure("c1-11-junctional-complex", size=(4.25, 3.5), aspect="equal",

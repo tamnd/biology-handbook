@@ -1,10 +1,9 @@
 """C1, Chapter 6, fig:three-ways. Three proteins in one stretch of membrane: a channel (an open pore, fast and downhill), a carrier (binds and turns, downhill), and a pump (uphill, paid for with ATP). A small table gives the speed of each from numbers.yaml and the papers. The sodium gradient read on the pump comes from the data set ion-gradients. A drawing of our own, not to scale."""
 
-import numpy as np
 
 from _c1_kit import inches
-from bhb.figlib import figure, tint
-from _c1_06 import (ENERGY, POTASSIUM, PROTEIN, SODIUM, SOLUTE, ball, ion, membrane, open_head, protein, read_ions, sugar)
+from bhb.figlib import figure
+from _c1_06 import (ENERGY, POTASSIUM, PROTEIN, SODIUM, SOLUTE, ball, membrane, open_head, protein, read_ions, sugar)
 
 
 CODE = "C1"

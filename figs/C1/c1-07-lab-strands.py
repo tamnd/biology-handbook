@@ -7,11 +7,10 @@ import numpy as np
 from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from _c1_07 import DNA, SKIN, tangle
+from _c1_07 import DNA, SKIN
 
 
 CODE = "C1"
-CLOUD = tint(DNA, 0.62)
 
 
 @figure("c1-07-lab-strands", size=(3.7, 2.45),

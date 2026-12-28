@@ -4,7 +4,7 @@ import numpy as np
 
 from _c1_kit import inches
 from bhb.figlib import figure, tint
-from _c1_06 import SOLUTE, WATER, soft, sugar, water
+from _c1_06 import SOLUTE, WATER, soft
 
 
 CODE = "C1"

@@ -8,7 +8,7 @@ import numpy as np
 from _c1_kit import inches, lines
 from bhb.figlib import figure
 from bhb.figlib.bio import shape
-from _c1_07 import DNA, READ
+from _c1_07 import READ
 
 
 CODE = "C1"

@@ -6,18 +6,14 @@ molecules. The running count grows from 1 to about ten to the eighth. A drawing 
 Numbers: the example factors of ex:amplify, 10 x 1000 x 100 x 100 = 10^8; the overall about 10^8 is the rule of thumb
 of alberts2023."""
 
-import numpy as np
 
 from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from bhb.figlib import tint
 from _c1_12 import GPROTEIN, MESSENGER, RECEPTOR, RESPONSE, bilayer, dot, pocket, ring, seven, tag, target
 
 
 CODE = "C1"
-
-ROWS = (7.5, 5.0, 2.5, 0.0)     # the y of each row, top to bottom
 
 
 @figure("c1-12-amplification-cascade", size=(5.3, 3.4),

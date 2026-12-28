@@ -12,13 +12,10 @@ import numpy as np
 from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from bhb.figlib import tint
-from _c1_12 import GPROTEIN, RECEPTOR, SIGNAL, alpha, box, lead, pocket
+from _c1_12 import GPROTEIN, RECEPTOR, SIGNAL, box, lead
 
 
 CODE = "C1"
-
-X = 0.0
 
 
 @figure("c1-12-beta2-structure", size=(3.71, 2.75),

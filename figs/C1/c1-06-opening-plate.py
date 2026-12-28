@@ -3,8 +3,8 @@
 import numpy as np
 
 from _c1_kit import inches
-from bhb.figlib import FULL, figure, tint
-from _c1_06 import SOLUTE, WATER, crooked, water
+from bhb.figlib import figure, tint
+from _c1_06 import SOLUTE, WATER, crooked
 
 
 CODE = "C1"

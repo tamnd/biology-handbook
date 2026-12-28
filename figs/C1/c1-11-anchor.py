@@ -8,11 +8,9 @@ import numpy as np
 from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from _c1_11 import ACTIN, CELL, KERATIN, MATRIX, REACH, box, cell, integrin, lead, mat, skin_h
+from _c1_11 import ACTIN, CELL, KERATIN, MATRIX, REACH, box, integrin, lead, mat, skin_h
 
 CODE = "C1"
-
-PANELS = 4
 
 
 @figure("c1-11-anchor", size=(4.5, 2.2), alt="Four numbered panels. One: a single integrin in the membrane reaches down and grips a strand of the "

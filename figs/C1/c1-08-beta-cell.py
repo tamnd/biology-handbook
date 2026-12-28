@@ -7,7 +7,7 @@ import numpy as np
 from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from _c1_08 import BLOOD, CYTO, MEMBRANE, golgi, grain, lead, nucleus, ribosomes, rough_er
+from _c1_08 import BLOOD, CYTO, MEMBRANE, golgi, grain, lead, nucleus, rough_er
 
 
 CODE = "C1"

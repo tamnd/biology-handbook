@@ -11,21 +11,10 @@ import numpy as np
 from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from _c1_08 import CYTO, FLOW, GOLGI, GRAIN, MEMBRANE, TAG, cargo_dot, golgi, lead, tag_flag, vesicle
+from _c1_08 import CYTO, FLOW, GOLGI, GRAIN, MEMBRANE, TAG, cargo_dot, golgi, lead, tag_flag
 
 
 CODE = "C1"
-
-LEAK_PCT = 85       # cells with neither receptor lose 85 percent or more of the enzyme (kasper1996)
-
-
-def lysosome(c, at, r):
-    """The lysosome: a round bag of digestive enzymes, drawn with a few dots inside."""
-    c.circle(at, r, fill=tint(GRAIN, 0.35), color="mutedtext", width=0.9)
-    rs = np.random.default_rng(4)
-    for _ in range(6):
-        p = np.asarray(at, float) + rs.uniform(-0.6 * r, 0.6 * r, 2)
-        c.circle(p, 0.07 * r + 0.06, fill="mutedtext", color=None)
 
 
 @figure("c1-08-sorting-fork", size=(4.75, 2.6),

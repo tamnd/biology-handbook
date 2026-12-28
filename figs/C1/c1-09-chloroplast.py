@@ -7,8 +7,7 @@ import numpy as np
 
 from _c1_kit import inches, lines
 from bhb.figlib import figure
-from bhb.figlib import physics as ph
-from _c1_09 import (DNA, GREEN, OUTER, RIBO, STARCH, chloroplast, disc, dna_ring, granum, lead, ribosomes, scalebar, starch)
+from _c1_09 import (DNA, GREEN, OUTER, RIBO, STARCH, chloroplast, disc, dna_ring, lead, ribosomes, scalebar, starch)
 
 
 CODE = "C1"

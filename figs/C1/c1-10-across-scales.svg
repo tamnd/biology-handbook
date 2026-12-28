@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.7pt" height="165.67pt" viewBox="0 0 381.7 165.67">
 <!-- figure c1-10-across-scales from figs/C1/c1-10-across-scales.py, function across_scales; fig:c1-10-across-scales -->
-<metadata id="m3-figure">{"name": "c1-10-across-scales", "source": "figs/C1/c1-10-across-scales.py", "function": "across_scales", "labels": ["fig:c1-10-across-scales"], "sha256": "140f2063db29f16f3d915b117a9e45560c1e5a19357eca88010067d17eb70ef3", "alt": "Five stops on a line of sizes, left to right, not to scale. One motor taking an 8 nanometre step along a filament. A chloroplast carried round a cell at about one micrometre a second. A white blood cell crawling along a surface at 18 micrometres a minute. A striped muscle fibre shortening. A whole arm lifting. At each stop a long rust-red smooth arrow marks the ordered motion, set against a short crooked arrow for a random walk."}</metadata>
+<metadata id="m3-figure">{"name": "c1-10-across-scales", "source": "figs/C1/c1-10-across-scales.py", "function": "across_scales", "labels": ["fig:c1-10-across-scales"], "sha256": "9f6274c97308a67fe745e7fd4a285ec011c95f29da0e714a59d7095b352fe5a6", "alt": "Five stops on a line of sizes, left to right, not to scale. One motor taking an 8 nanometre step along a filament. A chloroplast carried round a cell at about one micrometre a second. A white blood cell crawling along a surface at 18 micrometres a minute. A striped muscle fibre shortening. A whole arm lifting. At each stop a long rust-red smooth arrow marks the ordered motion, set against a short crooked arrow for a random walk."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

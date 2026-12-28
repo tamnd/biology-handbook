@@ -16,9 +16,6 @@ from _c1_08 import (BLOOD, CYTO, ER, FLOW, GOLGI, GRAIN, MEMBRANE, TAG, cargo_do
 
 CODE = "C1"
 
-T_GOLGI, T_GRANULE, T_CUT = 30, 2, 3        # minutes, hours, hours (boyer2023)
-VESICLE_LOW, VESICLE_HIGH, GRANULE_NM = 60, 80, 250      # nm (verissimo2013, asai2022)
-
 
 @figure("c1-08-summary-route", size=(5.0, 2.75), alt="One road across a cell with five marks: the endoplasmic reticulum, the Golgi apparatus, a storage "
             "grain, and the cell membrane where a grain empties into the blood. A side branch leaves the Golgi "

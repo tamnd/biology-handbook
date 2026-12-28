@@ -16,11 +16,6 @@ from _c1_08 import CARGO, TAG, flow_arrow
 
 CODE = "C1"
 
-PROINSULIN_RES = 86     # proinsulin is about 86 residues (alberts2023)
-A_RES = 21              # the A part, 21 residues
-B_RES = 30              # the B part, 30 residues
-BONDS = 3               # three disulfide bonds
-
 BOND = "wall"           # a disulfide bond, drawn as a short olive-brown bar
 
 

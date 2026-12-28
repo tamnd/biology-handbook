@@ -1,10 +1,9 @@
 """C1, Chapter 6, fig:osmosis-u-tube. An osmometer. Water crosses to the sugar arm and its column rises until the weight of the extra height stops the net flow. Even a weak solution pulls hard. A drawing of our own, not to scale: a real column would be about 25 m tall."""
 
-import numpy as np
 
 from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
-from _c1_06 import SOLUTE, WATER, crooked, membrane, soft, sugar, water
+from _c1_06 import SOLUTE, WATER, crooked, soft
 
 
 CODE = "C1"

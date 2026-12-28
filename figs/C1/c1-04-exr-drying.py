@@ -3,7 +3,7 @@
 import numpy as np
 
 from _c1_kit import inches
-from bhb.figlib import HALF, figure
+from bhb.figlib import figure
 from bhb.figlib import physics as ph
 
 CODE = "C1"

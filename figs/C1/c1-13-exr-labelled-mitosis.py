@@ -4,7 +4,7 @@ D to a paired X chromosome, E to the line of the metaphase plate. A drawing of o
 
 from _c1_kit import inches
 from bhb.figlib import figure
-from _c1_13 import fibre, lead, pole, stage
+from _c1_13 import lead, stage
 
 
 CODE = "C1"

@@ -11,7 +11,6 @@ from _c1_07 import DNA, READ, SKIN
 
 
 CODE = "C1"
-PANELS = 4   # the four steps of the nuclear transfer (K011)
 
 
 def tadpole(c, at, long):

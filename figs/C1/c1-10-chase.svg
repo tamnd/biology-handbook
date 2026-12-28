@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.02pt" height="176.02pt" viewBox="0 0 377.02 176.02">
 <!-- figure c1-10-chase from figs/C1/c1-10-chase.py, function chase; fig:c1-10-chase-opening -->
-<metadata id="m3-figure">{"name": "c1-10-chase", "source": "figs/C1/c1-10-chase.py", "function": "chase", "labels": ["fig:c1-10-chase-opening"], "sha256": "45f36897a09d56a473ce06e9a5c44fd7a8f5115f67430c6fbad959e3892d326e", "alt": "A large white blood cell with a broad ruffled front edge crawls to the right across a surface towards a small rod-shaped bacterium that gives off faint rings of signal. A dotted crooked path trails behind the cell. Inside the front edge fine threads fan out towards the membrane."}</metadata>
+<metadata id="m3-figure">{"name": "c1-10-chase", "source": "figs/C1/c1-10-chase.py", "function": "chase", "labels": ["fig:c1-10-chase-opening"], "sha256": "48ff1da47d189915b1b36dddb9da8d81c893db7fe0eeab7722368a63429d04d0", "alt": "A large white blood cell with a broad ruffled front edge crawls to the right across a surface towards a small rod-shaped bacterium that gives off faint rings of signal. A dotted crooked path trails behind the cell. Inside the front edge fine threads fan out towards the membrane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

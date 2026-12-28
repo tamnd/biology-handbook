@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.11pt" height="218.54pt" viewBox="0 0 313.11 218.54">
 <!-- figure c1-09-chloroplast from figs/C1/c1-09-chloroplast.py, function chloroplast_cut; fig:chloroplast -->
-<metadata id="m3-figure">{"name": "c1-09-chloroplast", "source": "figs/C1/c1-09-chloroplast.py", "function": "chloroplast_cut", "labels": ["fig:chloroplast"], "sha256": "7686134d2603d144d157fbe92b9a393da918220d95db0e0a447cb3b6bfed08c3", "alt": "A chloroplast cut open and labelled. A smooth envelope of two membranes wraps the body. Inside floats the stroma. Suspended in it are flat green thylakoid bags, some stacked into piles, the grana. The stroma holds a small ring of DNA, several ribosome grains and two pale starch grains."}</metadata>
+<metadata id="m3-figure">{"name": "c1-09-chloroplast", "source": "figs/C1/c1-09-chloroplast.py", "function": "chloroplast_cut", "labels": ["fig:chloroplast"], "sha256": "61916ba2abce121d95cea44e970f97a8d539f551a1258022fc1e22c611f33d92", "alt": "A chloroplast cut open and labelled. A smooth envelope of two membranes wraps the body. Inside floats the stroma. Suspended in it are flat green thylakoid bags, some stacked into piles, the grana. The stroma holds a small ring of DNA, several ribosome grains and two pale starch grains."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

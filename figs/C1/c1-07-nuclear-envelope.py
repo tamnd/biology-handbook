@@ -13,10 +13,6 @@ from _c1_07 import DNA, SKIN, bag
 
 CODE = "C1"
 
-OUT, INN = 1.3, 0.0        # the heights of the outer and inner membranes
-PORES = (-6.5, 1.5)        # where the two membranes join round a channel
-GAP = 0.9                  # the half width of a pore channel
-
 
 @figure("c1-07-nuclear-envelope", size=(4.77, 2.7),
         alt="A cut through the edge of a nucleus. Two thick parallel membranes with a thin gap. The outer membrane "

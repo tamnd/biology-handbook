@@ -2,11 +2,9 @@
 the mitochondrion and the chloroplast, which both arrive at their bacterial past, and from there to the wider scales.
 The lab hangs below. A map, not to scale."""
 
-import numpy as np
 
 from _c1_kit import inches, roadmap
 from bhb.figlib import figure
-from _c1_09 import DNA, chloroplast, mito, numbers
 
 
 CODE = "C1"

@@ -4,13 +4,9 @@ each leading to its section. A drawing of our own, not to scale."""
 
 from _c1_kit import inches
 from bhb.figlib import figure
-from _c1_11 import REACH, box, cell, foot, lead, loop, mat, pore, zip_seal
+from _c1_11 import REACH, cell, foot, loop, mat, pore, zip_seal
 
 CODE = "C1"
-
-# The four joins, top of the cell to base, with the section each leads to.
-JOINS = [("seal", 30.0, "2", "the seal"), ("hold", 24.0, "3", "rivets and cables"),
-         ("share", 17.0, "4", "doors between cells"), ("anchor", 9.0, "5", "anchored to the ground")]
 
 
 @figure("c1-11-chapter-map", size=(4.8, 2.75), aspect="equal",

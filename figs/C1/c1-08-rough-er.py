@@ -15,11 +15,6 @@ from _c1_08 import CARGO, ER, RIBO, big_ribosome, lead, ribosomes, sac
 
 CODE = "C1"
 
-MEMBRANE_NM = 5         # the thickness of the membrane, about 5 nm (alberts2023)
-RIBO_NM = 28            # a ribosome is about 25 to 30 nm wide (alberts2023)
-LUMEN_NM = 45           # the space inside a flattened sac
-BAR_NM = 500            # the scale bar
-
 
 @figure("c1-08-rough-er", size=(3.7, 2.35),
         alt="A stack of flat parallel membrane sheets, each studded on its outer face with small dark dots. The dots "

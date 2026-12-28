@@ -8,43 +8,12 @@ import numpy as np
 from _c1_kit import lines, plot_in
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from bhb.figlib import physics as ph
-from _c1_10 import MEMBRANE, PLASTID
+from _c1_10 import PLASTID
 
 
 CODE = "C1"
 
 SLOPE = 4.0      # the simulated disc speed, micrometres per second: the straight line reads 4 um/s
-
-
-def disc(c, p, accent=False):
-    """A chloroplast disc seen from above."""
-    color = "accent" if accent else PLASTID
-    c.circle(p, 0.55, fill=tint("accent" if accent else PLASTID, 0.5), color=color, width=0.9)
-
-
-def cell(c):
-    """A waterweed cell from above: a ring of chloroplast discs carried round a steady loop."""
-    c.rounded_rect(0.8, 1.2, 9.2, 9.8, 0.6, fill=tint(MEMBRANE, 0.12), color=MEMBRANE, width=1.3)
-    xr_, xl = 7.4, 2.6
-    ys = np.arange(3.0, 8.1, 1.25)
-    # discs drifting up the right side and down the left side
-    for y in ys:
-        disc(c, (xr_, y))
-    for y in ys:
-        disc(c, (xl, y))
-    for x in (4.1, 5.9):
-        disc(c, (x, 8.9))
-        disc(c, (x, 2.1))
-    # the one tracked disc, in the accent, matched to the line of the chart
-    disc(c, (xr_, 5.5), accent=True)
-    c.text((xr_ + 0.6, 5.5), "one disc", pos="right", color="accent", size="footnotesize")
-    # the steady loop: up the right, across the top, down the left, across the bottom
-    smooth_arrow(c, (xr_, 3.2), (xr_, 7.9), color=PLASTID, width=1.3)
-    smooth_arrow(c, (xl, 7.9), (xl, 3.2), color=PLASTID, width=1.3)
-    c.path([(xr_, 8.9), (5.9, 9.4), (4.1, 9.4), (xl, 8.9)], color=PLASTID, width=1.3, arrow="->", smooth=True)
-    c.path([(xl, 2.1), (4.1, 1.6), (5.9, 1.6), (xr_, 2.1)], color=PLASTID, width=1.3, arrow="->", smooth=True)
-    c.text((5.0, 10.6), "discs carried round a loop", pos="above", color="ink")
 
 
 @figure("c1-10-lab-streaming", size=(4.4, 2.35), alt="Left: a waterweed cell seen from above, a ring of green chloroplast discs carried round a steady loop, up "

@@ -9,8 +9,6 @@ from _c1_12 import RESPONSE, SIGNAL, dot, fibres, gate, patch, pocket, seven, wi
 
 CODE = "C1"
 
-X = 0.0         # the receptor sits at x = 0; the membrane is on y = 0
-
 
 @figure("c1-12-four-parts", size=(5.3, 2.4), alt="Four panels at one cell, left to right. Panel 1, a rust-red signal molecule approaches the skin from "
             "outside. Panel 2, it sits in a receptor that spans the skin, and the inner foot of the receptor has "

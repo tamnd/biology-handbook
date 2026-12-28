@@ -8,15 +8,10 @@ import numpy as np
 from _c1_kit import inches
 from bhb.figlib import figure
 from bhb.figlib.bio import shape
-from _c1_13 import pole, stage
+from _c1_13 import stage
 
 
 CODE = "C1"
-
-XS = (1.6, 4.6, 7.6, 10.6)
-R = 1.25
-LP = lambda cx: (cx - 1.05, 0)   # noqa: E731  a pole near the left edge of a cell
-RP = lambda cx: (cx + 1.05, 0)   # noqa: E731  a pole near the right edge
 
 
 @figure("c1-13-mitosis-photo", size=(4.54, 1.55),

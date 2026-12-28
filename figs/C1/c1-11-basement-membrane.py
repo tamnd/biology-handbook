@@ -10,7 +10,7 @@ import numpy as np
 from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from _c1_11 import ACTIN, CELL, KERATIN, MATRIX, MEMBRANE, REACH, box, cell, integrin, lead, mat, skin_h
+from _c1_11 import ACTIN, CELL, KERATIN, MATRIX, MEMBRANE, REACH, box, integrin, lead, skin_h
 
 CODE = "C1"
 

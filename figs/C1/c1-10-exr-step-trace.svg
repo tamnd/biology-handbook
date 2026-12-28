@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.7pt" height="183.67pt" viewBox="0 0 255.7 183.67">
 <!-- figure c1-10-exr-step-trace from figs/C1/c1-10-exr-step-trace.py, function exr_step_trace; fig:c1-10-exr-step-trace -->
-<metadata id="m3-figure">{"name": "c1-10-exr-step-trace", "source": "figs/C1/c1-10-exr-step-trace.py", "function": "exr_step_trace", "labels": ["fig:c1-10-exr-step-trace"], "sha256": "a69efb3ad16cd1cb7bb3e2d89eaf8f1667f5be928bc6fda4c16c27009143682c", "alt": "A graph of position in nanometres against time in seconds. The line climbs as a staircase of equal rises joined by flat treads of different lengths. In the first 2 seconds there are six rises."}</metadata>
+<metadata id="m3-figure">{"name": "c1-10-exr-step-trace", "source": "figs/C1/c1-10-exr-step-trace.py", "function": "exr_step_trace", "labels": ["fig:c1-10-exr-step-trace"], "sha256": "3171eaf55b3820d1c2be25711ee786842908507f782057be182daaf567a4d8a8", "alt": "A graph of position in nanometres against time in seconds. The line climbs as a staircase of equal rises joined by flat treads of different lengths. In the first 2 seconds there are six rises."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

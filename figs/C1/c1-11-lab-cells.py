@@ -10,8 +10,6 @@ from _c1_11 import MATRIX
 
 CODE = "C1"
 
-FIELD = "plastid"      # the onion cells, the green of the plant parts
-
 
 @figure("c1-11-lab-cells", size=(4.25, 2.4), alt="Two round fields under the microscope. Left, from the cold cup: cells joined edge to edge in sheets and "
             "clumps, with few single cells. Right, from the baking soda cup: mostly single rounded cells floating "

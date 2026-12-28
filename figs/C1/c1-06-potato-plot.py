@@ -3,9 +3,7 @@
 import numpy as np
 
 from _c1_kit import plot_in
-import bhb.figlib.physics as ph
 from bhb.figlib import figure, tint
-from _c1_06 import sugar
 
 CODE = "C1"
 

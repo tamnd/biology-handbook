@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.1pt" height="194.47pt" viewBox="0 0 342.1 194.47">
 <!-- figure c1-11-chapter-map from figs/C1/c1-11-chapter-map.py, function chapter_map; fig:c1-11-chapter-map -->
-<metadata id="m3-figure">{"name": "c1-11-chapter-map", "source": "figs/C1/c1-11-chapter-map.py", "function": "chapter_map", "labels": ["fig:c1-11-chapter-map"], "sha256": "1b77ca90a84dcc959e27930811985bae64dff8deafdee6367539e2a7fec913d6", "sidecar": "02bbc2b5e3923bb8e32b8eb2c4e5a3306fbd311d01069f32612ba7c3a1f6cca1", "alt": "A tall epithelial cell on the left with four joins marked down its side. Arrows lead from each join to a box. From the top: the seal leads to Section 2, the rivets and cables to Section 3, the pore between cells to Section 4, and the anchor at the base to Section 5. A separate box at the bottom, the plant wall, is Section 6, and a dashed arrow leads on to the lab."}</metadata>
+<metadata id="m3-figure">{"name": "c1-11-chapter-map", "source": "figs/C1/c1-11-chapter-map.py", "function": "chapter_map", "labels": ["fig:c1-11-chapter-map"], "sha256": "4037b6a02399f5774ff4652e9520e940dc092028b4c454310f7444e2a931b3d2", "sidecar": "02bbc2b5e3923bb8e32b8eb2c4e5a3306fbd311d01069f32612ba7c3a1f6cca1", "alt": "A tall epithelial cell on the left with four joins marked down its side. Arrows lead from each join to a box. From the top: the seal leads to Section 2, the rivets and cables to Section 3, the pore between cells to Section 4, and the anchor at the base to Section 5. A separate box at the bottom, the plant wall, is Section 6, and a dashed arrow leads on to the lab."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

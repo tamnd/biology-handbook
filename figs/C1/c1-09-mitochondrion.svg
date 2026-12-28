@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="341.13pt" height="225.03pt" viewBox="0 0 341.13 225.03">
 <!-- figure c1-09-mitochondrion from figs/C1/c1-09-mitochondrion.py, function mitochondrion; fig:mitochondrion -->
-<metadata id="m3-figure">{"name": "c1-09-mitochondrion", "source": "figs/C1/c1-09-mitochondrion.py", "function": "mitochondrion", "labels": ["fig:mitochondrion"], "sha256": "6527a37124a02f940edf24238c37da729227897b2fe67a6a95809d2c7d95a921", "alt": "A mitochondrion cut lengthwise and labelled. A smooth outer membrane wraps the body. Just inside it an inner membrane folds into many thin shelves, the cristae. The space around the shelves is the matrix, which holds a ring of DNA and several ribosome grains. The narrow gap between the two membranes is labelled. A small row of ATP machines sits on one crista."}</metadata>
+<metadata id="m3-figure">{"name": "c1-09-mitochondrion", "source": "figs/C1/c1-09-mitochondrion.py", "function": "mitochondrion", "labels": ["fig:mitochondrion"], "sha256": "f80252970a804491ffe1430de534e6ad12ef84bc1a0aab73918f1a6a08c9c475", "alt": "A mitochondrion cut lengthwise and labelled. A smooth outer membrane wraps the body. Just inside it an inner membrane folds into many thin shelves, the cristae. The space around the shelves is the matrix, which holds a ring of DNA and several ribosome grains. The narrow gap between the two membranes is labelled. A small row of ATP machines sits on one crista."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

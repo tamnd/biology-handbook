@@ -3,7 +3,6 @@ growing cell at G1, a chromosome becoming a joined X at S, a check mark at G2, a
 across the top. A pinch at the end splits the cell in two, each starting a new G1. The three checkpoint gates are
 marked in the rust-red accent. A drawing of our own, schematic, not to scale."""
 
-import numpy as np
 
 from _c1_kit import inches
 from bhb.figlib import figure, tint

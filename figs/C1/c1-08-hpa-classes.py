@@ -9,7 +9,7 @@ import numpy as np
 
 from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
-from _c1_08 import CARGO, CYTO, ER, GRAIN, MEMBRANE, NUCLEUS, TAG, cargo_dot, golgi, sac
+from _c1_08 import CARGO, CYTO, GRAIN, MEMBRANE, NUCLEUS, TAG, cargo_dot, golgi, sac
 
 
 CODE = "C1"
@@ -19,8 +19,6 @@ PLACE = {"INS": "secreted", "ALB": "secreted", "CANX": "ER", "GOLGA2": "Golgi", 
          "HEXA": "lysosome", "GAPDH": "cytosol", "ACTB": "cytosol", "TUBB": "cytosol"}
 COLS = ["ER", "Golgi", "lysosome", "membrane", "secreted", "cytosol"]
 ROUTE = {"ER", "Golgi", "lysosome", "membrane", "secreted"}      # the places on the export route
-
-CW, RH = 2.0, 1.25
 
 
 @figure("c1-08-hpa-classes", size=(4.95, 3.5), alt="A grid with one row for each of nine genes and one column for each place a protein can sit: the "

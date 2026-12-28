@@ -4,7 +4,7 @@ import math
 
 import numpy as np
 
-from _c1_04 import PROTEIN, SMALL, WATER
+from _c1_04 import PROTEIN, SMALL
 
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape

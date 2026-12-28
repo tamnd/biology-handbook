@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="266.5pt" height="122.47pt" viewBox="0 0 266.5 122.47">
 <!-- figure c1-09-atp-molecule from figs/C1/c1-09-atp-molecule.py, function atp_molecule; fig:atp-molecule -->
-<metadata id="m3-figure">{"name": "c1-09-atp-molecule", "source": "figs/C1/c1-09-atp-molecule.py", "function": "atp_molecule", "labels": ["fig:atp-molecule"], "sha256": "93a1dcdceb2b29938829eb40534b1ce6cd8af5b7213b8e6a2a4054ddba6004fd", "alt": "A molecule drawn as three blocks in a row joined to a base. On the left are two joined rings marked adenine, joined to a five-sided sugar marked ribose. From the sugar a chain of three round phosphate groups reaches to the right. The bond to the last phosphate is drawn as a thick wavy line and marked: energy is set free here."}</metadata>
+<metadata id="m3-figure">{"name": "c1-09-atp-molecule", "source": "figs/C1/c1-09-atp-molecule.py", "function": "atp_molecule", "labels": ["fig:atp-molecule"], "sha256": "d8ba0b8272d120d33c5ac4fc35afacd0609ce8b537ce9956307595ce0b5164cd", "alt": "A molecule drawn as three blocks in a row joined to a base. On the left are two joined rings marked adenine, joined to a five-sided sugar marked ribose. From the sugar a chain of three round phosphate groups reaches to the right. The bond to the last phosphate is drawn as a thick wavy line and marked: energy is set free here."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -7,13 +7,10 @@ import numpy as np
 from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from bhb.figlib.bio import not_to_scale
 from _c1_10 import PLASTID, WATER, lead
 
 
 CODE = "C1"
-
-GLASS = tint(WATER, 0.18)      # a pale blue for glass and water
 
 
 def leaf(c, at, long, angle):

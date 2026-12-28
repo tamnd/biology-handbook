@@ -7,12 +7,9 @@ import numpy as np
 from _c1_kit import inches, lines
 from bhb.figlib import bio, figure, tint
 from bhb.figlib.bio import shape
-from bhb.figlib.bio import not_to_scale
 from _c1_11 import CELL, MATRIX, MEMBRANE, REACH, cell, mat, skin_v, zip_seal
 
 CODE = "C1"
-
-STOPS = [8.0, 20.0, 32.0, 44.0, 56.0]
 
 
 @figure("c1-11-across-scales", size=(5.35, 2.1), alt="Five stops on a line of lengths, left to right: two proteins gripping across a gap of about 2 "

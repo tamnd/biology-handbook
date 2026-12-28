@@ -11,8 +11,7 @@ import numpy as np
 from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from bhb.figlib import physics as ph
-from _c1_11 import MEMBRANE, PORE, SMALL, box, cell, lead, pore, skin_h
+from _c1_11 import MEMBRANE, PORE, SMALL, box, lead, skin_h
 
 CODE = "C1"
 

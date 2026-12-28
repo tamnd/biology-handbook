@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="265.08pt" height="179.62pt" viewBox="0 0 265.08 179.62">
 <!-- figure c1-13-exr-labelled-mitosis from figs/C1/c1-13-exr-labelled-mitosis.py, function exr_labelled_mitosis; fig:exr-labelled-mitosis -->
-<metadata id="m3-figure">{"name": "c1-13-exr-labelled-mitosis", "source": "figs/C1/c1-13-exr-labelled-mitosis.py", "function": "exr_labelled_mitosis", "labels": ["fig:exr-labelled-mitosis"], "sha256": "5da7eedc4f875b7c9576a9e86b7e77d20309d4b45e73d1eafa1f48c1286a27c3", "alt": "A metaphase animal cell with two poles and three chromosomes in a row across the middle, each a paired X with a small plate at its centromere. Five letters A to E point to parts with leader lines but no names: A to a pole, B to a fibre running from a pole to a chromosome, C to the plate where the fibre attaches, D to a paired X chromosome, E to the vertical line along which the chromosomes are placed."}</metadata>
+<metadata id="m3-figure">{"name": "c1-13-exr-labelled-mitosis", "source": "figs/C1/c1-13-exr-labelled-mitosis.py", "function": "exr_labelled_mitosis", "labels": ["fig:exr-labelled-mitosis"], "sha256": "3b8a3dcb7792d33a02b6691a73c21dbe49feef06ebd207875cb2f60556bbdf32", "alt": "A metaphase animal cell with two poles and three chromosomes in a row across the middle, each a paired X with a small plate at its centromere. Five letters A to E point to parts with leader lines but no names: A to a pole, B to a fibre running from a pole to a chromosome, C to the plate where the fibre attaches, D to a paired X chromosome, E to the vertical line along which the chromosomes are placed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

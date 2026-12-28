@@ -4,7 +4,7 @@ import numpy as np
 
 from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
-from _c1_06 import PROTEIN, SODIUM, WATER, ion, membrane, protein, soft, water
+from _c1_06 import PROTEIN, SODIUM, WATER, membrane, soft
 
 
 CODE = "C1"

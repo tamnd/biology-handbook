@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.1pt" height="205.27pt" viewBox="0 0 342.1 205.27">
 <!-- figure c1-09-mito-in-cell from figs/C1/c1-09-mito-in-cell.py, function mito_in_cell; fig:mito-in-cell -->
-<metadata id="m3-figure">{"name": "c1-09-mito-in-cell", "source": "figs/C1/c1-09-mito-in-cell.py", "function": "mito_in_cell", "labels": ["fig:mito-in-cell"], "sha256": "657fbfd4ee943879840fb6234b8e0ed5aeea7c03ec1e610cfdef1b5a6422b1a1", "alt": "Two liver cells side by side at the same scale, each a rounded box with a large nucleus. The left cell, labelled fed, is filled with about thirty small separate mitochondria drawn as short rods. The right cell, labelled fasted, holds about a dozen larger mitochondria, some of them long and joined. Below stand the real counts, about 2,500 to 3,000 and about 1,000, and the mean volumes; the drawing shows the pattern, not every body."}</metadata>
+<metadata id="m3-figure">{"name": "c1-09-mito-in-cell", "source": "figs/C1/c1-09-mito-in-cell.py", "function": "mito_in_cell", "labels": ["fig:mito-in-cell"], "sha256": "e10e93b81518f10ae748f4ab09a85d63fbbb07adc4b60c927e04afd0a3591aa5", "alt": "Two liver cells side by side at the same scale, each a rounded box with a large nucleus. The left cell, labelled fed, is filled with about thirty small separate mitochondria drawn as short rods. The right cell, labelled fasted, holds about a dozen larger mitochondria, some of them long and joined. Below stand the real counts, about 2,500 to 3,000 and about 1,000, and the mean volumes; the drawing shows the pattern, not every body."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

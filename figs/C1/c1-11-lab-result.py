@@ -6,7 +6,6 @@ acid does not."""
 
 from _c1_kit import plot_in
 from bhb.figlib import figure, tint
-from bhb.figlib import physics as ph
 
 CODE = "C1"
 

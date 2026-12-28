@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323.36pt" height="108.07pt" viewBox="0 0 323.36 108.07">
 <!-- figure c1-13-mitosis-photo from figs/C1/c1-13-mitosis-photo.py, function mitosis_photo; fig:mitosis-photo -->
-<metadata id="m3-figure">{"name": "c1-13-mitosis-photo", "source": "figs/C1/c1-13-mitosis-photo.py", "function": "mitosis_photo", "labels": ["fig:mitosis-photo"], "sha256": "75a5189c91a633d2d615849994963966df78a0c1385b8a4ca6a3908bb6fe8eda", "sidecar": "1aab9650f5d4e38f5ba9328e453dc54969421799eb696abaca45468584024a53", "alt": "Four drawings of dividing cells of a newt lung, as a microscope shows them when they are stained so the chromosomes are dark and the spindle fibres are fine lines. One cell shows loose paired rods, one shows a tight row across the middle, one shows two separating groups, and one shows two groups almost fully parted."}</metadata>
+<metadata id="m3-figure">{"name": "c1-13-mitosis-photo", "source": "figs/C1/c1-13-mitosis-photo.py", "function": "mitosis_photo", "labels": ["fig:mitosis-photo"], "sha256": "7d78edb2ca27b521331377dbfaf3de238efac2880dfb1445f2f332d42e1a4ce2", "sidecar": "1aab9650f5d4e38f5ba9328e453dc54969421799eb696abaca45468584024a53", "alt": "Four drawings of dividing cells of a newt lung, as a microscope shows them when they are stained so the chromosomes are dark and the spindle fibres are fine lines. One cell shows loose paired rods, one shows a tight row across the middle, one shows two separating groups, and one shows two groups almost fully parted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

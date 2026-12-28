@@ -8,8 +8,7 @@ import numpy as np
 
 from _c1_kit import lines, plot_in
 from bhb.figlib import figure, tint
-from bhb.figlib import physics as ph
-from _c1_10 import WATER, crooked, motor
+from _c1_10 import WATER, crooked
 
 
 CODE = "C1"

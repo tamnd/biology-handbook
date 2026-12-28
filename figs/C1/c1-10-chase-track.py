@@ -10,8 +10,6 @@ from _c1_10 import WATER, bacterium, crooked, lead, neutrophil, signal_rings
 
 CODE = "C1"
 
-GAIN = 18.0            # the cell gains ground at about 18 um/min (skoge2016)
-
 
 @figure("c1-10-chase-track", size=(4.28, 2.35),
         alt="A rod bacterium at the right gives off faint fading rings. A white blood cell at the left leaves a "

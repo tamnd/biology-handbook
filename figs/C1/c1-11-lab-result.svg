@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="277.3pt" height="172.87pt" viewBox="0 0 277.3 172.87">
 <!-- figure c1-11-lab-result from figs/C1/c1-11-lab-result.py, function lab_result; fig:c1-11-lab-result -->
-<metadata id="m3-figure">{"name": "c1-11-lab-result", "source": "figs/C1/c1-11-lab-result.py", "function": "lab_result", "labels": ["fig:c1-11-lab-result"], "sha256": "1beedd0bc26234e50a21e14719fbf98f82ba8e86c22379f77327e045731416aa", "alt": "A bar chart with four bars, the share of single cells from 0 to 100 percent, each with an error bar. Cold is about 10 percent, hot water about 45, hot water with lemon about 30, and hot water with baking soda about 80, the tallest, marked in the accent."}</metadata>
+<metadata id="m3-figure">{"name": "c1-11-lab-result", "source": "figs/C1/c1-11-lab-result.py", "function": "lab_result", "labels": ["fig:c1-11-lab-result"], "sha256": "15d305dd5161d6f99f66e064c774e1bdf26a05e7f94fd093efff51f1b1d77ad8", "alt": "A bar chart with four bars, the share of single cells from 0 to 100 percent, each with an error bar. Cold is about 10 percent, hot water about 45, hot water with lemon about 30, and hot water with baking soda about 80, the tallest, marked in the accent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

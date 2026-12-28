@@ -1,6 +1,5 @@
 """C1, Chapter 6, fig:summary. The whole chapter on one membrane. Above, osmosis: water crosses to the salty side. Below, four crossings in a row: the oil passing oxygen, a channel passing an ion fast downhill, a carrier turning a sugar downhill, and the sodium-potassium pump driving three sodium and two potassium uphill for one ATP. Downhill is free; uphill costs ATP. A drawing of our own, not to scale."""
 
-import numpy as np
 
 from _c1_kit import inches, lines
 from bhb.figlib import figure, tint

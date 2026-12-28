@@ -3,7 +3,7 @@
 import numpy as np
 
 from _c1_kit import Part, inches
-from bhb.figlib import HALF, bio, figure
+from bhb.figlib import bio, figure
 
 import _c1_03 as k
 

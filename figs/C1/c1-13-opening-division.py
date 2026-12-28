@@ -4,18 +4,15 @@ scale. We cannot embed a film, so this is a drawn schematic of a time-lapse of a
 
 import math
 
-import numpy as np
 
 from _c1_kit import inches
 from bhb.figlib import figure
-from _c1_13 import nucleus, stage
+from _c1_13 import stage
 
 
 CODE = "C1"
 
 TIMES = (0, 10, 20, 30, 40, 50, 60, 80)
-DX = 1.2        # the gap between two frames
-R = 0.42        # the radius of the cell
 
 
 @figure("c1-13-opening-division", size=(5.35, 2.75),

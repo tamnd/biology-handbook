@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.82pt" height="85.75pt" viewBox="0 0 368.82 85.75">
 <!-- figure c1-06-tonicity-plant from figs/C1/c1-06-tonicity-plant.py, function tonicity_plant; fig:c1-06-tonicity-plant -->
-<metadata id="m3-figure">{"name": "c1-06-tonicity-plant", "source": "figs/C1/c1-06-tonicity-plant.py", "function": "tonicity_plant", "labels": ["fig:c1-06-tonicity-plant"], "sha256": "4da99cd4b4f1766871d0423e63f960dfb14ded4398578be122119121e85f79bf", "sidecar": "e359c53eec8b2478e192a55a77ed3123a0a5809fc7d5ee699ffa7cb9f600b82b", "alt": "Three plant cells in a row, each a box with a thick olive wall. Left, turgid: the membrane and sap press against the wall, water arrows in. Middle, flaccid: the membrane just meets the wall. Right, plasmolysed: the membrane and sap have shrunk into a ball in the middle, a clear gap to the wall marked in the accent, water arrows out."}</metadata>
+<metadata id="m3-figure">{"name": "c1-06-tonicity-plant", "source": "figs/C1/c1-06-tonicity-plant.py", "function": "tonicity_plant", "labels": ["fig:c1-06-tonicity-plant"], "sha256": "99866ead9d7186e52f722b21503eca29499a5eb8129ae1e6456cb7199abf91ff", "sidecar": "e359c53eec8b2478e192a55a77ed3123a0a5809fc7d5ee699ffa7cb9f600b82b", "alt": "Three plant cells in a row, each a box with a thick olive wall. Left, turgid: the membrane and sap press against the wall, water arrows in. Middle, flaccid: the membrane just meets the wall. Right, plasmolysed: the membrane and sap have shrunk into a ball in the middle, a clear gap to the wall marked in the accent, water arrows out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

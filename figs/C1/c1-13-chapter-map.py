@@ -2,7 +2,6 @@
 An entry box leads in; five stops run clockwise around the loop and the last returns to the first; the lab hangs below
 on a short stalk. A map, not to scale."""
 
-import numpy as np
 
 from _c1_kit import inches, roadmap
 from bhb.figlib import figure

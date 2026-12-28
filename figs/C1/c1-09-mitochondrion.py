@@ -3,7 +3,6 @@ labelled: the two membranes, the gap between them, the cristae, the matrix, the 
 A small row of ATP machines sits on one crista, where the ATP is made. Our own drawing from alberts2023; one unit of
 the canvas is one micrometre, and a mitochondrion is about 1.5 micrometres long."""
 
-import numpy as np
 
 from _c1_kit import inches, lines
 from bhb.figlib import figure

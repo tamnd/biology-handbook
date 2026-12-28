@@ -6,7 +6,7 @@ spread fast. Drawn from the atoms of the molecule; schematic, not to scale."""
 from _c1_kit import inches
 from bhb.figlib import figure
 from bhb.figlib.mol import small
-from _c1_12 import ENERGY, ENZYME, MESSENGER, cyclase, ring
+from _c1_12 import ENERGY, ENZYME, MESSENGER
 
 
 CODE = "C1"
@@ -15,8 +15,6 @@ CODE = "C1"
 CAMP = small.record("cyclic AMP")
 assert CAMP["formula"] == "C10H12N5O6P"
 assert CAMP["cid"] == 6076
-
-BOND = 0.42
 
 
 @figure("c1-12-camp-molecule", size=(3.7, 3.45),

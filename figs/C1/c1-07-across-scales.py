@@ -11,7 +11,6 @@ from _c1_07 import DNA, SKIN, read_genomes, thread_length_m
 
 
 CODE = "C1"
-XS = (-10.0, -5.0, 0.0, 5.0, 10.0)
 
 # A check that the round words match numbers.yaml: both sets of the human and the fern genome.
 _g = read_genomes()

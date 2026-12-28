@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.81pt" height="226.87pt" viewBox="0 0 342.81 226.87">
 <!-- figure c1-13-human-karyotype from figs/C1/c1-13-human-karyotype.py, function human_karyotype; fig:human-karyotype -->
-<metadata id="m3-figure">{"name": "c1-13-human-karyotype", "source": "figs/C1/c1-13-human-karyotype.py", "function": "human_karyotype", "labels": ["fig:human-karyotype"], "sha256": "feb3e40cec0e0f0d9f60c8dfbe7e3d797266c7c465821191b17f8631cd486221", "alt": "Forty-six human chromosomes laid out as a karyotype: 23 pairs ordered by length. Pairs 1 to 22 run from the longest, pair 1, to the short pairs 21 and 22, then the sex pair X and Y. Each chromosome is drawn as a joined X of two sister chromatids with a few darker bands. The two members of each pair sit side by side and match in length, except the last pair, where X is long and Y is short."}</metadata>
+<metadata id="m3-figure">{"name": "c1-13-human-karyotype", "source": "figs/C1/c1-13-human-karyotype.py", "function": "human_karyotype", "labels": ["fig:human-karyotype"], "sha256": "e75df71915c197cb4e0dd698001eaf0a4504cff6e62313f29f439ea8657e4417", "alt": "Forty-six human chromosomes laid out as a karyotype: 23 pairs ordered by length. Pairs 1 to 22 run from the longest, pair 1, to the short pairs 21 and 22, then the sex pair X and Y. Each chromosome is drawn as a joined X of two sister chromatids with a few darker bands. The two members of each pair sit side by side and match in length, except the last pair, where X is long and Y is short."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

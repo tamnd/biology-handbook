@@ -7,7 +7,7 @@ import numpy as np
 from _c1_kit import inches, lines
 from bhb.figlib import FULL, figure, tint
 from bhb.figlib.bio import shape
-from _c1_07 import DNA, READ, SKIN, tangle
+from _c1_07 import READ, SKIN, tangle
 
 
 CODE = "C1"

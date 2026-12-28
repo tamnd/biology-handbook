@@ -7,7 +7,7 @@ import numpy as np
 from _c1_kit import inches
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from _c1_09 import INNER, OUTER, mito, numbers
+from _c1_09 import INNER, OUTER, numbers
 
 
 CODE = "C1"

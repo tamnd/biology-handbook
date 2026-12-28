@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.72pt" height="189.14pt" viewBox="0 0 299.72 189.14">
 <!-- figure c1-08-golgi-stack from figs/C1/c1-08-golgi-stack.py, function golgi_stack; fig:c1-08-golgi-stack -->
-<metadata id="m3-figure">{"name": "c1-08-golgi-stack", "source": "figs/C1/c1-08-golgi-stack.py", "function": "golgi_stack", "labels": ["fig:c1-08-golgi-stack"], "sha256": "05f3aef255037cb1501b0b22d47a0b44174f251904dfdc0b5dae94b09dddb776", "alt": "A stack of five flat curved sacs. On the lower cis side, small bags arrive from the endoplasmic reticulum and fuse. A cargo dot moves up through the stack. On the upper trans side, larger bags bud off, one heading out and one turning aside. Sugar chains on the cargo grow longer from cis to trans."}</metadata>
+<metadata id="m3-figure">{"name": "c1-08-golgi-stack", "source": "figs/C1/c1-08-golgi-stack.py", "function": "golgi_stack", "labels": ["fig:c1-08-golgi-stack"], "sha256": "e0c58681ba20b175a99740b177a4b43346d81085bf21e0e13124f9b9a76d55ae", "alt": "A stack of five flat curved sacs. On the lower cis side, small bags arrive from the endoplasmic reticulum and fuse. A cargo dot moves up through the stack. On the upper trans side, larger bags bud off, one heading out and one turning aside. Sugar chains on the cargo grow longer from cis to trans."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

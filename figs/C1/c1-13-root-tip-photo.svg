@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284.5pt" height="190.87pt" viewBox="0 0 284.5 190.87">
 <!-- figure c1-13-root-tip-photo from figs/C1/c1-13-root-tip-photo.py, function root_tip_photo; fig:root-tip-photo -->
-<metadata id="m3-figure">{"name": "c1-13-root-tip-photo", "source": "figs/C1/c1-13-root-tip-photo.py", "function": "root_tip_photo", "labels": ["fig:root-tip-photo"], "sha256": "c7cbbccd0e3cdc2180958980ca83d4291af4ffb56c8af0d3842900df79d8d83f", "alt": "A drawing of a squashed onion root tip as a light microscope shows it, stained so chromosomes are dark. Most cells are small boxes with a dark round nucleus, in interphase. Scattered among them are cells caught in mitosis: one with a tight row of chromosomes across the middle, one with two separating groups, one with loose paired rods."}</metadata>
+<metadata id="m3-figure">{"name": "c1-13-root-tip-photo", "source": "figs/C1/c1-13-root-tip-photo.py", "function": "root_tip_photo", "labels": ["fig:root-tip-photo"], "sha256": "f6463af3f41b47db560445e2223e3fd09fce98970c8c02eae4754d67b9b3e990", "alt": "A drawing of a squashed onion root tip as a light microscope shows it, stained so chromosomes are dark. Most cells are small boxes with a dark round nucleus, in interphase. Scattered among them are cells caught in mitosis: one with a tight row of chromosomes across the middle, one with two separating groups, one with loose paired rods."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 1.99 137 L 56 137 L 56 188.65 L 1.99 188.65 Z M 1.99 137 "/>

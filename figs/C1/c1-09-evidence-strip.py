@@ -4,10 +4,10 @@ one way together. Not to scale."""
 
 import numpy as np
 
-from _c1_kit import inches, lines, rod
+from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from _c1_09 import DNA, FLOW, INNER, OUTER, RIBO, dna_ring, ribosomes, rod
+from _c1_09 import FLOW, INNER, OUTER, RIBO, dna_ring, rod
 
 
 CODE = "C1"

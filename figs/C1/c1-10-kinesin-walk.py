@@ -6,28 +6,12 @@ import numpy as np
 from _c1_kit import inches
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from _c1_10 import MEMBRANE, THREAD, actin, microtubule, motor, sac
+from _c1_10 import MEMBRANE, THREAD, sac
 
 
 CODE = "C1"
 
 KINESIN_STEP, MYOSIN_STEP = 8.0, 36.0   # a kinesin step on a microtubule; a myosin V step on actin, in nm
-SITES = np.arange(0, 41, 8)             # the binding sites along the thread, one step apart
-RH = 2.6                                 # the radius of a head
-PANELS = 4                               # one panel for each step of mech:motor-walk
-
-
-def thread(c):
-    """A row of regular binding sites along a thread."""
-    c.segment((-2, 0), (42, 0), color=THREAD, width=1.4)
-    for x in SITES:
-        c.circle((x, 0), 1.0, fill=tint(THREAD, 0.5), color=THREAD, width=0.6)
-
-
-def head(c, x, y, lifted=False):
-    col = "accent" if lifted else THREAD
-    c.circle((x, y), RH, fill=tint(col, 0.5), color=col, width=1.0)
-    return np.array([x, y])
 
 
 @figure("c1-10-kinesin-walk", size=(4.6, 1.95),

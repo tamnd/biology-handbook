@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="169.27pt" viewBox="0 0 302.5 169.27">
 <!-- figure c1-11-lab-cells from figs/C1/c1-11-lab-cells.py, function lab_cells; fig:c1-11-lab-cells -->
-<metadata id="m3-figure">{"name": "c1-11-lab-cells", "source": "figs/C1/c1-11-lab-cells.py", "function": "lab_cells", "labels": ["fig:c1-11-lab-cells"], "sha256": "dd93ea8a61661276ba9e7696383d79fce08968903522f42956928f41b15e14dc", "alt": "Two round fields under the microscope. Left, from the cold cup: cells joined edge to edge in sheets and clumps, with few single cells. Right, from the baking soda cup: mostly single rounded cells floating apart, with a few pairs."}</metadata>
+<metadata id="m3-figure">{"name": "c1-11-lab-cells", "source": "figs/C1/c1-11-lab-cells.py", "function": "lab_cells", "labels": ["fig:c1-11-lab-cells"], "sha256": "30a99cf863593455629853b135f76c5ac7b25210b170cfbcdde718e637bd8d39", "alt": "Two round fields under the microscope. Left, from the cold cup: cells joined edge to edge in sheets and clumps, with few single cells. Right, from the baking soda cup: mostly single rounded cells floating apart, with a few pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

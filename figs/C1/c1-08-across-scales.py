@@ -12,8 +12,6 @@ from _c1_08 import (BLOOD, CARGO, CYTO, FLOW, GRAIN, MEMBRANE, NUCLEUS, TAG, car
 
 CODE = "C1"
 
-STEP = 9.0
-
 
 @figure("c1-08-across-scales", size=(5.3, 2.35), alt="Four stops from left to right, each larger than the last. A single protein with a short tag. A cell"
             " with vesicles carrying tagged cargo from an inner network to the membrane. An organ, the pancreas,"

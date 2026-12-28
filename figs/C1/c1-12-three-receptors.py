@@ -6,8 +6,7 @@ molecule outside into an action inside, and they differ in speed. A drawing of o
 
 from _c1_kit import inches, lines
 from bhb.figlib import figure
-from bhb.figlib import tint
-from _c1_12 import (GPROTEIN, RECEPTOR, RESPONSE, alpha, dot, enzyme, gate, partner, patch, pocket, seven, tag, twin, wide7)
+from _c1_12 import (GPROTEIN, RECEPTOR, RESPONSE, alpha, dot, gate, partner, patch, pocket, seven, tag, twin, wide7)
 
 
 CODE = "C1"

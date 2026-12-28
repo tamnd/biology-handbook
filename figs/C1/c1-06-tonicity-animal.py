@@ -2,14 +2,11 @@
 
 import numpy as np
 from bhb.figlib import figure, tint
-from _c1_06 import WATER, ball, crooked, water
+from _c1_06 import WATER, crooked
 
 CODE = "C1"
 
 CELL = "energy"      # the red blood cell, the same red as the bio kit
-
-
-PANELS = 3
 
 
 def disc(c, p, r, dimple=True):

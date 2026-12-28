@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.25pt" height="110.31pt" viewBox="0 0 334.25 110.31">
 <!-- figure c1-10-chapter-map from figs/C1/c1-10-chapter-map.py, function chapter_map; fig:c1-10-chapter-map -->
-<metadata id="m3-figure">{"name": "c1-10-chapter-map", "source": "figs/C1/c1-10-chapter-map.py", "function": "chapter_map", "labels": ["fig:c1-10-chapter-map"], "sha256": "b5d217b2a6bb7f580669854b5c2feea239a37cf5b334c07f01b0c06b8be4b7cc", "sidecar": "83770d7ef0fa4cbf8c81435e5069e18294f094c5704ab3c7bf35d867fdf1ba17", "alt": "Boxes on a path. The chase leads to the three kinds of thread. From the threads the path splits into two branches that both rejoin at the chase: an upper branch through motors that walk and moving things inside, and a lower branch through how a cell crawls. The lab hangs below the thread box."}</metadata>
+<metadata id="m3-figure">{"name": "c1-10-chapter-map", "source": "figs/C1/c1-10-chapter-map.py", "function": "chapter_map", "labels": ["fig:c1-10-chapter-map"], "sha256": "01708646ba9cca106a2ea9b89b2f04cf730623ca69f31bf942b6ff8cb7ac44b9", "sidecar": "83770d7ef0fa4cbf8c81435e5069e18294f094c5704ab3c7bf35d867fdf1ba17", "alt": "Boxes on a path. The chase leads to the three kinds of thread. From the threads the path splits into two branches that both rejoin at the chase: an upper branch through motors that walk and moving things inside, and a lower branch through how a cell crawls. The lab hangs below the thread box."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

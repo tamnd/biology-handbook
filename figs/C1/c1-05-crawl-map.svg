@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.26pt" height="115.16pt" viewBox="0 0 320.26 115.16">
 <!-- figure c1-05-crawl-map from figs/C1/c1-05-crawl-map.py, function crawl_map; fig:c1-05-crawl-map -->
-<metadata id="m3-figure">{"name": "c1-05-crawl-map", "source": "figs/C1/c1-05-crawl-map.py", "function": "crawl_map", "labels": ["fig:c1-05-crawl-map"], "sha256": "46896713fc696a2b2d69fbc8fa1730a6e3d9b7033ab5b29b5d7ffe489e33e3c0", "alt": "A patch of bilayer. A thin crooked arrow runs sideways along one face, labelled easy, sideways drift, ten million steps a second. A thick blocked arrow points from the top face down through the oily middle to the bottom face, with a cross on it, labelled rare, flip-flop, hours. The crooked sideways arrow and the blocked crossing arrow sit side by side."}</metadata>
+<metadata id="m3-figure">{"name": "c1-05-crawl-map", "source": "figs/C1/c1-05-crawl-map.py", "function": "crawl_map", "labels": ["fig:c1-05-crawl-map"], "sha256": "7b73fb38e2401bd46bf9e79eeb177791227ba0f4b2cfbc485a8e707b321d021a", "alt": "A patch of bilayer. A thin crooked arrow runs sideways along one face, labelled easy, sideways drift, ten million steps a second. A thick blocked arrow points from the top face down through the oily middle to the bottom face, with a cross on it, labelled rare, flip-flop, hours. The crooked sideways arrow and the blocked crossing arrow sit side by side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

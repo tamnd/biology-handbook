@@ -6,7 +6,7 @@ millimetre, a grid of cork cells, and a call-out that magnifies one row. Lengths
 import math
 
 from _c1_01 import CODE, hexagon, w  # noqa: F401
-from bhb.figlib import figure, tint
+from bhb.figlib import figure
 
 CELL = 50                                      # a cork cell is about 50 micrometres across (text)
 PER_EDGE = 1000 // CELL                         # boxes along one edge of a cube of 1 mm

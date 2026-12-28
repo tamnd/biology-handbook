@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.66pt" height="169.27pt" viewBox="0 0 304.66 169.27">
 <!-- figure c1-13-lab-mitotic-index from figs/C1/c1-13-lab-mitotic-index.py, function lab_mitotic_index; fig:lab-mitotic-index -->
-<metadata id="m3-figure">{"name": "c1-13-lab-mitotic-index", "source": "figs/C1/c1-13-lab-mitotic-index.py", "function": "lab_mitotic_index", "labels": ["fig:lab-mitotic-index"], "sha256": "a255cce221bf64bb621a6e625c47268ae429879925e9b75ed3c3e7c21b0f7a1d", "alt": "Left, a bar chart of the mitotic index of five onion root tips, each between about 0.09 and 0.12, with a dashed line at the mean of 0.106 carrying a small error bar for its standard error. A single low bar at about 0.01, set apart and labelled control, comes from higher up the root. Right, the formula T equals t sub M over f, with t sub M of 2 hours and f of 0.106, giving T of about 19 hours."}</metadata>
+<metadata id="m3-figure">{"name": "c1-13-lab-mitotic-index", "source": "figs/C1/c1-13-lab-mitotic-index.py", "function": "lab_mitotic_index", "labels": ["fig:lab-mitotic-index"], "sha256": "9b10f31c6c568edd3aa8e3bfbe845e3e268b0e010bad9f7ddd5fc8714c0737c6", "alt": "Left, a bar chart of the mitotic index of five onion root tips, each between about 0.09 and 0.12, with a dashed line at the mean of 0.106 carrying a small error bar for its standard error. A single low bar at about 0.01, set apart and labelled control, comes from higher up the root. Right, the formula T equals t sub M over f, with t sub M of 2 hours and f of 0.106, giving T of about 19 hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

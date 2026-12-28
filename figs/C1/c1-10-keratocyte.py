@@ -6,7 +6,7 @@ import numpy as np
 from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from _c1_10 import THREAD, actin, lead
+from _c1_10 import THREAD, lead
 
 
 CODE = "C1"

@@ -3,7 +3,6 @@ builds sugar from water and carbon dioxide; the sugar goes to a mitochondrion, w
 and water and makes ATP; the ATP is spent on the work of the cell. Carbon dioxide and water return to the chloroplast,
 closing the loop. Not to scale."""
 
-import numpy as np
 
 from _c1_kit import inches
 from bhb.figlib import figure, tint

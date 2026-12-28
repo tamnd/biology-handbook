@@ -16,12 +16,6 @@ from _c1_08 import CARGO, ER, FLOW, GOLGI, GRAIN, TAG, cargo_dot, flow_arrow, go
 
 CODE = "C1"
 
-COPII_LOW_NM = 60       # a COPII vesicle is 60 to 80 nm across (verissimo2013)
-COPII_HIGH_NM = 80
-BAR_NM = 500            # the scale bar
-GOLGI_MIN = 30          # about 30 min to reach the Golgi (boyer2023)
-GRANULE_H = 2           # about 2 h to the granule (boyer2023)
-
 
 @figure("c1-08-golgi-stack", size=(4.25, 2.7),
         alt="A stack of five flat curved sacs. On the lower cis side, small bags arrive from the endoplasmic "

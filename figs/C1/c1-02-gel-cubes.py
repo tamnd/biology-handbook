@@ -1,8 +1,7 @@
 """C1, Chapter 2, fig:gel-cubes. The same dye rim of 2.8 mm on cubes of 1, 2 and 3 cm. Simulated data."""
 
-import numpy as np
 
-from bhb.figlib import FULL, figure, tint
+from bhb.figlib import figure, tint
 
 from _c1_02 import CODE, STORE  # noqa: F401
 

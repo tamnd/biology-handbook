@@ -3,21 +3,11 @@ mech:mitosis, so PANELS = 5. Three chromosomes, one in the rust-red accent to fo
 single rod at each pole in panel 4. A drawing of our own, schematic, not to scale."""
 
 from _c1_kit import inches
-from bhb.figlib import figure, tint
+from bhb.figlib import figure
 
-from bhb.figlib import tint
-from _c1_13 import CHROMO, ENVELOPE, FOLLOW, fibre, nucleus, pair, pole, stage
+from _c1_13 import CHROMO, ENVELOPE, FOLLOW, fibre, pair, pole, stage
 
 CODE = "C1"
-
-PANELS = 5
-
-RC = 1.5          # the radius of the cell
-LP, RP = (-1.3, 0), (1.3, 0)   # the two poles, left and right
-
-
-def cell(c):
-    c.circle((0, 0), RC, color="ink", width=1.3, fill=tint(CYTO, 0.85))
 
 
 @figure("c1-13-mitosis-strip", size=(5.35, 3.45), alt="Five panels in two rows showing one round animal cell, with a key of the parts. Panel 1, prophase:"

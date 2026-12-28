@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure c1-08-into-the-er from figs/C1/c1-08-into-the-er.py, function into_the_er; fig:c1-08-into-the-er -->
-<metadata id="m3-figure">{"name": "c1-08-into-the-er", "source": "figs/C1/c1-08-into-the-er.py", "function": "into_the_er", "labels": ["fig:c1-08-into-the-er"], "sha256": "b997f2835476b35c4a574d52d4ff003f5bd62d5895d0e76ae33977cb529e460d", "alt": "Four panels. One: a ribosome on a messenger with a short lead piece on the new chain. Two: a carrier holds the lead piece and docks the ribosome on the membrane. Three: the chain feeds through a channel into the inside space. Four: a scissors enzyme cuts the lead piece, and the folded chain floats inside, labelled proinsulin."}</metadata>
+<metadata id="m3-figure">{"name": "c1-08-into-the-er", "source": "figs/C1/c1-08-into-the-er.py", "function": "into_the_er", "labels": ["fig:c1-08-into-the-er"], "sha256": "54894f9d7f5979d28ca519205d9a9a4b3f0944d9e678b9bb33e180dae2761e49", "alt": "Four panels. One: a ribosome on a messenger with a short lead piece on the new chain. Two: a carrier holds the lead piece and docks the ribosome on the membrane. Three: the chain feeds through a channel into the inside space. Four: a scissors enzyme cuts the lead piece, and the folded chain floats inside, labelled proinsulin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

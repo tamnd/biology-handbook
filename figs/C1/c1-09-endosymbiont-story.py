@@ -8,7 +8,7 @@ import numpy as np
 
 from bhb.figlib import figure, tint
 from _c1_kit import inches, lines
-from _c1_09 import DNA, FLOW, INNER, OUTER, chloroplast, dna_ring, green_rod, lead, mito, rod, turns_in
+from _c1_09 import FLOW, INNER, OUTER, dna_ring, green_rod, lead, mito, rod, turns_in
 
 
 def host(c, at, r=0.47, pocket=False):

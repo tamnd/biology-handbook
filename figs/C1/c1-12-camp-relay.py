@@ -2,7 +2,6 @@
 heart cell skin. Read it as a bucket chain; panel 4 makes many messengers from one. Adrenaline stays outside
 throughout. A drawing of our own, not to scale. The panels match the five steps of the mechanism, so PANELS = 5."""
 
-import numpy as np
 
 from _c1_kit import inches, lines
 from bhb.figlib import figure
@@ -12,11 +11,6 @@ from _c1_12 import (ENERGY, GPROTEIN, MESSENGER, alpha, cyclase, dot, enzyme, nu
 
 
 CODE = "C1"
-
-PANELS = 5
-
-XR = -2.1       # the receptor
-XC = 1.9        # adenylyl cyclase
 
 
 @figure("c1-12-camp-relay", size=(5.3, 2.75), alt="Five panels across a patch of membrane. Panel 1, a rust-red adrenaline sits in the receptor and a "

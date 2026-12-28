@@ -5,7 +5,7 @@ import numpy as np
 from _c1_kit import inches, lines, slipper
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import fish
-from _c1_06 import SOLUTE, WATER, crooked, membrane, soft, water
+from _c1_06 import SOLUTE, WATER, crooked, soft
 
 
 CODE = "C1"

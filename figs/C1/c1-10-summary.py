@@ -8,37 +8,12 @@ import numpy as np
 
 from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
-from _c1_10 import (MEMBRANE, THREAD, WATER, actin, crooked, lead, microtubule, motor, neutrophil, rail, rope, sac, scalebar)
+from _c1_10 import (THREAD, WATER, actin, crooked, lead, microtubule, motor, neutrophil, rail, rope, scalebar)
 
 
 CODE = "C1"
 
 ACTIN, INTER, MT = 7.0, 10.0, 25.0      # the three widths, nanometres
-
-
-def cell(c, x0):
-    """A cell that puts the threads to work: a rail with a motor, and a crawling front. Units are micrometres."""
-    cx, cy = x0 + 17.0, 24.0
-    # the cell outline, a soft blob
-    t = np.linspace(0, 2 * np.pi, 80)
-    rr = 14.0 + 1.6 * np.sin(3 * t) + 1.2 * np.cos(2 * t)
-    out = np.stack([cx + rr * np.cos(t), cy + 0.72 * rr * np.sin(t)], axis=1)
-    c.path(out, color=MEMBRANE, width=1.3, fill=tint(MEMBRANE, 0.08), closed=True, smooth=True)
-    # the microtubule rail, with a cargo sac carried by a motor (a long smooth arrow)
-    r0, r1 = (cx - 6.0, cy + 2.0), (cx + 11.0, cy - 2.0)
-    c.segment(r0, r1, color=THREAD, width=1.6)
-    c.circle(((r0[0] + r1[0]) / 2, (r0[1] + r1[1]) / 2 + 1.4), 1.5, fill=tint(MEMBRANE, 0.4), color=MEMBRANE, width=0.9)
-    smooth_arrow(c, (cx + 1.0, cy + 2.4), (cx + 8.0, cy + 0.8), color="accent", width=1.6)
-    c.text((cx + 4.0, cy + 3.2), "rail and motor", pos="above", color="accent", size="footnotesize")
-    # the crawling front on the left, pushing out with actin; diffusion set beside the ordered push
-    fx = cx - 13.0
-    for a in np.linspace(-0.6, 0.6, 7):
-        c.segment((fx + 2.0, cy + a * 6), (fx - 1.5, cy + a * 9), color=THREAD, width=0.7)
-    smooth_arrow(c, (fx + 1.0, cy + 4.5), (fx - 4.0, cy + 6.0), color="accent", width=1.5)
-    crooked(c, (fx + 1.0, cy - 4.5), (fx - 2.5, cy - 5.5), amp=0.8, width=0.9)
-    c.text((fx - 1.0, cy + 9.5), "crawling front, actin", pos="above", color="accent", size="footnotesize")
-    c.text((fx - 1.0, cy - 7.0), "diffusion", pos="below", color=WATER, size="footnotesize")
-    scalebar(c, (cx - 5.0, cy - 13.0), 5, r"5\ \mu\mathrm{m}")
 
 
 @figure("c1-10-summary", size=(5.1, 2.7), aspect="equal",

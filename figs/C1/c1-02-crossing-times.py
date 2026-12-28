@@ -1,9 +1,8 @@
 """C1, Chapter 2, fig:crossing-times. The time to diffuse a distance, for oxygen and for a protein."""
 
-import numpy as np
 
 from _c1_kit import inches, lines
-from bhb.figlib import WIDE, figure
+from bhb.figlib import figure
 from bhb.figlib import physics as ph
 
 from _c1_02 import CODE, KEY, D_PROTEIN, D_OXYGEN, YEAR, lg, decade_grid, log_line, time_dir  # noqa: F401

@@ -4,7 +4,7 @@ sandy floor. We draw it ourselves: the book cannot yet embed a photograph. Not t
 import numpy as np
 
 from _c1_kit import inches
-from bhb.figlib import HALF, figure, tint
+from bhb.figlib import figure, tint
 from bhb.figlib import bio
 
 from _c1_02 import CODE, LIVING  # noqa: F401

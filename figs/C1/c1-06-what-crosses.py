@@ -4,21 +4,10 @@ import numpy as np
 
 from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
-from _c1_06 import POTASSIUM, SODIUM, SOLUTE, WATER, ball, bilayer, crooked, ion, membrane, protein, sugar, water
+from _c1_06 import POTASSIUM, SODIUM, SOLUTE, WATER, ball, crooked, membrane, sugar, water
 
 
 CODE = "C1"
-
-
-def small_molecule(c, p, sym, r=0.34):
-    c.circle(p, r, fill=tint("light", 0.2), color="ink")
-    c.label((p[0], p[1] + r + 0.1), sym, pos="above")
-
-
-def bounce(c, x):
-    """An accent arrow comes down to the oil and springs back: the particle is turned away."""
-    c.arrow((x, 1.5), (x, 1.15), color="accent", width=1.3)
-    c.arrow((x + 0.22, 1.15), (x + 0.5, 1.7), color="accent", width=1.3)
 
 
 @figure("c1-06-what-crosses", size=(4.5, 2.75),

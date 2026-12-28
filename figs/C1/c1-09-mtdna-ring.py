@@ -7,7 +7,7 @@ import numpy as np
 
 from _c1_kit import inches, lines
 from bhb.figlib import figure
-from _c1_09 import DNA, chloroplast, numbers
+from _c1_09 import DNA, numbers
 
 
 CODE = "C1"

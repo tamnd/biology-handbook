@@ -7,17 +7,14 @@ import numpy as np
 from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from bhb.figlib.bio import not_to_scale
 from _c1_10 import PLASTID, THREAD, WATER, crooked, motor, neutrophil, rail
 
 
 CODE = "C1"
 
 STEP_NM = 8.0        # the step of a single motor, nanometres (svoboda1993)
-TRANSPORT = 1.0      # transport inside a cell, about a micrometre a second (maday2014)
-CRAWL = 18.0         # a white blood cell crawls about 18 micrometres a minute (skoge2016)
 
-GAP = 8.5            # the gap between stops
+CRAWL = 18.0         # a white blood cell crawls about 18 micrometres a minute (skoge2016)
 
 
 @figure("c1-10-across-scales", size=(5.35, 2.35), alt="Five stops on a line of sizes, left to right, not to scale. One motor taking an 8 nanometre step along a "

@@ -1,7 +1,7 @@
 """C1, Chapter 2, fig:savage-slopes. How cell size scales with body size across mammals (savage2007)."""
 
 from _c1_kit import inches, lines
-from bhb.figlib import WIDE, figure
+from bhb.figlib import figure
 from bhb.figlib import physics as ph
 
 from _c1_02 import CODE  # noqa: F401

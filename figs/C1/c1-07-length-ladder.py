@@ -12,7 +12,6 @@ from _c1_07 import DNA, HISTONE, bead, helix
 
 
 CODE = "C1"
-XS = (-11.0, -5.5, 0.0, 5.5, 11.0)
 
 
 def fibre(c, x, y):

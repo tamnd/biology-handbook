@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.7pt" height="183.67pt" viewBox="0 0 255.7 183.67">
 <!-- figure c1-09-exr-yeast-sugar from figs/C1/c1-09-exr-yeast-sugar.py, function exr_yeast_sugar; fig:exr-yeast-sugar -->
-<metadata id="m3-figure">{"name": "c1-09-exr-yeast-sugar", "source": "figs/C1/c1-09-exr-yeast-sugar.py", "function": "exr_yeast_sugar", "labels": ["fig:exr-yeast-sugar"], "sha256": "4af211f07f442258241640204193a2e3522c252fa41201d79844fec829e1e397", "alt": "A chart with sugar added in grams across, from 0 to 20, and gas in one hour in centimetres of balloon width up, from 0 to 12. A curve rises steeply from zero, bends over near 8 grams, and runs flat at about 11 centimetres beyond it."}</metadata>
+<metadata id="m3-figure">{"name": "c1-09-exr-yeast-sugar", "source": "figs/C1/c1-09-exr-yeast-sugar.py", "function": "exr_yeast_sugar", "labels": ["fig:exr-yeast-sugar"], "sha256": "9df741b059d0b3ee5768f2d0b54ff2f357624b38912730372f451bd233445680", "alt": "A chart with sugar added in grams across, from 0 to 20, and gas in one hour in centimetres of balloon width up, from 0 to 12. A curve rises steeply from zero, bends over near 8 grams, and runs flat at about 11 centimetres beyond it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -11,11 +11,9 @@ import numpy as np
 from _c1_kit import inches
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from _c1_11 import ACTIN, CELL, PORE, REACH, box, cell, lead, skin_v
+from _c1_11 import ACTIN, CELL, PORE, REACH, box, lead, skin_v
 
 CODE = "C1"
-
-PANELS = 4
 
 
 def claudin(c, x, y, way, reach=0.13):

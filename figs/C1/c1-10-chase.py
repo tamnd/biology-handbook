@@ -6,7 +6,7 @@ import numpy as np
 from _c1_kit import inches
 from bhb.figlib import figure
 from bhb.figlib.bio import shape
-from _c1_10 import actin, bacterium, crooked, lead, neutrophil, scalebar, signal_rings
+from _c1_10 import bacterium, lead, neutrophil, scalebar, signal_rings
 
 
 CODE = "C1"

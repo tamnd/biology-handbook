@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.1pt" height="150.03pt" viewBox="0 0 296.1 150.03">
 <!-- figure c1-07-pore-sorting from figs/C1/c1-07-pore-sorting.py, function pore_sorting; fig:c1-07-pore-sorting -->
-<metadata id="m3-figure">{"name": "c1-07-pore-sorting", "source": "figs/C1/c1-07-pore-sorting.py", "function": "pore_sorting", "labels": ["fig:c1-07-pore-sorting"], "sha256": "63ac775ce5d7388d42d309cdeffaf785ac03270cfc8c9b82773a40af38d39519", "sidecar": "06e3cca47d4bfade844646643e46f7f1424ae2feb30e5b9285dc90bbf3c08b67", "alt": "The same pore, drawn four times, with things approaching from the cytoplasm. A small ball, water or an ion, slips straight through. A medium ball marked 40 kilodaltons also passes, more slowly. A large ball with no tag is turned back. The same large ball, now carrying a small tag marked address, is let through by a carrier."}</metadata>
+<metadata id="m3-figure">{"name": "c1-07-pore-sorting", "source": "figs/C1/c1-07-pore-sorting.py", "function": "pore_sorting", "labels": ["fig:c1-07-pore-sorting"], "sha256": "85d2d41a4d94451a31a66ba04eab1ca3c945ce3493e96b6aa28cfbb315cbb129", "sidecar": "06e3cca47d4bfade844646643e46f7f1424ae2feb30e5b9285dc90bbf3c08b67", "alt": "The same pore, drawn four times, with things approaching from the cytoplasm. A small ball, water or an ion, slips straight through. A medium ball marked 40 kilodaltons also passes, more slowly. A large ball with no tag is turned back. The same large ball, now carrying a small tag marked address, is let through by a carrier."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

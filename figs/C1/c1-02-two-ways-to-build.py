@@ -3,7 +3,7 @@
 import numpy as np
 
 from _c1_kit import inches
-from bhb.figlib import WIDE, figure
+from bhb.figlib import figure
 from bhb.figlib import bio
 
 from _c1_02 import CODE  # noqa: F401

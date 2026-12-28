@@ -1,7 +1,6 @@
 """C1, Chapter 5, fig:chapter-map. The path of the chapter: one lipid builds a sheet, the sheet takes proteins and
 the sheet moves. No scale."""
 
-import numpy as np
 
 from bhb.figlib import figure, tint
 

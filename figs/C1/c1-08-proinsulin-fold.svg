@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.5pt" height="147.67pt" viewBox="0 0 320.5 147.67">
 <!-- figure c1-08-proinsulin-fold from figs/C1/c1-08-proinsulin-fold.py, function proinsulin_fold; fig:c1-08-proinsulin-fold -->
-<metadata id="m3-figure">{"name": "c1-08-proinsulin-fold", "source": "figs/C1/c1-08-proinsulin-fold.py", "function": "proinsulin_fold", "labels": ["fig:c1-08-proinsulin-fold"], "sha256": "a63de0085d4c2920643aa4b26f47bf2efa86c64dde74d59c73f95b780f55d0a0", "alt": "Left: a straight chain with three marked parts, B then C then A, and the cut-off signal piece shown leaving. Right: the same chain folded so that the A and B parts lie together, held by three cross-links, two between A and B and one inside A. The C part loops out to one side."}</metadata>
+<metadata id="m3-figure">{"name": "c1-08-proinsulin-fold", "source": "figs/C1/c1-08-proinsulin-fold.py", "function": "proinsulin_fold", "labels": ["fig:c1-08-proinsulin-fold"], "sha256": "0d5947b82ede6e4a97776d384068f6efb2ac87c6c7459bb876f4eb7a5479f15b", "alt": "Left: a straight chain with three marked parts, B then C then A, and the cut-off signal piece shown leaving. Right: the same chain folded so that the A and B parts lie together, held by three cross-links, two between A and B and one inside A. The C part loops out to one side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

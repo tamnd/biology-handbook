@@ -2,7 +2,7 @@
 
 import numpy as np
 
-from bhb.figlib import WIDE, figure
+from bhb.figlib import figure
 from bhb.figlib import physics as ph
 
 from _c1_02 import CODE, KEY  # noqa: F401

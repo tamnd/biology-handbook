@@ -1,11 +1,10 @@
 """C1, Chapter 4, fig:chapter-map. The road through the chapter: boxes, arrows and the section numbers. No scale."""
 
-import numpy as np
 
 from _c1_kit import Part, inches
 from _c1_04 import NUCLEIC, SMALL, STORE, WATER
 
-from bhb.figlib import WIDE, figure, tint
+from bhb.figlib import figure, tint
 
 CODE = "C1"
 

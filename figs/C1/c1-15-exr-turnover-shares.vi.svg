@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="246.94pt" height="174.25pt" viewBox="0 0 246.94 174.25">
 <!-- figure c1-15-exr-turnover-shares from figs/C1/c1-15-exr-turnover-shares.py, function exr_turnover_shares; fig:exr-turnover-shares -->
-<metadata id="m3-figure">{"name": "c1-15-exr-turnover-shares", "source": "figs/C1/c1-15-exr-turnover-shares.py", "function": "exr_turnover_shares", "labels": ["fig:exr-turnover-shares"], "sha256": "df527674d31f035d900da219dae44cfcc79f1f7bbccabcb8a7667c5798123a56", "sidecar": "078a053a8aa2c49077d794062d6a61de917048423f5acc133f1e8c7495a4c3d2", "alt": "A bar chart with four bars showing the share of daily cell turnover. Red blood cells 65 percent, other blood cells 21 percent, the gut lining 12 percent, and skin with the rest 2 percent."}</metadata>
+<metadata id="m3-figure">{"name": "c1-15-exr-turnover-shares", "source": "figs/C1/c1-15-exr-turnover-shares.py", "function": "exr_turnover_shares", "labels": ["fig:exr-turnover-shares"], "sha256": "29ad53b78d9de6339a2723e661ba0ef3936095443617f0ab2519c108ed0ff95d", "sidecar": "078a053a8aa2c49077d794062d6a61de917048423f5acc133f1e8c7495a4c3d2", "alt": "A bar chart with four bars showing the share of daily cell turnover. Red blood cells 65 percent, other blood cells 21 percent, the gut lining 12 percent, and skin with the rest 2 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -5,7 +5,7 @@ The numbers are made up for the problem. A plot of our own, aspect auto."""
 import numpy as np
 
 from _c1_kit import plot_in
-from bhb.figlib import figure, physics as ph
+from bhb.figlib import figure
 from _c1_13 import FOLLOW
 
 

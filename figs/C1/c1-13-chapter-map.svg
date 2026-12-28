@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.81pt" height="194.47pt" viewBox="0 0 342.81 194.47">
 <!-- figure c1-13-chapter-map from figs/C1/c1-13-chapter-map.py, function chapter_map; fig:c1-13-chapter-map -->
-<metadata id="m3-figure">{"name": "c1-13-chapter-map", "source": "figs/C1/c1-13-chapter-map.py", "function": "chapter_map", "labels": ["fig:c1-13-chapter-map"], "sha256": "af22749c24c29a36f7acebedc14a88741bd6c47e867ec1976c8afe39cc46caf3", "alt": "A map of seven boxes, five of them joined in a loop. The first stop, a full set for each, leads into the loop. On the loop are the cell cycle, the stages of mitosis, the spindle and the checkpoints. The loop closes at two cells from one, which returns to the start. A dashed arrow leads from the last stop to the lab."}</metadata>
+<metadata id="m3-figure">{"name": "c1-13-chapter-map", "source": "figs/C1/c1-13-chapter-map.py", "function": "chapter_map", "labels": ["fig:c1-13-chapter-map"], "sha256": "5ac75989be7d5cf061bc07bbfc342b33867063b9824feb4dc4fd6c07f05afa4d", "alt": "A map of seven boxes, five of them joined in a loop. The first stop, a full set for each, leads into the loop. On the loop are the cell cycle, the stages of mitosis, the spindle and the checkpoints. The loop closes at two cells from one, which returns to the start. A dashed arrow leads from the last stop to the lab."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

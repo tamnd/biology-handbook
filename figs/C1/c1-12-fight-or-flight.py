@@ -9,20 +9,10 @@ import numpy as np
 from _c1_kit import inches, lines
 from bhb.figlib import bio, figure, tint
 from bhb.figlib.bio import shape
-from bhb.figlib import bio
-from bhb.figlib import tint
 from _c1_12 import ENERGY, SIGNAL, clock, lead
 
 
 CODE = "C1"
-
-# Each organ: its spot name on the body, the label of its answer, and the y to anchor the label on the right.
-ANSWERS = (
-    ("lung", "lungs: airways widen", 7.8),
-    ("heart", "heart: beats faster", 6.7),
-    ("liver", "liver: releases sugar", 5.6),
-    ("large intestine", "gut: slows, loses blood", 4.3),
-)
 
 
 @figure("c1-12-fight-or-flight", size=(4.77, 3.4),

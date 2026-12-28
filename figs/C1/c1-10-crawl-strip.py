@@ -7,12 +7,10 @@ import numpy as np
 from _c1_kit import inches
 from bhb.figlib import figure, tint
 from bhb.figlib.bio import shape
-from _c1_10 import THREAD, actin, lead
+from _c1_10 import THREAD, lead
 
 
 CODE = "C1"
-
-PANELS = 4            # one panel for each step of mech:crawl
 
 
 def cell(c, x, y, tail, body, front, old=None):

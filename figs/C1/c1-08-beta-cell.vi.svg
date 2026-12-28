@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.9pt" height="194.47pt" viewBox="0 0 280.9 194.47">
 <!-- figure c1-08-beta-cell from figs/C1/c1-08-beta-cell.py, function beta_cell; fig:c1-08-beta-cell -->
-<metadata id="m3-figure">{"name": "c1-08-beta-cell", "source": "figs/C1/c1-08-beta-cell.py", "function": "beta_cell", "labels": ["fig:c1-08-beta-cell"], "sha256": "699fd41d6628a007cf425612de89c3472681df3e0f157e49d39c0b83f8d52e64", "sidecar": "0e7980c2e2e4f2bb023dd3f73e0fba6d47b642e7e624a64435ec97dce5b27fd8", "alt": "A rounded cell with a large nucleus. Near the nucleus a folded network is studded with dots. Beside it a stack of flat sacs. The rest of the cell is full of dark round grains, and a few touch the membrane next to a thin blood vessel."}</metadata>
+<metadata id="m3-figure">{"name": "c1-08-beta-cell", "source": "figs/C1/c1-08-beta-cell.py", "function": "beta_cell", "labels": ["fig:c1-08-beta-cell"], "sha256": "bcb5bde4f2acd951cfc8a82a79f4dd491f783d130d7540dbe2329d3bf057c0eb", "sidecar": "0e7980c2e2e4f2bb023dd3f73e0fba6d47b642e7e624a64435ec97dce5b27fd8", "alt": "A rounded cell with a large nucleus. Near the nucleus a folded network is studded with dots. Beside it a stack of flat sacs. The rest of the cell is full of dark round grains, and a few touch the membrane next to a thin blood vessel."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

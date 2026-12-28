@@ -4,46 +4,50 @@ smooth arrow; death is a short blunt arrow ending in a filled dot. Our own schem
 
 import numpy as np
 
-from bhb.figlib import WIDE, figure, tint
+from _c1_kit import inches, lines
+from bhb.figlib import figure, tint
+from bhb.figlib.bio import shape
 
-from _c1_15 import (CODE, CYTO, DNA, KEY, MEMBRANE, birth_arrow, blebbed_cell,  # noqa: F401
-                    death_arrow, living_cell)
-from bhb.figlib import bio
-
-
-def villus_outline(cx, w, base, top):
-    """The outline of one finger-shaped fold: up the left side, round the tip, down the right side."""
-    left = [(cx - w, base + 0.0), (cx - w, top - w), (cx - w * 0.5, top), (cx, top + 0.1 * w)]
-    right = [(cx + w * 0.5, top), (cx + w, top - w), (cx + w, base + 0.0)]
-    return left + right
+from _c1_15 import CYTO, DNA, KEY, MEMBRANE, blebbing, lead, parcels, w
 
 
-@figure("c1-15-gut-renewal", size=(WIDE, 3.1),
-        alt="A cut through one finger-shaped fold of the gut lining. New cells are born in a pit at the base, shown "
-            "dividing. A long smooth arrow carries them up the side of the fold. At the tip, old cells round up, "
-            "undergo ordered death, and drop off into the gut, shown by a short blunt arrow ending in a dot. A "
-            "note says the trip takes a few days.")
+@figure("c1-15-gut-renewal", size=(w(0.8), 3.4),
+        alt="A cut through one finger-shaped fold of the gut lining. The lining is one layer of cells. New cells"
+            " are born in the pits at the base, shown dividing. Arrows carry them up the two sides of the fold. At"
+            " the tip, old cells round up, undergo apoptosis, and drop off into the gut. A caption notes the trip"
+            " takes a few days.")
 def gut_renewal(c):
-    cx, w, base, top = 0.0, 1.6, 0.0, 8.0
-    out = villus_outline(cx, w, base, top)
-    c.spline(out, color=MEMBRANE, width=1.2, fill=tint(CYTO, 0.9))
-    # the lining cells, small rounded cells set along each side
+    W, H = w(0.8), 3.4
+    inches(c, W, H)
+    x, half, low, high = 2.1, 0.5, 0.92, 2.5
+    # the surface of the lining: the left pit, the fold, the right pit
+    side = [(x - 1.08, 0.86), (x - 1.05, 0.45), (x - 0.95, 0.2), (x - 0.83, 0.2), (x - 0.74, 0.45), (x - 0.71, low - 0.1),
+            (x - 0.62, low + 0.12), (x - half, low + 0.35), (x - half, 1.7), (x - half + 0.02, high - 0.4),
+            (x - half + 0.14, high - 0.12), (x - 0.18, high)]
+    face = shape.resample(shape.spline(np.array(side + [(2 * x - a, b) for a, b in side[::-1]]), 14), n=61)
+    back = shape.offset(face, -0.19, closed=False)
+    if back[30][1] > face[30][1]:
+        back = shape.offset(face, 0.19, closed=False)
+    c.polygon(np.vstack([back, [(x + 1.27, 0.0), (x - 1.27, 0.0)]]), color=None, fill=tint("muted", 0.9))
+    for i in range(60):
+        q = [face[i], face[i + 1], back[i + 1], back[i]]
+        pit = face[i][1] < 0.72
+        c.polygon([tuple(p) for p in q], color=MEMBRANE, width=0.6, fill=tint(CYTO, 0.6 if pit else 0.82))
+        m = np.mean(q, axis=0)
+        if pit and i % 3 == 1:            # a cell that divides: two sets of DNA
+            t = (face[i + 1] - face[i]) * 0.24
+            for s in (-1, 1):
+                c.point(tuple(m + s * t), color=DNA, r=1.15)
+        else:
+            c.point(tuple(m), color=DNA, r=1.35)
+    blebbing(c, (x + 0.02, high + 0.24), 0.15, "tip")
+    parcels(c, (x + 0.44, high + 0.46), 0.17, "shed")
     for s in (-1, 1):
-        for yy in np.linspace(base + 1.2, top - 1.4, 5):
-            living_cell(c, (cx + s * (w - 0.35), yy), 0.33, nucleus=False)
-    # the pit (crypt) at the base, where cells are born by division
-    c.text((cx, base - 0.5), "birth pit", pos="below")
-    living_cell(c, (cx - 0.5, base + 0.7), 0.4)
-    living_cell(c, (cx + 0.5, base + 0.7), 0.4)
-    birth_arrow(c, (cx - 0.5, base + 0.7), (cx - 1.1, base + 1.4))
-    birth_arrow(c, (cx + 0.5, base + 0.7), (cx + 1.1, base + 1.4))
-    c.text((cx, base + 1.5), "divide", pos="above")
-    # the journey up one side, the key idea, in the accent colour
-    c.spline([(cx - w - 0.6, base + 1.6), (cx - w - 1.0, top * 0.55), (cx - 0.7, top + 0.7)],
-             color=KEY, width=1.6, arrow="->")
-    c.text((cx - w - 1.1, top * 0.5), "a few days", pos="left", color=KEY)
-    # the tip: an old cell rounds up, dies in order, and drops off
-    blebbed_cell(c, (cx, top + 0.7), 0.42)
-    death_arrow(c, (cx + 0.2, top + 1.2), (cx + 0.9, top + 1.9))
-    c.text((cx + 1.0, top + 1.9), "shed", pos="right")
-    bio.not_to_scale(c, (cx, base - 1.2))
+        c.path([(x + s * 0.63, 1.22), (x + s * 0.63, 2.05)], arrow="->", color=KEY, width=1.5)
+    lines(c, (x - 0.75, 1.68), r"travel up,\\a few days", pos="left", align="right", color=KEY)
+    lines(c, (0.0, 2.88), r"inside of the gut", pos="right", align="left", color="mutedtext")
+    lines(c, (x + 0.7, high + 0.45), r"old cells die\\and drop off", pos="right", align="left")
+    lines(c, (0.72, 0.36), r"born here,\\by division", pos="left", align="right")
+    lead(c, (0.74, 0.36), (x - 1.17, 0.36))
+    lines(c, (x + 0.82, 1.45), r"one layer\\of cells", pos="right", align="left")
+    lead(c, (x + 0.84, 1.45), (x + half - 0.06, 1.45))

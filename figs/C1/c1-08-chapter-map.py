@@ -2,35 +2,12 @@
 export route is one line of four stops with a fork near the end to the lysosome; the lab, the scales section and the
 wrong ideas hang below. No scale."""
 
-import numpy as np
 
-from _c1_kit import inches, lines, roadmap
-from bhb.figlib import figure, tint
-from _c1_08 import grain
+from _c1_kit import inches, roadmap
+from bhb.figlib import figure
 
 
 CODE = "C1"
-
-BW, BH = 16.0, 10.5     # the width and height of a box
-
-
-def box(c, cx, cy, lines, colour, num):
-    """A rounded box with its short title in the middle, its number in a disc on the top-left corner (half outside),
-    and room for an icon in the lower part."""
-    x0, y0, x1, y1 = cx - BW / 2, cy - BH / 2, cx + BW / 2, cy + BH / 2
-    c.rounded_rect(x0, y0, x1, y1, 1.2, fill=tint(colour, 0.84), color="ink", width=0.7)
-    if len(lines) == 1:
-        c.text((cx, cy + 1.0), lines[0], pos="center")
-    else:
-        c.text((cx, cy + 1.7), lines[0], pos="center")
-        c.text((cx, cy + 0.0), lines[1], pos="center")
-    c.circle((x0 + 0.4, y1 + 0.4), 1.4, fill=tint("accent", 0.4), color="accent", width=0.7)
-    c.label((x0 + 0.4, y1 + 0.4), str(num), pos="center", color="white")
-    return (x0, y0, x1, y1)
-
-
-def arrow(c, p, q, dash="solid"):
-    c.path([p, q], color="ink", width=0.9, arrow="->", dash=dash)
 
 
 @figure("c1-08-chapter-map", size=(4.7, 2.3),

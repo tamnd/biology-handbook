@@ -1,30 +1,15 @@
 """C1, Chapter 10, fig:three-threads (02-three-kinds-of-thread.md). The three threads of the cytoskeleton, side by
 side at one scale. Our own drawing, to scale. One unit is one nanometre."""
 
-import numpy as np
 
 from _c1_kit import inches, lines
-from bhb.figlib import figure, tint
+from bhb.figlib import figure
 from _c1_10 import THREAD, actin, microtubule, mt_ring, rope, scalebar
 
 
 CODE = "C1"
 
 ACTIN, INTER, MT_OUT, MT_IN = 7.0, 10.0, 25.0, 15.0   # widths in nanometres
-Y0, Y1 = 6.0, 58.0
-
-
-def intermediate(c, cx):
-    """A thicker rope of many long chains wound together, with a gentle bend to show it is floppy."""
-    ys = np.linspace(Y0, Y1, 80)
-    sag = 2.2 * np.sin(np.pi * (ys - Y0) / (Y1 - Y0))
-    from bhb.figlib import tint
-    edge_l = np.stack([cx + sag - INTER / 2, ys], axis=1)
-    edge_r = np.stack([cx + sag + INTER / 2, ys], axis=1)
-    c.path(np.vstack([edge_l, edge_r[::-1]]), color=None, fill=tint(THREAD, 0.82), closed=True, smooth=True)
-    for frac in (-0.5, -0.17, 0.17, 0.5):
-        xs = cx + sag + frac * INTER + 0.14 * INTER * np.sin(2 * np.pi * (ys - Y0) / 8.0 + frac * 8)
-        c.path(np.stack([xs, ys], axis=1), color=THREAD, width=1.0, smooth=True)
 
 
 @figure("c1-10-three-threads", size=(5.1, 2.85),

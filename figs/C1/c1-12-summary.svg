@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.1pt" height="255.67pt" viewBox="0 0 360.1 255.67">
 <!-- figure c1-12-summary from figs/C1/c1-12-summary.py, function summary; fig:c1-12-summary -->
-<metadata id="m3-figure">{"name": "c1-12-summary", "source": "figs/C1/c1-12-summary.py", "function": "summary", "labels": ["fig:c1-12-summary"], "sha256": "d9ad86822e9aa26ca5b2cef15e1f7f2656f199896e3df68f5d9b7d992b1c7126", "alt": "One wide figure of a cell. Across the top, the four parts named in order: signal molecule, receptor, relay, response. In the middle, the cyclic AMP relay drawn as a widening funnel from one receptor to a hundred million sugar molecules. At the left, a dashed loop of off-switches leads back to the receptor. Along the bottom, five small icons for the other signals: bacterium, taste, eye, insulin, nerve-to-muscle."}</metadata>
+<metadata id="m3-figure">{"name": "c1-12-summary", "source": "figs/C1/c1-12-summary.py", "function": "summary", "labels": ["fig:c1-12-summary"], "sha256": "fe1995a5feba552eb4ab15adf4b1465a0ce6d4930839c6300ef8d8c0b0945d04", "alt": "One wide figure of a cell. Across the top, the four parts named in order: signal molecule, receptor, relay, response. In the middle, the cyclic AMP relay drawn as a widening funnel from one receptor to a hundred million sugar molecules. At the left, a dashed loop of off-switches leads back to the receptor. Along the bottom, five small icons for the other signals: bacterium, taste, eye, insulin, nerve-to-muscle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
