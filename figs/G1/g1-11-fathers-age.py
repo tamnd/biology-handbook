@@ -35,7 +35,7 @@ DOTS = [(18, 42), (21, 38), (24, 52), (27, 50), (30, 66), (33, 60), (36, 78), (3
             " lower left to upper right, with a slope of about two mutations for each year of age. Several dots"
             " scatter close around the line. Two ages are marked with dashed guides: at age 20 the line is at"
             " about 40 mutations, and at age 40 it is at about 80, twice as many. A label above the line reads"
-            " about two more each year. A note reads the mother's age does not change the count.")
+            " about two more each year. A note reads the mother's age adds much less.")
 def fathers_age(c):
     # axes
     c.segment((OX, OY), (px(AGE1) + 0.3, OY), color="ink", width=1.0, arrow="->")
@@ -62,5 +62,5 @@ def fathers_age(c):
         c.segment((OX, py(count_of(age))), (px(age), py(count_of(age))), color="muted", width=0.8, dash="dashed")
 
     c.text((px(22.2), py(71)), "about two more each year", pos="center", size="footnotesize")
-    c.text((px(30), py(23)), "the mother's age does", pos="center", size="footnotesize", color="mutedtext")
-    c.text((px(30), py(16)), "not change the count", pos="center", size="footnotesize", color="mutedtext")
+    c.text((px(30), py(23)), "the mother's age", pos="center", size="footnotesize", color="mutedtext")
+    c.text((px(30), py(16)), "adds much less", pos="center", size="footnotesize", color="mutedtext")

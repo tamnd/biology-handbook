@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/G1-genetics/11-mutation/summary.md
-source_hash: 4f59999b
+source_hash: 6204b186
 translator: agent:g1-c1-11
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Muller cho thấy năm 1927 rằng tia X nâng tần số đột biến, [tác n
 
 [Tần số đột biến]{.idx} là khả năng, trên mỗi gene mỗi thế hệ, một đột biến mới xuất hiện (@def:g1-11-mutation-rate). Nó được đo bằng cách đếm trực tiếp các ca trội mới, bằng cân bằng gián tiếp của Haldane giữa mất và cung, hoặc bằng cách đọc toàn bộ bộ gene của các gia đình. Nhân tần số với số bản sao gene để trông đợi số cá thể đột biến (@est:g1-11-expected-mutants, @sec:measuring-the-rate).
 
-Phần lớn đột biến điểm mới ở một đứa trẻ đến từ người cha, khoảng bốn trên năm, và số của chúng dâng khoảng hai cho mỗi năm thêm vào tuổi của ông (@ev:g1-11-fathers-age). Lí do nằm ở cách các giao tử được tạo ra: tinh trùng đến từ một dòng tế bào cứ phân chia và sao, trong khi trứng được tạo một lần và chờ (@sec:the-fathers-age).
+Phần lớn đột biến điểm mới ở một đứa trẻ đến từ người cha, khoảng bốn trên năm, và số của chúng dâng khoảng hai cho mỗi năm thêm vào tuổi của ông (@ev:g1-11-fathers-age). Lí do nằm ở cách các giao tử được tạo ra: tinh trùng đến từ một dòng tế bào cứ phân chia và sao, trong khi trứng được tạo một lần và chờ. Tuổi của mẹ thêm ít hơn nhiều, khoảng một phần tư cho mỗi năm [@jonsson2017], nên sao chép không phải là nguyên nhân duy nhất (@sec:the-fathers-age).
 
 Vì đột biến không nhắm hướng, một [sàng lọc di truyền]{.idx} điều khiển nó: xử lí nhiều sinh vật bằng một tác nhân gây đột biến, rồi giữ những con hiếm mà kiểu hình đã thay đổi (@def:g1-11-genetic-screen). Sàng lọc giun của Brenner gọi tên nhiều gene một con giun cần để di chuyển (@ev:g1-11-brenner). Đổi kiểu hình bạn canh chừng, và cùng phương pháp tìm ra một bộ gene khác (@sec:screens-for-mutants).
 

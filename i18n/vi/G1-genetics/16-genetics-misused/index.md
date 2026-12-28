@@ -1,7 +1,7 @@
 ---
 title: Di truyền học bị lạm dụng
 source: content/G1-genetics/16-genetics-misused/index.md
-source_hash: 94bd535a
+source_hash: 2808dcf6
 translator: agent:g1-c1-16
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một quần thể mười nghìn người cho một allele lặn hiếm, với 
 
 Năm 1927 toà án cao nhất của Hoa Kỳ phán rằng bang Virginia được phép triệt sản một phụ nữ trẻ tên Carrie Buck trái với ý muốn của cô [@buckvbell1927]. Toà được trình bày rằng cô, mẹ cô và con gái sơ sinh của cô đều "thiểu năng trí tuệ", và rằng bang có lợi ích trong việc ngăn cô sinh thêm con. Thẩm phán Oliver Wendell Holmes viết bản ý kiến cho tám trong chín vị thẩm phán. Ông kết nó bằng một câu đến nay vẫn được dẫn lại: "Ba thế hệ ngớ ngẩn là đủ rồi." Carrie Buck bị triệt sản vào mùa thu năm ấy. Cô là một trong hơn sáu mươi nghìn người bị triệt sản theo những luật như thế ở Hoa Kỳ, và phán quyết cho phép điều đó chưa bao giờ bị bác bỏ [@lombardo2008].
 
-Các luật ấy dựa trên một tuyên bố về di truyền. Tuyên bố đó là các tính trạng như "thiểu năng trí tuệ", tội phạm và nghèo đói được truyền lại như các nhân tố của Mendel. Một dân tộc có thể, theo tuyên bố ấy, loại chúng khỏi dân cư của mình bằng cách ngăn những người "không đủ chuẩn" sinh con, hệt như một người chăn nuôi loại bỏ trong đàn. Chương trình này có một cái tên, thuyết ưu sinh, và trong nửa đầu thế kỉ hai mươi nó là khoa học được tôn trọng, được dạy ở các trường đại học và được viết thành luật ở nhiều nước. Nó đi đến hồi kết trong việc triệt sản rồi giết hàng loạt người khuyết tật ở Đức.
+Các luật ấy dựa trên một tuyên bố về di truyền. Tuyên bố đó là các tính trạng như "thiểu năng trí tuệ", tội phạm và nghèo đói được truyền lại như các nhân tố của Mendel. Một dân tộc có thể, theo tuyên bố ấy, loại chúng khỏi dân cư của mình bằng cách ngăn những người "không đủ chuẩn" sinh con, hệt như một người chăn nuôi loại bỏ trong đàn. Chương trình này có một cái tên, thuyết ưu sinh, và trong nửa đầu thế kỉ hai mươi nó là khoa học được tôn trọng, được dạy ở các trường đại học và được viết thành luật ở nhiều nước. Nó đi đến chỗ tồi tệ nhất trong việc triệt sản rồi giết hàng loạt người khuyết tật ở Đức.
 
 Đây là chương khép lại của tập, và nó làm hai việc. Thứ nhất, nó dùng chính di truyền học bạn đã học để chỉ ra rằng tuyên bố trung tâm là sai ngay trên chính các điều kiện của nó. Dù "thiểu năng trí tuệ" có là một tính trạng lặn đơn giản đi nữa, mà nó không phải, thì triệt sản những người lộ ra nó cũng không thể loại allele khỏi một quần thể trong bất kì khoảng thời gian nào của con người. Gần như mọi bản sao của một allele lặn hiếm đều ẩn trong các cá thể mang khoẻ mạnh không bao giờ được nhận ra. @fig:g1-16-opening-plate nêu điểm ấy trong một bức tranh. Thứ hai, nó ghi lại lịch sử một cách thẳng thắn, để bạn có thể phân biệt khoa học của các chương trước với những cách nó bị đem ra dùng. Di truyền học cũng từng bị chối bỏ, vì một ý thức hệ khác, ở Liên Xô dưới thời Lysenko, với cái giá là những vụ mùa đổ nát và một nhà di truyền học chết trong tù. Khoa học là một chuyện; điều người ta làm với nó là chuyện khác, và sự khác biệt ấy là bài học của chương này.
 

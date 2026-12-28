@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G1-genetics/11-mutation/exercises.md
-source_hash: 3711a516
+source_hash: f87bb050
 translator: agent:g1-c1-11
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Số đột biến điểm mới ở một đứa trẻ dâng khoảng hai cho m
 
 1. Một người đàn ông có một con lúc 22 và một con khác lúc 37. Bạn trông đợi khoảng bao nhiêu đột biến mới nhiều hơn ở con thứ hai, chỉ từ tuổi của ông?
 2. Nếu con của một người cha 20 tuổi mang khoảng 40 đột biến mới, thì bạn sẽ trông đợi khoảng bao nhiêu cho con của một người cha 36 tuổi?
-3. Tuổi của mẹ không đổi con số. Hãy nói vì sao, dùng cách trứng và tinh trùng được tạo ra.
+3. Tuổi của mẹ thêm vào con số ít hơn nhiều, khoảng một phần tư cho mỗi năm [@jonsson2017]. Hãy nói vì sao, dùng cách trứng và tinh trùng được tạo ra. Rồi nói vì sao lỗi sao chép không thể là nguyên nhân của sự dâng nhỏ còn lại.
 :::
 
 ::: exercise exr:g1-11-dose-table {level=2 kind=data}
@@ -104,6 +104,6 @@ Một tình trạng trội có hại đủ mức để người bị ảnh hư�
 Tinh trùng đến từ một dòng tế bào cứ phân chia suốt đời một người đàn ông; trứng của một phụ nữ được tạo một lần, sớm, rồi chờ.
 
 1. Hãy giải thích vì sao nhiều lần phân chia tế bào hơn nghĩa là nhiều đột biến mới được truyền đi hơn.
-2. Từ điều này, hãy tiên đoán số đột biến mới từ người cha nên thay đổi ra sao theo tuổi của ông, và số từ người mẹ nên thay đổi ra sao theo tuổi của bà.
-3. Kong và các cộng sự tìm thấy khoảng hai đột biến nữa cho mỗi năm tuổi của cha. Hãy giải thích kết quả này khớp với bức tranh phân chia tế bào ra sao, và điều gì sẽ cần để lật đổ bức tranh ấy.
+2. Giả sử lỗi sao chép là nguyên nhân duy nhất của đột biến mới. Hãy tiên đoán số đột biến mới từ người cha nên thay đổi ra sao theo tuổi của ông, và số từ người mẹ nên thay đổi ra sao theo tuổi của bà.
+3. Kong và các cộng sự tìm thấy khoảng hai đột biến nữa cho mỗi năm tuổi của cha. Một nghiên cứu lớn hơn tìm thấy khoảng 1,51 đột biến nữa cho mỗi năm tuổi của cha và 0,37 cho mỗi năm tuổi của mẹ [@jonsson2017]. Hãy nói bức tranh phân chia tế bào giải thích phần nào của các kết quả này, phần nào thì không, và điều gì sẽ cần để lật đổ nó.
 :::

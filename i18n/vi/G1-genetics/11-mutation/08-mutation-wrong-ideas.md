@@ -1,7 +1,7 @@
 ---
 title: Những ý tưởng sai cần đề phòng
 source: content/G1-genetics/11-mutation/08-mutation-wrong-ideas.md
-source_hash: 964b6e66
+source_hash: b5120ac2
 translator: agent:g1-c1-11
 reviewed_by: ""
 ---
@@ -29,5 +29,5 @@ Vì một sàng lọc dùng một tác nhân gây đột biến để tìm một
 :::
 
 ::: misconception mis:g1-11-blame-the-mother (Đột biến mới ở một đứa trẻ chủ yếu đến từ người mẹ)
-Người mẹ mang và sinh đứa trẻ, nên có vẻ tự nhiên khi nhìn vào bà để tìm các đột biến mới của nó. Phần lớn đột biến điểm mới ở một đứa trẻ đến từ người cha, khoảng bốn trên năm, và số của chúng dâng theo tuổi của ông, không phải của bà. Lí do nằm ở cách các giao tử được tạo ra: tinh trùng đến từ một dòng tế bào cứ phân chia và sao DNA, trong khi trứng của một phụ nữ được tạo một lần, từ lâu, và chờ. Sao nhiều hơn nghĩa là lỗi sao nhiều hơn. @sec:the-fathers-age theo dõi nghiên cứu đã đo điều này.
+Người mẹ mang và sinh đứa trẻ, nên có vẻ tự nhiên khi nhìn vào bà để tìm các đột biến mới của nó. Phần lớn đột biến điểm mới ở một đứa trẻ đến từ người cha, khoảng bốn trên năm, và số của chúng dâng theo tuổi của ông nhanh gấp khoảng bốn lần so với theo tuổi của bà [@jonsson2017]. Lí do nằm ở cách các giao tử được tạo ra: tinh trùng đến từ một dòng tế bào cứ phân chia và sao DNA, trong khi trứng của một phụ nữ được tạo một lần, từ lâu, và chờ. Sao nhiều hơn nghĩa là lỗi sao nhiều hơn. @sec:the-fathers-age theo dõi nghiên cứu đã đo điều này.
 :::

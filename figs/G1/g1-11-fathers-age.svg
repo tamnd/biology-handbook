@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="312.81pt" height="207.77pt" viewBox="0 0 312.81 207.77">
 <!-- figure g1-11-fathers-age from figs/G1/g1-11-fathers-age.py, function fathers_age; fig:g1-11-fathers-age -->
-<metadata id="m3-figure">{"name": "g1-11-fathers-age", "source": "figs/G1/g1-11-fathers-age.py", "function": "fathers_age", "labels": ["fig:g1-11-fathers-age"], "sha256": "146f137d9382d6c0b6aaff054a514eb78fe85432060488d430ab757e73c899ac", "alt": "A line chart. The horizontal axis is the father's age in years, from 15 to 45. The vertical axis is the number of new point mutations in the child, from 0 to about 80. A straight line rises from lower left to upper right, with a slope of about two mutations for each year of age. Several dots scatter close around the line. Two ages are marked with dashed guides: at age 20 the line is at about 40 mutations, and at age 40 it is at about 80, twice as many. A label above the line reads about two more each year. A note reads the mother's age does not change the count."}</metadata>
+<metadata id="m3-figure">{"name": "g1-11-fathers-age", "source": "figs/G1/g1-11-fathers-age.py", "function": "fathers_age", "labels": ["fig:g1-11-fathers-age"], "sha256": "64b244e9202b4413c07b96375001bdca7c9b9d032e8cb9b643037c6c0fb6274a", "alt": "A line chart. The horizontal axis is the father's age in years, from 15 to 45. The vertical axis is the number of new point mutations in the child, from 0 to about 80. A straight line rises from lower left to upper right, with a slope of about two mutations for each year of age. Several dots scatter close around the line. Two ages are marked with dashed guides: at age 20 the line is at about 40 mutations, and at age 40 it is at about 80, twice as many. A label above the line reads about two more each year. A note reads the mother's age adds much less."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -251,56 +251,41 @@
 <use xlink:href="#glyph-0-5" x="156.635" y="55.821"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-2" x="137.027" y="137.342"/>
-<use xlink:href="#glyph-0-3" x="139.857" y="137.342"/>
-<use xlink:href="#glyph-0-4" x="144.676" y="137.342"/>
+<use xlink:href="#glyph-0-2" x="146.449" y="137.342"/>
+<use xlink:href="#glyph-0-3" x="149.28" y="137.342"/>
+<use xlink:href="#glyph-0-4" x="154.098" y="137.342"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-14" x="150.919" y="137.342"/>
-<use xlink:href="#glyph-0-17" x="157.994" y="137.342"/>
-<use xlink:href="#glyph-0-2" x="162.508" y="137.342"/>
-<use xlink:href="#glyph-0-3" x="165.338" y="137.342"/>
-<use xlink:href="#glyph-0-4" x="170.157" y="137.342"/>
-<use xlink:href="#glyph-0-5" x="174.161" y="137.342"/>
-<use xlink:href="#glyph-0-6" x="177.492" y="137.342"/>
-<use xlink:href="#glyph-0-7" x="179.893" y="137.342"/>
+<use xlink:href="#glyph-0-14" x="160.341" y="137.342"/>
+<use xlink:href="#glyph-0-17" x="167.416" y="137.342"/>
+<use xlink:href="#glyph-0-2" x="171.931" y="137.342"/>
+<use xlink:href="#glyph-0-3" x="174.761" y="137.342"/>
+<use xlink:href="#glyph-0-4" x="179.579" y="137.342"/>
+<use xlink:href="#glyph-0-5" x="183.583" y="137.342"/>
+<use xlink:href="#glyph-0-6" x="186.915" y="137.342"/>
+<use xlink:href="#glyph-0-7" x="189.315" y="137.342"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-1" x="185.625" y="137.342"/>
-<use xlink:href="#glyph-0-8" x="189.718" y="137.342"/>
-<use xlink:href="#glyph-0-4" x="194.196" y="137.342"/>
+<use xlink:href="#glyph-0-1" x="195.047" y="137.342"/>
+<use xlink:href="#glyph-0-8" x="199.14" y="137.342"/>
+<use xlink:href="#glyph-0-4" x="203.619" y="137.342"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-20" x="200.439" y="137.342"/>
-<use xlink:href="#glyph-0-17" x="204.971" y="137.342"/>
+<use xlink:href="#glyph-0-1" x="149.553" y="150.242"/>
+<use xlink:href="#glyph-0-20" x="153.646" y="150.242"/>
+<use xlink:href="#glyph-0-20" x="158.178" y="150.242"/>
+<use xlink:href="#glyph-0-7" x="162.71" y="150.242"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-4" x="209.548" y="137.342"/>
-<use xlink:href="#glyph-0-7" x="213.551" y="137.342"/>
+<use xlink:href="#glyph-0-14" x="168.442" y="150.242"/>
+<use xlink:href="#glyph-0-15" x="175.518" y="150.242"/>
+<use xlink:href="#glyph-0-18" x="180.274" y="150.242"/>
+<use xlink:href="#glyph-0-3" x="184.107" y="150.242"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-12" x="138.317" y="149.235"/>
-<use xlink:href="#glyph-0-17" x="143.171" y="149.235"/>
-<use xlink:href="#glyph-0-2" x="147.685" y="149.235"/>
-</g>
-<g fill="#4b5563">
-<use xlink:href="#glyph-0-18" x="152.755" y="149.235"/>
-<use xlink:href="#glyph-0-3" x="156.588" y="149.235"/>
-<use xlink:href="#glyph-0-1" x="161.407" y="149.235"/>
-<use xlink:href="#glyph-0-12" x="165.5" y="149.235"/>
-<use xlink:href="#glyph-0-8" x="170.354" y="149.235"/>
-<use xlink:href="#glyph-0-4" x="174.832" y="149.235"/>
-</g>
-<g fill="#4b5563">
-<use xlink:href="#glyph-0-2" x="181.075" y="149.235"/>
-<use xlink:href="#glyph-0-3" x="183.905" y="149.235"/>
-<use xlink:href="#glyph-0-4" x="188.724" y="149.235"/>
-</g>
-<g fill="#4b5563">
-<use xlink:href="#glyph-0-18" x="194.966" y="149.235"/>
-<use xlink:href="#glyph-0-17" x="198.8" y="149.235"/>
-<use xlink:href="#glyph-0-15" x="203.314" y="149.235"/>
-<use xlink:href="#glyph-0-12" x="208.07" y="149.235"/>
-<use xlink:href="#glyph-0-2" x="212.924" y="149.235"/>
+<use xlink:href="#glyph-0-19" x="191.165" y="150.242"/>
+<use xlink:href="#glyph-0-4" x="193.529" y="150.242"/>
+<use xlink:href="#glyph-0-7" x="197.533" y="150.242"/>
+<use xlink:href="#glyph-0-7" x="201.026" y="150.242"/>
 </g>
 </svg>

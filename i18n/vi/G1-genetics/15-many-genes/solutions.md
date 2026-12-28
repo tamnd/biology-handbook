@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/G1-genetics/15-many-genes/solutions.md
-source_hash: 184a1dab
+source_hash: 49b21e79
 translator: agent:g1-c1-15
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Không. Đồ thị của tính trạng cho thấy tổng dải trải, nhưng k
 :::
 
 ::: answer chk:g1-15-read-norm
-Ở độ cao thấp kiểu gene vùng thấp cao nhất; ở độ cao cao kiểu gene vùng núi cao nhất. Hai câu trả lời khác nhau vì các mức phản ứng cắt nhau: kiểu gene nào cao nhất phụ thuộc vào độ cao, nên không kiểu gene nào cao nhất ở mọi nơi.
+Ở độ cao thấp kiểu gene 1 cao nhất, với 64 cm; ở độ cao cao kiểu gene 3 cao nhất, với 40 cm, dù nó thấp nhất trong ba ở độ cao thấp. Hai câu trả lời khác nhau vì các mức phản ứng cắt nhau: kiểu gene nào cao nhất phụ thuộc vào độ cao, nên không kiểu gene nào cao nhất ở mọi nơi.
 :::
 
 ::: answer chk:g1-15-flat-curve

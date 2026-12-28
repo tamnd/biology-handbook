@@ -13,7 +13,7 @@ Muller showed in 1927 that X-rays raise the mutation rate, the first [mutagen]{.
 
 The [mutation rate]{.idx} is the chance, per gene per generation, that a new mutation appears (@def:g1-11-mutation-rate). It is measured by counting new dominants directly, by Haldane's indirect balance of loss against supply, or by reading whole genomes of families. Multiply the rate by the number of gene copies to expect the number of mutants (@est:g1-11-expected-mutants, @sec:measuring-the-rate).
 
-Most new point mutations in a child come from the father, about four in five, and their number rises by about two for each extra year of his age (@ev:g1-11-fathers-age). The reason is in how gametes are made: sperm come from a cell line that keeps dividing and copying, while eggs are made once and wait (@sec:the-fathers-age).
+Most new point mutations in a child come from the father, about four in five, and their number rises by about two for each extra year of his age (@ev:g1-11-fathers-age). The reason is in how gametes are made: sperm come from a cell line that keeps dividing and copying, while eggs are made once and wait. The mother's age adds much less, about a quarter as much for each year [@jonsson2017], so copying is not the only cause (@sec:the-fathers-age).
 
 Because mutation does not aim, a [genetic screen]{.idx} harnesses it: treat many organisms with a mutagen, then keep the rare ones whose phenotype has changed (@def:g1-11-genetic-screen). Brenner's worm screen named many genes a worm needs to move (@ev:g1-11-brenner). Change the phenotype you watch for, and the same method finds a different set of genes (@sec:screens-for-mutants).
 

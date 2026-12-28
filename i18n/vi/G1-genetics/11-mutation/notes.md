@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/G1-genetics/11-mutation/notes.md
-source_hash: 4e9efc89
+source_hash: 91eca8e5
 translator: agent:g1-c1-11
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Câu hỏi liệu đột biến có được nhắm hướng hay không được
 
 Việc đo tần số đến theo từng giai đoạn. J. B. S. Haldane, năm 1935, ước lượng tần số đột biến bệnh ưa chảy máu ở người từ sự cân bằng giữa mất do chọn lọc và cung mới, suy ra một tần số ông chưa từng thấy trực tiếp [@haldane1935]. Hàng chục năm các ước lượng trên mỗi locus như vậy được John Drake và các cộng sự gom lại và so sánh qua các sinh vật, họ tìm thấy tần số trên mỗi bộ gene gần như không đổi qua các vi sinh vật [@drake1998]. Michael Nachman và Susan Crowell đặt tần số trên mỗi base ở người gần $2.5 \times 10^{-8}$ từ DNA người và tinh tinh [@nachman2000].
 
-Việc tuổi của cha quan trọng đã được biết từ lâu trước khi nguyên nhân của nó rõ ràng. James Crow gom lại bằng chứng rằng nhiều đột biến trội dâng về tần suất theo tuổi của cha [@crow2000]. Năm 2012 Augustine Kong và các cộng sự đọc toàn bộ bộ gene của các gia đình Iceland và đo hiệu ứng trực tiếp [@kong2012]. Phần lớn đột biến điểm mới đến từ người cha, và số của chúng dâng khoảng hai cho mỗi năm tuổi của ông.
+Việc tuổi của cha quan trọng đã được biết từ lâu trước khi nguyên nhân của nó rõ ràng. James Crow gom lại bằng chứng rằng nhiều đột biến trội dâng về tần suất theo tuổi của cha [@crow2000]. Năm 2012 Augustine Kong và các cộng sự đọc toàn bộ bộ gene của các gia đình Iceland và đo hiệu ứng trực tiếp [@kong2012]. Phần lớn đột biến điểm mới đến từ người cha, và số của chúng dâng khoảng hai cho mỗi năm tuổi của ông. Năm 2017 Hákon Jónsson và các cộng sự đọc 1548 gia đình và đo được cả phần của người mẹ: thêm 0,37 cho mỗi năm tuổi của bà, so với 1,51 cho mỗi năm tuổi của ông [@jonsson2017].
 
 Sydney Brenner chọn con giun *Caenorhabditis elegans*, và sàng lọc năm 1974 của ông cho các cá thể đột biến cử động cho thấy đột biến có thể được điều khiển làm một công cụ ra sao [@brenner1974]. Nó biến một quá trình không nhắm hướng thành một cách gọi tên các gene đứng sau một hành vi.
 
@@ -50,4 +50,5 @@ Một trình bày hiện đại rõ ràng về đột biến, tần số đột 
 - Nachman và Crowell, về tần số đột biến trên mỗi base ở người (2000), tần số trên mỗi base [@nachman2000].
 - Crow, về nguồn gốc và hệ quả của tuổi của cha (2000), hiệu ứng tuổi cha [@crow2000].
 - Kong và những người khác, về tần số đột biến mới phát sinh và tuổi của cha (2012), đo trực tiếp từ các bộ gene [@kong2012].
+- Jónsson và những người khác, về ảnh hưởng của cha và mẹ lên đột biến mới ở 1548 gia đình từ Iceland (2017) [@jonsson2017].
 - Brenner, về di truyền học của *Caenorhabditis elegans* (1974), sàng lọc giun [@brenner1974].

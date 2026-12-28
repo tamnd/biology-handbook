@@ -25,5 +25,5 @@ Since a screen uses a mutagen to find a gene, it seems the mutagen must somehow 
 :::
 
 ::: misconception mis:g1-11-blame-the-mother (New mutations in a child come mostly from the mother)
-The mother carries and bears the child, so it seems natural to look to her for its new mutations. Most new point mutations in a child come from the father, about four in five, and their number rises with his age, not hers. The reason is in how the gametes are made: sperm come from a cell line that keeps dividing and copying the DNA, while a woman's eggs were made once, long ago, and wait. More copying means more copying errors. @sec:the-fathers-age traces the study that measured this.
+The mother carries and bears the child, so it seems natural to look to her for its new mutations. Most new point mutations in a child come from the father, about four in five, and their number rises about four times as fast with his age as with hers [@jonsson2017]. The reason is in how the gametes are made: sperm come from a cell line that keeps dividing and copying the DNA, while a woman's eggs were made once, long ago, and wait. More copying means more copying errors. @sec:the-fathers-age traces the study that measured this.
 :::

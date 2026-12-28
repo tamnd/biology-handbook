@@ -1,7 +1,7 @@
 ---
 title: Một tính trạng từ hai thể mang
 source: content/G1-genetics/14-pedigrees/03-a-trait-from-two-carriers.md
-source_hash: d3dc1a6d
+source_hash: 43650f73
 translator: agent:g1-c1-14
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Một **thể mang** là một người giữ một bản của một allele l�
 Giờ khuôn mẫu theo sau. Để một đứa con là $aa$, cả hai bố mẹ phải cấp một $a$, nên cả hai bố mẹ phải mang allele. Thường gặp nhất là cả hai đều là thể mang, $Aa$, và không ai biểu hiện tính trạng. Lai hai thể mang và quy luật phân ly cho con cái theo tỷ lệ một $AA$ với hai $Aa$ với một $aa$: một phần tư mắc bệnh, và ba phần tư không. Vậy một tính trạng lặn thường được sinh ra cho hai bố mẹ không mắc bệnh, rơi vào khoảng một phần tư số con của họ, rồi có thể biến mất lại qua nhiều thế hệ trong khi nó du hành bên trong các thể mang. Nó bỏ cách đời, điều mà một tính trạng trội không bao giờ làm.
 
 ::: figure fig:g1-14-autosomal-recessive {fig=g1-14-autosomal-recessive width=1 alt="Một phả hệ qua bốn thế hệ, các hàng ghi I đến IV. Hình vuông là nam, vòng tròn là nữ; một ký hiệu tô đậm là mắc bệnh và một vòng tròn hoặc hình vuông có một chấm nhỏ ở giữa là một thể mang không mắc bệnh. Hàng I: một cặp đôi, cụ chung, cả hai để trống. Hàng II: hai con của họ, một con trai và một con gái, mỗi người là một thể mang và mỗi người cưới một bạn đời không họ hàng đã cưới vào gia đình. Hàng III: một con gái từ gia đình người con trai và một con trai từ gia đình người con gái, cả hai là thể mang; hai người này là anh em họ đời thứ nhất và được nối bằng một đường kép, một cuộc hôn phối giữa người thân. Hàng IV: đứa con duy nhất của họ, một hình vuông tô đậm, mắc bệnh, được đánh dấu là cá thể khởi phát bằng một mũi tên ghi P. Hai allele lặn của đứa con mắc bệnh có thể truy ngược về cặp đôi chung duy nhất ở hàng I."}
-Một tính trạng lặn trên nhiễm sắc thể thường với một cuộc hôn phối giữa người thân. Đứa con mắc bệnh ở hàng IV được sinh ra cho hai thể mang không mắc bệnh. Hãy theo hai allele lặn lên cây: cả hai truy về cặp đôi duy nhất ở hàng I, truyền xuống hai dòng riêng đến hai anh em họ đời thứ nhất rồi hai người ấy cưới nhau. Đường kép ở hàng III đánh dấu cuộc hôn phối giữa người thân đó. Tính trạng rơi vào cả hai giới và bỏ cách các thế hệ mà trong đó nó du hành bên trong các thể mang.
+Một tính trạng lặn trên nhiễm sắc thể thường với một cuộc hôn phối giữa người thân. Đứa con mắc bệnh ở hàng IV được sinh ra cho hai thể mang không mắc bệnh. Hãy theo hai allele lặn lên cây: cả hai truy về cặp đôi duy nhất ở hàng I, truyền xuống hai dòng riêng đến hai anh em họ đời thứ nhất rồi hai người ấy cưới nhau. Một trong hai người ở hàng I cũng phải mang allele này; cả hai được vẽ để trống, vì hồ sơ gia đình không cho thấy đó là người nào. Đường kép ở hàng III đánh dấu cuộc hôn phối giữa người thân đó. Tính trạng rơi vào cả hai giới và bỏ cách các thế hệ mà trong đó nó du hành bên trong các thể mang.
 :::
 
 Khuôn mẫu có ba dấu, cho thấy trong @fig:g1-14-autosomal-recessive. Thứ nhất, tính trạng bỏ cách đời: nó vắng ở một hàng, rồi có ở hàng kế, vì nó đi không thấy được qua các thể mang. Thứ hai, những đứa con mắc bệnh được sinh ra cho bố mẹ không mắc bệnh, mỗi người là một thể mang. Thứ ba, tính trạng rơi vào con trai và con gái như nhau, điều này tách nó khỏi khuôn mẫu lặn liên kết X của @sec:genes-on-the-x. Khi hai bố mẹ mắc bệnh $aa$ có con, mọi đứa con đều là $aa$ và mắc bệnh, nhưng điều này hiếm, vì hai người mắc bệnh hiếm khi gặp và cưới nhau.
