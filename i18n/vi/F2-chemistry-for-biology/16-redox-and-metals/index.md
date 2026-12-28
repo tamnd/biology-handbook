@@ -1,12 +1,12 @@
 ---
 title: Oxi hoá - khử và kim loại
 source: content/F2-chemistry-for-biology/16-redox-and-metals/index.md
-source_hash: 76b0460a
+source_hash: 3b471c32
 translator: agent:f2-ch16
 reviewed_by: ""
 ---
 
-::: figure fig:f2-16-opening-plate {fig=f2-16-opening-plate width=1 alt="Ba cảnh xếp thành một hàng, mỗi cảnh trong một khung, nối với nhau bên dưới bằng một câu hỏi. Bên trái, một thanh sắt với các vảy gỉ màu cam dọc mặt trên, ghi nhãn sắt gỉ trong không khí. Ở giữa, một quả táo cắt làm đôi với một mảng nâu lan ra trên mặt cắt nhạt màu, ghi nhãn một quả táo cắt ra thì hoá nâu. Bên phải, một vòng haem phẳng với một nguyên tử sắt ở tâm và một phân tử oxygen nhỏ gắn ngay phía trên nó, ghi nhãn sắt mang oxygen trong máu. Một dòng dưới cả ba viết chúng có chung điều gì? các electron chuyển từ chất này sang chất khác."}
+::: figure fig:f2-16-opening-plate {fig=f2-16-opening-plate width=1 alt="Ba cảnh xếp thành một hàng, mỗi cảnh trong một khung, nối với nhau bên dưới bằng một câu hỏi. Bên trái, một thanh sắt với các vảy gỉ màu cam dọc mặt trên, ghi nhãn sắt gỉ trong không khí. Ở giữa, một quả táo cắt làm đôi với một mảng nâu lan ra trên mặt cắt nhạt màu, ghi nhãn quả táo cắt ra bị nâu. Bên phải, một vòng haem phẳng với một nguyên tử sắt ở tâm và một phân tử oxygen nhỏ gắn ngay phía trên nó, ghi nhãn sắt mang oxygen trong máu. Một dòng dưới cả ba viết chúng có chung điều gì? các electron chuyển từ chất này sang chất khác."}
 Một thanh sắt đang gỉ, một quả táo cắt ra hoá nâu, và sắt trong máu bạn gắn oxygen. Chúng trông như ba thứ không liên quan. Chúng là một thứ hoá học: ở mỗi cái, các electron chuyển từ chất này sang chất khác. Chương này nói về sự chuyển ấy, và về các kim loại khai thác nó nhiều nhất trong một cơ thể sống.
 :::
 
@@ -43,7 +43,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu trả lời kh
 
 Lối đi qua chương nằm trong @fig:f2-16-chapter-map. Nó bắt đầu từ sự chuyển dời của một electron đơn lẻ, dựng cách ghi sổ giữ dấu nó, gọi tên hai bên trong sự chuyển dời, và chỉ cách cân bằng một phản ứng oxi hoá - khử. Rồi nó đặt một con số cho lực kéo đẩy các electron đi, và kết thúc ở các kim loại của sự sống. Hãy đọc theo thứ tự: mỗi mục dùng mục trước nó.
 
-::: figure fig:f2-16-chapter-map {fig=f2-16-chapter-map width=1 alt="Một lối đi với sáu chặng, từ trái sang phải trên một đường đi lên. Hai nửa câu chuyện, một chất mất electron và một chất nhận. Số oxi hoá, một phép đếm electron trên một nguyên tử. Chất oxi hoá và chất khử, ai cho và ai nhận. Các nửa phản ứng, tách phản ứng ra và cộng các nửa lại. Lực kéo lên electron, sức điện động và dãy điện hoá. Các kim loại của sự sống, sắt của haem và của sự thở. Chặng cuối được vẽ to hơn một chút."}
+::: figure fig:f2-16-chapter-map {fig=f2-16-chapter-map width=1 alt="Một lối đi với sáu chặng, từ trái sang phải. Hai nửa câu chuyện, một chất mất electron và một chất nhận. Số oxi hoá, một phép đếm electron trên một nguyên tử. Chất oxi hoá và chất khử, ai cho và ai nhận. Các nửa phản ứng, tách phản ứng ra và cộng các nửa lại. Lực kéo lên electron, sức điện động và dãy điện hoá. Các kim loại của sự sống, sắt của haem và của sự thở. Chặng cuối được vẽ có màu."}
 Sáu chặng. Đầu tiên, một chuyển dời mà mọi phản ứng oxi hoá - khử đều có chung: một chất mất electron, một chất khác nhận chúng. Rồi số oxi hoá, cách ghi sổ đếm sự chuyển dời. Rồi hai tác nhân, kẻ cho và kẻ nhận. Rồi các nửa phản ứng cân cho sổ sách khớp. Rồi sức điện động và dãy điện hoá, cái nói các electron đi chiều nào và bị kéo mạnh đến đâu. Cuối cùng, các kim loại của sự sống, nơi cả chương này gặp dòng máu.
 :::
 

@@ -34,6 +34,6 @@ def amino_acid(c):
     for i in (0, 1):
         x = (i + 0.5) * PITCH
         c.path([(x - 0.32, -0.8), (x + 0.32, -0.8)], color="accent", width=1.4, arrow="->")
-        c.label((x, -0.83), r"-\,\mathrm{H^+}", pos="below", color="accent")
+        c.label((x, -0.83), r"{-}\mathrm{H^+}", pos="below", color="accent")
     c.arrow((-0.67, -1.12), (2 * PITCH + 0.67, -1.12), width=1.2)
     c.text((PITCH, -1.15), "raising the pH removes protons", pos="below")

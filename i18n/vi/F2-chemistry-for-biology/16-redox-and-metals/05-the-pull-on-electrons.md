@@ -1,7 +1,7 @@
 ---
 title: Lực kéo lên electron
 source: content/F2-chemistry-for-biology/16-redox-and-metals/05-the-pull-on-electrons.md
-source_hash: 20b6e23d
+source_hash: d57b676b
 translator: agent:f2-ch16
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Thả zinc vào copper sulphate và zinc tan ra trong khi copper kết lên. Th�
 
 Khi hai nửa phản ứng gặp nhau, nửa có thế cao hơn lấy các electron, và nửa có thế thấp hơn nhường chúng đi. Đó là quy tắc quyết định hướng. @fig:f2-16-electrochemical-series bày ra chiếc thang.
 
-::: figure fig:f2-16-electrochemical-series {fig=f2-16-electrochemical-series width=0.82 alt="Một thang dọc các thế điện cực chuẩn tính bằng vôn, các chất oxi hoá mạnh ở trên cùng, các chất khử mạnh ở dưới cùng. Từ trên xuống: fluorine thành fluoride ở cộng 2,87 vôn, oxygen thành nước ở cộng 1,23, sắt ba thành sắt hai ở cộng 0,77, copper hai thành copper ở cộng 0,34, ion hydrogen thành hydrogen ở không, sắt hai thành sắt ở âm 0,44, zinc hai thành zinc ở âm 0,76, ion lithium thành lithium ở âm 3,04. Một mũi tên dọc bên trái ghi nhãn lực kéo lên electron mạnh hơn, chất oxi hoá tốt hơn; một mũi tên dọc bên phải ghi nhãn nhường electron đi, chất khử tốt hơn."}
+::: figure fig:f2-16-electrochemical-series {fig=f2-16-electrochemical-series width=0.82 alt="Một thang dọc các thế điện cực chuẩn tính bằng vôn, các chất oxi hoá mạnh ở trên cùng, các chất khử mạnh ở dưới cùng. Từ trên xuống: fluorine thành fluoride ở cộng 2,87 vôn, oxygen thành nước ở cộng 1,23, sắt ba thành sắt hai ở cộng 0,77, copper hai thành copper ở cộng 0,34, ion hydrogen thành hydrogen ở không, sắt hai thành sắt ở âm 0,44, zinc hai thành zinc ở âm 0,76, ion lithium thành lithium ở âm 3,04. Một mũi tên chỉ lên ở bên trái ghi nhãn kéo electron mạnh hơn, chất oxi hoá tốt hơn; một mũi tên chỉ xuống ở bên phải ghi nhãn nhường electron đi, chất khử tốt hơn."}
 Dãy điện hoá, một chiếc thang của lực kéo. Gần trên cùng là các kẻ tham electron, các chất oxi hoá mạnh: fluorine và oxygen. Gần dưới cùng là các kẻ cho electron sẵn sàng, các chất khử mạnh: lithium và zinc. Zinc, thấp hơn copper, cho các electron của nó cho ion copper, nên zinc tan ra và copper kết lên. Copper, cao hơn zinc, sẽ không cho electron cho một ion zinc, nên chiều ngược không làm gì. Thế được đo so với nửa phản ứng hydrogen, đặt ở không theo thoả thuận.
 :::
 

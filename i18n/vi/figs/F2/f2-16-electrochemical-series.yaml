@@ -1,11 +1,10 @@
 # F2, Chương 16, fig:electrochemical-series. Dãy điện hoá: thế điện cực chuẩn của vài cặp.
-"fluorine": "fluorine"
-"iron, in haem": "sắt, trong haem"
-"copper": "copper"
-"the reference, zero": "tham chiếu, không"
-"iron metal": "sắt kim loại"
-"zinc": "zinc"
-"lithium": "lithium"
-"stronger": "mạnh hơn"
-"oxidising": "oxi hoá"
-"reducing": "khử"
+'fluorine': 'fluorine'
+'oxygen': 'oxygen'
+'iron': 'sắt'
+'copper': 'copper'
+'hydrogen': 'hydrogen'
+'zinc': 'zinc'
+'lithium': 'lithium'
+'stronger pull\\on electrons,\\better\\oxidising\\agent': 'kéo electron\\mạnh hơn,\\chất oxi hoá\\tốt hơn'
+'gives\\electrons up,\\better\\reducing\\agent': 'nhường\\electron đi,\\chất khử\\tốt hơn'

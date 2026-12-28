@@ -1,7 +1,7 @@
 ---
 title: Tách phản ứng ra
 source: content/F2-chemistry-for-biology/16-redox-and-metals/04-splitting-the-reaction.md
-source_hash: 46ce93e9
+source_hash: 6138287b
 translator: agent:f2-ch16
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $$ \mathrm{Zn} + \mathrm{Cu^{2+}} \longrightarrow \mathrm{Zn^{2+}} + \mathrm{Cu}
 
 Điều này trả lời dự đoán thứ nhất từ đầu chương. Lớp màng nâu đỏ trên chiếc đinh sắt trong copper sulphate không phải sơn và không dính vào. Sắt đã cho electron cho các ion copper, đúng như zinc đã làm ở đây, nên sắt tan dần trong khi kim loại copper tươi dựng lên trên bề mặt của nó. Không có copper nào băng qua dưới dạng copper; các electron băng qua, và các ion copper vốn đã có trong dung dịch trở thành kim loại nơi chúng gặp sắt. @fig:f2-16-half-reactions vẽ sự tách và sự cộng.
 
-::: figure fig:f2-16-half-reactions {fig=f2-16-half-reactions width=0.9 alt="Hai ô xếp chồng. Ô trên, ghi nhãn sự oxi hoá, chỉ kim loại zinc biến thành một ion zinc và nhả hai electron ra bên phải. Ô dưới, ghi nhãn sự khử, chỉ một ion copper nhận vào hai electron từ bên trái và trở thành kim loại copper. Một cặp mũi tên mang hai electron từ ô trên xuống ô dưới. Bên dưới, hai dòng được cộng lại và các electron triệt tiêu, còn lại zinc cộng ion copper cho ra ion zinc cộng copper."}
+::: figure fig:f2-16-half-reactions {fig=f2-16-half-reactions width=0.9 alt="Hai ô xếp chồng, ô dưới lệch sang phải. Ô trên, ghi nhãn sự oxi hoá, chỉ kim loại zinc biến thành một ion zinc và nhả hai electron ra bên phải. Ô dưới, ghi nhãn sự khử, chỉ một ion copper nhận vào hai electron từ bên trái và trở thành kim loại copper. Một cặp mũi tên mang hai electron từ ô trên xuống ô dưới. Bên dưới, hai dòng được cộng lại và các electron triệt tiêu, còn lại zinc cộng ion copper cho ra ion zinc cộng copper."}
 Phản ứng tách làm hai và ghép lại với nhau. Dòng trên cho đi hai electron; dòng dưới nhận đúng hai electron ấy vào. Các electron rời một nửa là các electron tới nửa kia, nên trong phép cộng chúng triệt tiêu và không còn electron tự do nào thừa lại. Cân các electron theo cách này là cách một nhà hoá học kiểm một phương trình oxi hoá - khử là đúng.
 :::
 

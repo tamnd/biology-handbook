@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.38pt" height="155.38pt" viewBox="0 0 300.38 155.38">
 <!-- figure f2-14-amino-acid from figs/F2/f2-14-amino-acid.py, function amino_acid; fig:f2-14-amino-acid -->
-<metadata id="m3-figure">{"name": "f2-14-amino-acid", "source": "figs/F2/f2-14-amino-acid.py", "function": "amino_acid", "labels": ["fig:f2-14-amino-acid"], "sha256": "e52d931b1c426ce5fe8f183e22643ec3a0cc0ed3248ae60cf845b65d1135d99b", "sidecar": "bbe0cdae5fd85560359f45280b6a9892f087d80d9095308dc4d1bc38680106a8", "alt": "An amino acid drawn three ways across a pH scale. On the acidic left, the molecule has a neutral COOH group and a positively charged NH3 plus group. In the middle, at the pH of a cell, it is a zwitterion with a negative COO minus group and a positive NH3 plus group, giving no net charge. On the basic right, it has a negative COO minus group and a neutral NH2 group. Arrows show that raising the pH removes protons, moving the molecule from left to right."}</metadata>
+<metadata id="m3-figure">{"name": "f2-14-amino-acid", "source": "figs/F2/f2-14-amino-acid.py", "function": "amino_acid", "labels": ["fig:f2-14-amino-acid"], "sha256": "a5a5f2cab90f37fae21e8a271a8fb795a5cb5c78e0ef78425fd746fa11686309", "sidecar": "bbe0cdae5fd85560359f45280b6a9892f087d80d9095308dc4d1bc38680106a8", "alt": "An amino acid drawn three ways across a pH scale. On the acidic left, the molecule has a neutral COOH group and a positively charged NH3 plus group. In the middle, at the pH of a cell, it is a zwitterion with a negative COO minus group and a positive NH3 plus group, giving no net charge. On the basic right, it has a negative COO minus group and a neutral NH2 group. Arrows show that raising the pH removes protons, moving the molecule from left to right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -364,22 +364,22 @@
 <use xlink:href="#glyph-3-1" x="277.528" y="108.405"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-3-3" x="90.665" y="127.05"/>
+<use xlink:href="#glyph-3-3" x="91.409" y="127.05"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-5" x="97.94" y="127.05"/>
+<use xlink:href="#glyph-0-5" x="97.196" y="127.05"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-0" x="104.46" y="123.701"/>
+<use xlink:href="#glyph-2-0" x="103.716" y="123.701"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-3-3" x="190.981" y="127.05"/>
+<use xlink:href="#glyph-3-3" x="191.725" y="127.05"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-5" x="198.257" y="127.05"/>
+<use xlink:href="#glyph-0-5" x="197.512" y="127.05"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-0" x="204.776" y="123.701"/>
+<use xlink:href="#glyph-2-0" x="204.032" y="123.701"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-11" x="102.483" y="149.166"/>
