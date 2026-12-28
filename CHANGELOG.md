@@ -43,6 +43,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - Two symbols enter the registry for Volume F4: the effect size and the chance of a missed effect, one minus the power.
 - Chapter 16 of Volume F4 Experiments and Statistics, in English and Vietnamese, with its figures. Chapter 16, "The honest report", teaches that a plan written before you look keeps the false-alarm rate at the line you chose, how the garden of forking paths and a story told as a prediction empty a p value of its meaning, why a report gives the effect with its interval, and how open data and the registered report let another team check the work. It closes the volume.
 - Four F4 concepts now have their home in a section of Volume F4 Chapter 16: preregistration in Section 1, p-hacking in Section 2, harking in Section 3, and reproducibility in Section 5. The concept preregistration, promised earlier for Volume F16, takes its home here. The Vietnamese edition renders them as "đăng kí trước", "p-hacking", "HARKing" and "khả năng tái lập".
+- Five Lean boxes in Volume F4 Experiments and Statistics, in English and Vietnamese, with four new propositions and their proofs: the variance of a mean of alike looks in Chapter 4 (`prop:f4-04-alike-looks`), the variance of a mean of independent measurements in Chapter 8 (`prop:f4-08-variance-of-mean`), the false alarms of a permutation test in Chapter 10 (`prop:f4-10-false-alarms`), and chi-square with two groups in Chapter 12 (`prop:f4-12-two-groups`). The fifth box stands beside the definition of the permutation test in Chapter 9.
 
 ### Changed
 
@@ -50,6 +51,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ### Fixed
 
+- Chapter 10 of Volume F4 said that the rate of type I errors is the significance level. The level is the ceiling on that rate, and in a small study the rate can be lower. The definition, the summary and the solutions now say so, in both languages.
 - Chapter 13 of Volume F4, "Many groups", now shows its three missing figures in English and Vietnamese: the climb of the false-alarm chance, the spread between and within groups, and the F distribution for 3 and 16 degrees of freedom. The text now puts the hump of that F distribution near 0.3; it said a little below one.
 - Five old long dashes in the sources of Volumes F2 and F3 are gone, so the dash check of `scripts/ci.sh` passes again.
 - Two DNA figures of Chapter 5 of Volume F2, "Weak forces", now show the double helix. It was drawn about a thousand times too small, so the opening plate and the figure of entry 1BNA had an empty space in its place.

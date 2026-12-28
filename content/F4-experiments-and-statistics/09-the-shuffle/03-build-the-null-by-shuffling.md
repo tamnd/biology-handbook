@@ -38,6 +38,9 @@ Building this list by shuffling the labels is the whole method, and it has a nam
 A permutation test compares two or more groups by shuffling the group labels across the pooled measurements. For each shuffle it works out a chosen test statistic, which builds the null distribution of that statistic, and it reads the real result against that distribution to give the p value. It rests on the labels being arbitrary under the claim that the treatment did nothing, and it assumes no named shape for the statistic.
 :::
 
+::: lean def:f4-09-permutation-test
+:::
+
 ::: check chk:f4-09-mirror
 The tally shows one deal giving a difference of plus nine and one deal giving minus nine. Name the two deals, in terms of which three roots are treated, and say in one sentence why every deal in the list is paired with a mirror deal of the opposite sign.
 :::

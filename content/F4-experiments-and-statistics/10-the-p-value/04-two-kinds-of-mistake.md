@@ -10,11 +10,26 @@ Lay the truth against your decision and the two mistakes fall out of the grid. T
 The truth against your decision. The two shaded boxes are the two mistakes: a false alarm when you call a dead treatment significant, and a missed effect when you call a live treatment not significant. A tighter line makes false alarms rarer and missed effects more common; a looser line does the reverse.
 :::
 
-The false alarm has a name and a known rate.
+The false alarm has a name and a known ceiling.
 
 ::: definition def:f4-10-type-i-error (Type I error)
-A **type I error** is a false alarm: you call a result significant when the treatment does nothing. Its rate is the significance level $\alpha$ you chose. With $\alpha = 0.05$, if the treatment does nothing, 1 test in 20 will cross the line by chance and raise a false alarm. The level is both the line you draw and the rate of this mistake you accept.
+A **type I error** is a false alarm: you call a result significant when the treatment does nothing. The significance level $\alpha$ you chose is the ceiling on its rate. With $\alpha = 0.05$, if the treatment does nothing, at most about 1 test in 20 will cross the line by chance and raise a false alarm. The level is both the line you draw and the highest rate of this mistake you accept.
 :::
+
+For the permutation test of Chapter 9 you can prove that the line holds. The proof needs no named shape for the data. It needs only that the labels are arbitrary when the treatment does nothing.
+
+::: proposition prop:f4-10-false-alarms (The false alarms of a permutation test)
+Let the treatment do nothing, so that a shuffle of the labels does not change the chances of the measurements. Work out the permutation p value from all shuffles, and call a result significant when its p value is at most $\alpha$. Then the chance of a false alarm is at most $\alpha$.
+:::
+
+::: proof
+Fix the pooled measurements and let $N$ be the number of shuffles. Give each shuffle a rank: the number of shuffles whose statistic is at least as large as its own. The p value of a shuffle is its rank divided by $N$. Look at the shuffles with a rank of at most $\alpha N$, and take one with the smallest statistic among them. Its rank counts all of them, ties included, so there are at most $\alpha N$ of them. So at most a share $\alpha$ of the shuffles fall on the significant side of the line. The treatment does nothing, so your real result is as likely to be any one of the shuffles as any other. So its chance to be on that side is at most $\alpha$, whatever the pooled measurements were.
+:::
+
+::: lean prop:f4-10-false-alarms
+:::
+
+The words "at most" matter in a small study. Three roots against three give 20 deals, so a two-sided p value there cannot fall below 2 in 20, or 0.10. At the line of 0.05 that test raises no false alarm, but it can find no effect either.
 
 The missed effect has a name too, and a rate you can shape but not read off a single number.
 

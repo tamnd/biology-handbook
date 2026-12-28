@@ -1,7 +1,7 @@
 ---
 title: So với một tỉ lệ kì vọng
 source: content/F4-experiments-and-statistics/12-counts/02-against-an-expected-share.md
-source_hash: 70bd5e51
+source_hash: e6c3f314
 translator: agent:f4-ch12
 reviewed_by: ""
 ---
@@ -33,6 +33,22 @@ Số đếm quan sát bên cạnh số đếm kì vọng, từng nhóm một. Th
 :::
 
 Để biến $\chi^2$ thành một giá trị p bạn cần thêm một con số, bậc tự do. Với một kiểm định mức độ phù hợp, bậc tự do là số nhóm trừ một. Trừ một có mặt vì các số đếm phải cộng về một tổng cố định: một khi bạn biết số đếm ở mọi nhóm trừ nhóm cuối, nhóm cuối bị ép. Với hai nhóm, tím và trắng, có một bậc tự do. Bậc tự do định đọc giá trị p từ đường cong khi bình phương nào, như cỡ mẫu đã định đọc đường cong nào ở các chương trước.
+
+Với hai nhóm, thống kê đến từ một số đếm, vì số đếm kia bị ép. Điều đó cho nó một cách đọc thứ hai, như một khoảng cách bạn đã biết. Trong phát biểu sau $p$ là tỉ lệ kì vọng của nhóm thứ nhất, không phải một giá trị p.
+
+::: proposition prop:f4-12-two-groups (Khi bình phương với hai nhóm)
+Xếp $n$ đơn vị vào hai nhóm với các tỉ lệ kì vọng $p$ và $1 - p$, trong đó $0 < p < 1$, và cho $k$ đơn vị rơi vào nhóm thứ nhất. Khi đó
+$$ \chi^2 = \left(\frac{k - np}{\sqrt{np(1-p)}}\right)^2. $$
+:::
+
+::: proof
+Khoảng chênh ở nhóm thứ nhất là $k - np$. Nhóm thứ hai có số đếm quan sát $n - k$ và số đếm kì vọng $n(1-p)$, nên khoảng chênh của nó là $-(k - np)$, với cùng bình phương. Vậy $\chi^2 = (k - np)^2 \left(\frac{1}{np} + \frac{1}{n(1-p)}\right)$. Hai phân số cộng lại thành $\frac{1}{np(1-p)}$, vì $(1 - p) + p = 1$.
+:::
+
+::: lean prop:f4-12-two-groups
+:::
+
+Cái căn ở mẫu số là độ lệch chuẩn của số đếm khi các đơn vị độc lập và quy tắc đúng. Vậy với hai nhóm, $\chi^2$ là bình phương của số độ lệch chuẩn mà số đếm nằm cách kì vọng của nó.
 
 ::: example ex:f4-12-pea-fit (Một phép lai khớp với tỉ lệ)
 Một phép lai 160 cây đậu cho 118 tím và 42 trắng, so với quy tắc ba trên một dự đoán 120 tím và 40 trắng. Thống kê khi bình phương là

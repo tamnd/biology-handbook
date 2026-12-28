@@ -1,7 +1,7 @@
 ---
 title: Vì sao nó đánh lừa bạn
 source: content/F4-experiments-and-statistics/04-the-unit/04-why-it-fools-you.md
-source_hash: 530c7386
+source_hash: 8f329ba7
 translator: agent:f4-ch04
 reviewed_by: ""
 ---
@@ -12,7 +12,17 @@ Hãy đặt một con số lên cái giống nhau. Gọi r là tương quan bên
 
 Độ tản của một trung bình tùy vào r. Nếu bạn lấy trung bình m lần nhìn từ một đơn vị, phương sai của trung bình ấy không phải cái $\sigma^2/m$ gọn gàng bạn sẽ có từ m lần rút độc lập. Nó mang một thừa số thêm:
 
+::: proposition prop:f4-04-alike-looks (Phương sai của trung bình các lần nhìn giống nhau)
+Lấy trung bình $m$ lần nhìn vào một đơn vị. Cho mỗi lần nhìn có phương sai $\sigma^2$, và cho hai lần nhìn khác nhau bất kì có tương quan $r$. Khi đó
 $$ \operatorname{Var}(\bar{x}) = \frac{\sigma^2}{m}\,\bigl(1 + (m-1)\,r\bigr). $$
+:::
+
+::: proof
+Phương sai của một tổng là tổng các hiệp phương sai trên mọi cặp lần nhìn có thứ tự. Mỗi cặp trong $m$ cặp gồm một lần nhìn với chính nó cho $\sigma^2$. Mỗi cặp trong $m(m-1)$ cặp còn lại cho $r\sigma^2$. Vậy tổng các lần nhìn có phương sai $m\sigma^2\bigl(1 + (m-1)r\bigr)$. Trung bình là tổng này chia cho $m$, và phép chia đó chia phương sai cho $m^2$.
+:::
+
+::: lean prop:f4-04-alike-looks
+:::
 
 Hãy đọc thừa số $1 + (m-1)r$. Khi r bằng 0 nó bằng 1, và phương sai giảm như $1/m$, phần thưởng trung thực cho m lần nhìn độc lập. Khi r trên 0 thừa số lớn hơn 1, nên phương sai giảm chậm hơn, và cái lợi từ mỗi lần nhìn thêm nhạt đi. Khi r bằng 1 thừa số là m, vốn triệt tiêu $1/m$ hẳn, nên một trăm lần nhìn đáng một. Thừa số này là vì sao tế bào thêm sớm ngừng giúp ích, và vì sao phép đếm gộp nói dối: phép thử cho nghiên cứu gộp dùng $\sigma^2/300$, độ tản trung thực lớn hơn theo thừa số, và khoảng cách giữa chúng là sự chắc chắn giả.
 
