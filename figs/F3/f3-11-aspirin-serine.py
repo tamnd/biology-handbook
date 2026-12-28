@@ -22,7 +22,7 @@ def aspirin_serine(c):
     enzyme(c, 1.6, -0.75, 2.35, 1.05, 1.85, 0.05, 0.85)
     s = Mol(c, (1.99, 0.36), "C1 0,0; O:HO C1 180", b=0.27, width=1.2, base="ink")
     q = s.lone("O", 120, color="accent")
-    push(c, q + (-0.03, 0.03), m["C"] + (0.1, 0.03), bend=0.1)
+    push(c, q + (-0.03, 0.03), m["C"] + (0.1, 0.03), bend=-0.08)
     push(c, m.mid("C", "O1", 0.5) + (-0.05, 0), m["O1"] + (-0.1, -0.02), bend=0.1)
     c.text((2.07, 0.16), "Ser", pos="center")
     c.text((0.65, -0.68), "aspirin", pos="center")

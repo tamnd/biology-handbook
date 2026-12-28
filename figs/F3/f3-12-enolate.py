@@ -33,7 +33,7 @@ def enolate(c):
     )
     q = m.lone("C2", 100, color="accent")
     c.label(m["C2"] + (-0.14, 0.13), "-", pos="center", color="accent")
-    push(c, q + (0.03, 0.05), m.mid("C2", "C1", 0.55) + (-0.02, 0.05), bend=-0.1)
+    push(c, q + (0.02, 0.05), m.mid("C2", "C1", 0.55) + (-0.02, 0.05), bend=0.1)
     push(c, m.mid("C1", "O1", 0.5) + (0.05, 0), m["O1"] + (0.11, -0.02), bend=-0.14)
     c.arrow((2.25, 0.05), (2.8, 0.05), both=True, width=1.1)
     m = Mol(
