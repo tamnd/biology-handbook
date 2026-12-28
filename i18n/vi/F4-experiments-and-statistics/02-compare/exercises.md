@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-experiments-and-statistics/02-compare/exercises.md
-source_hash: 66857284
+source_hash: e32a2274
 translator: agent:f4-ch02
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Một phòng thí nghiệm báo rằng một dịch chiết cây đã không di�
 ::: exercise exr:f4-02-lind-read {level=2 kind=data}
 Hãy dùng bảng về thử nghiệm của Lind trong @fig:f4-02-lind-table.
 
-1. Cặp nào hồi phục, và cặp nào tệ hơn?
+1. Cặp nào hồi phục, và cặp nào khá thứ nhì?
 2. Mười người không dùng cam chanh đóng vai đối chứng cho hai người dùng cam chanh. Hãy nêu một thứ mà cả mười hai người chung mà đối chứng này giữ như nhau.
 3. Mỗi thứ chữa dựa trên hai người. Hãy nói vì sao điều này làm khó chắc rằng cặp cam chanh không hồi phục nhờ may rủi, và nêu chương sau đương đầu mối lo này.
 :::

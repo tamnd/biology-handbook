@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.73pt" height="207.28pt" viewBox="0 0 325.73 207.28">
 <!-- figure f4-14-least-squares from figs/F4/f4-14-least-squares.py, function least_squares; fig:f4-14-least-squares -->
-<metadata id="m3-figure">{"name": "f4-14-least-squares", "source": "figs/F4/f4-14-least-squares.py", "function": "least_squares", "labels": ["fig:f4-14-least-squares"], "sha256": "4b8ff3b033a75d87c36149033c8edb7c811fec6ee1a4f164c7b00dd72d77aaf6", "alt": "A scatter plot of the five cricket points on axes of chirps against temperature, with the fitted straight line drawn through them. The point at fourteen degrees lies on the line. From each of the other four a short vertical bar runs to the line, one chirp long, marking the gap between the counted chirp rate and the rate the line predicts. Two of the points sit above the line and two sit below it, the mark of a line that fits. The line rises by two chirps for each degree."}</metadata>
+<metadata id="m3-figure">{"name": "f4-14-least-squares", "source": "figs/F4/f4-14-least-squares.py", "function": "least_squares", "labels": ["fig:f4-14-least-squares"], "sha256": "3deb7f82c3dfa7aeefa4d2e3ad2c20122a7904757f76328ce69b0780aca550a9", "alt": "A scatter plot of the five cricket points on axes of chirps against temperature, with the fitted straight line drawn through them. The point at fourteen degrees lies on the line. From each of the other four a short vertical bar runs to the line, one chirp long, marking the gap between the counted chirp rate and the rate the line predicts. Two of the points sit above the line and two sit below it, the mark of a line that fits. The line rises by two chirps for each degree."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -92,11 +92,11 @@
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="1.295" stroke="#a1381b" stroke-miterlimit="10" d="M 32.29 -193.41 L 258.04 -16.95 " transform="matrix(0.997, 0, 0, -0.997, -6.33, 1.151)"/>
 </g>
-<path fill="none" stroke-width="0.797" stroke="#4b5563" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 69.9 -164.01 L 69.9 -164.01 " transform="matrix(0.997, 0, 0, -0.997, -6.33, 1.151)"/>
-<path fill="none" stroke-width="0.797" stroke="#4b5563" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 107.52 -127.25 L 107.52 -134.59 " transform="matrix(0.997, 0, 0, -0.997, -6.33, 1.151)"/>
-<path fill="none" stroke-width="0.797" stroke="#4b5563" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 145.16 -112.54 L 145.16 -105.19 " transform="matrix(0.997, 0, 0, -0.997, -6.33, 1.151)"/>
-<path fill="none" stroke-width="0.797" stroke="#4b5563" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 182.78 -83.14 L 182.78 -75.77 " transform="matrix(0.997, 0, 0, -0.997, -6.33, 1.151)"/>
-<path fill="none" stroke-width="0.797" stroke="#4b5563" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 220.43 -39 L 220.43 -46.38 " transform="matrix(0.997, 0, 0, -0.997, -6.33, 1.151)"/>
+<path fill="none" stroke-width="1.096" stroke="#4b5563" stroke-miterlimit="10" d="M 69.9 -164.01 L 69.9 -164.01 " transform="matrix(0.997, 0, 0, -0.997, -6.33, 1.151)"/>
+<path fill="none" stroke-width="1.096" stroke="#4b5563" stroke-miterlimit="10" d="M 107.52 -127.25 L 107.52 -134.59 " transform="matrix(0.997, 0, 0, -0.997, -6.33, 1.151)"/>
+<path fill="none" stroke-width="1.096" stroke="#4b5563" stroke-miterlimit="10" d="M 145.16 -112.54 L 145.16 -105.19 " transform="matrix(0.997, 0, 0, -0.997, -6.33, 1.151)"/>
+<path fill="none" stroke-width="1.096" stroke="#4b5563" stroke-miterlimit="10" d="M 182.78 -83.14 L 182.78 -75.77 " transform="matrix(0.997, 0, 0, -0.997, -6.33, 1.151)"/>
+<path fill="none" stroke-width="1.096" stroke="#4b5563" stroke-miterlimit="10" d="M 220.43 -39 L 220.43 -46.38 " transform="matrix(0.997, 0, 0, -0.997, -6.33, 1.151)"/>
 <path fill="#1f2328" d="M 65.12 164.6 C 65.12 163.61 64.32 162.81 63.33 162.81 C 62.34 162.81 61.54 163.61 61.54 164.6 C 61.54 165.59 62.34 166.38 63.33 166.38 C 64.32 166.38 65.12 165.59 65.12 164.6 Z M 65.12 164.6 "/>
 <path fill="#1f2328" d="M 102.61 127.96 C 102.61 126.97 101.8 126.17 100.82 126.17 C 99.83 126.17 99.03 126.97 99.03 127.96 C 99.03 128.95 99.83 129.75 100.82 129.75 C 101.8 129.75 102.61 128.95 102.61 127.96 Z M 102.61 127.96 "/>
 <path fill="#1f2328" d="M 140.12 113.3 C 140.12 112.31 139.32 111.51 138.33 111.51 C 137.34 111.51 136.54 112.31 136.54 113.3 C 136.54 114.29 137.34 115.09 138.33 115.09 C 139.32 115.09 140.12 114.29 140.12 113.3 Z M 140.12 113.3 "/>

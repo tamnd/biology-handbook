@@ -10,7 +10,7 @@ title: Summary
 
 @fig:f4-06-summary puts the chapter on one picture.
 
-::: figure fig:f4-06-summary {fig=f4-06-summary width=0.9 alt="A single picture of the habit of looking first. On the left a plain bar with an error bar is crossed through, marked not enough on its own. An arrow points right to the same data drawn two better ways: a column of every point, and beside it a box plot whose box is the middle half, whose inside line is the median, and whose whiskers reach the far values. A banner across the top reads look at the data before any test. A note below reads every point, then the median and the spread."}
+::: figure fig:f4-06-summary {fig=f4-06-summary width=0.9 alt="A single picture of the habit of looking first. On the left a plain bar with an error bar is crossed out by two strokes, marked bar, not enough. An arrow points right to the same data drawn two better ways: a column of every point, and beside it a box plot whose box is marked the middle half, whose inside line is marked the median, and whose whiskers reach the smallest and largest values. A line across the top reads look at the data before any test. A note below reads every point, then the median and the spread."}
 The chapter in one picture. Cover the labels and say why the bar on its own is not enough, what the column of points shows that the bar hides, and what each part of the box plot stands for.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Bạn chắc đến đâu
 source: content/F4-experiments-and-statistics/08-how-sure-are-you/index.md
-source_hash: 16e3bffd
+source_hash: 31233597
 translator: agent:f4-ch08
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Trả lời năm câu này trước. Nếu một câu trả lời không đến,
 
 Lối đi qua chương ở @fig:f4-08-chapter-map. Chặng đầu vạch ranh giới giữa hai độ tản. Hai chặng sau dựng sai số chuẩn và khoảng tin cậy. Chặng thứ tư nói khoảng nghĩa là gì, và chặng cuối đặt ra quy tắc cho thanh sai số.
 
-::: figure fig:f4-08-chapter-map {fig=f4-08-chapter-map width=0.9 alt="Một lối đi với năm chặng, từ trái sang phải, mỗi chặng có một con số và một biểu tượng nhỏ. Một, hai kiểu độ tản, một đường cong rộng bên cạnh một đường cong hẹp. Hai, sai số chuẩn, một đường cong hẹp nhỏ lại khi một chồng mẫu lớn lên. Ba, khoảng tin cậy, một trung bình với một dấu ngoặc mỗi bên. Bốn, khoảng nghĩa là gì, một hàng dấu ngoặc với một cái trượt vạch trung bình thật. Năm, mọi thanh sai số nói nó là gì, một thanh với một nhãn ghi SE. Chặng đầu tách hai độ tản, hai chặng sau dựng các công cụ, và hai chặng cuối phòng việc đọc sai chúng."}
+::: figure fig:f4-08-chapter-map {fig=f4-08-chapter-map width=0.9 alt="Một lối đi với năm chặng, từ trái sang phải, mỗi chặng có một con số và một biểu tượng nhỏ. Một, hai kiểu độ tản, một đường cong rộng bên cạnh một đường cong hẹp. Hai, sai số chuẩn, một đường cong hẹp dần khi một chồng mẫu lớn lên. Ba, khoảng tin cậy, một trung bình với một dấu ngoặc mỗi bên. Bốn, khoảng nghĩa là gì, một hàng dấu ngoặc với một cái trượt vạch trung bình thật. Năm, mọi thanh sai số nói nó là gì, một thanh với một nhãn ghi SE. Chặng đầu tách hai độ tản, hai chặng sau dựng các công cụ, và hai chặng cuối phòng việc đọc sai chúng."}
 Năm chặng, theo thứ tự bạn gặp. Bạn tách hai độ tản ở @sec:two-kinds-of-spread, dựng sai số chuẩn ở @sec:the-standard-error, dựng khoảng tin cậy ở @sec:the-confidence-interval, đọc nghĩa của nó ở @sec:what-the-interval-means, và gặp quy tắc cho thanh sai số ở @sec:every-error-bar-says-what-it-is.
 :::
 

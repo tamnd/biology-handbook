@@ -1,5 +1,7 @@
 """Helpers shared by the figures of F4, Chapter 12, "Counts"."""
 
+import math
+
 from bhb.figlib import tint
 
 CODE = "F4"
@@ -11,15 +13,6 @@ def w(frac: float) -> float:
     """The print width in inches for a figure block of `width=frac`, a little under the block so the labels keep
     their size (F007)."""
     return round(frac * TEXT_BLOCK - 0.06, 2)
-
-
-def dots(c, x0, y0, cols, total, n_filled, dx=0.26, dy=0.26, color="ink"):
-    """A grid of `total` dots, filled for the first `n_filled` and hollow after, laid left to right and bottom to
-    top in rows of `cols`. The bottom-left dot sits at (x0, y0)."""
-    for k in range(total):
-        row = k // cols
-        col = k % cols
-        c.point((x0 + col * dx, y0 + row * dy), r=1.7, color=color, hollow=(k >= n_filled))
 
 
 def vbar(c, x, ybase, height, half, color="ink", fill=None):
@@ -36,3 +29,13 @@ def cell(c, x0, y0, x1, y1, text, color="ink", fill=None, size="footnotesize"):
 def shade(level=0.9):
     """A pale ink fill for a panel background."""
     return tint("ink", level)
+
+
+def chi2_pdf(x):
+    """The density of the chi-square distribution with one degree of freedom, for x > 0."""
+    return math.exp(-x / 2) / math.sqrt(2 * math.pi * x)
+
+
+def chi2_tail(x):
+    """The area under the chi-square curve with one degree of freedom to the right of x: the p value."""
+    return math.erfc(math.sqrt(x / 2))

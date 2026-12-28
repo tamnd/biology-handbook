@@ -11,8 +11,8 @@ ALT = ("A tree branches from a single root on the left, headed your data, into m
        " branches are labelled mean or median. At the next, keep or drop the outlier. At the next, all animals or"
        " split by sex. At the next, raw value or change from start. The branches multiply to sixteen endpoints on the"
        " right, each a small circle. Fifteen of the circles are open and marked not significant, and one, reached by a"
-       " particular set of choices, is filled, ringed and marked significant. A label beside it reads the path"
-       " you would report. A note reads walk enough paths and one crosses the line by chance.")
+       " particular set of choices drawn in the accent, is filled, ringed and marked significant. A label beside it"
+       " reads the path you would report. A note reads walk enough paths and one crosses the line by chance.")
 
 XS = [1.0, 2.9, 4.8, 6.7, 8.6]
 NLEAF = 16
@@ -47,13 +47,16 @@ def forking_paths(c):
             for child in (2 * j, 2 * j + 1):
                 c.segment((x0, y0), (x1, node_y(level + 1, child)), color="muted", width=0.7)
 
+    path = [(XS[level], node_y(level, SIG // 2 ** (4 - level))) for level in range(5)]
+    c.path(path, color="accent", width=1.3)                                  # the path that gets reported
+
     for i in range(NLEAF):
         y = leaf_y(i)
         if i == SIG:
-            c.circle((XS[4], y), 0.16, color="accent", width=1.0)
+            c.circle((XS[4], y), 0.16, color="accent", width=1.0, fill="white")
             c.point((XS[4], y), r=2.2, color="accent")
         else:
-            c.circle((XS[4], y), 0.08, width=0.9)
+            c.circle((XS[4], y), 0.08, width=0.9, fill="white")
 
     c.point((XS[0], node_y(0, 0)), r=2.2, color="ink")
     c.text((XS[0] - 0.15, node_y(0, 0) + 0.22), "your", pos="left", size=SZ)

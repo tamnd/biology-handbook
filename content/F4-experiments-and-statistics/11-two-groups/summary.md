@@ -10,7 +10,7 @@ title: Summary
 
 @fig:f4-11-summary puts the chapter on one picture.
 
-::: figure fig:f4-11-summary {fig=f4-11-summary width=0.9 alt="A single picture of the t test. In the centre a large fraction: the top labelled signal, the gap between two means, drawn as two short lines a gap apart; the bottom labelled noise, the spread within the groups, drawn as a band; and an equals sign leading to a pure number t. To the right of the fraction a small t curve with its fatter tails marked, the place you read t against. Along the bottom a strip shows the paired idea: two columns joined pair by pair collapse into one tight column of differences above a zero line. A banner reads gap over spread, read against the t curve."}
+::: figure fig:f4-11-summary {fig=f4-11-summary width=0.9 alt="A single picture of the t test. At the top left a large fraction: the top labelled signal, the gap between two means, drawn as two short lines a gap apart; the bottom labelled noise, the spread within the groups, drawn as a band; and an equals sign leading to a pure number t. To the right of the fraction a small t curve with its fatter tails marked, the place you read t against. Along the bottom a strip shows the paired idea: two columns joined pair by pair collapse into one tight column of differences above a zero line. A banner reads gap over spread, read against the t curve."}
 The chapter in one picture. The t statistic is the gap over the spread, a pure number read against the t curve, whose tails are fatter for a small sample. When the units are paired, the two spread columns collapse into one tight column of within-pair differences, and the test reads whether that column sits above zero.
 :::
 

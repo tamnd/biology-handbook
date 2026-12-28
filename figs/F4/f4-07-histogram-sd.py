@@ -13,30 +13,39 @@ ALT = ("A histogram of measurements in the shape of a single mound, higher in th
        " side, labelled almost all within two standard deviations. A short double-headed arrow from the mean to the"
        " first dashed line on the right is labelled one standard deviation, s.")
 
-X0, BINW = 0.8, 0.6
-N = 13
-HEIGHTS = mound(N, 2.6)
-YB = 1.0
+W, H = w(0.85), 2.82
+N = 18
+X0, BINW = 0.1, 0.238
+SIGMA = 3              # one standard deviation, in bars
+HEIGHTS = mound(N, 1.4, SIGMA)
+YB = 0.85
 MEAN_X = X0 + (N / 2) * BINW
-SD = 2 * BINW          # one standard deviation drawn as two bins
+SD = SIGMA * BINW
+MID = N // 2
+assert 0.66 < sum(HEIGHTS[MID - SIGMA:MID + SIGMA]) / sum(HEIGHTS) < 0.7
+assert 0.94 < sum(HEIGHTS[MID - 2 * SIGMA:MID + 2 * SIGMA]) / sum(HEIGHTS) < 0.97
 
 
-@figure("f4-07-histogram-sd", size=(w(0.85), 3.0), aspect="auto", alt=ALT)
+@figure("f4-07-histogram-sd", size=(W, H), alt=ALT)
 def histogram_sd(c):
-    # shade the central band within one standard deviation
-    c.rounded_rect(MEAN_X - SD, YB, MEAN_X + SD, YB + 2.9, 0.02, color="muted", width=0.4, fill=tint("accent", 0.9))
+    c.view(0, W, 0, H)
+    top = YB + 1.55
+    c.polygon([(MEAN_X - SD, YB), (MEAN_X + SD, YB), (MEAN_X + SD, top), (MEAN_X - SD, top)], color=None,
+              width=0, fill=tint("accent", 0.88))
     bars(c, X0, YB, HEIGHTS, BINW, color="ink", fill=tint("ink", 0.86))
-    axis(c, X0 - 0.1, X0 + N * BINW + 0.1, YB)
+    axis(c, X0 - 0.05, X0 + N * BINW + 0.05, YB)
 
-    c.segment((MEAN_X, YB), (MEAN_X, YB + 3.0), color="ink", width=1.2)
-    c.text((MEAN_X, YB + 3.05), "mean", pos="above", size="scriptsize")
+    c.segment((MEAN_X, YB), (MEAN_X, top + 0.24), color="ink", width=1.2)
+    c.text((MEAN_X, top + 0.35), "mean", size="footnotesize")
+    y1, y2 = YB - 0.14, YB - 0.5
     for sgn in (-1, 1):
-        c.segment((MEAN_X + sgn * SD, YB), (MEAN_X + sgn * SD, YB + 2.7), color="ink", width=0.9, dash="dashed")
-        c.segment((MEAN_X + sgn * 2 * SD, YB), (MEAN_X + sgn * 2 * SD, YB + 2.2),
-                  color="mutedtext", width=0.8, dash="dashed")
+        c.segment((MEAN_X + sgn * SD, y1 - 0.06), (MEAN_X + sgn * SD, top), color="ink", width=0.9, dash="dashed")
+        c.segment((MEAN_X + sgn * 2 * SD, y2 - 0.06), (MEAN_X + sgn * 2 * SD, YB + 0.75),
+                  color="mutedtext", width=0.9, dash="dashed")
 
-    c.path([(MEAN_X, YB + 1.4), (MEAN_X + SD, YB + 1.4)], color="ink", width=1.0, arrow="<->")
-    c.text((MEAN_X + SD / 2, YB + 1.5), r"one $s$", pos="above", size="scriptsize")
-    c.text((MEAN_X, YB + 0.5), "about two thirds", pos="center", size="scriptsize", color="accent")
-    c.text((MEAN_X, YB - 0.35), "almost all within two standard deviations",
-           pos="below", size="scriptsize", color="mutedtext")
+    c.path([(MEAN_X, top), (MEAN_X + SD, top)], color="ink", width=1.0, arrow="<->")
+    c.text((MEAN_X + SD / 2, top + 0.11), r"one $s$", size="footnotesize")
+    c.path([(MEAN_X - SD, y1), (MEAN_X + SD, y1)], color="accent", width=1.0, arrow="<->")
+    c.text((MEAN_X, y1 - 0.12), "about two thirds", size="footnotesize", color="accent")
+    c.path([(MEAN_X - 2 * SD, y2), (MEAN_X + 2 * SD, y2)], color="mutedtext", width=1.0, arrow="<->")
+    c.text((MEAN_X, y2 - 0.12), "almost all within two standard deviations", size="footnotesize", color="mutedtext")

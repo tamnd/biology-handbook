@@ -20,6 +20,6 @@ YLO, YHI = 20, 45
 def opening_plate(c):
     c.axes(XLO, XHI, YLO, YHI, xlabel=r"\text{temperature / }^\circ\text{C}", ylabel=r"\text{chirps / 15 s}",
            xticks=(10, 14, 18, 22), yticks=(20, 30, 40), origin=(XLO, YLO))
-    c.text((17, 47.5), "can one measurement tell you the other?", pos="center", size="footnotesize")
+    c.text((17, 48.4), "can one measurement tell you the other?", pos="center", size="footnotesize")
     c.segment((11, line(11)), (23.5, line(23.5)), color="muted", width=1.0)      # inside the axes
     scatter(c, TEMP, CHIRP)

@@ -1,7 +1,7 @@
 ---
 title: Biến thiên là tin tức
 source: content/F4-experiments-and-statistics/07-variation-is-the-news/index.md
-source_hash: 1f10c4a1
+source_hash: 2ff1340f
 translator: agent:f4-ch07
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Trả lời năm câu hỏi này trước. Nếu một câu trả lời không �
 
 Đường đi qua chương ở trong @fig:f4-07-chapter-map. Chặng đầu nêu lí lẽ rằng độ trải đáng có một con số riêng. Hai chặng tiếp dựng con số ấy trong hai bước, phương sai rồi độ lệch chuẩn. Hai chặng cuối nói con số ấy làm gì: rằng nó giữ vững khi mẫu lớn lên, và cách so sánh nó giữa các nhóm kích thước khác nhau.
 
-::: figure fig:f4-07-chapter-map {fig=f4-07-chapter-map width=0.9 alt="Một con đường có năm chặng, từ trái sang phải, mỗi chặng có một con số và một hình nhỏ. Một, độ trải là điều cốt yếu, một hàng chấm cao thấp khác nhau. Hai, độ lệch và phương sai, một mũi tên từ một chấm đến một đường giữa với một ô vuông nhỏ trên đó. Ba, độ lệch chuẩn, một dấu căn bậc hai trên ô vuông ấy. Bốn, độ trải không co lại, hai biểu đồ tần suất rộng khác nhau được ghi cùng độ trải. Năm, so sánh các độ trải, một con chuột bên một con voi với các thẻ phần trăm bằng nhau. Chặng đầu nêu lí lẽ cho độ trải, hai chặng tiếp dựng con số, và hai chặng cuối đưa nó vào việc."}
+::: figure fig:f4-07-chapter-map {fig=f4-07-chapter-map width=0.9 alt="Một con đường có năm chặng, từ trái sang phải, mỗi chặng có một con số và một hình nhỏ. Một, độ trải là điều cốt yếu, một hàng chấm cao thấp khác nhau. Hai, độ lệch và phương sai, một mũi tên từ một chấm đến một đường giữa với một ô vuông nhỏ trên đó. Ba, độ lệch chuẩn, một dấu căn bậc hai trên ô vuông ấy. Bốn, độ trải không co lại, một biểu đồ tần suất thô nằm trên một biểu đồ mịn cùng bề rộng. Năm, so sánh các độ trải, một con chuột bên một con voi với các thẻ phần trăm bằng nhau. Chặng đầu nêu lí lẽ cho độ trải, hai chặng tiếp dựng con số, và hai chặng cuối đưa nó vào việc."}
 Năm chặng, theo thứ tự bạn gặp. Bạn nêu lí lẽ cho độ trải ở @sec:spread-is-the-point, dựng phương sai ở @sec:the-deviation-and-the-variance, lấy căn của nó ở @sec:the-standard-deviation, thấy vì sao nó giữ vững ở @sec:spread-does-not-shrink, và so sánh các độ trải giữa các thang ở @sec:comparing-spreads.
 :::
 

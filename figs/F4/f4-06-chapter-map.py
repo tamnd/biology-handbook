@@ -2,36 +2,43 @@
 and the spread, read the box plot, and see why a bar can hide the shape.
 """
 
-from _f4_06 import CODE, w  # noqa: F401
-from bhb.figlib import figure, tint
+from _f4_04 import path_map
+from _f4_06 import w
+from bhb.figlib import figure
 
 
 def eye_icon(c, x, y):
-    c.spline([(x - 0.22, y), (x, y + 0.14), (x + 0.22, y), (x, y - 0.14), (x - 0.22, y)], width=0.9, closed=True)
-    c.circle((x, y), 0.06, width=0.9)
+    c.arc((x, y - 0.32), 0.52, 38, 142, width=1.0)                              # the upper lid
+    c.arc((x, y + 0.32), 0.52, 218, 322, width=1.0)                             # the lower lid
+    c.circle((x, y), 0.14, width=1.0)
+    c.point((x, y), r=1.6)
 
 
 def points_icon(c, x, y):
-    for dx, dy in [(-0.14, -0.1), (-0.05, 0.08), (0.04, -0.06), (0.14, 0.1), (0.1, -0.12)]:
-        c.point((x + dx, y + dy), r=1.1)
+    for dx, dy in [(-0.3, -0.22), (-0.16, 0.08), (0.0, -0.06), (0.1, 0.26), (0.24, 0.04), (0.32, 0.3), (-0.02, -0.32)]:
+        c.point((x + dx, y + dy), r=1.4)
 
 
 def spread_icon(c, x, y):
-    c.segment((x - 0.2, y), (x + 0.2, y), width=0.9)
-    c.segment((x, y - 0.12), (x, y + 0.12), width=1.2)
+    c.segment((x - 0.4, y), (x + 0.4, y), width=1.0)
+    for dx in (-0.4, 0.4):
+        c.segment((x + dx, y - 0.08), (x + dx, y + 0.08), width=1.0)            # the two ends
+    c.segment((x, y - 0.22), (x, y + 0.22), width=1.6)                          # the middle
 
 
 def box_icon(c, x, y):
-    c.rounded_rect(x - 0.16, y - 0.12, x + 0.16, y + 0.12, 0.03, width=0.9)
-    c.segment((x - 0.02, y - 0.12), (x - 0.02, y + 0.12), width=1.2)
-    c.segment((x - 0.16, y), (x - 0.3, y), width=0.8)
-    c.segment((x + 0.16, y), (x + 0.3, y), width=0.8)
+    c.polygon([(x - 0.24, y - 0.2), (x + 0.24, y - 0.2), (x + 0.24, y + 0.2), (x - 0.24, y + 0.2)], width=1.0)
+    c.segment((x - 0.04, y - 0.2), (x - 0.04, y + 0.2), width=1.6)
+    for side in (-1, 1):
+        c.segment((x + side * 0.24, y), (x + side * 0.46, y), width=0.9)
+        c.segment((x + side * 0.46, y - 0.08), (x + side * 0.46, y + 0.08), width=0.9)
 
 
 def bar_icon(c, x, y):
-    c.rounded_rect(x - 0.12, y - 0.16, x + 0.12, y + 0.12, 0.03, width=0.9)
-    c.segment((x, y + 0.12), (x, y + 0.26), color="accent", width=1.0)
-    c.segment((x - 0.2, y + 0.2), (x + 0.2, y + 0.2), color="accent", width=1.0)
+    c.polygon([(x - 0.17, y - 0.4), (x + 0.17, y - 0.4), (x + 0.17, y + 0.14), (x - 0.17, y + 0.14)], width=1.0)
+    c.segment((x, y - 0.06), (x, y + 0.36), color="accent", width=1.2)
+    for dy in (-0.06, 0.36):
+        c.segment((x - 0.09, y + dy), (x + 0.09, y + dy), color="accent", width=1.2)
 
 
 STOPS = [
@@ -43,18 +50,11 @@ STOPS = [
 ]
 
 
-@figure("f4-06-chapter-map", size=(w(0.9), 2.1), aspect="auto",
+@figure("f4-06-chapter-map", size=(w(0.9), 1.6), aspect="equal",
         alt="A path with five stops, left to right, each with a number and a small icon. One, plot before you test,"
             " an eye. Two, show every point, a scatter of dots. Three, the middle and the spread, a bar with a tick"
             " through its centre. Four, read the box plot, a small box with a line inside and whiskers. Five, when a"
             " bar hides the shape, a bar with an error bar on top. The first stops build the habit of looking, the"
             " middle ones give the numbers behind a plot, and the last warns against the bar.")
 def chapter_map(c):
-    c.path([(0.4, 0), (9.6, 0)], color="muted", width=1.2, arrow="->")
-    for x, icon, num, title in STOPS:
-        c.point((x, 0), color="ink", r=2.2)
-        c.circle((x, 0.95), 0.33, color="muted", width=0.8, fill=tint("ink", 0.95))
-        icon(c, x, 0.95)
-        c.text((x, 0.4), num, pos="above", size="footnotesize", color="mutedtext")
-        for k, line in enumerate(title):
-            c.text((x, -0.42 - 0.42 * k), line, pos="below", size="footnotesize")
+    path_map(c, STOPS)

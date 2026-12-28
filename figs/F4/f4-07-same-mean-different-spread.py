@@ -12,28 +12,29 @@ ALT = ("Two histograms stacked, both centred on the same mean value marked by a 
        " labelled a varied group. A note reads same mean, different spread, and the mean alone cannot tell the two"
        " groups apart.")
 
-X0, BINW = 0.9, 0.52
+W, H = w(0.85), 2.9
 N = 15
+X0, BINW = 0.15, 0.2
 MEAN_X = X0 + (N / 2) * BINW
+AREA = 4.9          # inches of bar height in all, the same in both histograms, since the groups have the same size
 
 
-@figure("f4-07-same-mean-different-spread", size=(w(0.85), 3.4), aspect="auto", alt=ALT)
+def scaled(heights):
+    return [AREA * h / sum(heights) for h in heights]
+
+
+@figure("f4-07-same-mean-different-spread", size=(W, H), alt=ALT)
 def same_mean(c):
-    # upper: tight group, a narrow tall mound
-    tight = [0, 0, 0, 0, 0.3, 1.0, 2.2, 2.6, 2.2, 1.0, 0.3, 0, 0, 0, 0]
-    yb = 4.6
-    centres = bars(c, X0, yb, tight, BINW, color="ink", fill=tint("ink", 0.88))
-    axis(c, X0 - 0.1, X0 + N * BINW + 0.1, yb)
-    c.segment((MEAN_X, yb), (MEAN_X, yb + 3.0), color="ink", width=1.0, dash="dashed")
-    c.text((X0 + N * BINW + 0.2, yb + 1.5), "a tight group", pos="right", size="footnotesize")
-
-    # lower: varied group, a wide low mound of the same area
-    varied = mound(N, 1.2)
-    yb2 = 0.6
-    bars(c, X0, yb2, varied, BINW, color="ink", fill=tint("ink", 0.88))
-    axis(c, X0 - 0.1, X0 + N * BINW + 0.1, yb2)
-    c.segment((MEAN_X, yb2), (MEAN_X, yb2 + 3.0), color="ink", width=1.0, dash="dashed")
-    c.text((X0 + N * BINW + 0.2, yb2 + 1.5), "a varied group", pos="right", size="footnotesize")
-
-    c.text((MEAN_X, yb + 3.1), "same mean", pos="above", size="scriptsize", color="mutedtext")
-    c.text((MEAN_X, yb2 - 0.3), "different spread", pos="below", size="scriptsize", color="mutedtext")
+    c.view(0, W, 0, H)
+    right = X0 + N * BINW
+    tight = scaled([h if h > 0.03 else 0 for h in mound(N, 1.0, 1.35)])
+    varied = scaled(mound(N, 1.0, 3.6))
+    y1, y2 = 1.16, 0.28
+    c.segment((MEAN_X, y2 - 0.06), (MEAN_X, H - 0.24), color="ink", width=1.0, dash="dashed")
+    for yb, heights, name in ((y1, tight, "a tight group"), (y2, varied, "a varied group")):
+        bars(c, X0, yb, heights, BINW, color="ink", fill=tint("ink", 0.88))
+        axis(c, X0 - 0.05, right + 0.05, yb)
+        c.text((right + 0.15, yb + 0.25), name, pos="right", size="footnotesize")
+    c.segment((MEAN_X, y2), (MEAN_X, H - 0.24), color="ink", width=1.0, dash="dashed")
+    c.text((MEAN_X, H - 0.12), "same mean", size="footnotesize")
+    c.text((MEAN_X, y2 - 0.17), "different spread", size="footnotesize")

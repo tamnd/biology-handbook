@@ -2,26 +2,29 @@
 result. The left panel shades the one-sided tail, the right panel shades both tails.
 """
 
-from _f4_09 import CODE, NULL, histogram, w  # noqa: F401
+from _f4_09 import CODE, NULL, frame, histogram, w  # noqa: F401
 from bhb.figlib import figure
 
 ALT = ("Two copies of the null distribution of the difference of means, each a symmetric mound of bars from minus"
        " nine to plus nine millimetres over twenty deals. In the left panel, headed one-sided, only the far right bar"
-       " at plus nine is shaded; the note reads one deal in twenty, p equals 0.05. In the right panel, headed"
-       " two-sided, both end bars, at minus nine and plus nine, are shaded; the note reads two deals in twenty, p"
-       " equals 0.10. The same cut-off, nine millimetres, counts one tail or both.")
+       " at plus nine is shaded, and the note reads one deal in twenty, p equals 0.05. In the right panel, headed"
+       " two-sided, both end bars, at minus nine and plus nine, are shaded, and the note reads two deals in twenty, p"
+       " equals 0.10. In both panels an arrow marked observed points to the plus nine bar.")
 
-X0, DX, Y0, HBAR, HALF = 0.34, 0.52, 0.35, 1.0, 0.2
+def panel(c, shade, note):
+    n = sum(cnt for val, cnt in NULL if val in shade)
+    assert note.startswith(f"{n} deal") and note.endswith(f"in 20, p = {n / 20:.2f}")
+    frame(c, (-10.4, 10.4), (0, 4.4), xname=r"\text{difference of means (mm)}", yname=r"\text{number of deals}",
+          xticks=(-9, -5, -1, 1, 5, 9), xticklabels=("-9", "-5", "-1", "+1", "+5", "+9"), yticks=(0, 1, 2, 3))
+    histogram(c, NULL, shade=shade)
+    c.text((0, 4.2), note, pos="center", color="accent")
+    c.path([(9, 3.1), (9, 1.1)], color="accent", width=1.0, arrow="->")
+    c.text((11.2, 3.05), "observed", pos="above left", color="accent")
 
 
-def _panel(c, shade, head, note):
-    c.axes(0, 5.2, 0, 4.0, xlabel="", ylabel="", xticks=(), yticks=())
-    histogram(c, NULL, X0, DX, Y0, HBAR, HALF, shade=shade)
-    c.text((2.6, 3.7), head, pos="center", size="footnotesize", color="ink")
-    c.text((2.6, 3.3), note, pos="center", size="scriptsize", color="accent")
-
-
-@figure("f4-09-p-value-tail", size=(w(1.0), 2.7), panels=2, cols=2, aspect="auto", alt=ALT)
+@figure("f4-09-p-value-tail", size=(w(1.0), 2.9), panels=2, cols=2, aspect="auto", alt=ALT)
 def p_value_tail(left, right):
-    _panel(left, (9,), "one-sided", "1 deal in 20, p = 0.05")
-    _panel(right, (-9, 9), "two-sided", "2 deals in 20, p = 0.10")
+    panel(left, (9,), "1 deal in 20, p = 0.05")
+    left.caption = "one-sided"
+    panel(right, (-9, 9), "2 deals in 20, p = 0.10")
+    right.caption = "two-sided"

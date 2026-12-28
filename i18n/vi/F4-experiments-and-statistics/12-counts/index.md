@@ -1,12 +1,12 @@
 ---
 title: Số đếm
 source: content/F4-experiments-and-statistics/12-counts/index.md
-source_hash: 7db1f9c4
+source_hash: fc030487
 translator: agent:f4-ch12
 reviewed_by: ""
 ---
 
-::: figure fig:f4-12-opening-plate {fig=f4-12-opening-plate width=0.96 alt="Hai khung về một phép lai cây đậu. Khung trái, tiêu đề những gì ta đếm được, cho thấy một khay một trăm sáu mươi cây vẽ thành các chấm nhỏ, mỗi chấm là một cây. Các chấm chia thành một trăm ba mươi hai chấm đặc cho hoa tím và hai mươi tám chấm rỗng cho hoa trắng. Khung phải, tiêu đề điều tỉ lệ ba trên một dự đoán, cho thấy cùng một trăm sáu mươi cây chia theo quy tắc di truyền, một trăm hai mươi tím và bốn mươi trắng. Một dấu ngoặc đánh dấu khoảng chênh giữa hai mươi tám trắng thấy được và bốn mươi trắng dự đoán. Một câu hỏi vắt ngang phía trên đọc là khoảng chênh do ngẫu nhiên, hay tỉ lệ sai?"}
+::: figure fig:f4-12-opening-plate {fig=f4-12-opening-plate width=0.96 alt="Hai khung về một phép lai cây đậu. Khung trái, tiêu đề những gì ta đếm được, cho thấy một khay một trăm sáu mươi cây vẽ thành các chấm nhỏ, mỗi chấm là một cây. Các chấm chia thành một trăm ba mươi hai chấm đặc cho hoa tím và hai mươi tám chấm rỗng cho hoa trắng. Khung phải, tiêu đề điều tỉ lệ ba trên một dự đoán, cho thấy cùng một trăm sáu mươi cây chia theo quy tắc di truyền, một trăm hai mươi tím và bốn mươi trắng. Mười hai chấm rỗng ở bên phải mang màu nhấn, và một dấu ngoặc đánh dấu chúng là khoảng chênh: mười hai cây trắng trong dự đoán nhưng tím trong số đếm."}
 Một phép lai cây đậu cho 132 hoa tím và 28 trắng, trong 160 cây. Các số đếm được đặt ra cho chương này. Một quy tắc di truyền đơn giản dự đoán ba tím cho mỗi trắng, nên 120 tím và 40 trắng. Các số đếm không rơi đúng vào dự đoán. Câu hỏi của chương này là làm sao phân biệt một khoảng chênh mà chỉ ngẫu nhiên cũng tạo ra với một khoảng chênh nói rằng quy tắc sai. Bạn không thể trả lời bằng mắt. Bạn cần một cách đo khoảng chênh và cân nó với ngẫu nhiên.
 :::
 
@@ -44,7 +44,7 @@ Trả lời năm câu hỏi này trước. Nếu một câu trả lời không t
 
 Đường đi qua chương ở @fig:f4-12-chapter-map. Trạm đầu cho tóm tắt của một số đếm. Hai trạm tiếp dựng kiểm định, trước với một tỉ lệ cố định rồi qua một bảng. Trạm cuối là lời cảnh báo cho số đếm nhỏ.
 
-::: figure fig:f4-12-chapter-map {fig=f4-12-chapter-map width=0.9 alt="Một đường với năm trạm, trái sang phải, mỗi trạm có một số và một biểu tượng nhỏ. Một, một số đếm không phải một phép đo, một chồng vạch đếm. Hai, so với một tỉ lệ kì vọng, hai cột cao thấp khác nhau với một khoảng chênh giữa chúng. Ba, bảng liên hợp, một lưới hai nhân hai. Bốn, kiểm định khi bình phương cho một bảng, một lưới với một kí hiệu khoảng chênh cộng lại bên cạnh. Năm, khi số đếm nhỏ, một lưới với một số đếm bé được đánh dấu. Trạm đầu cho tóm tắt, các trạm giữa dựng kiểm định, và trạm cuối cảnh báo chống số đếm nhỏ."}
+::: figure fig:f4-12-chapter-map {fig=f4-12-chapter-map width=0.9 alt="Một đường với năm trạm, trái sang phải, mỗi trạm có một số và một biểu tượng nhỏ. Một, một số đếm không phải một phép đo, một nhóm vạch đếm. Hai, so với một tỉ lệ kì vọng, hai cột cao thấp khác nhau. Ba, bảng liên hợp, một lưới hai nhân hai. Bốn, kiểm định khi bình phương cho một bảng, một lưới với kí hiệu khi bình phương bên cạnh. Năm, khi số đếm nhỏ, một lưới với một số đếm bé được đánh dấu. Trạm đầu cho tóm tắt, các trạm giữa dựng kiểm định, và trạm cuối cảnh báo chống số đếm nhỏ."}
 Năm trạm, theo thứ tự bạn gặp chúng. Bạn gặp tỉ lệ ở @sec:a-count-is-not-a-measurement, kiểm định một con đếm với một tỉ lệ ở @sec:against-an-expected-share, bày hai cách phân nhóm vào một bảng ở @sec:the-contingency-table, kiểm định bảng ở @sec:the-chi-square-test-of-a-table, và học giới hạn cho số đếm nhỏ ở @sec:when-the-counts-are-small.
 :::
 

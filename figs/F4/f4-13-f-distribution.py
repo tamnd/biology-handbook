@@ -4,6 +4,7 @@ value is shaded, and an arrow points off the scale to the observed F of 23.
 """
 
 from _f4_13 import CODE, f_pdf, w  # noqa: F401
+from _f4_page import area, page, plot
 from bhb.figlib import figure
 
 ALT = ("A curve on axes of the F statistic against how often it falls, for 3 and 16 degrees of freedom. The"
@@ -14,19 +15,21 @@ ALT = ("A curve on axes of the F statistic against how often it falls, for 3 and
        " the area beyond is tiny.")
 
 F = f_pdf(3, 16)
-CRIT = 3.24
-X1, YHI = 6.0, 0.8
+CRIT = 3.24                # the value that cuts off the top five in a hundred
+SIZE = (w(0.9), 2.9)
 
 
-@figure("f4-13-f-distribution", size=(w(0.85), 3.0), aspect="auto", alt=ALT)
+@figure("f4-13-f-distribution", size=SIZE, alt=ALT)
 def f_distribution(c):
-    c.axes(0, X1, 0, YHI, xlabel="F", ylabel=r"\text{how often}", xticks=(0, 1, 2, 3, 4, 5, 6),
-           yticks=())
-    tail = [(CRIT + (X1 - CRIT) * i / 40, F(CRIT + (X1 - CRIT) * i / 40)) for i in range(41)]
-    c.region(tail + [(X1, 0.0), (CRIT, 0.0)], color="accent")
-    c.function(F, 1e-6, X1, n=240, color="accent", width=1.3)
-    c.segment((CRIT, 0.0), (CRIT, F(CRIT)), color="mutedtext", width=0.9, dash="dashed")
-    c.label((CRIT, F(CRIT)), r"\text{3.24}", pos="above", size="scriptsize", color="mutedtext")
-    c.arrow((4.6, 0.2), (5.9, 0.2), color="ink", width=0.9)
-    c.text((4.5, 0.22), "observed", pos="above right", size="scriptsize", color="mutedtext")
-    c.text((4.5, 0.18), "F = 23", pos="below right", size="scriptsize", color="mutedtext")
+    wid, _ = page(c, *SIZE)
+    f = plot(c, (0, 6), (0, 0.72), (0.12, 0.45, wid - 0.25, 2.45), xlabel="$F$", ylabel="how often",
+             xticks=(0, 1, 2, 3, 4, 5, 6))
+    c.region(area(f, F, CRIT, 6), k=0.6)
+    c.curve(f.fn(F, 0, 6, 400), width=1.3)
+    x, y = f(CRIT, 0)
+    c.segment((x, y), (x, y + 0.4), width=1.0)
+    c.text((x, y + 0.5), "3.24")
+    c.text((x + 0.95, y + 0.36), "5 in 100 of the area", color="accent")
+    c.segment((x + 0.62, y + 0.27), (x + 0.42, y + 0.04), color="accent", width=0.6)
+    c.arrow((x + 0.55, y + 0.95), (wid - 0.1, y + 0.95))
+    c.text((x + 0.55, y + 1.08), "observed F = 23", pos="right", gap=0)

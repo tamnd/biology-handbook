@@ -1,12 +1,12 @@
 ---
 title: Bao nhiêu
 source: content/F4-experiments-and-statistics/15-how-many/index.md
-source_hash: 89b58892
+source_hash: 11d0b0fa
 translator: agent:f4-ch15
 reviewed_by: ""
 ---
 
-::: figure fig:f4-15-opening-plate {fig=f4-15-opening-plate width=1 alt="Hai bảng trên cùng một thang khối lượng tính bằng gam. Mỗi bảng cho thấy trung bình của một nhóm đối chứng gần 40 gam và trung bình của một nhóm được xử lí gần 42 gam, với một thanh dài một sai số chuẩn về mỗi phía của trung bình. Ở bảng bên trái, một nghiên cứu nhỏ với năm con trong mỗi nhóm, hai thanh dài và chồng nhau, và một ghi chú viết thanh chồng nhau, bỏ sót hiệu ứng. Ở bảng bên phải, một nghiên cứu lớn với sáu mươi con trong mỗi nhóm, hai thanh ngắn và tách rời nhau, và một ghi chú viết thanh tách rời, bắt được hiệu ứng. Dòng tiêu đề viết cùng một hiệu ứng thật, hai cỡ."}
+::: figure fig:f4-15-opening-plate {fig=f4-15-opening-plate width=1 alt="Hai bảng trên cùng một thang khối lượng tính bằng gam. Mỗi bảng cho thấy trung bình của một nhóm đối chứng ở 40 gam và trung bình của một nhóm được xử lí ở 42 gam, với một thanh dài một sai số chuẩn về mỗi phía của trung bình. Hai đường chấm chạy ngang qua cả hai bảng ở hai trung bình. Ở bảng bên trái, một nghiên cứu nhỏ với năm con trong mỗi nhóm, hai thanh dài và chồng nhau, và một ghi chú viết thanh chồng nhau, bỏ sót hiệu ứng. Ở bảng bên phải, một nghiên cứu lớn với sáu mươi con trong mỗi nhóm, hai thanh ngắn và tách rời nhau, và một ghi chú viết thanh tách rời, bắt được hiệu ứng. Dòng tiêu đề viết cùng một hiệu ứng thật, hai cỡ."}
 Hai nghiên cứu về cùng một hiệu ứng thật, một nhỏ và một lớn. Các khối lượng được đặt ra cho chương này. Trung bình của nhóm được xử lí nằm cao hơn trung bình đối chứng cùng một lượng cố định ở cả hai, và mỗi thanh cho thấy một sai số chuẩn về mỗi phía của một trung bình. Nghiên cứu nhỏ bên trái không phân biệt được hai nhóm, vì độ trải của các trung bình rộng bên cạnh khoảng cách. Nghiên cứu lớn bên phải thấy được khoảng cách. Hiệu ứng không đổi giữa hai bảng, chỉ số con là thay đổi. Chương này hỏi bạn cần bao nhiêu trước khi chạy nghiên cứu.
 :::
 

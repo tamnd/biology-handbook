@@ -7,7 +7,7 @@ for a flexible analysis that tries twenty tests and reports the first to pass. T
 from _f4_16 import CODE, w  # noqa: F401
 from bhb.figlib import figure, tint
 
-ALT = ("Two bars show the chance of a false alarm when the treatment does nothing. The left bar, headed one planned"
+ALT = ("Two bars on an axis from nought to 0.6 show the chance of a false alarm when the treatment does nothing. The left bar, headed one planned"
        " test, rises to one in twenty, the level the team chose, and is marked this is the rate the line promises. The"
        " right bar, headed twenty tests tried until one passes, rises far higher, to about thirteen in twenty, and"
        " is marked the rate once the choices are left open. A dotted line across both bars marks the one in twenty level. A note"
@@ -23,8 +23,14 @@ def ytop(rate):
     return Y0 + rate * SCALE
 
 
-@figure("f4-16-plan-first", size=(w(0.9), 3.3), aspect="auto", alt=ALT)
+@figure("f4-16-plan-first", size=(w(0.9), 3.5), aspect="auto", alt=ALT)
 def plan_first(c):
+    # The axis: the chance of a false alarm.
+    c.path([(0.6, Y0), (0.6, ytop(0.72))], color="ink", width=0.7, arrow="->")
+    for rate in (0, 0.2, 0.4, 0.6):
+        c.tick((0.6, ytop(rate)), (1, 0))
+        c.label((0.6, ytop(rate)), f"{rate:g}", pos="left", size="footnotesize", gap=2.6, tick=True)
+    c.text((0.0, ytop(0.72)), "chance of a false alarm", pos="above right")
     c.segment((0.6, Y0), (8.4, Y0), color="mutedtext", width=1.0)
 
     # Left bar: one planned test, rate 1 in 20.
@@ -47,7 +53,7 @@ def plan_first(c):
     c.segment((0.6, ytop(0.05)), (8.4, ytop(0.05)), color="mutedtext", width=0.7, dash="dotted")
     c.text((8.4, ytop(0.05)), "1 in 20", pos="right", size=SZ, color="mutedtext")
 
-    c.text((4.2, ytop(MANY) + 1.45), "a plan fixes the question, the test and the sample size before the data",
+    c.text((4.8, ytop(0.72) + 1.4), "a plan fixes the question, the test and the sample size before the data",
            pos="center", size=SZ, color="mutedtext")
-    c.text((4.2, ytop(MANY) + 1.0), "arrive, so the false-alarm rate stays at the line you drew",
+    c.text((4.8, ytop(0.72) + 1.02), "arrive, so the false-alarm rate stays at the line you drew",
            pos="center", size=SZ, color="mutedtext")

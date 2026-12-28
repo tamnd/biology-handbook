@@ -1,7 +1,7 @@
 ---
 title: Đọc giá trị p
 source: content/F4-experiments-and-statistics/09-the-shuffle/04-read-the-p-value.md
-source_hash: 36930f04
+source_hash: d93bba8b
 translator: agent:f4-ch09
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Phân bố không cho bạn biết các khoảng cách mà riêng ngẫu nhiên 
 
 Hãy đếm từ phân bố không. Đọc bảng đếm, một lần chia cho hiệu cộng 9 và không lần chia nào cho hơn, vì cộng 9 là khoảng cách rộng nhất bất kì lần chia nào có thể tạo. Vậy một lần chia trong hai mươi vươn xa bằng kết quả của bạn theo hướng xử lí dẫn trước. Phần đó là một trong hai mươi, bằng 0,05. Đây là giá trị p khi bạn chỉ đếm các lần chia nghiêng về nhóm xử lí, các lần chia có hiệu cộng 9 trở lên. Một phép đếm chỉ nhìn một hướng là một giá trị p một phía, và @fig:f4-09-p-value-tail tô cột duy nhất mà nó đếm.
 
-::: figure fig:f4-09-p-value-tail {fig=f4-09-p-value-tail width=1 alt="Hai bản của cùng biểu đồ cột phân bố không, cạnh nhau, mỗi bản có các cột tại trừ chín tới cộng chín milimét với chiều cao một, một, hai, ba, ba, ba, ba, hai, một, một. Bản bên trái, mang tiêu đề một phía, chỉ tô cột xa bên phải tại cộng chín và mang nhãn một lần chia trong hai mươi, p bằng 0.05. Bản bên phải, mang tiêu đề hai phía, tô cả hai cột ở đầu, tại cộng chín và trừ chín, và mang nhãn hai lần chia trong hai mươi, p bằng 0.10. Mũi tên đánh dấu kết quả quan sát được nằm trên cột cộng chín ở cả hai bản."}
+::: figure fig:f4-09-p-value-tail {fig=f4-09-p-value-tail width=1 alt="Hai bản của cùng biểu đồ cột phân bố không, cạnh nhau, mỗi bản có các cột tại trừ chín tới cộng chín milimét với chiều cao một, một, hai, ba, ba, ba, ba, hai, một, một. Bản bên trái, mang tiêu đề một phía, chỉ tô cột xa bên phải tại cộng chín và mang nhãn một lần chia trong hai mươi, p bằng 0,05. Bản bên phải, mang tiêu đề hai phía, tô cả hai cột ở đầu, tại cộng chín và trừ chín, và mang nhãn hai lần chia trong hai mươi, p bằng 0,10. Một mũi tên ghi quan sát được chỉ vào cột cộng chín ở cả hai bản."}
 Giá trị p là phần được tô của các lần chia. Chỉ đếm các lần chia nghiêng về nhóm xử lí, giá trị p một phía là một lần chia trong hai mươi, 0,05. Đếm các lần chia rộng bằng theo hướng nào cũng được, giá trị p hai phía là hai lần chia trong hai mươi, 0,10.
 :::
 

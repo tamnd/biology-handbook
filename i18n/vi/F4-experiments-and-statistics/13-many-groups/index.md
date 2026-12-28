@@ -1,7 +1,7 @@
 ---
 title: Nhiều nhóm
 source: content/F4-experiments-and-statistics/13-many-groups/index.md
-source_hash: ba152659
+source_hash: cf579afc
 translator: agent:f4-ch13
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Hãy trả lời năm câu hỏi này trước. Nếu một câu trả lời kh�
 
 Lối đi qua chương nằm trong @fig:f4-13-chapter-map. Chặng đầu đặt ra vấn đề, ba chặng giữa dựng phép thử, và chặng cuối nói làm gì một khi nó trả lời.
 
-::: figure fig:f4-13-chapter-map {fig=f4-13-chapter-map width=0.9 alt="Một lối đi có năm chặng, từ trái sang phải, mỗi chặng một con số và một biểu tượng nhỏ. Một, vì sao không chạy nhiều phép thử t, hai điểm nối bằng một đường gấp khúc. Hai, giữa và trong, hai chùm điểm nhỏ với một khoảng cách giữa chúng. Ba, thống kê F, một gạch phân số với một chấm trên và một chấm dưới. Bốn, bậc tự do và giá trị p, một đường cong lệch phải. Năm, sau một kết quả có ý nghĩa, một cột biển chỉ đường. Chặng đầu đặt ra vấn đề, ba chặng giữa dựng phép thử, và chặng cuối nói điều gì đến sau."}
+::: figure fig:f4-13-chapter-map {fig=f4-13-chapter-map width=0.9 alt="Một lối đi có năm chặng, từ trái sang phải, mỗi chặng một con số và một biểu tượng nhỏ. Một, vì sao không chạy nhiều phép thử t, bốn điểm nối từng đôi bằng sáu đoạn thẳng. Hai, giữa và trong, hai chùm điểm nhỏ ở hai độ cao khác nhau, mỗi chùm có một đoạn ngang ở trung bình. Ba, thống kê F, một gạch phân số với một chấm trên và một chấm dưới. Bốn, bậc tự do và giá trị p, một đường cong lệch phải. Năm, sau một kết quả có ý nghĩa, một cột biển chỉ đường với hai mũi tên. Chặng đầu đặt ra vấn đề, ba chặng giữa dựng phép thử, và chặng cuối nói điều gì đến sau."}
 Năm chặng, theo thứ tự bạn gặp. Bạn thấy vì sao nhiều phép thử t sai trong @sec:why-not-many-t-tests, tách độ trải thành giữa và trong trong @sec:between-and-within, dựng tỉ số trong @sec:the-f-statistic, đếm các bậc tự do và đọc một giá trị p trong @sec:degrees-of-freedom, và học điều gì đến sau một tiếng có trong @sec:after-a-significant-result.
 :::
 

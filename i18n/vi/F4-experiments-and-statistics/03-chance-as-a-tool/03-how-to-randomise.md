@@ -1,7 +1,7 @@
 ---
 title: Cách phân ngẫu nhiên
 source: content/F4-experiments-and-statistics/03-chance-as-a-tool/03-how-to-randomise.md
-source_hash: f13286fe
+source_hash: a596d68f
 translator: agent:f4-ch03
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Phân bổ ngẫu nhiên dễ mô tả và dễ làm hơi sai, nên đây là c�
 
 Thiết bị đơn giản nhất là một đồng xu, khi bạn muốn hai nhóm có cỡ kì vọng như nhau. Tung nó một lần cho mỗi đơn vị: ngửa vào nhóm xử lí, sấp vào nhóm đối chứng. Việc này có tác dụng, nhưng có một cái bẫy. Mười hai lần tung hiếm khi cho bạn sáu ngửa và sáu sấp; bạn có thể được bảy và năm, hay tám và bốn. Nếu bạn cần các nhóm bằng nhau đúng đắn, riêng đồng xu sẽ không hứa được.
 
-Để có các nhóm bằng nhau, dùng một danh sách số ngẫu nhiên. Đánh số các đơn vị của bạn từ 1 đến 12. Rồi lấy một chuỗi chữ số ngẫu nhiên, từ một điện thoại, một bảng tính, hay một bảng in, và đọc chúng như một thứ tự để chia các đơn vị ra. Một cách gọn là cho mỗi đơn vị một số ngẫu nhiên, sắp các đơn vị theo số đó, và gửi nửa đầu vào nhóm xử lí và nửa sau vào nhóm đối chứng. Phép sắp trộn các đơn vị mà không đoái đến đặc điểm nào của chúng, và các nửa ra bằng nhau đúng đắn.
+Để có các nhóm bằng nhau, dùng một danh sách số ngẫu nhiên. Đánh số các đơn vị của bạn từ 1 đến 12. Rồi lấy một chuỗi chữ số ngẫu nhiên, từ một điện thoại, một bảng tính, hay một bảng in, và đọc chúng như một thứ tự để chia các đơn vị ra. Một cách gọn là cho mỗi đơn vị một số ngẫu nhiên, sắp các đơn vị theo số đó, và gửi nửa đầu vào nhóm xử lí và nửa sau vào nhóm đối chứng. Phép sắp trộn các đơn vị mà không đoái đến đặc điểm nào của chúng, và các nửa ra bằng nhau đúng đắn. @fig:f4-03-randomise cho thấy ba bước đó trên mười hai cây con.
 
 ::: figure fig:f4-03-randomise {fig=f4-03-randomise width=0.85 alt="Ba cột cho thấy một danh sách số ngẫu nhiên biến một hàng đơn vị có thứ tự thành một bản kế hoạch được xáo trộn ra sao. Cột trái liệt kê mười hai cây con theo thứ tự, đánh nhãn một đến mười hai, mỗi cây cặp với một số ngẫu nhiên viết bên cạnh. Cột giữa cho thấy cùng mười hai cây con sắp theo số ngẫu nhiên của chúng, nên thứ tự của chúng giờ bị trộn. Cột phải cho thấy danh sách đã sắp bị cắt làm đôi, với sáu cây trên cùng gửi vào nhóm cho ăn và sáu cây dưới cùng gửi vào nhóm đối chứng, và các đơn vị được ăn và không được ăn giờ nằm theo không trật tự nào. Một mũi tên chạy từ trái sang phải qua ba cột, đánh nhãn cho mỗi đơn vị một số ngẫu nhiên, sắp theo nó, rồi cắt làm đôi."}
 Một cách gọn để làm hai nhóm bằng nhau bằng ngẫu nhiên. Cho mỗi đơn vị một số ngẫu nhiên, sắp các đơn vị theo số đó, rồi cắt danh sách đã sắp làm đôi. Phép sắp không để ý đến đặc điểm nào của các đơn vị, nên hai nửa khởi đầu giống nhau trên trung bình, và chúng ra bằng nhau đúng đắn về cỡ.

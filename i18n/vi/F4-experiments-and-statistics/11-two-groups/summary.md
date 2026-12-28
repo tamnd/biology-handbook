@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-experiments-and-statistics/11-two-groups/summary.md
-source_hash: 48f88f4d
+source_hash: d2ac79fd
 translator: agent:f4-ch11
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 
 @fig:f4-11-summary đặt chương lên một bức tranh.
 
-::: figure fig:f4-11-summary {fig=f4-11-summary width=0.9 alt="Một bức tranh đơn về phép kiểm định t. Ở giữa một phân số lớn: phần trên mang nhãn tín hiệu, khoảng cách giữa hai trung bình, vẽ thành hai vạch ngắn cách nhau một quãng; phần dưới mang nhãn nhiễu, độ trải bên trong các nhóm, vẽ thành một dải; và một dấu bằng dẫn tới một con số thuần túy t. Bên phải phân số một đường cong t nhỏ với đuôi dày hơn được đánh dấu, chỗ bạn đọc t trên đó. Dọc theo đáy một dải cho thấy ý ghép cặp: hai cột nối từng cặp một gộp lại thành một cột hiệu chặt nằm trên một vạch không. Một băng ngang viết khoảng cách trên độ trải, đọc trên nền đường cong t."}
+::: figure fig:f4-11-summary {fig=f4-11-summary width=0.9 alt="Một bức tranh đơn về phép kiểm định t. Ở góc trên bên trái một phân số lớn: phần trên mang nhãn tín hiệu, khoảng cách giữa hai trung bình, vẽ thành hai vạch ngắn cách nhau một quãng; phần dưới mang nhãn nhiễu, độ trải bên trong các nhóm, vẽ thành một dải; và một dấu bằng dẫn tới một con số thuần túy t. Bên phải phân số một đường cong t nhỏ với đuôi dày hơn được đánh dấu, chỗ bạn đọc t trên đó. Dọc theo đáy một dải cho thấy ý ghép cặp: hai cột nối từng cặp một gộp lại thành một cột hiệu chặt nằm trên một vạch không. Một băng ngang viết khoảng cách trên độ trải, đọc trên nền đường cong t."}
 Chương trong một bức tranh. Thống kê t là khoảng cách trên độ trải, một con số thuần túy đọc trên nền đường cong t, mà đuôi dày hơn với một mẫu nhỏ. Khi các đơn vị được ghép cặp, hai cột trải rộng gộp lại thành một cột hiệu trong cặp chặt, và phép kiểm định đọc xem cột đó có nằm trên không hay không.
 :::
 

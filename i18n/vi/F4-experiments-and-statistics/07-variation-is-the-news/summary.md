@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-experiments-and-statistics/07-variation-is-the-news/summary.md
-source_hash: 51b2f002
+source_hash: 7bf1d7e7
 translator: agent:f4-ch07
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 
 @fig:f4-07-summary đặt chương lên một bức tranh.
 
-::: figure fig:f4-07-summary {fig=f4-07-summary width=0.7 alt="Một bức tranh duy nhất dựng độ lệch chuẩn trong ba bước rồi đưa nó vào việc. Bên trái, một tập chấm nhỏ tán xạ quanh một đường giữa được đánh dấu trung bình. Một mũi tên từ một chấm đến đường được ghi nhãn độ lệch, x trừ x ngang. Một ô giữa cho thấy các độ lệch được bình phương và lấy trung bình, ghi nhãn phương sai, s bình phương, ở đơn vị vuông. Một ô bên phải lấy căn bậc hai, ghi nhãn độ lệch chuẩn, s, ở đơn vị gốc, vẽ như một dấu ngoặc một bước mỗi phía của trung bình trên một đống nhỏ. Bên dưới, hai ghi chú: một đọc độ trải không co lại khi mẫu lớn lên, với hai biểu đồ tần suất bề rộng bằng nhau; ghi chú kia đọc chia cho trung bình để so sánh giữa các thang, hệ số biến thiên, với một con chuột và một con voi nhỏ mỗi con gắn cùng một phần trăm."}
+::: figure fig:f4-07-summary {fig=f4-07-summary width=0.85 alt="Một bức tranh duy nhất dựng độ lệch chuẩn trong ba bước rồi đưa nó vào việc. Bên trái, một tập chấm nhỏ tán xạ quanh một đường giữa được đánh dấu trung bình. Một mũi tên từ một chấm đến đường được ghi nhãn độ lệch, x trừ x ngang. Một ô giữa cho thấy các độ lệch được bình phương và lấy trung bình, ghi nhãn phương sai, s bình phương, ở đơn vị vuông. Một ô bên phải lấy căn bậc hai, ghi nhãn độ lệch chuẩn, s, ở đơn vị gốc, vẽ như một dấu ngoặc một bước mỗi phía của trung bình trên một đống nhỏ. Bên dưới, hai ghi chú: một đọc độ trải không co lại khi mẫu lớn lên, với hai biểu đồ tần suất bề rộng bằng nhau; ghi chú kia đọc chia cho trung bình để so sánh giữa các thang, hệ số biến thiên, với một con chuột và một con voi nhỏ mỗi con gắn cùng một phần trăm."}
 Chương trong một bức tranh. Che các nhãn và nói, với mũi tên, một độ lệch là gì; với ô giữa, vì sao các độ lệch được bình phương và phương sai là gì; với ô bên phải, độ lệch chuẩn thêm điều gì; và với hai ghi chú, vì sao độ trải giữ vững và khi nào bạn chia cho trung bình.
 :::
 

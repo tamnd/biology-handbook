@@ -21,5 +21,5 @@ def least_squares(c):
            xticks=(12, 16, 20, 24), yticks=(25, 35, 45), origin=(XLO, YLO))
     c.segment((XLO, line(XLO)), (XHI, line(XHI)), color="accent", width=1.3)
     for x, y in zip(TEMP, CHIRP):
-        c.segment((x, y), (x, line(x)), color="mutedtext", width=0.8, dash="dashed")
+        c.segment((x, y), (x, line(x)), color="mutedtext", width=1.1)
     scatter(c, TEMP, CHIRP)

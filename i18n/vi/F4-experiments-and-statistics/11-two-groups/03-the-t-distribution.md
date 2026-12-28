@@ -1,7 +1,7 @@
 ---
 title: Phân phối t
 source: content/F4-experiments-and-statistics/11-two-groups/03-the-t-distribution.md
-source_hash: ebbc5522
+source_hash: 9ec777ee
 translator: agent:f4-ch11
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bạn có một t. Để nói tình cờ đạt tới một giá trị lớn nh�
 
 @fig:f4-11-t-vs-normal cho thấy đường cong t trên nền chuông chuẩn. Đường cong t nằm hơi thấp hơn ở giữa và vươn hơi cao hơn ở đuôi. Khoảng cách rộng khi mẫu nhỏ và hẹp lại khi mẫu lớn lên, cho tới khi với một mẫu lớn đường cong t và chuông chuẩn nằm gần như chồng lên nhau. Cỡ của khoảng cách do một con số định đoạt, bậc tự do.
 
-::: figure fig:f4-11-t-vs-normal {fig=f4-11-t-vs-normal width=0.9 alt="Ba đường cong hình chuông vẽ trên cùng một trục, tâm tại không, với trục ngang ghi t từ khoảng âm bốn đến bốn. Một đường cong đậm nét liền là chuông chuẩn, cao nhất ở giữa và có đuôi mảnh nhất. Một đường cong nét đứt cho hai bậc tự do nằm thấp hơn hẳn ở giữa và có đuôi dày nhất, vươn cao hơn hẳn đường cong chuẩn ở ngoài gần cộng và trừ ba. Một đường cong nét đứt thứ hai cho tám bậc tự do nằm giữa hai cái, gần chuẩn ở giữa nhưng vẫn dày hơn một chút ở đuôi. Một mũi tên ở vùng đuôi ghi chú rằng đường cong t đặt nhiều trọng lượng hơn vào các giá trị lớn, nên cần một t lớn hơn để coi là bất ngờ khi mẫu nhỏ."}
+::: figure fig:f4-11-t-vs-normal {fig=f4-11-t-vs-normal width=0.9 alt="Ba đường cong hình chuông vẽ trên cùng một trục, tâm tại không, với trục ngang ghi t từ khoảng âm bốn đến bốn. Một đường cong đậm nét liền là chuông chuẩn, cao nhất ở giữa và có đuôi mảnh nhất. Một đường cong nét đứt cho hai bậc tự do nằm thấp hơn hẳn ở giữa và có đuôi dày nhất, vươn cao hơn hẳn đường cong chuẩn ở ngoài gần cộng và trừ ba. Một đường cong chấm chấm cho tám bậc tự do nằm giữa hai cái, gần chuẩn ở giữa nhưng vẫn dày hơn một chút ở đuôi. Một mũi tên ghi đuôi dày hơn chỉ vào đường cong cho hai bậc tự do ở gần ba, nơi nó nằm cao hơn hẳn đường cong chuẩn. Một bảng chú giải ở góc trên bên trái nêu tên ba đường."}
 Đường cong t trên nền chuông chuẩn. Với hai bậc tự do đường cong t thấp hơn nhiều ở giữa và dày hơn nhiều ở đuôi. Với tám nó gần chuẩn nhưng vẫn nặng hơn ở đuôi. Khi bậc tự do lớn lên đường cong t dâng lên gặp chuẩn. Đuôi dày hơn là vì sao một mẫu nhỏ cần một t lớn hơn để đạt cùng mức bất ngờ.
 :::
 

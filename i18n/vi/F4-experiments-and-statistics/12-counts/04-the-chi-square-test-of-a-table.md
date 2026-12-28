@@ -1,16 +1,16 @@
 ---
 title: Kiểm định khi bình phương cho một bảng
 source: content/F4-experiments-and-statistics/12-counts/04-the-chi-square-test-of-a-table.md
-source_hash: dd15bee6
+source_hash: 043c54aa
 translator: agent:f4-ch12
 reviewed_by: ""
 ---
 
 Thử nghiệm thuốc để lại cho bạn hai tập số đếm trên cùng bốn ô: các số đếm quan sát 45, 5, 30, 20, và các số đếm kì vọng theo không liên kết, 37,5, 12,5, 37,5, 12,5. Khoảng chênh giữa chúng là điều phân biệt một liên kết thật với một dao động ngẫu nhiên. Bạn cân khoảng chênh đó bằng thống kê từ @sec:against-an-expected-share, thống kê khi bình phương, chạy từng ô một qua bảng. Dùng nó để kiểm định một bảng liên hợp xem có liên kết là kiểm định khi bình phương cho một bảng.
 
-Công thức là công thức bạn đã có. Với mỗi ô trong bốn ô, lấy khoảng chênh giữa số đếm quan sát và số đếm kì vọng, bình phương nó, và chia cho số đếm kì vọng. Rồi cộng bốn số hạng. Không có gì mới được thêm; thay đổi duy nhất so với kiểm định mức độ phù hợp là các nhóm giờ là các ô của một bảng và các số đếm kì vọng đến từ các lề.
+Công thức là công thức bạn đã có. Với mỗi ô trong bốn ô, lấy khoảng chênh giữa số đếm quan sát và số đếm kì vọng, bình phương nó, và chia cho số đếm kì vọng. Rồi cộng bốn số hạng. Không có gì mới được thêm; thay đổi duy nhất so với kiểm định mức độ phù hợp là các nhóm giờ là các ô của một bảng và các số đếm kì vọng đến từ các lề. @fig:f4-12-chi-square-idea cho thấy phép cộng ấy, từng ô một, và chỗ tổng rơi trên đường cong.
 
-::: figure fig:f4-12-chi-square-idea {fig=f4-12-chi-square-idea width=0.9 alt="Một sơ đồ của tổng khi bình phương cho thử nghiệm thuốc. Bốn khối nhỏ ngồi thành một hàng, một khối cho mỗi ô bảng. Mỗi khối cho thấy số đếm quan sát trên số đếm kì vọng, khoảng chênh giữa chúng dưới dạng một thanh ngắn, và số hạng nó đóng góp. Các khối đọc: bốn mươi lăm so với ba mươi bảy phẩy năm cho một phẩy năm, năm so với mười hai phẩy năm cho bốn phẩy năm, ba mươi so với ba mươi bảy phẩy năm cho một phẩy năm, hai mươi so với mười hai phẩy năm cho bốn phẩy năm. Một dấu cộng ngồi giữa các khối và một dấu bằng ở cuối, nơi bốn số hạng cộng về mười hai. Bên dưới, một đường cong khi bình phương nhỏ cho một bậc tự do được tô bóng vượt quá giá trị mười hai, xa ngoài đuôi, với vùng tô bóng ghi p dưới không phẩy không không một."}
+::: figure fig:f4-12-chi-square-idea {fig=f4-12-chi-square-idea width=0.9 alt="Một sơ đồ của tổng khi bình phương cho thử nghiệm thuốc. Bốn khối nhỏ ngồi thành một hàng, một khối cho mỗi ô bảng. Mỗi khối cho thấy số đếm quan sát, số đếm kì vọng và khoảng chênh giữa chúng, và số hạng nó đóng góp nằm bên dưới. Các khối đọc: bốn mươi lăm so với ba mươi bảy phẩy năm cho một phẩy năm, năm so với mười hai phẩy năm cho bốn phẩy năm, ba mươi so với ba mươi bảy phẩy năm cho một phẩy năm, hai mươi so với mười hai phẩy năm cho bốn phẩy năm. Một dấu cộng ngồi giữa các số hạng và một dấu bằng ở cuối, nơi bốn số hạng cộng về mười hai. Bên dưới, đường cong khi bình phương cho một bậc tự do hạ dốc từ bên trái và nằm sát trục từ lâu trước mười hai. Một vạch đứng ở mười hai, xa ngoài đuôi, và diện tích phía ngoài nó, quá mỏng để nhìn thấy, được ghi p dưới không phẩy không không một."}
 Thống kê khi bình phương cho bảng, từng ô một. Mỗi ô cho một khoảng chênh bình phương trên số đếm kì vọng của nó. Bốn số hạng, 1,5, 4,5, 1,5 và 4,5, cộng về 12. Trên đường cong khi bình phương cho một bậc tự do, một giá trị 12 nằm xa ngoài đuôi, nên giá trị p bé xíu.
 :::
 

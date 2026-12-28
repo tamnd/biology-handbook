@@ -1,7 +1,7 @@
 ---
 title: Một mẫu đi sai thế nào
 source: content/F4-experiments-and-statistics/05-taking-a-sample/03-how-a-sample-goes-wrong.md
-source_hash: ef06734d
+source_hash: 6e0dd2bf
 translator: agent:f4-ch05
 reviewed_by: ""
 ---
@@ -14,9 +14,9 @@ Một mẫu đi sai khi cách bạn thu nó nghiêng về một số thành viê
 
 Thiên lệch mang nhiều khuôn mặt, và biết các khuôn mặt thường gặp theo tên là có ích.
 
-Khuôn mặt thứ nhất là thiên lệch chọn, nơi cách bạn với vào quần thể thiên về những thành viên dễ với tới. Phép đếm chim ở máng ăn là thiên lệch chọn: chim dạn đến máng ăn và chim nhát giữ trong hàng rào, nên một phép đếm ở máng ăn giữ quá nhiều chim dạn và bỏ sót những con nhát. Những lá cỏ bắt mắt bạn là thiên lệch chọn: lá cao dễ thấy và dễ ngắt hơn, nên mẫu ngắt được chạy cao. Những cây bên lối đi là thiên lệch chọn: mép một cánh đồng dễ đi, nên một lượt đi dọc mép đo những cây mép, vốn được nhiều ánh sáng hơn và ít chen chúc hơn những cây sâu trong vụ mùa. Trong mỗi trường hợp phương pháp với tới một loại thành viên, và ước lượng nghiêng về loại ấy.
+Khuôn mặt thứ nhất là thiên lệch chọn, nơi cách bạn với vào quần thể thiên về những thành viên dễ với tới. Phép đếm chim ở máng ăn là thiên lệch chọn: chim dạn đến máng ăn và chim nhát giữ trong hàng rào, nên một phép đếm ở máng ăn giữ quá nhiều chim dạn và bỏ sót những con nhát. Những lá cỏ bắt mắt bạn là thiên lệch chọn: lá cao dễ thấy và dễ ngắt hơn, nên mẫu ngắt được chạy cao. Những cây bên lối đi là thiên lệch chọn: mép một cánh đồng dễ đi, nên một lượt đi dọc mép đo những cây mép, vốn được nhiều ánh sáng hơn và ít chen chúc hơn những cây sâu trong vụ mùa. Trong mỗi trường hợp phương pháp với tới một loại thành viên, và ước lượng nghiêng về loại ấy. @fig:f4-05-near-the-path đặt lượt đi dọc lối mòn cạnh một mẫu công bằng của cùng cánh đồng.
 
-::: figure fig:f4-05-near-the-path {fig=f4-05-near-the-path width=0.85 alt="Hai bản đồ của cùng một cánh đồng hình chữ nhật, mỗi bản đồ chấm những kí hiệu cây nhỏ, cao gần mép dưới, nơi một lối đi chạy qua, và thấp ở giữa và phía xa. Bản đồ bên trái mang tiêu đề mẫu dễ. Một đường vòng bám lối đi dọc mép dưới, và chỉ những cây nó đi qua, tất cả là cây mép cao, được khoanh tròn. Một ghi chú ghi lấy mẫu dọc lối đi, ước lượng cao lên. Bản đồ bên phải mang tiêu đề mẫu công bằng. Cánh đồng được phủ một lưới các ô vuông bằng nhau, sáu ô được tô bóng bằng các số ngẫu nhiên và trải khắp cả cánh đồng, gần và xa, và những cây bên trong các ô được tô, cao và thấp như nhau, được khoanh tròn. Một ghi chú ghi các ô rút ngẫu nhiên, ước lượng công bằng."}
+::: figure fig:f4-05-near-the-path {fig=f4-05-near-the-path width=1 alt="Hai bản đồ của cùng một cánh đồng hình chữ nhật, mỗi bản đồ chấm những kí hiệu cây nhỏ, cao gần mép dưới, nơi một lối đi chạy qua, và thấp ở giữa và phía xa. Bản đồ bên trái mang tiêu đề mẫu dễ. Một mũi tên lượn sóng bám lối đi dọc mép dưới, và chỉ năm cây nó đi qua, tất cả là cây mép cao, được khoanh tròn. Một ghi chú ghi lấy mẫu dọc lối đi, ước lượng cao lên. Bản đồ bên phải mang tiêu đề mẫu công bằng. Cánh đồng được phủ một lưới các ô vuông bằng nhau, sáu ô được tô bóng bằng các số ngẫu nhiên và trải khắp cả cánh đồng, gần và xa, và những cây bên trong các ô được tô, cao và thấp như nhau, được khoanh tròn. Một ghi chú ghi các ô rút ngẫu nhiên, ước lượng công bằng."}
 Hai cách lấy mẫu những cây của một cánh đồng. Bên trái người lấy mẫu đi dọc lối đi dễ bên mép và đo những cây ở đó, vốn cao vì mép nhiều ánh sáng và ít chen chúc, nên ước lượng chiều cao trung bình chạy cao. Bên phải cánh đồng được chia thành các ô vuông bằng nhau, sáu ô được rút ngẫu nhiên và với khắp cả cánh đồng, và những cây trong chúng, cây mép cao và cây chen chúc thấp như nhau, cho một ước lượng công bằng.
 :::
 

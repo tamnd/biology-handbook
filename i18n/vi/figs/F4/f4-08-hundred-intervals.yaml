@@ -1,4 +1,4 @@
 # F4, Chapter 8, fig:hundred-intervals. A hundred intervals, a few that miss.
 "true mean": "trung bình thật"
-"misses": "trượt"
-"about five in a hundred miss the true mean": "khoảng năm trong một trăm trượt trung bình thật"
+"about five in a hundred miss the true mean,": "khoảng năm trong một trăm trượt trung bình thật,"
+"and you cannot tell from one interval which kind you hold": "và nhìn một khoảng bạn không thể nói nó thuộc kiểu nào"

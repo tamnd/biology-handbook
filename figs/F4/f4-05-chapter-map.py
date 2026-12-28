@@ -3,47 +3,50 @@
 the ways it goes wrong, to why size does not mend bias and how to draw places at random in the field.
 """
 
-from _f4_05 import w  # noqa: F401
+from _f4_04 import path_map
+from _f4_05 import die, plant, w
 from bhb.figlib import figure, tint
+from bhb.figlib.tikz import FILL
 
 
 def circle_in_circle(c, x, y):
-    c.circle((x, y), 0.22, width=0.9)
-    c.circle((x, y), 0.08, width=0.9, fill=tint("ink", 0.2))
+    c.circle((x, y), 0.44, width=0.9)
+    c.circle((x + 0.14, y - 0.1), 0.14, width=0.9, fill=tint("ink", 0.7))
 
 
 def die_over_list(c, x, y):
-    c.rounded_rect(x - 0.22, y - 0.22, x + 0.02, y + 0.02, 0.05, width=0.9)
-    for (dx, dy) in [(-0.13, -0.05), (-0.1, -0.1), (-0.05, -0.13)]:
-        c.point((x + dx, y + dy), r=0.9)
+    die(c, x, y + 0.24, s=0.19, r=0.7)
     for k in range(3):
-        c.segment((x - 0.02, y + 0.16 - k * 0.1), (x + 0.22, y + 0.16 - k * 0.1), color="muted", width=0.8)
+        c.segment((x - 0.26, y - 0.1 - k * 0.14), (x + 0.26, y - 0.1 - k * 0.14), color="muted", width=0.9)
 
 
 def scoop(c, x, y):
-    c.arc((x, y - 0.02), 0.2, 180, 360, width=0.9)
-    c.segment((x - 0.2, y - 0.02), (x - 0.34, y + 0.18), width=0.9)
-    for dx in (-0.12, 0.0, 0.12):
-        c.point((x + dx, y - 0.06), r=0.9)
+    for dx in (-0.28, 0.0, 0.28):
+        plant(c, x + dx, y + 0.2, h=0.2, leaf=0.07)                             # the far plants stay
+    for dx in (-0.14, 0.02, 0.18):
+        plant(c, x + dx, y - 0.32, h=0.26, leaf=0.06)                           # the near ones are in the scoop
+    c.path([(x - 0.44, y + 0.0), (x - 0.27, y - 0.14), (x - 0.24, y - 0.38), (x + 0.28, y - 0.38), (x + 0.32, y - 0.14)],
+           color="accent", width=1.2)
 
 
 def two_targets(c, x, y):
-    for cx in (x - 0.14, x + 0.14):
-        c.circle((cx, y), 0.16, color="muted", width=0.8)
-        c.point((cx + 0.07, y + 0.03), r=0.9)
-    c.segment((x - 0.14, y - 0.22), (x - 0.14, y - 0.22), width=0.6)
+    holes = ((-0.07, 0.09), (0.09, 0.05), (-0.09, -0.05), (0.06, -0.1), (0.0, 0.0))   # loose, then tight, both to the right
+    for cx, k in ((x - 0.29, 1.0), (x + 0.29, 0.45)):
+        for r in (0.26, 0.13):
+            c.circle((cx, y), r, color="muted", width=0.7)
+        for dx, dy in holes:
+            c.point((cx + 0.12 + k * dx, y + k * dy), r=0.8)
 
 
 def shaded_grid(c, x, y):
-    x0, y0, x1, y1 = x - 0.22, y - 0.2, x + 0.22, y + 0.2
-    c.polygon([(x0, y0 + 0.13), (x0 + 0.147, y0 + 0.13), (x0 + 0.147, y0 + 0.27), (x0, y0 + 0.27)],
-              width=0.7, fill=tint("accent", 0.8))
-    c.polygon([(x0 + 0.294, y0), (x1, y0), (x1, y0 + 0.13), (x0 + 0.294, y0 + 0.13)],
-              width=0.7, fill=tint("accent", 0.8))
+    x0, y0, s = x - 0.36, y - 0.36, 0.24
+    for col, row in ((0, 1), (2, 0), (1, 2)):
+        c.polygon([(x0 + col * s, y0 + row * s), (x0 + (col + 1) * s, y0 + row * s),
+                   (x0 + (col + 1) * s, y0 + (row + 1) * s), (x0 + col * s, y0 + (row + 1) * s)],
+                  color=None, fill=tint("accent", 0.6), layer=FILL)
     for k in range(4):
-        c.segment((x0 + k * 0.147, y0), (x0 + k * 0.147, y1), color="muted", width=0.7)
-    for k in range(4):
-        c.segment((x0, y0 + k * 0.133), (x1, y0 + k * 0.133), color="muted", width=0.7)
+        c.segment((x0 + k * s, y0), (x0 + k * s, y0 + 3 * s), color="muted", width=0.7)
+        c.segment((x0, y0 + k * s), (x0 + 3 * s, y0 + k * s), color="muted", width=0.7)
 
 
 STOPS = [
@@ -55,19 +58,12 @@ STOPS = [
 ]
 
 
-@figure("f4-05-chapter-map", size=(w(0.9), 2.1), aspect="auto",
+@figure("f4-05-chapter-map", size=(w(0.9), 1.6), aspect="equal",
         alt="A path with five stops, left to right, each with a number and a small icon. One, what a sample stands"
             " for, a small circle inside a large one. Two, every member a known chance, a die above a list of names."
             " Three, how a sample goes wrong, a scoop taking only the near plants in a field. Four, a bigger biased"
-            " sample, two targets both off centre, one with few holes and one with many. Five, drawing places at"
-            " random, a grid of squares with a few shaded. The first stop says what a sample is for, the next three"
+            " sample, two targets both off centre, one with loose holes and one with tight holes. Five, drawing"
+            " places at random, a grid of squares with a few shaded. The first stop says what a sample is for, the next three"
             " build and guard the fair draw, and the last puts it to work.")
 def chapter_map(c):
-    c.path([(0.4, 0), (9.6, 0)], color="muted", width=1.2, arrow="->")
-    for x, icon, num, title in STOPS:
-        c.point((x, 0), color="ink", r=2.2)
-        c.circle((x, 0.95), 0.33, color="muted", width=0.8, fill=tint("ink", 0.95))
-        icon(c, x, 0.95)
-        c.text((x, 0.4), num, pos="above", size="footnotesize", color="mutedtext")
-        for k, line in enumerate(title):
-            c.text((x, -0.42 - 0.42 * k), line, pos="below", size="footnotesize")
+    path_map(c, STOPS)

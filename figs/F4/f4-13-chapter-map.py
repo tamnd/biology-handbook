@@ -3,66 +3,66 @@ statistic, the degrees of freedom and the p value, and what comes after a signif
 """
 
 from _f4_13 import CODE, f_pdf, w  # noqa: F401
-from bhb.figlib import figure, tint
+from _f4_page import area
+from _f4_page import chapter_map as draw_map
+from bhb.figlib import figure
+from bhb.figlib import physics as ph
 
-F = f_pdf(3, 16)
+SIZE = (w(0.9), 1.52)
 
 
 def tests_icon(c, x, y):
-    c.point((x - 0.2, y + 0.1), r=1.1)
-    c.point((x + 0.2, y + 0.1), r=1.1)
-    c.path([(x - 0.2, y + 0.1), (x - 0.02, y - 0.12), (x + 0.1, y + 0.06), (x + 0.2, y + 0.1)],
-           color="accent", width=0.9)
+    dots = [(x - 0.13, y - 0.13), (x + 0.13, y - 0.13), (x + 0.13, y + 0.13), (x - 0.13, y + 0.13)]
+    for i in range(4):
+        for j in range(i):
+            c.segment(dots[i], dots[j], color="accent", width=0.8)
+    for p in dots:
+        c.point(p, r=1.7)
 
 
 def split_icon(c, x, y):
-    for dx in (-0.02, 0.0, 0.02):
-        c.point((x - 0.22 + dx * 3, y - 0.02 + dx), r=0.9)
-    for dx in (-0.02, 0.0, 0.02):
-        c.point((x + 0.22 + dx * 3, y + 0.08 + dx), r=0.9)
-    c.segment((x - 0.3, y - 0.02), (x - 0.12, y - 0.02), color="accent", width=1.0)
-    c.segment((x + 0.12, y + 0.08), (x + 0.3, y + 0.08), color="accent", width=1.0)
+    for x0, y0 in ((x - 0.11, y - 0.07), (x + 0.11, y + 0.07)):
+        c.segment((x0 - 0.08, y0), (x0 + 0.08, y0), color="accent", width=1.2)
+        for dx, dy in ((-0.04, -0.055), (0.0, 0.0), (0.04, 0.055)):
+            c.point((x0 + dx, y0 + dy), r=1.2)
 
 
 def ratio_icon(c, x, y):
-    c.segment((x - 0.2, y), (x + 0.2, y), width=1.2)
-    c.point((x, y + 0.13), r=1.0)
-    c.point((x, y - 0.13), r=1.0)
+    c.segment((x - 0.16, y), (x + 0.16, y), width=1.2)
+    c.point((x, y + 0.1), r=1.7)
+    c.point((x, y - 0.1), r=1.7)
 
 
 def curve_icon(c, x, y):
-    pts = [(x - 0.26 + 0.52 * i / 24, y - 0.16 + 0.42 * F(0.05 + 5.8 * i / 24)) for i in range(25)]
-    c.curve(pts, color="accent", width=0.9)
-    c.segment((x - 0.28, y - 0.16), (x + 0.28, y - 0.16), color="muted", width=0.7)
+    f = ph.Frame(c, (0, 5), (0, 0.8), box=(x - 0.2, y - 0.12, x + 0.2, y + 0.18))
+    pdf = f_pdf(3, 16)
+    c.region(area(f, pdf, 2.4, 5), k=0.4)
+    c.segment(f(0, 0), f(5, 0), color="muted", width=0.7)
+    c.curve(f.fn(pdf, 0, 5), width=1.0)
 
 
 def sign_icon(c, x, y):
-    c.segment((x, y - 0.16), (x, y + 0.16), width=1.0)
-    c.path([(x, y + 0.1), (x + 0.26, y + 0.1), (x + 0.18, y + 0.02), (x + 0.26, y - 0.06), (x, y - 0.06)],
-           color="accent", width=0.9)
+    c.segment((x, y - 0.19), (x, y + 0.2), width=1.2)
+    for s, y0 in ((1, y + 0.05), (-1, y - 0.08)):
+        c.polygon([(x - 0.06 * s, y0), (x + 0.12 * s, y0), (x + 0.18 * s, y0 + 0.05), (x + 0.12 * s, y0 + 0.1),
+                   (x - 0.06 * s, y0 + 0.1)], color="accent", width=0.9, fill="white")
 
 
 STOPS = [
-    (1.0, tests_icon, "1", ["Why not", "many t tests"]),
-    (3.0, split_icon, "2", ["Between", "and within"]),
-    (5.0, ratio_icon, "3", ["The F", "statistic"]),
-    (7.0, curve_icon, "4", ["Degrees of freedom", "and the p value"]),
-    (9.0, sign_icon, "5", ["After a", "significant result"]),
+    (tests_icon, ["Why not", "many t tests"]),
+    (split_icon, ["Between", "and within"]),
+    (ratio_icon, ["The F", "statistic"]),
+    (curve_icon, ["Degrees of freedom", "and the p value"]),
+    (sign_icon, ["After a", "significant", "result"]),
 ]
 
 
-@figure("f4-13-chapter-map", size=(w(0.9), 2.1), aspect="auto",
+@figure("f4-13-chapter-map", size=SIZE,
         alt="A path with five stops, left to right, each with a number and a small icon. One, why not many t tests,"
-            " two points joined by a jagged line. Two, between and within, two small bunches of points with a gap"
-            " between them. Three, the F statistic, a fraction bar with a dot above and a dot below. Four, degrees of"
-            " freedom and the p value, a right-skewed curve. Five, after a significant result, a signpost. The first"
-            " stop sets the problem, the middle three build the test, and the last says what comes after.")
+            " four points joined two by two with six lines. Two, between and within, two small bunches of points, each"
+            " with a line at its mean, at different heights. Three, the F statistic, a fraction bar with a dot above"
+            " and a dot below. Four, degrees of freedom and the p value, a right-skewed curve."
+            " Five, after a significant result, a signpost with two arrows. The first stop sets the problem, the"
+            " middle three build the test, and the last says what comes after.")
 def chapter_map(c):
-    c.path([(0.4, 0), (9.6, 0)], color="muted", width=1.2, arrow="->")
-    for x, icon, num, title in STOPS:
-        c.point((x, 0), color="ink", r=2.2)
-        c.circle((x, 0.95), 0.33, color="muted", width=0.8, fill=tint("ink", 0.95))
-        icon(c, x, 0.95)
-        c.text((x, 0.4), num, pos="above", size="footnotesize", color="mutedtext")
-        for k, line in enumerate(title):
-            c.text((x, -0.42 - 0.42 * k), line, pos="below", size="footnotesize")
+    draw_map(c, *SIZE, STOPS)

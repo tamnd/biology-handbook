@@ -1,16 +1,16 @@
 ---
 title: Kế hoạch trước khi nhìn
 source: content/F4-experiments-and-statistics/16-the-honest-report/01-the-plan-before-you-look.md
-source_hash: a6726a94
+source_hash: 809f6e6d
 translator: agent:f4-ch16
 reviewed_by: ""
 ---
 
 Hai nhóm thử cùng một loại thuốc trên cùng một giống chuột. Nhóm thứ nhất viết ra, trước khi chuột đến, rằng họ sẽ so sánh nhịp tim lúc nghỉ giữa một nhóm được xử lí và một nhóm đối chứng, mỗi nhóm bốn mươi con, bằng một phép thử hai mẫu, ở vạch 1 trên 20. Họ chạy phép thử đó, và báo cáo điều nó cho ra. Nhóm thứ hai thu dữ liệu rồi mới nhìn. Họ thử nhịp tim, rồi huyết áp, rồi cân nặng. Họ chia chuột theo giới và thử lại. Họ bỏ hai con trông lạ. Đâu đó giữa chừng ấy lần thử, một phép thử rơi xuống dưới vạch, và nhóm thứ hai báo cáo phép thử đó. Cả hai nhóm kết thúc với một kết quả có ý nghĩa. Chỉ kết quả của nhóm thứ nhất mang đúng nghĩa mà một kết quả có ý nghĩa phải mang.
 
-Khác biệt là kế hoạch. Nhóm thứ nhất cố định ba thứ trước khi thấy dữ liệu: câu hỏi họ sẽ hỏi, phép thử họ sẽ chạy, và số đơn vị họ sẽ đo. Một khi ba thứ đó đã cố định, phép thử có một cơ hội duy nhất để đạt hay trượt, và tỉ lệ báo động giả 1 trên 20 của Chương 10 được giữ. Nhóm thứ hai để ngỏ cả ba và chốt chúng trong lúc nhìn vào dữ liệu. Mỗi thứ để ngỏ là thêm một cơ hội cho nhiễu vượt vạch, và tỉ lệ báo động giả leo lên cao hơn hẳn mức 1 trên 20 mà vạch đã hứa. Con số mà nhóm thứ hai báo cáo như một giá trị p không còn đếm cái mà một giá trị p đếm nữa.
+Khác biệt là kế hoạch. Nhóm thứ nhất cố định ba thứ trước khi thấy dữ liệu: câu hỏi họ sẽ hỏi, phép thử họ sẽ chạy, và số đơn vị họ sẽ đo. Một khi ba thứ đó đã cố định, phép thử có một cơ hội duy nhất để đạt hay trượt, và tỉ lệ báo động giả 1 trên 20 của Chương 10 được giữ. Nhóm thứ hai để ngỏ cả ba và chốt chúng trong lúc nhìn vào dữ liệu. Mỗi thứ để ngỏ là thêm một cơ hội cho nhiễu vượt vạch, và tỉ lệ báo động giả leo lên cao hơn hẳn mức 1 trên 20 mà vạch đã hứa. Con số mà nhóm thứ hai báo cáo như một giá trị p không còn đếm cái mà một giá trị p đếm nữa. @fig:f4-16-plan-first đặt hai tỉ lệ đó cạnh nhau.
 
-::: figure fig:f4-16-plan-first {fig=f4-16-plan-first width=0.9 alt="Hai cột cho thấy cơ hội có một báo động giả khi cách xử lí không làm gì cả. Cột bên trái, có đầu đề một phép thử đã định trước, cao tới một trên hai mươi, mức mà nhóm đã chọn, và ghi đây là tỉ lệ mà vạch hứa hẹn. Cột bên phải, có đầu đề thử hai mươi phép đến khi một phép đạt, cao hơn hẳn, tới chừng mười ba trên hai mươi, và ghi tỉ lệ khi các lựa chọn còn để ngỏ. Một đường chấm ngang qua cả hai cột đánh dấu mức một trên hai mươi. Một ghi chú viết kế hoạch cố định câu hỏi, phép thử và cỡ mẫu trước khi dữ liệu đến, nên tỉ lệ báo động giả giữ ở vạch bạn vẽ."}
+::: figure fig:f4-16-plan-first {fig=f4-16-plan-first width=0.9 alt="Hai cột trên một trục từ không đến 0,6 cho thấy cơ hội có một báo động giả khi cách xử lí không làm gì cả. Cột bên trái, có đầu đề một phép thử đã định trước, cao tới một trên hai mươi, mức mà nhóm đã chọn, và ghi đây là tỉ lệ mà vạch hứa hẹn. Cột bên phải, có đầu đề thử hai mươi phép đến khi một phép đạt, cao hơn hẳn, tới chừng mười ba trên hai mươi, và ghi tỉ lệ khi các lựa chọn còn để ngỏ. Một đường chấm ngang qua cả hai cột đánh dấu mức một trên hai mươi. Một ghi chú viết kế hoạch cố định câu hỏi, phép thử và cỡ mẫu trước khi dữ liệu đến, nên tỉ lệ báo động giả giữ ở vạch bạn vẽ."}
 Tỉ lệ báo động giả, khi cách xử lí không làm gì cả, của một phép thử đã định trước và của một phân tích linh động thử hai mươi phép thử độc lập rồi báo cáo phép đầu tiên đạt. Phép thử đã định trước giữ tỉ lệ ở mức 1 trên 20 bạn đã chọn. Mỗi phép trong hai mươi phép giữ im với cơ hội 0,95, nên cơ hội ít nhất một phép vượt vạch là 1 trừ 0,95 lũy thừa 20, tức chừng 0,64, hay 13 trên 20.
 :::
 

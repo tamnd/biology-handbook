@@ -26,8 +26,8 @@ def opening_plate(c):
     yu = 4.7
     c.text((0.2, 6.5), "decided before you looked", pos="right", size="scriptsize", color="accent")
     labelled_box(c, 1.35, yu, 1.15, 0.72, ["one question", "one test", "how many"])
-    padlock(c, 0.42, yu - 1.0, 1.3)
-    c.text((0.6, yu - 1.0), "the sealed plan", pos="right", size="scriptsize", color=MUTED)
+    padlock(c, 0.42, yu - 1.06, 1.3)
+    c.text((0.6, yu - 1.06), "the sealed plan", pos="right", size="scriptsize", color=MUTED)
     c.path([(2.55, yu), (3.2, yu)], color="muted", width=0.9, arrow="->")
     labelled_box(c, 4.0, yu, 0.72, 0.42, ["the data"])
     c.path([(4.77, yu), (5.42, yu)], color="muted", width=0.9, arrow="->")
@@ -38,7 +38,7 @@ def opening_plate(c):
            color="muted", width=0.9, arrow="->")
     c.text((5.2, yu + 1.25), "the report points back to the plan", pos="below", size="scriptsize", color=MUTED)
     tick(c, 10.3, yu, 1.3)
-    c.text((10.3, yu - 0.3), "honest", pos="below", size="scriptsize", color="accent")
+    c.text((10.55, yu - 0.5), "honest", pos="below left", size="scriptsize", color="accent")
 
     # Lower path: decided after you looked.
     yl = 1.2

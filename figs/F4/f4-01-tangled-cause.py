@@ -3,36 +3,37 @@
 light, so the two change together, and the growth you measure could flow down either path. The causes are tangled.
 """
 
-from _f4_01 import CODE, box, w  # noqa: F401
+from _f4_fair import box, frame, say, w
 from bhb.figlib import figure
 
-ALT = ("A diagram of tangled causes. On the left a box reads warmth and on the right a box reads growth, with a"
-       " dashed arrow from warmth to growth marked the link you want to measure. Above them a third box reads the"
-       " place, the windowsill or the cupboard. Two solid arrows run down from the place, one to warmth and one to a"
-       " fourth box reading light, and a solid arrow runs from light to growth. Because the place sets both the"
+ALT = ("A diagram of tangled causes. On the left a box reads warmth, on the right a box reads light, and at the"
+       " bottom a box reads growth. A dashed arrow from warmth to growth is marked the link you want to measure. At"
+       " the top a fourth box reads the place, windowsill or cupboard. Two solid arrows run down from the place, one"
+       " to warmth and one to light, and a solid arrow runs from light to growth. Because the place sets both the"
        " warmth and the light, the warmth and the light change together, and the growth could flow down either path."
-       " A caption reads warmth and light are tangled, so the test cannot tell them apart.")
+       " A note in the middle reads warmth and light are tangled, so the test cannot tell them apart.")
+
+SIZE = (w(0.8), 2.9)
 
 
-@figure("f4-01-tangled-cause", size=(w(0.8), 3.0), aspect="equal", alt=ALT)
+@figure("f4-01-tangled-cause", size=SIZE, aspect="equal", alt=ALT)
 def tangled_cause(c):
-    box(c, 2.0, 2.6, 1.1, 0.6)
-    c.text((2.0, 2.6), "warmth", pos="center", size="footnotesize")
-    box(c, 8.0, 2.6, 1.1, 0.6)
-    c.text((8.0, 2.6), "growth", pos="center", size="footnotesize")
-    box(c, 2.6, 7.4, 1.1, 0.6)
-    c.text((2.6, 7.4), "the place", pos="center", size="footnotesize")
-    box(c, 6.0, 5.2, 1.0, 0.6)
-    c.text((6.0, 5.2), "light", pos="center", size="footnotesize")
+    wide, _ = frame(c, *SIZE)
+    mid = wide / 2
+    warm, light = mid - 14.0, mid + 14.0
 
-    # the link you want to measure, not yet shown fair
-    c.path([(3.2, 2.6), (6.8, 2.6)], color="mutedtext", width=1.0, dash="dashed", arrow="->")
-    c.text((5.0, 2.0), "the link you want", pos="center", size="scriptsize", color="mutedtext")
+    box(c, mid - 8.6, 22.6, mid + 8.6, 27.6)
+    say(c, mid, 25.9, "the place", "(windowsill or cupboard)")
+    for x, words in ((warm, "warmth"), (light, "light")):
+        box(c, x - 5.0, 12.6, x + 5.0, 16.0)
+        say(c, x, 14.3, words)
+    box(c, mid - 5.0, 0.4, mid + 5.0, 3.8)
+    say(c, mid, 2.1, "growth")
 
-    # the place drives both warmth and light
-    c.path([(2.3, 6.7), (2.1, 3.4)], color="ink", width=1.0, arrow="->")
-    c.path([(3.4, 7.0), (5.4, 5.7)], color="ink", width=1.0, arrow="->")
-    # light has its own path to growth
-    c.path([(6.6, 4.8), (7.5, 3.3)], color="ink", width=1.0, arrow="->")
-
-    c.text((5.0, 0.5), "warmth and light are tangled", pos="center", size="footnotesize")
+    # the place sets both, and the light has its own way to the growth
+    c.segment((mid - 5.0, 22.3), (warm + 1.4, 16.3), width=1.2, arrow="->")
+    c.segment((mid + 5.0, 22.3), (light - 1.4, 16.3), width=1.2, arrow="->")
+    c.segment((light - 1.4, 12.3), (mid + 3.2, 4.1), width=1.2, arrow="->")
+    c.segment((warm + 1.4, 12.3), (mid - 3.2, 4.1), color="muted", width=1.2, dash="dashed", arrow="->")
+    say(c, warm - 1.8, 7.4, "the link you", "want to measure", color="muted")
+    say(c, mid, 15.1, "warmth and light", "are tangled", color="accent")

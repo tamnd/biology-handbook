@@ -49,7 +49,7 @@ def fork_icon(c, x, y, s=1.0):
         c.segment(start, (start[0] + 0.26 * s, start[1] + 0.1 * s), color="muted", width=0.8)
         c.segment(start, (start[0] + 0.26 * s, start[1] - 0.1 * s), color="muted", width=0.8)
     for dy in (0.24, 0.04, -0.04, -0.24):
-        c.point((x + 0.26 * s, y + dy * s), r=1.2)
+        c.point((x + 0.24 * s, y + dy * s), r=1.2)
 
 
 def target_icon(c, x, y, s=1.0):
@@ -69,9 +69,10 @@ def interval_icon(c, x, y, s=1.0):
 
 
 def share_icon(c, x, y, s=1.0):
-    """A folder passed between two hands, drawn as a folder with an arrow in and an arrow out."""
-    c.rounded_rect(x - 0.17 * s, y - 0.12 * s, x + 0.17 * s, y + 0.12 * s, 0.03 * s, width=0.9, fill=tint("ink", 0.94))
-    c.segment((x - 0.17 * s, y + 0.12 * s), (x - 0.04 * s, y + 0.12 * s), width=0.9)
+    """A folder with a tab, an arrow in and an arrow out."""
+    c.path([(x + dx * s, y + dy * s) for dx, dy in
+            [(-0.17, -0.13), (0.17, -0.13), (0.17, 0.1), (0.02, 0.1), (-0.02, 0.15), (-0.17, 0.15)]],
+           closed=True, width=0.9, fill=tint("ink", 0.88))
     c.path([(x - 0.52 * s, y), (x - 0.22 * s, y)], color="muted", width=0.9, arrow="->")
     c.path([(x + 0.22 * s, y), (x + 0.52 * s, y)], color="muted", width=0.9, arrow="->")
 

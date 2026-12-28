@@ -3,55 +3,50 @@
 sort the units by it, then cut the sorted list in half.
 """
 
-from _f4_03 import CODE, w  # noqa: F401
+from _f4_fair import frame, say, w
 from bhb.figlib import figure, tint
 
 ALT = ("Three columns show how a random number list turns an ordered row of units into a shuffled plan. The left"
        " column lists twelve seedlings in order, labelled one to twelve, each paired with a random number drawn"
        " beside it. The middle column shows the same twelve seedlings sorted by their random number, so their order"
-       " is now mixed. The right column shows the sorted list cut in half, with the top six sent to the fed group"
-       " and the bottom six sent to the control group, and the fed and unfed units now sitting in no pattern. An"
-       " arrow runs from left to right across the three columns, labelled give each unit a random number, sort by"
-       " it, then cut in half.")
+       " is now mixed. The right column shows the sorted list cut in half, with the top six sent to the fed group and"
+       " the bottom six sent to the control group, and the fed and unfed units now sitting in no pattern. An arrow"
+       " runs from left to right across the three columns, labelled give each unit a random number, sort by it, then"
+       " cut in half.")
 
-# unit label and its random number, then the sorted order
+SIZE = (w(0.85), 3.5)
+# each unit with its random number
 UNITS = [(1, 0.72), (2, 0.14), (3, 0.58), (4, 0.91), (5, 0.33), (6, 0.06),
          (7, 0.80), (8, 0.47), (9, 0.21), (10, 0.65), (11, 0.39), (12, 0.88)]
+FIRST, PITCH = 25.2, 2.2
+LISTED, SORTED, CUT = 3.6, 17.6, 31.6  # the middle of the unit labels in each column
 
 
-def chip(c, x, y, label, fill=None):
-    c.rounded_rect(x - 0.5, y - 0.22, x + 0.5, y + 0.22, 0.06, color="ink", width=0.9, fill=fill)
-    c.text((x, y), label, pos="center", size="scriptsize")
+def chip(c, x, y, unit, fill="white"):
+    c.rounded_rect(x - 1.5, y - 0.9, x + 1.5, y + 0.9, 0.3, width=0.8, fill=fill)
+    say(c, x, y, str(unit))
 
 
-@figure("f4-03-randomise", size=(w(0.85), 3.4), aspect="equal", alt=ALT)
+@figure("f4-03-randomise", size=SIZE, aspect="equal", alt=ALT)
 def randomise(c):
-    top = 8.6
-    dy = 0.68
-    # left column: units in order, with a random number beside each
-    c.text((1.1, top + 0.7), "in order", pos="center", size="scriptsize", color="mutedtext")
-    for i, (u, r) in enumerate(UNITS):
-        y = top - i * dy
-        chip(c, 0.8, y, str(u))
-        c.text((1.9, y), f"{r:.2f}", pos="center", size="scriptsize", color="mutedtext")
-    # middle column: sorted by the random number
-    srt = sorted(UNITS, key=lambda t: t[1])
-    c.text((5.0, top + 0.7), "sorted by it", pos="center", size="scriptsize", color="mutedtext")
-    for i, (u, r) in enumerate(srt):
-        y = top - i * dy
-        chip(c, 5.0, y, str(u))
-    # right column: cut in half
-    c.text((9.0, top + 0.7), "cut in half", pos="center", size="scriptsize", color="mutedtext")
-    for i, (u, r) in enumerate(srt):
-        y = top - i * dy
-        fed = i < 6
-        chip(c, 9.0, y, str(u), fill=tint("accent", 0.85) if fed else tint("ink", 0.92))
-    c.text((9.0, top - 6 * dy + 0.34), "fed", pos="center", size="scriptsize", color="accent")
-    c.text((9.0, top - 6 * dy - 0.02), "control", pos="center", size="scriptsize", color="mutedtext")
-    c.segment((9.8, top - 5.5 * dy), (9.8, top - 2.5 * dy), color="accent", width=1.1)
-    c.segment((9.8, top - 11.5 * dy), (9.8, top - 6.5 * dy), color="mutedtext", width=1.1)
-    # arrows between the columns
-    c.path([(2.6, top - 5.5 * dy), (4.2, top - 5.5 * dy)], color="muted", width=1.0, arrow="->")
-    c.path([(5.9, top - 5.5 * dy), (8.1, top - 5.5 * dy)], color="muted", width=1.0, arrow="->")
-    c.text((5.0, top - 12 * dy + 0.1), "give each unit a random number, sort by it, then cut in half",
-           pos="center", size="scriptsize")
+    wide, _ = frame(c, *SIZE)
+    say(c, wide / 2, 32.7, "give each unit a random number, sort by it, then cut in half")
+    c.segment((1.0, 30.8), (wide - 1.0, 30.8), color="muted", width=1.1, arrow="->")
+    order = sorted(UNITS, key=lambda unit: unit[1])
+    for x, words, units in ((LISTED, "in order", UNITS), (SORTED, "sorted by it", order)):
+        say(c, x + 1.8, 28.2, words, color="muted")
+        for k, (unit, number) in enumerate(units):
+            y = FIRST - PITCH * k
+            chip(c, x, y, unit)
+            say(c, x + 2.6, y, f"{number:.2f}", pos="right", color="muted")
+    say(c, CUT + 1.8, 28.2, "cut in half", color="muted")
+    for k, (unit, _) in enumerate(order):
+        chip(c, CUT, FIRST - PITCH * k, unit, fill=tint("accent", 0.8) if k < 6 else "white")
+    for name, first, last, color in (("fed", 0, 5, "accent"), ("control", 6, 11, "muted")):
+        top, low = FIRST - PITCH * first + 0.9, FIRST - PITCH * last - 0.9
+        c.segment((CUT + 2.6, low), (CUT + 2.6, top), color=color, width=1.4)
+        say(c, CUT + 3.8, (top + low) / 2, name, pos="right", color=color)
+    cut = FIRST - 5.5 * PITCH
+    c.segment((CUT - 3.4, cut), (wide - 0.6, cut), width=0.9, dash="dashed")
+    for x in (LISTED, SORTED):
+        c.segment((x + 7.0, cut), (x + 10.2, cut), color="muted", width=1.1, arrow="->")

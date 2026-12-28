@@ -2,7 +2,7 @@
 the labels, as a histogram. The observed result sits alone at the far right.
 """
 
-from _f4_09 import CODE, NULL, histogram, w  # noqa: F401
+from _f4_09 import CODE, NULL, frame, histogram, w  # noqa: F401
 from bhb.figlib import figure
 
 ALT = ("A histogram of the difference of group means over all twenty deals of the labels. The horizontal axis runs"
@@ -12,17 +12,12 @@ ALT = ("A histogram of the difference of group means over all twenty deals of th
        " at plus nine, is shaded and an arrow above it reads observed, nine millimetres. That bar is the only deal as"
        " wide as the real result.")
 
-X0, DX, Y0, HBAR, HALF = 0.34, 0.68, 0.4, 1.3, 0.26
-
-
 @figure("f4-09-null-distribution", size=(w(0.85), 3.0), aspect="auto", alt=ALT)
 def null_distribution(c):
-    c.axes(0, 6.95, 0, 4.8, xlabel=r"\text{difference of means (mm)}", ylabel=r"\text{number of deals}",
-           xticks=(), yticks=(0, 1, 2, 3))
-    xs = histogram(c, NULL, X0, DX, Y0, HBAR, HALF, shade=(9,))
-    for (val, _cnt), x in zip(NULL, xs):
-        c.text((x, Y0 - 0.18), f"{val:+d}", pos="below", size="scriptsize", color="mutedtext")
-    xobs = xs[-1]
-    c.path([(xobs - 0.9, 3.4), (xobs - 0.1, Y0 + HBAR + 0.15)], color="accent", width=1.0, arrow="->")
-    c.text((xobs - 1.0, 3.7), "observed", pos="left", size="scriptsize", color="accent")
-    c.text((xobs - 1.0, 3.2), "9 mm", pos="left", size="scriptsize", color="accent")
+    values = [v for v, _ in NULL]
+    frame(c, (-10.4, 10.4), (0, 3.2), xname=r"\text{difference of means (mm)}", yname=r"\text{number of deals}",
+          xticks=values, xticklabels=[f"{v:+d}" for v in values], yticks=(0, 1, 2, 3))
+    histogram(c, NULL, shade=(9,))
+    c.path([(9, 1.75), (9, 1.08)], color="accent", width=1.0, arrow="->")
+    c.text((9, 1.98), "9 mm", pos="center", color="accent")
+    c.text((9, 2.2), "observed", pos="center", color="accent")

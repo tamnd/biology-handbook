@@ -10,7 +10,7 @@ title: Summary
 
 @fig:f4-13-summary puts the chapter on one picture.
 
-::: figure fig:f4-13-summary {fig=f4-13-summary width=0.9 alt="A single picture of the method. On the left a web of six jagged lines joining four groups is crossed through, marked many t tests, with a note that the false-alarm chance climbs. An arrow points right to one box marked analysis of variance, which holds two spreads: a wide gap between four group means and a tight spread within one group, with a fraction F equals between over within beside them. Below the box a short path reads F, then degrees of freedom, then a p value. A banner across the top reads one test for the one question."}
+::: figure fig:f4-13-summary {fig=f4-13-summary width=0.9 alt="A single picture of the method. On the left a web of six lines joining four points, marked many t tests, is crossed out, with a note that the false-alarm chance climbs. An arrow points right to one box marked analysis of variance. In the box stand two tight groups of points, each with a line at its mean. A bracket marks the wide gap between the two means as between, a smaller bracket marks the spread of one group as within, and beside them stands the fraction F equals between over within. Below the box a short path reads F, then degrees of freedom, then a p value. A heading across the top reads one test for the one question."}
 The chapter in one picture. Cover the labels and say why the web of many t tests is crossed out, what the one box measures against what, and what the F statistic becomes once you add the degrees of freedom.
 :::
 

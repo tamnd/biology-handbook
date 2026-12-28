@@ -2,70 +2,62 @@
 quantities, the power curve, and a sample-size calculation.
 """
 
-import math
+from _f4_15 import CODE, normal_pdf, power, w  # noqa: F401
+from _f4_page import chapter_map as draw_map
+from bhb.figlib import figure
+from bhb.figlib import physics as ph
 
-from _f4_15 import CODE, normal_pdf, w  # noqa: F401
-from bhb.figlib import figure, tint
-
-G = normal_pdf(0.0, 1.0)
+SIZE = (w(0.9), 1.36)
 
 
 def power_icon(c, x, y):
-    # two overlapping bells
-    left = [(x - 0.28 + 0.34 * i / 20, y - 0.16 + 0.42 * G(-1.1 + 2.2 * i / 20)) for i in range(21)]
-    right = [(x - 0.06 + 0.34 * i / 20, y - 0.16 + 0.42 * G(-1.1 + 2.2 * i / 20)) for i in range(21)]
-    c.curve(left, color="muted", width=0.8)
-    c.curve(right, color="accent", width=0.9)
+    base = y - 0.09
+    c.segment((x - 0.2, base), (x + 0.2, base), color="muted", width=0.7)
+    f = ph.Frame(c, (-5, 5), (0, 0.4), box=(x - 0.2, base, x + 0.2, base + 0.2))
+    for mean, color in ((-1.5, "muted"), (1.5, "accent")):
+        c.curve(f.fn(normal_pdf(mean, 1.0), mean - 3.2, mean + 3.2, 40), color=color, width=1.0)
 
 
 def effect_icon(c, x, y):
-    c.point((x - 0.16, y + 0.06), r=1.1)
-    c.point((x + 0.16, y + 0.06), r=1.1, color="accent")
-    c.segment((x - 0.16, y + 0.06), (x + 0.16, y + 0.06), color="muted", width=0.8)
-    c.segment((x - 0.2, y - 0.14), (x + 0.2, y - 0.14), color="mutedtext", width=0.8)
+    c.segment((x - 0.13, y + 0.06), (x + 0.13, y + 0.06), color="muted", width=0.8)
+    c.point((x - 0.13, y + 0.06), r=1.8)
+    c.point((x + 0.13, y + 0.06), r=1.8, color="accent")
+    c.segment((x - 0.17, y - 0.08), (x + 0.17, y - 0.08), width=1.0)
 
 
 def four_icon(c, x, y):
-    pts = [(x, y + 0.17), (x + 0.2, y), (x, y - 0.17), (x - 0.2, y)]
-    for i in range(4):
-        c.segment(pts[i], pts[(i + 1) % 4], color="muted", width=0.8)
-        c.point(pts[i], r=1.0, color="accent")
+    c.circle((x, y), 0.14, color="muted", width=0.8)
+    for dx, dy in ((0, 0.14), (0.14, 0), (0, -0.14), (-0.14, 0)):
+        c.point((x + dx, y + dy), r=1.8, color="accent")
 
 
 def curve_icon(c, x, y):
-    # a curve that climbs at once and then levels off
-    pts = [(x - 0.26 + 0.52 * i / 24, y - 0.16 + 0.36 * (1 - math.exp(-i / 8.0))) for i in range(25)]
-    c.curve(pts, color="accent", width=0.9)
-    c.segment((x - 0.28, y - 0.16), (x + 0.28, y - 0.16), color="muted", width=0.7)
+    f = ph.Frame(c, (0, 130), (0, 1), box=(x - 0.17, y - 0.12, x + 0.17, y + 0.12))
+    c.segment(f(0, 0), f(130, 0), color="muted", width=0.7)
+    c.curve([f(n, power(n, 0.5)) for n in range(2, 131, 4)], width=1.1)
 
 
 def calc_icon(c, x, y):
-    c.segment((x - 0.22, y), (x + 0.22, y), width=1.2)
-    c.text((x, y + 0.1), "16", pos="center", size="scriptsize", color="mutedtext")
-    c.label((x, y - 0.14), r"\delta^2", pos="center", size="scriptsize", color="accent")
+    c.segment((x - 0.12, y), (x + 0.12, y), width=1.0)
+    c.text((x, y + 0.1), "16")
+    c.label((x, y - 0.11), r"\delta^2", pos="center", size="footnotesize", color="accent")
 
 
 STOPS = [
-    (1.0, power_icon, "1", ["Power of", "a test"]),
-    (3.0, effect_icon, "2", ["The effect", "size"]),
-    (5.0, four_icon, "3", ["The four", "quantities"]),
-    (7.0, curve_icon, "4", ["The power", "curve"]),
-    (9.0, calc_icon, "5", ["A sample-size", "calculation"]),
+    (power_icon, ["The power of", "a test"]),
+    (effect_icon, ["The effect", "size"]),
+    (four_icon, ["The four", "quantities"]),
+    (curve_icon, ["The power", "curve"]),
+    (calc_icon, ["A sample-size", "calculation"]),
 ]
 
 
-@figure("f4-15-chapter-map", size=(w(0.9), 2.1), aspect="auto",
+@figure("f4-15-chapter-map", size=SIZE,
         alt="A path with five stops, left to right, each with a number and a small icon. One, the power of a test,"
-            " two overlapping bell curves. Two, the effect size, two points a gap apart above a scale bar. Three, the"
-            " four quantities, four dots joined in a ring. Four, the power curve, a rising curve that levels off. Five, a"
-            " sample-size calculation, the fraction sixteen over delta squared. The first two stops set up the idea,"
-            " the middle joins the quantities, and the last two read and work the numbers.")
+            " two overlapping bell curves. Two, the effect size, a gap between two points above a line that stands for"
+            " the spread. Three, the four quantities, four dots joined in a ring. Four, the power curve, a rising curve"
+            " that levels off near the top. Five, a sample-size calculation, the fraction sixteen over delta squared."
+            " The first two stops name the power and the effect size, the third links the four quantities, and the last"
+            " two read the link as a curve and as a number.")
 def chapter_map(c):
-    c.path([(0.4, 0), (9.6, 0)], color="muted", width=1.2, arrow="->")
-    for x, icon, num, title in STOPS:
-        c.point((x, 0), color="ink", r=2.2)
-        c.circle((x, 0.95), 0.33, color="muted", width=0.8, fill=tint("ink", 0.95))
-        icon(c, x, 0.95)
-        c.text((x, 0.4), num, pos="above", size="footnotesize", color="mutedtext")
-        for k, line in enumerate(title):
-            c.text((x, -0.42 - 0.42 * k), line, pos="below", size="footnotesize")
+    draw_map(c, *SIZE, STOPS)

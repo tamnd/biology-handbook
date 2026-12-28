@@ -10,7 +10,7 @@ title: Summary
 
 @fig:f4-12-summary puts the chapter on one picture.
 
-::: figure fig:f4-12-summary {fig=f4-12-summary width=0.9 alt="A single picture of the method for counts. On the left, one count becomes a proportion with a standard error bar. In the middle, two paired bars of observed against expected feed into the chi-square sum, written as the sum of squared gaps over expected. On the right, a two by two table feeds the same chi-square sum, with a note that the expected counts come from the margins. An arrow from the chi-square sum points to a chi-square curve with its tail shaded, labelled p value. A small flag at the bottom reads if any expected count is below five, use the exact test. A banner across the top reads compare what you saw against what no effect would give."}
+::: figure fig:f4-12-summary {fig=f4-12-summary width=0.9 alt="A single picture of the method for counts. On the left, one count becomes a proportion with a standard error bar. In the middle, two paired bars of observed against expected feed into the chi-square sum, written as the sum of squared gaps over expected. On the right, a two by two table with its margins shaded feeds the same chi-square sum, because the expected counts come from the margins. An arrow from the chi-square sum points to a chi-square curve with its tail shaded, labelled p value. A note at the bottom reads if any expected count is below five, use the exact test. A heading across the top reads compare what you saw against what no effect would give."}
 The chapter in one picture. Cover the labels and say how a count becomes a proportion, how observed and expected counts make the chi-square statistic, where the expected counts come from in a table, and when to swap in the exact test.
 :::
 

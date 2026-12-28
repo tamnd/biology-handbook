@@ -1,7 +1,7 @@
 ---
 title: Mỗi thành viên một cơ hội đã biết
 source: content/F4-experiments-and-statistics/05-taking-a-sample/02-every-member-a-known-chance.md
-source_hash: daaf5546
+source_hash: 64b71374
 translator: agent:f4-ch05
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một mẫu công bằng khi bạn lấy phán đoán của chính mình ra kh�
 
 Quy tắc giản dị nhất như vậy là mẫu ngẫu nhiên đơn. Hãy liệt kê mọi thành viên của quần thể, cho mỗi thành viên một con số, và rút các số bạn cần một cách ngẫu nhiên, như bạn đã học rút ở Chương 3. Khi đó mọi thành viên có cùng cơ hội để được rút, và con nào ra là do lượt rút ngẫu nhiên định và không do gì về bạn. @fig:f4-05-frame-and-draw cho thấy ý tưởng: một danh sách của cả quần thể bên trái, một tập các lượt rút ngẫu nhiên ở giữa, và một nhúm chúng chọn ra bên phải.
 
-::: figure fig:f4-05-frame-and-draw {fig=f4-05-frame-and-draw width=0.85 alt="Một sơ đồ gồm ba cột. Cột bên trái là một danh sách đánh số mang tiêu đề khung lấy mẫu, với các hàng từ một đến mười hai, mỗi hàng một hình nhỏ đại diện cho một thành viên của quần thể. Cột ở giữa mang tiêu đề rút ngẫu nhiên và cho thấy một con xúc xắc và ba mẩu giấy mang các số bốn, bảy và mười một. Cột bên phải mang tiêu đề mẫu và cho thấy ba thành viên có số được rút, thành viên bốn, bảy và mười một, được nhấc ra khỏi danh sách. Một mũi tên chạy từ khung qua lượt rút đến mẫu. Một ghi chú bên dưới ghi mọi thành viên có cùng cơ hội đã biết để được rút."}
+::: figure fig:f4-05-frame-and-draw {fig=f4-05-frame-and-draw width=0.85 alt="Một sơ đồ gồm ba cột, mỗi cột trong một khung. Cột bên trái là một danh sách đánh số mang tiêu đề khung lấy mẫu, với các số từ một đến mười hai xếp thành hai cột, mỗi số cạnh một hình nhỏ đại diện cho một thành viên của quần thể. Cột ở giữa mang tiêu đề rút ngẫu nhiên và cho thấy một con xúc xắc và ba mẩu giấy mang các số bốn, bảy và mười một. Cột bên phải mang tiêu đề mẫu và cho thấy ba thành viên có số được rút, thành viên bốn, bảy và mười một, cũng được tô màu trong danh sách. Một mũi tên chạy từ khung lấy mẫu đến lượt rút và một mũi tên nữa từ lượt rút đến mẫu. Một ghi chú bên dưới ghi mọi thành viên có cùng cơ hội đã biết để được rút."}
 Mẫu ngẫu nhiên đơn. Bạn liệt kê cả quần thể, cái khung, cho mỗi thành viên một con số, và rút các số bạn cần một cách ngẫu nhiên. Thành viên bốn, bảy và mười một ra lần này; một lượt rút thứ hai sẽ chọn một bộ ba khác. Vì lượt rút mù trước mọi thứ về các thành viên, mỗi thành viên có cùng cơ hội đã biết để ở trong mẫu.
 :::
 

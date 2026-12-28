@@ -1,5 +1,8 @@
 # F4, Chapter 9, fig:p-value-tail. The one-sided and two-sided tails shaded.
-"one-sided": "một phía"
-"two-sided": "hai phía"
+"(a)~one-sided": "(a)~một phía"
+"(b)~two-sided": "(b)~hai phía"
+"$\\text{difference of means (mm)}$": "$\\text{hiệu hai trung bình (mm)}$"
+"$\\text{number of deals}$": "$\\text{số lần chia}$"
+"observed": "quan sát được"
 "1 deal in 20, p = 0.05": "1 lần chia trong 20, p = 0.05"
 "2 deals in 20, p = 0.10": "2 lần chia trong 20, p = 0.10"

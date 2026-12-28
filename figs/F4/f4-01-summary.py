@@ -4,49 +4,44 @@ and are alike in all else; the difference in the measure belongs to that one thi
 tangle, cut by holding a cause the same or by letting chance split the groups.
 """
 
-from _f4_01 import CODE, ruler, spoon, tray, w  # noqa: F401
+from _f4_fair import box, fork, frame, ruler, say, spoon, tray, w
 from bhb.figlib import figure
 
-ALT = ("A single picture of a fair question. In the middle, one pool of alike units splits into two groups. An arrow"
-       " to the left group is labelled the one thing that differs, and the two groups are marked alike in all else."
-       " Below, the two groups lead to a measure, a ruler, and a two-headed arrow between the results is labelled"
-       " the difference belongs to the one thing. To the side, a small warning marks a tangle, where a second arrow"
-       " reaches the result from outside, with the note hold it the same or let chance split the groups. A banner"
+ALT = ("A single picture of a fair question. At the top, one tray of alike seedlings splits into two groups. The left"
+       " group gets a spoon of plant food and the right group gets an empty spoon with a stroke across it, and a"
+       " label between them reads the one thing that differs. The two groups are marked alike in all else. Each group"
+       " has a ruler beside it to measure the height, and a two-headed arrow between the results is labelled the"
+       " difference belongs to the one thing. To the side, a small warning marks a tangle, where a second arrow"
+       " reaches the result from outside, with the note hold it the same, or let chance split the groups. A banner"
        " across the top reads name the comparison, change one thing, name the measure.")
 
-LX, RX = 3.0, 6.6
+SIZE = (w(0.7), 3.5)
+LEFT, POOL, RIGHT = 4.9, 12.6, 20.3
 
 
-def warning(c, x, y, s=0.5):
-    c.spline([(x, y + s), (x + s, y - s * 0.7), (x - s, y - s * 0.7), (x, y + s)],
-             color="accent", width=1.1, closed=True)
-    c.text((x, y - 0.2), "!", pos="center", size="footnotesize", color="accent")
-
-
-@figure("f4-01-summary", size=(w(0.7), 3.4), aspect="equal", alt=ALT)
+@figure("f4-01-summary", size=SIZE, aspect="equal", alt=ALT)
 def summary(c):
-    c.text((5.0, 9.6), "name the comparison, change one thing, name the measure",
-           pos="center", size="scriptsize")
+    wide, high = frame(c, *SIZE)
+    box(c, 0.1, high - 3.0, wide - 0.1, high - 0.1)
+    say(c, wide / 2, high - 1.55, "name the comparison, change one thing, name the measure")
 
-    tray(c, 4.8, 8.0, n=4, h=0.8)
-    c.path([(4.8, 7.3), (LX, 6.5)], color="muted", width=1.0, arrow="->")
-    c.path([(4.8, 7.3), (RX, 6.5)], color="muted", width=1.0, arrow="->")
+    # one pool, two groups, one difference
+    tray(c, POOL, 24.6, [2.6] * 4, half=3.6, deep=1.6)
+    fork(c, POOL, 24.4, LEFT, RIGHT, 20.2)
+    say(c, POOL, 21.0, "the one thing", "that differs")
+    for x, fed, grown in ((LEFT, True, 5.6), (RIGHT, False, 3.6)):
+        spoon(c, x - 0.4, 17.6, food=fed)
+        tray(c, x, 6.0, [grown] * 3, half=2.9)
+    ruler(c, 0.3, 6.0, 14.0)
+    ruler(c, 23.8, 6.0, 14.0)
+    say(c, POOL, 11.0, "alike in", "all else")
+    c.segment((LEFT, 4.4), (RIGHT, 4.4), color="accent", width=1.3, arrow="<->")
+    say(c, POOL, 2.0, "the difference belongs to the one thing")
 
-    tray(c, LX, 5.2, n=3, h=1.0)
-    spoon(c, LX, 6.7, crossed=False)
-    tray(c, RX, 5.2, n=3, h=1.0)
-    spoon(c, RX, 6.7, crossed=True)
-    c.text((1.6, 6.8), "the one thing", pos="right", size="scriptsize", color="mutedtext")
-    c.text((1.6, 6.3), "that differs", pos="right", size="scriptsize", color="mutedtext")
-    c.text((4.8, 3.9), "alike in all else", pos="center", size="scriptsize", color="mutedtext")
-
-    ruler(c, LX, 2.6)
-    ruler(c, RX, 2.6)
-    c.path([(LX + 1.1, 1.8), (RX - 1.1, 1.8)], color="ink", width=1.0, arrow="<->")
-    c.text((4.8, 1.1), "the difference belongs to the one thing", pos="center", size="scriptsize")
-
-    warning(c, 9.0, 5.2)
-    c.path([(9.0, 4.5), (RX + 1.1, 2.9)], color="mutedtext", width=0.9, dash="dashed", arrow="->")
-    c.text((9.3, 4.0), "a tangle:", pos="left", size="scriptsize", color="mutedtext")
-    c.text((9.3, 3.5), "hold it the same, or", pos="left", size="scriptsize", color="mutedtext")
-    c.text((9.3, 3.0), "let chance split the groups", pos="left", size="scriptsize", color="mutedtext")
+    # a tangle reaches the result from outside
+    tx = 30.4
+    c.path([(tx - 1.9, 25.0), (tx + 1.9, 25.0), (tx, 28.3)], width=1.1, closed=True)
+    c.segment((tx, 27.0), (tx, 26.2), width=1.1)
+    c.point((tx, 25.6), r=0.7)
+    say(c, tx, 23.2, "a tangle:", "hold it the same,", "or let chance", "split the groups")
+    c.segment((tx, 17.2), (25.4, 11.0), color="muted", width=1.1, dash="dashed", arrow="->")

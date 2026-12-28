@@ -4,50 +4,42 @@ which gets the food, and a comparison group, which gets everything else the same
 the food, so the difference in height coming out belongs to the food.
 """
 
-from _f4_01 import CODE, ruler, spoon, tray, w  # noqa: F401
+from _f4_fair import fork, frame, ruler, say, spoon, tray, w
 from bhb.figlib import figure
 
 ALT = ("A diagram of a fair test. At the top, one pool of seedlings, all alike, is split by a downward fork into two"
        " groups of equal size. The left group is labelled treatment and receives a spoon of plant food, drawn as a"
        " small spoon. The right group is labelled comparison and receives everything the treatment group receives"
-       " except the food, drawn as the same spoon crossed out. Below each group a row of equal pots shows the same"
-       " soil, the same water and the same light for both. At the bottom a ruler measures the final height of each"
-       " group, and a two-headed arrow between the two heights is labelled the difference belongs to the food. A"
+       " except the food, drawn as the same spoon crossed out. Below each group a tray of equal seedlings shows the"
+       " same soil, the same water and the same light for both. At the bottom a ruler measures the final height of"
+       " each group, and a two-headed arrow between the two heights is labelled the difference belongs to the food. A"
        " side note reads one thing differs, everything else is held the same.")
 
-LX, RX = 2.6, 7.4
+SIZE = (w(0.85), 3.6)
 
 
-@figure("f4-01-two-groups", size=(w(0.85), 3.4), aspect="equal", alt=ALT)
+@figure("f4-01-two-groups", size=SIZE, aspect="equal", alt=ALT)
 def two_groups(c):
-    # one pool of alike seedlings at the top
-    tray(c, 5.0, 8.6, n=4, h=0.9)
-    c.text((5.0, 10.0), "one pool of alike seedlings", pos="center", size="footnotesize")
+    wide, _ = frame(c, *SIZE)
+    mid = wide / 2
+    left, right = mid - 14.0, mid + 14.0
 
-    # the fork
-    c.path([(5.0, 7.7), (LX, 6.8)], color="muted", width=1.0, arrow="->")
-    c.path([(5.0, 7.7), (RX, 6.8)], color="muted", width=1.0, arrow="->")
+    say(c, mid, 33.6, "one pool of alike seedlings")
+    say(c, 0, 31.0, "one thing differs,", "all else held the same", pos="right", color="muted")
+    tray(c, mid, 27.0, [2.4] * 6, half=5.2, deep=1.6)
+    fork(c, mid, 26.8, left, right, 23.6)
 
-    # treatment group, with food
-    tray(c, LX, 5.4, n=3, h=1.1)
-    spoon(c, LX, 7.0, crossed=False)
-    c.text((LX, 6.4), "treatment", pos="center", size="footnotesize")
-    c.text((LX, 7.6), "food", pos="above", size="footnotesize")
-
-    # comparison group, no food
-    tray(c, RX, 5.4, n=3, h=1.1)
-    spoon(c, RX, 7.0, crossed=True)
-    c.text((RX, 6.4), "comparison", pos="center", size="footnotesize")
-    c.text((RX, 7.6), "no food", pos="above", size="footnotesize")
-
-    c.text((5.0, 4.0), "same soil, water, light", pos="center", size="footnotesize", color="mutedtext")
-
-    # measure the height of each
-    ruler(c, LX, 2.3)
-    ruler(c, RX, 2.3)
-    c.text((5.0, 2.6), "measure the height", pos="center", size="scriptsize", color="mutedtext")
-    c.path([(LX + 1.2, 1.4), (RX - 1.2, 1.4)], color="ink", width=1.0, arrow="<->")
-    c.text((5.0, 0.7), "the difference belongs to the food", pos="center", size="footnotesize")
-
-    c.text((0.2, 8.6), "one thing differs,", pos="right", size="scriptsize", color="mutedtext")
-    c.text((0.2, 8.1), "all else held the same", pos="right", size="scriptsize", color="mutedtext")
+    for x, name, fed, words, grown in ((left, "treatment", True, "food", 6.2),
+                                       (right, "comparison", False, "no food", 4.0)):
+        say(c, x, 22.2, name)
+        spoon(c, x - 2.6, 19.5, food=fed)
+        say(c, x + 0.6, 19.5, words, pos="right")
+        tray(c, x, 12.8, [2.4] * 4, half=3.8, deep=1.6)
+        c.segment((x, 12.4), (x, 10.2), color="muted", width=1.0, arrow="->")
+        tray(c, x, 0.8, [grown] * 4, half=3.8, deep=1.6)
+    say(c, mid, 14.6, "same soil, water, light")
+    ruler(c, left + 4.9, 0.8, 9.8)
+    ruler(c, right - 6.0, 0.8, 9.8)
+    say(c, mid, 8.2, "measure the height", color="muted")
+    c.segment((left + 7.0, 6.3), (right - 7.0, 6.3), color="accent", width=1.3, arrow="<->")
+    say(c, mid, 4.4, "the difference", "belongs to the food")

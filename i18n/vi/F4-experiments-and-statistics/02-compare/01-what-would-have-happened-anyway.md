@@ -1,7 +1,7 @@
 ---
 title: Điều gì đã xảy ra dù sao
 source: content/F4-experiments-and-statistics/02-compare/01-what-would-have-happened-anyway.md
-source_hash: b7d66dec
+source_hash: c1d766ff
 translator: agent:f4-ch02
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Vì sao nhóm được xử lí không thể tự nói cho mình? Vì sinh vật
 
 @fig:f4-02-what-happens-anyway nêu điểm bằng hai bức tranh. Bên trái, một nhóm được xử lí khởi đầu thấp và kết thúc cao, và dễ bị cám dỗ để đọc toàn bộ sự tăng là công của cách xử lí. Bên phải, một nhóm đối chứng trồng cạnh nó cũng tăng, gần hết đường, một mình. Hiệu ứng của cách xử lí chỉ là khoảng cách giữa hai đầu, không phải toàn bộ sự tăng của nhóm được xử lí. Không có đối chứng, bạn sẽ tuyên bố cả sự tăng, và sai bằng đúng chiều cao của đối chứng.
 
-::: figure fig:f4-02-what-happens-anyway {fig=f4-02-what-happens-anyway width=0.85 alt="Hai bảng, mỗi bảng là một biểu đồ trước và sau đơn giản với một mức xuất phát bên trái và một mức kết thúc bên phải. Bảng trái, tiêu đề chỉ nhóm được xử lí, cho thấy một đường khởi đầu thấp và kết thúc cao, với một dấu ngoặc cao bên phải ghi nhãn tăng, và một ghi chú cám dỗ ghi tất cả cái này là do xử lí, với một dấu hỏi. Bảng phải, tiêu đề xử lí so với đối chứng, cho thấy hai đường từ cùng một điểm xuất phát thấp. Đường đối chứng tăng gần hết đường một mình và kết thúc ở một mức giữa. Đường được xử lí kết thúc cao hơn. Một dấu ngoặc ngắn giữa hai mức kết thúc ghi nhãn hiệu ứng, và một ghi chú ghi chỉ khoảng cách thuộc về cách xử lí. Hình cho thấy rằng đối chứng tiết lộ bao nhiêu sự tăng sẽ đã xảy ra dù sao."}
+::: figure fig:f4-02-what-happens-anyway {fig=f4-02-what-happens-anyway width=0.85 alt="Hai bảng, mỗi bảng là một biểu đồ trước và sau đơn giản với một mức xuất phát bên trái và một mức kết thúc bên phải. Bảng trái, tiêu đề chỉ nhóm được xử lí, cho thấy một đường khởi đầu thấp và kết thúc cao, với một dấu ngoặc cao bên phải ghi nhãn tăng, và một ghi chú cám dỗ ghi tất cả cái này là do xử lí, với một dấu hỏi. Bảng phải, tiêu đề xử lí so với đối chứng, cho thấy hai đường từ cùng một điểm xuất phát thấp. Đường đối chứng tăng gần hết đường một mình và kết thúc ở một mức giữa. Đường được xử lí kết thúc cao hơn. Một dấu ngoặc ngắn giữa hai mức kết thúc ghi nhãn hiệu ứng, một dấu ngoặc thứ hai từ mức xuất phát lên tới mức kết thúc của đối chứng ghi nhãn dù sao, và một ghi chú ghi chỉ khoảng cách thuộc về cách xử lí. Hình cho thấy rằng đối chứng tiết lộ bao nhiêu sự tăng sẽ đã xảy ra dù sao."}
 Vì sao một nhóm được xử lí không thể tự nói cho mình. Bên trái toàn bộ sự tăng bị đọc là cách xử lí. Bên phải một nhóm đối chứng tự tăng gần hết đường, và chỉ khoảng cách giữa hai đầu thuộc về cách xử lí.
 :::
 

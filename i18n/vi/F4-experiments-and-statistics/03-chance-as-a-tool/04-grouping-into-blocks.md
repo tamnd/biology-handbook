@@ -1,14 +1,14 @@
 ---
 title: Gom thành khối
 source: content/F4-experiments-and-statistics/03-chance-as-a-tool/04-grouping-into-blocks.md
-source_hash: 212e1905
+source_hash: 5bff7d17
 translator: agent:f4-ch03
 reviewed_by: ""
 ---
 
 Ngẫu nhiên rải các khác biệt không thấy đều trên trung bình, nhưng trong bất kì một lần chạy nào nó vẫn có thể chia cho bạn một thế cờ lệch. Với mười hai cây con, một đồng xu có thể đặt phần lớn các cây con từ đầu ấm của bàn vào nhóm cho ăn do xui. Lứa càng lớn, rủi ro này càng nhỏ, thế nhưng khi một nhiễu vừa lớn vừa đã biết, bạn có thể làm tốt hơn là phó cho ngẫu nhiên lo nó. Bạn có thể chia khối.
 
-Một nhiễu bạn gọi tên được là một nguyên nhân bạn biết sẽ lung lay kết quả nhưng không phải phép xử lí: kệ một chậu đứng trên, ngày một lứa chạy, lứa một con chuột ra đời. Chia khối gom các đơn vị cùng chung nhiễu thành các khối, và phân ngẫu nhiên phép xử lí trong mỗi khối riêng. Mỗi kệ, chẳng hạn, giữ một phần bằng nhau các chậu cho ăn và đối chứng, chọn bằng ngẫu nhiên trong kệ đó. Nhiễu giờ được giữ như nhau khắp hai nhóm, vì mỗi khối cho cả hai nhóm cùng một lát của nó, và ngẫu nhiên vẫn phòng phần còn lại.
+Một nhiễu bạn gọi tên được là một nguyên nhân bạn biết sẽ lung lay kết quả nhưng không phải phép xử lí: kệ một chậu đứng trên, ngày một lứa chạy, lứa một con chuột ra đời. Chia khối gom các đơn vị cùng chung nhiễu thành các khối, và phân ngẫu nhiên phép xử lí trong mỗi khối riêng. Mỗi kệ, chẳng hạn, giữ một phần bằng nhau các chậu cho ăn và đối chứng, chọn bằng ngẫu nhiên trong kệ đó. Nhiễu giờ được giữ như nhau khắp hai nhóm, vì mỗi khối cho cả hai nhóm cùng một lát của nó, và ngẫu nhiên vẫn phòng phần còn lại. @fig:f4-03-blocks cho thấy bản kế hoạch cho ba cái kệ.
 
 ::: definition def:f4-03-blocking (Chia khối)
 **Chia khối** gom các đơn vị cùng chung một nhiễu đã biết thành các khối, và phân bổ các phép xử lí ngẫu nhiên trong mỗi khối. Mỗi khối giữ phép xử lí và nhóm đối chứng theo phần bằng nhau, nên nhiễu được giữ như nhau giữa các nhóm, trong khi ngẫu nhiên phòng các khác biệt bạn không gọi tên được.

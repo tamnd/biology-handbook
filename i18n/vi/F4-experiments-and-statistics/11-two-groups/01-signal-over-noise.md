@@ -1,7 +1,7 @@
 ---
 title: Tín hiệu trên nhiễu
 source: content/F4-experiments-and-statistics/11-two-groups/01-signal-over-noise.md
-source_hash: a613cdee
+source_hash: dcbcb9c2
 translator: agent:f4-ch11
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Hãy bắt đầu từ khoảng cách. Bạn có một nhóm điều trị và m
 
 Cỡ của khoảng cách mà may rủi cho ra tùy thuộc một thứ: các nhóm trải rộng đến đâu. @fig:f4-11-signal-over-noise cho thấy vì sao. Cả hai ô đều có cùng khoảng cách giữa các trung bình. Bên trái hai nhóm chặt, mỗi điểm gần trung bình của chính nó, nên một khoảng cách rộng như thế khó đạt tới bằng may rủi: bạn phải rút, bởi tình cờ, một tập điều trị nằm gần như hẳn trên tập đối chứng. Bên phải hai nhóm trải rộng, các đám mây chồng lên nhau, và một khoảng cách rộng như thế dễ đạt: xáo trộn các điểm giữa các nhóm và bạn sẽ thường được một khoảng cách lớn ngang vậy bởi tình cờ. Cùng tín hiệu, khác nhiễu, khác phán quyết.
 
-::: figure fig:f4-11-signal-over-noise {fig=f4-11-signal-over-noise width=0.95 alt="Hai ô, mỗi ô có một cột đối chứng và một cột điều trị gồm các điểm và một vạch ở mỗi trung bình, với khoảng cách giữa các trung bình được đánh dấu bằng một ngoặc cùng chiều cao ở cả hai. Ô bên trái mang tiêu đề mạnh, t lớn: cả hai cột đều chặt, các điểm của mỗi nhóm tụ sát trung bình của chúng, và khoảng cách trong ngoặc rộng khoảng ba lần độ tản mát trong một nhóm, nên các điểm điều trị nằm gần như hẳn trên các điểm đối chứng. Ô bên phải mang tiêu đề yếu, t nhỏ: cùng hai trung bình cách nhau cùng một quãng, nhưng mỗi cột trải rộng gấp khoảng ba lần, nên hai đám mây chồng lên nhau nhiều và khoảng cách chỉ là một phần nhỏ của độ tản mát. Dưới mỗi ô, thống kê t được ghi lớn ở bên trái và gần một ở bên phải."}
+::: figure fig:f4-11-signal-over-noise {fig=f4-11-signal-over-noise width=0.95 alt="Hai ô, mỗi ô có một cột đối chứng và một cột điều trị gồm các điểm và một vạch ở mỗi trung bình, với khoảng cách giữa các trung bình được đánh dấu bằng một mũi tên cùng chiều cao ở cả hai. Ô bên trái mang tiêu đề mạnh, t lớn: cả hai cột đều chặt, các điểm của mỗi nhóm tụ sát trung bình của chúng, và khoảng cách rộng khoảng năm lần độ lệch chuẩn trong một nhóm, nên các điểm điều trị nằm hẳn trên các điểm đối chứng. Ô bên phải mang tiêu đề yếu, t nhỏ: cùng hai trung bình cách nhau cùng một quãng, nhưng mỗi cột trải rộng gấp khoảng tám lần, nên hai đám mây chồng lên nhau nhiều và khoảng cách chỉ là một phần nhỏ của độ tản mát. Một nhãn trong mỗi ô cho thống kê t, khoảng tám ở bên trái và khoảng một ở bên phải."}
 Cùng một khoảng cách, cân trên hai độ trải khác nhau. Bên trái các nhóm chặt, khoảng cách rộng so với độ tản mát, và thống kê t lớn. Bên phải các nhóm trải rộng, khoảng cách nhỏ so với độ tản mát, và thống kê t gần một. Khoảng cách y hệt nhau ở cả hai; cái đổi là nhiễu mà nó được đọc trên nền đó.
 :::
 

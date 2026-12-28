@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-experiments-and-statistics/04-the-unit/summary.md
-source_hash: e46b8b58
+source_hash: 58980080
 translator: agent:f4-ch04
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 
 @fig:f4-04-summary đặt chương lên một bức tranh.
 
-::: figure fig:f4-04-summary {fig=f4-04-summary width=0.7 alt="Một bức tranh đơn về đơn vị. Ngang qua đỉnh một câu hỏi ghi đếm đơn vị, không đếm lần nhìn. Bên trái, ba con chuột, mỗi con với một chùm chấm tế bào bên trong, được ngoặc thành ba đơn vị, mỗi đơn vị nhiều lần nhìn. Một mũi tên đi xuống ghi bước một, một con số mỗi đơn vị biến mỗi con chuột thành một chấm đơn. Ở giữa ba chấm đơn đứng thành một cột cho bên được xử lí và ba chấm nữa thành một cột thứ hai cho bên giả dược, được ngoặc thành so sánh các đơn vị, n bằng ba mỗi bên, mỗi cột mang một thanh sai số ngắn và rộng. Bên phải một tam giác cảnh báo đánh dấu nhánh sai, nơi các chấm tế bào đổ vào một đống và đếm thành ba trăm, vẽ với một thanh sai số hẹp giả và ghi chú thanh nói dối. Một dải ở chân ghi độ tản là độ tản của đơn vị."}
+::: figure fig:f4-04-summary {fig=f4-04-summary width=1 alt="Một bức tranh đơn về đơn vị. Ngang qua đỉnh một dòng ghi đếm đơn vị, không đếm lần nhìn. Bên trái, ba con chuột, mỗi con với một đám chấm tế bào bên cạnh, được ngoặc thành ba đơn vị, mỗi đơn vị nhiều lần nhìn. Một mũi tên sang phải, ghi bước một, một con số mỗi đơn vị, biến mỗi con chuột thành một chấm đơn. Ở giữa ba chấm của các con chuột được xử lí đứng thành một cột và ba chấm của các con chuột giả dược thành một cột thứ hai, mỗi cột có trung bình của nó và một thanh sai số rộng bên cạnh. Một dấu ngoặc dưới chúng ghi bước hai, so sánh các đơn vị, n bằng ba mỗi bên, thanh sai số rộng trung thực. Bên phải, sau một đường nét đứt, một tam giác cảnh báo đánh dấu nhánh sai, nơi các chấm tế bào đổ vào một đống và gộp thành ba trăm, vẽ với một thanh sai số hẹp giả và ghi chú thanh sai số nói dối. Một dòng ở chân ghi độ tản là độ tản của đơn vị."}
 Chương trong một bức tranh. Hãy che các nhãn và nói, với bên trái, đơn vị là gì và một lần nhìn là gì; với ở giữa, hai bước của cách chữa và vì sao n là ba; và với cảnh báo, phép đếm gộp làm gì với thanh sai số và vì sao thanh nói dối.
 :::
 

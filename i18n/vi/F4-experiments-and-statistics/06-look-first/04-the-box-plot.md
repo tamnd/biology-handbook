@@ -1,18 +1,18 @@
 ---
 title: Biểu đồ hộp
 source: content/F4-experiments-and-statistics/06-look-first/04-the-box-plot.md
-source_hash: 617660d4
+source_hash: 84b01c7f
 translator: agent:f4-ch06
 reviewed_by: ""
 ---
 
 Biểu đồ hộp vẽ tóm tắt năm số thành một bức tranh nhỏ. Nó được Tukey dựng nên như một cách cho thấy hình dạng của một mẫu chỉ một cái liếc, mà không vẽ từng điểm, nên nó đứng vững khi mẫu lớn lên thành hàng trăm [@tukey1977]. Một khi bạn đọc được một biểu đồ hộp, bạn thu nhận được phần giữa, độ trải và tầm vươn của một nhóm từ một bản vẽ bằng con tem, và bạn đặt được nhiều nhóm cạnh nhau rồi so chúng trong một khoảnh khắc.
 
-::: figure fig:f4-06-box-plot {fig=f4-06-box-plot width=0.85 alt="Một biểu đồ hộp với mọi phần được gọi tên, vẽ lên một thang giá trị từ không đến hai mươi tư. Một hộp chạy từ tứ phân vị dưới ở khoảng năm rưỡi đến tứ phân vị trên ở mười một, và một đường dày ngang qua hộp ở tám đánh dấu trung vị. Một râu mảnh chạy xuống từ hộp đến giá trị nhỏ nhất trong tầm ở hai và lên đến giá trị lớn nhất trong tầm ở mười bốn, mỗi cái kết thúc bằng một nắp ngắn. Một điểm nằm hẳn trên nắp trên, ở hai mươi, mang nhãn một giá trị xa. Bên phải, chín phép đo đó được vẽ thành các điểm riêng để người đọc có thể khớp hộp với dữ liệu mà nó tóm tắt. Các nhãn trỏ tới tứ phân vị dưới, trung vị, tứ phân vị trên, các râu và giá trị xa."}
-Các phần của một biểu đồ hộp, được gọi tên. Hộp là nửa giữa của dữ liệu, đường trong nó là trung vị, các râu vươn tới các đầu gần, và điểm đơn độc phía trên là một giá trị xa. Chín phép đo đó nằm cạnh hộp thành các điểm, nên bạn khớp được bản vẽ với dữ liệu.
-:::
-
 @fig:f4-06-box-plot gọi tên mọi phần. Hộp chạy từ tứ phân vị dưới đến tứ phân vị trên, nên nó giữ nửa giữa của dữ liệu, và chiều cao của nó là độ trải của nửa giữa ấy. Đường ngang qua hộp là trung vị. Một râu vươn xuống từ hộp đến giá trị nhỏ nhất không nằm xa, và một râu vươn lên đến giá trị lớn nhất như vậy, mỗi cái kết thúc bằng một nắp ngắn. Một giá trị nằm hẳn ngoài các râu được vẽ thành điểm của riêng nó, nên nó không trốn được.
+
+::: figure fig:f4-06-box-plot {fig=f4-06-box-plot width=0.85 alt="Một biểu đồ hộp với mọi phần được gọi tên, vẽ lên một thang giá trị từ không đến hai mươi. Một hộp chạy từ tứ phân vị dưới ở năm rưỡi đến tứ phân vị trên ở mười một, và một đường dày ngang qua hộp ở tám đánh dấu trung vị. Một râu mảnh chạy xuống từ hộp đến giá trị nhỏ nhất trong tầm ở hai và lên đến giá trị lớn nhất trong tầm ở mười hai, mỗi cái kết thúc bằng một nắp ngắn. Một điểm nằm hẳn trên nắp trên, ở hai mươi, mang nhãn một giá trị xa. Bên phải, chín phép đo đó được vẽ thành các điểm riêng để người đọc có thể khớp hộp với dữ liệu mà nó tóm tắt. Các nhãn trỏ tới tứ phân vị dưới, trung vị, tứ phân vị trên, các râu và giá trị xa."}
+Các phần của một biểu đồ hộp, được gọi tên. Hộp là nửa giữa của dữ liệu, đường trong nó là trung vị, các râu vươn tới các đầu gần, và điểm đơn độc phía trên là một giá trị xa. Dữ liệu là chín phép đo của mục trước, với giá trị lớn nhất dời từ 14 ra 20. Chín phép đo đó nằm cạnh hộp thành các điểm, nên bạn khớp được bản vẽ với dữ liệu.
+:::
 
 ::: definition def:f4-06-box-plot (Biểu đồ hộp)
 Một biểu đồ hộp vẽ tóm tắt năm số của một nhóm. Hộp trải từ tứ phân vị dưới đến tứ phân vị trên, một đường trong hộp đánh dấu trung vị, và hai râu vươn ra tới giá trị nhỏ nhất và lớn nhất không nằm xa. Một giá trị nằm hẳn ngoài một râu được vẽ thành điểm riêng và gọi là một giá trị xa. Biểu đồ cho thấy phần giữa, độ trải của nửa giữa, và tầm vươn của dữ liệu, tất cả trong một bản vẽ nhỏ.

@@ -1,7 +1,7 @@
 ---
 title: Một mẫu lệch lớn hơn
 source: content/F4-experiments-and-statistics/05-taking-a-sample/04-a-bigger-biased-sample.md
-source_hash: 90643f75
+source_hash: 259d966f
 translator: agent:f4-ch05
 reviewed_by: ""
 ---
@@ -10,9 +10,9 @@ reviewed_by: ""
 
 Hãy nghĩ cỡ mua được gì và không mua được gì. Cỡ làm teo cái may rủi của lượt rút, nên các ước lượng từ các mẫu công bằng lặp lại túm lại chặt hơn. Cỡ chẳng làm gì cái nghiêng, vì cái nghiêng không phải may rủi; nó là một cái lệch cố định trong phương pháp lặp lại trong mỗi lượt rút, lớn hay nhỏ. Hãy đếm chim ở máng ăn cả ngày thay vì cả buổi sáng, và bạn có một phép đếm lớn hơn về chim máng ăn, vẫn bỏ sót những con nhát trong hàng rào, vẫn quá thấp. Những con chim nhát chưa bao giờ có phần, và không lượng đếm nào những con dạn đem chúng vào.
 
-@fig:f4-05-bias-stays cho thấy hai cái sai trên một cái bia. Tâm của cái bia là sự thật. Một phương pháp công bằng rải các phát bắn của nó quanh tâm; nhiều phát kéo đám rải vào gần tâm, và một mẫu công bằng lớn đáp gần hồng tâm. Một phương pháp lệch rải các phát bắn của nó quanh một điểm lệch sang một bên; nhiều phát kéo đám rải vào gần điểm sai ấy, không vào tâm. Một mẫu lệch lớn đáp chặt quanh câu trả lời sai, và sự chặt của nó cám dỗ bạn tin nó hơn, không phải ít hơn.
+@fig:f4-05-bias-stays cho thấy hai cái sai trên một cái bia. Tâm của cái bia là sự thật. Mỗi phát bắn là ước lượng từ một mẫu. Một phương pháp công bằng rải các phát bắn của nó quanh tâm; mẫu lớn hơn kéo đám rải vào gần tâm, và một mẫu công bằng lớn đáp gần hồng tâm. Một phương pháp lệch rải các phát bắn của nó quanh một điểm lệch sang một bên; mẫu lớn hơn kéo đám rải vào gần điểm sai ấy, không vào tâm. Một mẫu lệch lớn đáp chặt quanh câu trả lời sai, và sự chặt của nó cám dỗ bạn tin nó hơn, không phải ít hơn.
 
-::: figure fig:f4-05-bias-stays {fig=f4-05-bias-stays width=0.85 alt="Bốn cái bia trong hai cột và hai hàng. Mỗi cái bia là một bộ vòng với một dấu chữ thập ở tâm đánh dấu sự thật. Cột bên trái mang tiêu đề cách công bằng và cột bên phải mang tiêu đề cách lệch. Hàng trên mang tiêu đề mẫu nhỏ và hàng dưới mang tiêu đề mẫu lớn. Trên trái, công bằng và nhỏ, một đám rải lỏng các phát bắn trải quanh dấu chữ thập ở tâm. Dưới trái, công bằng và lớn, một cụm chặt các phát bắn trên dấu chữ thập ở tâm. Trên phải, lệch và nhỏ, một đám rải lỏng các phát bắn trải quanh một điểm xa bên phải tâm. Dưới phải, lệch và lớn, một cụm chặt các phát bắn quanh đúng điểm sai ấy bên phải, xa tâm. Một ghi chú ghi cỡ kéo các phát bắn lại gần nhau, nó không dời chúng về tâm."}
+::: figure fig:f4-05-bias-stays {fig=f4-05-bias-stays width=0.85 alt="Bốn cái bia trong hai cột và hai hàng, mỗi cái có mười hai phát bắn. Mỗi cái bia là một bộ vòng với một dấu chữ thập ở tâm đánh dấu sự thật, và mỗi phát bắn là ước lượng từ một mẫu. Cột bên trái mang tiêu đề cách công bằng và cột bên phải mang tiêu đề cách lệch. Hàng trên ghi mẫu nhỏ và hàng dưới ghi mẫu lớn. Trên trái, công bằng và nhỏ, một đám rải lỏng các phát bắn trải quanh dấu chữ thập ở tâm. Dưới trái, công bằng và lớn, một cụm chặt các phát bắn trên dấu chữ thập ở tâm. Trên phải, lệch và nhỏ, một đám rải lỏng các phát bắn trải quanh một điểm lệch hẳn sang phải tâm. Dưới phải, lệch và lớn, một cụm chặt các phát bắn quanh đúng điểm sai ấy bên phải, xa tâm. Một ghi chú ghi cỡ kéo các phát bắn lại gần nhau, nó không dời chúng về tâm."}
 Hai loại sai trên một cái bia, nơi tâm là sự thật. Một phương pháp công bằng, bên trái, rải quanh tâm, và một mẫu lớn hơn kéo đám rải vào lên tâm. Một phương pháp lệch, bên phải, rải quanh một điểm lệch sang một bên, và một mẫu lớn hơn kéo đám rải vào lên điểm sai ấy. Cỡ làm teo đám rải ở cả hai cột, nhưng chỉ phương pháp công bằng là nhắm vào sự thật.
 :::
 

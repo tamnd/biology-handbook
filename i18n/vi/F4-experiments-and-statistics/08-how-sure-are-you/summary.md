@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-experiments-and-statistics/08-how-sure-are-you/summary.md
-source_hash: 319c5fb4
+source_hash: 1fe264a8
 translator: agent:f4-ch08
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 
 @fig:f4-08-summary đặt chương lên một bức tranh.
 
-::: figure fig:f4-08-summary {fig=f4-08-summary width=1 alt="Một bức tranh đơn trong ba dải. Dải trên cho thấy một đường cong rộng của các đơn vị riêng lẻ mang nhãn độ lệch chuẩn, độ tản của dữ liệu, với một ghi chú nó không nhỏ lại theo cỡ mẫu. Dải giữa cho thấy một đường cong hẹp của các trung bình mang nhãn sai số chuẩn bằng s trên căn n, với một ghi chú nó nhỏ lại khi mẫu lớn lên. Dải dưới cho thấy một trung bình với một dấu ngoặc mỗi bên mang nhãn khoảng tin cậy, trung bình cộng trừ khoảng hai sai số chuẩn, bên cạnh một hàng dấu ngoặc nhỏ quanh một đường trung bình thật với ghi chú 95 trong 100 bắt được trung bình. Một băng chữ ngang chân viết đặt tên cho mọi thanh sai số."}
+::: figure fig:f4-08-summary {fig=f4-08-summary width=1 alt="Một bức tranh đơn trong ba dải. Dải trên cho thấy một đường cong rộng của các đơn vị riêng lẻ mang nhãn độ lệch chuẩn, độ tản của dữ liệu, với một ghi chú nó không nhỏ lại theo cỡ mẫu. Dải giữa cho thấy một đường cong hẹp của các trung bình mang nhãn sai số chuẩn bằng s trên căn n, với một ghi chú nó nhỏ lại khi mẫu lớn lên. Dải dưới cho thấy một trung bình với một dấu ngoặc mỗi bên mang nhãn khoảng tin cậy, trung bình cộng trừ khoảng hai sai số chuẩn, phía trên một chồng dấu ngoặc nhỏ quanh một đường trung bình thật với ghi chú 95 trong 100 bắt được trung bình. Một băng chữ ngang chân viết đặt tên cho mọi thanh sai số."}
 Chương trong một bức tranh. Che các nhãn và nói, với dải trên, độ lệch chuẩn đo gì và vì sao một mẫu lớn hơn không làm nó nhỏ lại; với dải giữa, sai số chuẩn được dựng thế nào và vì sao nó có nhỏ lại; và với dải dưới, khoảng là gì và 95 phần trăm hứa gì.
 :::
 

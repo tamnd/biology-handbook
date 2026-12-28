@@ -1,12 +1,12 @@
 ---
 title: Đơn vị
 source: content/F4-experiments-and-statistics/04-the-unit/index.md
-source_hash: c7dbc522
+source_hash: dd70e2e5
 translator: agent:f4-ch04
 reviewed_by: ""
 ---
 
-::: figure fig:f4-04-opening-plate {fig=f4-04-opening-plate width=1 alt="Hai ô cạnh nhau dưới câu hỏi đây là 300 hay 3. Ô bên trái cho thấy ba con chuột, vẽ thành ba hình đơn giản, mỗi con có một trăm chấm nhỏ bên trong cho một trăm tế bào đo từ con đó. Các chấm của con chuột thứ nhất một màu, các chấm của con thứ hai màu khác, và các chấm của con thứ ba màu thứ ba, nên mỗi con chuột và các tế bào của nó chung một màu. Một dấu ngoặc dưới ba con chuột ghi ba con chuột, ba đơn vị. Ô bên phải cho thấy cùng ba trăm chấm ấy đổ ra thành một đám mây, tất cả vẽ một màu nên không còn biết mỗi chấm đến từ con chuột nào. Một dấu ngoặc dưới đám mây ghi ba trăm tế bào, đếm như thể ba trăm đơn vị. Một đường giữa hai ô cảnh báo rằng cách đếm thứ hai coi các tế bào từ cùng một con chuột như thể chúng đứng một mình."}
+::: figure fig:f4-04-opening-plate {fig=f4-04-opening-plate width=1 alt="Hai nửa cạnh nhau dưới câu hỏi đây là 300 hay 3. Nửa bên trái mang tiêu đề đếm theo chuột và cho thấy ba con chuột vẽ nét, mỗi con có một đám một trăm chấm nhỏ bên cạnh cho một trăm tế bào đo từ con đó. Con chuột thứ nhất và các chấm của nó một màu, con thứ hai và các chấm của nó màu khác, và con thứ ba và các chấm của nó màu thứ ba. Một dấu ngoặc dưới ba hàng ghi ba con chuột, ba đơn vị. Nửa bên phải mang tiêu đề đếm theo tế bào và cho thấy cùng ba trăm chấm ấy đổ ra thành một đám mây có mép nét đứt, tất cả vẽ một màu xám, nên không còn biết mỗi chấm đến từ con chuột nào. Một dấu ngoặc dưới đám mây ghi ba trăm tế bào, như thể là đơn vị. Một đường nét đứt đứng giữa hai nửa."}
 Ba trăm tế bào đo từ ba con chuột. Bên trái mỗi con chuột giữ màu của nó, nên bạn thấy được rằng một trăm tế bào của một con chuột không phải là ba con chuột riêng. Bên phải các màu bị ném đi và các tế bào đổ vào một đống, đếm thành ba trăm trên quyền riêng của chúng. Chương này nói về cách đếm nào đúng, và cách đếm sai làm gì với sự chắc chắn của bạn.
 :::
 
@@ -42,7 +42,7 @@ Hãy trả lời năm câu hỏi này trước. Nếu một câu trả lời ch�
 
 Đường đi qua chương nằm trong @fig:f4-04-chapter-map. Hai điểm dừng đầu dựng ý về đơn vị và hai loại lần lặp. Điểm thứ ba gọi tên lỗi thường gặp, điểm thứ tư cho thấy vì sao nó đánh lừa bạn, và điểm cuối cho thấy cách chữa giản dị.
 
-::: figure fig:f4-04-chapter-map {fig=f4-04-chapter-map width=0.9 alt="Một con đường với năm điểm dừng, từ trái sang phải, mỗi điểm có một con số và một biểu tượng nhỏ. Một, thứ nhận xử lí, một ống tiêm chĩa vào một con chuột đơn. Hai, hai loại lần lặp, một con chuột bên cạnh một chồng tế bào. Ba, lỗi thường gặp, một đám mây chấm bị gạch chéo. Bốn, vì sao nó đánh lừa bạn, một thanh sai số rộng co lại thành một thanh hẹp. Năm, làm cho đúng, ba chấm mỗi chấm thành một chấm. Hai điểm đầu dựng đơn vị và các loại lần lặp, điểm thứ ba gọi tên lỗi, điểm thứ tư cho thấy vì sao nó đánh lừa bạn, và điểm cuối cho thấy cách chữa."}
+::: figure fig:f4-04-chapter-map {fig=f4-04-chapter-map width=0.9 alt="Một con đường với năm điểm dừng, từ trái sang phải, mỗi điểm có một con số và một biểu tượng nhỏ. Một, thứ nhận xử lí, một ống tiêm chĩa vào một con chuột đơn. Hai, hai loại lần lặp, một con chuột bên cạnh một chồng tế bào. Ba, lỗi thường gặp, một đám mây chấm bị gạch chéo. Bốn, vì sao nó đánh lừa bạn, một thanh sai số rộng co lại thành một thanh hẹp. Năm, làm cho đúng, ba hàng chấm nhỏ, mỗi hàng thành một chấm. Hai điểm đầu dựng đơn vị và các loại lần lặp, điểm thứ ba gọi tên lỗi, điểm thứ tư cho thấy vì sao nó đánh lừa bạn, và điểm cuối cho thấy cách chữa."}
 Năm điểm dừng, theo thứ tự bạn gặp chúng. Bạn tìm đơn vị ở @sec:what-gets-the-treatment, phân biệt hai loại lần lặp ở @sec:biological-and-technical, gặp lỗi thường gặp ở @sec:the-common-fault, thấy vì sao nó đánh lừa bạn ở @sec:why-it-fools-you, và học cách chữa ở @sec:doing-it-right.
 :::
 

@@ -1,12 +1,12 @@
 ---
 title: Ngẫu nhiên như một công cụ
 source: content/F4-experiments-and-statistics/03-chance-as-a-tool/index.md
-source_hash: 543c43e7
+source_hash: 808841f0
 translator: agent:f4-ch03
 reviewed_by: ""
 ---
 
-::: figure fig:f4-03-opening-plate {fig=f4-03-opening-plate width=1 alt="Một khay mười hai chậu cây con, tất cả giống nhau, đặt trên một bàn. Một bàn tay cầm một đồng xu phía trên khay. Phía trên bàn tay một ghi chú ghi ngửa, chậu được cho ăn, sấp, chậu không được cho ăn. Sáu chậu đã mang một cái thìa nhỏ để đánh dấu rằng chúng được cho ăn, và sáu chậu mang một cái thìa gạch chéo để đánh dấu rằng chúng không được, và các chậu được ăn và không được ăn nằm theo không trật tự nào khắp khay. Một chú thích bên lề ghi ngẫu nhiên quyết định mỗi chậu, nên không trật tự nào trong khay trùng với thức ăn. Ý của bức tranh là người làm vườn không chọn chậu nào được cho ăn, đồng xu chọn, và điều đó giữ cho bất kì khác biệt không thấy nào khắp khay khỏi đi cùng với phép xử lí."}
+::: figure fig:f4-03-opening-plate {fig=f4-03-opening-plate width=1 alt="Một khay mười hai chậu cây con, tất cả giống nhau, đặt trên một bàn. Một bàn tay tung một đồng xu phía trên khay. Bên cạnh bàn tay một ghi chú ghi ngửa, chậu được cho ăn, sấp, chậu không được cho ăn. Sáu chậu đã mang một cái thìa nhỏ để đánh dấu rằng chúng được cho ăn, và sáu chậu mang một cái thìa gạch chéo để đánh dấu rằng chúng không được, và các chậu được ăn và không được ăn nằm theo không trật tự nào khắp khay. Một chú thích bên lề ghi ngẫu nhiên quyết định mỗi chậu, nên không trật tự nào trong khay trùng với thức ăn. Ý của bức tranh là người làm vườn không chọn chậu nào được cho ăn, đồng xu chọn, và điều đó giữ cho bất kì khác biệt không thấy nào khắp khay khỏi đi cùng với phép xử lí."}
 Ngẫu nhiên quyết định chậu nào được cho ăn. Người làm vườn tung một đồng xu cho mỗi chậu, nên các chậu được ăn và không được ăn rơi theo không trật tự nào khắp khay. Không trật tự nào mà người làm vườn không thấy được, sự ấm gần cửa sổ, một luồng gió lùa ở một đầu, có thể trùng với thức ăn, vì không có gì người làm vườn chọn đã quyết định sự chia tách.
 :::
 

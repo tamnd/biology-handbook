@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-experiments-and-statistics/14-lines/summary.md
-source_hash: 8370ec16
+source_hash: 74afe175
 translator: agent:f4-ch14
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 
 @fig:f4-14-summary đặt chương lên một bức tranh.
 
-::: figure fig:f4-14-summary {fig=f4-14-summary width=0.9 alt="Một bức tranh duy nhất của phương pháp. Bên trái một biểu đồ phân tán của các điểm đi lên về bên phải, ghi vẽ trước. Một mũi tên chỉ sang phải tới hai con số rút từ đám điểm: tương quan r bằng không phẩy chín chín, ghi chặt đến đâu, và một đường thẳng qua đám điểm với độ dốc b và tung độ gốc a, ghi lớn đến đâu. Dưới đường ngăn là hai dấu cảnh báo: một dấu gạch chéo một mũi tên từ đám điểm tới từ nguyên nhân, ghi tương quan không phải nhân quả; dấu kia cho thấy đường thẳng chạy đứt nét ra khỏi rìa hộp điểm, ghi đừng đọc quá rìa. Một dải băng ngang trên cùng đọc hai phép đo, một đường."}
+::: figure fig:f4-14-summary {fig=f4-14-summary width=0.9 alt="Một bức tranh duy nhất của phương pháp. Bên trái một biểu đồ phân tán của các điểm đi lên về bên phải, ghi vẽ trước. Hai mũi tên dẫn sang phải tới các con số rút từ đám điểm. Mũi tên trên dẫn tới tương quan r bằng không phẩy chín chín, ghi chặt đến đâu. Mũi tên dưới dẫn tới một đường thẳng qua đám điểm với độ dốc b và tung độ gốc a, ghi lớn đến đâu. Dưới đường ngăn là hai dấu cảnh báo: một dấu gạch chéo một mũi tên từ đám điểm tới từ nguyên nhân, ghi tương quan không phải nhân quả; dấu kia cho thấy đường thẳng chạy đứt nét ra khỏi rìa hộp điểm, ghi đừng đọc quá rìa. Một dải băng ngang trên cùng đọc hai phép đo, một đường."}
 Chương trong một bức tranh. Che các nhãn và nói biểu đồ phân tán cho thấy gì trước mọi con số, con số nào đo mối liên hệ chặt đến đâu và con số nào đo nó lớn đến đâu, và hai dấu cảnh báo canh chống điều gì.
 :::
 

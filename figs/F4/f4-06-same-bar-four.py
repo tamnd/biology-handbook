@@ -4,15 +4,8 @@ four different shapes. The bars on the left are copies of each other; the points
 
 import statistics
 
-from _f4_06 import CODE, errorbar, strip, w  # noqa: F401
+from _f4_06 import errorbar, strip, w
 from bhb.figlib import figure
-
-ALT = ("Two panels about four data sets A, B, C and D. The left panel, headed the bars, shows four bars of equal"
-       " height rising to a mean of ten, each with the same short error bar, so the four groups look identical. The"
-       " right panel, headed the data, shows the same four groups as columns of points up the same scale. Group A is"
-       " a tight bell gathered near ten. Group B is spread evenly from about four to sixteen. Group C splits into two"
-       " clumps, one low and one high, with a gap at ten. Group D sits low near seven with one far point near"
-       " sixteen that drags the mean up to ten. Same mean, same spread, same bar, four different shapes.")
 
 PATTERNS = {
     "A": [-3.0, -1.4, -0.7, -0.2, 0.2, 0.7, 1.4, 3.0],          # a bell
@@ -22,8 +15,7 @@ PATTERNS = {
 }
 MEAN, SD = 10.0, 2.6
 JIT = [-0.14, 0.14, -0.07, 0.07, 0.0, -0.12, 0.12, -0.05]
-VLO, VHI, Y0, Y1 = 0, 18, 0.6, 5.6
-XS = {"A": 0.7, "B": 1.5, "C": 2.3, "D": 3.1}
+XS = {"A": 0.6, "B": 1.5, "C": 2.4, "D": 3.3}
 
 
 def shaped(dev):
@@ -34,18 +26,25 @@ def shaped(dev):
     s = statistics.pstdev(cen)
     return [MEAN + SD * d / s for d in cen]
 
+ALT = ("Two panels about four data sets A, B, C and D. The left panel, headed the bars, shows four bars of equal"
+       " height rising to a mean of ten, each with the same error bar, so the four groups look identical. The right"
+       " panel, headed the data, shows the same four groups as columns of points up the same scale. Group A is a bell"
+       " from about five to about fifteen, with most of its points near ten. Group B is spread evenly from about six"
+       " to fourteen. Group C splits into two clumps, one near seven and one near thirteen, with a gap at ten. Group"
+       " D sits near nine with one far point near seventeen that drags the mean up to ten. Same mean, same spread,"
+       " same bar, four different shapes.")
+
 
 @figure("f4-06-same-bar-four", size=(w(1.0), 3.2), panels=2, cols=2, aspect="auto", alt=ALT)
 def same_bar_four(left, right):
     for c in (left, right):
-        c.axes(0, 3.8, VLO, VHI, xlabel="", ylabel=r"\text{value}", xticks=(), yticks=(0, 9, 18))
+        c.axes(0, 3.9, 0, 18, xlabel="", ylabel=r"\text{value}", xticks=(), yticks=(0, 5, 10, 15))
+        for name, x in XS.items():
+            c.text((x, 0), name, pos="below", gap=4)
 
     for name, x in XS.items():
-        errorbar(left, x, MEAN, SD, Y0, Y1, VLO, VHI, half=0.28)
-        left.text((x, Y0 - 0.1), name, pos="below", size="footnotesize", color="mutedtext")
+        values = shaped(PATTERNS[name])
+        errorbar(left, x, statistics.fmean(values), statistics.stdev(values), half=0.28)
+        strip(right, x, values, JIT, r=1.7)
     left.caption = "the bars"
-
-    for name, x in XS.items():
-        strip(right, x, shaped(PATTERNS[name]), Y0, Y1, VLO, VHI, JIT, r=1.3)
-        right.text((x, Y0 - 0.1), name, pos="below", size="footnotesize", color="mutedtext")
     right.caption = "the data"

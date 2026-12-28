@@ -29,45 +29,32 @@ def quartiles(xs):
     return s[0], med(lo), med(s), med(hi), s[-1]
 
 
-def strip(c, x, values, y0, y1, vlo, vhi, jitter, color="ink", r=1.6, hollow=False):
-    """Draw a column of points at horizontal position x, one for each value, spread sideways by a fixed jitter
-    pattern so that equal values do not land on top of each other. The value maps up the page from vlo at y0 to
-    vhi at y1.
-    """
-    span = y1 - y0
+def strip(c, x, values, jitter, color="ink", r=1.8, hollow=False):
+    """Draw a column of points at horizontal position x, one for each value at its height on the axis, spread sideways
+    by a fixed jitter pattern so that equal values do not land on top of each other."""
     for k, v in enumerate(values):
-        yk = y0 + span * (v - vlo) / (vhi - vlo)
-        dx = jitter[k % len(jitter)]
-        c.point((x + dx, yk), color=color, r=r, hollow=hollow)
+        c.point((x + jitter[k % len(jitter)], v), color=color, r=r, hollow=hollow)
 
 
-def box(c, x, five, y0, y1, vlo, vhi, half=0.42, color="ink"):
-    """Draw a box plot in the column at x from a five-number summary (smallest, Q1, median, Q3, largest). The value
-    maps up the page from vlo at y0 to vhi at y1."""
-    span = y1 - y0
-
-    def Y(v):
-        return y0 + span * (v - vlo) / (vhi - vlo)
-
-    lo, q1, med, q3, hi = (Y(v) for v in five)
-    c.rounded_rect(x - half, q1, x + half, q3, 0.04, color=color, width=1.1)       # the box, Q1 to Q3
-    c.segment((x - half, med), (x + half, med), color=color, width=1.4)            # the median line
-    c.segment((x, q3), (x, hi), color=color, width=1.0)                           # the upper whisker
-    c.segment((x, q1), (x, lo), color=color, width=1.0)                           # the lower whisker
-    c.segment((x - half * 0.5, hi), (x + half * 0.5, hi), color=color, width=1.0)  # the upper cap
-    c.segment((x - half * 0.5, lo), (x + half * 0.5, lo), color=color, width=1.0)  # the lower cap
+def rect(c, x0, y0, x1, y1, color="ink", width=1.1):
+    c.polygon([(x0, y0), (x1, y0), (x1, y1), (x0, y1)], color=color, width=width)
 
 
-def errorbar(c, x, mean, sd, y0, y1, vlo, vhi, half=0.5, color="ink"):
-    """Draw a bar from the baseline to the mean with a plus-or-minus error bar on top, in the column at x. The value
-    maps up the page from vlo at y0 to vhi at y1."""
-    span = y1 - y0
+def box(c, x, five, half=0.42, color="ink"):
+    """Draw a box plot in the column at x from a five-number summary (smallest, Q1, median, Q3, largest), in the units
+    of the axis."""
+    lo, q1, med, q3, hi = five
+    rect(c, x - half, q1, x + half, q3, color=color)                               # the box, Q1 to Q3
+    c.segment((x - half, med), (x + half, med), color=color, width=1.8)            # the median line
+    for quartile, end in ((q3, hi), (q1, lo)):                                     # the whiskers and their caps
+        c.segment((x, quartile), (x, end), color=color, width=1.0)
+        c.segment((x - half * 0.5, end), (x + half * 0.5, end), color=color, width=1.0)
 
-    def Y(v):
-        return y0 + span * (v - vlo) / (vhi - vlo)
 
-    top = Y(mean)
-    c.rounded_rect(x - half, y0, x + half, top, 0.04, color=color, width=1.1)
-    c.segment((x, top - span * sd / (vhi - vlo)), (x, top + span * sd / (vhi - vlo)), color=color, width=1.0)
-    for yy in (top - span * sd / (vhi - vlo), top + span * sd / (vhi - vlo)):
-        c.segment((x - half * 0.4, yy), (x + half * 0.4, yy), color=color, width=1.0)
+def errorbar(c, x, mean, sd, half=0.5, color="ink"):
+    """Draw a bar from zero to the mean with a plus-or-minus error bar on top, in the column at x, in the units of the
+    axis."""
+    rect(c, x - half, 0, x + half, mean, color=color)
+    c.segment((x, mean - sd), (x, mean + sd), color=color, width=1.0)
+    for y in (mean - sd, mean + sd):
+        c.segment((x - half * 0.35, y), (x + half * 0.35, y), color=color, width=1.0)

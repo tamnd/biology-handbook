@@ -1,12 +1,12 @@
 ---
 title: Nhìn trước đã
 source: content/F4-experiments-and-statistics/06-look-first/index.md
-source_hash: d073299d
+source_hash: 36f033be
 translator: agent:f4-ch06
 reviewed_by: ""
 ---
 
-::: figure fig:f4-06-opening-plate {fig=f4-06-opening-plate width=1 alt="Hai ô của cùng tám phép đo. Ô bên trái, mang tiêu đề cột, cho thấy một cột vươn tới trung bình khoảng mười với một thanh sai số ngắn trên đỉnh, nên nhóm trông như một cục tầm tầm duy nhất. Ô bên phải, mang tiêu đề dữ liệu, cho thấy từng điểm một trong tám điểm được vẽ lên cùng một thang. Bốn điểm nằm thấp, gần ba đến năm, và bốn điểm nằm cao, gần mười lăm đến mười bảy, giữa không có gì. Trung bình mười rơi vào khoảng trống giữa hai cụm, nơi không có phép đo nào. Cột đã giấu đi sự tách đôi mà các điểm phơi bày."}
+::: figure fig:f4-06-opening-plate {fig=f4-06-opening-plate width=1 alt="Hai ô của cùng tám phép đo, mỗi ô có một đường nét đứt ở trung bình. Ô bên trái, mang tiêu đề cột, cho thấy một cột vươn tới trung bình mười với một thanh sai số trên đỉnh, nên nhóm trông như một cục tầm tầm duy nhất. Ô bên phải, mang tiêu đề dữ liệu, cho thấy từng điểm một trong tám điểm được vẽ lên cùng một thang. Bốn điểm nằm thấp, gần ba đến năm, và bốn điểm nằm cao, gần mười lăm đến mười bảy, giữa không có gì. Trung bình mười rơi vào khoảng trống giữa hai cụm, nơi không có phép đo nào. Cột đã giấu đi sự tách đôi mà các điểm phơi bày."}
 Cùng tám con số, vẽ theo hai cách. Tám con số này được đặt ra cho chương này. Bên trái một cột vươn tới trung bình rồi dừng, nên nhóm trông như một cục tầm tầm duy nhất. Bên phải mọi điểm đều được vẽ, và nhóm hóa ra là hai cụm với một khoảng trống nơi trung bình nằm. Cột không nói dối về trung bình. Nó giấu hình dạng. Chương này nói về việc nhìn hình dạng trước khi làm bất cứ điều gì khác.
 :::
 

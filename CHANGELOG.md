@@ -67,6 +67,11 @@ No second reader has read the volume yet. No person who teaches biology in Vietn
 - Chapter 7 of Volume C1, "The nucleus", pointed six times to sections of Volumes C2, C6 and C10 that are not written yet, so the books showed broken references. The text now names the volumes only, in both languages.
 - Volume F4 now has its Vietnamese volume file, with the title "Thí nghiệm và thống kê". Without this file the release had no Vietnamese book of the volume.
 - The Vietnamese text of Volumes C1, F1, F4 and G1 now writes its decimal numbers with a comma. In 334 places the text still had the English point.
+- The figures of Volume F4 are drawn again where a label was on a line, a plot was squeezed or a Vietnamese label was missing. Every figure of the volume was then looked at in both languages.
+- Some figures of Volume F4 showed a value that did not agree with the text, and they now show the right one. Examples are the box plot of Chapter 6, the hundred intervals of Chapter 8, the tail of Chapter 10 and the power curve of Chapter 15.
+- Chapter 6 of Volume F4 explained the lower quartile of its example wrongly. It is the mean of the second and the third value, which is 5.5, and the text now says so.
+- Chapter 2 of Volume F4 gave two results of Lind's scurvy trial wrongly. Lind saw no notable change in the sea water pair, and the cider pair did next best after the citrus pair. The text, the two figures and the exercise now agree with his report.
+- The text of Volume F4 now names each figure before the figure appears. Nine figures had no mention in the text and four came too early.
 
 ## v0.9.2 (2026-12-24)
 

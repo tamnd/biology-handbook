@@ -1,4 +1,5 @@
 # F4, Chapter 8, fig:root-n. The standard error against sample size.
-"sample size n": "cỡ mẫu n"
+"sample size $n$": "cỡ mẫu $n$"
 "standard error": "sai số chuẩn"
-"to halve the standard error, quadruple the sample": "để giảm một nửa sai số chuẩn, tăng mẫu gấp bốn"
+"to halve the standard error,": "để giảm một nửa sai số chuẩn,"
+"quadruple the sample": "tăng mẫu gấp bốn"

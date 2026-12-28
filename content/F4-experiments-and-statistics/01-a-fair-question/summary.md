@@ -10,7 +10,7 @@ title: Summary
 
 @fig:f4-01-summary puts the chapter on one picture.
 
-::: figure fig:f4-01-summary {fig=f4-01-summary width=0.7 alt="A single picture of a fair question. In the middle, one pool of alike units splits into two groups. An arrow to the left group is labelled the one thing that differs, and the two groups are marked alike in all else. Below, the two groups lead to a measure, a ruler, and a two-headed arrow between the results is labelled the difference belongs to the one thing. To the side, a small warning marks a tangle, where a second arrow reaches the result from outside, with the note hold it the same or let chance split the groups. A banner across the top reads name the comparison, change one thing, name the measure."}
+::: figure fig:f4-01-summary {fig=f4-01-summary width=0.7 alt="A single picture of a fair question. At the top, one tray of alike seedlings splits into two groups. The left group gets a spoon of plant food and the right group gets an empty spoon with a stroke across it, and a label between them reads the one thing that differs. The two groups are marked alike in all else. Each group has a ruler beside it to measure the height, and a two-headed arrow between the results is labelled the difference belongs to the one thing. To the side, a small warning marks a tangle, where a second arrow reaches the result from outside, with the note hold it the same, or let chance split the groups. A banner across the top reads name the comparison, change one thing, name the measure."}
 The chapter in one picture. Cover the labels and say, for the split, what makes the test fair; for the side arrow, what a tangle is and the two ways to cut it; and for the ruler, why the measure comes before the test.
 :::
 
