@@ -1689,7 +1689,7 @@
     vi: công bố khuyến cáo sức khoẻ
   forms:
     en: [health claims]
-  home: F12/16-is-it-true
+  home: F12/16-is-it-true/01-claim-seven-pens
   prerequisites: []
 - id: sourdough-starter
   term:
@@ -1762,7 +1762,7 @@
     vi: sốt
   forms:
     en: [fevers]
-  home: F12/13-a-cold-a-fever
+  home: F12/13-a-cold-a-fever/04-fever-the-thermostat
   prerequisites: []
 - id: placebo
   term:
@@ -1770,14 +1770,14 @@
     vi: giả dược
   forms:
     en: [placebos]
-  home: F12/14-vaccines-and-medicines
+  home: F12/14-vaccines-and-medicines/03-medicines-drawn-by-lot
   prerequisites: []
 - id: absolute-risk-reduction
   term:
     en: absolute risk reduction
   forms:
     en: [absolute risk reductions]
-  home: F12/14-vaccines-and-medicines
+  home: F12/14-vaccines-and-medicines/04-medicines-one-hundred-people
   prerequisites: []
 
 # F13 Microscopy and Imaging
