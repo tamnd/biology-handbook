@@ -1,7 +1,7 @@
 ---
 title: Tự mình đo thẩm thấu
 source: content/C1-cell-biology/06-in-and-out/07-in-and-out-lab.md
-source_hash: d878f55f
+source_hash: 0a966c24
 translator: agent:vi-c1-06
 reviewed_by: ""
 ---
@@ -86,8 +86,8 @@ Một người lớn cắt củ hành. Lá kính và lam kính có thể vỡ: n
 *Tiếp theo.* Đo thời gian sự kéo khỏi thành diễn ra trong nước muối đậm và trong nước muối loãng. Loại nào nhanh hơn, và điều đó có khớp với thẩm thấu không?
 :::
 
-::: figure fig:c1-06-onion-plasmolysis {fig=c1-06-onion-plasmolysis width=0.8 alt="Hai bức ảnh các tế bào vỏ hành tím đặt cạnh nhau. Bên trái, trong nước lã: mỗi tế bào hình hộp được lấp đầy tới thành bằng màu đỏ đều. Bên phải, trong nước muối: trong mỗi tế bào phần đỏ đã co thành một cục tròn gần giữa, với một khe hở không màu rõ giữa nó và thành."}
-Các tế bào hành tím trước và sau nước muối, từ một thư viện mở. Bên trái, phần sống màu đỏ lấp đầy mỗi tế bào tới thành. Bên phải, nó đã kéo khỏi thành: tế bào đã co nguyên sinh. Các bức ảnh lấy từ một thư viện mở, không phải từ bộ dụng cụ của chúng ta.
+::: figure fig:c1-06-onion-plasmolysis {fig=c1-06-onion-plasmolysis width=0.8 alt="Hai hình vẽ các tế bào vỏ hành tím đặt cạnh nhau. Bên trái, trong nước lã: mỗi tế bào hình hộp được lấp đầy tới thành bằng màu đỏ đều. Bên phải, trong nước muối: trong mỗi tế bào phần đỏ đã co thành một cục tròn gần giữa, với một khe hở không màu rõ giữa nó và thành."}
+Các tế bào hành tím trước và sau nước muối. Bên trái, phần sống màu đỏ lấp đầy mỗi tế bào tới thành. Bên phải, nó đã kéo khỏi thành: tế bào đã co nguyên sinh. Cả hai đều là hình vẽ, không phải ảnh chụp.
 :::
 
 ## Bảng ion

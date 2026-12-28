@@ -1,7 +1,7 @@
 ---
 title: Bơm sodium-potassium
 source: content/C1-cell-biology/06-in-and-out/06-the-sodium-pump.md
-source_hash: 8bf9291c
+source_hash: 219808d3
 translator: agent:vi-c1-06
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Một cái bơm giữ hai hàng đầu của bảng ion, và nó chạy trong h�
 5. Phosphate rời ra. Bơm đổi trở lại về phía hình dạng ban đầu của nó.
 6. Bơm lại mở ra phía trong và thả hai ion potassium ra, vào tế bào chất nơi potassium vốn đã đông đúc. Bơm rỗng không và sẵn sàng bắt đầu lại.
 
-::: figure fig:c1-06-sodium-pump {fig=c1-06-sodium-pump width=1 alt="Sáu khung của bơm sodium-potassium trong màng, được đánh số. 1: mở ra phía trong, ba ion sodium đang bám vào. 2: một ATP đưa một phosphate, ghi là P, và hình dạng đổi. 3: mở ra phía ngoài, ba ion sodium đang rời đi. 4: hai ion potassium đang bám vào từ bên ngoài. 5: phosphate rời ra. 6: mở ra phía trong, hai ion potassium đang rời đi vào tế bào. Một mũi tên cong nối khung 6 trở lại khung 1."}
+::: figure fig:c1-06-sodium-pump {fig=c1-06-sodium-pump width=1 alt="Sáu khung của bơm sodium-potassium trong màng, được đánh số. 1: mở ra phía trong, ba ion sodium đang bám vào. 2: một ATP đưa một phosphate, ghi là P, và hình dạng đổi. 3: mở ra phía ngoài, ba ion sodium đang rời đi. 4: hai ion potassium đang bám vào từ bên ngoài. 5: phosphate rời ra. 6: mở ra phía trong, hai ion potassium đang rời đi vào tế bào. Các khung xếp thành một vòng, và các mũi tên dẫn từ mỗi khung sang khung kế rồi từ khung 6 trở lại khung 1."}
 Số của mỗi khung là số của bước. Sodium ra ngoài ở khung 1 đến 3, potassium vào trong qua khung 4 đến 6, và một ATP được tiêu mỗi vòng. Không theo tỉ lệ.
 :::
 :::

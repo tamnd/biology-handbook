@@ -4,7 +4,7 @@ title: Across scales
 
 Take one rule, "water goes to the saltier side", and walk with it from a pond to a tree. @fig:c1-06-across-scales shows the stops.
 
-::: figure fig:c1-06-across-scales {fig=c1-06-across-scales width=1 alt="Five stops left to right, each with a thin crooked arrow for osmosis. A single-celled paramecium in pond water with a star-shaped bladder emptying water out. A plant root hair drawing water from soil. A kidney tubule reclaiming water. A mangrove root by the sea with salt crystals on a leaf. A sea creature. Each stop names which way water is pulled."}
+::: figure fig:c1-06-across-scales {fig=c1-06-across-scales width=1 alt="Five stops left to right. Thin crooked arrows stand for water that crosses by osmosis, smooth arrows for what is pumped. A single-celled paramecium in pond water with a star-shaped bladder emptying water out. A plant root hair drawing water from soil. A kidney tubule pumping salt out through its wall, with water following. A mangrove leaf pushing out salt that dries to crystals. A sea fish losing water to the sea. Each stop names what moves, and its own size."}
 At each size the same pull acts: water crosses to where the dissolved matter is greater. Living things either spend energy against it or use it. Not to scale.
 :::
 

@@ -2,9 +2,10 @@
 
 import numpy as np
 
+from _c1_kit import inches, lines
 from bhb.figlib import figure, tint
+from _c1_06 import POTASSIUM, SODIUM, SOLUTE, WATER, ball, bilayer, crooked, ion, membrane, protein, sugar, water
 
-from _c1_06 import SODIUM, SOLUTE, WATER, bilayer, crooked, water
 
 CODE = "C1"
 
@@ -20,34 +21,38 @@ def bounce(c, x):
     c.arrow((x + 0.22, 1.15), (x + 0.5, 1.7), color="accent", width=1.3)
 
 
-@figure("c1-06-what-crosses", size=(4.5, 2.9),
+@figure("c1-06-what-crosses", size=(4.5, 2.75),
         alt="A horizontal lipid bilayer with an oily middle. On the left, oxygen and carbon dioxide cross straight down through the oil and water crosses by a thin dashed crooked arrow. On the right, a glucose ring and a sodium ion with a shell of water bounce back off the membrane, held out.")
 def what_crosses(c):
-    bilayer(c, -8.8, 8.8, 0, h=2.0)
-    c.text((-9.0, 1.4), "outside", pos="left", color="muted")
-    c.text((-9.0, -1.4), "inside", pos="left", color="muted")
-    # Small and uncharged: straight through the oil.
-    small_molecule(c, (-7.2, 2.7), r"\mathrm{O_2}")
-    c.arrow((-7.2, 2.2), (-7.2, -2.2), color="ink", width=1.2)
-    small_molecule(c, (-5.2, 2.7), r"\mathrm{CO_2}")
-    c.arrow((-5.2, 2.2), (-5.2, -2.2), color="ink", width=1.2)
-    # Water: through the oil, but slowly, so a thin dashed crooked arrow.
-    water(c, (-3.0, 2.7))
-    c.label((-3.0, 3.05), r"\text{water}", pos="above", color=WATER, math=False)
-    crooked(c, (-3.0, 2.2), (-3.0, -2.2), color=WATER, amp=0.18, waves=4)
-    c.text((0.0, -2.7), "small and uncharged: through the oil", pos="center")
-    # Glucose: large and water-loving, held back.
-    t = np.linspace(0, 2 * np.pi, 6, endpoint=False) + np.pi / 6
-    c.polygon(np.stack([1.0 + 0.55 * np.cos(t), 2.7 + 0.55 * np.sin(t)], axis=1),
-              fill=tint(SOLUTE, 0.4), color=SOLUTE)
-    c.label((1.0, 3.35), r"\text{glucose}", pos="above", color=SOLUTE, math=False)
-    bounce(c, 1.0)
-    # A sodium ion keeps a shell of water, so it is too wide and too charged to enter.
-    cx = 5.2
-    c.circle((cx, 2.7), 0.5, fill=tint(SODIUM, 0.45), color=SODIUM)
-    c.label((cx, 2.7), r"\mathrm{Na^+}", pos="center", color=SODIUM)
-    for a in range(0, 360, 60):
-        water(c, (cx + 1.05 * np.cos(np.radians(a)), 2.7 + 1.05 * np.sin(np.radians(a))), r=0.24)
-    c.label((cx + 1.5, 2.1), r"\text{shell of water}", pos="right", color=WATER, math=False)
-    bounce(c, cx)
-    c.text((0.0, -3.4), "large or charged: held back", pos="center", color="accent")
+    inches(c, 4.5, 2.75)
+    y = 1.12
+    membrane(c, [(0.62, 4.36)], y)
+    c.text((0.0, y + 0.42), "outside", pos="right", gap=0, color="muted")
+    c.text((0.0, y - 0.42), "inside", pos="right", gap=0, color="muted")
+    top, high = y + 0.3, 1.98
+    # Small and uncharged: straight through the oil. Water also crosses, but slowly: a thin crooked arrow.
+    for x, name in ((0.86, r"\mathrm{O_2}"), (1.22, r"\mathrm{CO_2}")):
+        c.circle((x, high), 0.075, fill=tint("light", 0.2), color="ink")
+        c.label((x, high + 0.08), name, pos="above", gap=2)
+        c.arrow((x, high - 0.11), (x, y - 0.45), color="ink", width=1.2)
+    water(c, (1.65, high), r=0.07)
+    c.text((1.65, high + 0.08), "water", pos="above", gap=2, color=WATER)
+    crooked(c, (1.65, high - 0.1), (1.65, y - 0.45), color=WATER, amp=0.035, waves=4)
+    lines(c, (1.22, 0.24), r"small and uncharged:\\through the oil")
+    # Large or charged: turned back at the oil.
+    sugar(c, (2.2, high), 0.09)
+    c.text((2.2, high + 0.08), "glucose", pos="above", gap=2, color=SOLUTE)
+    ions = ((2.72, r"\mathrm{K^+}", POTASSIUM), (3.05, r"\mathrm{Cl^-}", "protein"),
+            (3.4, r"\mathrm{Ca^{2+}}", "energy"))
+    for x, name, col in ions:
+        ball(c, (x, high), col)
+        c.label((x, high + 0.08), name, pos="above", gap=2, color=col)
+    cx = 3.98
+    c.circle((cx, high), 0.13, fill=tint(SODIUM, 0.45), color=SODIUM)
+    c.label((cx, high), r"\mathrm{Na^+}", pos="center", color="ink", size="footnotesize")
+    for a in range(0, 360, 45):
+        water(c, (cx + 0.215 * np.cos(np.radians(a)), high + 0.215 * np.sin(np.radians(a))), r=0.05)
+    c.text((cx + 0.4, high + 0.36), "shell of water", pos="above left", gap=0, color=WATER)
+    for x in (2.2, 2.72, 3.05, 3.4, cx):
+        c.path([(x - 0.07, high - 0.29), (x, top - 0.02), (x + 0.07, high - 0.29)], color="accent", width=1.2, arrow="->")
+    lines(c, (3.2, 0.24), r"large or charged:\\held back", color="accent")

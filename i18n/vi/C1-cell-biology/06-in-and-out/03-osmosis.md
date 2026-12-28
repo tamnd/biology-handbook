@@ -1,7 +1,7 @@
 ---
 title: Thẩm thấu
 source: content/C1-cell-biology/06-in-and-out/03-osmosis.md
-source_hash: 36d3af03
+source_hash: 09577778
 translator: agent:vi-c1-06
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Hãy theo chân nước đi ra khỏi quả dưa chuột. Nước đi qua màng,
 
 Hãy hình dung một bể được chia bởi một màng cho nước qua nhưng không cho muối qua, như ở @fig:c1-06-osmosis-why. Bên trái là nước tinh khiết. Bên phải là nước muối. Các phân tử nước ở cả hai bên di chuyển ngẫu nhiên và va vào màng. Một số phân tử trúng một khe thì đi qua. Câu hỏi là bên nào có nhiều phân tử đi qua hơn.
 
-::: figure fig:c1-06-osmosis-why {fig=c1-06-osmosis-why width=0.85 alt="Một bể được chia bởi một màng thẳng đứng vẽ thành một hàng các khe hẹp. Bên trái, nước tinh khiết, vẽ thành nhiều phân tử nước nhỏ. Bên phải, nước muối, với ít phân tử nước hơn vì các ion muối lớn chiếm chỗ. Các mũi tên mảnh ngoằn ngoèo cho thấy nước đi qua cả hai chiều, nhiều hơn từ trái sang phải. Các ion muối bên phải nảy bật khỏi màng."}
+::: figure fig:c1-06-osmosis-why {fig=c1-06-osmosis-why width=0.85 alt="Một bể được chia bởi một màng thẳng đứng vẽ thành một hàng các khe hẹp. Bên trái, nước tinh khiết, vẽ thành nhiều phân tử nước nhỏ. Bên phải, nước muối, với ít phân tử nước hơn vì các ion muối lớn chiếm chỗ. Các mũi tên mảnh ngoằn ngoèo cho thấy nước đi qua cả hai chiều, nhiều hơn từ trái sang phải. Các ion muối ở lại bên phải. Về sau mực nước bên phải đã dâng lên, và chênh lệch chiều cao được ghi là h."}
 Nước tinh khiết bên trái, nước muối bên phải. Các ion muối chiếm chỗ, nên một thìa bên phải chứa hơi ít phân tử nước hơn. Nước đi từ trái sang phải nhiều hơn chiều ngược lại, cho tới khi có cái gì đó làm nó dừng.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Kênh, protein mang và bơm
 source: content/C1-cell-biology/06-in-and-out/05-channels-carriers-and-pumps.md
-source_hash: 67789aff
+source_hash: f5557e1b
 translator: agent:vi-c1-06
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Nước đã có kênh của nó. Còn mọi thứ mà lớp dầu chặn lại 
 
 Hai trong ba loại chỉ chuyển một chất theo đúng chiều nó vốn sẽ đi, xuôi theo chênh lệch nồng độ của chính nó, từ đông sang thưa. Chúng không tiêu năng lượng. Chúng chỉ mở một lối qua lớp dầu mà trước đó không có. Sự đi qua một protein, xuôi dốc và miễn phí này, chính là **khuếch tán tăng cường**. Loại thứ ba đi ngược dốc và phải được trả giá. @fig:c1-06-three-ways đặt ba loại cạnh nhau.
 
-::: figure fig:c1-06-three-ways {fig=c1-06-three-ways width=1 alt="Ba protein màng xếp thành một hàng. Bên trái, một kênh: một lỗ mở với các ion chảy qua thành một dòng dài đều đặn, theo một mũi tên từ bên đông sang bên thưa. Ở giữa, một protein mang: một protein ôm lấy một phân tử, vẽ hai lần, mở về một phía rồi về phía kia, chuyển phân tử xuôi theo gradient. Bên phải, một cái bơm: một protein chuyển một ion từ bên thưa sang bên đông, với một ATP tách thành ADP bên cạnh nó, ngược theo gradient."}
+::: figure fig:c1-06-three-ways {fig=c1-06-three-ways width=1 alt="Ba protein màng xếp thành một hàng. Bên trái, một kênh: một lỗ mở với các ion chảy qua thành một dòng dài đều đặn, theo một mũi tên từ bên đông sang bên thưa. Ở giữa, một protein mang: một protein ôm lấy một phân tử, vẽ hai lần, mở về một phía rồi về phía kia, chuyển phân tử xuôi theo gradient. Bên phải, một cái bơm: một protein chuyển một ion từ bên thưa sang bên đông, với một ATP tách thành ADP bên cạnh nó, ở phía trong tế bào, ngược theo gradient."}
 Ba cách đi qua. Một kênh là một ống mở cho một loại ion. Một protein mang ôm lấy một phân tử rồi xoay nó sang phía bên kia. Một cái bơm đẩy ngược theo gradient và trả giá bằng ATP. Kênh và protein mang chạy xuôi dốc; chỉ cái bơm chạy ngược dốc.
 :::
 

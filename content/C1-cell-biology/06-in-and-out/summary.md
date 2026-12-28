@@ -15,7 +15,7 @@ title: Summary
 
 @fig:c1-06-summary puts the chapter on one picture.
 
-::: figure fig:c1-06-summary {fig=c1-06-summary width=0.95 alt="A single membrane across the middle. Above it, water and osmosis: a crooked arrow of water crossing to a salty side, with the words water goes to the salt. Below it, four proteins in the membrane in a row: the oil passing oxygen, a channel passing ions fast downhill, a carrier turning a sugar downhill, and the sodium-potassium pump moving three sodium up and two potassium up with an ATP. A side bar lists downhill: free, and uphill: ATP."}
+::: figure fig:c1-06-summary {fig=c1-06-summary width=0.95 alt="A single membrane across the picture, outside above and inside below, with five crossings in a row. A crooked arrow of water crosses to the salty side, with the words water goes to the salt. Oxygen passes straight through the oil. A channel passes potassium ions out, fast and downhill. A carrier turns a sugar in, downhill. The sodium-potassium pump moves three sodium out and two potassium in with an ATP. A line below lists downhill: free, and uphill: ATP."}
 The chapter in one picture. Cover the labels and say, for each arrow, which way it runs and whether it costs the cell anything.
 :::
 

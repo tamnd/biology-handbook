@@ -82,8 +82,8 @@ An adult cuts the onion. Cover glasses and slides can break: pick up pieces with
 *Next.* Time how long the pulling-away takes in strong and in weak salt water. Which is faster, and does that fit osmosis?
 :::
 
-::: figure fig:c1-06-onion-plasmolysis {fig=c1-06-onion-plasmolysis width=0.8 alt="Two photographs of red onion skin cells side by side. Left, in plain water: each box-shaped cell is filled to its wall with even red colour. Right, in salt water: in each cell the red part has shrunk into a rounded blob near the middle, with a clear colourless gap between it and the wall."}
-Red onion cells before and after salt water, from an open library. Left, the red living part fills each cell to the wall. Right, it has pulled away from the wall: the cell is plasmolysed. The photographs come from an open library, not from our kit.
+::: figure fig:c1-06-onion-plasmolysis {fig=c1-06-onion-plasmolysis width=0.8 alt="Two drawings of red onion skin cells side by side. Left, in plain water: each box-shaped cell is filled to its wall with even red colour. Right, in salt water: in each cell the red part has shrunk into a rounded blob near the middle, with a clear colourless gap between it and the wall."}
+Red onion cells before and after salt water. Left, the red living part fills each cell to the wall. Right, it has pulled away from the wall: the cell is plasmolysed. Both pictures are drawings, not photographs.
 :::
 
 ## The ion table

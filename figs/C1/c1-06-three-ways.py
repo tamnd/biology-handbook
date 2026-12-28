@@ -2,10 +2,10 @@
 
 import numpy as np
 
+from _c1_kit import inches
 from bhb.figlib import figure, tint
+from _c1_06 import (ENERGY, POTASSIUM, PROTEIN, SODIUM, SOLUTE, ball, ion, membrane, open_head, protein, read_ions, sugar)
 
-from _c1_06 import (ENERGY, POTASSIUM, PROTEIN, SODIUM, SOLUTE, atp_token,
-                    bilayer, ion, read_ions)
 
 CODE = "C1"
 
@@ -21,63 +21,61 @@ NA_IN, NA_OUT = int(float(_NA["inside_mM"])), int(float(_NA["outside_mM"]))
 assert (NA_IN, NA_OUT) == (12, 140)
 
 
-def open_head(c, p, q, color):
-    """A smooth arrow with an open (chevron) head: a downhill, free crossing."""
-    p, q = np.asarray(p, float), np.asarray(q, float)
-    c.segment(p, q, color=color, width=1.4)
-    u = (q - p) / np.hypot(*(q - p))
-    n = np.array([-u[1], u[0]])
-    for s in (1, -1):
-        c.segment(q, q - 0.6 * u + 0.45 * s * n, color=color, width=1.4)
+def crowd(c, pts, draw):
+    for p in pts:
+        draw(c, p)
 
 
-def body(c, x, w=1.3, h=1.5):
-    c.rounded_rect(x - w, -h, x + w, h, 0.4, fill=tint(PROTEIN, 0.5), color=PROTEIN)
-
-
-def hexagon(c, p, r, color):
-    t = np.linspace(0, 2 * np.pi, 6, endpoint=False) + np.pi / 6
-    c.polygon(np.stack([p[0] + r * np.cos(t), p[1] + r * np.sin(t)], axis=1),
-              fill=tint(color, 0.4), color=color)
-
-
-@figure("c1-06-three-ways", size=(5.3, 3.3),
-        alt="Three proteins in one lipid bilayer. Left, a channel: an open pore with potassium ions streaming down through it to an open head, marked downhill, free. Middle, a carrier: a protein cupping a sugar, drawn open to each side, marked downhill, free. Right, a pump: a protein with an ATP mark pushing a sodium ion uphill on a filled head, marked uphill, costs ATP. A table below gives the speed of each.")
+@figure("c1-06-three-ways", size=(5.3, 3.5),
+        alt="Three membrane proteins in a row. Left, a channel: an open pore with ions streaming through in a"
+            " long smooth line, down an arrow from the crowded side to the sparse side. Middle, a carrier: a"
+            " protein cupping one molecule, drawn twice, open to one side then to the other, moving the molecule"
+            " down the gradient. Right, a pump: a protein moving an ion from the sparse side to the crowded side,"
+            " with an ATP splitting into ADP beside it, inside the cell, against the gradient.")
 def three_ways(c):
-    bilayer(c, -11, 11, 0, h=2.2)
-    c.text((-11.3, 1.6), "outside", pos="left", color="muted")
-    c.text((-11.3, -1.6), "inside", pos="left", color="muted")
+    inches(c, 5.3, 3.5)
+    y = 2.24
+    x1, x2, x3, x4 = 1.22, 2.42, 3.08, 4.28
+    w = 0.5
+    edges = [0.66] + [q for x in (x1, x2, x3, x4) for q in (x - w / 2, x + w / 2)] + [5.12]
+    membrane(c, list(zip(edges[::2], edges[1::2])), y)
+    c.text((0, y + 0.5), "outside", pos="right", gap=0, color="muted")
+    c.text((0, y - 0.5), "inside", pos="right", gap=0, color="muted")
 
-    # (1) Channel: an open pore, potassium streams downhill to an open head.
-    xc = -7.5
-    body(c, xc, w=1.1)
-    c.rounded_rect(xc - 0.42, -1.5, xc + 0.42, 1.5, 0.3, fill="white", color=None)
-    for yy in (2.3, 1.15, 0.0, -1.15):
-        ion(c, (xc, yy), r"\mathrm{K^+}", POTASSIUM, r=0.33, size="scriptsize")
-    open_head(c, (xc, -1.9), (xc, -3.0), POTASSIUM)
-    c.text((xc, -3.9), "channel", pos="center", color=PROTEIN)
-    c.text((xc, -4.7), "downhill, free", pos="center")
+    def potassium(c, p):
+        ball(c, p, POTASSIUM, 0.05)
 
-    # (2) Carrier: cups a sugar, open out then open in; downhill, free.
-    xm = 0.0
-    body(c, xm, w=1.2)
-    c.arc((xm, 1.5), 0.7, 200, 340, color="white", width=6)        # open to the outside
-    hexagon(c, (xm, 2.3), 0.38, SOLUTE)
-    open_head(c, (xm + 2.2, 2.6), (xm + 2.2, -2.6), SOLUTE)
-    c.text((xm, -3.9), "carrier", pos="center", color=PROTEIN)
-    c.text((xm, -4.7), "downhill, free", pos="center")
-
-    # (3) Pump: pushes sodium uphill (inside 12 to outside 140 mM), filled head, costs ATP.
-    xp = 7.5
-    body(c, xp, w=1.2)
-    ion(c, (xp, -0.1), r"\mathrm{Na^+}", SODIUM, r=0.44, size="footnotesize")
-    c.arrow((xp, -2.6), (xp, 3.0), color=SODIUM, width=1.6)        # filled head, uphill, out
-    atp_token(c, (xp - 2.4, 2.4), w=1.5, h=0.85)
-    c.text((xp, -3.9), "pump", pos="center", color=PROTEIN)
-    c.text((xp, -4.7), "uphill, costs ATP", pos="center", color="accent")
-
-    # A small table of speed, from numbers.yaml and the papers.
-    c.segment((-11, -5.6), (11, -5.6), color="light", width=0.8)
-    c.text((-10.5, -6.3), "channel: about $10^{7}$ ions each second", pos="right", color=POTASSIUM)
-    c.text((-10.5, -7.2), "carrier: hundreds to thousands each second", pos="right", color=SOLUTE)
-    c.text((-10.5, -8.1), "pump: about 22 turns each second", pos="right", color=SODIUM)
+    def sodium(c, p):
+        ball(c, p, SODIUM, 0.05)
+    # (1) Channel: an open pore. Potassium is crowded inside and streams out, downhill.
+    protein(c, x1, y, "pore", w)
+    crowd(c, [(x1, y + q) for q in (-0.42, -0.25, -0.08, 0.09)], potassium)
+    crowd(c, [(x1 + a, y + b) for a, b in ((-0.42, -0.4), (-0.24, -0.5), (0.2, -0.44), (0.38, -0.56), (-0.36, -0.6),
+                                          (0.04, -0.6), (0.44, -0.36), (0.36, 0.62))], potassium)
+    open_head(c, (x1, y + 0.2), (x1, y + 0.72), POTASSIUM)
+    c.label((x1 + 0.44, y + 0.62), r"\mathrm{K^+}", pos="right", gap=1.5, color=POTASSIUM)
+    # (2) Carrier, drawn twice: open to the outside, then open to the inside. Sugar goes downhill.
+    protein(c, x2, y, "out", w)
+    protein(c, x3, y, "in", w)
+    sugar(c, (x2, y + 0.07), 0.07)
+    sugar(c, (x3, y - 0.42), 0.07)
+    crowd(c, [(x2 + a, y + b) for a, b in ((-0.3, 0.46), (-0.08, 0.6), (0.2, 0.5), (0.46, 0.62), (0.62, 0.44), (0.86, 0.58),
+                                          (-0.36, 0.7))], lambda c, p: sugar(c, p, 0.06))
+    open_head(c, (x3, y - 0.52), (x3, y - 0.78), SOLUTE)
+    c.arrow((x2, y - 0.48), (x3 - 0.24, y - 0.48), color="muted", width=0.9)
+    # (3) Pump: sodium from the sparse inside (12 mM) to the crowded outside (140 mM), for ATP.
+    protein(c, x4, y, "closed", w)
+    crowd(c, [(x4 + a, y + b) for a, b in ((-0.42, 0.46), (-0.22, 0.6), (0.18, 0.48), (0.36, 0.62), (0.56, 0.44), (-0.5, 0.68),
+                                          (0.62, 0.66), (-0.26, -0.44))], sodium)
+    c.arrow((x4, y - 0.62), (x4, y + 0.72), color=SODIUM, width=1.6)
+    c.label((x4 + 0.68, y + 0.52), r"\mathrm{Na^+}", pos="right", gap=0, color=SODIUM)
+    c.label((x4 + 0.16, y - 0.46), r"\mathrm{ATP}\to\mathrm{ADP}", pos="right", gap=0, color=ENERGY)
+    for x, name, cost, col in ((x1, "channel", "downhill, free", "ink"), ((x2 + x3) / 2, "carrier", "downhill, free", "ink"),
+                               (x4, "pump", "uphill, costs ATP", "accent")):
+        c.text((x, 1.26), name, pos="center", color=PROTEIN)
+        c.text((x, 1.06), cost, pos="center", color=col)
+    # The speeds, from numbers.yaml and the papers.
+    c.segment((0, 0.86), (5.18, 0.86), color="light", width=0.8)
+    c.text((0.2, 0.66), "channel: about $10^{7}$ ions each second", pos="right", gap=0, color=POTASSIUM)
+    c.text((0.2, 0.4), "carrier: hundreds to thousands each second", pos="right", gap=0, color=SOLUTE)
+    c.text((0.2, 0.14), "pump: about 22 turns each second", pos="right", gap=0, color=SODIUM)

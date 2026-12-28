@@ -1,14 +1,14 @@
 ---
 title: Qua các bậc kích thước
 source: content/C1-cell-biology/06-in-and-out/08-in-and-out-across-scales.md
-source_hash: 44ebbf26
+source_hash: a7260606
 translator: agent:vi-c1-06
 reviewed_by: ""
 ---
 
 Hãy lấy một quy luật, "nước đi về phía mặn hơn", và đi cùng nó từ một cái ao tới một cái cây. @fig:c1-06-across-scales cho thấy các chặng dừng.
 
-::: figure fig:c1-06-across-scales {fig=c1-06-across-scales width=1 alt="Năm chặng xếp từ trái sang phải, mỗi chặng có một mũi tên mảnh cong cho thẩm thấu. Một trùng đế giày đơn bào trong nước ao với một túi hình sao đang bơm nước ra. Một lông hút rễ cây đang kéo nước từ đất. Một ống thận đang thu lại nước. Một rễ cây ngập mặn bên biển với các tinh thể muối trên một chiếc lá. Một sinh vật biển. Mỗi chặng ghi rõ nước bị kéo theo chiều nào."}
+::: figure fig:c1-06-across-scales {fig=c1-06-across-scales width=1 alt="Năm chặng xếp từ trái sang phải. Các mũi tên mảnh ngoằn ngoèo là nước đi qua nhờ thẩm thấu, các mũi tên trơn là thứ được bơm đi. Một trùng đế giày đơn bào trong nước ao với một túi hình sao đang bơm nước ra. Một lông hút rễ cây đang kéo nước từ đất. Một ống thận bơm muối ra qua thành của nó, và nước đi theo. Một chiếc lá cây ngập mặn đẩy muối ra, muối khô lại thành tinh thể. Một con cá biển mất nước vào biển. Mỗi chặng ghi rõ thứ gì di chuyển và kích thước riêng của nó."}
 Ở mỗi bậc kích thước cùng một lực kéo tác động: nước đi qua về phía có nhiều chất hoà tan hơn. Sinh vật hoặc tiêu tốn năng lượng để chống lại nó, hoặc tận dụng nó. Không theo tỉ lệ.
 :::
 

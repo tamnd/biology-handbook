@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/C1-cell-biology/06-in-and-out/summary.md
-source_hash: e9657ec3
+source_hash: 87532737
 translator: agent:vi-c1-06
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 
 @fig:c1-06-summary đặt cả chương lên một bức tranh.
 
-::: figure fig:c1-06-summary {fig=c1-06-summary width=0.95 alt="Một màng đơn nằm ngang giữa hình. Phía trên nó là nước và thẩm thấu: một mũi tên cong của nước đi qua về phía mặn, với dòng chữ nước đi về phía muối. Phía dưới nó là bốn protein trong màng xếp thành hàng: lớp dầu cho oxygen đi qua, một kênh cho ion đi qua nhanh xuôi dốc, một protein mang xoay một phân tử đường xuôi dốc, và bơm sodium-potassium đưa ba sodium lên và hai potassium lên cùng một ATP. Một thanh bên liệt kê xuôi dốc: miễn phí, và ngược dốc: ATP."}
+::: figure fig:c1-06-summary {fig=c1-06-summary width=0.95 alt="Một màng đơn nằm ngang qua hình, bên ngoài ở trên và bên trong ở dưới, với năm lối đi qua xếp thành hàng. Một mũi tên ngoằn ngoèo của nước đi qua về phía mặn, với dòng chữ nước đi về phía muối. Oxygen đi thẳng qua lớp dầu. Một kênh cho ion potassium đi ra, nhanh và xuôi dốc. Một protein mang xoay một phân tử đường vào trong, xuôi dốc. Bơm sodium-potassium đưa ba sodium ra và hai potassium vào cùng một ATP. Một dòng bên dưới ghi xuôi dốc: miễn phí, và ngược dốc: ATP."}
 Cả chương trong một bức tranh. Hãy che các nhãn và nói, với mỗi mũi tên, nó chạy theo chiều nào và nó có tốn gì của tế bào không.
 :::
 
