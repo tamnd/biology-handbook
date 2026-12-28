@@ -1,14 +1,14 @@
 ---
 title: Từ đường nét đến mô hình
 source: content/F3-organic-chemistry-for-biology/02-reading-the-drawings/06-from-the-line-to-the-model.md
-source_hash: 1caeb64f
+source_hash: 71cb3933
 translator: agent:f3-ch02
 reviewed_by: ""
 ---
 
 Bây giờ bạn đã đọc được bất kỳ công thức khung nào. Kỹ năng cuối cùng là đi ngược lại cả chặng đường: từ một đường nét trần đến số đếm đầy đủ các nguyên tử, rồi đến một mô hình bạn có thể cầm được. Đếm các nguyên tử là phép thử cho thấy bạn đã thật sự đọc được hình vẽ, vì nó dùng mọi quy tắc cùng một lúc. @fig:f3-02-count-atoms hiện ra cách đếm một phân tử nhỏ có nhánh.
 
-::: figure fig:f3-02-count-atoms {fig=f3-02-count-atoms width=0.85 alt="Một công thức khung của 2-methylbutan: một carbon trung tâm với ba nhánh, được đánh số. Các nhánh chạy tới một carbon ở phía dưới bên trái, một carbon đi thẳng lên trên, và một carbon ở phía dưới bên phải dẫn tới một carbon thứ tư. Năm carbon được đánh số từ 1 đến 5. Bên cạnh mỗi carbon là số hydro ẩn của nó: 3 H, 1 H, 3 H, 2 H, 3 H. Bên dưới: 5 C, và 3 cộng 1 cộng 2 cộng 3 cộng 3 bằng 12 H, rồi công thức phân tử C5 H12."}
+::: figure fig:f3-02-count-atoms {fig=f3-02-count-atoms width=0.85 alt="Một công thức khung của 2-methylbutan: một carbon trung tâm với ba nhánh, được đánh số. Các nhánh chạy tới một carbon ở phía dưới bên trái, một carbon đi thẳng lên trên, và một carbon ở phía dưới bên phải dẫn tới một carbon thứ tư. Năm carbon được đánh số từ 1 đến 5. Bên cạnh mỗi carbon là số hydro ẩn của nó: 3 H, 1 H, 3 H, 2 H, 3 H. Bên dưới: 5 C, và 3 cộng 1 cộng 3 cộng 2 cộng 3 bằng 12 H, rồi công thức phân tử C5 H12."}
 Đếm các nguyên tử của 2-methylbutan. Hãy đánh số các carbon để không bỏ sót cái nào: ở đây có năm. Rồi đếm các hydro ẩn trên mỗi carbon theo quy tắc của @sec:reading-the-line, và cộng chúng lại thành mười hai. Công thức phân tử là $\mathrm{C_5H_{12}}$.
 :::
 

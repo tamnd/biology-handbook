@@ -1,7 +1,5 @@
-# F3, Chapter 3, fig:phosphate-ladder.
-"AMP": "AMP"
-"one phosphate": "một phosphate"
-"ADP": "ADP"
-"two phosphates": "hai phosphate"
-"ATP": "ATP"
-"three phosphates": "ba phosphate"
+# F3, Chapter 3, fig:f3-03-phosphate-ladder.
+"AMP\\\\one phosphate": "AMP\\\\một phosphate"
+"ADP\\\\two phosphates": "ADP\\\\hai phosphate"
+"ATP\\\\three phosphates": "ATP\\\\ba phosphate"
+"each extra phosphate stores more of the energy the cell spends": "mỗi phosphate phụ thêm chứa thêm phần năng lượng mà tế bào tiêu"

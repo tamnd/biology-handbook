@@ -1,7 +1,7 @@
 ---
 title: Bốn liên kết
 source: content/F3-organic-chemistry-for-biology/01-carbon/02-four-bonds.md
-source_hash: 7d92b4f1
+source_hash: af50d41f
 translator: agent:f3-ch01
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một nguyên tử carbon trong một phân tử bền tạo bốn liên kết c
 
 Ví dụ đơn giản nhất là methane, khí trong ống dẫn ở nhà bếp, viết là $\mathrm{CH_4}$. Một nguyên tử carbon dùng chung một cặp với mỗi nguyên tử trong bốn nguyên tử hydrogen. Đếm các liên kết trên carbon: bốn. Mỗi hydrogen có một cặp của nó, và carbon có tám của nó. Giờ hãy hỏi bốn liên kết chỉ về đâu. Bốn cặp electron quanh một nguyên tử đẩy nhau và chen ra xa hết mức có thể, như bạn đã thấy ở hình dạng của phân tử trong Tập F2. Cách sắp xa nhau nhất của bốn hướng trong không gian không phải là một dấu chữ thập phẳng. Nó là một tứ diện, một hình có bốn mặt, với carbon ở tâm và một liên kết tới mỗi đỉnh. Góc giữa hai liên kết bất kỳ là $\qty{109.5}{°}$. @fig:f3-01-four-bonds cho thấy mô hình.
 
-::: figure fig:f3-01-four-bonds {fig=f3-01-four-bonds width=0.6 alt="Một mô hình bi-que của methane. Một quả bi carbon xám ở tâm nối bằng bốn que tới bốn quả bi hydrogen trắng. Hai liên kết chỉ lên và về phía người đọc, và hai chỉ xuống và ra xa, nên bốn liên kết trải tới các đỉnh của một tứ diện chứ không nằm phẳng. Góc giữa hai liên kết, 109,5 độ, được đánh dấu, và công thức CH4 được in bên dưới."}
+::: figure fig:f3-01-four-bonds {fig=f3-01-four-bonds width=0.6 alt="Một mô hình bi-que của methane. Một quả bi carbon xám ở tâm nối bằng bốn que tới bốn quả bi hydrogen trắng. Hai liên kết chỉ lên, mỗi bên một liên kết, và hai chỉ xuống, một về phía người đọc và một ra xa, nên bốn liên kết trải tới các đỉnh của một tứ diện chứ không nằm phẳng. Góc giữa hai liên kết, 109,5 độ, được đánh dấu, và công thức CH4 được in bên dưới."}
 Methane, hợp chất carbon đơn giản nhất. Bốn liên kết chỉ về các đỉnh của một tứ diện, cách nhau $\qty{109.5}{°}$. Một hình vẽ phẳng không thể cho thấy điều này, nên các nhà hoá học dùng một nêm cho một liên kết tiến về phía bạn và một đường nét đứt cho một liên kết lùi ra xa. @sec:double-and-triple-bonds trở lại với lý do hình dạng quan trọng.
 :::
 

@@ -1,29 +1,24 @@
-"""F3, Chapter 3, fig:carboxyl-charge. The carboxyl group gives up its proton. On the left, acetic acid with a whole
-carboxyl group; on the right, acetate, the same molecule after the proton has left, carrying a negative charge. At the
-pH of the body almost every carboxyl group is in the charged form on the right.
-"""
+"""F3, Chapter 3, fig:f3-03-carboxyl-charge. Acetic acid and acetate, before and after the proton leaves."""
 
-from _f3_03 import GROUPS, w  # noqa: F401
-from bhb.figlib import bio, figure, mol
-
-NM = bio.shape.NM
-RED = GROUPS["carboxyl group"]
+from _f3_03 import COOH, OH
+from _f3_kit import CODE, Mol, both, f, inch, lines, patch  # noqa: F401
+from bhb.figlib import figure
 
 
-@figure("f3-03-carboxyl-charge", size=(w(0.85), 2.1),
+@figure("f3-03-carboxyl-charge", size=(4.49, 1.7),
         alt="Two line structures side by side, each with the carboxyl group lit on a dark red patch. On the left,"
             " acetic acid, whose carboxyl ends in O H, labelled whole acid. A double arrow points right, marked"
-            " loses a proton, with plus H plus written below it. On the right, acetate, whose carboxyl now ends in O"
-            " with a minus charge, labelled charged form. A note says at the pH of the body almost every carboxyl"
-            " group is the charged form.")
+            " loses a proton, with plus H plus written below it. On the right, acetate, whose carboxyl now ends in"
+            " O with a minus charge, labelled charged form. A note says at the pH of the body almost every"
+            " carboxyl group is the charged form.")
 def carboxyl_charge(c):
-    mol.structure(c, "CC(=O)O", at=(0, 0), mark={"carboxyl group": RED})
-    c.text((0.25 * NM, -0.85 * NM), "acetic acid", pos="below", color=RED)
-    c.text((0.25 * NM, -1.18 * NM), "whole acid", pos="below", size="footnotesize", color="mutedtext")
-    c.arrow((1.2 * NM, 0.2 * NM), (1.95 * NM, 0.2 * NM))
-    c.arrow((1.95 * NM, 0.02 * NM), (1.2 * NM, 0.02 * NM), color="muted")
-    c.text((1.58 * NM, 0.35 * NM), "loses a proton", pos="above", size="footnotesize")
-    c.label((1.58 * NM, -0.3 * NM), r"+\,\mathrm{H^+}", size="footnotesize", color="mutedtext")
-    mol.structure(c, "acetate", at=(2.5 * NM, 0), mark={"carboxyl group": RED})
-    c.text((2.75 * NM, -0.85 * NM), "acetate", pos="below", color=RED)
-    c.text((2.75 * NM, -1.18 * NM), "charged form", pos="below", size="footnotesize", color="mutedtext")
+    inch(c)
+    m = Mol(c, (0.3, 0), "C1 0,0; C2 C1 30; O1 C2 90 =; O2:OH C2 -30", b=0.33, width=1.1)
+    m.patch("C2 O1 O2", COOH)
+    lines(c, (0.62, -0.38), "acetic acid|whole acid", pos="below", gap=0)
+    both(c, 1.55, 2.7, 0.12, over="loses a proton", under=f"${f('+ H+')}$")
+    m = Mol(c, (3.2, 0), "C1 0,0; C2 C1 30; O1 C2 90 =; O2:O- C2 -30", b=0.33, width=1.1)
+    m.patch("C2 O1 O2", COOH)
+    lines(c, (3.52, -0.38), "acetate|charged form", pos="below", gap=0)
+    lines(c, (2.1, -0.85), "at the pH of the body almost every|carboxyl group is the charged form", pos="below", gap=0,
+          color="muted")

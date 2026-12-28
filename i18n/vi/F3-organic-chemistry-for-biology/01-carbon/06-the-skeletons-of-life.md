@@ -1,15 +1,15 @@
 ---
 title: Các khung của sự sống
 source: content/F3-organic-chemistry-for-biology/01-carbon/06-the-skeletons-of-life.md
-source_hash: 4973c323
+source_hash: 8059633e
 translator: agent:f3-ch01
 reviewed_by: ""
 ---
 
 Giờ bạn đã có các quy tắc của khung carbon: bốn liên kết, mạch và vòng nhờ sự tạo mạch, một công thức với nhiều dạng, và các liên kết đơn, đôi và ba với các hình dạng của chúng. Phần còn lại của tập sách này nói về thứ gì treo trên cái khung và nó phản ứng ra sao. Mục này là một cái nhìn đầu tiên vào ba phân tử của cơ thể, để thấy cái khung bên trong mỗi phân tử. @fig:f3-01-skeletons-of-life vẽ chúng.
 
-::: figure fig:f3-01-skeletons-of-life {fig=f3-01-skeletons-of-life width=1 alt="Ba phân tử vẽ thành các cấu trúc khung xếp thành một hàng. Bên trái, glucose, một vòng sáu cạnh gồm năm nguyên tử carbon và một oxygen, với các nhóm oxygen-hydrogen quanh vòng, ghi nhãn glucose, một vòng carbon. Ở giữa, palmitate, một đường gấp khúc thẳng dài gồm mười sáu nguyên tử carbon kết thúc bằng một carbon liên kết đôi với oxygen, ghi nhãn palmitate, một mạch carbon. Bên phải, alanine, một khung ngắn gồm hai nguyên tử carbon, một carbon mang một nhóm nitrogen và carbon kia liên kết đôi với oxygen, ghi nhãn alanine, một khung gồm hai. Dưới mỗi phân tử, số nguyên tử carbon được in."}
-Ba phân tử của cơ thể, mỗi phân tử là một khung carbon với các nguyên tử khác treo trên nó. Glucose là một vòng, palmitate một mạch dài, và alanine một khung gồm hai nguyên tử carbon. Các nhóm làm phần hoá học, vẽ ở đây bằng màu nhấn, nằm trên một cái khung mà bản thân nó yên tĩnh.
+::: figure fig:f3-01-skeletons-of-life {fig=f3-01-skeletons-of-life width=1 alt="Ba phân tử vẽ thành các cấu trúc khung xếp thành một hàng. Bên trái, glucose, một vòng sáu cạnh gồm năm nguyên tử carbon và một oxygen, với các nhóm oxygen-hydrogen quanh vòng, ghi nhãn glucose, một vòng carbon. Ở giữa, palmitate, một đường gấp khúc thẳng dài gồm mười sáu nguyên tử carbon kết thúc bằng một carbon liên kết đôi với oxygen, ghi nhãn palmitate, một mạch carbon. Bên phải, alanine, một khung ngắn: một carbon mang một nhóm nitrogen nằm giữa một carbon liên kết đôi với oxygen và một carbon thứ ba ở đầu tự do, ghi nhãn alanine, một khung ngắn. Dưới mỗi phân tử, số nguyên tử carbon được in."}
+Ba phân tử của cơ thể, mỗi phân tử là một khung carbon với các nguyên tử khác treo trên nó. Glucose là một vòng, palmitate một mạch dài, và alanine một khung ngắn gồm ba nguyên tử carbon. Các nhóm làm phần hoá học, vẽ ở đây bằng màu nhấn, nằm trên một cái khung mà bản thân nó yên tĩnh.
 :::
 
 Trước hết hãy nhìn phân tử đường glucose, nhiên liệu mà máu bạn mang tới mọi tế bào. Khung của nó là một vòng gồm năm nguyên tử carbon và một oxygen, với một carbon thứ sáu treo ngoài vòng. Các nguyên tử hydrogen và các nhóm oxygen-hydrogen lấp các liên kết dư. Vòng là cái khung; các nhóm oxygen-hydrogen là các phần phản ứng. Đây là lối vẽ, gọi là một [[skeletal-formula>|công thức khung]], mà cả tập sách này dùng, và @sec:chains-rings-and-branches đã gặp nó rồi: mỗi góc là một nguyên tử carbon, và phần lớn nguyên tử hydrogen bị lược bỏ.

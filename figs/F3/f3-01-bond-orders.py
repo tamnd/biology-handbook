@@ -1,39 +1,38 @@
-"""F3, Chapter 1, fig:bond-orders. The single, double and triple carbon-carbon bond, with length and strength.
+"""F3, Chapter 1, fig:f3-01-bond-orders. Ethane, ethene and ethyne: one, two and three shared pairs, with the bond
+lengths of mcmurry2023."""
 
-Lengths and bond energies from the open text of McMurry (mcmurry2023): single 154 pm and 346 kJ/mol, double 134 pm
-and 611 kJ/mol, triple 120 pm and 837 kJ/mol. As the order rises the bond grows shorter and stronger.
-"""
-
-from _f3_01 import CODE, double_bond, triple_bond, w  # noqa: F401
+from _f3_01 import padlock
+from _f3_kit import CODE, Mol, card, f, inch  # noqa: F401
 from bhb.figlib import figure
 
-COLS = [
-    ("single", 1, "154", "346"),
-    ("double", 2, "134", "611"),
-    ("triple", 3, "120", "837"),
-]
 
-
-@figure("f3-01-bond-orders", size=(w(1), 2.5),
-        alt="Three columns, each a pair of carbon atoms joined by a bond. On the left a single bond, one line, with"
-            " length 154 picometres and strength 346 kilojoules per mole. In the middle a double bond, two lines,"
-            " 134 picometres and 611 kilojoules per mole. On the right a triple bond, three lines, 120 picometres"
-            " and 837 kilojoules per mole. A note says that as the bond order rises it grows shorter and stronger.")
+@figure("f3-01-bond-orders", size=(5.29, 2.4),
+        alt="Three panels in a row, each showing two carbon atoms joined. Left panel: ethane, a single line"
+            " between the two carbons, each carbon also holding three hydrogen atoms in a tetrahedral spread,"
+            " labelled single bond, one shared pair, 154 picometres, turns freely, a curved arrow around the bond."
+            " Middle panel: ethene, a double line between the two carbons, each carbon holding two hydrogen atoms,"
+            " all six atoms flat in one plane, labelled double bond, two shared pairs, 134 picometres, flat, no"
+            " turning, with a locked symbol. Right panel: ethyne, a triple line between the two carbons, each"
+            " carbon holding one hydrogen, all four atoms in a straight line, labelled triple bond, three shared"
+            " pairs, 120 picometres, straight line.")
 def bond_orders(c):
-    xs = [-2.7, 0.0, 2.7]
-    half = 0.55
-    for x, (name, order, length, energy) in zip(xs, COLS, strict=True):
-        p, q = (x - half, 0.9), (x + half, 0.9)
-        if order == 1:
-            c.segment(p, q, width=1.3)
-        elif order == 2:
-            double_bond(c, p, q, gap=0.13, shrink=0.0, width=1.3)
-        else:
-            triple_bond(c, p, q, gap=0.15, shrink=0.0, width=1.3)
-        c.text(p, "C", pos="left", size="footnotesize")
-        c.text(q, "C", pos="right", size="footnotesize")
-        c.text((x, 0.15), name, pos="center", size="footnotesize")
-        c.text((x, -0.3), f"{length} pm", pos="center", size="footnotesize")
-        c.text((x, -0.75), f"{energy} kJ/mol", pos="center", size="footnotesize")
-    c.text((0.0, 1.75), "shorter and stronger as the order rises", pos="center", size="footnotesize")
-    c.arrow((-2.2, 1.5), (2.2, 1.5), width=0.9)
+    inch(c)
+    b = 0.34
+    for x, title, note, size, foot in ((0.82, "single bond", "one shared pair", 154, "turns freely"),
+                                       (2.62, "double bond", "two shared pairs", 134, "flat, no turning"),
+                                       (4.42, "triple bond", "three shared pairs", 120, "a straight line")):
+        card(c, x - 0.83, -1.12, x + 0.83, 1.02)
+        c.text((x, 0.95), title, pos="below")
+        c.text((x, -0.45), note, pos="below")
+        c.text((x, -0.66), f"{size} pm", pos="below", color="accent")
+        c.text((x, -0.88), foot, pos="below")
+    h = b * 1.54 / 2
+    Mol(c, (0.82, 0.2), f"C1 {-h / b},0; C2 C1 0 - 1.54; H1 C1 110 - 1; H2 C1 -155 > 1; H3 C1 -105 / 1; H4 C2 70 - 1; H5 C2 -25 > 1;"
+        "H6 C2 -75 / 1", b=b, width=1.1)
+    c.spline([(0.76, 0.36), (0.86, 0.32), (0.89, 0.2), (0.85, 0.08), (0.76, 0.04)],
+             color="accent", width=1.1, arrow="->")
+    h = 1.34 / 2
+    Mol(c, (2.62, 0.2), f"C1 {-h},0; C2 C1 0 = 1.34; H1 C1 121; H2 C1 -121; H3 C2 59; H4 C2 -59", b=b, width=1.1)
+    padlock(c, (2.62, 0.47))
+    h = 1.2 / 2
+    Mol(c, (4.42, 0.2), f"C1 {-h},0; C2 C1 0 # 1.2; H1 C1 180; H2 C2 0", b=b, width=1.1)

@@ -1,40 +1,55 @@
-"""F3, Chapter 1, fig:chapter-map. The six stops of the chapter; the last drops a little below the line."""
+"""F3, Chapter 1, fig:f3-01-chapter-map. The six stops of the chapter."""
 
-from _f3_01 import CODE, w  # noqa: F401
-from bhb.figlib import figure, tint
+import math
 
-STOPS = [
-    ("1", "four\nbonds"),
-    ("2", "chains, rings\nand branches"),
-    ("3", "the same formula,\nmany forms"),
-    ("4", "single, double\nand triple bonds"),
-    ("5", "the frames\nof life"),
-]
-LAST = ("6", "carbon\nacross scales")
+import numpy as np
 
-BW, BH = 2.15, 1.4
-GAP = 0.65
+from _f3_kit import CODE, chapter_map, hexagon, inch  # noqa: F401
+from bhb.figlib import figure
 
 
-@figure("f3-01-chapter-map", size=(w(0.9), 2.7),
-        alt="A row of five numbered boxes joined left to right by arrows: four bonds; chains, rings and branches;"
-            " the same formula, many forms; single, double and triple bonds; the frames of life. A sixth box,"
-            " carbon across scales, drops a little below the row at the right, joined by an arrow.")
-def chapter_map(c):
-    xs = []
-    for i, (num, title) in enumerate(STOPS):
-        x0 = i * (BW + GAP)
-        xs.append(x0)
-        c.rounded_rect(x0, 0, x0 + BW, BH, 0.22, fill=tint("water", 0.35), color="ink", width=1.0)
-        c.text((x0 + 0.4, BH - 0.35), num, pos="center")
-        c.text((x0 + BW / 2 + 0.2, BH / 2 - 0.1), title.replace("\n", " "), pos="center", size="footnotesize")
-        if i:
-            xp = xs[i - 1] + BW
-            c.arrow((xp + 0.03, BH / 2), (x0 - 0.03, BH / 2), width=0.9)
-    # the sixth stop, a little below the line, off the last box
-    x5 = xs[-1] + BW + GAP
-    y6 = -0.9
-    c.arrow((xs[-1] + BW + 0.03, BH / 2), (x5 - 0.03, BH / 2 - 0.4), width=0.9)
-    c.rounded_rect(x5, y6, x5 + BW, y6 + BH, 0.22, fill=tint("plastid", 0.35), color="ink", width=1.0)
-    c.text((x5 + 0.4, y6 + BH - 0.35), LAST[0], pos="center")
-    c.text((x5 + BW / 2 + 0.2, y6 + BH / 2 - 0.1), LAST[1].replace("\n", " "), pos="center", size="footnotesize")
+@figure("f3-01-chapter-map", size=(4.75, 1.2),
+        alt="A path with six stops, left to right, each with a small icon. One carbon with four bonds, a cross of"
+            " four lines. Chains, rings and branches, a zigzag and a hexagon. The same formula, many forms, two"
+            " different zigzags. Single, double and triple bonds, one line, two lines and three lines between two"
+            " dots. The frames of life, a ring and a long tail. Carbon across scales, a small globe. The last stop"
+            " sits a little below the line.")
+def draw_chapter_map(c):
+    inch(c)
+    def four(p, color):
+        for a in (45, 135, 225, 315):
+            p.segment((0, 0), (0.19 * math.cos(math.radians(a)), 0.19 * math.sin(math.radians(a))), color=color, width=1.1)
+        p.point((0, 0), color=color, r=2.4)
+
+    def frames(p, color):
+        p.polyline([(-0.2, 0.1), (-0.1, 0.17), (0, 0.1), (0.1, 0.17), (0.2, 0.1)], color=color, width=1.0)
+        hexagon(p, (0, -0.1), 0.12, color=color)
+
+    def forms(p, color):
+        p.polyline([(-0.17, 0.06), (-0.06, 0.13), (0.06, 0.06), (0.17, 0.13)], color=color, width=1.0)
+        p.polyline([(-0.13, -0.16), (0, -0.1), (0.13, -0.16)], color=color, width=1.0)
+        p.segment((0, -0.1), (0, 0.0), color=color, width=1.0)
+
+    def bonds(p, color):
+        for y, k in ((0.13, 1), (0, 2), (-0.13, 3)):
+            for s in np.arange(k) - (k - 1) / 2:
+                p.segment((-0.13, y + 0.034 * s), (0.13, y + 0.034 * s), color=color, width=0.9)
+            for x in (-0.15, 0.15):
+                p.point((x, y), color=color, r=1.8)
+
+    def life(p, color):
+        hexagon(p, (-0.12, 0.04), 0.1, color=color)
+        p.polyline([(-0.033, -0.01), (0.04, -0.06), (0.11, -0.01), (0.18, -0.06), (0.25, -0.01)], color=color, width=1.0)
+
+    def globe(p, color):
+        p.circle((0, 0), 0.19, color=color, width=1.0)
+        t = np.linspace(-90, 90, 13)
+        for s in (-0.09, 0.09):
+            p.curve([(s * math.cos(math.radians(a)), 0.19 * math.sin(math.radians(a))) for a in t], color=color, width=0.7)
+        for y in (-0.09, 0, 0.09):
+            x = math.sqrt(0.19 ** 2 - y * y)
+            p.segment((-x, y), (x, y), color=color, width=0.7)
+
+    chapter_map(c, [("one carbon,|four bonds", four), ("chains, rings,|branches", frames), ("one formula,|many forms", forms),
+                    ("one, two and|three bonds", bonds), ("the frames|of life", life), ("carbon across|scales", globe)],
+                width=4.86, r=0.31, drop=0.14)

@@ -14,7 +14,7 @@ title: Summary
 
 @fig:f3-03-summary gathers the six groups, their shapes and their jobs in one place.
 
-::: figure fig:f3-03-summary {fig=f3-03-summary width=5.2 alt="A six-row table. Each row shows a functional group: its coloured name, its formula, and the job it does in the body. The rows are hydroxyl, carboxyl, amino, thiol, phosphate and carbonyl."}
+::: figure fig:f3-03-summary {fig=f3-03-summary width=0.95 alt="A six-row table. Each row shows a functional group: its coloured name, its formula, and the job it does in the body. The rows are hydroxyl, carboxyl, amino, thiol, phosphate and carbonyl."}
 The six functional groups of this chapter, their shapes and their jobs.
 :::
 

@@ -1,7 +1,5 @@
-# F3, Chapter 3, fig:hydroxyl-gallery.
-"ethanol": "ethanol"
-"one hydroxyl": "một hydroxyl"
-"glycerol": "glycerol"
-"three hydroxyl": "ba hydroxyl"
-"glucose": "glucose"
-"five hydroxyl": "năm hydroxyl"
+# F3, Chapter 3, fig:f3-03-hydroxyl-gallery.
+"ethanol\\\\one": "ethanol\\\\một"
+"glycerol\\\\three": "glycerol\\\\ba"
+"glucose\\\\five": "glucose\\\\năm"
+"the more hydroxyl groups, the more the molecule mixes with water": "càng nhiều nhóm hydroxyl thì phân tử càng trộn với nước"

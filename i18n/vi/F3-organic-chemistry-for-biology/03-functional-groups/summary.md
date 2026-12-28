@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F3-organic-chemistry-for-biology/03-functional-groups/summary.md
-source_hash: 34cc3a2e
+source_hash: e4de2883
 translator: agent:f3-ch03
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ reviewed_by: ""
 
 @fig:f3-03-summary gom sáu nhóm, hình dạng của chúng và việc làm của chúng vào một chỗ.
 
-::: figure fig:f3-03-summary {fig=f3-03-summary width=5.2 alt="Một bảng sáu hàng. Mỗi hàng cho thấy một nhóm chức: tên mang màu của nó, công thức của nó, và việc nó làm trong cơ thể. Các hàng là hydroxyl, carboxyl, amino, thiol, phosphate và carbonyl."}
+::: figure fig:f3-03-summary {fig=f3-03-summary width=0.95 alt="Một bảng sáu hàng. Mỗi hàng cho thấy một nhóm chức: tên mang màu của nó, công thức của nó, và việc nó làm trong cơ thể. Các hàng là hydroxyl, carboxyl, amino, thiol, phosphate và carbonyl."}
 Sáu nhóm chức của chương này, hình dạng của chúng và việc làm của chúng.
 :::
 
