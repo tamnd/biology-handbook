@@ -26,7 +26,7 @@ The G protein as a switch with a timer, the loop inside step 2 and step 3. The r
 
 The molecule that carries the news inside the cell, here cyclic AMP, is a **second messenger**. The first messenger is the signal molecule outside, adrenaline. The second messenger is the small molecule that the receptor's work makes inside. The name marks the hand-off: the first messenger never enters, and a different, inside molecule takes the news on. @fig:c1-12-camp-molecule shows cyclic AMP. It is made from ATP by closing a ring, and it is small enough to spread through the cell quickly.
 
-::: figure fig:c1-12-camp-molecule {fig=c1-12-camp-molecule width=0.5 alt="The structure of cyclic AMP: an adenine base, a five-carbon sugar, and a single phosphate that bridges two carbons of the sugar to close a ring. Beside it, for comparison, ATP with its chain of three phosphates, and an arrow from ATP to cyclic AMP marked by the enzyme adenylyl cyclase."}
+::: figure fig:c1-12-camp-molecule {fig=c1-12-camp-molecule width=0.7 alt="The structure of cyclic AMP: an adenine base, a five-carbon sugar, and a single phosphate that bridges two carbons of the sugar to close a ring. Beside it, for comparison, ATP with its chain of three phosphates, and an arrow from ATP to cyclic AMP marked by the enzyme adenylyl cyclase."}
 Cyclic AMP, formula C10H12N5O6P, mass \qty{329}{g/mol} [@pubchem]. One enzyme makes it from ATP by closing the phosphate into a ring. A second enzyme later opens the ring and ends the message, as @sec:one-signal-a-big-response shows.
 :::
 

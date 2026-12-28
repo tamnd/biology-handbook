@@ -1,6 +1,6 @@
 # C1, Chapter 12, fig:heart-rate-response. Vietnamese labels.
-'\text{time}': '\text{thời gian}'
-'\text{heart rate}': '\text{nhịp tim}'
+"time (s)": "thời gian (s)"
+"heart rate": "nhịp tim"
 "signal on": "bật tín hiệu"
-"strong": "mạnh"
-"weak": "yếu"
+"strong signal": "tín hiệu mạnh"
+"weak signal": "tín hiệu yếu"

@@ -1,7 +1,7 @@
 ---
 title: Tế bào trò chuyện thế nào
 source: content/C1-cell-biology/12-how-cells-talk/index.md
-source_hash: 748becff
+source_hash: aa95de35
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu trả lời kh
 
 Đường đi qua chương ở @fig:c1-12-chapter-map. Bốn phần của một tín hiệu, được nêu tên ở @sec:a-fright-reaches-the-heart, là bốn trạm dừng của con đường.
 
-::: figure fig:c1-12-chapter-map {fig=c1-12-chapter-map width=0.9 alt="Một con đường có bốn trạm dừng xếp thành hàng, với một tế bào tim nhỏ vẽ quanh chúng. Trạm thứ nhất, phân tử tín hiệu ở ngoài tế bào. Trạm thứ hai, thụ thể ở trong da. Trạm thứ ba, trạm tiếp sức bên trong tế bào, với một nhánh cho cyclic AMP và một nhánh cho calcium. Trạm thứ tư, đáp ứng. Một vòng lặp bên dưới con đường, ghi tắt đi, quay về từ đáp ứng tới điểm bắt đầu. Các số mục 1 đến 4 đứng ở các trạm, số 5 bên cạnh một hàng tế bào khác, số 6 bên cạnh một ngộ nhận bị gạch bỏ."}
+::: figure fig:c1-12-chapter-map {fig=c1-12-chapter-map width=0.9 alt="Một con đường có bốn trạm dừng xếp thành hàng, với một tế bào tim nhỏ vẽ quanh chúng. Trạm thứ nhất, phân tử tín hiệu ở ngoài tế bào. Trạm thứ hai, thụ thể ở trong da. Trạm thứ ba, trạm tiếp sức bên trong tế bào, với một nhánh cho cyclic AMP và một nhánh cho calcium. Trạm thứ tư, đáp ứng. Một vòng lặp bên dưới con đường, ghi tắt đi, quay về từ đáp ứng tới điểm bắt đầu. Các số mục 1 đến 4 đứng ở các trạm, số 5 bên cạnh một hàng tế bào khác, số 6 bên cạnh các ngộ nhận, có một dấu gạch chéo."}
 Bốn phần của một tín hiệu là xương sống của chương. Mục 2 mở ra thụ thể, Mục 3 mở ra trạm tiếp sức, và Mục 4 cho thấy trạm tiếp sức làm một tín hiệu nhỏ trở nên lớn như thế nào, rồi nó dừng lại ra sao.
 :::
 

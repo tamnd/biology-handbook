@@ -39,7 +39,7 @@ Answer these four questions first. If an answer does not come, read the place na
 
 The way through the chapter is in @fig:c1-12-chapter-map. The four parts of a signal, named in @sec:a-fright-reaches-the-heart, are the four stops of the path.
 
-::: figure fig:c1-12-chapter-map {fig=c1-12-chapter-map width=0.9 alt="A path with four stops in a row, with a small heart cell drawn around them. First stop, the signal molecule outside the cell. Second stop, the receptor in the skin. Third stop, the relay inside the cell, with a branch for cyclic AMP and one for calcium. Fourth stop, the response. A loop below the path, marked switch off, returns from the response to the start. Section numbers 1 to 4 stand at the stops, 5 beside a row of other cells, 6 beside a crossed-out wrong idea."}
+::: figure fig:c1-12-chapter-map {fig=c1-12-chapter-map width=0.9 alt="A path with four stops in a row, with a small heart cell drawn around them. First stop, the signal molecule outside the cell. Second stop, the receptor in the skin. Third stop, the relay inside the cell, with a branch for cyclic AMP and one for calcium. Fourth stop, the response. A loop below the path, marked switch off, returns from the response to the start. Section numbers 1 to 4 stand at the stops, 5 beside a row of other cells, 6 beside the wrong ideas, marked with a cross."}
 The four parts of a signal are the backbone of the chapter. Section 2 opens the receptor, Section 3 the relay, and Section 4 shows how the relay makes a small signal large and then how it stops.
 :::
 

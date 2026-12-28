@@ -9,28 +9,15 @@ no PANELS."""
 
 import numpy as np
 
-from bhb.figlib import figure
+from _c1_kit import inches, lines
+from bhb.figlib import figure, tint
 from bhb.figlib import tint
+from _c1_12 import (ENERGY, GPROTEIN, SIGNAL, alpha, bilayer, cyclase, dot, nucleotide, partner, pocket, ring, seven, whole)
 
-from _c1_12 import ENERGY, GPROTEIN, RELAY_INK, gprotein
 
 CODE = "C1"
 
 R = 3.3                 # the radius of the ring of states
-
-
-def arc_arrow(c, a0, a1, color=RELAY_INK):
-    """A curved arrow along the ring, from angle a0 to a1 (degrees), just inside the states."""
-    aa = np.radians(np.linspace(a0, a1, 16))
-    rr = R - 1.5
-    pts = [(rr * np.cos(t), rr * np.sin(t)) for t in aa]
-    c.path(pts, color=color, width=1.2, arrow="->")
-
-
-def tag(c, p, text):
-    """A small energy-coloured tag, GDP or GTP."""
-    c.circle(p, 0.3, fill=tint(ENERGY, 0.4), color=ENERGY, width=1.0)
-    c.label(p, text, pos="center", color=ENERGY, size="footnotesize")
 
 
 @figure("c1-12-gpcr-cycle", size=(4.5, 3.4),
@@ -40,35 +27,43 @@ def tag(c, p, text):
             "cuts its GTP back to GDP and rejoins the other parts. An accent arrow at the top marks that the receptor "
             "can light the next G protein.")
 def gpcr_cycle(c):
-    top, right, bottom, left = (0, R), (R, 0), (0, -R), (-R, 0)
-
-    # top: off and whole, holding GDP
-    gprotein(c, top, slide=0.0)
-    tag(c, (top[0] + 1.5, top[1] + 0.5), r"\mathrm{GDP}")
-    c.text((top[0], top[1] + 0.8), "off, whole", pos="above", color=GPROTEIN, math=False)
-
-    # right: lit receptor pushes it; GDP leaves
-    gprotein(c, right, slide=0.0)
-    c.arrow((right[0] + 0.9, right[1] + 0.2), (right[0] + 1.7, right[1] + 0.6), color=ENERGY, width=1.0)
-    tag(c, (right[0] + 1.9, right[1] + 0.8), r"\mathrm{GDP}")
-    c.text((right[0] + 0.2, right[1] - 0.9), "drops GDP", pos="below", color=GPROTEIN, math=False)
-
-    # bottom: takes GTP and splits; the active part leaves for the cyclase
-    ax, ay = gprotein(c, bottom, split=True, slide=1.6)
-    tag(c, (ax, ay + 0.75), r"\mathrm{GTP}")
-    c.text((bottom[0] - 0.2, bottom[1] - 0.9), "takes GTP, splits", pos="below", color=GPROTEIN, math=False)
-
-    # left: the active part cuts GTP to GDP and rejoins
-    gprotein(c, left, slide=0.0)
-    tag(c, (left[0] - 0.4, left[1] - 0.9), r"\mathrm{GDP}")
-    c.text((left[0] - 0.3, left[1] + 0.8), "cuts GTP, rejoins", pos="above", color=GPROTEIN, math=False)
-
-    # the clockwise ring of arrows
-    arc_arrow(c, 70, 20)
-    arc_arrow(c, -20, -70)
-    arc_arrow(c, -110, -160)
-    arc_arrow(c, 160, 110)
-
-    # the receptor is free to light the next one
-    c.text((0, 0.3), "receptor free", pos="center", color="accent", math=False)
-    c.text((0, -0.3), "for the next one", pos="center", color="accent", math=False)
+    inches(c, 4.5, 3.4)
+    o = np.array([2.19, 1.62])
+    r = 0.92
+    for a, b in ((62, 40), (-38, -66), (-118, -152), (158, 118)):
+        u = np.radians(np.linspace(a, b, 20))
+        c.path(np.stack([o[0] + 1.12 * r * np.cos(u), o[1] + r * np.sin(u)], axis=1), color="ink", width=1.4, arrow="->")
+    # Top: off and whole.
+    p = o + [0.08, 1.05]
+    whole(c, p)
+    nucleotide(c, (p[0] + 0.33, p[1]), "GDP")
+    c.text((o[0], p[1] + 0.2), "off, whole", pos="above", gap=0)
+    # Right: the lit receptor pushes, GDP falls out.
+    p = o + [1.28, 0.02]
+    x = p[0]
+    bilayer(c, x - 0.46, x + 0.46, p[1] + 0.42, 0.2, [(x - 0.2, x + 0.2)])
+    seven(c, x, p[1] + 0.42, high=0.4, step=0.052, wide=0.045, lit=True)
+    dot(c, pocket(x, p[1] + 0.42, 0.4), 0.045)
+    whole(c, (p[0] + 0.03, p[1] + 0.07))
+    nucleotide(c, (p[0] + 0.5, p[1] - 0.2), "GDP")
+    c.arrow((p[0] + 0.15, p[1] + 0.0), (p[0] + 0.33, p[1] - 0.12), color=ENERGY)
+    c.text((p[0] + 0.0, p[1] - 0.34), "drops GDP", pos="below", gap=0)
+    # Bottom: GTP comes in, alpha leaves.
+    p = o + [0.0, -1.06]
+    partner(c, (p[0] - 0.42, p[1]))
+    alpha(c, (p[0] + 0.16, p[1]))
+    nucleotide(c, (p[0] + 0.45, p[1] - 0.02), "GTP", on=True)
+    c.arrow((p[0] - 0.26, p[1]), (p[0] + 0.02, p[1]), color=GPROTEIN)
+    c.arrow((p[0] + 0.67, p[1] - 0.02), (p[0] + 1.0, p[1] - 0.02), color=GPROTEIN)
+    c.text((p[0] + 1.03, p[1] - 0.02), "to the cyclase", pos="right", gap=0)
+    c.text((p[0], p[1] - 0.2), "takes GTP, splits", pos="below", gap=0)
+    # Left: GTP is cut to GDP, the pieces join.
+    p = o + [-1.4, 0.06]
+    whole(c, p)
+    nucleotide(c, (p[0] + 0.02, p[1] + 0.24), "GDP")
+    c.circle((p[0] + 0.38, p[1] + 0.3), 0.055, fill=tint(ENERGY, 0.75), color=ENERGY, width=0.8)
+    c.arrow((p[0] + 0.22, p[1] + 0.26), (p[0] + 0.31, p[1] + 0.285), color=ENERGY)
+    c.text((p[0] - 0.05, p[1] - 0.2), "cuts GTP, rejoins", pos="below", gap=0)
+    # The receptor is free as soon as alpha has left.
+    lines(c, (o[0] - 0.12, o[1] + 0.02), r"receptor free\\for the next one", color=SIGNAL)
+    c.arrow((o[0] + 0.72, o[1] - 0.5), (o[0] + 0.34, o[1] - 0.24), color=SIGNAL, dash="dashed")

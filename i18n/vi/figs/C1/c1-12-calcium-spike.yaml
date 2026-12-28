@@ -1,6 +1,6 @@
 # C1, Chapter 12, fig:calcium-spike. Vietnamese labels.
-'\text{time}': '\text{thời gian}'
-'\text{calcium}': '\text{calcium}'
-"rest": "nghỉ"
+"time": "thời gian"
+"calcium": "calcium"
+"rest": "lúc nghỉ"
 "dark": "tối"
 "bright": "sáng"

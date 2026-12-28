@@ -8,7 +8,7 @@ Here is the second part of your prediction. One adrenaline molecule binds one re
 
 Look back at @mech:camp-relay. Two of its steps are the kind that can make many from one. They are the steps where an enzyme is switched on, because an enzyme does not act once. Once switched on, it works on molecule after molecule, as long as it stays on. @fig:c1-12-amplification-cascade draws the widening.
 
-::: figure fig:c1-12-amplification-cascade {fig=c1-12-amplification-cascade width=1 alt="A funnel drawn as four rows that grow wider downward. Top row, one lit receptor. Second row, several G proteins switched on by that one receptor. Third row, one adenylyl cyclase making many dots of cyclic AMP. Fourth row, many kinase molecules, each adding phosphate tags to many target enzymes, which each change many sugar molecules. Numbers beside the rows grow from one to many to a hundred million."}
+::: figure fig:c1-12-amplification-cascade {fig=c1-12-amplification-cascade width=1 alt="A funnel drawn as five rows that grow wider downward. Top row, one lit receptor. Second row, about ten G proteins switched on by that one receptor. Third row, many small rings of cyclic AMP. Fourth row, target enzymes, each with a phosphate tag. Fifth row, a flood of sugar molecules. Numbers beside the rows grow from one to a hundred million, with the factor of each step between them."}
 One signal becomes a flood. Each enzyme step, drawn as a widening of the funnel, makes many products from one input. The two widest steps are the enzymes: adenylyl cyclase making cyclic AMP, and the enzymes at the bottom that break the stored sugar.
 :::
 
@@ -30,7 +30,7 @@ Each step at which a signal switches on an enzyme multiplies the signal, because
 
 A signal that could not stop would be as bad as no signal. If the heart, once sped by one fright, stayed fast forever, the next fright would mean nothing, and the heart could not slow when the danger passed. So every step that can be switched on must also be switched off. @fig:c1-12-switching-off shows the three main off-switches of the cyclic AMP relay.
 
-::: figure fig:c1-12-switching-off {fig=c1-12-switching-off width=0.9 alt="The cyclic AMP relay drawn once more, with three off-switches marked by scissors. First, the signal molecule leaves the receptor. Second, the G protein cuts its own GTP and switches off, rejoining into one piece. Third, an enzyme called a phosphodiesterase cuts the ring of cyclic AMP into a straight, dead form. A fourth small mark shows a phosphatase pulling the phosphate tags off the target proteins."}
+::: figure fig:c1-12-switching-off {fig=c1-12-switching-off width=0.9 alt="The cyclic AMP relay drawn once more, with four off-switches side by side; scissors mark the three that cut. First, the signal molecule leaves the receptor. Second, the G protein cuts its own GTP and switches off, rejoining into one piece. Third, an enzyme called a phosphodiesterase cuts the ring of cyclic AMP into a straight, dead form. Fourth, a phosphatase pulls the phosphate tags off the target proteins."}
 How the signal stops. The molecule leaves the receptor. The G protein switches itself off with its timer. A phosphodiesterase breaks the cyclic AMP. And phosphatases pull off the phosphate tags. Every on-switch has a matching off-switch.
 :::
 

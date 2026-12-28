@@ -1,5 +1,7 @@
 # C1, Chapter 12, fig:switching-off. Vietnamese labels.
-"outside": "bên ngoài"
-"inside": "bên trong"
+"the signal\\\\leaves": "tín hiệu\\\\rời đi"
+"the timer\\\\cuts GTP": "bộ đếm giờ\\\\cắt GTP"
 "phosphodiesterase": "phosphodiesterase"
 "phosphatase": "phosphatase"
+"GTP": "GTP"
+"GDP": "GDP"

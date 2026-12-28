@@ -5,11 +5,13 @@ drawing of our own, not to scale."""
 
 import numpy as np
 
-from bhb.figlib import figure
+from _c1_kit import plot_in
+from bhb.figlib import figure, tint
+from bhb.figlib.bio import shape
 from bhb.figlib import physics as ph
 from bhb.figlib import tint
+from _c1_12 import MESSENGER, lead
 
-from _c1_12 import MESSENGER
 
 CODE = "C1"
 
@@ -26,22 +28,25 @@ def trace(t):
     return y
 
 
-@figure("c1-12-calcium-spike", size=(3.97, 2.9), aspect="auto",
-        alt="A graph of the calcium level in the cytoplasm against time. The level rests very low, then rises in three "
+@figure("c1-12-calcium-spike", size=(3.97, 3.0), alt="A graph of the calcium level in the cytoplasm against time. The level rests very low, then rises in three "
             "tall, sharp, evenly spaced spikes, each falling back to the low rest level with a pause between. Below "
             "the graph the same cell is drawn three times: dark at rest, bright teal at a spike, and dark again at "
             "rest.")
 def calcium_spike(c):
-    f = ph.Frame(c, (0, 12), (0, 6.4), box=(0, 2.4, 12, 8.4))
-    f.axes(r"\text{time}", r"\text{calcium}", "", "", xticks=[], yticks=[])
+    f = plot_in(c, 3.97, 3.0, (0, 12), (0, 6.2), "", "calcium", foot=0.95, right=0.7, xticks=[], yticks=[])
     f.curve(trace, 0, 12, color=MESSENGER, width=1.4, n=600)
-    c.text(f(0.2, REST + 0.3), "rest", pos="right", color="muted", math=False)
-
-    # the same cell at three moments: dark, bright, dark; linked to the trace by a thin tick
-    for x, bright in ((1.0, False), (6.0, True), (11.0, False)):
-        cen = f(x, -1.3)
-        c.circle(cen, 0.7, fill=tint(MESSENGER, 0.3) if bright else None,
-                 color=MESSENGER if bright else "muted", width=1.4 if bright else 1.0)
-        c.text((cen[0], cen[1] - 0.95), "bright" if bright else "dark",
-               pos="below", color=MESSENGER if bright else "muted", math=False)
-        c.segment(f(x, 0), (cen[0], cen[1] + 0.75), color="light", width=0.7, dash="dotted")
+    c.text((3.97 - 0.12 - 0.7 + 0.18, f(0, 0)[1]), "time", pos="right", gap=0)
+    lead(c, f(3.85, 1.35), f(4.1, 0.47))
+    c.text(f(3.85, 1.4), "rest", pos="above", color="muted", gap=0)
+    for x, bright in ((0.7, False), (6.0, True), (11.4, False)):
+        p = (f(x, 0)[0], 0.44)
+        c.segment(f(x, trace(x)), (p[0], p[1] + 0.27), color="muted", width=0.6, dash="dotted")
+        cell = shape.place(shape.blob(0.36, 0.22, rough=0.06, rs=shape.rng("bright cell")), p)
+        if bright:
+            for a in range(0, 360, 30):
+                u = np.array([np.cos(np.radians(a)), np.sin(np.radians(a))])
+                if a != 90:
+                    c.segment(p + u * (0.42, 0.28), p + u * (0.49, 0.34), color=MESSENGER, width=0.9)
+        c.polygon(cell, fill=tint(MESSENGER, 0.65) if bright else tint("ink", 0.45), color=MESSENGER if bright else "ink", width=1.1)
+        c.circle(p + np.array([0.05, 0.01]), 0.07, fill=tint(MESSENGER, 0.35) if bright else tint("ink", 0.25), color=None)
+        c.text((p[0], 0.13), "bright" if bright else "dark", pos="below", color=MESSENGER if bright else "muted", gap=1)

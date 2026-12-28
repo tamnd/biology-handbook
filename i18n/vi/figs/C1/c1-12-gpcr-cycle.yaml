@@ -1,7 +1,9 @@
 # C1, Chapter 12, fig:gpcr-cycle. Vietnamese labels.
+"GDP": "GDP"
+"GTP": "GTP"
 "off, whole": "tắt, nguyên vẹn"
 "drops GDP": "nhả GDP"
 "takes GTP, splits": "nhận GTP, tách ra"
-"cuts GTP, rejoins": "cắt GTP, hợp lại"
-"receptor free": "thụ thể rảnh"
-"for the next one": "cho lần sau"
+"to the cyclase": "tới cyclase"
+"cuts GTP, rejoins": "cắt GTP, nhập lại"
+"receptor free\\\\for the next one": "thụ thể rảnh\\\\cho cái kế tiếp"
