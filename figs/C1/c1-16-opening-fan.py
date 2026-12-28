@@ -1,5 +1,5 @@
 """C1, Chapter 16, fig:opening-fan. The opening plate: one fertilised egg, and the fan of very different cells that
-grow from it, all carrying the same DNA. The eight cells share one scale, shown by the 20 micrometre bar; the egg is
+grow from it, all made with the same DNA. The eight cells share one scale, shown by the 20 micrometre bar; the egg is
 far larger and is drawn smaller than that scale, as its label says. The egg diameter (120 micrometre) and the red
 cell diameter (7.5 micrometre) are from milo2015; the shapes are our own schematic drawings."""
 
@@ -23,14 +23,14 @@ assert RED_D == 7.5
             " different cells, drawn at the same scale as the egg: a tiny red blood cell, a white blood cell, a"
             " nerve cell with branches and an axon that runs on, a piece of a striped muscle fibre, a tall gut"
             " cell with a brush on top, a bone cell with fine arms, a large fat cell that is mostly one drop, and"
-            " a flat skin cell. A label reads: every cell below holds the same DNA as the egg.")
+            " a flat skin cell. A label reads: every cell below was made with the same DNA as the egg.")
 def opening_fan(c):
     W, s = w(1) - 0.12, 0.0083        # s: inches in one micrometre, for the egg and all the cells
     inches(c, w(1), 3.55)
     top = (W / 2, 2.86)
     egg(c, top, 60 * s)
     c.text((top[0] + 0.6, 3.2), "egg, 120 µm", pos="right", color="accent")
-    lines(c, (0.0, 3.18), r"every cell below holds\\the same DNA as the egg", pos="right", align="left")
+    lines(c, (0.0, 3.18), r"every cell below was made with\\the same DNA as the egg", pos="right", align="left")
     y = 1.35
     row = ((0.27, red, "red blood\\\\cell", 0, 0.1), (0.86, white, "neutrophil", 1, 0.12), (1.43, nerve, "nerve\\\\cell", 0, 0.32),
            (2.05, muscle, "muscle\\\\fibre", 1, 0.52), (2.62, gut, "gut\\\\cell", 0, 0.22), (3.12, bone, "bone\\\\cell", 1, 0.22),

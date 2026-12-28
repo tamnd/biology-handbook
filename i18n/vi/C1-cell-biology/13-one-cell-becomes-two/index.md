@@ -1,7 +1,7 @@
 ---
 title: Một tế bào thành hai
 source: content/C1-cell-biology/13-one-cell-becomes-two/index.md
-source_hash: e8023c51
+source_hash: 2725ac13
 translator: agent:vi-c1-13
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một tế bào được theo dõi qua một lần phân chia, vẽ như một �
 
 Bạn khởi đầu là một tế bào. Đến lúc bạn ra đời, tế bào đó đã thành khoảng hai nghìn tỉ, và nay là hơn ba mươi nghìn tỉ. Mỗi tế bào trong số đó đến từ sự tách của một tế bào có trước nó. Một vết cắt trên tay bạn liền lại vì các tế bào ở mép của nó phân chia. Máu của bạn được tạo mới vì các tế bào trong xương bạn phân chia, khoảng ba trăm tỉ tế bào mỗi ngày [@sender2021]. Phân chia là cách một cơ thể được dựng nên và được giữ gìn.
 
-Phần khó không phải là sự tách. Một bong bóng xà phòng cũng tách. Phần khó là mỗi tế bào mới phải nhận một bộ chỉ dẫn đầy đủ. Một tế bào người giữ các chỉ dẫn của nó dưới dạng \qty{3.055e9}{} cặp base DNA [@nurk2022], gói vào 46 nhiễm sắc thể [@tjio1956]. Trước khi một tế bào phân chia, nó phải sao chép tất cả chỗ này, rồi trao một bản đầy đủ cho mỗi tế bào trong hai tế bào mới, không thiếu cái nào và không thừa cái nào. Một tế bào làm sai việc này tạo ra một tế bào con không sống nổi, hoặc một tế bào lớn lên mất kiểm soát.
+Phần khó không phải là sự tách. Một bong bóng xà phòng cũng tách. Phần khó là mỗi tế bào mới phải nhận một bộ chỉ dẫn đầy đủ. Một tế bào cơ thể người giữ các chỉ dẫn của nó dưới dạng hai bộ, mỗi bộ \qty{3.055e9}{} cặp base DNA [@nurk2022], gói vào 46 nhiễm sắc thể [@tjio1956]. Trước khi một tế bào phân chia, nó phải sao chép tất cả chỗ này, rồi trao một bản đầy đủ cho mỗi tế bào trong hai tế bào mới, không thiếu cái nào và không thừa cái nào. Một tế bào làm sai việc này tạo ra một tế bào con không sống nổi, hoặc một tế bào lớn lên mất kiểm soát.
 
 Chương này theo một tế bào qua một lần phân chia. Bạn sẽ thấy bộ các bước có thứ tự mà một tế bào chạy trước khi nó phân chia, cách nó gói và xếp hàng các nhiễm sắc thể đã sao, cỗ máy gồm các sợi kéo hai bộ tách nhau, và các lần kiểm tra giữ tế bào lại cho tới khi mỗi bước xong. Ví dụ mẫu là một tế bào của một con vật, quay qua một kính hiển vi, với một chóp rễ của một cây để so sánh trong bài thực hành. Chương sau, về giảm phân, dựng trên chương này: đó là cùng cỗ máy chạy với một thay đổi làm bộ còn một nửa.
 

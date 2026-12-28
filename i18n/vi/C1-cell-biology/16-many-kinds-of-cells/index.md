@@ -1,16 +1,16 @@
 ---
 title: Nhiều loại tế bào
 source: content/C1-cell-biology/16-many-kinds-of-cells/index.md
-source_hash: f1b6543d
+source_hash: d756f029
 translator: agent:vi-c1-16
 reviewed_by: ""
 ---
 
-::: figure fig:c1-16-opening-fan {fig=c1-16-opening-fan width=1 alt="Ở trên cùng, một trứng đã thụ tinh hình tròn. Một nan quạt các mũi tên dẫn xuống từ nó đến tám tế bào rất khác nhau, vẽ cùng tỉ lệ với trứng: một hồng cầu tí hon, một bạch cầu, một tế bào thần kinh có các nhánh và một sợi trục kéo dài tiếp, một đoạn sợi cơ có vân, một tế bào ruột cao với một bàn chải ở trên, một tế bào xương với những cánh tay mảnh, một tế bào mỡ lớn gần như chỉ là một giọt, và một tế bào da dẹt. Một nhãn ghi: mọi tế bào bên dưới đều giữ cùng một DNA như trứng."}
-Một trứng, và vài loại tế bào mà nó dựng nên. Các tế bào được vẽ đúng thang tỷ lệ. Mỗi tế bào mang cùng một DNA như trứng ở trên, vậy mà mỗi tế bào làm một việc khác nhau.
+::: figure fig:c1-16-opening-fan {fig=c1-16-opening-fan width=1 alt="Ở trên cùng, một trứng đã thụ tinh hình tròn. Một nan quạt các mũi tên dẫn xuống từ nó đến tám tế bào rất khác nhau, vẽ cùng tỉ lệ với trứng: một hồng cầu tí hon, một bạch cầu, một tế bào thần kinh có các nhánh và một sợi trục kéo dài tiếp, một đoạn sợi cơ có vân, một tế bào ruột cao với một bàn chải ở trên, một tế bào xương với những cánh tay mảnh, một tế bào mỡ lớn gần như chỉ là một giọt, và một tế bào da dẹt. Một nhãn ghi: mọi tế bào bên dưới được tạo ra với cùng một DNA như trứng."}
+Một trứng, và vài loại tế bào mà nó dựng nên. Các tế bào được vẽ đúng thang tỉ lệ. Mỗi tế bào được tạo ra với cùng một DNA như trứng ở trên, vậy mà mỗi tế bào làm một việc khác nhau. Hồng cầu sau đó đã vứt bỏ nhân của nó, và cùng với nhân là DNA.
 :::
 
-Bạn khởi đầu là một tế bào duy nhất: một trứng, được một tinh trùng thụ tinh. Tế bào đó phân chia, rồi phân chia lại, và sau khoảng chín tháng nó đã thành một đứa trẻ với vài chục ngàn tỷ tế bào. Một người đàn ông trưởng thành có khoảng \qty{3.6e13}{} tế bào [@hatton2023]. Chúng không giống nhau hết. Một bản đếm cẩn thận cơ thể người trưởng thành vào năm 2006 tìm thấy 411 loại tế bào, trong đó 145 loại là tế bào thần kinh [@vickaryous2006]. Sách cũ nói khoảng 200, còn các phương pháp mới đọc gene thì cho số lớn hơn, vì không có cách đếm nào được thống nhất. Dù đếm cách nào, câu trả lời cũng ở mức hàng trăm.
+Bạn khởi đầu là một tế bào duy nhất: một trứng, được một tinh trùng thụ tinh. Tế bào đó phân chia, rồi phân chia lại, và sau khoảng chín tháng nó đã thành một đứa trẻ với vài chục ngàn tỉ tế bào. Một người đàn ông trưởng thành có khoảng \qty{3.6e13}{} tế bào [@hatton2023]. Chúng không giống nhau hết. Một bản đếm cẩn thận cơ thể người trưởng thành vào năm 2006 tìm thấy 411 loại tế bào, trong đó 145 loại là tế bào thần kinh [@vickaryous2006]. Sách cũ nói khoảng 200, còn các phương pháp mới đọc gene thì cho số lớn hơn, vì không có cách đếm nào được thống nhất. Dù đếm cách nào, câu trả lời cũng ở mức hàng trăm.
 
 Đây là câu đố của chương này. Mỗi tế bào trong số đó đều đến từ một trứng duy nhất bằng phân chia thường. Ở Chương 13 bạn đã thấy rằng phân chia cho mỗi tế bào con một bản sao đầy đủ của DNA. Vậy một tế bào thần kinh và một hồng cầu giữ cùng những gene. Thế mà một tế bào phóng tín hiệu dài một mét còn tế bào kia mang oxygen và đã vứt bỏ nhân của nó. Làm sao những tế bào có cùng chỉ dẫn lại dựng nên những thứ khác nhau đến vậy? Và một khi cơ thể đã dựng xong, các tế bào mới từ đâu đến, ngày qua ngày, suốt một đời?
 

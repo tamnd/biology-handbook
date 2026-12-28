@@ -28,8 +28,8 @@ Một tế bào cơ thể ruồi giấm có 8 nhiễm sắc thể. Một tế b�
 ::: exercise exr:phase-shares {level=1 kind=computation}
 Một tế bào HeLa đi một vòng trong \qty{24}{h}: \qty{11}{h} ở G1, \qty{8}{h} ở S, \qty{4}{h} ở G2 và \qty{1}{h} ở M.
 
-1. Bạn chờ đợi tìm thấy tỷ lệ nào của một đĩa lớn các tế bào này ở pha S tại một khoảnh khắc?
-2. Tỷ lệ nào ở nguyên phân?
+1. Bạn chờ đợi tìm thấy tỉ lệ nào của một đĩa lớn các tế bào này ở pha S tại một khoảnh khắc?
+2. Tỉ lệ nào ở nguyên phân?
 3. Bạn chụp ảnh 240 tế bào chọn ngẫu nhiên. Bạn chờ đợi bắt gặp khoảng bao nhiêu cái trong nguyên phân?
 :::
 

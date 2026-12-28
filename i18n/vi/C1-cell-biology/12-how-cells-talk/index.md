@@ -1,20 +1,20 @@
 ---
 title: Tế bào trò chuyện thế nào
 source: content/C1-cell-biology/12-how-cells-talk/index.md
-source_hash: aa95de35
+source_hash: ccf0be4f
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
 
-::: figure fig:c1-12-opening-plate {fig=c1-12-opening-plate width=1 alt="Một cơ thể với chiếc đồng hồ chỉ một giây bên cạnh. Một tuyến nhỏ nằm trên thận gửi một đám chấm vào một mạch máu. Các chấm đi tới tim, gan và phổi. Tại tim, một tế bào được vẽ to hơn: một chấm nằm trên một thụ thể ở da của nó, và bên trong tế bào một chuỗi mũi tên kết thúc ở bộ máy làm cho tim đập nhanh hơn. Không có chấm nào ở bên trong tế bào."}
-Một cơn sợ hãi lan khắp cơ thể trong khoảng một giây. Một tuyến gửi một loại phân tử nhỏ vào máu. Nó chạm tới nhiều cơ quan cùng lúc. Tại mỗi tế bào, phân tử ở lại bên ngoài và nói chuyện qua da. Chuỗi mũi tên bên trong một tế bào tim là chủ đề của chương này.
+::: figure fig:c1-12-opening-plate {fig=c1-12-opening-plate width=1 alt="Một cơ thể với chiếc đồng hồ ghi dưới một phút bên cạnh. Một tuyến nhỏ nằm trên thận gửi một đám chấm vào một mạch máu. Các chấm đi tới tim, gan và phổi. Tại tim, một tế bào được vẽ to hơn: một chấm nằm trên một thụ thể ở da của nó, và bên trong tế bào một chuỗi mũi tên kết thúc ở bộ máy làm cho tim đập nhanh hơn. Không có chấm nào ở bên trong tế bào."}
+Một cơn sợ hãi lan khắp cơ thể trong chưa đầy một phút. Một tuyến gửi một loại phân tử nhỏ vào máu. Nó chạm tới nhiều cơ quan cùng lúc. Tại mỗi tế bào, phân tử ở lại bên ngoài và nói chuyện qua da. Chuỗi mũi tên bên trong một tế bào tim là chủ đề của chương này.
 :::
 
-Một tiếng nổ lớn phía sau bạn, và trước khi bạn kịp nghĩ, tim bạn đã đập thình thịch. Việc này mất khoảng một giây. Trong giây đó, một tuyến nằm trên mỗi quả thận, tuyến trên thận, đã bơm một phân tử nhỏ vào máu bạn. Phân tử đó là adrenaline. Máu mang nó tới mọi cơ quan. Tim bạn đập nhanh hơn và mạnh hơn, gan bạn đổ đường vào máu, các đường dẫn khí nhỏ của phổi mở rộng hơn, và máu rời ruột để tới các cơ. Một phân tử, nhiều cơ quan, một câu trả lời (@fig:c1-12-opening-plate): hãy sẵn sàng để chạy hoặc để chiến đấu.
+Một tiếng nổ lớn phía sau bạn, và trước khi bạn kịp nghĩ, tim bạn đã đập thình thịch. Những nhịp nhanh đầu tiên đến trong một hoặc hai giây, nhờ một dây thần kinh chạy tới tim. Rồi làn sóng thứ hai đến. Một tuyến nằm trên mỗi quả thận, tuyến trên thận, bơm một phân tử nhỏ vào máu bạn. Phân tử đó là adrenaline. Trong chưa đầy một phút, máu mang nó tới mọi cơ quan. Tim bạn đập nhanh hơn và mạnh hơn, gan bạn đổ đường vào máu, các đường dẫn khí nhỏ của phổi mở rộng hơn, và máu rời ruột để tới các cơ. Một phân tử, nhiều cơ quan, một câu trả lời (@fig:c1-12-opening-plate): hãy sẵn sàng để chạy hoặc để chiến đấu.
 
 Đây là câu đố. Adrenaline không bao giờ vào trong tế bào tim. Nó không thể: da của tế bào, màng của Chương 5, giữ một phân tử như vậy ở bên ngoài. Đường mà gan giải phóng được tạo ra sâu bên trong tế bào gan, xa mọi adrenaline. Vậy nên thông điệp phải vượt qua da mà người đưa tin không vượt qua nó. Và một cái chạm ngắn ở bên ngoài phải thay đổi hàng nghìn phân tử ở bên trong, thật nhanh. Bằng cách nào?
 
-Đây là mẹo xưa nhất của sự sống, và cũng được dùng nhiều nhất. Một tế bào không thể nhìn, nghe hay nếm theo cách bạn làm, nhưng nó lắng nghe suốt thời gian. Nó lắng nghe bằng các protein ở da của nó, các thụ thể. Một thụ thể bắt lấy một loại phân tử ở bên ngoài và thay đổi hình dạng của chính nó, và sự thay đổi đó khởi động một chuỗi sự kiện ở bên trong. Chuỗi này kết thúc ở một đáp ứng: một kênh mở ra, một enzyme thức dậy, một gene bật lên. Trong chương này bạn đi theo một cơn sợ hãi từ tuyến tới tim đang đập, và bạn gặp bốn phần mà mỗi thông điệp như vậy đều có. Rồi bạn thấy một phân tử nhỏ ở bên ngoài trở thành một dòng lũ ở bên trong như thế nào, và vì sao câu trả lời đến trong một giây chứ không phải trong một giờ.
+Đây là mẹo xưa nhất của sự sống, và cũng được dùng nhiều nhất. Một tế bào không thể nhìn, nghe hay nếm theo cách bạn làm, nhưng nó lắng nghe suốt thời gian. Nó lắng nghe bằng các protein ở da của nó, các thụ thể. Một thụ thể bắt lấy một loại phân tử ở bên ngoài và thay đổi hình dạng của chính nó, và sự thay đổi đó khởi động một chuỗi sự kiện ở bên trong. Chuỗi này kết thúc ở một đáp ứng: một kênh mở ra, một enzyme thức dậy, một gene bật lên. Trong chương này bạn đi theo một cơn sợ hãi từ tuyến tới tim đang đập, và bạn gặp bốn phần mà mỗi thông điệp như vậy đều có. Rồi bạn thấy một phân tử nhỏ ở bên ngoài trở thành một dòng lũ ở bên trong như thế nào, và vì sao câu trả lời đến trong vài giây chứ không phải trong một giờ.
 
 ## Mục tiêu
 
@@ -51,7 +51,7 @@ Bốn phần của một tín hiệu là xương sống của chương. Mục 2 
 
 Hãy viết câu trả lời của bạn cho hai câu hỏi này ra giấy trước khi đọc tiếp, và giữ tờ giấy lại. Một dự đoán sai thì có ích: bạn sẽ biết đúng lúc mình thay đổi suy nghĩ.
 
-1. Adrenaline trong máu bạn rất loãng, và nó không bao giờ vào trong tế bào tim. Vậy mà tim tăng tốc trong khoảng một giây. Mỗi tế bào tim bắt nhiều phân tử adrenaline cùng lúc, hay chỉ vài phân tử mỗi lần? Và nếu phân tử ở lại bên ngoài, cái gì mang tin tức vào bên trong?
+1. Adrenaline trong máu bạn rất loãng, và nó không bao giờ vào trong tế bào tim. Vậy mà tim tăng tốc trong vòng vài giây sau khi nó tới. Mỗi tế bào tim bắt nhiều phân tử adrenaline cùng lúc, hay chỉ vài phân tử mỗi lần? Và nếu phân tử ở lại bên ngoài, cái gì mang tin tức vào bên trong?
 2. Một phân tử adrenaline gắn vào một thụ thể, giữ trong một lúc, rồi rời đi. Vì một cái chạm ngắn đó, tế bào gan có thể giải phóng bao nhiêu đường: khoảng một phân tử đường, khoảng một nghìn, hay khoảng một trăm triệu? Hãy chọn, và giữ lại lí do của bạn.
 
 @sec:the-receptor trả lời câu hỏi thứ nhất, và @sec:one-signal-a-big-response trả lời câu hỏi thứ hai.

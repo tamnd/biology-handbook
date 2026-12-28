@@ -141,13 +141,13 @@ Cyclic AMP is made by adenylyl cyclase and removed by the phosphodiesterase. If 
 :::
 
 ::: answer exr:read-timing
-1. A begins at about 0.7 s, B at about 1.5 s. 2. A levels off by about 6 s, B later. 3. Yes, A agrees with a delay near 0.7 s and a rise over a few seconds. 4. Because a response that could not stop could not follow a changing call.
+1. A begins at about 0.7 s, B at about 0.4 s. 2. A levels off by about 6 s, B by about 4 s. 3. Yes, A agrees with a delay near 0.7 s and a rise over a few seconds. The weak signal settles first, at a lower rate. 4. Because a response that could not stop could not follow a changing call.
 :::
 
 ::: solution exr:read-timing
-1. Curve A stays flat for about 0.7 seconds before it rises; curve B for about 1.5 seconds.
-2. Curve A reaches most of its new level by about 6 seconds; curve B takes longer and settles lower.
-3. For a first-order rise, most of the change is done in about three time constants. With a time constant of 2.1 seconds that is about 6 seconds, which matches curve A, and the delay of 0.7 seconds matches too.
+1. Curve A stays flat for about 0.7 seconds before it rises; curve B for about 0.4 seconds.
+2. Curve A reaches most of its new level by about 6 seconds; curve B by about 4 seconds, and it settles lower.
+3. For a first-order rise, most of the change is done in about three time constants. With a time constant of 2.1 seconds that is about 6 seconds, which is close to curve A, and the delay of 0.7 seconds matches too. Curve B settles first. Many people expect the strong signal to be the quick one, but the real study found the same: for a weak signal the delay was 0.4 seconds and the time constant 1.1 seconds.
 4. The body changes its call all the time. If the heart's response started but never stopped, the rate would climb past the right level and could not come back down to follow a lower call. Because the response both starts and stops within seconds, the rate can track the call up and down.
 :::
 

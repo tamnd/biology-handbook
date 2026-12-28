@@ -2,10 +2,8 @@
 speaks through the skin, from outside. The adrenal gland on a kidney pours a cloud of signal molecules into the blood; they
 reach the heart, the liver and the lungs. To the side, one heart cell is drawn much larger: a single signal molecule
 sits on a receptor in its skin, and a chain of arrows runs from the receptor to a small machine that makes the cell
-contract. No signal molecule is ever inside the cell. A clock reads about one second. A schematic of our own, not to
-scale.
-
-Numbers: about one second, from ev:heart-rate-timing."""
+contract. No signal molecule is ever inside the cell. A clock reads under one minute, the time the
+blood needs to go round. A schematic of our own, not to scale."""
 
 import numpy as np
 
@@ -19,8 +17,8 @@ CODE = "C1"
 
 @figure("c1-12-opening-plate", size=(5.3, 3.4),
         alt="On the left, a schematic person. An adrenal gland on a kidney releases a cloud of rust-red signal "
-            "molecules into the blood, which reach the heart, the liver and the lungs. A clock reads about one "
-            "second. On the right, one heart cell is drawn much larger: a single signal molecule sits in a receptor "
+            "molecules into the blood, which reach the heart, the liver and the lungs. A clock reads under one "
+            "minute. On the right, one heart cell is drawn much larger: a single signal molecule sits in a receptor "
             "in its skin, outside the cell, and a chain of three arrows runs down from the receptor to a small machine "
             "that makes the cell contract. No signal molecule is inside the cell.")
 def opening_plate(c):
@@ -40,7 +38,7 @@ def opening_plate(c):
     lead(c, (2.2, 1.82), (gland[0] + 0.05, gland[1] - 0.03))
     c.text((2.23, 1.82), "adrenal gland", pos="right", color=ENERGY, gap=0)
     clock(c, (0.3, 3.0), 0.22)
-    c.text((0.56, 3.0), "1 s", pos="right", gap=0)
+    lines(c, (0.56, 3.0), r"under\\1 min", pos="right", gap=0, align="left")
     # One heart cell, drawn large.
     x0, x1, y0, y1, y = 3.35, 5.12, 0.42, 2.98, 2.25
     for p, q in (((3.0, 74.8), (x0, y1)), ((3.4, 70.6), (x0, y0))):

@@ -152,11 +152,11 @@ Các cadherin cần calcium để nắm (@ev:one-bond-force). Hãy rửa nó ra 
 :::
 
 ::: answer exr:two-onions-apart
-1. Bột nở giải phóng nhiều nhất, 79 phần trăm; nó hơn nước nóng (44) 35 điểm, nhiều hơn hẳn các sai số 5 và 6. 2. Kết quả của chanh không ủng hộ "acid hoà tan chất keo": chanh (31) giải phóng ít hơn nước nóng thường (44). Nó gợi ý rằng acid làm cứng chất keo, hoặc ít ra là không làm lỏng nó. 3. Đối chứng ở 12 phần trăm nghĩa là riêng lực ấn giải phóng một số tế bào; một lực ấn nhẹ hơn và đều hơn sẽ hạ nó xuống.
+1. Baking soda giải phóng nhiều nhất, 79 phần trăm; nó hơn nước nóng (44) 35 điểm, nhiều hơn hẳn các sai số 5 và 6. 2. Kết quả của chanh không ủng hộ "acid hoà tan chất keo": chanh (31) giải phóng ít hơn nước nóng thường (44). Nó gợi ý rằng acid làm cứng chất keo, hoặc ít ra là không làm lỏng nó. 3. Đối chứng ở 12 phần trăm nghĩa là riêng lực ấn giải phóng một số tế bào; một lực ấn nhẹ hơn và đều hơn sẽ hạ nó xuống.
 :::
 
 ::: solution exr:two-onions-apart
-Trung bình của bột nở hơn nước nóng 35, và các sai số ($\sqrt{5^2+6^2} \approx 8$) nhỏ hơn hẳn, nên hiệu số là thật. Chanh dưới nước nóng thường, nên acid đã không làm lỏng chất keo; pectin thật ra đông cứng hơn với acid và calcium. Đối chứng khác không đo các tế bào do lực giải phóng; hãy ấn nhẹ hơn và đều hơn để hạ nó xuống.
+Trung bình của baking soda hơn nước nóng 35, và các sai số ($\sqrt{5^2+6^2} \approx 8$) nhỏ hơn hẳn, nên hiệu số là thật. Chanh dưới nước nóng thường, nên acid đã không làm lỏng chất keo; pectin thật ra đông cứng hơn với acid và calcium. Đối chứng khác không đo các tế bào do lực giải phóng; hãy ấn nhẹ hơn và đều hơn để hạ nó xuống.
 :::
 
 ::: answer exr:gap-or-plasmodesma

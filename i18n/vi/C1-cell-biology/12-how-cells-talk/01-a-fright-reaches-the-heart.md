@@ -1,16 +1,16 @@
 ---
 title: Một cơn sợ hãi chạm tới tim
 source: content/C1-cell-biology/12-how-cells-talk/01-a-fright-reaches-the-heart.md
-source_hash: f2e530c4
+source_hash: 8f26c221
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
 
 Hãy đi theo cơn sợ hãi của trang đầu, từng bước một, và nêu tên mỗi phần khi nó đến. @fig:c1-12-fight-or-flight cho thấy cơ thể, và @fig:c1-12-four-parts cho thấy bốn phần tại một tế bào.
 
-Một tiếng nổ tới não bạn. Trong chưa đầy một giây, não gửi một tín hiệu thần kinh xuống các tuyến trên thận, hai cái nắp nhỏ trên hai quả thận. Tuyến đáp lại bằng cách giải phóng adrenaline vào máu. Adrenaline là một phân tử nhỏ, nhẹ hơn một phân tử đường, có công thức C9H13NO3 và khối lượng \qty{183}{g/mol} [@pubchem]. Máu đưa nó đi khắp nơi trong một hoặc hai nhịp tim. Nó tới tim, gan, phổi, ruột và các cơ gần như cùng một lúc. Đây là lí do vì sao một cơn sợ hãi thay đổi cả cơ thể cùng lúc, chứ không phải cơ quan này rồi tới cơ quan kia.
+Một tiếng nổ tới não bạn. Trong chưa đầy một giây, não gửi các tín hiệu thần kinh thẳng tới tim và xuống các tuyến trên thận, hai cái nắp nhỏ trên hai quả thận. Tuyến đáp lại bằng cách giải phóng adrenaline vào máu. Adrenaline là một phân tử nhỏ, nhẹ hơn một phân tử đường, có công thức C9H13NO3 và khối lượng \qty{183}{g/mol} [@pubchem]. Lúc nghỉ, tim bơm gần hết máu của cơ thể đi một vòng mỗi phút, và nhanh hơn khi sợ hãi, nên máu đưa phân tử này đi khắp nơi trong chưa đầy một phút. Nó tới tim, gan, phổi, ruột và các cơ. Đây là lí do vì sao một cơn sợ hãi thay đổi cả cơ thể cùng lúc, chứ không phải cơ quan này rồi tới cơ quan kia.
 
-::: figure fig:c1-12-fight-or-flight {fig=c1-12-fight-or-flight width=0.9 alt="Hình vẽ phác một người. Một mũi tên từ não đi xuống một tuyến nhỏ trên đỉnh thận. Từ tuyến, các chấm lan qua các mạch máu tới năm nơi: tim đập nhanh hơn, gan giải phóng đường vào máu, các đường dẫn khí nhỏ của phổi mở rộng, ruột chậm lại và mất máu, các cơ chân được thêm máu. Một chiếc đồng hồ bên cạnh hình chỉ khoảng một giây."}
+::: figure fig:c1-12-fight-or-flight {fig=c1-12-fight-or-flight width=0.9 alt="Hình vẽ phác một người. Một mũi tên từ não đi xuống một tuyến nhỏ trên đỉnh thận. Từ tuyến, các chấm lan qua các mạch máu tới năm nơi: tim đập nhanh hơn, gan giải phóng đường vào máu, các đường dẫn khí nhỏ của phổi mở rộng, ruột chậm lại và mất máu, các cơ chân được thêm máu. Một chiếc đồng hồ bên cạnh hình ghi dưới một phút."}
 Một phân tử, adrenaline, mang một mệnh lệnh tới nhiều cơ quan: hãy sẵn sàng để chạy hoặc chiến đấu. Cùng một phân tử có nghĩa là "đập nhanh hơn" với tim và "mở ra" với các đường dẫn khí. Mỗi cơ quan đáp lại theo cách riêng của nó, vì mỗi cơ quan có bộ máy riêng ở bên trong.
 :::
 
@@ -20,7 +20,7 @@ Adrenaline ở đây là **phân tử tín hiệu**: một phân tử mà một 
 
 Một phân tử tín hiệu không mang năng lượng nào đáng kể, và không mang kế hoạch nào. Adrenaline không đẩy tim. Nó là một chìa khoá, không phải một bàn tay. Toàn bộ sức mạnh của nó đến từ ổ khoá mà nó khớp vào, thụ thể, và từ cái mà tế bào đã đấu nối phía sau ổ khoá đó. Cùng một chìa khoá mở những cánh cửa khác nhau ở những tế bào khác nhau. Đây là điều bất ngờ đầu tiên của tín hiệu tế bào, và @sec:across-signals quay lại với nó: thông điệp không nằm trong phân tử mà nằm trong người nhận.
 
-Vì sao tuyến lại dùng một phân tử trong máu, chứ không dùng một dây thần kinh thẳng tới tim? Vì một lần bơm vào máu tới được hàng triệu tế bào ở mọi cơ quan cùng lúc, mà không cần một sợi dây tới từng tế bào. Một hormone là một lời rao truyền đi khắp nơi. Giá phải trả là tốc độ và độ chính xác: máu mất một hoặc hai giây, và mọi tế bào có đúng thụ thể đều nghe thấy lời gọi.
+Vì sao lại dùng một phân tử trong máu, khi đã có một dây thần kinh chạy thẳng tới tim? Vì một lần bơm vào máu tới được hàng triệu tế bào ở mọi cơ quan cùng lúc, mà không cần một sợi dây tới từng tế bào. Một hormone là một lời rao truyền đi khắp nơi. Giá phải trả là tốc độ và độ chính xác: máu cần nhiều giây trong khi dây thần kinh chỉ cần một, và mọi tế bào có đúng thụ thể đều nghe thấy lời gọi.
 
 ## Bốn phần của một tín hiệu
 
@@ -61,8 +61,8 @@ Một nhịp tim đến khoảng mỗi giây một lần. Để adrenaline thay 
 
 Nhanh thế nào là câu trả lời thực sự? Sự điều khiển tim bằng dây thần kinh và adrenaline đã được đo trực tiếp, và @fig:c1-12-heart-rate-response cho thấy hình dạng của nó.
 
-::: figure fig:c1-12-heart-rate-response {fig=c1-12-heart-rate-response width=0.8 alt="Một đồ thị với thời gian tính bằng giây theo chiều ngang, từ 0 đến 20, và nhịp tim theo chiều dọc. Tại thời điểm không, một mũi tên bậc đánh dấu lúc bắt đầu kích thích thần kinh. Nhịp tim giữ phẳng trong một độ trễ ngắn dưới một giây, rồi tăng lên theo một đường cong trơn và bằng phẳng sau vài giây. Hai đường cong được vẽ, một đường tăng nhanh hơn ghi kích thích mạnh và một đường chậm hơn ghi kích thích yếu."}
-Nhịp tim sau một bước tăng của tín hiệu giao cảm, theo @ev:heart-rate-timing. Nhịp đợi trong một độ trễ ngắn, rồi tăng lên như một quá trình bậc một tới một mức mới. Tín hiệu mạnh cho một độ trễ ngắn hơn và một mức tăng nhanh hơn.
+::: figure fig:c1-12-heart-rate-response {fig=c1-12-heart-rate-response width=0.8 alt="Một đồ thị với thời gian tính bằng giây theo chiều ngang, từ 0 đến 20, và nhịp tim theo chiều dọc. Tại thời điểm không, một mũi tên bậc đánh dấu lúc bắt đầu kích thích thần kinh. Nhịp tim giữ phẳng trong một độ trễ ngắn dưới một giây, rồi tăng lên theo một đường cong trơn và bằng phẳng sau vài giây. Hai đường cong được vẽ. Đường ghi tín hiệu mạnh lên cao hơn và mất lâu hơn để bằng phẳng. Đường ghi tín hiệu yếu bắt đầu tăng sớm hơn một chút và bằng phẳng sớm hơn, ở một nhịp thấp hơn."}
+Nhịp tim sau một bước tăng của tín hiệu giao cảm, theo @ev:heart-rate-timing. Nhịp đợi trong một độ trễ ngắn, rồi tăng lên như một quá trình bậc một tới một mức mới. Một tín hiệu mạnh cho một mức cao hơn, nhưng tim mất lâu hơn để tới đó. Độ cao không theo tỉ lệ.
 :::
 
 ::: evidence ev:heart-rate-timing (Tim đáp lại tín hiệu giao cảm nhanh thế nào?)
@@ -79,7 +79,7 @@ Nhịp tim sau một bước tăng của tín hiệu giao cảm, theo @ev:heart-
 *Còn bỏ ngỏ.* Đây là dây thần kinh tác động trực tiếp lên máy tạo nhịp. Adrenaline đi trong máu từ tuyến thêm vào một lực đẩy thứ hai, chậm hơn, trên cùng các thụ thể. Nghiên cứu này ở một loài dưới gây mê.
 :::
 
-Vậy cơn sợ hãi quả thực chạm tới tim trong khoảng một giây, như trang đầu đã nói. Tín hiệu thần kinh trực tiếp và adrenaline trong máu tác động lên cùng các thụ thể beta và cùng một trạm tiếp sức. Phần còn lại của chương mở ra trạm tiếp sức đó. Hãy giữ bốn phần trong đầu, vì mỗi mục đều nói về một trong số chúng.
+Vậy cơn sợ hãi quả thực chạm tới tim trong một hoặc hai giây, như trang đầu đã nói. Cú đẩy đầu tiên đó đến từ dây thần kinh. Adrenaline trong máu đến sau và tác động lên cùng các thụ thể beta và cùng một trạm tiếp sức. Phần còn lại của chương mở ra trạm tiếp sức đó. Hãy giữ bốn phần trong đầu, vì mỗi mục đều nói về một trong số chúng.
 
 ::: check chk:c1-12-name-the-parts
 Một vị đắng trên lưỡi bạn làm bạn nhăn mặt. Hãy nêu tên bốn phần của tín hiệu này đến mức bạn đoán được: phân tử tín hiệu là gì, thụ thể ở đâu, đáp ứng có thể là gì? Bạn chưa được mong là biết trạm tiếp sức.

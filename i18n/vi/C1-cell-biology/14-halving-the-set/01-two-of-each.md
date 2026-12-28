@@ -1,7 +1,7 @@
 ---
 title: Hai cái mỗi loại
 source: content/C1-cell-biology/14-halving-the-set/01-two-of-each.md
-source_hash: 93571af0
+source_hash: 0b0c5a42
 translator: agent:vi-c1-14
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Hãy lấy một trong các tế bào cơ thể của bạn và nhuộm các nhiễm sắc thể của nó khi nó phân chia. Bạn thấy 46 que ngắn. Cắt chúng khỏi bức ảnh và sắp chúng theo kích thước và theo kiểu các vạch của chúng, và chúng rơi vào 23 cặp. Hai que của một cặp dài bằng nhau, mang cùng những gene theo cùng thứ tự, và gặp nhau tại cùng một điểm. Bức ảnh đã sắp này là một [karyotype]{.idx}, và @fig:karyotype cho thấy một cái.
 
 ::: figure fig:karyotype {fig=c1-14-karyotype width=0.85 alt="Bốn mươi sáu nhiễm sắc thể người được sắp thành 23 cặp đánh số theo kích thước. Hai thành viên của mỗi cặp có cùng chiều dài và cùng kiểu vạch. Cặp cuối, các nhiễm sắc thể giới tính, là một X lớn bên cạnh một Y nhỏ."}
-Một karyotype người. Các nhiễm sắc thể được sắp thành 23 cặp và đánh số từ cái dài nhất tới cái ngắn nhất. Hai thành viên của mỗi cặp khớp nhau. Cặp cuối là các nhiễm sắc thể giới tính: hai X ở phần lớn phụ nữ, một X và một Y ở phần lớn đàn ông.
+Một karyotype người. Các nhiễm sắc thể được sắp thành 23 cặp và đánh số, gần đúng theo thứ tự từ dài nhất tới ngắn nhất. Hai thành viên của mỗi cặp khớp nhau. Cặp cuối là các nhiễm sắc thể giới tính: hai X ở phần lớn phụ nữ, một X và một Y ở phần lớn đàn ông.
 :::
 
 Hai que của một cặp là các nhiễm sắc thể tương đồng. Bạn có hai cái mỗi loại vì một cái đến từ mẹ bạn và một cái từ cha bạn. Chúng không phải là bản sao của nhau. Chúng mang cùng những gene ở cùng những chỗ, nhưng thường là một phiên bản khác của một gene: nhiễm sắc thể số 9 của mẹ bạn có thể mang nhóm máu A và của cha bạn nhóm máu O. Đây là cốt lõi của chương, nên ta cho nó một ô.

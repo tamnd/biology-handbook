@@ -9,7 +9,7 @@ from bhb.figlib import figure, tint
 
 CODE = "C1"
 
-# Simulated means and standard deviations of the share of single cells, in percent (a made-up run).
+# Simulated means and standard errors of the share of single cells, in percent (a made-up run).
 BARS = [("cold", 10, 5), ("hot", 45, 9), ("lemon", 30, 8), ("soda", 80, 7)]
 assert [m for _, m, _ in BARS] == [10, 45, 30, 80]
 

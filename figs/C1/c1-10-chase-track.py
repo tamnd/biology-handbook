@@ -13,8 +13,8 @@ CODE = "C1"
 
 @figure("c1-10-chase-track", size=(4.28, 2.35),
         alt="A rod bacterium at the right gives off faint fading rings. A white blood cell at the left leaves a "
-            "crooked track of dots that drifts steadily right towards the bacterium. A thin crooked arrow in a corner "
-            "marks the much shorter wander of a free molecule in the same time.")
+            "crooked track of dots that drifts steadily right towards the bacterium. A thin crooked line in a corner "
+            "stands for the path of a free molecule, which has no direction.")
 def chase_track(c):
     inches(c, 4.28, 2.35)
     prey = (3.32, 1.35)
@@ -35,5 +35,5 @@ def chase_track(c):
     lead(c, (prey[0], prey[1] - 0.93), (prey[0], prey[1] - 0.07))
     c.text((prey[0], prey[1] - 0.93), "bacterium", pos="below", gap=1.0)
     crooked(c, (0.16, 0.42), (0.6, 0.42), amp=0.07)
-    lines(c, (0.72, 0.42), r"a free molecule\\in the same time", pos="right", align="left", color=WATER, gap=0)
+    lines(c, (0.72, 0.42), r"a free molecule:\\no direction", pos="right", align="left", color=WATER, gap=0)
     c.rounded_rect(0.04, 0.18, 2.0, 0.66, 0.06, color="muted", width=0.7)

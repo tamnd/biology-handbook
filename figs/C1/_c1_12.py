@@ -192,7 +192,7 @@ def fibres(c, x, y, long=0.6, n=3, step=0.07, pull=True):
 
 
 def clock(c, p, r=0.24):
-    """A clock whose hand has gone round once by one second."""
+    """A clock whose hand has gone round once."""
     x, y = p
     c.circle(p, r, color="ink", width=1.0)
     for k in range(12):

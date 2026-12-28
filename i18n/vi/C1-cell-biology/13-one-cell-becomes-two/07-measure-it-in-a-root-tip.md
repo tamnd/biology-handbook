@@ -14,9 +14,9 @@ Một chóp rễ hành đã ép. Phần lớn tế bào chỉ cho thấy một n
 
 ## Từ một số đếm tới một thời gian
 
-Mối liên hệ giữa số đếm và chu kì thì đơn giản. Nếu một khối tế bào phân chia đều đặn bị bắt gặp ở một khoảnh khắc, thì tỷ lệ tế bào ở bất cứ pha nào bằng phần của pha đó trong cả chu kì.
+Mối liên hệ giữa số đếm và chu kì thì đơn giản. Nếu một khối tế bào phân chia đều đặn bị bắt gặp ở một khoảnh khắc, thì tỉ lệ tế bào ở bất cứ pha nào bằng phần của pha đó trong cả chu kì.
 
-::: proposition prop:mitotic-index (Tỷ lệ ở một pha cho phần của nó trong chu kì)
+::: proposition prop:mitotic-index (Tỉ lệ ở một pha cho phần của nó trong chu kì)
 Trong một quần thể lớn gồm các tế bào phân chia đều đặn, nơi mỗi tế bào sinh ra được bù bởi một tế bào phân chia, phần tế bào bị bắt gặp ở một pha bằng chiều dài của pha đó chia cho chiều dài của cả chu kì.
 :::
 
@@ -27,9 +27,9 @@ Hãy chụp một ảnh tức thời của $N$ tế bào. Một tế bào dành 
 Phần tế bào bị bắt gặp trong nguyên phân được gọi là chỉ số nguyên phân. Theo mệnh đề, nếu bạn đo chỉ số nguyên phân $f$ và bạn biết nguyên phân kéo dài bao lâu, $t_M$, bạn có thể tìm cả chu kì: $T = t_M / f$. Bài thực hành đo $f$. Với $t_M$ ta dựa vào một giá trị đã đo cho một rễ cây.
 
 ::: lab lab:onion-root (Chỉ số nguyên phân của một rễ hành) {kind=home kit=extras number=13 hazard=1 minutes=120 days=4 organisms="allium-cepa" people=none adult=true replicates=5 control="a count from a part of the root above the tip, where few cells divide"}
-*Câu hỏi.* Tỷ lệ các tế bào trong một chóp rễ hành bị bắt gặp trong nguyên phân là bao nhiêu? Hãy dùng nó để ước lượng chiều dài của chu kì tế bào.
+*Câu hỏi.* Tỉ lệ các tế bào trong một chóp rễ hành bị bắt gặp trong nguyên phân là bao nhiêu? Hãy dùng nó để ước lượng chiều dài của chu kì tế bào.
 
-*Dự đoán của bạn.* Hãy viết ra tỷ lệ bạn chờ đợi: một trên năm, một trên hai mươi, hay một trên một trăm? Và viết một phỏng đoán cho chiều dài của chu kì theo giờ.
+*Dự đoán của bạn.* Hãy viết ra tỉ lệ bạn chờ đợi: một trên năm, một trên hai mươi, hay một trên một trăm? Và viết một phỏng đoán cho chiều dài của chu kì theo giờ.
 
 ::: safety
 Một người lớn cầm chất nhuộm và acid. Chất nhuộm dùng để hiện các nhiễm sắc thể thường là một phẩm màu trong acid loãng: nó làm vấy da và quần áo, nên hãy đeo găng và mặc đồ cũ, và giữ nó khỏi da và mắt bạn. Đừng hơ nó trên một ngọn lửa trần gần mặt bạn. Lam kính vỡ: hãy nhặt các mảnh bằng bìa. Đừng ăn củ hành sau khi nó đã chạm chất nhuộm. Rửa tay sau đó.

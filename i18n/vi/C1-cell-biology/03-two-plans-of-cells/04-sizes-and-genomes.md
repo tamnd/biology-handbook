@@ -14,7 +14,7 @@ Một sinh vật nhân sơ thì nhỏ. *Escherichia coli* là một que dài kho
 
 Một sinh vật nhân thực thì lớn. Một tế bào trong cơ thể bạn rộng từ \qty{10}{\micro m} đến \qty{20}{\micro m}, và một số còn rộng hơn nhiều. Một tế bào rộng gấp mười lần một vi khuẩn thì có thể tích gấp khoảng một nghìn lần. Vậy bước từ kiểu cấu tạo này sang kiểu kia không phải là một bước nhỏ: một tế bào nhân thực đơn lẻ có chỗ cho nhiều vi khuẩn bên trong, và quả thật nó chứa con cháu của một số vi khuẩn.
 
-Đây là bài toán kích thước của Chương 2. Một tế bào lớn, đơn giản, tròn sẽ thiếu màng và chậm bên trong. Sinh vật nhân sơ ở nhỏ nên ở an toàn. Sinh vật nhân thực đã lớn lên và trả giá bằng các ngăn cùng việc vận chuyển: một nhân để giữ DNA, các ti thể để làm ra năng lượng sâu bên trong, và các động cơ để chở hàng dọc các đường ray. Vài sinh vật nhân sơ phá vỡ quy tắc kích thước theo những cách của Chương 2, chẳng hạn vi khuẩn lưu huỳnh khổng lồ mà bạn có thể nhặt lên bằng nhíp, nhưng chúng hiếm, và mỗi con giữ lớp sống của mình thật mỏng.
+Đây là bài toán kích thước của Chương 2. Một tế bào lớn, đơn giản, tròn sẽ thiếu màng và chậm bên trong. Sinh vật nhân sơ ở nhỏ nên ở an toàn. Sinh vật nhân thực đã lớn lên và trả giá bằng các ngăn cùng việc vận chuyển: một nhân để giữ DNA, các ti thể để làm ra năng lượng sâu bên trong, và các động cơ để chở hàng dọc các đường ray. Vài sinh vật nhân sơ phá vỡ quy tắc kích thước theo những cách của Chương 2, chẳng hạn vi khuẩn sulfur khổng lồ mà bạn có thể nhặt lên bằng nhíp, nhưng chúng hiếm, và mỗi con giữ lớp sống của mình thật mỏng.
 
 ## DNA dài bao nhiêu
 

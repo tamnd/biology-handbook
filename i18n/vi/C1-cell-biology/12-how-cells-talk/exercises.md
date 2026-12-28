@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/C1-cell-biology/12-how-cells-talk/exercises.md
-source_hash: 33f22c98
+source_hash: 60a44ff7
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -71,11 +71,11 @@ Hãy đọc lại @case:cholera. Độc tố khoá protein G ở trạng thái b
 
 1. Hãy đọc độ trễ trước khi mỗi đường cong bắt đầu tăng.
 2. Hãy đọc thời điểm ở đó mỗi đường cong tới được phần lớn mức mới của nó.
-3. Nghiên cứu thật tìm ra một độ trễ \qty{0.7}{s} và một hằng số thời gian \qty{2.1}{s} cho một tín hiệu mạnh [@mokrane1998]. Các số đọc của bạn cho đường cong A có phù hợp, một cách đại khái, không?
+3. Nghiên cứu thật tìm ra một độ trễ \qty{0.7}{s} và một hằng số thời gian \qty{2.1}{s} cho một tín hiệu mạnh [@mokrane1998]. Các số đọc của bạn cho đường cong A có phù hợp, một cách đại khái, không? Đường cong nào ổn định trước, và điều đó có làm bạn ngạc nhiên không?
 4. Vì sao tim chỉ có thể theo một tín hiệu đang thay đổi nhờ đáp ứng vừa bắt đầu vừa dừng lại trong vòng vài giây?
 :::
 
-::: figure fig:c1-12-exr-timing {fig=c1-12-exr-timing width=0.7 alt="Một đồ thị nhịp tim theo thời gian tính bằng giây từ 0 đến 12. Một mũi tên bậc tại thời điểm không đánh dấu lúc bắt đầu tín hiệu. Đường cong A giữ phẳng khoảng 0,7 giây, rồi tăng dốc và bằng phẳng vào khoảng 6 giây. Đường cong B giữ phẳng khoảng 1,5 giây, rồi tăng chậm hơn và bằng phẳng muộn hơn và thấp hơn."}
+::: figure fig:c1-12-exr-timing {fig=c1-12-exr-timing width=0.7 alt="Một đồ thị nhịp tim theo thời gian tính bằng giây từ 0 đến 12. Một mũi tên bậc tại thời điểm không đánh dấu lúc bắt đầu tín hiệu. Đường cong A giữ phẳng khoảng 0,7 giây, rồi tăng dốc và bằng phẳng vào khoảng 6 giây. Đường cong B giữ phẳng khoảng 0,4 giây, rồi tăng và bằng phẳng vào khoảng 4 giây, ở một nhịp thấp hơn."}
 Hai đáp ứng nhịp tim giả định theo hình dạng của @ev:heart-rate-timing, cho @exr:read-timing.
 :::
 

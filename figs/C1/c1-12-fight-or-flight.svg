@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="241.27pt" viewBox="0 0 339.92 241.27">
 <!-- figure c1-12-fight-or-flight from figs/C1/c1-12-fight-or-flight.py, function fight_or_flight; fig:c1-12-fight-or-flight -->
-<metadata id="m3-figure">{"name": "c1-12-fight-or-flight", "source": "figs/C1/c1-12-fight-or-flight.py", "function": "fight_or_flight", "labels": ["fig:c1-12-fight-or-flight"], "sha256": "8367ff06099bb8052756060f07416b5f959b7f70335dd7c464b98ce229a99cac", "alt": "A schematic person seen from the front. An arrow runs from the brain down to a small adrenal gland on top of a kidney. From the gland, rust-red signal molecules spread through the blood to five labelled organs: lungs whose airways widen, a heart that beats faster, a liver that releases sugar, a gut that slows and loses blood, and leg muscles that gain blood. A clock beside the body reads about one second."}</metadata>
+<metadata id="m3-figure">{"name": "c1-12-fight-or-flight", "source": "figs/C1/c1-12-fight-or-flight.py", "function": "fight_or_flight", "labels": ["fig:c1-12-fight-or-flight"], "sha256": "0a871a37102e85c3c7e34bf990bdf8f5f96d193744ec721a41a8d1064245b613", "alt": "A schematic person seen from the front. An arrow runs from the brain down to a small adrenal gland on top of a kidney. From the gland, rust-red signal molecules spread through the blood to five labelled organs: lungs whose airways widen, a heart that beats faster, a liver that releases sugar, a gut that slows and loses blood, and leg muscles that gain blood. A clock beside the body reads under one minute."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -369,18 +369,18 @@
 <use xlink:href="#glyph-0-11" x="275.423" y="130.223"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="280.374" y="24.263"/>
-<use xlink:href="#glyph-0-16" x="284.459" y="24.263"/>
+<use xlink:href="#glyph-0-1" x="280.374" y="24.263"/>
+<use xlink:href="#glyph-0-2" x="285.121" y="24.263"/>
+<use xlink:href="#glyph-0-11" x="289.966" y="24.263"/>
+<use xlink:href="#glyph-0-12" x="294.489" y="24.263"/>
+<use xlink:href="#glyph-0-8" x="298.485" y="24.263"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-17" x="288.956" y="24.263"/>
-<use xlink:href="#glyph-0-1" x="293.461" y="24.263"/>
-<use xlink:href="#glyph-0-19" x="298.208" y="24.263"/>
+<use xlink:href="#glyph-0-22" x="304.045" y="24.263"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-22" x="303.268" y="24.263"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="309.659" y="24.263"/>
+<use xlink:href="#glyph-0-14" x="310.437" y="24.263"/>
+<use xlink:href="#glyph-0-7" x="317.499" y="24.263"/>
+<use xlink:href="#glyph-0-2" x="319.922" y="24.263"/>
 </g>
 </svg>

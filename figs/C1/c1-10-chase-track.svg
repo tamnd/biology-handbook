@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.66pt" height="165.67pt" viewBox="0 0 304.66 165.67">
 <!-- figure c1-10-chase-track from figs/C1/c1-10-chase-track.py, function chase_track; fig:c1-10-chase-track -->
-<metadata id="m3-figure">{"name": "c1-10-chase-track", "source": "figs/C1/c1-10-chase-track.py", "function": "chase_track", "labels": ["fig:c1-10-chase-track"], "sha256": "804f55d14d7d4d7922c7c00c6dc65edecff228b0148c75189ed315bf119f93d7", "alt": "A rod bacterium at the right gives off faint fading rings. A white blood cell at the left leaves a crooked track of dots that drifts steadily right towards the bacterium. A thin crooked arrow in a corner marks the much shorter wander of a free molecule in the same time."}</metadata>
+<metadata id="m3-figure">{"name": "c1-10-chase-track", "source": "figs/C1/c1-10-chase-track.py", "function": "chase_track", "labels": ["fig:c1-10-chase-track"], "sha256": "d7291a23f6a7f414138843122b2faf8057735a07b4d64a7f63ff8b712b52622a", "alt": "A rod bacterium at the right gives off faint fading rings. A white blood cell at the left leaves a crooked track of dots that drifts steadily right towards the bacterium. A thin crooked line in a corner stands for the path of a free molecule, which has no direction."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -69,6 +69,9 @@
 </g>
 <g id="glyph-0-21">
 <path d="M 1.56 -1.09 L 1.56 -3.48 L 2.41 -3.48 C 2.48 -3.48 2.61 -3.53 2.61 -3.61 L 2.61 -3.78 C 2.61 -3.83 2.58 -3.84 2.53 -3.84 L 1.56 -3.84 L 1.56 -4.34 C 1.56 -5.73 1.98 -5.94 2.28 -5.94 C 2.55 -5.94 2.69 -5.84 2.81 -5.53 C 2.89 -5.36 2.98 -5.23 3.17 -5.23 C 3.33 -5.23 3.53 -5.42 3.53 -5.61 C 3.53 -5.75 3.44 -5.92 3.25 -6.06 C 3.02 -6.22 2.78 -6.25 2.44 -6.25 C 1.69 -6.25 0.86 -5.59 0.86 -4.2 L 0.86 -3.84 L 0.41 -3.84 C 0.23 -3.84 0.2 -3.73 0.2 -3.66 L 0.2 -3.55 C 0.2 -3.5 0.2 -3.48 0.23 -3.48 L 0.86 -3.48 L 0.86 -1.09 C 0.86 -0.34 0.72 -0.31 0.23 -0.28 C 0.17 -0.22 0.17 -0.03 0.23 0.02 C 0.55 0.02 0.86 0 1.22 0 C 1.58 0 2 0.02 2.31 0.02 C 2.38 -0.03 2.38 -0.22 2.31 -0.28 C 1.62 -0.31 1.56 -0.34 1.56 -1.09 Z M 1.56 -1.09 "/>
+</g>
+<g id="glyph-0-22">
+<path d="M 0.62 -0.53 C 0.62 -0.28 0.84 -0.06 1.09 -0.06 C 1.36 -0.06 1.58 -0.28 1.58 -0.53 C 1.58 -0.8 1.36 -1.02 1.09 -1.02 C 0.84 -1.02 0.62 -0.8 0.62 -0.53 Z M 0.62 -3.2 C 0.62 -2.95 0.84 -2.73 1.09 -2.73 C 1.36 -2.73 1.58 -2.95 1.58 -3.2 C 1.58 -3.47 1.36 -3.69 1.09 -3.69 C 0.84 -3.69 0.62 -3.47 0.62 -3.2 Z M 0.62 -3.2 "/>
 </g>
 </g>
 <clipPath id="clip-0">
@@ -178,49 +181,48 @@
 <use xlink:href="#glyph-0-3" x="252.558" y="141.529"/>
 </g>
 <g fill="#2493b8">
-<use xlink:href="#glyph-0-17" x="56.121" y="130.212"/>
+<use xlink:href="#glyph-0-17" x="56.121" y="130.199"/>
 </g>
 <g fill="#2493b8">
-<use xlink:href="#glyph-0-21" x="62.448" y="130.212"/>
-<use xlink:href="#glyph-0-19" x="65.222" y="130.212"/>
+<use xlink:href="#glyph-0-21" x="62.448" y="130.199"/>
+<use xlink:href="#glyph-0-19" x="65.222" y="130.199"/>
 </g>
 <g fill="#2493b8">
-<use xlink:href="#glyph-0-10" x="68.488" y="130.212"/>
+<use xlink:href="#glyph-0-10" x="68.488" y="130.199"/>
 </g>
 <g fill="#2493b8">
-<use xlink:href="#glyph-0-10" x="72.542" y="130.212"/>
+<use xlink:href="#glyph-0-10" x="72.542" y="130.199"/>
 </g>
 <g fill="#2493b8">
-<use xlink:href="#glyph-0-3" x="78.779" y="130.212"/>
-<use xlink:href="#glyph-0-13" x="85.848" y="130.212"/>
-<use xlink:href="#glyph-0-12" x="90.358" y="130.212"/>
-<use xlink:href="#glyph-0-10" x="92.721" y="130.212"/>
+<use xlink:href="#glyph-0-3" x="78.779" y="130.199"/>
+<use xlink:href="#glyph-0-13" x="85.848" y="130.199"/>
+<use xlink:href="#glyph-0-12" x="90.358" y="130.199"/>
+<use xlink:href="#glyph-0-10" x="92.721" y="130.199"/>
 </g>
 <g fill="#2493b8">
-<use xlink:href="#glyph-0-15" x="96.783" y="130.212"/>
-<use xlink:href="#glyph-0-20" x="100.613" y="130.212"/>
-<use xlink:href="#glyph-0-12" x="105.365" y="130.212"/>
-<use xlink:href="#glyph-0-10" x="107.727" y="130.212"/>
+<use xlink:href="#glyph-0-15" x="96.783" y="130.199"/>
+<use xlink:href="#glyph-0-20" x="100.613" y="130.199"/>
+<use xlink:href="#glyph-0-12" x="105.365" y="130.199"/>
+<use xlink:href="#glyph-0-10" x="107.727" y="130.199"/>
+<use xlink:href="#glyph-0-22" x="111.727" y="130.199"/>
 </g>
 <g fill="#2493b8">
-<use xlink:href="#glyph-0-5" x="56.121" y="141.149"/>
-<use xlink:href="#glyph-0-6" x="58.546" y="141.149"/>
+<use xlink:href="#glyph-0-6" x="56.121" y="141.136"/>
+<use xlink:href="#glyph-0-13" x="60.971" y="141.136"/>
 </g>
 <g fill="#2493b8">
-<use xlink:href="#glyph-0-9" x="65.633" y="141.149"/>
-<use xlink:href="#glyph-0-8" x="68.461" y="141.149"/>
-<use xlink:href="#glyph-0-10" x="73.275" y="141.149"/>
+<use xlink:href="#glyph-0-14" x="67.718" y="141.136"/>
+<use xlink:href="#glyph-0-5" x="72.246" y="141.136"/>
+<use xlink:href="#glyph-0-19" x="74.671" y="141.136"/>
 </g>
 <g fill="#2493b8">
-<use xlink:href="#glyph-0-18" x="79.513" y="141.149"/>
-<use xlink:href="#glyph-0-17" x="83.003" y="141.149"/>
-<use xlink:href="#glyph-0-3" x="87.092" y="141.149"/>
-<use xlink:href="#glyph-0-10" x="94.161" y="141.149"/>
+<use xlink:href="#glyph-0-10" x="77.938" y="141.136"/>
 </g>
 <g fill="#2493b8">
-<use xlink:href="#glyph-0-9" x="100.399" y="141.149"/>
-<use xlink:href="#glyph-0-5" x="103.226" y="141.149"/>
-<use xlink:href="#glyph-0-3" x="105.651" y="141.149"/>
-<use xlink:href="#glyph-0-10" x="112.721" y="141.149"/>
+<use xlink:href="#glyph-0-15" x="81.991" y="141.136"/>
+<use xlink:href="#glyph-0-9" x="85.821" y="141.136"/>
+<use xlink:href="#glyph-0-5" x="88.649" y="141.136"/>
+<use xlink:href="#glyph-0-13" x="91.074" y="141.136"/>
+<use xlink:href="#glyph-0-6" x="95.584" y="141.136"/>
 </g>
 </svg>

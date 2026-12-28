@@ -1,7 +1,7 @@
 ---
 title: Cùng một DNA, được đọc khác nhau
 source: content/C1-cell-biology/16-many-kinds-of-cells/02-the-same-dna-read-differently.md
-source_hash: 737c3386
+source_hash: b159c025
 translator: agent:vi-c1-16
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Phép thử sạch nhất là lấy nhân của một tế bào đã chuyên và
 
 *Quan sát.* Không có cách nào đọc một nhân và liệt kê gene của nó một cách trực tiếp. Vậy phép thử là cái mà nhân có thể dựng nên. Một con vật mới đầy đủ là bằng chứng mạnh nhất rằng cả bộ còn đó.
 
-*Kết quả.* Một số trứng này lớn lên thành nòng nọc bình thường, biết ăn, và vài con thành ếch trưởng thành. Nhân của một tế bào ruột, đặt vào một trứng, có thể chạy lại toàn bộ quá trình phát triển [@gurdon1962].
+*Kết quả.* Trong 726 trứng như vậy, 10 trứng lớn lên thành nòng nọc bình thường, biết ăn [@gurdon1962]. Một số con vật từ những lần chuyển nhân như thế về sau thành ếch trưởng thành, cả đực lẫn cái, và sinh sản được [@gurdon1966]. Nhân của một tế bào ruột, đặt vào một trứng, có thể chạy lại toàn bộ quá trình phát triển.
 
 *Loại trừ.* Nó loại trừ cách thứ nhất của @fig:c1-16-two-ways-to-differ: một tế bào ruột đã chuyên chưa vứt bỏ các gene khác của nó. Nó vẫn giữ gene cho mọi loại tế bào trong con ếch.
 

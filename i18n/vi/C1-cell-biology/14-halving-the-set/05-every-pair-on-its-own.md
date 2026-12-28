@@ -9,7 +9,7 @@ reviewed_by: ""
 Trao đổi chéo trộn DNA bên trong một cặp. Một sự trộn thứ hai làm việc giữa các cặp. Hãy trở lại bước 2 của @mech:meiosis, nơi 23 cặp xếp hàng ngang qua giữa tế bào. Mỗi cặp có một nhiễm sắc thể tương đồng của mẹ và một của cha. Khi một cặp xếp hàng, thành viên nào cũng có thể quay về đầu nào của tế bào, và mỗi cặp định đoạt điều này theo cách riêng của nó, không đoái hoài tới các cặp khác. Đây là **phân li độc lập**. @fig:independent-assortment cho thấy nó với hai cặp.
 
 ::: figure fig:independent-assortment {fig=c1-14-independent-assortment width=0.8 alt="Hai cặp nhiễm sắc thể ở giữa một tế bào, một cặp dài và một cặp ngắn, các bản của mẹ ở một sắc độ và của cha ở một sắc độ khác. Hai cách bố trí được vẽ. Trong cách thứ nhất, cả hai nhiễm sắc thể của mẹ quay về phía trên. Trong cách thứ hai, cái dài của mẹ và cái ngắn của cha quay về phía trên. Các mũi tên cho thấy mỗi cách bố trí gửi một hỗn hợp khác nhau về mỗi đầu."}
-Hai cặp có thể xếp hàng theo hai cách. Mỗi cách gửi một hỗn hợp khác nhau của các nhiễm sắc thể của mẹ và của cha về mỗi đầu. Với 23 cặp thì số cách lớn hơn nhiều. Không theo tỷ lệ.
+Hai cặp có thể xếp hàng theo hai cách. Mỗi cách gửi một hỗn hợp khác nhau của các nhiễm sắc thể của mẹ và của cha về mỗi đầu. Với 23 cặp thì số cách lớn hơn nhiều. Không theo tỉ lệ.
 :::
 
 Với hai cặp chỉ có vài cách để xếp hàng, nhưng tế bào người có 23 cặp. Mỗi cặp là một có hoặc không, một đồng xu được tung riêng: thành viên của mẹ về phía trên, hoặc của cha. Số hỗn hợp khác nhau là hai nhân với chính nó 23 lần.

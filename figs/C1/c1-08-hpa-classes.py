@@ -1,7 +1,7 @@
 """C1, Chapter 8, fig:hpa-classes. A schematic grid of the nine proteins of lab:protein-places against the places a
 cell can hold them: the endoplasmic reticulum, the Golgi apparatus, the lysosome, the membrane, outside the cell
 (secreted), and the cytosol. A tick sits where the Human Protein Atlas places each protein, and a last column marks
-which proteins carry a signal sequence. The locations are what the learner reads on the live website; the figure
+which proteins carry a signal sequence. GOLGA2 is on the route without one: it holds the Golgi stack from outside. The locations are what the learner reads on the live website; the figure
 shows the frame to fill, not fixed answers. A drawing of our own, not a plot of any file and not a copy of any
 image."""
 
@@ -24,9 +24,9 @@ ROUTE = {"ER", "Golgi", "lysosome", "membrane", "secreted"}      # the places on
 @figure("c1-08-hpa-classes", size=(4.95, 3.5), alt="A grid with one row for each of nine genes and one column for each place a protein can sit: the "
             "endoplasmic reticulum, the Golgi apparatus, the lysosome, the membrane, outside the cell, and the "
             "cytosol. Each column carries a small icon of its place. A filled dot marks where the atlas puts each "
-            "protein, and a last column ticks the proteins that carry a signal sequence. A dashed line parts the "
-            "proteins on the route, which carry the signal, from the cytosol and skeleton proteins below, which do "
-            "not.")
+            "protein, and a last column has a tick for a protein with a signal sequence and a dash for one "
+            "without. A dashed line parts the six proteins on the route from the three proteins of the cytosol and "
+            "skeleton below. All on the route have a tick but GOLGA2; the three below have a dash.")
 def hpa_classes(c):
     inches(c, 4.95, 3.5)
     cols = [1.02 + 0.55 * i for i in range(6)]
@@ -45,7 +45,7 @@ def hpa_classes(c):
         c.text((0.0, y), g, pos="right", gap=0)
         place = PLACE[g]
         c.circle((cols[COLS.index(place)], y), 0.062, fill=CARGO, color=CARGO, width=0.8)
-        if place in ROUTE:
+        if place in ROUTE and g != "GOLGA2":
             c.polyline([(signal - 0.06, y), (signal - 0.015, y - 0.05), (signal + 0.075, y + 0.06)], color=TAG, width=1.6)
         else:
             c.segment((signal - 0.05, y), (signal + 0.05, y), color="muted", width=1.2)

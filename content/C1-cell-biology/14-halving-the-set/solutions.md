@@ -54,7 +54,7 @@ The child starts with three copies of chromosome 21, two from the sperm and one 
 :::
 
 ::: answer chk:why-chr21
-An extra chromosome raises the dose of every gene on it by half. A large chromosome carries many genes, so a third copy throws many doses off at once, and the embryo does not survive. Chromosome 21 is the smallest and carries the fewest genes, so a third copy is one of the few an embryo can survive with.
+An extra chromosome raises the dose of every gene on it by half. A large chromosome carries many genes, so a third copy throws many doses off at once, and the embryo does not survive. Chromosome 21 is the shortest and, apart from the Y, carries the fewest genes that code for proteins, so a third copy is one of the few an embryo can survive with.
 :::
 
 ::: answer chk:ten-throws

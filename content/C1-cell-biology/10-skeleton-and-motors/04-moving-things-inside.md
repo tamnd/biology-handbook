@@ -48,7 +48,7 @@ Along the axon the two motors share the work by direction. Kinesin carries fresh
 A motor protein is slower than diffusion over a short way, and it costs fuel. Its worth is that its time grows only in step with distance, while the time of diffusion grows with the square of distance. So a cell uses motors where the way is long, or where the cargo is so large that it hardly diffuses at all. Over a short way, for a small molecule, the cell lets diffusion do the work for free.
 :::
 
-::: figure fig:c1-10-cargo-walk {fig=c1-10-cargo-walk width=0.8 alt="A wide cell with microtubule rails running from a point near the nucleus out to the edge. On one rail a motor drags a round sac in a straight smooth line towards the edge. Beside it, a free small molecule is drawn with a short crooked path that doubles back on itself and makes little progress. A scale bar reads 5 micrometres."}
+::: figure fig:c1-10-cargo-walk {fig=c1-10-cargo-walk width=0.8 alt="A wide cell with microtubule rails running from a point near the nucleus out to the edge. On one rail a motor drags a round sac in a straight smooth line towards the edge. Beside it, a free small molecule is drawn with a crooked path that doubles back on itself and keeps no direction. A scale bar reads 5 micrometres."}
 In a wide cell a motor drags a sac along a microtubule rail in a straight line, while a free small molecule wanders. For the sac, which hardly diffuses, the motor is the only way across.
 :::
 

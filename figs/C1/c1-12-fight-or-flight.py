@@ -1,8 +1,6 @@
 """C1, Chapter 12, fig:fight-or-flight. One signal, many organs. The brain sends an order to the adrenal gland on top
 of a kidney; the gland pours the signal molecule into the blood, which carries it to many organs at once, and each
-answers in its own way. A clock reads about one second. The body is our own schematic drawing, not to scale.
-
-Numbers: about one second, from ev:heart-rate-timing."""
+answers in its own way. A clock reads under one minute, the time the blood needs to go round. The body is our own schematic drawing, not to scale."""
 
 import numpy as np
 
@@ -19,7 +17,7 @@ CODE = "C1"
         alt="A schematic person seen from the front. An arrow runs from the brain down to a small adrenal gland on top "
             "of a kidney. From the gland, rust-red signal molecules spread through the blood to five labelled organs: "
             "lungs whose airways widen, a heart that beats faster, a liver that releases sugar, a gut that slows and "
-            "loses blood, and leg muscles that gain blood. A clock beside the body reads about one second.")
+            "loses blood, and leg muscles that gain blood. A clock beside the body reads under one minute.")
 def fight_or_flight(c):
     inches(c, 4.77, 3.4)
     mid = 2.3
@@ -45,4 +43,4 @@ def fight_or_flight(c):
     lead(c, (3.24, 1.62), at((6.0 * s, 54 * s)))
     lines(c, (3.27, 1.62), r"gut: slows,\\loses blood", pos="right", align="left", gap=0)
     clock(c, (3.55, 3.02), 0.22)
-    c.text((3.84, 3.02), "about 1 s", pos="right", gap=0)
+    c.text((3.84, 3.02), "under 1 min", pos="right", gap=0)

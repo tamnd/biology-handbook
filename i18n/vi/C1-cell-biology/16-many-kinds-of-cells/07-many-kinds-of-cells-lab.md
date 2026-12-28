@@ -1,7 +1,7 @@
 ---
 title: Tự mình xem
 source: content/C1-cell-biology/16-many-kinds-of-cells/07-many-kinds-of-cells-lab.md
-source_hash: a86f1d28
+source_hash: 74ed44cf
 translator: agent:vi-c1-16
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Một mẩu cắt từ thân của nhiều cây sẽ mọc rễ mới nếu bạ
 Trái: cắt ngay dưới một mắt, cái u nhỏ nơi một lá nối vào thân, và bỏ các lá dưới. Phải: cắm mắt dưới nước, tránh nắng trực tiếp. Cốc thứ hai là đối chứng, một mẩu không có mắt.
 :::
 
-::: lab lab:cutting (Xem một cây tạo một cơ quan mới) {kind=home kit=kitchen hazard=1 minutes=30 days=21 replicates=5 people=none adult=true organisms="epipremnum-aureum, mentha-spicata" control="a cutting with no node, cut at the same time and kept in the same glass of water"}
+::: lab lab:cutting (Xem một cây tạo một cơ quan mới) {kind=home kit=kitchen hazard=1 minutes=30 days=21 replicates=5 people=none adult=true organisms="epipremnum-aureum, mentha-spicata" control="một mẩu không có mắt, cắt cùng lúc và giữ trong cốc nước riêng ở cùng một chỗ"}
 *Câu hỏi.* Một đoạn cắt mất bao nhiêu ngày để mọc rễ đầu tiên? Một mẩu có mắt mọc rễ sớm hơn một mẩu không có mắt không?
 
 *Dự đoán của bạn.* Viết ngày mà bạn chờ đợi sẽ thấy rễ đầu tiên, và mẩu nào bạn nghĩ sẽ mọc rễ trước, kèm một lý do.

@@ -1,7 +1,7 @@
 ---
 title: Cùng bốn phần đó, ở khắp nơi
 source: content/C1-cell-biology/12-how-cells-talk/05-across-signals.md
-source_hash: 48687a2d
+source_hash: 8146d434
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Hãy lấy bốn phần của @sec:a-fright-reaches-the-heart, phân tử tín hiệu, thụ thể, trạm tiếp sức và đáp ứng, rồi đi cùng chúng qua khắp sự sống. @fig:c1-12-across-signals cho thấy các trạm dừng.
 
 ::: figure fig:c1-12-across-signals {fig=c1-12-across-signals width=1 alt="Năm bảng xếp thành hàng, mỗi bảng là một tế bào có cùng mẫu bốn phần được đánh dấu: phân tử tín hiệu, thụ thể trong da, trạm tiếp sức bên trong, đáp ứng. Bảng 1, một vi khuẩn bơi về phía thức ăn, với một thụ thể cảm nhận thức ăn và một trạm tiếp sức tới đuôi của nó. Bảng 2, một tế bào vị giác trong lưỡi gặp một phân tử đắng. Bảng 3, một tế bào que trong mắt, với ánh sáng là tín hiệu và một trạm tiếp sức protein G. Bảng 4, một tế bào gan gặp insulin tại một thụ thể gắn enzyme. Bảng 5, một tế bào cơ gặp phân tử của dây thần kinh tại một thụ thể kênh ion. Dưới mỗi bảng, đáp ứng được nêu tên."}
-Một kế hoạch, nhiều người đưa tin. Trong mọi trường hợp, một thụ thể trong da bắt một tín hiệu và khởi động một trạm tiếp sức tới một đáp ứng. Những người đưa tin và tốc độ thì khác nhau; bốn phần thì không. Không theo tỉ lệ.
+Một kế hoạch, nhiều người đưa tin. Trong mọi trường hợp, một thụ thể trong một màng bắt một tín hiệu và khởi động một trạm tiếp sức tới một đáp ứng. Những người đưa tin và tốc độ thì khác nhau; bốn phần thì không. Không theo tỉ lệ.
 :::
 
 Một vi khuẩn bơi về phía thức ăn. Các thụ thể trong da của nó cảm nhận phân tử thức ăn, một trạm tiếp sức gồm các protein bên trong mang tin tức tới động cơ quay đuôi của nó, và đáp ứng là bơi ngược lên theo vệt. Phân tử tín hiệu ở đây là chính thức ăn.

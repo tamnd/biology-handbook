@@ -1,7 +1,7 @@
 ---
 title: Khi chia đôi gặp trục trặc
 source: content/C1-cell-biology/14-halving-the-set/06-when-halving-goes-wrong.md
-source_hash: 9244ada1
+source_hash: 5b6a43c0
 translator: agent:vi-c1-14
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Giảm phân là một cỗ máy cẩn thận, nhưng nó không hoàn hảo. Việc khó nhất của nó là việc ở bước 3 của @mech:meiosis: kéo hai nhiễm sắc thể tương đồng của mỗi cặp về hai đầu đối nhau. Nếu một cặp không tách ra được, cả hai nhiễm sắc thể tương đồng đi về cùng một phía. Sự không tách ra này là sự không phân li. Giao tử nhận cả hai rốt cuộc có hai bản của nhiễm sắc thể đó, và giao tử kia không có cái nào. @fig:nondisjunction cho thấy nó.
 
 ::: figure fig:nondisjunction {fig=c1-14-nondisjunction width=0.8 alt="Hai cột. Cột bình thường: một cặp tách ra, một nhiễm sắc thể tương đồng về mỗi phía, và mỗi trong hai giao tử nhận một bản. Cột lỗi: cặp ở lại với nhau và cả hai nhiễm sắc thể tương đồng đi về một phía, nên một giao tử nhận hai bản và cái kia không nhận cái nào."}
-Sự không phân li trong giảm phân I. Một cặp không tách ra được, nên một giao tử nhận hai bản của nhiễm sắc thể và cái kia không nhận cái nào. Hãy so hai cột. Không theo tỷ lệ.
+Sự không phân li trong giảm phân I. Một cặp không tách ra được, nên một giao tử nhận hai bản của nhiễm sắc thể và cái kia không nhận cái nào. Hãy so hai cột. Không theo tỉ lệ.
 :::
 
 Bây giờ hãy theo điều xảy ra ở sự thụ tinh. Một giao tử bình thường mang một bản của mỗi nhiễm sắc thể. Nếu nó nối với một giao tử mang hai bản của nhiễm sắc thể 21, đứa con khởi đầu với ba bản của nhiễm sắc thể 21 thay cho cặp thường lệ. Ba bản của một nhiễm sắc thể là một thể ba, và ba bản của nhiễm sắc thể 21 là thể ba 21, nguyên nhân của hội chứng Down. @fig:karyotype-21 cho thấy karyotype.
@@ -18,7 +18,7 @@ Bây giờ hãy theo điều xảy ra ở sự thụ tinh. Một giao tử bình
 Một karyotype với thể ba 21: ba bản của nhiễm sắc thể 21 thay cho hai, được khoanh tròn. Mọi nhiễm sắc thể khác là một cặp bình thường. Hãy so với karyotype bình thường ở @fig:karyotype.
 :::
 
-Vì sao nhiễm sắc thể 21? Một bản thừa của bất kỳ nhiễm sắc thể nào đều làm xáo trộn sự cân bằng của tế bào, vì liều của mọi gene trên nó được nâng lên một nửa. Với phần lớn nhiễm sắc thể điều này là quá nhiều, và phôi không sống được tới lúc sinh. Nhiễm sắc thể 21 là nhiễm sắc thể người nhỏ nhất và mang ít gene nhất, nên một bản thứ ba là một trong số ít mà một phôi có thể sống cùng, dù không phải không có hại. Đây là vì sao thể ba 21 là thể ba thường gặp nhất ở lúc sinh.
+Vì sao nhiễm sắc thể 21? Một bản thừa của bất kỳ nhiễm sắc thể nào đều làm xáo trộn sự cân bằng của tế bào, vì liều của mọi gene trên nó được nâng lên một nửa. Với phần lớn nhiễm sắc thể điều này là quá nhiều, và phôi không sống được tới lúc sinh. Nhiễm sắc thể 21 là nhiễm sắc thể người ngắn nhất và, không kể Y, mang ít gene mã hoá protein nhất, nên một bản thứ ba là một trong số ít mà một phôi có thể sống cùng, dù không phải không có hại. Đây là vì sao thể ba 21 là thể ba thường gặp nhất ở lúc sinh.
 
 ::: evidence ev:where-extra (Nhiễm sắc thể thừa đến từ đâu)
 *Câu hỏi.* Trong thể ba 21, cha mẹ nào và lần phân chia nào cho nhiễm sắc thể 21 thừa, và điều gì làm tăng nguy cơ?
@@ -45,7 +45,7 @@ Thể ba 21 phổ biến ra sao? Nó có thể được đếm từ các hồ s�
 
 *Kết quả.* Họ tìm thấy hội chứng Down trong khoảng \num{down-syndrome-prevalence} số ca sinh sống, tức là khoảng một ca sinh trên 707.
 
-*Loại trừ.* Con số này đúng cho các ca sinh sống, nên nó không đại diện cho tỷ lệ ở lúc thụ thai. Tỷ lệ đó cao hơn, vì nhiều thai bị ảnh hưởng không tới được lúc sinh.
+*Loại trừ.* Con số này đúng cho các ca sinh sống, nên nó không đại diện cho tỉ lệ ở lúc thụ thai. Tỉ lệ đó cao hơn, vì nhiều thai bị ảnh hưởng không tới được lúc sinh.
 
 *Còn bỏ ngỏ.* Con số chính xác phụ thuộc vào dân số và vào bao nhiêu thai được sàng lọc, và nó tăng theo tuổi của người mẹ.
 :::

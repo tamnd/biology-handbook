@@ -9,7 +9,7 @@ reviewed_by: ""
 Giảm phân là một sự kiện, nhưng tầm với của nó trải từ một sợi DNA đứt đơn lẻ tới cả một loài. @fig:variation-line theo các bước.
 
 ::: figure fig:variation-line {fig=c1-14-variation-line width=1 alt="Năm điểm dừng trên một đường từ nhỏ tới lớn. Thứ nhất, một sợi DNA bị cắt và nối lại. Thứ hai, một nhiễm sắc thể đơn vẽ như một tấm chắp vá hai màu. Thứ ba, một giao tử mang một hỗn hợp nhiễm sắc thể mới. Thứ tư, một nhóm con cái đều khác nhau. Thứ năm, một quần thể với một dải các dạng, và một mũi tên đánh dấu chọn lọc tác động lên dải đó."}
-Từ một sợi bị cắt tới một quần thể. Mỗi điểm dừng là điểm trước nó, nhìn ở một thang bậc cao hơn. Không theo tỷ lệ.
+Từ một sợi bị cắt tới một quần thể. Mỗi điểm dừng là điểm trước nó, nhìn ở một thang bậc cao hơn. Không theo tỉ lệ.
 :::
 
 Ở thang bậc nhỏ nhất, trao đổi chéo là một hành vi hóa học: một sợi DNA đứt ra và nối vào một sợi tương ứng trên nhiễm sắc thể tương đồng. Lên một thang bậc, hành vi đó biến cả một nhiễm sắc thể thành một tấm chắp vá của hai cha mẹ. Lên nữa, phân li độc lập chia các nhiễm sắc thể chắp vá này vào một giao tử, nên giao tử mang một hỗn hợp chưa từng tồn tại trước đó. Ở thang bậc của một gia đình, đây là vì sao con cái của cùng cha mẹ khác nhau, dù mỗi đứa con nhận một nửa của mỗi cha mẹ.

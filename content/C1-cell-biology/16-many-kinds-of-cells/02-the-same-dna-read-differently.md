@@ -17,7 +17,7 @@ The cleanest test is to take the nucleus of a specialised cell and ask it to bui
 
 *Observation.* There is no way to read a nucleus and list its genes directly. So the test is what the nucleus can build. A full new animal is the strongest proof that the whole set is there.
 
-*Result.* Some of these eggs grew into normal, feeding tadpoles, and a few became adult frogs. A gut cell's nucleus, placed in an egg, could run the whole of development again [@gurdon1962].
+*Result.* Out of 726 such eggs, 10 grew into normal, feeding tadpoles [@gurdon1962]. Some of the animals from such transfers later became adult frogs, male and female, that could breed [@gurdon1966]. A gut cell's nucleus, placed in an egg, could run the whole of development again.
 
 *Rules out.* It rules out the first way of @fig:c1-16-two-ways-to-differ: a specialised gut cell has not thrown its other genes away. It still holds the genes for every kind of cell in the frog.
 

@@ -9,7 +9,7 @@ reviewed_by: ""
 Lấy một ý tưởng, "tế bào chạy trên một đồng tiền được tiêu và kiếm lại", và đi với nó từ một phân tử đơn tới cả hành tinh. @fig:c1-09-across-scales cho thấy các chặng.
 
 ::: figure fig:c1-09-across-scales {fig=c1-09-across-scales width=1 alt="Bốn chặng trên một hàng kích thước, từ trái sang phải. Một phân tử ATP với ba phosphate của nó. Một ty thể với màng trong gấp nếp của nó. Cả một cơ thể người với một mũi tên ghi 65 kilogam một ngày. Trái Đất với một chiếc lá xanh và ánh nắng, ghi 450 gigatonne carbon thực vật. Một mũi tên ánh nắng mảnh đi vào ở bên phải và một vòng carbon chạy bên dưới tất cả các chặng."}
-Từ một phân tử tới hành tinh. Ở mọi thang bậc cùng một vòng quay: ánh sáng dựng đường, đường bị đốt lấy ATP, và ATP trả cho việc của sự sống. Không theo tỷ lệ.
+Từ một phân tử tới hành tinh. Ở mọi thang bậc cùng một vòng quay: ánh sáng dựng đường, đường bị đốt lấy ATP, và ATP trả cho việc của sự sống. Không theo tỉ lệ.
 :::
 
 Ở thang bậc nhỏ nhất là một phân tử ATP, được tiêu trong một phần nhỏ của một giây và được tạo lại nhanh y như vậy. Lên một bậc là ty thể, một trạm cỡ bằng một vi khuẩn tạo ATP cho một tế bào. Lên nữa là cả cơ thể bạn, với khoảng 30 nghìn tỉ tế bào của nó, luân chuyển khoảng \qty{65}{kg} ATP trong một ngày [@rich2003]. Con số lớn chỉ vì đồng tiền di chuyển nhanh đến thế, chứ không phải vì cơ thể giữ nhiều ATP.

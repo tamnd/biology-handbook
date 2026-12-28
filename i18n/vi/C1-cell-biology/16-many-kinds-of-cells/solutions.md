@@ -22,7 +22,7 @@ Chúng giữ cùng những gene, vì cả hai đều đến từ một trứng �
 :::
 
 ::: answer chk:c1-16-count-types
-Người đó đã lẫn hai phép đếm khác nhau. 37 ngàn tỷ là số tế bào. Khoảng 200 là số loại. Phần lớn trong 37 ngàn tỷ tế bào là bản sao của một vài loại phổ biến, trên hết là hồng cầu, nên một loại không hiếm chỉ vì có ít loại.
+Người đó đã lẫn hai phép đếm khác nhau. 37 ngàn tỉ là số tế bào. Khoảng 200 là số loại. Phần lớn trong 37 ngàn tỉ tế bào là bản sao của một vài loại phổ biến, trên hết là hồng cầu, nên một loại không hiếm chỉ vì có ít loại.
 :::
 
 ::: answer chk:c1-16-gurdon-control
@@ -153,12 +153,12 @@ $2pN_0$, $(2p)^2N_0$, $(2p)^kN_0$; ổn định, lớn lên, chết dần; cái 
 :::
 
 ::: answer exr:amplify-steps
-4.096 tế bào trưởng thành; khoảng 4.000 một ngày; một gốc chậm giữ cho DNA an toàn và kho dự trữ đầy.
+4 096 tế bào trưởng thành; khoảng 4 000 một ngày; một gốc chậm giữ cho DNA an toàn và kho dự trữ đầy.
 :::
 
 ::: solution exr:amplify-steps
 1. Mười hai lần gấp đôi cho $2^{12} = 4096$ tế bào trưởng thành từ một tế bào con đã gắn.
-2. Một khi một tế bào con mới khởi hành mỗi ngày và mỗi tế bào mất 12 ngày, một lứa mới khoảng 4.096 tế bào trưởng thành mỗi ngày. Vậy sản lượng là khoảng 4.000 tế bào trưởng thành một ngày cho mỗi tế bào con gửi đi hằng ngày.
+2. Một khi một tế bào con mới khởi hành mỗi ngày và mỗi tế bào mất 12 ngày, một lứa mới khoảng 4 096 tế bào trưởng thành mỗi ngày. Vậy sản lượng là khoảng 4 000 tế bào trưởng thành một ngày cho mỗi tế bào con gửi đi hằng ngày.
 3. Một tế bào gốc phân chia nhanh sẽ làm mòn kho dự trữ của nó và sẽ sao chép DNA của nó thường, điều này làm tăng rủi ro một lỗi lâu bền truyền cho cả dòng (Chương 15). Một gốc chậm với các tế bào con nhanh cho một kho dự trữ suốt đời và một sản lượng cao cùng một lúc.
 :::
 
@@ -189,7 +189,7 @@ Thứ nhất, mỗi lần phân chia mang một rủi ro nhỏ về một lỗi 
 :::
 
 ::: hint exr:lifetime
-Dùng số lần phân chia mỗi năm của bạn từ @exr:per-year. Nhân với số năm của đời. Rồi so sánh tỷ lệ giữa chuột và người cho nhịp mỗi năm với tỷ lệ cho số trong một đời.
+Dùng số lần phân chia mỗi năm của bạn từ @exr:per-year. Nhân với số năm của đời. Rồi so sánh tỉ lệ giữa chuột và người cho nhịp mỗi năm với tỉ lệ cho số trong một đời.
 :::
 
 ::: answer exr:lifetime

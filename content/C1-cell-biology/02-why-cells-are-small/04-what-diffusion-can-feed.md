@@ -46,7 +46,7 @@ Did you expect that? The cell could be 27 times as wide before the oxygen in the
 A lump of such cells does meet the limit. The same researchers grew the cells as balls of tissue and looked where oxygen reached, as in @fig:spheroid. A ball with a radius of up to \qty{233}{\micro m} had oxygen to its centre, with an uncertainty of 22. Larger balls had a dead core [@grimes2014]. Our model gives 190. The two numbers do not answer the same question: we asked how much reaches a skin, and they asked how far oxygen goes into tissue. But both come from the same contest, and both say about \qty{0.2}{mm}.
 
 ::: figure fig:spheroid {fig=c1-02-spheroid width=0.8 alt="Two balls of cells, cut through the middle, with a bar of 200 micrometres. The smaller ball, with a radius of 200 micrometres, is alive to the centre. The larger, with a radius of 400 micrometres, has a living rim and a dead core with a different pattern."}
-Balls of cancer cells, cut in half. Past a radius of about \qty{230}{\micro m} oxygen is used up before it reaches the middle. Drawn from the numbers in the paper; the single cells are not drawn.
+Balls of cancer cells, cut in half. Past a radius of about \qty{233}{\micro m} oxygen is used up before it reaches the middle. Drawn from the numbers in the paper; the single cells are not drawn.
 :::
 
 That is one reason why a body of many cells cannot live on diffusion and nothing else. In your body, blood brings oxygen close to almost each cell, so the last part of the way is short.

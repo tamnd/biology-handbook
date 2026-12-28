@@ -23,7 +23,7 @@ Bước chuyển từ một tế bào sớm còn trơn sang một tế bào có 
 ::: example ex:how-many-divisions (Từ một trứng đến bao nhiêu lần phân chia?)
 Một người đàn ông trưởng thành có khoảng \qty{3.6e13}{} tế bào [@hatton2023]. Nếu mỗi tế bào phân chia làm hai mỗi lần, có bao nhiêu vòng phân chia nằm giữa trứng và cơ thể đã lớn? Ta cần số $n$ với $2^n = \qty{3.6e13}{}$. Lấy logarit cơ số hai:
 $$ n = \log_2(\qty{3.6e13}{}) = \frac{\ln(3.6\times10^{13})}{\ln 2} \approx 45. $$
-Vậy khoảng 45 lần gấp đôi là đủ, nếu không tế bào nào từng chết. Đó là một số nhỏ cho một cơ thể lớn đến vậy. Nó cũng giấu đi sự thật, vì các tế bào có chết và được thay suốt đời, và vì các lần gấp đôi không đồng bước. Điều rút ra vẫn đứng: vài chục lần phân chia biến một tế bào thành vài chục ngàn tỷ.
+Vậy khoảng 45 lần gấp đôi là đủ, nếu không tế bào nào từng chết. Đó là một số nhỏ cho một cơ thể lớn đến vậy. Nó cũng giấu đi sự thật, vì các tế bào có chết và được thay suốt đời, và vì các lần gấp đôi không đồng bước. Điều rút ra vẫn đứng: vài chục lần phân chia biến một tế bào thành vài chục ngàn tỉ.
 :::
 
 Câu đố nay đã sắc nét. Phân chia sao chép DNA nguyên vẹn (Chương 13), nên tế bào da và tế bào não giữ cùng những gene. Nếu các gene là như nhau, cái gì làm các tế bào khác nhau? @sec:the-same-dna-read-differently trả lời câu này. Lúc này, hãy nhớ hai sự việc của phần này. Một trứng tạo ra hàng trăm loại tế bào. Nó làm vậy bằng sự biệt hoá, từng tế bào một, khi cơ thể được dựng nên.
@@ -37,5 +37,5 @@ Một tế bào da và một bạch cầu nằm cạnh nhau trong một ngón ta
 :::
 
 ::: check chk:c1-16-count-types
-Một người đọc thấy rằng cơ thể có "37 ngàn tỷ tế bào và 200 loại" và nói hai số này gần nhau, nên hầu hết các loại đều hiếm. Người đó đã nhầm lẫn điều gì? Nói mỗi số đếm cái gì.
+Một người đọc thấy rằng cơ thể có "37 ngàn tỉ tế bào và 200 loại" và nói hai số này gần nhau, nên hầu hết các loại đều hiếm. Người đó đã nhầm lẫn điều gì? Nói mỗi số đếm cái gì.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Tự mình quan sát
 source: content/C1-cell-biology/10-skeleton-and-motors/06-skeleton-and-motors-lab.md
-source_hash: 52db7699
+source_hash: 24ea1e68
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Dòng chảy mô phỏng trong một tế bào cây rong. Các đĩa đi vòng q
 | Lá ấm, trong ánh sáng | 4,1 | 3,6 | 4,8 | 3,9 | 4,2 | 4,1 | 0,4 |
 | Lá tối hoặc chết | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 | 0,0 | 0,1 |
 
-Bây giờ hãy đọc con số của bạn đối chiếu với chương này. Đĩa chuyển động theo một đường thẳng với tốc độ đều đặn, không theo con đường ngoằn ngoèo của một bước đi ngẫu nhiên. Nó được mang đi, chứ không lang thang. Và tốc độ, vài micrômét mỗi giây, gần với tốc độ của một *kinesin* đơn lẻ dọc theo đường ray của nó, khoảng \qty{1}{\micro m/s} [@maday2014]. Đó không phải tình cờ: cùng một loại động cơ, *myosin* đi trên *actin*, điều khiển dòng chảy mà bạn đang quan sát. Bạn đang nhìn thấy, qua một chiếc điện thoại, tổng của hàng triệu bước \qty{8}{nm}.
+Bây giờ hãy đọc con số của bạn đối chiếu với chương này. Đĩa chuyển động theo một đường thẳng với tốc độ đều đặn, không theo con đường ngoằn ngoèo của một bước đi ngẫu nhiên. Nó được mang đi, chứ không lang thang. Và tốc độ, vài micrômét mỗi giây, gần với tốc độ của một *kinesin* đơn lẻ dọc theo đường ray của nó, khoảng \qty{1}{\micro m/s} [@maday2014]. Động cơ ở đây là một loại khác: *myosin*, đi trên *actin*, điều khiển dòng chảy mà bạn đang quan sát. Nhưng nó cũng là một động cơ bước. Bạn đang nhìn thấy, qua một chiếc điện thoại, tổng của hàng triệu bước, mỗi bước dài vài nanômét.
 
 ::: check chk:c1-10-straight-line
 Trong đồ thị của @fig:c1-10-lab-streaming quãng đường tăng theo một đường thẳng với thời gian. Vì sao điều này cho thấy đĩa được một dòng chảy mang đi chứ không phải lang thang ngẫu nhiên? Đồ thị cho một bước đi ngẫu nhiên trông sẽ ra sao?

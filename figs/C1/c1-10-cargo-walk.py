@@ -15,7 +15,7 @@ CODE = "C1"
 @figure("c1-10-cargo-walk", size=(4.25, 2.5),
         alt="A wide cell with microtubule rails running from near the central nucleus out to the edge. On one rail a "
             "motor drags a round sac in a straight smooth line towards the edge. Beside it a free small molecule has "
-            "a short crooked path that doubles back and makes little progress. A 5 micrometre scale bar.")
+            "a crooked path that doubles back and keeps no direction. A 5 micrometre scale bar.")
 def cargo_walk(c):
     inches(c, 4.25, 2.5)
     s, mid = 0.105, (1.72, 1.3)            # inches for one micrometre

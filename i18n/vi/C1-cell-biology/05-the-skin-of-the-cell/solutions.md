@@ -18,7 +18,7 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:c1-05-salt-or-oil
-Muối tan còn dầu thì không. Dầu là chất kị nước: một chuỗi carbon và hydro không mang điện, nên nước bám lấy chính nó thay vì nhường chỗ cho dầu.
+Muối tan còn dầu thì không. Dầu là chất kị nước: một chuỗi carbon và hydrogen không mang điện, nên nước bám lấy chính nó thay vì nhường chỗ cho dầu.
 :::
 
 ::: answer chk:c1-05-soap-cleans

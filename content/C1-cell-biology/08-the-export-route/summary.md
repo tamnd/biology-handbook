@@ -11,7 +11,7 @@ title: Summary
 - A grain waits near the membrane and empties into the blood by exocytosis only when blood sugar rises. This is regulated secretion. A steady stream with no store and no signal is constitutive secretion (@cmp:two-secretions, @mech:insulin-journey).
 - Going out is the default. A lysosome enzyme is turned off the road by a mannose-6-phosphate tag, read by a receptor at the trans Golgi apparatus. Mouse cells with no reader send 85 percent or more of these enzymes out instead (@ev:sorting).
 - In I-cell disease the tag is never written, so lysosome enzymes are sent out of the cell and the lysosomes are starved of them. A fault in the address, not in the worker, causes the illness (@case:i-cell, @cmp:three-fates).
-- A public atlas lets you look up where a real protein lives, and the proteins found along the export route are the ones that carry a signal sequence (@lab:protein-places).
+- A public atlas lets you look up where a real protein lives, and nearly all the proteins found along the export route carry a signal sequence (@lab:protein-places).
 
 @fig:c1-08-summary-route puts the chapter on one line.
 

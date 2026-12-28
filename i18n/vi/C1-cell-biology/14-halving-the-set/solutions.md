@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/C1-cell-biology/14-halving-the-set/solutions.md
-source_hash: 298d251d
+source_hash: 5dcb5f53
 translator: agent:vi-c1-14
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Phân li độc lập, vốn chọn thành viên nào đó của mỗi cặp cho
 :::
 
 ::: answer chk:why-chr21
-Một nhiễm sắc thể thừa nâng liều của mọi gene trên nó lên một nửa. Một nhiễm sắc thể lớn mang nhiều gene, nên một bản thứ ba làm nhiều liều lệch đi cùng lúc, và phôi không sống được. Nhiễm sắc thể 21 là nhỏ nhất và mang ít gene nhất, nên một bản thứ ba là một trong số ít mà một phôi có thể sống cùng.
+Một nhiễm sắc thể thừa nâng liều của mọi gene trên nó lên một nửa. Một nhiễm sắc thể lớn mang nhiều gene, nên một bản thứ ba làm nhiều liều lệch đi cùng lúc, và phôi không sống được. Nhiễm sắc thể 21 là ngắn nhất và, không kể Y, mang ít gene mã hoá protein nhất, nên một bản thứ ba là một trong số ít mà một phôi có thể sống cùng.
 :::
 
 ::: answer chk:ten-throws
@@ -175,7 +175,7 @@ Khoảng 42 lần; các trứng già và đã chờ giữa chừng giảm phân;
 ::: solution exr:mother-age
 1. Từ 1 trên 1,250 tới 1 trên 30 là một sự tăng với hệ số khoảng $1250/30 \approx 42$.
 2. Các tế bào trứng của một người phụ nữ bắt đầu giảm phân trước khi bà sinh ra và tạm dừng giữa chừng giảm phân I nhiều năm. Người phụ nữ càng lớn tuổi, các trứng của bà càng giữ các cặp của chúng với nhau lâu hơn, và cỗ máy giữ chúng yếu đi theo thời gian, nên các cặp tách ra sai thường xuyên hơn. Tinh trùng được tạo mới suốt đời, nên chúng không già theo cách này.
-3. Con số đơn là trung bình trên tất cả các người mẹ trong các hồ sơ, ở mọi tuổi, gộp lại với nhau. Nó có ích như một tỷ lệ của quần thể, nhưng nguy cơ của bất kỳ một người phụ nữ nào phụ thuộc mạnh vào tuổi của bà.
+3. Con số đơn là trung bình trên tất cả các người mẹ trong các hồ sơ, ở mọi tuổi, gộp lại với nhau. Nó có ích như một tỉ lệ của quần thể, nhưng nguy cơ của bất kỳ một người phụ nữ nào phụ thuộc mạnh vào tuổi của bà.
 :::
 
 ::: answer exr:mitosis-meiosis-table

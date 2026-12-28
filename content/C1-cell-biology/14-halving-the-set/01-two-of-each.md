@@ -5,7 +5,7 @@ title: Two of each
 Take one of your body cells and stain its chromosomes while it divides. You see 46 short rods. Cut them out of the picture and sort them by size and by the pattern of their bands, and they fall into 23 pairs. The two rods of a pair are the same length, carry the same genes in the same order, and meet at the same point. This sorted picture is a [karyotype]{.idx}, and @fig:karyotype shows one.
 
 ::: figure fig:karyotype {fig=c1-14-karyotype width=0.85 alt="Forty-six human chromosomes sorted into 23 numbered pairs by size. The two members of each pair have the same length and the same pattern of bands. The last pair, the sex chromosomes, is a large X beside a small Y."}
-A human karyotype. The chromosomes are sorted into 23 pairs and numbered from the longest to the shortest. The two members of each pair match. The last pair are the sex chromosomes: two X in most women, an X and a Y in most men.
+A human karyotype. The chromosomes are sorted into 23 pairs and numbered, nearly in order from the longest to the shortest. The two members of each pair match. The last pair are the sex chromosomes: two X in most women, an X and a Y in most men.
 :::
 
 The two rods of a pair are homologous chromosomes. You have two of each because one came from your mother and one from your father. They are not copies of each other. They carry the same genes in the same places, but often a different version of a gene: your mother's chromosome 9 may carry the blood group A and your father's the blood group O. This is the heart of the chapter, so we give it a box.

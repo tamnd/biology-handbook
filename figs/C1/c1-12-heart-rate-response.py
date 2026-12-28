@@ -1,6 +1,6 @@
 """C1, Chapter 12, fig:heart-rate-response. The heart rate after a step increase in the sympathetic signal, after
 ev:heart-rate-timing. Each curve waits a short delay, then rises like a first-order process to a plateau. The strong
-signal has the shorter delay and the faster rise. The delay and the time constant are the fitted numbers of
+signal climbs higher; the weak one starts and settles a little sooner, at a lower level. The delay and the time constant are the fitted numbers of
 mokrane1998; the heart-rate axis is in arbitrary units. A drawing of our own, not to scale on the rate axis."""
 
 import numpy as np
@@ -31,7 +31,8 @@ def rise(delay, tau, level):
 @figure("c1-12-heart-rate-response", size=(4.24, 2.7), alt="A graph of heart rate in arbitrary units against time from 0 to 20 seconds. A step arrow at time zero "
             "marks the start of stimulation. Two curves each stay flat for a short delay, then rise like one minus "
             "an exponential to a plateau. The strong curve has a delay of 0.7 seconds and a time constant of 2.1 "
-            "seconds, marked on the graph; the weak curve rises more slowly.")
+            "seconds, marked on the graph; the weak curve starts to rise a little "
+            "earlier and levels off sooner, at a lower rate.")
 def heart_rate_response(c):
     f = plot_in(c, 4.24, 2.7, (0, 20), (0, 6), "time (s)", "heart rate", xticks=[0, 5, 10, 15, 20], yticks=[])
     c.arrow(f(0.0, 0.05), f(0.0, 0.92), color="accent", width=1.4)

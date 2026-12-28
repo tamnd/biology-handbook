@@ -54,5 +54,5 @@ Gấp sách và trả lời trên giấy. Ba câu cuối trở lại các chươ
 7. Tái lập trình đổi cái gì trong một tế bào, và để cái gì giữ nguyên?
 8. Một tế bào tuyến tạo một hormone để gửi ra ngoài cơ thể. Hormone đi theo con đường nào bên trong tế bào? (Chương 8.)
 9. Khi một tế bào phân chia thành hai, mỗi tế bào con nhận một bộ nhiễm sắc thể đầy đủ như thế nào? (Chương 13.)
-10. Cơ thể tạo khoảng 330 tỷ tế bào mới một ngày, phần lớn là tế bào máu. Chuyện gì xảy ra nếu một dòng tế bào cứ phân chia và không dừng? (Chương 15.)
+10. Cơ thể tạo khoảng 330 tỉ tế bào mới một ngày, phần lớn là tế bào máu. Chuyện gì xảy ra nếu một dòng tế bào cứ phân chia và không dừng? (Chương 15.)
 :::

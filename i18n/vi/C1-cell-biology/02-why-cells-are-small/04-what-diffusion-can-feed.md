@@ -1,7 +1,7 @@
 ---
 title: Khuếch tán có thể nuôi được gì
 source: content/C1-cell-biology/02-why-cells-are-small/04-what-diffusion-can-feed.md
-source_hash: 84970191
+source_hash: 9ef95cd2
 translator: agent:vi-c1-02
 reviewed_by: ""
 ---

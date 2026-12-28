@@ -4,9 +4,9 @@ title: A fright reaches the heart
 
 Follow the fright of the first page, step by step, and name each part as it comes. @fig:c1-12-fight-or-flight shows the body, and @fig:c1-12-four-parts shows the four parts at one cell.
 
-A bang reaches your brain. In well under a second the brain sends a nerve signal down to the adrenal glands, two small caps on the kidneys. The gland answers by releasing adrenaline into the blood. Adrenaline is a small molecule, lighter than a sugar, with the formula C9H13NO3 and a mass of \qty{183}{g/mol} [@pubchem]. The blood takes it everywhere within one or two heartbeats. It reaches the heart, the liver, the lungs, the gut and the muscles at almost the same time. This is why a fright changes the whole body at once, and not one organ after another.
+A bang reaches your brain. In well under a second the brain sends nerve signals straight to the heart and down to the adrenal glands, two small caps on the kidneys. The gland answers by releasing adrenaline into the blood. Adrenaline is a small molecule, lighter than a sugar, with the formula C9H13NO3 and a mass of \qty{183}{g/mol} [@pubchem]. The heart pumps about all the blood of the body round once a minute at rest, and faster in a fright, so the blood takes the molecule everywhere in less than a minute. It reaches the heart, the liver, the lungs, the gut and the muscles. This is why a fright changes the whole body at once, and not one organ after another.
 
-::: figure fig:c1-12-fight-or-flight {fig=c1-12-fight-or-flight width=0.9 alt="An outline of a person. An arrow from the brain goes down to a small gland on top of the kidney. From the gland, dots spread through the blood vessels to five places: the heart beats faster, the liver releases sugar into the blood, the small airways of the lungs widen, the gut slows and loses blood, the leg muscles gain blood. A clock beside the figure reads about one second."}
+::: figure fig:c1-12-fight-or-flight {fig=c1-12-fight-or-flight width=0.9 alt="An outline of a person. An arrow from the brain goes down to a small gland on top of the kidney. From the gland, dots spread through the blood vessels to five places: the heart beats faster, the liver releases sugar into the blood, the small airways of the lungs widen, the gut slows and loses blood, the leg muscles gain blood. A clock beside the figure reads under one minute."}
 One molecule, adrenaline, carries one order to many organs: get ready to run or fight. The same molecule means "beat faster" to the heart and "open" to the airways. Each organ answers in its own way, because each has its own machinery inside.
 :::
 
@@ -16,7 +16,7 @@ Adrenaline here is the **signal molecule**: a molecule that one cell sends to ch
 
 A signal molecule carries no energy worth the name, and no plan. Adrenaline does not push the heart. It is a key, not a hand. All its power comes from the lock that it fits, the receptor, and from what the cell has wired behind that lock. The same key opens different doors in different cells. This is the first surprise of cell signals, and @sec:across-signals returns to it: the message is not in the molecule but in the receiver.
 
-Why does the gland use a molecule in the blood at all, and not a nerve straight to the heart? Because one squirt into the blood reaches millions of cells in every organ at once, with no wire to each. A hormone is a broadcast. The cost is speed and aim: the blood takes a second or two, and every cell with the right receptor hears the call.
+Why use a molecule in the blood at all, when a nerve runs straight to the heart? Because one squirt into the blood reaches millions of cells in every organ at once, with no wire to each. A hormone is a broadcast. The cost is speed and aim: the blood needs many seconds where the nerve needs one, and every cell with the right receptor hears the call.
 
 ## The four parts of a signal
 
@@ -57,8 +57,8 @@ A heartbeat comes about once a second. For adrenaline to change the next beat, t
 
 How fast is the real answer? The nerve-and-adrenaline control of the heart has been measured directly, and @fig:c1-12-heart-rate-response shows the shape of it.
 
-::: figure fig:c1-12-heart-rate-response {fig=c1-12-heart-rate-response width=0.8 alt="A graph with time in seconds across, from 0 to 20, and heart rate up. At time zero a step arrow marks the start of nerve stimulation. The heart rate stays flat for a short delay of under one second, then rises along a smooth curve and levels off after several seconds. Two curves are drawn, a faster-rising one marked strong stimulation and a slower one marked weak stimulation."}
-The heart rate after a step increase in the sympathetic signal, after @ev:heart-rate-timing. The rate waits for a short delay, then rises like a first-order process to a new level. Strong signals give a shorter delay and a faster rise.
+::: figure fig:c1-12-heart-rate-response {fig=c1-12-heart-rate-response width=0.8 alt="A graph with time in seconds across, from 0 to 20, and heart rate up. At time zero a step arrow marks the start of nerve stimulation. The heart rate stays flat for a short delay of under one second, then rises along a smooth curve and levels off after several seconds. Two curves are drawn. The one marked strong signal climbs higher and takes longer to level off. The one marked weak signal starts to rise a little earlier and levels off sooner, at a lower rate."}
+The heart rate after a step increase in the sympathetic signal, after @ev:heart-rate-timing. The rate waits for a short delay, then rises like a first-order process to a new level. A strong signal gives a higher level, but the heart takes longer to reach it. The heights are not to scale.
 :::
 
 ::: evidence ev:heart-rate-timing (How quickly does the heart answer the sympathetic signal?)
@@ -75,7 +75,7 @@ The heart rate after a step increase in the sympathetic signal, after @ev:heart-
 *Open.* This is the nerve acting directly on the pacemaker. Adrenaline that travels in the blood from the gland adds a second, slower push on the same receptors. The study is in one species under anaesthesia.
 :::
 
-So the fright does reach the heart in about a second, as the first page claimed. The direct nerve signal and the adrenaline in the blood act on the same beta-receptors and the same relay. The rest of the chapter opens that relay. Keep the four parts in mind, because every section is about one of them.
+So the fright does reach the heart within a second or two, as the first page claimed. That first push comes from the nerve. The adrenaline in the blood comes later and acts on the same beta-receptors and the same relay. The rest of the chapter opens that relay. Keep the four parts in mind, because every section is about one of them.
 
 ::: check chk:c1-12-name-the-parts
 A bitter taste on your tongue makes you pull a face. Name the four parts of this signal as far as you can guess them: what is the signal molecule, where is the receptor, what might the response be? You are not expected to know the relay yet.

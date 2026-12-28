@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- Each new cell must get a full set of chromosomes. A human cell has 46 chromosomes [@tjio1956], holding \qty{3.055e9}{} base pairs of DNA [@nurk2022]. A cell cannot share these out by splitting; it must first copy the whole set, then give one copy to each new cell (@sec:a-full-set-for-each).
+- Each new cell must get a full set of chromosomes. A human body cell has 46 chromosomes [@tjio1956], two sets of \qty{3.055e9}{} base pairs of DNA [@nurk2022]. A cell cannot share these out by splitting; it must first copy the whole set, then give one copy to each new cell (@sec:a-full-set-for-each).
 - After copying, each chromosome is two sister chromatids joined at the centromere. The count stays 46, because a chromosome is counted by its centromere, but the DNA has doubled (@ex:count-after-copying).
 - The cell cycle is a loop of four phases: G1, S, G2 and M. The DNA is copied only in S. G1, S and G2 are interphase, the growing time. A fast human cell, HeLa, goes round in about \qty{24}{h}, of which only about \qty{1}{h} is mitosis [@milo2015] (@sec:the-cell-cycle).
 - Mitosis shares the copied chromosomes into two equal sets in five stages: prophase, prometaphase, metaphase, anaphase, telophase (@mech:mitosis).

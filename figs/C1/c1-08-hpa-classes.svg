@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.9pt" height="248.47pt" viewBox="0 0 352.9 248.47">
 <!-- figure c1-08-hpa-classes from figs/C1/c1-08-hpa-classes.py, function hpa_classes; fig:c1-08-hpa-classes -->
-<metadata id="m3-figure">{"name": "c1-08-hpa-classes", "source": "figs/C1/c1-08-hpa-classes.py", "function": "hpa_classes", "labels": ["fig:c1-08-hpa-classes"], "sha256": "d9e5b86cb295a2500cf88018313386eb7b4acec85bb8a2b1fb02197a2aaa2707", "alt": "A grid with one row for each of nine genes and one column for each place a protein can sit: the endoplasmic reticulum, the Golgi apparatus, the lysosome, the membrane, outside the cell, and the cytosol. Each column carries a small icon of its place. A filled dot marks where the atlas puts each protein, and a last column ticks the proteins that carry a signal sequence. A dashed line parts the proteins on the route, which carry the signal, from the cytosol and skeleton proteins below, which do not."}</metadata>
+<metadata id="m3-figure">{"name": "c1-08-hpa-classes", "source": "figs/C1/c1-08-hpa-classes.py", "function": "hpa_classes", "labels": ["fig:c1-08-hpa-classes"], "sha256": "e95734450047a07ef94da3221c8a7cc25984dcf1e38d692738029c96036f8d2d", "alt": "A grid with one row for each of nine genes and one column for each place a protein can sit: the endoplasmic reticulum, the Golgi apparatus, the lysosome, the membrane, outside the cell, and the cytosol. Each column carries a small icon of its place. A filled dot marks where the atlas puts each protein, and a last column has a tick for a protein with a signal sequence and a dash for one without. A dashed line parts the six proteins on the route from the three proteins of the cytosol and skeleton below. All on the route have a tick but GOLGA2; the three below have a dash."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -132,15 +132,12 @@
 <path clip-rule="nonzero" d="M 295 77 L 350.49 77 L 350.49 130 L 295 130 Z M 295 77 "/>
 </clipPath>
 <clipPath id="clip-3">
-<path clip-rule="nonzero" d="M 295 93 L 350.49 93 L 350.49 147 L 295 147 Z M 295 93 "/>
-</clipPath>
-<clipPath id="clip-4">
 <path clip-rule="nonzero" d="M 295 110 L 350.49 110 L 350.49 164 L 295 164 Z M 295 110 "/>
 </clipPath>
-<clipPath id="clip-5">
+<clipPath id="clip-4">
 <path clip-rule="nonzero" d="M 295 127 L 350.49 127 L 350.49 181 L 295 181 Z M 295 127 "/>
 </clipPath>
-<clipPath id="clip-6">
+<clipPath id="clip-5">
 <path clip-rule="nonzero" d="M 2.31 166 L 345 166 L 345 167 L 2.31 167 Z M 2.31 166 "/>
 </clipPath>
 </defs>
@@ -174,17 +171,15 @@
 </g>
 <path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 56.16 -118.43 L 346.31 -118.43 " transform="matrix(0.998, 0, 0, -0.998, -1.42, 2.551)"/>
 <path fill="#a1381b" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 121.81 -118.43 C 121.81 -115.97 119.82 -113.98 117.36 -113.98 C 114.9 -113.98 112.91 -115.97 112.91 -118.43 C 112.91 -120.89 114.9 -122.88 117.36 -122.88 C 119.82 -122.88 121.81 -120.89 121.81 -118.43 Z M 121.81 -118.43 " transform="matrix(0.998, 0, 0, -0.998, -1.42, 2.551)"/>
-<g clip-path="url(#clip-3)">
-<path fill="none" stroke-width="1.594" stroke="#b0407f" stroke-miterlimit="10" d="M 320.4 -118.43 L 323.64 -122.03 L 330.13 -114.13 " transform="matrix(0.998, 0, 0, -0.998, -1.42, 2.551)"/>
-</g>
+<path fill="none" stroke-width="1.196" stroke="#6b7280" stroke-miterlimit="10" d="M 321.11 -118.43 L 328.31 -118.43 " transform="matrix(0.998, 0, 0, -0.998, -1.42, 2.551)"/>
 <path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 56.16 -135.35 L 346.31 -135.35 " transform="matrix(0.998, 0, 0, -0.998, -1.42, 2.551)"/>
 <path fill="#a1381b" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 161.41 -135.35 C 161.41 -132.9 159.42 -130.91 156.96 -130.91 C 154.5 -130.91 152.51 -132.9 152.51 -135.35 C 152.51 -137.81 154.5 -139.81 156.96 -139.81 C 159.42 -139.81 161.41 -137.81 161.41 -135.35 Z M 161.41 -135.35 " transform="matrix(0.998, 0, 0, -0.998, -1.42, 2.551)"/>
-<g clip-path="url(#clip-4)">
+<g clip-path="url(#clip-3)">
 <path fill="none" stroke-width="1.594" stroke="#b0407f" stroke-miterlimit="10" d="M 320.4 -135.35 L 323.64 -138.96 L 330.13 -131.05 " transform="matrix(0.998, 0, 0, -0.998, -1.42, 2.551)"/>
 </g>
 <path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 56.16 -152.28 L 346.31 -152.28 " transform="matrix(0.998, 0, 0, -0.998, -1.42, 2.551)"/>
 <path fill="#a1381b" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 161.41 -152.28 C 161.41 -149.82 159.42 -147.83 156.96 -147.83 C 154.5 -147.83 152.51 -149.82 152.51 -152.28 C 152.51 -154.74 154.5 -156.73 156.96 -156.73 C 159.42 -156.73 161.41 -154.74 161.41 -152.28 Z M 161.41 -152.28 " transform="matrix(0.998, 0, 0, -0.998, -1.42, 2.551)"/>
-<g clip-path="url(#clip-5)">
+<g clip-path="url(#clip-4)">
 <path fill="none" stroke-width="1.594" stroke="#b0407f" stroke-miterlimit="10" d="M 320.4 -152.28 L 323.64 -155.88 L 330.13 -147.94 " transform="matrix(0.998, 0, 0, -0.998, -1.42, 2.551)"/>
 </g>
 <path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 56.16 -176.4 L 346.31 -176.4 " transform="matrix(0.998, 0, 0, -0.998, -1.42, 2.551)"/>
@@ -196,7 +191,7 @@
 <path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 56.16 -210.25 L 346.31 -210.25 " transform="matrix(0.998, 0, 0, -0.998, -1.42, 2.551)"/>
 <path fill="#a1381b" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 280.21 -210.25 C 280.21 -207.79 278.22 -205.8 275.76 -205.8 C 273.3 -205.8 271.31 -207.79 271.31 -210.25 C 271.31 -212.71 273.3 -214.7 275.76 -214.7 C 278.22 -214.7 280.21 -212.71 280.21 -210.25 Z M 280.21 -210.25 " transform="matrix(0.998, 0, 0, -0.998, -1.42, 2.551)"/>
 <path fill="none" stroke-width="1.196" stroke="#6b7280" stroke-miterlimit="10" d="M 321.11 -210.25 L 328.31 -210.25 " transform="matrix(0.998, 0, 0, -0.998, -1.42, 2.551)"/>
-<g clip-path="url(#clip-6)">
+<g clip-path="url(#clip-5)">
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 4.31 -164.33 L 346.31 -164.33 " transform="matrix(0.998, 0, 0, -0.998, -1.42, 2.551)"/>
 </g>
 <g fill="#1f2328">

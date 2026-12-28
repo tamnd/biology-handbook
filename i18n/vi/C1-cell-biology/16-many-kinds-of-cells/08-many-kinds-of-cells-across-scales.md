@@ -9,7 +9,7 @@ reviewed_by: ""
 Lấy một ý, sự phân công lao động, và đi cùng nó từ một gene duy nhất đến cả một cơ thể. @fig:c1-16-across-scales cho thấy các điểm dừng.
 
 ::: figure fig:c1-16-across-scales {fig=c1-16-across-scales width=1 alt="Sáu điểm dừng trên một đường từ nhỏ đến lớn. Một gene duy nhất được bật. Một tế bào đã đọc một bộ gene và dựng một công cụ. Một mô làm từ nhiều tế bào cùng một loại, được nuôi bởi một tế bào gốc. Một cơ quan dựng từ vài mô. Cả một cơ thể giữ mọi dòng tế bào của nó ở thế cân bằng. Ở ngoài cùng bên phải, hai con vật, một con chuột và một con người, với một ghi chú rằng cả hai chạy cùng một kế hoạch ở các tốc độ khác nhau."}
-Từ một gene được bật đến cả một cơ thể, ý của chương là sự phân công lao động. Mỗi mức để một việc cho mức dưới nó và giữ thế cân bằng ở mức của chính nó. Không theo thang tỷ lệ.
+Từ một gene được bật đến cả một cơ thể, ý của chương là sự phân công lao động. Mỗi mức để một việc cho mức dưới nó và giữ thế cân bằng ở mức của chính nó. Không theo thang tỉ lệ.
 :::
 
 Nó bắt đầu bằng một công tắc. Một protein chủ bật một bộ gene trong một tế bào, và tế bào đọc chúng trong nhân của nó, công việc của Chương 7. Từ cách đọc đó tế bào dựng một công cụ và trở thành một loại: một tế bào tuyến chuyển một hormone ra ngoài bằng con đường xuất của Chương 8, một bạch cầu bò theo một kẻ xâm nhập trên bộ khung và các động cơ của Chương 10. Một tế bào đã chuyên là một tế bào đã bỏ các việc khác để làm tốt một việc. Mọi phần của tế bào mà quyển này mô tả nay đều hướng về một việc ấy.

@@ -12,7 +12,7 @@ A piece cut from the stem of many plants will grow new roots if you stand it in 
 Left: cut just below a node, the small bump where a leaf joins the stem, and take off the lower leaves. Right: stand the node under water, out of direct sun. The second glass is the control, a piece with no node.
 :::
 
-::: lab lab:cutting (Watch a plant make a new organ) {kind=home kit=kitchen hazard=1 minutes=30 days=21 replicates=5 people=none adult=true organisms="epipremnum-aureum, mentha-spicata" control="a cutting with no node, cut at the same time and kept in the same glass of water"}
+::: lab lab:cutting (Watch a plant make a new organ) {kind=home kit=kitchen hazard=1 minutes=30 days=21 replicates=5 people=none adult=true organisms="epipremnum-aureum, mentha-spicata" control="a cutting with no node, cut at the same time and kept in its own glass of water in the same place"}
 *Question.* How many days does a cutting take to grow its first root? Does a piece with a node root sooner than a piece without one?
 
 *Your prediction.* Write the day on which you expect to see the first root, and which piece you think will root first, with a reason.

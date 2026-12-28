@@ -44,7 +44,7 @@ What does a real potato give? Its own contents balance a pressure of about \qty{
 The six cups. The strips in the weak sugar waters on the left swell and go firm; those in the strong sugar waters on the right go limp and thin. Not to scale.
 :::
 
-::: figure fig:c1-06-potato-plot {fig=c1-06-potato-plot width=0.8 alt="A graph with sucrose concentration from 0 to 0.5 moles per litre across, and change in weight from minus 15 to plus 15 percent up. Five pale points at each concentration with a mean and an error bar: about plus 12, plus 7, plus 2, minus 4, minus 9 and minus 13 percent. A straight line through the means crosses zero near 0.27 moles per litre."}
+::: figure fig:c1-06-potato-plot {fig=c1-06-potato-plot width=0.8 alt="A graph with sucrose concentration from 0 to 0.5 moles per litre across, and change in weight from minus 15 to plus 15 percent up. Five pale points at each concentration with a mean and an error bar: about plus 13, plus 8, plus 4, minus 2, minus 7 and minus 11 percent. A straight line through the means crosses zero near 0.27 moles per litre."}
 Simulated result of @lab:potato. The line crosses zero near \qty{0.27}{mol/L}, close to the \qty{0.29}{mol/L} expected from the measured osmotic pressure of a potato [@bland1985]. Your potato may differ: a stored one is stronger than a fresh one.
 :::
 

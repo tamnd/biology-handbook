@@ -2,15 +2,15 @@
 title: How cells talk
 ---
 
-::: figure fig:c1-12-opening-plate {fig=c1-12-opening-plate width=1 alt="A body with a clock of one second beside it. A small gland above the kidney sends a cloud of dots into a blood vessel. The dots reach the heart, the liver and the lungs. At the heart, a single cell is drawn larger: a dot sits on a receptor in its skin, and inside the cell a chain of arrows ends at the machine that makes it beat faster. No dot is inside the cell."}
-A fright reaches the whole body in about a second. A gland sends one kind of small molecule into the blood. It touches many organs at once. At each cell the molecule stays outside and speaks through the skin. The chain of arrows inside one heart cell is the subject of this chapter.
+::: figure fig:c1-12-opening-plate {fig=c1-12-opening-plate width=1 alt="A body with a clock beside it that reads under one minute. A small gland above the kidney sends a cloud of dots into a blood vessel. The dots reach the heart, the liver and the lungs. At the heart, a single cell is drawn larger: a dot sits on a receptor in its skin, and inside the cell a chain of arrows ends at the machine that makes it beat faster. No dot is inside the cell."}
+A fright reaches the whole body in less than a minute. A gland sends one kind of small molecule into the blood. It touches many organs at once. At each cell the molecule stays outside and speaks through the skin. The chain of arrows inside one heart cell is the subject of this chapter.
 :::
 
-A loud bang behind you, and before you can think, your heart is pounding. This takes about a second. In that second a gland above each kidney, the adrenal gland, has squirted a small molecule into your blood. The molecule is adrenaline. The blood carries it to every organ. Your heart beats faster and harder, your liver pours sugar into the blood, the small airways of your lungs open wider, and the blood leaves your gut for your muscles. One molecule, many organs, one answer (@fig:c1-12-opening-plate): get ready to run or to fight.
+A loud bang behind you, and before you can think, your heart is pounding. The first faster beats come within a second or two, by a nerve that runs to the heart. Then comes a second wave. A gland above each kidney, the adrenal gland, squirts a small molecule into your blood. The molecule is adrenaline. In less than a minute the blood carries it to every organ. Your heart beats faster and harder, your liver pours sugar into the blood, the small airways of your lungs open wider, and the blood leaves your gut for your muscles. One molecule, many organs, one answer (@fig:c1-12-opening-plate): get ready to run or to fight.
 
 Here is the puzzle. Adrenaline never enters the heart cell. It cannot: the skin of the cell, the membrane of Chapter 5, keeps out such a molecule. The sugar that the liver releases is made deep inside the liver cell, far from any adrenaline. So the message must cross the skin without the messenger crossing it. And one short touch on the outside must change thousands of molecules on the inside, fast. How?
 
-This is the oldest trick of life, and the most used. A cell cannot see, hear or taste in the way you do, but it listens all the time. It listens with proteins in its skin, the receptors. A receptor catches one kind of molecule on the outside and changes its own shape, and that change starts a chain of events on the inside. The chain ends in a response: a channel opens, an enzyme wakes, a gene turns on. In this chapter you follow one fright from the gland to the beating heart, and you meet the four parts that every such message has. Then you see how one small molecule outside becomes a flood inside, and why the answer comes in a second and not in an hour.
+This is the oldest trick of life, and the most used. A cell cannot see, hear or taste in the way you do, but it listens all the time. It listens with proteins in its skin, the receptors. A receptor catches one kind of molecule on the outside and changes its own shape, and that change starts a chain of events on the inside. The chain ends in a response: a channel opens, an enzyme wakes, a gene turns on. In this chapter you follow one fright from the gland to the beating heart, and you meet the four parts that every such message has. Then you see how one small molecule outside becomes a flood inside, and why the answer comes in seconds and not in an hour.
 
 ## Goals
 
@@ -47,7 +47,7 @@ The four parts of a signal are the backbone of the chapter. Section 2 opens the 
 
 Write your answers to these two questions on paper before you read on, and keep the paper. A wrong guess is useful: you will know the moment when you change your mind.
 
-1. The adrenaline in your blood is dilute, and it never enters the heart cell. Yet the heart speeds up in about a second. Does each heart cell catch many adrenaline molecules at once, or only a few at a time? And if the molecule stays outside, what carries the news to the inside?
+1. The adrenaline in your blood is dilute, and it never enters the heart cell. Yet the heart speeds up within seconds of its arrival. Does each heart cell catch many adrenaline molecules at once, or only a few at a time? And if the molecule stays outside, what carries the news to the inside?
 2. One adrenaline molecule binds to one receptor, holds for a moment, and leaves. Because of that one short touch, how much sugar can the liver cell release: about one sugar molecule, about a thousand, or about a hundred million? Choose, and keep your reason.
 
 @sec:the-receptor answers the first question, and @sec:one-signal-a-big-response answers the second.

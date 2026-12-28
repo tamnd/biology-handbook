@@ -82,7 +82,7 @@ Một lớp học chạy @lab:cells-come-apart. Dưới đây là các trung bì
 | --- | --- | --- |
 | Lạnh đối chứng | 12 | 4 |
 | Nước nóng | 44 | 6 |
-| Nước nóng, bột nở | 79 | 5 |
+| Nước nóng, baking soda | 79 | 5 |
 | Nước nóng, chanh | 31 | 5 |
 
 1. Cách xử lí nào giải phóng nhiều tế bào nhất? Hiệu số so với nước nóng thường có lớn hơn các sai số không?

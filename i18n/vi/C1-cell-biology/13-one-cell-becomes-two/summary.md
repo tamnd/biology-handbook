@@ -1,12 +1,12 @@
 ---
 title: Tóm tắt
 source: content/C1-cell-biology/13-one-cell-becomes-two/summary.md
-source_hash: ccb9c455
+source_hash: 974a9b0b
 translator: agent:vi-c1-13
 reviewed_by: ""
 ---
 
-- Mỗi tế bào mới phải nhận một bộ nhiễm sắc thể đầy đủ. Một tế bào người có 46 nhiễm sắc thể [@tjio1956], giữ \qty{3.055e9}{} cặp base DNA [@nurk2022]. Một tế bào không thể chia chỗ này bằng cách tách; trước hết nó phải sao cả bộ, rồi trao một bản cho mỗi tế bào mới (@sec:a-full-set-for-each).
+- Mỗi tế bào mới phải nhận một bộ nhiễm sắc thể đầy đủ. Một tế bào cơ thể người có 46 nhiễm sắc thể [@tjio1956], tức hai bộ, mỗi bộ \qty{3.055e9}{} cặp base DNA [@nurk2022]. Một tế bào không thể chia chỗ này bằng cách tách; trước hết nó phải sao cả bộ, rồi trao một bản cho mỗi tế bào mới (@sec:a-full-set-for-each).
 - Sau khi sao, mỗi nhiễm sắc thể là hai chromatid chị em nối nhau ở tâm động. Số đếm vẫn là 46, vì một nhiễm sắc thể được đếm theo tâm động của nó, nhưng DNA đã gấp đôi (@ex:count-after-copying).
 - Chu kì tế bào là một vòng gồm bốn pha: G1, S, G2 và M. DNA chỉ được sao trong S. G1, S và G2 là kì trung gian, thời gian lớn lên. Một tế bào người nhanh, HeLa, đi một vòng trong khoảng \qty{24}{h}, trong đó chỉ khoảng \qty{1}{h} là nguyên phân [@milo2015] (@sec:the-cell-cycle).
 - Nguyên phân chia các nhiễm sắc thể đã sao thành hai bộ bằng nhau trong năm kì: kì đầu, kì trước giữa, kì giữa, kì sau, kì cuối (@mech:mitosis).
