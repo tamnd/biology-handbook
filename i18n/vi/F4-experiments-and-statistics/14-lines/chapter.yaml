@@ -1,0 +1,11 @@
+title: Đường thẳng
+source: content/F4-experiments-and-statistics/14-lines/chapter.yaml
+source_hash: fee2370f
+translator: agent:f4-ch14
+reviewed_by: ""
+budget: 26
+concepts: [scatter-plot, correlation, least-squares, regression-line, lurking-variable, extrapolation]
+figures: [f4-14-opening-plate, f4-14-chapter-map, f4-14-scatter, f4-14-correlation-strength, f4-14-least-squares, f4-14-lurking, f4-14-extrapolation, f4-14-summary]
+sims: []
+data: []
+sources: [dolbear1897, galton1888, galton1889, pearson1896, whitlock2020]

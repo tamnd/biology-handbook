@@ -338,6 +338,12 @@
     vi: bạch tuộc
   taxid: 6645
   note: The Vietnamese name covers many species.
+- id: oecanthus-fultoni
+  name: Oecanthus fultoni
+  common:
+    en: snowy tree cricket
+  taxid: 1771403
+  note: Its chirp rate follows the air temperature. It has no sure Vietnamese name; the text of F4 says dế cây, which means tree cricket.
 - id: oreochromis-niloticus
   name: Oreochromis niloticus
   common:

@@ -1,6 +1,6 @@
 # source: the NCBI Taxonomy, from rest.uniprot.org/taxonomy
 # release: 2026_04
-# date: 2026-12-25
+# date: 2026-12-28
 taxid	name	rank	lineage
 271	Thermus aquaticus	species	Bacteria | Thermotogati | Deinococcota | Deinococci | Thermales | Thermaceae | Thermus
 562	Escherichia coli	species	Bacteria | Pseudomonadati | Pseudomonadota | Gammaproteobacteria | Enterobacterales | Enterobacteriaceae | Escherichia
@@ -90,5 +90,6 @@ taxid	name	rank	lineage
 400727	Pomacea canaliculata	species	Eukaryota | Opisthokonta | Metazoa | Eumetazoa | Bilateria | Protostomia | Spiralia | Lophotrochozoa | Mollusca | Gastropoda | Caenogastropoda | Architaenioglossa | Ampullarioidea | Ampullariidae | Pomacea
 904230	Rafetus swinhoei	species	Eukaryota | Opisthokonta | Metazoa | Eumetazoa | Bilateria | Deuterostomia | Chordata | Craniata | Vertebrata | Gnathostomata | Teleostomi | Euteleostomi | Sarcopterygii | Dipnotetrapodomorpha | Tetrapoda | Amniota | Sauropsida | Sauria | Archelosauria | Testudinata | Testudines | Cryptodira | Trionychia | Trionychidae | Rafetus
 1108849	Penicillium rubens	species	Eukaryota | Opisthokonta | Fungi | Dikarya | Ascomycota | saccharomyceta | Pezizomycotina | leotiomyceta | Eurotiomycetes | Eurotiomycetidae | Eurotiales | Aspergillaceae | Penicillium | Penicillium chrysogenum species complex
+1771403	Oecanthus fultoni	species	Eukaryota | Opisthokonta | Metazoa | Eumetazoa | Bilateria | Protostomia | Ecdysozoa | Panarthropoda | Arthropoda | Mandibulata | Pancrustacea | Altocrustacea | Allotriocarida | Hexapoda | Insecta | Dicondylia | Pterygota | Neoptera | Polyneoptera | Orthoptera | Ensifera | Gryllidea | Grylloidea | Gryllidae | Oecanthinae | Oecanthus
 2681611	Escherichia phage lambda	no rank	Viruses | Duplodnaviria | Heunggongvirae | Uroviricota | Caudoviricetes | Zimmerviridae | Jacobvirinae | Lambdavirus | Lambdavirus lambda
 2697049	Severe acute respiratory syndrome coronavirus 2	no rank	Viruses | Riboviria | Orthornavirae | Pisuviricota | Pisoniviricetes | Nidovirales | Cornidovirineae | Coronaviridae | Orthocoronavirinae | Betacoronavirus | Sarbecovirus | Betacoronavirus pandemicum
