@@ -1,0 +1,9 @@
+key: usgsoxygen2020
+type: web
+authors: [U.S. Geological Survey]
+title: 'Dissolved oxygen: Techniques and Methods, book 9, chapter A6.2'
+publisher: 'U.S. Geological Survey'
+url: https://pubs.usgs.gov/tm/09/a6.2/tm9a6.2.pdf
+accessed: 2026-12-28
+open: true
+note: 'Table 6.2-2 was read at a pressure of 760 mm of mercury: 14.62 mg/L at 0, 9.09 at 20 and 7.56 at 30 degrees Celsius.'

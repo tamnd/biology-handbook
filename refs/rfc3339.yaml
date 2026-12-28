@@ -1,0 +1,9 @@
+key: rfc3339
+type: web
+authors: [Graham Klyne, Chris Newman]
+title: 'RFC 3339: Date and Time on the Internet: Timestamps'
+publisher: 'Internet Engineering Task Force'
+url: https://www.rfc-editor.org/rfc/rfc3339.html
+accessed: 2026-12-28
+open: true
+note: 'The text was read. A profile of ISO 8601. The standard ISO 8601 itself is sold and was not read.'

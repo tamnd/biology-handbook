@@ -1,0 +1,30 @@
+code: L5
+title: Field Biology
+slug: field-biology
+description: >-
+  Most people can name twenty brands and not five trees on their own street. Field biology is the skill of seeing: you look, name, count, write down and check. It costs a notebook and some patience, and it works in a city lane as well as in a forest. This volume starts with going out and with the notebook. Then it shows how to name what you see, from street trees and birds to the small animals under a pot, and how to say how sure you are. It goes on to counting: a fair sample, animals that hide, and a small study from question to graph. It ends with sharing records that a stranger can check and use, and with care for the place, its animals and its people. The reader keeps a notebook for one season at one place and names fifty species with stated confidence.
+level: undergraduate
+year: 1
+budget: 340
+prerequisites: [A1]
+math3: []
+physics3: []
+lean_lib: L5
+status: draft
+chapters:
+  - 01-going-out
+  - 02-the-notebook
+  - 03-drawing-and-photographs
+  - 04-time-and-place
+  - 05-how-to-name-a-thing
+  - 06-trees-and-other-plants
+  - 07-birds
+  - 08-insects-and-other-small-animals
+  - 09-signs-of-the-unseen
+  - 10-fungi-lichens-and-mosses
+  - 11-water-life
+  - 12-a-fair-sample
+  - 13-counting-what-hides
+  - 14-asking-a-question
+  - 15-records-that-last
+  - 16-care

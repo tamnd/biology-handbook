@@ -1,0 +1,10 @@
+key: mrds2025
+type: web
+authors: [Laura Marshall, Jeff Laake, David Miller, Felix Petersma, Len Thomas, David Borchers, Jon Bishop, Jonah McArthur, Eric Rexstad]
+title: 'stake77: wooden stake data from the 1977 survey, in the package mrds, Mark-Recapture Distance Sampling'
+publisher: 'Comprehensive R Archive Network'
+url: https://rdrr.io/cran/mrds/man/stake77.html
+year: 2025
+accessed: 2026-12-28
+open: true
+note: 'The table was read: 150 stakes, eight observers, 0 or 1 for each. The counts, the pairs and the bands of the chapter were counted from it.'

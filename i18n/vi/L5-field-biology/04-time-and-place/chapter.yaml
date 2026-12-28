@@ -1,0 +1,11 @@
+title: Thời gian và nơi chốn
+source: content/L5-field-biology/04-time-and-place/chapter.yaml
+source_hash: "7faad0dc"
+translator: agent:l5-ch04
+reviewed_by: ""
+budget: 21
+concepts: [coordinate-uncertainty]
+figures: [l5-04-opening-plate, l5-04-chapter-map, l5-04-day-ring, l5-04-year-rings, l5-04-long-series, l5-04-tide, l5-04-degrees, l5-04-ten-readings, l5-04-summary]
+sims: []
+data: []
+sources: [alison2022, androidlocation, aono2010, bennie2014, cdcdengue, chapman2020, christidis2022, gaynor2018, govukclocks, gpsgov, marcer2022, merry2019, minh2013, noaalunarday, noaatidecycles, npstides, ntslftides, owidkyoto, rfc3339, singh2006, trinh2020, tzdatabase, wikidateformat, wikihoankiem, wikilongitude, wikimarsham, wikimeridianconference, wikireferencemeridian, wmohcmc, wmolondon]

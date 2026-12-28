@@ -1,0 +1,16 @@
+{
+  "hop": 160,
+  "rate": 32000,
+  "row_hz": 62.5,
+  "simulated": true,
+  "tone_first_loudest_hz": 4000,
+  "tone_hz": 4000,
+  "tone_last_loudest_hz": 4000,
+  "trill_first_loudest_hz": 5437.5,
+  "trill_last_loudest_hz": 4062.5,
+  "trill_notes_seen": 12,
+  "whistle_first_loudest_hz": 2500,
+  "whistle_last_loudest_hz": 5500,
+  "window": 512,
+  "window_ms": 16
+}

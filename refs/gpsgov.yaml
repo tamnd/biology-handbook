@@ -1,0 +1,9 @@
+key: gpsgov
+type: web
+authors: [GPS.gov]
+title: 'GPS Accuracy'
+publisher: 'GPS.gov'
+url: https://www.gps.gov/gps-accuracy
+accessed: 2026-12-28
+open: true
+note: 'The page was read. 4.9 m under open sky, and worse near buildings, bridges and trees.'

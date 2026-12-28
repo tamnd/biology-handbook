@@ -1,0 +1,6 @@
+# simulated: go run ./L5/effort -kinds 50 -rate 20 -hours 20 -walks 2000 -seed 20270101 -out L5/effort/out
+share_of_the_kinds,even_sightings,uneven_sightings
+0.5,35,62
+0.8,80,184
+0.9,114,291
+0.95,149,406

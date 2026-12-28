@@ -1,0 +1,9 @@
+# simulated: go run ./L5/songpicture -tone 4000 -window 512 -hop 160 -out L5/songpicture/out
+window,piece_ms,row_hz,trill_notes_seen,tone_line_hz_wide
+64,2,500,12,1500
+128,4,250,12,750
+256,8,125,12,375
+512,16,62.5,12,187.5
+1024,32,31.25,12,93.75
+2048,64,15.625,1,46.875
+4096,128,7.8125,1,23.4375

@@ -1,0 +1,26 @@
+part,value,ho_chi_minh_city,bristol
+all,all,40769,2293710
+kind,human observation,33917,2282339
+kind,material sample,5158,481
+kind,preserved specimen,1627,8147
+kind,material citation,44,120
+kind,occurrence,21,57
+kind,living specimen,2,32
+kind,fossil specimen,0,2474
+kind,machine observation,0,52
+kind,observation,0,8
+licence,CC_BY_4_0,32093,528319
+licence,CC_BY_NC_4_0,7940,1726108
+licence,CC0_1_0,736,39283
+evidence,picture or sound,11512,95061
+error of position,up to 10 m,2566,357797
+error of position,"over 10 m, up to 100 m",3550,472448
+error of position,"over 100 m, up to 1 km",2050,716879
+error of position,"over 1 km, up to 10 km",652,355970
+error of position,over 10 km,824,3708
+error of position,not stated,31127,386908
+group,birds,26210,1136303
+group,insects,3310,569125
+group,plants,2701,489373
+date,1 January,197,4759
+date,31 December,90,327358

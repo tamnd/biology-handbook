@@ -25,12 +25,32 @@
     vi: muỗi vằn
   taxid: 7159
   note: It carries dengue. The Vietnamese name also covers Aedes albopictus.
+- id: aesculus-hippocastanum
+  name: Aesculus hippocastanum
+  common:
+    en: horse chestnut
+    vi: dẻ ngựa
+  taxid: 43364
 - id: agelas-oroides
   name: Agelas oroides
   common:
     en: orange tube sponge
     vi: bọt biển Agelas
   taxid: 72715
+- id: ageratum-conyzoides
+  name: Ageratum conyzoides
+  common:
+    en: tropical whiteweed
+    vi: cỏ cứt lợn
+  taxid: 68299
+  note: Other Vietnamese names are cây hoa ngũ vị and cây cứt lợn.
+- id: albizia-saman
+  name: Albizia saman
+  common:
+    en: rain tree
+    vi: cây me tây
+  taxid: 76910
+  other_names: [Samanea saman]
 - id: alcyonidium-gelatinosum
   name: Alcyonidium gelatinosum
   taxid: 51987
@@ -50,6 +70,12 @@
     en: onion
     vi: hành tây
   taxid: 4679
+- id: alstonia-scholaris
+  name: Alstonia scholaris
+  common:
+    en: milkwood pine
+    vi: cây sữa
+  taxid: 52822
 - id: amaranthus-tuberculatus
   name: Amaranthus tuberculatus
   common:
@@ -92,6 +118,11 @@
     vi: vịt cổ xanh
   taxid: 8839
   note: The wild ancestor of most ducks of the farm.
+- id: anaxyrus-americanus
+  name: Anaxyrus americanus
+  common:
+    en: American toad
+  taxid: 8389
 - id: angraecum-sesquipedale
   name: Angraecum sesquipedale
   common:
@@ -127,6 +158,11 @@
   common:
     en: rosy feather star
   taxid: 72669
+- id: anthocharis-cardamines
+  name: Anthocharis cardamines
+  common:
+    en: orange-tip
+  taxid: 227532
 - id: antirrhinum-majus
   name: Antirrhinum majus
   common:
@@ -175,6 +211,13 @@
     en: giant squid
     vi: mực khổng lồ
   taxid: 256136
+- id: ardea-alba
+  name: Ardea alba
+  common:
+    en: great egret
+    vi: cò ngàng lớn
+  taxid: 110620
+  note: Casmerodius albus in some lists.
 - id: armadillidium-vulgare
   name: Armadillidium vulgare
   common:
@@ -272,6 +315,12 @@
     en: Bornean flat-headed frog
     vi: ếch đầu dẹt Borneo
   taxid: 877557
+- id: bellis-perennis
+  name: Bellis perennis
+  common:
+    en: common daisy
+    vi: cúc Anh
+  taxid: 41492
 - id: beroe-cucumis
   name: Beroe cucumis
   common:
@@ -291,6 +340,13 @@
     en: beetroot
     vi: củ dền
   taxid: 161934
+- id: bidens-pilosa
+  name: Bidens pilosa
+  common:
+    en: hairy beggarticks
+    vi: đơn buốt
+  taxid: 42337
+  note: A weed of warm countries from America. Also called blackjack. Other Vietnamese names are xuyến chi and quỷ châm.
 - id: birgus-latro
   name: Birgus latro
   common:
@@ -325,6 +381,21 @@
   common:
     en: yellow-bellied toad
   taxid: 8348
+- id: bombus-hypnorum
+  name: Bombus hypnorum
+  common:
+    en: tree bumblebee
+  taxid: 30191
+- id: bombus-lucorum
+  name: Bombus lucorum
+  common:
+    en: white-tailed bumblebee
+  taxid: 30193
+- id: bombus-pascuorum
+  name: Bombus pascuorum
+  common:
+    en: common carder bee
+  taxid: 65598
 - id: bombyx-mori
   name: Bombyx mori
   common:
@@ -377,12 +448,24 @@
   taxid: 3711
   other_names: [Brassica campestris]
   note: The species also holds turnip and several leaf vegetables. The Vietnamese text says cải dại for the wild plants of California.
+- id: brosimum-alicastrum
+  name: Brosimum alicastrum
+  common:
+    en: breadnut
+  taxid: 194253
 - id: bubalus-bubalis
   name: Bubalus bubalis
   common:
     en: water buffalo
     vi: trâu
   taxid: 89462
+- id: bubulcus-ibis
+  name: Bubulcus ibis
+  common:
+    en: cattle egret
+    vi: cò ruồi
+  taxid: 110668
+  note: The eastern form is Ardea coromanda in newer lists of birds.
 - id: bugulina-stolonifera
   name: Bugulina stolonifera
   taxid: 192920
@@ -443,6 +526,11 @@
     en: shore crab
     vi: cua xanh châu Âu
   taxid: 6759
+- id: carex-nigricans
+  name: Carex nigricans
+  common:
+    en: black alpine sedge
+  taxid: 100283
 - id: caulerpa-taxifolia
   name: Caulerpa taxifolia
   common:
@@ -534,6 +622,12 @@
     en: rock pigeon
     vi: bồ câu núi
   taxid: 8932
+- id: copsychus-saularis
+  name: Copsychus saularis
+  common:
+    en: Oriental magpie-robin
+    vi: chích chòe than
+  taxid: 343929
 - id: cornu-aspersum
   name: Cornu aspersum
   common:
@@ -541,6 +635,12 @@
     vi: ốc sên vườn
   taxid: 6535
   other_names: [Helix aspersa]
+- id: corvus-albus
+  name: Corvus albus
+  common:
+    en: pied crow
+  taxid: 30421
+  note: A bird of Africa.
 - id: corvus-caurinus
   name: Corvus caurinus
   common:
@@ -636,6 +736,12 @@
     en: water flea
     vi: rận nước
   taxid: 6669
+- id: delonix-regia
+  name: Delonix regia
+  common:
+    en: flame tree
+    vi: phượng vĩ
+  taxid: 72433
 - id: desmodus-rotundus
   name: Desmodus rotundus
   common:
@@ -646,6 +752,12 @@
   name: Dictyostelium discoideum
   taxid: 44689
   note: A social amoeba. The Vietnamese text says amip xã hội.
+- id: dieffenbachia-seguine
+  name: Dieffenbachia seguine
+  common:
+    en: dumb cane
+  taxid: 42196
+  note: in Viet Nam often sold as vạn niên thanh, a name that other house plants share
 - id: dimorphilus-gyrociliatus
   name: Dimorphilus gyrociliatus
   taxid: 2664684
@@ -662,6 +774,24 @@
     en: desert iguana
     vi: cự đà sa mạc
   taxid: 51217
+- id: dipterocarpus-alatus
+  name: Dipterocarpus alatus
+  common:
+    en: dầu rái tree
+    vi: dầu rái
+  taxid: 340438
+- id: dracontomelon-duperreanum
+  name: Dracontomelon duperreanum
+  common:
+    en: sau tree
+    vi: sấu
+  taxid: 1592040
+- id: dreissena-polymorpha
+  name: Dreissena polymorpha
+  common:
+    en: zebra mussel
+    vi: trai vằn
+  taxid: 45954
 - id: drosophila-melanogaster
   name: Drosophila melanogaster
   common:
@@ -694,6 +824,13 @@
     en: mud dragon
   taxid: 2511784
   note: Described from Nha Trang, Viet Nam, in 2016.
+- id: eclipta-prostrata
+  name: Eclipta prostrata
+  common:
+    en: false daisy
+    vi: cỏ mực
+  taxid: 53719
+  note: Another Vietnamese name is cỏ nhọ nồi.
 - id: egeria-densa
   name: Egeria densa
   common:
@@ -701,6 +838,12 @@
   taxid: 55453
   other_names: [Elodea densa]
   note: A cheap aquarium plant, called waterweed. Its leaf is one or two cells thick, and its cells show streaming well. It is an invader in many countries.
+- id: egretta-garzetta
+  name: Egretta garzetta
+  common:
+    en: little egret
+    vi: cò trắng
+  taxid: 188379
 - id: eisenia-andrei
   name: Eisenia andrei
   taxid: 168636
@@ -726,6 +869,12 @@
     vi: voi châu Á
   taxid: 9783
   marks: [protected]
+- id: eleusine-indica
+  name: Eleusine indica
+  common:
+    en: goosegrass
+    vi: cỏ mần trầu
+  taxid: 29674
 - id: eleutherodactylus-coqui
   name: Eleutherodactylus coqui
   common:
@@ -770,6 +919,22 @@
     en: plains zebra
     vi: ngựa vằn đồng bằng
   taxid: 89248
+- id: eremophila-alpestris
+  name: Eremophila alpestris
+  common:
+    en: horned lark
+  taxid: 135430
+- id: eristalis-tenax
+  name: Eristalis tenax
+  common:
+    en: drone fly
+  taxid: 198635
+- id: erithacus-rubecula
+  name: Erithacus rubecula
+  common:
+    en: European robin
+    vi: oanh châu Âu
+  taxid: 37610
 - id: escherichia-coli
   name: Escherichia coli
   taxid: 562
@@ -814,6 +979,14 @@
     en: long-tailed widowbird
   taxid: 221973
   note: The Vietnamese text says chim goá phụ đuôi dài.
+- id: eurosta-solidaginis
+  name: Eurosta solidaginis
+  common:
+    en: goldenrod gall fly
+  taxid: 178769
+- id: eurytoma-gigantea
+  name: Eurytoma gigantea
+  taxid: 431181
 - id: falco-tinnunculus
   name: Falco tinnunculus
   common:
@@ -844,6 +1017,12 @@
   name: Flustrellidra hispida
   taxid: 97271
   note: A moss animal.
+- id: fraxinus-excelsior
+  name: Fraxinus excelsior
+  common:
+    en: ash
+    vi: tần bì
+  taxid: 38873
 - id: fringilla-montifringilla
   name: Fringilla montifringilla
   common:
@@ -905,6 +1084,14 @@
     vi: bông luồi
   taxid: 3635
   note: cây bông in general.
+- id: grallaria-rufula
+  name: Grallaria rufula
+  common:
+    en: rufous antpitta
+  taxid: 117151
+- id: gustavia-superba
+  name: Gustavia superba
+  taxid: 86843
 - id: haematopota-pluvialis
   name: Haematopota pluvialis
   common:
@@ -936,10 +1123,24 @@
   common:
     en: Japanese sea urchin
   taxid: 7650
+- id: hemidactylus-frenatus
+  name: Hemidactylus frenatus
+  common:
+    en: common house gecko
+    vi: thạch sùng
+  taxid: 47729
+  note: A lizard of house walls. The Vietnamese name covers related geckos too.
 - id: henneguya-salminicola
   name: Henneguya salminicola
   taxid: 69463
   note: A myxozoan parasite of salmon, without a mitochondrial genome.
+- id: hibiscus-rosa-sinensis
+  name: Hibiscus rosa-sinensis
+  common:
+    en: Chinese hibiscus
+    vi: dâm bụt
+  taxid: 183298
+  note: A garden shrub of warm countries, not known from the wild. Also written râm bụt.
 - id: hirudo-medicinalis
   name: Hirudo medicinalis
   common:
@@ -968,6 +1169,17 @@
     en: human
     vi: người
   taxid: 9606
+- id: hopea-odorata
+  name: Hopea odorata
+  common:
+    en: sao đen tree
+    vi: sao đen
+  taxid: 64598
+- id: hoplocephalus-bungaroides
+  name: Hoplocephalus bungaroides
+  common:
+    en: broad-headed snake
+  taxid: 83403
 - id: hormiphora-californensis
   name: Hormiphora californensis
   common:
@@ -1036,6 +1248,12 @@
     en: pollen bush-cricket
   taxid: 182542
   note: The Vietnamese text says muỗm ăn phấn hoa.
+- id: khaya-senegalensis
+  name: Khaya senegalensis
+  common:
+    en: dry-zone mahogany
+    vi: xà cừ
+  taxid: 587579
 - id: labroides-dimidiatus
   name: Labroides dimidiatus
   common:
@@ -1047,6 +1265,21 @@
   taxid: 1590
   other_names: [Lactobacillus plantarum]
   note: A bacterium of pickled vegetables. The name changed in 2020.
+- id: lactobacillus-delbrueckii
+  name: Lactobacillus delbrueckii
+  taxid: 1584
+  note: A bacterium of yoghurt, in the form called subspecies bulgaricus.
+- id: lagerstroemia-speciosa
+  name: Lagerstroemia speciosa
+  common:
+    en: pride of India
+    vi: bằng lăng nước
+  taxid: 122810
+- id: laotriton-laoensis
+  name: Laotriton laoensis
+  common:
+    en: Lao newt
+  taxid: 385659
 - id: larus-argentatus
   name: Larus argentatus
   common:
@@ -1074,6 +1307,11 @@
     en: twelve-scaled worm
     vi: giun vảy mười hai đôi
   taxid: 222003
+- id: lepomis-macrochirus
+  name: Lepomis macrochirus
+  common:
+    en: bluegill
+  taxid: 13106
 - id: lepus-americanus
   name: Lepus americanus
   common:
@@ -1084,6 +1322,10 @@
   common:
     en: black-tailed jackrabbit
   taxid: 48087
+- id: leuconostoc-mesenteroides
+  name: Leuconostoc mesenteroides
+  taxid: 1245
+  note: A round bacterium of the first days of sauerkraut.
 - id: limulus-polyphemus
   name: Limulus polyphemus
   common:
@@ -1117,6 +1359,12 @@
   common:
     en: Atlantic brief squid
   taxid: 78435
+- id: lontra-canadensis
+  name: Lontra canadensis
+  common:
+    en: North American river otter
+    vi: rái cá sông Bắc Mỹ
+  taxid: 76717
 - id: loxodonta-africana
   name: Loxodonta africana
   common:
@@ -1159,6 +1407,24 @@
 - id: macrostomum-lignano
   name: Macrostomum lignano
   taxid: 282301
+- id: malus-domestica
+  name: Malus domestica
+  common:
+    en: apple
+    vi: táo tây
+  taxid: 3750
+- id: martes-flavigula
+  name: Martes flavigula
+  common:
+    en: yellow-throated marten
+    vi: chồn vàng
+  taxid: 74864
+- id: megadyptes-antipodes
+  name: Megadyptes antipodes
+  common:
+    en: yellow-eyed penguin
+    vi: chim cánh cụt mắt vàng
+  taxid: 37085
 - id: megascolides-australis
   name: Megascolides australis
   common:
@@ -1241,6 +1507,12 @@
     en: striped bass
     vi: cá vược sọc
   taxid: 34816
+- id: murraya-paniculata
+  name: Murraya paniculata
+  common:
+    en: orange jasmine
+    vi: nguyệt quới
+  taxid: 43711
 - id: mus-musculus
   name: Mus musculus
   common:
@@ -1255,6 +1527,18 @@
     vi: chuối
   taxid: 4641
   note: Most bananas that people eat are this species or its hybrids with Musa balbisiana.
+- id: musca-domestica
+  name: Musca domestica
+  common:
+    en: house fly
+    vi: ruồi nhà
+  taxid: 7370
+  note: It licks liquid food and cannot bite.
+- id: muscardinus-avellanarius
+  name: Muscardinus avellanarius
+  common:
+    en: hazel dormouse
+  taxid: 39082
 - id: mya-arenaria
   name: Mya arenaria
   common:
@@ -1323,6 +1607,11 @@
     en: Australian lungfish
     vi: cá phổi Úc
   taxid: 7892
+- id: neohelix-albolabris
+  name: Neohelix albolabris
+  common:
+    en: white-lipped forest snail
+  taxid: 56134
 - id: neopilina-galatheae
   name: Neopilina galatheae
   taxid: 3122095
@@ -1343,6 +1632,13 @@
   name: Nipponacmea fuscoviridis
   taxid: 225302
   note: A limpet of the coasts of Japan.
+- id: nomascus-annamensis
+  name: Nomascus annamensis
+  common:
+    en: northern yellow-cheeked gibbon
+    vi: vượn má vàng Trung Bộ
+  taxid: 1616038
+  marks: [protected]
 - id: novocrania-anomala
   name: Novocrania anomala
   taxid: 317945
@@ -1385,6 +1681,18 @@
     en: common brittle star
     vi: sao biển đuôi rắn thường
   taxid: 70180
+- id: ophrys-sphegodes
+  name: Ophrys sphegodes
+  common:
+    en: early spider orchid
+  taxid: 145953
+- id: orcaella-brevirostris
+  name: Orcaella brevirostris
+  common:
+    en: Irrawaddy dolphin
+    vi: cá heo Irrawaddy
+  taxid: 48747
+  marks: [protected]
 - id: oreochromis-niloticus
   name: Oreochromis niloticus
   common:
@@ -1403,6 +1711,12 @@
     en: platypus
     vi: thú mỏ vịt
   taxid: 9258
+- id: orthotomus-sutorius
+  name: Orthotomus sutorius
+  common:
+    en: common tailorbird
+    vi: chích bông đuôi dài
+  taxid: 98142
 - id: oryctolagus-cuniculus
   name: Oryctolagus cuniculus
   common:
@@ -1444,6 +1758,20 @@
     en: lion
     vi: sư tử
   taxid: 9689
+- id: panthera-tigris
+  name: Panthera tigris
+  common:
+    en: tiger
+    vi: hổ
+  taxid: 9694
+  marks: [protected]
+- id: panthera-uncia
+  name: Panthera uncia
+  common:
+    en: snow leopard
+    vi: báo tuyết
+  taxid: 29064
+  marks: [protected]
 - id: paracentrotus-lividus
   name: Paracentrotus lividus
   common:
@@ -1451,6 +1779,12 @@
     vi: cầu gai tím châu Âu
   taxid: 7656
   note: 'Older name: Toxopneustes lividus.'
+- id: paradoxurus-hermaphroditus
+  name: Paradoxurus hermaphroditus
+  common:
+    en: common palm civet
+    vi: cầy vòi hương
+  taxid: 71117
 - id: paragordius-varius
   name: Paragordius varius
   common:
@@ -1490,7 +1824,14 @@
   name: Parus major
   common:
     en: great tit
+    vi: bạc má lớn
   taxid: 9157
+- id: passer-domesticus
+  name: Passer domesticus
+  common:
+    en: house sparrow
+    vi: chim sẻ nhà
+  taxid: 48849
 - id: passer-montanus
   name: Passer montanus
   common:
@@ -1529,6 +1870,12 @@
     vi: sâu hồng đục quả bông
   taxid: 13191
   note: A moth whose caterpillars live in the bolls of cotton.
+- id: peltophorum-pterocarpum
+  name: Peltophorum pterocarpum
+  common:
+    en: yellow flame
+    vi: lim sét
+  taxid: 162876
 - id: penaeus-monodon
   name: Penaeus monodon
   common:
@@ -1539,6 +1886,11 @@
   name: Penicillium rubens
   taxid: 1108849
   note: The mould of Fleming. Older books write Penicillium notatum or Penicillium chrysogenum.
+- id: perca-flavescens
+  name: Perca flavescens
+  common:
+    en: yellow perch
+  taxid: 8167
 - id: periophthalmus-argentilineatus
   name: Periophthalmus argentilineatus
   common:
@@ -1563,6 +1915,12 @@
     en: deer mouse
   taxid: 10042
   note: The Vietnamese text says chuột nai.
+- id: phalaris-canariensis
+  name: Phalaris canariensis
+  common:
+    en: canary grass
+  taxid: 376798
+  note: grown for bird seed
 - id: phaseolus-vulgaris
   name: Phaseolus vulgaris
   common:
@@ -1570,6 +1928,17 @@
     vi: đậu cô ve
   taxid: 3885
   note: The bean of the pure-line work of Johannsen; his Princess bean is a dwarf variety of this species. Also called French bean or green bean.
+- id: pheugopedius-euophrys
+  name: Pheugopedius euophrys
+  common:
+    en: plain-tailed wren
+  taxid: 2724890
+  note: Thryothorus euophrys in older papers.
+- id: philoscia-muscorum
+  name: Philoscia muscorum
+  common:
+    en: striped woodlouse
+  taxid: 115148
 - id: phlox-cuspidata
   name: Phlox cuspidata
   common:
@@ -1585,6 +1954,12 @@
   common:
     en: white horseshoe worm
   taxid: 33505
+- id: phyllocnistis-citrella
+  name: Phyllocnistis citrella
+  common:
+    en: citrus leafminer
+    vi: sâu vẽ bùa
+  taxid: 199020
 - id: phylloscopus-trochiloides
   name: Phylloscopus trochiloides
   common:
@@ -1731,6 +2106,12 @@
     en: dunnock
     vi: chích bờ giậu
   taxid: 181117
+- id: prunella-vulgaris
+  name: Prunella vulgaris
+  common:
+    en: self-heal
+    vi: hạ khô thảo
+  taxid: 39358
 - id: psammechinus-microtuberculatus
   name: Psammechinus microtuberculatus
   common:
@@ -1751,6 +2132,18 @@
     vi: báo sư tử
   taxid: 9696
   note: The Florida panther is a population of this species.
+- id: pycnonotus-barbatus
+  name: Pycnonotus barbatus
+  common:
+    en: common bulbul
+  taxid: 175013
+  note: A bird of Africa.
+- id: pycnonotus-jocosus
+  name: Pycnonotus jocosus
+  common:
+    en: red-whiskered bulbul
+    vi: chào mào
+  taxid: 182897
 - id: pycnopodia-helianthoides
   name: Pycnopodia helianthoides
   common:
@@ -1803,6 +2196,9 @@
     en: wild radish
     vi: cải củ dại
   taxid: 109996
+- id: raphia-regalis
+  name: Raphia regalis
+  taxid: 2721584
 - id: rattus-norvegicus
   name: Rattus norvegicus
   common:
@@ -1825,6 +2221,13 @@
     en: apple maggot fly
     vi: ruồi đục quả táo
   taxid: 28610
+- id: rhincodon-typus
+  name: Rhincodon typus
+  common:
+    en: whale shark
+    vi: cá nhám voi
+  taxid: 259920
+  marks: [protected]
 - id: rhizophora-apiculata
   name: Rhizophora apiculata
   common:
@@ -1931,6 +2334,12 @@
 - id: schmidtea-polychroa
   name: Schmidtea polychroa
   taxid: 50054
+- id: secale-cereale
+  name: Secale cereale
+  common:
+    en: rye
+    vi: lúa mạch đen
+  taxid: 4550
 - id: semibalanus-balanoides
   name: Semibalanus balanoides
   common:
@@ -1943,6 +2352,11 @@
     vi: voọc Hanuman
   taxid: 88029
   other_names: [Presbytis entellus]
+- id: sequoia-sempervirens
+  name: Sequoia sempervirens
+  common:
+    en: coast redwood
+  taxid: 28980
 - id: serinus-canaria
   name: Serinus canaria
   common:
@@ -1960,6 +2374,10 @@
   common:
     en: rock-climbing goby
   taxid: 363549
+- id: siphonaria-javanica
+  name: Siphonaria javanica
+  taxid: 2671073
+  note: A limpet that breathes air.
 - id: siphonops-annulatus
   name: Siphonops annulatus
   common:
@@ -1977,6 +2395,30 @@
     en: potato
     vi: khoai tây
   taxid: 4113
+- id: solidago-altissima
+  name: Solidago altissima
+  common:
+    en: tall goldenrod
+  taxid: 3037135
+- id: somateria-mollissima
+  name: Somateria mollissima
+  common:
+    en: common eider
+  taxid: 76058
+  note: A sea duck.
+- id: spheniscus-humboldti
+  name: Spheniscus humboldti
+  common:
+    en: Humboldt penguin
+    vi: chim cánh cụt Humboldt
+  taxid: 9240
+- id: spilopelia-chinensis
+  name: Spilopelia chinensis
+  common:
+    en: spotted dove
+    vi: cu gáy
+  taxid: 115700
+  note: Streptopelia chinensis in older books.
 - id: spirobranchus-triqueter
   name: Spirobranchus triqueter
   common:
@@ -2015,6 +2457,10 @@
     vi: liên cầu khuẩn nhóm A
   taxid: 1314
   marks: [pathogen]
+- id: streptococcus-thermophilus
+  name: Streptococcus thermophilus
+  taxid: 1308
+  note: A bacterium of yoghurt.
 - id: strongylocentrotus-purpuratus
   name: Strongylocentrotus purpuratus
   common:
@@ -2039,11 +2485,6 @@
     vi: lợn
   taxid: 9823
   note: heo in the south of Viet Nam
-- id: symsagittifera-roscoffensis
-  name: Symsagittifera roscoffensis
-  common:
-    en: mint-sauce worm
-  taxid: 84072
 - id: syngnathus-typhle
   name: Syngnathus typhle
   common:
@@ -2068,6 +2509,11 @@
   name: Megaphragma amalphitanum
   taxid: 1735703
   note: A wasp of about a quarter of a millimetre.
+- id: symsagittifera-roscoffensis
+  name: Symsagittifera roscoffensis
+  common:
+    en: mint-sauce worm
+  taxid: 84072
 - id: taenia-saginata
   name: Taenia saginata
   common:
@@ -2149,6 +2595,12 @@
   name: Tetraselmis convolutae
   taxid: 34154
   note: A green alga that lives in Symsagittifera roscoffensis.
+- id: terminalia-catappa
+  name: Terminalia catappa
+  common:
+    en: Indian almond
+    vi: bàng
+  taxid: 39993
 - id: thamnophis-ordinoides
   name: Thamnophis ordinoides
   common:
@@ -2177,6 +2629,12 @@
   name: Thiomargarita namibiensis
   taxid: 90373
   note: A bacterium that the naked eye can see.
+- id: tilia-cordata
+  name: Tilia cordata
+  common:
+    en: small-leaved lime
+    vi: đoạn lá nhỏ
+  taxid: 172266
 - id: tmesipteris-oblanceolata
   name: Tmesipteris oblanceolata
   common:
@@ -2233,6 +2691,19 @@
     en: giant clam
     vi: trai tai tượng khổng lồ
   taxid: 80829
+- id: tridax-procumbens
+  name: Tridax procumbens
+  common:
+    en: coat buttons
+    vi: cúc mui
+  taxid: 318066
+  note: A weed of warm countries from America. Also called tridax daisy.
+- id: trifolium-repens
+  name: Trifolium repens
+  common:
+    en: white clover
+    vi: cỏ ba lá hoa trắng
+  taxid: 3899
 - id: tripedalia-cystophora
   name: Tripedalia cystophora
   common:
@@ -2245,11 +2716,23 @@
     en: bread wheat
     vi: lúa mì
   taxid: 4565
+- id: troglodytes-troglodytes
+  name: Troglodytes troglodytes
+  common:
+    en: Eurasian wren
+    vi: tiêu liêu
+  taxid: 36278
 - id: trombidium-holosericeum
   name: Trombidium holosericeum
   common:
     en: velvet mite
   taxid: 92075
+- id: turdus-merula
+  name: Turdus merula
+  common:
+    en: common blackbird
+    vi: hoét đen
+  taxid: 9187
 - id: turritopsis-dohrnii
   name: Turritopsis dohrnii
   taxid: 308579
@@ -2265,6 +2748,9 @@
     en: greater prairie chicken
     vi: gà đồng cỏ lớn
   taxid: 9004
+- id: unio-tumidus
+  name: Unio tumidus
+  taxid: 143298
 - id: urocitellus-beldingi
   name: Urocitellus beldingi
   common:
@@ -2272,6 +2758,33 @@
   taxid: 99835
   other_names: [Spermophilus beldingi]
   note: Spermophilus beldingi in the paper of 1977. The Vietnamese text says sóc đất Belding.
+- id: vaccinium-scoparium
+  name: Vaccinium scoparium
+  common:
+    en: grouse whortleberry
+  taxid: 190547
+  note: A low shrub.
+- id: valeriana-sitchensis
+  name: Valeriana sitchensis
+  common:
+    en: Sitka valerian
+  taxid: 243113
+- id: verbascum-blattaria
+  name: Verbascum blattaria
+  common:
+    en: moth mullein
+  taxid: 46030
+- id: verbascum-thapsus
+  name: Verbascum thapsus
+  common:
+    en: great mullein
+  taxid: 39388
+- id: vespula-vulgaris
+  name: Vespula vulgaris
+  common:
+    en: common wasp
+  taxid: 7454
+  note: It builds a paper nest for one season. No Vietnamese name was found in a source.
 - id: vibrio-natriegens
   name: Vibrio natriegens
   taxid: 691
@@ -2299,6 +2812,16 @@
     vi: tập đoàn Volvox
   taxid: 3067
   note: A green alga that lives as a ball of cells.
+- id: vulpes-vulpes
+  name: Vulpes vulpes
+  common:
+    en: red fox
+    vi: cáo đỏ
+  taxid: 9627
+- id: wolbachia-pipientis
+  name: Wolbachia pipientis
+  taxid: 955
+  note: A bacterium inside the cells of many insects.
 - id: wyeomyia-smithii
   name: Wyeomyia smithii
   common:
@@ -2459,3 +2982,102 @@
   name: Cloeon dipterum
   taxid: 197152
   note: A mayfly of ponds, kept in laboratories.
+
+- id: acer-platanoides
+  name: Acer platanoides
+  common:
+    en: Norway maple
+    vi: phong Na Uy
+  taxid: 4025
+- id: acer-saccharum
+  name: Acer saccharum
+  common:
+    en: sugar maple
+    vi: phong đường
+  taxid: 4024
+- id: trifolium-pratense
+  name: Trifolium pratense
+  common:
+    en: red clover
+  taxid: 57577
+- id: noctua-pronuba
+  name: Noctua pronuba
+  common:
+    en: large yellow underwing
+  taxid: 214277
+- id: prunus-jamasakura
+  name: Prunus jamasakura
+  common:
+    en: Japanese mountain cherry
+  taxid: 97325
+- id: xanthoria-parietina
+  name: Xanthoria parietina
+  common:
+    en: common sunburst lichen
+  taxid: 107463
+- id: rhizocarpon-geographicum
+  name: Rhizocarpon geographicum
+  common:
+    en: yellow map lichen
+  taxid: 88642
+- id: evernia-prunastri
+  name: Evernia prunastri
+  common:
+    en: oakmoss lichen
+  taxid: 87257
+- id: flavoparmelia-caperata
+  name: Flavoparmelia caperata
+  common:
+    en: common greenshield lichen
+  taxid: 172615
+  note: The study of London in 1989 calls it Parmelia caperata.
+- id: polytrichum-formosum
+  name: Polytrichum formosum
+  common:
+    en: bank haircap moss
+  taxid: 41836
+- id: amanita-phalloides
+  name: Amanita phalloides
+  common:
+    en: death cap
+  taxid: 67723
+- id: gerris-lacustris
+  name: Gerris lacustris
+  common:
+    en: common pond skater
+  taxid: 108914
+- id: notonecta-glauca
+  name: Notonecta glauca
+  common:
+    en: common backswimmer
+  taxid: 260537
+- id: lymnaea-stagnalis
+  name: Lymnaea stagnalis
+  common:
+    en: great pond snail
+  taxid: 6523
+- id: asellus-aquaticus
+  name: Asellus aquaticus
+  common:
+    en: water slater
+  taxid: 92525
+- id: ephemera-vulgata
+  name: Ephemera vulgata
+  taxid: 364141
+  note: A mayfly whose larvae dig in mud.
+- id: triturus-cristatus
+  name: Triturus cristatus
+  common:
+    en: great crested newt
+  taxid: 8323
+- id: batrachochytrium-dendrobatidis
+  name: Batrachochytrium dendrobatidis
+  common:
+    en: amphibian chytrid fungus
+  taxid: 109871
+  marks: [pathogen]
+- id: hypogymnia-physodes
+  name: Hypogymnia physodes
+  common:
+    en: monk's-hood lichen
+  taxid: 87259

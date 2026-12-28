@@ -1,0 +1,10 @@
+key: gbifnearhome2026
+type: web
+authors: ['GBIF.org']
+title: 'Occurrence search, two squares and one butterfly, 28 December 2026'
+publisher: 'Global Biodiversity Information Facility'
+url: https://www.gbif.org/occurrence/search?country=GB&taxon_key=1919712
+year: 2026
+accessed: 2026-12-28
+open: true
+note: 'Counts read with the open interface. The questions, the counts and the data sets are in data/L5/records-near-home.'
