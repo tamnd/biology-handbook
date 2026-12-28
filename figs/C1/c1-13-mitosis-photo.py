@@ -3,9 +3,13 @@ metaphase, anaphase and telophase. This library cannot embed a raster photograph
 schematic stand-in for the micrograph: the chromosomes are drawn dark as the stain shows them, the spindle as fine
 lines. Schematic, not to scale."""
 
-from bhb.figlib import figure
+import numpy as np
 
-from _c1_13 import FOLLOW, cell, chromo_rod, chromo_x, fibre, nucleus, pole
+from _c1_kit import inches
+from bhb.figlib import figure
+from bhb.figlib.bio import shape
+from _c1_13 import pole, stage
+
 
 CODE = "C1"
 
@@ -15,46 +19,16 @@ LP = lambda cx: (cx - 1.05, 0)   # noqa: E731  a pole near the left edge of a ce
 RP = lambda cx: (cx + 1.05, 0)   # noqa: E731  a pole near the right edge
 
 
-@figure("c1-13-mitosis-photo", size=(4.5, 1.9),
-        alt="Four dividing cells in a row as seen down a stained light microscope, a schematic stand-in for a "
-            "photograph. Prophase: a round cell with short dark paired rods condensing inside a fading nucleus. "
-            "Metaphase: the chromosomes in a tight dark row across the middle, with fine spindle fibres to each side. "
-            "Anaphase: two groups of chromosomes moving apart. Telophase: two groups at the ends with a shallow "
-            "furrow between them.")
+@figure("c1-13-mitosis-photo", size=(4.54, 1.55),
+        alt="Four drawings of dividing cells of a newt lung, as a microscope shows them when they are stained so"
+            " the chromosomes are dark and the spindle fibres are fine lines. One cell shows loose paired rods,"
+            " one shows a tight row across the middle, one shows two separating groups, and one shows two groups"
+            " almost fully parted.")
 def mitosis_photo(c):
-    stages = ("prophase", "metaphase", "anaphase", "telophase")
-    for cx, stage in zip(XS, stages):
-        cell(c, (cx, 0), R)
-        c.text((cx, -R - 0.15), stage, pos="below", color="muted", size="footnotesize")
-
-    # prophase: condensing paired rods in a fading nucleus
-    cx = XS[0]
-    nucleus(c, (cx, 0), 0.85, dashed=True, fill=False)
-    chromo_x(c, (cx - 0.3, 0.25), h=0.3, spread=0.12, color=FOLLOW, width=2.4)
-    chromo_x(c, (cx + 0.3, 0.1), h=0.3, spread=0.12, width=2.4)
-    chromo_x(c, (cx, -0.4), h=0.3, spread=0.12, width=2.4)
-
-    # metaphase: a tight row across the middle
-    cx = XS[1]
-    pole(c, LP(cx), reach=0.28)
-    pole(c, RP(cx), reach=0.28)
-    for dy, acc in ((0.55, False), (0.0, True), (-0.55, False)):
-        chromo_x(c, (cx, dy), h=0.28, spread=0.12, color=FOLLOW if acc else "dna", width=2.4)
-        fibre(c, LP(cx), (cx - 0.13, dy))
-        fibre(c, RP(cx), (cx + 0.13, dy))
-
-    # anaphase: two groups moving apart
-    cx = XS[2]
-    pole(c, LP(cx), reach=0.28)
-    pole(c, RP(cx), reach=0.28)
-    for dy, acc in ((0.5, False), (0.0, True), (-0.5, False)):
-        chromo_rod(c, (cx - 0.5, dy), h=0.24, color=FOLLOW if acc else "dna", width=2.4)
-        chromo_rod(c, (cx + 0.5, dy), h=0.24, color=FOLLOW if acc else "dna", width=2.4)
-
-    # telophase: two groups at the ends, a shallow furrow
-    cx = XS[3]
-    for sx in (-0.6, 0.6):
-        for dy in (0.3, 0.0, -0.3):
-            chromo_rod(c, (cx + sx, dy), h=0.2, color="dna", width=2.4)
-    c.segment((cx, R - 0.15), (cx, R - 0.5), color="ink", width=1.0)
-    c.segment((cx, -R + 0.15), (cx, -R + 0.5), color="ink", width=1.0)
+    inches(c, 4.54, 1.55)
+    # Eleven pairs, as in a newt, all in the one dark colour of a stain.
+    rs = shape.rng("newt")
+    many = tuple((0.34 + 0.2 * rs.uniform(), "ink", y) for y in np.linspace(0.64, -0.64, 11))
+    for x, name, words in ((0.52, "pro", "prophase"), (1.6, "meta", "metaphase"), (2.68, "ana", "anaphase"), (3.83, "telo", "telophase")):
+        stage(c, (x, 0.88), 0.49, name, chromosomes=many)
+        c.text((x, 0.14), words, pos="center")

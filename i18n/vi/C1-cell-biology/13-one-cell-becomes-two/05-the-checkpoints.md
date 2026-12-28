@@ -1,7 +1,7 @@
 ---
 title: Các điểm kiểm soát
 source: content/C1-cell-biology/13-one-cell-becomes-two/05-the-checkpoints.md
-source_hash: 725f70ee
+source_hash: 5cb02fd6
 translator: agent:vi-c1-13
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Có ba điểm kiểm soát chính, trình bày ở @fig:checkpoints-map.
 - Ở điểm kiểm soát G2, tế bào hỏi liệu toàn bộ DNA của nó đã được sao chưa, một lần và đầy đủ, và liệu có phần nào bị hỏng không. Nếu một bản sao chưa trọn hoặc bị gãy, tế bào chờ ở G2 và cố vá nó trước nguyên phân.
 - Ở [[spindle-checkpoint>|điểm kiểm soát thoi]], trong nguyên phân, tế bào hỏi liệu mọi nhiễm sắc thể có bị thoi bắt từ cả hai cực không. Cho tới khi cái cuối cùng được bám, nó không bắt đầu kì sau.
 
-::: figure fig:checkpoints-map {fig=c1-13-checkpoints-map width=0.75 alt="Đồng hồ chu kì tế bào từ mục 2, với ba cổng vẽ trên vòng. Một cổng gần cuối G1 ghi điểm kiểm soát G1, liệu nó đủ lớn chưa và DNA có lành không. Một cổng ở cuối G2 ghi điểm kiểm soát G2, liệu toàn bộ DNA đã sao và nguyên vẹn chưa. Một cổng bên trong M, giữa kì giữa và kì sau, ghi điểm kiểm soát thoi, liệu mọi nhiễm sắc thể đã bị bắt từ cả hai phía chưa. Mỗi cổng có một biển dừng được nhấc lên khi điều kiện được thỏa."}
+::: figure fig:checkpoints-map {fig=c1-13-checkpoints-map width=0.75 alt="Đồng hồ chu kì tế bào từ mục 2, với ba cổng vẽ trên vòng. Một cổng gần cuối G1 ghi điểm kiểm soát G1, liệu nó đủ lớn chưa và DNA có lành không. Một cổng ở cuối G2 ghi điểm kiểm soát G2, liệu toàn bộ DNA đã sao và nguyên vẹn chưa. Một cổng bên trong M, giữa kì giữa và kì sau, ghi điểm kiểm soát thoi, liệu mọi nhiễm sắc thể đã bị bắt từ cả hai phía chưa. Mỗi cổng có một biển dừng."}
 Ba điểm kiểm soát chính trên vòng. Mỗi điểm là một cổng đóng cho tới khi điều kiện của nó được thỏa. Điểm kiểm soát thoi nằm giữa kì giữa và kì sau: nó giữ việc cắt chất keo chị em cho tới khi nhiễm sắc thể cuối cùng được bám.
 :::
 

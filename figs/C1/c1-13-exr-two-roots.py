@@ -4,9 +4,10 @@ The numbers are made up for the problem. A plot of our own, aspect auto."""
 
 import numpy as np
 
+from _c1_kit import plot_in
 from bhb.figlib import figure, physics as ph
-
 from _c1_13 import FOLLOW
+
 
 CODE = "C1"
 
@@ -16,26 +17,17 @@ assert abs(np.mean(A) - 0.10) < 1e-9
 assert abs(np.mean(B) - 0.04) < 1e-9
 
 
-def _se(v):
-    return float(np.std(v, ddof=1) / np.sqrt(len(v)))
-
-
-@figure("c1-13-exr-two-roots", size=(3.45, 2.6), aspect="auto",
-        alt="A chart with two groups of five points. Group A, on the left, scatters around a mitotic index of 0.10; "
+@figure("c1-13-exr-two-roots", size=(3.47, 2.3), alt="A chart with two groups of five points. Group A, on the left, scatters around a mitotic index of 0.10; "
             "group B, on the right, scatters around 0.04. A rust-red bar marks the mean of each group with a small "
             "error bar. The two means do not overlap.")
 def exr_two_roots(c):
-    f = ph.Frame(c, (0, 3), (0, 0.14), box=(0, 0, 3.4, 2.6))
-    f.axes("", r"\text{mitotic index}", "", "", xticks=[], yticks=[0, 0.05, 0.10], over=(0.25, 0.2))
-
-    rng = np.random.default_rng(7)
-    for cx, vals, name in ((1.0, A, "A"), (2.0, B, "B")):
-        jit = rng.uniform(-0.22, 0.22, size=len(vals))
-        for dx, v in zip(jit, vals):
-            c.point(f(cx + dx, v), color="muted", r=1.8)
-        m, se = float(np.mean(vals)), _se(vals)
-        l, r = f(cx - 0.3, m), f(cx + 0.3, m)
-        c.segment((l[0], l[1]), (r[0], r[1]), color=FOLLOW, width=1.4)
-        f.errorbars([cx + 0.3], [m], yerr=[se], color=FOLLOW)
-        base = f(cx, 0)
-        c.text((base[0], base[1] - 0.1), name, pos="below", color="ink", size="footnotesize")
+    f = plot_in(c, 3.47, 2.3, (0, 3), (0, 0.15), y="mitotic index", left=0.42, foot=0.32, xticks=[],
+                yticks=[0, 0.05, 0.1, 0.15])
+    for x, name, vals in ((0.8, "A", A), (2.1, "B", B)):
+        m = float(np.mean(vals))
+        se = float(np.std(vals, ddof=1) / np.sqrt(len(vals)))
+        for k, v in enumerate(vals):
+            c.circle(f(x + (-0.24, 0.12, -0.08, 0.24, 0.02)[k], v), 0.035, fill="ink", color=None)
+        c.segment(f(x - 0.4, m), f(x + 0.55, m), color=FOLLOW, width=1.4)
+        f.errorbars([x + 0.55], [m], yerr=[se], color=FOLLOW)
+        c.text((f(x, 0)[0], f(x, 0)[1]), name, pos="below", gap=4)

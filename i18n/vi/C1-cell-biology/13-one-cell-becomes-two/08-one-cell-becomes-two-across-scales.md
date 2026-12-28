@@ -1,14 +1,14 @@
 ---
 title: Xuyên các thang bậc
 source: content/C1-cell-biology/13-one-cell-becomes-two/08-one-cell-becomes-two-across-scales.md
-source_hash: 3faf6337
+source_hash: 69dff7d3
 translator: agent:vi-c1-13
 reviewed_by: ""
 ---
 
 Hãy lấy một quy tắc, "sao cả bộ, rồi trao một bản cho mỗi tế bào mới", và đi với nó từ một vi khuẩn đơn lẻ tới cả một cơ thể. @fig:division-across-life cho thấy các chặng.
 
-::: figure fig:division-across-life {fig=c1-13-division-across-life width=1 alt="Bốn chặng trên một đường từ trái sang phải. Thứ nhất, một vi khuẩn: một vòng DNA được sao, hai vòng chuyển về hai đầu, tế bào thắt làm hai. Thứ hai, một tế bào nấm men mọc một chồi nhỏ nhận một nhân và tách ra. Thứ ba, một tế bào động vật phân chia với một thoi đầy đủ, như trong chương này. Thứ tư, một cơ thể vẽ thành một cây các lần phân chia từ một tế bào ở gốc tới nhiều tế bào ở tán, với các mũi tên ở một vết thương da và trong tủy xương."}
+::: figure fig:division-across-life {fig=c1-13-division-across-life width=1 alt="Bốn chặng trên một đường từ trái sang phải. Thứ nhất, một vi khuẩn: một vòng DNA được sao, hai vòng chuyển về hai đầu, tế bào thắt làm hai. Thứ hai, một tế bào nấm men với một chồi nhỏ, nhân của nó kéo dài vào chồi. Thứ ba, một tế bào động vật phân chia với một thoi đầy đủ, như trong chương này. Thứ tư, một cơ thể vẽ thành một cây các lần phân chia từ một tế bào ở gốc tới nhiều tế bào ở tán, với các mũi tên ở một vết thương da và trong tủy xương."}
 Phân chia xuyên sự sống. Một vi khuẩn sao một vòng DNA và thắt làm hai. Một nấm men nảy chồi. Một tế bào động vật dùng một thoi. Cả một cơ thể là một cây gồm những lần phân chia như vậy từ một tế bào. Không theo tỉ lệ.
 :::
 

@@ -41,7 +41,7 @@ Một tế bào HeLa đi một vòng trong \qty{24}{h}: \qty{11}{h} ở G1, \qty
 3. Rễ nào đang phân chia nhanh hơn? Hãy nói làm sao bạn có thể biết từ chỉ số thôi, trước khi bạn tính ra chu kì.
 :::
 
-::: figure fig:exr-two-roots {fig=c1-13-exr-two-roots width=0.65 alt="Một biểu đồ với hai nhóm năm điểm mỗi nhóm. Nhóm A rải quanh một chỉ số nguyên phân 0.10, nhóm B quanh 0.04. Một cột đánh dấu trung bình của mỗi nhóm với sai số của nó. Các trung bình không chồng lên nhau."}
+::: figure fig:exr-two-roots {fig=c1-13-exr-two-roots width=0.65 alt="Một biểu đồ với hai nhóm năm điểm mỗi nhóm. Nhóm A rải quanh một chỉ số nguyên phân 0,10, nhóm B quanh 0,04. Một cột đánh dấu trung bình của mỗi nhóm với sai số của nó. Các trung bình không chồng lên nhau."}
 Chỉ số nguyên phân của năm chóp từ mỗi rễ trong hai rễ, trong @exr:two-roots.
 :::
 

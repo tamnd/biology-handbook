@@ -3,48 +3,34 @@ drawn in the rust-red accent because the gates are the point of this figure. A g
 of G2, and one inside M between metaphase and anaphase. Each gate holds the loop until its condition is met. A drawing
 of our own, schematic, not to scale."""
 
+from _c1_kit import inches, lines
 from bhb.figlib import figure
+from _c1_13 import FOLLOW, PHASE, gate, phase_arcs, polar, ring_wedge
 
-from _c1_13 import CHROMO, FOLLOW, phase_arcs, polar, ring_wedge
 
 CODE = "C1"
 
-# The phases in grey and DNA blue so the accent is free for the gates.
-COLR = {"G1": "muted", "S": CHROMO, "G2": "muted", "M": "mutedtext"}
 
-# Each gate: angle on the loop, short name, condition line, radius of the stop sign on that angle, the anchor of
-# the label block, and the side the text reads to. The two gates of G2 and M sit close at the top, so their stop
-# signs go out at different radii and their labels split to the two sides, each with a short leader.
-GATES = (
-    (-75, "G1 gate", "big enough, DNA sound", 0.26, (0.70, -1.78), "right"),
-    (-255, "G2 gate", "all DNA copied, undamaged", 0.23, (-1.05, 1.28), "left"),
-    (-262.5, "spindle gate", "every chromosome gripped", 0.60, (0.35, 1.78), "right"),
-)
-
-
-def stop_sign(c, center, r):
-    """A small octagon, a stop sign, in the accent."""
-    pts = [polar(center, r, a) for a in range(22, 382, 45)]
-    c.polygon(pts, color=FOLLOW, width=1.1, fill="white")
-
-
-@figure("c1-13-checkpoints-map", size=(3.95, 3.4),
-        alt="The cell cycle clock from section 2, with three gates on the loop drawn in rust red. A gate near the end "
-            "of G1 is labelled G1 gate, big enough and DNA sound. A gate at the end of G2 is labelled G2 gate, all DNA "
-            "copied and undamaged. A gate inside M, between metaphase and anaphase, is labelled spindle gate, every "
-            "chromosome gripped. Each gate holds the loop until its condition is met.")
+@figure("c1-13-checkpoints-map", size=(4.0, 3.05),
+        alt="The cell cycle clock from section 2, with three gates drawn on the loop. A gate near the end of G1"
+            " is labelled G1 checkpoint, is it large enough and is the DNA sound. A gate at the end of G2 is"
+            " labelled G2 checkpoint, is all the DNA copied and undamaged. A gate inside M, between metaphase and"
+            " anaphase, is labelled spindle checkpoint, is every chromosome gripped from both sides. Each gate has"
+            " a stop sign.")
 def checkpoints_map(c):
-    center = (0, 0)
-    r_in, r_out = 0.72, 1.12
+    inches(c, 4.0, 3.05)
+    m, r0, r1 = (1.95, 1.28), 0.5, 0.88
     for name, low, high, mid in phase_arcs():
-        ring_wedge(c, center, r_in, r_out, low, high, COLR[name], k=0.5)
-        c.text(polar(center, (r_in + r_out) / 2, mid), name, pos="center", color="white", size="footnotesize")
-
-    for deg, short, cond, sign_r, (lx, ly), pos in GATES:
-        # a bar across the ring at the gate, a stop sign out on that angle, a short leader to the label block
-        c.segment(polar(center, r_in - 0.08, deg), polar(center, r_out + 0.08, deg), color=FOLLOW, width=1.6)
-        sign = polar(center, r_out + sign_r, deg)
-        stop_sign(c, sign, 0.13)
-        c.segment(sign, (lx, ly), color=FOLLOW, width=0.6, dash="dotted")
-        c.text((lx, ly + 0.11), short, pos=pos, color=FOLLOW, size="footnotesize")
-        c.text((lx, ly - 0.11), cond, pos=pos, color="muted", size="footnotesize")
+        ring_wedge(c, m, r0, r1, low, high, PHASE[name])
+        p = polar(m, 0.69 if name != "M" else 0.38, mid)
+        c.text(p, name, pos="center", color=FOLLOW if name == "M" else "ink")
+    # The angle of each gate on the ring, the radius of its sign, and its words.
+    for a, r, x, y, side, name, words in (
+            (-68, 1.02, 2.55, 0.32, "right", "G1 checkpoint", r"big enough,\\DNA sound"),
+            (105, 1.02, 1.38, 2.52, "left", "G2 checkpoint", r"all DNA copied,\\undamaged"),
+            (96, 1.28, 2.05, 2.72, "right", "spindle checkpoint", r"every chromosome\\gripped")):
+        c.segment(polar(m, r0 - 0.03, a), polar(m, r, a), color=FOLLOW, width=1.8)
+        gate(c, polar(m, r, a))
+        align = "left" if side == "right" else "right"
+        c.text((x, y + 0.02), name, pos=side, color=FOLLOW, gap=0)
+        lines(c, (x, y - 0.26), words, pos=side, align=align, gap=0)

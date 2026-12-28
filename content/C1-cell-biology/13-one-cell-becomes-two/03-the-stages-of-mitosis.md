@@ -11,17 +11,17 @@ title: The stages of mitosis
 4. *Anaphase.* The glue that holds each pair of sisters is cut, all at once. The two sisters of every chromosome come apart, and the fibres pull one sister of each toward each end. Now each end of the cell has a full set.
 5. *Telophase.* A new membrane forms around each of the two sets. The chromosomes unwind again. There are now two nuclei in one cell. The sharing of the chromosomes is done; the splitting of the cell follows in @sec:two-cells-from-one.
 
-::: figure fig:mitosis-strip {fig=c1-13-mitosis-strip width=1 alt="Five panels in a row showing one round animal cell. Panel 1, prophase: short paired rods inside the nucleus, two star-shaped centrosomes outside it sending out fibres. Panel 2, prometaphase: the nuclear membrane is gone, fibres reach in and touch the chromosomes. Panel 3, metaphase: all chromosomes line up in a single row across the middle, fibres running to both ends. Panel 4, anaphase: each chromosome has split, and the halves move toward the two ends. Panel 5, telophase: two groups of chromosomes at the two ends, each wrapped in a new membrane. Each panel is numbered to match the steps."}
-The five stages of mitosis in an animal cell, drawn to match the steps of @mech:mitosis. Follow one chromosome, drawn darker, from a joined pair in panel 1 to a single copy at each end in panel 4. Not to scale.
+::: figure fig:mitosis-strip {fig=c1-13-mitosis-strip width=1 alt="Five panels in two rows showing one round animal cell, with a key of the parts. Panel 1, prophase: short paired rods inside the nucleus, two star-shaped centrosomes outside it sending out fibres. Panel 2, prometaphase: the nuclear membrane is gone, fibres reach in and touch the chromosomes. Panel 3, metaphase: all chromosomes line up in a single row across the middle, fibres running to both ends. Panel 4, anaphase: each chromosome has split, and the halves move toward the two ends. Panel 5, telophase: two groups of chromosomes at the two ends, each wrapped in a new membrane. Each panel is numbered to match the steps."}
+The five stages of mitosis in an animal cell, drawn to match the steps of @mech:mitosis. Follow one chromosome, drawn in red, from a joined pair in panel 1 to a single copy at each end in panel 4. Not to scale.
 :::
 :::
 
 ## Reading the stages in a worked example
 
-The stages are defined by the chromosomes, so you can name the stage of a cell from a single photograph. @fig:mitosis-photo shows real cells caught at different stages.
+The stages are defined by the chromosomes, so you can name the stage of a cell from a single photograph. @fig:mitosis-photo draws cells caught at different stages.
 
-::: figure fig:mitosis-photo {fig=c1-13-mitosis-photo width=0.85 alt="Four microscope images of dividing cells of a newt lung, stained so the chromosomes are dark and the spindle fibres are fine lines. One cell shows loose paired rods, one shows a tight row across the middle, one shows two separating groups, and one shows two groups almost fully parted."}
-Dividing cells of a newt lung, each caught at a different stage. Name the stage of each by the rule: paired and loose is prophase, a single row is metaphase, two moving groups is anaphase. The images come from an open library and not from our own work.
+::: figure fig:mitosis-photo {fig=c1-13-mitosis-photo width=0.85 alt="Four drawings of dividing cells of a newt lung, as a microscope shows them when they are stained so the chromosomes are dark and the spindle fibres are fine lines. One cell shows loose paired rods, one shows a tight row across the middle, one shows two separating groups, and one shows two groups almost fully parted."}
+Dividing cells of a newt lung, each caught at a different stage. Name the stage of each by the rule: paired and loose is prophase, a single row is metaphase, two moving groups is anaphase. The pictures are drawings, not photographs.
 :::
 
 ::: example ex:name-the-stage (Name the stage)

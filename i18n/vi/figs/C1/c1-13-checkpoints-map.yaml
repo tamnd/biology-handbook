@@ -1,7 +1,7 @@
 # C1, Chapter 13, fig:checkpoints-map. Vietnamese labels.
-"G1 gate": "cổng G1"
-"big enough, DNA sound": "đủ lớn, DNA lành"
-"G2 gate": "cổng G2"
-"all DNA copied, undamaged": "DNA sao xong, không hỏng"
-"spindle gate": "cổng thoi"
-"every chromosome gripped": "mọi nhiễm sắc thể đã bám"
+"G1 checkpoint": "điểm kiểm soát G1"
+"G2 checkpoint": "điểm kiểm soát G2"
+"spindle checkpoint": "điểm kiểm soát thoi"
+"big enough,\\\\DNA sound": "đủ lớn,\\\\DNA lành"
+"all DNA copied,\\\\undamaged": "DNA đã sao đủ,\\\\không hỏng"
+"every chromosome\\\\gripped": "mọi nhiễm sắc thể\\\\đã bị bắt"

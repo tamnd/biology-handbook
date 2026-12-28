@@ -2,8 +2,8 @@
 title: One cell becomes two
 ---
 
-::: figure fig:opening-division {fig=c1-13-opening-division width=1 alt="Eight frames of one animal cell in a row, filmed down a microscope. In the first the cell is round with a clear nucleus. In the next the nucleus fades and a dark band of chromosomes lines up across the middle. Then the band splits into two groups that move to the ends. In the last frames the cell pinches in the middle and parts into two round cells, each with a new nucleus. A clock above each frame reads from 0 to 80 minutes."}
-One cell filmed through a division. The nucleus breaks down, the chromosomes line up and split into two equal groups, and the cell pinches in two. The whole division takes about an hour and a half. Each daughter cell carries a full set of chromosomes.
+::: figure fig:opening-division {fig=c1-13-opening-division width=1 alt="Eight drawings of one animal cell in two rows, as a film down a microscope would show it. In the first the cell is round with a clear nucleus. In the next the nucleus fades and a dark band of chromosomes lines up across the middle. Then the band splits into two groups that move to the ends. In the last frames the cell pinches in the middle and parts into two round cells, each with a new nucleus. A clock above each frame reads from 0 to 80 minutes."}
+One cell followed through a division, drawn as a film would show it. The nucleus breaks down, the chromosomes line up and split into two equal groups, and the cell pinches in two. The whole division takes about an hour and a half. Each daughter cell carries a full set of chromosomes.
 :::
 
 You began as one cell. By the time you were born, that cell had become about two trillion, and it is more than thirty trillion now. Every one of them came from the splitting of a cell that went before it. A cut on your hand closes because the cells at its edge divide. Your blood is made new because cells in your bones divide, about three hundred billion of them each day [@sender2021]. Division is how a body is built and how it is kept.
@@ -39,7 +39,7 @@ Answer these four questions first. If an answer does not come, read the place na
 
 The way through the chapter is in @fig:c1-13-chapter-map. The lab stands after @sec:two-cells-from-one, but you can start it at any time: onion roots take a few days to grow.
 
-::: figure fig:c1-13-chapter-map {fig=c1-13-chapter-map width=0.9 alt="A loop with five stops around a circle. The first stop, a full set for each, leads into the loop. On the loop are the cell cycle, the stages of mitosis, the spindle and the checkpoints. The loop closes at two cells from one, which returns to the start. The lab hangs below the loop."}
+::: figure fig:c1-13-chapter-map {fig=c1-13-chapter-map width=0.9 alt="A map of seven boxes, five of them joined in a loop. The first stop, a full set for each, leads into the loop. On the loop are the cell cycle, the stages of mitosis, the spindle and the checkpoints. The loop closes at two cells from one, which returns to the start. A dashed arrow leads from the last stop to the lab."}
 The cell cycle is a loop, and the chapter follows it once around. First comes the reason a full set must go to each cell (@sec:a-full-set-for-each). Then the loop itself (@sec:the-cell-cycle), the splitting of the nucleus (@sec:the-stages-of-mitosis and @sec:the-spindle), the checks that hold it (@sec:the-checkpoints), and the splitting of the cell (@sec:two-cells-from-one).
 :::
 

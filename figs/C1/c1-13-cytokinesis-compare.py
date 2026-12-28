@@ -3,49 +3,20 @@ steps. The animal cell pinches inward with a contractile ring; the plant cell bu
 plate. The ring and the plate, the structure that does the cut, are in the rust-red accent. Both cut in the middle.
 A drawing of our own, schematic, not to scale."""
 
+import math
+
 import numpy as np
 
+from _c1_kit import Part, inches
 from bhb.figlib import figure, tint
+from bhb.figlib.bio import shape
+from _c1_13 import CELL, CHROMO, ENVELOPE, FOLLOW, WALL, lead, nucleus, outline, stage, strands
 
-from _c1_13 import CYTO, ENVELOPE, FOLLOW, WALL
 
 CODE = "C1"
 
-RA = 1.15         # the radius of the animal cell
-BW, BH = 1.15, 1.05   # the half width and half height of the plant box
-COLX = {"animal": 2.4, "plant": 7.2}
-ROWY = (8.4, 4.6, 0.8)   # the three steps, top to bottom
 
-
-def nuclei(c, cx, cy, r=0.28):
-    for dx in (-0.45, 0.45):
-        c.circle((cx + dx, cy), r, color=ENVELOPE, width=1.1, fill=tint(ENVELOPE, 0.9))
-
-
-def animal(c, cx, cy, waist, ring):
-    a = np.linspace(0, 2 * np.pi, 140)
-    pts = [(cx + RA * (1 - waist * np.exp(-(np.sin(t) ** 2) * 6)) * np.cos(t), cy + RA * np.sin(t)) for t in a]
-    c.polygon(pts, color="ink", width=1.3, fill=tint(CYTO, 0.85))
-    nuclei(c, cx, cy)
-    if ring:
-        inner = RA * (1 - waist)
-        c.segment((cx - inner, cy), (cx + inner, cy), color=FOLLOW, width=1.8)
-
-
-def plant(c, cx, cy, stage):
-    c.rounded_rect(cx - BW, cy - BH, cx + BW, cy + BH, 0.12, color=WALL, width=2.6, fill=tint(CYTO, 0.85))
-    nuclei(c, cx, cy)
-    if stage == 1:
-        rng = np.random.default_rng(3)
-        for q in rng.uniform((cx - 0.8, cy - 0.08), (cx + 0.8, cy + 0.08), size=(7, 2)):
-            c.circle((q[0], q[1]), 0.07, color=FOLLOW, width=0.8, fill=tint(FOLLOW, 0.5))
-    elif stage == 2:
-        c.segment((cx - 0.45, cy), (cx + 0.45, cy), color=FOLLOW, width=1.8)
-    else:
-        c.segment((cx - BW, cy), (cx + BW, cy), color=FOLLOW, width=1.8)
-
-
-@figure("c1-13-cytokinesis-compare", size=(4.77, 3.0),
+@figure("c1-13-cytokinesis-compare", size=(4.81, 3.5),
         alt="Two columns of three steps. Left, an animal cell with no wall: first a round cell with two nuclei; then "
             "a rust-red contractile ring across the middle with a shallow furrow; then a deep furrow nearly pinching "
             "the cell in two. Right, a plant cell drawn as a box with a thick wall: first two nuclei with small "
@@ -53,15 +24,42 @@ def plant(c, cx, cy, stage):
             "plate reaching the side walls, the box now two cells. The animal pinches inward, the plant builds a wall "
             "outward, and both cut in the middle.")
 def cytokinesis_compare(c):
-    c.text((COLX["animal"], ROWY[0] + 1.7), "animal cell", pos="above", color="ink")
-    c.text((COLX["plant"], ROWY[0] + 1.7), "plant cell", pos="above", color="ink")
-    for i, y in enumerate(ROWY, start=1):
-        c.label((0.1, y), str(i), pos="right", color="muted", size="footnotesize")
-
-    animal(c, COLX["animal"], ROWY[0], waist=0.0, ring=False)
-    animal(c, COLX["animal"], ROWY[1], waist=0.28, ring=True)
-    animal(c, COLX["animal"], ROWY[2], waist=0.68, ring=True)
-
-    plant(c, COLX["plant"], ROWY[0], 1)
-    plant(c, COLX["plant"], ROWY[1], 2)
-    plant(c, COLX["plant"], ROWY[2], 3)
+    inches(c, 4.81, 3.5)
+    xa, xp = 1.12, 3.2
+    c.text((xa, 3.24), "animal cell", pos="center")
+    c.text((xp, 3.24), "plant cell", pos="center")
+    for k, pinch in enumerate((0.0, 0.3, 0.84)):
+        y = 2.58 - 1.04 * k
+        c.text((0.1, y), str(k + 1), pos="center", color="accent")
+        d = Part(c, (xa, y))
+        c.polygon(np.array(outline(0.76 + 0.03 * k, 0.45, 0) if not k else outline(0.76 + 0.03 * k, 0.45, pinch) * [1, 1]) + (xa, y), fill=CELL, color="ink", width=1.4)
+        for s in (-1, 1):
+            nucleus(c, (xa + s * (0.42 + 0.02 * k), y), 0.19)
+            strands(c, (xa + s * (0.42 + 0.02 * k), y), 0.19, [CHROMO] * 2, f"a{k}{s}")
+        if k:                                               # the ring under the membrane, seen nearly from the side
+            h = 0.45 * (1 - pinch) - 0.03
+            w = 0.09 if k == 1 else 0.035
+            q = [(xa + w * math.cos(t), y + h * math.sin(t)) for t in np.linspace(0, 2 * math.pi, 60)]
+            c.path(q, color="accent", width=2.0, closed=True)
+        # The plant cell: a box with a stiff wall.
+        a, b = 0.72, 0.43
+        c.polygon(shape.place(shape.blob(a, b, rough=0, power=9, n=120), (xp, y)), fill=tint(WALL, 0.4), color="ink", width=0.8)
+        c.polygon(shape.place(shape.blob(a - 0.07, b - 0.07, rough=0, power=9, n=120), (xp, y)), fill=CELL, color="ink", width=0.8)
+        for s in (-1, 1):
+            nucleus(c, (xp + s * 0.38, y), 0.18)
+            strands(c, (xp + s * 0.38, y), 0.18, [CHROMO] * 2, f"p{k}{s}")
+        if k == 0:
+            rs = shape.rng("sacs")
+            for j, v in enumerate(np.linspace(-0.17, 0.17, 6)):
+                c.circle((xp + rs.uniform(-0.045, 0.045), y + v), 0.032, color="accent", width=0.8, fill=tint("accent", 0.7))
+        elif k == 1:
+            c.polygon(shape.place(shape.capsule(0.4, 0.05, 60), (xp, y), 90), fill=tint("accent", 0.4), color="accent", width=0.8)
+            for v in (-0.26, 0.26):
+                c.circle((xp + 0.01, y + v), 0.03, color="accent", width=0.8, fill=tint("accent", 0.7))
+        else:
+            c.polygon([(xp - 0.03, y - 0.37), (xp + 0.03, y - 0.37), (xp + 0.03, y + 0.37), (xp - 0.03, y + 0.37)], fill=tint("accent", 0.4), color="accent", width=0.8)
+    for p, words, q in (((2.0, 1.94), "ring", (xa + 0.06, 1.77)), ((2.0, 0.92), "furrow", (xa + 0.06, 0.66)),
+                        ((4.04, 2.98), "sacs", (xp + 0.07, 2.72)), ((4.04, 1.94), "plate", (xp + 0.04, 1.68)),
+                        ((4.04, 0.92), "new wall", (xp + 0.04, 0.68))):
+        lead(c, p, q)
+        c.text(p, words, pos="right", gap=1)
