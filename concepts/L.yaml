@@ -286,28 +286,28 @@
     vi: bẫy ảnh
   forms:
     en: [camera traps]
-  home: L5/09-signs-of-the-unseen
+  home: L5/09-signs-of-the-unseen/05-a-camera-that-waits
   prerequisites: []
 - id: plant-gall
   term:
     en: plant gall
   forms:
     en: [plant galls]
-  home: L5/09-signs-of-the-unseen
+  home: L5/09-signs-of-the-unseen/04-written-on-a-leaf
   prerequisites: []
 - id: leaf-mine
   term:
     en: leaf mine
   forms:
     en: [leaf mines]
-  home: L5/09-signs-of-the-unseen
+  home: L5/09-signs-of-the-unseen/04-written-on-a-leaf
   prerequisites: []
 - id: animal-sign
   term:
     en: animal sign
   forms:
     en: [animal signs]
-  home: L5/09-signs-of-the-unseen
+  home: L5/09-signs-of-the-unseen/01-four-prints-in-the-mud
   prerequisites: []
 - id: transect
   term:
@@ -315,13 +315,13 @@
     vi: tuyến lấy mẫu
   forms:
     en: [transects]
-  home: L5/12-a-fair-sample
+  home: L5/12-a-fair-sample/03-a-line-across-a-change
   prerequisites: []
 - id: sampling-effort
   term:
     en: sampling effort
     vi: nỗ lực lấy mẫu
-  home: L5/12-a-fair-sample
+  home: L5/12-a-fair-sample/05-an-hour-or-a-day
   prerequisites: []
 - id: voucher-specimen
   term:
@@ -335,21 +335,21 @@
     en: lichen growth form
   forms:
     en: [lichen growth forms]
-  home: L5/10-fungi-lichens-and-mosses
+  home: L5/10-fungi-lichens-and-mosses/03-a-life-together
   prerequisites: [lichen]
 - id: bioindicator
   term:
     en: bioindicator
   forms:
     en: [bioindicators]
-  home: L5/10-fungi-lichens-and-mosses
+  home: L5/10-fungi-lichens-and-mosses/04-lichens-air-and-time
   prerequisites: []
 - id: spore-print
   term:
     en: spore print
   forms:
     en: [spore prints]
-  home: L5/10-fungi-lichens-and-mosses
+  home: L5/10-fungi-lichens-and-mosses/05-how-to-look-at-a-mushroom
   prerequisites: []
 - id: flight-distance
   term:
