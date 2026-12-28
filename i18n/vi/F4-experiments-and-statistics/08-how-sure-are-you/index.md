@@ -1,13 +1,13 @@
 ---
 title: Bạn chắc đến đâu
 source: content/F4-experiments-and-statistics/08-how-sure-are-you/index.md
-source_hash: 6e9a3464
+source_hash: 16e3bffd
 translator: agent:f4-ch08
 reviewed_by: ""
 ---
 
 ::: figure fig:f4-08-opening-plate {fig=f4-08-opening-plate width=1 alt="Hai đường cong hình chuông vẽ trên cùng một thang ngang của chiều dài lá tính bằng xentimét, cả hai cùng tâm trên một vạch. Đường cong rộng và thấp mang nhãn độ tản của các lá riêng lẻ, và một ghi chú nói đây là độ lệch chuẩn và một mẫu lớn hơn không làm nó nhỏ lại. Đường cong hẹp và cao mang nhãn độ tản của trung bình mẫu, và một ghi chú nói đây là sai số chuẩn và nó nhỏ lại khi mẫu lớn lên. Một dấu ngoặc dưới đường cong rộng trải nhiều xentimét, còn một dấu ngoặc ngắn hơn nhiều dưới đường cong hẹp chỉ trải một phần nhỏ của một xentimét. Một chú thích viết một bên đo các lá, bên kia đo mức bạn biết trung bình của chúng."}
-Hai kiểu độ tản trên cùng một thang. Đường cong rộng là độ tản của các lá riêng lẻ, mà một mẫu lớn hơn không làm nhỏ lại. Đường cong hẹp là độ tản của trung bình mẫu, mà có nhỏ lại khi mẫu lớn lên. Chương này nói về cách phân biệt hai cái và cách nói bạn chắc đến đâu về một trung bình.
+Hai kiểu độ tản trên cùng một thang. Các con số được đặt ra cho chương này. Đường cong rộng là độ tản của các lá riêng lẻ, mà một mẫu lớn hơn không làm nhỏ lại. Đường cong hẹp là độ tản của trung bình mẫu, mà có nhỏ lại khi mẫu lớn lên. Chương này nói về cách phân biệt hai cái và cách nói bạn chắc đến đâu về một trung bình.
 :::
 
 Bạn đã đo một mẫu và tính được trung bình của nó. Trung bình của bốn mươi lá của bạn là \qty{6.2}{cm}. Giờ đến câu hỏi mà cả nghiên cứu xoay quanh: bạn chắc đến đâu? Nếu bạn đã hái bốn mươi lá khác từ cùng cái cây, bạn sẽ được một trung bình khác, cao hoặc thấp hơn \qty{6.2}{cm} một chút. Trung bình thật của tất cả lá trên cây là một con số cố định mà bạn không thấy được, còn \qty{6.2}{cm} của bạn là một ước đoán nó, làm từ một mẫu. Chương này đo mức tốt của ước đoán ấy.

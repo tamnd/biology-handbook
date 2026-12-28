@@ -1,13 +1,13 @@
 ---
 title: Phép xáo
 source: content/F4-experiments-and-statistics/09-the-shuffle/index.md
-source_hash: 34e63ac2
+source_hash: 11c74e15
 translator: agent:f4-ch09
 reviewed_by: ""
 ---
 
 ::: figure fig:f4-09-opening-plate {fig=f4-09-opening-plate width=1 alt="Hai ô của cùng sáu chiều dài rễ. Ô bên trái, mang tiêu đề điều ta đã thấy, cho thấy ba rễ đối chứng là vòng tròn rỗng nằm thấp trên thang, gần mười một tới mười bảy, và ba rễ xử lí là vòng tròn đặc nằm cao trên thang, gần hai mươi tới hai mươi sáu. Một vạch ngắn đánh dấu trung bình mỗi nhóm, mười bốn cho đối chứng và hai mươi ba cho xử lí, và một ngoặc giữa hai trung bình mang nhãn chín milimét. Ô bên phải, mang tiêu đề một lần xáo, cho thấy cùng sáu điểm ở cùng độ cao, nhưng các nhãn rỗng và đặc đã được chia lại ngẫu nhiên, nên hai điểm cao giờ rỗng và hai điểm thấp giờ đặc. Hai trung bình nhóm đã xích lại gần nhau và ngoặc giữa chúng ngắn đi. Nếu phân bón không làm gì, các nhãn là của ta để tráo, và phần lớn lần tráo cho một khoảng cách nhỏ."}
-Cùng sáu chiều dài rễ, hai lần. Bên trái là các rễ như thí nghiệm đã gán nhãn: ba rễ đối chứng nằm thấp, ba rễ xử lí nằm cao, và một khoảng cách chín milimét giữa hai trung bình nhóm. Bên phải cùng sáu con số giữ nguyên độ cao, nhưng các nhãn đối chứng và xử lí đã được chia lại ngẫu nhiên. Khoảng cách giữa các trung bình đã co lại. Chương này hỏi một lần chia nhãn ngẫu nhiên cho ra khoảng cách rộng bằng cái bạn đã thấy bao nhiêu lần, và lấy phép đếm đó làm phép kiểm định.
+Cùng sáu chiều dài rễ, hai lần. Các chiều dài được đặt ra cho chương này. Bên trái là các rễ như thí nghiệm đã gán nhãn: ba rễ đối chứng nằm thấp, ba rễ xử lí nằm cao, và một khoảng cách chín milimét giữa hai trung bình nhóm. Bên phải cùng sáu con số giữ nguyên độ cao, nhưng các nhãn đối chứng và xử lí đã được chia lại ngẫu nhiên. Khoảng cách giữa các trung bình đã co lại. Chương này hỏi một lần chia nhãn ngẫu nhiên cho ra khoảng cách rộng bằng cái bạn đã thấy bao nhiêu lần, và lấy phép đếm đó làm phép kiểm định.
 :::
 
 Bạn đã chạy một thí nghiệm công bằng. Ba cây con được bón một loại phân và ba cây được tưới nước lã, các rễ được đo sau một tuần, và các rễ xử lí hóa ra dài hơn: trung bình hai mươi ba milimét so với mười bốn của đối chứng, một khoảng cách chín milimét. Thiết kế vững và phép đo cẩn thận. Vẫn còn một câu hỏi đứng giữa bạn và lời khẳng định rằng phân bón có tác dụng. Liệu cái may của lần bốc thăm có thể trao cho bạn một khoảng cách rộng thế này ngay cả khi phân bón chẳng làm gì cả hay không?
