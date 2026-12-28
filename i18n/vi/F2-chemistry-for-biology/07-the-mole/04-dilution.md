@@ -1,7 +1,7 @@
 ---
 title: Pha loãng
 source: content/F2-chemistry-for-biology/07-the-mole/04-dilution.md
-source_hash: af3710e1
+source_hash: c9a66706
 translator: agent:f2-ch07
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Vậy bạn đong \qty{10}{mL} dung dịch gốc, rót vào một ống đong, v
 
 Đôi khi bạn cần một dung dịch loãng hơn dung dịch gốc hàng nghìn hay hàng triệu lần. Bạn không thể đong một phần triệu lít bằng mắt. Mẹo là pha loãng theo các bước, mỗi bước theo cùng một hệ số nhỏ, và để các hệ số nhân lên. Đây là một chuỗi pha loãng liên tiếp, và @fig:f2-07-serial-dilution cho thấy nó.
 
-::: figure fig:f2-07-serial-dilution {fig=f2-07-serial-dilution width=0.95 alt="Một hàng năm ống nghiệm. Ống đầu, ghi nhãn dung dịch gốc, chứa một phẩm màu màu đậm ở nồng độ c. Mỗi ống sang phải nhạt hơn ống trước, vì một mũi tên ghi lấy 1 phần vào 9 phần nước nối mỗi ống với ống kế tiếp. Các ống được ghi c, c trên 10, c trên 100, c trên 1000 và c trên 10000. Màu nhạt đi một hệ số mười ở mỗi bước, nên sau năm ống nó là một phần mười nghìn của ban đầu."}
+::: figure fig:f2-07-serial-dilution {fig=f2-07-serial-dilution width=0.95 alt="Một hàng năm ống nghiệm. Ống đầu, ghi nhãn dung dịch gốc, chứa một phẩm màu màu đậm ở nồng độ c. Mỗi ống sang phải nhạt hơn ống trước, vì mỗi mũi tên sang ống kế tiếp nghĩa là lấy 1 phần vào 9 phần nước, như ghi chú bên dưới nói. Các ống được ghi c, c trên 10, c trên 100, c trên 1000 và c trên 10000. Màu nhạt đi một hệ số mười ở mỗi bước, nên sau năm ống nó là một phần mười nghìn của ban đầu."}
 Một chuỗi pha loãng liên tiếp, mười lần ở mỗi bước. Bạn lấy một phần của một ống vào chín phần nước, trộn đều, và lặp lại. Mỗi bước chia nồng độ cho mười, nên bốn bước chia nó cho mười nghìn. Nhà sinh học dùng cách này để chạm tới những nồng độ thấp mà họ đếm tế bào hay thử một loại thuốc.
 :::
 

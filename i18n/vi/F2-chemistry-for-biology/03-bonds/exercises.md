@@ -11,16 +11,16 @@ Một sao nghĩa là một bài ngắn, và ba sao nghĩa là một dự án nh�
 ::: exercise exr:f2-03-give-or-take {level=1 kind=context}
 Với mỗi cặp, hãy nói liên kết là ion hay cộng hoá trị, và vì sao.
 
-1. Kali (Nhóm 1) và brom (Nhóm 17).
-2. Hai nguyên tử clo.
-3. Cacbon và hydro.
-4. Magie (Nhóm 2) và oxy (Nhóm 16).
+1. Potassium (Nhóm 1) và brom (Nhóm 17).
+2. Hai nguyên tử chlorine.
+3. Cacbon và hydrogen.
+4. Magie (Nhóm 2) và oxygen (Nhóm 16).
 :::
 
 ::: exercise exr:f2-03-charges {level=1 kind=context}
-Một nguyên tử canxi ở Nhóm 2 và cho đi hai electron; một nguyên tử oxy ở Nhóm 16 và nhận vào hai.
+Một nguyên tử canxi ở Nhóm 2 và cho đi hai electron; một nguyên tử oxygen ở Nhóm 16 và nhận vào hai.
 
-1. Viết điện tích trên ion canxi và trên ion oxy.
+1. Viết điện tích trên ion canxi và trên ion oxygen.
 2. Hãy nói vì sao canxi oxit tạo thành một mạng tinh thể chứ không phải các cặp riêng rẽ.
 :::
 
@@ -29,7 +29,7 @@ Một nguyên tử canxi ở Nhóm 2 và cho đi hai electron; một nguyên t�
 
 1. Nước, $\mathrm{H_2O}$, với hai liên kết đơn.
 2. Cacbon đioxit, $\mathrm{CO_2}$, với hai liên kết đôi.
-3. Khí nitơ, $\mathrm{N_2}$, với một liên kết ba.
+3. Khí nitrogen, $\mathrm{N_2}$, với một liên kết ba.
 
 Với mỗi phân tử, hãy cho số cặp dùng chung, và xếp hạng ba phân tử theo tổng số electron chúng dùng chung.
 :::
@@ -39,7 +39,7 @@ Một học sinh viết: "Năng lượng trong thức ăn được giải phóng
 :::
 
 ::: exercise exr:f2-03-hbr {level=2 kind=computation}
-Hydro phản ứng với brom: $\mathrm{H_2} + \mathrm{Br_2} \rightarrow 2\,\mathrm{HBr}$. Các năng lượng liên kết là H-H \qty{436}{kJ/mol}, Br-Br \qty{193}{kJ/mol}, và H-Br \qty{366}{kJ/mol}.
+Hydrogen phản ứng với brom: $\mathrm{H_2} + \mathrm{Br_2} \rightarrow 2\,\mathrm{HBr}$. Các năng lượng liên kết là H-H \qty{436}{kJ/mol}, Br-Br \qty{193}{kJ/mol}, và H-Br \qty{366}{kJ/mol}.
 
 1. Tìm $E_\mathrm{break}$ và $E_\mathrm{make}$.
 2. Tìm $E_\mathrm{net}$.
@@ -47,9 +47,9 @@ Hydro phản ứng với brom: $\mathrm{H_2} + \mathrm{Br_2} \rightarrow 2\,\mat
 :::
 
 ::: exercise exr:f2-03-cl2-split {level=2 kind=computation}
-Cần \qty{243}{kJ/mol} để phá vỡ liên kết trong khí clo, $\mathrm{Cl_2} \rightarrow 2\,\mathrm{Cl}$.
+Cần \qty{243}{kJ/mol} để phá vỡ liên kết trong khí chlorine, $\mathrm{Cl_2} \rightarrow 2\,\mathrm{Cl}$.
 
-1. Bao nhiêu năng lượng được cho ra khi hai nguyên tử clo tự do ghép lại thành một mol $\mathrm{Cl_2}$?
+1. Bao nhiêu năng lượng được cho ra khi hai nguyên tử chlorine tự do ghép lại thành một mol $\mathrm{Cl_2}$?
 2. Một người bạn nói phá vỡ liên kết "để năng lượng tích trữ thoát ra". Hãy sửa người bạn trong một câu.
 :::
 
@@ -57,11 +57,11 @@ Cần \qty{243}{kJ/mol} để phá vỡ liên kết trong khí clo, $\mathrm{Cl_
 Dùng @tbl:f2-03-energies.
 
 1. Cái nào tốn hơn để phá vỡ: một mol liên kết H-H hay một mol liên kết Na-Cl? Gấp khoảng bao nhiêu lần?
-2. Liên kết ba của nitơ là \qty{945}{kJ/mol}, bền hơn hẳn hầu hết các liên kết đơn. Khí nitơ chiếm phần lớn không khí nhưng ít tham gia vào hoá học thường ngày. Dùng năng lượng liên kết để nói vì sao.
+2. Liên kết ba của nitrogen là \qty{945}{kJ/mol}, bền hơn hẳn hầu hết các liên kết đơn. Khí nitrogen chiếm phần lớn không khí nhưng ít tham gia vào hoá học thường ngày. Dùng năng lượng liên kết để nói vì sao.
 :::
 
 ::: exercise exr:f2-03-heat-line {level=2 kind=estimation}
-Sự rung rinh nhiệt ở độ ấm cơ thể là khoảng \qty{2.5}{kJ/mol}. Một liên kết hydro yếu là khoảng \qty{20}{kJ/mol} và một liên kết cộng hoá trị khoảng \qty{400}{kJ/mol}.
+Sự rung rinh nhiệt ở độ ấm cơ thể là khoảng \qty{2.5}{kJ/mol}. Một liên kết hydrogen yếu là khoảng \qty{20}{kJ/mol} và một liên kết cộng hoá trị khoảng \qty{400}{kJ/mol}.
 
 1. Mỗi cái lớn hơn sự rung rinh nhiệt bao nhiêu lần?
 2. Cái nào trong hai cái mà hơi ấm của cơ thể có thể phá vỡ một cách tình cờ, và cái nào thì không?
@@ -77,7 +77,7 @@ Hãy thiết kế một phép thử an toàn trong bếp, dựa trên @lab:f2-03
 :::
 
 ::: exercise exr:f2-03-food-energy {level=3 kind=estimation}
-Đốt một mol glucose trong oxy cho ra khoảng \qty{2800}{kJ}. Phản ứng phá vỡ các liên kết trong glucose và oxy rồi tạo ra các liên kết trong cacbon đioxit và nước.
+Đốt một mol glucose trong oxygen cho ra khoảng \qty{2800}{kJ}. Phản ứng phá vỡ các liên kết trong glucose và oxygen rồi tạo ra các liên kết trong cacbon đioxit và nước.
 
 1. Việc có năng lượng toả ra có cho bạn biết các liên kết được tạo ra bền hơn hay yếu hơn các liên kết bị phá vỡ không? Hãy giải thích bằng $E_\mathrm{net}$.
 2. Một cuốn sách nói năng lượng này được "tích trữ trong các liên kết của glucose và được giải phóng khi chúng bị phá vỡ". Hãy nói trong hai hay ba câu điều gì đúng và điều gì sai trong lời khẳng định đó.

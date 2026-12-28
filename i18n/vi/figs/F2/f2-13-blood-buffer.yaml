@@ -1,8 +1,9 @@
 # F2, Chương 13, fig:blood-buffer. Cân bằng carbon dioxide giữa các mô và phổi.
-"muscle": "bắp cơ"
-"CO2 in": "CO2 vào"
-"in the tissues": "ở các mô"
-"more H+, more acidic": "nhiều H+ hơn, acid hơn"
-"CO2 out": "CO2 ra"
-"in the lungs": "ở phổi"
-"fewer H+, less acidic": "ít H+ hơn, ít acid hơn"
+'in the tissues': 'ở các mô'
+'in the lungs': 'ở phổi'
+'muscle': 'bắp cơ'
+'$\mathrm{CO_2}\ \text{in}$': '$\mathrm{CO_2}\ \text{vào}$'
+'$\mathrm{CO_2}\ \text{out}$': '$\mathrm{CO_2}\ \text{ra}$'
+'more H$^+$, more acidic': 'nhiều H$^+$ hơn, acid hơn'
+'fewer H$^+$, less acidic': 'ít H$^+$ hơn, ít acid hơn'
+'the lungs set the acidity by how much CO$_2$ they remove': 'phổi định độ acid bằng lượng CO$_2$ chúng lấy đi'

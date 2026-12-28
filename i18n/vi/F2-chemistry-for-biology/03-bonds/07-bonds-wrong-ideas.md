@@ -25,7 +25,7 @@ Các nguyên tử chẳng muốn gì. Chúng không có mục đích và không 
 :::
 
 ::: misconception mis:f2-03-salt-destroyed (Khi muối tan trong nước, muối bị phá huỷ hay biến thành thứ gì mới)
-Muối dường như biến mất, nên trông như thể nó đã đi mất hay đã đổi. Nó không hề. Như @sec:giving-and-taking đã cho thấy, mạng tinh thể chỉ bị rã ra thành các ion của nó, và mỗi ion được bọc trong nước và mang đi. Làm khô nước thì mạng tinh thể dựng lại, như bài thực hành tại nhà đã cho thấy. Không có liên kết nào với một loại nguyên tử mới được tạo ra; natri vẫn là natri và clo vẫn là clo. Việc tan làm rã một mạng tinh thể; nó không phá huỷ muối.
+Muối dường như biến mất, nên trông như thể nó đã đi mất hay đã đổi. Nó không hề. Như @sec:giving-and-taking đã cho thấy, mạng tinh thể chỉ bị rã ra thành các ion của nó, và mỗi ion được bọc trong nước và mang đi. Làm khô nước thì mạng tinh thể dựng lại, như bài thực hành tại nhà đã cho thấy. Không có liên kết nào với một loại nguyên tử mới được tạo ra; sodium vẫn là sodium và chlorine vẫn là chlorine. Việc tan làm rã một mạng tinh thể; nó không phá huỷ muối.
 :::
 
 ::: misconception mis:f2-03-bond-is-glue (Một liên kết là một vật chất, như một thanh que hay keo, được thêm vào giữa hai nguyên tử)

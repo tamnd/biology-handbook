@@ -12,10 +12,11 @@ NM = bio.shape.NM                      # the kit draws in micrometres, so the pa
 
 
 @figure("f2-05-opening-plate", size=(w(1), 2.9), aspect="equal",
-        alt="Two pictures side by side, joined by a bracket marked heat. On the left a DNA double helix: two backbones"
-            " winding around each other, joined by many short rungs. On the right the same molecule after heating: the"
-            " two strands have come apart and drift as separate threads, and the rungs are gone. A key shows each rung"
-            " is a set of two or three hydrogen bonds.")
+        alt="Two pictures side by side, joined by a bracket marked heat. On the left, a DNA double helix: two"
+            " backbones that wind around each other, joined by many short rungs across the middle, like the steps of"
+            " a twisted ladder. On the right, the same molecule after heating: the two strands have come apart and"
+            " drift as separate threads, and the rungs are gone. A small key shows that each rung is a set of two or"
+            " three hydrogen bonds.")
 def opening_plate(c):
     # Left: the held double helix, drawn vertically.
     top = len(SEQ) * nucleic.screw("DNA")[1]

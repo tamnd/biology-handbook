@@ -1,10 +1,10 @@
 """F2, Chapter 11, fig:second-law. The entropy of system and surroundings, and the total that must rise."""
 
-from _f2_11 import CODE, heat_wave, w  # noqa: F401
-from bhb.figlib import figure
+from _f2_11 import CODE, heat_wave, w
+from bhb.figlib import figure, tint
 
 
-@figure("f2-11-second-law", size=(w(0.9), 3.0), aspect="auto",
+@figure("f2-11-second-law", size=(w(0.9), 3.1),
         alt="A large box marked surroundings holds a smaller box marked system. Wavy heat arrows cross from the"
             " system into the surroundings, marked heat, minus delta H. On the system box a label reads change in"
             " system entropy, delta S system, which may be plus or minus. On the surroundings box a label reads"
@@ -12,21 +12,17 @@ from bhb.figlib import figure
             " marked the total, delta S system plus delta S surroundings, must be greater than zero for a"
             " spontaneous change.")
 def second_law(c):
-    # surroundings box
-    c.rounded_rect(0.8, 0.95, 6.6, 3.3, 0.12, color="ink", width=1.0)
-    c.text((1.0, 3.1), "surroundings", pos="right", size="footnotesize", color="ink")
-    # system box inside
-    c.rounded_rect(1.6, 1.5, 3.4, 2.75, 0.1, color="ink", width=0.9, fill="light")
-    c.text((2.5, 2.5), "system", pos="center", size="footnotesize", color="ink")
-    c.label((2.5, 2.05), r"\Delta S_\mathrm{system}", pos="center", size="footnotesize", color="ink")
-    c.text((2.5, 1.72), "up or down", pos="center", size="footnotesize", color="mutedtext")
-    # heat out of system into surroundings
-    heat_wave(c, 3.4, 2.3, 4.4, 2.3, color="accent", amp=0.06)
-    c.label((4.6, 2.5), r"-\Delta H", pos="right", size="footnotesize", color="accent")
-    c.text((4.7, 2.15), "heat out", pos="right", size="footnotesize", color="accent")
-    c.label((5.2, 1.4), r"\Delta S_\mathrm{surr} = -\dfrac{\Delta H}{T}", pos="center",
-            size="footnotesize", color="ink")
-    # total arrow below, pointing up: the total entropy rises
-    c.arrow((3.5, 0.2), (3.5, 0.75), color="accent", width=1.0)
-    c.label((3.7, 0.5), r"\Delta S_\mathrm{total} > 0", pos="right", size="footnotesize", color="accent")
-    c.text((1.9, 0.45), "the total", pos="center", size="footnotesize", color="ink")
+    c.rounded_rect(0, 0, 4.6, 1.85, 0.08, width=1.1, fill=tint("energy", 0.9))
+    c.text((0.12, 1.7), "surroundings", pos="right")
+    c.rounded_rect(0.3, 0.28, 1.85, 1.4, 0.07, width=1.1, fill="white")
+    c.text((1.075, 1.22), "system")
+    c.label((1.075, 0.87), r"\Delta S_\mathrm{system}", pos="center")
+    c.text((1.075, 0.55), "plus or minus", color="muted")
+    for y in (1.12, 0.84, 0.56):
+        heat_wave(c, (1.91, y), (2.55, y))
+    c.text((2.65, 1.12), r"heat, $-\Delta H$", pos="right", color="energy")
+    c.label((2.65, 0.62), r"\Delta S_\mathrm{surroundings} = -\frac{\Delta H}{T}", pos="right")
+    c.polygon([(0.98, -0.7), (0.98, -0.34), (0.86, -0.34), (1.075, -0.08), (1.29, -0.34), (1.17, -0.34), (1.17, -0.7)],
+              fill=tint("accent", 0.6), color="accent", width=1.0)
+    c.text((1.45, -0.27), "the total must go up for a spontaneous change:", pos="right", color="accent")
+    c.label((1.45, -0.55), r"\Delta S_\mathrm{system} + \Delta S_\mathrm{surroundings} > 0", pos="right", color="accent")

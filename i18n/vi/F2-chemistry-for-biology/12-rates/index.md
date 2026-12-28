@@ -1,12 +1,12 @@
 ---
 title: Tốc độ
 source: content/F2-chemistry-for-biology/12-rates/index.md
-source_hash: f052bd51
+source_hash: 84fda5ae
 translator: agent:f2-ch12
 reviewed_by: ""
 ---
 
-::: figure fig:f2-12-opening-plate {fig=f2-12-opening-plate width=1 alt="Hai cốc sữa đặt cạnh nhau phía trên một mặt đồng hồ. Cốc bên trái đứng trong một căn bếp ấm khoảng 25 độ Celsius; sau một ngày sữa của nó đã vón thành cục và nhãn ghi là đã chua. Cốc bên phải đứng trong một tủ lạnh khoảng 4 độ Celsius; sau cùng một ngày đó sữa của nó vẫn mịn và tươi, và một ghi chú nói rằng nó giữ được khoảng năm ngày. Một chiếc nhiệt kế đứng cạnh mỗi cốc. Đồng hồ cho thấy khác biệt duy nhất là nhiệt độ, không phải thời gian."}
+::: figure fig:f2-12-opening-plate {fig=f2-12-opening-plate width=1 alt="Hai cốc sữa đặt cạnh nhau với một mặt đồng hồ ở giữa. Cốc bên trái đứng trong một căn bếp ấm khoảng 25 độ Celsius; sau một ngày sữa của nó đã vón thành cục và nhãn ghi là đã chua. Cốc bên phải đứng trong một tủ lạnh khoảng 4 độ Celsius; sau cùng một ngày đó sữa của nó vẫn mịn và tươi, và một ghi chú nói rằng nó giữ được khoảng năm ngày. Một chiếc nhiệt kế đứng cạnh mỗi cốc. Đồng hồ cho thấy khác biệt duy nhất là nhiệt độ, không phải thời gian."}
 Hai cốc cùng một loại sữa tươi, để một ngày. Cốc ấm, gần \qty{25}{°C}, đã chua và vón cục. Cốc lạnh, gần \qty{4}{°C}, vẫn còn tươi và giữ được khoảng năm ngày. Sữa, vi khuẩn trong sữa và đường mà chúng ăn đều như nhau. Chỉ có nhiệt độ là khác, và sự chua đi chạy chậm hơn vài lần ở chỗ lạnh.
 :::
 
@@ -44,7 +44,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu không ra lờ
 
 Đường đi qua chương nằm trong @fig:f2-12-chapter-map. Nó khởi đầu từ câu hỏi giản dị là nhanh đến đâu, rồi dựng nên định luật tốc độ, rồi đào xuống dưới nó tới rào năng lượng định ra tốc độ, và kết thúc với các chất xúc tác và enzyme. Phòng lab tại nhà của @sec:how-fast-a-reaction-goes, sự sủi bọt của men trong peroxide, chạy xuyên suốt cả chương, nên bạn có thể bắt đầu nó sớm.
 
-::: figure fig:f2-12-chapter-map {fig=f2-12-chapter-map width=0.9 alt="Một con đường với sáu điểm dừng, từ trái sang phải, mỗi điểm có một biểu tượng nhỏ. Phản ứng chạy nhanh đến đâu, một đường cong nồng độ đi xuống theo thời gian. Định luật tốc độ, phương trình tốc độ bằng k nhân nồng độ. Thời gian bán huỷ, một đường cong giảm còn một nửa qua những bước bằng nhau. Rào năng lượng, một ngọn đồi giữa chất phản ứng và sản phẩm. Chất xúc tác làm gì, chính ngọn đồi ấy hạ thấp xuống. Enzyme, chất xúc tác nhanh nhất, một protein gấp cuộn giữ một phân tử nhỏ. Hai điểm dừng cuối được vẽ lớn hơn một chút."}
+::: figure fig:f2-12-chapter-map {fig=f2-12-chapter-map width=1 alt="Một con đường với sáu điểm dừng, từ trái sang phải, mỗi điểm có một biểu tượng nhỏ. Phản ứng chạy nhanh đến đâu, một đường cong nồng độ đi xuống theo thời gian. Định luật tốc độ, hằng số tốc độ k nhân nồng độ của A. Thời gian bán huỷ, một đường cong giảm còn một nửa qua những bước bằng nhau. Rào năng lượng, một ngọn đồi giữa chất phản ứng và sản phẩm. Chất xúc tác làm gì, chính ngọn đồi ấy hạ thấp xuống. Enzyme, chất xúc tác nhanh nhất, một protein gấp cuộn giữ một phân tử nhỏ. Điểm dừng cuối được vẽ có màu."}
 Sáu điểm dừng. Ba điểm đầu đo và mô tả tốc độ. Điểm kế tiếp giải thích tốc độ đến từ đâu, với một rào năng lượng mà các hạt đang phản ứng phải trèo qua. Hai điểm cuối nói về việc hạ thấp rào ấy: trước hết bằng một chất xúc tác bất kỳ, rồi bằng enzyme, chất xúc tác mà một tế bào làm ra.
 :::
 

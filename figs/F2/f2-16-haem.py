@@ -1,37 +1,31 @@
 """F2, Chapter 16, fig:haem. The haem group: an iron atom held by four nitrogen atoms of a flat ring, with oxygen
 bound on one side and the globin chain on the other. Schematic; the iron and oxygen follow PDB entry 1HHO."""
 
-from _f2_16 import CODE, w  # noqa: F401
+import math
+
+from _f2_16 import CODE, haem, oxygen, w  # noqa: F401
+from _f2_kit import lines
 from bhb.figlib import figure
 
 
-@figure("f2-16-haem", size=(w(0.8), 3.1), aspect="auto",
-        alt="A schematic haem group. A flat square ring, the porphyrin, lies in the middle. At its centre is an iron"
-            " atom. Four nitrogen atoms, one from each side of the ring, point inward and bond to the iron, holding it"
-            " in the plane. Above the iron a small oxygen molecule, two joined atoms, is bound by a short bond. Below"
-            " the iron a bond runs down to a label reading to the globin chain, a histidine. A note reads iron here"
-            " cycles between iron two and iron three as it binds and gives up oxygen.")
-def haem(c):
-    cx, cy = 3.3, 3.2
-    # the porphyrin ring as a flat square
-    c.rounded_rect(cx - 1.25, cy - 1.25, cx + 1.25, cy + 1.25, 0.25, color="ink", width=1.1, fill="light")
-    # the four nitrogen atoms pointing inward, bonded to iron
-    for dx, dy, pos in [(0.9, 0, "right"), (-0.9, 0, "left"), (0, 0.9, "above"), (0, -0.9, "below")]:
-        c.path([(cx, cy), (cx + dx, cy + dy)], color="ink", width=0.9)
-        c.circle((cx + dx, cy + dy), 0.2, color="ink", width=0.9, fill="white")
-        c.text((cx + dx, cy + dy), r"\mathrm{N}", pos="center", size="footnotesize", color="ink", math=True)
-    # the iron
-    c.circle((cx, cy), 0.3, color="accent", width=1.1, fill="accent")
-    c.text((cx + 0.5, cy - 0.45), r"\mathrm{Fe}", pos="center", size="footnotesize", color="ink", math=True)
-    # the bound oxygen, above
-    c.path([(cx, cy + 0.3), (cx, cy + 1.75)], color="ink", width=0.9)
-    c.circle((cx - 0.11, cy + 1.9), 0.13, color="ink", width=0.9, fill="muted")
-    c.circle((cx + 0.11, cy + 1.9), 0.13, color="ink", width=0.9, fill="muted")
-    c.text((cx + 0.55, cy + 1.9), r"\mathrm{O_2}", pos="right", size="footnotesize", color="ink", math=True)
-    # the globin chain, below
-    c.path([(cx, cy - 0.3), (cx, cy - 1.95)], color="ink", width=0.9)
-    c.text((cx, cy - 2.1), "to the globin chain", pos="below", size="footnotesize", color="mutedtext")
-    c.text((cx, cy - 2.4), "(a histidine)", pos="below", size="footnotesize", color="mutedtext")
-    # the note on the iron cycle
-    c.text((cx, cy + 2.55), r"\mathrm{Fe^{2+}} \rightleftharpoons \mathrm{Fe^{3+}}", pos="above",
-           size="footnotesize", color="accent", math=True)
+@figure("f2-16-haem", size=(w(0.78), 2.75),
+        alt="A flat porphyrin ring, seen from the side, drawn as four linked five-sided units making a square frame,"
+            " with an iron ion labelled Fe at the centre. Four nitrogen atoms point inwards from the ring and hold"
+            " the iron. Below the ring a protein chain, drawn as a coil, reaches up to hold the iron from underneath."
+            " Above the iron a small oxygen molecule, two joined circles, is bound. A label reads this iron"
+            " stays Fe two plus.")
+def haem_group(c):
+    # the chain below, its unit that holds the iron, and the bond through the gap at the front of the ring
+    coil = [(0.075 * t + 0.2 * math.sin(t), -1.12 + 0.15 * math.cos(t)) for t in [0.12 * i for i in range(-104, 105)]]
+    c.path(coil, color="#7d8f5c", width=3.0)
+    c.segment((0, -0.97), (0, -0.84), width=1.2)
+    c.polygon([(0, -0.58), (0.12, -0.67), (0.075, -0.82), (-0.075, -0.82), (-0.12, -0.67)], fill="#dfe6cf", width=1.1)
+    c.segment((0, -0.58), (0, 0), width=1.4)
+    haem(c, 0, 0, 1.3, iron=0.16, nitrogen=0.1, letters=True)
+    c.segment((0, 0.16), (0, 0.42), width=1.4)
+    oxygen(c, 0, 0.55, 0.13, letters=True)
+    c.text((0.35, 0.68), "oxygen", pos="right")
+    lines(c, (-0.85, 0.62), r"flat ring:\\porphyrin", align="right")
+    c.segment((-0.85, 0.44), (-0.72, 0.2), color="muted", width=0.8)
+    c.text((1.2, -1.12), "protein chain", pos="right")
+    c.text((0, -1.4), "this iron stays Fe$^{2+}$", pos="below", color="accent")

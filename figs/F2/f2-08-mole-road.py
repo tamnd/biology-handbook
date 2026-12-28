@@ -22,9 +22,9 @@ def box(c, x0, y0, text, fill):
             " crossed out, to show you cannot go that way.")
 def mole_road(c):
     lx, rx = 0.0, 5.6
-    ty, by = 3.0, 0.0
-    water = tint("water", 0.35)
-    plas = tint("plastid", 0.4)
+    ty, by = 2.6, 0.0
+    water = tint("water", 0.7)
+    plas = tint("plastid", 0.7)
     box(c, lx, ty, "mass of A (g)", water)
     box(c, lx, by, "moles of A", water)
     box(c, rx, by, "moles of B", plas)

@@ -1,5 +1,8 @@
 # F2, Chương 14, fig:strong-weak. Cùng lượng acid: mạnh tách hết, yếu tách rất ít.
-"strong acid": "acid mạnh"
-"weak acid": "acid yếu"
-"fully split": "tách hoàn toàn"
-"barely split": "gần như không tách"
+'strong acid': 'acid mạnh'
+'fully split': 'tách hoàn toàn'
+'weak acid': 'acid yếu'
+'barely split': 'hầu như không tách'
+'negative ion': 'ion âm'
+'whole molecule': 'phân tử nguyên vẹn'
+'the same amount of acid in both beakers': 'cả hai cốc chứa cùng một lượng acid'

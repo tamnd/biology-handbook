@@ -1,7 +1,7 @@
 ---
 title: Tổng của các bước
 source: content/F2-chemistry-for-biology/10-heat/05-the-sum-of-steps.md
-source_hash: e8fcc843
+source_hash: d3e64012
 translator: agent:f2-ch10
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $$ \qty{-394}{kJ/mol} - (\qty{-283}{kJ/mol}) = \qty{-111}{kJ/mol}. $$
 Vậy $\mathrm{C} + \frac{1}{2}\mathrm{O_2} \rightarrow \mathrm{CO}$ cho \qty{-111}{kJ/mol}, một phản ứng không ai chạy sạch được, lại đo được mà không hề chạy nó. @fig:f2-10-hess-cycle vẽ ba phản ứng thành một tam giác: hai đường từ carbon tới carbon dioxide toả ra cùng một tổng.
 :::
 
-::: figure fig:f2-10-hess-cycle {fig=f2-10-hess-cycle width=0.9 alt="Một tam giác gồm ba mức năng lượng cho sự cháy carbon. Mức trên cùng là carbon cộng oxygen. Một mũi tên dài đi xuống dọc cạnh phải tới thẳng mức dưới cùng, carbon dioxide, đánh dấu âm 394 kilôjun trên mol. Bên trái, hai mũi tên ngắn hơn đi qua một mức giữa, carbon monoxide: mũi tên thứ nhất từ đỉnh tới mức giữa đánh dấu âm 111 kilôjun trên mol, mũi tên thứ hai từ mức giữa tới đáy đánh dấu âm 283 kilôjun trên mol. Hai bước bên trái cộng lại bằng một bước bên phải."}
+::: figure fig:f2-10-hess-cycle {fig=f2-10-hess-cycle width=0.9 alt="Ba mức năng lượng cho sự cháy carbon. Mức trên cùng là carbon cộng oxygen. Một mũi tên dài đi xuống dọc cạnh phải tới thẳng mức dưới cùng, carbon dioxide, đánh dấu âm 394 kilôjun trên mol. Bên trái, hai mũi tên ngắn hơn đi qua một mức giữa, carbon monoxide: mũi tên thứ nhất từ đỉnh tới mức giữa đánh dấu âm 111 kilôjun trên mol, mũi tên thứ hai từ mức giữa tới đáy đánh dấu âm 283 kilôjun trên mol. Hai bước bên trái cộng lại bằng một bước bên phải."}
 Hai đường từ carbon tới carbon dioxide. Đường trực tiếp cho \qty{-394}{kJ/mol}. Đường qua carbon monoxide cho \qty{-111}{kJ/mol} rồi \qty{-283}{kJ/mol}, cộng lại thành cùng \qty{-394}{kJ/mol}. Bước còn thiếu, carbon tới carbon monoxide, do đó phải là \qty{-111}{kJ/mol}.
 :::
 
@@ -37,7 +37,7 @@ Hai đường từ carbon tới carbon dioxide. Đường trực tiếp cho \qty
 
 Tổng đó vào khoảng \qty{-2803}{kJ/mol} glucose, dù glucose cháy trong không khí hay được dùng trong cơ thể [@atkins2016]. @fig:f2-10-glucose-paths vẽ hai đường tới cùng một đích. Đây là lí do Atwater có thể đo giá trị nhiên liệu của một thức ăn bằng cách đốt nó, và tin rằng cơ thể nhận cùng năng lượng: nhiệt không phụ thuộc vào đường đi. Đó là lời biện minh lặng lẽ cho mỗi Calorie trên mỗi nhãn thực phẩm.
 
-::: figure fig:f2-10-glucose-paths {fig=f2-10-glucose-paths width=0.9 alt="Một giản đồ năng lượng với hai mức. Mức cao bên trái là glucose cộng oxygen. Mức thấp bên phải là carbon dioxide cộng nước. Một đường là một mũi tên dài đi thẳng xuống, ghi nhãn cháy trong không khí, một bước dữ dội. Đường kia là một cầu thang gồm nhiều bước nhỏ đi xuống giữa cùng hai mức, ghi nhãn trong tế bào, nhiều bước nhỏ. Cả hai đường đều bắt đầu và kết thúc ở cùng các mức, và một dấu ngoặc bên phải đánh dấu cùng một biến thiên enthalpy, âm 2803 kilôjun trên mol, cho cả hai."}
+::: figure fig:f2-10-glucose-paths {fig=f2-10-glucose-paths width=0.9 alt="Một giản đồ năng lượng với hai mức. Mức cao bên trái là glucose cộng oxygen. Mức thấp ở dưới cùng là carbon dioxide cộng nước. Một đường là một mũi tên dài đi thẳng xuống, ghi nhãn cháy trong không khí, một bước dữ dội. Đường kia là một cầu thang gồm nhiều bước nhỏ đi xuống giữa cùng hai mức, ghi nhãn trong tế bào, nhiều bước nhỏ. Cả hai đường đều bắt đầu và kết thúc ở cùng các mức, và một dấu ngoặc bên phải đánh dấu cùng một biến thiên enthalpy, âm 2803 kilôjun trên mol, cho cả hai."}
 Hai đường từ glucose tới carbon dioxide và nước. Một ngọn lửa đi một đoạn rơi dài; một tế bào đi nhiều bước nhỏ, bắt lấy năng lượng dọc đường. Cả hai đều bắt đầu và kết thúc ở cùng các mức, nên theo định luật Hess cả hai đều toả ra cùng một tổng, khoảng \qty{-2803}{kJ/mol}.
 :::
 

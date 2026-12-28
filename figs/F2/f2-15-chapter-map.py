@@ -1,44 +1,47 @@
 """F2, Chapter 15, fig:chapter-map. The five stops of the chapter."""
 
-from _f2_15 import CODE, w  # noqa: F401
-from bhb.figlib import figure
-
-STOPS = [
-    (1.1, "What a\nbuffer is"),
-    (3.3, "How the pair\nholds the line"),
-    (5.5, "The\nequation"),
-    (7.7, "Capacity and\nthe useful range"),
-    (9.9, "The buffers\nof the body"),
-]
+from _f2_13 import blood_icon
+from _f2_15 import CODE, acid, base, w
+from _f2_kit import chapter_map as stops_map
+from bhb.figlib import figure, tint
 
 
-@figure("f2-15-chapter-map", size=(w(0.9), 2.3), aspect="auto",
+def mixture(c, color):
+    c.polygon([(-0.5, 0.3), (-0.45, -0.7), (0.45, -0.7), (0.5, 0.3)], fill=tint("water", 0.88), color=None)
+    c.path([(-0.55, 0.7), (-0.45, -0.7), (0.45, -0.7), (0.55, 0.7)], width=1.2)
+    for a, b in ((-0.25, 0.02), (0.15, -0.5)):
+        acid(c, a, b, r=0.12)
+    for a, b in ((0.22, -0.05), (-0.22, -0.45)):
+        base(c, a, b, r=0.12)
+
+
+def caught(c, color):
+    c.circle((-0.68, 0.0), 0.14, fill=tint("energy", 0.35), width=0.9)
+    c.arrow((-0.48, 0.0), (0.02, 0.0), color="accent", width=1.5)
+    base(c, 0.4, 0, r=0.24)
+
+
+def equation(c, color):
+    c.label((0, 0.28), r"\mathrm{pH}=", color="accent", pos="center")
+    c.label((0, -0.3), r"\mathrm{p}K_\mathrm{a}{+}\log", color="accent", pos="center")
+
+
+def hump(c, color):
+    c.polygon([(-0.36, -0.6), (0.36, -0.6), (0.36, 0.65), (-0.36, 0.65)], fill=tint("plastid", 0.7), color=None)
+    c.segment((-0.85, -0.6), (0.85, -0.6), width=1.0)
+    pts = []
+    for i in range(41):
+        r = 10 ** ((i - 20) / 9)
+        pts.append((-0.8 + 0.04 * i, -0.57 + 4.4 * r / (1 + r) ** 2))
+    c.path(pts, color="accent", width=1.4)
+
+
+@figure("f2-15-chapter-map", size=(w(1), 1.6),
         alt="A path with five stops, left to right. What a buffer is, a glass with a weak acid and its conjugate base"
             " drawn as two kinds of particle. How the pair holds the line, an arrow of added acid met by one partner."
             " The Henderson-Hasselbalch equation, the line pH equals pKa plus log of a ratio. Buffer capacity and the"
-            " useful range, a curve with a flat top and a marked band. The buffers of the body, a red blood cell"
-            " between a lung and a muscle. The last stop is drawn a little larger.")
+            " useful range, a curve with a rounded top and a marked band. The buffers of the body, a red blood cell"
+            " between a lung and a muscle. The last stop is drawn in colour.")
 def chapter_map(c):
-    y = 1.15
-    c.path([(0.5, y), (10.5, y)], color="light", width=1.2)
-    for i, (x, label) in enumerate(STOPS):
-        r = 0.42 if i < 4 else 0.52
-        c.circle((x, y), r, color="ink", width=0.9, fill="white")
-        c.text((x, y - r - 0.3), label.replace("\n", " "), pos="center", size="footnotesize", color="ink")
-        if i < len(STOPS) - 1:
-            c.arrow((x + r + 0.05, y), (STOPS[i + 1][0] - 0.55, y), color="muted", width=0.8)
-    # stop 1: two kinds of particle in a glass
-    c.point((0.98, y + 0.08), color="accent", r=1.6)
-    c.point((1.22, y - 0.06), color="muted", r=1.6)
-    # stop 2: an added acid met by a partner
-    c.arrow((3.02, y + 0.12), (3.3, y + 0.12), color="accent", width=0.7)
-    c.point((3.4, y - 0.08), color="muted", r=1.6)
-    # stop 3: the ratio line
-    c.text((3.3, y - 0.02), "pH", pos="center", size="scriptsize", color="accent")
-    # stop 4: a flat-topped hump
-    c.path([(7.42, y - 0.12), (7.6, y + 0.12), (7.8, y + 0.12), (7.98, y - 0.12)], color="accent", width=0.8,
-           smooth=True)
-    # stop 5: a red cell between lung and muscle
-    c.circle((9.9, y + 0.02), 0.16, color="accent", width=0.8)
-    c.circle((9.6, y + 0.04), 0.1, color="muted", width=0.6)
-    c.polygon([(10.12, y - 0.08), (10.3, y - 0.08), (10.21, y + 0.12)], color="muted", width=0.6)
+    stops_map(c, [(r"What a\\buffer is", mixture), (r"How the pair\\holds the line", caught), (r"The Henderson-\\Hasselbalch equation", equation),
+                  (r"Capacity and\\useful range", hump), (r"The buffers\\of the body", blood_icon)], r=0.4)

@@ -1,0 +1,9 @@
+# F2, Chương 11, fig:sign-chart. Bốn trường hợp của năng lượng tự do.
+'spontaneous at\\every temperature': 'tự diễn biến ở\\mọi nhiệt độ'
+'spontaneous at\\high temperature:\\entropy wins': 'tự diễn biến ở\\nhiệt độ cao:\\entropy thắng'
+'spontaneous at\\low temperature:\\enthalpy wins': 'tự diễn biến ở\\nhiệt độ thấp:\\enthalpy thắng'
+'spontaneous at\\no temperature': 'không tự diễn biến\\ở nhiệt độ nào'
+'$\Delta H$ negative:\\heat out': '$\Delta H$ âm:\\nhiệt ra'
+'$\Delta H$ positive:\\heat in': '$\Delta H$ dương:\\nhiệt vào'
+'$\Delta S$ negative:\\entropy down': '$\Delta S$ âm:\\entropy giảm'
+'$\Delta S$ positive:\\entropy up': '$\Delta S$ dương:\\entropy tăng'

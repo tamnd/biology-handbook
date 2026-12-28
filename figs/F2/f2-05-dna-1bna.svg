@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260.45pt" height="251.6pt" viewBox="0 0 260.45 251.6">
 <!-- figure f2-05-dna-1bna from figs/F2/f2-05-dna-1bna.py, function dna_1bna; fig:f2-05-dna-1bna -->
-<metadata id="m3-figure">{"name": "f2-05-dna-1bna", "source": "figs/F2/f2-05-dna-1bna.py", "function": "dna_1bna", "labels": ["fig:f2-05-dna-1bna"], "sha256": "b3c7779102f17efa53861ea16d5f71cc7426529ec4cf60d2d70d1fcc8d04cbfb", "alt": "A DNA double helix drawn from the measured atom positions of Protein Data Bank entry 1BNA. Two backbone ribbons wind round each other in a right-handed spiral. Between them flat base pairs stack one above another. The sequence C G C G A A T T C G C G is marked along one strand, and a bracket marks the stacked base pairs inside."}</metadata>
+<metadata id="m3-figure">{"name": "f2-05-dna-1bna", "source": "figs/F2/f2-05-dna-1bna.py", "function": "dna_1bna", "labels": ["fig:f2-05-dna-1bna"], "sha256": "958f8fb5f48b59259fbae0656ff179f12fdf1ce4f0b66bee6c23fca2b12845f1", "alt": "A DNA double helix drawn from the measured atom positions of Protein Data Bank entry 1BNA. Two backbone ribbons wind round each other in a right-handed spiral. Between them, flat base pairs stack one above another. The sequence C G C G A A T T C G C G is marked beside the helix, one letter at the height of each base pair, and a bracket marks the stacked base pairs. The ends of the two strands are marked five prime and three prime, and the strands run in opposite directions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

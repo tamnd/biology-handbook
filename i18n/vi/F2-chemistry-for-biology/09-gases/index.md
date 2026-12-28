@@ -1,7 +1,7 @@
 ---
 title: Chất khí
 source: content/F2-chemistry-for-biology/09-gases/index.md
-source_hash: 74bacf8e
+source_hash: f1a81c58
 translator: agent:f2-ch09
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu không trả l
 
 Đường đi qua chương nằm trong @fig:f2-09-chapter-map. Chặng đầu dựng nên hình ảnh một chất khí như một đám đông các phân tử đang bay. Chặng tiếp theo đặt ra một định luật duy nhất nối áp suất, thể tích và nhiệt độ của nó lại với nhau. Rồi chương leo núi: không khí như một cột loãng dần theo độ cao, tỉ phần của áp suất mà oxygen mang, và khí hoà tan trong máu. Chặng chính cuối cùng theo một hơi thở vào máu, nơi câu hỏi của chương được trả lời.
 
-::: figure fig:f2-09-chapter-map {fig=f2-09-chapter-map width=0.9 alt="Một con đường có sáu chặng, từ trái sang phải, mỗi chặng có một biểu tượng nhỏ. Không khí là đám đông, các chấm bay trong một hộp. Các định luật khí, một hộp với các mũi tên chỉ áp suất, thể tích và nhiệt độ. Không khí như một cột, một cột cao loãng dần dựa vào một ngọn núi. Áp suất riêng phần, một hộp gồm hai loại chấm với tỉ phần của chúng. Khí hoà tan, bọt khí dâng lên từ một chất lỏng. Oxygen vào máu, một đường cong hình chữ S. Chặng cuối nằm hơi cao trên đường."}
+::: figure fig:f2-09-chapter-map {fig=f2-09-chapter-map width=1 alt="Một con đường có sáu chặng, từ trái sang phải, mỗi chặng có một biểu tượng nhỏ. Không khí là đám đông, các chấm bay trong một hộp. Các định luật khí, một xi lanh chứa khí với một pít tông và một mũi tên đẩy nó vào. Không khí như một cột, một cột cao loãng dần dựa vào một ngọn núi. Áp suất riêng phần, một hộp gồm hai loại chấm với tỉ phần của chúng. Khí hoà tan, bọt khí dâng lên từ một chất lỏng. Oxygen vào máu, một đường cong hình chữ S. Chặng cuối được vẽ có màu."}
 Sáu chặng. Hai chặng đầu dựng công cụ: chất khí như các phân tử đang bay, và định luật chi phối nó. Ba chặng tiếp leo núi và tới máu: cột không khí loãng dần, tỉ phần oxygen trong nó, và khí hoà tan trong máu. Chặng cuối nối chúng lại để trả lời câu hỏi mở đầu.
 :::
 

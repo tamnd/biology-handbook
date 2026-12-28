@@ -2,53 +2,40 @@
 0.3 to 500 kJ/mol. Four bands: covalent bonds high, ionic and hydrogen bonds in the middle, van der Waals low, with
 a dashed line for the thermal energy at body heat, about 2.6 kJ/mol."""
 
-from _f2_05 import CODE, log_y, w  # noqa: F401
+from _f2_05 import CODE, log_y, w
 from bhb.figlib import figure, tint
 
-LO, HI = 0.3, 500.0
 THERMAL = 2.6
-
 DECADES = [(0.3, "0.3"), (1, "1"), (3, "3"), (10, "10"), (30, "30"), (100, "100"), (300, "300")]
-# (low, high, label, column)
+# (low, high, label, colour, left edge of the bar in inches)
 BANDS = [
-    (150, 500, "covalent bonds", "ink"),
-    (5, 50, "hydrogen bonds", "accent"),
-    (4, 40, "ionic attraction", "muted"),
-    (0.3, 2, "van der Waals", "ink"),
+    (150, 500, "covalent bonds", "ink", 0.3),
+    (5, 50, "hydrogen bonds", "accent", 0.3),
+    (4, 40, "ionic attraction", "muted", 2.2),
+    (0.3, 2, "van der Waals", "ink", 0.3),
 ]
 
 
-@figure("f2-05-strength-ladder", size=(w(0.85), 3.4), aspect="auto",
-        alt="A vertical scale of energy per mole on a logarithmic axis from about 0.3 to 500 kilojoules per mole. Four"
-            " bands sit on it: covalent bonds high, from about 150 to 500; ionic attraction and the hydrogen bond"
-            " overlapping near 5 to 50; and van der Waals contacts low, below 2. A dashed accent line across the scale"
-            " marks the thermal energy at body heat, about 2.6 kilojoules per mole, cutting through the lowest band.")
+def Y(v):
+    """The height in inches of an energy from 0.3 to 500 kJ/mol."""
+    return log_y(v, 0.3, 500.0, 0.0, 3.0)
+
+
+@figure("f2-05-strength-ladder", size=(w(0.85), 3.4),
+        alt="A vertical scale of energy per mole, drawn on a logarithmic axis from about 0.3 to 500 kilojoules per"
+            " mole. Four bands sit on it. At the top, covalent bonds, from about 150 to 500. Lower down, ionic"
+            " attraction and the hydrogen bond overlap near 5 to 50. Near the bottom, van der Waals contacts, below"
+            " 2. A dashed line across the whole scale marks the thermal energy at body heat, about 2.6 kilojoules per"
+            " mole, a little above the lowest band.")
 def strength_ladder(c):
-    y0, y1, spine = 4, 96, 22
-
-    def Y(v):
-        return log_y(v, LO, HI, y0, y1)
-
-    # spine with ticks at powers and part-powers of ten
-    c.segment((spine, y0), (spine, y1), color="ink", width=1.2)
-    c.text((spine - 6, y1 + 3), "kJ/mol", pos="center", size="footnotesize", color="mutedtext")
+    c.segment((0, 0), (0, 3.0), width=1.2)
+    c.text((0, 3.05), "kJ/mol", pos="above", gap=1)
     for v, lab in DECADES:
-        y = Y(v)
-        c.tick((spine, y), (-1, 0), length=2.6)
-        c.text((spine - 2.3, y), lab, pos="left", size="footnotesize", color="mutedtext")
-
-    # the four bands as rounded bars, in two columns so the overlapping two sit side by side
-    cols = {"covalent bonds": (30, 44), "hydrogen bonds": (30, 44), "ionic attraction": (48, 62),
-            "van der Waals": (30, 44)}
-    for lo, hi, name, col in BANDS:
-        x0, x1 = cols[name]
-        yb, yt = Y(lo), Y(hi)
-        c.rounded_rect(x0, yb, x1, yt, 1.6, color=col, width=0.9,
-                       fill=tint("accent" if col == "accent" else "ink", 0.85))
-        c.text(((x0 + x1) / 2, (yb + yt) / 2), name, pos="center", size="footnotesize",
-               color="accent" if col == "accent" else "ink")
-
-    # the thermal line
-    yl = Y(THERMAL)
-    c.segment((spine, yl), (70, yl), color="accent", width=1.2, dash="dashed")
-    c.text((70, yl), "thermal jostle at body heat, 2.6", pos="right", size="footnotesize", color="accent")
+        c.tick((0, Y(v)), (1, 0))
+        c.text((-0.03, Y(v)), lab, pos="left")
+    for lo, hi, name, col, x in BANDS:
+        c.rounded_rect(x, Y(lo), x + 0.42, Y(hi), 0.06, color=col, width=0.9, fill=tint(col, 0.82))
+        c.text((x + 0.47, (Y(lo) + Y(hi)) / 2), name, pos="right", color=col if col == "accent" else "ink")
+    # the thermal line, across the whole scale
+    c.segment((0, Y(THERMAL)), (4.0, Y(THERMAL)), color="accent", width=1.2, dash="dashed")
+    c.text((4.0, Y(THERMAL) - 0.02), "thermal jostle at body heat, 2.6", pos="below left", color="accent", gap=1.5)

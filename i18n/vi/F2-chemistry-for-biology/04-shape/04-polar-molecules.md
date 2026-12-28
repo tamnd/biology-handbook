@@ -1,7 +1,7 @@
 ---
 title: Phân tử phân cực
 source: content/F2-chemistry-for-biology/04-shape/04-polar-molecules.md
-source_hash: 9ad8a858
+source_hash: b4afb815
 translator: agent:f2-ch04
 reviewed_by: ""
 ---
@@ -22,7 +22,11 @@ Trong nước, mỗi liên kết kéo cặp dùng chung của nó về phía oxy
 **Phân tử phân cực** là một phân tử có một đầu dương và một đầu âm. Nó phân cực khi hai điều cùng đúng một lúc: các liên kết của nó kéo electron dùng chung không đều, và hình dạng của nó không xếp các lực kéo thẳng hàng để triệt tiêu. Nước phân cực, vì nó gập. Carbon dioxide không phân cực, vì nó thẳng và hai lực kéo của nó triệt tiêu, dù mỗi liên kết không đều hệt như của nước.
 :::
 
-Điều này trả lời dự đoán thứ hai. Nước và carbon dioxide đều có liên kết không đều, thế mà chỉ nước bị một điện tích gần bên kéo đi. Nước phân cực còn carbon dioxide thì không, và lý do là hình dạng, không phải bản thân các liên kết. Một phân tử phân cực xoay trong một điện trường để xếp các đầu của nó thẳng hàng với điện trường, và đó là điều làm dòng nước cong.
+Điều này trả lời dự đoán thứ hai. Nước và carbon dioxide đều có liên kết không đều, thế mà chỉ nước bị một điện tích gần bên kéo đi. Nước phân cực còn carbon dioxide thì không, và lý do là hình dạng, không phải bản thân các liên kết. Một phân tử phân cực xoay trong một điện trường để xếp các đầu của nó thẳng hàng với điện trường, và đó là điều làm dòng nước cong (@fig:f2-04-bending-water).
+
+::: figure fig:f2-04-bending-water {fig=f2-04-bending-water width=0.75 alt="Một vòi nước ở phía trên bên trái với một dòng nước mảnh rơi xuống. Một chiếc lược mang điện được giữ ở bên phải dòng nước. Dòng nước cong về phía lược thay vì rơi thẳng. Một mũi tên chỉ chỗ cong. Một nhãn ghi nước phân cực."}
+Một dòng nước mảnh cong về phía một chiếc lược mang điện. Bài thực hành dưới đây cho bạn tự thử, với một dòng dầu làm đối chứng.
+:::
 
 ::: lab lab:f2-04-bending-stream (Làm cong một dòng nước bằng một điện tích) {kind=home kit=kitchen hazard=0 minutes=15 replicates=3 people=none control="một dòng dầu ăn mảnh, chảy theo cùng cách"}
 *Câu hỏi.* Một vật mang điện có kéo một dòng nước mảnh lệch sang bên không, và nó có kéo một dòng dầu theo cùng cách không?

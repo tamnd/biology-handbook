@@ -52,7 +52,7 @@ Dùng cùng phản ứng và cùng 90 g glucose như trong @exr:f2-08-co2-for-su
 :::
 
 ::: exercise exr:f2-08-limiting-calc {level=2 kind=computation}
-Bạn trộn 8,4 g bột nở, $\mathrm{NaHCO_3}$ (84 g/mol), với giấm chứa 3,0 g acid acetic, $\mathrm{CH_3COOH}$ (60 g/mol). Chúng phản ứng một đối một: $\mathrm{NaHCO_3} + \mathrm{CH_3COOH} \rightarrow \mathrm{CH_3COONa} + \mathrm{H_2O} + \mathrm{CO_2}$.
+Bạn trộn 8,4 g baking soda, $\mathrm{NaHCO_3}$ (84 g/mol), với giấm chứa 3,0 g acetic acid, $\mathrm{CH_3COOH}$ (60 g/mol). Chúng phản ứng một đối một: $\mathrm{NaHCO_3} + \mathrm{CH_3COOH} \rightarrow \mathrm{CH_3COONa} + \mathrm{H_2O} + \mathrm{CO_2}$.
 
 1. Bạn bắt đầu với bao nhiêu mol mỗi chất phản ứng?
 2. Chất nào là chất phản ứng giới hạn?
@@ -84,7 +84,7 @@ Một người dùng khoảng 180 g glucose một ngày, đốt nó thành carbo
 :::
 
 ::: exercise exr:f2-08-read-plot {level=2 kind=data}
-Bạn chạy phòng thí nghiệm quả bóng của @sec:when-one-runs-out với một muỗng bột nở cố định và ngày càng nhiều giấm. Kích thước quả bóng theo lượng giấm đi lên thành một đường thẳng, rồi phẳng ra ở một chỗ gấp.
+Bạn chạy phòng thí nghiệm quả bóng của @sec:when-one-runs-out với một muỗng baking soda cố định và ngày càng nhiều giấm. Kích thước quả bóng theo lượng giấm đi lên thành một đường thẳng, rồi phẳng ra ở một chỗ gấp.
 
 1. Điều gì đang xảy ra ở bên trái chỗ gấp, và chất phản ứng nào là chất giới hạn ở đó?
 2. Điều gì đang xảy ra ở bên phải chỗ gấp, và chất phản ứng nào là chất giới hạn ở đó?
@@ -92,7 +92,7 @@ Bạn chạy phòng thí nghiệm quả bóng của @sec:when-one-runs-out với
 :::
 
 ::: exercise exr:f2-08-design-ratio {level=2 kind=context}
-Thiết kế một thí nghiệm bếp, chỉ dùng bột nở và giấm, để tìm tỉ lệ mà hai chất phản ứng. Nói bạn sẽ giữ gì cố định, sẽ đổi gì, sẽ đo gì, và kết quả nào sẽ cho bạn tỉ lệ. Kể tên một điều có thể làm hỏng phép đo. Kèm theo quy tắc an toàn về các sản phẩm tẩy rửa.
+Thiết kế một thí nghiệm bếp, chỉ dùng baking soda và giấm, để tìm tỉ lệ mà hai chất phản ứng. Nói bạn sẽ giữ gì cố định, sẽ đổi gì, sẽ đo gì, và kết quả nào sẽ cho bạn tỉ lệ. Kể tên một điều có thể làm hỏng phép đo. Kèm theo quy tắc an toàn về các sản phẩm tẩy rửa.
 :::
 
 ::: exercise exr:f2-08-judge-carbon {level=2 kind=context}
@@ -108,5 +108,5 @@ Từ phương trình $6\,\mathrm{CO_2} + 6\,\mathrm{H_2O} \rightarrow \mathrm{C_
 :::
 
 ::: exercise exr:f2-08-balloon-project {level=3 kind=context}
-Lập kế hoạch một phiên bản cẩn thận của phòng thí nghiệm quả bóng để đo thể tích khí, không chỉ kích thước quả bóng. Nói bạn sẽ đổi bề rộng của quả bóng thành một thể tích thế nào, và giữ cho năm lần thử so sánh được với nhau thế nào. Rồi nói bạn sẽ dùng đồ thị của mình thế nào để tìm lượng bột nở khớp với một lượng giấm đã biết. Giữ các quy tắc an toàn của phòng thí nghiệm.
+Lập kế hoạch một phiên bản cẩn thận của phòng thí nghiệm quả bóng để đo thể tích khí, không chỉ kích thước quả bóng. Nói bạn sẽ đổi bề rộng của quả bóng thành một thể tích thế nào, và giữ cho năm lần thử so sánh được với nhau thế nào. Rồi nói bạn sẽ dùng đồ thị của mình thế nào để tìm lượng baking soda khớp với một lượng giấm đã biết. Giữ các quy tắc an toàn của phòng thí nghiệm.
 :::

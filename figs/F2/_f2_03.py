@@ -29,11 +29,6 @@ def dots_on_ring(c, centre, r, slots, color="ink", rr=1.7):
         c.point((x, y), color=color, r=rr)
 
 
-def atom_label(c, centre, text, color="ink"):
-    """The element symbol at the centre of an atom."""
-    c.text(centre, text, pos="center", color=color)
-
-
 def ion_ball(c, centre, r, sign, color="ink", fill_k=0.85):
     """A ball for an ion, filled with a light tint, marked with its sign."""
     from bhb.figlib import tint
@@ -55,3 +50,26 @@ def water_glyph(c, centre, facing=90.0, s=0.16, color="ink"):
         c.segment((ox, oy), (hx, hy), color=color, width=0.7)
         c.point((hx, hy), color=color, r=1.3)
     c.point((ox, oy), color=color, r=2.4)
+
+
+def even_bond(c, x, y, s=1.0):
+    """H to H, with the shared pair in the middle of its cloud. x is the middle of the bond."""
+    from bhb.figlib import tint
+    c.circle((x, y), 0.17 * s, color="muted", width=0.5, fill=tint("ink", 0.85))
+    for k in (-1, 1):
+        c.text((x + 0.32 * s * k, y), "H")
+        c.point((x, y + 0.05 * k), r=1.5)
+
+
+def polar_bond(c, x, y, s=1.0):
+    """O to H, with the shared pair pooled towards the oxygen, and the small charge of each end."""
+    from bhb.figlib import tint
+    ox, hx = x - 0.38 * s, x + 0.38 * s
+    px = ox + 0.27 * s
+    c.circle((px, y), 0.19 * s, color="muted", width=0.5, fill=tint("ink", 0.8))
+    for k in (-1, 1):
+        c.point((px, y + 0.05 * k), r=1.5)
+    c.text((ox - 0.02 * s, y), "O")
+    c.text((hx, y), "H")
+    c.label((ox - 0.02 * s, y + 0.1), r"\delta^{-}", pos="above")
+    c.label((hx, y + 0.1), r"\delta^{+}", pos="above")

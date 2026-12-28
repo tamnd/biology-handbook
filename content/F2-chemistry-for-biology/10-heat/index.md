@@ -2,7 +2,7 @@
 title: Heat
 ---
 
-::: figure fig:f2-10-opening-plate {fig=f2-10-opening-plate width=1 alt="Two drawings side by side, joined to one row of melted water below. On the left, a guinea pig sits in a basket inside a double-walled metal pail packed with ice. On the right, a small heap of charcoal burns in the same kind of ice pail. Both pails drip melted water into a measuring jar below, and both give off a puff of carbon dioxide at the top. The two jars hold about the same amount of water, showing that the animal and the fire gave out about the same heat for the same carbon dioxide."}
+::: figure fig:f2-10-opening-plate {fig=f2-10-opening-plate width=1 alt="Two drawings side by side, each with a jar of melted water below. On the left, a guinea pig sits in a basket inside a double-walled metal pail packed with ice. On the right, a small heap of charcoal burns in the same kind of ice pail. Each pail drips melted water into its own measuring jar, and both give off a puff of carbon dioxide at the top. The two jars hold about the same amount of water, showing that the animal and the fire gave out about the same heat for the same carbon dioxide."}
 Winter in Paris, 1783. Lavoisier and Laplace set a live guinea pig in a pail packed with ice, and burned charcoal in a second pail like it. The animal's body heat and the fire each melted the ice, and the dripping water was caught and weighed. For the same carbon dioxide breathed out or burned off, the two gave out about the same heat. A living body, Lavoisier saw, is a slow fire.
 :::
 
@@ -41,7 +41,7 @@ Answer these four questions first. If an answer does not come, read the place na
 
 The way through the chapter is in @fig:f2-10-chapter-map. It starts with heat on the move, names the measured heat of a reaction, measures it, counts the energy in a peanut, and ends with the rule for adding reactions. Read it in order: each section uses the one before.
 
-::: figure fig:f2-10-chapter-map {fig=f2-10-chapter-map width=0.9 alt="A path with five stops, left to right. Heat that flows, an arrow of heat leaving a box into its surroundings. Enthalpy, an energy diagram with reactants high and products low. Measuring heat, a thermometer in a cup of water. The energy in a peanut, a peanut burning under a can of water. The sum of steps, three energy levels joined into a triangle. The last two stops are drawn a little larger."}
+::: figure fig:f2-10-chapter-map {fig=f2-10-chapter-map width=1 alt="A path with five stops, left to right. Heat that flows, an arrow of heat leaving a box into its surroundings. Enthalpy, an energy diagram with reactants high and products low. Measuring heat, a thermometer in a cup of water. The energy in a peanut, a peanut burning under a can of water. The sum of steps, three energy levels joined by arrows. The last stop is drawn in colour."}
 Five stops. First, heat flowing between a system and its surroundings. Then the name for the heat of a reaction, the enthalpy change. Then how to measure it, with a calorimeter. Then the question that runs through the chapter: the energy in a peanut. Last, Hess's law, the rule for adding reactions step by step.
 :::
 

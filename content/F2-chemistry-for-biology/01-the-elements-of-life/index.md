@@ -38,7 +38,7 @@ Answer these four questions first. If an answer does not come, read the place na
 
 The way through the chapter is in @fig:f2-01-chapter-map. It starts with the whole body and works inward: from the heap of elements, to a single atom, to the particles inside it, and then back out to ask why life chose the four elements it did.
 
-::: figure fig:f2-01-chapter-map {fig=f2-01-chapter-map width=0.9 alt="A row of five numbered boxes joined left to right by arrows, each with a short title. Box one, what a body is made of. Box two, inside the atom. Box three, isotopes and mass. Box four, why these four. Box five, across scales. A branch arrow drops from box four to a sixth box below it, labelled data lab, the elements in food."}
+::: figure fig:f2-01-chapter-map {fig=f2-01-chapter-map width=1 alt="A row of five numbered boxes joined left to right by arrows, each with a short title. Box one, what a body is made of. Box two, inside the atom. Box three, isotopes and mass. Box four, why these four. Box five, across scales. A branch arrow drops from box four to a sixth box below it, labelled data lab, the elements in food."}
 Five stops. The first works from the body down to the atom. The middle two open the atom and weigh it. The last asks why life is built from carbon, hydrogen, oxygen and nitrogen, and follows those atoms from a single proton up to the whole living world.
 :::
 

@@ -1,6 +1,6 @@
 # F2, Chương 13, fig:temperature-shift. Nhiệt độ dịch cân bằng, nhiệt như một bạn đồng hành.
-'$\text{temperature}$': '$\text{nhiệt độ}$'
-"exothermic": "toả nhiệt"
-"C + heat": "C + nhiệt"
-"endothermic": "thu nhiệt"
-"A + B + heat": "A + B + nhiệt"
+'exothermic reaction:\\heat on the right': 'phản ứng toả nhiệt:\\nhiệt ở bên phải'
+'endothermic reaction:\\heat on the left': 'phản ứng thu nhiệt:\\nhiệt ở bên trái'
+'A + B $\rightleftharpoons$ C + heat': 'A + B $\rightleftharpoons$ C + nhiệt'
+'A + B + heat $\rightleftharpoons$ C': 'A + B + nhiệt $\rightleftharpoons$ C'
+'temperature': 'nhiệt độ'

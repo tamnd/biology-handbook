@@ -1,7 +1,7 @@
 ---
 title: Yếu nhưng đông
 source: content/F2-chemistry-for-biology/05-weak-forces/01-weak-but-many.md
-source_hash: b684101c
+source_hash: 1cd2a1a8
 translator: agent:f2-ch05
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bẻ gãy một liên kết cộng hoá trị luôn tốn năng lượng, và t�
 
 Các lực của chương này thì khác. Chúng tác dụng giữa các phân tử riêng rẽ, hoặc giữa những phần xa nhau của một phân tử lớn, và chúng yếu hơn nhiều. @fig:f2-05-strength-ladder đặt chúng lên cùng một thang đo. Một liên kết hydrogen, mạnh nhất trong số đó, đáng khoảng \qty{20}{kJ/mol}, yếu hơn một liên kết cộng hoá trị hơn mười lần [@pauling1960]. Một tiếp xúc van der Waals giữa hai nguyên tử đáng chưa tới \qty{1}{kJ/mol}. Lực hút giữa hai điện tích đầy đủ có thể lớn hơn, nhưng trong nước, như @sec:charge cho thấy, nước cắt nó xuống cùng khoảng nhỏ ấy.
 
-::: figure fig:f2-05-strength-ladder {fig=f2-05-strength-ladder width=0.85 alt="Một thang đo năng lượng trên mỗi mol theo chiều dọc, vẽ trên một trục logarit từ khoảng 0,3 đến 500 kilojoule trên mol. Bốn dải nằm trên đó. Trên cùng, liên kết cộng hoá trị, từ khoảng 150 đến 500. Thấp hơn, lực hút ion và liên kết hydrogen chồng lên nhau quanh mức 5 đến 50. Gần đáy, các tiếp xúc van der Waals, dưới 2. Một đường đứt nét cắt ngang cả thang đánh dấu năng lượng nhiệt ở thân nhiệt, khoảng 2,6 kilojoule trên mol, cắt qua dải thấp nhất."}
+::: figure fig:f2-05-strength-ladder {fig=f2-05-strength-ladder width=0.85 alt="Một thang đo năng lượng trên mỗi mol theo chiều dọc, vẽ trên một trục logarit từ khoảng 0,3 đến 500 kilojoule trên mol. Bốn dải nằm trên đó. Trên cùng, liên kết cộng hoá trị, từ khoảng 150 đến 500. Thấp hơn, lực hút ion và liên kết hydrogen chồng lên nhau quanh mức 5 đến 50. Gần đáy, các tiếp xúc van der Waals, dưới 2. Một đường đứt nét cắt ngang cả thang đánh dấu năng lượng nhiệt ở thân nhiệt, khoảng 2,6 kilojoule trên mol, cao hơn dải thấp nhất một chút."}
 Năng lượng cần để bẻ gãy một liên kết, trên mỗi mol, trên một thang mà mỗi bậc đi lên thì lớn gấp mười lần. Đường đứt nét là năng lượng nhiệt ngẫu nhiên ở thân nhiệt. Một tiếp xúc van der Waals nằm gần đường này, nên một tiếp xúc đơn lẻ liên tục được tạo ra rồi bẻ gãy. Một liên kết cộng hoá trị nằm cao hơn nhiều và giữ chặt.
 :::
 

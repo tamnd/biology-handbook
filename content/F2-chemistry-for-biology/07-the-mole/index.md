@@ -38,7 +38,7 @@ Answer these four questions first. If an answer does not come, read the place na
 
 The way through the chapter is in @fig:f2-07-chapter-map. It starts with the counting problem and the mole, then builds the molar mass that links a mass to an amount. From there it turns to solutions: how strong one is, how to make it weaker, and how to mix one to a plan.
 
-::: figure fig:f2-07-chapter-map {fig=f2-07-chapter-map width=0.95 alt="A row of five numbered boxes joined left to right by arrows, each with a short title: counting by weighing, molar mass, concentration, dilution, recipes for a solution. A branch arrow drops from box five to a sixth box below, labelled home lab, a drink of a known strength."}
+::: figure fig:f2-07-chapter-map {fig=f2-07-chapter-map width=1 alt="A row of five numbered boxes joined left to right by arrows, each with a short title: counting by weighing, molar mass, concentration, dilution, recipes for a solution. A branch arrow drops from box five to a sixth box below, labelled home lab, a drink of a known strength."}
 Five stops. The first two build the mole and the molar mass, the bridge from a count you cannot make to a mass you can weigh. The last three carry the idea into solutions: concentration, dilution, and mixing a solution to a target strength, which the home lab puts into your hands.
 :::
 

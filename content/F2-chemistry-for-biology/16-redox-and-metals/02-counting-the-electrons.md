@@ -34,7 +34,7 @@ A common slip is to read an oxidation number as the real charge on the atom. The
 ::: check chk:f2-16-oxnum
 Give the oxidation number of the named atom in each.
 
-1. Sulphur in $\mathrm{SO_2}$.
+1. Sulfur in $\mathrm{SO_2}$.
 2. Nitrogen in $\mathrm{NH_3}$.
 3. Iron in $\mathrm{Fe_2O_3}$, the main solid in rust.
 4. Carbon in methanol, $\mathrm{CH_3OH}$.

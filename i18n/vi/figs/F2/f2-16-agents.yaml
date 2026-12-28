@@ -1,8 +1,5 @@
 # F2, Chương 16, fig:agents. Một chất được gọi tên theo điều nó làm cho bạn phản ứng.
-"reducing agent": "chất khử"
-"gives electrons": "cho electron"
-"is itself oxidised": "tự nó bị oxi hoá"
-"oxidising agent": "chất oxi hoá"
-"takes electrons": "nhận electron"
-"is itself reduced": "tự nó bị khử"
-"an agent is named for what it does to its partner, not for what happens to itself": "một chất được gọi tên theo điều nó làm cho bạn phản ứng, không theo điều xảy ra cho chính nó"
+'electrons': 'electron'
+'zinc loses\\electrons:\\reducing agent,\\oxidised': 'zinc mất\\electron:\\chất khử,\\bị oxi hoá'
+'copper gains\\electrons:\\oxidising agent,\\reduced': 'copper nhận\\electron:\\chất oxi hoá,\\bị khử'
+'the blue fades as\\copper ions leave\\the solution': 'màu xanh nhạt đi\\khi các ion copper\\rời dung dịch'

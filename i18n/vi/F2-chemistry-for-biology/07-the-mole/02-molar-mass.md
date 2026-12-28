@@ -1,7 +1,7 @@
 ---
 title: Khối lượng mol
 source: content/F2-chemistry-for-biology/07-the-mole/02-molar-mass.md
-source_hash: 936b159d
+source_hash: 663128be
 translator: agent:f2-ch07
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Mol là một số đếm, nhưng bạn chạm tới nó qua một khối lượ
 Đọc một khối lượng mol từ một công thức là cộng các khối lượng lại, không gì hơn. Bạn lấy số của mỗi loại nguyên tử từ công thức, nhân với khối lượng nguyên tử tương đối của nó, rồi cộng. @fig:f2-07-molar-mass làm việc này cho nước và cho glucose, vẽ thành các thanh xếp chồng để bạn thấy phần của mỗi nguyên tử trong tổng thể.
 
 ::: figure fig:f2-07-molar-mass {fig=f2-07-molar-mass width=0.95 alt="Hai thanh ngang, một thanh trên một thanh dưới. Thanh trên là nước, chia thành một phần ngắn cho 2 nguyên tử hydrogen, khối lượng 2, và một phần dài hơn cho 1 nguyên tử oxygen, khối lượng 16; thanh được ghi bằng 18 gam trên mol. Thanh dưới là glucose, chia thành một phần cho 6 nguyên tử carbon, khối lượng 72, một phần cho 12 nguyên tử hydrogen, khối lượng 12, và một phần cho 6 nguyên tử oxygen, khối lượng 96; thanh được ghi bằng 180 gam trên mol. Mỗi phần cho thấy khối lượng nó thêm vào, nên khối lượng mol là tổng các khối lượng nguyên tử."}
-Khối lượng mol là một tổng. Mỗi thanh cộng các khối lượng của các nguyên tử trong một đơn vị công thức. Trong nước, nguyên tử oxygen duy nhất mang phần lớn khối lượng. Trong glucose, sáu nguyên tử carbon mang phần lớn của nó. Tổng ở cuối mỗi thanh là khối lượng mol.
+Khối lượng mol là một tổng. Mỗi thanh cộng các khối lượng của các nguyên tử trong một đơn vị công thức. Trong nước, nguyên tử oxygen duy nhất mang phần lớn khối lượng. Trong glucose, sáu nguyên tử oxygen mang hơn một nửa một chút, và sáu nguyên tử carbon mang phần lớn chỗ còn lại. Tổng ở cuối mỗi thanh là khối lượng mol.
 :::
 
 Có khối lượng mol trong tay, bạn qua cầu bên trái của @fig:f2-07-mole-bridge. Để đổi một khối lượng thành một lượng, chia cho khối lượng mol:

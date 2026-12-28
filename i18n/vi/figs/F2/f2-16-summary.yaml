@@ -1,9 +1,12 @@
 # F2, Chương 16, fig:summary. Ba cột tóm tắt: oxi hoá mất electron, khử nhận electron, sắt trong sự sống.
-"oxidation": "sự oxi hoá"
-"lose electrons": "mất electron"
-"(reducing agent)": "(chất khử)"
-"reduction": "sự khử"
-"gain electrons": "nhận electron"
-"(oxidising agent)": "(chất oxi hoá)"
-"iron in life": "sắt trong sự sống"
-"a redox reaction moves electrons; the series says which way; life runs on the flow": "phản ứng chuyển electron; dãy điện hoá cho hướng; sự sống trên dòng chảy"
+'electrons move': 'electron chuyển dời'
+'giver:\\oxidised': 'kẻ cho:\\bị oxi hoá'
+'taker:\\reduced': 'kẻ nhận:\\bị khử'
+'both happen\\together': 'cả hai xảy ra\\cùng nhau'
+'the pull': 'lực kéo'
+'strong\\oxidising agent': 'chất oxi hoá\\mạnh'
+'strong\\reducing agent': 'chất khử\\mạnh'
+'cell potential': 'sức điện động'
+'the gap is the\\push': 'khoảng cách\\là lực đẩy'
+'the metals of life': 'các kim loại của sự sống'
+'food to oxygen,\\step by step': 'thức ăn tới oxygen,\\từng bước'

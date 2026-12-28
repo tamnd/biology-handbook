@@ -12,7 +12,7 @@ reviewed_by: ""
 2. Bảo toàn khối lượng nói rằng không gì bạn từng ăn, thở hay đốt là thật sự bị huỷ đi; các nguyên tử chỉ di chuyển và nối lại. Các nguyên tử của bữa ăn vừa rồi của bạn đi đâu? Các nguyên tử của cơ thể bạn một trăm năm trước đã ở đâu?
 3. Van Helmont làm một thí nghiệm cẩn thận trong năm năm, rút ra một kết luận rõ ràng, và vẫn sai câu trả lời chính, vì chất còn thiếu là một chất khí chưa ai tìm ra. Trường hợp của ông nói gì về việc một phép đo trung thực vẫn có thể gây ngộ nhận, và về điều cần có để thấy thứ bạn không tìm kiếm?
 
-Một điều để cho một người bạn xem. Cho một thìa bột nở vào một cái chai, và kéo một quả bóng trùm lên cổ chai với giấm bên trong nó. Rồi đổ giấm vào và xem quả bóng phồng lên bằng khí từ thứ bạn không thấy được. Hỏi người bạn trước xem khí đến từ đâu, và liệu cái chai cùng quả bóng gộp lại nặng hơn, nhẹ hơn hay bằng như trước. Chỉ dùng bột nở và giấm, và không bao giờ trộn các sản phẩm tẩy rửa.
+Một điều để cho một người bạn xem. Cho một thìa baking soda vào một cái chai, và kéo một quả bóng trùm lên cổ chai với giấm bên trong nó. Rồi đổ giấm vào và xem quả bóng phồng lên bằng khí từ thứ bạn không thấy được. Hỏi người bạn trước xem khí đến từ đâu, và liệu cái chai cùng quả bóng gộp lại nặng hơn, nhẹ hơn hay bằng như trước. Chỉ dùng baking soda và giấm, và không bao giờ trộn các sản phẩm tẩy rửa.
 
 ## Lịch sử
 

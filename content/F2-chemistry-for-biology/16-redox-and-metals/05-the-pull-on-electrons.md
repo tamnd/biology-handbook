@@ -2,7 +2,7 @@
 title: The pull on electrons
 ---
 
-Drop zinc into copper sulphate and the zinc dissolves while copper plates out. Drop copper into zinc sulphate and nothing happens. The reaction goes one way and not the other. Something decides the direction: some substances pull electrons harder than others, and electrons flow towards the stronger pull. This section puts a number on that pull.
+Drop zinc into copper sulfate and the zinc dissolves while copper plates out. Drop copper into zinc sulfate and nothing happens. The reaction goes one way and not the other. Something decides the direction: some substances pull electrons harder than others, and electrons flow towards the stronger pull. This section puts a number on that pull.
 
 ::: definition def:f2-16-electrochemical-series (Electrochemical series) {lean="none: a term of chemistry, not a statement of mathematics"}
 The **electrochemical series** is a list of half-reactions in order of their pull on electrons, each with a measured voltage called its standard electrode potential. A high, positive potential means a strong pull: that half-reaction takes electrons readily and runs as a reduction. A low or negative potential means a weak pull: that half-reaction gives electrons up and runs as an oxidation.
@@ -10,7 +10,7 @@ The **electrochemical series** is a list of half-reactions in order of their pul
 
 When two half-reactions meet, the one with the higher potential takes the electrons, and the one with the lower potential gives them up. That is the rule that decides the direction. @fig:f2-16-electrochemical-series sets out the ladder.
 
-::: figure fig:f2-16-electrochemical-series {fig=f2-16-electrochemical-series width=0.82 alt="A vertical scale of standard electrode potentials in volts, strong oxidising agents at the top, strong reducing agents at the bottom. From the top: fluorine to fluoride at plus 2.87 volts, oxygen to water at plus 1.23, iron three to iron two at plus 0.77, copper two to copper at plus 0.34, hydrogen ion to hydrogen at zero, iron two to iron at minus 0.44, zinc two to zinc at minus 0.76, lithium ion to lithium at minus 3.04. An arrow down the left is labelled stronger pull on electrons, better oxidising agent; an arrow up the right is labelled gives electrons up, better reducing agent."}
+::: figure fig:f2-16-electrochemical-series {fig=f2-16-electrochemical-series width=0.82 alt="A vertical scale of standard electrode potentials in volts, strong oxidising agents at the top, strong reducing agents at the bottom. From the top: fluorine to fluoride at plus 2.87 volts, oxygen to water at plus 1.23, iron three to iron two at plus 0.77, copper two to copper at plus 0.34, hydrogen ion to hydrogen at zero, iron two to iron at minus 0.44, zinc two to zinc at minus 0.76, lithium ion to lithium at minus 3.04. An upward arrow on the left is labelled stronger pull on electrons, better oxidising agent; a downward arrow on the right is labelled gives electrons up, better reducing agent."}
 The electrochemical series, a ladder of pull. Near the top sit the greedy electron-takers, the strong oxidising agents: fluorine and oxygen. Near the bottom sit the ready electron-givers, the strong reducing agents: lithium and zinc. Zinc, lower than copper, gives its electrons to the copper ion, so zinc dissolves and copper plates out. Copper, higher than zinc, will not give electrons to a zinc ion, so the reverse does nothing. The potential is measured against the hydrogen half-reaction, set at zero by agreement.
 :::
 

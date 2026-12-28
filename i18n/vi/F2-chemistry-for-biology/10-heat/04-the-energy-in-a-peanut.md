@@ -1,7 +1,7 @@
 ---
 title: Năng lượng trong một hạt lạc
 source: content/F2-chemistry-for-biology/10-heat/04-the-energy-in-a-peanut.md
-source_hash: bb2b536a
+source_hash: 064a7d1c
 translator: agent:f2-ch10
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Vậy hạt lạc toả ra khoảng \qty{21}{kJ} cho mỗi gam. Nhãn thực ph�
 
 Giá trị đo được thấp hơn nhãn, và điều này trả lời câu hỏi dự đoán thứ nhất. Không phải toàn bộ nhiệt của ngọn lửa đến được nước: phần lớn nó làm ấm không khí, cái lon và cái ghim, hoặc bay lên qua cái lon dưới dạng khí nóng. Một bộ bố trí tại nhà mất nhiệt ở mọi phía, nên nó luôn đọc thấp. Một nhiệt lượng kế bom, kín và có vỏ bọc, hứng gần hết nhiệt và cho một giá trị gần với nhãn. Khoảng cách giữa giá trị của bạn và nhãn là một thước đo xem bao nhiêu nhiệt đã thoát ra, không phải một lỗi ở thức ăn.
 
-::: figure fig:f2-10-peanut-bar {fig=f2-10-peanut-bar width=0.7 alt="Một biểu đồ cột của năng lượng mỗi gam tính bằng kilôjun, với hai cột. Cột bên trái, đo bằng cách đốt dưới một cái lon, đạt khoảng 21. Cột bên phải, giá trị trên nhãn thực phẩm, đạt khoảng 24. Cột đo được thấp hơn cột trên nhãn một chút. Một dấu ngoặc giữa đỉnh của hai cột được đánh dấu nhiệt đã thoát ra."}
+::: figure fig:f2-10-peanut-bar {fig=f2-10-peanut-bar width=0.7 alt="Một biểu đồ cột của năng lượng mỗi gam tính bằng kilôjun, với hai cột. Cột bên trái, đo bằng cách đốt dưới một cái lon, đạt khoảng 21. Cột bên phải, giá trị trên nhãn thực phẩm, đạt khoảng 24. Cột đo được thấp hơn cột trên nhãn một chút. Một khung nét đứt và một dấu ngoặc ở phía trên cột đo được lấp khoảng trống lên tới chiều cao của cột trên nhãn, được đánh dấu nhiệt đã thoát ra."}
 Năng lượng mỗi gam đo được so với nhãn thực phẩm. Lần đốt tại nhà cho khoảng \qty{21}{kJ/g}, thấp hơn một chút so với \qty{24}{kJ/g} của nhãn. Khoảng cách là lượng nhiệt đã thoát khỏi bộ bố trí mở thay vì làm ấm nước.
 :::
 

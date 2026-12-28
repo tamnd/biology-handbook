@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F2-chemistry-for-biology/16-redox-and-metals/summary.md
-source_hash: f5b297db
+source_hash: 3aeea04b
 translator: agent:f2-ch16
 reviewed_by: ""
 ---
@@ -10,9 +10,9 @@ reviewed_by: ""
 - Số oxi hoá của một nguyên tử là điện tích mà nó sẽ mang nếu mọi liên kết đều hoàn toàn là ion, với mỗi cặp dùng chung trao cho nguyên tử tham hơn (@def:f2-16-oxidation-number). Một bộ quy tắc ngắn ấn định nó: một nguyên tố là $0$, một ion đơn là điện tích của nó, oxygen là $-2$ và hydrogen là $+1$, và các số cộng lại bằng điện tích tổng. Nếu con số tăng lên, nguyên tử bị oxi hoá; nếu nó giảm xuống, nó bị khử (@fig:f2-16-oxidation-number).
 - Chất oxi hoá lấy electron và chính nó bị khử; chất khử cho electron và chính nó bị oxi hoá (@def:f2-16-oxidising-agent, @def:f2-16-reducing-agent, @fig:f2-16-agents). Tác nhân làm cho bạn đồng hành của nó đúng điều mà tên của nó nói, và điều ngược lại cho chính nó. Vitamin C làm chậm một quả táo cắt ra khỏi hoá nâu vì nó là một chất khử và nuôi oxygen các electron của nó trước (@lab:f2-16-apple).
 - Một nửa phản ứng chỉ một phía của một thay đổi oxi hoá - khử một mình, với các electron được viết vào (@def:f2-16-half-reaction, @fig:f2-16-half-reactions). Các electron rời nửa oxi hoá là các electron tới nửa khử, nên cộng hai nửa triệt tiêu chúng và cho cả phản ứng (@eq:f2-16-zn-cu).
-- Dãy điện hoá xếp các nửa phản ứng theo lực kéo của chúng lên electron, mỗi nửa kèm một thế điện cực chuẩn (@def:f2-16-electrochemical-series, @fig:f2-16-electrochemical-series). Nửa phản ứng có thế cao hơn lấy các electron; nửa có thế thấp hơn nhường chúng đi, đó là vì sao zinc tan ra trong copper sulphate và copper không làm gì trong zinc sulphate.
+- Dãy điện hoá xếp các nửa phản ứng theo lực kéo của chúng lên electron, mỗi nửa kèm một thế điện cực chuẩn (@def:f2-16-electrochemical-series, @fig:f2-16-electrochemical-series). Nửa phản ứng có thế cao hơn lấy các electron; nửa có thế thấp hơn nhường chúng đi, đó là vì sao zinc tan ra trong copper sulfate và copper không làm gì trong zinc sulfate.
 - Sức điện động là khoảng cách giữa hai nửa phản ứng, điện áp mà phản ứng có thể tạo ra (@def:f2-16-cell-potential). Nó nối với [[gibbs-free-energy|năng lượng tự do Gibbs]] của Chương 11 bằng $\Delta G = -nFE$: một thế dương là một thay đổi năng lượng tự do âm, nên một phản ứng đẩy electron mạnh là một phản ứng tự xảy ra. Volta chồng khoảng cách này thành cục pin đầu tiên (@ev:f2-16-volta).
-- Một cofactor kim loại là một ion kim loại được giữ trong một protein mà protein cần để làm việc (@def:f2-16-metal-cofactor). Một ion kim loại là một vật mang electron tốt vì nó đổi qua lại giữa hai điện tích một cách dễ dàng, như sắt làm giữa $\mathrm{Fe^{2+}}$ và $\mathrm{Fe^{3+}}$. Sắt của haem mang oxygen trong máu bạn (@fig:f2-16-haem), và một chuỗi các cofactor sắt và copper hạ các electron của thức ăn xuống oxygen, giữ năng lượng của sự rơi (@fig:f2-16-electron-tower).
+- Một cofactor kim loại là một ion kim loại được giữ trong một protein mà protein cần để làm việc (@def:f2-16-metal-cofactor). Một ion kim loại là một vật mang electron tốt vì nó đổi qua lại giữa hai điện tích một cách dễ dàng, như sắt làm giữa $\mathrm{Fe^{2+}}$ và $\mathrm{Fe^{3+}}$. Sắt của haemoglobin mang oxygen trong máu bạn và luôn ở dạng $\mathrm{Fe^{2+}}$ (@fig:f2-16-haem), và một chuỗi các cofactor sắt và copper hạ các electron của thức ăn xuống oxygen, giữ năng lượng của sự rơi (@fig:f2-16-electron-tower).
 - Nhìn toàn thể, sự sống là một vòng lặp oxi hoá - khử quay nhờ ánh nắng (@fig:f2-16-across-scales). Quang hợp tiêu ánh sáng để nâng các electron từ nước lên trên carbon, dựng đường và giải phóng oxygen; hô hấp cho chúng rơi trở lại từ đường xuống oxygen, giải phóng năng lượng đã tích trữ. Thứ hoá học của tập này kết thúc ở đây, ở electron và các kim loại mang nó, sẵn sàng cho các tập sinh học tiêu vào sự sống (@sec:redox-across-scales).
 
 @fig:f2-16-summary đặt chương lên một bức tranh.

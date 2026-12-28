@@ -4,7 +4,7 @@ title: Electron pairs that keep apart
 
 Take three long party balloons and tie them together at their stems. You do not arrange them; they arrange themselves. They splay out until they point to the three corners of a flat triangle, as far from each other as the knot allows. Add a fourth and all four swing into a tetrahedron, one balloon up and three down, like a milk-stool with an extra leg. The balloons spread because each one takes up room and pushes the others away. @fig:f2-04-balloons shows the three cases.
 
-::: figure fig:f2-04-balloons {fig=f2-04-balloons width=0.95 alt="Three tied bunches of balloons from a central knot. Two balloons point straight up and straight down, 180 degrees apart, labelled linear. Three balloons splay into a flat Y, 120 degrees apart, labelled trigonal planar. Four balloons spread into a tetrahedron, 109.5 degrees apart, labelled tetrahedral."}
+::: figure fig:f2-04-balloons {fig=f2-04-balloons width=0.95 alt="Three tied bunches of balloons from a central knot. Two balloons point straight up and straight down, 180 degrees apart, labelled linear. Three balloons splay into a flat Y, 120 degrees apart, labelled trigonal planar. Four balloons spread into a tetrahedron, one of them towards the reader, 109.5 degrees apart, labelled tetrahedral."}
 Balloons tied at the stem spread as far apart as they can. Two go to opposite ends, a straight line. Three go to the corners of a flat triangle. Four go to the corners of a tetrahedron. The electron pairs around an atom do the same.
 :::
 
@@ -20,13 +20,13 @@ The **molecular shape** is the arrangement of the atoms of a molecule in space: 
 
 Methane, $\mathrm{CH_4}$, is the clean case. Its carbon holds four bonding pairs and no lone pairs, one bond to each of four hydrogens. The four pairs spread to a tetrahedron, so the four hydrogens sit at the corners of a tetrahedron, \qty{109.5}{°} apart, as @fig:f2-04-methane shows. There is nothing special about the drawing's up-and-down: turn the model any way you like and it is the same tetrahedron. This is van 't Hoff's shape of carbon, read straight off the rule.
 
-::: figure fig:f2-04-methane {fig=f2-04-methane width=0.7 alt="A ball-and-stick model of methane: a central grey carbon ball joined by four sticks to four white hydrogen balls. Two bonds point up and two point down, so the four spread to the corners of a tetrahedron. The angle between two bonds, 109.5 degrees, is marked. A label reads CH4, tetrahedral."}
+::: figure fig:f2-04-methane {fig=f2-04-methane width=0.7 alt="A ball-and-stick model of methane: a central grey carbon ball joined by four sticks to four white hydrogen balls. One bond points up and three point down and outwards, one of them towards the reader, so the four spread to the corners of a tetrahedron. The angle between two bonds, 109.5 degrees, is marked. A label reads CH4, tetrahedral."}
 Methane. Four bonding pairs on the carbon, no lone pairs, so four bonds to the corners of a tetrahedron, \qty{109.5}{°} apart.
 :::
 
 A lone pair counts too. It takes up room and pushes the bonds away, just as a bonding pair does, but it has no atom on its end, so you do not see it in the shape of the atoms. This is the one trap in the rule, and it is worth saying twice: you count all the pairs to find how they point, but you name the shape from the atoms only. @fig:f2-04-shape-gallery works four molecules through, from no lone pairs to two.
 
-::: figure fig:f2-04-shape-gallery {fig=f2-04-shape-gallery width=1 alt="Four ball-and-stick models in a row, each with its name above and three labels below. Carbon dioxide: two directions, zero lone pairs, linear, 180 degrees. Water: four directions, two lone pairs, bent, 104.5 degrees. Ammonia: four directions, one lone pair, pyramid, 107 degrees. Methane: four directions, zero lone pairs, tetrahedral, 109.5 degrees."}
+::: figure fig:f2-04-shape-gallery {fig=f2-04-shape-gallery width=1 alt="Four ball-and-stick models in a row, each with its formula above and three labels below. Carbon dioxide: two directions, zero lone pairs, linear, 180 degrees. Water: four directions, two lone pairs, bent, 104.5 degrees. Ammonia: four directions, one lone pair, pyramid, 107 degrees. Methane: four directions, zero lone pairs, tetrahedral, 109.5 degrees."}
 Four molecules by their pairs. Carbon dioxide has two pairs of bonds in two directions and is straight. Water, ammonia and methane each have four pairs in four directions, but with two, one and no lone pairs, so they are bent, pyramidal and tetrahedral.
 :::
 

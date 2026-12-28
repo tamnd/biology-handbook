@@ -1,6 +1,6 @@
 # F2, Chương 16, fig:electron-transfer. Một electron chuyển dời: bên cho bị oxi hoá, bên nhận bị khử.
-"one electron": "một electron"
-"loses an electron": "mất một electron"
-"oxidation": "sự oxi hoá"
-"gains an electron": "nhận một electron"
-"reduction": "sự khử"
+'one electron': 'một electron'
+'oxidation:\\loses an electron': 'sự oxi hoá:\\mất một electron'
+'reduction:\\gains an electron': 'sự khử:\\nhận một electron'
+'a positive\\ion': 'một ion\\dương'
+'a negative ion,\\a full shell': 'một ion âm,\\lớp vỏ đầy'

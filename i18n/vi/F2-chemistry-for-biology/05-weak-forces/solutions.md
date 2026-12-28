@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:f2-05-ready
 1. Điện tích âm nhỏ nằm ở đầu oxygen, vốn kéo các electron dùng chung mạnh hơn. Hai điện tích dương nhỏ nằm ở các đầu hydrogen.
 2. Liên kết cộng hoá trị bên trong một phân tử mạnh hơn nhiều, gấp mười lần hoặc hơn, so với lực hút giữa hai phân tử riêng rẽ.
-3. Một ion là một nguyên tử đã mất hoặc nhận một hay nhiều electron, nên nó mang một điện tích thực. Một ion natri đã mất một electron, nên nó có nhiều hơn một proton so với số electron và mang một điện tích dương đơn; một nguyên tử natri thì trung hoà.
+3. Một ion là một nguyên tử đã mất hoặc nhận một hay nhiều electron, nên nó mang một điện tích thực. Một ion sodium đã mất một electron, nên nó có nhiều hơn một proton so với số electron và mang một điện tích dương đơn; một nguyên tử sodium thì trung hoà.
 4. Trong một chất lỏng ấm các phân tử chuyển động nhanh hơn. Nhiệt độ là thước đo chuyển động ngẫu nhiên đó.
 :::
 

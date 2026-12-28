@@ -1,7 +1,7 @@
 ---
 title: Câu đố của cây liễu
 source: content/F2-chemistry-for-biology/08-balance/01-the-riddle-of-the-willow.md
-source_hash: 1d649809
+source_hash: 807499c1
 translator: agent:f2-ch08
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 @fig:f2-08-willow bày ra chính các con số của van Helmont. Cái cây nặng thêm khoảng 74 kg. Đất đã sấy khô, cân lại ở cuối, chỉ mất vài chục gam [@vanhelmont1648]. Phần tăng của cái cây lớn hơn một nghìn lần phần mất của đất. Vậy đất không thể là nguồn của gỗ. Van Helmont chỉ thêm vào nước mưa, nên ông quyết rằng nước đã trở thành cái cây. Ông đã tìm ra một điều thật, rằng đất không bị ăn, nhưng ông đã bỏ sót không khí.
 
-::: figure fig:f2-08-willow {fig=f2-08-willow width=0.85 alt="Một sổ ghi của hai cái cân. Bên trái, một cây liễu non 5 kilôgam cạnh một chậu 200 kilôgam đất khô. Bên phải, sau năm năm, cây liễu nặng khoảng 79 kilôgam và đất vẫn nặng khoảng 200 kilôgam. Bên dưới, hai thanh so sánh phần đổi: cái cây nặng thêm khoảng 74 kilôgam, vẽ thành một thanh cao; đất chỉ mất vài chục gam, vẽ thành một lát mỏng cạnh nó gần như không thấy được ở cùng tỉ lệ."}
+::: figure fig:f2-08-willow {fig=f2-08-willow width=0.85 alt="Một sổ ghi bằng hình. Bên trái, một cây liễu non 5 kilôgam trong một chậu có 200 kilôgam đất khô. Ở giữa, sau năm năm, cây liễu nặng khoảng 79 kilôgam và đất vẫn nặng khoảng 200 kilôgam. Bên phải, hai thanh so sánh phần thay đổi: cái cây nặng thêm khoảng 74 kilôgam, vẽ thành một thanh cao; đất chỉ mất vài chục gam, vẽ thành một lát mỏng cạnh nó gần như không thấy được ở cùng tỉ lệ."}
 Cây liễu của van Helmont, tính theo số tròn. Cái cây nặng thêm khoảng 74 kg trong năm năm. Đất chỉ mất vài chục gam. Ở cùng tỉ lệ, phần mất của đất là một lát mỏng cạnh phần tăng của cái cây. Khối lượng của gỗ không đến từ đất.
 :::
 

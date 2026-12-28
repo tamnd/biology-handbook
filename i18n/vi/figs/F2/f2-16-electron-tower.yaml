@@ -1,8 +1,8 @@
 # F2, Chương 16, fig:electron-tower. Chuỗi vận chuyển electron như một cầu thang từ NADH tới oxygen.
-'$\text{about }1.1\ \mathrm{V}$': '$\text{khoảng }1.1\ \mathrm{V}$'
-"NADH": "NADH"
-"high-energy electrons": "electron mức cao"
-"low energy": "năng lượng thấp"
-"pumps": "bơm"
-"protons": "các proton"
-"the fall pumps protons across a membrane; their flow back makes ATP": "sự rơi bơm proton qua màng; dòng chảy ngược tạo ATP"
+'electrons\\from food:\\NADH': 'electron từ\\thức ăn:\\NADH'
+'iron': 'sắt'
+'iron and\\copper': 'sắt và\\copper'
+'oxygen\\becomes\\water': 'oxygen\\trở thành\\nước'
+'energy\\stored': 'năng lượng\\được tích trữ'
+'about\\1.1 volts': 'khoảng\\1,1 vôn'
+'the fall of the electrons': 'sự rơi của các electron'

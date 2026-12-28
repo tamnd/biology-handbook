@@ -8,7 +8,7 @@ title: Solutions
 1. An ion is an atom that carries a charge. An atom becomes one by losing electrons, which leaves it positive, or by gaining electrons, which makes it negative.
 2. The atom of high electronegativity pulls harder on a shared pair of electrons. Electronegativity is the measure of that pull.
 3. A negative Gibbs free energy change means the reaction goes by itself.
-4. Iron is a metal. It conducts electricity, is shiny, and can be bent and drawn into wire. Sulphur, a non-metal, does none of these.
+4. Iron is a metal. It conducts electricity, is shiny, and can be bent and drawn into wire. Sulfur, a non-metal, does none of these.
 :::
 
 ## Check yourself
@@ -20,7 +20,7 @@ title: Solutions
 :::
 
 ::: answer chk:f2-16-oxnum
-1. Each oxygen is $-2$, so the two total $-4$; the compound is neutral, so sulphur is $+4$.
+1. Each oxygen is $-2$, so the two total $-4$; the compound is neutral, so sulfur is $+4$.
 2. Each hydrogen is $+1$, so the three total $+3$; the compound is neutral, so nitrogen is $-3$.
 3. Each oxygen is $-2$, so the three total $-6$; the two irons must total $+6$, so each iron is $+3$.
 4. The four hydrogens total $+4$ and the one oxygen is $-2$; to make zero, carbon is $-2$.
@@ -81,7 +81,7 @@ A rise in positive charge, or a fall in negative charge, means electrons left th
 :::
 
 ::: solution exr:f2-16-oxidation-numbers
-In $\mathrm{H_2S}$ the two hydrogens total $+2$, so sulphur is $-2$. In $\mathrm{NO_2}$ the two oxygens total $-4$, so nitrogen is $+4$. In $\mathrm{MnO_2}$ the two oxygens total $-4$, so manganese is $+4$. In $\mathrm{CH_4}$ the four hydrogens total $+4$, so carbon is $-4$; in $\mathrm{CO_2}$ the two oxygens total $-4$, so carbon is $+4$. The carbon has climbed eight steps between the two.
+In $\mathrm{H_2S}$ the two hydrogens total $+2$, so sulfur is $-2$. In $\mathrm{NO_2}$ the two oxygens total $-4$, so nitrogen is $+4$. In $\mathrm{MnO_2}$ the two oxygens total $-4$, so manganese is $+4$. In $\mathrm{CH_4}$ the four hydrogens total $+4$, so carbon is $-4$; in $\mathrm{CO_2}$ the two oxygens total $-4$, so carbon is $+4$. The carbon has climbed eight steps between the two.
 :::
 
 ::: answer exr:f2-16-name-the-agents

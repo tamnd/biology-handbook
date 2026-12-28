@@ -1,8 +1,8 @@
 # F2, Chương 14, fig:amino-acid. Một amino acid ở ba giá trị pH: điện tích theo độ acid.
-"acidic": "acid"
-"cell pH": "pH tế bào"
-"basic": "base"
-'$\text{net } +1$': '$\text{ròng } +1$'
-'$\text{net } 0$': '$\text{ròng } 0$'
-'$\text{net } -1$': '$\text{ròng } -1$'
-"raising the pH removes protons": "tăng pH thì lấy proton ra"
+'acidic': 'acid'
+'pH of a cell:\\zwitterion': 'pH của tế bào:\\zwitterion'
+'basic': 'base'
+'$\text{net charge }{+}1$': '$\text{điện tích tổng }{+}1$'
+'$\text{net charge }0$': '$\text{điện tích tổng }0$'
+'$\text{net charge }{-}1$': '$\text{điện tích tổng }{-}1$'
+'raising the pH removes protons': 'nâng pH lấy đi các proton'

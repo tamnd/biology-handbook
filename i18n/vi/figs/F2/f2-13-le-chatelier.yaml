@@ -1,8 +1,7 @@
 # F2, Chương 13, fig:le-chatelier. Thêm chất phản ứng và ép, hai cú đẩy lên cân bằng.
-"add A, B": "thêm A, B"
-"add reactant": "thêm chất phản ứng"
-"runs to the right": "chạy sang phải"
-"squeeze": "ép"
-"to C": "thành C"
-"raise the pressure": "nâng áp suất"
-"towards fewer molecules": "về phía ít phân tử hơn"
+'add reactant': 'thêm chất phản ứng'
+'more C': 'thêm C'
+'raise the pressure': 'tăng áp suất'
+'9 molecules': '9 phân tử'
+'7 molecules': '7 phân tử'
+'the system shifts to reduce the change': 'hệ chuyển để giảm bớt thay đổi'

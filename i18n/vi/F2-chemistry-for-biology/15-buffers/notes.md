@@ -10,7 +10,7 @@ Ghi chú cho giáo viên và người đọc tò mò. Những ghi chú này thê
 
 ## Về hai cái tên
 
-Lawrence Henderson đưa ra hệ thức giữa độ acid của máu và tỉ lệ acid carbonic trên hydrogencarbonate năm 1908, viết theo nồng độ ion hydrogen [@henderson1908]. Thang pH đến năm sau, từ Soren Sorensen. Năm 1916 Karl Hasselbalch viết lại hệ thức với pH ở bên trái và một logarit ở bên phải, dạng dùng ngày nay [@hasselbalch1916]. Phương trình là cùng một hệ thức nhìn theo hai cách: ion hydrogen của Henderson và logarit của Hasselbalch.
+Lawrence Henderson đưa ra hệ thức giữa độ acid của máu và tỉ lệ carbonic acid trên hydrogencarbonate năm 1908, viết theo nồng độ ion hydrogen [@henderson1908]. Thang pH đến năm sau, từ Soren Sorensen. Năm 1916 Karl Hasselbalch viết lại hệ thức với pH ở bên trái và một logarit ở bên phải, dạng dùng ngày nay [@hasselbalch1916]. Phương trình là cùng một hệ thức nhìn theo hai cách: ion hydrogen của Henderson và logarit của Hasselbalch.
 
 ## Về cân bằng acid yếu đằng sau phương trình
 
@@ -18,7 +18,7 @@ Phương trình Henderson-Hasselbalch là cân bằng acid của Chương 13 và
 
 ## Về hệ đệm bicarbonate như một hệ mở
 
-pKa biểu kiến là 6,1 cho cặp carbon dioxide và hydrogencarbonate trong máu đã gộp vài bước vào một. Đó là sự hoà tan của carbon dioxide, phản ứng chậm của nó với nước thành acid carbonic, và sự mất đi ion hydrogen thứ nhất [@flowers2019]. Chương coi carbon dioxide hoà tan là đối tác acid, dạng lâm sàng chuẩn, vì chính acid carbonic chỉ là một phần nhỏ của tổng. Độ mạnh của dung dịch đệm đến từ việc nó mở: phổi giữ carbon dioxide ổn định và thận giữ hydrogencarbonate ổn định. Một dung dịch đệm kín ở một tỉ lệ 20 trên 1 sẽ yếu, nhưng hệ mở thì không, đó là điểm mấu chốt của @sec:the-buffers-of-the-body. Các bậc độ lớn cho máu, như mức hydrogencarbonate và pH, được gom trong [@milo2015].
+pKa biểu kiến là 6,1 cho cặp carbon dioxide và hydrogencarbonate trong máu đã gộp vài bước vào một. Đó là sự hoà tan của carbon dioxide, phản ứng chậm của nó với nước thành carbonic acid, và sự mất đi ion hydrogen thứ nhất [@flowers2019]. Chương coi carbon dioxide hoà tan là đối tác acid, dạng lâm sàng chuẩn, vì chính carbonic acid chỉ là một phần nhỏ của tổng. Độ mạnh của dung dịch đệm đến từ việc nó mở: phổi giữ carbon dioxide ổn định và thận giữ hydrogencarbonate ổn định. Một dung dịch đệm kín ở một tỉ lệ 20 trên 1 sẽ yếu, nhưng hệ mở thì không, đó là điểm mấu chốt của @sec:the-buffers-of-the-body. Các bậc độ lớn cho máu, như mức hydrogencarbonate và pH, được gom trong [@milo2015].
 
 ## Về các con số cho máu
 

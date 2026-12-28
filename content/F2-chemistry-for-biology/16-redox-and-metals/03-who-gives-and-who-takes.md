@@ -16,8 +16,8 @@ The agent does to its partner what its name says, and the opposite happens to it
 
 Hold it with the sodium and chlorine of @sec:two-half-stories. The chlorine takes electrons from the sodium, so chlorine is the oxidising agent and is itself reduced. The sodium gives electrons to the chlorine, so sodium is the reducing agent and is itself oxidised. Say it slowly until it sticks: the oxidising agent takes electrons and is reduced; the reducing agent gives electrons and is oxidised. @fig:f2-16-agents shows the same swap with zinc and copper.
 
-::: figure fig:f2-16-agents {fig=f2-16-agents width=0.98 alt="A beaker of blue copper sulphate solution with a grey strip of zinc metal dipped in. Electrons flow as a labelled arrow from the zinc into the solution. The zinc strip is drawn thinning, labelled zinc loses electrons, reducing agent, oxidised. Red-brown copper settles on the strip and at the bottom, labelled copper gains electrons, oxidising agent, reduced. A side note reads the blue fades as copper ions leave the solution."}
-Dip zinc metal into blue copper sulphate and a swap happens. The zinc gives electrons and dissolves as colourless zinc ions; it is the reducing agent, and it is oxidised. The copper ions take those electrons and settle out as red-brown copper metal; the copper ion is the oxidising agent, and it is reduced. The blue of the solution fades as its copper ions leave. The same swap drives the nail you dropped into copper sulphate in the opening predictions.
+::: figure fig:f2-16-agents {fig=f2-16-agents width=0.98 alt="A beaker of blue copper sulfate solution with a grey strip of zinc metal dipped in. Electrons flow as a labelled arrow from the zinc into the solution. The zinc strip is drawn thinning, labelled zinc loses electrons, reducing agent, oxidised. Red-brown copper settles on the strip and at the bottom, labelled copper gains electrons, oxidising agent, reduced. A side note reads the blue fades as copper ions leave the solution."}
+Dip zinc metal into blue copper sulfate and a swap happens. The zinc gives electrons and dissolves as colourless zinc ions; it is the reducing agent, and it is oxidised. The copper ions take those electrons and settle out as red-brown copper metal; the copper ion is the oxidising agent, and it is reduced. The blue of the solution fades as its copper ions leave. The same swap drives the nail you dropped into copper sulfate in the opening predictions.
 :::
 
 This answers the second prediction from the start of the chapter, and the apple is a redox reaction you can run in your kitchen. The cut face of an apple browns because an enzyme in the fruit helps oxygen take electrons from pale compounds in the flesh, turning them into brown ones. Oxygen is the oxidising agent. Lemon juice slows the browning because it is full of vitamin C, a reducing agent: the vitamin C gives its own electrons to the oxygen first, and is used up instead of the apple. The home lab below lets you see this for yourself, safely, with nothing but fruit.
@@ -42,7 +42,7 @@ You should find the bare slice browns first and most, the rinsed slice browns ne
 :::
 
 ::: check chk:f2-16-agents
-1. In the zinc and copper sulphate reaction, name the oxidising agent and the reducing agent, and say which one is oxidised.
+1. In the zinc and copper sulfate reaction, name the oxidising agent and the reducing agent, and say which one is oxidised.
 2. Hydrogen peroxide bleaches a stain by taking electrons from the coloured compound. Is the hydrogen peroxide the oxidising agent or the reducing agent?
 3. In the browning of a cut apple, oxygen takes electrons from the flesh. Which is the oxidising agent, the oxygen or the flesh?
 :::

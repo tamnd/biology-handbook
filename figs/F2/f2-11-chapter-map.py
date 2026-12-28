@@ -1,40 +1,59 @@
 """F2, Chapter 11, fig:chapter-map. The six stops of the chapter."""
 
-from _f2_11 import CODE, w  # noqa: F401
-from bhb.figlib import figure
-
-STOPS = [
-    (1.0, "By\nthemselves"),
-    (2.9, "Counting\narrangements"),
-    (4.8, "The second\nlaw"),
-    (6.7, "Free\nenergy"),
-    (8.6, "Paying for\na step"),
-    (10.5, "Across\nscales"),
-]
+from _f2_11 import CODE, DYE, PALE, w
+from _f2_kit import chapter_map as stops_map
+from bhb.figlib import figure, tint
 
 
-@figure("f2-11-chapter-map", size=(w(0.9), 2.3), aspect="auto",
-        alt="A path with six stops, left to right. By themselves, a drop spreading in a glass. Counting"
-            " arrangements, a box split in two with dots in both halves. The second law, an upward arrow marked"
-            " total disorder only grows. Free energy, a balance weighing enthalpy against temperature times entropy."
+def drop(c, color):
+    c.polygon([(-0.66, 0.45), (-0.55, -0.7), (0.55, -0.7), (0.66, 0.45)], fill=tint("water", 0.75), color=None)
+    c.spline([(-0.35, 0.0), (-0.1, 0.25), (0.25, 0.2), (0.38, -0.1), (0.1, -0.35), (-0.2, -0.3)], closed=True, fill=PALE, color=None)
+    c.circle((0, 0.08), 0.14, fill=DYE, color=None)
+    c.path([(-0.72, 0.8), (-0.55, -0.7), (0.55, -0.7), (0.72, 0.8)], width=1.0)
+
+
+def count(c, color):
+    c.polygon([(-0.9, -0.55), (0.9, -0.55), (0.9, 0.55), (-0.9, 0.55)], fill=tint("water", 0.85), width=1.0)
+    c.path([(0, -0.55), (0, 0.55)], color="muted", width=0.8, dash="dashed")
+    for p in ((-0.6, 0.25), (-0.3, -0.25), (0.35, 0.2), (0.62, -0.28)):
+        c.circle(p, 0.1, fill="ink", color=None)
+
+
+def total(c, color):
+    for i, high in enumerate((0.45, 0.8, 1.15)):
+        c.polygon([(-0.8 + 0.42 * i, -0.65), (-0.48 + 0.42 * i, -0.65), (-0.48 + 0.42 * i, high - 0.65), (-0.8 + 0.42 * i, high - 0.65)],
+                  fill=tint("ink", 0.7), width=0.8)
+    c.arrow((0.65, -0.65), (0.65, 0.7), color="accent", width=1.4)
+
+
+def weigh(c, color):
+    c.path([(-0.3, -0.75), (0.3, -0.75)], width=1.4)
+    c.segment((0, -0.75), (0, 0.55), width=1.1)
+    c.segment((-0.65, 0.7), (0.65, 0.4), width=1.1)
+    for x, y, words in ((-0.65, 0.7, "H"), (0.65, 0.4, "T S")):
+        c.path([(x - 0.3, y - 0.65), (x, y), (x + 0.3, y - 0.65)], color="muted", width=0.7)
+        c.arc((x, y - 0.65), 0.3, 180, 360, width=1.0)
+
+
+def pay(c, color):
+    c.arrow((-0.45, -0.45), (-0.45, 0.35), width=1.4)
+    c.arrow((0.35, 0.75), (0.35, -0.8), color="accent", width=1.6)
+    c.path([(-0.45, 0.45), (-0.45, 0.85), (0.35, 0.85)], color="muted", width=0.8, dash="dashed")
+
+
+def ladder(c, color):
+    for x in (-0.35, 0.35):
+        c.segment((x, -0.85), (x, 0.85), color=color, width=1.1)
+    for y in (-0.6, -0.2, 0.2, 0.6):
+        c.segment((-0.35, y), (0.35, y), color=color, width=1.1)
+
+
+@figure("f2-11-chapter-map", size=(w(1), 1.6),
+        alt="A path with six stops, left to right. By themselves, a drop spreading in a glass. Counting arrangements,"
+            " a box split in two with dots in both halves. The second law, growing bars beside an upward arrow, for a"
+            " total that only grows. Free energy, a balance weighing enthalpy against temperature times entropy."
             " Paying for a step, one downward arrow pulling a smaller upward arrow. Across scales, a ladder of free"
-            " energy. The free energy and coupling stops are drawn a little larger.")
+            " energy. The last stop is drawn in colour.")
 def chapter_map(c):
-    y = 1.15
-    c.path([(0.4, y), (11.1, y)], color="light", width=1.2)
-    for i, (x, label) in enumerate(STOPS):
-        r = 0.42 if i not in (3, 4) else 0.52
-        c.circle((x, y), r, color="ink", width=0.9, fill="white")
-        c.text((x, y - r - 0.3), label.replace("\n", " "), pos="center", size="footnotesize", color="ink")
-        if i < len(STOPS) - 1:
-            c.arrow((x + r + 0.05, y), (STOPS[i + 1][0] - r - 0.1, y), color="muted", width=0.8)
-    # tiny icons
-    c.point((1.0, y + 0.02), color="muted", r=2.0)                                  # a drop
-    c.segment((2.9, y - 0.16), (2.9, y + 0.16), color="muted", width=0.7)           # split box line
-    c.point((2.75, y - 0.05), color="muted", r=1.6)
-    c.point((3.05, y + 0.06), color="muted", r=1.6)
-    c.arrow((4.8, y - 0.16), (4.8, y + 0.18), color="accent", width=0.8)            # disorder grows
-    c.segment((6.5, y + 0.0), (6.9, y + 0.0), color="muted", width=0.7)             # balance beam
-    c.arrow((8.6, y + 0.18), (8.6, y - 0.18), color="accent", width=0.8)            # downhill
-    c.arrow((8.42, y - 0.12), (8.42, y + 0.1), color="muted", width=0.7)            # small uphill
-    c.path([(10.3, y - 0.14), (10.3, y + 0.16), (10.7, y + 0.16)], color="muted", width=0.7)  # ladder
+    stops_map(c, [(r"By\\themselves", drop), (r"Counting\\arrangements", count), (r"The second\\law", total), (r"Free\\energy", weigh),
+                  (r"Paying for\\a step", pay), (r"Across\\scales", ladder)], r=0.34)

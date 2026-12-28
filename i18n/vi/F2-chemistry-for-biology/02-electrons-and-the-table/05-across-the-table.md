@@ -1,7 +1,7 @@
 ---
 title: Ngang bảng
 source: content/F2-chemistry-for-biology/02-electrons-and-the-table/05-across-the-table.md
-source_hash: 4a5bae54
+source_hash: 24cf1c8a
 translator: agent:f2-ch02
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Xu hướng thứ ba là độ âm điện: lực mà một nguyên tử đặt 
 
 Độ âm điện đi theo cùng bản đồ với năng lượng ion hoá, vì cùng một lí do. Một nguyên tử nhỏ với một lớp ngoài cùng gần đầy kéo các electron dùng chung mạnh, nên độ âm điện tăng ngang một hàng và giảm xuống một cột. Lực kéo mạnh nhất nằm ở góc trên bên phải, ở fluorine và oxygen; lực kéo yếu nhất nằm ở góc dưới bên trái, ở caesium và potassium. Khoảng cách độ âm điện giữa hai nguyên tử liên kết quyết định các electron chia ra thế nào, điều mà Tập F3 biến thành giải thích đầy đủ về các liên kết.
 
-::: figure fig:f2-02-trends-map {fig=f2-02-trends-map width=1 alt="Một đường viền đơn giản của bảng tuần hoàn thành một lưới. Một mũi tên nằm ngang chạy từ trái sang phải ngang lưới, ghi nguyên tử nhỏ hơn, khó ion hoá hơn, âm điện hơn. Một mũi tên thẳng đứng chạy từ trên xuống dưới dọc lưới, ghi nguyên tử lớn hơn, dễ ion hoá hơn, kém âm điện hơn. Góc trên bên phải được đánh dấu lực kéo electron mạnh nhất, fluorine. Góc dưới bên trái được đánh dấu giữ electron yếu nhất, caesium."}
+::: figure fig:f2-02-trends-map {fig=f2-02-trends-map width=1 alt="Một đường viền đơn giản của bảng tuần hoàn thành một lưới. Một mũi tên nằm ngang chạy từ trái sang phải ngang lưới, ghi nguyên tử nhỏ hơn, khó ion hoá hơn, âm điện hơn. Một mũi tên thẳng đứng chạy từ trên xuống dưới dọc lưới, ghi nguyên tử lớn hơn, dễ ion hoá hơn, kém âm điện hơn. Ô của fluorine, gần góc trên bên phải, được đánh dấu kéo mạnh nhất. Ô của caesium, gần góc dưới bên trái, được đánh dấu giữ yếu nhất."}
 Ba xu hướng trên một bản đồ. Trái sang phải: các nguyên tử co lại, giữ các electron của chúng chặt hơn, và kéo mạnh hơn trên các electron dùng chung. Trên xuống dưới: ngược lại. Các phi kim hoạt động mạnh nhất nằm góc trên bên phải, các kim loại hoạt động mạnh nhất nằm góc dưới bên trái.
 :::
 

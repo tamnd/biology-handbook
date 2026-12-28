@@ -19,13 +19,14 @@ ELEMENTS = [                            # the right column, stacked from the top
 
 
 @figure("f2-01-opening-plate", size=(w(1), 2.95),
-        alt="A large rectangle for the mass of a 70 kilogram body, cut into blocks whose areas are the mass of each"
-            " element. A wide block on the left is oxygen, about 45 kilograms. A column on the right is stacked:"
-            " carbon about 13 kilograms, hydrogen about 7 kilograms, nitrogen about 2 kilograms, and a thin block"
-            " for all other elements, about 3 kilograms. Each block carries the element symbol and its mass.")
+        alt="A large rectangle that stands for the whole mass of a person of 70 kilograms, cut into blocks whose"
+            " areas are the mass of each element. One wide block on the left is oxygen, about 45 kilograms. A column"
+            " on the right is split into stacked blocks: carbon, about 13 kilograms, at the top; hydrogen, about 7"
+            " kilograms; nitrogen, about 2 kilograms; and a last thin block for all other elements together, about 3"
+            " kilograms. Each block is labelled with the symbol of the element and its mass in kilograms.")
 def opening_plate(c):
     wo = O / H                          # width of the oxygen block
-    c.polygon([(0, 0), (wo, 0), (wo, H), (0, H)], fill=tint("plastid", 0.5), color="ink", width=1.0)
+    c.polygon([(0, 0), (wo, 0), (wo, H), (0, H)], fill=tint("plastid", 0.65), color="ink", width=1.0)
     c.text((wo / 2, H / 2 + 0.4), "O", pos="center")
     c.text((wo / 2, H / 2 - 0.5), "oxygen, 45 kg", pos="center", size="footnotesize")
 
@@ -34,7 +35,7 @@ def opening_plate(c):
     for sym, mass, col in ELEMENTS:
         h = mass / wr
         y0 = y - h
-        c.polygon([(wo, y0), (W, y0), (W, y), (wo, y)], fill=tint(col, 0.5), color="ink", width=1.0)
+        c.polygon([(wo, y0), (W, y0), (W, y), (wo, y)], fill=tint(col, 0.65), color="ink", width=1.0)
         mid = (wo + W) / 2
         if sym == "other":
             c.text((mid, (y0 + y) / 2), "other elements, 3 kg", pos="center", size="footnotesize")

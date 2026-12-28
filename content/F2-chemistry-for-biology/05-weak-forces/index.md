@@ -39,7 +39,7 @@ Answer these four questions first. If an answer does not come, read the place na
 
 The way through the chapter is in @fig:f2-05-chapter-map. The first stop sets the scale: how weak these forces are, and why many weak bonds can still hold. Then come the four forces, one at a time, with DNA as the worked case for the hydrogen bond. The last two stops gather the forces across the living world and clear up the common wrong ideas.
 
-::: figure fig:f2-05-chapter-map {fig=f2-05-chapter-map width=0.9 alt="A path with six stops, left to right, each with a small icon. Weak but many, a stack of small bonds. The hydrogen bond, two water molecules joined by a dotted line. DNA holds and opens, a short ladder half unzipped. Charge, a plus and a minus sign. Van der Waals, two shapes that fit closely. The push of water on oil, a drop of oil beading up in water."}
+::: figure fig:f2-05-chapter-map {fig=f2-05-chapter-map width=1 alt="A path with six stops, left to right, each with a small icon. Weak but many, a stack of small bonds. The hydrogen bond, two water molecules joined by a dotted line. DNA holds and opens, a short ladder half unzipped. Charge, a plus and a minus sign. Van der Waals, two shapes that fit closely. The push of water on oil, a drop of oil beading up in water."}
 Six stops. One sets the scale of weakness. Four are the forces themselves. The hydrogen bond gets the most room, because it holds DNA and because water is built from it.
 :::
 

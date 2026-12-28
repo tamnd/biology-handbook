@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F2-chemistry-for-biology/02-electrons-and-the-table/summary.md
-source_hash: bcf22ade
+source_hash: 58e58175
 translator: agent:f2-ch02
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ reviewed_by: ""
 
 @fig:f2-02-summary-table đặt cả chương lên một hình.
 
-::: figure fig:f2-02-summary-table {fig=f2-02-summary-table width=0.95 alt="Một đường viền đơn giản của bảng tuần hoàn thành một lưới, đánh dấu theo ba cách. Các mũi tên chéo cho thấy các xu hướng: sang phải, nguyên tử nhỏ hơn, năng lượng ion hoá cao hơn, âm điện hơn; xuống dưới, ngược lại. Cột xa bên trái ghi cho electron, tạo ion dương. Khối trên bên phải, kề cột cuối, ghi nhận hoặc chia sẻ electron. Cột cuối ghi lớp ngoài cùng đầy, không hoạt động. Vài ô ở góc trên được tô đậm và ghi các nguyên tố của sự sống."}
+::: figure fig:f2-02-summary-table {fig=f2-02-summary-table width=0.95 alt="Một đường viền đơn giản của bảng tuần hoàn thành một lưới, đánh dấu theo ba cách. Hai mũi tên cho thấy các xu hướng: sang phải, nguyên tử nhỏ hơn, năng lượng ion hoá cao hơn, âm điện hơn; xuống dưới, ngược lại. Cột xa bên trái ghi cho electron, tạo ion dương. Khối trên bên phải, kề cột cuối, ghi nhận hoặc chia sẻ electron. Cột cuối ghi lớp ngoài cùng đầy, không hoạt động. Vài ô ở góc trên được tô đậm và ghi các nguyên tố của sự sống."}
 Cả chương trong một hình. Vị trí của một nguyên tố định ra nó đối xử với các electron ngoài cùng của nó ra sao: bên trái cho, bên phải nhận hoặc chia sẻ, cột cuối đầy và đứng ngoài. Các xu hướng chạy ngang và xuống, và các nguyên tố của sự sống nằm ở góc trên nhỏ.
 :::
 

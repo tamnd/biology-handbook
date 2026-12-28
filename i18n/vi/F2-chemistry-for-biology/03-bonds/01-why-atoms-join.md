@@ -14,12 +14,12 @@ Năng lượng của hai nguyên tử khi khoảng cách giữa chúng thay đ�
 
 Chỗ lõm trong đường cong là liên kết. Hai nguyên tử đã tìm thấy đáy chỗ lõm nằm ở mức năng lượng thấp hơn hai nguyên tử ở xa nhau. Đây là toàn bộ lí do một liên kết hình thành.
 
-::: principle prin:f2-03-lower-energy (Một liên kết hình thành khi trạng thái ghép có năng lượng thấp hơn) {scope="các cặp và nhóm nguyên tử, từ một phân tử hydro tới một protein" evidence=ev:f2-03-davy-salt}
+::: principle prin:f2-03-lower-energy (Một liên kết hình thành khi trạng thái ghép có năng lượng thấp hơn) {scope="các cặp và nhóm nguyên tử, từ một phân tử hydrogen tới một protein" evidence=ev:f2-03-davy-salt}
 Hai nguyên tử tạo ra một liên kết khi cả hai cùng nhau có năng lượng thấp hơn hai nguyên tử tách rời. Hệ mất năng lượng cho môi trường xung quanh khi liên kết hình thành, và chính năng lượng ấy phải được trả lại để phá vỡ liên kết. Một nguyên tử đứng một mình, không có trạng thái thấp hơn để đạt tới, không tạo ra liên kết nào. Đây là vì sao các khí hiếm, vốn đã có lớp vỏ ngoài đầy, vẫn đứng lẻ.
 :::
 
 ::: evidence ev:f2-03-davy-salt (Phá vỡ một liên kết có tốn năng lượng không?)
-*Câu hỏi.* Khi natri và clo ghép lại thành muối, có tốn năng lượng để kéo rời các nguyên tử trở lại không, hay muối tự rã ra?
+*Câu hỏi.* Khi sodium và chlorine ghép lại thành muối, có tốn năng lượng để kéo rời các nguyên tử trở lại không, hay muối tự rã ra?
 
 *Phương pháp.* Davy và các nhà hoá học sau ông nấu chảy một hợp chất, như xôđa hay muối ăn thông thường, rồi nhúng vào hai dây dẫn từ một cục pin. Một dòng điện ổn định được cho chạy qua khối nóng chảy [@davy1808].
 
@@ -34,7 +34,7 @@ Hai nguyên tử tạo ra một liên kết khi cả hai cùng nhau có năng l�
 
 Vì sao việc ghép lại hạ năng lượng với vài nguyên tử mà không với nguyên tử khác? Câu trả lời là lớp vỏ ngoài của các electron, mà bạn đã gặp ở Chương 2. Một nguyên tử ở mức năng lượng thấp nhất khi lớp vỏ ngoài của nó đầy. Một nguyên tử heli và một nguyên tử neon đã sẵn có lớp vỏ ngoài đầy, nên chúng không có trạng thái thấp hơn để đạt tới bằng liên kết, và chúng đứng lẻ. Hầu hết các nguyên tử khác không bắt đầu với vỏ đầy. Chúng đạt lớp vỏ ngoài đầy theo một trong hai cách: bằng cách cho đi các electron hay nhận chúng vào, tạo ra một liên kết ion, hoặc bằng cách dùng chung chúng, tạo ra một liên kết cộng hoá trị. Hai mục tiếp theo bàn lần lượt từng cách.
 
-Đếm các electron ngoài thì có ích. Một nguyên tử natri có một electron ở lớp vỏ ngoài, còn xa tám electron sẽ lấp đầy nó. Một nguyên tử clo có bảy, thiếu một so với tám. Một nguyên tử cacbon có bốn, đúng nửa đường. Một nguyên tử hydro có một, thiếu một so với hai electron lấp đầy lớp vỏ đầu tiên nhỏ của nó. Các con số này, đọc thẳng từ bảng tuần hoàn, cho bạn biết mỗi nguyên tử có xu hướng làm gì: nhả một electron, nhận một, hay dùng chung bốn.
+Đếm các electron ngoài thì có ích. Một nguyên tử sodium có một electron ở lớp vỏ ngoài, còn xa tám electron sẽ lấp đầy nó. Một nguyên tử chlorine có bảy, thiếu một so với tám. Một nguyên tử cacbon có bốn, đúng nửa đường. Một nguyên tử hydrogen có một, thiếu một so với hai electron lấp đầy lớp vỏ đầu tiên nhỏ của nó. Các con số này, đọc thẳng từ bảng tuần hoàn, cho bạn biết mỗi nguyên tử có xu hướng làm gì: nhả một electron, nhận một, hay dùng chung bốn.
 
 ::: check chk:f2-03-why-dip
 Trong @fig:f2-03-energy-well, đường cong giảm xuống, đạt điểm thấp nhất, rồi tăng dốc đứng. Hãy nói bằng lời của bạn điều gì hút các nguyên tử lại gần nhau ở phần giảm, và điều gì đẩy chúng ra xa ở phần tăng.
@@ -45,5 +45,5 @@ Neon có một lớp vỏ ngoài đầy gồm tám electron. Dùng @prin:f2-03-l
 :::
 
 ::: check chk:f2-03-count-outer
-Một nguyên tử flo nằm ở Nhóm 17, như clo, nên nó có bảy electron ngoài. Nó thiếu bao nhiêu electron so với một lớp vỏ ngoài đầy, và như vậy bạn trông đợi nó tạo ra bao nhiêu liên kết?
+Một nguyên tử flo nằm ở Nhóm 17, như chlorine, nên nó có bảy electron ngoài. Nó thiếu bao nhiêu electron so với một lớp vỏ ngoài đầy, và như vậy bạn trông đợi nó tạo ra bao nhiêu liên kết?
 :::

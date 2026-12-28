@@ -1,10 +1,8 @@
 # F2, Chương 16, fig:across-scales. Vòng lặp khép kín: quang hợp nâng electron, sự thở để chúng rơi.
-"low energy": "năng lượng thấp"
-'$\text{sugar} + \mathrm{O_2}$': '$\text{đường} + \mathrm{O_2}$'
-"high energy": "năng lượng cao"
-"photosynthesis": "quang hợp"
-"sunlight lifts": "ánh sáng nâng"
-"electrons": "electron"
-"respiration": "sự thở"
-"electrons fall": "electron rơi"
-"to oxygen": "tới oxygen"
+'photosynthesis': 'quang hợp'
+'respiration': 'hô hấp'
+'electrons\\lifted': 'electron\\được nâng'
+'electrons\\fall': 'electron\\rơi'
+'light in,\\energy out': 'ánh sáng vào,\\năng lượng ra'
+'sugar and oxygen': 'đường và oxygen'
+'carbon dioxide and water': 'carbon dioxide và nước'

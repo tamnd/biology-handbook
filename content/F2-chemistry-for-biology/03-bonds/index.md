@@ -41,7 +41,7 @@ Answer these four questions first. If an answer does not come, read the place na
 
 The way through the chapter is in @fig:f2-03-chapter-map. It goes from the question, through the two kinds of bond, to the energy that every bond holds. Read it in order: each section uses the one before.
 
-::: figure fig:f2-03-chapter-map {fig=f2-03-chapter-map width=0.9 alt="A path with five stops, left to right. Why atoms join, two atoms moving together into a dip. Giving and taking, one atom handing a dot to another. Sharing, two atoms with a shared pair of dots between them. Sharing that is not equal, a shared pair pulled closer to one atom. The cost of breaking, a bond being pulled apart with an upward energy arrow. The last stop is drawn a little larger."}
+::: figure fig:f2-03-chapter-map {fig=f2-03-chapter-map width=1 alt="A path with five stops, left to right. Why atoms join, two atoms moving together into a dip. Giving and taking, one atom handing a dot to another. Sharing, two atoms with a shared pair of dots between them. Sharing that is not equal, a shared pair pulled closer to one atom. The cost of breaking, a bond being pulled apart with an upward energy arrow. The last stop is drawn a little larger."}
 Five stops. First, why a bond forms at all. Then the two kinds of bond: giving and taking, and sharing. Then the common case of unequal sharing. Last, and most important, the energy that a bond holds.
 :::
 

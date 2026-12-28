@@ -1,7 +1,7 @@
 ---
 title: Các lực yếu
 source: content/F2-chemistry-for-biology/05-weak-forces/index.md
-source_hash: 57634b89
+source_hash: 59efed1d
 translator: agent:f2-ch05
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu không ra lờ
 ::: check chk:f2-05-ready
 1. Một phân tử nước thì gấp khúc, và đầu oxygen kéo cặp electron dùng chung mạnh hơn các đầu hydrogen. Điện tích âm nhỏ nằm ở đâu, và các điện tích dương nhỏ nằm ở đâu? (Chương 4, và Tập S16.)
 2. Bẻ gãy một liên kết cộng hoá trị luôn tốn năng lượng. Cái nào mạnh hơn, liên kết bên trong một phân tử hay lực hút giữa hai phân tử riêng rẽ? (Chương 3.)
-3. Ion là gì, và một ion natri khác một nguyên tử natri ở chỗ nào? (Tập S16.)
+3. Ion là gì, và một ion sodium khác một nguyên tử sodium ở chỗ nào? (Tập S16.)
 4. Nhiệt độ là thước đo mức độ chuyển động nhanh của các phân tử. Trong một chất lỏng ấm, các phân tử chuyển động nhanh hơn hay chậm hơn trong một chất lỏng lạnh? (Tập S16.)
 :::
 
@@ -43,7 +43,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu không ra lờ
 
 Đường đi qua chương nằm trong @fig:f2-05-chapter-map. Chặng đầu đặt ra thang đo: các lực này yếu đến mức nào, và tại sao nhiều liên kết yếu vẫn có thể giữ chặt. Rồi đến bốn lực, lần lượt từng lực một, với DNA là ca thực hành cho liên kết hydrogen. Hai chặng cuối gom các lực lại trên khắp thế giới sống và dọn dẹp những ý hiểu sai thường gặp.
 
-::: figure fig:f2-05-chapter-map {fig=f2-05-chapter-map width=0.9 alt="Một con đường có sáu chặng, từ trái sang phải, mỗi chặng có một biểu tượng nhỏ. Yếu nhưng đông, một chồng liên kết nhỏ. Liên kết hydrogen, hai phân tử nước nối với nhau bằng một đường chấm. DNA giữ và mở, một cái thang ngắn mở khoá được một nửa. Điện tích, một dấu cộng và một dấu trừ. Van der Waals, hai hình khớp sát vào nhau. Cú đẩy của nước lên dầu, một giọt dầu vo tròn trong nước."}
+::: figure fig:f2-05-chapter-map {fig=f2-05-chapter-map width=1 alt="Một con đường có sáu chặng, từ trái sang phải, mỗi chặng có một biểu tượng nhỏ. Yếu nhưng đông, một chồng liên kết nhỏ. Liên kết hydrogen, hai phân tử nước nối với nhau bằng một đường chấm. DNA giữ và mở, một cái thang ngắn mở khoá được một nửa. Điện tích, một dấu cộng và một dấu trừ. Van der Waals, hai hình khớp sát vào nhau. Cú đẩy của nước lên dầu, một giọt dầu vo tròn trong nước."}
 Sáu chặng. Một chặng đặt ra thang đo sự yếu. Bốn chặng là bản thân các lực. Liên kết hydrogen được dành nhiều chỗ nhất, vì nó giữ DNA và vì nước được dựng nên từ nó.
 :::
 

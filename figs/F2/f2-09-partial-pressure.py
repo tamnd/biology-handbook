@@ -2,35 +2,29 @@
 four-to-one ratio, at sea level and on the summit. A bar under each breaks the total pressure into partial
 pressures."""
 
-from _f2_09 import CODE, scatter, w  # noqa: F401
+from _f2_09 import CODE, air, w
 from bhb.figlib import figure, tint
 
-SCALE = 0.04   # units of bar length per kPa
+KPA = 0.021    # inches for 1 kPa on the bars
+WIDE, HIGH = 2.25, 1.3
 
 
-def gas_box(c, x0, x1, n_total, seed, title, total_kpa):
-    c.rounded_rect(x0, 2.2, x1, 5.4, 0.06, color="ink", width=1.0)
-    pts = scatter((x0 + 0.25, 2.45, x1 - 0.25, 5.15), n_total, seed=seed)
-    for i, (x, y) in enumerate(pts):
-        c.point((x, y), color="accent" if i % 5 == 0 else "ink", r=1.5)
-    c.text(((x0 + x1) / 2, 5.6), title, pos="above", size="footnotesize")
-    # the bar: nitrogen then oxygen
-    n2 = 0.79 * total_kpa * SCALE
-    o2 = 0.21 * total_kpa * SCALE
-    c.polygon([(x0, 1.0), (x0 + n2, 1.0), (x0 + n2, 1.4), (x0, 1.4)], fill=tint("ink", 0.6), color="ink", width=0.6)
-    c.polygon([(x0 + n2, 1.0), (x0 + n2 + o2, 1.0), (x0 + n2 + o2, 1.4), (x0 + n2, 1.4)],
-              fill=tint("accent", 0.4), color="accent", width=0.6)
-    c.label((x0 + n2 / 2, 0.9), r"\mathrm{N_2}", pos="below", size="footnotesize", color="ink")
-    c.label((x0 + n2 + o2 / 2, 1.5), r"\mathrm{O_2}", pos="above", size="footnotesize", color="accent")
-
-
-@figure("f2-09-partial-pressure", size=(w(0.95), 2.9), aspect="auto",
-        alt="Two boxes of gas side by side, each with dark nitrogen dots and light oxygen dots in a ratio of about"
-            " four to one. The left box, sea level, is packed with dots; its bar shows a total of about 100"
-            " kilopascals, 79 of nitrogen and 21 of oxygen. The right box, Everest summit, holds the same ratio but"
-            " far fewer dots; its bar shows a total of about 34 kilopascals, 27 of nitrogen and 7 of oxygen.")
+@figure("f2-09-partial-pressure", size=(w(0.95), 2.8),
+        alt="Two boxes of gas side by side. Each holds two kinds of dot, dark for nitrogen and light for oxygen, in"
+            " the same ratio of about four to one. The left box, marked sea level, is packed with dots and shows a"
+            " total pressure of about 100 kilopascals, split into about 79 kilopascals of nitrogen and about 21"
+            " kilopascals of oxygen. The right box, marked Everest summit, holds the same ratio of dots but far fewer"
+            " of them, and shows a total pressure of about 34 kilopascals, split into about 27 kilopascals of"
+            " nitrogen and about 7 kilopascals of oxygen. A bar under each box breaks the total pressure into the two"
+            " partial pressures.")
 def partial_pressure(c):
-    gas_box(c, 0.6, 5.0, 40, 5, "sea level, 100 kPa", 100.0)
-    gas_box(c, 7.2, 10.4, 14, 9, "Everest, 34 kPa", 34.0)
-    c.text((6.0, 0.2), "same share of oxygen, far smaller partial pressure", pos="below",
-           size="footnotesize", color="mutedtext")
+    for x, n, title, n2, o2 in ((0, 45, "sea level, 100 kPa", 79, 21), (2.65, 15, "Everest summit, 34 kPa", 27, 7)):
+        c.rounded_rect(x, 0, x + WIDE, HIGH, 0.05, width=1.1)
+        air(c, (x + 0.1, 0.1, x + WIDE - 0.1, HIGH - 0.1), n, seed=5, r=0.045)
+        c.text((x + WIDE / 2, HIGH + 0.05), title, pos="above")
+        a, b = x + n2 * KPA, x + (n2 + o2) * KPA
+        c.polygon([(x, -0.4), (a, -0.4), (a, -0.18), (x, -0.18)], fill=tint("ink", 0.55), width=0.9)
+        c.polygon([(a, -0.4), (b, -0.4), (b, -0.18), (a, -0.18)], fill=tint("accent", 0.6), width=0.9)
+        c.text((x + (n2 * KPA / 2 if n2 > 50 else 0.28), -0.44), f"$\\mathrm{{N_2}}$: {n2} kPa", pos="below")
+        c.text((x + (1.88 if n2 > 50 else 1.05), -0.44), f"$\\mathrm{{O_2}}$: {o2} kPa", pos="below", color="accent")
+    c.text((2.45, -0.75), "same share of oxygen, far smaller partial pressure", pos="below")

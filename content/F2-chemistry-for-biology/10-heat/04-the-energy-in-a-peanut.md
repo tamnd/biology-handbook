@@ -36,7 +36,7 @@ So the peanut gave about \qty{21}{kJ} for each gram. The food label says about \
 
 The measured value is lower than the label, and this answers the first predict question. Not all the heat of the flame reached the water: much of it warmed the air, the can and the pin, or rose past the can as hot gas. A home set-up loses heat on every side, so it always reads low. A bomb calorimeter, sealed and jacketed, catches nearly all the heat and gives a value close to the label. The gap between your value and the label is a measure of how much heat escaped, not a fault in the food.
 
-::: figure fig:f2-10-peanut-bar {fig=f2-10-peanut-bar width=0.7 alt="A bar chart of energy per gram in kilojoules, with two bars. The left bar, measured by burning under a can, reaches about 21. The right bar, the food label value, reaches about 24. The measured bar is a little shorter than the label bar. A bracket between the tops of the two bars is marked heat that escaped."}
+::: figure fig:f2-10-peanut-bar {fig=f2-10-peanut-bar width=0.7 alt="A bar chart of energy per gram in kilojoules, with two bars. The left bar, measured by burning under a can, reaches about 21. The right bar, the food label value, reaches about 24. The measured bar is a little shorter than the label bar. A dashed box and a bracket above the measured bar fill the gap up to the height of the label bar and are marked heat that escaped."}
 The measured energy per gram against the food label. The home burn gives about \qty{21}{kJ/g}, a little below the label's \qty{24}{kJ/g}. The gap is the heat that escaped the open set-up rather than warming the water.
 :::
 

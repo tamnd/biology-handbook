@@ -1,7 +1,7 @@
 ---
 title: Băng nổi
 source: content/F2-chemistry-for-biology/06-water/04-ice-that-floats.md
-source_hash: 35e4eeb9
+source_hash: 3d32a2ea
 translator: agent:f2-ch06
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Hãy trở lại cái ao ở phần mở đầu. Băng nổi, và một tảng b
 
 Nguyên nhân, một lần nữa, là tấm lưới các liên kết hydrogen. Trong nước lỏng tấm lưới dịch chuyển liên tục, và các phân tử xếp khá sát nhau, trượt qua nhau khi các liên kết đứt ra và nối lại. Khi nước đông, các phân tử khoá vào một khuôn mẫu cố định trong đó mỗi phân tử tạo trọn bộ bốn liên kết hydrogen của nó, giữ ở đúng góc mà mỗi liên kết ưa thích. Để thoả mãn cả bốn liên kết cùng lúc, các phân tử phải đứng cách nhau trong một khung sáu cạnh rộng rãi, có khoảng trống ở tâm mỗi vòng. @fig:f2-06-ice-lattice đặt mạng tinh thể mở của băng bên cạnh cách xếp sát hơn của chất lỏng. Băng là nước giữ các hàng xóm của nó ở một tầm tay, để mỗi liên kết đều hoàn hảo. Các liên kết hoàn hảo tốn chỗ, và chỗ dư ra làm băng có khối lượng riêng nhỏ hơn.
 
-::: figure fig:f2-06-ice-lattice {fig=f2-06-ice-lattice width=0.95 alt="Hai hình vẽ cạnh nhau. Bên trái, nước lỏng: các phân tử nước gấp khúc xếp khá sát nhau không theo khuôn mẫu cố định, với nhiều liên kết hydrogen nét đứt theo mọi hướng và các phân tử khá gần nhau. Bên phải, băng: vẫn các phân tử đó khoá vào một mạng tinh thể mở sáu cạnh, mỗi phân tử nối với bốn hàng xóm ở các góc cố định, với khoảng trống rõ ở tâm mỗi vòng. Một ghi chú viết: băng giữ các hàng xóm của nó cách xa, nên nó chiếm nhiều chỗ hơn."}
+::: figure fig:f2-06-ice-lattice {fig=f2-06-ice-lattice width=0.95 alt="Hai hình vẽ cạnh nhau. Bên trái, nước lỏng: các phân tử nước gấp khúc xếp khá sát nhau không theo khuôn mẫu cố định, với nhiều liên kết hydrogen nét đứt theo mọi hướng và các phân tử khá gần nhau. Bên phải, băng: vẫn các phân tử đó khoá vào một mạng tinh thể mở sáu cạnh, mỗi phân tử nối với các hàng xóm của nó ở các góc cố định, với khoảng trống rõ ở tâm mỗi vòng. Một ghi chú viết: băng giữ các hàng xóm của nó cách xa, nên nó chiếm nhiều chỗ hơn."}
 Nước lỏng (trái) đối lại băng (phải). Trong chất lỏng các phân tử xếp khá sát và tấm lưới dịch chuyển. Trong băng mỗi phân tử tạo bốn liên kết hydrogen của nó ở góc ưa thích, điều này buộc thành một khung sáu cạnh mở với khoảng trống trong mỗi vòng. Khung mở làm băng có khối lượng riêng nhỏ hơn chất lỏng, nên băng nổi.
 :::
 

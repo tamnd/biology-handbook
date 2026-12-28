@@ -24,6 +24,6 @@ Cân bằng trông như một câu đố về các con số, nên một người
 Có vẻ đúng là đống nhỏ hơn cạn trước. Nhưng phản ứng đếm theo mol, không theo gam, và một phân tử nhẹ cho nhiều mol hơn trên một gam. Khối lượng nhỏ hơn có thể là lượng lớn hơn. Bạn phải đổi mỗi chất phản ứng thành mol và so với tỉ lệ trong phương trình. @sec:when-one-runs-out cho thấy một trường hợp các chất phản ứng trông giống nhau nhưng một chất là chất giới hạn.
 :::
 
-::: misconception mis:f2-08-sealed-fizz (Một chai kín giấm và bột nở đang sủi bọt nhẹ đi)
+::: misconception mis:f2-08-sealed-fizz (Một chai kín giấm và baking soda đang sủi bọt nhẹ đi)
 Cái chai sủi bọt và nhả ra khí, nên chắc hẳn nó mất khối lượng. Chỉ khi khí có thể thoát ra. Trong một chai kín, carbon dioxide ở lại bên trong, và khối lượng không đổi, dù nó sủi bọt mạnh đến đâu. Để nắp mở, hoặc cho quả bóng xả khí, và khí thoát ra và chai quả thực nhẹ đi. Khối lượng theo chất khí, không theo sự sủi bọt. @sec:the-riddle-of-the-willow và phòng thí nghiệm quả bóng của @sec:when-one-runs-out làm rõ điểm này.
 :::

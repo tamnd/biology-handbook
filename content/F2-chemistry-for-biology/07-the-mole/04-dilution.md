@@ -30,7 +30,7 @@ This answers your second prediction. You poured \qty{10}{mL} of strong cordial i
 
 Sometimes you need a solution thousands or millions of times weaker than your stock. You cannot measure a millionth of a litre by eye. The trick is to dilute in steps, each step by the same small factor, and let the factors multiply. This is a serial dilution, and @fig:f2-07-serial-dilution shows it.
 
-::: figure fig:f2-07-serial-dilution {fig=f2-07-serial-dilution width=0.95 alt="A row of five test tubes. The first, labelled stock, holds a deeply coloured dye at concentration c. Each tube to the right is paler than the one before, because an arrow marked take 1 part into 9 parts of water joins each tube to the next. The tubes are marked c, c over 10, c over 100, c over 1000 and c over 10000. The colour fades by a factor of ten at each step, so after five tubes it is one ten-thousandth of the start."}
+::: figure fig:f2-07-serial-dilution {fig=f2-07-serial-dilution width=0.95 alt="A row of five test tubes. The first, labelled stock, holds a deeply coloured dye at concentration c. Each tube to the right is paler than the one before, because each arrow to the next tube stands for 1 part taken into 9 parts of water, as a note below says. The tubes are marked c, c over 10, c over 100, c over 1000 and c over 10000. The colour fades by a factor of ten at each step, so after five tubes it is one ten-thousandth of the start."}
 A serial dilution, tenfold at each step. You take one part of a tube into nine parts of water, mix, and repeat. Each step divides the concentration by ten, so four steps divide it by ten thousand. Biologists use this to reach the low concentrations at which they count cells or test a drug.
 :::
 

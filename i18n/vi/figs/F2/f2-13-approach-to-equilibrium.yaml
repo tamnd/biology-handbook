@@ -1,7 +1,8 @@
 # F2, Chương 13, fig:approach-to-equilibrium. Đạt cùng một cân bằng từ cả hai bên.
-'$\text{time}$': '$\text{thời gian}$'
-'$\text{concentration}$': '$\text{nồng độ}$'
-'$\text{product}$': '$\text{sản phẩm}$'
-'$\text{reactant}$': '$\text{chất phản ứng}$'
-"started from reactant": "bắt đầu từ chất phản ứng"
-"started from product (dotted)": "bắt đầu từ sản phẩm (chấm chấm)"
+'time': 'thời gian'
+'concentration': 'nồng độ'
+'the same\\final mixture': 'cùng một\\hỗn hợp cuối'
+'product': 'sản phẩm'
+'reactant': 'chất phản ứng'
+'run 1, from the reactants': 'lần 1, từ chất phản ứng'
+'run 2, from the product': 'lần 2, từ sản phẩm'

@@ -2,7 +2,7 @@
 title: Rates
 ---
 
-::: figure fig:f2-12-opening-plate {fig=f2-12-opening-plate width=1 alt="Two glasses of milk side by side above a clock dial. The left glass stands in a warm kitchen at about 25 degrees Celsius; after one day its milk has curdled into lumps and the label reads soured. The right glass stands in a cold fridge at about 4 degrees Celsius; after the same one day its milk is still smooth and fresh, and a note says it keeps for about five days. A thermometer stands by each glass. The clock shows that the only difference is the temperature, not the time."}
+::: figure fig:f2-12-opening-plate {fig=f2-12-opening-plate width=1 alt="Two glasses of milk side by side with a clock dial between them. The left glass stands in a warm kitchen at about 25 degrees Celsius; after one day its milk has curdled into lumps and the label reads soured. The right glass stands in a cold fridge at about 4 degrees Celsius; after the same one day its milk is still smooth and fresh, and a note says it keeps for about five days. A thermometer stands by each glass. The clock shows that the only difference is the temperature, not the time."}
 Two glasses of the same fresh milk, left for one day. The warm glass, near \qty{25}{°C}, has soured and curdled. The cold glass, near \qty{4}{°C}, is still fresh and keeps for about five days. The milk, the bacteria in it and the sugar they feed on are the same. Only the temperature is different, and the souring runs several times slower in the cold.
 :::
 
@@ -40,7 +40,7 @@ Answer these four questions first. If an answer does not come, read the place na
 
 The way through the chapter is in @fig:f2-12-chapter-map. It starts with the plain question of how fast, then builds the rate law, then digs under it to the energy barrier that sets the speed, and ends with catalysts and the enzyme. The home lab of @sec:how-fast-a-reaction-goes, the fizz of yeast in peroxide, runs through the whole chapter, so you can start it early.
 
-::: figure fig:f2-12-chapter-map {fig=f2-12-chapter-map width=0.9 alt="A path with six stops, left to right, each with a small icon. How fast a reaction goes, a falling curve of concentration against time. The rate law, the equation rate equals k times concentration. The half-life, a curve that halves in equal steps. The energy barrier, a hill between reactants and products. What a catalyst does, the same hill made lower. Enzymes, the fastest catalysts, a folded protein holding a small molecule. The last two stops are drawn a little larger."}
+::: figure fig:f2-12-chapter-map {fig=f2-12-chapter-map width=1 alt="A path with six stops, left to right, each with a small icon. How fast a reaction goes, a falling curve of concentration against time. The rate law, the rate constant k times the concentration of A. The half-life, a curve that halves in equal steps. The energy barrier, a hill between reactants and products. What a catalyst does, the same hill made lower. Enzymes, the fastest catalysts, a folded protein holding a small molecule. The last stop is drawn in colour."}
 Six stops. The first three measure and describe the rate. The next one explains where the rate comes from, with an energy barrier that the reacting particles must climb. The last two are about lowering that barrier: first with any catalyst, then with the enzyme, the catalyst a cell makes.
 :::
 

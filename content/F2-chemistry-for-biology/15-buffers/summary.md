@@ -8,7 +8,7 @@ title: Summary
 - Buffer capacity is the amount of acid or base a buffer can take for a given change in pH (@def:f2-15-buffer-capacity). It grows with the amount of the two partners, and it is largest at $\mathrm{pH} = \mathrm{p}K_\mathrm{a}$. A buffer works well only within about one step of its pKa (@prin:f2-15-useful-range, @fig:f2-15-buffer-capacity). To hold a chosen pH, pick a weak acid whose pKa is near it.
 - The bicarbonate buffer holds the blood at pH 7.4 (@def:f2-15-bicarbonate-buffer). Its acid is the dissolved carbon dioxide and its base the hydrogencarbonate ion. From $[\mathrm{HCO_3^-}] = \qty{24}{mmol/L}$, $[\mathrm{CO_2}] = \qty{1.2}{mmol/L}$ and an apparent $\mathrm{p}K_\mathrm{a}$ of 6.1, the equation gives pH 7.40 (@ex:f2-15-blood-ph), the milestone of the volume.
 - The bicarbonate buffer runs at a ratio of 20 to 1, far from its pKa, yet it holds the pH strongly, because the blood is open (@prin:f2-15-open-buffer, @fig:f2-15-bicarbonate-buffer). The lungs set the carbon dioxide and the kidneys set the hydrogencarbonate, so neither partner is used up. Fast breathing lowers the carbon dioxide and raises the pH; slow breathing does the reverse. A kitchen buffer shows the same resistance to acid (@lab:f2-15-kitchen-buffer).
-- Across a ladder of pKa, each buffer of the body sits near the pH it must hold: phosphate inside a cell, bicarbonate in the blood (@fig:f2-15-buffers-across-scales).
+- On a ladder of pKa, a closed buffer sits near the pH it must hold, as phosphate does inside a cell. Bicarbonate holds the blood from more than one step below, because the blood is open (@fig:f2-15-buffers-across-scales).
 
 @fig:f2-15-summary puts the three core ideas on one picture.
 

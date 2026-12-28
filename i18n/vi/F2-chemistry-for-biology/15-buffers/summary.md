@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F2-chemistry-for-biology/15-buffers/summary.md
-source_hash: 90d24f93
+source_hash: ca8c421b
 translator: agent:f2-ch15
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 - Dung lượng đệm là lượng acid hay base mà một dung dịch đệm có thể nhận cho một thay đổi pH cho trước (@def:f2-15-buffer-capacity). Nó tăng theo lượng của hai đối tác, và nó lớn nhất ở $\mathrm{pH} = \mathrm{p}K_\mathrm{a}$. Một dung dịch đệm chỉ làm việc tốt trong vòng khoảng một bậc quanh pKa của nó (@prin:f2-15-useful-range, @fig:f2-15-buffer-capacity). Để giữ một pH được chọn, hãy chọn một acid yếu có pKa gần nó.
 - Hệ đệm bicarbonate giữ máu ở pH 7,4 (@def:f2-15-bicarbonate-buffer). Acid của nó là carbon dioxide hoà tan và base của nó là ion hydrogencarbonate. Từ $[\mathrm{HCO_3^-}] = \qty{24}{mmol/L}$, $[\mathrm{CO_2}] = \qty{1.2}{mmol/L}$ và một $\mathrm{p}K_\mathrm{a}$ biểu kiến là 6,1, phương trình cho pH 7,40 (@ex:f2-15-blood-ph), cột mốc của tập.
 - Hệ đệm bicarbonate chạy ở một tỉ lệ 20 trên 1, xa pKa của nó, thế mà nó giữ pH mạnh mẽ, vì máu thì mở (@prin:f2-15-open-buffer, @fig:f2-15-bicarbonate-buffer). Phổi đặt carbon dioxide và thận đặt hydrogencarbonate, nên không đối tác nào bị cạn. Thở nhanh hạ carbon dioxide và nâng pH; thở chậm làm điều ngược lại. Một dung dịch đệm trong bếp cho thấy cùng sự chống lại acid (@lab:f2-15-kitchen-buffer).
-- Qua một cái thang pKa, mỗi dung dịch đệm của cơ thể nằm gần pH mà nó phải giữ: phosphate bên trong một tế bào, bicarbonate trong máu (@fig:f2-15-buffers-across-scales).
+- Trên một cái thang pKa, một dung dịch đệm kín nằm gần pH mà nó phải giữ, như phosphate bên trong một tế bào. Bicarbonate giữ pH của máu từ một pKa thấp hơn hơn một bậc, vì máu thì mở (@fig:f2-15-buffers-across-scales).
 
 @fig:f2-15-summary đặt ba ý cốt lõi lên một bức tranh.
 

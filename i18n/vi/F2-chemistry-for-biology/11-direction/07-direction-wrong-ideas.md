@@ -29,5 +29,5 @@ Một hạt lớn thành một cái cây, và một quả trứng thành một c
 :::
 
 ::: misconception mis:f2-11-free-energy-is-free (Năng lượng tự do là năng lượng bạn có được miễn phí)
-Cái tên "năng lượng tự do" gợi ý năng lượng không mất tiền, cứ việc lấy. Nó mang nghĩa hẹp hơn. Năng lượng tự do là phần năng lượng của một phản ứng được tự do làm công việc có ích ở nhiệt độ và áp suất không đổi, một khi số hạng entropy đã được trả, như @sec:free-energy đã định nghĩa. Nó không tự do theo nghĩa không tốn gì. Mỗi jun năng lượng tự do mà một tế bào tiêu đều đã được trả giá bằng việc oxy hoá thức ăn, và rốt cuộc bằng Mặt Trời. Từ "tự do" đánh dấu cái mà năng lượng có thể làm, không phải rằng nó đến mà không có giá.
+Cái tên "năng lượng tự do" gợi ý năng lượng không mất tiền, cứ việc lấy. Nó mang nghĩa hẹp hơn. Năng lượng tự do là phần năng lượng của một phản ứng được tự do làm công việc có ích ở nhiệt độ và áp suất không đổi, một khi số hạng entropy đã được trả, như @sec:free-energy đã định nghĩa. Nó không tự do theo nghĩa không tốn gì. Mỗi jun năng lượng tự do mà một tế bào tiêu đều đã được trả giá bằng việc oxi hoá thức ăn, và rốt cuộc bằng Mặt Trời. Từ "tự do" đánh dấu cái mà năng lượng có thể làm, không phải rằng nó đến mà không có giá.
 :::

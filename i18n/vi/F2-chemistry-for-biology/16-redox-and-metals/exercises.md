@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F2-chemistry-for-biology/16-redox-and-metals/exercises.md
-source_hash: 1530bc58
+source_hash: d6fbd44e
 translator: agent:f2-ch16
 reviewed_by: ""
 ---
@@ -45,8 +45,8 @@ Kim loại aluminium phản ứng với các ion copper: $\mathrm{Al} + \mathrm{
 ::: exercise exr:f2-16-series {level=2 kind=context}
 Hãy dùng dãy điện hoá của @fig:f2-16-electrochemical-series, với silver ở $+0.80$ vôn.
 
-1. Bạn nhúng một chiếc đinh sắt vào copper sulphate. Kim loại nào tan ra, và kim loại nào kết lên? Vì sao?
-2. Bạn nhúng một chiếc thìa silver vào copper sulphate. Có gì xảy ra không? Vì sao?
+1. Bạn nhúng một chiếc đinh sắt vào copper sulfate. Kim loại nào tan ra, và kim loại nào kết lên? Vì sao?
+2. Bạn nhúng một chiếc thìa silver vào copper sulfate. Có gì xảy ra không? Vì sao?
 3. Hãy xếp ba chất này làm chất oxi hoá, mạnh nhất trước: $\mathrm{Cu^{2+}}$, $\mathrm{Ag^+}$, $\mathrm{Zn^{2+}}$.
 :::
 
@@ -59,7 +59,7 @@ Hãy dùng dãy điện hoá, với copper ở $+0.34$ vôn, zinc ở $-0.76$ v�
 :::
 
 ::: exercise exr:f2-16-haem {level=2 kind=context}
-Sắt của haem đổi qua lại giữa $\mathrm{Fe^{2+}}$ và $\mathrm{Fe^{3+}}$ khi nó làm việc.
+Một cytochrome của chuỗi vận chuyển electron giữ một haem. Sắt của nó đổi qua lại giữa $\mathrm{Fe^{2+}}$ và $\mathrm{Fe^{3+}}$ khi nó làm việc.
 
 1. Khi sắt đi từ $\mathrm{Fe^{2+}}$ tới $\mathrm{Fe^{3+}}$, nó bị oxi hoá hay bị khử? Nó cho hay nhận bao nhiêu electron?
 2. Vì sao sắt là một vật mang electron tốt hơn trong một protein so với một nguyên tử carbon?

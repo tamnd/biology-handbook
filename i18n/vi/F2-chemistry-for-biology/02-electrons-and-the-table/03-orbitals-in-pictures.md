@@ -1,7 +1,7 @@
 ---
 title: Orbital qua tranh
 source: content/F2-chemistry-for-biology/02-electrons-and-the-table/03-orbitals-in-pictures.md
-source_hash: bd21d696
+source_hash: 082c525c
 translator: agent:f2-ch02
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Một electron không phải một quả bóng nhỏ trên một đường. Bạ
 
 Các orbital có nhiều loại, được đánh dấu bằng những chữ cái còn sót lại từ việc nghiên cứu các vạch phổ thuở trước. Một orbital s là một quả cầu, tâm ở lõi. Một orbital p là một cặp thuỳ, như một quả tạ, và có ba orbital như vậy, chỉ theo ba hướng vuông góc với nhau. Hai loại này đủ cho hai mươi nguyên tố đầu tiên.
 
-::: figure fig:f2-02-orbitals {fig=f2-02-orbitals width=1 alt="Bốn hình dạng trên một bộ trục chung. Bên trái, một orbital s vẽ thành một đám mây tròn đơn tâm ở lõi, đậm đặc nhất ở giữa. Bên phải, ba orbital p, mỗi orbital là một cặp thuỳ gặp nhau ở lõi, một cặp theo trục trái-phải, một theo trục trên-dưới, và một theo trục trước-sau. Một ghi chú nói mỗi hình dạng chứa nhiều nhất hai electron, nên bốn hình dạng hợp lại chứa tám."}
+::: figure fig:f2-02-orbitals {fig=f2-02-orbitals width=1 alt="Bốn hình dạng xếp thành hàng, mỗi hình trên một bộ gồm cùng ba trục. Bên trái, một orbital s vẽ thành một đám mây tròn đơn tâm ở lõi, đậm đặc nhất ở giữa. Bên phải, ba orbital p, mỗi orbital là một cặp thuỳ gặp nhau ở lõi, một cặp theo trục trái-phải, một theo trục trên-dưới, và một theo trục trước-sau. Một ghi chú nói mỗi hình dạng chứa nhiều nhất hai electron, nên bốn hình dạng hợp lại chứa tám."}
 Các hình dạng của những orbital dựng nên các lớp đầu tiên. Một orbital s tròn và ba orbital p hình quả tạ. Mỗi hình dạng là một bản đồ nơi electron có khả năng ở, không phải một đường nó chạy dọc theo. Mỗi hình dạng chứa nhiều nhất hai electron.
 :::
 

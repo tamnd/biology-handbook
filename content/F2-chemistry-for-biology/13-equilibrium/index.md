@@ -2,7 +2,7 @@
 title: Equilibrium
 ---
 
-::: figure fig:f2-13-opening-plate {fig=f2-13-opening-plate width=1 alt="Two scenes joined by a wide double-headed arrow. On the left, a shallow salt lake in the Egyptian desert, with a white crust of soda along its shore and palm trees behind. A chemist in early nineteenth-century dress stoops to scrape the crust. On the right, a laboratory flask in which the same reaction runs the other way: limestone and salt go in, and soda and a calcium salt come out. A label under the arrow reads the same reaction runs both ways, and which way depends on how much of each substance is present."}
+::: figure fig:f2-13-opening-plate {fig=f2-13-opening-plate width=1 alt="Two scenes joined by a wide double-headed arrow. On the left, a shallow salt lake in the Egyptian desert, with a white crust of soda along its shore and palm trees behind. A chemist in early nineteenth-century dress stoops to scrape the crust. On the right, a laboratory flask in which the same reaction runs the other way: soda and a calcium salt go in, and limestone and salt come out. A label under the arrow reads the same reaction runs both ways, and which way depends on how much of each substance is present."}
 Egypt, about 1799. On the shore of a salt lake Claude Louis Berthollet found a white crust of washing soda, sodium carbonate. In the laboratory soda and a calcium salt react to give limestone and common salt, the opposite way. At the lake the vast store of salt pushed the reaction backwards. Berthollet saw that a reaction has no fixed direction: which way it runs depends on how much of each substance is present [@berthollet1803].
 :::
 
@@ -39,7 +39,7 @@ Answer these four questions first. If an answer does not come, read the place na
 
 The way through the chapter is in @fig:f2-13-chapter-map. It starts with the hidden traffic under a system at rest, puts a number on the balance, reads the next move from a mixture, gives the rule for a push, and ends in the blood. Read it in order: each section uses the one before.
 
-::: figure fig:f2-13-chapter-map {fig=f2-13-chapter-map width=0.9 alt="A path with five stops, left to right. Nothing seems to change, a flask with arrows running both ways inside it. The equilibrium constant, the letter K above a fraction of products over reactants. The reaction quotient, a number line with Q on it and an arrow towards K. The reply to a change, a balance beam tipped by a hand. Equilibrium in the body, a red blood cell between a lung and a muscle. The last stop is drawn a little larger."}
+::: figure fig:f2-13-chapter-map {fig=f2-13-chapter-map width=1 alt="A path with five stops, left to right. Nothing seems to change, a flask with arrows running both ways inside it. The equilibrium constant, the letter K above a fraction of products over reactants. The reaction quotient, a number line with Q on it and an arrow towards K. The reply to a change, a balance beam tipped by a hand. Equilibrium in the body, a red blood cell between a lung and a muscle. The last stop is drawn in colour."}
 Five stops. First, the two equal rates hidden under a system that seems at rest. Then the equilibrium constant, the number that says how far the reaction goes. Then the reaction quotient, which reads the next move from the mixture you have. Then Le Chatelier's rule for how a balance answers a push. Last, the two balances that keep you alive: oxygen on haemoglobin, and carbon dioxide in the blood.
 :::
 

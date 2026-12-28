@@ -12,7 +12,7 @@ title: Summary
 
 @fig:f2-07-summary puts the chapter on one picture.
 
-::: figure fig:f2-07-summary {fig=f2-07-summary width=0.95 alt="Three panels. The first, three small boxes joined by arrows, mass in grams, amount in moles and number of entities, with the molar mass M and the Avogadro constant as the two links. The second, a beaker with a few particles, above the line concentration equals amount over volume, c equals n over V. The third, a small beaker of close particles and a larger beaker of the same particles spread out, above the words dilution keeps the particles and adds volume."}
+::: figure fig:f2-07-summary {fig=f2-07-summary width=0.95 alt="Three panels. The first, three small boxes joined by arrows, mass in grams, amount in moles and number of entities, with the molar mass M and the Avogadro constant as the two links. The second, a beaker with a few particles, above the line concentration equals amount over volume, c equals n over V. The third, a small beaker of close particles and a larger beaker of the same particles spread out, above the words same particles, more volume."}
 The chapter in one picture. On the left, the two bridges that join a mass to a count through the mole. In the middle, concentration as amount over volume. On the right, dilution, which keeps the particles and adds volume. Cover the labels and name each part.
 :::
 

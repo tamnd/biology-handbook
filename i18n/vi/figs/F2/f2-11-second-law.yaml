@@ -1,0 +1,9 @@
+# F2, Chương 11, fig:second-law. Định luật hai: hệ và môi trường của nó.
+'surroundings': 'môi trường'
+'system': 'hệ'
+'plus or minus': 'cộng hoặc trừ'
+'heat, $-\Delta H$': 'nhiệt, $-\Delta H$'
+'the total must go up for a spontaneous change:': 'cái tổng phải tăng với một thay đổi tự diễn biến:'
+'$\Delta S_\mathrm{system}$': '$\Delta S_\mathrm{system}$'
+'$\Delta S_\mathrm{surroundings} = -\frac{\Delta H}{T}$': '$\Delta S_\mathrm{surroundings} = -\frac{\Delta H}{T}$'
+'$\Delta S_\mathrm{system} + \Delta S_\mathrm{surroundings} > 0$': '$\Delta S_\mathrm{system} + \Delta S_\mathrm{surroundings} > 0$'

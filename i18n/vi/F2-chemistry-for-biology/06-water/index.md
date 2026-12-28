@@ -1,7 +1,7 @@
 ---
 title: Nước
 source: content/F2-chemistry-for-biology/06-water/index.md
-source_hash: 4529cf2e
+source_hash: 6a854f78
 translator: agent:f2-ch06
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu trả lời kh
 
 Lối đi qua chương nằm ở @fig:f2-06-chapter-map. Chặng đầu đặt ra nguyên nhân: nước là một tấm lưới các liên kết hydrogen. Bốn chặng tiếp theo là bốn điều bất ngờ, mỗi lần một điều, mỗi điều được truy về lại tấm lưới đó. Hai chặng cuối gom các tính chất qua các kích cỡ của thế giới sống và làm sáng tỏ các ý hiểu sai thường gặp.
 
-::: figure fig:f2-06-chapter-map {fig=f2-06-chapter-map width=0.9 alt="Một con đường với năm chặng, từ trái sang phải, mỗi chặng có một biểu tượng nhỏ. Một tấm lưới liên kết, vài phân tử nước nối với nhau bằng các đường chấm. Nước giữ nhiệt, một ngọn lửa dưới một cái nồi với một mức dâng nhỏ trong nhiệt kế. Lớp da của nước, một con côn trùng đứng trên mặt nước. Băng nổi, một khối băng bồng bềnh trên nước. Lớp vỏ quanh một ion, một ion trung tâm được vây quanh bởi các phân tử nước."}
+::: figure fig:f2-06-chapter-map {fig=f2-06-chapter-map width=1 alt="Một con đường với năm chặng, từ trái sang phải, mỗi chặng có một biểu tượng nhỏ. Một tấm lưới liên kết, vài phân tử nước nối với nhau bằng các đường chấm. Nước giữ nhiệt, một ngọn lửa dưới một cái nồi với một mức dâng nhỏ trong nhiệt kế. Lớp da của nước, một con côn trùng đứng trên mặt nước. Băng nổi, một khối băng bồng bềnh trên nước. Lớp vỏ quanh một ion, một ion trung tâm được vây quanh bởi các phân tử nước."}
 Năm chặng. Chặng đầu là một nguyên nhân duy nhất: một tấm lưới các liên kết hydrogen. Bốn chặng sau là các điều bất ngờ nối tiếp từ nó, theo thứ tự chương trình bày. Hãy giữ tấm lưới trong đầu ở mỗi chặng, vì nó là câu trả lời cho mỗi câu hỏi.
 :::
 

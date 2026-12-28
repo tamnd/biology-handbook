@@ -1,7 +1,7 @@
 ---
 title: Dường như không có gì thay đổi
 source: content/F2-chemistry-for-biology/13-equilibrium/01-nothing-seems-to-change.md
-source_hash: 55d7dc02
+source_hash: 2b9720aa
 translator: agent:f2-ch13
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Một phản ứng ở **cân bằng hoá học** khi phản ứng xuôi và ph�
 
 Từ cần nhớ là động. Một cân bằng động được giữ bằng chuyển động, chứ không phải bằng sự đứng yên, như một người trên một băng chuyền đi bộ, đi lùi với đúng tốc độ ấy nên giữ nguyên vị trí ngang với cửa. @fig:f2-13-approach-to-equilibrium chỉ cùng sự việc ấy theo lượng chất thay vì theo tốc độ, và nó chỉ thêm một điều nữa: bạn đạt cùng một cân bằng dù bạn bắt đầu từ các chất phản ứng hay từ các sản phẩm.
 
-::: figure fig:f2-13-approach-to-equilibrium {fig=f2-13-approach-to-equilibrium width=0.85 alt="Một đồ thị với thời gian dọc đáy và nồng độ dọc cạnh. Hai lần chạy được chỉ ra. Ở lần chạy thứ nhất, chất phản ứng bắt đầu cao và giảm tới một mức ổn định, còn sản phẩm bắt đầu từ không và tăng tới một mức ổn định; cả hai cùng bằng phẳng ra. Ở lần chạy thứ hai, bắt đầu từ sản phẩm nguyên chất, sản phẩm giảm và chất phản ứng tăng, và cả hai an định ở đúng hai mức ổn định như lần chạy thứ nhất. Một dải ngang nét đứt đánh dấu hỗn hợp cuối cùng chung."}
+::: figure fig:f2-13-approach-to-equilibrium {fig=f2-13-approach-to-equilibrium width=0.85 alt="Một đồ thị với thời gian dọc đáy và nồng độ dọc cạnh. Hai lần chạy được chỉ ra. Ở lần chạy thứ nhất, chất phản ứng bắt đầu cao và giảm tới một mức ổn định, còn sản phẩm bắt đầu từ không và tăng tới một mức ổn định; cả hai cùng bằng phẳng ra. Ở lần chạy thứ hai, bắt đầu từ sản phẩm nguyên chất, sản phẩm giảm và chất phản ứng tăng, và cả hai an định ở đúng hai mức ổn định như lần chạy thứ nhất. Một dải tô màu ở bên phải đánh dấu hỗn hợp cuối cùng chung."}
 Hai lần chạy của cùng một phản ứng. Lần thứ nhất, nét liền, bắt đầu từ các chất phản ứng: chúng giảm và các sản phẩm tăng cho tới khi cả hai bằng phẳng ra. Lần thứ hai, nét đứt, bắt đầu từ sản phẩm nguyên chất: giờ sản phẩm giảm và chất phản ứng tăng. Cả hai lần chạy an định ở cùng một hỗn hợp cuối cùng. Điểm cân bằng không tuỳ vào bạn bắt đầu từ bên nào.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Chiều hướng
 source: content/F2-chemistry-for-biology/11-direction/index.md
-source_hash: 2bd430ff
+source_hash: a9dd7553
 translator: agent:f2-ch11
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu trả lời kh
 
 Lối đi xuyên chương nằm trong @fig:f2-11-chapter-map. Nó bắt đầu từ những thay đổi tự chạy, đếm các cách sắp xếp đứng sau chúng, phát biểu định luật hai, gộp nhiệt và entropy thành năng lượng tự do, và kết thúc với các phản ứng ghép cặp của một tế bào. Hãy đọc theo thứ tự: mỗi mục dùng đến mục trước nó.
 
-::: figure fig:f2-11-chapter-map {fig=f2-11-chapter-map width=0.9 alt="Một con đường với sáu điểm dừng, từ trái sang phải. Tự nó, một giọt loang ra trong một cái cốc. Đếm các cách sắp xếp, một cái hộp chia đôi với các chấm ở cả hai nửa. Định luật hai, một mũi tên đi lên ghi tổng độ hỗn độn chỉ có tăng. Năng lượng tự do, một cái cân so enthalpy với nhiệt độ nhân biến thiên entropy. Trả giá cho một bước, một mũi tên đi xuống kéo một mũi tên đi lên nhỏ hơn. Xuyên các thang bậc, một cái thang năng lượng tự do. Hai điểm dừng năng lượng tự do và ghép cặp được vẽ lớn hơn một chút."}
+::: figure fig:f2-11-chapter-map {fig=f2-11-chapter-map width=1 alt="Một con đường với sáu điểm dừng, từ trái sang phải. Tự nó, một giọt loang ra trong một cái cốc. Đếm các cách sắp xếp, một cái hộp chia đôi với các chấm ở cả hai nửa. Định luật hai, các cột cao dần bên một mũi tên đi lên, cho một tổng chỉ có tăng. Năng lượng tự do, một cái cân so enthalpy với nhiệt độ nhân biến thiên entropy. Trả giá cho một bước, một mũi tên đi xuống kéo một mũi tên đi lên nhỏ hơn. Xuyên các thang bậc, một cái thang năng lượng tự do. Điểm dừng cuối được vẽ có màu."}
 Sáu điểm dừng. Trước hết, những thay đổi tự chạy. Rồi phép đếm các cách sắp xếp, entropy, đứng sau chúng. Rồi định luật hai, rằng tổng chỉ có tăng. Rồi năng lượng tự do, gộp nhiệt và entropy lại và quyết định chiều hướng. Rồi mẹo của tế bào là trả giá cho một phản ứng đi lên dốc bằng một phản ứng đi xuống dốc. Cuối cùng, cùng một ý tưởng được đọc xuyên các thang bậc.
 :::
 

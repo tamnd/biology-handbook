@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F2-chemistry-for-biology/01-the-elements-of-life/summary.md
-source_hash: eb973b97
+source_hash: d5187897
 translator: agent:f2-ch01
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ reviewed_by: ""
 
 @fig:f2-01-summary đặt cả chương lên một bức tranh.
 
-::: figure fig:f2-01-summary {fig=f2-01-summary width=0.95 alt="Ba ô từ trái sang phải. Ô thứ nhất, cơ thể, một thanh chia thành oxygen, carbon, hydrogen và nitrogen chiếm 96 phần trăm cùng một phần còn lại nhỏ. Ô thứ hai, nguyên tử, một đám mây electron nhoè với một hạt nhân nhỏ gồm proton và neutron ở tâm. Ô thứ ba, nguyên tố và đồng vị, hai hạt nhân có cùng số proton nhưng khác số neutron, phía trên dòng khối lượng nguyên tử tương đối là trung bình trên các đồng vị. Một mũi tên mảnh nối ba ô, từ cơ thể đến nguyên tử đến các hạt."}
+::: figure fig:f2-01-summary {fig=f2-01-summary width=0.95 alt="Ba ô từ trái sang phải. Ô thứ nhất, cơ thể, một thanh chia thành oxygen, carbon, hydrogen và nitrogen chiếm 96 phần trăm cùng một phần còn lại nhỏ. Ô thứ hai, nguyên tử, một đám mây electron nhoè với một hạt nhân nhỏ gồm proton và neutron ở tâm. Ô thứ ba, nguyên tố và đồng vị, hai hạt nhân đều có 6 proton, một hạt nhân có 6 neutron và một hạt nhân có 8."}
 Cả chương trong một bức tranh. Từ cơ thể, vốn là bốn nguyên tố theo khối lượng, đến nguyên tử, vốn là hạt nhân và đám mây, đến các hạt định ra nguyên tố và khối lượng của nó. Hãy che các nhãn và gọi tên từng phần.
 :::
 

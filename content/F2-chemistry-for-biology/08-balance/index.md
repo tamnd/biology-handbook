@@ -2,7 +2,7 @@
 title: Balance
 ---
 
-::: figure fig:f2-08-opening-plate {fig=f2-08-opening-plate width=1 alt="A large oak tree on a patch of ground. Thick arrows point into the leafy crown from the air, each labelled carbon dioxide. A thin arrow points up from the roots, labelled water. A short, faint arrow from the soil is labelled minerals, only a trace. A bracket over the trunk and crown is labelled the dry mass of the wood is about half carbon. A small panel at the bottom left shows a potted willow on a balance, with the tree much heavier than the little soil it grew in."}
+::: figure fig:f2-08-opening-plate {fig=f2-08-opening-plate width=1 alt="A large oak tree on a patch of ground. Thick arrows point into the leafy crown from the air, each labelled carbon dioxide. A thin arrow points up from the roots, labelled water. A short, faint arrow from the soil is labelled minerals, only a trace. A bracket over the trunk and crown is labelled the dry mass of the wood is about half carbon. A small panel at the bottom left shows a willow in its pot, with two notes: the tree is heavier, the soil is the same."}
 Where the mass of a tree comes from. Almost all the dry mass of the wood is built from carbon dioxide taken from the air and water drawn from the soil [@lamlom2003]. The minerals from the soil are only a trace of the mass. The small panel shows the puzzle that started it all: a tree that grew heavy while its pot of soil did not grow light.
 :::
 
@@ -38,7 +38,7 @@ Answer these four questions first. If an answer does not come, read the place na
 
 The way through the chapter is in @fig:f2-08-chapter-map. It starts with the puzzle of the tree and builds the tool of the balanced equation. It then counts atoms, finds what runs out, and returns to the tree with the answer in hand.
 
-::: figure fig:f2-08-chapter-map {fig=f2-08-chapter-map width=0.9 alt="A row of five numbered boxes joined left to right by arrows, each with a short title: the riddle of the willow, balancing the equation, counting with moles, when one runs out, and carbon into wood. A branch arrow drops from box four to a sixth box below, labelled home lab, baking soda and vinegar under a balloon."}
+::: figure fig:f2-08-chapter-map {fig=f2-08-chapter-map width=1 alt="A row of five numbered boxes joined left to right by arrows, each with a short title: the riddle of the willow, balancing the equation, counting with moles, when one runs out, and carbon into wood. A branch arrow drops from box four to a sixth box below, labelled home lab, baking soda and vinegar under a balloon."}
 Five stops. The first sets the puzzle and the law of conservation of mass. The next three build the tools: the balanced equation, counting with moles, and the reactant that runs out first. The last stop takes the tools back to the tree and answers where its mass comes from.
 :::
 

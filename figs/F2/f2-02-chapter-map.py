@@ -4,78 +4,61 @@ map of electrons and the elements of life. Each stop has a small icon. Not to sc
 
 import math
 
-from _f2_02 import CODE, w  # noqa: F401
-from bhb.figlib import figure
+from _f2_02 import p_orbital, w
+from _f2_kit import chapter_map as stops
+from bhb.figlib import figure, tint
 
 
-def ico_gaps(c, x, y):
+def tile(c, x, y, s=0.36, **kw):
+    c.polygon([(x, y), (x + s, y), (x + s, y + s), (x, y + s)], width=0.6, **kw)
+
+
+def gaps(c, color):
     for i in range(4):
-        cx = x - 0.45 + i * 0.3
-        fill = "white" if i != 2 else None
-        c.polygon([(cx, y + 0.15), (cx + 0.24, y + 0.15), (cx + 0.24, y - 0.15), (cx, y - 0.15)],
-                  color="ink" if i != 2 else "muted", width=0.7, fill=fill,
-                  dash="solid" if i != 2 else "dashed")
+        gap = i == 2
+        tile(c, -0.86 + 0.44 * i, -0.18, fill=None if gap else tint("ink", 0.7), dash="dashed" if gap else "solid")
 
 
-def ico_shells(c, x, y):
-    c.circle((x, y), 0.06, color="ink", width=1.0, fill="ink")
-    for r in (0.22, 0.4):
-        c.circle((x, y), r, color="light", width=0.5)
-    for k in range(6):
-        a = math.radians(k * 60)
-        c.point((x + 0.4 * math.cos(a), y + 0.4 * math.sin(a)), r=1.5)
+def shells(c, color):
+    c.point((0, 0), r=2.4)
+    for r, n in ((0.45, 2), (0.9, 6)):
+        c.circle((0, 0), r, color="muted", width=0.5)
+        for k in range(n):
+            a = math.radians(90 + 360 * k / n)
+            c.point((r * math.cos(a), r * math.sin(a)), r=1.3)
 
 
-def ico_orbitals(c, x, y):
-    c.circle((x - 0.2, y), 0.18, color="ink", width=0.8)
-    for s in (1, -1):
-        c.circle((x + 0.25, y + s * 0.16), 0.16, color="ink", width=0.8)
+def orbitals(c, color):
+    c.circle((-0.55, 0), 0.4, width=0.8, fill=tint("ink", 0.8))
+    p_orbital(c, 0.5, 0, 0, 1, lobe=0.3, width=0.8, fill=tint("ink", 0.8))
 
 
-def ico_outer(c, x, y):
-    c.circle((x - 0.35, y), 0.14, color="ink", width=0.8)
-    c.circle((x + 0.35, y), 0.14, color="ink", width=0.8)
-    c.arrow((x - 0.18, y), (x + 0.18, y), color="accent", width=0.9)
+def outer(c, color):
+    for x in (-0.6, 0.6):
+        c.circle((x, 0), 0.32, width=0.8)
+    c.point((-0.28, 0), r=1.4)
+    c.arrow((-0.2, 0.45), (0.3, 0.45), width=0.8)
 
 
-def ico_across(c, x, y):
-    for i in range(4):
-        for j in range(2):
-            cx, cy = x - 0.45 + i * 0.3, y + 0.12 - j * 0.24
-            c.polygon([(cx, cy + 0.1), (cx + 0.22, cy + 0.1), (cx + 0.22, cy - 0.1), (cx, cy - 0.1)],
-                      color="light", width=0.5)
-    c.arrow((x - 0.5, y - 0.28), (x + 0.5, y - 0.28), color="accent", width=0.9)
-
-
-def ico_life(c, x, y):
-    from bhb.figlib import tint
+def across(c, color):
     for i in range(4):
         for j in range(2):
-            cx, cy = x - 0.45 + i * 0.3, y + 0.12 - j * 0.24
-            fill = tint("accent", 0.4) if (i, j) in ((1, 0), (2, 0), (1, 1)) else "white"
-            c.polygon([(cx, cy + 0.1), (cx + 0.22, cy + 0.1), (cx + 0.22, cy - 0.1), (cx, cy - 0.1)],
-                      color="muted", width=0.5, fill=fill)
+            tile(c, -0.8 + 0.4 * i, -0.1 + 0.4 * j, color="muted")
+    c.arrow((-0.8, -0.45), (0.85, -0.45), width=0.9)
 
 
-STOPS = [
-    (1.0, ico_gaps, ["Mendeleev's", "gaps"]),
-    (3.0, ico_shells, ["Shells"]),
-    (5.0, ico_orbitals, ["Orbitals in", "pictures"]),
-    (7.0, ico_outer, ["The outer", "shell"]),
-    (9.0, ico_across, ["Across the", "table"]),
-    (11.0, ico_life, ["The table", "of life"]),
-]
+def life(c, color):
+    for i in range(4):
+        for j in range(2):
+            on = (i, j) in ((1, 1), (2, 1), (1, 0))
+            tile(c, -0.8 + 0.4 * i, -0.4 + 0.4 * j, color="muted", fill=tint("accent", 0.4) if on else None)
 
 
-@figure("f2-02-chapter-map", size=(w(0.9), 2.3), aspect="auto",
-        alt="A path with six stops, left to right, each with a small icon. Mendeleev's gaps, a row of tiles with one"
-            " empty. Shells, rings of dots around a core. Orbitals in pictures, a round cloud and a dumbbell cloud."
+@figure("f2-02-chapter-map", size=(w(1), 1.6),
+        alt="A path with six stops, left to right, each with a small icon. Mendeleev's gaps, a table with an empty"
+            " square. Shells, rings of dots around a core. Orbitals in pictures, a round cloud and a dumbbell cloud."
             " The outer shell, one electron moving from a metal to a non-metal. Across the table, an arrow sweeping"
-            " over the grid. The table of life, a small grid with a few tiles shaded.")
+            " over the grid. The table of life, the coloured grid of the opening plate.")
 def chapter_map(c):
-    c.path([(0.4, 0), (11.6, 0)], color="muted", width=1.2, arrow="->")
-    for x, icon, title in STOPS:
-        c.point((x, 0), color="ink", r=2.2)
-        icon(c, x, 0.9)
-        for k, line in enumerate(title):
-            c.text((x, -0.35 - 0.36 * k), line, pos="below", size="footnotesize", math=False)
+    stops(c, [(r"Mendeleev's\\gaps", gaps), ("Shells", shells), (r"Orbitals\\in pictures", orbitals),
+              (r"The outer\\shell", outer), (r"Across\\the table", across), (r"The table\\of life", life)])

@@ -13,7 +13,7 @@ title: Summary
 
 @fig:f2-01-summary puts the chapter on one picture.
 
-::: figure fig:f2-01-summary {fig=f2-01-summary width=0.95 alt="Three panels left to right. The first, the body, a bar split into oxygen, carbon, hydrogen and nitrogen filling 96 percent and a small rest. The second, the atom, a fuzzy electron cloud with a small nucleus of protons and neutrons at its centre. The third, the element and the isotope, two nuclei with the same number of protons but a different number of neutrons, above the line relative atomic mass is the average over the isotopes. A thin arrow joins the three, from the body to the atom to the particles."}
+::: figure fig:f2-01-summary {fig=f2-01-summary width=0.95 alt="Three panels left to right. The first, the body, a bar split into oxygen, carbon, hydrogen and nitrogen filling 96 percent and a small rest. The second, the atom, a fuzzy electron cloud with a small nucleus of protons and neutrons at its centre. The third, the element and the isotope, two nuclei with 6 protons each, one with 6 neutrons and one with 8."}
 The chapter in one picture. From the body, which is four elements by mass, to the atom, which is nucleus and cloud, to the particles that fix the element and its mass. Cover the labels and name each part.
 :::
 

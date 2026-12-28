@@ -110,7 +110,7 @@ Một dung dịch đệm giữ pH gần pKa của acid yếu của nó, hầu nh
 :::
 
 ::: solution exr:f2-15-conjugate
-Lấy một ion hydrogen khỏi mỗi acid yếu để được base liên hợp của nó. Acid carbonic $\mathrm{H_2CO_3}$ cho ion hydrogencarbonate $\mathrm{HCO_3^-}$; ion dihydrogenphosphate $\mathrm{H_2PO_4^-}$ cho ion hydrogenphosphate $\mathrm{HPO_4^{2-}}$; ion ammonium $\mathrm{NH_4^+}$ cho ammonia $\mathrm{NH_3}$. Base liên hợp là đối tác có ít hơn một ion hydrogen, nên nó là cái nhận một ion hydrogen được thêm vào lại.
+Lấy một ion hydrogen khỏi mỗi acid yếu để được base liên hợp của nó. Carbonic acid $\mathrm{H_2CO_3}$ cho ion hydrogencarbonate $\mathrm{HCO_3^-}$; ion dihydrogenphosphate $\mathrm{H_2PO_4^-}$ cho ion hydrogenphosphate $\mathrm{HPO_4^{2-}}$; ion ammonium $\mathrm{NH_4^+}$ cho ammonia $\mathrm{NH_3}$. Base liên hợp là đối tác có ít hơn một ion hydrogen, nên nó là cái nhận một ion hydrogen được thêm vào lại.
 :::
 
 ::: answer exr:f2-15-hh-compute
@@ -145,13 +145,13 @@ Sắp xếp lại phương trình thành $\log_{10}([\mathrm{A^-}]/[\mathrm{HA}]
 :::
 
 ::: answer exr:f2-15-choose
-1. pH 4,7 với acid acetic; pH 7,2 với dihydrogenphosphate; pH 9,3 với ammonium. 2. Mỗi cái gần 1 trên 1. 3. Acid acetic acid hơn hẳn mức cần cho pH 7,2.
+1. pH 4,7 với acetic acid; pH 7,2 với dihydrogenphosphate; pH 9,3 với ammonium. 2. Mỗi cái gần 1 trên 1. 3. Acetic acid acid hơn hẳn mức cần cho pH 7,2.
 :::
 
 ::: solution exr:f2-15-choose
-1. Khớp mỗi pH với acid có pKa gần nhất. Các cặp là pH 4,7 với acid acetic (pKa 4,76), pH 7,2 với ion dihydrogenphosphate (pKa 7,2), và pH 9,3 với ion ammonium (pKa 9,25).
+1. Khớp mỗi pH với acid có pKa gần nhất. Các cặp là pH 4,7 với acetic acid (pKa 4,76), pH 7,2 với ion dihydrogenphosphate (pKa 7,2), và pH 9,3 với ion ammonium (pKa 9,25).
 2. Mỗi pH đích nằm trong vòng khoảng một phần mười bậc quanh pKa của nó, nên tỉ lệ base trên acid gần 1 trên 1 trong mọi trường hợp.
-3. Acid acetic có một pKa là 4,76, khoảng hai bậc rưỡi dưới pH 7,2. Ở pH đó gần như toàn bộ acid acetic đã nhả đi ion hydrogen của nó, nên hầu như không còn đối tác acid để nhận lấy một base được thêm vào. Dung dịch đệm sẽ cạn ở phía đó.
+3. Acetic acid có một pKa là 4,76, khoảng hai bậc rưỡi dưới pH 7,2. Ở pH đó gần như toàn bộ acetic acid đã nhả đi ion hydrogen của nó, nên hầu như không còn đối tác acid để nhận lấy một base được thêm vào. Dung dịch đệm sẽ cạn ở phía đó.
 :::
 
 ::: answer exr:f2-15-blood

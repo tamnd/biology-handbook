@@ -15,9 +15,10 @@ RISE = nucleic.screw("DNA")[1]         # the rise of one base pair along the axi
 
 @figure("f2-05-dna-1bna", size=(w(0.85), 3.6), aspect="equal",
         alt="A DNA double helix drawn from the measured atom positions of Protein Data Bank entry 1BNA. Two backbone"
-            " ribbons wind round each other in a right-handed spiral. Between them flat base pairs stack one above"
-            " another. The sequence C G C G A A T T C G C G is marked along one strand, and a bracket marks the"
-            " stacked base pairs inside.")
+            " ribbons wind round each other in a right-handed spiral. Between them, flat base pairs stack one above"
+            " another. The sequence C G C G A A T T C G C G is marked beside the helix, one letter at the height of"
+            " each base pair, and a bracket marks the stacked base pairs. The ends of the two strands are marked five"
+            " prime and three prime, and the strands run in opposite directions.")
 def dna_1bna(c):
     n = len(SEQ)
     axis = [(0.0, y) for y in np.linspace(0.0, n * RISE, 60)]
