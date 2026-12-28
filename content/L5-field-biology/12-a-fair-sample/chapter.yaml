@@ -1,0 +1,7 @@
+title: A fair sample
+budget: 22
+concepts: [transect, sampling-effort]
+figures: [l5-12-opening-plate, l5-12-chapter-map, l5-12-hand-and-numbers, l5-12-random-strip, l5-12-edge-rule, l5-12-transect, l5-12-clumped, l5-12-species-effort, l5-12-summary]
+sims: [effort]
+data: []
+sources: [condit2002, condit2019, gundersen1977, hubner2022, kelling2015, krebs2017, morrison2016, putong2024, smith2017b, yates1935]
