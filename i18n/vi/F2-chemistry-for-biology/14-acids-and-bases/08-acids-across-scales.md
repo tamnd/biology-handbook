@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Thang pH chạy từ bên trong một tế bào đơn tới cả đại dương. Một cái thước đọc được hết. Mục này xếp hàng độ acid của các chất lỏng sống và môi trường quanh chúng trên một cái thang, vẽ trong @fig:f2-14-ph-across-scales. Rồi bạn có thể thấy ngay chúng nằm cách nhau bao xa và mỗi thứ được giữ chặt đến đâu.
 
-::: figure fig:f2-14-ph-across-scales {fig=f2-14-ph-across-scales width=0.85 alt="Một cái thang pH dọc từ 0 ở đáy tới 14 ở đỉnh, với các chất lỏng sống và môi trường quanh chúng đánh dấu ở pH của chúng. Gần đáy, chất chứa trong dạ dày ở pH 2 và lysosome bên trong tế bào ở pH 5. Ở giữa, mặt đại dương ở pH 8.1, máu ở pH 7.4, và tế bào chất của tế bào ở pH 7.2, tất cả gần nhau và đánh dấu là được giữ chặt. Gần đỉnh, ruột non ở pH 8 và dịch tuỵ ở pH 8.5. Một dấu ngoặc bên phải đánh dấu dải hẹp từ 7 tới 8 là khoảng của phần lớn sự sống."}
+::: figure fig:f2-14-ph-across-scales {fig=f2-14-ph-across-scales width=0.85 alt="Một cái thang pH dọc từ 0 ở đáy tới 14 ở đỉnh, với các chất lỏng sống và môi trường quanh chúng đánh dấu ở pH của chúng. Gần đáy, chất chứa trong dạ dày ở pH 2 và lysosome bên trong tế bào ở pH 5. Ở giữa, gần nhau, tế bào chất của tế bào ở pH 7,2, máu ở pH 7,4, ruột non ở pH 8 và mặt đại dương ở pH 8,1. Cao hơn một chút, dịch tuỵ ở pH 8,5. Một dấu ngoặc bên trái đánh dấu dải hẹp từ 7 tới 8 là khoảng của phần lớn sự sống, được giữ chặt."}
 Một cái thang pH của các chất lỏng sống và môi trường quanh chúng. Các khoang của sự sống trải từ dạ dày acid và lysosome tới ruột hơi base. Vậy mà các chất lỏng tắm các tế bào đang làm việc tụ lại trong một dải hẹp gần pH 7,4, được giữ ở đó chống lại xáo trộn liên tục.
 :::
 

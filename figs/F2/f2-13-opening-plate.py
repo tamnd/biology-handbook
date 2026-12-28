@@ -1,16 +1,36 @@
 """F2, Chapter 13, fig:opening-plate. Berthollet's soda lakes: the same reaction runs both ways."""
 
-from _f2_13 import CODE, flask, w  # noqa: F401
-from bhb.figlib import figure
+import math
+
+from _f2_13 import CODE, SKIN, flask, w
+from _f2_kit import lines
+from bhb.figlib import figure, tint
 
 
-def palm(c, x, y, s=0.5):
-    c.path([(x, y), (x + 0.04, y + s)], color="ink", width=0.8)
-    for a in (-0.28, -0.14, 0.0, 0.14, 0.28):
-        c.path([(x + 0.04, y + s), (x + 0.04 + a, y + s + 0.18 - abs(a) * 0.3)], color="muted", width=0.7)
+def palm(c, x, y, high):
+    """A palm with its foot at (x, y)."""
+    c.path([(x, y), (x + 0.03, y + 0.5 * high), (x + 0.1, y + high)], color="#8a6b45", width=2.6)
+    for a, long in ((165, 0.3), (130, 0.27), (90, 0.2), (50, 0.27), (15, 0.3), (195, 0.22), (-15, 0.22)):
+        t = math.radians(a)
+        dx, dy = long * math.cos(t), long * math.sin(t)
+        c.spline([(x + 0.1, y + high), (x + 0.1 + 0.6 * dx, y + high + 0.75 * dy + 0.06), (x + 0.1 + dx, y + high + dy - 0.05)],
+                 color="plastid", width=2.0)
 
 
-@figure("f2-13-opening-plate", size=(w(1), 3.0), aspect="auto",
+def chemist(c, x, y):
+    """A chemist who stoops to the right, with his feet at (x, y). His scraper touches the ground at (x + 0.6, y)."""
+    for a in (-0.02, 0.12):
+        c.path([(x + a + 0.05, y), (x + a - 0.02, y), (x + a, y + 0.2), (x + 0.06, y + 0.38)], width=2.6)
+    c.polygon([(x - 0.04, y + 0.34), (x - 0.12, y + 0.16), (x - 0.02, y + 0.2), (x + 0.14, y + 0.32), (x + 0.4, y + 0.52),
+               (x + 0.36, y + 0.68), (x + 0.2, y + 0.64), (x + 0.04, y + 0.5)], fill=tint("dna", 0.25), width=0.9)
+    c.circle((x + 0.49, y + 0.69), 0.075, fill=SKIN, width=0.9)
+    c.polygon([(x + 0.37, y + 0.74), (x + 0.62, y + 0.72), (x + 0.57, y + 0.8), (x + 0.53, y + 0.91), (x + 0.42, y + 0.92), (x + 0.42, y + 0.8)],
+              fill=tint("ink", 0.15), width=0.8)
+    c.path([(x + 0.34, y + 0.55), (x + 0.42, y + 0.34), (x + 0.52, y + 0.2)], color=tint("dna", 0.25), width=3.0)
+    c.segment((x + 0.52, y + 0.2), (x + 0.62, y + 0.02), width=1.6)
+
+
+@figure("f2-13-opening-plate", size=(w(1), 2.9),
         alt="Two scenes joined by a wide double-headed arrow. On the left, a shallow salt lake in the Egyptian"
             " desert, with a white crust of soda along its shore and palm trees behind. A chemist in early"
             " nineteenth-century dress stoops to scrape the crust. On the right, a laboratory flask in which the same"
@@ -18,30 +38,25 @@ def palm(c, x, y, s=0.5):
             " under the arrow reads the same reaction runs both ways, and which way depends on how much of each"
             " substance is present.")
 def opening_plate(c):
-    # left scene: the soda lake
-    palm(c, 0.7, 2.0, 0.6)
-    palm(c, 1.5, 2.1, 0.5)
-    c.region([(0.3, 1.0), (4.2, 1.0), (4.2, 1.5), (0.3, 1.5)], color="muted", k=0.3)   # the lake
-    c.path([(0.3, 1.5), (4.2, 1.5)], color="ink", width=0.7)
-    # the white soda crust along the shore
-    for x0 in (0.5, 1.1, 1.7, 2.3, 2.9, 3.5):
-        c.rounded_rect(x0, 1.5, x0 + 0.4, 1.68, 0.05, color="muted", width=0.5, fill="white")
-    c.text((2.2, 0.75), "a natron lake", pos="center", size="footnotesize", color="mutedtext")
-    # the stooping chemist
-    cx = 3.9
-    c.circle((cx, 2.3), 0.12, color="ink", width=0.8)       # head
-    c.path([(cx, 2.18), (cx + 0.2, 1.85)], color="ink", width=0.8)   # bent back
-    c.path([(cx + 0.2, 1.85), (cx + 0.4, 1.7)], color="ink", width=0.8)  # arm to crust
-    c.path([(cx + 0.2, 1.85), (cx + 0.1, 1.5)], color="ink", width=0.8)  # leg
-    # the wide two-way arrow
-    c.arrow((4.6, 2.0), (6.4, 2.0), color="ink", width=1.2, both=True)
-    # right scene: the flask running the other way
-    flask(c, 8.4, 1.5, s=1.0)
-    c.region([(7.88, 1.6), (8.92, 1.6), (8.8, 1.95), (8.0, 1.95)], color="accent", k=0.3)
-    c.text((8.4, 3.0), "in the flask", pos="center", size="footnotesize", color="ink")
-    c.text((8.4, 0.95), "limestone + salt in", pos="center", size="footnotesize", color="mutedtext")
-    c.text((8.4, 0.65), "soda + a calcium salt out", pos="center", size="footnotesize", color="mutedtext")
-    # the caption under the arrow
-    c.text((5.5, 1.3), "the same reaction runs both ways", pos="center", size="footnotesize", color="ink")
-    c.text((5.5, 1.05), "which way depends on how much", pos="center", size="footnotesize", color="mutedtext")
-    c.text((5.5, 0.82), "of each substance is present", pos="center", size="footnotesize", color="mutedtext")
+    # the sand, the lake and the crust along its shore
+    c.polygon([(0, 0), (2.5, 0), (2.5, 0.95), (1.9, 1.0), (1.2, 0.93), (0.5, 1.0), (0, 0.95)], fill="#f1e2c0", color=None)
+    c.path([(0, 0.95), (0.5, 1.0), (1.2, 0.93), (1.9, 1.0), (2.5, 0.95)], color="muted", width=0.8)
+    shore = [(0, 0.78), (0.45, 0.76), (0.95, 0.66), (1.3, 0.46), (1.75, 0.3), (2.5, 0.22)]
+    c.polygon([(0, 0.05)] + shore + [(2.5, 0.05)], fill=tint("water", 0.45), color=None)
+    crust = [(a, b + 0.045 + 0.02 * (-1) ** i) for i, (a, b) in enumerate(shore)]
+    c.polygon(crust + [(a, b - 0.035) for a, b in shore[::-1]], fill="white", color="muted", width=0.8)
+    palm(c, 0.3, 0.92, 0.62)
+    palm(c, 0.85, 0.9, 0.5)
+    chemist(c, 0.98, 0.6)
+    c.text((1.25, 1.95), "a salt lake in Egypt", pos="above")
+    c.text((1.72, 0.5), "soda crust", pos="right")
+    lines(c, (1.25, -0.04), r"limestone + salt\\give soda", pos="below", gap=0)
+    # the same reaction the other way in the laboratory
+    c.arrow((2.62, 0.75), (3.5, 0.75), color="accent", width=2.6, both=True)
+    flask(c, 4.35, 0.5, 0.42)
+    c.text((4.35, 1.95), "a laboratory flask", pos="above")
+    lines(c, (4.35, 1.55), r"soda +\\a calcium salt", pos="above", gap=0)
+    c.arrow((4.35, 1.5), (4.35, 1.2), width=1.2)
+    lines(c, (4.35, -0.04), r"limestone + salt\\come out", pos="below", gap=0)
+    lines(c, (2.6, -0.48), r"the same reaction runs both ways, and which way\\depends on how much of each substance is present",
+          pos="below", gap=0, color="accent")

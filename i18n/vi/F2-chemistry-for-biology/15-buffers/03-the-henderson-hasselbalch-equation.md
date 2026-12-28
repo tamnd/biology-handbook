@@ -32,7 +32,7 @@ $$ \mathrm{pH} = \mathrm{p}K_\mathrm{a} + \log_{10}\frac{[\mathrm{A^-}]}{[\mathr
 - Khi base gấp mười lần acid, tỉ lệ là 10 và logarit của nó là 1. Nên $\mathrm{pH} = \mathrm{p}K_\mathrm{a} + 1$, base hơn một bậc.
 - Khi acid gấp mười lần base, tỉ lệ là một phần mười và logarit của nó là trừ 1. Nên $\mathrm{pH} = \mathrm{p}K_\mathrm{a} - 1$, acid hơn một bậc.
 
-::: figure fig:f2-15-henderson-hasselbalch {fig=f2-15-henderson-hasselbalch width=0.85 alt="Một thang pH thẳng đứng với điểm pKa đánh dấu ở giữa. Ba hỗn hợp vẽ bên cạnh nó. Ở giữa, nơi base bằng acid theo tỉ lệ một trên một, pH bằng pKa. Lên một bậc, nơi base gấp mười lần acid theo tỉ lệ mười trên một, pH là pKa cộng một. Xuống một bậc, nơi acid gấp mười lần base theo tỉ lệ một trên mười, pH là pKa trừ một. Một đường cong nối tỉ lệ với pH, phẳng và thoai thoải gần giữa."}
+::: figure fig:f2-15-henderson-hasselbalch {fig=f2-15-henderson-hasselbalch width=0.85 alt="Một đồ thị với thang pH thẳng đứng, điểm pKa đánh dấu ở giữa, và tỉ phần là base dọc đáy. Ba hỗn hợp vẽ bên cạnh nó. Ở giữa, nơi base bằng acid theo tỉ lệ một trên một, pH bằng pKa. Lên một bậc, nơi base gấp mười lần acid theo tỉ lệ mười trên một, pH là pKa cộng một. Xuống một bậc, nơi acid gấp mười lần base theo tỉ lệ một trên mười, pH là pKa trừ một. Một đường cong nối tỉ phần với pH, thoai thoải gần giữa và dốc ở hai đầu."}
 Phương trình Henderson-Hasselbalch đọc trên một thang. Khi hai đối tác bằng nhau, pH bằng pKa của acid. Một lượng base gấp mười lần nâng pH lên một bậc; một lượng acid gấp mười lần hạ nó xuống một bậc. Vì pH đi theo logarit của tỉ lệ, một thay đổi lớn trong tỉ lệ chỉ cho một thay đổi nhỏ trong pH. Chính sự thoai thoải đó làm cho một dung dịch đệm ổn định.
 :::
 

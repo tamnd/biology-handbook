@@ -1,5 +1,7 @@
 # F2, Chương 15, fig:bicarbonate-buffer. Hệ đệm bicarbonate của máu.
-"a ratio of 20 to 1": "một tỉ lệ 20 trên 1"
-"the lungs set the acid partner": "phổi đặt đối tác acid"
-"fast breathing, less CO2": "thở nhanh, ít CO2 hơn"
-"slow breathing, more CO2": "thở chậm, nhiều CO2 hơn"
+'the base': 'base'
+'the acid': 'acid'
+'a ratio of\\20 to 1': 'tỉ lệ\\20 trên 1'
+'fast breathing,\\less CO$_2$:\\the pH rises': 'thở nhanh,\\ít CO$_2$ hơn:\\pH tăng'
+'slow breathing,\\more CO$_2$:\\the pH falls': 'thở chậm,\\nhiều CO$_2$ hơn:\\pH giảm'
+'the lungs set the acid partner': 'phổi đặt ra đối tác acid'

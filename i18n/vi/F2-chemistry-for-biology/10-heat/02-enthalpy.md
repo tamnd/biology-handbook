@@ -1,7 +1,7 @@
 ---
 title: Enthalpy
 source: content/F2-chemistry-for-biology/10-heat/02-enthalpy.md
-source_hash: fd521f71
+source_hash: 34a2ee8b
 translator: agent:f2-ch10
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $$ \Delta H = H_\mathrm{products} - H_\mathrm{reactants}. $$
 
 Dấu theo quy ước của @sec:heat-that-flows. Một phản ứng toả nhiệt, vốn trao nhiệt ra, có $\Delta H$ âm: kho của hệ đã giảm. Một phản ứng thu nhiệt có $\Delta H$ dương. Bạn có thể hình dung điều này trên một giản đồ enthalpy, với năng lượng chạy lên theo trang giấy và chất phản ứng cùng sản phẩm được vẽ thành hai mức. @fig:f2-10-enthalpy-diagram cho thấy trường hợp toả nhiệt.
 
-::: figure fig:f2-10-enthalpy-diagram {fig=f2-10-enthalpy-diagram width=0.8 alt="Một giản đồ enthalpy với năng lượng chạy lên theo trang giấy. Một mức cao ở bên trái được đánh dấu chất phản ứng. Một mức thấp ở bên phải được đánh dấu sản phẩm. Một mũi tên hướng xuống nối hai mức và được ghi nhãn biến thiên enthalpy delta H, âm, nhiệt toả ra. Một ghi chú nói vì các sản phẩm nằm thấp hơn, phản ứng là toả nhiệt. Một mức gạch đứt mờ còn cao hơn nữa được đánh dấu chất phản ứng cho một phản ứng thu nhiệt, với một mũi tên nhỏ hướng lên, để cho thấy trường hợp kia."}
+::: figure fig:f2-10-enthalpy-diagram {fig=f2-10-enthalpy-diagram width=0.8 alt="Một giản đồ enthalpy với năng lượng chạy lên theo trang giấy. Một mức cao ở bên trái được đánh dấu chất phản ứng. Một mức thấp ở bên phải được đánh dấu sản phẩm. Một mũi tên hướng xuống nối hai mức và được ghi nhãn biến thiên enthalpy delta H, âm, nhiệt toả ra. Một ghi chú nói vì các sản phẩm nằm thấp hơn, phản ứng là toả nhiệt. Một mức gạch đứt mờ còn cao hơn nữa được đánh dấu sản phẩm của một phản ứng thu nhiệt, với một mũi tên nhỏ hướng lên, để cho thấy trường hợp kia."}
 Một giản đồ enthalpy cho một phản ứng toả nhiệt. Các chất phản ứng nằm cao và các sản phẩm nằm thấp. Khoảng tụt từ bên này sang bên kia là biến thiên enthalpy $\Delta H$, đếm là âm vì các sản phẩm giữ ít năng lượng hơn. Phần năng lượng mất đi ấy rời hệ dưới dạng nhiệt. Với một phản ứng thu nhiệt thì các sản phẩm sẽ nằm cao hơn các chất phản ứng, và $\Delta H$ sẽ dương.
 :::
 
@@ -44,7 +44,7 @@ $$ \Delta H \approx \qty{2648}{kJ/mol} - \qty{3450}{kJ/mol} = \qty{-802}{kJ/mol}
 Đáp số là âm, nên cháy methane là toả nhiệt, như một ngọn lửa bếp rõ ràng là vậy. Năng lượng trả lại từ việc tạo các liên kết mạnh của carbon dioxide và nước nhiều hơn năng lượng đã tốn để phá các liên kết của methane và oxygen. Năng lượng không tới từ việc phá các liên kết của methane. Nó tới từ việc tạo các liên kết mới, mạnh hơn. @fig:f2-10-bond-to-enthalpy vẽ hai bước thành một đoạn leo lên và một đoạn rơi dài hơn.
 :::
 
-::: figure fig:f2-10-bond-to-enthalpy {fig=f2-10-bond-to-enthalpy width=0.9 alt="Một giản đồ năng lượng với ba mức cho sự cháy methane. Mức thấp nhất bên trái là các chất phản ứng, methane và oxygen. Một mũi tên hướng lên leo tới một mức giữa cao, các nguyên tử tự do, ghi nhãn phá hết mọi liên kết, tốn 2648 kilôjun trên mol. Một mũi tên hướng xuống dài hơn rơi từ mức cao tới một mức thấp bên phải, các sản phẩm carbon dioxide và nước, ghi nhãn tạo hết mọi liên kết, trả lại 3450 kilôjun trên mol. Các sản phẩm kết thúc thấp hơn các chất phản ứng 802 kilôjun trên mol, được đánh dấu là biến thiên enthalpy delta H."}
+::: figure fig:f2-10-bond-to-enthalpy {fig=f2-10-bond-to-enthalpy width=0.9 alt="Một giản đồ năng lượng với ba mức cho sự cháy methane. Mức ở bên trái là các chất phản ứng, methane và oxygen. Một mũi tên hướng lên leo tới một mức giữa cao, các nguyên tử tự do, ghi nhãn phá hết mọi liên kết, tốn 2648 kilôjun trên mol. Một mũi tên hướng xuống dài hơn rơi từ mức cao tới một mức thấp bên phải, các sản phẩm carbon dioxide và nước, ghi nhãn tạo hết mọi liên kết, trả lại 3450 kilôjun trên mol. Các sản phẩm kết thúc thấp hơn các chất phản ứng 802 kilôjun trên mol, được đánh dấu là biến thiên enthalpy delta H."}
 Cháy methane như một đoạn leo lên và một đoạn rơi. Trước hết mọi liên kết của chất phản ứng bị phá, việc này nâng các nguyên tử lên một mức cao và tốn \qty{2648}{kJ/mol}. Rồi các liên kết của sản phẩm hình thành, một đoạn rơi dài hơn trả lại \qty{3450}{kJ/mol}. Đoạn rơi thắng đoạn leo, nên các sản phẩm kết thúc thấp hơn điểm xuất phát \qty{802}{kJ/mol}. Khoảng tụt ấy là biến thiên enthalpy.
 :::
 

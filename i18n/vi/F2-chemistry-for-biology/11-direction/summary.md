@@ -15,7 +15,7 @@ reviewed_by: ""
 
 @fig:f2-11-summary đặt phép đếm các cách sắp xếp, năng lượng tự do và phản ứng ghép lên một bức tranh.
 
-::: figure fig:f2-11-summary {fig=f2-11-summary width=0.95 alt="Ba khung. Khung bên trái, entropy, cho thấy một cái hộp chia đôi với các chấm trải khắp cả hai nửa và hệ thức S bằng k log W. Khung giữa, năng lượng tự do, cho thấy một mũi tên đi xuống ghi delta G bằng delta H trừ T delta S, âm, tự chạy. Khung bên phải, ghép cặp, cho thấy một mũi tên đi lên ngắn và một mũi tên đi xuống dài hơn nối vào thành một mũi tên đi xuống ròng duy nhất, ghi ATP trả giá cho bước lên dốc."}
+::: figure fig:f2-11-summary {fig=f2-11-summary width=0.95 alt="Ba khung. Khung bên trái, entropy, cho thấy một cái hộp chia đôi với các chấm trải khắp cả hai nửa và hệ thức S bằng k ln W. Khung giữa, năng lượng tự do, cho thấy một mũi tên đi xuống ghi delta G bằng delta H trừ T delta S, âm, tự chạy. Khung bên phải, ghép cặp, cho thấy một mũi tên đi lên ngắn và một mũi tên đi xuống dài hơn nối vào thành một mũi tên đi xuống ròng duy nhất, ghi ATP trả giá cho bước lên dốc."}
 Chương này trong một bức tranh. Entropy đếm các cách sắp xếp của một trạng thái. Biến thiên năng lượng tự do gộp nhiệt và entropy, và dấu của nó cho biết chiều hướng. Một tế bào ghép một bước lên dốc vào sự phân huỷ xuống dốc của ATP sao cho cặp đôi tự chạy.
 :::
 

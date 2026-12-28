@@ -11,7 +11,7 @@ title: Summary
 
 @fig:f2-11-summary puts the count of arrangements, the free energy and the coupled reaction on one picture.
 
-::: figure fig:f2-11-summary {fig=f2-11-summary width=0.95 alt="Three panels. The left panel, entropy, shows a box split in two with dots spread across both halves and the relation S equals k log W. The middle panel, free energy, shows a downward arrow marked delta G equals delta H minus T delta S, negative, runs by itself. The right panel, coupling, shows a short upward arrow and a longer downward arrow joining into a single net downward arrow, marked ATP pays for the uphill step."}
+::: figure fig:f2-11-summary {fig=f2-11-summary width=0.95 alt="Three panels. The left panel, entropy, shows a box split in two with dots spread across both halves and the relation S equals k ln W. The middle panel, free energy, shows a downward arrow marked delta G equals delta H minus T delta S, negative, runs by itself. The right panel, coupling, shows a short upward arrow and a longer downward arrow joining into a single net downward arrow, marked ATP pays for the uphill step."}
 The chapter in one picture. Entropy counts the arrangements of a state. The free energy change joins heat and entropy, and its sign gives the direction. A cell couples an uphill step to the downhill breakdown of ATP so that the pair runs by itself.
 :::
 

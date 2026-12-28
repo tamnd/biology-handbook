@@ -2,28 +2,33 @@
 
 import math
 
-from _f2_13 import CODE, w  # noqa: F401
+from _f2_13 import CODE, w
+from _f2_kit import frame
 from bhb.figlib import figure
 
-K = 1.1
-EQ = 0.5
-AMP = 0.5
-TM = 3.0
-TMAX = 5.2
+LEVEL, MEET, FAST = 0.85, 2.0, 2.3          # the common rate, the moment of equilibrium, and how fast it comes
 
 
-@figure("f2-13-two-rates", size=(w(0.8), 2.7), aspect="auto",
+def part(x):
+    """The part of the way that is left at x: 1 at the start and 0 at the meeting point."""
+    end = math.exp(-FAST * MEET)
+    return (math.exp(-FAST * x) - end) / (1 - end)
+
+
+@figure("f2-13-two-rates", size=(w(0.8), 2.6),
         alt="A graph with time along the bottom and rate up the side. One curve, the forward rate, starts high on"
             " the left and falls. A second curve, the reverse rate, starts at zero and rises. The two curves meet"
             " partway across and then run together as one flat line. A vertical dotted line marks where they meet,"
             " labelled equilibrium reached. To the right of it a note reads both rates equal, and constant.")
 def two_rates(c):
-    c.axes(0, TMAX, 0, 1.15, xlabel=r"\text{time}", ylabel=r"\text{rate}", xticks=(), yticks=())
-    c.function(lambda t: EQ + AMP * math.exp(-K * t), 0, TM, n=120, color="accent", width=1.4)
-    c.function(lambda t: EQ - AMP * math.exp(-K * t), 0, TM, n=120, color="ink", width=1.4)
-    c.segment((TM, EQ), (TMAX, EQ), color="accent", width=1.4)
-    c.label((0.1, EQ + AMP), r"\text{forward rate}", pos="right", size="footnotesize", color="accent")
-    c.label((0.1, 0.03), r"\text{reverse rate}", pos="right", size="footnotesize", color="ink")
-    c.segment((TM, 0), (TM, EQ), color="muted", width=0.6, dash="dotted")
-    c.text((TM, -0.06), "equilibrium reached", pos="below", size="footnotesize", color="mutedtext")
-    c.text((TMAX - 0.1, EQ + 0.16), "both rates equal, and constant", pos="left", size="footnotesize", color="ink")
+    frame(c, 3.9, 1.95, "time", "rate")
+    xs = [MEET * i / 60 for i in range(61)]
+    c.path([(x, LEVEL + 0.85 * part(x)) for x in xs] + [(3.75, LEVEL)], color="accent", width=1.5)
+    c.path([(x, LEVEL - LEVEL * part(x)) for x in xs], width=1.5)
+    c.path([(MEET, 0), (MEET, 1.55)], color="muted", width=0.9, dash="dotted")
+    c.point((MEET, LEVEL), color="ink", r=2.2)
+    c.text((MEET, 1.57), "equilibrium reached", pos="above")
+    c.text((0.42, 1.24), "forward rate", pos="right", color="accent")
+    c.text((0.42, 0.42), "reverse rate", pos="right")
+    c.text((2.95, LEVEL - 0.05), "both rates equal,", pos="below")
+    c.text((2.95, LEVEL - 0.22), "and constant", pos="below")

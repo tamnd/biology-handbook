@@ -1,7 +1,8 @@
 # F2, Chương 12, fig:energy-barrier. Đường năng lượng của một phản ứng.
-"energy": "năng lượng"
-"course of the reaction": "tiến trình của phản ứng"
-"reactants": "chất phản ứng"
-"products": "sản phẩm"
-"transition state": "trạng thái chuyển tiếp"
-"barrier sets the speed, drop sets the direction": "rào định ra tốc độ, đoạn sụt định ra chiều"
+'energy': 'năng lượng'
+'course of the reaction': 'tiến trình của phản ứng'
+'reactants': 'chất phản ứng'
+'products': 'sản phẩm'
+'transition state': 'trạng thái chuyển tiếp'
+'activation\\energy $E_\mathrm{a}$': 'năng lượng\\hoạt hoá $E_\mathrm{a}$'
+'the barrier sets the speed;\\the drop sets the direction': 'rào định ra tốc độ;\\đoạn sụt định ra chiều'

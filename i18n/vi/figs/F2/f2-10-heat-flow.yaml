@@ -1,0 +1,6 @@
+# F2, Chương 10, fig:heat-flow. Nhiệt băng qua đường ranh theo mỗi chiều.
+'system': 'hệ'
+'surroundings: warmer': 'môi trường: ấm hơn'
+'surroundings: cooler': 'môi trường: mát hơn'
+'exothermic\\the system loses energy,\\heat is negative': 'toả nhiệt\\hệ mất năng lượng,\\nhiệt là âm'
+'endothermic\\the system gains energy,\\heat is positive': 'thu nhiệt\\hệ nhận năng lượng,\\nhiệt là dương'

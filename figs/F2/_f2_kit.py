@@ -41,6 +41,16 @@ def lines(c, p, words, pos="center", align="center", size="small", **kw):
     c.text(p, words, pos=pos, size=f"{size},align={align}", box=(wide, high), **kw)
 
 
+def frame(c, wide, high, xlabel=None, ylabel=None):
+    """The two axes of a graph from (0, 0), with the words under and above them."""
+    c.arrow((0, 0), (wide, 0), width=0.9)
+    c.arrow((0, 0), (0, high), width=0.9)
+    if ylabel:
+        c.text((0, high + 0.03), ylabel, pos="above")
+    if xlabel:
+        c.text((wide / 2, -0.24), xlabel, pos="below")
+
+
 def chapter_map(c, stops, width=5.1, r=0.36, last="accent", gap=0.09):
     """The stops of a chapter in one row, in inches: a round picture for each, an arrow to the next one, and the title
     under it. A stop is (title, icon); icon(part, colour) draws in the square from -1 to 1. The last stop is in the

@@ -1,7 +1,9 @@
 # F2, Chương 12, fig:catalyst-path. Cùng một phản ứng có và không có chất xúc tác.
-"energy": "năng lượng"
-"reactants": "chất phản ứng"
-"products": "sản phẩm"
-"without a catalyst": "không có chất xúc tác"
-"with a catalyst": "có chất xúc tác"
-"same start and end, so the same enthalpy change": "cùng đầu và cuối, nên cùng biến thiên enthalpy"
+'energy': 'năng lượng'
+'reactants': 'chất phản ứng'
+'products': 'sản phẩm'
+'without a catalyst': 'không có chất xúc tác'
+'with a catalyst': 'có chất xúc tác'
+'large\\$E_\mathrm{a}$': '$E_\mathrm{a}$\\lớn'
+'small $E_\mathrm{a}$': '$E_\mathrm{a}$ nhỏ'
+'same start and same end,\\so the same $\Delta H$': 'cùng đầu và cùng cuối,\\nên cùng $\Delta H$'

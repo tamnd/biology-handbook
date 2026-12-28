@@ -6,7 +6,7 @@ translator: agent:f2-ch15
 reviewed_by: ""
 ---
 
-::: figure fig:f2-15-opening-plate {fig=f2-15-opening-plate width=1 alt="Hai cái cốc cao đặt cạnh nhau, mỗi cái có một ống nhỏ giọt acid phía trên và một mặt đồng hồ pH bên cạnh. Cốc bên trái đựng nước thường; vài giọt acid làm kim của nó rơi sầm từ giữa, gần pH 7, gần tới đáy, gần pH 2. Cốc bên phải đựng một dung dịch đệm; cùng vài giọt acid đó chỉ nhích kim của nó một chút, và nó giữ gần pH 7. Một dòng chữ ghi cùng vài giọt acid, hai kết quả rất khác nhau. Bên dưới, một hình nhỏ vẽ một giọt máu với con số pH 7,4 in trên đó."}
+::: figure fig:f2-15-opening-plate {fig=f2-15-opening-plate width=1 alt="Hai cái cốc cao đặt cạnh nhau, mỗi cái có một ống nhỏ giọt acid phía trên và một thang pH thẳng đứng có kim chỉ ở bên cạnh. Cốc bên trái đựng nước thường; vài giọt acid làm kim của nó rơi sầm từ giữa, gần pH 7, gần tới đáy, gần pH 2. Cốc bên phải đựng một dung dịch đệm; cùng vài giọt acid đó chỉ nhích kim của nó một chút, và nó giữ gần pH 7. Một dòng chữ ghi cùng vài giọt acid, hai kết quả rất khác nhau. Ở ngoài cùng bên phải, một hình vẽ một giọt máu với con số pH 7,4 in trên đó."}
 Trái: vài giọt acid mạnh rơi vào nước thường, và độ acid của nó nhảy từ gần trung tính tới gần độ acid của nước chanh. Phải: cùng vài giọt đó rơi vào một dung dịch đệm, và độ acid hầu như không nhúc nhích. Máu của bạn là một dung dịch đệm kiểu này. Nó giữ gần pH 7,4 suốt ngày, qua mỗi acid mà các tế bào của bạn đổ vào nó [@henderson1908].
 :::
 
@@ -43,7 +43,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu trả lời kh
 
 Đường đi qua chương ở @fig:f2-15-chapter-map. Nó bắt đầu với dung dịch đệm là gì và cho thấy cách cặp đối tác giữ pH. Rồi nó đặt một con số lên điều này bằng phương trình Henderson-Hasselbalch, hỏi một dung dịch đệm có thể nhận bao nhiêu và trong dải nào, và kết thúc trong máu. Hãy đọc theo thứ tự: mỗi mục dùng mục trước.
 
-::: figure fig:f2-15-chapter-map {fig=f2-15-chapter-map width=1 alt="Một con đường có năm trạm, từ trái sang phải. Dung dịch đệm là gì, một cái cốc với một acid yếu và base liên hợp của nó vẽ thành hai loại hạt. Cặp đối tác giữ phòng tuyến thế nào, một mũi tên acid thêm vào gặp một đối tác. Phương trình Henderson-Hasselbalch, dòng pH bằng pKa cộng log của một tỉ lệ. Dung lượng đệm và dải hữu ích, một đường cong có đỉnh phẳng và một dải được đánh dấu. Các hệ đệm của cơ thể, một tế bào hồng cầu giữa một lá phổi và một bắp cơ. Trạm cuối được vẽ to hơn một chút."}
+::: figure fig:f2-15-chapter-map {fig=f2-15-chapter-map width=1 alt="Một con đường có năm trạm, từ trái sang phải. Dung dịch đệm là gì, một cái cốc với một acid yếu và base liên hợp của nó vẽ thành hai loại hạt. Cặp đối tác giữ phòng tuyến thế nào, một mũi tên acid thêm vào gặp một đối tác. Phương trình Henderson-Hasselbalch, dòng pH bằng pKa cộng log của một tỉ lệ. Dung lượng đệm và dải hữu ích, một đường cong có đỉnh tròn và một dải được đánh dấu. Các hệ đệm của cơ thể, một tế bào hồng cầu giữa một lá phổi và một bắp cơ. Trạm cuối được vẽ có màu."}
 Năm trạm. Đầu tiên, dung dịch đệm là gì: một acid yếu và base liên hợp của nó cùng nhau. Rồi cách cặp đó thấm lấy acid hay base được thêm vào. Rồi phương trình Henderson-Hasselbalch, đặt một pH lên hỗn hợp. Rồi dung lượng đệm, một dung dịch đệm có thể nhận bao nhiêu và trong dải pH nào. Cuối cùng, các hệ đệm của cơ thể, trên hết là hệ đệm bicarbonate của máu và mối liên hệ của nó với hơi thở của bạn.
 :::
 

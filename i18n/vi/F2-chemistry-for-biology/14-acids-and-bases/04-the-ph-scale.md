@@ -14,7 +14,7 @@ pH là logarithm âm, cơ số mười, của nồng độ ion hydrogen tính b�
 $$ \mathrm{pH} = -\log_{10}[\mathrm{H^+}]. $$
 Logarithm trả lời một câu hỏi: mười luỹ thừa mấy cho ra con số này? Một nồng độ ion hydrogen bằng $10^{-2}$ cho một pH là 2. Một nồng độ $10^{-7}$ cho một pH là 7. Chuỗi số không vụng về trở thành một số nguyên nhỏ. @fig:f2-14-ph-scale đặt các dung dịch thường gặp lên thang đo.
 
-::: figure fig:f2-14-ph-scale {fig=f2-14-ph-scale width=1.0 alt="Một thang pH nằm ngang chạy từ 0 bên trái đến 14 bên phải, với mỗi số nguyên được đánh dấu. Đầu trái ghi nhãn acid và đầu phải base, với trung hoà đánh dấu ở 7 chính giữa. Các dung dịch thường gặp nằm ở pH của chúng: acid dạ dày gần 2, nước chanh gần 2, giấm gần 3, cà phê đen gần 5, nước tinh khiết ở 7, máu ở 7.4, dung dịch baking soda gần 9, và ammonia gia dụng gần 11. Dưới thang đo một chú thích viết mỗi bước một đơn vị pH là một thay đổi mười lần ở ion hydrogen."}
+::: figure fig:f2-14-ph-scale {fig=f2-14-ph-scale width=1.0 alt="Một thang pH nằm ngang chạy từ 0 bên trái đến 14 bên phải, với mỗi số nguyên được đánh dấu. Đầu trái ghi nhãn acid và đầu phải base, với trung hoà đánh dấu ở 7 chính giữa. Các dung dịch thường gặp nằm ở pH của chúng: acid dạ dày gần 2, nước chanh gần 2, giấm gần 3, cà phê đen gần 5, nước tinh khiết ở 7, máu ở 7,4, dung dịch baking soda gần 9, và ammonia gia dụng gần 11. Dưới thang đo một chú thích viết mỗi bước một đơn vị pH là một thay đổi mười lần ở ion hydrogen."}
 Thang pH. pH thấp là acid, pH cao là base, và nước tinh khiết nằm ở 7, điểm trung hoà tìm thấy trong @sec:water-splits-itself. Mỗi bước một đơn vị là một thay đổi mười lần ở nồng độ ion hydrogen.
 :::
 

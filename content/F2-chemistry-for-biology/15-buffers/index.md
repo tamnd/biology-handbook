@@ -2,7 +2,7 @@
 title: Buffers
 ---
 
-::: figure fig:f2-15-opening-plate {fig=f2-15-opening-plate width=1 alt="Two tall glasses side by side, each with a dropper of acid above it and a pH dial beside it. The left glass holds plain water; a few drops of acid send its dial crashing from the middle, near pH 7, almost to the bottom, near pH 2. The right glass holds a buffer; the same few drops of acid move its dial by only a hair, and it stays near pH 7. A label reads the same drops of acid, two very different results. Below, a small drawing of a drop of blood with the number pH 7.4 printed on it."}
+::: figure fig:f2-15-opening-plate {fig=f2-15-opening-plate width=1 alt="Two tall glasses side by side, each with a dropper of acid above it and an upright pH scale with a pointer beside it. The left glass holds plain water; a few drops of acid send its pointer crashing from the middle, near pH 7, almost to the bottom, near pH 2. The right glass holds a buffer; the same few drops of acid move its pointer by only a hair, and it stays near pH 7. A label reads the same drops of acid, two very different results. On the far right, a drawing of a drop of blood with the number pH 7.4 printed on it."}
 Left: a few drops of strong acid fall into plain water, and its acidity jumps from near neutral to near that of lemon juice. Right: the same drops fall into a buffer, and the acidity hardly moves. Your blood is a buffer of this kind. It holds close to pH 7.4 all day, through every acid your cells pour into it [@henderson1908].
 :::
 
@@ -39,7 +39,7 @@ Answer these four questions first. If an answer does not come, read the place na
 
 The way through the chapter is in @fig:f2-15-chapter-map. It starts with what a buffer is and shows how the pair of partners holds the pH. Then it puts a number on this with the Henderson-Hasselbalch equation, asks how much a buffer can take and over what range, and ends in the blood. Read it in order: each section uses the one before.
 
-::: figure fig:f2-15-chapter-map {fig=f2-15-chapter-map width=1 alt="A path with five stops, left to right. What a buffer is, a glass with a weak acid and its conjugate base drawn as two kinds of particle. How the pair holds the line, an arrow of added acid met by one partner. The Henderson-Hasselbalch equation, the line pH equals pKa plus log of a ratio. Buffer capacity and the useful range, a curve with a flat top and a marked band. The buffers of the body, a red blood cell between a lung and a muscle. The last stop is drawn a little larger."}
+::: figure fig:f2-15-chapter-map {fig=f2-15-chapter-map width=1 alt="A path with five stops, left to right. What a buffer is, a glass with a weak acid and its conjugate base drawn as two kinds of particle. How the pair holds the line, an arrow of added acid met by one partner. The Henderson-Hasselbalch equation, the line pH equals pKa plus log of a ratio. Buffer capacity and the useful range, a curve with a rounded top and a marked band. The buffers of the body, a red blood cell between a lung and a muscle. The last stop is drawn in colour."}
 Five stops. First, what a buffer is: a weak acid and its conjugate base together. Then how that pair soaks up added acid or base. Then the Henderson-Hasselbalch equation, which puts a pH on the mixture. Then buffer capacity, how much a buffer can take and over what range of pH. Last, the buffers of the body, above all the bicarbonate buffer of blood and its tie to your breathing.
 :::
 

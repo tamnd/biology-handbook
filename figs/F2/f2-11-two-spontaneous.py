@@ -1,15 +1,30 @@
 """F2, Chapter 11, fig:two-spontaneous. Two spontaneous changes: one gives heat out, one takes heat in."""
 
-from _f2_11 import CODE, heat_wave, w  # noqa: F401
-from bhb.figlib import figure
+import numpy as np
+
+from _f2_11 import CODE, heat_wave, w
+from _f2_kit import lines
+from bhb.figlib import figure, tint
 
 
-def pouch(c, x, y, label):
-    c.rounded_rect(x - 0.7, y - 0.55, x + 0.7, y + 0.55, 0.18, color="ink", width=0.9, fill="light")
-    c.text((x, y), label, pos="center", size="footnotesize", color="ink")
+def pouch(c, x, fill, grain, out):
+    """A pouch with its middle at (x, 0), and heat that leaves it or enters it."""
+    c.rounded_rect(x - 0.48, -0.32, x + 0.48, 0.32, 0.1, width=1.1, fill=fill)
+    for s in (-1, 1):
+        c.path([(x + s * 0.41, -0.26), (x + s * 0.41, 0.26)], color="muted", width=0.7, dash="dashed")
+    rng, done = np.random.default_rng(3), []
+    while len(done) < 32:
+        p = np.array([rng.uniform(-0.34, 0.34), rng.uniform(-0.25, 0.25)])
+        if min((np.hypot(*(p - q)) for q in done), default=1.0) > 0.07:
+            done.append(p)
+            c.circle((x + p[0], p[1]), 0.024, fill=grain, color="ink", width=0.4)
+    for p, q in (((0, 0.38), (0, 0.78)), ((-0.45, 0.36), (-0.75, 0.68)), ((0.45, 0.36), (0.75, 0.68)),
+                 ((-0.54, 0), (-0.98, 0)), ((0.54, 0), (0.98, 0))):
+        a, b = (x + p[0], p[1]), (x + q[0], q[1])
+        heat_wave(c, *((a, b) if out else (b, a)), amp=0.04)
 
 
-@figure("f2-11-two-spontaneous", size=(w(0.9), 3.0), aspect="auto",
+@figure("f2-11-two-spontaneous", size=(w(0.9), 2.7),
         alt="Two panels side by side. The left panel shows a hand warmer, a small pouch of iron powder, with wavy"
             " heat arrows leaving it into the surroundings and a plus sign for heat out, marked iron rusts,"
             " exothermic, and below it the words goes by itself. The right panel shows an instant cold pack, a pouch"
@@ -17,23 +32,12 @@ def pouch(c, x, y, label):
             " taken in, marked salt dissolves, endothermic, and below it the words goes by itself. A line between"
             " the panels asks: both run by themselves, so heat out cannot be the whole reason.")
 def two_spontaneous(c):
-    xl, xr = 2.2, 6.2
-    yp = 1.9
-    # left: hand warmer, heat out
-    pouch(c, xl, yp, "iron\npowder")
-    for ang_x in (-1.0, 0.0, 1.0):
-        heat_wave(c, xl + 0.7 * ang_x * 0.4, yp + 0.6, xl + ang_x, yp + 1.2, color="accent", amp=0.05)
-    c.text((xl, yp + 1.35), "heat out", pos="center", size="footnotesize", color="accent")
-    c.text((xl, yp - 0.8), "iron rusts, exothermic", pos="center", size="footnotesize", color="ink")
-    c.text((xl, yp - 1.1), "goes by itself", pos="center", size="footnotesize", color="mutedtext")
-    # right: cold pack, heat in
-    pouch(c, xr, yp, "salt\nand water")
-    for ang_x in (-1.0, 0.0, 1.0):
-        heat_wave(c, xr + ang_x, yp + 1.2, xr + 0.7 * ang_x * 0.4, yp + 0.6, color="muted", amp=0.05)
-    c.text((xr, yp + 1.35), "heat in", pos="center", size="footnotesize", color="muted")
-    c.text((xr, yp - 0.8), "salt dissolves, endothermic", pos="center", size="footnotesize", color="ink")
-    c.text((xr, yp - 1.1), "goes by itself", pos="center", size="footnotesize", color="mutedtext")
-    # dividing line and question
-    c.segment((4.2, 0.6), (4.2, 3.0), color="light", width=0.8)
-    c.text((4.2, 0.25), "both run by themselves: heat out is not the whole reason", pos="center",
-           size="footnotesize", color="ink")
+    pouch(c, 0, tint("ink", 0.85), tint("energy", 0.3), True)
+    pouch(c, 2.4, tint("water", 0.65), "white", False)
+    c.path([(1.2, -1.0), (1.2, 1.05)], color="muted", width=0.7)
+    for x, top, words in ((0, "heat out", r"a hand warmer:\\iron rusts, exothermic"),
+                          (2.4, "heat in", r"a cold pack:\\salt dissolves, endothermic")):
+        c.text((x, 0.83), top, pos="above", color="energy")
+        lines(c, (x, -0.4), words, pos="below")
+        c.text((x, -0.8), "it goes by itself", pos="below", color="accent")
+    c.text((1.2, -1.16), "both go by themselves, so heat out is not the whole reason", pos="below")

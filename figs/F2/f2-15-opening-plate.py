@@ -1,32 +1,25 @@
 """F2, Chapter 15, fig:opening-plate. The same drops of acid: water crashes, the buffer holds."""
 
-from _f2_15 import CODE, dropper, glass, ph_gauge, w  # noqa: F401
-from bhb.figlib import figure
+from _f2_15 import CODE, drop, dropper, gauge, glass, w
+from bhb.figlib import figure, tint
 
 
-@figure("f2-15-opening-plate", size=(w(1), 3.0), aspect="auto",
+@figure("f2-15-opening-plate", size=(w(1), 2.95),
         alt="Two tall glasses side by side, each with a dropper of acid above it and a pH dial beside it. The left"
             " glass holds plain water; a few drops of acid send its dial crashing from the middle, near pH 7, almost"
             " to the bottom, near pH 2. The right glass holds a buffer; the same few drops of acid move its dial by"
             " only a hair, and it stays near pH 7. A label reads the same drops of acid, two very different results."
             " Below, a small drawing of a drop of blood with the number pH 7.4 printed on it.")
 def opening_plate(c):
-    # left: plain water, the dial crashes
-    glass(c, 2.0, 0.9, fill="muted")
-    dropper(c, 2.0, 3.6, 3.0)
-    g1 = ph_gauge(c, 3.1, 0.9, 2.9, 2.4)
-    c.text((2.0, 0.6), "plain water", pos="below", size="footnotesize", color="ink")
-    c.arrow((3.45, g1(7.0)), (3.45, g1(2.6)), color="accent", width=1.0)
-    # right: the buffer holds
-    glass(c, 6.2, 0.9, fill="accent")
-    dropper(c, 6.2, 3.6, 3.0)
-    ph_gauge(c, 7.3, 0.9, 2.9, 7.0)
-    c.text((6.2, 0.6), "a buffer", pos="below", size="footnotesize", color="ink")
-    # the caption
-    c.text((4.7, 3.3), "the same drops of acid, two very different results", pos="center", size="footnotesize",
-           color="ink")
-    # the drop of blood below
-    c.circle((9.1, 1.5), 0.4, color="ink", width=0.9, fill="accent")
-    c.polygon([(9.1, 2.3), (8.85, 1.6), (9.35, 1.6)], color="ink", width=0.9, fill="accent")
-    c.text((9.1, 1.45), "pH 7.4", pos="center", size="scriptsize", color="ink")
-    c.text((9.1, 0.8), "blood", pos="below", size="footnotesize", color="mutedtext")
+    for x, fill, words, reading in ((0, tint("water", 0.72), "plain water", 2.3), (2.3, tint("plastid", 0.6), "a buffer", 6.85)):
+        glass(c, x, 0, 0.8, 1.35, fill)
+        dropper(c, x, 1.55)
+        c.text((x, -0.05), words, pos="below")
+        at = gauge(c, x + 0.75, 0, 1.75, 0, 14, (0, 7, 14), reading)
+        c.label((x + 0.81, 1.78), r"\mathrm{pH}", pos="above")
+        if reading < 5:
+            c.arrow((x + 1.16, at(7)), (x + 1.16, at(2.6)), color="accent", width=1.6)
+    c.text((1.45, -0.36), "the same drops of acid, two very different results", pos="below", color="accent")
+    drop(c, 4.15, 0.62, 0.36, "#d9695f")
+    c.label((4.15, 0.55), r"\mathrm{pH}\ 7.4", color="white", pos="center")
+    c.text((4.15, 0.22), "your blood", pos="below")

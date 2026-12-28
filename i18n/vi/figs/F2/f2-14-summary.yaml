@@ -1,9 +1,12 @@
 # F2, Chương 14, fig:summary. Ba ý cốt lõi: một proton đổi tay, thang pH, mạnh so với yếu.
-"acid": "acid"
-"base": "base"
-"a proton changes hands": "một proton đổi tay"
-"ten times the H+": "gấp mười lần H+"
-"the pH scale": "thang pH"
-"strong": "mạnh"
-"weak": "yếu"
-"strong against weak": "mạnh so với yếu"
+'a proton\\changing hands': 'một proton\\đổi tay'
+'acid': 'acid'
+'base': 'base'
+'acid to base': 'từ acid sang base'
+'the pH scale': 'thang pH'
+'one unit': 'một đơn vị'
+'ten times the\\hydrogen ions': 'gấp mười lần\\ion hydrogen'
+'strong\\against weak': 'mạnh\\so với yếu'
+'strong': 'mạnh'
+'weak': 'yếu'
+'how far\\it splits': 'mức độ\\acid tách'

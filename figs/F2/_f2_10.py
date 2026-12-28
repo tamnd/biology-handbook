@@ -19,7 +19,7 @@ def w(frac: float) -> float:
     return round(frac * TEXT_BLOCK - 0.06, 2)
 
 
-def level(c, x0, x1, y, color="ink", width=1.1, dash=None):
+def level(c, x0, x1, y, color="ink", width=1.1, dash="solid"):
     """A horizontal energy level line from x0 to x1 at height y."""
     c.path([(x0, y), (x1, y)], color=color, width=width, dash=dash)
 

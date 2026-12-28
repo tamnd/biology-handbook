@@ -1,12 +1,12 @@
 ---
 title: Nhiệt
 source: content/F2-chemistry-for-biology/10-heat/index.md
-source_hash: 7715f166
+source_hash: 70123ff3
 translator: agent:f2-ch10
 reviewed_by: ""
 ---
 
-::: figure fig:f2-10-opening-plate {fig=f2-10-opening-plate width=1 alt="Hai bức tranh đặt cạnh nhau, nối xuống một hàng nước tan ở dưới. Bên trái, một con chuột lang ngồi trong một cái giỏ đặt bên trong một chiếc thùng kim loại hai lớp nhồi đầy nước đá. Bên phải, một đống than nhỏ cháy trong cùng loại thùng đá đó. Cả hai thùng đều nhỏ nước tan xuống một cái bình đong ở dưới, và cả hai đều thả ra một luồng carbon dioxide ở trên. Hai cái bình chứa lượng nước xấp xỉ nhau, cho thấy con vật và ngọn lửa đã toả ra lượng nhiệt xấp xỉ nhau ứng với cùng lượng carbon dioxide."}
+::: figure fig:f2-10-opening-plate {fig=f2-10-opening-plate width=1 alt="Hai bức tranh đặt cạnh nhau, mỗi bức có một bình nước tan ở dưới. Bên trái, một con chuột lang ngồi trong một cái giỏ đặt bên trong một chiếc thùng kim loại hai lớp nhồi đầy nước đá. Bên phải, một đống than nhỏ cháy trong cùng loại thùng đá đó. Mỗi thùng nhỏ nước tan xuống bình đong của riêng nó, và cả hai đều thả ra một luồng carbon dioxide ở trên. Hai cái bình chứa lượng nước xấp xỉ nhau, cho thấy con vật và ngọn lửa đã toả ra lượng nhiệt xấp xỉ nhau ứng với cùng lượng carbon dioxide."}
 Mùa đông ở Paris, 1783. Lavoisier và Laplace đặt một con chuột lang sống vào một chiếc thùng nhồi đầy nước đá, và đốt than trong một chiếc thùng thứ hai giống hệt nó. Nhiệt của cơ thể con vật và ngọn lửa, mỗi bên đều làm tan nước đá, và nước nhỏ ra được hứng và cân. Ứng với cùng lượng carbon dioxide thở ra hay đốt cháy, hai bên toả ra lượng nhiệt xấp xỉ nhau. Lavoisier nhận ra: một cơ thể sống là một ngọn lửa chậm.
 :::
 
@@ -45,7 +45,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu trả lời ch
 
 Đường đi xuyên chương nằm trong @fig:f2-10-chapter-map. Nó bắt đầu với nhiệt đang di chuyển, đặt tên cho lượng nhiệt đo được của một phản ứng, đo nó, đếm năng lượng trong một hạt lạc, và kết thúc với quy tắc cộng các phản ứng. Hãy đọc theo thứ tự: mỗi mục đều dùng mục trước nó.
 
-::: figure fig:f2-10-chapter-map {fig=f2-10-chapter-map width=1 alt="Một con đường với năm chặng dừng, từ trái sang phải. Nhiệt truyền đi, một mũi tên nhiệt rời một cái hộp đi vào môi trường xung quanh. Enthalpy, một giản đồ năng lượng với chất phản ứng ở trên cao và sản phẩm ở dưới thấp. Đo nhiệt lượng, một nhiệt kế trong một cốc nước. Năng lượng trong một hạt lạc, một hạt lạc cháy dưới một cái lon nước. Tổng của các bước, ba mức năng lượng nối thành một tam giác. Hai chặng cuối được vẽ lớn hơn một chút."}
+::: figure fig:f2-10-chapter-map {fig=f2-10-chapter-map width=1 alt="Một con đường với năm chặng dừng, từ trái sang phải. Nhiệt truyền đi, một mũi tên nhiệt rời một cái hộp đi vào môi trường xung quanh. Enthalpy, một giản đồ năng lượng với chất phản ứng ở trên cao và sản phẩm ở dưới thấp. Đo nhiệt lượng, một nhiệt kế trong một cốc nước. Năng lượng trong một hạt lạc, một hạt lạc cháy dưới một cái lon nước. Tổng của các bước, ba mức năng lượng nối với nhau bằng các mũi tên. Chặng cuối được vẽ có màu."}
 Năm chặng dừng. Đầu tiên, nhiệt chảy giữa một hệ và môi trường xung quanh nó. Rồi cái tên cho lượng nhiệt của một phản ứng, biến thiên enthalpy. Rồi cách đo nó, bằng một nhiệt lượng kế. Rồi câu hỏi chạy xuyên suốt chương: năng lượng trong một hạt lạc. Cuối cùng, định luật Hess, quy tắc cộng các phản ứng từng bước một.
 :::
 

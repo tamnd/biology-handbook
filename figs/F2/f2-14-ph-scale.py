@@ -1,47 +1,36 @@
 """F2, Chapter 14, fig:ph-scale. The pH scale with common solutions and the ten-times step."""
 
-from _f2_14 import CODE, w  # noqa: F401
+from _f2_14 import CODE, acid_colour, w
 from bhb.figlib import figure
 
-LO, HI = 0, 14
-X0, X1 = 0.8, 11.2
-
-SOLUTIONS = [
-    (2, "stomach acid", "below"),
-    (2.4, "lemon juice", "above"),
-    (3, "vinegar", "below"),
-    (5, "black coffee", "above"),
-    (7, "pure water", "below"),
-    (7.4, "blood", "above"),
-    (9, "baking soda", "below"),
-    (11, "ammonia", "above"),
-]
+STEP = 0.345          # inches for one unit of pH
+SOLUTIONS = [(2, 0.95, "right", "stomach acid"), (2.4, 0.75, "right", "lemon juice"), (3, 0.55, "right", "vinegar"),
+             (5, 0.35, "right", "black coffee"), (7, 0.95, "right", "pure water"), (7.4, 0.75, "right", "blood"),
+             (9, 0.55, "right", "baking soda"), (11, 0.35, "right", "household ammonia")]
 
 
-def X(ph):
-    return X0 + (ph - LO) / (HI - LO) * (X1 - X0)
-
-
-@figure("f2-14-ph-scale", size=(w(1.0), 2.6), aspect="auto",
+@figure("f2-14-ph-scale", size=(w(1.0), 2.2),
         alt="A horizontal pH scale running from 0 on the left to 14 on the right, with every whole number marked. The"
             " left end is labelled acidic and the right end basic, with neutral marked at 7 in the middle. Common"
             " solutions sit at their pH: stomach acid near 2, lemon juice near 2, vinegar near 3, black coffee near 5,"
             " pure water at 7, blood at 7.4, baking soda solution near 9, and household ammonia near 11. Below the"
             " scale a note reads each step of one pH unit is a ten times change in hydrogen ions.")
 def ph_scale(c):
-    y = 1.5
-    c.path([(X0, y), (X1, y)], color="ink", width=1.2)
-    for ph in range(0, 15):
-        c.tick((X(ph), y), (0, 1), length=3.0)
-        c.label((X(ph), y), str(ph), pos="below", size="footnotesize", color="mutedtext", tick=True)
-    c.text((X0, y + 0.95), "acidic", pos="center", size="footnotesize", color="accent")
-    c.text((X(7), y + 0.95), "neutral", pos="center", size="footnotesize", color="ink")
-    c.text((X1, y + 0.95), "basic", pos="center", size="footnotesize", color="muted")
-    for ph, name, side in SOLUTIONS:
-        col = "accent" if ph < 7 else ("ink" if ph == 7 else "muted")
-        c.point((X(ph), y), color=col, r=1.7)
-        dy = 0.55 if side == "above" else -0.55
-        c.segment((X(ph), y), (X(ph), y + dy * 0.5), color=col, width=0.6)
-        c.text((X(ph), y + dy), name, pos="center", size="footnotesize", color=col)
-    c.text((X(7), 0.25), "each step of one pH unit is a ten times change in hydrogen ions",
-           pos="center", size="footnotesize", color="mutedtext")
+    for i in range(56):
+        a = i / 4
+        c.polygon([(a * STEP, 0), ((a + 0.27) * STEP, 0), ((a + 0.27) * STEP, 0.16), (a * STEP, 0.16)],
+                  fill=acid_colour(a + 0.125), color=None)
+    c.polygon([(0, 0), (14.02 * STEP, 0), (14.02 * STEP, 0.16), (0, 0.16)], width=1.0)
+    for ph in range(15):
+        c.tick((ph * STEP, 0), (0, 1), length=3.0)
+        c.text((ph * STEP, -0.04), str(ph), pos="below")
+    for ph, high, pos, words in SOLUTIONS:
+        c.segment((ph * STEP, 0.08), (ph * STEP, high), width=0.8)
+        c.point((ph * STEP, 0.08), color="ink", r=2.0)
+        c.text((ph * STEP - 0.02, high - 0.05), words, pos=pos)
+    c.text((7 * STEP, -0.24), "neutral", pos="below", color="accent")
+    c.arrow((5.7 * STEP, -0.33), (1.9 * STEP, -0.33), color="muted", width=1.0)
+    c.arrow((8.3 * STEP, -0.33), (12.3 * STEP, -0.33), color="muted", width=1.0)
+    c.text((1.8 * STEP, -0.33), "acidic", pos="left", color="accent")
+    c.text((12.4 * STEP, -0.33), "basic", pos="right", color="accent")
+    c.text((7 * STEP, -0.55), "each step of one pH unit is a ten times change in hydrogen ions", pos="below")

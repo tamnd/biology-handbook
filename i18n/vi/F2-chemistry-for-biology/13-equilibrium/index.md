@@ -6,7 +6,7 @@ translator: agent:f2-ch13
 reviewed_by: ""
 ---
 
-::: figure fig:f2-13-opening-plate {fig=f2-13-opening-plate width=1 alt="Hai cảnh nối với nhau bằng một mũi tên hai đầu rộng. Bên trái, một hồ muối nông trong sa mạc Ai Cập, với một lớp vỏ soda trắng dọc bờ và những cây cọ phía sau. Một nhà hoá học trong trang phục đầu thế kỉ mười chín cúi xuống cạo lớp vỏ. Bên phải, một bình thí nghiệm trong đó cùng phản ứng ấy chạy theo chiều ngược lại: đá vôi và muối ăn đi vào, còn soda và một muối calcium đi ra. Một nhãn dưới mũi tên viết cùng một phản ứng chạy theo cả hai chiều, và chiều nào là tuỳ vào lượng mỗi chất có mặt."}
+::: figure fig:f2-13-opening-plate {fig=f2-13-opening-plate width=1 alt="Hai cảnh nối với nhau bằng một mũi tên hai đầu rộng. Bên trái, một hồ muối nông trong sa mạc Ai Cập, với một lớp vỏ soda trắng dọc bờ và những cây cọ phía sau. Một nhà hoá học trong trang phục đầu thế kỉ mười chín cúi xuống cạo lớp vỏ. Bên phải, một bình thí nghiệm trong đó cùng phản ứng ấy chạy theo chiều ngược lại: soda và một muối calcium đi vào, còn đá vôi và muối ăn đi ra. Một nhãn dưới mũi tên viết cùng một phản ứng chạy theo cả hai chiều, và chiều nào là tuỳ vào lượng mỗi chất có mặt."}
 Ai Cập, khoảng năm 1799. Trên bờ một hồ muối, Claude Louis Berthollet tìm thấy một lớp vỏ soda giặt trắng, sodium carbonate. Trong phòng thí nghiệm, soda và một muối calcium phản ứng cho ra đá vôi và muối ăn, theo chiều ngược lại. Ở hồ, kho muối khổng lồ đẩy phản ứng chạy ngược. Berthollet thấy rằng một phản ứng không có chiều cố định: chạy chiều nào là tuỳ vào lượng mỗi chất có mặt [@berthollet1803].
 :::
 
@@ -43,7 +43,7 @@ Hãy trả lời bốn câu hỏi này trước. Nếu một câu trả lời kh
 
 Lối đi qua chương nằm trong @fig:f2-13-chapter-map. Nó bắt đầu từ dòng chảy ẩn dưới một hệ ở trạng thái nghỉ, đặt một con số cho sự cân bằng, đọc nước đi kế tiếp từ một hỗn hợp, cho quy tắc về một cú đẩy, và kết thúc trong máu. Hãy đọc theo thứ tự: mỗi mục dùng mục trước nó.
 
-::: figure fig:f2-13-chapter-map {fig=f2-13-chapter-map width=1 alt="Một lối đi với năm chặng, từ trái sang phải. Dường như không có gì thay đổi, một bình với các mũi tên chạy theo cả hai chiều bên trong. Hằng số cân bằng, chữ K ở trên một phân số của các sản phẩm trên các chất phản ứng. Thương số phản ứng, một trục số với Q trên đó và một mũi tên hướng về K. Lời đáp cho một thay đổi, một đòn cân bị một bàn tay làm nghiêng. Cân bằng trong cơ thể, một tế bào hồng cầu nằm giữa một lá phổi và một bắp cơ. Chặng cuối được vẽ to hơn một chút."}
+::: figure fig:f2-13-chapter-map {fig=f2-13-chapter-map width=1 alt="Một lối đi với năm chặng, từ trái sang phải. Dường như không có gì thay đổi, một bình với các mũi tên chạy theo cả hai chiều bên trong. Hằng số cân bằng, chữ K ở trên một phân số của các sản phẩm trên các chất phản ứng. Thương số phản ứng, một trục số với Q trên đó và một mũi tên hướng về K. Lời đáp cho một thay đổi, một đòn cân bị một bàn tay làm nghiêng. Cân bằng trong cơ thể, một tế bào hồng cầu nằm giữa một lá phổi và một bắp cơ. Chặng cuối được vẽ có màu."}
 Năm chặng. Đầu tiên, hai tốc độ bằng nhau ẩn dưới một hệ dường như ở trạng thái nghỉ. Rồi hằng số cân bằng, con số nói phản ứng đi xa đến đâu. Rồi thương số phản ứng, cái đọc nước đi kế tiếp từ hỗn hợp bạn có. Rồi quy tắc Le Chatelier về cách một sự cân bằng đáp lại một cú đẩy. Cuối cùng, hai sự cân bằng giữ bạn sống: oxygen trên haemoglobin, và carbon dioxide trong máu.
 :::
 

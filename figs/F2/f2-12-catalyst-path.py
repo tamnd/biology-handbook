@@ -1,10 +1,13 @@
 """F2, Chapter 12, fig:catalyst-path. The same reaction with and without a catalyst: a lower barrier, same ends."""
 
-from _f2_12 import CODE, barrier, level, w  # noqa: F401
+from _f2_12 import CODE, level, route, w
+from _f2_kit import lines
 from bhb.figlib import figure
 
+START, END, PEAK, LOW, DIP = 0.75, 0.2, 2.1, 1.3, 1.12
 
-@figure("f2-12-catalyst-path", size=(w(0.9), 2.9), aspect="auto",
+
+@figure("f2-12-catalyst-path", size=(w(0.95), 3.0),
         alt="An energy path diagram with two routes from the same reactants on the left to the same products on the"
             " right. The upper route is a single tall hill, marked without a catalyst, with a tall upward arrow for"
             " its large activation energy. The lower route is a smaller hill, marked with a catalyst, with a short"
@@ -13,24 +16,20 @@ from bhb.figlib import figure
             " products level, and a note marks that the start and end, and so the enthalpy change, are the same for"
             " both.")
 def catalyst_path(c):
-    yr, yp = 2.1, 1.3
-    c.arrow((0.55, 0.7), (0.55, 3.6), color="ink", width=0.6)
-    c.text((0.45, 3.6), "energy", pos="left", size="footnotesize", color="ink")
-    # the shared reactant and product flats
-    level(c, 0.9, 1.6, yr)
-    level(c, 4.4, 5.3, yp)
-    c.text((1.25, yr + 0.18), "reactants", pos="center", size="footnotesize", color="ink")
-    c.text((4.85, yp - 0.2), "products", pos="center", size="footnotesize", color="ink")
-    # upper route: one tall hill, no catalyst
-    barrier(c, 1.6, 4.4, yr, yp, 3.3, xpeak=3.0, color="ink", width=1.2)
-    c.text((3.0, 3.5), "without a catalyst", pos="above", size="footnotesize", color="ink")
-    c.arrow((1.45, yr), (1.45, 3.3), color="ink", width=0.8, both=True)
-    c.label((1.35, 0.5 * (yr + 3.3)), r"E_\mathrm{a}", pos="left", size="scriptsize", color="ink")
-    # lower route: a gentle double bump, with a catalyst
-    pts = [(1.6, yr), (2.0, 2.45), (2.5, 2.2), (3.0, 2.5), (3.6, 2.15), (4.0, yp + 0.15), (4.4, yp)]
-    c.spline(pts, color="accent", width=1.3)
-    c.text((2.9, 2.0), "with a catalyst", pos="below", size="footnotesize", color="accent")
-    c.arrow((1.75, yr), (1.75, 2.5), color="accent", width=0.8, both=True)
-    c.label((1.9, 0.5 * (yr + 2.5)), r"E_\mathrm{a}'", pos="right", size="scriptsize", color="accent")
-    c.text((3.1, 0.95), "same start and end, so the same enthalpy change", pos="center", size="footnotesize",
-           color="mutedtext")
+    c.arrow((0, 0), (0, 2.45), width=0.9)
+    c.text((0, 2.48), "energy", pos="above")
+    level(c, 0.15, 1.2, START)
+    level(c, 3.6, 4.85, END)
+    c.text((0.65, START), "reactants", pos="below")
+    c.text((4.25, END), "products", pos="below")
+    route(c, [(1.2, START), (2.35, PEAK), (3.6, END)])
+    route(c, [(1.2, START), (1.8, 1.2), (2.25, DIP), (2.65, LOW), (3.6, END)], color="accent")
+    c.text((2.35, PEAK + 0.02), "without a catalyst", pos="above")
+    c.helper((0.9, PEAK), (2.35, PEAK))
+    c.arrow((0.95, START), (0.95, PEAK - 0.02), width=1.4)
+    lines(c, (0.88, (START + PEAK) / 2), r"large\\$E_\mathrm{a}$", pos="left", align="right")
+    c.helper((1.2, START), (3.0, START))
+    c.arrow((2.65, START), (2.65, LOW - 0.02), color="accent", width=1.4)
+    c.text((2.58, 0.94), r"small $E_\mathrm{a}$", pos="left", color="accent")
+    c.text((2.15, START - 0.03), "with a catalyst", pos="below", color="accent")
+    lines(c, (3.35, 1.6), r"same start and same end,\\so the same $\Delta H$", pos="right", align="left")
