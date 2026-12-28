@@ -85,6 +85,8 @@ symbols:
         meaning: number of males with which a queen mates
       - scope: E1/12-one-species-becomes-two
         meaning: number of matings between partners of the same kind
+      - scope: A1/06-flatworms-and-other-small-lives
+        meaning: use of oxygen by one cubic metre of body in one second
   - latex: '\sigma^2'
     macro: '\sigma^2'
     meaning: the variance of a single measurement
@@ -193,6 +195,9 @@ symbols:
   - latex: 'c'
     meaning: cost of an act for the one who helps
     volume: E1
+    local:
+      - scope: A1/06-flatworms-and-other-small-lives
+        meaning: concentration of oxygen at the skin
 
   - latex: 'b_1'
     macro: 'b_1'
@@ -208,6 +213,11 @@ symbols:
     meaning: isolation index of a mating test
     concept: isolation-index
     volume: E1
+
+  # Animal Diversity (A1), Chapter 6
+  - latex: 'h'
+    meaning: thickness of a flat body
+    volume: A1
 
 #   # Cells and molecules (C1, F2, F5, M1)
 #   - latex: 'c'
@@ -292,6 +302,8 @@ symbols:
         meaning: the number of independent units in a sample
       - scope: E1/12-one-species-becomes-two
         meaning: number of new alleles in one population
+      - scope: A1/03-trees-not-ladders
+        meaning: number of tips of a tree
   # Evolution (E1), Chapter 7
   - latex: 'N'
     meaning: number of gene copies in a population

@@ -834,3 +834,24 @@
   dim: 1
   unit: 1
   home: E1/12-one-species-becomes-two
+
+# A1, Chapter 9, Roundworms and water bears
+
+- symbol: '\gamma'
+  name: surface tension
+  dim: M T^-2
+  unit: N/m
+  home: A1/09-roundworms-and-water-bears
+
+# A1, Chapter 6, Flatworms and other small lives
+
+- symbol: 'h'
+  name: thickness of a flat body
+  dim: L
+  unit: m
+  home: A1/06-flatworms-and-other-small-lives
+- symbol: 'm'
+  name: use of oxygen by one cubic metre of body in one second
+  dim: N L^-3 T^-1
+  unit: mol/(m^3 s)
+  home: A1/06-flatworms-and-other-small-lives

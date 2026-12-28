@@ -1,0 +1,34 @@
+code: A1
+title: Đa dạng động vật
+slug: animal-diversity
+source: content/A1-animal-diversity/volume.yaml
+source_hash: 8d04798b
+translator: agent:a1-setup
+reviewed_by: ""
+description: >-
+  Hầu hết mọi người có thể kể tên một trăm con vật, và gần như tất cả đều có xương sống. Nhưng động vật có xương sống chỉ chiếm khoảng một phần hai mươi số loài động vật đã được đặt tên. Một khu vườn, một cái ao và một vũng nước trên bãi đá chứa phần lớn các kiểu cơ thể lớn. Tập sách này giới thiệu các nhóm động vật đang sống, lớn và nhỏ, mỗi nhóm với một loài thật làm đại diện. Sách bắt đầu với câu hỏi động vật là gì, cách đọc một cơ thể, và cách đọc cái cây nối mọi động vật. Sau đó sách đi qua từng nhóm: bọt biển và sứa lược, sứa, giun dẹp, thân mềm, giun đốt, giun tròn, chân khớp, sao biển, và những con vật có một thanh đỡ ở lưng, trong đó có bạn. Phần cuối nói về các cách sống và về câu hỏi có bao nhiêu loài. Người đọc học cách xếp một con vật lạ vào nhóm của nó với hai lí do, và đánh dấu điều chưa chắc là chưa chắc.
+level: undergraduate
+year: 1
+budget: 460
+prerequisites: [S23]
+math3: []
+physics3: []
+lean_lib: A1
+status: draft
+chapters:
+  - 01-what-counts-as-an-animal
+  - 02-how-to-read-a-body
+  - 03-trees-not-ladders
+  - 04-sponges-and-comb-jellies
+  - 05-jellyfish-corals-and-anemones
+  - 06-flatworms-and-other-small-lives
+  - 07-snails-clams-and-squid
+  - 08-segmented-worms-and-lamp-shells
+  - 09-roundworms-and-water-bears
+  - 10-joint-legged-animals
+  - 11-insects-at-a-glance
+  - 12-starfish-and-acorn-worms
+  - 13-animals-with-a-rod-in-the-back
+  - 14-fishes-to-mammals
+  - 15-ways-to-live
+  - 16-how-many-kinds-are-there

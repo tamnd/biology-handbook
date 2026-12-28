@@ -1,0 +1,17 @@
+{
+  "animals": 10,
+  "bound": 4,
+  "chance_mean": 3.9963799999997263,
+  "chance_share_at_bound": 0.1029,
+  "halving_longest": 4,
+  "halving_mean": 3.4,
+  "orders": 40320,
+  "orders_at_bound": 4060,
+  "runs": 20000,
+  "seed": 20270101,
+  "simulated": true,
+  "table": "animals.csv",
+  "traits": 8,
+  "worst_order_longest": 7,
+  "worst_order_mean": 4.2
+}

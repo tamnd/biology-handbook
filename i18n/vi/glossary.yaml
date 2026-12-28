@@ -4373,3 +4373,186 @@ entries:
     home: E1
     source: school and university textbooks
     note: the share of repeated samples in which the branch comes back
+  # Volume A1, animal diversity
+  - en: animal
+    vi: động vật
+    home: A1
+    source: university textbooks
+  - en: choanoflagellate
+    vi: trùng roi cổ áo
+    home: A1
+    source: university textbooks
+  - en: bilaterian
+    vi: động vật đối xứng hai bên
+    home: A1
+    source: university textbooks
+  - en: sponge
+    vi: bọt biển
+    home: A1
+    source: university textbooks
+    note: ngành Thân lỗ as a phylum; hải miên is also in use
+  - en: collar cell
+    vi: tế bào cổ áo
+    home: A1
+    source: university textbooks
+  - en: comb jelly
+    vi: sứa lược
+    home: A1
+    source: university textbooks
+  - en: stinging cell
+    vi: tế bào gai
+    home: A1
+    source: university textbooks
+    note: tế bào chích is also in use
+  - en: nerve net
+    vi: mạng lưới thần kinh
+    home: A1
+    source: university textbooks
+    note: school books say hệ thần kinh dạng lưới
+  - en: polyp
+    vi: polip
+    home: A1
+    source: university textbooks
+  - en: medusa
+    vi: dạng sứa
+    home: A1
+    source: university textbooks
+  - en: rotifer
+    vi: trùng bánh xe
+    home: A1
+    source: university textbooks
+    note: luân trùng is also in use
+  - en: mantle
+    vi: vạt áo
+    home: A1
+    source: university textbooks
+    note: the fold of a mollusc, not the layer of the Earth; áo is also in use
+  - en: radula
+    vi: lưỡi gai
+    home: A1
+    source: university textbooks
+    note: lưỡi bào is also in use
+  - en: body segment
+    vi: đốt thân
+    home: A1
+    source: university textbooks
+  - en: tardigrade
+    vi: gấu nước
+    home: A1
+    source: university textbooks
+    note: the text of the book also says water bear
+  - en: cryptobiosis
+    vi: tiềm sinh
+    home: A1
+    source: university textbooks
+  - en: echinoderm
+    vi: da gai
+    home: A1
+    source: university textbooks
+    note: ngành Da gai as a phylum
+  - en: water vascular system
+    vi: hệ ống nước
+    home: A1
+    source: university textbooks
+  - en: deuterostome
+    vi: động vật miệng thứ sinh
+    home: A1
+    source: university textbooks
+  - en: chordate
+    vi: động vật có dây sống
+    home: A1
+    source: university textbooks
+    note: ngành Dây sống as a phylum
+  - en: notochord
+    vi: dây sống
+    home: A1
+    source: university textbooks
+  - en: tunicate
+    vi: sống đuôi
+    home: A1
+    source: university textbooks
+    note: hải tiêu for a sea squirt
+  - en: gill slit
+    vi: khe mang
+    home: A1
+    source: university textbooks
+  - en: tetrapod
+    vi: động vật bốn chân
+    home: A1
+    source: university textbooks
+  - en: colonial animal
+    vi: động vật tập đoàn
+    home: A1
+    source: university textbooks
+  - en: described species
+    vi: loài đã được mô tả
+    home: A1
+    source: university textbooks
+  - en: placozoan
+    vi: động vật hình tấm
+    home: A1
+    source: "Giáo trình Động vật không xương sống, chapter Mesozoa and Parazoa (doc.edu.vn)"
+  - en: osculum
+    vi: lỗ thoát nước
+    home: A1
+    source: "Giáo trình Động vật không xương sống, chapter Mesozoa and Parazoa (doc.edu.vn)"
+    note: the large opening of a sponge
+  - en: spicule
+    vi: gai xương
+    home: A1
+    source: "Giáo trình Động vật không xương sống, chapter Mesozoa and Parazoa (doc.edu.vn)"
+    note: of the skeleton of a sponge
+  - en: syncytium
+    vi: hợp bào
+    home: A1
+    source: "Giáo trình Động vật không xương sống, chapter Mesozoa and Parazoa (doc.edu.vn)"
+  - en: comb plate
+    vi: tấm lược
+    home: A1
+    source: "Vietnamese Wikipedia, Sứa lược"
+  - en: sticky cell
+    vi: tế bào dính
+    home: A1
+    source: "Vietnamese Wikipedia, Sứa lược"
+    note: of a comb jelly; books also write colloblast
+  - en: hydra
+    vi: thuỷ tức
+    home: A1
+    source: Sinh học 7, bài 9, as given on hoc247.net
+  - en: sea anemone
+    vi: hải quỳ
+    home: A1
+    source: Sinh học 7, bài 9, as given on hoc247.net
+  - en: coral
+    vi: san hô
+    home: A1
+    source: Sinh học 7, bài 9, as given on hoc247.net
+  - en: jelly layer
+    vi: tầng keo
+    home: A1
+    source: Sinh học 7, bài 9 and 10, as given on hoc247.net and hoc24.vn
+    note: the mesoglea of a cnidarian
+  - en: Portuguese man o' war
+    vi: sứa lửa
+    home: A1
+    source: benhviennhitrunguong.gov.vn, page on jellyfish stings
+    note: also chiến binh Bồ Đào Nha
+  - en: ribbon worm
+    vi: giun vòi
+    home: A1
+    source: "Wikipedia tiếng Việt, Phân loại giới Động vật (Nemertea)"
+    note: giun ruy băng is a second name in the same source
+  - en: gastrotrich
+    vi: giun bụng lông
+    home: A1
+    source: "Wikipedia tiếng Việt, Phân loại giới Động vật (Gastrotricha)"
+  - en: mantle cavity
+    vi: xoang áo
+    home: A1
+    source: http://baigiang.co/bai-giang/nganh-dong-vat-than-mem-mollusca-18785/
+    note: the space between the mantle and the body of a mollusc
+  - en: nacre
+    vi: xà cừ
+    home: A1
+    source: http://baigiang.co/bai-giang/nganh-dong-vat-than-mem-mollusca-18785/
+    note: mother-of-pearl, the inner layer of some shells

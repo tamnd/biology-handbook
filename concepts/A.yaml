@@ -9,22 +9,336 @@
 - id: body-plan
   term:
     en: body plan
-  home: A1/02-how-to-read-a-body
+    vi: sơ đồ cơ thể
+  home: A1/02-how-to-read-a-body/01-a-stranger-under-a-stone
   prerequisites: []
 - id: body-symmetry
   term:
     en: body symmetry
+    vi: tính đối xứng cơ thể
   forms:
     en: [body symmetries]
-  home: A1/02-how-to-read-a-body
+  home: A1/02-how-to-read-a-body/01-a-stranger-under-a-stone
   prerequisites: [body-plan]
 - id: body-cavity
   term:
     en: body cavity
+    vi: khoang cơ thể
   forms:
     en: [body cavities, coelom]
-  home: A1/02-how-to-read-a-body
+  home: A1/02-how-to-read-a-body/04-rooms-inside
   prerequisites: [body-plan]
+- id: animal
+  term:
+    en: animal
+    vi: động vật
+  forms:
+    en: [animals]
+  home: A1/01-what-counts-as-an-animal/05-where-the-signs-fail
+  prerequisites: []
+- id: choanoflagellate
+  term:
+    en: choanoflagellate
+    vi: trùng roi cổ áo
+  forms:
+    en: [choanoflagellates]
+  home: A1/01-what-counts-as-an-animal/06-the-nearest-living-relatives
+  prerequisites: [animal]
+- id: bilaterian
+  term:
+    en: bilaterian
+    vi: động vật đối xứng hai bên
+  forms:
+    en: [bilaterians]
+  home: A1/02-how-to-read-a-body/02-a-body-with-a-front
+  prerequisites: [body-symmetry]
+- id: cephalization
+  term:
+    en: cephalization
+    vi: sự hình thành đầu
+  home: A1/02-how-to-read-a-body/02-a-body-with-a-front
+  prerequisites: [body-symmetry]
+- id: sponge
+  term:
+    en: sponge
+    vi: bọt biển
+  forms:
+    en: [sponges]
+  home: A1/04-sponges-and-comb-jellies/01-the-sponge-pump
+  prerequisites: [animal]
+- id: collar-cell
+  term:
+    en: collar cell
+    vi: tế bào cổ áo
+  forms:
+    en: [collar cells]
+  home: A1/04-sponges-and-comb-jellies/01-the-sponge-pump
+  prerequisites: [sponge]
+- id: ctenophore
+  term:
+    en: comb jelly
+    vi: sứa lược
+  forms:
+    en: [comb jellies, ctenophore, ctenophores]
+  home: A1/04-sponges-and-comb-jellies/03-comb-jellies
+  prerequisites: [animal]
+- id: placozoan
+  term:
+    en: placozoan
+    vi: động vật hình tấm
+  forms:
+    en: [placozoans]
+  home: A1/04-sponges-and-comb-jellies/05-a-flat-animal-without-organs
+  prerequisites: [animal]
+- id: cnidarian
+  term:
+    en: cnidarian
+    vi: ruột khoang
+  forms:
+    en: [cnidarians]
+  home: A1/05-jellyfish-corals-and-anemones
+  prerequisites: [body-plan]
+- id: stinging-cell
+  term:
+    en: stinging cell
+    vi: tế bào gai
+  forms:
+    en: [stinging cells]
+  home: A1/05-jellyfish-corals-and-anemones
+  prerequisites: [cnidarian]
+- id: nerve-net
+  term:
+    en: nerve net
+    vi: mạng lưới thần kinh
+  forms:
+    en: [nerve nets]
+  home: A1/05-jellyfish-corals-and-anemones
+  prerequisites: [cnidarian]
+- id: polyp
+  term:
+    en: polyp
+    vi: polip
+  forms:
+    en: [polyps]
+  home: A1/05-jellyfish-corals-and-anemones
+  prerequisites: [cnidarian]
+- id: medusa
+  term:
+    en: medusa
+    vi: dạng sứa
+  forms:
+    en: [medusae]
+  home: A1/05-jellyfish-corals-and-anemones
+  prerequisites: [cnidarian]
+- id: flatworm
+  term:
+    en: flatworm
+    vi: giun dẹp
+  forms:
+    en: [flatworms]
+  home: A1/06-flatworms-and-other-small-lives
+  prerequisites: [bilaterian]
+- id: rotifer
+  term:
+    en: rotifer
+    vi: trùng bánh xe
+  forms:
+    en: [rotifers]
+  home: A1/06-flatworms-and-other-small-lives
+  prerequisites: [bilaterian]
+- id: ribbon-worm
+  term:
+    en: ribbon worm
+    vi: giun vòi
+  forms:
+    en: [ribbon worms]
+  home: A1/06-flatworms-and-other-small-lives
+  prerequisites: [flatworm]
+- id: gastrotrich
+  term:
+    en: gastrotrich
+    vi: giun bụng lông
+  forms:
+    en: [gastrotrichs]
+  home: A1/06-flatworms-and-other-small-lives
+  prerequisites: [flatworm]
+- id: mollusc
+  term:
+    en: mollusc
+    vi: thân mềm
+  forms:
+    en: [molluscs]
+  home: A1/07-snails-clams-and-squid
+  prerequisites: [bilaterian]
+- id: mantle
+  term:
+    en: mantle
+    vi: vạt áo
+  forms:
+    en: [mantles]
+  home: A1/07-snails-clams-and-squid
+  prerequisites: [mollusc]
+- id: torsion
+  term:
+    en: torsion
+    vi: xoắn vặn
+  home: A1/07-snails-clams-and-squid
+  prerequisites: [mollusc, mantle]
+- id: radula
+  term:
+    en: radula
+    vi: lưỡi gai
+  forms:
+    en: [radulae]
+  home: A1/07-snails-clams-and-squid
+  prerequisites: [mollusc]
+- id: annelid
+  term:
+    en: annelid
+    vi: giun đốt
+  forms:
+    en: [annelids]
+  home: A1/08-segmented-worms-and-lamp-shells
+  prerequisites: [bilaterian]
+- id: body-segment
+  term:
+    en: body segment
+    vi: đốt thân
+  forms:
+    en: [body segments]
+  home: A1/08-segmented-worms-and-lamp-shells
+  prerequisites: [bilaterian]
+- id: lophophore
+  term:
+    en: lophophore
+  forms:
+    en: [lophophores]
+  home: A1/08-segmented-worms-and-lamp-shells
+  prerequisites: [bilaterian]
+- id: nematode
+  term:
+    en: nematode
+    vi: giun tròn
+  forms:
+    en: [nematodes]
+  home: A1/09-roundworms-and-water-bears
+  prerequisites: [bilaterian]
+- id: tardigrade
+  term:
+    en: tardigrade
+    vi: gấu nước
+  forms:
+    en: [tardigrades]
+  home: A1/09-roundworms-and-water-bears
+  prerequisites: [bilaterian]
+- id: cryptobiosis
+  term:
+    en: cryptobiosis
+    vi: tiềm sinh
+  home: A1/09-roundworms-and-water-bears
+  prerequisites: [animal]
+- id: ecdysozoan
+  term:
+    en: ecdysozoan
+    vi: động vật lột xác
+  forms:
+    en: [ecdysozoans]
+  home: A1/09-roundworms-and-water-bears
+  prerequisites: [bilaterian]
+- id: arthropod
+  term:
+    en: arthropod
+    vi: chân khớp
+  forms:
+    en: [arthropods]
+  home: A1/10-joint-legged-animals
+  prerequisites: [bilaterian]
+- id: insect
+  term:
+    en: insect
+    vi: côn trùng
+  forms:
+    en: [insects]
+  home: A1/11-insects-at-a-glance
+  prerequisites: [arthropod]
+- id: echinoderm
+  term:
+    en: echinoderm
+    vi: da gai
+  forms:
+    en: [echinoderms]
+  home: A1/12-starfish-and-acorn-worms
+  prerequisites: [bilaterian]
+- id: water-vascular-system
+  term:
+    en: water vascular system
+    vi: hệ ống nước
+  forms:
+    en: [water vascular systems]
+  home: A1/12-starfish-and-acorn-worms
+  prerequisites: [echinoderm]
+- id: deuterostome
+  term:
+    en: deuterostome
+    vi: động vật miệng thứ sinh
+  forms:
+    en: [deuterostomes]
+  home: A1/12-starfish-and-acorn-worms
+  prerequisites: [bilaterian]
+- id: chordate
+  term:
+    en: chordate
+    vi: động vật có dây sống
+  forms:
+    en: [chordates]
+  home: A1/13-animals-with-a-rod-in-the-back
+  prerequisites: [deuterostome]
+- id: notochord
+  term:
+    en: notochord
+    vi: dây sống
+  forms:
+    en: [notochords]
+  home: A1/13-animals-with-a-rod-in-the-back
+  prerequisites: [chordate]
+- id: tunicate
+  term:
+    en: tunicate
+    vi: sống đuôi
+  forms:
+    en: [tunicates]
+  home: A1/13-animals-with-a-rod-in-the-back
+  prerequisites: [chordate]
+- id: gill-slit
+  term:
+    en: gill slit
+    vi: khe mang
+  forms:
+    en: [gill slits]
+  home: A1/13-animals-with-a-rod-in-the-back
+  prerequisites: [chordate]
+- id: tetrapod
+  term:
+    en: tetrapod
+    vi: động vật bốn chân
+  forms:
+    en: [tetrapods]
+  home: A1/14-fishes-to-mammals
+  prerequisites: [chordate]
+- id: colonial-animal
+  term:
+    en: colonial animal
+    vi: động vật tập đoàn
+  forms:
+    en: [colonial animals]
+  home: A1/15-ways-to-live
+  prerequisites: [animal]
+- id: described-species
+  term:
+    en: described species
+    vi: loài đã được mô tả
+  home: A1/16-how-many-kinds-are-there
+  prerequisites: [animal]
 
 # A2 Human Anatomy and Physiology
 - id: organ-system
