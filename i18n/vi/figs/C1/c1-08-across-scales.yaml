@@ -1,12 +1,13 @@
 # C1, Chapter 8, fig:across-scales. Vietnamese labels.
-'insulin': 'insulin'
-'islet': 'tiểu đảo'
-'molecule': 'phân tử'
-'about 1 nm': 'khoảng 1 nm'
-'cell': 'tế bào'
-'about 10 µm': 'khoảng 10 µm'
-'organ': 'cơ quan'
-'a few cm': 'vài cm'
-'body': 'cơ thể'
-'about 1 m': 'khoảng 1 m'
-'cargo with an address rides in a carrier': 'hàng có địa chỉ đi nhờ một túi mang'
+"molecule": "phân tử"
+"cell": "tế bào"
+"organ": "cơ quan"
+"body": "cơ thể"
+"a few nm": "vài nm"
+"about 10 \\textmu m": "khoảng 10 \\textmu m"
+"about 15 cm": "khoảng 15 cm"
+"about 1.7 m": "khoảng 1,7 m"
+"tag": "thẻ"
+"carrier: a bag": "túi mang"
+"carrier: the blood": "máu mang"
+"islets": "tiểu đảo"

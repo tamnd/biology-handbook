@@ -25,7 +25,7 @@ A ribosome does not finish the protein and then push it across the membrane. The
 4. An enzyme on the inside face cuts the signal piece off. The chain that is left is proinsulin, the first full form of the hormone. The ribosome finishes, and proinsulin is now sealed inside the endoplasmic reticulum.
 
 ::: figure fig:c1-08-into-the-er {fig=c1-08-into-the-er width=1 alt="Four panels. One: a ribosome on a messenger with a short lead piece on the new chain. Two: a carrier holds the lead piece and docks the ribosome on the membrane. Three: the chain feeds through a channel into the inside space. Four: a scissors enzyme cuts the lead piece, and the folded chain floats inside, labelled proinsulin."}
-The number of each panel is the number of the step. The lead piece is drawn darker. Not to scale.
+The number of each panel is the number of the step. The lead piece is drawn thicker. Not to scale.
 :::
 :::
 

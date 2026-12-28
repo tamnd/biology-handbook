@@ -5,9 +5,14 @@ to match the six numbered steps of the text. A drawing of our own, not to scale.
 
 The granule is 250 nm across and its dense core 198 nm, with about 60,000 insulin molecules (asai2022)."""
 
-from bhb.figlib import figure, tint
+import numpy as np
 
-from _c1_08 import BLOOD, CARGO, FLOW, GRAIN, MEMBRANE, cargo_dot, golgi_patch, grain, vesicle
+from _c1_kit import inches, lines
+from bhb.figlib import figure, tint
+from bhb.figlib.bio import shape
+from _c1_08 import (BLOOD, CARGO, CYTO, ER, FLOW, GRAIN, MEMBRANE, NUCLEUS, big_ribosome, cargo_dot, folds, golgi, grain, nucleus,
+    sac, vesicle)
+
 
 CODE = "C1"
 
@@ -18,65 +23,63 @@ CORE_NM = 198           # its dense core is 198 nm (asai2022)
 INSULIN_PER = 60000     # about 60,000 insulin molecules per granule (asai2022)
 
 
-def band(c, fam, y=-1.3, h=0.42):
-    """A short run of membrane as a band across the panel."""
-    c.polygon([(-3, y), (3, y), (3, y - h), (-3, y - h)], fill=tint(fam, 0.4), color=fam, width=0.6)
-
-
 def road(c):
     """The flow of the road under a panel: a short smooth arrow to the right."""
     c.arrow((-2.5, -2.7), (2.5, -2.7), color=FLOW, width=1.4)
 
 
-@figure("c1-08-insulin-journey", size=(4.5, 2.2), panels=6,
-        alt="A strip of six panels along a cell, from the nucleus to a blood vessel. One: a ribosome feeds a chain "
+@figure("c1-08-insulin-journey", size=(5.3, 2.35), alt="A strip of six panels along a cell, from the nucleus to a blood vessel. One: a ribosome feeds a chain "
             "into the endoplasmic reticulum. Two: the chain folds with three cross-links. Three: a small bag carries "
             "it to a stack of sacs. Four: it leaves the stack packed in a larger grain. Five: inside the grain the "
             "chain is cut and the pieces pack into a dark core. Six: the grain fuses with the cell membrane and "
             "empties into the vessel.")
-def insulin_journey(p1, p2, p3, p4, p5, p6):
-    assert GRANULE_NM == 250 and CORE_NM == 198 and INSULIN_PER == 60000
-    for p in (p1, p2, p3, p4, p5, p6):
-        p.view(-3.0, 3.0, -3.2, 3.2)
-
-    # 1. proinsulin folded in the endoplasmic reticulum
-    band(p1, MEMBRANE, y=1.6)
-    blob = [(0, 0.8), (0.8, 0.5), (0.9, -0.4), (0.2, -0.9), (-0.7, -0.5), (-0.8, 0.4)]
-    p1.polygon(blob, fill=tint(CARGO, 0.25), color=CARGO, width=0.9)
-    p1.caption = "folds in the ER"
-    road(p1)
-
-    # 2. a COPII vesicle carries it to the Golgi
-    vesicle(p2, (0, 0.4), 0.9)
-    p2.arrow((-1.6, 1.4), (1.6, -0.6), color="ink", width=0.9)
-    p2.caption = "a carrier"
-    road(p2)
-
-    # 3. moves cis to trans through the Golgi
-    golgi_patch(p3, (0, 0.2), 2.4, 2.6, sacs=5)
-    p3.arrow((0, -1.1), (0, 1.5), color=CARGO, width=1.1)
-    p3.caption = "Golgi"
-    road(p3)
-
-    # 4. packed into a young granule at the trans face
-    golgi_patch(p4, (0, 1.6), 2.0, 1.0, sacs=3)
-    grain(p4, (0, -0.4), 1.0, core=False)
-    cargo_dot(p4, (0, -0.4), 0.3)
-    p4.caption = "packed away"
-    road(p4)
-
-    # 5. the cut inside the granule makes insulin and C-peptide, which crystallise into a dense core
-    grain(p5, (0, 0.3), 1.5, core=True)
-    p5.label((0, 2.1), "250 nm", pos="above", color=GRAIN, math=False)
-    p5.label((0, 0.3), "198 nm", pos="center", color="white", math=False)
-    p5.caption = "the cut"
-    road(p5)
-
-    # 6. the granule fuses with the membrane and empties insulin into the blood
-    band(p6, MEMBRANE, y=0.2)
-    p6.polygon([(-3, -0.2), (3, -0.2), (3, -1.2), (-3, -1.2)], fill=tint(BLOOD, 0.7), color=BLOOD, width=0.6)
-    grain(p6, (0, 1.3), 0.8, core=False)
-    for dx in (-0.5, 0.0, 0.5):
-        cargo_dot(p6, (dx, -0.7), 0.16)
-    p6.caption = "into the blood"
-    road(p6)
+def insulin_journey(c):
+    inches(c, 5.3, 2.35)
+    lo, hi = 0.62, 1.92
+    # The cell runs from its nucleus at the left to the membrane at the right; the vessel is outside.
+    c.polygon([(0, lo), (4.72, lo), (4.72, hi), (0, hi)], fill=CYTO, color=None)
+    c.polyline([(0, hi), (4.62, hi), (4.72, hi - 0.1), (4.72, 1.4)], color=MEMBRANE, width=1.5)
+    c.polyline([(0, lo), (4.62, lo), (4.72, lo + 0.1), (4.72, 1.14)], color=MEMBRANE, width=1.5)
+    c.polygon([(4.88, lo), (5.18, lo), (5.18, hi), (4.88, hi)], fill=tint(BLOOD, 0.75), color=None)
+    for x in (4.88, 5.18):
+        c.segment((x, lo), (x, hi), color=BLOOD, width=1.0)
+    t = np.linspace(-68, 68, 40)
+    edge = np.stack([-0.34 + 0.52 * np.cos(np.radians(t)), 1.27 + 0.65 * np.sin(np.radians(t))], axis=1)
+    c.polygon(np.vstack([edge, [(0, edge[-1][1]), (0, edge[0][1])]]), fill=tint(NUCLEUS, 0.75), color=None)
+    c.polyline(edge, color=NUCLEUS, width=1.0)
+    y = 1.27
+    # 1 and 2: one sac of the endoplasmic reticulum.
+    line = np.array([(0.3, y - 0.08), (1.0, y - 0.05), (1.72, y - 0.08)])
+    sac(c, shape.spline(line), 0.42)
+    big_ribosome(c, (0.55, y + 0.3), 0.15)
+    c.path(shape.spline(np.array([(0.55, y + 0.2), (0.55, y + 0.06), (0.62, y - 0.04), (0.5, y - 0.12), (0.6, y - 0.2)])), color=CARGO, width=1.6)
+    q = np.array([(1.26, y - 0.18), (1.52, y - 0.18), (1.6, y - 0.05), (1.45, y + 0.05), (1.24, y + 0.03), (1.2, y - 0.05), (1.5, y - 0.06)])
+    for a, b in ((1.32, -0.18), (1.46, -0.18)):
+        c.segment((a, y + b), (a, y - 0.055), color=GRAIN, width=1.6)
+    c.path(shape.spline(q), color=CARGO, width=1.6)
+    c.path([(1.33, y - 0.05), (1.33, y + 0.0), (1.44, y + 0.0), (1.44, y - 0.05)], color=GRAIN, width=1.6)
+    c.arrow((0.76, y - 0.08), (1.08, y - 0.08), color=FLOW, width=1.0)
+    # 3: a small bag on its way to the stack.
+    c.arrow((1.78, y - 0.06), (1.95, y - 0.04), color=FLOW, width=1.0)
+    vesicle(c, (2.07, y - 0.02), 0.085)
+    c.arrow((2.19, y), (2.36, y), color=FLOW, width=1.0)
+    # 4: the stack, seen from the side, and the new grain.
+    golgi(c, (2.62, y), 0.9, 0.42, n=5, angle=-90, bow=0.08)
+    c.arrow((2.86, y), (3.03, y), color=FLOW, width=1.0)
+    grain(c, (3.19, y), 0.13, core=False, load=True)
+    # 5: the cut; the pieces pack into a dark core.
+    c.arrow((3.36, y), (3.53, y), color=FLOW, width=1.0)
+    grain(c, (3.82, y), 0.24)
+    c.arrow((4.1, y), (4.3, y), color=FLOW, width=1.0)
+    # 6: the grain has joined the membrane and empties.
+    a = np.radians(np.linspace(40, 320, 50))
+    bag = np.stack([4.55 + 0.2 * np.cos(a), y + 0.2 * np.sin(a)], axis=1)
+    c.polygon(np.vstack([[(4.72, 1.4)], bag, [(4.72, 1.14)]]), fill="white", color=None)
+    c.polyline(np.vstack([[(4.72, 1.4)], bag, [(4.72, 1.14)]]), color=MEMBRANE, width=1.5)
+    for p in ((4.5, y + 0.05), (4.56, y - 0.07), (4.66, y + 0.02), (4.79, y + 0.05), (4.8, y - 0.06), (4.97, y + 0.08), (5.06, y - 0.05),
+              (4.98, y - 0.2)):
+        cargo_dot(c, p, 0.03)
+    for k, (x, words) in enumerate(((0.55, r"into\\the ER"), (1.4, r"folds"), (2.07, r"small\\bag"), (2.86, r"through the\\stack, packed"),
+                                    (3.82, r"cut and\\dense"), (4.66, r"out to\\the blood"))):
+        c.text((x, 2.08), str(k + 1), pos="center", color="accent")
+        lines(c, (x, 0.3), words)

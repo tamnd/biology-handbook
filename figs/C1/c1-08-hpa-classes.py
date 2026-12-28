@@ -7,9 +7,10 @@ image."""
 
 import numpy as np
 
-from bhb.figlib import WIDE, figure, tint
+from _c1_kit import inches, lines
+from bhb.figlib import figure, tint
+from _c1_08 import CARGO, CYTO, ER, GRAIN, MEMBRANE, NUCLEUS, TAG, cargo_dot, golgi, sac
 
-from _c1_08 import CARGO, ER, GOLGI, GRAIN, MEMBRANE, RIBO, TAG
 
 CODE = "C1"
 
@@ -22,78 +23,56 @@ ROUTE = {"ER", "Golgi", "lysosome", "membrane", "secreted"}      # the places on
 CW, RH = 2.0, 1.25
 
 
-def colx(i):
-    return i * CW
-
-
-def rowy(j):
-    return -j * RH
-
-
-@figure("c1-08-hpa-classes", size=(WIDE, 3.2), aspect="auto",
-        alt="A grid with one row for each of nine genes and one column for each place a protein can sit: the "
+@figure("c1-08-hpa-classes", size=(4.95, 3.5), alt="A grid with one row for each of nine genes and one column for each place a protein can sit: the "
             "endoplasmic reticulum, the Golgi apparatus, the lysosome, the membrane, outside the cell, and the "
             "cytosol. Each column carries a small icon of its place. A filled dot marks where the atlas puts each "
             "protein, and a last column ticks the proteins that carry a signal sequence. A dashed line parts the "
             "proteins on the route, which carry the signal, from the cytosol and skeleton proteins below, which do "
             "not.")
 def hpa_classes(c):
-    nloc = len(COLS)
-    sigx = colx(nloc) + 0.4
+    inches(c, 4.95, 3.5)
+    cols = [1.02 + 0.55 * i for i in range(6)]
+    signal, right = 4.45, 4.75
+    heads = ["ER", "Golgi", "lysosome", "membrane", "secreted", "cytosol"]
+    for i, (x, name) in enumerate(zip(cols, heads)):
+        c.text((x, 3.22 if i % 2 == 0 else 3.04), name, pos="center")
+        icon(c, x, 2.78, name)
+    lines(c, (signal, 3.12), r"signal\\sequence")
 
-    # column headers: a small icon and the name of each place, and the signal-sequence column.
-    # the names sit at two heights, so the wider ones do not run into each other
-    for i, name in enumerate(COLS):
-        icon(c, colx(i), 1.4, name)
-        c.text((colx(i), 2.4 if i % 2 == 0 else 3.1), name, pos="center")
-    c.text((sigx, 2.4), "signal sequence", pos="center")
-
-    # faint guides and the gene names on the left
+    def row(j):
+        return 2.44 - 0.235 * j - (0.1 if j > 5 else 0)
     for j, g in enumerate(GENES):
-        y = rowy(j)
-        c.segment((-1.4, y), (sigx + 0.8, y), color="light", width=0.4)
-        c.text((-2.2, y), g, pos="left")
+        y = row(j)
+        c.segment((0.72, y), (right, y), color="light", width=0.5)
+        c.text((0.0, y), g, pos="right", gap=0)
         place = PLACE[g]
-        cx = colx(COLS.index(place))
-        tick(c, (cx, y))
-        on_route = place in ROUTE
-        c.circle((sigx, y), 0.28, fill=tint(TAG, 0.3) if on_route else "white",
-                 color=TAG if on_route else "mutedtext", width=0.8)
-        if on_route:
-            c.label((sigx, y), r"\checkmark", pos="center", color=TAG)
-
-    # the line that parts the route proteins from the cytosol and skeleton proteins. the two group
-    # names sit above the top group and below the bottom group, clear of the gene names
-    ysep = (rowy(5) + rowy(6)) / 2
-    c.segment((-3.0, ysep), (sigx + 0.8, ysep), color="ink", width=0.8, dash="dashed")
-    c.text((-2.2, rowy(0) + 0.95), "on the route", pos="left")
-    c.text((-2.2, rowy(8) - 0.95), "cytosol and skeleton", pos="left")
-
-
-def tick(c, at):
-    """The stain, where the atlas places a protein: a rust-red filled dot."""
-    c.circle(at, 0.32, fill=tint(CARGO, 0.25), color=CARGO, width=0.9)
-    c.label(at, r"\checkmark", pos="center", color=CARGO)
+        c.circle((cols[COLS.index(place)], y), 0.062, fill=CARGO, color=CARGO, width=0.8)
+        if place in ROUTE:
+            c.polyline([(signal - 0.06, y), (signal - 0.015, y - 0.05), (signal + 0.075, y + 0.06)], color=TAG, width=1.6)
+        else:
+            c.segment((signal - 0.05, y), (signal + 0.05, y), color="muted", width=1.2)
+    cut = (row(5) + row(6)) / 2
+    c.segment((0, cut), (right, cut), color="ink", width=0.8, dash="dashed")
+    c.text((0.0, 2.74), "on the route", pos="right", gap=0, color="muted")
+    c.text((0.0, row(8) - 0.24), "cytosol and skeleton", pos="right", gap=0, color="muted")
 
 
 def icon(c, x, y, name):
-    """A tiny icon of a place, drawn in its chapter colour."""
+    """A small picture of a place, in its colour of the chapter."""
     if name == "ER":
-        s = np.linspace(0, 1, 20)
-        c.polyline(np.stack([x - 0.5 + s, y + 0.3 * np.sin(4 * np.pi * s)], axis=1), color=ER, width=0.8)
+        line = np.stack([np.linspace(x - 0.17, x + 0.17, 20), y + 0.035 * np.sin(np.linspace(0, 6.3, 20))], axis=1)
+        sac(c, line, 0.075)
     elif name == "Golgi":
-        for k in range(3):
-            c.segment((x - 0.5, y - 0.2 + k * 0.2), (x + 0.5, y - 0.2 + k * 0.2), color=GOLGI, width=0.8)
+        golgi(c, (x, y), 0.32, 0.17, n=3, bow=0.03)
     elif name == "lysosome":
-        c.circle((x, y), 0.4, fill=tint(GRAIN, 0.4), color="mutedtext", width=0.7)
+        c.circle((x, y), 0.09, fill=tint(GRAIN, 0.35), color=GRAIN, width=0.9)
     elif name == "membrane":
-        c.segment((x - 0.5, y + 0.1), (x + 0.5, y + 0.1), color=MEMBRANE, width=1.4)
-        c.segment((x - 0.5, y - 0.1), (x + 0.5, y - 0.1), color=MEMBRANE, width=1.4)
+        for s in (-0.03, 0.03):
+            c.segment((x - 0.17, y + s), (x + 0.17, y + s), color=MEMBRANE, width=1.2)
     elif name == "secreted":
-        c.circle((x, y), 0.35, color=MEMBRANE, width=0.6)
-        c.circle((x + 0.55, y + 0.1), 0.12, fill=tint(CARGO, 0.3), color=CARGO, width=0.4)
-    elif name == "cytosol":
-        rs = np.random.default_rng(2)
-        for _ in range(7):
-            p = (x, y) + rs.uniform(-0.45, 0.45, 2)
-            c.circle(p, 0.08, fill=tint(RIBO, 0.4), color=RIBO, width=0.3)
+        c.circle((x - 0.05, y), 0.09, fill=CYTO, color=MEMBRANE, width=0.9)
+        for q in ((0.1, 0.05), (0.14, -0.03), (0.09, -0.08)):
+            cargo_dot(c, (x + q[0], y + q[1]), 0.02)
+    else:
+        c.circle((x, y), 0.1, fill=tint(CARGO, 0.55), color=MEMBRANE, width=0.9)
+        c.circle((x + 0.01, y), 0.04, fill="white", color=NUCLEUS, width=0.6)

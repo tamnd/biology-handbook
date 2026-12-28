@@ -1,8 +1,11 @@
 # C1, Chapter 8, fig:into-the-er. Vietnamese labels.
-'signal': 'tín hiệu'
-'carrier': 'chất mang'
-'proinsulin': 'proinsulin'
-'(a)~the chain starts': '(a)~chuỗi khởi đầu'
-'(b)~a carrier docks': '(b)~chất mang gắn'
-'(c)~feeds into the ER': '(c)~vào trong ER'
-'(d)~signal piece cut': '(d)~cắt tín hiệu'
+"signal piece": "đoạn tín hiệu"
+"carrier": "chất vận chuyển"
+"channel": "kênh"
+"enzyme that\\\\cuts": "enzyme\\\\cắt"
+"cytosol": "bào tương"
+"inside of the ER": "bên trong ER"
+"the chain starts": "chuỗi bắt đầu"
+"the carrier docks it": "đưa tới màng"
+"it runs inside": "chuỗi luồn vào"
+"proinsulin is free": "proinsulin tự do"

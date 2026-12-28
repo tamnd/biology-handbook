@@ -7,9 +7,11 @@ about 25 to 30 nm wide. A drawing of our own, not a copy of any figure."""
 
 import numpy as np
 
-from bhb.figlib import HALF, figure, tint
+from _c1_kit import inches
+from bhb.figlib import figure, tint
+from bhb.figlib.bio import shape
+from _c1_08 import CARGO, ER, RIBO, big_ribosome, lead, ribosomes, sac
 
-from _c1_08 import CARGO, ER, RIBO
 
 CODE = "C1"
 
@@ -19,44 +21,39 @@ LUMEN_NM = 45           # the space inside a flattened sac
 BAR_NM = 500            # the scale bar
 
 
-def cisterna(c, y, x0, x1, rough_to):
-    """One flattened sac from x0 to x1 at height y: two membranes 5 nm thick around a lumen, with ribosomes on the
-    outer faces up to x = rough_to (the rest is the smooth face)."""
-    half = LUMEN_NM / 2
-    c.polygon([(x0, y - half), (x1, y - half), (x1, y + half), (x0, y + half)], fill=tint(ER, 0.6), color=None)
-    for s in (+1, -1):
-        c.spline([(x0, y + s * half), (x1, y + s * half)], color=ER, width=0.7, real=MEMBRANE_NM)
-    x = x0 + RIBO_NM
-    while x < rough_to:
-        for s in (+1, -1):
-            c.circle((x, y + s * (half + RIBO_NM / 2)), RIBO_NM / 2, fill=tint(RIBO, 0.3), color=RIBO, width=0.4)
-        x += RIBO_NM + 16
-
-
-@figure("c1-08-rough-er", size=(HALF, 2.5),
+@figure("c1-08-rough-er", size=(3.7, 2.35),
         alt="A stack of flat parallel membrane sheets, each studded on its outer face with small dark dots. The dots "
             "are ribosomes. Between the sheets is a narrow space marked as the inside.")
-def rough_er(c):
-    assert MEMBRANE_NM == 5 and 25 <= RIBO_NM <= 30 and BAR_NM == 500
-    cisterna(c, 150, -250, 250, rough_to=60)               # the right part of the top sac is the smooth face
-    cisterna(c, 0, -250, 250, rough_to=250)
-    cisterna(c, -150, -250, 250, rough_to=250)
-
-    # one ribosome, cut open, on the top sac: a large and a small lobe, a channel, and the new chain going in
-    bx, by = -150, 150 + LUMEN_NM / 2
-    c.circle((bx, by + 34), 34, fill=tint(RIBO, 0.45), color=RIBO, width=0.7)
-    c.circle((bx, by + 16), 22, fill=tint(RIBO, 0.25), color=RIBO, width=0.7)
-    c.segment((bx - 7, by), (bx - 7, by - 24), color="white", width=3)      # the channel, a gap in the membrane
-    c.segment((bx + 7, by), (bx + 7, by - 24), color="white", width=3)
-    chain = [(bx, by + 40), (bx, by + 8), (bx - 2, by - 10), (bx + 3, by - 30), (bx - 4, by - 42)]
-    c.polyline(chain, color=CARGO, width=1.2)
-
-    c.label((bx, by + 70), "ribosome", pos="above", color=RIBO, math=False)
-    c.label((bx - 10, by - 42), "new chain", pos="left", color=CARGO, math=False)
-    c.label((250, 0), "lumen", pos="right", color=ER, math=False)
-    c.label((230, 150 + LUMEN_NM / 2 + 40), "smooth face", pos="above", math=False)
-    c.label((-150, -150 - LUMEN_NM / 2 - RIBO_NM - 6), "rough face", pos="below", math=False)
-
-    y = -260
-    c.segment((-250, y), (-250 + BAR_NM, y), color="ink", width=1.6)
-    c.text((-250 + BAR_NM / 2, y), "500 nm", pos="below")
+def rough_sheets(c):
+    inches(c, 3.7, 2.35)
+    # Three flat sacs, cut across, with ribosomes on the face towards the cytosol.
+    x = np.linspace(0.12, 2.1, 40)
+    rows = [np.stack([x, y + 0.035 * np.sin(2.6 * x + k)], axis=1) for k, y in enumerate((1.72, 1.17, 0.62))]
+    for line in rows:
+        sac(c, line, 0.17, width=1.1)
+        ribosomes(c, line, 0.085 + 0.036, r=0.034, step=0.125, start=0.12)
+    c.text((1.1, 2.1), "cytosol", pos="center", color="muted")
+    lead(c, (1.1, 0.3), (1.1, 0.6))
+    c.text((1.1, 0.3), "narrow space inside", pos="below", gap=1.5, color=ER)
+    # One ribosome, enlarged.
+    big, r = np.array([2.85, 1.2]), 0.66
+    spot = rows[1][int(0.885 * 39)] + [0, 0.12]
+    for a in (118, 242):
+        t = np.radians(a)
+        c.segment(spot + [0.02, 0.05 * np.sign(np.sin(t))], big + r * np.array([np.cos(t), np.sin(t)]), color="muted", width=0.5)
+    c.circle(big, r, fill="white", color="muted", width=1.0)
+    y0 = big[1] - 0.1
+    h = np.sqrt(r ** 2 - 0.1 ** 2)
+    t = np.linspace(180 + np.degrees(np.arcsin(0.1 / r)), 360 - np.degrees(np.arcsin(0.1 / r)), 40)
+    c.polygon([(big[0] + r * np.cos(np.radians(a)), big[1] + r * np.sin(np.radians(a))) for a in t],
+              fill=tint(ER, 0.8), color=None)
+    for s in (-1, 1):
+        c.segment((big[0] + s * h, y0), (big[0] + s * 0.05, y0), color=ER, width=3.0)
+    big_ribosome(c, (big[0], y0 + 0.24), 0.22)
+    c.path(shape.spline(np.array([(big[0], y0 + 0.2), (big[0], y0 - 0.06), (big[0] + 0.07, y0 - 0.16), (big[0] - 0.06, y0 - 0.25),
+                                  (big[0] + 0.05, y0 - 0.36)])), color=CARGO, width=1.8)
+    c.circle(big, r, color="muted", width=1.0)
+    lead(c, (big[0], 2.0), (big[0], y0 + 0.48))
+    c.text((big[0], 2.0), "ribosome", pos="above", gap=1.5, color=RIBO)
+    lead(c, (big[0], 0.4), (big[0] + 0.02, y0 - 0.32))
+    c.text((big[0], 0.4), "new chain", pos="below", gap=1.5, color=CARGO)

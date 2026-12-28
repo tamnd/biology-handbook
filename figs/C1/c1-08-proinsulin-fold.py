@@ -8,9 +8,11 @@ the B part 30, locked by three disulfide bonds."""
 
 import numpy as np
 
-from bhb.figlib import WIDE, bio, figure, tint
+from _c1_kit import inches, lines
+from bhb.figlib import figure, tint
+from bhb.figlib.bio import shape
+from _c1_08 import CARGO, TAG, flow_arrow
 
-from _c1_08 import CARGO, TAG
 
 CODE = "C1"
 
@@ -30,51 +32,44 @@ def part(c, pts, k, label):
     c.label(mid + (0, 0.5), label, pos="above", color=CARGO, math=False)
 
 
-@figure("c1-08-proinsulin-fold", size=(WIDE, 2.4),
+@figure("c1-08-proinsulin-fold", size=(4.5, 2.1),
         alt="Left: a straight chain with three marked parts, B then C then A, and the cut-off signal piece shown "
             "leaving. Right: the same chain folded so that the A and B parts lie together, held by three cross-links, "
             "two between A and B and one inside A. The C part loops out to one side.")
 def proinsulin_fold(c):
-    assert PROINSULIN_RES == 86 and A_RES == 21 and B_RES == 30 and BONDS == 3
-    assert A_RES + B_RES < PROINSULIN_RES
+    inches(c, 4.5, 2.1)
+    tone = {"B": 0.0, "C": 0.6, "A": 0.3}
 
-    # the signal piece, already cut, leaving at the left
-    c.segment((-6.2, 1.9), (-5.4, 1.5), color=TAG, width=1.8)
-    c.arrow((-6.0, 2.1), (-6.8, 2.5), color=TAG, width=0.8)
-    c.label((-6.8, 2.5), "signal piece", pos="above", color=TAG, math=False)
+    def strand(line, part, width=3.0):
+        c.polyline(line, color=tint(CARGO, tone[part]) if tone[part] else CARGO, width=width)
+    # The open chain: the signal piece is cut off at the left; then B, C and A.
+    y = 1.2
+    for part, a, b in (("B", 0.42, 0.98), ("C", 0.98, 1.56), ("A", 1.56, 1.95)):
+        x = np.linspace(a, b, 40)
+        strand(np.stack([x, y + 0.045 * np.sin(18 * x)], axis=1), part)
+        c.text(((a + b) / 2, y + 0.1), part, pos="above", color=CARGO)
+    c.segment((0.3, 1.28), (0.08, 1.42), color=TAG, width=3.0)
+    c.arrow((0.1, 1.5), (0.0, 1.62), color=TAG, width=0.9)
+    c.text((0.08, 1.68), "signal piece", pos="above right", color=TAG, gap=0)
+    lines(c, (1.18, 0.78), r"one chain, about\\86 amino acids", pos="center")
+    flow_arrow(c, [(2.1, 1.2), (2.42, 1.2)], width=1.0)
+    # The folded chain: B below, C in a loop back over the top, A between.
+    xb = np.linspace(2.75, 4.05, 50)
+    strand(np.stack([xb, 0.52 + 0.03 * np.sin(12 * xb)], axis=1), "B")
+    xa = np.linspace(2.88, 3.95, 50)
+    ya = 0.98 + 0.03 * np.sin(12 * xa)
+    end = (xb[-1], 0.52 + 0.03 * np.sin(12 * xb[-1]))
+    loop = shape.spline(np.array([end, (4.25, 0.75), (4.22, 1.25), (3.75, 1.56), (3.1, 1.52), (2.72, 1.25), (2.75, 1.02), (xa[0], ya[0])]))
+    strand(loop, "C")
+    strand(np.stack([xa, ya], axis=1), "A")
+    strand(np.stack([xb, 0.52 + 0.03 * np.sin(12 * xb)], axis=1), "B")
 
-    # the open chain: B, then C, then A
-    x = np.linspace(-5.4, -1.2, 60)
-    y = 1.3 + 0.0 * x
-    part(c, np.stack([x[:22], y[:22] + 0.1 * np.sin(6 * x[:22])], axis=1), 0.2, "B")
-    part(c, np.stack([x[20:40], y[20:40] + 0.3 * np.sin(5 * x[20:40])], axis=1), 0.5, "C")
-    part(c, np.stack([x[38:], y[38:] + 0.1 * np.sin(6 * x[38:])], axis=1), 0.3, "A")
-    c.text((-3.3, -0.1), "one chain, about 86 residues", pos="below")
-
-    # the folded chain on the right: A and B side by side, C looping out, three disulfide bonds
-    bpath = [(2.0, 2.0), (2.2, 0.8), (2.4, 0.0), (2.6, 1.0)]
-    apath = [(3.6, 1.9), (3.4, 0.9), (3.5, 0.1)]
-    c.polyline(bpath, color=CARGO, width=2.2)
-    c.polyline(apath, color=CARGO, width=2.2)
-    cloop = [(2.6, 1.0), (3.0, 2.6), (3.6, 1.9)]
-    c.spline(cloop, color=CARGO, width=1.6)
-    c.label((2.3, 2.2), "B", pos="above", color=CARGO, math=False)
-    c.label((3.7, 2.1), "A", pos="above", color=CARGO, math=False)
-    c.label((3.05, 2.75), "C", pos="above", color=CARGO, math=False)
-
-    for p, q in (((2.6, 1.3), (3.45, 1.3)), ((2.45, 0.3), (3.5, 0.3)), ((3.42, 1.4), (3.5, 0.6))):
-        c.segment(p, q, color=BOND, width=2.4)
-    c.label((4.4, 0.9), "three disulfide bonds", pos="right", color=BOND, math=False)
-
-    # the chaperone cradling the fold
-    c.arc((2.9, 0.9), 2.0, 200, 340, color="mutedtext", width=1.4)
-    c.label((2.9, -1.2), "chaperone", pos="below", color="mutedtext", math=False)
-
-    # a side note: the quality check turns a wrong fold back
-    knot = [(-5.3, -1.0), (-4.7, -0.7), (-5.1, -1.5), (-4.6, -1.8), (-5.4, -1.9), (-5.6, -1.3)]
-    c.polygon(knot, fill=tint(CARGO, 0.55), color=CARGO, width=0.8)
-    c.segment((-5.5, -0.8), (-4.6, -1.9), color="ink", width=1.0)
-    c.segment((-4.6, -0.8), (-5.5, -1.9), color="ink", width=1.0)
-    c.text((-5.1, -2.1), "a wrong fold, turned back", pos="below")
-
-    bio.not_to_scale(c, (6.8, -1.0), pos="left")
+    def at(x, base):
+        return x, base + 0.03 * np.sin(12 * x)
+    for x in (3.12, 3.78):
+        c.segment(at(x, 0.545), at(x, 0.955), color=BOND, width=2.4)
+    c.path([at(3.24, 1.0), (3.24, 1.14), (3.5, 1.14), at(3.5, 1.0)], color=BOND, width=2.4)
+    c.text((2.68, 0.52), "B", pos="left", color=CARGO, gap=1.0)
+    c.text((4.02, 0.98), "A", pos="right", color=CARGO, gap=0.5)
+    c.text((3.45, 1.6), "C", pos="above", color=CARGO, gap=1.5)
+    c.text((3.45, 0.32), "three disulfide bonds", pos="below", color=BOND, gap=0)
