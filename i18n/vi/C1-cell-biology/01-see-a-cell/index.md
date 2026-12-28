@@ -1,12 +1,12 @@
 ---
 title: Nhìn thấy tế bào
 source: content/C1-cell-biology/01-see-a-cell/index.md
-source_hash: 983f334f
+source_hash: fada1784
 translator: agent:vi-c1-01
 reviewed_by: ""
 ---
 
-::: figure fig:c1-01-opening-plate {fig=c1-01-opening-plate width=1 alt="Hai bức tranh đặt cạnh nhau, nối bằng một dấu ngoặc ghi 350 năm. Bên trái là bản khắc bần của Robert Hooke từ năm 1665: những hàng hộp rỗng, như một tổ ong nhìn từ bên cạnh và nhìn từ đầu. Bên phải là hình vẽ bần dưới kính hiển vi quang học ngày nay, ở cùng độ phóng đại: vẫn những hàng hộp rỗng ấy. Một thanh tỉ lệ 100 micrômét nằm dưới bức tranh bên phải."}
+::: figure fig:c1-01-opening-plate {fig=c1-01-opening-plate width=1 alt="Hai bức tranh đặt cạnh nhau, nối bằng một dấu ngoặc ghi 350 năm. Bên trái là một hình vẽ theo bản khắc bần của Robert Hooke từ năm 1665: những hàng hộp rỗng có vách dày, như một tổ ong nhìn từ đầu. Bên phải là hình vẽ bần dưới kính hiển vi quang học ngày nay, ở cùng độ phóng đại: vẫn những hàng hộp rỗng ấy. Một thanh tỉ lệ 100 micrômét nằm dưới bức tranh bên phải."}
 Bên trái: bần như Robert Hooke đã vẽ năm 1665 [@hooke1665]. Bên phải: bần dưới kính hiển vi quang học ngày nay. Ông thấy những hàng hộp nhỏ rỗng và gọi chúng là tế bào. Chúng ta thấy đúng những hộp ấy, và vẫn giữ lại cái tên.
 :::
 

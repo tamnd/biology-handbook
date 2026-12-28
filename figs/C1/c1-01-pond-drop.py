@@ -3,30 +3,13 @@
 in a drop of green pond water at about 100 to 400 times: a ciliate, an alga, a bacterium, a thread and a grain of grit.
 """
 
-import math
-
+from _c1_kit import slipper
 from _c1_01 import CODE, field, w  # noqa: F401
 from bhb.figlib import bio, figure, tint
 
 R = 180                                 # the radius of the field of view, in micrometres
 BAR = 50
 assert BAR == 50 and R > 0
-
-
-def slipper(c, cx, cy, length, width, ang):
-    a = math.radians(ang)
-    pts = []
-    for t in range(0, 360, 15):
-        tr = math.radians(t)
-        ex = (length / 2) * math.cos(tr) * (1 + 0.12 * math.cos(2 * tr))
-        ey = (width / 2) * math.sin(tr)
-        pts.append((cx + ex * math.cos(a) - ey * math.sin(a), cy + ex * math.sin(a) + ey * math.cos(a)))
-    c.spline(pts, color="ink", width=1.1, closed=True, fill=tint("ink", 0.94))
-    for i in range(0, len(pts), 2):                       # the cilia, short hairs round the edge
-        px, py = pts[i]
-        nx, ny = px - cx, py - cy
-        d = math.hypot(nx, ny) or 1
-        c.segment((px, py), (px + 6 * nx / d, py + 6 * ny / d), color="muted", width=0.5)
 
 
 @figure("c1-01-pond-drop", size=(w(0.8), 3.0),
@@ -37,8 +20,8 @@ def slipper(c, cx, cy, length, width, ang):
 def pond_drop(c):
     field(c, (0, 0), R)
     # 1: a slipper-shaped ciliate
-    slipper(c, -70, 45, 115, 48, 25)
-    c.text((-70, 45), "1", pos="center", size="footnotesize")
+    slipper(c, -58, 40, 200, 56, 10)
+    c.text((-58, 40), "1", pos="center", size="footnotesize")
     # 2: a round green alga with inner grains
     c.circle((72, -35), 15, color="ink", width=1.1, fill=tint("ink", 0.9))
     for dx, dy in ((-5, 3), (4, 5), (6, -4), (-3, -5), (0, 0)):

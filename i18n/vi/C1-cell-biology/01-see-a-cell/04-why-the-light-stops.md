@@ -1,7 +1,7 @@
 ---
 title: Vì sao ánh sáng dừng lại
 source: content/C1-cell-biology/01-see-a-cell/04-why-the-light-stops.md
-source_hash: 19dde9a0
+source_hash: 638908c7
 translator: agent:vi-c1-01
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Một tế bào rộng \qty{10}{\micro m} khi đó trông rộng \qty{4}{mm}, c�
 
 Độ phóng đại thì dễ. Bạn luôn có thể mài một thấu kính mạnh hơn, hay thêm một thấu kính nữa, để làm ảnh lớn hơn. Nên bạn có thể nghĩ không có giới hạn nào: cứ phóng to mãi rồi bạn sẽ thấy các nguyên tử. Điều này sai, và lí do chính là trọng tâm của chương này. Hãy nhìn @fig:c1-01-airy-dots.
 
-::: figure fig:c1-01-airy-dots {fig=c1-01-airy-dots width=0.9 alt="Ba ô, mỗi ô cho thấy hai nguồn sáng điểm nhìn qua một thấu kính. Mỗi điểm không phải một điểm mà là một đĩa nhoè nhỏ. Ô thứ nhất, hai đĩa cách xa: rõ là hai. Ô thứ hai, gần hơn, hai đĩa vừa chạm nhau: vẫn là hai. Ô thứ ba, gần hơn nữa, hai đĩa nhập thành một vệt: giờ là một. Khoảng cách tâm đến tâm được in dưới mỗi ô: 0.5, 0.25 và 0.1 micrômét. Chỗ hai đĩa vừa tách ra được viền bằng màu nhấn."}
+::: figure fig:c1-01-airy-dots {fig=c1-01-airy-dots width=0.9 alt="Ba ô, mỗi ô cho thấy hai nguồn sáng điểm nhìn qua một thấu kính. Mỗi điểm không phải một điểm mà là một đĩa nhoè nhỏ. Ô thứ nhất, hai đĩa cách xa: rõ là hai. Ô thứ hai, gần hơn, hai đĩa chồng lên nhau, nhưng hai tâm sáng vẫn tách rời: vẫn là hai. Ô thứ ba, gần hơn nữa, hai đĩa nhập thành một vệt: giờ là một. Khoảng cách tâm đến tâm được in dưới mỗi ô: 0.5, 0.25 và 0.1 micrômét. Chỗ hai đĩa vừa tách ra được viền bằng màu nhấn."}
 Hai điểm sáng tí hon, nhìn qua một thấu kính, khi chúng được đưa lại gần nhau. Mỗi điểm trải ra thành một đĩa nhỏ. Khi hai đĩa chồng lên nhau quá nhiều, hai điểm nhập thành một vệt. Phóng đại thêm chỉ tạo một vệt lớn hơn, chứ không phải hai chấm.
 :::
 

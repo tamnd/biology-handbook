@@ -29,9 +29,9 @@ def cork_box(c):
                (o[0] + s, o[1] + s)], color="muted", width=1.0)
     c.polygon([(o[0] + s, o[1]), (o[0] + s + d, o[1] + d), (o[0] + s + d, o[1] + s + d),
                (o[0] + s, o[1] + s)], color="muted", width=1.0)
-    for i in range(1, 10):                      # a grid on the front face, to suggest the many boxes
-        c.segment((o[0] + i * s / 10, o[1]), (o[0] + i * s / 10, o[1] + s), color="light", width=0.5)
-        c.segment((o[0], o[1] + i * s / 10), (o[0] + s, o[1] + i * s / 10), color="light", width=0.5)
+    for i in range(1, PER_EDGE):                      # a grid on the front face, to suggest the many boxes
+        c.segment((o[0] + i * s / PER_EDGE, o[1]), (o[0] + i * s / PER_EDGE, o[1] + s), color="light", width=0.4)
+        c.segment((o[0], o[1] + i * s / PER_EDGE), (o[0] + s, o[1] + i * s / PER_EDGE), color="light", width=0.4)
     c.text((o[0] + s / 2, o[1] - 0.05), r"1\ \mathrm{mm}", pos="below", math=True)
 
     # a call-out that magnifies one row into single cork cells
@@ -40,7 +40,7 @@ def cork_box(c):
     cx, cy = 7.2, 2.6
     c.segment((ring[0] + 0.35, ring[1] + 0.2), (cx - 1.0, cy - 0.6), color="muted", width=0.6)
     r = 0.6
-    for k, dx in enumerate((-1.0, 0.0, 1.0)):
+    for k, dx in ((0, -1.0), (2, 1.0), (1, 0.0)):         # the marked cell last, over its neighbours
         col = "accent" if k == 1 else "ink"
         c.polygon(hexagon(cx + dx * math.sqrt(3) * r, cy, r), color=col, width=1.6 if k == 1 else 0.8)
     c.region(hexagon(cx, cy, r), k=0.9)
@@ -48,5 +48,5 @@ def cork_box(c):
     c.text((cx, cy + r + 0.2), "one cork cell", pos="above")
 
     # the two counts
-    c.text((o[0] + s / 2, -0.95), "about 8000 in a cube of 1 mm", pos="below")
-    c.text((o[0] + s / 2, -1.65), "1,259,712,000 in a cubic inch (Hooke)", pos="below")
+    c.text((o[0] + s / 2, -0.75), "about 8000 in a cube of 1 mm", pos="below")
+    c.text((o[0] + s / 2, -1.2), "1,259,712,000 in a cubic inch (Hooke)", pos="below")

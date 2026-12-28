@@ -24,15 +24,15 @@ def honeycomb(c, x0, y0, cols, rows, r, color="ink", width=0.7, mark=None, thick
     walls Hooke drew. The cell at the centre of the field is returned as its corner list."""
     dx = math.sqrt(3) * r
     dy = 1.5 * r
-    for row in range(rows):
-        for col in range(cols):
-            cx = x0 + col * dx + (dx / 2 if row % 2 else 0)
-            cy = y0 + row * dy
-            accent = mark is not None and (col, row) == mark
-            col_ = "accent" if accent else color
-            wid = 1.6 if accent else width
-            c.polygon(hexagon(cx, cy, r), color=col_, width=wid)
-            if thick and not accent:
+    cells = [(col, row) for row in range(rows) for col in range(cols)]
+    for col, row in sorted(cells, key=lambda q: q == mark):          # the marked cell last, over its neighbours
+        cx = x0 + col * dx + (dx / 2 if row % 2 else 0)
+        cy = y0 + row * dy
+        accent = mark is not None and (col, row) == mark
+        col_ = "accent" if accent else color
+        wid = 1.6 if accent else width
+        c.polygon(hexagon(cx, cy, r), color=col_, width=wid)
+        if thick and not accent:
                 c.polygon(hexagon(cx, cy, r * 0.82), color="muted", width=0.4)
     return dx, dy
 

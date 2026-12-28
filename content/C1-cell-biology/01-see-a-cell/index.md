@@ -2,7 +2,7 @@
 title: See a cell
 ---
 
-::: figure fig:c1-01-opening-plate {fig=c1-01-opening-plate width=1 alt="Two pictures side by side, joined by a bracket marked 350 years. On the left, Robert Hooke's engraving of cork from 1665: rows of empty boxes, like a honeycomb seen from the side and from the end. On the right, a drawing of cork under a light microscope today, at the same magnification: the same rows of empty boxes. A scale bar of 100 micrometres stands under the right picture."}
+::: figure fig:c1-01-opening-plate {fig=c1-01-opening-plate width=1 alt="Two pictures side by side, joined by a bracket marked 350 years. On the left, a drawing after Robert Hooke's engraving of cork from 1665: rows of empty boxes with heavy walls, like a honeycomb seen from the end. On the right, a drawing of cork under a light microscope today, at the same magnification: the same rows of empty boxes. A scale bar of 100 micrometres stands under the right picture."}
 Left: cork as Robert Hooke drew it in 1665 [@hooke1665]. Right: cork under a light microscope today. He saw rows of little empty boxes and called them cells. We see the same boxes, and we have kept the word.
 :::
 

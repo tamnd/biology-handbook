@@ -23,29 +23,28 @@ def every_cell(c):
     # step 1: one cell
     c.circle((0, 0), R, color="ink", width=1.4)
     nucleus(c, 0, 0)
-    # step 2: the same cell pinched in the middle, the furrow in the accent
-    cx = 3.4
-    waist = 0.45
-    # a peanut: scale x by a waist function of y
+    # step 2: the same cell, longer and pinched in the middle, with the first of the new wall in the furrow
+    cx, waist = 3.5, 0.5
     pts = []
-    for deg in range(0, 361, 6):
+    for deg in range(0, 360, 6):
         t = math.radians(deg)
-        y = R * math.sin(t)
-        squeeze = 1 - (1 - waist) * math.exp(-(y * y) / 0.14)
-        pts.append((cx + R * math.cos(t) * squeeze, y))
+        x = 1.2 * math.cos(t)
+        pts.append((cx + x, 0.95 * math.sin(t) * (1 - waist * math.exp(-(x * x) / 0.12))))
     c.spline(pts, closed=True, color="ink", width=1.4)
-    nucleus(c, cx - 0.42, 0)
-    nucleus(c, cx + 0.42, 0)
-    c.spline([(cx, 0.52), (cx + 0.14, 0), (cx, -0.52)], color="accent", width=1.8)
-    c.spline([(cx, -0.52), (cx - 0.14, 0), (cx, 0.52)], color="accent", width=1.8)
+    nucleus(c, cx - 0.62, 0)
+    nucleus(c, cx + 0.62, 0)
+    for s in (-1, 1):
+        c.segment((cx, s * 0.47), (cx, s * 0.24), color="accent", width=2.0)
     # step 3: two cells with the new wall between them, in the accent
-    dx = 7.0
-    c.circle((dx - 0.62, 0), R * 0.86, color="ink", width=1.4)
-    c.circle((dx + 0.62, 0), R * 0.86, color="ink", width=1.4)
-    nucleus(c, dx - 0.62, 0)
-    nucleus(c, dx + 0.62, 0)
-    c.segment((dx, 0.60), (dx, -0.60), color="accent", width=2.0)
+    dx, r, off = 7.3, R * 0.86, 0.68
+    half = math.degrees(math.acos(off / r))
+    c.arc((dx - off, 0), r, half, 360 - half, color="ink", width=1.4)
+    c.arc((dx + off, 0), r, half - 180, 180 - half, color="ink", width=1.4)
+    nucleus(c, dx - off, 0)
+    nucleus(c, dx + off, 0)
+    wall = math.sqrt(r * r - off * off)
+    c.segment((dx, wall), (dx, -wall), color="accent", width=2.0)
     # arrows between the steps
-    c.arrow((1.4, 0), (2.1, 0), color="muted")
-    c.arrow((4.8, 0), (5.5, 0), color="muted")
-    bio.not_to_scale(c, (dx, -1.35))
+    c.arrow((1.25, 0), (2.05, 0), color="muted")
+    c.arrow((4.95, 0), (5.6, 0), color="muted")
+    bio.not_to_scale(c, (cx, -1.2))

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/C1-cell-biology/01-see-a-cell/summary.md
-source_hash: 45d4be12
+source_hash: e43c66c3
 translator: agent:vi-c1-01
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ reviewed_by: ""
 
 @fig:c1-01-summary-three-tools đặt cả chương vào một bức tranh.
 
-::: figure fig:c1-01-summary-three-tools {fig=c1-01-summary-three-tools width=0.95 alt="Ba cột: mắt thường, kính hiển vi quang học và kính hiển vi điện tử. Dưới mỗi cột, khoảng cách nhỏ nhất mà nó phân biệt được: một hạt cát khoảng 0.1 milimét; hai chấm cách nhau 0.2 micrômét; hai nguyên tử cách nhau 0.2 nanômét. Dưới mỗi cột, một thứ trong chương mà nó cho thấy: mắt một quả trứng ếch; kính hiển vi quang học một tế bào và nhân của nó; kính hiển vi điện tử một ribosome và một màng. Một cái thang độ dài nối ba cột."}
+::: figure fig:c1-01-summary-three-tools {fig=c1-01-summary-three-tools width=0.95 alt="Ba cột: mắt thường, kính hiển vi quang học và kính hiển vi điện tử. Dưới mỗi cột, khoảng cách nhỏ nhất mà nó phân biệt được: 0.1 milimét; 0.2 micrômét; 0.2 nanômét. Dưới mỗi cột, một thứ trong chương mà nó cho thấy: mắt một quả trứng ếch; kính hiển vi quang học một tế bào và nhân của nó; kính hiển vi điện tử một ribosome và một màng. Một cái thang độ dài ở dưới có một dấu mốc tại mỗi khoảng cách trong ba khoảng cách ấy."}
 Cả chương trong một bức tranh. Che hai hàng dưới và nói, với mỗi công cụ, nó thấy tinh tới đâu và một thứ của chương mà nó cho thấy.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Nhìn thấy cái rất nhỏ
 source: content/C1-cell-biology/01-see-a-cell/05-seeing-the-very-small.md
-source_hash: c620a90f
+source_hash: e6ff2c7a
 translator: agent:vi-c1-01
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Các độ dài của chương này trên một cái thang. Sóng của một el
 Phần thưởng là những chi tiết mà ánh sáng không bao giờ cho được. Một màng, quá mỏng để kính hiển vi quang học tách ra, hiện trong một kính hiển vi điện tử thành một đường đôi sắc nét. Những cỗ máy dựng nên protein hiện ra thành các hạt riêng rẽ. Các lớp gấp bên trong một ti thể, lớp vỏ quanh một virus, những sợi mảnh của bộ khung của một tế bào, tất cả hiện ra. @fig:c1-01-light-vs-electron đặt hai kính hiển vi cạnh nhau trên cùng một tế bào.
 
 ::: figure fig:c1-01-light-vs-electron {fig=c1-01-light-vs-electron width=0.95 alt="Hai bức tranh của cùng một góc một tế bào, đặt cạnh nhau. Bên trái, như một kính hiển vi quang học cho thấy: đường viền, nhân, và vài vệt nhoè mềm, không có gì sắc dưới một phần năm micrômét. Một thanh tỉ lệ một micrômét. Bên phải, như một kính hiển vi điện tử cho thấy: màng thành một đường đôi sắc nét, các hạt riêng rẽ là những cỗ máy dựng protein, và phần bên trong xếp lớp của một ti thể. Một thanh tỉ lệ 200 nanômét."}
-Cùng một mẩu của một tế bào bằng ánh sáng (trái) và bằng electron (phải). Kính hiển vi quang học cho cả tế bào và nhân của nó; kính hiển vi điện tử cho màng thành một đường đôi và những phần mà ánh sáng chỉ có thể làm nhoè. Bức bên phải là một ảnh hiển vi điện tử thật, dùng theo một giấy phép mở được ghi trong thư viện ảnh.
+Cùng một mẩu của một tế bào bằng ánh sáng (trái) và bằng electron (phải). Kính hiển vi quang học cho cả tế bào và nhân của nó; kính hiển vi điện tử cho màng thành một đường đôi và những phần mà ánh sáng chỉ có thể làm nhoè. Cả hai bức đều là hình vẽ.
 :::
 
 Có một cái giá, và nó đắt. Một kính hiển vi điện tử chỉ làm việc trong chân không, nên không sinh vật sống nào vào được. Mẫu vật phải được làm khô hoặc làm đông, cắt thành những lát mỏng hơn một tế bào rất nhiều, và thường được nhuộm bằng kim loại nặng để electron tán xạ. Mọi thứ bạn thấy trong đó đều chết và bất động. Đây là cuộc đánh đổi lớn. Kính hiển vi quang học cho thấy một tế bào sống đang bơi, đang phân chia, đang chảy, nhưng làm nhoè bất cứ gì dưới \qty{0.2}{\micro m}. Kính hiển vi điện tử cho thấy những phần tinh vi nhất với chi tiết sắc nét, nhưng chỉ của một tế bào đã bị giết và chuẩn bị sẵn. Không cái nào tự mình kể trọn câu chuyện, và một nhà sinh học dùng cả hai.

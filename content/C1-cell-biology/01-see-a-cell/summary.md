@@ -13,7 +13,7 @@ title: Summary
 
 @fig:c1-01-summary-three-tools puts the chapter on one picture.
 
-::: figure fig:c1-01-summary-three-tools {fig=c1-01-summary-three-tools width=0.95 alt="Three columns: the naked eye, the light microscope and the electron microscope. Under each, the smallest distance it can tell apart: a grain of sand about 0.1 millimetre; two dots 0.2 micrometres apart; two atoms 0.2 nanometres apart. Under each, one thing from the chapter it can show: the eye a frog egg; the light microscope a cell and its nucleus; the electron microscope a ribosome and a membrane. A ladder of lengths joins the three."}
+::: figure fig:c1-01-summary-three-tools {fig=c1-01-summary-three-tools width=0.95 alt="Three columns: the naked eye, the light microscope and the electron microscope. Under each, the smallest distance it can tell apart: 0.1 millimetre; 0.2 micrometres; 0.2 nanometres. Under each, one thing from the chapter it can show: the eye a frog egg; the light microscope a cell and its nucleus; the electron microscope a ribosome and a membrane. A ladder of lengths below carries a mark at each of the three distances."}
 The chapter in one picture. Cover the two lower rows and say, for each tool, how fine it can see and one thing of the chapter that it shows.
 :::
 

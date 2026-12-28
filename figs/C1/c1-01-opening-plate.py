@@ -15,10 +15,11 @@ GAP = 150                          # the space in micrometres between the two pi
 
 
 @figure("c1-01-opening-plate", size=(w(1), 2.5),
-        alt="Two honeycomb fields of empty cork boxes side by side, joined by a bracket marked 350 years. The left"
-            " field is drawn with heavy walls, as Hooke's engraving of 1665. The right field is a clean drawing of"
-            " cork under a light microscope today. One box in each field is in the accent colour, to show it is the"
-            " same box. A scale bar of 100 micrometres stands under the right field.")
+        alt="Two pictures side by side, joined by a bracket marked 350 years. On the left, a drawing after Robert"
+            " Hooke's engraving of cork from 1665: rows of empty boxes with heavy walls, like a honeycomb seen"
+            " from the end. On the right, a drawing of cork under a light microscope today, at the same"
+            " magnification: the same rows of empty boxes. A scale bar of 100 micrometres stands under the right"
+            " picture.")
 def opening_plate(c):
     dx = math.sqrt(3) * R
     dy = 1.5 * R
@@ -28,6 +29,6 @@ def opening_plate(c):
     top = (ROWS - 1) * dy + R + 18
     left_mid = (COLS - 1) * dx / 2
     right_mid = right_x + (COLS - 1) * dx / 2
-    c.brace((right_mid, top), (left_mid, top), "350 years", math=False)
+    c.brace((left_mid, top), (right_mid, top), "350 years", math=False)
     bar_y = -R - 20
     bio.scale_bar(c, (right_x, bar_y), 100)
