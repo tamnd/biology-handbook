@@ -10,9 +10,9 @@ HALF = math.radians(104.5) / 2
 
 
 @figure("f2-04-build-models", size=(w(0.8), 2.4),
-        alt="Left, a model of methane made from sweets and sticks: one central sweet with four sticks to four outer"
-            " sweets, spread to a tetrahedron. Right, a model of water: one central sweet with two sticks to two"
-            " sweets in a wide V, and two bare sticks for the lone pairs.")
+        alt="On the left, a model of methane made from sweets and sticks: one central sweet with four sticks to four"
+            " outer sweets, spread to a tetrahedron. On the right, a model of water: one central sweet with two"
+            " sticks to two sweets in a wide V, and two bare sticks standing for the two lone pairs.")
 def build_models(c):
     # methane model
     cc = (-2.4, 0.0)

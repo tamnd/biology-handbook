@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.26pt" height="85.13pt" viewBox="0 0 377.26 85.13">
 <!-- figure f2-09-chapter-map from figs/F2/f2-09-chapter-map.py, function chapter_map; fig:f2-09-chapter-map -->
-<metadata id="m3-figure">{"name": "f2-09-chapter-map", "source": "figs/F2/f2-09-chapter-map.py", "function": "chapter_map", "labels": ["fig:f2-09-chapter-map"], "sha256": "bb59cdaebc2908d06f7c4c0a77316c4ccaef4733c3386d9b5d9c55cb0c48ed67", "alt": "A path with six stops, left to right, each with a small icon. Air is a crowd, dots in a box. The gas laws, a box marked p V T. The air as a column, a tall box of thinning dots. Partial pressure, a box of two kinds of dot. Gases that dissolve, bubbles rising from a liquid. Oxygen to the blood, an S-shaped curve. The last stop sits a little above the line."}</metadata>
+<metadata id="m3-figure">{"name": "f2-09-chapter-map", "source": "figs/F2/f2-09-chapter-map.py", "function": "chapter_map", "labels": ["fig:f2-09-chapter-map"], "sha256": "0f1befc8cc405fa83c8af54968caecc22670daa598ec4389115ea1a22c9c9c9b", "alt": "A path with six stops, left to right, each with a small icon. Air is a crowd, dots flying in a box. The gas laws, a cylinder of gas with a piston and an arrow that pushes it in. The air as a column, a tall thinning column against a mountain. Partial pressure, a box of two kinds of dot with their shares. Gases that dissolve, bubbles rising from a liquid. Oxygen to the blood, an S-shaped curve. The last stop is drawn in colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

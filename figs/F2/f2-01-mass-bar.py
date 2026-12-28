@@ -18,10 +18,11 @@ PARTS = [
 
 
 @figure("f2-01-mass-bar", size=(w(0.9), 1.7),
-        alt="A horizontal bar read left to right. The leftmost part, about two thirds, is oxygen; then carbon, a"
-            " shorter part for hydrogen, a short part for nitrogen, together filling 96 percent under a bracket"
-            " marked 96 percent of the mass; the last 4 percent is one small part for all other elements. The"
-            " share of each part is printed below it.")
+        alt="A horizontal bar for the mass of a 70 kilogram body, read left to right. The leftmost part, about two"
+            " thirds of the bar, is oxygen. Next comes carbon, then a shorter part for hydrogen, then a short part"
+            " for nitrogen. Together these four fill 96 percent of the bar, marked by a bracket above them. The last"
+            " 4 percent at the right end is one small part labelled all other elements. The share of each element is"
+            " printed below it.")
 def mass_bar(c):
     x = 0.0
     four_end = 0.0

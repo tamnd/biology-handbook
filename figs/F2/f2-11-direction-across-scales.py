@@ -14,12 +14,12 @@ def up(v):
 
 
 @figure("f2-11-direction-across-scales", size=(w(1), 3.2),
-        alt="A vertical ladder of free energy in joules, climbing by factors of ten from about ten to the fifth up"
-            " to about ten to the seventh. Near the bottom, at about 50 kilojoules per mole, a line marked one ATP"
-            " spent on one coupled step. In the middle, at about 2800 kilojoules per mole, a line marked one mole of"
-            " glucose fully oxidised, with a note that the cell captures about a third as ATP. Near the top, at"
-            " about ten megajoules, a line marked a day of food for one adult. An arrow on the right reads: at every"
-            " rung a change runs down in free energy.")
+        alt="A vertical ladder of free energy in joules, climbing by factors of ten from ten to the fourth up to ten"
+            " to the seventh. Near the bottom, at about 50 kilojoules, a line marked one mole of ATP spent on a"
+            " coupled step. In the middle, at about 2800 kilojoules, a line marked one mole of glucose fully"
+            " oxidised, with a note that the cell captures about a third of it as ATP. Near the top, at about ten"
+            " megajoules, a line marked a day of food for one adult. An arrow on the right reads: at every rung a"
+            " change runs down in free energy, and the body stays ordered by pouring entropy out to its surroundings.")
 def direction_across_scales(c):
     c.arrow((0, 0), (0, up(1e7) + 0.45), width=0.9)
     c.text((0, up(1e7) + 0.48), "free energy (J)", pos="above")

@@ -12,10 +12,10 @@ AVG = 35.48
 
 
 @figure("f2-01-chlorine-average", size=(w(0.85), 2.5),
-        alt="A number line of mass from 34 to 38. A tall bar stands at mass 35, labelled 76 percent for"
-            " chlorine-35, and a shorter bar at mass 37, labelled 24 percent for chlorine-37. A dashed line stands"
-            " at 35.5, between the two bars but closer to 35, labelled the relative atomic mass. An arrow shows the"
-            " average leans towards the taller, more common bar.")
+        alt="A number line of mass from 34 to 38. Two bars stand on it: a tall bar at mass 35 labelled 76 percent for"
+            " chlorine-35, and a shorter bar at mass 37 labelled 24 percent for chlorine-37. A dashed line stands at"
+            " 35.5, between the two bars but closer to the 35 bar, labelled the relative atomic mass. An arrow shows"
+            " that the average leans towards the taller, more common bar.")
 def chlorine_average(c):
     c = Part(c, k=0.42)
     c.number_line(A, B, step=1.0, y=0.0)

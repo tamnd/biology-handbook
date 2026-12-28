@@ -12,10 +12,10 @@ WINDOWS = [(2, 2, "the stomach", None), (7.2, 6.95, "inside a cell", None), (7.4
 @figure("f2-15-buffers-across-scales", size=(w(1), 3.3),
         alt="A vertical pH scale from 1 at the bottom to 11 at the top. On the left, four weak acids are marked at"
             " their pKa values: acetic acid at 4.76, the carbonic acid pair at 6.1, the dihydrogenphosphate ion at"
-            " 7.2, and the ammonium ion at 9.25. On the right, three windows of body pH are shaded: the stomach near"
-            " pH 2, the inside of a cell near pH 7.2 beside the phosphate mark, and the blood near pH 7.4 beside the"
-            " carbonic acid mark. Lines join each body window to the buffer whose pKa is closest. A note reads each"
-            " buffer sits near the pH it holds.")
+            " 7.2, and the ammonium ion at 9.25. On the right, three windows of body pH are marked: the stomach near"
+            " pH 2, the inside of a cell near pH 7.2 beside the phosphate mark, and the blood near pH 7.4. A dashed"
+            " line joins the blood to the carbonic acid pair that holds it, a little more than one step lower. A note"
+            " reads each buffer sits near the pH it holds.")
 def buffers_across_scales(c):
     for i in range(50):
         a = 1 + i / 5

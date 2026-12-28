@@ -22,10 +22,11 @@ def Y(v):
 
 
 @figure("f2-05-strength-ladder", size=(w(0.85), 3.4),
-        alt="A vertical scale of energy per mole on a logarithmic axis from about 0.3 to 500 kilojoules per mole. Four"
-            " bands sit on it: covalent bonds high, from about 150 to 500; ionic attraction and the hydrogen bond"
-            " overlapping near 5 to 50; and van der Waals contacts low, below 2. A dashed accent line across the scale"
-            " marks the thermal energy at body heat, about 2.6 kilojoules per mole, cutting through the lowest band.")
+        alt="A vertical scale of energy per mole, drawn on a logarithmic axis from about 0.3 to 500 kilojoules per"
+            " mole. Four bands sit on it. At the top, covalent bonds, from about 150 to 500. Lower down, ionic"
+            " attraction and the hydrogen bond overlap near 5 to 50. Near the bottom, van der Waals contacts, below"
+            " 2. A dashed line across the whole scale marks the thermal energy at body heat, about 2.6 kilojoules per"
+            " mole, a little above the lowest band.")
 def strength_ladder(c):
     c.segment((0, 0), (0, 3.0), width=1.2)
     c.text((0, 3.05), "kJ/mol", pos="above", gap=1)

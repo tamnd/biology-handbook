@@ -7,6 +7,7 @@ from _f2_06 import CODE, facing, ion_ball, shell, w
 from _f2_kit import lines
 from bhb.figlib import figure
 
+PANELS = 5                 # one for each step of mech:f2-06-dissolve
 RNA, RCL = 0.075, 0.125    # inches; the sodium ion is the smaller one
 G = 0.205                  # the lattice spacing
 

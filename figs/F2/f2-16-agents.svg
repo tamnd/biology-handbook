@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.82pt" height="176.95pt" viewBox="0 0 339.82 176.95">
 <!-- figure f2-16-agents from figs/F2/f2-16-agents.py, function agents; fig:f2-16-agents -->
-<metadata id="m3-figure">{"name": "f2-16-agents", "source": "figs/F2/f2-16-agents.py", "function": "agents", "labels": ["fig:f2-16-agents"], "sha256": "53758c1b5681c0b243507bf32fa55298f4361af6408bfb3bbad2e8387934b3e8", "alt": "Two boxes joined by an arrow of electrons running left to right. The left box holds zinc metal, labelled the reducing agent: it gives electrons, so it is itself oxidised to a zinc ion. The right box holds a copper ion, labelled the oxidising agent: it takes electrons, so it is itself reduced to copper metal. The electron arrow carries two electrons from the zinc to the copper ion. A line below reads an agent is named for what it does to its partner, not for what happens to itself."}</metadata>
+<metadata id="m3-figure">{"name": "f2-16-agents", "source": "figs/F2/f2-16-agents.py", "function": "agents", "labels": ["fig:f2-16-agents"], "sha256": "009083ba731e985ffa852c9ecd7048f83f77496b0997e5908c78ae9dbf1f7a54", "alt": "A beaker of blue copper sulphate solution with a grey strip of zinc metal dipped in. Electrons flow as a labelled arrow from the zinc into the solution. The zinc strip is drawn thinning, labelled zinc loses electrons, reducing agent, oxidised. Red-brown copper settles on the strip and at the bottom, labelled copper gains electrons, oxidising agent, reduced. A side note reads the blue fades as copper ions leave the solution."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

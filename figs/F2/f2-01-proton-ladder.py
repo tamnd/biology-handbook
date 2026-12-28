@@ -12,11 +12,11 @@ DX, DY = 2.25, 0.5
 
 
 @figure("f2-01-proton-ladder", size=(w(0.85), 1.9),
-        alt="Ten small nuclei in a row that climbs a little to the right, one per element. Each nucleus shows the"
-            " right number of red protons. Below each is the element symbol and its atomic number Z, from hydrogen"
-            " with one proton and Z equals 1 to neon with ten and Z equals 10, through carbon at 6, nitrogen at 7"
-            " and oxygen at 8. The four elements of life, hydrogen, carbon, nitrogen and oxygen, stand on a tinted"
-            " patch.")
+        alt="A ladder of the first ten elements, one rung per element, climbing left to right. Each rung shows a"
+            " nucleus with the right number of red protons drawn as plus signs, and the element symbol and its atomic"
+            " number below. Hydrogen with one proton and Z equals 1, helium with two and Z equals 2, up through"
+            " carbon at Z equals 6, nitrogen at Z equals 7 and oxygen at Z equals 8, to neon at Z equals 10. The four"
+            " elements of life, carbon, nitrogen, oxygen and hydrogen, are marked in the accent colour.")
 def proton_ladder(c):
     for i, sym in enumerate(SYMBOLS):
         z = i + 1

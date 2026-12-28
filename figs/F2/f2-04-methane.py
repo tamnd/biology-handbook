@@ -12,8 +12,9 @@ NM = bio.shape.NM
 
 @figure("f2-04-methane", size=(w(0.7), 2.6),
         alt="A ball-and-stick model of methane: a central grey carbon ball joined by four sticks to four white"
-            " hydrogen balls. Two bonds point up and two point down, so the four spread to the corners of a"
-            " tetrahedron. The angle between two bonds, 109.5 degrees, is marked.")
+            " hydrogen balls. One bond points up and three point down and outwards, one of them towards the reader,"
+            " so the four spread to the corners of a tetrahedron. The angle between two bonds, 109.5 degrees, is"
+            " marked. A label reads CH4, tetrahedral.")
 def methane(c):
     part = mol.balls(c, "methane", at=(0.0, 0.0), sticks=True, letters=True)
     # the angle between the bond that points up and the one that points down to the right

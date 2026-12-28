@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.18pt" height="144.9pt" viewBox="0 0 298.18 144.9">
 <!-- figure f2-04-scale-ladder from figs/F2/f2-04-scale-ladder.py, function scale_ladder; fig:f2-04-scale-ladder -->
-<metadata id="m3-figure">{"name": "f2-04-scale-ladder", "source": "figs/F2/f2-04-scale-ladder.py", "function": "scale_ladder", "labels": ["fig:f2-04-scale-ladder"], "sha256": "421b0a05906458326597d5e3e1cca5ff2745320785460a8533341dbfec246c75", "sidecar": "bf65736112cdefb977a81385a5f36d29f1d84b95e46870336e03db70841934e2", "alt": "Four icons in a row, not to scale. One, a bent water molecule. Two, a fat chain with a kink where a double bond bends it. Three, a folded protein drawn as a looping ribbon. Four, a short stretch of the DNA double helix. A label under all four reads shape in space."}</metadata>
+<metadata id="m3-figure">{"name": "f2-04-scale-ladder", "source": "figs/F2/f2-04-scale-ladder.py", "function": "scale_ladder", "labels": ["fig:f2-04-scale-ladder"], "sha256": "17b3538c2729238dfb9b47c208f573f7952e3812473ceade69b571f93d8c26f5", "sidecar": "bf65736112cdefb977a81385a5f36d29f1d84b95e46870336e03db70841934e2", "alt": "Four icons in a row, not to scale. One, a bent water molecule, labelled water. Two, a fat chain with a kink where a double bond bends it, labelled a fat tail. Three, a folded protein drawn as a looping ribbon, labelled a protein. Four, a short stretch of the DNA double helix, labelled DNA. A label over all four reads shape in space."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

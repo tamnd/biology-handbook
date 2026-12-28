@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.1pt" height="160.74pt" viewBox="0 0 311.1 160.74">
 <!-- figure f2-03-salt-dissolves from figs/F2/f2-03-salt-dissolves.py, function salt_dissolves; fig:f2-03-salt-dissolves -->
-<metadata id="m3-figure">{"name": "f2-03-salt-dissolves", "source": "figs/F2/f2-03-salt-dissolves.py", "function": "salt_dissolves", "labels": ["fig:f2-03-salt-dissolves"], "sha256": "10f5feda9ff1be9c9bb19dde4bfb97a4eaa194919fed964cbcd8f0eced6e09dc", "alt": "On the left, a corner of the salt lattice at the edge of a block. On the right, free ions drifting in water: each positive sodium ion has several small water molecules turned so their negative side faces it, and each negative chlorine ion has water molecules turned so their positive side faces it. Arrows show single ions leaving the block and moving into the water."}</metadata>
+<metadata id="m3-figure">{"name": "f2-03-salt-dissolves", "source": "figs/F2/f2-03-salt-dissolves.py", "function": "salt_dissolves", "labels": ["fig:f2-03-salt-dissolves"], "sha256": "853e5e0f7a79914891908ece0efe606198305390f84b651b346da4f41bea9f8c", "alt": "On the left, a corner of the salt lattice at the edge of a block. On the right, free ions drifting in water: each positive sodium ion has several small water molecules turned so their negative side faces it, and each negative chlorine ion has water molecules turned so their positive side faces it. Arrows show single ions leaving the block and moving into the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -7,11 +7,12 @@ from bhb.figlib import figure
 
 
 @figure("f2-16-across-scales", size=(w(0.95), 2.9),
-        alt="A tall loop between two levels. At the bottom, a box of low-energy matter, carbon dioxide and water. At"
-            " the top, a box of high-energy matter, sugar and oxygen. On the left an upward arrow is labelled"
-            " photosynthesis, and a sun above it feeds the arrow; the label reads sunlight lifts electrons uphill. On"
-            " the right a downward arrow is labelled respiration; the label reads the electrons fall back to oxygen"
-            " and the energy powers life. The two arrows and two boxes make one closed loop.")
+        alt="A loop drawn as a wheel. On the left, the sun shines on a leaf, labelled photosynthesis, with an up"
+            " arrow showing electrons lifted from water onto carbon, making sugar and releasing oxygen. On the right,"
+            " an animal and a mitochondrion, labelled respiration, with a down arrow showing electrons falling from"
+            " sugar onto oxygen, making carbon dioxide and water and releasing energy. Sugar and oxygen pass from the"
+            " leaf side to the animal side along the top; carbon dioxide and water pass back along the bottom. In the"
+            " centre, a label reads light in, energy out.")
 def across_scales(c):
     sun(c, -2.22, 0.62)
     c.arrow((-2.02, 0.44), (-1.86, 0.24), color="#d99a2b", width=1.4)

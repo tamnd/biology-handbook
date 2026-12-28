@@ -10,12 +10,12 @@ HIGH = 2.8     # inches, from the sea to the summit
 
 
 @figure("f2-09-opening-plate", size=(w(1), 3.5),
-        alt="A tall column of air against the side of a mountain, from the sea at the bottom to the summit of Everest"
-            " at the top. At sea level the column is dense with dots, marked a pressure of about 100 kilopascals."
-            " Near the summit, almost nine kilometres up, the dots are thin and far apart, marked about 34"
-            " kilopascals, a third of the sea value. A small climber stands at the top. A key notes that the air is"
-            " about one fifth oxygen at both heights, so the thin air holds about a third as many oxygen molecules in"
-            " each breath.")
+        alt="A tall column of air drawn against the side of a mountain, from the sea at the bottom to the summit of"
+            " Everest at the top. At sea level the column is dense with dots, marked a pressure of about 100"
+            " kilopascals. Near the summit, almost nine kilometres up, the dots are thin and far apart, marked a"
+            " pressure of about 34 kilopascals, a third of the sea-level value. A small climber stands at the top. A"
+            " key shows that the air is about one fifth oxygen at both heights, so the thin air at the top holds"
+            " about a third as many oxygen molecules in each breath.")
 def opening_plate(c):
     column(c, 0, 0, 0.85, HIGH, 130)
     x = 2.35

@@ -55,10 +55,10 @@ def life(c, color):
 
 
 @figure("f2-02-chapter-map", size=(w(1), 1.6),
-        alt="A path with six stops, left to right, each with a small icon. Mendeleev's gaps, a row of tiles with one"
-            " empty. Shells, rings of dots around a core. Orbitals in pictures, a round cloud and a dumbbell cloud."
+        alt="A path with six stops, left to right, each with a small icon. Mendeleev's gaps, a table with an empty"
+            " square. Shells, rings of dots around a core. Orbitals in pictures, a round cloud and a dumbbell cloud."
             " The outer shell, one electron moving from a metal to a non-metal. Across the table, an arrow sweeping"
-            " over the grid. The table of life, a small grid with a few tiles shaded.")
+            " over the grid. The table of life, the coloured grid of the opening plate.")
 def chapter_map(c):
     stops(c, [(r"Mendeleev's\\gaps", gaps), ("Shells", shells), (r"Orbitals\\in pictures", orbitals),
               (r"The outer\\shell", outer), (r"Across\\the table", across), (r"The table\\of life", life)])

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.44pt" height="135.12pt" viewBox="0 0 288.44 135.12">
 <!-- figure f2-04-wedge-dash from figs/F2/f2-04-wedge-dash.py, function wedge_dash; fig:f2-04-wedge-dash -->
-<metadata id="m3-figure">{"name": "f2-04-wedge-dash", "source": "figs/F2/f2-04-wedge-dash.py", "function": "wedge_dash", "labels": ["fig:f2-04-wedge-dash"], "sha256": "9dd71db8c1b73abd268acafa7d9bd5c83c1ea419eb5a805097236f20d86fb55b", "alt": "Left, a key: a plain line labelled in the plane, a solid black triangle labelled toward you, and a line of growing hash marks labelled away from you. Right, methane drawn with these marks: a central carbon, C, with two plain bonds to hydrogens left and right, one solid wedge to a hydrogen below coming toward the reader, and one hashed wedge to a hydrogen above going back. The flat drawing stands for a tetrahedron."}</metadata>
+<metadata id="m3-figure">{"name": "f2-04-wedge-dash", "source": "figs/F2/f2-04-wedge-dash.py", "function": "wedge_dash", "labels": ["fig:f2-04-wedge-dash"], "sha256": "432402688d1b3c752851bad322e50a86affbf9bd52745e5c2ed52986c39acce4", "alt": "On the left, a legend: a plain line labelled in the plane, a solid black triangle labelled toward you, and a row of growing hash marks labelled away from you. On the right, methane drawn with these marks: a central carbon C with two plain bonds to hydrogens left and right, one solid wedge to a hydrogen below coming toward the reader, and one hashed wedge to a hydrogen above going back. A label reads methane on a flat page."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

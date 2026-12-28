@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="309.72pt" height="153.13pt" viewBox="0 0 309.72 153.13">
 <!-- figure f2-06-heat-compare from figs/F2/f2-06-heat-compare.py, function heat_compare; fig:f2-06-heat-compare -->
-<metadata id="m3-figure">{"name": "f2-06-heat-compare", "source": "figs/F2/f2-06-heat-compare.py", "function": "heat_compare", "labels": ["fig:f2-06-heat-compare"], "sha256": "54c10986b48f6ea5f4ed789550b949ea05a056d487b1e4122dd8a3a0bdc58cc9", "alt": "A horizontal bar chart of specific heat capacity in kilojoules per kilogram per kelvin for five materials. Water is the longest bar at about 4.2. Ethanol is about 2.4. Cooking oil is about 2.0. Dry soil is about 0.8. Iron is the shortest at about 0.45. A note reads: water needs the most heat to warm by one degree."}</metadata>
+<metadata id="m3-figure">{"name": "f2-06-heat-compare", "source": "figs/F2/f2-06-heat-compare.py", "function": "heat_compare", "labels": ["fig:f2-06-heat-compare"], "sha256": "3d92d0e4990f65deb473ebf151e4aa100e286602c5f9940f84337fea8fa53e14", "alt": "A horizontal bar chart of specific heat capacity in kilojoules per kilogram per kelvin for five materials. Water is the longest bar at about 4.2. Ethanol is about 2.4. Cooking oil is about 2.0. Dry soil is about 0.8. Iron is the shortest at about 0.45. A note reads: water needs the most heat to warm by one degree."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -12,7 +12,7 @@ import numpy as np
 @figure("f2-06-sweat-cooling", size=(w(0.75), 2.5),
         alt="A patch of warm skin with drops of sweat on it. Some water molecules are shown leaving the drops as"
             " vapour, each drawn with an arrow going up and a small tag marked heat carried away. The skin below the"
-            " drops is marked cooler. A caption notes that the fastest molecules leave, so what stays behind is"
+            " drops is marked cooler. A caption strip notes that the fastest molecules leave, so what stays behind is"
             " cooler.")
 def sweat_cooling(c):
     # the skin with three drops of sweat on it

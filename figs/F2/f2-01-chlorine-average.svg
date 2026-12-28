@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.13pt" height="123.07pt" viewBox="0 0 319.13 123.07">
 <!-- figure f2-01-chlorine-average from figs/F2/f2-01-chlorine-average.py, function chlorine_average; fig:f2-01-chlorine-average -->
-<metadata id="m3-figure">{"name": "f2-01-chlorine-average", "source": "figs/F2/f2-01-chlorine-average.py", "function": "chlorine_average", "labels": ["fig:f2-01-chlorine-average"], "sha256": "b6f791d817893a19b67a8b5e68cb9a1f94aa37535556712536207d73e6ab532f", "alt": "A number line of mass from 34 to 38. A tall bar stands at mass 35, labelled 76 percent for chlorine-35, and a shorter bar at mass 37, labelled 24 percent for chlorine-37. A dashed line stands at 35.5, between the two bars but closer to 35, labelled the relative atomic mass. An arrow shows the average leans towards the taller, more common bar."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-chlorine-average", "source": "figs/F2/f2-01-chlorine-average.py", "function": "chlorine_average", "labels": ["fig:f2-01-chlorine-average"], "sha256": "f707dafa2fc084a902e067e364422c143c8b9bee403fe28bf54b6368f215206e", "alt": "A number line of mass from 34 to 38. Two bars stand on it: a tall bar at mass 35 labelled 76 percent for chlorine-35, and a shorter bar at mass 37 labelled 24 percent for chlorine-37. A dashed line stands at 35.5, between the two bars but closer to the 35 bar, labelled the relative atomic mass. An arrow shows that the average leans towards the taller, more common bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

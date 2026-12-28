@@ -8,9 +8,9 @@ WIDE, HIGH, PITCH = 1.3, 1.6, 1.85
 
 @figure("f2-11-opening-plate", size=(w(1), 3.2),
         alt="Three glasses of water in a row, read left to right, with a time arrow beneath them pointing right. In"
-            " the first glass a single drop of dark dye has just fallen and sits as a tight blob near the top. In the"
-            " second glass the dye has spread into a loose cloud. In the third glass the dye has spread evenly, so"
-            " the whole glass is one pale, even colour. A curved arrow above the row, pointing from right back to"
+            " the first glass a single drop of dark dye has newly fallen and sits as a tight blob near the top. In"
+            " the second glass the dye has spread into a loose cloud. In the third glass the dye has spread evenly,"
+            " so the whole glass is one pale, even colour. A curved arrow above the row, pointing from right back to"
             " left, is crossed out, with a note that the even colour never gathers itself back into a drop.")
 def opening_plate(c):
     for i in range(3):

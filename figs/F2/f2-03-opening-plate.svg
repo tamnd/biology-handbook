@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.23pt" height="136.14pt" viewBox="0 0 377.23 136.14">
 <!-- figure f2-03-opening-plate from figs/F2/f2-03-opening-plate.py, function opening_plate; fig:f2-03-opening-plate -->
-<metadata id="m3-figure">{"name": "f2-03-opening-plate", "source": "figs/F2/f2-03-opening-plate.py", "function": "opening_plate", "labels": ["fig:f2-03-opening-plate"], "sha256": "f4fc65ac17e1a2be1a886fa280470a94486a826f5b4cfc6b49c87a942656bbdb", "alt": "Three boxes in a row, joined by arrows. On the left, a jar of soft grey sodium metal under oil, marked danger: it burns in water. In the middle, a flask of pale green chlorine gas, marked danger: it was used as a poison. On the right, a small heap of white table salt on a plate, marked safe: the salt of your food and your blood. A plus sign stands between the first two boxes and an arrow leads to the third."}</metadata>
+<metadata id="m3-figure">{"name": "f2-03-opening-plate", "source": "figs/F2/f2-03-opening-plate.py", "function": "opening_plate", "labels": ["fig:f2-03-opening-plate"], "sha256": "15e63748880c9f9f8dc82612269ff5571b68f6504a8e0d1196ffcf659a0a46cd", "alt": "Three boxes in a row, joined by arrows. On the left, a jar of soft grey sodium metal under oil, marked danger: it burns in water. In the middle, a flask of pale green chlorine gas, marked danger: it was used as a poison. On the right, a small heap of white table salt on a plate, marked safe: the salt of your food and your blood. A plus sign stands between the first two boxes and an arrow leads to the third."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

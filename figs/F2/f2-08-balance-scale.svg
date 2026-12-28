@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="286.04pt" height="209.96pt" viewBox="0 0 286.04 209.96">
 <!-- figure f2-08-balance-scale from figs/F2/f2-08-balance-scale.py, function balance_scale; fig:f2-08-balance-scale -->
-<metadata id="m3-figure">{"name": "f2-08-balance-scale", "source": "figs/F2/f2-08-balance-scale.py", "function": "balance_scale", "labels": ["fig:f2-08-balance-scale"], "sha256": "bd1de91cf2fcc4b6dbe3abdbae4e9f78a731a725fc175612e4045610f243d9c9", "alt": "Two balance scales, one above the other. The top scale is tilted: on its left pan is one methane unit and one oxygen unit, on its right pan one carbon dioxide and one water, and a note says the oxygen and hydrogen do not match. The bottom scale is level: on its left pan one methane and two oxygen, on its right pan one carbon dioxide and two water, and a note says one carbon, four hydrogen and four oxygen on each side."}</metadata>
+<metadata id="m3-figure">{"name": "f2-08-balance-scale", "source": "figs/F2/f2-08-balance-scale.py", "function": "balance_scale", "labels": ["fig:f2-08-balance-scale"], "sha256": "3b8d7104c0187d8bd2fde044d16d070b2162a600f88df49b746d0cde3d4c4c9d", "alt": "Two balance scales, one above the other. The top scale is tilted: on its left pan is one methane unit and one oxygen unit, on its right pan one carbon dioxide and one water, and a note says the oxygen and hydrogen do not match. The bottom scale is level: on its left pan one methane and two oxygen, on its right pan one carbon dioxide and two water, and a note says one carbon, four hydrogen and four oxygen on each side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

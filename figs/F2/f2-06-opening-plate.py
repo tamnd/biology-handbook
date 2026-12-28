@@ -2,8 +2,6 @@
 near 4 degrees, with fish alive below. Right: an imagined pond in which ice sank, frozen solid with the fish trapped.
 A bracket marked "ice floats" joins the two."""
 
-import math
-
 from _f2_06 import CODE, WATER, fish, w
 from bhb.figlib import figure, tint
 
@@ -25,9 +23,10 @@ def plant(c, x, y, h, color):
 
 @figure("f2-06-opening-plate", size=(w(1), 2.6),
         alt="Two ponds in winter, side by side. On the left, the real pond: a lid of ice floats on the top, and below"
-            " it the water is liquid, with fish alive in the dark. A thermometer in the deep water reads about 4"
-            " degrees Celsius. On the right, an imagined pond in which ice sinks: the pond has frozen solid from the"
-            " bottom up, and the fish are trapped in the ice. A bracket joins the two and is marked ice floats.")
+            " it the water is liquid, with fish and plants alive in the dark. A thermometer in the deep water reads"
+            " about 4 degrees Celsius. On the right, an imagined pond in which ice sinks: the pond has frozen solid"
+            " from the bottom up, and the fish are trapped in the ice. A bracket joins the two and is marked ice"
+            " floats.")
 def opening_plate(c):
     for x0, sinks in ((0, False), (2.8, True)):
         ice = tint(WATER, 0.88)

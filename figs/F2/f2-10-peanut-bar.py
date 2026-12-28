@@ -11,8 +11,8 @@ MEASURED, LABEL = 21 * KJ, 24 * KJ
 @figure("f2-10-peanut-bar", size=(w(0.7), 2.9),
         alt="A bar chart of energy per gram in kilojoules, with two bars. The left bar, measured by burning under a"
             " can, reaches about 21. The right bar, the food label value, reaches about 24. The measured bar is a"
-            " little shorter than the label bar. A bracket between the tops of the two bars is marked heat that"
-            " escaped.")
+            " little shorter than the label bar. A dashed box and a bracket above the measured bar fill the gap up to"
+            " the height of the label bar and are marked heat that escaped.")
 def peanut_bar(c):
     c.arrow((0, 0), (0, 27 * KJ), width=0.9)
     c.text((0, 27 * KJ + 0.03), "energy (kJ/g)", pos="above")

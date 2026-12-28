@@ -43,7 +43,7 @@ def spread(box, n, seed=1, top=None):
     rng, out = np.random.default_rng(seed), []
     thin = lambda y: 1.0 if top is None else pressure((y - y0) / (y1 - y0) * top, 1.0)
     for _ in range(n):
-        best, far = None, -1.0
+        best, far, tries = None, -1.0, 0
         while best is None or tries < 30:
             tries = 0 if best is None else tries + 1
             p = np.array([rng.uniform(x0, x1), rng.uniform(y0, y1)])

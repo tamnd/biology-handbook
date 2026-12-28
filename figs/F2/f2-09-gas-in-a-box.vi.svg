@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240.25pt" height="196.93pt" viewBox="0 0 240.25 196.93">
 <!-- figure f2-09-gas-in-a-box from figs/F2/f2-09-gas-in-a-box.py, function gas_in_a_box; fig:f2-09-gas-in-a-box -->
-<metadata id="m3-figure">{"name": "f2-09-gas-in-a-box", "source": "figs/F2/f2-09-gas-in-a-box.py", "function": "gas_in_a_box", "labels": ["fig:f2-09-gas-in-a-box"], "sha256": "7bdff4fd02d9fc76d974f5abfce9b95e4e96446b1643caf4e20669a5aeaa18bc", "sidecar": "df19821900d059111fd25fcca38384d0047bf772497a1cce2633c935e3c498c1", "alt": "A square box with about twenty small dots inside, each with a short arrow showing its direction of travel. The dots are far apart with empty space between them. A few are near the walls, bouncing off. The right wall is marked with many small outward arrows, the strikes of molecules that make the pressure on that wall."}</metadata>
+<metadata id="m3-figure">{"name": "f2-09-gas-in-a-box", "source": "figs/F2/f2-09-gas-in-a-box.py", "function": "gas_in_a_box", "labels": ["fig:f2-09-gas-in-a-box"], "sha256": "cc30f82e29756e19391f5899c19c66dea1b907ff05c160b674f5bd4cd29ed25f", "sidecar": "df19821900d059111fd25fcca38384d0047bf772497a1cce2633c935e3c498c1", "alt": "A square box with about twenty small dots inside, each with a short arrow showing its direction of travel. The dots are spread far apart with empty space between them. A few dots are near the walls with arrows bouncing off. One wall is marked with many small outward-pointing arrows, showing the strikes of molecules that together make the pressure on that wall."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

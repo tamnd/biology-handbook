@@ -5,11 +5,12 @@ from bhb.figlib import figure, tint
 
 
 @figure("f2-15-opening-plate", size=(w(1), 2.95),
-        alt="Two tall glasses side by side, each with a dropper of acid above it and a pH dial beside it. The left"
-            " glass holds plain water; a few drops of acid send its dial crashing from the middle, near pH 7, almost"
-            " to the bottom, near pH 2. The right glass holds a buffer; the same few drops of acid move its dial by"
-            " only a hair, and it stays near pH 7. A label reads the same drops of acid, two very different results."
-            " Below, a small drawing of a drop of blood with the number pH 7.4 printed on it.")
+        alt="Two tall glasses side by side, each with a dropper of acid above it and an upright pH scale with a"
+            " pointer beside it. The left glass holds plain water; a few drops of acid send its pointer crashing from"
+            " the middle, near pH 7, almost to the bottom, near pH 2. The right glass holds a buffer; the same few"
+            " drops of acid move its pointer by only a hair, and it stays near pH 7. A label reads the same drops of"
+            " acid, two very different results. On the far right, a drawing of a drop of blood with the number pH 7.4"
+            " printed on it.")
 def opening_plate(c):
     for x, fill, words, reading in ((0, tint("water", 0.72), "plain water", 2.3), (2.3, tint("plastid", 0.6), "a buffer", 6.85)):
         glass(c, x, 0, 0.8, 1.35, fill)

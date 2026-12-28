@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.11pt" height="119.99pt" viewBox="0 0 300.11 119.99">
 <!-- figure f2-04-build-models from figs/F2/f2-04-build-models.py, function build_models; fig:f2-04-build-models -->
-<metadata id="m3-figure">{"name": "f2-04-build-models", "source": "figs/F2/f2-04-build-models.py", "function": "build_models", "labels": ["fig:f2-04-build-models"], "sha256": "24dbbedf1a052f351afd9bcefdc09aeb0456cbddc059926888e3676691a85039", "alt": "Left, a model of methane made from sweets and sticks: one central sweet with four sticks to four outer sweets, spread to a tetrahedron. Right, a model of water: one central sweet with two sticks to two sweets in a wide V, and two bare sticks for the lone pairs."}</metadata>
+<metadata id="m3-figure">{"name": "f2-04-build-models", "source": "figs/F2/f2-04-build-models.py", "function": "build_models", "labels": ["fig:f2-04-build-models"], "sha256": "c44d4f5d6cfeae7d90a53cb6abf9126be493373849ac03f95818c056fc6de26b", "alt": "On the left, a model of methane made from sweets and sticks: one central sweet with four sticks to four outer sweets, spread to a tetrahedron. On the right, a model of water: one central sweet with two sticks to two sweets in a wide V, and two bare sticks standing for the two lone pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -51,9 +51,10 @@ STOPS = [(r"Air is\\a crowd", crowd), (r"The gas\\laws", laws), (r"The air as\\a
 
 
 @figure("f2-09-chapter-map", size=(w(1), 1.5),
-        alt="A path with six stops, left to right, each with a small icon. Air is a crowd, dots in a box. The gas"
-            " laws, a box marked p V T. The air as a column, a tall box of thinning dots. Partial pressure, a box of"
-            " two kinds of dot. Gases that dissolve, bubbles rising from a liquid. Oxygen to the blood, an S-shaped"
-            " curve. The last stop sits a little above the line.")
+        alt="A path with six stops, left to right, each with a small icon. Air is a crowd, dots flying in a box. The"
+            " gas laws, a cylinder of gas with a piston and an arrow that pushes it in. The air as a column, a tall"
+            " thinning column against a mountain. Partial pressure, a box of two kinds of dot with their shares."
+            " Gases that dissolve, bubbles rising from a liquid. Oxygen to the blood, an S-shaped curve. The last"
+            " stop is drawn in colour.")
 def chapter_map(c):
     stops(c, STOPS, r=0.34)

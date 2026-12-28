@@ -9,9 +9,9 @@ from bhb.figlib import figure, tint
 @figure("f2-08-opening-plate", size=(w(1), 3.2),
         alt="A large oak tree on a patch of ground. Thick arrows point into the leafy crown from the air, each"
             " labelled carbon dioxide. A thin arrow points up from the roots, labelled water. A short, faint arrow"
-            " from the soil is labelled minerals, only a trace. A bracket over the trunk and crown is labelled the dry"
-            " mass of the wood is about half carbon. A small panel at the bottom left shows a potted willow on a"
-            " balance, with the tree much heavier than the little soil it grew in.")
+            " from the soil is labelled minerals, only a trace. A bracket over the trunk and crown is labelled the"
+            " dry mass of the wood is about half carbon. A small panel at the bottom left shows a willow in its pot,"
+            " with two notes: the tree is heavier, the soil is the same.")
 def opening_plate(c):
     x = 2.65
     # the oak, with its roots under the ground

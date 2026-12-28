@@ -40,8 +40,8 @@ def hump(c, color):
         alt="A path with five stops, left to right. What a buffer is, a glass with a weak acid and its conjugate base"
             " drawn as two kinds of particle. How the pair holds the line, an arrow of added acid met by one partner."
             " The Henderson-Hasselbalch equation, the line pH equals pKa plus log of a ratio. Buffer capacity and the"
-            " useful range, a curve with a flat top and a marked band. The buffers of the body, a red blood cell"
-            " between a lung and a muscle. The last stop is drawn a little larger.")
+            " useful range, a curve with a rounded top and a marked band. The buffers of the body, a red blood cell"
+            " between a lung and a muscle. The last stop is drawn in colour.")
 def chapter_map(c):
     stops_map(c, [(r"What a\\buffer is", mixture), (r"How the pair\\holds the line", caught), (r"The Henderson-\\Hasselbalch equation", equation),
                   (r"Capacity and\\useful range", hump), (r"The buffers\\of the body", blood_icon)], r=0.4)

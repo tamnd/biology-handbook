@@ -12,10 +12,12 @@ SX, SY = 0.205, 0.021      # inches for 1 kPa and for 1 per cent
 
 @figure("f2-09-saturation-curve", size=(w(0.85), 2.9),
         alt="An S-shaped curve. The horizontal axis is oxygen partial pressure in kilopascals from 0 to 16. The"
-            " vertical axis is oxygen saturation in per cent from 0 to 100. The curve rises steeply, passes 50 per"
-            " cent near 3.6 kilopascals, then flattens near 98 per cent above about 8 kilopascals. A dotted line at"
-            " about 4 kilopascals meets the curve near 57 per cent, the summit value; one at about 13 kilopascals"
-            " meets it near 98 per cent, the sea-level value. A brace marks the large drop between them.")
+            " vertical axis is the oxygen saturation of haemoglobin in per cent from 0 to 100. The curve rises"
+            " steeply from the origin, passes through 50 per cent at about 3.6 kilopascals, then bends over and"
+            " flattens near 98 per cent above about 8 kilopascals. Two vertical dotted lines are marked: one at about"
+            " 13 kilopascals, the sea-level alveolar value, meeting the curve near 98 per cent; one at about 4"
+            " kilopascals, the Everest summit value, meeting the curve near 57 per cent. A bracket shows the large"
+            " drop in saturation between the two.")
 def saturation_curve(c):
     at = lambda p, s: (p * SX, s * SY)
     c.arrow((0, 0), at(17, 0), width=0.9)

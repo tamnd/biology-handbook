@@ -23,10 +23,11 @@ def bumps(x):
 
 
 @figure("f2-05-van-der-waals", size=(w(0.9), 2.4),
-        alt="On the left, two round electron clouds close together; in each the cloud has drifted to one side, giving"
-            " a small plus end and a small minus end, and the two line up plus to minus, joined by a faint dotted"
-            " line. On the right, two surfaces whose bumps and hollows match, fitting closely with many short dotted"
-            " contacts along the join; a third shape nearby does not match and makes only one contact.")
+        alt="On the left, two atoms drawn as round clouds of electrons, close together. In each, the electron cloud"
+            " has drifted to one side, giving the atom a small plus end and a small minus end, and the two atoms line"
+            " up plus to minus, joined by a faint dotted line. On the right, two molecular surfaces: one with bumps"
+            " and hollows, the other with matching hollows and bumps, fitting closely together with many short dotted"
+            " contacts along the join. A third shape nearby does not match and makes only one contact.")
 def van_der_waals(c):
     # left: two atoms, the electrons of both drifted the same way
     atom(c, 0)

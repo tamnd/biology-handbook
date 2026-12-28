@@ -21,10 +21,10 @@ def X(nm):
 
 
 @figure("f2-02-flame-colours", size=(w(0.9), 2.5), aspect="auto",
-        alt="A horizontal scale of visible light, from 400 nanometres on the left to 750 on the right. Three rows, one"
-            " for each metal. Lithium has one line at 671 nanometres. Sodium has one strong line at 589 nanometres."
-            " Potassium has two lines, one at 404 and one at 766 nanometres. Each line is drawn in a colour near its"
-            " true colour and labelled with the wavelength, and each row is labelled with the metal.")
+        alt="A horizontal band standing for visible light, from 400 nanometres on the left to 750 on the right. Above"
+            " it, three rows, one for each metal. Lithium has one line at 671 nanometres. Sodium has one strong line"
+            " at 589 nanometres. Potassium has two lines, one at 404 and one at 766 nanometres. Each line is drawn in"
+            " a colour near its true colour, and labelled with the metal and the wavelength.")
 def flame_colours(c):
     for name, y, lines in ROWS:
         c.segment((X(LO), y), (X(HI), y), color="light", width=0.5)

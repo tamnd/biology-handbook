@@ -9,12 +9,10 @@ NM = bio.shape.NM
 
 
 @figure("f2-04-shape-gallery", size=(w(1), 2.2),
-        alt="Four ball-and-stick molecules in a row. Carbon dioxide: a grey carbon between two red oxygens in a"
-            " straight line, labelled 2 directions, 0 lone pairs, linear, 180 degrees. Water: a red oxygen with two"
-            " white hydrogens in a wide V, labelled 4 directions, 2 lone pairs, bent, 104.5 degrees. Ammonia: a blue"
-            " nitrogen with three white hydrogens in a pyramid, labelled 4 directions, 1 lone pair, pyramid, 107"
-            " degrees. Methane: a grey carbon with four white hydrogens, labelled 4 directions, 0 lone pairs,"
-            " tetrahedral, 109.5 degrees.")
+        alt="Four ball-and-stick models in a row, each with its formula above and three labels below. Carbon dioxide:"
+            " two directions, zero lone pairs, linear, 180 degrees. Water: four directions, two lone pairs, bent,"
+            " 104.5 degrees. Ammonia: four directions, one lone pair, pyramid, 107 degrees. Methane: four directions,"
+            " zero lone pairs, tetrahedral, 109.5 degrees.")
 def shape_gallery(c):
     items = [
         ("carbon dioxide", r"\mathrm{CO_2}", "2 directions", "0 lone pairs", "linear, 180°"),

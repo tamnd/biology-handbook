@@ -26,9 +26,10 @@ def glass(c, x, cloudy=False):
 
 
 @figure("f2-05-lab-setup", size=(w(0.7), 2.3),
-        alt="A clear glass of water with a little cooking oil on the surface gathered into flat beads. Beside it a"
-            " bottle of washing-up liquid with one drop falling. An arrow leads to a second glass in which the oil has"
-            " broken into a cloudy haze of tiny droplets spread through the water.")
+        alt="A clear glass of water with a spoon pouring a little cooking oil onto the surface, where the oil gathers"
+            " into flat beads. Beside the glass stands a bottle of washing-up liquid with one drop falling from it."
+            " An arrow leads to a second glass, after the drop is stirred in, in which the oil has broken into a"
+            " cloudy haze of tiny droplets.")
 def lab_setup(c):
     glass(c, 0)
     # flat beads of oil on the water, and a spoon that pours more

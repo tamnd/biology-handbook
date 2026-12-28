@@ -35,11 +35,11 @@ def picture(c, x, y, atoms):
 
 
 @figure("f2-16-oxidation-number", size=(w(0.85), 3.3),
-        alt="A vertical scale of the oxidation number of carbon, marked from minus four at the bottom to plus four at"
-            " the top. Five carbon compounds sit at their oxidation numbers, from the bottom up: methane at minus four,"
-            " methanol at minus two, methanal at zero, methanoic acid at plus two and carbon dioxide at plus four. An"
-            " arrow pointing up the scale is labelled oxidation, the number rises, electrons lost. An arrow pointing"
-            " down is labelled reduction, the number falls, electrons gained.")
+        alt="A vertical ladder of carbon compounds, most reduced at the bottom and most oxidised at the top. From the"
+            " bottom: methane CH4 at minus 4, methanol CH3OH at minus 2, methanal HCHO at zero, methanoic acid HCOOH"
+            " at plus 2, carbon dioxide CO2 at plus 4. A scale down the side runs from minus 4 to plus 4. An up arrow"
+            " beside the ladder is labelled oxidation, electrons lost; a down arrow is labelled reduction, electrons"
+            " gained.")
 def oxidation_number(c):
     c.segment((0, -4 * STEP - 0.1), (0, 4 * STEP + 0.1), width=1.0)
     for n in range(-4, 5):

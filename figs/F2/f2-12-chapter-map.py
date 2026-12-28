@@ -44,10 +44,10 @@ def holds(c, color):
 
 @figure("f2-12-chapter-map", size=(w(1), 1.6),
         alt="A path with six stops, left to right, each with a small icon. How fast a reaction goes, a falling curve"
-            " of concentration against time. The rate law, the equation rate equals k times concentration. The"
+            " of concentration against time. The rate law, the rate constant k times the concentration of A. The"
             " half-life, a curve that halves in equal steps. The energy barrier, a hill between reactants and"
             " products. What a catalyst does, the same hill made lower. Enzymes, the fastest catalysts, a folded"
-            " protein holding a small molecule. The last two stops are drawn a little larger.")
+            " protein holding a small molecule. The last stop is drawn in colour.")
 def chapter_map(c):
     stops_map(c, [(r"How fast a\\reaction goes", falling), (r"The rate\\law", law), (r"The\\half-life", halves),
                   (r"The energy\\barrier", hill), (r"What a\\catalyst does", lower), (r"Enzymes, the\\fastest", holds)], r=0.34)

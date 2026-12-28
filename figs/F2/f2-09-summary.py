@@ -29,11 +29,12 @@ def blood(c):
 
 
 @figure("f2-09-summary", size=(w(0.95), 2.6),
-        alt="Four panels that trace one breath to the blood. First, a box of flying molecules with the ideal gas law"
-            " p V equals n R T. Second, a column of air against a mountain, the pressure a third at the summit."
-            " Third, two boxes of mixed gas, the oxygen share one fifth at both heights. Fourth, an S-shaped"
-            " saturation curve, the blood near full at the sea value and only about half full at the summit value."
-            " Below: the partial pressure of oxygen decides.")
+        alt="Four panels in a row that trace one breath to the blood. First, a box of flying molecules, pressure as"
+            " their strikes, with the ideal gas law p V equals n R T. Second, a tall column of air against a"
+            " mountain, pressure falling with height, about a third at the summit. Third, two boxes of mixed gas, the"
+            " oxygen share one fifth at both heights but its partial pressure far smaller at the summit. Fourth, an"
+            " S-shaped saturation curve, the blood near full at the sea value and only about half full at the summit"
+            " value. Below all four, a line reads: the partial pressure of oxygen decides.")
 def summary(c):
     panels(c, [(r"flying\\molecules", gas, "$pV = nRT$"), (r"the thinning\\column", thinning, r"a third\\at the top"),
                (r"the share\\of oxygen", shares, r"one fifth\\at both heights"),

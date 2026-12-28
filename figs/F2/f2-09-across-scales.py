@@ -41,10 +41,12 @@ STEPS = [
 
 
 @figure("f2-09-across-scales", size=(w(1), 2.9),
-        alt="A ladder of five rising steps, left to right. Step one, a single molecule striking a wall, almost"
-            " nothing. Step two, a box of flying molecules, their strikes making a pressure. Step three, a breath"
-            " into a lung, with the oxygen partial pressure marked. Step four, a red blood cell with haemoglobin"
-            " filling to a saturation. Step five, the atmosphere as a column against a mountain, the share of oxygen"
-            " staying one fifth. Along the bottom: at every scale, the partial pressure decides.")
+        alt="A ladder of five steps rising in size from left to right. Step one, a single molecule that hits a wall,"
+            " labelled one strike, almost nothing. Step two, a box of flying molecules, their many strikes adding to"
+            " a pressure. Step three, a breath drawn into a lung, with the oxygen partial pressure marked on the"
+            " alveolus. Step four, a red blood cell with haemoglobin filling to a saturation set by that partial"
+            " pressure. Step five, the whole atmosphere as a column against a mountain, the pressure and the oxygen"
+            " partial pressure falling with height. An arrow along the bottom reads: at every scale, the partial"
+            " pressure decides.")
 def across_scales(c):
     stairs(c, STEPS, "at every scale, the partial pressure decides")

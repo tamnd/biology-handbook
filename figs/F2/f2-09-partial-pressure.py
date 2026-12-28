@@ -10,10 +10,13 @@ WIDE, HIGH = 2.25, 1.3
 
 
 @figure("f2-09-partial-pressure", size=(w(0.95), 2.8),
-        alt="Two boxes of gas side by side, each with dark nitrogen dots and light oxygen dots in a ratio of about"
-            " four to one. The left box, sea level, is packed with dots; its bar shows a total of about 100"
-            " kilopascals, 79 of nitrogen and 21 of oxygen. The right box, Everest summit, holds the same ratio but"
-            " far fewer dots; its bar shows a total of about 34 kilopascals, 27 of nitrogen and 7 of oxygen.")
+        alt="Two boxes of gas side by side. Each holds two kinds of dot, dark for nitrogen and light for oxygen, in"
+            " the same ratio of about four to one. The left box, marked sea level, is packed with dots and shows a"
+            " total pressure of about 100 kilopascals, split into about 79 kilopascals of nitrogen and about 21"
+            " kilopascals of oxygen. The right box, marked Everest summit, holds the same ratio of dots but far fewer"
+            " of them, and shows a total pressure of about 34 kilopascals, split into about 27 kilopascals of"
+            " nitrogen and about 7 kilopascals of oxygen. A bar under each box breaks the total pressure into the two"
+            " partial pressures.")
 def partial_pressure(c):
     for x, n, title, n2, o2 in ((0, 45, "sea level, 100 kPa", 79, 21), (2.65, 15, "Everest summit, 34 kPa", 27, 7)):
         c.rounded_rect(x, 0, x + WIDE, HIGH, 0.05, width=1.1)

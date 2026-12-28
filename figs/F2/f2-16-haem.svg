@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="246.16pt" height="191.71pt" viewBox="0 0 246.16 191.71">
 <!-- figure f2-16-haem from figs/F2/f2-16-haem.py, function haem_group; fig:f2-16-haem -->
-<metadata id="m3-figure">{"name": "f2-16-haem", "source": "figs/F2/f2-16-haem.py", "function": "haem_group", "labels": ["fig:f2-16-haem"], "sha256": "8f661b135e45588feb8106b487f2b28a87085e7db5e8dbe10cbbbfefdf6060c0", "alt": "A schematic haem group. A flat square ring, the porphyrin, lies in the middle. At its centre is an iron atom. Four nitrogen atoms, one from each side of the ring, point inward and bond to the iron, holding it in the plane. Above the iron a small oxygen molecule, two joined atoms, is bound by a short bond. Below the iron a bond runs down to a label reading to the globin chain, a histidine. A note reads iron here cycles between iron two and iron three as it binds and gives up oxygen."}</metadata>
+<metadata id="m3-figure">{"name": "f2-16-haem", "source": "figs/F2/f2-16-haem.py", "function": "haem_group", "labels": ["fig:f2-16-haem"], "sha256": "3f74d753c72bca16e9d4223b440835f5584619a808cbc29d6548221b2f0d7cf2", "alt": "A flat porphyrin ring, seen from the side, drawn as four linked five-sided units making a square frame, with an iron ion labelled Fe at the centre. Four nitrogen atoms point inwards from the ring and hold the iron. Below the ring a protein chain, drawn as a coil, reaches up to hold the iron from underneath. Above the iron a small oxygen molecule, two joined circles, is bound. A label reads iron switches between Fe two plus and Fe three plus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

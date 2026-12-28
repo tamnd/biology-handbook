@@ -38,7 +38,7 @@ def push(c, color):
             " inside it. The equilibrium constant, the letter K above a fraction of products over reactants. The"
             " reaction quotient, a number line with Q on it and an arrow towards K. The reply to a change, a balance"
             " beam tipped by a hand. Equilibrium in the body, a red blood cell between a lung and a muscle. The last"
-            " stop is drawn a little larger.")
+            " stop is drawn in colour.")
 def chapter_map(c):
     stops_map(c, [(r"Nothing seems\\to change", both_ways), (r"The equilibrium\\constant", constant),
                   (r"The reaction\\quotient", quotient), (r"The reply\\to a change", push),

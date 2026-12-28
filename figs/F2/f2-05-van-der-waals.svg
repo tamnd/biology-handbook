@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.36pt" height="161.96pt" viewBox="0 0 338.36 161.96">
 <!-- figure f2-05-van-der-waals from figs/F2/f2-05-van-der-waals.py, function van_der_waals; fig:f2-05-van-der-waals -->
-<metadata id="m3-figure">{"name": "f2-05-van-der-waals", "source": "figs/F2/f2-05-van-der-waals.py", "function": "van_der_waals", "labels": ["fig:f2-05-van-der-waals"], "sha256": "a5f6b8effee4651caa428dbe8e972d49e273bc84eab965629d59dc2709417ad7", "alt": "On the left, two round electron clouds close together; in each the cloud has drifted to one side, giving a small plus end and a small minus end, and the two line up plus to minus, joined by a faint dotted line. On the right, two surfaces whose bumps and hollows match, fitting closely with many short dotted contacts along the join; a third shape nearby does not match and makes only one contact."}</metadata>
+<metadata id="m3-figure">{"name": "f2-05-van-der-waals", "source": "figs/F2/f2-05-van-der-waals.py", "function": "van_der_waals", "labels": ["fig:f2-05-van-der-waals"], "sha256": "dfb02a900544c2deea932ac22b94698e4ae2808f584f6f7fd5ab6747e72dca6c", "alt": "On the left, two atoms drawn as round clouds of electrons, close together. In each, the electron cloud has drifted to one side, giving the atom a small plus end and a small minus end, and the two atoms line up plus to minus, joined by a faint dotted line. On the right, two molecular surfaces: one with bumps and hollows, the other with matching hollows and bumps, fitting closely together with many short dotted contacts along the join. A third shape nearby does not match and makes only one contact."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

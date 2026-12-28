@@ -1,7 +1,5 @@
 """F2, Chapter 14, fig:titration. A weak acid titrated with a strong base; the half point reads the pKa."""
 
-import math
-
 from _f2_14 import CODE, w
 from _f2_kit import lines
 from bhb.figlib import figure

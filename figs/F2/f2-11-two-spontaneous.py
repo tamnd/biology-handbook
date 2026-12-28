@@ -26,11 +26,11 @@ def pouch(c, x, fill, grain, out):
 
 @figure("f2-11-two-spontaneous", size=(w(0.9), 2.7),
         alt="Two panels side by side. The left panel shows a hand warmer, a small pouch of iron powder, with wavy"
-            " heat arrows leaving it into the surroundings and a plus sign for heat out, marked iron rusts,"
-            " exothermic, and below it the words goes by itself. The right panel shows an instant cold pack, a pouch"
-            " of salt and water, with wavy heat arrows entering it from the surroundings and a minus sign for heat"
-            " taken in, marked salt dissolves, endothermic, and below it the words goes by itself. A line between"
-            " the panels asks: both run by themselves, so heat out cannot be the whole reason.")
+            " heat arrows leaving it into the surroundings, marked heat out, and the words iron rusts, exothermic,"
+            " and below it the words goes by itself. The right panel shows an instant cold pack, a pouch of salt and"
+            " water, with wavy heat arrows entering it from the surroundings, marked heat in, and the words salt"
+            " dissolves, endothermic, and below it the words goes by itself. A line below the panels says: both go by"
+            " themselves, so heat out is not the whole reason.")
 def two_spontaneous(c):
     pouch(c, 0, tint("ink", 0.85), tint("energy", 0.3), True)
     pouch(c, 2.4, tint("water", 0.65), "white", False)

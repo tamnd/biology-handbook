@@ -24,10 +24,10 @@ def card(c, x0, wide, head, sub, rows, color):
 
 
 @figure("f2-02-mendeleev-card", size=(w(0.85), 2.1),
-        alt="Two cards side by side. The left card, headed Predicted 1869, eka-aluminium, lists mass about 68,"
+        alt="Two cards side by side. The left card, headed Predicted 1869, eka-aluminium, lists atomic mass about 68,"
             " density about 5.9 times water, a low melting point, and an oxide of the form E two O three. The right"
-            " card, headed Found 1875, gallium, lists mass 69.7, density 5.9 times water, melting point 30 degrees,"
-            " and the oxide Ga two O three. Lines join each predicted value to the matching found value.")
+            " card, headed Found 1875, gallium, lists atomic mass 69.7, density 5.9 times water, melting point 30"
+            " degrees, and the oxide Ga two O three. Lines join each predicted value to the matching found value.")
 def mendeleev_card(c):
     card(c, 0.0, 1.95, "Predicted 1869", "eka-aluminium", [r[0] for r in ROWS], "muted")
     card(c, 2.45, 1.95, "Found 1875", "gallium", [r[1] for r in ROWS], "accent")

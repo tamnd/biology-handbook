@@ -7,11 +7,11 @@ from bhb.figlib import figure, tint
 
 
 @figure("f2-08-willow", size=(w(0.85), 2.4),
-        alt="A ledger of two balances. On the left, a young willow of 5 kilograms beside a pot of 200 kilograms of dry"
-            " soil. On the right, after five years, the willow weighs about 79 kilograms and the soil weighs about"
-            " 200 kilograms still. Below, two bars compare the change: the tree gained about 74 kilograms, drawn as a"
-            " tall bar; the soil lost only a few tens of grams, drawn as a sliver next to it that is almost invisible"
-            " at the same scale.")
+        alt="A ledger in pictures. On the left, a young willow of 5 kilograms in a pot with 200 kilograms of dry"
+            " soil. In the middle, after five years, the willow weighs about 79 kilograms and the soil weighs about"
+            " 200 kilograms still. To the right, two bars compare the change: the tree gained about 74 kilograms,"
+            " drawn as a tall bar; the soil lost only a few tens of grams, drawn as a sliver next to it that is"
+            " almost invisible at the same scale.")
 def willow(c):
     # the ledger: the tree and its pot, at the start and after five years
     for x, high, title, words in ((0.42, 0.62, "start", r"willow 5 kg\\soil 200 kg"),

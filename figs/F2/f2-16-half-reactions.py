@@ -6,11 +6,11 @@ from bhb.figlib import figure
 
 
 @figure("f2-16-half-reactions", size=(w(0.9), 2.35),
-        alt="Two half-reactions written one above the other, then added like a sum. The top line, the oxidation half,"
-            " reads zinc gives two electrons to become a zinc ion. The second line, the reduction half, reads a copper"
-            " ion takes two electrons to become copper metal. A horizontal rule sits below, as under a sum. The line"
-            " under the rule is the whole reaction, zinc plus a copper ion gives a zinc ion plus copper, with no"
-            " electrons left over. A note on the right reads two electrons given, two taken, so they cancel.")
+        alt="Two boxes stacked, the lower one set further to the right. The top box, labelled oxidation, shows zinc"
+            " metal turning into a zinc ion and releasing two electrons to the right. The bottom box, labelled"
+            " reduction, shows a copper ion taking in two electrons from the left and becoming copper metal. A pair"
+            " of arrows carries the two electrons from the top box to the bottom box. Below, the two lines are added"
+            " and the electrons cancel, leaving zinc plus copper ion gives zinc ion plus copper.")
 def half_reactions(c):
     ion, blue = "#e9ebee", "#7fb2e3"
     for x0, x1, y, name in ((0, 2.9, 0.75, "oxidation"), (1.75, 4.65, -0.35, "reduction")):

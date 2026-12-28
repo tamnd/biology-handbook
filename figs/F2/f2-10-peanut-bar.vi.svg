@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="232.36pt" height="201.09pt" viewBox="0 0 232.36 201.09">
 <!-- figure f2-10-peanut-bar from figs/F2/f2-10-peanut-bar.py, function peanut_bar; fig:f2-10-peanut-bar -->
-<metadata id="m3-figure">{"name": "f2-10-peanut-bar", "source": "figs/F2/f2-10-peanut-bar.py", "function": "peanut_bar", "labels": ["fig:f2-10-peanut-bar"], "sha256": "7e6cac0b97379aece0e1ecc9b2f6ff6b020040e5368ce09a99e1e88b32218075", "sidecar": "848d499eb61cec324cbb7bea231966f07a8787960b431e8ebf1a58a6cade02ce", "alt": "A bar chart of energy per gram in kilojoules, with two bars. The left bar, measured by burning under a can, reaches about 21. The right bar, the food label value, reaches about 24. The measured bar is a little shorter than the label bar. A bracket between the tops of the two bars is marked heat that escaped."}</metadata>
+<metadata id="m3-figure">{"name": "f2-10-peanut-bar", "source": "figs/F2/f2-10-peanut-bar.py", "function": "peanut_bar", "labels": ["fig:f2-10-peanut-bar"], "sha256": "690d2afa4d5543f31a6e15a3dde644d07046b6b9b83b141c18bfc50a58dafeff", "sidecar": "848d499eb61cec324cbb7bea231966f07a8787960b431e8ebf1a58a6cade02ce", "alt": "A bar chart of energy per gram in kilojoules, with two bars. The left bar, measured by burning under a can, reaches about 21. The right bar, the food label value, reaches about 24. The measured bar is a little shorter than the label bar. A dashed box and a bracket above the measured bar fill the gap up to the height of the label bar and are marked heat that escaped."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

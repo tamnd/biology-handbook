@@ -10,10 +10,11 @@ import numpy as np
 
 
 @figure("f2-06-strider", size=(w(0.95), 2.0),
-        alt="On the left, a water strider insect standing on the surface of a pond, its legs each pressing a small"
-            " dimple into the water without breaking through, with its body held clear of the surface. On the right, a"
-            " close view of one foot: the surface of the water bends down into a dimple under the foot, and small"
-            " arrows show the tight surface pushing back up on the foot.")
+        alt="On the left, a water strider insect standing on the surface of a pond, its six legs each pressing a"
+            " small dimple into the water without breaking through, with its body held clear of the surface. On the"
+            " right, a close view of one foot: the surface of the water bends down into a dimple under the foot, and"
+            " small arrows show the tight surface pushing back up on the foot. A caption notes the insect rests on"
+            " the skin, not in the water.")
 def strider(c):
     # left: the whole insect on the surface
     insect(c, (0, 0), s=1.0, bed=0.4)

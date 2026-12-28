@@ -23,7 +23,8 @@ def pair(c, x, left, right, bonds, title):
 @figure("f2-05-base-pairs", size=(w(0.95), 1.5),
         alt="Two base pairs drawn as flat shapes. On the left, adenine faces thymine, joined across the middle by two"
             " dotted lines, each a hydrogen bond. On the right, guanine faces cytosine, joined by three dotted lines."
-            " The ends of each dotted line are marked N or O. A label notes two bonds for A to T and three for G to C.")
+            " The donor and acceptor atoms at the ends of each dotted line are marked as nitrogen or oxygen. A label"
+            " notes two bonds for A to T and three bonds for G to C.")
 def base_pairs(c):
     pair(c, 0, "A", "T", [("N", "O"), ("N", "N")], "A\u2013T: 2 hydrogen bonds")
     pair(c, 2.75, "G", "C", [("O", "N"), ("N", "N"), ("N", "O")], "G\u2013C: 3 hydrogen bonds")

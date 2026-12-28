@@ -27,11 +27,11 @@ def wedge(c, p, q, wide=0.075):
 
 
 @figure("f2-04-wedge-dash", size=(w(0.95), 2.0),
-        alt="Left, a key: a plain line labelled in the plane, a solid black triangle labelled toward you, and a line"
-            " of growing hash marks labelled away from you. Right, methane drawn with these marks: a central carbon,"
-            " C, with two plain bonds to hydrogens left and right, one solid wedge to a hydrogen below coming toward"
-            " the reader, and one hashed wedge to a hydrogen above going back. The flat drawing stands for a"
-            " tetrahedron.")
+        alt="On the left, a legend: a plain line labelled in the plane, a solid black triangle labelled toward you,"
+            " and a row of growing hash marks labelled away from you. On the right, methane drawn with these marks: a"
+            " central carbon C with two plain bonds to hydrogens left and right, one solid wedge to a hydrogen below"
+            " coming toward the reader, and one hashed wedge to a hydrogen above going back. A label reads methane on"
+            " a flat page.")
 def wedge_dash(c):
     # the key
     c.segment((0.0, 0.5), (0.6, 0.5), color="ink", width=1.4)

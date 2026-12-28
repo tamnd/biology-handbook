@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.36pt" height="151.82pt" viewBox="0 0 338.36 151.82">
 <!-- figure f2-08-mole-road from figs/F2/f2-08-mole-road.py, function mole_road; fig:f2-08-mole-road -->
-<metadata id="m3-figure">{"name": "f2-08-mole-road", "source": "figs/F2/f2-08-mole-road.py", "function": "mole_road", "labels": ["fig:f2-08-mole-road"], "sha256": "ac83347b261960565780c0a32df0f18265630d74364617a601e07e73f043170a", "alt": "A road map with four boxes in a U shape. Top left, mass of substance A in grams. An arrow down labelled divide by the molar mass of A leads to moles of A. An arrow right labelled multiply by the ratio from the equation leads to moles of B. An arrow up labelled multiply by the molar mass of B leads to the top right box, mass of substance B in grams. A dashed arrow straight across the top from mass A to mass B is crossed out, to show you cannot go that way."}</metadata>
+<metadata id="m3-figure">{"name": "f2-08-mole-road", "source": "figs/F2/f2-08-mole-road.py", "function": "mole_road", "labels": ["fig:f2-08-mole-road"], "sha256": "6523ef1e1b5057d694b9ec5a8748f1056824b0caa693d9fd64e20897c9973af8", "alt": "A road map with four boxes in a U shape. Top left, mass of substance A in grams. An arrow down labelled divide by the molar mass of A leads to moles of A. An arrow right labelled multiply by the ratio from the equation leads to moles of B. An arrow up labelled multiply by the molar mass of B leads to the top right box, mass of substance B in grams. A dashed arrow straight across the top from mass A to mass B is crossed out, to show you cannot go that way."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

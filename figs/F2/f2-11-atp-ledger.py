@@ -19,9 +19,10 @@ def phosphates(c, x, y, n, r=0.15, pitch=0.42):
             " chain of three linked phosphate circles, plus a water molecule H O H. On the right, the products: ADP"
             " drawn as two linked phosphate circles, plus a free phosphate group with an O H, and the broken-off"
             " hydrogen of water joined on. Between them, a note lists bonds broken, the phosphate to phosphate link"
-            " and an O H of water, and bonds made, a new O H on the phosphate and a new O H on the ADP. To the side,"
-            " an energy diagram shows the reactants high and the products lower by about 30 kilojoules per mole,"
-            " marked delta G negative, with a caption that the products are more stable.")
+            " and an O H of water, and bonds made, the O H of water on the phosphate and its H on the ADP. To the"
+            " side, an energy diagram shows the reactants high and the products lower by about 30 kilojoules per"
+            " mole, marked delta G negative, with a caption that the products are more stable, not that the broken"
+            " bond released energy.")
 def atp_ledger(c):
     c.text((0.42, 0.24), "ATP", pos="above")
     phosphates(c, 0, 0, 3)

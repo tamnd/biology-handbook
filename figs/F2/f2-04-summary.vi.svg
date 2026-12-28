@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.78pt" height="84.02pt" viewBox="0 0 357.78 84.02">
 <!-- figure f2-04-summary from figs/F2/f2-04-summary.py, function summary; fig:f2-04-summary -->
-<metadata id="m3-figure">{"name": "f2-04-summary", "source": "figs/F2/f2-04-summary.py", "function": "summary", "labels": ["fig:f2-04-summary"], "sha256": "64dd9d2f0d9b1762a878185c07852d49cf391f6ab5f6ade524ddde6cbb63e5af", "sidecar": "baa28e1554d316870b649ea6726bb7b5cc8b8944f0a193270ecb4805602e4b1a", "alt": "Three boxes joined by arrows. First box, electron pairs keep apart. Arrow to second box, the shape of the molecule. A second input, uneven sharing of electrons, also feeds the third box. Third box, a polar molecule, with a plus end and a minus end."}</metadata>
+<metadata id="m3-figure">{"name": "f2-04-summary", "source": "figs/F2/f2-04-summary.py", "function": "summary", "labels": ["fig:f2-04-summary"], "sha256": "5fb53ee5c3173f714845bb6d38483bfc9f28b3407827d0066538fdf15759d6a9", "sidecar": "d975b289c82e7758c30ee365ca54662e935c11a2ddd532f912344513f8a5852c", "alt": "Three boxes joined by arrows. First box, electron pairs keep apart. An arrow to the second box, the shape of the molecule. A second input, uneven sharing of electrons, also feeds the third box. Third box, a polar molecule, with a plus end and a minus end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

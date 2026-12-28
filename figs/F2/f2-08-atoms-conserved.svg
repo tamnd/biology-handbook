@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.04pt" height="130.91pt" viewBox="0 0 338.04 130.91">
 <!-- figure f2-08-atoms-conserved from figs/F2/f2-08-atoms-conserved.py, function atoms_conserved; fig:f2-08-atoms-conserved -->
-<metadata id="m3-figure">{"name": "f2-08-atoms-conserved", "source": "figs/F2/f2-08-atoms-conserved.py", "function": "atoms_conserved", "labels": ["fig:f2-08-atoms-conserved"], "sha256": "d20f75282ee04fb10514a7d5a04bc5570e31f0b093827e5ff491c6f462851a2c", "alt": "A reaction drawn as atoms, left to right across an arrow. On the left, one methane molecule, a carbon with four hydrogens, beside two oxygen molecules, each a pair of oxygen atoms. On the right, one carbon dioxide molecule, a carbon with two oxygens, beside two water molecules, each an oxygen with two hydrogens. A tally under each side counts the atoms: one carbon, four hydrogen and four oxygen on both sides. The counts match."}</metadata>
+<metadata id="m3-figure">{"name": "f2-08-atoms-conserved", "source": "figs/F2/f2-08-atoms-conserved.py", "function": "atoms_conserved", "labels": ["fig:f2-08-atoms-conserved"], "sha256": "8d15e6116caf63dbaef9ea05a266094c5ae1f1933423ab8411b58bde06d10b62", "alt": "A reaction drawn as atoms, left to right across an arrow. On the left, one methane molecule, a carbon with four hydrogens, beside two oxygen molecules, each a pair of oxygen atoms. On the right, one carbon dioxide molecule, a carbon with two oxygens, beside two water molecules, each an oxygen with two hydrogens. A tally under each side counts the atoms: one carbon, four hydrogen and four oxygen on both sides. The counts match."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

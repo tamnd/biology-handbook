@@ -8,11 +8,11 @@ TOP, MIDDLE, BOTTOM = 0.0, -111 * KJ, -394 * KJ
 
 
 @figure("f2-10-hess-cycle", size=(w(0.9), 3.1),
-        alt="A triangle of three energy levels for burning carbon. The top level is carbon plus oxygen. A long arrow"
-            " down the right side goes straight to the bottom level, carbon dioxide, marked minus 394 kilojoules per"
-            " mole. On the left, two shorter arrows pass through a middle level, carbon monoxide: the first from the"
-            " top to the middle marked minus 111 kilojoules per mole, the second from the middle to the bottom marked"
-            " minus 283 kilojoules per mole. The two left steps add to the one right step.")
+        alt="Three energy levels for burning carbon. The top level is carbon plus oxygen. A long arrow down the right"
+            " side goes straight to the bottom level, carbon dioxide, marked minus 394 kilojoules per mole. On the"
+            " left, two shorter arrows pass through a middle level, carbon monoxide: the first from the top to the"
+            " middle marked minus 111 kilojoules per mole, the second from the middle to the bottom marked minus 283"
+            " kilojoules per mole. The two left steps add to the one right step.")
 def hess_cycle(c):
     level(c, 0, 3.6, TOP)
     c.label((1.8, TOP), r"\mathrm{C} + \mathrm{O_2}", pos="above")

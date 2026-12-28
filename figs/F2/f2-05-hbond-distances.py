@@ -21,8 +21,8 @@ def X(nm):
 @figure("f2-05-hbond-distances", size=(w(0.8), 2.0),
         alt="A dot plot of 32 hydrogen-bond lengths measured in entry 1BNA. The horizontal axis is length in"
             " nanometres from 0.25 to 0.34. The dots are split into two rows by bond type: nitrogen to nitrogen, and"
-            " nitrogen to oxygen. Both rows cluster near 0.28 nanometres. A vertical line marks the mean near 0.28"
-            " nanometres.")
+            " nitrogen to oxygen. Both rows cluster near 0.28 nanometres. A vertical line marks the mean at about"
+            " 0.28 nanometres.")
 def hbond_distances(c):
     rows = list(csv.DictReader(open(DATA, encoding="utf-8")))
     nm = [float(r["length_nm"]) for r in rows]

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.23pt" height="104.93pt" viewBox="0 0 358.23 104.93">
 <!-- figure f2-01-summary from figs/F2/f2-01-summary.py, function summary; fig:f2-01-summary -->
-<metadata id="m3-figure">{"name": "f2-01-summary", "source": "figs/F2/f2-01-summary.py", "function": "summary", "labels": ["fig:f2-01-summary"], "sha256": "b44a783ba4b9ff7b7e72badeea8dc721bea12730ec7881ecf3e07c3eb24d3e99", "alt": "Three panels. The first, the body, a bar split into oxygen, carbon, hydrogen and nitrogen filling 96 percent with a small rest. The second, the atom, a faint electron cloud with a small nucleus of protons and neutrons at its centre. The third, the element and the isotope, two nuclei with 6 protons each, one with 6 neutrons and one with 8."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-summary", "source": "figs/F2/f2-01-summary.py", "function": "summary", "labels": ["fig:f2-01-summary"], "sha256": "dd18234ae7fc9121acb253119833f2c2aab97a10c3ad05f2201b818633f7e089", "alt": "Three panels left to right. The first, the body, a bar split into oxygen, carbon, hydrogen and nitrogen filling 96 percent and a small rest. The second, the atom, a fuzzy electron cloud with a small nucleus of protons and neutrons at its centre. The third, the element and the isotope, two nuclei with 6 protons each, one with 6 neutrons and one with 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

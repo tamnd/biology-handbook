@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="173.96pt" height="182pt" viewBox="0 0 173.96 182">
 <!-- figure f2-03-salt-lattice from figs/F2/f2-03-salt-lattice.py, function salt_lattice; fig:f2-03-salt-lattice -->
-<metadata id="m3-figure">{"name": "f2-03-salt-lattice", "source": "figs/F2/f2-03-salt-lattice.py", "function": "salt_lattice", "labels": ["fig:f2-03-salt-lattice"], "sha256": "d389d552110e8c7fe66eeb1cdcad2503399864ba248b46a640fb2f77810d5950", "sidecar": "3f87d5923e2d2bbe021a3618a8e1fddfa346ee9c1af06eb90872014e9e38f9ea", "alt": "A cube built of small balls in a checkerboard of two kinds. Smaller balls marked with a plus sign and larger balls marked with a minus sign sit at the corners of a repeating grid, so that every plus ball has minus balls as its nearest neighbours above, below and to each side, and the other way round. Light lines join the nearest neighbours to show the regular packing."}</metadata>
+<metadata id="m3-figure">{"name": "f2-03-salt-lattice", "source": "figs/F2/f2-03-salt-lattice.py", "function": "salt_lattice", "labels": ["fig:f2-03-salt-lattice"], "sha256": "bd517304ed614368ec2159dd6066f0e2874fa472f322a7cb5542356bd506f205", "sidecar": "3f87d5923e2d2bbe021a3618a8e1fddfa346ee9c1af06eb90872014e9e38f9ea", "alt": "A cube built of small balls in a checkerboard of two kinds. Smaller balls marked with a plus sign and larger balls marked with a minus sign sit at the corners of a repeating grid, so that every plus ball has minus balls as its nearest neighbours above, below and to each side, and the other way round. Light lines join the nearest neighbours to show the regular packing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

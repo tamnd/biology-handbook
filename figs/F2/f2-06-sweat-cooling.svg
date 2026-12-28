@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.66pt" height="159.86pt" viewBox="0 0 280.66 159.86">
 <!-- figure f2-06-sweat-cooling from figs/F2/f2-06-sweat-cooling.py, function sweat_cooling; fig:f2-06-sweat-cooling -->
-<metadata id="m3-figure">{"name": "f2-06-sweat-cooling", "source": "figs/F2/f2-06-sweat-cooling.py", "function": "sweat_cooling", "labels": ["fig:f2-06-sweat-cooling"], "sha256": "53726ca67765a0963092e39f4338988ebb1a32786c631b4226b7c08eb790f02c", "alt": "A patch of warm skin with drops of sweat on it. Some water molecules are shown leaving the drops as vapour, each drawn with an arrow going up and a small tag marked heat carried away. The skin below the drops is marked cooler. A caption notes that the fastest molecules leave, so what stays behind is cooler."}</metadata>
+<metadata id="m3-figure">{"name": "f2-06-sweat-cooling", "source": "figs/F2/f2-06-sweat-cooling.py", "function": "sweat_cooling", "labels": ["fig:f2-06-sweat-cooling"], "sha256": "39db173a6c89d219037299397b6496a44ed556b1b0b519c16870a2f4cf6998ba", "alt": "A patch of warm skin with drops of sweat on it. Some water molecules are shown leaving the drops as vapour, each drawn with an arrow going up and a small tag marked heat carried away. The skin below the drops is marked cooler. A caption strip notes that the fastest molecules leave, so what stays behind is cooler."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

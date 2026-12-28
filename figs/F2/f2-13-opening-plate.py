@@ -34,7 +34,7 @@ def chemist(c, x, y):
         alt="Two scenes joined by a wide double-headed arrow. On the left, a shallow salt lake in the Egyptian"
             " desert, with a white crust of soda along its shore and palm trees behind. A chemist in early"
             " nineteenth-century dress stoops to scrape the crust. On the right, a laboratory flask in which the same"
-            " reaction runs the other way: limestone and salt go in, and soda and a calcium salt come out. A label"
+            " reaction runs the other way: soda and a calcium salt go in, and limestone and salt come out. A label"
             " under the arrow reads the same reaction runs both ways, and which way depends on how much of each"
             " substance is present.")
 def opening_plate(c):

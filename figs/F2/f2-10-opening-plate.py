@@ -46,9 +46,9 @@ def guinea_pig(c, x, y):
 
 
 @figure("f2-10-opening-plate", size=(w(1), 3.5),
-        alt="Two drawings side by side, joined to one row of melted water below. On the left, a guinea pig sits in a"
+        alt="Two drawings side by side, each with a jar of melted water below. On the left, a guinea pig sits in a"
             " basket inside a double-walled metal pail packed with ice. On the right, a small heap of charcoal burns"
-            " in the same kind of ice pail. Both pails drip melted water into a measuring jar below, and both give"
+            " in the same kind of ice pail. Each pail drips melted water into its own measuring jar, and both give"
             " off a puff of carbon dioxide at the top. The two jars hold about the same amount of water, showing that"
             " the animal and the fire gave out about the same heat for the same carbon dioxide.")
 def opening_plate(c):

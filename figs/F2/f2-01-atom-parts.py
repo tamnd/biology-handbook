@@ -12,11 +12,12 @@ R = 4.0                                 # the radius of the drawn electron cloud
 
 
 @figure("f2-01-atom-parts", size=(w(0.75), 3.0),
-        alt="A single atom as a faint fuzzy ball of electron cloud, darkest near the middle and fading to nothing"
-            " at the edge. At the centre is a small dense knot, the nucleus, drawn far too large to be to scale,"
-            " holding red protons with a plus and plain grey neutrons. A label points to the cloud and reads electrons, a smear of"
-            " negative charge, not tracks. A note says the real nucleus is about one hundred thousand times smaller"
-            " than the atom. A key names the proton and the neutron. No electron is drawn as a dot on a ring.")
+        alt="A single atom drawn as a faint, fuzzy ball of electron cloud, darkest near the middle and fading to"
+            " nothing at the edge. At the very centre is a small dense knot, the nucleus, drawn far too large to be"
+            " to scale, holding a few red protons marked with a plus and plain grey neutrons. A label points to the"
+            " cloud and reads electrons, a smear of negative charge, not tracks. A scale note says the real nucleus"
+            " is about one hundred thousand times smaller than the whole atom. No electron is drawn as a dot on a"
+            " ring.")
 def atom_parts(c):
     cloud(c, 0, 0, R, seed=1, dots=900, size=0.09)
     nucleus(c, 0, 0, 4, 4, r=0.34)

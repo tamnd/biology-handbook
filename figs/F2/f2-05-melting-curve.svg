@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="274.2pt" height="180.92pt" viewBox="0 0 274.2 180.92">
 <!-- figure f2-05-melting-curve from figs/F2/f2-05-melting-curve.py, function melting_curve; fig:f2-05-melting-curve -->
-<metadata id="m3-figure">{"name": "f2-05-melting-curve", "source": "figs/F2/f2-05-melting-curve.py", "function": "melting_curve", "labels": ["fig:f2-05-melting-curve"], "sha256": "8e3fe3d0165206b40be3725961de9b7679000c16e314db73e0112b8ca70d49bd", "alt": "A graph. The horizontal axis is temperature in degrees Celsius from 60 to 100. The vertical axis is the relative ultraviolet light absorbed, from 1.0 to about 1.4. Two S-shaped curves rise from a low flat part to a high flat part. The left curve, labelled lower in G and C, rises earlier near 72 degrees. The right curve, labelled higher in G and C, rises later near 84 degrees. A dotted line marks the midpoint of each rise as its melting temperature."}</metadata>
+<metadata id="m3-figure">{"name": "f2-05-melting-curve", "source": "figs/F2/f2-05-melting-curve.py", "function": "melting_curve", "labels": ["fig:f2-05-melting-curve"], "sha256": "335153cc6eb33b64476d0d1c5d7435e4055e7f4ff33953e9b1b4ac19c4175bbc", "alt": "A graph. The horizontal axis is temperature in degrees Celsius from about 60 to 100. The vertical axis is the relative ultraviolet light absorbed, from 1.0 to about 1.4. Two S-shaped curves rise from a low flat part to a high flat part. The left curve, labelled lower in G and C, rises earlier. The right curve, labelled higher in G and C, rises later. A dotted line marks the midpoint of each rise as its melting temperature."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

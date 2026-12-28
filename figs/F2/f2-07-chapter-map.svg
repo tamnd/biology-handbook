@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.78pt" height="111.44pt" viewBox="0 0 366.78 111.44">
 <!-- figure f2-07-chapter-map from figs/F2/f2-07-chapter-map.py, function chapter_map; fig:f2-07-chapter-map -->
-<metadata id="m3-figure">{"name": "f2-07-chapter-map", "source": "figs/F2/f2-07-chapter-map.py", "function": "chapter_map", "labels": ["fig:f2-07-chapter-map"], "sha256": "1f71cacff5fff09ebf60d11cc745543e44a59bd617718c6edf0175aa8297bb27", "alt": "A row of five numbered boxes joined left to right by arrows, each with a short title: counting by weighing, molar mass, concentration, dilution, recipes for a solution. A branch arrow drops from box five to a sixth box below, labelled home lab, a drink of a known strength."}</metadata>
+<metadata id="m3-figure">{"name": "f2-07-chapter-map", "source": "figs/F2/f2-07-chapter-map.py", "function": "chapter_map", "labels": ["fig:f2-07-chapter-map"], "sha256": "b5f9934f0dcdf69a05173c435c3a5a594539c2053ee20898fc8347c92a0aee88", "alt": "A row of five numbered boxes joined left to right by arrows, each with a short title: counting by weighing, molar mass, concentration, dilution, recipes for a solution. A branch arrow drops from box five to a sixth box below, labelled home lab, a drink of a known strength."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,6 @@
 """F2, Chapter 13, fig:le-chatelier. A system at equilibrium answers a push by shifting to reduce the change."""
 
 from _f2_13 import CODE, balance, hand, one, w
-from _f2_kit import lines
 from bhb.figlib import figure, tint
 
 WIDE = 0.86          # the width of a gas cylinder
@@ -23,12 +22,12 @@ def cylinder(c, x, y, face, gas):
 
 
 @figure("f2-13-le-chatelier", size=(w(0.95), 2.95),
-        alt="Two panels, each a balance beam over the reaction A plus B gives C. In the left panel, labelled add"
-            " reactant, a hand drops extra A and B onto the left pan; an arrow shows the beam tipping so the reaction"
-            " runs to the right, making more C. In the right panel, labelled raise the pressure, a piston squeezes"
-            " the gas into a smaller space; because the right side has fewer gas molecules, an arrow shows the"
-            " reaction running to the right, towards the side with fewer molecules. A note under both reads the"
-            " system shifts to reduce the change.")
+        alt="Two panels for the reaction A plus B gives C. In the left panel, labelled add reactant, a hand drops"
+            " extra A and B onto the left pan of a balance beam; an arrow shows the beam tipping so the reaction runs"
+            " to the right, making more C. In the right panel, labelled raise the pressure, a piston squeezes the gas"
+            " into a smaller space, with nine molecules before and seven after; because the right side has fewer gas"
+            " molecules, an arrow shows the reaction running to the right, towards the side with fewer molecules. A"
+            " note under both reads the system shifts to reduce the change.")
 def le_chatelier(c):
     # left: more A and B on the left pan
     c.text((0, 1.62), "add reactant", pos="above")

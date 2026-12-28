@@ -16,11 +16,11 @@ def axes(c, x, across, up):
 
 
 @figure("f2-09-gas-laws", size=(w(0.95), 2.2),
-        alt="Three small panels showing the ties inside the ideal gas law. First, pressure against volume at fixed"
-            " temperature, a curve that falls: double the pressure and the volume halves. Second, volume against"
-            " temperature in kelvin at fixed pressure, a straight line through the origin. Third, two boxes of equal"
-            " size at the same pressure and temperature, each holding the same number of dots though the dots are of"
-            " different kinds.")
+        alt="Three small panels showing the ties inside the ideal gas law. The first, pressure against volume at"
+            " fixed temperature, a curve that falls: double the pressure and the volume halves. The second, volume"
+            " against temperature in kelvin at fixed pressure, a straight line through the origin. The third, two"
+            " boxes of equal size at the same pressure and temperature, each holding the same number of dots though"
+            " the dots are of different kinds. Each panel is labelled with the quantity held fixed.")
 def gas_laws(c):
     # Boyle: twice the pressure, half the volume
     axes(c, 0, "$V$", "$p$")

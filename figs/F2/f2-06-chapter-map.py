@@ -4,7 +4,6 @@ from it, in the order the chapter takes them."""
 import math
 
 from _f2_06 import CODE, strider, w, water_molecule
-from _f2_kit import Part
 from _f2_kit import chapter_map as stops
 from bhb.figlib import figure, tint
 
@@ -50,9 +49,9 @@ STOPS = [(r"A net\\of bonds", net), (r"Water holds\\heat", pot), (r"The skin\\of
 
 
 @figure("f2-06-chapter-map", size=(w(1), 1.6),
-        alt="A path with five stops, left to right, each with a small icon. A net of bonds, several circles joined by"
-            " dotted lines. Water holds heat, a small pot over a flame. The skin of water, an insect standing on a"
-            " water surface. Ice that floats, a block of ice on water. The shell around an ion, a central ion ringed"
-            " by water molecules.")
+        alt="A path with five stops, left to right, each with a small icon. A net of bonds, several water molecules"
+            " joined by dotted lines. Water holds heat, a flame under a pot with a small rise in a thermometer. The"
+            " skin of water, an insect standing on a water surface. Ice that floats, a block of ice bobbing on water."
+            " The shell around an ion, a central ion ringed by water molecules.")
 def chapter_map(c):
     stops(c, STOPS, r=0.4)

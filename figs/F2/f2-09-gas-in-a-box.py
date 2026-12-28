@@ -12,9 +12,9 @@ ANGLES = [20, 200, 100, 310, 250, 60, 150, 340, 215, 80, 285, 130, 10, 170, 235,
 
 @figure("f2-09-gas-in-a-box", size=(w(0.8), 2.8),
         alt="A square box with about twenty small dots inside, each with a short arrow showing its direction of"
-            " travel. The dots are far apart with empty space between them. A few are near the walls, bouncing off."
-            " The right wall is marked with many small outward arrows, the strikes of molecules that make the"
-            " pressure on that wall.")
+            " travel. The dots are spread far apart with empty space between them. A few dots are near the walls with"
+            " arrows bouncing off. One wall is marked with many small outward-pointing arrows, showing the strikes of"
+            " molecules that together make the pressure on that wall.")
 def gas_in_a_box(c):
     c.rounded_rect(0, 0, SIDE, SIDE, 0.05, width=1.3)
     for p, deg in zip(spread((0.42, 0.42, SIDE - 0.42, SIDE - 0.42), 17, seed=8), ANGLES):

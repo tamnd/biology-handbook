@@ -19,13 +19,12 @@ PAIRS = [
 
 
 @figure("f2-16-electrochemical-series", size=(w(0.82), 3.5),
-        alt="A ranked vertical ladder of couples by their standard electrode potential. From the top down: fluorine"
-            " and fluoride at plus 2.87 volts, oxygen and water at plus 1.23 volts, iron three and iron two at plus"
-            " 0.77 volts marked iron in haem, copper ion and copper at plus 0.34 volts, hydrogen ion and hydrogen at"
-            " zero marked the reference, iron ion and iron metal at minus 0.44 volts, zinc ion and zinc at minus 0.76"
-            " volts, and lithium ion and lithium at minus 3.04 volts. An arrow up the left side reads stronger"
-            " oxidising agent, pulls electrons harder. An arrow down reads stronger reducing agent, gives electrons"
-            " more readily.")
+        alt="A vertical scale of standard electrode potentials in volts, strong oxidising agents at the top, strong"
+            " reducing agents at the bottom. From the top: fluorine to fluoride at plus 2.87 volts, oxygen to water"
+            " at plus 1.23, iron three to iron two at plus 0.77, copper two to copper at plus 0.34, hydrogen ion to"
+            " hydrogen at zero, iron two to iron at minus 0.44, zinc two to zinc at minus 0.76, lithium ion to"
+            " lithium at minus 3.04. An upward arrow on the left is labelled stronger pull on electrons, better"
+            " oxidising agent; a downward arrow on the right is labelled gives electrons up, better reducing agent.")
 def electrochemical_series(c):
     c.segment((0, -3.25 * UP), (0, 3.1 * UP), width=1.0)
     for volts, pair, name in PAIRS:

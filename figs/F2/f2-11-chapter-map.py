@@ -1,6 +1,6 @@
 """F2, Chapter 11, fig:chapter-map. The six stops of the chapter."""
 
-from _f2_11 import CODE, DYE, PALE, level, w
+from _f2_11 import CODE, DYE, PALE, w
 from _f2_kit import chapter_map as stops_map
 from bhb.figlib import figure, tint
 
@@ -49,11 +49,11 @@ def ladder(c, color):
 
 
 @figure("f2-11-chapter-map", size=(w(1), 1.6),
-        alt="A path with six stops, left to right. By themselves, a drop spreading in a glass. Counting"
-            " arrangements, a box split in two with dots in both halves. The second law, an upward arrow marked"
-            " total disorder only grows. Free energy, a balance weighing enthalpy against temperature times entropy."
+        alt="A path with six stops, left to right. By themselves, a drop spreading in a glass. Counting arrangements,"
+            " a box split in two with dots in both halves. The second law, growing bars beside an upward arrow, for a"
+            " total that only grows. Free energy, a balance weighing enthalpy against temperature times entropy."
             " Paying for a step, one downward arrow pulling a smaller upward arrow. Across scales, a ladder of free"
-            " energy. The free energy and coupling stops are drawn a little larger.")
+            " energy. The last stop is drawn in colour.")
 def chapter_map(c):
     stops_map(c, [(r"By\\themselves", drop), (r"Counting\\arrangements", count), (r"The second\\law", total), (r"Free\\energy", weigh),
                   (r"Paying for\\a step", pay), (r"Across\\scales", ladder)], r=0.34)

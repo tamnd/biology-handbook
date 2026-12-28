@@ -11,9 +11,10 @@ HALF = math.radians(104.5) / 2
 
 
 @figure("f2-04-scale-ladder", size=(w(1), 2.1),
-        alt="Four icons in a row, not to scale. One, a bent water molecule. Two, a fat chain with a kink where a"
-            " double bond bends it. Three, a folded protein drawn as a looping ribbon. Four, a short stretch of the"
-            " DNA double helix. A label under all four reads shape in space.")
+        alt="Four icons in a row, not to scale. One, a bent water molecule, labelled water. Two, a fat chain with a"
+            " kink where a double bond bends it, labelled a fat tail. Three, a folded protein drawn as a looping"
+            " ribbon, labelled a protein. Four, a short stretch of the DNA double helix, labelled DNA. A label over"
+            " all four reads shape in space.")
 def scale_ladder(c):
     xs = [0.45, 1.75, 3.15, 4.55]
     # 1: bent water

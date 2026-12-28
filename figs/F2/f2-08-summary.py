@@ -2,7 +2,7 @@
 road, and carbon from the air building the wood."""
 
 from _f2_08 import CODE, w, wood_bar
-from _f2_kit import lines, panels
+from _f2_kit import panels
 from bhb.figlib import figure, tint
 
 ATOMS = [(0, 0.36, "C"), (-0.12, 0.1, "H"), (0.12, 0.1, "H"), (-0.12, -0.08, "H"), (0.12, -0.08, "H"),

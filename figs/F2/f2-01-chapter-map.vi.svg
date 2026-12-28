@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.13pt" height="120.93pt" viewBox="0 0 377.13 120.93">
 <!-- figure f2-01-chapter-map from figs/F2/f2-01-chapter-map.py, function chapter_map; fig:f2-01-chapter-map -->
-<metadata id="m3-figure">{"name": "f2-01-chapter-map", "source": "figs/F2/f2-01-chapter-map.py", "function": "chapter_map", "labels": ["fig:f2-01-chapter-map"], "sha256": "7eb591f3b90c4fb995b55bb8c23ffb76c388d96034609046fa70b3a13e48c302", "sidecar": "bf1daf29d6efbac72c4816eaa60335a8eda3030e79fc18b19d6c993c71e35641", "alt": "A row of five numbered boxes joined left to right by arrows, each with a short title: what a body is made of, inside the atom, isotopes and mass, why these four, across scales. A branch arrow drops from box four to a sixth box below, labelled data lab, the elements in food."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-chapter-map", "source": "figs/F2/f2-01-chapter-map.py", "function": "chapter_map", "labels": ["fig:f2-01-chapter-map"], "sha256": "165d62c4dea0793af926ac4ae475577b6bcd31c38423dca50620dd3905fa1f29", "sidecar": "bf1daf29d6efbac72c4816eaa60335a8eda3030e79fc18b19d6c993c71e35641", "alt": "A row of five numbered boxes joined left to right by arrows, each with a short title. Box one, what a body is made of. Box two, inside the atom. Box three, isotopes and mass. Box four, why these four. Box five, across scales. A branch arrow drops from box four to a sixth box below it, labelled data lab, the elements in food."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -40,7 +40,7 @@ def steps(c, color):
         alt="A path with five stops, left to right. Heat that flows, an arrow of heat leaving a box into its"
             " surroundings. Enthalpy, an energy diagram with reactants high and products low. Measuring heat, a"
             " thermometer in a cup of water. The energy in a peanut, a peanut burning under a can of water. The sum"
-            " of steps, three energy levels joined into a triangle. The last two stops are drawn a little larger.")
+            " of steps, three energy levels joined by arrows. The last stop is drawn in colour.")
 def chapter_map(c):
     stops_map(c, [(r"Heat that\\flows", flows), ("Enthalpy", enthalpy), (r"Measuring\\heat", measuring),
                   (r"The energy\\in a peanut", nut), (r"The sum\\of steps", steps)], r=0.4)

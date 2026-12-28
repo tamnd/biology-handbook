@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.2pt" height="94.91pt" viewBox="0 0 377.2 94.91">
 <!-- figure f2-03-chapter-map from figs/F2/f2-03-chapter-map.py, function chapter_map; fig:f2-03-chapter-map -->
-<metadata id="m3-figure">{"name": "f2-03-chapter-map", "source": "figs/F2/f2-03-chapter-map.py", "function": "chapter_map", "labels": ["fig:f2-03-chapter-map"], "sha256": "614709683df09b0508b2ef6a238251d6c30a85ba262f550e5ae6cc8201691a55", "alt": "A path with five stops, left to right. Why atoms join, two atoms moving together into a dip. Giving and taking, one atom handing a dot to another. Sharing, two atoms with a shared pair of dots between them. Sharing that is not equal, a shared pair pulled closer to one atom. The cost of breaking, a bond being pulled apart with an upward energy arrow. The last stop is drawn a little larger."}</metadata>
+<metadata id="m3-figure">{"name": "f2-03-chapter-map", "source": "figs/F2/f2-03-chapter-map.py", "function": "chapter_map", "labels": ["fig:f2-03-chapter-map"], "sha256": "63aaf19e9434ab05e43980ddc24977229a803a660570021178ae972cb0b2ea98", "alt": "A path with five stops, left to right. Why atoms join, two atoms moving together into a dip. Giving and taking, one atom handing a dot to another. Sharing, two atoms with a shared pair of dots between them. Sharing that is not equal, a shared pair pulled closer to one atom. The cost of breaking, a bond being pulled apart with an upward energy arrow. The last stop is drawn a little larger."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

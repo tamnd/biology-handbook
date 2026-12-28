@@ -16,10 +16,10 @@ def oil_drop(c, at, r):
 
 
 @figure("f2-05-hydrophobic-cage", size=(w(0.95), 2.2),
-        alt="On the left, oil spread into many small droplets in water, each wrapped in a tidy cage of ordered water"
-            " molecules, giving a large total cage surface. On the right, the same oil gathered into one large bead"
-            " wrapped in a much smaller cage, with the freed water drawn loose and random around it. An arrow from"
-            " left to right is marked water freed.")
+        alt="On the left, oil spread into many small droplets in water, each droplet wrapped in a tidy cage of"
+            " ordered water molecules, with a large total cage surface. On the right, the same oil gathered into one"
+            " large bead, wrapped in a much smaller cage, with the freed water molecules drawn loosely and randomly"
+            " around it. An arrow from left to right is marked water freed.")
 def hydrophobic_cage(c):
     # left: five droplets, each in a cage of 14 waters
     for at in ((0.25, 0.3), (0.78, 0.42), (0.3, 0.88), (0.85, 1.0), (1.36, 0.72)):

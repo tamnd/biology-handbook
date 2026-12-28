@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.51pt" height="98.19pt" viewBox="0 0 374.51 98.19">
 <!-- figure f2-16-chapter-map from figs/F2/f2-16-chapter-map.py, function chapter_path; fig:f2-16-chapter-map -->
-<metadata id="m3-figure">{"name": "f2-16-chapter-map", "source": "figs/F2/f2-16-chapter-map.py", "function": "chapter_path", "labels": ["fig:f2-16-chapter-map"], "sha256": "a15694b8ea13ae8093173e0888a57c3262448b803fb89955be6abc3de2edc4a6", "alt": "A path with six stops, left to right on a rising line. Two half-stories, one substance loses electrons and one gains. The oxidation number, a count of electrons on an atom. Oxidising and reducing agents, who gives and who takes. Half-reactions, split the reaction and add the halves. The pull on electrons, cell potential and the electrochemical series. The metals of life, the iron of haem and of breathing. The last stop is drawn a little larger."}</metadata>
+<metadata id="m3-figure">{"name": "f2-16-chapter-map", "source": "figs/F2/f2-16-chapter-map.py", "function": "chapter_path", "labels": ["fig:f2-16-chapter-map"], "sha256": "84e6e16eee3179cf66fa54625da4b9344cc16b9a7c69378200a80ce78afd8030", "alt": "A path with six stops, left to right. Two half-stories, one substance loses electrons and one gains. The oxidation number, a count of electrons on an atom. Oxidising and reducing agents, who gives and who takes. Half-reactions, split the reaction and add the halves. The pull on electrons, cell potential and the electrochemical series. The metals of life, the iron of haem and of breathing. The last stop is drawn in colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

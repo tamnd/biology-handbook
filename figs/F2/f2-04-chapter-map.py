@@ -32,10 +32,9 @@ def wedge(c, color):
 
 
 @figure("f2-04-chapter-map", size=(w(1), 1.6),
-        alt="A path with five stops, left to right, each with a small icon. One, a molecule has a shape: the"
-            " formula H2O. Two, electron pairs that keep apart: two balloons tied at a knot. Three, why water is"
-            " bent: a wide V. Four, polar molecules: a plus sign and a minus sign. Five, drawings that stand for"
-            " space: a wedge. A line joins the five stops.")
+        alt="A path with five stops, left to right, each with a small icon. A molecule has a shape, with the formula"
+            " H2O. Electron pairs that keep apart, with two balls on a stick. Why water is bent, with a wide V. Polar"
+            " molecules, with a plus and a minus. Drawings that stand for space, with a wedge arrow.")
 def chapter_map(c):
     stops(c, [(r"A molecule\\has a shape", formula), (r"Electron pairs\\that keep apart", pairs),
               (r"Why water\\is bent", vee), (r"Polar\\molecules", poles),

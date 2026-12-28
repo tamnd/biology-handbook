@@ -8,12 +8,12 @@ UNIT = 1.5 / 24          # inches for one unit of concentration
 
 
 @figure("f2-15-bicarbonate-buffer", size=(w(1), 2.8),
-        alt="Two panels. The left panel shows the bicarbonate pair in blood: a box with the base hydrogencarbonate at"
-            " 24 units stacked tall and the acid dissolved carbon dioxide at 1.2 units stacked short, a ratio of 20"
-            " to 1, and below it the sum pH equals 6.1 plus the log of 20, which is 7.40. The right panel shows a pH"
-            " dial reading 7.4 in the middle. An upward arrow marked fast breathing, less carbon dioxide points to a"
-            " higher pH; a downward arrow marked slow breathing, more carbon dioxide points to a lower pH. A note"
-            " reads the lungs set the acid partner.")
+        alt="Two panels. The left panel shows the bicarbonate pair in blood: a tall bar for the base"
+            " hydrogencarbonate at 24 units and a short bar for the acid dissolved carbon dioxide at 1.2 units, a"
+            " ratio of 20 to 1, and below it the sum pH equals 6.1 plus the log of 20, which is 7.40. The right panel"
+            " shows an upright pH scale from 6.8 to 8 with a pointer at 7.4. An upward arrow marked fast breathing,"
+            " less carbon dioxide points to a higher pH; a downward arrow marked slow breathing, more carbon dioxide"
+            " points to a lower pH. A note reads the lungs set the acid partner.")
 def bicarbonate_buffer(c):
     for x, amount, name, words, fill in ((0.35, 24, r"\mathrm{HCO_3^-}", "the base", tint("water", 0.35)),
                                          (1.55, 1.2, r"\mathrm{CO_2}", "the acid", tint("energy", 0.35))):

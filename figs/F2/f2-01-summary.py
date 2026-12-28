@@ -6,9 +6,9 @@ from bhb.figlib import figure, tint
 
 
 @figure("f2-01-summary", size=(w(0.95), 2.5), panels=3,
-        alt="Three panels. The first, the body, a bar split into oxygen, carbon, hydrogen and nitrogen filling 96"
-            " percent with a small rest. The second, the atom, a faint electron cloud with a small nucleus of"
-            " protons and neutrons at its centre. The third, the element and the isotope, two nuclei with 6"
+        alt="Three panels left to right. The first, the body, a bar split into oxygen, carbon, hydrogen and nitrogen"
+            " filling 96 percent and a small rest. The second, the atom, a fuzzy electron cloud with a small nucleus"
+            " of protons and neutrons at its centre. The third, the element and the isotope, two nuclei with 6"
             " protons each, one with 6 neutrons and one with 8.")
 def summary(a, b, c):
     # panel 1: the body as a bar

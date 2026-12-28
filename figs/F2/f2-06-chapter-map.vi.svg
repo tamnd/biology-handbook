@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.78pt" height="94.4pt" viewBox="0 0 375.78 94.4">
 <!-- figure f2-06-chapter-map from figs/F2/f2-06-chapter-map.py, function chapter_map; fig:f2-06-chapter-map -->
-<metadata id="m3-figure">{"name": "f2-06-chapter-map", "source": "figs/F2/f2-06-chapter-map.py", "function": "chapter_map", "labels": ["fig:f2-06-chapter-map"], "sha256": "7bdffd24e6c2f40b2c470c35cc9dfcdb122be691f80019cf5a2f19825496e2d0", "sidecar": "cc8edb75b17d0fe61531686f35666853d957b337bc8b6a5dfd19deaf86e1e76c", "alt": "A path with five stops, left to right, each with a small icon. A net of bonds, several circles joined by dotted lines. Water holds heat, a small pot over a flame. The skin of water, an insect standing on a water surface. Ice that floats, a block of ice on water. The shell around an ion, a central ion ringed by water molecules."}</metadata>
+<metadata id="m3-figure">{"name": "f2-06-chapter-map", "source": "figs/F2/f2-06-chapter-map.py", "function": "chapter_map", "labels": ["fig:f2-06-chapter-map"], "sha256": "c22d8a667344f515ff35a0767cfadd67b3e869188faf47a8896f42b1e237f21e", "sidecar": "cc8edb75b17d0fe61531686f35666853d957b337bc8b6a5dfd19deaf86e1e76c", "alt": "A path with five stops, left to right, each with a small icon. A net of bonds, several water molecules joined by dotted lines. Water holds heat, a flame under a pot with a small rise in a thermometer. The skin of water, an insect standing on a water surface. Ice that floats, a block of ice bobbing on water. The shell around an ion, a central ion ringed by water molecules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

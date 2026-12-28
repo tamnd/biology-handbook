@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.06pt" height="87.62pt" viewBox="0 0 377.06 87.62">
 <!-- figure f2-05-chapter-map from figs/F2/f2-05-chapter-map.py, function chapter_map; fig:f2-05-chapter-map -->
-<metadata id="m3-figure">{"name": "f2-05-chapter-map", "source": "figs/F2/f2-05-chapter-map.py", "function": "chapter_map", "labels": ["fig:f2-05-chapter-map"], "sha256": "1d48570380d7e53b1a9bdbeb9b2015015bc34cd8dcee76a03ae098bb6becc783", "alt": "A path with six stops, left to right, each with a small icon. Weak but many, a stack of small bonds. The hydrogen bond, two circles joined by a dotted line. DNA holds and opens, a short ladder half unzipped. Charge, a plus and a minus sign. Van der Waals, two shapes that fit closely. The push of water on oil, a bead of oil."}</metadata>
+<metadata id="m3-figure">{"name": "f2-05-chapter-map", "source": "figs/F2/f2-05-chapter-map.py", "function": "chapter_map", "labels": ["fig:f2-05-chapter-map"], "sha256": "78315308ed6203c53fbd6013143a906dccca64ace9c0b419f7ac51f78901ef6f", "alt": "A path with six stops, left to right, each with a small icon. Weak but many, a stack of small bonds. The hydrogen bond, two water molecules joined by a dotted line. DNA holds and opens, a short ladder half unzipped. Charge, a plus and a minus sign. Van der Waals, two shapes that fit closely. The push of water on oil, a drop of oil beading up in water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

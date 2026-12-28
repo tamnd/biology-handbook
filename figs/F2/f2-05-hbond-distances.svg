@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.65pt" height="134.86pt" viewBox="0 0 276.65 134.86">
 <!-- figure f2-05-hbond-distances from figs/F2/f2-05-hbond-distances.py, function hbond_distances; fig:f2-05-hbond-distances -->
-<metadata id="m3-figure">{"name": "f2-05-hbond-distances", "source": "figs/F2/f2-05-hbond-distances.py", "function": "hbond_distances", "labels": ["fig:f2-05-hbond-distances"], "sha256": "3442f3164acc5159a41023d80177669a3a70e620ba29215adcd2e77261eee520", "alt": "A dot plot of 32 hydrogen-bond lengths measured in entry 1BNA. The horizontal axis is length in nanometres from 0.25 to 0.34. The dots are split into two rows by bond type: nitrogen to nitrogen, and nitrogen to oxygen. Both rows cluster near 0.28 nanometres. A vertical line marks the mean near 0.28 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "f2-05-hbond-distances", "source": "figs/F2/f2-05-hbond-distances.py", "function": "hbond_distances", "labels": ["fig:f2-05-hbond-distances"], "sha256": "c6eb0db8f43b0f359f49012ef87f711d093d0e614c2e9cb9b214dcc2094438bb", "alt": "A dot plot of 32 hydrogen-bond lengths measured in entry 1BNA. The horizontal axis is length in nanometres from 0.25 to 0.34. The dots are split into two rows by bond type: nitrogen to nitrogen, and nitrogen to oxygen. Both rows cluster near 0.28 nanometres. A vertical line marks the mean at about 0.28 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

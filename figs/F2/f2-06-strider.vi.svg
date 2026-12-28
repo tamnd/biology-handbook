@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.18pt" height="110.41pt" viewBox="0 0 358.18 110.41">
 <!-- figure f2-06-strider from figs/F2/f2-06-strider.py, function strider; fig:f2-06-strider -->
-<metadata id="m3-figure">{"name": "f2-06-strider", "source": "figs/F2/f2-06-strider.py", "function": "strider", "labels": ["fig:f2-06-strider"], "sha256": "cc3c42592f59f2fe9423f66d71dd5a9b0a71591163aa8836a30689c12ec7c9b9", "sidecar": "1b99b29baed5b168e9f5646ef126e571aa4580cad8cebb32ef28dbd6c488ba2e", "alt": "On the left, a water strider insect standing on the surface of a pond, its legs each pressing a small dimple into the water without breaking through, with its body held clear of the surface. On the right, a close view of one foot: the surface of the water bends down into a dimple under the foot, and small arrows show the tight surface pushing back up on the foot."}</metadata>
+<metadata id="m3-figure">{"name": "f2-06-strider", "source": "figs/F2/f2-06-strider.py", "function": "strider", "labels": ["fig:f2-06-strider"], "sha256": "3aac0791ecdd0e1ba528f59f4f3cb42d9d174408dcf7e86d198b0bc6cc31a87b", "sidecar": "1b99b29baed5b168e9f5646ef126e571aa4580cad8cebb32ef28dbd6c488ba2e", "alt": "On the left, a water strider insect standing on the surface of a pond, its six legs each pressing a small dimple into the water without breaking through, with its body held clear of the surface. On the right, a close view of one foot: the surface of the water bends down into a dimple under the foot, and small arrows show the tight surface pushing back up on the foot. A caption notes the insect rests on the skin, not in the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -50,10 +50,10 @@ STOPS = [(r"Two\\half-stories", halves), (r"The oxidation\\number", number),
 
 
 @figure("f2-16-chapter-map", size=(w(1), 1.6),
-        alt="A path with six stops, left to right on a rising line. Two half-stories, one substance loses electrons"
-            " and one gains. The oxidation number, a count of electrons on an atom. Oxidising and reducing agents, who"
-            " gives and who takes. Half-reactions, split the reaction and add the halves. The pull on electrons, cell"
-            " potential and the electrochemical series. The metals of life, the iron of haem and of breathing. The"
-            " last stop is drawn a little larger.")
+        alt="A path with six stops, left to right. Two half-stories, one substance loses electrons and one gains. The"
+            " oxidation number, a count of electrons on an atom. Oxidising and reducing agents, who gives and who"
+            " takes. Half-reactions, split the reaction and add the halves. The pull on electrons, cell potential and"
+            " the electrochemical series. The metals of life, the iron of haem and of breathing. The last stop is"
+            " drawn in colour.")
 def chapter_path(c):
     chapter_map(c, STOPS, r=0.36)

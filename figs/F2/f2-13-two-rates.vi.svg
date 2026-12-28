@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.57pt" height="180.78pt" viewBox="0 0 279.57 180.78">
 <!-- figure f2-13-two-rates from figs/F2/f2-13-two-rates.py, function two_rates; fig:f2-13-two-rates -->
-<metadata id="m3-figure">{"name": "f2-13-two-rates", "source": "figs/F2/f2-13-two-rates.py", "function": "two_rates", "labels": ["fig:f2-13-two-rates"], "sha256": "7f3ef0617faeab2b5e9ba99254908ddece739a8a1feb94411ef29a285a8bf886", "sidecar": "69236cb47a4fb508cbe9f83c8a33f89e158337cc4cca202d00e65fb559932ac2", "alt": "A graph with time along the bottom and rate up the side. One curve, the forward rate, starts high on the left and falls. A second curve, the reverse rate, starts at zero and rises. The two curves meet partway across and then run together as one flat line. A vertical dotted line marks where they meet, labelled equilibrium reached. To the right of it a note reads both rates equal, and constant."}</metadata>
+<metadata id="m3-figure">{"name": "f2-13-two-rates", "source": "figs/F2/f2-13-two-rates.py", "function": "two_rates", "labels": ["fig:f2-13-two-rates"], "sha256": "7f3ef0617faeab2b5e9ba99254908ddece739a8a1feb94411ef29a285a8bf886", "sidecar": "5849502501e5f1688b17240d4a98e9181e93a47d7137a3baaf4b8cf2da545aad", "alt": "A graph with time along the bottom and rate up the side. One curve, the forward rate, starts high on the left and falls. A second curve, the reverse rate, starts at zero and rises. The two curves meet partway across and then run together as one flat line. A vertical dotted line marks where they meet, labelled equilibrium reached. To the right of it a note reads both rates equal, and constant."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

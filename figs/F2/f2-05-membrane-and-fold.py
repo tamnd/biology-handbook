@@ -10,10 +10,10 @@ OIL, PROT = "membrane", "protein"
 
 
 @figure("f2-05-membrane-and-fold", size=(w(0.95), 2.4),
-        alt="Two drawings. On the left a protein chain folded into a blob, with its oily parts shaded and gathered in"
-            " the core and its water-friendly parts on the outer surface facing the surrounding water. On the right a"
-            " cell membrane: two rows of molecules, each with a round head and two tails, arranged tails inward and"
-            " heads outward in a double sheet, with water on both sides.")
+        alt="Two drawings. On the left, a protein chain folded into a blob, with its oily parts shaded and gathered"
+            " in the core and its water-friendly parts on the outer surface facing the surrounding water. On the"
+            " right, a cell membrane: two rows of molecules, each with a round head and two tails, arranged tails"
+            " inward and heads outward in a double sheet, with water on both sides.")
 def membrane_and_fold(c):
     # left: a chain of 19 parts, folded row by row; the seven parts inside are the oily ones
     d, rows = 0.24, (3, 4, 5, 4, 3)

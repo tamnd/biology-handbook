@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.56pt" height="137.63pt" viewBox="0 0 345.56 137.63">
 <!-- figure f2-04-water-vs-linear from figs/F2/f2-04-water-vs-linear.py, function water_vs_linear; fig:f2-04-water-vs-linear -->
-<metadata id="m3-figure">{"name": "f2-04-water-vs-linear", "source": "figs/F2/f2-04-water-vs-linear.py", "function": "water_vs_linear", "labels": ["fig:f2-04-water-vs-linear"], "sha256": "e26f5b9fb72685ccda9ccf9b20a009df0d79834a293b4d28d1706f3982f57b24", "alt": "Left, a water molecule drawn bent: a red oxygen with two lone pairs of electrons drawn as two lobes on top, and two bonds going down to white hydrogens, with the angle 104.5 degrees marked. The four pairs, two lone and two bonding, keep apart around the oxygen. Right, the same atoms forced into a straight line, greyed out and crossed, labelled not how water is."}</metadata>
+<metadata id="m3-figure">{"name": "f2-04-water-vs-linear", "source": "figs/F2/f2-04-water-vs-linear.py", "function": "water_vs_linear", "labels": ["fig:f2-04-water-vs-linear"], "sha256": "33a40aa366d72bb6dda3218bcfc47c7966af411528c118510fff653a8b0f16ec", "alt": "On the left, water drawn bent: a red oxygen with two blue lone pairs on top and two bonds down to white hydrogens in a wide V, labelled bent 104.5 degrees and four pairs keep apart. On the right, a grey straight version with the oxygen in the middle and a hydrogen on each side in a straight line, crossed out and labelled not how water is."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

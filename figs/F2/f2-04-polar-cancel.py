@@ -12,10 +12,11 @@ HALF = math.radians(104.5) / 2
 
 
 @figure("f2-04-polar-cancel", size=(w(1), 2.5),
-        alt="Left, water, bent. Each bond has a small arrow pointing from the hydrogen to the oxygen. The two arrows"
-            " add to one net arrow pointing up to the oxygen, so water is marked polar. Right, carbon dioxide,"
-            " straight. Each bond has an arrow pointing from the carbon out to an oxygen, but the two point in"
-            " opposite directions and cancel, so the molecule is marked not polar.")
+        alt="On the left, a bent water molecule: an oxygen marked O with a hydrogen on each side, and an arrow from"
+            " each hydrogen toward the oxygen. The two arrows add to one upward arrow labelled net pull. Below,"
+            " water, polar. On the right, a straight carbon dioxide molecule: a carbon between two oxygens, with an"
+            " arrow from the carbon toward each oxygen, the two arrows pointing opposite ways. A label reads two"
+            " pulls cancel. Below, carbon dioxide, not polar.")
 def polar_cancel(c):
     # water, polar
     o = (0.0, 0.3)

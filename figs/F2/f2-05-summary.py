@@ -54,10 +54,10 @@ PANELS = [
 
 
 @figure("f2-05-summary", size=(w(0.95), 2.6),
-        alt="Four small panels in a row, one for each weak force. The first shows two groups sharing a hydrogen, the"
-            " hydrogen bond, about 20 kilojoules per mole. The second shows two charges with water molecules between"
-            " them, the pull cut to about a eightieth. The third shows two atoms just touching, a van der Waals"
-            " contact below 1 kilojoule per mole. The fourth shows a round bead of oil in water, the push of water. A"
-            " strap below reads weak alone, strong in numbers.")
+        alt="Four panels in a row, each a weak force with its strength. Hydrogen bond, two water molecules joined by"
+            " a dotted line, about 20 kilojoules per mole. Charge in water, two ions with water shells between them,"
+            " pull cut to about one eightieth. Van der Waals, two close-fitting surfaces with many faint contacts,"
+            " less than 1 kilojoule per mole. The push of water, oil gathered into a bead by the surrounding water."
+            " Below all four, a line reads: weak on their own, strong in numbers.")
 def summary(c):
     panels(c, PANELS, "weak on their own, strong in numbers")

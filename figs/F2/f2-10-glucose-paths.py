@@ -8,11 +8,12 @@ TOP = 2.2
 
 
 @figure("f2-10-glucose-paths", size=(w(0.9), 2.9),
-        alt="An energy diagram with two levels. The high level on the left is glucose plus oxygen. The low level on"
-            " the right is carbon dioxide plus water. One route is a single long arrow straight down, labelled burning"
-            " in air, one violent step. The other route is a staircase of many small downward steps between the same"
-            " two levels, labelled in the cell, many small steps. Both routes start and end at the same levels, and a"
-            " bracket on the right marks the same enthalpy change, minus 2803 kilojoules per mole, for both.")
+        alt="An energy diagram with two levels. The high level on the left is glucose plus oxygen. The low level at"
+            " the bottom is carbon dioxide plus water. One route is a single long arrow straight down, labelled"
+            " burning in air, one violent step. The other route is a staircase of many small downward steps between"
+            " the same two levels, labelled in the cell, many small steps. Both routes start and end at the same"
+            " levels, and a bracket on the right marks the same enthalpy change, minus 2803 kilojoules per mole, for"
+            " both.")
 def glucose_paths(c):
     level(c, 0, 1.75, TOP)
     c.text((0.87, TOP), "glucose + oxygen", pos="above")

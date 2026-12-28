@@ -22,7 +22,7 @@ def pulled(c, at, ways, color):
         alt="A body of water with a flat top surface and air above. One molecule deep inside is shown with arrows"
             " pulling it equally in all directions, so the pulls balance. One molecule at the surface is shown with"
             " arrows pulling it down and sideways but none upward into the air, so there is a net downward pull. A"
-            " label marks the unbalanced pull at the surface.")
+            " label marks the unbalanced pull at the surface, and a note reads: the surface is pulled tight.")
 def surface_net(c):
     c.polygon([(0, 0), (4.1, 0), (4.1, -1.75), (0, -1.75)], color=None, fill=tint(WATER, 0.85))
     c.segment((0, 0), (4.1, 0), color=WATER, width=1.5)

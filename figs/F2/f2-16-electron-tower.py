@@ -7,12 +7,11 @@ from bhb.figlib import figure, tint
 
 
 @figure("f2-16-electron-tower", size=(w(0.96), 2.8),
-        alt="A descending staircase from upper left to lower right, with energy up the side. At the top left, a step"
-            " labelled NADH holds high-energy electrons. The electrons fall down three large steps, each marked pumps"
-            " protons, to reach the bottom right, where oxygen takes them and becomes water. A down arrow beside each"
-            " step is labelled energy released. A bracket on the right spans the whole drop and reads about 1.1 volts"
-            " of pull from NADH to oxygen. A line below reads the energy of the fall pumps protons across a membrane,"
-            " and the protons flowing back make ATP.")
+        alt="A staircase falling from left to right. At the top left, a box labelled electrons from food, NADH, at a"
+            " high level. The electrons step down through three boxes drawn as protein complexes in a membrane, each"
+            " lower than the last, labelled with iron and copper carriers. At the bottom right, a box labelled oxygen"
+            " becomes water, at the lowest level. The total drop is marked about 1.1 volts. Under each of the three"
+            " boxes a small arrow points across the membrane, labelled energy stored.")
 def electron_tower(c):
     pitch, drop, wide, high = 1.08, 0.36, 0.42, 0.24
     x = [i * pitch for i in range(5)]

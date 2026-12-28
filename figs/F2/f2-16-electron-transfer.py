@@ -7,12 +7,11 @@ from bhb.figlib import figure, tint
 
 
 @figure("f2-16-electron-transfer", size=(w(0.9), 1.95),
-        alt="Two atoms with a single electron moving between them. On the left a sodium atom holds one loose outer"
-            " electron, drawn as a small filled dot on its edge. A curved arrow carries that electron across to a"
-            " chlorine atom on the right. Under the sodium a label reads loses an electron, oxidation, and it becomes a"
-            " sodium ion with a plus charge. Under the chlorine a label reads gains an electron, reduction, and it"
-            " becomes a chloride ion with a minus charge. A bracket over the whole move reads one electron transferred,"
-            " one redox reaction.")
+        alt="On the left a sodium atom drawn as a circle with one outer electron, and a chlorine atom with seven"
+            " outer electrons and one gap. A curved arrow carries the single electron from the sodium to the"
+            " chlorine. On the right, the sodium is now a small positive ion with no outer electron, labelled plus,"
+            " and the chlorine is a larger negative ion with a full outer shell, labelled minus. Below, the word"
+            " oxidation points at the sodium side and the word reduction points at the chlorine side.")
 def electron_transfer(c):
     metal, gas = tint("energy", 0.45), "#a5cf95"
     shell(c, 0, 0, 0.43, [30], 0.19, r"\mathrm{Na}", metal)

@@ -15,11 +15,14 @@ HEIGHTS = [
 
 
 @figure("f2-09-air-column", size=(w(0.75), 3.5),
-        alt="A tall column beside a height scale in kilometres from 0 at the sea to 9 at the top. The column is"
-            " packed with dots at the bottom and thins towards the top. Four heights are marked with the pressure and"
-            " the share of oxygen: at the sea about 100 kilopascals, at 3 kilometres about 70, at 5.5 kilometres"
-            " about 50, half the sea value, and at 8.8 kilometres, the summit of Everest, about 34, a third of the"
-            " sea value. The share of oxygen is one fifth at every height.")
+        alt="A tall vertical column drawn beside a height scale in kilometres, from 0 at the sea to about 9 at the"
+            " top. The column is packed with dots at the bottom and thins steadily towards the top. Four heights are"
+            " marked with the air pressure and the share of oxygen. At the sea, about 100 kilopascals and one fifth"
+            " oxygen. At 3 kilometres, about 70 kilopascals and one fifth oxygen. At 5.5 kilometres, about 50"
+            " kilopascals, half the sea value, and one fifth oxygen. At 8.8 kilometres, the summit of Everest, about"
+            " 34 kilopascals, a third of the sea value, and still one fifth oxygen. A small note points out that the"
+            " share of oxygen is the same at every height, but the number of molecules in each breath falls with the"
+            " pressure.")
 def air_column(c):
     c.arrow((0, 0), (0, 9.5 * KM), width=0.9)
     c.text((-0.04, 9.6 * KM), "km", pos="left")

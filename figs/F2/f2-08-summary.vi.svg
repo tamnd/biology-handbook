@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.58pt" height="161.59pt" viewBox="0 0 357.58 161.59">
 <!-- figure f2-08-summary from figs/F2/f2-08-summary.py, function summary; fig:f2-08-summary -->
-<metadata id="m3-figure">{"name": "f2-08-summary", "source": "figs/F2/f2-08-summary.py", "function": "summary", "labels": ["fig:f2-08-summary"], "sha256": "810a1add74c82d9650986ac95043df9b43d20f9ec7bccbb385bcdc869dfe0887", "sidecar": "ca8b01182064f6f37ca0915f6e5241418d46797dbbc6ea322888969ad85d157c", "alt": "Three panels. The first, conservation of mass, shows a reaction arrow with the same atoms counted on both sides. The second, the balanced equation and the mole road, shows a mass turned into moles, crossed on a ratio, and turned back into a mass. The third, carbon into wood, shows carbon dioxide from the air building up a bar of wood that is about half carbon."}</metadata>
+<metadata id="m3-figure">{"name": "f2-08-summary", "source": "figs/F2/f2-08-summary.py", "function": "summary", "labels": ["fig:f2-08-summary"], "sha256": "dcf3e5197dcbeadc684b617ac58728b55ae79f93121aa4b55b7fa8509c17b572", "sidecar": "ca8b01182064f6f37ca0915f6e5241418d46797dbbc6ea322888969ad85d157c", "alt": "Three panels. The first, conservation of mass, shows a reaction arrow with the same atoms counted on both sides. The second, the balanced equation and the mole road, shows a mass turned into moles, crossed on a ratio, and turned back into a mass. The third, carbon into wood, shows carbon dioxide from the air building up a bar of wood that is about half carbon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

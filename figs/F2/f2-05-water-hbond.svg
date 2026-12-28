@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="219.74pt" height="148.19pt" viewBox="0 0 219.74 148.19">
 <!-- figure f2-05-water-hbond from figs/F2/f2-05-water-hbond.py, function water_hbond; fig:f2-05-water-hbond -->
-<metadata id="m3-figure">{"name": "f2-05-water-hbond", "source": "figs/F2/f2-05-water-hbond.py", "function": "water_hbond", "labels": ["fig:f2-05-water-hbond"], "sha256": "6b5bb575a6988e8ef1784c5dd749c9df7fa9f677e68f3ec281df1c7692bbe87f", "alt": "Two bent water molecules. Each has an oxygen with a small minus mark and two hydrogens with small plus marks. A hydrogen of the left molecule points straight at the oxygen of the right molecule, joined by a dotted line labelled the hydrogen bond. The distance between the two oxygen atoms is marked as about 0.28 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "f2-05-water-hbond", "source": "figs/F2/f2-05-water-hbond.py", "function": "water_hbond", "labels": ["fig:f2-05-water-hbond"], "sha256": "d4074467125fa614cefc5f1a190f7e54c6832bc0bfa5c4d2e26d518292cb3b90", "alt": "Two water molecules. Each is a bent shape with one oxygen in the middle and two hydrogens. The oxygen carries a small minus mark, each hydrogen a small plus mark. A hydrogen of the left molecule points straight at the oxygen of the right molecule, joined by a dotted line. The dotted line is labelled as the hydrogen bond, with the distance between the two oxygen atoms marked as about 0.28 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

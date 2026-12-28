@@ -1,7 +1,7 @@
 """F2, Chapter 7, fig:summary. The chapter in one picture: the mole bridge, concentration, and dilution."""
 
 from _f2_07 import CODE, beaker, w
-from _f2_kit import lines, panels
+from _f2_kit import panels
 from bhb.figlib import figure, tint
 
 
@@ -30,7 +30,7 @@ def thin(c):
             " of entities, with the molar mass M and the Avogadro constant as the two links. The second, a beaker"
             " with a few particles, above the line concentration equals amount over volume, c equals n over V. The"
             " third, a small beaker of close particles and a larger beaker of the same particles spread out, above"
-            " the words dilution keeps the particles and adds volume.")
+            " the words same particles, more volume.")
 def summary(c):
     panels(c, [("the mole bridge", bridge, None), ("concentration", share, "$c = n / V$"),
                ("dilution", thin, r"same particles,\\more volume")], pitch=1.67, high=2.2, middle=0.0)

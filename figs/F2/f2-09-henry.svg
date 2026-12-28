@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.14pt" height="195.14pt" viewBox="0 0 298.14 195.14">
 <!-- figure f2-09-henry from figs/F2/f2-09-henry.py, function henry; fig:f2-09-henry -->
-<metadata id="m3-figure">{"name": "f2-09-henry", "source": "figs/F2/f2-09-henry.py", "function": "henry", "labels": ["fig:f2-09-henry"], "sha256": "d92f39af9cf5951e86df0a1e309d48bc119e7843864d58d16d34aaef5c219afd", "alt": "A graph. The horizontal axis is the partial pressure of a gas in kilopascals; the vertical axis is the amount dissolved in each litre, in millimoles. Two straight lines rise from the origin. A steep line, marked carbon dioxide, rises fast. A shallow line, marked oxygen, rises slowly and stays low. A dotted vertical line at the oxygen partial pressure of air at sea level meets the oxygen line at a small amount dissolved."}</metadata>
+<metadata id="m3-figure">{"name": "f2-09-henry", "source": "figs/F2/f2-09-henry.py", "function": "henry", "labels": ["fig:f2-09-henry"], "sha256": "3b873ee11a16a34b2b97327e4b8c01742792bea6aeeab4c7101548093560bb69", "alt": "A graph with the partial pressure of a gas on the horizontal axis and the amount dissolved in each litre on the vertical axis. Two straight lines rise from the origin. A steep line, marked carbon dioxide, rises fast: much dissolves for a little pressure. A shallow line, marked oxygen, rises slowly: little dissolves even at a high pressure. A dotted vertical line marks the partial pressure of oxygen in air at sea level, where it meets the oxygen line at a low amount dissolved."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

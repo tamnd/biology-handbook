@@ -9,8 +9,9 @@ STOPS = [r"what a\\body is\\made of", r"inside\\the atom", r"isotopes\\and mass"
 
 
 @figure("f2-01-chapter-map", size=(w(1), 1.9),
-        alt="A row of five numbered boxes joined left to right by arrows, each with a short title: what a body is"
-            " made of, inside the atom, isotopes and mass, why these four, across scales. A branch arrow drops from"
-            " box four to a sixth box below, labelled data lab, the elements in food.")
+        alt="A row of five numbered boxes joined left to right by arrows, each with a short title. Box one, what a"
+            " body is made of. Box two, inside the atom. Box three, isotopes and mass. Box four, why these four. Box"
+            " five, across scales. A branch arrow drops from box four to a sixth box below it, labelled data lab, the"
+            " elements in food.")
 def chapter_map(c):
     box_map(c, STOPS, r"data lab:\\elements in food", 4)

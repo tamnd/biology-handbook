@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.21pt" height="178.88pt" viewBox="0 0 350.21 178.88">
 <!-- figure f2-02-trends-map from figs/F2/f2-02-trends-map.py, function trends_map; fig:f2-02-trends-map -->
-<metadata id="m3-figure">{"name": "f2-02-trends-map", "source": "figs/F2/f2-02-trends-map.py", "function": "trends_map", "labels": ["fig:f2-02-trends-map"], "sha256": "c35829befbe86aeefe58c3a5d58e75adfeeeb2345c83c288563a8d5da9b113d7", "alt": "A plain outline of the periodic table as a grid. A horizontal arrow runs left to right across the grid, labelled atoms smaller, harder to ionise, more electronegative. A vertical arrow runs top to bottom down the grid, labelled atoms larger, easier to ionise, less electronegative. The top right corner is marked strongest pull on electrons, fluorine. The bottom left corner is marked weakest hold on electrons, caesium."}</metadata>
+<metadata id="m3-figure">{"name": "f2-02-trends-map", "source": "figs/F2/f2-02-trends-map.py", "function": "trends_map", "labels": ["fig:f2-02-trends-map"], "sha256": "e0bd0f317c76ba35efe8571d85fba5589023fe92c837302f48f5104713e39a45", "alt": "A plain outline of the periodic table as a grid. A horizontal arrow runs left to right across the grid, labelled atoms smaller, harder to ionise, more electronegative. A vertical arrow runs top to bottom down the grid, labelled atoms larger, easier to ionise, less electronegative. The tile of fluorine, near the top right corner, is marked strongest pull. The tile of caesium, near the bottom left corner, is marked weakest hold."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -15,11 +15,11 @@ MARKS = [(-15, -15, "a bond vibrates, about a femtosecond"), (-3, -3.6, "a step 
 
 @figure("f2-12-rates-across-scales", size=(w(1), 3.55),
         alt="A tall ladder of reaction times on a logarithmic scale, from a millionth of a billionth of a second at"
-            " the bottom to a billion years at the top, each step a factor of a thousand or so. Marks from the bottom"
-            " up: a bond vibrating, about a femtosecond; a step of an enzyme, about a millisecond; a nerve signal,"
-            " milliseconds; milk souring, about a day; iron rusting, months to years; radioactive carbon decaying,"
-            " thousands of years; diamond turning to graphite, far longer than the age of the Earth. A note beside"
-            " the ladder says a higher barrier moves a reaction up the ladder.")
+            " the bottom to beyond a billion years at the top, each step a factor of a thousand or so. Marks from the"
+            " bottom up: a bond vibrating, about a femtosecond; a step of an enzyme, about a millisecond; a nerve"
+            " signal, milliseconds; milk souring, about a day; iron rusting, months to years; radioactive carbon"
+            " decaying, thousands of years; diamond turning to graphite, far longer than the age of the Earth. A note"
+            " beside the ladder says a higher barrier moves a reaction up the ladder.")
 def rates_across_scales(c):
     c.arrow((0, -15.8 * STEP), (0, 20.2 * STEP), width=0.9)
     c.text((0, 20.5 * STEP), "time", pos="above")

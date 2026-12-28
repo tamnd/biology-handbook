@@ -27,7 +27,7 @@ def pays(c):
 
 @figure("f2-11-summary", size=(w(0.95), 2.6),
         alt="Three panels. The left panel, entropy, shows a box split in two with dots spread across both halves and"
-            " the relation S equals k log W. The middle panel, free energy, shows a downward arrow marked delta G"
+            " the relation S equals k ln W. The middle panel, free energy, shows a downward arrow marked delta G"
             " equals delta H minus T delta S, negative, runs by itself. The right panel, coupling, shows a short"
             " upward arrow and a longer downward arrow joining into a single net downward arrow, marked ATP pays for"
             " the uphill step.")

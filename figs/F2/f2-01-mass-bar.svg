@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.26pt" height="103.11pt" viewBox="0 0 338.26 103.11">
 <!-- figure f2-01-mass-bar from figs/F2/f2-01-mass-bar.py, function mass_bar; fig:f2-01-mass-bar -->
-<metadata id="m3-figure">{"name": "f2-01-mass-bar", "source": "figs/F2/f2-01-mass-bar.py", "function": "mass_bar", "labels": ["fig:f2-01-mass-bar"], "sha256": "85b450825955d062533a264f7dad9ace8e44f9d832f54837f25c12779ed8f682", "alt": "A horizontal bar read left to right. The leftmost part, about two thirds, is oxygen; then carbon, a shorter part for hydrogen, a short part for nitrogen, together filling 96 percent under a bracket marked 96 percent of the mass; the last 4 percent is one small part for all other elements. The share of each part is printed below it."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-mass-bar", "source": "figs/F2/f2-01-mass-bar.py", "function": "mass_bar", "labels": ["fig:f2-01-mass-bar"], "sha256": "99f012c795d15552dc8e4946d4f6a72524bb104dd6eee8c3e84111a96e2fcb4b", "alt": "A horizontal bar for the mass of a 70 kilogram body, read left to right. The leftmost part, about two thirds of the bar, is oxygen. Next comes carbon, then a shorter part for hydrogen, then a short part for nitrogen. Together these four fill 96 percent of the bar, marked by a bracket above them. The last 4 percent at the right end is one small part labelled all other elements. The share of each element is printed below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

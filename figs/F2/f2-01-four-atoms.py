@@ -16,10 +16,11 @@ ITEMS = [
 
 
 @figure("f2-01-four-atoms", size=(w(1), 1.9),
-        alt="Three small molecules as balls joined by sticks. On the left, methane: one carbon atom joined to four"
-            " hydrogen atoms, so carbon shows four bonds. In the middle, ammonia: one nitrogen atom joined to three"
-            " hydrogen atoms, three bonds. On the right, water: one oxygen atom joined to two hydrogen atoms, two"
-            " bonds. Under each is its formula, CH4, NH3 and H2O, and the number of bonds its central atom makes.")
+        alt="Three small molecules drawn as balls joined by sticks. On the left, methane: one black carbon atom in"
+            " the middle joined to four white hydrogen atoms, so carbon shows four bonds. In the middle, ammonia: one"
+            " blue nitrogen atom joined to three white hydrogen atoms, so nitrogen shows three bonds. On the right,"
+            " water: one red oxygen atom joined to two white hydrogen atoms, so oxygen shows two bonds. Under each"
+            " molecule its formula is printed: CH4, NH3 and H2O, with the number of bonds the central atom makes.")
 def four_atoms(c):
     for i, (name, formula, note) in enumerate(ITEMS):
         x = i * STEP

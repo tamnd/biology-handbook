@@ -10,11 +10,11 @@ MARKS = [(2, 2, "stomach contents"), (5, 5, "lysosome inside the cell"), (7.2, 6
 
 
 @figure("f2-14-ph-across-scales", size=(w(0.85), 3.4),
-        alt="A vertical pH ladder from 0 at the bottom to 14 at the top, with living fluids and surroundings marked at"
-            " their pH. Near the bottom, stomach contents at pH 2 and lysosome inside the cell at pH 5. In the middle,"
-            " ocean surface at pH 8.1, blood at pH 7.4, and the cell cytoplasm at pH 7.2, all close together and"
-            " marked as tightly held. Near the top, the small intestine at pH 8 and pancreatic fluid at pH 8.5. A"
-            " bracket on the right marks the narrow band from 7 to 8 as the range of most life.")
+        alt="A vertical pH ladder from 0 at the bottom to 14 at the top, with living fluids and surroundings marked"
+            " at their pH. Near the bottom, stomach contents at pH 2 and lysosome inside the cell at pH 5. In the"
+            " middle, close together, the cell cytoplasm at pH 7.2, blood at pH 7.4, the small intestine at pH 8 and"
+            " the ocean surface at pH 8.1. A little higher, pancreatic fluid at pH 8.5. A bracket on the left marks"
+            " the narrow band from 7 to 8 as the range of most life, held tightly.")
 def ph_across_scales(c):
     for i in range(56):
         a = i / 4

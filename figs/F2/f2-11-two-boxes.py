@@ -1,7 +1,6 @@
 """F2, Chapter 11, fig:two-boxes. Four particles in a split box, and the ways they can fall."""
 
 from _f2_11 import CODE, split_box, w
-from _f2_kit import lines
 from bhb.figlib import figure
 
 PITCH = 0.95

@@ -23,8 +23,9 @@ def shell(c, x, sign, n=7, far=0.38):
 
 @figure("f2-05-charge-screening", size=(w(0.9), 1.9),
         alt="On the left, a positive ion and a negative ion in empty space, joined by a thick arrow marked strong"
-            " pull. On the right, the same two ions in water: each ion is surrounded by a shell of small water"
-            " molecules, and the arrow between the two ions is now thin, marked weak pull, about one eightieth.")
+            " pull. On the right, the same two ions in water. Each ion is surrounded by a shell of small bent water"
+            " molecules that turn their opposite ends toward the ion. The arrow between the two ions is now thin,"
+            " marked weak pull, about one eightieth.")
 def charge_screening(c):
     # left: in empty space, strong pull
     ion(c, 0, "+")

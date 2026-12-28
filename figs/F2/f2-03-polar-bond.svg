@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.21pt" height="83.08pt" viewBox="0 0 311.21 83.08">
 <!-- figure f2-03-polar-bond from figs/F2/f2-03-polar-bond.py, function polar_bond; fig:f2-03-polar-bond -->
-<metadata id="m3-figure">{"name": "f2-03-polar-bond", "source": "figs/F2/f2-03-polar-bond.py", "function": "polar_bond", "labels": ["fig:f2-03-polar-bond"], "sha256": "62b79761eeb8988fc8f9d3d00c6cede9706cb199cbc5bdff1676d45cea84b9bd", "alt": "Two bonds side by side. On the left, H to H: the shared pair of dots sits exactly in the middle, and the bond is marked even, no charge. On the right, O to H: the shared pair sits closer to the oxygen, the oxygen end is marked with a small delta-minus and the hydrogen end with a small delta-plus. A shaded cloud of the shared pair is drawn pooled towards the oxygen."}</metadata>
+<metadata id="m3-figure">{"name": "f2-03-polar-bond", "source": "figs/F2/f2-03-polar-bond.py", "function": "polar_bond", "labels": ["fig:f2-03-polar-bond"], "sha256": "37656bc0565cdbcebffd2581535e1bda743dc454f147ddd1cbf401a5f19cfafa", "alt": "Two bonds side by side. On the left, H to H: the shared pair of dots sits exactly in the middle, and the bond is marked even, no charge. On the right, O to H: the shared pair sits closer to the oxygen, the oxygen end is marked with a small delta-minus and the hydrogen end with a small delta-plus. A shaded cloud of the shared pair is drawn pooled towards the oxygen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -11,7 +11,7 @@ HIGH, LOW, HIGHER = 1.55, 0.35, 2.15
         alt="An enthalpy diagram with energy running up the page. A high level on the left is marked reactants. A low"
             " level on the right is marked products. A downward arrow joins the two and is labelled enthalpy change"
             " delta H, negative, heat given out. A note says because the products sit lower, the reaction is"
-            " exothermic. A faint dashed level even higher is marked reactants for an endothermic reaction, with a"
+            " exothermic. A faint dashed level even higher is marked products of an endothermic reaction, with a"
             " small upward arrow, to show the other case.")
 def enthalpy_diagram(c):
     c.arrow((0, 0), (0, 2.55), width=0.9)

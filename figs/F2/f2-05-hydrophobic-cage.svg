@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.95pt" height="119.01pt" viewBox="0 0 351.95 119.01">
 <!-- figure f2-05-hydrophobic-cage from figs/F2/f2-05-hydrophobic-cage.py, function hydrophobic_cage; fig:f2-05-hydrophobic-cage -->
-<metadata id="m3-figure">{"name": "f2-05-hydrophobic-cage", "source": "figs/F2/f2-05-hydrophobic-cage.py", "function": "hydrophobic_cage", "labels": ["fig:f2-05-hydrophobic-cage"], "sha256": "d1f8fd5d6fecbe7494db91bce58628923e22205b03dd77cc3a08f3767618a4f9", "alt": "On the left, oil spread into many small droplets in water, each wrapped in a tidy cage of ordered water molecules, giving a large total cage surface. On the right, the same oil gathered into one large bead wrapped in a much smaller cage, with the freed water drawn loose and random around it. An arrow from left to right is marked water freed."}</metadata>
+<metadata id="m3-figure">{"name": "f2-05-hydrophobic-cage", "source": "figs/F2/f2-05-hydrophobic-cage.py", "function": "hydrophobic_cage", "labels": ["fig:f2-05-hydrophobic-cage"], "sha256": "839ee1b0b43b7ffb62d06861b36f46268ab1412cfd4173b73a4e74b29c654462", "alt": "On the left, oil spread into many small droplets in water, each droplet wrapped in a tidy cage of ordered water molecules, with a large total cage surface. On the right, the same oil gathered into one large bead, wrapped in a much smaller cage, with the freed water molecules drawn loosely and randomly around it. An arrow from left to right is marked water freed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

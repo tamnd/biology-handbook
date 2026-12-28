@@ -19,10 +19,10 @@ def balloon(c, centre, deg, long=0.32, wide=0.2, reach=0.68, k=0.7):
 
 
 @figure("f2-04-balloons", size=(w(0.95), 2.2),
-        alt="Three groups of balloons tied at a central knot. Left, two balloons point in opposite directions, in a"
-            " straight line, marked 180 degrees and labelled linear. Middle, three balloons spread in a flat"
-            " triangle, 120 degrees apart, labelled trigonal planar. Right, four balloons point to the corners of a"
-            " tetrahedron, 109.5 degrees apart, labelled tetrahedral.")
+        alt="Three tied bunches of balloons from a central knot. Two balloons point straight up and straight down,"
+            " 180 degrees apart, labelled linear. Three balloons splay into a flat Y, 120 degrees apart, labelled"
+            " trigonal planar. Four balloons spread into a tetrahedron, one of them towards the reader, 109.5 degrees"
+            " apart, labelled tetrahedral.")
 def balloons(c):
     groups = [
         (0.5, [90, 270], "2 pairs", "linear", "180°"),

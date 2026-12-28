@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="152.41pt" height="181.66pt" viewBox="0 0 152.41 181.66">
 <!-- figure f2-04-methane from figs/F2/f2-04-methane.py, function methane; fig:f2-04-methane -->
-<metadata id="m3-figure">{"name": "f2-04-methane", "source": "figs/F2/f2-04-methane.py", "function": "methane", "labels": ["fig:f2-04-methane"], "sha256": "482cc1d84b8e6a7a88bef2851400bd1cc5ba6b0973d5dc1864d0ed2ff238049e", "alt": "A ball-and-stick model of methane: a central grey carbon ball joined by four sticks to four white hydrogen balls. Two bonds point up and two point down, so the four spread to the corners of a tetrahedron. The angle between two bonds, 109.5 degrees, is marked."}</metadata>
+<metadata id="m3-figure">{"name": "f2-04-methane", "source": "figs/F2/f2-04-methane.py", "function": "methane", "labels": ["fig:f2-04-methane"], "sha256": "e66ca42431865ab3944b873a23bee61944995dd51dc3ea7e355a26edc1c3e57f", "alt": "A ball-and-stick model of methane: a central grey carbon ball joined by four sticks to four white hydrogen balls. One bond points up and three point down and outwards, one of them towards the reader, so the four spread to the corners of a tetrahedron. The angle between two bonds, 109.5 degrees, is marked. A label reads CH4, tetrahedral."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -16,7 +16,7 @@ WAY = lambda p, q: math.degrees(math.atan2(q[1] - p[1], q[0] - p[0]))
         alt="Two drawings side by side. On the left, liquid water: bent water molecules packed fairly close in no"
             " fixed pattern, with many dotted hydrogen bonds in all directions and the molecules fairly near one"
             " another. On the right, ice: the same molecules locked into an open six-sided lattice, each molecule"
-            " joined to four neighbours at fixed angles, with clear empty space at the centre of each ring. A note"
+            " joined to its neighbours at fixed angles, with clear empty space at the centre of each ring. A note"
             " reads: ice holds its neighbours apart, so it takes up more room.")
 def ice_lattice(c):
     # right: ice, four six-sided rings with an open middle

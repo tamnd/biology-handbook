@@ -59,10 +59,11 @@ STEPS = [
 
 
 @figure("f2-05-across-scales", size=(w(1), 3.0),
-        alt="A ladder of five rising steps, left to right. Step one, a single hydrogen bond between two atoms, about"
-            " 20 kilojoules per mole. Step two, one base pair, two or three hydrogen bonds. Step three, a short DNA"
-            " helix, thousands of bonds. Step four, a folded protein and a patch of membrane, a whole surface. Step"
-            " five, a gecko, about a billion van der Waals contacts. Along the bottom: each step adds more weak"
-            " bonds.")
+        alt="A ladder of five steps rising in size from left to right. Step one, a single hydrogen bond between two"
+            " atoms, labelled about 20 kilojoules per mole, which holds only for a moment against the thermal jostle."
+            " Step two, one base pair, two or three hydrogen bonds. Step three, a short DNA helix, thousands of"
+            " hydrogen bonds along its length. Step four, a folded protein and a patch of cell membrane, held by the"
+            " push of water and many contacts. Step five, a gecko on a wall, held by about a billion van der Waals"
+            " contacts. An arrow along the bottom reads: each step adds more weak bonds.")
 def across_scales(c):
     stairs(c, STEPS, "each step adds more weak bonds")

@@ -29,11 +29,6 @@ def dots_on_ring(c, centre, r, slots, color="ink", rr=1.7):
         c.point((x, y), color=color, r=rr)
 
 
-def atom_label(c, centre, text, color="ink"):
-    """The element symbol at the centre of an atom."""
-    c.text(centre, text, pos="center", color=color)
-
-
 def ion_ball(c, centre, r, sign, color="ink", fill_k=0.85):
     """A ball for an ion, filled with a light tint, marked with its sign."""
     from bhb.figlib import tint

@@ -25,10 +25,10 @@ def tube(c, x, fill):
 
 @figure("f2-07-serial-dilution", size=(w(0.95), 2.1),
         alt="A row of five test tubes. The first, labelled stock, holds a deeply coloured dye at concentration c."
-            " Each tube to the right is paler than the one before, because an arrow marked take 1 part into 9 parts"
-            " of water joins each tube to the next. The tubes are marked c, c over 10, c over 100, c over 1000 and"
-            " c over 10000. The colour fades by a factor of ten at each step, so after five tubes it is one"
-            " ten-thousandth of the start.")
+            " Each tube to the right is paler than the one before, because each arrow to the next tube stands for 1"
+            " part taken into 9 parts of water, as a note below says. The tubes are marked c, c over 10, c over 100,"
+            " c over 1000 and c over 10000. The colour fades by a factor of ten at each step, so after five tubes it"
+            " is one ten-thousandth of the start.")
 def serial_dilution(c):
     for i, (share, conc) in enumerate(STEPS):
         x = 1.1 * i

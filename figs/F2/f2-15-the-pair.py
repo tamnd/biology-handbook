@@ -3,6 +3,7 @@
 from _f2_15 import CODE, acid, base, drop, w
 from bhb.figlib import figure, tint
 
+PANELS = 2          # one for each step of mech:f2-15-pair
 ACIDS = [(-0.75, 0.2), (-0.2, 0.16), (0.55, 0.18), (-0.45, 0.42)]
 BASES = [(-0.5, 0.17), (0.15, 0.2), (0.82, 0.24), (0.42, 0.42), (-0.82, 0.45)]
 

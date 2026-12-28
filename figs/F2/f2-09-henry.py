@@ -12,11 +12,11 @@ SX, SY = 0.142, 0.25                 # inches for 1 kPa and for 1 mmol/L
 
 
 @figure("f2-09-henry", size=(w(0.85), 2.8),
-        alt="A graph. The horizontal axis is the partial pressure of a gas in kilopascals; the vertical axis is the"
-            " amount dissolved in each litre, in millimoles. Two straight lines rise from the origin. A steep line,"
-            " marked carbon dioxide, rises fast. A shallow line, marked oxygen, rises slowly and stays low. A dotted"
-            " vertical line at the oxygen partial pressure of air at sea level meets the oxygen line at a small"
-            " amount dissolved.")
+        alt="A graph with the partial pressure of a gas on the horizontal axis and the amount dissolved in each litre"
+            " on the vertical axis. Two straight lines rise from the origin. A steep line, marked carbon dioxide,"
+            " rises fast: much dissolves for a little pressure. A shallow line, marked oxygen, rises slowly: little"
+            " dissolves even at a high pressure. A dotted vertical line marks the partial pressure of oxygen in air"
+            " at sea level, where it meets the oxygen line at a low amount dissolved.")
 def henry(c):
     at = lambda p, s: (p * SX, s * SY)
     c.arrow((0, 0), at(26.5, 0), width=0.9)

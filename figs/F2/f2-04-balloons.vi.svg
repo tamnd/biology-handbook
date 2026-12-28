@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.51pt" height="152.81pt" viewBox="0 0 282.51 152.81">
 <!-- figure f2-04-balloons from figs/F2/f2-04-balloons.py, function balloons; fig:f2-04-balloons -->
-<metadata id="m3-figure">{"name": "f2-04-balloons", "source": "figs/F2/f2-04-balloons.py", "function": "balloons", "labels": ["fig:f2-04-balloons"], "sha256": "0ee38d522ebcfe471585e5670466b5d431c31011fe81c11a712502ca9a5ae035", "sidecar": "3abe1e49cef303debee2303d286f33dd01eb3460608bf1221aebc922c60abc08", "alt": "Three groups of balloons tied at a central knot. Left, two balloons point in opposite directions, in a straight line, marked 180 degrees and labelled linear. Middle, three balloons spread in a flat triangle, 120 degrees apart, labelled trigonal planar. Right, four balloons point to the corners of a tetrahedron, 109.5 degrees apart, labelled tetrahedral."}</metadata>
+<metadata id="m3-figure">{"name": "f2-04-balloons", "source": "figs/F2/f2-04-balloons.py", "function": "balloons", "labels": ["fig:f2-04-balloons"], "sha256": "0d8bf154a21062a0dbe2f873f031d912f8c4d57102c44a457c3bbc1d61c6ad79", "sidecar": "3abe1e49cef303debee2303d286f33dd01eb3460608bf1221aebc922c60abc08", "alt": "Three tied bunches of balloons from a central knot. Two balloons point straight up and straight down, 180 degrees apart, labelled linear. Three balloons splay into a flat Y, 120 degrees apart, labelled trigonal planar. Four balloons spread into a tetrahedron, one of them towards the reader, 109.5 degrees apart, labelled tetrahedral."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

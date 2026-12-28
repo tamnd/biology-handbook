@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.06pt" height="87.66pt" viewBox="0 0 377.06 87.66">
 <!-- figure f2-02-chapter-map from figs/F2/f2-02-chapter-map.py, function chapter_map; fig:f2-02-chapter-map -->
-<metadata id="m3-figure">{"name": "f2-02-chapter-map", "source": "figs/F2/f2-02-chapter-map.py", "function": "chapter_map", "labels": ["fig:f2-02-chapter-map"], "sha256": "372451dff37b9abc247b4c4f383a1bdff413bf2c96d5d74000c35bd5a888b478", "alt": "A path with six stops, left to right, each with a small icon. Mendeleev's gaps, a row of tiles with one empty. Shells, rings of dots around a core. Orbitals in pictures, a round cloud and a dumbbell cloud. The outer shell, one electron moving from a metal to a non-metal. Across the table, an arrow sweeping over the grid. The table of life, a small grid with a few tiles shaded."}</metadata>
+<metadata id="m3-figure">{"name": "f2-02-chapter-map", "source": "figs/F2/f2-02-chapter-map.py", "function": "chapter_map", "labels": ["fig:f2-02-chapter-map"], "sha256": "f7eb12394af1c27010e1fc0abe494810ff28d981aa0d9d704af3426d7b43259a", "alt": "A path with six stops, left to right, each with a small icon. Mendeleev's gaps, a table with an empty square. Shells, rings of dots around a core. Orbitals in pictures, a round cloud and a dumbbell cloud. The outer shell, one electron moving from a metal to a non-metal. Across the table, an arrow sweeping over the grid. The table of life, the coloured grid of the opening plate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

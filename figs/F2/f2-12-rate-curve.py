@@ -3,7 +3,6 @@
 import math
 
 from _f2_12 import CODE, frame, w
-from _f2_kit import lines
 from bhb.figlib import figure
 
 SECOND, MOLAR, K = 0.62, 1.95, 0.5          # inches for a second and for 1 mol/L, and the rate constant

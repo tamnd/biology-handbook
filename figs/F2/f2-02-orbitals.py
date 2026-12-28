@@ -12,10 +12,11 @@ NAMES = ["p, left to right", "p, up and down", "p, front to back"]
 
 
 @figure("f2-02-orbitals", size=(w(1), 1.9),
-        alt="Four shapes on a common set of axes. On the left, an s orbital drawn as a single round cloud centred on"
-            " the core, densest in the middle. To the right, three p orbitals, each a pair of lobes meeting at the"
-            " core, one pair along the left-right axis, one along the up-down axis, and one along the front-back axis."
-            " A note says each shape holds at most two electrons, so the four shapes together hold eight.")
+        alt="Four shapes in a row, each on its own set of the same three axes. On the left, an s orbital drawn as a"
+            " single round cloud centred on the core, densest in the middle. To the right, three p orbitals, each a"
+            " pair of lobes meeting at the core, one pair along the left-right axis, one along the up-down axis, and"
+            " one along the front-back axis. A note says each shape holds at most two electrons, so the four shapes"
+            " together hold eight.")
 def orbitals(c):
     for i in range(4):
         x = 1.32 * i

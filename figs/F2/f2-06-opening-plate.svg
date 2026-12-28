@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.43pt" height="136.61pt" viewBox="0 0 377.43 136.61">
 <!-- figure f2-06-opening-plate from figs/F2/f2-06-opening-plate.py, function opening_plate; fig:f2-06-opening-plate -->
-<metadata id="m3-figure">{"name": "f2-06-opening-plate", "source": "figs/F2/f2-06-opening-plate.py", "function": "opening_plate", "labels": ["fig:f2-06-opening-plate"], "sha256": "d6aa0627443159d9ec51f55b54e0f91c0941cd04414228e2f313cc3add53a607", "alt": "Two ponds in winter, side by side. On the left, the real pond: a lid of ice floats on the top, and below it the water is liquid, with fish alive in the dark. A thermometer in the deep water reads about 4 degrees Celsius. On the right, an imagined pond in which ice sinks: the pond has frozen solid from the bottom up, and the fish are trapped in the ice. A bracket joins the two and is marked ice floats."}</metadata>
+<metadata id="m3-figure">{"name": "f2-06-opening-plate", "source": "figs/F2/f2-06-opening-plate.py", "function": "opening_plate", "labels": ["fig:f2-06-opening-plate"], "sha256": "c260329d109853cb2e802a378ba684ba669f8646dc5d58fb02bfbefeca383fb2", "alt": "Two ponds in winter, side by side. On the left, the real pond: a lid of ice floats on the top, and below it the water is liquid, with fish and plants alive in the dark. A thermometer in the deep water reads about 4 degrees Celsius. On the right, an imagined pond in which ice sinks: the pond has frozen solid from the bottom up, and the fish are trapped in the ice. A bracket joins the two and is marked ice floats."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

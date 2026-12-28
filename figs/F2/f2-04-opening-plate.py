@@ -26,13 +26,12 @@ def charge_map(c, cx, cy):
 
 
 @figure("f2-04-opening-plate", size=(w(1), 2.2),
-        alt="One water molecule drawn four ways, side by side. First, the chemical formula H2O, which shows the"
-            " atoms but not the shape. Second, a ball-and-stick model: a red oxygen ball and two white hydrogen"
-            " balls, joined by sticks that make a wide V, so the molecule is bent. Third, a space-filling model: the"
-            " same three atoms as overlapping solid balls, which shows the room the molecule takes. Fourth, a charge"
-            " map: a red cloud of negative charge on the oxygen, marked delta minus, and blue positive charge on the"
-            " two hydrogens, marked delta plus, with an arrow from the positive end to the negative end. A scale bar"
-            " of 0.1 nanometre stands under the models.")
+        alt="Water drawn four ways in a row, each with its name above and what it hides below. One, the formula H2O,"
+            " which hides the shape. Two, a ball-and-stick model: a red oxygen ball joined by two sticks to two white"
+            " hydrogen balls, bent in a wide V. Three, a space-filling model: the same atoms as fat overlapping"
+            " spheres. Four, a hand-drawn charge map: the oxygen marked with a double delta-minus and each hydrogen"
+            " with a delta-plus, and an arrow for the pull toward the oxygen. A scale bar of 0.1 nanometres stands"
+            " below.")
 def opening_plate(c):
     pitch = 0.42 * NM                  # the hydrogens stand up in all four, as in the models of the library
     xs = [i * pitch for i in range(4)]

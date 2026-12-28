@@ -20,10 +20,10 @@ def water(c, o, ends, color, letter):
 
 
 @figure("f2-04-water-vs-linear", size=(w(0.95), 2.0),
-        alt="Left, a water molecule drawn bent: a red oxygen with two lone pairs of electrons drawn as two lobes on"
-            " top, and two bonds going down to white hydrogens, with the angle 104.5 degrees marked. The four pairs,"
-            " two lone and two bonding, keep apart around the oxygen. Right, the same atoms forced into a straight"
-            " line, greyed out and crossed, labelled not how water is.")
+        alt="On the left, water drawn bent: a red oxygen with two blue lone pairs on top and two bonds down to white"
+            " hydrogens in a wide V, labelled bent 104.5 degrees and four pairs keep apart. On the right, a grey"
+            " straight version with the oxygen in the middle and a hydrogen on each side in a straight line, crossed"
+            " out and labelled not how water is.")
 def water_vs_linear(c):
     o = (0.9, 0.0)
     for a in (55, 125):                    # two lone pairs as lobes on top of the oxygen

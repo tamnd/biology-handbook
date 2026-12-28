@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.68pt" height="163.23pt" viewBox="0 0 300.68 163.23">
 <!-- figure f2-06-surface-net from figs/F2/f2-06-surface-net.py, function surface_net; fig:f2-06-surface-net -->
-<metadata id="m3-figure">{"name": "f2-06-surface-net", "source": "figs/F2/f2-06-surface-net.py", "function": "surface_net", "labels": ["fig:f2-06-surface-net"], "sha256": "ede3f5621000be6ed76aea47898086addce672968b0eb6e7a7aceed6affd4eed", "alt": "A body of water with a flat top surface and air above. One molecule deep inside is shown with arrows pulling it equally in all directions, so the pulls balance. One molecule at the surface is shown with arrows pulling it down and sideways but none upward into the air, so there is a net downward pull. A label marks the unbalanced pull at the surface."}</metadata>
+<metadata id="m3-figure">{"name": "f2-06-surface-net", "source": "figs/F2/f2-06-surface-net.py", "function": "surface_net", "labels": ["fig:f2-06-surface-net"], "sha256": "33fa165eccbb9be80148a2ae3a71ad868a94c0c7c43f83a3f4ec018cbd80f35c", "alt": "A body of water with a flat top surface and air above. One molecule deep inside is shown with arrows pulling it equally in all directions, so the pulls balance. One molecule at the surface is shown with arrows pulling it down and sideways but none upward into the air, so there is a net downward pull. A label marks the unbalanced pull at the surface, and a note reads: the surface is pulled tight."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

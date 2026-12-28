@@ -36,12 +36,12 @@ def metals(c):
 
 
 @figure("f2-16-summary", size=(w(0.95), 2.6),
-        alt="Three columns that sum up the chapter. The first column shows an atom losing an electron, labelled"
-            " oxidation, lose electrons, and the reducing agent does this. The second column shows an atom gaining an"
-            " electron, labelled reduction, gain electrons, and the oxidising agent does this. The third column shows a"
-            " small haem ring with iron at its centre, labelled iron in life cycles between iron two and iron three. A"
-            " line below reads a redox reaction moves electrons, the series says which way they go, and life runs on"
-            " the flow.")
+        alt="Three panels. The left panel, electrons move, shows one substance handing an electron to another, with"
+            " the giver labelled oxidised and the taker labelled reduced. The middle panel, the pull, shows a"
+            " vertical scale of electrode potential with a strong oxidising agent near the top and a strong reducing"
+            " agent near the bottom, and an arrow marking the cell potential gap between two of them. The right"
+            " panel, the metals of life, shows a haem ring with an iron ion carrying an electron into a falling"
+            " staircase labelled food to oxygen.")
 def summary(c):
     panels(c, [("electrons move", move, r"both happen\\together"), ("the pull", pull, r"the gap is the\\push"),
                ("the metals of life", metals, r"food to oxygen,\\step by step")], pitch=1.67, high=2.2)

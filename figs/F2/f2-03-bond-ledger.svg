@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="309.23pt" height="152.39pt" viewBox="0 0 309.23 152.39">
 <!-- figure f2-03-bond-ledger from figs/F2/f2-03-bond-ledger.py, function bond_ledger; fig:f2-03-bond-ledger -->
-<metadata id="m3-figure">{"name": "f2-03-bond-ledger", "source": "figs/F2/f2-03-bond-ledger.py", "function": "bond_ledger", "labels": ["fig:f2-03-bond-ledger"], "sha256": "fe12740f9b9d8cae2c8436cf692ec6c5fb91c2e3ac29aa60dadbba97563b8219", "alt": "An energy diagram with two levels. The lower level is two bonded atoms, drawn joined. The higher level is the same two atoms pulled apart. An upward arrow from low to high is labelled breaking the bond, costs energy, bond energy E sub b. A downward arrow from high to low is labelled making the bond, gives the same energy back. The two arrows are the same length, showing the cost up equals the gain down."}</metadata>
+<metadata id="m3-figure">{"name": "f2-03-bond-ledger", "source": "figs/F2/f2-03-bond-ledger.py", "function": "bond_ledger", "labels": ["fig:f2-03-bond-ledger"], "sha256": "201f7f684e330d050d694622cd97afa79462d3c65a7e25a98d949421310c88f4", "alt": "An energy diagram with two levels. The lower level is two bonded atoms, drawn joined. The higher level is the same two atoms pulled apart. An upward arrow from low to high is labelled breaking the bond, costs energy, bond energy E sub b. A downward arrow from high to low is labelled making the bond, gives the same energy back. The two arrows are the same length, showing the cost up equals the gain down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

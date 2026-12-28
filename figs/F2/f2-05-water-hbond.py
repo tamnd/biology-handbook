@@ -6,10 +6,10 @@ from bhb.figlib import figure
 
 
 @figure("f2-05-water-hbond", size=(w(0.7), 2.2),
-        alt="Two bent water molecules. Each has an oxygen with a small minus mark and two hydrogens with small plus"
-            " marks. A hydrogen of the left molecule points straight at the oxygen of the right molecule, joined by a"
-            " dotted line labelled the hydrogen bond. The distance between the two oxygen atoms is marked as about"
-            " 0.28 nanometres.")
+        alt="Two water molecules. Each is a bent shape with one oxygen in the middle and two hydrogens. The oxygen"
+            " carries a small minus mark, each hydrogen a small plus mark. A hydrogen of the left molecule points"
+            " straight at the oxygen of the right molecule, joined by a dotted line. The dotted line is labelled as"
+            " the hydrogen bond, with the distance between the two oxygen atoms marked as about 0.28 nanometres.")
 def water_hbond(c):
     # in inches: 1.8 for the 0.28 nm between the oxygens, so 0.62 for the 0.096 nm from oxygen to hydrogen
     r, far = 0.26, 1.8

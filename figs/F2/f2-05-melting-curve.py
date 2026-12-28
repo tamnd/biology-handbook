@@ -22,11 +22,11 @@ def Y(a):
 
 
 @figure("f2-05-melting-curve", size=(w(0.8), 2.6),
-        alt="A graph. The horizontal axis is temperature in degrees Celsius from 60 to 100. The vertical axis is the"
-            " relative ultraviolet light absorbed, from 1.0 to about 1.4. Two S-shaped curves rise from a low flat"
-            " part to a high flat part. The left curve, labelled lower in G and C, rises earlier near 72 degrees. The"
-            " right curve, labelled higher in G and C, rises later near 84 degrees. A dotted line marks the midpoint"
-            " of each rise as its melting temperature.")
+        alt="A graph. The horizontal axis is temperature in degrees Celsius from about 60 to 100. The vertical axis"
+            " is the relative ultraviolet light absorbed, from 1.0 to about 1.4. Two S-shaped curves rise from a low"
+            " flat part to a high flat part. The left curve, labelled lower in G and C, rises earlier. The right"
+            " curve, labelled higher in G and C, rises later. A dotted line marks the midpoint of each rise as its"
+            " melting temperature.")
 def melting_curve(c):
     c.arrow((0, 0), (3.65, 0), width=1.0)
     c.arrow((0, 0), (0, 1.85), width=1.0)

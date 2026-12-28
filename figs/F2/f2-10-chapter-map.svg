@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.2pt" height="94.88pt" viewBox="0 0 377.2 94.88">
 <!-- figure f2-10-chapter-map from figs/F2/f2-10-chapter-map.py, function chapter_map; fig:f2-10-chapter-map -->
-<metadata id="m3-figure">{"name": "f2-10-chapter-map", "source": "figs/F2/f2-10-chapter-map.py", "function": "chapter_map", "labels": ["fig:f2-10-chapter-map"], "sha256": "8c7520dfe0aca3896c90ddd31e52e556e59fb0be1dd2432e44626b0ec018b62c", "alt": "A path with five stops, left to right. Heat that flows, an arrow of heat leaving a box into its surroundings. Enthalpy, an energy diagram with reactants high and products low. Measuring heat, a thermometer in a cup of water. The energy in a peanut, a peanut burning under a can of water. The sum of steps, three energy levels joined into a triangle. The last two stops are drawn a little larger."}</metadata>
+<metadata id="m3-figure">{"name": "f2-10-chapter-map", "source": "figs/F2/f2-10-chapter-map.py", "function": "chapter_map", "labels": ["fig:f2-10-chapter-map"], "sha256": "33ee27ec5e4f7542a0bb2f95dd1d20d3799cd9ffa2a7ec3ae38595793168822f", "alt": "A path with five stops, left to right. Heat that flows, an arrow of heat leaving a box into its surroundings. Enthalpy, an energy diagram with reactants high and products low. Measuring heat, a thermometer in a cup of water. The energy in a peanut, a peanut burning under a can of water. The sum of steps, three energy levels joined by arrows. The last stop is drawn in colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

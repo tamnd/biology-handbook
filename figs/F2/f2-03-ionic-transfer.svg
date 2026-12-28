@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.77pt" height="93.39pt" viewBox="0 0 320.77 93.39">
 <!-- figure f2-03-ionic-transfer from figs/F2/f2-03-ionic-transfer.py, function ionic_transfer; fig:f2-03-ionic-transfer -->
-<metadata id="m3-figure">{"name": "f2-03-ionic-transfer", "source": "figs/F2/f2-03-ionic-transfer.py", "function": "ionic_transfer", "labels": ["fig:f2-03-ionic-transfer"], "sha256": "48d9486a0b242c5e983039d0504582a577d23b864e5fe75fb3ae6fc75f801a0d", "alt": "On the left, a sodium atom with one dot in its outer ring and a chlorine atom with seven dots in its outer ring. A curved arrow carries the single dot from the sodium to the gap in the chlorine ring. On the right, the sodium is now a smaller circle marked with a plus sign and no outer dot, and the chlorine is a larger circle marked with a minus sign and a full ring of eight dots. The two are drawn close together, pulling on each other."}</metadata>
+<metadata id="m3-figure">{"name": "f2-03-ionic-transfer", "source": "figs/F2/f2-03-ionic-transfer.py", "function": "ionic_transfer", "labels": ["fig:f2-03-ionic-transfer"], "sha256": "d39f417da6275e32f95466d6dc248be49997da49eb236bba76f8355c9b9b9d63", "alt": "On the left, a sodium atom with one dot in its outer ring and a chlorine atom with seven dots in its outer ring. A curved arrow carries the single dot from the sodium to the gap in the chlorine ring. On the right, the sodium is now a smaller circle marked with a plus sign and no outer dot, and the chlorine is a larger circle marked with a minus sign and a full ring of eight dots. The two are drawn close together, pulling on each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

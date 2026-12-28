@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="273.79pt" height="165.04pt" viewBox="0 0 273.79 165.04">
 <!-- figure f2-08-willow from figs/F2/f2-08-willow.py, function willow; fig:f2-08-willow -->
-<metadata id="m3-figure">{"name": "f2-08-willow", "source": "figs/F2/f2-08-willow.py", "function": "willow", "labels": ["fig:f2-08-willow"], "sha256": "2f458cabe2d6c125ae1b5b1ddeef2dc204474f492e6eb05faa970680eb949716", "alt": "A ledger of two balances. On the left, a young willow of 5 kilograms beside a pot of 200 kilograms of dry soil. On the right, after five years, the willow weighs about 79 kilograms and the soil weighs about 200 kilograms still. Below, two bars compare the change: the tree gained about 74 kilograms, drawn as a tall bar; the soil lost only a few tens of grams, drawn as a sliver next to it that is almost invisible at the same scale."}</metadata>
+<metadata id="m3-figure">{"name": "f2-08-willow", "source": "figs/F2/f2-08-willow.py", "function": "willow", "labels": ["fig:f2-08-willow"], "sha256": "df6cd293bd28abfddce54c0968714e5c0c00861ca579aa78e4d3a90e3fc90bf8", "alt": "A ledger in pictures. On the left, a young willow of 5 kilograms in a pot with 200 kilograms of dry soil. In the middle, after five years, the willow weighs about 79 kilograms and the soil weighs about 200 kilograms still. To the right, two bars compare the change: the tree gained about 74 kilograms, drawn as a tall bar; the soil lost only a few tens of grams, drawn as a sliver next to it that is almost invisible at the same scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

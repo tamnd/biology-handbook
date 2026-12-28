@@ -30,11 +30,11 @@ def thermometer(c, x, degrees, colour, words):
 
 
 @figure("f2-12-opening-plate", size=(w(1), 3.0),
-        alt="Two glasses of milk side by side above a clock dial. The left glass stands in a warm kitchen at about 25"
-            " degrees Celsius; after one day its milk has curdled into lumps and the label reads soured. The right"
-            " glass stands in a cold fridge at about 4 degrees Celsius; after the same one day its milk is still"
-            " smooth and fresh, and a note says it keeps for about five days. A thermometer stands by each glass. The"
-            " clock shows that the only difference is the temperature, not the time.")
+        alt="Two glasses of milk side by side with a clock dial between them. The left glass stands in a warm kitchen"
+            " at about 25 degrees Celsius; after one day its milk has curdled into lumps and the label reads soured."
+            " The right glass stands in a cold fridge at about 4 degrees Celsius; after the same one day its milk is"
+            " still smooth and fresh, and a note says it keeps for about five days. A thermometer stands by each"
+            " glass. The clock shows that the only difference is the temperature, not the time.")
 def opening_plate(c):
     for x, colour, warm, words, title, note in ((0, "energy", 25, "25 °C", "a warm kitchen", "soured after one day"),
                                                 (3.12, "water", 4, "4 °C", "a cold fridge", r"still fresh; it keeps for\\about five days")):

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.78pt" height="94.66pt" viewBox="0 0 375.78 94.66">
 <!-- figure f2-13-chapter-map from figs/F2/f2-13-chapter-map.py, function chapter_map; fig:f2-13-chapter-map -->
-<metadata id="m3-figure">{"name": "f2-13-chapter-map", "source": "figs/F2/f2-13-chapter-map.py", "function": "chapter_map", "labels": ["fig:f2-13-chapter-map"], "sha256": "38c1de6bd5ebd524e5590ce8ea86057241075165be58e85a113eca9cff5db245", "alt": "A path with five stops, left to right. Nothing seems to change, a flask with arrows running both ways inside it. The equilibrium constant, the letter K above a fraction of products over reactants. The reaction quotient, a number line with Q on it and an arrow towards K. The reply to a change, a balance beam tipped by a hand. Equilibrium in the body, a red blood cell between a lung and a muscle. The last stop is drawn a little larger."}</metadata>
+<metadata id="m3-figure">{"name": "f2-13-chapter-map", "source": "figs/F2/f2-13-chapter-map.py", "function": "chapter_map", "labels": ["fig:f2-13-chapter-map"], "sha256": "48dfcdee0b71f47f08f33b9a7368d8ec4b817db1433c263be63a840f316a49c2", "alt": "A path with five stops, left to right. Nothing seems to change, a flask with arrows running both ways inside it. The equilibrium constant, the letter K above a fraction of products over reactants. The reaction quotient, a number line with Q on it and an arrow towards K. The reply to a change, a balance beam tipped by a hand. Equilibrium in the body, a red blood cell between a lung and a muscle. The last stop is drawn in colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

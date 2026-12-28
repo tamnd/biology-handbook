@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.14pt" height="114.96pt" viewBox="0 0 338.14 114.96">
 <!-- figure f2-05-charge-screening from figs/F2/f2-05-charge-screening.py, function charge_screening; fig:f2-05-charge-screening -->
-<metadata id="m3-figure">{"name": "f2-05-charge-screening", "source": "figs/F2/f2-05-charge-screening.py", "function": "charge_screening", "labels": ["fig:f2-05-charge-screening"], "sha256": "a885276a382c528e0854f2491cdc357397cd89e793b133d79718de7a593e9be8", "sidecar": "6a74b9b197fdc734c57fdb0627df1403bb3abb754eba3607e250e756795863dd", "alt": "On the left, a positive ion and a negative ion in empty space, joined by a thick arrow marked strong pull. On the right, the same two ions in water: each ion is surrounded by a shell of small water molecules, and the arrow between the two ions is now thin, marked weak pull, about one eightieth."}</metadata>
+<metadata id="m3-figure">{"name": "f2-05-charge-screening", "source": "figs/F2/f2-05-charge-screening.py", "function": "charge_screening", "labels": ["fig:f2-05-charge-screening"], "sha256": "2bf67185e44a02b3f5e301c18d9510cdddccba373fdf6d121cedccdb5e2e2fdf", "sidecar": "6a74b9b197fdc734c57fdb0627df1403bb3abb754eba3607e250e756795863dd", "alt": "On the left, a positive ion and a negative ion in empty space, joined by a thick arrow marked strong pull. On the right, the same two ions in water. Each ion is surrounded by a shell of small bent water molecules that turn their opposite ends toward the ion. The arrow between the two ions is now thin, marked weak pull, about one eightieth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -9,11 +9,11 @@ from bhb.figlib import figure
 
 
 @figure("f2-16-haem", size=(w(0.78), 2.75),
-        alt="A schematic haem group. A flat square ring, the porphyrin, lies in the middle. At its centre is an iron"
-            " atom. Four nitrogen atoms, one from each side of the ring, point inward and bond to the iron, holding it"
-            " in the plane. Above the iron a small oxygen molecule, two joined atoms, is bound by a short bond. Below"
-            " the iron a bond runs down to a label reading to the globin chain, a histidine. A note reads iron here"
-            " cycles between iron two and iron three as it binds and gives up oxygen.")
+        alt="A flat porphyrin ring, seen from the side, drawn as four linked five-sided units making a square frame,"
+            " with an iron ion labelled Fe at the centre. Four nitrogen atoms point inwards from the ring and hold"
+            " the iron. Below the ring a protein chain, drawn as a coil, reaches up to hold the iron from underneath."
+            " Above the iron a small oxygen molecule, two joined circles, is bound. A label reads iron switches"
+            " between Fe two plus and Fe three plus.")
 def haem_group(c):
     # the chain below, its unit that holds the iron, and the bond through the gap at the front of the ring
     coil = [(0.075 * t + 0.2 * math.sin(t), -1.12 + 0.15 * math.cos(t)) for t in [0.12 * i for i in range(-104, 105)]]

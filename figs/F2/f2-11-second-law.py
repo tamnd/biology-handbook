@@ -1,7 +1,6 @@
 """F2, Chapter 11, fig:second-law. The entropy of system and surroundings, and the total that must rise."""
 
 from _f2_11 import CODE, heat_wave, w
-from _f2_kit import lines
 from bhb.figlib import figure, tint
 
 

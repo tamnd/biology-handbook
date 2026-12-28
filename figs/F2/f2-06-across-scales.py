@@ -3,7 +3,7 @@ of water seen at a larger size."""
 
 import math
 
-from _f2_06 import CODE, OIL, WATER, shell, w, water_molecule
+from _f2_06 import CODE, OIL, WATER, w, water_molecule
 from _f2_kit import stairs
 from bhb.figlib import figure, tint
 

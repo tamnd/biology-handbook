@@ -11,10 +11,10 @@ CELL = 0.22
 
 
 @figure("f2-02-summary-table", size=(w(0.95), 2.6),
-        alt="A simple outline of the periodic table as a grid, marked three ways. Diagonal arrows show the trends:"
-            " across to the right, atoms smaller, higher ionisation energy, more electronegative; down, the reverse."
-            " The far left column is labelled gives electrons, forms positive ions. The upper right block, next to the"
-            " last column, is labelled takes or shares electrons. The last column is labelled full outer shell,"
+        alt="A simple outline of the periodic table as a grid, marked three ways. Two arrows show the trends: across"
+            " to the right, atoms smaller, higher ionisation energy, more electronegative; down, the reverse. The far"
+            " left column is labelled gives electrons, forms positive ions. The upper right block, next to the last"
+            " column, is labelled takes or shares electrons. The last column is labelled full outer shell,"
             " unreactive. A few squares in the top corner are shaded and labelled the elements of life.")
 def summary_table(c):
     wide, high = 18 * CELL, 7 * CELL

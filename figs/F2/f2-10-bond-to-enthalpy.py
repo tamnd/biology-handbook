@@ -9,7 +9,7 @@ START, ATOMS, END = 0.0, 2648 * KJ, -802 * KJ
 
 
 @figure("f2-10-bond-to-enthalpy", size=(w(0.9), 3.1),
-        alt="An energy diagram with three levels for burning methane. The lowest left level is the reactants, methane"
+        alt="An energy diagram with three levels for burning methane. The level on the left is the reactants, methane"
             " and oxygen. An upward arrow climbs to a high middle level, the free atoms, labelled break all bonds,"
             " costs 2648 kilojoules per mole. A longer downward arrow falls from the high level to a low right level,"
             " the products carbon dioxide and water, labelled make all bonds, gives back 3450 kilojoules per mole."

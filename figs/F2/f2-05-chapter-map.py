@@ -54,8 +54,8 @@ STOPS = [(r"Weak but\\many", stack), (r"The hydrogen\\bond", two_waters), (r"DNA
 
 @figure("f2-05-chapter-map", size=(w(1), 1.6),
         alt="A path with six stops, left to right, each with a small icon. Weak but many, a stack of small bonds. The"
-            " hydrogen bond, two circles joined by a dotted line. DNA holds and opens, a short ladder half unzipped."
-            " Charge, a plus and a minus sign. Van der Waals, two shapes that fit closely. The push of water on oil, a"
-            " bead of oil.")
+            " hydrogen bond, two water molecules joined by a dotted line. DNA holds and opens, a short ladder half"
+            " unzipped. Charge, a plus and a minus sign. Van der Waals, two shapes that fit closely. The push of"
+            " water on oil, a drop of oil beading up in water.")
 def chapter_map(c):
     stops(c, STOPS)

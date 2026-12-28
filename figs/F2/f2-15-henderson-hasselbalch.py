@@ -12,11 +12,11 @@ CELLS = [(a, b) for b in (0.17, -0.17) for a in (-0.63, -0.38, -0.13, 0.12, 0.37
 
 
 @figure("f2-15-henderson-hasselbalch", size=(w(0.85), 2.95),
-        alt="A vertical pH scale with the point pKa marked in the middle. Three mixtures are drawn beside it. At the"
-            " middle, where base equals acid in a one to one ratio, the pH equals pKa. One step up, where base is ten"
-            " times the acid in a ten to one ratio, the pH is pKa plus one. One step down, where acid is ten times the"
-            " base in a one to ten ratio, the pH is pKa minus one. A curve links the ratio to the pH, flat and gentle"
-            " near the middle.")
+        alt="A graph with an upright pH scale, the point pKa marked in the middle, and the fraction that is base"
+            " along the bottom. Three mixtures are drawn beside it. At the middle, where base equals acid in a one to"
+            " one ratio, the pH equals pKa. One step up, where base is ten times the acid in a ten to one ratio, the"
+            " pH is pKa plus one. One step down, where acid is ten times the base in a one to ten ratio, the pH is"
+            " pKa minus one. A curve links the fraction to the pH, gentle near the middle and steep at the ends.")
 def henderson_hasselbalch(c):
     c.arrow((0, -1.15), (WIDE + 0.2, -1.15), width=0.9)
     c.arrow((0, -1.15), (0, 1.3), width=0.9)

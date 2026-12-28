@@ -9,11 +9,11 @@ from bhb.figlib import figure
 
 
 @figure("f2-16-agents", size=(w(0.98), 2.7),
-        alt="Two boxes joined by an arrow of electrons running left to right. The left box holds zinc metal, labelled"
-            " the reducing agent: it gives electrons, so it is itself oxidised to a zinc ion. The right box holds a"
-            " copper ion, labelled the oxidising agent: it takes electrons, so it is itself reduced to copper metal."
-            " The electron arrow carries two electrons from the zinc to the copper ion. A line below reads an agent is"
-            " named for what it does to its partner, not for what happens to itself.")
+        alt="A beaker of blue copper sulphate solution with a grey strip of zinc metal dipped in. Electrons flow as a"
+            " labelled arrow from the zinc into the solution. The zinc strip is drawn thinning, labelled zinc loses"
+            " electrons, reducing agent, oxidised. Red-brown copper settles on the strip and at the bottom, labelled"
+            " copper gains electrons, oxidising agent, reduced. A side note reads the blue fades as copper ions leave"
+            " the solution.")
 def agents(c):
     beaker(c, 0, 0, 2.1, 1.75, full=0.78)
     # the zinc strip: whole above the liquid, eaten away in it

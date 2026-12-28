@@ -57,7 +57,7 @@ def body(c, color):
             " another molecule. Conjugate pairs, two linked boxes, one with a hydrogen ion and one without. Water"
             " splits itself, two water molecules trading a hydrogen ion. The pH scale, a short ruler marked 0 to 14."
             " Strong and weak, two beakers, one fully split into ions and one mostly whole. The acids and bases of"
-            " life, a stomach and a drop of blood. The last stop is drawn a little larger.")
+            " life, a stomach and a drop of blood. The last stop is drawn in colour.")
 def chapter_map(c):
     stops_map(c, [(r"What an\\acid does", gives), (r"Conjugate\\pairs", pairs), (r"Water splits\\itself", waters),
                   (r"The pH\\scale", ruler), (r"Strong\\and weak", beakers), (r"Acids and\\bases of life", body)], r=0.36)

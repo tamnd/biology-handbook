@@ -19,7 +19,7 @@ def run(c, start, end, color, dash):
             " the reactant starts high and falls to a steady level, while the product starts at zero and rises to a"
             " steady level; the two level off together. In the second run, started from pure product, the product"
             " falls and the reactant rises, and both settle at the very same two steady levels as the first run. A"
-            " dashed horizontal band marks the shared final mixture.")
+            " shaded band on the right marks the shared final mixture.")
 def approach_to_equilibrium(c):
     total = REACTANT + PRODUCT
     c.polygon([(2.75, 0), (LONG, 0), (LONG, 1.95), (2.75, 1.95)], fill=tint("plastid", 0.8), color=None)
