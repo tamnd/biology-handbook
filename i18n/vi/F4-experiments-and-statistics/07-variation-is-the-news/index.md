@@ -1,13 +1,13 @@
 ---
 title: Biến thiên là tin tức
 source: content/F4-experiments-and-statistics/07-variation-is-the-news/index.md
-source_hash: 3696a28e
+source_hash: 1f10c4a1
 translator: agent:f4-ch07
 reviewed_by: ""
 ---
 
 ::: figure fig:f4-07-opening-plate {fig=f4-07-opening-plate width=1 alt="Nhiều lá của một loại cây, xếp thành các cột theo chiều dài dọc một đường gốc, lá ngắn nhất ở bên trái và lá dài nhất ở bên phải. Mỗi cột là một chồng hình lá nhỏ, một hình cho mỗi lá có chiều dài đó, và các cột tạo thành một đống duy nhất, thấp ở hai đầu và cao nhất ở giữa. Một đường thẳng đứng liền nét đánh dấu chiều dài trung bình dưới cột cao nhất. Một dấu ngoặc với tới một bước về mỗi phía của trung bình và được ghi nhãn hầu hết lá nằm trong một độ lệch chuẩn quanh trung bình. Một ghi chú bên cạnh đọc các lá đều cùng một loại, mọc cùng nhau, thế mà không có hai lá nào cùng chiều dài, và độ trải mới là tin tức."}
-Lá của một loại, mọc cùng nhau, xếp theo chiều dài. Không có hai lá nào giống nhau, và các chiều dài dồn lại gần một giá trị giữa với ít lá hơn ở hai đầu. Độ trải đó không phải nhiễu của cái thước. Nó là một tính chất thật của nhóm sống, và chương này nói về cách đo nó.
+Lá của một loại, mọc cùng nhau, xếp theo chiều dài. Các chiều dài được đặt ra cho chương này. Không có hai lá nào giống nhau, và các chiều dài dồn lại gần một giá trị giữa với ít lá hơn ở hai đầu. Độ trải đó không phải nhiễu của cái thước. Nó là một tính chất thật của nhóm sống, và chương này nói về cách đo nó.
 :::
 
 Đo chiều dài của năm mươi lá từ một cây và bạn sẽ không nhận được năm mươi bản sao của một con số. Bạn sẽ nhận được năm mươi con số khác nhau, dồn lại gần một giá trị giữa, với vài lá ngắn và vài lá dài ở hai đầu. Đo nhịp tim nghỉ của ba mươi người cùng tuổi, hay khối lượng của những con chuột trong một lứa, hay số trứng trong một ổ, và điều tương tự xảy ra. Vật sống của một loại, được đối xử như nhau, vẫn khác nhau. Độ trải này là sự thật đầu tiên của dữ liệu sinh học, và người mới gặp nó như một phiền toái: nó cản việc nhìn thấy tác dụng. Chương này mời bạn lật ngược điều đó. Độ trải không cản tin tức. Với một nhà sinh học, độ trải thường chính là tin tức.

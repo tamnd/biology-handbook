@@ -1,13 +1,13 @@
 ---
 title: Hai nhóm
 source: content/F4-experiments-and-statistics/11-two-groups/index.md
-source_hash: 8c401df4
+source_hash: 99e91ff8
 translator: agent:f4-ch11
 reviewed_by: ""
 ---
 
 ::: figure fig:f4-11-opening-plate {fig=f4-11-opening-plate width=1 alt="Hai ô, mỗi ô có một nhóm đối chứng và một nhóm điều trị được vẽ thành một cột điểm, với một vạch ngắn ở trung bình của mỗi nhóm. Ô bên trái, mang tiêu đề khoảng cách rõ, có hai cột chặt: các điểm điều trị nằm hẳn trên các điểm đối chứng, và khoảng cách giữa hai trung bình rộng hơn nhiều so với độ tản mát trong mỗi nhóm. Ô bên phải, mang tiêu đề khoảng cách chìm trong độ trải, có cùng hai trung bình cách nhau cùng một quãng, nhưng mỗi cột trải rộng đến mức hai đám mây điểm chồng lên nhau và khoảng cách lạc trong độ tản mát. Cùng một khoảng cách giữa các trung bình lại kể một câu chuyện khác tùy theo nhóm trải rộng đến đâu."}
-Cùng một khoảng cách giữa hai trung bình, vẽ hai lần. Bên trái hai nhóm chặt, nên khoảng cách giữa các trung bình nổi rõ trên độ tản mát và phương pháp điều trị trông như thật. Bên phải các nhóm trải rộng đến mức hai đám mây chồng lên nhau, và cùng một khoảng cách ấy có thể chỉ là cái may rủi của việc đơn vị nào rơi vào nhóm nào. Một khoảng cách tự nó không nói lên điều gì. Chương này cân khoảng cách giữa hai trung bình với độ trải bên trong các nhóm, và biến cả hai thành một con số bạn có thể kiểm định.
+Cùng một khoảng cách giữa hai trung bình, vẽ hai lần. Các điểm được đặt ra cho chương này. Bên trái hai nhóm chặt, nên khoảng cách giữa các trung bình nổi rõ trên độ tản mát và phương pháp điều trị trông như thật. Bên phải các nhóm trải rộng đến mức hai đám mây chồng lên nhau, và cùng một khoảng cách ấy có thể chỉ là cái may rủi của việc đơn vị nào rơi vào nhóm nào. Một khoảng cách tự nó không nói lên điều gì. Chương này cân khoảng cách giữa hai trung bình với độ trải bên trong các nhóm, và biến cả hai thành một con số bạn có thể kiểm định.
 :::
 
 Bạn có hai nhóm phép đo và một câu hỏi: chúng có khác nhau không, hay khoảng cách giữa chúng là loại mà sự tình cờ ném ra? Cây được điều trị cao hơn cây đối chứng một chút, chuột ăn thức ăn mới tăng cân hơn một chút, một thửa ruộng cho năng suất cao hơn thửa kia một chút. Trong mỗi trường hợp bạn thấy một khoảng cách giữa hai trung bình. Khoảng cách tự nó không thể trả lời câu hỏi, vì hai nhóm rút ra từ cùng một nguồn hầu như không bao giờ cho đúng cùng một trung bình. Lần nào cũng có một khoảng cách nào đó, từ cái may rủi của việc đơn vị nào rơi vào nhóm nào. Câu hỏi là liệu khoảng cách bạn thấy có lớn hơn mức cái may rủi ấy mang lại hay không.

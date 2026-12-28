@@ -1,13 +1,13 @@
 ---
 title: Số đếm
 source: content/F4-experiments-and-statistics/12-counts/index.md
-source_hash: 3b9eb5e6
+source_hash: 7db1f9c4
 translator: agent:f4-ch12
 reviewed_by: ""
 ---
 
 ::: figure fig:f4-12-opening-plate {fig=f4-12-opening-plate width=0.96 alt="Hai khung về một phép lai cây đậu. Khung trái, tiêu đề những gì ta đếm được, cho thấy một khay một trăm sáu mươi cây vẽ thành các chấm nhỏ, mỗi chấm là một cây. Các chấm chia thành một trăm ba mươi hai chấm đặc cho hoa tím và hai mươi tám chấm rỗng cho hoa trắng. Khung phải, tiêu đề điều tỉ lệ ba trên một dự đoán, cho thấy cùng một trăm sáu mươi cây chia theo quy tắc di truyền, một trăm hai mươi tím và bốn mươi trắng. Một dấu ngoặc đánh dấu khoảng chênh giữa hai mươi tám trắng thấy được và bốn mươi trắng dự đoán. Một câu hỏi vắt ngang phía trên đọc là khoảng chênh do ngẫu nhiên, hay tỉ lệ sai?"}
-Một phép lai cây đậu cho 132 hoa tím và 28 trắng, trong 160 cây. Một quy tắc di truyền đơn giản dự đoán ba tím cho mỗi trắng, nên 120 tím và 40 trắng. Các số đếm không rơi đúng vào dự đoán. Câu hỏi của chương này là làm sao phân biệt một khoảng chênh mà chỉ ngẫu nhiên cũng tạo ra với một khoảng chênh nói rằng quy tắc sai. Bạn không thể trả lời bằng mắt. Bạn cần một cách đo khoảng chênh và cân nó với ngẫu nhiên.
+Một phép lai cây đậu cho 132 hoa tím và 28 trắng, trong 160 cây. Các số đếm được đặt ra cho chương này. Một quy tắc di truyền đơn giản dự đoán ba tím cho mỗi trắng, nên 120 tím và 40 trắng. Các số đếm không rơi đúng vào dự đoán. Câu hỏi của chương này là làm sao phân biệt một khoảng chênh mà chỉ ngẫu nhiên cũng tạo ra với một khoảng chênh nói rằng quy tắc sai. Bạn không thể trả lời bằng mắt. Bạn cần một cách đo khoảng chênh và cân nó với ngẫu nhiên.
 :::
 
 Dữ liệu trong chương này không phải là phép đo trên một thang. Chúng là số đếm những thứ rơi vào các nhóm. Một cây có hoa tím hoặc trắng. Một hạt nảy mầm hoặc không. Một con vật được điều trị sống hoặc chết. Bạn không đo từng cái rồi lấy trung bình. Bạn đếm bao nhiêu rơi vào mỗi nhóm, và tóm tắt là một số đếm hoặc một tỉ lệ, không phải một trung bình với độ tản. Các chương trước đã dựng trung bình, độ lệch chuẩn và sai số chuẩn cho phép đo trên một thang. Không cái nào hợp với một số đếm, nên số đếm cần tóm tắt riêng và kiểm định riêng.

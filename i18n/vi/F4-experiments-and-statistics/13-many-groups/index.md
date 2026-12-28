@@ -1,13 +1,13 @@
 ---
 title: Nhiều nhóm
 source: content/F4-experiments-and-statistics/13-many-groups/index.md
-source_hash: 0a6b457b
+source_hash: ba152659
 translator: agent:f4-ch13
 reviewed_by: ""
 ---
 
 ::: figure fig:f4-13-opening-plate {fig=f4-13-opening-plate width=1 alt="Bốn cột điểm lên một thang chiều cao chồi tính bằng xentimét, mỗi cột cho một cách xử lí: đối chứng, phân bón A, phân bón B và phân bón C. Trong mỗi cột năm điểm nằm sát nhau, một chùm hẹp. Qua các cột các chùm nằm ở những độ cao khác nhau: đối chứng gần mười ba, phân bón B gần mười lăm, phân bón A gần mười bảy, và phân bón C gần hai mươi mốt. Một đoạn ngắn đánh dấu trung bình của mỗi nhóm. Các khoảng cách giữa các trung bình nhóm rộng bên cạnh độ trải chặt bên trong mỗi nhóm. Một dòng tiêu đề hỏi, các nhóm này có khác nhau chút nào không?"}
-Bốn nhóm cây con, mỗi nhóm cho một cách xử lí, với chiều cao chồi của từng cây vẽ lên một thang. Bên trong mỗi nhóm các cây nằm sát nhau. Các trung bình nhóm nằm ở những độ cao khác nhau. Chương này hỏi một câu hỏi của cả bức tranh: các nhóm có khác nhau chút nào không, hay những khoảng cách rộng thế này có thể đến từ độ trải trong nhóm do ngẫu nhiên? Câu trả lời đem độ trải giữa các trung bình nhóm so với độ trải bên trong các nhóm.
+Bốn nhóm cây con, mỗi nhóm cho một cách xử lí, với chiều cao chồi của từng cây vẽ lên một thang. Các chiều cao được đặt ra cho chương này. Bên trong mỗi nhóm các cây nằm sát nhau. Các trung bình nhóm nằm ở những độ cao khác nhau. Chương này hỏi một câu hỏi của cả bức tranh: các nhóm có khác nhau chút nào không, hay những khoảng cách rộng thế này có thể đến từ độ trải trong nhóm do ngẫu nhiên? Câu trả lời đem độ trải giữa các trung bình nhóm so với độ trải bên trong các nhóm.
 :::
 
 Bạn có hơn hai nhóm để so sánh. Bốn khay cây con, mỗi khay một loại thức ăn. Ba dòng ruồi, mỗi dòng một tuổi thọ. Một đối chứng và ba liều của một loại thuốc. Câu hỏi là câu giản dị nhất của môn học: các nhóm có khác nhau chút nào không? Bạn đã có một phép thử cho hai nhóm, phép thử t của Chương 11, nên nước đi nhanh là lấy nó ra lần nữa và chạy trên mọi cặp. Với bốn nhóm đó là sáu phép thử t. Nước đi có vẻ an toàn, và nó là cái bẫy chính của chương này.

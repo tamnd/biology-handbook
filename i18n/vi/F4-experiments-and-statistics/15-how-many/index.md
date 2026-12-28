@@ -1,13 +1,13 @@
 ---
 title: Bao nhiêu
 source: content/F4-experiments-and-statistics/15-how-many/index.md
-source_hash: a3e0c7be
+source_hash: 89b58892
 translator: agent:f4-ch15
 reviewed_by: ""
 ---
 
 ::: figure fig:f4-15-opening-plate {fig=f4-15-opening-plate width=1 alt="Hai bảng trên cùng một thang khối lượng tính bằng gam. Mỗi bảng cho thấy trung bình của một nhóm đối chứng gần 40 gam và trung bình của một nhóm được xử lí gần 42 gam, với một thanh dài một sai số chuẩn về mỗi phía của trung bình. Ở bảng bên trái, một nghiên cứu nhỏ với năm con trong mỗi nhóm, hai thanh dài và chồng nhau, và một ghi chú viết thanh chồng nhau, bỏ sót hiệu ứng. Ở bảng bên phải, một nghiên cứu lớn với sáu mươi con trong mỗi nhóm, hai thanh ngắn và tách rời nhau, và một ghi chú viết thanh tách rời, bắt được hiệu ứng. Dòng tiêu đề viết cùng một hiệu ứng thật, hai cỡ."}
-Hai nghiên cứu về cùng một hiệu ứng thật, một nhỏ và một lớn. Trung bình của nhóm được xử lí nằm cao hơn trung bình đối chứng cùng một lượng cố định ở cả hai, và mỗi thanh cho thấy một sai số chuẩn về mỗi phía của một trung bình. Nghiên cứu nhỏ bên trái không phân biệt được hai nhóm, vì độ trải của các trung bình rộng bên cạnh khoảng cách. Nghiên cứu lớn bên phải thấy được khoảng cách. Hiệu ứng không đổi giữa hai bảng, chỉ số con là thay đổi. Chương này hỏi bạn cần bao nhiêu trước khi chạy nghiên cứu.
+Hai nghiên cứu về cùng một hiệu ứng thật, một nhỏ và một lớn. Các khối lượng được đặt ra cho chương này. Trung bình của nhóm được xử lí nằm cao hơn trung bình đối chứng cùng một lượng cố định ở cả hai, và mỗi thanh cho thấy một sai số chuẩn về mỗi phía của một trung bình. Nghiên cứu nhỏ bên trái không phân biệt được hai nhóm, vì độ trải của các trung bình rộng bên cạnh khoảng cách. Nghiên cứu lớn bên phải thấy được khoảng cách. Hiệu ứng không đổi giữa hai bảng, chỉ số con là thay đổi. Chương này hỏi bạn cần bao nhiêu trước khi chạy nghiên cứu.
 :::
 
 Hai phòng thí nghiệm thử cùng một loại thức ăn mới trên sự tăng trưởng của cá con. Thức ăn thật sự nâng khối lượng trung bình lên một lượng nhỏ. Một phòng dùng năm con cá trong mỗi nhóm và không tìm thấy gì: phép thử trả về không có ý nghĩa, và họ báo cáo không có hiệu ứng. Phòng kia dùng sáu mươi con cá trong mỗi nhóm và tìm thấy một hiệu ứng có ý nghĩa. Thức ăn là như nhau và hiệu ứng thật là như nhau. Nghiên cứu thứ nhất bỏ sót nó vì nó quá nhỏ, và một nghiên cứu quá nhỏ để tìm ra một hiệu ứng thật thì phí phạm số con vật, thời gian và tiền bạc đã đổ vào nó.

@@ -56,6 +56,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - Five old long dashes in the sources of Volumes F2 and F3 are gone, so the dash check of `scripts/ci.sh` passes again.
 - Two DNA figures of Chapter 5 of Volume F2, "Weak forces", now show the double helix. It was drawn about a thousand times too small, so the opening plate and the figure of entry 1BNA had an empty space in its place.
 - Chapter 12 of Volume F1, "Growth", now shows the figure of the climb from one cell to the mass of the Earth, with clear labels and numbers on the mass axis. The text beside it no longer says that the clump is too small to see for most of the first day.
+- Eight chapters of Volume F4 (6 to 9, 11 to 13, and 15) now say under the opening picture that the example measurements are made up for the chapter, as Chapter 14 did. A reader could take them for the data of a real study.
 
 ## v0.9.2 (2026-12-24)
 
