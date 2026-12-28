@@ -1,7 +1,7 @@
 ---
 title: Dung dịch đệm
 source: content/F2-chemistry-for-biology/15-buffers/index.md
-source_hash: acae3c23
+source_hash: 613f8ca6
 translator: agent:f2-ch15
 reviewed_by: ""
 ---

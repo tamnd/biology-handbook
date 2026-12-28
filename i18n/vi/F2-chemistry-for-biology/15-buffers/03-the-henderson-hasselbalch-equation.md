@@ -1,7 +1,7 @@
 ---
 title: Phương trình Henderson-Hasselbalch
 source: content/F2-chemistry-for-biology/15-buffers/03-the-henderson-hasselbalch-equation.md
-source_hash: e1cacbcb
+source_hash: aeac1be9
 translator: agent:f2-ch15
 reviewed_by: ""
 ---

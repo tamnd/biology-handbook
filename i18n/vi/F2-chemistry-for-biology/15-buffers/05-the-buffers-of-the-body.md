@@ -1,7 +1,7 @@
 ---
 title: Các hệ đệm của cơ thể
 source: content/F2-chemistry-for-biology/15-buffers/05-the-buffers-of-the-body.md
-source_hash: 69bd221f
+source_hash: 61dcd67b
 translator: agent:f2-ch15
 reviewed_by: ""
 ---
