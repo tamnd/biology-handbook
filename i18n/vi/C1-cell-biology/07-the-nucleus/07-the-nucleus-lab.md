@@ -1,7 +1,7 @@
 ---
 title: Lấy DNA ra ngoài
 source: content/C1-cell-biology/07-the-nucleus/07-the-nucleus-lab.md
-source_hash: 9922fd6d
+source_hash: 770f95a3
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Người lớn băm hành và cầm cồn. Cồn y tế và các loại cồn m�
 :::
 
 ::: figure fig:c1-07-lab-strands {fig=c1-07-lab-strands width=0.7 alt="Một cận cảnh ranh giới trong cốc. Phía dưới là dịch hành nhạt màu. Phía trên là cồn trong. Ở đường giữa hai lớp, những sợi trắng đục dâng lên và rối vào nhau, vài sợi mắc vào một que xiên bằng gỗ đang được kéo lên."}
-Điều bạn nên thấy: một mớ sợi trắng, đục, rối ở ranh giới, dâng lên vào lớp cồn. Đó là DNA kết lại của rất nhiều tế bào, không phải một phân tử. Bức ảnh là một kết quả điển hình, không phải từ bộ dụng cụ của chúng tôi.
+Điều bạn nên thấy: một mớ sợi trắng, đục, rối ở ranh giới, dâng lên vào lớp cồn. Đó là DNA kết lại của rất nhiều tế bào, không phải một phân tử. Đây là bức vẽ của chính chúng tôi về một kết quả điển hình, không phải ảnh chụp từ bộ dụng cụ của chúng tôi.
 :::
 
 ## Sợi chỉ dài bao nhiêu, qua các dạng sống?
