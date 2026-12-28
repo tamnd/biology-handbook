@@ -30,7 +30,7 @@ So the water earns its 70 percent. Take it away and the reactions stop, the shap
 
 Here the first guess starts to go wrong. In a glass of salt water, almost every water molecule is free to wander. In a cell, a part of the water is held in a thin coat around the big molecules, as @fig:c1-04-water-shell shows. A protein pulls on the water next to it, and that water is slower and more ordered than the rest. This coat is only a molecule or two thick, but the big molecules are so many that the coat is a real share of all the water.
 
-::: figure fig:c1-04-water-shell {fig=c1-04-water-shell width=0.7 alt="A folded protein in the middle, drawn as a lumpy ball. A ring of small water molecules clings to its surface, drawn ordered and close. Beyond the ring the water is drawn loose and in every direction. A few ions sit among the loose water. A bracket marks the ordered ring as the hydration shell."}
+::: figure fig:c1-04-water-shell {fig=c1-04-water-shell width=0.7 alt="A folded protein in the middle, drawn as a lumpy ball. A ring of small water molecules clings to its surface, drawn ordered and close. Beyond the ring the water is drawn loose and in every direction. A few ions sit among the loose water. A dashed circle marks the ordered ring as the hydration shell."}
 A big molecule and its coat of water, the hydration shell. The water in the coat is held and slow. The water beyond it is free. Not to scale.
 :::
 

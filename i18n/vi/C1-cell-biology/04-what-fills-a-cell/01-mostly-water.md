@@ -1,7 +1,7 @@
 ---
 title: Phần lớn là nước
 source: content/C1-cell-biology/04-what-fills-a-cell/01-mostly-water.md
-source_hash: bc8b7f4d
+source_hash: 74220cab
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Vậy nước xứng đáng với 70 phần trăm của nó. Lấy nó đi thì 
 
 Đến đây phỏng đoán ban đầu bắt đầu sai. Trong một cốc nước muối, gần như mọi phân tử nước đều tự do đi lang thang. Trong một tế bào, một phần nước bị giữ trong một lớp áo mỏng quanh các phân tử lớn, như @fig:c1-04-water-shell cho thấy. Một protein kéo vào nước bên cạnh nó, và nước đó chậm hơn và trật tự hơn phần nước còn lại. Lớp áo này chỉ dày một hay hai phân tử, nhưng các phân tử lớn nhiều đến mức lớp áo chiếm một phần thật sự của toàn bộ nước.
 
-::: figure fig:c1-04-water-shell {fig=c1-04-water-shell width=0.7 alt="Một protein cuộn tròn ở giữa, vẽ như một khối lồi lõm. Một vòng các phân tử nước nhỏ bám vào bề mặt của nó, vẽ trật tự và sát nhau. Ngoài vòng đó nước được vẽ lỏng lẻo và theo mọi hướng. Vài ion nằm xen giữa phần nước lỏng lẻo. Một dấu ngoặc đánh dấu vòng trật tự là lớp vỏ hydrate."}
+::: figure fig:c1-04-water-shell {fig=c1-04-water-shell width=0.7 alt="Một protein cuộn tròn ở giữa, vẽ như một khối lồi lõm. Một vòng các phân tử nước nhỏ bám vào bề mặt của nó, vẽ trật tự và sát nhau. Ngoài vòng đó nước được vẽ lỏng lẻo và theo mọi hướng. Vài ion nằm xen giữa phần nước lỏng lẻo. Một đường tròn đứt nét đánh dấu vòng trật tự là lớp vỏ hydrate."}
 Một phân tử lớn và lớp áo nước của nó, lớp vỏ hydrate. Nước trong lớp áo bị giữ và chậm. Nước ngoài nó thì tự do. Không theo tỉ lệ.
 :::
 
