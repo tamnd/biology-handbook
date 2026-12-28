@@ -4,4 +4,4 @@
 "deal the labels": "chia các nhãn"
 "score the gap": "cho điểm khoảng cách"
 "count the tail": "đếm cái đuôi"
-"the p value is the share of deals as wide as the real gap": "giá trị p là phần của các lần chia rộng bằng khoảng cách thật"
+"the one-sided p value is the share of deals that reach the real gap": "giá trị p một phía là phần của các lần chia đạt tới khoảng cách thật"

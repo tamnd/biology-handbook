@@ -1,7 +1,7 @@
 ---
 title: Hai nhóm
 source: content/F4-experiments-and-statistics/11-two-groups/index.md
-source_hash: 99e91ff8
+source_hash: c1ed1a5b
 translator: agent:f4-ch11
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Trả lời năm câu hỏi này trước. Nếu một câu trả lời không �
 
 Lối đi qua chương nằm trong @fig:f4-11-chapter-map. Hai chặng đầu dựng thống kê t, chặng giữa vẽ đường cong bạn đọc nó trên đó, chặng thứ tư làm một phép so sánh bằng tay, và chặng cuối khớp các đơn vị theo từng cặp.
 
-::: figure fig:f4-11-chapter-map {fig=f4-11-chapter-map width=0.9 alt="Một lối đi với năm chặng, trái sang phải, mỗi chặng có một con số và một biểu tượng nhỏ. Một, tín hiệu trên nhiễu, hai cột điểm ngắn với một khoảng cách giữa các trung bình của chúng. Hai, dựng t, một gạch phân số với một khoảng cách ở trên và một độ trải ở dưới. Ba, đường cong t, một chuông với một chuông cao hơn nét đứt phía sau để cho thấy đường cong t nằm thấp hơn ở giữa và dày hơn ở đuôi. Bốn, một phép so sánh có lời giải, một lưới số nhỏ. Năm, ghép cặp, hai điểm nối bằng một đoạn ngắn. Các chặng đầu dựng nên thống kê, chặng giữa vẽ đường cong của nó, và hai chặng cuối dùng nó."}
+::: figure fig:f4-11-chapter-map {fig=f4-11-chapter-map width=0.9 alt="Một lối đi với năm chặng, trái sang phải, mỗi chặng có một con số và một biểu tượng nhỏ. Một, tín hiệu trên nhiễu, hai cột điểm ngắn với một khoảng cách giữa các trung bình của chúng. Hai, dựng t, một gạch phân số với một khoảng cách ở trên và một độ trải ở dưới. Ba, đường cong t, một chuông chuẩn nét liền và một đường cong t nét đứt thấp hơn ở giữa và dày hơn ở đuôi. Bốn, một phép so sánh có lời giải, một lưới số nhỏ. Năm, ghép cặp, hai điểm nối bằng một đoạn ngắn. Các chặng đầu dựng nên thống kê, chặng giữa vẽ đường cong của nó, và hai chặng cuối dùng nó."}
 Năm chặng, theo thứ tự bạn gặp. Bạn cân tín hiệu với nhiễu ở @sec:signal-over-noise, dựng thống kê t ở @sec:building-the-t, đọc nó trên đường cong t ở @sec:the-t-distribution, làm một phép so sánh bằng tay ở @sec:a-worked-comparison, và khớp các đơn vị theo từng cặp ở @sec:pairing.
 :::
 

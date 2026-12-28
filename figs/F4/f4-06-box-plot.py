@@ -2,41 +2,44 @@
 line inside is the median, the whiskers reach the far values in range, and a point beyond sits on its own.
 """
 
-from _f4_06 import CODE, box, strip, w  # noqa: F401
+from _f4_06 import box, quartiles, strip, w
 from bhb.figlib import figure
 
-ALT = ("A box plot with every part named, drawn up a scale of value from zero to twenty-four. A box runs from the"
-       " lower quartile at about five and a half to the upper quartile at eleven, and a thick line across the box at"
-       " eight marks the median. A thin whisker runs down from the box to the smallest in-range value at two and up"
-       " to the largest in-range value at fourteen, each ending in a short cap. One point sits well above the upper"
-       " cap, at twenty, labelled a far value. To the right, the same nine measurements are drawn as separate points"
-       " so the reader can match the box to the data it summarises. Labels point to the lower quartile, the median,"
-       " the upper quartile, the whiskers and the far value.")
+DATA = [2, 5, 6, 7, 8, 9, 10, 12, 20]          # the nine values of the section before, the largest moved from 14 to 20
+JIT = [0.0, -0.1, 0.1, -0.1, 0.1, -0.1, 0.1, 0.0]
+lo, q1, median, q3, hi = quartiles(DATA)
+FENCE = q3 + 1.5 * (q3 - q1)                   # 19.25: a value above it is far from the box
+NEAR, FAR = [v for v in DATA if v <= FENCE], [v for v in DATA if v > FENCE]
+hi = max(NEAR)                                 # the upper whisker ends at the largest value that is not far
+FIVE = (lo, q1, median, q3, hi)
+X = 1.05                                       # the column of the box
 
-FIVE = (2, 5.5, 8, 11, 14)          # smallest, lower quartile, median, upper quartile, largest in range
-RAW = [2, 5, 6, 7, 8, 9, 10, 12, 14]
-JIT = [0.0, -0.08, 0.08, -0.05, 0.05, -0.08, 0.08, -0.05, 0.05]
-VLO, VHI, Y0, Y1 = 0, 24, 0.8, 6.4
+ALT = ("A box plot with every part named, drawn up a scale of value from zero to twenty. A box runs from the lower"
+       " quartile at five and a half to the upper quartile at eleven, and a thick line across the box at eight marks"
+       " the median. A thin whisker runs down from the box to the smallest in-range value at two and up to the"
+       " largest in-range value at twelve, each ending in a short cap. One point sits well above the upper cap, at"
+       " twenty, labelled a far value. To the right, the same nine measurements are drawn as separate points so the"
+       " reader can match the box to the data it summarises. Labels point to the lower quartile, the median, the"
+       " upper quartile, the whiskers and the far value.")
 
 
-def Y(v):
-    return Y0 + (Y1 - Y0) * (v - VLO) / (VHI - VLO)
-
-
-@figure("f4-06-box-plot", size=(w(0.85), 3.4), aspect="auto", alt=ALT)
+@figure("f4-06-box-plot", size=(w(0.85), 3.5), aspect="auto", alt=ALT)
 def box_plot(c):
-    c.axes(0, 4.2, VLO, VHI, xlabel="", ylabel=r"\text{value}", xticks=(), yticks=(0, 12, 24))
-    box(c, 1.2, FIVE, Y0, Y1, VLO, VHI, half=0.5)
-    c.point((1.2, Y(20)), r=1.8)                      # the far value, on its own above the upper cap
+    c.axes(0, 5.6, 0, 21.5, xlabel="", ylabel=r"\text{value}", xticks=(), yticks=(0, 5, 10, 15, 20))
+    box(c, X, FIVE, half=0.45)
+    for v in FAR:
+        c.point((X, v), r=2.2, color="accent")                 # the far value, on its own above the upper cap
+    c.text((X, -1.3), "\\strut box plot")
 
     # the raw points, matched to the box
-    strip(c, 3.2, RAW, Y0, Y1, VLO, VHI, JIT, hollow=True)
-    c.point((3.2, Y(20)), r=1.8, hollow=True)
-    c.text((3.2, Y0 - 0.2), "the data", pos="below", size="footnotesize", color="mutedtext")
+    for values, colour in ((NEAR, "ink"), (FAR, "accent")):
+        strip(c, 4.7, values, JIT, color=colour, r=2.2)
+    c.text((4.7, -1.3), "\\strut the data")
 
-    # labels
-    c.text((0.5, Y(11)), "upper quartile", pos="left", size="scriptsize", color="mutedtext")
-    c.text((0.5, Y(8)), "median", pos="left", size="scriptsize")
-    c.text((0.5, Y(5.5)), "lower quartile", pos="left", size="scriptsize", color="mutedtext")
-    c.text((1.9, Y(13)), "whisker", pos="right", size="scriptsize", color="mutedtext")
-    c.text((1.9, Y(20)), "a far value", pos="right", size="scriptsize", color="accent")
+    # the labels, each with a short line to its part
+    for reach, v, words, y in ((0.24, hi, "whisker", hi + 1.2), (0.47, q3, "upper quartile", q3 - 0.4),
+                               (0.47, median, "median", median), (0.47, q1, "lower quartile", q1),
+                               (0.24, lo, "whisker", lo)):
+        c.segment((X + reach + 0.04, v), (1.75, y), color="muted", width=0.6)
+        c.text((1.75, y), words, pos="right", color="ink" if words == "median" else "mutedtext")
+    c.text((1.75, FAR[0]), "a far value", pos="right", color="accent")

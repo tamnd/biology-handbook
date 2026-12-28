@@ -4,45 +4,53 @@ control group under the same time and place. Three panels name the three kinds o
 difference between the treated group and the control.
 """
 
-from _f4_02 import CODE, box, w  # noqa: F401
+from _f4_fair import box, clock, dish, fork, frame, pill, say, sun, tray, w
 from bhb.figlib import figure
 
 ALT = ("A single picture of the controlled comparison. In the middle, one pool of alike units splits into a treated"
        " group and a control group, side by side under one clock and one sun to show the same time and place. The"
        " treated group gets the active thing. Three small panels name the three controls below. The untreated"
-       " control, a plain group, labelled shows what time would do. The blank, a matched but empty treatment, labelled"
-       " gives the act of treating without the active thing. The positive control, a known cure with a clear effect,"
-       " labelled proves the test could see an effect. At the bottom, a two-headed arrow between the treated group and"
-       " the control is labelled the effect is the difference. A banner across the top reads what would have happened"
+       " control, a plain group, labelled shows what time would do. The blank, a matched but empty treatment,"
+       " labelled gives the act of treating without the active thing. The positive control, a known cure with a clear"
+       " effect, labelled proves the test could see an effect. A two-headed arrow between the treated group and the"
+       " control is labelled the effect is the difference. A banner across the top reads what would have happened"
        " anyway.")
 
+SIZE = (w(0.7), 3.6)
 
-@figure("f4-02-summary", size=(w(0.7), 3.6), aspect="auto", alt=ALT)
+
+@figure("f4-02-summary", size=SIZE, aspect="equal", alt=ALT)
 def summary(c):
-    c.rounded_rect(0.6, 9.3, 9.4, 10.0, 0.1, color="ink", width=1.0)
-    c.text((5.0, 9.65), "what would have happened anyway", pos="center", size="footnotesize")
+    wide, high = frame(c, *SIZE)
+    mid = wide / 2
+    left, right = mid - 8.4, mid + 8.4
+    box(c, 0.1, high - 2.9, wide - 0.1, high - 0.1)
+    say(c, mid, high - 1.5, "what would have happened anyway")
 
-    # one pool splits into treated and control, under one clock and sun
-    c.text((5.0, 8.6), "same time and place", pos="center", size="scriptsize", color="mutedtext")
-    box(c, 5.0, 7.9, 1.2, 0.4, color="ink")
-    c.text((5.0, 7.9), "one pool of alike units", pos="center", size="scriptsize")
-    c.path([(5.0, 7.5), (3.0, 6.8)], color="muted", width=1.0, arrow="->")
-    c.path([(5.0, 7.5), (7.0, 6.8)], color="muted", width=1.0, arrow="->")
-    box(c, 3.0, 6.4, 1.1, 0.4, color="ink")
-    c.text((3.0, 6.4), "treated", pos="center", size="scriptsize")
-    box(c, 7.0, 6.4, 1.1, 0.4, color="ink")
-    c.text((7.0, 6.4), "control", pos="center", size="scriptsize")
-    c.path([(4.1, 6.4), (5.9, 6.4)], color="ink", width=1.0, arrow="<->")
-    c.text((5.0, 5.7), "the effect is the difference", pos="center", size="footnotesize")
+    # one pool, two groups, the same time and place
+    box(c, mid - 9.0, 27.0, mid + 9.0, 30.0)
+    say(c, mid, 28.5, "one pool of alike units")
+    fork(c, mid, 26.8, left, right, 22.6)
+    say(c, mid, 23.6, "same time and place", color="muted")
+    box(c, left - 5.0, 19.3, left + 5.0, 22.3)
+    pill(c, left - 2.9, 20.8, half=1.3, r=0.6)
+    say(c, left + 1.4, 20.8, "treated")
+    box(c, right - 5.0, 19.3, right + 5.0, 22.3)
+    say(c, right, 20.8, "control")
+    c.segment((left + 5.3, 20.8), (right - 5.3, 20.8), color="accent", width=1.3, arrow="<->")
+    say(c, mid, 17.6, "the effect is the difference")
+    sun(c, 2.3, 26.0)
+    clock(c, wide - 2.1, 26.0)
 
-    # three panels naming the three controls
-    panels = [
-        (1.9, "untreated", "shows what time would do"),
-        (5.0, "blank", "treating without the active thing"),
-        (8.1, "positive", "proves the test could see it"),
-    ]
-    for x, name, note in panels:
-        c.rounded_rect(x - 1.45, 2.6, x + 1.45, 4.6, 0.1, color="mutedtext", width=0.9)
-        c.text((x, 4.1), name, pos="center", size="footnotesize")
-        c.text((x, 3.3), note, pos="center", size="scriptsize", color="mutedtext")
-    c.text((5.0, 1.9), "three controls, three jobs", pos="center", size="scriptsize", color="mutedtext")
+    # the three controls
+    say(c, mid, 14.8, "three controls, three jobs", color="muted")
+    half = 5.6
+    for x, name, job in ((half + 0.1, "untreated", ("shows what", "time would do")),
+                         (mid, "blank", ("the act of treating", "without the", "active thing")),
+                         (wide - half - 0.1, "positive", ("proves the test", "could see it"))):
+        box(c, x - half, 0.1, x + half, 13.2, color="muted", width=0.9)
+        say(c, x, 11.7, name)
+        say(c, x, 5.0 if len(job) == 2 else 5.0, *job, color="muted")
+    tray(c, half + 0.1, 6.8, [2.0] * 3, half=2.0, deep=1.3)
+    pill(c, mid, 8.5, full=False)
+    dish(c, wide - half - 0.1, 8.5, r=1.7)

@@ -85,11 +85,11 @@ A before-and-after test follows one group from a before measure to an after meas
 :::
 
 ::: answer exr:f4-02-lind-read
-1. The citrus pair recovered; the sea water pair grew worse. 2. All twelve shared one basic diet, one place on the ship, and one stretch of time. 3. With two men per cure, the citrus pair could recover by luck rather than the fruit, and this worry is met from Chapter 7 on, where the spread and the role of sample size are the subject.
+1. The citrus pair recovered; the cider pair did next best. 2. All twelve shared one basic diet, one place on the ship, and one stretch of time. 3. With two men per cure, the citrus pair could recover by luck rather than the fruit, and this worry is met from Chapter 7 on, where the spread and the role of sample size are the subject.
 :::
 
 ::: solution exr:f4-02-lind-read
-1. The table shows the citrus pair recovered, one man fit for duty, while the sea water pair grew worse and the other three pairs showed little change. 2. Because all twelve men ate the same basic diet in the same place over the same days, the control held the diet, the place and the time the same, so none of these rode along with the citrus. 3. Two men are too few to rule out luck, since a pair can mend by chance; the chapters from Chapter 7 on measure the spread of living things and how many you need to be sure, which is the tool Lind's small trial lacked.
+1. The table shows the citrus pair recovered, one man fit for duty, while the cider pair did a little better and the other four pairs showed little change. 2. Because all twelve men ate the same basic diet in the same place over the same days, the control held the diet, the place and the time the same, so none of these rode along with the citrus. 3. Two men are too few to rule out luck, since a pair can mend by chance; the chapters from Chapter 7 on measure the spread of living things and how many you need to be sure, which is the tool Lind's small trial lacked.
 :::
 
 ::: answer exr:f4-02-placebo-design

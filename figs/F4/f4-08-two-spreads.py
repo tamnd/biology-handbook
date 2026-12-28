@@ -3,7 +3,9 @@
 sample scatters less, and less again for a larger sample. Three rows on one scale, centred on the true mean.
 """
 
-from _f4_08 import CODE, w  # noqa: F401
+import math
+
+from _f4_08 import CODE, MEAN, SD, dot_stack, w  # noqa: F401
 from bhb.figlib import figure
 
 ALT = ("Three rows over one shared horizontal scale of leaf length, all centred on the true mean. The top row is a"
@@ -12,31 +14,36 @@ ALT = ("Three rows over one shared horizontal scale of leaf length, all centred 
        " bottom row is a tight cluster, each dot a mean of a hundred leaves, labelled means of a hundred. An arrow"
        " down the side reads the mean settles as the sample grows, while the single leaves scatter the same as ever.")
 
-TRUE = 5.0
+W, H = w(0.85), 3.05
+UNIT, X0 = 0.44, 1.78          # inches for a centimetre of leaf, and the place of the true mean
 
-# fixed offsets from the true mean, in scale units, so the figure is the same every build
-SINGLES = [-2.6, -1.9, -1.4, -1.0, -0.6, -0.3, 0.0, 0.2, 0.5, 0.9, 1.3, 1.8, 2.4, -2.1, 1.1, -0.8, 0.7, 2.0]
-MEANS10 = [-0.9, -0.6, -0.4, -0.2, -0.05, 0.1, 0.25, 0.45, 0.7, 0.95, -0.75, 0.55]
-MEANS100 = [-0.28, -0.18, -0.1, -0.03, 0.04, 0.12, 0.2, 0.28, -0.22, 0.16]
-
+# the dots of a row scatter by SD, SD over the root of 10 and SD over the root of 100
 ROWS = [
-    (5.4, SINGLES, "single leaves", "spread the same at any sample size"),
-    (3.4, MEANS10, "means of ten", ""),
-    (1.6, MEANS100, "means of a hundred", ""),
+    (2.05, "single leaves", 1, 388),
+    (1.27, "means of ten", 10, 18),
+    (0.49, "means of a hundred", 100, 6),
 ]
 
 
-@figure("f4-08-two-spreads", size=(w(0.85), 2.9), aspect="auto", alt=ALT)
+def xof(cm):
+    return X0 + UNIT * (cm - MEAN)
+
+
+@figure("f4-08-two-spreads", size=(W, H), alt=ALT)
 def two_spreads(c):
-    c.segment((TRUE, 0.9), (TRUE, 6.1), color="mutedtext", width=0.7, dash="dashed")
-    c.text((TRUE, 6.1), "true mean", pos="above", size="scriptsize", color="mutedtext")
-    for y, offs, name, note in ROWS:
-        c.segment((0.6, y - 0.55), (9.4, y - 0.55), color="muted", width=0.8)
-        for d in offs:
-            c.point((TRUE + d, y), color="ink", r=1.6, hollow=True)
-        c.text((0.6, y + 0.1), name, pos="right", size="scriptsize")
-        if note:
-            c.text((9.4, y + 0.1), note, pos="left", size="scriptsize", color="mutedtext")
-    c.path([(0.35, 5.2), (0.35, 1.8)], color="accent", width=1.0, arrow="->")
-    c.text((5.0, 0.5), "the mean settles as the sample grows", pos="center", size="scriptsize",
-           color="accent")
+    c.view(0, W, 0, H)
+    c.segment((X0, 0.44), (X0, H - 0.24), color="mutedtext", width=0.9, dash="dashed")
+    c.text((X0, H - 0.13), "true mean", size="footnotesize", color="mutedtext")
+    for y, name, size, seed in ROWS:
+        c.segment((0.05, y), (3.45, y), color="mutedtext", width=0.8)
+        dot_stack(c, xof, y, SD / math.sqrt(size), 25, seed=seed)
+        c.text((0.05, y + (0.6 if size == 1 else 0.3)), name, pos="right", size="footnotesize", gap=0)
+    for cm in (3, 4, 5, 6, 7, 8, 9):
+        c.segment((xof(cm), 0.49), (xof(cm), 0.44), color="mutedtext", width=0.8)
+        c.text((xof(cm), 0.34), str(cm), size="footnotesize", color="mutedtext")
+    c.text((X0, 0.14), "leaf length (cm)", size="footnotesize", color="mutedtext")
+    for j, line in enumerate(["the same", "spread at any", "sample size"]):
+        c.text((3.6, 2.45 - 0.17 * j), line, pos="right", size="footnotesize", gap=0)
+    c.path([(3.52, 1.75), (3.52, 0.55)], color="accent", width=1.2, arrow="->")
+    for j, line in enumerate(["the mean", "settles as", "the sample", "grows"]):
+        c.text((3.6, 1.42 - 0.17 * j), line, pos="right", size="footnotesize", color="accent", gap=0)

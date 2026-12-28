@@ -10,8 +10,8 @@ title: Summary
 
 @fig:f4-09-summary puts the chapter on one picture.
 
-::: figure fig:f4-09-summary {fig=f4-09-summary width=0.9 alt="A single picture of the permutation test in four steps, left to right, joined by arrows. First, the six root lengths as a pooled column of points. Second, the same points with the two tags dealt across them, marked shuffle the labels. Third, a small gap bracket between two group means, marked score each deal. Fourth, a histogram of the scores with its far right bar shaded, marked count the tail, p. A banner across the top reads shuffle the labels, score each deal, count the tail."}
-The chapter in one picture. Pool the measurements, shuffle the two labels across them, score the gap of each deal, and the scores build a histogram whose shaded tail is the p value. Cover the labels and say what each step does and why the shaded share is the answer.
+::: figure fig:f4-09-summary {fig=f4-09-summary width=0.9 alt="A single picture of the permutation test in four steps, left to right, joined by arrows. First, the six root lengths as one column of points, marked pool the six. Second, the same points, now three open and three filled in a mixed order, marked deal the labels. Third, the open and the filled points in two columns with a line at each mean and an arrow between the lines, marked score the gap. Fourth, a histogram of the scores with its low far right bar shaded, marked count the tail. A banner across the top reads if the treatment did nothing, the labels are ours to deal. A note at the bottom reads the one-sided p value is the share of deals that reach the real gap."}
+The chapter in one picture. Pool the measurements, shuffle the two labels across them, score the gap of each deal, and the scores build a histogram whose shaded tail is the one-sided p value. Cover the labels and say what each step does and why the shaded share is the answer.
 :::
 
 ## New terms

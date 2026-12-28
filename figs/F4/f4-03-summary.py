@@ -3,46 +3,51 @@
 named nuisance the same, and the reading at the end is blind.
 """
 
-from _f4_03 import CODE, coin, eye, smallpot, w  # noqa: F401
-from bhb.figlib import figure, tint
+from _f4_fair import box, coin, fork, frame, person, pot, say, seedling, w
+from bhb.figlib import figure
 
 ALT = ("A single picture of chance as a tool. At the top, one pool of alike units passes through a chance device,"
        " drawn as a coin, which splits it into a treatment group and a control group with no pattern. A label reads"
-       " chance splits, so unseen differences spread evenly. To the left, a stack of blocks shows alike units"
-       " grouped before the split, with the note block a named nuisance, then randomise within each block. At the"
-       " bottom, a measurer reads a unit marked with a code number, with the note blind the reading, so a hope"
-       " cannot colour it. A banner across the top reads chance for what you cannot name, blocks for what you can,"
-       " blinding for the reading.")
+       " chance splits, so unseen differences spread evenly. To the left, a stack of blocks shows alike units grouped"
+       " before the split, with the note block a named nuisance, then randomise within each block. At the bottom, a"
+       " measurer reads a unit marked with a code number, with the note blind the reading, so a hope cannot colour"
+       " it. A banner across the top reads chance for what you cannot name, blocks for what you can, blinding for the"
+       " reading.")
+
+SIZE = (w(0.95), 3.6)
+COIN = 25.0
 
 
-@figure("f4-03-summary", size=(w(0.7), 3.6), aspect="equal", alt=ALT)
+@figure("f4-03-summary", size=SIZE, aspect="equal", alt=ALT)
 def summary(c):
-    c.text((5.0, 9.7), "chance for what you cannot name, blocks for what you can, blinding for the reading",
-           pos="center", size="scriptsize")
-    # pool to coin to two groups
-    c.rounded_rect(3.7, 8.0, 6.3, 8.7, 0.12, color="ink", width=1.0, fill=tint("ink", 0.95))
-    c.text((5.0, 8.35), "one pool", pos="center", size="scriptsize", color="mutedtext")
-    coin(c, 5.0, 7.0, r=0.4, face="")
-    c.path([(5.0, 7.9), (5.0, 7.4)], color="muted", width=1.0, arrow="->")
-    c.path([(4.6, 6.6), (3.3, 5.9)], color="muted", width=1.0, arrow="->")
-    c.path([(5.4, 6.6), (6.7, 5.9)], color="muted", width=1.0, arrow="->")
-    smallpot(c, 3.3, 5.2)
-    smallpot(c, 6.7, 5.2)
-    c.text((3.3, 4.4), "treatment", pos="center", size="scriptsize", color="accent")
-    c.text((6.7, 4.4), "control", pos="center", size="scriptsize", color="mutedtext")
-    c.text((5.0, 6.35), "chance splits, so unseen differences spread evenly",
-           pos="center", size="scriptsize", color="mutedtext")
-    # the block stack to the left
+    wide, high = frame(c, *SIZE)
+    box(c, 0.1, high - 4.5, wide - 0.1, high - 0.1)
+    say(c, wide / 2, high - 1.5, "chance for what you cannot name, blocks for what you can,", "blinding for the reading")
+
+    # chance splits the pool
+    box(c, COIN - 5.0, 26.0, COIN + 5.0, 28.8)
+    say(c, COIN, 27.4, "one pool")
+    c.segment((COIN, 25.8), (COIN, 24.4), width=1.0, arrow="->")
+    coin(c, COIN, 22.4, r=1.8, face="H")
+    fork(c, COIN, 20.4, COIN - 5.6, COIN + 5.6, 17.4)
+    for x, group in ((COIN - 5.6, "treatment"), (COIN + 5.6, "control")):
+        box(c, x - 4.8, 14.2, x + 4.8, 17.0)
+        say(c, x, 15.6, group)
+    say(c, 32.6, 24.6, "chance splits, so", "unseen differences", "spread evenly", pos="right")
+
+    # the blocks, made before the split
     for k in range(3):
-        c.rounded_rect(0.4, 5.0 + 0.5 * k, 1.9, 5.4 + 0.5 * k, 0.05, color="muted", width=0.8,
-                       fill=tint("ink", 0.93))
-    c.text((1.15, 4.3), "block a named", pos="center", size="scriptsize", color="mutedtext")
-    c.text((1.15, 3.9), "nuisance, then", pos="center", size="scriptsize", color="mutedtext")
-    c.text((1.15, 3.5), "randomise within", pos="center", size="scriptsize", color="mutedtext")
-    # the blind reading at the bottom
-    eye(c, 3.3, 2.2, r=0.26, barred=True)
-    smallpot(c, 5.4, 1.9)
-    c.rounded_rect(5.0, 1.3, 5.8, 1.7, 0.05, color="ink", width=0.9)
-    c.text((5.4, 1.5), "7", pos="center", size="scriptsize")
-    c.text((5.0, 0.7), "blind the reading, so a hope cannot colour it",
-           pos="center", size="scriptsize", color="mutedtext")
+        y = 22.6 + 2.2 * k
+        c.rounded_rect(1.0, y, 10.6, y + 1.9, 0.3, width=0.9, fill="white")
+        for i in range(4):
+            seedling(c, 2.6 + 2.13 * i, y + 0.15, 1.5, reach=0.7)
+    c.segment((11.2, 22.9), (COIN - 2.4, 22.4), color="muted", width=1.0, arrow="->")
+    say(c, 0.4, 20.4, "block a named", "nuisance, then", "randomise within", "each block", pos="right")
+
+    # the blind reading
+    c.segment((0.4, 12.4), (wide - 0.4, 12.4), color="light", width=0.8)
+    c.segment((6.0, 0.8), (27.6, 0.8), color="muted", width=0.9)
+    person(c, 10.0, 0.8, h=8.0)
+    c.segment((11.8, 7.6), (22.8, 6.8), color="muted", width=0.9, dash="dashed", arrow="->")
+    pot(c, COIN, 0.8, h=4.6, half=2.2, deep=2.8, tag="7", color="accent")
+    say(c, 32.6, 7.2, "blind the reading,", "so a hope", "cannot colour it", pos="right")

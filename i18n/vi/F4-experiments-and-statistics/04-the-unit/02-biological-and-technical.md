@@ -1,7 +1,7 @@
 ---
 title: Hai loại lần lặp
 source: content/F4-experiments-and-statistics/04-the-unit/02-biological-and-technical.md
-source_hash: fbeb03df
+source_hash: bb9ececb
 translator: agent:f4-ch04
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Hai loại trả lời những câu hỏi khác nhau. Một lần lặp sinh h�
 
 @fig:f4-04-two-kinds đặt hai loại cạnh nhau. Trên nhánh sinh học, mỗi đơn vị mới là một con chuột mới, và độ tản bạn thấy ngang qua chúng là độ tản của chuột. Trên nhánh kĩ thuật, mỗi lần nhìn mới là một tế bào từ một con chuột ấy, và độ tản bạn thấy là độ tản của tế bào bên trong con chuột đó, cộng cái lung lay của dụng cụ. Hai độ tản là hai cỡ khác nhau và mang nghĩa khác nhau, và cả chương xoay quanh việc không lẫn chúng.
 
-::: figure fig:f4-04-two-kinds {fig=f4-04-two-kinds width=0.85 alt="Hai nhánh đi xuống trang từ một xử lí khởi đầu. Nhánh bên trái mang tiêu đề lặp lại sinh học. Nó rẽ tới ba con chuột riêng, mỗi con vẽ nguyên và mỗi con cỡ hơi khác, với một nhãn bên dưới ghi ba đơn vị, độ tản là độ tản của chuột. Nhánh bên phải mang tiêu đề lặp lại kĩ thuật. Nó rẽ từ một con chuột đơn tới ba tế bào vẽ bên trong một con chuột ấy, với một nhãn bên dưới ghi một đơn vị, ba lần nhìn, độ tản là độ tản của tế bào trong một con chuột. Một ghi chú ở đáy ghi chỉ nhánh bên trái làm tăng n."}
+::: figure fig:f4-04-two-kinds {fig=f4-04-two-kinds width=0.85 alt="Hai nhánh đi xuống trang, mỗi nhánh bắt đầu từ một xử lí. Nhánh bên trái mang tiêu đề lặp lại sinh học, mỗi lần một đơn vị mới. Ba mũi tên chạy từ xử lí tới ba con chuột riêng, mỗi con một màu và mỗi con cỡ hơi khác, với một nhãn bên dưới ghi ba đơn vị, độ tản là độ tản của chuột. Nhánh bên phải mang tiêu đề lặp lại kĩ thuật, mỗi lần một lần nhìn mới. Một mũi tên chạy từ xử lí tới một con chuột lớn với ba tế bào vẽ bên trong, với một nhãn bên dưới ghi một đơn vị, ba lần nhìn, độ tản là độ tản của tế bào trong một con chuột. Một ghi chú ở đáy ghi chỉ nhánh bên trái làm tăng n."}
 Hai loại lần lặp. Bên trái, ba con chuột, mỗi con là một lần thử mới của xử lí, nên ba đơn vị. Bên phải, ba tế bào từ một con chuột, ba lần nhìn vào một lần thử, nên vẫn một đơn vị. Chỉ nhánh bên trái làm tăng con số mà sự chắc chắn của bạn dựa trên.
 :::
 

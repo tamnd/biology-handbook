@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-experiments-and-statistics/02-compare/summary.md
-source_hash: 2c8b66aa
+source_hash: 02d0e867
 translator: agent:f4-ch02
 reviewed_by: ""
 ---
@@ -14,8 +14,8 @@ reviewed_by: ""
 
 @fig:f4-02-summary đặt cả chương lên một bức tranh.
 
-::: figure fig:f4-02-summary {fig=f4-02-summary width=0.7 alt="Một bức tranh duy nhất về phép so sánh có đối chứng. Ở giữa, một bể đơn vị giống nhau tách thành một nhóm được xử lí và một nhóm đối chứng, cạnh nhau dưới một đồng hồ và một mặt trời để cho thấy cùng thời gian và nơi chốn. Nhóm được xử lí nhận thứ hoạt tính. Ba khung nhỏ nêu tên ba đối chứng bên dưới. Đối chứng không xử lí, một nhóm trơn, nhãn cho thấy thời gian sẽ làm gì. Mẫu trắng, một cách xử lí khớp nhưng trống, nhãn cho hành vi xử lí mà không có thứ hoạt tính. Đối chứng dương, một thứ chữa đã biết có hiệu ứng rõ, nhãn chứng tỏ phép thử có thể thấy một hiệu ứng. Dưới cùng, một mũi tên hai đầu giữa nhóm được xử lí và đối chứng được gắn nhãn hiệu ứng là khác biệt. Một dải băng ngang trên đầu viết điều gì đã xảy ra dù sao."}
-Cả chương trong một bức tranh. Hãy che các nhãn và nói, với phần tách, nhóm đối chứng dùng để làm gì; với ba khung, mỗi đối chứng làm việc nào; và với mũi tên dưới cùng, vì sao hiệu ứng là một khác biệt chứ không phải cả sự đổi.
+::: figure fig:f4-02-summary {fig=f4-02-summary width=0.7 alt="Một bức tranh duy nhất về phép so sánh có đối chứng. Ở giữa, một bể đơn vị giống nhau tách thành một nhóm được xử lí và một nhóm đối chứng, cạnh nhau dưới một đồng hồ và một mặt trời để cho thấy cùng thời gian và nơi chốn. Nhóm được xử lí nhận thứ hoạt tính. Ba khung nhỏ nêu tên ba đối chứng bên dưới. Đối chứng không xử lí, một nhóm trơn, nhãn cho thấy thời gian sẽ làm gì. Mẫu trắng, một cách xử lí khớp nhưng trống, nhãn cho hành vi xử lí mà không có thứ hoạt tính. Đối chứng dương, một thứ chữa đã biết có hiệu ứng rõ, nhãn chứng tỏ phép thử có thể thấy một hiệu ứng. Một mũi tên hai đầu giữa nhóm được xử lí và đối chứng được gắn nhãn hiệu ứng là khác biệt. Một dải băng ngang trên đầu viết điều gì đã xảy ra dù sao."}
+Cả chương trong một bức tranh. Hãy che các nhãn và nói, với phần tách, nhóm đối chứng dùng để làm gì; với ba khung, mỗi đối chứng làm việc nào; và với mũi tên hai đầu, vì sao hiệu ứng là một khác biệt chứ không phải cả sự đổi.
 :::
 
 ## Thuật ngữ mới

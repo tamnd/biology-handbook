@@ -3,7 +3,7 @@
 shelf chance sends half the pots to the fed group and half to the control, so the warmth is held the same.
 """
 
-from _f4_03 import CODE, mark, smallpot, w  # noqa: F401
+from _f4_fair import frame, pot, say, spoon, w
 from bhb.figlib import figure
 
 ALT = ("A bench with three shelves, drawn as three stacked rows. The top shelf is marked warm, the middle shelf is"
@@ -14,19 +14,24 @@ ALT = ("A bench with three shelves, drawn as three stacked rows. The top shelf i
        " splits within each shelf. The picture shows that blocking balances a named nuisance across the groups while"
        " randomisation still guards the unseen differences.")
 
-# per shelf, which two of the four pots are fed, chosen by chance within the shelf
-SHELVES = [("warm", 7.0, {0, 3}), ("middling", 4.4, {1, 2}), ("cool", 1.8, {0, 2})]
+SIZE = (w(0.85), 3.3)
+# for each shelf, the two of its four pots that chance gave the food
+SHELVES = [("warm", 21.0, {0, 3}), ("middling", 13.2, {1, 2}), ("cool", 5.4, {0, 2})]
 
 
-@figure("f4-03-blocks", size=(w(0.85), 3.2), aspect="equal", alt=ALT)
+@figure("f4-03-blocks", size=SIZE, aspect="equal", alt=ALT)
 def blocks(c):
-    xs = [2.2, 4.0, 5.8, 7.6]
-    for name, cy, fed in SHELVES:
-        c.segment((1.4, cy - 0.5), (8.6, cy - 0.5), color="mutedtext", width=1.1)   # the shelf
-        c.text((0.9, cy + 0.1), name, pos="left", size="scriptsize", color="mutedtext")
-        for col, x in enumerate(xs):
-            smallpot(c, x, cy)
-            mark(c, x + 0.5, cy + 0.2, crossed=(col not in fed))
-    c.text((5.0, 9.0), "each shelf gives both groups an equal share,", pos="center", size="scriptsize")
-    c.text((5.0, 8.55), "so the warmth is held the same, and chance splits within each shelf",
-           pos="center", size="scriptsize", color="mutedtext")
+    wide, _ = frame(c, *SIZE)
+    mid = wide / 2
+    spoon(c, 13.0, 30.2)
+    say(c, 16.0, 30.2, "fed", pos="right")
+    spoon(c, 26.0, 30.2, food=False)
+    say(c, 29.0, 30.2, "control", pos="right")
+    for name, y, fed in SHELVES:
+        c.segment((7.8, y), (wide - 0.2, y), color="muted", width=1.3)
+        say(c, 0.2, y + 2.2, name, pos="right")
+        for k in range(4):
+            x = 10.6 + 8.9 * k
+            pot(c, x, y, h=3.2, half=1.6)
+            spoon(c, x + 3.8, y + 2.8, food=k in fed)
+    say(c, mid, 2.6, "each shelf gives both groups an equal share, so the warmth", "is held the same, and chance splits within each shelf")

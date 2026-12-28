@@ -6,45 +6,34 @@ overlap and it misses the effect; the large study's bars clear apart and it catc
 import math
 
 from _f4_15 import CODE, errbar, w  # noqa: F401
+from _f4_page import page, plot
 from bhb.figlib import figure
 
-ALT = ("Two panels side by side, both on the same scale of mass in grams from thirty-six to forty-six. Each panel"
-       " shows two points, a control and a treated group, each with a bar of one standard error. In the left panel, headed a"
-       " small study of five in each group, the two bars are long and overlap, and a note reads bars overlap, effect"
-       " missed. In the right panel, headed a large study of sixty in each group, the two bars are short and"
-       " stand clear apart, and a note reads bars clear, effect caught. The true means are the same in both panels,"
-       " a control near forty and a treated near forty-two. A heading reads the same true effect, two sizes.")
+ALT = ("Two panels on one scale of mass in grams. Each shows the mean of a control group at 40 grams and the mean of a"
+       " treated group at 42 grams, with a bar of one standard error on each side of the mean. Two dotted lines run"
+       " across both panels at the two means. In the left panel, a small study with five in each group, the two bars"
+       " are long and overlap, and a note reads bars overlap, effect missed. In the right panel, a large study with"
+       " sixty in each group, the two bars are short and stand clear of each other, and a note reads bars clear,"
+       " effect caught. The heading reads the same true effect, two sizes.")
 
-YB, VLO, SCALE = 0.8, 36.0, 0.30
-CTRL, TREAT = 40.0, 42.0
-SD, N_SMALL, N_LARGE = 4.0, 5, 60
-SE_SMALL, SE_LARGE = SD / math.sqrt(N_SMALL), SD / math.sqrt(N_LARGE)
+SIZE = (w(0.96), 3.0)
+CTRL, TREAT, SD = 40.0, 42.0, 4.0
 
 
-@figure("f4-15-opening-plate", size=(w(0.96), 3.2), aspect="auto", alt=ALT)
+@figure("f4-15-opening-plate", size=SIZE, alt=ALT)
 def opening_plate(c):
-    c.text((4.9, 4.55), "the same true effect, two sizes", pos="center", size="footnotesize")
-
-    # shared value scale on the far left
-    c.segment((0.5, YB), (0.5, YB + 10 * SCALE), color="mutedtext", width=0.9)
-    for v in (38, 42, 46):
-        y = YB + (v - VLO) * SCALE
-        c.segment((0.4, y), (0.5, y), color="mutedtext", width=0.9)
-        c.text((0.35, y), str(v), pos="left", size="scriptsize", color="mutedtext")
-    c.text((0.2, YB + 10 * SCALE + 0.55), "mass / g", pos="right", size="scriptsize", color="mutedtext")
-
-    # left panel: the small study, wide bars that overlap
-    c.text((2.3, YB + 10 * SCALE + 0.2), "a small study (n = 5)", pos="center", size="scriptsize")
-    errbar(c, 1.7, CTRL, SE_SMALL, YB, VLO, SCALE)
-    errbar(c, 2.9, TREAT, SE_SMALL, YB, VLO, SCALE, color="accent")
-    c.text((1.7, YB - 0.1), "control", pos="below", size="scriptsize", color="mutedtext")
-    c.text((2.9, YB - 0.1), "treated", pos="below", size="scriptsize", color="mutedtext")
-    c.text((2.3, YB - 0.75), "bars overlap, effect missed", pos="center", size="scriptsize", color="mutedtext")
-
-    # right panel: the large study, narrow bars that clear apart
-    c.text((7.2, YB + 10 * SCALE + 0.2), "a large study (n = 60)", pos="center", size="scriptsize")
-    errbar(c, 6.6, CTRL, SE_LARGE, YB, VLO, SCALE)
-    errbar(c, 7.8, TREAT, SE_LARGE, YB, VLO, SCALE, color="accent")
-    c.text((6.6, YB - 0.1), "control", pos="below", size="scriptsize", color="mutedtext")
-    c.text((7.8, YB - 0.1), "treated", pos="below", size="scriptsize", color="mutedtext")
-    c.text((7.2, YB - 0.75), "bars clear, effect caught", pos="center", size="scriptsize", color="mutedtext")
+    wid, hei = page(c, *SIZE)
+    f = plot(c, (0, 8), (37, 45), (0.32, 0.45, wid - 0.02, 2.2), ylabel="mass / g", yticks=(38, 40, 42, 44))
+    c.text((wid / 2 + 0.15, hei - 0.08), "the same true effect, two sizes")
+    for v in (CTRL, TREAT):
+        c.segment(f(0, v), f(8, v), color="muted", width=0.6, dash="dotted")
+    for x, n, head, note in ((2, 5, "a small study (n = 5)", "bars overlap, effect missed"),
+                             (6, 60, "a large study (n = 60)", "bars clear, effect caught")):
+        se = SD / math.sqrt(n)
+        assert (CTRL + se > TREAT - se) == (n == 5)
+        errbar(c, f, x - 0.9, CTRL, se)
+        errbar(c, f, x + 0.9, TREAT, se, color="accent")
+        c.text((f(x, 0)[0], 2.24), head)
+        for dx, name in ((-0.9, "control"), (0.9, "treated")):
+            c.text((f(x + dx, 0)[0], 0.32), name, color="muted")
+        c.text((f(x, 0)[0], 0.08), note)

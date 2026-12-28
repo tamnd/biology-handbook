@@ -2,7 +2,7 @@
 title: Look first
 ---
 
-::: figure fig:f4-06-opening-plate {fig=f4-06-opening-plate width=1 alt="Two panels of the same eight measurements. The left panel, headed the bar, shows one bar rising to a mean of about ten with a short error bar on top, so the group looks like a single middling lump. The right panel, headed the data, shows every one of the eight points plotted up the same scale. Four points sit low, near three to five, and four points sit high, near fifteen to seventeen, with nothing in the middle. The mean of ten falls in the empty gap between the two clumps, where no measurement lies. The bar hid the split that the points reveal."}
+::: figure fig:f4-06-opening-plate {fig=f4-06-opening-plate width=1 alt="Two panels of the same eight measurements, each with a dashed line at the mean. The left panel, headed the bar, shows one bar rising to a mean of ten with an error bar on top, so the group looks like a single middling lump. The right panel, headed the data, shows every one of the eight points plotted up the same scale. Four points sit low, near three to five, and four points sit high, near fifteen to seventeen, with nothing in the middle. The mean of ten falls in the empty gap between the two clumps, where no measurement lies. The bar hid the split that the points reveal."}
 The same eight numbers, drawn two ways. The eight numbers are made up for this chapter. On the left a bar rises to the mean and stops, so the group looks like one middling lump. On the right every point is drawn, and the group turns out to be two clumps with a gap where the mean sits. The bar did not lie about the mean. It hid the shape. This chapter is about looking at the shape before you do anything else.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-experiments-and-statistics/13-many-groups/summary.md
-source_hash: 675e916a
+source_hash: 9d86d1f4
 translator: agent:f4-ch13
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 
 @fig:f4-13-summary đặt chương lên một bức tranh.
 
-::: figure fig:f4-13-summary {fig=f4-13-summary width=0.9 alt="Một bức tranh duy nhất của phương pháp. Bên trái một mạng sáu đường gấp khúc nối bốn nhóm bị gạch chéo, ghi nhiều phép thử t, với một ghi chú rằng cơ hội báo động giả leo lên. Một mũi tên chỉ sang phải tới một hộp ghi phân tích phương sai, chứa hai độ trải: một khoảng cách rộng giữa bốn trung bình nhóm và một độ trải chặt trong một nhóm, với một phân số F bằng giữa trên trong bên cạnh chúng. Dưới hộp một đường ngắn đọc F, rồi bậc tự do, rồi một giá trị p. Một dải băng ngang trên cùng đọc một phép thử cho một câu hỏi."}
+::: figure fig:f4-13-summary {fig=f4-13-summary width=0.9 alt="Một bức tranh duy nhất của phương pháp. Bên trái một mạng sáu đoạn thẳng nối bốn điểm, ghi nhiều phép thử t, bị gạch chéo, với một ghi chú rằng cơ hội báo động giả leo lên. Một mũi tên chỉ sang phải tới một hộp ghi phân tích phương sai. Trong hộp là hai chùm điểm chặt, mỗi chùm có một đoạn ngang ở trung bình. Một dấu ngoặc ghi khoảng cách rộng giữa hai trung bình là giữa, một dấu ngoặc nhỏ hơn ghi độ trải của một nhóm là trong, và bên cạnh là phân số F bằng giữa trên trong. Dưới hộp một đường ngắn đọc F, rồi bậc tự do, rồi một giá trị p. Một dòng tiêu đề ngang trên cùng đọc một phép thử cho một câu hỏi."}
 Chương trong một bức tranh. Che các nhãn và nói vì sao mạng nhiều phép thử t bị gạch bỏ, hộp duy nhất đo cái gì chọi cái gì, và thống kê F trở thành gì một khi bạn thêm bậc tự do.
 :::
 

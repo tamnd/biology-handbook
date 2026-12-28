@@ -2,6 +2,8 @@
 
 import math
 
+from _f4_07 import stop_path  # noqa: F401
+from _f4_08 import bell, tick_cross  # noqa: F401
 from bhb.figlib import tint
 
 CODE = "F4"
@@ -15,30 +17,33 @@ def w(frac: float) -> float:
     return round(frac * TEXT_BLOCK - 0.06, 2)
 
 
-def mound_heights(n, peak):
-    """A list of n bar heights in a single symmetric mound, the tallest `peak` high."""
-    mid = (n - 1) / 2
-    return [round(peak * math.exp(-((k - mid) ** 2) / (2 * (n / 5) ** 2)), 3) for k in range(n)]
+# The null distribution of the chapter: ten thousand shuffled gaps in beats a minute, a mound round 0 with bars of one
+# beat from -12 to 12. The spread is chosen so that 320 in 10,000 gaps lie at least GAP from 0, as the text says.
+GAP, VMAX, SIGMA = 8, 12, 3.765
 
 
-def null_hist(c, x0, ybase, n, binw, peak, vmin, vmax, thresh,
-              base="ink", fill_base="ink", fill_tail="accent"):
-    """Draw a mound-shaped histogram of n bars from vmin to vmax, sitting on y = ybase, and shade the bars whose
-    centre value sits at least `thresh` from zero in either tail. Returns a function mapping a value to its x."""
-    heights = mound_heights(n, peak)
-    span = vmax - vmin
+def phi(z):
+    """The share of a normal population below z."""
+    return 0.5 * (1 + math.erf(z / math.sqrt(2)))
 
+
+SHARES = [phi((v + 1) / SIGMA) - phi(v / SIGMA) for v in range(-VMAX, VMAX)]
+TAIL = 2 * sum(SHARES[VMAX + GAP:]) / sum(SHARES)
+assert abs(TAIL - 0.032) < 0.0005
+
+
+def null_hist(c, x0, ybase, binw, peak):
+    """Draw the null distribution on y = ybase with bars `binw` wide and the tallest `peak` high, its left edge at
+    x0, and shade the bars that lie at least GAP from 0 in either tail. Returns the map from a gap to its x."""
     def xof(v):
-        return x0 + (v - vmin) / span * (n * binw)
+        return x0 + (v + VMAX) * binw
 
-    for k, h in enumerate(heights):
-        vcentre = vmin + (k + 0.5) / n * span
-        left = x0 + k * binw + 0.03
-        right = x0 + (k + 1) * binw - 0.03
-        tail = abs(vcentre) >= thresh
-        c.rounded_rect(left, ybase, right, ybase + h, 0.02, color=base, width=0.7,
-                       fill=tint(fill_tail, 0.78) if tail else tint(fill_base, 0.88))
-    c.segment((x0 - 0.1, ybase), (x0 + n * binw + 0.1, ybase), color="mutedtext", width=1.0)
+    for v, share in zip(range(-VMAX, VMAX), SHARES):
+        tail = v >= GAP or v + 1 <= -GAP
+        c.rounded_rect(xof(v) + 0.008, ybase, xof(v + 1) - 0.008, ybase + peak * share / max(SHARES), 0.002,
+                       color="accent" if tail else "ink", width=0.7,
+                       fill=tint("accent", 0.55) if tail else tint("ink", 0.88))
+    c.segment((x0 - 0.06, ybase), (xof(VMAX) + 0.06, ybase), color="mutedtext", width=1.0)
     return xof
 
 

@@ -1,20 +1,20 @@
 ---
 title: Đo mù
 source: content/F4-experiments-and-statistics/03-chance-as-a-tool/05-blind-measurement.md
-source_hash: 129ebde2
+source_hash: 39d5b990
 translator: agent:f4-ch03
 reviewed_by: ""
 ---
 
 Bạn đã chia các đơn vị bằng ngẫu nhiên và chia khối nhiễu bạn gọi tên được. Còn lại một sự rối, và nó nằm ở cuối công việc, trong chính phép đọc. Nếu người đo kết quả biết mỗi đơn vị thuộc nhóm nào, một hi vọng vào phép xử lí có thể len vào các con số, kể cả khi người đó định làm công bằng.
 
-Đây không phải chuyện gian lận. Một người đo tử tế, trung thực đọc một chiếc lá sát ranh là xanh hơn một chút khi họ biết nó đã được cho ăn, và nhạt hơn một chút khi họ biết nó không được. Họ làm tròn một huyết áp xuống cho bệnh nhân dùng thuốc mới và lên cho bệnh nhân dùng viên giả, mà không định thế, vì họ mong thuốc giúp ích. Sự mong đợi làm việc đó, không phải ý muốn lừa dối nào. Phòng nó là giữ cho người đo khỏi biết nhóm, để sự mong đợi không có gì để tác động lên.
+Đây không phải chuyện gian lận. Một người đo tử tế, trung thực đọc một chiếc lá sát ranh là xanh hơn một chút khi họ biết nó đã được cho ăn, và nhạt hơn một chút khi họ biết nó không được. Họ làm tròn một huyết áp xuống cho bệnh nhân dùng thuốc mới và lên cho bệnh nhân dùng viên giả, mà không định thế, vì họ mong thuốc giúp ích. Sự mong đợi làm việc đó, không phải ý muốn lừa dối nào. Phòng nó là giữ cho người đo khỏi biết nhóm, để sự mong đợi không có gì để tác động lên. @fig:f4-03-blinding đặt một phép đọc mở cạnh một phép đọc mù.
 
 ::: definition def:f4-03-blinding (Làm mù)
 **Làm mù** giấu nhóm của một đơn vị khỏi một người có thể lung lay kết quả. Khi đối tượng không biết họ thuộc nhóm nào, nghiên cứu là mù đơn. Khi người cho phép xử lí và đọc kết quả cũng không biết, nghiên cứu là mù đôi.
 :::
 
-::: figure fig:f4-03-blinding {fig=f4-03-blinding width=0.85 alt="Hai hàng so sánh một nghiên cứu mở và một nghiên cứu mù. Hàng trên, ghi nhãn mở, cho thấy một người đo nhìn một cây, với một bong bóng ý nghĩ ghi cây này đã được cho ăn, nên con số người đo viết bị lung lay bởi sự biết nhóm. Hàng dưới, ghi nhãn mù, cho thấy cùng người đo nhìn một cây mà chậu chỉ đánh dấu một số mã, với một bong bóng ý nghĩ ghi chậu bảy, và người đo không thể nói cây thuộc nhóm nào, nên con số được đọc trên điều thấy được và không gì khác. Một ghi chú bên lề ghi giấu nhóm sau một mã, để một hi vọng vào phép xử lí không nhuốm được phép đọc."}
+::: figure fig:f4-03-blinding {fig=f4-03-blinding width=0.85 alt="Hai hàng so sánh một nghiên cứu mở và một nghiên cứu mù. Hàng trên, ghi nhãn mở, cho thấy một người đo nhìn một cây mà chậu ghi cho ăn, với một bong bóng ý nghĩ ghi cây này đã được cho ăn, nên con số người đo viết bị lung lay bởi sự biết nhóm. Hàng dưới, ghi nhãn mù, cho thấy cùng người đo nhìn một cây mà chậu chỉ đánh dấu một số mã, với một bong bóng ý nghĩ ghi chậu bảy, và người đo không thể nói cây thuộc nhóm nào, nên con số được đọc trên điều thấy được và không gì khác. Các ghi chú bên lề ghi nhóm có thể làm lung lay con số cho nghiên cứu mở, và cho nghiên cứu mù ghi giấu nhóm sau một mã, để một hi vọng vào phép xử lí không nhuốm được phép đọc."}
 Một phép đọc mở đối lại một phép đọc mù. Trong nghiên cứu mở người đo biết nhóm và một hi vọng vào phép xử lí có thể nhuốm con số. Trong nghiên cứu mù các chậu chỉ mang số mã, nên người đo đọc điều có trên cây và không thể để nhóm lung lay phép đọc.
 :::
 

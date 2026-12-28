@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-experiments-and-statistics/10-the-p-value/summary.md
-source_hash: 8b417197
+source_hash: b6b788c7
 translator: agent:f4-ch10
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 
 @fig:f4-10-summary đặt cả chương lên một bức tranh.
 
-::: figure fig:f4-10-summary {fig=f4-10-summary width=0.9 alt="Một bức tranh duy nhất của cả chương. Ở giữa một phân phối không hình gò với một đuôi tô bóng, mang nhãn giá trị p là tỉ lệ đuôi nếu phép điều trị chẳng làm gì. Một đường thẳng đứng cắt cái đuôi, mang nhãn vạch alpha bạn vẽ trước khi nhìn. Về một bên một lưới hai nhân hai nhỏ đánh dấu hai sai lầm, một báo động giả và một hiệu ứng bị bỏ sót. Phía dưới, một cái cây ngắn tách một hộp phép thử thành các phát trúng thật và báo động giả, mang nhãn một hiệu ứng hiếm nghĩa là nhiều kết quả có ý nghĩa là sai. Một dải băng chạy ngang trên đỉnh đọc giá trị p là gì, và không là gì."}
+::: figure fig:f4-10-summary {fig=f4-10-summary width=0.9 alt="Một bức tranh duy nhất của cả chương. Ở giữa một phân phối không hình gò với cả hai đuôi tô bóng, mang nhãn giá trị p là tỉ lệ đuôi nếu phép điều trị chẳng làm gì. Một đường thẳng đứng cắt mỗi đuôi, mang nhãn vạch alpha bạn vẽ trước khi nhìn. Về một bên một lưới hai nhân hai nhỏ đánh dấu hai sai lầm, một báo động giả và một hiệu ứng bị bỏ sót. Phía dưới, một cái cây ngắn tách một hộp phép thử thành các phát trúng thật và báo động giả, mang nhãn một hiệu ứng hiếm nghĩa là nhiều kết quả có ý nghĩa là sai. Một dải băng chạy ngang trên đỉnh đọc giá trị p là gì, và không là gì."}
 Cả chương trên một bức tranh. Hãy che các nhãn và nói cái đuôi tô bóng là gì, đường thẳng đứng là gì và bạn vẽ nó khi nào, ô nào của lưới là một báo động giả và ô nào là một hiệu ứng bị bỏ sót, và vì sao cái cây có thể kết thúc với nhiều báo động giả hơn phát trúng thật.
 :::
 

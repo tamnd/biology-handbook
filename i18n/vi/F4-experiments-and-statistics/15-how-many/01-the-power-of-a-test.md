@@ -1,7 +1,7 @@
 ---
 title: Lực của một phép thử
 source: content/F4-experiments-and-statistics/15-how-many/01-the-power-of-a-test.md
-source_hash: 90630ef2
+source_hash: f65310f0
 translator: agent:f4-ch15
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Lực không phải một con số cho một phép thử; nó là một con số
 
 @fig:f4-15-two-errors vẽ hai sai lầm và lực trên một bức tranh. Nó đặt hai đường cong chuông trên cùng một thang, khoảng cách giữa hai trung bình nhóm mà một nghiên cứu sẽ tìm thấy: một cho thế giới nơi cách xử lí không làm gì, tâm ở không hiệu ứng, và một cho thế giới nơi hiệu ứng thật sự có ở đó, tâm ở hiệu ứng. Mức ý nghĩa kẻ một vạch qua đường cong không hiệu ứng, và diện tích của đường cong đó vượt quá vạch là $\alpha$, báo động giả. Cũng vạch đó rơi lên đường cong hiệu ứng. Phần của đường cong hiệu ứng ở phía im lặng của vạch là $\beta$, bỏ sót hiệu ứng, và phần ở phía bên kia là lực, $1 - \beta$. Bức tranh chỉ vẽ một vạch cho giản dị. Một phép thử hai phía đặt một nửa $\alpha$ ở mỗi đuôi, với một vạch thứ hai ở xa bên trái, cái mà một hiệu ứng thật ở bên phải hầu như không bao giờ vượt qua. Hai đường cong chồng nhau, và đó là cả cái rắc rối: một kết quả đơn lẻ không thể nói chắc nó đến từ thế giới nào.
 
-::: figure fig:f4-15-two-errors {fig=f4-15-two-errors width=0.9 alt="Hai đường cong chuông chồng nhau trên một thang ngang không có số. Đường cong bên trái ghi không hiệu ứng và đường cong bên phải ghi có hiệu ứng thật. Một vạch dọc, ghi vạch bạn kẻ, đứng giữa hai tâm. Cái đuôi phải nhỏ của đường cong không hiệu ứng vượt quá vạch được tô và ghi alpha, báo động giả. Phần của đường cong hiệu ứng ở bên trái vạch được tô xám và ghi beta, bỏ sót. Phần lớn hơn của đường cong hiệu ứng ở bên phải vạch được tô bằng màu nhấn và ghi lực, một trừ beta. Một ghi chú viết dịch vạch sang phải thì alpha nhỏ đi nhưng beta lớn lên."}
+::: figure fig:f4-15-two-errors {fig=f4-15-two-errors width=0.9 alt="Hai đường cong chuông chồng nhau trên một thang ngang không có số, là khoảng cách giữa hai trung bình nhóm. Đường cong bên trái ghi không hiệu ứng và đường cong bên phải ghi có hiệu ứng thật. Một vạch dọc, ghi vạch bạn kẻ, đứng giữa hai tâm. Cái đuôi phải nhỏ của đường cong không hiệu ứng vượt quá vạch được tô và ghi alpha, báo động giả. Phần của đường cong hiệu ứng ở bên trái vạch được tô xám và ghi beta, bỏ sót. Phần lớn hơn của đường cong hiệu ứng ở bên phải vạch được tô bằng màu nhấn và ghi lực, một trừ beta. Một ghi chú viết dịch vạch sang phải thì alpha nhỏ đi nhưng beta lớn lên."}
 Hai thế giới và một vạch. Đường cong bên trái là không hiệu ứng, đường cong bên phải là một hiệu ứng thật. Ngưỡng cắt đặt bởi $\alpha$ chia mỗi đường cong. Báo động giả $\alpha$ là đường cong không hiệu ứng vượt quá vạch; bỏ sót hiệu ứng $\beta$ là đường cong hiệu ứng chưa tới vạch; lực $1 - \beta$ là đường cong hiệu ứng vượt quá vạch. Bất cứ điều gì kéo hai đường cong ra xa nhau hoặc làm chúng hẹp hơn đều dịch nhiều phần của đường cong hiệu ứng qua vạch và nâng lực.
 :::
 

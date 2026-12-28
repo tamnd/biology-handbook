@@ -13,30 +13,17 @@ def w(frac: float) -> float:
     return round(frac * TEXT_BLOCK - 0.06, 2)
 
 
-def strip(c, x, values, y0, y1, vlo, vhi, jitter, color="ink", r=1.6, hollow=False):
-    """Draw a column of points at horizontal position x, one for each value, spread sideways by a fixed jitter
-    pattern so that equal values do not land on top of each other. The value maps up the page from vlo at y0 to
-    vhi at y1."""
-    span = y1 - y0
-    for k, v in enumerate(values):
-        yk = y0 + span * (v - vlo) / (vhi - vlo)
-        dx = jitter[k % len(jitter)]
-        c.point((x + dx, yk), color=color, r=r, hollow=hollow)
+JITTER = (-0.08, 0.14, -0.14, 0.08, -0.02)     # sideways places of the five plants of a group: equal values stay apart
 
 
-def mean_line(c, x, mean, y0, y1, vlo, vhi, half=0.32, color="accent", width=1.4):
-    """Draw a short horizontal line at the group mean, in the column at x."""
-    span = y1 - y0
-    ym = y0 + span * (mean - vlo) / (vhi - vlo)
-    c.segment((x - half, ym), (x + half, ym), color=color, width=width)
-
-
-def groups(c, xs, data, y0, y1, vlo, vhi, jitter, r=1.5):
-    """Draw a strip of points and a mean line for each group. xs is a list of column positions, data a list of
-    lists of values."""
-    for x, values in zip(xs, data):
-        strip(c, x, values, y0, y1, vlo, vhi, jitter, r=r)
-        mean_line(c, x, sum(values) / len(values), y0, y1, vlo, vhi)
+def groups(f, data, r=1.9):
+    """The plants of each group, one dot for each, and a line at the mean of the group, in the frame f. The groups
+    stand at x = 1, 2, 3, ... and the heights go to the frame as they are."""
+    for x, values in enumerate(data, start=1):
+        mean = sum(values) / len(values)
+        f.c.segment(f(x - 0.3, mean), f(x + 0.3, mean), color="accent", width=1.4)
+        for dx, v in zip(JITTER, values, strict=True):
+            f.c.point(f(x + dx, v), r=r)
 
 
 def f_pdf(d1, d2):

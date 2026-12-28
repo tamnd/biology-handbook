@@ -1,12 +1,12 @@
 ---
 title: Lấy mẫu
 source: content/F4-experiments-and-statistics/05-taking-a-sample/index.md
-source_hash: 6e68fde7
+source_hash: 03e8b96c
 translator: agent:f4-ch05
 reviewed_by: ""
 ---
 
-::: figure fig:f4-05-opening-plate {fig=f4-05-opening-plate width=1 alt="Hai ô cạnh nhau, mỗi ô cho thấy một người cầm sổ tay đếm chim trong một khu vườn. Ô bên trái mang tiêu đề phép đếm dễ. Người đó đứng ở một máng ăn cho chim nơi một đàn chim lớn ồn ào ăn giữa chỗ trống, và cuốn sổ ghi tám. Một hàng rào cây dày ở một bên giữ ba con chim nhỏ nhát mà người đó chưa thấy, vẽ mờ. Ô bên phải mang tiêu đề phép đếm công bằng. Cùng khu vườn được chia thành một lưới các ô vuông bằng nhau, và một vài ô được tô bóng bởi việc rút các số ngẫu nhiên. Người đó đi đến từng ô được tô một lượt và đếm mọi con chim trong đó, ồn hay nhát, nên những con chim nhát trong hàng rào cũng được đếm, và cuốn sổ ghi một con số lớn hơn và đúng hơn. Một cặp xúc xắc bên lưới đại diện cho việc rút ngẫu nhiên các ô."}
+::: figure fig:f4-05-opening-plate {fig=f4-05-opening-plate width=1 alt="Hai nửa cạnh nhau, mỗi nửa cho thấy cùng một khu vườn với một máng ăn cho chim, một hàng rào cây ở bên phải và một người cầm sổ tay. Nửa bên trái mang tiêu đề phép đếm dễ, những con chim dễ thấy. Tám con chim ồn ăn giữa chỗ trống quanh máng ăn, và cuốn sổ ghi tám. Ba con chim nhỏ nhát đậu trong hàng rào, vẽ mờ, và một ghi chú ghi tám con chim ồn được đếm, ba con chim nhát bị bỏ sót. Nửa bên phải mang tiêu đề phép đếm công bằng, các ô vuông rút ngẫu nhiên. Khu vườn được chia thành một lưới mười hai ô vuông bằng nhau, và bốn ô được tô bóng. Các ô được tô giữ ba con chim ồn và một con chim nhát của hàng rào, và một ô được tô thì trống. Cuốn sổ ghi mười hai, và một ghi chú ghi bốn con chim trong bốn của mười hai ô, nên khoảng mười hai con trong vườn. Một cặp xúc xắc bên lưới đại diện cho việc rút ngẫu nhiên các ô."}
 Hai cách đếm số chim trong một khu vườn. Bên trái phép đếm lấy những con chim dễ thấy, đàn chim ồn ào ở máng ăn, và bỏ sót những con chim nhát trong hàng rào, nên nó ra quá thấp. Bên phải khu vườn được chia thành các ô vuông bằng nhau, một vài ô được rút bằng các số ngẫu nhiên, và mọi con chim trong mỗi ô được rút đều được đếm, ồn hay nhát. Chương này nói về khác biệt giữa hai phép đếm.
 :::
 
@@ -44,7 +44,7 @@ Hãy trả lời năm câu hỏi này trước. Nếu một câu trả lời ch�
 
 Đường đi qua chương nằm trong @fig:f4-05-chapter-map. Điểm dừng đầu nói một mẫu dùng để làm gì. Điểm thứ hai dựng lượt rút công bằng. Điểm thứ ba cho thấy một lượt rút đi sai thế nào, điểm thứ tư cho thấy vì sao một lượt rút sai lớn hơn không chữa được nó, và điểm cuối đưa lượt rút công bằng vào việc ngoài đồng.
 
-::: figure fig:f4-05-chapter-map {fig=f4-05-chapter-map width=0.9 alt="Một con đường với năm điểm dừng, từ trái sang phải, mỗi điểm có một con số và một biểu tượng nhỏ. Một, một mẫu đại diện cho gì, một vòng tròn nhỏ bên trong một vòng tròn lớn. Hai, mỗi thành viên một cơ hội đã biết, một con xúc xắc trên một danh sách tên. Ba, một mẫu đi sai thế nào, một cái xẻng chỉ lấy những cây gần trong một cánh đồng. Bốn, một mẫu lệch lớn hơn, hai cái bia đều lệch tâm, một cái có ít lỗ và một cái có nhiều lỗ. Năm, rút các chỗ một cách ngẫu nhiên, một lưới ô vuông với một vài ô được tô. Điểm đầu nói một mẫu dùng để làm gì, ba điểm kế dựng và canh giữ lượt rút công bằng, và điểm cuối đưa nó vào việc."}
+::: figure fig:f4-05-chapter-map {fig=f4-05-chapter-map width=0.9 alt="Một con đường với năm điểm dừng, từ trái sang phải, mỗi điểm có một con số và một biểu tượng nhỏ. Một, một mẫu đại diện cho gì, một vòng tròn nhỏ bên trong một vòng tròn lớn. Hai, mỗi thành viên một cơ hội đã biết, một con xúc xắc trên một danh sách tên. Ba, một mẫu đi sai thế nào, một cái xẻng chỉ lấy những cây gần trong một cánh đồng. Bốn, một mẫu lệch lớn hơn, hai cái bia đều lệch tâm, một cái có các lỗ rải lỏng và một cái có các lỗ chụm chặt. Năm, rút các chỗ một cách ngẫu nhiên, một lưới ô vuông với một vài ô được tô. Điểm đầu nói một mẫu dùng để làm gì, ba điểm kế dựng và canh giữ lượt rút công bằng, và điểm cuối đưa nó vào việc."}
 Năm điểm dừng, theo thứ tự bạn gặp chúng. Bạn học một mẫu đại diện cho gì ở @sec:what-a-sample-stands-for, dựng lượt rút công bằng ở @sec:every-member-a-known-chance, thấy lượt rút đi sai ở @sec:how-a-sample-goes-wrong, học vì sao cỡ không chữa được nó ở @sec:a-bigger-biased-sample, và rút các chỗ một cách ngẫu nhiên ở @sec:drawing-places-at-random.
 :::
 

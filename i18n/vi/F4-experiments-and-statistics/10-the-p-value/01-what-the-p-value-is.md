@@ -1,7 +1,7 @@
 ---
 title: Giá trị p là gì
 source: content/F4-experiments-and-statistics/10-the-p-value/01-what-the-p-value-is.md
-source_hash: b84d5741
+source_hash: 74ebf8fc
 translator: agent:f4-ch10
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Phép xáo đã trả lời nửa sau của câu hỏi đó. Bạn gộp tất c
 
 Giờ hãy đọc một con số khỏi bức tranh. Đếm các lần xáo cho một khoảng cách xa số không ít nhất bằng số 8 của bạn, rồi chia cho số lần xáo. Tỉ lệ ấy là mức độ ngẫu nhiên tự nó, khi không có hiệu ứng thật, vươn xa bằng kết quả của bạn bao lâu một lần. @fig:f4-10-tail cho thấy nó như cái đuôi tô bóng của phân phối không.
 
-::: figure fig:f4-10-tail {fig=f4-10-tail width=0.9 alt="Một biểu đồ tần suất của mười nghìn hiệu nhịp tim đã xáo, có dạng một cái gò tụ quanh khoảng cách không và chạy từ khoảng âm mười hai tới cộng mười hai nhịp mỗi phút. Một đường thẳng đứng liền nét đứng ở cộng tám, mang tiêu đề khoảng cách bạn thấy. Các cột ở cộng tám trở ra, ngoài trong đuôi phải, được tô bóng, và một tập cột tương ứng ở âm tám trở ra trong đuôi trái cũng được tô bóng. Một nhãn chỉ vào các đuôi tô bóng đọc giá trị p là tỉ lệ các lần xáo nằm ngoài đây. Một ghi chú đọc ba trăm hai mươi trên mười nghìn lần xáo đạt xa như vậy, nên p vào khoảng không phẩy không ba."}
+::: figure fig:f4-10-tail {fig=f4-10-tail width=0.9 alt="Một biểu đồ tần suất của mười nghìn hiệu nhịp tim đã xáo, có dạng một cái gò tụ quanh khoảng cách không và chạy từ khoảng âm mười hai tới cộng mười hai nhịp mỗi phút. Một đường thẳng đứng liền nét đứng ở cộng tám, mang tiêu đề khoảng cách bạn thấy. Các cột ở cộng tám trở ra, ngoài trong đuôi phải, được tô bóng, và một tập cột tương ứng ở âm tám trở ra trong đuôi trái cũng được tô bóng. Các nhãn với một mũi tên tới mỗi đuôi tô bóng đọc giá trị p là tỉ lệ các lần xáo nằm ngoài này, và ngoài này. Một ghi chú đọc ba trăm hai mươi trên mười nghìn lần xáo đạt xa như vậy, nên p vào khoảng không phẩy không ba."}
 Giá trị p như một cái đuôi của phân phối không. Cái gò là mười nghìn khoảng cách mà ngẫu nhiên tung ra khi các nhãn đã được xáo. Khoảng cách thật 8 của bạn là đường thẳng đứng. Các cột tô bóng, từ 8 ra tới cuối ở cả hai phía, là các lần xáo vươn xa số không ít nhất bằng kết quả của bạn. Tỉ lệ của chúng trong tất cả các lần xáo là giá trị p.
 :::
 

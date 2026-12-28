@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.36pt" height="253.48pt" viewBox="0 0 338.36 253.48">
 <!-- figure f4-16-summary from figs/F4/f4-16-summary.py, function summary; fig:f4-16-summary -->
-<metadata id="m3-figure">{"name": "f4-16-summary", "source": "figs/F4/f4-16-summary.py", "function": "summary", "labels": ["fig:f4-16-summary"], "sha256": "f64b4a0789b93230fdc7b7eba117ea6c7ea0905eca1321ebfed15060a862ccc5", "sidecar": "0ae1f1f982b7e856cd7d8a82a245145ba720597e9c37a31b5b65674f52fcf877", "alt": "A single picture of the chapter, read left to right along a timeline split by a vertical line marked you look at the data. Left of the line sits a sealed plan listing the question, the test and the sample size, labelled fix this first. Right of the line are three warnings with crosses: a branching tree labelled do not walk the garden until one path passes, a target drawn around an existing hole labelled do not tell the story as a prediction, and a lone p value labelled do not report this on its own. Below the timeline, an effect with a confidence interval against a line of no effect is ticked and labelled report the effect with its interval, and a folder with an arrow going in and an arrow going out is ticked and labelled share the data and method. A banner across the top reads say what you planned before you looked."}</metadata>
+<metadata id="m3-figure">{"name": "f4-16-summary", "source": "figs/F4/f4-16-summary.py", "function": "summary", "labels": ["fig:f4-16-summary"], "sha256": "0ba2ad5b89a1f341bfab5c14aaa25938a8047348f6ce62e33f4b6335f367aed2", "sidecar": "0ae1f1f982b7e856cd7d8a82a245145ba720597e9c37a31b5b65674f52fcf877", "alt": "A single picture of the chapter, read left to right along a timeline split by a vertical line marked you look at the data. Left of the line sits a sealed plan listing the question, the test and the sample size, labelled fix this first. Right of the line are three warnings with crosses: a branching tree labelled do not walk the garden until one path passes, a target drawn around an existing hole labelled do not tell the story as a prediction, and a lone p value labelled do not report this on its own. Below the timeline, an effect with a confidence interval against a line of no effect is ticked and labelled report the effect with its interval, and a folder with an arrow going in and an arrow going out is ticked and labelled share the data and method. A banner across the top reads say what you planned before you looked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -183,7 +183,7 @@
 <path clip-rule="nonzero" d="M 0.03 220 L 42 220 L 42 252.96 L 0.03 252.96 Z M 0.03 220 "/>
 </clipPath>
 <clipPath id="clip-4">
-<path clip-rule="nonzero" d="M 34 228 L 72 228 L 72 252.96 L 34 252.96 Z M 34 228 "/>
+<path clip-rule="nonzero" d="M 34 227 L 72 227 L 72 252.96 L 34 252.96 Z M 34 227 "/>
 </clipPath>
 <clipPath id="clip-5">
 <path clip-rule="nonzero" d="M 30 232 L 57 232 L 57 252.96 L 30 252.96 Z M 30 232 "/>
@@ -202,7 +202,7 @@
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="0.897" stroke="#4b5563" stroke-miterlimit="10" d="M 106.07 -140 L 106.53 -139.95 L 106.95 -139.75 L 107.32 -139.47 L 107.61 -139.1 L 107.77 -138.65 L 107.83 -138.19 L 107.83 -85.1 L 107.77 -84.62 L 107.61 -84.19 L 107.32 -83.82 L 106.95 -83.51 L 106.53 -83.34 L 106.07 -83.28 L 7.82 -83.28 L 7.37 -83.34 L 6.95 -83.51 L 6.58 -83.82 L 6.32 -84.19 L 6.12 -84.62 L 6.07 -85.1 L 6.07 -138.19 L 6.12 -138.65 L 6.32 -139.1 L 6.58 -139.47 L 6.95 -139.75 L 7.37 -139.95 L 7.82 -140 Z M 106.07 -140 " transform="matrix(0.998, 0, 0, -0.998, -1.787, 1.447)"/>
 </g>
-<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 61.68 -81.1 L 62.11 -81.04 L 62.48 -80.87 L 62.82 -80.62 L 63.07 -80.28 L 63.21 -79.88 L 63.27 -79.46 L 63.27 -72.91 L 63.21 -72.48 L 63.07 -72.09 L 62.82 -71.75 L 62.48 -71.49 L 62.11 -71.35 L 61.68 -71.29 L 52.21 -71.29 L 51.82 -71.35 L 51.42 -71.49 L 51.11 -71.75 L 50.86 -72.09 L 50.68 -72.48 L 50.63 -72.91 L 50.63 -79.46 L 50.68 -79.88 L 50.86 -80.28 L 51.11 -80.62 L 51.42 -80.87 L 51.82 -81.04 L 52.21 -81.1 Z M 61.68 -81.1 " transform="matrix(0.998, 0, 0, -0.998, -1.787, 1.447)"/>
+<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 61.68 -81.1 L 62.11 -81.04 L 62.48 -80.87 L 62.82 -80.62 L 63.07 -80.28 L 63.21 -79.88 L 63.27 -79.46 L 63.27 -72.91 L 63.21 -72.48 L 63.07 -72.09 L 62.82 -71.75 L 62.48 -71.49 L 62.11 -71.32 L 61.68 -71.29 L 52.21 -71.29 L 51.82 -71.32 L 51.42 -71.49 L 51.11 -71.75 L 50.86 -72.09 L 50.68 -72.48 L 50.63 -72.91 L 50.63 -79.46 L 50.68 -79.88 L 50.86 -80.28 L 51.11 -80.62 L 51.42 -80.87 L 51.82 -81.04 L 52.21 -81.1 Z M 61.68 -81.1 " transform="matrix(0.998, 0, 0, -0.998, -1.787, 1.447)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 53.26 -71.29 C 53.26 -70.64 52.67 -68.54 53.26 -67.46 C 53.89 -66.36 55.73 -64.74 56.95 -64.74 C 58.2 -64.74 60.04 -66.36 60.63 -67.46 C 61.26 -68.54 60.63 -70.64 60.63 -71.29 " transform="matrix(0.998, 0, 0, -0.998, -1.787, 1.447)"/>
 <path fill="none" stroke-width="1.395" stroke="#a1381b" stroke-miterlimit="10" d="M 147.15 -74.55 L 156.27 -65.08 " transform="matrix(0.998, 0, 0, -0.998, -1.787, 1.447)"/>
 <path fill="none" stroke-width="1.395" stroke="#a1381b" stroke-miterlimit="10" d="M 147.15 -65.08 L 156.27 -74.55 " transform="matrix(0.998, 0, 0, -0.998, -1.787, 1.447)"/>
@@ -230,11 +230,10 @@
 <g clip-path="url(#clip-3)">
 <path fill="none" stroke-width="1.395" stroke="#a1381b" stroke-miterlimit="10" d="M 14.14 -244.35 L 17.29 -247.98 L 23.27 -239.28 " transform="matrix(0.998, 0, 0, -0.998, -1.787, 1.447)"/>
 </g>
-<path fill="#f2f2f2" d="M 58.21 249.65 L 58.47 249.62 L 58.72 249.51 L 58.95 249.34 L 59.12 249.12 L 59.23 248.86 L 59.26 248.58 L 59.26 242.04 L 59.23 241.76 L 59.12 241.51 L 58.95 241.28 L 58.72 241.08 L 58.47 241 L 58.21 240.94 L 48.4 240.94 L 48.11 241 L 47.89 241.08 L 47.66 241.28 L 47.49 241.51 L 47.38 241.76 L 47.35 242.04 L 47.35 248.58 L 47.38 248.86 L 47.49 249.12 L 47.66 249.34 L 47.89 249.51 L 48.11 249.62 L 48.4 249.65 Z M 58.21 249.65 "/>
+<path fill="#e4e5e5" d="M 47.35 250.02 L 59.26 250.02 L 59.26 241.68 L 54 241.68 L 52.61 239.87 L 47.35 239.87 Z M 47.35 250.02 "/>
 <g clip-path="url(#clip-4)">
-<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 60.12 -248.71 L 60.38 -248.69 L 60.63 -248.57 L 60.86 -248.4 L 61.03 -248.18 L 61.14 -247.92 L 61.17 -247.64 L 61.17 -241.09 L 61.14 -240.81 L 61.03 -240.55 L 60.86 -240.33 L 60.63 -240.13 L 60.38 -240.04 L 60.12 -239.99 L 50.29 -239.99 L 50 -240.04 L 49.78 -240.13 L 49.55 -240.33 L 49.38 -240.55 L 49.27 -240.81 L 49.24 -241.09 L 49.24 -247.64 L 49.27 -247.92 L 49.38 -248.18 L 49.55 -248.4 L 49.78 -248.57 L 50 -248.69 L 50.29 -248.71 Z M 60.12 -248.71 " transform="matrix(0.998, 0, 0, -0.998, -1.787, 1.447)"/>
+<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 49.24 -249.08 L 61.17 -249.08 L 61.17 -240.72 L 55.9 -240.72 L 54.51 -238.91 L 49.24 -238.91 Z M 49.24 -249.08 " transform="matrix(0.998, 0, 0, -0.998, -1.787, 1.447)"/>
 </g>
-<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 49.24 -239.99 L 53.8 -239.99 " transform="matrix(0.998, 0, 0, -0.998, -1.787, 1.447)"/>
 <path fill="none" stroke-width="0.897" stroke="#6b7280" stroke-miterlimit="10" d="M 36.96 -244.35 L 44.53 -244.35 " transform="matrix(0.998, 0, 0, -0.998, -1.787, 1.447)"/>
 <path fill="#6b7280" d="M 44.38 245.3 L 42.08 244.45 L 42.86 245.3 L 42.08 246.14 Z M 44.38 245.3 "/>
 <g clip-path="url(#clip-5)">
@@ -246,10 +245,10 @@
 <path fill="none" stroke-width="0.825" stroke="#6b7280" stroke-miterlimit="10" d="M 3.67 0 L 1.37 0.85 L 2.15 0 L 1.37 -0.85 Z M 3.67 0 " transform="matrix(0.998, 0, 0, -0.998, 66.628, 245.297)"/>
 </g>
 <path fill="#1f2328" d="M 56.04 76.92 C 56.04 76.37 55.59 75.93 55.05 75.93 C 54.5 75.93 54.05 76.37 54.05 76.92 C 54.05 77.47 54.5 77.91 55.05 77.91 C 55.59 77.91 56.04 77.47 56.04 76.92 Z M 56.04 76.92 "/>
-<path fill="#1f2328" d="M 185.26 63.29 C 185.26 62.63 184.73 62.09 184.07 62.09 C 183.41 62.09 182.88 62.63 182.88 63.29 C 182.88 63.95 183.41 64.48 184.07 64.48 C 184.73 64.48 185.26 63.95 185.26 63.29 Z M 185.26 63.29 "/>
-<path fill="#1f2328" d="M 185.26 69.82 C 185.26 69.16 184.73 68.63 184.07 68.63 C 183.41 68.63 182.88 69.16 182.88 69.82 C 182.88 70.48 183.41 71.02 184.07 71.02 C 184.73 71.02 185.26 70.48 185.26 69.82 Z M 185.26 69.82 "/>
-<path fill="#1f2328" d="M 185.26 72.42 C 185.26 71.77 184.73 71.23 184.07 71.23 C 183.41 71.23 182.88 71.77 182.88 72.42 C 182.88 73.08 183.41 73.62 184.07 73.62 C 184.73 73.62 185.26 73.08 185.26 72.42 Z M 185.26 72.42 "/>
-<path fill="#1f2328" d="M 185.26 78.96 C 185.26 78.3 184.73 77.77 184.07 77.77 C 183.41 77.77 182.88 78.3 182.88 78.96 C 182.88 79.62 183.41 80.15 184.07 80.15 C 184.73 80.15 185.26 79.62 185.26 78.96 Z M 185.26 78.96 "/>
+<path fill="#1f2328" d="M 184.61 63.29 C 184.61 62.63 184.08 62.09 183.42 62.09 C 182.76 62.09 182.23 62.63 182.23 63.29 C 182.23 63.95 182.76 64.48 183.42 64.48 C 184.08 64.48 184.61 63.95 184.61 63.29 Z M 184.61 63.29 "/>
+<path fill="#1f2328" d="M 184.61 69.82 C 184.61 69.16 184.08 68.63 183.42 68.63 C 182.76 68.63 182.23 69.16 182.23 69.82 C 182.23 70.48 182.76 71.02 183.42 71.02 C 184.08 71.02 184.61 70.48 184.61 69.82 Z M 184.61 69.82 "/>
+<path fill="#1f2328" d="M 184.61 72.42 C 184.61 71.77 184.08 71.23 183.42 71.23 C 182.76 71.23 182.23 71.77 182.23 72.42 C 182.23 73.08 182.76 73.62 183.42 73.62 C 184.08 73.62 184.61 73.08 184.61 72.42 Z M 184.61 72.42 "/>
+<path fill="#1f2328" d="M 184.61 78.96 C 184.61 78.3 184.08 77.77 183.42 77.77 C 182.76 77.77 182.23 78.3 182.23 78.96 C 182.23 79.62 182.76 80.15 183.42 80.15 C 184.08 80.15 184.61 79.62 184.61 78.96 Z M 184.61 78.96 "/>
 <path fill="#a1381b" d="M 177.46 116.5 C 177.46 115.62 176.75 114.91 175.87 114.91 C 174.99 114.91 174.28 115.62 174.28 116.5 C 174.28 117.38 174.99 118.09 175.87 118.09 C 176.75 118.09 177.46 117.38 177.46 116.5 Z M 177.46 116.5 "/>
 <path fill="#a1381b" d="M 58.69 214.46 C 58.69 213.42 57.84 212.57 56.8 212.57 C 55.75 212.57 54.91 213.42 54.91 214.46 C 54.91 215.5 55.75 216.35 56.8 216.35 C 57.84 216.35 58.69 215.5 58.69 214.46 Z M 58.69 214.46 "/>
 <g fill="#1f2328">

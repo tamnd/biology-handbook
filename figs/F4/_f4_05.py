@@ -1,7 +1,5 @@
 """Helpers shared by the figures of F4, Chapter 5, "Taking a sample"."""
 
-import math
-
 from _f4_01 import w  # noqa: F401
 from bhb.figlib import tint
 
@@ -44,55 +42,42 @@ def grid(c, x0, y0, x1, y1, ncol, nrow, color="muted", width=0.7):
         c.segment((x0, y), (x1, y), color=color, width=width)
 
 
-def cell_box(c, x0, y0, x1, y1, ncol, nrow, col, row, color="ink", fill=None):
-    """Shade the one grid cell at column `col`, row `row`, counting from zero at the lower left."""
+def cell_box(c, x0, y0, x1, y1, ncol, nrow, col, row):
+    """Shade the one grid cell at column `col`, row `row`, counting from zero at the lower left. The tint lies under
+    the lines and the drawings of the cell."""
     cw = (x1 - x0) / ncol
     ch = (y1 - y0) / nrow
-    cx0 = x0 + col * cw
-    cy0 = y0 + row * ch
-    c.polygon([(cx0, cy0), (cx0 + cw, cy0), (cx0 + cw, cy0 + ch), (cx0, cy0 + ch)],
-              color=color, width=0.9, fill=(fill if fill is not None else tint("accent", 0.8)))
+    x, y = x0 + col * cw, y0 + row * ch
+    c.region([(x, y), (x + cw, y), (x + cw, y + ch), (x, y + ch)], k=0.8)
 
 
-def cell_centre(x0, y0, x1, y1, ncol, nrow, col, row):
-    """The centre point of a grid cell."""
-    cw = (x1 - x0) / ncol
-    ch = (y1 - y0) / nrow
-    return (x0 + (col + 0.5) * cw, y0 + (row + 0.5) * ch)
-
-
-def die(c, cx, cy, s=0.5, color="ink"):
+def die(c, cx, cy, s=0.5, color="ink", r=1.4):
     """A small die with five pips."""
     c.rounded_rect(cx - s, cy - s, cx + s, cy + s, s * 0.25, color=color, width=1.0)
     for (dx, dy) in [(-0.45, 0.45), (0.45, 0.45), (0, 0), (-0.45, -0.45), (0.45, -0.45)]:
-        c.point((cx + dx * s, cy + dy * s), color=color, r=1.4)
+        c.point((cx + dx * s, cy + dy * s), color=color, r=r)
 
 
-def target(c, cx, cy, r=1.0, shots=None, color="ink"):
+def target(c, cx, cy, r=1.0, shots=None, color="accent"):
     """Concentric rings with a cross at the centre, and a list of (x, y) shot offsets."""
     for k in (1.0, 0.66, 0.33):
-        c.circle((cx, cy), r * k, color="muted", width=0.8)
-    c.segment((cx - r * 0.18, cy), (cx + r * 0.18, cy), color="mutedtext", width=0.9)
-    c.segment((cx, cy - r * 0.18), (cx, cy + r * 0.18), color="mutedtext", width=0.9)
+        c.circle((cx, cy), r * k, color="muted", width=0.7)
+    c.segment((cx - r * 0.18, cy), (cx + r * 0.18, cy), width=1.1)
+    c.segment((cx, cy - r * 0.18), (cx, cy + r * 0.18), width=1.1)
     for (sx, sy) in (shots or []):
         c.point((cx + sx * r, cy + sy * r), color=color, r=1.6)
 
 
-def plant(c, cx, cy, h=0.6, color="ink"):
+def plant(c, cx, cy, h=0.6, color="ink", leaf=0.18):
     """A single plant: a stem with a small leaf each side."""
     c.segment((cx, cy), (cx, cy + h), color=color, width=0.9)
-    c.segment((cx, cy + h * 0.6), (cx - 0.18, cy + h * 0.85), color=color, width=0.8)
-    c.segment((cx, cy + h * 0.75), (cx + 0.18, cy + h), color=color, width=0.8)
+    c.segment((cx, cy + h * 0.6), (cx - leaf, cy + h * 0.85), color=color, width=0.8)
+    c.segment((cx, cy + h * 0.75), (cx + leaf, cy + h), color=color, width=0.8)
 
 
-def ring(c, cx, cy, r=0.28, color="accent"):
-    """A ring drawn around a sampled item."""
-    c.circle((cx, cy), r, color=color, width=1.1)
-
-
-def rays(c, cx, cy, r=0.5, color="ink"):
-    """Short rays around a point, for a sun or a highlight."""
-    for a in range(0, 360, 45):
-        dx, dy = math.cos(math.radians(a)), math.sin(math.radians(a))
-        c.segment((cx + r * 1.2 * dx, cy + r * 1.2 * dy), (cx + r * 1.7 * dx, cy + r * 1.7 * dy),
-                  color=color, width=0.8)
+def hand(c, cx, cy, s=0.4, color="ink"):
+    """A small open hand, seen from the palm: four fingers up and a thumb to the left."""
+    pts = [(-0.38, -1.0), (-0.45, -0.45), (-0.95, 0.05), (-0.8, 0.25), (-0.42, 0.0), (-0.42, 0.75), (-0.24, 0.75),
+           (-0.2, 0.15), (-0.18, 0.98), (0.0, 0.98), (0.02, 0.15), (0.06, 0.92), (0.23, 0.92), (0.23, 0.12),
+           (0.3, 0.65), (0.45, 0.65), (0.45, -0.4), (0.33, -1.0)]
+    c.path([(cx + s * x, cy + s * y) for x, y in pts], color=color, width=0.9, closed=True, fill="white")

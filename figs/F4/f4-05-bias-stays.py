@@ -4,42 +4,34 @@ scatters around the centre, and a larger sample draws the scatter onto the centr
 point off to one side, and a larger sample draws the scatter onto that wrong point, not the centre.
 """
 
-from _f4_05 import target, w  # noqa: F401
+from _f4_05 import target, w
 from bhb.figlib import figure
 
-ALT = ("Four targets in two columns and two rows. Each target is a set of rings with a cross at the centre marking"
-       " the truth. The left column is headed fair method and the right column is headed biased method. The top row"
-       " is headed small sample and the bottom row is headed large sample. Top left, fair and small, a loose scatter"
-       " of shots spread around the centre cross. Bottom left, fair and large, a tight cluster of shots on the"
-       " centre cross. Top right, biased and small, a loose scatter of shots spread around a point well to the right"
-       " of the centre. Bottom right, biased and large, a tight cluster of shots around that same wrong point to the"
-       " right, far from the centre. A note reads size pulls the shots together, it does not move them to the"
-       " centre.")
+# twelve shots with their mean on (0, 0), in radii of the target. A larger sample pulls each one in toward the mean.
+SHOTS = [(-0.4, 0.14), (0.36, -0.2), (0.1, 0.4), (-0.24, -0.36), (0.4, 0.14), (-0.08, 0.02), (0.22, 0.26), (0.08, -0.4),
+         (-0.26, 0.34), (-0.4, -0.12), (0.14, -0.12), (0.08, -0.1)]
+BIAS = 0.52                # the biased method aims at this point, to the right of the truth
+R = 1.12
+LX, RX = 3.35, 6.9
 
-LOOSE = [(-0.45, 0.3), (0.35, -0.2), (0.1, 0.5), (-0.3, -0.45), (0.5, 0.15), (-0.05, 0.0), (0.25, 0.35)]
-TIGHT = [(-0.14, 0.1), (0.1, -0.08), (0.05, 0.16), (-0.1, -0.12), (0.13, 0.03), (0.0, 0.0), (0.08, 0.1)]
-BIAS = 0.7
-
-
-def shift(shots, dx):
-    return [(sx + dx, sy) for (sx, sy) in shots]
+ALT = ("Four targets in two columns and two rows, each with twelve shots. Each target is a set of rings with a cross"
+       " at the centre marking the truth, and each shot is the estimate from one sample. The left column is headed"
+       " fair method and the right column is headed biased method. The top row is marked small sample and the bottom"
+       " row is marked large sample. Top left, fair and small, a loose scatter of shots spread around the centre"
+       " cross. Bottom left, fair and large, a tight cluster of shots on the centre cross. Top right, biased and"
+       " small, a loose scatter of shots spread around a point well to the right of the centre. Bottom right, biased"
+       " and large, a tight cluster of shots around that same wrong point to the right, far from the centre. A note"
+       " reads size pulls the shots together, it does not move them to the centre.")
 
 
 @figure("f4-05-bias-stays", size=(w(0.85), 3.5), aspect="equal", alt=ALT)
 def bias_stays(c):
-    R = 1.25
-    LX, RX = 3.0, 7.4
-    TY, BY = 6.4, 2.2
-
-    c.text((LX, 8.3), "fair method", pos="center", size="footnotesize")
-    c.text((RX, 8.3), "biased method", pos="center", size="footnotesize")
-    c.text((0.3, TY), "small", pos="right", size="scriptsize", color="mutedtext")
-    c.text((0.3, BY), "large", pos="right", size="scriptsize", color="mutedtext")
-
-    target(c, LX, TY, R, shots=LOOSE)
-    target(c, LX, BY, R, shots=TIGHT)
-    target(c, RX, TY, R, shots=shift(LOOSE, BIAS))
-    target(c, RX, BY, R, shots=shift(TIGHT, BIAS))
-
-    c.text((5.0, 0.3), "size pulls the shots together, it does not move them to the centre",
-           pos="center", size="scriptsize", color="mutedtext")
+    c.text((LX, 6.35), "\\strut fair method")
+    c.text((RX, 6.35), "\\strut biased method")
+    for y, words, k in ((4.9, "small sample", 1.0), (2.45, "large sample", 0.28)):
+        c.text((0.05, y), words, pos="right", color="mutedtext")
+        target(c, LX, y, R, shots=[(k * x, k * z) for x, z in SHOTS])
+        target(c, RX, y, R, shots=[(k * x + BIAS, k * z) for x, z in SHOTS])
+    c.text((4.45, 0.8), "\\strut each shot is the estimate from one sample", color="mutedtext")
+    c.text((4.45, 0.45), "\\strut size pulls the shots together, it does not move them to the centre",
+           color="mutedtext")

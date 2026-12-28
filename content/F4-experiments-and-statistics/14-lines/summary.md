@@ -10,7 +10,7 @@ title: Summary
 
 @fig:f4-14-summary puts the chapter on one picture.
 
-::: figure fig:f4-14-summary {fig=f4-14-summary width=0.9 alt="A single picture of the method. On the left a scatter plot of points climbing to the right, marked plot first. An arrow points right to two numbers drawn from the cloud: the correlation r equals nought point nine nine, marked how tight, and a straight line through the cloud with its slope b and intercept a, marked how large. Below the line two warning signs: one crossing out an arrow from the cloud to the word cause, marked correlation is not causation; the other showing the line running dashed off the edge of the box of points, marked do not read past the edge. A banner across the top reads two measurements, one line."}
+::: figure fig:f4-14-summary {fig=f4-14-summary width=0.9 alt="A single picture of the method. On the left a scatter plot of points climbing to the right, marked plot first. Two arrows lead right to the numbers drawn from the cloud. The upper one leads to the correlation r equals nought point nine nine, marked how tight. The lower one leads to a straight line through the cloud with its slope b and intercept a, marked how large. Below the line two warning signs: one crossing out an arrow from the cloud to the word cause, marked correlation is not causation; the other showing the line running dashed off the edge of the box of points, marked do not read past the edge. A banner across the top reads two measurements, one line."}
 The chapter in one picture. Cover the labels and say what the scatter plot shows before any number, which number measures how tight the link is and which measures how large, and what the two warning signs guard against.
 :::
 

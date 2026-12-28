@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-experiments-and-statistics/12-counts/summary.md
-source_hash: e0a451c8
+source_hash: d576c97d
 translator: agent:f4-ch12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 
 @fig:f4-12-summary đặt chương lên một bức tranh.
 
-::: figure fig:f4-12-summary {fig=f4-12-summary width=0.9 alt="Một bức tranh duy nhất về phương pháp cho số đếm. Bên trái, một số đếm thành một tỉ lệ với một thanh sai số chuẩn. Ở giữa, hai cột ghép cặp quan sát so với kì vọng đi vào tổng khi bình phương, viết là tổng các khoảng chênh bình phương trên kì vọng. Bên phải, một bảng hai nhân hai đi vào cùng tổng khi bình phương, với một ghi chú rằng các số đếm kì vọng đến từ các lề. Một mũi tên từ tổng khi bình phương chỉ tới một đường cong khi bình phương với đuôi tô bóng, ghi giá trị p. Một lá cờ nhỏ ở dưới đọc nếu bất kì số đếm kì vọng nào dưới năm, dùng kiểm định chính xác. Một biểu ngữ ngang phía trên đọc so điều bạn thấy với điều không hiệu ứng sẽ cho."}
+::: figure fig:f4-12-summary {fig=f4-12-summary width=0.9 alt="Một bức tranh duy nhất về phương pháp cho số đếm. Bên trái, một số đếm thành một tỉ lệ với một thanh sai số chuẩn. Ở giữa, hai cột ghép cặp quan sát so với kì vọng đi vào tổng khi bình phương, viết là tổng các khoảng chênh bình phương trên kì vọng. Bên phải, một bảng hai nhân hai có các lề được tô bóng đi vào cùng tổng khi bình phương, vì các số đếm kì vọng đến từ các lề. Một mũi tên từ tổng khi bình phương chỉ tới một đường cong khi bình phương với đuôi tô bóng, ghi giá trị p. Một ghi chú ở dưới đọc nếu bất kì số đếm kì vọng nào dưới năm, dùng kiểm định chính xác. Một dòng tiêu đề ngang phía trên đọc so điều bạn thấy với điều không hiệu ứng sẽ cho."}
 Chương trong một bức tranh. Che các nhãn và nói một số đếm thành một tỉ lệ thế nào, các số đếm quan sát và kì vọng làm thống kê khi bình phương thế nào, các số đếm kì vọng đến từ đâu trong một bảng, và khi nào thay vào kiểm định chính xác.
 :::
 

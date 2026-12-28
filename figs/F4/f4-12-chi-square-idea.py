@@ -1,46 +1,56 @@
 """F4, Chapter 12, fig:chi-square-idea. The chi-square sum for the drug trial, cell by cell. Four terms, 1.5, 4.5,
-1.5 and 4.5, add to 12, which sits far out in the tail of the chi-square curve for one degree of freedom.
+1.5 and 4.5, add to 12, which sits far out in the tail of the chi-square curve for one degree of freedom. The curve
+is the true density, cut at the left where it climbs without limit.
 """
 
-from _f4_12 import CODE, w  # noqa: F401
+from _f4_12 import CODE, chi2_pdf, chi2_tail, w  # noqa: F401
+from _f4_page import area, page, plot
 from bhb.figlib import figure, tint
 
+SIZE = (w(0.9), 3.2)
 ALT = ("A diagram of the chi-square sum for the drug trial. Four small blocks sit in a row, one per table cell. Each"
-       " block shows the observed count above the expected count, the gap between them as a short bar, and the term"
-       " it contributes. The blocks read: forty-five against thirty-seven point five gives one point five, five"
+       " block shows the observed count, the expected count and the gap between them, and the term it contributes"
+       " stands below it. The blocks read: forty-five against thirty-seven point five gives one point five, five"
        " against twelve point five gives four point five, thirty against thirty-seven point five gives one point"
-       " five, twenty against twelve point five gives four point five. A plus sign sits between the blocks and an"
-       " equals sign at the end, where the four terms add to twelve. Below, a small chi-square curve for one degree"
-       " of freedom is shaded beyond the value twelve, far out in the tail, with the shaded area labelled p below"
-       " zero point zero zero one.")
+       " five, twenty against twelve point five gives four point five. A plus sign sits between the terms and an"
+       " equals sign at the end, where the four terms add to twelve. Below, the chi-square curve for one degree of"
+       " freedom falls steeply from the left and lies on the axis long before twelve. A mark stands at twelve, far"
+       " out in the tail, and the area beyond it, too thin to see, is labelled p below zero point zero zero one.")
 
-BLOCKS = [(1.3, "45", "37.5", "1.5"), (3.3, "5", "12.5", "4.5"),
-          (5.3, "30", "37.5", "1.5"), (7.3, "20", "12.5", "4.5")]
-
-CURVE = [(1.2, 1.55), (1.8, 1.15), (2.6, 0.82), (3.6, 0.58), (4.8, 0.44),
-         (6.0, 0.36), (7.2, 0.31), (8.6, 0.28)]
-YB = 0.2                 # baseline of the curve
+CELLS = [(45, 37.5), (5, 12.5), (30, 37.5), (20, 12.5)]
+XS = [1.5, 2.3, 3.1, 3.9]
+TOP = 0.6                  # the density where the drawing of the curve starts
 
 
-@figure("f4-12-chi-square-idea", size=(w(0.9), 3.3), aspect="auto", alt=ALT)
+@figure("f4-12-chi-square-idea", size=SIZE, alt=ALT)
 def chi_square_idea(c):
-    for i, (x, obs, exp, term) in enumerate(BLOCKS):
-        c.rounded_rect(x - 0.55, 2.3, x + 0.55, 3.5, 0.04, color="ink", width=0.9, fill=tint("ink", 0.95))
-        c.text((x, 3.2), obs, pos="center", size="footnotesize")
-        c.segment((x, 2.95), (x, 2.75), color="accent", width=1.1)
-        c.text((x, 2.55), exp, pos="center", size="footnotesize", color="mutedtext")
-        c.text((x, 1.95), term, pos="center", size="footnotesize")
-        if i < len(BLOCKS) - 1:
-            c.text(((x + BLOCKS[i + 1][0]) / 2, 1.95), "+", pos="center", size="footnotesize")
-    c.text((8.3, 1.95), "= 12", pos="center", size="footnotesize")
+    page(c, *SIZE)
+    terms = [(o - e) ** 2 / e for o, e in CELLS]
+    assert abs(sum(terms) - 12) < 1e-9 and chi2_tail(12) < 0.001
 
-    c.text((4.3, 3.8), "each cell: observed over expected", pos="center", size="scriptsize", color="mutedtext")
+    for y, name, color in ((2.92, "observed", "ink"), (2.74, "expected", "muted"), (2.56, "gap", "accent"),
+                           (2.24, r"$\text{gap}^2 / \text{expected}$", "ink")):
+        c.text((0, y), name, pos="right", color=color, gap=0)
+    for k, ((o, e), term) in enumerate(zip(CELLS, terms, strict=True)):
+        x = XS[k]
+        c.rounded_rect(x - 0.27, 2.44, x + 0.27, 3.04, 0.03, width=0.9, fill=tint("ink", 0.95))
+        c.text((x, 2.92), f"{o}")
+        c.text((x, 2.74), f"{e:g}", color="muted")
+        c.text((x, 2.56), f"${o - e:+g}$", color="accent")
+        c.text((x, 2.24), f"{term:g}")
+        if k < 3:
+            c.text((x + 0.4, 2.24), "+")
+    c.text((4.4, 2.24), "= 12")
 
-    # the chi-square curve for one degree of freedom, with its tail shaded past the value 12
-    c.segment((1.0, YB), (8.8, YB), color="mutedtext", width=0.9)
-    c.spline(CURVE, color="ink", width=1.1)
-    c.polygon([(7.2, YB), (7.2, 0.31), (7.6, 0.30), (8.0, 0.29), (8.6, 0.28), (8.6, YB)],
-              color="accent", width=0.0, fill=tint("accent", 0.6))
-    c.text((7.2, YB - 0.02), "12", pos="below", size="scriptsize")
-    c.text((8.0, 0.55), "p below 0.001", pos="center", size="scriptsize", color="mutedtext")
-    c.caption = "four terms add to 12, far out in the tail"
+    f = plot(c, (0, 14), (0, TOP), (0.25, 0.42, 4.4, 1.7), xlabel=r"$\chi^2$", ylabel="how often",
+             xticks=(0, 2, 4, 6, 8, 10, 12, 14))
+    lo, hi = 0.01, 1.0     # the place where the falling curve passes the height TOP
+    for _ in range(60):
+        mid = (lo + hi) / 2
+        lo, hi = (mid, hi) if chi2_pdf(mid) > TOP else (lo, mid)
+    c.region(area(f, chi2_pdf, 12, 14), k=0.4)
+    c.curve(f.fn(chi2_pdf, hi, 14, 400), color="ink")
+    x, y = f(12, 0)
+    c.segment((x, y), (x, y + 0.42), color="accent", width=1.2)
+    c.arrow((x, y + 0.36), (x + 0.5, y + 0.36), color="accent")
+    c.text((x + 0.2, y + 0.55), "p below 0.001", color="accent")

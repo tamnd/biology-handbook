@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-experiments-and-statistics/01-a-fair-question/summary.md
-source_hash: f74e5fd8
+source_hash: 44ada079
 translator: agent:f4-ch01
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 
 @fig:f4-01-summary đặt cả chương lên một bức tranh.
 
-::: figure fig:f4-01-summary {fig=f4-01-summary width=0.7 alt="A single picture of a fair question. In the middle, one pool of alike units splits into two groups. An arrow to the left group is labelled the one thing that differs, and the two groups are marked alike in all else. Below, the two groups lead to a measure, a ruler, and a two-headed arrow between the results is labelled the difference belongs to the one thing. To the side, a small warning marks a tangle, where a second arrow reaches the result from outside, with the note hold it the same or let chance split the groups. A banner across the top reads name the comparison, change one thing, name the measure."}
+::: figure fig:f4-01-summary {fig=f4-01-summary width=0.7 alt="Một bức tranh duy nhất về một câu hỏi công bằng. Ở trên, một khay cây con giống nhau tách thành hai nhóm. Nhóm bên trái được một thìa phân bón và nhóm bên phải được một cái thìa rỗng có một gạch ngang qua, và một nhãn ở giữa ghi đúng một thứ là khác. Hai nhóm được ghi là giống nhau ở mọi thứ khác. Mỗi nhóm có một cái thước bên cạnh để đo chiều cao, và một mũi tên hai đầu giữa hai kết quả được gắn nhãn khác biệt thuộc về đúng một thứ đó. Ở bên cạnh, một dấu cảnh báo nhỏ đánh dấu một sự rối, nơi một mũi tên thứ hai chạm tới kết quả từ bên ngoài, với ghi chú giữ nó như nhau, hoặc để ngẫu nhiên chia nhóm. Một băng chữ ngang trên cùng ghi gọi tên phép so sánh, đổi một thứ, gọi tên phép đo."}
 Cả chương trong một bức tranh. Che các nhãn và nói, với chỗ chia, điều gì làm phép thử công bằng; với mũi tên bên cạnh, một mối rối là gì và hai cách cắt nó; và với cái thước, vì sao phép đo đến trước phép thử.
 :::
 

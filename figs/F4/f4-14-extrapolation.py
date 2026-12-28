@@ -22,10 +22,10 @@ D0, D1 = 14, 22         # the range of the data
 def extrapolation(c):
     c.axes(XLO, XHI, YLO, YHI, xlabel=r"\text{temperature / }^\circ\text{C}", ylabel=r"\text{chirps / 15 s}",
            xticks=(0, 10, 20, 30), yticks=(0, 20, 40, 60), origin=(XLO, YLO))
-    c.region([(D0, YLO), (D1, YLO), (D1, YHI), (D0, YHI)], color="ink", k=0.95)
+    c.region([(D0, YLO + 0.4), (D1, YLO + 0.4), (D1, YHI), (D0, YHI)], color="ink", k=0.93)      # clear of the axis
     c.segment((XLO, 0), (XHI, 0), color="mutedtext", width=0.7, dash="dashed")
     c.segment((XLO, line(XLO)), (D0, line(D0)), color="accent", width=1.1, dash="dashed")
     c.segment((D0, line(D0)), (D1, line(D1)), color="accent", width=1.4)
     c.segment((D1, line(D1)), (XHI, line(XHI)), color="accent", width=1.1, dash="dashed")
     scatter(c, TEMP, CHIRP)
-    c.text((18, YLO + 2), "data", pos="above", size="scriptsize", color="mutedtext")
+    c.text((18, YHI - 8), "data", pos="above", size="scriptsize", color="mutedtext")

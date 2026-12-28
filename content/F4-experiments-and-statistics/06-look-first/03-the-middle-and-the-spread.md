@@ -18,7 +18,7 @@ The spread is the width of the data, and the plainest honest measure of it comes
 The lower quartile is the median of the lower half of the data, and the upper quartile is the median of the upper half. When the count is odd, leave the median itself out of both halves. A quarter of the data lie below the lower quartile, a quarter above the upper quartile, and the middle half lie between the two.
 :::
 
-Take the nine measurements 2, 5, 6, 7, 8, 9, 10, 12, 14, already in order. The median is the fifth value, 8. The lower half is 2, 5, 6, 7, and its median is the mean of 6 and 7, which is 6.5, so the lower quartile is near 5.5 once you count the way the box plot does. The upper half is 9, 10, 12, 14, and its median is the mean of 10 and 12, which is 11, the upper quartile. The smallest and largest round out a five-number summary.
+Take the nine measurements 2, 5, 6, 7, 8, 9, 10, 12, 14, already in order. The median is the fifth value, 8. The lower half is 2, 5, 6, 7, and its median is the mean of 5 and 6, which is 5.5, the lower quartile. The upper half is 9, 10, 12, 14, and its median is the mean of 10 and 12, which is 11, the upper quartile. The smallest and largest round out a five-number summary.
 
 ::: definition def:f4-06-five-number-summary (Five-number summary)
 The five-number summary of a set of numbers is the smallest value, the lower quartile, the median, the upper quartile and the largest value. These five numbers give the middle, the spread of the middle half, and the full reach of the data. The distance from the lower quartile to the upper quartile is the range of the middle half, often called the interquartile range, and it is a measure of spread that a single far value cannot inflate.

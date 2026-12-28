@@ -1,12 +1,12 @@
 ---
 title: So sánh
 source: content/F4-experiments-and-statistics/02-compare/index.md
-source_hash: 7487499d
+source_hash: c100eefd
 translator: agent:f4-ch02
 reviewed_by: ""
 ---
 
-::: figure fig:f4-02-opening-plate {fig=f4-02-opening-plate width=1 alt="Một tấm bảng theo lối nhật kí tàu cũ. Ngang trên cùng, boong một con tàu buồm với mười hai giường vẽ thành một hàng, tất cả dưới một mái để cho thấy một chỗ và một khẩu phần. Phía dưới, sáu cái cốc thành một hàng, mỗi cái cho một cặp thủy thủ, mỗi cái ghi nhãn cách chữa mỗi ngày của nó: rượu táo, tinh vitriol, giấm, nước biển, một thứ bột gia vị, và hai quả cam cùng một quả chanh. Năm cái cốc vẽ trơn. Cái thứ sáu, cốc cam chanh, vẽ có trái cây và được đóng khung, và một mũi tên từ nó chỉ tới hai người đứng ghi nhãn hồi phục, trong khi mười người kia vẫn nằm trên giường ghi nhãn ít thay đổi. Một băng chữ ghi mười hai người giống nhau, một khẩu phần, sáu cách chữa, cạnh nhau. Tấm bảng cho thấy rằng vì mọi thứ trừ cách chữa được giữ như nhau, sự hồi phục của cặp cam chanh có thể quy cho trái cây."}
+::: figure fig:f4-02-opening-plate {fig=f4-02-opening-plate width=1 alt="Một tấm bảng theo lối nhật kí tàu cũ. Ngang trên cùng, thân một con tàu với mười hai người nằm trên một hàng giường, tất cả trong một thân tàu để cho thấy một chỗ và một khẩu phần. Phía dưới, sáu cái cốc thành một hàng, mỗi cái cho một cặp thủy thủ, mỗi cái ghi nhãn cách chữa mỗi ngày của nó: rượu táo, cồn vitriol, giấm, nước biển, một thứ bột nhão gia vị, và hai quả cam cùng một quả chanh. Năm cái cốc vẽ trơn. Cái thứ sáu, cốc cam chanh, vẽ có trái cây và được đóng khung, và một mũi tên từ nó chỉ tới hai người đứng ghi nhãn hồi phục, trong khi mười người kia vẫn nằm trên giường ghi nhãn ít thay đổi, và cặp rượu táo khá hơn một chút. Một băng chữ ghi mười hai người giống nhau, một khẩu phần, sáu cách chữa, cạnh nhau. Tấm bảng cho thấy rằng vì mọi thứ trừ cách chữa được giữ như nhau, sự hồi phục của cặp cam chanh có thể quy cho trái cây."}
 Thử nghiệm của Lind năm 1747, vẽ thành một tấm bảng. Mười hai thủy thủ bị hoại huyết giống nhau chung một chỗ và một khẩu phần, và sáu cặp mỗi cặp uống một cách chữa khác nhau cùng một lúc. Chỉ cặp cam chanh hồi phục. Vì mọi thứ khác được giữ như nhau, sự hồi phục thuộc về trái cây. Chương này nói về việc dựng phép so sánh cho phép bạn nói được điều đó.
 :::
 

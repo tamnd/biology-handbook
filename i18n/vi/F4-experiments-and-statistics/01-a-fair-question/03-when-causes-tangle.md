@@ -1,7 +1,7 @@
 ---
 title: Khi các nguyên nhân rối vào nhau
 source: content/F4-experiments-and-statistics/01-a-fair-question/03-when-causes-tangle.md
-source_hash: 64e59843
+source_hash: 1cd23310
 translator: agent:f4-ch01
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Hãy nhìn lại các con nòng nọc ấm, nhưng làm vụng. Bạn đặt m�
 
 @fig:f4-01-tangled-cause vẽ sự rối. Bạn muốn một mũi tên sạch từ sự ấm đến sự lớn. Thay vào đó một thứ thứ ba, vị trí, lái cả sự ấm lẫn ánh sáng, và ánh sáng có mũi tên riêng của nó đến sự lớn. Sự lớn bạn đo được có thể chảy xuống theo lối nào cũng được. Một nguyên nhân đi theo cùng nguyên nhân bạn định nghiên cứu, và có thể tự nó giải thích kết quả, là một yếu tố gây nhiễu, và các tập về sau nghiên cứu nó kĩ [[confounder>|yếu tố gây nhiễu]].
 
-::: figure fig:f4-01-tangled-cause {fig=f4-01-tangled-cause width=0.8 alt="Một sơ đồ của các nguyên nhân rối. Bên trái một ô ghi sự ấm và bên phải một ô ghi sự lớn, với một mũi tên đứt nét từ sự ấm đến sự lớn đánh dấu liên hệ bạn muốn đo. Phía trên chúng một ô thứ ba ghi vị trí, bệ cửa sổ hay cái tủ. Hai mũi tên liền chạy xuống từ vị trí, một đến sự ấm và một đến một ô thứ tư ghi ánh sáng, và một mũi tên liền chạy từ ánh sáng đến sự lớn. Vì vị trí đặt cả sự ấm lẫn ánh sáng, sự ấm và ánh sáng đổi cùng nhau, và sự lớn có thể chảy xuống theo lối nào cũng được. Một chú thích ghi sự ấm và ánh sáng bị rối vào nhau, nên phép thử không thể phân biệt chúng."}
+::: figure fig:f4-01-tangled-cause {fig=f4-01-tangled-cause width=0.8 alt="Một sơ đồ của các nguyên nhân rối. Bên trái một ô ghi sự ấm, bên phải một ô ghi ánh sáng, và ở dưới cùng một ô ghi sự lớn. Một mũi tên đứt nét từ sự ấm đến sự lớn được đánh dấu là liên hệ bạn muốn đo. Ở trên cùng một ô thứ tư ghi vị trí, bệ cửa sổ hay cái tủ. Hai mũi tên liền chạy xuống từ vị trí, một đến sự ấm và một đến ánh sáng, và một mũi tên liền chạy từ ánh sáng đến sự lớn. Vì vị trí đặt cả sự ấm lẫn ánh sáng, sự ấm và ánh sáng đổi cùng nhau, và sự lớn có thể chảy theo một trong hai lối. Một ghi chú ở giữa ghi sự ấm và ánh sáng bị rối vào nhau, nên phép thử không thể phân biệt chúng."}
 Vì sao phép thử trên bệ cửa sổ thất bại. Bạn muốn mũi tên đứt nét từ sự ấm đến sự lớn. Nhưng vị trí đặt cả sự ấm lẫn ánh sáng cùng một lúc, nên hai thứ đổi cùng nhau, và sự lớn bạn đo được có thể đến từ bên nào cũng được. Các nguyên nhân bị rối vào nhau.
 :::
 

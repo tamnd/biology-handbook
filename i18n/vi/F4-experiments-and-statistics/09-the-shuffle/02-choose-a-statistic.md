@@ -1,7 +1,7 @@
 ---
 title: Chọn một thống kê
 source: content/F4-experiments-and-statistics/09-the-shuffle/02-choose-a-statistic.md
-source_hash: ad4411b2
+source_hash: 5a0bf094
 translator: agent:f4-ch09
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một thống kê kiểm định là một con số duy nhất tính từ dữ l
 
 Câu hỏi là liệu các rễ xử lí có dài hơn các rễ đối chứng hay không. Con số mộc mạc nhất cho điều đó là hiệu hai trung bình nhóm: trung bình xử lí trừ đi trung bình đối chứng. Nó ở trong đơn vị của phép đo, milimét ở đây, nên bạn có thể đọc nó như một chiều dài. Nó dương khi nhóm xử lí dẫn trước và âm khi nhóm đối chứng dẫn. Và nó là con số mà mắt vốn đã với tới khi nhìn @fig:f4-09-the-statistic, nơi hai trung bình nhóm nằm như hai mức và thống kê là khoảng cách giữa chúng.
 
-::: figure fig:f4-09-the-statistic {fig=f4-09-the-statistic width=0.85 alt="Một ô của sáu chiều dài rễ trên một thang từ mười tới hai mươi tám milimét. Ba rễ đối chứng, 11, 14 và 17, là vòng tròn rỗng nằm thấp trên thang; ba rễ xử lí, 20, 23 và 26, là vòng tròn đặc nằm cao trên thang. Một đường ngang ngắn chạy qua nhóm đối chứng ở trung bình mười bốn của nó và một đường khác qua nhóm xử lí ở trung bình hai mươi ba của nó. Một ngoặc bên phải trải qua hai đường trung bình và mang nhãn hiệu hai trung bình, chín milimét. Thống kê là khoảng cách giữa hai mức."}
+::: figure fig:f4-09-the-statistic {fig=f4-09-the-statistic width=0.85 alt="Một ô của sáu chiều dài rễ trên một thang từ mười tới hai mươi tám milimét. Ba rễ đối chứng, 11, 14 và 17, là vòng tròn rỗng nằm thấp trên thang; ba rễ xử lí, 20, 23 và 26, là vòng tròn đặc nằm cao trên thang. Một đường ngang chấm chấm chạy qua nhóm đối chứng ở trung bình mười bốn của nó và một đường khác qua nhóm xử lí ở trung bình hai mươi ba của nó. Một ngoặc bên phải trải qua hai đường trung bình và mang nhãn hiệu, chín milimét. Thống kê là khoảng cách giữa hai mức."}
 Thống kê kiểm định cho dữ liệu đã đo. Trung bình đối chứng nằm ở mười bốn milimét và trung bình xử lí ở hai mươi ba. Hiệu hai trung bình là khoảng cách giữa hai mức, chín milimét, và nhóm xử lí dẫn trước, nên thống kê là dương.
 :::
 

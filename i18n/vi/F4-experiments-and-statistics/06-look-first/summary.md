@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-experiments-and-statistics/06-look-first/summary.md
-source_hash: 474d7762
+source_hash: 18f49e38
 translator: agent:f4-ch06
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 
 @fig:f4-06-summary đặt chương lên một bức tranh.
 
-::: figure fig:f4-06-summary {fig=f4-06-summary width=0.9 alt="Một bức tranh đơn về thói quen nhìn trước. Bên trái một cột trơn với một thanh sai số bị gạch chéo, đánh dấu chưa đủ tự nó. Một mũi tên trỏ sang phải tới cùng dữ liệu vẽ theo hai cách tốt hơn: một cột gồm mọi điểm, và cạnh nó một biểu đồ hộp mà hộp là nửa giữa, đường bên trong là trung vị, và các râu vươn tới các giá trị xa. Một băng ngang trên đỉnh viết nhìn dữ liệu trước mọi phép thử. Một ghi chú bên dưới viết mọi điểm, rồi trung vị và độ trải."}
+::: figure fig:f4-06-summary {fig=f4-06-summary width=0.9 alt="Một bức tranh đơn về thói quen nhìn trước. Bên trái một cột trơn với một thanh sai số bị gạch chéo bằng hai nét, ghi là cột, chưa đủ. Một mũi tên trỏ sang phải tới cùng dữ liệu vẽ theo hai cách tốt hơn: một cột gồm mọi điểm, và cạnh nó một biểu đồ hộp mà hộp ghi là nửa giữa, đường bên trong ghi là trung vị, và các râu vươn tới các giá trị nhỏ nhất và lớn nhất. Một dòng ngang trên đỉnh viết nhìn dữ liệu trước mọi phép thử. Một ghi chú bên dưới viết mọi điểm, rồi trung vị và độ trải."}
 Chương trong một bức tranh. Che các nhãn và nói vì sao cột tự nó chưa đủ, cột gồm các điểm cho thấy gì mà cái cột giấu, và mỗi phần của biểu đồ hộp đại diện cho gì.
 :::
 

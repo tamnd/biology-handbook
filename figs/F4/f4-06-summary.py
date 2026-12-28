@@ -2,44 +2,42 @@
 middle and the spread off a box plot beside it.
 """
 
-from _f4_06 import CODE, box, strip, w  # noqa: F401
+import statistics
+
+from _f4_06 import box, errorbar, quartiles, strip, w
 from bhb.figlib import figure
 
-ALT = ("A single picture of the habit of looking first. On the left a plain bar with an error bar is crossed through,"
-       " marked not enough on its own. An arrow points right to the same data drawn two better ways: a column of"
-       " every point, and beside it a box plot whose box is the middle half, whose inside line is the median, and"
-       " whose whiskers reach the far values. A banner across the top reads look at the data before any test. A note"
-       " below reads every point, then the median and the spread.")
-
 DATA = [3, 4, 5, 6, 7, 7, 8, 9, 10, 13]
-FIVE = (3, 5, 7, 9, 13)
-JIT = [-0.1, 0.1, -0.06, 0.06, 0.0, -0.08, 0.08, -0.05, 0.05, 0.0]
-VLO, VHI, Y0, Y1 = 0, 16, 1.0, 6.2
+JIT = [-0.12, 0.12, -0.08, 0.08, -0.12, 0.12, -0.08, 0.08, -0.05, 0.0]
 
-
-def errbar(c, x, mean, sd):
-    span = Y1 - Y0
-    top = Y0 + span * (mean - VLO) / (VHI - VLO)
-    d = span * sd / (VHI - VLO)
-    c.rounded_rect(x - 0.5, Y0, x + 0.5, top, 0.04, color="mutedtext", width=1.0)
-    c.segment((x, top - d), (x, top + d), color="mutedtext", width=0.9)
+ALT = ("A single picture of the habit of looking first. On the left a plain bar with an error bar is crossed out by"
+       " two strokes, marked bar, not enough. An arrow points right to the same data drawn two better ways: a column"
+       " of every point, and beside it a box plot whose box is marked the middle half, whose inside line is marked"
+       " the median, and whose whiskers reach the smallest and largest values. A line across the top reads look at"
+       " the data before any test. A note below reads every point, then the median and the spread.")
 
 
 @figure("f4-06-summary", size=(w(0.9), 3.2), aspect="auto", alt=ALT)
 def summary(c):
-    c.text((5.0, 7.2), "look at the data before any test", pos="center", size="footnotesize")
+    c.text((4.3, 16.3), "look at the data before any test")
+    for x0, x1 in ((0.2, 2.0), (3.6, 8.4)):                                    # the zero of the common scale
+        c.segment((x0, 0), (x1, 0), color="muted", width=0.8)
 
-    errbar(c, 1.2, 7.0, 2.6)
-    c.segment((0.5, 1.4), (1.9, Y1), color="accent", width=1.2)        # the cross-out
-    c.text((1.2, 0.5), "not enough", pos="center", size="scriptsize", color="mutedtext")
+    # the bar, crossed out
+    errorbar(c, 1.1, statistics.fmean(DATA), statistics.stdev(DATA), half=0.45, color="mutedtext")
+    c.segment((0.35, 0.6), (1.85, 11.2), color="accent", width=1.4)
+    c.segment((0.35, 11.2), (1.85, 0.6), color="accent", width=1.4)
+    c.text((1.1, -0.9), "\\strut bar")
+    c.text((1.1, -2.0), "\\strut not enough", color="accent")
 
-    c.path([(2.4, 3.6), (3.6, 3.6)], color="muted", width=1.1, arrow="->")
+    c.segment((2.35, 6.0), (3.35, 6.0), color="muted", width=1.1, arrow="->")
 
-    strip(c, 4.6, DATA, Y0, Y1, VLO, VHI, JIT, r=1.2)
-    c.text((4.6, 0.5), "every point", pos="center", size="scriptsize", color="mutedtext")
-
-    box(c, 6.6, FIVE, Y0, Y1, VLO, VHI, half=0.45)
-    c.text((6.6, 0.5), "box plot", pos="center", size="scriptsize", color="mutedtext")
-
-    c.text((5.6, 0.0), "every point, then the median and the spread", pos="center", size="scriptsize",
-           color="mutedtext")
+    # the same data, every point and the box plot
+    five = quartiles(DATA)
+    strip(c, 4.2, DATA, JIT, r=2.0)
+    c.text((4.2, -0.9), "\\strut every point")
+    box(c, 6.7, five, half=0.45)
+    c.text((6.7, -0.9), "\\strut box plot")
+    c.text((6.22, five[2]), "median", pos="left", color="mutedtext")
+    c.brace((7.25, five[3]), (7.25, five[1]), "middle half", math=False, color="mutedtext")
+    c.text((5.6, -2.9), "every point, then the median and the spread", color="mutedtext")

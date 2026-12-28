@@ -1,7 +1,7 @@
 ---
 title: Tương quan không phải nhân quả
 source: content/F4-experiments-and-statistics/14-lines/04-correlation-is-not-causation.md
-source_hash: a8f74b1e
+source_hash: 0ef926fd
 translator: agent:f4-ch14
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Một **biến ẩn** là một thứ thứ ba, thường không được đo, c
 
 Một tương quan giữa hai phép đo có thể đến theo hơn một cách, và chỉ một trong các cách đó là nguyên nhân mà bạn bị cám dỗ để đọc ra. Phép đo thứ nhất có thể chi phối phép đo thứ hai. Phép đo thứ hai có thể chi phối phép đo thứ nhất. Một biến ẩn có thể chi phối cả hai, như tuổi chi phối bàn chân và việc đọc. Hoặc mối liên hệ có thể là sự may rủi của một mẫu nhỏ, một đám điểm tình cờ bị nghiêng. Biểu đồ phân tán và tương quan không phân biệt được các cách này, vì chúng trông giống nhau trong dữ liệu. @fig:f4-14-lurking vẽ đám điểm bàn chân và việc đọc hai lần: một lần là một đám đi lên duy nhất, và một lần với bọn trẻ được tách theo tuổi thành các chùm riêng, nơi trong mỗi tuổi mối liên hệ biến mất. Sự tách cho thấy tuổi đang làm công việc đó.
 
-::: figure fig:f4-14-lurking {fig=f4-14-lurking width=1 alt="Hai ô, mỗi ô vẽ điểm đọc theo cạnh bên và chiều dài bàn chân dọc theo đáy cho cùng mười hai học sinh được đặt ra. Ô bên trái, một đám, cho thấy các điểm đi lên từ góc dưới bên trái đến góc trên bên phải: bàn chân dài hơn đi với điểm đọc cao hơn. Ô bên phải, tách theo tuổi, cho thấy cùng các điểm đó thành ba chùm riêng, một chùm nhỏ tuổi ở góc dưới bên trái, một chùm ở giữa, và một chùm lớn tuổi hơn ở góc trên bên phải. Qua mỗi chùm có một đoạn ngang ngắn: trong một tuổi, điểm đọc không thay đổi theo chiều dài bàn chân. Sự đi lên chỉ có giữa các chùm, và tuổi tạo ra nó."}
+::: figure fig:f4-14-lurking {fig=f4-14-lurking width=1 alt="Hai ô, mỗi ô vẽ điểm đọc theo cạnh bên và chiều dài bàn chân dọc theo đáy cho cùng mười hai học sinh được đặt ra. Ô bên trái, một đám, cho thấy các điểm đi lên từ góc dưới bên trái đến góc trên bên phải: bàn chân dài hơn đi với điểm đọc cao hơn. Ô bên phải, tách theo tuổi, cho thấy cùng các điểm đó thành ba chùm riêng, một chùm nhỏ tuổi ở góc dưới bên trái, một chùm ở giữa, và một chùm lớn tuổi hơn ở góc trên bên phải. Các chùm được ghi nhỏ tuổi nhất, tuổi giữa và lớn tuổi nhất. Qua mỗi chùm có một đoạn ngang ngắn: trong một tuổi, điểm đọc không thay đổi theo chiều dài bàn chân. Sự đi lên chỉ có giữa các chùm, và tuổi tạo ra nó."}
 Cùng mười hai đứa trẻ được đặt ra, vẽ hai lần. Bên trái đám điểm đi lên và tương quan là 0,97. Bên phải bọn trẻ được tách theo tuổi, và trong mỗi tuổi đường thẳng nằm ngang và tương quan bằng không.
 :::
 

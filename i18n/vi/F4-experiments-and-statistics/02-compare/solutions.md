@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-experiments-and-statistics/02-compare/solutions.md
-source_hash: 6b29356a
+source_hash: aa931cc7
 translator: agent:f4-ch02
 reviewed_by: ""
 ---
@@ -89,11 +89,11 @@ Một phép thử trước-và-sau theo một nhóm từ một phép đo trướ
 :::
 
 ::: answer exr:f4-02-lind-read
-1. Cặp cam chanh hồi phục; cặp nước biển tệ hơn. 2. Cả mười hai người chung một chế độ ăn nền, một chỗ trên tàu, và một quãng thời gian. 3. Với hai người mỗi thứ chữa, cặp cam chanh có thể hồi phục nhờ may rủi chứ không phải trái cây, và mối lo này được đương đầu từ Chương 7 trở đi, nơi độ tản và vai trò của cỡ mẫu là chủ đề.
+1. Cặp cam chanh hồi phục; cặp rượu táo khá thứ nhì. 2. Cả mười hai người chung một chế độ ăn nền, một chỗ trên tàu, và một quãng thời gian. 3. Với hai người mỗi thứ chữa, cặp cam chanh có thể hồi phục nhờ may rủi chứ không phải trái cây, và mối lo này được đương đầu từ Chương 7 trở đi, nơi độ tản và vai trò của cỡ mẫu là chủ đề.
 :::
 
 ::: solution exr:f4-02-lind-read
-1. Bảng cho thấy cặp cam chanh hồi phục, một người đủ sức làm việc, trong khi cặp nước biển tệ hơn và ba cặp kia cho thấy ít thay đổi. 2. Vì cả mười hai người ăn cùng một chế độ ăn nền ở cùng một chỗ qua cùng những ngày, đối chứng giữ chế độ ăn, chỗ và thời gian như nhau, nên không cái nào trong số này đi kèm cùng cam chanh. 3. Hai người là quá ít để loại trừ may rủi, vì một cặp có thể lành nhờ tình cờ; các chương từ Chương 7 trở đi đo độ tản của sinh vật và bạn cần bao nhiêu để chắc, đó là công cụ mà thử nghiệm nhỏ của Lind thiếu.
+1. Bảng cho thấy cặp cam chanh hồi phục, một người đủ sức làm việc, trong khi cặp rượu táo khá hơn một chút và bốn cặp kia ít thay đổi. 2. Vì cả mười hai người ăn cùng một chế độ ăn nền ở cùng một chỗ qua cùng những ngày, đối chứng giữ chế độ ăn, chỗ và thời gian như nhau, nên không cái nào trong số này đi kèm cùng cam chanh. 3. Hai người là quá ít để loại trừ may rủi, vì một cặp có thể lành nhờ tình cờ; các chương từ Chương 7 trở đi đo độ tản của sinh vật và bạn cần bao nhiêu để chắc, đó là công cụ mà thử nghiệm nhỏ của Lind thiếu.
 :::
 
 ::: answer exr:f4-02-placebo-design

@@ -1,7 +1,11 @@
 # F4, Chapter 8, fig:summary. The chapter on one plate.
-"spread of the singles": "độ tản của các cá thể"
-"standard deviation": "độ lệch chuẩn"
-"spread of the sample means": "độ tản của các trung bình mẫu"
-"standard error": "sai số chuẩn"
-"the confidence interval": "khoảng tin cậy"
-"estimate $\\pm\\ t\\,\\mathrm{SE}$": "ước lượng $\\pm\\ t\\,\\mathrm{SE}$"
+"standard deviation $s$:": "độ lệch chuẩn $s$:"
+"the spread of the data,": "độ tản của dữ liệu,"
+"does not shrink with sample size": "không nhỏ lại theo cỡ mẫu"
+'standard error $\mathrm{SE} = s/\sqrt{n}$:': 'sai số chuẩn $\mathrm{SE} = s/\sqrt{n}$:'
+"the spread of the mean,": "độ tản của trung bình,"
+"shrinks as the sample grows": "nhỏ lại khi mẫu lớn lên"
+"confidence interval:": "khoảng tin cậy:"
+'mean $\pm$ about two standard errors': 'trung bình $\pm$ khoảng hai sai số chuẩn'
+"95 in 100 catch the mean": "95 trong 100 bắt được trung bình"
+"name every error bar": "đặt tên cho mọi thanh sai số"

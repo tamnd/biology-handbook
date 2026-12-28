@@ -3,57 +3,49 @@
 use it, to blocking and blind measurement.
 """
 
-from _f4_03 import CODE, coin, eye, w  # noqa: F401
+from _f4_fair import MAP_HEIGHT, coin, eye, path_of_chapter, say, seedling, w
 from bhb.figlib import figure, tint
 
+ALT = ("A path with five stops, left to right, each with a number and a small icon. One, the unseen difference, two"
+       " seedlings of slightly different height with a question mark. Two, let chance decide, a coin. Three, how to"
+       " randomise, a short list of numbers. Four, grouping into blocks, a grid of four small boxes. Five, blind"
+       " measurement, an eye with a bar across it. The first stop shows the differences you cannot name, the next two"
+       " bring in chance, and the last two add the tools that work with chance.")
 
-def two_seedlings_q(c, x, y):
-    for dx, h in ((-0.12, 0.22), (0.12, 0.14)):
-        c.segment((x + dx, y - 0.16), (x + dx, y - 0.16 + h), width=0.9)
-        c.circle((x + dx, y - 0.16 + h + 0.03), 0.05, width=0.8)
-    c.text((x + 0.26, y + 0.12), "?", pos="center", size="scriptsize", color="mutedtext")
-
-
-def coin_icon(c, x, y):
-    coin(c, x, y, r=0.2, face="")
-
-
-def number_list(c, x, y):
-    for k in range(3):
-        c.segment((x - 0.18, y + 0.14 - 0.14 * k), (x + 0.18, y + 0.14 - 0.14 * k), width=0.8)
+def unlike_seedlings(c, x, y):
+    c.segment((x - 1.7, y - 1.6), (x + 1.7, y - 1.6), color="muted", width=0.9)
+    seedling(c, x - 0.95, y - 1.6, 2.2, reach=0.85)
+    seedling(c, x + 0.95, y - 1.6, 3.1, reach=0.85)
+    say(c, x - 0.85, y + 1.5, "?", color="accent")
 
 
-def block_grid(c, x, y):
-    for dx in (-0.12, 0.12):
-        for dy in (-0.12, 0.12):
-            c.rounded_rect(x + dx - 0.09, y + dy - 0.09, x + dx + 0.09, y + dy + 0.09, 0.02, width=0.8)
+def one_coin(c, x, y):
+    coin(c, x, y, r=1.6, face="H")
 
 
-def eye_icon(c, x, y):
-    eye(c, x, y, r=0.2, barred=True)
+def list_of_numbers(c, x, y):
+    for k, number in enumerate(("0.72", "0.14", "0.58")):
+        say(c, x, y + 1.35 * (1 - k), number)
 
 
-STOPS = [
-    (1.0, two_seedlings_q, "1", ["The unseen", "difference"]),
-    (3.0, coin_icon, "2", ["Let chance", "decide"]),
-    (5.0, number_list, "3", ["How to", "randomise"]),
-    (7.0, block_grid, "4", ["Grouping", "into blocks"]),
-    (9.0, eye_icon, "5", ["Blind", "measurement"]),
-]
+def four_boxes(c, x, y):
+    for dx in (-0.8, 0.8):
+        for dy in (-0.8, 0.8):
+            c.rounded_rect(x + dx - 0.65, y + dy - 0.65, x + dx + 0.65, y + dy + 0.65, 0.12, width=0.9,
+                           fill=tint("accent", 0.6) if dx * dy < 0 else "white")
 
 
-@figure("f4-03-chapter-map", size=(w(0.9), 2.1), aspect="auto",
-        alt="A path with five stops, left to right, each with a number and a small icon. One, the unseen difference,"
-            " two seedlings of slightly different height with a question mark. Two, let chance decide, a coin. Three,"
-            " how to randomise, a short list of numbers. Four, grouping into blocks, a grid of four small boxes."
-            " Five, blind measurement, an eye with a bar across it. The first stop shows the differences you cannot"
-            " name, the next two bring in chance, and the last two add the tools that work with chance.")
+def barred_eye(c, x, y):
+    eye(c, x, y, half=1.8)
+    c.segment((x - 1.5, y - 1.5), (x + 1.5, y + 1.5), color="accent", width=1.3)
+
+
+@figure("f4-03-chapter-map", size=(w(0.9), MAP_HEIGHT), aspect="equal", alt=ALT)
 def chapter_map(c):
-    c.path([(0.4, 0), (9.6, 0)], color="muted", width=1.2, arrow="->")
-    for x, icon, num, title in STOPS:
-        c.point((x, 0), color="ink", r=2.2)
-        c.circle((x, 0.95), 0.33, color="muted", width=0.8, fill=tint("ink", 0.95))
-        icon(c, x, 0.95)
-        c.text((x, 0.4), num, pos="above", size="footnotesize", color="mutedtext")
-        for k, line in enumerate(title):
-            c.text((x, -0.42 - 0.42 * k), line, pos="below", size="footnotesize")
+    path_of_chapter(c, w(0.9), [
+        (unlike_seedlings, "The unseen", "difference"),
+        (one_coin, "Let chance", "decide"),
+        (list_of_numbers, "How to", "randomise"),
+        (four_boxes, "Grouping", "into blocks"),
+        (barred_eye, "Blind", "measurement"),
+    ])

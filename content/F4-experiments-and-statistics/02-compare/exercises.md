@@ -47,7 +47,7 @@ A laboratory reports that a plant extract did not kill bacteria on a dish, and c
 ::: exercise exr:f4-02-lind-read {level=2 kind=data}
 Use the table of Lind's trial in @fig:f4-02-lind-table.
 
-1. Which pair recovered, and which pair grew worse?
+1. Which pair recovered, and which pair did next best?
 2. The ten men not on citrus served as a control for the two on citrus. Name one thing all twelve shared that this control held the same.
 3. Each cure rested on two men. Say why this makes it hard to be sure the citrus pair did not recover by luck, and name the later chapter that meets this worry.
 :::

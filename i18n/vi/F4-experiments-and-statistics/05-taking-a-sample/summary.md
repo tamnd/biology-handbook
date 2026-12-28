@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-experiments-and-statistics/05-taking-a-sample/summary.md
-source_hash: 98423055
+source_hash: da962978
 translator: agent:f4-ch05
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 
 @fig:f4-05-summary đặt chương lên một bức tranh.
 
-::: figure fig:f4-05-summary {fig=f4-05-summary width=0.7 alt="Một bức tranh đơn về việc lấy mẫu công bằng. Bên trái một hình lớn ghi quần thể giữ nhiều thành viên nhỏ. Một cái phễu ghi rút ngẫu nhiên, với một con xúc xắc trên nó, đưa một nắm vào một hộp nhỏ ghi mẫu, và một mũi tên từ mẫu chỉ tới một giá trị ghi ước lượng gần một giá trị thật bên trong quần thể, hai cái gần nhau. Phía dưới, một cái phễu thứ hai ghi rút lệch, với một bàn tay trên nó thay cho con xúc xắc, đưa các thành viên chỉ từ một góc tô đậm của quần thể vào một mẫu thứ hai, mà ước lượng của nó nằm xa hẳn giá trị thật. Một dải ngang trên đỉnh ghi mọi thành viên một cơ hội đã biết, chỉ cơ hội mới chọn. Một ghi chú dưới cái rút lệch ghi một mẫu lệch lớn hơn không dời ước lượng về lại."}
+::: figure fig:f4-05-summary {fig=f4-05-summary width=1 alt="Một bức tranh đơn về việc lấy mẫu công bằng. Một dòng ngang trên đỉnh ghi mỗi thành viên một cơ hội đã biết, chỉ ngẫu nhiên mới chọn. Bên trái một hộp lớn ghi quần thể giữ nhiều thành viên nhỏ. Một cái phễu ghi rút ngẫu nhiên, với một con xúc xắc trong nó, đưa các thành viên từ khắp quần thể vào một hộp nhỏ ghi mẫu, và một mũi tên từ mẫu chỉ tới một chấm ghi ước lượng, gần một đường nét đứt ghi giá trị thật. Phía dưới, một cái phễu thứ hai ghi rút lệch, bằng tay, với một bàn tay trong nó thay cho con xúc xắc, đưa các thành viên chỉ từ một góc tô bóng của quần thể vào một mẫu thứ hai, mà ước lượng của nó nằm xa đường của giá trị thật. Một mũi tên hai đầu ghi thiên lệch trải qua khoảng cách giữa chúng. Một ghi chú ở chân ghi một mẫu lệch lớn hơn không dời ước lượng về lại."}
 Chương trong một bức tranh. Hãy che các nhãn và nói, với cái phễu trên, điều gì làm một lần rút công bằng và vì sao ước lượng của nó nằm gần sự thật; với cái phễu dưới, thiên lệch là gì và vì sao một mẫu lệch lớn hơn không sửa được nó.
 :::
 

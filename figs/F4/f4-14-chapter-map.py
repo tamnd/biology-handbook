@@ -13,38 +13,48 @@ ALT = ("A path with five stops, left to right, each with a number and a small ic
        " two measure the line, and the last two warn against over-reading it.")
 
 
+S = 1.6          # the icons are drawn in a circle of radius 0.33, then made this much larger
+
+
+def at(x, y, pts):
+    return [(x + S * dx, y + S * dy) for dx, dy in pts]
+
+
 def cloud_icon(c, x, y):
-    for dx, dy in [(-0.22, -0.14), (-0.08, -0.04), (0.04, 0.02), (0.14, 0.1), (0.24, 0.16)]:
-        c.point((x + dx, y + dy), r=1.0)
+    for p in at(x, y, [(-0.2, -0.15), (-0.11, -0.03), (-0.01, -0.05), (0.09, 0.09), (0.2, 0.14)]):
+        c.point(p, r=1.2)
 
 
 def numberline_icon(c, x, y):
-    c.segment((x - 0.28, y), (x + 0.28, y), color="muted", width=1.0)
-    for dx, lab in ((-0.28, None), (0.0, None), (0.28, None)):
-        c.segment((x + dx, y - 0.05), (x + dx, y + 0.05), color="ink", width=0.9)
-    c.point((x + 0.12, y), color="accent", r=1.0)
+    c.segment(*at(x, y, [(-0.24, 0), (0.24, 0)]), color="muted", width=1.0)
+    for dx in (-0.24, 0.0, 0.24):
+        c.segment(*at(x, y, [(dx, -0.05), (dx, 0.05)]), color="ink", width=0.9)
+    c.point(at(x, y, [(0.14, 0)])[0], color="accent", r=1.6)
 
 
 def line_icon(c, x, y):
-    pts = [(-0.24, -0.16), (-0.1, -0.02), (0.08, 0.08), (0.22, 0.18)]
-    c.segment((x - 0.28, y - 0.18), (x + 0.28, y + 0.2), color="accent", width=1.0)
-    for dx, dy in pts:
-        c.point((x + dx, y + dy + 0.04), r=0.9)
-        c.segment((x + dx, y + dy + 0.04), (x + dx, y + dy), color="muted", width=0.6)
+    c.segment(*at(x, y, [(-0.25, -0.15), (0.25, 0.15)]), color="accent", width=1.1)
+    for dx, gap in [(-0.17, 0.08), (-0.06, -0.08), (0.06, 0.08), (0.17, -0.08)]:
+        foot, p = at(x, y, [(dx, 0.6 * dx), (dx, 0.6 * dx + gap)])
+        c.segment(foot, p, color="muted", width=0.7)
+        c.point(p, r=1.2)
 
 
 def cause_icon(c, x, y):
-    c.circle((x, y + 0.2), 0.08, color="muted", width=0.8, fill=tint("ink", 0.95))
-    c.point((x - 0.2, y - 0.16), r=1.0)
-    c.point((x + 0.2, y - 0.16), r=1.0)
-    c.arrow((x - 0.04, y + 0.12), (x - 0.18, y - 0.08), color="accent", width=0.8)
-    c.arrow((x + 0.04, y + 0.12), (x + 0.18, y - 0.08), color="accent", width=0.8)
+    c.circle(at(x, y, [(0, 0.17)])[0], 0.07 * S, color="muted", width=0.8, fill="white")
+    for side in (-1, 1):
+        c.point(at(x, y, [(side * 0.17, -0.17)])[0], r=1.2)
+        c.arrow(*at(x, y, [(side * 0.045, 0.09), (side * 0.145, -0.115)]), color="accent", width=0.8)
 
 
 def edge_icon(c, x, y):
-    c.rounded_rect(x - 0.28, y - 0.18, x + 0.1, y + 0.12, 0.05, color="muted", width=0.7)
-    c.segment((x - 0.24, y - 0.12), (x + 0.26, y + 0.18), color="accent", width=1.0, dash="dashed")
-    c.text((x + 0.3, y + 0.14), "?", pos="center", size="scriptsize", color="mutedtext")
+    (x0, y0), (x1, y1) = at(x, y, [(-0.22, -0.18), (0.03, 0.05)])
+    c.rounded_rect(x0, y0, x1, y1, 0.05, color="muted", width=0.7)
+    for p in at(x, y, [(-0.15, -0.06), (-0.07, -0.13), (-0.03, 0.01)]):
+        c.point(p, r=0.9)
+    c.segment(*at(x, y, [(-0.19, -0.15), (0.03, 0.0)]), color="accent", width=1.1)
+    c.segment(*at(x, y, [(0.03, 0.0), (0.16, 0.0886)]), color="accent", width=1.1, dash="densely dashed")
+    c.text(at(x, y, [(0.2, 0.15)])[0], "?", pos="center", color="mutedtext")
 
 
 STOPS = [
@@ -56,13 +66,13 @@ STOPS = [
 ]
 
 
-@figure("f4-14-chapter-map", size=(w(0.9), 2.1), aspect="auto", alt=ALT)
+@figure("f4-14-chapter-map", size=(w(0.9), 2.1), alt=ALT)
 def chapter_map(c):
-    c.path([(0.4, 0), (9.6, 0)], color="muted", width=1.2, arrow="->")
+    c.path([(0.2, 0), (9.8, 0)], color="muted", width=1.2, arrow="->")
     for x, icon, num, title in STOPS:
         c.point((x, 0), color="ink", r=2.2)
-        c.circle((x, 0.95), 0.33, color="muted", width=0.8, fill=tint("ink", 0.95))
-        icon(c, x, 0.95)
-        c.text((x, 0.4), num, pos="above", size="footnotesize", color="mutedtext")
-        for k, l_ in enumerate(title):
-            c.text((x, -0.42 - 0.42 * k), l_, pos="below", size="footnotesize")
+        c.circle((x, 1.12), 0.33 * S, color="muted", width=0.8, fill=tint("ink", 0.95))
+        icon(c, x, 1.12)
+        c.text((x, 0.1), num, pos="above", size="footnotesize", color="mutedtext")
+        for k, words in enumerate(title):
+            c.text((x, -0.12 - 0.34 * k), words, pos="below", size="footnotesize")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.73pt" height="214.46pt" viewBox="0 0 325.73 214.46">
 <!-- figure f4-14-extrapolation from figs/F4/f4-14-extrapolation.py, function extrapolation; fig:f4-14-extrapolation -->
-<metadata id="m3-figure">{"name": "f4-14-extrapolation", "source": "figs/F4/f4-14-extrapolation.py", "function": "extrapolation", "labels": ["fig:f4-14-extrapolation"], "sha256": "29b12f707bc4213caf4cc618500d1aa70e652e9a828caf0192a6d179d6eba1b1", "alt": "A scatter plot of chirps against temperature over a wide range, from zero to thirty-six degrees. The five measured points sit between fourteen and twenty-two degrees, and the fitted line is drawn solid across that stretch. Beyond the points the line is dashed: to the cold side it falls below zero chirps near zero degrees, a count no cricket can make; to the hot side it climbs to about seventy chirps, far past any count in the data. A faint level line marks zero chirps, and the band of the measured range is shaded. The solid part fits the data and the dashed part is the warning."}</metadata>
+<metadata id="m3-figure">{"name": "f4-14-extrapolation", "source": "figs/F4/f4-14-extrapolation.py", "function": "extrapolation", "labels": ["fig:f4-14-extrapolation"], "sha256": "e875f4667c7f0fb9fc2ed067e2aa6310875aa81fe2bdd7ea44d214179e5f7276", "alt": "A scatter plot of chirps against temperature over a wide range, from zero to thirty-six degrees. The five measured points sit between fourteen and twenty-two degrees, and the fitted line is drawn solid across that stretch. Beyond the points the line is dashed: to the cold side it falls below zero chirps near zero degrees, a count no cricket can make; to the hot side it climbs to about seventy chirps, far past any count in the data. A faint level line marks zero chirps, and the band of the measured range is shaded. The solid part fits the data and the dashed part is the warning."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -79,7 +79,7 @@
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.94 L 1.68 0 L 0.82 -0.94 Z M 3.4 0 " transform="matrix(0.997, 0, 0, -0.997, 253.337, 201.254)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 32.29 -200.61 L 32.29 -16.98 " transform="matrix(0.997, 0, 0, -0.997, -6.492, 1.148)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0, -0.997, -0.997, 0, 25.715, 19.636)"/>
-<path fill="#f4f4f4" d="M 114.98 201.25 L 165.99 201.25 L 165.99 16.3 L 114.98 16.3 Z M 114.98 201.25 "/>
+<path fill="#eff0f0" d="M 114.98 200.32 L 165.99 200.32 L 165.99 16.3 L 114.98 16.3 Z M 114.98 200.32 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 32.29 -202.11 L 32.29 -199.11 " transform="matrix(0.997, 0, 0, -0.997, -6.492, 1.148)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 96.21 -202.11 L 96.21 -199.11 " transform="matrix(0.997, 0, 0, -0.997, -6.492, 1.148)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 160.13 -202.11 L 160.13 -199.11 " transform="matrix(0.997, 0, 0, -0.997, -6.492, 1.148)"/>
@@ -172,9 +172,9 @@
 <use xlink:href="#glyph-2-0" x="17.727" y="46.427"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-15" x="132.722" y="192.634"/>
-<use xlink:href="#glyph-0-5" x="137.247" y="192.634"/>
-<use xlink:href="#glyph-0-0" x="141.335" y="192.634"/>
-<use xlink:href="#glyph-0-5" x="144.161" y="192.634"/>
+<use xlink:href="#glyph-0-15" x="132.722" y="30.813"/>
+<use xlink:href="#glyph-0-5" x="137.247" y="30.813"/>
+<use xlink:href="#glyph-0-0" x="141.335" y="30.813"/>
+<use xlink:href="#glyph-0-5" x="144.161" y="30.813"/>
 </g>
 </svg>

@@ -1,7 +1,7 @@
 ---
 title: So với một tỉ lệ kì vọng
 source: content/F4-experiments-and-statistics/12-counts/02-against-an-expected-share.md
-source_hash: e6c3f314
+source_hash: 7e530386
 translator: agent:f4-ch12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Một kiểm định mức độ phù hợp so một tập số đếm quan sát
 
 @fig:f4-12-observed-expected cho thấy phép so sánh mà thống kê thực hiện. Mỗi nhóm cho một cột cho điều đã quan sát và một cột cho điều đã kì vọng, và thống kê cộng các khoảng chênh bình phương giữa các cặp, mỗi cái chia tỉ lệ theo cột kì vọng.
 
-::: figure fig:f4-12-observed-expected {fig=f4-12-observed-expected width=0.9 alt="Một biểu đồ cột ghép cặp cho một phép lai đậu với hai nhóm, tím và trắng. Trong nhóm tím một cột quan sát một trăm mười tám đứng cạnh một cột kì vọng một trăm hai mươi, gần như cùng chiều cao. Trong nhóm trắng một cột quan sát bốn mươi hai đứng cạnh một cột kì vọng bốn mươi, lại gần như cùng chiều cao. Một dấu ngoặc nhỏ đánh dấu mỗi khoảng chênh. Bên dưới, tổng khi bình phương được viết ra là khoảng chênh tím bình phương trên một trăm hai mươi cộng khoảng chênh trắng bình phương trên bốn mươi, cộng về khoảng không phẩy một ba. Một chú thích đọc khoảng chênh nhỏ, khi bình phương nhỏ, các số đếm khớp."}
+::: figure fig:f4-12-observed-expected {fig=f4-12-observed-expected width=0.9 alt="Một biểu đồ cột ghép cặp cho một phép lai đậu với hai nhóm, tím và trắng. Trong nhóm tím một cột quan sát một trăm mười tám đứng cạnh một cột kì vọng một trăm hai mươi, gần như cùng chiều cao. Trong nhóm trắng một cột quan sát bốn mươi hai đứng cạnh một cột kì vọng bốn mươi, lại gần như cùng chiều cao. Bên dưới, tổng khi bình phương được viết ra là khoảng chênh tím bình phương trên một trăm hai mươi cộng khoảng chênh trắng bình phương trên bốn mươi, cộng về khoảng không phẩy một ba."}
 Số đếm quan sát bên cạnh số đếm kì vọng, từng nhóm một. Thống kê khi bình phương bình phương mỗi khoảng chênh, chia cho số đếm kì vọng, rồi cộng. Ở đây cả hai khoảng chênh đều nhỏ, nên thống kê nhỏ và các số đếm khớp với tỉ lệ ba trên một.
 :::
 

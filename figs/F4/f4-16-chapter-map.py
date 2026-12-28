@@ -15,21 +15,21 @@ ALT = ("A path with five stops, left to right, each with a number and a small ic
        " name the faults, and the last two say what to report and how to let others repeat it.")
 
 STOPS = [
-    (1.0, plan_doc, 0.6, "1", ["The plan before", "you look"]),
-    (3.0, fork_icon, 0.9, "2", ["The garden of", "forking paths"]),
-    (5.0, target_icon, 0.6, "3", ["The story told", "as a prediction"]),
-    (7.0, interval_icon, 0.7, "4", ["The effect and", "its interval"]),
-    (9.0, share_icon, 0.7, "5", ["Sharing so", "others can check"]),
+    (1.0, plan_doc, 0.88, "1", ["The plan before", "you look"]),
+    (3.0, fork_icon, 1.35, "2", ["The garden of", "forking paths"]),
+    (5.0, target_icon, 0.95, "3", ["The story told", "as a prediction"]),
+    (7.0, interval_icon, 1.2, "4", ["The effect and", "its interval"]),
+    (9.0, share_icon, 0.85, "5", ["Sharing so", "others can check"]),
 ]
 
 
-@figure("f4-16-chapter-map", size=(w(0.9), 2.2), aspect="auto", alt=ALT)
+@figure("f4-16-chapter-map", size=(w(0.9), 2.1), alt=ALT)
 def chapter_map(c):
-    c.path([(0.4, 0), (9.6, 0)], color="muted", width=1.2, arrow="->")
+    c.path([(0.2, 0), (9.8, 0)], color="muted", width=1.2, arrow="->")
     for x, icon, s, num, title in STOPS:
         c.point((x, 0), color="ink", r=2.2)
-        c.circle((x, 0.98), 0.36, color="muted", width=0.8, fill=tint("ink", 0.95))
-        icon(c, x, 0.98, s)
-        c.text((x, 0.42), num, pos="above", size="footnotesize", color="mutedtext")
+        c.circle((x, 1.12), 0.528, color="muted", width=0.8, fill=tint("ink", 0.95))
+        icon(c, x, 1.12, s)
+        c.text((x, 0.1), num, pos="above", size="footnotesize", color="mutedtext")
         for k, line in enumerate(title):
-            c.text((x, -0.44 - 0.42 * k), line, pos="below", size="footnotesize")
+            c.text((x, -0.12 - 0.34 * k), line, pos="below", size="footnotesize")

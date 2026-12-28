@@ -3,7 +3,7 @@
 the same width while the mark for the mean settles onto the true value. More data steadies the mean, not the spread.
 """
 
-from _f4_07 import CODE, axis, bars, mound, w  # noqa: F401
+from _f4_07 import CODE, axis, bars, w  # noqa: F401
 from bhb.figlib import figure, tint
 
 ALT = ("Three histograms stacked, for samples of ten, a hundred and a thousand birds. All three have about the same"
@@ -12,27 +12,36 @@ ALT = ("Three histograms stacked, for samples of ten, a hundred and a thousand b
        " grows. A single vertical line of the true mean runs down through all three, and a small marker for each"
        " sample mean sits closer to that line as the sample grows, labelled the mean settles on the truth.")
 
-X0, BINW = 1.0, 0.5
-N = 13
-TRUE_X = X0 + (N / 2) * BINW
-
+# birds in each bar of half a standard deviation, for three samples drawn from one normal population (seed 20204)
 ROWS = [
-    (5.0, "ten", [0, 0.4, 0, 0.9, 0.5, 1.3, 0.7, 1.1, 0.4, 0.8, 0.3, 0, 0.2], -0.5),
-    (2.9, "a hundred", mound(N, 1.3), 0.25),
-    (0.8, "a thousand", mound(N, 1.3), 0.05),
+    ("ten", [0, 0, 1, 2, 1, 3, 1, 0, 1, 1, 0, 0, 0]),
+    ("a hundred", [0, 2, 2, 3, 13, 15, 21, 17, 15, 6, 2, 2, 2]),
+    ("a thousand", [2, 6, 33, 70, 121, 178, 186, 181, 114, 66, 28, 13, 2]),
 ]
 
+W, H = w(0.85), 3.15
+N = 13
+X0, BINW = 0.82, 0.185
+TRUE_X = X0 + (N / 2) * BINW
+TALL = 2.5             # inches of height for a share of 1, one scale for the three samples
 
-@figure("f4-07-spread-stays", size=(w(0.85), 3.6), aspect="auto", alt=ALT)
+
+@figure("f4-07-spread-stays", size=(W, H), alt=ALT)
 def spread_stays(c):
-    c.segment((TRUE_X, 0.6), (TRUE_X, 7.4), color="ink", width=1.0, dash="dashed")
-    c.text((TRUE_X, 7.45), "true mean", pos="above", size="scriptsize")
-    for yb, label, heights, moff in ROWS:
-        bars(c, X0, yb, heights, BINW, color="ink", fill=tint("ink", 0.88))
-        axis(c, X0 - 0.1, X0 + N * BINW + 0.1, yb)
-        c.text((X0 - 0.3, yb + 0.9), label, pos="left", size="scriptsize", color="mutedtext")
-        c.point((TRUE_X + moff, yb - 0.25), color="accent", r=2.4)
-    c.text((X0 + N * BINW + 0.2, 6.0), "the spread", pos="right", size="scriptsize")
-    c.text((X0 + N * BINW + 0.2, 5.6), "stays the same", pos="right", size="scriptsize")
-    c.text((X0 + N * BINW + 0.2, 1.6), "the mean settles", pos="right", size="scriptsize", color="accent")
-    c.text((X0 + N * BINW + 0.2, 1.2), "on the truth", pos="right", size="scriptsize", color="accent")
+    c.view(0, W, 0, H)
+    right = X0 + N * BINW
+    bases = (2.08, 1.16, 0.24)
+    for yb, (label, counts) in zip(bases, ROWS):
+        n = sum(counts)
+        bars(c, X0, yb, [TALL * k / n for k in counts], BINW, color="ink", fill=tint("ink", 0.88))
+        axis(c, X0 - 0.05, right + 0.05, yb)
+        c.text((X0 - 0.12, yb + 0.12), label, pos="left", size="footnotesize")
+        mean = sum((k + 0.5) * m for k, m in enumerate(counts)) / n
+        c.point((X0 + mean * BINW, yb - 0.1), color="accent", r=2.6)
+    c.segment((TRUE_X, bases[-1] - 0.2), (TRUE_X, H - 0.24), color="ink", width=1.0, dash="dashed")
+    c.text((TRUE_X, H - 0.13), "true mean", size="footnotesize")
+    x = right + 0.14
+    c.text((x, 2.42), "the spread", pos="right", size="footnotesize")
+    c.text((x, 2.25), "stays the same", pos="right", size="footnotesize")
+    c.text((x, 0.31), "the mean settles", pos="right", size="footnotesize", color="accent")
+    c.text((x, 0.14), "on the truth", pos="right", size="footnotesize", color="accent")

@@ -14,7 +14,7 @@ reviewed_by: ""
 
 @fig:f4-03-summary đặt cả chương lên một bức tranh.
 
-::: figure fig:f4-03-summary {fig=f4-03-summary width=0.95 alt="A single picture of chance as a tool. At the top, one pool of alike units passes through a chance device, drawn as a coin, which splits it into a treatment group and a control group with no pattern. A label reads chance splits, so unseen differences spread evenly. To the left, a stack of blocks shows alike units grouped before the split, with the note block a named nuisance, then randomise within each block. At the bottom, a measurer reads a unit marked with a code number, with the note blind the reading, so a hope cannot colour it. A banner across the top reads chance for what you cannot name, blocks for what you can, blinding for the reading."}
+::: figure fig:f4-03-summary {fig=f4-03-summary width=0.95 alt="Một bức tranh duy nhất về ngẫu nhiên như một công cụ. Ở trên cùng, một nhóm đơn vị giống nhau đi qua một thiết bị ngẫu nhiên, vẽ thành một đồng xu, chia nó thành một nhóm xử lí và một nhóm đối chứng không theo trật tự nào. Một nhãn ghi ngẫu nhiên chia, nên khác biệt không thấy rải đều. Bên trái, một chồng khối cho thấy các đơn vị giống nhau được gom trước khi chia, với ghi chú chia khối một nhiễu có tên, rồi phân ngẫu nhiên trong mỗi khối. Ở dưới cùng, một người đo đọc một đơn vị đánh dấu bằng một số mã, với ghi chú làm mù phép đọc, nên một hi vọng không nhuốm được nó. Một băng chữ ngang trên cùng ghi ngẫu nhiên cho thứ bạn không gọi tên được, khối cho thứ bạn gọi được, làm mù cho phép đọc."}
 Cả chương trong một bức tranh. Che các nhãn và nói, với đồng xu, ngẫu nhiên phòng chống gì; với chồng khối, chia khối giữ gì như nhau và ngẫu nhiên vẫn làm gì; và với đơn vị đánh mã, vì sao phép đọc là mù.
 :::
 

@@ -1,14 +1,14 @@
 ---
 title: Tỉ lệ nền
 source: content/F4-experiments-and-statistics/10-the-p-value/05-the-base-rate.md
-source_hash: f3e82d08
+source_hash: ba3e2e95
 translator: agent:f4-ch10
 reviewed_by: ""
 ---
 
 Một kết quả có ý nghĩa không giống một kết quả đúng, và khoảng cách giữa chúng tùy vào một thứ mà giá trị p không bao giờ thấy: điều bạn đang kiểm tra có thật đến mức nào ngay từ đầu. Đó là tỉ lệ nền. Khi bạn thử nhiều ý tưởng và ít cái trong số đó là thật, một phần đáng ngạc nhiên trong các kết quả có ý nghĩa của bạn là báo động giả, ngay cả với vạch đặt ở 0,05 quen thuộc. Giá trị p cho bạn biết một phép điều trị đã chết sẽ hành xử thế nào; nó không thể cho bạn biết có bao nhiêu phép điều trị bạn đã thử là đã chết ngay từ đầu. Để thấy một kết quả có ý nghĩa có thể sai đến đâu, bạn phải đem tỉ lệ nền ấy vào từ bên ngoài.
 
-Hãy theo một nghìn phép thử trung thực đi qua cái lưới của phần trước. Giả sử rằng, như hay xảy ra trong một màn sàng rộng, chỉ 1 ý tưởng trên 10 là thật, nên 100 trong một nghìn phép điều trị có tác dụng và 900 chẳng làm gì. Đặt vạch ở $\alpha = 0.05$ và cho phép thử một lực bằng 0,8, cao hơn mức nhiều nghiên cứu thật đạt tới.
+Hãy theo một nghìn phép thử trung thực đi qua cái lưới của phần trước. Giả sử rằng, như hay xảy ra trong một màn sàng rộng, chỉ 1 ý tưởng trên 10 là thật, nên 100 trong một nghìn phép điều trị có tác dụng và 900 chẳng làm gì. Đặt vạch ở $\alpha = 0.05$ và cho phép thử một lực bằng 0,8, cao hơn mức nhiều nghiên cứu thật đạt tới. @fig:f4-10-base-rate đếm xem một nghìn kết quả rơi vào đâu.
 
 ::: figure fig:f4-10-base-rate {fig=f4-10-base-rate width=0.9 alt="Một cái cây bắt đầu từ một hộp một nghìn phép điều trị được thử và tách thành hai nhánh. Nhánh trái giữ chín trăm phép điều trị chẳng làm gì; nó tách tiếp thành bốn mươi lăm cái gọi là có ý nghĩa, các báo động giả, và tám trăm năm mươi lăm cái gọi là không có ý nghĩa. Nhánh phải giữ một trăm phép điều trị có tác dụng; nó tách thành tám mươi cái gọi là có ý nghĩa, các phát trúng thật, và hai mươi cái bị bỏ sót. Ở đáy, các kết quả có ý nghĩa tụ lại: tám mươi phát trúng thật và bốn mươi lăm báo động giả, một trăm hai mươi lăm kết quả có ý nghĩa tất cả, trong đó bốn mươi lăm, hơn một phần ba, là sai."}
 Một nghìn phép thử với một tỉ lệ nền 1 thật trên 10, một vạch ở $\alpha = 0.05$, và lực 0,8. 900 phép điều trị đã chết cho $0.05 \times 900 = 45$ báo động giả. 100 cái thật cho $0.8 \times 100 = 80$ phát trúng thật. Vậy 125 kết quả vượt vạch, và 45 trong số đó, hơn một phần ba, là sai.

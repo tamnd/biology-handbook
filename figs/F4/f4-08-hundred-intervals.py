@@ -3,6 +3,9 @@
 population. The vertical line is the true mean. About ninety-five cross it, and about five, marked, miss it.
 """
 
+import random
+from statistics import mean, stdev
+
 from _f4_08 import CODE, tick_cross, w  # noqa: F401
 from bhb.figlib import figure
 
@@ -13,31 +16,43 @@ ALT = ("A column of many short horizontal intervals, one above the other, each a
        " marked with a small cross. A note at the foot reads about five in a hundred miss the true mean, and you"
        " cannot tell from one interval which kind you hold.")
 
-TRUE = 5.0
-HALF = 1.15          # the half-width of each interval, in scale units
+W, H = w(0.85), 3.6
+N = 10                      # units in each sample
+T = 2.262                   # the multiplier t of a 95 percent interval from ten units
+UNIT = 0.62                 # inches for one standard deviation of the population
+PITCH = 0.0288              # inches from one interval to the next
 
-# centre of each interval, as an offset from the true mean; a run of twenty, with two that miss
-CENTRES = [-0.5, 0.3, -0.8, 0.6, 1.9, -0.2, 0.9, -1.0, 0.4, -0.6,
-           0.1, -1.9, 0.7, -0.4, 1.0, -0.3, 0.5, -0.7, 0.2, -0.1]
+
+def intervals(seed=4061):
+    """A hundred 95 percent intervals, (centre, half-width) in standard deviations from the true mean, each from its
+    own normal sample of N units."""
+    rng = random.Random(seed)
+    out = []
+    for _ in range(100):
+        xs = [rng.gauss(0, 1) for _ in range(N)]
+        out.append((mean(xs), T * stdev(xs) / N ** 0.5))
+    return out
 
 
-@figure("f4-08-hundred-intervals", size=(w(0.85), 3.4), aspect="auto", alt=ALT)
+ROWS = intervals()
+assert sum(abs(m) > h for m, h in ROWS) == 5
+
+
+@figure("f4-08-hundred-intervals", size=(W, H), alt=ALT)
 def hundred_intervals(c):
-    top = 6.6
-    step = 0.3
-    c.segment((TRUE, 0.55), (TRUE, top + 0.25), color="mutedtext", width=1.0, dash="dashed")
-    c.text((TRUE, top + 0.25), "true mean", pos="above", size="scriptsize", color="mutedtext")
-
-    for i, d in enumerate(CENTRES):
-        y = top - i * step
-        lo, hi = TRUE + d - HALF, TRUE + d + HALF
-        misses = lo > TRUE or hi < TRUE
-        col = "accent" if misses else "ink"
-        c.segment((lo, y), (hi, y), color=col, width=1.0)
-        c.segment((lo, y - 0.07), (lo, y + 0.07), color=col, width=0.8)
-        c.segment((hi, y - 0.07), (hi, y + 0.07), color=col, width=0.8)
-        c.point((TRUE + d, y), color=col, r=1.5)
+    c.view(0, W, 0, H)
+    cx, top = W / 2, H - 0.3
+    c.text((cx, H - 0.12), "true mean", size="footnotesize")
+    for i, (m, h) in enumerate(ROWS):
+        y = top - i * PITCH
+        misses = abs(m) > h
+        lo, hi = cx + UNIT * (m - h), cx + UNIT * (m + h)
+        c.segment((lo, y), (hi, y), color="accent" if misses else "ink", width=1.5 if misses else 0.7)
         if misses:
-            c.text((hi + 0.15, y), "misses", pos="right", size="scriptsize", color="accent")
-
-    c.text((5.0, 0.1), "about five in a hundred miss the true mean", pos="center", size="scriptsize")
+            # the cross stands clear of the ends of the neighbours
+            near = ROWS[max(0, i - 2):i + 3]
+            x = max(a + b for a, b in near) if m > 0 else min(a - b for a, b in near)
+            tick_cross(c, cx + UNIT * x + (0.1 if m > 0 else -0.1), y, s=0.045)
+    c.segment((cx, top - 99.8 * PITCH), (cx, H - 0.22), color="ink", width=1.1)
+    c.text((cx, 0.29), "about five in a hundred miss the true mean,", size="footnotesize", color="accent")
+    c.text((cx, 0.11), "and you cannot tell from one interval which kind you hold", size="footnotesize")

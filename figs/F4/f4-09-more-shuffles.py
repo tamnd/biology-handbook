@@ -1,35 +1,38 @@
 """F4, Chapter 9, fig:more-shuffles. When the deals are too many to list, sample them at random. The estimate of the p
-value wobbles around the true value, and the wobble shrinks as the square root of the number of shuffles.
+value wobbles around the true value, and the wobble shrinks as the square root of the number of shuffles. The dots are a
+simulation of the test of this chapter: one deal in twenty reaches the result, so the true one-sided p value is 0.05.
 """
 
-from _f4_09 import CODE, w  # noqa: F401
+import numpy as np
+from _f4_09 import CODE, NULL, frame, w  # noqa: F401
 from bhb.figlib import figure
 
 ALT = ("A plot of the estimated p value against the number of shuffles. The horizontal axis steps through one hundred,"
-       " one thousand, ten thousand and one hundred thousand shuffles; the vertical axis is the estimated p value from"
-       " zero to one tenth. A dashed level across the middle marks the true value near 0.05. At one hundred shuffles"
-       " the estimates scatter widely above and below the level; at each larger count the cluster is tighter, and at"
-       " one hundred thousand the points sit almost on the line. More shuffles, less wobble.")
+       " one thousand, ten thousand and one hundred thousand shuffles, each step ten times the last; the vertical axis is"
+       " the estimated p value from zero to one tenth. A dashed level across the middle marks the true value, 0.05. At"
+       " one hundred shuffles eight estimates scatter widely above and below the level; at each larger count the cluster"
+       " is tighter, and at one hundred thousand the points sit almost on the line. A shaded band around the line"
+       " narrows from left to right.")
 
-PTRUE = 0.05
-VLO, VHI, Y0, Y1 = 0.0, 0.1, 0.5, 3.8
-COLS = [(1.2, "100"), (3.0, "1000"), (4.8, "10000"), (6.6, "100000")]
-BASE = [0.95, -0.75, 0.45, -1.0, 0.6, -0.35, 0.15, -0.55]
-AMP = [0.030, 0.0105, 0.0035, 0.0012]
+PTRUE = sum(n for v, n in NULL if v >= 9) / sum(n for _, n in NULL)      # one deal in twenty
+RUNS = 8
 
 
-def ymap(p):
-    return Y0 + (Y1 - Y0) * (p - VLO) / (VHI - VLO)
+def error(shuffles):
+    """The standard error of the estimate of p from this number of shuffles."""
+    return np.sqrt(PTRUE * (1 - PTRUE) / shuffles)
 
 
 @figure("f4-09-more-shuffles", size=(w(0.85), 2.9), aspect="auto", alt=ALT)
 def more_shuffles(c):
-    c.axes(0, 7.4, VLO, VHI, xlabel=r"\text{number of shuffles}", ylabel=r"\text{estimated } p",
-           xticks=(), yticks=(0.0, 0.05, 0.1), yticklabels=("0", "0.05", "0.10"))
-    yt = ymap(PTRUE)
-    c.segment((0.4, yt), (7.2, yt), color="muted", width=1.0, dash="dashed")
-    c.text((7.15, yt), "true p", pos="right", size="scriptsize", color="mutedtext")
-    for (x, label), amp in zip(COLS, AMP):
-        for b in BASE:
-            c.point((x, ymap(PTRUE + amp * b)), r=1.1, color="accent")
-        c.text((x, VLO), label, pos="below", size="scriptsize", color="mutedtext")
+    rng = np.random.default_rng(12)                # a fixed seed: the picture is the same each time
+    frame(c, (1.6, 5.4), (0, 0.1), xname=r"\text{number of shuffles}", yname=r"\text{estimated } p",
+          xticks=(2, 3, 4, 5), xticklabels=("100", "1000", r"10\,000", r"100\,000"), yticks=(0, 0.05, 0.1))
+    t = np.linspace(1.88, 5.12, 80)                     # the logarithm of the number of shuffles
+    half = 2 * error(10 ** t)
+    c.region(np.concatenate([np.c_[t, PTRUE + half], np.c_[t, PTRUE - half][::-1]]), color="muted", k=0.82)
+    c.segment((1.6, PTRUE), (5.4, PTRUE), color="muted", width=1.0, dash="dashed")
+    c.text((5.42, PTRUE), "true p", pos="right", color="mutedtext")
+    for k in (2, 3, 4, 5):
+        for j, p in enumerate(rng.binomial(10 ** k, PTRUE, size=RUNS) / 10 ** k):
+            c.point((k + 0.02 * (j - (RUNS - 1) / 2), p), r=1.5, color="accent")

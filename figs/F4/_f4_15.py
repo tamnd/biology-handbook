@@ -1,12 +1,11 @@
 """Helpers shared by the figures of F4, Chapter 15, "How many"."""
 
 import math
+from functools import lru_cache
 
 CODE = "F4"
 
 TEXT_BLOCK = 5.35          # inches, the width of the text block (docs/figures.md)
-
-ZCRIT = 1.96               # the two-sided five-in-a-hundred cut on the standard normal scale
 
 
 def w(frac: float) -> float:
@@ -27,19 +26,42 @@ def Phi(x):
     return 0.5 * (1.0 + math.erf(x / math.sqrt(2)))
 
 
-def power(n, delta, zcrit=ZCRIT):
-    """The power of a two-sided two-group test at the five-in-a-hundred level, for n units in each group and a
-    standardised effect size delta. The usual normal approximation, Phi(delta*sqrt(n/2) - zcrit)."""
-    lam = delta * math.sqrt(n / 2.0)
-    return Phi(lam - zcrit)
+@lru_cache(maxsize=None)
+def _scale(df):
+    """Weights of s, the standard deviation found over the true one, on a grid: s*s*df is chi-square with df degrees
+    of freedom. For the integral of the t test."""
+    log_c = math.log(2) + df / 2 * math.log(df / 2) - math.lgamma(df / 2)
+    step = 0.005
+    grid = [step * (i + 0.5) for i in range(800)]
+    return [(s, step * math.exp(log_c + (df - 1) * math.log(s) - df * s * s / 2)) for s in grid]
 
 
-def errbar(c, x, mean, half, y0, vlo, scale, color="ink", r=2.0, cap=0.12):
-    """Draw a point at a group mean with a vertical bar of half-width `half` in value units, on a scale that maps a
-    value v up the page to y = y0 + (v - vlo) * scale."""
-    def yof(v):
-        return y0 + (v - vlo) * scale
-    c.segment((x, yof(mean - half)), (x, yof(mean + half)), color=color, width=1.3)
-    c.segment((x - cap, yof(mean - half)), (x + cap, yof(mean - half)), color=color, width=1.3)
-    c.segment((x - cap, yof(mean + half)), (x + cap, yof(mean + half)), color=color, width=1.3)
-    c.point((x, yof(mean)), color=color, r=r)
+def _reject(df, crit, shift):
+    """The chance that a t statistic falls outside -crit to crit when the true gap is shift standard errors."""
+    return sum(p * (Phi(shift - crit * s) + Phi(-shift - crit * s)) for s, p in _scale(df))
+
+
+@lru_cache(maxsize=None)
+def t_crit(df, level=0.05):
+    """The two-sided cut of the t test at the level, by bisection."""
+    lo, hi = 1.0, 20.0
+    for _ in range(40):
+        mid = (lo + hi) / 2
+        lo, hi = (mid, hi) if _reject(df, mid, 0.0) > level else (lo, mid)
+    return (lo + hi) / 2
+
+
+@lru_cache(maxsize=None)
+def power(n, delta):
+    """The power of a two-sided t test of two groups at the five-in-a-hundred level, for n units in each group and
+    an effect size delta: the t statistic is centred on delta*sqrt(n/2)."""
+    df = 2 * n - 2
+    return _reject(df, t_crit(df), delta * math.sqrt(n / 2))
+
+
+def errbar(c, f, x, mean, half, color="ink", cap=0.06):
+    """A mean with a bar of the length half on each side, in the units of the frame f. The cap is in inches."""
+    for end in (mean - half, mean + half):
+        c.segment(f(x, mean), f(x, end), color=color, width=1.3)
+        c.segment(f(x, end) + (-cap, 0), f(x, end) + (cap, 0), color=color, width=1.3)
+    c.point(f(x, mean), color=color, r=2.2)

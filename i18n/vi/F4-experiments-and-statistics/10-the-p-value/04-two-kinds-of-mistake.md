@@ -1,14 +1,14 @@
 ---
 title: Hai kiểu sai lầm
 source: content/F4-experiments-and-statistics/10-the-p-value/04-two-kinds-of-mistake.md
-source_hash: ac97b8a0
+source_hash: c8fbbe6e
 translator: agent:f4-ch10
 reviewed_by: ""
 ---
 
 Một khi bạn quyết định bằng một vạch, bạn có thể sai theo hai cách, và chúng không như nhau. Bạn có thể gây một báo động giả: gọi một kết quả là có ý nghĩa khi phép điều trị chẳng làm gì, nên bạn đuổi theo một hiệu ứng không có ở đó. Hoặc bạn có thể bỏ sót một hiệu ứng thật: gọi một kết quả là không có ý nghĩa khi phép điều trị thật sự có tác dụng, nên bạn bỏ đi một thứ đáng ra đã giúp ích. Một phép thử không thể loại trừ cả hai cùng lúc. Vạch bạn vẽ đánh đổi cái này lấy cái kia, và biết mình đang phòng kiểu sai lầm nào là một nửa của việc dùng một phép thử cho khéo.
 
-Đặt sự thật cạnh quyết định của bạn và hai sai lầm rơi ra khỏi cái lưới. Sự thật là một trong hai trạng thái bạn không thấy được: phép điều trị chẳng làm gì, hay nó làm điều gì đó. Quyết định của bạn là một trong hai lời gọi bạn đưa ra từ giá trị p: có ý nghĩa, hay không có ý nghĩa. Bốn ô theo đó, hai đúng và hai sai.
+Đặt sự thật cạnh quyết định của bạn và hai sai lầm rơi ra khỏi cái lưới. Sự thật là một trong hai trạng thái bạn không thấy được: phép điều trị chẳng làm gì, hay nó làm điều gì đó. Quyết định của bạn là một trong hai lời gọi bạn đưa ra từ giá trị p: có ý nghĩa, hay không có ý nghĩa. Bốn ô theo đó, hai đúng và hai sai. @fig:f4-10-truth-decision gọi tên từng ô.
 
 ::: figure fig:f4-10-truth-decision {fig=f4-10-truth-decision width=0.9 alt="Một bảng hai nhân hai. Hai cột là sự thật không thấy được: không có hiệu ứng thật bên trái, một hiệu ứng thật bên phải. Hai hàng là quyết định của bạn từ giá trị p: gọi là có ý nghĩa ở hàng trên, gọi là không có ý nghĩa ở hàng dưới. Ô trên bên trái, không có hiệu ứng thật nhưng gọi là có ý nghĩa, được tô bóng và mang nhãn sai lầm loại một, một báo động giả. Ô dưới bên phải, một hiệu ứng thật nhưng gọi là không có ý nghĩa, được tô bóng và mang nhãn sai lầm loại hai, một hiệu ứng bị bỏ sót. Ô trên bên phải, một hiệu ứng thật gọi là có ý nghĩa, đọc đúng, một phát trúng. Ô dưới bên trái, không có hiệu ứng gọi là không có ý nghĩa, đọc đúng. Một ghi chú dưới bảng đọc một vạch chặt hơn cắt bớt báo động giả nhưng bỏ sót nhiều hiệu ứng thật hơn."}
 Sự thật đặt cạnh quyết định của bạn. Hai ô tô bóng là hai sai lầm: một báo động giả khi bạn gọi một phép điều trị đã chết là có ý nghĩa, và một hiệu ứng bị bỏ sót khi bạn gọi một phép điều trị còn sống là không có ý nghĩa. Một vạch chặt hơn làm báo động giả hiếm hơn và hiệu ứng bị bỏ sót thường hơn; một vạch lỏng hơn làm điều ngược lại.

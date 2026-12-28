@@ -3,39 +3,50 @@
 standard error as that smaller spread, and the confidence interval drawn from it.
 """
 
-from _f4_08 import CODE, bell, w  # noqa: F401
-from bhb.figlib import figure
+from _f4_08 import CODE, SD, SE, bell, interval, w  # noqa: F401
+from bhb.figlib import figure, tint
 
-ALT = ("Three stacked panels. The top panel shows a wide low bell curve labelled spread of the singles, standard"
-       " deviation. The middle panel shows a narrow tall bell curve on the same baseline labelled spread of the"
-       " sample means, standard error, with the formula standard error equals s over root n. The bottom panel shows"
-       " a short horizontal bar with a centre dot and two end caps, labelled estimate plus or minus t times the"
-       " standard error, the confidence interval.")
+ALT = ("A single picture in three bands. The top band shows a wide curve of single units labelled standard deviation,"
+       " the spread of the data, with a note it does not shrink with sample size. The middle band shows a narrow curve"
+       " of means labelled standard error equals s over root n, with a note it shrinks as the sample grows. The bottom"
+       " band shows a mean with a bracket either side labelled confidence interval, mean plus or minus about two"
+       " standard errors, above a small stack of brackets around a true-mean line with the note 95 in 100 catch the"
+       " mean. A banner across the foot reads name every error bar.")
 
-CX = 5.0
+W, H = w(1.0), 3.55
+UNIT, X0 = 0.4, 1.4          # inches for a centimetre of leaf, and the place of the mean; one scale for all bands
 
 
-@figure("f4-08-summary", size=(w(0.95), 3.5), aspect="auto", panels=3, cols=1, alt=ALT)
-def summary(top, mid, bot):
-    # panel 1: wide spread of singles
-    top.segment((1.2, 0.4), (8.8, 0.4), color="mutedtext", width=0.8)
-    top.curve(bell(CX, amp=1.7, sigma=1.9, base=0.4, x0=1.4, x1=8.6, n=48), color="ink", width=1.2)
-    top.text((CX, 2.5), "spread of the singles", pos="center", size="footnotesize")
-    top.text((CX, 0.1), "standard deviation", pos="center", size="scriptsize", color="mutedtext")
+@figure("f4-08-summary", size=(W, H), alt=ALT)
+def summary(c):
+    c.view(0, W, 0, H)
+    c.segment((X0, 0.42), (X0, H - 0.05), color="mutedtext", width=0.8, dash="dashed")
 
-    # panel 2: narrow spread of means
-    mid.segment((1.2, 0.4), (8.8, 0.4), color="mutedtext", width=0.8)
-    mid.curve(bell(CX, amp=2.6, sigma=0.75, base=0.4, x0=3.0, x1=7.0, n=48), color="accent", width=1.3)
-    mid.text((CX, 3.1), "spread of the sample means", pos="center", size="footnotesize")
-    mid.text((7.3, 1.7), r"$\mathrm{SE}=s/\sqrt{n}$", pos="right", size="scriptsize", color="accent")
-    mid.text((CX, 0.1), "standard error", pos="center", size="scriptsize", color="mutedtext")
+    # the spread of the data and the spread of the mean, on one scale of leaf length
+    y1, y2, y3 = 2.85, 1.9, 1.5
+    for y in (y1, y2):
+        c.segment((0.05, y), (2.75, y), color="mutedtext", width=0.9)
+    c.curve(bell(X0, amp=0.5, sigma=UNIT * SD, base=y1, x0=0.05, x1=2.75, n=120), color="ink", width=1.4)
+    c.curve(bell(X0, amp=0.7, sigma=UNIT * SE, base=y2, x0=X0 - 0.45, x1=X0 + 0.45, n=160), color="accent", width=1.4)
 
-    # panel 3: the interval
-    y = 1.3
-    lo, hi = 3.4, 6.6
-    bot.segment((lo, y), (hi, y), color="ink", width=1.3)
-    bot.segment((lo, y - 0.18), (lo, y + 0.18), color="ink", width=1.0)
-    bot.segment((hi, y - 0.18), (hi, y + 0.18), color="ink", width=1.0)
-    bot.point((CX, y), color="accent", r=2.2)
-    bot.text((CX, y + 0.5), r"estimate $\pm\ t\,\mathrm{SE}$", pos="center", size="footnotesize")
-    bot.text((CX, 0.2), "the confidence interval", pos="center", size="scriptsize", color="mutedtext")
+    # the interval, two standard errors to each side
+    interval(c, X0, y3, UNIT * 2 * SE, cap=0.06, color="ink", width=1.4, r=2.2)
+
+    # twenty intervals round the true mean, one of which misses it: 95 in 100
+    offsets = [-0.4, 0.9, -1.2, 0.3, 1.5, -0.7, 0.1, -1.6, 0.6, 1.1, -0.2, -0.9, 2.6, 0.5, -0.5, 1.3, -1.0, 0.2, 0.8, -0.3]
+    assert sum(abs(d) > 2 for d in offsets) == 1
+    for i, d in enumerate(offsets):
+        x = X0 + UNIT * SE * d
+        interval(c, x, 1.19 - 0.038 * i, UNIT * 2 * SE, cap=0.0, color="accent" if abs(d) > 2 else "ink", width=1.0,
+                 r=0)
+
+    x = 2.95
+    for y, lines, col in ((3.27, ["standard deviation $s$:", "the spread of the data,", "does not shrink with sample size"], "ink"),
+                          (2.4, [r"standard error $\mathrm{SE} = s/\sqrt{n}$:", "the spread of the mean,", "shrinks as the sample grows"],
+                           "accent"),
+                          (1.59, ["confidence interval:", r"mean $\pm$ about two standard errors"], "ink"),
+                          (0.83, ["95 in 100 catch the mean"], "ink")):
+        for j, line in enumerate(lines):
+            c.text((x, y - 0.18 * j), line, pos="right", size="footnotesize", color="mutedtext" if j else col, gap=0)
+    c.rounded_rect(0.05, 0.02, W - 0.05, 0.28, 0.05, color="muted", width=0.9, fill=tint("ink", 0.94))
+    c.text((W / 2, 0.15), "name every error bar", size="footnotesize")

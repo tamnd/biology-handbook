@@ -10,7 +10,7 @@ title: Summary
 
 @fig:f4-08-summary puts the chapter on one picture.
 
-::: figure fig:f4-08-summary {fig=f4-08-summary width=1 alt="A single picture in three bands. The top band shows a wide curve of single units labelled standard deviation, the spread of the data, with a note it does not shrink with sample size. The middle band shows a narrow curve of means labelled standard error equals s over root n, with a note it shrinks as the sample grows. The bottom band shows a mean with a bracket either side labelled confidence interval, mean plus or minus about two standard errors, beside a small row of brackets around a true-mean line with the note 95 in 100 catch the mean. A banner across the foot reads name every error bar."}
+::: figure fig:f4-08-summary {fig=f4-08-summary width=1 alt="A single picture in three bands. The top band shows a wide curve of single units labelled standard deviation, the spread of the data, with a note it does not shrink with sample size. The middle band shows a narrow curve of means labelled standard error equals s over root n, with a note it shrinks as the sample grows. The bottom band shows a mean with a bracket either side labelled confidence interval, mean plus or minus about two standard errors, above a small stack of brackets around a true-mean line with the note 95 in 100 catch the mean. A banner across the foot reads name every error bar."}
 The chapter in one picture. Cover the labels and say, for the top band, what the standard deviation measures and why a larger sample does not shrink it; for the middle, how the standard error is built and why it does shrink; and for the bottom, what the interval is and what the 95 percent promises.
 :::
 

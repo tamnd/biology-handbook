@@ -3,36 +3,44 @@
 tray, so the fed and unfed pots fall in no pattern, and no unseen order across the tray lines up with the food.
 """
 
-from _f4_03 import CODE, coin, mark, smallpot, w  # noqa: F401
+from _f4_fair import coin, frame, pot, say, spoon, w
 from bhb.figlib import figure
 
-ALT = ("A tray of twelve pots of seedlings, all alike, stands on a bench. A hand holds a coin above the tray. Above"
-       " the hand a note reads heads, the pot gets the food, tails, the pot gets none. Six pots already carry a"
-       " small spoon to mark that they were given the food, and six carry a crossed spoon to mark that they were"
-       " not, and the fed and unfed pots sit in no pattern across the tray. A caption to the side reads chance"
-       " decides each pot, so no order in the tray lines up with the food. The point of the picture is that the"
-       " gardener does not choose which pot gets the food, the coin does, and that keeps any unseen difference"
-       " across the tray from riding with the treatment.")
+ALT = ("A tray of twelve pots of seedlings, all alike, stands on a bench. A hand tosses a coin above the tray. Beside"
+       " the hand a note reads heads, the pot gets the food, tails, the pot gets none. Six pots already carry a small"
+       " spoon to mark that they were given the food, and six carry a crossed spoon to mark that they were not, and"
+       " the fed and unfed pots sit in no pattern across the tray. A caption to the side reads chance decides each"
+       " pot, so no order in the tray lines up with the food. The point of the picture is that the gardener does not"
+       " choose which pot gets the food, the coin does, and that keeps any unseen difference across the tray from"
+       " riding with the treatment.")
 
-# which of the twelve pots get the food, in no pattern across the two rows
-FED = {0, 2, 3, 5, 7, 9}
+SIZE = (w(1.0), 3.2)
+FED = {0, 2, 3, 5, 7, 9}               # the pots that the coin gave the food, counted along the two rows
 
 
-@figure("f4-03-opening-plate", size=(w(1.0), 3.0), aspect="equal", alt=ALT)
+def open_hand(c, x, y):
+    """A hand seen from the side with the palm up, which has tossed the coin over (x, y)."""
+    palm = [(x + 8.2, y - 2.6), (x + 5.4, y - 1.9), (x + 3.4, y - 0.4), (x + 2.4, y + 0.5), (x + 1.9, y + 0.2),
+            (x + 2.3, y - 0.9), (x + 0.6, y - 1.2), (x - 1.6, y - 0.9), (x - 3.4, y - 0.4), (x - 4.0, y - 0.8),
+            (x - 3.2, y - 1.6), (x - 0.8, y - 2.5), (x + 1.8, y - 3.1), (x + 4.6, y - 4.2), (x + 8.2, y - 5.2)]
+    c.spline(palm, width=1.1)
+    c.segment((x + 8.2, y - 2.2), (x + 8.2, y - 5.6), width=1.1)
+
+
+@figure("f4-03-opening-plate", size=SIZE, aspect="equal", alt=ALT)
 def opening_plate(c):
-    c.segment((0.3, 0.55), (9.7, 0.55), color="mutedtext", width=1.0)      # the bench
-    xs = [1.1 + 1.5 * k for k in range(6)]
-    rows = [(1.3, range(0, 6)), (3.5, range(6, 12))]
-    for cy, idx in rows:
-        for col, i in enumerate(idx):
-            cx = xs[col]
-            smallpot(c, cx, cy)
-            mark(c, cx + 0.55, cy + 0.2, crossed=(i not in FED))
-    # the coin above the tray
-    coin(c, 8.7, 6.4, r=0.5, face="H")
-    c.segment((8.4, 5.9), (8.0, 5.2), color="ink", width=1.0)              # the tossing hand, a simple stroke
-    c.segment((8.0, 5.2), (7.4, 5.4), color="ink", width=1.0)
-    c.text((5.0, 7.2), "heads, the pot gets the food; tails, the pot gets none",
-           pos="center", size="footnotesize")
-    c.text((5.0, 5.6), "chance decides each pot, so no order in the tray lines up with the food",
-           pos="center", size="footnotesize", color="mutedtext")
+    frame(c, *SIZE)
+    say(c, 0.4, 28.6, "heads, the pot gets the food;", "tails, the pot gets none", pos="right")
+    say(c, 0.4, 23.4, "chance decides each pot, so no order", "in the tray lines up with the food", pos="right",
+        color="muted")
+    coin(c, 42.0, 27.6, r=2.2, face="H")
+    for dx in (-1.2, 0.0, 1.2):
+        c.segment((42.0 + dx, 23.4), (42.0 + dx, 24.8 if dx else 25.0), color="muted", width=0.8)
+    open_hand(c, 42.0, 22.4)
+
+    for row, y in enumerate((10.4, 1.0)):
+        c.segment((0.4, y), (51.2, y), color="muted", width=1.3)
+        for k in range(6):
+            x = 3.0 + 8.4 * k
+            pot(c, x, y, h=3.4, half=1.7)
+            spoon(c, x + 4.0, y + 2.9, food=6 * row + k in FED)

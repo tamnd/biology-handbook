@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-experiments-and-statistics/09-the-shuffle/summary.md
-source_hash: ef77db11
+source_hash: 4a0744a0
 translator: agent:f4-ch09
 reviewed_by: ""
 ---
@@ -14,8 +14,8 @@ reviewed_by: ""
 
 @fig:f4-09-summary đặt cả chương lên một bức tranh.
 
-::: figure fig:f4-09-summary {fig=f4-09-summary width=0.9 alt="Một bức tranh duy nhất về phép thử hoán vị trong bốn bước, trái sang phải, nối bằng các mũi tên. Thứ nhất, sáu chiều dài rễ như một cột điểm gộp. Thứ hai, cùng các điểm với hai thẻ được chia trên chúng, ghi xáo các nhãn. Thứ ba, một ngoặc khoảng cách nhỏ giữa hai trung bình nhóm, ghi cho điểm mỗi lần chia. Thứ tư, một biểu đồ cột của các điểm với cột xa bên phải được tô, ghi đếm cái đuôi, p. Một dải băng ngang đỉnh đọc xáo các nhãn, cho điểm mỗi lần chia, đếm cái đuôi."}
-Cả chương trong một bức tranh. Gộp các phép đo, xáo hai nhãn trên chúng, cho điểm khoảng cách của mỗi lần chia, và các điểm dựng một biểu đồ cột mà cái đuôi được tô là giá trị p. Hãy che các nhãn và nói mỗi bước làm gì và vì sao phần được tô là câu trả lời.
+::: figure fig:f4-09-summary {fig=f4-09-summary width=0.9 alt="Một bức tranh duy nhất về phép thử hoán vị trong bốn bước, trái sang phải, nối bằng các mũi tên. Thứ nhất, sáu chiều dài rễ thành một cột điểm, ghi gộp sáu cái. Thứ hai, cùng các điểm ấy, giờ ba rỗng và ba đặc theo một thứ tự lẫn lộn, ghi chia các nhãn. Thứ ba, các điểm rỗng và các điểm đặc trong hai cột với một vạch ở mỗi trung bình và một mũi tên giữa hai vạch, ghi cho điểm khoảng cách. Thứ tư, một biểu đồ cột của các khoảng cách với cột thấp ở xa bên phải được tô, ghi đếm cái đuôi. Một dải băng ngang đỉnh đọc nếu xử lí chẳng làm gì, các nhãn là của ta để chia. Một ghi chú ở đáy đọc giá trị p một phía là phần của các lần chia đạt tới khoảng cách thật."}
+Cả chương trong một bức tranh. Gộp các phép đo, xáo hai nhãn trên chúng, cho điểm khoảng cách của mỗi lần chia, và các điểm dựng một biểu đồ cột mà cái đuôi được tô là giá trị p một phía. Hãy che các nhãn và nói mỗi bước làm gì và vì sao phần được tô là câu trả lời.
 :::
 
 ## Thuật ngữ mới

@@ -1,3 +1,7 @@
 # F4, Chapter 12, fig:chi-square-idea. The chi-square sum for the drug trial.
-"each cell: observed over expected": "mỗi ô: quan sát trên kì vọng"
-"p below 0.001": "p dưới 0.001"
+"observed": "quan sát"
+"expected": "kì vọng"
+"gap": "khoảng chênh"
+"$\\text{gap}^2 / \\text{expected}$": "$\\text{chênh}^2 / \\text{kì vọng}$"
+"how often": "tần suất"
+"p below 0.001": "p dưới 0,001"

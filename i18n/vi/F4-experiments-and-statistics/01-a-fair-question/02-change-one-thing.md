@@ -1,7 +1,7 @@
 ---
 title: Đổi một thứ
 source: content/F4-experiments-and-statistics/01-a-fair-question/02-change-one-thing.md
-source_hash: fea4f7f6
+source_hash: 4ffec33e
 translator: agent:f4-ch01
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bạn đã có phép so sánh. Giờ bạn phải làm nó công bằng. Quy t�
 
 @fig:f4-01-two-groups cho thấy bản kế hoạch. Hai khay khởi đầu giống nhau. Một khay, nhóm xử lí, được cho phân bón cây. Khay kia, nhóm so sánh, được cho mọi thứ nhóm xử lí được cho trừ phân bón. Ở cuối bạn đo chiều cao của mỗi khay và so sánh. Khác biệt duy nhất đi vào là phân bón, nên khác biệt đi ra thuộc về phân bón.
 
-::: figure fig:f4-01-two-groups {fig=f4-01-two-groups width=0.85 alt="Một sơ đồ của một phép thử công bằng. Ở trên cùng, một nhóm cây con, tất cả giống nhau, được chẻ bằng một chạc đi xuống thành hai nhóm bằng nhau. Nhóm bên trái ghi nhãn xử lí và nhận một thìa phân bón cây, vẽ như một cái thìa nhỏ. Nhóm bên phải ghi nhãn so sánh và nhận mọi thứ nhóm xử lí nhận trừ phân bón, vẽ như cùng cái thìa bị gạch chéo. Dưới mỗi nhóm một hàng chậu bằng nhau cho thấy cùng đất, cùng nước và cùng ánh sáng cho cả hai. Ở dưới cùng một cái thước đo chiều cao cuối cùng của mỗi nhóm, và một mũi tên hai đầu giữa hai chiều cao ghi nhãn khác biệt thuộc về phân bón. Một ghi chú bên lề ghi một thứ khác, mọi thứ khác được giữ như nhau."}
+::: figure fig:f4-01-two-groups {fig=f4-01-two-groups width=0.85 alt="Một sơ đồ của một phép thử công bằng. Ở trên cùng, một nhóm cây con, tất cả giống nhau, được chẻ bằng một chạc đi xuống thành hai nhóm bằng nhau. Nhóm bên trái ghi nhãn xử lí và nhận một thìa phân bón cây, vẽ như một cái thìa nhỏ. Nhóm bên phải ghi nhãn so sánh và nhận mọi thứ nhóm xử lí nhận trừ phân bón, vẽ như cùng cái thìa bị gạch chéo. Dưới mỗi nhóm một khay cây con bằng nhau cho thấy cùng đất, cùng nước và cùng ánh sáng cho cả hai. Ở dưới cùng một cái thước đo chiều cao cuối cùng của mỗi nhóm, và một mũi tên hai đầu giữa hai chiều cao ghi nhãn khác biệt thuộc về phân bón. Một ghi chú bên lề ghi một thứ khác, mọi thứ khác được giữ như nhau."}
 Một phép thử công bằng về phân bón cây. Một nhóm cây con giống nhau được chẻ thành một nhóm xử lí, nhận phân bón, và một nhóm so sánh, nhận mọi thứ khác như nhau. Khác biệt duy nhất đi vào là phân bón, nên khác biệt về chiều cao đi ra thuộc về phân bón.
 :::
 

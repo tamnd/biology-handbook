@@ -1,7 +1,7 @@
 ---
 title: Từ mơ hồ đến sắc
 source: content/F4-experiments-and-statistics/01-a-fair-question/04-from-woolly-to-sharp.md
-source_hash: 36cb1714
+source_hash: 6e95b7ac
 translator: agent:f4-ch01
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một phép so sánh công bằng là một nửa của một câu hỏi công b
 
 @fig:f4-01-from-question-to-test cho thấy lối đi từ một câu hỏi mơ hồ đến một câu hỏi sắc. Bạn khởi đầu với một lời tuyên bố, giúp cây con. Bạn gọi tên phép so sánh, được cho ăn đối với không được cho ăn. Bạn gọi tên phép đo, chiều cao tính bằng xentimét sau hai tuần. Giờ câu hỏi có một dáng mà một thí nghiệm có thể lấp đầy: cây con được cho ăn có đạt chiều cao lớn hơn tính bằng xentimét sau hai tuần so với cây con không được cho ăn trồng bên cạnh không? Mỗi chữ của câu hỏi đó chỉ vào một thứ bạn làm được và một thứ bạn đọc được từ một cái thước.
 
-::: figure fig:f4-01-from-question-to-test {fig=f4-01-from-question-to-test width=0.9 alt="Một dòng chảy ba bước, từ trên xuống dưới, mài sắc một câu hỏi. Ô đầu tiên, ở trên cùng, chứa một lời tuyên bố mơ hồ, phân bón cây có giúp cây con không, với chữ giúp được khoanh tròn vì chưa rõ. Một mũi tên đi xuống ghi nhãn gọi tên phép so sánh dẫn đến ô thứ hai, cây con được cho ăn đối với cây con không được cho ăn trồng bên cạnh. Một mũi tên đi xuống thứ hai ghi nhãn gọi tên phép đo dẫn đến ô thứ ba, ô cuối, chứa câu hỏi sắc, cây con được cho ăn có đạt chiều cao lớn hơn tính bằng xentimét sau hai tuần so với cây con không được cho ăn không. Một ghi chú ngắn bên ô cuối ghi giờ một thí nghiệm trả lời được."}
+::: figure fig:f4-01-from-question-to-test {fig=f4-01-from-question-to-test width=0.9 alt="Một dòng chảy ba bước, từ trên xuống dưới, mài sắc một câu hỏi. Ô đầu tiên, ở trên cùng, chứa một lời tuyên bố mơ hồ, phân bón cây có giúp cây con không, với chữ giúp được khoanh tròn vì chưa rõ. Một mũi tên đi xuống ghi nhãn gọi tên phép so sánh dẫn đến ô thứ hai, cây con được cho ăn đối với cây con không được cho ăn trồng bên cạnh. Một mũi tên đi xuống thứ hai ghi nhãn gọi tên phép đo dẫn đến ô thứ ba, ô cuối, chứa câu hỏi sắc, cây con được cho ăn có đạt chiều cao lớn hơn tính bằng xentimét sau hai tuần so với cây con không được cho ăn không. Một ghi chú ngắn dưới ô cuối ghi giờ một thí nghiệm trả lời được."}
 Mài sắc một câu hỏi. Một lời tuyên bố mơ hồ trở nên thử được trong hai nước: gọi tên phép so sánh, rồi gọi tên một phép đo bạn đọc được từ một dụng cụ. Câu hỏi sắc ở dưới cùng chỉ vào một thứ bạn làm được và một thứ bạn đọc được.
 :::
 

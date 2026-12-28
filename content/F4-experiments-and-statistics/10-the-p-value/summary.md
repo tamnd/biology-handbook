@@ -10,7 +10,7 @@ title: Summary
 
 @fig:f4-10-summary puts the chapter on one picture.
 
-::: figure fig:f4-10-summary {fig=f4-10-summary width=0.9 alt="A single picture of the chapter. At the centre a mound-shaped null distribution with a shaded tail, labelled the p value is the tail share if the treatment does nothing. A vertical line cuts the tail, labelled the line alpha you draw before you look. To one side a small two-by-two grid marks the two mistakes, a false alarm and a missed effect. Below, a short tree splits a box of tests into true hits and false alarms, labelled a rare effect means many significant results are false. A banner across the top reads what the p value is, and is not."}
+::: figure fig:f4-10-summary {fig=f4-10-summary width=0.9 alt="A single picture of the chapter. At the centre a mound-shaped null distribution with both tails shaded, labelled the p value is the tail share if the treatment does nothing. A vertical line cuts off each tail, labelled the line alpha you draw before you look. To one side a small two-by-two grid marks the two mistakes, a false alarm and a missed effect. Below, a short tree splits a box of tests into true hits and false alarms, labelled a rare effect means many significant results are false. A banner across the top reads what the p value is, and is not."}
 The chapter in one picture. Cover the labels and say what the shaded tail is, what the vertical line is and when you draw it, which box of the grid is a false alarm and which a missed effect, and why the tree can end with more false alarms than true hits.
 :::
 

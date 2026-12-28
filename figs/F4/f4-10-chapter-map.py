@@ -3,59 +3,56 @@
 meaning, draw the line of significance, name the two mistakes, and see why a significant result can still be wrong.
 """
 
-from _f4_10 import CODE, w  # noqa: F401
+from _f4_10 import CODE, bell, stop_path, tick_cross, w  # noqa: F401
 from bhb.figlib import figure, tint
 
 
-def mini_mound(c, x, y, shade_tail=False):
-    pts = [(x - 0.26, y - 0.12), (x - 0.13, y - 0.12), (x, y + 0.14), (x + 0.13, y - 0.12), (x + 0.26, y - 0.12)]
-    c.spline([(x - 0.26, y - 0.12), (x - 0.1, y + 0.02), (x, y + 0.14), (x + 0.1, y + 0.02),
-              (x + 0.26, y - 0.12)], width=0.9)
-    c.segment((x - 0.26, y - 0.12), (x + 0.26, y - 0.12), width=0.7, color="mutedtext")
-    if shade_tail:
-        c.polygon([(x + 0.16, y - 0.12), (x + 0.26, y - 0.12), (x + 0.16, y - 0.02)],
-                  width=0.0, fill=tint("accent", 0.6))
-    return pts
+def mini_mound(c, x, y, peak=0.28, shade=False):
+    base = y - 0.13
+    if shade:
+        tail = [p for p in bell(x, peak, 0.095, base=base, x0=x - 0.27, x1=x + 0.27, n=54) if p[0] >= x + 0.115]
+        c.polygon([(tail[0][0], base)] + tail + [(tail[-1][0], base)], color=None, width=0, fill="accent")
+    c.path(bell(x, peak, 0.095, base=base, x0=x - 0.27, x1=x + 0.27, n=54), width=1.0)
+    c.segment((x - 0.28, base), (x + 0.28, base), width=0.8, color="mutedtext")
 
 
 def tail_icon(c, x, y):
-    mini_mound(c, x, y, shade_tail=True)
+    mini_mound(c, x, y, shade=True)
 
 
 def not_icon(c, x, y):
-    mini_mound(c, x, y)
-    c.segment((x - 0.2, y - 0.18), (x + 0.2, y + 0.18), color="accent", width=1.1)
+    mini_mound(c, x, y - 0.06, peak=0.17, shade=True)
+    c.rounded_rect(x - 0.12, y + 0.06, x + 0.12, y + 0.19, 0.02, width=0.8)
+    c.segment((x - 0.08, y + 0.125), (x + 0.08, y + 0.125), color="mutedtext", width=0.8)
+    tick_cross(c, x, y + 0.125, s=0.1)
 
 
 def line_icon(c, x, y):
-    mini_mound(c, x, y, shade_tail=True)
-    c.segment((x + 0.14, y - 0.16), (x + 0.14, y + 0.16), color="ink", width=1.1)
+    mini_mound(c, x, y, shade=True)
+    c.segment((x + 0.115, y - 0.17), (x + 0.115, y + 0.2), color="ink", width=1.3)
 
 
 def grid_icon(c, x, y):
-    c.rounded_rect(x - 0.18, y - 0.18, x + 0.18, y + 0.18, 0.02, width=0.9)
-    c.segment((x, y - 0.18), (x, y + 0.18), width=0.8)
-    c.segment((x - 0.18, y), (x + 0.18, y), width=0.8)
-    c.point((x - 0.09, y + 0.09), r=1.3, color="accent")
-    c.point((x + 0.09, y - 0.09), r=1.3, color="accent")
+    s = 0.19
+    for i, j in ((-1, 0), (0, -1), (-1, -1), (0, 0)):
+        c.rounded_rect(x + i * s, y + j * s, x + (i + 1) * s, y + (j + 1) * s, 0.005, width=0.9,
+                       fill=tint("accent", 0.5) if i != j else None)
 
 
 def tree_icon(c, x, y):
-    c.segment((x, y + 0.16), (x - 0.18, y - 0.08), width=0.8)
-    c.segment((x, y + 0.16), (x + 0.18, y - 0.08), width=0.8)
-    c.segment((x - 0.18, y - 0.08), (x - 0.26, y - 0.2), width=0.7)
-    c.segment((x - 0.18, y - 0.08), (x - 0.1, y - 0.2), width=0.7)
-    c.segment((x + 0.18, y - 0.08), (x + 0.1, y - 0.2), width=0.7)
-    c.segment((x + 0.18, y - 0.08), (x + 0.26, y - 0.2), width=0.7)
-    c.point((x - 0.26, y - 0.2), r=1.2, color="accent")
+    for sx in (-1, 1):
+        c.segment((x, y + 0.2), (x + sx * 0.12, y + 0.01), width=0.9)
+        for d in (-0.065, 0.065):
+            c.segment((x + sx * 0.12, y + 0.01), (x + sx * 0.12 + d, y - 0.17), width=0.9)
+            c.point((x + sx * 0.12 + d, y - 0.17), r=1.6, color="accent" if (sx, d) == (-1, -0.065) else "ink")
 
 
 STOPS = [
-    (1.0, tail_icon, "1", ["What the p", "value is"]),
-    (3.0, not_icon, "2", ["What it", "is not"]),
-    (5.0, line_icon, "3", ["The line", "you draw"]),
-    (7.0, grid_icon, "4", ["Two kinds", "of mistake"]),
-    (9.0, tree_icon, "5", ["When it is", "still wrong"]),
+    (tail_icon, "1", ["What the p", "value is"]),
+    (not_icon, "2", ["What it", "is not"]),
+    (line_icon, "3", ["The line", "you draw"]),
+    (grid_icon, "4", ["Two kinds", "of mistake"]),
+    (tree_icon, "5", ["When it is", "still wrong"]),
 ]
 
 ALT = ("A path with five stops, left to right, each with a number and a small icon. One, what the p value is, a mound"
@@ -65,13 +62,6 @@ ALT = ("A path with five stops, left to right, each with a number and a small ic
        " number, the second guards its meaning, and the last three put it to work.")
 
 
-@figure("f4-10-chapter-map", size=(w(0.9), 2.1), aspect="auto", alt=ALT)
+@figure("f4-10-chapter-map", size=(w(0.9), 2.1), alt=ALT)
 def chapter_map(c):
-    c.path([(0.4, 0), (9.6, 0)], color="muted", width=1.2, arrow="->")
-    for x, icon, num, title in STOPS:
-        c.point((x, 0), color="ink", r=2.2)
-        c.circle((x, 0.95), 0.33, color="muted", width=0.8, fill=tint("ink", 0.95))
-        icon(c, x, 0.95)
-        c.text((x, 0.4), num, pos="above", size="footnotesize", color="mutedtext")
-        for k, line in enumerate(title):
-            c.text((x, -0.42 - 0.42 * k), line, pos="below", size="footnotesize")
+    stop_path(c, STOPS)

@@ -1,7 +1,7 @@
 ---
 title: Làm cho đúng
 source: content/F4-experiments-and-statistics/04-the-unit/05-doing-it-right.md
-source_hash: 71fcdd97
+source_hash: 883d13e6
 translator: agent:f4-ch04
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Cách chữa giản dị như lỗi. Hãy làm một con số cho mỗi đơn v�
 
 @fig:f4-04-summarise cho thấy hai bước. Thứ nhất, bên trong mỗi đơn vị, nhiều lần nhìn sụp xuống một tóm tắt, trung bình. Thứ hai, ngang qua các đơn vị, các tóm tắt được đặt cạnh nhau và so sánh. Độ tản bạn làm việc với giờ là độ tản của các tóm tắt đơn vị, vốn là độ tản của chuột, thứ trung thực. Thanh sai số bạn vẽ được dựng từ ba con số, nên nó rộng, và nó nói sự thật: ba con chuột là một nghiên cứu nhỏ, và bức tranh nên nói vậy.
 
-::: figure fig:f4-04-summarise {fig=f4-04-summarise width=0.85 alt="Một sơ đồ hai bước. Ở bước thứ nhất, mang tiêu đề một con số cho mỗi đơn vị, ba hàng mỗi hàng cho thấy một con chuột bên trái với một chùm chấm tế bào, một mũi tên, và một chấm đơn bên phải đánh dấu trung bình của con chuột này. Ở bước thứ hai, mang tiêu đề so sánh các đơn vị, ba chấm đơn từ các con chuột được xử lí gom vào một cột và ba chấm từ các con chuột giả dược vào một cột khác, với một thanh sai số ngắn và rộng trên mỗi cột và một dấu ngoặc ghi n bằng ba mỗi bên. Một ghi chú ở đáy ghi độ tản là độ tản của chuột, không phải của tế bào."}
+::: figure fig:f4-04-summarise {fig=f4-04-summarise width=0.85 alt="Một sơ đồ hai bước. Ở bước thứ nhất, mang tiêu đề một con số cho mỗi đơn vị, ba hàng mỗi hàng cho thấy một con chuột bên trái với một chùm chấm tế bào, một mũi tên, và một chấm đơn bên phải mang màu của con chuột ấy. Ba chấm đơn được ghi là trung bình của mỗi con chuột. Ở bước thứ hai, mang tiêu đề so sánh các đơn vị, ba chấm của các con chuột được xử lí đứng thành một cột và ba chấm của các con chuột giả dược đứng thành một cột khác, thấp hơn. Cạnh mỗi cột là trung bình của nó với một thanh sai số rộng. Một dấu ngoặc dưới cả hai cột ghi n bằng ba mỗi bên. Một ghi chú ở đáy ghi độ tản là độ tản của chuột, không phải của tế bào."}
 Cách chữa trong hai bước. Thứ nhất sụp nhiều lần nhìn vào mỗi con chuột thành một con số, trung bình của nó. Rồi so sánh các con số ấy ngang qua các con chuột. Phép đếm là số con chuột, và thanh sai số, dựng từ ba con số, rộng một cách trung thực.
 :::
 

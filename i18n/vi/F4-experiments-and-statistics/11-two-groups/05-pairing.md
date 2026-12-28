@@ -1,7 +1,7 @@
 ---
 title: Ghép cặp
 source: content/F4-experiments-and-statistics/11-two-groups/05-pairing.md
-source_hash: 1570e20f
+source_hash: 4e766f9e
 translator: agent:f4-ch11
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Bậc tự do là $n - 1$, mỗi cặp một bậc trừ cái bị mất cho tru
 
 Vì sao phải nhọc công ghép cặp? Vì nó gỡ bỏ một nhiễu loạn. @fig:f4-11-paired-differences cho thấy điểm mấu chốt trên một nghiên cứu về tăng cân ở tám cặp chuột cùng lứa, nơi một con mỗi cặp được một thức ăn mới. Các lứa khác nhau nhiều: có cặp tăng gần 20 gam, có cặp gần 28, nên các cột thô của cân nặng điều trị và đối chứng trải rộng, từ lứa này sang lứa khác, bởi nhiễu loạn con chuột đến từ lứa nào. Độ trải từ lứa sang lứa đó chẳng dính gì đến thức ăn, nhưng phép kiểm định hai nhóm không tách nó ra khỏi thức ăn được, nên nó chôn hiệu ứng nhỏ của thức ăn trong nhiễu. Ghép cặp triệt tiêu nó. Hiệu bên trong một cặp là giữa hai con cùng lứa, nên nó thoát khỏi cái lứa mà cặp đến từ đó. Cái còn lại trong các hiệu là hiệu ứng của thức ăn và ít gì khác.
 
-::: figure fig:f4-11-paired-differences {fig=f4-11-paired-differences width=0.95 alt="Hai ô về tám cặp chuột cùng lứa. Ô bên trái, mang tiêu đề hai nhóm, có một cột đối chứng và một cột điều trị gồm các điểm tăng cân tính bằng gam, mỗi cột trải rộng từ khoảng 20 đến 29, với một đường mảnh nối mỗi điểm đối chứng với con cùng lứa điều trị của nó. Mỗi đường nối dốc nhẹ lên, nên con chuột điều trị của mỗi cặp tăng hơn con đối chứng một chút, nhưng độ tản mát rộng của các cột giấu điều này đi vì các cột chồng lên nhau gần như hoàn toàn. Ô bên phải, mang tiêu đề các hiệu, cho thấy tám hiệu trong cặp thành một cột điểm, tất cả tụ chặt giữa 0,7 và 1,4 gam, nằm hẳn trên một vạch đánh dấu tại không. Chú thích nêu rằng độ trải rộng của hai cột triệt tiêu trong các hiệu, vốn chặt và nổi rõ trên không."}
+::: figure fig:f4-11-paired-differences {fig=f4-11-paired-differences width=0.95 alt="Hai ô về tám cặp chuột cùng lứa. Ô bên trái, mang tiêu đề hai nhóm, có một cột đối chứng và một cột điều trị gồm các điểm tăng cân tính bằng gam, mỗi cột trải rộng từ khoảng 20 đến 29, với một đường mảnh nối mỗi điểm đối chứng với con cùng lứa điều trị của nó. Mỗi đường nối dốc nhẹ lên, nên con chuột điều trị của mỗi cặp tăng hơn con đối chứng một chút, nhưng độ tản mát rộng của các cột giấu điều này đi vì các cột chồng lên nhau gần như hoàn toàn. Ô bên phải, mang tiêu đề các hiệu, cho thấy tám hiệu trong cặp thành một cột điểm, tất cả tụ chặt giữa 0,7 và 1,4 gam, nằm hẳn trên một vạch đánh dấu tại không. Độ trải rộng của hai cột triệt tiêu trong các hiệu, vốn chặt và nổi rõ trên không."}
 Cùng tám cặp, hai cách. Bên trái các cột điều trị và đối chứng trải rộng bởi khác biệt giữa các lứa, và hai cột chồng lên nhau nhiều đến mức hiệu ứng của thức ăn lạc mất, dù mỗi đường nối nghiêng cùng một chiều. Bên phải các hiệu trong cặp được vẽ thành một cột: độ trải từ lứa sang lứa đã triệt tiêu, các hiệu chặt, và chúng nằm hẳn trên không. Ghép cặp đã biến một hiệu ứng bị chôn thành một hiệu ứng rõ.
 :::
 
