@@ -264,6 +264,16 @@
   dim: 1
   unit: 1
   home: F4/12-counts
+- symbol: '\delta'
+  name: effect size
+  dim: 1
+  unit: 1
+  home: F4/15-how-many
+- symbol: '\beta'
+  name: chance of a missed effect
+  dim: 1
+  unit: 1
+  home: F4/15-how-many
 
 # F5 Mathematical Models in Biology
 

@@ -1350,8 +1350,20 @@
   term:
     en: statistical power
     vi: lực thống kê
-  home: F4/15-how-many
+  home: F4/15-how-many/01-the-power-of-a-test
   prerequisites: [p-value, standard-error]
+- id: effect-size
+  term:
+    en: effect size
+    vi: cỡ hiệu ứng
+  home: F4/15-how-many/02-the-effect-size
+  prerequisites: [standard-deviation]
+- id: sample-size-f4
+  term:
+    en: sample size
+    vi: cỡ mẫu
+  home: F4/15-how-many/03-the-four-quantities
+  prerequisites: [replication, effect-size, statistical-power]
 - id: multiple-comparisons
   term:
     en: multiple comparisons
