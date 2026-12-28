@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.84pt" height="151.2pt" viewBox="0 0 349.84 151.2">
 <!-- figure f1-03-across-scales from figs/F1/f1-03-across-scales.py, function across_scales; fig:f1-03-across-scales -->
-<metadata id="m3-figure">{"name": "f1-03-across-scales", "source": "figs/F1/f1-03-across-scales.py", "function": "across_scales", "labels": ["fig:f1-03-across-scales"], "sha256": "ca8fe4720a807d51d77296a87abfd1ac3fe441efe458256ecd17153d03c2be04", "alt": "Four things in a row, growing left to right: a jar of rice, a single tree, a forest, and the whole Earth. Under each is written how an estimate of its count can be checked: the jar by counting it all, the tree by a second estimate, the forest by one estimate and a survey, and the Earth only by estimate, good to a factor of two. A wedge below the row widens from left to right to show the honest range growing as the thing grows."}</metadata>
+<metadata id="m3-figure">{"name": "f1-03-across-scales", "source": "figs/F1/f1-03-across-scales.py", "function": "across_scales", "labels": ["fig:f1-03-across-scales"], "sha256": "f2a0082c1ddc805d5eb66da8ae6fc405f50ef46d0b64b72f31514af36020d996", "alt": "Four things in a row, growing left to right: a jar of rice, a single tree, a forest, and the whole Earth. Under each is written how an estimate of its count can be checked: the jar by counting it all, the tree by a second estimate, the forest by one estimate and a survey, and the Earth only by estimate, good to a factor of two. A wedge below the row widens from left to right to show the honest range growing as the thing grows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
