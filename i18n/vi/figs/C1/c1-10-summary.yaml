@@ -1,10 +1,13 @@
 # C1, Chapter 10, fig:summary. Vietnamese labels.
-'actin': 'actin'
-'intermediate': 'trung gian'
-'microtubule': 'vi ống'
-'movement': 'chuyển động'
-'strength': 'sức bền'
-'rail': 'đường ray'
-'rail and motor': 'đường ray và động cơ'
-'crawling front, actin': 'mép bò, actin'
-'diffusion': 'khuếch tán'
+"actin": "vi sợi actin"
+"intermediate": "sợi trung gian"
+"microtubule": "vi ống"
+"movement": "chuyển động"
+"strength": "sức bền"
+"rail": "đường ray"
+"rail and motor": "đường ray và động cơ"
+"crawling front,\\\\actin": "mép trước đang bò,\\\\actin"
+"diffusion": "khuếch tán"
+"7 nm": "7 nm"
+"10 nm": "10 nm"
+"25 nm": "25 nm"

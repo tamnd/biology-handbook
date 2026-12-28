@@ -3,9 +3,11 @@ The panels match the steps of mech:motor-walk. Our own drawing, not to scale."""
 
 import numpy as np
 
+from _c1_kit import inches
 from bhb.figlib import figure, tint
+from bhb.figlib.bio import shape
+from _c1_10 import MEMBRANE, THREAD, actin, microtubule, motor, sac
 
-from _c1_10 import THREAD
 
 CODE = "C1"
 
@@ -28,48 +30,44 @@ def head(c, x, y, lifted=False):
     return np.array([x, y])
 
 
-def load_and_stalk(c, lx, h1, h2):
-    """A load on the stalk above the two heads, joined to each head."""
-    neck = np.array([lx, 9.0])
-    c.segment(h1, neck, color=THREAD, width=1.0)
-    c.segment(h2, neck, color=THREAD, width=1.0)
-    c.segment(neck, (lx, 12.0), color=THREAD, width=1.0)
-    c.circle((lx, 14.5), 2.6, fill=tint("muted", 0.6), color="muted", width=1.0)
-    c.text((lx, 14.5), "load", pos="center", color="muted")
-
-
-@figure("c1-10-kinesin-walk", size=(4.2, 2.05), panels=4, cols=4,
+@figure("c1-10-kinesin-walk", size=(4.6, 1.95),
         alt="Four panels of a two-headed motor on a thread of binding sites, a load on the stalk above. Panel 1: both "
             "heads down. Panel 2: the rear head lifts and swings forward over the front head. Panel 3: the swung head "
             "binds the next site ahead. Panel 4: the new rear head lifts, ready. The load has advanced by one step "
             "from panel 1 to panel 4.")
-def kinesin_walk(p1, p2, p3, p4):
+def kinesin_walk(c):
+    inches(c, 4.6, 1.95)
+    y, gap, r = 0.62, 0.19, 0.075
+    for k, (words, heads, up, hub) in enumerate((("both hold", (1, 2), None, 1.5), ("rear swings", (2,), (2.1, 0.3), 2.0),
+                                                 ("binds ahead", (2, 3), None, 2.5), ("next one lifts", (3,), (2.2, 0.24), 2.5))):
+        x0 = 0.12 + 1.125 * k
+
+        def at(i, x0=x0):
+            return x0 + gap * i
+        c.rounded_rect(at(-0.45), y - 0.05, at(5.0), y + 0.05, 0.045, fill=tint(THREAD, 0.75), color=THREAD, width=0.8)
+        for i in range(5):
+            c.point((at(i), y), color=THREAD, r=1.3)
+        top = (at(hub), y + 0.44)
+        for i in heads:
+            c.segment((at(i), y + 0.05 + r), top, color=THREAD, width=1.3)
+            c.circle((at(i), y + 0.05 + r), r, fill=tint(THREAD, 0.4), color=THREAD, width=0.9)
+        if up:
+            p = (at(up[0]) - 0.13, y + 0.05 + up[1] - 0.02) if k == 1 else (at(up[0]), y + 0.05 + up[1] - 0.03)
+            c.segment(p, top, color="accent", width=1.3)
+            c.circle(p, r, fill=tint("accent", 0.6), color="accent", width=0.9)
+        if k == 1:
+            c.path(shape.spline(np.array([(at(1), y + 0.18), (at(1.2), y + 0.13), (at(1.35), y + 0.2)])), color="accent", width=0.6, dash="dashed")
+            c.path(shape.spline(np.array([(at(2.1) - 0.03, y + 0.31), (at(2.6), y + 0.32), (at(2.93), y + 0.25), (at(3.05), y + 0.08)])), color="accent", width=1.0, arrow="->")
+        c.segment(top, (top[0], top[1] + 0.12), color=THREAD, width=1.3)
+        sac(c, (top[0], top[1] + 0.24), 0.125)
+        if k == 0:
+            c.text((top[0] + 0.14, top[1] + 0.26), "load", pos="right", color=MEMBRANE, gap=1.5)
+        c.text((at(2.2), y - 0.1), words, pos="below", gap=1.0)
+        c.text((x0 - 0.06, 1.72), str(k + 1), pos="center", color="accent")
+        if k == 3:
+            for u in (at(1.5), at(2.5)):
+                c.segment((u, 1.45), (u, 1.62), color="muted", width=0.6)
+            c.arrow((at(1.5), 1.55), (at(2.5), 1.55), color="accent", width=1.2)
+            c.text((at(2.1), 1.6), "one step", pos="above", color="accent", gap=1.0)
     assert (KINESIN_STEP, MYOSIN_STEP) == (8.0, 36.0)
-    # panel 1: both heads bound, two sites apart
-    thread(p1)
-    h = head(p1, 8, RH), head(p1, 16, RH)
-    load_and_stalk(p1, 12, *h)
-    p1.caption = "both hold"
-    # panel 2: the rear head lifts and swings forward over the front head
-    thread(p2)
-    hf = head(p2, 16, RH)
-    hr = head(p2, 17, 8.0, lifted=True)
-    p2.arrow((9, 6.5), (16, 9.0), color="accent", width=0.9, at=0.5)
-    load_and_stalk(p2, 14, hf, hr)
-    p2.caption = "rear swings over"
-    # panel 3: the swung head binds the next site ahead
-    thread(p3)
-    h = head(p3, 16, RH), head(p3, 24, RH)
-    load_and_stalk(p3, 20, *h)
-    p3.caption = "binds ahead"
-    # panel 4: the new rear head lifts, ready for the next step; the load has advanced one step
-    thread(p4)
-    hf = head(p4, 24, RH)
-    hr = head(p4, 16, 8.0, lifted=True)
-    load_and_stalk(p4, 20, hf, hr)
-    p4.arrow((12, -3.5), (20, -3.5), color="accent", width=1.0, both=False)
-    p4.label((16, -3.5), r"8\ \mathrm{nm}", pos="below", color="accent")
-    p4.text((16, -6.6), "kinesin", pos="below", color="accent", size="footnotesize")
-    p4.caption = "one step"
-    # the two step sizes, labelled: kinesin on a microtubule, myosin V on actin
-    p1.text((20, -5.0), "myosin V 36 nm", pos="below", color=THREAD, size="footnotesize")
+    c.text((2.24, 0.12), "one step: kinesin 8 nm, myosin V 36 nm", pos="center", color="mutedtext")

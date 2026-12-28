@@ -4,10 +4,12 @@ against the short crooked arrow of a random walk. Not to scale across the stops.
 
 import numpy as np
 
-from bhb.figlib import FULL, figure, tint
+from _c1_kit import inches, lines
+from bhb.figlib import figure, tint
+from bhb.figlib.bio import shape
 from bhb.figlib.bio import not_to_scale
+from _c1_10 import PLASTID, THREAD, WATER, crooked, motor, neutrophil, rail
 
-from _c1_10 import THREAD, PLASTID, MEMBRANE, WATER, crooked, smooth_arrow, ground
 
 CODE = "C1"
 
@@ -18,80 +20,59 @@ CRAWL = 18.0         # a white blood cell crawls about 18 micrometres a minute (
 GAP = 8.5            # the gap between stops
 
 
-def contrast(c, x, y):
-    """The short crooked arrow of a random walk, set below the ordered motion of the stop."""
-    crooked(c, (x - 1.0, y), (x + 0.4, y + 0.3), amp=0.18, width=0.8)
-
-
-def motor_stop(c, x, y):
-    """One motor taking an 8 nm step along a filament."""
-    c.segment((x - 2.2, y - 1.0), (x + 2.2, y - 1.0), color=THREAD, width=1.4)
-    for dx in (-0.5, 0.5):
-        c.circle((x + dx, y - 0.2), 0.3, fill=tint(THREAD, 0.5), color=THREAD, width=0.6)
-        c.segment((x + dx, y - 0.45), (x + dx, y - 1.0), color=THREAD, width=0.8)
-    smooth_arrow(c, (x - 0.9, y + 0.9), (x + 1.3, y + 0.9), color="accent", width=1.4)
-    c.label((x, y + 0.9), r"8\ \mathrm{nm}", pos="above", color="accent", size="footnotesize")
-
-
-def chloroplast_stop(c, x, y):
-    """A chloroplast carried round a cell at a few micrometres a second."""
-    c.circle((x, y), 2.0, fill=tint(MEMBRANE, 0.1), color=MEMBRANE, width=1.1)
-    c.circle((x + 1.0, y + 0.6), 0.5, fill=tint(PLASTID, 0.5), color=PLASTID, width=0.8)
-    c.path([(x - 1.2, y - 1.0), (x - 1.4, y + 0.6), (x, y + 1.3), (x + 1.3, y + 0.5)],
-           color="accent", width=1.3, arrow="->", smooth=True)
-    c.label((x, y + 2.1), r"1\ \mu\mathrm{m/s}", pos="above", color="accent", size="footnotesize")
-
-
-def crawl_stop(c, x, y):
-    """A white blood cell crawling along a surface at about 18 micrometres a minute."""
-    ground(c, x - 2.2, x + 2.4, y - 1.4)
-    blob = [(x - 1.8, y - 1.4), (x - 1.6, y + 0.2), (x - 0.4, y + 0.9), (x + 1.0, y + 0.6),
-            (x + 1.9, y - 0.2), (x + 2.0, y - 1.4)]
-    c.path(blob, color=MEMBRANE, width=1.0, fill=tint(MEMBRANE, 0.15), closed=True, smooth=True)
-    smooth_arrow(c, (x - 0.6, y - 0.4), (x + 1.8, y - 0.4), color="accent", width=1.4)
-    c.label((x + 0.3, y + 1.3), r"18\ \mu\mathrm{m/min}", pos="above", color="accent", size="footnotesize")
-
-
-def muscle_stop(c, x, y):
-    """A muscle fibre, a few centimetres long, shortening."""
-    c.rounded_rect(x - 2.4, y - 0.8, x + 2.4, y + 0.8, 0.5, fill=tint(THREAD, 0.18), color=THREAD, width=1.0)
-    for sx in np.linspace(x - 1.9, x + 1.9, 9):
-        c.segment((sx, y - 0.8), (sx, y + 0.8), color=THREAD, width=0.5)
-    smooth_arrow(c, (x - 1.4, y + 1.6), (x - 2.4, y + 1.6), color="accent", width=1.3)
-    smooth_arrow(c, (x + 1.4, y + 1.6), (x + 2.4, y + 1.6), color="accent", width=1.3)
-    c.text((x, y - 1.4), "a muscle fibre", pos="below", color="ink", size="footnotesize")
-
-
-def arm_stop(c, x, y):
-    """A whole arm lifting."""
-    sh = (x - 1.6, y - 1.2)
-    el = (x - 0.2, y + 0.4)
-    wr = (x + 1.8, y + 0.2)
-    c.segment(sh, el, color=MEMBRANE, width=3.0)
-    c.segment(el, wr, color=MEMBRANE, width=3.0)
-    c.circle(el, 0.28, fill="white", color=MEMBRANE, width=0.8)
-    c.arc(el, 1.6, -10, 60, color="accent", width=1.3, arrow="->")
-    c.text((x, y - 1.8), "an arm lifts", pos="below", color="ink", size="footnotesize")
-
-
-@figure("c1-10-across-scales", size=(FULL, 2.6), aspect="equal",
-        alt="Five stops on a line of sizes, left to right, not to scale. One motor taking an 8 nanometre step along a "
+@figure("c1-10-across-scales", size=(5.35, 2.35), alt="Five stops on a line of sizes, left to right, not to scale. One motor taking an 8 nanometre step along a "
             "filament. A chloroplast carried round a cell at about one micrometre a second. A white blood cell "
             "crawling along a surface at 18 micrometres a minute. A striped muscle fibre shortening. A whole arm "
             "lifting. At each stop a long rust-red smooth arrow marks the ordered motion, set against a short crooked "
             "arrow for a random walk.")
 def across_scales(c):
-    assert STEP_NM == 8.0 and TRANSPORT == 1.0 and CRAWL == 18.0
-    y = 0.0
-    xs = [i * GAP for i in range(5)]
-    c.segment((xs[0] - 3.0, y - 4.4), (xs[-1] + 3.0, y - 4.4), color="muted", width=0.5)
-    motor_stop(c, xs[0], y)
-    chloroplast_stop(c, xs[1], y)
-    crawl_stop(c, xs[2], y)
-    muscle_stop(c, xs[3], y)
-    arm_stop(c, xs[4], y)
+    inches(c, 5.35, 2.35)
+    y, xs = 1.3, [0.5 + 1.055 * k for k in range(5)]
+    assert (STEP_NM, CRAWL) == (8.0, 18.0)
+    for x, words in zip(xs, (r"a motor:\\8 nm a step", r"a chloroplast:\\a few µm/s", r"a white cell:\\18 µm/min", r"a muscle fibre\\shortens",
+                             r"a whole\\arm lifts")):
+        lines(c, (x, 0.82), words, pos="below", gap=0)
     for x in xs:
-        contrast(c, x, y - 2.9)
-    c.text((xs[2], y - 3.9), "the short crooked arrow is a random walk, going nowhere",
-           pos="center", color="mutedtext", size="footnotesize")
-    not_to_scale(c, (xs[-1] + 3.0, y - 3.9), pos="left")
+        crooked(c, (x - 0.17, 1.98), (x + 0.17, 1.98), amp=0.04, waves=3)
+    # 1: a motor on its rail.
+    x = xs[0]
+    rail(c, (x - 0.42, y - 0.25), (x + 0.42, y - 0.25), 0.07)
+    top = motor(c, (x - 0.1, y - 0.21), load=0.1, size=1.1)
+    c.arrow((top[0] + 0.14, top[1]), (top[0] + 0.45, top[1]), color="accent", width=1.6)
+    # 2: a chloroplast carried round a cell of waterweed.
+    x = xs[1]
+    c.rounded_rect(x - 0.4, y - 0.36, x + 0.4, y + 0.36, 0.08, fill=tint(PLASTID, 0.93), color="wall", width=1.8)
+    for p in ((-0.28, 0.12), (-0.27, -0.14), (0.05, -0.25), (0.28, -0.12), (-0.08, 0.25)):
+        c.polygon(shape.place(shape.blob(0.08, 0.055), (x + p[0], y + p[1]), 0 if abs(p[1]) > 0.2 else 90), fill=tint(PLASTID, 0.45), color=PLASTID, width=0.7)
+    c.path(shape.spline(np.array([(x - 0.14, y - 0.06), (x - 0.12, y + 0.07), (x, y + 0.13), (x + 0.12, y + 0.07), (x + 0.14, y - 0.1)])), color="accent", width=1.6, arrow="->")
+    # 3: a white blood cell.
+    x = xs[2]
+    neutrophil(c, (x - 0.14, y), 0.62, inside=False)
+    c.arrow((x + 0.2, y), (x + 0.48, y), color="accent", width=1.6)
+    # 4: a muscle fibre, with its stripes, and its longer shape before.
+    x = xs[3]
+    c.polygon(shape.place(shape.capsule(0.86, 0.17), (x, y + 0.2)), fill=None, color="muted", width=0.8, dash="dashed")
+    c.rounded_rect(x - 0.33, y - 0.2, x + 0.33, y + 0.02, 0.06, fill=tint(THREAD, 0.75), color=THREAD, width=1.0)
+    for u in np.arange(-0.27, 0.28, 0.06):
+        c.segment((x + u, y - 0.19), (x + u, y + 0.01), color=THREAD, width=0.9)
+    for q in (-1, 1):
+        c.arrow((x + q * 0.47, y - 0.09), (x + q * 0.35, y - 0.09), color="accent", width=1.6)
+    # 5: an arm from the side, the forearm lifted.
+    x = xs[4]
+    elbow = np.array([x - 0.12, y - 0.28])
+
+    def fore(a):
+        t = np.radians(a)
+        d = np.array([np.cos(t), np.sin(t)])
+        return [elbow, elbow + 0.17 * d, elbow + 0.36 * d, elbow + 0.45 * d, elbow + 0.55 * d]
+    c.polygon(shape.tube(shape.spline(np.array(fore(-2)[1:])), 0.1), fill=None, color="muted", width=0.8, dash="dashed")
+    upper = shape.tube(np.array([(x - 0.22, y + 0.42), (x - 0.19, y + 0.1), elbow]), 0.17)
+    arm = shape.union([upper, shape.tube(np.array(fore(48)[:4]), 0.115), shape.blob(0.075, 0.075) + fore(48)[4] - 0.02], 0.02)
+    c.polygon(arm, fill=tint("ink", 0.88), color="ink", width=1.1)
+    arc = [elbow + 0.62 * np.array([np.cos(np.radians(a)), np.sin(np.radians(a))]) for a in range(6, 36, 4)]
+    c.path(arc, color="accent", width=1.6, arrow="->")
+    # The key for the two arrows.
+    crooked(c, (0.12, 0.13), (0.46, 0.13), amp=0.04, waves=3)
+    c.text((0.52, 0.13), "a random walk, going nowhere", pos="right", color=WATER, gap=0)
+    c.arrow((2.95, 0.13), (3.35, 0.13), color="accent", width=1.6)
+    c.text((3.41, 0.13), "motion in one direction", pos="right", color="accent", gap=0)

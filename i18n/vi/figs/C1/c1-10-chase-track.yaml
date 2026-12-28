@@ -1,5 +1,6 @@
 # C1, Chapter 10, fig:chase-track. Vietnamese labels.
-'bacterium': 'vi khuẩn'
-'white blood cell': 'bạch cầu'
-'a free molecule': 'một phân tử tự do'
-'in the same time': 'trong cùng thời gian'
+"18 µm/min": "18 µm/phút"
+"white blood cell": "bạch cầu"
+"past places": "các vị trí cũ"
+"bacterium": "vi khuẩn"
+"a free molecule\\\\in the same time": "một phân tử tự do\\\\trong cùng thời gian"
