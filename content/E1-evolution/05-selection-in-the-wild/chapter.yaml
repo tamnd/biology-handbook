@@ -1,0 +1,7 @@
+title: Selection in the wild
+budget: 32
+concepts: [fitness, relative-fitness, industrial-melanism]
+figures: [e1-05-opening-plate, e1-05-chapter-map, e1-05-daphne-map, e1-05-drought-strip, e1-05-before-after, e1-05-parent-offspring, e1-05-clone-ratio, e1-05-two-droughts, e1-05-moths-on-bark, e1-05-majerus, e1-05-summary]
+sims: [selection-ratio]
+data: [daphne-finches, peppered-moths]
+sources: [ahmed2010, boag1981, boag1983, bscs2017, cook2012, cook2013, darwin1859, enbody2023, gibbs1987, grant1995, grant2002, grant2004, grant2006, grant2011, grant2014, haldane1924, kettlewell1955, kettlewell1956, linnen2009, majerus2008, naturalearth2024, stratton2011, vanthof2011, vanthof2016, walton2018, weiner1994]

@@ -48,7 +48,7 @@
   term:
     en: adaptation
     vi: thích nghi
-  home: E1/08-testing-adaptation
+  home: E1/08-testing-adaptation/01-what-the-word-claims
   prerequisites: [natural-selection]
   first_met: S4
 - id: sexual-selection
@@ -117,19 +117,19 @@
   term:
     en: fitness
     vi: giá trị thích nghi
-  home: E1/05-selection-in-the-wild
+  home: E1/05-selection-in-the-wild/04-fitness-as-a-number
   prerequisites: [natural-selection]
 - id: relative-fitness
   term:
     en: relative fitness
     vi: giá trị thích nghi tương đối
-  home: E1/05-selection-in-the-wild
+  home: E1/05-selection-in-the-wild/04-fitness-as-a-number
   prerequisites: [fitness]
 - id: industrial-melanism
   term:
     en: industrial melanism
     vi: hiện tượng hoá đen công nghiệp
-  home: E1/05-selection-in-the-wild
+  home: E1/05-selection-in-the-wild/06-the-peppered-moth
   prerequisites: [natural-selection, camouflage]
 - id: vestigial-organ
   term:
@@ -215,7 +215,7 @@
   term:
     en: directional selection
     vi: chọn lọc vận động
-  home: E1/06-how-selection-moves-a-trait
+  home: E1/06-how-selection-moves-a-trait/04-three-shapes-of-selection
   prerequisites: [fitness]
 - id: stabilizing-selection
   term:
@@ -223,13 +223,13 @@
     vi: chọn lọc ổn định
   forms:
     en: [stabilising selection]
-  home: E1/06-how-selection-moves-a-trait
+  home: E1/06-how-selection-moves-a-trait/04-three-shapes-of-selection
   prerequisites: [fitness]
 - id: disruptive-selection
   term:
     en: disruptive selection
     vi: chọn lọc phân hoá
-  home: E1/06-how-selection-moves-a-trait
+  home: E1/06-how-selection-moves-a-trait/04-three-shapes-of-selection
   prerequisites: [fitness]
 - id: selection-differential
   term:
@@ -237,31 +237,31 @@
     vi: chênh lệch chọn lọc
   forms:
     en: [selection differentials]
-  home: E1/06-how-selection-moves-a-trait
+  home: E1/06-how-selection-moves-a-trait/05-parents-and-their-young
   prerequisites: [fitness]
 - id: mean-fitness
   term:
     en: mean fitness
     vi: giá trị thích nghi trung bình
-  home: E1/06-how-selection-moves-a-trait
+  home: E1/06-how-selection-moves-a-trait/01-one-generation-by-hand
   prerequisites: [fitness]
 - id: heterozygote-advantage
   term:
     en: heterozygote advantage
     vi: ưu thế thể dị hợp
-  home: E1/06-how-selection-moves-a-trait
+  home: E1/06-how-selection-moves-a-trait/03-heterozygote-advantage
   prerequisites: [fitness, heterozygous]
 - id: response-to-selection
   term:
     en: response to selection
     vi: đáp ứng chọn lọc
-  home: E1/06-how-selection-moves-a-trait
+  home: E1/06-how-selection-moves-a-trait/06-the-breeders-equation
   prerequisites: [selection-differential]
 - id: breeders-equation
   term:
     en: breeder's equation
     vi: phương trình nhà chọn giống
-  home: E1/06-how-selection-moves-a-trait
+  home: E1/06-how-selection-moves-a-trait/06-the-breeders-equation
   prerequisites: [selection-differential, heritability]
 - id: neutral-variant
   term:
@@ -269,13 +269,13 @@
     vi: biến thể trung tính
   forms:
     en: [neutral variants]
-  home: E1/07-chance
+  home: E1/07-chance/01-a-cup-of-beads
   prerequisites: [fitness, allele]
 - id: fixation
   term:
     en: fixation
     vi: sự cố định
-  home: E1/07-chance
+  home: E1/07-chance/04-one-copy-takes-all
   prerequisites: [neutral-variant]
 - id: founder-effect
   term:
@@ -283,7 +283,7 @@
     vi: hiệu ứng kẻ sáng lập
   forms:
     en: [founder effects]
-  home: E1/07-chance
+  home: E1/07-chance/05-a-few-who-arrive
   prerequisites: [allele-frequency]
 - id: population-bottleneck
   term:
@@ -291,7 +291,7 @@
     vi: hiệu ứng thắt cổ chai
   forms:
     en: [population bottlenecks, bottleneck, bottlenecks]
-  home: E1/07-chance
+  home: E1/07-chance/06-the-neck-of-the-bottle
   prerequisites: [allele-frequency]
 - id: evolutionary-trade-off
   term:
@@ -299,7 +299,7 @@
     vi: đánh đổi tiến hoá
   forms:
     en: [evolutionary trade-offs]
-  home: E1/08-testing-adaptation
+  home: E1/08-testing-adaptation/06-costs-and-predictions
   prerequisites: [adaptation, fitness]
 - id: exaptation
   term:
@@ -307,7 +307,7 @@
     vi: ngoại thích nghi
   forms:
     en: [exaptations]
-  home: E1/08-testing-adaptation
+  home: E1/08-testing-adaptation/03-an-old-part-with-a-new-effect
   prerequisites: [adaptation]
 - id: evolutionary-by-product
   term:
@@ -315,7 +315,7 @@
     vi: sản phẩm phụ của tiến hoá
   forms:
     en: [evolutionary by-products]
-  home: E1/08-testing-adaptation
+  home: E1/08-testing-adaptation/02-rival-explanations
   prerequisites: [adaptation]
 - id: comparative-method
   term:
@@ -323,7 +323,7 @@
     vi: phương pháp so sánh
   forms:
     en: [comparative methods]
-  home: E1/08-testing-adaptation
+  home: E1/08-testing-adaptation/05-compare-species
   prerequisites: [adaptation, common-descent]
 - id: parthenogenesis
   term:
