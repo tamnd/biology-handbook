@@ -1,7 +1,7 @@
 ---
 title: Cân bằng
 source: content/F2-chemistry-for-biology/13-equilibrium/index.md
-source_hash: 6bfcd633
+source_hash: ca80ed2d
 translator: agent:f2-ch13
 reviewed_by: ""
 ---

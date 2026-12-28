@@ -1,7 +1,7 @@
 ---
 title: Lời đáp cho một thay đổi
 source: content/F2-chemistry-for-biology/13-equilibrium/04-the-reply-to-a-change.md
-source_hash: ac93ca4f
+source_hash: 3911093b
 translator: agent:f2-ch13
 reviewed_by: ""
 ---

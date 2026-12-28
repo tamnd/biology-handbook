@@ -1,7 +1,7 @@
 ---
 title: Dường như không có gì thay đổi
 source: content/F2-chemistry-for-biology/13-equilibrium/01-nothing-seems-to-change.md
-source_hash: 55d7dc02
+source_hash: 2b9720aa
 translator: agent:f2-ch13
 reviewed_by: ""
 ---
