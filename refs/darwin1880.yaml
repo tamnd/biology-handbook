@@ -1,10 +1,10 @@
 key: darwin1880
-type: book
-authors: [Charles Darwin, Francis Darwin]
+type: web
+authors: ['Charles Darwin', 'Francis Darwin']
 title: 'The Power of Movement in Plants'
-publisher: John Murray
-address: London
-year: 1880
+publisher: 'John Murray, London; text at Project Gutenberg, ebook 5605'
 url: https://www.gutenberg.org/ebooks/5605
+year: 1880
+accessed: 2026-12-29
 open: true
-note: 'Chapter 9 has the trials with caps on seedlings of canary grass. Read at Project Gutenberg. Out of copyright.'
+note: 'Read: the chapters on light and on the seat of its action (canary grass, oats, caps, tubes and slits), and the last page.'

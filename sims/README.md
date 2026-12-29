@@ -53,6 +53,9 @@ The first pull request of each one adds a row here.
 | [`E4/strip-scale`](E4/strip-scale/README.md) | E4, 1 | ages turned into places on a paper strip, with no chance | 300,000 years are 0.66 mm on ten metres, in fractions 150/227; equal times have equal lengths |
 | [`E4/last-fossil`](E4/last-fossil/README.md) | E4, 14 | finds at random in the true range of species that all end on one day | the mean gap is L/(n + 1), also with every way to put the finds into cells; the last finds fade out as the exact curve says |
 | [`E4/sampling-curve`](E4/sampling-curve/README.md) | E4, 16 | fossils drawn from two worlds that do not change | the mean count is the sum of 1 - (1 - p)^n, by every sequence of draws; it never falls and never passes S; equal samples give the right order when raw counts do not |
+| [`P1/massbalance`](P1/massbalance/README.md) | P1, 1 | whole molecules in and out of a growing bean, hour by hour, with respiration and with no chance | 44 g of carbon dioxide and 18 g of water give 30 g of sugar units and 32 g of oxygen; the account of each day closes to 0 ng |
+| [`P1/vogel`](P1/vogel/README.md) | P1, 4 | seeds at a fixed angle and at the square root of their number, after Vogel | with the golden angle the numbers of nearest neighbours differ by Fibonacci numbers up to 5,000 seeds; p/q of a turn gives q straight rows |
+| [`P1/roothair`](P1/roothair/README.md) | P1, 5 | diffusion through flat soil and through rings around a root, with root hairs as a sink | ten times the distance takes one hundred times as long; a bare root agrees with the exact solution, and the rule for the hairs with a simulation of one hair |
 
 ## Shared packages
 

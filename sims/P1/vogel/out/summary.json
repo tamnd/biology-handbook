@@ -1,0 +1,22 @@
+{
+  "angle_deg": 137.50776405003785,
+  "best_of_720_quarter_degrees": 137.5,
+  "closest_distance": 1.602,
+  "closest_distance_at_that_angle": 1.5811,
+  "closest_distance_of_other_angles": {
+    "1/4": 0.0896,
+    "137": 1.0484,
+    "138": 1.1657,
+    "2/5": 0.1121,
+    "golden": 1.602
+  },
+  "honeycomb_distance": 1.9046,
+  "nearest_differences_are_fibonacci_numbers": true,
+  "nearest_differences_in_the_outer_half": {
+    "34": 78,
+    "55": 172
+  },
+  "outer_seeds": 250,
+  "seeds": 500,
+  "simulated": true
+}

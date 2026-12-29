@@ -1,0 +1,10 @@
+key: noaaco2b
+type: web
+authors: [National Oceanic and Atmospheric Administration]
+title: 'Trends in Atmospheric Carbon Dioxide: globally averaged marine surface annual mean data'
+publisher: 'Global Monitoring Laboratory, NOAA'
+url: https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_gl.txt
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'The data file was read: 422.79 parts in a million in 2024 and 425.63 in 2025.'

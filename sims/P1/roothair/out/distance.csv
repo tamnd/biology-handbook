@@ -1,0 +1,6 @@
+# simulated: go run ./P1/roothair -d 0.00864 -distance 0.1 -days 5 -radius 0.145 -hairs 49 -length 0.5 -hairradius 0.005 -out P1/roothair/out
+distance_mm,days_to_half,exact_days_to_half,times_the_first
+0.1,0.22783,0.227698,1
+0.2,0.910923,0.91079,3.99826
+0.5,5.69257,5.69244,24.986
+1,22.7699,22.7698,99.9424

@@ -1,6 +1,6 @@
 key: fleming2023
 type: article
-authors: [Margaret B. Fleming, Lauren Stanley, Robyn Zallen, Matthew T. Chansler, Lars A. Brudvig, David B. Lowry, Marjorie Weber, Frank W. Telewski]
+authors: ['Margaret B. Fleming', 'Lauren Stanley', 'Robyn Zallen', 'Matthew T. Chansler', 'Lars A. Brudvig', 'David B. Lowry', 'Marjorie Weber', 'Frank W. Telewski']
 title: 'The 141-year period for Dr. Beal''s seed viability experiment: A hybrid surprise'
 journal: 'American Journal of Botany'
 volume: 110
@@ -9,4 +9,4 @@ year: 2023
 pages: 'e16250'
 doi: 10.1002/ajb2.16250
 open: false
-note: 'Read as an abstract. The sixteenth bottle: 20 of 50 seeds germinated, all of them mulleins, one of them a hybrid.'
+note: 'Abstract read, not the full text: the sixteenth of twenty bottles, opened in April 2021 after 141 years: 20 seeds germinated in 244 days, 19 Verbascum blattaria and one hybrid with V. thapsus.'

@@ -1,0 +1,9 @@
+key: faoproduction2024
+type: misc
+authors: ['Food and Agriculture Organization of the United Nations']
+title: 'FAOSTAT: Crops and livestock products, year 2024'
+year: 2025
+url: https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Area_Groups.zip
+accessed: 2026-12-28
+open: true
+note: 'Data set of 2025-12-31. We read production, harvested area and yield in the open bulk files, for the world and for Viet Nam.'

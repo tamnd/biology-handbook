@@ -1,0 +1,30 @@
+code: P1
+title: Plant Biology
+slug: plant-biology
+description: >-
+  Put a rice grain in wet cotton. In a week it is a green plant, and in four months it can be a bowl of rice. Where did all that matter come from? This volume shows, with a kitchen scale and one seed, that most of the dry mass of a plant came out of the air. It starts with that balance and with the plant cell, its wall and its large vacuole. It goes on to the few tissues that build every organ, the tips that never finish growing, and then to root, stem and leaf at work, by day and by night. Then come the flower, the seed, and the two bodies that take turns in the life of every plant. The last chapters show how a plant senses light, how it meets insects and fungi, how it feeds and clothes people, and how so many kinds of plants came to be. You grow a bean from seed to seed on the way, and at the end you account for its mass.
+level: undergraduate
+year: 2
+budget: 450
+prerequisites: [C1]
+math3: []
+physics3: []
+lean_lib: P1
+status: draft
+chapters:
+  - 01-a-plant-is-made
+  - 02-walls-plastids-and-a-large-vacuole
+  - 03-few-tissues-build-every-organ
+  - 04-growing-tips-never-finish
+  - 05-roots-search-and-hold
+  - 06-stems-carry-and-lift
+  - 07-leaves-catch-light-and-trade-gases
+  - 08-plants-respire-day-and-night
+  - 09-minerals-not-meals
+  - 10-flowers-bring-pollen-to-egg
+  - 11-seeds-wait-and-fruits-travel
+  - 12-two-bodies-take-turns
+  - 13-plants-sense-and-move
+  - 14-plants-fight-and-pair-up
+  - 15-plants-feed-and-clothe-people
+  - 16-how-plants-came-to-be-so-many

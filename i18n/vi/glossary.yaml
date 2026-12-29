@@ -3641,9 +3641,9 @@ entries:
     source: GDPT 2018
   - en: eutrophication
     vi: phú dưỡng
-    home: S24
-    source: university textbooks
-    note: phì dưỡng is also in use
+    home: P1
+    source: "Wikipedia tiếng Việt, Phú dưỡng"
+    note: also phì dưỡng; the change of a lake, river or coastal sea that receives more minerals than before
   - en: desertification
     vi: sa mạc hoá
     home: S24
@@ -4574,6 +4574,211 @@ entries:
     home: A1
     source: http://baigiang.co/bai-giang/nganh-dong-vat-than-mem-mollusca-18785/
     note: mother-of-pearl, the inner layer of some shells
+  - en: node
+    vi: mắt
+    home: P1
+    source: "Wikipedia tiếng Việt, Thân cây"
+    note: the place on a stem where a leaf is attached
+  - en: internode
+    vi: lóng
+    home: P1
+    source: "Wikipedia tiếng Việt, Thân cây"
+    note: the piece of stem between two nodes
+  - en: apical dominance
+    vi: ưu thế ngọn
+    home: P1
+    source: "Wikipedia tiếng Việt, Ưu thế ngọn"
+    note: school books also say ưu thế đỉnh
+  - en: vascular cambium
+    vi: tầng sinh mạch
+    home: P1
+    source: https://tailieumoi.vn/bai-viet/105194/ly-thuyet-sinh-hoc-11-bai-20-ket-noi-tri-thuc-sinh-truong-va-phat-trien-o-thuc-vat
+  - en: cork cambium
+    vi: tầng sinh bần
+    home: P1
+    source: https://tailieumoi.vn/bai-viet/105194/ly-thuyet-sinh-hoc-11-bai-20-ket-noi-tri-thuc-sinh-truong-va-phat-trien-o-thuc-vat
+  - en: growth ring
+    vi: vòng gỗ
+    home: P1
+    source: https://tailieumoi.vn/bai-viet/105194/ly-thuyet-sinh-hoc-11-bai-20-ket-noi-tri-thuc-sinh-truong-va-phat-trien-o-thuc-vat
+    note: also vòng sinh trưởng
+  - en: vascular bundle
+    vi: bó mạch
+    home: P1
+    source: https://www.voer.edu.vn/m/mo-dan/da7d7265
+  - en: tracheid
+    vi: quản bào
+    home: P1
+    source: https://www.voer.edu.vn/m/mo-dan/da7d7265
+  - en: sieve tube
+    vi: ống rây
+    home: P1
+    source: https://www.voer.edu.vn/m/mo-dan/da7d7265
+  - en: sieve plate
+    vi: phiến rây
+    home: P1
+    source: https://www.voer.edu.vn/m/mo-dan/da7d7265
+  - en: companion cell
+    vi: tế bào kèm
+    home: P1
+    source: https://www.voer.edu.vn/m/mo-dan/da7d7265
+  - en: collenchyma
+    vi: mô dày
+    home: P1
+    source: https://www.voer.edu.vn/m/mo-nang-do/899d4adf
+  - en: sclerenchyma
+    vi: mô cứng
+    home: P1
+    source: https://www.voer.edu.vn/m/mo-nang-do/899d4adf
+  - en: stone cell
+    vi: tế bào đá
+    home: P1
+    source: https://www.voer.edu.vn/m/mo-nang-do/899d4adf
+  - en: respiration rate
+    vi: cường độ hô hấp
+    home: P1
+    source: "Bồi dưỡng HSG chủ đề Quang hợp ở thực vật, Sinh học 11, hoc247.net"
+    note: the carbon dioxide given off by a piece of a plant in an hour, for each kilogram
+  - en: light compensation point
+    vi: điểm bù ánh sáng
+    home: P1
+    source: "Bồi dưỡng HSG chủ đề Quang hợp ở thực vật, Sinh học 11, hoc247.net"
+    note: the light at which photosynthesis takes up as much carbon dioxide as respiration gives off
+  - en: gametophyte
+    vi: thể giao tử
+    home: P1
+    source: "Wikipedia tiếng Việt, Thể giao tử"
+  - en: sporophyte
+    vi: thể bào tử
+    home: P1
+    source: "Wikipedia tiếng Việt, Thể bào tử"
+  - en: prothallus
+    vi: nguyên tản
+    home: P1
+    source: "Wikipedia tiếng Việt, Nguyên tản"
+    note: the free-living gametophyte of a fern
+  - en: rhizoid
+    vi: rễ giả
+    home: P1
+    source: "Wikipedia tiếng Việt, Nguyên tản"
+  - en: archegonium
+    vi: túi noãn
+    home: P1
+    source: "Wikipedia tiếng Việt, Nguyên tản"
+  - en: sporangium
+    vi: túi bào tử
+    home: P1
+    source: "Wikipedia tiếng Việt, Nguyên tản"
+  - en: antheridium
+    vi: túi đực
+    home: P1
+    source: "Wikipedia tiếng Việt, Nguyên tản"
+  - en: coleoptile
+    vi: bao lá mầm
+    home: P1
+    source: "Giáo trình Sinh lý thực vật, Nhà xuất bản Đại học Huế, 2021"
+    note: the sheath round the first leaf of a grass seedling
+  - en: pulvinus
+    vi: thể gối
+    home: P1
+    source: "Giáo trình Sinh lý thực vật, Nhà xuất bản Đại học Huế, 2021"
+    note: the joint of a leaf that moves by a change of turgor
+  - en: motor cell
+    vi: tế bào vận động
+    home: P1
+    source: "Giáo trình Sinh lý thực vật, Nhà xuất bản Đại học Huế, 2021"
+  - en: thigmotropism
+    vi: hướng tiếp xúc
+    home: P1
+    source: https://vndoc.com/chuyen-de-sinh-hoc-11-huong-dong-181945
+  - en: root nodule
+    vi: nốt sần
+    home: P1
+    source: "Wikipedia tiếng Việt, Nốt sần"
+    note: the organ round nitrogen-fixing bacteria on the root of a legume
+  - en: haustorium
+    vi: giác mút
+    home: P1
+    source: "Wikipedia tiếng Việt, Giác mút"
+    note: the organ by which a parasitic plant draws from its host
+  - en: sepal
+    vi: lá đài
+    home: P1
+    source: "Wikipedia tiếng Việt, Hoa"
+    note: all sepals together are the đài hoa (calyx)
+  - en: petal
+    vi: cánh hoa
+    home: P1
+    source: "Wikipedia tiếng Việt, Hoa"
+    note: all petals together are the tràng hoa (corolla)
+  - en: anther
+    vi: bao phấn
+    home: P1
+    source: "Wikipedia tiếng Việt, Hoa"
+  - en: filament of a stamen
+    vi: chỉ nhị
+    home: P1
+    source: "Wikipedia tiếng Việt, Hoa"
+  - en: carpel
+    vi: lá noãn
+    home: P1
+    source: "Wikipedia tiếng Việt, Hoa"
+  - en: ovary of a flower
+    vi: bầu nhuỵ
+    home: P1
+    source: "Wikipedia tiếng Việt, Hoa"
+    note: the ovary of an animal is the buồng trứng
+  - en: style
+    vi: vòi nhuỵ
+    home: P1
+    source: "Wikipedia tiếng Việt, Hoa"
+  - en: stigma
+    vi: đầu nhuỵ
+    home: P1
+    source: "Wikipedia tiếng Việt, Hoa"
+  - en: ovule
+    vi: noãn
+    home: P1
+    source: "Wikipedia tiếng Việt, Hoa"
+    note: noãn is also in use for the human egg cell
+  - en: pollen tube
+    vi: ống phấn
+    home: P1
+    source: "Wikipedia tiếng Việt, Thụ tinh kép"
+  - en: micropyle
+    vi: lỗ noãn
+    home: P1
+    source: "Wikipedia tiếng Việt, Thụ tinh kép"
+  - en: embryo sac
+    vi: túi phôi
+    home: P1
+    source: "Wikipedia tiếng Việt, Thụ tinh kép"
+  - en: central cell
+    vi: tế bào trung tâm
+    home: P1
+    source: "Wikipedia tiếng Việt, Thụ tinh kép"
+  - en: synergid
+    vi: tế bào kèm
+    home: P1
+    source: "Wikipedia tiếng Việt, Thụ tinh kép"
+  - en: self-pollination
+    vi: tự thụ phấn
+    home: P1
+    source: "Wikipedia tiếng Việt, Tự thụ phấn"
+  - en: self-incompatibility
+    vi: tự không tương thích
+    home: P1
+    source: "Wikipedia tiếng Việt, Tự thụ phấn"
+  - en: Casparian strip
+    vi: đai Caspari
+    home: P1
+    source: "Wikipedia tiếng Việt, Đai Caspari"
+    note: the waterproof band in the walls of the ring of cells round the middle of a root
+  - en: aerenchyma
+    vi: mô khí
+    home: P1
+    source: "Wikipedia tiếng Việt, Mô khí"
+    note: tissue with large air spaces
   - en: health claim
     vi: công bố khuyến cáo sức khoẻ
     home: F12

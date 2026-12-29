@@ -1,0 +1,28 @@
+{
+  "co2_back_g": 26.0902,
+  "co2_in_g": 63.281,
+  "dark_share_of_respiration": 0.4837,
+  "days": 60,
+  "hours_of_light": 12,
+  "largest_gap_of_a_day_ng": 0,
+  "lightest_after_day": 8,
+  "lightest_dry_g": 0.3194,
+  "made_up_numbers": true,
+  "oxygen_out_g": 46.0225,
+  "oxygen_used_g": 18.9747,
+  "plant_dry_g": 25.7573,
+  "respired_share_of_sugar_made": 0.4123,
+  "rule_g": {
+    "carbon_dioxide_in": 44,
+    "oxygen_out": 32,
+    "sugar_units_out": 30,
+    "water_in": 18
+  },
+  "seed_dry_g": 0.4,
+  "simulated": true,
+  "starved": false,
+  "sugar_made_g": 43.1461,
+  "sugar_respired_g": 17.7888,
+  "water_back_g": 10.6733,
+  "water_in_g": 25.8877
+}
