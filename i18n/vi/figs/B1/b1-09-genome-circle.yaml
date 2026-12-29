@@ -1,0 +1,24 @@
+# B1, Chapter 9, fig:b1-09-genome-circle. The genome of E. coli K-12.
+"4,641,652": "4 641 652"
+"base pairs": "cặp base"
+"start": "đầu"
+"end": "cuối"
+"genes, one strand": "gene, mạch này"
+"genes, the other": "gene, mạch kia"
+"ribosomal RNA": "RNA ribosome"
+"virus remains": "dấu vết virus"
+"1,000 base pairs": "1 000 cặp base"
+"$0.5$": "$0{,}5$"
+"$1.0$": "$1{,}0$"
+"$1.5$": "$1{,}5$"
+"$2.0$": "$2{,}0$"
+"$2.5$": "$2{,}5$"
+"$3.0$": "$3{,}0$"
+"$3.5$": "$3{,}5$"
+"$4.0$": "$4{,}0$"
+"$4.5$": "$4{,}5$"
+'\textit{lacA}': '\textit{lacA}'
+'\textit{lacY}': '\textit{lacY}'
+'\textit{lacZ}': '\textit{lacZ}'
+'\textit{lacI}': '\textit{lacI}'
+'\textit{mhpA}': '\textit{mhpA}'
