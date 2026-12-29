@@ -1,0 +1,12 @@
+key: cherf2012
+type: article
+authors: [G. M. Cherf, K. R. Lieberman, H. Rashid, C. E. Lam, K. Karplus, M. Akeson]
+title: 'Automated forward and reverse ratcheting of DNA in a nanopore at 5-Å precision'
+journal: 'Nature biotechnology'
+volume: 30
+number: '4'
+year: 2012
+pages: '344-348'
+doi: 10.1038/nbt.2147
+open: true
+note: 'A copying enzyme as a brake on a thread in a pore.'

@@ -25,6 +25,13 @@
     vi: muỗi vằn
   taxid: 7159
   note: It carries dengue. The Vietnamese name also covers Aedes albopictus.
+- id: aequorea-victoria
+  name: Aequorea victoria
+  common:
+    en: crystal jelly
+    vi: sứa pha lê
+  taxid: 6100
+  note: The jellyfish of aequorin and of green fluorescent protein. The Vietnamese name is a translation of the English one.
 - id: aesculus-hippocastanum
   name: Aesculus hippocastanum
   common:
@@ -660,6 +667,12 @@
     en: silver moss
   taxid: 37413
   note: A small moss of walls and paving stones, in towns all over the world.
+- id: brachylophosaurus-canadensis
+  name: Brachylophosaurus canadensis
+  common:
+    en: a duck-billed dinosaur
+    vi: khủng long mỏ vịt
+  taxid: 643745
 - id: bubalus-bubalis
   name: Bubalus bubalis
   common:
@@ -2582,6 +2595,12 @@
     en: orange jasmine
     vi: nguyệt quới
   taxid: 43711
+- id: mammut-americanum
+  name: Mammut americanum
+  common:
+    en: American mastodon
+    vi: voi răng mấu châu Mỹ
+  taxid: 39053
 - id: manduca-sexta
   name: Manduca sexta
   common:
@@ -4434,6 +4453,12 @@
   common:
     en: purple sea urchin
   taxid: 7668
+- id: struthio-camelus
+  name: Struthio camelus
+  common:
+    en: ostrich
+    vi: đà điểu châu Phi
+  taxid: 8801
 - id: stygotantulus-stocki
   name: Stygotantulus stocki
   note: One of the smallest arthropods known. The copy of the NCBI Taxonomy that was checked has no number for it.
@@ -4853,6 +4878,12 @@
     vi: phẩy khuẩn tả
   taxid: 666
   marks: [pathogen]
+- id: tyrannosaurus-rex
+  name: Tyrannosaurus rex
+  common:
+    en: tyrannosaur
+    vi: khủng long bạo chúa
+  taxid: 436495
 - id: vibrio-natriegens
   name: Vibrio natriegens
   taxid: 691

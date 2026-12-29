@@ -1,0 +1,34 @@
+code: F7
+title: Phương pháp phòng thí nghiệm
+slug: laboratory-methods
+source: content/F7-laboratory-methods/volume.yaml
+source_hash: "2cacf953"
+translator: agent:f7-setup
+reviewed_by: ""
+description: >-
+  Chưa ai nhìn thấy một phân tử protein bằng mắt thường. Ta biết về protein qua các vạch trên gel, các chấm trên biểu đồ và các đỉnh trên phổ, mà thứ nào trong số đó cũng có thể đánh lừa ta. Tập sách này giải thích các phương pháp thường dùng trong phòng thí nghiệm hoạt động ra sao: li tâm, cột sắc ký, điện di, đo ánh sáng, nhân bản, nối và đọc trình tự DNA, kháng thể, khối phổ và phép đo từng tế bào. Với mỗi phương pháp, sách hỏi nó dựa trên sự kiện vật lí nào, một kết quả tốt trông ra sao, và đối chứng nào phát hiện được một kết quả sai. Sách dạy bạn đọc và đánh giá bằng chứng, không phải là sổ tay thao tác thí nghiệm.
+level: undergraduate
+year: 2
+budget: 420
+prerequisites: [M1, F4]
+math3: []
+physics3: []
+lean_lib: F7
+status: draft
+chapters:
+  - 01-from-sample-to-number
+  - 02-controls-for-a-method
+  - 03-knowing-your-material
+  - 04-safe-and-correct
+  - 05-spinning
+  - 06-columns
+  - 07-gels
+  - 08-light-as-a-ruler
+  - 09-copying
+  - 10-joining
+  - 11-reading-the-order
+  - 12-interfering
+  - 13-antibodies
+  - 14-weighing
+  - 15-one-cell-at-a-time
+  - 16-reading-a-methods-section

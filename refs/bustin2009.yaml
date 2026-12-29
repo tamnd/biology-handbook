@@ -1,0 +1,12 @@
+key: bustin2009
+type: article
+authors: [Stephen A. Bustin, Vladimir Benes, Jeremy A. Garson, Jan Hellemans, Jim Huggett, Mikael Kubista, Reinhold Mueller, Tania Nolan, Michael W. Pfaffl, Gregory L. Shipley, Jo Vandesompele, Carl T. Wittwer]
+title: 'The MIQE Guidelines: Minimum Information for Publication of Quantitative Real-Time PCR Experiments'
+journal: 'Clinical Chemistry'
+volume: 55
+number: 4
+year: 2009
+pages: '611-622'
+doi: 10.1373/clinchem.2008.112797
+open: false
+note: A list of what a paper has to report about a copying measurement. Read as an abstract only.

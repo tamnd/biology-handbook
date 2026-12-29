@@ -1,0 +1,12 @@
+key: travers2010
+type: article
+authors: [K. J. Travers, C. S. Chin, D. R. Rank, J. S. Eid, S. W. Turner]
+title: 'A flexible and efficient template format for circular consensus sequencing and SNP detection'
+journal: 'Nucleic acids research'
+volume: 38
+number: '15'
+year: 2010
+pages: 'e159'
+doi: 10.1093/nar/gkq543
+open: true
+note: 'A double strand closed to a circle with a loop at each end.'

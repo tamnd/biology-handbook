@@ -1,12 +1,12 @@
 key: hindson2011
 type: article
-authors: ['Benjamin J. Hindson', 'Kevin D. Ness', 'Donald A. Masquelier', 'Phillip Belgrader', 'Nicholas J. Heredia', 'Anthony J. Makarewicz', others]
-title: 'High-Throughput Droplet Digital PCR System for Absolute Quantitation of DNA Copy Number'
-journal: 'Analytical Chemistry'
+authors: [Benjamin J. Hindson, Kevin D. Ness, Donald A. Masquelier, Phillip Belgrader, Nicholas J. Heredia, Anthony J. Makarewicz, Isaac J. Bright, Michael Y. Lucero, Amy L. Hiddessen, Tina C. Legler, Bill W. Colston]
+title: High-throughput droplet digital PCR system for absolute quantitation of DNA copy number
+journal: Analytical Chemistry
 volume: 83
 number: 22
 year: 2011
 pages: '8604-8610'
 doi: 10.1021/ac202028g
 open: true
-note: 'A sample is split into about 20,000 drops of one nanolitre, and the empty drops give the number of copies.'
+note: "A drop of 20 microlitres is split into about 20,000 droplets of one nanolitre, and each is read as bright or dark. The list of authors is shortened: 27 more stand between the last two."

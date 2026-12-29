@@ -1,0 +1,12 @@
+key: newman2006
+type: article
+authors: [John R. S. Newman, Sina Ghaemmaghami, Jan Ihmels, David K. Breslow, Matthew Noble, Joseph L. DeRisi, Jonathan S. Weissman]
+title: 'Single-cell proteomic analysis of S. cerevisiae reveals the architecture of biological noise'
+journal: 'Nature'
+volume: 441
+number: 7095
+year: 2006
+pages: '840-846'
+doi: 10.1038/nature04785
+open: false
+note: 'More than 2,500 yeast proteins joined to GFP, counted cell by cell. Used from the abstract.'

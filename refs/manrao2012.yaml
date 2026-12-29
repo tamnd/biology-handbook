@@ -1,0 +1,12 @@
+key: manrao2012
+type: article
+authors: [E. A. Manrao, I. M. Derrington, A. H. Laszlo, K. W. Langford, M. K. Hopper, N. Gillgren, M. Pavlenok, M. Niederweis, J. H. Gundlach]
+title: 'Reading DNA at single-nucleotide resolution with a mutant MspA nanopore and phi29 DNA polymerase'
+journal: 'Nature biotechnology'
+volume: 30
+number: '4'
+year: 2012
+pages: '349-353'
+doi: 10.1038/nbt.2171
+open: true
+note: 'Known DNA read as steps of current. Read in part.'

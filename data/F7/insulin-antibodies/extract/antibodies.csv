@@ -1,0 +1,5 @@
+antibody,host,made_against,stain_islet_cells,stain_other_gland_cells,stain_score,stain_against_rna,blot_score,blot_note
+HPA004932,rabbit,fragment of 77 residues,high,not detected,enhanced,high consistency,enhanced,"band of the predicted size with additional bands, in cells made to hold the protein"
+CAB000048,mouse,not known,high,not detected,enhanced,high consistency,uncertain,single band larger than predicted
+CAB012098,rabbit,synthetic peptide,high,not detected,enhanced,medium consistency,uncertain,single band larger than predicted
+CAB053843,mouse,recombinant protein,high,not detected,enhanced,high consistency,uncertain,no bands detected

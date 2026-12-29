@@ -1,0 +1,12 @@
+key: eliasgygi2007
+type: article
+authors: [Joshua E. Elias, Steven P. Gygi]
+title: 'Target-decoy search strategy for increased confidence in large-scale protein identifications by mass spectrometry'
+journal: 'Nature Methods'
+volume: 4
+number: 3
+year: 2007
+pages: '207-214'
+doi: 10.1038/nmeth1019
+open: false
+note: 'Search the real sequences together with wrong ones, and count the wrong ones that win.'

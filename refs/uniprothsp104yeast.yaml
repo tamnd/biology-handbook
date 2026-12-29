@@ -1,0 +1,9 @@
+key: uniprothsp104yeast
+type: database
+authors: [UniProt Consortium]
+title: 'HS104_YEAST, Heat shock protein 104, entry P31539'
+publisher: UniProt
+year: 2026
+url: https://www.uniprot.org/uniprotkb/P31539
+open: true
+note: '908 residues and a mass of 102,035. The entry gives 32,800 molecules for a yeast cell that grows without stress.'

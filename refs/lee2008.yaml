@@ -1,0 +1,12 @@
+key: lee2008
+type: article
+authors: [Jamie A. Lee, Josef Spidlen, Keith Boyce, Jennifer Cai, Nicholas Crosbie, Mark Dalphin, Jeff Furlong, Maura Gasparetto, Michael Goldberg, Elizabeth M. Goralczyk, Bill Hyun, Kirstin Jansen, Tobias Kollmann, Megan Kong, Robert Leif, Shannon McWeeney, Thomas D. Moloshok, Wayne Moore, Garry Nolan, John Nolan, Janko Nikolich-Zugich, David Parrish, Barclay Purcell, Yu Qian, Biruntha Selvaraj, Clayton Smith, Olga Tchuvatkina, Anne Wertheimer, Peter Wilkinson, Christopher Wilson, James Wood, Robert Zigon, Richard H. Scheuermann, Ryan R. Brinkman]
+title: 'MIFlowCyt: the minimum information about a flow cytometry experiment'
+journal: 'Cytometry Part A'
+volume: 73
+number: 10
+year: 2008
+pages: '926-930'
+doi: 10.1002/cyto.a.20623
+open: true
+note: 'What a paper has to tell about samples, instrument and gates. Used from the abstract.'

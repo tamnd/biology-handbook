@@ -2176,11 +2176,495 @@
     vi: tách dòng phân tử
   home: F7/10-joining
   prerequisites: [polymerase-chain-reaction]
+- id: epitope
+  term:
+    en: epitope
+    vi: epitope
+  forms:
+    en: [epitopes]
+  home: F7/13-antibodies
+  prerequisites: []
+- id: monoclonal-antibody
+  term:
+    en: monoclonal antibody
+    vi: kháng thể đơn dòng
+  forms:
+    en: [monoclonal antibodies]
+  home: F7/13-antibodies
+  prerequisites: [epitope]
 - id: western-blot
   term:
     en: western blot
+    vi: thấm protein (western blot)
   home: F7/13-antibodies
   prerequisites: [gel-electrophoresis]
+- id: calibration-line
+  term:
+    en: calibration line
+    vi: đường chuẩn
+  forms:
+    en: [calibration lines]
+  home: F7/01-from-sample-to-number/06-a-line-of-known-samples
+  prerequisites: []
+- id: limit-of-detection
+  term:
+    en: limit of detection
+    vi: giới hạn phát hiện
+  forms:
+    en: [limits of detection]
+  home: F7/01-from-sample-to-number/06-a-line-of-known-samples
+  prerequisites: [calibration-line, blank]
+- id: recovery-of-a-step
+  term:
+    en: recovery of a step
+    vi: độ thu hồi của một bước
+  home: F7/01-from-sample-to-number/03-what-is-lost-on-the-way
+  prerequisites: []
+- id: random-error
+  term:
+    en: random error
+    vi: sai số ngẫu nhiên
+  forms:
+    en: [random errors]
+  home: F7/01-from-sample-to-number/05-noise-and-lean
+  prerequisites: [standard-deviation]
+- id: systematic-error
+  term:
+    en: systematic error
+    vi: sai số hệ thống
+  forms:
+    en: [systematic errors]
+  home: F7/01-from-sample-to-number/05-noise-and-lean
+  prerequisites: [random-error]
+- id: loading-control
+  term:
+    en: loading control
+    vi: đối chứng nạp mẫu
+  forms:
+    en: [loading controls]
+  home: F7/02-controls-for-a-method/04-was-the-same-amount-loaded
+  prerequisites: [positive-control]
+- id: no-template-control
+  term:
+    en: control with no template
+    vi: đối chứng không khuôn
+  forms:
+    en: [controls with no template]
+  home: F7/02-controls-for-a-method/01-a-band-in-the-empty-lane
+  prerequisites: [blank]
+- id: spike-control
+  term:
+    en: spike control
+    vi: đối chứng thêm chuẩn
+  forms:
+    en: [spike controls]
+  home: F7/02-controls-for-a-method/02-a-sample-that-must-say-yes
+  prerequisites: [positive-control]
+- id: cell-line
+  term:
+    en: cell line
+    vi: dòng tế bào nuôi cấy
+  forms:
+    en: [cell lines]
+  home: F7/03-knowing-your-material/01-a-bottle-with-the-wrong-name
+  prerequisites: []
+- id: str-profile
+  term:
+    en: STR profile
+    vi: hồ sơ STR
+  forms:
+    en: [STR profiles]
+  home: F7/03-knowing-your-material/03-a-profile-of-repeats
+  prerequisites: [cell-line]
+- id: misidentified-cell-line
+  term:
+    en: misidentified cell line
+    vi: dòng tế bào sai tên
+  forms:
+    en: [misidentified cell lines]
+  home: F7/03-knowing-your-material/01-a-bottle-with-the-wrong-name
+  prerequisites: [cell-line]
+- id: mycoplasma-contamination
+  term:
+    en: mycoplasma contamination
+    vi: nhiễm mycoplasma
+  forms:
+    en: [contamination with mycoplasma]
+  home: F7/03-knowing-your-material/04-an-uninvited-guest-in-the-dish
+  prerequisites: [cell-line]
+- id: inbred-strain
+  term:
+    en: inbred strain
+    vi: chủng cận huyết
+  forms:
+    en: [inbred strains]
+  home: F7/03-knowing-your-material/05-strains-that-drift
+  prerequisites: []
+- id: substrain
+  term:
+    en: substrain
+    vi: chủng phụ
+  forms:
+    en: [substrains]
+  home: F7/03-knowing-your-material/05-strains-that-drift
+  prerequisites: [inbred-strain]
+- id: risk-assessment
+  term:
+    en: risk assessment
+    vi: đánh giá nguy cơ
+  forms:
+    en: [risk assessments]
+  home: F7/04-safe-and-correct/02-a-hazard-is-not-a-risk
+  prerequisites: []
+- id: biosafety-level
+  term:
+    en: biosafety level
+    vi: cấp độ an toàn sinh học
+  forms:
+    en: [biosafety levels]
+  home: F7/04-safe-and-correct/04-four-levels-of-a-room
+  prerequisites: [risk-assessment]
+- id: operating-procedure
+  term:
+    en: operating procedure
+    vi: quy trình thao tác
+  forms:
+    en: [operating procedures]
+  home: F7/04-safe-and-correct/06-a-page-that-another-can-follow
+  prerequisites: []
+- id: relative-centrifugal-force
+  term:
+    en: relative centrifugal force
+    vi: lực li tâm tương đối
+  home: F7/05-spinning
+  prerequisites: [centrifugation]
+- id: sedimentation-coefficient
+  term:
+    en: sedimentation coefficient
+    vi: hệ số lắng
+  forms:
+    en: [sedimentation coefficients]
+  home: F7/05-spinning
+  prerequisites: [relative-centrifugal-force]
+- id: differential-centrifugation
+  term:
+    en: differential centrifugation
+    vi: li tâm phân đoạn
+  home: F7/05-spinning
+  prerequisites: [relative-centrifugal-force]
+- id: gradient-centrifugation
+  term:
+    en: centrifugation in a gradient
+    vi: li tâm trong gradient
+  home: F7/05-spinning
+  prerequisites: [relative-centrifugal-force]
+- id: marker-of-a-fraction
+  term:
+    en: marker of a fraction
+    vi: chỉ dấu của một phân đoạn
+  forms:
+    en: [markers of a fraction]
+  home: F7/05-spinning
+  prerequisites: [differential-centrifugation]
+- id: theoretical-plate
+  term:
+    en: theoretical plate
+    vi: đĩa lí thuyết
+  forms:
+    en: [theoretical plates]
+  home: F7/06-columns
+  prerequisites: [chromatography]
+- id: ion-exchange-chromatography
+  term:
+    en: ion exchange chromatography
+    vi: sắc ký trao đổi ion
+  home: F7/06-columns
+  prerequisites: [chromatography]
+- id: size-exclusion-chromatography
+  term:
+    en: size exclusion chromatography
+    vi: sắc ký loại trừ kích thước
+  home: F7/06-columns
+  prerequisites: [chromatography]
+- id: affinity-chromatography
+  term:
+    en: affinity chromatography
+    vi: sắc ký ái lực
+  home: F7/06-columns
+  prerequisites: [chromatography]
+- id: affinity-tag
+  term:
+    en: affinity tag
+    vi: nhãn ái lực
+  forms:
+    en: [affinity tags]
+  home: F7/06-columns
+  prerequisites: [affinity-chromatography]
+- id: chromatographic-resolution
+  term:
+    en: resolution of two peaks
+    vi: độ phân giải của hai đỉnh
+  home: F7/06-columns
+  prerequisites: [theoretical-plate]
+- id: size-ladder
+  term:
+    en: size ladder
+  forms:
+    en: [size ladders]
+  home: F7/07-gels
+  prerequisites: [gel-electrophoresis]
+- id: sds-gel
+  term:
+    en: SDS gel
+  forms:
+    en: [SDS gels]
+  home: F7/07-gels
+  prerequisites: [gel-electrophoresis]
+- id: isoelectric-focusing
+  term:
+    en: isoelectric focusing
+  home: F7/07-gels
+  prerequisites: [gel-electrophoresis, isoelectric-point]
+- id: absorbance
+  term:
+    en: absorbance
+    vi: độ hấp thụ
+  forms:
+    en: [absorbances]
+  home: F7/08-light-as-a-ruler
+  prerequisites: [spectroscopy]
+- id: beer-lambert-law
+  term:
+    en: law of Beer and Lambert
+    vi: định luật Beer và Lambert
+  home: F7/08-light-as-a-ruler
+  prerequisites: [absorbance]
+- id: molar-absorption-coefficient
+  term:
+    en: molar absorption coefficient
+    vi: hệ số hấp thụ mol
+  forms:
+    en: [molar absorption coefficients]
+  home: F7/08-light-as-a-ruler
+  prerequisites: [beer-lambert-law]
+- id: fluorescence
+  term:
+    en: fluorescence
+    vi: huỳnh quang
+  home: F7/08-light-as-a-ruler
+  prerequisites: [absorbance]
+- id: quantum-yield
+  term:
+    en: quantum yield
+    vi: hiệu suất lượng tử
+  forms:
+    en: [quantum yields]
+  home: F7/08-light-as-a-ruler
+  prerequisites: [fluorescence]
+- id: photobleaching
+  term:
+    en: photobleaching
+    vi: tẩy quang
+  home: F7/08-light-as-a-ruler
+  prerequisites: [fluorescence]
+- id: green-fluorescent-protein
+  term:
+    en: green fluorescent protein
+    vi: protein huỳnh quang lục
+  home: F7/08-light-as-a-ruler
+  prerequisites: [fluorescence]
+- id: quantitative-pcr
+  term:
+    en: quantitative PCR
+    vi: PCR định lượng
+  home: F7/09-copying
+  prerequisites: [polymerase-chain-reaction, fluorescence]
+- id: quantification-cycle
+  term:
+    en: quantification cycle
+    vi: chu kì định lượng
+  forms:
+    en: [quantification cycles]
+  home: F7/09-copying
+  prerequisites: [quantitative-pcr]
+- id: digital-pcr
+  term:
+    en: digital PCR
+    vi: PCR kĩ thuật số
+  home: F7/09-copying
+  prerequisites: [polymerase-chain-reaction]
+- id: cloning-vector
+  term:
+    en: cloning vector
+    vi: vector tách dòng
+  forms:
+    en: [cloning vectors]
+  home: F7/10-joining
+  prerequisites: [molecular-cloning]
+- id: reporter-gene
+  term:
+    en: reporter gene
+    vi: gene báo cáo
+  forms:
+    en: [reporter genes]
+  home: F7/10-joining
+  prerequisites: [green-fluorescent-protein]
+- id: fusion-protein
+  term:
+    en: fusion protein
+    vi: protein dung hợp
+  forms:
+    en: [fusion proteins]
+  home: F7/10-joining
+  prerequisites: [reporter-gene]
+- id: sanger-sequencing
+  term:
+    en: Sanger sequencing
+    vi: giải trình tự Sanger
+  home: F7/11-reading-the-order
+  prerequisites: [gel-electrophoresis]
+- id: short-read-sequencing
+  term:
+    en: short-read sequencing
+    vi: giải trình tự đoạn đọc ngắn
+  home: F7/11-reading-the-order
+  prerequisites: []
+- id: long-read-sequencing
+  term:
+    en: long-read sequencing
+    vi: giải trình tự đoạn đọc dài
+  home: F7/11-reading-the-order
+  prerequisites: []
+- id: read-depth
+  term:
+    en: read depth
+    vi: độ sâu đọc
+  forms:
+    en: [read depths]
+  home: F7/11-reading-the-order
+  prerequisites: [short-read-sequencing]
+- id: gene-knockout
+  term:
+    en: gene knockout
+    vi: loại bỏ gene
+  forms:
+    en: [gene knockouts]
+  home: F7/12-interfering
+  prerequisites: []
+- id: gene-knockdown
+  term:
+    en: gene knockdown
+    vi: giảm biểu hiện gene
+  forms:
+    en: [gene knockdowns]
+  home: F7/12-interfering
+  prerequisites: []
+- id: rescue-experiment
+  term:
+    en: rescue experiment
+    vi: thí nghiệm phục hồi
+  forms:
+    en: [rescue experiments]
+  home: F7/12-interfering
+  prerequisites: [gene-knockout]
+- id: off-target-effect
+  term:
+    en: off-target effect
+    vi: tác động ngoài đích
+  forms:
+    en: [off-target effects]
+  home: F7/12-interfering
+  prerequisites: []
+- id: secondary-antibody
+  term:
+    en: secondary antibody
+    vi: kháng thể thứ hai
+  forms:
+    en: [secondary antibodies]
+  home: F7/13-antibodies
+  prerequisites: []
+- id: elisa
+  term:
+    en: ELISA
+    vi: ELISA
+  forms:
+    en: [ELISAs]
+  home: F7/13-antibodies
+  prerequisites: [absorbance]
+- id: immunostaining
+  term:
+    en: immunostaining
+    vi: nhuộm miễn dịch
+  home: F7/13-antibodies
+  prerequisites: [fluorescence]
+- id: knockout-control
+  term:
+    en: knockout control
+    vi: đối chứng bất hoạt gene
+  forms:
+    en: [knockout controls]
+  home: F7/13-antibodies
+  prerequisites: [gene-knockout, western-blot]
+- id: mass-to-charge-ratio
+  term:
+    en: mass-to-charge ratio
+    vi: tỉ số khối lượng trên điện tích
+  forms:
+    en: [mass-to-charge ratios]
+  home: F7/14-weighing
+  prerequisites: [mass-spectrometry]
+- id: tandem-mass-spectrum
+  term:
+    en: tandem mass spectrum
+    vi: phổ khối hai lần
+  forms:
+    en: [tandem mass spectra]
+  home: F7/14-weighing
+  prerequisites: [mass-to-charge-ratio]
+- id: target-decoy-search
+  term:
+    en: target-decoy search
+    vi: tìm kiếm có mồi nhử
+  forms:
+    en: [target-decoy searches]
+  home: F7/14-weighing
+  prerequisites: [tandem-mass-spectrum]
+- id: flow-cytometry
+  term:
+    en: flow cytometry
+    vi: đo tế bào theo dòng chảy
+  home: F7/15-one-cell-at-a-time
+  prerequisites: [fluorescence]
+- id: cytometry-gate
+  term:
+    en: gate in flow cytometry
+    vi: cổng trong phép đo dòng chảy
+  forms:
+    en: [gates in flow cytometry]
+  home: F7/15-one-cell-at-a-time
+  prerequisites: [flow-cytometry]
+- id: spectral-spillover
+  term:
+    en: spillover of a dye
+    vi: sự lẫn màu của một thuốc nhuộm
+  home: F7/15-one-cell-at-a-time
+  prerequisites: [flow-cytometry]
+- id: methods-section
+  term:
+    en: methods section
+    vi: phần phương pháp
+  forms:
+    en: [methods sections]
+  home: F7/16-reading-a-methods-section
+  prerequisites: []
+- id: research-resource-identifier
+  term:
+    en: research resource identifier
+    vi: mã định danh tài nguyên nghiên cứu
+  forms:
+    en: [research resource identifiers]
+  home: F7/16-reading-a-methods-section
+  prerequisites: [methods-section]
 
 # F8 Physical Chemistry for Biology
 - id: boltzmann-factor

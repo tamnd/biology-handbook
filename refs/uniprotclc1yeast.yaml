@@ -1,0 +1,9 @@
+key: uniprotclc1yeast
+type: database
+authors: [UniProt Consortium]
+title: 'CLC1_YEAST, Clathrin light chain, entry P17891'
+publisher: UniProt
+year: 2026
+url: https://www.uniprot.org/uniprotkb/P17891
+open: true
+note: '233 residues and a mass of 26,532. In the sequence 64 residues are aspartic or glutamic acid.'

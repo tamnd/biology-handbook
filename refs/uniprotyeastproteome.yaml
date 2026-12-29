@@ -1,0 +1,9 @@
+key: uniprotyeastproteome
+type: database
+authors: [UniProt Consortium]
+title: 'Proteome UP000002311, Saccharomyces cerevisiae (strain ATCC 204508 / S288c)'
+publisher: UniProt
+year: 2026
+url: https://www.uniprot.org/proteomes/UP000002311
+open: true
+note: '6,067 proteins in release 2026_04. F7 Chapter 14 cuts them by the rule of trypsin and counts the pieces.'

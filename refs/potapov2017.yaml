@@ -1,0 +1,12 @@
+key: potapov2017
+type: article
+authors: [Vladimir Potapov, Jennifer L. Ong]
+title: Examining sources of error in PCR by single-molecule sequencing
+journal: PLOS ONE
+volume: 12
+number: 1
+year: 2017
+pages: 'e0169774'
+doi: 10.1371/journal.pone.0169774
+open: true
+note: "The slips of several copying enzymes, read on single molecules. Taq makes 1.5 slips in 10,000 letters for each doubling, and Q5 about 5 in ten million."

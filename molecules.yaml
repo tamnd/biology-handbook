@@ -947,6 +947,17 @@
   uniprot: P17302
   hgnc: HGNC:4274
   hint: the connexin of the heart; six of them make one pore of a gap junction
+- id: crumbs-homolog-1
+  kind: protein
+  name:
+    en: protein crumbs homolog 1
+    vi: protein crumbs homolog 1
+  symbol: CRB1
+  gene: Crb1
+  organism: mus-musculus
+  length: 1405
+  uniprot: Q8VHS2
+  hint: a protein that keeps the cells of the retina in order
 - id: creatine-kinase-m
   kind: protein
   name:
@@ -1171,6 +1182,28 @@
   length: 383
   uniprot: P0A9A6
   hint: a relative of tubulin that forms a ring where a bacterium divides
+- id: gal1
+  kind: protein
+  name:
+    en: galactokinase
+    vi: galactokinase
+  symbol: Gal1
+  gene: GAL1
+  organism: saccharomyces-cerevisiae
+  length: 528
+  uniprot: P04385
+  hint: the first enzyme that works on galactose in yeast
+- id: gal80
+  kind: protein
+  name:
+    en: regulatory protein Gal80
+    vi: protein điều hoà Gal80
+  symbol: Gal80
+  gene: GAL80
+  organism: saccharomyces-cerevisiae
+  length: 435
+  uniprot: P04387
+  hint: a yeast protein that holds the genes for galactose back
 - id: glucose-6-phosphate-dehydrogenase
   kind: protein
   name:
@@ -1298,6 +1331,17 @@
   uniprot: P62993
   hgnc: HGNC:4566
   hint: a small protein of three domains that links two partners at the cell membrane
+- id: green-fluorescent-protein
+  kind: protein
+  name:
+    en: green fluorescent protein
+    vi: protein huỳnh quang lục
+  symbol: GFP
+  gene: GFP
+  organism: aequorea-victoria
+  length: 238
+  uniprot: P42212
+  hint: the protein of a jellyfish that takes in violet or blue light and gives back green light
 - id: gs-alpha
   kind: protein
   name:
@@ -1440,6 +1484,17 @@
   uniprot: P04035
   hgnc: HGNC:5006
   hint: the enzyme of the slow step on the way to cholesterol
+- id: hsp104
+  kind: protein
+  name:
+    en: heat shock protein 104
+    vi: protein sốc nhiệt 104
+  symbol: Hsp104
+  gene: HSP104
+  organism: saccharomyces-cerevisiae
+  length: 908
+  uniprot: P31539
+  hint: a yeast protein that takes clumped proteins apart after heat
 - id: hprt
   kind: protein
   name:
@@ -1664,6 +1719,16 @@
   uniprot: P02545
   hgnc: HGNC:6636
   hint: a protein of the intermediate filaments that line the inside of the nuclear envelope
+- id: maturase-k
+  kind: protein
+  name:
+    en: maturase K
+    vi: maturase K
+  gene: matK
+  organism: arabidopsis-thaliana
+  length: 504
+  uniprot: P56784
+  hint: a protein that helps to splice RNA in the chloroplast
 - id: muscle-glycogen-phosphorylase
   kind: protein
   name:
@@ -1819,6 +1884,17 @@
   uniprot: P12883
   hgnc: HGNC:7577
   hint: a motor that pulls on actin in heart muscle and in slow muscle
+- id: nad-p-transhydrogenase
+  kind: protein
+  name:
+    en: NAD(P) transhydrogenase
+    vi: NAD(P) transhydrogenase
+  symbol: NNT
+  gene: Nnt
+  organism: mus-musculus
+  length: 1086
+  uniprot: Q61941
+  hint: an enzyme of the mitochondria that makes NADPH from NADH
 - id: nck1
   kind: protein
   name:
@@ -1853,6 +1929,17 @@
   hgnc: HGNC:11998
   hint: a protein that stops the cell cycle or starts cell death when DNA is damaged
   note: In mice the gene is Trp53 and the protein is p53.
+- id: phosphoglycerate-kinase
+  kind: protein
+  name:
+    en: phosphoglycerate kinase
+    vi: phosphoglycerate kinase
+  symbol: Pgk1
+  gene: PGK1
+  organism: saccharomyces-cerevisiae
+  length: 416
+  uniprot: P00560
+  hint: an enzyme of sugar breakdown that yeast holds in large amounts
 - id: phenylalanine-hydroxylase
   kind: protein
   name:
@@ -2191,6 +2278,16 @@
   uniprot: P07437
   hgnc: HGNC:20778
   hint: the other half of the building block of microtubules
+- id: tubulin-beta-mec-7
+  kind: protein
+  name:
+    en: tubulin beta-1 chain
+    vi: chuỗi tubulin beta-1
+  gene: mec-7
+  organism: caenorhabditis-elegans
+  length: 441
+  uniprot: P12456
+  hint: the tubulin that is abundant in the touch cells of the worm
 - id: tyrosine-phosphatase-cd45
   kind: protein
   name:

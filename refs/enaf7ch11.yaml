@@ -1,0 +1,9 @@
+key: enaf7ch11
+type: database
+authors: [European Nucleotide Archive]
+title: 'Study PRJNA1426933: raw reads of 16 yeast species, runs SRR37344480 and SRR37344447 (strain S288C)'
+publisher: EMBL-EBI
+url: https://www.ebi.ac.uk/ena/browser/view/PRJNA1426933
+year: 2026
+open: true
+note: 'Reads sent in by the VIB-KU Leuven centre, first public in 2026. The start of one short and one long file was read on 2026-12-29.'

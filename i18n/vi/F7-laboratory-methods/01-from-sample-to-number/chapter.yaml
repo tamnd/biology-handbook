@@ -1,0 +1,11 @@
+title: Từ mẫu đến con số
+source: content/F7-laboratory-methods/01-from-sample-to-number/chapter.yaml
+source_hash: "71cc5e29"
+translator: agent:f7-ch01
+reviewed_by: ""
+budget: 26
+concepts: [recovery-of-a-step, random-error, systematic-error, calibration-line, limit-of-detection]
+figures: [f7-01-opening-plate, f7-01-chapter-map, f7-01-chain-strip, f7-01-losses, f7-01-same-data, f7-01-targets-and-balances, f7-01-yeast-squares, f7-01-calibration-line, f7-01-outside-the-line, f7-01-summary]
+sims: []
+data: []
+sources: [uniprothsp104yeast, uniprotpgk1yeast, sanchezlindquist1990, milo2013, ghaemmaghami2003, cumming2007, student1907, student1908, harvey2021, armbrusterpry2008, currie1968, butler2019, schwanhausser2011, schwanhausser2013, li2014abundance]

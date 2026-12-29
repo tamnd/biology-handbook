@@ -84,6 +84,10 @@ The first pull request of each one adds a row here.
 | [`M2/carbon`](M2/carbon/README.md) | M2, 6 | a labelled carbon of an acetyl group in the citric acid cycle, exact and with single molecules | a carbonyl label is gone after the second turn; a methyl label is whole for two turns and then halves in each turn |
 | [`M2/yield`](M2/yield/README.md) | M2, 7 | ATP for one glucose from counts of protons, with no chance | 10, 6 and 4 protons give 2.5 and 1.5 ATP, and 30 or 32 for one glucose; the old whole numbers give 36 or 38 |
 | [`M2/fatloss`](M2/fatloss/README.md) | M2, 11 | the balance of atoms of a fat that burns with oxygen, with exact numbers and no chance | 10 kg of fat and 29 kg of oxygen give 28 kg of carbon dioxide and 11 kg of water; a second fat worked out by hand |
+| [`F7/spin`](F7/spin/README.md) | F7, 5 | balls of three sizes that sink in a turning tube (`lib/ode`), with no chance | the sinking time of a ball at one gravity worked by hand; twice the speed takes a quarter of the time |
+| [`F7/cycles`](F7/cycles/README.md) | F7, 9 | DNA molecules copied by chance in each cycle, 1,000 tubes | the mean N(1 + p)^n; the spread between tubes as in the formula; a tenfold dilution costs 3.32 cycles at p = 1 |
+| [`F7/drops`](F7/drops/README.md) | F7, 9 | molecules that fall by chance into 20,000 wells, 400 runs | the share of empty wells is e^(-m); 10 wells and 10 molecules give 0.9^10 |
+| [`F7/match`](F7/match/README.md) | F7, 14 | made-up spectra of yeast peptides, scored against real and reversed peptides | with random spectra the two halves win equally often; in a mixture the reversed winners are as many as the wrong ones |
 
 ## Shared packages
 

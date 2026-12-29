@@ -13,6 +13,7 @@ P00338	LDHA_HUMAN	yes	LDHA	Homo sapiens	332
 P00439	PH4H_HUMAN	yes	PAH	Homo sapiens	452
 P00492	HPRT_HUMAN	yes	HPRT1 | HPRT	Homo sapiens	218
 P00533	EGFR_HUMAN	yes	EGFR | ERBB | ERBB1 | HER1	Homo sapiens	1210
+P00560	PGK_YEAST	yes	PGK1	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	416
 P00582	DPO1_ECOLI	yes	polA | resA	Escherichia coli (strain K12)	928
 P00698	LYSC_CHICK	yes	LYZ	Gallus gallus	147
 P00722	BGAL_ECOLI	yes	lacZ	Escherichia coli (strain K12)	1024
@@ -42,6 +43,7 @@ P04264	K2C1_HUMAN	yes	KRT1 | KRTA	Homo sapiens	644
 P04385	GAL1_YEAST	yes	GAL1	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	528
 P04397	GAL10_YEAST	yes	GAL10	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	699
 P04386	GAL4_YEAST	yes	GAL4	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	881
+P04387	GAL80_YEAST	yes	GAL80	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	435
 P04637	P53_HUMAN	yes	TP53 | P53	Homo sapiens	393
 P05023	AT1A1_HUMAN	yes	ATP1A1	Homo sapiens	1023
 P05388	RLA0_HUMAN	yes	RPLP0	Homo sapiens	317
@@ -77,6 +79,7 @@ P10408	SECA_ECOLI	yes	secA | azi | pea | prlD	Escherichia coli (strain K12)	901
 P11166	GTR1_HUMAN	yes	SLC2A1 | GLUT1	Homo sapiens	492
 P11217	PYGM_HUMAN	yes	PYGM	Homo sapiens	842
 P11413	G6PD_HUMAN	yes	G6PD	Homo sapiens	515
+P12456	TBB1_CAEEL	yes	mec-7	Caenorhabditis elegans	441
 P12830	CADH1_HUMAN	yes	CDH1 | CDHE | UVO	Homo sapiens	882
 P12883	MYH7_HUMAN	yes	MYH7 | MYHCB	Homo sapiens	1935
 P12931	SRC_HUMAN	yes	SRC | SRC1	Homo sapiens	536
@@ -98,6 +101,7 @@ P28340	DPOD1_HUMAN	yes	POLD1 | POLD	Homo sapiens	1107
 P29218	IMPA1_HUMAN	yes	IMPA1 | IMPA	Homo sapiens	277
 P29972	AQP1_HUMAN	yes	AQP1 | CHIP28	Homo sapiens	269
 P30429	CED4_CAEEL	yes	ced-4	Caenorhabditis elegans	549
+P31539	HS104_YEAST	yes	HSP104	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	908
 P31639	SC5A2_HUMAN	yes	SLC5A2 | SGLT2	Homo sapiens	672
 P33176	KINH_HUMAN	yes	KIF5B | KNS | KNS1	Homo sapiens	963
 P33334	PRP8_YEAST	yes	PRP8 | DBF3 | DNA39 | RNA8 | SLT21 | USA2	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	2413
@@ -107,8 +111,10 @@ P38217	IMB2_YEAST	yes	KAP104	Saccharomyces cerevisiae (strain ATCC 204508 / S288
 P38398	BRCA1_HUMAN	yes	BRCA1 | RNF53	Homo sapiens	1863
 P41181	AQP2_HUMAN	yes	AQP2	Homo sapiens	271
 P41958	CED9_CAEEL	yes	ced-9	Caenorhabditis elegans	280
+P42212	GFP_AEQVI	yes	GFP	Aequorea victoria	238
 P42573	CED3_CAEEL	yes	ced-3	Caenorhabditis elegans	503
 P53841	BSC4_YEAST	yes	BSC4	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	131
+P56784	MATK_ARATH	yes	matK | ycf14	Arabidopsis thaliana	504
 P60709	ACTB_HUMAN	yes	ACTB	Homo sapiens	375
 P62993	GRB2_HUMAN	yes	GRB2 | ASH	Homo sapiens	217
 P63015	PAX6_MOUSE	yes	Pax6 | Pax-6 | Sey	Mus musculus	422
@@ -146,6 +152,8 @@ Q8TCQ1	MARH1_HUMAN	yes	MARCHF1 | MARCH1 | RNF171	Homo sapiens	289
 Q8WYJ6	SEPT1_HUMAN	yes	SEPTIN1 | DIFF6 | PNUTL3 | SEPT1	Homo sapiens	372
 Q9NQW8	CNGB3_HUMAN	yes	CNGB3	Homo sapiens	809
 Q9S7Z8	PIN3_ARATH	yes	PIN3	Arabidopsis thaliana	640
+Q61941	NNTM_MOUSE	yes	Nnt	Mus musculus	1086
+Q8VHS2	CRUM1_MOUSE	yes	Crb1	Mus musculus	1405
 Q8WZ42	TITIN_HUMAN	yes	TTN	Homo sapiens	34350
 Q9JIT0	LMBR1_MOUSE	yes	Lmbr1	Mus musculus	490
 Q9Y4I1	MYO5A_HUMAN	yes	MYO5A | MYH12	Homo sapiens	1855

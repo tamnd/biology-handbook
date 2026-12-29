@@ -1,0 +1,9 @@
+key: uniprotpgk1yeast
+type: database
+authors: [UniProt Consortium]
+title: 'PGK_YEAST, Phosphoglycerate kinase, entry P00560'
+publisher: UniProt
+year: 2026
+url: https://www.uniprot.org/uniprotkb/P00560
+open: true
+note: '416 residues and a mass of 44,738. The entry gives 314,000 molecules for a yeast cell that grows without stress.'

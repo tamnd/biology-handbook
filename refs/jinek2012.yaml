@@ -1,0 +1,12 @@
+key: jinek2012
+type: article
+authors: [Martin Jinek, Krzysztof Chylinski, Ines Fonfara, Michael Hauer, Jennifer A. Doudna, Emmanuelle Charpentier]
+title: 'A programmable dual-RNA-guided DNA endonuclease in adaptive bacterial immunity'
+journal: 'Science'
+volume: 337
+number: 6096
+year: 2012
+pages: '816-821'
+doi: 10.1126/science.1225829
+open: false
+note: 'Cas9 cuts both strands of DNA at a place that a short RNA chooses. Read as an abstract only.'

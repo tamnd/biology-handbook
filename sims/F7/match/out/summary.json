@@ -1,0 +1,200 @@
+{
+  "made_up_spectra": true,
+  "mixture": [
+    {
+      "score": 0,
+      "real": 7019,
+      "reversed": 2981,
+      "wrong_among_the_real": 2994
+    },
+    {
+      "score": 1,
+      "real": 7019,
+      "reversed": 2981,
+      "wrong_among_the_real": 2994
+    },
+    {
+      "score": 2,
+      "real": 7018,
+      "reversed": 2981,
+      "wrong_among_the_real": 2993
+    },
+    {
+      "score": 3,
+      "real": 6547,
+      "reversed": 2537,
+      "wrong_among_the_real": 2523
+    },
+    {
+      "score": 4,
+      "real": 4793,
+      "reversed": 914,
+      "wrong_among_the_real": 900
+    },
+    {
+      "score": 5,
+      "real": 3581,
+      "reversed": 174,
+      "wrong_among_the_real": 171
+    },
+    {
+      "score": 6,
+      "real": 2773,
+      "reversed": 36,
+      "wrong_among_the_real": 24
+    },
+    {
+      "score": 7,
+      "real": 2095,
+      "reversed": 6,
+      "wrong_among_the_real": 1
+    },
+    {
+      "score": 8,
+      "real": 1551,
+      "reversed": 0,
+      "wrong_among_the_real": 0
+    },
+    {
+      "score": 9,
+      "real": 1167,
+      "reversed": 0,
+      "wrong_among_the_real": 0
+    },
+    {
+      "score": 10,
+      "real": 842,
+      "reversed": 0,
+      "wrong_among_the_real": 0
+    },
+    {
+      "score": 11,
+      "real": 563,
+      "reversed": 0,
+      "wrong_among_the_real": 0
+    },
+    {
+      "score": 12,
+      "real": 390,
+      "reversed": 0,
+      "wrong_among_the_real": 0
+    },
+    {
+      "score": 13,
+      "real": 253,
+      "reversed": 0,
+      "wrong_among_the_real": 0
+    },
+    {
+      "score": 14,
+      "real": 152,
+      "reversed": 0,
+      "wrong_among_the_real": 0
+    },
+    {
+      "score": 15,
+      "real": 82,
+      "reversed": 0,
+      "wrong_among_the_real": 0
+    },
+    {
+      "score": 16,
+      "real": 50,
+      "reversed": 0,
+      "wrong_among_the_real": 0
+    },
+    {
+      "score": 17,
+      "real": 19,
+      "reversed": 0,
+      "wrong_among_the_real": 0
+    },
+    {
+      "score": 18,
+      "real": 12,
+      "reversed": 0,
+      "wrong_among_the_real": 0
+    },
+    {
+      "score": 19,
+      "real": 7,
+      "reversed": 0,
+      "wrong_among_the_real": 0
+    },
+    {
+      "score": 20,
+      "real": 1,
+      "reversed": 0,
+      "wrong_among_the_real": 0
+    }
+  ],
+  "peaks": 60,
+  "random": [
+    {
+      "score": 0,
+      "real": 5016,
+      "reversed": 4984,
+      "wrong_among_the_real": 5016
+    },
+    {
+      "score": 1,
+      "real": 5016,
+      "reversed": 4984,
+      "wrong_among_the_real": 5016
+    },
+    {
+      "score": 2,
+      "real": 5015,
+      "reversed": 4984,
+      "wrong_among_the_real": 5015
+    },
+    {
+      "score": 3,
+      "real": 4167,
+      "reversed": 4149,
+      "wrong_among_the_real": 4167
+    },
+    {
+      "score": 4,
+      "real": 1290,
+      "reversed": 1252,
+      "wrong_among_the_real": 1290
+    },
+    {
+      "score": 5,
+      "real": 194,
+      "reversed": 175,
+      "wrong_among_the_real": 194
+    },
+    {
+      "score": 6,
+      "real": 25,
+      "reversed": 26,
+      "wrong_among_the_real": 25
+    },
+    {
+      "score": 7,
+      "real": 4,
+      "reversed": 1,
+      "wrong_among_the_real": 4
+    },
+    {
+      "score": 8,
+      "real": 0,
+      "reversed": 1,
+      "wrong_among_the_real": 0
+    }
+  ],
+  "real_peptides": 73,
+  "score_with_at_most_one_percent_reversed": {
+    "score": 7,
+    "real": 2095,
+    "reversed": 6,
+    "wrong_among_the_real": 1
+  },
+  "seed": 20270101,
+  "seen": 0.3,
+  "simulated": true,
+  "spectra_in_each_set": 10000,
+  "true_share": 0.5
+}

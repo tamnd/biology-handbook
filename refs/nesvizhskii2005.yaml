@@ -1,0 +1,12 @@
+key: nesvizhskii2005
+type: article
+authors: [Alexey I. Nesvizhskii, Ruedi Aebersold]
+title: 'Interpretation of shotgun proteomic data: the protein inference problem'
+journal: 'Molecular and Cellular Proteomics'
+volume: 4
+number: 10
+year: 2005
+pages: '1419-1440'
+doi: 10.1074/mcp.r500012-mcp200
+open: true
+note: 'From peptides back to proteins: a peptide that several proteins share does not say which of them was there.'
