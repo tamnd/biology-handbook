@@ -550,7 +550,7 @@
     vi: huyết tương
   forms:
     en: [plasma]
-  home: A2/09-blood-in-the-body
+  home: A2/09-blood-in-the-body/01-a-tube-of-blood-that-stands
   prerequisites: []
 - id: red-blood-cell
   term:
@@ -558,7 +558,7 @@
     vi: hồng cầu
   forms:
     en: [red blood cells]
-  home: A2/09-blood-in-the-body
+  home: A2/09-blood-in-the-body/01-a-tube-of-blood-that-stands
   prerequisites: []
 - id: platelet
   term:
@@ -566,7 +566,7 @@
     vi: tiểu cầu
   forms:
     en: [platelets]
-  home: A2/09-blood-in-the-body
+  home: A2/09-blood-in-the-body/01-a-tube-of-blood-that-stands
   prerequisites: []
 - id: haematocrit
   term:
@@ -574,19 +574,19 @@
     vi: hematocrit
   forms:
     en: [haematocrits]
-  home: A2/09-blood-in-the-body
+  home: A2/09-blood-in-the-body/01-a-tube-of-blood-that-stands
   prerequisites: [red-blood-cell, blood-plasma]
 - id: fibrin
   term:
     en: fibrin
     vi: fibrin
-  home: A2/09-blood-in-the-body
+  home: A2/09-blood-in-the-body/05-threads-that-close-a-wound
   prerequisites: [blood-plasma]
 - id: blood-clotting
   term:
     en: clotting of blood
     vi: đông máu
-  home: A2/09-blood-in-the-body
+  home: A2/09-blood-in-the-body/05-threads-that-close-a-wound
   prerequisites: [platelet, fibrin]
 - id: blood-group
   term:
@@ -594,7 +594,7 @@
     vi: nhóm máu
   forms:
     en: [blood groups]
-  home: A2/09-blood-in-the-body
+  home: A2/09-blood-in-the-body/06-landsteiner-mixes-samples
   prerequisites: [red-blood-cell]
 - id: cardiac-cycle
   term:
@@ -602,19 +602,19 @@
     vi: chu kì tim
   forms:
     en: [cardiac cycles]
-  home: A2/10-heart-and-vessels
+  home: A2/10-heart-and-vessels/03-one-beat-in-less-than-a-second
   prerequisites: []
 - id: cardiac-output
   term:
     en: output of the heart
     vi: cung lượng tim
-  home: A2/10-heart-and-vessels
+  home: A2/10-heart-and-vessels/03-one-beat-in-less-than-a-second
   prerequisites: [cardiac-cycle]
 - id: blood-pressure
   term:
     en: blood pressure
     vi: huyết áp
-  home: A2/10-heart-and-vessels
+  home: A2/10-heart-and-vessels/05-pressure-from-aorta-to-vein
   prerequisites: [cardiac-output]
 - id: capillary-of-the-blood
   term:
@@ -622,13 +622,13 @@
     vi: mao mạch máu
   forms:
     en: [blood capillaries]
-  home: A2/10-heart-and-vessels
+  home: A2/10-heart-and-vessels/06-walls-that-let-water-through
   prerequisites: []
 - id: lymph
   term:
     en: lymph
     vi: bạch huyết
-  home: A2/11-lymph-and-defence-in-outline
+  home: A2/11-lymph-and-defence-in-outline/01-the-fluid-that-does-not-go-back
   prerequisites: [capillary-of-the-blood]
 - id: lymph-node
   term:
@@ -636,7 +636,7 @@
     vi: hạch bạch huyết
   forms:
     en: [lymph nodes]
-  home: A2/11-lymph-and-defence-in-outline
+  home: A2/11-lymph-and-defence-in-outline/05-nodes-spleen-and-a-swollen-neck
   prerequisites: [lymph]
 - id: phagocyte
   term:
@@ -644,7 +644,7 @@
     vi: tế bào thực bào
   forms:
     en: [phagocytes]
-  home: A2/11-lymph-and-defence-in-outline
+  home: A2/11-lymph-and-defence-in-outline/04-cells-that-eat-invaders
   prerequisites: [lymph]
 - id: alveolus
   term:
@@ -652,7 +652,7 @@
     vi: phế nang
   forms:
     en: [alveoli]
-  home: A2/12-breathing-in-and-out
+  home: A2/12-breathing-in-and-out/03-a-soap-that-keeps-lungs-open
   prerequisites: []
 - id: diaphragm-muscle
   term:
@@ -660,13 +660,13 @@
     vi: cơ hoành
   forms:
     en: [diaphragms]
-  home: A2/12-breathing-in-and-out
+  home: A2/12-breathing-in-and-out/01-what-pulls-the-air-in
   prerequisites: []
 - id: lung-surfactant
   term:
     en: surfactant of the lung
     vi: surfactant của phổi
-  home: A2/12-breathing-in-and-out
+  home: A2/12-breathing-in-and-out/03-a-soap-that-keeps-lungs-open
   prerequisites: [alveolus]
 - id: oxygen-dissociation-curve
   term:
@@ -674,7 +674,7 @@
     vi: đường cong phân li oxygen
   forms:
     en: [oxygen dissociation curves]
-  home: A2/12-breathing-in-and-out
+  home: A2/12-breathing-in-and-out/05-how-blood-loads-and-unloads
   prerequisites: [red-blood-cell]
 - id: peristalsis
   term:

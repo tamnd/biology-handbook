@@ -1,0 +1,11 @@
+title: Tim và mạch máu
+source: content/A2-human-anatomy-and-physiology/10-heart-and-vessels/chapter.yaml
+source_hash: "fd4f4412"
+translator: agent:a2-ch10
+reviewed_by: ""
+budget: 34
+concepts: [cardiac-cycle, cardiac-output, blood-pressure, capillary-of-the-blood]
+figures: [a2-10-opening-plate, a2-10-chapter-map, a2-10-tied-arm, a2-10-heart-section, a2-10-one-beat, a2-10-spark, a2-10-pressure-and-area, a2-10-capillary-wall, a2-10-stairs, a2-10-nhanes, a2-10-summary]
+sims: [flowfick]
+data: [nhanes-pressure]
+sources: [harvey1628willis, aird2011, britannicamalpighi1911, icrp89, openstaxheart, openstaxheartelectric, openstaxheartcycle, openstaxcardiac, openstaxvessels, openstaxpressure, openstaxcapillary, petersen2017, kovacs2009, silverman2007, harary1960, strobel1999, jose1970, rcpehales, guyton2011, ostergren1986, tauraginskii2023, levick2010, roguin2020, higginbotham1986, spina1992, nhanes2023bpxo, nhanesweights, franklin1997, goldbogen2019, levine1997, white2014pressure, damkjaer2015, jurgens1996, west2008nafis, laszlo2004]
