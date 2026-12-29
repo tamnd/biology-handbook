@@ -1,0 +1,7 @@
+title: Gene control in bacteria
+budget: 29
+concepts: [operon, transcriptional-repressor, inducer, partial-diploid, operator-site, catabolite-repression, lysogeny]
+figures: [g2-10-opening-plate, g2-10-chapter-map, g2-10-two-phases, g2-10-partial-diploid, g2-10-repressor-on-dna, g2-10-lac-switch, g2-10-glucose-effect, g2-10-message-level, g2-10-lambda-switch, g2-10-summary]
+sims: [mrna, lac]
+data: [glucose-lactose-diauxie, lac-repressor-on-dna]
+sources: [garcia2011, blaiseau2021, mostovenko2011, monod1949, ullmann2011, jacob1960, pardee1959, gilbert1966, wheatley2013, silhavy2016, gilbert1967, gilbert1973, lewis1996, oehler1990, makman1965, zubay1970, schultz1991, kuhlman2007, inada1996, kimata1997, gorke2008, taniguchi2010, chen2015, chen2015b, bernstein2002, choi2008, novick1957, lederberg1953, kaiser1957, ptashne1967, johnson1978, dodd2001, johnson1979, meyer1980, roberts1975, little1984, little2010, zeng2010, casjens2003, dikareva2023, mori2021, salgado2024, stefanski2016, jacob1961, ptashne2004, alberts2023, johnson1981]

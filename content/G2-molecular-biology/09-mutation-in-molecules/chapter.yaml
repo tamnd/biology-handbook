@@ -1,0 +1,7 @@
+title: Mutation in molecules
+budget: 29
+concepts: [silent-mutation, missense-mutation, nonsense-mutation, frameshift-mutation, splice-site-mutation]
+figures: [g2-09-opening-plate, g2-09-chapter-map, g2-09-four-names, g2-09-nine-neighbours, g2-09-count, g2-09-second-letter, g2-09-lost-letters, g2-09-wayne, g2-09-splice-strip, g2-09-gene-map, g2-09-summary]
+sims: [onebase]
+data: [beta-globin, beta-globin-variants]
+sources: [ensembl2026, hamzah2024, dendunnen2016, ingram1957, huntingram1958, huntingram1959e, harano1982, chang1979, kytedoolittle1982, freelandhurst1998, markiewicz1994, chang1983, dejong1968, hgvsdeletion2026, riordan1989, orkin1981, kimura1983, levinsongutman1987, seidakhavan1976, clegg1971, roca2008, treisman1983, roca2003, spritz1981, busslinger1981, goldsmith1983, fucharoen2012, orkin1982, antonarakis1984, orkin1985, hall1994, lehir2001, kurosaki2019, richards2015, thein1990, auton2015, manrai2016, landrum2025, findlay2018, piel2010, kong2012, arishi2021, trecartin1981, nelson2021, alberts2023, baserga1988]

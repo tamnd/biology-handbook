@@ -1,0 +1,11 @@
+title: Điều hoà gene ở sinh vật nhân thực
+source: content/G2-molecular-biology/11-gene-control-in-eukaryotes/chapter.yaml
+source_hash: "417655e7"
+translator: agent:g2-ch11
+reviewed_by: ""
+budget: 29
+concepts: [nuclear-transfer, transcription-factor, open-chromatin, locus-control-region]
+figures: [g2-11-opening-plate, g2-11-chapter-map, g2-11-transfer-strip, g2-11-tissue-messages, g2-11-fingers-on-dna, g2-11-hybrid-factor, g2-11-far-switch, g2-11-both-ways, g2-11-open-chromatin, g2-11-globin-loop, g2-11-summary]
+sims: []
+data: [tissue-messages, zif268-on-dna, open-chromatin]
+sources: [gurdon1962, gurdon1966, briggs1952, elsdale1958, gurdon2013, byrne2002, ccne1997, gurdon1975, hochedlinger2002, wilmut1997, gurdonbyrne2003, gtex2020, derman1981, pavletich1991, elrod1996, lambert2018, nurk2022, brent1985, davis1987, lettice2008, lettice2003, ensembl2026, banerji1981, schaffner2015, sagai2005, kvon2016, luger1997, weintraub1976, thurman2012, miller1993, donze1995, grosveld1987, sawado2003, tolhuis2002, deng2012, masuda2016, basak2016, chattopadhyay2005, alberts2023, ptashne2004]
