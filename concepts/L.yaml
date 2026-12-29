@@ -64,14 +64,14 @@
   term:
     en: trophic level
     vi: bậc dinh dưỡng
-  home: L1/15-energy
+  home: L1/15-energy/03-the-energy-of-one-lake
   prerequisites: []
   first_met: S24
 - id: energy-flow
   term:
     en: energy flow
     vi: dòng năng lượng
-  home: L1/15-energy
+  home: L1/15-energy/03-the-energy-of-one-lake
   prerequisites: [trophic-level]
   first_met: S14
 - id: ecology
@@ -321,7 +321,7 @@
   term:
     en: species richness
     vi: độ giàu loài
-  home: L1/13-diversity
+  home: L1/13-diversity/01-count-the-kinds
   prerequisites: [abundance]
 - id: edge-effect
   term:
@@ -329,7 +329,7 @@
     vi: hiệu ứng rìa
   forms:
     en: [edge effects]
-  home: L1/14-patches-on-a-map
+  home: L1/14-patches-on-a-map/02-the-edge-of-the-forest
   prerequisites: [habitat-fragmentation]
 - id: core-area
   term:
@@ -337,13 +337,13 @@
     vi: vùng lõi
   forms:
     en: [core areas]
-  home: L1/14-patches-on-a-map
+  home: L1/14-patches-on-a-map/03-edge-and-core-on-squared-paper
   prerequisites: [edge-effect]
 - id: species-turnover
   term:
     en: species turnover
     vi: sự thay thế loài
-  home: L1/14-patches-on-a-map
+  home: L1/14-patches-on-a-map/04-islands-that-were-emptied
   prerequisites: []
 - id: habitat-corridor
   term:
@@ -351,31 +351,31 @@
     vi: hành lang sinh cảnh
   forms:
     en: [habitat corridors]
-  home: L1/14-patches-on-a-map
+  home: L1/14-patches-on-a-map/05-a-strip-that-joins-two-patches
   prerequisites: [habitat-fragmentation, habitat-matrix]
 - id: habitat-fragmentation
   term:
     en: habitat fragmentation
     vi: phân mảnh sinh cảnh
-  home: L1/14-patches-on-a-map
+  home: L1/14-patches-on-a-map/01-a-forest-cut-into-squares
   prerequisites: []
 - id: habitat-matrix
   term:
     en: matrix
     vi: nền bao quanh
-  home: L1/14-patches-on-a-map
+  home: L1/14-patches-on-a-map/01-a-forest-cut-into-squares
   prerequisites: [habitat-fragmentation]
 - id: primary-production
   term:
     en: primary production
-  home: L1/15-energy
+  home: L1/15-energy/01-light-on-a-rice-field
   prerequisites: []
 - id: ecological-efficiency
   term:
     en: ecological efficiency
   forms:
     en: [ecological efficiencies]
-  home: L1/15-energy
+  home: L1/15-energy/04-where-the-energy-of-a-meal-goes
   prerequisites: [trophic-level]
 - id: ecological-pyramid
   term:
@@ -383,48 +383,48 @@
     vi: tháp sinh thái
   forms:
     en: [ecological pyramids]
-  home: L1/15-energy
+  home: L1/15-energy/06-pyramids-of-energy-and-biomass
   prerequisites: [trophic-level]
 - id: residence-time
   term:
     en: residence time
   forms:
     en: [residence times]
-  home: L1/16-matter
+  home: L1/16-matter/01-how-long-water-stays-in-a-pond
   prerequisites: []
 - id: nitrogen-fixation
   term:
     en: nitrogen fixation
-  home: L1/16-matter
+  home: L1/16-matter/05-nitrogen-and-its-microbes
   prerequisites: []
 - id: nitrification
   term:
     en: nitrification
-  home: L1/16-matter
+  home: L1/16-matter/05-nitrogen-and-its-microbes
   prerequisites: []
 - id: denitrification
   term:
     en: denitrification
-  home: L1/16-matter
+  home: L1/16-matter/05-nitrogen-and-its-microbes
   prerequisites: [nitrification]
 - id: eutrophication
   term:
     en: eutrophication
-  home: L1/16-matter
+  home: L1/16-matter/07-a-lake-cut-in-two
   prerequisites: [limiting-resource]
 - id: urban-heat-island
   term:
     en: urban heat island
   forms:
     en: [urban heat islands]
-  home: L1/17-people-in-the-web
+  home: L1/17-people-in-the-web/01-a-warm-night-in-the-city
   prerequisites: []
 - id: ecosystem-service
   term:
     en: ecosystem service
   forms:
     en: [ecosystem services]
-  home: L1/17-people-in-the-web
+  home: L1/17-people-in-the-web/06-what-a-mangrove-does
   prerequisites: [ecosystem]
 
 # L2 Populations and Communities
