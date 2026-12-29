@@ -1,0 +1,8 @@
+key: gause1934
+type: book
+authors: [G. F. Gause]
+title: 'The Struggle for Existence'
+publisher: Williams and Wilkins
+year: 1934
+open: false
+note: 'Chapters V and VI were read in full: competition between two species of Paramecium, and Didinium that eats Paramecium. The counts of Table 3 of the appendix were read through the R package gauseR.'

@@ -1,0 +1,17 @@
+{
+  "doubling_hours_when_small": 1.3863,
+  "hours": 24,
+  "hours_to_half_of_the_limit": 9.1902,
+  "k": 1000,
+  "largest_error_runge_kutta": 0.23519796782676394,
+  "largest_error_straight_steps": 189.31144365988365,
+  "largest_rate": 125,
+  "last_fall_runge_kutta": 15.9131,
+  "last_fall_straight_steps": 2.0027,
+  "made_up_numbers": true,
+  "number_at_the_end": 999.3921,
+  "r": 0.5,
+  "simulated": true,
+  "start": 10,
+  "step": 1
+}

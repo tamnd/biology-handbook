@@ -1,0 +1,12 @@
+key: elowitz2000
+type: article
+authors: [Michael B. Elowitz, Stanislas Leibler]
+title: A Synthetic Oscillatory Network of Transcriptional Regulators
+journal: Nature
+volume: 403
+number: 6767
+year: 2000
+pages: '335-338'
+doi: 10.1038/35002125
+open: false
+note: The ring of three repressors in *Escherichia coli*. Read as an abstract; the period in minutes is taken from papers that cite it.

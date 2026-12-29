@@ -1,0 +1,11 @@
+key: bergmann2014
+type: article
+authors: [Frank T. Bergmann, Richard Adams, Stuart Moodie, Jonathan Cooper, Mihai Glont, Martin Golebiewski, Michael Hucka, Camille Laibe, Andrew K. Miller, David P. Nickerson, Brett G. Olivier, Nicolas Rodriguez, Herbert M. Sauro, Martin Scharm, Stian Soiland-Reyes, Dagmar Waltemath, Florent Yvon, Nicolas Le Novère]
+title: 'COMBINE archive and OMEX format: one file to share all information to reproduce a modeling project'
+journal: 'BMC Bioinformatics'
+volume: 15
+year: 2014
+pages: '369'
+doi: 10.1186/s12859-014-0369-z
+open: true
+note: 'Only the abstract was read. One zip file with a list of its contents, the model files and optional notes.'

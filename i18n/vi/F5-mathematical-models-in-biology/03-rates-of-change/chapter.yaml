@@ -1,0 +1,11 @@
+title: Tốc độ thay đổi
+source: content/F5-mathematical-models-in-biology/03-rates-of-change/chapter.yaml
+source_hash: "7fd9e47e"
+translator: agent:f5-ch03
+reviewed_by: ""
+budget: 28
+concepts: [rate-equation, exponential-decay, dimensional-check]
+figures: [f5-03-opening-plate, f5-03-chapter-map, f5-03-step-to-rate, f5-03-boxes-and-arrows, f5-03-two-rules, f5-03-filling-strip, f5-03-rise-to-rest, f5-03-quail-eggs, f5-03-summary]
+sims: []
+data: [quail-eggs]
+sources: [abernethy1985, alon2019, belle2006, bernstein2002, bipm2019, cohen2008, edelsteinkeshet2005, harun2021, jones2010, maruyama2021, newton1701, newton1981, paalzow1995, parsons1978, rosenfeld2002, salek2015, senderfuchs2016, strogatz2018, winterton1999, zylberkatz1984]

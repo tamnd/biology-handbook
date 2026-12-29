@@ -288,6 +288,69 @@
   unit: 1/s
   home: F5
 
+# F5, Chapter 12, Small numbers
+
+- symbol: 't'
+  name: time
+  dim: T
+  unit: s
+  home: F5/12-small-numbers
+- symbol: 'k'
+  name: number of things made in one unit of time
+  dim: T^-1
+  unit: 1/s
+  home: F5/12-small-numbers
+- symbol: 'g'
+  name: rate of loss for each one
+  dim: T^-1
+  unit: 1/s
+  home: F5/12-small-numbers
+- symbol: 'n'
+  name: number of things that are there now
+  dim: 1
+  unit: 1
+  home: F5/12-small-numbers
+- symbol: 'm'
+  name: mean number at rest
+  dim: 1
+  unit: 1
+  home: F5/12-small-numbers
+- symbol: 'p'
+  name: chance to find n things
+  dim: 1
+  unit: 1
+  home: F5/12-small-numbers
+- symbol: 'b'
+  name: birth rate, the chance of a birth for each individual in one short unit of time
+  dim: T^-1
+  unit: 1/s
+  home: F5/12-small-numbers
+- symbol: 'd'
+  name: death rate, the chance of a death for each individual in one short unit of time
+  dim: T^-1
+  unit: 1/s
+  home: F5/12-small-numbers
+- symbol: 'q'
+  name: chance that the line of one individual dies out
+  dim: 1
+  unit: 1
+  home: F5/12-small-numbers
+- symbol: 'a'
+  name: rate at which anything happens
+  dim: T^-1
+  unit: 1/s
+  home: F5/12-small-numbers
+- symbol: 'w'
+  name: waiting time to the next event
+  dim: T
+  unit: s
+  home: F5/12-small-numbers
+- symbol: 'u'
+  name: random number between 0 and 1
+  dim: 1
+  unit: 1
+  home: F5/12-small-numbers
+
 # M1 Proteins and Enzymes
 
 - symbol: v
@@ -855,6 +918,1196 @@
   dim: N L^-3 T^-1
   unit: mol/(m^3 s)
   home: A1/06-flatworms-and-other-small-lives
+
+# F5, Chapter 2, Discrete steps
+
+- symbol: 'N'
+  name: number of individuals in a population
+  dim: 1
+  unit: 1
+  home: F5/02-discrete-steps
+- symbol: 't'
+  name: number of steps since the first count
+  dim: 1
+  unit: 1
+  home: F5/02-discrete-steps
+- symbol: '\lambda'
+  name: factor of one step
+  dim: 1
+  unit: 1
+  home: F5/02-discrete-steps
+- symbol: 'K'
+  name: number at which crowding stops growth
+  dim: 1
+  unit: 1
+  home: F5/02-discrete-steps
+- symbol: 'b'
+  name: young per head in one step
+  dim: 1
+  unit: 1
+  home: F5/02-discrete-steps
+- symbol: 'd'
+  name: losses per head in one step
+  dim: 1
+  unit: 1
+  home: F5/02-discrete-steps
+- symbol: 'x'
+  name: state of a model after a step
+  dim: 1
+  unit: 1
+  home: F5/02-discrete-steps
+- symbol: 'f'
+  name: rule that turns this state into the next
+  dim: 1
+  unit: 1
+  home: F5/02-discrete-steps
+- symbol: 'm'
+  name: number between the size of a slope and one
+  dim: 1
+  unit: 1
+  home: F5/02-discrete-steps
+- symbol: 'L'
+  name: number of larvae
+  dim: 1
+  unit: 1
+  home: F5/02-discrete-steps
+- symbol: 'P'
+  name: number of pupae
+  dim: 1
+  unit: 1
+  home: F5/02-discrete-steps
+- symbol: 'A'
+  name: number of adults
+  dim: 1
+  unit: 1
+  home: F5/02-discrete-steps
+- symbol: 'c'
+  name: strength of cannibalism in one step
+  dim: 1
+  unit: 1
+  home: F5/02-discrete-steps
+
+# F5, Chapter 1, What a model is for
+
+- symbol: 'S'
+  name: number of people who can still catch the disease
+  dim: 1
+  unit: 1
+  home: F5/01-what-a-model-is-for
+- symbol: 'I'
+  name: number of people who have the disease now
+  dim: 1
+  unit: 1
+  home: F5/01-what-a-model-is-for
+- symbol: 'R'
+  name: number of people who are over the disease
+  dim: 1
+  unit: 1
+  home: F5/01-what-a-model-is-for
+- symbol: 'N'
+  name: number of people in all boxes of the model
+  dim: 1
+  unit: 1
+  home: F5/01-what-a-model-is-for
+- symbol: '\beta'
+  name: rate of infection
+  dim: T^-1
+  unit: 1/s
+  home: F5/01-what-a-model-is-for
+- symbol: '\gamma'
+  name: rate of recovery
+  dim: T^-1
+  unit: 1/s
+  home: F5/01-what-a-model-is-for
+- symbol: '\omega'
+  name: rate at which protection is lost
+  dim: T^-1
+  unit: 1/s
+  home: F5/01-what-a-model-is-for
+- symbol: 'C'
+  name: number of chirps in one minute
+  dim: 1
+  unit: 1
+  home: F5/01-what-a-model-is-for
+
+# F5, Chapter 3, Rates of change
+
+- symbol: 'N'
+  name: number of plants in the patch
+  dim: 1
+  unit: 1
+  home: F5/03-rates-of-change
+- symbol: 'r'
+  name: growth rate for each plant
+  dim: T^-1
+  unit: 1/d
+  home: F5/03-rates-of-change
+- symbol: 'x'
+  name: number of things in the box
+  dim: 1
+  unit: 1
+  home: F5/03-rates-of-change
+- symbol: 'k'
+  name: rate at which things come into the box
+  dim: T^-1
+  unit: 1/s
+  home: F5/03-rates-of-change
+- symbol: 'g'
+  name: rate of loss for each thing in the box
+  dim: T^-1
+  unit: 1/s
+  home: F5/03-rates-of-change
+- symbol: 'y'
+  name: distance of the box from its level at rest
+  dim: 1
+  unit: 1
+  home: F5/03-rates-of-change
+- symbol: 'c'
+  name: concentration of caffeine in the blood
+  dim: M L^-3
+  unit: kg/m^3
+  home: F5/03-rates-of-change
+- symbol: 't'
+  name: time
+  dim: T
+  unit: s
+  home: F5/03-rates-of-change
+- symbol: 'T'
+  name: temperature of the thing that cools
+  dim: Θ
+  unit: K
+  home: F5/03-rates-of-change
+- symbol: 'u'
+  name: gap between the thing that cools and the air
+  dim: Θ
+  unit: K
+  home: F5/03-rates-of-change
+- symbol: '\tau'
+  name: mean stay in the box
+  dim: T
+  unit: s
+  home: F5/03-rates-of-change
+- symbol: 't_{1/2}'
+  name: time in which half is gone
+  dim: T
+  unit: s
+  home: F5/03-rates-of-change
+
+# F5, Chapter 7, Switches
+
+- symbol: 'x'
+  name: copies of a protein in one cell
+  dim: 1
+  unit: 1
+  home: F5/07-switches
+- symbol: 'y'
+  name: copies of the second protein in one cell
+  dim: 1
+  unit: 1
+  home: F5/07-switches
+- symbol: 'u'
+  name: number of copies divided by the half point
+  dim: 1
+  unit: 1
+  home: F5/07-switches
+- symbol: 'q'
+  name: ratio of making to loss at the half point
+  dim: 1
+  unit: 1
+  home: F5/07-switches
+- symbol: 'n'
+  name: Hill exponent
+  dim: 1
+  unit: 1
+  home: F5/07-switches
+- symbol: 'K_\mathrm{half}'
+  name: half point of a Hill curve
+  dim: 1
+  unit: 1
+  home: F5/07-switches
+- symbol: 'k'
+  name: greatest rate of making
+  dim: T^-1
+  unit: 1/h
+  home: F5/07-switches
+- symbol: 's'
+  name: rate of making that the signal brings about
+  dim: T^-1
+  unit: 1/h
+  home: F5/07-switches
+- symbol: 'g'
+  name: rate of loss for each copy
+  dim: T^-1
+  unit: 1/h
+  home: F5/07-switches
+- symbol: 't'
+  name: time
+  dim: T
+  unit: h
+  home: F5/07-switches
+- symbol: 'v'
+  name: number of copies of the second protein divided by the half point
+  dim: 1
+  unit: 1
+  home: F5/07-switches
+- symbol: 'f'
+  name: making as a function of the number of copies
+  dim: T^-1
+  unit: 1/h
+  home: F5/07-switches
+
+# F5, Chapter 10, Epidemics
+
+- symbol: 'S'
+  name: number of people who can still catch the disease
+  dim: 1
+  unit: 1
+  home: F5/10-epidemics
+- symbol: 'I'
+  name: number of people who have the disease now
+  dim: 1
+  unit: 1
+  home: F5/10-epidemics
+- symbol: 'R'
+  name: number of people who are over the disease
+  dim: 1
+  unit: 1
+  home: F5/10-epidemics
+- symbol: 'N'
+  name: number of people in all boxes of the model
+  dim: 1
+  unit: 1
+  home: F5/10-epidemics
+- symbol: '\beta'
+  name: rate of infection
+  dim: T^-1
+  unit: 1/s
+  home: F5/10-epidemics
+- symbol: '\gamma'
+  name: rate of recovery
+  dim: T^-1
+  unit: 1/s
+  home: F5/10-epidemics
+- symbol: 'R_0'
+  name: number of new cases from one case when nearly all can catch the disease
+  dim: 1
+  unit: 1
+  home: F5/10-epidemics
+- symbol: 'z'
+  name: share of all people who were ill by the end
+  dim: 1
+  unit: 1
+  home: F5/10-epidemics
+- symbol: 'v'
+  name: share of people who are immune at the start
+  dim: 1
+  unit: 1
+  home: F5/10-epidemics
+- symbol: 'q'
+  name: chance that an outbreak dies out by luck
+  dim: 1
+  unit: 1
+  home: F5/10-epidemics
+
+# F5, Chapter 4, Limits to growth
+
+- symbol: 'N'
+  name: number of individuals in a population
+  dim: 1
+  unit: 1
+  home: F5/04-limits-to-growth
+- symbol: 'r'
+  name: growth rate for each individual when there is no crowding
+  dim: T^-1
+  unit: 1/d
+  home: F5/04-limits-to-growth
+- symbol: 'K'
+  name: level at which the population neither grows nor shrinks
+  dim: 1
+  unit: 1
+  home: F5/04-limits-to-growth
+- symbol: 't'
+  name: time since the first count
+  dim: T
+  unit: s
+  home: F5/04-limits-to-growth
+- symbol: 'q'
+  name: free places for each individual
+  dim: 1
+  unit: 1
+  home: F5/04-limits-to-growth
+- symbol: 't_{1/2}'
+  name: time at which the population is half of its final level
+  dim: T
+  unit: s
+  home: F5/04-limits-to-growth
+- symbol: 'b_0'
+  name: birth rate for each individual without crowding
+  dim: T^-1
+  unit: 1/d
+  home: F5/04-limits-to-growth
+- symbol: 'b_1'
+  name: fall of the birth rate for each further individual
+  dim: T^-1
+  unit: 1/d
+  home: F5/04-limits-to-growth
+- symbol: 'd_0'
+  name: death rate for each individual without crowding
+  dim: T^-1
+  unit: 1/d
+  home: F5/04-limits-to-growth
+- symbol: 'd_1'
+  name: rise of the death rate for each further individual
+  dim: T^-1
+  unit: 1/d
+  home: F5/04-limits-to-growth
+- symbol: 'h'
+  name: share of the population that is taken away in each unit of time
+  dim: T^-1
+  unit: 1/d
+  home: F5/04-limits-to-growth
+- symbol: 'k'
+  name: rate at which growth slows in the curve of Gompertz
+  dim: T^-1
+  unit: 1/h
+  home: F5/04-limits-to-growth
+
+# F5, Chapter 6, Binding and enzymes
+
+- symbol: 'L'
+  name: concentration of the free ligand
+  dim: N L^-3
+  unit: mol/m^3
+  home: F5/06-binding-and-enzymes
+- symbol: 'C'
+  name: concentration of the pairs of two molecules
+  dim: N L^-3
+  unit: mol/m^3
+  home: F5/06-binding-and-enzymes
+- symbol: 'R_\mathrm{T}'
+  name: concentration of all receptors, free or full
+  dim: N L^-3
+  unit: mol/m^3
+  home: F5/06-binding-and-enzymes
+- symbol: 'C_\mathrm{rest}'
+  name: concentration of the pairs at rest
+  dim: N L^-3
+  unit: mol/m^3
+  home: F5/06-binding-and-enzymes
+- symbol: 'u'
+  name: distance of the pairs from their level at rest
+  dim: N L^-3
+  unit: mol/m^3
+  home: F5/06-binding-and-enzymes
+- symbol: 'k_\mathrm{on}'
+  name: rate constant of binding
+  dim: N^-1 L^3 T^-1
+  unit: m^3/(mol s)
+  home: F5/06-binding-and-enzymes
+- symbol: 'k_\mathrm{off}'
+  name: rate constant of leaving
+  dim: T^-1
+  unit: 1/s
+  home: F5/06-binding-and-enzymes
+- symbol: 'K_\mathrm{d}'
+  name: dissociation constant of a pair of molecules
+  dim: N L^-3
+  unit: mol/m^3
+  home: F5/06-binding-and-enzymes
+- symbol: 'r'
+  name: rate at which binding settles
+  dim: T^-1
+  unit: 1/s
+  home: F5/06-binding-and-enzymes
+- symbol: 'S'
+  name: concentration of the substrate
+  dim: N L^-3
+  unit: mol/m^3
+  home: F5/06-binding-and-enzymes
+- symbol: 'E'
+  name: concentration of the free enzyme
+  dim: N L^-3
+  unit: mol/m^3
+  home: F5/06-binding-and-enzymes
+- symbol: 'P'
+  name: concentration of the product
+  dim: N L^-3
+  unit: mol/m^3
+  home: F5/06-binding-and-enzymes
+- symbol: 'k_1'
+  name: rate constant with which enzyme and substrate meet
+  dim: N^-1 L^3 T^-1
+  unit: m^3/(mol s)
+  home: F5/06-binding-and-enzymes
+- symbol: 'k_{-1}'
+  name: rate constant with which a pair falls apart
+  dim: T^-1
+  unit: 1/s
+  home: F5/06-binding-and-enzymes
+- symbol: 'k_2'
+  name: rate constant with which a pair makes product
+  dim: T^-1
+  unit: 1/s
+  home: F5/06-binding-and-enzymes
+- symbol: 'K_\mathrm{M}'
+  name: half point of the curve of an enzyme
+  dim: N L^-3
+  unit: mol/m^3
+  home: F5/06-binding-and-enzymes
+- symbol: 'V_\mathrm{max}'
+  name: top speed of an enzyme
+  dim: N L^-3 T^-1
+  unit: mol/(m^3 s)
+  home: F5/06-binding-and-enzymes
+- symbol: 'v'
+  name: rate at which an enzyme makes product
+  dim: N L^-3 T^-1
+  unit: mol/(m^3 s)
+  home: F5/06-binding-and-enzymes
+- symbol: '\varepsilon'
+  name: share of the substrate that the enzyme binds at the start
+  dim: 1
+  unit: 1
+  home: F5/06-binding-and-enzymes
+- symbol: 'x'
+  name: input of a Hill function
+  dim: N L^-3
+  unit: mol/m^3
+  home: F5/06-binding-and-enzymes
+- symbol: 'K_\mathrm{half}'
+  name: half point of a Hill curve
+  dim: N L^-3
+  unit: mol/m^3
+  home: F5/06-binding-and-enzymes
+- symbol: 'n'
+  name: exponent of a Hill curve
+  dim: 1
+  unit: 1
+  home: F5/06-binding-and-enzymes
+- symbol: 'h'
+  name: value of a Hill function
+  dim: 1
+  unit: 1
+  home: F5/06-binding-and-enzymes
+- symbol: 'z'
+  name: power of the input in units of the half point
+  dim: 1
+  unit: 1
+  home: F5/06-binding-and-enzymes
+
+# F5, Chapter 9, Two species
+
+- symbol: 'x'
+  name: number of prey, or of the first of two kinds
+  dim: 1
+  unit: 1
+  home: F5/09-two-species
+- symbol: 'y'
+  name: number of hunters, or of the second of two kinds
+  dim: 1
+  unit: 1
+  home: F5/09-two-species
+- symbol: 'a'
+  name: births less other deaths of the prey, per head
+  dim: T^-1
+  unit: 1/s
+  home: F5/09-two-species
+- symbol: 'b'
+  name: rate at which one hunter clears the field of prey
+  dim: T^-1
+  unit: 1/s
+  home: F5/09-two-species
+- symbol: 'c'
+  name: death rate of the hunters, per head
+  dim: T^-1
+  unit: 1/s
+  home: F5/09-two-species
+- symbol: 'd'
+  name: young hunters per hunter for each unit of prey
+  dim: T^-1
+  unit: 1/s
+  home: F5/09-two-species
+- symbol: 't'
+  name: time since the start of a run
+  dim: T
+  unit: s
+  home: F5/09-two-species
+- symbol: '\bar{x}'
+  name: mean number of prey over one turn
+  dim: 1
+  unit: 1
+  home: F5/09-two-species
+- symbol: '\bar{y}'
+  name: mean number of hunters over one turn
+  dim: 1
+  unit: 1
+  home: F5/09-two-species
+- symbol: 'V'
+  name: quantity that the simplest pair of hunter and prey keeps
+  dim: T^-1
+  unit: 1/s
+  home: F5/09-two-species
+- symbol: 'T'
+  name: time of one turn
+  dim: T
+  unit: s
+  home: F5/09-two-species
+- symbol: 'u'
+  name: distance of the prey from rest
+  dim: 1
+  unit: 1
+  home: F5/09-two-species
+- symbol: 'w'
+  name: distance of the hunters from rest
+  dim: 1
+  unit: 1
+  home: F5/09-two-species
+- symbol: 'f'
+  name: share taken away by fishing in a unit of time
+  dim: T^-1
+  unit: 1/s
+  home: F5/09-two-species
+- symbol: 'h'
+  name: time that a hunter needs for one meal
+  dim: T
+  unit: s
+  home: F5/09-two-species
+- symbol: 'S'
+  name: share of its time that a hunter spends on the search
+  dim: 1
+  unit: 1
+  home: F5/09-two-species
+- symbol: 'K'
+  name: level at which crowding stops growth
+  dim: 1
+  unit: 1
+  home: F5/09-two-species
+- symbol: '\alpha'
+  name: room that one of the second kind takes, in units of the first kind
+  dim: 1
+  unit: 1
+  home: F5/09-two-species
+- symbol: '\beta'
+  name: room that one of the first kind takes, in units of the second kind
+  dim: 1
+  unit: 1
+  home: F5/09-two-species
+- symbol: 'm'
+  name: share taken out of the tubes in a day
+  dim: T^-1
+  unit: 1/s
+  home: F5/09-two-species
+- symbol: 'r_1'
+  name: growth rate of the first kind with room to spare
+  dim: T^-1
+  unit: 1/s
+  home: F5/09-two-species
+- symbol: 'r_2'
+  name: growth rate of the second kind with room to spare
+  dim: T^-1
+  unit: 1/s
+  home: F5/09-two-species
+- symbol: 'K_1'
+  name: level at which the first kind stops by itself
+  dim: 1
+  unit: 1
+  home: F5/09-two-species
+- symbol: 'K_2'
+  name: level at which the second kind stops by itself
+  dim: 1
+  unit: 1
+  home: F5/09-two-species
+
+# F5, Chapter 11, The spike
+
+- symbol: 'V'
+  name: voltage across the membrane, counted from rest
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: F5/11-the-spike
+- symbol: 'E'
+  name: voltage at which the current of one ion stops, counted from rest
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: F5/11-the-spike
+- symbol: 'C'
+  name: capacitance of one unit of area of the membrane
+  dim: M^-1 L^-4 T^4 I^2
+  unit: F/m^2
+  home: F5/11-the-spike
+- symbol: 'g'
+  name: conductance of one unit of area of the membrane
+  dim: M^-1 L^-4 T^3 I^2
+  unit: S/m^2
+  home: F5/11-the-spike
+- symbol: 'I'
+  name: current through one unit of area of the membrane
+  dim: I L^-2
+  unit: A/m^2
+  home: F5/11-the-spike
+- symbol: 'm'
+  name: share of the fast sodium gates that are open
+  dim: 1
+  unit: 1
+  home: F5/11-the-spike
+- symbol: 'h'
+  name: share of the slow sodium gates that are open
+  dim: 1
+  unit: 1
+  home: F5/11-the-spike
+- symbol: 'n'
+  name: share of the potassium gates that are open
+  dim: 1
+  unit: 1
+  home: F5/11-the-spike
+- symbol: '\alpha'
+  name: rate at which a shut gate opens
+  dim: T^-1
+  unit: 1/s
+  home: F5/11-the-spike
+- symbol: '\beta'
+  name: rate at which an open gate shuts
+  dim: T^-1
+  unit: 1/s
+  home: F5/11-the-spike
+- symbol: '\tau'
+  name: time constant of a gate or of the voltage
+  dim: T
+  unit: s
+  home: F5/11-the-spike
+- symbol: 't'
+  name: time since the push or the step
+  dim: T
+  unit: s
+  home: F5/11-the-spike
+- symbol: 'x'
+  name: position along the axon
+  dim: L
+  unit: m
+  home: F5/11-the-spike
+- symbol: 'a'
+  name: radius of the axon
+  dim: L
+  unit: m
+  home: F5/11-the-spike
+- symbol: '\rho'
+  name: resistivity of the salt water in the axon
+  dim: M L^3 T^-3 I^-2
+  unit: ohm m
+  home: F5/11-the-spike
+- symbol: '\theta'
+  name: speed of a running spike
+  dim: L T^-1
+  unit: m/s
+  home: F5/11-the-spike
+- symbol: 'K'
+  name: number that decides the shape of a running spike
+  dim: T^-1
+  unit: 1/s
+  home: F5/11-the-spike
+
+# F5, Chapter 13, Space
+
+- symbol: 'N'
+  name: number of animals on one square kilometre
+  dim: L^-2
+  unit: 1/m^2
+  home: F5/13-space
+- symbol: 'K'
+  name: density at which births and deaths are in balance
+  dim: L^-2
+  unit: 1/m^2
+  home: F5/13-space
+- symbol: 't'
+  name: time since the start of the spread
+  dim: T
+  unit: s
+  home: F5/13-space
+- symbol: 'x'
+  name: place along a line on the map
+  dim: L
+  unit: m
+  home: F5/13-space
+- symbol: '\Delta x'
+  name: width of one box of the map
+  dim: L
+  unit: m
+  home: F5/13-space
+- symbol: '\Delta t'
+  name: length of one step of time
+  dim: T
+  unit: s
+  home: F5/13-space
+- symbol: 'r'
+  name: growth rate per head where there are few animals
+  dim: T^-1
+  unit: 1/s
+  home: F5/13-space
+- symbol: 'R'
+  name: radius of a circle with the area of the range
+  dim: L
+  unit: m
+  home: F5/13-space
+- symbol: 'm'
+  name: share of a box that moves to each neighbour in one step
+  dim: 1
+  unit: 1
+  home: F5/13-space
+- symbol: 'v'
+  name: speed of the front
+  dim: L T^-1
+  unit: m/s
+  home: F5/13-space
+- symbol: 'a'
+  name: steepness of the edge of the front
+  dim: L^-1
+  unit: 1/m
+  home: F5/13-space
+- symbol: 'p'
+  name: share of the new allele at a place
+  dim: 1
+  unit: 1
+  home: F5/13-space
+- symbol: 's'
+  name: advantage of the new allele in one generation
+  dim: T^-1
+  unit: 1/s
+  home: F5/13-space
+- symbol: 'u'
+  name: excess of the activator over its level at rest
+  dim: 1
+  unit: 1
+  home: F5/13-space
+- symbol: 'w'
+  name: excess of the inhibitor over its level at rest
+  dim: 1
+  unit: 1
+  home: F5/13-space
+- symbol: 'D_u'
+  name: diffusion coefficient of the activator
+  dim: L^2 T^-1
+  unit: m^2/s
+  home: F5/13-space
+- symbol: 'D_w'
+  name: diffusion coefficient of the inhibitor
+  dim: L^2 T^-1
+  unit: m^2/s
+  home: F5/13-space
+- symbol: 'L'
+  name: length from one stripe to the next
+  dim: L
+  unit: m
+  home: F5/13-space
+
+# F5, Chapter 14, Fitting. A rate of an enzyme is read as an angle in a time, as in 1913.
+
+- symbol: 'v'
+  name: rate of the enzyme reaction
+  dim: T^-1
+  unit: 1/s
+  home: F5/14-fitting
+- symbol: 's'
+  name: concentration of sugar
+  dim: N L^-3
+  unit: mol/L
+  home: F5/14-fitting
+- symbol: 'V_\mathrm{max}'
+  name: maximal rate of an enzyme reaction
+  dim: T^-1
+  unit: 1/s
+  home: F5/14-fitting
+- symbol: 'V'
+  name: top speed of a made-up enzyme
+  dim: T^-1
+  unit: 1/s
+  home: F5/14-fitting
+- symbol: 'M'
+  name: misfit, the sum of the squared gaps
+  dim: T^-2
+  unit: 1/s^2
+  home: F5/14-fitting
+- symbol: 'h'
+  name: share of the maximal rate
+  dim: 1
+  unit: 1
+  home: F5/14-fitting
+- symbol: '\sigma'
+  name: standard deviation of one measured rate
+  dim: T^-1
+  unit: 1/s
+  home: F5/14-fitting
+- symbol: '\mu'
+  name: mean number of cells in a square
+  dim: 1
+  unit: 1
+  home: F5/14-fitting
+- symbol: 'x'
+  name: number of cells in one square
+  dim: 1
+  unit: 1
+  home: F5/14-fitting
+- symbol: 'P'
+  name: chance of a count
+  dim: 1
+  unit: 1
+  home: F5/14-fitting
+- symbol: 'L'
+  name: likelihood of the parameters
+  dim: 1
+  unit: 1
+  home: F5/14-fitting
+- symbol: 'n'
+  name: number of squares, of seeds or of molecules
+  dim: 1
+  unit: 1
+  home: F5/14-fitting
+- symbol: 'T'
+  name: number of cells in all squares
+  dim: 1
+  unit: 1
+  home: F5/14-fitting
+- symbol: 'N'
+  name: number of individuals in a population
+  dim: 1
+  unit: 1
+  home: F5/14-fitting
+- symbol: 't'
+  name: time since the start
+  dim: T
+  unit: s
+  home: F5/14-fitting
+- symbol: 'b'
+  name: births per head in one unit of time
+  dim: T^-1
+  unit: 1/s
+  home: F5/14-fitting
+- symbol: 'd'
+  name: deaths per head in one unit of time
+  dim: T^-1
+  unit: 1/s
+  home: F5/14-fitting
+- symbol: 'm'
+  name: mean of the count over many colonies
+  dim: 1
+  unit: 1
+  home: F5/14-fitting
+- symbol: 'W'
+  name: variance of the count over many colonies
+  dim: 1
+  unit: 1
+  home: F5/14-fitting
+- symbol: 'E'
+  name: factor of growth of the mean since the start
+  dim: 1
+  unit: 1
+  home: F5/14-fitting
+- symbol: 'k'
+  name: rate at which something is made
+  dim: T^-1
+  unit: 1/s
+  home: F5/14-fitting
+- symbol: 'g'
+  name: rate at which each one is lost
+  dim: T^-1
+  unit: 1/s
+  home: F5/14-fitting
+- symbol: 'c'
+  name: glow of one molecule
+  dim: 1
+  unit: 1
+  home: F5/14-fitting
+- symbol: 'y'
+  name: glow of all molecules
+  dim: 1
+  unit: 1
+  home: F5/14-fitting
+- symbol: 'p'
+  name: chance that a seed comes up
+  dim: 1
+  unit: 1
+  home: F5/14-fitting
+- symbol: 'K'
+  name: half point that several experiments share
+  dim: N L^-3
+  unit: mol/L
+  home: F5/14-fitting
+- symbol: 'e'
+  name: standard error of a half point
+  dim: N L^-3
+  unit: mol/L
+  home: F5/14-fitting
+
+# F5, Chapter 15, Criticism
+
+- symbol: 'L_b'
+  name: length of a cell at birth
+  dim: L
+  unit: µm
+  home: F5/15-criticism
+- symbol: 'L_d'
+  name: length of a cell at division
+  dim: L
+  unit: µm
+  home: F5/15-criticism
+- symbol: 'L^*'
+  name: length at birth at rest
+  dim: L
+  unit: µm
+  home: F5/15-criticism
+- symbol: '\Delta'
+  name: length that a cell of the adder adds
+  dim: L
+  unit: µm
+  home: F5/15-criticism
+- symbol: 'f'
+  name: share of the length that the followed daughter gets
+  dim: 1
+  unit: 1
+  home: F5/15-criticism
+- symbol: 'c'
+  name: factor by which a cell lengthens from birth to division
+  dim: 1
+  unit: 1
+  home: F5/15-criticism
+- symbol: 'S'
+  name: fixed length at which a cell of the sizer divides
+  dim: L
+  unit: µm
+  home: F5/15-criticism
+- symbol: 's'
+  name: sensitivity of a result to a parameter
+  dim: 1
+  unit: 1
+  home: F5/15-criticism
+- symbol: 'n'
+  name: number of generations
+  dim: 1
+  unit: 1
+  home: F5/15-criticism
+- symbol: 'a'
+  name: slope of a rule for the length at division
+  dim: 1
+  unit: 1
+  home: F5/15-criticism
+- symbol: 'b'
+  name: constant part of a rule for the length at division
+  dim: L
+  unit: µm
+  home: F5/15-criticism
+- symbol: 'm'
+  name: constant length that an outline adds to each measured length
+  dim: L
+  unit: µm
+  home: F5/15-criticism
+- symbol: 'x'
+  name: a number that a rule turns into the next
+  dim: 1
+  unit: 1
+  home: F5/15-criticism
+
+# F5, Chapter 16, A model that others can run
+
+- symbol: 'h'
+  name: mean height of the plants
+  dim: L
+  unit: m
+  home: F5/16-a-model-that-others-can-run
+- symbol: 'H'
+  name: final mean height of the plants
+  dim: L
+  unit: m
+  home: F5/16-a-model-that-others-can-run
+- symbol: 'r'
+  name: growth rate of a small plant for each centimetre of its height
+  dim: T^-1
+  unit: 1/d
+  home: F5/16-a-model-that-others-can-run
+- symbol: 't'
+  name: time since the plants were marked
+  dim: T
+  unit: s
+  home: F5/16-a-model-that-others-can-run
+- symbol: 't_{1/2}'
+  name: day on which half of the final height is reached
+  dim: T
+  unit: s
+  home: F5/16-a-model-that-others-can-run
+- symbol: 'K'
+  name: slope of the common logarithm in the paper of 1919
+  dim: T^-1
+  unit: 1/d
+  home: F5/16-a-model-that-others-can-run
+
+# F5, Chapter 5, Phase lines and planes
+
+- symbol: 'N'
+  name: number of individuals in a population
+  dim: 1
+  unit: 1
+  home: F5/05-phase-lines-and-planes
+- symbol: 't'
+  name: time in the unit that the text names
+  dim: 1
+  unit: 1
+  home: F5/05-phase-lines-and-planes
+- symbol: 'r'
+  name: growth rate per head of a small population
+  dim: 1
+  unit: 1
+  home: F5/05-phase-lines-and-planes
+- symbol: 'K'
+  name: carrying capacity
+  dim: 1
+  unit: 1
+  home: F5/05-phase-lines-and-planes
+- symbol: 'f'
+  name: rate of change as a function of the state
+  dim: 1
+  unit: 1
+  home: F5/05-phase-lines-and-planes
+- symbol: 'u'
+  name: gap between the state and a fixed point
+  dim: 1
+  unit: 1
+  home: F5/05-phase-lines-and-planes
+- symbol: 's'
+  name: slope of the rate at a fixed point
+  dim: 1
+  unit: 1
+  home: F5/05-phase-lines-and-planes
+- symbol: 'A'
+  name: critical size of a population
+  dim: 1
+  unit: 1
+  home: F5/05-phase-lines-and-planes
+- symbol: 'x'
+  name: first state variable of a system with two numbers
+  dim: 1
+  unit: 1
+  home: F5/05-phase-lines-and-planes
+- symbol: 'y'
+  name: second state variable of a system with two numbers
+  dim: 1
+  unit: 1
+  home: F5/05-phase-lines-and-planes
+- symbol: 'v'
+  name: gap in the second state variable
+  dim: 1
+  unit: 1
+  home: F5/05-phase-lines-and-planes
+- symbol: 'a'
+  name: slope of the first rate in the first variable
+  dim: 1
+  unit: 1
+  home: F5/05-phase-lines-and-planes
+- symbol: 'b'
+  name: slope of the first rate in the second variable
+  dim: 1
+  unit: 1
+  home: F5/05-phase-lines-and-planes
+- symbol: 'c'
+  name: slope of the second rate in the first variable
+  dim: 1
+  unit: 1
+  home: F5/05-phase-lines-and-planes
+- symbol: 'd'
+  name: slope of the second rate in the second variable
+  dim: 1
+  unit: 1
+  home: F5/05-phase-lines-and-planes
+- symbol: 'm'
+  name: steepness of a straight path
+  dim: 1
+  unit: 1
+  home: F5/05-phase-lines-and-planes
+- symbol: 'h'
+  name: snails taken from a pond in one month
+  dim: 1
+  unit: 1
+  home: F5/05-phase-lines-and-planes
+- symbol: 'q'
+  name: chance that one moth fails
+  dim: 1
+  unit: 1
+  home: F5/05-phase-lines-and-planes
+
+# F5, Chapter 8, Rhythms
+
+- symbol: 'N'
+  name: number of flies or other animals
+  dim: 1
+  unit: 1
+  home: F5/08-rhythms
+- symbol: 't'
+  name: time since the start of a run
+  dim: T
+  unit: s
+  home: F5/08-rhythms
+- symbol: 'r'
+  name: growth rate per head with room to spare
+  dim: T^-1
+  unit: 1/s
+  home: F5/08-rhythms
+- symbol: 'K'
+  name: number of animals at which growth stops
+  dim: 1
+  unit: 1
+  home: F5/08-rhythms
+- symbol: '\tau'
+  name: delay between a state and the answer to it
+  dim: T
+  unit: s
+  home: F5/08-rhythms
+- symbol: 'x'
+  name: gap between a number and its resting value
+  dim: 1
+  unit: 1
+  home: F5/08-rhythms
+- symbol: '\omega'
+  name: angle of a turn done in one unit of time
+  dim: T^-1
+  unit: 1/s
+  home: F5/08-rhythms
+- symbol: 'A'
+  name: size of a swing
+  dim: 1
+  unit: 1
+  home: F5/08-rhythms
+- symbol: 'P'
+  name: new adults per fly per day without a crowd
+  dim: T^-1
+  unit: 1/s
+  home: F5/08-rhythms
+- symbol: 'g'
+  name: loss rate
+  dim: T^-1
+  unit: 1/s
+  home: F5/08-rhythms
+- symbol: '\theta'
+  name: angle on a loop
+  dim: 1
+  unit: 1
+  home: F5/08-rhythms
+- symbol: 'p'
+  name: amount of a repressor in units of its half-stop amount
+  dim: 1
+  unit: 1
+  home: F5/08-rhythms
+- symbol: '\alpha'
+  name: full making rate of a repressor, in half-stop amounts per lifetime
+  dim: 1
+  unit: 1
+  home: F5/08-rhythms
+- symbol: 'n'
+  name: steepness of the stop
+  dim: 1
+  unit: 1
+  home: F5/08-rhythms
+- symbol: 's'
+  name: steepness of the answer at rest
+  dim: 1
+  unit: 1
+  home: F5/08-rhythms
 
 # L5, Chapter 12, A fair sample
 

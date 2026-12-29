@@ -1,0 +1,12 @@
+key: cluzel2000
+type: article
+authors: [Philippe Cluzel, Michael Surette, Stanislas Leibler]
+title: 'An ultrasensitive bacterial motor revealed by monitoring signaling proteins in single cells'
+journal: 'Science'
+volume: 287
+number: 5458
+year: 2000
+pages: '1652-1655'
+doi: 10.1126/science.287.5458.1652
+open: false
+note: 'The turning of single flagellar motors of Escherichia coli against the concentration of CheY-P in the same cell. Read in abstract; the Hill exponent 10.3 and the half point of 3.1 micromolar are taken from yuan2013 and from other papers that quote them.'

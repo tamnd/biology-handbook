@@ -1,0 +1,12 @@
+key: raue2009
+type: article
+authors: [A. Raue, C. Kreutz, T. Maiwald, J. Bachmann, M. Schilling, U. Klingmüller, J. Timmer]
+title: 'Structural and practical identifiability analysis of partially observed dynamical models by exploiting the profile likelihood'
+journal: Bioinformatics
+volume: 25
+number: 15
+year: 2009
+pages: '1923-1929'
+doi: 10.1093/bioinformatics/btp358
+open: false
+note: 'Two kinds of parameters that data cannot fix: by the form of the model, or by too few or too rough data. Read as the abstract.'

@@ -1,0 +1,48 @@
+{
+  "hunters_at_rest": 50,
+  "largest_change_of_v": 3.574420759377972e-10,
+  "least_hunters": 27.1631,
+  "least_prey": 203.1879,
+  "loops": [
+    {
+      "least_hunters": 43.6433,
+      "least_prey": 411.781,
+      "mean_hunters": 50,
+      "mean_prey": 500,
+      "most_hunters": 56.9459,
+      "most_prey": 600,
+      "years": 8.9054
+    },
+    {
+      "least_hunters": 27.1631,
+      "least_prey": 203.1879,
+      "mean_hunters": 50,
+      "mean_prey": 500,
+      "most_hunters": 83.0306,
+      "most_prey": 1000,
+      "years": 9.2297
+    },
+    {
+      "least_hunters": 10.0324,
+      "least_prey": 39.6548,
+      "mean_hunters": 50,
+      "mean_prey": 500,
+      "most_hunters": 142.8211,
+      "most_prey": 2000,
+      "years": 10.7508
+    }
+  ],
+  "made_up_numbers": true,
+  "mean_hunters": 50,
+  "mean_prey": 500,
+  "most_hunters": 83.0306,
+  "most_prey": 1000,
+  "prey_at_rest": 500,
+  "simulated": true,
+  "step": 0.02,
+  "v_at_the_start": -5.3659,
+  "years": 40,
+  "years_from_prey_peak_to_hunter_peak": 1.6937,
+  "years_of_a_round": 9.2297,
+  "years_of_a_very_small_round": 8.8858
+}

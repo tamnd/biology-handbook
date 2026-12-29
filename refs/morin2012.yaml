@@ -1,0 +1,12 @@
+key: morin2012
+type: article
+authors: [Andrew Morin, Jennifer Urban, Piotr Sliz]
+title: 'A quick guide to software licensing for the scientist-programmer'
+journal: 'PLoS Computational Biology'
+volume: 8
+number: 7
+year: 2012
+pages: 'e1002598'
+doi: 10.1371/journal.pcbi.1002598
+open: true
+note: 'Page read. Copyright begins with the work itself, so a program with no licence leaves the reader without a clear right to use it.'

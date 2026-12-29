@@ -654,6 +654,12 @@
     en: carrion crow
     vi: quạ đen
   taxid: 30422
+- id: coturnix-japonica
+  name: Coturnix japonica
+  common:
+    en: Japanese quail
+    vi: chim cút Nhật Bản
+  taxid: 93934
 - id: crambe-crambe
   name: Crambe crambe
   common:
@@ -752,6 +758,10 @@
   name: Dictyostelium discoideum
   taxid: 44689
   note: A social amoeba. The Vietnamese text says amip xã hội.
+- id: didinium-nasutum
+  name: Didinium nasutum
+  taxid: 5997
+  note: A ciliate that eats other ciliates.
 - id: dieffenbachia-seguine
   name: Dieffenbachia seguine
   common:
@@ -935,6 +945,13 @@
     en: European robin
     vi: oanh châu Âu
   taxid: 37610
+- id: erophila-verna
+  name: Erophila verna
+  common:
+    en: common whitlowgrass
+  taxid: 161951
+  other_names: [Draba verna]
+  note: The NCBI Taxonomy and other lists of today give the name Draba verna.
 - id: escherichia-coli
   name: Escherichia coli
   taxid: 562
@@ -1092,6 +1109,13 @@
 - id: gustavia-superba
   name: Gustavia superba
   taxid: 86843
+- id: grus-americana
+  name: Grus americana
+  common:
+    en: whooping crane
+    vi: sếu Mỹ
+  taxid: 9117
+  marks: [protected]
 - id: haematopota-pluvialis
   name: Haematopota pluvialis
   common:
@@ -1118,6 +1142,12 @@
   name: Haloferax volcanii
   taxid: 2246
   note: An archaeon of salt lakes.
+- id: helianthus-annuus
+  name: Helianthus annuus
+  common:
+    en: sunflower
+    vi: hướng dương
+  taxid: 4232
 - id: hemicentrotus-pulcherrimus
   name: Hemicentrotus pulcherrimus
   common:
@@ -1349,6 +1379,11 @@
   common:
     en: brown centipede
   taxid: 7552
+- id: loligo-forbesii
+  name: Loligo forbesii
+  common:
+    en: veined squid
+  taxid: 6618
 - id: loligo-vulgaris
   name: Loligo vulgaris
   common:
@@ -1373,6 +1408,12 @@
   taxid: 9785
   marks: [protected]
   note: The number was checked in the taxonomy of UniProt on 2026-12-22, and not in the Catalogue of Life. The Vietnamese name waits for the check of a reader.
+- id: lucilia-cuprina
+  name: Lucilia cuprina
+  common:
+    en: sheep blowfly
+  taxid: 7375
+  note: The fly of the cages of A. J. Nicholson. English also calls it the Australian sheep blowfly.
 - id: lumbricus-terrestris
   name: Lumbricus terrestris
   common:
@@ -1392,6 +1433,12 @@
     vi: ốc ao
   other_names: [Limnaea peregra, Radix balthica]
   note: The pond snail of the coiling crosses of Boycott and Diver. The older papers write Limnaea peregra, and the NCBI Taxonomy now lists the species under Radix balthica; the taxid is left out until it is pinned. ốc ao covers many species.
+- id: lynx-canadensis
+  name: Lynx canadensis
+  common:
+    en: Canada lynx
+    vi: linh miêu Canada
+  taxid: 61383
 - id: macaca-mulatta
   name: Macaca mulatta
   common:
@@ -1675,6 +1722,12 @@
     en: Chinook salmon
     vi: cá hồi Chinook
   taxid: 74940
+- id: ondatra-zibethicus
+  name: Ondatra zibethicus
+  common:
+    en: muskrat
+    vi: chuột xạ hương
+  taxid: 10060
 - id: ophiothrix-fragilis
   name: Ophiothrix fragilis
   common:
@@ -1792,6 +1845,9 @@
     vi: giun bờm ngựa
   taxid: 190579
   note: Kept in laboratories with snails and house crickets. The Vietnamese name covers the whole phylum.
+- id: paramecium-aurelia
+  name: Paramecium aurelia
+  taxid: 5889
 - id: paramecium-caudatum
   name: Paramecium caudatum
   common:
@@ -1915,6 +1971,13 @@
     en: deer mouse
   taxid: 10042
   note: The Vietnamese text says chuột nai.
+- id: petroica-traversi
+  name: Petroica traversi
+  common:
+    en: black robin
+  taxid: 228564
+  marks: [protected]
+  note: A small black bird of the Chatham Islands, east of New Zealand. The Vietnamese text says chim robin đen.
 - id: phalaris-canariensis
   name: Phalaris canariensis
   common:
@@ -2048,6 +2111,17 @@
     vi: cá nhiều vây Senegal
   taxid: 55291
   note: The Vietnamese name follows the name of the order, bộ Cá nhiều vây.
+- id: pomacanthus-imperator
+  name: Pomacanthus imperator
+  common:
+    en: emperor angelfish
+    vi: cá chim hoàng đế
+  taxid: 109711
+- id: pomacanthus-semicirculatus
+  name: Pomacanthus semicirculatus
+  common:
+    en: semicircle angelfish
+  taxid: 109713
 - id: pomacea-canaliculata
   name: Pomacea canaliculata
   common:
@@ -2485,6 +2559,15 @@
     vi: lợn
   taxid: 9823
   note: heo in the south of Viet Nam
+- id: symsagittifera-roscoffensis
+  name: Symsagittifera roscoffensis
+  common:
+    en: mint-sauce worm
+  taxid: 84072
+- id: synechococcus-elongatus
+  name: Synechococcus elongatus
+  taxid: 32046
+  note: A cyanobacterium of fresh water. The proteins of its clock have records under the strain PCC 7942.
 - id: syngnathus-typhle
   name: Syngnathus typhle
   common:
@@ -2509,11 +2592,6 @@
   name: Megaphragma amalphitanum
   taxid: 1735703
   note: A wasp of about a quarter of a millimetre.
-- id: symsagittifera-roscoffensis
-  name: Symsagittifera roscoffensis
-  common:
-    en: mint-sauce worm
-  taxid: 84072
 - id: taenia-saginata
   name: Taenia saginata
   common:
@@ -3081,3 +3159,10 @@
   common:
     en: monk's-hood lichen
   taxid: 87259
+- id: lemna-minor
+  name: Lemna minor
+  common:
+    en: common duckweed
+    vi: bèo tấm nhỏ
+  taxid: 4472
+  note: The floating plant of the crowding experiments in F5, Chapter 4.

@@ -1,0 +1,16 @@
+{
+  "final_share": 0.7968,
+  "final_share_by_formula": 0.7968,
+  "final_share_exact_for_this_start": 0.7968,
+  "immune_share_at_the_threshold": 0.5,
+  "infected_after_the_peak": 2976,
+  "infected_at_the_peak": 1535,
+  "made_up_numbers": true,
+  "mean_days_infected": 4,
+  "peak_day": 36.2667,
+  "people": 10000,
+  "people_never_infected": 2032,
+  "r0": 2,
+  "simulated": true,
+  "susceptible_at_the_peak": 5008
+}
