@@ -50,24 +50,24 @@
   term:
     en: tertiary structure
     vi: cấu trúc bậc ba
-  home: M1/05-folds-and-partners
+  home: M1/05-folds-and-partners/01-myoglobin-the-first-fold
   prerequisites: [secondary-structure]
 - id: quaternary-structure
   term:
     en: quaternary structure
     vi: cấu trúc bậc bốn
-  home: M1/05-folds-and-partners
+  home: M1/05-folds-and-partners/04-four-chains-in-one-molecule
   prerequisites: [tertiary-structure]
 - id: binding-curve
   term:
     en: binding curve
-  home: M1/08-holding-on-to-a-partner
+  home: M1/08-holding-on-to-a-partner/01-oxygen-in-red-meat
   prerequisites: [fractional-saturation]
 - id: dissociation-constant
   term:
     en: dissociation constant
     vi: hằng số phân li
-  home: M1/08-holding-on-to-a-partner
+  home: M1/08-holding-on-to-a-partner/03-the-dissociation-constant
   prerequisites: [binding-curve, chemical-equilibrium]
 - id: haemoglobin
   term:
@@ -198,7 +198,7 @@
     vi: miền protein
   forms:
     en: [protein domains]
-  home: M1/05-folds-and-partners
+  home: M1/05-folds-and-partners/03-beads-on-titin
   prerequisites: [tertiary-structure]
 - id: protein-subunit
   term:
@@ -206,13 +206,13 @@
     vi: tiểu đơn vị protein
   forms:
     en: [protein subunits]
-  home: M1/05-folds-and-partners
+  home: M1/05-folds-and-partners/04-four-chains-in-one-molecule
   prerequisites: [quaternary-structure]
 - id: protein-denaturation
   term:
     en: denaturation
     vi: biến tính
-  home: M1/06-the-sequence-holds-the-fold
+  home: M1/06-the-sequence-holds-the-fold/01-an-egg-goes-white
   prerequisites: [tertiary-structure]
 - id: hydrophobic-core
   term:
@@ -220,7 +220,7 @@
     vi: lõi kị nước
   forms:
     en: [hydrophobic cores]
-  home: M1/06-the-sequence-holds-the-fold
+  home: M1/06-the-sequence-holds-the-fold/03-oily-inside-wet-outside
   prerequisites: [tertiary-structure, hydrophobic-effect]
 - id: disulfide-bond
   term:
@@ -229,40 +229,40 @@
   forms:
     en: [disulfide bonds]
     vi: [cầu disulfide]
-  home: M1/06-the-sequence-holds-the-fold
+  home: M1/06-the-sequence-holds-the-fold/02-ribonuclease-folds-again
   prerequisites: [side-chain]
 - id: collagen
   term:
     en: collagen
   forms:
     en: [collagens]
-  home: M1/07-strong-fibres
+  home: M1/07-strong-fibres/02-collagen-three-strands
   prerequisites: [quaternary-structure]
 - id: hydroxyproline
   term:
     en: hydroxyproline
   forms:
     en: [hydroxyprolines]
-  home: M1/07-strong-fibres
+  home: M1/07-strong-fibres/04-hydroxyproline-and-heat
   prerequisites: [collagen, hydroxyl-group]
 - id: coiled-coil
   term:
     en: coiled coil
   forms:
     en: [coiled coils]
-  home: M1/07-strong-fibres
+  home: M1/07-strong-fibres/06-keratin-coils-in-hair
   prerequisites: [alpha-helix, hydrophobic-effect]
 - id: fibroin
   term:
     en: fibroin
   forms:
     en: [fibroins]
-  home: M1/07-strong-fibres
+  home: M1/07-strong-fibres/07-silk-sheets-from-liquid
   prerequisites: [beta-sheet]
 - id: fractional-saturation
   term:
     en: fractional saturation
-  home: M1/08-holding-on-to-a-partner
+  home: M1/08-holding-on-to-a-partner/01-oxygen-in-red-meat
   prerequisites: [ligand]
 - id: bohr-effect
   term:

@@ -1,0 +1,11 @@
+title: Trình tự nắm giữ nếp gấp
+source: content/M1-proteins-and-enzymes/06-the-sequence-holds-the-fold/chapter.yaml
+source_hash: "541bddc8"
+translator: agent:m1-ch06
+reviewed_by: ""
+budget: 29
+concepts: [protein-denaturation, disulfide-bond, hydrophobic-core]
+figures: [m1-06-opening-plate, m1-06-chapter-map, m1-06-egg-strip, m1-06-ribonuclease, m1-06-anfinsen-strip, m1-06-oily-core, m1-06-small-balance, m1-06-melting, m1-06-funnel, m1-06-siamese-cat, m1-06-summary]
+sims: []
+data: [ribonuclease-fold]
+sources: [kuangegg2023, wu1931, mirsky1936, scarcpauling, yuan2015, wikirnase, wlodawer1988, uniprotrnas1, anfinsen1961, anfinsen1973, haber1962, mullane2020, gutte1969, gutte1971, anfinsenbiography, nelson2021, wright2015b, liwang2025, kauzmann1959, pace2011, eriksson1992, koga2012, pace1998b, klink2000, pace1999, privalov1974, razvi2006, griko1988, levinthal1969, zwanzig1992, dill2012, kubelka2006, kubelka2004, araiiwaoka2021, hartl2011, jumper2021, lyons2005, berson2000, iljin1930, goldberger1963, milo2015, robic2010]

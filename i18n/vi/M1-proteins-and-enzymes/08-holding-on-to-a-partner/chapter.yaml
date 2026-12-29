@@ -1,0 +1,11 @@
+title: Giữ lấy nhau
+source: content/M1-proteins-and-enzymes/08-holding-on-to-a-partner/chapter.yaml
+source_hash: "6395229e"
+translator: agent:m1-ch08
+reviewed_by: ""
+budget: 29
+concepts: [binding-curve, fractional-saturation, dissociation-constant]
+figures: [m1-08-opening-plate, m1-08-chapter-map, m1-08-binding-curve, m1-08-pocket, m1-08-half-point, m1-08-on-off, m1-08-muscle, m1-08-scarce-partner, m1-08-read-a-curve, m1-08-across-scales, m1-08-summary]
+sims: [bind]
+data: [oxymyoglobin, fad-binding]
+sources: [schenkman1997, wright2015, adepu2024, mirceta2013, garry1998, meeson2001, richardson1995, springer1989, birukou2010, boechi2013, phillips1980, phillips1981, jarmoskaite2020, boder2000, england1997, delgadillo2019, maes2025, maresmejia2025, watwood2006, hill1936, schwarz1993, langmuir1918, livnah1993, knecht2021, sander2015, nelson2021, alberts2023, atkins2016]
