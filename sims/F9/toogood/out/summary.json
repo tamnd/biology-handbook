@@ -1,0 +1,19 @@
+{
+  "classes_minus_one": 1,
+  "crosses": 7,
+  "gardeners": 10000,
+  "mean_seeds_stopping": "105.618",
+  "mean_x2_fixed": "1.0022",
+  "mean_x2_stopping": "0.560807",
+  "most_sowings": 5,
+  "ratio": "3:1",
+  "seed": 20270101,
+  "seeds_of_one_sowing": 40,
+  "share_first_class_fixed": "0.750061",
+  "share_first_class_stopping": "0.749629",
+  "share_with_sum_fixed": "0.0465",
+  "share_with_sum_stopping": "0.3681",
+  "simulated": true,
+  "stop_at": 0.2,
+  "sum_to_compare": 2.14
+}

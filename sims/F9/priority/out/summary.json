@@ -1,0 +1,19 @@
+{
+  "fast": 1,
+  "law": "chance",
+  "mean_years_from_first_to_second": "2.51926",
+  "mean_years_of_one_worker": 10,
+  "mean_years_to_the_first": "1.99319",
+  "runs": 10000,
+  "seed": 20270101,
+  "share_with_second_within_one_year": "0.3306",
+  "simulated": true,
+  "times_first": [
+    2029,
+    2000,
+    1982,
+    1991,
+    1998
+  ],
+  "workers": 5
+}

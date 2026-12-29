@@ -1,0 +1,10 @@
+key: whogho2026malaria
+type: web
+authors: ['World Health Organization']
+title: 'Global Health Observatory: malaria cases and deaths, Viet Nam, 2000 to 2025'
+publisher: 'World Health Organization'
+year: 2026
+url: https://ghoapi.azureedge.net/api/MALARIA_TOTAL_CASES
+accessed: 2026-12-29
+open: true
+note: 'Three indicators were read from the open interface: MALARIA_TOTAL_CASES, MALARIA_CONF_CASES and MALARIA_TOTAL_DEATHS.'

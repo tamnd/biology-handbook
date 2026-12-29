@@ -1,0 +1,12 @@
+key: waterston2002
+type: article
+authors: ['Robert H. Waterston', 'Eric S. Lander', 'John E. Sulston']
+title: 'On the sequencing of the human genome'
+journal: 'Proceedings of the National Academy of Sciences'
+volume: 99
+number: '6'
+year: 2002
+pages: '3712-3716'
+doi: 10.1073/pnas.042692499
+open: true
+note: 'Read at PubMed Central in full. The public team argues that the paper of Celera was no test of the whole-genome shotgun method.'

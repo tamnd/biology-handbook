@@ -1,0 +1,28 @@
+280 people were inoculated, and 6 died: 2.1 in 100.
+5759 people had smallpox in the usual way, and 844 died: 14.7 in 100.
+
+Now chance deals the 850 deaths to all 6039 people, 10000 times.
+Deaths that fall on the group of 280:
+
+   5 to 9         0    <- the real count, 6
+  10 to 14        0
+  15 to 19        0
+  20 to 24       25  #
+  25 to 29      353  ######
+  30 to 34     1569  #########################
+  35 to 39     3230  ##################################################
+  40 to 44     2987  ###############################################
+  45 to 49     1404  ######################
+  50 to 54      381  ######
+  55 to 59       47  #
+  60 to 64        3  #
+  65 to 69        1  #
+
+mean of the deals 39.40, exact mean 39.41, standard deviation 5.68
+fewest deaths in a deal 20, most 65
+deals with 6 deaths or fewer: 0 of 10000
+exact chance of 6 deaths or fewer: about 1 in 440,000,000,000
+
+This answers one question: is it luck? The two groups were not made by lot.
+The inoculated people could be younger, richer or better nursed than the others.
+So the program cannot say that the inoculation was the cause.

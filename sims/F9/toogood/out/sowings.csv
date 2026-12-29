@@ -1,0 +1,7 @@
+# simulated: go run ./F9/toogood -ratio 3:1 -sowing 40 -most 5 -stop 0.2 -crosses 7 -sum 2.14 -gardens 10000 -seed 20270101 -out F9/toogood/out
+sowings,seeds,crosses_that_end_here_fixed,crosses_that_end_here_stopping
+1,40,0,28989
+2,80,0,9442
+3,120,0,8608
+4,160,0,3671
+5,200,70000,19290

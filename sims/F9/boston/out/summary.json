@@ -1,0 +1,18 @@
+{
+  "deals": 10000,
+  "deals_with_so_few": 0,
+  "deaths": 850,
+  "died_inoculated": 6,
+  "died_usual_way": 844,
+  "exact_chance_of_so_few": "2.27925e-12",
+  "exact_mean": "39.4105",
+  "fewest_in_a_deal": 20,
+  "inoculated": 280,
+  "mean_of_the_deals": "39.3973",
+  "most_in_a_deal": 65,
+  "people": 6039,
+  "seed": 20270101,
+  "simulated": true,
+  "standard_deviation": "5.68319",
+  "usual_way": 5759
+}

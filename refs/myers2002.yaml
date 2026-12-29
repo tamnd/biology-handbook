@@ -1,0 +1,12 @@
+key: myers2002
+type: article
+authors: ['Eugene W. Myers', 'Granger G. Sutton', 'Hamilton O. Smith', 'Mark D. Adams', 'J. Craig Venter']
+title: 'On the sequencing and assembly of the human genome'
+journal: 'Proceedings of the National Academy of Sciences'
+volume: 99
+number: '7'
+year: 2002
+pages: '4145-4146'
+doi: 10.1073/pnas.092136699
+open: true
+note: 'Read at PubMed Central in full. The answer of the Celera team, which also says that its assembly was not a pure use of the method.'

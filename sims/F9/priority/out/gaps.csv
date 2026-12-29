@@ -1,0 +1,23 @@
+# simulated: go run ./F9/priority -workers 5 -years 10 -law chance -fast 1 -runs 10000 -seed 20270101 -out F9/priority/out
+years_from,runs
+0,3306
+1,2173
+2,1456
+3,999
+4,673
+5,459
+6,325
+7,190
+8,170
+9,82
+10,50
+11,29
+12,26
+13,23
+14,12
+15,7
+16,6
+17,5
+18,2
+19,3
+20,4

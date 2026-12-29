@@ -1,0 +1,20 @@
+A heart makes 70 strokes in one minute and sends out 70 mL at each stroke.
+The body holds 5 L of blood.
+
+time          strokes     litres   times the blood of the body
+1 minute           70        4.9   1.0
+1 hour           4200        294   58.8
+1 day          100800       7056   1411.2
+
+As much blood as the body holds goes through the heart in 61 seconds.
+With only 1.19 mL at each stroke, it would still go through in one hour.
+The food and drink of a day are about 3 L, and the heart sends out 7056 L in a day.
+Food cannot make this blood, and the body cannot hold it. The same blood must come back.
+
+Harvey's own sums of 1628: 1,000 strokes in half an hour, in his units
+(8 drachms are 1 ounce, and 12 ounces are 1 pound)
+
+1 drachm  at one stroke: 10 pounds  5 ounces
+2 drachms at one stroke: 20 pounds 10 ounces
+4 drachms at one stroke: 41 pounds  8 ounces
+8 drachms at one stroke: 83 pounds  4 ounces

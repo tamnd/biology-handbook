@@ -1,11 +1,12 @@
 key: jumper2021
 type: article
-authors: [John Jumper, Richard Evans, Alexander Pritzel, Tim Green, Michael Figurnov, Olaf Ronneberger, Kathryn Tunyasuvunakool, Russ Bates, Augustin Žídek, Anna Potapenko, Alex Bridgland, Clemens Meyer, Simon A. A. Kohl, Andrew J. Ballard, Andrew Cowie, Bernardino Romera-Paredes, Stanislav Nikolov, Rishub Jain, Jonas Adler, Trevor Back, Stig Petersen, David Reiman, Ellen Clancy, Michal Zielinski, Martin Steinegger, Michalina Pacholska, Tamas Berghammer, Sebastian Bodenstein, David Silver, Oriol Vinyals, Andrew W. Senior, Koray Kavukcuoglu, Pushmeet Kohli, Demis Hassabis]
+authors: ['John Jumper', 'Richard Evans', 'Alexander Pritzel', 'Tim Green', 'Michael Figurnov', 'Olaf Ronneberger', 'Kathryn Tunyasuvunakool', 'others']
 title: 'Highly accurate protein structure prediction with AlphaFold'
-journal: Nature
+journal: 'Nature'
 volume: 596
+number: '7873'
 year: 2021
 pages: '583-589'
 doi: 10.1038/s41586-021-03819-2
 open: true
-note: 'Read as abstract.'
+note: 'Read at Europe PMC in parts. AlphaFold: median error of the backbone 0.96 angstroms in CASP14, the next best 2.8.'

@@ -2234,6 +2234,247 @@
     en: [germ theories]
   home: F9/06-cells-and-germs
   prerequisites: []
+- id: traditional-knowledge
+  term:
+    en: traditional knowledge
+    vi: tri thức truyền thống
+  home: F9/01-healers-farmers-and-hunters/01-seasons-told-by-plants-and-animals
+  prerequisites: []
+- id: materia-medica
+  term:
+    en: materia medica
+    vi: dược liệu học
+  home: F9/01-healers-farmers-and-hunters/04-books-of-healing-plants
+  prerequisites: []
+- id: humoral-theory
+  term:
+    en: theory of the humours
+  home: F9/02-bodies/01-galen-and-the-two-bloods
+  prerequisites: []
+- id: pulmonary-transit
+  term:
+    en: passage through the lungs
+  home: F9/02-bodies/02-ibn-al-nafis-and-the-wall-of-the-heart
+  prerequisites: []
+- id: quantitative-argument
+  term:
+    en: argument from quantity
+  forms:
+    en: [arguments from quantity]
+  home: F9/02-bodies/04-harvey-counts-the-blood
+  prerequisites: []
+- id: credible-witness
+  term:
+    en: credible witness
+    vi: nhân chứng đáng tin
+  forms:
+    en: [credible witnesses]
+  home: F9/03-small-things/04-eight-witnesses-from-delft
+  prerequisites: []
+- id: animalcule
+  term:
+    en: animalcule
+    vi: con vật tí hon
+  forms:
+    en: [animalcules]
+  home: F9/03-small-things/03-the-letter-about-pepper-water
+  prerequisites: []
+- id: colonial-botany
+  term:
+    en: colonial botany
+    vi: thực vật học thuộc địa
+  home: F9/04-names/05-who-carried-the-specimens
+  prerequisites: []
+- id: vernacular-name
+  term:
+    en: vernacular name
+    vi: tên địa phương
+  forms:
+    en: [vernacular names]
+  home: F9/04-names/01-two-words-for-each-plant
+  prerequisites: []
+- id: deep-time
+  term:
+    en: deep time
+    vi: thời gian địa chất
+  home: F9/05-deep-time-and-descent
+  prerequisites: []
+- id: uniformitarianism
+  term:
+    en: uniformitarianism
+    vi: thuyết đồng nhất
+  home: F9/05-deep-time-and-descent
+  prerequisites: [deep-time]
+- id: pangenesis
+  term:
+    en: pangenesis
+    vi: thuyết toàn sinh
+  home: F9/05-deep-time-and-descent
+  prerequisites: [blending-inheritance]
+- id: spontaneous-generation
+  term:
+    en: spontaneous generation
+  home: F9/06-cells-and-germs
+  prerequisites: []
+- id: miasma-theory
+  term:
+    en: miasma theory
+  home: F9/06-cells-and-germs
+  prerequisites: []
+- id: accessory-chromosome
+  term:
+    en: accessory chromosome
+  forms:
+    en: [accessory chromosomes]
+  home: F9/07-peas-and-chromosomes
+  prerequisites: [chromosome-theory-of-heredity]
+- id: optional-stopping
+  term:
+    en: stopping at the wished result
+  home: F9/07-peas-and-chromosomes
+  prerequisites: []
+- id: tetranucleotide-hypothesis
+  term:
+    en: tetranucleotide hypothesis
+    vi: giả thuyết tetranucleotide
+  home: F9/08-molecules
+  prerequisites: []
+- id: transforming-principle
+  term:
+    en: transforming principle
+    vi: nguyên lí biến nạp
+  home: F9/08-molecules
+  prerequisites: []
+- id: cell-free-system
+  term:
+    en: cell-free system
+    vi: hệ không tế bào
+  forms:
+    en: [cell-free systems]
+  home: F9/08-molecules
+  prerequisites: []
+- id: compulsory-sterilisation
+  term:
+    en: compulsory sterilisation
+  home: F9/09-eugenics
+  prerequisites: [eugenics]
+- id: scientific-racism
+  term:
+    en: scientific racism
+  home: F9/09-eugenics
+  prerequisites: []
+- id: immortal-cell-line
+  term:
+    en: immortal cell line
+    vi: dòng tế bào bất tử
+  forms:
+    en: [immortal cell lines]
+  home: F9/10-bodies-used
+  prerequisites: []
+- id: whistle-blower
+  term:
+    en: whistle-blower
+    vi: người tố giác sai phạm
+  forms:
+    en: [whistle-blowers]
+  home: F9/10-bodies-used
+  prerequisites: []
+- id: nuremberg-code
+  term:
+    en: Nuremberg Code
+    vi: Điều luật Nuremberg
+  home: F9/10-bodies-used
+  prerequisites: []
+- id: centre-of-origin
+  term:
+    en: centre of origin
+    vi: trung tâm phát sinh cây trồng
+  forms:
+    en: [centres of origin]
+  home: F9/11-science-under-command
+  prerequisites: [domestication]
+- id: crop-gene-bank
+  term:
+    en: crop gene bank
+    vi: ngân hàng gene cây trồng
+  forms:
+    en: [crop gene banks]
+  home: F9/11-science-under-command
+  prerequisites: []
+- id: lysenkoism
+  term:
+    en: Lysenkoism
+    vi: thuyết Lysenko
+  home: F9/11-science-under-command
+  prerequisites: [inheritance-of-acquired-characters]
+- id: variolation
+  term:
+    en: variolation
+    vi: chủng đậu
+  home: F9/12-medicine-from-many-places
+  prerequisites: []
+- id: active-ingredient
+  term:
+    en: active ingredient
+    vi: hoạt chất
+  forms:
+    en: [active ingredients]
+  home: F9/12-medicine-from-many-places
+  prerequisites: []
+- id: big-science
+  term:
+    en: big science
+    vi: khoa học lớn
+  home: F9/13-genomes-and-machines
+  prerequisites: []
+- id: bermuda-principles
+  term:
+    en: Bermuda Principles
+    vi: Nguyên tắc Bermuda
+  home: F9/13-genomes-and-machines
+  prerequisites: []
+- id: blind-prediction-test
+  term:
+    en: blind prediction test
+    vi: cuộc thử dự đoán mù
+  forms:
+    en: [blind prediction tests]
+  home: F9/13-genomes-and-machines
+  prerequisites: []
+- id: primary-source
+  term:
+    en: primary source
+    vi: nguồn sơ cấp
+  forms:
+    en: [primary sources]
+  home: F9/14-how-to-do-history
+  prerequisites: []
+- id: archival-silence
+  term:
+    en: silence in the archive
+    vi: sự im lặng trong kho lưu trữ
+  home: F9/14-how-to-do-history
+  prerequisites: [primary-source]
+- id: multiple-discovery
+  term:
+    en: multiple discovery
+    vi: phát hiện trùng nhau
+  forms:
+    en: [multiple discoveries]
+  home: F9/14-how-to-do-history
+  prerequisites: []
+- id: matilda-effect
+  term:
+    en: Matilda effect
+    vi: hiệu ứng Matilda
+  home: F9/14-how-to-do-history
+  prerequisites: []
+- id: presentism
+  term:
+    en: presentism
+    vi: chủ nghĩa hiện tại
+  home: F9/14-how-to-do-history
+  prerequisites: [primary-source]
 
 # F10 Philosophy of Biology
 - id: biological-function

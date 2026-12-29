@@ -1,0 +1,10 @@
+key: rcsb2026
+type: database
+authors: ['RCSB Protein Data Bank']
+title: 'Protein Data Bank: entries by year of release'
+publisher: 'RCSB Protein Data Bank'
+url: https://www.rcsb.org/
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'Counts by year asked from the public search service on 29 December 2026: 265,176 entries from experiments.'

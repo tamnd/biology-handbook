@@ -1,0 +1,17 @@
+The true ratio is 3:1 for all. There are 10000 gardeners of each kind, and each makes 7 crosses.
+
+Fixed:    counts 200 seeds for each cross.
+Stopping: sows 40 seeds at a time and counts them all together. Stops when X2 is 0.2 or less,
+          and after 5 sowings in any case.
+
+                                               fixed  stopping
+mean X2 of one cross                            1.00      0.56
+mean sum of X2 over 7 crosses                   7.02      3.93
+sum of 2.14 or less, gardeners in 100            4.7      36.8
+mean seeds for one cross                       200.0     105.6
+seeds of the first class, in 100               75.01     74.96
+
+For a fixed number of seeds the mean X2 is the number of classes minus one: 2 - 1 = 1.
+Nobody wrote a false number here, and the true ratio is the same in both columns.
+A small sum comes by chance too, but seldom. When it is far too small for chance, there is another
+cause. The sum does not say which one.

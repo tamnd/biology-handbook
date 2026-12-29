@@ -1,0 +1,32 @@
+code: F9
+title: Lịch sử sinh học
+slug: history-of-biology
+source: content/F9-history-of-biology/volume.yaml
+source_hash: "c4467129"
+translator: agent:f9-setup
+reviewed_by: ""
+description: >-
+  Ở Edinburgh năm 1826, một sinh viên trẻ trả tiền để học cách bảo quản xác chim. Người học là Charles Darwin. Người dạy là John Edmonstone, từng là nô lệ ở Demerara, nay thuộc Guyana, và phần lớn sách không nhắc đến tên người thầy này. Tập sách kể con người đã đi đến những điều mà các tập khác trình bày như thế nào: họ thấy gì, trước đó họ tin gì, họ sai ở đâu, và ai đã bị bỏ quên. Sách đi từ thầy thuốc, nhà nông và thợ săn đến dòng máu chảy vòng, những thứ nhỏ bé đầu tiên dưới thấu kính, tên của cây cỏ, tuổi của Trái Đất, mầm bệnh, đậu Hà Lan, chuỗi xoắn kép, và những cỗ máy đọc hệ gene. Sách cũng kể về những tổn hại: những người bị triệt sản theo luật, những người bệnh không được chữa trị, cây cỏ và cơ thể bị lấy đi mà không ai hỏi ý kiến. Ở mỗi bước, sách hỏi nguồn nào nói như vậy, và nguồn ấy ở gần sự việc đến đâu. Cuối cùng, người đọc kể lại câu chuyện của một phát hiện trong mười trang hoặc mười phút, mỗi ý chính có một nguồn sơ cấp.
+level: undergraduate
+year: 2
+budget: 340
+prerequisites: [E1]
+math3: []
+physics3: []
+lean_lib: F9
+status: draft
+chapters:
+  - 01-healers-farmers-and-hunters
+  - 02-bodies
+  - 03-small-things
+  - 04-names
+  - 05-deep-time-and-descent
+  - 06-cells-and-germs
+  - 07-peas-and-chromosomes
+  - 08-molecules
+  - 09-eugenics
+  - 10-bodies-used
+  - 11-science-under-command
+  - 12-medicine-from-many-places
+  - 13-genomes-and-machines
+  - 14-how-to-do-history
