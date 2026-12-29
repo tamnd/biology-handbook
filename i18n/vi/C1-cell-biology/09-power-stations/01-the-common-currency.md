@@ -1,17 +1,17 @@
 ---
 title: Đồng tiền chung
 source: content/C1-cell-biology/09-power-stations/01-the-common-currency.md
-source_hash: 021ff6c3
+source_hash: 4dedc3d7
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
 
 Một tế bào làm nhiều loại việc. Nó dựng các phân tử dài, nó kéo hàng dọc các đường ray, nó bơm ion ngược dòng lên cao, và nó giữ hình dạng của mình chống lại sức kéo của nước quanh nó. Tất cả việc này cần năng lượng, và tế bào không có một nhiên liệu riêng cho mỗi việc. Nó có một thứ. Gần như mọi nhiệm vụ đều được trả bằng cùng một phân tử nhỏ, nên thật đáng biết rõ về nó.
 
-Phân tử đó là **ATP**, viết tắt của adenosine triphosphate. Cái tên nói nó là gì: một base tên adenosine với một đuôi gồm ba nhóm phosphate, nối tiếp nhau. Liên kết nối phosphate cuối với phần còn lại là nơi tế bào giữ năng lượng sẵn sàng của nó. Khi tế bào cần làm việc, nó phá liên kết đó, phosphate cuối rời ra, và năng lượng được giải phóng ngay tại chỗ. Thứ còn lại là ADP, adenosine với chỉ hai phosphate, và một phosphate tự do.
+Phân tử đó là **ATP**, viết tắt của adenosine triphosphate. Cái tên nói nó là gì: adenosine, tức một base nối với một đường, với một đuôi gồm ba nhóm phosphate, nối tiếp nhau. Khi tế bào cần làm việc, ATP phản ứng với nước, phosphate cuối rời ra, và năng lượng được giải phóng ngay tại chỗ. Thứ còn lại là ADP, adenosine với chỉ hai phosphate, và một phosphate tự do. Năng lượng không nằm trong một liên kết. Phá một liên kết luôn tốn năng lượng. Nhưng trong cùng phản ứng đó có các liên kết mới hình thành, và ADP cùng phosphate tự do chứa ít năng lượng hơn ATP và nước lúc đầu. Tế bào có thể tiêu phần chênh lệch đó.
 
-::: figure fig:atp-molecule {fig=c1-09-atp-molecule width=0.7 alt="Một phân tử vẽ thành ba khối xếp hàng nối với một base. Bên trái là hai vòng dính nhau ghi adenine, nối với một đường năm cạnh ghi ribose. Từ đường một chuỗi ba nhóm phosphate tròn vươn sang phải. Liên kết với phosphate cuối được vẽ bằng một đường lượn sóng dày và ghi: năng lượng được giải phóng ở đây."}
-ATP: một base, một đường và một đuôi gồm ba phosphate. Tế bào tiêu liên kết với phosphate cuối. Lấy một phosphate ra thì bạn có ADP.
+::: figure fig:atp-molecule {fig=c1-09-atp-molecule width=0.7 alt="Một phân tử vẽ thành ba khối xếp hàng nối với một base. Bên trái là hai vòng dính nhau ghi adenine, nối với một đường năm cạnh ghi ribose. Từ đường một chuỗi ba nhóm phosphate tròn vươn sang phải. Liên kết với phosphate cuối được vẽ bằng một đường lượn sóng dày và ghi: phosphate cuối rời ra ở đây."}
+ATP: một base, một đường và một đuôi gồm ba phosphate. Lấy phosphate cuối ra thì bạn có ADP.
 :::
 
 Đây là ý chính. ATP không phải là một kho năng lượng, theo cách một bồn dầu là một kho. Nó là một đồng tiền được tiêu và kiếm lại không ngừng. Cơ thể chỉ giữ khoảng \qty{50}{g} ATP vào bất cứ lúc nào, vậy mà nó tiêu khoảng \qty{65}{kg} trong một ngày [@rich2003]. Cách duy nhất để khớp hai con số đó là mỗi phân tử được dùng và tạo lại hàng ngàn lần một ngày. Phá ATP thành ADP là tiêu. Nối một phosphate trở lại lên ADP, để tạo lại ATP, là kiếm, và đó là việc của các trạm năng lượng.

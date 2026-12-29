@@ -5,7 +5,7 @@ title: Wrong ideas to watch for
 Each idea below is common, and each has a grain of sense in it. Say first what is wrong, and then read on.
 
 ::: misconception mis:skeleton-is-fixed (The cytoskeleton is a fixed frame, like your bones)
-Your bones are built once and last a life, so the word "skeleton" suggests a fixed frame. The cytoskeleton is nothing like that. A cell builds its threads and takes them apart all the time, in seconds to minutes, and it uses the same beads again for the next thread. The frame is made new for each job. @sec:three-kinds-of-thread has the three kinds and how fast they turn over.
+Your bones keep their shape for years, so the word "skeleton" suggests a fixed frame. But the body renews its bones too, a little at a time, over many years. The cytoskeleton is much faster. A cell builds its threads and takes them apart all the time, in seconds to minutes, and it uses the same beads again for the next thread. The frame is made new for each job. @sec:three-kinds-of-thread has the three kinds and how fast they turn over.
 :::
 
 ::: misconception mis:motor-is-engine (A motor protein works like a car engine)

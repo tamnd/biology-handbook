@@ -1,7 +1,7 @@
 ---
 title: Những ý sai cần để ý
 source: content/C1-cell-biology/10-skeleton-and-motors/08-skeleton-and-motors-wrong-ideas.md
-source_hash: e9340a99
+source_hash: 01102912
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Mỗi ý dưới đây đều thường gặp, và mỗi ý có một hạt lẽ phải trong nó. Hãy nói trước cái gì sai, rồi đọc tiếp.
 
 ::: misconception mis:skeleton-is-fixed (Khung xương tế bào là một khung cố định, như xương của bạn)
-Xương của bạn được dựng một lần và còn suốt đời, nên chữ "khung xương" gợi một khung cố định. Khung xương tế bào chẳng giống thế chút nào. Một tế bào dựng các sợi của nó và tháo rời chúng liên tục, trong vài giây tới vài phút, và nó dùng lại cùng những hạt ấy cho sợi tiếp theo. Khung được làm mới cho mỗi việc. @sec:three-kinds-of-thread có ba loại và chúng được thay mới nhanh thế nào.
+Xương của bạn giữ hình dạng qua nhiều năm, nên chữ "khung xương" gợi một khung cố định. Nhưng cơ thể cũng thay mới xương, mỗi lần một ít, qua nhiều năm. Khung xương tế bào thay đổi nhanh hơn nhiều. Một tế bào dựng các sợi của nó và tháo rời chúng liên tục, trong vài giây tới vài phút, và nó dùng lại cùng những hạt ấy cho sợi tiếp theo. Khung được làm mới cho mỗi việc. @sec:three-kinds-of-thread có ba loại và chúng được thay mới nhanh thế nào.
 :::
 
 ::: misconception mis:motor-is-engine (Một protein động cơ hoạt động như một động cơ xe hơi)
