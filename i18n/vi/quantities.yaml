@@ -168,6 +168,20 @@ surface tension: sức căng bề mặt
 thickness of a flat body: bề dày của một cơ thể dẹt
 use of oxygen by one cubic metre of body in one second: lượng oxygen mà một mét khối cơ thể dùng trong một giây
 
+# P1, Chapter 1, A plant is made from air
+
+mass of a plant, a part of it or a gas: khối lượng của cây, của một phần cây hoặc của một chất khí
+amount of a gas in a closed jar: lượng chất khí trong một bình kín
+height of a column of air: chiều cao của một cột không khí
+
+# P1, Chapter 2, Walls, plastids and a large vacuole
+
+turgor pressure: áp suất trương nước
+pull on each square metre of a cut through a cell wall: lực kéo trên mỗi mét vuông mặt cắt của thành tế bào
+thickness of a cell wall: bề dày của thành tế bào
+length of a piece of a cell: chiều dài một đoạn tế bào
+share of the water of a cell that is lost: tỉ lệ nước mà tế bào đã mất
+
 # F5, Chapter 2, Discrete steps
 
 number of steps since the first count: số bước tính từ lần đếm đầu tiên
@@ -356,6 +370,30 @@ chance of a count: xác suất của một số đếm
 likelihood of the parameters: độ hợp lí của các tham số
 number of squares, of seeds or of molecules: số ô, số hạt hoặc số phân tử
 number of cells in all squares: số tế bào trong mọi ô
+
+# L5, Chapter 13, Counting what hides
+
+number of animals in a closed place, or of beads in a jar: số con vật ở một nơi khép kín, hay số hạt cườm trong lọ
+number of marked animals: số con vật mang dấu
+size of the second catch: cỡ của mẻ bắt thứ hai
+number of marked animals in the second catch: số con mang dấu trong mẻ bắt thứ hai
+one possible number of marked animals in the second catch: một giá trị có thể có của số con mang dấu trong mẻ bắt thứ hai
+standard error of the estimate of a number of animals: sai số chuẩn của ước lượng số con vật
+radius of a round lichen: bán kính của một địa y tròn
+growth of the radius of a lichen in one year: độ tăng bán kính của một địa y trong một năm
+age of a stone: tuổi của một tấm bia
+age of a crystal: tuổi của một tinh thể
+decay constant of a kind of atom: hằng số phân rã của một loại nguyên tử
+number of parent atoms: số nguyên tử mẹ
+number of parent atoms at the start: số nguyên tử mẹ lúc đầu
+number of daughter atoms: số nguyên tử con
+
+# L1, Chapter 6, Numbers that grow
+
+number of individuals at the start: số cá thể lúc đầu
+growth rate per head: tốc độ tăng trên mỗi cá thể
+births per head and time: số sinh trên mỗi cá thể trong một đơn vị thời gian
+deaths per head and time: số chết trên mỗi cá thể trong một đơn vị thời gian
 time since the start: thời gian từ lúc đầu
 births per head in one unit of time: số con sinh ra tính trên mỗi cá thể trong một đơn vị thời gian
 deaths per head in one unit of time: số chết tính trên mỗi cá thể trong một đơn vị thời gian
@@ -486,27 +524,3 @@ growth that all supplies together allow: sinh trưởng mà mọi nguồn cung c
 growth that the first supply allows: sinh trưởng mà nguồn cung thứ nhất cho phép
 growth that the second supply allows: sinh trưởng mà nguồn cung thứ hai cho phép
 growth that the third supply allows: sinh trưởng mà nguồn cung thứ ba cho phép
-
-# L5, Chapter 13, Counting what hides
-
-number of animals in a closed place, or of beads in a jar: số con vật ở một nơi khép kín, hay số hạt cườm trong lọ
-number of marked animals: số con vật mang dấu
-size of the second catch: cỡ của mẻ bắt thứ hai
-number of marked animals in the second catch: số con mang dấu trong mẻ bắt thứ hai
-one possible number of marked animals in the second catch: một giá trị có thể có của số con mang dấu trong mẻ bắt thứ hai
-standard error of the estimate of a number of animals: sai số chuẩn của ước lượng số con vật
-radius of a round lichen: bán kính của một địa y tròn
-growth of the radius of a lichen in one year: độ tăng bán kính của một địa y trong một năm
-age of a stone: tuổi của một tấm bia
-age of a crystal: tuổi của một tinh thể
-decay constant of a kind of atom: hằng số phân rã của một loại nguyên tử
-number of parent atoms: số nguyên tử mẹ
-number of parent atoms at the start: số nguyên tử mẹ lúc đầu
-number of daughter atoms: số nguyên tử con
-
-# L1, Chapter 6, Numbers that grow
-
-number of individuals at the start: số cá thể lúc đầu
-growth rate per head: tốc độ tăng trên mỗi cá thể
-births per head and time: số sinh trên mỗi cá thể trong một đơn vị thời gian
-deaths per head and time: số chết trên mỗi cá thể trong một đơn vị thời gian

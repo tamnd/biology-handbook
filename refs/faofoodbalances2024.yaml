@@ -1,0 +1,9 @@
+key: faofoodbalances2024
+type: misc
+authors: ['Food and Agriculture Organization of the United Nations']
+title: 'FAOSTAT: Food Balances (2010 onwards), world and countries, year 2024'
+year: 2026
+url: https://bulks-faostat.fao.org/production/FoodBalanceSheets_E_All_Area_Groups.zip
+accessed: 2026-12-28
+open: true
+note: 'Data set of 2026-12-21. We read the open bulk files, for the world and for Viet Nam. A food balance gives the food that reaches households, and not what people eat.'

@@ -223,6 +223,16 @@
   molar_mass: 151.13
   pubchem: 135398634
   hint: the base G of DNA and RNA, which pairs with C
+- id: indole-3-acetic-acid
+  kind: small molecule
+  name:
+    en: indole-3-acetic acid
+    vi: indole-3-acetic acid
+  symbol: IAA
+  formula: C10H9NO2
+  molar_mass: 175.18
+  pubchem: 802
+  hint: the main auxin of plants, a small acid that cells can make from tryptophan
 - id: lactic-acid
   kind: small molecule
   name:
@@ -1163,6 +1173,29 @@
   length: 422
   uniprot: P63015
   hint: a protein that turns genes on and off early in the making of an eye
+- id: phototropin-1
+  kind: protein
+  name:
+    en: phototropin-1
+    vi: phototropin 1
+  symbol: PHOT1
+  gene: PHOT1
+  organism: arabidopsis-thaliana
+  length: 996
+  uniprot: O48963
+  hint: the main receptor for blue light when a shoot bends
+  note: Older papers call it NPH1.
+- id: pin3
+  kind: protein
+  name:
+    en: auxin efflux carrier component 3
+    vi: protein vận chuyển auxin PIN3
+  symbol: PIN3
+  gene: PIN3
+  organism: arabidopsis-thaliana
+  length: 640
+  uniprot: Q9S7Z8
+  hint: a protein of the membrane through which auxin leaves a cell
 - id: pitx1
   kind: protein
   name:

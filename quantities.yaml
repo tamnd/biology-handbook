@@ -919,6 +919,56 @@
   unit: mol/(m^3 s)
   home: A1/06-flatworms-and-other-small-lives
 
+# P1, Chapter 1, A plant is made from air
+
+- symbol: 'm'
+  name: mass of a plant, a part of it or a gas
+  dim: M
+  unit: kg
+  home: P1/01-a-plant-is-made
+- symbol: 'n'
+  name: amount of a gas in a closed jar
+  dim: N
+  unit: mol
+  home: P1/01-a-plant-is-made
+- symbol: 'h'
+  name: height of a column of air
+  dim: L
+  unit: m
+  home: P1/01-a-plant-is-made
+
+# P1, Chapter 2, Walls, plastids and a large vacuole
+
+- symbol: 'P'
+  name: turgor pressure
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: P1/02-walls-plastids-and-a-large-vacuole
+
+- symbol: '\sigma'
+  name: pull on each square metre of a cut through a cell wall
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: P1/02-walls-plastids-and-a-large-vacuole
+
+- symbol: 't'
+  name: thickness of a cell wall
+  dim: L
+  unit: m
+  home: P1/02-walls-plastids-and-a-large-vacuole
+
+- symbol: 'L'
+  name: length of a piece of a cell
+  dim: L
+  unit: m
+  home: P1/02-walls-plastids-and-a-large-vacuole
+
+- symbol: 'w'
+  name: share of the water of a cell that is lost
+  dim: 1
+  unit: 1
+  home: P1/02-walls-plastids-and-a-large-vacuole
+
 # F5, Chapter 2, Discrete steps
 
 - symbol: 'N'

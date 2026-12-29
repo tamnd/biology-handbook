@@ -4,6 +4,7 @@
 # date: 2026-12-28
 accession	entry	reviewed	gene	organism	length
 O43306	ADCY6_HUMAN	yes	ADCY6 | KIAA0422	Homo sapiens	1168
+O48963	PHOT1_ARATH	yes	PHOT1 | JK224 | NPH1 | RPT1	Arabidopsis thaliana	996
 O61667	EGL1_CAEEL	yes	egl-1	Caenorhabditis elegans	106
 O95832	CLD1_HUMAN	yes	CLDN1 | CLD1 | SEMP1	Homo sapiens	211
 P00533	EGFR_HUMAN	yes	EGFR | ERBB | ERBB1 | HER1	Homo sapiens	1210
@@ -79,4 +80,5 @@ Q79PF5	KAIB_SYNE7	yes	kaiB	Synechococcus elongatus (strain ATCC 33912 / PCC 7942
 Q79PF6	KAIA_SYNE7	yes	kaiA	Synechococcus elongatus (strain ATCC 33912 / PCC 7942 / FACHB-805)	284
 Q8HXW0	GGLO_PIG	yes	GULO	Sus scrofa	440
 Q9NQW8	CNGB3_HUMAN	yes	CNGB3	Homo sapiens	809
+Q9S7Z8	PIN3_ARATH	yes	PIN3	Arabidopsis thaliana	640
 Q9Y4I1	MYO5A_HUMAN	yes	MYO5A | MYH12	Homo sapiens	1855

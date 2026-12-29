@@ -1,0 +1,34 @@
+code: P1
+title: Sinh học thực vật
+slug: plant-biology
+source: content/P1-plant-biology/volume.yaml
+source_hash: "557a29a2"
+translator: agent:p1-setup
+reviewed_by: ""
+description: >-
+  Hãy đặt một hạt thóc vào bông ẩm. Sau một tuần nó là một cây xanh, và sau bốn tháng nó có thể là một bát cơm. Tất cả vật chất ấy từ đâu mà ra? Tập sách này cho thấy, với một cái cân nhà bếp và một hạt giống, rằng phần lớn khối lượng khô của cây đến từ không khí. Sách bắt đầu với phép cân ấy và với tế bào thực vật, thành tế bào và không bào lớn của nó. Tiếp đó là vài loại mô dựng nên mọi cơ quan, những đỉnh không bao giờ ngừng sinh trưởng, rồi rễ, thân và lá khi làm việc, ban ngày và ban đêm. Rồi đến hoa, hạt, và hai cơ thể thay phiên nhau trong đời của mọi loài thực vật. Những chương cuối cho thấy cây cảm nhận ánh sáng ra sao, gặp côn trùng và nấm thế nào, nuôi và cho con người cái mặc ra sao, và vì sao có nhiều loài thực vật đến thế. Trên đường đi, bạn trồng một cây đậu từ hạt đến hạt, và ở cuối sách bạn tính được khối lượng của nó từ đâu mà có.
+level: undergraduate
+year: 2
+budget: 450
+prerequisites: [C1]
+math3: []
+physics3: []
+lean_lib: P1
+status: draft
+chapters:
+  - 01-a-plant-is-made
+  - 02-walls-plastids-and-a-large-vacuole
+  - 03-few-tissues-build-every-organ
+  - 04-growing-tips-never-finish
+  - 05-roots-search-and-hold
+  - 06-stems-carry-and-lift
+  - 07-leaves-catch-light-and-trade-gases
+  - 08-plants-respire-day-and-night
+  - 09-minerals-not-meals
+  - 10-flowers-bring-pollen-to-egg
+  - 11-seeds-wait-and-fruits-travel
+  - 12-two-bodies-take-turns
+  - 13-plants-sense-and-move
+  - 14-plants-fight-and-pair-up
+  - 15-plants-feed-and-clothe-people
+  - 16-how-plants-came-to-be-so-many

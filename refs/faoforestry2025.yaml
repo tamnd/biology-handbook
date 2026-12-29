@@ -1,0 +1,9 @@
+key: faoforestry2025
+type: misc
+authors: ['Food and Agriculture Organization of the United Nations']
+title: 'FAOSTAT: Forestry production and trade, year 2025'
+year: 2026
+url: https://bulks-faostat.fao.org/production/Forestry_E_All_Area_Groups.zip
+accessed: 2026-12-28
+open: true
+note: 'We read the removals of roundwood and wood fuel and the production of sawnwood and paper in the open bulk file.'

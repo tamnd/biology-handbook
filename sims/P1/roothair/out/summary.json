@@ -1,0 +1,20 @@
+{
+  "by_the_hairs_cm3_per_m": 1.0821,
+  "d_mm2_per_day": 0.00864,
+  "days": 5,
+  "far_days_to_half": 22.7699,
+  "far_mm": 1,
+  "far_over_near": 99.9424,
+  "hair_length_mm": 0.5,
+  "hairs_per_mm": 49,
+  "half_gone_with_hairs_mm": 0.4651,
+  "half_gone_without_hairs_mm": 0.1302,
+  "near_days_to_half": 0.2278,
+  "near_mm": 0.1,
+  "root_radius_mm": 0.145,
+  "simulated": true,
+  "surface_with_over_without": 1.8448,
+  "with_hairs_cm3_per_m": 1.2252,
+  "with_over_without": 3.7266,
+  "without_hairs_cm3_per_m": 0.3288
+}

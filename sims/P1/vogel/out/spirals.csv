@@ -1,0 +1,4 @@
+# simulated: go run ./P1/vogel -angle golden -seeds 500 -out P1/vogel/out
+difference,is_fibonacci,seeds_with_it_nearest,seeds_with_it_second,drift_deg
+55,1,172,78,2.92702
+34,1,78,172,-4.73602

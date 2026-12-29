@@ -1,40 +1,430 @@
-# The concept registry of shelf P, Plants, algae and fungi (concepts/README.md, docs/content-format.md).
-# Each concept has one home: the section that defines it, with the term in bold.
-# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
-# The folder is made from the title of the chapter in the plan. A volume that picks a shorter folder name changes the home too.
-# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
-# P8 to P14 have no concepts yet, because their chapters are not planned.
-# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
-
-# P1 Plant Biology
 - id: carbon-assimilation
   term:
     en: carbon assimilation
-  home: P1/01-a-plant-is-made
+    vi: đồng hoá carbon
+  home: P1/01-a-plant-is-made/03-carbon-from-the-air
   prerequisites: []
 - id: meristem
   term:
     en: meristem
     vi: mô phân sinh
-  home: P1/04-growing-tips-never-finish
+  home: P1/04-growing-tips-never-finish/02-a-dome-inside-the-bud
   prerequisites: []
+- id: node-of-a-stem
+  term:
+    en: node
+    vi: mắt
+  forms:
+    en: [nodes]
+  home: P1/04-growing-tips-never-finish/02-a-dome-inside-the-bud
+  prerequisites: []
+- id: internode
+  term:
+    en: internode
+    vi: lóng
+  forms:
+    en: [internodes]
+  home: P1/04-growing-tips-never-finish/02-a-dome-inside-the-bud
+  prerequisites: [node-of-a-stem]
+- id: apical-dominance
+  term:
+    en: apical dominance
+    vi: ưu thế ngọn
+  home: P1/04-growing-tips-never-finish/03-a-cut-hedge-grows-back
+  prerequisites: [axillary-bud]
 - id: indeterminate-growth
   term:
     en: indeterminate growth
-  home: P1/04-growing-tips-never-finish
+  home: P1/04-growing-tips-never-finish/04-growth-with-an-open-end
   prerequisites: [meristem]
 - id: double-fertilisation
   term:
     en: double fertilisation
     vi: thụ tinh kép
   home: P1/10-flowers-bring-pollen-to-egg
-  prerequisites: []
+  prerequisites: [pollen-tube, embryo-sac]
 - id: alternation-of-generations
   term:
     en: alternation of generations
     vi: xen kẽ thế hệ
   home: P1/12-two-bodies-take-turns
   prerequisites: [meiosis]
+- id: water-culture
+  term:
+    en: water culture
+    vi: nuôi cây trong nước
+  forms:
+    en: [water cultures]
+  home: P1/01-a-plant-is-made/02-a-plant-without-soil
+  prerequisites: []
+- id: turgor-pressure
+  term:
+    en: turgor pressure
+    vi: áp suất trương nước
+  home: P1/02-walls-plastids-and-a-large-vacuole/04-turgor-holds-the-leaf
+  prerequisites: [osmosis]
+- id: plastid
+  term:
+    en: plastid
+    vi: lạp thể
+  forms:
+    en: [plastids]
+  home: P1/02-walls-plastids-and-a-large-vacuole/05-plastids-one-family
+  prerequisites: []
+- id: central-vacuole
+  term:
+    en: central vacuole
+    vi: không bào trung tâm
+  forms:
+    en: [central vacuoles]
+  home: P1/02-walls-plastids-and-a-large-vacuole/03-one-large-vacuole
+  prerequisites: []
+- id: vascular-bundle
+  term:
+    en: vascular bundle
+    vi: bó mạch
+  forms:
+    en: [vascular bundles]
+  home: P1/03-few-tissues-build-every-organ/01-a-celery-stalk-cut-across
+  prerequisites: []
+- id: parenchyma
+  term:
+    en: parenchyma
+    vi: nhu mô
+  home: P1/03-few-tissues-build-every-organ/03-ground-tissue-fills-and-holds
+  prerequisites: []
+- id: collenchyma
+  term:
+    en: collenchyma
+    vi: mô dày
+  home: P1/03-few-tissues-build-every-organ/03-ground-tissue-fills-and-holds
+  prerequisites: [parenchyma]
+- id: tracheid
+  term:
+    en: tracheid
+    vi: quản bào
+  forms:
+    en: [tracheids]
+  home: P1/03-few-tissues-build-every-organ/04-dead-pipes-for-water
+  prerequisites: [vascular-bundle]
+- id: xylem-vessel
+  term:
+    en: xylem vessel
+    vi: mạch ống
+  forms:
+    en: [xylem vessels]
+  home: P1/03-few-tissues-build-every-organ/04-dead-pipes-for-water
+  prerequisites: [tracheid]
+- id: sieve-tube
+  term:
+    en: sieve tube
+    vi: ống rây
+  forms:
+    en: [sieve tubes]
+  home: P1/03-few-tissues-build-every-organ/05-sieve-tubes-with-living-neighbours
+  prerequisites: [vascular-bundle]
+- id: sclerenchyma
+  term:
+    en: sclerenchyma
+    vi: mô cứng
+  home: P1/03-few-tissues-build-every-organ/06-fibres-and-stone-cells
+  prerequisites: [lignin]
+- id: lignin
+  term:
+    en: lignin
+    vi: lignin
+  home: P1/03-few-tissues-build-every-organ/04-dead-pipes-for-water
+  prerequisites: []
+- id: axillary-bud
+  term:
+    en: axillary bud
+  forms:
+    en: [axillary buds]
+  home: P1/04-growing-tips-never-finish/03-a-cut-hedge-grows-back
+  prerequisites: [meristem]
+- id: root-hair
+  term:
+    en: root hair
+    vi: lông hút
+  forms:
+    en: [root hairs]
+  home: P1/05-roots-search-and-hold
+  prerequisites: []
+- id: casparian-strip
+  term:
+    en: Casparian strip
+    vi: đai Caspari
+  forms:
+    en: [Casparian strips]
+  home: P1/05-roots-search-and-hold
+  prerequisites: []
+- id: aerenchyma
+  term:
+    en: aerenchyma
+    vi: mô khí
+  home: P1/05-roots-search-and-hold
+  prerequisites: []
+- id: vascular-cambium
+  term:
+    en: vascular cambium
+    vi: tầng sinh mạch
+  home: P1/06-stems-carry-and-lift
+  prerequisites: [meristem]
+- id: secondary-growth
+  term:
+    en: secondary growth
+    vi: sinh trưởng thứ cấp
+  home: P1/06-stems-carry-and-lift
+  prerequisites: [vascular-cambium]
+- id: growth-ring
+  term:
+    en: growth ring
+    vi: vòng gỗ
+  forms:
+    en: [growth rings]
+  home: P1/06-stems-carry-and-lift
+  prerequisites: [vascular-cambium]
+- id: sapwood
+  term:
+    en: sapwood
+    vi: gỗ dác
+  home: P1/06-stems-carry-and-lift
+  prerequisites: [vascular-cambium]
+- id: heartwood
+  term:
+    en: heartwood
+    vi: gỗ lõi
+  home: P1/06-stems-carry-and-lift
+  prerequisites: [sapwood]
+- id: cork-cambium
+  term:
+    en: cork cambium
+    vi: tầng sinh bần
+  home: P1/06-stems-carry-and-lift
+  prerequisites: [vascular-cambium]
+- id: mesophyll
+  term:
+    en: mesophyll
+  home: P1/07-leaves-catch-light-and-trade-gases
+  prerequisites: []
+- id: guard-cell
+  term:
+    en: guard cell
+    vi: tế bào khí khổng
+  forms:
+    en: [guard cells]
+  home: P1/07-leaves-catch-light-and-trade-gases
+  prerequisites: [turgor-pressure]
+- id: respiration-rate
+  term:
+    en: respiration rate
+    vi: cường độ hô hấp
+  forms:
+    en: [respiration rates]
+  home: P1/08-plants-respire-day-and-night
+  prerequisites: [mitochondrion]
+- id: light-compensation-point
+  term:
+    en: light compensation point
+    vi: điểm bù ánh sáng
+  forms:
+    en: [light compensation points]
+  home: P1/08-plants-respire-day-and-night
+  prerequisites: [respiration-rate]
+- id: thermogenic-flower
+  term:
+    en: thermogenic flower
+    vi: hoa sinh nhiệt
+  forms:
+    en: [thermogenic flowers]
+  home: P1/08-plants-respire-day-and-night
+  prerequisites: [respiration-rate]
+- id: essential-element
+  term:
+    en: essential element
+  forms:
+    en: [essential elements]
+  home: P1/09-minerals-not-meals
+  prerequisites: [water-culture]
+- id: limiting-nutrient
+  term:
+    en: limiting nutrient
+  forms:
+    en: [limiting nutrients]
+  home: P1/09-minerals-not-meals
+  prerequisites: [essential-element]
+- id: ovule
+  term:
+    en: ovule
+    vi: noãn
+  forms:
+    en: [ovules]
+  home: P1/10-flowers-bring-pollen-to-egg
+  prerequisites: []
+- id: pollen-tube
+  term:
+    en: pollen tube
+    vi: ống phấn
+  forms:
+    en: [pollen tubes]
+  home: P1/10-flowers-bring-pollen-to-egg
+  prerequisites: [ovule]
+- id: endosperm
+  term:
+    en: endosperm
+    vi: nội nhũ
+  forms:
+    en: [endosperms]
+  home: P1/10-flowers-bring-pollen-to-egg
+  prerequisites: [double-fertilisation]
+- id: self-incompatibility
+  term:
+    en: self-incompatibility
+    vi: tự không tương thích
+  home: P1/10-flowers-bring-pollen-to-egg
+  prerequisites: []
+- id: embryo-sac
+  term:
+    en: embryo sac
+    vi: túi phôi
+  forms:
+    en: [embryo sacs]
+  home: P1/10-flowers-bring-pollen-to-egg
+  prerequisites: [ovule]
+- id: cotyledon
+  term:
+    en: cotyledon
+    vi: lá mầm
+  forms:
+    en: [cotyledons]
+  home: P1/11-seeds-wait-and-fruits-travel
+  prerequisites: []
+- id: seed-dormancy
+  term:
+    en: seed dormancy
+    vi: trạng thái ngủ của hạt
+  home: P1/11-seeds-wait-and-fruits-travel
+  prerequisites: []
+- id: gametophyte
+  term:
+    en: gametophyte
+    vi: thể giao tử
+  forms:
+    en: [gametophytes]
+  home: P1/12-two-bodies-take-turns
+  prerequisites: [alternation-of-generations]
+- id: sporophyte
+  term:
+    en: sporophyte
+    vi: thể bào tử
+  forms:
+    en: [sporophytes]
+  home: P1/12-two-bodies-take-turns
+  prerequisites: [alternation-of-generations]
+- id: phototropism
+  term:
+    en: phototropism
+    vi: hướng sáng
+  home: P1/13-plants-sense-and-move
+  prerequisites: []
+- id: auxin
+  term:
+    en: auxin
+    vi: auxin
+  forms:
+    en: [auxins]
+  home: P1/13-plants-sense-and-move
+  prerequisites: [phototropism]
+- id: gravitropism
+  term:
+    en: gravitropism
+    vi: hướng trọng lực
+  home: P1/13-plants-sense-and-move
+  prerequisites: [auxin]
+- id: statolith
+  term:
+    en: statolith
+    vi: sỏi thăng bằng
+  forms:
+    en: [statoliths]
+  home: P1/13-plants-sense-and-move
+  prerequisites: [gravitropism]
+- id: thigmotropism
+  term:
+    en: thigmotropism
+    vi: hướng tiếp xúc
+  home: P1/13-plants-sense-and-move
+  prerequisites: [phototropism]
+- id: pulvinus
+  term:
+    en: pulvinus
+    vi: thể gối
+  forms:
+    en: [pulvini]
+  home: P1/13-plants-sense-and-move
+  prerequisites: [turgor-pressure]
+- id: mycorrhiza
+  term:
+    en: mycorrhiza
+    vi: rễ nấm
+  forms:
+    en: [mycorrhizas]
+  home: P1/14-plants-fight-and-pair-up
+  prerequisites: []
+- id: root-nodule
+  term:
+    en: root nodule
+    vi: nốt sần rễ
+  forms:
+    en: [root nodules]
+  home: P1/14-plants-fight-and-pair-up
+  prerequisites: []
+- id: specialised-metabolite
+  term:
+    en: specialised metabolite
+    vi: chất chuyển hoá chuyên biệt
+  forms:
+    en: [specialised metabolites]
+  home: P1/14-plants-fight-and-pair-up
+  prerequisites: []
+- id: staple-crop
+  term:
+    en: staple crop
+    vi: cây lương thực chính
+  forms:
+    en: [staple crops]
+  home: P1/15-plants-feed-and-clothe-people
+  prerequisites: []
+- id: bast-fibre
+  term:
+    en: bast fibre
+    vi: sợi vỏ thân
+  forms:
+    en: [bast fibres]
+  home: P1/15-plants-feed-and-clothe-people
+  prerequisites: []
+- id: monoculture
+  term:
+    en: monoculture
+    vi: độc canh
+  forms:
+    en: [monocultures]
+  home: P1/15-plants-feed-and-clothe-people
+  prerequisites: []
+- id: plant-cuticle
+  term:
+    en: cuticle
+    vi: lớp cutin
+  forms:
+    en: [cuticles]
+  home: P1/16-how-plants-came-to-be-so-many
+  prerequisites: []
+- id: convergent-evolution
+  term:
+    en: convergent evolution
+    vi: tiến hoá hội tụ
+  home: P1/16-how-plants-came-to-be-so-many
+  prerequisites: []
 
 # P2 Plant Physiology
 - id: water-potential
@@ -223,4 +613,13 @@
   term:
     en: genomic selection
   home: P7/12-markers-and-genomes
+  prerequisites: []
+
+- id: dry-mass
+  term:
+    en: dry mass
+    vi: khối lượng khô
+  forms:
+    en: [dry masses]
+  home: P1/01-a-plant-is-made/01-what-is-left-when-a-bean-dries
   prerequisites: []
