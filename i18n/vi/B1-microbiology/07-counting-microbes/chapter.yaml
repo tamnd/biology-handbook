@@ -1,0 +1,11 @@
+title: Đếm vi sinh vật
+source: content/B1-microbiology/07-counting-microbes/chapter.yaml
+source_hash: "f67099d3"
+translator: agent:b1-ch07
+reviewed_by: ""
+budget: 29
+concepts: [serial-dilution, viable-count, colony-forming-unit, turbidity, unculturable-majority]
+figures: [b1-07-opening-plate, b1-07-chapter-map, b1-07-grid, b1-07-dilution-strip, b1-07-colony-origins, b1-07-luck, b1-07-lab-plates, b1-07-cloudy, b1-07-plate-anomaly, b1-07-sequence-count, b1-07-summary]
+sims: [plates]
+data: [drawn-plates]
+sources: [razumov1932, marienfeldgrids, student1907, hobbie1977, berney2007, breed1916, otoole2016, tomasiewicz1980, who2017water, volkmer2011, stevenson2016, beal2020, staley1985, connon2002, rappe2002, martiny2019, steen2019, lloyd2018, hindson2011, asai1999, stoddard2015, mclaren2019, salter2014, carini2016, vandeputte2017, whitman1998, codex243, milo2015, amann1995]

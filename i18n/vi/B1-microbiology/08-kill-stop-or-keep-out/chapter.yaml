@@ -1,0 +1,11 @@
+title: Diệt, kìm hãm hay ngăn chặn
+source: content/B1-microbiology/08-kill-stop-or-keep-out/chapter.yaml
+source_hash: "8982f9dc"
+translator: agent:b1-ch08
+reviewed_by: ""
+budget: 29
+concepts: [decimal-reduction-time, sterilisation, disinfection, pasteurisation]
+figures: [b1-08-opening-plate, b1-08-chapter-map, b1-08-tenths-strip, b1-08-survival, b1-08-heat-lines, b1-08-hay, b1-08-filter-scale, b1-08-hamburg-altona, b1-08-uv, b1-08-soap-strip, b1-08-summary]
+sims: [heatkill]
+data: [heat-ecoli]
+sources: [beukers2008, britannicacholera1911, cdcdisinfectants, cdcsteam, cdcterms, chick1908, coleman2007, downes1877, efsaphosphatase2021, epairradiation, esty1922, garre2018, gates1930, ghuneim2021, graham1981, harp2015, iaeagamma, jerseycity, karlsson2019, kelner1949, klein2020, kochcholera1894, lambert2021, lim2019, lustig1992, madsen1907, pasteurchamberland, pavonvargas2025, pavonvargasdata2024, penalversoto2021, reed2010, saud2022, scharff1912, sciencemuseumtin, setlow2006, tyndall1881]
