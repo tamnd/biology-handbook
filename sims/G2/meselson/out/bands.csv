@@ -1,0 +1,23 @@
+# simulated: go run ./G2/meselson -start heavy -medium HHLLLL -helices 1 -pieces 100 -seed 20270101 -out G2/meselson/out
+model,round,food,helices,heavy,hybrid,between,light,mean_heavy_share,mean_density_g_per_cm3,heavy_strands,mixed_strands,light_strands
+semiconservative,0,-,1,1,0,0,0,1,1.7240,1,0,0
+semiconservative,1,H,2,1,0,0,0,1,1.7240,1,0,0
+semiconservative,2,H,4,1,0,0,0,1,1.7240,1,0,0
+semiconservative,3,L,8,0,1,0,0,0.5,1.7170,0.5,0,0.5
+semiconservative,4,L,16,0,0.5,0,0.5,0.25,1.7135,0.25,0,0.75
+semiconservative,5,L,32,0,0.25,0,0.75,0.125,1.7117,0.125,0,0.875
+semiconservative,6,L,64,0,0.125,0,0.875,0.0625,1.7109,0.0625,0,0.9375
+conservative,0,-,1,1,0,0,0,1,1.7240,1,0,0
+conservative,1,H,2,1,0,0,0,1,1.7240,1,0,0
+conservative,2,H,4,1,0,0,0,1,1.7240,1,0,0
+conservative,3,L,8,0.5,0,0,0.5,0.5,1.7170,0.5,0,0.5
+conservative,4,L,16,0.25,0,0,0.75,0.25,1.7135,0.25,0,0.75
+conservative,5,L,32,0.125,0,0,0.875,0.125,1.7117,0.125,0,0.875
+conservative,6,L,64,0.0625,0,0,0.9375,0.0625,1.7109,0.0625,0,0.9375
+dispersive,0,-,1,1,0,0,0,1,1.7240,1,0,0
+dispersive,1,H,2,1,0,0,0,1,1.7240,1,0,0
+dispersive,2,H,4,1,0,0,0,1,1.7240,1,0,0
+dispersive,3,L,8,0,1,0,0,0.5,1.7170,0,1,0
+dispersive,4,L,16,0,0,1,0,0.25,1.7135,0,1,0
+dispersive,5,L,32,0,0,1,0,0.125,1.7117,0,1,0
+dispersive,6,L,64,0,0,1,0,0.0625,1.7109,0,1,0

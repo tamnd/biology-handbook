@@ -1,0 +1,11 @@
+key: ensembl2026
+type: article
+authors: [Andrew D. Yates, Olanrewaju Austine-Orimoloye, Andrey G. Azov, et al.]
+title: 'Ensembl 2026'
+journal: Nucleic Acids Research
+year: 2026
+volume: '54'
+pages: 'D1053-D1060'
+doi: 10.1093/nar/gkaf1239
+open: true
+note: The Ensembl genome database. Release 116 is the source of the human beta-globin gene (ENSG00000244734) and of the CALCA gene (ENSG00000110680) in Volume G2, read on 2026-12-29.

@@ -1,12 +1,12 @@
 key: schnable2009
 type: article
-authors: ['Patrick S. Schnable', 'Doreen Ware', 'Robert S. Fulton', 'Joshua C. Stein', 'Fusheng Wei', 'Shiran Pasternak', 'Chengzhi Liang', 'Jianwei Zhang', others]
-title: 'The B73 Maize Genome: Complexity, Diversity, and Dynamics'
+authors: [Patrick S. Schnable, Doreen Ware, Robert S. Fulton, et al.]
+title: "The B73 maize genome: complexity, diversity, and dynamics"
 journal: 'Science'
 volume: 326
-number: '5956'
+number: 5956
 year: 2009
 pages: '1112-1115'
 doi: 10.1126/science.1178534
 open: false
-note: 'The abstract was read: nearly 85 percent of the genome is made of transposable elements.'
+note: "Nearly 85 per cent of the genome is transposable elements. The abstract was read, not the full text."

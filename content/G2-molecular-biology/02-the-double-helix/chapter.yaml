@@ -1,0 +1,7 @@
+title: The double helix
+budget: 29
+concepts: [chargaff-rules, double-helix, base-pair, antiparallel-strands, major-groove, minor-groove, dna-melting]
+figures: [g2-02-opening, g2-02-map, g2-02-ratios, g2-02-fibre, g2-02-pairs, g2-02-directions, g2-02-grooves, g2-02-melting, g2-02-parting, g2-02-rooms, g2-02-summary]
+sims: []
+data: [b-dna-dodecamer, chargaff-ratios, dna-melting-1962]
+sources: [drew1981, wangahj1979, wing1980, watson1953, chargaff1950, chargaff1951, nelson2013, sinsheimer1959, franklin1953, wilkins1953, cobb2023, crick1954, nelson2021, josse1961, wangjc1979, rhodes1980, seeman1976, alberts2023, marmur1962, marmurlane1960, organick2018, nurk2022, blattner1997, watson1968]

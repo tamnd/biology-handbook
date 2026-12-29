@@ -1,0 +1,14 @@
+number,group,name_1977,name,accession,places,length,words,letters
+1,eukaryote,"Saccharomyces cerevisiae, 18S",Saccharomyces cerevisiae,V01335,all,1798,110,1003
+2,eukaryote,"Lemna minor, 18S",Lemna minor,KJ400889,485..2252,1768,102,853
+3,eukaryote,"L cell, 18S",Mus musculus,X00686,all,1869,99,850
+4,bacterium,Escherichia coli,Escherichia coli,J01859,all,1541,73,573
+5,bacterium,Chlorobium vibrioforme,Chlorobium vibrioforme,M62791,all,1507,71,571
+6,bacterium,Bacillus firmus,Cytobacillus firmus,CP084990,175270..176819,1550,72,590
+7,bacterium,Corynebacterium diphtheriae,Corynebacterium diphtheriae,CP196056,complement 2378402..2379921,1520,64,503
+8,bacterium,Aphanocapsa 6714,Synechocystis sp. PCC 6714,CP007542,1155232..1156722,1491,66,536
+9,bacterium,Chloroplast (Lemna),"Lemna minor, chloroplast",DQ400350,106162..107648,1487,64,512
+10,archaeon,Methanobacterium thermoautotrophicum,Methanothermobacter thermautotrophicus,Z37156,all,1501,77,590
+11,archaeon,M. ruminantium strain M-1,Methanobrevibacter ruminantium M1,CP001719,760889..762324,1436,75,601
+12,archaeon,"Methanobacterium sp., Cariaco isolate JR-1",Methanoculleus marisnigri JR1,CP000562,complement 1822651..1824115,1465,74,572
+13,archaeon,Methanosarcina barkeri,Methanosarcina barkeri,JAMXHR010000009.1:3081..4557:rRNA,all,1477,80,623

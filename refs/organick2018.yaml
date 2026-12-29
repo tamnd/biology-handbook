@@ -1,0 +1,12 @@
+key: organick2018
+type: article
+authors: [Lee Organick, Siena Dumas Ang, Yuan-Jyue Chen, Randolph Lopez, Sergey Yekhanin, Konstantin Makarychev, Miklos Z. Racz, others]
+title: 'Random access in large-scale DNA data storage'
+journal: Nature Biotechnology
+volume: 36
+number: 3
+year: 2018
+pages: '242-248'
+doi: 10.1038/nbt.4079
+open: false
+note: 'Thirty-five files with 200 megabytes, written in more than 13 million short pieces of DNA and read back.'

@@ -1,0 +1,12 @@
+source,sample,adenine,guanine,cytosine,thymine,recovery
+human,sperm 1,0.29,0.18,0.18,0.31,0.96
+human,sperm 2,0.27,0.17,0.18,0.30,0.92
+human,thymus,0.28,0.19,0.16,0.28,0.91
+ox,thymus 1,0.26,0.21,0.16,0.25,0.88
+ox,thymus 2,0.28,0.24,0.18,0.24,0.94
+ox,thymus 3,0.30,0.22,0.17,0.25,0.94
+ox,spleen 1,0.25,0.20,0.15,0.24,0.84
+ox,spleen 2,0.26,0.21,0.17,0.24,0.88
+yeast,1,0.24,0.14,0.13,0.25,0.76
+yeast,2,0.30,0.18,0.15,0.29,0.92
+avian tubercle bacillus,1,0.12,0.28,0.26,0.11,0.77

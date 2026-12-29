@@ -1,0 +1,9 @@
+entry,animal,species,residues,different
+P68871,human,Homo sapiens,147,0
+P68873,chimpanzee,Pan troglodytes,147,0
+P02024,gorilla,Gorilla gorilla,147,1
+P02057,rabbit,Oryctolagus cuniculus,147,14
+P02088,mouse,Mus musculus,147,29
+P02110,short-beaked echidna,Tachyglossus aculeatus,147,31
+P02112,chicken,Gallus gallus,147,45
+P02132,African clawed frog,Xenopus laevis,146,80

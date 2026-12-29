@@ -1,0 +1,7 @@
+title: Genes and proteins
+budget: 29
+concepts: [molecular-disease, peptide-fingerprint, colinearity, rna-gene]
+figures: [g2-04-opening-plate, g2-04-chapter-map, g2-04-two-charges, g2-04-fingerprint-strip, g2-04-fingerprint-a-and-s, g2-04-peptide-and-gene, g2-04-colinear-map, g2-04-trpa-fold, g2-04-what-a-gene-fixes, g2-04-rrna-dose, g2-04-summary]
+sims: []
+data: [trpa-fold, ribosomal-rna-dose]
+sources: [beadle1941, pauling1949, ingram1956, ingram1958, osupauling, ingram1957, ensembl2026, huntingram1958, huntingram1959e, uniprothbb, smithtorbert1958, itanorobinson1960, benzer1959, uniprottrpa, yanofsky1964, yanofsky1967, sarabhai1964, nishio2005, steiner1967, uniprotinsulinhuman, ritossa1965, holley1965, gencode50, gencode2025, uniprottrp5, alberts2023, nelson2021]

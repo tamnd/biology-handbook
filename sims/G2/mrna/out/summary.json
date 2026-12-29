@@ -1,0 +1,15 @@
+{
+  "cells": 5000,
+  "copies_made": 259545,
+  "decay_constant_per_min": 0.3466,
+  "half_gone_after_min": 2.019,
+  "half_life_law_min": 2,
+  "mean_age_law_min": 2.885,
+  "mean_age_min": 2.885,
+  "mean_when_the_gene_closes": 4.987,
+  "seed": 20270101,
+  "simulated": true,
+  "steady_level_law": 4.992,
+  "synthesis_per_min": 1.73,
+  "variance_when_the_gene_closes": 5.056
+}

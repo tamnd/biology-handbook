@@ -1,0 +1,32 @@
+{
+  "conservative": {
+    "between": 0,
+    "heavy": 0.0625,
+    "helices": 64,
+    "hybrid": 0,
+    "light": 0.9375,
+    "mean_heavy_share": 0.0625
+  },
+  "dispersive": {
+    "between": 1,
+    "heavy": 0,
+    "helices": 64,
+    "hybrid": 0,
+    "light": 0,
+    "mean_heavy_share": 0.0625
+  },
+  "helices": 1,
+  "medium": "HHLLLL",
+  "pieces": 100,
+  "seed": 20270101,
+  "semiconservative": {
+    "between": 0,
+    "heavy": 0,
+    "helices": 64,
+    "hybrid": 0.125,
+    "light": 0.875,
+    "mean_heavy_share": 0.0625
+  },
+  "simulated": true,
+  "start": "heavy"
+}

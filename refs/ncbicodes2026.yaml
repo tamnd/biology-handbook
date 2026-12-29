@@ -1,0 +1,9 @@
+key: ncbicodes2026
+type: database
+authors: [Andrzej Elzanowski, Jim Ostell]
+title: 'The Genetic Codes, version 4.5, in the copy of Biopython'
+publisher: National Center for Biotechnology Information
+year: 2026
+url: https://raw.githubusercontent.com/biopython/biopython/master/Bio/Data/CodonTable.py
+open: true
+note: 'Read on 29 December 2026 in the copy that the Biopython project keeps. The copy names version 4.5 of the list and has 27 tables with the numbers 1 to 33.'

@@ -4,6 +4,7 @@
 # date: 2026-12-28
 # date: 2026-12-22
 accession	entry	reviewed	gene	organism	length
+O04292	ATBH9_ARATH	yes	ATHB-9 | HB9 | PHV	Arabidopsis thaliana	841
 O43306	ADCY6_HUMAN	yes	ADCY6 | KIAA0422	Homo sapiens	1168
 O48963	PHOT1_ARATH	yes	PHOT1 | JK224 | NPH1 | RPT1	Arabidopsis thaliana	996
 O61667	EGL1_CAEEL	yes	egl-1	Caenorhabditis elegans	106
@@ -15,38 +16,58 @@ P00698	LYSC_CHICK	yes	LYZ	Gallus gallus	147
 P00722	BGAL_ECOLI	yes	lacZ	Escherichia coli (strain K12)	1024
 P00766	CTRA_BOVIN	yes		Bos taurus	245
 P00918	CAH2_HUMAN	yes	CA2	Homo sapiens	260
+P00931	TRP_YEAST	yes	TRP5	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	707
+P01258	CALC_HUMAN	yes	CALCA | CALC1	Homo sapiens	141
+P01266	THYG_HUMAN	yes	TG	Homo sapiens	2768
 P01308	INS_HUMAN	yes	INS	Homo sapiens	110
+P02042	HBD_HUMAN	yes	HBD	Homo sapiens	147
+P02100	HBE_HUMAN	yes	HBE1 | HBE	Homo sapiens	147
 P02185	MYG_PHYMC	yes	MB	Physeter macrocephalus	154
 P02452	CO1A1_HUMAN	yes	COL1A1	Homo sapiens	1464
 P02462	CO4A1_HUMAN	yes	COL4A1	Homo sapiens	1669
 P02533	K1C14_HUMAN	yes	KRT14	Homo sapiens	472
 P02545	LMNA_HUMAN	yes	LMNA | LMN1	Homo sapiens	664
+P02566	MYO4_CAEEL	yes	unc-54 | myo-4	Caenorhabditis elegans	1963
 P02701	AVID_CHICK	yes	AVD	Gallus gallus	152
 P02751	FINC_HUMAN	yes	FN1 | FN	Homo sapiens	2477
 P02768	ALBU_HUMAN	yes	ALB	Homo sapiens	609
 P02794	FRIH_HUMAN	yes	FTH1 | FTH | FTHL6	Homo sapiens	183
+P02920	LACY_ECOLI	yes	lacY	Escherichia coli (strain K12)	417
 P03023	LACI_ECOLI	yes	lacI	Escherichia coli (strain K12)	360
 P04035	HMDH_HUMAN	yes	HMGCR	Homo sapiens	888
+P04264	K2C1_HUMAN	yes	KRT1 | KRTA	Homo sapiens	644
 P04385	GAL1_YEAST	yes	GAL1	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	528
 P04397	GAL10_YEAST	yes	GAL10	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	699
+P04386	GAL4_YEAST	yes	GAL4	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	881
 P04637	P53_HUMAN	yes	TP53 | P53	Homo sapiens	393
 P05023	AT1A1_HUMAN	yes	ATP1A1	Homo sapiens	1023
+P05388	RLA0_HUMAN	yes	RPLP0	Homo sapiens	317
 P05556	ITB1_HUMAN	yes	ITGB1 | FNRB | MDF2 | MSK12	Homo sapiens	798
 P06493	CDK1_HUMAN	yes	CDK1 | CDC2 | CDC28A | CDKN1 | P34CDC2	Homo sapiens	297
+P06732	KCRM_HUMAN	yes	CKM | CKMM	Homo sapiens	381
 P07195	LDHB_HUMAN	yes	LDHB	Homo sapiens	334
 P07437	TBB5_HUMAN	yes	TUBB | TUBB5	Homo sapiens	444
+P07464	THGA_ECOLI	yes	lacA	Escherichia coli (strain K12)	203
+P07477	TRY1_HUMAN	yes	PRSS1 | TRP1 | TRY1 | TRYP1	Homo sapiens	247
 P07550	ADRB2_HUMAN	yes	ADRB2 | ADRB2R | B2AR	Homo sapiens	413
+P07911	UROM_HUMAN	yes	UMOD	Homo sapiens	640
 P07942	LAMB1_HUMAN	yes	LAMB1	Homo sapiens	1786
+P08046	EGR1_MOUSE	yes	Egr1 | Egr-1 | Krox-24	Mus musculus	533
 P08431	GAL7_YEAST	yes	GAL7	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	366
+P08575	PTPRC_HUMAN	yes	PTPRC | CD45	Homo sapiens	1306
 P08588	ADRB1_HUMAN	yes	ADRB1 | ADRB1R | B1AR	Homo sapiens	477
 P08670	VIME_HUMAN	yes	VIM	Homo sapiens	466
 P09065	HME1_MOUSE	yes	En1 | En-1	Mus musculus	401
 P09848	LPH_HUMAN	yes	LCT | LPH	Homo sapiens	1927
 P0A6U3	MNMG_ECOLI	yes	mnmG | gidA | trmF	Escherichia coli (strain K12)	629
+P0A7C2	LEXA_ECOLI	yes	lexA | exrA | spr | tsl | umuA	Escherichia coli (strain K12)	202
+P0A877	TRPA_ECOLI	yes	trpA	Escherichia coli (strain K12)	268
+P0A879	TRPB_ECOLI	yes	trpB	Escherichia coli (strain K12)	397
 P0A9A6	FTSZ_ECOLI	yes	ftsZ | sfiB | sulB	Escherichia coli (strain K12)	383
 P0AE74	CITT_ECOLI	yes	citT | ybdS	Escherichia coli (strain K12)	487
 P0C510	RBL_ORYSA	yes	rbcL	Oryza sativa	477
 P0DUB6	AMY1A_HUMAN	yes	AMY1A | AMY1	Homo sapiens	511
+P10085	MYOD1_MOUSE	yes	Myod1 | Myod	Mus musculus	318
 P11166	GTR1_HUMAN	yes	SLC2A1 | GLUT1	Homo sapiens	492
 P12830	CADH1_HUMAN	yes	CDH1 | CDHE | UVO	Homo sapiens	882
 P12883	MYH7_HUMAN	yes	MYH7 | MYHCB	Homo sapiens	1935
@@ -54,11 +75,15 @@ P12931	SRC_HUMAN	yes	SRC | SRC1	Homo sapiens	536
 P13569	CFTR_HUMAN	yes	CFTR | ABCC7	Homo sapiens	1480
 P14635	CCNB1_HUMAN	yes	CCNB1 | CCNB	Homo sapiens	433
 P15924	DESP_HUMAN	yes	DSP	Homo sapiens	2871
+P15976	GATA1_HUMAN	yes	GATA1 | ERYF1 | GF1	Homo sapiens	413
 P16144	ITB4_HUMAN	yes	ITGB4	Homo sapiens	1822
 P16333	NCK1_HUMAN	yes	NCK1 | NCK	Homo sapiens	377
+P17221	FEM1_CAEEL	yes	fem-1 | isx-1	Caenorhabditis elegans	656
 P17302	CXA1_HUMAN	yes	GJA1 | GJAL	Homo sapiens	382
 P17612	KAPCA_HUMAN	yes	PRKACA | PKACA	Homo sapiens	351
 P19821	DPO1_THEAQ	yes	polA | pol1	Thermus aquaticus	832
+P20142	PEPC_HUMAN	yes	PGC	Homo sapiens	388
+P22980	MYOD1_CAEEL	yes	hlh-1	Caenorhabditis elegans	324
 P23219	PGH1_HUMAN	yes	PTGS1 | COX1	Homo sapiens	599
 P24928	RPB1_HUMAN	yes	POLR2A | POLR2	Homo sapiens	1970
 P28340	DPOD1_HUMAN	yes	POLD1 | POLD	Homo sapiens	1107
@@ -81,6 +106,8 @@ P68363	TBA1B_HUMAN	yes	TUBA1B	Homo sapiens	451
 P68431	H31_HUMAN	yes	H3C1 | H3FA | HIST1H3A | H3C2 | H3FL | HIST1H3B | H3C3 | H3FC HIST1H3C | H3C4 | H3FB | HIST1H3D | H3C6 | H3FD | HIST1H3E | H3C7 | H3FI | HIST1H3F | H3C8 | H3FH | HIST1H3G | H3C10 | H3FK | HIST1H3H | H3C11 | H3FF | HIST1H3I | H3C12 | H3FJ | HIST1H3J	Homo sapiens	136
 P68871	HBB_HUMAN	yes	HBB	Homo sapiens	147
 P69441	KAD_ECOLI	yes	adk | dnaW | plsA	Escherichia coli (strain K12)	214
+P69891	HBG1_HUMAN	yes	HBG1	Homo sapiens	147
+P69892	HBG2_HUMAN	yes	HBG2	Homo sapiens	147
 P69905	HBA_HUMAN	yes	HBA1 | HBA2	Homo sapiens	142
 P70217	HXD13_MOUSE	yes	Hoxd13 | Hox-4.8	Mus musculus	339
 P70314	PITX1_MOUSE	yes	Pitx1 | Bft | Potx | Ptx1	Mus musculus	315
@@ -89,8 +116,13 @@ Q07157	ZO1_HUMAN	yes	TJP1 | ZO1	Homo sapiens	1748
 Q07864	DPOE1_HUMAN	yes	POLE | POLE1	Homo sapiens	2286
 Q08554	DSC1_HUMAN	yes	DSC1 | CDHF1	Homo sapiens	894
 Q12019	MDN1_YEAST	yes	MDN1 | REA1	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	4910
+Q13351	KLF1_HUMAN	yes	KLF1 | EKLF	Homo sapiens	362
 Q14204	DYHC1_HUMAN	yes	DYNC1H1 | DHC1 | DNCH1 | DNCL | DNECL | DYHC | KIAA0325	Homo sapiens	4646
+Q15465	SHH_HUMAN	yes	SHH	Homo sapiens	462
 Q16625	OCLN_HUMAN	yes	OCLN	Homo sapiens	522
+Q21446	LIN14_CAEEL	yes	lin-14	Caenorhabditis elegans	539
+Q23551	UNC22_CAEEL	yes	unc-22	Caenorhabditis elegans	7158
+Q62226	SHH_MOUSE	yes	Shh | Hhg1	Mus musculus	437
 Q62424	HXA13_MOUSE	yes	Hoxa13 | Hox-1.10	Mus musculus	386
 Q79PF4	KAIC_SYNE7	yes	kaiC	Synechococcus elongatus (strain ATCC 33912 / PCC 7942 / FACHB-805)	519
 Q79PF5	KAIB_SYNE7	yes	kaiB	Synechococcus elongatus (strain ATCC 33912 / PCC 7942 / FACHB-805)	102
@@ -101,4 +133,5 @@ Q8WYJ6	SEPT1_HUMAN	yes	SEPTIN1 | DIFF6 | PNUTL3 | SEPT1	Homo sapiens	372
 Q9NQW8	CNGB3_HUMAN	yes	CNGB3	Homo sapiens	809
 Q9S7Z8	PIN3_ARATH	yes	PIN3	Arabidopsis thaliana	640
 Q8WZ42	TITIN_HUMAN	yes	TTN	Homo sapiens	34350
+Q9JIT0	LMBR1_MOUSE	yes	Lmbr1	Mus musculus	490
 Q9Y4I1	MYO5A_HUMAN	yes	MYO5A | MYH12	Homo sapiens	1855

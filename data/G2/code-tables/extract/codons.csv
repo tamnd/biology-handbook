@@ -1,0 +1,65 @@
+codon,standard,tables_changed,meanings
+UUU,F,0,
+UUC,F,0,
+UUA,L,1,* 1
+UUG,L,0,
+UCU,S,0,
+UCC,S,0,
+UCA,S,1,* 1
+UCG,S,0,
+UAU,Y,0,
+UAC,Y,0,
+UAA,*,8,Y 3; Q 2; E 1; E/* 1; Q/* 1
+UAG,*,10,Q 3; L 2; E 1; E/* 1; Q/* 1; W 1; Y 1
+UGU,C,0,
+UGC,C,0,
+UGA,*,15,W 11; W/* 2; C 1; G 1
+UGG,W,0,
+CUU,L,1,T 1
+CUC,L,1,T 1
+CUA,L,1,T 1
+CUG,L,3,A 1; S 1; T 1
+CCU,P,0,
+CCC,P,0,
+CCA,P,0,
+CCG,P,0,
+CAU,H,0,
+CAC,H,0,
+CAA,Q,0,
+CAG,Q,0,
+CGU,R,0,
+CGC,R,0,
+CGA,R,0,
+CGG,R,0,
+AUU,I,0,
+AUC,I,0,
+AUA,I,5,M 5
+AUG,M,0,
+ACU,T,0,
+ACC,T,0,
+ACA,T,0,
+ACG,T,0,
+AAU,N,0,
+AAC,N,0,
+AAA,K,3,N 3
+AAG,K,0,
+AGU,S,0,
+AGC,S,0,
+AGA,R,8,S 6; * 1; G 1
+AGG,R,8,S 4; K 2; * 1; G 1
+GUU,V,0,
+GUC,V,0,
+GUA,V,0,
+GUG,V,0,
+GCU,A,0,
+GCC,A,0,
+GCA,A,0,
+GCG,A,0,
+GAU,D,0,
+GAC,D,0,
+GAA,E,0,
+GAG,E,0,
+GGU,G,0,
+GGC,G,0,
+GGA,G,0,
+GGG,G,0,

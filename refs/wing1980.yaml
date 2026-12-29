@@ -1,0 +1,12 @@
+key: wing1980
+type: article
+authors: [Richard Wing, Horace Drew, Tsunehiro Takano, Chris Broka, Shoji Tanaka, Keiichi Itakura, Richard E. Dickerson]
+title: 'Crystal structure analysis of a complete turn of B-DNA'
+journal: Nature
+volume: 287
+number: 5784
+year: 1980
+pages: '755-758'
+doi: 10.1038/287755a0
+open: false
+note: 'The first report on the crystal of CGCGAATTCGCG, whose coordinates are entry 1BNA of the Protein Data Bank.'

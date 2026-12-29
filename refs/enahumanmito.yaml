@@ -1,0 +1,9 @@
+key: enahumanmito
+type: database
+authors: [European Nucleotide Archive]
+title: 'Homo sapiens mitochondrion, complete genome, record J01415.2'
+publisher: European Bioinformatics Institute
+year: 2026
+url: https://www.ebi.ac.uk/ena/browser/api/fasta/J01415.2
+open: true
+note: 'Read on 29 December 2026: 16,569 bases. The coding stretch of MT-CO2 begins at base 7,586 and that of MT-CO1 at base 5,904.'

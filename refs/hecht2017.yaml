@@ -1,0 +1,12 @@
+key: hecht2017
+type: article
+authors: [Ariel Hecht, Jeff Glasgow, Paul R. Jaschke, Lukmaan A. Bawazer, Matthew S. Munson, Jennifer R. Cochran, Drew Endy, Marc Salit]
+title: 'Measurements of translation initiation from all 64 codons in E. coli'
+journal: Nucleic Acids Research
+volume: 45
+number: 7
+year: 2017
+pages: '3615-3626'
+doi: 10.1093/nar/gkx070
+open: true
+note: 'The count of start codons in 69 bacterial chromosomes and plasmids, and the strength of all 64 words as a start.'

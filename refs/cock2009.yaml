@@ -1,0 +1,12 @@
+key: cock2009
+type: article
+authors: [Peter J. A. Cock, Tiago Antao, Jeffrey T. Chang, Brad A. Chapman, Cymon J. Cox, Andrew Dalke, Iddo Friedberg, Thomas Hamelryck, Frank Kauff, Bartek Wilczynski, Michiel J. L. de Hoon]
+title: 'Biopython: freely available Python tools for computational molecular biology and bioinformatics'
+journal: Bioinformatics
+volume: 25
+number: 11
+year: 2009
+pages: '1422-1423'
+doi: 10.1093/bioinformatics/btp163
+open: true
+note: 'The package that keeps a copy of the list of genetic codes.'

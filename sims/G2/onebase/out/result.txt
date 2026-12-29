@@ -1,0 +1,20 @@
+The code: 61 codons for amino acids, 9 changes of one base in each, 549 changes
+class     base 1  base 2  base 3     all   share
+silent         8       0     126     134   24.4%
+missense     166     176      50     392   71.4%
+nonsense       9       7       7      23    4.2%
+all          183     183     183     549
+
+The gene: HBB coding sequence, human beta-globin, ENST00000335295.4, Ensembl release 116, read 2026-12-29 from rest.ensembl.org
+147 codons before the stop, 441 bases, 3 changes of each, 1323 changes
+class     base 1  base 2  base 3     all   share
+silent        18       0     305     323   24.4%
+missense     401     439     126     966   73.0%
+nonsense      22       2      10      34    2.6%
+all          441     441     441    1323
+
+10000 random changes, each in the healthy gene (seed 20270101, transitions 1 times as likely)
+class      count   share   exact share   distance in standard errors
+silent      2427  24.27%        24.41%   -0.3
+missense    7330  73.30%        73.02%   +0.6
+nonsense     243   2.43%         2.57%   -0.9

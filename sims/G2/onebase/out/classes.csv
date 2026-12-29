@@ -1,0 +1,8 @@
+# simulated: go run ./G2/onebase -file "" -changes 10000 -transition 1 -seed 20270101 -change "" -out G2/onebase/out
+where,class,base_1,base_2,base_3,all
+code,silent,8,0,126,134
+code,missense,166,176,50,392
+code,nonsense,9,7,7,23
+gene,silent,18,0,305,323
+gene,missense,401,439,126,966
+gene,nonsense,22,2,10,34

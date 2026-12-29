@@ -1,0 +1,12 @@
+key: gilbert1967
+type: article
+authors: [Walter Gilbert, Benno Müller-Hill]
+title: 'The lac operator is DNA'
+journal: 'Proceedings of the National Academy of Sciences'
+volume: 58
+number: '6'
+year: 1967
+pages: '2415-2421'
+doi: 10.1073/pnas.58.6.2415
+open: true
+note: 'The repressor holds DNA with the lac operator, and IPTG sets the DNA free.'

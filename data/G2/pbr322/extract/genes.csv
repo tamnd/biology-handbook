@@ -1,0 +1,5 @@
+name,first,last,strand,work
+tet,86,1276,1,carries tetracycline out of the cell
+rop,1915,2106,1,helps to hold the number of copies
+ori,2535,2535,1,copying starts here
+bla,3293,4153,-1,"beta-lactamase, which cuts ampicillin"
