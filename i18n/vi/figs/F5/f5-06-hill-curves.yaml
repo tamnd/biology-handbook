@@ -1,0 +1,10 @@
+# F5, Chapter 6, fig:f5-06-hill-curves. Các hàm Hill.
+"input / half point": "đầu vào / điểm nửa"
+"value of the function": "giá trị của hàm"
+"81 times": "81 lần"
+"9 times": "9 lần"
+"3 times": "3 lần"
+"1.55 times": "1,55 lần"
+"(a)~a plain axis": "(a)~trục thường"
+"(b)~a logarithmic axis": "(b)~trục logarit"
+"Curves for n equal to 1, 2, 4 and 10, all through 0.5 at the half point. a: input 0 to 4 on a plain axis; the curve for 10 is close to a step. b: input 0.01 to 100 on a logarithmic axis, with dots at 0.1 and 0.9 and, above, bars of that width with 81, 9, 3 and 1.55 times.": "Các đường cong với n bằng 1, 2, 4 và 10, tất cả đi qua 0,5 ở điểm nửa. a: đầu vào từ 0 tới 4 trên trục thường; đường cong với 10 gần giống một bậc thềm. b: đầu vào từ 0,01 tới 100 trên trục logarit, với các chấm ở 0,1 và 0,9 và, ở phía trên, những thanh rộng đúng bằng khoảng ấy với 81, 9, 3 và 1,55 lần."

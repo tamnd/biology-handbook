@@ -1507,7 +1507,7 @@
   term:
     en: feedback loop
     vi: vòng điều hoà ngược
-  home: F5/07-switches
+  home: F5/07-switches/02-a-feedback-loop-has-a-sign
   prerequisites: [mathematical-model]
 - id: model-fitting
   term:
@@ -1597,75 +1597,75 @@
     en: phase line
   forms:
     en: [phase lines]
-  home: F5/05-phase-lines-and-planes
+  home: F5/05-phase-lines-and-planes/01-a-phase-line-for-a-pond
   prerequisites: [rate-equation, fixed-point]
 - id: allee-effect
   term:
     en: Allee effect
   forms:
     en: [Allee effects]
-  home: F5/05-phase-lines-and-planes
+  home: F5/05-phase-lines-and-planes/03-a-critical-size-for-yeast-and-moths
   prerequisites: [phase-line]
 - id: phase-plane
   term:
     en: phase plane
   forms:
     en: [phase planes]
-  home: F5/05-phase-lines-and-planes
+  home: F5/05-phase-lines-and-planes/04-two-numbers-make-a-phase-plane
   prerequisites: [phase-line]
 - id: nullcline
   term:
     en: nullcline
   forms:
     en: [nullclines]
-  home: F5/05-phase-lines-and-planes
+  home: F5/05-phase-lines-and-planes/05-nullclines-step-by-step
   prerequisites: [phase-plane]
 - id: separatrix
   term:
     en: separatrix
   forms:
     en: [separatrices]
-  home: F5/05-phase-lines-and-planes
+  home: F5/05-phase-lines-and-planes/05-nullclines-step-by-step
   prerequisites: [phase-plane, nullcline]
 - id: quasi-steady-state
   term:
     en: quasi-steady state
   forms:
     en: [quasi-steady states]
-  home: F5/06-binding-and-enzymes
+  home: F5/06-binding-and-enzymes/03-a-fast-and-a-slow-clock
   prerequisites: [rate-equation]
 - id: hill-function
   term:
     en: Hill function
   forms:
     en: [Hill functions]
-  home: F5/06-binding-and-enzymes
+  home: F5/06-binding-and-enzymes/07-the-hill-curve
   prerequisites: [quasi-steady-state]
 - id: bistability
   term:
     en: bistability
     vi: tính lưỡng ổn
-  home: F5/07-switches
+  home: F5/07-switches/03-two-stable-states-of-a-switch
   prerequisites: [fixed-point]
 - id: hysteresis
   term:
     en: hysteresis
     vi: hiện tượng trễ
-  home: F5/07-switches
+  home: F5/07-switches/04-the-way-up-is-not-the-way-down
   prerequisites: [bistability]
 - id: time-delay
   term:
     en: time delay
   forms:
     en: [time delays]
-  home: F5/08-rhythms
+  home: F5/08-rhythms/01-a-shower-that-answers-late
   prerequisites: [feedback-loop]
 - id: limit-cycle
   term:
     en: limit cycle
   forms:
     en: [limit cycles]
-  home: F5/08-rhythms
+  home: F5/08-rhythms/04-a-loop-that-draws-itself
   prerequisites: [phase-plane]
 - id: conserved-quantity
   term:
