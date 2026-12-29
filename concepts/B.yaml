@@ -72,12 +72,12 @@
     vi: đường cong sinh trưởng
   forms:
     en: [growth curve]
-  home: B1/06-how-microbes-grow
+  home: B1/06-how-microbes-grow/02-the-four-parts-of-a-growth-curve
   prerequisites: [pure-culture]
 - id: viable-count
   term:
     en: viable count
-  home: B1/07-counting-microbes
+  home: B1/07-counting-microbes/02-one-tenth-again-and-again
   prerequisites: [pure-culture]
 - id: endospore
   term:
@@ -117,7 +117,7 @@
     en: shape of a bacterial cell
   forms:
     en: [shapes of bacterial cells]
-  home: B1/04-small-cells-and-giants
+  home: B1/04-small-cells-and-giants/02-a-shape-that-feeds-a-cell
   prerequisites: [surface-to-volume-ratio]
 
 - id: heterocyst
@@ -125,7 +125,7 @@
     en: heterocyst
   forms:
     en: [heterocysts]
-  home: B1/04-small-cells-and-giants
+  home: B1/04-small-cells-and-giants/05-when-many-cells-act-as-one
   prerequisites: [differentiation]
 
 - id: photoautotroph
@@ -134,7 +134,7 @@
     vi: sinh vật quang tự dưỡng
   forms:
     en: [photoautotrophs]
-  home: B1/05-how-microbes-feed
+  home: B1/05-how-microbes-feed/02-four-ways-to-live
   prerequisites: []
 - id: photoheterotroph
   term:
@@ -142,7 +142,7 @@
     vi: sinh vật quang dị dưỡng
   forms:
     en: [photoheterotrophs]
-  home: B1/05-how-microbes-feed
+  home: B1/05-how-microbes-feed/02-four-ways-to-live
   prerequisites: []
 - id: chemolithotroph
   term:
@@ -150,7 +150,7 @@
     vi: sinh vật hoá dưỡng vô cơ
   forms:
     en: [chemolithotrophs]
-  home: B1/05-how-microbes-feed
+  home: B1/05-how-microbes-feed/02-four-ways-to-live
   prerequisites: []
 - id: chemoheterotroph
   term:
@@ -158,26 +158,26 @@
     vi: sinh vật hoá dị dưỡng
   forms:
     en: [chemoheterotrophs]
-  home: B1/05-how-microbes-feed
+  home: B1/05-how-microbes-feed/02-four-ways-to-live
   prerequisites: []
 - id: anaerobic-respiration
   term:
     en: anaerobic respiration
     vi: hô hấp kị khí
-  home: B1/05-how-microbes-feed
+  home: B1/05-how-microbes-feed/04-breathing-without-oxygen
   prerequisites: []
 - id: syntrophy
   term:
     en: syntrophy
     vi: sự đồng dưỡng
-  home: B1/05-how-microbes-feed
+  home: B1/05-how-microbes-feed/05-shared-meals-between-species
   prerequisites: [anaerobic-respiration]
 - id: growth-medium
   term:
     en: growth medium
   forms:
     en: [growth media]
-  home: B1/06-how-microbes-grow
+  home: B1/06-how-microbes-grow/01-one-cell-overnight
   prerequisites: [pure-culture]
 - id: lag-phase
   term:
@@ -185,7 +185,7 @@
     vi: pha tiềm phát
   forms:
     en: [lag phases]
-  home: B1/06-how-microbes-grow
+  home: B1/06-how-microbes-grow/02-the-four-parts-of-a-growth-curve
   prerequisites: [bacterial-growth-curve]
 - id: exponential-phase
   term:
@@ -193,7 +193,7 @@
     vi: pha luỹ thừa
   forms:
     en: [exponential phases]
-  home: B1/06-how-microbes-grow
+  home: B1/06-how-microbes-grow/02-the-four-parts-of-a-growth-curve
   prerequisites: [bacterial-growth-curve]
 - id: stationary-phase
   term:
@@ -201,63 +201,63 @@
     vi: pha cân bằng
   forms:
     en: [stationary phases]
-  home: B1/06-how-microbes-grow
+  home: B1/06-how-microbes-grow/02-the-four-parts-of-a-growth-curve
   prerequisites: [bacterial-growth-curve]
 - id: obligate-anaerobe
   term:
     en: obligate anaerobe
   forms:
     en: [obligate anaerobes]
-  home: B1/06-how-microbes-grow
+  home: B1/06-how-microbes-grow/05-oxygen-friend-and-poison
   prerequisites: []
 - id: biofilm
   term:
     en: biofilm
   forms:
     en: [biofilms]
-  home: B1/06-how-microbes-grow
+  home: B1/06-how-microbes-grow/06-life-on-a-surface
   prerequisites: []
 - id: serial-dilution
   term:
     en: serial dilution
   forms:
     en: [serial dilutions]
-  home: B1/07-counting-microbes
+  home: B1/07-counting-microbes/02-one-tenth-again-and-again
   prerequisites: [viable-count]
 - id: colony-forming-unit
   term:
     en: colony-forming unit
   forms:
     en: [colony-forming units]
-  home: B1/07-counting-microbes
+  home: B1/07-counting-microbes/02-one-tenth-again-and-again
   prerequisites: [viable-count]
 - id: turbidity
   term:
     en: turbidity
-  home: B1/07-counting-microbes
+  home: B1/07-counting-microbes/04-cloudy-tubes-and-light
   prerequisites: []
 - id: unculturable-majority
   term:
     en: uncultured majority
-  home: B1/07-counting-microbes
+  home: B1/07-counting-microbes/05-cells-that-form-no-colony
   prerequisites: [viable-count]
 - id: sterilisation
   term:
     en: sterilisation
     vi: tiệt trùng
-  home: B1/08-kill-stop-or-keep-out
+  home: B1/08-kill-stop-or-keep-out/02-why-boiling-is-not-enough
   prerequisites: [endospore, decimal-reduction-time]
 - id: disinfection
   term:
     en: disinfection
     vi: khử trùng
-  home: B1/08-kill-stop-or-keep-out
+  home: B1/08-kill-stop-or-keep-out/05-soap-alcohol-and-bleach
   prerequisites: [sterilisation]
 - id: pasteurisation
   term:
     en: pasteurisation
     vi: thanh trùng
-  home: B1/08-kill-stop-or-keep-out
+  home: B1/08-kill-stop-or-keep-out/06-clean-sterile-or-safe
   prerequisites: [sterilisation]
 - id: decimal-reduction-time
   term:
@@ -265,7 +265,7 @@
     vi: thời gian giảm mười lần
   forms:
     en: [decimal reduction times]
-  home: B1/08-kill-stop-or-keep-out
+  home: B1/08-kill-stop-or-keep-out/01-killing-goes-by-tenths
   prerequisites: [viable-count, half-life]
 - id: horizontal-gene-transfer
   term:

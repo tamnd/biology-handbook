@@ -1,0 +1,7 @@
+title: How microbes grow
+budget: 29
+concepts: [growth-medium, bacterial-growth-curve, lag-phase, exponential-phase, stationary-phase, obligate-anaerobe, biofilm]
+figures: [b1-06-opening-plate, b1-06-chapter-map, b1-06-doubling-line, b1-06-growth-curve, b1-06-monod-curve, b1-06-five-temperatures, b1-06-cold-warm-hot, b1-06-oxygen-tubes, b1-06-biofilm-strip, b1-06-doubling-times, b1-06-summary]
+sims: [growth]
+data: [ecoli-warmth, growth-temperature]
+sources: [bertrand2019, biselli2020, bott1969, branda2006, bren2013, corkrey2016, eagon1962, flemming2019, gonzalezsiso2026, gonzalezsiso2026data, herendeen1979, hillmann2008, lan2006, lu2018, mccord1971, milo2015, monod1949, mykytczuk2013, nauhaus2007, onga2022, openstaxoxygen, schleper1995, schubbe2006, takai2008, trembathreichert2017, usgsoxygen2020, vaulot1995, wilking2013, zheng2018]
