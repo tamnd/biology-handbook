@@ -1513,12 +1513,12 @@
   term:
     en: model fitting
     vi: khớp mô hình
-  home: F5/14-fitting
+  home: F5/14-fitting/01-seven-tubes-of-sugar
   prerequisites: [mathematical-model]
 - id: model-criticism
   term:
     en: model criticism
-  home: F5/15-criticism
+  home: F5/15-criticism/01-rods-that-divide-in-a-channel
   prerequisites: [model-fitting]
 - id: model-assumption
   term:
@@ -1731,7 +1731,7 @@
     vi: phương trình phản ứng khuếch tán
   forms:
     en: [reaction-diffusion equations]
-  home: F5/13-space
+  home: F5/13-space/03-growth-joins-the-mixing
   prerequisites: [rate-equation]
 - id: travelling-wave
   term:
@@ -1739,7 +1739,7 @@
     vi: sóng chạy
   forms:
     en: [travelling waves]
-  home: F5/13-space
+  home: F5/13-space/04-how-fast-the-front-runs
   prerequisites: [reaction-diffusion]
 - id: diffusion-driven-instability
   term:
@@ -1747,7 +1747,7 @@
     vi: mất ổn định do khuếch tán
   forms:
     en: [diffusion-driven instabilities]
-  home: F5/13-space
+  home: F5/13-space/06-spots-from-two-substances
   prerequisites: [reaction-diffusion]
 - id: likelihood-function
   term:
@@ -1755,33 +1755,33 @@
     vi: hàm hợp lí
   forms:
     en: [likelihood functions]
-  home: F5/14-fitting
+  home: F5/14-fitting/04-the-likelihood-of-what-you-saw
   prerequisites: [model-fitting]
 - id: maximum-likelihood
   term:
     en: maximum likelihood
     vi: hợp lí cực đại
-  home: F5/14-fitting
+  home: F5/14-fitting/04-the-likelihood-of-what-you-saw
   prerequisites: [likelihood-function]
 - id: identifiability
   term:
     en: identifiability
     vi: tính nhận dạng được
-  home: F5/14-fitting
+  home: F5/14-fitting/07-births-and-deaths-in-one-count
   prerequisites: [model-fitting]
 - id: residual-plot
   term:
     en: residual plot
   forms:
     en: [residual plots]
-  home: F5/15-criticism
+  home: F5/15-criticism/02-residuals-with-a-pattern
   prerequisites: [model-criticism]
 - id: sensitivity-analysis
   term:
     en: sensitivity analysis
   forms:
     en: [sensitivity analyses]
-  home: F5/15-criticism
+  home: F5/15-criticism/04-sensitive-to-one-percent
   prerequisites: [model-criticism]
 - id: check-value
   term:
@@ -1789,7 +1789,7 @@
     vi: giá trị kiểm tra
   forms:
     en: [check values]
-  home: F5/16-a-model-that-others-can-run
+  home: F5/16-a-model-that-others-can-run/03-a-check-value-for-strangers
   prerequisites: [mathematical-model]
 - id: model-archive
   term:
@@ -1797,7 +1797,7 @@
     vi: kho lưu trữ mô hình
   forms:
     en: [model archives]
-  home: F5/16-a-model-that-others-can-run
+  home: F5/16-a-model-that-others-can-run/05-a-model-that-a-machine-can-read
   prerequisites: [mathematical-model]
 - id: open-licence
   term:
@@ -1805,7 +1805,7 @@
     vi: giấy phép mở
   forms:
     en: [open licences]
-  home: F5/16-a-model-that-others-can-run
+  home: F5/16-a-model-that-others-can-run/06-who-may-use-the-model
   prerequisites: [model-archive]
 
 # F6 Programming for Biologists

@@ -1,0 +1,7 @@
+title: Criticism
+budget: 28
+concepts: [model-criticism, residual-plot, sensitivity-analysis]
+figures: [f5-15-opening-plate, f5-15-chapter-map, f5-15-birth-to-birth, f5-15-one-rod, f5-15-four-patterns, f5-15-timer-and-sizer, f5-15-lineages-apart, f5-15-one-percent, f5-15-way-back, f5-15-two-stocks, f5-15-summary]
+sims: []
+data: [dividing-rods]
+sources: [amir2014, anscombe1973, box1976, box1980, campos2014, colin2021, kar2021, letreut2021, ottoday2007, panlilio2021, platt1964, saltelli2019, si2019, taheriaraghi2015, tanouchi2015, tanouchi2017, voorn1997, wallden2016, wang2010, witz2019]

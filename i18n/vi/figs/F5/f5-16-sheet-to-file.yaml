@@ -1,0 +1,17 @@
+# F5, Chapter 16, fig:f5-16-sheet-to-file
+"the sheet": "tờ giấy"
+"the file": "tệp"
+"start: $h = 8.92$ cm": "lúc đầu: $h = 8{,}92$ cm"
+"$H = 254.5$ cm": "$H = 254{,}5$ cm"
+"$r = 0.0969$ per day": "$r = 0{,}0969$ mỗi ngày"
+"growth": "lớn lên"
+# the lines of the file stay as they are, with the decimal point of the file
+'\texttt{<parameter~id=\char34 h\char34 ~value=\char34 8{.}92\char34 }': '\texttt{<parameter~id=\char34 h\char34 ~value=\char34 8{.}92\char34 }'
+'\texttt{~~units=\char34 cm\char34 ~constant=\char34 false\char34 />}': '\texttt{~~units=\char34 cm\char34 ~constant=\char34 false\char34 />}'
+'\texttt{<parameter~id=\char34 H\char34 ~value=\char34 254{.}5\char34 }': '\texttt{<parameter~id=\char34 H\char34 ~value=\char34 254{.}5\char34 }'
+'\texttt{~~units=\char34 cm\char34 ~constant=\char34 true\char34 />}': '\texttt{~~units=\char34 cm\char34 ~constant=\char34 true\char34 />}'
+'\texttt{<parameter~id=\char34 r\char34 ~value=\char34 0{.}0969\char34 }': '\texttt{<parameter~id=\char34 r\char34 ~value=\char34 0{.}0969\char34 }'
+'\texttt{~~units=\char34 per\_day\char34 ~constant=\char34 true\char34 />}': '\texttt{~~units=\char34 per\_day\char34 ~constant=\char34 true\char34 />}'
+'\texttt{<rateRule~variable=\char34 h\char34 >}': '\texttt{<rateRule~variable=\char34 h\char34 >}'
+'\texttt{~~r~*~h~*~(1~-~h~/~H)}': '\texttt{~~r~*~h~*~(1~-~h~/~H)}'
+'\texttt{</rateRule>}': '\texttt{</rateRule>}'
