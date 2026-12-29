@@ -1,0 +1,14 @@
+{
+  "all_markers_siblings": "1.61476e-07",
+  "all_markers_unrelated": "1.66318e-13",
+  "crowd": 1000000,
+  "largest_distance_in_standard_errors": "2.60522",
+  "markers": 30,
+  "one_marker_siblings": "19/32",
+  "one_marker_unrelated": "3/8",
+  "pairs": 200000,
+  "seed": 20270101,
+  "share_of_form_a": "1/2",
+  "siblings_over_unrelated": "970891",
+  "simulated": true
+}

@@ -1,0 +1,6 @@
+# simulated: go run ./F11/screen -people 100000 -affected 1 -sensitivity 90 -specificity 95 -second=false -seed 20270101 -out F11/screen/out
+affected_percent,true_percent_of_positives,exact
+0.1,1.7699115,2/113
+1,15.384615,2/13
+10,66.666667,2/3
+50,94.736842,18/19

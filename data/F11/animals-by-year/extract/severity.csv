@@ -1,0 +1,121 @@
+year,kind,severity,procedures
+2014,experiments,sub-threshold,180121
+2014,experiments,mild,979513
+2014,experiments,moderate,483262
+2014,experiments,severe,149917
+2014,experiments,non-recovery,132770
+2014,breeding of genetically altered animals,sub-threshold,897618
+2014,breeding of genetically altered animals,mild,933524
+2014,breeding of genetically altered animals,moderate,74445
+2014,breeding of genetically altered animals,severe,34323
+2014,breeding of genetically altered animals,non-recovery,1946
+2015,experiments,sub-threshold,268455
+2015,experiments,mild,1063584
+2015,experiments,moderate,501621
+2015,experiments,severe,123231
+2015,experiments,non-recovery,122659
+2015,breeding of genetically altered animals,sub-threshold,1126086
+2015,breeding of genetically altered animals,mild,806855
+2015,breeding of genetically altered animals,moderate,65529
+2015,breeding of genetically altered animals,severe,62057
+2015,breeding of genetically altered animals,non-recovery,2103
+2016,experiments,sub-threshold,234648
+2016,experiments,mild,938143
+2016,experiments,moderate,581477
+2016,experiments,severe,114044
+2016,experiments,non-recovery,154363
+2016,breeding of genetically altered animals,sub-threshold,1277098
+2016,breeding of genetically altered animals,mild,545968
+2016,breeding of genetically altered animals,moderate,49787
+2016,breeding of genetically altered animals,severe,39514
+2016,breeding of genetically altered animals,non-recovery,1472
+2017,experiments,sub-threshold,208875
+2017,experiments,mild,950516
+2017,experiments,moderate,496488
+2017,experiments,severe,95025
+2017,experiments,non-recovery,135029
+2017,breeding of genetically altered animals,sub-threshold,1402159
+2017,breeding of genetically altered animals,mild,403821
+2017,breeding of genetically altered animals,moderate,54413
+2017,breeding of genetically altered animals,severe,42574
+2017,breeding of genetically altered animals,non-recovery,473
+2018,experiments,sub-threshold,186286
+2018,experiments,mild,960942
+2018,experiments,moderate,477109
+2018,experiments,severe,87557
+2018,experiments,non-recovery,90054
+2018,breeding of genetically altered animals,sub-threshold,1229656
+2018,breeding of genetically altered animals,mild,409644
+2018,breeding of genetically altered animals,moderate,40588
+2018,breeding of genetically altered animals,severe,37863
+2018,breeding of genetically altered animals,non-recovery,505
+2019,experiments,sub-threshold,195207
+2019,experiments,mild,897595
+2019,experiments,moderate,479181
+2019,experiments,severe,72807
+2019,experiments,non-recovery,85125
+2019,breeding of genetically altered animals,sub-threshold,1238843
+2019,breeding of genetically altered animals,mild,355138
+2019,breeding of genetically altered animals,moderate,45613
+2019,breeding of genetically altered animals,severe,32854
+2019,breeding of genetically altered animals,non-recovery,1120
+2020,experiments,sub-threshold,207471
+2020,experiments,mild,729663
+2020,experiments,moderate,349236
+2020,experiments,severe,58492
+2020,experiments,non-recovery,98456
+2020,breeding of genetically altered animals,sub-threshold,1052212
+2020,breeding of genetically altered animals,mild,330580
+2020,breeding of genetically altered animals,moderate,28121
+2020,breeding of genetically altered animals,severe,27893
+2020,breeding of genetically altered animals,non-recovery,1187
+2021,experiments,sub-threshold,318163
+2021,experiments,mild,814159
+2021,experiments,moderate,382167
+2021,experiments,severe,57987
+2021,experiments,non-recovery,71291
+2021,breeding of genetically altered animals,sub-threshold,965066
+2021,breeding of genetically altered animals,mild,307187
+2021,breeding of genetically altered animals,moderate,27442
+2021,breeding of genetically altered animals,severe,28730
+2021,breeding of genetically altered animals,non-recovery,1341
+2022,experiments,sub-threshold,299404
+2022,experiments,mild,697071
+2022,experiments,moderate,402406
+2022,experiments,severe,54634
+2022,experiments,non-recovery,57453
+2022,breeding of genetically altered animals,sub-threshold,899257
+2022,breeding of genetically altered animals,mild,305126
+2022,breeding of genetically altered animals,moderate,25859
+2022,breeding of genetically altered animals,severe,16289
+2022,breeding of genetically altered animals,non-recovery,3541
+2023,experiments,sub-threshold,224844
+2023,experiments,mild,712116
+2023,experiments,moderate,410117
+2023,experiments,severe,50139
+2023,experiments,non-recovery,60573
+2023,breeding of genetically altered animals,sub-threshold,875697
+2023,breeding of genetically altered animals,mild,299975
+2023,breeding of genetically altered animals,moderate,24181
+2023,breeding of genetically altered animals,severe,11430
+2023,breeding of genetically altered animals,non-recovery,795
+2024,experiments,sub-threshold,229357
+2024,experiments,mild,692684
+2024,experiments,moderate,401940
+2024,experiments,severe,48380
+2024,experiments,non-recovery,58367
+2024,breeding of genetically altered animals,sub-threshold,902346
+2024,breeding of genetically altered animals,mild,265593
+2024,breeding of genetically altered animals,moderate,27066
+2024,breeding of genetically altered animals,severe,11053
+2024,breeding of genetically altered animals,non-recovery,1334
+2025,experiments,sub-threshold,226315
+2025,experiments,mild,640105
+2025,experiments,moderate,380935
+2025,experiments,severe,17593
+2025,experiments,non-recovery,52583
+2025,breeding of genetically altered animals,sub-threshold,882252
+2025,breeding of genetically altered animals,mild,294792
+2025,breeding of genetically altered animals,moderate,30624
+2025,breeding of genetically altered animals,severe,10612
+2025,breeding of genetically altered animals,non-recovery,1696

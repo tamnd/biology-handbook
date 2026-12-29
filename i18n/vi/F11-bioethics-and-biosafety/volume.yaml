@@ -1,0 +1,33 @@
+code: F11
+title: Đạo đức sinh học và an toàn sinh học
+slug: bioethics-and-biosafety
+source: content/F11-bioethics-and-biosafety/volume.yaml
+source_hash: "12958f14"
+translator: agent:f11-setup
+reviewed_by: ""
+description: >-
+  Bác sĩ, người nông dân, con chuột và đứa trẻ chưa ra đời đều chịu ảnh hưởng từ việc làm của các nhà sinh học, mà chỉ hai trong số đó có thể lên tiếng ở bàn họp. Tập sách này dạy cách suy nghĩ thấu đáo về những câu hỏi như vậy: một lập luận được dựng lên ra sao, mỗi cách phán xét thấy gì và bỏ sót gì, con người đồng ý hay từ chối thế nào, chúng ta có bổn phận gì với động vật và nơi hoang dã, và phòng thí nghiệm giữ an toàn cho con người bằng cách nào. Các quy định hôm nay được đọc bên cạnh những tổn hại đã sinh ra chúng. Tai nạn, vũ khí và việc lạm dụng được kể như lịch sử, luật pháp và tranh luận, không kèm phương pháp nào. Sách không tự đưa ra phán quyết cho những câu hỏi còn để ngỏ, và không đưa ra lời khuyên pháp lý hay y tế.
+level: undergraduate
+year: 2
+budget: 320
+prerequisites: [G1]
+math3: []
+physics3: []
+lean_lib: F11
+status: draft
+chapters:
+  - 01-a-hard-case
+  - 02-tools-for-judging
+  - 03-never-again
+  - 04-yes-no-and-not-now
+  - 05-genes-and-privacy
+  - 06-editing-people
+  - 07-the-start-and-the-end-of-life
+  - 08-animals
+  - 09-seeds-herds-and-wild-places
+  - 10-whose-biodiversity
+  - 11-working-safely
+  - 12-a-ban-on-disease-as-a-weapon
+  - 13-research-that-could-be-misused
+  - 14-new-powers
+  - 15-speaking-up

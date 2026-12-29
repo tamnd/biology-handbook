@@ -1,0 +1,8 @@
+key: ctgov2026
+type: web
+title: 'ClinicalTrials.gov'
+publisher: 'National Library of Medicine, United States'
+url: https://clinicaltrials.gov/
+accessed: 2026-12-29
+open: true
+note: 'We read 40 records through the API, version 2, with the data of 28 December 2026.'

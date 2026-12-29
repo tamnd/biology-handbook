@@ -1,0 +1,7 @@
+# counted, with no chance: all groups of 2 among 5 people
+person,groups_with_this_person,all_groups
+1,4,10
+2,4,10
+3,4,10
+4,4,10
+5,4,10

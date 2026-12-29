@@ -1,0 +1,14 @@
+item,question,answer_1,answer_5
+expert,How expert or inexpert are most scientists?,Very inexpert,Very expert
+intellig,How intelligent or unintelligent are most scientists?,Very unintelligent,Very intelligent
+qualified,How qualified or unqualified are most scientists when it comes to conducting high-quality research?,Very unqualified,Very qualified
+honest,How honest or dishonest are most scientists?,Very dishonest,Very honest
+ethical,How ethical or unethical are most scientists?,Very unethical,Very ethical
+sincere,How sincere or insincere are most scientists?,Very insincere,Very sincere
+concerned,How concerned or not concerned are most scientists about people's wellbeing?,Not concerned,Very concerned
+improve,How eager or uneager are most scientists to improve others' lives?,Very uneager,Very eager
+otherint,How considerate or inconsiderate are most scientists of others' interests?,Very inconsiderate,Very considerate
+open,How open are most scientists to feedback?,Not open,Very open
+trans,How willing or unwilling are most scientists to be transparent?,Very unwilling,Very willing
+otherviews,How much or little attention do scientists pay to others' views?,Very little attention,Very much attention
+confidence,How much confidence do you have in scientists to act in the best interests of the public?,No confidence at all,A great deal of confidence

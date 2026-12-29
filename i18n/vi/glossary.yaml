@@ -4850,3 +4850,19 @@ entries:
     home: L1
     source: Wikipedia tiếng Việt, Ổ sinh thái
     note: the article writes ổ cơ bản for short
+  - en: brain death
+    vi: chết não
+    home: F11
+    source: "Luật 75/2006/QH11, Điều 3"
+    note: the law defines the word in this article
+  # Volume F11, Chapter 10
+  - en: access and benefit-sharing
+    vi: tiếp cận nguồn gen và chia sẻ lợi ích
+    home: F11
+    source: "Nghị định 59/2017/NĐ-CP, tên nghị định"
+    note: the title of the decree says it in full; the words nguồn gen (of genetic resources) are part of the term
+  - en: Nagoya Protocol
+    vi: Nghị định thư Nagoya
+    home: F11
+    source: "Nghị định 59/2017/NĐ-CP, phần giải thích từ ngữ"
+    note: the short name that the decree defines

@@ -1,0 +1,12 @@
+{
+  "affected_percent": "1",
+  "people": 100000,
+  "second_test": false,
+  "seed": 20270101,
+  "sensitivity_percent": "90",
+  "simulated": true,
+  "specificity_percent": "95",
+  "true_of_100_positives": "15.4",
+  "true_of_100_positives_in_the_run": "15.2",
+  "true_share_of_positives": "2/13"
+}

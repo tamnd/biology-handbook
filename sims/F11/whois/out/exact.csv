@@ -1,0 +1,7 @@
+# simulated: go run ./F11/whois -q 1/2 -markers 30 -crowd 1000000 -pairs 200000 -seed 20270101 -out F11/whois/out
+markers,chance_unrelated,expected_pairs_in_crowd,chance_full_siblings
+1,0.375,1.875e+11,0.59375
+5,0.00741577,3.70788e+09,0.0737935
+10,5.49937e-05,2.74968e+07,0.00544548
+20,3.0243e-09,1512.15,2.96533e-05
+30,1.66318e-13,0.0831587,1.61476e-07

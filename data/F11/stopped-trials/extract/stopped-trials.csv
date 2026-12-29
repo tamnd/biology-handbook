@@ -1,0 +1,41 @@
+nct,status,first_sent_to_register,start,participants,women_and_girls,men_and_boys,sex_other_or_missing,age_middle,age_middle_is,age_lowest_allowed,age_highest_allowed,sex_allowed,reason_in_the_record,reason_group
+NCT01168921,completed,2010-07-22,2010-11-03,23,3,20,0,62,median,18,,all,,
+NCT02369016,completed,2015-02-17,2015-09-22,25,8,17,0,,,18,,all,,
+NCT03238677,completed,2017-08-01,2017-08-01,56,17,39,0,10.96,mean,9,17,all,,
+NCT03267888,completed,2017-08-29,2018-05-29,25,11,14,0,62,median,18,,all,,
+NCT03494166,completed,2018-03-30,2018-07-01,446,364,80,2,57.67,mean,18,,all,,
+NCT03683394,completed,2018-09-20,2018-08-30,172,108,64,0,75.7,mean,70,89,all,,
+NCT03725384,completed,2018-10-23,2019-01-04,51,41,10,0,45.7,mean,16,,all,,
+NCT03816891,completed,2019-01-23,2019-03-11,238,143,95,0,,,18,80,all,,
+NCT04269772,completed,2020-02-12,2020-01-21,34,14,20,0,37.44,mean,18,,all,,
+NCT04370873,completed,2020-04-29,2020-06-05,22,3,19,0,65.8,mean,40,80,all,,
+NCT04557189,completed,2020-09-18,2020-10-20,80,76,4,0,45.6,mean,18,,all,,
+NCT04580407,completed,2020-10-05,2021-04-09,5,,,,,,18,,all,,
+NCT04735393,completed,2021-01-25,2021-01-26,754,532,222,0,56.0,mean,18,,all,,
+NCT04765644,completed,2021-02-17,2021-06-10,40,0,40,0,26.8,mean,18,40,male,,
+NCT04836312,completed,2021-03-22,2021-07-12,37,22,15,0,60,mean,18,,all,,
+NCT04892706,completed,2021-05-14,2021-06-11,684,406,278,0,17,median,12,99,all,,
+NCT04992494,completed,2021-08-01,2021-11-11,16,16,0,0,45,mean,18,,all,,
+NCT05032872,completed,2021-08-24,2021-08-16,78,65,13,0,56.38,mean,40,,all,,
+NCT05260333,completed,2022-02-16,2022-04-01,30,30,0,0,,,18,,female,,
+NCT07072962,completed,2025-06-25,2021-03-21,15,13,2,0,68.2,mean,50,,all,,
+NCT01950234,stopped,2013-08-30,2014-04-17,59,23,36,0,53.9,mean,18,,all,The funding source discontinued financial support for the study.,money or a change of plan
+NCT02382406,stopped,2015-02-24,2015-06-04,46,22,24,0,65.5,median,18,,all,The study was completed. It was fully accrued.,no clear reason
+NCT02656303,stopped,2016-01-13,2016-01-07,116,29,87,0,65.9,mean,18,,all,Strategic/Business Decision,money or a change of plan
+NCT02687360,stopped,2015-12-23,2019-09-01,7,,,,,,21,60,all,funding not received,money or a change of plan
+NCT03189381,stopped,2017-06-14,2017-09-21,20,11,9,0,59.8,mean,18,,all,Early termination leading to no patients enrolled in cohort B.,no clear reason
+NCT03517111,stopped,2018-03-22,2018-09-26,843,600,243,0,,,12,,all,Inability to interact with participants for intervention or data collection due to COVID-19 quarantine and social distancing restrictions.,event outside
+NCT03687892,stopped,2016-11-08,2019-04-01,22,17,5,0,41.77,mean,18,,all,Change in study personnel.,people of the team
+NCT03875911,stopped,2019-03-13,2019-03-30,19,11,8,0,72.60,median,20,85,all,"Problems unique to COVID-19, incomplete data due to a high rate of dropout to minimize non-essential appointments and difficult subject recruitment",event outside
+NCT03919799,stopped,2018-11-21,2019-06-26,35,26,9,0,49.5,mean,18,100,all,Sponsor decision due to slow enrollment and strategic consideration; not driven by any safety concerns.,too few participants
+NCT04303572,stopped,2019-10-31,2021-11-01,1,,,,,,,,male,"The INHIBIT Trials IDSMB, in a letter dated 05-18-22, recommended, given the slow enrollment, that the INHIBIT Trials be discontinued due to futility.",too few participants
+NCT04424901,stopped,2020-05-29,2020-05-03,41,16,25,0,60.17,mean,18,,all,reduction of Hospitalized COVID patients at UConnHealth,too few participants
+NCT04502433,stopped,2020-08-03,2021-01-06,21,5,16,0,58.8,mean,18,80,all,"The enrolment was extended. Nevertheless, despite the Sponsor's attempts, the infection status did not permit the identification of eligible patients for the study to complete it in a reasonable time.",too few participants
+NCT04502888,stopped,2020-07-31,2020-09-17,5,,,,,,18,,all,Sponsor decision,no clear reason
+NCT04508140,stopped,2020-08-05,2020-06-17,18,5,13,0,55.8,mean,18,,all,Low recruitment rate,too few participants
+NCT04746963,stopped,2021-02-05,2021-02-01,3,,,,,,50,,all,Adverse Events,health events in the study
+NCT04866407,stopped,2021-04-25,2021-04-26,8,,,,,,50,,all,Difficulty recruiting,too few participants
+NCT04889989,stopped,2021-05-12,2021-12-27,9,,,,,,18,,all,Change in company strategy.,money or a change of plan
+NCT04936841,stopped,2021-06-10,2021-08-05,5,,,,,,18,,all,study closed by the sponsor,no clear reason
+NCT05066165,stopped,2021-09-23,2021-12-17,6,,,,,,18,,all,Pivoting to an allogeneic version of this program currently in preclinical development.,money or a change of plan
+NCT05281666,stopped,2022-03-07,2022-08-23,6,,,,,,18,,all,Study closed due to recruitment problems,too few participants

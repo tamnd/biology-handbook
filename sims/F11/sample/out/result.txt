@@ -1,0 +1,34 @@
+Two groups of invented mice, one treated. The values of the mice have variance 1 in each group.
+Plan with independent mice: 40 in each group.
+Plan with partners, correlation 0.6 between litter mates: 16 in each group.
+
+The variance of the difference of the means, with 40 mice in each group and 100,000 studies in each row:
+
+plan             r   formula     drawn     partners needed
+independent      0   0.05000   0.05008                  40
+partners         0   0.05000   0.05022                  40
+partners       0.2   0.04000   0.04019                  32
+partners       0.4   0.03000   0.02992                  24
+partners       0.6   0.02000   0.01991                  16
+partners       0.8   0.01000   0.00991                   8
+
+The largest distance from the formula is 0.9 percent. Chance permits 1.8 percent (four standard errors).
+
+The chance to find a true effect of 1 times the standard deviation, with a t test at 5 in 100:
+
+mice in each group     independent   partners, r = 0.6
+                 4       22 in 100           34 in 100
+                 8       46 in 100           77 in 100
+                16       78 in 100           99 in 100
+                32       98 in 100      over 99 in 100
+
+A plan with too few mice will probably miss the effect. Then all its mice were used for nothing.
+
+The price of few pairs, for r = 0.6:
+By the formula 5 pairs are as precise as 12.5 independent mice in each group.
+But the test must learn the spread from 5 differences (4 degrees of freedom), and from 2 x 12 mice (22 degrees of freedom).
+The chance to find the effect is 48 in 100 with 5 pairs, and 65 in 100 with 12 independent mice in each group.
+It takes 7 pairs to do as well. So with few pairs the saving is smaller than the formula says.
+To do as well as the plan with 40 independent mice in each group it takes 18 pairs, and the formula says 16.
+
+Nobody knows r before the study. With r = 0 partners save nothing.

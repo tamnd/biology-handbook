@@ -88,6 +88,10 @@ The first pull request of each one adds a row here.
 | [`F7/cycles`](F7/cycles/README.md) | F7, 9 | DNA molecules copied by chance in each cycle, 1,000 tubes | the mean N(1 + p)^n; the spread between tubes as in the formula; a tenfold dilution costs 3.32 cycles at p = 1 |
 | [`F7/drops`](F7/drops/README.md) | F7, 9 | molecules that fall by chance into 20,000 wells, 400 runs | the share of empty wells is e^(-m); 10 wells and 10 molecules give 0.9^10 |
 | [`F7/match`](F7/match/README.md) | F7, 14 | made-up spectra of yeast peptides, scored against real and reversed peptides | with random spectra the two halves win equally often; in a mixture the reversed winners are as many as the wrong ones |
+| [`F11/whois`](F11/whois/README.md) | F11, 5 | markers of invented people, unrelated and full siblings, in fractions and by chance | two unrelated people agree at k markers with chance (3/8)^k and siblings with (19/32)^k, by every pair and every family; the draws within 4 standard errors |
+| [`F11/screen`](F11/screen/README.md) | F11, 4 | a screening test on 100,000 invented people, with one test or two | with 1 percent affected exactly 2/13 of the positives are true; the share rises at each step of 1/1000, in fractions |
+| [`F11/fair`](F11/fair/README.md) | F11, 2 | places by lot, by a queue and by a committee that prefers one group | each person stands in C(n - 1, k - 1) of the C(n, k) groups; a lot gives k/n in all 120 orders of 5 names; the queue and the committee do not |
+| [`F11/sample`](F11/sample/README.md) | F11, 8 | two groups of invented mice, independent or with litter mates as partners | the variance is 2/n and 2(1 - r)/n within 4 standard errors; the chance to find an effect agrees with studies that are played and tested |
 
 ## Shared packages
 
