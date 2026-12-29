@@ -49,6 +49,10 @@ The first pull request of each one adds a row here.
 | [`L1/lottery`](L1/lottery/README.md) | L1, 13 | trees that die and are replaced by lot, with no differences between species | all 243 forests of 5 trees in fractions; the chance that two trees differ falls by 1 - 2/(J (J - 1)) at each death |
 | [`L1/foodchain`](L1/foodchain/README.md) | L1, 15 | energy that goes up a chain of eaters, day by day, with no chance | step n builds e^(n-1) of what the plants build; plants = heat + dead matter + living stock on each day |
 | [`L1/carbonatom`](L1/carbonatom/README.md) | L1, 16 | one carbon atom that goes from pool to pool, with measured pools and flows | the mean stay is the pool over the flow; the share of time in a pool is its share of the carbon |
+| [`E4/decay-clock`](E4/decay-clock/README.md) | E4, 1 | parent atoms that decay one by one, and the age that the atoms give | equal numbers of parent and daughter give exactly one half-life; the spread for small crystals has its exact value |
+| [`E4/strip-scale`](E4/strip-scale/README.md) | E4, 1 | ages turned into places on a paper strip, with no chance | 300,000 years are 0.66 mm on ten metres, in fractions 150/227; equal times have equal lengths |
+| [`E4/last-fossil`](E4/last-fossil/README.md) | E4, 14 | finds at random in the true range of species that all end on one day | the mean gap is L/(n + 1), also with every way to put the finds into cells; the last finds fade out as the exact curve says |
+| [`E4/sampling-curve`](E4/sampling-curve/README.md) | E4, 16 | fossils drawn from two worlds that do not change | the mean count is the sum of 1 - (1 - p)^n, by every sequence of draws; it never falls and never passes S; equal samples give the right order when raw counts do not |
 
 ## Shared packages
 

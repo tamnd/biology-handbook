@@ -1,0 +1,6 @@
+# simulated, times in million years: go run ./E4/decay-clock -atoms 1000 -half 4468 -age 3000 -crystals 2000 -lost 0 -seed 1 -out E4/decay-clock/out
+atoms,simulated_spread,exact_spread,spread_by_the_short_formula,exact_percent_of_age,crystals_with_no_age
+10,1769.43,1760.06,1569.25,58.6687,0
+100,501.446,501.026,496.24,16.7009,0
+1000,155.513,157.073,156.925,5.23578,0
+10000,48.8978,49.6287,49.624,1.65429,0

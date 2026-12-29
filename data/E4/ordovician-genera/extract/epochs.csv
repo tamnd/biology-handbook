@@ -1,0 +1,158 @@
+group,epoch,start_ma,end_ma,found,occurrences
+Metazoa,Terreneuvian,538.8,521,514,6193
+Metazoa,Series 2,521,506.5,1526,17911
+Metazoa,Miaolingian,506.5,497,1127,11087
+Metazoa,Furongian,497,486.85,949,12927
+Metazoa,Early Ordovician,486.85,471.3,1659,19687
+Metazoa,Middle Ordovician,471.3,458.2,2013,23154
+Metazoa,Late Ordovician,458.2,443.1,2809,69814
+Metazoa,Llandovery,443.1,432.9,1586,24288
+Metazoa,Wenlock,432.9,426.7,1406,18143
+Metazoa,Ludlow,426.7,422.7,1285,13020
+Metazoa,Pridoli,422.7,419.62,804,5763
+Metazoa,Early Devonian,419.62,393.47,2858,31913
+Metazoa,Middle Devonian,393.47,382.31,2082,36160
+Metazoa,Late Devonian,382.31,358.86,1682,23487
+Trilobita,Terreneuvian,538.8,521,75,317
+Trilobita,Series 2,521,506.5,493,4222
+Trilobita,Miaolingian,506.5,497,606,5537
+Trilobita,Furongian,497,486.85,555,7664
+Trilobita,Early Ordovician,486.85,471.3,526,7691
+Trilobita,Middle Ordovician,471.3,458.2,413,6457
+Trilobita,Late Ordovician,458.2,443.1,438,10885
+Trilobita,Llandovery,443.1,432.9,175,2270
+Trilobita,Wenlock,432.9,426.7,144,1753
+Trilobita,Ludlow,426.7,422.7,123,850
+Trilobita,Pridoli,422.7,419.62,50,235
+Trilobita,Early Devonian,419.62,393.47,265,3436
+Trilobita,Middle Devonian,393.47,382.31,170,2050
+Trilobita,Late Devonian,382.31,358.86,100,860
+Brachiopoda,Terreneuvian,538.8,521,46,1019
+Brachiopoda,Series 2,521,506.5,112,1958
+Brachiopoda,Miaolingian,506.5,497,95,958
+Brachiopoda,Furongian,497,486.85,98,1197
+Brachiopoda,Early Ordovician,486.85,471.3,267,2802
+Brachiopoda,Middle Ordovician,471.3,458.2,433,6251
+Brachiopoda,Late Ordovician,458.2,443.1,561,23484
+Brachiopoda,Llandovery,443.1,432.9,351,8554
+Brachiopoda,Wenlock,432.9,426.7,309,6100
+Brachiopoda,Ludlow,426.7,422.7,264,3551
+Brachiopoda,Pridoli,422.7,419.62,158,1384
+Brachiopoda,Early Devonian,419.62,393.47,599,10758
+Brachiopoda,Middle Devonian,393.47,382.31,427,12215
+Brachiopoda,Late Devonian,382.31,358.86,362,7192
+Cephalopoda,Terreneuvian,538.8,521,0,1
+Cephalopoda,Series 2,521,506.5,0,0
+Cephalopoda,Miaolingian,506.5,497,0,0
+Cephalopoda,Furongian,497,486.85,16,57
+Cephalopoda,Early Ordovician,486.85,471.3,198,1635
+Cephalopoda,Middle Ordovician,471.3,458.2,159,946
+Cephalopoda,Late Ordovician,458.2,443.1,195,2864
+Cephalopoda,Llandovery,443.1,432.9,94,438
+Cephalopoda,Wenlock,432.9,426.7,66,326
+Cephalopoda,Ludlow,426.7,422.7,69,391
+Cephalopoda,Pridoli,422.7,419.62,49,191
+Cephalopoda,Early Devonian,419.62,393.47,132,996
+Cephalopoda,Middle Devonian,393.47,382.31,102,1097
+Cephalopoda,Late Devonian,382.31,358.86,165,2686
+Crinoidea,Miaolingian,506.5,497,0,2
+Crinoidea,Furongian,497,486.85,0,14
+Crinoidea,Early Ordovician,486.85,471.3,24,56
+Crinoidea,Middle Ordovician,471.3,458.2,63,192
+Crinoidea,Late Ordovician,458.2,443.1,135,2337
+Crinoidea,Llandovery,443.1,432.9,126,640
+Crinoidea,Wenlock,432.9,426.7,95,717
+Crinoidea,Ludlow,426.7,422.7,61,219
+Crinoidea,Pridoli,422.7,419.62,59,145
+Crinoidea,Early Devonian,419.62,393.47,141,770
+Crinoidea,Middle Devonian,393.47,382.31,76,685
+Crinoidea,Late Devonian,382.31,358.86,66,483
+Cnidaria,Terreneuvian,538.8,521,21,579
+Cnidaria,Series 2,521,506.5,29,200
+Cnidaria,Miaolingian,506.5,497,11,33
+Cnidaria,Furongian,497,486.85,1,2
+Cnidaria,Early Ordovician,486.85,471.3,12,33
+Cnidaria,Middle Ordovician,471.3,458.2,35,153
+Cnidaria,Late Ordovician,458.2,443.1,172,3108
+Cnidaria,Llandovery,443.1,432.9,188,2508
+Cnidaria,Wenlock,432.9,426.7,158,2014
+Cnidaria,Ludlow,426.7,422.7,133,1034
+Cnidaria,Pridoli,422.7,419.62,76,287
+Cnidaria,Early Devonian,419.62,393.47,291,3286
+Cnidaria,Middle Devonian,393.47,382.31,259,5065
+Cnidaria,Late Devonian,382.31,358.86,179,2221
+Bryozoa,Series 2,521,506.5,2,7
+Bryozoa,Miaolingian,506.5,497,0,0
+Bryozoa,Furongian,497,486.85,0,0
+Bryozoa,Early Ordovician,486.85,471.3,28,112
+Bryozoa,Middle Ordovician,471.3,458.2,87,938
+Bryozoa,Late Ordovician,458.2,443.1,176,6177
+Bryozoa,Llandovery,443.1,432.9,66,574
+Bryozoa,Wenlock,432.9,426.7,66,557
+Bryozoa,Ludlow,426.7,422.7,37,229
+Bryozoa,Pridoli,422.7,419.62,28,97
+Bryozoa,Early Devonian,419.62,393.47,91,657
+Bryozoa,Middle Devonian,393.47,382.31,98,1392
+Bryozoa,Late Devonian,382.31,358.86,69,383
+Graptolithina,Miaolingian,506.5,497,5,8
+Graptolithina,Furongian,497,486.85,13,42
+Graptolithina,Early Ordovician,486.85,471.3,113,1833
+Graptolithina,Middle Ordovician,471.3,458.2,105,1518
+Graptolithina,Late Ordovician,458.2,443.1,94,2364
+Graptolithina,Llandovery,443.1,432.9,77,1539
+Graptolithina,Wenlock,432.9,426.7,28,268
+Graptolithina,Ludlow,426.7,422.7,24,348
+Graptolithina,Pridoli,422.7,419.62,18,158
+Graptolithina,Early Devonian,419.62,393.47,19,298
+Graptolithina,Middle Devonian,393.47,382.31,5,11
+Graptolithina,Late Devonian,382.31,358.86,2,2
+Gastropoda,Series 2,521,506.5,0,4
+Gastropoda,Miaolingian,506.5,497,1,1
+Gastropoda,Furongian,497,486.85,7,87
+Gastropoda,Early Ordovician,486.85,471.3,58,1250
+Gastropoda,Middle Ordovician,471.3,458.2,91,1115
+Gastropoda,Late Ordovician,458.2,443.1,135,5470
+Gastropoda,Llandovery,443.1,432.9,96,764
+Gastropoda,Wenlock,432.9,426.7,92,776
+Gastropoda,Ludlow,426.7,422.7,135,820
+Gastropoda,Pridoli,422.7,419.62,54,174
+Gastropoda,Early Devonian,419.62,393.47,219,1479
+Gastropoda,Middle Devonian,393.47,382.31,269,2316
+Gastropoda,Late Devonian,382.31,358.86,108,700
+Bivalvia,Terreneuvian,538.8,521,3,12
+Bivalvia,Series 2,521,506.5,3,96
+Bivalvia,Miaolingian,506.5,497,2,3
+Bivalvia,Furongian,497,486.85,0,0
+Bivalvia,Early Ordovician,486.85,471.3,70,263
+Bivalvia,Middle Ordovician,471.3,458.2,92,680
+Bivalvia,Late Ordovician,458.2,443.1,132,2916
+Bivalvia,Llandovery,443.1,432.9,72,415
+Bivalvia,Wenlock,432.9,426.7,78,447
+Bivalvia,Ludlow,426.7,422.7,84,681
+Bivalvia,Pridoli,422.7,419.62,56,394
+Bivalvia,Early Devonian,419.62,393.47,159,1671
+Bivalvia,Middle Devonian,393.47,382.31,107,3362
+Bivalvia,Late Devonian,382.31,358.86,91,1268
+Stromatoporoidea,Early Ordovician,486.85,471.3,3,5
+Stromatoporoidea,Middle Ordovician,471.3,458.2,6,64
+Stromatoporoidea,Late Ordovician,458.2,443.1,29,567
+Stromatoporoidea,Llandovery,443.1,432.9,34,553
+Stromatoporoidea,Wenlock,432.9,426.7,38,341
+Stromatoporoidea,Ludlow,426.7,422.7,40,298
+Stromatoporoidea,Pridoli,422.7,419.62,15,60
+Stromatoporoidea,Early Devonian,419.62,393.47,53,746
+Stromatoporoidea,Middle Devonian,393.47,382.31,44,1287
+Stromatoporoidea,Late Devonian,382.31,358.86,40,1011
+Vertebrata,Series 2,521,506.5,3,8
+Vertebrata,Miaolingian,506.5,497,0,0
+Vertebrata,Furongian,497,486.85,0,1
+Vertebrata,Early Ordovician,486.85,471.3,3,5
+Vertebrata,Middle Ordovician,471.3,458.2,5,9
+Vertebrata,Late Ordovician,458.2,443.1,6,37
+Vertebrata,Llandovery,443.1,432.9,53,172
+Vertebrata,Wenlock,432.9,426.7,53,167
+Vertebrata,Ludlow,426.7,422.7,62,373
+Vertebrata,Pridoli,422.7,419.62,58,351
+Vertebrata,Early Devonian,419.62,393.47,405,1169
+Vertebrata,Middle Devonian,393.47,382.31,149,583
+Vertebrata,Late Devonian,382.31,358.86,226,764

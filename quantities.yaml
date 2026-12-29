@@ -2173,6 +2173,34 @@
   unit: a
   home: L5/10-fungi-lichens-and-mosses
 
+# E4, Chapter 1, Clocks in rocks
+
+- symbol: 't'
+  name: age of a crystal
+  dim: T
+  unit: a
+  home: E4/01-clocks-in-rocks
+- symbol: '\lambda'
+  name: decay constant of a kind of atom
+  dim: T^-1
+  unit: 1/a
+  home: E4/01-clocks-in-rocks
+- symbol: 'P'
+  name: number of parent atoms
+  dim: 1
+  unit: 1
+  home: E4/01-clocks-in-rocks
+- symbol: 'P_0'
+  name: number of parent atoms at the start
+  dim: 1
+  unit: 1
+  home: E4/01-clocks-in-rocks
+- symbol: 'D'
+  name: number of daughter atoms
+  dim: 1
+  unit: 1
+  home: E4/01-clocks-in-rocks
+
 # L1, Chapter 6, Numbers that grow
 
 - symbol: 'N'

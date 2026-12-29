@@ -940,6 +940,26 @@
   hgnc: HGNC:4766
   hint: one of the proteins on which DNA is wound
   note: Ten genes of the human genome give this same protein; H3C1 is one of them.
+- id: hoxa13
+  kind: protein
+  name:
+    en: Hoxa13
+    vi: Hoxa13
+  gene: Hoxa13
+  organism: mus-musculus
+  length: 386
+  uniprot: Q62424
+  hint: a protein that turns genes on and off at the far end of the limb bud
+- id: hoxd13
+  kind: protein
+  name:
+    en: Hoxd13
+    vi: Hoxd13
+  gene: Hoxd13
+  organism: mus-musculus
+  length: 339
+  uniprot: P70217
+  hint: a protein that turns genes on and off at the far end of the limb bud
 - id: insulin
   kind: protein
   name:

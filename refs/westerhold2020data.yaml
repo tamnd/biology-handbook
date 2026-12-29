@@ -1,0 +1,11 @@
+key: westerhold2020data
+type: web
+authors: ['Thomas Westerhold']
+title: 'S34. Binned and LOESS smoothed Cenozoic deep-sea benthic foraminifer stable carbon and oxygen isotope reference splice'
+publisher: 'PANGAEA'
+url: https://doi.org/10.1594/PANGAEA.917717
+doi: 10.1594/PANGAEA.917717
+year: 2020
+accessed: 2026-12-29
+open: true
+note: 'The data of the climate curve, CC BY 4.0. An extract is in data/E4/deep-sea-thermometer.'

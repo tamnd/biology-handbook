@@ -22,6 +22,9 @@ symbols:
   - latex: 'D'
     meaning: diffusion coefficient
     volume: C1
+    local:
+      - scope: E4/01-clocks-in-rocks
+        meaning: number of daughter atoms
   - latex: 'w'
     meaning: relative fitness of one type compared with another
     volume: E1
@@ -315,12 +318,8 @@ symbols:
         meaning: time in the unit that the text names
       - scope: F5/08-rhythms
         meaning: time since the start of a run
-      - scope: L1/06-numbers-that-grow
-        meaning: time
-      - scope: L1/07-limits-on-numbers
-        meaning: time
-      - scope: L1/14-patches-on-a-map
-        meaning: number of years
+      - scope: E4/01-clocks-in-rocks
+        meaning: age of a crystal
   - latex: 'd'
     meaning: the difference within a matched pair
     volume: F4
@@ -510,6 +509,8 @@ symbols:
         meaning: length from one stripe to the next
       - scope: F5/14-fitting
         meaning: likelihood of the parameters
+      - scope: E4/14-the-day-of-the-asteroid
+        meaning: length of a stretch of rock with finds
   - latex: 'u'
     meaning: number of matings between partners of different kinds
     volume: E1
@@ -656,11 +657,6 @@ symbols:
         meaning: mean height of the plants
       - scope: F5/05-phase-lines-and-planes
         meaning: snails taken from a pond in one month
-  # Mathematical models (F5)
-  - latex: '\lambda'
-    macro: '\lambda'
-    meaning: factor of one step
-    volume: F5
   - latex: 'n'
     meaning: the number of chromosomes in an egg or a sperm; a body cell has 2n
     volume: G1
@@ -685,10 +681,10 @@ symbols:
         meaning: number of generations
       - scope: F5/08-rhythms
         meaning: steepness of the stop
-      - scope: L1/14-patches-on-a-map
-        meaning: number of boxes in a row, or number of months
-      - scope: L1/15-energy
-        meaning: number of steps above the plants
+      - scope: E4/01-clocks-in-rocks
+        meaning: number of half-lives that have passed
+      - scope: E4/14-the-day-of-the-asteroid
+        meaning: number of finds in a stretch of rock
   # Ecology (L1), Chapter 17
   - latex: 'H_0'
     macro: 'H_0'
@@ -780,6 +776,122 @@ symbols:
     local:
       - scope: F5/09-two-species
         meaning: time of one turn
+#   # Cells and molecules (C1, F2, F5, M1)
+#   - latex: 'c'
+#     meaning: amount concentration
+#     volume: F1
+#   - latex: 'K'
+#     meaning: equilibrium constant
+#     volume: F2
+#     local:
+#       - scope: L2
+#         meaning: carrying capacity
+#   - latex: '\mathrm{pH}'
+#     macro: '\mathrm{pH}'
+#     meaning: pH
+#     volume: F2
+#   - latex: 'k'
+#     meaning: first-order rate constant
+#     volume: F5
+#     local:
+#       - scope: F4
+#         meaning: number of groups in a comparison
+#   - latex: '\tau'
+#     macro: '\tau'
+#     meaning: time constant
+#     volume: F5
+#   - latex: 'K_\mathrm{M}'
+#     macro: 'K_\mathrm{M}'
+#     meaning: Michaelis constant
+#     concept: michaelis-constant
+#     volume: M1
+#   - latex: 'V_\mathrm{max}'
+#     macro: 'V_\mathrm{max}'
+#     meaning: maximal rate of an enzyme reaction
+#     volume: M1
+#   - latex: 'K_\mathrm{d}'
+#     macro: 'K_\mathrm{d}'
+#     meaning: dissociation constant
+#     volume: M1
+#   # Genetics (G1): alleles, crosses and strands
+#   - latex: 'A'
+#     meaning: the dominant allele of a gene; the small letter is the recessive allele
+#     volume: G1
+#     local:
+#       - scope: F1
+#         meaning: area
+#   - latex: 'a'
+#     meaning: the recessive allele of a gene; the capital letter is the dominant allele
+#     volume: G1
+#   - latex: '\times'
+#     macro: '\times'
+#     meaning: a cross between two parents, the mother first
+#     volume: G1
+#     local:
+#       - scope: F1
+#         meaning: multiplied by
+#       - scope: S1
+#         meaning: multiplied by
+#   - latex: 'F_1'
+#     macro: 'F_1'
+#     meaning: the first generation of the children of a cross
+#     volume: G1
+#   - latex: 'F_2'
+#     macro: 'F_2'
+#     meaning: the generation from a cross of the first generation with itself
+#     volume: G1
+#   - latex: 'X'
+#     meaning: the X chromosome
+#     volume: G1
+#   - latex: 'Y'
+#     meaning: the Y chromosome
+#     volume: G1
+#     local:
+#       - scope: M1
+#         meaning: fraction of sites with a ligand
+  - latex: '\tau'
+    macro: '\tau'
+    meaning: mean stay in the box
+    volume: F5
+    local:
+      - scope: F5/11-the-spike
+        meaning: time constant of a gate or of the voltage
+      - scope: F5/08-rhythms
+        meaning: delay between a state and the answer to it
+      - scope: L1/16-matter
+        meaning: residence time
+      - scope: L1/15-energy
+        meaning: mean life of the matter on a step
+  - latex: '\rho'
+    macro: '\rho'
+    meaning: resistivity of the salt water in the axon
+    volume: F5
+  - latex: '\theta'
+    macro: '\theta'
+    meaning: speed of a running spike
+    volume: F5
+    local:
+      - scope: F5/08-rhythms
+        meaning: angle on a loop
+  - latex: 't_{1/2}'
+    macro: 't_{1/2}'
+    meaning: time in which half is gone
+    volume: F5
+    local:
+      - scope: F5/16-a-model-that-others-can-run
+        meaning: day on which half of the final height is reached
+  - latex: 'b_0'
+    macro: 'b_0'
+    meaning: birth rate for each individual without crowding
+    volume: F5
+  - latex: 'd_0'
+    macro: 'd_0'
+    meaning: death rate for each individual without crowding
+    volume: F5
+  - latex: 'd_1'
+    macro: 'd_1'
+    meaning: rise of the death rate for each further individual
+    volume: F5
   # Evolution (E1), Chapter 7
   - latex: 'N'
     meaning: number of gene copies in a population
@@ -908,6 +1020,14 @@ symbols:
         meaning: final mean height of the plants
       - scope: L1/17-people-in-the-web
         meaning: height of a wave
+  # The History of Life (E4), Chapter 1
+  - latex: '\lambda'
+    macro: '\lambda'
+    meaning: factor of one step
+    volume: F5
+    local:
+      - scope: E4/01-clocks-in-rocks
+        meaning: decay constant of a kind of atom
   - latex: 'K'
     meaning: number at which crowding stops growth
     volume: F5
@@ -954,15 +1074,14 @@ symbols:
     macro: '\bar{y}'
     meaning: mean number of hunters over one turn
     volume: F5
-  # Ecology (L1), Chapter 15
   - latex: 'P'
     meaning: number of pupae
     volume: F5
     local:
       - scope: F5/08-rhythms
         meaning: new adults per fly per day without a crowd
-      - scope: L1/15-energy
-        meaning: mass built on a square metre in a day
+      - scope: E4/01-clocks-in-rocks
+        meaning: number of parent atoms
   - latex: 'A'
     meaning: number of adults
     volume: F5
@@ -994,6 +1113,7 @@ symbols:
     local:
       - scope: L1/15-energy
         meaning: biomass on a square metre
+
   # Mathematical models in biology (F5), Chapter 9
   - latex: 'V'
     meaning: quantity that the simplest pair of hunter and prey keeps
@@ -1094,49 +1214,10 @@ symbols:
 #     local:
 #       - scope: M1
 #         meaning: fraction of sites with a ligand
-  - latex: '\tau'
-    macro: '\tau'
-    meaning: mean stay in the box
-    volume: F5
-    local:
-      - scope: F5/11-the-spike
-        meaning: time constant of a gate or of the voltage
-      - scope: F5/08-rhythms
-        meaning: delay between a state and the answer to it
-      - scope: L1/16-matter
-        meaning: residence time
-      - scope: L1/15-energy
-        meaning: mean life of the matter on a step
-  - latex: '\rho'
-    macro: '\rho'
-    meaning: resistivity of the salt water in the axon
-    volume: F5
-  - latex: '\theta'
-    macro: '\theta'
-    meaning: speed of a running spike
-    volume: F5
-    local:
-      - scope: F5/08-rhythms
-        meaning: angle on a loop
-  - latex: 't_{1/2}'
-    macro: 't_{1/2}'
-    meaning: time in which half is gone
-    volume: F5
-    local:
-      - scope: F5/16-a-model-that-others-can-run
-        meaning: day on which half of the final height is reached
-  - latex: 'b_0'
-    macro: 'b_0'
-    meaning: birth rate for each individual without crowding
-    volume: F5
-  - latex: 'd_0'
-    macro: 'd_0'
-    meaning: death rate for each individual without crowding
-    volume: F5
-  - latex: 'd_1'
-    macro: 'd_1'
-    meaning: rise of the death rate for each further individual
-    volume: F5
+  - latex: 'P_0'
+    macro: 'P_0'
+    meaning: number of parent atoms at the start
+    volume: E4
   # Mathematical models in biology (F5), Chapter 3
   - latex: 'g'
     meaning: rate of loss for each thing in the box
