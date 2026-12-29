@@ -1,0 +1,7 @@
+title: Space
+budget: 28
+concepts: [reaction-diffusion, travelling-wave, diffusion-driven-instability]
+figures: [f5-13-opening-plate, f5-13-chapter-map, f5-13-radius, f5-13-boxes, f5-13-front, f5-13-two-cells, f5-13-patterns, f5-13-palate-cut, f5-13-summary]
+sims: [front]
+data: [muskrat-map]
+sources: [akam1989, andow1990, ball2015, castets1990, clark1998, crampin2002, economou2012, edelsteinkeshet2005, eom2015, fisher1937, garciaramos2002, gierer1972, giometto2014, kolmogorov1937, kondo1995, kondo2010, lewisspread, muller2012, nakamasu2009, ottoday2007, painter1999, rogers2017, shanafelt2023, shanafelt2023data, sick2006, skellam1951, small1992, turing1952, williamson1986]
