@@ -40,25 +40,25 @@
     vi: loài chủ chốt
   forms:
     en: [keystone species]
-  home: L1/11-food-webs
+  home: L1/11-food-webs/04-a-small-part-with-a-large-effect
   prerequisites: []
   first_met: S24
 - id: trophic-cascade
   term:
     en: trophic cascade
-  home: L1/11-food-webs
+  home: L1/11-food-webs/06-otters-urchins-and-kelp
   prerequisites: [keystone-species]
 - id: succession
   term:
     en: succession
     vi: diễn thế sinh thái
-  home: L1/12-after-the-fire
+  home: L1/12-after-the-fire/02-a-field-left-to-itself
   prerequisites: [disturbance]
 - id: disturbance
   term:
     en: disturbance
     vi: sự xáo trộn
-  home: L1/12-after-the-fire
+  home: L1/12-after-the-fire/01-the-forest-that-burned
   prerequisites: []
 - id: trophic-level
   term:
@@ -244,45 +244,45 @@
     en: functional response
   forms:
     en: [functional responses]
-  home: L1/09-eaters-and-eaten
+  home: L1/09-eaters-and-eaten/03-how-much-one-eater-eats
   prerequisites: [handling-time]
 - id: handling-time
   term:
     en: handling time
   forms:
     en: [handling times]
-  home: L1/09-eaters-and-eaten
+  home: L1/09-eaters-and-eaten/03-how-much-one-eater-eats
   prerequisites: []
 - id: herbivory
   term:
     en: herbivory
-  home: L1/09-eaters-and-eaten
+  home: L1/09-eaters-and-eaten/01-a-bite-and-a-kill
   prerequisites: []
 - id: compensatory-growth
   term:
     en: compensatory growth
-  home: L1/09-eaters-and-eaten
+  home: L1/09-eaters-and-eaten/04-eaten-and-still-alive
   prerequisites: [herbivory]
 - id: plant-defence
   term:
     en: plant defence
   forms:
     en: [plant defences]
-  home: L1/09-eaters-and-eaten
+  home: L1/09-eaters-and-eaten/05-thorns-and-bitter-leaves
   prerequisites: [herbivory]
 - id: induced-defence
   term:
     en: induced defence
   forms:
     en: [induced defences]
-  home: L1/09-eaters-and-eaten
+  home: L1/09-eaters-and-eaten/05-thorns-and-bitter-leaves
   prerequisites: [plant-defence]
 - id: non-consumptive-effect
   term:
     en: non-consumptive effect
   forms:
     en: [non-consumptive effects]
-  home: L1/09-eaters-and-eaten
+  home: L1/09-eaters-and-eaten/06-prey-on-the-watch
   prerequisites: []
 - id: symbiosis
   term:
@@ -290,32 +290,32 @@
     vi: cộng sinh
   forms:
     en: [symbioses]
-  home: L1/10-living-in-and-with-others
+  home: L1/10-living-in-and-with-others/01-the-company-of-a-buffalo
   prerequisites: []
 - id: indirect-effect
   term:
     en: indirect effect
   forms:
     en: [indirect effects]
-  home: L1/11-food-webs
+  home: L1/11-food-webs/05-fish-that-help-flowers
   prerequisites: []
 - id: primary-succession
   term:
     en: primary succession
     vi: diễn thế nguyên sinh
-  home: L1/12-after-the-fire
+  home: L1/12-after-the-fire/03-lava-with-no-seeds
   prerequisites: [succession]
 - id: chronosequence
   term:
     en: chronosequence
     vi: dãy theo tuổi
-  home: L1/12-after-the-fire
+  home: L1/12-after-the-fire/04-ground-that-the-ice-left
   prerequisites: [succession]
 - id: secondary-succession
   term:
     en: secondary succession
     vi: diễn thế thứ sinh
-  home: L1/12-after-the-fire
+  home: L1/12-after-the-fire/02-a-field-left-to-itself
   prerequisites: [succession]
 - id: species-richness
   term:
