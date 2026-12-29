@@ -1,0 +1,13 @@
+# F7, Chapter 9, fig:f7-09-right-pieces. Right and wrong pieces after rounds 1 to 5.
+"\\textbf{round 1}": "\\textbf{vòng 1}"
+"\\textbf{round 2}": "\\textbf{vòng 2}"
+"\\textbf{round 3}": "\\textbf{vòng 3}"
+"\\textbf{round 4}": "\\textbf{vòng 4}"
+"\\textbf{round 5}": "\\textbf{vòng 5}"
+"0 of 2": "0 trên 2"
+"0 of 4": "0 trên 4"
+"2 of 8": "2 trên 8"
+"8 of 16": "8 trên 16"
+"22 of 32": "22 trên 32"
+"right in both strands": "đúng ở cả hai mạch"
+"too long in one or both": "quá dài ở một hoặc cả hai mạch"

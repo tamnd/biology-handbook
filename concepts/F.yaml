@@ -2167,14 +2167,14 @@
     vi: PCR
   forms:
     en: [PCR]
-  home: F7/09-copying
+  home: F7/09-copying/02-three-temperatures-one-cycle
   prerequisites: []
   first_met: S19
 - id: molecular-cloning
   term:
     en: molecular cloning
     vi: tách dòng phân tử
-  home: F7/10-joining
+  home: F7/10-joining/01-a-gene-that-needs-a-carrier
   prerequisites: [polymerase-chain-reaction]
 - id: epitope
   term:
@@ -2477,7 +2477,7 @@
   term:
     en: quantitative PCR
     vi: PCR định lượng
-  home: F7/09-copying
+  home: F7/09-copying/04-the-cycle-at-which-it-shows
   prerequisites: [polymerase-chain-reaction, fluorescence]
 - id: quantification-cycle
   term:
@@ -2485,13 +2485,13 @@
     vi: chu kì định lượng
   forms:
     en: [quantification cycles]
-  home: F7/09-copying
+  home: F7/09-copying/04-the-cycle-at-which-it-shows
   prerequisites: [quantitative-pcr]
 - id: digital-pcr
   term:
     en: digital PCR
     vi: PCR kĩ thuật số
-  home: F7/09-copying
+  home: F7/09-copying/06-twenty-thousand-tiny-tubes
   prerequisites: [polymerase-chain-reaction]
 - id: cloning-vector
   term:
@@ -2499,7 +2499,7 @@
     vi: vector tách dòng
   forms:
     en: [cloning vectors]
-  home: F7/10-joining
+  home: F7/10-joining/01-a-gene-that-needs-a-carrier
   prerequisites: [molecular-cloning]
 - id: reporter-gene
   term:
@@ -2507,7 +2507,7 @@
     vi: gene báo cáo
   forms:
     en: [reporter genes]
-  home: F7/10-joining
+  home: F7/10-joining/04-a-green-glow-in-a-worm
   prerequisites: [green-fluorescent-protein]
 - id: fusion-protein
   term:
@@ -2515,25 +2515,25 @@
     vi: protein dung hợp
   forms:
     en: [fusion proteins]
-  home: F7/10-joining
+  home: F7/10-joining/06-what-a-label-may-change
   prerequisites: [reporter-gene]
 - id: sanger-sequencing
   term:
     en: Sanger sequencing
     vi: giải trình tự Sanger
-  home: F7/11-reading-the-order
+  home: F7/11-reading-the-order/01-chains-that-stop-early
   prerequisites: [gel-electrophoresis]
 - id: short-read-sequencing
   term:
     en: short-read sequencing
     vi: giải trình tự đoạn đọc ngắn
-  home: F7/11-reading-the-order
+  home: F7/11-reading-the-order/03-a-million-short-reads
   prerequisites: []
 - id: long-read-sequencing
   term:
     en: long-read sequencing
     vi: giải trình tự đoạn đọc dài
-  home: F7/11-reading-the-order
+  home: F7/11-reading-the-order/04-one-long-thread-through-a-hole
   prerequisites: []
 - id: read-depth
   term:
@@ -2541,7 +2541,7 @@
     vi: độ sâu đọc
   forms:
     en: [read depths]
-  home: F7/11-reading-the-order
+  home: F7/11-reading-the-order/06-thirty-reads-over-one-letter
   prerequisites: [short-read-sequencing]
 - id: gene-knockout
   term:
@@ -2549,7 +2549,7 @@
     vi: loại bỏ gene
   forms:
     en: [gene knockouts]
-  home: F7/12-interfering
+  home: F7/12-interfering/02-a-gene-cut-out
   prerequisites: []
 - id: gene-knockdown
   term:
@@ -2557,7 +2557,7 @@
     vi: giảm biểu hiện gene
   forms:
     en: [gene knockdowns]
-  home: F7/12-interfering
+  home: F7/12-interfering/03-a-gene-turned-down
   prerequisites: []
 - id: rescue-experiment
   term:
@@ -2565,7 +2565,7 @@
     vi: thí nghiệm phục hồi
   forms:
     en: [rescue experiments]
-  home: F7/12-interfering
+  home: F7/12-interfering/04-put-it-back
   prerequisites: [gene-knockout]
 - id: off-target-effect
   term:
@@ -2573,7 +2573,7 @@
     vi: tác động ngoài đích
   forms:
     en: [off-target effects]
-  home: F7/12-interfering
+  home: F7/12-interfering/05-a-cut-in-the-wrong-gene
   prerequisites: []
 - id: secondary-antibody
   term:
