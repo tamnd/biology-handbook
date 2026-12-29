@@ -2232,7 +2232,7 @@
     en: germ theory
   forms:
     en: [germ theories]
-  home: F9/06-cells-and-germs
+  home: F9/06-cells-and-germs/05-koch-hesse-and-a-dish-of-jelly
   prerequisites: []
 - id: traditional-knowledge
   term:
@@ -2297,53 +2297,53 @@
   term:
     en: deep time
     vi: thời gian địa chất
-  home: F9/05-deep-time-and-descent
+  home: F9/05-deep-time-and-descent/02-an-old-earth-in-the-cliffs
   prerequisites: []
 - id: uniformitarianism
   term:
     en: uniformitarianism
     vi: thuyết đồng nhất
-  home: F9/05-deep-time-and-descent
+  home: F9/05-deep-time-and-descent/02-an-old-earth-in-the-cliffs
   prerequisites: [deep-time]
 - id: pangenesis
   term:
     en: pangenesis
     vi: thuyết toàn sinh
-  home: F9/05-deep-time-and-descent
+  home: F9/05-deep-time-and-descent/05-the-gap-that-darwin-left
   prerequisites: [blending-inheritance]
 - id: spontaneous-generation
   term:
     en: spontaneous generation
-  home: F9/06-cells-and-germs
+  home: F9/06-cells-and-germs/01-maggots-broth-and-closed-jars
   prerequisites: []
 - id: miasma-theory
   term:
     en: miasma theory
-  home: F9/06-cells-and-germs
+  home: F9/06-cells-and-germs/04-washed-hands-in-vienna
   prerequisites: []
 - id: accessory-chromosome
   term:
     en: accessory chromosome
   forms:
     en: [accessory chromosomes]
-  home: F9/07-peas-and-chromosomes
+  home: F9/07-peas-and-chromosomes/05-stevens-and-the-small-chromosome
   prerequisites: [chromosome-theory-of-heredity]
 - id: optional-stopping
   term:
     en: stopping at the wished result
-  home: F9/07-peas-and-chromosomes
+  home: F9/07-peas-and-chromosomes/04-the-answers-to-fisher
   prerequisites: []
 - id: tetranucleotide-hypothesis
   term:
     en: tetranucleotide hypothesis
     vi: giả thuyết tetranucleotide
-  home: F9/08-molecules
+  home: F9/08-molecules/02-griffiths-mice-and-averys-tube
   prerequisites: []
 - id: transforming-principle
   term:
     en: transforming principle
     vi: nguyên lí biến nạp
-  home: F9/08-molecules
+  home: F9/08-molecules/02-griffiths-mice-and-averys-tube
   prerequisites: []
 - id: cell-free-system
   term:
@@ -2351,7 +2351,7 @@
     vi: hệ không tế bào
   forms:
     en: [cell-free systems]
-  home: F9/08-molecules
+  home: F9/08-molecules/05-the-first-word-of-the-code
   prerequisites: []
 - id: compulsory-sterilisation
   term:
