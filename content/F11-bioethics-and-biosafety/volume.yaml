@@ -1,0 +1,29 @@
+code: F11
+title: Bioethics and Biosafety
+slug: bioethics-and-biosafety
+description: >-
+  A doctor, a farmer, a mouse and a child who is not yet born all have a stake in what biologists do, and only two of them can speak at the table. This volume teaches how to think such questions through: how an argument is built, what each way of judging sees and misses, how people give or refuse their consent, what we owe to animals and wild places, and how a laboratory keeps people safe. The rules of today are read beside the harm that made them. Accidents, weapons and misuse are told as history, law and debate, with no method. The book gives no verdict of its own on open questions, and no legal or medical advice.
+level: undergraduate
+year: 2
+budget: 320
+prerequisites: [G1]
+math3: []
+physics3: []
+lean_lib: F11
+status: draft
+chapters:
+  - 01-a-hard-case
+  - 02-tools-for-judging
+  - 03-never-again
+  - 04-yes-no-and-not-now
+  - 05-genes-and-privacy
+  - 06-editing-people
+  - 07-the-start-and-the-end-of-life
+  - 08-animals
+  - 09-seeds-herds-and-wild-places
+  - 10-whose-biodiversity
+  - 11-working-safely
+  - 12-a-ban-on-disease-as-a-weapon
+  - 13-research-that-could-be-misused
+  - 14-new-powers
+  - 15-speaking-up

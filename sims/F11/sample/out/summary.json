@@ -1,0 +1,17 @@
+{
+  "chance_few_pairs": "0.477261",
+  "chance_independent_mice_as_precise": "0.648643",
+  "effect": 1,
+  "few_pairs": 5,
+  "four_standard_errors_percent": "1.78886",
+  "independent_mice_as_precise": 12,
+  "largest_distance_percent": "0.884441",
+  "mice_independent": 40,
+  "mice_partners": 16,
+  "pairs_for_the_chance_of_the_plan": 18,
+  "pairs_for_the_same_chance": 7,
+  "r": "0.6",
+  "seed": 20270101,
+  "simulated": true,
+  "studies": 100000
+}

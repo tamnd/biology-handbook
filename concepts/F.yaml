@@ -2987,21 +2987,24 @@
   term:
     en: informed consent
     vi: chấp thuận tham gia nghiên cứu
-  home: F11/04-yes-no-and-not-now
+  home: F11/04-yes-no-and-not-now/01-the-form-that-nobody-understood
   prerequisites: []
 - id: genetic-privacy
   term:
     en: genetic privacy
+    vi: quyền riêng tư di truyền
   home: F11/05-genes-and-privacy
   prerequisites: [informed-consent]
 - id: three-rs
   term:
     en: three Rs
+    vi: nguyên tắc 3R
   home: F11/08-animals
   prerequisites: []
 - id: access-and-benefit-sharing
   term:
     en: access and benefit-sharing
+    vi: tiếp cận nguồn gen và chia sẻ lợi ích
   home: F11/10-whose-biodiversity
   prerequisites: []
 - id: biosafety
@@ -3015,6 +3018,297 @@
     en: dual-use research
   home: F11/13-research-that-could-be-misused
   prerequisites: [biosafety]
+- id: bioethics
+  term:
+    en: bioethics
+    vi: đạo đức sinh học
+  home: F11/01-a-hard-case/01-a-trial-that-split-the-doctors
+  prerequisites: []
+- id: moral-argument
+  term:
+    en: moral argument
+  forms:
+    en: [moral arguments]
+  home: F11/01-a-hard-case/02-what-is-and-what-ought-to-be
+  prerequisites: [bioethics]
+- id: value-judgement
+  term:
+    en: value judgement
+  forms:
+    en: [value judgements]
+  home: F11/01-a-hard-case/02-what-is-and-what-ought-to-be
+  prerequisites: [moral-argument]
+- id: consequentialism
+  term:
+    en: consequentialism
+  home: F11/02-tools-for-judging/02-weighing-the-results
+  prerequisites: [moral-argument]
+- id: duty-based-ethics
+  term:
+    en: duty-based ethics
+  home: F11/02-tools-for-judging/03-duties-that-hold-against-the-sum
+  prerequisites: [moral-argument]
+- id: distributive-justice
+  term:
+    en: distributive justice
+  home: F11/02-tools-for-judging/04-who-gets-the-burden
+  prerequisites: [moral-argument]
+- id: ethics-of-care
+  term:
+    en: ethics of care
+  home: F11/02-tools-for-judging/05-who-is-in-your-care
+  prerequisites: [moral-argument]
+- id: research-ethics-committee
+  term:
+    en: research ethics committee
+    vi: hội đồng đạo đức trong nghiên cứu
+  forms:
+    en: [research ethics committees]
+  home: F11/03-never-again/02-harm-that-left-a-sentence-behind
+  prerequisites: [bioethics]
+- id: declaration-of-helsinki
+  term:
+    en: Declaration of Helsinki
+    vi: Tuyên ngôn Helsinki
+  home: F11/03-never-again/02-harm-that-left-a-sentence-behind
+  prerequisites: [research-ethics-committee]
+- id: belmont-report
+  term:
+    en: Belmont Report
+    vi: Báo cáo Belmont
+  home: F11/03-never-again/03-from-three-principles-to-three-questions
+  prerequisites: [bioethics]
+- id: decision-making-capacity
+  term:
+    en: decision-making capacity
+  home: F11/04-yes-no-and-not-now/05-when-a-child-is-asked
+  prerequisites: [informed-consent]
+- id: assent
+  term:
+    en: assent
+  home: F11/04-yes-no-and-not-now/05-when-a-child-is-asked
+  prerequisites: [informed-consent]
+- id: therapeutic-misconception
+  term:
+    en: therapeutic misconception
+  home: F11/04-yes-no-and-not-now/02-say-it-back-to-me
+  prerequisites: [informed-consent]
+- id: broad-consent
+  term:
+    en: broad consent
+  home: F11/04-yes-no-and-not-now/06-samples-kept-for-years
+  prerequisites: [informed-consent]
+- id: biobank
+  term:
+    en: biobank
+  forms:
+    en: [biobanks]
+  home: F11/04-yes-no-and-not-now/06-samples-kept-for-years
+  prerequisites: [broad-consent]
+- id: re-identification
+  term:
+    en: re-identification
+    vi: tái định danh
+  home: F11/05-genes-and-privacy
+  prerequisites: [genetic-privacy]
+- id: random-match-probability
+  term:
+    en: random match probability
+    vi: xác suất trùng ngẫu nhiên
+  forms:
+    en: [random match probabilities]
+  home: F11/05-genes-and-privacy
+  prerequisites: [re-identification]
+- id: genetic-discrimination
+  term:
+    en: genetic discrimination
+    vi: phân biệt đối xử do di truyền
+  home: F11/05-genes-and-privacy
+  prerequisites: [genetic-privacy]
+- id: somatic-editing
+  term:
+    en: somatic editing
+  home: F11/06-editing-people
+  prerequisites: []
+- id: germline-editing
+  term:
+    en: germline editing
+  forms:
+    en: [heritable editing]
+  home: F11/06-editing-people
+  prerequisites: [somatic-editing]
+- id: moral-status
+  term:
+    en: moral status
+  home: F11/07-the-start-and-the-end-of-life
+  prerequisites: [bioethics]
+- id: brain-death
+  term:
+    en: brain death
+    vi: chết não
+  home: F11/07-the-start-and-the-end-of-life
+  prerequisites: []
+- id: opt-out-system
+  term:
+    en: opt-out system
+  forms:
+    en: [opt-out systems]
+  home: F11/07-the-start-and-the-end-of-life
+  prerequisites: [informed-consent]
+- id: animal-welfare
+  term:
+    en: animal welfare
+    vi: phúc lợi động vật
+  home: F11/08-animals
+  prerequisites: [three-rs]
+- id: harm-benefit-analysis
+  term:
+    en: harm-benefit analysis
+    vi: phân tích hại và lợi
+  forms:
+    en: [harm-benefit analyses]
+  home: F11/08-animals
+  prerequisites: [three-rs]
+- id: humane-endpoint
+  term:
+    en: humane endpoint
+    vi: điểm dừng nhân đạo
+  forms:
+    en: [humane endpoints]
+  home: F11/08-animals
+  prerequisites: [three-rs]
+- id: genetically-modified-crop
+  term:
+    en: genetically modified crop
+    vi: cây trồng biến đổi gene
+  forms:
+    en: [genetically modified crops]
+  home: F11/09-seeds-herds-and-wild-places
+  prerequisites: []
+- id: precautionary-principle
+  term:
+    en: precautionary principle
+    vi: nguyên tắc phòng ngừa
+  home: F11/09-seeds-herds-and-wild-places
+  prerequisites: [bioethics]
+- id: gene-drive
+  term:
+    en: gene drive
+    vi: phát tán gene
+  forms:
+    en: [gene drives]
+  home: F11/09-seeds-herds-and-wild-places
+  prerequisites: []
+- id: free-prior-and-informed-consent
+  term:
+    en: free, prior and informed consent
+    vi: "đồng thuận tự nguyện, trước và được thông tin đầy đủ"
+  home: F11/09-seeds-herds-and-wild-places
+  prerequisites: [informed-consent]
+- id: nagoya-protocol
+  term:
+    en: Nagoya Protocol
+    vi: Nghị định thư Nagoya
+  home: F11/10-whose-biodiversity
+  prerequisites: [access-and-benefit-sharing]
+- id: biopiracy
+  term:
+    en: biopiracy
+  home: F11/10-whose-biodiversity
+  prerequisites: [access-and-benefit-sharing]
+- id: digital-sequence-information
+  term:
+    en: digital sequence information
+  home: F11/10-whose-biodiversity
+  prerequisites: [access-and-benefit-sharing]
+- id: care-principles
+  term:
+    en: CARE principles
+  home: F11/10-whose-biodiversity
+  prerequisites: [access-and-benefit-sharing]
+- id: hierarchy-of-controls
+  term:
+    en: hierarchy of controls
+  home: F11/11-working-safely
+  prerequisites: [biosafety]
+- id: laboratory-acquired-infection
+  term:
+    en: laboratory-acquired infection
+  forms:
+    en: [laboratory-acquired infections]
+  home: F11/11-working-safely
+  prerequisites: [biosafety]
+- id: biological-containment
+  term:
+    en: biological containment
+  home: F11/11-working-safely
+  prerequisites: [biosafety]
+- id: near-miss
+  term:
+    en: near miss
+  forms:
+    en: [near misses]
+  home: F11/11-working-safely
+  prerequisites: [biosafety]
+- id: biosecurity
+  term:
+    en: biosecurity
+    vi: an ninh sinh học
+  home: F11/12-a-ban-on-disease-as-a-weapon
+  prerequisites: [biosafety]
+- id: biological-weapons-convention
+  term:
+    en: Biological Weapons Convention
+    vi: Công ước Vũ khí sinh học
+  home: F11/12-a-ban-on-disease-as-a-weapon
+  prerequisites: [biosecurity]
+- id: treaty-verification
+  term:
+    en: verification of a treaty
+    vi: việc kiểm chứng một điều ước
+  home: F11/12-a-ban-on-disease-as-a-weapon
+  prerequisites: [biological-weapons-convention]
+- id: gain-of-function-research
+  term:
+    en: gain-of-function research
+  home: F11/13-research-that-could-be-misused
+  prerequisites: [dual-use-research]
+- id: information-hazard
+  term:
+    en: information hazard
+  forms:
+    en: [information hazards]
+  home: F11/13-research-that-could-be-misused
+  prerequisites: [dual-use-research]
+- id: research-moratorium
+  term:
+    en: research moratorium
+  forms:
+    en: [research moratoria]
+  home: F11/13-research-that-could-be-misused
+  prerequisites: [dual-use-research]
+- id: mirror-life
+  term:
+    en: mirror life
+  home: F11/14-new-powers
+  prerequisites: [biosecurity]
+- id: synthesis-screening
+  term:
+    en: screening of DNA orders
+  home: F11/14-new-powers
+  prerequisites: [biosecurity]
+- id: conflict-of-interest
+  term:
+    en: conflict of interest
+  forms:
+    en: [conflicts of interest]
+  home: F11/15-speaking-up
+  prerequisites: [bioethics]
+- id: public-engagement
+  term:
+    en: public engagement
+  home: F11/15-speaking-up
+  prerequisites: [bioethics]
 
 # F12 Everyday Biology
 - id: health-claim

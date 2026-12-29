@@ -1,0 +1,6 @@
+# simulated: go run ./F11/sample -mice 40 -r 0.6 -effect 1 -studies 100000 -seed 20270101 -out F11/sample/out
+mice_in_each_group,chance_independent,chance_partners,r
+4,0.223188,0.343466,0.6
+8,0.461239,0.773764,0.6
+16,0.781398,0.986479,0.6
+32,0.975999,0.999984,0.6

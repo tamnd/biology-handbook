@@ -1,0 +1,19 @@
+100,000 invented people. 1 of 100 are affected.
+The test finds 90 of 100 affected people, and it clears 95 of 100 of the others.
+
+                                         expected     in one run
+affected, positive (true positive)            900            883
+not affected, positive (false positive)      4,950          4,908
+affected, negative (missed)                   100            114
+not affected, negative (correct)           94,050         94,095
+
+Of all positive results, this share is true: 2/13, about 15.4 of 100.
+In the run it is 883 of 5,791, or 15.2 of 100.
+
+The same test in other groups of people:
+
+    affected, of 100    true, of 100 positive results
+                 0.1                              1.8
+                   1                             15.4
+                  10                             66.7
+                  50                             94.7

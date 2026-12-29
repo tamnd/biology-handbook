@@ -1,0 +1,8 @@
+# simulated: go run ./F11/sample -mice 40 -r 0.6 -effect 1 -studies 100000 -seed 20270101 -out F11/sample/out
+plan,r,variance_formula,variance_drawn,mice_needed_in_each_group
+independent,0,0.05,0.050078,40
+partners,0,0.05,0.0502233,40
+partners,0.2,0.04,0.0401925,32
+partners,0.4,0.03,0.0299155,24
+partners,0.6,0.02,0.0199124,16
+partners,0.8,0.01,0.00991156,8

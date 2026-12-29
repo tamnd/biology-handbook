@@ -1,0 +1,17 @@
+{
+  "fair_share": "0.3",
+  "four_standard_errors": "0.00579655",
+  "late_minutes": 60,
+  "people": 10,
+  "people_far_from_the_fair_share": {
+    "committee": 10,
+    "lot": 0,
+    "lot, other order": 0,
+    "queue": 10
+  },
+  "places": 3,
+  "rounds": 100000,
+  "seed": 20270101,
+  "simulated": true,
+  "weight_of_group_a": 3
+}

@@ -1,0 +1,6 @@
+# simulated: go run ./F11/screen -people 100000 -affected 1 -sensitivity 90 -specificity 95 -second=false -seed 20270101 -out F11/screen/out
+result,expected,in_one_run
+"affected, positive (true positive)",900,883
+"not affected, positive (false positive)",4950,4908
+"affected, negative (missed)",100,114
+"not affected, negative (correct)",94050,94095

@@ -1,0 +1,28 @@
+All people here are invented. Each marker has two forms, and form A has the share 1/2.
+At one marker two unrelated people agree with chance 3/8, and two full siblings with chance 19/32.
+
+Exact, for independent markers, and for a crowd of 1,000,000 unrelated people:
+
+ markers     unrelated agree  pairs expected in the crowd    siblings agree
+       1               0.375              187,499,812,500             0.594
+       5             0.00742                3,707,882,034            0.0738
+      10         5.5 x 10^-5                   27,496,806           0.00545
+      20         3.0 x 10^-9                        1,512       3.0 x 10^-5
+      30        1.7 x 10^-13                       0.0832       1.6 x 10^-7
+
+Relatives change the answer. At 30 markers two full siblings agree 970,891 times as often as two unrelated people.
+
+By chance, with 200,000 new pairs in each row:
+
+          unrelated pairs that agree    sibling pairs that agree
+ markers     drawn expected   errors     drawn expected   errors
+       1     74829    75000     -0.8    118761   118750     +0.1
+       2     28019    28125     -0.7     70959    70508     +2.1
+       3     10428    10547     -1.2     42338    41864     +2.6
+       4      3847     3955     -1.7     25144    24857     +1.9
+       5      1442     1483     -1.1     14867    14759     +0.9
+       6       533      556     -1.0      8687     8763     -0.8
+       7       181      209     -1.9      5215     5203     +0.2
+       8        74       78     -0.5      3056     3089     -0.6
+
+"errors" is the distance from the expected number in standard errors. All counts are within four standard errors of the exact value.

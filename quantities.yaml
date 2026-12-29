@@ -801,6 +801,24 @@
   unit: 1
   home: L2
 
+# F11, Chapter 8, Animals
+
+- symbol: 'n'
+  name: number of animals, or of pairs, in each group
+  dim: 1
+  unit: 1
+  home: F11/08-animals
+- symbol: m
+  name: number of pairs that reach the same precision
+  dim: 1
+  unit: 1
+  home: F11/08-animals
+- symbol: r
+  name: correlation between partners from one litter
+  dim: 1
+  unit: 1
+  home: F11/08-animals
+
 # G1, Chapter 9, Three genes at once
 
 - symbol: r
@@ -1400,16 +1418,6 @@
   dim: N L^-3 T^-1
   unit: mol/(m^3 s)
   home: A1/06-flatworms-and-other-small-lives
-- symbol: 'x'
-  name: place of a tone in the cochlea as a part of its length
-  dim: 1
-  unit: 1
-  home: A2/07-senses-in-outline
-- symbol: 'F'
-  name: number of hertz of a tone
-  dim: 1
-  unit: 1
-  home: A2/07-senses-in-outline
 
 # P1, Chapter 1, A plant is made from air
 
@@ -1460,6 +1468,16 @@
   dim: 1
   unit: 1
   home: P1/02-walls-plastids-and-a-large-vacuole
+- symbol: 'x'
+  name: place of a tone in the cochlea as a part of its length
+  dim: 1
+  unit: 1
+  home: A2/07-senses-in-outline
+- symbol: 'F'
+  name: number of hertz of a tone
+  dim: 1
+  unit: 1
+  home: A2/07-senses-in-outline
 
 # F5, Chapter 2, Discrete steps
 

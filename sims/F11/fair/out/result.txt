@@ -1,0 +1,30 @@
+10 invented people and 3 places. With a lot each person has the chance 3/10 = 0.3000.
+Person 1 lives 10 minutes away, person 2 lives 20 minutes away, and so on.
+For the committee a person of group A has weight 3, and a person of group B has weight 1.
+
+The share of 100,000 rounds in which each person gets a place:
+
+person  group       lot  lot, other order     queue  committee
+     1      A    0.3004            0.2990    0.9278     0.4360
+     2      B    0.3012            0.3019    0.7937     0.1665
+     3      A    0.2989            0.2991    0.6022     0.4340
+     4      B    0.2963            0.3005    0.3906     0.1645
+     5      A    0.3006            0.3025    0.1995     0.4368
+     6      B    0.3009            0.2981    0.0721     0.1644
+     7      A    0.3009            0.3000    0.0131     0.4333
+     8      B    0.3027            0.2999    0.0010     0.1634
+     9      A    0.2980            0.3015    0.0000     0.4350
+    10      B    0.3001            0.2976    0.0000     0.1662
+
+Four standard errors are 0.0058. How many of the 10 people are farther than this from 3/10?
+  lot:              0
+  lot, other order: 0
+  queue:            10
+  committee:        10
+
+With no chance at all: all groups of 2 among 5 people.
+
+  12  13  14  15  23  24  25  34  35  45
+
+There are 10 groups, and each person stands in 4 of them. This is the share 2/5.
+In the same way, 10 people have 120 groups of 3, and each person stands in 36 of them: 3/10.
