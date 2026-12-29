@@ -1,0 +1,7 @@
+title: Small RNAs
+budget: 29
+concepts: [rna-interference, small-interfering-rna, dicer, argonaute, microrna, microrna-seed]
+figures: [g2-12-opening-plate, g2-12-chapter-map, g2-12-three-injections, g2-12-dicer-strip, g2-12-cut-in-the-middle, g2-12-argonaute, g2-12-worm-stages, g2-12-lin-4-hairpin, g2-12-seed-map, g2-12-plant-recovers, g2-12-summary]
+sims: []
+data: [lin-4-and-lin-14, argonaute-with-guide]
+sources: [napoli1990, vanderkrol1990, hamilton1999, guo1995, fire2006lecture, fire1998, firepatent2003, zamore2000, bernstein2001, macrae2006, elbashir2001a, elbashir2001b, liu2004, schirle2014, schwarz2003, hutvagner2002, tang2003, nobel2024background, ambros1984, ruvkun1989, wightman1993, lee1993, kozomara2019, reinhart2000, pasquinelli2000, bartel2018, grishok2001, bartel2009, lewis2005, ensembl2024, ha1996, baek2008, clop2006, ratcliff1997, gonsalves1998, tabara1999, brennecke2007, drinnenberg2009, rhoades2002, mallory2004, zhang2012mir168, dickinson2013, adams2018, alberts2023]

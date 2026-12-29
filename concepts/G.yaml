@@ -1225,35 +1225,35 @@
     en: silent mutation
   forms:
     en: [silent mutations]
-  home: G2/09-mutation-in-molecules
+  home: G2/09-mutation-in-molecules/02-silent-missense-nonsense
   prerequisites: [codon]
 - id: missense-mutation
   term:
     en: missense mutation
   forms:
     en: [missense mutations]
-  home: G2/09-mutation-in-molecules
+  home: G2/09-mutation-in-molecules/02-silent-missense-nonsense
   prerequisites: [codon]
 - id: nonsense-mutation
   term:
     en: nonsense mutation
   forms:
     en: [nonsense mutations]
-  home: G2/09-mutation-in-molecules
+  home: G2/09-mutation-in-molecules/02-silent-missense-nonsense
   prerequisites: [stop-codon]
 - id: frameshift-mutation
   term:
     en: frameshift mutation
   forms:
     en: [frameshift mutations]
-  home: G2/09-mutation-in-molecules
+  home: G2/09-mutation-in-molecules/03-lost-and-added-letters
   prerequisites: [codon]
 - id: splice-site-mutation
   term:
     en: splice site mutation
   forms:
     en: [splice site mutations]
-  home: G2/09-mutation-in-molecules
+  home: G2/09-mutation-in-molecules/04-mutations-that-break-a-splice
   prerequisites: [rna-splicing]
 - id: operon
   term:
@@ -1261,7 +1261,7 @@
     vi: operon
   forms:
     en: [operons]
-  home: G2/10-gene-control-in-bacteria
+  home: G2/10-gene-control-in-bacteria/02-mutants-that-never-stop
   prerequisites: [promoter]
 - id: transcriptional-repressor
   term:
@@ -1269,7 +1269,7 @@
     vi: protein ức chế
   forms:
     en: [repressors]
-  home: G2/10-gene-control-in-bacteria
+  home: G2/10-gene-control-in-bacteria/02-mutants-that-never-stop
   prerequisites: [promoter]
 - id: operator-site
   term:
@@ -1277,7 +1277,7 @@
     vi: operator
   forms:
     en: [operators]
-  home: G2/10-gene-control-in-bacteria
+  home: G2/10-gene-control-in-bacteria/03-two-copies-tell-what-can-travel
   prerequisites: [transcriptional-repressor]
 - id: inducer
   term:
@@ -1285,7 +1285,7 @@
     vi: chất cảm ứng
   forms:
     en: [inducers]
-  home: G2/10-gene-control-in-bacteria
+  home: G2/10-gene-control-in-bacteria/02-mutants-that-never-stop
   prerequisites: [transcriptional-repressor]
 - id: partial-diploid
   term:
@@ -1293,25 +1293,25 @@
     vi: thể lưỡng bội từng phần
   forms:
     en: [partial diploids]
-  home: G2/10-gene-control-in-bacteria
+  home: G2/10-gene-control-in-bacteria/03-two-copies-tell-what-can-travel
   prerequisites: [operon]
 - id: catabolite-repression
   term:
     en: catabolite repression
     vi: ức chế dị hoá
-  home: G2/10-gene-control-in-bacteria
+  home: G2/10-gene-control-in-bacteria/04-glucose-has-the-first-word
   prerequisites: [operon]
 - id: lysogeny
   term:
     en: lysogeny
     vi: trạng thái tiềm tan
-  home: G2/10-gene-control-in-bacteria
+  home: G2/10-gene-control-in-bacteria/06-a-virus-with-two-lives
   prerequisites: [bacteriophage]
 - id: nuclear-transfer
   term:
     en: nuclear transfer
     vi: chuyển nhân
-  home: G2/11-gene-control-in-eukaryotes
+  home: G2/11-gene-control-in-eukaryotes/01-a-frog-from-the-nucleus-of-a-gut-cell
   prerequisites: []
 - id: transcription-factor
   term:
@@ -1319,13 +1319,13 @@
     vi: yếu tố phiên mã
   forms:
     en: [transcription factors]
-  home: G2/11-gene-control-in-eukaryotes
+  home: G2/11-gene-control-in-eukaryotes/03-proteins-that-read-the-grooves
   prerequisites: [promoter]
 - id: open-chromatin
   term:
     en: open chromatin
     vi: chromatin mở
-  home: G2/11-gene-control-in-eukaryotes
+  home: G2/11-gene-control-in-eukaryotes/05-packed-dna-and-open-dna
   prerequisites: [chromatin]
 - id: locus-control-region
   term:
@@ -1333,13 +1333,13 @@
     vi: vùng kiểm soát locus
   forms:
     en: [locus control regions]
-  home: G2/11-gene-control-in-eukaryotes
+  home: G2/11-gene-control-in-eukaryotes/06-one-gene-on-in-one-tissue
   prerequisites: [open-chromatin]
 - id: rna-interference
   term:
     en: RNA interference
     vi: can thiệp RNA
-  home: G2/12-small-rnas
+  home: G2/12-small-rnas/02-two-strands-better-than-one
   prerequisites: [messenger-rna]
 - id: small-interfering-rna
   term:
@@ -1347,7 +1347,7 @@
     vi: RNA can thiệp nhỏ
   forms:
     en: [small interfering RNAs]
-  home: G2/12-small-rnas
+  home: G2/12-small-rnas/03-cut-into-pieces-of-twenty-two
   prerequisites: [rna-interference]
 - id: microrna
   term:
@@ -1355,25 +1355,25 @@
     vi: microRNA
   forms:
     en: [microRNAs]
-  home: G2/12-small-rnas
+  home: G2/12-small-rnas/04-a-tiny-gene-in-a-worm
   prerequisites: [messenger-rna]
 - id: dicer
   term:
     en: Dicer
     vi: Dicer
-  home: G2/12-small-rnas
+  home: G2/12-small-rnas/03-cut-into-pieces-of-twenty-two
   prerequisites: [rna-interference]
 - id: argonaute
   term:
     en: Argonaute
     vi: Argonaute
-  home: G2/12-small-rnas
+  home: G2/12-small-rnas/03-cut-into-pieces-of-twenty-two
   prerequisites: [small-interfering-rna]
 - id: microrna-seed
   term:
     en: seed of a microRNA
     vi: vùng hạt giống của microRNA
-  home: G2/12-small-rnas
+  home: G2/12-small-rnas/05-how-a-microrna-finds-its-message
   prerequisites: [microrna]
 - id: restriction-enzyme
   term:
