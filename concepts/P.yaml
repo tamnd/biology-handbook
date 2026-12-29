@@ -148,7 +148,7 @@
     vi: lông hút
   forms:
     en: [root hairs]
-  home: P1/05-roots-search-and-hold
+  home: P1/05-roots-search-and-hold/03-root-hairs-in-still-water
   prerequisites: []
 - id: casparian-strip
   term:
@@ -156,25 +156,25 @@
     vi: đai Caspari
   forms:
     en: [Casparian strips]
-  home: P1/05-roots-search-and-hold
+  home: P1/05-roots-search-and-hold/04-across-the-root
   prerequisites: []
 - id: aerenchyma
   term:
     en: aerenchyma
     vi: mô khí
-  home: P1/05-roots-search-and-hold
+  home: P1/05-roots-search-and-hold/05-roots-in-a-flooded-field
   prerequisites: []
 - id: vascular-cambium
   term:
     en: vascular cambium
     vi: tầng sinh mạch
-  home: P1/06-stems-carry-and-lift
+  home: P1/06-stems-carry-and-lift/04-cambium-the-thin-ring
   prerequisites: [meristem]
 - id: secondary-growth
   term:
     en: secondary growth
     vi: sinh trưởng thứ cấp
-  home: P1/06-stems-carry-and-lift
+  home: P1/06-stems-carry-and-lift/04-cambium-the-thin-ring
   prerequisites: [vascular-cambium]
 - id: growth-ring
   term:
@@ -182,30 +182,30 @@
     vi: vòng gỗ
   forms:
     en: [growth rings]
-  home: P1/06-stems-carry-and-lift
+  home: P1/06-stems-carry-and-lift/05-a-diary-in-wood
   prerequisites: [vascular-cambium]
 - id: sapwood
   term:
     en: sapwood
     vi: gỗ dác
-  home: P1/06-stems-carry-and-lift
+  home: P1/06-stems-carry-and-lift/05-a-diary-in-wood
   prerequisites: [vascular-cambium]
 - id: heartwood
   term:
     en: heartwood
     vi: gỗ lõi
-  home: P1/06-stems-carry-and-lift
+  home: P1/06-stems-carry-and-lift/05-a-diary-in-wood
   prerequisites: [sapwood]
 - id: cork-cambium
   term:
     en: cork cambium
     vi: tầng sinh bần
-  home: P1/06-stems-carry-and-lift
+  home: P1/06-stems-carry-and-lift/06-bark-and-its-wounds
   prerequisites: [vascular-cambium]
 - id: mesophyll
   term:
     en: mesophyll
-  home: P1/07-leaves-catch-light-and-trade-gases
+  home: P1/07-leaves-catch-light-and-trade-gases/01-a-leaf-held-to-the-light
   prerequisites: []
 - id: guard-cell
   term:
@@ -213,7 +213,7 @@
     vi: tế bào khí khổng
   forms:
     en: [guard cells]
-  home: P1/07-leaves-catch-light-and-trade-gases
+  home: P1/07-leaves-catch-light-and-trade-gases/03-two-cells-that-open-a-gate
   prerequisites: [turgor-pressure]
 - id: respiration-rate
   term:
@@ -221,7 +221,7 @@
     vi: cường độ hô hấp
   forms:
     en: [respiration rates]
-  home: P1/08-plants-respire-day-and-night
+  home: P1/08-plants-respire-day-and-night/01-breath-of-a-cut-potato
   prerequisites: [mitochondrion]
 - id: light-compensation-point
   term:
@@ -229,7 +229,7 @@
     vi: điểm bù ánh sáng
   forms:
     en: [light compensation points]
-  home: P1/08-plants-respire-day-and-night
+  home: P1/08-plants-respire-day-and-night/04-where-gain-equals-loss
   prerequisites: [respiration-rate]
 - id: thermogenic-flower
   term:
@@ -237,7 +237,7 @@
     vi: hoa sinh nhiệt
   forms:
     en: [thermogenic flowers]
-  home: P1/08-plants-respire-day-and-night
+  home: P1/08-plants-respire-day-and-night/06-a-lotus-that-heats-itself
   prerequisites: [respiration-rate]
 - id: essential-element
   term:
