@@ -325,7 +325,7 @@
   term:
     en: phototropism
     vi: hướng sáng
-  home: P1/13-plants-sense-and-move
+  home: P1/13-plants-sense-and-move/01-a-bean-turns-to-the-window
   prerequisites: []
 - id: auxin
   term:
@@ -333,13 +333,13 @@
     vi: auxin
   forms:
     en: [auxins]
-  home: P1/13-plants-sense-and-move
+  home: P1/13-plants-sense-and-move/03-auxin-the-substance-that-moves
   prerequisites: [phototropism]
 - id: gravitropism
   term:
     en: gravitropism
     vi: hướng trọng lực
-  home: P1/13-plants-sense-and-move
+  home: P1/13-plants-sense-and-move/05-gravity-down-and-up
   prerequisites: [auxin]
 - id: statolith
   term:
@@ -347,13 +347,13 @@
     vi: sỏi thăng bằng
   forms:
     en: [statoliths]
-  home: P1/13-plants-sense-and-move
+  home: P1/13-plants-sense-and-move/05-gravity-down-and-up
   prerequisites: [gravitropism]
 - id: thigmotropism
   term:
     en: thigmotropism
     vi: hướng tiếp xúc
-  home: P1/13-plants-sense-and-move
+  home: P1/13-plants-sense-and-move/06-twiners-and-tendrils
   prerequisites: [phototropism]
 - id: pulvinus
   term:
@@ -361,7 +361,7 @@
     vi: thể gối
   forms:
     en: [pulvini]
-  home: P1/13-plants-sense-and-move
+  home: P1/13-plants-sense-and-move/07-the-leaf-that-folds
   prerequisites: [turgor-pressure]
 - id: mycorrhiza
   term:
@@ -369,7 +369,7 @@
     vi: rễ nấm
   forms:
     en: [mycorrhizas]
-  home: P1/14-plants-fight-and-pair-up
+  home: P1/14-plants-fight-and-pair-up/05-a-fungus-in-the-root
   prerequisites: []
 - id: root-nodule
   term:
@@ -377,7 +377,7 @@
     vi: nốt sần rễ
   forms:
     en: [root nodules]
-  home: P1/14-plants-fight-and-pair-up
+  home: P1/14-plants-fight-and-pair-up/04-lumps-on-the-bean-root
   prerequisites: []
 - id: specialised-metabolite
   term:
@@ -385,7 +385,7 @@
     vi: chất chuyển hoá chuyên biệt
   forms:
     en: [specialised metabolites]
-  home: P1/14-plants-fight-and-pair-up
+  home: P1/14-plants-fight-and-pair-up/02-bitter-sharp-and-hard
   prerequisites: []
 - id: staple-crop
   term:
@@ -393,7 +393,7 @@
     vi: cây lương thực chính
   forms:
     en: [staple crops]
-  home: P1/15-plants-feed-and-clothe-people
+  home: P1/15-plants-feed-and-clothe-people/01-a-few-grasses-on-most-plates
   prerequisites: []
 - id: bast-fibre
   term:
@@ -401,7 +401,7 @@
     vi: sợi vỏ thân
   forms:
     en: [bast fibres]
-  home: P1/15-plants-feed-and-clothe-people
+  home: P1/15-plants-feed-and-clothe-people/04-a-thread-from-a-seed-coat
   prerequisites: []
 - id: monoculture
   term:
@@ -409,7 +409,7 @@
     vi: độc canh
   forms:
     en: [monocultures]
-  home: P1/15-plants-feed-and-clothe-people
+  home: P1/15-plants-feed-and-clothe-people/06-when-every-plant-is-the-same
   prerequisites: []
 - id: plant-cuticle
   term:
@@ -417,13 +417,13 @@
     vi: lớp cutin
   forms:
     en: [cuticles]
-  home: P1/16-how-plants-came-to-be-so-many
+  home: P1/16-how-plants-came-to-be-so-many/02-a-skin-of-wax-on-land
   prerequisites: []
 - id: convergent-evolution
   term:
     en: convergent evolution
     vi: tiến hoá hội tụ
-  home: P1/16-how-plants-came-to-be-so-many
+  home: P1/16-how-plants-came-to-be-so-many/01-a-cactus-that-is-a-spurge
   prerequisites: []
 
 # P2 Plant Physiology
