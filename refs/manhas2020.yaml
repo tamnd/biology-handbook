@@ -1,0 +1,12 @@
+key: manhas2020
+type: article
+authors: [Neeraj Manhas, Quynh V. Duong, Pilhwa Lee, Joshua D. Richardson, John D. Robertson, Michael A. Moxley, Jason N. Bazil]
+title: 'Computationally modeling mammalian succinate dehydrogenase kinetics identifies the origins and primary determinants of ROS production'
+journal: 'Journal of Biological Chemistry'
+volume: 295
+number: 45
+year: 2020
+pages: '15262-15279'
+doi: 10.1074/jbc.ra120.014483
+open: true
+note: 'A model of the kinetics of succinate dehydrogenase from heart, fitted to data of several laboratories. Table 2 has the dissociation constants: 355 micromol/L for succinate and 14.8 micromol/L for malonate.'

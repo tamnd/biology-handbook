@@ -1,0 +1,9 @@
+key: uniprotcasa1
+type: database
+authors: [UniProt Consortium]
+title: P02662, CASA1_BOVIN, alpha-S1-casein
+publisher: UniProt
+year: 2026
+url: https://www.uniprot.org/uniprotkb/P02662/entry
+open: true
+note: 'The sequence of alpha-S1-casein of cow milk: 199 amino acids in the finished chain, with phosphate on several serines.'

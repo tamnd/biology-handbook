@@ -56,6 +56,11 @@ The first pull request of each one adds a row here.
 | [`P1/massbalance`](P1/massbalance/README.md) | P1, 1 | whole molecules in and out of a growing bean, hour by hour, with respiration and with no chance | 44 g of carbon dioxide and 18 g of water give 30 g of sugar units and 32 g of oxygen; the account of each day closes to 0 ng |
 | [`P1/vogel`](P1/vogel/README.md) | P1, 4 | seeds at a fixed angle and at the square root of their number, after Vogel | with the golden angle the numbers of nearest neighbours differ by Fibonacci numbers up to 5,000 seeds; p/q of a turn gives q straight rows |
 | [`P1/roothair`](P1/roothair/README.md) | P1, 5 | diffusion through flat soil and through rings around a root, with root hairs as a sink | ten times the distance takes one hundred times as long; a bare root agrees with the exact solution, and the rule for the hairs with a simulation of one hair |
+| [`M1/titrate`](M1/titrate/README.md) | M1, 2 | the charge of each group of a peptide against pH, with no chance | glycine with the pKa values 2.34 and 9.60 has its isoelectric point at 5.97; the sum over all 64 states of a peptide |
+| [`M1/helix`](M1/helix/README.md) | M1, 4 | the atoms of one residue, turned and moved again and again, with no chance | 3.6 residues of 1.5 Å give a pitch of 5.4 Å; bonds and hydrogen bonds as in a helix of myoglobin |
+| [`M1/bind`](M1/bind/README.md) | M1, 8 | the exact quadratic equation of binding, with no chance | with little protein the curve is a hyperbola with its half point at Kd; one root between zero and the smaller total |
+| [`M1/mwc`](M1/mwc/README.md) | M1, 9 | the two-state model of Monod, Wyman and Changeux, with no chance | a hyperbola when the tense state is absent; the Hill slope is never above the number of sites |
+| [`M1/mm`](M1/mm/README.md) | M1, 11 | enzyme, substrate, complex and product in time (`lib/ode`), with no chance | total enzyme, and substrate with complex and product, stay the same to 1e-11; the exact course of the law with little enzyme |
 
 ## Shared packages
 

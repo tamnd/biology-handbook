@@ -1,0 +1,12 @@
+key: hanson2007
+type: article
+authors: [Jeffrey A. Hanson, Karl Duderstadt, Lucas P. Watkins, Sucharita Bhattacharyya, Jason Brokaw, Jhih-Wei Chu, Haw Yang]
+title: 'Illuminating the mechanistic roles of enzyme conformational dynamics'
+journal: Proceedings of the National Academy of Sciences
+volume: 104
+number: 46
+year: 2007
+pages: '18055-18060'
+doi: 10.1073/pnas.0708600104
+open: true
+note: Single molecules of adenylate kinase with two dyes. The paper gives the rates of opening and closing of the lid with and without substrate, the number of molecules, and the test of the labelled enzyme.

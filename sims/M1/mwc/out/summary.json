@@ -1,0 +1,19 @@
+{
+  "bound_at_100_mmhg": 0.9618,
+  "bound_at_20_mmhg": 0.3009,
+  "bound_at_40_mmhg": 0.736,
+  "calculated": true,
+  "given_from_100_to_20": 0.6609,
+  "given_from_100_to_40": 0.2257,
+  "half_full_at_mmhg": 27.577,
+  "hill_slope_at_half": 2.7289,
+  "kr_mmhg": 1.6,
+  "kt_mmhg": 128.8,
+  "l": 70000,
+  "largest_hill_slope": 2.7692,
+  "largest_hill_slope_at_mmhg": 33.4617,
+  "one_state_given_from_100_to_20": 0.3635,
+  "share_relaxed_at_100_mmhg": 0.9589,
+  "share_relaxed_at_20_mmhg": 0.2103,
+  "sites": 4
+}

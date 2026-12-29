@@ -1,0 +1,15 @@
+{
+  "free_substrate_at_the_end": 0.0059,
+  "free_substrate_then": 98.8635,
+  "km": 20,
+  "largest_drift_of_the_totals": 1.3877787807814457e-14,
+  "made_up_numbers": true,
+  "much_enzyme": 20,
+  "product_at_the_end": 99.9938,
+  "rate_of_the_law_at_the_start": 4.1667,
+  "rate_when_the_complex_has_formed": 4.1587,
+  "seconds": 60,
+  "seconds_to_half_of_the_product": 12.8103,
+  "simulated": true,
+  "vmax": 5
+}

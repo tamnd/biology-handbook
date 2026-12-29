@@ -1,0 +1,9 @@
+key: swissprot2026
+type: database
+authors: [UniProt Consortium]
+title: UniProtKB/Swiss-Prot protein knowledgebase release 2026_04 statistics
+publisher: SIB Swiss Institute of Bioinformatics
+year: 2026
+url: https://web.expasy.org/docs/relnotes/relstat.html
+open: true
+note: The share of each amino acid in 576,073 checked protein entries, release of 4 November 2026.

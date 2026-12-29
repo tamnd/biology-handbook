@@ -1,0 +1,5 @@
+# calculated: go run ./M1/mwc -n 4 -l 70000 -kr 1.6 -kt 128.8 -out M1/mwc/out
+protein,at_lung,at_resting_tissue,at_working_muscle,given_at_rest,given_at_work
+two states,0.961758,0.736022,0.300898,0.225736,0.660859
+one state with the same half point,0.78384,0.591917,0.420371,0.191923,0.363469
+relaxed state only,0.984252,0.961538,0.925926,0.0227135,0.058326

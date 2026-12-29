@@ -1,12 +1,12 @@
 key: mandel2010
 type: article
-authors: ['Abigail L. Mandel', 'Catherine Peyrot des Gachons', 'Kimberly L. Plank', 'Suzanne Alarcon', 'Paul A. S. Breslin']
-title: 'Individual Differences in AMY1 Gene Copy Number, Salivary α-Amylase Levels, and the Perception of Oral Starch'
-journal: 'PLOS ONE'
+authors: [Abigail L. Mandel, Catherine Peyrot des Gachons, Kimberly L. Plank, Suzanne Alarcon, Paul A. S. Breslin]
+title: 'Individual differences in AMY1 gene copy number, salivary alpha-amylase levels, and the perception of oral starch'
+journal: 'PLoS ONE'
 volume: 5
 number: 10
 year: 2010
 pages: 'e13352'
 doi: 10.1371/journal.pone.0013352
 open: true
-note: 'Saliva thins a thick starch solution within seconds, faster in people with more of the starch cutter in their saliva. The abstract was read.'
+note: 'Measures how fast the saliva of different people makes a starch paste thin, with water and with xanthan gum as controls.'

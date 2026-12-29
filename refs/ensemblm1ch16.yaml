@@ -1,0 +1,9 @@
+key: ensemblm1ch16
+type: database
+authors: [Ensembl]
+title: 'Ensembl release 116, human genome GRCh38: the globin genes'
+publisher: EMBL-EBI
+url: https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000244734
+year: 2026
+open: true
+note: 'Places of the genes HBE1, HBG2, HBG1, HBD, HBB, HBZ, HBM, HBA2, HBA1 and HBQ1 and of the pseudogenes HBBP1, HBZP1 and HBAP1, canonical transcripts, read from the web service on 2026-12-29.'

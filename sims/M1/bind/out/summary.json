@@ -1,0 +1,11 @@
+{
+  "bound_share_at_ligand_kd_protein_0.01": 0.4988,
+  "bound_share_at_ligand_kd_protein_1": 0.382,
+  "bound_share_at_ligand_kd_protein_10": 0.0901,
+  "calculated": true,
+  "kd": 1,
+  "ligand_at_half_protein_0.01": 1.005,
+  "ligand_at_half_protein_1": 1.5,
+  "ligand_at_half_protein_10": 6,
+  "made_up_numbers": true
+}

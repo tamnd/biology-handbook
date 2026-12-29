@@ -1,0 +1,42 @@
+{
+  "calculated": true,
+  "glycine_charge_at_ph_7.4": -0.0063,
+  "glycine_isoelectric_point": 5.97,
+  "peptide": "DRVYIHPF",
+  "peptide_charge_at_ph_12": -2.0086,
+  "peptide_charge_at_ph_2": 2.9581,
+  "peptide_charge_at_ph_7.4": -0.0827,
+  "peptide_groups": [
+    {
+      "base": true,
+      "group": "amino end",
+      "pka": 8
+    },
+    {
+      "base": false,
+      "group": "aspartate",
+      "pka": 3.67
+    },
+    {
+      "base": true,
+      "group": "arginine",
+      "pka": 13.8
+    },
+    {
+      "base": false,
+      "group": "tyrosine",
+      "pka": 9.84
+    },
+    {
+      "base": true,
+      "group": "histidine",
+      "pka": 6.54
+    },
+    {
+      "base": false,
+      "group": "carboxyl end",
+      "pka": 3.67
+    }
+  ],
+  "peptide_isoelectric_point": 7.2665
+}

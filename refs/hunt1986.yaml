@@ -1,0 +1,12 @@
+key: hunt1986
+type: article
+authors: [Donald F. Hunt, John R. Yates, Jeffrey Shabanowitz, Scott Winston, Charles R. Hauer]
+title: 'Protein sequencing by tandem mass spectrometry'
+journal: Proceedings of the National Academy of Sciences
+volume: 83
+number: 17
+year: 1986
+pages: '6233-6237'
+doi: 10.1073/pnas.83.17.6233
+open: true
+note: 'A protein is cut with an enzyme, the pieces are weighed, picked out one by one, broken and weighed again. The masses of the pieces give the order.'

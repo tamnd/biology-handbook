@@ -1,0 +1,34 @@
+code: M1
+title: Protein và enzyme
+slug: proteins-and-enzymes
+source: content/M1-proteins-and-enzymes/volume.yaml
+source_hash: "35a9a3fb"
+translator: agent:m1-setup
+reviewed_by: ""
+description: >-
+  Protein chở oxygen trong máu bạn, tiêu hoá bữa trưa của bạn và sao chép DNA của bạn. Sau tập sách này, bạn có thể nhìn trình tự, hình dạng và tốc độ của một protein rồi nói nó làm gì, làm nhanh đến đâu và điều gì có thể chặn nó lại. Tập sách bắt đầu với chuỗi: hai mươi mạch bên, thứ tự các mắt xích và cách người ta đọc được thứ tự đó, những hình dạng đều đặn của khung chính, và nếp gấp mà trình tự nắm giữ. Phần tiếp theo nói về những protein giữ lấy một bạn ghép, từ những sợi bền đến haemoglobin, chất nhận oxygen ở phổi và nhả oxygen ở bắp cơ đang làm việc. Rồi đến enzyme: chúng thay đổi điều gì và không thay đổi điều gì, tốc độ của chúng được đo như thế nào, chuyện gì xảy ra bên trong trung tâm hoạt động, chúng cần những kẻ trợ giúp nào, và một tế bào hay một loại thuốc làm chúng chậm lại ra sao. Ở cuối sách, bạn khớp bảng tốc độ mà Michaelis và Menten in năm 1913 và nêu sai số của câu trả lời.
+level: undergraduate
+year: 2
+budget: 460
+prerequisites: [C1, F3]
+math3: []
+physics3: []
+lean_lib: M1
+status: draft
+chapters:
+  - 01-proteins-do-most-of-the-work
+  - 02-twenty-side-chains
+  - 03-reading-a-sequence
+  - 04-helices-sheets-and-turns
+  - 05-folds-and-partners
+  - 06-the-sequence-holds-the-fold
+  - 07-strong-fibres
+  - 08-holding-on-to-a-partner
+  - 09-haemoglobin-takes-turns
+  - 10-how-enzymes-speed-up-reactions
+  - 11-measuring-speed
+  - 12-inside-the-active-site
+  - 13-helpers
+  - 14-blocking-an-enzyme
+  - 15-switching-enzymes-on-and-off
+  - 16-families-of-proteins

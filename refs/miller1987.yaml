@@ -1,0 +1,12 @@
+key: miller1987
+type: article
+authors: [Susan Miller, Joël Janin, Arthur M. Lesk, Cyrus Chothia]
+title: Interior and surface of monomeric proteins
+journal: Journal of Molecular Biology
+volume: 196
+number: 3
+year: 1987
+pages: '641-656'
+doi: 10.1016/0022-2836(87)90038-6
+open: false
+note: Areas computed for 46 proteins of one chain. The abstract gives 4% charged area inside and 19% charged area outside.

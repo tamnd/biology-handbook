@@ -1,0 +1,9 @@
+key: uniprotkb2026
+type: database
+authors: [UniProt Consortium]
+title: 'UniProtKB, reviewed entries, release 2026_04 of 4 November 2026'
+publisher: UniProt
+year: 2026
+url: https://www.uniprot.org/uniprotkb?query=reviewed:true
+open: true
+note: 'The release holds 576,073 reviewed entries, counted with the search on 29 December 2026.'

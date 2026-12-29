@@ -1,0 +1,10 @@
+# simulated from made-up numbers: go run ./M1/mm -k1 1 -kback 15 -kcat 5 -enzyme 1 -substrate 100 -seconds 60 -out M1/mm/out
+substrate,law_share_of_vmax,little_enzyme_share_of_vmax,much_enzyme_share_of_vmax
+2,0.0909091,0.0843982,0.0428237
+5,0.2,0.188831,0.103738
+10,0.333333,0.32046,0.196534
+20,0.5,0.489463,0.351196
+40,0.666667,0.660842,0.55953
+80,0.8,0.797721,0.75274
+160,0.888889,0.888184,0.874192
+320,0.941176,0.940985,0.93725

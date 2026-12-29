@@ -1,0 +1,30 @@
+code: M1
+title: Proteins and Enzymes
+slug: proteins-and-enzymes
+description: >-
+  Proteins carry oxygen in your blood, digest your lunch and copy your DNA. After this volume you can look at the sequence, the shape and the rate of a protein and say what it does, how fast it works and what can stop it. The volume starts with the chain: twenty side chains, the order of the links and how it was read, the regular shapes of the backbone, and the fold that the sequence holds. It goes on to proteins that hold a partner, from strong fibres to haemoglobin, which loads oxygen in the lung and lets it go in a working muscle. Then come the enzymes: what they change and what they do not change, how their speed is measured, what happens inside the active site, which helpers they need, and how a cell or a medicine turns them down. At the end you fit the rate table that Michaelis and Menten printed in 1913 and give the error of your answer.
+level: undergraduate
+year: 2
+budget: 460
+prerequisites: [C1, F3]
+math3: []
+physics3: []
+lean_lib: M1
+status: draft
+chapters:
+  - 01-proteins-do-most-of-the-work
+  - 02-twenty-side-chains
+  - 03-reading-a-sequence
+  - 04-helices-sheets-and-turns
+  - 05-folds-and-partners
+  - 06-the-sequence-holds-the-fold
+  - 07-strong-fibres
+  - 08-holding-on-to-a-partner
+  - 09-haemoglobin-takes-turns
+  - 10-how-enzymes-speed-up-reactions
+  - 11-measuring-speed
+  - 12-inside-the-active-site
+  - 13-helpers
+  - 14-blocking-an-enzyme
+  - 15-switching-enzymes-on-and-off
+  - 16-families-of-proteins

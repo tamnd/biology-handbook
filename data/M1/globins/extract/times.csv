@@ -1,0 +1,9 @@
+species,million_years,low,high,alpha_differ,alpha_compared,beta_differ,beta_compared
+mouse,83.5,80.1,86.9,20,141,29,146
+cattle,89.5,86.0,92.9,17,141,22,144
+horse,89.5,86.0,92.9,17,141,24,146
+dog,89.5,86.0,92.9,23,141,15,146
+chicken,318.8,316.7,321.0,42,141,45,146
+clawed frog,352.1,349.4,354.7,62,141,,
+carp,435.1,428.1,442.1,71,141,66,146
+spiny dogfish,463.2,447.1,479.4,69,140,75,141
