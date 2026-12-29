@@ -1,0 +1,11 @@
+title: Gene của vi sinh vật
+source: content/B1-microbiology/09-genes-of-microbes/chapter.yaml
+source_hash: "fcb62c25"
+translator: agent:b1-ch09
+reviewed_by: ""
+budget: 29
+concepts: [horizontal-gene-transfer, transduction, pangenome]
+figures: [b1-09-opening-plate, b1-09-chapter-map, b1-09-genome-circle, b1-09-skew, b1-09-fluctuation, b1-09-transformation-strip, b1-09-u-tube, b1-09-transduction-strip, b1-09-conjugation-strip, b1-09-pangenome, b1-09-summary]
+sims: []
+data: [ecoli-genome]
+sources: [hehemann2010, blattner1997, tatum1947, enaecolik12, alberts2023, milo2015, lobry1996, grigoriev1998, luria1943, cairns1988, lederberg1952, lee2012, griffith1928, avery1944, mccarty1946, spizizen1958, johnston2014, davis1950, zinder1952, parkinson2016, lobocka2004, lennox1955, morse1956, kenzaka2007, kenzaka2010, wang2010b, lederberg1946, ledcavalli1952, enafplasmid, virolle2020, goldlust2023, wollman1956, berlyn1998, smillie2011, thomasnielsen2005, vulic1997, sorek2007, lawrence1998, touchon2009, tettelin2005, touchon2020, babic2008, openstaxmicrobiology, griffiths2020, ochman2000, soucy2015]

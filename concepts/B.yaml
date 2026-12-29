@@ -270,26 +270,26 @@
 - id: horizontal-gene-transfer
   term:
     en: horizontal gene transfer
-  home: B1/09-genes-of-microbes
+  home: B1/09-genes-of-microbes/03-genes-taken-from-the-water
   prerequisites: []
 - id: transduction
   term:
     en: transduction
     vi: tải nạp
-  home: B1/09-genes-of-microbes
+  home: B1/09-genes-of-microbes/04-genes-carried-by-a-virus
   prerequisites: [horizontal-gene-transfer]
 - id: pangenome
   term:
     en: pangenome
   forms:
     en: [pangenomes]
-  home: B1/09-genes-of-microbes
+  home: B1/09-genes-of-microbes/06-the-genes-a-species-shares
   prerequisites: [horizontal-gene-transfer]
 - id: sixteen-s-rrna
   term:
     en: 16S ribosomal RNA
     vi: RNA ribosome 16S
-  home: B1/10-three-domains-of-life
+  home: B1/10-three-domains-of-life/01-bacteria-that-were-not-bacteria
   prerequisites: []
 - id: type-strain
   term:
@@ -297,13 +297,13 @@
     vi: chủng chuẩn
   forms:
     en: [type strains]
-  home: B1/10-three-domains-of-life
+  home: B1/10-three-domains-of-life/04-names-and-their-rules
   prerequisites: []
 - id: metagenomics
   term:
     en: metagenomics
     vi: metagenomics
-  home: B1/10-three-domains-of-life
+  home: B1/10-three-domains-of-life/05-life-known-only-from-sequence
   prerequisites: []
 - id: cyanobacterium
   term:
@@ -311,62 +311,62 @@
     vi: vi khuẩn lam
   forms:
     en: [cyanobacteria]
-  home: B1/11-a-tour-of-the-bacteria
+  home: B1/11-a-tour-of-the-bacteria/03-makers-of-oxygen
   prerequisites: []
 - id: proteobacteria
   term:
     en: Pseudomonadota
     vi: Pseudomonadota
-  home: B1/11-a-tour-of-the-bacteria
+  home: B1/11-a-tour-of-the-bacteria/02-a-rod-from-the-gut
   prerequisites: []
 - id: yeast
   term:
     en: yeast
   forms:
     en: [yeasts]
-  home: B1/12-the-other-small-life
+  home: B1/12-the-other-small-life/02-yeasts-and-moulds
   prerequisites: []
 - id: archaeon
   term:
     en: archaeon
   forms:
     en: [archaea]
-  home: B1/12-the-other-small-life
+  home: B1/12-the-other-small-life/01-archaea-in-salt-heat-and-cattle
   prerequisites: []
 - id: mould
   term:
     en: mould
   forms:
     en: [moulds]
-  home: B1/12-the-other-small-life
+  home: B1/12-the-other-small-life/02-yeasts-and-moulds
   prerequisites: []
 - id: ciliate
   term:
     en: ciliate
   forms:
     en: [ciliates]
-  home: B1/12-the-other-small-life
+  home: B1/12-the-other-small-life/03-hunters-in-a-drop
   prerequisites: []
 - id: food-vacuole
   term:
     en: food vacuole
   forms:
     en: [food vacuoles]
-  home: B1/12-the-other-small-life
+  home: B1/12-the-other-small-life/03-hunters-in-a-drop
   prerequisites: []
 - id: diatom
   term:
     en: diatom
   forms:
     en: [diatoms]
-  home: B1/12-the-other-small-life
+  home: B1/12-the-other-small-life/04-algae-too-small-to-see
   prerequisites: []
 - id: burst-size
   term:
     en: burst size
   forms:
     en: [burst sizes]
-  home: B1/12-the-other-small-life
+  home: B1/12-the-other-small-life/05-viruses-as-guests-of-cells
   prerequisites: []
 - id: microbiota
   term:
