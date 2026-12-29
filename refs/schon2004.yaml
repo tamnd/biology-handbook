@@ -1,0 +1,15 @@
+key: schon2004
+type: article
+authors:
+  - 'R. Schön'
+  - 'G. Winkler'
+  - 'W. Kutschera'
+title: 'A critical review of experimental data for the half-lives of the uranium isotopes 238U and 235U'
+journal: 'Applied Radiation and Isotopes'
+volume: 60
+number: '2-4'
+year: 2004
+pages: '263-273'
+doi: 10.1016/j.apradiso.2003.11.027
+open: false
+note: 'Read in the abstract only. A review of the measured half-lives, which rests on the counts of jaffey1971 and asks for a new measurement.'

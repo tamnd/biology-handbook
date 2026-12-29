@@ -833,6 +833,36 @@
   length: 383
   uniprot: P0A9A6
   hint: a relative of tubulin that forms a ring where a bacterium divides
+- id: gal10
+  kind: protein
+  name:
+    en: Gal10
+    vi: Gal10
+  gene: GAL10
+  organism: saccharomyces-cerevisiae
+  length: 699
+  uniprot: P04397
+  hint: an enzyme of yeast with two activities in the use of galactose
+- id: galactokinase
+  kind: protein
+  name:
+    en: galactokinase
+    vi: galactokinase
+  gene: GAL1
+  organism: saccharomyces-cerevisiae
+  length: 528
+  uniprot: P04385
+  hint: the yeast enzyme that puts a phosphate on galactose
+- id: galactose-1-phosphate-uridylyltransferase
+  kind: protein
+  name:
+    en: galactose-1-phosphate uridylyltransferase
+    vi: galactose-1-phosphate uridylyltransferase
+  gene: GAL7
+  organism: saccharomyces-cerevisiae
+  length: 366
+  uniprot: P08431
+  hint: the yeast enzyme of the second step in the use of galactose
 - id: glut1
   kind: protein
   name:
@@ -910,6 +940,26 @@
   hgnc: HGNC:4766
   hint: one of the proteins on which DNA is wound
   note: Ten genes of the human genome give this same protein; H3C1 is one of them.
+- id: hoxa13
+  kind: protein
+  name:
+    en: Hoxa13
+    vi: Hoxa13
+  gene: Hoxa13
+  organism: mus-musculus
+  length: 386
+  uniprot: Q62424
+  hint: a protein that turns genes on and off at the far end of the limb bud
+- id: hoxd13
+  kind: protein
+  name:
+    en: Hoxd13
+    vi: Hoxd13
+  gene: Hoxd13
+  organism: mus-musculus
+  length: 339
+  uniprot: P70217
+  hint: a protein that turns genes on and off at the far end of the limb bud
 - id: insulin
   kind: protein
   name:
@@ -921,6 +971,46 @@
   uniprot: P01308
   hgnc: HGNC:6081
   hint: the hormone that tells cells to take in glucose
+- id: kap104
+  kind: protein
+  name:
+    en: Kap104
+    vi: Kap104
+  gene: KAP104
+  organism: saccharomyces-cerevisiae
+  length: 918
+  uniprot: P38217
+  hint: a yeast protein that carries other proteins into the nucleus
+- id: kaia
+  kind: protein
+  name:
+    en: KaiA
+    vi: KaiA
+  gene: kaiA
+  organism: synechococcus-elongatus
+  length: 284
+  uniprot: Q79PF6
+  hint: the protein that drives KaiC to take up phosphate
+- id: kaib
+  kind: protein
+  name:
+    en: KaiB
+    vi: KaiB
+  gene: kaiB
+  organism: synechococcus-elongatus
+  length: 102
+  uniprot: Q79PF5
+  hint: the protein that joins KaiC late and holds KaiA back
+- id: kaic
+  kind: protein
+  name:
+    en: KaiC
+    vi: KaiC
+  gene: kaiC
+  organism: synechococcus-elongatus
+  length: 519
+  uniprot: Q79PF4
+  hint: the ring of six that keeps the time in cyanobacteria
 - id: keratin-14
   kind: protein
   name:
@@ -997,6 +1087,16 @@
   uniprot: P02545
   hgnc: HGNC:6636
   hint: a protein of the intermediate filaments that line the inside of the nuclear envelope
+- id: midasin
+  kind: protein
+  name:
+    en: midasin
+    vi: midasin
+  gene: MDN1
+  organism: saccharomyces-cerevisiae
+  length: 4910
+  uniprot: Q12019
+  hint: a very large yeast protein that helps to build ribosomes
 - id: myosin-5a
   kind: protein
   name:
@@ -1095,6 +1195,16 @@
   uniprot: P17612
   hgnc: HGNC:9380
   hint: the kinase that cyclic AMP switches on, which adds phosphate tags to target proteins
+- id: prp8
+  kind: protein
+  name:
+    en: Prp8
+    vi: Prp8
+  gene: PRP8
+  organism: saccharomyces-cerevisiae
+  length: 2413
+  uniprot: P33334
+  hint: a large protein at the heart of the machine that cuts introns out of messages
 - id: rna-polymerase-ii
   kind: protein
   name:

@@ -1,0 +1,7 @@
+title: Limits on numbers
+budget: 28
+concepts: [density-dependence, intraspecific-competition, self-thinning, population-regulation, delayed-density-dependence]
+figures: [l1-07-opening-plate, l1-07-chapter-map, l1-07-guppy-crowding, l1-07-thinning-strip, l1-07-logistic, l1-07-seals, l1-07-sheep, l1-07-planthopper, l1-07-budmoth-cycle, l1-07-summary]
+sims: [crowd]
+data: [soay-sheep, trinidad-guppies, washington-seals]
+sources: [bassar2013, birch1993, both1998, brook2006, buntgen2020, cavalieri2022, chelliah1984, coulson2001, davidson1948, enquist1998, esper2007, hixon2002, huber2002, johnson2024, klein1968, malthus1798, mcintosh2022, nicholson1933, nicolaus2009, pearson2025, scottishplaces2026, settle1996, sigsgaard2002, soayreport2008, soayreport2009, soayreport2010, soayreport2015, soayreports2023, travis2023, turchin2003, verhulst1838, watkinson1983, weller1987]

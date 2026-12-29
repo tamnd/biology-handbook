@@ -1,0 +1,10 @@
+key: noaajetstream
+type: web
+authors: [National Weather Service]
+title: 'JetStream: Global Atmospheric Circulations'
+publisher: 'NOAA'
+url: https://www.noaa.gov/jetstream/global/global-atmospheric-circulations
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'Opened. The Hadley cell, the band of high pressure near 30 degrees north and south, and the deserts along it.'

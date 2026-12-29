@@ -1,0 +1,10 @@
+key: ghcndonghoi
+type: database
+authors: [NOAA National Centers for Environmental Information]
+title: 'Global Historical Climatology Network, station VMM00048848 Dong Hoi: monthly precipitation (GHCN-Monthly, version 4) and daily temperature (GHCN-Daily)'
+publisher: 'NOAA NCEI'
+url: https://www.ncei.noaa.gov/data/ghcnm/v4/precipitation/access/VMM00048848.csv
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'The files were read. Means of 1991 to 2020: 23 to 26 years for each month of rain, 30 years for each month of temperature.'

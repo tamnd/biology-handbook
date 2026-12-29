@@ -1,0 +1,12 @@
+key: avilov2024
+type: article
+authors: [Konstantin K. Avilov, Qiong Li, Lixin Lin, Haydar Demirhan, Lewi Stone, Daihai He]
+title: 'The 1978 English boarding school influenza outbreak: where the classic SEIR model fails'
+journal: 'Journal of the Royal Society Interface'
+volume: 21
+number: 220
+year: 2024
+pages: '20240394'
+doi: 10.1098/rsif.2024.0394
+open: true
+note: 'Full text read at PMC11576841. Plain models with nobody immune run to nearly 100 percent ill, not 67 percent. Boys in bed were not the infectious boys. The fitted model has about 249 boys immune at the start. 630 boys had a vaccine in October 1977 with no part of this virus in it.'

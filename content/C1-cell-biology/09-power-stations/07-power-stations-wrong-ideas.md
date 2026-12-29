@@ -9,7 +9,7 @@ It feels like a tank: run low on ATP and the cell stops, as a car stops with an 
 :::
 
 ::: misconception mis:mito-make-energy (Mitochondria make energy)
-Energy is never made, only moved from one form to another. A mitochondrion does not create energy; it moves the energy of food into the bond of ATP, and loses some as heat along the way. Saying it "makes energy" hides the food that goes in and the carbon dioxide that comes out. @sec:the-mitochondrion follows the energy from food to ATP.
+Energy is never made, only moved from one form to another. A mitochondrion does not create energy; it uses the energy of food to make ATP from ADP and phosphate, and loses some as heat along the way. Saying it "makes energy" hides the food that goes in and the carbon dioxide that comes out. @sec:the-mitochondrion follows the energy from food to ATP.
 :::
 
 ::: misconception mis:plants-dont-respire (Plants make food, so they do not need mitochondria)

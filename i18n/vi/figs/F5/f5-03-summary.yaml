@@ -1,0 +1,5 @@
+# F5, Chapter 3, fig:f5-03-summary. Tóm tắt: chỉ mất, và vừa tạo ra vừa mất đi.
+"time": "thời gian"
+"(a)~only loss": "(a)~chỉ mất đi"
+"(b)~making and loss": "(b)~vừa tạo ra vừa mất đi"
+"Two box diagrams with a graph under each. Left: a box with one arrow out marked g x, and a curve that falls toward zero, with marks at a half and a quarter after equal times. Right: a box with an arrow in marked k and an arrow out marked g x, and a curve that rises toward a dashed line marked k over g, with marks at a half and three quarters after the same times.": "Hai sơ đồ ô, dưới mỗi sơ đồ là một đồ thị. Bên trái: một ô với một mũi tên đi ra ghi g x, và một đường cong hạ dần về không, với các dấu ở một nửa và một phần tư sau những khoảng thời gian bằng nhau. Bên phải: một ô với một mũi tên đi vào ghi k và một mũi tên đi ra ghi g x, và một đường cong đi lên tới một đường đứt nét ghi k trên g, với các dấu ở một nửa và ba phần tư sau cũng những khoảng thời gian ấy."

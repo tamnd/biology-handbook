@@ -1,0 +1,12 @@
+key: segel1989
+type: article
+authors: [Lee A. Segel, Marshall Slemrod]
+title: 'The quasi-steady-state assumption: a case study in perturbation'
+journal: 'SIAM Review'
+volume: 31
+number: 3
+year: 1989
+pages: '446-477'
+doi: 10.1137/1031091
+open: false
+note: 'Read in abstract. The two time scales of the enzyme equations, and the condition that the enzyme is small against the sum of the substrate and the Michaelis constant.'

@@ -22,9 +22,19 @@ symbols:
   - latex: 'D'
     meaning: diffusion coefficient
     volume: C1
+    local:
+      - scope: E4/01-clocks-in-rocks
+        meaning: number of daughter atoms
   - latex: 'w'
     meaning: relative fitness of one type compared with another
     volume: E1
+    local:
+      - scope: F5/09-two-species
+        meaning: distance of the hunters from rest
+      - scope: F5/12-small-numbers
+        meaning: waiting time to the next event
+      - scope: F5/13-space
+        meaning: excess of the inhibitor over its level at rest
   - latex: '\bar{w}'
     macro: '\bar{w}'
     meaning: mean fitness of a population
@@ -33,6 +43,11 @@ symbols:
   - latex: 'z'
     meaning: value of a trait
     volume: E1
+    local:
+      - scope: F5/10-epidemics
+        meaning: share of all people who were ill by the end
+      - scope: F5/06-binding-and-enzymes
+        meaning: power of the input in units of the half point
   - latex: '\bar{z}'
     macro: '\bar{z}'
     meaning: mean value of a trait
@@ -44,6 +59,20 @@ symbols:
     local:
       - scope: L5/13-counting-what-hides
         meaning: standard error of the estimate of a number of animals
+      - scope: F5/01-what-a-model-is-for
+        meaning: number of people who can still catch the disease
+      - scope: F5/10-epidemics
+        meaning: number of people who can still catch the disease
+      - scope: F5/06-binding-and-enzymes
+        meaning: concentration of the substrate
+      - scope: F5/09-two-species
+        meaning: share of its time that a hunter spends on the search
+      - scope: F5/15-criticism
+        meaning: fixed length at which a cell of the sizer divides
+      - scope: L1/13-diversity
+        meaning: number of species in a place or a sample
+      - scope: L1/14-patches-on-a-map
+        meaning: number of species on an island
   - latex: 'R'
     meaning: response to selection
     concept: response-to-selection
@@ -51,6 +80,16 @@ symbols:
     local:
       - scope: L5/13-counting-what-hides
         meaning: number of marked animals in the second catch
+      - scope: F5/01-what-a-model-is-for
+        meaning: number of people who are over the disease
+      - scope: F5/10-epidemics
+        meaning: number of people who are over the disease
+      - scope: F5/13-space
+        meaning: radius of a circle with the area of the range
+      - scope: L1/08-competition
+        meaning: level of the limiting resource
+      - scope: L1/15-energy
+        meaning: oxygen used by breathing in a litre of water in a day
   - latex: 'h^2'
     meaning: heritability
     concept: heritability
@@ -71,6 +110,28 @@ symbols:
         meaning: ratio of the first clone to the second
       - scope: L5/13-counting-what-hides
         meaning: one possible number of marked animals in the second catch
+      - scope: F5/03-rates-of-change
+        meaning: growth rate for each plant
+      - scope: F5/04-limits-to-growth
+        meaning: growth rate for each individual when there is no crowding
+      - scope: F5/06-binding-and-enzymes
+        meaning: rate at which binding settles
+      - scope: F5/13-space
+        meaning: growth rate per head where there are few animals
+      - scope: F5/15-criticism
+        meaning: growth rate of duckweed per day
+      - scope: F5/16-a-model-that-others-can-run
+        meaning: growth rate of a small plant for each centimetre of its height
+      - scope: F5/05-phase-lines-and-planes
+        meaning: growth rate per head of a small population
+      - scope: F5/08-rhythms
+        meaning: growth rate per head with room to spare
+      - scope: L1/06-numbers-that-grow
+        meaning: growth rate per head of a population
+      - scope: L1/07-limits-on-numbers
+        meaning: growth rate per head in a pond that is almost empty
+      - scope: L1/08-competition
+        meaning: growth rate per head after the loss
   - latex: 'J'
     meaning: flux of molecules through an area
     volume: C1
@@ -95,6 +156,22 @@ symbols:
         meaning: number of matings between partners of the same kind
       - scope: A1/06-flatworms-and-other-small-lives
         meaning: use of oxygen by one cubic metre of body in one second
+      - scope: F5/02-discrete-steps
+        meaning: number between the size of a slope and one
+      - scope: F5/09-two-species
+        meaning: share taken out of the tubes in a day
+      - scope: F5/11-the-spike
+        meaning: share of the fast sodium gates that are open
+      - scope: F5/12-small-numbers
+        meaning: mean number at rest
+      - scope: F5/13-space
+        meaning: share of a box that moves to each neighbour in one step
+      - scope: F5/15-criticism
+        meaning: constant length that an outline adds to each measured length
+      - scope: F5/05-phase-lines-and-planes
+        meaning: steepness of a straight path
+      - scope: L1/08-competition
+        meaning: loss rate per head
   - latex: '\sigma^2'
     macro: '\sigma^2'
     meaning: the variance of a single measurement
@@ -103,6 +180,9 @@ symbols:
     macro: '\bar{x}'
     meaning: the mean of a sample
     volume: F4
+    local:
+      - scope: F5/09-two-species
+        meaning: mean number of prey over one turn
   - latex: 's'
     meaning: standard deviation of a sample
     volume: F4
@@ -111,6 +191,18 @@ symbols:
         meaning: advantage of a variant in one generation
       - scope: E2
         meaning: selection coefficient
+      - scope: F5/07-switches
+        meaning: rate of making that the signal brings about
+      - scope: F5/13-space
+        meaning: advantage of the new allele in one generation
+      - scope: F5/14-fitting
+        meaning: concentration of sugar
+      - scope: F5/15-criticism
+        meaning: sensitivity of a result to a parameter
+      - scope: F5/05-phase-lines-and-planes
+        meaning: slope of the rate at a fixed point
+      - scope: F5/08-rhythms
+        meaning: steepness of the answer at rest
   - latex: 's^2'
     meaning: the variance of a sample, the mean squared deviation
     volume: F4
@@ -124,14 +216,36 @@ symbols:
     local:
       - scope: E1
         meaning: share of the allele A in the population
+      - scope: F5/12-small-numbers
+        meaning: chance to find n things
+      - scope: F5/13-space
+        meaning: share of the new allele at a place
+      - scope: F5/08-rhythms
+        meaning: amount of a repressor in units of its half-stop amount
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the significance level, the largest p value treated as surprising
     volume: F4
+    local:
+      - scope: F5/09-two-species
+        meaning: room that one of the second kind takes, in units of the first kind
+      - scope: F5/11-the-spike
+        meaning: rate at which a shut gate opens
+      - scope: F5/08-rhythms
+        meaning: full making rate of a repressor, in half-stop amounts per lifetime
   - latex: '\beta'
     macro: '\beta'
     meaning: the chance of a missed effect, one minus the power
     volume: F4
+    local:
+      - scope: F5/01-what-a-model-is-for
+        meaning: rate of infection
+      - scope: F5/10-epidemics
+        meaning: rate of infection
+      - scope: F5/09-two-species
+        meaning: room that one of the first kind takes, in units of the second kind
+      - scope: F5/11-the-spike
+        meaning: rate at which an open gate shuts
   - latex: '\delta'
     macro: '\delta'
     meaning: the effect size, the difference between the means in units of the spread
@@ -139,9 +253,35 @@ symbols:
   - latex: 'F'
     meaning: the F statistic, the ratio of the between-group to the within-group mean square
     volume: F4
+    local:
+      - scope: L1/16-matter
+        meaning: flow of a substance through a pool
   - latex: 'k'
     meaning: the number of groups in a comparison
     volume: F4
+    local:
+      - scope: F5/03-rates-of-change
+        meaning: rate at which things come into the box
+      - scope: F5/07-switches
+        meaning: greatest rate of making
+      - scope: F5/04-limits-to-growth
+        meaning: rate at which growth slows in the curve of Gompertz
+      - scope: F5/12-small-numbers
+        meaning: number of things made in one unit of time
+      - scope: L1/08-competition
+        meaning: level of the resource at half the highest growth rate
+      - scope: L1/13-diversity
+        meaning: number of times that one hectare is doubled
+      - scope: L1/17-people-in-the-web
+        meaning: share of a wave that is lost on each metre
+  - latex: 'r_{\max}'
+    macro: 'r_{\max}'
+    meaning: highest growth rate per head
+    volume: L1
+  - latex: 'R^{*}'
+    macro: 'R^{*}'
+    meaning: level of the resource at which growth and loss are equal
+    volume: L1
   - latex: 't'
     meaning: the t statistic, the gap between two means over the standard error of the gap
     volume: F4
@@ -150,12 +290,60 @@ symbols:
         meaning: number of generations
       - scope: E1/12-one-species-becomes-two
         meaning: number of steps of a walk by chance
+      - scope: F5/02-discrete-steps
+        meaning: number of steps since the first count
+      - scope: F5/01-what-a-model-is-for
+        meaning: time
+      - scope: F5/03-rates-of-change
+        meaning: time
+      - scope: F5/07-switches
+        meaning: time
+      - scope: F5/10-epidemics
+        meaning: time
+      - scope: F5/04-limits-to-growth
+        meaning: time since the first count
+      - scope: F5/09-two-species
+        meaning: time since the start of a run
+      - scope: F5/11-the-spike
+        meaning: time since the push or the step
+      - scope: F5/12-small-numbers
+        meaning: time
+      - scope: F5/13-space
+        meaning: time since the start of the spread
+      - scope: F5/15-criticism
+        meaning: number of days since the first look
+      - scope: F5/16-a-model-that-others-can-run
+        meaning: time since the plants were marked
+      - scope: F5/05-phase-lines-and-planes
+        meaning: time in the unit that the text names
+      - scope: F5/08-rhythms
+        meaning: time since the start of a run
+      - scope: E4/01-clocks-in-rocks
+        meaning: age of a crystal
   - latex: 'd'
     meaning: the difference within a matched pair
     volume: F4
     local:
       - scope: E1
         meaning: change of a trait from a parent to its young
+      - scope: F5/02-discrete-steps
+        meaning: losses per head in one step
+      - scope: F5/09-two-species
+        meaning: young hunters per hunter for each unit of prey
+      - scope: F5/12-small-numbers
+        meaning: death rate, the chance of a death for each individual in one short unit of time
+      - scope: F5/14-fitting
+        meaning: deaths per head in one unit of time
+      - scope: F5/05-phase-lines-and-planes
+        meaning: slope of the second rate in the second variable
+      - scope: L1/06-numbers-that-grow
+        meaning: deaths per head and time
+      - scope: L1/07-limits-on-numbers
+        meaning: death rate per head in a pond that is almost empty
+      - scope: L1/14-patches-on-a-map
+        meaning: distance that an edge effect reaches into a patch
+      - scope: L1/15-energy
+        meaning: the part of 1/e above 1, in the proof that energy fades
   - latex: '\bar{d}'
     macro: '\bar{d}'
     meaning: the mean of the paired differences
@@ -170,6 +358,11 @@ symbols:
   - latex: 'E'
     meaning: the count expected in a group or a cell under the rule being tested
     volume: F4
+    local:
+      - scope: F5/06-binding-and-enzymes
+        meaning: concentration of the free enzyme
+      - scope: F5/11-the-spike
+        meaning: voltage at which the current of one ion stops, counted from rest
   - latex: '\chi^2'
     macro: '\chi^2'
     meaning: the chi-square statistic, the summed scaled squared gaps between observed and expected counts
@@ -177,18 +370,89 @@ symbols:
   - latex: 'x'
     meaning: a value of the measurement on the horizontal axis
     volume: F4
+    local:
+      - scope: F5/02-discrete-steps
+        meaning: state of a model after a step
+      - scope: F5/03-rates-of-change
+        meaning: number of things in the box
+      - scope: F5/07-switches
+        meaning: copies of a protein in one cell
+      - scope: F5/06-binding-and-enzymes
+        meaning: input of a Hill function
+      - scope: F5/09-two-species
+        meaning: number of prey, or of the first of two kinds
+      - scope: F5/11-the-spike
+        meaning: position along the axon
+      - scope: F5/13-space
+        meaning: place along a line on the map
+      - scope: F5/14-fitting
+        meaning: number of cells in one square
+      - scope: F5/15-criticism
+        meaning: a number that a rule turns into the next
+      - scope: F5/05-phase-lines-and-planes
+        meaning: first state variable of a system with two numbers
+      - scope: F5/08-rhythms
+        meaning: gap between a number and its resting value
+      - scope: L1/17-people-in-the-web
+        meaning: way through the trees
   - latex: 'y'
     meaning: a value of the measurement on the vertical axis
     volume: F4
+    local:
+      - scope: F5/03-rates-of-change
+        meaning: distance of the box from its level at rest
+      - scope: F5/07-switches
+        meaning: copies of the second protein in one cell
+      - scope: F5/09-two-species
+        meaning: number of hunters, or of the second of two kinds
+      - scope: F5/05-phase-lines-and-planes
+        meaning: second state variable of a system with two numbers
   - latex: 'b'
     meaning: the slope of the least-squares line
     volume: F4
     local:
       - scope: E1
         meaning: benefit of an act for the one who gets help
+      - scope: F5/02-discrete-steps
+        meaning: young per head in one step
+      - scope: F5/09-two-species
+        meaning: rate at which one hunter clears the field of prey
+      - scope: F5/12-small-numbers
+        meaning: birth rate, the chance of a birth for each individual in one short unit of time
+      - scope: F5/14-fitting
+        meaning: births per head in one unit of time
+      - scope: F5/15-criticism
+        meaning: constant part of a rule for the length at division
+      - scope: F5/05-phase-lines-and-planes
+        meaning: slope of the first rate in the second variable
+      - scope: L1/06-numbers-that-grow
+        meaning: births per head and time
+      - scope: L1/07-limits-on-numbers
+        meaning: birth rate per head
+      - scope: L1/14-patches-on-a-map
+        meaning: the other side of a patch that is a rectangle
+      - scope: L1/17-people-in-the-web
+        meaning: width of the second forest
   - latex: 'a'
     meaning: the intercept of the least-squares line
     volume: F4
+    local:
+      - scope: F5/09-two-species
+        meaning: births less other deaths of the prey, per head
+      - scope: F5/11-the-spike
+        meaning: radius of the axon
+      - scope: F5/12-small-numbers
+        meaning: rate at which anything happens
+      - scope: F5/13-space
+        meaning: steepness of the edge of the front
+      - scope: F5/15-criticism
+        meaning: slope of a rule for the length at division
+      - scope: F5/05-phase-lines-and-planes
+        meaning: slope of the first rate in the first variable
+      - scope: L1/14-patches-on-a-map
+        meaning: side of a square patch
+      - scope: L1/17-people-in-the-web
+        meaning: width of the first forest
   - latex: '\hat{y}'
     macro: '\hat{y}'
     meaning: the fitted value of y on the least-squares line
@@ -198,7 +462,15 @@ symbols:
   - latex: 'q'
     meaning: share of the allele a in the population
     volume: E1
-
+    local:
+      - scope: F5/07-switches
+        meaning: ratio of making to loss at the half point
+      - scope: F5/04-limits-to-growth
+        meaning: free places for each individual
+      - scope: F5/12-small-numbers
+        meaning: chance that the line of one individual dies out
+      - scope: F5/05-phase-lines-and-planes
+        meaning: chance that one moth fails
   # Evolution (E1), Chapter 11
   - latex: 'c'
     meaning: cost of an act for the one who helps
@@ -206,27 +478,97 @@ symbols:
     local:
       - scope: A1/06-flatworms-and-other-small-lives
         meaning: concentration of oxygen at the skin
-
+      - scope: F5/02-discrete-steps
+        meaning: strength of cannibalism in one step
+      - scope: F5/03-rates-of-change
+        meaning: concentration of caffeine in the blood
+      - scope: F5/09-two-species
+        meaning: death rate of the hunters, per head
+      - scope: F5/15-criticism
+        meaning: factor by which a cell lengthens from birth to division
+      - scope: F5/05-phase-lines-and-planes
+        meaning: slope of the second rate in the first variable
+      - scope: L1/14-patches-on-a-map
+        meaning: share of a patch that is core
   - latex: 'b_1'
     macro: 'b_1'
     meaning: share of the chances that the first barrier stops, with b_2 and b_3 for the next two
     volume: E1
+    local:
+      - scope: F5/04-limits-to-growth
+        meaning: fall of the birth rate for each further individual
   - latex: 'L'
     meaning: share of the mixing that is left after all barriers
     volume: E1
+    local:
+      - scope: F5/02-discrete-steps
+        meaning: number of larvae
+      - scope: F5/06-binding-and-enzymes
+        meaning: concentration of the free ligand
+      - scope: F5/13-space
+        meaning: length from one stripe to the next
+      - scope: F5/14-fitting
+        meaning: likelihood of the parameters
+      - scope: E4/14-the-day-of-the-asteroid
+        meaning: length of a stretch of rock with finds
   - latex: 'u'
     meaning: number of matings between partners of different kinds
     volume: E1
+    local:
+      - scope: F5/03-rates-of-change
+        meaning: gap between the thing that cools and the air
+      - scope: F5/07-switches
+        meaning: number of copies divided by the half point
+      - scope: F5/06-binding-and-enzymes
+        meaning: distance of the pairs from their level at rest
+      - scope: F5/09-two-species
+        meaning: distance of the prey from rest
+      - scope: F5/12-small-numbers
+        meaning: random number between 0 and 1
+      - scope: F5/13-space
+        meaning: excess of the activator over its level at rest
+      - scope: F5/05-phase-lines-and-planes
+        meaning: gap between the state and a fixed point
   - latex: 'I'
     meaning: isolation index of a mating test
     concept: isolation-index
     volume: E1
-
+    local:
+      - scope: F5/01-what-a-model-is-for
+        meaning: number of people who have the disease now
+      - scope: F5/10-epidemics
+        meaning: number of people who have the disease now
+      - scope: F5/11-the-spike
+        meaning: current through one unit of area of the membrane
+  # Mathematical Models in Biology (F5), Chapter 1
+  - latex: '\gamma'
+    macro: '\gamma'
+    meaning: rate of recovery
+    volume: F5
+  - latex: 'R_0'
+    macro: 'R_0'
+    meaning: number of new cases from one case when nearly all can catch the disease
+    volume: F5
+  - latex: 'v'
+    meaning: share of people who are immune at the start
+    volume: F5
+    local:
+      - scope: F5/13-space
+        meaning: speed of the front
+      - scope: F5/14-fitting
+        meaning: rate of the enzyme reaction
+      - scope: F5/15-criticism
+        meaning: variance of the chance error of the next birth
+      - scope: F5/05-phase-lines-and-planes
+        meaning: gap in the second state variable
+  - latex: 'V_\mathrm{max}'
+    macro: 'V_\mathrm{max}'
+    meaning: maximal rate of an enzyme reaction
+    volume: F5
   # Animal Diversity (A1), Chapter 6
   - latex: 'h'
     meaning: thickness of a flat body
     volume: A1
-
 #   # Cells and molecules (C1, F2, F5, M1)
 #   - latex: 'c'
 #     meaning: amount concentration
@@ -300,6 +642,21 @@ symbols:
 #     local:
 #       - scope: M1
 #         meaning: fraction of sites with a ligand
+    local:
+      - scope: F5/04-limits-to-growth
+        meaning: share of the population that is taken away in each unit of time
+      - scope: F5/06-binding-and-enzymes
+        meaning: value of a Hill function
+      - scope: F5/09-two-species
+        meaning: time that a hunter needs for one meal
+      - scope: F5/11-the-spike
+        meaning: share of the slow sodium gates that are open
+      - scope: F5/14-fitting
+        meaning: share of the maximal rate
+      - scope: F5/16-a-model-that-others-can-run
+        meaning: mean height of the plants
+      - scope: F5/05-phase-lines-and-planes
+        meaning: snails taken from a pond in one month
   - latex: 'n'
     meaning: the number of chromosomes in an egg or a sperm; a body cell has 2n
     volume: G1
@@ -312,13 +669,229 @@ symbols:
         meaning: number of new alleles in one population
       - scope: A1/03-trees-not-ladders
         meaning: number of tips of a tree
+      - scope: F5/07-switches
+        meaning: Hill exponent
+      - scope: F5/06-binding-and-enzymes
+        meaning: exponent of a Hill curve
+      - scope: F5/11-the-spike
+        meaning: share of the potassium gates that are open
+      - scope: F5/12-small-numbers
+        meaning: number of things that are there now
+      - scope: F5/15-criticism
+        meaning: number of generations
+      - scope: F5/08-rhythms
+        meaning: steepness of the stop
+      - scope: E4/01-clocks-in-rocks
+        meaning: number of half-lives that have passed
+      - scope: E4/14-the-day-of-the-asteroid
+        meaning: number of finds in a stretch of rock
+  # Ecology (L1), Chapter 17
+  - latex: 'H_0'
+    macro: 'H_0'
+    meaning: height of a wave at the edge of the forest
+    volume: L1
   # Field Biology (L5), Chapter 13
   - latex: 'M'
     meaning: number of marked animals
     volume: L5
+    local:
+      - scope: F5/14-fitting
+        meaning: misfit, the sum of the squared gaps
+      - scope: L1/16-matter
+        meaning: mass of a substance in a pool
+  - latex: '\sigma'
+    macro: '\sigma'
+    meaning: standard deviation of one measured rate
+    volume: F5
+  - latex: '\mu'
+    macro: '\mu'
+    meaning: mean number of cells in a square
+    volume: F5
+  - latex: 'W'
+    meaning: variance of the count over many colonies
+    volume: F5
+  - latex: 'K_\mathrm{M}'
+    macro: 'K_\mathrm{M}'
+    meaning: Michaelis constant
+    volume: F5
+  - latex: 'D_u'
+    macro: 'D_u'
+    meaning: diffusion coefficient of the activator
+    volume: F5
+  - latex: 'D_w'
+    macro: 'D_w'
+    meaning: diffusion coefficient of the inhibitor
+    volume: F5
+
+  - latex: '\varepsilon'
+    macro: '\varepsilon'
+    meaning: share of the substrate that the enzyme binds at the start
+    volume: F5
+  - latex: '\omega'
+    macro: '\omega'
+    meaning: rate at which protection is lost
+    volume: F5
+    local:
+      - scope: F5/08-rhythms
+        meaning: angle of a turn done in one unit of time
   - latex: 'C'
     meaning: size of the second catch
     volume: L5
+    local:
+      - scope: F5/11-the-spike
+        meaning: capacitance of one unit of area of the membrane
+      - scope: F5/01-what-a-model-is-for
+        meaning: number of chirps in one minute
+  - latex: 'R_\mathrm{T}'
+    macro: 'R_\mathrm{T}'
+    meaning: concentration of all receptors, free or full
+    volume: F5
+  - latex: 'C_\mathrm{rest}'
+    macro: 'C_\mathrm{rest}'
+    meaning: concentration of the pairs at rest
+    volume: F5
+  - latex: 'k_\mathrm{on}'
+    macro: 'k_\mathrm{on}'
+    meaning: rate constant of binding
+    volume: F5
+  - latex: 'k_\mathrm{off}'
+    macro: 'k_\mathrm{off}'
+    meaning: rate constant of leaving
+    volume: F5
+  - latex: 'k_1'
+    macro: 'k_1'
+    meaning: rate constant with which enzyme and substrate meet
+    volume: F5
+  - latex: 'k_{-1}'
+    macro: 'k_{-1}'
+    meaning: rate constant with which a pair falls apart
+    volume: F5
+  - latex: 'k_2'
+    macro: 'k_2'
+    meaning: rate constant with which a pair makes product
+    volume: F5
+  - latex: 'T'
+    meaning: temperature, of the air or of a thing that cools
+    volume: F5
+    local:
+      - scope: F5/09-two-species
+        meaning: time of one turn
+#   # Cells and molecules (C1, F2, F5, M1)
+#   - latex: 'c'
+#     meaning: amount concentration
+#     volume: F1
+#   - latex: 'K'
+#     meaning: equilibrium constant
+#     volume: F2
+#     local:
+#       - scope: L2
+#         meaning: carrying capacity
+#   - latex: '\mathrm{pH}'
+#     macro: '\mathrm{pH}'
+#     meaning: pH
+#     volume: F2
+#   - latex: 'k'
+#     meaning: first-order rate constant
+#     volume: F5
+#     local:
+#       - scope: F4
+#         meaning: number of groups in a comparison
+#   - latex: '\tau'
+#     macro: '\tau'
+#     meaning: time constant
+#     volume: F5
+#   - latex: 'K_\mathrm{M}'
+#     macro: 'K_\mathrm{M}'
+#     meaning: Michaelis constant
+#     concept: michaelis-constant
+#     volume: M1
+#   - latex: 'V_\mathrm{max}'
+#     macro: 'V_\mathrm{max}'
+#     meaning: maximal rate of an enzyme reaction
+#     volume: M1
+#   - latex: 'K_\mathrm{d}'
+#     macro: 'K_\mathrm{d}'
+#     meaning: dissociation constant
+#     volume: M1
+#   # Genetics (G1): alleles, crosses and strands
+#   - latex: 'A'
+#     meaning: the dominant allele of a gene; the small letter is the recessive allele
+#     volume: G1
+#     local:
+#       - scope: F1
+#         meaning: area
+#   - latex: 'a'
+#     meaning: the recessive allele of a gene; the capital letter is the dominant allele
+#     volume: G1
+#   - latex: '\times'
+#     macro: '\times'
+#     meaning: a cross between two parents, the mother first
+#     volume: G1
+#     local:
+#       - scope: F1
+#         meaning: multiplied by
+#       - scope: S1
+#         meaning: multiplied by
+#   - latex: 'F_1'
+#     macro: 'F_1'
+#     meaning: the first generation of the children of a cross
+#     volume: G1
+#   - latex: 'F_2'
+#     macro: 'F_2'
+#     meaning: the generation from a cross of the first generation with itself
+#     volume: G1
+#   - latex: 'X'
+#     meaning: the X chromosome
+#     volume: G1
+#   - latex: 'Y'
+#     meaning: the Y chromosome
+#     volume: G1
+#     local:
+#       - scope: M1
+#         meaning: fraction of sites with a ligand
+  - latex: '\tau'
+    macro: '\tau'
+    meaning: mean stay in the box
+    volume: F5
+    local:
+      - scope: F5/11-the-spike
+        meaning: time constant of a gate or of the voltage
+      - scope: F5/08-rhythms
+        meaning: delay between a state and the answer to it
+      - scope: L1/16-matter
+        meaning: residence time
+      - scope: L1/15-energy
+        meaning: mean life of the matter on a step
+  - latex: '\rho'
+    macro: '\rho'
+    meaning: resistivity of the salt water in the axon
+    volume: F5
+  - latex: '\theta'
+    macro: '\theta'
+    meaning: speed of a running spike
+    volume: F5
+    local:
+      - scope: F5/08-rhythms
+        meaning: angle on a loop
+  - latex: 't_{1/2}'
+    macro: 't_{1/2}'
+    meaning: time in which half is gone
+    volume: F5
+    local:
+      - scope: F5/16-a-model-that-others-can-run
+        meaning: day on which half of the final height is reached
+  - latex: 'b_0'
+    macro: 'b_0'
+    meaning: birth rate for each individual without crowding
+    volume: F5
+  - latex: 'd_0'
+    macro: 'd_0'
+    meaning: death rate for each individual without crowding
+    volume: F5
+  - latex: 'd_1'
+    macro: 'd_1'
+    meaning: rise of the death rate for each further individual
+    volume: F5
   # Evolution (E1), Chapter 7
   - latex: 'N'
     meaning: number of gene copies in a population
@@ -326,9 +899,344 @@ symbols:
     local:
       - scope: L5/13-counting-what-hides
         meaning: number of animals in a closed place, or of beads in a jar
+      - scope: F5/02-discrete-steps
+        meaning: number of individuals in a population
+      - scope: F5/01-what-a-model-is-for
+        meaning: number of people in all boxes of the model
+      - scope: F5/03-rates-of-change
+        meaning: number of plants in the patch
+      - scope: F5/10-epidemics
+        meaning: number of people in all boxes of the model
+      - scope: F5/04-limits-to-growth
+        meaning: number of individuals in a population
+      - scope: F5/13-space
+        meaning: number of animals on one square kilometre
+      - scope: F5/14-fitting
+        meaning: number of individuals in a population
+      - scope: F5/05-phase-lines-and-planes
+        meaning: number of individuals in a population
+      - scope: F5/08-rhythms
+        meaning: number of flies or other animals
+      - scope: L1/06-numbers-that-grow
+        meaning: number of individuals in a population
+      - scope: L1/07-limits-on-numbers
+        meaning: number of individuals in a population
+      - scope: L1/13-diversity
+        meaning: number of trees in a forest
   - latex: 'H'
     meaning: chance that two random copies differ
     volume: E1
+#   - latex: '5'''
+#     macro: '5'''
+#     meaning: the end of a strand of DNA or RNA with a free fifth carbon; a sequence is written from this end
+#     volume: G1
+#   - latex: '3'''
+#     macro: '3'''
+#     meaning: the end of a strand of DNA or RNA with a free third carbon; new letters join this end
+#     volume: G1
+#   # Statistics (F4)
+#   - latex: '\bar x'
+#     macro: '\bar x'
+#     meaning: the mean of a sample
+#     volume: F4
+#   - latex: 'p'
+#     meaning: the probability, with no real effect, of data at least as far from no effect as the data seen
+#     volume: F4
+#     local:
+#       - scope: E2
+#         meaning: allele frequency
+#       - scope: F2
+#         meaning: pressure
+#   - latex: 's'
+#     meaning: standard deviation of a sample
+#     volume: F4
+#     local:
+#       - scope: E2
+#         meaning: selection coefficient
+#   - latex: '\chi^2'
+#     macro: '\chi^2'
+#     meaning: the chi-squared statistic, the distance between counts and what a hypothesis expects
+#     volume: F4
+#   # Populations and evolution (E2, L2)
+#   - latex: 'N'
+#     meaning: number of individuals in a population
+#     volume: L2
+#   - latex: 'q'
+#     meaning: frequency of the other allele
+#     volume: E2
+#   - latex: 'N_\mathrm{e}'
+#     macro: 'N_\mathrm{e}'
+#     meaning: effective population size
+#     concept: effective-population-size
+#     volume: E2
+#   - latex: 'F_\mathrm{ST}'
+#     macro: 'F_\mathrm{ST}'
+#     meaning: fixation index
+#     concept: fixation-index
+#     volume: E2
+#   - latex: '\lambda'
+#     macro: '\lambda'
+#     meaning: finite growth rate for each time step
+#     volume: L2
+#   - latex: 'R_0'
+#     macro: 'R_0'
+#     meaning: net reproductive rate
+#     volume: L2
+#     local:
+#       - scope: H4
+#         meaning: number of new cases from one case, when nobody is immune
+#   # Bodies (A3, A8, B1, H2, P2)
+#   - latex: '\mu'
+#     macro: '\mu'
+#     meaning: specific growth rate
+#     volume: B1
+#     local:
+#       - scope: E2
+#         meaning: mutation rate
+#   - latex: 'T_\mathrm{d}'
+#     macro: 'T_\mathrm{d}'
+#     meaning: doubling time
+#     volume: B1
+#   - latex: '\Psi'
+#     macro: '\Psi'
+#     meaning: water potential
+#     concept: water-potential
+#     volume: P2
+#   - latex: 'Q_{10}'
+#     macro: 'Q_{10}'
+#     meaning: temperature coefficient of a rate
+#     volume: A3
+#   - latex: 'f_\mathrm{H}'
+#     macro: 'f_\mathrm{H}'
+#     meaning: heart rate
+#     volume: A8
+#   - latex: 't_{1/2}'
+#     macro: 't_{1/2}'
+#     meaning: drug half-life
+#     concept: drug-half-life
+#     volume: H2
+    local:
+      - scope: F5/16-a-model-that-others-can-run
+        meaning: final mean height of the plants
+      - scope: L1/17-people-in-the-web
+        meaning: height of a wave
+  # The History of Life (E4), Chapter 1
+  - latex: '\lambda'
+    macro: '\lambda'
+    meaning: factor of one step
+    volume: F5
+    local:
+      - scope: E4/01-clocks-in-rocks
+        meaning: decay constant of a kind of atom
+  - latex: 'K'
+    meaning: number at which crowding stops growth
+    volume: F5
+    local:
+      - scope: F5/11-the-spike
+        meaning: number that decides the shape of a running spike
+      - scope: F5/13-space
+        meaning: density at which births and deaths are in balance
+      - scope: F5/16-a-model-that-others-can-run
+        meaning: slope of the common logarithm in the paper of 1919
+      - scope: F5/05-phase-lines-and-planes
+        meaning: carrying capacity
+      - scope: F5/08-rhythms
+        meaning: number of animals at which growth stops
+      - scope: L1/07-limits-on-numbers
+        meaning: number at which births and deaths are equal
+  - latex: '\Delta x'
+    macro: '\Delta x'
+    meaning: width of one box of the map
+    volume: F5
+  - latex: '\Delta t'
+    macro: '\Delta t'
+    meaning: length of one step of time
+    volume: F5
+  - latex: 'f'
+    meaning: rule that turns this state into the next
+    volume: F5
+    local:
+      - scope: F5/09-two-species
+        meaning: share taken away by fishing in a unit of time
+      - scope: F5/15-criticism
+        meaning: share of the length that the followed daughter gets
+      - scope: F5/05-phase-lines-and-planes
+        meaning: rate of change as a function of the state
+  - latex: 'x^*'
+    macro: 'x^*'
+    meaning: number of prey at rest
+    volume: F5
+  - latex: 'y^*'
+    macro: 'y^*'
+    meaning: number of hunters at rest
+    volume: F5
+  - latex: '\bar{y}'
+    macro: '\bar{y}'
+    meaning: mean number of hunters over one turn
+    volume: F5
+  - latex: 'P'
+    meaning: number of pupae
+    volume: F5
+    local:
+      - scope: F5/08-rhythms
+        meaning: new adults per fly per day without a crowd
+      - scope: E4/01-clocks-in-rocks
+        meaning: number of parent atoms
+  - latex: 'A'
+    meaning: number of adults
+    volume: F5
+    local:
+      - scope: F5/15-criticism
+        meaning: area of a pond
+      - scope: F5/05-phase-lines-and-planes
+        meaning: critical size of a population
+      - scope: F5/08-rhythms
+        meaning: size of a swing
+  - latex: 'A_0'
+    macro: 'A_0'
+    meaning: area of duckweed on day 0
+    volume: F5
+  - latex: 'P_\mathrm{gross}'
+    macro: 'P_\mathrm{gross}'
+    meaning: gross production of a litre of water in a day
+    volume: L1
+  - latex: 'P_\mathrm{net}'
+    macro: 'P_\mathrm{net}'
+    meaning: net production of a litre of water in a day
+    volume: L1
+  - latex: 'e'
+    meaning: ecological efficiency of a step
+    volume: L1
+  - latex: 'B'
+    meaning: second of two lengths at birth that take turns
+    volume: F5
+    local:
+      - scope: L1/15-energy
+        meaning: biomass on a square metre
+
+  # Mathematical models in biology (F5), Chapter 9
+  - latex: 'V'
+    meaning: quantity that the simplest pair of hunter and prey keeps
+    volume: F5
+    local:
+      - scope: F5/11-the-spike
+        meaning: voltage across the membrane, counted from rest
+      - scope: F5/15-criticism
+        meaning: variance of the length at birth
+
+  # Mathematical models (F5), Chapter 15
+  - latex: 'L_b'
+    macro: 'L_b'
+    meaning: length of a cell at birth
+    volume: F5
+  - latex: 'L_d'
+    macro: 'L_d'
+    meaning: length of a cell at division
+    volume: F5
+  - latex: 'L^*'
+    macro: 'L^*'
+    meaning: length at birth at rest
+    volume: F5
+  - latex: '\Delta'
+    macro: '\Delta'
+    meaning: length that a cell of the adder adds
+    volume: F5
+#   # Cells and molecules (C1, F2, F5, M1)
+#   - latex: 'c'
+#     meaning: amount concentration
+#     volume: F1
+#   - latex: 'K'
+#     meaning: equilibrium constant
+#     volume: F2
+#     local:
+#       - scope: L2
+#         meaning: carrying capacity
+#   - latex: '\mathrm{pH}'
+#     macro: '\mathrm{pH}'
+#     meaning: pH
+#     volume: F2
+#   - latex: 'k'
+#     meaning: first-order rate constant
+#     volume: F5
+#     local:
+#       - scope: F4
+#         meaning: number of groups in a comparison
+#   - latex: '\tau'
+#     macro: '\tau'
+#     meaning: time constant
+#     volume: F5
+#   - latex: 'K_\mathrm{M}'
+#     macro: 'K_\mathrm{M}'
+#     meaning: Michaelis constant
+#     concept: michaelis-constant
+#     volume: M1
+#   - latex: 'V_\mathrm{max}'
+#     macro: 'V_\mathrm{max}'
+#     meaning: maximal rate of an enzyme reaction
+#     volume: M1
+#   - latex: 'K_\mathrm{d}'
+#     macro: 'K_\mathrm{d}'
+#     meaning: dissociation constant
+#     volume: M1
+#   # Genetics (G1): alleles, crosses and strands
+#   - latex: 'A'
+#     meaning: the dominant allele of a gene; the small letter is the recessive allele
+#     volume: G1
+#     local:
+#       - scope: F1
+#         meaning: area
+#   - latex: 'a'
+#     meaning: the recessive allele of a gene; the capital letter is the dominant allele
+#     volume: G1
+#   - latex: '\times'
+#     macro: '\times'
+#     meaning: a cross between two parents, the mother first
+#     volume: G1
+#     local:
+#       - scope: F1
+#         meaning: multiplied by
+#       - scope: S1
+#         meaning: multiplied by
+#   - latex: 'F_1'
+#     macro: 'F_1'
+#     meaning: the first generation of the children of a cross
+#     volume: G1
+#   - latex: 'F_2'
+#     macro: 'F_2'
+#     meaning: the generation from a cross of the first generation with itself
+#     volume: G1
+#   - latex: 'X'
+#     meaning: the X chromosome
+#     volume: G1
+#   - latex: 'Y'
+#     meaning: the Y chromosome
+#     volume: G1
+#     local:
+#       - scope: M1
+#         meaning: fraction of sites with a ligand
+  - latex: 'P_0'
+    macro: 'P_0'
+    meaning: number of parent atoms at the start
+    volume: E4
+  # Mathematical models in biology (F5), Chapter 3
+  - latex: 'g'
+    meaning: rate of loss for each thing in the box
+    volume: F5
+    local:
+      - scope: F5/11-the-spike
+        meaning: conductance of one unit of area of the membrane
+      - scope: F5/12-small-numbers
+        meaning: rate of loss for each one
+      - scope: F5/08-rhythms
+        meaning: loss rate
+  - latex: '\bar g'
+    macro: '\bar g'
+    meaning: greatest conductance of one unit of area of the membrane
+    volume: F5
+  - latex: 'K_\mathrm{half}'
+    macro: 'K_\mathrm{half}'
+    meaning: half point of a Hill curve
+    volume: F5
 #   - latex: '5'''
 #     macro: '5'''
 #     meaning: the end of a strand of DNA or RNA with a free fifth carbon; a sequence is written from this end

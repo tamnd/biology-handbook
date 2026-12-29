@@ -1,0 +1,10 @@
+key: noaamlo
+type: web
+authors: [Xin Lan]
+title: 'Trends in Atmospheric Carbon Dioxide: monthly means at Mauna Loa'
+publisher: 'NOAA Global Monitoring Laboratory'
+url: https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_mlo.csv
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'File created on 16 December 2026. The months from March 1958 to April 1974 are from C. David Keeling of the Scripps Institution of Oceanography. After the eruption of November 2022 the months to July 2023 are from Maunakea, about 21 miles north.'

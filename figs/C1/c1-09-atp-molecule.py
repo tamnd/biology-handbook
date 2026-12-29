@@ -1,6 +1,6 @@
 """C1, Chapter 9, fig:atp-molecule (01-the-common-currency.md). ATP drawn as blocks: a base (adenine) joined to a
 five-sided sugar (ribose), with a chain of three round phosphate groups reaching to the right. The bond to the last
-phosphate is a thick wavy line, marked as the bond the cell spends. A schematic, not to scale."""
+phosphate is a thick wavy line, marked as the place where the last phosphate comes off. A schematic, not to scale."""
 
 import numpy as np
 
@@ -23,7 +23,7 @@ def ring(c, cx, cy, r, n, start):
         alt="A molecule drawn as three blocks in a row joined to a base. On the left are two joined rings marked"
             " adenine, joined to a five-sided sugar marked ribose. From the sugar a chain of three round phosphate"
             " groups reaches to the right. The bond to the last phosphate is drawn as a thick wavy line and"
-            " marked: energy is set free here.")
+            " marked: the last phosphate comes off here.")
 def atp_molecule(c):
     inches(c, 3.75, 1.75)
     y, pale = 0.86, tint("ink", 0.9)
@@ -43,7 +43,7 @@ def atp_molecule(c):
     five = ring((1.32, y), 0.22, 5, 90)
     c.polygon(five, fill=pale, color="ink", width=1.1)
     c.text((1.32, y - 0.27), "ribose", pos="below", gap=0)
-    # The three phosphates, and the bond that the cell spends.
+    # The three phosphates, and the bond to the last one.
     xs, r = (1.98, 2.5, 3.32), 0.19
     c.segment(five[4], (xs[0], y), color="ink", width=1.1)
     c.segment((xs[0], y), (xs[1], y), color="ink", width=1.1)
@@ -54,7 +54,7 @@ def atp_molecule(c):
         c.circle((x, y), r, fill=pale, color="ink", width=1.1)
         c.text((x, y), "P", pos="center")
     lead(c, (2.91, y + 0.36), (2.91, y + 0.09))
-    lines(c, (2.91, y + 0.36), r"energy is set\\free here", pos="above", color=ATP, gap=1.0)
+    lines(c, (2.91, y + 0.36), r"the last phosphate\\comes off here", pos="above", color=ATP, gap=1.0)
     for x, h in ((xs[0] - r, 0.05), (xs[2] + r, 0.05)):
         c.segment((x, y - 0.3), (x, y - 0.3 + h), color="muted", width=0.7)
     c.segment((xs[0] - r, y - 0.3), (xs[2] + r, y - 0.3), color="muted", width=0.7)

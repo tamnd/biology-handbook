@@ -1,0 +1,12 @@
+key: sandve2013
+type: article
+authors: [Geir Kjetil Sandve, Anton Nekrutenko, James Taylor, Eivind Hovig]
+title: 'Ten simple rules for reproducible computational research'
+journal: 'PLoS Computational Biology'
+volume: 9
+number: 10
+year: 2013
+pages: 'e1003285'
+doi: 10.1371/journal.pcbi.1003285
+open: true
+note: 'Page read.'

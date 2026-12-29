@@ -1,0 +1,30 @@
+code: E4
+title: The History of Life
+slug: the-history-of-life
+description: >-
+  For most of its history, life was too small to see. Then came bodies, shells, forests, limbs and wings, and five great losses. This volume tells the story in order, from the first traces in rock to the end of the last ice age. It starts with the clocks in the rocks and with the long chance that turns a body into a fossil, because each later chapter depends on both. Then it goes forward in time: the gas that changed the world, cells with a nucleus, the seas of the Cambrian, green land, fish with fingers, coal forests, the greatest loss, dinosaurs, one bad day, and the mammals after it. At each step it asks how we know, how wide the range of the date is, and what is still argued. The reader puts 25 events on a paper strip of ten metres, with their ranges and their evidence, and at the end checks a news story about a fossil against the rock.
+level: undergraduate
+year: 2
+budget: 440
+prerequisites: [E1, A1]
+math3: []
+physics3: []
+lean_lib: E4
+status: draft
+chapters:
+  - 01-clocks-in-rocks
+  - 02-how-a-body-becomes
+  - 03-the-first-traces
+  - 04-the-gas-that-changed-the-world
+  - 05-cells-with-a-nucleus
+  - 06-ice-and-the-first-large-bodies
+  - 07-the-cambrian-seas
+  - 08-shells-and-the-first-great-loss
+  - 09-green-land
+  - 10-from-fins-to-limbs
+  - 11-coal-forests-and-eggs
+  - 12-the-greatest-loss
+  - 13-the-mesozoic-world
+  - 14-the-day-of-the-asteroid
+  - 15-the-world-after
+  - 16-what-the-whole-record-says

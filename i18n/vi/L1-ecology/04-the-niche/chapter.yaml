@@ -1,0 +1,11 @@
+title: Ổ sinh thái
+source: content/L1-ecology/04-the-niche/chapter.yaml
+source_hash: "22de7178"
+translator: agent:l1-ch04
+reviewed_by: ""
+budget: 28
+concepts: [ecological-niche, fundamental-niche, realised-niche]
+figures: [l1-04-opening-plate, l1-04-chapter-map, l1-04-two-jobs, l1-04-shrimp-grid, l1-04-sloping-bed, l1-04-two-niches, l1-04-three-circles, l1-04-dots-to-map, l1-04-bulbul-map, l1-04-summary]
+sims: []
+data: [bulbul-map, shrimp-larvae, water-table-grasses]
+sources: [afkhami2014, atwater2018, bartelheimer2016, bates2021, booth2014, cnpsradiata, colwell2009, elton1927, gbifbulbul2026, grinnell1910, grinnell1917, hector2012, holekamp1997, hughes2021, hutchinson1957, nasapower2026, naturalearth2024, perret2019, petitpierre2012, phillips2009, rogers2004, roth2003, sandifer1973, soberon2005, tingley2009, trappes2021]

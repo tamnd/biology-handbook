@@ -1,0 +1,9 @@
+key: worldbankbel
+type: database
+authors: [World Bank]
+title: 'Population, total: Belgium'
+publisher: 'World Bank Open Data'
+url: https://api.worldbank.org/v2/country/BEL/indicator/SP.POP.TOTL
+accessed: 2026-12-29
+open: true
+note: 'Population of Belgium in 2024: 11,850,296. The record was read.'

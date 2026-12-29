@@ -1,0 +1,8 @@
+# simulated from made-up numbers: go run ./F5/predprey -a 1 -b 0.02 -c 0.5 -d 0.001 -prey 1000 -hunters 50 -fishing 0 -years 40 -step 0.02 -out F5/predprey/out
+fishing_rate,mean_prey,mean_hunters,years_of_a_round
+0,500,50,9.22974
+0.1,600,45,8.74674
+0.2,700,40,8.53138
+0.3,800,35,8.53138
+0.4,900,30,8.74674
+0.5,1000,25,9.22974

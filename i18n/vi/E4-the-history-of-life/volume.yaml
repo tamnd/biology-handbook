@@ -1,0 +1,34 @@
+code: E4
+title: Lịch sử sự sống
+slug: the-history-of-life
+source: content/E4-the-history-of-life/volume.yaml
+source_hash: "469ca608"
+translator: agent:e4-setup
+reviewed_by: ""
+description: >-
+  Trong phần lớn lịch sử của mình, sự sống quá nhỏ để mắt thấy được. Rồi các cơ thể lớn, vỏ, rừng, chi và cánh xuất hiện, cùng với năm lần mất mát lớn. Tập sách này kể câu chuyện theo thứ tự, từ những dấu vết đầu tiên trong đá đến cuối kỉ băng hà gần đây nhất. Sách bắt đầu với những chiếc đồng hồ trong đá và với chuỗi may rủi dài biến một cơ thể thành hoá thạch, vì mọi chương sau đều dựa vào hai điều đó. Sau đó sách đi xuôi theo thời gian: chất khí làm thay đổi thế giới, những tế bào có nhân, biển kỉ Cambri, đất liền xanh, loài cá có ngón, rừng than, mất mát lớn nhất, khủng long, một ngày tồi tệ, và các loài thú sau ngày đó. Ở mỗi bước, sách hỏi làm sao ta biết, khoảng của niên đại rộng bao nhiêu, và điều gì còn đang được tranh luận. Người đọc đặt 25 sự kiện lên một dải giấy dài mười mét, kèm khoảng niên đại và bằng chứng, và cuối cùng đối chiếu một bản tin về hoá thạch với đá.
+level: undergraduate
+year: 2
+budget: 440
+prerequisites: [E1, A1]
+math3: []
+physics3: []
+lean_lib: E4
+status: draft
+chapters:
+  - 01-clocks-in-rocks
+  - 02-how-a-body-becomes
+  - 03-the-first-traces
+  - 04-the-gas-that-changed-the-world
+  - 05-cells-with-a-nucleus
+  - 06-ice-and-the-first-large-bodies
+  - 07-the-cambrian-seas
+  - 08-shells-and-the-first-great-loss
+  - 09-green-land
+  - 10-from-fins-to-limbs
+  - 11-coal-forests-and-eggs
+  - 12-the-greatest-loss
+  - 13-the-mesozoic-world
+  - 14-the-day-of-the-asteroid
+  - 15-the-world-after
+  - 16-what-the-whole-record-says

@@ -1,0 +1,12 @@
+key: gutenkunst2007
+type: article
+authors: [Ryan N. Gutenkunst, Joshua J. Waterfall, Fergal P. Casey, Kevin S. Brown, Christopher R. Myers, James P. Sethna]
+title: 'Universally sloppy parameter sensitivities in systems biology models'
+journal: PLoS Computational Biology
+volume: 3
+number: 10
+year: 2007
+pages: '1871-1878'
+doi: 10.1371/journal.pcbi.0030189
+open: true
+note: 'Models of cells from the literature: many of their parameters stay poorly fixed by fits, while some predictions are well fixed. Read as the abstract.'

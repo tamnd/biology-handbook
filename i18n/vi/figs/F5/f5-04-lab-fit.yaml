@@ -1,0 +1,11 @@
+# F5, Chapter 4, fig:f5-04-lab-fit. Số liệu mô phỏng cho bài thực hành.
+"days": "ngày"
+"fronds in a cup": "số cánh trong cốc"
+"no limit": "không giới hạn"
+"new per frond, per day": "cánh mới, mỗi cánh, mỗi ngày"
+"thinned": "tỉa thưa"
+"crowded": "chen chúc"
+"0.1": "0,1"
+"0.2": "0,2"
+"0.3": "0,3"
+"Two graphs of simulated data. Panel a: mean fronds in a crowded cup against days, 13 dots from 5 at day 0 to about 128 from day 20 on. An S-shaped line levels off at 132, and a dashed line without a limit leaves the graph before day 12. Panel b: growth for each frond per day against the mean number of fronds. Twelve filled dots fall from 0.28 at the left to about zero at 128, along a straight line from 0.31 to zero at 132. Twelve hollow dots, the thinned cups, stay at the left between 0.15 and 0.32.": "Hai đồ thị của số liệu mô phỏng. Hình a: số cánh bèo trung bình trong một cốc chen chúc theo ngày, 13 chấm từ 5 ở ngày 0 tới khoảng 128 từ ngày 20 trở đi. Một đường chữ S nằm ngang dần ở 132, và một đường đứt nét không giới hạn ra khỏi đồ thị trước ngày 12. Hình b: tăng trưởng của mỗi cánh bèo mỗi ngày theo số cánh bèo trung bình. Mười hai chấm đặc hạ từ 0,28 ở bên trái xuống gần không ở 128, dọc theo một đường thẳng từ 0,31 tới không ở 132. Mười hai chấm rỗng, các cốc tỉa thưa, ở lại bên trái trong khoảng 0,15 tới 0,32."

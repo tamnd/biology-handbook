@@ -1,0 +1,9 @@
+pairs_low,pairs_high,percent_lost,source,doi,note
+1,3,45,diamond1980,,read from a graph
+4,10,30,diamond1980,,read from a graph
+11,30,8,diamond1980,,read from a graph
+31,100,13,diamond1980,,read from a graph
+101,300,0,diamond1980,,read from a graph
+301,1000,5,diamond1980,,read from a graph
+1001,3000,0,diamond1980,,read from a graph
+3001,10000,0,diamond1980,,read from a graph

@@ -1,0 +1,10 @@
+key: pbdbgenera2026
+type: web
+authors: ['The Paleobiology Database']
+title: 'Marine animal genera by interval, Cambrian to Carboniferous (query of the diversity service)'
+publisher: 'The Paleobiology Database'
+url: https://paleobiodb.org/data1.2/occs/diversity.csv?count=genera&pres=regular&envtype=marine&base_name=Metazoa&interval=Cambrian,Carboniferous&time_reso=stage
+year: 2026
+accessed: 2026-12-28
+open: true
+note: 'Counts of genera by stage and by epoch, under CC0 1.0. The counts are in the data set E4/ordovician-genera of this handbook.'

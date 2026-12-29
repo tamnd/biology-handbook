@@ -1,0 +1,9 @@
+# simulated from made-up numbers, times in million years: go run ./E4/last-fossil -species 50 -finds 9 -range 10 -repeats 20000 -seed 1 -out E4/last-fossil/out
+finds,simulated_mean_gap,exact_mean_gap,simulated_spread,exact_spread
+1,5.01237,5,2.8951,2.88675
+2,3.31198,3.33333,2.36016,2.35702
+4,2.0034,2,1.6389,1.63299
+9,0.993165,1,0.896808,0.904534
+19,0.494484,0.5,0.469628,0.475595
+49,0.198179,0.2,0.194506,0.196039
+99,0.0997597,0.1,0.0989039,0.099005

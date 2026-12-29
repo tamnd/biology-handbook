@@ -1,0 +1,7 @@
+title: Fitting
+budget: 28
+concepts: [model-fitting, likelihood-function, maximum-likelihood, identifiability]
+figures: [f5-14-opening-plate, f5-14-chapter-map, f5-14-fit-loop, f5-14-misfit-curve, f5-14-straight-line, f5-14-likelihood, f5-14-interval, f5-14-valley, f5-14-births-deaths, f5-14-scales, f5-14-summary]
+sims: [trade]
+data: [michaelis-menten-1913]
+sources: [aldrich1997, cwsfws2005, dowd1965, edelsteinkeshet2005, fisher1922, gutenkunst2007, johnson2011, lineweaver1934, louca2020, michaelis1913, perelson1996, perkins2012, raue2009, student1907]

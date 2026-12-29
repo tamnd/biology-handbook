@@ -38,6 +38,21 @@ The first pull request of each one adds a row here.
 | [`F12/hundred`](F12/hundred/README.md) | F12, 14 | one hundred people with and without a medicine, and trials with two groups | from 4 to 3 in 100 is exactly one quarter less and 1 person in 100; the trials agree with the exact chance |
 | [`F12/luck`](F12/luck/README.md) | F12, 16 | charms that do nothing, tested with 30 tosses each | 20 right calls or more come by luck 4.94 times in 100, counted in whole numbers |
 | [`F12/bucket`](F12/bucket/README.md) | F12, 7 | young mosquitoes in a bucket that is emptied each week, with measured times | none leaves when they need 7 days or more; the share that leaves in the other cases follows an exact formula |
+| [`F5/logistic`](F5/logistic/README.md) | F5, 4 | growth to a limit: the closed solution, Runge-Kutta (`lib/ode`) and straight steps | the closed solution within 1e-5 of the limit; the errors fall by 16 and by 2 for half the step |
+| [`F5/predprey`](F5/predprey/README.md) | F5, 9 | the equations of Lotka and Volterra (`lib/ode`), with fishing | the constant V within 1e-8 in 100 years; the means over a round are c/d and a/b |
+| [`F5/outbreak`](F5/outbreak/README.md) | F5, 10 | susceptible, infected and recovered people (`lib/ode`), with no chance | the final share z = 1 - e^(-R0 z), and the peak where the susceptible share is 1/R0 |
+| [`F5/birthdeath`](F5/birthdeath/README.md) | F5, 12 | molecules made and lost one at a time in many cells (`lib/ssa`) | the mean and the variance are both k/g, over 100 seeds |
+| [`F5/front`](F5/front/README.md) | F5, 13 | diffusion and logistic growth on a line (`lib/grid`) | the speed comes close to 2 sqrt(rD) from below, and the gap is 3/(4rt) of it |
+| [`F5/trade`](F5/trade/README.md) | F5, 14 | colonies of cells that divide and die (`lib/ssa`), and a fit of both rates | the means fix b - d only, for 101 pairs of rates; the variances give b + d |
+| [`L1/quadrat`](L1/quadrat/README.md) | L1, 1 | squares thrown on plants that stand at random, in families or evenly | the variance over the mean is 1 for plants at random, and has its exact value for the other two fields |
+| [`L1/crowd`](L1/crowd/README.md) | L1, 7 | births and deaths with crowding in many ponds, one event at a time (`lib/ssa`) | the growth is fastest at half of the limit, where it is r K/4; empty ponds as the master equation says |
+| [`L1/lottery`](L1/lottery/README.md) | L1, 13 | trees that die and are replaced by lot, with no differences between species | all 243 forests of 5 trees in fractions; the chance that two trees differ falls by 1 - 2/(J (J - 1)) at each death |
+| [`L1/foodchain`](L1/foodchain/README.md) | L1, 15 | energy that goes up a chain of eaters, day by day, with no chance | step n builds e^(n-1) of what the plants build; plants = heat + dead matter + living stock on each day |
+| [`L1/carbonatom`](L1/carbonatom/README.md) | L1, 16 | one carbon atom that goes from pool to pool, with measured pools and flows | the mean stay is the pool over the flow; the share of time in a pool is its share of the carbon |
+| [`E4/decay-clock`](E4/decay-clock/README.md) | E4, 1 | parent atoms that decay one by one, and the age that the atoms give | equal numbers of parent and daughter give exactly one half-life; the spread for small crystals has its exact value |
+| [`E4/strip-scale`](E4/strip-scale/README.md) | E4, 1 | ages turned into places on a paper strip, with no chance | 300,000 years are 0.66 mm on ten metres, in fractions 150/227; equal times have equal lengths |
+| [`E4/last-fossil`](E4/last-fossil/README.md) | E4, 14 | finds at random in the true range of species that all end on one day | the mean gap is L/(n + 1), also with every way to put the finds into cells; the last finds fade out as the exact curve says |
+| [`E4/sampling-curve`](E4/sampling-curve/README.md) | E4, 16 | fossils drawn from two worlds that do not change | the mean count is the sum of 1 - (1 - p)^n, by every sequence of draws; it never falls and never passes S; equal samples give the right order when raw counts do not |
 
 ## Shared packages
 
@@ -50,12 +65,12 @@ A model that several volumes use is a package in `sims/lib/`, with its own tests
 | `lib/ssa` | reactions one event at a time, by the exact method of Gillespie | the Poisson and the binomial distribution, the master equation |
 | `lib/wf` | the Wright-Fisher model: drift and selection of one allele | the chance of fixation, the loss of variety |
 | `lib/grid` | diffusion and reaction on a grid, with a stable step | an exact solution on a line and on a square, the total, 2nDt |
+| `lib/kinetics` | rates of reactions and of enzymes: logistic growth, Hill, Michaelis and Menten, making and loss, births and deaths for `lib/ssa` | the logistic curve solves its equation; the doses for 90 and 10 percent have the ratio 81^(1/n); the exact mean and variance of births and deaths |
 
 The other packages of the plan are:
 
 | Package | What it holds | First volumes |
 | --- | --- | --- |
-| `lib/kinetics` | rates of reactions and of enzymes | F5, M1 |
 | `lib/popgen` | alleles in a population: drift, selection, mutation, migration | E2 |
 | `lib/pop` | growth of populations, and predators with prey | L2 |
 | `lib/epi` | the spread of an infection | H4, H9 |

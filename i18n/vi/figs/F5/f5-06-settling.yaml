@@ -1,0 +1,13 @@
+# F5, Chapter 6, fig:f5-06-settling. Tốc độ đi tới cân bằng.
+"minutes": "phút"
+"share of receptors that are full": "phần thụ thể đầy"
+"ligand in nmol/L": "ligand, nmol/L"
+"rate, in 0.001 per second": "tốc độ, 0,001 mỗi giây"
+"slope $k_\\mathrm{on}$": "độ dốc $k_\\mathrm{on}$"
+"2.24 nmol/L": "2,24 nmol/L"
+"22.4 nmol/L": "22,4 nmol/L"
+"224 nmol/L": "224 nmol/L"
+"$k_\\mathrm{off}$": "$k_\\mathrm{off}$"
+"(a)~the wait, for three strengths": "(a)~thời gian chờ, ba nồng độ"
+"(b)~the rate of settling": "(b)~tốc độ đi tới cân bằng"
+"a: share of full receptors against time, 0 to 40 minutes. Three curves go flat at 0.09, 0.50 and 0.91. An open circle marks half of each level, at 9.5, 5.3 and 1.0 minutes. b: the rate of settling against the ligand, a straight line from 1.1 to 6.0 thousandths per second at 100 nanomoles in a litre.": "a: phần thụ thể đầy theo thời gian, từ 0 tới 40 phút. Ba đường cong nằm ngang dần ở 0,09; 0,50 và 0,91. Một vòng tròn rỗng đánh dấu một nửa của mỗi mức, ở 9,5; 5,3 và 1,0 phút. b: tốc độ đi tới cân bằng theo lượng ligand, một đường thẳng từ 1,1 tới 6,0 phần nghìn mỗi giây ở 100 nanomol trong một lít."

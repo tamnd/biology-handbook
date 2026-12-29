@@ -1,0 +1,31 @@
+code: L1
+title: Ecology
+slug: ecology
+description: >-
+  One pond holds clear water and fish, and the next pond holds green soup. Ecology asks why. What decides where a living thing is found and how many there are, and what flows between it and all the others? This volume gives the whole subject once, from one ant on a wall to the carbon of the planet. It starts with a place to live: climate, limits, the niche and the ways to spend a life. Then it takes populations, and what happens when two species share one shore, one leaf or one body. After that come the communities, with their webs, their fires and their many kinds, and at the end the energy that flows through a pond and the matter that goes round in it. Each large claim stands beside the field test that supports it, and some famous stories turn out to be less settled than their films say. The reader takes one real place, explains it at four levels, and proposes an experiment that could show the explanation to be wrong.
+level: undergraduate
+year: 2
+budget: 450
+prerequisites: [E1, F4]
+math3: []
+physics3: []
+lean_lib: L1
+status: draft
+chapters:
+  - 01-the-questions-of-ecology
+  - 02-climate-makes-biomes
+  - 03-limits
+  - 04-the-niche
+  - 05-life-histories
+  - 06-numbers-that-grow
+  - 07-limits-on-numbers
+  - 08-competition
+  - 09-eaters-and-eaten
+  - 10-living-in-and-with-others
+  - 11-food-webs
+  - 12-after-the-fire
+  - 13-diversity
+  - 14-patches-on-a-map
+  - 15-energy
+  - 16-matter
+  - 17-people-in-the-web

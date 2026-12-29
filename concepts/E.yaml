@@ -597,21 +597,343 @@
   term:
     en: geological time scale
     vi: thang thời gian địa chất
-  home: E4/01-clocks-in-rocks
-  prerequisites: []
+  home: E4/01-clocks-in-rocks/06-ash-between-fossils
+  prerequisites: [golden-spike]
   first_met: S8
 - id: radiometric-dating
   term:
     en: radiometric dating
-  home: E4/01-clocks-in-rocks
-  prerequisites: [geological-time-scale]
+    vi: định tuổi phóng xạ
+  home: E4/01-clocks-in-rocks/04-from-atoms-to-years
+  prerequisites: [decay-constant]
 - id: fossil
   term:
     en: fossil
     vi: hoá thạch
-  home: E4/02-how-a-body-becomes
+  home: E4/02-how-a-body-becomes/03-a-leaf-in-river-clay
   prerequisites: [geological-time-scale]
   first_met: S8
+- id: superposition
+  term:
+    en: superposition of layers
+    vi: sự chồng lớp
+  home: E4/01-clocks-in-rocks/01-red-rock-on-grey
+  prerequisites: []
+- id: index-fossil
+  term:
+    en: index fossil
+    vi: hoá thạch chỉ đạo
+  forms:
+    en: [index fossils]
+  home: E4/01-clocks-in-rocks/02-graptolites-tell-the-layer
+  prerequisites: [superposition]
+- id: unconformity
+  term:
+    en: unconformity
+    vi: bất chỉnh hợp
+  forms:
+    en: [unconformities]
+  home: E4/01-clocks-in-rocks/01-red-rock-on-grey
+  prerequisites: [superposition]
+- id: decay-constant
+  term:
+    en: decay constant
+    vi: hằng số phân rã
+  forms:
+    en: [decay constants]
+  home: E4/01-clocks-in-rocks/03-a-crystal-that-traps-uranium
+  prerequisites: []
+- id: concordant-ages
+  term:
+    en: concordant ages
+    vi: tuổi khớp nhau
+  home: E4/01-clocks-in-rocks/05-two-clocks-in-one-crystal
+  prerequisites: [radiometric-dating]
+- id: golden-spike
+  term:
+    en: golden spike
+    vi: đinh vàng
+  forms:
+    en: [golden spikes]
+  home: E4/01-clocks-in-rocks/06-ash-between-fossils
+  prerequisites: [index-fossil]
+- id: taphonomy
+  term:
+    en: taphonomy
+    vi: mai táng học
+  home: E4/02-how-a-body-becomes/01-a-seal-on-the-tide-line
+  prerequisites: []
+- id: lagerstatte
+  term:
+    en: rare bed with soft parts
+    vi: tầng hiếm giữ được phần mềm
+  forms:
+    en: [rare beds with soft parts]
+  home: E4/02-how-a-body-becomes/04-beds-that-kept-soft-parts
+  prerequisites: [taphonomy]
+- id: trace-fossil
+  term:
+    en: trace fossil
+    vi: hoá thạch dấu vết
+  forms:
+    en: [trace fossils]
+  home: E4/02-how-a-body-becomes/05-the-hand-in-the-sandstone
+  prerequisites: [fossil]
+- id: stromatolite
+  term:
+    en: stromatolite
+    vi: stromatolite
+  forms:
+    en: [stromatolites]
+  home: E4/03-the-first-traces/01-the-mounds-of-shark-bay
+  prerequisites: []
+- id: microbial-mat
+  term:
+    en: microbial mat
+    vi: thảm vi sinh vật
+  forms:
+    en: [microbial mats]
+  home: E4/03-the-first-traces/01-the-mounds-of-shark-bay
+  prerequisites: [prokaryote]
+- id: microfossil
+  term:
+    en: microfossil
+    vi: vi hoá thạch
+  forms:
+    en: [microfossils]
+  home: E4/03-the-first-traces/05-threads-in-the-apex-chert
+  prerequisites: [fossil]
+- id: isotope-fractionation
+  term:
+    en: isotope fractionation
+    vi: phân đoạn đồng vị
+  home: E4/03-the-first-traces/04-light-carbon-in-old-rock
+  prerequisites: []
+- id: present-atmospheric-level
+  term:
+    en: present atmospheric level
+    vi: mức khí quyển hiện nay
+  home: E4/04-the-gas-that-changed-the-world/01-river-grains-without-oxygen
+  prerequisites: []
+- id: red-bed
+  term:
+    en: red bed
+    vi: lớp đá đỏ
+  forms:
+    en: [red beds]
+  home: E4/04-the-gas-that-changed-the-world/01-river-grains-without-oxygen
+  prerequisites: []
+- id: mass-independent-fractionation
+  term:
+    en: mass-independent fractionation
+    vi: phân đoạn không theo khối lượng
+  home: E4/04-the-gas-that-changed-the-world/02-sulfur-remembers-the-air
+  prerequisites: [isotope-fractionation]
+- id: great-oxidation-event
+  term:
+    en: Great Oxidation Event
+    vi: Sự kiện Oxi hoá Lớn
+  home: E4/04-the-gas-that-changed-the-world/02-sulfur-remembers-the-air
+  prerequisites: [mass-independent-fractionation, present-atmospheric-level]
+- id: banded-iron-formation
+  term:
+    en: banded iron formation
+    vi: thành hệ sắt phân dải
+  forms:
+    en: [banded iron formations]
+  home: E4/04-the-gas-that-changed-the-world/03-the-iron-in-old-seas
+  prerequisites: []
+- id: oxygenic-photosynthesis
+  term:
+    en: photosynthesis that makes oxygen
+    vi: quang hợp tạo oxygen
+  forms:
+    en: [oxygenic photosynthesis]
+  home: E4/04-the-gas-that-changed-the-world/04-who-made-the-oxygen
+  prerequisites: []
+- id: molecular-fossil
+  term:
+    en: molecular fossil
+    vi: hoá thạch phân tử
+  forms:
+    en: [molecular fossils]
+  home: E4/05-cells-with-a-nucleus/03-fat-that-became-stone
+  prerequisites: [fossil]
+- id: acritarch
+  term:
+    en: acritarch
+    vi: acritarch
+  forms:
+    en: [acritarchs]
+  home: E4/05-cells-with-a-nucleus/01-a-wall-with-spines
+  prerequisites: [microfossil]
+- id: snowball-earth
+  term:
+    en: snowball Earth
+  home: E4/06-ice-and-the-first-large-bodies/02-a-white-planet
+  prerequisites: []
+- id: stem-group
+  term:
+    en: stem group
+    vi: nhóm thân
+  forms:
+    en: [stem groups]
+  home: E4/07-the-cambrian-seas/06-stem-and-crown
+  prerequisites: [clade]
+- id: crown-group
+  term:
+    en: crown group
+    vi: nhóm chỏm
+  forms:
+    en: [crown groups]
+  home: E4/07-the-cambrian-seas/06-stem-and-crown
+  prerequisites: [clade]
+- id: small-shelly-fauna
+  term:
+    en: small shelly fossils
+    vi: hoá thạch vỏ nhỏ
+  home: E4/07-the-cambrian-seas/02-small-shells-and-holes
+  prerequisites: [fossil]
+- id: ordovician-radiation
+  term:
+    en: Ordovician radiation
+  home: E4/08-shells-and-the-first-great-loss/04-the-ordovician-rise
+  prerequisites: []
+- id: cryptospore
+  term:
+    en: cryptospore
+    vi: bào tử ẩn
+  forms:
+    en: [cryptospores]
+  home: E4/09-green-land/01-spores-before-plants
+  prerequisites: [microfossil]
+- id: fin-ray
+  term:
+    en: fin ray
+    vi: tia vây
+  forms:
+    en: [fin rays]
+  home: E4/10-from-fins-to-limbs/01-a-fish-with-an-arm
+  prerequisites: [vertebrate]
+- id: digit
+  term:
+    en: digit
+    vi: ngón
+  forms:
+    en: [digits]
+  home: E4/10-from-fins-to-limbs/03-eight-fingers
+  prerequisites: [tetrapod]
+- id: fossil-soil
+  term:
+    en: fossil soil
+    vi: đất hoá thạch
+  forms:
+    en: [fossil soils]
+  home: E4/09-green-land/06-roots-and-the-first-forests
+  prerequisites: [fossil]
+- id: ghost-lineage
+  term:
+    en: ghost lineage
+    vi: dòng ma
+  forms:
+    en: [ghost lineages]
+  home: E4/10-from-fins-to-limbs/05-tracks-in-a-quarry
+  prerequisites: [fossil]
+- id: synapsid
+  term:
+    en: synapsid
+    vi: động vật một cung bên
+  forms:
+    en: [synapsids]
+  home: E4/11-coal-forests-and-eggs/05-holes-behind-the-eye
+  prerequisites: [amniote]
+- id: amniote
+  term:
+    en: amniote
+    vi: động vật có màng ối
+  forms:
+    en: [amniotes]
+  home: E4/11-coal-forests-and-eggs/04-an-egg-for-dry-land
+  prerequisites: [tetrapod]
+- id: temporal-opening
+  term:
+    en: temporal opening
+    vi: hốc thái dương
+  forms:
+    en: [temporal openings]
+  home: E4/11-coal-forests-and-eggs/05-holes-behind-the-eye
+  prerequisites: [amniote]
+- id: therapsid
+  term:
+    en: therapsid
+    vi: cung thú
+  forms:
+    en: [therapsids]
+  home: E4/11-coal-forests-and-eggs/06-the-sail-of-dimetrodon
+  prerequisites: [synapsid]
+- id: large-igneous-province
+  term:
+    en: large igneous province
+  forms:
+    en: [large igneous provinces]
+  home: E4/12-the-greatest-loss/03-fire-in-siberia
+  prerequisites: []
+- id: ocean-anoxia
+  term:
+    en: loss of oxygen in the sea
+  home: E4/12-the-greatest-loss/05-water-without-oxygen
+  prerequisites: []
+- id: archosaur
+  term:
+    en: archosaur
+  forms:
+    en: [archosaurs]
+  home: E4/13-the-mesozoic-world/01-an-ash-bed-and-the-first-dinosaurs
+  prerequisites: [amniote]
+- id: signor-lipps-effect
+  term:
+    en: Signor-Lipps effect
+  home: E4/14-the-day-of-the-asteroid/06-why-the-last-finds-stop-too-early
+  prerequisites: [fossil]
+- id: iridium-layer
+  term:
+    en: iridium layer
+  home: E4/14-the-day-of-the-asteroid/01-a-thin-clay-at-gubbio
+  prerequisites: []
+- id: megafauna
+  term:
+    en: megafauna
+    vi: động vật cỡ lớn
+  home: E4/15-the-world-after/06-why-are-there-no-mammoths
+  prerequisites: []
+- id: adaptive-radiation
+  term:
+    en: adaptive radiation
+    vi: toả nhánh thích nghi
+  forms:
+    en: [adaptive radiations]
+  home: E4/15-the-world-after/01-mammals-in-the-empty-world
+  prerequisites: []
+- id: living-fossil
+  term:
+    en: living fossil
+    vi: hoá thạch sống
+  forms:
+    en: [living fossils]
+  home: E4/16-what-the-whole-record-says/05-the-fish-that-had-not-died-out
+  prerequisites: [fossil]
+- id: sampling-standardisation
+  term:
+    en: sampling to equal size
+    vi: lấy mẫu cùng cỡ
+  home: E4/16-what-the-whole-record-says/02-more-shells-more-kinds
+  prerequisites: [fossil]
+- id: pull-of-the-recent
+  term:
+    en: pull of the Recent
+    vi: sức kéo của hiện tại
+  home: E4/16-what-the-whole-record-says/03-the-curve-counted-twice
+  prerequisites: [sampling-standardisation]
 
 # E5 Human Evolution
 - id: hominin

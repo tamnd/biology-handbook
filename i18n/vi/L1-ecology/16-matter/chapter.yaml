@@ -1,0 +1,11 @@
+title: Vật chất
+source: content/L1-ecology/16-matter/chapter.yaml
+source_hash: "749cd3eb"
+translator: agent:l1-ch16
+reviewed_by: ""
+budget: 28
+concepts: [residence-time, nitrogen-fixation, nitrification, denitrification, eutrophication]
+figures: [l1-16-opening-plate, l1-16-chapter-map, l1-16-pond-pool, l1-16-carbon-atom, l1-16-mauna-loa, l1-16-carbon-pools, l1-16-nitrogen-cycle, l1-16-phosphorus-path, l1-16-lake-226, l1-16-lake-304, l1-16-summary]
+sims: [carbonatom]
+data: [lake-304-chlorophyll, mauna-loa-co2]
+sources: [abbott2019, ampapon2019, canadell2021, carpenter2005, collalti2019, crcbody, daims2015, dunlap2016, dworkin2012, fowler2013, friedlingstein2026, iwasa2015, joomjantha2008, kinsman1995, ladha2016, noaamlo, paerl2016, prairie2007, ruttenberg2003, schindler1974, schindler2008, schindler2016, scott2010, slade2016, spalding2008, vanderent2017, vankessel2015, wikihellriegel, worldbankpop]

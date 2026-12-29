@@ -1,0 +1,9 @@
+key: pbdbclaraia2026
+type: web
+authors: ['Paleobiology Database']
+title: 'Measurements of specimens of Claraia'
+publisher: 'Paleobiology Database'
+url: https://paleobiodb.org/data1.2/specs/measurements.csv?base_name=Claraia&show=spec
+accessed: 2026-12-29
+open: true
+note: 'Read, licence CC BY 4.0. 195 valve lengths from 4.1 to 59.0 mm with a median of 19.9 mm, worked out for this chapter.'

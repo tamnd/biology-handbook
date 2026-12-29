@@ -1,0 +1,121 @@
+aphid,stage,temperature_c,offered,eaten_mean,eaten_se
+Aphis nerii,larva 1,15,4,1.23,0.21
+Aphis nerii,larva 1,15,8,2.41,0.45
+Aphis nerii,larva 1,15,16,3.73,0.65
+Aphis nerii,larva 1,15,32,5.74,0.63
+Aphis nerii,larva 1,15,64,10.76,0.96
+Aphis nerii,larva 1,15,128,17.12,0.97
+Aphis nerii,larva 1,25,4,3.95,0.05
+Aphis nerii,larva 1,25,8,6.70,0.54
+Aphis nerii,larva 1,25,16,9.07,1.08
+Aphis nerii,larva 1,25,32,9.62,0.79
+Aphis nerii,larva 1,25,64,12.00,3.06
+Aphis nerii,larva 1,25,128,28.07,4.09
+Aphis nerii,larva 2,15,4,2.10,0.25
+Aphis nerii,larva 2,15,8,2.84,0.22
+Aphis nerii,larva 2,15,16,3.76,0.27
+Aphis nerii,larva 2,15,32,6.48,0.63
+Aphis nerii,larva 2,15,64,8.24,1.05
+Aphis nerii,larva 2,15,128,9.44,1.17
+Aphis nerii,larva 2,25,4,3.84,0.12
+Aphis nerii,larva 2,25,8,7.03,0.39
+Aphis nerii,larva 2,25,16,9.25,1.15
+Aphis nerii,larva 2,25,32,10.65,0.91
+Aphis nerii,larva 2,25,64,23.72,4.19
+Aphis nerii,larva 2,25,128,21.00,4.83
+Aphis nerii,larva 3,15,4,3.80,0.09
+Aphis nerii,larva 3,15,8,4.53,0.30
+Aphis nerii,larva 3,15,16,7.56,0.94
+Aphis nerii,larva 3,15,32,9.31,0.74
+Aphis nerii,larva 3,15,64,16.28,1.12
+Aphis nerii,larva 3,15,128,17.68,1.50
+Aphis nerii,larva 3,25,4,3.95,0.05
+Aphis nerii,larva 3,25,8,7.72,0.17
+Aphis nerii,larva 3,25,16,14.13,0.36
+Aphis nerii,larva 3,25,32,24.13,0.99
+Aphis nerii,larva 3,25,64,38.53,5.57
+Aphis nerii,larva 3,25,128,63.64,4.21
+Aphis nerii,larva 4,15,4,3.27,0.17
+Aphis nerii,larva 4,15,8,5.96,0.50
+Aphis nerii,larva 4,15,16,7.72,0.55
+Aphis nerii,larva 4,15,32,8.06,0.89
+Aphis nerii,larva 4,15,64,11.68,1.23
+Aphis nerii,larva 4,15,128,14.40,0.79
+Aphis nerii,larva 4,25,4,3.52,0.39
+Aphis nerii,larva 4,25,8,7.11,0.37
+Aphis nerii,larva 4,25,16,15.80,0.20
+Aphis nerii,larva 4,25,32,31.33,0.29
+Aphis nerii,larva 4,25,64,45.02,0.96
+Aphis nerii,larva 4,25,128,76.44,2.60
+Aphis nerii,adult,15,4,3.12,0.21
+Aphis nerii,adult,15,8,3.52,0.43
+Aphis nerii,adult,15,16,5.44,0.70
+Aphis nerii,adult,15,32,8.12,0.62
+Aphis nerii,adult,15,64,11.16,1.57
+Aphis nerii,adult,15,128,17.80,1.37
+Aphis nerii,adult,25,4,4.00,0.00
+Aphis nerii,adult,25,8,8.00,0.00
+Aphis nerii,adult,25,16,15.52,0.39
+Aphis nerii,adult,25,32,22.84,5.90
+Aphis nerii,adult,25,64,38.04,5.13
+Aphis nerii,adult,25,128,63.56,6.95
+Lipaphis erysimi,larva 1,15,4,2.16,0.17
+Lipaphis erysimi,larva 1,15,8,3.38,0.30
+Lipaphis erysimi,larva 1,15,16,4.52,0.19
+Lipaphis erysimi,larva 1,15,32,7.21,0.85
+Lipaphis erysimi,larva 1,15,64,8.76,1.02
+Lipaphis erysimi,larva 1,15,128,11.48,0.48
+Lipaphis erysimi,larva 1,25,4,3.60,0.19
+Lipaphis erysimi,larva 1,25,8,4.80,0.41
+Lipaphis erysimi,larva 1,25,16,7.50,0.50
+Lipaphis erysimi,larva 1,25,32,15.90,2.19
+Lipaphis erysimi,larva 1,25,64,15.93,2.20
+Lipaphis erysimi,larva 1,25,128,12.20,1.07
+Lipaphis erysimi,larva 2,15,4,3.08,0.29
+Lipaphis erysimi,larva 2,15,8,3.56,0.07
+Lipaphis erysimi,larva 2,15,16,7.41,0.44
+Lipaphis erysimi,larva 2,15,32,8.72,0.36
+Lipaphis erysimi,larva 2,15,64,11.96,1.30
+Lipaphis erysimi,larva 2,15,128,18.56,3.49
+Lipaphis erysimi,larva 2,25,4,4.00,0.00
+Lipaphis erysimi,larva 2,25,8,7.50,0.39
+Lipaphis erysimi,larva 2,25,16,11.80,0.87
+Lipaphis erysimi,larva 2,25,32,15.90,1.39
+Lipaphis erysimi,larva 2,25,64,29.30,4.48
+Lipaphis erysimi,larva 2,25,128,43.70,5.90
+Lipaphis erysimi,larva 3,15,4,3.64,0.12
+Lipaphis erysimi,larva 3,15,8,5.96,0.44
+Lipaphis erysimi,larva 3,15,16,6.8,0.17
+Lipaphis erysimi,larva 3,15,32,13.84,0.58
+Lipaphis erysimi,larva 3,15,64,18.76,1.91
+Lipaphis erysimi,larva 3,15,128,12.48,2.09
+Lipaphis erysimi,larva 3,25,4,4.00,0.00
+Lipaphis erysimi,larva 3,25,8,7.60,0.40
+Lipaphis erysimi,larva 3,25,16,14.62,0.99
+Lipaphis erysimi,larva 3,25,32,28.50,0.74
+Lipaphis erysimi,larva 3,25,64,48.30,1.66
+Lipaphis erysimi,larva 3,25,128,68.13,3.96
+Lipaphis erysimi,larva 4,15,4,3.76,0.12
+Lipaphis erysimi,larva 4,15,8,7.48,0.10
+Lipaphis erysimi,larva 4,15,16,11.84,1.41
+Lipaphis erysimi,larva 4,15,32,15.04,0.97
+Lipaphis erysimi,larva 4,15,64,19.00,2.39
+Lipaphis erysimi,larva 4,15,128,21.44,1.79
+Lipaphis erysimi,larva 4,25,4,3.96,0.04
+Lipaphis erysimi,larva 4,25,8,8.00,0.00
+Lipaphis erysimi,larva 4,25,16,12.83,0.64
+Lipaphis erysimi,larva 4,25,32,24.16,1.44
+Lipaphis erysimi,larva 4,25,64,53.52,0.92
+Lipaphis erysimi,larva 4,25,128,103.10,3.23
+Lipaphis erysimi,adult,15,4,3.36,0.25
+Lipaphis erysimi,adult,15,8,5.4,0.33
+Lipaphis erysimi,adult,15,16,9.44,0.76
+Lipaphis erysimi,adult,15,32,13.2,1.17
+Lipaphis erysimi,adult,15,64,18.24,0.50
+Lipaphis erysimi,adult,15,128,19.73,2.53
+Lipaphis erysimi,adult,25,4,4.00,0.00
+Lipaphis erysimi,adult,25,8,6.08,1.54
+Lipaphis erysimi,adult,25,16,14.92,0.98
+Lipaphis erysimi,adult,25,32,30.32,0.55
+Lipaphis erysimi,adult,25,64,47.44,4.28
+Lipaphis erysimi,adult,25,128,73.52,6.28

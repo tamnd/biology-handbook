@@ -1,0 +1,11 @@
+key: shanafelt2023data
+type: web
+authors: [David W. Shanafelt]
+title: 'A digital GIS update to the classic Ulbrich 1930 map of muskrat population range expansion in Central Europe'
+publisher: Zenodo
+url: https://zenodo.org/records/8094920
+doi: 10.5281/zenodo.8094920
+year: 2023
+accessed: 2026-12-29
+open: true
+note: 'The outlines of each year as open data, licence CC BY 4.0. The file in UTM zone 33 was downloaded and read.'
