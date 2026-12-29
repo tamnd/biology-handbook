@@ -1,0 +1,10 @@
+key: wmonormals2023
+type: database
+authors: [World Meteorological Organization Member Nations]
+title: 'WMO Climatological Standard Normals for 1991-2020 (NCEI Accession 0253808)'
+publisher: 'NOAA National Centers for Environmental Information'
+url: https://doi.org/10.25921/800j-vn07
+year: 2023
+accessed: 2026-12-29
+open: true
+note: 'Monthly rain and monthly mean temperature of weather stations. The files were read and the numbers of the chapter counted from them (data/L1/climates-and-biomes).'

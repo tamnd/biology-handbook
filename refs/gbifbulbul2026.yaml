@@ -1,0 +1,10 @@
+key: gbifbulbul2026
+type: web
+authors: [GBIF.org]
+title: 'Occurrence search, birds and the yellow-vented bulbul in mainland Southeast Asia, 29 December 2026'
+publisher: 'Global Biodiversity Information Facility'
+year: 2026
+url: https://api.gbif.org/v1/occurrence/search
+accessed: 2026-12-29
+open: true
+note: 'Counts by squares of 1 degree, read with the open interface. The questions and the counts are in data/L1/bulbul-map.'

@@ -1,0 +1,10 @@
+key: nwslapse
+type: web
+authors: [National Weather Service]
+title: 'Glossary: lapse rate'
+publisher: 'NOAA'
+url: https://forecast.weather.gov/glossary.php?word=lapse+rate
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'Opened. Dry air that rises cools by 9.8 degrees Celsius for each kilometre; the rate of saturated air depends on temperature and pressure.'

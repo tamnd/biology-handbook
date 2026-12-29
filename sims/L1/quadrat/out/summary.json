@@ -1,0 +1,35 @@
+{
+  "clumped": {
+    "empty_squares": 289,
+    "exact_mean": 4,
+    "exact_variance_over_mean": 4.9684,
+    "mean": 4.005,
+    "variance": 19.2702,
+    "variance_over_mean": 4.8115
+  },
+  "even": {
+    "empty_squares": 0,
+    "exact_mean": 4,
+    "exact_variance_over_mean": 0.3056,
+    "mean": 3.95,
+    "variance": 1.2808,
+    "variance_over_mean": 0.3242
+  },
+  "family": 10,
+  "made_up_numbers": true,
+  "plants": 40000,
+  "random": {
+    "empty_squares": 13,
+    "exact_mean": 4,
+    "exact_variance_over_mean": 0.9999,
+    "mean": 3.928,
+    "variance": 3.8587,
+    "variance_over_mean": 0.9824
+  },
+  "seed": 1,
+  "side": 100,
+  "simulated": true,
+  "size": 1,
+  "spread": 0.3,
+  "squares": 1000
+}

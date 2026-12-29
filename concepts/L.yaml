@@ -11,20 +11,27 @@
   term:
     en: biome
     vi: khu sinh học
-  home: L1/02-climate-makes-biomes
+  home: L1/02-climate-makes-biomes/05-biomes-on-two-axes
   prerequisites: []
 - id: limiting-resource
   term:
     en: limiting resource
-  home: L1/03-limits
+  forms:
+    en: [limiting resources]
+  home: L1/03-limits/05-the-shortest-supply
   prerequisites: []
+- id: law-of-the-minimum
+  term:
+    en: law of the minimum
+  home: L1/03-limits/05-the-shortest-supply
+  prerequisites: [limiting-resource]
 - id: ecological-niche
   term:
     en: ecological niche
     vi: ổ sinh thái
   forms:
     en: [niche]
-  home: L1/04-the-niche
+  home: L1/04-the-niche/03-a-space-with-many-axes
   prerequisites: [limiting-resource]
   first_met: S24
 - id: keystone-species
@@ -67,6 +74,358 @@
   home: L1/15-energy
   prerequisites: [trophic-level]
   first_met: S14
+- id: ecology
+  term:
+    en: ecology
+    vi: sinh thái học
+  home: L1/01-the-questions-of-ecology/01-ants-on-one-wall
+  prerequisites: []
+- id: abundance
+  term:
+    en: abundance
+  home: L1/01-the-questions-of-ecology/01-ants-on-one-wall
+  prerequisites: []
+- id: species-distribution
+  term:
+    en: distribution of a species
+  forms:
+    en: [distributions of species, distribution]
+  home: L1/01-the-questions-of-ecology/01-ants-on-one-wall
+  prerequisites: []
+- id: spatial-grain
+  term:
+    en: grain of a study
+  forms:
+    en: [grain]
+  home: L1/01-the-questions-of-ecology/03-the-answer-changes-with-scale
+  prerequisites: []
+- id: spatial-extent
+  term:
+    en: extent of a study
+  forms:
+    en: [extent]
+  home: L1/01-the-questions-of-ecology/03-the-answer-changes-with-scale
+  prerequisites: [spatial-grain]
+- id: ecosystem
+  term:
+    en: ecosystem
+    vi: hệ sinh thái
+  forms:
+    en: [ecosystems]
+  home: L1/01-the-questions-of-ecology/07-two-ponds-side-by-side
+  prerequisites: []
+- id: natural-experiment
+  term:
+    en: natural experiment
+  forms:
+    en: [natural experiments]
+  home: L1/01-the-questions-of-ecology/05-a-salted-road
+  prerequisites: [lurking-variable]
+- id: field-experiment
+  term:
+    en: field experiment
+  forms:
+    en: [field experiments]
+  home: L1/01-the-questions-of-ecology/06-salt-on-the-forest-floor
+  prerequisites: [natural-experiment, control-group]
+- id: rain-shadow
+  term:
+    en: rain shadow
+  forms:
+    en: [rain shadows]
+  home: L1/02-climate-makes-biomes/03-a-rain-shadow-in-new-zealand
+  prerequisites: []
+- id: tolerance-range
+  term:
+    en: range of tolerance
+    vi: giới hạn sinh thái
+  forms:
+    en: [ranges of tolerance]
+  home: L1/03-limits/01-rice-and-the-salt-tide
+  prerequisites: []
+- id: fundamental-niche
+  term:
+    en: fundamental niche
+    vi: ổ sinh thái cơ bản
+  forms:
+    en: [fundamental niches]
+  home: L1/04-the-niche/04-neighbours-shrink-the-niche
+  prerequisites: [ecological-niche]
+- id: realised-niche
+  term:
+    en: realised niche
+    vi: ổ sinh thái thực tế
+  forms:
+    en: [realised niches]
+  home: L1/04-the-niche/04-neighbours-shrink-the-niche
+  prerequisites: [fundamental-niche]
+- id: life-history
+  term:
+    en: life history
+    vi: lịch sử đời sống
+  forms:
+    en: [life histories]
+  home: L1/05-life-histories
+  prerequisites: []
+- id: life-history-trade-off
+  term:
+    en: trade-off in a life history
+    vi: đánh đổi trong lịch sử đời sống
+  forms:
+    en: [trade-offs in a life history, life-history trade-off, life-history trade-offs]
+  home: L1/05-life-histories
+  prerequisites: [life-history]
+- id: per-head-growth-rate
+  term:
+    en: growth rate per head
+  forms:
+    en: [growth rates per head]
+  home: L1/06-numbers-that-grow
+  prerequisites: [abundance]
+- id: immigration
+  term:
+    en: immigration
+  home: L1/06-numbers-that-grow
+  prerequisites: [abundance]
+- id: emigration
+  term:
+    en: emigration
+  home: L1/06-numbers-that-grow
+  prerequisites: [abundance]
+- id: closed-population
+  term:
+    en: closed population
+  forms:
+    en: [closed populations]
+  home: L1/06-numbers-that-grow
+  prerequisites: [abundance]
+- id: density-dependence
+  term:
+    en: density dependence
+  home: L1/07-limits-on-numbers
+  prerequisites: [per-head-growth-rate]
+- id: intraspecific-competition
+  term:
+    en: competition within a species
+  home: L1/07-limits-on-numbers
+  prerequisites: [limiting-resource]
+- id: self-thinning
+  term:
+    en: self-thinning
+  home: L1/07-limits-on-numbers
+  prerequisites: [intraspecific-competition]
+- id: population-regulation
+  term:
+    en: population regulation
+  home: L1/07-limits-on-numbers
+  prerequisites: [density-dependence]
+- id: delayed-density-dependence
+  term:
+    en: delayed density dependence
+  home: L1/07-limits-on-numbers
+  prerequisites: [density-dependence]
+- id: interspecific-competition
+  term:
+    en: competition between species
+  home: L1/08-competition
+  prerequisites: [limiting-resource]
+- id: competitive-exclusion
+  term:
+    en: competitive exclusion
+  home: L1/08-competition
+  prerequisites: [interspecific-competition]
+- id: resource-partitioning
+  term:
+    en: resource partitioning
+  home: L1/08-competition
+  prerequisites: [interspecific-competition]
+- id: functional-response
+  term:
+    en: functional response
+  forms:
+    en: [functional responses]
+  home: L1/09-eaters-and-eaten
+  prerequisites: [handling-time]
+- id: handling-time
+  term:
+    en: handling time
+  forms:
+    en: [handling times]
+  home: L1/09-eaters-and-eaten
+  prerequisites: []
+- id: herbivory
+  term:
+    en: herbivory
+  home: L1/09-eaters-and-eaten
+  prerequisites: []
+- id: compensatory-growth
+  term:
+    en: compensatory growth
+  home: L1/09-eaters-and-eaten
+  prerequisites: [herbivory]
+- id: plant-defence
+  term:
+    en: plant defence
+  forms:
+    en: [plant defences]
+  home: L1/09-eaters-and-eaten
+  prerequisites: [herbivory]
+- id: induced-defence
+  term:
+    en: induced defence
+  forms:
+    en: [induced defences]
+  home: L1/09-eaters-and-eaten
+  prerequisites: [plant-defence]
+- id: non-consumptive-effect
+  term:
+    en: non-consumptive effect
+  forms:
+    en: [non-consumptive effects]
+  home: L1/09-eaters-and-eaten
+  prerequisites: []
+- id: symbiosis
+  term:
+    en: symbiosis
+    vi: cộng sinh
+  forms:
+    en: [symbioses]
+  home: L1/10-living-in-and-with-others
+  prerequisites: []
+- id: indirect-effect
+  term:
+    en: indirect effect
+  forms:
+    en: [indirect effects]
+  home: L1/11-food-webs
+  prerequisites: []
+- id: primary-succession
+  term:
+    en: primary succession
+    vi: diễn thế nguyên sinh
+  home: L1/12-after-the-fire
+  prerequisites: [succession]
+- id: chronosequence
+  term:
+    en: chronosequence
+    vi: dãy theo tuổi
+  home: L1/12-after-the-fire
+  prerequisites: [succession]
+- id: secondary-succession
+  term:
+    en: secondary succession
+    vi: diễn thế thứ sinh
+  home: L1/12-after-the-fire
+  prerequisites: [succession]
+- id: species-richness
+  term:
+    en: species richness
+    vi: độ giàu loài
+  home: L1/13-diversity
+  prerequisites: [abundance]
+- id: edge-effect
+  term:
+    en: edge effect
+    vi: hiệu ứng rìa
+  forms:
+    en: [edge effects]
+  home: L1/14-patches-on-a-map
+  prerequisites: [habitat-fragmentation]
+- id: core-area
+  term:
+    en: core area
+    vi: vùng lõi
+  forms:
+    en: [core areas]
+  home: L1/14-patches-on-a-map
+  prerequisites: [edge-effect]
+- id: species-turnover
+  term:
+    en: species turnover
+    vi: sự thay thế loài
+  home: L1/14-patches-on-a-map
+  prerequisites: []
+- id: habitat-corridor
+  term:
+    en: habitat corridor
+    vi: hành lang sinh cảnh
+  forms:
+    en: [habitat corridors]
+  home: L1/14-patches-on-a-map
+  prerequisites: [habitat-fragmentation, habitat-matrix]
+- id: habitat-fragmentation
+  term:
+    en: habitat fragmentation
+    vi: phân mảnh sinh cảnh
+  home: L1/14-patches-on-a-map
+  prerequisites: []
+- id: habitat-matrix
+  term:
+    en: matrix
+    vi: nền bao quanh
+  home: L1/14-patches-on-a-map
+  prerequisites: [habitat-fragmentation]
+- id: primary-production
+  term:
+    en: primary production
+  home: L1/15-energy
+  prerequisites: []
+- id: ecological-efficiency
+  term:
+    en: ecological efficiency
+  forms:
+    en: [ecological efficiencies]
+  home: L1/15-energy
+  prerequisites: [trophic-level]
+- id: ecological-pyramid
+  term:
+    en: ecological pyramid
+    vi: tháp sinh thái
+  forms:
+    en: [ecological pyramids]
+  home: L1/15-energy
+  prerequisites: [trophic-level]
+- id: residence-time
+  term:
+    en: residence time
+  forms:
+    en: [residence times]
+  home: L1/16-matter
+  prerequisites: []
+- id: nitrogen-fixation
+  term:
+    en: nitrogen fixation
+  home: L1/16-matter
+  prerequisites: []
+- id: nitrification
+  term:
+    en: nitrification
+  home: L1/16-matter
+  prerequisites: []
+- id: denitrification
+  term:
+    en: denitrification
+  home: L1/16-matter
+  prerequisites: [nitrification]
+- id: eutrophication
+  term:
+    en: eutrophication
+  home: L1/16-matter
+  prerequisites: [limiting-resource]
+- id: urban-heat-island
+  term:
+    en: urban heat island
+  forms:
+    en: [urban heat islands]
+  home: L1/17-people-in-the-web
+  prerequisites: []
+- id: ecosystem-service
+  term:
+    en: ecosystem service
+  forms:
+    en: [ecosystem services]
+  home: L1/17-people-in-the-web
+  prerequisites: [ecosystem]
 
 # L2 Populations and Communities
 - id: exponential-growth
@@ -200,6 +559,7 @@
   home: L4/15-fishing
   prerequisites: [fish-stock]
 
+# L5 Field Biology
 - id: field-biology
   term:
     en: field biology

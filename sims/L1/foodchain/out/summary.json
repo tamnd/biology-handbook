@@ -1,0 +1,51 @@
+{
+  "built_by_plants_in_all": 2000000,
+  "dead_life_days": 1095,
+  "dead_matter": 40019.9931,
+  "efficiency": [
+    0.1,
+    0.1,
+    0.1
+  ],
+  "heat": 0.3,
+  "heat_of_decomposers": 1278680.0228,
+  "heat_of_eaters": 658500,
+  "life_days": [
+    365,
+    365,
+    1095,
+    3650
+  ],
+  "living_stock": 22799.984,
+  "made_in_a_year": 20000,
+  "made_up_numbers": true,
+  "not_accounted_for": -0,
+  "simulated": true,
+  "steps": [
+    {
+      "built_at_rest": 20000,
+      "built_in_the_last_year": 20000,
+      "step": 1,
+      "stock": 20000
+    },
+    {
+      "built_at_rest": 2000,
+      "built_in_the_last_year": 2000,
+      "step": 2,
+      "stock": 2000
+    },
+    {
+      "built_at_rest": 200,
+      "built_in_the_last_year": 200,
+      "step": 3,
+      "stock": 600
+    },
+    {
+      "built_at_rest": 20,
+      "built_in_the_last_year": 20,
+      "step": 4,
+      "stock": 199.984
+    }
+  ],
+  "years": 100
+}

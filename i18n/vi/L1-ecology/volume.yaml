@@ -1,0 +1,35 @@
+code: L1
+title: Sinh thái học
+slug: ecology
+source: content/L1-ecology/volume.yaml
+source_hash: "61e0bb8c"
+translator: agent:l1-setup
+reviewed_by: ""
+description: >-
+  Một cái ao có nước trong và có cá, cái ao bên cạnh lại đặc quánh màu xanh. Sinh thái học hỏi vì sao. Điều gì quyết định một sinh vật có mặt ở đâu và có bao nhiêu cá thể, và những gì chảy giữa nó với tất cả các sinh vật khác? Tập sách này đi hết môn học một lần, từ một con kiến trên tường đến carbon của cả hành tinh. Sách bắt đầu với một nơi để sống: khí hậu, các giới hạn, ổ sinh thái và những cách dùng một cuộc đời. Tiếp theo là quần thể, và chuyện xảy ra khi hai loài cùng chung một bờ đá, một chiếc lá hay một cơ thể. Sau đó là các quần xã với lưới thức ăn, những trận cháy và rất nhiều loài của chúng, và cuối cùng là năng lượng chảy qua một cái ao và vật chất đi vòng trong đó. Mỗi khẳng định lớn đứng cạnh phép thử ngoài thực địa đã nâng đỡ nó, và vài câu chuyện nổi tiếng hoá ra chưa ngã ngũ như phim ảnh kể. Người đọc chọn một nơi có thật, giải thích nó ở bốn mức, và đề xuất một thí nghiệm có thể cho thấy lời giải thích là sai.
+level: undergraduate
+year: 2
+budget: 450
+prerequisites: [E1, F4]
+math3: []
+physics3: []
+lean_lib: L1
+status: draft
+chapters:
+  - 01-the-questions-of-ecology
+  - 02-climate-makes-biomes
+  - 03-limits
+  - 04-the-niche
+  - 05-life-histories
+  - 06-numbers-that-grow
+  - 07-limits-on-numbers
+  - 08-competition
+  - 09-eaters-and-eaten
+  - 10-living-in-and-with-others
+  - 11-food-webs
+  - 12-after-the-fire
+  - 13-diversity
+  - 14-patches-on-a-map
+  - 15-energy
+  - 16-matter
+  - 17-people-in-the-web

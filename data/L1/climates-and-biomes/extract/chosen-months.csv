@@ -1,0 +1,97 @@
+station,country,lat,lon,height_m,month,rain_mm,t_c,source
+ChangiAirport,Singapore,1.368,103.982,14.0,1,221.6,26.8,WMO normals
+ChangiAirport,Singapore,1.368,103.982,14.0,2,105.0,27.3,WMO normals
+ChangiAirport,Singapore,1.368,103.982,14.0,3,151.1,27.8,WMO normals
+ChangiAirport,Singapore,1.368,103.982,14.0,4,163.8,28.2,WMO normals
+ChangiAirport,Singapore,1.368,103.982,14.0,5,163.8,28.6,WMO normals
+ChangiAirport,Singapore,1.368,103.982,14.0,6,137.1,28.5,WMO normals
+ChangiAirport,Singapore,1.368,103.982,14.0,7,144.8,28.2,WMO normals
+ChangiAirport,Singapore,1.368,103.982,14.0,8,148.9,28.1,WMO normals
+ChangiAirport,Singapore,1.368,103.982,14.0,9,124.6,28.0,WMO normals
+ChangiAirport,Singapore,1.368,103.982,14.0,10,166.4,27.9,WMO normals
+ChangiAirport,Singapore,1.368,103.982,14.0,11,254.1,27.2,WMO normals
+ChangiAirport,Singapore,1.368,103.982,14.0,12,332.1,26.8,WMO normals
+Thakhek,Laos,17.243,104.485,144.0,1,4.2,24.2,WMO normals
+Thakhek,Laos,17.243,104.485,144.0,2,22.1,26.0,WMO normals
+Thakhek,Laos,17.243,104.485,144.0,3,50.8,28.6,WMO normals
+Thakhek,Laos,17.243,104.485,144.0,4,79.3,30.3,WMO normals
+Thakhek,Laos,17.243,104.485,144.0,5,238.9,29.7,WMO normals
+Thakhek,Laos,17.243,104.485,144.0,6,342.2,28.7,WMO normals
+Thakhek,Laos,17.243,104.485,144.0,7,545.9,28.1,WMO normals
+Thakhek,Laos,17.243,104.485,144.0,8,562.6,27.9,WMO normals
+Thakhek,Laos,17.243,104.485,144.0,9,314.0,28.1,WMO normals
+Thakhek,Laos,17.243,104.485,144.0,10,103.0,27.9,WMO normals
+Thakhek,Laos,17.243,104.485,144.0,11,13.4,26.6,WMO normals
+Thakhek,Laos,17.243,104.485,144.0,12,2.6,24.3,WMO normals
+Hokitika,New Zealand,-42.713,170.984,47.0,1,207.9,15.7,WMO normals
+Hokitika,New Zealand,-42.713,170.984,47.0,2,187.4,16.0,WMO normals
+Hokitika,New Zealand,-42.713,170.984,47.0,3,202.5,14.6,WMO normals
+Hokitika,New Zealand,-42.713,170.984,47.0,4,220.8,12.5,WMO normals
+Hokitika,New Zealand,-42.713,170.984,47.0,5,235.6,10.5,WMO normals
+Hokitika,New Zealand,-42.713,170.984,47.0,6,259.0,8.3,WMO normals
+Hokitika,New Zealand,-42.713,170.984,47.0,7,208.2,7.5,WMO normals
+Hokitika,New Zealand,-42.713,170.984,47.0,8,235.1,8.3,WMO normals
+Hokitika,New Zealand,-42.713,170.984,47.0,9,208.1,9.8,WMO normals
+Hokitika,New Zealand,-42.713,170.984,47.0,10,288.2,11.1,WMO normals
+Hokitika,New Zealand,-42.713,170.984,47.0,11,202.5,12.5,WMO normals
+Hokitika,New Zealand,-42.713,170.984,47.0,12,275.8,14.5,WMO normals
+Christchurch,New Zealand,-43.489,172.527,37.0,1,42.4,17.1,WMO normals
+Christchurch,New Zealand,-43.489,172.527,37.0,2,39.8,16.9,WMO normals
+Christchurch,New Zealand,-43.489,172.527,37.0,3,45.1,14.9,WMO normals
+Christchurch,New Zealand,-43.489,172.527,37.0,4,57.5,11.9,WMO normals
+Christchurch,New Zealand,-43.489,172.527,37.0,5,58.1,9.3,WMO normals
+Christchurch,New Zealand,-43.489,172.527,37.0,6,68.3,6.4,WMO normals
+Christchurch,New Zealand,-43.489,172.527,37.0,7,64.2,6.0,WMO normals
+Christchurch,New Zealand,-43.489,172.527,37.0,8,58.1,7.3,WMO normals
+Christchurch,New Zealand,-43.489,172.527,37.0,9,42.2,9.3,WMO normals
+Christchurch,New Zealand,-43.489,172.527,37.0,10,49.1,11.3,WMO normals
+Christchurch,New Zealand,-43.489,172.527,37.0,11,45.1,13.2,WMO normals
+Christchurch,New Zealand,-43.489,172.527,37.0,12,47.8,15.7,WMO normals
+Lauder,New Zealand,-45.037,169.684,370.0,1,52.7,16.3,WMO normals
+Lauder,New Zealand,-45.037,169.684,370.0,2,43.5,15.9,WMO normals
+Lauder,New Zealand,-45.037,169.684,370.0,3,35.9,13.4,WMO normals
+Lauder,New Zealand,-45.037,169.684,370.0,4,38.1,9.8,WMO normals
+Lauder,New Zealand,-45.037,169.684,370.0,5,34.1,6.8,WMO normals
+Lauder,New Zealand,-45.037,169.684,370.0,6,34.3,3.3,WMO normals
+Lauder,New Zealand,-45.037,169.684,370.0,7,21.5,2.7,WMO normals
+Lauder,New Zealand,-45.037,169.684,370.0,8,18.9,5.2,WMO normals
+Lauder,New Zealand,-45.037,169.684,370.0,9,23.8,8.0,WMO normals
+Lauder,New Zealand,-45.037,169.684,370.0,10,35.6,10.1,WMO normals
+Lauder,New Zealand,-45.037,169.684,370.0,11,41.8,12.2,WMO normals
+Lauder,New Zealand,-45.037,169.684,370.0,12,50.9,14.8,WMO normals
+Luxor,Egypt,25.667,32.700,81.6,1,2.8,14.7,WMO normals
+Luxor,Egypt,25.667,32.700,81.6,2,0.4,17.1,WMO normals
+Luxor,Egypt,25.667,32.700,81.6,3,1.7,21.3,WMO normals
+Luxor,Egypt,25.667,32.700,81.6,4,0.3,26.5,WMO normals
+Luxor,Egypt,25.667,32.700,81.6,5,0.8,31.0,WMO normals
+Luxor,Egypt,25.667,32.700,81.6,6,0.0,33.3,WMO normals
+Luxor,Egypt,25.667,32.700,81.6,7,0.0,33.9,WMO normals
+Luxor,Egypt,25.667,32.700,81.6,8,0.1,33.6,WMO normals
+Luxor,Egypt,25.667,32.700,81.6,9,0.5,31.3,WMO normals
+Luxor,Egypt,25.667,32.700,81.6,10,1.1,27.4,WMO normals
+Luxor,Egypt,25.667,32.700,81.6,11,0.5,21.0,WMO normals
+Luxor,Egypt,25.667,32.700,81.6,12,0.0,16.1,WMO normals
+Kugluktuk,Canada,67.817,-115.135,23.0,1,9.2,-26.6,WMO normals
+Kugluktuk,Canada,67.817,-115.135,23.0,2,7.0,-27.0,WMO normals
+Kugluktuk,Canada,67.817,-115.135,23.0,3,9.3,-24.6,WMO normals
+Kugluktuk,Canada,67.817,-115.135,23.0,4,7.9,-16.4,WMO normals
+Kugluktuk,Canada,67.817,-115.135,23.0,5,14.4,-4.5,WMO normals
+Kugluktuk,Canada,67.817,-115.135,23.0,6,17.4,5.9,WMO normals
+Kugluktuk,Canada,67.817,-115.135,23.0,7,45.2,11.2,WMO normals
+Kugluktuk,Canada,67.817,-115.135,23.0,8,42.2,9.5,WMO normals
+Kugluktuk,Canada,67.817,-115.135,23.0,9,35.5,3.6,WMO normals
+Kugluktuk,Canada,67.817,-115.135,23.0,10,23.3,-5.9,WMO normals
+Kugluktuk,Canada,67.817,-115.135,23.0,11,10.9,-17.1,WMO normals
+Kugluktuk,Canada,67.817,-115.135,23.0,12,10.6,-24.1,WMO normals
+Dong Hoi,Viet Nam,17.500,106.600,8.0,1,61.5,19.3,"GHCN: rain 23 years, temperature 30 years"
+Dong Hoi,Viet Nam,17.500,106.600,8.0,2,34.4,20.1,"GHCN: rain 25 years, temperature 30 years"
+Dong Hoi,Viet Nam,17.500,106.600,8.0,3,37.7,22.3,"GHCN: rain 24 years, temperature 30 years"
+Dong Hoi,Viet Nam,17.500,106.600,8.0,4,67.0,25.4,"GHCN: rain 24 years, temperature 30 years"
+Dong Hoi,Viet Nam,17.500,106.600,8.0,5,114.8,28.5,"GHCN: rain 26 years, temperature 30 years"
+Dong Hoi,Viet Nam,17.500,106.600,8.0,6,47.9,30.5,"GHCN: rain 26 years, temperature 30 years"
+Dong Hoi,Viet Nam,17.500,106.600,8.0,7,76.6,30.0,"GHCN: rain 25 years, temperature 30 years"
+Dong Hoi,Viet Nam,17.500,106.600,8.0,8,136.2,29.3,"GHCN: rain 26 years, temperature 30 years"
+Dong Hoi,Viet Nam,17.500,106.600,8.0,9,464.5,27.6,"GHCN: rain 26 years, temperature 30 years"
+Dong Hoi,Viet Nam,17.500,106.600,8.0,10,498.2,25.4,"GHCN: rain 24 years, temperature 30 years"
+Dong Hoi,Viet Nam,17.500,106.600,8.0,11,247.4,23.2,"GHCN: rain 26 years, temperature 30 years"
+Dong Hoi,Viet Nam,17.500,106.600,8.0,12,123.9,20.1,"GHCN: rain 26 years, temperature 30 years"

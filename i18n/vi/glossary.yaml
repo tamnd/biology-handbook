@@ -4579,3 +4579,19 @@ entries:
     home: F12
     source: TCVN 14429:2025
     note: the term of the food standard, seen in its title; the text of Chapter 16 says lời công bố for short
+  # Volume L1, Chapter 14
+  - en: edge effect
+    vi: hiệu ứng rìa
+    home: L1
+    source: "Wikipedia tiếng Việt, Hiệu ứng rìa"
+    note: the change near the border of a habitat
+  - en: core area
+    vi: vùng lõi
+    home: L1
+    source: "Wikipedia tiếng Việt, Quần xã sinh học"
+    note: the part of a patch beyond the reach of an edge effect
+  - en: fundamental niche
+    vi: ổ sinh thái cơ bản
+    home: L1
+    source: Wikipedia tiếng Việt, Ổ sinh thái
+    note: the article writes ổ cơ bản for short

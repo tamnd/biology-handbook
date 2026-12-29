@@ -1,0 +1,12 @@
+key: phillips2009
+type: article
+authors: [Steven J. Phillips, Miroslav Dudík, Jane Elith, Catherine H. Graham, Anthony Lehmann, John Leathwick, Simon Ferrier]
+title: 'Sample selection bias and presence-only distribution models: implications for background and pseudo-absence data'
+journal: 'Ecological Applications'
+volume: 19
+number: 1
+year: 2009
+pages: '181-197'
+doi: 10.1890/07-2153.1
+open: false
+note: 'The abstract was read: 226 species, and a background with the same bias as the records improves all methods on average.'

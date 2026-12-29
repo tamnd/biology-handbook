@@ -1,0 +1,6 @@
+# computed from made-up numbers: go run ./L1/foodchain -made 20000 -efficiency 0.1 -heat 0.3 -life 365,365,1095,3650 -dead 1095 -years 100 -out L1/foodchain/out
+step,built_kj_in_the_last_year,built_at_rest,share_of_the_plants_at_rest,stock_kj,stock_at_rest,mean_life_days
+1,20000,20000,1,20000,20000,365
+2,2000,2000,0.1,2000,2000,365
+3,200,200,0.01,600,600,1095
+4,20,20,0.001,199.984,200,3650

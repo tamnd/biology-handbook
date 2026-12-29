@@ -1,0 +1,11 @@
+title: Những câu hỏi của sinh thái học
+source: content/L1-ecology/01-the-questions-of-ecology/chapter.yaml
+source_hash: "fad679e9"
+translator: agent:l1-ch01
+reviewed_by: ""
+budget: 28
+concepts: [ecology, species-distribution, abundance, spatial-grain, spatial-extent, natural-experiment, field-experiment, ecosystem]
+figures: [l1-01-opening-plate, l1-01-chapter-map, l1-01-two-walls, l1-01-three-patterns, l1-01-scale-maps, l1-01-two-birds, l1-01-salt-survey, l1-01-salted-road, l1-01-salt-plots-strip, l1-01-two-ponds, l1-01-summary]
+sims: [quadrat]
+data: [salt-survey-sites]
+sources: [clay2022, gutler2026, hurlbert1984, kaspari2008, kaspari2009, kaspari2010, kaspari2020, krebs2014, krebs2017, lester2008, levin1992, schultheiss2022, sherry1988, stauffer1957, tansley1935, wiens1989, willis1997]
