@@ -1,0 +1,7 @@
+title: Weighing
+budget: 26
+concepts: [mass-to-charge-ratio, tandem-mass-spectrum, target-decoy-search]
+figures: [f7-14-opening-plate, f7-14-chapter-map, f7-14-cut, f7-14-charges, f7-14-two-weighings, f7-14-spectrum, f7-14-search, f7-14-hsp104, f7-14-decoys, f7-14-summary]
+sims: [match]
+data: [tryptic-peptides]
+sources: [shimadzutanaka, tanaka1988, karas1988, konermann2013, yates2026, fenn1989, olsen2004, uniprotlysozymehen, pridepxd037983, abdelhameed2023, uniprotyeastproteome, roepstorff1984, eng1994, ghaemmaghami2003, hebert2014, sanchez1990, eliasgygi2007, eliasgygi2010, asara2007, bern2009, pevzner2008, asara2008, buckley2008, schweitzer2009, schroeter2017, buckley2017, uniprothsp104yeast, omenn2023, uniprotpgk1yeast, edman1950, hunt1986, smithkelleher2013, nelson2021, alberts2023, nesvizhskii2005]

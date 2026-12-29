@@ -1,0 +1,7 @@
+# F7, Chapter 15, fig:f7-15-opening-plate. Half of the cells are bright, half are dark.
+"light per cell, all together": "trung bình mỗi tế bào"
+"the mean, 505": "trung bình, 505"
+"dark cells": "tế bào tối"
+"green cells": "tế bào xanh"
+"light of one cell (units)": "ánh sáng của một tế bào (đơn vị)"
+"\\rotatebox{90}{\\strut number of cells}": "\\rotatebox{90}{\\strut số tế bào}"

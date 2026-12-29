@@ -1,0 +1,11 @@
+title: Từng tế bào một
+source: content/F7-laboratory-methods/15-one-cell-at-a-time/chapter.yaml
+source_hash: "bb7ea84f"
+translator: agent:f7-ch15
+reviewed_by: ""
+budget: 26
+concepts: [flow-cytometry, cytometry-gate, spectral-spillover]
+figures: [f7-15-opening-plate, f7-15-chapter-map, f7-15-hole-and-drop, f7-15-single-file, f7-15-three-gates, f7-15-line-from-control, f7-15-lab-dots, f7-15-spillover, f7-15-look-instead, f7-15-summary]
+sims: []
+data: []
+sources: [biggar2001, novickweiner1957, coulter1953, fulwyler1965, kamentsky1965, hulett1969, herzenberg2002, mckinnon2018, tzur2011, davey2011, venturelli2015, maecker2006, lee2008, loken1977, roederer2001, huh2003, newman2006, zhou2011hsp104, galbraith1983, alberts2023, oneill2013]

@@ -1,0 +1,7 @@
+title: Antibodies
+budget: 26
+concepts: [epitope, monoclonal-antibody, western-blot, secondary-antibody, elisa, immunostaining, knockout-control]
+figures: [f7-13-opening-plate, f7-13-chapter-map, f7-13-true-size, f7-13-blot-strip, f7-13-cut-blot, f7-13-well, f7-13-tissue, f7-13-trial, f7-13-value, f7-13-summary]
+sims: []
+data: [insulin-antibodies]
+sources: [kohler1975, milstein1999, towbin1979, burnette1981, engvall1971, vanweemen1971, lequin2005, ayoubi2023, lin2017, amit1986, mccafferty1990, uhlen2016, andersson2017, graham1966, ecvam2020, hpa2026, sanchez1990, hewitt2014, alberts2023, erickson2009]
