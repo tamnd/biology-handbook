@@ -1,0 +1,7 @@
+title: Interfering
+budget: 26
+concepts: [gene-knockout, gene-knockdown, rescue-experiment, off-target-effect]
+figures: [f7-12-opening-plate, f7-12-chapter-map, f7-12-gene-exchange, f7-12-cut-and-repair, f7-12-turned-down, f7-12-four-bars, f7-12-near-matches, f7-12-hairpin-test, f7-12-making-up, f7-12-summary]
+sims: []
+data: [yeast-chromosome-one]
+sources: [gregory1961, lazebnik2002, giaever2002, sanchez1990, lindquist1996, parsell1994b, rothstein1983, wach1994, winzeler1999, evans1981, smithies1985, thomas1987, jinek2012, dicarlo2013, benshitrit2012, teng2013, fire1998, drinnenberg2009, echeverri2006, fu2013, jackson2003, bussey1995, wang2014melk, settleman2018, lin2017, huang2017, giuliano2018, wang2018melk, kok2015, rossi2015, elbrolosy2019, alberts2023]

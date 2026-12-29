@@ -1,0 +1,11 @@
+title: Nhân bản DNA
+source: content/F7-laboratory-methods/09-copying/chapter.yaml
+source_hash: "3453587d"
+translator: agent:f7-ch09
+reviewed_by: ""
+budget: 27
+concepts: [polymerase-chain-reaction, quantitative-pcr, quantification-cycle, digital-pcr]
+figures: [f7-09-opening-plate, f7-09-chapter-map, f7-09-first-cycles, f7-09-right-pieces, f7-09-thirty-rounds, f7-09-dilution-series, f7-09-water-lane, f7-09-whose-dna, f7-09-dark-wells, f7-09-summary]
+sims: [cycles, drops]
+data: []
+sources: [cooper1968, kleppe1971, brock1969, chien1976, saiki1985, saiki1988, higuchi1993, bustin2009, kwok1989, woodward1994, hedges1995, henikoff1995, allard1995, zischler1995, woodward1995, allentoft2012, vandervalk2021, hindson2011, sykes1992, vogelstein1999, potapov2017, cbol2009, stoeckle2011, ficetola2008, sanchezlindquist1990, clark2018]

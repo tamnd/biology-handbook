@@ -1,0 +1,11 @@
+title: Đọc trình tự DNA
+source: content/F7-laboratory-methods/11-reading-the-order/chapter.yaml
+source_hash: "462b5571"
+translator: agent:f7-ch11
+reviewed_by: ""
+budget: 26
+concepts: [sanger-sequencing, short-read-sequencing, long-read-sequencing, read-depth]
+figures: [f7-11-opening-plate, f7-11-chapter-map, f7-11-four-lanes, f7-11-four-colours, f7-11-rounds, f7-11-out-of-step, f7-11-one-molecule, f7-11-error-map, f7-11-depth, f7-11-summary]
+sims: []
+data: [yeast-two-reads]
+sources: [sanger1977, sanger1977phix, smith1986, prober1987, bentley2008, schirmer2015, kircher2009, pfeiffer2018, stoler2021, chen2018c, kasianowicz1996, deamer2016, cherf2012, manrao2012, delahaye2021, sereika2022, levene2003, eid2009, travers2010, wenger2019, lander1988, ross2013, treangen2012, enaf7ch11, ensemblf7ch11, alberts2023]
