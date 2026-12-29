@@ -41,13 +41,13 @@
   term:
     en: double fertilisation
     vi: thụ tinh kép
-  home: P1/10-flowers-bring-pollen-to-egg
+  home: P1/10-flowers-bring-pollen-to-egg/06-two-fertilisations-in-one-seed
   prerequisites: [pollen-tube, embryo-sac]
 - id: alternation-of-generations
   term:
     en: alternation of generations
     vi: xen kẽ thế hệ
-  home: P1/12-two-bodies-take-turns
+  home: P1/12-two-bodies-take-turns/02-one-round-of-a-moss
   prerequisites: [meiosis]
 - id: water-culture
   term:
@@ -244,14 +244,14 @@
     en: essential element
   forms:
     en: [essential elements]
-  home: P1/09-minerals-not-meals
+  home: P1/09-minerals-not-meals/02-growing-a-plant-in-mineral-water
   prerequisites: [water-culture]
 - id: limiting-nutrient
   term:
     en: limiting nutrient
   forms:
     en: [limiting nutrients]
-  home: P1/09-minerals-not-meals
+  home: P1/09-minerals-not-meals/05-the-mineral-in-short-supply
   prerequisites: [essential-element]
 - id: ovule
   term:
@@ -259,7 +259,7 @@
     vi: noãn
   forms:
     en: [ovules]
-  home: P1/10-flowers-bring-pollen-to-egg
+  home: P1/10-flowers-bring-pollen-to-egg/01-inside-one-flower
   prerequisites: []
 - id: pollen-tube
   term:
@@ -267,7 +267,7 @@
     vi: ống phấn
   forms:
     en: [pollen tubes]
-  home: P1/10-flowers-bring-pollen-to-egg
+  home: P1/10-flowers-bring-pollen-to-egg/05-a-tube-through-the-style
   prerequisites: [ovule]
 - id: endosperm
   term:
@@ -275,13 +275,13 @@
     vi: nội nhũ
   forms:
     en: [endosperms]
-  home: P1/10-flowers-bring-pollen-to-egg
+  home: P1/10-flowers-bring-pollen-to-egg/06-two-fertilisations-in-one-seed
   prerequisites: [double-fertilisation]
 - id: self-incompatibility
   term:
     en: self-incompatibility
     vi: tự không tương thích
-  home: P1/10-flowers-bring-pollen-to-egg
+  home: P1/10-flowers-bring-pollen-to-egg/04-pollen-refused
   prerequisites: []
 - id: embryo-sac
   term:
@@ -289,7 +289,7 @@
     vi: túi phôi
   forms:
     en: [embryo sacs]
-  home: P1/10-flowers-bring-pollen-to-egg
+  home: P1/10-flowers-bring-pollen-to-egg/05-a-tube-through-the-style
   prerequisites: [ovule]
 - id: cotyledon
   term:
@@ -297,13 +297,13 @@
     vi: lá mầm
   forms:
     en: [cotyledons]
-  home: P1/11-seeds-wait-and-fruits-travel
+  home: P1/11-seeds-wait-and-fruits-travel/01-open-a-soaked-bean
   prerequisites: []
 - id: seed-dormancy
   term:
     en: seed dormancy
     vi: trạng thái ngủ của hạt
-  home: P1/11-seeds-wait-and-fruits-travel
+  home: P1/11-seeds-wait-and-fruits-travel/04-why-a-seed-waits
   prerequisites: []
 - id: gametophyte
   term:
@@ -311,7 +311,7 @@
     vi: thể giao tử
   forms:
     en: [gametophytes]
-  home: P1/12-two-bodies-take-turns
+  home: P1/12-two-bodies-take-turns/02-one-round-of-a-moss
   prerequisites: [alternation-of-generations]
 - id: sporophyte
   term:
@@ -319,7 +319,7 @@
     vi: thể bào tử
   forms:
     en: [sporophytes]
-  home: P1/12-two-bodies-take-turns
+  home: P1/12-two-bodies-take-turns/02-one-round-of-a-moss
   prerequisites: [alternation-of-generations]
 - id: phototropism
   term:
