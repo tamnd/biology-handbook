@@ -2356,12 +2356,12 @@
 - id: compulsory-sterilisation
   term:
     en: compulsory sterilisation
-  home: F9/09-eugenics
+  home: F9/09-eugenics/03-the-case-of-carrie-buck
   prerequisites: [eugenics]
 - id: scientific-racism
   term:
     en: scientific racism
-  home: F9/09-eugenics
+  home: F9/09-eugenics/06-the-voices-against-eugenics
   prerequisites: []
 - id: immortal-cell-line
   term:
@@ -2369,7 +2369,7 @@
     vi: dòng tế bào bất tử
   forms:
     en: [immortal cell lines]
-  home: F9/10-bodies-used
+  home: F9/10-bodies-used/04-the-cells-of-henrietta-lacks
   prerequisites: []
 - id: whistle-blower
   term:
@@ -2377,13 +2377,13 @@
     vi: người tố giác sai phạm
   forms:
     en: [whistle-blowers]
-  home: F9/10-bodies-used
+  home: F9/10-bodies-used/05-the-people-who-spoke-up
   prerequisites: []
 - id: nuremberg-code
   term:
     en: Nuremberg Code
     vi: Điều luật Nuremberg
-  home: F9/10-bodies-used
+  home: F9/10-bodies-used/06-rules-written-after-harm
   prerequisites: []
 - id: centre-of-origin
   term:
@@ -2391,7 +2391,7 @@
     vi: trung tâm phát sinh cây trồng
   forms:
     en: [centres of origin]
-  home: F9/11-science-under-command
+  home: F9/11-science-under-command/01-vavilov-and-the-homes-of-crops
   prerequisites: [domestication]
 - id: crop-gene-bank
   term:
@@ -2399,13 +2399,13 @@
     vi: ngân hàng gene cây trồng
   forms:
     en: [crop gene banks]
-  home: F9/11-science-under-command
+  home: F9/11-science-under-command/02-a-collection-of-seeds
   prerequisites: []
 - id: lysenkoism
   term:
     en: Lysenkoism
     vi: thuyết Lysenko
-  home: F9/11-science-under-command
+  home: F9/11-science-under-command/03-the-promise-of-lysenko
   prerequisites: [inheritance-of-acquired-characters]
 - id: variolation
   term:
