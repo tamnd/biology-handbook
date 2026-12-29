@@ -1,0 +1,11 @@
+title: Hệ gene và máy móc
+source: content/F9-history-of-biology/13-genomes-and-machines/chapter.yaml
+source_hash: "21dba8c2"
+translator: agent:f9-ch13
+reviewed_by: ""
+budget: 24
+concepts: [big-science, bermuda-principles, blind-prediction-test]
+figures: [f9-13-opening-plate, f9-13-chapter-map, f9-13-four-lanes, f9-13-cost, f9-13-two-strategies, f9-13-one-donor, f9-13-atlas-rows, f9-13-pdb-growth, f9-13-blind-strip, f9-13-across-scales, f9-13-summary]
+sims: []
+data: [sequencing-cost, pdb-entries]
+sources: [anderson1981, berman2014, casp2026, celegans1998, chakravarty2024, dayhoff1965, ena-j01415, ena-j02482, fleischmann1995, goffeau1996, heather2016, ihgsc2004, jcvi2026venter, jumper2021, kryshtafovych2021, kva2024chemistry, levy2007, liao2023, lotempio2025, maxam1977, maxsonjones2018, myers2002, nhgri-timeline, nhgri2003release, nhgri2022cost, nhgri2024hgp, nurk2022, onaga2014, osoegawa2001, rcsb2026, sanger1977dideoxy, sanger1977phix, smart2024, strasser2010, sulstonobituary2018, terwilliger2024, tunyasuvunakool2021, uniprotcytc, varadi2024, venter2001, vn1k2026, walker2026, waterston2002, whitehouse2000, williams2013, xue2016, yager1991]

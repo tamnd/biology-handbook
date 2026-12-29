@@ -1,0 +1,13 @@
+# F9, Chapter 13, fig:f9-13-two-strategies. Two ways to read a genome from scraps.
+"\\textbf{clone by clone}": "\\textbf{từng dòng một}"
+"\\textbf{whole-genome shotgun}": "\\textbf{shotgun cả hệ gene}"
+"the genome": "hệ gene"
+"large pieces, in order": "mảnh lớn, đã xếp thứ tự"
+"scraps of one piece": "mẩu vụn của một mảnh"
+"joined, piece by piece": "ghép lại, từng mảnh một"
+"scraps of everything": "mẩu vụn của tất cả"
+"a computer finds": "máy tính tìm"
+"the overlaps": "chỗ gối nhau"
+"a gap at a repeat": "một khe ở đoạn lặp"
+"the same letters at two places": "cùng một dãy chữ ở hai chỗ"
+"Two columns. The left column, clone by clone, shows a long bar cut into five large overlapping pieces that lie in order under it; one large piece is then cut into small scraps, and the scraps join into one line. The right column, whole-genome shotgun, shows the same long bar cut at once into many small scraps; the scraps join into two lines with a gap between them, and a grey block marks a repeat at the gap.": "Hai cột. Cột trái, từng dòng một: một thanh dài được cắt thành năm mảnh lớn gối lên nhau, xếp đúng thứ tự bên dưới; rồi một mảnh lớn được cắt thành những mẩu vụn, và các mẩu vụn ghép thành một dải. Cột phải, shotgun cả hệ gene: cùng thanh dài ấy bị cắt ngay thành nhiều mẩu vụn; các mẩu ghép thành hai dải có một khe ở giữa, và một khối xám đánh dấu đoạn lặp ở chỗ khe."
