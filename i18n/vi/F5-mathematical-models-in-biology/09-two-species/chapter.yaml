@@ -1,0 +1,11 @@
+title: Hai loài
+source: content/F5-mathematical-models-in-biology/09-two-species/chapter.yaml
+source_hash: "f070dfc8"
+translator: agent:f5-ch09
+reviewed_by: ""
+budget: 28
+concepts: [conserved-quantity]
+figures: [f5-09-opening-plate, f5-09-chapter-map, f5-09-boxes, f5-09-four-quarters, f5-09-loop-and-waves, f5-09-rings, f5-09-fishing, f5-09-fur-loops, f5-09-full-hunter, f5-09-paramecium, f5-09-summary]
+sims: [predprey]
+data: [adriatic-fish, gause-paramecium, hare-lynx-furs]
+sources: [blasius2020, cabella2014, edelsteinkeshet2005, elton1942, gause1934, gause1935, gilpin1973, ginoux2018, holling1959, krebs1995, krebs2001, krebs2018, lopezgomez2026, lotka1920, maclulich1937, muhlbauer2020, rosenzweig1963, rosenzweig1971, volterra1926, volterra1931]

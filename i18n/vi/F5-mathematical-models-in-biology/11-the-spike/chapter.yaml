@@ -1,0 +1,22 @@
+title: Xung thần kinh
+source: content/F5-mathematical-models-in-biology/11-the-spike/chapter.yaml
+source_hash: "ee5f2ea6"
+translator: agent:f5-ch11
+reviewed_by: ""
+budget: 28
+concepts: [membrane-conductance, gating-variable]
+figures:
+  - f5-11-opening-plate
+  - f5-11-chapter-map
+  - f5-11-squid-axon
+  - f5-11-circuit
+  - f5-11-clamp-strip
+  - f5-11-gates
+  - f5-11-rates
+  - f5-11-spike-steps
+  - f5-11-threshold
+  - f5-11-channels
+  - f5-11-summary
+sims: []
+data: [squid-nerve]
+sources: [alle2009, armstrong1973, bezanilla1977, cole1939, doyle1998, edelsteinkeshet2005, hodgkin1939, hodgkin1949, hodgkin1952, hodgkin1952clamp, hodgkin1964, keynes2005, long2005, mackinnon1991, malik2020, narahashi1964, neher1976, neher1992, payandeh2011, schwiening2012, sigworth1980, zagotta1994]

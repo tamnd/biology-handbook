@@ -1,0 +1,7 @@
+title: Epidemics
+budget: 28
+concepts: [sir-model, epidemic-threshold, final-size]
+figures: [f5-10-opening-plate, f5-10-chapter-map, f5-10-three-boxes, f5-10-threshold, f5-10-outbreak-strip, f5-10-phase-path, f5-10-final-size, f5-10-school-fit, f5-10-immune-share, f5-10-measles-waves, f5-10-summary]
+sims: [outbreak]
+data: [school-influenza-1978, measles-england-wales]
+sources: [kermack1927, mactutorkermack, mactutormckendrick, mactutorepidemics, brauer2005, bacaer2012, heesterbeek2002, ma2006, bmj1978, outbreaks2019, grinsztajn2021, avilov2024, fine2011, cdcmeaslesvaccine, guerra2017, fu2026, ukhsameasles, govukvaccines, keeling1997, earn2000]
