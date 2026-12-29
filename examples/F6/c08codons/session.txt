@@ -1,0 +1,7 @@
+#data lambda-genome/extract/lambda.fasta
+// region run
+$ go run . lambda.fasta 15505
+from letter 15505: MGKGSSKGHTPREAKDNLKS
+from letter 15506: WVKEAVRGIPRAKRRTT*SP
+from letter 15507: G*RKQ*GAYPARSEGQPEVH
+// endregion

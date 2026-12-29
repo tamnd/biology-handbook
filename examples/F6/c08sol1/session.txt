@@ -1,0 +1,10 @@
+#data lambda-genome/extract/lambda.fasta
+// region run
+$ go run . lambda.fasta
+cut after letter 21226, piece 21226
+cut after letter 26104, piece  4878
+cut after letter 31747, piece  5643
+cut after letter 39168, piece  7421
+cut after letter 44972, piece  5804
+the last piece: 3530
+// endregion

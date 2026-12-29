@@ -1,0 +1,4 @@
+// region run
+$ go run .
+[{tree sparrow 4} {spotted dove 2} {great egret 1}]
+// endregion

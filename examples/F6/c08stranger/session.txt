@@ -1,0 +1,5 @@
+// region run
+$ go run . ATGCGC GCGCAT
+ATGCGC 1
+GCGCAT 1
+// endregion

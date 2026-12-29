@@ -1,0 +1,11 @@
+title: Kiểm thử
+source: content/F6-programming-for-biologists/06-tests/chapter.yaml
+source_hash: "57e0aaa2"
+translator: agent:f6-ch06
+reviewed_by: ""
+budget: 22
+concepts: [unit-test, debugging, property-test, hamming-distance]
+figures: [f6-06-opening-plate, f6-06-chapter-map, f6-06-known-answer, f6-06-degree-days, f6-06-search-strip, f6-06-triangle, f6-06-codon-square, f6-06-three-checks, f6-06-summary]
+sims: []
+data: []
+sources: [changretraction2006, chmmoth, dawson2006, dejean2012, donovan2015, gotesting2026, govet2026, hamady2008, hamming1950, kunkel2009, mcmaster1997, meyne1989, miller2006, petsko2007, schnable2009, skowron2017, ucschg38, wilson2017]

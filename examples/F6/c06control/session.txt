@@ -1,0 +1,16 @@
+# The first test, and the same test on a function with a fault.
+// region pass
+$ go test
+PASS
+ok  	control	0.068s
+// endregion
+
+#$ cp testdata/stuck.go main.go
+// region fail
+$ go test
+--- FAIL: TestGCFraction (0.00s)
+    main_test.go:13: gcFraction(TCGA) = 0.25; want 0.5
+FAIL
+exit status 1
+FAIL	control	0.184s
+// endregion

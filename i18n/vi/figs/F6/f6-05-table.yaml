@@ -1,0 +1,11 @@
+# F6, Chapter 5, fig:f6-05-table. A slice of structs before and after the sort by mass.
+"the slice \\texttt{birds} before the sort": "slice \\texttt{birds} trước khi sắp xếp"
+"after \\texttt{slices.SortFunc(birds, byMass)}": "sau \\texttt{slices.SortFunc(birds, byMass)}"
+"Adelie": "Adelie"
+"181 mm": "181 mm"
+"Chinstrap": "Chinstrap"
+"192 mm": "192 mm"
+"Gentoo": "Gentoo"
+"211 mm": "211 mm"
+"186 mm": "186 mm"
+"230 mm": "230 mm"

@@ -1,0 +1,6 @@
+// region run
+$ go run .
+visits: 42
+busiest hour: 11
+before 9:00: 40.0%
+// endregion

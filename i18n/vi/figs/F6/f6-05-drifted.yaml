@@ -1,0 +1,13 @@
+# F6, Chapter 5, fig:f6-05-drifted. Two lists that came apart, and one box for one bird.
+"\\textbf{(a) two lists}": "\\textbf{(a) hai danh sách}"
+"before the sort": "trước khi sắp xếp"
+"after the sort of the names": "sau khi sắp xếp các tên"
+"each mass under a wrong name": "mỗi khối lượng nằm dưới một tên sai"
+"\\textbf{(b) one box for one bird}": "\\textbf{(b) một hộp cho một con}"
+"\\texttt{Gentoo}": "\\texttt{Gentoo}"
+"\\texttt{Adelie}": "\\texttt{Adelie}"
+"\\texttt{Chinstrap}": "\\texttt{Chinstrap}"
+"\\texttt{species}": "\\texttt{species}"
+"\\texttt{flipper}": "\\texttt{flipper}"
+"\\texttt{mass}": "\\texttt{mass}"
+"\\texttt{bird}": "\\texttt{bird}"

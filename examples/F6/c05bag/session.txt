@@ -1,0 +1,5 @@
+// region run
+$ go run .
+Gentoo 4750 g
+Gentoo 4500 g
+// endregion

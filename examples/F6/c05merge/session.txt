@@ -1,0 +1,5 @@
+// region run
+$ go run .
+map[Tree sparrow:2 tree sparrow:4]
+map[tree sparrow:6]
+// endregion

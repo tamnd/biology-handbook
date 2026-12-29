@@ -1,0 +1,7 @@
+title: Sequences
+budget: 22
+concepts: [sequence-as-text, bioinformatics, fasta-format, reverse-complement, reading-frame, open-reading-frame]
+figures: [f6-08-opening-plate, f6-08-chapter-map, f6-08-dna-in-one-picture, f6-08-base-content, f6-08-reverse-strip, f6-08-three-frames, f6-08-codon-wheel, f6-08-open-frames, f6-08-chance-lengths, f6-08-summary]
+sims: [codons, frames]
+data: [lambda-genome, lambda-genes]
+sources: [barrell1979, blattner1997, casjens2015, chow1977, cock2010, crick1961, delcher1999, donovan2015, gobufio2026, gostrings2026, halford1980, liu2013, nirenberg1961, nurk2022, pearson1988, sakharkar2004, sanger1982, skalka1968, uniprotp03749, watson1953, wu1971]

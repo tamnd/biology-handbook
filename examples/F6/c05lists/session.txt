@@ -1,0 +1,6 @@
+// region run
+$ go run .
+Adelie 4500 g
+Chinstrap 3750 g
+Gentoo 3500 g
+// endregion

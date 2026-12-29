@@ -1,0 +1,5 @@
+#data penguins/extract/penguins-raw.csv
+// region run
+$ go run . penguins-raw.csv
+342 birds, mean body mass 200.9 g
+// endregion

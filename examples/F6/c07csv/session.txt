@@ -1,0 +1,11 @@
+#data penguins/extract/penguins-raw.csv
+// region run
+$ go run . penguins-raw.csv
+342 birds, mean body mass 4201.8 g
+// endregion
+
+// region gap
+$ go run . gap.csv
+record on line 3: wrong number of fields
+exit status 1
+// endregion

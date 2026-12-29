@@ -1,0 +1,12 @@
+#$ printf '>one\nATG\nCA\n>two\nGG\n' > two.fasta
+// region run
+$ cat two.fasta
+>one
+ATG
+CA
+>two
+GG
+$ go run . two.fasta
+one 5
+two 2
+// endregion

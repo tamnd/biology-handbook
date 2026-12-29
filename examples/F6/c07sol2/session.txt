@@ -1,0 +1,23 @@
+#data penguins/extract/penguins-raw.csv
+// region messy
+$ go run . messy.csv
+line 3: left out, mass of 37500 g
+line 4: left out, species is "Adelie penguin (Pygoscelis adeliae)"
+line 5: left out, mass of -999 g
+line 6: left out, flipper length is "217,5"
+line 7: left out, mass of NaN g
+3 kept, 5 left out
+Adelie      3750.0 g
+Chinstrap      0.0 g
+Gentoo      5300.0 g
+// endregion
+
+// region raw
+$ go run . penguins-raw.csv
+line 5: left out, flipper length is "NA"
+line 273: left out, flipper length is "NA"
+342 kept, 2 left out
+Adelie      3700.7 g
+Chinstrap   3733.1 g
+Gentoo      5076.0 g
+// endregion

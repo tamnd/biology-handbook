@@ -1813,19 +1813,19 @@
   term:
     en: unit test
     vi: kiểm thử đơn vị
-  home: F6/06-tests
+  home: F6/06-tests/01-a-known-answer-first
   prerequisites: []
 - id: sequence-as-text
   term:
     en: sequence as text
     vi: trình tự dưới dạng văn bản
-  home: F6/08-sequences
+  home: F6/08-sequences/01-a-genome-in-a-text-file
   prerequisites: []
 - id: reading-frame
   term:
     en: reading frame
     vi: khung đọc
-  home: F6/08-sequences
+  home: F6/08-sequences/04-three-letters-at-a-time
   prerequisites: [sequence-as-text]
 - id: version-control
   term:
@@ -1901,7 +1901,7 @@
     vi: slice giá trị
   forms:
     en: [slices of values]
-  home: F6/05-many-things
+  home: F6/05-many-things/01-a-list-of-species-in-a-slice
   prerequisites: [data-type]
 - id: program-map
   term:
@@ -1909,7 +1909,7 @@
     vi: map khoá và giá trị
   forms:
     en: [maps of keys and values]
-  home: F6/05-many-things
+  home: F6/05-many-things/03-a-map-from-name-to-count
   prerequisites: [data-type]
 - id: program-struct
   term:
@@ -1917,7 +1917,7 @@
     vi: struct
   forms:
     en: [structs]
-  home: F6/05-many-things
+  home: F6/05-many-things/04-a-struct-for-one-animal
   prerequisites: [data-type]
 - id: property-test
   term:
@@ -1925,7 +1925,7 @@
     vi: kiểm thử theo tính chất
   forms:
     en: [property tests]
-  home: F6/06-tests
+  home: F6/06-tests/05-a-rule-for-every-input
   prerequisites: [unit-test]
 - id: hamming-distance
   term:
@@ -1933,39 +1933,39 @@
     vi: khoảng cách Hamming
   forms:
     en: [Hamming distances]
-  home: F6/06-tests
+  home: F6/06-tests/05-a-rule-for-every-input
   prerequisites: []
 - id: debugging
   term:
     en: debugging
     vi: gỡ lỗi
-  home: F6/06-tests
+  home: F6/06-tests/04-when-a-test-fails
   prerequisites: [unit-test]
 - id: tidy-table
   term:
     en: tidy table
   forms:
     en: [tidy tables]
-  home: F6/07-files-and-tables
+  home: F6/07-files-and-tables/03-one-row-one-observation
   prerequisites: []
 - id: missing-value
   term:
     en: missing value
   forms:
     en: [missing values]
-  home: F6/07-files-and-tables
+  home: F6/07-files-and-tables/04-the-empty-cell-of-a-table
   prerequisites: []
 - id: bioinformatics
   term:
     en: bioinformatics
     vi: tin sinh học
-  home: F6/08-sequences
+  home: F6/08-sequences/01-a-genome-in-a-text-file
   prerequisites: []
 - id: fasta-format
   term:
     en: FASTA format
     vi: định dạng FASTA
-  home: F6/08-sequences
+  home: F6/08-sequences/01-a-genome-in-a-text-file
   prerequisites: [sequence-as-text]
 - id: reverse-complement
   term:
@@ -1973,7 +1973,7 @@
     vi: trình tự bổ sung đảo ngược
   forms:
     en: [reverse complements]
-  home: F6/08-sequences
+  home: F6/08-sequences/03-the-other-strand-by-program
   prerequisites: [sequence-as-text]
 - id: open-reading-frame
   term:
@@ -1981,7 +1981,7 @@
     vi: khung đọc mở
   forms:
     en: [open reading frames]
-  home: F6/08-sequences
+  home: F6/08-sequences/05-open-frames-in-a-virus
   prerequisites: [reading-frame]
 - id: sequencing-read
   term:

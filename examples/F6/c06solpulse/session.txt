@@ -1,0 +1,5 @@
+// region pass
+$ go test
+PASS
+ok  	solpulse	0.009s
+// endregion

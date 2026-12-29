@@ -1,0 +1,9 @@
+# F6, Chapter 5, fig:f6-05-slice. A row of boxes before and after append.
+"\\textbf{(a) before}": "\\textbf{(a) trước}"
+"\\textbf{(b) after \\texttt{append}}": "\\textbf{(b) sau \\texttt{append}}"
+"3 boxes": "3 ô"
+"4 boxes": "4 ô"
+"\\texttt{birds}": "\\texttt{birds}"
+"\\texttt{sparrow}": "\\texttt{sparrow}"
+"\\texttt{dove}": "\\texttt{dove}"
+"\\texttt{egret}": "\\texttt{egret}"

@@ -1,0 +1,13 @@
+// region run
+$ go run . GGGCGGCGACCT
+this strand:  5' GGGCGGCGACCT 3'
+other strand: 5' AGGTCGCCGCCC 3'
+$ go run . ATGCA
+this strand:  5' ATGCA 3'
+other strand: 5' TGCAT 3'
+// endregion
+// region strange-timed
+$ go run . ATGNA
+2026/12/29 00:38:17 no partner for 'N'
+exit status 1
+// endregion

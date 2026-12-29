@@ -1,0 +1,10 @@
+#data penguins/extract/penguins-raw.csv
+#$ cp penguins-raw.csv copy.csv
+// region run
+$ wc -l copy.csv
+345 copy.csv
+$ go run .
+0 rows
+$ wc -l copy.csv
+0 copy.csv
+// endregion

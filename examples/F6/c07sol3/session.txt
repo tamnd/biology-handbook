@@ -1,0 +1,10 @@
+#data penguins/extract/penguins-raw.csv
+// region run
+$ go run . penguins-raw.csv
+Adelie FEMALE      73  3368.8 g
+Adelie MALE        73  4043.5 g
+Chinstrap FEMALE   34  3527.2 g
+Chinstrap MALE     34  3939.0 g
+Gentoo FEMALE      58  4679.7 g
+Gentoo MALE        61  5484.8 g
+// endregion

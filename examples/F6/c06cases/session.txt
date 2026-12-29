@@ -1,0 +1,28 @@
+# The table of cases. First the function with G and A in place of G and C,
+# with the one test of the first section, then with the table.
+// region right
+$ go test
+PASS
+ok  	cases	2.343s
+// endregion
+
+#$ cp testdata/swapped.go main.go && mv main_test.go table.keep && cp testdata/first_test.go main_test.go
+// region one-test
+$ go test
+PASS
+ok  	cases	1.212s
+// endregion
+
+#$ mv table.keep main_test.go
+// region table-fails
+$ go test | head -9
+--- FAIL: TestGCFractionTable (0.00s)
+    --- FAIL: TestGCFractionTable/start_codon (0.00s)
+        main_test.go:31: ATG: got 0.667, want 0.333
+    --- FAIL: TestGCFractionTable/stop_codon (0.00s)
+        main_test.go:31: TAA: got 0.667, want 0.000
+    --- FAIL: TestGCFractionTable/codon_of_alanine (0.00s)
+        main_test.go:31: GCC: got 0.333, want 1.000
+    --- FAIL: TestGCFractionTable/telomere (0.00s)
+        main_test.go:31: TTAGGG: got 0.667, want 0.500
+// endregion

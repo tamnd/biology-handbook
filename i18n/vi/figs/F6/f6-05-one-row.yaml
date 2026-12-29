@@ -1,0 +1,7 @@
+# F6, Chapter 5, fig:f6-05-one-row. Two names for one row, and the real copy.
+"\\textbf{(a) the record}": "\\textbf{(a) bản ghi gốc}"
+"\\texttt{raw}": "\\texttt{raw}"
+"\\texttt{clean := raw}": "\\texttt{clean := raw}"
+"\\texttt{clean}": "\\texttt{clean}"
+"\\texttt{clean[2] = 3250}": "\\texttt{clean[2] = 3250}"
+"\\texttt{make} and \\texttt{copy}": "\\texttt{make} và \\texttt{copy}"

@@ -1,0 +1,4 @@
+// region run
+$ go run .
+4 birds, mean flipper 202 mm <nil>
+// endregion

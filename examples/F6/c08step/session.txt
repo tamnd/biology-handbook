@@ -1,0 +1,4 @@
+// region run
+$ go run .
+ATG TGG GGC GCT CTT TTG TGG GGT GTA TAA
+// endregion
