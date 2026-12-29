@@ -757,7 +757,7 @@
     vi: hoá thạch phân tử
   forms:
     en: [molecular fossils]
-  home: E4/05-cells-with-a-nucleus
+  home: E4/05-cells-with-a-nucleus/03-fat-that-became-stone
   prerequisites: [fossil]
 - id: acritarch
   term:
@@ -765,12 +765,12 @@
     vi: acritarch
   forms:
     en: [acritarchs]
-  home: E4/05-cells-with-a-nucleus
+  home: E4/05-cells-with-a-nucleus/01-a-wall-with-spines
   prerequisites: [microfossil]
 - id: snowball-earth
   term:
     en: snowball Earth
-  home: E4/06-ice-and-the-first-large-bodies
+  home: E4/06-ice-and-the-first-large-bodies/02-a-white-planet
   prerequisites: []
 - id: stem-group
   term:
@@ -778,7 +778,7 @@
     vi: nhóm thân
   forms:
     en: [stem groups]
-  home: E4/07-the-cambrian-seas
+  home: E4/07-the-cambrian-seas/06-stem-and-crown
   prerequisites: [clade]
 - id: crown-group
   term:
@@ -786,18 +786,18 @@
     vi: nhóm chỏm
   forms:
     en: [crown groups]
-  home: E4/07-the-cambrian-seas
+  home: E4/07-the-cambrian-seas/06-stem-and-crown
   prerequisites: [clade]
 - id: small-shelly-fauna
   term:
     en: small shelly fossils
     vi: hoá thạch vỏ nhỏ
-  home: E4/07-the-cambrian-seas
+  home: E4/07-the-cambrian-seas/02-small-shells-and-holes
   prerequisites: [fossil]
 - id: ordovician-radiation
   term:
     en: Ordovician radiation
-  home: E4/08-shells-and-the-first-great-loss
+  home: E4/08-shells-and-the-first-great-loss/04-the-ordovician-rise
   prerequisites: []
 - id: cryptospore
   term:
