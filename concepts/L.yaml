@@ -200,7 +200,6 @@
   home: L4/15-fishing
   prerequisites: [fish-stock]
 
-# L5 Field Biology
 - id: field-biology
   term:
     en: field biology

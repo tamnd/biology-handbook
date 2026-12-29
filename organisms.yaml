@@ -2559,6 +2559,15 @@
     vi: lợn
   taxid: 9823
   note: heo in the south of Viet Nam
+- id: symsagittifera-roscoffensis
+  name: Symsagittifera roscoffensis
+  common:
+    en: mint-sauce worm
+  taxid: 84072
+- id: synechococcus-elongatus
+  name: Synechococcus elongatus
+  taxid: 32046
+  note: A cyanobacterium of fresh water. The proteins of its clock have records under the strain PCC 7942.
 - id: syngnathus-typhle
   name: Syngnathus typhle
   common:
@@ -2583,15 +2592,6 @@
   name: Megaphragma amalphitanum
   taxid: 1735703
   note: A wasp of about a quarter of a millimetre.
-- id: symsagittifera-roscoffensis
-  name: Symsagittifera roscoffensis
-  common:
-    en: mint-sauce worm
-  taxid: 84072
-- id: synechococcus-elongatus
-  name: Synechococcus elongatus
-  taxid: 32046
-  note: A cyanobacterium of fresh water. The proteins of its clock have records under the strain PCC 7942.
 - id: taenia-saginata
   name: Taenia saginata
   common:

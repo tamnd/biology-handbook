@@ -501,6 +501,128 @@ symbols:
     macro: 'V_\mathrm{max}'
     meaning: maximal rate of an enzyme reaction
     volume: F5
+  - latex: 'M'
+    meaning: number of marked animals
+    volume: L5
+    local:
+      - scope: F5/14-fitting
+        meaning: misfit, the sum of the squared gaps
+  - latex: '\sigma'
+    macro: '\sigma'
+    meaning: standard deviation of one measured rate
+    volume: F5
+  - latex: '\mu'
+    macro: '\mu'
+    meaning: mean number of cells in a square
+    volume: F5
+  - latex: 'W'
+    meaning: variance of the count over many colonies
+    volume: F5
+  - latex: 'K_\mathrm{M}'
+    macro: 'K_\mathrm{M}'
+    meaning: Michaelis constant
+    volume: F5
+  - latex: 'D_u'
+    macro: 'D_u'
+    meaning: diffusion coefficient of the activator
+    volume: F5
+  - latex: 'D_w'
+    macro: 'D_w'
+    meaning: diffusion coefficient of the inhibitor
+    volume: F5
+
+  - latex: '\varepsilon'
+    macro: '\varepsilon'
+    meaning: share of the substrate that the enzyme binds at the start
+    volume: F5
+  - latex: '\omega'
+    macro: '\omega'
+    meaning: rate at which protection is lost
+    volume: F5
+    local:
+      - scope: F5/08-rhythms
+        meaning: angle of a turn done in one unit of time
+  - latex: 'C'
+    meaning: size of the second catch
+    volume: L5
+    local:
+      - scope: F5/11-the-spike
+        meaning: capacitance of one unit of area of the membrane
+      - scope: F5/01-what-a-model-is-for
+        meaning: number of chirps in one minute
+  - latex: 'R_\mathrm{T}'
+    macro: 'R_\mathrm{T}'
+    meaning: concentration of all receptors, free or full
+    volume: F5
+  - latex: 'C_\mathrm{rest}'
+    macro: 'C_\mathrm{rest}'
+    meaning: concentration of the pairs at rest
+    volume: F5
+  - latex: 'k_\mathrm{on}'
+    macro: 'k_\mathrm{on}'
+    meaning: rate constant of binding
+    volume: F5
+  - latex: 'k_\mathrm{off}'
+    macro: 'k_\mathrm{off}'
+    meaning: rate constant of leaving
+    volume: F5
+  - latex: 'k_1'
+    macro: 'k_1'
+    meaning: rate constant with which enzyme and substrate meet
+    volume: F5
+  - latex: 'k_{-1}'
+    macro: 'k_{-1}'
+    meaning: rate constant with which a pair falls apart
+    volume: F5
+  - latex: 'k_2'
+    macro: 'k_2'
+    meaning: rate constant with which a pair makes product
+    volume: F5
+  - latex: 'T'
+    meaning: temperature, of the air or of a thing that cools
+    volume: F5
+    local:
+      - scope: F5/09-two-species
+        meaning: time of one turn
+  - latex: '\tau'
+    macro: '\tau'
+    meaning: mean stay in the box
+    volume: F5
+    local:
+      - scope: F5/11-the-spike
+        meaning: time constant of a gate or of the voltage
+      - scope: F5/08-rhythms
+        meaning: delay between a state and the answer to it
+  - latex: '\rho'
+    macro: '\rho'
+    meaning: resistivity of the salt water in the axon
+    volume: F5
+  - latex: '\theta'
+    macro: '\theta'
+    meaning: speed of a running spike
+    volume: F5
+    local:
+      - scope: F5/08-rhythms
+        meaning: angle on a loop
+  - latex: 't_{1/2}'
+    macro: 't_{1/2}'
+    meaning: time in which half is gone
+    volume: F5
+    local:
+      - scope: F5/16-a-model-that-others-can-run
+        meaning: day on which half of the final height is reached
+  - latex: 'b_0'
+    macro: 'b_0'
+    meaning: birth rate for each individual without crowding
+    volume: F5
+  - latex: 'd_0'
+    macro: 'd_0'
+    meaning: death rate for each individual without crowding
+    volume: F5
+  - latex: 'd_1'
+    macro: 'd_1'
+    meaning: rise of the death rate for each further individual
+    volume: F5
 
   # Animal Diversity (A1), Chapter 6
   - latex: 'h'
@@ -792,128 +914,6 @@ symbols:
         meaning: number of generations
       - scope: F5/08-rhythms
         meaning: steepness of the stop
-  - latex: 'M'
-    meaning: number of marked animals
-    volume: L5
-    local:
-      - scope: F5/14-fitting
-        meaning: misfit, the sum of the squared gaps
-  - latex: '\sigma'
-    macro: '\sigma'
-    meaning: standard deviation of one measured rate
-    volume: F5
-  - latex: '\mu'
-    macro: '\mu'
-    meaning: mean number of cells in a square
-    volume: F5
-  - latex: 'W'
-    meaning: variance of the count over many colonies
-    volume: F5
-  - latex: 'K_\mathrm{M}'
-    macro: 'K_\mathrm{M}'
-    meaning: Michaelis constant
-    volume: F5
-  - latex: 'D_u'
-    macro: 'D_u'
-    meaning: diffusion coefficient of the activator
-    volume: F5
-  - latex: 'D_w'
-    macro: 'D_w'
-    meaning: diffusion coefficient of the inhibitor
-    volume: F5
-
-  - latex: '\varepsilon'
-    macro: '\varepsilon'
-    meaning: share of the substrate that the enzyme binds at the start
-    volume: F5
-  - latex: '\omega'
-    macro: '\omega'
-    meaning: rate at which protection is lost
-    volume: F5
-    local:
-      - scope: F5/08-rhythms
-        meaning: angle of a turn done in one unit of time
-  - latex: 'C'
-    meaning: size of the second catch
-    volume: L5
-    local:
-      - scope: F5/11-the-spike
-        meaning: capacitance of one unit of area of the membrane
-      - scope: F5/01-what-a-model-is-for
-        meaning: number of chirps in one minute
-  - latex: 'R_\mathrm{T}'
-    macro: 'R_\mathrm{T}'
-    meaning: concentration of all receptors, free or full
-    volume: F5
-  - latex: 'C_\mathrm{rest}'
-    macro: 'C_\mathrm{rest}'
-    meaning: concentration of the pairs at rest
-    volume: F5
-  - latex: 'k_\mathrm{on}'
-    macro: 'k_\mathrm{on}'
-    meaning: rate constant of binding
-    volume: F5
-  - latex: 'k_\mathrm{off}'
-    macro: 'k_\mathrm{off}'
-    meaning: rate constant of leaving
-    volume: F5
-  - latex: 'k_1'
-    macro: 'k_1'
-    meaning: rate constant with which enzyme and substrate meet
-    volume: F5
-  - latex: 'k_{-1}'
-    macro: 'k_{-1}'
-    meaning: rate constant with which a pair falls apart
-    volume: F5
-  - latex: 'k_2'
-    macro: 'k_2'
-    meaning: rate constant with which a pair makes product
-    volume: F5
-  - latex: 'T'
-    meaning: temperature, of the air or of a thing that cools
-    volume: F5
-    local:
-      - scope: F5/09-two-species
-        meaning: time of one turn
-  - latex: '\tau'
-    macro: '\tau'
-    meaning: mean stay in the box
-    volume: F5
-    local:
-      - scope: F5/11-the-spike
-        meaning: time constant of a gate or of the voltage
-      - scope: F5/08-rhythms
-        meaning: delay between a state and the answer to it
-  - latex: '\rho'
-    macro: '\rho'
-    meaning: resistivity of the salt water in the axon
-    volume: F5
-  - latex: '\theta'
-    macro: '\theta'
-    meaning: speed of a running spike
-    volume: F5
-    local:
-      - scope: F5/08-rhythms
-        meaning: angle on a loop
-  - latex: 't_{1/2}'
-    macro: 't_{1/2}'
-    meaning: time in which half is gone
-    volume: F5
-    local:
-      - scope: F5/16-a-model-that-others-can-run
-        meaning: day on which half of the final height is reached
-  - latex: 'b_0'
-    macro: 'b_0'
-    meaning: birth rate for each individual without crowding
-    volume: F5
-  - latex: 'd_0'
-    macro: 'd_0'
-    meaning: death rate for each individual without crowding
-    volume: F5
-  - latex: 'd_1'
-    macro: 'd_1'
-    meaning: rise of the death rate for each further individual
-    volume: F5
   # Evolution (E1), Chapter 7
   - latex: 'N'
     meaning: number of gene copies in a population
