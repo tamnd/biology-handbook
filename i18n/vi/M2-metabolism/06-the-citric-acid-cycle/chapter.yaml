@@ -1,0 +1,11 @@
+title: Chu trình Krebs
+source: content/M2-metabolism/06-the-citric-acid-cycle/chapter.yaml
+source_hash: "875d42ec"
+translator: agent:m2-ch06
+reviewed_by: ""
+budget: 28
+concepts: [citric-acid-cycle, pyruvate-dehydrogenase-complex, anaplerotic-reaction]
+figures: [m2-06-opening-plate, m2-06-chapter-map, m2-06-swinging-arm, m2-06-synthase-closes, m2-06-eight-steps, m2-06-ring, m2-06-three-turns, m2-06-oxygen-uptake, m2-06-three-points, m2-06-exits, m2-06-summary]
+sims: [carbon]
+data: [citrate-synthase]
+sources: [persily2017, wang2025, milo2015, bansal2022, zdanowicz2024, gilles2020, zhou2001, perham2000, nelson2021, liao1991, karpusas1990, lambeth2006, jakubowski2024, wolfe1990, pouteau1998, arnold2023, martius1937, wainwright1993, krebs1937, campanario2009, evans1941, wood1941, smithies1999, ogston1948, potter1949, utter1960, kornberg1966, worldbank2026, beer2010, mcmurry2016]
