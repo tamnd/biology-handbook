@@ -1,0 +1,15 @@
+5 workers search for one answer. The mean time of one worker is 10 years.
+All workers are equally good.
+The search is played 10000 times.
+
+           is first   in 100
+worker 1       2029     20.3  ##########
+worker 2       2000     20.0  ##########
+worker 3       1982     19.8  ##########
+worker 4       1991     19.9  ##########
+worker 5       1998     20.0  ##########
+
+Equal workers are each first in 1 run of 5, 20.0 in 100.
+The first one has the answer after 2.0 years in the mean.
+The second one has it 2.5 years later in the mean. In 33 runs of 100 it is less than one year later.
+The one who is first in a run is not a better worker. Without that worker another one finds the answer.

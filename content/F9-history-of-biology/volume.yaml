@@ -1,0 +1,28 @@
+code: F9
+title: History of Biology
+slug: history-of-biology
+description: >-
+  In Edinburgh in 1826 a young student paid for lessons in how to preserve birds. The student was Charles Darwin. The teacher was John Edmonstone, who had been enslaved in Demerara, now a part of Guyana, and most books leave out the name. This volume tells how people came to know what the other volumes state: what they saw, what they believed before, what they got wrong, and who was left out. It goes from healers, farmers and hunters to the blood that goes round, the first small things under a lens, the names of plants, the age of the Earth, germs, peas, the double helix, and the machines that read genomes. It also tells of harm: people sterilised by law, sick men left without treatment, plants and bodies taken without asking. At each step it asks which source says so and how near that source is to the event. At the end the reader tells the story of one discovery in ten pages or ten minutes, with a primary source for each main claim.
+level: undergraduate
+year: 2
+budget: 340
+prerequisites: [E1]
+math3: []
+physics3: []
+lean_lib: F9
+status: draft
+chapters:
+  - 01-healers-farmers-and-hunters
+  - 02-bodies
+  - 03-small-things
+  - 04-names
+  - 05-deep-time-and-descent
+  - 06-cells-and-germs
+  - 07-peas-and-chromosomes
+  - 08-molecules
+  - 09-eugenics
+  - 10-bodies-used
+  - 11-science-under-command
+  - 12-medicine-from-many-places
+  - 13-genomes-and-machines
+  - 14-how-to-do-history

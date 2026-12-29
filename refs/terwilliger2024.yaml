@@ -1,0 +1,12 @@
+key: terwilliger2024
+type: article
+authors: ['Thomas C. Terwilliger', 'Dorothee Liebschner', 'Tristan I. Croll', 'Christopher J. Williams', 'Airlie J. McCoy', 'Billy K. Poon', 'Pavel V. Afonine', 'others']
+title: 'AlphaFold predictions are valuable hypotheses and accelerate but do not replace experimental structure determination'
+journal: 'Nature Methods'
+volume: 21
+number: '1'
+year: 2024
+pages: '110-116'
+doi: 10.1038/s41592-023-02087-4
+open: true
+note: 'Read at Europe PMC in parts. Predictions compared with maps of crystals: good hypotheses that do not replace an experiment.'

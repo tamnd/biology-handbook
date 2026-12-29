@@ -294,6 +294,12 @@
     en: false oat-grass
     vi: cỏ yến mạch giả
   taxid: 52139
+- id: artemisia-annua
+  name: Artemisia annua
+  common:
+    en: sweet wormwood
+    vi: thanh hao hoa vàng
+  taxid: 35608
 - id: arthurdendyus-triangulatus
   name: Arthurdendyus triangulatus
   common:
@@ -625,6 +631,12 @@
   name: Caenorhabditis elegans
   taxid: 6239
   note: The text writes roundworm, giun tròn, beside the scientific name, because that word covers a whole phylum.
+- id: caesalpinia-pulcherrima
+  name: Caesalpinia pulcherrima
+  common:
+    en: peacock flower
+  taxid: 53846
+  other_names: [Poinciana pulcherrima]
 - id: cakile-maritima
   name: Cakile maritima
   common:
@@ -2991,6 +3003,11 @@
     en: radiata pine
     vi: thông radiata
   taxid: 3347
+- id: piper-excelsum
+  name: Piper excelsum
+  common:
+    en: kawakawa
+  taxid: 130373
 - id: pisaster-ochraceus
   name: Pisaster ochraceus
   common:
@@ -3269,6 +3286,11 @@
     en: pedunculate oak
   taxid: 38942
   note: Its acorn dies when it dries. Jays carry it.
+- id: quassia-amara
+  name: Quassia amara
+  common:
+    en: bitterwood
+  taxid: 43725
 - id: quercus-suber
   name: Quercus suber
   common:
@@ -3529,6 +3551,12 @@
   common:
     en: northern acorn barnacle
   taxid: 94630
+- id: semioptera-wallacii
+  name: Semioptera wallacii
+  common:
+    en: standardwing bird of paradise
+    vi: chim thiên đường Wallace
+  taxid: 681210
 - id: semnopithecus-entellus
   name: Semnopithecus entellus
   common:
@@ -3612,6 +3640,9 @@
   common:
     en: ringed caecilian
   taxid: 320579
+- id: solanum-baretiae
+  name: Solanum baretiae
+  taxid: 1821612
 - id: solanum-lycopersicum
   name: Solanum lycopersicum
   common:
@@ -4225,6 +4256,13 @@
 - id: xiushanosteus-mirabilis
   name: Xiushanosteus mirabilis
   note: A small jawed fish from the early Silurian of Chongqing in China. ENA, which holds a copy of the NCBI Taxonomy, has no number for it.
+- id: yersinia-pestis
+  name: Yersinia pestis
+  common:
+    en: plague bacterium
+    vi: vi khuẩn dịch hạch
+  taxid: 632
+  note: The bacterium of the plague. The book names it in the history of 1894.
 - id: zea-mays
   name: Zea mays
   common:

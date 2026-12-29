@@ -1,0 +1,131 @@
+table,group,what,class,observed,chance,source
+f2-seed-shape,F2,seeds,round,5474,3/4,mendel1866
+f2-seed-shape,F2,seeds,wrinkled,1850,1/4,mendel1866
+f2-seed-colour,F2,seeds,yellow,6022,3/4,mendel1866
+f2-seed-colour,F2,seeds,green,2001,1/4,mendel1866
+f2-coat-colour,F2,plants,grey-brown coat,705,3/4,mendel1866
+f2-coat-colour,F2,plants,white coat,224,1/4,mendel1866
+f2-pod-shape,F2,plants,inflated pod,882,3/4,mendel1866
+f2-pod-shape,F2,plants,pinched pod,299,1/4,mendel1866
+f2-pod-colour,F2,plants,green pod,428,3/4,mendel1866
+f2-pod-colour,F2,plants,yellow pod,152,1/4,mendel1866
+f2-flower-place,F2,plants,flowers along the stem,651,3/4,mendel1866
+f2-flower-place,F2,plants,flowers at the tip,207,1/4,mendel1866
+f2-stem-length,F2,plants,long stem,787,3/4,mendel1866
+f2-stem-length,F2,plants,short stem,277,1/4,mendel1866
+test-seed-shape,tests,"plants with the dominant form, by their offspring",offspring of both forms,372,2/3,mendel1866
+test-seed-shape,tests,"plants with the dominant form, by their offspring",offspring all dominant,193,1/3,mendel1866
+test-seed-colour,tests,"plants with the dominant form, by their offspring",offspring of both forms,353,2/3,mendel1866
+test-seed-colour,tests,"plants with the dominant form, by their offspring",offspring all dominant,166,1/3,mendel1866
+test-coat-colour,tests,"plants with the dominant form, by their offspring",offspring of both forms,64,2/3,mendel1866
+test-coat-colour,tests,"plants with the dominant form, by their offspring",offspring all dominant,36,1/3,mendel1866
+test-pod-shape,tests,"plants with the dominant form, by their offspring",offspring of both forms,71,2/3,mendel1866
+test-pod-shape,tests,"plants with the dominant form, by their offspring",offspring all dominant,29,1/3,mendel1866
+test-pod-colour,tests,"plants with the dominant form, by their offspring",offspring of both forms,60,2/3,mendel1866
+test-pod-colour,tests,"plants with the dominant form, by their offspring",offspring all dominant,40,1/3,mendel1866
+test-flower-place,tests,"plants with the dominant form, by their offspring",offspring of both forms,67,2/3,mendel1866
+test-flower-place,tests,"plants with the dominant form, by their offspring",offspring all dominant,33,1/3,mendel1866
+test-stem-length,tests,"plants with the dominant form, by their offspring",offspring of both forms,72,2/3,mendel1866
+test-stem-length,tests,"plants with the dominant form, by their offspring",offspring all dominant,28,1/3,mendel1866
+test-pod-colour-again,tests,"plants with the dominant form, by their offspring",offspring of both forms,65,2/3,mendel1866
+test-pod-colour-again,tests,"plants with the dominant form, by their offspring",offspring all dominant,35,1/3,mendel1866
+two-seeds,extra,seeds of 15 plants,round yellow,315,9/16,mendel1866
+two-seeds,extra,seeds of 15 plants,wrinkled yellow,101,3/16,mendel1866
+two-seeds,extra,seeds of 15 plants,round green,108,3/16,mendel1866
+two-seeds,extra,seeds of 15 plants,wrinkled green,32,1/16,mendel1866
+two-plants,two,plants,AB,38,1/16,mendel1866
+two-plants,two,plants,Ab,35,1/16,mendel1866
+two-plants,two,plants,aB,28,1/16,mendel1866
+two-plants,two,plants,ab,30,1/16,mendel1866
+two-plants,two,plants,ABb,65,1/8,mendel1866
+two-plants,two,plants,aBb,68,1/8,mendel1866
+two-plants,two,plants,AaB,60,1/8,mendel1866
+two-plants,two,plants,Aab,67,1/8,mendel1866
+two-plants,two,plants,AaBb,138,1/4,mendel1866
+three-plants,three,plants,ABC,8,1/64,mendel1866
+three-plants,three,plants,ABc,14,1/64,mendel1866
+three-plants,three,plants,AbC,9,1/64,mendel1866
+three-plants,three,plants,Abc,11,1/64,mendel1866
+three-plants,three,plants,aBC,8,1/64,mendel1866
+three-plants,three,plants,aBc,10,1/64,mendel1866
+three-plants,three,plants,abC,10,1/64,mendel1866
+three-plants,three,plants,abc,7,1/64,mendel1866
+three-plants,three,plants,ABCc,22,1/32,mendel1866
+three-plants,three,plants,AbCc,17,1/32,mendel1866
+three-plants,three,plants,aBCc,25,1/32,mendel1866
+three-plants,three,plants,abCc,20,1/32,mendel1866
+three-plants,three,plants,ABbC,15,1/32,mendel1866
+three-plants,three,plants,ABbc,18,1/32,mendel1866
+three-plants,three,plants,aBbC,19,1/32,mendel1866
+three-plants,three,plants,aBbc,24,1/32,mendel1866
+three-plants,three,plants,AaBC,14,1/32,mendel1866
+three-plants,three,plants,AaBc,18,1/32,mendel1866
+three-plants,three,plants,AabC,20,1/32,mendel1866
+three-plants,three,plants,Aabc,16,1/32,mendel1866
+three-plants,three,plants,ABbCc,45,1/16,mendel1866
+three-plants,three,plants,aBbCc,36,1/16,mendel1866
+three-plants,three,plants,AaBCc,38,1/16,mendel1866
+three-plants,three,plants,AabCc,40,1/16,mendel1866
+three-plants,three,plants,AaBbC,49,1/16,mendel1866
+three-plants,three,plants,AaBbc,48,1/16,mendel1866
+three-plants,three,plants,AaBbCc,78,1/8,mendel1866
+gametes-1,gametes,"seeds, eggs of the hybrid with pollen of AB",class 1,20,1/4,mendel1866
+gametes-1,gametes,"seeds, eggs of the hybrid with pollen of AB",class 2,23,1/4,mendel1866
+gametes-1,gametes,"seeds, eggs of the hybrid with pollen of AB",class 3,25,1/4,mendel1866
+gametes-1,gametes,"seeds, eggs of the hybrid with pollen of AB",class 4,22,1/4,mendel1866
+gametes-2,gametes,"seeds, eggs of the hybrid with pollen of ab",class 1,31,1/4,mendel1866
+gametes-2,gametes,"seeds, eggs of the hybrid with pollen of ab",class 2,26,1/4,mendel1866
+gametes-2,gametes,"seeds, eggs of the hybrid with pollen of ab",class 3,27,1/4,mendel1866
+gametes-2,gametes,"seeds, eggs of the hybrid with pollen of ab",class 4,26,1/4,mendel1866
+gametes-3,gametes,"seeds, eggs of AB with pollen of the hybrid",class 1,25,1/4,mendel1866
+gametes-3,gametes,"seeds, eggs of AB with pollen of the hybrid",class 2,19,1/4,mendel1866
+gametes-3,gametes,"seeds, eggs of AB with pollen of the hybrid",class 3,22,1/4,mendel1866
+gametes-3,gametes,"seeds, eggs of AB with pollen of the hybrid",class 4,21,1/4,mendel1866
+gametes-4,gametes,"seeds, eggs of ab with pollen of the hybrid",class 1,24,1/4,mendel1866
+gametes-4,gametes,"seeds, eggs of ab with pollen of the hybrid",class 2,25,1/4,mendel1866
+gametes-4,gametes,"seeds, eggs of ab with pollen of the hybrid",class 3,22,1/4,mendel1866
+gametes-4,gametes,"seeds, eggs of ab with pollen of the hybrid",class 4,27,1/4,mendel1866
+gametes-5,gametes,"plants, flower colour and stem length",class 1,47,1/4,mendel1866
+gametes-5,gametes,"plants, flower colour and stem length",class 2,40,1/4,mendel1866
+gametes-5,gametes,"plants, flower colour and stem length",class 3,38,1/4,mendel1866
+gametes-5,gametes,"plants, flower colour and stem length",class 4,41,1/4,mendel1866
+plant-shape-01,plants,seeds of plant 1,round,45,3/4,mendel1866
+plant-shape-01,plants,seeds of plant 1,wrinkled,12,1/4,mendel1866
+plant-shape-02,plants,seeds of plant 2,round,27,3/4,mendel1866
+plant-shape-02,plants,seeds of plant 2,wrinkled,8,1/4,mendel1866
+plant-shape-03,plants,seeds of plant 3,round,24,3/4,mendel1866
+plant-shape-03,plants,seeds of plant 3,wrinkled,7,1/4,mendel1866
+plant-shape-04,plants,seeds of plant 4,round,19,3/4,mendel1866
+plant-shape-04,plants,seeds of plant 4,wrinkled,10,1/4,mendel1866
+plant-shape-05,plants,seeds of plant 5,round,32,3/4,mendel1866
+plant-shape-05,plants,seeds of plant 5,wrinkled,11,1/4,mendel1866
+plant-shape-06,plants,seeds of plant 6,round,26,3/4,mendel1866
+plant-shape-06,plants,seeds of plant 6,wrinkled,6,1/4,mendel1866
+plant-shape-07,plants,seeds of plant 7,round,88,3/4,mendel1866
+plant-shape-07,plants,seeds of plant 7,wrinkled,24,1/4,mendel1866
+plant-shape-08,plants,seeds of plant 8,round,22,3/4,mendel1866
+plant-shape-08,plants,seeds of plant 8,wrinkled,10,1/4,mendel1866
+plant-shape-09,plants,seeds of plant 9,round,28,3/4,mendel1866
+plant-shape-09,plants,seeds of plant 9,wrinkled,6,1/4,mendel1866
+plant-shape-10,plants,seeds of plant 10,round,25,3/4,mendel1866
+plant-shape-10,plants,seeds of plant 10,wrinkled,7,1/4,mendel1866
+plant-colour-01,plants,seeds of plant 1,yellow,25,3/4,mendel1866
+plant-colour-01,plants,seeds of plant 1,green,11,1/4,mendel1866
+plant-colour-02,plants,seeds of plant 2,yellow,32,3/4,mendel1866
+plant-colour-02,plants,seeds of plant 2,green,7,1/4,mendel1866
+plant-colour-03,plants,seeds of plant 3,yellow,14,3/4,mendel1866
+plant-colour-03,plants,seeds of plant 3,green,5,1/4,mendel1866
+plant-colour-04,plants,seeds of plant 4,yellow,70,3/4,mendel1866
+plant-colour-04,plants,seeds of plant 4,green,27,1/4,mendel1866
+plant-colour-05,plants,seeds of plant 5,yellow,24,3/4,mendel1866
+plant-colour-05,plants,seeds of plant 5,green,13,1/4,mendel1866
+plant-colour-06,plants,seeds of plant 6,yellow,20,3/4,mendel1866
+plant-colour-06,plants,seeds of plant 6,green,6,1/4,mendel1866
+plant-colour-07,plants,seeds of plant 7,yellow,32,3/4,mendel1866
+plant-colour-07,plants,seeds of plant 7,green,13,1/4,mendel1866
+plant-colour-08,plants,seeds of plant 8,yellow,44,3/4,mendel1866
+plant-colour-08,plants,seeds of plant 8,green,9,1/4,mendel1866
+plant-colour-09,plants,seeds of plant 9,yellow,50,3/4,mendel1866
+plant-colour-09,plants,seeds of plant 9,green,14,1/4,mendel1866
+plant-colour-10,plants,seeds of plant 10,yellow,44,3/4,mendel1866
+plant-colour-10,plants,seeds of plant 10,green,18,1/4,mendel1866

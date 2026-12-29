@@ -1,0 +1,9 @@
+key: usgs2007age
+type: web
+authors: ["U.S. Geological Survey"]
+title: 'Geologic Time: Age of the Earth'
+publisher: 'U.S. Geological Survey'
+year: 2007
+url: https://pubs.usgs.gov/gip/geotime/age.html
+open: true
+note: 'The page was read. It gives 4.54 billion years, from lead in old ores and in meteorites.'

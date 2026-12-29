@@ -1,0 +1,11 @@
+age_in_years,inoculated,suspected_to_have_died_of_it
+9 months to 2,6,0
+2 to 5,14,0
+5 to 10,16,0
+10 to 15,29,0
+15 to 20,51,1
+20 to 30,62,1
+30 to 40,44,1
+40 to 50,8,0
+50 to 60,7,2
+60 to 67,7,1

@@ -1,0 +1,12 @@
+key: chakravarty2024
+type: article
+authors: ['Devlina Chakravarty', 'Joseph W. Schafer', 'Ethan A. Chen', 'Joseph F. Thole', 'Leslie A. Ronish', 'Myeongsang Lee', 'Lauren L. Porter']
+title: 'AlphaFold predictions of fold-switched conformations are driven by structure memorization'
+journal: 'Nature Communications'
+volume: 15
+number: '1'
+year: 2024
+pages: '7296'
+doi: 10.1038/s41467-024-51801-z
+open: true
+note: 'Abstract read at Europe PMC on 29 December 2026; the paper itself was not opened. AlphaFold is weak on proteins that change between two folds.'

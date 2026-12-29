@@ -6,4 +6,4 @@ year: 2026
 url: https://www.uniprot.org/uniprotkb?query=family%3A%22cytochrome+c+family%22
 accessed: 2026-12-28
 open: true
-note: 'Entries P00044 (yeast), M3X7H4 (cat), P67881 (chicken), P00024 (bullfrog), P00025 (tuna), P00027 (dogfish), P00029 (starfish), P84029 (fruit fly), P00037 (silk moth) and P00030 (compost worm). Chapter 3 of Volume A1 counted the differences from the yeast at the 103 places that all ten chains share, and in the same way the differences from P32556 (Kluyveromyces lactis), P53698 (Candida albicans) and P00046 (fission yeast).'
+note: 'Entries P00044 (yeast), M3X7H4 (cat), P67881 (chicken), P00024 (bullfrog), P00025 (tuna), P00027 (dogfish), P00029 (starfish), P84029 (fruit fly), P00037 (silk moth) and P00030 (compost worm). Chapter 3 of Volume A1 counted the differences from the yeast at the 103 places that all ten chains share, and in the same way the differences from P32556 (Kluyveromyces lactis), P53698 (Candida albicans) and P00046 (fission yeast). Entries P99999 (human), P00004 (horse) and P67881 (chicken) were compared for Chapter 13 of Volume F9, 104 letters each without the first M.'

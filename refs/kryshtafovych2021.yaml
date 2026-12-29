@@ -1,0 +1,12 @@
+key: kryshtafovych2021
+type: article
+authors: ['Andriy Kryshtafovych', 'Torsten Schwede', 'Maya Topf', 'Krzysztof Fidelis', 'John Moult']
+title: 'Critical assessment of methods of protein structure prediction (CASP)—Round XIV'
+journal: 'Proteins: Structure, Function, and Bioinformatics'
+volume: 89
+number: '12'
+year: 2021
+pages: '1607-1617'
+doi: 10.1002/prot.26237
+open: true
+note: 'Read at PubMed Central. The report of the organisers on CASP14: how the test runs, 97 groups, and their view of the result.'

@@ -66,6 +66,10 @@ The first pull request of each one adds a row here.
 | [`F6/bootstrap`](F6/bootstrap/README.md) | F6, 11 | resamples of a sample of ten penguins, drawn with putting back | the variance of the mean is exactly s²/n over all n^n resamples of small samples, in whole numbers |
 | [`F6/drift`](F6/drift/README.md) | F6, 12 | one agent for each copy of a gene, and each copy knows its founder | the mean share stays; the variant is fixed with a chance equal to its share at the start; each founder wins equally often |
 | [`F6/grid`](F6/grid/README.md) | F6, 12 | the Game of Life, with a flag for the fault of a grid that is changed in place | a glider has its shape again after 4 steps, moved by one square in each direction; no direction is better than another, and the fault breaks this |
+| [`F9/harvey`](F9/harvey/README.md) | F9, 2 | Harvey's sum of the blood that a heart sends out, with no chance | 70 strokes a minute of 70 mL are 294 L in one hour; four sums that Harvey printed in 1628 |
+| [`F9/toogood`](F9/toogood/README.md) | F9, 7 | gardeners who count a fixed number of peas, and gardeners who stop when the ratio looks right | the mean of X2 is k - 1 within 1e-12, by every sequence of up to 6 seeds; the mean for those who stop agrees with an exact sum over all cases and is smaller |
+| [`F9/boston`](F9/boston/README.md) | F9, 12 | the 850 deaths of Boston in 1721 dealt at random to 6,039 people | a group of 280 has 39.41 deaths in the mean, with the spread of the hypergeometric distribution |
+| [`F9/priority`](F9/priority/README.md) | F9, 14 | equal workers on one question, each with a random time | each of n is first in a share 1/n of the runs, with two laws of the times |
 
 ## Shared packages
 

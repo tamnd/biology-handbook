@@ -1,0 +1,12 @@
+key: maxam1977
+type: article
+authors: ['A M Maxam', 'W Gilbert']
+title: 'A new method for sequencing DNA.'
+journal: 'Proceedings of the National Academy of Sciences'
+volume: 74
+number: '2'
+year: 1977
+pages: '560-564'
+doi: 10.1073/pnas.74.2.560
+open: true
+note: 'Abstract read at Europe PMC on 29 December 2026; the paper itself was not opened. Reading of DNA by chemical cuts at one base at a time, for at least 100 bases from the label.'

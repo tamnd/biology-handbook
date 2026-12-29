@@ -1,0 +1,12 @@
+key: varadi2024
+type: article
+authors: ['Mihaly Varadi', 'Damian Bertoni', 'Paulyna Magana', 'Urmila Paramval', 'Ivanna Pidruchna', 'Malarvizhi Radhakrishnan', 'Maxim Tsenkov', 'others']
+title: 'AlphaFold Protein Structure Database in 2024: providing structure coverage for over 214 million protein sequences'
+journal: 'Nucleic Acids Research'
+volume: 52
+number: 'D1'
+year: 2024
+pages: 'D368-D375'
+doi: 10.1093/nar/gkad1011
+open: true
+note: 'Abstract read at Europe PMC on 29 December 2026; the paper itself was not opened. The AlphaFold database with more than 214 million predicted structures.'

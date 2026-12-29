@@ -1,0 +1,10 @@
+{
+  "blood_of_the_body_litres": 5,
+  "food_of_a_day_litres": 3,
+  "least_stroke_for_one_hour_millilitres": "1.19048",
+  "litres_in_one_day": 7056,
+  "litres_in_one_hour": 294,
+  "millilitres_at_one_stroke": 70,
+  "seconds_for_the_blood_of_the_body": "61.2245",
+  "strokes_in_one_minute": 70
+}
