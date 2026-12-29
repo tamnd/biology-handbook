@@ -492,14 +492,14 @@
   term:
     en: beta oxidation
     vi: beta oxi hoá
-  home: M2/11-burning-fat
+  home: M2/11-burning-fat/03-four-steps-again-and-again
   prerequisites: [citric-acid-cycle]
 - id: ketone-body
   term:
     en: ketone body
   forms:
     en: [ketone bodies]
-  home: M2/11-burning-fat
+  home: M2/11-burning-fat/05-fuel-made-by-the-liver
   prerequisites: [beta-oxidation]
 - id: fed-state
   term:
@@ -681,13 +681,13 @@
   term:
     en: gluconeogenesis
     vi: tân tạo glucose
-  home: M2/09-making-and-storing-glucose
+  home: M2/09-making-and-storing-glucose/01-what-feeds-the-brain-at-night
   prerequisites: [glycolysis]
 - id: glycogen
   term:
     en: glycogen
     vi: glycogen
-  home: M2/09-making-and-storing-glucose
+  home: M2/09-making-and-storing-glucose/04-a-tree-of-glucose
   prerequisites: [glycosidic-bond]
 - id: substrate-cycle
   term:
@@ -695,71 +695,71 @@
     vi: chu trình cơ chất
   forms:
     en: [substrate cycles]
-  home: M2/09-making-and-storing-glucose
+  home: M2/09-making-and-storing-glucose/03-the-price-of-the-way-back
   prerequisites: [gluconeogenesis]
 - id: cori-cycle
   term:
     en: Cori cycle
     vi: chu trình Cori
-  home: M2/09-making-and-storing-glucose
+  home: M2/09-making-and-storing-glucose/06-sugar-that-goes-round-between-organs
   prerequisites: [gluconeogenesis, lactate-fermentation]
 - id: pentose-phosphate-pathway
   term:
     en: pentose phosphate path
   forms:
     en: [pentose phosphate paths]
-  home: M2/10-the-other-path-for-sugar
+  home: M2/10-the-other-path-for-sugar/02-a-carbon-lost-and-two-nadph
   prerequisites: [nadph]
 - id: glutathione
   term:
     en: glutathione
-  home: M2/10-the-other-path-for-sugar
+  home: M2/10-the-other-path-for-sugar/05-a-red-cell-and-its-shield
   prerequisites: [nadph]
 - id: haemolysis
   term:
     en: haemolysis
-  home: M2/10-the-other-path-for-sugar
+  home: M2/10-the-other-path-for-sugar/01-beans-a-medicine-and-a-prison
   prerequisites: []
 - id: triacylglycerol
   term:
     en: triacylglycerol
   forms:
     en: [triacylglycerols]
-  home: M2/11-burning-fat
+  home: M2/11-burning-fat/01-where-did-the-ten-kilograms-go
   prerequisites: [fatty-acid]
 - id: lipolysis
   term:
     en: lipolysis
-  home: M2/11-burning-fat
+  home: M2/11-burning-fat/02-from-a-droplet-to-a-mitochondrion
   prerequisites: [triacylglycerol]
 - id: carnitine-shuttle
   term:
     en: carnitine shuttle
-  home: M2/11-burning-fat
+  home: M2/11-burning-fat/02-from-a-droplet-to-a-mitochondrion
   prerequisites: [lipolysis]
 - id: malonyl-coa
   term:
     en: malonyl-CoA
-  home: M2/12-building-fats-and-cholesterol
+  home: M2/12-building-fats-and-cholesterol/01-two-carbons-and-a-borrowed-one
   prerequisites: [acetyl-coa]
 - id: fatty-acid-synthase
   term:
     en: fatty acid synthase
   forms:
     en: [fatty acid synthases]
-  home: M2/12-building-fats-and-cholesterol
+  home: M2/12-building-fats-and-cholesterol/02-one-machine-many-jobs
   prerequisites: [malonyl-coa]
 - id: mevalonate-pathway
   term:
     en: mevalonate path
-  home: M2/12-building-fats-and-cholesterol
+  home: M2/12-building-fats-and-cholesterol/05-a-long-road-to-cholesterol
   prerequisites: [acetyl-coa]
 - id: isoprene-unit
   term:
     en: isoprene unit
   forms:
     en: [isoprene units]
-  home: M2/12-building-fats-and-cholesterol
+  home: M2/12-building-fats-and-cholesterol/05-a-long-road-to-cholesterol
   prerequisites: [mevalonate-pathway]
 - id: urea-cycle
   term:
