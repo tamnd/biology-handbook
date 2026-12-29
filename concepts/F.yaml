@@ -2411,7 +2411,7 @@
   term:
     en: variolation
     vi: chủng đậu
-  home: F9/12-medicine-from-many-places
+  home: F9/12-medicine-from-many-places/01-what-onesimus-told
   prerequisites: []
 - id: active-ingredient
   term:
@@ -2419,19 +2419,19 @@
     vi: hoạt chất
   forms:
     en: [active ingredients]
-  home: F9/12-medicine-from-many-places
+  home: F9/12-medicine-from-many-places/03-the-bark-from-the-andes
   prerequisites: []
 - id: big-science
   term:
     en: big science
     vi: khoa học lớn
-  home: F9/13-genomes-and-machines
+  home: F9/13-genomes-and-machines/02-a-genome-made-by-many-hands
   prerequisites: []
 - id: bermuda-principles
   term:
     en: Bermuda Principles
     vi: Nguyên tắc Bermuda
-  home: F9/13-genomes-and-machines
+  home: F9/13-genomes-and-machines/02-a-genome-made-by-many-hands
   prerequisites: []
 - id: blind-prediction-test
   term:
@@ -2439,7 +2439,7 @@
     vi: cuộc thử dự đoán mù
   forms:
     en: [blind prediction tests]
-  home: F9/13-genomes-and-machines
+  home: F9/13-genomes-and-machines/06-a-program-that-predicts-folds
   prerequisites: []
 - id: primary-source
   term:
@@ -2447,13 +2447,13 @@
     vi: nguồn sơ cấp
   forms:
     en: [primary sources]
-  home: F9/14-how-to-do-history
+  home: F9/14-how-to-do-history/01-how-near-is-the-source
   prerequisites: []
 - id: archival-silence
   term:
     en: silence in the archive
     vi: sự im lặng trong kho lưu trữ
-  home: F9/14-how-to-do-history
+  home: F9/14-how-to-do-history/03-silence-in-the-archive
   prerequisites: [primary-source]
 - id: multiple-discovery
   term:
@@ -2461,19 +2461,19 @@
     vi: phát hiện trùng nhau
   forms:
     en: [multiple discoveries]
-  home: F9/14-how-to-do-history
+  home: F9/14-how-to-do-history/04-found-by-many-at-once
   prerequisites: []
 - id: matilda-effect
   term:
     en: Matilda effect
     vi: hiệu ứng Matilda
-  home: F9/14-how-to-do-history
+  home: F9/14-how-to-do-history/05-who-signs-and-who-is-thanked
   prerequisites: []
 - id: presentism
   term:
     en: presentism
     vi: chủ nghĩa hiện tại
-  home: F9/14-how-to-do-history
+  home: F9/14-how-to-do-history/06-the-past-in-its-own-terms
   prerequisites: [primary-source]
 
 # F10 Philosophy of Biology
