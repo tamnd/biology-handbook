@@ -805,7 +805,7 @@
     vi: bào tử ẩn
   forms:
     en: [cryptospores]
-  home: E4/09-green-land
+  home: E4/09-green-land/01-spores-before-plants
   prerequisites: [microfossil]
 - id: fin-ray
   term:
@@ -813,7 +813,7 @@
     vi: tia vây
   forms:
     en: [fin rays]
-  home: E4/10-from-fins-to-limbs
+  home: E4/10-from-fins-to-limbs/01-a-fish-with-an-arm
   prerequisites: [vertebrate]
 - id: digit
   term:
@@ -821,7 +821,7 @@
     vi: ngón
   forms:
     en: [digits]
-  home: E4/10-from-fins-to-limbs
+  home: E4/10-from-fins-to-limbs/03-eight-fingers
   prerequisites: [tetrapod]
 - id: fossil-soil
   term:
@@ -829,7 +829,7 @@
     vi: đất hoá thạch
   forms:
     en: [fossil soils]
-  home: E4/09-green-land
+  home: E4/09-green-land/06-roots-and-the-first-forests
   prerequisites: [fossil]
 - id: ghost-lineage
   term:
@@ -837,7 +837,7 @@
     vi: dòng ma
   forms:
     en: [ghost lineages]
-  home: E4/10-from-fins-to-limbs
+  home: E4/10-from-fins-to-limbs/05-tracks-in-a-quarry
   prerequisites: [fossil]
 - id: synapsid
   term:
@@ -845,7 +845,7 @@
     vi: động vật một cung bên
   forms:
     en: [synapsids]
-  home: E4/11-coal-forests-and-eggs
+  home: E4/11-coal-forests-and-eggs/05-holes-behind-the-eye
   prerequisites: [amniote]
 - id: amniote
   term:
@@ -853,7 +853,7 @@
     vi: động vật có màng ối
   forms:
     en: [amniotes]
-  home: E4/11-coal-forests-and-eggs
+  home: E4/11-coal-forests-and-eggs/04-an-egg-for-dry-land
   prerequisites: [tetrapod]
 - id: temporal-opening
   term:
@@ -861,7 +861,7 @@
     vi: hốc thái dương
   forms:
     en: [temporal openings]
-  home: E4/11-coal-forests-and-eggs
+  home: E4/11-coal-forests-and-eggs/05-holes-behind-the-eye
   prerequisites: [amniote]
 - id: therapsid
   term:
@@ -869,19 +869,19 @@
     vi: cung thú
   forms:
     en: [therapsids]
-  home: E4/11-coal-forests-and-eggs
+  home: E4/11-coal-forests-and-eggs/06-the-sail-of-dimetrodon
   prerequisites: [synapsid]
 - id: large-igneous-province
   term:
     en: large igneous province
   forms:
     en: [large igneous provinces]
-  home: E4/12-the-greatest-loss
+  home: E4/12-the-greatest-loss/03-fire-in-siberia
   prerequisites: []
 - id: ocean-anoxia
   term:
     en: loss of oxygen in the sea
-  home: E4/12-the-greatest-loss
+  home: E4/12-the-greatest-loss/05-water-without-oxygen
   prerequisites: []
 - id: archosaur
   term:
