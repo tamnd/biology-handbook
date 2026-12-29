@@ -1,0 +1,7 @@
+title: Limits to growth
+budget: 28
+concepts: [logistic-equation]
+figures: [f5-04-opening-plate, f5-04-chapter-map, f5-04-dish-strip, f5-04-boxes, f5-04-yeast-per-head, f5-04-growth-parabola, f5-04-yeast-curve, f5-04-three-rivals, f5-04-census, f5-04-lab-fit, f5-04-summary]
+sims: [logistic]
+data: [carlson-yeast, us-census-1920-forecast]
+sources: [ziegler2015, driever2005, vonsalzen2025, carlson1913, pearl1925, gompertz1825, feller1940, richards1928, sibly2005, malthus1798, verhulst1838, verhulst1845, verhulst1847, bacaer2011, worldbankbel, pearlreed1920, wikistates, kingsland1982, pearl1940, winsor1932, tjorve2017]

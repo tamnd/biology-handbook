@@ -1,0 +1,12 @@
+key: brauer2005
+type: article
+authors: [Fred Brauer]
+title: 'The Kermack-McKendrick epidemic model revisited'
+journal: 'Mathematical Biosciences'
+volume: 198
+number: 2
+year: 2005
+pages: '119-131'
+doi: 10.1016/j.mbs.2005.07.006
+open: false
+note: 'Only the abstract was read (Europe PMC). The model of 1927 is an age of infection model; the three ordinary differential equations are a special case of it.'

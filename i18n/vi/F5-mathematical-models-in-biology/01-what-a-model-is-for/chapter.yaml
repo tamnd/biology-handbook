@@ -1,0 +1,11 @@
+title: Mô hình dùng để làm gì
+source: content/F5-mathematical-models-in-biology/01-what-a-model-is-for/chapter.yaml
+source_hash: "e7fae1c5"
+translator: agent:f5-ch01
+reviewed_by: ""
+budget: 28
+concepts: [mathematical-model, state-variable, model-parameter, model-assumption]
+figures: [f5-01-opening-plate, f5-01-chapter-map, f5-01-two-maps, f5-01-story-strip, f5-01-ship-run, f5-01-one-more-arrow, f5-01-crickets, f5-01-why-it-stops, f5-01-queue, f5-01-boxes-across-scales, f5-01-summary]
+sims: []
+data: [thermometer-crickets]
+sources: [alberts2023, bacaer2012, bessey1898, box1976, brauer2005, carroll1893, dolbear1897, edelsteinkeshet2005, epstein2008, guo2011, kermack1927, mactutorkermack, may2004, milo2015, ottoday2007, ross1917, servedio2014]

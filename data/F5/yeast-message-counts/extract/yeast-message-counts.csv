@@ -1,0 +1,11 @@
+group,gene,mean,sd,cells,source,doi,note
+steady,MDN1,4.3,2.4,369,gandhi2011,10.1038/nsmb.1934,
+steady,PRP8,2.5,1.4,369,gandhi2011,10.1038/nsmb.1934,
+steady,PRP8,3.1,1.8,179,gandhi2011,10.1038/nsmb.1934,
+steady,KAP104,3.3,1.5,179,gandhi2011,10.1038/nsmb.1934,
+steady,MDN1,4.4,2.4,260,gandhi2011,10.1038/nsmb.1934,
+steady,KAP104,3.1,1.6,260,gandhi2011,10.1038/nsmb.1934,
+switched on,GAL7,10.6,9.9,195,gandhi2011,10.1038/nsmb.1934,
+switched on,GAL1,9.0,11.1,195,gandhi2011,10.1038/nsmb.1934,
+switched on,GAL10,7.6,8.1,325,gandhi2011,10.1038/nsmb.1934,
+switched on,GAL1,9.2,10.4,325,gandhi2011,10.1038/nsmb.1934,

@@ -1,0 +1,7 @@
+# F5, Chapter 4, fig:f5-04-yeast-curve. Số liệu của Carlson và nghiệm của phương trình logistic.
+"hours": "giờ"
+"amount of yeast": "lượng nấm men"
+"growth without a limit": "tăng trưởng không giới hạn"
+"half of $K$": "một nửa của $K$"
+"fastest growth": "tăng nhanh nhất"
+"A graph of yeast against hours, from 0 to 18 and from 0 to 800. Nineteen dots rise slowly, then fast, then level off near 660. An S-shaped line runs close to the dots. Thin lines mark the ceiling K, 665, and half of K, 333, at hour 8.0, where growth is fastest. A dashed line, growth without a limit, leaves the dots after hour 4 and runs out of the graph at the top near hour 8.3.": "Một đồ thị lượng nấm men theo giờ, từ 0 tới 18 và từ 0 tới 800. Mười chín chấm đi lên chậm, rồi nhanh, rồi nằm ngang ở gần 660. Một đường chữ S chạy sát các chấm. Những đường mảnh đánh dấu mức trần K, 665, và một nửa của K, 333, ở giờ 8,0, nơi tăng trưởng nhanh nhất. Một đường đứt nét, tăng trưởng không giới hạn, tách khỏi các chấm sau giờ thứ 4 và chạy ra khỏi mép trên của đồ thị ở gần giờ 8,3."

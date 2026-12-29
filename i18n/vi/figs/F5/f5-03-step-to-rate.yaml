@@ -1,0 +1,13 @@
+# F5, Chapter 3, fig:f5-03-step-to-rate. Từ bước tới tốc độ.
+"days": "ngày"
+"plants": "số cây"
+"1 step": "1 bước"
+"2 steps": "2 bước"
+"10 steps": "10 bước"
+"curve": "đường cong"
+"slope 17.2": "độ dốc 17,2"
+"slope 13.0": "độ dốc 13,0"
+"slope 10": "độ dốc 10"
+"(a)~smaller steps": "(a)~bước nhỏ dần"
+"(b)~slopes from day 0": "(b)~độ dốc từ ngày 0"
+"Two graphs of plants against days, from 100 plants at day 0. Panel a: three lines of straight pieces end at day 10 at 200 with one step, at 225 with two steps and at 259 with ten steps. The smooth curve above them ends at 272. Panel b: the smooth curve with three straight lines from its point at day 0. The line to day 10 has the slope 17.2, the line to day 5 has 13.0, and the line that touches the curve has 10.": "Hai đồ thị số cây theo ngày, từ 100 cây ở ngày 0. Hình a: ba đường gồm những đoạn thẳng kết thúc ở ngày 10 tại 200 với một bước, 225 với hai bước và 259 với mười bước. Đường cong trơn ở phía trên chúng kết thúc tại 272. Hình b: đường cong trơn với ba đường thẳng đi từ điểm của nó ở ngày 0. Đường tới ngày 10 có độ dốc 17,2, đường tới ngày 5 có độ dốc 13,0, và đường tiếp xúc với đường cong có độ dốc 10."

@@ -1,0 +1,7 @@
+kind,temperature_C,shock_mV,peak_mV,undershoot_mV,peak_conductance_mS_per_cm2,greatest_rise_V_per_s
+whole membrane together,6.3,100,108.8,,,
+whole membrane together,6.3,90,108.5,,44.8,
+whole membrane together,6.3,15,105.4,11.2,37.0,311
+whole membrane together,6.3,7,102.1,,33.4,277
+whole membrane together,18.5,15,96.8,10.5,30.7,564
+travelling along the axon,18.5,,90.5,9.7,32.6,431

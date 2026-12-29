@@ -1,0 +1,11 @@
+# F5, Chapter 4, fig:f5-04-yeast-per-head. Tăng trưởng của mỗi đơn vị nấm men theo lượng nấm men.
+"yeast, mean amount in the hour": "nấm men, lượng trung bình trong giờ ấy"
+"growth for each unit, per hour": "tăng trưởng của mỗi đơn vị, mỗi giờ"
+"0.1": "0,1"
+"0.2": "0,2"
+"0.3": "0,3"
+"0.4": "0,4"
+"0.5": "0,5"
+"0.6": "0,6"
+"0.7": "0,7"
+"A graph with 18 dots. The horizontal axis is the mean amount of yeast in the hour, from 0 to 700. The vertical axis is growth for each unit of yeast per hour, from 0 to 0.7. The dots begin between 0.40 and 0.62 at small amounts and fall towards the lower right, with 0.38 at 216, 0.23 at 396 and close to zero from 640 on. A straight line falls from 0.53 at zero to zero at 666. Its two ends are marked r and K.": "Một đồ thị với 18 chấm. Trục ngang là lượng nấm men trung bình trong giờ ấy, từ 0 tới 700. Trục đứng là tăng trưởng của mỗi đơn vị nấm men trong một giờ, từ 0 tới 0,7. Các chấm bắt đầu trong khoảng 0,40 tới 0,62 khi lượng còn nhỏ rồi hạ dần về phía dưới bên phải, với 0,38 ở 216, 0,23 ở 396 và gần không từ 640 trở đi. Một đường thẳng hạ từ 0,53 ở số không xuống tới không ở 666. Hai đầu của nó ghi r và K."

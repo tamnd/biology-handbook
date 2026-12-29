@@ -1,0 +1,11 @@
+# F5, Chapter 3, fig:f5-03-quail-eggs. Trứng cút ấm trong không khí 12 °C.
+"minutes": "phút"
+"shell, °C": "vỏ trứng, °C"
+"gap, °C": "độ lệch, °C"
+"inner": "trong"
+"outer": "ngoài"
+"lone": "đơn lẻ"
+"air": "không khí"
+"(a)~temperature": "(a)~nhiệt độ"
+"(b)~gap, logarithmic axis": "(b)~độ lệch, trục logarit"
+"Two graphs of measured temperatures of eggshells in air at 12 degrees Celsius. Panel a: shell temperature against minutes. In 34 minutes the dots for the inner part of a group of eight eggs fall from 32 to 20 degrees, and those for the outer part from 33 to 18. Three dots for lone eggs fall from 31 to 16 in 17 minutes. Dashed lines of the model run through each set. A dotted line marks the air. Panel b: the gap to the air on a logarithmic axis. The three sets lie near straight lines, the lone eggs on the steepest.": "Hai đồ thị nhiệt độ đo được của vỏ trứng trong không khí 12 độ C. Hình a: nhiệt độ vỏ trứng theo phút. Trong 34 phút, các chấm của phần trong một nhóm tám quả trứng hạ từ 32 xuống 20 độ, và các chấm của phần ngoài từ 33 xuống 18. Ba chấm của những quả trứng đơn lẻ hạ từ 31 xuống 16 trong 17 phút. Các đường đứt nét của mô hình đi qua mỗi bộ chấm. Một đường chấm đánh dấu nhiệt độ không khí. Hình b: độ lệch so với không khí trên trục logarit. Ba bộ chấm nằm gần những đường thẳng, trứng đơn lẻ nằm trên đường dốc nhất."

@@ -168,6 +168,252 @@ surface tension: sức căng bề mặt
 thickness of a flat body: bề dày của một cơ thể dẹt
 use of oxygen by one cubic metre of body in one second: lượng oxygen mà một mét khối cơ thể dùng trong một giây
 
+# F5, Chapter 2, Discrete steps
+
+number of steps since the first count: số bước tính từ lần đếm đầu tiên
+factor of one step: hệ số nhân của một bước
+number at which crowding stops growth: số cá thể mà ở đó sự đông đúc làm ngừng tăng trưởng
+young per head in one step: số con non tính trên mỗi cá thể trong một bước
+losses per head in one step: số mất đi tính trên mỗi cá thể trong một bước
+state of a model after a step: trạng thái của mô hình sau một bước
+rule that turns this state into the next: quy tắc biến trạng thái này thành trạng thái kế tiếp
+number between the size of a slope and one: số nằm giữa độ lớn của độ dốc và một
+number of larvae: số ấu trùng
+number of pupae: số nhộng
+number of adults: số con trưởng thành
+strength of cannibalism in one step: độ mạnh của việc ăn thịt đồng loại trong một bước
+number of people who can still catch the disease: số người còn có thể mắc bệnh
+number of people who have the disease now: số người đang mắc bệnh
+number of people who are over the disease: số người đã khỏi bệnh
+number of people in all boxes of the model: số người trong mọi ô của mô hình
+rate of infection: tốc độ lây
+rate of recovery: tốc độ khỏi bệnh
+number of new cases from one case when nearly all can catch the disease: số ca mới do một ca gây ra khi gần như ai cũng có thể mắc bệnh
+share of all people who were ill by the end: phần dân số đã mắc bệnh khi dịch kết thúc
+share of people who are immune at the start: phần dân số đã miễn dịch lúc đầu
+chance that an outbreak dies out by luck: xác suất một đợt bùng phát tắt do may rủi
+rate at which protection is lost: tốc độ mất khả năng bảo vệ
+number of chirps in one minute: số tiếng kêu trong một phút
+number of plants in the patch: số cây trong đám
+growth rate for each plant: tốc độ tăng trưởng tính cho mỗi cây
+number of things in the box: số vật trong ô
+rate at which things come into the box: tốc độ các vật đi vào ô
+rate of loss for each thing in the box: tốc độ mất tính cho mỗi vật trong ô
+distance of the box from its level at rest: khoảng cách từ ô đến mức nghỉ của nó
+concentration of caffeine in the blood: nồng độ caffeine trong máu
+temperature of the thing that cools: nhiệt độ của vật đang nguội
+gap between the thing that cools and the air: khoảng chênh giữa vật đang nguội và không khí
+mean stay in the box: thời gian ở lại trung bình trong ô
+time in which half is gone: thời gian để một nửa mất đi
+
+# F5, Chapter 7, Switches
+
+copies of a protein in one cell: số bản sao của một protein trong một tế bào
+copies of the second protein in one cell: số bản sao của protein thứ hai trong một tế bào
+number of copies divided by the half point: số bản sao chia cho điểm nửa
+ratio of making to loss at the half point: tỉ số giữa tạo ra và mất đi tại điểm nửa
+Hill exponent: số mũ Hill
+half point of a Hill curve: điểm nửa của một đường cong Hill
+exponent of a Hill curve: số mũ của một đường cong Hill
+value of a Hill function: giá trị của một hàm Hill
+power of the input in units of the half point: luỹ thừa của đầu vào tính theo điểm nửa
+greatest rate of making: tốc độ tạo ra lớn nhất
+rate of making that the signal brings about: tốc độ tạo ra do tín hiệu gây nên
+rate of loss for each copy: tốc độ mất đi của mỗi bản sao
+number of copies of the second protein divided by the half point: số bản sao của protein thứ hai chia cho điểm nửa
+making as a function of the number of copies: lượng tạo ra theo số bản sao
+growth rate for each individual when there is no crowding: tốc độ tăng trưởng tính cho mỗi cá thể khi chưa chen chúc
+level at which the population neither grows nor shrinks: mức mà ở đó quần thể không tăng cũng không giảm
+time since the first count: thời gian kể từ lần đếm đầu tiên
+free places for each individual: số chỗ trống tính cho mỗi cá thể
+time at which the population is half of its final level: thời điểm quần thể đạt một nửa mức cuối
+birth rate for each individual without crowding: tỉ lệ sinh tính cho mỗi cá thể khi chưa chen chúc
+fall of the birth rate for each further individual: mức giảm tỉ lệ sinh khi thêm một cá thể
+death rate for each individual without crowding: tỉ lệ chết tính cho mỗi cá thể khi chưa chen chúc
+rise of the death rate for each further individual: mức tăng tỉ lệ chết khi thêm một cá thể
+share of the population that is taken away in each unit of time: tỉ lệ quần thể bị lấy đi trong mỗi đơn vị thời gian
+rate at which growth slows in the curve of Gompertz: tốc độ chậm lại của tăng trưởng trong đường cong Gompertz
+# F5, Chapter 6, Binding and enzymes
+concentration of the free ligand: nồng độ ligand tự do
+concentration of the pairs of two molecules: nồng độ các cặp gồm hai phân tử
+concentration of all receptors, free or full: nồng độ của mọi thụ thể, trống hay đầy
+concentration of the pairs at rest: nồng độ các cặp khi cân bằng
+distance of the pairs from their level at rest: khoảng cách từ số cặp tới mức cân bằng của nó
+rate constant of binding: hằng số tốc độ liên kết
+rate constant of leaving: hằng số tốc độ rời ra
+dissociation constant of a pair of molecules: hằng số phân li của một cặp phân tử
+rate at which binding settles: tốc độ mà liên kết ổn định
+concentration of the substrate: nồng độ cơ chất
+concentration of the free enzyme: nồng độ enzyme tự do
+concentration of the product: nồng độ sản phẩm
+rate constant with which enzyme and substrate meet: hằng số tốc độ gặp nhau của enzyme và cơ chất
+rate constant with which a pair falls apart: hằng số tốc độ tan rã của một cặp
+rate constant with which a pair makes product: hằng số tốc độ tạo sản phẩm của một cặp
+half point of the curve of an enzyme: điểm nửa của đường cong một enzyme
+top speed of an enzyme: tốc độ cao nhất của một enzyme
+rate at which an enzyme makes product: tốc độ tạo sản phẩm của một enzyme
+share of the substrate that the enzyme binds at the start: phần cơ chất mà enzyme giữ lúc đầu
+input of a Hill function: đầu vào của một hàm Hill
+
+# F5, Chapter 9, Two species
+
+number of prey, or of the first of two kinds: số con mồi, hoặc số cá thể của loài thứ nhất
+number of hunters, or of the second of two kinds: số kẻ săn mồi, hoặc số cá thể của loài thứ hai
+births less other deaths of the prey, per head: số sinh trừ số chết vì nguyên nhân khác của con mồi, tính trên mỗi cá thể
+rate at which one hunter clears the field of prey: tốc độ một kẻ săn mồi dọn sạch con mồi trên đồng
+death rate of the hunters, per head: tốc độ chết của kẻ săn mồi, tính trên mỗi cá thể
+young hunters per hunter for each unit of prey: số kẻ săn mồi con sinh ra trên mỗi kẻ săn mồi cho mỗi đơn vị con mồi
+time since the start of a run: thời gian tính từ lúc bắt đầu một lượt chạy
+growth rate per head with room to spare: tốc độ tăng trưởng trên mỗi cá thể khi còn nhiều chỗ
+number of animals at which growth stops: số con vật mà ở đó tăng trưởng dừng lại
+delay between a state and the answer to it: độ trễ giữa một trạng thái và phản ứng với nó
+gap between a number and its resting value: độ lệch giữa một số và giá trị nghỉ của nó
+angle of a turn done in one unit of time: góc quay được trong một đơn vị thời gian
+size of a swing: độ lớn của một dao động
+new adults per fly per day without a crowd: số ruồi trưởng thành mới trên mỗi con ruồi mỗi ngày khi không chen chúc
+loss rate: tốc độ mất đi
+angle on a loop: góc trên một vòng kín
+amount of a repressor in units of its half-stop amount: lượng protein ức chế tính bằng lượng làm dừng một nửa
+full making rate of a repressor, in half-stop amounts per lifetime: tốc độ tạo ra tối đa của một protein ức chế, tính bằng lượng làm dừng một nửa trong một tuổi thọ
+steepness of the stop: độ dốc của sự dừng
+steepness of the answer at rest: độ dốc của phản ứng ở trạng thái nghỉ
+mean number of prey over one turn: số con mồi trung bình trong một vòng
+mean number of hunters over one turn: số kẻ săn mồi trung bình trong một vòng
+quantity that the simplest pair of hunter and prey keeps: đại lượng mà cặp phương trình đơn giản nhất giữ nguyên
+time of one turn: thời gian của một vòng
+distance of the prey from rest: khoảng cách của con mồi tới điểm đứng yên
+distance of the hunters from rest: khoảng cách của kẻ săn mồi tới điểm đứng yên
+share taken away by fishing in a unit of time: phần bị đánh bắt trong một đơn vị thời gian
+time that a hunter needs for one meal: thời gian một kẻ săn mồi cần cho một bữa ăn
+share of its time that a hunter spends on the search: phần thời gian kẻ săn mồi dành để tìm mồi
+level at which crowding stops growth: mức mà ở đó sự đông đúc làm ngừng tăng trưởng
+room that one of the second kind takes, in units of the first kind: chỗ mà một cá thể loài thứ hai chiếm, tính theo cá thể loài thứ nhất
+room that one of the first kind takes, in units of the second kind: chỗ mà một cá thể loài thứ nhất chiếm, tính theo cá thể loài thứ hai
+share taken out of the tubes in a day: phần bị lấy ra khỏi ống trong một ngày
+growth rate of the first kind with room to spare: tốc độ tăng của loài thứ nhất khi còn thừa chỗ
+growth rate of the second kind with room to spare: tốc độ tăng của loài thứ hai khi còn thừa chỗ
+level at which the first kind stops by itself: mức mà loài thứ nhất dừng lại khi sống một mình
+level at which the second kind stops by itself: mức mà loài thứ hai dừng lại khi sống một mình
+voltage across the membrane, counted from rest: điện thế qua màng, tính từ điện thế nghỉ
+voltage at which the current of one ion stops, counted from rest: điện thế mà ở đó dòng của một ion dừng lại, tính từ điện thế nghỉ
+capacitance of one unit of area of the membrane: điện dung của một đơn vị diện tích màng
+conductance of one unit of area of the membrane: độ dẫn của một đơn vị diện tích màng
+current through one unit of area of the membrane: dòng điện qua một đơn vị diện tích màng
+share of the fast sodium gates that are open: tỉ lệ cổng sodium nhanh đang mở
+share of the slow sodium gates that are open: tỉ lệ cổng sodium chậm đang mở
+share of the potassium gates that are open: tỉ lệ cổng potassium đang mở
+rate at which a shut gate opens: tốc độ mở của một cổng đang đóng
+rate at which an open gate shuts: tốc độ đóng của một cổng đang mở
+time constant of a gate or of the voltage: hằng số thời gian của một cổng hoặc của điện thế
+time since the push or the step: thời gian từ lúc kích thích hoặc từ lúc đổi bậc
+position along the axon: vị trí dọc theo sợi trục
+radius of the axon: bán kính của sợi trục
+resistivity of the salt water in the axon: điện trở suất của nước muối trong sợi trục
+speed of a running spike: tốc độ của một xung đang chạy
+number that decides the shape of a running spike: con số quyết định hình dạng của một xung đang chạy
+number of things made in one unit of time: số thứ được tạo ra trong một đơn vị thời gian
+rate of loss for each one: tốc độ mất của mỗi cái
+number of things that are there now: số thứ đang có mặt lúc này
+mean number at rest: số trung bình khi ổn định
+chance to find n things: xác suất gặp n thứ
+birth rate, the chance of a birth for each individual in one short unit of time: tốc độ sinh, xác suất sinh của mỗi cá thể trong một đơn vị thời gian ngắn
+death rate, the chance of a death for each individual in one short unit of time: tốc độ chết, xác suất chết của mỗi cá thể trong một đơn vị thời gian ngắn
+chance that the line of one individual dies out: xác suất để dòng dõi của một cá thể tuyệt chủng
+rate at which anything happens: tốc độ xảy ra một sự kiện bất kì
+waiting time to the next event: thời gian chờ đến sự kiện kế tiếp
+random number between 0 and 1: số ngẫu nhiên giữa 0 và 1
+# F5, Chapter 13, Space
+number of animals on one square kilometre: số con vật trên một kilômét vuông
+density at which births and deaths are in balance: mật độ mà ở đó số sinh và số tử cân bằng
+time since the start of the spread: thời gian từ lúc bắt đầu lan
+place along a line on the map: vị trí dọc một đường trên bản đồ
+width of one box of the map: bề rộng một ô của bản đồ
+length of one step of time: độ dài một bước thời gian
+growth rate per head where there are few animals: tốc độ tăng trưởng tính trên mỗi con khi có ít con
+radius of a circle with the area of the range: bán kính hình tròn có diện tích bằng vùng sống
+share of a box that moves to each neighbour in one step: phần của một ô chuyển sang mỗi ô bên cạnh trong một bước
+speed of the front: tốc độ của mặt sóng
+steepness of the edge of the front: độ dốc của rìa mặt sóng
+share of the new allele at a place: tỉ lệ của allele mới ở một nơi
+advantage of the new allele in one generation: lợi thế của allele mới trong một thế hệ
+excess of the activator over its level at rest: phần dư của chất hoạt hoá so với mức cân bằng
+excess of the inhibitor over its level at rest: phần dư của chất ức chế so với mức cân bằng
+diffusion coefficient of the activator: hệ số khuếch tán của chất hoạt hoá
+diffusion coefficient of the inhibitor: hệ số khuếch tán của chất ức chế
+length from one stripe to the next: khoảng cách từ sọc này đến sọc kế tiếp
+
+# F5, Chapter 14, Fitting
+
+rate of the enzyme reaction: tốc độ của phản ứng enzyme
+concentration of sugar: nồng độ đường
+top speed of a made-up enzyme: tốc độ cao nhất của một enzyme tự đặt ra
+misfit, the sum of the squared gaps: độ lệch, tổng bình phương các phần dư
+share of the maximal rate: tỉ lệ của tốc độ cực đại
+standard deviation of one measured rate: độ lệch chuẩn của một tốc độ đo được
+mean number of cells in a square: số tế bào trung bình trong một ô
+number of cells in one square: số tế bào trong một ô
+chance of a count: xác suất của một số đếm
+likelihood of the parameters: độ hợp lí của các tham số
+number of squares, of seeds or of molecules: số ô, số hạt hoặc số phân tử
+number of cells in all squares: số tế bào trong mọi ô
+time since the start: thời gian tính từ lúc bắt đầu
+births per head in one unit of time: số con sinh ra tính trên mỗi cá thể trong một đơn vị thời gian
+deaths per head in one unit of time: số chết tính trên mỗi cá thể trong một đơn vị thời gian
+mean of the count over many colonies: trung bình của số đếm qua nhiều khuẩn lạc
+variance of the count over many colonies: phương sai của số đếm qua nhiều khuẩn lạc
+factor of growth of the mean since the start: hệ số tăng của trung bình tính từ lúc bắt đầu
+rate at which something is made: tốc độ tạo ra
+rate at which each one is lost: tốc độ mất đi của mỗi phân tử
+glow of one molecule: độ sáng của một phân tử
+glow of all molecules: độ sáng của mọi phân tử
+chance that a seed comes up: xác suất một hạt nảy mầm
+half point that several experiments share: điểm nửa chung của nhiều thí nghiệm
+standard error of a half point: sai số chuẩn của một điểm nửa
+
+# F5, Chapter 15, Criticism
+
+length of a cell at birth: chiều dài của tế bào lúc mới sinh
+length of a cell at division: chiều dài của tế bào lúc phân chia
+length at birth at rest: chiều dài lúc mới sinh khi đứng yên
+length that a cell of the adder adds: đoạn dài thêm của tế bào theo quy tắc cộng thêm
+share of the length that the followed daughter gets: phần chiều dài mà tế bào con được theo dõi nhận
+factor by which a cell lengthens from birth to division: hệ số dài ra của tế bào từ lúc sinh đến lúc phân chia
+fixed length at which a cell of the sizer divides: chiều dài cố định mà ở đó tế bào có thước đo phân chia
+sensitivity of a result to a parameter: độ nhạy của một kết quả đối với một tham số
+slope of a rule for the length at division: độ dốc của một quy tắc cho chiều dài lúc phân chia
+constant part of a rule for the length at division: phần không đổi của một quy tắc cho chiều dài lúc phân chia
+constant length that an outline adds to each measured length: đoạn không đổi mà đường viền cộng vào mỗi chiều dài đo được
+a number that a rule turns into the next: con số mà một quy tắc biến thành số kế tiếp
+mean height of the plants: chiều cao trung bình của cây
+final mean height of the plants: chiều cao trung bình cuối cùng của cây
+growth rate of a small plant for each centimetre of its height: tốc độ tăng trưởng của một cây nhỏ tính cho mỗi xentimét chiều cao của nó
+time since the plants were marked: thời gian từ lúc các cây được đánh dấu
+day on which half of the final height is reached: ngày cây đạt nửa chiều cao cuối cùng
+slope of the common logarithm in the paper of 1919: độ dốc của lôgarit cơ số mười trong bài báo năm 1919
+
+# F5, Chapter 5, Phase lines and planes
+
+time in the unit that the text names: thời gian theo đơn vị nêu trong bài
+growth rate per head of a small population: tốc độ tăng trưởng tính trên mỗi cá thể của một quần thể nhỏ
+rate of change as a function of the state: tốc độ thay đổi như một hàm của trạng thái
+gap between the state and a fixed point: khoảng lệch giữa trạng thái và một điểm bất động
+slope of the rate at a fixed point: độ dốc của tốc độ tại một điểm bất động
+critical size of a population: kích thước tới hạn của một quần thể
+first state variable of a system with two numbers: biến trạng thái thứ nhất của một hệ có hai con số
+second state variable of a system with two numbers: biến trạng thái thứ hai của một hệ có hai con số
+gap in the second state variable: khoảng lệch ở biến trạng thái thứ hai
+slope of the first rate in the first variable: độ dốc của tốc độ thứ nhất theo biến thứ nhất
+slope of the first rate in the second variable: độ dốc của tốc độ thứ nhất theo biến thứ hai
+slope of the second rate in the first variable: độ dốc của tốc độ thứ hai theo biến thứ nhất
+slope of the second rate in the second variable: độ dốc của tốc độ thứ hai theo biến thứ hai
+steepness of a straight path: độ nghiêng của một đường đi thẳng
+snails taken from a pond in one month: số ốc bị bắt khỏi ao trong một tháng
+chance that one moth fails: xác suất một con bướm đêm thất bại
+
+# F5, Chapter 8, Rhythms
+
+number of flies or other animals: số ruồi hoặc số con vật khác
+
 # L5, Chapter 13, Counting what hides
 
 number of animals in a closed place, or of beads in a jar: số con vật ở một nơi khép kín, hay số hạt cườm trong lọ

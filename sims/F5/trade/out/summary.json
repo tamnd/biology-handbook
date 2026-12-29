@@ -1,0 +1,46 @@
+{
+  "b": 0.4934,
+  "colonies_each_day": 200,
+  "d": 0.2954,
+  "difference_from_the_means": 0.1981,
+  "its_standard_error": 0.0027,
+  "made_up_numbers": true,
+  "pairs": [
+    {
+      "b": 0.2,
+      "d": 0,
+      "exact_spread_on_the_last_day": 21.7277,
+      "mean_on_the_last_day": 75.69,
+      "misfit_of_the_means": 4.207,
+      "misfit_with_the_variances": 253.4465,
+      "spread_on_the_last_day": 21.7774
+    },
+    {
+      "b": 0.5,
+      "d": 0.3,
+      "exact_spread_on_the_last_day": 43.4553,
+      "mean_on_the_last_day": 67.775,
+      "misfit_of_the_means": 4.207,
+      "misfit_with_the_variances": 8.3613,
+      "spread_on_the_last_day": 40.13
+    },
+    {
+      "b": 1.2,
+      "d": 1,
+      "exact_spread_on_the_last_day": 72.0625,
+      "mean_on_the_last_day": 66.715,
+      "misfit_of_the_means": 4.207,
+      "misfit_with_the_variances": 1416.5781,
+      "spread_on_the_last_day": 62.6224
+    }
+  ],
+  "seed": 1,
+  "simulated": true,
+  "smallest_misfit_of_the_means": 3.6724,
+  "standard_error_of_each_rate": 0.0188,
+  "standard_error_of_the_sum": 0.0376,
+  "start": 10,
+  "sum_from_the_variances": 0.7888,
+  "true_b": 0.5,
+  "true_d": 0.3
+}

@@ -1,0 +1,12 @@
+key: sasai2022
+type: article
+authors: [Masaki Sasai]
+title: Role of the Reaction-Structure Coupling in Temperature Compensation of the KaiABC Circadian Rhythm
+journal: PLoS Computational Biology
+volume: 18
+number: 9
+year: 2022
+pages: 'e1010494'
+doi: 10.1371/journal.pcbi.1010494
+open: true
+note: A model of the Kai clock. F5 uses its statement that exchanges of one amino acid of KaiC give periods from 15 to 158 hours.

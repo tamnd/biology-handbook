@@ -1,0 +1,12 @@
+key: bernstein2002
+type: article
+authors: [Jonathan A. Bernstein, Arkady B. Khodursky, Pei-Hsun Lin, Sue Lin-Chao, Stanley N. Cohen]
+title: Global analysis of mRNA decay and abundance in Escherichia coli at single-gene resolution using two-color fluorescent DNA microarrays
+journal: Proceedings of the National Academy of Sciences
+volume: 99
+number: 15
+year: 2002
+pages: '9697-9702'
+doi: 10.1073/pnas.112318199
+open: true
+note: About 80 per cent of the messenger RNAs of E. coli have half-lives between 3 and 8 minutes.

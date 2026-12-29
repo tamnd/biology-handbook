@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Mean height of sunflowers, version 1.0, 2026-12-29. The curve of Reed and Holland (1919), as an equation of change.
+     Check values: start rate 0.834 cm per day; 17.00 cm on day 7; 90.06 cm on day 28; 227.01 cm on day 56. Licence: CC0. -->
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
+  <model id="sunflower" name="Mean height of sunflowers" timeUnits="day" lengthUnits="cm">
+    <listOfUnitDefinitions>
+      <unitDefinition id="day">
+        <listOfUnits><unit kind="second" exponent="1" scale="0" multiplier="86400"/></listOfUnits>
+      </unitDefinition>
+      <unitDefinition id="per_day">
+        <listOfUnits><unit kind="second" exponent="-1" scale="0" multiplier="86400"/></listOfUnits>
+      </unitDefinition>
+      <unitDefinition id="cm">
+        <listOfUnits><unit kind="metre" exponent="1" scale="-2" multiplier="1"/></listOfUnits>
+      </unitDefinition>
+    </listOfUnitDefinitions>
+    <listOfParameters>
+      <parameter id="h" name="height" value="8.92" units="cm" constant="false"/>
+      <parameter id="H" name="final height" value="254.5" units="cm" constant="true"/>
+      <parameter id="r" name="growth rate" value="0.0969" units="per_day" constant="true"/>
+    </listOfParameters>
+    <listOfRules>
+      <rateRule variable="h">
+        <math xmlns="http://www.w3.org/1998/Math/MathML" xmlns:sbml="http://www.sbml.org/sbml/level3/version1/core">
+          <apply><times/>
+            <ci>r</ci>
+            <ci>h</ci>
+            <apply><minus/>
+              <cn type="integer" sbml:units="dimensionless">1</cn>
+              <apply><divide/><ci>h</ci><ci>H</ci></apply>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+    </listOfRules>
+  </model>
+</sbml>

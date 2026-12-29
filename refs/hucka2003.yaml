@@ -1,0 +1,12 @@
+key: hucka2003
+type: article
+authors: [M. Hucka, A. Finney, H. M. Sauro, H. Bolouri, J. C. Doyle, H. Kitano, A. P. Arkin, B. J. Bornstein, D. Bray, A. Cornish-Bowden]
+title: 'The systems biology markup language (SBML): a medium for representation and exchange of biochemical network models'
+journal: 'Bioinformatics'
+volume: 19
+number: 4
+year: 2003
+pages: '524-531'
+doi: 10.1093/bioinformatics/btg015
+open: true
+note: 'Only the abstract was read. The list of authors is longer. SBML does not belong to one program.'

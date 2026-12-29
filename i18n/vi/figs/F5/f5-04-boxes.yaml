@@ -1,0 +1,6 @@
+# F5, Chapter 4, fig:f5-04-boxes. Phương trình logistic thành ô và mũi tên.
+"new fronds": "cánh bèo mới"
+"fronds $N$": "cánh bèo $N$"
+"more mothers": "thêm cánh mẹ"
+"free share": "phần còn trống"
+"A diagram. A rounded box named fronds, N. A solid arrow from the left enters it, marked new fronds. A dashed arrow with a plus goes from the box back to the solid arrow and is marked more mothers. A second dashed arrow with a minus goes from the box to a small circle named free share, and a dashed arrow with a plus goes from the circle to the solid arrow.": "Một sơ đồ. Một ô bo góc tên cánh bèo, N. Một mũi tên liền từ bên trái đi vào ô, ghi cánh bèo mới. Một mũi tên đứt nét có dấu cộng đi từ ô trở lại mũi tên liền và ghi thêm cánh mẹ. Một mũi tên đứt nét thứ hai có dấu trừ đi từ ô tới một vòng tròn nhỏ tên là phần còn trống, và một mũi tên đứt nét có dấu cộng đi từ vòng tròn tới mũi tên liền."

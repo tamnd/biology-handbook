@@ -1,0 +1,9 @@
+# F5, Chapter 3, fig:f5-03-rise-to-rest. Đường về mức cân bằng.
+"hours": "giờ"
+"birds": "số cò"
+"as before": "như cũ"
+"double arrivals": "tới gấp đôi"
+"double departures": "bay đi gấp đôi"
+"(a)~from any start": "(a)~từ mọi điểm đầu"
+"(b)~two changes of the flows": "(b)~hai cách đổi dòng"
+"Two graphs of birds against hours. Panel a: short slope marks, rising below 120 and falling above it, and three solid curves from 0, 60 and 200 that all run to a dashed line at 120. Panel b: three curves from zero, solid to 120, dashed to 240 for double arrivals and dotted to 60 for double departures. An open ring marks half of each level: at 1.4 hours on the first two curves and at 0.7 hours on the third.": "Hai đồ thị số cò theo giờ. Hình a: những vạch dốc ngắn, đi lên ở dưới 120 và đi xuống ở trên 120, và ba đường cong liền từ 0, 60 và 200 đều chạy tới một đường đứt nét ở 120. Hình b: ba đường cong từ không, đường liền tới 120, đường đứt nét tới 240 khi số tới gấp đôi và đường chấm tới 60 khi tốc độ bay đi gấp đôi. Một vòng tròn rỗng đánh dấu một nửa của mỗi mức: ở 1,4 giờ trên hai đường đầu và ở 0,7 giờ trên đường thứ ba."

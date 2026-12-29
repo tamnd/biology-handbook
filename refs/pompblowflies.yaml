@@ -1,0 +1,9 @@
+key: pompblowflies
+type: web
+authors: [Authors of the program pomp]
+title: 'Nicholson''s blowflies: help page and source of the program pomp, file R/blowflies.R'
+publisher: 'GitHub, kingaa/pomp'
+url: https://github.com/kingaa/pomp/blob/master/R/blowflies.R
+accessed: 2026-12-28
+open: true
+note: 'How Nicholson kept the flies of series I, with the pages of his paper, the delay equation of Gurney and co-workers, and the fitted numbers that F5 uses.'
