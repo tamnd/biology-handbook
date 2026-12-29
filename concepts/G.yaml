@@ -1380,33 +1380,33 @@
     en: restriction enzyme
   forms:
     en: [restriction enzymes]
-  home: G2/13-cutting-and-joining-dna
+  home: G2/13-cutting-and-joining-dna/01-an-enzyme-that-cuts-at-six-letters
   prerequisites: []
 - id: sticky-end
   term:
     en: sticky end
   forms:
     en: [sticky ends]
-  home: G2/13-cutting-and-joining-dna
+  home: G2/13-cutting-and-joining-dna/03-ends-that-stick
   prerequisites: [restriction-enzyme]
 - id: plasmid
   term:
     en: plasmid
   forms:
     en: [plasmids]
-  home: G2/13-cutting-and-joining-dna
+  home: G2/13-cutting-and-joining-dna/04-a-ring-that-carries-a-gene
   prerequisites: []
 - id: recombinant-dna
   term:
     en: recombinant DNA
-  home: G2/13-cutting-and-joining-dna
+  home: G2/13-cutting-and-joining-dna/03-ends-that-stick
   prerequisites: [restriction-enzyme]
 - id: dna-ligase
   term:
     en: DNA ligase
   forms:
     en: [DNA ligases]
-  home: G2/13-cutting-and-joining-dna
+  home: G2/13-cutting-and-joining-dna/03-ends-that-stick
   prerequisites: [sticky-end]
 - id: transposable-element
   term:
@@ -1414,7 +1414,7 @@
     vi: yếu tố di truyền vận động
   forms:
     en: [transposable elements]
-  home: G2/14-genes-that-move
+  home: G2/14-genes-that-move/01-spots-on-a-maize-kernel
   prerequisites: []
 - id: transposase
   term:
@@ -1422,7 +1422,7 @@
     vi: transposase
   forms:
     en: [transposases]
-  home: G2/14-genes-that-move
+  home: G2/14-genes-that-move/02-cut-and-paste-elements
   prerequisites: [transposable-element, enzyme]
 - id: target-site-duplication
   term:
@@ -1430,7 +1430,7 @@
     vi: đoạn lặp vị trí đích
   forms:
     en: [target-site duplications]
-  home: G2/14-genes-that-move
+  home: G2/14-genes-that-move/02-cut-and-paste-elements
   prerequisites: [transposase]
 - id: reverse-transcriptase
   term:
@@ -1438,7 +1438,7 @@
     vi: enzyme phiên mã ngược
   forms:
     en: [reverse transcriptases]
-  home: G2/14-genes-that-move
+  home: G2/14-genes-that-move/03-rna-back-into-dna
   prerequisites: []
 - id: retrovirus
   term:
@@ -1446,7 +1446,7 @@
     vi: retrovirus
   forms:
     en: [retroviruses]
-  home: G2/14-genes-that-move
+  home: G2/14-genes-that-move/03-rna-back-into-dna
   prerequisites: [reverse-transcriptase]
 - id: retrotransposon
   term:
@@ -1454,7 +1454,7 @@
     vi: retrotransposon
   forms:
     en: [retrotransposons]
-  home: G2/14-genes-that-move
+  home: G2/14-genes-that-move/04-copy-and-paste-elements
   prerequisites: [transposable-element, reverse-transcriptase]
 - id: ribosomal-rna-tree
   term:
@@ -1462,7 +1462,7 @@
     vi: cây RNA ribosome
   forms:
     en: [trees of ribosomal RNA]
-  home: G2/15-molecules-and-evolution
+  home: G2/15-molecules-and-evolution/04-three-branches-from-one-molecule
   prerequisites: [ribosomal-rna]
 - id: codon-reassignment
   term:
@@ -1470,7 +1470,7 @@
     vi: đổi nghĩa codon
   forms:
     en: [codon reassignments]
-  home: G2/15-molecules-and-evolution
+  home: G2/15-molecules-and-evolution/01-one-code-in-nearly-all-life
   prerequisites: [codon, genetic-code]
 - id: conserved-position
   term:
@@ -1478,7 +1478,7 @@
     vi: vị trí bảo tồn
   forms:
     en: [conserved positions]
-  home: G2/15-molecules-and-evolution
+  home: G2/15-molecules-and-evolution/03-an-rna-that-every-cell-has
   prerequisites: [mutation]
 - id: oligonucleotide-catalogue
   term:
@@ -1486,5 +1486,5 @@
     vi: danh mục oligonucleotide
   forms:
     en: [oligonucleotide catalogues]
-  home: G2/15-molecules-and-evolution
+  home: G2/15-molecules-and-evolution/03-an-rna-that-every-cell-has
   prerequisites: [ribosomal-rna]

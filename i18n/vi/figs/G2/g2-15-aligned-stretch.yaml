@@ -1,0 +1,13 @@
+# G2, Chapter 15, fig:g2-15-aligned-stretch. Cùng một đoạn RNA ở tám loại ribosome.
+"yeast": "nấm men"
+"mouse": "chuột nhắt"
+"duckweed": "bèo tấm"
+"chloroplast": "lục lạp"
+"methane, sludge": "methane, bùn cống"
+"methane, mud": "methane, bùn"
+"white: all eight agree": "trắng: cả tám giống"
+"tint: they differ": "tô màu: khác nhau"
+"frame: U against C": "khung: U đối với C"
+"\\textit{E. coli}": "\\textit{E. coli}"
+"\\textit{Bacillus}": "\\textit{Bacillus}"
+"Eight rows of 44 letters each, one below the other: yeast, mouse, duckweed, E. coli, a Bacillus, a chloroplast, a methane maker from sludge and one from mud. The rows are broken once, after 18 letters. Columns in which all eight letters agree are white, and the others are tinted by letter. A long run of agreement, ACACACCGCCCGUC, stands in the lower half. In the column before it the first six rows have U and the two methane makers have C, and a frame marks this column.": "Tám hàng, mỗi hàng 44 chữ cái, xếp hàng này dưới hàng kia: nấm men, chuột nhắt, bèo tấm, E. coli, một Bacillus, một lục lạp, một vi sinh vật tạo methane từ bùn cống và một từ bùn. Các hàng bị ngắt một lần, sau 18 chữ cái. Các cột mà cả tám chữ cái giống nhau có màu trắng, các cột khác được tô theo chữ cái. Một đoạn dài giống nhau, ACACACCGCCCGUC, nằm ở nửa dưới. Ở cột ngay trước nó, sáu hàng đầu có U và hai vi sinh vật tạo methane có C, và một cái khung đánh dấu cột này."
