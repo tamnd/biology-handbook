@@ -1,0 +1,11 @@
+# G2, Chapter 14, fig:g2-14-spots-strip. Gene tạo màu, với Ds và với Ac.
+"\\textbf{1  the gene is whole}": "\\textbf{1  gene nguyên vẹn}"
+"\\textbf{2  Ds, and no Ac}": "\\textbf{2  có Ds, không Ac}"
+"\\textbf{3  Ds, and Ac}": "\\textbf{3  có Ds và Ac}"
+"colour in all cells": "mọi tế bào có màu"
+"the gene is silent": "gene im lặng"
+"in all cells": "ở mọi tế bào"
+"in a spot, Ds has": "trong một đốm,"
+"left the gene": "Ds đã rời gene"
+"\\textbf{Ds}": "\\textbf{Ds}"
+"Three columns. Above each stands a bar for the gene C, below it a kernel. 1: the gene is whole, with a full arrow at its start, and the kernel is purple. 2: a block marked Ds sits in the gene, the arrow is dashed, no Ac is present, and the kernel is pale. 3: the block Ds leaves the gene in single cells, with Ac present, the arrow is full, and the kernel is pale with purple spots.": "Ba cột. Phía trên mỗi cột là một thanh biểu diễn gene C, bên dưới là một hạt. 1: gene nguyên vẹn, có mũi tên liền ở chỗ bắt đầu, và hạt tím. 2: một khối ghi Ds nằm trong gene, mũi tên đứt nét, không có Ac, và hạt nhạt màu. 3: khối Ds rời khỏi gene ở từng tế bào riêng lẻ, có Ac, mũi tên liền, và hạt nhạt màu với các đốm tím."
