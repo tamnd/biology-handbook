@@ -1,0 +1,10 @@
+key: worldbankpop
+type: web
+authors: ['World Bank']
+title: 'Population, total, indicator SP.POP.TOTL'
+publisher: 'World Bank'
+url: https://api.worldbank.org/v2/country/WLD/indicator/SP.POP.TOTL
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'World Development Indicators, CC BY 4.0. The world had 6.66 billion people in 2006 and 6.74 billion in 2007.'

@@ -1,0 +1,7 @@
+# simulated from the pools and flows of about 1750 in Figure 5.12 of the IPCC (2021): go run ./L1/carbonatom -years 1e+06 -start air -plants 450 -atoms 10000 -seed 1 -out L1/carbonatom/out
+pool,carbon_gt,flow_out_gt_per_year,residence_time_years,stays,mean_stay_years,percent_of_the_time,percent_of_the_carbon
+air,591,167,3.53892,3852,3.52436,1.35758,1.45063
+plants,450,113,3.9823,2566,3.8718,0.993505,1.10454
+soil,1700,52,32.6923,1187,32.6246,3.87254,4.1727
+surface,900,329,2.73556,8121,2.74126,2.22618,2.20908
+deep,37100,275,134.909,6835,133.943,91.5502,91.0631

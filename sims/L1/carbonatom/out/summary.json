@@ -1,0 +1,55 @@
+{
+  "atoms": 10000,
+  "carbon_in_all_pools": 40741,
+  "exact_mean_time_away": 240.4192,
+  "mean_time_away": 256.081,
+  "median_time_away": 16.0888,
+  "pools": {
+    "air": {
+      "carbon": 591,
+      "mean_stay": 3.5244,
+      "percent_of_the_carbon": 1.4506,
+      "percent_of_the_time": 1.3576,
+      "residence_time": 3.5389,
+      "stays": 3852
+    },
+    "deep": {
+      "carbon": 37100,
+      "mean_stay": 133.9432,
+      "percent_of_the_carbon": 91.0631,
+      "percent_of_the_time": 91.5502,
+      "residence_time": 134.9091,
+      "stays": 6835
+    },
+    "plants": {
+      "carbon": 450,
+      "mean_stay": 3.8718,
+      "percent_of_the_carbon": 1.1045,
+      "percent_of_the_time": 0.9935,
+      "residence_time": 3.9823,
+      "stays": 2566
+    },
+    "soil": {
+      "carbon": 1700,
+      "mean_stay": 32.6246,
+      "percent_of_the_carbon": 4.1727,
+      "percent_of_the_time": 3.8725,
+      "residence_time": 32.6923,
+      "stays": 1187
+    },
+    "surface": {
+      "carbon": 900,
+      "mean_stay": 2.7413,
+      "percent_of_the_carbon": 2.2091,
+      "percent_of_the_time": 2.2262,
+      "residence_time": 2.7356,
+      "stays": 8121
+    }
+  },
+  "seed": 1,
+  "simulated": true,
+  "source": "doi:10.1017/9781009157896.007, Figure 5.12, natural cycle about 1750",
+  "start": "air",
+  "times_away_from_the_air": 3852,
+  "years": 1000000
+}

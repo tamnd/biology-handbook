@@ -1,0 +1,10 @@
+# simulated from the pools and flows of about 1750 in Figure 5.12 of the IPCC (2021): go run ./L1/carbonatom -years 1e+06 -start air -plants 450 -atoms 10000 -seed 1 -out L1/carbonatom/out
+from,to,gt_per_year,chance_of_this_way
+air,plants,113,0.676647
+air,surface,54,0.323353
+plants,air,61,0.539823
+plants,soil,52,0.460177
+soil,air,52,1
+surface,air,54,0.164134
+surface,deep,275,0.835866
+deep,surface,275,1

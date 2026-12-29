@@ -1,0 +1,10 @@
+key: noaanao2026
+type: web
+authors: [NOAA Climate Prediction Center]
+title: 'Monthly mean NAO index since January 1950'
+publisher: 'National Oceanic and Atmospheric Administration'
+year: 2026
+url: https://www.cpc.ncep.noaa.gov/products/precip/CWlink/pna/nao.shtml
+accessed: 2026-12-28
+open: true
+note: 'The public table of the monthly index of the North Atlantic Oscillation. The means from December to March were worked out from it.'

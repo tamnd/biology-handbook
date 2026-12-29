@@ -1,0 +1,18 @@
+site,region,distance_km,transects,web,temperature_c
+Cicra,Peru,2757,6,brown,26.7
+Iquitos,Peru,2028,5,brown,25.5
+ACTS litter,Peru,1920,5,brown,26.7
+ACTS canopy,Peru,1920,,green,
+Ranch,Oklahoma,676,4,green,25.6
+Lake,Oklahoma,676,4,brown,27.3
+Oak,Arkansas,567,5,brown,27.5
+Cut,Arkansas,452,5,brown,27.0
+Hayfield,Arkansas,448,5,green,30.3
+Stateline,Arizona,389,4,green,28.5
+SWRS,Arizona,389,4,brown,29.2
+La Selva,Costa Rica,76,5,brown,27.5
+Everglades,Florida,48,5,green,28.2
+BCI,Panama,30,5,brown,25.7
+BCI clearing,Panama,30,1,green,32.5
+Scrub,Florida,4,4,green,34.1
+Hammock,Florida,4,4,brown,32.0

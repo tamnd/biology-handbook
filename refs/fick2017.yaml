@@ -1,0 +1,12 @@
+key: fick2017
+type: article
+authors: ['Stephen E. Fick', 'Robert J. Hijmans']
+title: 'WorldClim 2: new 1-km spatial resolution climate surfaces for global land areas'
+journal: 'International Journal of Climatology'
+volume: 37
+number: 12
+year: 2017
+pages: '4302-4315'
+doi: 10.1002/joc.5086
+open: false
+note: 'The page of the data was read (https://www.worldclim.org/data/worldclim21.html): monthly rain and temperature, means of 1970 to 2000, on squares of about 1 to 340 square kilometres.'

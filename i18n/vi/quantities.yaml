@@ -356,7 +356,26 @@ chance of a count: xác suất của một số đếm
 likelihood of the parameters: độ hợp lí của các tham số
 number of squares, of seeds or of molecules: số ô, số hạt hoặc số phân tử
 number of cells in all squares: số tế bào trong mọi ô
-time since the start: thời gian tính từ lúc bắt đầu
+
+# L5, Chapter 13, Counting what hides
+
+number of animals in a closed place, or of beads in a jar: số con vật ở một nơi khép kín, hay số hạt cườm trong lọ
+number of marked animals: số con vật mang dấu
+size of the second catch: cỡ của mẻ bắt thứ hai
+number of marked animals in the second catch: số con mang dấu trong mẻ bắt thứ hai
+one possible number of marked animals in the second catch: một giá trị có thể có của số con mang dấu trong mẻ bắt thứ hai
+standard error of the estimate of a number of animals: sai số chuẩn của ước lượng số con vật
+radius of a round lichen: bán kính của một địa y tròn
+growth of the radius of a lichen in one year: độ tăng bán kính của một địa y trong một năm
+age of a stone: tuổi của một tấm bia
+
+# L1, Chapter 6, Numbers that grow
+
+number of individuals at the start: số cá thể lúc đầu
+growth rate per head: tốc độ tăng trên mỗi cá thể
+births per head and time: số sinh trên mỗi cá thể trong một đơn vị thời gian
+deaths per head and time: số chết trên mỗi cá thể trong một đơn vị thời gian
+time since the start: thời gian từ lúc đầu
 births per head in one unit of time: số con sinh ra tính trên mỗi cá thể trong một đơn vị thời gian
 deaths per head in one unit of time: số chết tính trên mỗi cá thể trong một đơn vị thời gian
 mean of the count over many colonies: trung bình của số đếm qua nhiều khuẩn lạc
@@ -413,15 +432,76 @@ chance that one moth fails: xác suất một con bướm đêm thất bại
 # F5, Chapter 8, Rhythms
 
 number of flies or other animals: số ruồi hoặc số con vật khác
+doubling time of a population: thời gian nhân đôi của một quần thể
+gain of a whole year for each individual: phần thêm của cả một năm trên mỗi cá thể
 
-# L5, Chapter 13, Counting what hides
+# L1, Chapter 7, Limits on numbers
 
-number of animals in a closed place, or of beads in a jar: số con vật ở một nơi khép kín, hay số hạt cườm trong lọ
-number of marked animals: số con vật mang dấu
-size of the second catch: cỡ của mẻ bắt thứ hai
-number of marked animals in the second catch: số con mang dấu trong mẻ bắt thứ hai
-one possible number of marked animals in the second catch: một giá trị có thể có của số con mang dấu trong mẻ bắt thứ hai
-standard error of the estimate of a number of animals: sai số chuẩn của ước lượng số con vật
-radius of a round lichen: bán kính của một địa y tròn
-growth of the radius of a lichen in one year: độ tăng bán kính của một địa y trong một năm
-age of a stone: tuổi của một tấm bia
+growth rate per head in a pond that is almost empty: tốc độ tăng trưởng trên mỗi cá thể trong một cái ao gần như trống
+birth rate per head: mức sinh sản trên mỗi cá thể
+death rate per head in a pond that is almost empty: mức tử vong trên mỗi cá thể trong một cái ao gần như trống
+number at which births and deaths are equal: số cá thể mà tại đó số sinh bằng số chết
+
+# L1, Chapter 8, Competition
+
+growth rate per head after the loss: tốc độ tăng trên mỗi cá thể sau khi trừ phần mất
+highest growth rate per head: tốc độ tăng cao nhất trên mỗi cá thể
+loss rate per head: tốc độ mất trên mỗi cá thể
+level of the limiting resource: mức của nguồn sống giới hạn
+level of the resource at half the highest growth rate: mức nguồn sống cho một nửa tốc độ tăng cao nhất
+level of the resource at which growth and loss are equal: mức nguồn sống tại đó phần tăng bằng phần mất
+
+# L1, Chapter 9, Eaters and eaten
+
+number of prey within reach: số con mồi trong tầm với
+number of prey that one eater takes in the time t: số con mồi mà một kẻ ăn lấy được trong thời gian t
+search rate, the share of the place searched in a unit of time: tốc độ tìm kiếm, phần của nơi ấy được tìm qua trong một đơn vị thời gian
+handling time of one prey: thời gian xử lí một con mồi
+time available to the eater: thời gian mà kẻ ăn có
+share of pairs in which only the untreated plant is attacked: tỉ lệ cặp mà chỉ cây không được xử lí bị tấn công
+side of a square patch: cạnh của một mảnh hình vuông
+other side of a patch that is a rectangle: cạnh kia của một mảnh hình chữ nhật
+distance that an edge effect reaches: khoảng cách mà một hiệu ứng rìa đi tới
+share of a patch that is core: phần của một mảnh là vùng lõi
+number of boxes in a row: số ô trong một hàng
+number of species on an island: số loài trên một hòn đảo
+number of years until half of the trees are gone: số năm cho tới khi mất một nửa số cây
+
+# L1, Chapter 15, Energy
+
+gross production of a litre of water in a day: sản lượng thô của một lít nước trong một ngày
+net production of a litre of water in a day: sản lượng tinh của một lít nước trong một ngày
+oxygen used by breathing in a litre of water in a day: lượng oxygen dùng cho hô hấp trong một lít nước trong một ngày
+ecological efficiency of a step: hiệu suất sinh thái của một bậc
+number of steps above the plants: số bậc tính từ thực vật lên
+biomass on a square metre: sinh khối trên một mét vuông
+mass built on a square metre in a day: khối lượng được tạo thêm trên một mét vuông trong một ngày
+mean life of the matter on a step: thời gian sống trung bình của vật chất ở một bậc
+
+# L1, Chapter 16, Matter
+
+mass of a substance in a pool: khối lượng của một chất trong một bể
+flow of a substance through a pool: dòng của một chất đi qua một bể
+residence time: thời gian lưu
+
+# L1, Chapter 17, People in the web
+
+height of a wave: độ cao của sóng
+height of a wave at the edge of the forest: độ cao của sóng ở mép rừng
+share of a wave that is lost on each metre: phần sóng mất đi trên mỗi mét
+way through the trees: quãng đường sóng đi qua rừng
+width of the first forest: bề rộng của khu rừng thứ nhất
+width of the second forest: bề rộng của khu rừng thứ hai
+
+# L1, Chapter 3, Limits
+
+yield in percent of the best yield: năng suất tính bằng phần trăm của năng suất cao nhất
+salinity of the water as a number of dS/m: độ mặn của nước, là số dS/m
+light at a depth: ánh sáng ở một độ sâu
+light under the surface: ánh sáng ngay dưới mặt nước
+depth under the surface: độ sâu dưới mặt nước
+halving depth: độ sâu giảm nửa
+growth that all supplies together allow: sinh trưởng mà mọi nguồn cung cùng cho phép
+growth that the first supply allows: sinh trưởng mà nguồn cung thứ nhất cho phép
+growth that the second supply allows: sinh trưởng mà nguồn cung thứ hai cho phép
+growth that the third supply allows: sinh trưởng mà nguồn cung thứ ba cho phép

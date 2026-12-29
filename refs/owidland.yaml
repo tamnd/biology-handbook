@@ -1,0 +1,10 @@
+key: owidland
+type: web
+authors: [Hannah Ritchie, Max Roser]
+title: 'Half of the world''s habitable land is used for agriculture'
+publisher: 'Our World in Data'
+url: https://ourworldindata.org/global-land-for-agriculture
+year: 2019
+accessed: 2026-12-28
+open: true
+note: 'The areas are those of the chart, in million square kilometres, from data of the FAO and of Poore and Nemecek (2018).'

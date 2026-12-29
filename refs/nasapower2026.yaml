@@ -1,0 +1,10 @@
+key: nasapower2026
+type: database
+authors: [NASA Langley Research Center]
+title: 'POWER, climatology of temperature and precipitation, January 2001 to December 2025'
+publisher: 'Prediction Of Worldwide Energy Resources (POWER) Project'
+year: 2026
+url: https://power.larc.nasa.gov
+accessed: 2026-12-29
+open: true
+note: 'The parameters T2M and PRECTOTCORR at the middle of each square with land, read with the open interface. The values are in data/L1/bulbul-map.'

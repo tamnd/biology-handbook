@@ -44,6 +44,11 @@ The first pull request of each one adds a row here.
 | [`F5/birthdeath`](F5/birthdeath/README.md) | F5, 12 | molecules made and lost one at a time in many cells (`lib/ssa`) | the mean and the variance are both k/g, over 100 seeds |
 | [`F5/front`](F5/front/README.md) | F5, 13 | diffusion and logistic growth on a line (`lib/grid`) | the speed comes close to 2 sqrt(rD) from below, and the gap is 3/(4rt) of it |
 | [`F5/trade`](F5/trade/README.md) | F5, 14 | colonies of cells that divide and die (`lib/ssa`), and a fit of both rates | the means fix b - d only, for 101 pairs of rates; the variances give b + d |
+| [`L1/quadrat`](L1/quadrat/README.md) | L1, 1 | squares thrown on plants that stand at random, in families or evenly | the variance over the mean is 1 for plants at random, and has its exact value for the other two fields |
+| [`L1/crowd`](L1/crowd/README.md) | L1, 7 | births and deaths with crowding in many ponds, one event at a time (`lib/ssa`) | the growth is fastest at half of the limit, where it is r K/4; empty ponds as the master equation says |
+| [`L1/lottery`](L1/lottery/README.md) | L1, 13 | trees that die and are replaced by lot, with no differences between species | all 243 forests of 5 trees in fractions; the chance that two trees differ falls by 1 - 2/(J (J - 1)) at each death |
+| [`L1/foodchain`](L1/foodchain/README.md) | L1, 15 | energy that goes up a chain of eaters, day by day, with no chance | step n builds e^(n-1) of what the plants build; plants = heat + dead matter + living stock on each day |
+| [`L1/carbonatom`](L1/carbonatom/README.md) | L1, 16 | one carbon atom that goes from pool to pool, with measured pools and flows | the mean stay is the pool over the flow; the share of time in a pool is its share of the carbon |
 
 ## Shared packages
 

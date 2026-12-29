@@ -2172,3 +2172,327 @@
   dim: T
   unit: a
   home: L5/10-fungi-lichens-and-mosses
+
+# L1, Chapter 6, Numbers that grow
+
+- symbol: 'N'
+  name: number of individuals in a population
+  dim: 1
+  unit: 1
+  home: L1/06-numbers-that-grow
+- symbol: 'N_0'
+  name: number of individuals at the start
+  dim: 1
+  unit: 1
+  home: L1/06-numbers-that-grow
+- symbol: 'r'
+  name: growth rate per head
+  dim: T^-1
+  unit: 1/a
+  home: L1/06-numbers-that-grow
+- symbol: 'b'
+  name: births per head and time
+  dim: T^-1
+  unit: 1/a
+  home: L1/06-numbers-that-grow
+- symbol: 'd'
+  name: deaths per head and time
+  dim: T^-1
+  unit: 1/a
+  home: L1/06-numbers-that-grow
+- symbol: 't'
+  name: time since the start
+  dim: T
+  unit: a
+  home: L1/06-numbers-that-grow
+- symbol: 't_\mathrm{d}'
+  name: doubling time of a population
+  dim: T
+  unit: a
+  home: L1/06-numbers-that-grow
+- symbol: 'g'
+  name: gain of a whole year for each individual
+  dim: 1
+  unit: 1
+  home: L1/06-numbers-that-grow
+
+# L1, Chapter 7, Limits on numbers
+
+- symbol: 'N'
+  name: number of individuals in a population
+  dim: 1
+  unit: 1
+  home: L1/07-limits-on-numbers
+- symbol: 't'
+  name: time
+  dim: T
+  unit: a
+  home: L1/07-limits-on-numbers
+- symbol: 'r'
+  name: growth rate per head in a pond that is almost empty
+  dim: T^-1
+  unit: 1/a
+  home: L1/07-limits-on-numbers
+- symbol: 'b'
+  name: birth rate per head
+  dim: T^-1
+  unit: 1/a
+  home: L1/07-limits-on-numbers
+- symbol: 'd'
+  name: death rate per head in a pond that is almost empty
+  dim: T^-1
+  unit: 1/a
+  home: L1/07-limits-on-numbers
+- symbol: 'K'
+  name: number at which births and deaths are equal
+  dim: 1
+  unit: 1
+  home: L1/07-limits-on-numbers
+
+# L1, Chapter 8, Competition
+
+- symbol: 'r'
+  name: growth rate per head after the loss
+  dim: T^-1
+  unit: 1/d
+  home: L1/08-competition
+- symbol: 'r_{\max}'
+  name: highest growth rate per head
+  dim: T^-1
+  unit: 1/d
+  home: L1/08-competition
+- symbol: 'm'
+  name: loss rate per head
+  dim: T^-1
+  unit: 1/d
+  home: L1/08-competition
+- symbol: 'R'
+  name: level of the limiting resource
+  dim: L^-3 N
+  unit: umol/L
+  home: L1/08-competition
+- symbol: 'k'
+  name: level of the resource at half the highest growth rate
+  dim: L^-3 N
+  unit: umol/L
+  home: L1/08-competition
+- symbol: 'R^{*}'
+  name: level of the resource at which growth and loss are equal
+  dim: L^-3 N
+  unit: umol/L
+  home: L1/08-competition
+- symbol: 'N'
+  name: number of prey within reach
+  dim: 1
+  unit: 1
+  home: L1/09-eaters-and-eaten
+- symbol: 'E'
+  name: number of prey that one eater takes in the time t
+  dim: 1
+  unit: 1
+  home: L1/09-eaters-and-eaten
+- symbol: 'a'
+  name: search rate, the share of the place searched in a unit of time
+  dim: T^-1
+  unit: 1/d
+  home: L1/09-eaters-and-eaten
+- symbol: 'h'
+  name: handling time of one prey
+  dim: T
+  unit: d
+  home: L1/09-eaters-and-eaten
+- symbol: 't'
+  name: time available to the eater
+  dim: T
+  unit: d
+  home: L1/09-eaters-and-eaten
+- symbol: 'p'
+  name: share of pairs in which only the untreated plant is attacked
+  dim: 1
+  unit: 1
+  home: L1/09-eaters-and-eaten
+
+# L1, Chapter 14, Patches on a map
+
+- symbol: 'a'
+  name: side of a square patch
+  dim: L
+  unit: m
+  home: L1/14-patches-on-a-map
+- symbol: 'b'
+  name: other side of a patch that is a rectangle
+  dim: L
+  unit: m
+  home: L1/14-patches-on-a-map
+- symbol: 'd'
+  name: distance that an edge effect reaches
+  dim: L
+  unit: m
+  home: L1/14-patches-on-a-map
+- symbol: 'c'
+  name: share of a patch that is core
+  dim: 1
+  unit: 1
+  home: L1/14-patches-on-a-map
+- symbol: 'n'
+  name: number of boxes in a row
+  dim: 1
+  unit: 1
+  home: L1/14-patches-on-a-map
+- symbol: 'S'
+  name: number of species on an island
+  dim: 1
+  unit: 1
+  home: L1/14-patches-on-a-map
+- symbol: 't'
+  name: number of years until half of the trees are gone
+  dim: 1
+  unit: 1
+  home: L1/14-patches-on-a-map
+
+# L1, Chapter 15, Energy
+
+- symbol: 'P_\mathrm{gross}'
+  name: gross production of a litre of water in a day
+  dim: M L^-3 T^-1
+  unit: mg/(L d)
+  home: L1/15-energy
+- symbol: 'P_\mathrm{net}'
+  name: net production of a litre of water in a day
+  dim: M L^-3 T^-1
+  unit: mg/(L d)
+  home: L1/15-energy
+- symbol: 'R'
+  name: oxygen used by breathing in a litre of water in a day
+  dim: M L^-3 T^-1
+  unit: mg/(L d)
+  home: L1/15-energy
+- symbol: 'e'
+  name: ecological efficiency of a step
+  dim: 1
+  unit: 1
+  home: L1/15-energy
+- symbol: 'n'
+  name: number of steps above the plants
+  dim: 1
+  unit: 1
+  home: L1/15-energy
+- symbol: 'B'
+  name: biomass on a square metre
+  dim: M L^-2
+  unit: g/m^2
+  home: L1/15-energy
+- symbol: 'P'
+  name: mass built on a square metre in a day
+  dim: M L^-2 T^-1
+  unit: g/(m^2 d)
+  home: L1/15-energy
+- symbol: '\tau'
+  name: mean life of the matter on a step
+  dim: T
+  unit: d
+  home: L1/15-energy
+
+# L1, Chapter 16, Matter
+
+- symbol: 'M'
+  name: mass of a substance in a pool
+  dim: M
+  unit: kg
+  home: L1/16-matter
+- symbol: 'F'
+  name: flow of a substance through a pool
+  dim: M T^-1
+  unit: kg/a
+  home: L1/16-matter
+- symbol: '\tau'
+  name: residence time
+  dim: T
+  unit: a
+  home: L1/16-matter
+
+# L1, Chapter 17, People in the web
+
+- symbol: 'H'
+  name: height of a wave
+  dim: L
+  unit: cm
+  home: L1/17-people-in-the-web
+- symbol: 'H_0'
+  name: height of a wave at the edge of the forest
+  dim: L
+  unit: cm
+  home: L1/17-people-in-the-web
+- symbol: 'k'
+  name: share of a wave that is lost on each metre
+  dim: L^-1
+  unit: 1/m
+  home: L1/17-people-in-the-web
+- symbol: 'x'
+  name: way through the trees
+  dim: L
+  unit: m
+  home: L1/17-people-in-the-web
+- symbol: 'a'
+  name: width of the first forest
+  dim: L
+  unit: m
+  home: L1/17-people-in-the-web
+- symbol: 'b'
+  name: width of the second forest
+  dim: L
+  unit: m
+  home: L1/17-people-in-the-web
+
+# L1, Chapter 3, Limits
+
+- symbol: 'Y'
+  name: yield in percent of the best yield
+  dim: 1
+  unit: 1
+  home: L1/03-limits
+- symbol: 'C'
+  name: salinity of the water as a number of dS/m
+  dim: 1
+  unit: 1
+  home: L1/03-limits
+- symbol: 'I'
+  name: light at a depth
+  dim: M T^-3
+  unit: W/m^2
+  home: L1/03-limits
+- symbol: 'I_0'
+  name: light under the surface
+  dim: M T^-3
+  unit: W/m^2
+  home: L1/03-limits
+- symbol: 'z'
+  name: depth under the surface
+  dim: L
+  unit: m
+  home: L1/03-limits
+- symbol: 'h'
+  name: halving depth
+  dim: L
+  unit: m
+  home: L1/03-limits
+- symbol: 'G'
+  name: growth that all supplies together allow
+  dim: M L^-2
+  unit: kg/m^2
+  home: L1/03-limits
+- symbol: 'G_1'
+  name: growth that the first supply allows
+  dim: M L^-2
+  unit: kg/m^2
+  home: L1/03-limits
+- symbol: 'G_2'
+  name: growth that the second supply allows
+  dim: M L^-2
+  unit: kg/m^2
+  home: L1/03-limits
+- symbol: 'G_3'
+  name: growth that the third supply allows
+  dim: M L^-2
+  unit: kg/m^2
+  home: L1/03-limits

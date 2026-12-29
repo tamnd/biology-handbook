@@ -1,0 +1,10 @@
+key: owidland2026
+type: database
+authors: [Our World in Data, Joseph Poore, Thomas Nemecek]
+title: 'Land use of foods per kilogram and per 1000 kilocalories'
+publisher: 'Our World in Data'
+year: 2026
+url: https://ourworldindata.org/grapher/land-use-kcal-poore
+accessed: 2026-12-29
+open: true
+note: 'Global means for the year 2010 after Poore and Nemecek (2018), CC BY 4.0. A part of the table is in data/L1/land-of-foods.'

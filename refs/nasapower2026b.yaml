@@ -1,0 +1,10 @@
+key: nasapower2026b
+type: database
+authors: [NASA Langley Research Center]
+title: 'POWER, monthly sunlight at the ground, January 2001 to December 2025'
+publisher: 'Prediction Of Worldwide Energy Resources (POWER) Project'
+year: 2026
+url: https://power.larc.nasa.gov
+accessed: 2026-12-29
+open: true
+note: 'The parameter ALLSKY_SFC_SW_DWN at 10.0 degrees north and 105.75 degrees east, near Cần Thơ, read with the open interface.'

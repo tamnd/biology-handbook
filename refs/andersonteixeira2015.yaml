@@ -1,0 +1,12 @@
+key: andersonteixeira2015
+type: article
+authors: ['Kristina J. Anderson-Teixeira', 'Stuart J. Davies', 'Amy C. Bennett', 'Erika B. Gonzalez-Akre', 'Helene C. Muller-Landau', 'S. Joseph Wright', 'Kamariah Abu Salim']
+title: 'CTFS-ForestGEO: a worldwide network monitoring forests in an era of global change'
+journal: 'Global Change Biology'
+volume: 21
+number: '2'
+year: 2015
+pages: '528-549'
+doi: 10.1111/gcb.12712
+open: true
+note: 'The network of forest plots of ForestGEO. The table of the sites (latitude, area, number of species of stems at least 1 cm thick) was read as the file ForestGEO_site_data.csv of the public repository of site data of the network, which also holds a few later sites. The list of authors is longer.'

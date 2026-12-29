@@ -2,10 +2,11 @@ key: ziegler2015
 type: article
 authors: [P. Ziegler, K. Adelmann, S. Zimmer, C. Schmidt, K.-J. Appenroth]
 title: 'Relative in vitro growth rates of duckweeds (Lemnaceae), the most rapidly growing higher plants'
-journal: 'Plant Biology'
+journal: Plant Biology
 volume: 17
+number: s1
 year: 2015
 pages: '33-41'
 doi: 10.1111/plb.12184
 open: false
-note: 'Read in the abstract. In 39 clones of 13 species the growth rate lay between 0.153 and 0.519 per day.'
+note: 'Only the abstract was read: 39 clones of 13 species under the same conditions, growth rates of 0.153 to 0.519 per day, doubling times of 1.34 to 4.54 days.'

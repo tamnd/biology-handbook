@@ -1,0 +1,593 @@
+order,species,common_name,adult_mass_g,female_maturity_d,litter_size,litters_per_year,longest_life_yr,origin,sample_size,quality
+Afrosoricida,Echinops telfairi,Lesser hedgehog tenrec,180,365,6,1,19,captivity,medium,acceptable
+Afrosoricida,Setifer setosus,Greater hedgehog tenrec,225,198,3,1,14.1,captivity,medium,acceptable
+Afrosoricida,Tenrec ecaudatus,"Tailess tenrec, or Tenrec",900,182,18,1.5,8.7,captivity,small,acceptable
+Artiodactyla,Addax nasomaculatus,Addax,92500,1065,1,1,28,captivity,large,high
+Artiodactyla,Aepyceros melampus,Impala,52500,456,1,1,25.6,captivity,large,high
+Artiodactyla,Alcelaphus buselaphus,Hartebeest,159000,730,1,1,22.5,captivity,medium,acceptable
+Artiodactyla,Ammotragus lervia,Aoudad,92500,335,1.2,2,21.7,captivity,large,acceptable
+Artiodactyla,Antidorcas marsupialis,Springbok,39000,213,1,1,19.8,captivity,large,high
+Artiodactyla,Antilocapra americana,Pronghorn,46100,547,2,1,17,captivity,medium,acceptable
+Artiodactyla,Antilope cervicapra,Blackbuck,37500,466,1,1.9,23.9,captivity,large,high
+Artiodactyla,Axis kuhlii,Bawean deer,55000,304,1.2,1.3,17.8,captivity,small,acceptable
+Artiodactyla,Babyrousa babyrussa,Babirusa,71500,548,1.3,2,22.9,captivity,medium,acceptable
+Artiodactyla,Bison bison,American bison,630000,912,1,1,33.5,captivity,large,high
+Artiodactyla,Bison bonasus,European bison,610000,730,1,1,26.4,captivity,medium,acceptable
+Artiodactyla,Bos frontalis,Gaur,825000,590,1,0.9,26.2,captivity,medium,acceptable
+Artiodactyla,Bos grunniens,Yak,667000,738,1,0.8,26.3,captivity,large,high
+Artiodactyla,Bos javanicus,Banteng,700000,730,1,1,27.1,captivity,medium,acceptable
+Artiodactyla,Boselaphus tragocamelus,Nilgai,180000,815,1.5,1,21.7,captivity,large,high
+Artiodactyla,Bubalus bubalis,Water buffalo,725000,502,1.375,1,34.9,captivity,medium,acceptable
+Artiodactyla,Bubalus depressicornis,Anoa,155000,730,1,1,36.1,captivity,medium,acceptable
+Artiodactyla,Bubalus quarlesi,Mountain anoa,150000,755,1,1,29.2,captivity,tiny,acceptable
+Artiodactyla,Budorcas taxicolor,Takin,180000,730,1,1,21.9,captivity,medium,acceptable
+Artiodactyla,Camelus bactrianus,Bactrian camel,475000,1278,1,0.5,35.4,captivity,large,high
+Artiodactyla,Camelus dromedarius,Dromedary,434000,1095,1,0.7,28.4,captivity,medium,acceptable
+Artiodactyla,Capra cylindricornis,East Caucasian tur,50000,1019,1.2,1,20.2,captivity,small,acceptable
+Artiodactyla,Capra hircus,Domestic goat,61000,406,1.5,1,20.8,captivity,large,high
+Artiodactyla,Capra ibex,Ibex,82500,797,1.1,0.8,21,captivity,large,acceptable
+Artiodactyla,Capreolus capreolus,Western roe deer,21666.7,413,1.6,1,17.5,captivity,medium,acceptable
+Artiodactyla,Capricornis crispus,Japanese serow,80000,1095,1,1,24,captivity,small,acceptable
+Artiodactyla,Capricornis sumatraensis,Serow,95000,912,1,1,18.5,captivity,small,acceptable
+Artiodactyla,Cervus elaphus,Red deer,200000,852,1,0.9,31.5,captivity,large,high
+Artiodactyla,Cervus nippon,Sika deer,42000,500,1,1,26.3,captivity,large,high
+Artiodactyla,Connochaetes taurinus,Blue wildebeest,164500,411,1,1,24.3,captivity,large,high
+Artiodactyla,Dama dama,Fallow deer,70000,487,1,1,27,captivity,large,acceptable
+Artiodactyla,Damaliscus lunatus,Topi,110000,639,1,0.6,35,captivity,medium,acceptable
+Artiodactyla,Elaphurus davidianus,Pere David's deer,186500,821,1,1,27.5,captivity,large,high
+Artiodactyla,Eudorcas thomsonii,Thomson's gazelle,25000,365,1,1.5,20,captivity,medium,acceptable
+Artiodactyla,Gazella dorcas,Dorcas gazelle,14500,730,1,1,23.7,captivity,large,high
+Artiodactyla,Gazella gazella,Mountain gazelle,23250,476,1,1.5,18.3,captivity,large,high
+Artiodactyla,Gazella subgutturosa,Goitered gazelle,48500,646,1.3,1,16.3,captivity,large,high
+Artiodactyla,Giraffa camelopardalis,Giraffe,800000,1278,1,0.5,39.5,captivity,large,high
+Artiodactyla,Hemitragus jemlahicus,Himalayan tahr,35200,547,1,1,24,captivity,medium,acceptable
+Artiodactyla,Hexaprotodon liberiensis,Pygmy hippopotamus,215000,1278,1,0.4,42.3,captivity,medium,acceptable
+Artiodactyla,Hippopotamus amphibius,Hippopotamus,3750000,1279,1,0.6,61.2,captivity,large,acceptable
+Artiodactyla,Hippotragus niger,Sable antelope,225000,768,1,1,22.2,captivity,large,high
+Artiodactyla,Kobus ellipsiprymnus,Waterbuck,175333,771,1,1,30,captivity,large,high
+Artiodactyla,Kobus kob,Kob,105000,403,1,1.3,21.9,captivity,medium,acceptable
+Artiodactyla,Kobus megaceros,Nile lechwe,90000,730,1,1,21.1,captivity,large,high
+Artiodactyla,Lama glama,Llama,140000,800,1,1,28.9,captivity,large,high
+Artiodactyla,Lama guanicoe,Guanaco,127500,365,1,0.5,33.7,captivity,large,high
+Artiodactyla,Madoqua guentheri,Gunther's dik-dik,4550,139,1,2,17.5,captivity,small,acceptable
+Artiodactyla,Madoqua kirkii,Kirk's dik-dik,5000,213,1,2,17.3,captivity,medium,acceptable
+Artiodactyla,Mazama americana,Red brocket,33000,395,1.3,1,17.1,captivity,medium,acceptable
+Artiodactyla,Muntiacus reevesi,Reeves's muntjac,18000,274,1,1.5,23.2,captivity,large,high
+Artiodactyla,Naemorhedus goral,Goral,31750,500,1,1,17.6,captivity,small,acceptable
+Artiodactyla,Odocoileus hemionus,Mule deer,57000,478,1.5,1,22,captivity,medium,acceptable
+Artiodactyla,Odocoileus virginianus,White-tailed deer,87000,309,2,1,23,captivity,large,high
+Artiodactyla,Okapia johnstoni,Okapi,225000,578,1,0.8,33.5,captivity,medium,acceptable
+Artiodactyla,Oreamnos americanus,Mountain goat,90000,912,1.2,1,20.8,captivity,small,acceptable
+Artiodactyla,Oreotragus oreotragus,Klipspringer,12000,365,1,1,25.9,captivity,medium,acceptable
+Artiodactyla,Oryx gazella,Gemsbok,170000,550,1,1.3,23.8,captivity,large,high
+Artiodactyla,Oryx leucoryx,Arabian oryx,121350,794,1,1,20.8,captivity,large,high
+Artiodactyla,Ourebia ourebi,Oribi,17000,304,1,1.5,15.9,captivity,tiny,acceptable
+Artiodactyla,Ovibos moschatus,Muskox,315000,1096,1,0.8,27.4,captivity,medium,acceptable
+Artiodactyla,Ovis ammon,Argali,160000,403,1,1,16.8,captivity,small,acceptable
+Artiodactyla,Ovis aries,"Domestic sheep, or Mouflon",80000,548,1.58,1,22.8,captivity,large,high
+Artiodactyla,Ovis canadensis,Bighorn sheep,70275,707,1,1,20.6,captivity,medium,acceptable
+Artiodactyla,Ovis dalli,Dall's sheep,73100,684,1,1,19.6,captivity,medium,acceptable
+Artiodactyla,Ozotoceros bezoarticus,Pampas deer,32500,365,1,1,21.9,captivity,tiny,acceptable
+Artiodactyla,Pecari tajacu,Collared peccary,20200,329,2,2,31.5,captivity,large,high
+Artiodactyla,Phacochoerus africanus,Wart hog,100000,578,3,1.5,30,captivity,large,acceptable
+Artiodactyla,Philantomba maxwellii,Maxwell's duiker,7000,730,1,1,18.3,captivity,small,acceptable
+Artiodactyla,Procapra gutturosa,Mongolian gazelle,30000,532,1.3,1,12,captivity,small,acceptable
+Artiodactyla,Przewalskium albirostre,Thorold's deer,135000,730,1,1,21.3,captivity,medium,acceptable
+Artiodactyla,Rangifer tarandus,"Caribou, or Reindeer",101250,662,1,1,21.8,captivity,large,high
+Artiodactyla,Redunca fulvorufula,Mountain reedbuck,30000,388,1,1.1,15,captivity,small,acceptable
+Artiodactyla,Rucervus eldii,Eld's deer,122500,508,1,1,20.5,captivity,large,high
+Artiodactyla,Rupicapra rupicapra,Chamois,37500,674,1,1,17.6,captivity,medium,acceptable
+Artiodactyla,Rusa timorensis,Timor deer,63000,464,1,1,21.1,captivity,medium,acceptable
+Artiodactyla,Rusa unicolor,Sambar,185000,650,1,1,26.4,captivity,large,acceptable
+Artiodactyla,Sus barbatus,Bearded pig,102750,362,4,1,16.2,captivity,medium,acceptable
+Artiodactyla,Sus scrofa,Wild boar,130000,334,7,1.5,27,captivity,large,high
+Artiodactyla,Sylvicapra grimmia,Bush duiker,18500,255,1,1.4,15.4,captivity,medium,acceptable
+Artiodactyla,Syncerus caffer,African buffalo,700000,1475,1,0.4,32.8,captivity,medium,acceptable
+Artiodactyla,Tragelaphus angasii,Nyala,120000,452,1,1.2,23,captivity,medium,acceptable
+Artiodactyla,Tragelaphus eurycerus,Bongo,307500,806,1,0.7,22,captivity,large,acceptable
+Artiodactyla,Tragelaphus imberbis,Lesser kudu,82500,504,1,1.3,19.8,captivity,medium,acceptable
+Artiodactyla,Tragelaphus scriptus,Bushbuck,60000,496,1,1.5,15.3,captivity,medium,acceptable
+Artiodactyla,Tragelaphus spekii,Sitatunga,87500,401,1,1,22.6,captivity,large,high
+Artiodactyla,Tragelaphus strepsiceros,Greater kudu,217500,517,1,1,23.5,captivity,large,high
+Artiodactyla,Tragulus napu,Greater mouse-deer,6500,137,1,1,16.7,captivity,medium,acceptable
+Artiodactyla,Vicugna vicugna,Vicugna,50000,730,1,0.7,31.6,captivity,medium,acceptable
+Carnivora,Acinonyx jubatus,Cheetah,53500,456,3,0.7,20.5,captivity,large,high
+Carnivora,Ailuropoda melanoleuca,Giant panda,117500,2192,1.5,0.7,36.8,captivity,small,acceptable
+Carnivora,Ailurus fulgens,Red panda,4325,550,2,1,19,captivity,large,high
+Carnivora,Aonyx cinereus,Oriental small-clawed otter,3000,730,1.42,2,23,captivity,large,acceptable
+Carnivora,Arctictis binturong,Binturong,12250,925,2,2,27,captivity,medium,acceptable
+Carnivora,Arctocephalus australis,South American fur seal,110000,1095,1,1,30.6,captivity,small,acceptable
+Carnivora,Arctocephalus pusillus,South African fur seal,127551,1276,1,1,32.1,captivity,medium,acceptable
+Carnivora,Arctogalidia trivirgata,Small-toothed palm civet,2250,1095,2.5,2,16.1,captivity,small,acceptable
+Carnivora,Atilax paludinosus,Marsh mongoose,3300,235,2,2,20.8,captivity,small,acceptable
+Carnivora,Bassariscus astutus,Ringtail,1015,300,3,1,19,captivity,medium,acceptable
+Carnivora,Canis adustus,Side-striped jackal,10250,274,4,2,13.7,captivity,small,acceptable
+Carnivora,Canis aureus,Golden jackal,11000,334,3,1,18.8,captivity,medium,acceptable
+Carnivora,Canis latrans,Coyote,13250,274,6,1,21.8,captivity,medium,acceptable
+Carnivora,Canis lupus,Gray wolf,26625,669,6,0.8,20.6,captivity,large,high
+Carnivora,Canis mesomelas,Black-backed jackal,10250,309,4,1,16.7,captivity,medium,acceptable
+Carnivora,Cerdocyon thous,Crab-eating fox,6500,274,4,1.9,12.7,captivity,small,acceptable
+Carnivora,Civettictis civetta,African civet,13666.7,365,2.5,2.2,28,captivity,small,acceptable
+Carnivora,Conepatus leuconotus,"American hog-nosed skunk, or Hog-nosed skunk",1900,319,3.4,1.5,10.2,captivity,tiny,acceptable
+Carnivora,Crocuta crocuta,Spotted hyena,63000,1095,2,1,41.1,captivity,medium,acceptable
+Carnivora,Crossarchus obscurus,Long-nosed cusimanse,790,274,4,2.5,13.3,captivity,small,acceptable
+Carnivora,Cryptoprocta ferox,Fossa,9500,1496,3,1,23.1,captivity,medium,acceptable
+Carnivora,Cuon alpinus,Dhole,15750,365,5,1,16.1,captivity,medium,acceptable
+Carnivora,Cynictis penicillata,Yellow mongoose,598.5,730,2,2,15.2,captivity,medium,acceptable
+Carnivora,Enhydra lutris,Sea otter,25850,974,1,0.8,27,captivity,medium,acceptable
+Carnivora,Eumetopias jubatus,Steller sea lion,415000,1780,1,1,32.8,captivity,small,acceptable
+Carnivora,Felis chaus,Jungle cat,10000,335,3,2,20,captivity,medium,acceptable
+Carnivora,Felis margarita,Sand cat,2750,274,4.5,2,13.9,captivity,medium,acceptable
+Carnivora,Felis nigripes,Black-footed cat,2125,445,2,4,15.6,captivity,medium,acceptable
+Carnivora,Felis silvestris,Wild cat,5500,304,3.7,2.3,19,captivity,medium,acceptable
+Carnivora,Galerella sanguinea,Slender mongoose,500,365,2,2,12.6,captivity,small,acceptable
+Carnivora,Galidia elegans,Ring-tailed mongoose,800,737,1,1,26,captivity,small,acceptable
+Carnivora,Genetta genetta,Small-spotted genet,1866.7,1479,2,2,22.7,captivity,medium,acceptable
+Carnivora,Genetta tigrina,Large-spotted genet,1820,1461,2.5,2,21.3,captivity,small,acceptable
+Carnivora,Gulo gulo,Wolverine,16333.3,710,3,0.5,19.5,captivity,medium,acceptable
+Carnivora,Halichoerus grypus,Gray seal,268000,1460,1,0.9,42.9,captivity,medium,acceptable
+Carnivora,Helogale parvula,Dwarf mongoose,274.8,456,3,2.25,20,captivity,large,acceptable
+Carnivora,Herpestes edwardsi,Indian gray mongoose,1000,311,2.6,3.3,12.3,captivity,small,acceptable
+Carnivora,Herpestes javanicus,Javan mongoose,800,301,2,2,16.6,captivity,small,acceptable
+Carnivora,Hyaena brunnea,Brown hyena,42250,1000,2.5,0.4,31.9,captivity,small,acceptable
+Carnivora,Ictonyx striatus,Striped polecat,910,304,2,1,14,captivity,tiny,acceptable
+Carnivora,Leopardus geoffroyi,Geoffroy's cat,4000,479,2,1.3,23,captivity,medium,acceptable
+Carnivora,Leopardus pardalis,Ocelot,8800,600,2,1,28.2,captivity,medium,acceptable
+Carnivora,Leptailurus serval,Serval,13350,821,2.5,2.5,22.4,captivity,large,high
+Carnivora,Lontra canadensis,Northern river otter,9000,730,2.5,0.9,27,captivity,medium,acceptable
+Carnivora,Lutra lutra,European otter,6750,548,2,1,18.2,captivity,medium,acceptable
+Carnivora,Lycalopex culpaeus,Culpeo,13000,365,4,1,13.1,captivity,small,acceptable
+Carnivora,Lycaon pictus,African wild dog,26500,639,8,1,17,captivity,large,high
+Carnivora,Lynx canadensis,Canada lynx,10100,498,3.5,1,26.8,captivity,medium,acceptable
+Carnivora,Lynx lynx,Eurasian lynx,23000,639,2,1,26,captivity,large,acceptable
+Carnivora,Lynx rufus,Bobcat,8600,365,3,0.9,32.3,captivity,medium,acceptable
+Carnivora,Martes americana,American marten,884,365,3,1,17.8,captivity,tiny,acceptable
+Carnivora,Martes foina,Beech marten,1700,548,3.5,1,18.2,captivity,small,acceptable
+Carnivora,Martes martes,European pine marten,1300,456,4,1,18.2,captivity,small,acceptable
+Carnivora,Martes pennanti,Fisher,3175,365,2.5,1,14.3,captivity,small,acceptable
+Carnivora,Meles meles,"European badger, or Old World badger",13000,365,3,1,18.6,captivity,medium,acceptable
+Carnivora,Mephitis mephitis,Striped skunk,3500,335,5,1,13.9,captivity,medium,acceptable
+Carnivora,Mungos mungo,Banded mongoose,1331.5,289,2.5,2,17.4,captivity,large,high
+Carnivora,Mustela erminea,Ermine,110.3,95,6.77,1,12.5,captivity,small,acceptable
+Carnivora,Mustela eversmanii,Steppe polecat,1350,319,9.4,1,9.1,captivity,small,acceptable
+Carnivora,Mustela frenata,Long-tailed weasel,150.6,162,6.2,1,8.8,captivity,tiny,acceptable
+Carnivora,Mustela nivalis,Least weasel,46.9,120,5,1.5,9.1,captivity,small,acceptable
+Carnivora,Mustela putorius,European polecat,809,312,7.5,1.5,11.1,captivity,large,acceptable
+Carnivora,Nandinia binotata,African palm civet,1900,1095,2,2,21,captivity,tiny,acceptable
+Carnivora,Neophoca cinerea,Australian sea lion,190000,1095,1,0.69,24.1,captivity,small,acceptable
+Carnivora,Neovison vison,American mink,925,334,4.5,1,11.4,captivity,small,acceptable
+Carnivora,Nyctereutes procyonoides,Raccoon dog,6500,304,6,1,16.6,captivity,medium,acceptable
+Carnivora,Otaria flavescens,Southern sea lion,207500,1461,1,1,29,captivity,small,acceptable
+Carnivora,Otocyon megalotis,Bat-eared fox,4150,365,4,2,17,captivity,medium,acceptable
+Carnivora,Panthera leo,Lion,175000,1095,3,1,28,captivity,large,acceptable
+Carnivora,Panthera onca,Jaguar,81150,730,2,0.5,28,captivity,large,high
+Carnivora,Panthera pardus,Leopard,53750,937,2,1.25,27.3,captivity,large,high
+Carnivora,Panthera tigris,Tiger,119700,1268,2.5,0.4,26.3,captivity,large,high
+Carnivora,Paradoxurus hermaphroditus,Asian palm civet,3100,341,3.4,2,24.5,captivity,tiny,acceptable
+Carnivora,Phoca vitulina,Harbor seal,115000,1095,1,1,47.6,captivity,medium,acceptable
+Carnivora,Potos flavus,Kinkajou,3000,820,1,1,38.4,captivity,medium,acceptable
+Carnivora,Procyon lotor,Common raccoon,6000,365,4,1,21,captivity,large,acceptable
+Carnivora,Pteronura brasiliensis,Giant otter,24000,730,1.5,1,17.3,captivity,small,acceptable
+Carnivora,Puma concolor,Cougar,63000,912,2.5,0.45,27,captivity,large,acceptable
+Carnivora,Puma yagouaroundi,Jaguarundi,7000,803,2,2,18.6,captivity,small,acceptable
+Carnivora,Pusa hispida,Ringed seal,90000,1826,1,1,46,captivity,tiny,acceptable
+Carnivora,Pusa sibirica,Baikal seal,90000,2129,1.02,1,56,captivity,small,acceptable
+Carnivora,Speothos venaticus,Bush dog,6000,304,4,2,14.1,captivity,medium,acceptable
+Carnivora,Spilogale putorius,Eastern spotted skunk,600,152,5,1.5,10.5,captivity,small,acceptable
+Carnivora,Suricata suricatta,Meerkat,776,365,4,1,20.6,captivity,large,high
+Carnivora,Taxidea taxus,American badger,8000,183,3,0.7,25,captivity,small,acceptable
+Carnivora,Uncia uncia,Snow leopard,50000,730,2,1,21.2,captivity,large,high
+Carnivora,Urocyon cinereoargenteus,Gray fox,4750,345,4,1,16.2,captivity,medium,acceptable
+Carnivora,Ursus americanus,American black bear,154250,1278,2,0.4,34,captivity,large,acceptable
+Carnivora,Ursus arctos,Brown bear,277500,1313,2,0.4,40,captivity,large,acceptable
+Carnivora,Ursus maritimus,Polar bear,475000,1734,2,0.4,43.8,captivity,medium,acceptable
+Carnivora,Vulpes lagopus,Arctic fox,5200,304,9,1,16.3,captivity,medium,acceptable
+Carnivora,Vulpes velox,Swift fox,2400,365,4.5,1,15.9,captivity,medium,acceptable
+Carnivora,Vulpes vulpes,Red fox,4131.7,304,5,1,21.3,captivity,medium,acceptable
+Carnivora,Vulpes zerda,Fennec,1250,274,2.2,1,16.3,captivity,medium,acceptable
+Carnivora,Zalophus californianus,California sea lion,180000,1095,1.2,0.5,35.7,captivity,large,high
+Cetacea,Balaena mysticetus,Bowhead whale,100000000,8212,1,0.3,211,wild,medium,acceptable
+Cetacea,Balaenoptera acutorostrata,Common minke whale,7500000,2740,1,1,50,wild,medium,acceptable
+Cetacea,Balaenoptera borealis,Sei whale,20000000,3652,1,0.5,74,wild,medium,acceptable
+Cetacea,Balaenoptera edeni,Bryde's whale,16000000,3104,1,0.5,72,wild,medium,acceptable
+Cetacea,Balaenoptera musculus,Blue whale,136000000,1827,1,0.4,110,wild,medium,acceptable
+Cetacea,Balaenoptera physalus,Fin whale,70000000,2701,1,0.4,114,wild,medium,acceptable
+Cetacea,Berardius bairdii,Baird's beaked whale,11380000,4383,1,0.3,84,wild,medium,acceptable
+Cetacea,Delphinapterus leucas,Beluga,1430000,1644,1,0.3,40,captivity,medium,acceptable
+Cetacea,Delphinus delphis,Short-beaked saddleback dolphin,80000,1754,1,0.4,25,wild,medium,acceptable
+Cetacea,Eschrichtius robustus,Gray whale,28500000,2922,1,0.5,77,wild,medium,acceptable
+Cetacea,Eubalaena australis,Southern right whale,45000000,3285,1,0.3,70,wild,medium,acceptable
+Cetacea,Eubalaena glacialis,North atlantic right whale,23000000,2920,1,0.29,67,wild,medium,acceptable
+Cetacea,Globicephala macrorhynchus,Short-finned pilot whale,2200000,3470,1,0.2,63,wild,medium,acceptable
+Cetacea,Globicephala melas,Long-finned pilot whale,1060000,2470,1,0.2,60,captivity,tiny,acceptable
+Cetacea,Hyperoodon ampullatus,Northern bottlenose whale,6500000,3652,1,1,37,wild,medium,acceptable
+Cetacea,Lagenorhynchus acutus,Atlantic white-sided dolphin,208000,2231,1.25,0.4,27,wild,medium,acceptable
+Cetacea,Megaptera novaeangliae,Humpback whale,30000000,1643,1,0.5,95,wild,medium,acceptable
+Cetacea,Monodon monoceros,Narwhal,1250000,2191,1,0.3,50,wild,medium,acceptable
+Cetacea,Neophocaena phocaenoides,Finless porpoise,32500,2190,1,0.5,33,captivity,small,acceptable
+Cetacea,Orcinus orca,Killer whale,3987500,3780,1,0.2,90,wild,medium,acceptable
+Cetacea,Phocoena phocoena,Harbor porpoise,52500,1055,1,1,20.4,captivity,small,acceptable
+Cetacea,Phocoenoides dalli,Dall's porpoise,120000,1826,1,0.7,22,wild,medium,acceptable
+Cetacea,Physeter macrocephalus,Sperm whale,28500000,2922,1,0.2,77,wild,medium,acceptable
+Cetacea,Pseudorca crassidens,False killer whale,748000,3468,1,0.1,62.5,captivity,small,acceptable
+Cetacea,Stenella attenuata,Pantropical spotted dolphin,112500,2983,1,0.3,46,wild,medium,acceptable
+Cetacea,Stenella coeruleoalba,Striped dolphin,112500,2834,1.5,0.3,57.5,wild,medium,acceptable
+Cetacea,Tursiops truncatus,Bottlenosed dolphin,200000,2831,1,0.5,51.6,captivity,medium,acceptable
+Chiroptera,Artibeus jamaicensis,Jamaican fruit-eating bat,42.2,289,1,2,19.2,captivity,large,acceptable
+Chiroptera,Barbastella barbastellus,Western barbastelle,10.25,548,2,1,23,wild,medium,acceptable
+Chiroptera,Carollia perspicillata,Seba's short-tailed bat,15,258,1,2,17,captivity,large,high
+Chiroptera,Chalinolobus gouldii,Gould's wattled bat,15.87,365,1.4,1,7.8,wild,large,acceptable
+Chiroptera,Corynorhinus townsendii,Townsend's big-eared bat,14.25,210,1,1,20.5,wild,medium,acceptable
+Chiroptera,Cynopterus brachyotis,Lesser short-nosed fruit bat,45,213,1,2,10.1,captivity,medium,acceptable
+Chiroptera,Cynopterus sphinx,Greater short-nosed fruit bat,75,150,1.2,2,10,captivity,small,acceptable
+Chiroptera,Desmodus rotundus,Vampire bat,33.2,285,1,2,29.2,captivity,medium,acceptable
+Chiroptera,Dobsonia moluccensis,Moluccan naked-backed fruit bat,430,715,1,1,12.3,captivity,small,acceptable
+Chiroptera,Epomophorus wahlbergi,Wahlberg's epauletted fruit bat,80,244,1,2,10.1,captivity,tiny,acceptable
+Chiroptera,Eptesicus fuscus,Big brown bat,23,547,2,1,19,wild,medium,acceptable
+Chiroptera,Haplonycteris fischeri,Philippine pygmy fruit bat,18,120,1,1,10,unknown,medium,acceptable
+Chiroptera,Hipposideros fulvus,Fulvus roundleaf bat,7,563,1,1,13,wild,medium,acceptable
+Chiroptera,Lasionycteris noctivagans,Silver-haired bat,10,152,2,1,12,wild,medium,acceptable
+Chiroptera,Macroderma gigas,Australian false vampire bat,150,365,1,1,22.6,captivity,small,acceptable
+Chiroptera,Megaderma lyra,Greater false vampire bat,38.6,540,1,1,14,wild,medium,acceptable
+Chiroptera,Miniopterus schreibersii,Schreibers's long-fingered bat,13,577,1,1,22,wild,medium,acceptable
+Chiroptera,Molossus molossus,Pallas's mastiff bat,14,103,1,2,5.6,wild,tiny,acceptable
+Chiroptera,Myotis daubentonii,Daubenton's bat,8.5,730,1,1,28,wild,medium,acceptable
+Chiroptera,Myotis emarginatus,Geoffroy's bat,11,456,1,1,22.7,wild,medium,acceptable
+Chiroptera,Myotis grisescens,Gray myotis,9.25,456,1,1,16.5,wild,medium,acceptable
+Chiroptera,Myotis keenii,Keen's myotis,7.4,365,1,1,19,wild,medium,acceptable
+Chiroptera,Myotis lucifugus,Little brown bat,10,210,1,1,34,wild,medium,acceptable
+Chiroptera,Myotis myotis,Mouse-eared bat,28.55,502,1,1,37.1,wild,large,acceptable
+Chiroptera,Myotis nigricans,Black myotis,4.2,98,1,2,7,wild,medium,acceptable
+Chiroptera,Myotis sodalis,Indiana bat,7.7,357,1,1,20,wild,medium,acceptable
+Chiroptera,Myotis velifer,Cave myotis,10.1,365,1,1,11.3,wild,medium,acceptable
+Chiroptera,Myotis volans,Long-legged myotis,7,152,1,1,21,wild,medium,acceptable
+Chiroptera,Myotis yumanensis,Yuma myotis,6.25,365,1,1,14,wild,medium,acceptable
+Chiroptera,Noctilio leporinus,Greater bulldog bat,50,365,1,1,11.8,captivity,medium,acceptable
+Chiroptera,Nyctalus noctula,Noctule,27.75,90,1.5,1,12,wild,medium,acceptable
+Chiroptera,Nycticeius humeralis,Evening bat,9.75,365,2,1,6,wild,medium,acceptable
+Chiroptera,Perimyotis subflavus,Eastern pipistrelle,7.5,212,2,1,14.8,wild,medium,acceptable
+Chiroptera,Phyllostomus hastatus,Greater spear-nosed bat,81,730,1,1,18,wild,medium,acceptable
+Chiroptera,Pipistrellus nathusii,Nathusius's pipistrelle,10,91,2,1,11,wild,medium,acceptable
+Chiroptera,Pipistrellus pipistrellus,Common pipistrelle,5,456,1.2,1,16.6,wild,medium,acceptable
+Chiroptera,Plecotus auritus,Brown big-eared bat,7.8,365,1.33,1,30,wild,medium,acceptable
+Chiroptera,Pteropus giganteus,Indian flying fox,1175,365,1,1,44,captivity,large,high
+Chiroptera,Pteropus hypomelanus,Variable flying fox,450,378,1,1,20.3,captivity,medium,acceptable
+Chiroptera,Pteropus poliocephalus,Gray-headed flying fox,675,540,1,1,23.6,captivity,medium,acceptable
+Chiroptera,Pteropus rodricensis,Rodriguez flying fox,350,755,1,1,28,captivity,large,acceptable
+Chiroptera,Pteropus scapulatus,Little red flying fox,300,540,1,1,15.8,captivity,small,acceptable
+Chiroptera,Rhinolophus ferrumequinum,Greater horseshoe bat,22.875,730,1,1,30.5,wild,medium,acceptable
+Chiroptera,Rhinolophus hipposideros,Lesser horseshoe bat,4.6,500,1,1,29.4,wild,large,acceptable
+Chiroptera,Rousettus aegyptiacus,Egyptian rousette,125,365,1,2,22.9,wild,large,acceptable
+Chiroptera,Rousettus leschenaultii,Leschenault's rousette,108.25,150,1,2,14,captivity,medium,acceptable
+Chiroptera,Saccopteryx bilineata,Greater sac-winged bat,7.9,365,1,1,6,wild,medium,acceptable
+Chiroptera,Sturnira lilium,Little yellow-shouldered bat,20,289,1,2,12,captivity,small,acceptable
+Chiroptera,Tadarida brasiliensis,Brazilian free-tailed bat,12.5,273,1,1,12,captivity,tiny,acceptable
+Cingulata,Chaetophractus villosus,Large hairy armadillo,3000,273,2,1,25.2,captivity,medium,acceptable
+Cingulata,Dasypus novemcinctus,Nine-banded armadillo,5500,365,4,1,22.3,captivity,medium,acceptable
+Cingulata,Tolypeutes matacus,Southern three-banded armadillo,1500,320,1,1,36.8,captivity,small,acceptable
+Dasyuromorphia,Antechinomys laniger,Kultarr,24,350,6,1.5,3.5,captivity,small,acceptable
+Dasyuromorphia,Antechinus bellus,Fawn antechinus,34,350,13,1,3.4,captivity,small,acceptable
+Dasyuromorphia,Antechinus flavipes,Yellow-footed antechinus,45,345,7,1,3.9,captivity,small,acceptable
+Dasyuromorphia,Antechinus stuartii,Brown antechinus,27.5,285,7,1,5.4,captivity,small,acceptable
+Dasyuromorphia,Antechinus swainsonii,Dusky antechinus,41,330,8,1,3.3,captivity,small,acceptable
+Dasyuromorphia,Dasycercus cristicauda,Mulgara,115,315,7,1,7.4,captivity,small,acceptable
+Dasyuromorphia,Dasyuroides byrnei,Kowari,105,238,6,2,8,captivity,small,acceptable
+Dasyuromorphia,Dasyurus geoffroii,Western quoll,890,365,6,1,6.2,captivity,small,acceptable
+Dasyuromorphia,Dasyurus hallucatus,Northern quoll,525,315,6.8,1,5.9,captivity,small,acceptable
+Dasyuromorphia,Dasyurus maculatus,"Tiger quoll, or Australian tiger cat",5500,340,3,1,6.8,captivity,small,acceptable
+Dasyuromorphia,Dasyurus viverrinus,Eastern quoll,1090,335,6,1,6.8,captivity,small,acceptable
+Dasyuromorphia,Parantechinus apicalis,Southern dibbler,70,315,8,1,5.5,captivity,small,acceptable
+Dasyuromorphia,Phascogale calura,Red-tailed phascogale,43,330,7.5,1,4.7,captivity,medium,acceptable
+Dasyuromorphia,Phascogale tapoatafa,Brush-tailed phascogale,193.5,365,6.4,1,5.9,captivity,small,acceptable
+Dasyuromorphia,Planigale maculata,Pygmy planigale,10,290,7.65,2,5.8,captivity,small,acceptable
+Dasyuromorphia,Planigale tenuirostris,Narrow-nosed planigale,5.3,240,6,2,5.2,captivity,small,acceptable
+Dasyuromorphia,Pseudantechinus macdonnellensis,Fat-tailed marsupial mouse,32.5,350,6,1,7,captivity,small,acceptable
+Dasyuromorphia,Sarcophilus harrisii,Tasmanian devil,6500,730,3,1,13,captivity,medium,acceptable
+Dasyuromorphia,Sminthopsis crassicaudata,Fat-tailed dunnart,15,115,7,2,5,captivity,small,acceptable
+Dasyuromorphia,Sminthopsis macroura,Stripe-faced dunnart,20,119,4,2,4.9,captivity,small,acceptable
+Didelphimorphia,Caluromys philander,Bare-tailed woolly opossum,350,304,4.5,2,8.9,captivity,tiny,acceptable
+Didelphimorphia,Didelphis marsupialis,Southern opossum,1530,178,6,2,4.2,captivity,small,acceptable
+Didelphimorphia,Didelphis virginiana,Virginia opossum,3000,184,15,2,6.6,captivity,medium,acceptable
+Didelphimorphia,Lutreolina crassicaudata,Lutrine opossum,370,183,8,2,2.9,captivity,small,acceptable
+Didelphimorphia,Marmosa robinsoni,Robinson's mouse opossum,75,279,10,1.5,5,captivity,small,acceptable
+Didelphimorphia,Monodelphis brevicaudata,"Northern red-sided opossum, or Short bare-tailed opossum",90,180,7,1.5,3.9,captivity,tiny,acceptable
+Didelphimorphia,Monodelphis domestica,Gray short-tailed opossum,105,122,9,4,5.1,captivity,medium,acceptable
+Didelphimorphia,Philander opossum,Gray four-eyed opossum,450,450,5,3,4.4,captivity,small,acceptable
+Diprotodontia,Acrobates pygmaeus,Pygmy gliding possum,13,240,3,2,8.8,captivity,large,high
+Diprotodontia,Aepyprymnus rufescens,Rufous 'rat'-kangaroo,3250,333,1,3,12.8,captivity,tiny,acceptable
+Diprotodontia,Bettongia penicillata,Woylie,1500,180,1,3,18.8,captivity,medium,acceptable
+Diprotodontia,Burramys parvus,Mountain pygmy possum,45,320,3.5,1,12,unknown,medium,acceptable
+Diprotodontia,Cercartetus nanus,Eastern pygmy possum,40,190,4,2,10.3,captivity,small,acceptable
+Diprotodontia,Gymnobelideus leadbeateri,Leadbeater's possum,127,475,1.5,2,14.1,captivity,tiny,acceptable
+Diprotodontia,Lasiorhinus krefftii,Northern hairy-nosed wombat,31000,589,1,1,30,captivity,small,acceptable
+Diprotodontia,Macropus agilis,Agile wallaby,16000,365,1,1.8,16.9,captivity,medium,acceptable
+Diprotodontia,Macropus eugenii,Tammar wallaby,6500,274,1,1,15.1,captivity,medium,acceptable
+Diprotodontia,Macropus fuliginosus,Western gray kangaroo,28250,670,1,1,23.2,captivity,large,high
+Diprotodontia,Macropus giganteus,Eastern gray kangaroo,49500,639,1,1,25,captivity,large,high
+Diprotodontia,Macropus parma,Parma wallaby,4250,424,1,1.3,15.9,captivity,large,high
+Diprotodontia,Macropus rufogriseus,Red-necked wallaby,16200,395,1,1,15.2,captivity,large,acceptable
+Diprotodontia,Petaurus australis,Yellow-bellied glider,572.5,725,1,1,15,captivity,small,acceptable
+Diprotodontia,Petaurus breviceps,Sugar glider,110,236,2,1.3,17.8,captivity,large,high
+Diprotodontia,Petrogale concinna,Nabarlek,1250,430,1,1,11.7,captivity,small,acceptable
+Diprotodontia,Phascolarctos cinereus,Koala,9300,646,1,1,22.1,captivity,large,high
+Diprotodontia,Potorous tridactylus,Long-nosed potoroo,1430,400,1,2,14.5,captivity,medium,acceptable
+Diprotodontia,Pseudocheirus peregrinus,"Common ringtail, or Ring-tailed possum",850,365,2,1.5,10.1,captivity,medium,acceptable
+Diprotodontia,Setonix brachyurus,Quokka,3500,252,1,1.4,13.8,captivity,small,acceptable
+Diprotodontia,Thylogale billardierii,Tasmanian pademelon,5000,435,1,1,8.8,captivity,tiny,acceptable
+Diprotodontia,Trichosurus vulpecula,Brush-tailed possum,2395,315,1,1.5,15.9,captivity,medium,acceptable
+Diprotodontia,Wallabia bicolor,Swamp wallaby,14625,426,1,1.4,16.8,captivity,medium,acceptable
+Erinaceomorpha,Atelerix albiventris,Four-toed hedgehog,500,84,6,1,11.4,captivity,large,high
+Erinaceomorpha,Erinaceus concolor,Eastern European hedgehog,719,213,4.5,1.5,7,captivity,tiny,acceptable
+Erinaceomorpha,Erinaceus europaeus,Western European hedgehog,750,253,1.5,1.6,11.7,captivity,medium,acceptable
+Erinaceomorpha,Hemiechinus auritus,Long-eared hedgehog,342,213,4,1,7.6,captivity,small,acceptable
+Hyracoidea,Procavia capensis,Rock hyrax,3600,500,3,1,14.8,captivity,medium,acceptable
+Lagomorpha,Lepus californicus,Black-tailed jackrabbit,4175,243,1,3.7,11.8,captivity,tiny,acceptable
+Lagomorpha,Lepus europaeus,European hare,4175,236,2,3.8,10.7,captivity,small,acceptable
+Lagomorpha,Lepus timidus,Mountain hare,4175,266,2,2.1,18,wild,medium,acceptable
+Lagomorpha,Ochotona princeps,American pika,100,347,3,2.2,7,captivity,small,acceptable
+Lagomorpha,Oryctolagus cuniculus,European rabbit,1800,730,5,4.3,13,captivity,large,acceptable
+Lagomorpha,Sylvilagus audubonii,Audubon's cottontail rabbit,900,164,3,5,7.8,captivity,small,acceptable
+Lagomorpha,Sylvilagus floridanus,Eastern cottontail,1150,123,5,3.9,9.8,captivity,small,acceptable
+Lagomorpha,Sylvilagus nuttallii,Mountain cottontail,760,121,3.6,3.5,7.4,captivity,small,acceptable
+Lagomorpha,Sylvilagus palustris,Marsh rabbit,1233,219,2.3,6,7.6,captivity,small,acceptable
+Lagomorpha,Sylvilagus transitionalis,New England cottontail,902.6,120,4.8,2.5,9.3,captivity,tiny,acceptable
+Macroscelidea,Elephantulus rufescens,Rufous elephant shrew,58,50,1,5.2,7.9,captivity,small,acceptable
+Macroscelidea,Rhynchocyon chrysopygus,Golden-rumped elephant shrew,540,38,1,4.5,11,captivity,small,acceptable
+Peramelemorphia,Isoodon macrourus,Northern brown bandicoot,1600,122,4,2.7,6.8,captivity,small,acceptable
+Peramelemorphia,Isoodon obesulus,Southern brown bandicoot,700,210,2.73,2.2,6.5,captivity,small,acceptable
+Peramelemorphia,Macrotis lagotis,"Rabbit-bandicoot, or Bilby",1300,150,2,4,9.6,captivity,medium,acceptable
+Peramelemorphia,Perameles gunnii,Eastern barred bandicoot,766,91,2,3.8,6.1,captivity,medium,acceptable
+Perissodactyla,Acrocodia indica,Malayan tapir,250000,1095,1,0.5,36.5,captivity,medium,acceptable
+Perissodactyla,Ceratotherium simum,White rhinoceros,2175000,1643,1,0.4,45,captivity,large,high
+Perissodactyla,Dicerorhinus sumatrensis,Sumatran rhinoceros,1260000,2738,1,0.3,32.8,captivity,tiny,acceptable
+Perissodactyla,Diceros bicornis,Black rhinoceros,1100000,1826,1,0.4,57,wild,medium,acceptable
+Perissodactyla,Equus caballus,Horse,300000,914,1,1,57,captivity,large,high
+Perissodactyla,Equus grevyi,Grevy's zebra,384000,1278,1,0.5,31,captivity,large,high
+Perissodactyla,Equus hemionus,Kulan,230000,1157,1,0.7,31.6,captivity,medium,acceptable
+Perissodactyla,Equus quagga,Quagga,280000,900,1,0.6,38,captivity,large,high
+Perissodactyla,Equus zebra,Mountain zebra,296000,1009,1,0.6,33.2,captivity,medium,acceptable
+Perissodactyla,Rhinoceros unicornis,Indian rhinoceros,1602330,1678,1,0.3,43.5,captivity,medium,acceptable
+Perissodactyla,Tapirella bairdii,Baird's tapir,300000,710,1,0.7,29.6,captivity,medium,acceptable
+Pilosa,Choloepus didactylus,Southern two-toed sloth,6250,1279,1,1,36.8,captivity,medium,acceptable
+Pilosa,Choloepus hoffmanni,Hoffmann's two-toed sloth,6250,730,1,0.7,41,captivity,medium,acceptable
+Pilosa,Myrmecophaga tridactyla,Giant anteater,28500,1186,1,1.2,31,captivity,medium,acceptable
+Pilosa,Tamandua tetradactyla,Southern tamandua,4500,365,1,1.4,19,captivity,medium,acceptable
+Primates,Alouatta caraya,Black howler monkey,5462.5,1167,1,1,32.4,captivity,medium,acceptable
+Primates,Alouatta palliata,Mantled howler monkey,7000,1095,1,0.6,24,captivity,small,acceptable
+Primates,Alouatta seniculus,Red howler monkey,6543.2,1475,1,0.7,25,captivity,small,acceptable
+Primates,Aotus lemurinus,Lemurine night monkey,874,755,1,1,33.8,captivity,medium,acceptable
+Primates,Aotus trivirgatus,Northern night monkey,800,821,1,1.4,30.1,captivity,medium,acceptable
+Primates,Arctocebus calabarensis,Calabar angwantibo,257.5,279,1,1.5,13,captivity,small,acceptable
+Primates,Ateles belzebuth,White-bellied spider monkey,7535,1461,1,0.3,37,captivity,small,acceptable
+Primates,Ateles fusciceps,Brown-headed spider monkey,7000,1515,1,0.5,46,captivity,large,acceptable
+Primates,Ateles geoffroyi,Central American spider monkey,7267.5,1825,1,0.3,47.1,captivity,large,acceptable
+Primates,Ateles paniscus,Black spider monkey,7887.5,1516,1,0.5,46,captivity,medium,acceptable
+Primates,Brachyteles arachnoides,"Southern muriqui, or Woolly spider monkey, or Muriqui",11170,2738,1,0.3,40,wild,medium,acceptable
+Primates,Cacajao calvus,"Bald uacari, or Red uakari",3165,1204,1,0.5,35.8,captivity,small,acceptable
+Primates,Callimico goeldii,Goeldi's monkey,555,365,1,1.2,22.2,captivity,large,high
+Primates,Callithrix jacchus,White-tufted-ear marmoset,255.2,477,2,2,22.8,captivity,large,high
+Primates,Cebus albifrons,White-fronted capuchin,2467.5,1310,1,0.7,40.4,captivity,medium,acceptable
+Primates,Cebus capucinus,White-faced capuchin,2655,1505,1,0.5,54,captivity,medium,acceptable
+Primates,Cebus olivaceus,Weeping capuchin,2552.5,2190,1,0.5,47,captivity,medium,acceptable
+Primates,Cephalopachus bancanus,Western tarsier,122.5,920,1,1.5,16.3,captivity,small,acceptable
+Primates,Cercocebus torquatus,Red-capped mangabey,9492.5,973,1,0.9,46,captivity,medium,acceptable
+Primates,Cercopithecus ascanius,Black-cheeked white-nosed monkey,3705,1642,1,0.7,31.2,captivity,medium,acceptable
+Primates,Cercopithecus cephus,Moustached monkey,3585,1460,1,0.4,36,captivity,small,acceptable
+Primates,Cercopithecus diana,Diana monkey,4550,1962,1,1,35.1,captivity,medium,acceptable
+Primates,Cercopithecus mitis,Blue monkey,9000,1673,1,0.5,37.8,captivity,medium,acceptable
+Primates,Cercopithecus neglectus,De Brazza's monkey,5945,1611,1,1,30.8,captivity,medium,acceptable
+Primates,Cercopithecus nictitans,White-nosed guenon,5465,1460,1,0.5,31,captivity,small,acceptable
+Primates,Cercopithecus pogonias,Crowned guenon,3580,1460,1,0.5,27,captivity,small,acceptable
+Primates,Cheirogaleus medius,Fat-tailed dwarf lemur,380,365,2.2,1,29,captivity,medium,acceptable
+Primates,Chlorocebus aethiops,"Grivet, or Vervet",5620,1034,1,1,32,captivity,medium,acceptable
+Primates,Colobus guereza,Guereza,9950,1461,1,1,35,captivity,large,high
+Primates,Colobus polykomos,King colobus,9525,1642,1,0.6,33.9,captivity,small,acceptable
+Primates,Daubentonia madagascariensis,Aye-aye,2277.5,882,1,1,32.3,captivity,small,acceptable
+Primates,Erythrocebus patas,Patas monkey,7750,956,1,1,30,captivity,medium,acceptable
+Primates,Eulemur coronatus,Crowned lemur,1645,608,1.24,1,27,captivity,medium,acceptable
+Primates,Eulemur fulvus,Brown lemur,2485,509,1.1,2,35.5,captivity,medium,acceptable
+Primates,Eulemur macaco,Black lemur,2467,540,1.4,1,37.5,captivity,medium,acceptable
+Primates,Eulemur mongoz,Mongoose lemur,1555,650,1,1,36.2,captivity,medium,acceptable
+Primates,Galago moholi,South African galago,169.2,146,1.4,2,16.6,captivity,medium,acceptable
+Primates,Galago senegalensis,Senegal galago,192.2,240,1.5,2,17.1,captivity,medium,acceptable
+Primates,Galagoides demidoff,Demidoff's galago,60,256,1.1,1,13.4,captivity,small,acceptable
+Primates,Gorilla gorilla,Gorilla,139842,2829,1,0.3,60.1,captivity,large,acceptable
+Primates,Hapalemur griseus,"Gray bamboo lemur, or Bamboo lemur",1012.5,880,1.1,1.1,23.3,captivity,small,acceptable
+Primates,Homo sapiens,Human,62035,4745,1,0.3,122.5,captivity,huge,high
+Primates,Hoolock hoolock,"Western hoolock gibbon, or Hoolock gibbon",6875,2556,1,0.3,41,captivity,small,acceptable
+Primates,Hylobates agilis,Agile gibbon,5925,2849,1,0.3,49,captivity,medium,acceptable
+Primates,Hylobates lar,White-handed gibbon,6810,2555,1,0.5,56,captivity,large,high
+Primates,Hylobates moloch,Silvery gibbon,6207.5,2849,1,0.4,45,captivity,medium,acceptable
+Primates,Lagothrix lagothricha,Humboldt's woolly monkey,7650,2555,1,0.5,32,captivity,medium,acceptable
+Primates,Lemur catta,Ring-tailed lemur,2555,595,1.1,0.9,37.3,captivity,large,high
+Primates,Leontocebus fuscicollis,Saddlebacked tamarin,456.5,546,1.8,1,24.9,captivity,medium,acceptable
+Primates,Leontocebus nigricollis,Black-mantled tamarin,519.2,850,1.8,2.9,20.2,captivity,tiny,acceptable
+Primates,Leontopithecus rosalia,Golden lion tamarin,654.5,547,2,1.8,31.6,captivity,large,high
+Primates,Lophocebus albigena,Gray-cheeked mangabey,9317.5,1460,1,0.4,36,captivity,small,acceptable
+Primates,Loris tardigradus,"Red slender loris, or Slender loris",238.2,380,1.3,1.5,21.6,captivity,small,acceptable
+Primates,Macaca arctoides,Stump-tailed macaque,9275,1186,1,0.6,29.2,captivity,medium,acceptable
+Primates,Macaca fascicularis,Long-tailed macaque,6362.5,1238,1,0.9,39,captivity,large,acceptable
+Primates,Macaca fuscata,Japanese macaque,8882.5,1483,1.5,0.5,38.5,captivity,large,high
+Primates,Macaca maura,Moor macaque,5575,1825,1,0.6,33,captivity,small,acceptable
+Primates,Macaca mulatta,Rhesus monkey,8235,1231,1,1,40,captivity,large,high
+Primates,Macaca nemestrina,"Southern pig-tailed macaque, or Pigtail macaque",7912.5,1125,1,0.8,37.6,captivity,large,acceptable
+Primates,Macaca nigra,Celebes crested macaque,7965,1490,1,0.7,34,captivity,medium,acceptable
+Primates,Macaca radiata,Bonnet macaque,6755,1295,1,1,30,captivity,medium,acceptable
+Primates,Macaca silenus,Liontail macaque,7875,1429,1,0.7,40,captivity,large,high
+Primates,Macaca sinica,Toque macaque,4370,1460,1,0.7,29.3,captivity,small,acceptable
+Primates,Macaca sylvanus,Barbary macaque,10875,1399,1.5,1,30,captivity,large,high
+Primates,Macaca thibetana,Tibetan macaque,10300,1454,1,0.5,27,captivity,tiny,acceptable
+Primates,Mandrillus leucophaeus,Drill,18250,1277,1,0.8,39,captivity,medium,acceptable
+Primates,Mandrillus sphinx,Mandrill,23000,1186,1,0.8,40,captivity,large,high
+Primates,Mico argentatus,Silvery marmoset,343.2,304,2,3.2,16.5,captivity,medium,acceptable
+Primates,Microcebus murinus,Gray mouse lemur,64.8,243,2,1,18.2,captivity,medium,acceptable
+Primates,Miopithecus talapoin,"Southern talapoin monkey, or Talapoin",1384.5,1395,1,1,27.7,captivity,medium,acceptable
+Primates,Mirza coquereli,Giant mouse lemur,311.2,312,1.8,1,17.4,captivity,small,acceptable
+Primates,Nasalis larvatus,Proboscis monkey,14617.5,1460,1.25,0.7,25.1,captivity,small,acceptable
+Primates,Nycticebus coucang,Slow loris,890.5,578,1,1,25.8,captivity,medium,acceptable
+Primates,Otolemur crassicaudatus,"Brown greater galago, or Greater galago",1094.5,495,1.5,1,22.7,captivity,medium,acceptable
+Primates,Otolemur garnettii,Small-eared galago,1300,600,1,1.4,20,captivity,medium,acceptable
+Primates,Pan paniscus,"Pygmy chimpanzee, or Bonobo",39925,3194,1,0.2,55,captivity,tiny,acceptable
+Primates,Pan troglodytes,Chimpanzee,44983.5,3376,1,0.2,68,captivity,large,acceptable
+Primates,Papio hamadryas,Hamadryas baboon,18000,1514,1,0.8,37.5,captivity,large,high
+Primates,Perodicticus potto,Potto,919.9,547,1,1,32.4,captivity,small,acceptable
+Primates,Pithecia pithecia,Guianan saki,1480,775,1,1,36,captivity,large,high
+Primates,Plecturocebus cupreus,Coppery titi,1120,1096,1,0.9,26.4,captivity,medium,acceptable
+Primates,Plecturocebus moloch,Dusky titi,804,912,1,1,26.2,captivity,tiny,acceptable
+Primates,Pongo pygmaeus,Orangutan,64475,2555,1,0.2,59,captivity,large,acceptable
+Primates,Propithecus verreauxi,Verreaux's sifaka,5000,912,1,1,31,wild,medium,acceptable
+Primates,Pygathrix nemaeus,"Red-shanked douc langur, or Douc langur",9720,1460,1,1,26,captivity,medium,acceptable
+Primates,Saguinus midas,Midas tamarin,553.8,608,2,1.4,21,captivity,large,high
+Primates,Saguinus oedipus,Cotton-top tamarin,445.5,548,1.9,1,26.2,captivity,large,high
+Primates,Saimiri sciureus,South American squirrel monkey,925,1003,1,1,30.2,captivity,large,high
+Primates,Sapajus apella,Brown capuchin,2642.5,1703,1.5,0.6,46,captivity,large,high
+Primates,Semnopithecus entellus,Hanuman langur,13516.5,1162,1,0.7,29,captivity,medium,acceptable
+Primates,Semnopithecus vetulus,Purple-faced leaf monkey,7081.8,1278,1,0.4,26.1,captivity,small,acceptable
+Primates,Symphalangus syndactylus,Siamang,10900,2190,1,0.4,43,captivity,small,acceptable
+Primates,Theropithecus gelada,Gelada baboon,16200,1391,1,0.5,36,captivity,medium,acceptable
+Primates,Trachypithecus obscurus,Dusky leaf monkey,7080,1461,1,0.5,33.9,captivity,medium,acceptable
+Primates,Trachypithecus phayrei,Phayre's leaf monkey,8400,1461,1,0.8,28.3,captivity,tiny,acceptable
+Primates,Varecia variegata,"Black-and-white ruffed lemur, or Ruffed lemur",3482.3,605,1.9,1,40,captivity,large,high
+Proboscidea,Elephas maximus,Asiatic elephant,3178000,3287,1,0.2,79.6,captivity,large,acceptable
+Proboscidea,Loxodonta africana,African bush elephant,4800000,4018,1,0.2,65,captivity,large,acceptable
+Rodentia,Acomys cahirinus,Spiny mouse,45.2,58,3,3.5,5.9,captivity,large,high
+Rodentia,Allactaga elater,Small five-toed jerboa,58.7,142,4.5,2,5.2,captivity,small,acceptable
+Rodentia,Ammospermophilus harrisii,Harris's antelope squirrel,126,319,6.8,1,10.6,captivity,medium,acceptable
+Rodentia,Ammospermophilus leucurus,White-tailed antelope squirrel,105,365,8,1.3,11.2,captivity,small,acceptable
+Rodentia,Apodemus flavicollis,Yellow-necked mouse,29.4,52,5.5,2.8,4.5,captivity,small,acceptable
+Rodentia,Apodemus sylvaticus,Long-tailed field mouse,23.4,71,5.2,3.8,6.3,captivity,medium,acceptable
+Rodentia,Arvicanthis niloticus,Nile kusu,110,45,5,3.5,6.7,captivity,medium,acceptable
+Rodentia,Arvicola amphibius,European water vole,120,51,5.1,3.2,2.5,captivity,tiny,acceptable
+Rodentia,Baiomys taylori,Northern pygmy mouse,8,44,3,10,3.3,captivity,small,acceptable
+Rodentia,Callospermophilus lateralis,Golden-mantled ground squirrel,157.6,637,5.12,0.94,10.4,captivity,small,acceptable
+Rodentia,Castor canadensis,American beaver,20250,639,3.5,1,23.4,captivity,small,acceptable
+Rodentia,Cavia aperea,Brazilian guinea pig,341,74,2.5,5,6,captivity,large,high
+Rodentia,Cavia porcellus,Guinea pig,728,66,3.8,5,12,captivity,large,high
+Rodentia,Cavia tschudii,Montane guinea pig,637.5,62,1.9,5,6.3,captivity,small,acceptable
+Rodentia,Chaetodipus fallax,San Diego pocket mouse,18.7,166,3,1,8.3,captivity,small,acceptable
+Rodentia,Chaetodipus formosus,Long-tailed pocket mouse,19,365,5,1,7.1,captivity,small,acceptable
+Rodentia,Chinchilla lanigera,Long-tailed chinchilla,642.5,240,2,2,17.2,captivity,large,acceptable
+Rodentia,Cricetomys gambianus,Gambian rat,1500,158,3.5,3.75,8.4,captivity,small,acceptable
+Rodentia,Cricetus cricetus,Black-bellied hamster,506.7,43,7,2,3.6,captivity,small,acceptable
+Rodentia,Cryptomys damarensis,Damaraland mole-rat,180,511,2.5,1,15.5,captivity,medium,acceptable
+Rodentia,Ctenodactylus gundi,Gundi,288.8,319,1.9,1,5.8,captivity,small,acceptable
+Rodentia,Cuniculus paca,Lowland paca,9000,365,1,1.5,16.3,captivity,small,acceptable
+Rodentia,Cuniculus taczanowskii,Mountain paca,8999.9,342,1,2,18.9,captivity,small,acceptable
+Rodentia,Cynomys ludovicianus,Black-tailed prairie dog,1125,730,4,1,15,captivity,large,acceptable
+Rodentia,Dicrostonyx groenlandicus,Collared lemming,66,40,3.4,8.5,3.3,unknown,medium,acceptable
+Rodentia,Dipodomys deserti,Desert kangaroo rat,116,51,3,3,8.6,captivity,small,acceptable
+Rodentia,Dipodomys heermanni,Heermann's kangaroo rat,65,53,3.1,2,8.3,captivity,small,acceptable
+Rodentia,Dipodomys merriami,Merriam's kangaroo rat,42,102,2.3,1.6,9.7,captivity,medium,acceptable
+Rodentia,Dipodomys ordii,Ord's kangaroo rat,57,61,3,2,9.9,captivity,small,acceptable
+Rodentia,Dipodomys spectabilis,Banner-tailed kangaroo rat,145,310,2,2,12.7,captivity,tiny,acceptable
+Rodentia,Dolichotis patagonum,Patagonian mara,12500,158,2,3.5,14.4,captivity,large,high
+Rodentia,Eliomys quercinus,Garden dormouse,82.5,365,5,1.2,5.5,captivity,small,acceptable
+Rodentia,Ellobius talpinus,Northern mole vole,40,94,3.7,4,6.4,captivity,large,acceptable
+Rodentia,Erethizon dorsatus,North American porcupine,8600,1095,1,1,23.4,captivity,medium,acceptable
+Rodentia,Galea musteloides,Common yellow-toothed cavy,337.9,66,2.63,7,3.5,captivity,small,acceptable
+Rodentia,Galea spixii,Spix's yellow-toothed cavy,450,70,2.5,6.5,4.6,captivity,small,acceptable
+Rodentia,Geocapromys brownii,Brown's hutia,1500,365,2,2,13.5,captivity,small,acceptable
+Rodentia,Geomys bursarius,Plains pocket gopher,176.7,91,4,1,12,captivity,small,acceptable
+Rodentia,Gerbilliscus afra,Cape gerbil,74.8,152,3.9,6.5,5.7,captivity,small,acceptable
+Rodentia,Gerbilliscus validus,Southern savanna gerbil,113,99,4.3,2,5,captivity,small,acceptable
+Rodentia,Gerbillus pyramidum,Greater Egyptian gerbil,37,74,3.3,5,8.2,captivity,small,acceptable
+Rodentia,Glaucomys sabrinus,Northern flying squirrel,149,210,3,1,14.2,captivity,small,acceptable
+Rodentia,Glaucomys volans,Southern flying squirrel,65.4,210,4,1.3,19,captivity,medium,acceptable
+Rodentia,Glirulus japonicus,Japanese dormouse,27,145,4,1.5,7,captivity,tiny,acceptable
+Rodentia,Glis glis,Fat dormouse,125,322,4,1.2,8.7,captivity,small,acceptable
+Rodentia,Heterocephalus glaber,Naked mole-rat,35,228,7,3.5,31,captivity,large,high
+Rodentia,Hydrochoerus hydrochaeris,Capybara,55000,456,4.8,1.25,15.1,captivity,large,high
+Rodentia,Hydromys chrysogaster,Golden-bellied water rat,850,163,3.8,2.1,7.3,captivity,medium,acceptable
+Rodentia,Hystrix africaeaustralis,Cape porcupine,24000,375,2.1,1.7,23.1,captivity,medium,acceptable
+Rodentia,Ictidomys tridecemlineatus,Thirteen-lined ground squirrel,172.7,354,7,1.2,7.9,captivity,small,acceptable
+Rodentia,Jaculus jaculus,Lesser Egyptian jerboa,55,327,3,1.5,7.3,captivity,medium,acceptable
+Rodentia,Kerodon rupestris,Rock cavy,950,151,1.5,5,12.9,captivity,medium,acceptable
+Rodentia,Lagostomus maximus,Plains viscacha,6000,258,2,1.8,10.8,captivity,medium,acceptable
+Rodentia,Lagurus lagurus,Steppe lemming,20.3,38,4.5,5,3.8,captivity,medium,acceptable
+Rodentia,Lasiopodomys brandtii,Brandt's vole,40,61,6,2.7,4.1,captivity,small,acceptable
+Rodentia,Lemmus lemmus,Norway lemming,70,24,7,2.5,3.3,captivity,small,acceptable
+Rodentia,Lemniscomys striatus,Typical striped grass mouse,42.3,168,4.54,2,4.8,captivity,medium,acceptable
+Rodentia,Marmota flaviventris,Yellow-bellied marmot,3500,730,4,0.9,21.2,captivity,tiny,acceptable
+Rodentia,Marmota marmota,Alpine marmot,3500,730,4,1,17.4,captivity,medium,acceptable
+Rodentia,Marmota monax,Woodchuck,4000,548,4.5,1,14,captivity,medium,acceptable
+Rodentia,Marmota vancouverensis,Vancouver marmot,4750,1186,3.3,0.5,12.1,captivity,medium,acceptable
+Rodentia,Meriones crassus,Sundevall's jird,35,61,4,2,5.6,captivity,small,acceptable
+Rodentia,Meriones unguiculatus,Mongolian jird,53.2,43,5,4,6.3,captivity,medium,acceptable
+Rodentia,Mesembriomys gouldii,Black-footed tree rat,900,71,2,4,7.8,captivity,small,acceptable
+Rodentia,Mesocricetus auratus,Golden hamster,105,48,9,3,3.9,captivity,medium,acceptable
+Rodentia,Mesocricetus brandti,Brandt's hamster,174,41,8,3,4.4,unknown,medium,acceptable
+Rodentia,Micromys minutus,Old World harvest mouse,6,40,5.2,2.6,3.8,captivity,large,acceptable
+Rodentia,Microtus agrestis,Field vole,46,36,4.4,3.6,4.8,captivity,small,acceptable
+Rodentia,Microtus arvalis,Common vole,27.5,38,5.1,5.5,4.8,captivity,small,acceptable
+Rodentia,Microtus guentheri,Guenther's vole,51.6,60,6,3.3,3.9,captivity,small,acceptable
+Rodentia,Microtus ochrogaster,Prairie vole,40,47,3.8,4,5.3,captivity,small,acceptable
+Rodentia,Microtus pinetorum,Woodland vole,25.5,98,3,2.7,3.8,captivity,small,acceptable
+Rodentia,Mus minutoides,"Southern African pygmy mouse, or Pygmy mouse",7.2,60,4.3,4,4.3,captivity,medium,acceptable
+Rodentia,Mus musculus,House mouse,20.5,42,7,5.4,4,captivity,large,high
+Rodentia,Mus spicilegus,Mound-building mouse,19.9,65,6.7,4.5,3.5,captivity,medium,acceptable
+Rodentia,Muscardinus avellanarius,Hazel dormouse,27.3,335,4,1.5,5.3,captivity,tiny,acceptable
+Rodentia,Myocastor coypus,Nutria,7850,152,6,2.3,19,captivity,large,acceptable
+Rodentia,Myodes glareolus,Bank vole,20.8,47,4.3,3.2,4.9,captivity,small,acceptable
+Rodentia,Neotoma albigula,White-throated woodrat,209,84,2,2,9.5,captivity,small,acceptable
+Rodentia,Neotoma floridana,Eastern woodrat,291,95,3.5,2.5,8.6,captivity,medium,acceptable
+Rodentia,Neotoma lepida,Desert woodrat,236,76,3,3,10.5,captivity,small,acceptable
+Rodentia,Octodon degus,Degu,235,182,6,1.8,14,captivity,large,acceptable
+Rodentia,Onychomys leucogaster,Northern grasshopper mouse,32.5,100,4,2.5,5.6,captivity,tiny,acceptable
+Rodentia,Onychomys torridus,Southern grasshopper mouse,22,41,3.7,2.7,4.6,captivity,small,acceptable
+Rodentia,Otospermophilus variegatus,Rock squirrel,663,421,4.3,1.5,9.8,captivity,small,acceptable
+Rodentia,Pedetes capensis,"South African springhare, or Springhare",3500,1034,1,3.6,20,captivity,small,acceptable
+Rodentia,Perognathus longimembris,Little pocket mouse,8,151,5,1.25,8.3,captivity,small,acceptable
+Rodentia,Perognathus parvus,Great Basin pocket mouse,20.1,100,4.8,1.6,5.8,captivity,small,acceptable
+Rodentia,Peromyscus californicus,California mouse,42,46,2,4.6,5.5,captivity,small,acceptable
+Rodentia,Peromyscus crinitus,Canyon mouse,16.5,70,3,2.05,7.7,captivity,small,acceptable
+Rodentia,Peromyscus eremicus,Cactus mouse,25,129,2.6,3.5,7.4,captivity,medium,acceptable
+Rodentia,Peromyscus leucopus,White-footed mouse,23,73,4.5,3.7,7.9,captivity,small,acceptable
+Rodentia,Peromyscus maniculatus,Deer mouse,20.5,49,5,3,8.3,captivity,medium,acceptable
+Rodentia,Peromyscus polionotus,Oldfield mouse,14,28,3.8,3,5.5,captivity,medium,acceptable
+Rodentia,Peromyscus truei,Pinyon mouse,25,50,3.4,5,5.4,captivity,small,acceptable
+Rodentia,Phodopus sungorus,Dzhungarian hamster,23.4,120,5.5,3.5,3.9,captivity,medium,acceptable
+Rodentia,Poliocitellus franklinii,Franklin's ground squirrel,459,327,7.5,1,7.2,captivity,small,acceptable
+Rodentia,Praomys tullbergi,"Tullberg's praomys, or Tullberg's rock rat",30,82,3.5,4,5.2,captivity,small,acceptable
+Rodentia,Proechimys semispinosus,"Tome's spiny rat, or Spiny rat",500,146,2.4,4.68,5.8,captivity,small,acceptable
+Rodentia,Pseudomys shortridgei,Heath mouse,64,335,3,1,6,captivity,small,acceptable
+Rodentia,Rattus fuscipes,Bush rat,130,107,5,3.3,5.3,captivity,small,acceptable
+Rodentia,Rattus lutreolus,Australian swamp rat,115,79,5,2.53,4.4,captivity,small,acceptable
+Rodentia,Rattus norvegicus,Norway rat,300,90,9.9,3.7,3.8,captivity,large,acceptable
+Rodentia,Rattus rattus,Rat,200,90,7.3,4.3,4.2,captivity,large,acceptable
+Rodentia,Ratufa bicolor,Black giant squirrel,2000,1078,1.4,2,19,captivity,tiny,acceptable
+Rodentia,Rhabdomys pumilio,Four-striped grass mouse,51,42,6,4,4.5,captivity,medium,acceptable
+Rodentia,Rhombomys opimus,Great gerbil,285,105,5,2.5,4.5,captivity,small,acceptable
+Rodentia,Sciurus carolinensis,Eastern gray squirrel,533,343,4,2,23.6,captivity,small,acceptable
+Rodentia,Sciurus niger,Eastern fox squirrel,800,353,3,1,16,captivity,tiny,acceptable
+Rodentia,Sciurus vulgaris,Eurasian red squirrel,600,296,5,2,14.8,captivity,medium,acceptable
+Rodentia,Sigmodon hispidus,Hispid cotton rat,185,40,5,6.7,5.2,captivity,medium,acceptable
+Rodentia,Spermophilus citellus,European ground squirrel,217,314,6,1.3,6.7,captivity,medium,acceptable
+Rodentia,Tamias minimus,Least chipmunk,44.1,365,4.9,1,10,captivity,small,acceptable
+Rodentia,Tamias sibiricus,Siberian chipmunk,85,350,4.8,1.1,9.6,captivity,medium,acceptable
+Rodentia,Tamias striatus,Eastern chipmunk,96,187,5,1.5,9.5,captivity,small,acceptable
+Rodentia,Tamias townsendii,Townsend's chipmunk,75,353,4.5,1,9.3,captivity,small,acceptable
+Rodentia,Tamiasciurus hudsonicus,Red squirrel,200,342,4.2,1.7,9.8,captivity,tiny,acceptable
+Rodentia,Tatera indica,Indian gerbil,146.7,77,5.4,4.2,7,captivity,small,acceptable
+Rodentia,Thomomys bottae,Botta's pocket gopher,115.5,319,5.5,1,6.1,captivity,small,acceptable
+Rodentia,Thrichomys apereoides,"Common punare, or Brazilian spiny rat",373.5,178,3.1,2.5,7,captivity,small,acceptable
+Rodentia,Thryonomys swinderianus,Greater cane rat,6600,365,4,2.3,5.4,captivity,tiny,acceptable
+Rodentia,Tylomys nudicaudus,Peters's climbing rat,280,82,2.4,6,5.4,captivity,small,acceptable
+Rodentia,Xerospermophilus tereticaudus,Round-tailed ground squirrel,163.3,325,5.4,1,8.9,captivity,tiny,acceptable
+Rodentia,Xerus inauris,South African ground squirrel,588,365,2.2,1,11.5,captivity,small,acceptable
+Rodentia,Zapus hudsonius,Meadow jumping mouse,18,61,5.5,2.1,5.6,captivity,small,acceptable
+Scandentia,Tupaia belangeri,Northern tree shrew,200,122,2,7.5,11.1,captivity,medium,acceptable
+Scandentia,Tupaia glis,Common tree shrew,200,90,2,2.5,12.4,captivity,medium,acceptable
+Sirenia,Dugong dugon,Dugong,360000,3470,1,0.2,73,captivity,small,acceptable
+Sirenia,Trichechus inunguis,Amazonian manatee,480000,1096,1,0.5,40,captivity,small,acceptable
+Sirenia,Trichechus manatus,West Indian manatee,322000,1278,1,0.4,69,captivity,medium,acceptable
+Soricomorpha,Blarina brevicauda,Northern short-tailed shrew,21.6,46,6,3,2.2,captivity,small,acceptable
+Soricomorpha,Blarina hylophaga,Elliot's short-tailed shrew,14.5,84,6.5,1.5,2.8,captivity,small,acceptable
+Soricomorpha,Crocidura russula,White-toothed shrew,11.6,75,4,3.5,4,captivity,tiny,acceptable
+Soricomorpha,Crocidura suaveolens,Lesser shrew,7.7,175,4,3.5,2.8,captivity,small,acceptable
+Soricomorpha,Cryptotis parva,Least shrew,4.5,40,4.5,2.5,3.5,captivity,medium,acceptable
+Soricomorpha,Neomys fodiens,Eurasian water shrew,15,106,5,1.8,3.1,captivity,small,acceptable
+Soricomorpha,Scalopus aquaticus,Eastern mole,90,335,3,1,6.2,wild,medium,acceptable
+Soricomorpha,Solenodon paradoxus,Hispaniolan solenodon,1000,828,2,2,12.1,captivity,small,acceptable
+Soricomorpha,Sorex araneus,Eurasian shrew,9,198,6,1.9,3.2,captivity,small,acceptable
+Soricomorpha,Suncus murinus,Asian house shrew,45.9,36,3,9.8,3.2,captivity,small,acceptable
+Tubulidentata,Orycteropus afer,Aardvark,60000,730,1,1,29.8,captivity,medium,acceptable
