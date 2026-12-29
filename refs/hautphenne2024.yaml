@@ -1,0 +1,11 @@
+key: hautphenne2024
+type: article
+authors: [Sophie Hautphenne, Brendan Patch]
+title: 'Birth-and-death processes in Python: the BirDePy package'
+journal: Journal of Statistical Software
+volume: 111
+number: 5
+year: 2024
+doi: 10.18637/jss.v111.i05
+open: true
+note: 'Counts of female black robins on Rangatira from 1989 to 2015 and the fitted birth and death rates. Read as arXiv 2110.05067.'

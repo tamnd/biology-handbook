@@ -1,0 +1,14 @@
+{
+  "box_km": 1.25,
+  "d": 25,
+  "front_km_at_the_end": 464.4165,
+  "limit_of_the_speed": 10,
+  "made_up_numbers": true,
+  "r": 1,
+  "share_of_the_limit_at_the_end": 0.9853,
+  "simulated": true,
+  "speed_after_one_fifth_of_the_time": 9.0366,
+  "speed_at_the_end": 9.853,
+  "speed_by_the_slow_approach_at_the_end": 9.8485,
+  "years": 50
+}

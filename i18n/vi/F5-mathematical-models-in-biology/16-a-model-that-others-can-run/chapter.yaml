@@ -1,0 +1,11 @@
+title: Mô hình mà người khác chạy được
+source: content/F5-mathematical-models-in-biology/16-a-model-that-others-can-run/chapter.yaml
+source_hash: "d62dc0b8"
+translator: agent:f5-ch16
+reviewed_by: ""
+budget: 28
+concepts: [check-value, model-archive, open-licence]
+figures: [f5-16-opening-plate, f5-16-chapter-map, f5-16-plants-to-scale, f5-16-rebuild-strip, f5-16-log-or-ln, f5-16-step-size, f5-16-sheet-to-file, f5-16-one-curve-two-stories, f5-16-summary]
+sims: []
+data: [sunflower-1919]
+sources: [bergmann2014, bhandari2019, biomodels20, choosealicense, cole1955, creativecommons, feller1940, fitzhugh1959, hodgkin1952, hucka2003, keating2020, kolata2007, malik2020, moore2010, morin2012, ottoday2007, reed1919, sandve2013, tiwari2021]

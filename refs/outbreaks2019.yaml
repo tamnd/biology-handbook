@@ -1,0 +1,9 @@
+key: outbreaks2019
+type: software
+authors: [Thibaut Jombart, Simon Frost, Pierre Nouvellet, Finlay Campbell, Bertrand Sudre]
+title: 'outbreaks: a collection of disease outbreak data'
+publisher: 'R package, version 1.9.0'
+url: https://github.com/reconverse/outbreaks
+accessed: 2026-12-29
+open: true
+note: 'Table influenza_england_1978_school with the boys in bed and in convalescence on 14 days. The help page says that the numbers came from a graph, and that 512 of 763 boys became ill.'

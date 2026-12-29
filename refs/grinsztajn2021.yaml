@@ -1,0 +1,12 @@
+key: grinsztajn2021
+type: article
+authors: [Léo Grinsztajn, Elizaveta Semenova, Charles C. Margossian, Julien Riou]
+title: 'Bayesian workflow for disease transmission modeling in Stan'
+journal: 'Statistics in Medicine'
+volume: 40
+number: 27
+year: 2021
+pages: '6209-6234'
+doi: 10.1002/sim.9164
+open: true
+note: 'Read as the preprint arXiv:2006.02985. A fit of the three boxes to the boys in bed gives a basic reproduction number of 3.2, with 2.7 to 3.9 as the 95 percent interval.'

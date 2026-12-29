@@ -1,0 +1,30 @@
+code: F5
+title: Mathematical Models in Biology
+slug: mathematical-models-in-biology
+description: >-
+  In 1927 two people wrote three short equations and showed that an epidemic can end before everybody has been infected. No microscope could show this. A model is an argument in which every assumption is visible, so you can test it, break it and learn from the break. This volume teaches the craft with living things: duckweed on a pond, yeast in a glass, hares and lynx, an outbreak in a school, the spike of a squid nerve. You tell the story, draw the boxes, write the equation, check the units, run it, fit it to data and say where it is wrong. Some models here fail, and each failure teaches something that a success would hide. At the end you build two models that disagree about one set of data, and you name the measurement that could decide between them.
+level: undergraduate
+year: 2
+budget: 420
+prerequisites: [F1]
+math3: [math3:N1]
+physics3: []
+lean_lib: F5
+status: draft
+chapters:
+  - 01-what-a-model-is-for
+  - 02-discrete-steps
+  - 03-rates-of-change
+  - 04-limits-to-growth
+  - 05-phase-lines-and-planes
+  - 06-binding-and-enzymes
+  - 07-switches
+  - 08-rhythms
+  - 09-two-species
+  - 10-epidemics
+  - 11-the-spike
+  - 12-small-numbers
+  - 13-space
+  - 14-fitting
+  - 15-criticism
+  - 16-a-model-that-others-can-run

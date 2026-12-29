@@ -1,0 +1,12 @@
+key: elowitz2002
+type: article
+authors: [Michael B. Elowitz, Arnold J. Levine, Eric D. Siggia, Peter S. Swain]
+title: 'Stochastic gene expression in a single cell'
+journal: Science
+volume: 297
+number: 5584
+year: 2002
+pages: '1183-1186'
+doi: 10.1126/science.1070919
+open: false
+note: 'Two copies of one promoter with two colours in one cell of Escherichia coli. Opened in full on 2026-12-28 from a course copy; Table 1 gives intrinsic, extrinsic and total noise for each strain.'

@@ -1,0 +1,34 @@
+code: F5
+title: Mô hình toán học trong sinh học
+slug: mathematical-models-in-biology
+source: content/F5-mathematical-models-in-biology/volume.yaml
+source_hash: "3ee37069"
+translator: agent:f5-setup
+reviewed_by: ""
+description: >-
+  Năm 1927, hai người viết ra ba phương trình ngắn và cho thấy một trận dịch có thể kết thúc trước khi mọi người đều bị lây. Không kính hiển vi nào cho thấy được điều này. Mô hình là một lập luận trong đó mọi giả định đều hiện rõ, nên bạn có thể kiểm tra nó, làm nó gãy và học được từ chỗ gãy. Tập sách này dạy nghề ấy bằng những thứ đang sống: bèo tấm trên mặt ao, nấm men trong cốc, thỏ rừng và linh miêu, một đợt cúm trong trường học, xung thần kinh của mực ống. Bạn kể câu chuyện, vẽ các ô, viết phương trình, kiểm tra đơn vị, chạy nó, khớp nó với dữ liệu và nói nó sai ở đâu. Vài mô hình trong sách thất bại, và mỗi thất bại dạy một điều mà thành công sẽ che mất. Ở cuối sách, bạn dựng hai mô hình bất đồng về cùng một bộ dữ liệu, và nêu ra phép đo có thể phân định giữa chúng.
+level: undergraduate
+year: 2
+budget: 420
+prerequisites: [F1]
+math3: [math3:N1]
+physics3: []
+lean_lib: F5
+status: draft
+chapters:
+  - 01-what-a-model-is-for
+  - 02-discrete-steps
+  - 03-rates-of-change
+  - 04-limits-to-growth
+  - 05-phase-lines-and-planes
+  - 06-binding-and-enzymes
+  - 07-switches
+  - 08-rhythms
+  - 09-two-species
+  - 10-epidemics
+  - 11-the-spike
+  - 12-small-numbers
+  - 13-space
+  - 14-fitting
+  - 15-criticism
+  - 16-a-model-that-others-can-run

@@ -1,0 +1,11 @@
+# F5, Chapter 6, fig:f5-06-phase-path. Đường đi trong mặt phẳng cơ chất và cặp.
+"substrate in µmol/L": "cơ chất, µmol/L"
+"pairs in µmol/L": "cặp, µmol/L"
+"start": "bắt đầu"
+"fast": "nhanh"
+"slow": "chậm"
+"full model": "mô hình đầy đủ"
+"flows balance": "dòng cân bằng"
+"(a)~little enzyme": "(a)~ít enzyme"
+"(b)~as much enzyme as substrate": "(b)~enzyme nhiều bằng cơ chất"
+"Pairs against substrate, 0 to 30. a: a dashed curve bends up to 0.1. The solid path goes straight up from the lower right to it and then lies on it down to zero. b: much enzyme, the dashed curve reaches 15. The solid path runs to the upper left, crosses it near substrate 17 and pairs 11, and stays above it.": "Các cặp theo cơ chất, từ 0 tới 30. a: một đường cong đứt nét uốn lên tới 0,1. Đường đi vẽ liền đi thẳng lên từ góc dưới bên phải tới đường ấy rồi nằm trên nó xuống tới không. b: nhiều enzyme, đường đứt nét lên tới 15. Đường đi vẽ liền chạy về phía trên bên trái, cắt nó ở gần cơ chất 17 và cặp 11, rồi nằm ở phía trên nó."

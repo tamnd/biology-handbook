@@ -1,0 +1,11 @@
+name_in_file,meaning,unit,value_in_file,value_in_chapter
+Cm,capacitance,uF/cm^2,1,1
+g_Na,greatest sodium conductance,mS/cm^2,120,120
+g_K,greatest potassium conductance,mS/cm^2,36,36
+g_L,leak conductance,mS/cm^2,0.3,0.3
+V_Na,sodium voltage,mV,-115,115
+V_K,potassium voltage,mV,12,-12
+V_L,leak voltage,mV,-10.613,10.613
+m,gate m at rest,1,0.052932,0.052932
+h,gate h at rest,1,0.59612,0.59612
+n,gate n at rest,1,0.31768,0.31768

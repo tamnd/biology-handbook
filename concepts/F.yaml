@@ -1493,28 +1493,320 @@
 - id: mathematical-model
   term:
     en: mathematical model
-  home: F5/01-what-a-model-is-for
+    vi: mô hình toán học
+  forms:
+    en: [mathematical models]
+  home: F5/01-what-a-model-is-for/01-a-wrong-map-that-works
   prerequisites: []
 - id: exponential-decay
   term:
     en: exponential decay
-  home: F5/03-rates
+  home: F5/03-rates-of-change/03-caffeine-fades-in-equal-shares
   prerequisites: [mathematical-model]
 - id: feedback-loop
   term:
     en: feedback loop
-  home: F5/07-switches
+    vi: vòng điều hoà ngược
+  home: F5/07-switches/02-a-feedback-loop-has-a-sign
   prerequisites: [mathematical-model]
 - id: model-fitting
   term:
     en: model fitting
-  home: F5/14-fitting
+    vi: khớp mô hình
+  home: F5/14-fitting/01-seven-tubes-of-sugar
   prerequisites: [mathematical-model]
 - id: model-criticism
   term:
     en: model criticism
-  home: F5/15-criticism
+  home: F5/15-criticism/01-rods-that-divide-in-a-channel
   prerequisites: [model-fitting]
+- id: model-assumption
+  term:
+    en: model assumption
+    vi: giả định của mô hình
+  forms:
+    en: [model assumptions]
+  home: F5/01-what-a-model-is-for/04-each-arrow-is-an-assumption
+  prerequisites: [mathematical-model]
+- id: state-variable
+  term:
+    en: state variable
+    vi: biến trạng thái
+  forms:
+    en: [state variables]
+  home: F5/01-what-a-model-is-for/02-boxes-and-arrows-for-a-ship
+  prerequisites: [mathematical-model]
+- id: model-parameter
+  term:
+    en: model parameter
+    vi: tham số của mô hình
+  forms:
+    en: [model parameters]
+  home: F5/01-what-a-model-is-for/03-four-days-by-hand
+  prerequisites: [state-variable]
+- id: difference-equation
+  term:
+    en: difference equation
+  forms:
+    en: [difference equations]
+  home: F5/02-discrete-steps/01-cranes-counted-each-winter
+  prerequisites: [state-variable]
+- id: fixed-point
+  term:
+    en: fixed point
+  forms:
+    en: [fixed points]
+  home: F5/02-discrete-steps/04-walking-on-a-cobweb
+  prerequisites: [difference-equation]
+- id: cobweb-diagram
+  term:
+    en: cobweb diagram
+  forms:
+    en: [cobweb diagrams]
+  home: F5/02-discrete-steps/04-walking-on-a-cobweb
+  prerequisites: [difference-equation]
+- id: deterministic-chaos
+  term:
+    en: deterministic chaos
+  home: F5/02-discrete-steps/06-two-year-cycles-and-chaos
+  prerequisites: [fixed-point]
+- id: rate-equation
+  term:
+    en: rate equation
+  forms:
+    en: [rate equations]
+  home: F5/03-rates-of-change/02-reading-an-equation-of-change
+  prerequisites: [state-variable]
+- id: dimensional-check
+  term:
+    en: dimensional check
+  forms:
+    en: [dimensional checks]
+  home: F5/03-rates-of-change/07-check-the-units-of-a-rate
+  prerequisites: [rate-equation]
+- id: logistic-equation
+  term:
+    en: logistic equation
+    vi: phương trình logistic
+  forms:
+    en: [logistic equations]
+  home: F5/04-limits-to-growth/01-when-the-dish-fills
+  prerequisites: [rate-equation]
+- id: phase-line
+  term:
+    en: phase line
+  forms:
+    en: [phase lines]
+  home: F5/05-phase-lines-and-planes/01-a-phase-line-for-a-pond
+  prerequisites: [rate-equation, fixed-point]
+- id: allee-effect
+  term:
+    en: Allee effect
+  forms:
+    en: [Allee effects]
+  home: F5/05-phase-lines-and-planes/03-a-critical-size-for-yeast-and-moths
+  prerequisites: [phase-line]
+- id: phase-plane
+  term:
+    en: phase plane
+  forms:
+    en: [phase planes]
+  home: F5/05-phase-lines-and-planes/04-two-numbers-make-a-phase-plane
+  prerequisites: [phase-line]
+- id: nullcline
+  term:
+    en: nullcline
+  forms:
+    en: [nullclines]
+  home: F5/05-phase-lines-and-planes/05-nullclines-step-by-step
+  prerequisites: [phase-plane]
+- id: separatrix
+  term:
+    en: separatrix
+  forms:
+    en: [separatrices]
+  home: F5/05-phase-lines-and-planes/05-nullclines-step-by-step
+  prerequisites: [phase-plane, nullcline]
+- id: quasi-steady-state
+  term:
+    en: quasi-steady state
+  forms:
+    en: [quasi-steady states]
+  home: F5/06-binding-and-enzymes/03-a-fast-and-a-slow-clock
+  prerequisites: [rate-equation]
+- id: hill-function
+  term:
+    en: Hill function
+  forms:
+    en: [Hill functions]
+  home: F5/06-binding-and-enzymes/07-the-hill-curve
+  prerequisites: [quasi-steady-state]
+- id: bistability
+  term:
+    en: bistability
+    vi: tính lưỡng ổn
+  home: F5/07-switches/03-two-stable-states-of-a-switch
+  prerequisites: [fixed-point]
+- id: hysteresis
+  term:
+    en: hysteresis
+    vi: hiện tượng trễ
+  home: F5/07-switches/04-the-way-up-is-not-the-way-down
+  prerequisites: [bistability]
+- id: time-delay
+  term:
+    en: time delay
+  forms:
+    en: [time delays]
+  home: F5/08-rhythms/01-a-shower-that-answers-late
+  prerequisites: [feedback-loop]
+- id: limit-cycle
+  term:
+    en: limit cycle
+  forms:
+    en: [limit cycles]
+  home: F5/08-rhythms/04-a-loop-that-draws-itself
+  prerequisites: [phase-plane]
+- id: conserved-quantity
+  term:
+    en: conserved quantity
+    vi: đại lượng bảo toàn
+  forms:
+    en: [conserved quantities]
+  home: F5/09-two-species/03-a-quantity-that-hunter-and-prey-keep
+  prerequisites: [phase-plane]
+- id: sir-model
+  term:
+    en: SIR model
+    vi: mô hình SIR
+  forms:
+    en: [SIR models]
+  home: F5/10-epidemics/01-three-boxes-of-people
+  prerequisites: [rate-equation]
+- id: epidemic-threshold
+  term:
+    en: epidemic threshold
+    vi: ngưỡng bùng phát dịch
+  forms:
+    en: [epidemic thresholds]
+  home: F5/10-epidemics/02-when-an-outbreak-can-grow
+  prerequisites: [sir-model]
+- id: final-size
+  term:
+    en: final size
+    vi: quy mô cuối cùng
+  forms:
+    en: [final sizes]
+  home: F5/10-epidemics/04-the-final-size-of-an-outbreak
+  prerequisites: [sir-model]
+- id: membrane-conductance
+  term:
+    en: membrane conductance
+  forms:
+    en: [membrane conductances]
+  home: F5/11-the-spike/02-the-membrane-as-a-circuit
+  prerequisites: [rate-equation]
+- id: gating-variable
+  term:
+    en: gating variable
+  forms:
+    en: [gating variables]
+  home: F5/11-the-spike/04-the-gates-of-the-spike
+  prerequisites: [membrane-conductance]
+- id: demographic-stochasticity
+  term:
+    en: demographic stochasticity
+  home: F5/12-small-numbers/02-chance-steps-of-a-count
+  prerequisites: [rate-equation]
+- id: gillespie-algorithm
+  term:
+    en: Gillespie algorithm
+  forms:
+    en: [Gillespie algorithms]
+  home: F5/12-small-numbers/04-the-method-of-gillespie
+  prerequisites: [demographic-stochasticity]
+- id: reaction-diffusion
+  term:
+    en: reaction-diffusion equation
+    vi: phương trình phản ứng khuếch tán
+  forms:
+    en: [reaction-diffusion equations]
+  home: F5/13-space/03-growth-joins-the-mixing
+  prerequisites: [rate-equation]
+- id: travelling-wave
+  term:
+    en: travelling wave
+    vi: sóng chạy
+  forms:
+    en: [travelling waves]
+  home: F5/13-space/04-how-fast-the-front-runs
+  prerequisites: [reaction-diffusion]
+- id: diffusion-driven-instability
+  term:
+    en: diffusion-driven instability
+    vi: mất ổn định do khuếch tán
+  forms:
+    en: [diffusion-driven instabilities]
+  home: F5/13-space/06-spots-from-two-substances
+  prerequisites: [reaction-diffusion]
+- id: likelihood-function
+  term:
+    en: likelihood function
+    vi: hàm hợp lí
+  forms:
+    en: [likelihood functions]
+  home: F5/14-fitting/04-the-likelihood-of-what-you-saw
+  prerequisites: [model-fitting]
+- id: maximum-likelihood
+  term:
+    en: maximum likelihood
+    vi: hợp lí cực đại
+  home: F5/14-fitting/04-the-likelihood-of-what-you-saw
+  prerequisites: [likelihood-function]
+- id: identifiability
+  term:
+    en: identifiability
+    vi: tính nhận dạng được
+  home: F5/14-fitting/07-births-and-deaths-in-one-count
+  prerequisites: [model-fitting]
+- id: residual-plot
+  term:
+    en: residual plot
+  forms:
+    en: [residual plots]
+  home: F5/15-criticism/02-residuals-with-a-pattern
+  prerequisites: [model-criticism]
+- id: sensitivity-analysis
+  term:
+    en: sensitivity analysis
+  forms:
+    en: [sensitivity analyses]
+  home: F5/15-criticism/04-sensitive-to-one-percent
+  prerequisites: [model-criticism]
+- id: check-value
+  term:
+    en: check value
+    vi: giá trị kiểm tra
+  forms:
+    en: [check values]
+  home: F5/16-a-model-that-others-can-run/03-a-check-value-for-strangers
+  prerequisites: [mathematical-model]
+- id: model-archive
+  term:
+    en: model archive
+    vi: kho lưu trữ mô hình
+  forms:
+    en: [model archives]
+  home: F5/16-a-model-that-others-can-run/05-a-model-that-a-machine-can-read
+  prerequisites: [mathematical-model]
+- id: open-licence
+  term:
+    en: open licence
+    vi: giấy phép mở
+  forms:
+    en: [open licences]
+  home: F5/16-a-model-that-others-can-run/06-who-may-use-the-model
+  prerequisites: [model-archive]
 
 # F6 Programming for Biologists
 - id: unit-test

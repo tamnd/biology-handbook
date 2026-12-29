@@ -1,0 +1,7 @@
+# simulated from made-up numbers: go run ./F5/trade -b 0.5 -d 0.3 -start 10 -colonies 200 -days 10 -seed 1 -out F5/trade/out
+day,colonies,mean,standard_error,variance,fitted_mean,fitted_variance,exact_mean,exact_variance,sum_from_this_variance
+2,200,15.12,0.358428,25.6941,14.8609,28.7677,14.9182,29.3486,0.70453
+4,200,22.6,0.76095,115.809,22.0846,106.284,22.2554,109.1,0.859502
+6,200,31,1.16884,273.236,32.8197,298.256,33.2012,308.122,0.722637
+8,200,49.745,1.90634,726.824,48.7731,753.103,49.5303,783.18,0.761284
+10,200,72.755,3.20062,2048.8,72.4812,1803.51,73.8906,1888.36,0.896092

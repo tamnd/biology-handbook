@@ -1,0 +1,16 @@
+{
+  "cells": 10000,
+  "fewest_molecules": 0,
+  "g": 0.1,
+  "k": 1,
+  "k_over_g": 10,
+  "made_up_numbers": true,
+  "mean": 9.9695,
+  "minutes": 100,
+  "most_molecules": 24,
+  "seed": 1,
+  "simulated": true,
+  "spread_over_mean": 0.3136,
+  "standard_error_of_the_mean": 0.0313,
+  "variance": 9.7729
+}

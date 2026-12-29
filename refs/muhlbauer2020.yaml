@@ -1,0 +1,12 @@
+key: muhlbauer2020
+type: article
+authors: [Lina K. Mühlbauer, Maximilienne Schulze, W. Stanley Harpole, Adam T. Clark]
+title: 'gauseR: Simple methods for fitting Lotka-Volterra models describing Gause''s "Struggle for Existence"'
+journal: 'Ecology and Evolution'
+volume: 10
+number: 23
+year: 2020
+pages: '13275-13283'
+doi: 10.1002/ece3.6926
+open: true
+note: 'The data tables of Gause as a package of the R language. The help page of the table used here was read.'

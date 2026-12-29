@@ -1,0 +1,8 @@
+# F5, Chapter 3, fig:f5-03-two-rules. Hai quy luật trên hai loại trục.
+"hours": "giờ"
+"units": "đơn vị"
+"equal amounts": "lượng bằng nhau"
+"equal shares": "phần bằng nhau"
+"(a)~ordinary axis": "(a)~trục thường"
+"(b)~logarithmic axis": "(b)~trục logarit"
+"Two graphs of the same made-up numbers against hours. Panel a, ordinary axis: equal amounts is a straight dashed line from 8 at the start to 0 at 8 hours; equal shares is a solid curve through 8, 4, 2, 1 and 0.5 that flattens. Panel b, logarithmic axis: equal shares is a straight solid line; equal amounts is a dashed curve that bends down and falls off the graph near 8 hours.": "Hai đồ thị của cùng những con số bịa theo giờ. Hình a, trục thường: quy luật lượng bằng nhau là một đường thẳng đứt nét đi từ 8 lúc đầu tới 0 sau 8 giờ; quy luật phần bằng nhau là một đường cong liền đi qua 8, 4, 2, 1 và 0,5 và thoải dần. Hình b, trục logarit: quy luật phần bằng nhau là một đường thẳng liền; quy luật lượng bằng nhau là một đường cong đứt nét cong xuống và rơi khỏi đồ thị ở gần 8 giờ."

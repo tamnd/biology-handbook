@@ -1,0 +1,12 @@
+# F5, Chapter 5, fig:f5-05-slope-test. Độ dốc và độ lệch nhỏ.
+"snails": "số ốc"
+"snails per month": "ốc mỗi tháng"
+"months": "tháng"
+"gap in snails": "độ lệch, tính bằng số ốc"
+"near 0": "gần 0"
+"near 800": "gần 800"
+"$+0.5$": "$+0{,}5$"
+"$-0.5$": "$-0{,}5$"
+"(a)~the slope": "(a)~độ dốc"
+"(b)~a small gap": "(b)~một độ lệch nhỏ"
+"Two panels. Panel a: the arch of the pond with a short straight line laid on it at 0, rising, beside an open circle, and one at 800, falling, beside a filled circle. Panel b: two curves of the gap against time in months from 0 to 8. One starts at minus 40 and shrinks towards zero. One starts at 5 and grows to 37 in four months.": "Hai phần hình. Phần a: hình vòm của cái ao với một đoạn thẳng ngắn đặt lên nó ở 0, đi lên, bên cạnh một vòng tròn rỗng, và một đoạn ở 800, đi xuống, bên cạnh một vòng tròn đặc. Phần b: hai đường cong của độ lệch theo thời gian tính bằng tháng từ 0 tới 8. Một đường bắt đầu ở âm 40 và co dần về số không. Một đường bắt đầu ở 5 và lớn lên tới 37 trong bốn tháng."

@@ -1,0 +1,12 @@
+key: raj2006
+type: article
+authors: [Arjun Raj, Charles S. Peskin, Daniel Tranchina, Diana Y. Vargas, Sanjay Tyagi]
+title: 'Stochastic mRNA synthesis in mammalian cells'
+journal: PLoS Biology
+volume: 4
+number: 10
+year: 2006
+pages: 'e309'
+doi: 10.1371/journal.pbio.0040309
+open: true
+note: 'Messages counted in single mammalian cells; the variance is far above the mean, and the authors explain it by bursts.'

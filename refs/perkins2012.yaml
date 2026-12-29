@@ -1,0 +1,9 @@
+key: perkins2012
+type: article
+authors: [William Perkins, Mark Tygert, Rachel Ward]
+title: 'An introduction to how chi-square and classical exact tests often wildly misreport significance and how the remedy lies in computers'
+journal: 'arXiv:1201.1431'
+year: 2012
+url: https://arxiv.org/abs/1201.1431
+open: true
+note: 'Table 2 reprints the counts of yeast cells in 400 squares from page 357 of student1907. The table was read.'
