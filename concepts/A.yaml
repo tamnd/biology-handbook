@@ -481,7 +481,7 @@
   term:
     en: antagonistic muscles
     vi: cơ đối kháng
-  home: A2/05-muscles-that-pull
+  home: A2/05-muscles-that-pull/01-why-muscles-work-in-pairs
   prerequisites: []
 - id: motor-unit
   term:
@@ -489,40 +489,40 @@
     vi: đơn vị vận động
   forms:
     en: [motor units]
-  home: A2/05-muscles-that-pull
+  home: A2/05-muscles-that-pull/05-a-nerve-and-its-fibres
   prerequisites: []
 - id: central-nervous-system
   term:
     en: central nervous system
   forms:
     en: [central nervous systems]
-  home: A2/06-nerves-and-brain-in-outline
+  home: A2/06-nerves-and-brain-in-outline/03-the-map-of-the-nervous-system
   prerequisites: []
 - id: autonomic-nervous-system
   term:
     en: autonomic nervous system
   forms:
     en: [autonomic nervous systems]
-  home: A2/06-nerves-and-brain-in-outline
+  home: A2/06-nerves-and-brain-in-outline/06-the-nerves-that-need-no-order
   prerequisites: [central-nervous-system]
 - id: reflex-arc
   term:
     en: reflex arc
   forms:
     en: [reflex arcs]
-  home: A2/06-nerves-and-brain-in-outline
+  home: A2/06-nerves-and-brain-in-outline/04-a-knee-that-kicks
   prerequisites: [central-nervous-system]
 - id: two-point-threshold
   term:
     en: two-point threshold
   forms:
     en: [two-point thresholds]
-  home: A2/07-senses-in-outline
+  home: A2/07-senses-in-outline/05-a-map-of-touch-on-the-skin
   prerequisites: []
 - id: proprioception
   term:
     en: proprioception
-  home: A2/07-senses-in-outline
+  home: A2/07-senses-in-outline/04-balance-without-looking
   prerequisites: []
 - id: endocrine-gland
   term:
@@ -530,19 +530,19 @@
     vi: tuyến nội tiết
   forms:
     en: [endocrine glands]
-  home: A2/08-hormones-in-outline
+  home: A2/08-hormones-in-outline/01-a-message-in-the-blood
   prerequisites: []
 - id: insulin
   term:
     en: insulin
     vi: insulin
-  home: A2/08-hormones-in-outline
+  home: A2/08-hormones-in-outline/03-sugar-held-between-two-hormones
   prerequisites: [endocrine-gland, negative-feedback]
 - id: glucagon
   term:
     en: glucagon
     vi: glucagon
-  home: A2/08-hormones-in-outline
+  home: A2/08-hormones-in-outline/03-sugar-held-between-two-hormones
   prerequisites: [endocrine-gland, insulin]
 - id: blood-plasma
   term:
