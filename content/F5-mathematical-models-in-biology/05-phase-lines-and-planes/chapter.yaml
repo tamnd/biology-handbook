@@ -1,0 +1,7 @@
+title: Phase lines and planes
+budget: 28
+concepts: [phase-line, allee-effect, phase-plane, nullcline, separatrix]
+figures: [f5-05-opening-plate, f5-05-chapter-map, f5-05-phase-line, f5-05-slope-test, f5-05-critical-size, f5-05-plane-arrows, f5-05-nullcline-strip, f5-05-flower-and-bee, f5-05-stability-gallery, f5-05-yeast-plane, f5-05-summary]
+sims: []
+data: [yeast-phase-plane]
+sources: [allee1932, dai2012, edelsteinkeshet2005, kramer2009, liebhold2003, ottoday2007, poincare1881, sanchezgore2013, stephens1999, strogatz2018, tobin2009]

@@ -1,0 +1,9 @@
+# F5, Chapter 5, fig:f5-05-opening-plate. Hai mẻ nấm men trong sáu ngày.
+"from 300 cells": "từ 300 tế bào"
+"from 600 cells": "từ 600 tế bào"
+"day": "ngày"
+"cells per microlitre": "tế bào mỗi micrôlít"
+"$1{,}000$": "$1\\,000$"
+"$10{,}000$": "$10\\,000$"
+"$100{,}000$": "$100\\,000$"
+"On the left a drawing of two rows of seven round wells, for days 0 to 6. In the upper row the wells grow paler, and in the lower row they grow darker. On the right a graph with one line for each row, on a logarithmic axis from 100 to 100,000 cells in one microlitre. One line falls from 300 to 122. The other climbs from 600 to 15,236. A dashed level at 430 lies between the two starts.": "Bên trái là hình vẽ hai hàng, mỗi hàng bảy giếng tròn, cho các ngày từ 0 tới 6. Ở hàng trên các giếng nhạt dần, ở hàng dưới các giếng sẫm dần. Bên phải là một đồ thị có một đường cho mỗi hàng, với trục logarit từ 100 tới 100 000 tế bào trong một micrôlít. Một đường đi xuống từ 300 tới 122. Đường kia đi lên từ 600 tới 15 236. Một mức vẽ bằng đứt nét ở 430 nằm giữa hai điểm đầu."

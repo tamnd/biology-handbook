@@ -1,0 +1,11 @@
+title: Liên kết và enzyme
+source: content/F5-mathematical-models-in-biology/06-binding-and-enzymes/chapter.yaml
+source_hash: "7fd5e76f"
+translator: agent:f5-ch06
+reviewed_by: ""
+budget: 28
+concepts: [quasi-steady-state, hill-function]
+figures: [f5-06-opening-plate, f5-06-chapter-map, f5-06-receptor-flows, f5-06-settling, f5-06-enzyme-strip, f5-06-phase-path, f5-06-leaf, f5-06-disc-lab, f5-06-hill-curves, f5-06-summary]
+sims: []
+data: []
+sources: [alberts2023, albe1990, andrews2019, briggs1925, caemmerer2020, cluzel2000, flinn2016, goldbeter1981, gregor2007, hill1910, holling1959, lawlor2002, michaelis1913, milo2015, monod1949, phillips2012, price1995, raths1988, segel1989, switala2002, yi2003, yuan2013]
