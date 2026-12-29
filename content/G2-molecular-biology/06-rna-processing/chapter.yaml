@@ -1,0 +1,7 @@
+title: RNA processing
+budget: 29
+concepts: [five-prime-cap, poly-a-tail, intron, exon, rna-splicing, spliceosome, alternative-splicing]
+figures: [g2-06-opening-plate, g2-06-chapter-map, g2-06-two-hybrids, g2-06-cap, g2-06-tail-strip, g2-06-two-steps, g2-06-u1-pairing, g2-06-spliceosome, g2-06-beta-globin-map, g2-06-two-messages, g2-06-summary]
+sims: []
+data: [beta-globin, calca-two-messages, human-spliceosome]
+sources: [alberts2023, amara1982, beaudoing2000, berget1977, berk2016, beyer1988, breathnach1978, burset2000, chang2014, chow1977, chowbroker1978, ensembl2026, fica2013, fitzgerald1981, furuichi1977, furuichi2015, gilbert1978, huez1974, irimia2014, jeffreysflavell1977, kinniburgh1978, kruger1982, lerner1980, muthukrishnan1975, nelson2021, padgett1984, pan2008, piovesan2019, proudfoot1976, rogerswall1980, rosenfeld1983, ruskin1984, schmucker2000, singhpadgett2009, sonenberg1978, spingola1999, tennyson1995, tilghman1978a, tilghman1978b, uniprothbb, wang2008iso, weigershowitz1975, wells1998, will2011, yue2016, zhang2017splice, zhuangweiner1986]

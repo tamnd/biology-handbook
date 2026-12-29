@@ -1038,63 +1038,63 @@
     en: messenger RNA
   forms:
     en: [messenger RNAs]
-  home: G2/05-transcription
+  home: G2/05-transcription/01-a-message-that-does-not-last
   prerequisites: []
 - id: rna-polymerase
   term:
     en: RNA polymerase
   forms:
     en: [RNA polymerases]
-  home: G2/05-transcription
+  home: G2/05-transcription/02-one-strand-is-the-template
   prerequisites: []
 - id: template-strand
   term:
     en: template strand
   forms:
     en: [template strands]
-  home: G2/05-transcription
+  home: G2/05-transcription/02-one-strand-is-the-template
   prerequisites: [antiparallel-strands]
 - id: coding-strand
   term:
     en: coding strand
   forms:
     en: [coding strands]
-  home: G2/05-transcription
+  home: G2/05-transcription/02-one-strand-is-the-template
   prerequisites: [template-strand]
 - id: promoter
   term:
     en: promoter
   forms:
     en: [promoters]
-  home: G2/05-transcription
+  home: G2/05-transcription/03-where-the-polymerase-sits-down
   prerequisites: [rna-polymerase]
 - id: consensus-sequence
   term:
     en: consensus sequence
   forms:
     en: [consensus sequences]
-  home: G2/05-transcription
+  home: G2/05-transcription/03-where-the-polymerase-sits-down
   prerequisites: []
 - id: sigma-factor
   term:
     en: sigma factor
   forms:
     en: [sigma factors]
-  home: G2/05-transcription
+  home: G2/05-transcription/04-sigma-the-part-that-finds-the-start
   prerequisites: [promoter]
 - id: transcription-bubble
   term:
     en: transcription bubble
   forms:
     en: [transcription bubbles]
-  home: G2/05-transcription
+  home: G2/05-transcription/05-start-grow-and-stop
   prerequisites: [rna-polymerase]
 - id: transcription-terminator
   term:
     en: terminator of transcription
   forms:
     en: [terminators of transcription]
-  home: G2/05-transcription
+  home: G2/05-transcription/05-start-grow-and-stop
   prerequisites: [rna-polymerase]
 - id: five-prime-cap
   term:
@@ -1102,7 +1102,7 @@
     vi: "mũ 5'"
   forms:
     en: ["5' caps"]
-  home: G2/06-rna-processing
+  home: G2/06-rna-processing/02-a-cap-at-the-front
   prerequisites: [messenger-rna]
 - id: poly-a-tail
   term:
@@ -1110,7 +1110,7 @@
     vi: đuôi poly(A)
   forms:
     en: [poly(A) tails]
-  home: G2/06-rna-processing
+  home: G2/06-rna-processing/03-a-tail-at-the-end
   prerequisites: [messenger-rna]
 - id: intron
   term:
@@ -1118,7 +1118,7 @@
     vi: intron
   forms:
     en: [introns]
-  home: G2/06-rna-processing
+  home: G2/06-rna-processing/01-loops-under-the-microscope
   prerequisites: [messenger-rna]
 - id: exon
   term:
@@ -1126,13 +1126,13 @@
     vi: exon
   forms:
     en: [exons]
-  home: G2/06-rna-processing
+  home: G2/06-rna-processing/01-loops-under-the-microscope
   prerequisites: [intron]
 - id: rna-splicing
   term:
     en: RNA splicing
     vi: cắt nối RNA
-  home: G2/06-rna-processing
+  home: G2/06-rna-processing/04-how-an-intron-leaves
   prerequisites: [intron, exon]
 - id: spliceosome
   term:
@@ -1140,13 +1140,13 @@
     vi: thể cắt nối
   forms:
     en: [spliceosomes]
-  home: G2/06-rna-processing
+  home: G2/06-rna-processing/05-machine-that-splices
   prerequisites: [rna-splicing]
 - id: alternative-splicing
   term:
     en: alternative splicing
     vi: cắt nối lựa chọn
-  home: G2/06-rna-processing
+  home: G2/06-rna-processing/07-one-gene-several-messages
   prerequisites: [rna-splicing]
 - id: codon
   term:
@@ -1154,7 +1154,7 @@
     vi: codon
   forms:
     en: [codons]
-  home: G2/07-the-genetic-code
+  home: G2/07-the-genetic-code/01-why-two-letters-are-too-few
   prerequisites: [messenger-rna]
 - id: synonymous-codon
   term:
@@ -1162,7 +1162,7 @@
     vi: codon đồng nghĩa
   forms:
     en: [synonymous codons]
-  home: G2/07-the-genetic-code
+  home: G2/07-the-genetic-code/04-the-rest-of-the-sixty-four
   prerequisites: [codon]
 - id: stop-codon
   term:
@@ -1170,7 +1170,7 @@
     vi: codon dừng
   forms:
     en: [stop codons]
-  home: G2/07-the-genetic-code
+  home: G2/07-the-genetic-code/05-start-and-stop-words
   prerequisites: [codon]
 - id: start-codon
   term:
@@ -1178,47 +1178,47 @@
     vi: codon mở đầu
   forms:
     en: [start codons]
-  home: G2/07-the-genetic-code
+  home: G2/07-the-genetic-code/05-start-and-stop-words
   prerequisites: [codon]
 - id: transfer-rna
   term:
     en: transfer RNA
   forms:
     en: [transfer RNAs]
-  home: G2/08-translation
+  home: G2/08-translation/02-a-molecule-shaped-like-an-l
   prerequisites: [codon]
 - id: anticodon
   term:
     en: anticodon
   forms:
     en: [anticodons]
-  home: G2/08-translation
+  home: G2/08-translation/02-a-molecule-shaped-like-an-l
   prerequisites: [transfer-rna]
 - id: aminoacyl-trna-synthetase
   term:
     en: aminoacyl-tRNA synthetase
   forms:
     en: [aminoacyl-tRNA synthetases]
-  home: G2/08-translation
+  home: G2/08-translation/03-the-enzymes-that-know-the-code
   prerequisites: [transfer-rna]
 - id: wobble-pairing
   term:
     en: wobble pairing
-  home: G2/08-translation
+  home: G2/08-translation/04-third-place-wobbles
   prerequisites: [anticodon]
 - id: ribosomal-rna
   term:
     en: ribosomal RNA
   forms:
     en: [ribosomal RNAs]
-  home: G2/08-translation
+  home: G2/08-translation/06-a-centre-made-of-rna
   prerequisites: []
 - id: peptidyl-transferase-centre
   term:
     en: peptidyl transferase centre
   forms:
     en: [peptidyl transferase centres]
-  home: G2/08-translation
+  home: G2/08-translation/06-a-centre-made-of-rna
   prerequisites: [ribosomal-rna]
 - id: silent-mutation
   term:
