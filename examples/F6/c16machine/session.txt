@@ -1,0 +1,15 @@
+#data sparrow-records/extract/records.csv
+#$ rm main_test.go && cp testdata/known_test.go.txt known_test.go
+// region test
+$ go test .
+--- FAIL: TestMeanBirds (0.00s)
+    known_test.go:9: 4, empty, 2: got 2 birds, want 3
+FAIL
+FAIL	machine	0.305s
+FAIL
+// endregion
+// region run
+$ go run . records.csv
+first version: 7.35 birds per record
+repaired:      8.57 birds in 1083 records
+// endregion

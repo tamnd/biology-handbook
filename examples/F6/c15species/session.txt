@@ -1,0 +1,12 @@
+#data penguins/extract/penguins-raw.csv
+// region run
+$ Rscript species.R
+     (Intercept) speciesChinstrap    speciesGentoo
+          3700.7             32.4           1375.4
+// endregion
+
+// region no-start
+$ Rscript nostart.R
+   speciesAdelie speciesChinstrap    speciesGentoo
+          3700.7           3733.1           5076.0
+// endregion

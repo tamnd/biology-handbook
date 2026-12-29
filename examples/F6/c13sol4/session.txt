@@ -1,0 +1,14 @@
+#data lambda-genome/extract/lambda.fasta
+#data lambda-reads/extract/lambda-reads.fastq
+
+// region run
+$ go run . lambda.fasta lambda-reads.fastq
+length  words  at one place
+     4    256      0
+     6   4053     86
+     8  30349  18679
+    10  46378  44344
+    12  48330  48169
+    16  48487  48487
+    25  48478  48478
+// endregion

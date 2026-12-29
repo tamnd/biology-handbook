@@ -1,0 +1,6 @@
+// region run
+$ python3 scales.py
+0.25
+0.4444444444444444
+3600.0 g
+// endregion

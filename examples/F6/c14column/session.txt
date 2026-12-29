@@ -1,0 +1,24 @@
+// region column
+$ python3 column.py
+[3750. 3800. 3250.]
+[ True  True False]
+[3750. 3800.]
+3600.0
+// endregion
+
+// region twice
+$ python3 twice.py
+[3900.0, 3950.0, 3400.0, 3900.0, 3950.0, 3400.0]
+[7800. 7900. 6800.]
+// endregion
+
+// region bag
+$ python3 bag.py 2>&1 | tail -1
+TypeError: unsupported operand type(s) for -: 'list' and 'int'
+// endregion
+
+// region spread
+$ python3 spread.py
+248.3 304.1
+nan 3600.0
+// endregion

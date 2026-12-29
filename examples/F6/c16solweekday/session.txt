@@ -1,0 +1,11 @@
+#data sparrow-records/extract/records.csv
+// region run
+$ go run . records.csv
+Sunday     197
+Monday     168
+Tuesday    192
+Wednesday  190
+Thursday   179
+Friday     179
+Saturday   158
+// endregion

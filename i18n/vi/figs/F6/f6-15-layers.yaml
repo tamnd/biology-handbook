@@ -1,0 +1,7 @@
+# F6, Chapter 15, fig:f6-15-layers
+"\\texttt{ggplot(birds, aes(...))}": "\\texttt{ggplot(birds, aes(...))}"
+"flipper": "flipper"
+"\\rotatebox{90}{\\strut mass}": "\\rotatebox{90}{\\strut mass}"
+"\\texttt{+ geom\\_point()}": "\\texttt{+ geom\\_point()}"
+"\\texttt{+ geom\\_smooth(...)}": "\\texttt{+ geom\\_smooth(...)}"
+"colour in the first line": "màu ở dòng đầu"

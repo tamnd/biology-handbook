@@ -1,0 +1,13 @@
+package main
+
+import "testing"
+
+// region known
+func TestMeanBirds(t *testing.T) {
+	got := meanBirds([]string{"4", "", "2"})
+	if got != 3 {
+		t.Errorf("4, empty, 2: got %v birds, want 3", got)
+	}
+}
+
+// endregion

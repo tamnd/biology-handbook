@@ -1,0 +1,9 @@
+#data penguins/extract/penguins-raw.csv
+// region three
+$ go run . penguins-raw.csv
+342 birds, 49.69 g for 1 mm
+$ python3 slope.py
+342 birds, 49.69 g for 1 mm
+$ Rscript slope.R
+342 birds, 49.69 g for 1 mm
+// endregion

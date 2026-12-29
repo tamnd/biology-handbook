@@ -1,0 +1,6 @@
+#data lambda-reads/extract/lambda-reads.fastq
+
+// region run
+$ go run . lambda-reads.fastq
+324 reads repeat a read before them
+// endregion

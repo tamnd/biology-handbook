@@ -1,0 +1,10 @@
+# F6, Chapter 14, fig:f6-14-page-and-memory
+"\\textbf{the page}": "\\textbf{trang sổ tay}"
+"\\textbf{the running Python}": "\\textbf{Python đang chạy}"
+"adds and divides": "cộng rồi chia"
+"\\texttt{with\\_bag = [3900,}": "\\texttt{with\\_bag = [3900,}"
+"\\texttt{bag = 150}": "\\texttt{bag = 150}"
+"\\texttt{sum(with\\_bag)}": "\\texttt{sum(with\\_bag)}"
+"\\texttt{~~~~/ len(with\\_bag) - bag}": "\\texttt{~~~~/ len(with\\_bag) - bag}"
+"\\texttt{with\\_bag}": "\\texttt{with\\_bag}"
+"\\texttt{bag}": "\\texttt{bag}"

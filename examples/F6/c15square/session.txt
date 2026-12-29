@@ -1,0 +1,7 @@
+// region run
+$ Rscript square.R
+(Intercept)       width
+     -13.95       11.99
+(Intercept)       width  I(width^2)
+  0.2000000  -0.1385714   2.0214286
+// endregion

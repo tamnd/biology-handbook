@@ -1,0 +1,9 @@
+# F6, Chapter 13, fig:f6-13-summary. Four ways to do the work.
+"\\textbf{(a) a walk}": "\\textbf{(a) đi dọc}"
+"\\textbf{(b) a sorted list}": "\\textbf{(b) danh sách đã xếp}"
+"\\textbf{(c) a map}": "\\textbf{(c) map}"
+"\\textbf{(d) many hands}": "\\textbf{(d) nhiều bàn tay}"
+"$n$ steps": "$n$ bước"
+"at most 16 looks for 48,478 words": "48 478 từ, nhiều nhất 16 lần nhìn"
+"1 question": "1 câu hỏi"
+"at best $\\times$ cores": "tốt nhất là $\\times$ số lõi"

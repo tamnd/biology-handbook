@@ -1,0 +1,10 @@
+# Times differ from day to day, so this region is not compared.
+#data lambda-genome/extract/lambda.fasta
+#data lambda-reads/extract/lambda-reads.fastq
+
+// region run-timed
+$ go run . lambda.fasta lambda-reads.fastq
+835 of 1000 words found
+71619044 pairs of letters compared
+time: 559ms
+// endregion

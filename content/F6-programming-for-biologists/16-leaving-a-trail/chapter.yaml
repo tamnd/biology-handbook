@@ -1,0 +1,7 @@
+title: Leaving a trail
+budget: 22
+concepts: [version-control, commit, program-dependency, continuous-integration]
+figures: [f6-16-opening-plate, f6-16-chapter-map, f6-16-notebooks, f6-16-commit-strip, f6-16-tree, f6-16-licence-field, f6-16-three-cells, f6-16-sparrow-months, f6-16-summary]
+sims: []
+data: [sparrow-records]
+sources: [blount2008, ccbydeed, ccbync, ccfaq2026, cclicences, gbifsparrow2026, ghworkflows2026, githistory2014, gitrevert2026, gitwhat2014, gocompat2026, gomodules2026, gosha2562026, inaturalistlicences, mitlicence2026, nolicense2026, ram2013, samuel2024, trisovic2022, wilson2017]

@@ -1,0 +1,24 @@
+#data penguins/extract/penguins-raw.csv
+// region stranger
+$ Rscript stranger.R
+# A tibble: 4 × 2
+  Sex       kg
+  <chr>  <dbl>
+1 MALE    4.05
+2 MALE    3.94
+3 FEMALE  3.53
+4 FEMALE  3.34
+// endregion
+
+// region species-sex
+$ Rscript sexes.R
+# A tibble: 6 × 4
+  species   Sex    birds  mass
+  <chr>     <chr>  <int> <dbl>
+1 Adelie    FEMALE    73 3369.
+2 Adelie    MALE      73 4043.
+3 Chinstrap FEMALE    34 3527.
+4 Chinstrap MALE      34 3939.
+5 Gentoo    FEMALE    58 4680.
+6 Gentoo    MALE      61 5485.
+// endregion

@@ -1,0 +1,6 @@
+// region run
+$ go run .
+[0 7]
+[8 10]
+[]
+// endregion

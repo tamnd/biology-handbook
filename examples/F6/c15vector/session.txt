@@ -1,0 +1,13 @@
+// region masses
+$ Rscript masses.R
+[1] 3600
+[1] 3750
+[1]  150  200 -350
+// endregion
+
+// region hole
+$ Rscript hole.R
+[1] NA
+[1] 3600
+numeric(0)
+// endregion

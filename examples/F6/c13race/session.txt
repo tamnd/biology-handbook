@@ -1,0 +1,18 @@
+#data lambda-genome/extract/lambda.fasta
+
+// region run-timed
+$ go run . lambda.fasta
+23969925 letters G and C
+23847291 letters G and C
+23764726 letters G and C
+// endregion
+
+// region race-timed
+$ go run -race . lambda.fasta 2>&1 | grep -E "RACE|at 0x|main.go" |
+> head -5
+WARNING: DATA RACE
+Read at 0x00c0000180f8 by goroutine 12:
+      /home/reader/race/main.go:23 +0x8a
+Previous write at 0x00c0000180f8 by goroutine 10:
+      /home/reader/race/main.go:23 +0x9c
+// endregion

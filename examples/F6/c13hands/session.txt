@@ -1,0 +1,10 @@
+#data lambda-genome/extract/lambda.fasta
+#data lambda-reads/extract/lambda-reads.fastq
+
+// region run-timed
+$ go run . lambda.fasta lambda-reads.fastq
+1 workers, 835 found, 382ms
+2 workers, 835 found, 176ms
+4 workers, 835 found, 225ms
+8 workers, 835 found, 275ms
+// endregion

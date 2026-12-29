@@ -1,0 +1,25 @@
+#data penguins/extract/penguins-raw.csv
+// region r
+$ Rscript checks.R
+[1] 3750 3800
+[1] 3933.333
+[1] -183.3333 -133.3333  316.6667
+# A tibble: 3 × 3
+  species   birds  mass
+  <chr>     <int> <dbl>
+1 Adelie      152   NA
+2 Chinstrap    68 3733.
+3 Gentoo      124   NA
+(Intercept)     flipper
+-5.78083136  0.04968557
+  (Intercept) I(flipper/10)
+   -5780.8314      496.8557
+[1] 342
+[1] NA
+// endregion
+
+// region pandas
+$ python3 hole.py
+4201.8 342 344
+nan
+// endregion

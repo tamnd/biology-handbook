@@ -1,0 +1,9 @@
+#data lambda-genome/extract/lambda.fasta
+#data lambda-reads/extract/lambda-reads.fastq
+
+// region run
+$ go run . lambda.fasta lambda-reads.fastq
+835 of 1000 words found
+48478 words in the list, 24260 looks
+at most 16 looks for one word
+// endregion

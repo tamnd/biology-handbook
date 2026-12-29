@@ -1,0 +1,8 @@
+// region run
+$ go run .
+seed 13
+    1000 letters     1311 compared  10 looks
+   10000 letters    13294 compared  14 looks
+  100000 letters   133286 compared  17 looks
+ 1000000 letters  1333320 compared  20 looks
+// endregion

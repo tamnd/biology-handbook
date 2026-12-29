@@ -1,0 +1,4 @@
+# F6, Chapter 14, fig:f6-14-opening-plate
+"\\texttt{mass = np.array(}": "\\texttt{mass = np.array(}"
+"\\texttt{mass = mass - 150}": "\\texttt{mass = mass - 150}"
+"\\texttt{print(mass.mean(), \"g\")}": "\\texttt{print(mass.mean(), \"g\")}"

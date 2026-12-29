@@ -1,0 +1,5 @@
+# F6, Chapter 15, fig:f6-15-two-sides
+"\\texttt{mass \\textasciitilde\\ flipper}": "\\texttt{mass \\textasciitilde\\ flipper}"
+"flipper length": "chiều dài cánh chèo"
+"\\rotatebox{90}{\\strut body mass}": "\\rotatebox{90}{\\strut khối lượng cơ thể}"
+"\\texttt{flipper \\textasciitilde\\ mass}": "\\texttt{flipper \\textasciitilde\\ mass}"
