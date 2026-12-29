@@ -1,0 +1,11 @@
+title: Hình vẽ của dữ liệu
+source: content/F6-programming-for-biologists/10-pictures-of-data/chapter.yaml
+source_hash: "92363790"
+translator: agent:f6-ch10
+reviewed_by: ""
+budget: 22
+concepts: [vector-graphic, colour-scale]
+figures: [f6-10-opening-plate, f6-10-chapter-map, f6-10-value-to-place, f6-10-bean-three-ways, f6-10-all-penguins, f6-10-colours, f6-10-badly-and-well, f6-10-photo-grid, f6-10-dye-line, f6-10-summary]
+sims: []
+data: [penguins]
+sources: [gorman2014, horst2020, mdnsvg2026, hunt1995, birch2012, wcag2023, crameri2020, machado2009, weissgerber2015, goimage2026, kehoe2013, gee2017, milo2015, volkmer2011, sanger1982, friendly2008, cleveland1984, donovan2015]

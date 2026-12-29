@@ -1,0 +1,24 @@
+# Pods for four seeds, the tests, and the tests on a function with a fault.
+// region run
+$ go run .
+seed 1 gives oooooooo
+seed 2 gives woowwoow
+seed 3 gives oowowowo
+seed 1 gives oooooooo
+// endregion
+
+// region pass
+$ go test
+PASS
+ok  	peas	0.454s
+// endregion
+
+#$ cp testdata/third.go main.go
+// region fail
+$ go test
+--- FAIL: TestWrinkled (0.93s)
+    main_test.go:16: seed 1: 2624 wrinkled, want 1845 to 2155
+FAIL
+exit status 1
+FAIL	peas	1.444s
+// endregion

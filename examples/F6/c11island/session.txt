@@ -1,0 +1,6 @@
+#data penguins/extract/penguins-raw.csv
+// region run
+$ go run . penguins-raw.csv
+123 Gentoo penguins, seed 11
+[4700 5250 5800 5300 5300 4200 5550 4650 4600 4400]
+// endregion

@@ -1,0 +1,9 @@
+// region run
+$ go run . | head -6
+seed 1
+ 0  a b c d e f g h i j k l
+ 1  b b d d e g j k k l l l
+ 2  b b b b d d e e g k l l
+ 3  b b b b b d e e g k k l
+ 4  b b b b b b d e e e l l
+// endregion

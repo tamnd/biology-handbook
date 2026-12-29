@@ -1,0 +1,8 @@
+# The session of this program. session.py writes the output.
+#data lambda-reads/extract/lambda-reads.fastq
+
+// region run
+$ go run . lambda-reads.fastq
+adapter false  405 reads  last score 32.0
+adapter true   595 reads  last score 22.9
+// endregion

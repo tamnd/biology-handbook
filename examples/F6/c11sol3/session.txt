@@ -1,0 +1,4 @@
+// region run
+$ go run .
+27 resamples, mean 3.0000, variance 1.5556
+// endregion

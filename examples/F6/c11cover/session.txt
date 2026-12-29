@@ -1,0 +1,10 @@
+#data penguins/extract/penguins-raw.csv
+// region run
+$ go run . penguins-raw.csv
+birds  intervals with the true mean, seed 11
+    3  1465 of 2000, 73 %
+    5  1702 of 2000, 85 %
+   10  1810 of 2000, 90 %
+   20  1841 of 2000, 92 %
+   50  1882 of 2000, 94 %
+// endregion

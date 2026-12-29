@@ -1,0 +1,9 @@
+// region run
+$ go run .
+seed 1 gives oooooooo
+seed 2 gives wwwwwwww
+seed 3 gives oooooooo
+seed 4 gives oooooooo
+seed 5 gives wwwwwwww
+seed 6 gives oooooooo
+// endregion

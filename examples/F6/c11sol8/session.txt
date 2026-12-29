@@ -1,0 +1,5 @@
+// region run
+$ go run .
+44 93 64 9 8 6 3 0
+62 of 100 starts end at 0
+// endregion

@@ -1,0 +1,13 @@
+// region run
+$ go run .
+neighbours  alive now  empty now
+         0      false      false
+         1      false      false
+         2       true      false
+         3       true       true
+         4      false      false
+         5      false      false
+         6      false      false
+         7      false      false
+         8      false      false
+// endregion

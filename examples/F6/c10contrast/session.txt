@@ -1,0 +1,7 @@
+// region run
+$ go run .
+blue   luminance 0.107, contrast  6.7
+brown  luminance 0.159, contrast  5.0
+teal   luminance 0.230, contrast  3.7
+yellow luminance 0.756, contrast  1.3
+// endregion

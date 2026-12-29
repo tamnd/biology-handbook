@@ -1,0 +1,9 @@
+# The session of this program. session.py writes the output.
+
+// region run
+$ go run .
++  43 - 33 = 10   chance 0.1000
+5  53 - 33 = 20   chance 0.0100
+?  63 - 33 = 30   chance 0.0010
+I  73 - 33 = 40   chance 0.0001
+// endregion

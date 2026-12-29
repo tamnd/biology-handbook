@@ -1,0 +1,4 @@
+// region run
+$ go run .
+6 4 6 6 2 6 1 4 2 2  seed 11
+// endregion

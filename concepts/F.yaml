@@ -1988,33 +1988,33 @@
     en: sequencing read
   forms:
     en: [sequencing reads]
-  home: F6/09-quality
+  home: F6/09-quality/01-how-a-machine-reads-dna
   prerequisites: [sequence-as-text]
 - id: fastq-format
   term:
     en: FASTQ format
-  home: F6/09-quality
+  home: F6/09-quality/02-four-lines-for-each-read
   prerequisites: [sequencing-read]
 - id: phred-score
   term:
     en: Phred score
   forms:
     en: [Phred scores]
-  home: F6/09-quality
+  home: F6/09-quality/03-a-letter-for-a-doubt
   prerequisites: [sequencing-read]
 - id: vector-graphic
   term:
     en: vector graphic
   forms:
     en: [vector graphics]
-  home: F6/10-pictures-of-data
+  home: F6/10-pictures-of-data/02-a-picture-made-of-words
   prerequisites: []
 - id: colour-scale
   term:
     en: colour scale
   forms:
     en: [colour scales]
-  home: F6/10-pictures-of-data
+  home: F6/10-pictures-of-data/05-colours-for-every-reader
   prerequisites: []
 - id: pseudorandom-number
   term:
@@ -2022,7 +2022,7 @@
     vi: số giả ngẫu nhiên
   forms:
     en: [pseudorandom numbers]
-  home: F6/11-dice
+  home: F6/11-dice/01-a-machine-that-cannot-throw
   prerequisites: []
 - id: random-seed
   term:
@@ -2030,13 +2030,13 @@
     vi: số mầm
   forms:
     en: [random seeds]
-  home: F6/11-dice
+  home: F6/11-dice/02-the-seed-of-the-dice
   prerequisites: [pseudorandom-number]
 - id: bootstrap
   term:
     en: bootstrap
     vi: bootstrap
-  home: F6/11-dice
+  home: F6/11-dice/05-the-bootstrap-interval
   prerequisites: [random-seed]
 - id: cellular-automaton
   term:
@@ -2044,7 +2044,7 @@
     vi: automat tế bào
   forms:
     en: [cellular automata]
-  home: F6/12-a-small-world
+  home: F6/12-a-small-world/01-a-rule-for-one-square
   prerequisites: []
 - id: agent-based-model
   term:
@@ -2052,7 +2052,7 @@
     vi: mô hình dựa trên tác tử
   forms:
     en: [agent-based models]
-  home: F6/12-a-small-world
+  home: F6/12-a-small-world/03-agents-that-walk-and-eat
   prerequisites: [random-seed]
 - id: algorithm
   term:

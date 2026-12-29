@@ -1,0 +1,15 @@
+# The session of this program. session.py writes the output.
+#data lambda-reads/extract/lambda-reads.fastq
+
+// region run
+$ go run . lambda-reads.fastq
+1000 reads
+154000 letters
+// endregion
+
+#$ head -n 6 lambda-reads.fastq > part.fastq
+// region broken
+$ go run . part.fastq
+broken read: "@SRR22857920.2 2/2"
+exit status 1
+// endregion

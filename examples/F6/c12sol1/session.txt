@@ -1,0 +1,8 @@
+// region run
+$ go run .
+step  mean share of neighbours with the same colour
+   0  0.49
+   1  0.46
+  10  0.39
+ 100  0.34
+// endregion

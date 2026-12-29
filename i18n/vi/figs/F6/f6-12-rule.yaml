@@ -1,0 +1,8 @@
+# F6, Chapter 12, fig:f6-12-rule. The rule of the Game of Life on four cases.
+"alive now": "đang sống"
+"empty now": "đang trống"
+"one neighbour,": "một hàng xóm,"
+"three neighbours,": "ba hàng xóm,"
+"four neighbours,": "bốn hàng xóm,"
+"then empty": "rồi trống"
+"then alive": "rồi sống"

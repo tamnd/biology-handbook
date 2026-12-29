@@ -1,0 +1,6 @@
+// region run
+$ go run .
+ 0 visits: rgb(239 246 255)
+10 visits: rgb(134 152 196)
+20 visits: rgb(30 58 138)
+// endregion

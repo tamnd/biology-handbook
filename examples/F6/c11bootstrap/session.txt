@@ -1,0 +1,20 @@
+# The interval, then the interval with another seed.
+// region run
+$ go run .
+from 4660.0 to 5295.0 g, seed 11
+standard deviation of the means: 161.4 g
+// endregion
+
+#$ sed -i 's/seed, rounds = 11/seed, rounds = 12/' main.go
+// region other
+$ go run .
+from 4670.0 to 5285.0 g, seed 12
+standard deviation of the means: 159.3 g
+// endregion
+
+#$ sed -i 's/seed, rounds = 12, 10000/seed, rounds = 11, 100/; s/means\[250\]/means[2]/; s/rounds-251/rounds-3/' main.go
+// region hundred
+$ go run .
+from 4705.0 to 5275.0 g, seed 11
+standard deviation of the means: 159.5 g
+// endregion

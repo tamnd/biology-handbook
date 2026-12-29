@@ -1,0 +1,22 @@
+#$ go run ./make
+// region pixel
+$ go run ./pixel
+size: (24,14)
+(0,0) raw 59110 58853 57054 or 230 229 222
+(9,4) raw 16448 31868 13878 or 64 124 54
+(9,6) raw 36237 46517 25957 or 141 181 101
+// endregion
+
+// region run
+$ go run . monday.png thursday.png
+monday.png   150 green pixels, 1350 mm²
+thursday.png 117 green pixels, 1053 mm²
+// endregion
+
+// region jpeg
+$ go run ./jpeg
+PNG:              150 green pixels
+JPEG, quality 90: 155 green pixels
+JPEG, quality 50: 165 green pixels
+JPEG, quality 10: 112 green pixels
+// endregion

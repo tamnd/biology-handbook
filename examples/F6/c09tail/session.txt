@@ -1,0 +1,7 @@
+# The session of this program. session.py writes the output.
+
+// region run
+$ go run .
+GATTAC
+GATT
+// endregion

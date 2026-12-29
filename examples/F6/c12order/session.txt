@@ -1,0 +1,11 @@
+// region run
+$ go run .
+seed 1, 100 snails, 1000 days
+meals of one snail in a day
+place in slice  fixed order  new order
+      0 to 19          4.15       3.84
+     20 to 39          3.98       3.84
+     40 to 59          3.85       3.85
+     60 to 79          3.70       3.85
+     80 to 99          3.56       3.85
+// endregion

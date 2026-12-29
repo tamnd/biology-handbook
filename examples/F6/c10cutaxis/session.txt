@@ -1,0 +1,5 @@
+// region run
+$ go run .
+axis from    0 g: bars of 37.0 and 50.8 mm,  1.4 times
+axis from 3600 g: bars of  1.0 and 14.8 mm, 14.7 times
+// endregion

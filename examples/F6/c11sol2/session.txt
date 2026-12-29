@@ -1,0 +1,4 @@
+// region run
+$ go run .
+median 4975.0 g, from 4525.0 to 5425.0 g, seed 11
+// endregion

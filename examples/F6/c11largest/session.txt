@@ -1,0 +1,6 @@
+// region run
+$ go run .
+heaviest of the ten: 5800 g
+the same in 6454 resamples of 10000
+heavier in 0 of them, seed 11
+// endregion

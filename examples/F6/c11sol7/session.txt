@@ -1,0 +1,6 @@
+// region run
+$ go run .
+seed 11
+chicks drawn: 391.7 to 412.1 g
+nests drawn:  383.3 to 423.2 g
+// endregion

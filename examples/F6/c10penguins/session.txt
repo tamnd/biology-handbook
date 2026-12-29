@@ -1,0 +1,15 @@
+#data penguins/extract/penguins-raw.csv
+// region run
+$ go run . penguins-raw.csv
+342 birds drawn, 2 rows left out
+68 birds share their place with another
+$ grep -c "#1D4ED8" penguins.svg
+152
+// endregion
+
+// region size
+$ wc -c penguins.svg
+34340 penguins.svg
+// endregion
+
+#$ sed -n 2,3p penguins-raw.csv

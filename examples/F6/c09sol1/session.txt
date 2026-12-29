@@ -1,0 +1,8 @@
+# The session of this program. session.py writes the output.
+#data lambda-reads/extract/lambda-reads.fastq
+
+// region run
+$ go run . lambda-reads.fastq
+118272 letters in whole reads
+103232 letters when the adapter is cut first
+// endregion
