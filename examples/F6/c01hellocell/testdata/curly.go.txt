@@ -1,0 +1,9 @@
+package main
+
+import "fmt"
+
+func main() {
+	// region fault
+	fmt.Println(“Hello, cell”)
+	// endregion
+}

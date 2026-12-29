@@ -1,0 +1,5 @@
+// region run
+$ go run .
+44
+300
+// endregion

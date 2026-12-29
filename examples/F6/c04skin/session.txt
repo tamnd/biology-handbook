@@ -1,0 +1,26 @@
+// region run
+$ go run .
+surface 78.5
+volume  65.4
+surface for each µm³ 1.20
+// endregion
+#$ mkdir ../a && cp testdata/noargs.go ../a/main.go
+// region noargs
+$ go run ../a/main.go
+# command-line-arguments
+../a/main.go:17:21: not enough arguments in call to ballSizes
+	have ()
+	want (float64)
+// endregion
+#$ mkdir ../b && cp testdata/text.go ../b/main.go
+// region text
+$ go run ../b/main.go
+# command-line-arguments
+../b/main.go:17:31: cannot use "5" (untyped string constant) as float64 value in argument to ballSizes
+// endregion
+#$ mkdir ../c && cp testdata/noreturn.go ../c/main.go
+// region noreturn
+$ go run ../c/main.go
+# command-line-arguments
+../c/main.go:9:1: missing return
+// endregion

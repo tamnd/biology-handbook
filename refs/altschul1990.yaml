@@ -1,0 +1,12 @@
+key: altschul1990
+type: article
+authors: ['S. F. Altschul', 'W. Gish', 'W. Miller', 'E. W. Myers', 'D. J. Lipman']
+title: 'Basic local alignment search tool'
+journal: Journal of Molecular Biology
+volume: 215
+number: 3
+year: 1990
+pages: '403-410'
+doi: 10.1016/S0022-2836(05)80360-2
+open: false
+note: 'The record and the abstract were read, not the text.'

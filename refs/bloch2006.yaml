@@ -1,0 +1,10 @@
+key: bloch2006
+type: web
+authors: [Joshua Bloch]
+title: 'Extra, Extra - Read All About It: Nearly All Binary Searches and Mergesorts are Broken'
+publisher: 'Google Research Blog'
+url: https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/
+year: 2006
+accessed: 2026-12-29
+open: true
+note: 'The sum of low and high can overflow; about nine years in the library of Java; quotes Jon Bentley on 1946 and 1962.'

@@ -1,0 +1,11 @@
+key: bickel2008extrema
+type: article
+authors: ['Peter J. Bickel', 'Anat Sakov']
+title: 'On the choice of m in the m out of n bootstrap and confidence bounds for extrema'
+journal: Statistica Sinica
+volume: 18
+year: 2008
+pages: '967-985'
+url: https://www.stat.berkeley.edu/~bickel/BS2008SS.pdf
+open: true
+note: 'Says that the usual bootstrap fails for the distribution of the maximum of a uniform sample, and takes smaller resamples instead.'

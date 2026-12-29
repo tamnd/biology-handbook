@@ -1,0 +1,26 @@
+seed 20270101, 50 letters of 100 are G or C
+
+10000 times: read codons until the first stop
+mean number of codons, with the stop: 21.54 (exact 21.33)
+no stop in the first 100 codons: 98 times (exact mean 82.2)
+longest reading: 303 codons
+
+  1 to 10   3714 #####################################
+ 11 to 20   2407 ########################
+ 21 to 30   1508 ###############
+ 31 to 40    912 #########
+ 41 to 50    551 ######
+ 51 to 60    339 ###
+ 61 to 70    215 ##
+ 71 to 80    134 #
+ 81 to 90     76 #
+91 to 100     46
+ over 100     98 #
+
+open frames in random strands of 48502 letters
+codons     first strand  mean of 100   exact mean
+ 20 or more         462         456.72     455.57
+ 50 or more         132         106.04     107.71
+100 or more          14           9.86       9.74
+150 or more           0           0.86       0.88
+200 or more           0           0.04       0.08

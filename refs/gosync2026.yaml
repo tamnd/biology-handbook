@@ -1,0 +1,10 @@
+key: gosync2026
+type: web
+authors: ['The Go Authors']
+title: 'Package sync'
+publisher: 'pkg.go.dev'
+url: https://pkg.go.dev/sync
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'WaitGroup with Go (added in Go 1.25) and Wait.'

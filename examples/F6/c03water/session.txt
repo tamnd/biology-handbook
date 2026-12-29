@@ -1,0 +1,10 @@
+# Sessions of c03water. The machine writes the output.
+
+// region run
+$ go run .
+pot 0 waits
+pot 1 waits
+pot 2 gets some water
+pot 3 gets some water
+pot 4 gets much water
+// endregion

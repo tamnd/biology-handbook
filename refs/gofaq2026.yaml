@@ -1,0 +1,10 @@
+key: gofaq2026
+type: web
+authors: ['The Go Authors']
+title: 'Frequently Asked Questions (FAQ)'
+publisher: 'go.dev'
+url: https://go.dev/doc/faq
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'Origins of the project in 2007, public since November 2009, and why a small program makes a large file.'

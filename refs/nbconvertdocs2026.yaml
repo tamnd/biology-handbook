@@ -1,0 +1,10 @@
+key: nbconvertdocs2026
+type: web
+authors: ['Project Jupyter']
+title: 'nbconvert documentation: Executing notebooks'
+publisher: 'nbconvert.readthedocs.io'
+url: https://nbconvert.readthedocs.io/en/latest/execute_api.html
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'Read for the command that executes a notebook. By default an error stops the execution.'

@@ -1,0 +1,10 @@
+key: ghworkflows2026
+type: web
+authors: ['GitHub Docs']
+title: 'Understanding GitHub Actions'
+publisher: 'docs.github.com'
+url: https://docs.github.com/en/actions/get-started/understand-github-actions
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'The part on workflows was read: a workflow is a file in .github/workflows and runs at an event such as a push.'

@@ -1,0 +1,10 @@
+key: goinstall2026
+type: web
+authors: ['The Go Authors']
+title: 'Download and install'
+publisher: 'go.dev'
+url: https://go.dev/doc/install
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'The steps for three kinds of computer, and go version as the test.'

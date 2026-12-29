@@ -1,0 +1,13 @@
+# Sessions of c03drawer. The machine writes the output.
+
+// region run
+$ go run .
+4983 beans of 10000 are heavy enough to sow
+// endregion
+
+#$ mkdir ../wrong && cp go.mod ../wrong/ && cp testdata/inside.go.txt ../wrong/main.go && cd ../wrong
+// region inside-run
+$ go run main.go
+# command-line-arguments
+./main.go:13:14: undefined: heavy
+// endregion

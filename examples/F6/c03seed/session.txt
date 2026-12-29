@@ -1,0 +1,20 @@
+# Sessions of c03seed. The machine writes the output.
+
+// region run
+$ go run .
+sow it
+// endregion
+
+#$ mkdir ../wrong && cp go.mod ../wrong/ && cp testdata/else.go.txt ../wrong/main.go && cp testdata/equal.go.txt ../wrong/equal.go.txt && cd ../wrong
+// region else-run
+$ go run main.go
+# command-line-arguments
+./main.go:13:2: syntax error: unexpected keyword else, expected }
+// endregion
+
+#$ cp equal.go.txt main.go
+// region equal-run
+$ go run main.go
+# command-line-arguments
+./main.go:8:11: syntax error: cannot use assignment holes = 0 as value
+// endregion

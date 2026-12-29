@@ -1,0 +1,22 @@
+// region run
+$ go run .
+40 38
+39 0
+true
+4 255
+2.7e+08 1 4 0
+// endregion
+
+#$ sed -E '/^\s*\/\/ (region|endregion)/d' testdata/half.go > main.go
+// region half
+$ go run .
+# solclaims
+./main.go:7:22: 0.5 (untyped float constant) truncated to int
+// endregion
+
+#$ sed -E '/^\s*\/\/ (region|endregion)/d' testdata/cut.go > main.go
+// region cut
+$ go run .
+# solclaims
+./main.go:6:18: cannot convert 39.9 (untyped float constant) to type int
+// endregion

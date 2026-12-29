@@ -1,0 +1,14 @@
+package main
+
+import "fmt"
+
+func main() {
+	for seed := range 10000 {
+		heavy := 0
+		massMilligrams := 200 + seed*93%301
+		if massMilligrams > 350 {
+			heavy++
+		}
+	}
+	fmt.Println(heavy, "beans of 10000 are heavy enough to sow")
+}

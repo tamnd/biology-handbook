@@ -1,0 +1,12 @@
+key: harris2020
+type: article
+authors: ['Charles R. Harris', 'K. Jarrod Millman', 'Stéfan J. van der Walt', 'et al.']
+title: 'Array programming with NumPy'
+journal: 'Nature'
+volume: 585
+number: 7825
+year: 2020
+pages: '357-362'
+doi: 10.1038/s41586-020-2649-2
+open: true
+note: 'A review of the ideas of the array by its makers.'

@@ -1,0 +1,34 @@
+code: F6
+title: Lập trình cho nhà sinh học
+slug: programming-for-biologists
+source: content/F6-programming-for-biologists/volume.yaml
+source_hash: "93955d70"
+translator: agent:f6-setup
+reviewed_by: ""
+description: >-
+  Một bảng tính có thể biến tên của một gene thành ngày tháng, và nhiều năm không ai nhận ra. Một chương trình ngắn làm cùng một việc hai lần theo cùng một cách, và nó báo được khi có gì sai. Tập sách này bắt đầu từ con số không và dạy một ngôn ngữ nhỏ, Go, với sinh vật ngay từ trang đầu: tế bào phân chia, DNA trong một vòng lặp, chim cánh cụt trong một bảng có ô trống, các đoạn đọc của một virus kèm mức nghi ngờ của máy ở từng chữ cái. Bạn viết hàm và kiểm thử chúng, đọc tệp do người khác làm ra, vẽ mọi điểm dữ liệu, gieo xúc xắc một trăm nghìn lần, rồi dựng một thế giới nhỏ và tìm ra quy tắc mà bạn không định viết. Sau đó bạn đọc cùng một phép phân tích bằng Python và bằng R, vì người khác viết bằng hai ngôn ngữ đó. Cuối cùng, bạn có một chương trình kèm kiểm thử, đọc một bộ dữ liệu công khai, trả lời một câu hỏi, vẽ hình, và cho cùng một kết quả trên máy tính của một người xa lạ.
+level: undergraduate
+year: 2
+budget: 360
+prerequisites: [F4]
+math3: []
+physics3: []
+lean_lib: F6
+status: draft
+chapters:
+  - 01-hello-cell
+  - 02-names-and-numbers
+  - 03-choices-and-loops
+  - 04-functions
+  - 05-many-things
+  - 06-tests
+  - 07-files-and-tables
+  - 08-sequences
+  - 09-quality
+  - 10-pictures-of-data
+  - 11-dice
+  - 12-a-small-world
+  - 13-speed
+  - 14-reading-python
+  - 15-reading-r
+  - 16-leaving-a-trail

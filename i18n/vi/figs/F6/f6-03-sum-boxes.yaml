@@ -1,0 +1,15 @@
+# F6, Chapter 3, fig:f6-03-sum-boxes. The box sum, emptied once and in each round.
+"\\textbf{round 1}": "\\textbf{vòng 1}"
+"\\textbf{round 2}": "\\textbf{vòng 2}"
+"\\textbf{round 3}": "\\textbf{vòng 3}"
+"\\textbf{round 4}": "\\textbf{vòng 4}"
+"bean": "hạt đậu"
+"emptied once,": "làm rỗng một lần,"
+"before the loop": "trước vòng lặp"
+"emptied": "làm rỗng"
+"in each round": "trong mỗi vòng"
+'200 mg': '200 mg'
+'293 mg': '293 mg'
+'386 mg': '386 mg'
+'479 mg': '479 mg'
+'\texttt{sum}': '\texttt{sum}'

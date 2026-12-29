@@ -1,0 +1,6 @@
+# Sessions of c03falseclasses. The machine writes the output.
+
+// region run
+$ go run .
+middle
+// endregion

@@ -1,0 +1,11 @@
+key: samuel2024
+type: article
+authors: [Sheeba Samuel, Daniel Mietchen]
+title: 'Computational reproducibility of Jupyter notebooks from biomedical publications'
+journal: GigaScience
+volume: 13
+year: 2024
+pages: giad113
+doi: 10.1093/gigascience/giad113
+open: true
+note: 'Counts of the rerun of 2023: 22,578 notebooks in Python, 15,817 tried, 10,388 with all dependencies installed, 1,203 without an error, 879 with the same results. The abstract and the parts on success and on exceptions were read.'

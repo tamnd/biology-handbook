@@ -1,0 +1,10 @@
+key: pandasdocs2026
+type: web
+authors: ['The pandas development team']
+title: 'pandas documentation: user guide'
+publisher: 'pandas.pydata.org'
+url: https://pandas.pydata.org/docs/user_guide/io.html
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'Read for the 19 cell texts that read_csv takes as missing by default, with the pages on missing data, groupby (dropna is True by default) and Series.std (divides by N - 1).'

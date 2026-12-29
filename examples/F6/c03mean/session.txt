@@ -1,0 +1,7 @@
+# Sessions of c03mean. The machine writes the output.
+
+// region run
+$ go run .
+sum:  3499923 mg
+mean: 349.99 mg
+// endregion

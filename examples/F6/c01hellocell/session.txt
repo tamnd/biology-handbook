@@ -1,0 +1,95 @@
+#nomod
+# Chapter 1: the reader makes the go.mod, runs the first program, reads errors and builds the file.
+#$ sed -E '/^\s*\/\/ (region|endregion)/d' main.go | sed '${/^$/d}' > ../good.go
+
+// region version
+$ go version
+go version go1.27.5 linux/amd64
+// endregion
+
+// region first-run
+$ go mod init hellocell
+go: creating new go.mod: module hellocell
+go: to add module requirements and sums:
+	go mod tidy
+$ go run .
+Hello, cell
+// endregion
+
+#$ sed 's/cell/yeast/' ../good.go > main.go
+// region one-word
+$ go run .
+Hello, yeast
+// endregion
+
+#$ sed -E '/^\s*\/\/ (region|endregion)/d' testdata/printn.go > main.go
+// region error-printn
+$ go run .
+# hellocell
+./main.go:6:6: undefined: fmt.Printn
+// endregion
+
+#$ sed -E '/^\s*\/\/ (region|endregion)/d' testdata/quote.go.txt > main.go
+// region error-quote
+$ go run .
+# hellocell
+./main.go:6:27: newline in string
+./main.go:6:27: syntax error: unexpected newline in argument list; possibly missing comma or )
+// endregion
+
+#$ sed -E '/^\s*\/\/ (region|endregion)/d' testdata/noimport.go > main.go
+// region error-noimport
+$ go run .
+# hellocell
+./main.go:4:2: undefined: fmt
+// endregion
+
+#$ sed -E '/^\s*\/\/ (region|endregion)/d' testdata/curly.go.txt > main.go
+// region error-curly
+$ go run .
+# hellocell
+./main.go:6:14: invalid character U+201C '“' in identifier
+./main.go:6:28: invalid character U+201D '”' in identifier
+// endregion
+
+#$ sed -E '/^\s*\/\/ (region|endregion)/d' testdata/untidy.go.txt > main.go
+// region tidy
+$ gofmt -w main.go
+$ cat main.go
+package main
+
+import "fmt"
+
+func main() {
+	fmt.Println("Hello, cell")
+	fmt.Println("Hello, bud")
+}
+// endregion
+
+#$ mv testdata main_test.go ..
+#$ cp ../good.go main.go
+// region build
+$ go build
+$ ls
+go.mod
+hellocell
+main.go
+$ ./hellocell
+Hello, cell
+// endregion
+
+// region sizes
+$ wc -c main.go hellocell
+     72 main.go
+2342281 hellocell
+2342353 total
+// endregion
+
+#$ sed -i 's/cell/yeast/' main.go
+// region old-file
+$ ./hellocell
+Hello, cell
+$ go build
+$ ./hellocell
+Hello, yeast
+// endregion

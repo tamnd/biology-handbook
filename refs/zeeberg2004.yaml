@@ -1,0 +1,11 @@
+key: zeeberg2004
+type: article
+authors: ['B. R. Zeeberg', 'J. Riss', 'D. W. Kane', 'K. J. Bussey', 'E. Uchio', 'W. M. Linehan', 'J. C. Barrett', 'J. N. Weinstein']
+title: 'Mistaken identifiers: Gene name errors can be introduced inadvertently when using Excel in bioinformatics'
+journal: 'BMC Bioinformatics'
+volume: 5
+year: 2004
+pages: '80'
+doi: 10.1186/1471-2105-5-80
+open: true
+note: 'The abstract was read: dates and floating-point numbers in place of gene names, and the change cannot be undone.'

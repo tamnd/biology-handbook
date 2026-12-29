@@ -1,0 +1,10 @@
+key: jupyterdocs2026
+type: web
+authors: ['Project Jupyter']
+title: 'Project Jupyter documentation: What is Jupyter?'
+publisher: 'docs.jupyter.org'
+url: https://docs.jupyter.org/en/latest/what_is_jupyter.html
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'Read for the kernel, which keeps the variables between the runs of cells. The page of installing is jupyter.org/install, and jupyter.org/about gives the origin in the IPython project in 2014.'

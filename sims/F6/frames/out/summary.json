@@ -1,0 +1,19 @@
+{
+  "expected_codons_to_stop": 21.333333333333332,
+  "gc_percent": 50,
+  "letters": 48502,
+  "longest_reading": 303,
+  "mean_codons_to_stop": 21.5409,
+  "mean_open_frames_at_least": {
+    "100": 9.86,
+    "150": 0.86,
+    "20": 456.72,
+    "200": 0.04,
+    "50": 106.04
+  },
+  "readings": 10000,
+  "readings_over_100_codons": 98,
+  "seed": 20270101,
+  "simulated": true,
+  "strands": 100
+}

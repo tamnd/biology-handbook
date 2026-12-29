@@ -1,0 +1,9 @@
+# F6, Chapter 1, fig:f6-01-source-to-machine. The two ways out of the compiler.
+"compiler": "trình biên dịch"
+"for people": "cho người đọc"
+"for the machine": "cho máy"
+"run": "chạy"
+"a message and no program": "một thông báo, không có chương trình"
+"\\texttt{main.go}": "\\texttt{main.go}"
+"\\texttt{hellocell}": "\\texttt{hellocell}"
+"\\texttt{Hello,~cell}": "\\texttt{Hello,~cell}"

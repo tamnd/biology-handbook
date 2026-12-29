@@ -1,0 +1,10 @@
+key: amdahl1967
+type: chapter
+authors: ['G. M. Amdahl']
+title: 'Validity of the single processor approach to achieving large scale computing capabilities'
+publisher: ACM Press
+year: 1967
+pages: '483'
+doi: 10.1145/1465482.1465560
+open: false
+note: 'In the Proceedings of the April 18-20, 1967, spring joint computer conference. The record was read, not the text.'

@@ -1,0 +1,12 @@
+key: altschul1997
+type: article
+authors: ['S. F. Altschul', 'T. L. Madden', 'A. A. Schäffer', 'J. Zhang', 'Z. Zhang', 'W. Miller', 'D. J. Lipman']
+title: 'Gapped BLAST and PSI-BLAST: a new generation of protein database search programs'
+journal: Nucleic Acids Research
+volume: 25
+number: 17
+year: 1997
+pages: '3389-3402'
+doi: 10.1093/nar/25.17.3389
+open: false
+note: 'The abstract was read: word hits trigger the extension, and the gapped program runs at about three times the speed of the original.'

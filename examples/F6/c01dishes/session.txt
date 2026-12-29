@@ -1,0 +1,9 @@
+#nomod
+#$ go mod init dishes
+
+// region run
+$ go run .
+Dish A: sugar, 30 °C
+
+Dish C: no sugar, 30 °C
+// endregion

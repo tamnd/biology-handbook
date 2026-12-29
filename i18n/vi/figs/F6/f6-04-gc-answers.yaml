@@ -1,0 +1,7 @@
+# F6, Chapter 4, fig:f6-04-gc-answers. Three texts and the answers of two functions.
+"\\textbf{the text}": "\\textbf{văn bản}"
+"\\textbf{number only}": "\\textbf{chỉ có số}"
+"\\textbf{number or error}": "\\textbf{số hoặc lỗi}"
+"letter N at place 7": "chữ N ở vị trí 7"
+"the sequence is empty": "trình tự rỗng"
+"\\texttt{NaN}": "\\texttt{NaN}"

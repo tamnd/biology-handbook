@@ -1,0 +1,12 @@
+key: ihaka1996
+type: article
+authors: ['Ross Ihaka', 'Robert Gentleman']
+title: 'R: A Language for Data Analysis and Graphics'
+journal: 'Journal of Computational and Graphical Statistics'
+volume: 5
+number: 3
+year: 1996
+pages: '299-314'
+doi: 10.1080/10618600.1996.10474713
+open: false
+note: 'The record was read, not the text.'

@@ -1,0 +1,10 @@
+key: gocsv2026
+type: web
+authors: ['The Go Authors']
+title: 'Package csv'
+publisher: 'pkg.go.dev'
+url: https://pkg.go.dev/encoding/csv
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'The page was read. It says that the package supports the format of RFC 4180, how quotes work and that each record must have as many fields as the first.'

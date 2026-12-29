@@ -1,0 +1,12 @@
+key: bickel1981bootstrap
+type: article
+authors: ['Peter J. Bickel', 'David A. Freedman']
+title: 'Some Asymptotic Theory for the Bootstrap'
+journal: The Annals of Statistics
+volume: 9
+number: 6
+year: 1981
+pages: '1196-1217'
+doi: 10.1214/aos/1176345637
+open: true
+note: 'Cases where the bootstrap works, and counter-examples. The abstract was read; Bickel and Sakov 2008 name the maximum of a uniform sample as the counter-example.'

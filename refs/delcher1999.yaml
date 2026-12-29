@@ -1,0 +1,12 @@
+key: delcher1999
+type: article
+authors: [A. L. Delcher, D. Harmon, S. Kasif, O. White, S. L. Salzberg]
+title: 'Improved microbial gene identification with GLIMMER'
+journal: Nucleic Acids Research
+volume: 27
+number: 23
+year: 1999
+pages: '4636-4641'
+doi: 10.1093/nar/27.23.4636
+open: true
+note: 'A program that learns the habits of known genes and finds more. The abstract was read, not the text.'

@@ -1,0 +1,12 @@
+key: searls2010
+type: article
+authors: ['D. B. Searls']
+title: 'The roots of bioinformatics'
+journal: PLOS Computational Biology
+volume: 6
+number: 6
+year: 2010
+pages: 'e1000809'
+doi: 10.1371/journal.pcbi.1000809
+open: true
+note: 'Quotes the thanks of Fisher (1950) to Wilkes and Wheeler, who operated the EDSAC. The passage was read at the page of the journal.'

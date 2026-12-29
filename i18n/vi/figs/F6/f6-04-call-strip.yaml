@@ -1,0 +1,11 @@
+# F6, Chapter 4, fig:f6-04-call-strip. Memory during one call, in four pictures.
+"empty": "trống"
+"(a)~the call": "(a)~gọi hàm"
+"(b)~the work": "(b)~tính"
+"(c)~the return": "(c)~trả về"
+"(d)~after": "(d)~sau đó"
+"\\texttt{main}": "\\texttt{main}"
+"\\texttt{ballSizes}": "\\texttt{ballSizes}"
+"\\texttt{widthMicro}": "\\texttt{widthMicro}"
+"\\texttt{surface}": "\\texttt{surface}"
+"\\texttt{volume}": "\\texttt{volume}"

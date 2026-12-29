@@ -1,0 +1,4 @@
+// region run
+$ go run .
+share that sprouted: 0
+// endregion

@@ -1,0 +1,10 @@
+key: gorace2026
+type: web
+authors: ['The Go Authors']
+title: 'Data Race Detector'
+publisher: 'The Go Project'
+url: https://go.dev/doc/articles/race_detector
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'Definition of a data race; finds only races that happen while the program runs; time 2 to 20 times longer.'

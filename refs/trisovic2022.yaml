@@ -1,0 +1,12 @@
+key: trisovic2022
+type: article
+authors: [Ana Trisovic, Matthew K. Lau, Thomas Pasquier, Mercè Crosas]
+title: 'A large-scale study on research code quality and execution'
+journal: Scientific Data
+volume: 9
+number: 1
+year: 2022
+pages: '60'
+doi: 10.1038/s41597-022-01143-6
+open: true
+note: 'More than 9000 files in R of 2010 to 2020: 74 per cent stopped with an error, and 56 per cent after an automatic cleaning. The abstract was read.'

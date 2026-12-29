@@ -1,0 +1,12 @@
+key: perez2007
+type: article
+authors: ['Fernando Pérez', 'Brian E. Granger']
+title: 'IPython: A System for Interactive Scientific Computing'
+journal: 'Computing in Science & Engineering'
+volume: 9
+number: 3
+year: 2007
+pages: '21-29'
+doi: 10.1109/MCSE.2007.53
+open: false
+note: 'The system from which the Jupyter Notebook grew. The record was read.'

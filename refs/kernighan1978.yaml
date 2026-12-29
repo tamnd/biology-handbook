@@ -1,0 +1,8 @@
+key: kernighan1978
+type: book
+authors: ['Brian W. Kernighan', 'Dennis M. Ritchie']
+title: 'The C Programming Language'
+publisher: 'Prentice-Hall'
+year: 1978
+open: false
+note: 'The record was read, not the text.'

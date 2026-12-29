@@ -1,0 +1,30 @@
+code: F6
+title: Programming for Biologists
+slug: programming-for-biologists
+description: >-
+  A spreadsheet can turn the name of a gene into a date, and nobody notices for years. A short program does the same work twice in the same way, and it can say when something is wrong. This volume starts from nothing and teaches one small language, Go, with living things from the first page: cells that divide, DNA in a loop, penguins in a table with gaps, the reads of a virus with the doubt of the machine in each letter. You write functions and test them, read files that other people made, draw all the points, throw dice a hundred thousand times, and build a small world and look for the rule that you did not mean to write. Then you read the same analysis in Python and in R, because other people write in them. At the end you have a program with tests that reads a public data set, answers one question, draws the figure, and gives the same result on the computer of a stranger.
+level: undergraduate
+year: 2
+budget: 360
+prerequisites: [F4]
+math3: []
+physics3: []
+lean_lib: F6
+status: draft
+chapters:
+  - 01-hello-cell
+  - 02-names-and-numbers
+  - 03-choices-and-loops
+  - 04-functions
+  - 05-many-things
+  - 06-tests
+  - 07-files-and-tables
+  - 08-sequences
+  - 09-quality
+  - 10-pictures-of-data
+  - 11-dice
+  - 12-a-small-world
+  - 13-speed
+  - 14-reading-python
+  - 15-reading-r
+  - 16-leaving-a-trail

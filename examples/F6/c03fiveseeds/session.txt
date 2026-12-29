@@ -1,0 +1,10 @@
+# Sessions of c03fiveseeds. The machine writes the output.
+
+// region run
+$ go run .
+bean 0 has 200 mg
+bean 1 has 293 mg
+bean 2 has 386 mg
+bean 3 has 479 mg
+bean 4 has 271 mg
+// endregion

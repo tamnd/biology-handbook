@@ -1,0 +1,6 @@
+// region run
+$ go run .
+0.83
+0.00
+NaN
+// endregion

@@ -1,0 +1,13 @@
+#nomod
+#$ go mod init yeast
+
+// region run
+$ go run .
+     .--.
+    (    )
+   .-====-.
+  (        )
+ (    ()    )
+  (        )
+   '------'
+// endregion

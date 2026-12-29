@@ -1,0 +1,11 @@
+key: carr2020
+type: article
+authors: ['C. E. Carr', 'N. C. Bryan', 'K. N. Saboda', 'S. A. Bhattaru', 'G. Ruvkun', 'M. T. Zuber']
+title: 'Nanopore sequencing at Mars, Europa, and microgravity conditions'
+journal: NPJ Microgravity
+volume: 6
+year: 2020
+pages: '24'
+doi: 10.1038/s41526-020-00113-9
+open: true
+note: 'The methods list the four letters in which a sold DNA of phage lambda differs from the reference sequence: 37589 C to T, 37742 C to T, 43082 G to A and 45352 G to A. The sentence was read in the open copy at Europe PMC.'

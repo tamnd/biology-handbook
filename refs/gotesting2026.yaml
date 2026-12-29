@@ -1,0 +1,10 @@
+key: gotesting2026
+type: web
+authors: ['The Go Authors']
+title: 'Package testing'
+publisher: 'pkg.go.dev'
+url: https://pkg.go.dev/testing
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'Test functions, Errorf, Fatalf, Run, and the file name that ends in _test.go.'

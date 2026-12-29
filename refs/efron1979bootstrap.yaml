@@ -1,0 +1,12 @@
+key: efron1979bootstrap
+type: article
+authors: ['Bradley Efron']
+title: 'Bootstrap Methods: Another Look at the Jackknife'
+journal: The Annals of Statistics
+volume: 7
+number: 1
+year: 1979
+pages: '1-26'
+doi: 10.1214/aos/1176344552
+open: true
+note: 'The paper that named the bootstrap. The abstract was read, not the text.'

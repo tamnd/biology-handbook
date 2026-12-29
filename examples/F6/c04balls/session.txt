@@ -1,0 +1,8 @@
+// region run
+$ go run .
+0.025  240.0000  ribosome
+1  6.0000  round bacterium
+5  1.2000  yeast
+120  0.0500  human egg
+1250  0.0048  frog egg
+// endregion

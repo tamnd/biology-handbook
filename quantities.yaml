@@ -288,6 +288,24 @@
   unit: 1/s
   home: F5
 
+# F6 Programming for Biologists
+
+- symbol: p
+  name: chance that a letter of a read is wrong
+  dim: 1
+  unit: 1
+  home: F6/09-quality
+- symbol: Q
+  name: Phred score of a letter
+  dim: 1
+  unit: 1
+  home: F6/09-quality
+- symbol: L
+  name: number of letters in a read
+  dim: 1
+  unit: 1
+  home: F6/09-quality
+
 
 - symbol: '\mathrm{pI}'
   name: isoelectric point

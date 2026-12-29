@@ -1,0 +1,6 @@
+# Sessions of c03falsepercent. The machine writes the output.
+
+// region run
+$ go run .
+0 percent of the letters are G or C
+// endregion

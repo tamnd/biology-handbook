@@ -1,0 +1,9 @@
+key: donovan2015
+type: book
+authors: ['Alan A. A. Donovan', 'Brian W. Kernighan']
+title: The Go Programming Language
+publisher: Addison-Wesley
+year: 2015
+isbn: 9780134190440
+open: false
+note: 'The record of the book was read, not the text.'

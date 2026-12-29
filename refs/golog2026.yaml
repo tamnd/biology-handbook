@@ -1,0 +1,10 @@
+key: golog2026
+type: web
+authors: ['The Go Authors']
+title: 'Package log'
+publisher: 'pkg.go.dev'
+url: https://pkg.go.dev/log
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'The page was read for Fatal and SetFlags. The standard logger writes to standard error.'

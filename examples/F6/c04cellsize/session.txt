@@ -1,0 +1,11 @@
+// region run
+$ go run .
+bacterium 0.52
+yeast     65.45
+human egg 904778.68
+// endregion
+#$ mkdir ../ratio && cp testdata/ratio.go ../ratio/main.go
+// region ratio
+$ go run ../ratio/main.go
+13824
+// endregion

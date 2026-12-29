@@ -1,0 +1,13 @@
+// region program
+package main
+
+import "fmt"
+
+func main() {
+	holes := 0
+	if holes = 0 {
+		fmt.Println("a whole bean")
+	}
+}
+
+// endregion

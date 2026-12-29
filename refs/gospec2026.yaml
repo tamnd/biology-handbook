@@ -1,0 +1,10 @@
+key: gospec2026
+type: web
+authors: [The Go Authors]
+title: 'The Go Programming Language Specification'
+publisher: 'The Go Project'
+url: https://go.dev/ref/spec
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'Read: numeric types, constants, constant expressions ("always evaluated exactly"), integer operators, integer overflow, conversions, the length of a string and short variable declarations.'

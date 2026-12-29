@@ -1,0 +1,10 @@
+key: gitrevert2026
+type: web
+authors: ['The Git Project']
+title: 'git-revert, documentation'
+publisher: 'git-scm.com'
+url: https://git-scm.com/docs/git-revert
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'The page was read: git revert records new commits that take back the changes of earlier ones.'

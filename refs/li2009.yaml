@@ -1,0 +1,12 @@
+key: li2009
+type: article
+authors: ['H. Li', 'R. Durbin']
+title: 'Fast and accurate short read alignment with Burrows-Wheeler transform'
+journal: Bioinformatics
+volume: 25
+number: 14
+year: 2009
+pages: '1754-1760'
+doi: 10.1093/bioinformatics/btp324
+open: true
+note: 'Read at PubMed Central: about 2.3 GB of memory for a human genome, and 10 to 20 times faster than MAQ with similar accuracy.'

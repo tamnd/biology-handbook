@@ -1,0 +1,12 @@
+key: wickham2014
+type: article
+authors: ['Hadley Wickham']
+title: 'Tidy Data'
+journal: Journal of Statistical Software
+volume: 59
+number: 10
+year: 2014
+pages: '1-23'
+doi: 10.18637/jss.v059.i10
+open: true
+note: 'The page of the journal with the abstract was read, not the full text.'

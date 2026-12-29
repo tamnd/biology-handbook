@@ -1,0 +1,10 @@
+key: githistory2014
+type: web
+authors: ['S. Chacon and B. Straub']
+title: 'Pro Git, Section 1.2, A Short History of Git'
+publisher: 'git-scm.com'
+url: https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git
+year: 2014
+accessed: 2026-12-29
+open: true
+note: 'The page was read: git began in 2005 as the tool of the people who write the Linux kernel.'

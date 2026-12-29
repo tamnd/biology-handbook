@@ -1,0 +1,10 @@
+key: gostrconv2026
+type: web
+authors: ['The Go Authors']
+title: 'Package strconv'
+publisher: 'pkg.go.dev'
+url: https://pkg.go.dev/strconv
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'The page was read for ParseFloat, which accepts the words NaN and Inf in capital or small letters.'

@@ -1,0 +1,26 @@
+#nomod
+#$ go mod init repair
+
+#$ mv main.go ../good.go
+#$ sed -E '/^\s*\/\/ (region|endregion)/d' testdata/first.go.txt > main.go
+// region first
+$ go run .
+# repair
+./main.go:7:21: syntax error: unexpected newline in argument list; possibly missing comma or )
+// endregion
+
+#$ sed -E '/^\s*\/\/ (region|endregion)/d' testdata/second.go > main.go
+// region second
+$ go run .
+# repair
+./main.go:6:6: undefined: fmt.println (but have Println)
+// endregion
+
+#$ mv ../good.go main.go
+// region run
+$ go run .
+Egg
+Larva
+Pupa
+Adult
+// endregion

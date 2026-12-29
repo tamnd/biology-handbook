@@ -1,0 +1,10 @@
+key: gerrandmaps2013
+type: web
+authors: [Andrew Gerrand]
+title: 'Go maps in action'
+publisher: 'The Go Blog'
+url: https://go.dev/blog/maps
+year: 2013
+accessed: 2026-12-29
+open: true
+note: 'The map type of Go implements a hash table; maps are not safe for concurrent use.'

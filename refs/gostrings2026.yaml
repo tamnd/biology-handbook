@@ -1,0 +1,10 @@
+key: gostrings2026
+type: web
+authors: ['The Go Authors']
+title: 'Package strings'
+publisher: 'Go'
+year: 2026
+url: https://pkg.go.dev/strings
+accessed: 2026-12-29
+open: true
+note: 'The list of the tools of the package strings, with examples.'

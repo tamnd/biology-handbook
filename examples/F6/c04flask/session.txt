@@ -1,0 +1,5 @@
+// region run
+$ go run .
+one doubling in 89 min
+no answer: doubling time: no growth from 2100000 to 520000
+// endregion

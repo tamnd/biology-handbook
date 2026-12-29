@@ -1,0 +1,11 @@
+key: horst2020
+type: web
+authors: ['A. M. Horst', 'A. P. Hill', 'K. B. Gorman']
+title: 'palmerpenguins: Palmer Archipelago (Antarctica) penguin data'
+publisher: 'R package version 0.1.0'
+url: https://allisonhorst.github.io/palmerpenguins/
+doi: 10.5281/zenodo.3960218
+year: 2020
+accessed: 2026-12-29
+open: true
+note: 'The raw table, under CC0, is in data/F6/penguins.'

@@ -1,0 +1,10 @@
+key: gomath2026
+type: web
+authors: [The Go Authors]
+title: 'Package math'
+publisher: 'The Go Project'
+url: https://pkg.go.dev/math
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'Read for Go 1.27.5: Abs, Sqrt, Pi, MaxInt64 (9223372036854775807) and MaxFloat64 (about 1.8e308).'

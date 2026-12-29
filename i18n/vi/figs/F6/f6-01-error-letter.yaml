@@ -1,0 +1,8 @@
+# F6, Chapter 1, fig:f6-01-error-letter. The message as an address on an envelope.
+"the file": "tệp"
+"the line": "dòng"
+"the sign": "kí hiệu"
+"what the machine could not accept": "điều mà máy không chấp nhận được"
+"from the compiler": "người gửi: trình biên dịch"
+"to you": "người nhận: bạn"
+"\\texttt{./main.go:6:6:~undefined:~fmt.Printn}": "\\texttt{./main.go:6:6:~undefined:~fmt.Printn}"

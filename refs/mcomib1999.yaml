@@ -1,0 +1,10 @@
+key: mcomib1999
+type: web
+authors: [Mars Climate Orbiter Mishap Investigation Board]
+title: 'Mars Climate Orbiter Mishap Investigation Board Phase I Report'
+publisher: 'NASA'
+url: https://discovery.larc.nasa.gov/PDF_FILES/MCO_report_2.pdf
+year: 1999
+accessed: 2026-12-29
+open: true
+note: 'The report of 10 November 1999. Root cause: failure to use metric units in the coding of the ground software file Small Forces. One pound force is 4.45 newtons. The parts on the cause were read.'

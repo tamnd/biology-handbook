@@ -1,0 +1,13 @@
+# F6, Chapter 4, fig:f6-04-summary. What goes in, what stays behind, and the two ways out.
+"the original stays": "bản gốc ở lại"
+"copy": "bản sao"
+"letter N at place 7": "chữ N ở vị trí 7"
+"use the number": "dùng con số"
+"read the reason": "đọc lí do"
+"\\texttt{main}": "\\texttt{main}"
+"\\texttt{gcFraction}": "\\texttt{gcFraction}"
+"\\texttt{// the share of G and C}": "\\texttt{// the share of G and C}"
+"\\texttt{nil}": "\\texttt{nil}"
+"\\texttt{err != nil}": "\\texttt{err != nil}"
+"\\texttt{false}": "\\texttt{false}"
+"\\texttt{true}": "\\texttt{true}"

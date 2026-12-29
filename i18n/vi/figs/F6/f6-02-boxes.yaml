@@ -1,0 +1,10 @@
+# F6, Chapter 2, fig:f6-02-boxes
+"the line": "dòng lệnh"
+"the memory after it": "bộ nhớ sau dòng đó"
+"the screen": "màn hình"
+"\\texttt{massGrams := 3950}": "\\texttt{massGrams := 3950}"
+"\\texttt{massGrams}": "\\texttt{massGrams}"
+"\\texttt{bagGrams := 150}": "\\texttt{bagGrams := 150}"
+"\\texttt{bagGrams}": "\\texttt{bagGrams}"
+"\\texttt{massGrams = massGrams - bagGrams}": "\\texttt{massGrams = massGrams - bagGrams}"
+"\\texttt{fmt.Println(massGrams, \\textquotedbl{}g\\textquotedbl{})}": "\\texttt{fmt.Println(massGrams, \\textquotedbl{}g\\textquotedbl{})}"

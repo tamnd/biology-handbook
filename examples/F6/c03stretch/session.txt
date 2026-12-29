@@ -1,0 +1,6 @@
+# Sessions of c03stretch. The machine writes the output.
+
+// region run
+$ go run .
+4
+// endregion

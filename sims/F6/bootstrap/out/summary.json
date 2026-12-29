@@ -1,0 +1,14 @@
+{
+  "expected_variance": 25512.5,
+  "high_95": 5290,
+  "low_95": 4665,
+  "mean_of_resamples": 4974.0355,
+  "of_the_sample": 4975,
+  "rounds": 10000,
+  "sample_variance_divisor_n": 255125,
+  "seed": 20270101,
+  "simulated": true,
+  "values": 10,
+  "variance_of_resamples": 25407.087239750148,
+  "what": "mean"
+}

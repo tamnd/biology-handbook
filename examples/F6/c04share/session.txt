@@ -1,0 +1,12 @@
+// region run
+$ go run .
+0.83
+no answer: letter 'N' at place 7 is not A, C, G or T
+no answer: the sequence is empty
+// endregion
+#$ mkdir ../a && cp testdata/one.go ../a/main.go
+// region one
+$ go run ../a/main.go
+# command-line-arguments
+../a/main.go:13:11: assignment mismatch: 1 variable but gcFraction returns 2 values
+// endregion

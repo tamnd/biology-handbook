@@ -1,0 +1,10 @@
+key: goimage2026
+type: web
+authors: ['The Go Authors']
+title: 'Package image'
+publisher: The Go Project
+year: 2026
+url: https://pkg.go.dev/image
+accessed: 2026-12-29
+open: true
+note: 'The packages image, image/color, image/png and image/jpeg of the standard library: the axes of a picture increase right and down, and RGBA gives values from 0 to 65535.'

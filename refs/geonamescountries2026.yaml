@@ -1,0 +1,10 @@
+key: geonamescountries2026
+type: web
+authors: ['GeoNames']
+title: 'GeoNames: countries'
+publisher: 'geonames.org'
+url: https://www.geonames.org/countries/
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'Read for the two-letter codes of ISO 3166: NA for Namibia and ZA for South Africa.'
