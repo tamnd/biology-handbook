@@ -2152,13 +2152,13 @@
   term:
     en: centrifugation
     vi: li tâm
-  home: F7/05-spinning
+  home: F7/05-spinning/01-mud-in-a-jar-and-mud-in-a-rotor
   prerequisites: []
 - id: gel-electrophoresis
   term:
     en: gel electrophoresis
     vi: điện di trên gel
-  home: F7/07-gels
+  home: F7/07-gels/01-a-race-through-jelly
   prerequisites: []
   first_met: S19
 - id: polymerase-chain-reaction
@@ -2336,7 +2336,7 @@
   term:
     en: relative centrifugal force
     vi: lực li tâm tương đối
-  home: F7/05-spinning
+  home: F7/05-spinning/02-how-many-times-gravity
   prerequisites: [centrifugation]
 - id: sedimentation-coefficient
   term:
@@ -2344,19 +2344,19 @@
     vi: hệ số lắng
   forms:
     en: [sedimentation coefficients]
-  home: F7/05-spinning
+  home: F7/05-spinning/03-turns-per-minute-tell-too-little
   prerequisites: [relative-centrifugal-force]
 - id: differential-centrifugation
   term:
     en: differential centrifugation
     vi: li tâm phân đoạn
-  home: F7/05-spinning
+  home: F7/05-spinning/04-pellets-in-four-spins
   prerequisites: [relative-centrifugal-force]
 - id: gradient-centrifugation
   term:
     en: centrifugation in a gradient
     vi: li tâm trong gradient
-  home: F7/05-spinning
+  home: F7/05-spinning/05-a-layer-that-floats-in-sugar
   prerequisites: [relative-centrifugal-force]
 - id: marker-of-a-fraction
   term:
@@ -2364,7 +2364,7 @@
     vi: chỉ dấu của một phân đoạn
   forms:
     en: [markers of a fraction]
-  home: F7/05-spinning
+  home: F7/05-spinning/04-pellets-in-four-spins
   prerequisites: [differential-centrifugation]
 - id: theoretical-plate
   term:
@@ -2372,25 +2372,25 @@
     vi: đĩa lí thuyết
   forms:
     en: [theoretical plates]
-  home: F7/06-columns
+  home: F7/06-columns/01-three-colours-leave-one-by-one
   prerequisites: [chromatography]
 - id: ion-exchange-chromatography
   term:
     en: ion exchange chromatography
     vi: sắc ký trao đổi ion
-  home: F7/06-columns
+  home: F7/06-columns/02-held-by-charge
   prerequisites: [chromatography]
 - id: size-exclusion-chromatography
   term:
     en: size exclusion chromatography
     vi: sắc ký loại trừ kích thước
-  home: F7/06-columns
+  home: F7/06-columns/03-the-small-ones-come-last
   prerequisites: [chromatography]
 - id: affinity-chromatography
   term:
     en: affinity chromatography
     vi: sắc ký ái lực
-  home: F7/06-columns
+  home: F7/06-columns/04-a-hook-for-one-protein
   prerequisites: [chromatography]
 - id: affinity-tag
   term:
@@ -2398,32 +2398,32 @@
     vi: nhãn ái lực
   forms:
     en: [affinity tags]
-  home: F7/06-columns
+  home: F7/06-columns/05-a-tail-of-six-histidines
   prerequisites: [affinity-chromatography]
 - id: chromatographic-resolution
   term:
     en: resolution of two peaks
     vi: độ phân giải của hai đỉnh
-  home: F7/06-columns
+  home: F7/06-columns/06-two-peaks-that-touch
   prerequisites: [theoretical-plate]
 - id: size-ladder
   term:
     en: size ladder
   forms:
     en: [size ladders]
-  home: F7/07-gels
+  home: F7/07-gels/02-the-ladder-in-lane-one
   prerequisites: [gel-electrophoresis]
 - id: sds-gel
   term:
     en: SDS gel
   forms:
     en: [SDS gels]
-  home: F7/07-gels
+  home: F7/07-gels/04-proteins-in-a-coat-of-soap
   prerequisites: [gel-electrophoresis]
 - id: isoelectric-focusing
   term:
     en: isoelectric focusing
-  home: F7/07-gels
+  home: F7/07-gels/05-when-the-band-is-in-the-wrong-place
   prerequisites: [gel-electrophoresis, isoelectric-point]
 - id: absorbance
   term:
@@ -2431,13 +2431,13 @@
     vi: độ hấp thụ
   forms:
     en: [absorbances]
-  home: F7/08-light-as-a-ruler
+  home: F7/08-light-as-a-ruler/02-each-layer-takes-its-share
   prerequisites: [spectroscopy]
 - id: beer-lambert-law
   term:
     en: law of Beer and Lambert
     vi: định luật Beer và Lambert
-  home: F7/08-light-as-a-ruler
+  home: F7/08-light-as-a-ruler/02-each-layer-takes-its-share
   prerequisites: [absorbance]
 - id: molar-absorption-coefficient
   term:
@@ -2445,13 +2445,13 @@
     vi: hệ số hấp thụ mol
   forms:
     en: [molar absorption coefficients]
-  home: F7/08-light-as-a-ruler
+  home: F7/08-light-as-a-ruler/02-each-layer-takes-its-share
   prerequisites: [beer-lambert-law]
 - id: fluorescence
   term:
     en: fluorescence
     vi: huỳnh quang
-  home: F7/08-light-as-a-ruler
+  home: F7/08-light-as-a-ruler/06-light-that-comes-back-greener
   prerequisites: [absorbance]
 - id: quantum-yield
   term:
@@ -2459,19 +2459,19 @@
     vi: hiệu suất lượng tử
   forms:
     en: [quantum yields]
-  home: F7/08-light-as-a-ruler
+  home: F7/08-light-as-a-ruler/06-light-that-comes-back-greener
   prerequisites: [fluorescence]
 - id: photobleaching
   term:
     en: photobleaching
     vi: tẩy quang
-  home: F7/08-light-as-a-ruler
+  home: F7/08-light-as-a-ruler/06-light-that-comes-back-greener
   prerequisites: [fluorescence]
 - id: green-fluorescent-protein
   term:
     en: green fluorescent protein
     vi: protein huỳnh quang lục
-  home: F7/08-light-as-a-ruler
+  home: F7/08-light-as-a-ruler/07-a-jellyfish-and-a-barrel
   prerequisites: [fluorescence]
 - id: quantitative-pcr
   term:
