@@ -1,0 +1,11 @@
+#data lambda-genome/extract/lambda.fasta
+// region run
+$ go run . lambda.fasta
+this  strand, frame 1:  9 found, longest 1132 codons
+this  strand, frame 2: 14 found, longest  426 codons
+this  strand, frame 3: 14 found, longest  853 codons
+other strand, frame 1: 13 found, longest  356 codons
+other strand, frame 2:  5 found, longest  564 codons
+other strand, frame 3: 12 found, longest  419 codons
+in all: 67
+// endregion

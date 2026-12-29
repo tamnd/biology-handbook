@@ -1,0 +1,11 @@
+title: Tệp và bảng
+source: content/F6-programming-for-biologists/07-files-and-tables/chapter.yaml
+source_hash: "85ffc0e5"
+translator: agent:f6-ch07
+reviewed_by: ""
+budget: 22
+concepts: [tidy-table, missing-value]
+figures: [f6-07-opening-plate, f6-07-chapter-map, f6-07-tape, f6-07-comma-shift, f6-07-seedlings, f6-07-missing-map, f6-07-decisions, f6-07-three-groups, f6-07-summary]
+sims: []
+data: [penguins]
+sources: [bromandataorg, gobufio2026, gocsv2026, golog2026, goos2026, gorman2014, gostrconv2026, horst2020, rfc3339, rfc4180, wickham2014, wickham2023]

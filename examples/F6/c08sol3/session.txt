@@ -1,0 +1,9 @@
+#data lambda-genome/extract/lambda.fasta
+#data lambda-genes/extract/genes.csv
+// region run
+$ go run .
+GTG too: false  least  50  frames 186  genes 62 of 66
+GTG too: false  least 100  frames  67  genes 47 of 66
+GTG too: true   least  50  frames 237  genes 65 of 66
+GTG too: true   least 100  frames  83  genes 49 of 66
+// endregion

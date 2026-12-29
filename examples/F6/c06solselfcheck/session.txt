@@ -1,0 +1,5 @@
+// region pass
+$ go test
+PASS
+ok  	solselfcheck	0.019s
+// endregion

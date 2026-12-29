@@ -1,0 +1,17 @@
+# A program that passes its tests and is wrong, and what go vet sees.
+// region run
+$ go run .
+0.5833333333333334
+0.3333333333333333
+// endregion
+
+#$ cp testdata/percent.go main.go && rm main_test.go
+// region percent
+$ go run .
+%!d(float64=50) percent
+// endregion
+
+// region vet
+$ go vet
+main.go:16:14: fmt.Printf format %d has arg 100 * gcShare("TCGA") of wrong type float64
+// endregion

@@ -1,0 +1,4 @@
+// region run
+$ go run .
+[{Gentoo 211 4500} {Gentoo 230 5700}]
+// endregion

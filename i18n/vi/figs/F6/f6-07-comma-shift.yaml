@@ -1,0 +1,9 @@
+# F6, Chapter 7, fig:f6-07-comma-shift
+"flipper": "cánh chèo"
+"mass": "khối lượng"
+"\\textbf{cut at each comma}": "\\textbf{cắt ở mọi dấu phẩy}"
+"\\textbf{the quotes keep the cell whole}": "\\textbf{dấu ngoặc kép giữ ô nguyên vẹn}"
+"\\texttt{\\textquotedbl{}Adult}": "\\texttt{\\textquotedbl{}Adult}"
+"\\texttt{1 Egg Stage\\textquotedbl{}}": "\\texttt{1 Egg Stage\\textquotedbl{}}"
+"\\texttt{Yes}": "\\texttt{Yes}"
+"\\texttt{\\textquotedbl{}Adult, 1 Egg Stage\\textquotedbl{}}": "\\texttt{\\textquotedbl{}Adult, 1 Egg Stage\\textquotedbl{}}"

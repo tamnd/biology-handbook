@@ -1,0 +1,6 @@
+#data lambda-genome/extract/lambda.fasta
+// region run
+$ go run .
+letters: 49375
+A: 12335
+// endregion

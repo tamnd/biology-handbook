@@ -1,0 +1,12 @@
+// region run
+$ go run . ATGCA
+this strand:  5' ATGCA 3'
+other strand: 5' TACGT 3'
+// endregion
+#$ cp testdata/known_test.go.txt main_test.go
+// region test
+$ go test 2>&1 | head -3
+--- FAIL: TestKnownAnswer (0.00s)
+    main_test.go:8: got "TACGT", <nil>, want TGCAT
+FAIL
+// endregion

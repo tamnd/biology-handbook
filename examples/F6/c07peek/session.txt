@@ -1,0 +1,14 @@
+#data penguins/extract/penguins-raw.csv
+// region run
+$ go run . penguins-raw.csv
+1: studyName,Sample Number,Species,Region,Island,Stage,In
+2: PAL0708,1,Adelie Penguin (Pygoscelis adeliae),Anvers,T
+3: PAL0708,2,Adelie Penguin (Pygoscelis adeliae),Anvers,T
+345 lines
+// endregion
+
+// region no-file
+$ go run . penguin-raw.csv
+open penguin-raw.csv: no such file or directory
+exit status 1
+// endregion

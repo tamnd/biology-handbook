@@ -1,0 +1,12 @@
+#data penguins/extract/penguins-raw.csv
+// region run
+$ go run . penguins-raw.csv
+  2 Culmen Length (mm)
+  2 Culmen Depth (mm)
+  2 Flipper Length (mm)
+  2 Body Mass (g)
+ 11 Sex
+ 14 Delta 15 N (o/oo)
+ 13 Delta 13 C (o/oo)
+290 Comments
+// endregion

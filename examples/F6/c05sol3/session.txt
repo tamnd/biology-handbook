@@ -1,0 +1,5 @@
+// region run
+$ go run .
+[4 7 100 9]
+[4 7 5 9]
+// endregion

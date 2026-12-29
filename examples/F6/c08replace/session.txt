@@ -1,0 +1,4 @@
+// region run
+$ go run .
+AACCA
+// endregion

@@ -1,0 +1,4 @@
+// region run
+$ go run . 2>&1 | head -1
+panic: runtime error: index out of range [4] with length 4
+// endregion

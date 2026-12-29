@@ -1,0 +1,20 @@
+# Distances of tags, the rules on all codons, and a loop that starts late.
+// region run
+$ go run .
+CCAATC:  5  0  3  5
+CCAATT:  5  1  2  5
+CCCATT:  5  2  1  4
+// endregion
+
+// region rules-pass
+$ go test
+PASS
+ok  	tags	0.038s
+// endregion
+
+#$ cp testdata/late.go main.go
+// region rules-fail
+$ go test -run TestDistanceRules | head -2
+--- FAIL: TestDistanceRules (0.00s)
+    main_test.go:51: AAA and CAA: distance 0
+// endregion

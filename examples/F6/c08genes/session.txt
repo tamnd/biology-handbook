@@ -1,0 +1,11 @@
+#data lambda-genome/extract/lambda.fasta
+#data lambda-genes/extract/genes.csv
+// region run
+$ go run .
+long open frames: 67
+end at the stop of a gene: 46
+end elsewhere: 21
+longest of these: 564 codons
+genes in the record: 66
+genes with no long open frame: 19
+// endregion

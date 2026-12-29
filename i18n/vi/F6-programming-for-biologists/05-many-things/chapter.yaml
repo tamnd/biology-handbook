@@ -1,0 +1,11 @@
+title: Nhiều thứ cùng lúc
+source: content/F6-programming-for-biologists/05-many-things/chapter.yaml
+source_hash: "70405047"
+translator: agent:f6-ch05
+reviewed_by: ""
+budget: 22
+concepts: [program-slice, program-map, program-struct]
+figures: [f6-05-opening-plate, f6-05-chapter-map, f6-05-slice, f6-05-one-row, f6-05-tally, f6-05-drifted, f6-05-table, f6-05-aspen, f6-05-lab-squares, f6-05-summary]
+sims: []
+data: [aspen-quadrats]
+sources: [arrhenius1921, basset2012, condit2002, donovan2015, drakare2006, gerrandslices2011, gleason1922, gorman2014, gospec2026, horst2020]

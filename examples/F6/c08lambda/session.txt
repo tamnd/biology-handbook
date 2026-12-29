@@ -1,0 +1,17 @@
+#data lambda-genome/extract/lambda.fasta
+// region head
+$ head -3 lambda.fasta
+>ENA|J02459|J02459.1 Escherichia phage Lambda, complete genome.
+GGGCGGCGACCTCGCGGGTTTTCGCTATTTATGAAAATTTTCCGGTTTAAGGCGTTTCCG
+TTCTTCTTCGTCATAACTTAATGTTTTTATTTAAAATACCCTCTGAAAAGAAAGGAAACG
+// endregion
+// region run
+$ go run . lambda.fasta
+ENA|J02459|J02459.1 Escherichia phage Lambda, complete genome.
+letters: 48502
+A  12334
+C  11362
+G  12820
+T  11986
+other signs: 0
+// endregion

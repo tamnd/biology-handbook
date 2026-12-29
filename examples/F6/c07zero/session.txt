@@ -1,0 +1,8 @@
+// region run
+$ go run .
+3750 <nil>
+3800 <nil>
+3250 <nil>
+0 strconv.ParseFloat: parsing "NA": invalid syntax
+2700 3600
+// endregion

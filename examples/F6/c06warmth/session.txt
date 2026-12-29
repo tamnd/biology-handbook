@@ -1,0 +1,25 @@
+# The test before the code: no function, a first function, the right one.
+#$ cp main.go right.keep && cp testdata/empty.go main.go && cp testdata/one_test.go main_test.go
+// region missing
+$ go test
+# warmth [warmth.test]
+./main_test.go:6:9: undefined: degreeDays
+FAIL	warmth [build failed]
+// endregion
+
+#$ cp testdata/first.go main.go
+// region first-try
+$ go test
+--- FAIL: TestDegreeDaysColdNight (0.00s)
+    main_test.go:8: degreeDays(4, 20, 10) = 2; want 5
+FAIL
+exit status 1
+FAIL	warmth	0.006s
+// endregion
+
+#$ mv right.keep main.go
+// region pass
+$ go test
+PASS
+ok  	warmth	0.010s
+// endregion

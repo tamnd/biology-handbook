@@ -1,0 +1,10 @@
+#data lambda-genome/extract/lambda.fasta
+// region run
+$ go run . lambda.fasta
+CTA 0
+CTC 7
+CTG 62
+CTT 7
+TTA 1
+TTG 1
+// endregion

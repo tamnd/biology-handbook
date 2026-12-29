@@ -1,0 +1,13 @@
+// region run
+$ go run .
+plant,day,height_mm
+A,3,12
+A,6,31
+A,9,58
+B,3,9
+B,6,27
+B,9,
+C,3,14
+C,6,35
+C,9,66
+// endregion
