@@ -1,0 +1,10 @@
+key: nistwebbook
+type: database
+authors: [P. J. Linstrom, W. G. Mallard]
+title: "NIST Chemistry WebBook, NIST Standard Reference Database Number 69"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://webbook.nist.gov
+doi: 10.18434/T4D303
+open: true
+note: "The enthalpy of combustion of methane was read from its page: 890.7 kJ/mol (Pittam and Pilcher 1972) and 890.35 kJ/mol (Prosen and Rossini 1945), with liquid water."

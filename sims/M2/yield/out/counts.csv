@@ -1,0 +1,5 @@
+# calculated: go run ./M2/yield -nadh 10 -fadh2 6 -atp 4 -ring 8 -transport 1 -leak 0 -out M2/yield/out
+count,atp_for_nadh,atp_for_fadh2,atp_glycerol_phosphate_shuttle,atp_malate_aspartate_shuttle
+whole_protons,2.5,1.5,30,32
+ring,2.73,1.64,32.36,34.55
+old,3,2,36,38

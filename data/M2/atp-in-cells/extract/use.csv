@@ -1,0 +1,4 @@
+cell,lowest,highest,unit,bnid,source
+Escherichia coli on acetate,855,855,mmol per litre of cell water in a minute,105260,walsh1984
+human brain,0.080,0.080,mmol per litre in a second,110641,bernstein2003
+human red cell,1.0,2.0,mmol per litre of cells in an hour,,lew2017

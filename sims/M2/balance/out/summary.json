@@ -1,0 +1,21 @@
+{
+  "calculated": true,
+  "faults": 0,
+  "independent_totals": 8,
+  "net_equation": "glucose + 2 ADP + 2 phosphate + 2 NAD -\u003e 2 ATP + 2 H+ + 2 NADH + 2 H2O + 2 pyruvate",
+  "shortest_positive_totals": 21,
+  "steps": 10,
+  "substances": 18,
+  "times_each_step_runs": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2
+  ]
+}

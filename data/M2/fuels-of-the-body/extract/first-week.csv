@@ -1,0 +1,49 @@
+hours,quantity,unit,mean,sem,n,source
+12,glucose,mg/100 mL plasma,84,1,6,cahill1966
+36,glucose,mg/100 mL plasma,73,2,6,cahill1966
+60,glucose,mg/100 mL plasma,68,2,6,cahill1966
+84,glucose,mg/100 mL plasma,65,1,6,cahill1966
+108,glucose,mg/100 mL plasma,66,1,6,cahill1966
+132,glucose,mg/100 mL plasma,62,2,6,cahill1966
+156,glucose,mg/100 mL plasma,64,1,6,cahill1966
+180,glucose,mg/100 mL plasma,63,1,6,cahill1966
+12,fatty acids,mmol/L,0.42,0.04,6,cahill1966
+36,fatty acids,mmol/L,0.82,0.08,6,cahill1966
+60,fatty acids,mmol/L,1.04,0.07,6,cahill1966
+84,fatty acids,mmol/L,1.15,0.11,6,cahill1966
+108,fatty acids,mmol/L,1.27,0.07,6,cahill1966
+132,fatty acids,mmol/L,1.18,0.05,6,cahill1966
+156,fatty acids,mmol/L,1.19,0.05,6,cahill1966
+180,fatty acids,mmol/L,1.88,0.05,6,cahill1966
+12,acetoacetate,mmol/L,0.013,0.003,6,cahill1966
+36,acetoacetate,mmol/L,0.16,0.03,6,cahill1966
+60,acetoacetate,mmol/L,0.51,0.07,6,cahill1966
+84,acetoacetate,mmol/L,0.65,0.1,6,cahill1966
+108,acetoacetate,mmol/L,0.77,0.09,6,cahill1966
+132,acetoacetate,mmol/L,0.85,0.08,6,cahill1966
+156,acetoacetate,mmol/L,0.95,0.08,6,cahill1966
+180,acetoacetate,mmol/L,1.09,0.11,6,cahill1966
+12,3-hydroxybutyrate,mmol/L,0.016,0.001,6,cahill1966
+36,3-hydroxybutyrate,mmol/L,0.39,0.11,6,cahill1966
+60,3-hydroxybutyrate,mmol/L,1.64,0.14,6,cahill1966
+84,3-hydroxybutyrate,mmol/L,2.24,0.12,6,cahill1966
+108,3-hydroxybutyrate,mmol/L,2.87,0.23,6,cahill1966
+132,3-hydroxybutyrate,mmol/L,3.13,0.24,6,cahill1966
+156,3-hydroxybutyrate,mmol/L,3.58,0.26,6,cahill1966
+180,3-hydroxybutyrate,mmol/L,4.23,0.34,6,cahill1966
+12,insulin,microunits/mL,15.2,2.3,6,cahill1966
+36,insulin,microunits/mL,9.2,0.8,6,cahill1966
+60,insulin,microunits/mL,8.0,0.7,6,cahill1966
+84,insulin,microunits/mL,7.7,0.4,6,cahill1966
+108,insulin,microunits/mL,8.6,0.8,6,cahill1966
+132,insulin,microunits/mL,7.7,0.6,6,cahill1966
+156,insulin,microunits/mL,7.7,0.5,6,cahill1966
+180,insulin,microunits/mL,8.3,1.0,6,cahill1966
+12,nitrogen in urine,g/m2/day,6.4,0.32,6,cahill1966
+36,nitrogen in urine,g/m2/day,5.9,0.25,6,cahill1966
+60,nitrogen in urine,g/m2/day,6.1,0.43,6,cahill1966
+84,nitrogen in urine,g/m2/day,7.2,0.28,6,cahill1966
+108,nitrogen in urine,g/m2/day,6.6,0.35,6,cahill1966
+132,nitrogen in urine,g/m2/day,6.3,0.37,6,cahill1966
+156,nitrogen in urine,g/m2/day,5.7,0.35,6,cahill1966
+180,nitrogen in urine,g/m2/day,5.5,0.3,6,cahill1966

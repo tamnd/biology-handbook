@@ -80,6 +80,10 @@ The first pull request of each one adds a row here.
 | [`A2/setpoint`](A2/setpoint/README.md) | A2, 2 | a load, a leak and an answer in proportion to the distance from rest (`lib/ode`) | the distance that remains is load/(leak + gain), for 75 loops; the heat that comes in is all accounted for |
 | [`A2/flowfick`](A2/flowfick/README.md) | A2, 10 | the rule of Fick for the output of the heart, and measurements repeated with errors by chance | the rule finds the known flow of 60 model bodies (`lib/ode`); small errors spread by the known rule, over 20 seeds |
 | [`A2/airlung`](A2/airlung/README.md) | A2, 12 | the alveolar gas equation, short and full, and the pressure of the air against height | 99.7 mmHg at sea level; a lung as a bag of three gases (`lib/ode`) agrees with the full rule within 1e-9 mmHg |
+| [`M2/balance`](M2/balance/README.md) | M2, 4 | the ten steps of glycolysis as a matrix, times the table of elements and charge, with exact numbers and no chance | each step balances each element and the charge, and a proton left out on purpose is found; the net equation comes out of the matrix |
+| [`M2/carbon`](M2/carbon/README.md) | M2, 6 | a labelled carbon of an acetyl group in the citric acid cycle, exact and with single molecules | a carbonyl label is gone after the second turn; a methyl label is whole for two turns and then halves in each turn |
+| [`M2/yield`](M2/yield/README.md) | M2, 7 | ATP for one glucose from counts of protons, with no chance | 10, 6 and 4 protons give 2.5 and 1.5 ATP, and 30 or 32 for one glucose; the old whole numbers give 36 or 38 |
+| [`M2/fatloss`](M2/fatloss/README.md) | M2, 11 | the balance of atoms of a fat that burns with oxygen, with exact numbers and no chance | 10 kg of fat and 29 kg of oxygen give 28 kg of carbon dioxide and 11 kg of water; a second fat worked out by hand |
 
 ## Shared packages
 

@@ -4082,6 +4082,19 @@ entries:
     home: F1
     source: university textbooks
     note: the geometric mean of a low and a high; trung bình hình học is also in use
+  # Volume M2, metabolism
+  - en: gluconeogenesis
+    vi: tân tạo glucose
+    home: M2
+    source: Giáo trình môn học Hóa sinh, yhn.edu.vn
+  - en: Cori cycle
+    vi: chu trình Cori
+    home: M2
+    source: Giáo trình môn học Hóa sinh, yhn.edu.vn
+  - en: debranching enzyme
+    vi: enzyme cắt nhánh
+    home: M2
+    source: Giáo trình môn học Hóa sinh, yhn.edu.vn
   - en: fitness
     vi: giá trị thích nghi
     home: E1

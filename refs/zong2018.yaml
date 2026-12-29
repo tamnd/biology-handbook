@@ -1,0 +1,12 @@
+key: zong2018
+type: article
+authors: [Shuai Zong, Meng Wu, Jinke Gu, Tianya Liu, Runyu Guo, Maojun Yang]
+title: 'Structure of the intact 14-subunit human cytochrome c oxidase'
+journal: 'Cell Research'
+volume: 28
+number: '10'
+year: 2018
+pages: '1026-1034'
+doi: 10.1038/s41422-018-0071-1
+open: true
+note: 'The paper that Protein Data Bank entry 5Z62 (human complex IV) names as its source. The entry was read, not the paper. The coordinates are at 10.2210/pdb5z62/pdb.'

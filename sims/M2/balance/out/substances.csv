@@ -1,0 +1,20 @@
+# calculated from the formulas of Rhea at pH 7.3: go run ./M2/balance -out M2/balance/out
+substance,chebi,formula,C,H,N,O,P,S,charge,weight_in_net_equation
+glucose,CHEBI:4167,C6H12O6,6,12,0,6,0,0,0,-1
+ATP,CHEBI:30616,C10H12N5O13P3,10,12,5,13,3,0,-4,2
+ADP,CHEBI:456216,C10H12N5O10P2,10,12,5,10,2,0,-3,-2
+H+,CHEBI:15378,H,0,1,0,0,0,0,1,2
+glucose 6-phosphate,CHEBI:61548 CHEBI:58225,C6H11O9P,6,11,0,9,1,0,-2,0
+fructose 6-phosphate,CHEBI:57634,C6H11O9P,6,11,0,9,1,0,-2,0
+"fructose 1,6-bisphosphate",CHEBI:32966,C6H10O12P2,6,10,0,12,2,0,-4,0
+dihydroxyacetone phosphate,CHEBI:57642,C3H5O6P,3,5,0,6,1,0,-2,0
+glyceraldehyde 3-phosphate,CHEBI:59776,C3H5O6P,3,5,0,6,1,0,-2,0
+phosphate,CHEBI:43474,HO4P,0,1,0,4,1,0,-2,-2
+NAD,CHEBI:57540,C21H26N7O14P2,21,26,7,14,2,0,-1,-2
+NADH,CHEBI:57945,C21H27N7O14P2,21,27,7,14,2,0,-2,2
+"1,3-bisphosphoglycerate",CHEBI:57604,C3H4O10P2,3,4,0,10,2,0,-4,0
+3-phosphoglycerate,CHEBI:58272,C3H4O7P,3,4,0,7,1,0,-3,0
+2-phosphoglycerate,CHEBI:58289,C3H4O7P,3,4,0,7,1,0,-3,0
+phosphoenolpyruvate,CHEBI:58702,C3H2O6P,3,2,0,6,1,0,-3,0
+H2O,CHEBI:15377,H2O,0,2,0,1,0,0,0,2
+pyruvate,CHEBI:15361,C3H3O3,3,3,0,3,0,0,-1,2

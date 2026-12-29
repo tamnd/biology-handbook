@@ -1,0 +1,12 @@
+key: lai2023
+type: article
+authors: [Yuezheng Lai, Yuying Zhang, Shan Zhou, Jinxu Xu, Zhanqiang Du, Ziyan Feng, Long Yu, Ziqing Zhao, Weiwei Wang, Yanting Tang, Xiuna Yang, Luke W. Guddat, Fengjiang Liu, Yan Gao, Zihe Rao, Hongri Gong]
+title: 'Structure of the human ATP synthase'
+journal: 'Molecular Cell'
+volume: 83
+number: '12'
+year: 2023
+pages: '2137-2147.e4'
+doi: 10.1016/j.molcel.2023.04.029
+open: false
+note: 'The paper that Protein Data Bank entry 8H9S (human ATP synthase, 2.53 angstrom) names as its source. The entry was read, not the paper. The coordinates are at 10.2210/pdb8h9s/pdb.'

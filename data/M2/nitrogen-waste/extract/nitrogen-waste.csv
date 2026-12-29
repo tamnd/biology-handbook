@@ -1,0 +1,13 @@
+animal,species,stage,place,n,ammonia,urea,uric_acid,basis,source,remark
+goldfish,Carassius auratus,,water,2,79,13,,nitrogen that was measured,smith1929,"mean of the two samples of Table II, gills and urine added"
+common carp,Cyprinus carpio,,water,2,60,6,0.2,all nitrogen,smith1929,"mean of the two samples of Table V, gills and urine added"
+marbled lungfish,Protopterus aethiopicus,awake,water,,50,,,all nitrogen,smith1930,middle of the range of 30 to 70 for fish without food
+marbled lungfish,Protopterus aethiopicus,asleep,dry mud,,0,100,,ammonia and urea,smith1930,"no ammonia gathers in the body in the mud, all of it goes into urea"
+African clawed frog,Xenopus laevis,grown,water,,81,19,,ammonia and urea,munro1953,
+common toad,Bufo bufo,tadpole,water,,80,20,,ammonia and urea,munro1953,"hind legs formed, front legs not yet"
+common toad,Bufo bufo,grown,damp land,,15,85,,ammonia and urea,munro1953,
+European pond turtle,Emys orbicularis,,water and land,3,14.4,47.1,2.5,all nitrogen,moyle1949,
+forest hinge-back tortoise,Kinixys erosa,,damp land,2,6.1,61.0,4.2,all nitrogen,moyle1949,
+spur-thighed tortoise,Testudo graeca,,dry land,2,4.1,22.3,51.9,all nitrogen,moyle1949,
+chicken,Gallus gallus,hen,dry land,14,17.3,10.4,62.9,all nitrogen,davis1927,mean of 14 trials with five hens
+human,Homo sapiens,grown,dry land,,4.2,87.9,0.8,all nitrogen,folin1905,middle of the ranges on food rich in protein

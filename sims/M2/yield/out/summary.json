@@ -1,0 +1,26 @@
+{
+  "calculated": true,
+  "leak": "0",
+  "old": {
+    "for_fadh2": "2",
+    "for_nadh": "3",
+    "glycerol_phosphate_shuttle": "36",
+    "malate_aspartate_shuttle": "38"
+  },
+  "protons_for_atp": 4,
+  "protons_for_atp_from_ring": "3.67",
+  "protons_for_fadh2": 6,
+  "protons_for_nadh": 10,
+  "ring": {
+    "for_fadh2": "1.64",
+    "for_nadh": "2.73",
+    "glycerol_phosphate_shuttle": "32.36",
+    "malate_aspartate_shuttle": "34.55"
+  },
+  "whole_protons": {
+    "for_fadh2": "1.5",
+    "for_nadh": "2.5",
+    "glycerol_phosphate_shuttle": "30",
+    "malate_aspartate_shuttle": "32"
+  }
+}

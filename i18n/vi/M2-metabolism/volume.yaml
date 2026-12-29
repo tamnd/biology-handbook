@@ -1,0 +1,34 @@
+code: M2
+title: Chuyển hoá
+slug: metabolism
+source: content/M2-metabolism/volume.yaml
+source_hash: "ea687b10"
+translator: agent:m2-setup
+reviewed_by: ""
+description: >-
+  Tế bào nấm men, cây sồi và bạn phân giải đường qua những bước gần như giống nhau. Tập sách này vẽ bản đồ của những bước ấy: thức ăn đi về đâu, ATP từ đâu mà có, và chất béo, đường, amino acid được tổng hợp và chia sẻ giữa các cơ quan ra sao. Sách theo dõi từng nguyên tử carbon của glucose cho đến khi thành carbon dioxide, và đếm số ATP với mọi giả định được nêu rõ. Sách dạy cơ thể dùng thức ăn thế nào, và không đưa ra chế độ ăn hay lời khuyên y tế.
+level: undergraduate
+year: 2
+budget: 440
+prerequisites: [M1]
+math3: []
+physics3: []
+lean_lib: M2
+status: draft
+chapters:
+  - 01-the-map-of-metabolism
+  - 02-atp-pays-for-work
+  - 03-carriers-of-electrons
+  - 04-splitting-sugar
+  - 05-when-oxygen-is-short
+  - 06-the-citric-acid-cycle
+  - 07-the-respiratory-chain
+  - 08-sugar-from-air
+  - 09-making-and-storing-glucose
+  - 10-the-other-path-for-sugar
+  - 11-burning-fat
+  - 12-building-fats-and-cholesterol
+  - 13-nitrogen-in-and-out
+  - 14-amino-acids-and-nucleotides
+  - 15-one-body-many-organs
+  - 16-when-one-step-fails

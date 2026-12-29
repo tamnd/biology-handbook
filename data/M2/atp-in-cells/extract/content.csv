@@ -1,0 +1,9 @@
+cell,substance,mmol_per_litre,bnid,source
+Escherichia coli on acetate,ATP,2.6,101181,lowry1971
+rat nerve cell,ATP,2.59,100868,nelson2021
+human red cell,ATP,2.25,100870,nelson2021
+human red cell,ADP,0.25,100873,nelson2021
+human red cell,phosphate,1.65,100872,nelson2021
+rat liver cell,ATP,3.38,100858,nelson2021
+rat liver cell,ADP,1.32,100859,nelson2021
+rat liver cell,phosphate,4.8,100865,nelson2021

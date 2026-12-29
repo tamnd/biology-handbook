@@ -1,0 +1,15 @@
+{
+  "calculated": true,
+  "fat": "C55H104O6",
+  "kg_co2": "28.10",
+  "kg_fat": "10",
+  "kg_h2o": "10.87",
+  "kg_o2": "28.97",
+  "molecules_co2": 55,
+  "molecules_fat": 1,
+  "molecules_h2o": 52,
+  "molecules_o2": 78,
+  "percent_of_fat_in_co2": "84.12",
+  "percent_of_fat_in_water": "15.88",
+  "rule": "2/3"
+}

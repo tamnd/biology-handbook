@@ -1,0 +1,12 @@
+key: kaleta2011
+type: article
+authors: [Christoph Kaleta, Luís F. de Figueiredo, Sarah Werner, Reinhard Guthke, Michael Ristow, Stefan Schuster]
+title: 'In silico evidence for gluconeogenesis from fatty acids in humans'
+journal: 'PLoS Computational Biology'
+volume: 7
+number: '7'
+year: 2011
+pages: 'e1002116'
+doi: 10.1371/journal.pcbi.1002116
+open: true
+note: 'A calculation on a network of human reactions finds a long way from acetyl-CoA to glucose by way of acetone, with little flow.'

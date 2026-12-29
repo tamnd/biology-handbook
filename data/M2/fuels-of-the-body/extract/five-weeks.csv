@@ -1,0 +1,36 @@
+day,quantity,unit,mean,sem,n,source
+0,glucose,mmol/L blood,4.79,0.2,11,owen1969
+3,glucose,mmol/L blood,3.63,0.26,11,owen1969
+10,glucose,mmol/L blood,3.79,0.27,11,owen1969
+17,glucose,mmol/L blood,3.76,0.19,11,owen1969
+24,glucose,mmol/L blood,3.76,0.19,11,owen1969
+31,glucose,mmol/L blood,3.78,0.18,11,owen1969
+35-38,glucose,mmol/L blood,3.7,0.18,11,owen1969
+0,fatty acids,mmol/L,0.71,0.05,11,owen1969
+3,fatty acids,mmol/L,1.25,0.09,11,owen1969
+10,fatty acids,mmol/L,1.36,0.11,11,owen1969
+17,fatty acids,mmol/L,1.46,0.12,11,owen1969
+24,fatty acids,mmol/L,1.55,0.13,11,owen1969
+31,fatty acids,mmol/L,1.48,0.09,11,owen1969
+35-38,fatty acids,mmol/L,1.6,0.14,11,owen1969
+0,acetoacetate,mmol/L,0.03,0.01,11,owen1969
+3,acetoacetate,mmol/L,0.41,0.06,11,owen1969
+10,acetoacetate,mmol/L,1.0,0.11,11,owen1969
+17,acetoacetate,mmol/L,1.12,0.11,11,owen1969
+24,acetoacetate,mmol/L,1.27,0.11,11,owen1969
+31,acetoacetate,mmol/L,1.37,0.13,11,owen1969
+35-38,acetoacetate,mmol/L,1.34,0.14,11,owen1969
+0,3-hydroxybutyrate,mmol/L,0.07,0.01,11,owen1969
+3,3-hydroxybutyrate,mmol/L,1.21,0.19,11,owen1969
+10,3-hydroxybutyrate,mmol/L,4.3,0.4,11,owen1969
+17,3-hydroxybutyrate,mmol/L,5.1,0.26,11,owen1969
+24,3-hydroxybutyrate,mmol/L,5.78,0.27,11,owen1969
+31,3-hydroxybutyrate,mmol/L,5.84,0.39,11,owen1969
+35-38,3-hydroxybutyrate,mmol/L,5.85,0.38,11,owen1969
+0,insulin,microunits/mL,37,7,11,owen1969
+3,insulin,microunits/mL,20,5,11,owen1969
+10,insulin,microunits/mL,20,3,11,owen1969
+17,insulin,microunits/mL,17,4,11,owen1969
+24,insulin,microunits/mL,13,3,11,owen1969
+31,insulin,microunits/mL,17,3,11,owen1969
+35-38,insulin,microunits/mL,14,2,11,owen1969
