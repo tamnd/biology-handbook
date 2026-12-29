@@ -372,7 +372,7 @@
   term:
     en: microbiota
     vi: hệ vi sinh vật
-  home: B1/13-living-with-microbes
+  home: B1/13-living-with-microbes/01-how-many-of-us-are-microbes
   prerequisites: []
 - id: germ-free-animal
   term:
@@ -380,34 +380,34 @@
     vi: động vật vô trùng
   forms:
     en: [germ-free animals]
-  home: B1/13-living-with-microbes
+  home: B1/13-living-with-microbes/03-the-first-microbes-of-a-baby
   prerequisites: [microbiota]
 - id: pathogen
   term:
     en: pathogen
   forms:
     en: [pathogens]
-  home: B1/14-when-microbes-harm
+  home: B1/14-when-microbes-harm/02-harmless-cousins
   prerequisites: [kochs-postulates]
 - id: virulence-factor
   term:
     en: virulence factor
   forms:
     en: [virulence factors]
-  home: B1/14-when-microbes-harm
+  home: B1/14-when-microbes-harm/02-harmless-cousins
   prerequisites: [pathogen]
 - id: opportunistic-pathogen
   term:
     en: opportunistic pathogen
   forms:
     en: [opportunistic pathogens]
-  home: B1/14-when-microbes-harm
+  home: B1/14-when-microbes-harm/03-how-illness-by-microbes-begins
   prerequisites: [pathogen]
 - id: selective-toxicity
   term:
     en: selective toxicity
     vi: độc tính chọn lọc
-  home: B1/15-antibiotics-and-vaccines
+  home: B1/15-antibiotics-and-vaccines/02-targets-that-we-do-not-have
   prerequisites: []
 - id: inhibition-zone
   term:
@@ -415,19 +415,19 @@
     vi: vòng ức chế
   forms:
     en: [zones of inhibition]
-  home: B1/15-antibiotics-and-vaccines
+  home: B1/15-antibiotics-and-vaccines/03-a-ring-around-a-paper-disc
   prerequisites: []
 - id: starter-culture
   term:
     en: starter culture
   forms:
     en: [starter cultures]
-  home: B1/16-microbes-at-work
+  home: B1/16-microbes-at-work/02-milk-that-became-cheese
   prerequisites: [pure-culture]
 - id: activated-sludge
   term:
     en: activated sludge
-  home: B1/16-microbes-at-work
+  home: B1/16-microbes-at-work/03-clean-water-from-dirty-water
   prerequisites: []
 
 # B2 Virology
