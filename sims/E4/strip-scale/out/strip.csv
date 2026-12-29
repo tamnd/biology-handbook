@@ -1,0 +1,21 @@
+# computed, with no chance: go run ./E4/strip-scale -length 10 -earth 4540 -out E4/strip-scale/out
+event,million_years_ago,plus_or_minus,mm_from_the_end,m_from_the_start,plus_or_minus_mm
+the Earth forms,4540,,10000,0,
+Archean starts,4031,3,8878.85,1.12115,6.60793
+Proterozoic starts,2500,,5506.61,4.49339,
+Cryogenian starts,720,,1585.9,8.4141,
+Ediacaran starts,635,,1398.68,8.60132,
+Cambrian starts,538.8,0.6,1186.78,8.81322,1.32159
+Ordovician starts,486.85,1.5,1072.36,8.92764,3.30396
+Silurian starts,443.1,0.9,975.991,9.02401,1.98238
+Devonian starts,419.62,1.36,924.273,9.07573,2.99559
+Carboniferous starts,358.86,0.19,790.441,9.20956,0.418502
+Permian starts,298.9,0.15,658.37,9.34163,0.330396
+Triassic starts,251.902,0.024,554.85,9.44515,0.0528634
+Jurassic starts,201.4,0.2,443.612,9.55639,0.440529
+Cretaceous starts,143.1,0.6,315.198,9.6848,1.32159
+Paleogene starts,66,,145.374,9.85463,
+Neogene starts,23.04,,50.7489,9.94925,
+Quaternary starts,2.58,,5.68282,9.99432,
+"300,000 years ago",0.3,,0.660793,9.99934,
+Holocene starts,0.0117,,0.0257709,9.99997,

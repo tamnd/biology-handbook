@@ -1,0 +1,10 @@
+key: pbdbmarine2026
+type: web
+authors: ['The Paleobiology Database']
+title: 'Genera of marine animals by period and by stage (queries of the data service 1.2)'
+publisher: 'The Paleobiology Database'
+url: https://paleobiodb.org/data1.2/occs/diversity.csv?base_name=Animalia&envtype=marine&pres=regular&interval=Phanerozoic&count=genera&time_reso=age&datainfo
+year: 2026
+accessed: 2026-12-28
+open: true
+note: 'Counts of genera and of their finds, under CC0 1.0 as each answer says. The addresses of all queries and the counts are in the data set E4/marine-genera of this handbook.'

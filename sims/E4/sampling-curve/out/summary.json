@@ -1,0 +1,27 @@
+{
+  "equal_fossils": 100,
+  "equal_order_right": 1977,
+  "made_up_numbers": true,
+  "raw_order_right": 0,
+  "repeats": 2000,
+  "seed": 1,
+  "simulated": true,
+  "world_a": {
+    "equal_exact_mean": 46.2787,
+    "equal_exact_spread": 3.8782,
+    "equal_kinds": 47,
+    "kinds": 150,
+    "raw_exact_mean": 46.2787,
+    "raw_fossils": 100,
+    "raw_kinds": 47
+  },
+  "world_b": {
+    "equal_exact_mean": 34.412,
+    "equal_exact_spread": 2.9638,
+    "equal_kinds": 43,
+    "kinds": 60,
+    "raw_exact_mean": 59.6654,
+    "raw_fossils": 1000,
+    "raw_kinds": 60
+  }
+}

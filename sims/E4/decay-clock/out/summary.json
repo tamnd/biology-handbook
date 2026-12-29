@@ -1,0 +1,17 @@
+{
+  "age_from_equal_atoms": 4468,
+  "atoms": 1000,
+  "crystals": 2000,
+  "crystals_with_no_age": 0,
+  "crystals_within_5_percent": 1311,
+  "exact_mean_age": 3001.9124,
+  "exact_spread": 157.0734,
+  "half_gone_at": 4567.5316,
+  "half_life": 4468,
+  "mean_age": 2997.0147,
+  "seed": 1,
+  "share_lost": 0,
+  "simulated": true,
+  "spread": 158.2709,
+  "true_age": 3000
+}

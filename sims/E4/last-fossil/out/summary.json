@@ -1,0 +1,15 @@
+{
+  "exact_mean_gap": 1,
+  "exact_mean_in_the_last_tenth": 30.629,
+  "finds": 9,
+  "longest_gap": 4.0262,
+  "made_up_numbers": true,
+  "mean_gap": 1.0144,
+  "range": 10,
+  "repeats": 20000,
+  "seed": 1,
+  "shortest_gap": 0.05,
+  "simulated": true,
+  "species": 50,
+  "species_with_a_find_in_the_last_tenth": 30
+}

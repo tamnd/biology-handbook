@@ -44,6 +44,9 @@
     vi: cỏ cứt lợn
   taxid: 68299
   note: Other Vietnamese names are cây hoa ngũ vị and cây cứt lợn.
+- id: akidograptus-ascensus
+  name: Akidograptus ascensus
+  note: A fossil graptolite of the first Silurian beds. The copy of the NCBI Taxonomy at ENA has no number for it.
 - id: albizia-saman
   name: Albizia saman
   common:
@@ -111,6 +114,15 @@
   common:
     en: dwarf brittle star
   taxid: 48271
+- id: ampyx-priscus
+  name: Ampyx priscus
+  note: A trilobite from the Early Ordovician of Morocco. ENA, which holds a copy of the NCBI Taxonomy, has no number for it.
+- id: anabas-testudineus
+  name: Anabas testudineus
+  common:
+    en: climbing perch
+    vi: cá rô đồng
+  taxid: 64144
 - id: anablepsoides-hartii
   name: Anablepsoides hartii
   common:
@@ -413,6 +425,9 @@
     en: peppered moth
     vi: bướm sâu đo bạch dương
   taxid: 82595
+- id: bohemolichas-incola
+  name: Bohemolichas incola
+  note: A trilobite from the Middle Ordovician of the Prague Basin. ENA, which holds a copy of the NCBI Taxonomy, has no number for it.
 - id: bolinopsis-microptera
   name: Bolinopsis microptera
   common:
@@ -662,12 +677,22 @@
     vi: cá băng vây đen
   taxid: 36190
   note: An Antarctic fish whose blood has no haemoglobin.
+- id: channa-striata
+  name: Channa striata
+  common:
+    en: snakehead murrel
+    vi: cá lóc
+  taxid: 64152
+  note: Also called cá quả and cá chuối in the north of Viet Nam.
 - id: chara-corallina
   name: Chara corallina
   common:
     en: stonewort
   taxid: 43696
   note: The name stonewort covers all species of Chara. The number was checked in the taxonomy of UniProt on 2026-12-22, and not in the Catalogue of Life.
+- id: charnia-masoni
+  name: Charnia masoni
+  note: A fossil of the Ediacaran of England, Newfoundland and Russia. The copy of the NCBI Taxonomy that was checked has no number for it.
 - id: chlamydomonas-reinhardtii
   name: Chlamydomonas reinhardtii
   taxid: 3055
@@ -909,6 +934,9 @@
     en: black rhinoceros
     vi: tê giác đen
   taxid: 9805
+- id: dickinsonia-costata
+  name: Dickinsonia costata
+  note: A fossil of the Ediacaran of South Australia and Russia. The copy of the NCBI Taxonomy that was checked has no number for it.
 - id: dictyostelium-discoideum
   name: Dictyostelium discoideum
   taxid: 44689
@@ -1062,6 +1090,9 @@
     vi: ếch coquí
   taxid: 57060
   note: A frog of Puerto Rico that people carried to Hawaii.
+- id: elpistostege-watsoni
+  name: Elpistostege watsoni
+  note: A fossil of the Late Devonian of Miguasha in Canada. The copy of the NCBI Taxonomy that was checked has no number for it.
 - id: elysia-viridis
   name: Elysia viridis
   taxid: 71494
@@ -1071,6 +1102,9 @@
   common:
     en: least flycatcher
   taxid: 28730
+- id: endoceras-giganteum
+  name: Endoceras giganteum
+  note: A nautiloid with a straight shell from the Late Ordovician of North America. ENA, which holds a copy of the NCBI Taxonomy, has no number for it.
 - id: engraulis-encrasicolus
   name: Engraulis encrasicolus
   common:
@@ -1083,6 +1117,9 @@
     en: sea otter
     vi: rái cá biển
   taxid: 34882
+- id: eoentophysalis-belcherensis
+  name: Eoentophysalis belcherensis
+  note: Fossil cells from the Belcher Islands in Canada. The European Nucleotide Archive, which uses the NCBI Taxonomy, has no entry for the name.
 - id: ephydatia-muelleri
   name: Ephydatia muelleri
   common:
@@ -1197,6 +1234,9 @@
 - id: eurytoma-gigantea
   name: Eurytoma gigantea
   taxid: 431181
+- id: eusthenopteron-foordi
+  name: Eusthenopteron foordi
+  note: A fossil fish of the Late Devonian of Miguasha in Canada. The copy of the NCBI Taxonomy that was checked has no number for it.
 - id: falco-tinnunculus
   name: Falco tinnunculus
   common:
@@ -1311,6 +1351,56 @@
 - id: gustavia-superba
   name: Gustavia superba
   taxid: 86843
+- id: grus-americana
+  name: Grus americana
+  common:
+    en: whooping crane
+    vi: sếu Mỹ
+  taxid: 9117
+  marks: [protected]
+- id: psittacula-krameri
+  name: Psittacula krameri
+  common:
+    en: rose-ringed parakeet
+  taxid: 9228
+- id: myiopsitta-monachus
+  name: Myiopsitta monachus
+  common:
+    en: monk parakeet
+  taxid: 176066
+- id: ovis-aries
+  name: Ovis aries
+  common:
+    en: sheep
+    vi: cừu
+  taxid: 9940
+- id: phoca-vitulina
+  name: Phoca vitulina
+  common:
+    en: harbour seal
+  taxid: 9720
+- id: nilaparvata-lugens
+  name: Nilaparvata lugens
+  common:
+    en: brown planthopper
+    vi: rầy nâu
+  taxid: 108931
+- id: pardosa-pseudoannulata
+  name: Pardosa pseudoannulata
+  taxid: 330961
+  note: A wolf spider of rice fields.
+- id: zeiraphera-griseana
+  name: Zeiraphera griseana
+  common:
+    en: larch budmoth
+  taxid: 1104517
+  other_names: [Zeiraphera diniana]
+  note: Many papers on its outbreaks use the name Zeiraphera diniana.
+- id: larix-decidua
+  name: Larix decidua
+  common:
+    en: European larch
+  taxid: 71402
 - id: haematopota-pluvialis
   name: Haematopota pluvialis
   common:
@@ -1337,6 +1427,21 @@
   name: Haloferax volcanii
   taxid: 2246
   note: An archaeon of salt lakes.
+- id: helianthus-annuus
+  name: Helianthus annuus
+  common:
+    en: sunflower
+    vi: hướng dương
+  taxid: 4232
+- id: zelandopsyche-ingens
+  name: Zelandopsyche ingens
+  taxid: 1969007
+  note: A caddisfly of streams in New Zealand.
+- id: thrips-imaginis
+  name: Thrips imaginis
+  common:
+    en: plague thrips
+  taxid: 159957
 - id: hemicentrotus-pulcherrimus
   name: Hemicentrotus pulcherrimus
   common:
@@ -1366,6 +1471,9 @@
     vi: dâm bụt
   taxid: 183298
   note: A garden shrub of warm countries, not known from the wild. Also written râm bụt.
+- id: hindeodus-parvus
+  name: Hindeodus parvus
+  note: A fossil conodont of the first Triassic beds. The copy of the NCBI Taxonomy at ENA has no number for it.
 - id: hirudo-medicinalis
   name: Hirudo medicinalis
   common:
@@ -1439,6 +1547,9 @@
     en: eastern gray treefrog
   taxid: 30343
   other_names: [Dryophytes versicolor]
+- id: hylonomus-lyelli
+  name: Hylonomus lyelli
+  note: A fossil of the late Carboniferous of Nova Scotia, Canada. The copy of the NCBI Taxonomy that was checked has no number for it.
 - id: hypericum-fasciculatum
   name: Hypericum fasciculatum
   common:
@@ -1459,6 +1570,9 @@
   taxid: 11320
   marks: [pathogen]
   note: The species of the ICTV is Alphainfluenzavirus influenzae.
+- id: inostrancevia-africana
+  name: Inostrancevia africana
+  note: A sabre-toothed synapsid of the late Permian of South Africa. The copy of the NCBI Taxonomy that was checked has no number for it.
 - id: ipomoea-aquatica
   name: Ipomoea aquatica
   common:
@@ -1470,6 +1584,9 @@
   common:
     en: scarlet gilia
   taxid: 40742
+- id: isotelus-rex
+  name: Isotelus rex
+  note: A trilobite from the Late Ordovician of Manitoba in Canada. ENA, which holds a copy of the NCBI Taxonomy, has no number for it.
 - id: jacana-jacana
   name: Jacana jacana
   common:
@@ -1499,6 +1616,9 @@
     en: dry-zone mahogany
     vi: xà cừ
   taxid: 587579
+- id: kimberella-quadrata
+  name: Kimberella quadrata
+  note: A fossil of the Ediacaran of South Australia and Russia. The copy of the NCBI Taxonomy that was checked has no number for it.
 - id: labroides-dimidiatus
   name: Labroides dimidiatus
   common:
@@ -1709,6 +1829,13 @@
     en: apple
     vi: táo tây
   taxid: 3750
+- id: mammuthus-primigenius
+  name: Mammuthus primigenius
+  common:
+    en: woolly mammoth
+    vi: voi ma mút lông xoăn
+  taxid: 37349
+  note: Extinct. The last known population lived on Wrangel Island until about 4,000 years ago. The number was checked at ENA on 2026-12-29.
 - id: martes-flavigula
   name: Martes flavigula
   common:
@@ -1721,6 +1848,9 @@
     en: yellow-eyed penguin
     vi: chim cánh cụt mắt vàng
   taxid: 37085
+- id: meganeura-monyi
+  name: Meganeura monyi
+  note: A fossil of the late Carboniferous of France. The copy of the NCBI Taxonomy that was checked has no number for it.
 - id: megascolides-australis
   name: Megascolides australis
   common:
@@ -1808,10 +1938,19 @@
     vi: ốc tiền
   taxid: 217787
   other_names: [Cypraea moneta]
+- id: monopterus-albus
+  name: Monopterus albus
+  common:
+    en: swamp eel
+    vi: lươn đồng
+  taxid: 43700
 - id: monosiga-brevicollis
   name: Monosiga brevicollis
   taxid: 81824
   note: A choanoflagellate.
+- id: morganucodon-watsoni
+  name: Morganucodon watsoni
+  note: A fossil of the Early Jurassic of Wales, a relative of the mammals. The European Nucleotide Archive, which carries the NCBI Taxonomy, has no number for it.
 - id: morone-saxatilis
   name: Morone saxatilis
   common:
@@ -1894,6 +2033,9 @@
   name: Myxobolus squamalis
   taxid: 59785
   note: A myxozoan parasite of salmon, with a mitochondrial genome.
+- id: navifusa-majensis
+  name: Navifusa majensis
+  note: Fossil cells from rocks of Australia and Canada. The European Nucleotide Archive, which uses the NCBI Taxonomy, has no entry for the name.
 - id: neisseria-gonorrhoeae
   name: Neisseria gonorrhoeae
   common:
@@ -2277,6 +2419,11 @@
     en: deer mouse
   taxid: 10042
   note: The Vietnamese text says chuột nai.
+- id: petalura-ingentissima
+  name: Petalura ingentissima
+  common:
+    en: giant petaltail
+  taxid: 1532177
 - id: petroica-traversi
   name: Petroica traversi
   common:
@@ -2430,6 +2577,9 @@
     en: village weaver
     vi: rồng rộc làng
   taxid: 135448
+- id: pneumodesmus-newmani
+  name: Pneumodesmus newmani
+  note: A fossil of the Cowie Formation in Scotland. The copy of the NCBI Taxonomy that was checked has no number for it.
 - id: poecilia-reticulata
   name: Poecilia reticulata
   common:
@@ -2518,6 +2668,13 @@
     vi: cá phổi cẩm thạch
   taxid: 7886
   note: An African lungfish with one of the largest animal genomes, about 130 gigabase pairs.
+- id: protopterus-annectens
+  name: Protopterus annectens
+  common:
+    en: West African lungfish
+    vi: cá phổi Tây Phi
+  taxid: 7888
+  note: The Vietnamese name is a translation, not a name in use.
 - id: prunella-modularis
   name: Prunella modularis
   common:
@@ -2602,6 +2759,12 @@
     en: black-bellied seedcracker
   taxid: 247712
   note: The Vietnamese text says chim cắn hạt.
+- id: qikiqtania-wakei
+  name: Qikiqtania wakei
+  note: A fossil of the Late Devonian of Ellesmere Island in Canada. The copy of the NCBI Taxonomy that was checked has no number for it.
+- id: qingshania-magnifica
+  name: Qingshania magnifica
+  note: A fossil thread of cells from rock of north China about 1,635 million years old. The copy of the NCBI Taxonomy that was checked has no number for it.
 - id: quercus-robur
   name: Quercus robur
   common:
@@ -2728,6 +2891,9 @@
   common:
     en: peacock worm
   taxid: 51259
+- id: sacabambaspis-janvieri
+  name: Sacabambaspis janvieri
+  note: A jawless fish from the Late Ordovician of Bolivia. ENA, which holds a copy of the NCBI Taxonomy, has no number for it.
 - id: saccharomyces-cerevisiae
   name: Saccharomyces cerevisiae
   common:
@@ -2878,6 +3044,9 @@
   common:
     en: American redstart
   taxid: 182949
+- id: shuiyousphaeridium-macroreticulatum
+  name: Shuiyousphaeridium macroreticulatum
+  note: A fossil bag with spines from the Ruyang rocks of north China. The copy of the NCBI Taxonomy that was checked has no number for it.
 - id: sicyopterus-japonicus
   name: Sicyopterus japonicus
   common:
@@ -3152,6 +3321,12 @@
   name: Thiomargarita namibiensis
   taxid: 90373
   note: A bacterium that the naked eye can see.
+- id: thrinaxodon-liorhinus
+  name: Thrinaxodon liorhinus
+  note: A fossil of the Early Triassic of South Africa. The copy of the NCBI Taxonomy that was checked has no number for it.
+- id: tiktaalik-roseae
+  name: Tiktaalik roseae
+  note: A fossil of the Late Devonian of Ellesmere Island in Canada. The copy of the NCBI Taxonomy that was checked has no number for it.
 - id: tilia-cordata
   name: Tilia cordata
   common:
@@ -3407,6 +3582,9 @@
     en: southern platyfish
     vi: cá hạt lựu
   taxid: 8083
+- id: xiushanosteus-mirabilis
+  name: Xiushanosteus mirabilis
+  note: A small jawed fish from the early Silurian of Chongqing in China. ENA, which holds a copy of the NCBI Taxonomy, has no number for it.
 - id: zea-mays
   name: Zea mays
   common:
@@ -3635,6 +3813,10 @@
     en: monk's-hood lichen
   taxid: 87259
 
+- id: acanthostega-gunnari
+  name: Acanthostega gunnari
+  note: A fossil of the Late Devonian of East Greenland. The copy of the NCBI Taxonomy that was checked has no number for it.
+
 - id: acropora-millepora
   name: Acropora millepora
   taxid: 45264
@@ -3651,68 +3833,3 @@
   common:
     en: greater duckweed
   taxid: 29656
-- id: grus-americana
-  name: Grus americana
-  common:
-    en: whooping crane
-    vi: sếu Mỹ
-  taxid: 9117
-  marks: [protected]
-- id: psittacula-krameri
-  name: Psittacula krameri
-  common:
-    en: rose-ringed parakeet
-  taxid: 9228
-- id: myiopsitta-monachus
-  name: Myiopsitta monachus
-  common:
-    en: monk parakeet
-  taxid: 176066
-- id: ovis-aries
-  name: Ovis aries
-  common:
-    en: sheep
-    vi: cừu
-  taxid: 9940
-- id: phoca-vitulina
-  name: Phoca vitulina
-  common:
-    en: harbour seal
-  taxid: 9720
-- id: nilaparvata-lugens
-  name: Nilaparvata lugens
-  common:
-    en: brown planthopper
-    vi: rầy nâu
-  taxid: 108931
-- id: pardosa-pseudoannulata
-  name: Pardosa pseudoannulata
-  taxid: 330961
-  note: A wolf spider of rice fields.
-- id: zeiraphera-griseana
-  name: Zeiraphera griseana
-  common:
-    en: larch budmoth
-  taxid: 1104517
-  other_names: [Zeiraphera diniana]
-  note: Many papers on its outbreaks use the name Zeiraphera diniana.
-- id: larix-decidua
-  name: Larix decidua
-  common:
-    en: European larch
-  taxid: 71402
-- id: helianthus-annuus
-  name: Helianthus annuus
-  common:
-    en: sunflower
-    vi: hướng dương
-  taxid: 4232
-- id: zelandopsyche-ingens
-  name: Zelandopsyche ingens
-  taxid: 1969007
-  note: A caddisfly of streams in New Zealand.
-- id: thrips-imaginis
-  name: Thrips imaginis
-  common:
-    en: plague thrips
-  taxid: 159957

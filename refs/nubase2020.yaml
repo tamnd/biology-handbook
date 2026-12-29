@@ -1,0 +1,16 @@
+key: nubase2020
+type: article
+authors:
+  - 'F. G. Kondev'
+  - 'M. Wang'
+  - 'W. J. Huang'
+  - 'S. Naimi'
+  - 'G. Audi'
+title: 'The NUBASE2020 evaluation of nuclear physics properties'
+journal: 'Chinese Physics C'
+volume: 45
+year: 2021
+pages: '030001'
+doi: 10.1088/1674-1137/abddae
+open: true
+note: 'The half-life of carbon-14, 5,700 years with a range of 30. The value was read in texts that cite this table.'
