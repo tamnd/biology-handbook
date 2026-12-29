@@ -1,0 +1,29 @@
+code: G2
+title: Molecular Biology
+slug: molecular-biology
+description: >-
+  Before a human cell divides, it copies about six billion pairs of letters, and each day it reads only the genes that it needs. This volume follows one gene from DNA to RNA to protein. It shows how the two strands of DNA are copied, how a message is cut and joined before it is read, how the words of the code were found one after the other, and how a bacterium chooses its sugar. Each idea comes with the experiment that tested it and with the control that made the result count, so that you can judge a new claim in the same way.
+level: undergraduate
+year: 2
+budget: 460
+prerequisites: [G1, M1]
+math3: []
+physics3: []
+lean_lib: G2
+status: draft
+chapters:
+  - 01-what-genes-are-made-of
+  - 02-the-double-helix
+  - 03-copying-dna
+  - 04-genes-and-proteins
+  - 05-transcription
+  - 06-rna-processing
+  - 07-the-genetic-code
+  - 08-translation
+  - 09-mutation-in-molecules
+  - 10-gene-control-in-bacteria
+  - 11-gene-control-in-eukaryotes
+  - 12-small-rnas
+  - 13-cutting-and-joining-dna
+  - 14-genes-that-move
+  - 15-molecules-and-evolution

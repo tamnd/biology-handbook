@@ -1,0 +1,9 @@
+key: enaphaget4
+type: database
+authors: [European Nucleotide Archive]
+title: 'Enterobacteria phage T4, complete genome, record AF158101.6'
+publisher: European Bioinformatics Institute
+year: 2026
+url: https://www.ebi.ac.uk/ena/browser/api/fasta/AF158101.6
+open: true
+note: 'Read on 29 December 2026: 168,903 bases. The gene of the lysozyme has 164 codons and a stop.'

@@ -1,0 +1,12 @@
+source,a_to_g,t_to_c,a_to_t,g_to_c,purine_to_pyrimidine
+ox,1.29,1.43,1.04,1.00,1.1
+human,1.56,1.75,1.00,1.00,1.0
+hen,1.45,1.29,1.06,0.91,0.99
+salmon,1.43,1.43,1.02,1.02,1.02
+wheat,1.22,1.18,1.00,0.97,0.99
+yeast,1.67,1.92,1.03,1.20,1.0
+Haemophilus influenzae type c,1.74,1.54,1.07,0.91,1.0
+Escherichia coli K-12,1.05,0.95,1.09,0.99,1.0
+avian tubercle bacillus,0.4,0.4,1.09,1.08,1.1
+Serratia marcescens,0.7,0.7,0.95,0.86,0.9
+Bacillus schatz,0.7,0.6,1.12,0.89,1.0

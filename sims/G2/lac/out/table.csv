@@ -1,0 +1,16 @@
+# simulated: go run ./G2/lac -glucose both -show lacZ -out G2/lac/out
+line,genotype,no sugar,lactose,IPTG,glucose,glu+lac,glu+IPTG
+1,I+ O+ Z+,off,high,high,off,off,low
+2,I- O+ Z+,high,high,high,low,low,low
+3,I+ Oc Z+,high,high,high,low,low,low
+4,I+ O+ Z-,off,off,off,off,off,off
+5,I- O+ Z+ / I+ O+ Z-,off,high,high,off,off,low
+6,I+ Oc Z+ / I+ O+ Z-,high,high,high,low,low,low
+7,I+ Oc Z- / I+ O+ Z+,off,high,high,off,off,low
+8,I- Oc Z- / I+ O+ Z+,off,high,high,off,off,low
+9,Is O+ Z+,off,off,off,off,off,off
+10,Is O+ Z+ / I+ O+ Z-,off,off,off,off,off,off
+11,Is Oc Z+ / I+ O+ Z+,high,high,high,low,low,low
+12,Y-,off,off,high,off,off,low
+13,P-,off,off,off,off,off,off
+14,C-,off,low,low,off,off,low

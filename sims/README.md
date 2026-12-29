@@ -70,6 +70,10 @@ The first pull request of each one adds a row here.
 | [`F9/toogood`](F9/toogood/README.md) | F9, 7 | gardeners who count a fixed number of peas, and gardeners who stop when the ratio looks right | the mean of X2 is k - 1 within 1e-12, by every sequence of up to 6 seeds; the mean for those who stop agrees with an exact sum over all cases and is smaller |
 | [`F9/boston`](F9/boston/README.md) | F9, 12 | the 850 deaths of Boston in 1721 dealt at random to 6,039 people | a group of 280 has 39.41 deaths in the mean, with the spread of the hypergeometric distribution |
 | [`F9/priority`](F9/priority/README.md) | F9, 14 | equal workers on one question, each with a random time | each of n is first in a share 1/n of the runs, with two laws of the times |
+| [`G2/meselson`](G2/meselson/README.md) | G2, 3 | three ways to copy DNA, strand by strand and piece by piece | after n rounds in light food the hybrid share of the semiconservative model is 2/2^n; no model loses an old piece |
+| [`G2/onebase`](G2/onebase/README.md) | G2, 9 | all changes of one base in the code and in a gene, and then random ones | silent, missense and nonsense changes are 134, 392 and 23, together 549; the random run agrees with the exact shares |
+| [`G2/mrna`](G2/mrna/README.md) | G2, 10 | the copies of one message, one at a time (`lib/ssa`) | the steady level is the synthesis over the decay constant, with a Poisson law; the half-life is ln 2 over the decay constant |
+| [`G2/lac`](G2/lac/README.md) | G2, 10 | rules for repressor, operator, CAP and inducer, with no chance | one broken repressor gene beside a healthy one changes nothing; a broken operator beside *lacZ* keeps it on whenever glucose is absent |
 
 ## Shared packages
 

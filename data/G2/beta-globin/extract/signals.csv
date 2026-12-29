@@ -1,0 +1,7 @@
+signal,letters,start,end
+"CACC box, far",CACCC,-105,-101
+"CACC box, near",CACCC,-90,-86
+CCAAT box,CCAAT,-76,-72
+TATA box,CATAAAA,-32,-26
+branch point region of intron 1,CACTGAC,231,237
+signal for cutting and tailing,AATAAA,1582,1587

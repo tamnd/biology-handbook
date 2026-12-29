@@ -1,0 +1,16 @@
+species,place,before,from_u,whole_seed_match
+Caenorhabditis elegans,669,CAAAAAUUGCUC,UCAGGAACAU,no
+Caenorhabditis elegans,686,AACAUUCAAAAC,UCAGGAAUUU,no
+Caenorhabditis elegans,833,UUUUAAUCCAAC,UCAGGGAACC,yes
+Caenorhabditis elegans,863,UUCUCAUUGAAC,UCAGGAAUUU,no
+Caenorhabditis elegans,881,AUUUCUUCUACC,UCAGGGAACC,yes
+Caenorhabditis elegans,1002,UUAAUGUUAAAA,UCAGGAACUU,no
+Caenorhabditis elegans,1047,CAGAAGCAAAAA,UCAGGCAUUU,no
+Caenorhabditis elegans,1112,CUCACAACCAAC,UCAGGGACCU,yes
+Caenorhabditis briggsae,686,CCUCAUUCGCUC,UCAGGAACAU,no
+Caenorhabditis briggsae,709,CAAAAAAAACCC,UCAGGAAUUU,no
+Caenorhabditis briggsae,918,CUCCAAACCAAC,UCAGGGAACU,yes
+Caenorhabditis briggsae,941,UUUUCAUUGAAC,UCAGGAACUU,no
+Caenorhabditis briggsae,967,UCAUUUUCUACC,UCAGGGAACC,yes
+Caenorhabditis briggsae,1074,UGUAAAAACCAA,UCAGGAACAU,no
+Caenorhabditis briggsae,1187,CUCAAAUUCCAC,UCAGGGACCU,yes

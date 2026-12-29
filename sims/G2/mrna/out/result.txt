@@ -1,0 +1,54 @@
+5000 cells. The gene opens at minute 0 and closes at minute 30 (seed 20270101).
+Synthesis s = 1.73 copies in a minute, decay constant k = 0.3466 in a minute.
+
+minute  gene    mean of cells  formula  variance  cells with no copy  copies in cell 1
+     0  open            0.000    0.000     0.000              100.0%                 0
+     2  open            2.473    2.496     2.504                8.7%                 1
+     4  open            3.698    3.744     3.748                2.8%                 3
+     6  open            4.368    4.368     4.409                1.7%                 5
+     8  open            4.692    4.680     4.646                0.9%                 5
+    10  open            4.835    4.836     4.808                0.8%                 8
+    12  open            4.893    4.914     4.947                0.6%                 7
+    14  open            4.932    4.953     4.988                0.6%                 8
+    16  open            4.975    4.972     5.154                0.7%                 7
+    18  open            5.000    4.982     4.874                0.6%                 9
+    20  open            4.969    4.987     5.086                0.8%                 5
+    22  open            5.002    4.989     4.996                0.8%                 6
+    24  open            5.024    4.991     4.984                0.8%                 6
+    26  open            5.025    4.991     5.187                0.7%                 7
+    28  open            4.991    4.991     5.139                0.6%                 6
+    30  closed          4.987    4.992     5.056                0.7%                 4
+    32  closed          2.510    2.496     2.561                8.4%                 2
+    34  closed          1.258    1.248     1.257               28.6%                 1
+    36  closed          0.631    0.624     0.641               53.5%                 0
+    38  closed          0.316    0.312     0.326               73.4%                 0
+    40  closed          0.158    0.156     0.161               85.5%                 0
+    42  closed          0.077    0.078     0.079               92.6%                 0
+    44  closed          0.038    0.039     0.038               96.2%                 0
+    46  closed          0.020    0.019     0.019               98.0%                 0
+    48  closed          0.010    0.010     0.010               99.0%                 0
+    50  closed          0.006    0.005     0.006               99.4%                 0
+
+                                              cells   law
+copies in a cell when the gene closes         4.987   4.992 = s/k (1 - exp(-k t)), and s/k = 4.992
+minutes until half of these copies are gone   2.019   2.000 = ln 2/k
+mean age of a copy when it is destroyed       2.885   2.885 = 1/k
+half of the copies die before the age         2.000   2.000 = ln 2/k
+
+When the gene closes: how many cells have so many copies, and the Poisson law with the same mean
+   0      33      34.0  ##
+   1     160     169.6  #######
+   2     449     423.3  #####################
+   3     722     704.2  #################################
+   4     863     878.8  ########################################
+   5     852     877.3  #######################################
+   6     728     729.9  ##################################
+   7     531     520.5  #########################
+   8     326     324.7  ###############
+   9     178     180.1  ########
+  10      84      89.9  ####
+  11      44      40.8  ##
+  12      16      17.0  #
+  13       9       6.5
+  14       4       2.3
+  15       1       0.8

@@ -627,6 +627,9 @@
     en: red-billed oxpecker
   taxid: 245048
   note: A bird of Africa that climbs on large mammals.
+- id: caenorhabditis-briggsae
+  name: Caenorhabditis briggsae
+  taxid: 6238
 - id: caenorhabditis-elegans
   name: Caenorhabditis elegans
   taxid: 6239
@@ -673,6 +676,11 @@
     en: jack bean
   taxid: 3823
   note: The bean from which James Sumner made the first crystals of an enzyme, urease. The number was checked in the taxonomy of UniProt on 2026-12-28.
+- id: candida-albicans
+  name: Candida albicans
+  taxid: 5476
+  marks: [pathogen]
+  note: A yeast that lives on many people without harm and can cause disease. In its nucleus CUG is mostly serine.
 - id: canis-familiaris
   name: Canis familiaris
   common:
@@ -1033,6 +1041,11 @@
     vi: vạn tuế
   taxid: 3396
   note: A cycad and no palm.
+- id: corynebacterium-diphtheriae
+  name: Corynebacterium diphtheriae
+  taxid: 1717
+  marks: [pathogen]
+  note: The cause of diphtheria, bạch hầu.
 - id: cyprinus-carpio
   name: Cyprinus carpio
   common:
@@ -1331,6 +1344,14 @@
   common:
     en: inshore hagfish
   taxid: 7764
+- id: enterobacteria-phage-t2
+  name: Enterobacteria phage T2
+  common:
+    en: phage T2
+    vi: phage T2
+  taxid: 2060721
+  other_names: [Escherichia phage T2]
+  note: A virus of Escherichia coli, used in the experiments of 1952.
 - id: equus-caballus
   name: Equus caballus
   common:
@@ -1524,6 +1545,14 @@
     en: Atlantic cod
     vi: cá tuyết Đại Tây Dương
   taxid: 8049
+- id: fragaria-ananassa
+  name: Fragaria ananassa
+  common:
+    en: garden strawberry
+    vi: dâu tây
+  taxid: 3747
+  other_names: [Fragaria x ananassa]
+  note: A hybrid with eight sets of chromosomes.
 - id: gallus-gallus
   name: Gallus gallus
   common:
@@ -1633,6 +1662,15 @@
   common:
     en: pinto abalone
   taxid: 6457
+- id: haemophilus-influenzae
+  name: Haemophilus influenzae
+  taxid: 727
+  marks: [pathogen]
+  note: The bacterium that gave the first restriction enzyme with a known site. It has no part in influenza, in spite of its name.
+- id: haloarcula-marismortui
+  name: Haloarcula marismortui
+  taxid: 2238
+  note: An archaeon of the Dead Sea; the source of the large ribosomal subunit of 1FFK.
 - id: haloferax-volcanii
   name: Haloferax volcanii
   taxid: 2246
@@ -2045,6 +2083,23 @@
     en: North American river otter
     vi: rái cá sông Bắc Mỹ
   taxid: 76717
+- id: lemna-minor
+  name: Lemna minor
+  common:
+    en: common duckweed
+    vi: bèo tấm nhỏ
+  taxid: 4472
+  note: The floating plant of the crowding experiments in F5, Chapter 4.
+- id: spirodela-polyrhiza
+  name: Spirodela polyrhiza
+  common:
+    en: greater duckweed
+  taxid: 29656
+- id: timon-lepidus
+  name: Timon lepidus
+  common:
+    en: ocellated lizard
+  taxid: 399537
 - id: lens-culinaris
   name: Lens culinaris
   common:
@@ -2285,6 +2340,131 @@
     en: orange jasmine
     vi: nguyệt quới
   taxid: 43711
+- id: manduca-sexta
+  name: Manduca sexta
+  common:
+    en: tobacco hornworm
+  taxid: 7130
+  note: A hawk moth of the Americas that laboratories keep. The English name is that of the caterpillar.
+- id: lymantria-dispar
+  name: Lymantria dispar
+  common:
+    en: spongy moth
+  taxid: 13123
+  note: Older books call it the gypsy moth.
+- id: vanessa-cardui
+  name: Vanessa cardui
+  common:
+    en: painted lady
+  taxid: 171605
+- id: episyrphus-balteatus
+  name: Episyrphus balteatus
+  common:
+    en: marmalade hoverfly
+  taxid: 286459
+- id: bombus-terrestris
+  name: Bombus terrestris
+  common:
+    en: buff-tailed bumblebee
+  taxid: 30195
+- id: anax-imperator
+  name: Anax imperator
+  common:
+    en: emperor dragonfly
+  taxid: 39274
+- id: lepisma-saccharinum
+  name: Lepisma saccharinum
+  common:
+    en: silverfish
+  taxid: 50586
+- id: cloeon-dipterum
+  name: Cloeon dipterum
+  taxid: 197152
+  note: A mayfly of ponds, kept in laboratories.
+
+- id: acer-platanoides
+  name: Acer platanoides
+  common:
+    en: Norway maple
+    vi: phong Na Uy
+  taxid: 4025
+  note: Its fruit is a pair of winged halves that turn as they fall.
+
+- id: acer-pseudoplatanus
+  name: Acer pseudoplatanus
+  common:
+    en: sycamore maple
+  taxid: 4026
+- id: apium-graveolens
+  name: Apium graveolens
+  common:
+    en: celery
+    vi: cần tây
+  taxid: 4045
+- id: cannabis-sativa
+  name: Cannabis sativa
+  common:
+    en: hemp
+    vi: cây gai dầu
+  taxid: 3483
+  note: Grown for the long fibres of its stem.
+- id: cocos-nucifera
+  name: Cocos nucifera
+  common:
+    en: coconut palm
+    vi: dừa
+  taxid: 13894
+  note: The fruit is a drupe with one seed and a thick husk of fibre.
+- id: acer-saccharum
+  name: Acer saccharum
+  common:
+    en: sugar maple
+    vi: phong đường
+  taxid: 4024
+- id: trifolium-pratense
+  name: Trifolium pratense
+  common:
+    en: red clover
+  taxid: 57577
+- id: noctua-pronuba
+  name: Noctua pronuba
+  common:
+    en: large yellow underwing
+  taxid: 214277
+- id: prunus-jamasakura
+  name: Prunus jamasakura
+  common:
+    en: Japanese mountain cherry
+  taxid: 97325
+- id: xanthoria-parietina
+  name: Xanthoria parietina
+  common:
+    en: common sunburst lichen
+  taxid: 107463
+- id: rhizocarpon-geographicum
+  name: Rhizocarpon geographicum
+  common:
+    en: yellow map lichen
+  taxid: 88642
+- id: evernia-prunastri
+  name: Evernia prunastri
+  common:
+    en: oakmoss lichen
+  taxid: 87257
+- id: flavoparmelia-caperata
+  name: Flavoparmelia caperata
+  common:
+    en: common greenshield lichen
+  taxid: 172615
+  note: The study of London in 1989 calls it Parmelia caperata.
+- id: polytrichum-formosum
+  name: Polytrichum formosum
+  common:
+    en: bank haircap moss
+  taxid: 41836
+- id: methanosarcina-barkeri
+  name: Methanosarcina barkeri
+  taxid: 2208
 - id: mus-musculus
   name: Mus musculus
   common:
@@ -2365,6 +2545,10 @@
     vi: lậu cầu khuẩn
   taxid: 485
   marks: [pathogen]
+- id: naumovozyma-castellii
+  name: Naumovozyma castellii
+  taxid: 27288
+  note: Papers of 2009 call it Saccharomyces castellii.
 - id: nelumbo-nucifera
   name: Nelumbo nucifera
   common:
@@ -2884,6 +3068,12 @@
   common:
     en: sea lamprey
   taxid: 7757
+- id: petunia-hybrida
+  name: Petunia hybrida
+  common:
+    en: petunia
+    vi: dã yên thảo
+  taxid: 4102
 - id: phaseolus-vulgaris
   name: Phaseolus vulgaris
   common:
@@ -3746,6 +3936,14 @@
     vi: tụ cầu vàng
   taxid: 1280
   marks: [pathogen]
+- id: streptococcus-pneumoniae
+  name: Streptococcus pneumoniae
+  common:
+    en: pneumococcus
+    vi: phế cầu
+  taxid: 1313
+  marks: [pathogen]
+  note: The bacterium of the experiments on transformation in 1928 and 1944.
 - id: streptococcus-pyogenes
   name: Streptococcus pyogenes
   common:
@@ -3935,6 +4133,16 @@
   name: Theonella swinhoei
   taxid: 37505
   note: A sponge of coral reefs that houses many bacteria.
+- id: tachyglossus-aculeatus
+  name: Tachyglossus aculeatus
+  common:
+    en: short-beaked echidna
+    vi: thú lông nhím mỏ ngắn
+  taxid: 9261
+- id: tetrahymena-thermophila
+  name: Tetrahymena thermophila
+  taxid: 5911
+  note: A single cell with many hairs that lives in fresh water; one of its introns cuts itself out.
 - id: thermus-aquaticus
   name: Thermus aquaticus
   taxid: 271
@@ -3965,6 +4173,14 @@
     en: fork fern
   taxid: 39587
   note: A fern of New Caledonia with the largest known genome. The Catalogue of Life has the name as a synonym of Tmesipteris truncata.
+- id: tobacco-mosaic-virus
+  name: Tobacco mosaic virus
+  common:
+    en: tobacco mosaic virus
+    vi: virus khảm thuốc lá
+  taxid: 12242
+  marks: [pathogen]
+  note: A virus of plants with genes of RNA. It does not infect people.
 - id: torenia-fournieri
   name: Torenia fournieri
   common:
@@ -4350,128 +4566,6 @@
   common:
     en: green shield bug
   taxid: 55431
-- id: manduca-sexta
-  name: Manduca sexta
-  common:
-    en: tobacco hornworm
-  taxid: 7130
-  note: A hawk moth of the Americas that laboratories keep. The English name is that of the caterpillar.
-- id: lymantria-dispar
-  name: Lymantria dispar
-  common:
-    en: spongy moth
-  taxid: 13123
-  note: Older books call it the gypsy moth.
-- id: vanessa-cardui
-  name: Vanessa cardui
-  common:
-    en: painted lady
-  taxid: 171605
-- id: episyrphus-balteatus
-  name: Episyrphus balteatus
-  common:
-    en: marmalade hoverfly
-  taxid: 286459
-- id: bombus-terrestris
-  name: Bombus terrestris
-  common:
-    en: buff-tailed bumblebee
-  taxid: 30195
-- id: anax-imperator
-  name: Anax imperator
-  common:
-    en: emperor dragonfly
-  taxid: 39274
-- id: lepisma-saccharinum
-  name: Lepisma saccharinum
-  common:
-    en: silverfish
-  taxid: 50586
-- id: cloeon-dipterum
-  name: Cloeon dipterum
-  taxid: 197152
-  note: A mayfly of ponds, kept in laboratories.
-
-- id: acer-platanoides
-  name: Acer platanoides
-  common:
-    en: Norway maple
-    vi: phong Na Uy
-  taxid: 4025
-  note: Its fruit is a pair of winged halves that turn as they fall.
-
-- id: acer-pseudoplatanus
-  name: Acer pseudoplatanus
-  common:
-    en: sycamore maple
-  taxid: 4026
-- id: apium-graveolens
-  name: Apium graveolens
-  common:
-    en: celery
-    vi: cần tây
-  taxid: 4045
-- id: cannabis-sativa
-  name: Cannabis sativa
-  common:
-    en: hemp
-    vi: cây gai dầu
-  taxid: 3483
-  note: Grown for the long fibres of its stem.
-- id: cocos-nucifera
-  name: Cocos nucifera
-  common:
-    en: coconut palm
-    vi: dừa
-  taxid: 13894
-  note: The fruit is a drupe with one seed and a thick husk of fibre.
-- id: acer-saccharum
-  name: Acer saccharum
-  common:
-    en: sugar maple
-    vi: phong đường
-  taxid: 4024
-- id: trifolium-pratense
-  name: Trifolium pratense
-  common:
-    en: red clover
-  taxid: 57577
-- id: noctua-pronuba
-  name: Noctua pronuba
-  common:
-    en: large yellow underwing
-  taxid: 214277
-- id: prunus-jamasakura
-  name: Prunus jamasakura
-  common:
-    en: Japanese mountain cherry
-  taxid: 97325
-- id: xanthoria-parietina
-  name: Xanthoria parietina
-  common:
-    en: common sunburst lichen
-  taxid: 107463
-- id: rhizocarpon-geographicum
-  name: Rhizocarpon geographicum
-  common:
-    en: yellow map lichen
-  taxid: 88642
-- id: evernia-prunastri
-  name: Evernia prunastri
-  common:
-    en: oakmoss lichen
-  taxid: 87257
-- id: flavoparmelia-caperata
-  name: Flavoparmelia caperata
-  common:
-    en: common greenshield lichen
-  taxid: 172615
-  note: The study of London in 1989 calls it Parmelia caperata.
-- id: polytrichum-formosum
-  name: Polytrichum formosum
-  common:
-    en: bank haircap moss
-  taxid: 41836
 - id: amanita-phalloides
   name: Amanita phalloides
   common:
@@ -4526,20 +4620,3 @@
   name: Acropora millepora
   taxid: 45264
   note: A branching reef coral of the Indian and Pacific Oceans.
-- id: lemna-minor
-  name: Lemna minor
-  common:
-    en: common duckweed
-    vi: bèo tấm nhỏ
-  taxid: 4472
-  note: The floating plant of the crowding experiments in F5, Chapter 4.
-- id: spirodela-polyrhiza
-  name: Spirodela polyrhiza
-  common:
-    en: greater duckweed
-  taxid: 29656
-- id: timon-lepidus
-  name: Timon lepidus
-  common:
-    en: ocellated lizard
-  taxid: 399537

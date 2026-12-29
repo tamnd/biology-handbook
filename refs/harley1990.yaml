@@ -1,0 +1,10 @@
+key: harley1990
+type: database
+authors: [C. Harley, R. Reynolds, M. Noordewier]
+title: 'Molecular Biology (Promoter Gene Sequences)'
+publisher: UCI Machine Learning Repository
+year: 1990
+url: https://archive.ics.uci.edu/dataset/67/molecular+biology+promoter+gene+sequences
+doi: 10.24432/C5S01D
+open: true
+note: 'Pieces of 57 bases around the start of 53 promoters of E. coli, from the compilation of Harley and Reynolds (1987). Licence CC BY 4.0. Read on 2026-12-29.'

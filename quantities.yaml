@@ -812,6 +812,49 @@
   dim: 1
   unit: 1
   home: M1/15-switching-enzymes-on-and-off
+
+# G2, Chapter 10, Gene control in bacteria
+
+- symbol: m
+  name: copies of a message in a cell
+  dim: 1
+  unit: 1
+  home: G2/10-gene-control-in-bacteria
+- symbol: s
+  name: copies of a message made in a unit of time
+  dim: T^-1
+  unit: 1/s
+  home: G2/10-gene-control-in-bacteria
+- symbol: k
+  name: decay constant of a message
+  dim: T^-1
+  unit: 1/s
+  home: G2/10-gene-control-in-bacteria
+- symbol: 't_{1/2}'
+  name: half-life of a message
+  dim: T
+  unit: s
+  home: G2/10-gene-control-in-bacteria
+- symbol: d
+  name: distance of a message from its steady level
+  dim: 1
+  unit: 1
+  home: G2/10-gene-control-in-bacteria
+- symbol: g
+  name: rate of thinning by growth
+  dim: T^-1
+  unit: 1/s
+  home: G2/10-gene-control-in-bacteria
+- symbol: T
+  name: time of one doubling of a growing cell
+  dim: T
+  unit: s
+  home: G2/10-gene-control-in-bacteria
+- symbol: 't_\mathrm{c}'
+  name: half-life of a molecule in a growing cell
+  dim: T
+  unit: s
+  home: G2/10-gene-control-in-bacteria
 - symbol: R
   name: factor of growth in one step
   dim: 1

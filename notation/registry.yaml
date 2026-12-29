@@ -890,107 +890,6 @@ symbols:
     macro: 'P_0'
     meaning: number of parent atoms at the start
     volume: E4
-  - latex: 'n'
-    meaning: the number of chromosomes in an egg or a sperm; a body cell has 2n
-    volume: G1
-    local:
-      - scope: F1
-        meaning: amount of substance
-      - scope: F4
-        meaning: the number of independent units in a sample
-      - scope: E1/12-one-species-becomes-two
-        meaning: number of new alleles in one population
-      - scope: A1/03-trees-not-ladders
-        meaning: number of tips of a tree
-      - scope: F5/07-switches
-        meaning: Hill exponent
-      - scope: F5/06-binding-and-enzymes
-        meaning: exponent of a Hill curve
-      - scope: F5/11-the-spike
-        meaning: share of the potassium gates that are open
-      - scope: F5/12-small-numbers
-        meaning: number of things that are there now
-      - scope: F5/15-criticism
-        meaning: number of generations
-      - scope: F5/08-rhythms
-        meaning: steepness of the stop
-      - scope: E4/01-clocks-in-rocks
-        meaning: number of half-lives that have passed
-      - scope: E4/14-the-day-of-the-asteroid
-        meaning: number of finds in a stretch of rock
-      - scope: L1/14-patches-on-a-map
-        meaning: number of boxes in a row, or number of months
-      - scope: L1/15-energy
-        meaning: number of steps above the plants
-      - scope: P1/04-growing-tips-never-finish
-        meaning: 'number of a leaf or a floret, counted in the order in which they arise'
-      - scope: F6/13-speed
-        meaning: the number of data values, here of reads or of letters
-  # Ecology (L1), Chapter 17
-  - latex: 'H_0'
-    macro: 'H_0'
-    meaning: height of a wave at the edge of the forest
-    volume: L1
-  # Field Biology (L5), Chapter 13
-  - latex: 'M'
-    meaning: number of marked animals
-    volume: L5
-    local:
-      - scope: F5/14-fitting
-        meaning: misfit, the sum of the squared gaps
-      - scope: L1/16-matter
-        meaning: mass of a substance in a pool
-  - latex: '\sigma'
-    macro: '\sigma'
-    meaning: standard deviation of one measured rate
-    volume: F5
-  - latex: '\mu'
-    macro: '\mu'
-    meaning: mean number of cells in a square
-    volume: F5
-  - latex: 'W'
-    meaning: variance of the count over many colonies
-    volume: F5
-  - latex: 'K_\mathrm{M}'
-    macro: 'K_\mathrm{M}'
-    meaning: Michaelis constant
-    volume: F5
-  - latex: 'D_u'
-    macro: 'D_u'
-    meaning: diffusion coefficient of the activator
-    volume: F5
-  - latex: 'D_w'
-    macro: 'D_w'
-    meaning: diffusion coefficient of the inhibitor
-    volume: F5
-
-  - latex: '\varepsilon'
-    macro: '\varepsilon'
-    meaning: share of the substrate that the enzyme binds at the start
-    volume: F5
-  - latex: '\omega'
-    macro: '\omega'
-    meaning: rate at which protection is lost
-    volume: F5
-    local:
-      - scope: F5/08-rhythms
-        meaning: angle of a turn done in one unit of time
-  - latex: 'C'
-    meaning: size of the second catch
-    volume: L5
-    local:
-      - scope: F5/11-the-spike
-        meaning: capacitance of one unit of area of the membrane
-      - scope: F5/01-what-a-model-is-for
-        meaning: number of chirps in one minute
-  - latex: 'R_\mathrm{T}'
-    macro: 'R_\mathrm{T}'
-    meaning: concentration of all receptors, free or full
-    volume: F5
-  - latex: 'C_\mathrm{rest}'
-    macro: 'C_\mathrm{rest}'
-    meaning: concentration of the pairs at rest
-    volume: F5
   - latex: 'k_\mathrm{on}'
     macro: 'k_\mathrm{on}'
     meaning: rate constant of binding
@@ -1377,3 +1276,104 @@ symbols:
 #     meaning: drug half-life
 #     concept: drug-half-life
 #     volume: H2
+  - latex: 'n'
+    meaning: the number of chromosomes in an egg or a sperm; a body cell has 2n
+    volume: G1
+    local:
+      - scope: F1
+        meaning: amount of substance
+      - scope: F4
+        meaning: the number of independent units in a sample
+      - scope: E1/12-one-species-becomes-two
+        meaning: number of new alleles in one population
+      - scope: A1/03-trees-not-ladders
+        meaning: number of tips of a tree
+      - scope: F5/07-switches
+        meaning: Hill exponent
+      - scope: F5/06-binding-and-enzymes
+        meaning: exponent of a Hill curve
+      - scope: F5/11-the-spike
+        meaning: share of the potassium gates that are open
+      - scope: F5/12-small-numbers
+        meaning: number of things that are there now
+      - scope: F5/15-criticism
+        meaning: number of generations
+      - scope: F5/08-rhythms
+        meaning: steepness of the stop
+      - scope: E4/01-clocks-in-rocks
+        meaning: number of half-lives that have passed
+      - scope: E4/14-the-day-of-the-asteroid
+        meaning: number of finds in a stretch of rock
+      - scope: L1/14-patches-on-a-map
+        meaning: number of boxes in a row, or number of months
+      - scope: L1/15-energy
+        meaning: number of steps above the plants
+      - scope: P1/04-growing-tips-never-finish
+        meaning: 'number of a leaf or a floret, counted in the order in which they arise'
+      - scope: F6/13-speed
+        meaning: the number of data values, here of reads or of letters
+  # Ecology (L1), Chapter 17
+  - latex: 'H_0'
+    macro: 'H_0'
+    meaning: height of a wave at the edge of the forest
+    volume: L1
+  # Field Biology (L5), Chapter 13
+  - latex: 'M'
+    meaning: number of marked animals
+    volume: L5
+    local:
+      - scope: F5/14-fitting
+        meaning: misfit, the sum of the squared gaps
+      - scope: L1/16-matter
+        meaning: mass of a substance in a pool
+  - latex: '\sigma'
+    macro: '\sigma'
+    meaning: standard deviation of one measured rate
+    volume: F5
+  - latex: '\mu'
+    macro: '\mu'
+    meaning: mean number of cells in a square
+    volume: F5
+  - latex: 'W'
+    meaning: variance of the count over many colonies
+    volume: F5
+  - latex: 'K_\mathrm{M}'
+    macro: 'K_\mathrm{M}'
+    meaning: Michaelis constant
+    volume: F5
+  - latex: 'D_u'
+    macro: 'D_u'
+    meaning: diffusion coefficient of the activator
+    volume: F5
+  - latex: 'D_w'
+    macro: 'D_w'
+    meaning: diffusion coefficient of the inhibitor
+    volume: F5
+
+  - latex: '\varepsilon'
+    macro: '\varepsilon'
+    meaning: share of the substrate that the enzyme binds at the start
+    volume: F5
+  - latex: '\omega'
+    macro: '\omega'
+    meaning: rate at which protection is lost
+    volume: F5
+    local:
+      - scope: F5/08-rhythms
+        meaning: angle of a turn done in one unit of time
+  - latex: 'C'
+    meaning: size of the second catch
+    volume: L5
+    local:
+      - scope: F5/11-the-spike
+        meaning: capacitance of one unit of area of the membrane
+      - scope: F5/01-what-a-model-is-for
+        meaning: number of chirps in one minute
+  - latex: 'R_\mathrm{T}'
+    macro: 'R_\mathrm{T}'
+    meaning: concentration of all receptors, free or full
+    volume: F5
+  - latex: 'C_\mathrm{rest}'
+    macro: 'C_\mathrm{rest}'
+    meaning: concentration of the pairs at rest
+    volume: F5

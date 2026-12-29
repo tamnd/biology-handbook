@@ -1,0 +1,25 @@
+{
+  "changes": 10000,
+  "code": {
+    "all": 549,
+    "missense": 392,
+    "nonsense": 23,
+    "silent": 134
+  },
+  "codons": 147,
+  "gene": "HBB coding sequence, human beta-globin, ENST00000335295.4, Ensembl release 116, read 2026-12-29 from rest.ensembl.org",
+  "in_the_gene": {
+    "all": 1323,
+    "missense": 966,
+    "nonsense": 34,
+    "silent": 323
+  },
+  "random": {
+    "missense": 7330,
+    "nonsense": 243,
+    "silent": 2427
+  },
+  "seed": 20270101,
+  "simulated": true,
+  "transition": 1
+}

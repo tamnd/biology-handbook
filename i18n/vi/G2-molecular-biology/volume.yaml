@@ -1,0 +1,33 @@
+code: G2
+title: Sinh học phân tử
+slug: molecular-biology
+source: content/G2-molecular-biology/volume.yaml
+source_hash: "af3bb074"
+translator: agent:g2-setup
+reviewed_by: ""
+description: >-
+  Trước khi một tế bào người phân chia, nó sao chép khoảng sáu tỉ cặp chữ cái, và mỗi ngày nó chỉ đọc những gene mà nó cần. Tập sách này đi theo một gene từ DNA đến RNA rồi đến protein. Sách cho thấy hai mạch DNA được sao chép ra sao, một bản tin được cắt và nối thế nào trước khi được đọc, từng từ của mã di truyền đã được tìm ra lần lượt ra sao, và một vi khuẩn chọn loại đường của mình bằng cách nào. Mỗi ý tưởng đi cùng thí nghiệm đã kiểm tra nó và cùng phép đối chứng làm cho kết quả có giá trị, để bạn đánh giá được một khẳng định mới theo cùng một cách.
+level: undergraduate
+year: 2
+budget: 460
+prerequisites: [G1, M1]
+math3: []
+physics3: []
+lean_lib: G2
+status: draft
+chapters:
+  - 01-what-genes-are-made-of
+  - 02-the-double-helix
+  - 03-copying-dna
+  - 04-genes-and-proteins
+  - 05-transcription
+  - 06-rna-processing
+  - 07-the-genetic-code
+  - 08-translation
+  - 09-mutation-in-molecules
+  - 10-gene-control-in-bacteria
+  - 11-gene-control-in-eukaryotes
+  - 12-small-rnas
+  - 13-cutting-and-joining-dna
+  - 14-genes-that-move
+  - 15-molecules-and-evolution

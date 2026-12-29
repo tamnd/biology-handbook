@@ -1,0 +1,12 @@
+key: johnson1979
+type: article
+authors: [Alexander D. Johnson, Barbara J. Meyer, Mark Ptashne]
+title: 'Interactions between DNA-bound repressors govern regulation by the λ phage repressor'
+journal: 'Proceedings of the National Academy of Sciences'
+volume: 76
+number: '10'
+year: 1979
+pages: '5061-5065'
+doi: 10.1073/pnas.76.10.5061
+open: true
+note: 'Lambda repressor binds neighbouring operators cooperatively, and Cro does not.'

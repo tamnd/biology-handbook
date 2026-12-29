@@ -1,0 +1,28 @@
+table,name,codons_changed,codons
+1,Standard,0,
+2,Vertebrate Mitochondrial,4,UGA W; AUA M; AGA *; AGG *
+3,Yeast Mitochondrial,6,UGA W; CUU T; CUC T; CUA T; CUG T; AUA M
+4,Mold Mitochondrial; Protozoan Mitochondrial; Coelenterate  Mitochondrial; Mycoplasma; Spiroplasma,1,UGA W
+5,Invertebrate Mitochondrial,4,UGA W; AUA M; AGA S; AGG S
+6,Ciliate Nuclear; Dasycladacean Nuclear; Hexamita Nuclear,2,UAA Q; UAG Q
+9,Echinoderm Mitochondrial; Flatworm Mitochondrial,4,UGA W; AAA N; AGA S; AGG S
+10,Euplotid Nuclear,1,UGA C
+11,"Bacterial, Archaeal and Plant Plastid",0,
+12,Alternative Yeast Nuclear,1,CUG S
+13,Ascidian Mitochondrial,4,UGA W; AUA M; AGA G; AGG G
+14,Alternative Flatworm Mitochondrial,5,UAA Y; UGA W; AAA N; AGA S; AGG S
+15,Blepharisma Macronuclear,1,UAG Q
+16,Chlorophycean Mitochondrial,1,UAG L
+21,Trematode Mitochondrial,5,UGA W; AUA M; AAA N; AGA S; AGG S
+22,Scenedesmus obliquus Mitochondrial,2,UCA *; UAG L
+23,Thraustochytrium Mitochondrial,1,UUA *
+24,Pterobranchia Mitochondrial,3,UGA W; AGA S; AGG K
+25,Candidate Division SR1 and Gracilibacteria,1,UGA G
+26,Pachysolen tannophilus Nuclear,1,CUG A
+27,Karyorelict Nuclear,3,UAA Q; UAG Q; UGA W/*
+28,Condylostoma Nuclear,3,UAA Q/*; UAG Q/*; UGA W/*
+29,Mesodinium Nuclear,2,UAA Y; UAG Y
+30,Peritrich Nuclear,2,UAA E; UAG E
+31,Blastocrithidia Nuclear,3,UAA E/*; UAG E/*; UGA W
+32,Balanophoraceae Plastid,1,UAG W
+33,Cephalodiscidae Mitochondrial,4,UAA Y; UGA W; AGA S; AGG K

@@ -1,0 +1,17 @@
+change,old_name,place,dna,c_name,p_name,chr11,rs,group,AFR,AMR,EAS,EUR,SAS,ALL
+TATA box,-29 A>G,-29,A>G,c.-79A>G,,5227100,rs34598529,promoter,0.0015,0.0000,0.0000,0.0000,0.0000,0.0004
+third base of codon 3,codon 2 CAT>CAC,59,T>C,c.9T>C,p.His3=,5227013,rs713040,silent,0.8835,0.7262,0.5040,0.8300,0.5746,0.7143
+haemoglobin C,codon 6 GAG>AAG,69,G>A,c.19G>A,p.Glu7Lys,5227003,rs33930165,missense,0.0129,0.0000,0.0000,0.0000,0.0000,0.0034
+haemoglobin S,codon 6 GAG>GTG,70,A>T,c.20A>T,p.Glu7Val,5227002,rs334,missense,0.0998,0.0072,0.0000,0.0000,0.0000,0.0274
+one lost A,codon 6 (-A),70,delA,c.20del,p.Glu7GlyfsTer13,5227002,rs63749819,lost bases,,,,,,
+three lost letters,haemoglobin Leiden,72,delGAG,c.22_24del,p.Glu8del,5227000,rs63750928,lost bases,,,,,,
+two lost letters,codon 8 (-AA),75,delAA,c.25_26del,p.Lys9ValfsTer14,5226997,rs35497102,lost bases,,,,,,
+stop of 1979,codon 17 AAG>TAG,102,A>T,c.52A>T,p.Lys18Ter,5226970,rs33986703,stop,0.0000,0.0000,0.0060,0.0000,0.0000,0.0012
+quiet change in codon 25,codon 24 GGT>GGA,125,T>A,c.75T>A,p.Gly25=,5226947,rs33951465,silent,,,,,,
+haemoglobin E,codon 26 GAG>AAG,129,G>A,c.79G>A,p.Glu27Lys,5226943,rs33950507,missense,0.0000,0.0000,0.0079,0.0000,0.0061,0.0028
+first base of intron 1,IVS1-1 G>A,143,G>A,c.92+1G>A,,5226929,rs33971440,splice,0.0000,0.0014,0.0000,0.0000,0.0000,0.0002
+new end for intron 1,IVS1-110 G>A,252,G>A,c.93-21G>A,,5226820,rs35004220,splice,,,,,,
+stop in exon 2,codon 39 CAG>TAG,298,C>T,c.118C>T,p.Gln40Ter,5226774,rs11549407,stop,0.0000,0.0014,0.0000,0.0000,0.0000,0.0002
+four lost letters,codons 41/42 (-CTTT),306,delCTTT,c.126_129del,p.Phe42LeufsTer19,5226766,rs80356821,lost bases,0.0000,0.0000,0.0050,0.0000,0.0000,0.0010
+stop in exon 3,codon 121 GAA>TAA,1394,G>T,c.364G>T,p.Glu122Ter,5225678,rs33946267,stop,,,,,,
+tail signal,AATAAA>AACAAA,1584,T>C,c.*110T>C,,5225488,rs33978907,tail signal,0.0000,0.0000,0.0000,0.0000,0.0010,0.0002

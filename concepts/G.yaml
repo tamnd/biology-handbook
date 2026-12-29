@@ -877,3 +877,614 @@
     en: [allopolyploids, allopolyploidy]
   home: G1/12-changed-chromosomes/05-whole-sets
   prerequisites: [polyploidy]
+
+# G2 Molecular Biology
+- id: bacteriophage
+  term:
+    en: bacteriophage
+    vi: thực khuẩn thể
+  forms:
+    en: [bacteriophages]
+  home: G2/01-what-genes-are-made-of/03-a-blender-and-two-labels
+  prerequisites: []
+- id: radioactive-label
+  term:
+    en: radioactive label
+    vi: nhãn phóng xạ
+  forms:
+    en: [radioactive labels]
+  home: G2/01-what-genes-are-made-of/03-a-blender-and-two-labels
+  prerequisites: []
+- id: nuclease
+  term:
+    en: nuclease
+    vi: nuclease
+  forms:
+    en: [nucleases]
+  home: G2/01-what-genes-are-made-of/02-what-was-left-in-averys-tube
+  prerequisites: [enzyme]
+- id: double-helix
+  term:
+    en: double helix
+  forms:
+    en: [double helices]
+  home: G2/02-the-double-helix/02-a-pattern-of-spots-from-a-fibre
+  prerequisites: []
+- id: base-pair
+  term:
+    en: base pair
+  forms:
+    en: [base pairs]
+  home: G2/02-the-double-helix/03-pairs-of-the-same-width
+  prerequisites: [double-helix]
+- id: chargaff-rules
+  term:
+    en: "Chargaff's rules"
+  home: G2/02-the-double-helix/01-equal-amounts-of-two-bases
+  prerequisites: []
+- id: antiparallel-strands
+  term:
+    en: antiparallel strands
+  home: G2/02-the-double-helix/04-two-strands-in-opposite-directions
+  prerequisites: [double-helix]
+- id: major-groove
+  term:
+    en: major groove
+  forms:
+    en: [major grooves]
+  home: G2/02-the-double-helix/05-grooves-that-proteins-can-read
+  prerequisites: [double-helix]
+- id: minor-groove
+  term:
+    en: minor groove
+  forms:
+    en: [minor grooves]
+  home: G2/02-the-double-helix/05-grooves-that-proteins-can-read
+  prerequisites: [double-helix]
+- id: dna-melting
+  term:
+    en: melting of DNA
+  home: G2/02-the-double-helix/06-heat-that-parts-the-strands
+  prerequisites: [base-pair]
+- id: semiconservative-replication
+  term:
+    en: semiconservative replication
+  home: G2/03-copying-dna/01-three-ways-to-copy-a-helix
+  prerequisites: [base-pair]
+- id: density-gradient
+  term:
+    en: density gradient
+  forms:
+    en: [density gradients]
+  home: G2/03-copying-dna/02-heavy-dna-in-a-tube
+  prerequisites: []
+- id: dna-polymerase
+  term:
+    en: DNA polymerase
+  forms:
+    en: [DNA polymerases]
+  home: G2/03-copying-dna/03-growth-only-at-the-three-prime-end
+  prerequisites: [antiparallel-strands]
+- id: replication-fork
+  term:
+    en: replication fork
+  forms:
+    en: [replication forks]
+  home: G2/03-copying-dna/05-short-pieces-on-one-strand
+  prerequisites: [semiconservative-replication]
+- id: primer
+  term:
+    en: primer
+  forms:
+    en: [primers]
+  home: G2/03-copying-dna/04-a-start-made-of-rna
+  prerequisites: [dna-polymerase]
+- id: leading-strand
+  term:
+    en: leading strand
+  forms:
+    en: [leading strands]
+  home: G2/03-copying-dna/05-short-pieces-on-one-strand
+  prerequisites: [replication-fork]
+- id: lagging-strand
+  term:
+    en: lagging strand
+  forms:
+    en: [lagging strands]
+  home: G2/03-copying-dna/05-short-pieces-on-one-strand
+  prerequisites: [replication-fork]
+- id: okazaki-fragment
+  term:
+    en: Okazaki fragment
+  forms:
+    en: [Okazaki fragments]
+  home: G2/03-copying-dna/05-short-pieces-on-one-strand
+  prerequisites: [replication-fork, primer]
+- id: origin-of-replication
+  term:
+    en: origin of replication
+  forms:
+    en: [origins of replication]
+  home: G2/03-copying-dna/06-where-copying-begins
+  prerequisites: [replication-fork]
+- id: molecular-disease
+  term:
+    en: molecular disease
+  forms:
+    en: [molecular diseases]
+  home: G2/04-genes-and-proteins/01-one-spot-moved-on-the-paper
+  prerequisites: [isoelectric-point, allele]
+- id: peptide-fingerprint
+  term:
+    en: peptide fingerprint
+  forms:
+    en: [peptide fingerprints]
+  home: G2/04-genes-and-proteins/01-one-spot-moved-on-the-paper
+  prerequisites: [chromatography, primary-structure]
+- id: colinearity
+  term:
+    en: colinearity
+  home: G2/04-genes-and-proteins/03-the-same-order-in-gene-and-protein
+  prerequisites: [fine-structure-map, primary-structure]
+- id: rna-gene
+  term:
+    en: RNA gene
+  forms:
+    en: [RNA genes]
+  home: G2/04-genes-and-proteins/05-genes-that-make-no-protein
+  prerequisites: [cistron]
+- id: messenger-rna
+  term:
+    en: messenger RNA
+  forms:
+    en: [messenger RNAs]
+  home: G2/05-transcription
+  prerequisites: []
+- id: rna-polymerase
+  term:
+    en: RNA polymerase
+  forms:
+    en: [RNA polymerases]
+  home: G2/05-transcription
+  prerequisites: []
+- id: template-strand
+  term:
+    en: template strand
+  forms:
+    en: [template strands]
+  home: G2/05-transcription
+  prerequisites: [antiparallel-strands]
+- id: coding-strand
+  term:
+    en: coding strand
+  forms:
+    en: [coding strands]
+  home: G2/05-transcription
+  prerequisites: [template-strand]
+- id: promoter
+  term:
+    en: promoter
+  forms:
+    en: [promoters]
+  home: G2/05-transcription
+  prerequisites: [rna-polymerase]
+- id: consensus-sequence
+  term:
+    en: consensus sequence
+  forms:
+    en: [consensus sequences]
+  home: G2/05-transcription
+  prerequisites: []
+- id: sigma-factor
+  term:
+    en: sigma factor
+  forms:
+    en: [sigma factors]
+  home: G2/05-transcription
+  prerequisites: [promoter]
+- id: transcription-bubble
+  term:
+    en: transcription bubble
+  forms:
+    en: [transcription bubbles]
+  home: G2/05-transcription
+  prerequisites: [rna-polymerase]
+- id: transcription-terminator
+  term:
+    en: terminator of transcription
+  forms:
+    en: [terminators of transcription]
+  home: G2/05-transcription
+  prerequisites: [rna-polymerase]
+- id: five-prime-cap
+  term:
+    en: "5' cap"
+    vi: "mũ 5'"
+  forms:
+    en: ["5' caps"]
+  home: G2/06-rna-processing
+  prerequisites: [messenger-rna]
+- id: poly-a-tail
+  term:
+    en: poly(A) tail
+    vi: đuôi poly(A)
+  forms:
+    en: [poly(A) tails]
+  home: G2/06-rna-processing
+  prerequisites: [messenger-rna]
+- id: intron
+  term:
+    en: intron
+    vi: intron
+  forms:
+    en: [introns]
+  home: G2/06-rna-processing
+  prerequisites: [messenger-rna]
+- id: exon
+  term:
+    en: exon
+    vi: exon
+  forms:
+    en: [exons]
+  home: G2/06-rna-processing
+  prerequisites: [intron]
+- id: rna-splicing
+  term:
+    en: RNA splicing
+    vi: cắt nối RNA
+  home: G2/06-rna-processing
+  prerequisites: [intron, exon]
+- id: spliceosome
+  term:
+    en: spliceosome
+    vi: thể cắt nối
+  forms:
+    en: [spliceosomes]
+  home: G2/06-rna-processing
+  prerequisites: [rna-splicing]
+- id: alternative-splicing
+  term:
+    en: alternative splicing
+    vi: cắt nối lựa chọn
+  home: G2/06-rna-processing
+  prerequisites: [rna-splicing]
+- id: codon
+  term:
+    en: codon
+    vi: codon
+  forms:
+    en: [codons]
+  home: G2/07-the-genetic-code
+  prerequisites: [messenger-rna]
+- id: synonymous-codon
+  term:
+    en: synonymous codon
+    vi: codon đồng nghĩa
+  forms:
+    en: [synonymous codons]
+  home: G2/07-the-genetic-code
+  prerequisites: [codon]
+- id: stop-codon
+  term:
+    en: stop codon
+    vi: codon dừng
+  forms:
+    en: [stop codons]
+  home: G2/07-the-genetic-code
+  prerequisites: [codon]
+- id: start-codon
+  term:
+    en: start codon
+    vi: codon mở đầu
+  forms:
+    en: [start codons]
+  home: G2/07-the-genetic-code
+  prerequisites: [codon]
+- id: transfer-rna
+  term:
+    en: transfer RNA
+  forms:
+    en: [transfer RNAs]
+  home: G2/08-translation
+  prerequisites: [codon]
+- id: anticodon
+  term:
+    en: anticodon
+  forms:
+    en: [anticodons]
+  home: G2/08-translation
+  prerequisites: [transfer-rna]
+- id: aminoacyl-trna-synthetase
+  term:
+    en: aminoacyl-tRNA synthetase
+  forms:
+    en: [aminoacyl-tRNA synthetases]
+  home: G2/08-translation
+  prerequisites: [transfer-rna]
+- id: wobble-pairing
+  term:
+    en: wobble pairing
+  home: G2/08-translation
+  prerequisites: [anticodon]
+- id: ribosomal-rna
+  term:
+    en: ribosomal RNA
+  forms:
+    en: [ribosomal RNAs]
+  home: G2/08-translation
+  prerequisites: []
+- id: peptidyl-transferase-centre
+  term:
+    en: peptidyl transferase centre
+  forms:
+    en: [peptidyl transferase centres]
+  home: G2/08-translation
+  prerequisites: [ribosomal-rna]
+- id: silent-mutation
+  term:
+    en: silent mutation
+  forms:
+    en: [silent mutations]
+  home: G2/09-mutation-in-molecules
+  prerequisites: [codon]
+- id: missense-mutation
+  term:
+    en: missense mutation
+  forms:
+    en: [missense mutations]
+  home: G2/09-mutation-in-molecules
+  prerequisites: [codon]
+- id: nonsense-mutation
+  term:
+    en: nonsense mutation
+  forms:
+    en: [nonsense mutations]
+  home: G2/09-mutation-in-molecules
+  prerequisites: [stop-codon]
+- id: frameshift-mutation
+  term:
+    en: frameshift mutation
+  forms:
+    en: [frameshift mutations]
+  home: G2/09-mutation-in-molecules
+  prerequisites: [codon]
+- id: splice-site-mutation
+  term:
+    en: splice site mutation
+  forms:
+    en: [splice site mutations]
+  home: G2/09-mutation-in-molecules
+  prerequisites: [rna-splicing]
+- id: operon
+  term:
+    en: operon
+    vi: operon
+  forms:
+    en: [operons]
+  home: G2/10-gene-control-in-bacteria
+  prerequisites: [promoter]
+- id: transcriptional-repressor
+  term:
+    en: repressor
+    vi: protein ức chế
+  forms:
+    en: [repressors]
+  home: G2/10-gene-control-in-bacteria
+  prerequisites: [promoter]
+- id: operator-site
+  term:
+    en: operator
+    vi: operator
+  forms:
+    en: [operators]
+  home: G2/10-gene-control-in-bacteria
+  prerequisites: [transcriptional-repressor]
+- id: inducer
+  term:
+    en: inducer
+    vi: chất cảm ứng
+  forms:
+    en: [inducers]
+  home: G2/10-gene-control-in-bacteria
+  prerequisites: [transcriptional-repressor]
+- id: partial-diploid
+  term:
+    en: partial diploid
+    vi: thể lưỡng bội từng phần
+  forms:
+    en: [partial diploids]
+  home: G2/10-gene-control-in-bacteria
+  prerequisites: [operon]
+- id: catabolite-repression
+  term:
+    en: catabolite repression
+    vi: ức chế dị hoá
+  home: G2/10-gene-control-in-bacteria
+  prerequisites: [operon]
+- id: lysogeny
+  term:
+    en: lysogeny
+    vi: trạng thái tiềm tan
+  home: G2/10-gene-control-in-bacteria
+  prerequisites: [bacteriophage]
+- id: nuclear-transfer
+  term:
+    en: nuclear transfer
+    vi: chuyển nhân
+  home: G2/11-gene-control-in-eukaryotes
+  prerequisites: []
+- id: transcription-factor
+  term:
+    en: transcription factor
+    vi: yếu tố phiên mã
+  forms:
+    en: [transcription factors]
+  home: G2/11-gene-control-in-eukaryotes
+  prerequisites: [promoter]
+- id: open-chromatin
+  term:
+    en: open chromatin
+    vi: chromatin mở
+  home: G2/11-gene-control-in-eukaryotes
+  prerequisites: [chromatin]
+- id: locus-control-region
+  term:
+    en: locus control region
+    vi: vùng kiểm soát locus
+  forms:
+    en: [locus control regions]
+  home: G2/11-gene-control-in-eukaryotes
+  prerequisites: [open-chromatin]
+- id: rna-interference
+  term:
+    en: RNA interference
+    vi: can thiệp RNA
+  home: G2/12-small-rnas
+  prerequisites: [messenger-rna]
+- id: small-interfering-rna
+  term:
+    en: small interfering RNA
+    vi: RNA can thiệp nhỏ
+  forms:
+    en: [small interfering RNAs]
+  home: G2/12-small-rnas
+  prerequisites: [rna-interference]
+- id: microrna
+  term:
+    en: microRNA
+    vi: microRNA
+  forms:
+    en: [microRNAs]
+  home: G2/12-small-rnas
+  prerequisites: [messenger-rna]
+- id: dicer
+  term:
+    en: Dicer
+    vi: Dicer
+  home: G2/12-small-rnas
+  prerequisites: [rna-interference]
+- id: argonaute
+  term:
+    en: Argonaute
+    vi: Argonaute
+  home: G2/12-small-rnas
+  prerequisites: [small-interfering-rna]
+- id: microrna-seed
+  term:
+    en: seed of a microRNA
+    vi: vùng hạt giống của microRNA
+  home: G2/12-small-rnas
+  prerequisites: [microrna]
+- id: restriction-enzyme
+  term:
+    en: restriction enzyme
+  forms:
+    en: [restriction enzymes]
+  home: G2/13-cutting-and-joining-dna
+  prerequisites: []
+- id: sticky-end
+  term:
+    en: sticky end
+  forms:
+    en: [sticky ends]
+  home: G2/13-cutting-and-joining-dna
+  prerequisites: [restriction-enzyme]
+- id: plasmid
+  term:
+    en: plasmid
+  forms:
+    en: [plasmids]
+  home: G2/13-cutting-and-joining-dna
+  prerequisites: []
+- id: recombinant-dna
+  term:
+    en: recombinant DNA
+  home: G2/13-cutting-and-joining-dna
+  prerequisites: [restriction-enzyme]
+- id: dna-ligase
+  term:
+    en: DNA ligase
+  forms:
+    en: [DNA ligases]
+  home: G2/13-cutting-and-joining-dna
+  prerequisites: [sticky-end]
+- id: transposable-element
+  term:
+    en: transposable element
+    vi: yếu tố di truyền vận động
+  forms:
+    en: [transposable elements]
+  home: G2/14-genes-that-move
+  prerequisites: []
+- id: transposase
+  term:
+    en: transposase
+    vi: transposase
+  forms:
+    en: [transposases]
+  home: G2/14-genes-that-move
+  prerequisites: [transposable-element, enzyme]
+- id: target-site-duplication
+  term:
+    en: target-site duplication
+    vi: đoạn lặp vị trí đích
+  forms:
+    en: [target-site duplications]
+  home: G2/14-genes-that-move
+  prerequisites: [transposase]
+- id: reverse-transcriptase
+  term:
+    en: reverse transcriptase
+    vi: enzyme phiên mã ngược
+  forms:
+    en: [reverse transcriptases]
+  home: G2/14-genes-that-move
+  prerequisites: []
+- id: retrovirus
+  term:
+    en: retrovirus
+    vi: retrovirus
+  forms:
+    en: [retroviruses]
+  home: G2/14-genes-that-move
+  prerequisites: [reverse-transcriptase]
+- id: retrotransposon
+  term:
+    en: retrotransposon
+    vi: retrotransposon
+  forms:
+    en: [retrotransposons]
+  home: G2/14-genes-that-move
+  prerequisites: [transposable-element, reverse-transcriptase]
+- id: ribosomal-rna-tree
+  term:
+    en: tree of ribosomal RNA
+    vi: cây RNA ribosome
+  forms:
+    en: [trees of ribosomal RNA]
+  home: G2/15-molecules-and-evolution
+  prerequisites: [ribosomal-rna]
+- id: codon-reassignment
+  term:
+    en: codon reassignment
+    vi: đổi nghĩa codon
+  forms:
+    en: [codon reassignments]
+  home: G2/15-molecules-and-evolution
+  prerequisites: [codon, genetic-code]
+- id: conserved-position
+  term:
+    en: conserved position
+    vi: vị trí bảo tồn
+  forms:
+    en: [conserved positions]
+  home: G2/15-molecules-and-evolution
+  prerequisites: [mutation]
+- id: oligonucleotide-catalogue
+  term:
+    en: oligonucleotide catalogue
+    vi: danh mục oligonucleotide
+  forms:
+    en: [oligonucleotide catalogues]
+  home: G2/15-molecules-and-evolution
+  prerequisites: [ribosomal-rna]

@@ -1,0 +1,9 @@
+key: gencode50
+type: web
+title: 'Statistics about the current GENCODE release: human, release 50'
+publisher: GENCODE, EMBL-EBI
+year: 2026
+url: https://www.gencodegenes.org/human/stats.html
+accessed: 2026-12-29
+open: true
+note: 'Counts of human genes by kind: 19,442 make proteins, 35,885 make long RNA that codes for no protein, 7,608 make small RNA, and 14,702 are pseudogenes.'

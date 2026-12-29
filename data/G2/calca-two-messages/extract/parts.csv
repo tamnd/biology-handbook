@@ -1,0 +1,10 @@
+message,exon,start,end,length,coding
+calcitonin,1,7,113,107,0
+calcitonin,2,1157,1251,95,86
+calcitonin,3,2283,2423,141,141
+calcitonin,4,3361,3857,497,199
+CGRP,1,1,137,137,0
+CGRP,2,1157,1251,95,86
+CGRP,3,2283,2423,141,141
+CGRP,5,4504,4684,181,160
+CGRP,6,5257,5736,480,0

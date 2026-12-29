@@ -1,0 +1,13 @@
+{
+  "boxes_high": 21,
+  "boxes_low": 20,
+  "boxes_off": 43,
+  "broken_operator_beside_lacz_cells": 540,
+  "broken_operator_beside_lacz_high_without_glucose": 540,
+  "glucose_keeps_lactose_out": true,
+  "glucose_stops_the_help_of_cap": true,
+  "one_broken_repressor_gene_as_healthy": 512,
+  "one_broken_repressor_gene_cells": 512,
+  "show": "lacZ",
+  "simulated": true
+}

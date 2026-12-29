@@ -877,6 +877,15 @@
   source: fernandez2024
   grade: measured
   note: The largest genome of a eukaryote known in 2024.
+- id: phage-t2-genome
+  value: 163825
+  unit: bp
+  organism: enterobacteria-phage-t2
+  condition: phage T2, complete sequence
+  method: sequencing
+  year: 2017
+  source: enaphaget2
+  grade: measured
 - id: sars-cov-2-genome
   value: 29903
   unit: nucleotide

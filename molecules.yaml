@@ -705,6 +705,16 @@
   length: 1024
   uniprot: P00722
   hint: the enzyme of bacteria that cuts lactose
+- id: body-wall-myosin-4
+  kind: protein
+  name:
+    en: myosin heavy chain B of the worm
+    vi: chuỗi nặng myosin B của giun tròn
+  gene: unc-54
+  organism: caenorhabditis-elegans
+  length: 1963
+  uniprot: P02566
+  hint: a motor protein in the muscles with which the worm crawls
 - id: bsc4
   kind: protein
   name:
@@ -736,6 +746,17 @@
   uniprot: P01308
   hgnc: HGNC:6081
   hint: the middle part cut from proinsulin and released with insulin
+- id: calcitonin-precursor
+  kind: protein
+  name:
+    en: calcitonin (precursor)
+    vi: calcitonin (chuỗi tiền thân)
+  gene: CALCA
+  organism: homo-sapiens
+  length: 141
+  uniprot: P01258
+  hgnc: HGNC:1437
+  hint: the hormone calcitonin is residues 85 to 116; by alternative splicing the same gene gives CGRP
 - id: carbonic-anhydrase-2
   kind: protein
   name:
@@ -861,6 +882,17 @@
   uniprot: P17302
   hgnc: HGNC:4274
   hint: the connexin of the heart; six of them make one pore of a gap junction
+- id: creatine-kinase-m
+  kind: protein
+  name:
+    en: creatine kinase of muscle
+    vi: creatine kinase của cơ
+  gene: CKM
+  organism: homo-sapiens
+  length: 381
+  uniprot: P06732
+  hgnc: HGNC:1994
+  hint: an enzyme of muscle that moves phosphate between creatine and ADP
 - id: cyclic-nucleotide-gated-channel-beta-3
   kind: protein
   name:
@@ -1002,6 +1034,16 @@
   length: 106
   uniprot: O61667
   hint: the worm protein that starts ordered death by blocking ced-9
+- id: fem-1
+  kind: protein
+  name:
+    en: sex-determining protein FEM-1
+    vi: protein xác định giới tính FEM-1
+  gene: fem-1
+  organism: caenorhabditis-elegans
+  length: 656
+  uniprot: P17221
+  hint: a protein that the worm needs to make sperm
 - id: ferritin-heavy-chain
   kind: protein
   name:
@@ -1044,6 +1086,48 @@
   length: 383
   uniprot: P0A9A6
   hint: a relative of tubulin that forms a ring where a bacterium divides
+- id: galactoside-acetyltransferase
+  kind: protein
+  name:
+    en: galactoside acetyltransferase
+    vi: galactoside acetyltransferase
+  gene: lacA
+  organism: escherichia-coli
+  length: 203
+  uniprot: P07464
+  hint: an enzyme whose gene is read together with the genes for lactose
+- id: gal4
+  kind: protein
+  name:
+    en: GAL4 activator
+    vi: protein hoạt hoá GAL4
+  gene: GAL4
+  organism: saccharomyces-cerevisiae
+  length: 881
+  uniprot: P04386
+  hint: a transcription factor of yeast that opens the genes for galactose
+- id: gastricsin
+  kind: protein
+  name:
+    en: gastricsin
+    vi: gastricsin
+  gene: PGC
+  organism: homo-sapiens
+  length: 388
+  uniprot: P20142
+  hgnc: HGNC:8890
+  hint: an enzyme of the stomach that cuts proteins
+- id: gata1
+  kind: protein
+  name:
+    en: GATA1
+    vi: GATA1
+  gene: GATA1
+  organism: homo-sapiens
+  length: 413
+  uniprot: P15976
+  hgnc: HGNC:4170
+  hint: a transcription factor of cells that become red blood cells
 - id: gal10
   kind: protein
   name:
@@ -1139,6 +1223,17 @@
   hgnc: HGNC:4823
   hint: one of the two kinds of chain of haemoglobin, the carrier of oxygen in red blood cells
   note: People have two genes for this chain, HBA1 and HBA2, and the two proteins are the same.
+- id: haemoglobin-alpha-2
+  kind: protein
+  name:
+    en: haemoglobin subunit alpha, second gene
+    vi: chuỗi alpha của haemoglobin, gene thứ hai
+  gene: HBA2
+  organism: homo-sapiens
+  length: 142
+  uniprot: P69905
+  hgnc: HGNC:4824
+  hint: the second gene for the alpha chain of haemoglobin
 - id: haemoglobin-beta
   kind: protein
   name:
@@ -1150,6 +1245,50 @@
   uniprot: P68871
   hgnc: HGNC:4827
   hint: one of the two kinds of chain of haemoglobin; one change in it causes sickle cell disease
+- id: haemoglobin-delta
+  kind: protein
+  name:
+    en: haemoglobin subunit delta
+    vi: chuỗi delta của haemoglobin
+  gene: HBD
+  organism: homo-sapiens
+  length: 147
+  uniprot: P02042
+  hgnc: HGNC:4829
+  hint: a chain of a second haemoglobin of adults, of which there is little
+- id: haemoglobin-epsilon
+  kind: protein
+  name:
+    en: haemoglobin subunit epsilon
+    vi: chuỗi epsilon của haemoglobin
+  gene: HBE1
+  organism: homo-sapiens
+  length: 147
+  uniprot: P02100
+  hgnc: HGNC:4830
+  hint: a chain of the haemoglobin of early embryos
+- id: haemoglobin-gamma-1
+  kind: protein
+  name:
+    en: haemoglobin subunit gamma-1
+    vi: chuỗi gamma-1 của haemoglobin
+  gene: HBG1
+  organism: homo-sapiens
+  length: 147
+  uniprot: P69891
+  hgnc: HGNC:4831
+  hint: a chain of the haemoglobin of the fetus
+- id: haemoglobin-gamma-2
+  kind: protein
+  name:
+    en: haemoglobin subunit gamma-2
+    vi: chuỗi gamma-2 của haemoglobin
+  gene: HBG2
+  organism: homo-sapiens
+  length: 147
+  uniprot: P69892
+  hgnc: HGNC:4832
+  hint: a chain of the haemoglobin of the fetus
 - id: histone-h3
   kind: protein
   name:
@@ -1162,6 +1301,16 @@
   hgnc: HGNC:4766
   hint: one of the proteins on which DNA is wound
   note: Ten genes of the human genome give this same protein; H3C1 is one of them.
+- id: hlh-1
+  kind: protein
+  name:
+    en: myoblast determination protein 1 homologue HLH-1
+    vi: protein HLH-1
+  gene: hlh-1
+  organism: caenorhabditis-elegans
+  length: 324
+  uniprot: P22980
+  hint: a transcription factor of the muscles of the worm
 - id: hmg-coa-reductase
   kind: protein
   name:
@@ -1215,6 +1364,17 @@
   uniprot: P01308
   hgnc: HGNC:6081
   hint: the hormone that tells cells to take in glucose
+- id: keratin-1
+  kind: protein
+  name:
+    en: keratin 1
+    vi: keratin 1
+  gene: KRT1
+  organism: homo-sapiens
+  length: 644
+  uniprot: P04264
+  hgnc: HGNC:6412
+  hint: a tough protein of the outer skin
 - id: kap104
   kind: protein
   name:
@@ -1299,6 +1459,17 @@
   uniprot: P33176
   hgnc: HGNC:6324
   hint: a motor that walks along microtubules with a load
+- id: klf1
+  kind: protein
+  name:
+    en: KLF1
+    vi: KLF1
+  gene: KLF1
+  organism: homo-sapiens
+  length: 362
+  uniprot: Q13351
+  hgnc: HGNC:6345
+  hint: a transcription factor with three zinc fingers, found in cells that become red blood cells
 - id: lac-repressor
   kind: protein
   name:
@@ -1342,6 +1513,16 @@
   uniprot: P07195
   hgnc: HGNC:6541
   hint: one of the two chains that build lactate dehydrogenase, the chain that the heart makes most
+- id: lactose-permease
+  kind: protein
+  name:
+    en: lactose permease
+    vi: permease của lactose
+  gene: lacY
+  organism: escherichia-coli
+  length: 417
+  uniprot: P02920
+  hint: the carrier of the cell membrane that lets lactose into the cell
 - id: lamin-a
   kind: protein
   name:
@@ -1353,6 +1534,62 @@
   uniprot: P02545
   hgnc: HGNC:6636
   hint: a protein of the intermediate filaments that line the inside of the nuclear envelope
+- id: lexa-repressor
+  kind: protein
+  name:
+    en: LexA repressor
+    vi: protein ức chế LexA
+  gene: lexA
+  organism: escherichia-coli
+  length: 202
+  uniprot: P0A7C2
+  hint: a repressor of genes for the repair of DNA
+- id: limb-region-1-mouse
+  kind: protein
+  name:
+    en: limb region 1 protein
+    vi: protein limb region 1
+  gene: Lmbr1
+  organism: mus-musculus
+  length: 490
+  uniprot: Q9JIT0
+  hint: a protein of the membrane; an intron of its gene holds the leg enhancer of Shh
+- id: myod
+  kind: protein
+  name:
+    en: MyoD
+    vi: MyoD
+  gene: Myod1
+  organism: mus-musculus
+  length: 318
+  uniprot: P10085
+  hint: a transcription factor of cells that become muscle
+- id: let-7
+  kind: gene
+  name:
+    en: microRNA let-7
+    vi: microRNA let-7
+  gene: let-7
+  organism: caenorhabditis-elegans
+  hint: a gene of a microRNA that the worm needs to become adult
+- id: lin-14
+  kind: protein
+  name:
+    en: protein LIN-14
+    vi: protein LIN-14
+  gene: lin-14
+  organism: caenorhabditis-elegans
+  length: 539
+  uniprot: Q21446
+  hint: a protein of the first larval stage of the worm
+- id: lin-4
+  kind: gene
+  name:
+    en: microRNA lin-4
+    vi: microRNA lin-4
+  gene: lin-4
+  organism: caenorhabditis-elegans
+  hint: the first gene of a microRNA that was found
 - id: marchf1
   kind: protein
   name:
@@ -1475,6 +1712,16 @@
   hgnc: HGNC:11998
   hint: a protein that stops the cell cycle or starts cell death when DNA is damaged
   note: In mice the gene is Trp53 and the protein is p53.
+- id: phavoluta
+  kind: protein
+  name:
+    en: homeobox-leucine zipper protein PHAVOLUTA
+    vi: protein PHAVOLUTA
+  gene: PHV
+  organism: arabidopsis-thaliana
+  length: 841
+  uniprot: O04292
+  hint: a transcription factor of the upper side of the leaf
 - id: pax6
   kind: protein
   name:
@@ -1540,6 +1787,25 @@
   uniprot: P17612
   hgnc: HGNC:9380
   hint: the kinase that cyclic AMP switches on, which adds phosphate tags to target proteins
+- id: ribosomal-protein-p0
+  kind: protein
+  name:
+    en: ribosomal protein P0
+    vi: protein ribosome P0
+  gene: RPLP0
+  organism: homo-sapiens
+  length: 317
+  uniprot: P05388
+  hgnc: HGNC:10371
+  hint: a protein of the large part of the ribosome
+- id: rde-1
+  kind: gene
+  name:
+    en: Argonaute protein RDE-1
+    vi: protein Argonaute RDE-1
+  gene: rde-1
+  organism: caenorhabditis-elegans
+  hint: a gene that the worm needs for RNA interference
 - id: prp8
   kind: protein
   name:
@@ -1594,6 +1860,27 @@
   uniprot: P05023
   hgnc: HGNC:799
   hint: the part of the pump that moves sodium out of the cell and potassium in, with the energy of ATP
+- id: sonic-hedgehog-human
+  kind: protein
+  name:
+    en: Sonic hedgehog, human
+    vi: Sonic hedgehog của người
+  gene: SHH
+  organism: homo-sapiens
+  length: 462
+  uniprot: Q15465
+  hgnc: HGNC:10848
+  hint: a protein that tells the cells of a growing limb which side is which
+- id: sonic-hedgehog-mouse
+  kind: protein
+  name:
+    en: Sonic hedgehog
+    vi: Sonic hedgehog
+  gene: Shh
+  organism: mus-musculus
+  length: 437
+  uniprot: Q62226
+  hint: a protein that tells the cells of a growing limb which side is which
 - id: src-kinase
   kind: protein
   name:
@@ -1615,6 +1902,17 @@
   length: 832
   uniprot: P19821
   hint: the DNA polymerase that stands the heat of PCR
+- id: thyroglobulin
+  kind: protein
+  name:
+    en: thyroglobulin
+    vi: thyroglobulin
+  gene: TG
+  organism: homo-sapiens
+  length: 2768
+  uniprot: P01266
+  hgnc: HGNC:11764
+  hint: the protein on which the hormones of the thyroid are made
 - id: titin
   kind: protein
   name:
@@ -1626,6 +1924,47 @@
   uniprot: Q8WZ42
   hgnc: HGNC:12403
   hint: the longest protein chain of a person, a spring in muscle
+- id: tryptophan-synthase
+  kind: protein
+  name:
+    en: tryptophan synthase of yeast
+    vi: tryptophan synthase của nấm men
+  gene: TRP5
+  organism: saccharomyces-cerevisiae
+  length: 707
+  uniprot: P00931
+  hint: one long chain that does both steps of the last job in making tryptophan
+- id: tryptophan-synthase-alpha
+  kind: protein
+  name:
+    en: tryptophan synthase alpha chain
+    vi: chuỗi alpha của tryptophan synthase
+  gene: trpA
+  organism: escherichia-coli
+  length: 268
+  uniprot: P0A877
+  hint: the chain whose changes lie in the same order as those of its gene
+- id: tryptophan-synthase-beta
+  kind: protein
+  name:
+    en: tryptophan synthase beta chain
+    vi: chuỗi beta của tryptophan synthase
+  gene: trpB
+  organism: escherichia-coli
+  length: 397
+  uniprot: P0A879
+  hint: the chain that adds serine to make tryptophan
+- id: trypsin-1
+  kind: protein
+  name:
+    en: trypsinogen 1
+    vi: trypsinogen 1
+  gene: PRSS1
+  organism: homo-sapiens
+  length: 247
+  uniprot: P07477
+  hgnc: HGNC:9475
+  hint: the resting form of trypsin, an enzyme that cuts proteins in the gut
 - id: tubulin-alpha
   kind: protein
   name:
@@ -1648,6 +1987,38 @@
   uniprot: P07437
   hgnc: HGNC:20778
   hint: the other half of the building block of microtubules
+- id: tyrosine-phosphatase-cd45
+  kind: protein
+  name:
+    en: receptor tyrosine phosphatase C
+    vi: receptor tyrosine phosphatase C
+  gene: PTPRC
+  organism: homo-sapiens
+  length: 1306
+  uniprot: P08575
+  hgnc: HGNC:9666
+  hint: a protein in the membrane of white blood cells
+- id: uromodulin
+  kind: protein
+  name:
+    en: uromodulin
+    vi: uromodulin
+  gene: UMOD
+  organism: homo-sapiens
+  length: 640
+  uniprot: P07911
+  hgnc: HGNC:12559
+  hint: a protein that cells of the kidney put into the urine
+- id: twitchin
+  kind: protein
+  name:
+    en: twitchin
+    vi: twitchin
+  gene: unc-22
+  organism: caenorhabditis-elegans
+  length: 7158
+  uniprot: Q23551
+  hint: a giant protein of the muscles of the worm; without it the muscles twitch
 - id: vimentin
   kind: protein
   name:
@@ -1659,6 +2030,16 @@
   uniprot: P08670
   hgnc: HGNC:12692
   hint: a protein of the intermediate filaments of many cells that are not skin
+- id: zif268
+  kind: protein
+  name:
+    en: Zif268
+    vi: Zif268
+  gene: Egr1
+  organism: mus-musculus
+  length: 533
+  uniprot: P08046
+  hint: a transcription factor of the mouse with three zinc fingers
 - id: zo-1
   kind: protein
   name:

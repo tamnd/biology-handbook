@@ -1,7 +1,7 @@
 key: chow1977
 type: article
-authors: [L. T. Chow, R. E. Gelinas, T. R. Broker, R. J. Roberts]
-title: 'An amazing sequence arrangement at the 5'' ends of adenovirus 2 messenger RNA'
+authors: [Louise T. Chow, Richard E. Gelinas, Thomas R. Broker, Richard J. Roberts]
+title: 'An amazing sequence arrangement at the 5′ ends of adenovirus 2 messenger RNA'
 journal: Cell
 volume: 12
 number: 1
@@ -9,4 +9,4 @@ year: 1977
 pages: '1-8'
 doi: 10.1016/0092-8674(77)90180-5
 open: false
-note: 'The abstract was read, not the text.'
+note: 'The second report. Several late messages share a leader of 150 to 200 nucleotides from three places of the virus DNA. Read: abstract.'

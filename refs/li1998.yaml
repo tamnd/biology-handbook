@@ -1,0 +1,12 @@
+key: li1998
+type: article
+authors: [Ying Li, Sergey Korolev, Gabriel Waksman]
+title: 'Crystal Structures of Open and Closed Forms of Binary and Ternary Complexes of the Large Fragment of *Thermus aquaticus* DNA Polymerase I: Structural Basis for Nucleotide Incorporation'
+journal: EMBO Journal
+volume: 17
+number: 24
+year: 1998
+pages: '7514-7525'
+doi: 10.1093/emboj/17.24.7514
+open: true
+note: 'The entry 3KTQ of the Protein Data Bank: a polymerase that holds a template, a primer and the next triphosphate.'
