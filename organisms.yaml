@@ -1846,6 +1846,12 @@
     en: sunflower
     vi: hướng dương
   taxid: 4232
+- id: helicobacter-pylori
+  name: Helicobacter pylori
+  taxid: 210
+  other_names: [Campylobacter pyloridis, Campylobacter pylori]
+  marks: [pathogen]
+  note: The bacterium of the stomach. Many people carry it with no illness.
 - id: zelandopsyche-ingens
   name: Zelandopsyche ingens
   taxid: 1969007
@@ -2240,29 +2246,6 @@
     en: North American river otter
     vi: rái cá sông Bắc Mỹ
   taxid: 76717
-- id: lemna-minor
-  name: Lemna minor
-  common:
-    en: common duckweed
-    vi: bèo tấm nhỏ
-  taxid: 4472
-  note: The floating plant of the crowding experiments in F5, Chapter 4.
-- id: spirodela-polyrhiza
-  name: Spirodela polyrhiza
-  common:
-    en: greater duckweed
-  taxid: 29656
-- id: timon-lepidus
-  name: Timon lepidus
-  common:
-    en: ocellated lizard
-  taxid: 399537
-- id: lens-culinaris
-  name: Lens culinaris
-  common:
-    en: lentil
-    vi: đậu lăng
-  taxid: 3864
 - id: loxodonta-africana
   name: Loxodonta africana
   common:
@@ -4168,6 +4151,15 @@
     vi: lợn
   taxid: 9823
   note: heo in the south of Viet Nam
+- id: symsagittifera-roscoffensis
+  name: Symsagittifera roscoffensis
+  common:
+    en: mint-sauce worm
+  taxid: 84072
+- id: synechococcus-elongatus
+  name: Synechococcus elongatus
+  taxid: 32046
+  note: A cyanobacterium of fresh water. The proteins of its clock have records under the strain PCC 7942.
 - id: syngnathus-typhle
   name: Syngnathus typhle
   common:
@@ -4192,15 +4184,6 @@
   name: Megaphragma amalphitanum
   taxid: 1735703
   note: A wasp of about a quarter of a millimetre.
-- id: symsagittifera-roscoffensis
-  name: Symsagittifera roscoffensis
-  common:
-    en: mint-sauce worm
-  taxid: 84072
-- id: synechococcus-elongatus
-  name: Synechococcus elongatus
-  taxid: 32046
-  note: A cyanobacterium of fresh water. The proteins of its clock have records under the strain PCC 7942.
 - id: taenia-saginata
   name: Taenia saginata
   common:
@@ -4969,3 +4952,26 @@
   name: Acidithiobacillus ferrooxidans
   taxid: 920
   note: A bacterium of acid mine water that lives on iron and sulfur.
+- id: lemna-minor
+  name: Lemna minor
+  common:
+    en: common duckweed
+    vi: bèo tấm nhỏ
+  taxid: 4472
+  note: The floating plant of the crowding experiments in F5, Chapter 4.
+- id: spirodela-polyrhiza
+  name: Spirodela polyrhiza
+  common:
+    en: greater duckweed
+  taxid: 29656
+- id: timon-lepidus
+  name: Timon lepidus
+  common:
+    en: ocellated lizard
+  taxid: 399537
+- id: lens-culinaris
+  name: Lens culinaris
+  common:
+    en: lentil
+    vi: đậu lăng
+  taxid: 3864

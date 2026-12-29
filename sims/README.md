@@ -77,6 +77,9 @@ The first pull request of each one adds a row here.
 | [`B1/growth`](B1/growth/README.md) | B1, 6 | cells that wait, double and use up one food, by the relation of Monod, with no chance | the slope of the natural logarithm is ln 2 divided by the doubling time; the exact solution; cells and food together stay the same |
 | [`B1/plates`](B1/plates/README.md) | B1, 7 | dilution and plating, where each cell goes with the pipette by chance | the variance of the counts is equal to the mean, so a mean of 100 has a standard deviation of 10; each count comes as often as Poisson says |
 | [`B1/heatkill`](B1/heatkill/README.md) | B1, 8 | cells that die by one hit, one after the other, with a time D that the user types | after n decimal reduction times the share 10^(-n) is alive; no cell has a memory; the share of flasks with a living cell |
+| [`A2/setpoint`](A2/setpoint/README.md) | A2, 2 | a load, a leak and an answer in proportion to the distance from rest (`lib/ode`) | the distance that remains is load/(leak + gain), for 75 loops; the heat that comes in is all accounted for |
+| [`A2/flowfick`](A2/flowfick/README.md) | A2, 10 | the rule of Fick for the output of the heart, and measurements repeated with errors by chance | the rule finds the known flow of 60 model bodies (`lib/ode`); small errors spread by the known rule, over 20 seeds |
+| [`A2/airlung`](A2/airlung/README.md) | A2, 12 | the alveolar gas equation, short and full, and the pressure of the air against height | 99.7 mmHg at sea level; a lung as a bag of three gases (`lib/ode`) agrees with the full rule within 1e-9 mmHg |
 
 ## Shared packages
 

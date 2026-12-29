@@ -158,6 +158,15 @@
   molar_mass: 386.7
   pubchem: 5997
   hint: a stiff lipid of the membranes of animal cells
+- id: cortisol
+  kind: small molecule
+  name:
+    en: cortisol
+    vi: cortisol
+  formula: C21H30O5
+  molar_mass: 362.5
+  pubchem: 5754
+  hint: the slow hormone of the outer part of the adrenal gland, made from cholesterol
 - id: clavulanic-acid
   kind: small molecule
   name:
@@ -537,6 +546,24 @@
   molar_mass: 126.11
   pubchem: 1135
   hint: the base T of DNA, which pairs with A
+- id: thyroxine
+  kind: small molecule
+  name:
+    en: thyroxine
+    vi: thyroxine
+  formula: C15H11I4NO4
+  molar_mass: 776.87
+  pubchem: 5819
+  hint: the hormone of the thyroid gland with four iodine atoms, also called T4
+- id: triiodothyronine
+  kind: small molecule
+  name:
+    en: triiodothyronine
+    vi: triiodothyronine
+  formula: C15H12I3NO4
+  molar_mass: 650.97
+  pubchem: 5920
+  hint: the thyroid hormone with three iodine atoms, also called T3
 - id: tryptophan
   kind: small molecule
   name:
@@ -673,6 +700,17 @@
   uniprot: P29972
   hgnc: HGNC:633
   hint: a channel that lets water through a membrane
+- id: aquaporin-2
+  kind: protein
+  name:
+    en: aquaporin-2
+    vi: aquaporin-2
+  gene: AQP2
+  organism: homo-sapiens
+  length: 271
+  uniprot: P41181
+  hgnc: HGNC:634
+  hint: the water channel that vasopressin moves to the surface of cells in the collecting duct
 - id: avidin
   kind: protein
   name:
@@ -1106,6 +1144,16 @@
   length: 383
   uniprot: P0A9A6
   hint: a relative of tubulin that forms a ring where a bacterium divides
+- id: gal10
+  kind: protein
+  name:
+    en: Gal10
+    vi: Gal10
+  gene: GAL10
+  organism: saccharomyces-cerevisiae
+  length: 699
+  uniprot: P04397
+  hint: an enzyme of yeast with two activities in the use of galactose
 - id: galactokinase
   kind: protein
   name:
@@ -1126,6 +1174,17 @@
   length: 366
   uniprot: P08431
   hint: the yeast enzyme of the second step in the use of galactose
+- id: glucagon
+  kind: protein
+  name:
+    en: glucagon
+    vi: glucagon
+  gene: GCG
+  organism: homo-sapiens
+  length: 180
+  uniprot: P01275
+  hgnc: HGNC:4191
+  hint: the hormone that tells the liver to give out glucose
 - id: galk
   kind: protein
   name:
@@ -1178,16 +1237,6 @@
   uniprot: P15976
   hgnc: HGNC:4170
   hint: a transcription factor of cells that become red blood cells
-- id: gal10
-  kind: protein
-  name:
-    en: Gal10
-    vi: Gal10
-  gene: GAL10
-  organism: saccharomyces-cerevisiae
-  length: 699
-  uniprot: P04397
-  hint: an enzyme of yeast with two activities in the use of galactose
 - id: glut1
   kind: protein
   name:
@@ -1877,6 +1926,17 @@
   length: 477
   uniprot: P0C510
   hint: the large part of the enzyme that fixes carbon dioxide in photosynthesis
+- id: sglt2
+  kind: protein
+  name:
+    en: sodium/glucose cotransporter 2
+    vi: SGLT2
+  gene: SLC5A2
+  organism: homo-sapiens
+  length: 672
+  uniprot: P31639
+  hgnc: HGNC:11037
+  hint: the carrier that takes glucose with sodium out of the fluid in the first coil of a nephron
 - id: sec-translocase-seca
   kind: protein
   name:
@@ -1910,6 +1970,27 @@
   uniprot: P05023
   hgnc: HGNC:799
   hint: the part of the pump that moves sodium out of the cell and potassium in, with the energy of ATP
+- id: sry-mouse
+  kind: protein
+  name:
+    en: sex-determining region Y protein of the mouse
+    vi: protein SRY của chuột nhắt
+  gene: Sry
+  organism: mus-musculus
+  length: 392
+  uniprot: Q05738
+  hint: the protein that starts the making of a testis in a mouse embryo
+- id: sry-protein
+  kind: protein
+  name:
+    en: sex-determining region Y protein
+    vi: protein SRY
+  gene: SRY
+  organism: homo-sapiens
+  length: 204
+  uniprot: Q05066
+  hgnc: HGNC:11311
+  hint: the protein that starts the making of a testis in a human embryo
 - id: sonic-hedgehog-human
   kind: protein
   name:

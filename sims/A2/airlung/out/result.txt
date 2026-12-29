@@ -1,0 +1,11 @@
+Air of 760.0 mmHg with 21 percent oxygen. Carbon dioxide in the alveoli: 40 mmHg.
+The body gives off 0.8 carbon dioxide for each oxygen.
+
+Pressure of oxygen on the way in
+  in dry air                                 159.6 mmHg   21.3 kPa
+  in the windpipe, warm and wet              149.7 mmHg   20.0 kPa
+  in the alveoli                              99.7 mmHg   13.3 kPa
+  in the alveoli, with the nitrogen counted  101.8 mmHg   13.6 kPa
+
+Check: 149.7 - 40 / 0.8 = 99.7 mmHg.
+This is a teaching model. It gives no medical advice.

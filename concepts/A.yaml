@@ -345,7 +345,7 @@
   term:
     en: organ system
     vi: hệ cơ quan
-  home: A2/01-a-map-of-the-body
+  home: A2/01-a-map-of-the-body/05-eleven-systems-one-body
   prerequisites: []
   first_met: S11
 - id: homeostasis
@@ -354,16 +354,391 @@
     vi: cân bằng nội môi
   forms:
     en: [homeostases]
-  home: A2/02-staying-within-limits
+  home: A2/02-staying-within-limits/01-snow-outside-and-37-inside
   prerequisites: [organ-system]
   first_met: S21
 - id: negative-feedback
   term:
     en: negative feedback
     vi: điều hoà ngược âm tính
-  home: A2/02-staying-within-limits
+  home: A2/02-staying-within-limits/02-a-sensor-a-rule-and-an-answer
   prerequisites: [homeostasis]
   first_met: S11
+- id: anatomical-position
+  term:
+    en: anatomical position
+    vi: tư thế giải phẫu
+  home: A2/01-a-map-of-the-body/02-words-that-do-not-turn-with-you
+  prerequisites: []
+- id: anatomical-plane
+  term:
+    en: anatomical plane
+    vi: mặt phẳng giải phẫu
+  forms:
+    en: [anatomical planes]
+  home: A2/01-a-map-of-the-body/03-planes-that-cut-the-body
+  prerequisites: [anatomical-position]
+- id: set-point
+  term:
+    en: set point
+  forms:
+    en: [set points]
+  home: A2/02-staying-within-limits/02-a-sensor-a-rule-and-an-answer
+  prerequisites: [negative-feedback]
+- id: positive-feedback-in-the-body
+  term:
+    en: positive feedback in the body
+  home: A2/02-staying-within-limits/05-when-a-loop-pushes-on
+  prerequisites: [homeostasis]
+- id: reference-interval
+  term:
+    en: reference interval
+  forms:
+    en: [reference intervals]
+  home: A2/02-staying-within-limits/06-what-normal-means
+  prerequisites: []
+- id: keratinocyte
+  term:
+    en: keratinocyte
+    vi: tế bào sừng
+  forms:
+    en: [keratinocytes]
+  home: A2/03-skin-and-the-four-tissues/03-a-wall-that-renews-itself
+  prerequisites: []
+- id: dermis
+  term:
+    en: dermis
+    vi: trung bì
+  home: A2/03-skin-and-the-four-tissues/01-a-square-centimetre-of-skin
+  prerequisites: []
+- id: sweat-gland
+  term:
+    en: sweat gland
+    vi: tuyến mồ hôi
+  forms:
+    en: [sweat glands]
+  home: A2/03-skin-and-the-four-tissues/05-sweat-and-warm-skin
+  prerequisites: []
+- id: melanin
+  term:
+    en: melanin
+    vi: melanin
+  home: A2/03-skin-and-the-four-tissues/04-skin-colour-and-the-sun
+  prerequisites: [keratinocyte]
+- id: epidermis-of-the-skin
+  term:
+    en: epidermis
+    vi: biểu bì
+  home: A2/03-skin-and-the-four-tissues/01-a-square-centimetre-of-skin
+  prerequisites: []
+- id: osteon
+  term:
+    en: osteon
+    vi: osteon
+  forms:
+    en: [osteons]
+  home: A2/04-bones-and-joints/02-a-long-bone-cut-open
+  prerequisites: []
+- id: osteoblast
+  term:
+    en: osteoblast
+    vi: tạo cốt bào
+  forms:
+    en: [osteoblasts]
+  home: A2/04-bones-and-joints/03-cells-that-build-and-cells-that-dig
+  prerequisites: [stem-cell]
+- id: osteoclast
+  term:
+    en: osteoclast
+    vi: huỷ cốt bào
+  forms:
+    en: [osteoclasts]
+  home: A2/04-bones-and-joints/03-cells-that-build-and-cells-that-dig
+  prerequisites: []
+- id: bone-remodelling
+  term:
+    en: remodelling of bone
+    vi: tái tạo xương
+  home: A2/04-bones-and-joints/03-cells-that-build-and-cells-that-dig
+  prerequisites: [osteoblast, osteoclast]
+- id: growth-plate
+  term:
+    en: growth plate
+    vi: sụn tăng trưởng
+  forms:
+    en: [growth plates]
+  home: A2/04-bones-and-joints/05-how-children-grow-taller
+  prerequisites: [osteoblast, osteoclast]
+- id: synovial-joint
+  term:
+    en: synovial joint
+    vi: khớp hoạt dịch
+  forms:
+    en: [synovial joints]
+  home: A2/04-bones-and-joints/06-shapes-that-allow-a-movement
+  prerequisites: []
+- id: antagonistic-muscles
+  term:
+    en: antagonistic muscles
+    vi: cơ đối kháng
+  home: A2/05-muscles-that-pull
+  prerequisites: []
+- id: motor-unit
+  term:
+    en: motor unit
+    vi: đơn vị vận động
+  forms:
+    en: [motor units]
+  home: A2/05-muscles-that-pull
+  prerequisites: []
+- id: central-nervous-system
+  term:
+    en: central nervous system
+  forms:
+    en: [central nervous systems]
+  home: A2/06-nerves-and-brain-in-outline
+  prerequisites: []
+- id: autonomic-nervous-system
+  term:
+    en: autonomic nervous system
+  forms:
+    en: [autonomic nervous systems]
+  home: A2/06-nerves-and-brain-in-outline
+  prerequisites: [central-nervous-system]
+- id: reflex-arc
+  term:
+    en: reflex arc
+  forms:
+    en: [reflex arcs]
+  home: A2/06-nerves-and-brain-in-outline
+  prerequisites: [central-nervous-system]
+- id: two-point-threshold
+  term:
+    en: two-point threshold
+  forms:
+    en: [two-point thresholds]
+  home: A2/07-senses-in-outline
+  prerequisites: []
+- id: proprioception
+  term:
+    en: proprioception
+  home: A2/07-senses-in-outline
+  prerequisites: []
+- id: endocrine-gland
+  term:
+    en: endocrine gland
+    vi: tuyến nội tiết
+  forms:
+    en: [endocrine glands]
+  home: A2/08-hormones-in-outline
+  prerequisites: []
+- id: insulin
+  term:
+    en: insulin
+    vi: insulin
+  home: A2/08-hormones-in-outline
+  prerequisites: [endocrine-gland, negative-feedback]
+- id: glucagon
+  term:
+    en: glucagon
+    vi: glucagon
+  home: A2/08-hormones-in-outline
+  prerequisites: [endocrine-gland, insulin]
+- id: blood-plasma
+  term:
+    en: blood plasma
+    vi: huyết tương
+  forms:
+    en: [plasma]
+  home: A2/09-blood-in-the-body
+  prerequisites: []
+- id: red-blood-cell
+  term:
+    en: red blood cell
+    vi: hồng cầu
+  forms:
+    en: [red blood cells]
+  home: A2/09-blood-in-the-body
+  prerequisites: []
+- id: platelet
+  term:
+    en: platelet
+    vi: tiểu cầu
+  forms:
+    en: [platelets]
+  home: A2/09-blood-in-the-body
+  prerequisites: []
+- id: haematocrit
+  term:
+    en: haematocrit
+    vi: hematocrit
+  forms:
+    en: [haematocrits]
+  home: A2/09-blood-in-the-body
+  prerequisites: [red-blood-cell, blood-plasma]
+- id: fibrin
+  term:
+    en: fibrin
+    vi: fibrin
+  home: A2/09-blood-in-the-body
+  prerequisites: [blood-plasma]
+- id: blood-clotting
+  term:
+    en: clotting of blood
+    vi: đông máu
+  home: A2/09-blood-in-the-body
+  prerequisites: [platelet, fibrin]
+- id: blood-group
+  term:
+    en: blood group
+    vi: nhóm máu
+  forms:
+    en: [blood groups]
+  home: A2/09-blood-in-the-body
+  prerequisites: [red-blood-cell]
+- id: cardiac-cycle
+  term:
+    en: cardiac cycle
+    vi: chu kì tim
+  forms:
+    en: [cardiac cycles]
+  home: A2/10-heart-and-vessels
+  prerequisites: []
+- id: cardiac-output
+  term:
+    en: output of the heart
+    vi: cung lượng tim
+  home: A2/10-heart-and-vessels
+  prerequisites: [cardiac-cycle]
+- id: blood-pressure
+  term:
+    en: blood pressure
+    vi: huyết áp
+  home: A2/10-heart-and-vessels
+  prerequisites: [cardiac-output]
+- id: capillary-of-the-blood
+  term:
+    en: blood capillary
+    vi: mao mạch máu
+  forms:
+    en: [blood capillaries]
+  home: A2/10-heart-and-vessels
+  prerequisites: []
+- id: lymph
+  term:
+    en: lymph
+    vi: bạch huyết
+  home: A2/11-lymph-and-defence-in-outline
+  prerequisites: [capillary-of-the-blood]
+- id: lymph-node
+  term:
+    en: lymph node
+    vi: hạch bạch huyết
+  forms:
+    en: [lymph nodes]
+  home: A2/11-lymph-and-defence-in-outline
+  prerequisites: [lymph]
+- id: phagocyte
+  term:
+    en: phagocyte
+    vi: tế bào thực bào
+  forms:
+    en: [phagocytes]
+  home: A2/11-lymph-and-defence-in-outline
+  prerequisites: [lymph]
+- id: alveolus
+  term:
+    en: alveolus
+    vi: phế nang
+  forms:
+    en: [alveoli]
+  home: A2/12-breathing-in-and-out
+  prerequisites: []
+- id: diaphragm-muscle
+  term:
+    en: diaphragm
+    vi: cơ hoành
+  forms:
+    en: [diaphragms]
+  home: A2/12-breathing-in-and-out
+  prerequisites: []
+- id: lung-surfactant
+  term:
+    en: surfactant of the lung
+    vi: surfactant của phổi
+  home: A2/12-breathing-in-and-out
+  prerequisites: [alveolus]
+- id: oxygen-dissociation-curve
+  term:
+    en: oxygen dissociation curve
+    vi: đường cong phân li oxygen
+  forms:
+    en: [oxygen dissociation curves]
+  home: A2/12-breathing-in-and-out
+  prerequisites: [red-blood-cell]
+- id: peristalsis
+  term:
+    en: peristalsis
+  home: A2/13-digestion-from-mouth-to-gut
+  prerequisites: []
+- id: intestinal-villus
+  term:
+    en: villus of the gut
+  forms:
+    en: [villi of the gut]
+  home: A2/13-digestion-from-mouth-to-gut
+  prerequisites: []
+- id: bile
+  term:
+    en: bile
+  home: A2/13-digestion-from-mouth-to-gut
+  prerequisites: []
+- id: hepatic-portal-vein
+  term:
+    en: hepatic portal vein
+  home: A2/13-digestion-from-mouth-to-gut
+  prerequisites: []
+- id: enteric-nervous-system
+  term:
+    en: enteric nervous system
+  home: A2/13-digestion-from-mouth-to-gut
+  prerequisites: []
+- id: osmolality
+  term:
+    en: osmolality
+    vi: nồng độ thẩm thấu
+  home: A2/14-kidneys-water-and-acid
+  prerequisites: [osmosis]
+- id: glomerular-filtration
+  term:
+    en: glomerular filtration
+    vi: lọc ở cầu thận
+  home: A2/14-kidneys-water-and-acid
+  prerequisites: [capillary-of-the-blood]
+- id: tubular-reabsorption
+  term:
+    en: reabsorption in the tubule
+    vi: tái hấp thu ở ống thận
+  home: A2/14-kidneys-water-and-acid
+  prerequisites: [glomerular-filtration]
+- id: ovulation
+  term:
+    en: ovulation
+    vi: rụng trứng
+  home: A2/15-reproduction-and-birth
+  prerequisites: []
+- id: lactation
+  term:
+    en: lactation
+    vi: tiết sữa
+  home: A2/15-reproduction-and-birth
+  prerequisites: []
+- id: oxygen-cascade
+  term:
+    en: oxygen cascade
+    vi: bậc thang oxygen
+  home: A2/16-the-whole-body-on-three-days
+  prerequisites: [partial-pressure, gas-exchange]
 
 # A3 Animal Physiology
 - id: kroghs-principle

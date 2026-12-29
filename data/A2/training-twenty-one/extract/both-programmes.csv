@@ -1,0 +1,10 @@
+after_steady_cycling,after_short_sprints,people
+more,more,5
+more,within the error,5
+more,less,1
+within the error,more,2
+within the error,within the error,2
+within the error,less,2
+less,more,3
+less,within the error,1
+less,less,0

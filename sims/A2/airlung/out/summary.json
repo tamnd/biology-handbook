@@ -1,0 +1,12 @@
+{
+  "calculated": true,
+  "co2": 40,
+  "oxygen_alveoli": 99.73,
+  "oxygen_alveoli_full_rule": 101.83,
+  "oxygen_dry_air": 159.6,
+  "oxygen_share": 0.21,
+  "oxygen_windpipe": 149.73,
+  "pressure": 760,
+  "quotient": 0.8,
+  "unit": "mmHg"
+}
