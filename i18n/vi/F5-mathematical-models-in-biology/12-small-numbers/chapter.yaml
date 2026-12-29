@@ -1,0 +1,11 @@
+title: Những con số nhỏ
+source: content/F5-mathematical-models-in-biology/12-small-numbers/chapter.yaml
+source_hash: "88429d63"
+translator: agent:f5-ch12
+reviewed_by: ""
+budget: 28
+concepts: [demographic-stochasticity, gillespie-algorithm]
+figures: [f5-12-opening-plate, f5-12-chapter-map, f5-12-two-colours, f5-12-box-of-chances, f5-12-hill-at-rest, f5-12-yeast-messages, f5-12-gillespie-strip, f5-12-twenty-flocks, f5-12-islands, f5-12-jackpot-trees, f5-12-summary]
+sims: [birthdeath]
+data: [black-robin-counts, channel-island-birds, yeast-message-counts]
+sources: [diamond1980, elowitz2002, gandhi2011, gillespie1976, gillespie1977, hautphenne2019, hautphenne2024, jones1976, kamm2015, kendall1948, luria1943, massaro2013, milo2015, otto2007, raj2006]

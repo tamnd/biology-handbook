@@ -1673,7 +1673,7 @@
     vi: đại lượng bảo toàn
   forms:
     en: [conserved quantities]
-  home: F5/09-two-species
+  home: F5/09-two-species/03-a-quantity-that-hunter-and-prey-keep
   prerequisites: [phase-plane]
 - id: sir-model
   term:
@@ -1681,7 +1681,7 @@
     vi: mô hình SIR
   forms:
     en: [SIR models]
-  home: F5/10-epidemics
+  home: F5/10-epidemics/01-three-boxes-of-people
   prerequisites: [rate-equation]
 - id: epidemic-threshold
   term:
@@ -1689,7 +1689,7 @@
     vi: ngưỡng bùng phát dịch
   forms:
     en: [epidemic thresholds]
-  home: F5/10-epidemics
+  home: F5/10-epidemics/02-when-an-outbreak-can-grow
   prerequisites: [sir-model]
 - id: final-size
   term:
@@ -1697,33 +1697,33 @@
     vi: quy mô cuối cùng
   forms:
     en: [final sizes]
-  home: F5/10-epidemics
+  home: F5/10-epidemics/04-the-final-size-of-an-outbreak
   prerequisites: [sir-model]
 - id: membrane-conductance
   term:
     en: membrane conductance
   forms:
     en: [membrane conductances]
-  home: F5/11-the-spike
+  home: F5/11-the-spike/02-the-membrane-as-a-circuit
   prerequisites: [rate-equation]
 - id: gating-variable
   term:
     en: gating variable
   forms:
     en: [gating variables]
-  home: F5/11-the-spike
+  home: F5/11-the-spike/04-the-gates-of-the-spike
   prerequisites: [membrane-conductance]
 - id: demographic-stochasticity
   term:
     en: demographic stochasticity
-  home: F5/12-small-numbers
+  home: F5/12-small-numbers/02-chance-steps-of-a-count
   prerequisites: [rate-equation]
 - id: gillespie-algorithm
   term:
     en: Gillespie algorithm
   forms:
     en: [Gillespie algorithms]
-  home: F5/12-small-numbers
+  home: F5/12-small-numbers/04-the-method-of-gillespie
   prerequisites: [demographic-stochasticity]
 - id: reaction-diffusion
   term:
