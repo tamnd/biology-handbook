@@ -288,6 +288,13 @@
   unit: 1/s
   home: F5
 
+
+- symbol: '\mathrm{pI}'
+  name: isoelectric point
+  dim: 1
+  unit: 1
+  home: M1/02-twenty-side-chains
+
 # F5, Chapter 12, Small numbers
 
 - symbol: 't'
@@ -368,6 +375,16 @@
   dim: N L^-3
   unit: mol/L
   home: M1
+- symbol: 'K_\mathrm{i}'
+  name: inhibition constant
+  dim: N L^-3
+  unit: mol/L
+  home: M1
+- symbol: 'I'
+  name: concentration of the free inhibitor
+  dim: N L^-3
+  unit: mol/L
+  home: M1/14-blocking-an-enzyme
 - symbol: 'K_\mathrm{d}'
   name: dissociation constant
   dim: N L^-3
@@ -388,6 +405,62 @@
   dim: 1
   unit: 1
   home: M1
+- symbol: '\phi'
+  name: torsion angle of the bond from the nitrogen to the alpha carbon of a residue
+  dim: 1
+  unit: 1
+  home: M1/04-helices-sheets-and-turns
+- symbol: '\psi'
+  name: torsion angle of the bond from the alpha carbon to the carbonyl carbon of a residue
+  dim: 1
+  unit: 1
+  home: M1/04-helices-sheets-and-turns
+- symbol: 'E_\mathrm{twist}'
+  name: molar energy to twist a peptide bond out of its plane
+  dim: M L^2 T^-2 N^-1
+  unit: kJ/mol
+  home: M1/04-helices-sheets-and-turns
+- symbol: 'E'
+  name: concentration of the free enzyme
+  dim: N L^-3
+  unit: mol/L
+  home: M1/11-measuring-speed
+- symbol: 'S'
+  name: concentration of the substrate
+  dim: N L^-3
+  unit: mol/L
+  home: M1/11-measuring-speed
+  chapters: [M1/14-blocking-an-enzyme]
+- symbol: '\mathrm{ES}'
+  name: concentration of the complex of enzyme and substrate
+  dim: N L^-3
+  unit: mol/L
+  home: M1/11-measuring-speed
+- symbol: 'P'
+  name: concentration of the product
+  dim: N L^-3
+  unit: mol/L
+  home: M1/11-measuring-speed
+- symbol: 'E_0'
+  name: concentration of all active sites, free and busy
+  dim: N L^-3
+  unit: mol/L
+  home: M1/11-measuring-speed
+- symbol: 'k_1'
+  name: rate constant for the forming of the complex
+  dim: L^3 N^-1 T^-1
+  unit: L/(mol s)
+  home: M1/11-measuring-speed
+- symbol: 'k_{-1}'
+  name: rate constant for the way back from the complex
+  dim: T^-1
+  unit: 1/s
+  home: M1/11-measuring-speed
+- symbol: 'k_2'
+  name: rate constant for the reaction of the complex
+  dim: T^-1
+  unit: 1/s
+  home: M1/11-measuring-speed
 
 # C1 Cell Biology
 
@@ -681,6 +754,46 @@
   dim: 1
   unit: 1
   home: G1/09-three-genes-at-once
+
+
+- symbol: 'd'
+  name: width of a ball with the volume of a protein
+  dim: L
+  unit: m
+  home: M1/01-proteins-do-most-of-the-work
+
+# M1, Chapter 15, Switching enzymes on and off
+
+- symbol: I
+  name: pool of the end product of a pathway
+  dim: N L^-3
+  unit: mol/L
+  home: M1/15-switching-enzymes-on-and-off
+- symbol: K
+  name: pool of the end product that halves the rate
+  dim: N L^-3
+  unit: mol/L
+  home: M1/15-switching-enzymes-on-and-off
+- symbol: L
+  name: tense molecules for each relaxed one
+  dim: 1
+  unit: 1
+  home: M1/15-switching-enzymes-on-and-off
+- symbol: '\alpha'
+  name: substrate in units of its dissociation constant for the relaxed form
+  dim: 1
+  unit: 1
+  home: M1/15-switching-enzymes-on-and-off
+- symbol: a
+  name: share of the enzyme with a phosphate
+  dim: 1
+  unit: 1
+  home: M1/15-switching-enzymes-on-and-off
+- symbol: b
+  name: share of the enzyme without a phosphate
+  dim: 1
+  unit: 1
+  home: M1/15-switching-enzymes-on-and-off
 - symbol: R
   name: factor of growth in one step
   dim: 1

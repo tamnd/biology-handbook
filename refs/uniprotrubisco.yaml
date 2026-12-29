@@ -1,0 +1,9 @@
+key: uniprotrubisco
+type: database
+authors: [UniProt Consortium]
+title: 'RBL_SPIOL and RBS1_SPIOL, the large and the small chain of spinach rubisco, entries P00875 and P00870'
+publisher: UniProt
+year: 2026
+url: https://www.uniprot.org/uniprotkb/P00875
+open: true
+note: The entries give 52,740 g/mol for the large chain (P00875) and 14,283 g/mol for the small chain (P00870), read on 2026-12-29.

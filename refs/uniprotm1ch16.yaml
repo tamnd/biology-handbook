@@ -1,0 +1,9 @@
+key: uniprotm1ch16
+type: database
+authors: [UniProt Consortium]
+title: 'UniProt entries of 31 globins, chymotrypsinogen A, trypsin, elastase, subtilisin, hen lysozyme and human alpha-lactalbumin'
+publisher: UniProt
+url: https://www.uniprot.org/uniprotkb/P69905
+year: 2026
+open: true
+note: 'Sequences, release 2026_04. The accession numbers of the globins are in data/M1/globins. The others are P00766, P00760, P00772, P29600, P00698 and P00709. The entry of alpha-lactalbumin gives its job in making milk sugar.'

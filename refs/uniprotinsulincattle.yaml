@@ -1,0 +1,9 @@
+key: uniprotinsulincattle
+type: database
+authors: [UniProt Consortium]
+title: 'INS_BOVIN, Insulin, entry P01317'
+publisher: UniProt
+year: 2026
+url: https://www.uniprot.org/uniprotkb/P01317
+open: true
+note: 'The precursor of cattle insulin has 105 residues. The entry gives the signal, the B chain of 30, the C-peptide, the A chain of 21 and the three disulfide bonds.'

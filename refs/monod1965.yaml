@@ -1,0 +1,12 @@
+key: monod1965
+type: article
+authors: [Jacques Monod, Jeffries Wyman, Jean-Pierre Changeux]
+title: 'On the nature of allosteric transitions: a plausible model'
+journal: Journal of Molecular Biology
+volume: 12
+number: 1
+year: 1965
+pages: '88-118'
+doi: 10.1016/S0022-2836(65)80285-6
+open: false
+note: The model of a protein with several equal sites that changes as a whole between two states.

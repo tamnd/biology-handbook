@@ -1,0 +1,9 @@
+key: uniprotinsulinhuman
+type: database
+authors: [UniProt Consortium]
+title: 'INS_HUMAN, Insulin, entry P01308'
+publisher: UniProt
+year: 2026
+url: https://www.uniprot.org/uniprotkb/P01308
+open: true
+note: 'The precursor of human insulin has 110 residues. The B chain ends with threonine.'

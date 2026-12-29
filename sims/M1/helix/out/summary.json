@@ -1,0 +1,13 @@
+{
+  "bond_c_to_n": 1.3297,
+  "ca_to_next_ca": 3.7735,
+  "calculated": true,
+  "hydrogen_bond_o_to_n": 2.9062,
+  "length": 27,
+  "pitch": 5.4,
+  "residues": 19,
+  "residues_in_a_turn": 3.6,
+  "rise": 1.5,
+  "side_chain_cb_from_axis": 3.37,
+  "turn_deg": 100
+}

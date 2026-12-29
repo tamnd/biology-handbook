@@ -1,0 +1,12 @@
+key: drummond2009
+type: article
+authors: [D. Allan Drummond, Claus O. Wilke]
+title: 'The evolutionary consequences of erroneous protein synthesis'
+journal: Nature Reviews Genetics
+volume: 10
+number: 10
+year: 2009
+pages: '715-724'
+doi: 10.1038/nrg2662
+open: true
+note: The review gives one wrong amino acid in 1,000 to 10,000 codons, a usual value of 0.0005 for each codon, and the share of chains with an error.

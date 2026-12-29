@@ -1,0 +1,12 @@
+key: kumar2022
+type: article
+authors: [Sudhir Kumar, Michael Suleski, Jack M Craig, Adrienne E Kasprowicz, Maxwell Sanderford, Michael Li, Glen Stecher, S Blair Hedges]
+title: 'TimeTree 5: An Expanded Resource for Species Divergence Times'
+journal: 'Molecular Biology and Evolution'
+volume: 39
+number: '8'
+year: 2022
+pages: 'msac174'
+doi: 10.1093/molbev/msac174
+open: true
+note: 'TimeTree 5, a collection of published times of last common ancestors. The times used here were read from its web service on 2026-12-29.'

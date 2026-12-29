@@ -11,25 +11,40 @@
   term:
     en: amino acid
     vi: amino acid
-  home: M1/02-twenty-side-chains
+  home: M1/02-twenty-side-chains/01-one-amino-acid-four-groups
   prerequisites: []
 - id: primary-structure
   term:
     en: primary structure
     vi: cấu trúc bậc một
-  home: M1/03-reading-a-sequence
+  home: M1/03-reading-a-sequence/05-one-exact-sequence
   prerequisites: [amino-acid]
+- id: protein-purification
+  term:
+    en: protein purification
+  home: M1/03-reading-a-sequence/01-one-protein-out-of-an-egg
+  prerequisites: [chromatography]
+- id: specific-activity
+  term:
+    en: specific activity
+  home: M1/03-reading-a-sequence/02-how-pure-is-the-protein
+  prerequisites: [protein-purification]
+- id: edman-degradation
+  term:
+    en: Edman degradation
+  home: M1/03-reading-a-sequence/06-one-link-at-a-time
+  prerequisites: [primary-structure]
 - id: peptide-bond
   term:
     en: peptide bond
     vi: liên kết peptide
-  home: M1/04-helices-sheets-and-turns
+  home: M1/04-helices-sheets-and-turns/01-the-flat-peptide-bond
   prerequisites: [amino-acid]
 - id: secondary-structure
   term:
     en: secondary structure
     vi: cấu trúc bậc hai
-  home: M1/04-helices-sheets-and-turns
+  home: M1/04-helices-sheets-and-turns/03-the-alpha-helix
   prerequisites: [peptide-bond]
 - id: tertiary-structure
   term:
@@ -46,13 +61,13 @@
 - id: binding-curve
   term:
     en: binding curve
-  home: M1/08-holding-on
-  prerequisites: []
+  home: M1/08-holding-on-to-a-partner
+  prerequisites: [fractional-saturation]
 - id: dissociation-constant
   term:
     en: dissociation constant
     vi: hằng số phân li
-  home: M1/08-holding-on
+  home: M1/08-holding-on-to-a-partner
   prerequisites: [binding-curve, chemical-equilibrium]
 - id: haemoglobin
   term:
@@ -70,6 +85,8 @@
   term:
     en: enzyme
     vi: enzyme
+  forms:
+    en: [enzymes]
   home: M1/10-how-enzymes-speed-up-reactions
   prerequisites: [tertiary-structure]
   first_met: S16
@@ -89,19 +106,356 @@
   term:
     en: competitive inhibitor
     vi: chất ức chế cạnh tranh
+  forms:
+    en: [competitive inhibitors]
   home: M1/14-blocking-an-enzyme
   prerequisites: [michaelis-constant]
+- id: inhibition-constant
+  term:
+    en: inhibition constant
+  home: M1/14-blocking-an-enzyme
+  prerequisites: [competitive-inhibitor]
 - id: uncompetitive-inhibitor
   term:
     en: uncompetitive inhibitor
+  forms:
+    en: [uncompetitive inhibitors]
   home: M1/14-blocking-an-enzyme
   prerequisites: [michaelis-constant]
 - id: non-competitive-inhibitor
   term:
     en: non-competitive inhibitor
     vi: chất ức chế không cạnh tranh
+  forms:
+    en: [non-competitive inhibitors]
   home: M1/14-blocking-an-enzyme
   prerequisites: [michaelis-constant]
+- id: side-chain
+  term:
+    en: side chain
+    vi: mạch bên
+  forms:
+    en: [side chains]
+  home: M1/02-twenty-side-chains/01-one-amino-acid-four-groups
+  prerequisites: [amino-acid]
+- id: net-charge
+  term:
+    en: net charge
+    vi: điện tích tổng
+  home: M1/02-twenty-side-chains/05-counting-the-charge
+  prerequisites: [side-chain, pka]
+- id: isoelectric-point
+  term:
+    en: isoelectric point
+    vi: điểm đẳng điện
+  forms:
+    en: [isoelectric points]
+  home: M1/02-twenty-side-chains/06-the-isoelectric-point
+  prerequisites: [net-charge, pka]
+- id: alpha-helix
+  term:
+    en: alpha helix
+    vi: xoắn alpha
+  forms:
+    en: [alpha helices]
+  home: M1/04-helices-sheets-and-turns/03-the-alpha-helix
+  prerequisites: [secondary-structure]
+- id: beta-sheet
+  term:
+    en: beta sheet
+    vi: phiến beta
+  forms:
+    en: [beta sheets]
+  home: M1/04-helices-sheets-and-turns/04-the-beta-sheet
+  prerequisites: [secondary-structure]
+- id: torsion-angle
+  term:
+    en: torsion angle
+    vi: góc xoắn
+  forms:
+    en: [torsion angles]
+  home: M1/04-helices-sheets-and-turns/02-two-angles-for-each-residue
+  prerequisites: [peptide-bond]
+- id: ramachandran-plot
+  term:
+    en: Ramachandran plot
+    vi: đồ thị Ramachandran
+  forms:
+    en: [Ramachandran plots]
+  home: M1/04-helices-sheets-and-turns/02-two-angles-for-each-residue
+  prerequisites: [torsion-angle]
+- id: beta-turn
+  term:
+    en: beta turn
+    vi: khúc ngoặt beta
+  forms:
+    en: [beta turns]
+  home: M1/04-helices-sheets-and-turns/05-turns-and-loops
+  prerequisites: [secondary-structure, torsion-angle]
+- id: protein-domain
+  term:
+    en: protein domain
+    vi: miền protein
+  forms:
+    en: [protein domains]
+  home: M1/05-folds-and-partners
+  prerequisites: [tertiary-structure]
+- id: protein-subunit
+  term:
+    en: protein subunit
+    vi: tiểu đơn vị protein
+  forms:
+    en: [protein subunits]
+  home: M1/05-folds-and-partners
+  prerequisites: [quaternary-structure]
+- id: protein-denaturation
+  term:
+    en: denaturation
+    vi: biến tính
+  home: M1/06-the-sequence-holds-the-fold
+  prerequisites: [tertiary-structure]
+- id: hydrophobic-core
+  term:
+    en: hydrophobic core
+    vi: lõi kị nước
+  forms:
+    en: [hydrophobic cores]
+  home: M1/06-the-sequence-holds-the-fold
+  prerequisites: [tertiary-structure, hydrophobic-effect]
+- id: disulfide-bond
+  term:
+    en: disulfide bond
+    vi: liên kết disulfide
+  forms:
+    en: [disulfide bonds]
+    vi: [cầu disulfide]
+  home: M1/06-the-sequence-holds-the-fold
+  prerequisites: [side-chain]
+- id: collagen
+  term:
+    en: collagen
+  forms:
+    en: [collagens]
+  home: M1/07-strong-fibres
+  prerequisites: [quaternary-structure]
+- id: hydroxyproline
+  term:
+    en: hydroxyproline
+  forms:
+    en: [hydroxyprolines]
+  home: M1/07-strong-fibres
+  prerequisites: [collagen, hydroxyl-group]
+- id: coiled-coil
+  term:
+    en: coiled coil
+  forms:
+    en: [coiled coils]
+  home: M1/07-strong-fibres
+  prerequisites: [alpha-helix, hydrophobic-effect]
+- id: fibroin
+  term:
+    en: fibroin
+  forms:
+    en: [fibroins]
+  home: M1/07-strong-fibres
+  prerequisites: [beta-sheet]
+- id: fractional-saturation
+  term:
+    en: fractional saturation
+  home: M1/08-holding-on-to-a-partner
+  prerequisites: [ligand]
+- id: bohr-effect
+  term:
+    en: Bohr effect
+  home: M1/09-haemoglobin-takes-turns
+  prerequisites: [haemoglobin]
+- id: allosteric-protein
+  term:
+    en: allosteric protein
+  forms:
+    en: [allosteric proteins]
+  home: M1/09-haemoglobin-takes-turns
+  prerequisites: [cooperative-binding]
+- id: enzyme-specificity
+  term:
+    en: enzyme specificity
+  home: M1/10-how-enzymes-speed-up-reactions
+  prerequisites: [enzyme]
+- id: rate-enhancement
+  term:
+    en: rate enhancement
+  forms:
+    en: [rate enhancements]
+  home: M1/10-how-enzymes-speed-up-reactions
+  prerequisites: [enzyme, rate-constant]
+- id: induced-fit
+  term:
+    en: induced fit
+  home: M1/10-how-enzymes-speed-up-reactions
+  prerequisites: [enzyme-specificity]
+- id: turnover-number
+  term:
+    en: turnover number
+  forms:
+    en: [turnover numbers]
+  home: M1/11-measuring-speed
+  prerequisites: [michaelis-menten-equation]
+- id: catalytic-efficiency
+  term:
+    en: catalytic efficiency
+  forms:
+    en: [catalytic efficiencies]
+  home: M1/11-measuring-speed
+  prerequisites: [turnover-number, michaelis-constant]
+- id: acid-base-catalysis
+  term:
+    en: acid-base catalysis
+  home: M1/12-inside-the-active-site
+  prerequisites: [enzyme, side-chain, pka]
+- id: covalent-catalysis
+  term:
+    en: covalent catalysis
+  home: M1/12-inside-the-active-site
+  prerequisites: [enzyme, side-chain, nucleophile]
+- id: acyl-enzyme
+  term:
+    en: acyl-enzyme
+  forms:
+    en: [acyl-enzymes]
+  home: M1/12-inside-the-active-site
+  prerequisites: [covalent-catalysis, acyl-transfer]
+- id: catalytic-triad
+  term:
+    en: catalytic triad
+  forms:
+    en: [catalytic triads]
+  home: M1/12-inside-the-active-site
+  prerequisites: [enzyme, side-chain]
+- id: oxyanion-hole
+  term:
+    en: oxyanion hole
+  forms:
+    en: [oxyanion holes]
+  home: M1/12-inside-the-active-site
+  prerequisites: [catalytic-triad, tetrahedral-intermediate]
+- id: cofactor
+  term:
+    en: cofactor
+    vi: cofactor
+  forms:
+    en: [cofactors]
+  home: M1/13-helpers
+  prerequisites: [enzyme]
+- id: coenzyme
+  term:
+    en: coenzyme
+    vi: coenzyme
+  forms:
+    en: [coenzymes]
+  home: M1/13-helpers
+  prerequisites: [cofactor]
+- id: prosthetic-group
+  term:
+    en: prosthetic group
+    vi: nhóm ngoại
+  forms:
+    en: [prosthetic groups]
+  home: M1/13-helpers
+  prerequisites: [cofactor]
+- id: apoenzyme
+  term:
+    en: apoenzyme
+    vi: apoenzyme
+  forms:
+    en: [apoenzymes]
+  home: M1/13-helpers
+  prerequisites: [cofactor, enzyme]
+- id: irreversible-inhibitor
+  term:
+    en: irreversible inhibitor
+  forms:
+    en: [irreversible inhibitors]
+  home: M1/14-blocking-an-enzyme
+  prerequisites: [enzyme]
+- id: transition-state-analogue
+  term:
+    en: transition-state analogue
+  forms:
+    en: [transition-state analogues]
+  home: M1/14-blocking-an-enzyme
+  prerequisites: [enzyme]
+- id: feedback-inhibition
+  term:
+    en: feedback inhibition
+  home: M1/15-switching-enzymes-on-and-off
+  prerequisites: [enzyme]
+- id: allosteric-regulation
+  term:
+    en: allosteric regulation
+  home: M1/15-switching-enzymes-on-and-off
+  prerequisites: [allosteric-protein, enzyme]
+- id: zymogen
+  term:
+    en: zymogen
+  forms:
+    en: [zymogens]
+  home: M1/15-switching-enzymes-on-and-off
+  prerequisites: [enzyme]
+- id: protein-phosphorylation
+  term:
+    en: protein phosphorylation
+  home: M1/15-switching-enzymes-on-and-off
+  prerequisites: [enzyme, side-chain]
+- id: protein-kinase
+  term:
+    en: protein kinase
+  forms:
+    en: [protein kinases]
+  home: M1/15-switching-enzymes-on-and-off
+  prerequisites: [protein-phosphorylation]
+- id: protein-phosphatase
+  term:
+    en: protein phosphatase
+  forms:
+    en: [protein phosphatases]
+  home: M1/15-switching-enzymes-on-and-off
+  prerequisites: [protein-phosphorylation]
+- id: protein-family
+  term:
+    en: protein family
+    vi: họ protein
+  forms:
+    en: [protein families]
+  home: M1/16-families-of-proteins
+  prerequisites: [primary-structure, tertiary-structure, sequence-alignment]
+- id: sequence-alignment
+  term:
+    en: sequence alignment
+  forms:
+    en: [sequence alignments]
+  home: M1/16-families-of-proteins
+  prerequisites: [primary-structure]
+- id: sequence-identity
+  term:
+    en: sequence identity
+  forms:
+    en: [sequence identities]
+  home: M1/16-families-of-proteins
+  prerequisites: [sequence-alignment]
+- id: paralogue
+  term:
+    en: paralogue
+  forms:
+    en: [paralogues]
+  home: M1/16-families-of-proteins
+  prerequisites: [gene-duplication, protein-family]
+- id: orthologue
+  term:
+    en: orthologue
+  forms:
+    en: [orthologues]
+  home: M1/16-families-of-proteins
+  prerequisites: [protein-family]
 
 # M2 Metabolism
 - id: adenosine-triphosphate
@@ -320,3 +674,18 @@
     en: lectin
   home: M9/12-reading-sugars
   prerequisites: [n-glycan, o-glycan]
+
+- id: amino-acid-residue
+  term:
+    en: amino acid residue
+  forms:
+    en: [residue, residues, amino acid residues]
+  home: M1/01-proteins-do-most-of-the-work/01-hair-blood-and-saliva
+  prerequisites: []
+- id: protein-copy-number
+  term:
+    en: protein copy number
+  forms:
+    en: [copy number, copy numbers]
+  home: M1/01-proteins-do-most-of-the-work/06-counting-proteins-in-a-cell
+  prerequisites: []

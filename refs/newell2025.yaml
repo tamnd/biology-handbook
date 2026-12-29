@@ -1,0 +1,12 @@
+key: newell2025
+type: article
+authors: [Nicholas E. Newell]
+title: 'ExploreTurns: A web tool for the exploration, analysis, and classification of beta turns and structured loops in proteins; application to beta-bulge and Schellman loops, Asx helix caps, beta hairpins, and other hydrogen-bonded motifs'
+journal: Protein Science
+volume: 34
+number: 3
+year: 2025
+pages: 'e70046'
+doi: 10.1002/pro.70046
+open: true
+note: 'Definition, counts and types of beta turns, from about 102,000 turns.'

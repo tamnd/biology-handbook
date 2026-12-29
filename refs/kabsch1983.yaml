@@ -1,0 +1,12 @@
+key: kabsch1983
+type: article
+authors: [Wolfgang Kabsch, Christian Sander]
+title: 'Dictionary of protein secondary structure: Pattern recognition of hydrogen-bonded and geometrical features'
+journal: Biopolymers
+volume: 22
+number: 12
+year: 1983
+pages: '2577-2637'
+doi: 10.1002/bip.360221211
+open: false
+note: 'The electric model of a backbone hydrogen bond and the rules by which a program names helix and strand.'

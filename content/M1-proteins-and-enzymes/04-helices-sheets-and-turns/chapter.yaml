@@ -1,0 +1,7 @@
+title: Helices, sheets and turns
+budget: 29
+concepts: [peptide-bond, torsion-angle, ramachandran-plot, alpha-helix, secondary-structure, beta-sheet, beta-turn]
+figures: [m1-04-plate, m1-04-map, m1-04-peptide-plane, m1-04-two-angles, m1-04-ramachandran, m1-04-helix-strip, m1-04-helix, m1-04-sheet, m1-04-turn, m1-04-wheel, m1-04-summary]
+sims: [helix]
+data: [backbone-geometry]
+sources: [pauling1951helix, pauling1951sheet, berkholz2012, stewart1990, ramachandran1963, zhou2011, lovell2003, eisenberg2003, perutz1951, marqusee1989, scholtz1991, pauling1951globular, rose2006, chou1982, richardson2002, newell2025, venkatachalam1968, pace1998, vonheijne1991, minor1996, minor1994sheet, minor1994context, sicheri1995, liou2000, whitby2000, myers1996, gronenborn1991, osucoldlogic, pauling1973film, kabsch1983, alberts2023, nelson2021, vojtechovsky1999]

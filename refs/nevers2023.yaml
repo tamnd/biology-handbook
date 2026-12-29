@@ -1,0 +1,12 @@
+key: nevers2023
+type: article
+authors: [Yannis Nevers, Natasha M. Glover, Christophe Dessimoz, Odile Lecompte]
+title: 'Protein length distribution is remarkably uniform across the tree of life'
+journal: 'Genome Biology'
+volume: 24
+number: 1
+year: 2023
+pages: '135'
+doi: 10.1186/s13059-023-02973-2
+open: true
+note: 'Lengths of proteins in 2,326 species, with medians of 270 amino acids in bacteria, 242 in archaea and 353 in eukaryotes.'

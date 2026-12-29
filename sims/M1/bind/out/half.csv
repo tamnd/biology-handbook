@@ -1,0 +1,5 @@
+# calculated from made-up numbers: go run ./M1/bind -kd 1 -out M1/bind/out
+total_protein,total_ligand_at_half,free_ligand_at_half,bound_share_at_ligand_kd
+0.01,1.005,1,0.49875
+1,1.5,1,0.381966
+10,6,1,0.090098
