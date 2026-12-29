@@ -108,19 +108,19 @@
     vi: chất ức chế cạnh tranh
   forms:
     en: [competitive inhibitors]
-  home: M1/14-blocking-an-enzyme
+  home: M1/14-blocking-an-enzyme/01-a-look-alike-in-the-active-site
   prerequisites: [michaelis-constant]
 - id: inhibition-constant
   term:
     en: inhibition constant
-  home: M1/14-blocking-an-enzyme
+  home: M1/14-blocking-an-enzyme/02-inhibitors-and-a-bag-of-beans
   prerequisites: [competitive-inhibitor]
 - id: uncompetitive-inhibitor
   term:
     en: uncompetitive inhibitor
   forms:
     en: [uncompetitive inhibitors]
-  home: M1/14-blocking-an-enzyme
+  home: M1/14-blocking-an-enzyme/04-inhibitors-that-do-not-compete
   prerequisites: [michaelis-constant]
 - id: non-competitive-inhibitor
   term:
@@ -128,7 +128,7 @@
     vi: chất ức chế không cạnh tranh
   forms:
     en: [non-competitive inhibitors]
-  home: M1/14-blocking-an-enzyme
+  home: M1/14-blocking-an-enzyme/04-inhibitors-that-do-not-compete
   prerequisites: [michaelis-constant]
 - id: side-chain
   term:
@@ -344,7 +344,7 @@
     vi: cofactor
   forms:
     en: [cofactors]
-  home: M1/13-helpers
+  home: M1/13-helpers/01-boiled-yeast-juice
   prerequisites: [enzyme]
 - id: coenzyme
   term:
@@ -352,7 +352,7 @@
     vi: coenzyme
   forms:
     en: [coenzymes]
-  home: M1/13-helpers
+  home: M1/13-helpers/02-what-side-chains-lack
   prerequisites: [cofactor]
 - id: prosthetic-group
   term:
@@ -360,7 +360,7 @@
     vi: nhóm ngoại
   forms:
     en: [prosthetic groups]
-  home: M1/13-helpers
+  home: M1/13-helpers/02-what-side-chains-lack
   prerequisites: [cofactor]
 - id: apoenzyme
   term:
@@ -368,57 +368,57 @@
     vi: apoenzyme
   forms:
     en: [apoenzymes]
-  home: M1/13-helpers
+  home: M1/13-helpers/03-a-zinc-in-the-enzyme
   prerequisites: [cofactor, enzyme]
 - id: irreversible-inhibitor
   term:
     en: irreversible inhibitor
   forms:
     en: [irreversible inhibitors]
-  home: M1/14-blocking-an-enzyme
+  home: M1/14-blocking-an-enzyme/05-aspirin-leaves-its-mark
   prerequisites: [enzyme]
 - id: transition-state-analogue
   term:
     en: transition-state analogue
   forms:
     en: [transition-state analogues]
-  home: M1/14-blocking-an-enzyme
+  home: M1/14-blocking-an-enzyme/07-an-inhibitor-shaped-like-the-halfway-stage
   prerequisites: [enzyme]
 - id: feedback-inhibition
   term:
     en: feedback inhibition
-  home: M1/15-switching-enzymes-on-and-off
+  home: M1/15-switching-enzymes-on-and-off/01-feedback-stops-the-first-step
   prerequisites: [enzyme]
 - id: allosteric-regulation
   term:
     en: allosteric regulation
-  home: M1/15-switching-enzymes-on-and-off
+  home: M1/15-switching-enzymes-on-and-off/02-a-second-place-on-the-enzyme
   prerequisites: [allosteric-protein, enzyme]
 - id: zymogen
   term:
     en: zymogen
   forms:
     en: [zymogens]
-  home: M1/15-switching-enzymes-on-and-off
+  home: M1/15-switching-enzymes-on-and-off/05-pepsinogen-has-its-own-lock
   prerequisites: [enzyme]
 - id: protein-phosphorylation
   term:
     en: protein phosphorylation
-  home: M1/15-switching-enzymes-on-and-off
+  home: M1/15-switching-enzymes-on-and-off/04-a-phosphate-as-a-switch
   prerequisites: [enzyme, side-chain]
 - id: protein-kinase
   term:
     en: protein kinase
   forms:
     en: [protein kinases]
-  home: M1/15-switching-enzymes-on-and-off
+  home: M1/15-switching-enzymes-on-and-off/04-a-phosphate-as-a-switch
   prerequisites: [protein-phosphorylation]
 - id: protein-phosphatase
   term:
     en: protein phosphatase
   forms:
     en: [protein phosphatases]
-  home: M1/15-switching-enzymes-on-and-off
+  home: M1/15-switching-enzymes-on-and-off/04-a-phosphate-as-a-switch
   prerequisites: [protein-phosphorylation]
 - id: protein-family
   term:
@@ -426,35 +426,35 @@
     vi: họ protein
   forms:
     en: [protein families]
-  home: M1/16-families-of-proteins
+  home: M1/16-families-of-proteins/03-the-globin-family
   prerequisites: [primary-structure, tertiary-structure, sequence-alignment]
 - id: sequence-alignment
   term:
     en: sequence alignment
   forms:
     en: [sequence alignments]
-  home: M1/16-families-of-proteins
+  home: M1/16-families-of-proteins/01-two-globins-side-by-side
   prerequisites: [primary-structure]
 - id: sequence-identity
   term:
     en: sequence identity
   forms:
     en: [sequence identities]
-  home: M1/16-families-of-proteins
+  home: M1/16-families-of-proteins/01-two-globins-side-by-side
   prerequisites: [sequence-alignment]
 - id: paralogue
   term:
     en: paralogue
   forms:
     en: [paralogues]
-  home: M1/16-families-of-proteins
+  home: M1/16-families-of-proteins/03-the-globin-family
   prerequisites: [gene-duplication, protein-family]
 - id: orthologue
   term:
     en: orthologue
   forms:
     en: [orthologues]
-  home: M1/16-families-of-proteins
+  home: M1/16-families-of-proteins/03-the-globin-family
   prerequisites: [protein-family]
 
 # M2 Metabolism

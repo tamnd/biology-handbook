@@ -1,0 +1,11 @@
+title: Các họ protein
+source: content/M1-proteins-and-enzymes/16-families-of-proteins/chapter.yaml
+source_hash: "b35ba819"
+translator: agent:m1-ch16
+reviewed_by: ""
+budget: 29
+concepts: [sequence-alignment, sequence-identity, protein-family, paralogue, orthologue]
+figures: [m1-16-opening-plate, m1-16-chapter-map, m1-16-alignment, m1-16-luck, m1-16-unequal-strip, m1-16-gene-rows, m1-16-globin-tree, m1-16-clock, m1-16-globin-folds, m1-16-two-triads, m1-16-summary]
+sims: []
+data: [globins, families-coordinates]
+sources: [harutyunyan1995, park2006, swiatek2023, ott2005, henikoff1992, needleman1970, uniprotm1ch16, rost1999, goossens1980, lieinjo1981, embury1980, ensemblm1ch16, storz2013, lynch2000, nasvall2012, hardison2012, saitou1987, felsenstein1985bootstrap, kumar2022, hoffmann2010, watson1969, bashford1987, chothia1986, tsukada1985, kuhn1998, carter1988, endrizzi1994, ollis1992, buller2013, brew1967, ren1993, cheetham1992, nagano2002, paysanlafosse2025, perutz1960, perutz1965, zuckerkandl1965b, ohno1970, matthews1967, wright1969, kraut1977]
