@@ -3016,7 +3016,7 @@
 - id: dual-use-research
   term:
     en: dual-use research
-  home: F11/13-research-that-could-be-misused
+  home: F11/13-research-that-could-be-misused/02-the-same-knowledge-two-uses
   prerequisites: [biosafety]
 - id: bioethics
   term:
@@ -3271,43 +3271,43 @@
 - id: gain-of-function-research
   term:
     en: gain-of-function research
-  home: F11/13-research-that-could-be-misused
+  home: F11/13-research-that-could-be-misused/02-the-same-knowledge-two-uses
   prerequisites: [dual-use-research]
 - id: information-hazard
   term:
     en: information hazard
   forms:
     en: [information hazards]
-  home: F11/13-research-that-could-be-misused
+  home: F11/13-research-that-could-be-misused/06-who-decides-before-it-starts
   prerequisites: [dual-use-research]
 - id: research-moratorium
   term:
     en: research moratorium
   forms:
     en: [research moratoria]
-  home: F11/13-research-that-could-be-misused
+  home: F11/13-research-that-could-be-misused/05-a-pause-an-order-and-a-policy
   prerequisites: [dual-use-research]
 - id: mirror-life
   term:
     en: mirror life
-  home: F11/14-new-powers
+  home: F11/14-new-powers/01-life-seen-in-a-mirror
   prerequisites: [biosecurity]
 - id: synthesis-screening
   term:
     en: screening of DNA orders
-  home: F11/14-new-powers
+  home: F11/14-new-powers/03-checks-on-an-order-of-dna
   prerequisites: [biosecurity]
 - id: conflict-of-interest
   term:
     en: conflict of interest
   forms:
     en: [conflicts of interest]
-  home: F11/15-speaking-up
+  home: F11/15-speaking-up/03-the-price-and-the-protection
   prerequisites: [bioethics]
 - id: public-engagement
   term:
     en: public engagement
-  home: F11/15-speaking-up
+  home: F11/15-speaking-up/05-trust-is-not-a-lecture
   prerequisites: [bioethics]
 
 # F12 Everyday Biology
