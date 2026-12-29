@@ -1,12 +1,12 @@
 key: daims2015
 type: article
-authors: [Holger Daims, Elena V. Lebedeva, Petra Pjevac, Ping Han, Craig Herbold, Mads Albertsen, Nico Jehmlich, Marton Palatinszky, Julia Vierheilig, Alexandr Bulaev, Rasmus H. Kirkegaard, Martin von Bergen, Thomas Rattei, Bernd Bendinger, Per H. Nielsen, Michael Wagner]
+authors: ['Holger Daims', 'Elena V Lebedeva', 'Petra Pjevac', 'others']
 title: 'Complete nitrification by Nitrospira bacteria'
-journal: Nature
+journal: 'Nature'
 volume: 528
 number: 7583
 year: 2015
 pages: '504-509'
 doi: 10.1038/nature16461
 open: false
-note: 'One bacterium oxidises ammonia all the way to nitrate. The abstract was read.'
+note: 'One bacterium of the genus Nitrospira that takes ammonium all the way to nitrate. Read as abstract.'

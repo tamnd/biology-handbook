@@ -1,0 +1,34 @@
+code: B1
+title: Vi sinh vật học
+slug: microbiology
+source: content/B1-microbiology/volume.yaml
+source_hash: "054f868d"
+translator: agent:b1-setup
+reviewed_by: ""
+description: >-
+  Phần lớn sinh vật nhỏ đến mức mắt không nhìn thấy được. Chúng tạo ra một nửa lượng oxygen mà bạn hít thở, biến sữa thành sữa chua, sống trên da và trong ruột của bạn, và một số ít gây bệnh. Tập sách này cho thấy chúng là ai, con người đã học cách nhìn thấy, nuôi, làm cho sinh trưởng và đếm chúng ra sao, và người ta diệt hay ngăn chặn chúng bằng cách nào. Sách đọc cây phả hệ của sự sống từ một phân tử mà mọi tế bào đều có, và giải thích vì sao một chất kháng sinh chặn được vi khuẩn này mà không có tác dụng gì với virus.
+level: undergraduate
+year: 2
+budget: 450
+prerequisites: [G1]
+math3: []
+physics3: []
+lean_lib: B1
+status: draft
+chapters:
+  - 01-seeing-microbes
+  - 02-microbes-come-from-microbes
+  - 03-the-parts-of-a-bacterium
+  - 04-small-cells-and-giants
+  - 05-how-microbes-feed
+  - 06-how-microbes-grow
+  - 07-counting-microbes
+  - 08-kill-stop-or-keep-out
+  - 09-genes-of-microbes
+  - 10-three-domains-of-life
+  - 11-a-tour-of-the-bacteria
+  - 12-the-other-small-life
+  - 13-living-with-microbes
+  - 14-when-microbes-harm
+  - 15-antibiotics-and-vaccines
+  - 16-microbes-at-work

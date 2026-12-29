@@ -1,0 +1,12 @@
+Spores of a harmless spore former, made up and simulated.
+1,000 flasks with 1,000 living cells each. Decimal reduction time D: 2 minutes.
+
+  n   minutes   living in the   living in     share of all    10^-n       flasks with a
+                first flask     all flasks    cells alive                 living cell
+  0         0           1,000    1,000,000              1   1                   1,000
+  1         2              93       99,776         0.0998   0.1                 1,000
+  2         4              12        9,916        0.00992   0.01                1,000
+  3         6               0          938       0.000938   0.001                 608
+  4         8               0           86       0.000086   0.0001                 83
+  5        10               0           11       0.000011   0.00001                11
+  6        12               0            0              0   0.000001                0

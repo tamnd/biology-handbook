@@ -1,0 +1,11 @@
+key: salter2014
+type: article
+authors: ['Susannah J Salter', 'Michael J Cox', 'Elena M Turek', 'others']
+title: 'Reagent and laboratory contamination can critically impact sequence-based microbiome analyses'
+journal: 'BMC biology'
+volume: 12
+year: 2014
+pages: '87'
+doi: 10.1186/s12915-014-0087-z
+open: true
+note: 'Kits and reagents carry DNA of bacteria, which matters most when a sample holds few microbes.'

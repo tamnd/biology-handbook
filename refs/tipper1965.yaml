@@ -1,12 +1,12 @@
 key: tipper1965
 type: article
-authors: [D J Tipper, J L Strominger]
-title: 'Mechanism of action of penicillins: a proposal based on their structural similarity to acyl-D-alanyl-D-alanine.'
+authors: [D. J. Tipper, J. L. Strominger]
+title: 'Mechanism of action of penicillins: a proposal based on their structural similarity to acyl-D-alanyl-D-alanine'
 journal: 'Proceedings of the National Academy of Sciences'
 volume: 54
 number: 4
 year: 1965
 pages: '1133-1141'
 doi: 10.1073/pnas.54.4.1133
-open: false
-note: 'The proposal that penicillin looks like the end D-alanyl-D-alanine of the wall chains and ties itself to the transpeptidase. Read as a record; its two hypotheses are quoted in the abstract of yocum1980.'
+open: true
+note: 'Penicillin looks like the end of the peptide tails of the wall and blocks the last step, the tie between two tails.'

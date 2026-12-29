@@ -44,6 +44,14 @@
     vi: cỏ cứt lợn
   taxid: 68299
   note: Other Vietnamese names are cây hoa ngũ vị and cây cứt lợn.
+- id: agrobacterium-tumefaciens
+  name: Agrobacterium tumefaciens
+  common:
+    en: crown gall bacterium
+    vi: vi khuẩn gây bướu cổ rễ
+  taxid: 358
+  marks: [pathogen]
+  note: It causes crown gall of plants. Smith and Townsend named it Bacterium tumefaciens in 1907. Rhizobium radiobacter is another name in use.
 - id: akidograptus-ascensus
   name: Akidograptus ascensus
   note: A fossil graptolite of the first Silurian beds. The copy of the NCBI Taxonomy at ENA has no number for it.
@@ -58,6 +66,11 @@
   name: Alcyonidium gelatinosum
   taxid: 51987
   note: A moss animal.
+- id: aliivibrio-fischeri
+  name: Aliivibrio fischeri
+  taxid: 668
+  other_names: [Vibrio fischeri]
+  note: The bacterium that gives light in the lamp of the Hawaiian bobtail squid. Most papers on the squid still write Vibrio fischeri.
 - id: alitta-virens
   name: Alitta virens
   common:
@@ -73,6 +86,11 @@
     en: onion
     vi: hành tây
   taxid: 4679
+- id: allochromatium-vinosum
+  name: Allochromatium vinosum
+  other_names: [Chromatium vinosum]
+  taxid: 1049
+  note: A purple sulfur bacterium that uses light and sulfide.
 - id: alopecurus-pratensis
   name: Alopecurus pratensis
   common:
@@ -127,6 +145,10 @@
     en: climbing perch
     vi: cá rô đồng
   taxid: 64144
+- id: anabaena-cylindrica
+  name: Anabaena cylindrica
+  taxid: 1165
+  note: A cyanobacterium that lives in chains, with some cells turned into heterocysts.
 - id: anablepsoides-hartii
   name: Anablepsoides hartii
   common:
@@ -325,6 +347,12 @@
     en: common milkweed
     vi: bông tai thường
   taxid: 48545
+- id: aspergillus-oryzae
+  name: Aspergillus oryzae
+  common:
+    en: koji mould
+  taxid: 5062
+  note: The mould of koji.
 - id: aspidoscelis-neomexicanus
   name: Aspidoscelis neomexicanus
   common:
@@ -402,6 +430,11 @@
     en: grey mangrove
     vi: mắm biển
   taxid: 82927
+- id: bacillus-cereus
+  name: Bacillus cereus
+  taxid: 1396
+  marks: [pathogen]
+  note: A soil bacterium that makes spores; some strains cause food poisoning. B1 names it once, for a test of a picture.
 - id: bacillus-subtilis
   name: Bacillus subtilis
   common:
@@ -412,6 +445,9 @@
   name: Bacillus thuringiensis
   taxid: 1428
   note: The bacterium whose proteins kill some insects; the letters Bt come from its name.
+- id: bacteroides-thetaiotaomicron
+  name: Bacteroides thetaiotaomicron
+  taxid: 818
 - id: balaena-mysticetus
   name: Balaena mysticetus
   common:
@@ -432,6 +468,10 @@
     en: Bornean flat-headed frog
     vi: ếch đầu dẹt Borneo
   taxid: 877557
+- id: bdellovibrio-bacteriovorus
+  name: Bdellovibrio bacteriovorus
+  taxid: 959
+  note: A small bacterium that grows inside other bacteria with two membranes.
 - id: bellis-perennis
   name: Bellis perennis
   common:
@@ -464,6 +504,10 @@
     vi: đơn buốt
   taxid: 42337
   note: A weed of warm countries from America. Also called blackjack. Other Vietnamese names are xuyến chi and quỷ châm.
+- id: bifidobacterium-longum
+  name: Bifidobacterium longum
+  taxid: 216816
+  note: The subspecies infantis has the taxid 1682.
 - id: birgus-latro
   name: Birgus latro
   common:
@@ -581,6 +625,11 @@
   taxid: 3711
   other_names: [Brassica campestris]
   note: The species also holds turnip and several leaf vegetables. The Vietnamese text says cải dại for the wild plants of California.
+- id: brevundimonas-diminuta
+  name: Brevundimonas diminuta
+  other_names: [Pseudomonas diminuta]
+  taxid: 293
+  note: The small water bacterium with which sterilising filters are tested.
 - id: bromus-erectus
   name: Bromus erectus
   common:
@@ -617,6 +666,10 @@
     vi: cò ruồi
   taxid: 110668
   note: The eastern form is Ardea coromanda in newer lists of birds.
+- id: buchnera-aphidicola
+  name: Buchnera aphidicola
+  taxid: 9
+  note: The bacterium in the cells of aphids. The strains of different aphids carry the name of the aphid in brackets.
 - id: bugulina-stolonifera
   name: Bugulina stolonifera
   taxid: 192920
@@ -750,6 +803,11 @@
     en: killer alga
   taxid: 76313
   note: A green alga whose whole body is one cell with many nuclei. It is an invader in the Mediterranean Sea; the English name is that of the newspapers. The number was checked in the taxonomy of UniProt on 2026-12-22, and not in the Catalogue of Life.
+- id: caulobacter-vibrioides
+  name: Caulobacter vibrioides
+  other_names: [Caulobacter crescentus]
+  taxid: 155892
+  note: A freshwater bacterium with a stalk. Many papers use the older name Caulobacter crescentus.
 - id: cavia-porcellus
   name: Cavia porcellus
   common:
@@ -809,6 +867,10 @@
   name: Chlamydomonas reinhardtii
   taxid: 3055
   note: A green alga of one cell with two flagella.
+- id: chlorobium-limicola
+  name: Chlorobium limicola
+  taxid: 1092
+  note: A green sulfur bacterium that uses light and sulfide.
 - id: chondracanthus-canaliculatus
   name: Chondracanthus canaliculatus
   taxid: 35175
@@ -842,6 +904,12 @@
   common:
     en: Poli's stellate barnacle
   taxid: 95550
+- id: cinara-cedri
+  name: Cinara cedri
+  common:
+    en: cedar aphid
+    vi: rệp tuyết tùng
+  taxid: 506608
 - id: ciona-intestinalis
   name: Ciona intestinalis
   common:
@@ -858,6 +926,17 @@
     en: red beard sponge
   taxid: 1190602
   note: Older texts, Wilson 1907 among them, call it Microciona prolifera.
+- id: clostridium-acetobutylicum
+  name: Clostridium acetobutylicum
+  taxid: 1488
+  note: An obligate anaerobe of soil that makes acetone and butanol in tanks.
+- id: clostridium-tetani
+  name: Clostridium tetani
+  common:
+    en: tetanus bacterium
+    vi: vi khuẩn uốn ván
+  taxid: 1513
+  marks: [pathogen]
 - id: codium-tomentosum
   name: Codium tomentosum
   common:
@@ -896,6 +975,10 @@
     en: rock pigeon
     vi: bồ câu núi
   taxid: 8932
+- id: colwellia-psychrerythraea
+  name: Colwellia psychrerythraea
+  taxid: 28229
+  note: A bacterium of cold seas.
 - id: copsychus-saularis
   name: Copsychus saularis
   common:
@@ -941,6 +1024,14 @@
     en: carrion crow
     vi: quạ đen
   taxid: 30422
+- id: corynebacterium-diphtheriae
+  name: Corynebacterium diphtheriae
+  common:
+    en: diphtheria bacterium
+    vi: vi khuẩn bạch hầu
+  taxid: 1717
+  marks: [pathogen]
+  note: The cause of diphtheria, bạch hầu.
 - id: cotesia-marginiventris
   name: Cotesia marginiventris
   taxid: 93006
@@ -1028,6 +1119,11 @@
   common:
     en: field dodder
   taxid: 132261
+- id: cupriavidus-necator
+  name: Cupriavidus necator
+  other_names: [Ralstonia eutropha]
+  taxid: 106590
+  note: A soil bacterium that can live on hydrogen gas and stores a polyester.
 - id: cyanea-capillata
   name: Cyanea capillata
   common:
@@ -1041,11 +1137,6 @@
     vi: vạn tuế
   taxid: 3396
   note: A cycad and no palm.
-- id: corynebacterium-diphtheriae
-  name: Corynebacterium diphtheriae
-  taxid: 1717
-  marks: [pathogen]
-  note: The cause of diphtheria, bạch hầu.
 - id: cyprinus-carpio
   name: Cyprinus carpio
   common:
@@ -1093,6 +1184,11 @@
   common:
     en: small elephant hawkmoth
   taxid: 644661
+- id: deinococcus-radiodurans
+  name: Deinococcus radiodurans
+  other_names: [Micrococcus radiodurans]
+  taxid: 1299
+  note: A harmless bacterium that lives through large doses of radiation.
 - id: delonix-regia
   name: Delonix regia
   common:
@@ -1301,6 +1397,10 @@
   name: Elysia viridis
   taxid: 71494
   note: A green sea slug.
+- id: emiliania-huxleyi
+  name: Emiliania huxleyi
+  taxid: 2903
+  other_names: [Gephyrocapsa huxleyi]
 - id: empidonax-minimus
   name: Empidonax minimus
   common:
@@ -1352,6 +1452,11 @@
   taxid: 2060721
   other_names: [Escherichia phage T2]
   note: A virus of Escherichia coli, used in the experiments of 1952.
+- id: epulonipiscium-fishelsonii
+  name: Epulonipiscium fishelsonii
+  other_names: [Candidatus Epulonipiscium fishelsonii, Epulopiscium fishelsoni]
+  taxid: 77094
+  note: A giant bacterium of the gut of surgeonfish.
 - id: equus-caballus
   name: Equus caballus
   common:
@@ -1399,6 +1504,14 @@
   taxid: 2681611
   other_names: [Bacteriophage lambda]
   note: A virus of Escherichia coli.
+- id: escherichia-phage-p1
+  name: Escherichia phage P1
+  common:
+    en: phage P1
+    vi: phage P1
+  taxid: 2886926
+  other_names: [Bacteriophage P1]
+  note: A virus of Escherichia coli that can carry pieces of the DNA of its host.
 - id: esox-lucius
   name: Esox lucius
   common:
@@ -1462,6 +1575,12 @@
     en: long-tailed widowbird
   taxid: 221973
   note: The Vietnamese text says chim goá phụ đuôi dài.
+- id: euprymna-scolopes
+  name: Euprymna scolopes
+  common:
+    en: Hawaiian bobtail squid
+    vi: mực đuôi cộc Hawaii
+  taxid: 6613
 - id: eurosta-solidaginis
   name: Eurosta solidaginis
   common:
@@ -1512,6 +1631,12 @@
   name: Flustrellidra hispida
   taxid: 97271
   note: A moss animal.
+- id: folsomia-candida
+  name: Folsomia candida
+  common:
+    en: white springtail
+  taxid: 158441
+  note: A springtail, bọ đuôi bật in Vietnamese, used in many tests of soil.
 - id: fraxinus-excelsior
   name: Fraxinus excelsior
   common:
@@ -1570,6 +1695,19 @@
   common:
     en: three-spined stickleback
   taxid: 69293
+- id: gemmata-obscuriglobus
+  name: Gemmata obscuriglobus
+  taxid: 114
+  note: A planctomycete with a strongly folded inner membrane.
+- id: geobacillus-stearothermophilus
+  name: Geobacillus stearothermophilus
+  taxid: 1422
+  other_names: [Bacillus stearothermophilus]
+  note: A bacterium of hot soil and compost. Its name was Bacillus stearothermophilus.
+- id: geobacter-metallireducens
+  name: Geobacter metallireducens
+  taxid: 28232
+  note: A bacterium of river mud that breathes iron oxide.
 - id: geospiza-fortis
   name: Geospiza fortis
   common:
@@ -1595,6 +1733,10 @@
     vi: cá voi hoa tiêu vây dài
   taxid: 9731
   note: A toothed whale with many bones in fingers two and three.
+- id: gloeomargarita-lithophora
+  name: Gloeomargarita lithophora
+  taxid: 1188228
+  note: The nearest known living relative of the chloroplasts.
 - id: glycine-max
   name: Glycine max
   common:
@@ -1671,10 +1813,17 @@
   name: Haloarcula marismortui
   taxid: 2238
   note: An archaeon of the Dead Sea; the source of the large ribosomal subunit of 1FFK.
+- id: halobacterium-salinarum
+  name: Halobacterium salinarum
+  taxid: 2242
+  note: An archaeon of salt ponds.
 - id: haloferax-volcanii
   name: Haloferax volcanii
   taxid: 2246
   note: An archaeon of salt lakes.
+- id: haloquadratum-walsbyi
+  name: Haloquadratum walsbyi
+  taxid: 293091
 - id: hamamelis-mollis
   name: Hamamelis mollis
   common:
@@ -1923,6 +2072,10 @@
   name: Lactobacillus delbrueckii
   taxid: 1584
   note: A bacterium of yoghurt, in the form called subspecies bulgaricus.
+- id: lactococcus-lactis
+  name: Lactococcus lactis
+  taxid: 1358
+  note: It sours milk and is used for cheese.
 - id: lagerstroemia-speciosa
   name: Lagerstroemia speciosa
   common:
@@ -1989,6 +2142,10 @@
   common:
     en: bluegill
   taxid: 13106
+- id: leptospira-biflexa
+  name: Leptospira biflexa
+  taxid: 172
+  note: A spirochaete of fresh water that causes no disease. Relatives in the genus do.
 - id: lepus-americanus
   name: Lepus americanus
   common:
@@ -2162,9 +2319,18 @@
     en: Japanese spider crab
     vi: cua nhện Nhật Bản
   taxid: 1124764
+- id: macrosteles-quadrilineatus
+  name: Macrosteles quadrilineatus
+  common:
+    en: aster leafhopper
+  taxid: 74068
 - id: macrostomum-lignano
   name: Macrostomum lignano
   taxid: 282301
+- id: magnetospirillum-gryphiswaldense
+  name: Magnetospirillum gryphiswaldense
+  taxid: 55518
+  note: A water bacterium that makes small crystals of magnetite.
 - id: malus-domestica
   name: Malus domestica
   common:
@@ -2252,6 +2418,22 @@
   common:
     en: colossal squid
   taxid: 559557
+- id: methanobacterium-bryantii
+  name: Methanobacterium bryantii
+  taxid: 2161
+  note: An archaeon that makes methane from hydrogen and carbon dioxide.
+- id: methanopyrus-kandleri
+  name: Methanopyrus kandleri
+  taxid: 2320
+  note: An archaeon of hot vents that makes methane.
+- id: methanosarcina-barkeri
+  name: Methanosarcina barkeri
+  taxid: 2208
+  note: An archaeon that makes methane. It grows in packets of cells.
+- id: methanothermobacter-thermautotrophicus
+  name: Methanothermobacter thermautotrophicus
+  taxid: 145262
+  note: An archaeon from sewage sludge that makes methane in heat. Older papers write Methanobacterium thermoautotrophicum.
 - id: microchaetus-rappi
   name: Microchaetus rappi
   taxid: 3267156
@@ -2340,131 +2522,6 @@
     en: orange jasmine
     vi: nguyệt quới
   taxid: 43711
-- id: manduca-sexta
-  name: Manduca sexta
-  common:
-    en: tobacco hornworm
-  taxid: 7130
-  note: A hawk moth of the Americas that laboratories keep. The English name is that of the caterpillar.
-- id: lymantria-dispar
-  name: Lymantria dispar
-  common:
-    en: spongy moth
-  taxid: 13123
-  note: Older books call it the gypsy moth.
-- id: vanessa-cardui
-  name: Vanessa cardui
-  common:
-    en: painted lady
-  taxid: 171605
-- id: episyrphus-balteatus
-  name: Episyrphus balteatus
-  common:
-    en: marmalade hoverfly
-  taxid: 286459
-- id: bombus-terrestris
-  name: Bombus terrestris
-  common:
-    en: buff-tailed bumblebee
-  taxid: 30195
-- id: anax-imperator
-  name: Anax imperator
-  common:
-    en: emperor dragonfly
-  taxid: 39274
-- id: lepisma-saccharinum
-  name: Lepisma saccharinum
-  common:
-    en: silverfish
-  taxid: 50586
-- id: cloeon-dipterum
-  name: Cloeon dipterum
-  taxid: 197152
-  note: A mayfly of ponds, kept in laboratories.
-
-- id: acer-platanoides
-  name: Acer platanoides
-  common:
-    en: Norway maple
-    vi: phong Na Uy
-  taxid: 4025
-  note: Its fruit is a pair of winged halves that turn as they fall.
-
-- id: acer-pseudoplatanus
-  name: Acer pseudoplatanus
-  common:
-    en: sycamore maple
-  taxid: 4026
-- id: apium-graveolens
-  name: Apium graveolens
-  common:
-    en: celery
-    vi: cần tây
-  taxid: 4045
-- id: cannabis-sativa
-  name: Cannabis sativa
-  common:
-    en: hemp
-    vi: cây gai dầu
-  taxid: 3483
-  note: Grown for the long fibres of its stem.
-- id: cocos-nucifera
-  name: Cocos nucifera
-  common:
-    en: coconut palm
-    vi: dừa
-  taxid: 13894
-  note: The fruit is a drupe with one seed and a thick husk of fibre.
-- id: acer-saccharum
-  name: Acer saccharum
-  common:
-    en: sugar maple
-    vi: phong đường
-  taxid: 4024
-- id: trifolium-pratense
-  name: Trifolium pratense
-  common:
-    en: red clover
-  taxid: 57577
-- id: noctua-pronuba
-  name: Noctua pronuba
-  common:
-    en: large yellow underwing
-  taxid: 214277
-- id: prunus-jamasakura
-  name: Prunus jamasakura
-  common:
-    en: Japanese mountain cherry
-  taxid: 97325
-- id: xanthoria-parietina
-  name: Xanthoria parietina
-  common:
-    en: common sunburst lichen
-  taxid: 107463
-- id: rhizocarpon-geographicum
-  name: Rhizocarpon geographicum
-  common:
-    en: yellow map lichen
-  taxid: 88642
-- id: evernia-prunastri
-  name: Evernia prunastri
-  common:
-    en: oakmoss lichen
-  taxid: 87257
-- id: flavoparmelia-caperata
-  name: Flavoparmelia caperata
-  common:
-    en: common greenshield lichen
-  taxid: 172615
-  note: The study of London in 1989 calls it Parmelia caperata.
-- id: polytrichum-formosum
-  name: Polytrichum formosum
-  common:
-    en: bank haircap moss
-  taxid: 41836
-- id: methanosarcina-barkeri
-  name: Methanosarcina barkeri
-  taxid: 2208
 - id: mus-musculus
   name: Mus musculus
   common:
@@ -2535,6 +2592,21 @@
   name: Myxobolus squamalis
   taxid: 59785
   note: A myxozoan parasite of salmon, with a mitochondrial genome.
+- id: myxococcus-xanthus
+  name: Myxococcus xanthus
+  taxid: 34
+  note: A gliding hunter of the soil that builds mounds of spores.
+- id: naso-tonganus
+  name: Naso tonganus
+  common:
+    en: bulbnose unicornfish
+  taxid: 238066
+  note: A surgeonfish. Giant bacteria of the genus Epulopiscium live in its gut.
+- id: nasuia-deltocephalincola
+  name: Nasuia deltocephalincola
+  other_names: [Candidatus Nasuia deltocephalincola, Nasuia deltocephalinicola]
+  taxid: 1160784
+  note: A bacterium that lives only inside cells of leafhoppers.
 - id: navifusa-majensis
   name: Navifusa majensis
   note: Fossil cells from rocks of Australia and Canada. The European Nucleotide Archive, which uses the NCBI Taxonomy, has no entry for the name.
@@ -2629,6 +2701,19 @@
   name: Nipponacmea fuscoviridis
   taxid: 225302
   note: A limpet of the coasts of Japan.
+- id: nitratidesulfovibrio-vulgaris
+  name: Nitratidesulfovibrio vulgaris
+  other_names: [Desulfovibrio vulgaris]
+  taxid: 881
+  note: A bacterium that breathes sulfate and gives off sulfide.
+- id: nitrobacter-winogradskyi
+  name: Nitrobacter winogradskyi
+  taxid: 913
+  note: A bacterium that lives on nitrite and leaves nitrate.
+- id: nitrosomonas-europaea
+  name: Nitrosomonas europaea
+  taxid: 915
+  note: A bacterium that lives on ammonia and leaves nitrite.
 - id: nomascus-annamensis
   name: Nomascus annamensis
   common:
@@ -2642,6 +2727,19 @@
     en: Hainan gibbon
   taxid: 693984
   marks: [protected]
+- id: nostoc-azollae
+  name: Nostoc azollae
+  other_names: [Trichormus azollae, Anabaena azollae]
+  taxid: 1164
+  note: The nitrogen fixer in the leaves of the fern Azolla (bèo hoa dâu). It cannot live without the fern.
+- id: nostoc-commune
+  name: Nostoc commune
+  taxid: 1178
+  note: It forms lumps of jelly on wet ground.
+- id: nostoc-punctiforme
+  name: Nostoc punctiforme
+  taxid: 272131
+  note: A cyanobacterium that grows as threads of cells.
 - id: novocrania-anomala
   name: Novocrania anomala
   taxid: 317945
@@ -2793,6 +2891,9 @@
     en: rice
     vi: lúa
   taxid: 4530
+- id: ostreococcus-tauri
+  name: Ostreococcus tauri
+  taxid: 70448
 - id: ovis-aries
   name: Ovis aries
   common:
@@ -2891,6 +2992,10 @@
     vi: cầu gai tím châu Âu
   taxid: 7656
   note: 'Older name: Toxopneustes lividus.'
+- id: paracoccus-denitrificans
+  name: Paracoccus denitrificans
+  taxid: 266
+  note: A soil bacterium that can breathe nitrate as far as nitrogen gas.
 - id: paradoxurus-hermaphroditus
   name: Paradoxurus hermaphroditus
   common:
@@ -2908,6 +3013,9 @@
   name: Paramecium aurelia
   taxid: 5889
   note: Today a group of species that look alike.
+- id: paramecium-bursaria
+  name: Paramecium bursaria
+  taxid: 74790
 - id: paramecium-caudatum
   name: Paramecium caudatum
   common:
@@ -2990,6 +3098,11 @@
     vi: sâu hồng đục quả bông
   taxid: 13191
   note: A moth whose caterpillars live in the bolls of cotton.
+- id: pelagibacter-ubique
+  name: Pelagibacter ubique
+  other_names: [Candidatus Pelagibacter ubique]
+  taxid: 198252
+  note: A very small bacterium of the open sea, of the group SAR11.
 - id: peltophorum-pterocarpum
   name: Peltophorum pterocarpum
   common:
@@ -3006,10 +3119,15 @@
   name: Penicillium citrinum
   taxid: 5077
   note: The mould from rice in which the first statin was found.
+- id: penicillium-commune
+  name: Penicillium commune
+  taxid: 36653
+  note: A wild blue-green mould, also in cheese caves.
 - id: penicillium-rubens
   name: Penicillium rubens
   taxid: 1108849
   note: The mould of Fleming. Older books write Penicillium notatum or Penicillium chrysogenum.
+  other_names: [Penicillium notatum]
 - id: perca-flavescens
   name: Perca flavescens
   common:
@@ -3108,6 +3226,11 @@
   common:
     en: annual phlox
   taxid: 103529
+- id: phocaeicola-plebeius
+  name: Phocaeicola plebeius
+  taxid: 310297
+  other_names: [Bacteroides plebeius]
+  note: A bacterium of the human gut. The papers before 2020 call it Bacteroides plebeius.
 - id: phoenix-dactylifera
   name: Phoenix dactylifera
   common:
@@ -3173,6 +3296,10 @@
   common:
     en: Sitka spruce
   taxid: 3332
+- id: picrophilus-oshimae
+  name: Picrophilus oshimae
+  taxid: 46632
+  note: An archaeon of hot acid ground in Japan.
 - id: pikaia-gracilens
   name: Pikaia gracilens
   note: A fossil of the Burgess Shale in Canada. The copy of the NCBI Taxonomy that was checked has no number for it.
@@ -3228,6 +3355,10 @@
 - id: placentonema-gigantissimum
   name: Placentonema gigantissimum
   note: A nematode from the placenta of a sperm whale. Papers also spell it gigantissima. The copy of the NCBI Taxonomy that was checked has no number for it.
+- id: planococcus-halocryophilus
+  name: Planococcus halocryophilus
+  taxid: 1215089
+  note: A bacterium of cold salty soil in the Arctic of Canada.
 - id: plasmodium-falciparum
   name: Plasmodium falciparum
   taxid: 5833
@@ -3345,6 +3476,14 @@
     en: marbled crayfish
     vi: tôm càng cẩm thạch
   taxid: 2065263
+- id: prochlorococcus-marinus
+  name: Prochlorococcus marinus
+  taxid: 1219
+  note: The smallest known living thing that lives by light.
+- id: promethearchaeum-syntrophicum
+  name: Promethearchaeum syntrophicum
+  taxid: 2594042
+  note: The first Asgard archaeon in culture. The paper of 2020 calls it Candidatus Prometheoarchaeum syntrophicum.
 - id: protopterus-aethiopicus
   name: Protopterus aethiopicus
   common:
@@ -3464,6 +3603,9 @@
     en: black-bellied seedcracker
   taxid: 247712
   note: The Vietnamese text says chim cắn hạt.
+- id: pyrolobus-fumarii
+  name: Pyrolobus fumarii
+  taxid: 54252
 - id: qikiqtania-wakei
   name: Qikiqtania wakei
   note: A fossil of the Late Devonian of Ellesmere Island in Canada. The copy of the NCBI Taxonomy that was checked has no number for it.
@@ -3574,6 +3716,10 @@
   name: Rhodomonas salina
   taxid: 3034
   note: A single-celled alga that is much used as food for mussels in the laboratory.
+- id: rhodospirillum-rubrum
+  name: Rhodospirillum rubrum
+  taxid: 1085
+  note: A purple bacterium that takes energy from light and carbon from small organic acids.
 - id: rhopilema-hispidum
   name: Rhopilema hispidum
   common:
@@ -3606,6 +3752,10 @@
 - id: sacabambaspis-janvieri
   name: Sacabambaspis janvieri
   note: A jawless fish from the Late Ordovician of Bolivia. ENA, which holds a copy of the NCBI Taxonomy, has no number for it.
+- id: saccharolobus-solfataricus
+  name: Saccharolobus solfataricus
+  taxid: 2287
+  note: An archaeon of hot acid springs. Older papers write Sulfolobus solfataricus.
 - id: saccharomyces-cerevisiae
   name: Saccharomyces cerevisiae
   common:
@@ -3613,6 +3763,16 @@
     vi: nấm men bánh mì
   taxid: 4932
   note: Brewers use it too.
+- id: saccharomyces-eubayanus
+  name: Saccharomyces eubayanus
+  taxid: 1080349
+  note: A wild yeast that stands cold, first described from Patagonia.
+- id: saccharomyces-pastorianus
+  name: Saccharomyces pastorianus
+  common:
+    en: lager yeast
+  taxid: 27292
+  note: A cross of Saccharomyces cerevisiae and Saccharomyces eubayanus.
 - id: saccoglossus-kowalevskii
   name: Saccoglossus kowalevskii
   common:
@@ -3636,6 +3796,14 @@
     en: salmonella
     vi: vi khuẩn salmonella
   taxid: 28901
+- id: salmonella-phage-p22
+  name: Salmonella phage P22
+  common:
+    en: phage P22
+    vi: phage P22
+  taxid: 10754
+  other_names: [Bacteriophage P22]
+  note: The virus in the experiment that found transduction.
 - id: salpingoeca-rosetta
   name: Salpingoeca rosetta
   taxid: 946362
@@ -3815,6 +3983,10 @@
   common:
     en: rock-climbing goby
   taxid: 363549
+- id: sideroxydans-lithotrophicus
+  name: Sideroxydans lithotrophicus
+  taxid: 63745
+  note: A bacterium of iron-rich water that lives on dissolved iron where oxygen is scarce.
 - id: sinapis-alba
   name: Sinapis alba
   common:
@@ -3936,14 +4108,17 @@
     vi: tụ cầu vàng
   taxid: 1280
   marks: [pathogen]
+- id: stephanopyxis-turris
+  name: Stephanopyxis turris
+  taxid: 515487
 - id: streptococcus-pneumoniae
   name: Streptococcus pneumoniae
   common:
     en: pneumococcus
-    vi: phế cầu
+    vi: phế cầu khuẩn
   taxid: 1313
   marks: [pathogen]
-  note: The bacterium of the experiments on transformation in 1928 and 1944.
+  note: The text tells it as history, in the experiments of Griffith and of Avery, MacLeod and McCarty.
 - id: streptococcus-pyogenes
   name: Streptococcus pyogenes
   common:
@@ -3958,6 +4133,17 @@
 - id: streptomyces-clavuligerus
   name: Streptomyces clavuligerus
   taxid: 1901
+- id: streptomyces-coelicolor
+  name: Streptomyces coelicolor
+  taxid: 1902
+  note: The best-known species of its genus in the laboratory. It makes geosmin.
+- id: streptomyces-venezuelae
+  name: Streptomyces venezuelae
+  taxid: 54571
+  note: Used to film the life cycle.
+- id: streptomyces-griseus
+  name: Streptomyces griseus
+  taxid: 1911
 - id: strongylocentrotus-purpuratus
   name: Strongylocentrotus purpuratus
   common:
@@ -4102,6 +4288,10 @@
   name: Terebratulina retusa
   taxid: 7580
   note: A lamp shell of the north-east Atlantic.
+- id: tetragenococcus-halophilus
+  name: Tetragenococcus halophilus
+  taxid: 51669
+  note: A salt-loving bacterium of fish sauce and soy sauce.
 - id: tetraselmis-convolutae
   name: Tetraselmis convolutae
   taxid: 34154
@@ -4112,6 +4302,9 @@
     en: Indian almond
     vi: bàng
   taxid: 39993
+- id: thalassiosira-punctigera
+  name: Thalassiosira punctigera
+  taxid: 265564
 - id: thamnophis-ordinoides
   name: Thamnophis ordinoides
   common:
@@ -4180,7 +4373,7 @@
     vi: virus khảm thuốc lá
   taxid: 12242
   marks: [pathogen]
-  note: A virus of plants with genes of RNA. It does not infect people.
+  note: A stiff rod with RNA; it infects plants.
 - id: torenia-fournieri
   name: Torenia fournieri
   common:
@@ -4363,6 +4556,13 @@
     en: common wasp
   taxid: 7454
   note: It builds a paper nest for one season. No Vietnamese name was found in a source.
+- id: vibrio-cholerae
+  name: Vibrio cholerae
+  common:
+    en: cholera bacterium
+    vi: phẩy khuẩn tả
+  taxid: 666
+  marks: [pathogen]
 - id: vibrio-natriegens
   name: Vibrio natriegens
   taxid: 691
@@ -4376,7 +4576,7 @@
   name: Vicia faba
   common:
     en: broad bean
-    vi: đậu tằm
+    vi: đậu răng ngựa
   taxid: 3906
 - id: vigna-radiata
   name: Vigna radiata
@@ -4487,6 +4687,10 @@
   taxid: 4577
   note: bắp in the south of Viet Nam
 
+- id: zobellia-galactanivorans
+  name: Zobellia galactanivorans
+  note: A bacterium of the sea that lives on red seaweeds and cuts their sugars. No taxid, for the copy at UniProt adds the names of the strain to that of the species (63186).
+
 - id: acyrthosiphon-pisum
   name: Acyrthosiphon pisum
   common:
@@ -4566,6 +4770,128 @@
   common:
     en: green shield bug
   taxid: 55431
+- id: manduca-sexta
+  name: Manduca sexta
+  common:
+    en: tobacco hornworm
+  taxid: 7130
+  note: A hawk moth of the Americas that laboratories keep. The English name is that of the caterpillar.
+- id: lymantria-dispar
+  name: Lymantria dispar
+  common:
+    en: spongy moth
+  taxid: 13123
+  note: Older books call it the gypsy moth.
+- id: vanessa-cardui
+  name: Vanessa cardui
+  common:
+    en: painted lady
+  taxid: 171605
+- id: episyrphus-balteatus
+  name: Episyrphus balteatus
+  common:
+    en: marmalade hoverfly
+  taxid: 286459
+- id: bombus-terrestris
+  name: Bombus terrestris
+  common:
+    en: buff-tailed bumblebee
+  taxid: 30195
+- id: anax-imperator
+  name: Anax imperator
+  common:
+    en: emperor dragonfly
+  taxid: 39274
+- id: lepisma-saccharinum
+  name: Lepisma saccharinum
+  common:
+    en: silverfish
+  taxid: 50586
+- id: cloeon-dipterum
+  name: Cloeon dipterum
+  taxid: 197152
+  note: A mayfly of ponds, kept in laboratories.
+
+- id: acer-platanoides
+  name: Acer platanoides
+  common:
+    en: Norway maple
+    vi: phong Na Uy
+  taxid: 4025
+  note: Its fruit is a pair of winged halves that turn as they fall.
+
+- id: acer-pseudoplatanus
+  name: Acer pseudoplatanus
+  common:
+    en: sycamore maple
+  taxid: 4026
+- id: apium-graveolens
+  name: Apium graveolens
+  common:
+    en: celery
+    vi: cần tây
+  taxid: 4045
+- id: cannabis-sativa
+  name: Cannabis sativa
+  common:
+    en: hemp
+    vi: cây gai dầu
+  taxid: 3483
+  note: Grown for the long fibres of its stem.
+- id: cocos-nucifera
+  name: Cocos nucifera
+  common:
+    en: coconut palm
+    vi: dừa
+  taxid: 13894
+  note: The fruit is a drupe with one seed and a thick husk of fibre.
+- id: acer-saccharum
+  name: Acer saccharum
+  common:
+    en: sugar maple
+    vi: phong đường
+  taxid: 4024
+- id: trifolium-pratense
+  name: Trifolium pratense
+  common:
+    en: red clover
+  taxid: 57577
+- id: noctua-pronuba
+  name: Noctua pronuba
+  common:
+    en: large yellow underwing
+  taxid: 214277
+- id: prunus-jamasakura
+  name: Prunus jamasakura
+  common:
+    en: Japanese mountain cherry
+  taxid: 97325
+- id: xanthoria-parietina
+  name: Xanthoria parietina
+  common:
+    en: common sunburst lichen
+  taxid: 107463
+- id: rhizocarpon-geographicum
+  name: Rhizocarpon geographicum
+  common:
+    en: yellow map lichen
+  taxid: 88642
+- id: evernia-prunastri
+  name: Evernia prunastri
+  common:
+    en: oakmoss lichen
+  taxid: 87257
+- id: flavoparmelia-caperata
+  name: Flavoparmelia caperata
+  common:
+    en: common greenshield lichen
+  taxid: 172615
+  note: The study of London in 1989 calls it Parmelia caperata.
+- id: polytrichum-formosum
+  name: Polytrichum formosum
+  common:
+    en: bank haircap moss
+  taxid: 41836
 - id: amanita-phalloides
   name: Amanita phalloides
   common:
@@ -4620,3 +4946,26 @@
   name: Acropora millepora
   taxid: 45264
   note: A branching reef coral of the Indian and Pacific Oceans.
+
+- id: acanthurus-nigrofuscus
+  name: Acanthurus nigrofuscus
+  common:
+    en: brown surgeonfish
+  taxid: 12913
+
+- id: acetobacter-aceti
+  name: Acetobacter aceti
+  common:
+    en: vinegar bacterium
+    vi: vi khuẩn giấm
+  taxid: 435
+
+- id: acetobacter-pasteurianus
+  name: Acetobacter pasteurianus
+  taxid: 438
+  note: It makes vinegar from alcohol and needs oxygen.
+
+- id: acidithiobacillus-ferrooxidans
+  name: Acidithiobacillus ferrooxidans
+  taxid: 920
+  note: A bacterium of acid mine water that lives on iron and sulfur.

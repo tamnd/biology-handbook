@@ -1,0 +1,34 @@
+{
+  "cells_per_ml": 100000000,
+  "pipette_error_percent": 0,
+  "plates": 10000,
+  "seed": 20270107,
+  "simulated": true,
+  "tube_4": {
+    "expected_mean": 1000,
+    "least": 888,
+    "mean": 999.883,
+    "most": 1116,
+    "standard_deviation": 31.412418,
+    "variance": 986.739985,
+    "variance_over_mean": 0.986855
+  },
+  "tube_5": {
+    "expected_mean": 100,
+    "least": 65,
+    "mean": 99.9529,
+    "most": 137,
+    "standard_deviation": 10.038892,
+    "variance": 100.77936,
+    "variance_over_mean": 1.008268
+  },
+  "tube_6": {
+    "expected_mean": 10,
+    "least": 1,
+    "mean": 10.044,
+    "most": 24,
+    "standard_deviation": 3.197294,
+    "variance": 10.222686,
+    "variance_over_mean": 1.01779
+  }
+}

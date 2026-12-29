@@ -1,0 +1,12 @@
+key: hedlund2022
+type: article
+authors: [Brian P. Hedlund, Maria Chuvochina, Philip Hugenholtz, Konstantinos T. Konstantinidis, Alison E. Murray, Marike Palmer]
+title: 'SeqCode: a nomenclatural code for prokaryotes described from sequence data'
+journal: 'Nature Microbiology'
+volume: 7
+number: '10'
+year: 2022
+pages: '1702-1708'
+doi: 10.1038/s41564-022-01214-9
+open: true
+note: 'Read. The SeqCode, which takes a genome as the type of a name. The list of authors is longer.'

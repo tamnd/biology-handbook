@@ -1,0 +1,12 @@
+key: stoddard2015
+type: article
+authors: ['Steven F. Stoddard', 'Byron J. Smith', 'Robert Hein', 'Benjamin R. K. Roller', 'Thomas M. Schmidt']
+title: 'rrnDB: improved tools for interpreting rRNA gene abundance in bacteria and archaea and a new foundation for future development'
+journal: 'Nucleic Acids Research'
+volume: 43
+number: D1
+year: 2015
+pages: 'D593-D598'
+doi: 10.1093/nar/gku1201
+open: true
+note: 'The number of ribosomal RNA operons in each genome of bacteria and archaea.'

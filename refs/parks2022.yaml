@@ -1,0 +1,12 @@
+key: parks2022
+type: article
+authors: ['Donovan H Parks', 'Maria Chuvochina', 'Christian Rinke', 'Aaron J Mussig', 'Pierre-Alain Chaumeil', 'Philip Hugenholtz']
+title: 'GTDB: an ongoing census of bacterial and archaeal diversity through a phylogenetically consistent, rank normalized and complete genome-based taxonomy'
+journal: 'Nucleic Acids Research'
+volume: 50
+number: 'D1'
+year: 2022
+pages: 'D785-D794'
+doi: 10.1093/nar/gkab776
+open: true
+note: 'Abstract read: 254,090 bacterial genomes in 45,555 species clusters, 4,316 archaeal genomes in 2,339.'

@@ -1,0 +1,34 @@
+A flask with 100,000,000 living cells of E. coli K-12 in 1 mL, simulated.
+Each tube: 1 mL of the one before and clean water up to 10 mL. Each plate: 0.1 mL.
+10,000 plates from each tube, each with its own dilution series. Pipette error: 0 percent.
+
+   tube   mean count   variance   variance/mean   standard deviation   root of the mean
+  10^-4       999.88      986.7           0.987                31.41              31.62
+  10^-5        99.95      100.8           1.008                10.04              10.00
+  10^-6        10.04       10.2           1.018                 3.20               3.17
+
+The first five plates of the tube 10^-5, and the cells in 1 mL of the flask that each one gives:
+    99 colonies       99,000,000
+   106 colonies      106,000,000
+   123 colonies      123,000,000
+   113 colonies      113,000,000
+   102 colonies      102,000,000
+
+Plates of this tube with 80 to 120 colonies: 96.1 of 100.
+
+ colonies   plates, one # for every 50
+  65-69
+  70-74     #
+  75-79     ###
+  80-84     ########
+  85-89     ###################
+  90-94     ##############################
+  95-99     ######################################
+ 100-104    #####################################
+ 105-109    ###############################
+ 110-114    ###################
+ 115-119    ##########
+ 120-124    ####
+ 125-129    #
+ 130-134
+ 135-139

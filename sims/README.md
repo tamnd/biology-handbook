@@ -74,6 +74,9 @@ The first pull request of each one adds a row here.
 | [`G2/onebase`](G2/onebase/README.md) | G2, 9 | all changes of one base in the code and in a gene, and then random ones | silent, missense and nonsense changes are 134, 392 and 23, together 549; the random run agrees with the exact shares |
 | [`G2/mrna`](G2/mrna/README.md) | G2, 10 | the copies of one message, one at a time (`lib/ssa`) | the steady level is the synthesis over the decay constant, with a Poisson law; the half-life is ln 2 over the decay constant |
 | [`G2/lac`](G2/lac/README.md) | G2, 10 | rules for repressor, operator, CAP and inducer, with no chance | one broken repressor gene beside a healthy one changes nothing; a broken operator beside *lacZ* keeps it on whenever glucose is absent |
+| [`B1/growth`](B1/growth/README.md) | B1, 6 | cells that wait, double and use up one food, by the relation of Monod, with no chance | the slope of the natural logarithm is ln 2 divided by the doubling time; the exact solution; cells and food together stay the same |
+| [`B1/plates`](B1/plates/README.md) | B1, 7 | dilution and plating, where each cell goes with the pipette by chance | the variance of the counts is equal to the mean, so a mean of 100 has a standard deviation of 10; each count comes as often as Poisson says |
+| [`B1/heatkill`](B1/heatkill/README.md) | B1, 8 | cells that die by one hit, one after the other, with a time D that the user types | after n decimal reduction times the share 10^(-n) is alive; no cell has a memory; the share of flasks with a living cell |
 
 ## Shared packages
 
