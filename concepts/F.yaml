@@ -2182,7 +2182,7 @@
     vi: epitope
   forms:
     en: [epitopes]
-  home: F7/13-antibodies
+  home: F7/13-antibodies/01-a-hand-that-fits-one-shape
   prerequisites: []
 - id: monoclonal-antibody
   term:
@@ -2190,13 +2190,13 @@
     vi: kháng thể đơn dòng
   forms:
     en: [monoclonal antibodies]
-  home: F7/13-antibodies
+  home: F7/13-antibodies/01-a-hand-that-fits-one-shape
   prerequisites: [epitope]
 - id: western-blot
   term:
     en: western blot
     vi: thấm protein (western blot)
-  home: F7/13-antibodies
+  home: F7/13-antibodies/02-a-blot-from-gel-to-picture
   prerequisites: [gel-electrophoresis]
 - id: calibration-line
   term:
@@ -2581,7 +2581,7 @@
     vi: kháng thể thứ hai
   forms:
     en: [secondary antibodies]
-  home: F7/13-antibodies
+  home: F7/13-antibodies/02-a-blot-from-gel-to-picture
   prerequisites: []
 - id: elisa
   term:
@@ -2589,13 +2589,13 @@
     vi: ELISA
   forms:
     en: [ELISAs]
-  home: F7/13-antibodies
+  home: F7/13-antibodies/03-a-well-that-turns-yellow
   prerequisites: [absorbance]
 - id: immunostaining
   term:
     en: immunostaining
     vi: nhuộm miễn dịch
-  home: F7/13-antibodies
+  home: F7/13-antibodies/04-a-stain-in-a-tissue
   prerequisites: [fluorescence]
 - id: knockout-control
   term:
@@ -2603,7 +2603,7 @@
     vi: đối chứng bất hoạt gene
   forms:
     en: [knockout controls]
-  home: F7/13-antibodies
+  home: F7/13-antibodies/05-the-cell-without-the-protein
   prerequisites: [gene-knockout, western-blot]
 - id: mass-to-charge-ratio
   term:
@@ -2611,7 +2611,7 @@
     vi: tỉ số khối lượng trên điện tích
   forms:
     en: [mass-to-charge ratios]
-  home: F7/14-weighing
+  home: F7/14-weighing/03-mass-over-charge
   prerequisites: [mass-spectrometry]
 - id: tandem-mass-spectrum
   term:
@@ -2619,7 +2619,7 @@
     vi: phổ khối hai lần
   forms:
     en: [tandem mass spectra]
-  home: F7/14-weighing
+  home: F7/14-weighing/04-ladders-of-fragments
   prerequisites: [mass-to-charge-ratio]
 - id: target-decoy-search
   term:
@@ -2627,13 +2627,13 @@
     vi: tìm kiếm có mồi nhử
   forms:
     en: [target-decoy searches]
-  home: F7/14-weighing
+  home: F7/14-weighing/06-the-book-read-backwards
   prerequisites: [tandem-mass-spectrum]
 - id: flow-cytometry
   term:
     en: flow cytometry
     vi: đo tế bào theo dòng chảy
-  home: F7/15-one-cell-at-a-time
+  home: F7/15-one-cell-at-a-time/02-cells-in-single-file
   prerequisites: [fluorescence]
 - id: cytometry-gate
   term:
@@ -2641,13 +2641,13 @@
     vi: cổng trong phép đo dòng chảy
   forms:
     en: [gates in flow cytometry]
-  home: F7/15-one-cell-at-a-time
+  home: F7/15-one-cell-at-a-time/03-a-gate-is-a-decision
   prerequisites: [flow-cytometry]
 - id: spectral-spillover
   term:
     en: spillover of a dye
     vi: sự lẫn màu của một thuốc nhuộm
-  home: F7/15-one-cell-at-a-time
+  home: F7/15-one-cell-at-a-time/04-colours-that-spill-over
   prerequisites: [flow-cytometry]
 - id: methods-section
   term:
@@ -2655,7 +2655,7 @@
     vi: phần phương pháp
   forms:
     en: [methods sections]
-  home: F7/16-reading-a-methods-section
+  home: F7/16-reading-a-methods-section/01-reading-one-figure-backwards
   prerequisites: []
 - id: research-resource-identifier
   term:
@@ -2663,7 +2663,7 @@
     vi: mã định danh tài nguyên nghiên cứu
   forms:
     en: [research resource identifiers]
-  home: F7/16-reading-a-methods-section
+  home: F7/16-reading-a-methods-section/02-what-the-methods-leave-out
   prerequisites: [methods-section]
 
 # F8 Physical Chemistry for Biology

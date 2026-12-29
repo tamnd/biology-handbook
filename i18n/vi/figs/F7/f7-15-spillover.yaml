@@ -1,0 +1,7 @@
+# F7, Chapter 15, fig:f7-15-spillover. Two dyes, two windows, before and after the correction.
+"green window": "cửa sổ lục"
+"yellow window": "cửa sổ vàng"
+"as read": "như đã đọc"
+"corrected": "đã sửa"
+"\\rotatebox{90}{\\strut yellow}": "\\rotatebox{90}{\\strut vàng}"
+"nm": "nm"

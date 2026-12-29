@@ -1,0 +1,5 @@
+# F7, Chapter 15, fig:f7-15-lab-dots. Printed dots for three readers.
+"\\textbf{control: no gene for GFP}": "\\textbf{đối chứng: không có gene GFP}"
+"\\textbf{sample}": "\\textbf{mẫu}"
+"forward light": "ánh sáng trước"
+"\\rotatebox{90}{\\strut green light}": "\\rotatebox{90}{\\strut ánh sáng xanh}"

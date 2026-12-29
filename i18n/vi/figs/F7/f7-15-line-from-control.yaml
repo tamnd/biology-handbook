@@ -1,0 +1,8 @@
+# F7, Chapter 15, fig:f7-15-line-from-control. A line from the control and a line by eye.
+"control:\\\\no gene for GFP": "đối chứng:\\\\không có gene GFP"
+"sample:\\\\a weak GFP": "mẫu:\\\\một GFP yếu"
+"line\\\\by eye": "vạch theo\\\\mắt"
+"line from\\\\control": "vạch theo\\\\đối chứng"
+"green light of one cell (units)": "ánh sáng xanh của một tế bào (đơn vị)"
+"\\rotatebox{90}{\\strut number of cells}": "\\rotatebox{90}{\\strut số tế bào}"
+"cells above the line": "tế bào trên vạch"
