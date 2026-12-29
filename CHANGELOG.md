@@ -4,6 +4,16 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## v0.19.0 (2026-12-29)
+
+This is the milestone release for eight volumes at one time: E1 Evolution, A1 Animal Diversity, L5 Field Biology, F12 Everyday Biology, P1 Plant Biology, F5 Mathematical Models in Biology, L1 Ecology and E4 The History of Life. All 129 chapters are written, with their figures, in English and Vietnamese, and the handbook passes every check with no fault. The books of these volumes are published here for the first time.
+
+The volumes were written side by side, so they come in one release. It covers the milestones v0.11.0 to v0.14.0 and v0.16.0 to v0.19.0, and there are no separate releases with those numbers. The milestone v0.15.0, Volume M1 Proteins and Enzymes, comes in a later release.
+
+Eight statements of Volume E1 have a proof on paper and a proof in Lean, in biology-lean v0.11.0. The Lean proofs of the other seven volumes follow.
+
+No second reader has read these volumes yet. No person who teaches biology in Vietnamese has read the Vietnamese text, so it is a draft. The notes of each chapter say which papers were read only as abstracts.
+
 ### Added
 
 - Eight Lean boxes in Volume E1 Evolution, in English and Vietnamese. They stand after the proofs of the share of cultures with no mutant (Chapter 4), the odds that multiply in each generation (Chapter 5), the change of an allele share, the breeder's equation and the Price equation (Chapter 6), the steady mean share and the loss of variety under chance (Chapter 7) and the cost of sex (Chapter 10). Each box says what the Lean statement assumes and what it does not claim.
