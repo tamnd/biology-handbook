@@ -2993,13 +2993,13 @@
   term:
     en: genetic privacy
     vi: quyền riêng tư di truyền
-  home: F11/05-genes-and-privacy
+  home: F11/05-genes-and-privacy/01-a-surname-in-the-data
   prerequisites: [informed-consent]
 - id: three-rs
   term:
     en: three Rs
     vi: nguyên tắc 3R
-  home: F11/08-animals
+  home: F11/08-animals/01-three-questions-before-a-mouse
   prerequisites: []
 - id: access-and-benefit-sharing
   term:
@@ -3109,7 +3109,7 @@
   term:
     en: re-identification
     vi: tái định danh
-  home: F11/05-genes-and-privacy
+  home: F11/05-genes-and-privacy/01-a-surname-in-the-data
   prerequisites: [genetic-privacy]
 - id: random-match-probability
   term:
@@ -3117,49 +3117,49 @@
     vi: xác suất trùng ngẫu nhiên
   forms:
     en: [random match probabilities]
-  home: F11/05-genes-and-privacy
+  home: F11/05-genes-and-privacy/02-how-few-markers-name-a-person
   prerequisites: [re-identification]
 - id: genetic-discrimination
   term:
     en: genetic discrimination
     vi: phân biệt đối xử do di truyền
-  home: F11/05-genes-and-privacy
+  home: F11/05-genes-and-privacy/04-who-may-use-the-result-against-you
   prerequisites: [genetic-privacy]
 - id: somatic-editing
   term:
     en: somatic editing
-  home: F11/06-editing-people
+  home: F11/06-editing-people/01-one-patient-and-a-line-of-heirs
   prerequisites: []
 - id: germline-editing
   term:
     en: germline editing
   forms:
     en: [heritable editing]
-  home: F11/06-editing-people
+  home: F11/06-editing-people/01-one-patient-and-a-line-of-heirs
   prerequisites: [somatic-editing]
 - id: moral-status
   term:
     en: moral status
-  home: F11/07-the-start-and-the-end-of-life
+  home: F11/07-the-start-and-the-end-of-life/02-what-people-owe-an-embryo
   prerequisites: [bioethics]
 - id: brain-death
   term:
     en: brain death
     vi: chết não
-  home: F11/07-the-start-and-the-end-of-life
+  home: F11/07-the-start-and-the-end-of-life/03-when-the-brain-has-died
   prerequisites: []
 - id: opt-out-system
   term:
     en: opt-out system
   forms:
     en: [opt-out systems]
-  home: F11/07-the-start-and-the-end-of-life
+  home: F11/07-the-start-and-the-end-of-life/05-yes-unless-you-said-no
   prerequisites: [informed-consent]
 - id: animal-welfare
   term:
     en: animal welfare
     vi: phúc lợi động vật
-  home: F11/08-animals
+  home: F11/08-animals/02-what-an-animal-can-feel
   prerequisites: [three-rs]
 - id: harm-benefit-analysis
   term:
@@ -3167,7 +3167,7 @@
     vi: phân tích hại và lợi
   forms:
     en: [harm-benefit analyses]
-  home: F11/08-animals
+  home: F11/08-animals/03-how-a-committee-counts-pain
   prerequisites: [three-rs]
 - id: humane-endpoint
   term:
@@ -3175,7 +3175,7 @@
     vi: điểm dừng nhân đạo
   forms:
     en: [humane endpoints]
-  home: F11/08-animals
+  home: F11/08-animals/03-how-a-committee-counts-pain
   prerequisites: [three-rs]
 - id: genetically-modified-crop
   term:
