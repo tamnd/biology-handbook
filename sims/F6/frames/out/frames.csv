@@ -1,0 +1,7 @@
+# simulated: go run ./F6/frames -gc 50 -readings 10000 -letters 48502 -strands 100 -seed 20270101 -out F6/frames/out
+codons_at_least,first_strand,mean_of_strands,expected
+20,462,456.72,455.574
+50,132,106.04,107.708
+100,14,9.86,9.73619
+150,0,0.86,0.88009
+200,0,0.04,0.0795538

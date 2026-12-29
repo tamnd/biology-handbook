@@ -1,0 +1,12 @@
+key: foley2023
+type: article
+authors: ['J. W. Foley', 'S. X. Zhu', 'R. B. West']
+title: 'Cost-effective DNA methylation profiling by FML-seq'
+journal: Life Science Alliance
+volume: 6
+number: 12
+year: 2023
+pages: 'e202302326'
+doi: 10.26508/lsa.202302326
+open: true
+note: 'The study behind the run SRR22857920. The record was read, not the text.'

@@ -1,0 +1,10 @@
+key: gofmtpkg2026
+type: web
+authors: [The Go Authors]
+title: 'Package fmt'
+publisher: 'The Go Project'
+url: https://pkg.go.dev/fmt
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'Read: the verbs of Printf and what it prints for a verb of the wrong type.'

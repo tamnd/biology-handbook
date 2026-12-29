@@ -96,6 +96,8 @@ Q79PF4	KAIC_SYNE7	yes	kaiC	Synechococcus elongatus (strain ATCC 33912 / PCC 7942
 Q79PF5	KAIB_SYNE7	yes	kaiB	Synechococcus elongatus (strain ATCC 33912 / PCC 7942 / FACHB-805)	102
 Q79PF6	KAIA_SYNE7	yes	kaiA	Synechococcus elongatus (strain ATCC 33912 / PCC 7942 / FACHB-805)	284
 Q8HXW0	GGLO_PIG	yes	GULO	Sus scrofa	440
+Q8TCQ1	MARH1_HUMAN	yes	MARCHF1 | MARCH1 | RNF171	Homo sapiens	289
+Q8WYJ6	SEPT1_HUMAN	yes	SEPTIN1 | DIFF6 | PNUTL3 | SEPT1	Homo sapiens	372
 Q9NQW8	CNGB3_HUMAN	yes	CNGB3	Homo sapiens	809
 Q9S7Z8	PIN3_ARATH	yes	PIN3	Arabidopsis thaliana	640
 Q8WZ42	TITIN_HUMAN	yes	TTN	Homo sapiens	34350

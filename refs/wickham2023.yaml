@@ -1,0 +1,11 @@
+key: wickham2023
+type: book
+authors: ['Hadley Wickham', 'Mine Çetinkaya-Rundel', 'Garrett Grolemund']
+title: 'R for Data Science: Import, Tidy, Transform, Visualize, and Model Data'
+publisher: "O'Reilly Media"
+year: 2023
+edition: 2nd
+isbn: 9781492097402
+url: https://r4ds.hadley.nz/
+open: true
+note: 'The start page of the free edition was read. It is under CC BY-NC-ND 3.0, so the book does not copy its text or code.'

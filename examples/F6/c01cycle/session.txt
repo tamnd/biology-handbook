@@ -1,0 +1,10 @@
+#nomod
+#$ go mod init cycle
+
+// region run
+$ go run .
+The cell grows.
+It copies its DNA.
+The two copies move apart.
+One cell becomes two.
+// endregion

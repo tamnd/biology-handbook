@@ -1,0 +1,13 @@
+// region run
+$ go run .
+09:00  520000 cells per mL
+12:00  2100000 cells per mL
+noon over morning: 4.04
+// endregion
+#$ mkdir ../a && cp testdata/report.go ../a/main.go
+// region report
+$ go run ../a/main.go
+# command-line-arguments
+../a/main.go:14:14: report(21, 10) (no value) used as value
+../a/main.go:14:31: report(52, 1) (no value) used as value
+// endregion

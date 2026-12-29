@@ -1,0 +1,14 @@
+#nomod
+#$ go mod init soltwo
+
+// region run
+$ go run .
+     .--.
+    (    )
+     '--'
+   .------.
+  (        )
+ (    ()    )
+  (        )
+   '------'
+// endregion

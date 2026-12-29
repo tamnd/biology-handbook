@@ -1,0 +1,11 @@
+// region run
+$ go run .
+in the function: 200
+in main:         100
+// endregion
+#$ mkdir ../a && cp testdata/inside.go ../a/main.go
+// region inside
+$ go run ../a/main.go
+# command-line-arguments
+../a/main.go:13:14: undefined: after
+// endregion

@@ -1,0 +1,6 @@
+# Sessions of c03falsestart. The machine writes the output.
+
+// region run
+$ go run .
+1 of 6 letters are G or C
+// endregion

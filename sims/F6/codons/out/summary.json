@@ -1,0 +1,12 @@
+{
+  "amino_acids": 20,
+  "codons": 64,
+  "codons_for_amino_acids": 61,
+  "different_codons_used": 37,
+  "letters": 201,
+  "name": "gene cro of phage lambda, letters 38041 to 38241 of J02459.1",
+  "protein": "MEQRITLKDYAMRFGQTKTAKDLGVYQSAINKAIHAGRKIFLTINADGSVYAEEVKPFPSNKKTTA",
+  "reverse_complement_twice_is_the_start": true,
+  "simulated": true,
+  "stops": 3
+}

@@ -1,0 +1,7 @@
+# simulated: go run ./F6/grid -start glider -rows 8 -columns 8 -steps 4 -in-place=false -share 30 -seed 20270101 -out F6/grid/out
+step,living,living_with_the_fault,wrong_squares
+0,5,5,0
+1,5,3,2
+2,5,4,5
+3,5,4,5
+4,5,4,7

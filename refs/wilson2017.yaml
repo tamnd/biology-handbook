@@ -1,0 +1,12 @@
+key: wilson2017
+type: article
+authors: ['G. Wilson', 'J. Bryan', 'K. Cranston', 'J. Kitzes', 'L. Nederbragt', 'T. K. Teal']
+title: 'Good enough practices in scientific computing'
+journal: PLOS Computational Biology
+volume: 13
+number: 6
+year: 2017
+pages: 'e1005510'
+doi: 10.1371/journal.pcbi.1005510
+open: true
+note: 'The parts on keeping track of changes, on software and on licences were read.'

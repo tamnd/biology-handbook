@@ -1,0 +1,12 @@
+# F6, Chapter 1, fig:f6-01-two-texts. A text, a translator and the work, in a cell and in a program.
+"\\textbf{a text}": "\\textbf{văn bản}"
+"\\textbf{a translator}": "\\textbf{người dịch}"
+"\\textbf{the work}": "\\textbf{công việc}"
+"the cell": "tế bào"
+"the program": "chương trình"
+"DNA": "DNA"
+"ribosome": "ribosome"
+"a bud with its ring": "chồi với vòng septin"
+"source code": "mã nguồn"
+"compiler": "trình biên dịch"
+"\\texttt{Hello,~cell}": "\\texttt{Hello,~cell}"

@@ -1,0 +1,5 @@
+// region run
+$ go run .
+17
+15
+// endregion

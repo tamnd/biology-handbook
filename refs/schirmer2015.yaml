@@ -1,0 +1,12 @@
+key: schirmer2015
+type: article
+authors: ['M. Schirmer', 'U. Z. Ijaz', "R. D'Amore", 'N. Hall', 'W. T. Sloan', 'C. Quince']
+title: 'Insight into biases and sequencing errors for amplicon sequencing with the Illumina MiSeq platform'
+journal: Nucleic Acids Research
+volume: 43
+number: 6
+year: 2015
+pages: 'e37'
+doi: 10.1093/nar/gku1341
+open: true
+note: 'Errors of the MiSeq along the read and in the second read. The parts on phasing and on scores were read in the open copy at PubMed Central.'

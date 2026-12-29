@@ -1,0 +1,12 @@
+key: hamady2008
+type: article
+authors: ['Micah Hamady', 'Jeffrey J. Walker', 'J. Kirk Harris', 'Nicholas J. Gold', 'Rob Knight']
+title: 'Error-correcting barcoded primers for pyrosequencing hundreds of samples in multiplex'
+journal: 'Nature Methods'
+volume: 5
+number: '3'
+year: 2008
+pages: '235-237'
+doi: 10.1038/nmeth.1184
+open: true
+note: 'Read (PMC3439997). Tags of eight letters, distance at least 3, for 286 environmental samples.'

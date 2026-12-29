@@ -1,0 +1,11 @@
+title: Tên và số
+source: content/F6-programming-for-biologists/02-names-and-numbers/chapter.yaml
+source_hash: "43c3f07d"
+translator: agent:f6-ch02
+reviewed_by: ""
+budget: 22
+concepts: [program-variable, data-type, floating-point-number]
+figures: [f6-02-opening-plate, f6-02-chapter-map, f6-02-boxes, f6-02-two-divisions, f6-02-letters, f6-02-sugar, f6-02-tenth, f6-02-byte-ring, f6-02-doubling, f6-02-summary]
+sims: []
+data: []
+sources: [gorman2014, gospec2026, gomath2026, goldberg1991, pikeconstants2014, mcomib1999, cromey2010, bankheadpoint2022, donachie2023, bionumbersecolimass, motani2024, schartl2024, samspec2025, gofmtpkg2026]

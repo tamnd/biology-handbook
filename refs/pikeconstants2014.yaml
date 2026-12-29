@@ -1,0 +1,10 @@
+key: pikeconstants2014
+type: web
+authors: [Rob Pike]
+title: 'Constants'
+publisher: 'The Go Blog'
+url: https://go.dev/blog/constants
+year: 2014
+accessed: 2026-12-29
+open: true
+note: 'The numbers of a Go program that stand in the text are exact until a variable takes them. The page was read.'

@@ -1,0 +1,11 @@
+title: Rẽ nhánh và vòng lặp
+source: content/F6-programming-for-biologists/03-choices-and-loops/chapter.yaml
+source_hash: "3842a11c"
+translator: agent:f6-ch03
+reviewed_by: ""
+budget: 22
+concepts: [conditional-statement, program-loop]
+figures: [f6-03-opening-plate, f6-03-chapter-map, f6-03-two-ways, f6-03-drawer-loop, f6-03-walk-along-dna, f6-03-sum-boxes, f6-03-water-curve, f6-03-one-step-too-many, f6-03-scales, f6-03-summary]
+sims: []
+data: []
+sources: [mendel1866, sanger1982, waterworth2019, nurk2022, gospec2026, lovelace1843, donovan2015]

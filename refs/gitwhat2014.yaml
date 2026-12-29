@@ -1,0 +1,10 @@
+key: gitwhat2014
+type: web
+authors: ['S. Chacon and B. Straub']
+title: 'Pro Git, Section 1.3, What is Git?'
+publisher: 'git-scm.com'
+url: https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
+year: 2014
+accessed: 2026-12-29
+open: true
+note: 'The page was read: a commit is a picture of all files, a file without a change is not stored again, and names are hashes of 40 signs.'

@@ -1,0 +1,6 @@
+# Sessions of c03classes. The machine writes the output.
+
+// region run
+$ go run .
+large
+// endregion

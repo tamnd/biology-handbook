@@ -61,6 +61,11 @@ The first pull request of each one adds a row here.
 | [`M1/bind`](M1/bind/README.md) | M1, 8 | the exact quadratic equation of binding, with no chance | with little protein the curve is a hyperbola with its half point at Kd; one root between zero and the smaller total |
 | [`M1/mwc`](M1/mwc/README.md) | M1, 9 | the two-state model of Monod, Wyman and Changeux, with no chance | a hyperbola when the tense state is absent; the Hill slope is never above the number of sites |
 | [`M1/mm`](M1/mm/README.md) | M1, 11 | enzyme, substrate, complex and product in time (`lib/ode`), with no chance | total enzyme, and substrate with complex and product, stay the same to 1e-11; the exact course of the law with little enzyme |
+| [`F6/codons`](F6/codons/README.md) | F6, 8 | reads a gene of phage lambda in groups of three letters, both strands and all shifts (`lib/seq`) | 64 codons are 61 for amino acids and 3 stops; the protein is the known one; the reverse complement taken twice gives the strand back |
+| [`F6/frames`](F6/frames/README.md) | F6, 8 | open frames in random DNA (`lib/seq`) | 64/3 = 21.3 codons up to and with the first stop; the number of open frames follows an exact formula, checked against all rows of three codons |
+| [`F6/bootstrap`](F6/bootstrap/README.md) | F6, 11 | resamples of a sample of ten penguins, drawn with putting back | the variance of the mean is exactly s²/n over all n^n resamples of small samples, in whole numbers |
+| [`F6/drift`](F6/drift/README.md) | F6, 12 | one agent for each copy of a gene, and each copy knows its founder | the mean share stays; the variant is fixed with a chance equal to its share at the start; each founder wins equally often |
+| [`F6/grid`](F6/grid/README.md) | F6, 12 | the Game of Life, with a flag for the fault of a grid that is changed in place | a glider has its shape again after 4 steps, moved by one square in each direction; no direction is better than another, and the fault breaks this |
 
 ## Shared packages
 
@@ -74,6 +79,7 @@ A model that several volumes use is a package in `sims/lib/`, with its own tests
 | `lib/wf` | the Wright-Fisher model: drift and selection of one allele | the chance of fixation, the loss of variety |
 | `lib/grid` | diffusion and reaction on a grid, with a stable step | an exact solution on a line and on a square, the total, 2nDt |
 | `lib/kinetics` | rates of reactions and of enzymes: logistic growth, Hill, Michaelis and Menten, making and loss, births and deaths for `lib/ssa` | the logistic curve solves its equation; the doses for 90 and 10 percent have the ratio 81^(1/n); the exact mean and variance of births and deaths |
+| `lib/seq` | DNA as text: codons and their meaning, the reverse complement, open frames, FASTA files, random strands | 61 codons and 3 stops, the reverse complement taken twice, the open frames of phage lambda |
 
 The other packages of the plan are:
 
@@ -83,7 +89,7 @@ The other packages of the plan are:
 | `lib/pop` | growth of populations, and predators with prey | L2 |
 | `lib/epi` | the spread of an infection | H4, H9 |
 | `lib/neuro` | the membrane of a nerve cell and its spikes | N1, N7 |
-| `lib/seq` | alignment of sequences and trees | F6, G5, E3 |
+| `lib/seq`, more of it | alignment of sequences and trees | G5, E3 |
 | `lib/agents` | many agents with simple rules, on a grid or in space | D6, N20 |
 | `lib/net` | networks of genes and of reactions | T1 |
 

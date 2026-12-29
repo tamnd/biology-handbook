@@ -1,0 +1,11 @@
+key: vonneumann1951random
+type: chapter
+authors: ['John von Neumann']
+title: 'Various techniques used in connection with random digits'
+booktitle: 'Monte Carlo Method (edited by A. S. Householder, G. E. Forsythe and H. H. Germond), National Bureau of Standards Applied Mathematics Series 12'
+publisher: US Government Printing Office
+address: Washington, DC
+year: 1951
+pages: '36-38'
+open: false
+note: 'The sentence about the state of sin was read as quoted by Seri, Secchi and Martinoli in their history of simulation in the social sciences.'

@@ -1,0 +1,10 @@
+key: samspec2025
+type: web
+authors: [The SAM/BAM Format Specification Working Group]
+title: 'Sequence Alignment/Map Format Specification'
+publisher: 'samtools'
+url: https://samtools.github.io/hts-specs/SAMv1.pdf
+year: 2025
+accessed: 2026-12-29
+open: true
+note: 'The version of 12 August 2025. A place on a reference sequence runs from 0 to 2^31 - 1, and the binary form keeps it as int32.'

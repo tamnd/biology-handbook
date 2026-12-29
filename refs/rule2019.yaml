@@ -1,0 +1,12 @@
+key: rule2019
+type: article
+authors: ['Adam Rule', 'Amanda Birmingham', 'Cristal Zuniga', 'Ilkay Altintas', 'Shih-Cheng Huang', 'Rob Knight', 'Niema Moshiri', 'Mai H. Nguyen', 'Sara Brin Rosenthal', 'Fernando Pérez', 'Peter W. Rose']
+title: 'Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks'
+journal: 'PLOS Computational Biology'
+volume: 15
+number: 7
+year: 2019
+pages: 'e1007007'
+doi: 10.1371/journal.pcbi.1007007
+open: true
+note: 'Rule 7 asks for a restart and a new run of all cells as a habit and as a last test.'

@@ -1,0 +1,6 @@
+# Sessions of c03solsmallest. The machine writes the output.
+
+// region run
+$ go run .
+the lightest bean has 200 mg
+// endregion

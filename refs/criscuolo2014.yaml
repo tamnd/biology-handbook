@@ -1,0 +1,11 @@
+key: criscuolo2014
+type: article
+authors: ['A. Criscuolo', 'S. Brisse']
+title: 'AlienTrimmer removes adapter oligonucleotides with high sensitivity in short-insert paired-end reads. Commentary on Turner (2014) Assessment of insert sizes and adapter content in FASTQ data from NexteraXT libraries'
+journal: Frontiers in Genetics
+volume: 5
+year: 2014
+pages: '130'
+doi: 10.3389/fgene.2014.00130
+open: true
+note: 'What a read holds after the end of a short piece: the adapter, a run of A, and poor letters. The open copy at PubMed Central was read.'

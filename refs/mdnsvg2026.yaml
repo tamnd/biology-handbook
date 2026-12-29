@@ -1,0 +1,10 @@
+key: mdnsvg2026
+type: web
+authors: ['MDN contributors']
+title: 'SVG from scratch: Positions'
+publisher: MDN Web Docs
+year: 2026
+url: https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorials/SVG_from_scratch/Positions
+accessed: 2026-12-29
+open: true
+note: 'The origin of an SVG picture is its top left corner, and y grows from top to bottom. What viewBox does.'

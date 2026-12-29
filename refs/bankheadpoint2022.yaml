@@ -1,0 +1,10 @@
+key: bankheadpoint2022
+type: web
+authors: [Pete Bankhead]
+title: 'Point operations'
+publisher: 'Introduction to Bioimage Analysis'
+url: https://bioimagebook.github.io/chapters/2-processing/2-point_operations/point_operations.html
+year: 2022
+accessed: 2026-12-29
+open: true
+note: 'A sum of pixels that is out of range is likely to be clipped, as 200 + 100 to 255, and an image is best turned into floating point first. The page was read. The copyright of the book runs from 2022.'

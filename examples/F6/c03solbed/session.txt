@@ -1,0 +1,6 @@
+# Sessions of c03solbed. The machine writes the output.
+
+// region run
+$ go run .
+9 beans
+// endregion

@@ -1,0 +1,10 @@
+key: govet2026
+type: web
+authors: ['The Go Authors']
+title: 'Command vet'
+publisher: 'pkg.go.dev'
+url: https://pkg.go.dev/cmd/vet
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'What go vet reports, and that it works by heuristics.'

@@ -1,0 +1,12 @@
+key: knuth1984
+type: article
+authors: ['Donald E. Knuth']
+title: 'Literate Programming'
+journal: 'The Computer Journal'
+volume: 27
+number: 2
+year: 1984
+pages: '97-111'
+doi: 10.1093/comjnl/27.2.97
+open: false
+note: 'The idea of a program written as a text for people. The record was read.'

@@ -1,0 +1,9 @@
+#nomod
+#$ go mod init solrod
+
+// region run
+$ go run .
+     .--------------.
+~~~~(  o  o OOO o  o )
+     '--------------'
+// endregion

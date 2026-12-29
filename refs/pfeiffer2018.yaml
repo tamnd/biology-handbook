@@ -1,0 +1,12 @@
+key: pfeiffer2018
+type: article
+authors: ['F. Pfeiffer', 'C. Gröber', 'M. Blank', 'K. Händler', 'M. Beyer', 'J. L. Schultze', 'G. Mayer']
+title: 'Systematic evaluation of error rates and causes in short samples in next-generation sequencing'
+journal: Scientific Reports
+volume: 8
+number: 1
+year: 2018
+pages: '10950'
+doi: 10.1038/s41598-018-29325-6
+open: true
+note: '0.24 ± 0.06 wrong letters in 100 after shortened sequences were removed. The parts on phasing were read in the open copy at PubMed Central.'

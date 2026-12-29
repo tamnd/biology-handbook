@@ -1,0 +1,14 @@
+# Sessions of c03soltray. The machine writes the output.
+
+// region run
+$ go run .
+..##.##..#..
+#..##.##..#.
+.#..##.##.##
+..#..##.##.#
+#..#..##.##.
+##..#..#..##
+.##..#..#..#
+#.##..#..#..
+46 heavy beans in the tray
+// endregion

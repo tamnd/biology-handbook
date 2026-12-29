@@ -1,0 +1,4 @@
+// region run
+$ go run .
+after 4 weeks: 20
+// endregion

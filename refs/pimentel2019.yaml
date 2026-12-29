@@ -1,0 +1,10 @@
+key: pimentel2019
+type: article
+authors: ['João Felipe Pimentel', 'Leonardo Murta', 'Vanessa Braganholo', 'Juliana Freire']
+title: 'A Large-Scale Study About Quality and Reproducibility of Jupyter Notebooks'
+journal: 'Proceedings of the 16th International Conference on Mining Software Repositories'
+year: 2019
+pages: '507-517'
+doi: 10.1109/MSR.2019.00077
+open: false
+note: 'Read as the copy of the authors: 863,878 notebooks run, 24.11 percent without an error, 4.03 percent with the same results; 36.36 percent of the notebooks with a clear order have cells out of order.'

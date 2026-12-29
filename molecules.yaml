@@ -1353,6 +1353,18 @@
   uniprot: P02545
   hgnc: HGNC:6636
   hint: a protein of the intermediate filaments that line the inside of the nuclear envelope
+- id: marchf1
+  kind: protein
+  name:
+    en: membrane-associated ring-CH-type finger 1
+    vi: MARCHF1
+  gene: MARCHF1
+  organism: homo-sapiens
+  length: 289
+  uniprot: Q8TCQ1
+  hgnc: HGNC:26077
+  hint: an enzyme in membranes that marks other proteins for removal
+  note: The gene symbol was MARCH1 until 2020. Spreadsheets read it as a date.
 - id: myoglobin
   kind: protein
   name:
@@ -1559,6 +1571,18 @@
   length: 477
   uniprot: P0C510
   hint: the large part of the enzyme that fixes carbon dioxide in photosynthesis
+- id: septin-1
+  kind: protein
+  name:
+    en: septin-1
+    vi: septin-1
+  gene: SEPTIN1
+  organism: homo-sapiens
+  length: 372
+  uniprot: Q8WYJ6
+  hgnc: HGNC:2879
+  hint: a protein of the septin family, which builds filaments and rings in cells
+  note: The gene symbol was SEPT1 until 2020. Spreadsheets read it as a date.
 - id: sodium-pump
   kind: protein
   name:

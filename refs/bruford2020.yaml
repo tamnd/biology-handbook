@@ -1,0 +1,12 @@
+key: bruford2020
+type: article
+authors: ['E. A. Bruford', 'B. Braschi', 'P. Denny', 'T. E. M. Jones', 'R. L. Seal', 'S. Tweedie']
+title: 'Guidelines for human gene nomenclature'
+journal: 'Nature Genetics'
+volume: 52
+number: 8
+year: 2020
+pages: '754-758'
+doi: 10.1038/s41588-020-0669-3
+open: false
+note: 'Read at PMC7494048: SEPT1 is now SEPTIN1, MARCH1 is now MARCHF1, because spreadsheets turned the symbols into dates.'

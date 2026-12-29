@@ -1,0 +1,12 @@
+key: machado2009
+type: article
+authors: ['Gustavo M. Machado', 'Manuel M. Oliveira', 'Leandro A. F. Fernandes']
+title: 'A Physiologically-based Model for Simulation of Color Vision Deficiency'
+journal: 'IEEE Transactions on Visualization and Computer Graphics'
+volume: 15
+number: 6
+year: 2009
+pages: '1291-1298'
+doi: 10.1109/TVCG.2009.113
+open: false
+note: 'The model with which the figures of this handbook show colours as a reader with another colour vision sees them. The abstract was read.'

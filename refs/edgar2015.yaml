@@ -1,0 +1,12 @@
+key: edgar2015
+type: article
+authors: ['R. C. Edgar', 'H. Flyvbjerg']
+title: 'Error filtering, pair assembly and error correction for next-generation sequencing reads'
+journal: Bioinformatics
+volume: 31
+number: 21
+year: 2015
+pages: '3476-3482'
+doi: 10.1093/bioinformatics/btv401
+open: true
+note: 'The expected number of wrong letters is the sum of the chances. The part on this number was read at the publisher.'

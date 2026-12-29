@@ -1,0 +1,11 @@
+// region run
+$ go run .
+share that sprouted: 0.85
+// endregion
+
+#$ sed -E '/^\s*\/\/ (region|endregion)/d' testdata/mixed.go > main.go
+// region mixed
+$ go run .
+# share
+./main.go:8:11: invalid operation: float64(sprouted) / sown (mismatched types float64 and int)
+// endregion

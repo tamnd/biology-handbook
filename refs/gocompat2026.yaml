@@ -1,0 +1,10 @@
+key: gocompat2026
+type: web
+authors: ['The Go Authors']
+title: 'Go 1 and the Future of Go Programs'
+publisher: 'go.dev'
+url: https://go.dev/doc/go1compat
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'The page was read: programs written for Go 1 are intended to go on compiling and running unchanged.'

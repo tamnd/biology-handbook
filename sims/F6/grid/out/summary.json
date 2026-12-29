@@ -1,0 +1,15 @@
+{
+  "columns": 8,
+  "in_place": false,
+  "living_first": 5,
+  "living_last": 5,
+  "moved_down": 1,
+  "moved_right": 1,
+  "rows": 8,
+  "same_shape": true,
+  "seed": 20270101,
+  "share": 30,
+  "simulated": true,
+  "start": "glider",
+  "steps": 4
+}

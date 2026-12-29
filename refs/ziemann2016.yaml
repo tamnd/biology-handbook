@@ -1,0 +1,11 @@
+key: ziemann2016
+type: article
+authors: ['M. Ziemann', 'Y. Eren', 'A. El-Osta']
+title: 'Gene name errors are widespread in the scientific literature'
+journal: 'Genome Biology'
+volume: 17
+year: 2016
+pages: '177'
+doi: 10.1186/s13059-016-1044-7
+open: true
+note: 'The abstract was read: about one fifth of the papers with gene lists in supplementary spreadsheet files have wrong conversions.'

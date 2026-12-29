@@ -1,0 +1,18 @@
+# simulated: go run ./F6/drift -copies 16 -variants 4 -islands 10000 -seed 20270101 -out F6/drift/out
+founder,variant,islands,expected
+1,true,669,625
+2,true,599,625
+3,true,597,625
+4,true,621,625
+5,false,619,625
+6,false,608,625
+7,false,629,625
+8,false,628,625
+9,false,612,625
+10,false,644,625
+11,false,640,625
+12,false,628,625
+13,false,610,625
+14,false,601,625
+15,false,654,625
+16,false,641,625

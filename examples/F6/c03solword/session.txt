@@ -1,0 +1,6 @@
+# Sessions of c03solword. The machine writes the output.
+
+// region run
+$ go run .
+ATG begins at letter 31
+// endregion

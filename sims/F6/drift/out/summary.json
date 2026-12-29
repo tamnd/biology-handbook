@@ -1,0 +1,17 @@
+{
+  "copies": 16,
+  "expected_share": 0.25,
+  "fewest_and_most_wins_of_founders": [
+    597,
+    669
+  ],
+  "first_island_fixed": false,
+  "first_island_generations": 22,
+  "fixed": 2486,
+  "fixed_share": 0.2486,
+  "islands": 10000,
+  "mean_generations_to_one_founder": 29.4487,
+  "seed": 20270101,
+  "simulated": true,
+  "variants": 4
+}

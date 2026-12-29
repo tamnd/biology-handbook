@@ -1,0 +1,18 @@
+// region run
+$ go run .
+3800 g
+// endregion
+
+#$ sed -E '/^\s*\/\/ (region|endregion)/d' testdata/unused.go > main.go
+// region unused
+$ go run .
+# mass
+./main.go:8:2: declared and not used: flipperMillimetres
+// endregion
+
+#$ sed -E '/^\s*\/\/ (region|endregion)/d' testdata/again.go > main.go
+// region again
+$ go run .
+# mass
+./main.go:8:12: no new variables on left side of :=
+// endregion

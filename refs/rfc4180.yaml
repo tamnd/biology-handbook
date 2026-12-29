@@ -1,0 +1,10 @@
+key: rfc4180
+type: web
+authors: [Yakov Shafranovich]
+title: 'RFC 4180: Common Format and MIME Type for Comma-Separated Values (CSV) Files'
+publisher: 'Internet Engineering Task Force'
+url: https://www.rfc-editor.org/rfc/rfc4180.txt
+year: 2005
+accessed: 2026-12-29
+open: true
+note: 'Section 2 was read. The memo has the status Informational: it describes the format as most programs write it.'

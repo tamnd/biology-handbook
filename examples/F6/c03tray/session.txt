@@ -1,0 +1,6 @@
+# Sessions of c03tray. The machine writes the output.
+
+// region run
+$ go run .
+100 beans sown, 224 picked up
+// endregion

@@ -1,0 +1,9 @@
+// region program
+package main
+import "fmt"
+func main() {
+fmt.Println("Hello, cell")
+      fmt.Println( "Hello, bud" )
+}
+
+// endregion

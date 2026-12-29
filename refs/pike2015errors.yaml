@@ -1,0 +1,10 @@
+key: pike2015errors
+type: web
+authors: ['Rob Pike']
+title: 'Errors are values'
+publisher: 'The Go Blog'
+url: https://go.dev/blog/errors-are-values
+year: 2015
+accessed: 2026-12-29
+open: true
+note: 'The page was read.'

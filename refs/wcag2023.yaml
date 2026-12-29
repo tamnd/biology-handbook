@@ -1,0 +1,10 @@
+key: wcag2023
+type: web
+authors: ['World Wide Web Consortium']
+title: 'Web Content Accessibility Guidelines (WCAG): relative luminance, contrast ratio, non-text contrast'
+publisher: World Wide Web Consortium
+year: 2023
+url: https://github.com/w3c/wcag/tree/main/guidelines
+accessed: 2026-12-29
+open: true
+note: 'The source text of the guidelines: the formulas of luminance and contrast, and 3:1 for the parts of a graph that a reader needs.'

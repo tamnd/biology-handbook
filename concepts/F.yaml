@@ -1812,16 +1812,19 @@
 - id: unit-test
   term:
     en: unit test
+    vi: kiểm thử đơn vị
   home: F6/06-tests
   prerequisites: []
 - id: sequence-as-text
   term:
     en: sequence as text
+    vi: trình tự dưới dạng văn bản
   home: F6/08-sequences
   prerequisites: []
 - id: reading-frame
   term:
     en: reading frame
+    vi: khung đọc
   home: F6/08-sequences
   prerequisites: [sequence-as-text]
 - id: version-control
@@ -1829,6 +1832,320 @@
     en: version control
   home: F6/16-leaving-a-trail
   prerequisites: []
+- id: source-code
+  term:
+    en: source code
+    vi: mã nguồn
+  home: F6/01-hello-cell/05-from-source-to-machine
+  prerequisites: []
+- id: compiler
+  term:
+    en: compiler
+    vi: trình biên dịch
+  forms:
+    en: [compilers]
+  home: F6/01-hello-cell/05-from-source-to-machine
+  prerequisites: [source-code]
+- id: program-variable
+  term:
+    en: variable of a program
+  forms:
+    en: [variables of a program]
+  home: F6/02-names-and-numbers/01-a-mass-in-a-named-box
+  prerequisites: [source-code]
+- id: data-type
+  term:
+    en: data type
+  forms:
+    en: [data types]
+  home: F6/02-names-and-numbers/02-whole-numbers-and-measured-numbers
+  prerequisites: [program-variable]
+- id: floating-point-number
+  term:
+    en: floating-point number
+  forms:
+    en: [floating-point numbers]
+  home: F6/02-names-and-numbers/02-whole-numbers-and-measured-numbers
+  prerequisites: [data-type]
+- id: conditional-statement
+  term:
+    en: conditional statement
+  forms:
+    en: [conditional statements]
+  home: F6/03-choices-and-loops/01-one-seed-one-question
+  prerequisites: [program-variable]
+- id: program-loop
+  term:
+    en: loop of a program
+  forms:
+    en: [loops of a program]
+  home: F6/03-choices-and-loops/02-ten-thousand-seeds-in-a-loop
+  prerequisites: [program-variable]
+- id: program-function
+  term:
+    en: function of a program
+  forms:
+    en: [functions of a program]
+  home: F6/04-functions/01-say-it-once-in-a-function
+  prerequisites: [program-variable]
+- id: error-value
+  term:
+    en: error value
+  forms:
+    en: [error values]
+  home: F6/04-functions/04-when-a-function-cannot-answer
+  prerequisites: [program-function]
+- id: program-slice
+  term:
+    en: slice of values
+    vi: slice giá trị
+  forms:
+    en: [slices of values]
+  home: F6/05-many-things
+  prerequisites: [data-type]
+- id: program-map
+  term:
+    en: map of keys and values
+    vi: map khoá và giá trị
+  forms:
+    en: [maps of keys and values]
+  home: F6/05-many-things
+  prerequisites: [data-type]
+- id: program-struct
+  term:
+    en: struct
+    vi: struct
+  forms:
+    en: [structs]
+  home: F6/05-many-things
+  prerequisites: [data-type]
+- id: property-test
+  term:
+    en: property test
+    vi: kiểm thử theo tính chất
+  forms:
+    en: [property tests]
+  home: F6/06-tests
+  prerequisites: [unit-test]
+- id: hamming-distance
+  term:
+    en: Hamming distance
+    vi: khoảng cách Hamming
+  forms:
+    en: [Hamming distances]
+  home: F6/06-tests
+  prerequisites: []
+- id: debugging
+  term:
+    en: debugging
+    vi: gỡ lỗi
+  home: F6/06-tests
+  prerequisites: [unit-test]
+- id: tidy-table
+  term:
+    en: tidy table
+  forms:
+    en: [tidy tables]
+  home: F6/07-files-and-tables
+  prerequisites: []
+- id: missing-value
+  term:
+    en: missing value
+  forms:
+    en: [missing values]
+  home: F6/07-files-and-tables
+  prerequisites: []
+- id: bioinformatics
+  term:
+    en: bioinformatics
+    vi: tin sinh học
+  home: F6/08-sequences
+  prerequisites: []
+- id: fasta-format
+  term:
+    en: FASTA format
+    vi: định dạng FASTA
+  home: F6/08-sequences
+  prerequisites: [sequence-as-text]
+- id: reverse-complement
+  term:
+    en: reverse complement
+    vi: trình tự bổ sung đảo ngược
+  forms:
+    en: [reverse complements]
+  home: F6/08-sequences
+  prerequisites: [sequence-as-text]
+- id: open-reading-frame
+  term:
+    en: open reading frame
+    vi: khung đọc mở
+  forms:
+    en: [open reading frames]
+  home: F6/08-sequences
+  prerequisites: [reading-frame]
+- id: sequencing-read
+  term:
+    en: sequencing read
+  forms:
+    en: [sequencing reads]
+  home: F6/09-quality
+  prerequisites: [sequence-as-text]
+- id: fastq-format
+  term:
+    en: FASTQ format
+  home: F6/09-quality
+  prerequisites: [sequencing-read]
+- id: phred-score
+  term:
+    en: Phred score
+  forms:
+    en: [Phred scores]
+  home: F6/09-quality
+  prerequisites: [sequencing-read]
+- id: vector-graphic
+  term:
+    en: vector graphic
+  forms:
+    en: [vector graphics]
+  home: F6/10-pictures-of-data
+  prerequisites: []
+- id: colour-scale
+  term:
+    en: colour scale
+  forms:
+    en: [colour scales]
+  home: F6/10-pictures-of-data
+  prerequisites: []
+- id: pseudorandom-number
+  term:
+    en: pseudorandom number
+    vi: số giả ngẫu nhiên
+  forms:
+    en: [pseudorandom numbers]
+  home: F6/11-dice
+  prerequisites: []
+- id: random-seed
+  term:
+    en: random seed
+    vi: số mầm
+  forms:
+    en: [random seeds]
+  home: F6/11-dice
+  prerequisites: [pseudorandom-number]
+- id: bootstrap
+  term:
+    en: bootstrap
+    vi: bootstrap
+  home: F6/11-dice
+  prerequisites: [random-seed]
+- id: cellular-automaton
+  term:
+    en: cellular automaton
+    vi: automat tế bào
+  forms:
+    en: [cellular automata]
+  home: F6/12-a-small-world
+  prerequisites: []
+- id: agent-based-model
+  term:
+    en: agent-based model
+    vi: mô hình dựa trên tác tử
+  forms:
+    en: [agent-based models]
+  home: F6/12-a-small-world
+  prerequisites: [random-seed]
+- id: algorithm
+  term:
+    en: algorithm
+    vi: thuật toán
+  forms:
+    en: [algorithms]
+  home: F6/13-speed
+  prerequisites: [source-code]
+- id: order-of-growth
+  term:
+    en: order of growth
+    vi: bậc tăng trưởng
+  forms:
+    en: [orders of growth]
+  home: F6/13-speed
+  prerequisites: [algorithm]
+- id: binary-search
+  term:
+    en: binary search
+    vi: tìm kiếm nhị phân
+  forms:
+    en: [binary searches]
+  home: F6/13-speed
+  prerequisites: [algorithm]
+- id: parallel-program
+  term:
+    en: parallel program
+    vi: chương trình song song
+  forms:
+    en: [parallel programs]
+  home: F6/13-speed
+  prerequisites: [algorithm]
+- id: data-race
+  term:
+    en: data race
+    vi: tranh chấp dữ liệu
+  forms:
+    en: [data races]
+  home: F6/13-speed
+  prerequisites: [parallel-program]
+- id: computational-notebook
+  term:
+    en: computational notebook
+  forms:
+    en: [computational notebooks]
+  home: F6/14-reading-python
+  prerequisites: [source-code]
+- id: array-operation
+  term:
+    en: operation on a whole array
+  forms:
+    en: [operations on a whole array]
+  home: F6/14-reading-python
+  prerequisites: [program-loop]
+- id: data-frame
+  term:
+    en: data frame
+  forms:
+    en: [data frames]
+  home: F6/14-reading-python
+  prerequisites: [tidy-table]
+- id: model-formula
+  term:
+    en: model formula
+  forms:
+    en: [model formulas]
+  home: F6/15-reading-r
+  prerequisites: [data-frame]
+- id: grammar-of-graphics
+  term:
+    en: grammar of graphics
+  home: F6/15-reading-r
+  prerequisites: [data-frame]
+- id: commit
+  term:
+    en: commit
+  forms:
+    en: [commits]
+  home: F6/16-leaving-a-trail
+  prerequisites: [version-control]
+- id: program-dependency
+  term:
+    en: dependency of a program
+  forms:
+    en: [dependencies of a program]
+  home: F6/16-leaving-a-trail
+  prerequisites: [source-code]
+- id: continuous-integration
+  term:
+    en: continuous integration
+  home: F6/16-leaving-a-trail
+  prerequisites: [unit-test]
 
 # F7 Laboratory Methods
 - id: centrifugation

@@ -1,0 +1,12 @@
+key: grimm2020
+type: article
+authors: [Volker Grimm, Steven F. Railsback, Christian E. Vincenot, Uta Berger, Cara Gallagher, Donald L. DeAngelis, Bruce Edmonds, Jiaqi Ge, Jarl Giske, Jürgen Groeneveld, Alice S. A. Johnston, Alexander Milles, Jacob Nabe-Nielsen, J. Gareth Polhill, Viktoriia Radchuk, Marie-Sophie Rohwäder, Richard A. Stillman, Jan C. Thiele, Daniel Ayllón]
+title: 'The ODD Protocol for Describing Agent-Based and Other Simulation Models: A Second Update to Improve Clarity, Replication, and Structural Realism'
+journal: 'Journal of Artificial Societies and Social Simulation'
+volume: 23
+number: 2
+year: 2020
+pages: '7'
+doi: 10.18564/jasss.4259
+open: true
+note: 'The parts of a description: purpose and patterns, things and scales, the order of what happens, and the details that let another person write the model again.'

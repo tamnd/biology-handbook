@@ -1,0 +1,12 @@
+key: ewing1998
+type: article
+authors: ['B. Ewing', 'P. Green']
+title: 'Base-Calling of Automated Sequencer Traces Using Phred. II. Error Probabilities'
+journal: Genome Research
+volume: 8
+number: 3
+year: 1998
+pages: '186-194'
+doi: 10.1101/gr.8.3.186
+open: true
+note: 'The score of a base and its chance of error. The record was read, not the text.'

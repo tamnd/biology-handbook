@@ -1,0 +1,20 @@
+#nomod
+#$ go mod init solladder
+
+// region run
+$ go run .
+A--T
+ \/
+ /\
+G--C
+ \/
+ /\
+T--A
+// endregion
+
+#$ sed -E '/^\s*\/\/ (region|endregion)/d' testdata/slash.go.txt > main.go
+// region error
+$ go run .
+# solladder
+./main.go:7:17: unknown escape
+// endregion

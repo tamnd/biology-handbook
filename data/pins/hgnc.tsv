@@ -1,8 +1,8 @@
 # source: the HUGO Gene Nomenclature Committee, from rest.genenames.org
 # release: none; see the date
-# date: 2026-12-28
 # date: 2026-12-29
 # date: 2026-12-22
+# date: 2026-12-28
 id	symbol	name	uniprot
 HGNC:132	ACTB	actin beta	P60709
 HGNC:237	ADCY6	adenylate cyclase 6	O43306
@@ -23,6 +23,7 @@ HGNC:2153	CNGB3	cyclic nucleotide gated channel subunit beta 3	Q9NQW8
 HGNC:2197	COL1A1	collagen type I alpha 1 chain	P02452
 HGNC:2202	COL4A1	collagen type IV alpha 1 chain	P02462
 HGNC:2514	CTNNB1	catenin beta 1	P35222
+HGNC:2879	SEPTIN1	septin 1	Q8WYJ6
 HGNC:2961	DYNC1H1	dynein cytoplasmic 1 heavy chain 1	Q14204
 HGNC:3035	DSC1	desmocollin 1	Q08554
 HGNC:3048	DSG1	desmoglein 1	Q02413
@@ -66,3 +67,4 @@ HGNC:12403	TTN	titin	Q8WZ42
 HGNC:12692	VIM	vimentin	P08670
 HGNC:18809	TUBA1B	tubulin alpha 1b	P68363
 HGNC:20778	TUBB	tubulin beta class I	P07437
+HGNC:26077	MARCHF1	membrane associated ring-CH-type finger 1	Q8TCQ1

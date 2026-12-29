@@ -1,0 +1,10 @@
+key: numpydocs2026
+type: web
+authors: ['The NumPy Developers']
+title: 'NumPy documentation: NumPy, the absolute basics for beginners'
+publisher: 'numpy.org'
+url: https://numpy.org/doc/stable/user/absolute_beginners.html
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'Read together with the pages of std (ddof is 0 by default) and polyfit (highest power first) of the same documentation.'

@@ -1,0 +1,8 @@
+# F6, Chapter 4, fig:f6-04-copy-box. The function gets a copy, with and without return.
+"copy": "bản sao"
+"(a)~nothing comes back": "(a)~không có gì quay về"
+"(b)~the result comes back": "(b)~kết quả quay về"
+"\\texttt{main}": "\\texttt{main}"
+"\\texttt{divide}": "\\texttt{divide}"
+"\\texttt{cells}": "\\texttt{cells}"
+"\\texttt{return}": "\\texttt{return}"

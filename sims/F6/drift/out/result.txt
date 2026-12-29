@@ -1,0 +1,44 @@
+seed 20270101, 16 copies, 4 of them the variant
+
+one island: a letter for each founder, capital letters for the variant
+   0  A B C D e f g h i j k l m n o p
+   1  A D D e e f f g g h h h i j j l
+   2  D e e e f f g g g h h i i j j l
+   3  D D f f f g g g g g h i j j l l
+   4  D D f f f f f f g g j j l l l l
+   5  D f f f f f f g g j j j l l l l
+   6  f f f f f g j j j l l l l l l l
+   7  f f f f f f g j j j l l l l l l
+   8  f f f f f f f f j l l l l l l l
+   9  f f f f f f f j l l l l l l l l
+  10  f f f f f f f f j l l l l l l l
+  11  f f f f f f f j l l l l l l l l
+  12  f f f f f f f f j j l l l l l l
+  13  f f f f f f f f f j l l l l l l
+  14  f f f f f f f f f f f j j l l l
+  15  f f f f f f f f f f j l l l l l
+  16  f f f f f f f f f f j l l l l l
+  17  f f f f f f f f f f f f j l l l
+  18  f f f f f f f f f f f f f j j l
+  19  f f f f f f f f f f f f f j j j
+  20  f f f f f f f f f f f f f f j j
+  21  f f f f f f f f f f f f f f f j
+  22  f f f f f f f f f f f f f f f f
+
+10000 islands
+generation  mean share    lost   fixed
+         0      0.2500       0       0
+         1      0.2489     117       0
+         2      0.2494     586       0
+         5      0.2473    2322      25
+        10      0.2483    4251     265
+        20      0.2494    6005    1157
+        50      0.2483    7309    2283
+       100      0.2487    7505    2480
+       200      0.2486    7514    2486
+
+the variant is fixed on 2486 islands (expected 2500.0, the share of the start)
+mean time until one founder is left: 29.4 generations
+each founder is the last one on about as many islands (expected 625.0):
+ 669 599 597 621 619 608 629 628
+ 612 644 640 628 610 601 654 641

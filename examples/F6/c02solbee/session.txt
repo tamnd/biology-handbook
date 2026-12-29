@@ -1,0 +1,4 @@
+// region run
+$ go run .
+5.0 m/s
+// endregion

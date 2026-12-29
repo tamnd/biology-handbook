@@ -1,0 +1,10 @@
+key: gerrandslices2011
+type: web
+authors: [Andrew Gerrand]
+title: 'Go slices: usage and internals'
+publisher: 'The Go Blog'
+url: https://go.dev/blog/slices-intro
+year: 2011
+accessed: 2026-12-29
+open: true
+note: 'A slice points to an array; slicing does not copy the data; append grows into a new array when the old one is full.'

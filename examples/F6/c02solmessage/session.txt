@@ -1,0 +1,11 @@
+// region run
+$ go run .
+3950 g
+// endregion
+
+#$ sed -E '/^\s*\/\/ (region|endregion)/d' testdata/wrong.go > main.go
+// region wrong
+$ go run .
+# solmessage
+./main.go:7:14: cannot use "3950" (untyped string constant) as int value in assignment
+// endregion

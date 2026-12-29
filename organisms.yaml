@@ -1582,6 +1582,23 @@
     en: lignum vitae
   taxid: 374122
   note: One of the densest woods. A near relative, Guaiacum sanctum, shares the name.
+- id: grus-americana
+  name: Grus americana
+  common:
+    en: whooping crane
+    vi: sếu Mỹ
+  taxid: 9117
+  marks: [protected]
+- id: psittacula-krameri
+  name: Psittacula krameri
+  common:
+    en: rose-ringed parakeet
+  taxid: 9228
+- id: myiopsitta-monachus
+  name: Myiopsitta monachus
+  common:
+    en: monk parakeet
+  taxid: 176066
 - id: haematopota-pluvialis
   name: Haematopota pluvialis
   common:
@@ -1667,7 +1684,7 @@
     en: Chinese hibiscus
     vi: dâm bụt
   taxid: 183298
-  note: A common hedge plant of warm countries.
+  note: A garden shrub of warm countries, not known from the wild. Also written râm bụt.
 - id: hindeodus-parvus
   name: Hindeodus parvus
   note: A fossil conodont of the first Triassic beds. The copy of the NCBI Taxonomy at ENA has no number for it.
@@ -1910,6 +1927,13 @@
     en: twelve-scaled worm
     vi: giun vảy mười hai đôi
   taxid: 222003
+- id: lepidosiren-paradoxa
+  name: Lepidosiren paradoxa
+  common:
+    en: South American lungfish
+    vi: cá phổi Nam Mỹ
+  taxid: 7883
+  other_names: [Lepidosiren paradoxus]
 - id: lepomis-macrochirus
   name: Lepomis macrochirus
   common:
@@ -2249,211 +2273,6 @@
     en: orange jasmine
     vi: nguyệt quới
   taxid: 43711
-- id: manduca-sexta
-  name: Manduca sexta
-  common:
-    en: tobacco hornworm
-  taxid: 7130
-  note: A hawk moth of the Americas that laboratories keep. The English name is that of the caterpillar.
-- id: lymantria-dispar
-  name: Lymantria dispar
-  common:
-    en: spongy moth
-  taxid: 13123
-  note: Older books call it the gypsy moth.
-- id: vanessa-cardui
-  name: Vanessa cardui
-  common:
-    en: painted lady
-  taxid: 171605
-- id: episyrphus-balteatus
-  name: Episyrphus balteatus
-  common:
-    en: marmalade hoverfly
-  taxid: 286459
-- id: bombus-terrestris
-  name: Bombus terrestris
-  common:
-    en: buff-tailed bumblebee
-  taxid: 30195
-- id: anax-imperator
-  name: Anax imperator
-  common:
-    en: emperor dragonfly
-  taxid: 39274
-- id: lepisma-saccharinum
-  name: Lepisma saccharinum
-  common:
-    en: silverfish
-  taxid: 50586
-- id: cloeon-dipterum
-  name: Cloeon dipterum
-  taxid: 197152
-  note: A mayfly of ponds, kept in laboratories.
-
-- id: acer-platanoides
-  name: Acer platanoides
-  common:
-    en: Norway maple
-    vi: phong Na Uy
-  taxid: 4025
-  note: Its fruit is a pair of winged halves that turn as they fall.
-
-- id: acer-pseudoplatanus
-  name: Acer pseudoplatanus
-  common:
-    en: sycamore maple
-  taxid: 4026
-- id: apium-graveolens
-  name: Apium graveolens
-  common:
-    en: celery
-    vi: cần tây
-  taxid: 4045
-- id: cannabis-sativa
-  name: Cannabis sativa
-  common:
-    en: hemp
-    vi: cây gai dầu
-  taxid: 3483
-  note: Grown for the long fibres of its stem.
-- id: cocos-nucifera
-  name: Cocos nucifera
-  common:
-    en: coconut palm
-    vi: dừa
-  taxid: 13894
-  note: The fruit is a drupe with one seed and a thick husk of fibre.
-- id: acer-saccharum
-  name: Acer saccharum
-  common:
-    en: sugar maple
-    vi: phong đường
-  taxid: 4024
-- id: trifolium-pratense
-  name: Trifolium pratense
-  common:
-    en: red clover
-  taxid: 57577
-- id: noctua-pronuba
-  name: Noctua pronuba
-  common:
-    en: large yellow underwing
-  taxid: 214277
-- id: prunus-jamasakura
-  name: Prunus jamasakura
-  common:
-    en: Japanese mountain cherry
-  taxid: 97325
-- id: xanthoria-parietina
-  name: Xanthoria parietina
-  common:
-    en: common sunburst lichen
-  taxid: 107463
-- id: rhizocarpon-geographicum
-  name: Rhizocarpon geographicum
-  common:
-    en: yellow map lichen
-  taxid: 88642
-- id: evernia-prunastri
-  name: Evernia prunastri
-  common:
-    en: oakmoss lichen
-  taxid: 87257
-- id: flavoparmelia-caperata
-  name: Flavoparmelia caperata
-  common:
-    en: common greenshield lichen
-  taxid: 172615
-  note: The study of London in 1989 calls it Parmelia caperata.
-- id: polytrichum-formosum
-  name: Polytrichum formosum
-  common:
-    en: bank haircap moss
-  taxid: 41836
-- id: amanita-phalloides
-  name: Amanita phalloides
-  common:
-    en: death cap
-  taxid: 67723
-- id: gerris-lacustris
-  name: Gerris lacustris
-  common:
-    en: common pond skater
-  taxid: 108914
-- id: notonecta-glauca
-  name: Notonecta glauca
-  common:
-    en: common backswimmer
-  taxid: 260537
-- id: lymnaea-stagnalis
-  name: Lymnaea stagnalis
-  common:
-    en: great pond snail
-  taxid: 6523
-- id: asellus-aquaticus
-  name: Asellus aquaticus
-  common:
-    en: water slater
-  taxid: 92525
-- id: ephemera-vulgata
-  name: Ephemera vulgata
-  taxid: 364141
-  note: A mayfly whose larvae dig in mud.
-- id: triturus-cristatus
-  name: Triturus cristatus
-  common:
-    en: great crested newt
-  taxid: 8323
-- id: batrachochytrium-dendrobatidis
-  name: Batrachochytrium dendrobatidis
-  common:
-    en: amphibian chytrid fungus
-  taxid: 109871
-  marks: [pathogen]
-- id: hypogymnia-physodes
-  name: Hypogymnia physodes
-  common:
-    en: monk's-hood lichen
-  taxid: 87259
-
-- id: acanthostega-gunnari
-  name: Acanthostega gunnari
-  note: A fossil of the Late Devonian of East Greenland. The copy of the NCBI Taxonomy that was checked has no number for it.
-
-- id: acropora-millepora
-  name: Acropora millepora
-  taxid: 45264
-  note: A branching reef coral of the Indian and Pacific Oceans.
-- id: lemna-minor
-  name: Lemna minor
-  common:
-    en: common duckweed
-    vi: bèo tấm nhỏ
-  taxid: 4472
-  note: The floating plant of the crowding experiments in F5, Chapter 4.
-- id: spirodela-polyrhiza
-  name: Spirodela polyrhiza
-  common:
-    en: greater duckweed
-  taxid: 29656
-- id: grus-americana
-  name: Grus americana
-  common:
-    en: whooping crane
-    vi: sếu Mỹ
-  taxid: 9117
-  marks: [protected]
-- id: psittacula-krameri
-  name: Psittacula krameri
-  common:
-    en: rose-ringed parakeet
-  taxid: 9228
-- id: myiopsitta-monachus
-  name: Myiopsitta monachus
-  common:
-    en: monk parakeet
-  taxid: 176066
 - id: mus-musculus
   name: Mus musculus
   common:
@@ -2821,50 +2640,6 @@
     vi: lúa mạch
   taxid: 4513
   note: The half seeds of its grain showed the work of gibberellin.
-- id: secale-cereale
-  name: Secale cereale
-  common:
-    en: rye
-    vi: lúa mạch đen
-  taxid: 4550
-- id: raphanus-sativus
-  name: Raphanus sativus
-  common:
-    en: radish
-    vi: cải củ
-  taxid: 3726
-- id: boscia-albitrunca
-  name: Boscia albitrunca
-  common:
-    en: shepherd's tree
-  taxid: 992651
-  note: A tree of dry southern Africa with the greatest rooting depth in the list of Canadell and others (1996).
-- id: ipomoea-tricolor
-  name: Ipomoea tricolor
-  taxid: 89664
-  note: A morning glory whose petals turn from red to blue as they open.
-- id: brachypodium-distachyon
-  name: Brachypodium distachyon
-  common:
-    en: purple false brome
-  taxid: 15368
-  note: A small grass of laboratories.
-- id: tradescantia-virginiana
-  name: Tradescantia virginiana
-  taxid: 59016
-- id: hevea-brasiliensis
-  name: Hevea brasiliensis
-  common:
-    en: rubber tree
-  taxid: 3981
-- id: chamaecyparis-hodginsii
-  name: Chamaecyparis hodginsii
-  common:
-    en: Fujian cypress
-    vi: pơ mu
-  taxid: 89191
-  other_names: [Fokienia hodginsii]
-  note: The pơ mu of Viet Nam.
 - id: paedophryne-amauensis
   name: Paedophryne amauensis
   taxid: 1075810
@@ -3455,6 +3230,27 @@
     vi: voọc chà vá chân nâu
   taxid: 54133
   marks: [protected]
+- id: pygoscelis-adeliae
+  name: Pygoscelis adeliae
+  common:
+    en: Adélie penguin
+    vi: chim cánh cụt Adélie
+  taxid: 9238
+  note: The table of data/F6/penguins writes Adelie without the accent.
+- id: pygoscelis-antarcticus
+  name: Pygoscelis antarcticus
+  common:
+    en: chinstrap penguin
+    vi: chim cánh cụt quai mũ
+  taxid: 79643
+  other_names: [Pygoscelis antarctica]
+  note: The table of data/F6/penguins has the older ending, Pygoscelis antarctica.
+- id: pygoscelis-papua
+  name: Pygoscelis papua
+  common:
+    en: gentoo penguin
+    vi: chim cánh cụt Gentoo
+  taxid: 30457
 - id: pyrenestes-ostrinus
   name: Pyrenestes ostrinus
   common:
@@ -3684,6 +3480,50 @@
     vi: thanh long
   taxid: 176265
   other_names: [Hylocereus undatus]
+- id: secale-cereale
+  name: Secale cereale
+  common:
+    en: rye
+    vi: lúa mạch đen
+  taxid: 4550
+- id: raphanus-sativus
+  name: Raphanus sativus
+  common:
+    en: radish
+    vi: cải củ
+  taxid: 3726
+- id: boscia-albitrunca
+  name: Boscia albitrunca
+  common:
+    en: shepherd's tree
+  taxid: 992651
+  note: A tree of dry southern Africa with the greatest rooting depth in the list of Canadell and others (1996).
+- id: ipomoea-tricolor
+  name: Ipomoea tricolor
+  taxid: 89664
+  note: A morning glory whose petals turn from red to blue as they open.
+- id: brachypodium-distachyon
+  name: Brachypodium distachyon
+  common:
+    en: purple false brome
+  taxid: 15368
+  note: A small grass of laboratories.
+- id: tradescantia-virginiana
+  name: Tradescantia virginiana
+  taxid: 59016
+- id: hevea-brasiliensis
+  name: Hevea brasiliensis
+  common:
+    en: rubber tree
+  taxid: 3981
+- id: chamaecyparis-hodginsii
+  name: Chamaecyparis hodginsii
+  common:
+    en: Fujian cypress
+    vi: pơ mu
+  taxid: 89191
+  other_names: [Fokienia hodginsii]
+  note: The pơ mu of Viet Nam.
 - id: semibalanus-balanoides
   name: Semibalanus balanoides
   common:
@@ -3795,6 +3635,12 @@
     en: common eider
   taxid: 76058
   note: A sea duck.
+- id: spheniscus-demersus
+  name: Spheniscus demersus
+  common:
+    en: African penguin
+    vi: chim cánh cụt châu Phi
+  taxid: 92683
 - id: spheniscus-humboldti
   name: Spheniscus humboldti
   common:
@@ -3907,15 +3753,6 @@
     vi: lợn
   taxid: 9823
   note: heo in the south of Viet Nam
-- id: symsagittifera-roscoffensis
-  name: Symsagittifera roscoffensis
-  common:
-    en: mint-sauce worm
-  taxid: 84072
-- id: synechococcus-elongatus
-  name: Synechococcus elongatus
-  taxid: 32046
-  note: A cyanobacterium of fresh water. The proteins of its clock have records under the strain PCC 7942.
 - id: syngnathus-typhle
   name: Syngnathus typhle
   common:
@@ -3940,6 +3777,15 @@
   name: Megaphragma amalphitanum
   taxid: 1735703
   note: A wasp of about a quarter of a millimetre.
+- id: symsagittifera-roscoffensis
+  name: Symsagittifera roscoffensis
+  common:
+    en: mint-sauce worm
+  taxid: 84072
+- id: synechococcus-elongatus
+  name: Synechococcus elongatus
+  taxid: 32046
+  note: A cyanobacterium of fresh water. The proteins of its clock have records under the strain PCC 7942.
 - id: taenia-saginata
   name: Taenia saginata
   common:
@@ -4466,3 +4312,196 @@
   common:
     en: green shield bug
   taxid: 55431
+- id: manduca-sexta
+  name: Manduca sexta
+  common:
+    en: tobacco hornworm
+  taxid: 7130
+  note: A hawk moth of the Americas that laboratories keep. The English name is that of the caterpillar.
+- id: lymantria-dispar
+  name: Lymantria dispar
+  common:
+    en: spongy moth
+  taxid: 13123
+  note: Older books call it the gypsy moth.
+- id: vanessa-cardui
+  name: Vanessa cardui
+  common:
+    en: painted lady
+  taxid: 171605
+- id: episyrphus-balteatus
+  name: Episyrphus balteatus
+  common:
+    en: marmalade hoverfly
+  taxid: 286459
+- id: bombus-terrestris
+  name: Bombus terrestris
+  common:
+    en: buff-tailed bumblebee
+  taxid: 30195
+- id: anax-imperator
+  name: Anax imperator
+  common:
+    en: emperor dragonfly
+  taxid: 39274
+- id: lepisma-saccharinum
+  name: Lepisma saccharinum
+  common:
+    en: silverfish
+  taxid: 50586
+- id: cloeon-dipterum
+  name: Cloeon dipterum
+  taxid: 197152
+  note: A mayfly of ponds, kept in laboratories.
+
+- id: acer-platanoides
+  name: Acer platanoides
+  common:
+    en: Norway maple
+    vi: phong Na Uy
+  taxid: 4025
+  note: Its fruit is a pair of winged halves that turn as they fall.
+
+- id: acer-pseudoplatanus
+  name: Acer pseudoplatanus
+  common:
+    en: sycamore maple
+  taxid: 4026
+- id: apium-graveolens
+  name: Apium graveolens
+  common:
+    en: celery
+    vi: cần tây
+  taxid: 4045
+- id: cannabis-sativa
+  name: Cannabis sativa
+  common:
+    en: hemp
+    vi: cây gai dầu
+  taxid: 3483
+  note: Grown for the long fibres of its stem.
+- id: cocos-nucifera
+  name: Cocos nucifera
+  common:
+    en: coconut palm
+    vi: dừa
+  taxid: 13894
+  note: The fruit is a drupe with one seed and a thick husk of fibre.
+- id: acer-saccharum
+  name: Acer saccharum
+  common:
+    en: sugar maple
+    vi: phong đường
+  taxid: 4024
+- id: trifolium-pratense
+  name: Trifolium pratense
+  common:
+    en: red clover
+  taxid: 57577
+- id: noctua-pronuba
+  name: Noctua pronuba
+  common:
+    en: large yellow underwing
+  taxid: 214277
+- id: prunus-jamasakura
+  name: Prunus jamasakura
+  common:
+    en: Japanese mountain cherry
+  taxid: 97325
+- id: xanthoria-parietina
+  name: Xanthoria parietina
+  common:
+    en: common sunburst lichen
+  taxid: 107463
+- id: rhizocarpon-geographicum
+  name: Rhizocarpon geographicum
+  common:
+    en: yellow map lichen
+  taxid: 88642
+- id: evernia-prunastri
+  name: Evernia prunastri
+  common:
+    en: oakmoss lichen
+  taxid: 87257
+- id: flavoparmelia-caperata
+  name: Flavoparmelia caperata
+  common:
+    en: common greenshield lichen
+  taxid: 172615
+  note: The study of London in 1989 calls it Parmelia caperata.
+- id: polytrichum-formosum
+  name: Polytrichum formosum
+  common:
+    en: bank haircap moss
+  taxid: 41836
+- id: amanita-phalloides
+  name: Amanita phalloides
+  common:
+    en: death cap
+  taxid: 67723
+- id: gerris-lacustris
+  name: Gerris lacustris
+  common:
+    en: common pond skater
+  taxid: 108914
+- id: notonecta-glauca
+  name: Notonecta glauca
+  common:
+    en: common backswimmer
+  taxid: 260537
+- id: lymnaea-stagnalis
+  name: Lymnaea stagnalis
+  common:
+    en: great pond snail
+  taxid: 6523
+- id: asellus-aquaticus
+  name: Asellus aquaticus
+  common:
+    en: water slater
+  taxid: 92525
+- id: ephemera-vulgata
+  name: Ephemera vulgata
+  taxid: 364141
+  note: A mayfly whose larvae dig in mud.
+- id: triturus-cristatus
+  name: Triturus cristatus
+  common:
+    en: great crested newt
+  taxid: 8323
+- id: batrachochytrium-dendrobatidis
+  name: Batrachochytrium dendrobatidis
+  common:
+    en: amphibian chytrid fungus
+  taxid: 109871
+  marks: [pathogen]
+- id: hypogymnia-physodes
+  name: Hypogymnia physodes
+  common:
+    en: monk's-hood lichen
+  taxid: 87259
+
+- id: acanthostega-gunnari
+  name: Acanthostega gunnari
+  note: A fossil of the Late Devonian of East Greenland. The copy of the NCBI Taxonomy that was checked has no number for it.
+
+- id: acropora-millepora
+  name: Acropora millepora
+  taxid: 45264
+  note: A branching reef coral of the Indian and Pacific Oceans.
+- id: lemna-minor
+  name: Lemna minor
+  common:
+    en: common duckweed
+    vi: bèo tấm nhỏ
+  taxid: 4472
+  note: The floating plant of the crowding experiments in F5, Chapter 4.
+- id: spirodela-polyrhiza
+  name: Spirodela polyrhiza
+  common:
+    en: greater duckweed
+  taxid: 29656
+- id: timon-lepidus
+  name: Timon lepidus
+  common:
+    en: ocellated lizard
+  taxid: 399537

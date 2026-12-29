@@ -1,0 +1,6 @@
+# Sessions of c03rounds. The machine writes the output.
+
+// region run
+$ go run .
+15 rounds in all
+// endregion

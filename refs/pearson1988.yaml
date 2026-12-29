@@ -1,0 +1,12 @@
+key: pearson1988
+type: article
+authors: [W. R. Pearson, D. J. Lipman]
+title: 'Improved tools for biological sequence comparison'
+journal: Proceedings of the National Academy of Sciences
+volume: 85
+number: 8
+year: 1988
+pages: '2444-2448'
+doi: 10.1073/pnas.85.8.2444
+open: true
+note: 'Describes the programs FASTA, FASTP and LFASTA. The abstract was read, not the text.'

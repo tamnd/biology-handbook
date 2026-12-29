@@ -1,0 +1,10 @@
+key: godoccomment2026
+type: web
+authors: ['The Go Authors']
+title: 'Go doc comments'
+publisher: 'go.dev'
+url: https://go.dev/doc/comment
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'A doc comment stands immediately before what it explains; for a function it says what the function returns or does.'

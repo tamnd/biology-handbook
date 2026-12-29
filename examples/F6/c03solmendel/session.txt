@@ -1,0 +1,6 @@
+# Sessions of c03solmendel. The machine writes the output.
+
+// region run
+$ go run .
+5493 round, 1831 wrinkled
+// endregion

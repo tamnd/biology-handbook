@@ -1,0 +1,9 @@
+# Sessions of c03endless. The machine writes the output.
+
+// region run
+$ go build
+$ ./endless | head -3
+hour 100: 400.0 mg
+hour 200: 400.0 mg
+hour 300: 400.0 mg
+// endregion

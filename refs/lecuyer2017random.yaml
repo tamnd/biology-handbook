@@ -1,0 +1,12 @@
+key: lecuyer2017random
+type: chapter
+authors: ["Pierre L'Ecuyer"]
+title: 'History of uniform random number generation'
+booktitle: 'Proceedings of the 2017 Winter Simulation Conference'
+publisher: IEEE
+year: 2017
+pages: '202-230'
+doi: 10.1109/WSC.2017.8247790
+url: https://www.informs-sim.org/wsc17papers/includes/files/016.pdf
+open: true
+note: 'Tables of random digits from 1927, their faults, and the first rule for a computer, the middle square of von Neumann.'

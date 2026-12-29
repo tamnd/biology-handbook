@@ -1,0 +1,10 @@
+#nomod
+#$ go mod init genes
+
+// region run
+$ go run .
+SEPT1
+TP53
+MARCH1
+ACTB
+// endregion

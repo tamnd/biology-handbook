@@ -1,0 +1,10 @@
+key: gorandv2
+type: web
+authors: ['The Go Authors']
+title: 'Package rand (math/rand/v2)'
+publisher: pkg.go.dev
+year: 2026
+url: https://pkg.go.dev/math/rand/v2
+accessed: 2026-12-29
+open: true
+note: 'What NewPCG, IntN, Float64 and Shuffle do was read, for Go 1.27.5. A PCG has 128 bits of state.'

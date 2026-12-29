@@ -1,0 +1,11 @@
+# Sessions of c03toofar. The machine writes the output.
+
+// region run
+$ go run .
+panic: runtime error: index out of range [6] with length 6
+
+goroutine 1 [running]:
+main.main()
+	/home/reader/toofar/main.go:12 +0xf0
+exit status 2
+// endregion

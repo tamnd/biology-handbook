@@ -1,0 +1,10 @@
+key: ucschg38
+type: web
+authors: ['UCSC Genome Browser']
+title: 'Human genome files hg38 (bigZips)'
+publisher: 'hgdownload.soe.ucsc.edu'
+url: https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/
+year: 2026
+accessed: 2026-12-29
+open: true
+note: 'Repeats are shown in lower case and other sequence in upper case.'

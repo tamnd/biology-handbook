@@ -1,0 +1,12 @@
+key: abeysooriya2021
+type: article
+authors: ['M. Abeysooriya', 'M. Soria', 'M. S. Kasu', 'M. Ziemann']
+title: 'Gene name errors: Lessons not learned'
+journal: PLOS Computational Biology
+volume: 17
+number: 7
+year: 2021
+pages: 'e1008984'
+doi: 10.1371/journal.pcbi.1008984
+open: true
+note: 'The text was read on 2026-12-29. Articles on genomes of 2014 to 2020: 11,117 had a list of gene symbols in a supplementary xls or xlsx file, and 3,436 of them (30.9 percent) had at least one gene name error. The share counts articles, not names. The total number of articles is 166,139 in one place and 116,139 in the Discussion: do not print it.'

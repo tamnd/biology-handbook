@@ -1,0 +1,4 @@
+// region run
+$ go run .
+weigh 5.0 g of sugar
+// endregion
