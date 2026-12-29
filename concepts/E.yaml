@@ -888,23 +888,23 @@
     en: archosaur
   forms:
     en: [archosaurs]
-  home: E4/13-the-mesozoic-world
+  home: E4/13-the-mesozoic-world/01-an-ash-bed-and-the-first-dinosaurs
   prerequisites: [amniote]
 - id: signor-lipps-effect
   term:
     en: Signor-Lipps effect
-  home: E4/14-the-day-of-the-asteroid
+  home: E4/14-the-day-of-the-asteroid/06-why-the-last-finds-stop-too-early
   prerequisites: [fossil]
 - id: iridium-layer
   term:
     en: iridium layer
-  home: E4/14-the-day-of-the-asteroid
+  home: E4/14-the-day-of-the-asteroid/01-a-thin-clay-at-gubbio
   prerequisites: []
 - id: megafauna
   term:
     en: megafauna
     vi: động vật cỡ lớn
-  home: E4/15-the-world-after
+  home: E4/15-the-world-after/06-why-are-there-no-mammoths
   prerequisites: []
 - id: adaptive-radiation
   term:
@@ -912,7 +912,7 @@
     vi: toả nhánh thích nghi
   forms:
     en: [adaptive radiations]
-  home: E4/15-the-world-after
+  home: E4/15-the-world-after/01-mammals-in-the-empty-world
   prerequisites: []
 - id: living-fossil
   term:
@@ -920,19 +920,19 @@
     vi: hoá thạch sống
   forms:
     en: [living fossils]
-  home: E4/16-what-the-whole-record-says
+  home: E4/16-what-the-whole-record-says/05-the-fish-that-had-not-died-out
   prerequisites: [fossil]
 - id: sampling-standardisation
   term:
     en: sampling to equal size
     vi: lấy mẫu cùng cỡ
-  home: E4/16-what-the-whole-record-says
+  home: E4/16-what-the-whole-record-says/02-more-shells-more-kinds
   prerequisites: [fossil]
 - id: pull-of-the-recent
   term:
     en: pull of the Recent
     vi: sức kéo của hiện tại
-  home: E4/16-what-the-whole-record-says
+  home: E4/16-what-the-whole-record-says/03-the-curve-counted-twice
   prerequisites: [sampling-standardisation]
 
 # E5 Human Evolution
