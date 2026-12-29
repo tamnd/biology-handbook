@@ -1,0 +1,39 @@
+// region gc
+$ python3 bases.py
+0.6666666666666666
+// endregion
+
+// region empty
+$ python3 empty.py
+Traceback (most recent call last):
+  File "/home/reader/bases/empty.py", line 10, in <module>
+    print(gc_fraction(""))
+          ~~~~~~~~~~~^^^^
+  File "/home/reader/bases/empty.py", line 7, in gc_fraction
+    return count / len(sequence)
+           ~~~~~~^~~~~~~~~~~~~~~
+ZeroDivisionError: division by zero
+// endregion
+
+// region early
+$ python3 early.py
+0.0
+0.16666666666666666
+None
+// endregion
+
+// region small
+$ python3 small.py
+3.5 3 -4
+[1, 2, 1, 2, 1, 2] [1, 2, 3]
+[3750.0, 3800.0, 3250.0] 3 [3750.0, 3800.0]
+[3750.0, 3800.0, 3250.0, 0.0]
+151 None 0
+3.0
+KeyError: 'Gentoo'
+// endregion
+
+// region total
+$ python3 total.py
+3.0
+// endregion

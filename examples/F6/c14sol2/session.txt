@@ -1,0 +1,4 @@
+// region run
+$ python3 letters.py
+{'A': 1, 'T': 1, 'G': 2, 'C': 2}
+// endregion

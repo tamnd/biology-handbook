@@ -1,0 +1,7 @@
+title: Speed
+budget: 22
+concepts: [algorithm, order-of-growth, binary-search, parallel-program, data-race]
+figures: [f6-13-opening-plate, f6-13-chapter-map, f6-13-slide-strip, f6-13-pairs, f6-13-drawers, f6-13-halving, f6-13-growth, f6-13-time-parts, f6-13-lost-count, f6-13-summary]
+sims: []
+data: [lambda-genome, lambda-reads]
+sources: [altschul1990, altschul1997, amdahl1967, blattner1997, bloch2006, donovan2015, fernandez2024, gerrandmaps2013, goffeau1996, goodall2023, gorace2026, gosync2026, gotesting2026, irgsp2005, li2009, mechali2010, nurk2022]

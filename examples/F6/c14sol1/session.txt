@@ -1,0 +1,12 @@
+#data penguins/extract/penguins-raw.csv
+// region run
+$ python3 sexes.py
+                  count    mean
+Species   Sex
+Adelie    FEMALE     73  3368.8
+          MALE       73  4043.5
+Chinstrap FEMALE     34  3527.2
+          MALE       34  3939.0
+Gentoo    FEMALE     58  4679.7
+          MALE       61  5484.8
+// endregion

@@ -1,0 +1,7 @@
+title: Reading Python
+budget: 22
+concepts: [computational-notebook, array-operation, data-frame]
+figures: [f6-14-opening-plate, f6-14-chapter-map, f6-14-page-and-memory, f6-14-indent, f6-14-column, f6-14-table-steps, f6-14-stale-strip, f6-14-hundred-notebooks, f6-14-new-box, f6-14-summary]
+sims: []
+data: [penguins]
+sources: [geonamescountries2026, gorman2014, harris2020, horst2020, jupyterdocs2026, knuth1984, mckinney2010, nbconvertdocs2026, numpydocs2026, pandasdocs2026, parsons2016, perez2007, pimentel2019, pythonfaq2026, pythontutorial2026, rule2019, samuel2024, wilson2017]

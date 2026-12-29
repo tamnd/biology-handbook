@@ -1,0 +1,8 @@
+The table records.csv holds 1,263 records of Passer montanus in Viet Nam, 2023.
+They came through GBIF.org, occurrence search of 29 December 2026.
+Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Changes: seven columns kept, names of people and exact places left out.
+
+EOD, eBird Observation Dataset, https://doi.org/10.15468/aomfnb
+iNaturalist Research-grade Observations, https://doi.org/10.15468/ab3s5x
+Birda, Global Observation Dataset, https://doi.org/10.15468/6kud7x

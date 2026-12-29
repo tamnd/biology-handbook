@@ -1,0 +1,18 @@
+# The benchmark prints the kind of processor too: grep leaves it out.
+#data lambda-genome/extract/lambda.fasta
+#data lambda-reads/extract/lambda-reads.fastq
+
+// region run-timed
+$ go run . lambda.fasta lambda-reads.fastq
+read the files: 6.112605ms
+join the lines: 286.324117ms
+make the table: 52.183104ms
+look up the words: 29.420086ms
+835 of 1000 words found
+// endregion
+
+// region bench-timed
+$ go test -bench . | grep Benchmark
+BenchmarkJoinPlus-2      	      30	 213185015 ns/op
+BenchmarkJoinBuilder-2   	     700	   1814228 ns/op
+// endregion

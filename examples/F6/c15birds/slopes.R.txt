@@ -1,0 +1,18 @@
+source("birds.R")
+
+// region shifted
+shifted <- lm(mass ~ flipper + species, data = birds)
+round(coef(shifted), 1)
+// endregion
+// region three
+three <- lm(mass ~ flipper * species, data = birds)
+table <- cbind(estimate = coef(three), confint(three))
+round(table, 1)
+// endregion
+# Each species fitted by itself gives the same three slopes.
+own <- sapply(split(birds, birds$species),
+              function(b) coef(lm(mass ~ flipper, data = b))[2])
+b <- coef(three)
+stopifnot(all.equal(unname(own),
+                    unname(c(b[2], b[2] + b[5], b[2] + b[6]))))
+round(unname(own), 1)

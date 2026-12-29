@@ -1,0 +1,6 @@
+# F6, Chapter 13, fig:f6-13-lost-count. Two workers and one shared box.
+"\\textbf{1 both read}": "\\textbf{1 cùng đọc}"
+"\\textbf{2 both add 1}": "\\textbf{2 cùng cộng 1}"
+"\\textbf{3 both write}": "\\textbf{3 cùng ghi}"
+"two letters counted, and the box grew by 1": "đã đếm hai chữ cái mà ô chỉ tăng 1"
+"\\texttt{total}": "\\texttt{total}"

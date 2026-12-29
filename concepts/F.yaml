@@ -1830,7 +1830,7 @@
 - id: version-control
   term:
     en: version control
-  home: F6/16-leaving-a-trail
+  home: F6/16-leaving-a-trail/02-a-tree-of-versions
   prerequisites: []
 - id: source-code
   term:
@@ -2060,7 +2060,7 @@
     vi: thuật toán
   forms:
     en: [algorithms]
-  home: F6/13-speed
+  home: F6/13-speed/02-count-the-steps-of-a-program
   prerequisites: [source-code]
 - id: order-of-growth
   term:
@@ -2068,7 +2068,7 @@
     vi: bậc tăng trưởng
   forms:
     en: [orders of growth]
-  home: F6/13-speed
+  home: F6/13-speed/02-count-the-steps-of-a-program
   prerequisites: [algorithm]
 - id: binary-search
   term:
@@ -2076,7 +2076,7 @@
     vi: tìm kiếm nhị phân
   forms:
     en: [binary searches]
-  home: F6/13-speed
+  home: F6/13-speed/03-a-better-place-to-look
   prerequisites: [algorithm]
 - id: parallel-program
   term:
@@ -2084,7 +2084,7 @@
     vi: chương trình song song
   forms:
     en: [parallel programs]
-  home: F6/13-speed
+  home: F6/13-speed/05-many-hands-at-once
   prerequisites: [algorithm]
 - id: data-race
   term:
@@ -2092,59 +2092,59 @@
     vi: tranh chấp dữ liệu
   forms:
     en: [data races]
-  home: F6/13-speed
+  home: F6/13-speed/05-many-hands-at-once
   prerequisites: [parallel-program]
 - id: computational-notebook
   term:
     en: computational notebook
   forms:
     en: [computational notebooks]
-  home: F6/14-reading-python
+  home: F6/14-reading-python/01-a-notebook-from-a-stranger
   prerequisites: [source-code]
 - id: array-operation
   term:
     en: operation on a whole array
   forms:
     en: [operations on a whole array]
-  home: F6/14-reading-python
+  home: F6/14-reading-python/03-a-whole-column-at-once
   prerequisites: [program-loop]
 - id: data-frame
   term:
     en: data frame
   forms:
     en: [data frames]
-  home: F6/14-reading-python
+  home: F6/14-reading-python/04-the-penguin-table-in-pandas
   prerequisites: [tidy-table]
 - id: model-formula
   term:
     en: model formula
   forms:
     en: [model formulas]
-  home: F6/15-reading-r
+  home: F6/15-reading-r/03-what-the-tilde-means
   prerequisites: [data-frame]
 - id: grammar-of-graphics
   term:
     en: grammar of graphics
-  home: F6/15-reading-r
+  home: F6/15-reading-r/05-a-plot-built-in-layers
   prerequisites: [data-frame]
 - id: commit
   term:
     en: commit
   forms:
     en: [commits]
-  home: F6/16-leaving-a-trail
+  home: F6/16-leaving-a-trail/02-a-tree-of-versions
   prerequisites: [version-control]
 - id: program-dependency
   term:
     en: dependency of a program
   forms:
     en: [dependencies of a program]
-  home: F6/16-leaving-a-trail
+  home: F6/16-leaving-a-trail/04-fix-the-versions
   prerequisites: [source-code]
 - id: continuous-integration
   term:
     en: continuous integration
-  home: F6/16-leaving-a-trail
+  home: F6/16-leaving-a-trail/04-fix-the-versions
   prerequisites: [unit-test]
 
 # F7 Laboratory Methods

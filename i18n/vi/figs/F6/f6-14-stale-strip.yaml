@@ -1,0 +1,10 @@
+# F6, Chapter 14, fig:f6-14-stale-strip
+"\\textbf{cell 1}": "\\textbf{ô 1}"
+"\\textbf{cell 2}": "\\textbf{ô 2}"
+"\\textbf{cell 2 again}": "\\textbf{lại ô 2}"
+"\\textbf{cell 3}": "\\textbf{ô 3}"
+"in the memory after each run": "trong bộ nhớ sau mỗi lần chạy"
+"\\texttt{mass=...}": "\\texttt{mass=...}"
+"\\texttt{mass-150}": "\\texttt{mass-150}"
+"\\texttt{mean}": "\\texttt{mean}"
+"\\texttt{mass}": "\\texttt{mass}"

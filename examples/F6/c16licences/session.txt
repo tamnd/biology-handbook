@@ -1,0 +1,9 @@
+#data sparrow-records/extract/datasets.csv
+// region run
+$ go run . datasets.csv
+CC BY 4.0      1263
+CC BY-NC 4.0     81
+https://doi.org/10.15468/aomfnb, CC BY 4.0, 1241 records
+https://doi.org/10.15468/ab3s5x, CC BY 4.0, 13 records
+https://doi.org/10.15468/6kud7x, CC BY 4.0, 9 records
+// endregion

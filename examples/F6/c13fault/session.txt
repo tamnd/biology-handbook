@@ -1,0 +1,10 @@
+// region run
+$ go run .
+AC false
+CA true
+CC false
+GT true
+TA false
+TG true
+TT false
+// endregion

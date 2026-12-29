@@ -1,0 +1,11 @@
+title: Đọc R
+source: content/F6-programming-for-biologists/15-reading-r/chapter.yaml
+source_hash: "decaa813"
+translator: agent:f6-ch15
+reviewed_by: ""
+budget: 22
+concepts: [model-formula, grammar-of-graphics]
+figures: [f6-15-opening-plate, f6-15-chapter-map, f6-15-boxes, f6-15-pipe, f6-15-two-sides, f6-15-one-or-three, f6-15-reading-rows, f6-15-layers, f6-15-three-languages, f6-15-summary]
+sims: []
+data: [penguins]
+sources: [geomsmooth2026, ggplot2book, gorman2014, ihaka1996, lai2019, pandasmean2026, rfaq2026, rformula2026, rintro2026, rorange2026, rpipe2026, wickham2010, wickham2023, wilkinsonrogers1973]

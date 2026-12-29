@@ -1,0 +1,10 @@
+#data lambda-genome/extract/lambda.fasta
+#data lambda-reads/extract/lambda-reads.fastq
+
+// region run-timed
+$ go run . lambda.fasta lambda-reads.fastq
+835 of 1000 words found
+48478 words in the table, 1608 questions
+table made after 64.528ms
+all done after 65.061ms
+// endregion

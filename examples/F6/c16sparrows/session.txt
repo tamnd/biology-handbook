@@ -1,0 +1,172 @@
+# The project of the chapter, from the first commit to the copy of a stranger. The dates and the identity are invented,
+# so the numbers of the commits are the same in each run.
+#nomod
+#data sparrow-records/extract/records.csv
+#$ mkdir parts && mv figure.go trail.go known_test.go main.go main_test.go README.txt test.yml test.yml.txt testdata parts/ && mv parts ../parts
+#$ p() { sed '/^\/\/ region/d;/^\/\/ endregion/d;/^# region/d;/^# endregion/d' ../parts/$1 > $2; case $2 in *.go) gofmt -w $2;; esac; }
+#$ at() { export GIT_AUTHOR_DATE="2026-12-29T$1:00+07:00" GIT_COMMITTER_DATE="2026-12-29T$1:00+07:00"; }
+#$ p testdata/first.go.txt main.go && p testdata/first_test.go.txt main_test.go && go mod init sparrows
+// region first
+$ go run . records.csv
+Jan 161  Feb 139  Mar 217  Apr 121  May  71  Jun 134
+Jul  88  Aug  44  Sep  16  Oct  45  Nov  77  Dec 150
+1263 records
+// endregion
+#$ go test .
+// region identity
+$ git config --global user.name "Lan Example"
+$ git config --global user.email lan@example.org
+// endregion
+#$ at 09:10
+// region init
+$ git init
+Initialized empty Git repository in /home/reader/sparrows/.git/
+$ git add go.mod main.go main_test.go records.csv
+$ git commit -m "Count the records of 2023 by month"
+[main (root-commit) 5a208dc] Count the records of 2023 by month
+ 4 files changed, 1351 insertions(+)
+ create mode 100644 go.mod
+ create mode 100644 main.go
+ create mode 100644 main_test.go
+ create mode 100644 records.csv
+// endregion
+// region status
+$ git status --short
+// endregion
+// region show
+$ git log
+commit 5a208dc9043e089f7ae808a23c5fe82104b6e5e2
+Author: Lan Example <lan@example.org>
+Date:   Tue Dec 29 09:10:00 2026 +0700
+
+    Count the records of 2023 by month
+// endregion
+#$ p README.txt README.txt && at 09:40 && git add README.txt && git commit -m "Say where the records come from"
+#$ p testdata/skip.go.txt main.go
+#$ go test .
+// region diff
+$ git diff
+diff --git a/main.go b/main.go
+index 20e4f21..4df9f21 100644
+--- a/main.go
++++ b/main.go
+@@ -21,6 +21,9 @@ type record struct {
+ func countByMonth(records []record) map[string]int {
+ 	counts := map[string]int{}
+ 	for _, r := range records {
++		if r.count == "" {
++			continue // nobody wrote a number of birds
++		}
+ 		counts[r.date[5:7]]++
+ 	}
+ 	return counts
+// endregion
+#$ at 10:05
+// region mistake
+$ git commit -am "Leave out rows without a number of birds"
+[main eadb47c] Leave out rows without a number of birds
+ 1 file changed, 3 insertions(+)
+// endregion
+#$ p testdata/skipdraw.go.txt main.go && p figure.go figure.go && at 11:30
+#$ go run . records.csv && git add main.go figure.go months.svg && git commit -m "Draw the months"
+// region less
+$ go run . records.csv
+Jan 150  Feb 105  Mar 181  Apr  87  May  64  Jun 132
+Jul  67  Aug  34  Sep  11  Oct  43  Nov  67  Dec 142
+1083 records
+// endregion
+// region history
+$ git log --oneline
+f98b074 Draw the months
+eadb47c Leave out rows without a number of birds
+7dbf6de Say where the records come from
+5a208dc Count the records of 2023 by month
+// endregion
+#$ p known_test.go known_test.go
+// region fails
+$ go test .
+--- FAIL: TestRecordWithoutCount (0.00s)
+    known_test.go:11: May: got 1 records, want 2
+FAIL
+FAIL	sparrows	0.464s
+FAIL
+// endregion
+#$ at 14:20
+// region revert
+$ git revert --no-edit HEAD~1
+Auto-merging main.go
+[main b9d014f] Revert "Leave out rows without a number of birds"
+ Date: Tue Dec 29 14:20:00 2026 +0700
+ 1 file changed, 3 deletions(-)
+$ go test .
+ok  	sparrows	0.087s
+$ go run . records.csv | tail -1
+1263 records
+// endregion
+#$ at 14:30 && go run . records.csv && git add known_test.go months.svg && git commit -m "Test a row without a number of birds"
+#$ git switch -c birds && sed -i 's/counts\[r.date\[5:7\]\]++/n, _ := strconv.Atoi(r.count)\n\t\tcounts[r.date[5:7]] += n/;s/"os"/"os"\n\t"strconv"/' main.go && gofmt -l . && go vet . && at 15:10 && git commit -am "Try to count birds, not records" && git switch main
+#$ p main.go main.go && p trail.go trail.go && gofmt -l . && at 16:00 && go run . records.csv && go test . && git add main.go trail.go run.txt && git commit -m "Write a note about each run"
+// region tree
+$ git log --oneline --graph --all
+* d1a7377 Write a note about each run
+| * 687eafa Try to count birds, not records
+|/
+* f21a322 Test a row without a number of birds
+* b9d014f Revert "Leave out rows without a number of birds"
+* f98b074 Draw the months
+* eadb47c Leave out rows without a number of birds
+* 7dbf6de Say where the records come from
+* 5a208dc Count the records of 2023 by month
+// endregion
+// region note
+$ cat run.txt
+go1.27.5 linux/amd64
+records.csv
+d06f2827a672cf6afa9290f4d3b5e7a2ca4adeb280d6662ec200860d77c78baa
+// endregion
+// region seal
+$ sha256sum < records.csv
+d06f2827a672cf6afa9290f4d3b5e7a2ca4adeb280d6662ec200860d77c78baa  -
+$ sed 's/2023-03-17/2023-03-18/' records.csv | sha256sum
+f58cb6be0a33c898a7d9bdd2011b8d4d2e23a47feb67733951e3848f8c75c4a9  -
+// endregion
+// region gomod
+$ cat go.mod
+module sparrows
+
+go 1.27.5
+// endregion
+#$ mkdir -p .github/workflows && p test.yml .github/workflows/test.yml && cp ../parts/testdata/LICENSE.txt ../parts/testdata/CREDIT.txt . && at 17:00 && git add . && git commit -m "Add the licence, the credit and the workflow"
+#$ test -z "$(git status --short)"
+// region readme
+$ cat README.txt
+Question: in which months of 2023 did people in Viet Nam
+report tree sparrows (Passer montanus)?
+
+Run:     go run . records.csv
+Expect:  1263 records, the picture months.svg, the note run.txt
+Data:    records.csv, asked from GBIF on 29 December 2026
+Credit:  see CREDIT.txt (the data are CC BY 4.0)
+Code:    see LICENSE.txt
+// endregion
+#$ cd .. && ln -s c16sparrows sparrows
+// region stranger
+$ git clone sparrows stranger
+Cloning into 'stranger'...
+done.
+$ cd stranger
+$ go test .
+ok  	sparrows	0.394s
+$ go run . records.csv | tail -1
+1263 records
+$ git status --short
+// endregion
+#$ test -z "$(git status --short)"
+# For the problem about the revert of a revert
+#$ git config user.name "Minh Example" && git config user.email minh@example.org && at 18:00
+#$ git revert --no-edit $(git log --grep '^Revert' -1 --format=%h)
+#$ if go test . >/dev/null; then echo "the test must fail here"; exit 1; fi
+// region twice
+$ go run . records.csv | tail -1
+1083 records
+// endregion

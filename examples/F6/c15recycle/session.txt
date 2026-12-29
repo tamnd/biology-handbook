@@ -1,0 +1,4 @@
+// region run
+$ Rscript pots.R
+[1] 31 18 42 27 50 35
+// endregion

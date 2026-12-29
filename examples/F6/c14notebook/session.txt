@@ -1,0 +1,136 @@
+# make.py made the notebooks: it ran their cells in the order of their writers. Run it again after a change in it.
+#data penguins/extract/penguins-raw.csv
+# A busy machine may need more than a minute to start a kernel.
+#$ mkdir -p ~/.jupyter && echo 'c.ExecutePreprocessor.startup_timeout = 300' > ~/.jupyter/jupyter_nbconvert_config.py
+
+// region strip-page
+$ python3 cells.py page strip.ipynb
+[1]  import numpy as np
+     mass = np.array([3900, 3950, 3400])  # g, bird and bag
+[3]  mass = mass - 150  # take off the bag
+[4]  print(mass.mean(), "g")
+     out: 3450.0 g
+// endregion
+
+// region weigh
+$ python3 cells.py run weigh.ipynb 1 2 3 2>/dev/null
+[1]  with_bag = [3900, 3950, 3400]  # g, bird and bag
+[2]  bag = 150  # g
+[3]  sum(with_bag) / len(with_bag) - bag
+     out: 3600.0
+// endregion
+
+// region weigh-early
+$ python3 cells.py run weigh.ipynb 1 3 2>/dev/null
+[1]  with_bag = [3900, 3950, 3400]  # g, bird and bag
+[ ]  bag = 150  # g
+[2]  sum(with_bag) / len(with_bag) - bag
+     out: NameError: name 'bag' is not defined
+// endregion
+
+// region strip-all
+$ python3 cells.py run strip.ipynb all 2>/dev/null
+[1]  import numpy as np
+     mass = np.array([3900, 3950, 3400])  # g, bird and bag
+[2]  mass = mass - 150  # take off the bag
+[3]  print(mass.mean(), "g")
+     out: 3600.0 g
+// endregion
+
+// region strip-three
+$ python3 cells.py run strip.ipynb 1 2 2 2 3 2>/dev/null
+[1]  import numpy as np
+     mass = np.array([3900, 3950, 3400])  # g, bird and bag
+[4]  mass = mass - 150  # take off the bag
+[5]  print(mass.mean(), "g")
+     out: 3300.0 g
+// endregion
+
+// region stale-page
+$ python3 cells.py page stale.ipynb
+[1]  with_bag = [3900, 3950, 3400]  # g, bird and bag
+[2]  bag = 250  # g
+[3]  sum(with_bag) / len(with_bag) - bag
+     out: 3600.0
+// endregion
+
+// region stale-all
+$ python3 cells.py run stale.ipynb all 2>/dev/null | tail -1
+     out: 3500.0
+// endregion
+
+// region safe
+$ python3 cells.py run safe.ipynb 1 2 3 4 4 5 2>/dev/null
+[1]  import numpy as np
+     with_bag = np.array([3900, 3950, 3400])  # g
+[2]  def net_mass(readings, bag):
+         """Masses without the bag, in g."""
+         return readings - bag
+[3]  assert net_mass(np.array([3900]), 150)[0] == 3750
+[5]  net = net_mass(with_bag, 150)
+[6]  print(net.mean(), "g")
+     out: 3600.0 g
+// endregion
+
+// region nbconvert
+$ jupyter nbconvert --to notebook --execute strip.ipynb \
+>     --output fresh 2>/dev/null
+$ python3 cells.py page fresh.ipynb | tail -1
+     out: 3600.0 g
+// endregion
+
+// region stranger-page
+$ python3 cells.py page stranger.ipynb
+[1]  import pandas as pd
+     table = pd.read_csv("penguins-raw.csv")
+[3]  table = table[1:]  # the first row holds the units
+[4]  mass = table["Body Mass (g)"].fillna(0)
+     print(len(mass), "birds")
+     out: 342 birds
+[5]  kind = table["Species"].str.startswith("Gentoo")
+     print(round(mass[kind].mean(), 1), "g")
+     out: 3733.1 g
+// endregion
+
+// region stranger-all
+$ python3 cells.py run stranger.ipynb all 2>/dev/null | grep out
+     out: 343 birds
+     out: 5035.1 g
+// endregion
+
+// region repaired
+$ python3 cells.py run repaired.ipynb all 2>/dev/null
+[1]  import pandas as pd
+     table = pd.read_csv("penguins-raw.csv")
+[2]  birds = table.dropna(subset=["Body Mass (g)"])
+     print(len(birds), "birds")
+     out: 342 birds
+[3]  kind = birds["Species"].str.startswith("Gentoo")
+     print(round(birds["Body Mass (g)"][kind].mean(), 1), "g")
+     out: 5076.0 g
+// endregion
+
+// region triple
+$ python3 cells.py run triple.ipynb 1 2 3 2>/dev/null | tail -1
+     out: 7
+$ python3 cells.py run triple.ipynb 1 2 2 3 2>/dev/null | tail -1
+     out: 19
+$ python3 cells.py run triple.ipynb 1 3 2 2>/dev/null
+[1]  x = 2
+[3]  x = x * 3
+[2]  print(x + 1)
+     out: 3
+// endregion
+
+// region gone-page
+$ python3 cells.py page gone.ipynb
+[1]  masses = [3750, 3800, 3250]  # g
+[3]  total = sum(masses)
+[4]  print(total / birds, "g for each bird")
+     out: 1200.0 g for each bird
+// endregion
+
+// region gone-all
+$ python3 cells.py run gone.ipynb all 2>/dev/null | tail -1
+     out: NameError: name 'birds' is not defined
+// endregion

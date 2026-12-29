@@ -1,0 +1,8 @@
+# F6, Chapter 14, fig:f6-14-column
+"left out": "bỏ ra"
+"\\texttt{with\\_bag}": "\\texttt{with\\_bag}"
+"\\texttt{mass}": "\\texttt{mass}"
+"\\texttt{mass > 3500}": "\\texttt{mass > 3500}"
+"\\texttt{True}": "\\texttt{True}"
+"\\texttt{False}": "\\texttt{False}"
+"\\texttt{mass[mass > 3500]}": "\\texttt{mass[mass > 3500]}"
