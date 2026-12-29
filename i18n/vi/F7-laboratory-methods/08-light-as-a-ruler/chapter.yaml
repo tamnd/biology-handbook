@@ -1,0 +1,11 @@
+title: Ánh sáng
+source: content/F7-laboratory-methods/08-light-as-a-ruler/chapter.yaml
+source_hash: "122801cd"
+translator: agent:f7-ch08
+reviewed_by: ""
+budget: 26
+concepts: [absorbance, beer-lambert-law, molar-absorption-coefficient, fluorescence, quantum-yield, photobleaching, green-fluorescent-protein]
+figures: [f7-08-opening-plate, f7-08-chapter-map, f7-08-light-in-light-out, f7-08-stack-of-layers, f7-08-line-that-bends, f7-08-take-or-turn-aside, f7-08-calibration-line, f7-08-dna-and-protein, f7-08-up-and-down, f7-08-barrel, f7-08-summary]
+sims: []
+data: [gfp-1ema]
+sources: [gerward2007, beer1852, mayerhofer2020, pace1995, uniprotlysozymehen, beal2020, stevenson2016, dixon2005, held2001, thermo2021, stokes1852, valeur2011, fpbase2019, milo2015, kubitscheck2000, asimovgfp, shimomura1962, uniprotgfp, prasher1992, chalfie1994, heim1994, ormo1996, brejc1997, heim1995, popefry1997, uniprotalbumincattle, shimomura2009, nelson2021, alberts2023, tsien1998]
