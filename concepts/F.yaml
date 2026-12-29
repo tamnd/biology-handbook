@@ -3005,13 +3005,13 @@
   term:
     en: access and benefit-sharing
     vi: tiếp cận nguồn gen và chia sẻ lợi ích
-  home: F11/10-whose-biodiversity
+  home: F11/10-whose-biodiversity/01-a-plant-that-stopped-hunger
   prerequisites: []
 - id: biosafety
   term:
     en: biosafety
     vi: an toàn sinh học
-  home: F11/11-working-safely
+  home: F11/11-working-safely/01-the-last-person-to-die-of-smallpox
   prerequisites: []
 - id: dual-use-research
   term:
@@ -3183,13 +3183,13 @@
     vi: cây trồng biến đổi gene
   forms:
     en: [genetically modified crops]
-  home: F11/09-seeds-herds-and-wild-places
+  home: F11/09-seeds-herds-and-wild-places/01-a-gene-in-the-field
   prerequisites: []
 - id: precautionary-principle
   term:
     en: precautionary principle
     vi: nguyên tắc phòng ngừa
-  home: F11/09-seeds-herds-and-wild-places
+  home: F11/09-seeds-herds-and-wild-places/02-safe-for-whom-and-against-what
   prerequisites: [bioethics]
 - id: gene-drive
   term:
@@ -3197,76 +3197,76 @@
     vi: phát tán gene
   forms:
     en: [gene drives]
-  home: F11/09-seeds-herds-and-wild-places
+  home: F11/09-seeds-herds-and-wild-places/05-asking-a-whole-village
   prerequisites: []
 - id: free-prior-and-informed-consent
   term:
     en: free, prior and informed consent
     vi: "đồng thuận tự nguyện, trước và được thông tin đầy đủ"
-  home: F11/09-seeds-herds-and-wild-places
+  home: F11/09-seeds-herds-and-wild-places/05-asking-a-whole-village
   prerequisites: [informed-consent]
 - id: nagoya-protocol
   term:
     en: Nagoya Protocol
     vi: Nghị định thư Nagoya
-  home: F11/10-whose-biodiversity
+  home: F11/10-whose-biodiversity/03-a-treaty-about-sharing
   prerequisites: [access-and-benefit-sharing]
 - id: biopiracy
   term:
     en: biopiracy
-  home: F11/10-whose-biodiversity
+  home: F11/10-whose-biodiversity/02-a-patent-that-was-taken-back
   prerequisites: [access-and-benefit-sharing]
 - id: digital-sequence-information
   term:
     en: digital sequence information
-  home: F11/10-whose-biodiversity
+  home: F11/10-whose-biodiversity/04-when-the-sample-is-a-file
   prerequisites: [access-and-benefit-sharing]
 - id: care-principles
   term:
     en: CARE principles
-  home: F11/10-whose-biodiversity
+  home: F11/10-whose-biodiversity/05-data-with-a-people-behind-it
   prerequisites: [access-and-benefit-sharing]
 - id: hierarchy-of-controls
   term:
     en: hierarchy of controls
-  home: F11/11-working-safely
+  home: F11/11-working-safely/03-take-the-danger-away-first
   prerequisites: [biosafety]
 - id: laboratory-acquired-infection
   term:
     en: laboratory-acquired infection
   forms:
     en: [laboratory-acquired infections]
-  home: F11/11-working-safely
+  home: F11/11-working-safely/05-the-accident-that-almost-happened
   prerequisites: [biosafety]
 - id: biological-containment
   term:
     en: biological containment
-  home: F11/11-working-safely
+  home: F11/11-working-safely/04-four-rooms-one-idea
   prerequisites: [biosafety]
 - id: near-miss
   term:
     en: near miss
   forms:
     en: [near misses]
-  home: F11/11-working-safely
+  home: F11/11-working-safely/05-the-accident-that-almost-happened
   prerequisites: [biosafety]
 - id: biosecurity
   term:
     en: biosecurity
     vi: an ninh sinh học
-  home: F11/12-a-ban-on-disease-as-a-weapon
+  home: F11/12-a-ban-on-disease-as-a-weapon/01-doctors-who-harmed
   prerequisites: [biosafety]
 - id: biological-weapons-convention
   term:
     en: Biological Weapons Convention
     vi: Công ước Vũ khí sinh học
-  home: F11/12-a-ban-on-disease-as-a-weapon
+  home: F11/12-a-ban-on-disease-as-a-weapon/03-what-the-treaty-says-in-plain-words
   prerequisites: [biosecurity]
 - id: treaty-verification
   term:
     en: verification of a treaty
     vi: việc kiểm chứng một điều ước
-  home: F11/12-a-ban-on-disease-as-a-weapon
+  home: F11/12-a-ban-on-disease-as-a-weapon/04-why-it-is-hard-to-check
   prerequisites: [biological-weapons-convention]
 - id: gain-of-function-research
   term:
