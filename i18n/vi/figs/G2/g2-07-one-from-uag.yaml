@@ -1,0 +1,13 @@
+# G2, Chapter 7, fig:g2-07-one-from-uag.
+"stop": "dừng"
+"first letter changed": "đổi chữ thứ nhất"
+"second letter changed": "đổi chữ thứ hai"
+"third letter changed": "đổi chữ thứ ba"
+"\\smash{stop}\\vphantom{H}": "\\smash{dừng}\\vphantom{H}"
+"\\smash{Lys}\\vphantom{H}": "\\smash{Lys}\\vphantom{H}"
+"\\smash{Ser}\\vphantom{H}": "\\smash{Ser}\\vphantom{H}"
+"\\smash{Gln}\\vphantom{H}": "\\smash{Gln}\\vphantom{H}"
+"\\smash{Tyr}\\vphantom{H}": "\\smash{Tyr}\\vphantom{H}"
+"\\smash{Trp}\\vphantom{H}": "\\smash{Trp}\\vphantom{H}"
+"\\smash{Glu}\\vphantom{H}": "\\smash{Glu}\\vphantom{H}"
+"\\smash{Leu}\\vphantom{H}": "\\smash{Leu}\\vphantom{H}"

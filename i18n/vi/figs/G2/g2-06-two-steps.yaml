@@ -1,0 +1,11 @@
+# G2, Chapter 6, fig:g2-06-two-steps.
+"\\textbf{(a)}~before": "\\textbf{(a)}~lúc đầu"
+"\\textbf{(b)}~after the first step": "\\textbf{(b)}~sau bước thứ nhất"
+"\\textbf{(c)}~after the second step": "\\textbf{(c)}~sau bước thứ hai"
+"\\textbf{(d)}~the swap at the phosphorus": "\\textbf{(d)}~phép đổi chỗ ở phosphorus"
+"\\smash{exon 1}\\vphantom{H}": "\\smash{exon 1}\\vphantom{H}"
+"\\smash{exon 2}\\vphantom{H}": "\\smash{exon 2}\\vphantom{H}"
+"intron": "intron"
+"$2'$ of the A": "$2'$ của A"
+"$3'$ of exon 1": "$3'$ của exon 1"
+"$5'$ of the intron": "$5'$ của intron"

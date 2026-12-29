@@ -1,0 +1,11 @@
+title: Dịch mã
+source: content/G2-molecular-biology/08-translation/chapter.yaml
+source_hash: "0016afa9"
+translator: agent:g2-ch08
+reviewed_by: ""
+budget: 29
+concepts: [transfer-rna, anticodon, aminoacyl-trna-synthetase, wobble-pairing, ribosomal-rna, peptidyl-transferase-centre]
+figures: [g2-08-opening-plate, g2-08-chapter-map, g2-08-alanine-swap, g2-08-trna, g2-08-synthetase, g2-08-double-sieve, g2-08-wobble-pairs, g2-08-cycle-strip, g2-08-dintzis, g2-08-large-subunit, g2-08-summary]
+sims: []
+data: [alanine-swap-1962, trna-and-ribosome]
+sources: [warner1963, crick1958, hoagland1958, chapeville1962, ehrenstein1963, holley1965, shi2000, rould1991, kim1974, robertus1974, rould1989, hou1988, nureki1998, zaher2009, crick1966, ogle2001, anderson1981, varenne1984, kramer2007, shine1974, kozak2002, dintzis1961, naughton1962, young1976, ingolia2011, gromadski2004, hopfield1974, ban2000, noller1992, nissen2000, maguire2005, youngman2004, sievers2004, bremer1996, sender2016, barciszewska2016, selmer2006, alberts2023, nelson2021, milo2015, rodnina2007]
