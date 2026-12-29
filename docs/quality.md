@@ -52,7 +52,7 @@ The tables below give every rule code of `bhb check`, grouped by family. `bhb ru
 | S010 | The tables of the rules in docs/quality.md are the list of bhb (`bhb rules`) | warning |
 | S011 | No bare bar in the inline math of a row of a pipe table, which GitHub reads as the end of the cell: write `\lvert` and `\rvert`, or `\mid` | fault |
 | S012 | Math has no character that KaTeX does not take in math mode with the strict settings of the site, as the µ of `\mathrm{µF}`: write `\mu`, put words in `\text{...}` and a unit in `\qty` | fault |
-| S013 | Math uses only commands that both KaTeX and the LaTeX of the PDF know, the macros of bhb (`\qty`, `\unit`, `\const`) and the macros of the notation registry | fault |
+| S013 | Math uses only commands that both KaTeX and the LaTeX of the PDF know, the macros of bhb (`\qty`, `\unit`, `\const`) and the macros of the notation registry; the text outside math uses only the macros of bhb | fault |
 | S014 | No double-encoded UTF-8: UTF-8 that was read as cp1252 or Latin-1 and written again, as the two characters U+00C3 U+00B4 for "ô" (a lone U+00C3, a Vietnamese capital letter, is no fault) | fault |
 | S015 | The summary of a chapter has at least one item (a list item or a paragraph) for each section of the chapter | warning |
 

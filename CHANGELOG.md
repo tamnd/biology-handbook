@@ -186,6 +186,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - Chapter 16 of Volume F5 Mathematical Models in Biology, in English and Vietnamese, with its figures. Chapter 16, "A model that others can run", teaches what a stranger needs in order to run your model. It begins with 455 published models of which 169 did not run, and rebuilds the sunflower curve of H. S. Reed and R. H. Holland of 1919 from its printed page, where the word "log" decides between a good curve and a wrong one. The reader learns to give check values, sees how the size of a step changes the answer on another machine, writes the model as a file for machines, and chooses a licence and a version number. A hand-over sheet with seven lines closes the reader's own model, and a pause in the growth tells apart two mechanisms that draw the same curve. The new data set `sunflower-1919` holds the twelve mean heights and the model as a file.
 - Three F5 concepts now have their home in a section of Volume F5 Chapter 16: check-value in Section 3, model-archive in Section 5 and open-licence in Section 6. The Vietnamese edition renders them as "giá trị kiểm tra", "kho lưu trữ mô hình" and "giấy phép mở".
 
+### Changed
+
+- The handbook uses bhb 0.2.2. A range such as `\qtyrange{5.5}{10}{µm}` and an angle such as `\ang{137.5}` now print as they should in Volumes A1 and F12. The page showed the command itself before. The rule S013 now also reads the text outside the mathematics.
+
 ## v0.10.1 (2026-12-29)
 
 This patch release repairs the figures of five volumes and the statements that were wrong beside them. Each figure of F1, F2, F3, G1 and C1 was looked at as a picture, in English and in Vietnamese, in pull requests #132 to #136. No label, concept home or volume code changes.
