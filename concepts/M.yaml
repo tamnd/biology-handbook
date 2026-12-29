@@ -504,14 +504,14 @@
 - id: fed-state
   term:
     en: fed state
-  home: M2/15-one-body-many-organs
+  home: M2/15-one-body-many-organs/02-the-hours-after-a-meal
   prerequisites: [glycolysis]
 - id: fasting-state
   term:
     en: fasting state
   forms:
     en: [fasting]
-  home: M2/15-one-body-many-organs
+  home: M2/15-one-body-many-organs/03-the-night-and-the-morning
   prerequisites: [fed-state, ketone-body]
 - id: metabolism
   term:
@@ -764,12 +764,12 @@
 - id: urea-cycle
   term:
     en: urea cycle
-  home: M2/13-nitrogen-in-and-out
+  home: M2/13-nitrogen-in-and-out/04-a-cycle-found-in-1932
   prerequisites: [transamination]
 - id: nitrogen-balance
   term:
     en: nitrogen balance
-  home: M2/13-nitrogen-in-and-out
+  home: M2/13-nitrogen-in-and-out/06-a-balance-of-nitrogen
   prerequisites: [urea-cycle]
 - id: essential-amino-acid
   term:
@@ -777,7 +777,7 @@
     vi: amino acid thiết yếu
   forms:
     en: [essential amino acids]
-  home: M2/14-amino-acids-and-nucleotides
+  home: M2/14-amino-acids-and-nucleotides/01-what-a-body-cannot-make
   prerequisites: [amino-acid]
 - id: one-carbon-unit
   term:
@@ -785,36 +785,36 @@
     vi: đơn vị một carbon
   forms:
     en: [one-carbon units]
-  home: M2/14-amino-acids-and-nucleotides
+  home: M2/14-amino-acids-and-nucleotides/03-one-carbon-at-a-time
   prerequisites: []
 - id: nucleotide-salvage
   term:
     en: salvage of nucleotides
     vi: sự tái sử dụng nucleotide
-  home: M2/14-amino-acids-and-nucleotides
+  home: M2/14-amino-acids-and-nucleotides/05-letters-saved-and-used-again
   prerequisites: [purine]
 - id: gout
   term:
     en: gout
     vi: bệnh gout
-  home: M2/14-amino-acids-and-nucleotides
+  home: M2/14-amino-acids-and-nucleotides/06-crystals-in-a-joint
   prerequisites: [purine]
 - id: inborn-error-of-metabolism
   term:
     en: inborn error of metabolism
   forms:
     en: [inborn errors of metabolism]
-  home: M2/16-when-one-step-fails
+  home: M2/16-when-one-step-fails/01-too-much-before-too-little-after
   prerequisites: [metabolism]
 - id: phenylketonuria
   term:
     en: phenylketonuria
-  home: M2/16-when-one-step-fails
+  home: M2/16-when-one-step-fails/01-too-much-before-too-little-after
   prerequisites: [inborn-error-of-metabolism]
 - id: newborn-screening
   term:
     en: newborn screening
-  home: M2/16-when-one-step-fails
+  home: M2/16-when-one-step-fails/03-a-drop-of-blood-from-a-heel
   prerequisites: [inborn-error-of-metabolism]
 
 # M3 Structural Biology
