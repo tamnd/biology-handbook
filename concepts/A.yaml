@@ -679,65 +679,65 @@
 - id: peristalsis
   term:
     en: peristalsis
-  home: A2/13-digestion-from-mouth-to-gut
+  home: A2/13-digestion-from-mouth-to-gut/03-how-long-is-a-gut
   prerequisites: []
 - id: intestinal-villus
   term:
     en: villus of the gut
   forms:
     en: [villi of the gut]
-  home: A2/13-digestion-from-mouth-to-gut
+  home: A2/13-digestion-from-mouth-to-gut/05-a-surface-made-of-folds
   prerequisites: []
 - id: bile
   term:
     en: bile
-  home: A2/13-digestion-from-mouth-to-gut
+  home: A2/13-digestion-from-mouth-to-gut/06-liver-first
   prerequisites: []
 - id: hepatic-portal-vein
   term:
     en: hepatic portal vein
-  home: A2/13-digestion-from-mouth-to-gut
+  home: A2/13-digestion-from-mouth-to-gut/06-liver-first
   prerequisites: []
 - id: enteric-nervous-system
   term:
     en: enteric nervous system
-  home: A2/13-digestion-from-mouth-to-gut
+  home: A2/13-digestion-from-mouth-to-gut/07-a-gut-with-its-own-nerves
   prerequisites: []
 - id: osmolality
   term:
     en: osmolality
     vi: nồng độ thẩm thấu
-  home: A2/14-kidneys-water-and-acid
+  home: A2/14-kidneys-water-and-acid/01-why-urine-changes-colour
   prerequisites: [osmosis]
 - id: glomerular-filtration
   term:
     en: glomerular filtration
     vi: lọc ở cầu thận
-  home: A2/14-kidneys-water-and-acid
+  home: A2/14-kidneys-water-and-acid/02-one-nephron-from-end-to-end
   prerequisites: [capillary-of-the-blood]
 - id: tubular-reabsorption
   term:
     en: reabsorption in the tubule
     vi: tái hấp thu ở ống thận
-  home: A2/14-kidneys-water-and-acid
+  home: A2/14-kidneys-water-and-acid/03-throw-out-and-take-back
   prerequisites: [glomerular-filtration]
 - id: ovulation
   term:
     en: ovulation
     vi: rụng trứng
-  home: A2/15-reproduction-and-birth
+  home: A2/15-reproduction-and-birth/03-a-cycle-of-four-hormones
   prerequisites: []
 - id: lactation
   term:
     en: lactation
     vi: tiết sữa
-  home: A2/15-reproduction-and-birth
+  home: A2/15-reproduction-and-birth/07-milk-made-to-order
   prerequisites: []
 - id: oxygen-cascade
   term:
     en: oxygen cascade
     vi: bậc thang oxygen
-  home: A2/16-the-whole-body-on-three-days
+  home: A2/16-the-whole-body-on-three-days/01-one-breath-to-a-leg-muscle
   prerequisites: [partial-pressure, gas-exchange]
 
 # A3 Animal Physiology
