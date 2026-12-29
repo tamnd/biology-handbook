@@ -1,0 +1,14 @@
+{
+  "arterial": 200,
+  "each_beat_mL": 71.4286,
+  "error_percent": 2,
+  "high_97.5_percent": 6.1936,
+  "low_2.5_percent": 4.1667,
+  "output": 5,
+  "rate": 70,
+  "repeats": 10000,
+  "seed": 20270101,
+  "simulated": true,
+  "uptake": 250,
+  "venous": 150
+}

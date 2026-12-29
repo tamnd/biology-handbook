@@ -1,0 +1,15 @@
+A made-up body rests at 37 °C. A steady load warms it by 2 °C each hour.
+For each °C away from rest, a leak takes back 0.5 °C each hour.
+The body answers too: the gain says how much more it takes back.
+
+   gain   distance that remains   temperature   half of the way back
+      0             4.000 °C        41.000 °C           83.2 minutes
+    0.5             2.000 °C        39.000 °C           41.6 minutes
+    1.5             1.000 °C        38.000 °C           20.8 minutes
+*   3.5             0.500 °C        37.500 °C           10.4 minutes
+    7.5             0.250 °C        37.250 °C            5.2 minutes
+   15.5             0.125 °C        37.125 °C            2.6 minutes
+
+* The gain that you chose. Check: 2 / (0.5 + 3.5) = 0.500 °C.
+More gain leaves a smaller distance, and none of them leaves zero.
+This is a teaching model with made-up numbers. It gives no medical advice.

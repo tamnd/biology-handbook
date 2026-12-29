@@ -1,0 +1,7 @@
+# simulated from round and made-up numbers: go run ./A2/flowfick -uptake 250 -arterial 200 -venous 150 -rate 70 -error 2 -repeats 10000 -seed 20270101 -out A2/flowfick/out
+error_percent,difference_mL_per_L,output_L_per_min,low_2.5_percent,high_97.5_percent,spread_percent_of_output
+2,40,6.25,4.95698,8.42748,27.764
+2,50,5,4.16313,6.26244,20.9931
+2,75,3.33333,2.94126,3.82704,13.2867
+2,100,2.5,2.2763,2.76074,9.68891
+2,150,1.66667,1.56061,1.78297,6.67092

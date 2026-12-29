@@ -1,0 +1,12 @@
+Oxygen that the body takes up:              250 mL each minute
+Oxygen in the blood of the arteries:        200 mL in each litre
+Oxygen in the mixed blood of the veins:     150 mL in each litre
+Oxygen that each litre leaves behind:        50 mL
+
+Output of the heart: 250 / 50 = 5.00 litres each minute.
+With 70 beats in a minute, each beat moves 71 mL.
+
+Now each measurement has an error of 2 percent, and you repeat all three 10000 times.
+Of 100 answers, 95 lie between 4.17 and 6.19 litres each minute.
+The error of the small difference is 5.0 mL, or 10 percent of it.
+This is a teaching model with round numbers. It gives no medical advice.

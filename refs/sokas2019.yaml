@@ -1,0 +1,12 @@
+key: sokas2019
+type: article
+authors: ['Daivaras Sokas', 'Andrius Petrėnas', 'Saulius Daukantas', 'Andrius Rapalis', 'Birutė Paliakaitė', 'Vaidotas Marozas']
+title: 'Estimation of heart rate recovery after stair climbing using a wrist-worn device'
+journal: 'Sensors'
+volume: 19
+number: '9'
+year: 2019
+pages: '2113'
+doi: '10.3390/s19092113'
+open: true
+note: 'The article was read. Heart rate of 54 volunteers after 96 stairs, with one exponential curve fitted to each fall.'

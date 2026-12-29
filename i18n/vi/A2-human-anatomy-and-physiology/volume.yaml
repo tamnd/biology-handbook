@@ -1,0 +1,34 @@
+code: A2
+title: Giải phẫu và sinh lí người
+slug: human-anatomy-and-physiology
+source: content/A2-human-anatomy-and-physiology/volume.yaml
+source_hash: "a69cc22f"
+translator: agent:a2-setup
+reviewed_by: ""
+description: >-
+  Bạn sống trong một cơ thể suốt cả đời, mà phần lớn công việc của nó bạn không nhìn thấy. Tập sách này mở cơ thể ra bằng hình vẽ, từng cơ quan một: da, xương, cơ, thần kinh, máu, tim, phổi, ruột và thận. Với mỗi phần, sách hỏi phần đó làm gì, cấu tạo ra sao để làm việc đó, và nhờ đâu ta biết. Sách dạy cơ thể hoạt động thế nào, và không chỉ cho bạn cách chữa bệnh cho mình.
+level: undergraduate
+year: 2
+budget: 540
+prerequisites: [C1, S21]
+math3: []
+physics3: []
+lean_lib: A2
+status: draft
+chapters:
+  - 01-a-map-of-the-body
+  - 02-staying-within-limits
+  - 03-skin-and-the-four-tissues
+  - 04-bones-and-joints
+  - 05-muscles-that-pull
+  - 06-nerves-and-brain-in-outline
+  - 07-senses-in-outline
+  - 08-hormones-in-outline
+  - 09-blood-in-the-body
+  - 10-heart-and-vessels
+  - 11-lymph-and-defence-in-outline
+  - 12-breathing-in-and-out
+  - 13-digestion-from-mouth-to-gut
+  - 14-kidneys-water-and-acid
+  - 15-reproduction-and-birth
+  - 16-the-whole-body-on-three-days

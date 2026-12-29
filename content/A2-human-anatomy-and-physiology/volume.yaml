@@ -1,0 +1,30 @@
+code: A2
+title: Human Anatomy and Physiology
+slug: human-anatomy-and-physiology
+description: >-
+  You live in one body for your whole life, and most of its work is hidden from you. This volume opens the body in pictures, organ by organ: skin, bone, muscle, nerve, blood, heart, lungs, gut and kidneys. Of each part it asks what the part does, how it is built for that work, and how we know. It teaches how bodies work, and it does not tell you how to treat yours.
+level: undergraduate
+year: 2
+budget: 540
+prerequisites: [C1, S21]
+math3: []
+physics3: []
+lean_lib: A2
+status: draft
+chapters:
+  - 01-a-map-of-the-body
+  - 02-staying-within-limits
+  - 03-skin-and-the-four-tissues
+  - 04-bones-and-joints
+  - 05-muscles-that-pull
+  - 06-nerves-and-brain-in-outline
+  - 07-senses-in-outline
+  - 08-hormones-in-outline
+  - 09-blood-in-the-body
+  - 10-heart-and-vessels
+  - 11-lymph-and-defence-in-outline
+  - 12-breathing-in-and-out
+  - 13-digestion-from-mouth-to-gut
+  - 14-kidneys-water-and-acid
+  - 15-reproduction-and-birth
+  - 16-the-whole-body-on-three-days

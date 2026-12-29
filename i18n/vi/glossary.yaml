@@ -4784,6 +4784,26 @@ entries:
     home: F12
     source: TCVN 14429:2025
     note: the term of the food standard, seen in its title; the text of Chapter 16 says lời công bố for short
+  - en: osteon
+    vi: osteon
+    home: A2
+    source: https://tailieu.vn/doc/mo-xuong-711234.html
+    note: also hệ Havers; a cylinder of rings of bone around a canal
+  - en: osteoblast
+    vi: tạo cốt bào
+    home: A2
+    source: https://www.dieutridau.com/dai-cuong/giai-phau/su-hinh-thanh-va-phat-trien-xuong.html
+    note: the cell that builds bone
+  - en: osteoclast
+    vi: huỷ cốt bào
+    home: A2
+    source: https://www.dieutridau.com/dai-cuong/giai-phau/su-hinh-thanh-va-phat-trien-xuong.html
+    note: the cell that removes bone
+  - en: synovial joint
+    vi: khớp hoạt dịch
+    home: A2
+    source: https://testyhoc.vn/dai-cuong-ve-he-khop-giai-phau-y-ha-noi
+    note: its six shapes are khớp bản lề, trục, lồi cầu, yên, phẳng, chỏm cầu
   - en: photoautotroph
     vi: sinh vật quang tự dưỡng
     home: B1

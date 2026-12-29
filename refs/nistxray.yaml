@@ -1,0 +1,10 @@
+key: nistxray
+type: web
+authors: ['J. H. Hubbell', 'S. M. Seltzer']
+title: 'Tables of X-ray mass attenuation coefficients and mass energy-absorption coefficients'
+publisher: 'National Institute of Standards and Technology'
+url: https://physics.nist.gov/PhysRefData/XrayMassCoef/tab4.html
+year: 2004
+accessed: 2026-12-29
+open: true
+note: 'Tables of water, bone, adipose tissue, muscle and air read, and the densities of these materials.'

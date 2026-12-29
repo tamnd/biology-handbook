@@ -11,6 +11,7 @@ HGNC:286	ADRB2	adrenoceptor beta 2	P07550
 HGNC:399	ALB	albumin	P02768
 HGNC:474	AMY1A	amylase alpha 1A	P0DUB6
 HGNC:633	AQP1	aquaporin 1 (Colton blood group)	P29972
+HGNC:634	AQP2	aquaporin 2	P41181
 HGNC:799	ATP1A1	ATPase Na+/K+ transporting subunit alpha 1	P05023
 HGNC:1100	BRCA1	BRCA1 DNA repair associated	P38398
 HGNC:1373	CA2	carbonic anhydrase 2	P00918
@@ -34,6 +35,7 @@ HGNC:3236	EGFR	epidermal growth factor receptor	P00533
 HGNC:3778	FN1	fibronectin 1	P02751
 HGNC:3976	FTH1	ferritin heavy chain 1	P02794
 HGNC:4170	GATA1	GATA binding protein 1	P15976
+HGNC:4191	GCG	glucagon	P01275
 HGNC:4274	GJA1	gap junction protein alpha 1	P17302
 HGNC:4392	GNAS	GNAS complex locus	O95467 | P63092 | P84996 | Q5JWF2
 HGNC:4566	GRB2	growth factor receptor bound protein 2	P62993
@@ -75,8 +77,10 @@ HGNC:9666	PTPRC	protein tyrosine phosphatase receptor type C	P08575
 HGNC:10371	RPLP0	ribosomal protein lateral stalk subunit P0	P05388
 HGNC:10848	SHH	sonic hedgehog signaling molecule	Q15465
 HGNC:11005	SLC2A1	solute carrier family 2 member 1	P11166
+HGNC:11037	SLC5A2	solute carrier family 5 member 2	P31639
 HGNC:11283	SRC	SRC proto-oncogene, non-receptor tyrosine kinase	P12931
 HGNC:11764	TG	thyroglobulin	P01266
+HGNC:11311	SRY	sex determining region Y	Q05066
 HGNC:11827	TJP1	tight junction protein 1	Q07157
 HGNC:11998	TP53	tumor protein p53	P04637
 HGNC:12403	TTN	titin	Q8WZ42

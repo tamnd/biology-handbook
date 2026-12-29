@@ -1,0 +1,12 @@
+key: bodyparts3d
+type: article
+authors: ['N Mitsuhashi', 'K Fujieda', 'T Tamura', 'S Kawamoto', 'T Takagi', 'K Okubo']
+title: 'BodyParts3D: 3D structure database for anatomical concepts'
+journal: 'Nucleic Acids Research'
+volume: 37
+number: 'Database issue'
+year: 2009
+pages: 'D782-D785'
+doi: 10.1093/nar/gkn613
+open: true
+note: 'The source of the shared outlines of the body in Volume A2 (data/A2/body-outlines). The database is version 4.0, DOI 10.18908/lsdba.nbdc00837-000, licence CC BY 4.0. The paper is cited for the origin of the outlines and was not read in full.'

@@ -1120,6 +1120,16 @@
   dim: N L^-3 T^-1
   unit: mol/(m^3 s)
   home: A1/06-flatworms-and-other-small-lives
+- symbol: 'x'
+  name: place of a tone in the cochlea as a part of its length
+  dim: 1
+  unit: 1
+  home: A2/07-senses-in-outline
+- symbol: 'F'
+  name: number of hertz of a tone
+  dim: 1
+  unit: 1
+  home: A2/07-senses-in-outline
 
 # P1, Chapter 1, A plant is made from air
 
@@ -2424,6 +2434,336 @@
   dim: T
   unit: a
   home: L5/10-fungi-lichens-and-mosses
+
+# A2, Chapter 2, Staying within limits
+
+- symbol: 'x'
+  name: distance of a value from its set point
+  dim: Θ
+  unit: K
+  home: A2/02-staying-within-limits
+- symbol: 'x_0'
+  name: distance from the set point when the load stops
+  dim: Θ
+  unit: K
+  home: A2/02-staying-within-limits
+- symbol: 'L'
+  name: load of a feedback loop
+  dim: Θ T^-1
+  unit: K/h
+  home: A2/02-staying-within-limits
+- symbol: 'k'
+  name: leak of a loop for each unit of distance
+  dim: T^-1
+  unit: 1/h
+  home: A2/02-staying-within-limits
+- symbol: 'g'
+  name: answer of a loop for each unit of distance
+  dim: T^-1
+  unit: 1/h
+  home: A2/02-staying-within-limits
+- symbol: 't'
+  name: time
+  dim: T
+  unit: s
+  home: A2/02-staying-within-limits
+- symbol: 's'
+  name: length of a span of time
+  dim: T
+  unit: s
+  home: A2/02-staying-within-limits
+- symbol: 't_{1/2}'
+  name: time in which half of the distance goes
+  dim: T
+  unit: h
+  home: A2/02-staying-within-limits
+- symbol: 'u'
+  name: distance from the level at rest
+  dim: Θ
+  unit: K
+  home: A2/02-staying-within-limits
+- symbol: 'z'
+  name: product of a distance and a growing factor
+  dim: Θ
+  unit: K
+  home: A2/02-staying-within-limits
+- symbol: 'b'
+  name: extra heart beats above rest
+  dim: T^-1
+  unit: 1/min
+  home: A2/02-staying-within-limits
+- symbol: 'r'
+  name: rate at which the extra beats fall
+  dim: T^-1
+  unit: 1/min
+  home: A2/02-staying-within-limits
+- symbol: 'y'
+  name: amount of thrombin in the blood
+  dim: N L^-3
+  unit: nmol/L
+  home: A2/02-staying-within-limits
+- symbol: 'p'
+  name: rate at which a clotting loop makes thrombin
+  dim: T^-1
+  unit: 1/min
+  home: A2/02-staying-within-limits
+- symbol: 'q'
+  name: rate at which inhibitors catch thrombin
+  dim: T^-1
+  unit: 1/min
+  home: A2/02-staying-within-limits
+- symbol: 'H'
+  name: heat made by a body in each second
+  dim: M L^2 T^-3
+  unit: W
+  home: A2/02-staying-within-limits
+- symbol: 'm'
+  name: mass of a body
+  dim: M
+  unit: kg
+  home: A2/02-staying-within-limits
+- symbol: 'c'
+  name: heat that warms one kilogram of a body by one degree
+  dim: L^2 T^-2 Θ^-1
+  unit: J/(kg K)
+  home: A2/02-staying-within-limits
+- symbol: 'T_1'
+  name: lower limit of a reference interval of temperature
+  dim: Θ
+  unit: K
+  home: A2/02-staying-within-limits
+- symbol: 'T_2'
+  name: upper limit of a reference interval of temperature
+  dim: Θ
+  unit: K
+  home: A2/02-staying-within-limits
+- symbol: '\mu'
+  name: mean of the temperatures of healthy people
+  dim: Θ
+  unit: K
+  home: A2/02-staying-within-limits
+- symbol: '\sigma'
+  name: standard deviation of the temperatures of healthy people
+  dim: Θ
+  unit: K
+  home: A2/02-staying-within-limits
+- symbol: '\alpha'
+  name: chance that one test of a healthy person lies outside its limits
+  dim: 1
+  unit: 1
+  home: A2/02-staying-within-limits
+- symbol: 'n'
+  name: number of tests on one sheet
+  dim: 1
+  unit: 1
+  home: A2/02-staying-within-limits
+- symbol: 'P'
+  name: chance of at least one result outside the limits
+  dim: 1
+  unit: 1
+  home: A2/02-staying-within-limits
+- symbol: 'a'
+  name: share of the distance that the answer takes away in one step
+  dim: 1
+  unit: 1
+  home: A2/02-staying-within-limits
+- symbol: 'w'
+  name: set point minus the core temperature
+  dim: Θ
+  unit: K
+  home: A2/02-staying-within-limits
+- symbol: 'v'
+  name: speed at which the set point moves
+  dim: Θ T^-1
+  unit: K/h
+  home: A2/02-staying-within-limits
+
+# A2, Chapter 8, Hormones in outline
+
+- symbol: m
+  name: mass of a substance in the blood or in a pool
+  dim: M
+  unit: g
+  home: A2/08-hormones-in-outline
+- symbol: 'd'
+  name: mean diameter of an islet
+  dim: L
+  unit: µm
+  home: A2/08-hormones-in-outline
+- symbol: 'K_\mathrm{d}'
+  name: concentration at which half of the receptors are filled
+  dim: N L^-3
+  unit: nmol/L
+  home: A2/08-hormones-in-outline
+- symbol: 't_{1/2}'
+  name: half-life of a hormone in the blood
+  dim: T
+  unit: min
+  home: A2/08-hormones-in-outline
+
+# A2, Chapter 6, Nerves and brain in outline
+
+- symbol: 'd'
+  name: length of nerve or height of a fall
+  dim: L
+  unit: m
+  home: A2/06-nerves-and-brain-in-outline
+- symbol: 'h'
+  name: second length in an example
+  dim: L
+  unit: m
+  home: A2/06-nerves-and-brain-in-outline
+- symbol: 't'
+  name: time of the trip in a nerve or of a fall
+  dim: T
+  unit: s
+  home: A2/06-nerves-and-brain-in-outline
+- symbol: 'T'
+  name: second time in an example
+  dim: T
+  unit: s
+  home: A2/06-nerves-and-brain-in-outline
+- symbol: 'x'
+  name: further time in an example
+  dim: T
+  unit: s
+  home: A2/06-nerves-and-brain-in-outline
+- symbol: 'v'
+  name: speed of an impulse
+  dim: L T^-1
+  unit: m/s
+  home: A2/06-nerves-and-brain-in-outline
+- symbol: 'u'
+  name: second speed in an example
+  dim: L T^-1
+  unit: m/s
+  home: A2/06-nerves-and-brain-in-outline
+- symbol: 'w'
+  name: speed in a fibre without a wrap
+  dim: L T^-1
+  unit: m/s
+  home: A2/06-nerves-and-brain-in-outline
+- symbol: 's'
+  name: standard deviation of a time
+  dim: T
+  unit: s
+  home: A2/06-nerves-and-brain-in-outline
+- symbol: 'E'
+  name: standard error of a time
+  dim: T
+  unit: s
+  home: A2/06-nerves-and-brain-in-outline
+- symbol: 'a'
+  name: delay of the receptor
+  dim: T
+  unit: s
+  home: A2/06-nerves-and-brain-in-outline
+- symbol: 'b'
+  name: delay of a synapse
+  dim: T
+  unit: s
+  home: A2/06-nerves-and-brain-in-outline
+- symbol: 'c'
+  name: delay from nerve to muscle
+  dim: T
+  unit: s
+  home: A2/06-nerves-and-brain-in-outline
+- symbol: 'e'
+  name: reading error of a length
+  dim: L
+  unit: m
+  home: A2/06-nerves-and-brain-in-outline
+- symbol: 'r'
+  name: ratio of two masses
+  dim: 1
+  unit: 1
+  home: A2/06-nerves-and-brain-in-outline
+# A2, Chapter 12, Breathing
+- symbol: 'S'
+  name: saturation of haemoglobin with oxygen
+  dim: 1
+  unit: 1
+  home: A2/12-breathing-in-and-out
+- symbol: 'P_{50}'
+  name: pressure of oxygen at which half of the places are taken
+  dim: M L^-1 T^-2
+  unit: mmHg
+  home: A2/12-breathing-in-and-out
+- symbol: 'p'
+  name: partial pressure of oxygen, or the pressure of a curved wet lining
+  dim: M L^-1 T^-2
+  unit: mmHg
+  home: A2/12-breathing-in-and-out
+- symbol: 'n'
+  name: number that tells how strongly the binding places help each other
+  dim: 1
+  unit: 1
+  home: A2/12-breathing-in-and-out
+- symbol: 'u'
+  name: ratio of the half-way pressure to the pressure, to the power n
+  dim: 1
+  unit: 1
+  home: A2/12-breathing-in-and-out
+- symbol: 'v'
+  name: small volume by which the chest grows
+  dim: L^3
+  unit: L
+  home: A2/12-breathing-in-and-out
+- symbol: 'r'
+  name: radius of an air sac
+  dim: L
+  unit: mm
+  home: A2/12-breathing-in-and-out
+- symbol: '\gamma'
+  name: surface tension of the wet lining
+  dim: M T^-2
+  unit: N/m
+  home: A2/12-breathing-in-and-out
+- symbol: 'm'
+  name: use of oxygen in each volume of tissue and each time
+  dim: N L^-3 T^-1
+  unit: mol/(m^3 s)
+  home: A2/12-breathing-in-and-out
+- symbol: 'c_0'
+  name: concentration of oxygen at the surface of a sheet of tissue
+  dim: N L^-3
+  unit: mol/m^3
+  home: A2/12-breathing-in-and-out
+- symbol: 'L'
+  name: depth at which the oxygen has run out
+  dim: L
+  unit: mm
+  home: A2/12-breathing-in-and-out
+- symbol: 'n'
+  name: number of slices
+  dim: 1
+  unit: 1
+  home: A2/01-a-map-of-the-body
+- symbol: 'd'
+  name: thickness of a slice or of a layer
+  dim: L
+  unit: mm
+  home: A2/01-a-map-of-the-body
+- symbol: 'h'
+  name: height of a stack of slices
+  dim: L
+  unit: m
+  home: A2/01-a-map-of-the-body
+- symbol: '\mu'
+  name: share of X-rays lost in each length
+  dim: L^-1
+  unit: 1/cm
+  home: A2/01-a-map-of-the-body
+- symbol: 'v'
+  name: speed of sound
+  dim: L T^-1
+  unit: m/s
+  home: A2/01-a-map-of-the-body
+- symbol: 't'
+  name: time until an echo comes back
+  dim: T
+  unit: s
+  home: A2/01-a-map-of-the-body
 
 # B1, Chapter 15, Antibiotics and vaccines
 

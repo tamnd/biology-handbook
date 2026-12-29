@@ -1,0 +1,9 @@
+key: wyman2013
+type: web
+title: 'Simple Analytic Approximations to the CIE XYZ Color Matching Functions, by Chris Wyman, Peter-Pike Sloan and Peter Shirley'
+publisher: 'Journal of Computer Graphics Techniques 2 (2): 1 to 11'
+url: https://jcgt.org/published/0002/02/01/
+year: 2013
+accessed: 2026-12-29
+open: true
+note: 'The paper was read in part. Its formulas turn a spectrum into the three numbers of a colour.'

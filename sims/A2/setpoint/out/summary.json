@@ -1,0 +1,14 @@
+{
+  "distance_that_remains": 0.5,
+  "distance_with_no_answer": 4,
+  "gain": 3.5,
+  "leak": 0.5,
+  "load": 2,
+  "made_up_numbers": true,
+  "minutes_to_half_of_the_way_back": 10.3972,
+  "minutes_with_no_answer": 83.1777,
+  "rest": 37,
+  "simulated": true,
+  "temperature_then_with_no_answer": 40.8009,
+  "temperature_when_the_load_ends": 37.5
+}
