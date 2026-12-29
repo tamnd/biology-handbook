@@ -479,14 +479,14 @@
   term:
     en: fermentation
     vi: lên men
-  home: M2/05-when-oxygen-is-short
+  home: M2/05-when-oxygen-is-short/01-why-the-dough-rises
   prerequisites: [glycolysis]
   first_met: S17
 - id: citric-acid-cycle
   term:
     en: citric acid cycle
     vi: chu trình Krebs
-  home: M2/06-the-citric-acid-cycle
+  home: M2/06-the-citric-acid-cycle/03-eight-steps-and-back-to-the-start
   prerequisites: [glycolysis]
 - id: beta-oxidation
   term:
@@ -598,84 +598,84 @@
   term:
     en: alcoholic fermentation
     vi: lên men rượu
-  home: M2/05-when-oxygen-is-short
+  home: M2/05-when-oxygen-is-short/03-ethanol-and-a-lost-carbon
   prerequisites: [fermentation]
 - id: lactate-fermentation
   term:
     en: lactate fermentation
     vi: lên men lactate
-  home: M2/05-when-oxygen-is-short
+  home: M2/05-when-oxygen-is-short/02-nad-must-come-back
   prerequisites: [fermentation]
 - id: pyruvate-dehydrogenase-complex
   term:
     en: pyruvate dehydrogenase complex
   forms:
     en: [pyruvate dehydrogenase complexes]
-  home: M2/06-the-citric-acid-cycle
+  home: M2/06-the-citric-acid-cycle/02-from-pyruvate-to-acetyl
   prerequisites: [acetyl-coa]
 - id: anaplerotic-reaction
   term:
     en: anaplerotic reaction
   forms:
     en: [anaplerotic reactions]
-  home: M2/06-the-citric-acid-cycle
+  home: M2/06-the-citric-acid-cycle/06-parts-taken-out-and-put-back
   prerequisites: [citric-acid-cycle]
 - id: electron-transport-chain
   term:
     en: electron transport chain
   forms:
     en: [electron transport chains, respiratory chain, respiratory chains]
-  home: M2/07-the-respiratory-chain
+  home: M2/07-the-respiratory-chain/01-a-folded-room-for-oxygen
   prerequisites: [electron-carrier, mitochondrion]
 - id: ubiquinone
   term:
     en: ubiquinone
-  home: M2/07-the-respiratory-chain
+  home: M2/07-the-respiratory-chain/01-a-folded-room-for-oxygen
   prerequisites: [electron-transport-chain]
 - id: cytochrome
   term:
     en: cytochrome
   forms:
     en: [cytochromes]
-  home: M2/07-the-respiratory-chain
+  home: M2/07-the-respiratory-chain/01-a-folded-room-for-oxygen
   prerequisites: [electron-transport-chain]
 - id: oxidative-phosphorylation
   term:
     en: oxidative phosphorylation
-  home: M2/07-the-respiratory-chain
+  home: M2/07-the-respiratory-chain/03-protons-moved-and-protons-back
   prerequisites: [electron-transport-chain]
 - id: electron-shuttle
   term:
     en: electron shuttle
   forms:
     en: [electron shuttles]
-  home: M2/07-the-respiratory-chain
+  home: M2/07-the-respiratory-chain/05-a-shuttle-for-the-electrons-outside
   prerequisites: [electron-transport-chain]
 - id: p-o-ratio
   term:
     en: P/O ratio
   forms:
     en: [P/O ratios]
-  home: M2/07-the-respiratory-chain
+  home: M2/07-the-respiratory-chain/03-protons-moved-and-protons-back
   prerequisites: [oxidative-phosphorylation]
 - id: uncoupler
   term:
     en: uncoupler
   forms:
     en: [uncouplers]
-  home: M2/07-the-respiratory-chain
+  home: M2/07-the-respiratory-chain/06-when-the-chain-stands-still
   prerequisites: [oxidative-phosphorylation]
 - id: carbon-fixation
   term:
     en: carbon fixation
     vi: cố định carbon
-  home: M2/08-sugar-from-air
+  home: M2/08-sugar-from-air/02-one-carbon-joins-five
   prerequisites: []
 - id: rubisco
   term:
     en: rubisco
     vi: rubisco
-  home: M2/08-sugar-from-air
+  home: M2/08-sugar-from-air/02-one-carbon-joins-five
   prerequisites: [carbon-fixation]
 - id: gluconeogenesis
   term:
