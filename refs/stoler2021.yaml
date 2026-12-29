@@ -1,0 +1,12 @@
+key: stoler2021
+type: article
+authors: [N. Stoler, A. Nekrutenko]
+title: 'Sequencing error profiles of Illumina sequencing instruments'
+journal: 'NAR genomics and bioinformatics'
+volume: 3
+number: '1'
+year: 2021
+pages: 'lqab019'
+doi: 10.1093/nargab/lqab019
+open: true
+note: 'Error rates of short reads by machine in 1,943 public data sets.'

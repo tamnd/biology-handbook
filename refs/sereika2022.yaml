@@ -1,0 +1,12 @@
+key: sereika2022
+type: article
+authors: [M. Sereika, R. H. Kirkegaard, S. M. Karst, T. Y. Michaelsen, E. A. Sørensen, R. D. Wollenberg, M. Albertsen]
+title: 'Oxford Nanopore R10.4 long-read sequencing enables the generation of near-finished bacterial genomes from pure cultures and metagenomes without short-read or reference polishing'
+journal: 'Nature methods'
+volume: 19
+number: '7'
+year: 2022
+pages: '823-826'
+doi: 10.1038/s41592-022-01539-7
+open: true
+note: 'The change from one pore to the next, measured on a mixture of known microbes.'

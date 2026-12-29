@@ -1,0 +1,12 @@
+key: oneill2013
+type: article
+authors: ['Kieran O''Neill', Nima Aghaeepour, Josef Špidlen, Ryan Brinkman]
+title: 'Flow cytometry bioinformatics'
+journal: 'PLoS Computational Biology'
+volume: 9
+number: 12
+year: 2013
+pages: 'e1003365'
+doi: 10.1371/journal.pcbi.1003365
+open: true
+note: 'Read for spillover, for the samples with one dye each and for gates in a row.'

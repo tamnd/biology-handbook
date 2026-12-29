@@ -1,0 +1,12 @@
+key: wenger2019
+type: article
+authors: [A. M. Wenger, P. Peluso, W. J. Rowell, P. C. Chang, R. J. Hall, G. T. Concepcion, J. Ebler, A. Fungtammasan, A. Kolesnikov, N. D. Olson, others]
+title: 'Accurate circular consensus long-read sequencing improves variant detection and assembly of a human genome'
+journal: 'Nature biotechnology'
+volume: 37
+number: '10'
+year: 2019
+pages: '1155-1162'
+doi: 10.1038/s41587-019-0217-9
+open: true
+note: 'Circles read many times and the errors that are left, by kind.'

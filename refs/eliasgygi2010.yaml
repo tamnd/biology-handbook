@@ -1,0 +1,11 @@
+key: eliasgygi2010
+type: chapter
+authors: [Joshua E. Elias, Steven P. Gygi]
+title: 'Target-decoy search strategy for mass spectrometry-based proteomics'
+journal: 'Methods in Molecular Biology'
+volume: 604
+year: 2010
+pages: '55-71'
+doi: 10.1007/978-1-60761-444-9_5
+open: true
+note: 'How to make the decoys, what must be assumed, and what the count of decoys cannot say about one match.'

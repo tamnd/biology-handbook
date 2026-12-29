@@ -54,6 +54,13 @@ number of letters in a read: số chữ cái của một đoạn đọc
 
 isoelectric point: điểm đẳng điện
 
+# F7 Laboratory Methods
+
+absorbance: độ hấp thụ
+share of the light that gets through: phần ánh sáng đi qua được
+molar absorption coefficient: hệ số hấp thụ mol
+length of the way of the light through a sample: độ dài đường đi của ánh sáng qua mẫu
+
 # M1 Proteins and Enzymes
 
 rate of an enzyme reaction: tốc độ phản ứng enzyme
@@ -501,6 +508,54 @@ share of the enzyme without a phosphate: phần enzyme không gắn phosphate
 
 inhibition constant: hằng số ức chế
 concentration of the free inhibitor: nồng độ của chất ức chế tự do
+width of a small ball that settles: chiều rộng của hạt tròn nhỏ đang lắng
+speed of settling: tốc độ lắng
+distance from the axis of a rotor: khoảng cách tới trục của rotor
+turns in each unit of time: số vòng quay trong mỗi đơn vị thời gian
+angular speed of a rotor: tốc độ góc của rotor
+sedimentation coefficient: hệ số lắng
+acceleration towards the axis: gia tốc hướng về trục
+strength of gravity: độ lớn của trọng lực
+time of settling: thời gian lắng
+depth of the liquid: độ sâu của chất lỏng
+relative centrifugal force: lực li tâm tương đối
+force left after buoyancy: phần lực còn lại sau lực đẩy nổi
+viscosity of the liquid: độ nhớt của chất lỏng
+
+# F7, Chapter 6
+
+chance that a molecule is in the liquid in one step: xác suất một phân tử ở trong chất lỏng trong một bước
+number of theoretical plates: số đĩa lí thuyết
+standard deviation of a peak in volume: độ lệch chuẩn của một đỉnh tính theo thể tích
+width of a peak at its base: độ rộng của một đỉnh ở đáy
+width of the first peak at its base: độ rộng của đỉnh thứ nhất ở đáy
+width of the second peak at its base: độ rộng của đỉnh thứ hai ở đáy
+mass of a protein as a number of g/mol: khối lượng của một protein, số đo bằng g/mol
+concentration of free hooks: nồng độ của các móc tự do
+resolution of two peaks: độ phân giải của hai đỉnh
+number of equal sections of a column: số đoạn bằng nhau của một cột
+chance that a molecule is copied in one round: xác suất để một phân tử được sao chép trong một vòng
+number of rounds of copying: số vòng sao chép
+number of cycles for a factor of ten: số chu kì ứng với một bậc mười lần
+number of molecules at the start of the copying: số phân tử lúc bắt đầu sao chép
+number of molecules at the start of one round: số phân tử lúc bắt đầu một vòng
+number of molecules at the threshold: số phân tử tại ngưỡng
+quantification cycle: chu kì định lượng
+mean number of molecules in a well: số phân tử trung bình trong một giếng
+number of wells: số giếng
+share of dark wells: tỉ lệ giếng tối
+small number in a proof: số nhỏ trong một chứng minh
+share of bright cells in a culture: tỉ lệ tế bào sáng trong một mẻ nuôi
+light of a bright cell: ánh sáng của một tế bào sáng
+light of a dark cell: ánh sáng của một tế bào tối
+mean light of the cells of a culture: ánh sáng trung bình của các tế bào trong một mẻ nuôi
+light from the green dye: ánh sáng từ thuốc nhuộm lục
+light from the yellow dye: ánh sáng từ thuốc nhuộm vàng
+reading of the green window: số đọc của cửa sổ lục
+reading of the yellow window: số đọc của cửa sổ vàng
+number of elementary charges of an ion: số điện tích nguyên tố của một ion
+mass of a molecule in daltons: khối lượng của một phân tử, tính bằng dalton
+mass of an ion in daltons: khối lượng của một ion, tính bằng dalton
 
 # M2, Chapter 4
 

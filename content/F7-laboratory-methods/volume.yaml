@@ -1,0 +1,30 @@
+code: F7
+title: Laboratory Methods
+slug: laboratory-methods
+description: >-
+  Nobody has seen a single protein molecule with bare eyes. We know proteins from bands on a gel, dots on a plot and peaks on a chart, and each of these can mislead. This volume explains how the common methods of a laboratory work: spinning, columns, gels, light, the copying, joining and reading of DNA, antibodies, mass spectra and single cells. Of each method it asks which physical fact it uses, what a good result looks like, and which control would catch a false one. It teaches you to read and judge evidence, and it is not a bench manual.
+level: undergraduate
+year: 2
+budget: 420
+prerequisites: [M1, F4]
+math3: []
+physics3: []
+lean_lib: F7
+status: draft
+chapters:
+  - 01-from-sample-to-number
+  - 02-controls-for-a-method
+  - 03-knowing-your-material
+  - 04-safe-and-correct
+  - 05-spinning
+  - 06-columns
+  - 07-gels
+  - 08-light-as-a-ruler
+  - 09-copying
+  - 10-joining
+  - 11-reading-the-order
+  - 12-interfering
+  - 13-antibodies
+  - 14-weighing
+  - 15-one-cell-at-a-time
+  - 16-reading-a-methods-section

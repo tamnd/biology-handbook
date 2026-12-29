@@ -1,0 +1,12 @@
+key: kircher2009
+type: article
+authors: [M. Kircher, U. Stenzel, J. Kelso]
+title: 'Improved base calling for the Illumina Genome Analyzer using machine learning strategies'
+journal: 'Genome biology'
+volume: 10
+number: '8'
+year: 2009
+pages: 'R83'
+doi: 10.1186/gb-2009-10-8-r83
+open: true
+note: 'Rates at which the copies of a cluster fall out of step.'

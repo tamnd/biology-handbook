@@ -1,0 +1,12 @@
+key: smith1986
+type: article
+authors: [L. M. Smith, J. Z. Sanders, R. J. Kaiser, P. Hughes, C. Dodd, C. R. Connell, C. Heiner, S. B. Kent, L. E. Hood]
+title: 'Fluorescence detection in automated DNA sequence analysis'
+journal: 'Nature'
+volume: 321
+number: '6071'
+year: 1986
+pages: '674-679'
+doi: 10.1038/321674a0
+open: false
+note: 'Four colours on the primers, one lane, read by a computer. Read as an abstract only.'

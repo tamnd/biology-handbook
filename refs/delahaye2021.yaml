@@ -1,0 +1,12 @@
+key: delahaye2021
+type: article
+authors: [C. Delahaye, J. Nicolas]
+title: 'Sequencing DNA with nanopores: Troubles and biases'
+journal: 'PloS one'
+volume: 16
+number: '10'
+year: 2021
+pages: 'e0257521'
+doi: 10.1371/journal.pone.0257521
+open: true
+note: 'Errors of nanopore reads by kind and by run length.'

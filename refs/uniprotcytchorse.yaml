@@ -1,0 +1,9 @@
+key: uniprotcytchorse
+type: database
+authors: [UniProt Consortium]
+title: 'CYC_HORSE, Cytochrome c, entry P00004'
+publisher: UniProt
+year: 2026
+url: https://www.uniprot.org/uniprotkb/P00004
+open: true
+note: 'The sequence used in this chapter to compute the charge at each pH.'

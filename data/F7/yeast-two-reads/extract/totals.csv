@@ -1,0 +1,11 @@
+what,short,long
+reads,228578,353
+letters,34515278,3424075
+reads placed,184544,295
+letters compared,25904293,2719483
+changed,34309,5181
+no letter,7,0
+lost in a run,170,1362
+added in a run,115,785
+lost,135,1286
+added,59,855

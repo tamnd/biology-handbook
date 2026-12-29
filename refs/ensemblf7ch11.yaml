@@ -1,0 +1,9 @@
+key: ensemblf7ch11
+type: database
+authors: [Ensembl]
+title: 'Ensembl release 116, genome R64-1-1 of Saccharomyces cerevisiae S288C'
+publisher: EMBL-EBI
+url: https://www.ensembl.org/Saccharomyces_cerevisiae/Info/Index
+year: 2026
+open: true
+note: 'The known sequence, 12,157,105 letters with the mitochondrial DNA, taken on 2026-12-29.'

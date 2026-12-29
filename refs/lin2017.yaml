@@ -1,0 +1,11 @@
+key: lin2017
+type: article
+authors: [Ann Lin, Christopher J. Giuliano, Nicole M. Sayles, Jason M. Sheltzer]
+title: 'CRISPR/Cas9 mutagenesis invalidates a putative cancer dependency targeted in on-going clinical trials'
+journal: 'eLife'
+volume: 6
+year: 2017
+pages: 'e24179'
+doi: 10.7554/eLife.24179
+open: true
+note: 'Seven guides against the gene of the kinase MELK did not slow the growth of cancer cell lines in common culture, and a drug against MELK still worked in cells without it.'

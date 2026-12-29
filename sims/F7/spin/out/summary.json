@@ -1,0 +1,65 @@
+{
+  "made_up_numbers": true,
+  "minutes": 10,
+  "simulated": true,
+  "speeds": [
+    {
+      "particles": [
+        {
+          "coefficient_svedberg": 486111.1111,
+          "diameter_um": 5,
+          "minutes_until_all_are_down": 0.873,
+          "name": "large",
+          "share_in_the_pellet": 1
+        },
+        {
+          "coefficient_svedberg": 19444.4444,
+          "diameter_um": 1,
+          "minutes_until_all_are_down": 21.8258,
+          "name": "middle",
+          "share_in_the_pellet": 0.4894
+        },
+        {
+          "coefficient_svedberg": 194.4444,
+          "diameter_um": 0.1,
+          "minutes_until_all_are_down": 2182.5836,
+          "name": "small",
+          "share_in_the_pellet": 0.0052
+        }
+      ],
+      "relative_force_bottom": 905.7776,
+      "relative_force_middle": 805.1356,
+      "relative_force_surface": 704.4937,
+      "rpm": 3000
+    },
+    {
+      "particles": [
+        {
+          "coefficient_svedberg": 486111.1111,
+          "diameter_um": 5,
+          "minutes_until_all_are_down": 0.2183,
+          "name": "large",
+          "share_in_the_pellet": 1
+        },
+        {
+          "coefficient_svedberg": 19444.4444,
+          "diameter_um": 1,
+          "minutes_until_all_are_down": 5.4565,
+          "name": "middle",
+          "share_in_the_pellet": 1
+        },
+        {
+          "coefficient_svedberg": 194.4444,
+          "diameter_um": 0.1,
+          "minutes_until_all_are_down": 545.6459,
+          "name": "small",
+          "share_in_the_pellet": 0.0207
+        }
+      ],
+      "relative_force_bottom": 3623.1104,
+      "relative_force_middle": 3220.5426,
+      "relative_force_surface": 2817.9748,
+      "rpm": 6000
+    }
+  ]
+}

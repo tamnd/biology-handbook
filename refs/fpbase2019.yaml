@@ -1,0 +1,12 @@
+key: fpbase2019
+type: article
+authors: ['Talley J. Lambert']
+title: 'FPbase: a community-editable fluorescent protein database'
+journal: 'Nature Methods'
+volume: 16
+number: 4
+year: 2019
+pages: '277-278'
+doi: 10.1038/s41592-019-0352-8
+open: false
+note: 'The colours and yields of jellyfish GFP and of EGFP were read in the database.'

@@ -1,0 +1,83 @@
+{
+  "after_the_last_cycle": [
+    {
+      "expected": 230466618,
+      "expected_spread_share": 0.2294,
+      "fewest": 57168944,
+      "mean": 231318374,
+      "most": 322551134,
+      "spread_share": 0.2192,
+      "start": 1
+    },
+    {
+      "expected": 2304666179,
+      "expected_spread_share": 0.0725,
+      "fewest": 1717971483,
+      "mean": 2308356457,
+      "most": 2730178690,
+      "spread_share": 0.0723,
+      "start": 10
+    },
+    {
+      "expected": 230466617897,
+      "expected_spread_share": 0.0073,
+      "fewest": 225327820739,
+      "mean": 230502665892,
+      "most": 235499476652,
+      "spread_share": 0.0073,
+      "start": 1000
+    }
+  ],
+  "cycles": 30,
+  "cycles_for_a_tenfold_dilution": 3.5874,
+  "cycles_for_a_tenfold_dilution_at_p_1": 3.3219,
+  "dilution": [
+    {
+      "start": 1000000,
+      "cycle": 14.3496,
+      "spread": 0.0003,
+      "cycle_at_p_1": 13.2877
+    },
+    {
+      "start": 100000,
+      "cycle": 17.9369,
+      "spread": 0.0011,
+      "cycle_at_p_1": 16.6096
+    },
+    {
+      "start": 10000,
+      "cycle": 21.5245,
+      "spread": 0.0037,
+      "cycle_at_p_1": 19.9316
+    },
+    {
+      "start": 1000,
+      "cycle": 25.1121,
+      "spread": 0.0112,
+      "cycle_at_p_1": 23.2535
+    },
+    {
+      "start": 100,
+      "cycle": 28.698,
+      "spread": 0.0345,
+      "cycle_at_p_1": 26.5754
+    },
+    {
+      "start": 10,
+      "cycle": 32.2973,
+      "spread": 0.1163,
+      "cycle_at_p_1": 29.8974
+    },
+    {
+      "start": 1,
+      "cycle": 35.9131,
+      "spread": 0.4309,
+      "cycle_at_p_1": 33.2193
+    }
+  ],
+  "p": 0.9,
+  "seed": 20270101,
+  "simulated": true,
+  "threshold": 10000000000,
+  "tubes": 1000
+}

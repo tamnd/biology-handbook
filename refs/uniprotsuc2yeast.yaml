@@ -1,0 +1,9 @@
+key: uniprotsuc2yeast
+type: database
+authors: [UniProt Consortium]
+title: 'INV2_YEAST, Invertase 2, entry P00724'
+publisher: UniProt
+year: 2026
+url: https://www.uniprot.org/uniprotkb/P00724
+open: true
+note: '532 residues and a mass of 60,639, with 13 places that carry sugar.'

@@ -1,0 +1,12 @@
+key: kozlowski2016
+type: article
+authors: [Lukasz P. Kozlowski]
+title: 'IPC: Isoelectric Point Calculator'
+journal: Biology Direct
+volume: 11
+number: 1
+year: 2016
+pages: '55'
+doi: 10.1186/s13062-016-0159-9
+open: true
+note: 'A program and a set of acid constants that give the isoelectric point from a sequence.'

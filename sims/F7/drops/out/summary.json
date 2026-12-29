@@ -1,0 +1,86 @@
+{
+  "mean_at_which_half_are_empty": 0.6931,
+  "means": [
+    {
+      "mean": 0.1,
+      "molecules": 2000,
+      "empty_share": 0.9048374999999995,
+      "expected_empty_share": 0.9048351558698327,
+      "e_to_minus_m": 0.9048374180359595,
+      "mean_computed_back": 0.10000004321941205,
+      "spread": 0.0005179584279614768,
+      "spread_with_a_sample_by_chance": 0.0022022623218981765,
+      "runs_with_no_empty_well": 0
+    },
+    {
+      "mean": 0.5,
+      "molecules": 10000,
+      "empty_share": 0.6065991250000006,
+      "expected_empty_share": 0.6065230778740325,
+      "e_to_minus_m": 0.6065306597126334,
+      "mean_computed_back": 0.4998907874196512,
+      "spread": 0.002709272355250385,
+      "spread_with_a_sample_by_chance": 0.005619710530800299,
+      "runs_with_no_empty_well": 0
+    },
+    {
+      "mean": 0.69,
+      "molecules": 13800,
+      "empty_share": 0.50168025,
+      "expected_empty_share": 0.5015674166650629,
+      "e_to_minus_m": 0.5015760690660556,
+      "mean_computed_back": 0.6897994480017111,
+      "spread": 0.003782089849915045,
+      "spread_with_a_sample_by_chance": 0.0070035750999678185,
+      "runs_with_no_empty_well": 0
+    },
+    {
+      "mean": 1,
+      "molecules": 20000,
+      "empty_share": 0.3678574999999999,
+      "expected_empty_share": 0.3678702439937896,
+      "e_to_minus_m": 0.36787944117144233,
+      "mean_computed_back": 1.0000777307652196,
+      "spread": 0.006021293893588993,
+      "spread_with_a_sample_by_chance": 0.009035064583994288,
+      "runs_with_no_empty_well": 0
+    },
+    {
+      "mean": 2,
+      "molecules": 40000,
+      "empty_share": 0.13541225000000004,
+      "expected_empty_share": 0.13532851641605032,
+      "e_to_minus_m": 0.1353352832366127,
+      "mean_computed_back": 1.9995294181961751,
+      "spread": 0.014013996300900059,
+      "spread_with_a_sample_by_chance": 0.017560015454374474,
+      "runs_with_no_empty_well": 0
+    },
+    {
+      "mean": 4,
+      "molecules": 80000,
+      "empty_share": 0.018365624999999997,
+      "expected_empty_share": 0.018313807355369197,
+      "e_to_minus_m": 0.01831563888873418,
+      "mean_computed_back": 3.9985034235547716,
+      "spread": 0.04963620940711652,
+      "spread_with_a_sample_by_chance": 0.05237886680535062,
+      "runs_with_no_empty_well": 0
+    },
+    {
+      "mean": 6,
+      "molecules": 120000,
+      "empty_share": 0.00247275,
+      "expected_empty_share": 0.002478380379331463,
+      "e_to_minus_m": 0.0024787521766663585,
+      "mean_computed_back": 6.01189032145822,
+      "spread": 0.13819834897455677,
+      "spread_with_a_sample_by_chance": 0.15076858285772782,
+      "runs_with_no_empty_well": 0
+    }
+  ],
+  "runs": 400,
+  "seed": 20270101,
+  "simulated": true,
+  "wells": 20000
+}

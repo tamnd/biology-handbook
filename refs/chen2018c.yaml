@@ -1,0 +1,12 @@
+key: chen2018c
+type: article
+authors: [S. Chen, Y. Zhou, Y. Chen, J. Gu]
+title: 'fastp: an ultra-fast all-in-one FASTQ preprocessor'
+journal: 'Bioinformatics'
+volume: 34
+number: '17'
+year: 2018
+pages: 'i884-i890'
+doi: 10.1093/bioinformatics/bty560
+open: true
+note: 'A cleaning program for reads. It tells why two-colour machines write G when no light comes.'

@@ -1,0 +1,12 @@
+key: eng1994
+type: article
+authors: [Jimmy K. Eng, Ashley L. McCormack, John R. Yates]
+title: 'An approach to correlate tandem mass spectral data of peptides with amino acid sequences in a protein database'
+journal: 'Journal of the American Society for Mass Spectrometry'
+volume: 5
+number: 11
+year: 1994
+pages: '976-989'
+doi: 10.1016/1044-0305(94)80016-2
+open: false
+note: 'The spectrum of a peptide is compared with the calculated spectra of all sequences of nearly the same mass in a database. Tested with the proteins of Escherichia coli and of yeast.'

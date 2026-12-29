@@ -1,0 +1,12 @@
+key: roederer2001
+type: article
+authors: [Mario Roederer]
+title: 'Spectral compensation for flow cytometry: visualization artifacts, limitations, and caveats'
+journal: 'Cytometry'
+volume: 45
+number: 3
+year: 2001
+pages: '194-205'
+doi: '10.1002/1097-0320(20011101)45:3<194::AID-CYTO1163>3.0.CO;2-C'
+open: false
+note: 'Why the cloud stays wide after a right correction: light is counted in portions. Used from the abstract.'

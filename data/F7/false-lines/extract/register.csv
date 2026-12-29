@@ -1,0 +1,12 @@
+table,what,lines
+1,"false lines, no true stock known",560
+2,"false lines, a true stock is known",48
+1,"label says human, cells are human",480
+1,"label says human, cells are not human",31
+1,cells are HeLa,141
+1,cells are T-24,19
+1,cells are M14,18
+1,cells are HT-29,16
+1,cells are U-937,12
+1,cells are K-562,10
+1,true line unknown,57

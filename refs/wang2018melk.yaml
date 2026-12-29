@@ -1,0 +1,11 @@
+key: wang2018melk
+type: article
+authors: [Yubao Wang, Ben B. Li, Jing Li, Thomas M. Roberts, Jean J. Zhao]
+title: 'A Conditional Dependency on MELK for the Proliferation of Triple-Negative Breast Cancer Cells'
+journal: 'iScience'
+volume: 9
+year: 2018
+pages: '149-160'
+doi: 10.1016/j.isci.2018.10.015
+open: true
+note: 'Loss of MELK hardly mattered when many cells were seeded, and it mattered much when few were seeded, with small RNAs and with Cas9.'

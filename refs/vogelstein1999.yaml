@@ -1,0 +1,12 @@
+key: vogelstein1999
+type: article
+authors: [Bert Vogelstein, Kenneth W. Kinzler]
+title: Digital PCR
+journal: Proceedings of the National Academy of Sciences of the United States of America
+volume: 96
+number: 16
+year: 1999
+pages: '9236-9241'
+doi: 10.1073/pnas.96.16.9236
+open: true
+note: "Single molecules set apart by thinning and copied each by itself. The paper that gave the method its name."

@@ -1,0 +1,12 @@
+key: robin2020
+type: article
+authors: [Thibault Robin, Amanda Capes-Davis, Amos Bairoch]
+title: 'CLASTR: The Cellosaurus STR similarity search tool - A precious help for cell line authentication'
+journal: International Journal of Cancer
+volume: 146
+number: 5
+year: 2020
+pages: '1299-1306'
+doi: 10.1002/ijc.32639
+open: false
+note: 'The search tool, with the formula of the match that this chapter uses.'

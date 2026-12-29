@@ -313,6 +313,29 @@
   unit: 1
   home: M1/02-twenty-side-chains
 
+# F7 Laboratory Methods
+
+- symbol: A
+  name: absorbance
+  dim: 1
+  unit: 1
+  home: F7/08-light-as-a-ruler
+- symbol: T
+  name: share of the light that gets through
+  dim: 1
+  unit: 1
+  home: F7/08-light-as-a-ruler
+- symbol: '\varepsilon'
+  name: molar absorption coefficient
+  dim: L^2 N^-1
+  unit: L/(mol cm)
+  home: F7/08-light-as-a-ruler
+- symbol: '\ell'
+  name: length of the way of the light through a sample
+  dim: L
+  unit: cm
+  home: F7/08-light-as-a-ruler
+
 # F5, Chapter 12, Small numbers
 
 - symbol: 't'
@@ -840,6 +863,240 @@
   dim: 1
   unit: 1
   home: M1/15-switching-enzymes-on-and-off
+
+# F7, Chapter 5, Spinning
+
+- symbol: 'd'
+  name: width of a small ball that settles
+  dim: L
+  unit: m
+  home: F7/05-spinning
+- symbol: 'v'
+  name: speed of settling
+  dim: L T^-1
+  unit: m/s
+  home: F7/05-spinning
+- symbol: 'r'
+  name: distance from the axis of a rotor
+  dim: L
+  unit: m
+  home: F7/05-spinning
+- symbol: 'n'
+  name: turns in each unit of time
+  dim: T^-1
+  unit: 1/s
+  home: F7/05-spinning
+- symbol: '\omega'
+  name: angular speed of a rotor
+  dim: T^-1
+  unit: 1/s
+  home: F7/05-spinning
+- symbol: 's'
+  name: sedimentation coefficient
+  dim: T
+  unit: s
+  home: F7/05-spinning
+- symbol: 'a'
+  name: acceleration towards the axis
+  dim: L T^-2
+  unit: m/s^2
+  home: F7/05-spinning
+- symbol: 'g'
+  name: strength of gravity
+  dim: L T^-2
+  unit: m/s^2
+  home: F7/05-spinning
+- symbol: 't'
+  name: time of settling
+  dim: T
+  unit: s
+  home: F7/05-spinning
+- symbol: 'h'
+  name: depth of the liquid
+  dim: L
+  unit: m
+  home: F7/05-spinning
+- symbol: 'G'
+  name: relative centrifugal force
+  dim: 1
+  unit: 1
+  home: F7/05-spinning
+- symbol: 'F'
+  name: force left after buoyancy
+  dim: M L T^-2
+  unit: N
+  home: F7/05-spinning
+- symbol: '\eta'
+  name: viscosity of the liquid
+  dim: M L^-1 T^-1
+  unit: Pa s
+  home: F7/05-spinning
+- symbol: p
+  name: chance that a molecule is in the liquid in one step
+  dim: 1
+  unit: 1
+  home: F7/06-columns
+- symbol: 'N'
+  name: number of theoretical plates
+  dim: 1
+  unit: 1
+  home: F7/06-columns
+- symbol: '\sigma'
+  name: standard deviation of a peak in volume
+  dim: L^3
+  unit: mL
+  home: F7/06-columns
+- symbol: w
+  name: width of a peak at its base
+  dim: L^3
+  unit: mL
+  home: F7/06-columns
+- symbol: w_1
+  name: width of the first peak at its base
+  dim: L^3
+  unit: mL
+  home: F7/06-columns
+- symbol: w_2
+  name: width of the second peak at its base
+  dim: L^3
+  unit: mL
+  home: F7/06-columns
+- symbol: M
+  name: mass of a protein as a number of g/mol
+  dim: 1
+  unit: 1
+  home: F7/06-columns
+- symbol: L
+  name: concentration of free hooks
+  dim: N L^-3
+  unit: mmol/L
+  home: F7/06-columns
+- symbol: 'R_\mathrm{s}'
+  name: resolution of two peaks
+  dim: 1
+  unit: 1
+  home: F7/06-columns
+- symbol: 'k'
+  name: number of equal sections of a column
+  dim: 1
+  unit: 1
+  home: F7/06-columns
+
+# F7, Chapter 9, Copying
+
+- symbol: 'p'
+  name: chance that a molecule is copied in one round
+  dim: 1
+  unit: 1
+  home: F7/09-copying
+- symbol: 'n'
+  name: number of rounds of copying
+  dim: 1
+  unit: 1
+  home: F7/09-copying
+- symbol: 'k'
+  name: number of cycles for a factor of ten
+  dim: 1
+  unit: 1
+  home: F7/09-copying
+- symbol: 'N'
+  name: number of molecules at the start of the copying
+  dim: 1
+  unit: 1
+  home: F7/09-copying
+- symbol: 'M'
+  name: number of molecules at the start of one round
+  dim: 1
+  unit: 1
+  home: F7/09-copying
+- symbol: 'T'
+  name: number of molecules at the threshold
+  dim: 1
+  unit: 1
+  home: F7/09-copying
+- symbol: 'C_q'
+  name: quantification cycle
+  dim: 1
+  unit: 1
+  home: F7/09-copying
+- symbol: 'm'
+  name: mean number of molecules in a well
+  dim: 1
+  unit: 1
+  home: F7/09-copying
+- symbol: 'w'
+  name: number of wells
+  dim: 1
+  unit: 1
+  home: F7/09-copying
+- symbol: 's'
+  name: share of dark wells
+  dim: 1
+  unit: 1
+  home: F7/09-copying
+- symbol: 'x'
+  name: small number in a proof
+  dim: 1
+  unit: 1
+  home: F7/09-copying
+- symbol: 'p'
+  name: share of bright cells in a culture
+  dim: 1
+  unit: 1
+  home: F7/15-one-cell-at-a-time
+- symbol: 'h'
+  name: light of a bright cell
+  dim: 1
+  unit: 1
+  home: F7/15-one-cell-at-a-time
+- symbol: 'l'
+  name: light of a dark cell
+  dim: 1
+  unit: 1
+  home: F7/15-one-cell-at-a-time
+- symbol: 'm'
+  name: mean light of the cells of a culture
+  dim: 1
+  unit: 1
+  home: F7/15-one-cell-at-a-time
+- symbol: 'g'
+  name: light from the green dye
+  dim: 1
+  unit: 1
+  home: F7/15-one-cell-at-a-time
+- symbol: 'y'
+  name: light from the yellow dye
+  dim: 1
+  unit: 1
+  home: F7/15-one-cell-at-a-time
+- symbol: 'G'
+  name: reading of the green window
+  dim: 1
+  unit: 1
+  home: F7/15-one-cell-at-a-time
+- symbol: 'Y'
+  name: reading of the yellow window
+  dim: 1
+  unit: 1
+  home: F7/15-one-cell-at-a-time
+
+# F7, Chapter 14, Weighing
+
+- symbol: z
+  name: number of elementary charges of an ion
+  dim: 1
+  unit: 1
+  home: F7/14-weighing
+- symbol: M
+  name: mass of a molecule in daltons
+  dim: 1
+  unit: 1
+  home: F7/14-weighing
+- symbol: m
+  name: mass of an ion in daltons
+  dim: 1
+  unit: 1
+  home: F7/14-weighing
 
 # M2 Metabolism, Chapter 4
 
