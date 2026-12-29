@@ -87,20 +87,20 @@
     vi: enzyme
   forms:
     en: [enzymes]
-  home: M1/10-how-enzymes-speed-up-reactions
+  home: M1/10-how-enzymes-speed-up-reactions/01-enzyme-in-a-crystal
   prerequisites: [tertiary-structure]
   first_met: S16
 - id: michaelis-menten-equation
   term:
     en: Michaelis-Menten equation
     vi: phương trình Michaelis-Menten
-  home: M1/11-measuring-speed
+  home: M1/11-measuring-speed/03-speed-law-of-the-steady-state
   prerequisites: [enzyme]
 - id: michaelis-constant
   term:
     en: Michaelis constant
     vi: hằng số Michaelis
-  home: M1/11-measuring-speed
+  home: M1/11-measuring-speed/04-half-speed-and-top-speed
   prerequisites: [michaelis-menten-equation]
 - id: competitive-inhibitor
   term:
@@ -279,64 +279,64 @@
 - id: enzyme-specificity
   term:
     en: enzyme specificity
-  home: M1/10-how-enzymes-speed-up-reactions
+  home: M1/10-how-enzymes-speed-up-reactions/04-enzyme-and-its-substrate
   prerequisites: [enzyme]
 - id: rate-enhancement
   term:
     en: rate enhancement
   forms:
     en: [rate enhancements]
-  home: M1/10-how-enzymes-speed-up-reactions
+  home: M1/10-how-enzymes-speed-up-reactions/02-enzyme-changes-the-time
   prerequisites: [enzyme, rate-constant]
 - id: induced-fit
   term:
     en: induced fit
-  home: M1/10-how-enzymes-speed-up-reactions
+  home: M1/10-how-enzymes-speed-up-reactions/04-enzyme-and-its-substrate
   prerequisites: [enzyme-specificity]
 - id: turnover-number
   term:
     en: turnover number
   forms:
     en: [turnover numbers]
-  home: M1/11-measuring-speed
+  home: M1/11-measuring-speed/05-speed-of-one-enzyme
   prerequisites: [michaelis-menten-equation]
 - id: catalytic-efficiency
   term:
     en: catalytic efficiency
   forms:
     en: [catalytic efficiencies]
-  home: M1/11-measuring-speed
+  home: M1/11-measuring-speed/05-speed-of-one-enzyme
   prerequisites: [turnover-number, michaelis-constant]
 - id: acid-base-catalysis
   term:
     en: acid-base catalysis
-  home: M1/12-inside-the-active-site
+  home: M1/12-inside-the-active-site/01-what-side-chains-can-do
   prerequisites: [enzyme, side-chain, pka]
 - id: covalent-catalysis
   term:
     en: covalent catalysis
-  home: M1/12-inside-the-active-site
+  home: M1/12-inside-the-active-site/01-what-side-chains-can-do
   prerequisites: [enzyme, side-chain, nucleophile]
 - id: acyl-enzyme
   term:
     en: acyl-enzyme
   forms:
     en: [acyl-enzymes]
-  home: M1/12-inside-the-active-site
+  home: M1/12-inside-the-active-site/02-the-burst-of-chymotrypsin
   prerequisites: [covalent-catalysis, acyl-transfer]
 - id: catalytic-triad
   term:
     en: catalytic triad
   forms:
     en: [catalytic triads]
-  home: M1/12-inside-the-active-site
+  home: M1/12-inside-the-active-site/03-the-catalytic-triad
   prerequisites: [enzyme, side-chain]
 - id: oxyanion-hole
   term:
     en: oxyanion hole
   forms:
     en: [oxyanion holes]
-  home: M1/12-inside-the-active-site
+  home: M1/12-inside-the-active-site/04-chymotrypsin-in-six-steps
   prerequisites: [catalytic-triad, tetrahedral-intermediate]
 - id: cofactor
   term:

@@ -1,0 +1,7 @@
+title: Measuring speed
+budget: 30
+concepts: [michaelis-menten-equation, michaelis-constant, turnover-number, catalytic-efficiency]
+figures: [m1-11-opening-plate, m1-11-chapter-map, m1-11-progress, m1-11-busy-enzymes, m1-11-one-round, m1-11-flat-complex, m1-11-two-sugar-enzymes, m1-11-same-half-point, m1-11-turnover-scale, m1-11-straight-lines, m1-11-summary]
+sims: [mm]
+data: [michaelis-menten-1913]
+sources: [bareven2011, bennett2009, blacklow1988, briggs1925, buzrul2026, chance1943, chang2021, davidi2016, deluca2015, dowd1965, eisenthal2007, english2006, flamholz2019, holling1959, johnson2011, jones2010, lineweaver1934, matschinsky2019, michaelis1913, milo2015, nelson2021, swainston2018, uniprotrubisco, zhou2016]
