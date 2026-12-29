@@ -165,7 +165,7 @@
     vi: lịch sử đời sống
   forms:
     en: [life histories]
-  home: L1/05-life-histories
+  home: L1/05-life-histories/01-a-life-on-one-line
   prerequisites: []
 - id: life-history-trade-off
   term:
@@ -173,71 +173,71 @@
     vi: đánh đổi trong lịch sử đời sống
   forms:
     en: [trade-offs in a life history, life-history trade-off, life-history trade-offs]
-  home: L1/05-life-histories
+  home: L1/05-life-histories/02-the-price-of-one-more-egg
   prerequisites: [life-history]
 - id: per-head-growth-rate
   term:
     en: growth rate per head
   forms:
     en: [growth rates per head]
-  home: L1/06-numbers-that-grow
+  home: L1/06-numbers-that-grow/01-a-cup-of-duckweed
   prerequisites: [abundance]
 - id: immigration
   term:
     en: immigration
-  home: L1/06-numbers-that-grow
+  home: L1/06-numbers-that-grow/02-the-ledger-of-a-crane-flock
   prerequisites: [abundance]
 - id: emigration
   term:
     en: emigration
-  home: L1/06-numbers-that-grow
+  home: L1/06-numbers-that-grow/02-the-ledger-of-a-crane-flock
   prerequisites: [abundance]
 - id: closed-population
   term:
     en: closed population
   forms:
     en: [closed populations]
-  home: L1/06-numbers-that-grow
+  home: L1/06-numbers-that-grow/02-the-ledger-of-a-crane-flock
   prerequisites: [abundance]
 - id: density-dependence
   term:
     en: density dependence
-  home: L1/07-limits-on-numbers
+  home: L1/07-limits-on-numbers/01-four-streams-of-guppies
   prerequisites: [per-head-growth-rate]
 - id: intraspecific-competition
   term:
     en: competition within a species
-  home: L1/07-limits-on-numbers
+  home: L1/07-limits-on-numbers/01-four-streams-of-guppies
   prerequisites: [limiting-resource]
 - id: self-thinning
   term:
     en: self-thinning
-  home: L1/07-limits-on-numbers
+  home: L1/07-limits-on-numbers/02-a-crowd-of-sunflowers
   prerequisites: [intraspecific-competition]
 - id: population-regulation
   term:
     en: population regulation
-  home: L1/07-limits-on-numbers
+  home: L1/07-limits-on-numbers/05-sheep-and-winters
   prerequisites: [density-dependence]
 - id: delayed-density-dependence
   term:
     en: delayed density dependence
-  home: L1/07-limits-on-numbers
+  home: L1/07-limits-on-numbers/07-a-moth-every-nine-years
   prerequisites: [density-dependence]
 - id: interspecific-competition
   term:
     en: competition between species
-  home: L1/08-competition
+  home: L1/08-competition/02-the-stones-that-connell-moved
   prerequisites: [limiting-resource]
 - id: competitive-exclusion
   term:
     en: competitive exclusion
-  home: L1/08-competition
+  home: L1/08-competition/04-when-one-takes-all
   prerequisites: [interspecific-competition]
 - id: resource-partitioning
   term:
     en: resource partitioning
-  home: L1/08-competition
+  home: L1/08-competition/05-five-warblers-in-one-spruce
   prerequisites: [interspecific-competition]
 - id: functional-response
   term:
