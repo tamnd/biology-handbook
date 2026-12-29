@@ -35,6 +35,9 @@ Let there be $a$ cells of the first clone and $b$ cells of the second, with $b >
 :::
 :::
 
+::: lean prop:e1-05-odds-multiply
+:::
+
 The proof shows why the ratio is the right thing to follow. The total can grow, shrink or stay the same, and the ratio does not notice. It also shows that a small number gets its strength from being repeated. The factor 1.05 is close to 1, but multiplied by itself 95 times it is about 103.
 
 ::: example ex:e1-05-half-way (When does the first clone reach one half?)

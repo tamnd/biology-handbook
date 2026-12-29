@@ -43,6 +43,9 @@ The ratio is multiplied by 2 in one generation. After $t$ generations it has bee
 :::
 :::
 
+::: lean prop:e1-10-cost-of-sex
+:::
+
 In the words of Chapter 5, the clone has a relative fitness of 2 when we count daughters. An advantage of 5 percent took over a flask in the time of a few hundred generations. This is an advantage of 100 percent.
 
 ::: example ex:e1-10-one-in-half-a-million (One female among half a million)

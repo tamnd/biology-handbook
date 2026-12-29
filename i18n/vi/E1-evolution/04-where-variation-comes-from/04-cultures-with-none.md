@@ -1,7 +1,7 @@
 ---
 title: Những mẻ cấy không có gì
 source: content/E1-evolution/04-where-variation-comes-from/04-cultures-with-none.md
-source_hash: 17cc832f
+source_hash: b9dfc028
 translator: agent:e1-ch04
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ và xác suất này tiến tới $e^{-m}$ khi $N$ tăng còn $m$ giữ nguyên.
 
 ::: proof
 Một tế bào không có đột biến với xác suất $1 - m/N$. Không tế bào nào ảnh hưởng đến tế bào khác, nên xác suất cho cả $N$ tế bào là tích của $N$ thừa số bằng nhau, tức là $(1 - m/N)^N$. Để tìm giới hạn, hãy lấy logarit: $N \ln(1 - m/N)$. Với một số $x$ nhỏ, $\ln(1 - x)$ gần bằng $-x$, và sai số có cỡ $x^2$. Đặt $x = m/N$. Logarit khi đó gần bằng $-N \cdot m/N = -m$, với sai số cỡ $m^2/N$, và sai số này tiến tới 0 khi $N$ tăng. Vậy xác suất tiến tới $e^{-m}$.
+:::
+
+::: lean prop:e1-04-no-mutant
 :::
 
 Số $e$ xấp xỉ 2,718. Hãy thử công thức với $m = 1$. Với 4 tế bào, $(3/4)^4 = 0.316$. Với 100 tế bào, $(0.99)^{100} = 0.366$. Ở giới hạn, $e^{-1} = 0.368$. Các mẻ cấy thật có hàng trăm triệu tế bào, nên giới hạn tốt ngang với giá trị chính xác. Một mẻ cấy có trung bình một đột biến sẽ không có tế bào đột biến nào trong 37 trường hợp trên 100.

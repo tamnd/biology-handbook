@@ -47,6 +47,9 @@ Each of the $N$ copies of a gene in the next generation is drawn at random from 
 Take one draw. All copies in the cup have the same chance, and a share $p$ of them is of our variant, so this draw gives the variant with chance $p$. The expected number of copies of the variant from one draw is therefore $p$. There are $N$ draws, and expected numbers add up, so the expected number in the next generation is $Np$. Divide by the $N$ copies, and the expected share is $p$.
 :::
 
+::: lean prop:e1-07-mean-share-stays
+:::
+
 What about a second generation? Whatever share the first one has reached, the expected share of the second is that same share. The mean of all shares that the first can reach is $p$, so the mean for the second is $p$ again. The same step works for each later generation, so the expected share is still $p$ after any number of them.
 
 ::: example ex:e1-07-expected-share (Three cups, one mean)
