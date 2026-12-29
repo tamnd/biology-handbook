@@ -1,0 +1,8 @@
+key: naturalearthland
+type: database
+authors: [Natural Earth]
+title: "Natural Earth, land at 1:110 million"
+year: 2024
+url: https://www.naturalearthdata.com
+open: true
+note: "The land at the scale 1:110 million (public domain), reduced for the map of G6PD in Volume M2 Chapter 10."

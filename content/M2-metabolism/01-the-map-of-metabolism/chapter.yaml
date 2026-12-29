@@ -1,0 +1,7 @@
+title: The map of metabolism
+budget: 27
+concepts: [metabolism, metabolite, catabolism, anabolism]
+figures: [m2-01-opening-plate, m2-01-chapter-map, m2-01-hub-counts, m2-01-funnels, m2-01-three-stages, m2-01-carriers, m2-01-rooms, m2-01-map, m2-01-pool, m2-01-heavy-fat, m2-01-summary]
+sims: []
+data: [human-reactions]
+sources: [nicholson2007, brunk2018, reactome2026, ragueneau2026, buchner1897, wagner2001, nelson2021, wasserman2009, reinauer1990, rich2003, schoenheimer1935, schoenheimer1936, young1999, agrimi2011, elbing2004, arner2011, beer2010, friedlingstein2023, mcmurry2016]

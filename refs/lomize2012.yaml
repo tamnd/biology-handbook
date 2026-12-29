@@ -1,0 +1,12 @@
+key: lomize2012
+type: article
+authors: [Mikhail A. Lomize, Irina D. Pogozheva, Hyeon Joo, Henry I. Mosberg, Andrei L. Lomize]
+title: 'OPM database and PPM web server: resources for positioning of proteins in membranes'
+journal: 'Nucleic Acids Research'
+volume: 40
+number: 'D1'
+year: 2012
+pages: 'D370-D376'
+doi: 10.1093/nar/gkr703
+open: true
+note: 'Describes the database that gives the place of a protein in its membrane. The planes of the membrane in the outlines of the respiratory chain come from it.'

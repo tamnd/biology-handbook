@@ -278,6 +278,15 @@
   molar_mass: 147.13
   pubchem: 33032
   hint: an amino acid with a negative charge in the cell
+- id: glutathione
+  kind: small molecule
+  name:
+    en: glutathione
+    vi: glutathione
+  formula: C10H17N3O6S
+  molar_mass: 307.33
+  pubchem: 124886
+  hint: a small molecule of three amino acids that gives electrons to peroxide
 - id: glycine
   kind: small molecule
   name:
@@ -443,6 +452,15 @@
   molar_mass: 165.19
   pubchem: 6140
   hint: an amino acid with a ring; people with phenylketonuria must eat little of it
+- id: phenylpyruvic-acid
+  kind: small molecule
+  name:
+    en: phenylpyruvic acid
+    vi: phenylpyruvic acid
+  formula: C9H8O3
+  molar_mass: 164.16
+  pubchem: 997
+  hint: phenylalanine with a keto group in the place of its amino group; its ion is phenylpyruvate
 - id: popc
   kind: small molecule
   name:
@@ -573,6 +591,15 @@
   molar_mass: 204.22
   pubchem: 6305
   hint: an amino acid with a double ring; people must eat it
+- id: tyrosine
+  kind: small molecule
+  name:
+    en: L-tyrosine
+    vi: tyrosine
+  formula: C9H11NO3
+  molar_mass: 181.19
+  pubchem: 6057
+  hint: phenylalanine with one OH group on its ring
 - id: uracil
   kind: small molecule
   name:
@@ -1144,6 +1171,18 @@
   length: 383
   uniprot: P0A9A6
   hint: a relative of tubulin that forms a ring where a bacterium divides
+- id: glucose-6-phosphate-dehydrogenase
+  kind: protein
+  name:
+    en: glucose-6-phosphate dehydrogenase
+    vi: glucose-6-phosphate dehydrogenase
+  symbol: G6PD
+  gene: G6PD
+  organism: homo-sapiens
+  length: 515
+  uniprot: P11413
+  hgnc: HGNC:4057
+  hint: the enzyme that starts the pentose phosphate path and fills the first NADPH
 - id: gal10
   kind: protein
   name:
@@ -1401,6 +1440,18 @@
   uniprot: P04035
   hgnc: HGNC:5006
   hint: the enzyme of the slow step on the way to cholesterol
+- id: hprt
+  kind: protein
+  name:
+    en: hypoxanthine-guanine phosphoribosyltransferase
+    vi: hypoxanthine-guanine phosphoribosyltransferase
+  symbol: HPRT
+  gene: HPRT1
+  organism: homo-sapiens
+  length: 218
+  uniprot: P00492
+  hgnc: HGNC:5157
+  hint: the enzyme that puts the bases hypoxanthine and guanine back on a sugar phosphate
 - id: inositol-monophosphatase-1
   kind: protein
   name:
@@ -1613,6 +1664,17 @@
   uniprot: P02545
   hgnc: HGNC:6636
   hint: a protein of the intermediate filaments that line the inside of the nuclear envelope
+- id: muscle-glycogen-phosphorylase
+  kind: protein
+  name:
+    en: glycogen phosphorylase of muscle
+    vi: glycogen phosphorylase của cơ
+  gene: PYGM
+  organism: homo-sapiens
+  length: 842
+  uniprot: P11217
+  hgnc: HGNC:9726
+  hint: the enzyme that cuts one glucose unit after another off the glycogen of a muscle
 - id: lexa-repressor
   kind: protein
   name:
@@ -1791,6 +1853,17 @@
   hgnc: HGNC:11998
   hint: a protein that stops the cell cycle or starts cell death when DNA is damaged
   note: In mice the gene is Trp53 and the protein is p53.
+- id: phenylalanine-hydroxylase
+  kind: protein
+  name:
+    en: phenylalanine hydroxylase
+    vi: phenylalanine hydroxylase
+  gene: PAH
+  organism: homo-sapiens
+  length: 452
+  uniprot: P00439
+  hgnc: HGNC:8582
+  hint: the enzyme that puts an OH group on phenylalanine and so makes tyrosine
 - id: pad1
   kind: protein
   name:

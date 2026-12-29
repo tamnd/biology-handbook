@@ -1,0 +1,8 @@
+# calculated: go run ./M2/yield -nadh 10 -fadh2 6 -atp 4 -ring 8 -transport 1 -leak 0 -out M2/yield/out
+leak_percent,whole_protons_glycerol_phosphate,whole_protons_malate_aspartate,ring_glycerol_phosphate,ring_malate_aspartate
+0,30,32,32.36,34.55
+5,28.7,30.6,30.95,33.02
+10,27.4,29.2,29.53,31.49
+20,24.8,26.4,26.69,28.44
+30,22.2,23.6,23.85,25.38
+50,17,18,18.18,19.27

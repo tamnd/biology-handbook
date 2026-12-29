@@ -1,0 +1,6 @@
+substance,taken_mmol_per_l,se,oxygen_mmol_per_l,n,source,note
+glucose,0.26,0.02,0.87,3,owen1967,less the lactate and pyruvate that the brain gave back
+3-hydroxybutyrate,0.34,0.06,1.53,3,owen1967,
+acetoacetate,0.06,0.01,0.24,3,owen1967,
+amino acids,0.09,0.03,0.42,3,owen1967,measured as amino nitrogen
+oxygen,2.96,0.34,,3,owen1967,measured use of oxygen; the four fuels need 3.06

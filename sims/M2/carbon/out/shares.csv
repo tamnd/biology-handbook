@@ -1,0 +1,11 @@
+# simulated: go run ./M2/carbon -turns 8 -turned 1/2 -leave 0 -molecules 10000 -seed 20270101 -out M2/carbon/out
+turn,carbonyl_exact,carbonyl_share,carbonyl_molecules,methyl_exact,methyl_share,methyl_molecules,methyl_in_the_middle,methyl_at_the_ends,methyl_as_co2_so_far,methyl_by_other_paths_so_far
+0,1,1,10000,1,1,10000,0,0,0,0
+1,1,1,10000,1,1,10000,1,0,0,0
+2,0,0,0,1,1,10000,0.5,0.5,0,0
+3,0,0,0,1/2,0.5,5010,0.25,0.25,0.5,0
+4,0,0,0,1/4,0.25,2447,0.125,0.125,0.75,0
+5,0,0,0,1/8,0.125,1205,0.0625,0.0625,0.875,0
+6,0,0,0,1/16,0.0625,608,0.03125,0.03125,0.9375,0
+7,0,0,0,1/32,0.03125,297,0.015625,0.015625,0.96875,0
+8,0,0,0,1/64,0.015625,153,0.0078125,0.0078125,0.984375,0

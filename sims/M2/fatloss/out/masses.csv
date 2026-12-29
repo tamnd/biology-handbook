@@ -1,0 +1,6 @@
+# calculated: go run ./M2/fatloss -fat C55H104O6 -kg 10 -rule 2/3 -out M2/fatloss/out
+substance,side,molecules,kg,kg_from_the_fat
+C55H104O6,in,1,10.0000,10.0000
+O2,in,78,28.9732,0.0000
+CO2,out,55,28.0985,8.4116
+H2O,out,52,10.8747,1.5884

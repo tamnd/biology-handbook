@@ -63,247 +63,9 @@ dissociation constant: hằng số phân li
 turnover number: hằng số xúc tác
 Hill coefficient: hệ số Hill
 fraction of sites with a ligand: tỉ lệ vị trí đã liên kết phối tử
-
-# C1 Cell Biology
-
-diffusion coefficient: hệ số khuếch tán
-radius of a cell: bán kính tế bào
-flux of molecules through an area: mật độ dòng phân tử qua một diện tích
-dynamic viscosity: độ nhớt động lực
-permeability of a membrane: độ thấm của màng
-membrane potential: điện thế màng
-osmotic pressure: áp suất thẩm thấu
-
-# B1 Microbiology
-
-specific growth rate: tốc độ sinh trưởng riêng
-doubling time: thời gian nhân đôi
-
-# B1, Chapter 4, Small cells and giants
-
-radius of a round cell: bán kính của một tế bào tròn
-supply of food to a whole cell: lượng thức ăn đến được cả tế bào trong mỗi giây
-radius of one receptor: bán kính của một thụ thể
-concentration of a food in the water: nồng độ của một thức ăn trong nước
-share of a difference that is evened out in each second: phần chênh lệch được san bằng trong mỗi giây
-
-# P2 Plant Physiology
-
-water potential: thế nước
-stomatal conductance: độ dẫn khí khổng
-net carbon dioxide assimilation rate: tốc độ đồng hoá CO₂ thuần
-transpiration rate of a leaf: tốc độ thoát hơi nước của lá
-
-# A3 Animal Physiology
-
-metabolic rate of an animal: tốc độ chuyển hoá của động vật
-temperature coefficient of a rate: hệ số nhiệt độ của tốc độ
-
-# A8 Heart, Lungs and Kidneys
-
-heart rate: nhịp tim
-stroke volume: thể tích tâm thu
-cardiac output: cung lượng tim
-oxygen uptake: lượng oxygen tiêu thụ
-resistance to blood flow: sức cản dòng máu
-
-# N1 Neuroscience
-
-equilibrium potential of an ion: điện thế cân bằng của một ion
-conductance of a membrane for an ion: độ dẫn của màng đối với một ion
-capacitance of a membrane: điện dung của màng
-
-# H2 Pharmacology
-
-volume of distribution: thể tích phân bố
-drug clearance: độ thanh thải
-drug half-life: thời gian bán thải
-
-# E2 Population Genetics
-
-allele frequency: tần số allele
-frequency of the other allele: tần số của allele còn lại
-selection coefficient: hệ số chọn lọc
-effective population size: kích thước hiệu dụng của quần thể
-fixation index: chỉ số cố định
-
-# L2 Populations and Communities
-
-per-capita growth rate: tốc độ tăng trưởng trên mỗi cá thể
-carrying capacity: sức chứa của môi trường
-net reproductive rate: tỉ lệ sinh sản thuần
-finite growth rate for each time step: tốc độ tăng trưởng hữu hạn trong mỗi bước thời gian
-
-
-width of a ball with the volume of a protein: bề rộng của quả cầu có thể tích bằng một protein
-
-# M1, Chapter 15
-
-pool of the end product of a pathway: lượng sản phẩm cuối có sẵn của một con đường chuyển hoá
-pool of the end product that halves the rate: lượng sản phẩm cuối làm tốc độ giảm còn một nửa
-tense molecules for each relaxed one: số phân tử căng ứng với mỗi phân tử chùng
-substrate in units of its dissociation constant for the relaxed form: lượng cơ chất tính theo hằng số phân li của nó với dạng chùng
-share of the enzyme with a phosphate: phần enzyme có gắn phosphate
-share of the enzyme without a phosphate: phần enzyme không gắn phosphate
-
-
-inhibition constant: hằng số ức chế
-concentration of the free inhibitor: nồng độ của chất ức chế tự do
-
-# G2, Chapter 10
-
-copies of a message in a cell: số bản sao của một RNA thông tin trong một tế bào
-copies of a message made in a unit of time: số bản sao của một RNA thông tin được tạo ra trong một đơn vị thời gian
-decay constant of a message: hằng số phân huỷ của một RNA thông tin
-half-life of a message: thời gian bán huỷ của một RNA thông tin
-distance of a message from its steady level: khoảng cách từ số bản sao RNA thông tin đến mức ổn định
-rate of thinning by growth: tốc độ pha loãng do sinh trưởng
-time of one doubling of a growing cell: thời gian một lần nhân đôi của tế bào đang sinh trưởng
-half-life of a molecule in a growing cell: thời gian bán huỷ của một phân tử trong tế bào đang sinh trưởng
-
-# E1 Evolution
-
-factor of growth in one step: hệ số tăng trong một bước
-
-
-mean number of mutations in a culture: số đột biến trung bình trong một mẻ cấy
-mean of a set of counts: trung bình của một bộ số đếm
-standard deviation of a set of counts: độ lệch chuẩn của một bộ số đếm
-
-# E1, Chapter 6, How selection moves a trait
-
-share of the allele A in the population: tỉ lệ của allele A trong quần thể
-share of the allele a in the population: tỉ lệ của allele a trong quần thể
-relative fitness: giá trị thích nghi tương đối
-mean fitness of a population: giá trị thích nghi trung bình của quần thể
-number of generations: số thế hệ
-advantage of a variant in one generation: lợi thế của một biến thể trong một thế hệ
-value of a trait: giá trị của tính trạng
-mean value of a trait: giá trị trung bình của tính trạng
-change of a trait from a parent to its young: thay đổi của tính trạng từ bố mẹ sang con
-selection differential: chênh lệch chọn lọc
-response to selection: đáp ứng chọn lọc
-square root of the heritability: căn bậc hai của hệ số di truyền
-
-# E1, Chapter 7, Chance
-
-number of gene copies in a population: số bản sao gene trong một quần thể
-chance that two random copies differ: xác suất hai bản sao ngẫu nhiên khác nhau
-
-# E1, Chapter 11, Cooperation and conflict
-
-relatedness of two individuals: hệ số họ hàng của hai cá thể
-benefit of an act for the one who gets help: lợi ích của một hành vi cho kẻ được giúp
-cost of an act for the one who helps: cái giá của một hành vi cho kẻ giúp
-number of males with which a queen mates: số con đực mà một con chúa giao phối
-
-# E1, Chapter 12, How one species becomes two
-
-share of the chances that the first barrier stops: tỉ lệ cơ hội mà rào cản thứ nhất chặn
-share of the chances that the second barrier stops: tỉ lệ cơ hội mà rào cản thứ hai chặn
-share of the chances that the third barrier stops: tỉ lệ cơ hội mà rào cản thứ ba chặn
-share of the mixing that is left after all barriers: tỉ lệ trộn lẫn còn lại sau mọi rào cản
-number of matings between partners of the same kind: số lần giao phối giữa hai cá thể cùng loại
-number of matings between partners of different kinds: số lần giao phối giữa hai cá thể khác loại
-isolation index of a mating test: chỉ số cách li của một phép thử giao phối
-number of new alleles in one population: số allele mới trong một quần thể
-number of steps of a walk by chance: số bước của một cuộc đi ngẫu nhiên
-surface tension: sức căng bề mặt
-thickness of a flat body: bề dày của một cơ thể dẹt
-use of oxygen by one cubic metre of body in one second: lượng oxygen mà một mét khối cơ thể dùng trong một giây
-
-# P1, Chapter 1, A plant is made from air
-
-mass of a plant, a part of it or a gas: khối lượng của cây, của một phần cây hoặc của một chất khí
-amount of a gas in a closed jar: lượng chất khí trong một bình kín
-height of a column of air: chiều cao của một cột không khí
-
-# P1, Chapter 2, Walls, plastids and a large vacuole
-
-turgor pressure: áp suất trương nước
-pull on each square metre of a cut through a cell wall: lực kéo trên mỗi mét vuông mặt cắt của thành tế bào
-thickness of a cell wall: bề dày của thành tế bào
-length of a piece of a cell: chiều dài một đoạn tế bào
-share of the water of a cell that is lost: tỉ lệ nước mà tế bào đã mất
-
-# F5, Chapter 2, Discrete steps
-
-number of steps since the first count: số bước tính từ lần đếm đầu tiên
-factor of one step: hệ số nhân của một bước
-number at which crowding stops growth: số cá thể mà ở đó sự đông đúc làm ngừng tăng trưởng
-young per head in one step: số con non tính trên mỗi cá thể trong một bước
-losses per head in one step: số mất đi tính trên mỗi cá thể trong một bước
-state of a model after a step: trạng thái của mô hình sau một bước
-rule that turns this state into the next: quy tắc biến trạng thái này thành trạng thái kế tiếp
-number between the size of a slope and one: số nằm giữa độ lớn của độ dốc và một
-number of larvae: số ấu trùng
-number of pupae: số nhộng
-number of adults: số con trưởng thành
-strength of cannibalism in one step: độ mạnh của việc ăn thịt đồng loại trong một bước
-number of people who can still catch the disease: số người còn có thể mắc bệnh
-number of people who have the disease now: số người đang mắc bệnh
-number of people who are over the disease: số người đã khỏi bệnh
-number of people in all boxes of the model: số người trong mọi ô của mô hình
-rate of infection: tốc độ lây
-rate of recovery: tốc độ khỏi bệnh
-number of new cases from one case when nearly all can catch the disease: số ca mới do một ca gây ra khi gần như ai cũng có thể mắc bệnh
-share of all people who were ill by the end: phần dân số đã mắc bệnh khi dịch kết thúc
-share of people who are immune at the start: phần dân số đã miễn dịch lúc đầu
-chance that an outbreak dies out by luck: xác suất một đợt bùng phát tắt do may rủi
-rate at which protection is lost: tốc độ mất khả năng bảo vệ
-number of chirps in one minute: số tiếng kêu trong một phút
-number of plants in the patch: số cây trong đám
-growth rate for each plant: tốc độ tăng trưởng tính cho mỗi cây
-number of things in the box: số vật trong ô
-rate at which things come into the box: tốc độ các vật đi vào ô
-rate of loss for each thing in the box: tốc độ mất tính cho mỗi vật trong ô
-distance of the box from its level at rest: khoảng cách từ ô đến mức nghỉ của nó
-concentration of caffeine in the blood: nồng độ caffeine trong máu
-temperature of the thing that cools: nhiệt độ của vật đang nguội
-gap between the thing that cools and the air: khoảng chênh giữa vật đang nguội và không khí
-mean stay in the box: thời gian ở lại trung bình trong ô
-time in which half is gone: thời gian để một nửa mất đi
-
-# F5, Chapter 7, Switches
-
-copies of a protein in one cell: số bản sao của một protein trong một tế bào
-copies of the second protein in one cell: số bản sao của protein thứ hai trong một tế bào
-number of copies divided by the half point: số bản sao chia cho điểm nửa
-ratio of making to loss at the half point: tỉ số giữa tạo ra và mất đi tại điểm nửa
-Hill exponent: số mũ Hill
-half point of a Hill curve: điểm nửa của một đường cong Hill
-exponent of a Hill curve: số mũ của một đường cong Hill
-value of a Hill function: giá trị của một hàm Hill
-power of the input in units of the half point: luỹ thừa của đầu vào tính theo điểm nửa
-greatest rate of making: tốc độ tạo ra lớn nhất
-rate of making that the signal brings about: tốc độ tạo ra do tín hiệu gây nên
-rate of loss for each copy: tốc độ mất đi của mỗi bản sao
-number of copies of the second protein divided by the half point: số bản sao của protein thứ hai chia cho điểm nửa
-making as a function of the number of copies: lượng tạo ra theo số bản sao
-growth rate for each individual when there is no crowding: tốc độ tăng trưởng tính cho mỗi cá thể khi chưa chen chúc
-level at which the population neither grows nor shrinks: mức mà ở đó quần thể không tăng cũng không giảm
-time since the first count: thời gian kể từ lần đếm đầu tiên
-free places for each individual: số chỗ trống tính cho mỗi cá thể
-time at which the population is half of its final level: thời điểm quần thể đạt một nửa mức cuối
-birth rate for each individual without crowding: tỉ lệ sinh tính cho mỗi cá thể khi chưa chen chúc
-fall of the birth rate for each further individual: mức giảm tỉ lệ sinh khi thêm một cá thể
-death rate for each individual without crowding: tỉ lệ chết tính cho mỗi cá thể khi chưa chen chúc
-rise of the death rate for each further individual: mức tăng tỉ lệ chết khi thêm một cá thể
-share of the population that is taken away in each unit of time: tỉ lệ quần thể bị lấy đi trong mỗi đơn vị thời gian
-rate at which growth slows in the curve of Gompertz: tốc độ chậm lại của tăng trưởng trong đường cong Gompertz
-# F5, Chapter 6, Binding and enzymes
-concentration of the free ligand: nồng độ ligand tự do
-concentration of the pairs of two molecules: nồng độ các cặp gồm hai phân tử
-concentration of all receptors, free or full: nồng độ của mọi thụ thể, trống hay đầy
-concentration of the pairs at rest: nồng độ các cặp khi cân bằng
-distance of the pairs from their level at rest: khoảng cách từ số cặp tới mức cân bằng của nó
-rate constant of binding: hằng số tốc độ liên kết
-rate constant of leaving: hằng số tốc độ rời ra
-dissociation constant of a pair of molecules: hằng số phân li của một cặp phân tử
-rate at which binding settles: tốc độ mà liên kết ổn định
+concentration of the free enzyme: nồng độ của enzyme tự do
 concentration of the substrate: nồng độ của cơ chất
 concentration of the complex of enzyme and substrate: nồng độ của phức chất giữa enzyme và cơ chất
-concentration of the free enzyme: nồng độ của enzyme tự do
 concentration of the product: nồng độ của sản phẩm
 rate constant with which enzyme and substrate meet: hằng số tốc độ gặp nhau của enzyme và cơ chất
 rate constant with which a pair falls apart: hằng số tốc độ tan rã của một cặp
@@ -653,3 +415,248 @@ number of individuals at the start: số cá thể lúc đầu
 growth rate per head: tốc độ tăng trên mỗi cá thể
 births per head and time: số sinh trên mỗi cá thể trong một đơn vị thời gian
 deaths per head and time: số chết trên mỗi cá thể trong một đơn vị thời gian
+
+# C1 Cell Biology
+
+diffusion coefficient: hệ số khuếch tán
+radius of a cell: bán kính tế bào
+flux of molecules through an area: mật độ dòng phân tử qua một diện tích
+dynamic viscosity: độ nhớt động lực
+permeability of a membrane: độ thấm của màng
+membrane potential: điện thế màng
+osmotic pressure: áp suất thẩm thấu
+
+# B1 Microbiology
+
+specific growth rate: tốc độ sinh trưởng riêng
+doubling time: thời gian nhân đôi
+
+# B1, Chapter 4, Small cells and giants
+
+radius of a round cell: bán kính của một tế bào tròn
+supply of food to a whole cell: lượng thức ăn đến được cả tế bào trong mỗi giây
+radius of one receptor: bán kính của một thụ thể
+concentration of a food in the water: nồng độ của một thức ăn trong nước
+share of a difference that is evened out in each second: phần chênh lệch được san bằng trong mỗi giây
+
+# P2 Plant Physiology
+
+water potential: thế nước
+stomatal conductance: độ dẫn khí khổng
+net carbon dioxide assimilation rate: tốc độ đồng hoá CO₂ thuần
+transpiration rate of a leaf: tốc độ thoát hơi nước của lá
+
+# A3 Animal Physiology
+
+metabolic rate of an animal: tốc độ chuyển hoá của động vật
+temperature coefficient of a rate: hệ số nhiệt độ của tốc độ
+
+# A8 Heart, Lungs and Kidneys
+
+heart rate: nhịp tim
+stroke volume: thể tích tâm thu
+cardiac output: cung lượng tim
+oxygen uptake: lượng oxygen tiêu thụ
+resistance to blood flow: sức cản dòng máu
+
+# N1 Neuroscience
+
+equilibrium potential of an ion: điện thế cân bằng của một ion
+conductance of a membrane for an ion: độ dẫn của màng đối với một ion
+capacitance of a membrane: điện dung của màng
+
+# H2 Pharmacology
+
+volume of distribution: thể tích phân bố
+drug clearance: độ thanh thải
+drug half-life: thời gian bán thải
+
+# E2 Population Genetics
+
+allele frequency: tần số allele
+frequency of the other allele: tần số của allele còn lại
+selection coefficient: hệ số chọn lọc
+effective population size: kích thước hiệu dụng của quần thể
+fixation index: chỉ số cố định
+
+# L2 Populations and Communities
+
+per-capita growth rate: tốc độ tăng trưởng trên mỗi cá thể
+carrying capacity: sức chứa của môi trường
+net reproductive rate: tỉ lệ sinh sản thuần
+finite growth rate for each time step: tốc độ tăng trưởng hữu hạn trong mỗi bước thời gian
+
+
+width of a ball with the volume of a protein: bề rộng của quả cầu có thể tích bằng một protein
+
+# M1, Chapter 15
+
+pool of the end product of a pathway: lượng sản phẩm cuối có sẵn của một con đường chuyển hoá
+pool of the end product that halves the rate: lượng sản phẩm cuối làm tốc độ giảm còn một nửa
+tense molecules for each relaxed one: số phân tử căng ứng với mỗi phân tử chùng
+substrate in units of its dissociation constant for the relaxed form: lượng cơ chất tính theo hằng số phân li của nó với dạng chùng
+share of the enzyme with a phosphate: phần enzyme có gắn phosphate
+share of the enzyme without a phosphate: phần enzyme không gắn phosphate
+
+
+inhibition constant: hằng số ức chế
+concentration of the free inhibitor: nồng độ của chất ức chế tự do
+
+# M2, Chapter 4
+
+molecules of a substance made when a reaction runs once: số phân tử của một chất được làm ra khi một phản ứng chạy một lần
+weight of a substance in a total: trọng số của một chất trong một tổng
+how often a reaction has run: số lần một phản ứng đã chạy
+weighted total of the amounts of a pathway: tổng có trọng số của các lượng trong một con đường chuyển hoá
+
+# G2, Chapter 10
+
+copies of a message in a cell: số bản sao của một RNA thông tin trong một tế bào
+copies of a message made in a unit of time: số bản sao của một RNA thông tin được tạo ra trong một đơn vị thời gian
+decay constant of a message: hằng số phân huỷ của một RNA thông tin
+half-life of a message: thời gian bán huỷ của một RNA thông tin
+distance of a message from its steady level: khoảng cách từ số bản sao RNA thông tin đến mức ổn định
+rate of thinning by growth: tốc độ pha loãng do sinh trưởng
+time of one doubling of a growing cell: thời gian một lần nhân đôi của tế bào đang sinh trưởng
+half-life of a molecule in a growing cell: thời gian bán huỷ của một phân tử trong tế bào đang sinh trưởng
+
+# E1 Evolution
+
+factor of growth in one step: hệ số tăng trong một bước
+
+
+mean number of mutations in a culture: số đột biến trung bình trong một mẻ cấy
+mean of a set of counts: trung bình của một bộ số đếm
+standard deviation of a set of counts: độ lệch chuẩn của một bộ số đếm
+
+# E1, Chapter 6, How selection moves a trait
+
+share of the allele A in the population: tỉ lệ của allele A trong quần thể
+share of the allele a in the population: tỉ lệ của allele a trong quần thể
+relative fitness: giá trị thích nghi tương đối
+mean fitness of a population: giá trị thích nghi trung bình của quần thể
+number of generations: số thế hệ
+advantage of a variant in one generation: lợi thế của một biến thể trong một thế hệ
+value of a trait: giá trị của tính trạng
+mean value of a trait: giá trị trung bình của tính trạng
+change of a trait from a parent to its young: thay đổi của tính trạng từ bố mẹ sang con
+selection differential: chênh lệch chọn lọc
+response to selection: đáp ứng chọn lọc
+square root of the heritability: căn bậc hai của hệ số di truyền
+
+# E1, Chapter 7, Chance
+
+number of gene copies in a population: số bản sao gene trong một quần thể
+chance that two random copies differ: xác suất hai bản sao ngẫu nhiên khác nhau
+
+# E1, Chapter 11, Cooperation and conflict
+
+relatedness of two individuals: hệ số họ hàng của hai cá thể
+benefit of an act for the one who gets help: lợi ích của một hành vi cho kẻ được giúp
+cost of an act for the one who helps: cái giá của một hành vi cho kẻ giúp
+number of males with which a queen mates: số con đực mà một con chúa giao phối
+
+# E1, Chapter 12, How one species becomes two
+
+share of the chances that the first barrier stops: tỉ lệ cơ hội mà rào cản thứ nhất chặn
+share of the chances that the second barrier stops: tỉ lệ cơ hội mà rào cản thứ hai chặn
+share of the chances that the third barrier stops: tỉ lệ cơ hội mà rào cản thứ ba chặn
+share of the mixing that is left after all barriers: tỉ lệ trộn lẫn còn lại sau mọi rào cản
+number of matings between partners of the same kind: số lần giao phối giữa hai cá thể cùng loại
+number of matings between partners of different kinds: số lần giao phối giữa hai cá thể khác loại
+isolation index of a mating test: chỉ số cách li của một phép thử giao phối
+number of new alleles in one population: số allele mới trong một quần thể
+number of steps of a walk by chance: số bước của một cuộc đi ngẫu nhiên
+surface tension: sức căng bề mặt
+thickness of a flat body: bề dày của một cơ thể dẹt
+use of oxygen by one cubic metre of body in one second: lượng oxygen mà một mét khối cơ thể dùng trong một giây
+
+# P1, Chapter 1, A plant is made from air
+
+mass of a plant, a part of it or a gas: khối lượng của cây, của một phần cây hoặc của một chất khí
+amount of a gas in a closed jar: lượng chất khí trong một bình kín
+height of a column of air: chiều cao của một cột không khí
+
+# P1, Chapter 2, Walls, plastids and a large vacuole
+
+turgor pressure: áp suất trương nước
+pull on each square metre of a cut through a cell wall: lực kéo trên mỗi mét vuông mặt cắt của thành tế bào
+thickness of a cell wall: bề dày của thành tế bào
+length of a piece of a cell: chiều dài một đoạn tế bào
+share of the water of a cell that is lost: tỉ lệ nước mà tế bào đã mất
+
+# F5, Chapter 2, Discrete steps
+
+number of steps since the first count: số bước tính từ lần đếm đầu tiên
+factor of one step: hệ số nhân của một bước
+number at which crowding stops growth: số cá thể mà ở đó sự đông đúc làm ngừng tăng trưởng
+young per head in one step: số con non tính trên mỗi cá thể trong một bước
+losses per head in one step: số mất đi tính trên mỗi cá thể trong một bước
+state of a model after a step: trạng thái của mô hình sau một bước
+rule that turns this state into the next: quy tắc biến trạng thái này thành trạng thái kế tiếp
+number between the size of a slope and one: số nằm giữa độ lớn của độ dốc và một
+number of larvae: số ấu trùng
+number of pupae: số nhộng
+number of adults: số con trưởng thành
+strength of cannibalism in one step: độ mạnh của việc ăn thịt đồng loại trong một bước
+number of people who can still catch the disease: số người còn có thể mắc bệnh
+number of people who have the disease now: số người đang mắc bệnh
+number of people who are over the disease: số người đã khỏi bệnh
+number of people in all boxes of the model: số người trong mọi ô của mô hình
+rate of infection: tốc độ lây
+rate of recovery: tốc độ khỏi bệnh
+number of new cases from one case when nearly all can catch the disease: số ca mới do một ca gây ra khi gần như ai cũng có thể mắc bệnh
+share of all people who were ill by the end: phần dân số đã mắc bệnh khi dịch kết thúc
+share of people who are immune at the start: phần dân số đã miễn dịch lúc đầu
+chance that an outbreak dies out by luck: xác suất một đợt bùng phát tắt do may rủi
+rate at which protection is lost: tốc độ mất khả năng bảo vệ
+number of chirps in one minute: số tiếng kêu trong một phút
+number of plants in the patch: số cây trong đám
+growth rate for each plant: tốc độ tăng trưởng tính cho mỗi cây
+number of things in the box: số vật trong ô
+rate at which things come into the box: tốc độ các vật đi vào ô
+rate of loss for each thing in the box: tốc độ mất tính cho mỗi vật trong ô
+distance of the box from its level at rest: khoảng cách từ ô đến mức nghỉ của nó
+concentration of caffeine in the blood: nồng độ caffeine trong máu
+temperature of the thing that cools: nhiệt độ của vật đang nguội
+gap between the thing that cools and the air: khoảng chênh giữa vật đang nguội và không khí
+mean stay in the box: thời gian ở lại trung bình trong ô
+time in which half is gone: thời gian để một nửa mất đi
+
+# F5, Chapter 7, Switches
+
+copies of a protein in one cell: số bản sao của một protein trong một tế bào
+copies of the second protein in one cell: số bản sao của protein thứ hai trong một tế bào
+number of copies divided by the half point: số bản sao chia cho điểm nửa
+ratio of making to loss at the half point: tỉ số giữa tạo ra và mất đi tại điểm nửa
+Hill exponent: số mũ Hill
+half point of a Hill curve: điểm nửa của một đường cong Hill
+exponent of a Hill curve: số mũ của một đường cong Hill
+value of a Hill function: giá trị của một hàm Hill
+power of the input in units of the half point: luỹ thừa của đầu vào tính theo điểm nửa
+greatest rate of making: tốc độ tạo ra lớn nhất
+rate of making that the signal brings about: tốc độ tạo ra do tín hiệu gây nên
+rate of loss for each copy: tốc độ mất đi của mỗi bản sao
+number of copies of the second protein divided by the half point: số bản sao của protein thứ hai chia cho điểm nửa
+making as a function of the number of copies: lượng tạo ra theo số bản sao
+growth rate for each individual when there is no crowding: tốc độ tăng trưởng tính cho mỗi cá thể khi chưa chen chúc
+level at which the population neither grows nor shrinks: mức mà ở đó quần thể không tăng cũng không giảm
+time since the first count: thời gian kể từ lần đếm đầu tiên
+free places for each individual: số chỗ trống tính cho mỗi cá thể
+time at which the population is half of its final level: thời điểm quần thể đạt một nửa mức cuối
+birth rate for each individual without crowding: tỉ lệ sinh tính cho mỗi cá thể khi chưa chen chúc
+fall of the birth rate for each further individual: mức giảm tỉ lệ sinh khi thêm một cá thể
+death rate for each individual without crowding: tỉ lệ chết tính cho mỗi cá thể khi chưa chen chúc
+rise of the death rate for each further individual: mức tăng tỉ lệ chết khi thêm một cá thể
+share of the population that is taken away in each unit of time: tỉ lệ quần thể bị lấy đi trong mỗi đơn vị thời gian
+rate at which growth slows in the curve of Gompertz: tốc độ chậm lại của tăng trưởng trong đường cong Gompertz
+# F5, Chapter 6, Binding and enzymes
+concentration of the free ligand: nồng độ ligand tự do
+concentration of the pairs of two molecules: nồng độ các cặp gồm hai phân tử
+concentration of all receptors, free or full: nồng độ của mọi thụ thể, trống hay đầy
+concentration of the pairs at rest: nồng độ các cặp khi cân bằng
+distance of the pairs from their level at rest: khoảng cách từ số cặp tới mức cân bằng của nó
+rate constant of binding: hằng số tốc độ liên kết
+rate constant of leaving: hằng số tốc độ rời ra
+dissociation constant of a pair of molecules: hằng số phân li của một cặp phân tử
+rate at which binding settles: tốc độ mà liên kết ổn định

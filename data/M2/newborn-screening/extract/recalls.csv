@@ -1,0 +1,19 @@
+group,short,recalls,true,false,b12
+Amino acidemias,HCY,15,3,12,0
+Amino acidemias,MSUD,20,9,11,0
+Amino acidemias,PKU,77,74,3,0
+Carnitine disorders,CACT/CPT2,14,3,11,0
+Carnitine disorders,CUD,107,13,94,0
+Carnitine disorders,CPT1,6,5,1,0
+Fatty acid oxidation defects,LCHAD,14,13,1,0
+Fatty acid oxidation defects,MAD,39,5,34,0
+Fatty acid oxidation defects,MCAD,67,59,8,0
+Fatty acid oxidation defects,VLCAD,46,24,22,0
+Organic acidurias,BKT,2,2,0,0
+Organic acidurias,GA1,31,9,22,0
+Organic acidurias,IVA,18,6,12,0
+Organic acidurias,MMA/PA,165,63,102,15
+Organic acidurias,TYR,10,9,1,0
+Urea cycle disorders,ARG,4,2,2,0
+Urea cycle disorders,ASA,5,3,2,0
+Urea cycle disorders,CIT,25,9,16,0

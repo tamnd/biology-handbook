@@ -1,0 +1,12 @@
+source,year,animal,organ,fuel,enters,ratio,low,high,kind
+hinkle1979,1979,rat,liver,3-hydroxybutyrate,NADH,2.0,,,measured
+lemasters1984,1984,rat,liver,glutamate and malate,NADH,2.71,,,measured
+lemasters1984,1984,rat,liver,3-hydroxybutyrate,NADH,2.61,,,measured
+beavis1986,1986,rat,liver,fuels that give NADH,NADH,2.75,2.66,2.90,bounds
+stoner1987,1987,cattle,heart,NADH,NADH,2.5,,,measured
+hinkle1991,1991,rat,liver,3-hydroxybutyrate,NADH,2.27,2.19,2.35,measured
+hinkle1979,1979,rat,liver,succinate,ubiquinone,1.3,,,measured
+lemasters1984,1984,rat,liver,succinate,ubiquinone,1.71,,,measured
+beavis1986,1986,rat,liver,succinate,ubiquinone,1.75,1.63,1.80,bounds
+stoner1987,1987,cattle,heart,succinate,ubiquinone,1.5,,,measured
+hinkle1991,1991,rat,liver,succinate,ubiquinone,1.48,1.44,1.52,measured

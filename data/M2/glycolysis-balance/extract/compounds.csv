@@ -1,0 +1,19 @@
+name,chebi,formula,C,H,N,O,P,S,charge
+glucose,4167,C6H12O6,6,12,0,6,0,0,0
+glucose 6-phosphate,61548,C6H11O9P,6,11,0,9,1,0,-2
+fructose 6-phosphate,57634,C6H11O9P,6,11,0,9,1,0,-2
+"fructose 1,6-bisphosphate",32966,C6H10O12P2,6,10,0,12,2,0,-4
+dihydroxyacetone phosphate,57642,C3H5O6P,3,5,0,6,1,0,-2
+glyceraldehyde 3-phosphate,59776,C3H5O6P,3,5,0,6,1,0,-2
+"1,3-bisphosphoglycerate",57604,C3H4O10P2,3,4,0,10,2,0,-4
+3-phosphoglycerate,58272,C3H4O7P,3,4,0,7,1,0,-3
+2-phosphoglycerate,58289,C3H4O7P,3,4,0,7,1,0,-3
+phosphoenolpyruvate,58702,C3H2O6P,3,2,0,6,1,0,-3
+pyruvate,15361,C3H3O3,3,3,0,3,0,0,-1
+ATP,30616,C10H12N5O13P3,10,12,5,13,3,0,-4
+ADP,456216,C10H12N5O10P2,10,12,5,10,2,0,-3
+phosphate,43474,HO4P,0,1,0,4,1,0,-2
+NAD+,57540,C21H26N7O14P2,21,26,7,14,2,0,-1
+NADH,57945,C21H27N7O14P2,21,27,7,14,2,0,-2
+H+,15378,H,0,1,0,0,0,0,1
+water,15377,H2O,0,2,0,1,0,0,0

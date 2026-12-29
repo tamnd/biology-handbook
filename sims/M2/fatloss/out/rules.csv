@@ -1,0 +1,6 @@
+# calculated: go run ./M2/fatloss -fat C55H104O6 -kg 10 -rule 2/3 -out M2/fatloss/out
+rule,share_of_oxygen_to_co2,percent_of_fat_in_co2,percent_of_fat_in_water
+all of it to water,0,76.69,23.31
+two of three atoms to carbon dioxide,2/3,84.12,15.88
+as in the products,55/81,84.25,15.75
+all of it to carbon dioxide,1,87.83,12.17

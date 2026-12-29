@@ -841,6 +841,29 @@
   unit: 1
   home: M1/15-switching-enzymes-on-and-off
 
+# M2 Metabolism, Chapter 4
+
+- symbol: 'N_{ij}'
+  name: molecules of a substance made when a reaction runs once
+  dim: 1
+  unit: 1
+  home: M2/04-splitting-sugar
+- symbol: w
+  name: weight of a substance in a total
+  dim: 1
+  unit: 1
+  home: M2/04-splitting-sugar
+- symbol: x
+  name: how often a reaction has run
+  dim: N
+  unit: mol
+  home: M2/04-splitting-sugar
+- symbol: W
+  name: weighted total of the amounts of a pathway
+  dim: N
+  unit: mol
+  home: M2/04-splitting-sugar
+
 # G2, Chapter 10, Gene control in bacteria
 
 - symbol: m

@@ -1,0 +1,12 @@
+key: guo2017
+type: article
+authors: [Runyu Guo, Shuai Zong, Meng Wu, Jinke Gu, Maojun Yang]
+title: 'Architecture of Human Mitochondrial Respiratory Megacomplex I2III2IV2'
+journal: 'Cell'
+volume: 170
+number: '6'
+year: 2017
+pages: '1247-1257.e12'
+doi: 10.1016/j.cell.2017.07.050
+open: false
+note: 'The paper that Protein Data Bank entries 5XTD (complex I, 3.7 angstrom) and 5XTE (complex III, 3.4 angstrom) name as their source. The entries were read, not the paper. The coordinates are at 10.2210/pdb5xtd/pdb and 10.2210/pdb5xte/pdb.'

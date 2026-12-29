@@ -10,6 +10,8 @@ O48963	PHOT1_ARATH	yes	PHOT1 | JK224 | NPH1 | RPT1	Arabidopsis thaliana	996
 O61667	EGL1_CAEEL	yes	egl-1	Caenorhabditis elegans	106
 O95832	CLD1_HUMAN	yes	CLDN1 | CLD1 | SEMP1	Homo sapiens	211
 P00338	LDHA_HUMAN	yes	LDHA	Homo sapiens	332
+P00439	PH4H_HUMAN	yes	PAH	Homo sapiens	452
+P00492	HPRT_HUMAN	yes	HPRT1 | HPRT	Homo sapiens	218
 P00533	EGFR_HUMAN	yes	EGFR | ERBB | ERBB1 | HER1	Homo sapiens	1210
 P00582	DPO1_ECOLI	yes	polA | resA	Escherichia coli (strain K12)	928
 P00698	LYSC_CHICK	yes	LYZ	Gallus gallus	147
@@ -73,6 +75,8 @@ P0DUB6	AMY1A_HUMAN	yes	AMY1A | AMY1	Homo sapiens	511
 P10085	MYOD1_MOUSE	yes	Myod1 | Myod	Mus musculus	318
 P10408	SECA_ECOLI	yes	secA | azi | pea | prlD	Escherichia coli (strain K12)	901
 P11166	GTR1_HUMAN	yes	SLC2A1 | GLUT1	Homo sapiens	492
+P11217	PYGM_HUMAN	yes	PYGM	Homo sapiens	842
+P11413	G6PD_HUMAN	yes	G6PD	Homo sapiens	515
 P12830	CADH1_HUMAN	yes	CDH1 | CDHE | UVO	Homo sapiens	882
 P12883	MYH7_HUMAN	yes	MYH7 | MYHCB	Homo sapiens	1935
 P12931	SRC_HUMAN	yes	SRC | SRC1	Homo sapiens	536

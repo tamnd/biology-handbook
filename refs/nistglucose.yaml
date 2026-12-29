@@ -1,0 +1,9 @@
+key: nistglucose
+type: database
+authors: [National Institute of Standards and Technology]
+title: 'NIST Chemistry WebBook, alpha-D-glucose'
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://webbook.nist.gov/cgi/cbook.cgi?ID=C492626&Mask=2
+open: true
+note: 'The enthalpy of combustion of solid glucose was read: 2,805.0 kJ/mol given off, with an uncertainty of 1.3 (Ponomarev and Migarskaya 1960).'

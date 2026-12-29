@@ -464,7 +464,7 @@
     vi: ATP
   forms:
     en: [ATP]
-  home: M2/02-atp-pays-for-work
+  home: M2/02-atp-pays-for-work/01-a-bond-costs-energy-to-break
   prerequisites: []
   first_met: S17
 - id: glycolysis
@@ -473,7 +473,7 @@
     vi: đường phân
   forms:
     en: [glycolyses]
-  home: M2/04-splitting-sugar
+  home: M2/04-splitting-sugar/01-ten-steps-on-one-page
   prerequisites: [adenosine-triphosphate]
 - id: fermentation
   term:
@@ -513,6 +513,309 @@
     en: [fasting]
   home: M2/15-one-body-many-organs
   prerequisites: [fed-state, ketone-body]
+- id: metabolism
+  term:
+    en: metabolism
+    vi: chuyển hoá vật chất và năng lượng
+  home: M2/01-the-map-of-metabolism/01-a-wall-poster-full-of-arrows
+  prerequisites: []
+- id: catabolism
+  term:
+    en: catabolism
+    vi: dị hoá
+  home: M2/01-the-map-of-metabolism/03-paths-that-break-and-paths-that-build
+  prerequisites: [metabolism]
+- id: anabolism
+  term:
+    en: anabolism
+    vi: đồng hoá
+  home: M2/01-the-map-of-metabolism/03-paths-that-break-and-paths-that-build
+  prerequisites: [metabolism]
+- id: metabolite
+  term:
+    en: metabolite
+  forms:
+    en: [metabolites]
+  home: M2/01-the-map-of-metabolism/01-a-wall-poster-full-of-arrows
+  prerequisites: [metabolism]
+- id: phosphoryl-transfer
+  term:
+    en: phosphoryl transfer
+  home: M2/02-atp-pays-for-work/05-a-ladder-of-phosphate
+  prerequisites: [adenosine-triphosphate]
+- id: phosphocreatine
+  term:
+    en: phosphocreatine
+  home: M2/02-atp-pays-for-work/05-a-ladder-of-phosphate
+  prerequisites: [phosphoryl-transfer]
+- id: atp-turnover
+  term:
+    en: turnover of ATP
+  home: M2/02-atp-pays-for-work/07-your-own-mass-of-atp
+  prerequisites: [adenosine-triphosphate]
+- id: electron-carrier
+  term:
+    en: electron carrier
+    vi: chất mang electron
+  forms:
+    en: [electron carriers]
+  home: M2/03-carriers-of-electrons/02-two-electrons-and-a-hydride
+  prerequisites: [nad]
+- id: nadph
+  term:
+    en: NADPH
+    vi: NADPH
+  home: M2/03-carriers-of-electrons/06-two-pools-for-two-jobs
+  prerequisites: [electron-carrier]
+- id: biochemical-standard-potential
+  term:
+    en: biochemical standard potential
+    vi: thế chuẩn sinh hoá
+  forms:
+    en: [biochemical standard potentials]
+  home: M2/03-carriers-of-electrons/03-a-ladder-of-potentials
+  prerequisites: [electrochemical-series]
+- id: substrate-level-phosphorylation
+  term:
+    en: substrate-level phosphorylation
+  home: M2/04-splitting-sugar/04-the-step-that-earns
+  prerequisites: [glycolysis]
+- id: stoichiometric-matrix
+  term:
+    en: stoichiometric matrix
+  forms:
+    en: [stoichiometric matrices]
+  home: M2/04-splitting-sugar/05-the-books-of-atoms-and-charge
+  prerequisites: [stoichiometry]
+- id: committed-step
+  term:
+    en: committed step
+  forms:
+    en: [committed steps]
+  home: M2/04-splitting-sugar/06-three-steps-set-the-pace
+  prerequisites: [glycolysis]
+- id: alcoholic-fermentation
+  term:
+    en: alcoholic fermentation
+    vi: lên men rượu
+  home: M2/05-when-oxygen-is-short
+  prerequisites: [fermentation]
+- id: lactate-fermentation
+  term:
+    en: lactate fermentation
+    vi: lên men lactate
+  home: M2/05-when-oxygen-is-short
+  prerequisites: [fermentation]
+- id: pyruvate-dehydrogenase-complex
+  term:
+    en: pyruvate dehydrogenase complex
+  forms:
+    en: [pyruvate dehydrogenase complexes]
+  home: M2/06-the-citric-acid-cycle
+  prerequisites: [acetyl-coa]
+- id: anaplerotic-reaction
+  term:
+    en: anaplerotic reaction
+  forms:
+    en: [anaplerotic reactions]
+  home: M2/06-the-citric-acid-cycle
+  prerequisites: [citric-acid-cycle]
+- id: electron-transport-chain
+  term:
+    en: electron transport chain
+  forms:
+    en: [electron transport chains, respiratory chain, respiratory chains]
+  home: M2/07-the-respiratory-chain
+  prerequisites: [electron-carrier, mitochondrion]
+- id: ubiquinone
+  term:
+    en: ubiquinone
+  home: M2/07-the-respiratory-chain
+  prerequisites: [electron-transport-chain]
+- id: cytochrome
+  term:
+    en: cytochrome
+  forms:
+    en: [cytochromes]
+  home: M2/07-the-respiratory-chain
+  prerequisites: [electron-transport-chain]
+- id: oxidative-phosphorylation
+  term:
+    en: oxidative phosphorylation
+  home: M2/07-the-respiratory-chain
+  prerequisites: [electron-transport-chain]
+- id: electron-shuttle
+  term:
+    en: electron shuttle
+  forms:
+    en: [electron shuttles]
+  home: M2/07-the-respiratory-chain
+  prerequisites: [electron-transport-chain]
+- id: p-o-ratio
+  term:
+    en: P/O ratio
+  forms:
+    en: [P/O ratios]
+  home: M2/07-the-respiratory-chain
+  prerequisites: [oxidative-phosphorylation]
+- id: uncoupler
+  term:
+    en: uncoupler
+  forms:
+    en: [uncouplers]
+  home: M2/07-the-respiratory-chain
+  prerequisites: [oxidative-phosphorylation]
+- id: carbon-fixation
+  term:
+    en: carbon fixation
+    vi: cố định carbon
+  home: M2/08-sugar-from-air
+  prerequisites: []
+- id: rubisco
+  term:
+    en: rubisco
+    vi: rubisco
+  home: M2/08-sugar-from-air
+  prerequisites: [carbon-fixation]
+- id: gluconeogenesis
+  term:
+    en: gluconeogenesis
+    vi: tân tạo glucose
+  home: M2/09-making-and-storing-glucose
+  prerequisites: [glycolysis]
+- id: glycogen
+  term:
+    en: glycogen
+    vi: glycogen
+  home: M2/09-making-and-storing-glucose
+  prerequisites: [glycosidic-bond]
+- id: substrate-cycle
+  term:
+    en: substrate cycle
+    vi: chu trình cơ chất
+  forms:
+    en: [substrate cycles]
+  home: M2/09-making-and-storing-glucose
+  prerequisites: [gluconeogenesis]
+- id: cori-cycle
+  term:
+    en: Cori cycle
+    vi: chu trình Cori
+  home: M2/09-making-and-storing-glucose
+  prerequisites: [gluconeogenesis, lactate-fermentation]
+- id: pentose-phosphate-pathway
+  term:
+    en: pentose phosphate path
+  forms:
+    en: [pentose phosphate paths]
+  home: M2/10-the-other-path-for-sugar
+  prerequisites: [nadph]
+- id: glutathione
+  term:
+    en: glutathione
+  home: M2/10-the-other-path-for-sugar
+  prerequisites: [nadph]
+- id: haemolysis
+  term:
+    en: haemolysis
+  home: M2/10-the-other-path-for-sugar
+  prerequisites: []
+- id: triacylglycerol
+  term:
+    en: triacylglycerol
+  forms:
+    en: [triacylglycerols]
+  home: M2/11-burning-fat
+  prerequisites: [fatty-acid]
+- id: lipolysis
+  term:
+    en: lipolysis
+  home: M2/11-burning-fat
+  prerequisites: [triacylglycerol]
+- id: carnitine-shuttle
+  term:
+    en: carnitine shuttle
+  home: M2/11-burning-fat
+  prerequisites: [lipolysis]
+- id: malonyl-coa
+  term:
+    en: malonyl-CoA
+  home: M2/12-building-fats-and-cholesterol
+  prerequisites: [acetyl-coa]
+- id: fatty-acid-synthase
+  term:
+    en: fatty acid synthase
+  forms:
+    en: [fatty acid synthases]
+  home: M2/12-building-fats-and-cholesterol
+  prerequisites: [malonyl-coa]
+- id: mevalonate-pathway
+  term:
+    en: mevalonate path
+  home: M2/12-building-fats-and-cholesterol
+  prerequisites: [acetyl-coa]
+- id: isoprene-unit
+  term:
+    en: isoprene unit
+  forms:
+    en: [isoprene units]
+  home: M2/12-building-fats-and-cholesterol
+  prerequisites: [mevalonate-pathway]
+- id: urea-cycle
+  term:
+    en: urea cycle
+  home: M2/13-nitrogen-in-and-out
+  prerequisites: [transamination]
+- id: nitrogen-balance
+  term:
+    en: nitrogen balance
+  home: M2/13-nitrogen-in-and-out
+  prerequisites: [urea-cycle]
+- id: essential-amino-acid
+  term:
+    en: essential amino acid
+    vi: amino acid thiết yếu
+  forms:
+    en: [essential amino acids]
+  home: M2/14-amino-acids-and-nucleotides
+  prerequisites: [amino-acid]
+- id: one-carbon-unit
+  term:
+    en: one-carbon unit
+    vi: đơn vị một carbon
+  forms:
+    en: [one-carbon units]
+  home: M2/14-amino-acids-and-nucleotides
+  prerequisites: []
+- id: nucleotide-salvage
+  term:
+    en: salvage of nucleotides
+    vi: sự tái sử dụng nucleotide
+  home: M2/14-amino-acids-and-nucleotides
+  prerequisites: [purine]
+- id: gout
+  term:
+    en: gout
+    vi: bệnh gout
+  home: M2/14-amino-acids-and-nucleotides
+  prerequisites: [purine]
+- id: inborn-error-of-metabolism
+  term:
+    en: inborn error of metabolism
+  forms:
+    en: [inborn errors of metabolism]
+  home: M2/16-when-one-step-fails
+  prerequisites: [metabolism]
+- id: phenylketonuria
+  term:
+    en: phenylketonuria
+  home: M2/16-when-one-step-fails
+  prerequisites: [inborn-error-of-metabolism]
+- id: newborn-screening
+  term:
+    en: newborn screening
+  home: M2/16-when-one-step-fails
+  prerequisites: [inborn-error-of-metabolism]
 
 # M3 Structural Biology
 - id: structure-file

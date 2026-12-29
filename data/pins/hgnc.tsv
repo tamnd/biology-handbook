@@ -34,6 +34,7 @@ HGNC:3052	DSP	desmoplakin	P15924
 HGNC:3236	EGFR	epidermal growth factor receptor	P00533
 HGNC:3778	FN1	fibronectin 1	P02751
 HGNC:3976	FTH1	ferritin heavy chain 1	P02794
+HGNC:4057	G6PD	glucose-6-phosphate dehydrogenase	P11413
 HGNC:4170	GATA1	GATA binding protein 1	P15976
 HGNC:4191	GCG	glucagon	P01275
 HGNC:4274	GJA1	gap junction protein alpha 1	P17302
@@ -49,6 +50,7 @@ HGNC:4830	HBE1	hemoglobin subunit epsilon 1	P02100
 HGNC:4831	HBG1	hemoglobin subunit gamma 1	P69891
 HGNC:4832	HBG2	hemoglobin subunit gamma 2	P69892
 HGNC:5006	HMGCR	3-hydroxy-3-methylglutaryl-CoA reductase	P04035
+HGNC:5157	HPRT1	hypoxanthine phosphoribosyltransferase 1	P00492
 HGNC:6050	IMPA1	inositol monophosphatase 1	P29218
 HGNC:6081	INS	insulin	P01308
 HGNC:6153	ITGB1	integrin subunit beta 1	P05556
@@ -66,6 +68,7 @@ HGNC:7577	MYH7	myosin heavy chain 7	P12883
 HGNC:7602	MYO5A	myosin VA	Q9Y4I1
 HGNC:7664	NCK1	NCK adaptor protein 1	P16333
 HGNC:8104	OCLN	occludin	Q16625
+HGNC:8582	PAH	phenylalanine hydroxylase	P00439
 HGNC:8890	PGC	progastricsin	P20142
 HGNC:9175	POLD1	DNA polymerase delta 1, catalytic subunit	P28340
 HGNC:9177	POLE	DNA polymerase epsilon, catalytic subunit	Q07864
@@ -76,6 +79,7 @@ HGNC:9604	PTGS1	prostaglandin-endoperoxide synthase 1	P23219
 HGNC:9666	PTPRC	protein tyrosine phosphatase receptor type C	P08575
 HGNC:10371	RPLP0	ribosomal protein lateral stalk subunit P0	P05388
 HGNC:10848	SHH	sonic hedgehog signaling molecule	Q15465
+HGNC:9726	PYGM	glycogen phosphorylase, muscle associated	P11217
 HGNC:11005	SLC2A1	solute carrier family 2 member 1	P11166
 HGNC:11037	SLC5A2	solute carrier family 5 member 2	P31639
 HGNC:11283	SRC	SRC proto-oncogene, non-receptor tyrosine kinase	P12931

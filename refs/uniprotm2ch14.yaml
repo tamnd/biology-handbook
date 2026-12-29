@@ -1,0 +1,9 @@
+key: uniprotm2ch14
+type: database
+authors: [UniProt Consortium]
+title: 'UniProt entries of the enzymes that make amino acids in Escherichia coli K-12 and nucleotides in people'
+publisher: UniProt
+url: https://rest.uniprot.org/uniprotkb/P00492
+year: 2026
+open: true
+note: 'Release 2026_04, asked on 29 December 2026. The numbers of steps come from the pathway comments of the reviewed entries of the bacterium, added up from the parent molecule. The reactions with their ATP come from the entries of 25 human enzymes, for example P60891, P22102, P27708 and P00492.'

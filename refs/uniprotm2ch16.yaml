@@ -1,0 +1,9 @@
+key: uniprotm2ch16
+type: database
+authors: [UniProt Consortium]
+title: 'UniProt entries P00439 (phenylalanine-4-hydroxylase), P14679 (tyrosinase), Q93099 (homogentisate 1,2-dioxygenase) and P11217 (muscle glycogen phosphorylase)'
+publisher: UniProt
+url: https://www.uniprot.org/uniprotkb/P00439
+year: 2026
+open: true
+note: 'Lengths, helpers and reactions with their Rhea numbers RHEA:20273, RHEA:18117, RHEA:15449 and RHEA:41732.'

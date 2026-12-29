@@ -1,0 +1,12 @@
+key: sun2012b
+type: article
+authors: [Feifei Sun, Chunyan Dai, Jiansheng Xie, Xun Hu]
+title: "Biochemical issues in estimation of cytosolic free NAD/NADH ratio"
+journal: "PLoS ONE"
+volume: 7
+number: '5'
+year: 2012
+pages: 'e34525'
+doi: 10.1371/journal.pone.0034525
+open: true
+note: "Read in full. It gives the equilibrium constant of lactate dehydrogenase, 1.11e-4 at pH 7, and warns that the near-equilibrium must be tested in each kind of cell."
