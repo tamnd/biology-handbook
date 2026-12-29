@@ -1,7 +1,7 @@
 ---
 title: Ty thể
 source: content/C1-cell-biology/09-power-stations/02-the-mitochondrion.md
-source_hash: d129c317
+source_hash: a686e11b
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một ty thể có hai lớp màng, không phải một, và điều này sẽ q
 Hai lớp màng của một ty thể. Màng trong gấp thành các *cristae*, nơi ATP được tạo ra. *Matrix* chứa các bước đầu, một vòng DNA và những hạt đọc nó.
 :::
 
-Nay đến ý tưởng về cách nó làm việc, không có hóa học thuộc về một tập sau. Thức ăn đến tế bào dưới dạng các phân tử nhỏ, trên hết là một loại đường được phân giải từ thứ bạn ăn. Ty thể tháo rời các phân tử này, từng bước một, trong *matrix*. Khi mỗi liên kết vỡ, nó trao các electron giàu năng lượng cho các chất mang. Các chất mang thả các electron dọc màng trong, từ cỗ máy này sang cỗ máy kế, và ở cuối trao chúng cho oxygen, đó là vì sao bạn thở. Oxygen và carbon thừa rời đi dưới dạng nước và carbon dioxide, chất khí bạn thở ra.
+Nay đến ý tưởng về cách nó làm việc, không có hóa học thuộc về một tập sau. Thức ăn đến tế bào dưới dạng các phân tử nhỏ, trên hết là một loại đường được phân giải từ thứ bạn ăn. Ty thể tháo rời các phân tử này, từng bước một, trong *matrix*. Ở một số bước, các electron giàu năng lượng được trao cho các chất mang. Các chất mang thả các electron dọc màng trong, từ cỗ máy này sang cỗ máy kế, và ở cuối trao chúng cho oxygen, đó là vì sao bạn thở. Oxygen và carbon thừa rời đi dưới dạng nước và carbon dioxide, chất khí bạn thở ra.
 
 Năng lượng được giải phóng dọc đường rơi đó không bị phí. Các cỗ máy trên màng trong dùng nó để đẩy proton, các ion hydrogen, từ *matrix* ra qua màng trong. Việc này dựng lên một đám đông proton ở một bên, như nước giữ sau một con đập. Rồi proton chảy ngược lại qua một cỗ máy đặc biệt, và dòng chảy đó quay nó như một bánh xe nước và thúc nó nối phosphate lên ADP. Vậy năng lượng của thức ăn trở thành, rốt cuộc, năng lượng của ATP. Bạn gặp cỗ máy cuối đó, bánh xe proton, ở Tập M8; ở đây ý tưởng là đủ: một dòng proton qua màng trong trả cho ATP.
 

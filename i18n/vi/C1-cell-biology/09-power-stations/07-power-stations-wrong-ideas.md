@@ -1,7 +1,7 @@
 ---
 title: Những ý tưởng sai cần đề phòng
 source: content/C1-cell-biology/09-power-stations/07-power-stations-wrong-ideas.md
-source_hash: ebc4bd86
+source_hash: 86ae8442
 translator: agent:vi-2027-01
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Nó có cảm giác như một bồn: cạn ATP thì tế bào dừng, như mộ
 :::
 
 ::: misconception mis:mito-make-energy (Ty thể tạo ra năng lượng)
-Năng lượng không bao giờ được tạo ra, chỉ được chuyển từ dạng này sang dạng khác. Một ty thể không sinh ra năng lượng; nó chuyển năng lượng của thức ăn vào liên kết của ATP, và mất một phần thành nhiệt trên đường. Nói nó "tạo ra năng lượng" là giấu đi thức ăn đi vào và carbon dioxide đi ra. @sec:the-mitochondrion theo năng lượng từ thức ăn tới ATP.
+Năng lượng không bao giờ được tạo ra, chỉ được chuyển từ dạng này sang dạng khác. Một ty thể không sinh ra năng lượng; nó dùng năng lượng của thức ăn để tạo ATP từ ADP và phosphate, và mất một phần thành nhiệt trên đường. Nói nó "tạo ra năng lượng" là giấu đi thức ăn đi vào và carbon dioxide đi ra. @sec:the-mitochondrion theo năng lượng từ thức ăn tới ATP.
 :::
 
 ::: misconception mis:plants-dont-respire (Cây tạo thức ăn, nên không cần ty thể)
