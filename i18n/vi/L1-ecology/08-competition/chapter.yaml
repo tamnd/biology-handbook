@@ -1,0 +1,11 @@
+title: Cạnh tranh
+source: content/L1-ecology/08-competition/chapter.yaml
+source_hash: "d2d9c418"
+translator: agent:l1-ch08
+reviewed_by: ""
+budget: 28
+concepts: [interspecific-competition, competitive-exclusion, resource-partitioning]
+figures: [l1-08-opening-plate, l1-08-chapter-map, l1-08-shore-levels, l1-08-stones-strip, l1-08-with-without, l1-08-two-diatoms, l1-08-lowest-level, l1-08-three-times, l1-08-five-warblers, l1-08-mice-and-ants, l1-08-summary]
+sims: []
+data: [connell-barnacles, macarthur-warblers]
+sources: [brown1977, connell1961, connell1980, connell1983, darwin1859, davidson1984, gallagher2015, gause1934, gurevitch1992, hardin1960, hutchinson1961, macarthur1958, marlinmontagui, pacala1982, pacala1985, rushton2006, schoener1983, siegel1998, southward1976, tilman1981, wang2019, wethey2002]
