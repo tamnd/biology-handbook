@@ -1,0 +1,6 @@
+// region run
+$ go run .
+tick at 0.0
+tick at 0.1
+tick at 0.2
+// endregion

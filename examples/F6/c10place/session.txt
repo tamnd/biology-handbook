@@ -1,0 +1,7 @@
+// region run
+$ go run .
+flipper 170 mm: x = 60
+flipper 181 mm: x = 115
+flipper 200 mm: x = 210
+flipper 235 mm: x = 385
+// endregion

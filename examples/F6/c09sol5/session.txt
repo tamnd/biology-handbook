@@ -1,0 +1,7 @@
+# The session of this program. session.py writes the output.
+#data lambda-reads/extract/lambda-reads.fastq
+
+// region run
+$ go run . lambda-reads.fastq
+score of the mean chance: 24.6
+// endregion

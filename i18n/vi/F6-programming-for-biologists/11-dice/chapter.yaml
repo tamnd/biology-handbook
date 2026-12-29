@@ -1,0 +1,11 @@
+title: Xúc xắc
+source: content/F6-programming-for-biologists/11-dice/chapter.yaml
+source_hash: "aa27ba45"
+translator: agent:f6-ch11
+reviewed_by: ""
+budget: 22
+concepts: [pseudorandom-number, random-seed, bootstrap]
+figures: [f6-11-opening-plate, f6-11-chapter-map, f6-11-ring, f6-11-one-hand, f6-11-spread, f6-11-draw-again, f6-11-bootstrap-means, f6-11-failures, f6-11-summary]
+sims: [bootstrap]
+data: [F6/penguins]
+sources: [weldon1893crab, dimitriadis2016dice, labby2009dice, mendel1866, gorandv2, gorman2014, horst2020, efron1979bootstrap, bickel1981bootstrap, bickel2008extrema, kong2012, nurk2022, felsenstein1985bootstrap, lecuyer2017random, vonneumann1951random, efron1994book, donovan2015]

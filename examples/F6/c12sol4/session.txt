@@ -1,0 +1,17 @@
+// region run
+$ go run .
+20000 worlds, times that each ancestor is left
+place  new slice  same slice
+    0       1680         294
+    1       1692         495
+    2       1728         732
+    3       1689        1089
+    4       1628        1293
+    5       1689        1590
+    6       1579        1809
+    7       1671        2053
+    8       1701        2311
+    9       1668        2477
+   10       1643        2766
+   11       1632        3091
+// endregion

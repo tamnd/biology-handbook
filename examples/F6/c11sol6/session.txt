@@ -1,0 +1,4 @@
+// region run
+$ go run .
+difference 10.9 mm, from 2.1 to 19.5 mm, seed 11
+// endregion

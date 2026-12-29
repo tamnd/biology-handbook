@@ -1,0 +1,5 @@
+// region run
+$ go run .
+17 of 20: from 0.70 to 1.00, seed 11
+20 of 20: from 1.00 to 1.00, seed 11
+// endregion

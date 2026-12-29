@@ -1,0 +1,21 @@
+#$ go run ./make
+// region run
+$ go run . cups1.png
+cup 1: red 215.5, absorbance 0.000
+cup 2: red 162.1, absorbance 0.124
+cup 3: red 123.3, absorbance 0.243
+cup 4: red  93.6, absorbance 0.362
+cup 5: red  70.4, absorbance 0.486
+cup 6: red 108.3, absorbance 0.299
+line: 0.0605 for each spoon, start 0.0008
+cup 6 holds 4.92 spoons
+// endregion
+
+// region five
+$ for n in 1 2 3 4 5; do go run . cups$n.png | tail -1; done
+cup 6 holds 4.92 spoons
+cup 6 holds 5.04 spoons
+cup 6 holds 4.89 spoons
+cup 6 holds 5.12 spoons
+cup 6 holds 5.08 spoons
+// endregion

@@ -1,0 +1,6 @@
+// region run
+$ go run .
+ 6 by  6 squares: home after 24 steps
+10 by 10 squares: home after 40 steps
+20 by 20 squares: home after 80 steps
+// endregion

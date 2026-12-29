@@ -1,0 +1,6 @@
+// region run
+$ go run .
+light: [2 3 7 1]
+dark:  [6 8 5 4]
+seed 42
+// endregion

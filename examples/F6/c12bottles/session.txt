@@ -1,0 +1,7 @@
+// region run
+$ go run .
+seed 1, 1000 sets of 107 worlds, 19 generations
+copies  worlds with both variants: mean, least, most
+    32                             82.1     70    94
+    18                             50.3     33    68
+// endregion

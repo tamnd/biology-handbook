@@ -1,0 +1,12 @@
+# The session of this program. session.py writes the output.
+#data lambda-reads/extract/lambda-reads.fastq
+
+// region run
+$ go run . lambda-reads.fastq
+1001 reads
+// endregion
+
+// region which
+$ grep -n '^@' lambda-reads.fastq | grep -v SRR | cut -c 1-40
+3344:@BBBBBBFFFFFG4AFGFGGGGGGGHHFHHHHHHH
+// endregion

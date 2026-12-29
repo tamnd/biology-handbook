@@ -1,0 +1,12 @@
+# The session of this program. session.py writes the output.
+#data lambda-reads/extract/lambda-reads.fastq
+#data lambda-genome/extract/lambda.fasta
+
+// region run
+$ go run . lambda-reads.fastq lambda.fasta
+kept    fits    whole reads   adapter cut first
+true    true            750                 912
+true    false            18                  42
+false   true            167                   5
+false   false            65                  41
+// endregion

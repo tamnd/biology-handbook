@@ -1,0 +1,7 @@
+// region run
+$ go run .
+peas   faulty function passes, seed 11
+  80    984 of 1000
+ 800     82 of 1000
+8000      0 of 1000
+// endregion

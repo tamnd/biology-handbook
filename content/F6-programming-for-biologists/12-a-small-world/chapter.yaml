@@ -1,0 +1,7 @@
+title: A small world
+budget: 22
+concepts: [cellular-automaton, agent-based-model]
+figures: [f6-12-opening-plate, f6-12-chapter-map, f6-12-rule, f6-12-glider, f6-12-grid-memory, f6-12-snails, f6-12-gene, f6-12-in-place, f6-12-summary]
+sims: [grid, drift]
+data: []
+sources: [fofonjka2021, jahanbakhsh2022, manukyan2017, gardner1970, weise2022, buri1956, wright1931, kimura1962, grimm2020, nowak1992, huberman1993, nowak1994, gorandv2, donovan2015]

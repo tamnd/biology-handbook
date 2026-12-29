@@ -1,0 +1,7 @@
+# F6, Chapter 9, fig:f6-09-four-lines. One record of the FASTQ format.
+"its name": "tên"
+"the letters": "các chữ cái"
+"a plus sign": "một dấu cộng"
+"one sign each": "mỗi chữ một dấu"
+"letter 4 and its sign": "chữ cái 4 và kí hiệu của nó"
+'\texttt{@SRR22857920.{}64 64/2}': '\texttt{@SRR22857920.{}64 64/2}'

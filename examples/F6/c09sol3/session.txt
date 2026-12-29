@@ -1,0 +1,11 @@
+# The session of this program. session.py writes the output.
+#data lambda-reads/extract/lambda-reads.fastq
+
+// region run
+$ go run . lambda-reads.fastq
+limit  0: 954 reads, 103232 letters
+limit 15: 954 reads, 103208 letters
+limit 20: 955 reads, 103255 letters
+limit 25: 955 reads, 103247 letters
+limit 30: 964 reads, 104313 letters
+// endregion

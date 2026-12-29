@@ -1,0 +1,7 @@
+title: Quality
+budget: 22
+concepts: [sequencing-read, fastq-format, phred-score]
+figures: [f6-09-opening-plate, f6-09-chapter-map, f6-09-pictures-in-rounds, f6-09-four-lines, f6-09-score-ruler, f6-09-same-average, f6-09-along-the-read, f6-09-thousand-reads, f6-09-scales, f6-09-summary]
+sims: []
+data: [lambda-reads, lambda-genome]
+sources: [bentley2008, carr2020, cock2010, criscuolo2014, donovan2015, drake1998, edgar2015, ewing1998, foley2023, gobufio2026, gomath2026, kong2012, lee2012, mansky1995, nurk2022, pfeiffer2018, sanger1982, schirmer2015, valdezcruz2010]

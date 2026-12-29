@@ -1,0 +1,7 @@
+// region run
+$ go run .
+$ grep "<text" bean.svg | tail -3
+<text x="51" y="54" text-anchor="end">150</text>
+<text x="180" y="236" text-anchor="middle">time, days</text>
+<text x="60" y="28" text-anchor="middle">height, mm</text>
+// endregion
