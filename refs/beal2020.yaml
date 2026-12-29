@@ -1,0 +1,11 @@
+key: beal2020
+type: article
+authors: ['Jacob Beal', 'Natalie G. Farny', 'Traci Haddock-Angelli', 'Vinoo Selvarajah', 'Geoff S. Baldwin', 'Russell Buckley-Taylor', 'Markus Gershater', 'Daisuke Kiga', 'John Marken', 'Vishal Sanchania', 'Abigail Sison', 'Christopher T. Workman', 'iGEM Interlab Study Contributors']
+title: 'Robust estimation of bacterial cell count from optical density'
+journal: 'Communications Biology'
+volume: 3
+year: 2020
+pages: '512'
+doi: 10.1038/s42003-020-01127-5
+open: true
+note: 'A comparison of three ways to calibrate optical density in 244 laboratories.'

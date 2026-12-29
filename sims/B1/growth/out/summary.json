@@ -1,0 +1,17 @@
+{
+  "cells_per_ml_at_the_end": 251000000,
+  "cells_per_ml_per_umol_per_l": 250000,
+  "doubling_minutes": 60,
+  "doubling_minutes_from_the_line": 60.347281,
+  "glucose_umol_per_l": 1000,
+  "half_eaten_minute": 482,
+  "half_speed_umol_per_l": 5,
+  "hours": 12,
+  "lag_minutes": 60,
+  "ln2_over_doubling_time": 0.011552,
+  "one_percent_left_minute": 542,
+  "readings_in_the_line": 47,
+  "simulated": true,
+  "slope_per_minute": 0.011486,
+  "start_cells_per_ml": 1000000
+}

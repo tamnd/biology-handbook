@@ -1,0 +1,30 @@
+code: B1
+title: Microbiology
+slug: microbiology
+description: >-
+  Most living things are too small to see. They make half of the oxygen that you breathe, turn milk into yoghurt, live on your skin and in your gut, and a few of them cause illness. This volume shows who they are, how people learned to see, feed, grow and count them, and how they are killed or kept out. It reads the family tree of life from one molecule that all cells share, and it explains why an antibiotic stops one microbe and does nothing to a virus.
+level: undergraduate
+year: 2
+budget: 450
+prerequisites: [G1]
+math3: []
+physics3: []
+lean_lib: B1
+status: draft
+chapters:
+  - 01-seeing-microbes
+  - 02-microbes-come-from-microbes
+  - 03-the-parts-of-a-bacterium
+  - 04-small-cells-and-giants
+  - 05-how-microbes-feed
+  - 06-how-microbes-grow
+  - 07-counting-microbes
+  - 08-kill-stop-or-keep-out
+  - 09-genes-of-microbes
+  - 10-three-domains-of-life
+  - 11-a-tour-of-the-bacteria
+  - 12-the-other-small-life
+  - 13-living-with-microbes
+  - 14-when-microbes-harm
+  - 15-antibiotics-and-vaccines
+  - 16-microbes-at-work

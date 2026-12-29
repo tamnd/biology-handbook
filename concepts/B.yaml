@@ -7,17 +7,54 @@
 # These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
 
 # B1 Microbiology
+- id: microbial-colony
+  term:
+    en: microbial colony
+    vi: khuẩn lạc
+  forms:
+    en: [microbial colonies]
+  home: B1/02-microbes-come-from-microbes/03-one-kind-on-a-slice-of-potato
+  prerequisites: []
+- id: phase-contrast-microscopy
+  term:
+    en: phase contrast microscopy
+    vi: hiển vi tương phản pha
+  home: B1/01-seeing-microbes/03-the-limit-of-the-light-microscope
+  prerequisites: [light-microscope]
+- id: simple-stain
+  term:
+    en: simple stain
+    vi: nhuộm đơn
+  home: B1/01-seeing-microbes/04-dyes-that-show-clear-cells
+  prerequisites: [light-microscope]
+- id: negative-stain
+  term:
+    en: negative stain
+    vi: nhuộm âm bản
+  home: B1/01-seeing-microbes/04-dyes-that-show-clear-cells
+  prerequisites: [simple-stain]
 - id: pure-culture
   term:
     en: pure culture
     vi: chủng thuần khiết
-  home: B1/02-microbes-come-from-microbes
-  prerequisites: []
+  forms:
+    en: [pure cultures]
+  home: B1/02-microbes-come-from-microbes/03-one-kind-on-a-slice-of-potato
+  prerequisites: [microbial-colony]
 - id: kochs-postulates
   term:
     en: 'Koch''s postulates'
-  home: B1/02-microbes-come-from-microbes
+    vi: định đề Koch
+  home: B1/02-microbes-come-from-microbes/04-from-a-microbe-to-an-illness
   prerequisites: [pure-culture]
+- id: healthy-carrier
+  term:
+    en: healthy carrier
+    vi: người lành mang mầm bệnh
+  forms:
+    en: [healthy carriers]
+  home: B1/02-microbes-come-from-microbes/05-where-the-postulates-fail
+  prerequisites: [kochs-postulates]
 - id: gram-stain
   term:
     en: Gram stain
@@ -35,13 +72,363 @@
     vi: đường cong sinh trưởng
   forms:
     en: [growth curve]
-  home: B1/06-growth
+  home: B1/06-how-microbes-grow
   prerequisites: [pure-culture]
 - id: viable-count
   term:
     en: viable count
-  home: B1/07-counting
+  home: B1/07-counting-microbes
   prerequisites: [pure-culture]
+- id: endospore
+  term:
+    en: endospore
+  forms:
+    en: [endospores]
+  home: B1/03-the-parts-of-a-bacterium
+  prerequisites: [bacterial-cell-envelope]
+- id: nucleoid
+  term:
+    en: nucleoid
+  forms:
+    en: [nucleoids]
+  home: B1/03-the-parts-of-a-bacterium
+  prerequisites: []
+- id: peptidoglycan
+  term:
+    en: peptidoglycan
+  home: B1/03-the-parts-of-a-bacterium
+  prerequisites: [bacterial-cell-envelope]
+- id: bacterial-flagellum
+  term:
+    en: bacterial flagellum
+  forms:
+    en: [bacterial flagella]
+  home: B1/03-the-parts-of-a-bacterium
+  prerequisites: []
+- id: pilus
+  term:
+    en: pilus
+  forms:
+    en: [pili]
+  home: B1/03-the-parts-of-a-bacterium
+  prerequisites: []
+- id: bacterial-cell-shape
+  term:
+    en: shape of a bacterial cell
+  forms:
+    en: [shapes of bacterial cells]
+  home: B1/04-small-cells-and-giants
+  prerequisites: [surface-to-volume-ratio]
+
+- id: heterocyst
+  term:
+    en: heterocyst
+  forms:
+    en: [heterocysts]
+  home: B1/04-small-cells-and-giants
+  prerequisites: [differentiation]
+
+- id: photoautotroph
+  term:
+    en: photoautotroph
+    vi: sinh vật quang tự dưỡng
+  forms:
+    en: [photoautotrophs]
+  home: B1/05-how-microbes-feed
+  prerequisites: []
+- id: photoheterotroph
+  term:
+    en: photoheterotroph
+    vi: sinh vật quang dị dưỡng
+  forms:
+    en: [photoheterotrophs]
+  home: B1/05-how-microbes-feed
+  prerequisites: []
+- id: chemolithotroph
+  term:
+    en: chemolithotroph
+    vi: sinh vật hoá dưỡng vô cơ
+  forms:
+    en: [chemolithotrophs]
+  home: B1/05-how-microbes-feed
+  prerequisites: []
+- id: chemoheterotroph
+  term:
+    en: chemoheterotroph
+    vi: sinh vật hoá dị dưỡng
+  forms:
+    en: [chemoheterotrophs]
+  home: B1/05-how-microbes-feed
+  prerequisites: []
+- id: anaerobic-respiration
+  term:
+    en: anaerobic respiration
+    vi: hô hấp kị khí
+  home: B1/05-how-microbes-feed
+  prerequisites: []
+- id: syntrophy
+  term:
+    en: syntrophy
+    vi: sự đồng dưỡng
+  home: B1/05-how-microbes-feed
+  prerequisites: [anaerobic-respiration]
+- id: growth-medium
+  term:
+    en: growth medium
+  forms:
+    en: [growth media]
+  home: B1/06-how-microbes-grow
+  prerequisites: [pure-culture]
+- id: lag-phase
+  term:
+    en: lag phase
+    vi: pha tiềm phát
+  forms:
+    en: [lag phases]
+  home: B1/06-how-microbes-grow
+  prerequisites: [bacterial-growth-curve]
+- id: exponential-phase
+  term:
+    en: exponential phase
+    vi: pha luỹ thừa
+  forms:
+    en: [exponential phases]
+  home: B1/06-how-microbes-grow
+  prerequisites: [bacterial-growth-curve]
+- id: stationary-phase
+  term:
+    en: stationary phase
+    vi: pha cân bằng
+  forms:
+    en: [stationary phases]
+  home: B1/06-how-microbes-grow
+  prerequisites: [bacterial-growth-curve]
+- id: obligate-anaerobe
+  term:
+    en: obligate anaerobe
+  forms:
+    en: [obligate anaerobes]
+  home: B1/06-how-microbes-grow
+  prerequisites: []
+- id: biofilm
+  term:
+    en: biofilm
+  forms:
+    en: [biofilms]
+  home: B1/06-how-microbes-grow
+  prerequisites: []
+- id: serial-dilution
+  term:
+    en: serial dilution
+  forms:
+    en: [serial dilutions]
+  home: B1/07-counting-microbes
+  prerequisites: [viable-count]
+- id: colony-forming-unit
+  term:
+    en: colony-forming unit
+  forms:
+    en: [colony-forming units]
+  home: B1/07-counting-microbes
+  prerequisites: [viable-count]
+- id: turbidity
+  term:
+    en: turbidity
+  home: B1/07-counting-microbes
+  prerequisites: []
+- id: unculturable-majority
+  term:
+    en: uncultured majority
+  home: B1/07-counting-microbes
+  prerequisites: [viable-count]
+- id: sterilisation
+  term:
+    en: sterilisation
+    vi: tiệt trùng
+  home: B1/08-kill-stop-or-keep-out
+  prerequisites: [endospore, decimal-reduction-time]
+- id: disinfection
+  term:
+    en: disinfection
+    vi: khử trùng
+  home: B1/08-kill-stop-or-keep-out
+  prerequisites: [sterilisation]
+- id: pasteurisation
+  term:
+    en: pasteurisation
+    vi: thanh trùng
+  home: B1/08-kill-stop-or-keep-out
+  prerequisites: [sterilisation]
+- id: decimal-reduction-time
+  term:
+    en: decimal reduction time
+    vi: thời gian giảm mười lần
+  forms:
+    en: [decimal reduction times]
+  home: B1/08-kill-stop-or-keep-out
+  prerequisites: [viable-count, half-life]
+- id: horizontal-gene-transfer
+  term:
+    en: horizontal gene transfer
+  home: B1/09-genes-of-microbes
+  prerequisites: []
+- id: transduction
+  term:
+    en: transduction
+    vi: tải nạp
+  home: B1/09-genes-of-microbes
+  prerequisites: [horizontal-gene-transfer]
+- id: pangenome
+  term:
+    en: pangenome
+  forms:
+    en: [pangenomes]
+  home: B1/09-genes-of-microbes
+  prerequisites: [horizontal-gene-transfer]
+- id: sixteen-s-rrna
+  term:
+    en: 16S ribosomal RNA
+    vi: RNA ribosome 16S
+  home: B1/10-three-domains-of-life
+  prerequisites: []
+- id: type-strain
+  term:
+    en: type strain
+    vi: chủng chuẩn
+  forms:
+    en: [type strains]
+  home: B1/10-three-domains-of-life
+  prerequisites: []
+- id: metagenomics
+  term:
+    en: metagenomics
+    vi: metagenomics
+  home: B1/10-three-domains-of-life
+  prerequisites: []
+- id: cyanobacterium
+  term:
+    en: cyanobacterium
+    vi: vi khuẩn lam
+  forms:
+    en: [cyanobacteria]
+  home: B1/11-a-tour-of-the-bacteria
+  prerequisites: []
+- id: proteobacteria
+  term:
+    en: Pseudomonadota
+    vi: Pseudomonadota
+  home: B1/11-a-tour-of-the-bacteria
+  prerequisites: []
+- id: yeast
+  term:
+    en: yeast
+  forms:
+    en: [yeasts]
+  home: B1/12-the-other-small-life
+  prerequisites: []
+- id: archaeon
+  term:
+    en: archaeon
+  forms:
+    en: [archaea]
+  home: B1/12-the-other-small-life
+  prerequisites: []
+- id: mould
+  term:
+    en: mould
+  forms:
+    en: [moulds]
+  home: B1/12-the-other-small-life
+  prerequisites: []
+- id: ciliate
+  term:
+    en: ciliate
+  forms:
+    en: [ciliates]
+  home: B1/12-the-other-small-life
+  prerequisites: []
+- id: food-vacuole
+  term:
+    en: food vacuole
+  forms:
+    en: [food vacuoles]
+  home: B1/12-the-other-small-life
+  prerequisites: []
+- id: diatom
+  term:
+    en: diatom
+  forms:
+    en: [diatoms]
+  home: B1/12-the-other-small-life
+  prerequisites: []
+- id: burst-size
+  term:
+    en: burst size
+  forms:
+    en: [burst sizes]
+  home: B1/12-the-other-small-life
+  prerequisites: []
+- id: microbiota
+  term:
+    en: microbiota
+    vi: hệ vi sinh vật
+  home: B1/13-living-with-microbes
+  prerequisites: []
+- id: germ-free-animal
+  term:
+    en: germ-free animal
+    vi: động vật vô trùng
+  forms:
+    en: [germ-free animals]
+  home: B1/13-living-with-microbes
+  prerequisites: [microbiota]
+- id: pathogen
+  term:
+    en: pathogen
+  forms:
+    en: [pathogens]
+  home: B1/14-when-microbes-harm
+  prerequisites: [kochs-postulates]
+- id: virulence-factor
+  term:
+    en: virulence factor
+  forms:
+    en: [virulence factors]
+  home: B1/14-when-microbes-harm
+  prerequisites: [pathogen]
+- id: opportunistic-pathogen
+  term:
+    en: opportunistic pathogen
+  forms:
+    en: [opportunistic pathogens]
+  home: B1/14-when-microbes-harm
+  prerequisites: [pathogen]
+- id: selective-toxicity
+  term:
+    en: selective toxicity
+    vi: độc tính chọn lọc
+  home: B1/15-antibiotics-and-vaccines
+  prerequisites: []
+- id: inhibition-zone
+  term:
+    en: zone of inhibition
+    vi: vòng ức chế
+  forms:
+    en: [zones of inhibition]
+  home: B1/15-antibiotics-and-vaccines
+  prerequisites: []
+- id: starter-culture
+  term:
+    en: starter culture
+  forms:
+    en: [starter cultures]
+  home: B1/16-microbes-at-work
+  prerequisites: [pure-culture]
+- id: activated-sludge
+  term:
+    en: activated sludge
+  home: B1/16-microbes-at-work
+  prerequisites: []
 
 # B2 Virology
 - id: capsid

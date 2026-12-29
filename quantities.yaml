@@ -599,6 +599,34 @@
   unit: s
   home: B1
 
+# B1, Chapter 4, Small cells and giants
+
+- symbol: 'R'
+  name: radius of a round cell
+  dim: L
+  unit: m
+  home: B1/04-small-cells-and-giants
+- symbol: 'J'
+  name: supply of food to a whole cell
+  dim: N T^-1
+  unit: mol/s
+  home: B1/04-small-cells-and-giants
+- symbol: 's'
+  name: radius of one receptor
+  dim: L
+  unit: m
+  home: B1/04-small-cells-and-giants
+- symbol: 'c'
+  name: concentration of a food in the water
+  dim: L^-3 N
+  unit: mol/m^3
+  home: B1/04-small-cells-and-giants
+- symbol: 'k'
+  name: share of a difference that is evened out in each second
+  dim: T^-1
+  unit: 1/s
+  home: B1/04-small-cells-and-giants
+
 # P2 Plant Physiology
 
 - symbol: '\Psi'
@@ -2396,6 +2424,52 @@
   dim: T
   unit: a
   home: L5/10-fungi-lichens-and-mosses
+
+# B1, Chapter 15, Antibiotics and vaccines
+
+- symbol: 's'
+  name: sensitivity of a test
+  dim: 1
+  unit: 1
+  home: B1/15-antibiotics-and-vaccines
+- symbol: 'c'
+  name: specificity of a test
+  dim: 1
+  unit: 1
+  home: B1/15-antibiotics-and-vaccines
+- symbol: 'p'
+  name: share of people who have the illness
+  dim: 1
+  unit: 1
+  home: B1/15-antibiotics-and-vaccines
+
+# B1, Chapter 10, Three domains of life
+
+- symbol: 'S_{AB}'
+  name: share of equal pieces in two strands of RNA
+  dim: 1
+  unit: 1
+  home: B1/10-three-domains-of-life
+- symbol: 'N_{AB}'
+  name: number of letters in the pieces that two strands share
+  dim: 1
+  unit: 1
+  home: B1/10-three-domains-of-life
+- symbol: 'c'
+  name: mean number of reads that cover a place
+  dim: 1
+  unit: 1
+  home: B1/10-three-domains-of-life
+- symbol: 'd'
+  name: estimated number of changes for each place
+  dim: 1
+  unit: 1
+  home: B1/10-three-domains-of-life
+- symbol: 'p'
+  name: share of the places at which two strands differ
+  dim: 1
+  unit: 1
+  home: B1/10-three-domains-of-life
 
 # E4, Chapter 1, Clocks in rocks
 

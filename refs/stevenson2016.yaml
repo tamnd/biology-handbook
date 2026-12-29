@@ -1,0 +1,11 @@
+key: stevenson2016
+type: article
+authors: ['Keiran Stevenson', 'Alexander F. McVey', 'Ivan B. N. Clark', 'Peter S. Swain', 'Teuta Pilizota']
+title: 'General calibration of microbial growth in microplate readers'
+journal: 'Scientific Reports'
+volume: 6
+year: 2016
+pages: '38828'
+doi: 10.1038/srep38828
+open: true
+note: 'Optical density against the number of cells, with single and multiple scattering and the effect of cell size.'

@@ -1,0 +1,9 @@
+key: ensemblyeast
+type: web
+authors: ['Ensembl']
+title: 'Assembly of Saccharomyces cerevisiae'
+publisher: 'Ensembl REST service, EMBL-EBI'
+url: https://rest.ensembl.org/info/assembly/saccharomyces_cerevisiae
+accessed: 2026-12-29
+open: true
+note: 'The length of each of the 16 chromosomes and of the DNA of the mitochondria.'

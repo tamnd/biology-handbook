@@ -1202,7 +1202,7 @@ entries:
     vi: thioester
     home: F3
     source: university textbooks
-    note: an acyl group joined to a sulfur, as in acetyl-CoA; the activated form the cell uses to join carbon to carbon
+    note: an acyl group joined to the sulfur of a thiol; the bond of acetyl-CoA
   - en: acetyl-CoA
     vi: acetyl-CoA
     home: F3
@@ -4784,6 +4784,23 @@ entries:
     home: F12
     source: TCVN 14429:2025
     note: the term of the food standard, seen in its title; the text of Chapter 16 says lời công bố for short
+  - en: photoautotroph
+    vi: sinh vật quang tự dưỡng
+    home: B1
+    source: https://vietjack.com/giai-bai-tap-sinh-hoc-10/bai-2-trang-91-sgk-sinh-hoc-10.jsp
+  - en: photoheterotroph
+    vi: sinh vật quang dị dưỡng
+    home: B1
+    source: https://vietjack.com/giai-bai-tap-sinh-hoc-10/bai-2-trang-91-sgk-sinh-hoc-10.jsp
+  - en: chemoheterotroph
+    vi: sinh vật hoá dị dưỡng
+    home: B1
+    source: https://vietjack.com/giai-bai-tap-sinh-hoc-10/bai-2-trang-91-sgk-sinh-hoc-10.jsp
+  - en: chemolithotroph
+    vi: sinh vật hoá dưỡng vô cơ
+    home: B1
+    source: https://vaas.vn/sites/default/files/library/attachments/Giao%20trinh%20-%20Vi%20sinh%20vat%20hoc%20moi%20truong%20(1)_compressed.pdf
+    note: school books use hoá tự dưỡng, which is the name for those that also take their carbon from carbon dioxide
   # Volume L1, Chapter 14
   - en: edge effect
     vi: hiệu ứng rìa

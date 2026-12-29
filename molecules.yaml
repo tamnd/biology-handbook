@@ -1065,6 +1065,26 @@
   length: 401
   uniprot: P09065
   hint: a protein that turns genes on and off in the limb bud and in the hindbrain
+- id: ferric-hydroxamate-transporter
+  kind: protein
+  name:
+    en: FhuA
+    vi: FhuA
+  gene: fhuA
+  organism: escherichia-coli
+  length: 747
+  uniprot: P06971
+  hint: a channel in the outer membrane of E. coli, and the place where phage T1 attaches
+- id: fdc1
+  kind: protein
+  name:
+    en: Fdc1
+    vi: Fdc1
+  gene: FDC1
+  organism: saccharomyces-cerevisiae
+  length: 503
+  uniprot: Q03034
+  hint: an enzyme of yeast that makes the clove smell of some beers
 - id: fibronectin
   kind: protein
   name:
@@ -1086,6 +1106,36 @@
   length: 383
   uniprot: P0A9A6
   hint: a relative of tubulin that forms a ring where a bacterium divides
+- id: galactokinase
+  kind: protein
+  name:
+    en: galactokinase
+    vi: galactokinase
+  gene: GAL1
+  organism: saccharomyces-cerevisiae
+  length: 528
+  uniprot: P04385
+  hint: the yeast enzyme that puts a phosphate on galactose
+- id: galactose-1-phosphate-uridylyltransferase
+  kind: protein
+  name:
+    en: galactose-1-phosphate uridylyltransferase
+    vi: galactose-1-phosphate uridylyltransferase
+  gene: GAL7
+  organism: saccharomyces-cerevisiae
+  length: 366
+  uniprot: P08431
+  hint: the yeast enzyme of the second step in the use of galactose
+- id: galk
+  kind: protein
+  name:
+    en: GalK
+    vi: GalK
+  gene: galK
+  organism: escherichia-coli
+  length: 382
+  uniprot: P0A6T3
+  hint: the galactokinase of a bacterium, which adds a phosphate to galactose
 - id: galactoside-acetyltransferase
   kind: protein
   name:
@@ -1095,7 +1145,7 @@
   organism: escherichia-coli
   length: 203
   uniprot: P07464
-  hint: an enzyme whose gene is read together with the genes for lactose
+  hint: an enzyme of bacteria whose gene lies beside those for the use of lactose
 - id: gal4
   kind: protein
   name:
@@ -1138,26 +1188,6 @@
   length: 699
   uniprot: P04397
   hint: an enzyme of yeast with two activities in the use of galactose
-- id: galactokinase
-  kind: protein
-  name:
-    en: galactokinase
-    vi: galactokinase
-  gene: GAL1
-  organism: saccharomyces-cerevisiae
-  length: 528
-  uniprot: P04385
-  hint: the yeast enzyme that puts a phosphate on galactose
-- id: galactose-1-phosphate-uridylyltransferase
-  kind: protein
-  name:
-    en: galactose-1-phosphate uridylyltransferase
-    vi: galactose-1-phosphate uridylyltransferase
-  gene: GAL7
-  organism: saccharomyces-cerevisiae
-  length: 366
-  uniprot: P08431
-  hint: the yeast enzyme of the second step in the use of galactose
 - id: glut1
   kind: protein
   name:
@@ -1491,6 +1521,16 @@
   uniprot: P09848
   hgnc: HGNC:6530
   hint: the enzyme of the small intestine that cuts lactose
+- id: lactose-permease
+  kind: protein
+  name:
+    en: lactose permease
+    vi: lactose permease
+  gene: lacY
+  organism: escherichia-coli
+  length: 417
+  uniprot: P02920
+  hint: the carrier of bacteria that brings lactose into the cell
 - id: lactate-dehydrogenase-a
   kind: protein
   name:
@@ -1513,16 +1553,6 @@
   uniprot: P07195
   hgnc: HGNC:6541
   hint: one of the two chains that build lactate dehydrogenase, the chain that the heart makes most
-- id: lactose-permease
-  kind: protein
-  name:
-    en: lactose permease
-    vi: permease của lactose
-  gene: lacY
-  organism: escherichia-coli
-  length: 417
-  uniprot: P02920
-  hint: the carrier of the cell membrane that lets lactose into the cell
 - id: lamin-a
   kind: protein
   name:
@@ -1712,6 +1742,16 @@
   hgnc: HGNC:11998
   hint: a protein that stops the cell cycle or starts cell death when DNA is damaged
   note: In mice the gene is Trp53 and the protein is p53.
+- id: pad1
+  kind: protein
+  name:
+    en: Pad1
+    vi: Pad1
+  gene: PAD1
+  organism: saccharomyces-cerevisiae
+  length: 242
+  uniprot: P33751
+  hint: a protein of yeast that makes a helper molecule for Fdc1
 - id: phavoluta
   kind: protein
   name:
@@ -1837,6 +1877,16 @@
   length: 477
   uniprot: P0C510
   hint: the large part of the enzyme that fixes carbon dioxide in photosynthesis
+- id: sec-translocase-seca
+  kind: protein
+  name:
+    en: SecA
+    vi: SecA
+  gene: secA
+  organism: escherichia-coli
+  length: 901
+  uniprot: P10408
+  hint: the motor of bacteria that pushes proteins out through the membrane
 - id: septin-1
   kind: protein
   name:
@@ -1902,6 +1952,37 @@
   length: 832
   uniprot: P19821
   hint: the DNA polymerase that stands the heat of PCR
+- id: tryptophan-synthase-alpha
+  kind: protein
+  name:
+    en: tryptophan synthase, alpha chain
+    vi: tryptophan synthase, chuỗi alpha
+  gene: trpA
+  organism: escherichia-coli
+  length: 268
+  uniprot: P0A877
+  hint: a part of the enzyme of bacteria that makes tryptophan
+- id: tryptophan-synthase-beta
+  kind: protein
+  name:
+    en: tryptophan synthase beta chain
+    vi: chuỗi beta của tryptophan synthase
+  gene: trpB
+  organism: escherichia-coli
+  length: 397
+  uniprot: P0A879
+  hint: the chain that adds serine to make tryptophan
+- id: trypsin-1
+  kind: protein
+  name:
+    en: trypsinogen 1
+    vi: trypsinogen 1
+  gene: PRSS1
+  organism: homo-sapiens
+  length: 247
+  uniprot: P07477
+  hgnc: HGNC:9475
+  hint: the resting form of trypsin, an enzyme that cuts proteins in the gut
 - id: thyroglobulin
   kind: protein
   name:
@@ -1934,37 +2015,6 @@
   length: 707
   uniprot: P00931
   hint: one long chain that does both steps of the last job in making tryptophan
-- id: tryptophan-synthase-alpha
-  kind: protein
-  name:
-    en: tryptophan synthase alpha chain
-    vi: chuỗi alpha của tryptophan synthase
-  gene: trpA
-  organism: escherichia-coli
-  length: 268
-  uniprot: P0A877
-  hint: the chain whose changes lie in the same order as those of its gene
-- id: tryptophan-synthase-beta
-  kind: protein
-  name:
-    en: tryptophan synthase beta chain
-    vi: chuỗi beta của tryptophan synthase
-  gene: trpB
-  organism: escherichia-coli
-  length: 397
-  uniprot: P0A879
-  hint: the chain that adds serine to make tryptophan
-- id: trypsin-1
-  kind: protein
-  name:
-    en: trypsinogen 1
-    vi: trypsinogen 1
-  gene: PRSS1
-  organism: homo-sapiens
-  length: 247
-  uniprot: P07477
-  hgnc: HGNC:9475
-  hint: the resting form of trypsin, an enzyme that cuts proteins in the gut
 - id: tubulin-alpha
   kind: protein
   name:

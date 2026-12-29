@@ -1,0 +1,12 @@
+key: davis1950
+type: article
+authors: [Bernard D. Davis]
+title: 'Nonfiltrability of the agents of genetic recombination in *Escherichia coli*'
+journal: Journal of Bacteriology
+volume: 60
+number: 4
+year: 1950
+pages: '507-508'
+doi: 10.1128/jb.60.4.507-508.1950
+open: true
+note: 'A filter between two strains that holds back the cells ends recombination, so the cells must touch.'

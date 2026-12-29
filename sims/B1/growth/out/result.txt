@@ -1,0 +1,26 @@
+A flask with E. coli K-12, simulated.
+At the start: 1,000,000 cells in 1 mL and 1000 micromoles of glucose in 1 L.
+Doubling time with plenty of glucose: 60 minutes. Lag: 60 minutes.
+
+    hour     cells in 1 mL    ln of cells    glucose left    part
+       0        1,000,000          13.82    100.0 of 100    lag
+       1        1,000,000          13.82    100.0 of 100    exponential
+       2        1,993,103          14.51     99.6 of 100    exponential
+       3        3,972,380          15.19     98.8 of 100    exponential
+       4        7,916,887          15.88     97.2 of 100    exponential
+       5       15,776,911          16.57     94.1 of 100    exponential
+       6       31,434,895          17.26     87.8 of 100    exponential
+       7       62,606,698          17.95     75.4 of 100    exponential
+       8      124,537,861          18.64     50.6 of 100    exponential
+       9      244,585,365          19.32      2.6 of 100    slowing down
+      10      251,000,000          19.34      0.0 of 100    stationary
+      11      251,000,000          19.34      0.0 of 100    stationary
+      12      251,000,000          19.34      0.0 of 100    stationary
+
+The exponential part: 47 readings, from minute 60 to minute 520.
+Slope of the line through the natural logarithms:   0.01149 for each minute
+ln 2 divided by the doubling time of 60 minutes:    0.01155 for each minute
+Doubling time that the line gives:                  60.3 minutes
+
+Half of the glucose is gone after 482 minutes, and 99 of 100 parts after 542 minutes.
+So the first half lasted 422 minutes from the end of the lag, and nearly all the rest 60.

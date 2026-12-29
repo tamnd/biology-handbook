@@ -312,30 +312,6 @@ rate constant for the forming of the complex: hằng số tốc độ tạo ph�
 rate constant for the way back from the complex: hằng số tốc độ của đường quay lại từ phức chất
 rate constant for the reaction of the complex: hằng số tốc độ phản ứng của phức chất
 
-# L5, Chapter 13, Counting what hides
-
-number of animals in a closed place, or of beads in a jar: số con vật ở một nơi khép kín, hay số hạt cườm trong lọ
-number of marked animals: số con vật mang dấu
-size of the second catch: cỡ của mẻ bắt thứ hai
-number of marked animals in the second catch: số con mang dấu trong mẻ bắt thứ hai
-one possible number of marked animals in the second catch: một giá trị có thể có của số con mang dấu trong mẻ bắt thứ hai
-standard error of the estimate of a number of animals: sai số chuẩn của ước lượng số con vật
-radius of a round lichen: bán kính của một địa y tròn
-growth of the radius of a lichen in one year: độ tăng bán kính của một địa y trong một năm
-age of a stone: tuổi của một tấm bia
-age of a crystal: tuổi của một tinh thể
-decay constant of a kind of atom: hằng số phân rã của một loại nguyên tử
-number of parent atoms: số nguyên tử mẹ
-number of parent atoms at the start: số nguyên tử mẹ lúc đầu
-number of daughter atoms: số nguyên tử con
-
-# L1, Chapter 6, Numbers that grow
-
-number of individuals at the start: số cá thể lúc đầu
-growth rate per head: tốc độ tăng trên mỗi cá thể
-births per head and time: số sinh trên mỗi cá thể trong một đơn vị thời gian
-deaths per head and time: số chết trên mỗi cá thể trong một đơn vị thời gian
-
 # C1 Cell Biology
 
 diffusion coefficient: hệ số khuếch tán
@@ -350,6 +326,14 @@ osmotic pressure: áp suất thẩm thấu
 
 specific growth rate: tốc độ sinh trưởng riêng
 doubling time: thời gian nhân đôi
+
+# B1, Chapter 4, Small cells and giants
+
+radius of a round cell: bán kính của một tế bào tròn
+supply of food to a whole cell: lượng thức ăn đến được cả tế bào trong mỗi giây
+radius of one receptor: bán kính của một thụ thể
+concentration of a food in the water: nồng độ của một thức ăn trong nước
+share of a difference that is evened out in each second: phần chênh lệch được san bằng trong mỗi giây
 
 # P2 Plant Physiology
 
@@ -565,3 +549,35 @@ rate constant of binding: hằng số tốc độ liên kết
 rate constant of leaving: hằng số tốc độ rời ra
 dissociation constant of a pair of molecules: hằng số phân li của một cặp phân tử
 rate at which binding settles: tốc độ mà liên kết ổn định
+
+# L5, Chapter 13, Counting what hides
+
+number of animals in a closed place, or of beads in a jar: số con vật ở một nơi khép kín, hay số hạt cườm trong lọ
+number of marked animals: số con vật mang dấu
+size of the second catch: cỡ của mẻ bắt thứ hai
+number of marked animals in the second catch: số con mang dấu trong mẻ bắt thứ hai
+one possible number of marked animals in the second catch: một giá trị có thể có của số con mang dấu trong mẻ bắt thứ hai
+standard error of the estimate of a number of animals: sai số chuẩn của ước lượng số con vật
+radius of a round lichen: bán kính của một địa y tròn
+growth of the radius of a lichen in one year: độ tăng bán kính của một địa y trong một năm
+age of a stone: tuổi của một tấm bia
+
+# B1, Chapter 10, Three domains of life
+
+share of equal pieces in two strands of RNA: tỉ lệ các mảnh bằng nhau của hai sợi RNA
+number of letters in the pieces that two strands share: số chữ cái trong những mảnh mà hai sợi cùng có
+mean number of reads that cover a place: số đoạn đọc trung bình phủ lên một vị trí
+estimated number of changes for each place: số thay đổi ước tính cho mỗi vị trí
+share of the places at which two strands differ: tỉ lệ các vị trí mà hai sợi khác nhau
+age of a crystal: tuổi của một tinh thể
+decay constant of a kind of atom: hằng số phân rã của một loại nguyên tử
+number of parent atoms: số nguyên tử mẹ
+number of parent atoms at the start: số nguyên tử mẹ lúc đầu
+number of daughter atoms: số nguyên tử con
+
+# L1, Chapter 6, Numbers that grow
+
+number of individuals at the start: số cá thể lúc đầu
+growth rate per head: tốc độ tăng trên mỗi cá thể
+births per head and time: số sinh trên mỗi cá thể trong một đơn vị thời gian
+deaths per head and time: số chết trên mỗi cá thể trong một đơn vị thời gian

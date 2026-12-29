@@ -1,0 +1,12 @@
+key: grigoriev1998
+type: article
+authors: [A. Grigoriev]
+title: 'Analyzing genomes with cumulative skew diagrams'
+journal: Nucleic Acids Research
+volume: 26
+number: 10
+year: 1998
+pages: '2286-2290'
+doi: 10.1093/nar/26.10.2286
+open: true
+note: 'A running sum of G minus C has its lowest point at the start of copying and its highest near the end.'

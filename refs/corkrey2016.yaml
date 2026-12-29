@@ -1,0 +1,12 @@
+key: corkrey2016
+type: article
+authors: [Ross Corkrey, Tom A. McMeekin, John P. Bowman, David A. Ratkowsky, June Olley, Tom Ross]
+title: 'The Biokinetic Spectrum for Temperature'
+journal: PLOS ONE
+volume: 11
+number: 4
+year: 2016
+pages: 'e0153343'
+doi: 10.1371/journal.pone.0153343
+open: true
+note: 'Growth rates of 1,627 strains against temperature, collected from the literature. S1 Data was read; an extract is in data/B1/growth-temperature. CC BY 4.0.'

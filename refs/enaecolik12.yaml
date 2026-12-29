@@ -1,0 +1,9 @@
+key: enaecolik12
+type: database
+authors: [European Nucleotide Archive]
+title: '*Escherichia coli* str. K-12 substr. MG1655, complete genome, U00096.3'
+publisher: EMBL European Bioinformatics Institute
+year: 2026
+url: https://www.ebi.ac.uk/ena/browser/view/U00096.3
+open: true
+note: The record of the genome that Blattner and co-workers finished in 1997, in its present version, with 4,641,652 base pairs. The counts of genes and letters in Chapter 9 of B1 were made from it.

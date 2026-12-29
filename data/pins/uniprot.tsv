@@ -46,6 +46,7 @@ P05556	ITB1_HUMAN	yes	ITGB1 | FNRB | MDF2 | MSK12	Homo sapiens	798
 P06493	CDK1_HUMAN	yes	CDK1 | CDC2 | CDC28A | CDKN1 | P34CDC2	Homo sapiens	297
 P06732	KCRM_HUMAN	yes	CKM | CKMM	Homo sapiens	381
 P07195	LDHB_HUMAN	yes	LDHB	Homo sapiens	334
+P06971	FHUA_ECOLI	yes	fhuA | tonA	Escherichia coli (strain K12)	747
 P07437	TBB5_HUMAN	yes	TUBB | TUBB5	Homo sapiens	444
 P07464	THGA_ECOLI	yes	lacA	Escherichia coli (strain K12)	203
 P07477	TRY1_HUMAN	yes	PRSS1 | TRP1 | TRY1 | TRYP1	Homo sapiens	247
@@ -59,6 +60,7 @@ P08588	ADRB1_HUMAN	yes	ADRB1 | ADRB1R | B1AR	Homo sapiens	477
 P08670	VIME_HUMAN	yes	VIM	Homo sapiens	466
 P09065	HME1_MOUSE	yes	En1 | En-1	Mus musculus	401
 P09848	LPH_HUMAN	yes	LCT | LPH	Homo sapiens	1927
+P0A6T3	GAL1_ECOLI	yes	galK | galA	Escherichia coli (strain K12)	382
 P0A6U3	MNMG_ECOLI	yes	mnmG | gidA | trmF	Escherichia coli (strain K12)	629
 P0A7C2	LEXA_ECOLI	yes	lexA | exrA | spr | tsl | umuA	Escherichia coli (strain K12)	202
 P0A877	TRPA_ECOLI	yes	trpA	Escherichia coli (strain K12)	268
@@ -68,6 +70,7 @@ P0AE74	CITT_ECOLI	yes	citT | ybdS	Escherichia coli (strain K12)	487
 P0C510	RBL_ORYSA	yes	rbcL	Oryza sativa	477
 P0DUB6	AMY1A_HUMAN	yes	AMY1A | AMY1	Homo sapiens	511
 P10085	MYOD1_MOUSE	yes	Myod1 | Myod	Mus musculus	318
+P10408	SECA_ECOLI	yes	secA | azi | pea | prlD	Escherichia coli (strain K12)	901
 P11166	GTR1_HUMAN	yes	SLC2A1 | GLUT1	Homo sapiens	492
 P12830	CADH1_HUMAN	yes	CDH1 | CDHE | UVO	Homo sapiens	882
 P12883	MYH7_HUMAN	yes	MYH7 | MYHCB	Homo sapiens	1935
@@ -92,6 +95,7 @@ P29972	AQP1_HUMAN	yes	AQP1 | CHIP28	Homo sapiens	269
 P30429	CED4_CAEEL	yes	ced-4	Caenorhabditis elegans	549
 P33176	KINH_HUMAN	yes	KIF5B | KNS | KNS1	Homo sapiens	963
 P33334	PRP8_YEAST	yes	PRP8 | DBF3 | DNA39 | RNA8 | SLT21 | USA2	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	2413
+P33751	PAD1_YEAST	yes	PAD1 | POF1	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	242
 P35222	CTNB1_HUMAN	yes	CTNNB1 | CTNNB	Homo sapiens	781
 P38217	IMB2_YEAST	yes	KAP104	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	918
 P38398	BRCA1_HUMAN	yes	BRCA1 | RNF53	Homo sapiens	1863
@@ -112,6 +116,7 @@ P69905	HBA_HUMAN	yes	HBA1 | HBA2	Homo sapiens	142
 P70217	HXD13_MOUSE	yes	Hoxd13 | Hox-4.8	Mus musculus	339
 P70314	PITX1_MOUSE	yes	Pitx1 | Bft | Potx | Ptx1	Mus musculus	315
 Q02413	DSG1_HUMAN	yes	DSG1 | CDHF4	Homo sapiens	1049
+Q03034	FDC1_YEAST	yes	FDC1	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	503
 Q07157	ZO1_HUMAN	yes	TJP1 | ZO1	Homo sapiens	1748
 Q07864	DPOE1_HUMAN	yes	POLE | POLE1	Homo sapiens	2286
 Q08554	DSC1_HUMAN	yes	DSC1 | CDHF1	Homo sapiens	894

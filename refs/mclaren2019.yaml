@@ -1,0 +1,11 @@
+key: mclaren2019
+type: article
+authors: ['Michael R. McLaren', 'Amy D. Willis', 'Benjamin J. Callahan']
+title: 'Consistent and correctable bias in metagenomic sequencing experiments'
+journal: 'eLife'
+volume: 8
+year: 2019
+pages: 'e46923'
+doi: 10.7554/eLife.46923
+open: true
+note: 'The bias of each step in the sequencing of known mixtures of bacteria.'

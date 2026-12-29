@@ -1,0 +1,15 @@
+sequence,letters,pieces,letters_in_pieces,Escherichia_coli,Bacillus_subtilis,Streptomyces_coelicolor,Synechocystis_PCC_6803,Methanothermobacter_thermautotrophicus,Haloferax_volcanii,Saccharolobus_solfataricus,Promethearchaeum_syntrophicum,Homo_sapiens,Saccharomyces_cerevisiae,Arabidopsis_thaliana,Paramecium_caudatum,Arabidopsis_chloroplast,Arabidopsis_mitochondrion
+Escherichia_coli,1541,74,585,1.000,0.237,0.245,0.245,0.100,0.068,0.073,0.095,0.047,0.035,0.054,0.062,0.215,0.159
+Bacillus_subtilis,1553,71,582,0.237,1.000,0.302,0.247,0.088,0.102,0.058,0.076,0.064,0.043,0.045,0.077,0.223,0.164
+Streptomyces_coelicolor,1477,61,499,0.245,0.302,1.000,0.225,0.073,0.076,0.036,0.060,0.050,0.031,0.039,0.057,0.233,0.130
+Synechocystis_PCC_6803,1489,67,551,0.245,0.247,0.225,1.000,0.098,0.101,0.072,0.072,0.074,0.071,0.058,0.055,0.332,0.165
+Methanothermobacter_thermautotrophicus,1479,76,597,0.100,0.088,0.073,0.098,1.000,0.300,0.157,0.133,0.092,0.075,0.080,0.075,0.091,0.093
+Haloferax_volcanii,1473,71,556,0.068,0.102,0.076,0.101,0.300,1.000,0.138,0.117,0.079,0.060,0.063,0.062,0.095,0.091
+Saccharolobus_solfataricus,1436,70,564,0.073,0.058,0.036,0.072,0.157,0.138,1.000,0.115,0.066,0.058,0.061,0.052,0.055,0.027
+Promethearchaeum_syntrophicum,1495,74,636,0.095,0.076,0.060,0.072,0.133,0.117,0.115,1.000,0.055,0.050,0.052,0.066,0.054,0.070
+Homo_sapiens,1869,100,856,0.047,0.064,0.050,0.074,0.092,0.079,0.066,0.055,1.000,0.334,0.336,0.267,0.049,0.042
+Saccharomyces_cerevisiae,1798,111,1009,0.035,0.043,0.031,0.071,0.075,0.060,0.058,0.050,0.334,1.000,0.289,0.249,0.052,0.052
+Arabidopsis_thaliana,1902,107,937,0.054,0.045,0.039,0.058,0.080,0.063,0.061,0.052,0.336,0.289,1.000,0.309,0.055,0.057
+Paramecium_caudatum,1748,111,970,0.062,0.077,0.057,0.055,0.075,0.062,0.052,0.066,0.267,0.249,0.309,1.000,0.048,0.055
+Arabidopsis_chloroplast,1491,65,521,0.215,0.223,0.233,0.332,0.091,0.095,0.055,0.054,0.049,0.052,0.055,0.048,1.000,0.183
+Arabidopsis_mitochondrion,1935,96,761,0.159,0.164,0.130,0.165,0.093,0.091,0.027,0.070,0.042,0.052,0.057,0.055,0.183,1.000
